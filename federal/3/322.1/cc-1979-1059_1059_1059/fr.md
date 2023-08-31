@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Procédure pénale militaire du 23 mars 1979 (PPM)"
 short: "PPM"
 lang: "fr"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20230801-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20230901-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Procédure pénale militaire
 
 (PPM)
 
-du 23 mars 1979 (État le 1<sup>er</sup> août 2023)
+du 23 mars 1979 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -239,13 +239,42 @@ Les autorités pénales ordinaires ne peuvent, sauf urgence, procéder à des ac
 
 L’entraide judiciaire est gratuite. Le remboursement de frais particuliers est réservé.
 
+## Chapitre 6[^42] Protection des données personnelles
+
+###### Art. 25a Collecte de données personnelles
+
+<sup>1</sup> Des données personnelles peuvent être collectées auprès de la personne concernée ou de façon reconnaissable pour elle, à moins que la procédure n’en soit mise en péril ou qu’il n’en résulte un volume de travail disproportionné.
+
+<sup>2</sup> Si des données personnelles sont collectées à l’insu de la personne concernée, celle-ci doit en être informée sans délai. L’autorité pénale militaire peut renoncer à cette information ou l’ajourner si un intérêt public ou privé prépondérant l’exige.
+
+###### Art. 25b Traitement de données personnelles
+
+Lorsque l’autorité pénale militaire traite des données personnelles, elle veille à distinguer dans la mesure du possible:
+
+- a. les différentes catégories de personnes concernées;
+- b. les données personnelles fondées sur des faits de celles fondées sur des appréciations personnelles.
+
+###### Art. 25c Communication et utilisation de données personnelles dans le cadre d’une procédure pendante
+
+L’autorité pénale militaire peut communiquer des données personnelles relevant d’une procédure pénale militaire pendante pour permettre leur utilisation dans le cadre d’une autre procédure pendante, lorsqu’il y a lieu de présumer que ces données personnelles contribueront dans une notable mesure à l’élucidation des faits.
+
+###### Art. 25d Droit aux renseignements dans le cadre d’une procédure pendante
+
+Tant que la procédure est pendante, les parties et les autres participants à la procédure peuvent, dans les limites de leur droit de consulter le dossier, obtenir les données personnelles qui les concernent.
+
+###### Art. 25e Exactitude des données personnelles
+
+<sup>1</sup> L’autorité pénale militaire rectifie sans retard les données personnelles inexactes.
+
+<sup>2</sup> Elle informe immédiatement de la rectification de ces données l’autorité qui les lui a transmises ou qui les a mises à sa disposition ou à laquelle elles ont été communiquées.
+
 # Titre 2 Procédure
 
 ## Chapitre 1 Dispositions générales
 
 ### Section 1 For
 
-###### Art. 26[^42] Principe
+###### Art. 26[^43] Principe
 
 <sup>1</sup> Le for est déterminé par la langue de l’inculpé ou du suspect. Si cette langue n’est ni l’allemand, ni le français, ni l’italien, l’auditeur en chef désigne le for.
 
@@ -253,9 +282,9 @@ L’entraide judiciaire est gratuite. Le remboursement de frais particuliers est
 
 <sup>3</sup> Si le lieu de commission de l’infraction est inconnu ou indéterminé, l’auditeur en chef désigne le for.
 
-###### Art. 27 à 29[^43]
+###### Art. 27 à 29[^44]
 
-###### Art. 30[^44] For en cas de pluralité d’actes et d’auteurs
+###### Art. 30[^45] For en cas de pluralité d’actes et d’auteurs
 
 <sup>1</sup> En cas de concours d’infractions relevant d’autorités pénales différentes, le for est celui de l’autorité pénale qui connaît de l’infraction la plus grave. À gravité égale, l’autorité pénale qui a ouvert l’enquête en premier lieu est compétente.
 
@@ -263,11 +292,11 @@ L’entraide judiciaire est gratuite. Le remboursement de frais particuliers est
 
 <sup>3</sup> Les instigateurs et complices sont justiciables de l’autorité pénale compétente pour l’auteur.
 
-###### Art. 31[^45] For spécial
+###### Art. 31[^46] For spécial
 
 Pour des motifs particuliers, l’auditeur en chef peut exceptionnellement charger de la poursuite et du jugement d’une affaire une autre autorité pénale que celle qui serait normalement compétente.
 
-###### Art. 32[^46] Conflit de compétence
+###### Art. 32[^47] Conflit de compétence
 
 L’auditeur en chef statue définitivement sur les conflits de compétence entre autorités pénales militaires.
 
@@ -278,11 +307,11 @@ L’auditeur en chef statue définitivement sur les conflits de compétence entr
 Un juge, auditeur, juge d’instruction ou greffier doit se récuser:
 
 - a. s’il a un intérêt personnel dans l’affaire;
-- b.[^47] s’il est le conjoint ou le partenaire enregistré d’une partie ou mène de fait une vie de couple avec elle;
-- [tab] b<sup>bis</sup>.[^48] s’il est parent ou allié d’une partie, en ligne directe ou collatérale jusqu’au troisième degré;
+- b.[^48] s’il est le conjoint ou le partenaire enregistré d’une partie ou mène de fait une vie de couple avec elle;
+- [tab] b<sup>bis</sup>.[^49] s’il est parent ou allié d’une partie, en ligne directe ou collatérale jusqu’au troisième degré;
 - c. s’il est déjà intervenu dans l’affaire comme membre d’une autorité administrative ou judiciaire, comme fonctionnaire judiciaire, conseil, mandataire ou avocat d’une partie, comme expert ou témoin;
-- d.[^49] s’il est le conjoint ou le partenaire enregistré de l’avocat d’une partie ou mène de fait une vie de couple avec lui;
-- [tab] d<sup>bis</sup>.[^50] s’il est parent ou allié de l’avocat d’une partie en ligne directe ou en ligne collatérale jusqu’au deuxième degré.
+- d.[^50] s’il est le conjoint ou le partenaire enregistré de l’avocat d’une partie ou mène de fait une vie de couple avec lui;
+- [tab] d<sup>bis</sup>.[^51] s’il est parent ou allié de l’avocat d’une partie en ligne directe ou en ligne collatérale jusqu’au deuxième degré.
 
 ###### Art. 34 Récusation facultative
 
@@ -349,7 +378,7 @@ Lorsqu’un membre d’un tribunal militaire se trouve dans l’un des cas prév
 
 <sup>2</sup> Les décisions et leur exécution sont consignées au dossier.
 
-###### Art. 43[^51] Gestion des dossiers
+###### Art. 43[^52] Gestion des dossiers
 
 <sup>1</sup> En vue de la gestion des dossiers de la justice militaire, l’Office de l’auditeur en chef exploite un système d’information. Ce système contient des données concernant des personnes impliquées dans le cadre d’enquêtes ou de procédures menées par la justice militaire, ainsi que des données portant sur l’état ou l’aboutissement des enquêtes et des procédures.
 
@@ -401,7 +430,7 @@ Le rejet de la requête peut, dans les dix jours dès sa communication écrite, 
 
 <sup>1</sup> Les débats des tribunaux militaires sont publics, mais non la délibération et les votes.
 
-<sup>2</sup> Le tribunal peut ordonner le huis-clos dans la mesure où la défense nationale, la sûreté de l’État, l’ordre public ou les bonnes mœurs sont mis en danger ou lorsque l’intérêt d’une partie ou d’une personne en cause l’exige. Il ordonne le huis-clos lorsque des intérêts prépondérants de la victime l’exigent.[^52] La victime d’une infraction contre l’intégrité sexuelle peut demander que le tribunal prononce le huis-clos.[^53]
+<sup>2</sup> Le tribunal peut ordonner le huis-clos dans la mesure où la défense nationale, la sûreté de l’État, l’ordre public ou les bonnes mœurs sont mis en danger ou lorsque l’intérêt d’une partie ou d’une personne en cause l’exige. Il ordonne le huis-clos lorsque des intérêts prépondérants de la victime l’exigent.[^53] La victime d’une infraction contre l’intégrité sexuelle peut demander que le tribunal prononce le huis-clos.[^54]
 
 <sup>3</sup> Le jugement est prononcé en séance publique.
 
@@ -411,9 +440,9 @@ Le rejet de la requête peut, dans les dix jours dès sa communication écrite, 
 
 <sup>1</sup> Le président du tribunal veille au maintien de la tranquillité et de l’ordre à l’audience. Il peut faire expulser les perturbateurs, évacuer la salle et mettre les récalcitrants sous la garde de la police jusqu’à la fin de l’audience.
 
-<sup>2</sup> Le tribunal peut punir celui dont la conduite à l’audience est inconvenante ou qui n’obtempère pas aux injonctions du président d’une amende d’ordre de 500 francs au plus.[^54] Cela n’empêche pas la poursuite pour actes délictueux.
+<sup>2</sup> Le tribunal peut punir celui dont la conduite à l’audience est inconvenante ou qui n’obtempère pas aux injonctions du président d’une amende d’ordre de 500 francs au plus.[^55] Cela n’empêche pas la poursuite pour actes délictueux.
 
-<sup>3</sup> Le juge d’instruction a les mêmes attributions. Il peut infliger une amende d’ordre de 200 francs au plus.[^55]
+<sup>3</sup> Le juge d’instruction a les mêmes attributions. Il peut infliger une amende d’ordre de 200 francs au plus.[^56]
 
 ###### Art. 50 Salles d’audience; organe d’exécution
 
@@ -427,7 +456,7 @@ Le rejet de la requête peut, dans les dix jours dès sa communication écrite, 
 
 <sup>1</sup> L’inculpé est cité en principe par écrit pour être interrogé. Son attention est attirée sur les conséquences légales de son défaut.
 
-<sup>2</sup> La citation lui est notifiée par La Poste Suisse, par un militaire ou, s’il le faut, par l’entremise d’une autorité civile.[^56]
+<sup>2</sup> La citation lui est notifiée par La Poste Suisse, par un militaire ou, s’il le faut, par l’entremise d’une autorité civile.[^57]
 
 <sup>3</sup> Si l’inculpé ne donne pas suite à la citation, il peut être amené. Le mandat d’amener est décerné en principe par écrit.
 
@@ -453,9 +482,9 @@ Le rejet de la requête peut, dans les dix jours dès sa communication écrite, 
 
 <sup>3</sup> Ces conséquences juridiques doivent être signalées au titulaire lors de l’octroi du sauf-conduit.
 
-### Section 8 Droit d’appréhender, arrestation provisoire et détention préventive[^57]
+### Section 8 Droit d’appréhender, arrestation provisoire et détention préventive[^58]
 
-###### Art. 54[^58] Droit général d’appréhender
+###### Art. 54[^59] Droit général d’appréhender
 
 <sup>1</sup>
 
@@ -467,7 +496,7 @@ Toute personne peut en appréhender une autre:
 
 <sup>2</sup> La personne appréhendée doit être remise immédiatement à la troupe la plus proche ou à la police. Les éclaircissements nécessaires obtenus, la personne appréhendée sera remise en liberté à moins que les conditions de l’arrestation provisoire ne soient remplies.
 
-###### Art. 54a[^59] Droit des organes de police d’appréhender une personne
+###### Art. 54a[^60] Droit des organes de police d’appréhender une personne
 
 <sup>1</sup> Les organes civils ou militaires de police peuvent, lorsqu’ils suspectent qu’une personne a commis un acte punissable, l’appréhender, établir son identité et déterminer si cette personne, son véhicule ou tout autre objet qu’elle détient sont recherchés.
 
@@ -477,7 +506,7 @@ Toute personne peut en appréhender une autre:
 
 <sup>4</sup> Ces organes peuvent demander à des militaires de leur prêter main-forte lors de l’appréhension d’une personne prise en flagrant délit.
 
-###### Art. 55[^60] Arrestation provisoire
+###### Art. 55[^61] Arrestation provisoire
 
 <sup>1</sup> Les supérieurs de tout rang ainsi que les organes civils ou militaires de police peuvent maintenir une personne en état d’arrestation provisoire si les investigations et l’audition font apparaître que les conditions de la détention préventive visées à l’art. 56 sont remplies.
 
@@ -487,7 +516,7 @@ Toute personne peut en appréhender une autre:
 
 <sup>4</sup> L’art. 117, al. 3, s’applique par analogie à l’indemnité due en cas d’arrestation provisoire subie à tort.
 
-###### Art. 55a[^61] Durée de l’arrestation provisoire
+###### Art. 55a[^62] Durée de l’arrestation provisoire
 
 <sup>1</sup> L’arrestation provisoire ne peut excéder 24 heures à compter du moment de l’appréhension.
 
@@ -501,9 +530,9 @@ L’inculpé contre lequel une enquête ordinaire a été ordonnée et contre le
 
 - a. prenne la fuite pour se soustraire à la poursuite pénale;
 - b. détruise les traces de son acte, fasse disparaître ou modifie des moyens de preuve, incite à de fausses déclarations des témoins, des coïnculpés ou des tiers appelés à fournir des renseignements, ou compromette de quelque autre façon le résultat de l’enquête, ou
-- c. poursuive son activité coupable après sa remise en liberté.[^62]
+- c. poursuive son activité coupable après sa remise en liberté.[^63]
 
-<sup>2</sup> À moins qu’elle n’y ait expressément renoncé, la victime est informée de la mise en détention provisoire ou en détention pour des motifs de sécurité de l’inculpé, de sa libération de cette mesure de contrainte ou de son évasion. L’autorité peut renoncer à informer la victime de la libération de l’inculpé si cette information devait exposer celui-ci à un danger sérieux.[^63]
+<sup>2</sup> À moins qu’elle n’y ait expressément renoncé, la victime est informée de la mise en détention provisoire ou en détention pour des motifs de sécurité de l’inculpé, de sa libération de cette mesure de contrainte ou de son évasion. L’autorité peut renoncer à informer la victime de la libération de l’inculpé si cette information devait exposer celui-ci à un danger sérieux.[^64]
 
 ###### Art. 57 Mandat d’arrêt
 
@@ -550,19 +579,19 @@ L’inculpé détenu ne doit pas être entravé dans sa liberté plus que ne l�
 
 ###### Art. 62 Ordre de procéder
 
-Les opérations d’enquête sont ordonnées par le juge d’instruction et, après la clôture de l’enquête ordinaire, par le président du tribunal militaire ou du tribunal militaire d’appel. La police militaire ou civile peut être chargée de les exécuter.[^64]
+Les opérations d’enquête sont ordonnées par le juge d’instruction et, après la clôture de l’enquête ordinaire, par le président du tribunal militaire ou du tribunal militaire d’appel. La police militaire ou civile peut être chargée de les exécuter.[^65]
 
 ###### Art. 63 Séquestre
 
 <sup>1</sup> Les objets et valeurs qui peuvent servir de pièces à conviction dans l’instruction ou qui sont confisqués doivent être séquestrés et placés en lieu sûr ou conservés intacts de toute autre manière.
 
-<sup>2</sup> Il est interdit de séquestrer les objets et les documents concernant des contacts entre une personne et son avocat, si celui-ci est autorisé à pratiquer la représentation en justice en vertu de la loi du 23 juin 2000 sur les avocats[^65] et n’a pas le statut de prévenu dans la même affaire.[^66]
+<sup>2</sup> Il est interdit de séquestrer les objets et les documents concernant des contacts entre une personne et son avocat, si celui-ci est autorisé à pratiquer la représentation en justice en vertu de la loi du 23 juin 2000 sur les avocats[^66] et n’a pas le statut de prévenu dans la même affaire.[^67]
 
 ###### Art. 64 Remise des objets et valeurs séquestrés
 
 Le détenteur d’un objet ou d’une valeur frappé de séquestre est tenu de les délivrer sur sommation. En cas de refus, l’objet lui sera enlevé de force.
 
-###### Art. 65[^67] Examen physique et psychique, prise de sang
+###### Art. 65[^68] Examen physique et psychique, prise de sang
 
 <sup>1</sup> Pour élucider un acte punissable, un examen médical de l’inculpé ou du suspect et une prise de sang peuvent être ordonnés et confiés à un médecin.
 
@@ -590,11 +619,11 @@ Le détenteur d’un objet ou d’une valeur frappé de séquestre est tenu de l
 
 <sup>3</sup> Avant la perquisition, le détenteur des écrits et des porteurs d’image ou de son est, si possible, mis en mesure de s’exprimer sur leur contenu. S’il s’oppose à la perquisition, ces objets sont mis sous scellés et placés en lieu sûr. Dans ce cas, la décision sur l’admissibilité de la perquisition appartient au président du tribunal militaire compétent jusqu’aux débats et au tribunal durant les débats. La décision est définitive.
 
-###### Art. 68[^68] Restitution ou réalisation des objets et valeurs séquestrés
+###### Art. 68[^69] Restitution ou réalisation des objets et valeurs séquestrés
 
 <sup>1</sup> Aussitôt que des objets et valeurs séquestrés qui ne sont pas confisqués ne sont plus nécessaires à l’enquête, ils sont restitués à l’ayant droit.
 
-<sup>2</sup> Les objets et valeurs confisqués en vertu des art. 51, 51*a* et 52 CPM[^69] qui doivent être déposés en lieu sûr ou réalisés ou rendus inutilisables sont remis par le juge au service compétent dès que le jugement est exécutoire.
+<sup>2</sup> Les objets et valeurs confisqués en vertu des art. 51, 51*a* et 52 CPM[^70] qui doivent être déposés en lieu sûr ou réalisés ou rendus inutilisables sont remis par le juge au service compétent dès que le jugement est exécutoire.
 
 <sup>3</sup> Le service compétent procède à la réalisation, à moins que, dans le délai fixé à l’art. 42, ch. 1, CPM, un tiers ne fasse valoir des prétentions. Les objets et valeurs exposés à une détérioration ou à une prompte dépréciation sont réalisés à temps. Pendant le délai précité, le produit de leur réalisation est tenu à la disposition des ayants droit.
 
@@ -604,7 +633,7 @@ Le détenteur d’un objet ou d’une valeur frappé de séquestre est tenu de l
 
 L’autopsie, l’ajournement de la sépulture et l’exhumation du cadavre ou l’ouverture de l’urne cinéraire peuvent être ordonnés pour des motifs impérieux.
 
-### Section 10[^70] Surveillance de la correspondance par poste et télécommunication
+### Section 10[^71] Surveillance de la correspondance par poste et télécommunication
 
 ###### Art. 70 Conditions
 
@@ -616,11 +645,11 @@ Le juge d’instruction peut ordonner la surveillance de la correspondance par p
 - b. cette mesure se justifie au regard de la gravité de l’infraction;
 - c. les mesures prises jusqu’alors dans le cadre de l’instruction sont restées sans succès ou les recherches n’auraient aucune chance d’aboutir ou seraient excessivement difficiles en l’absence de surveillance.
 
-<sup>2</sup> Une surveillance peut être ordonnée aux fins de poursuivre les infractions visées aux articles du CPM[^71] énumérés ci-après: art. 86, 86*a*, 103, ch. 1, 106, al. 1 et 2, 108 à 114*a*, 115, 116, 121, 130 à 132, 134, al. 3, 135, al. 1 et 4, 137*a*, 137*b*, 141, 142, 151*a* à 151*d*, 155, 156, 160, al. 1 et 2, 161, ch. 1, 162, 164 à 169, 169*a*, ch. 1, 171*b*, 172, ch. 1, et 177.[^72]
+<sup>2</sup> Une surveillance peut être ordonnée aux fins de poursuivre les infractions visées aux articles du CPM[^72] énumérés ci-après: art. 86, 86*a*, 103, ch. 1, 106, al. 1 et 2, 108 à 114*a*, 115, 116, 121, 130 à 132, 134, al. 3, 135, al. 1 et 4, 137*a*, 137*b*, 141, 142, 151*a* à 151*d*, 155, 156, 160, al. 1 et 2, 161, ch. 1, 162, 164 à 169, 169*a*, ch. 1, 171*b*, 172, ch. 1, et 177.[^73]
 
-<sup>3</sup> Lorsque le jugement d’une infraction relevant d’une juridiction civile est délégué à une juridiction militaire, la surveillance de la correspondance par poste et télécommunication peut également être ordonnée aux fins de poursuivre les infractions énumérées à l’art. 269, al. 2, du code de procédure pénale du 5 octobre 2007 (CPP)[^73].
+<sup>3</sup> Lorsque le jugement d’une infraction relevant d’une juridiction civile est délégué à une juridiction militaire, la surveillance de la correspondance par poste et télécommunication peut également être ordonnée aux fins de poursuivre les infractions énumérées à l’art. 269, al. 2, du code de procédure pénale du 5 octobre 2007 (CPP)[^74].
 
-###### Art. 70<sup>bis</sup>[^74] Utilisation de dispositifs techniques spéciaux de surveillance de la correspondance par télécommunication
+###### Art. 70<sup>bis</sup>[^75] Utilisation de dispositifs techniques spéciaux de surveillance de la correspondance par télécommunication
 
 <sup>1</sup>
 
@@ -632,14 +661,14 @@ Le juge d’instruction peut ordonner l’utilisation de dispositifs techniques 
 
 <sup>2</sup> Le juge d’instruction tient une statistique de ces surveillances. Le Conseil fédéral règle les modalités.
 
-###### Art. 70<sup>ter</sup>[^75] Utilisation de programmes informatiques spéciaux de surveillance de la correspondance par télécommunication
+###### Art. 70<sup>ter</sup>[^76] Utilisation de programmes informatiques spéciaux de surveillance de la correspondance par télécommunication
 
 <sup>1</sup>
 
 Le juge d’instruction peut ordonner l’introduction de programmes informatiques spéciaux de surveillance de la correspondance par télécommunication dans un système informatique dans le but d’intercepter et de transférer le contenu des communications et les données secondaires de télécommunication sous une forme non cryptée aux conditions suivantes:
 
 - a. les conditions fixées à l’art. 70, al. 1 et 3, sont remplies;
-- b. il s’agit de poursuivre l’une des infractions mentionnées à l’art. 73*a*, al. 1, let. a, ou, lorsque le jugement d’une infraction relevant d’une juridiction civile est délégué à une juridiction militaire, l’une des infractions énumérées à l’art. 286, al. 2, CPP[^76];
+- b. il s’agit de poursuivre l’une des infractions mentionnées à l’art. 73*a*, al. 1, let. a, ou, lorsque le jugement d’une infraction relevant d’une juridiction civile est délégué à une juridiction militaire, l’une des infractions énumérées à l’art. 286, al. 2, CPP[^77];
 - c. les mesures de surveillance de la correspondance par télécommunication au sens de l’art. 70 prises jusqu’alors sont restées sans succès ou ces mesures n’auraient aucune chance d’aboutir ou rendraient la surveillance excessivement difficile.
 
 <sup>2</sup>
@@ -653,7 +682,7 @@ Dans son ordre de surveillance, le juge d’instruction indique:
 
 <sup>4</sup> Le juge d’instruction tient une statistique de ces surveillances. Le Conseil fédéral règle les modalités.
 
-###### Art. 70<sup>quater</sup>[^77] Exigences posées aux programmes informatiques spéciaux de surveillance de la correspondance par télécommunication
+###### Art. 70<sup>quater</sup>[^78] Exigences posées aux programmes informatiques spéciaux de surveillance de la correspondance par télécommunication
 
 <sup>1</sup> Seuls peuvent être utilisés des programmes informatiques spéciaux qui génèrent un procès-verbal complet et inaltérable de la surveillance. Le procès-verbal est joint au dossier de la procédure.
 
@@ -663,15 +692,15 @@ Dans son ordre de surveillance, le juge d’instruction indique:
 
 ###### Art. 70a Objet de la surveillance
 
-Peuvent faire l’objet d’une surveillance la correspondance par poste et télécommunication:[^78]
+Peuvent faire l’objet d’une surveillance la correspondance par poste et télécommunication:[^79]
 
 - a. du prévenu;
 - b.
   d’un tiers, si des faits déterminés laissent présumer:
-  - 1.[^79] que le prévenu utilise l’adresse postale ou le service de télécommunication du tiers,
+  - 1.[^80] que le prévenu utilise l’adresse postale ou le service de télécommunication du tiers,
   - 2. que le tiers reçoit des communications déterminées pour le compte du prévenu ou des communications émanant du prévenu, qu’il est chargé de retransmettre à d’autres personnes.
 
-###### Art. 70b[^80] Protection du secret professionnel
+###### Art. 70b[^81] Protection du secret professionnel
 
 <sup>1</sup> En cas de surveillance d’une personne appartenant à l’une des catégories professionnelles énumérées à l’art. 75, let. b, le tri des informations qui n’ont pas de rapport avec l’objet de l’enquête ni avec le motif pour lequel la personne concernée est soumise à surveillance doit être exécuté sous la direction du président du tribunal militaire. Ce tri est opéré de telle sorte que le juge d’instruction n’ait connaissance d’aucun secret professionnel. Les données écartées doivent être immédiatement détruites; elles ne peuvent pas être utilisées dans le cadre de cette procédure.
 
@@ -688,13 +717,13 @@ Le tri préalable des informations visé à l’al. 1 ne doit pas être effectu�
 
 <sup>1</sup> La mise en œuvre de la surveillance de la correspondance par poste et télécommunication est subordonnée à l’autorisation du président du Tribunal militaire de cassation.
 
-<sup>2</sup> Si l’enquête établit que la personne qui fait l’objet d’une surveillance change de service de télécommunication à intervalles rapprochés, le président du Tribunal militaire de cassation peut exceptionnellement autoriser que chaque service identifié utilisé par cette personne soit surveillé sans nouvelle autorisation (autorisation-cadre).[^81] Le juge d’instruction soumet chaque mois, ainsi qu’après la levée de la surveillance, un rapport à l’approbation du président du Tribunal militaire de cassation.
+<sup>2</sup> Si l’enquête établit que la personne qui fait l’objet d’une surveillance change de service de télécommunication à intervalles rapprochés, le président du Tribunal militaire de cassation peut exceptionnellement autoriser que chaque service identifié utilisé par cette personne soit surveillé sans nouvelle autorisation (autorisation-cadre).[^82] Le juge d’instruction soumet chaque mois, ainsi qu’après la levée de la surveillance, un rapport à l’approbation du président du Tribunal militaire de cassation.
 
-<sup>3</sup> Lorsque la surveillance d’un service faisant l’objet d’une autorisation-cadre exige des mesures de précaution non incluses dans cette autorisation dans le but de protéger le secret professionnel, cette surveillance doit faire l’objet d’une demande d’autorisation distincte au président du Tribunal militaire de cassation.[^82]
+<sup>3</sup> Lorsque la surveillance d’un service faisant l’objet d’une autorisation-cadre exige des mesures de précaution non incluses dans cette autorisation dans le but de protéger le secret professionnel, cette surveillance doit faire l’objet d’une demande d’autorisation distincte au président du Tribunal militaire de cassation.[^83]
 
-###### Art. 70d[^83] Identification des usagers, localisation et caractéristiques techniques de la correspondance
+###### Art. 70d[^84] Identification des usagers, localisation et caractéristiques techniques de la correspondance
 
-<sup>1</sup> Lorsque de graves soupçons laissent présumer qu’un crime ou un délit a été commis et que les conditions visées à l’art. 70, al. 1, let. b et c, sont remplies, le juge d’instruction peut exiger que lui soient fournies les données secondaires de télécommunication au sens de l’art. 8, let. b, de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^84] et les données secondaires postales au sens de l’art. 19, al. 1, let. b, LSCPT de la personne surveillée.
+<sup>1</sup> Lorsque de graves soupçons laissent présumer qu’un crime ou un délit a été commis et que les conditions visées à l’art. 70, al. 1, let. b et c, sont remplies, le juge d’instruction peut exiger que lui soient fournies les données secondaires de télécommunication au sens de l’art. 8, let. b, de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^85] et les données secondaires postales au sens de l’art. 19, al. 1, let. b, LSCPT de la personne surveillée.
 
 <sup>2</sup> L’ordre de surveillance est soumis à l’autorisation du président du Tribunal militaire de cassation.
 
@@ -711,14 +740,14 @@ Le juge d’instruction transmet au président du Tribunal militaire de cassatio
 
 <sup>2</sup> Le président du Tribunal militaire de cassation statue dans les cinq jours, à compter du moment où la surveillance a été ordonnée ou les renseignements ont été fournis, en indiquant brièvement les motifs de sa décision. Il peut autoriser la surveillance à titre provisoire, assortir l’autorisation de conditions ou encore demander que le dossier soit complété ou que d’autres éclaircissements soient apportés.
 
-<sup>3</sup> Il communique immédiatement sa décision au juge d’instruction et au service chargé de la surveillance de la correspondance par poste et télécommunication, au sens de l’art. 3 LSCPT[^85].[^86]
+<sup>3</sup> Il communique immédiatement sa décision au juge d’instruction et au service chargé de la surveillance de la correspondance par poste et télécommunication, au sens de l’art. 3 LSCPT[^86].[^87]
 
 <sup>4</sup>
 
 L’autorisation indique expressément:
 
 - a. les mesures visant à protéger le secret professionnel qui doivent être prises;
-- b. s’il peut être pénétré dans un local qui n’est pas public pour introduire des programmes informatiques spéciaux de surveillance de la correspondance par télécommunication dans le système informatique considéré.[^87]
+- b. s’il peut être pénétré dans un local qui n’est pas public pour introduire des programmes informatiques spéciaux de surveillance de la correspondance par télécommunication dans le système informatique considéré.[^88]
 
 <sup>5</sup> Le président du Tribunal militaire de cassation octroie l’autorisation pour trois mois au plus. Celle-ci peut être prolongée plusieurs fois d’une période de trois mois au plus. Avant l’échéance de l’autorisation, le juge d’instruction en demande si nécessaire la prolongation et indique les motifs de sa requête.
 
@@ -768,21 +797,21 @@ Avec l’accord du président du Tribunal militaire de cassation, il est possibl
 - a. les informations recueillies ne sont pas utilisées à des fins probatoires;
 - b. cette mesure est indispensable à la protection d’intérêts publics ou privés prépondérants.
 
-###### Art. 70k[^88] Recours
+###### Art. 70k[^89] Recours
 
 Les personnes dont la correspondance par poste ou par télécommunication a été surveillée et celles qui ont utilisé l’adresse postale ou le service de télécommunication surveillé peuvent interjeter recours devant le Tribunal militaire de cassation dans les dix jours à compter de la réception de la communication, pour illégalité de la mesure ou violation du principe de la proportionnalité.
 
-### Section 10a Utilisation de dispositifs techniques de surveillance[^89]
+### Section 10a Utilisation de dispositifs techniques de surveillance[^90]
 
-###### Art. 71[^90] Utilisation de dispositifs techniques de surveillance
+###### Art. 71[^91] Utilisation de dispositifs techniques de surveillance
 
 <sup>1</sup> Le juge d’instruction peut ordonner l’utilisation de dispositifs techniques de surveillance aux fins de poursuivre les infractions énumérées à l’art. 70, al. 2.
 
-<sup>2</sup> Lorsque le jugement d’une infraction relevant d’une juridiction civile est délégué à une juridiction militaire, l’utilisation de dispositifs techniques de surveillance peut également être ordonnée aux fins de poursuivre les infractions énumérées à l’art. 269, al. 2, CPP[^91].
+<sup>2</sup> Lorsque le jugement d’une infraction relevant d’une juridiction civile est délégué à une juridiction militaire, l’utilisation de dispositifs techniques de surveillance peut également être ordonnée aux fins de poursuivre les infractions énumérées à l’art. 269, al. 2, CPP[^92].
 
 <sup>3</sup> L’utilisation de dispositifs techniques de surveillance est subordonnée à l’autorisation du président du Tribunal militaire de cassation.
 
-###### Art. 71a[^92] But de l’utilisation
+###### Art. 71a[^93] But de l’utilisation
 
 Le juge d’instruction peut utiliser des dispositifs techniques de surveillance aux fins suivantes:
 
@@ -790,7 +819,7 @@ Le juge d’instruction peut utiliser des dispositifs techniques de surveillance
 - b. observer ou enregistrer des actions se déroulant dans des lieux non publics ou qui ne sont pas librement accessibles;
 - c. localiser une personne ou des choses.
 
-###### Art. 71b[^93] Conditions et exécution
+###### Art. 71b[^94] Conditions et exécution
 
 <sup>1</sup> L’utilisation de dispositifs techniques de surveillance ne peut être ordonnée qu’à l’encontre du prévenu. Les locaux et les véhicules de tiers ne peuvent être placés sous surveillance que si des faits déterminés permettent de supposer que le prévenu se trouve dans ces locaux ou utilise ces véhicules.
 
@@ -803,17 +832,17 @@ L’utilisation de dispositifs techniques de surveillance ne peut pas être ordo
 
 <sup>3</sup> Au surplus, l’utilisation de dispositifs techniques de surveillance est régie par les art. 70 à 70*j*.
 
-###### Art. 71c[^94] Recours
+###### Art. 71c[^95] Recours
 
 Les prévenus et les personnes dont les locaux ou les véhicules ont fait l’objet d’une surveillance peuvent interjeter recours devant le Tribunal militaire de cassation dans les dix jours à compter de la réception de la communication, pour illégalité de la mesure ou violation du principe de la proportionnalité.
 
-###### Art 72[^95]
+###### Art 72[^96]
 
-###### Art. 72a[^96]
+###### Art. 72a[^97]
 
-### Section 10b[^97] Investigation secrète
+### Section 10b[^98] Investigation secrète
 
-###### Art. 73[^98] Définition
+###### Art. 73[^99] Définition
 
 Il y a investigation secrète lorsque des membres d’un corps de police ou des personnes engagées à titre provisoire pour accomplir des tâches de police nouent de manière trompeuse, sous le couvert d’une fausse identité attestée par un titre (identité d’emprunt), des contacts avec des individus dans l’intention d’instaurer avec eux une relation de confiance et d’infiltrer un milieu criminel afin d’élucider des infractions particulièrement graves.
 
@@ -823,11 +852,11 @@ Il y a investigation secrète lorsque des membres d’un corps de police ou des 
 
 Le juge d’instruction peut ordonner une investigation secrète aux conditions suivantes:
 
-- a.[^99] des soupçons laissent présumer qu’une des infractions visées aux articles du CPM[^100] énumérés ci-après a été commise: art. 86, 86*a*, 87, 89, al. 1, 91, 93, ch. 2, 102, 106, al. 1 et 2, 108 à 114*a*, 115 à 117, 121, 130, 131, ch. 1 à 4, 132, 134, al. 3, 135, al. 1 et 4, 137*a*, 137*b*, 141, 142, 151*a* à 151*d*, 153 à 155, 156, 160, al. 1 et 2, 161, ch. 1, 162, al. 1 et 3, 165, ch. 1, par. 1 et 3, 166, ch. 1, par. 1 à 4, 167, 168, ch. 1, 169, al. 1, 169*a*, ch. 1 et 2, 171*b*, 172, ch. 1, et 177;
+- a.[^100] des soupçons laissent présumer qu’une des infractions visées aux articles du CPM[^101] énumérés ci-après a été commise: art. 86, 86*a*, 87, 89, al. 1, 91, 93, ch. 2, 102, 106, al. 1 et 2, 108 à 114*a*, 115 à 117, 121, 130, 131, ch. 1 à 4, 132, 134, al. 3, 135, al. 1 et 4, 137*a*, 137*b*, 141, 142, 151*a* à 151*d*, 153 à 155, 156, 160, al. 1 et 2, 161, ch. 1, 162, al. 1 et 3, 165, ch. 1, par. 1 et 3, 166, ch. 1, par. 1 à 4, 167, 168, ch. 1, 169, al. 1, 169*a*, ch. 1 et 2, 171*b*, 172, ch. 1, et 177;
 - b. cette mesure se justifie au regard de la gravité de l’infraction;
 - c. les autres actes d’instruction accomplis jusqu’alors n’ont pas abouti ou les recherches, à défaut de l’investigation secrète, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
 
-<sup>2</sup> Lorsque le jugement d’une infraction relevant d’une juridiction civile est délégué à une juridiction militaire, une investigation secrète peut également être ordonnée aux fins de poursuivre les infractions énumérées à l’art. 286, al. 2, CPP[^101].
+<sup>2</sup> Lorsque le jugement d’une infraction relevant d’une juridiction civile est délégué à une juridiction militaire, une investigation secrète peut également être ordonnée aux fins de poursuivre les infractions énumérées à l’art. 286, al. 2, CPP[^102].
 
 ###### Art. 73b Qualités requises de l’agent infiltré
 
@@ -844,9 +873,9 @@ Peut être désigné comme agent infiltré:
 
 ###### Art. 73c Identité d’emprunt et garantie de l’anonymat
 
-<sup>1</sup> La police dote l’agent infiltré d’une identité d’emprunt.[^102]
+<sup>1</sup> La police dote l’agent infiltré d’une identité d’emprunt.[^103]
 
-<sup>2</sup> Le juge d’instruction peut garantir à l’agent infiltré que son identité véritable ne sera pas dévoilée, même lors d’une procédure devant un tribunal au cours de laquelle il comparaît à titre de personne appelée à donner des renseignements ou de témoin.[^103]
+<sup>2</sup> Le juge d’instruction peut garantir à l’agent infiltré que son identité véritable ne sera pas dévoilée, même lors d’une procédure devant un tribunal au cours de laquelle il comparaît à titre de personne appelée à donner des renseignements ou de témoin.[^104]
 
 <sup>3</sup> Si l’agent infiltré s’est rendu coupable d’une infraction dans le cadre de sa mission, le président du Tribunal militaire de cassation décide quelle identité sera retenue dans la procédure pénale.
 
@@ -910,7 +939,7 @@ La personne de contact a notamment les tâches suivantes:
 
 ###### Art. 73i Interventions lors de la poursuite de délits en matière de stupéfiants
 
-L’agent infiltré qui agit dans le cadre d’une investigation secrète dûment autorisée n’est pas punissable en vertu des art. 19 et 20 à 22 de la loi du 3 octobre 1951 sur les stupéfiants[^104].
+L’agent infiltré qui agit dans le cadre d’une investigation secrète dûment autorisée n’est pas punissable en vertu des art. 19 et 20 à 22 de la loi du 3 octobre 1951 sur les stupéfiants[^105].
 
 ###### Art. 73j Montants nécessaires à la conclusion d’un marché fictif
 
@@ -955,7 +984,7 @@ Avec l’accord du président du Tribunal militaire de cassation, il est possibl
 
 Les personnes qui ont fait l’objet d’une investigation secrète peuvent interjeter recours devant le Tribunal militaire de cassation dans les dix jours à compter de la réception de la communication, pour illégalité de la mesure ou violation du principe de la proportionnalité.
 
-### Section 10c[^105] Recherches secrètes
+### Section 10c[^106] Recherches secrètes
 
 ###### Art. 73o Définition
 
@@ -996,7 +1025,7 @@ L’autorité qui a ordonné les recherches secrètes y met fin immédiatement d
 
 <sup>4</sup> Les art. 73*m*, al. 1, et 73*n* s’appliquent par analogie à la communication adressée à la personne visée et au recours.
 
-### Section 10d[^106] Analyse de l’ADN
+### Section 10d[^107] Analyse de l’ADN
 
 ###### Art. 73s Profil d’ADN. Conditions en général
 
@@ -1009,7 +1038,7 @@ Afin d’élucider un crime ou un délit, le prélèvement d’un échantillon e
 - c. des personnes décédées;
 - d. le matériel biologique ayant un rapport avec l’infraction.
 
-<sup>2</sup> Si seul le profil d’ADN du chromosome Y peut être établi à partir du matériel biologique ayant un rapport avec l’infraction, le juge d’instruction peut, afin d’élucider un crime, ordonner la comparaison de ce profil dans le système d’information visé à l’art. 10 de la loi du 20 juin 2003 sur les profils d’ADN[^107].
+<sup>2</sup> Si seul le profil d’ADN du chromosome Y peut être établi à partir du matériel biologique ayant un rapport avec l’infraction, le juge d’instruction peut, afin d’élucider un crime, ordonner la comparaison de ce profil dans le système d’information visé à l’art. 10 de la loi du 20 juin 2003 sur les profils d’ADN[^108].
 
 ###### Art. 73t Prélèvement d’échantillons lors d’enquêtes de grande envergure
 
@@ -1031,19 +1060,19 @@ Le prélèvement invasif d’échantillons doit être exécuté par un médecin 
 
 ###### Art. 73w Recherche en parentèle
 
-Afin d’élucider un des crimes visés aux art. 108 à 114*b*, 115 à 117, 121, 132, 137*a*, ch. 2 à 4, 151*b*, 151*c* et 153 à 156 CPM[^108], une recherche en parentèle au sens de l’art. 2*a* de la loi du 20 juin 2003 sur les profils d’ADN[^109] peut être ordonnée si les mesures prises jusqu’alors dans le cadre de l’instruction sont restées sans succès ou si les recherches n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
+Afin d’élucider un des crimes visés aux art. 108 à 114*b*, 115 à 117, 121, 132, 137*a*, ch. 2 à 4, 151*b*, 151*c* et 153 à 156 CPM[^109], une recherche en parentèle au sens de l’art. 2*a* de la loi du 20 juin 2003 sur les profils d’ADN[^110] peut être ordonnée si les mesures prises jusqu’alors dans le cadre de l’instruction sont restées sans succès ou si les recherches n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
 
 ###### Art. 73x Phénotypage
 
-Un phénotypage au sens de l’art. 2*b* de la loi du 20 juin 2003 sur les profils d’ADN[^110] peut être ordonné afin d’élucider un des crimes visés aux art. 108 à 114*b,* 115 à 117, 121, 132, 137*a*, ch. 2 à 4, 151*b*, 151*c* et 153 à 156 CPM[^111].
+Un phénotypage au sens de l’art. 2*b* de la loi du 20 juin 2003 sur les profils d’ADN[^111] peut être ordonné afin d’élucider un des crimes visés aux art. 108 à 114*b,* 115 à 117, 121, 132, 137*a*, ch. 2 à 4, 151*b*, 151*c* et 153 à 156 CPM[^112].
 
 ###### Art. 73y Applicabilité de la loi sur les profils d’ADN
 
-Au surplus, la loi du 20 juin 2003 sur les profils d’ADN[^112] est applicable.
+Au surplus, la loi du 20 juin 2003 sur les profils d’ADN[^113] est applicable.
 
-### Section 11[^113] Témoins et personnes appelées à donner des renseignements[^114]
+### Section 11[^114] Témoins et personnes appelées à donner des renseignements[^115]
 
-###### Art. 74[^115] Obligation de témoigner
+###### Art. 74[^116] Obligation de témoigner
 
 Quiconque est assigné comme témoin est tenu de comparaître devant le juge et, sous réserve des dispositions suivantes, de témoigner.
 
@@ -1051,10 +1080,10 @@ Quiconque est assigné comme témoin est tenu de comparaître devant le juge et,
 
 Ont le droit de refuser de témoigner:
 
-- a.[^116] le conjoint de l’inculpé ou du suspect, même divorcé, son partenaire enregistré, même si le partenariat est dissous, ou la personne menant de fait une vie de couple avec l’inculpé ou le suspect;
-- [tab] a<sup>bis</sup>.[^117] les parents et alliés de l’inculpé ou du suspect en ligne directe, ses frères et sœurs, ses beaux-frères et belles-sœurs, les enfants placés chez lui, les enfants d’un autre lit, ses parents nourriciers, ses parâtre et marâtre, ainsi que ses demi-frères et demi-sœurs;
-- b.[^118] les ecclésiastiques, avocats, défenseurs, notaires, conseils en brevet, médecins, dentistes, chiropraticiens, pharmaciens, psychologues, ainsi que leurs auxiliaires, sur des secrets à eux confiés en raison de leur profession ou dont ils ont eu connaissance dans l’exercice de leur activité; s’ils ont été déliés du secret par l’intéressé, ils doivent témoigner, sauf si l’intérêt au secret l’emporte;
-- c.[^119] les personnes qui allèguent d’une manière digne de foi que leurs réponses les exposeraient ou exposeraient l’un de leurs proches au sens des let. a ou a<sup>bis</sup> à des poursuites pénales ou à un grave préjudice, en particulier dans leur honneur et leur patrimoine; les personnes auxquelles l’anonymat a été garanti selon les art. 98*b* à 98*d* ne peuvent toutefois invoquer le risque d’être identifiées pour refuser de témoigner.
+- a.[^117] le conjoint de l’inculpé ou du suspect, même divorcé, son partenaire enregistré, même si le partenariat est dissous, ou la personne menant de fait une vie de couple avec l’inculpé ou le suspect;
+- [tab] a<sup>bis</sup>.[^118] les parents et alliés de l’inculpé ou du suspect en ligne directe, ses frères et sœurs, ses beaux-frères et belles-sœurs, les enfants placés chez lui, les enfants d’un autre lit, ses parents nourriciers, ses parâtre et marâtre, ainsi que ses demi-frères et demi-sœurs;
+- b.[^119] les ecclésiastiques, avocats, défenseurs, notaires, conseils en brevet, médecins, dentistes, chiropraticiens, pharmaciens, psychologues, ainsi que leurs auxiliaires, sur des secrets à eux confiés en raison de leur profession ou dont ils ont eu connaissance dans l’exercice de leur activité; s’ils ont été déliés du secret par l’intéressé, ils doivent témoigner, sauf si l’intérêt au secret l’emporte;
+- c.[^120] les personnes qui allèguent d’une manière digne de foi que leurs réponses les exposeraient ou exposeraient l’un de leurs proches au sens des let. a ou a<sup>bis</sup> à des poursuites pénales ou à un grave préjudice, en particulier dans leur honneur et leur patrimoine; les personnes auxquelles l’anonymat a été garanti selon les art. 98*b* à 98*d* ne peuvent toutefois invoquer le risque d’être identifiées pour refuser de témoigner.
 
 ###### Art. 76 Avis au témoin
 
@@ -1064,9 +1093,9 @@ Ont le droit de refuser de témoigner:
 
 ###### Art. 77 Secret de service et secret de fonction
 
-<sup>1</sup> Si un témoin doit être entendu sur des faits qui relèvent du secret de service (art. 77 CPM[^120]), le juge doit auparavant le faire délier de son devoir de garder le secret par l’office compétent.
+<sup>1</sup> Si un témoin doit être entendu sur des faits qui relèvent du secret de service (art. 77 CPM[^121]), le juge doit auparavant le faire délier de son devoir de garder le secret par l’office compétent.
 
-<sup>2</sup> Les fonctionnaires et leurs auxiliaires ne peuvent être entendus comme témoins sur un secret de fonction (art. 320 CP[^121]) ou astreints à produire des documents officiels qu’avec le consentement de l’autorité supérieure. Au surplus, les prescriptions du droit administratif fédéral et cantonal sont applicables.[^122]
+<sup>2</sup> Les fonctionnaires et leurs auxiliaires ne peuvent être entendus comme témoins sur un secret de fonction (art. 320 CP[^122]) ou astreints à produire des documents officiels qu’avec le consentement de l’autorité supérieure. Au surplus, les prescriptions du droit administratif fédéral et cantonal sont applicables.[^123]
 
 ###### Art. 78 Citation
 
@@ -1092,7 +1121,7 @@ Les circonstances personnelles touchant le témoin, notamment ses rapports avec 
 
 ###### Art. 82 Refus illicite de témoigner
 
-<sup>1</sup> Le témoin qui, sans motif légal, se refuse à une déposition ou s’y soustrait peut être puni d’une amende d’ordre de 500 francs au plus. En cas de refus prolongé, le juge le menace de la peine prévue à l’art. 292 CP[^123] en cas d’insoumission à une décision de l’autorité.[^124]
+<sup>1</sup> Le témoin qui, sans motif légal, se refuse à une déposition ou s’y soustrait peut être puni d’une amende d’ordre de 500 francs au plus. En cas de refus prolongé, le juge le menace de la peine prévue à l’art. 292 CP[^124] en cas d’insoumission à une décision de l’autorité.[^125]
 
 <sup>2</sup> Le témoin qui, malgré cette menace, persiste dans son refus est dénoncé à l’autorité pénale ordinaire.
 
@@ -1121,29 +1150,29 @@ Sont entendues en qualité de tiers appelés à fournir des renseignements et no
 
 <sup>5</sup> Ils peuvent être indemnisés pour perte de temps et frais de voyage selon les prescriptions édictées par le Conseil fédéral.
 
-### Section 11a Lésé[^125]
+### Section 11a Lésé[^126]
 
-###### Art. 84a[^126]
+###### Art. 84a[^127]
 
 <sup>1</sup> On entend par lésé toute personne dont les droits ont été touchés directement par une infraction.
 
 <sup>2</sup> Sont toujours considérées comme des lésés les personnes qui ont qualité pour déposer plainte pénale.
 
-### Section 11b Victime et proches[^127]
+### Section 11b Victime et proches[^128]
 
-###### Art. 84a<sup>bis</sup>[^128] Définitions
+###### Art. 84a<sup>bis</sup>[^129] Définitions
 
 <sup>1</sup> On entend par victime le lésé qui a subi, du fait d’une infraction, une atteinte directe à son intégrité physique, sexuelle ou psychique.
 
 <sup>2</sup> On entend par proches de la victime son conjoint, ses enfants, ses père et mère, et les autres personnes ayant avec elle des liens analogues.
 
-###### Art. 84a<sup>ter</sup>[^129] Principes
+###### Art. 84a<sup>ter</sup>[^130] Principes
 
-<sup>1</sup> L’aide aux victimes d’infractions est régie par la loi du 23 mars 2007 sur l’aide aux victimes (LAVI)[^130], dans la mesure où les dispositions de procédure particulières prévues par la présente loi ne sont pas applicables.
+<sup>1</sup> L’aide aux victimes d’infractions est régie par la loi du 23 mars 2007 sur l’aide aux victimes ((LAVI)[^131], dans la mesure où les dispositions de procédure particulières prévues par la présente loi ne sont pas applicables.
 
 <sup>2</sup> Lorsque les proches de la victime se portent partie civile contre les prévenus, ils jouissent des mêmes droits que la victime.
 
-###### Art. 84b[^131] Information de la victime et annonce des cas
+###### Art. 84b[^132] Information de la victime et annonce des cas
 
 <sup>1</sup> Lors de la première audition, l’autorité informe de manière détaillée la victime de ses droits et de ses devoirs dans le cadre de la procédure pénale.
 
@@ -1154,7 +1183,7 @@ Elle fournit par la même occasion à la victime des informations sur:
 - a. les adresses et les tâches des centres de consultation;
 - b. la possibilité de solliciter diverses prestations relevant de l’aide aux victimes;
 - c. le délai pour introduire une demande d’indemnisation ou de réparation morale;
-- d. le droit prévu à l’art. 92*a* CP[^132] de demander à être informée sur les décisions et les faits se rapportant à l’exécution d’une peine ou d’une mesure par la personne condamnée.
+- d. le droit prévu à l’art. 92*a* CP[^133] de demander à être informée sur les décisions et les faits se rapportant à l’exécution d’une peine ou d’une mesure par la personne condamnée.
 
 <sup>3</sup> L’autorité communique les nom et adresse de la victime à un centre de consultation pour autant que celle-ci y consente.
 
@@ -1168,7 +1197,7 @@ Elle fournit par la même occasion à la victime des informations sur:
 
 <sup>3</sup> Les autorités évitent de mettre en présence le prévenu et la victime lorsque celle-ci le demande. Dans ce cas, elles tiennent compte d’une autre manière du droit du prévenu d’être entendu. Toutefois, lorsque ce droit ne peut être garanti autrement ou qu’un intérêt prépondérant de la poursuite pénale l’exige de manière impérieuse, la confrontation peut être ordonnée.
 
-###### Art. 84d[^133] Victime d’infraction contre l’intégrité sexuelle
+###### Art. 84d[^134] Victime d’infraction contre l’intégrité sexuelle
 
 La victime d’une infraction contre l’intégrité sexuelle peut exiger:
 
@@ -1177,7 +1206,7 @@ La victime d’une infraction contre l’intégrité sexuelle peut exiger:
 - c. qu’une éventuelle traduction de l’interrogatoire soit faite par une personne du même sexe, si cela est possible sans retarder indûment la procédure;
 - d. qu’une confrontation ne soit ordonnée contre sa volonté que si le droit du prévenu d’être entendu ne peut être garanti autrement.
 
-###### Art. 84e[^134] Assistance et refus de déposer
+###### Art. 84e[^135] Assistance et refus de déposer
 
 <sup>1</sup> Lorsque la victime est entendue en qualité de témoin ou de personne appelée à donner des renseignements, elle peut se faire accompagner par une personne de confiance.
 
@@ -1185,11 +1214,11 @@ La victime d’une infraction contre l’intégrité sexuelle peut exiger:
 
 <sup>3</sup> La victime peut refuser de répondre aux questions qui ont trait à sa sphère intime.
 
-###### Art. 84f[^135]
+###### Art. 84f[^136]
 
-###### Art. 84g[^136] Prétentions civiles
+###### Art. 84g[^137] Prétentions civiles
 
-<sup>1</sup> La responsabilité de la Confédération pour le dommage subi est régie, selon le cas, par l’art. 135 de la loi du 3 février 1995 sur l’armée[^137], ou par l’art. 3 de la loi fédérale du 14 mars 1958 sur la responsabilité[^138].
+<sup>1</sup> La responsabilité de la Confédération pour le dommage subi est régie, selon le cas, par l’art. 135 de la loi du 3 février 1995 sur l’armée[^138], ou par l’art. 3 de la loi fédérale du 14 mars 1958 sur la responsabilité[^139].
 
 <sup>2</sup> Si la victime n’a pas qualité pour faire valoir ses prétentions civiles devant les tribunaux militaires selon l’art. 163 ou si elle y renonce, il y a lieu, à sa demande, de l’inviter à participer aux débats. Elle a le droit de ne pas être présente, à condition qu’elle ne soit pas citée en qualité de témoin ou de personne appelée à donner des renseignements. En pareil cas, elle ne bénéficie que d’un droit à l’information.
 
@@ -1212,7 +1241,7 @@ S’il est à prévoir que l’audition ou la confrontation pourrait entraîner 
 - e. les parties exercent leurs droits par l’intermédiaire de la personne chargée de l’audition;
 - f. l’enquêteur et le spécialiste consignent leurs observations dans un rapport.
 
-###### Art. 84i[^139] Classement de la procédure pénale
+###### Art. 84i[^140] Classement de la procédure pénale
 
 <sup>1</sup>
 
@@ -1223,7 +1252,7 @@ L’autorité compétente peut, à titre exceptionnel, classer la procédure aux
 
 <sup>2</sup> Lorsqu’elle classe la procédure, l’autorité compétente veille à ce qu’au besoin, des mesures de protection de l’enfant soient ordonnées.
 
-### Section 11c[^140] Partie plaignante
+### Section 11c[^141] Partie plaignante
 
 ###### Art. 84j Définition, conditions et droits de procédure
 
@@ -1256,7 +1285,7 @@ Dans la déclaration, le lésé peut, cumulativement ou alternativement:
 
 ###### Art. 84m Transmission des droits
 
-<sup>1</sup> Si le lésé décède sans avoir renoncé à ses droits de procédure, ceux-ci passent à ses proches au sens de l’art. 110, al. 1, CP[^141], dans l’ordre de succession.
+<sup>1</sup> Si le lésé décède sans avoir renoncé à ses droits de procédure, ceux-ci passent à ses proches au sens de l’art. 110, al. 1, CP[^142], dans l’ordre de succession.
 
 <sup>2</sup> La personne qui est subrogée de par la loi aux droits du lésé n’est habilitée qu’à introduire une action civile et ne peut se prévaloir que des droits de procédure qui se rapportent directement aux conclusions civiles.
 
@@ -1272,7 +1301,7 @@ Dans la déclaration, le lésé peut, cumulativement ou alternativement:
 
 La partie plaignante ne peut pas interjeter recours sur la question de la peine ou de la mesure prononcée.
 
-### Section 11d[^142] Tiers touché par une confiscation
+### Section 11d[^143] Tiers touché par une confiscation
 
 ###### Art. 84p
 
@@ -1288,7 +1317,7 @@ Le tiers touché par une confiscation jouit des droits de procédure d’une par
 
 ###### Art. 86 Devoir de discrétion
 
-Les experts sont soumis au secret de fonction au sens de l’art. 320 CP[^143].
+Les experts sont soumis au secret de fonction au sens de l’art. 320 CP[^144].
 
 ###### Art. 87 Désignation
 
@@ -1340,7 +1369,7 @@ Les experts ont droit à une indemnité selon les prescriptions édictées par l
 
 ###### Art. 96 Devoir de discrétion
 
-Les interprètes et les traducteurs sont soumis au secret de fonction au sens de l’art. 320 CP[^144].
+Les interprètes et les traducteurs sont soumis au secret de fonction au sens de l’art. 320 CP[^145].
 
 ###### Art. 97 Conséquences pénales d’une fausse traduction
 
@@ -1350,9 +1379,9 @@ Les interprètes et traducteurs sont instruits des conséquences pénales d’un
 
 Les dispositions sur la récusation des membres du tribunal s’appliquent par analogie aux interprètes et aux traducteurs.
 
-### Section 14a[^145] Protection des participants à la procédure
+### Section 14a[^146] Protection des participants à la procédure
 
-###### Art. 98a[^146] Principe
+###### Art. 98a[^147] Principe
 
 S’il y a lieu de craindre qu’un témoin, un tiers appelé à fournir des renseignements, un inculpé, un expert, un interprète ou un traducteur (participant à la procédure) puisse, en raison de sa participation à la procédure, mettre en danger sa propre personne ou un de ses proches au sens de l’art. 75, let. a ou a<sup>bis</sup>, le juge d’instruction ou le président du tribunal prend les mesures de protection nécessaires.
 
@@ -1360,8 +1389,8 @@ S’il y a lieu de craindre qu’un témoin, un tiers appelé à fournir des ren
 
 L’anonymat peut être garanti d’office ou sur demande à un témoin ou à un tiers appelé à fournir des renseignements afin qu’il ne puisse être identifié par les personnes pouvant l’exposer à un préjudice:
 
-- a.[^147] si la procédure porte sur une infraction passible d’une peine privative de liberté de plus de cinq ans, et
-- b.[^148] s’il paraît vraisemblable que le témoin ou le tiers appelé à fournir des renseignements puisse, en raison des dépositions, exposer lui-même ou un de ses proches selon l’art. 75, let. a ou a<sup>bis</sup>, à un danger sérieux d’atteinte grave à l’un de ses biens juridiquement protégés.
+- a.[^148] si la procédure porte sur une infraction passible d’une peine privative de liberté de plus de cinq ans, et
+- b.[^149] s’il paraît vraisemblable que le témoin ou le tiers appelé à fournir des renseignements puisse, en raison des dépositions, exposer lui-même ou un de ses proches selon l’art. 75, let. a ou a<sup>bis</sup>, à un danger sérieux d’atteinte grave à l’un de ses biens juridiquement protégés.
 
 ###### Art. 98c 2. Procédure
 
@@ -1397,9 +1426,9 @@ Pour garantir l’anonymat, le juge d’instruction ou le président du tribunal
 
 ###### Art. 99 Admission; devoir d’accepter
 
-<sup>1</sup> Sont admis comme défenseurs les citoyens suisses titulaires d’un brevet d’avocat cantonal et inscrits à un registre cantonal des avocats.[^149]
+<sup>1</sup> Sont admis comme défenseurs les citoyens suisses titulaires d’un brevet d’avocat cantonal et inscrits à un registre cantonal des avocats.[^150]
 
-<sup>2</sup> Tout militaire qui appartient à un corps de troupe ou à une formation qui relève de la juridiction du tribunal est tenu, à la demande du président du tribunal, d’assumer une défense d’office s’il est titulaire d’un brevet d’avocat cantonal et qu’il est inscrit à un registre cantonal des avocats.[^150]
+<sup>2</sup> Tout militaire qui appartient à un corps de troupe ou à une formation qui relève de la juridiction du tribunal est tenu, à la demande du président du tribunal, d’assumer une défense d’office s’il est titulaire d’un brevet d’avocat cantonal et qu’il est inscrit à un registre cantonal des avocats.[^151]
 
 <sup>3</sup> Les tribunaux militaires établissent chaque année une liste des défenseurs d’office.
 
@@ -1428,7 +1457,7 @@ Lorsque l’infraction a été commise pendant le service, sont compétents pour
   dans les services de la troupe:
   - 1. pour les formations rattachées à un bataillon: le commandant du bataillon;
   - 2. pour les formations inférieures accomplissant leur service indépendamment: leur commandant;
-  - 3. pour les autres cas: le commandant de la troupe ou de l’état-major.[^151]
+  - 3. pour les autres cas: le commandant de la troupe ou de l’état-major.[^152]
 
 <sup>2</sup> Lorsqu’à la suite d’une enquête en complément de preuves, le commandant n’ordonne pas une enquête ordinaire, alors qu’il s’agit d’une infraction à poursuivre judiciairement de l’avis du juge d’instruction, celui-ci soumet le cas à l’auditeur en chef. L’auditeur en chef décide définitivement.
 
@@ -1443,7 +1472,7 @@ Lorsque les conditions d’une enquête ordinaire ne sont pas réunies, une enqu
 - a. si les preuves doivent être recueillies ou complétées, en particulier si l’auteur est inconnu et si l’affaire est confuse ou compliquée;
 - b. en cas d’incertitude entre la liquidation disciplinaire et la liquidation par un tribunal militaire.
 
-<sup>2</sup> En cas de mort ou de lésions corporelles graves de militaires ou de civils ainsi que de graves dommages à la propriété, une enquête en complément de preuves est ordonnée même si aucune infraction n’a été commise.[^152]
+<sup>2</sup> En cas de mort ou de lésions corporelles graves de militaires ou de civils ainsi que de graves dommages à la propriété, une enquête en complément de preuves est ordonnée même si aucune infraction n’a été commise.[^153]
 
 ###### Art. 103 Conditions et but de l’enquête ordinaire
 
@@ -1463,7 +1492,7 @@ Le juge d’instruction dresse un rapport sur les faits constatés ainsi que sur
 - b. de régler l’affaire disciplinairement;
 - c. de ne donner aucune suite à l’affaire.
 
-<sup>3</sup> Avant la clôture de l’enquête en complément de preuves, il est accordé au lésé la possibilité de demander le jugement par un tribunal. Il en va de même si la procédure n’est pas engagée. S’il demande qu’un tribunal statue, le juge d’instruction requiert l’ouverture d’une enquête ordinaire. Si sa requête est rejetée, il soumet le cas à l’auditeur en chef pour décision au sens de l’art. 101, al. 2.[^153]
+<sup>3</sup> Avant la clôture de l’enquête en complément de preuves, il est accordé au lésé la possibilité de demander le jugement par un tribunal. Il en va de même si la procédure n’est pas engagée. S’il demande qu’un tribunal statue, le juge d’instruction requiert l’ouverture d’une enquête ordinaire. Si sa requête est rejetée, il soumet le cas à l’auditeur en chef pour décision au sens de l’art. 101, al. 2.[^154]
 
 ###### Art. 105 Ordonnance d’enquête
 
@@ -1473,7 +1502,7 @@ Le juge d’instruction dresse un rapport sur les faits constatés ainsi que sur
 
 <sup>3</sup> En cas de doute sur la compétence, le juge d’instruction ne prend que les mesures urgentes et transmet le dossier à l’auditeur en chef.
 
-###### Art. 106 et 107[^154]
+###### Art. 106 et 107[^155]
 
 ###### Art. 108 Conduite de l’enquête
 
@@ -1501,17 +1530,17 @@ Le juge d’instruction dresse un rapport sur les faits constatés ainsi que sur
 
 S’il le faut, le juge d’instruction étend d’office l’enquête ordinaire à des personnes et à des faits qui ne sont pas mentionnés dans l’ordonnance d’enquête. Les personnes concernées doivent en être informées.
 
-###### Art. 112[^155] Clôture de l’enquête ordinaire
+###### Art. 112[^156] Clôture de l’enquête ordinaire
 
 Lorsque le juge d’instruction a clôturé l’enquête ordinaire, il transmet le dossier à l’auditeur pour que celui-ci dresse l’acte d’accusation, ordonne le non-lieu ou rende une ordonnance de condamnation. L’inculpé et le lésé sont informés de la clôture de l’enquête.
 
-###### Art. 113[^156] Complément de l’enquête ordinaire
+###### Art. 113[^157] Complément de l’enquête ordinaire
 
 L’auditeur, l’inculpé et le lésé peuvent requérir un complément de l’enquête ordinaire, dans un délai approprié que leur impartit le juge d’instruction.
 
 ###### Art. 114 Acte d’accusation; ordonnance de condamnation
 
-<sup>1</sup> Lorsque l’enquête ordinaire a fourni des indices suffisants d’un crime ou d’un délit, l’auditeur dresse sans retard un acte d’accusation. Il envoie celui-ci au président du tribunal militaire, avec le dossier, et une copie de l’acte d’accusation à l’accusé et à la partie plaignante. La victime qui ne s’est pas constituée partie plaignante peut demander de recevoir une copie de l’acte d’accusation.[^157]
+<sup>1</sup> Lorsque l’enquête ordinaire a fourni des indices suffisants d’un crime ou d’un délit, l’auditeur dresse sans retard un acte d’accusation. Il envoie celui-ci au président du tribunal militaire, avec le dossier, et une copie de l’acte d’accusation à l’accusé et à la partie plaignante. La victime qui ne s’est pas constituée partie plaignante peut demander de recevoir une copie de l’acte d’accusation.[^158]
 
 <sup>2</sup> Lorsque l’auditeur estime que les conditions sont réunies, il rend une ordonnance de condamnation conformément à l’art. 119.
 
@@ -1525,15 +1554,15 @@ L’acte d’accusation contient:
 - d. l’indication des moyens de preuve;
 - e. le cas échéant, les demandes de récusation formulées par l’auditeur.
 
-###### Art. 116[^158] Non-lieu et sanction disciplinaire
+###### Art. 116[^159] Non-lieu et sanction disciplinaire
 
 <sup>1</sup> Lorsque la poursuite pénale doit cesser, l’auditeur rend une ordonnance de non-lieu.
 
-<sup>2</sup> Si l’auditeur admet que l’infraction est de peu de gravité, s’agissant d’un acte pour lequel le CPM[^159] prévoit cette éventualité, ou qu’il estime que l’acte commis constitue une simple faute disciplinaire, il rend une ordonnance de non-lieu et inflige une sanction disciplinaire.[^160]
+<sup>2</sup> Si l’auditeur admet que l’infraction est de peu de gravité, s’agissant d’un acte pour lequel le CPM[^160] prévoit cette éventualité, ou qu’il estime que l’acte commis constitue une simple faute disciplinaire, il rend une ordonnance de non-lieu et inflige une sanction disciplinaire.[^161]
 
 <sup>3</sup> L’auditeur peut prononcer toutes les sanctions disciplinaires. L’art. 183, al. 2, CPM est réservé pour les personnes faisant partie du corps des gardes-frontière; le cas échéant, l’affaire est transmise à l’autorité compétente pour l’ouverture d’une procédure disciplinaire.
 
-<sup>4</sup> L’ordonnance de non-lieu, sommairement motivée, est communiquée par écrit aux personnes et aux autorités qui peuvent recourir. La victime qui ne s’est pas constituée partie plaignante peut recevoir, à sa demande, une copie de l’ordonnance de non-lieu.[^161]
+<sup>4</sup> L’ordonnance de non-lieu, sommairement motivée, est communiquée par écrit aux personnes et aux autorités qui peuvent recourir. La victime qui ne s’est pas constituée partie plaignante peut recevoir, à sa demande, une copie de l’ordonnance de non-lieu.[^162]
 
 <sup>4bis</sup>
 
@@ -1541,13 +1570,13 @@ Si elle ne peut être dûment notifiée, l’ordonnance de non-lieu est réputé
 
 - a. lorsque le lieu de séjour du destinataire est inconnu et n’a pas pu être déterminé en dépit des recherches qui peuvent raisonnablement être exigées;
 - b. lorsqu’une notification est impossible ou ne serait possible que moyennant des démarches disproportionnées;
-- c. lorsqu’un destinataire n’a pas désigné de domicile de notification en Suisse, alors qu’il a son domicile ou sa résidence habituelle à l’étranger.[^162]
+- c. lorsqu’un destinataire n’a pas désigné de domicile de notification en Suisse, alors qu’il a son domicile ou sa résidence habituelle à l’étranger.[^163]
 
 <sup>5</sup> Dès que l’ordonnance de non-lieu est définitive, l’auditeur transmet le dossier à l’Office de l’auditeur en chef pour archivage. Cet office se charge de l’exécution de l’éventuelle peine disciplinaire prononcée.
 
 ###### Art. 117 Frais et indemnité
 
-<sup>1</sup> Les frais de l’enquête clôturée par un non-lieu sont supportés par la Confédération. L’auditeur peut mettre une partie des frais de l’enquête à la charge de la personne punie disciplinairement.[^163]
+<sup>1</sup> Les frais de l’enquête clôturée par un non-lieu sont supportés par la Confédération. L’auditeur peut mettre une partie des frais de l’enquête à la charge de la personne punie disciplinairement.[^164]
 
 <sup>2</sup> Les frais peuvent être mis en tout ou en partie à la charge de l’inculpé qui, par un comportement répréhensible, a occasionné ou compliqué l’enquête.
 
@@ -1559,15 +1588,15 @@ Si l’inculpé mis au bénéfice d’un non-lieu n’a pas, par un comportement
 - b. une indemnité équitable à titre de réparation morale lorsque ses intérêts personnels ont été gravement lésés;
 - c. une indemnité équitable pour ses frais d’avocat.
 
-<sup>4</sup> L’ordonnance de non-lieu contient la décision sur les frais et l’indemnité et, le cas échéant, sur la levée des mesures de contrainte en vigueur et sur la confiscation d’objets et de valeurs patrimoniales.[^164]
+<sup>4</sup> L’ordonnance de non-lieu contient la décision sur les frais et l’indemnité et, le cas échéant, sur la levée des mesures de contrainte en vigueur et sur la confiscation d’objets et de valeurs patrimoniales.[^165]
 
-###### Art. 118[^165] Recours et recours disciplinaire au tribunal[^166]
+###### Art. 118[^166] Recours et recours disciplinaire au tribunal[^167]
 
-<sup>1</sup> Le prévenu, la partie plaignante, l’auditeur en chef et le tiers touché par la confiscation peuvent recourir au tribunal militaire contre les ordonnances de non-lieu et les décisions fixant une indemnité. Les art. 197 et 199 sont applicables par analogie.[^167]
+<sup>1</sup> Le prévenu, la partie plaignante, l’auditeur en chef et le tiers touché par la confiscation peuvent recourir au tribunal militaire contre les ordonnances de non-lieu et les décisions fixant une indemnité. Les art. 197 et 199 sont applicables par analogie.[^168]
 
-<sup>2</sup> …[^168]
+<sup>2</sup> …[^169]
 
-<sup>3</sup> Contre la sanction disciplinaire infligée par l’auditeur, la personne punie peut interjeter auprès de la section du tribunal militaire d’appel compétent un recours disciplinaire au sens des art. 209 à 213 CPM[^169].[^170]
+<sup>3</sup> Contre la sanction disciplinaire infligée par l’auditeur, la personne punie peut interjeter auprès de la section du tribunal militaire d’appel compétent un recours disciplinaire au sens des art. 209 à 213 CPM[^170].[^171]
 
 ### Section 2 Ordonnance de condamnation
 
@@ -1581,22 +1610,22 @@ L’auditeur rend une ordonnance de condamnation aux conditions suivantes:
   il estime adéquat:
   - 1. une peine privative de liberté de 30 jours au plus,
   - 2. une peine pécuniaire de 30 jours-amende au plus,
-  - 3.[^171] …
+  - 3.[^172] …
   - 4. une amende de 5000 francs au plus,
   - 5. un cumul de ces peines;
-- b. le prévenu a admis les faits ou ceux-ci sont établis.[^172]
+- b. le prévenu a admis les faits ou ceux-ci sont établis.[^173]
 
-<sup>1bis</sup> L’auditeur peut également, dans son ordonnance de condamnation, révoquer le sursis selon l’art. 40 CPM<sup>[^173]</sup> si la peine assortie du sursis ou du sursis partiel additionnée à la nouvelle peine n’excède pas les limites prévues à l’al. 1, let. a.[^174]
+<sup>1bis</sup> L’auditeur peut également, dans son ordonnance de condamnation, révoquer le sursis selon l’art. 40 CPM<sup>[^174]</sup> si la peine assortie du sursis ou du sursis partiel additionnée à la nouvelle peine n’excède pas les limites prévues à l’al. 1, let. a.[^175]
 
 <sup>2</sup>
 
-La procédure par ordonnance de condamnation est exclue dans les cas suivants:[^175]
+La procédure par ordonnance de condamnation est exclue dans les cas suivants:[^176]
 
 - a. délits contre l’honneur;
-- b.[^176] sous réserve de l’al. 1<sup>bis</sup>, il y a lieu de statuer sur une révocation (art. 40 CPM) ou sur une réintégration (art. 89 CP<sup>[^177]</sup>);
-- c.[^178] le domicile du prévenu est inconnu ou il n’a pas de domicile de notification en Suisse;
-- d.[^179] il y a lieu de statuer sur des prétentions civiles contestées;
-- e.[^180] une dégradation (art. 35 CPM), une exclusion de l’armée (art. 48 et 49 CPM), une mesure prévue aux art. 47, 50 ou 50*b* CPM ou une expulsion (art. 49*a* ou 49*a*<sup>bis</sup> CPM) entre en considération.
+- b.[^177] sous réserve de l’al. 1<sup>bis</sup>, il y a lieu de statuer sur une révocation (art. 40 CPM) ou sur une réintégration (art. 89 CP<sup>[^178]</sup>);
+- c.[^179] le domicile du prévenu est inconnu ou il n’a pas de domicile de notification en Suisse;
+- d.[^180] il y a lieu de statuer sur des prétentions civiles contestées;
+- e.[^181] une dégradation (art. 35 CPM), une exclusion de l’armée (art. 48 et 49 CPM), une mesure prévue aux art. 47, 50 ou 50*b* CPM ou une expulsion (art. 49*a* ou 49*a*<sup>bis</sup> CPM) entre en considération.
 
 ###### Art. 120 Forme et contenu
 
@@ -1608,13 +1637,13 @@ L’ordonnance de condamnation est rendue par écrit, sommairement motivée. Ell
 - d. les considérants de droit;
 - e. les circonstances qui justifient la fixation de la peine;
 - f. le dispositif;
-- f<sup>bis</sup>.[^181] la décision, brièvement motivée, sur la révocation du sursis (art. 119, al. 1<sup>bis</sup>);
+- f<sup>bis</sup>.[^182] la décision, brièvement motivée, sur la révocation du sursis (art. 119, al. 1<sup>bis</sup>);
 - g. la décision sur les frais, sur l’indemnité à allouer à l’accusé (art. 151) et, le cas échéant, sur une prétention civile reconnue;
-- g<sup>bis</sup>.[^182] la décision sur la levée des mesures de contrainte en vigueur et sur la confiscation des objets et valeurs patrimoniales;
+- g<sup>bis</sup>.[^183] la décision sur la levée des mesures de contrainte en vigueur et sur la confiscation des objets et valeurs patrimoniales;
 - h. l’avis que l’ordonnance de condamnation deviendra définitive, à moins que dans les dix jours opposition n’y soit faite par déclaration écrite adressée à l’auditeur;
 - i. la date ainsi que la signature de l’auditeur.
 
-###### Art. 121[^183] Notification
+###### Art. 121[^184] Notification
 
 <sup>1</sup> L’ordonnance de condamnation est communiquée par écrit aux personnes et aux autorités qui peuvent faire opposition. Lorsque sa notification au condamné ne peut pas avoir lieu, la procédure ordinaire est suivie.
 
@@ -1622,11 +1651,11 @@ L’ordonnance de condamnation est rendue par écrit, sommairement motivée. Ell
 
 ###### Art. 122 Opposition
 
-<sup>1</sup> Dans les dix jours qui suivent la notification, le condamné, la partie plaignante, l’auditeur en chef et le tiers touché par la confiscation peuvent faire opposition à l’ordonnance de condamnation par une déclaration écrite adressée à l’auditeur.[^184]
+<sup>1</sup> Dans les dix jours qui suivent la notification, le condamné, la partie plaignante, l’auditeur en chef et le tiers touché par la confiscation peuvent faire opposition à l’ordonnance de condamnation par une déclaration écrite adressée à l’auditeur.[^185]
 
 <sup>2</sup> Si l’opposition est faite en temps utile, la procédure ordinaire est suivie. L’ordonnance de condamnation tient lieu d’acte d’accusation.
 
-<sup>3</sup> Lorsque l’opposition ne vise que la décision sur les frais, l’indemnité ou la confiscation d’objets et de valeurs patrimoniales, elle doit contenir une proposition motivée. Le tribunal statue sans débats.[^185]
+<sup>3</sup> Lorsque l’opposition ne vise que la décision sur les frais, l’indemnité ou la confiscation d’objets et de valeurs patrimoniales, elle doit contenir une proposition motivée. Le tribunal statue sans débats.[^186]
 
 ###### Art. 123 Entrée en force, retrait de l’opposition
 
@@ -1648,7 +1677,7 @@ L’ordonnance de condamnation est rendue par écrit, sommairement motivée. Ell
 
 <sup>2</sup> La citation contient les noms des juges et du greffier.
 
-###### Art. 125a[^186] Publication officielle
+###### Art. 125a[^187] Publication officielle
 
 <sup>1</sup>
 
@@ -1716,7 +1745,7 @@ Lorsque le tribunal ne peut pas être constitué avec les juges titulaires et le
 
 Lorsque les débats doivent être renvoyés du fait de l’absence du défenseur ou d’un expert, le tribunal peut mettre à la charge du défaillant les frais résultant de ce renvoi.
 
-###### Art. 133a[^187] Participation de la partie plaignante et de tiers
+###### Art. 133a[^188] Participation de la partie plaignante et de tiers
 
 <sup>1</sup> À la demande de la partie plaignante, le président du tribunal militaire peut la dispenser de comparaître personnellement lorsque sa présence n’est pas nécessaire.
 
@@ -1740,7 +1769,7 @@ Lorsque les débats doivent être renvoyés du fait de l’absence du défenseur
 
 <sup>1</sup> Le tribunal statue ensuite sur les objections quant à sa composition ou à sa compétence matérielle, sur les requêtes tendant à faire compléter les preuves, sur les exceptions de prescription et autres questions préjudicielles dont dépend la possibilité, en fait et en droit, de continuer les débats.
 
-<sup>2</sup> Le tribunal décline d’office sa compétence lorsque la cause ne relève pas de la juridiction militaire. Les arrêts rendus par le Tribunal pénal fédéral en vertu de l’art. 223 CPM[^188] lient le tribunal et les parties.[^189]
+<sup>2</sup> Le tribunal décline d’office sa compétence lorsque la cause ne relève pas de la juridiction militaire. Les arrêts rendus par le Tribunal pénal fédéral en vertu de l’art. 223 CPM[^189] lient le tribunal et les parties.[^190]
 
 ###### Art. 137 Interrogatoire de l’accusé
 
@@ -1791,7 +1820,7 @@ L’audition des témoins, experts et coaccusés peut être remplacée par la le
 
 <sup>2</sup> Lorsque l’interruption a duré un certain temps, les débats doivent être repris dès le début, à moins que les parties n’y renoncent.
 
-###### Art. 144[^190] Plaidoiries
+###### Art. 144[^191] Plaidoiries
 
 <sup>1</sup>
 
@@ -1799,7 +1828,7 @@ Après la clôture de la procédure probatoire, les parties présentent et motiv
 
 - a. auditeur;
 - b. partie plaignante;
-- c. tiers visés par une mesure de confiscation (art. 51 à 53 CPM[^191]);
+- c. tiers visés par une mesure de confiscation (art. 51 à 53 CPM[^192]);
 - d. défenseur de l’accusé.
 
 <sup>2</sup> Les parties ont droit à une deuxième plaidoirie.
@@ -1818,7 +1847,7 @@ Après la clôture de la procédure probatoire, les parties présentent et motiv
 
 <sup>2</sup> Le jugement est rendu à la majorité simple. Il en est de même pour les décisions incidentes.
 
-<sup>3</sup> …[^192]
+<sup>3</sup> …[^193]
 
 ###### Art. 147 Objet du jugement
 
@@ -1834,9 +1863,9 @@ Le jugement doit porter sur les faits indiqués dans l’acte d’accusation. Da
 
 ###### Art. 149 Cas de peu de gravité
 
-<sup>1</sup> Si le tribunal admet que l’infraction est de peu de gravité, s’agissant d’un acte pour lequel le CPM<sup>[^193]</sup> prévoit cette éventualité, ou qu’il estime que l’acte commis constitue une simple faute disciplinaire, il acquitte l’accusé pénalement et lui inflige une sanction disciplinaire.[^194] Le tribunal peut mettre une partie des frais de l’enquête et des débats à la charge de la personne punie disciplinairement.[^195]
+<sup>1</sup> Si le tribunal admet que l’infraction est de peu de gravité, s’agissant d’un acte pour lequel le CPM<sup>[^194]</sup> prévoit cette éventualité, ou qu’il estime que l’acte commis constitue une simple faute disciplinaire, il acquitte l’accusé pénalement et lui inflige une sanction disciplinaire.[^195] Le tribunal peut mettre une partie des frais de l’enquête et des débats à la charge de la personne punie disciplinairement.[^196]
 
-<sup>2</sup> Le tribunal peut prononcer toutes les sanctions disciplinaires. L’art. 183, al. 2, CPM est réservé pour les membres du corps des gardes-frontière; le cas échéant, l’affaire est transmise à l’autorité compétente pour l’ouverture d’une procédure disciplinaire.[^196]
+<sup>2</sup> Le tribunal peut prononcer toutes les sanctions disciplinaires. L’art. 183, al. 2, CPM est réservé pour les membres du corps des gardes-frontière; le cas échéant, l’affaire est transmise à l’autorité compétente pour l’ouverture d’une procédure disciplinaire.[^197]
 
 <sup>3</sup> L’accusé que le tribunal a condamné, auquel il a infligé une sanction disciplinaire ou qu’il a acquitté n’encourt plus de sanction disciplinaire en raison des mêmes faits.
 
@@ -1852,11 +1881,11 @@ Le tribunal peut ordonner l’arrestation immédiate du condamné ou de l’accu
 
 <sup>3</sup> Les frais peuvent être mis en tout ou en partie à la charge de l’accusé acquitté qui, par un comportement répréhensible, a occasionné ou compliqué la procédure.
 
-<sup>4</sup> La rémunération des juges, des membres de la justice militaire, des interprètes et des traducteurs est supportée par la Confédération.[^197]
+<sup>4</sup> La rémunération des juges, des membres de la justice militaire, des interprètes et des traducteurs est supportée par la Confédération.[^198]
 
 <sup>5</sup> Le tribunal statue sur les demandes d’indemnité selon les règles fixées à l’art. 117, al. 3.
 
-<sup>6</sup> Les frais de procédure peuvent être mis à la charge de la partie plaignante en vertu de l’art. 165*a*.[^198]
+<sup>6</sup> Les frais de procédure peuvent être mis à la charge de la partie plaignante en vertu de l’art. 165*a*.[^199]
 
 ###### Art. 152 Communication orale du jugement
 
@@ -1892,7 +1921,7 @@ Le jugement doit être rédigé. Il indique le lieu et la date des débats, les 
   - 3. les circonstances qui justifient la fixation de la sanction disciplinaire;
   - 4. le dispositif.
 
-<sup>2</sup> Le jugement contient les décisions motivées sur les frais et l’indemnité et, le cas échéant, sur la levée des mesures de contrainte en vigueur, sur la confiscation d’objets et de valeurs patrimoniales et sur les prétentions civiles de la partie plaignante, ainsi que la mention des voies de recours.[^199]
+<sup>2</sup> Le jugement contient les décisions motivées sur les frais et l’indemnité et, le cas échéant, sur la levée des mesures de contrainte en vigueur, sur la confiscation d’objets et de valeurs patrimoniales et sur les prétentions civiles de la partie plaignante, ainsi que la mention des voies de recours.[^200]
 
 <sup>3</sup> Le jugement est signé par le président du tribunal militaire et par le greffier.
 
@@ -1900,13 +1929,13 @@ Le jugement doit être rédigé. Il indique le lieu et la date des débats, les 
 
 ###### Art. 154 Notification des expéditions du jugement
 
-<sup>1</sup> Des expéditions du jugement sont notifiées au défenseur, pour lui et le condamné ou l’acquitté, à la partie plaignante[^200], à l’auditeur, à l’auditeur en chef, au canton chargé de l’exécution ainsi qu’aux autres destinataires désignés par le Conseil fédéral.
+<sup>1</sup> Des expéditions du jugement sont notifiées au défenseur, pour lui et le condamné ou l’acquitté, à la partie plaignante[^201], à l’auditeur, à l’auditeur en chef, au canton chargé de l’exécution ainsi qu’aux autres destinataires désignés par le Conseil fédéral.
 
-<sup>2</sup> Les jugements qui contiennent des faits qui doivent être tenus secrets dans l’intérêt de la défense nationale ou de la sûreté de l’État ne sont remis qu’au Département fédéral de la défense, de la protection de la population et des sports et à l’auditeur en chef. Sur demande, l’auditeur et le défenseur obtiennent pour consultation une expédition du jugement. Le condamné et, dans la mesure où la sentence touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières, la partie plaignante, sont autorisés, sur demande, à consulter le jugement.[^201]
+<sup>2</sup> Les jugements qui contiennent des faits qui doivent être tenus secrets dans l’intérêt de la défense nationale ou de la sûreté de l’État ne sont remis qu’au Département fédéral de la défense, de la protection de la population et des sports et à l’auditeur en chef. Sur demande, l’auditeur et le défenseur obtiennent pour consultation une expédition du jugement. Le condamné et, dans la mesure où la sentence touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières, la partie plaignante, sont autorisés, sur demande, à consulter le jugement.[^202]
 
-<sup>3</sup> L’art. 125*a* est applicable à la notification des jugements par voie de publication officielle. Seul le dispositif est publié.[^202]
+<sup>3</sup> L’art. 125*a* est applicable à la notification des jugements par voie de publication officielle. Seul le dispositif est publié.[^203]
 
-<sup>4</sup> La victime qui ne s’est pas constituée partie plaignante peut recevoir, à sa demande, une copie du jugement.[^203]
+<sup>4</sup> La victime qui ne s’est pas constituée partie plaignante peut recevoir, à sa demande, une copie du jugement.[^204]
 
 ### Section 5 Procédure par défaut et relief
 
@@ -1949,11 +1978,11 @@ La renonciation est présumée si le condamné par défaut:
 
 <sup>4</sup> Sont réservés le renouvellement des demandes pour des motifs non encore invoqués et la nouvelle procédure selon l’art. 156 si le condamné revient en Suisse.
 
-### Section 6 Procédure en révocation ou en réintégration[^204]
+### Section 6 Procédure en révocation ou en réintégration[^205]
 
 ###### Art. 159 Débats
 
-<sup>1</sup> Des débats sont nécessaires lorsque le tribunal militaire ou le tribunal militaire d’appel doivent statuer sur la révocation d’un sursis (art. 40 CPM<sup>[^205]</sup>) ou sur une réintégration (art. 89 CP<sup>[^206]</sup>). L’art. 119, al. 1<sup>bis</sup>, est réservé.[^207]
+<sup>1</sup> Des débats sont nécessaires lorsque le tribunal militaire ou le tribunal militaire d’appel doivent statuer sur la révocation d’un sursis (art. 40 CPM<sup>[^206]</sup>) ou sur une réintégration (art. 89 CP<sup>[^207]</sup>). L’art. 119, al. 1<sup>bis</sup>, est réservé.[^208]
 
 <sup>2</sup> Le condamné est entendu, l’auditeur et le défenseur prennent des conclusions motivées. Le condamné s’exprime en dernier lieu.
 
@@ -1961,31 +1990,31 @@ La renonciation est présumée si le condamné par défaut:
 
 ### Section 7 …
 
-###### Art. 160 à 162[^208]
+###### Art. 160 à 162[^209]
 
 ### Section 8 Action civile
 
-###### Art. 163[^209] Exercice du droit
+###### Art. 163[^210] Exercice du droit
 
-<sup>1</sup> La partie plaignante peut faire valoir par adhésion à la procédure pénale des prétentions civiles d’une infraction qui sera jugée par un tribunal militaire, dans la mesure où la Confédération ne répond pas du dommage subi en vertu de l’art. 135 de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^210] ou de l’art. 3 de la loi fédérale du 14 mars 1958 sur la responsabilité[^211].
+<sup>1</sup> La partie plaignante peut faire valoir par adhésion à la procédure pénale des prétentions civiles d’une infraction qui sera jugée par un tribunal militaire, dans la mesure où la Confédération ne répond pas du dommage subi en vertu de l’art. 135 de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^211] ou de l’art. 3 de la loi fédérale du 14 mars 1958 sur la responsabilité[^212].
 
 <sup>2</sup> L’action civile devient pendante dès que la déclaration visée à l’art. 84*k*, al. 2, let. b, a été faite.
 
 <sup>3</sup> Si la partie plaignante retire son action civile avant la clôture des débats de première instance, elle peut à nouveau faire valoir ses prétentions civiles par la voie civile.
 
-###### Art. 163a[^212] Calcul et motivation
+###### Art. 163a[^213] Calcul et motivation
 
 <sup>1</sup> Dans la mesure du possible, la partie plaignante chiffre ses prétentions civiles dans sa déclaration en vertu de l’art. 84*k* et les motive sommairement par écrit; elle cite les moyens de preuve qu’elle entend invoquer.
 
 <sup>2</sup> Le calcul et la motivation des prétentions civiles doivent être présentés au plus tard durant les plaidoiries.
 
-###### Art. 163b[^213] Administration des preuves
+###### Art. 163b[^214] Administration des preuves
 
 <sup>1</sup> Le juge d’instruction administre les preuves nécessaires pour statuer sur les prétentions civiles dans la mesure où cela n’étend ou ne retarde pas notablement la procédure.
 
 <sup>2</sup> Il peut subordonner au dépôt d’une avance de frais par la partie plaignante l’administration de preuves qui servent en premier lieu à fonder les prétentions civiles.
 
-###### Art. 164[^214] Compétence et procédure
+###### Art. 164[^215] Compétence et procédure
 
 <sup>1</sup> Le tribunal saisi de la cause pénale statue sur les prétentions civiles indépendamment de leur valeur litigieuse.
 
@@ -1997,7 +2026,7 @@ La renonciation est présumée si le condamné par défaut:
 
 <sup>5</sup> Si le prévenu acquiesce aux conclusions civiles, sa déclaration doit être consignée au procès-verbal et constatée dans la décision finale.
 
-###### Art. 164a[^215] Sûretés pour les dépenses occasionnées par les conclusions civiles
+###### Art. 164a[^216] Sûretés pour les dépenses occasionnées par les conclusions civiles
 
 <sup>1</sup>
 
@@ -2017,7 +2046,7 @@ La partie plaignante, sauf s’il s’agit d’une victime, doit fournir au pré
 
 Le jugement ne peut porter sur l’action civile que si l’accusé est condamné ou a fait l’objet d’une sanction disciplinaire.
 
-###### Art. 165a[^216] Frais à la charge de la partie plaignante
+###### Art. 165a[^217] Frais à la charge de la partie plaignante
 
 <sup>1</sup>
 
@@ -2077,15 +2106,15 @@ Les frais sont supportés par la Confédération. Ils peuvent être mis à la ch
 
 <sup>1</sup> La voie de l’appel est ouverte contre les jugements des tribunaux militaires, à l’exception de ceux qui ont été rendus par défaut.
 
-<sup>2</sup> Lorsque le prononcé attaqué ne porte que sur les prétentions civiles, sur les frais et l’indemnité ou sur la confiscation des objets et valeurs patrimoniales, seule la voie du recours est ouverte.[^217]
+<sup>2</sup> Lorsque le prononcé attaqué ne porte que sur les prétentions civiles, sur les frais et l’indemnité ou sur la confiscation des objets et valeurs patrimoniales, seule la voie du recours est ouverte.[^218]
 
-<sup>3</sup> Sont en outre susceptibles d’appel les décisions des tribunaux militaires sur la révocation d’un sursis (art. 40 CPM<sup>[^218]</sup>) ou sur une réintégration (art. 89 CP<sup>[^219]</sup>).[^220]
+<sup>3</sup> Sont en outre susceptibles d’appel les décisions des tribunaux militaires sur la révocation d’un sursis (art. 40 CPM<sup>[^219]</sup>) ou sur une réintégration (art. 89 CP<sup>[^220]</sup>).[^221]
 
 ###### Art. 173 Qualité pour appeler; effet suspensif
 
 <sup>1</sup> Peuvent interjeter appel l’accusé ou son défenseur ainsi que l’auditeur. Celui-ci le peut également dans l’intérêt de l’accusé.
 
-<sup>1bis</sup> La partie plaignante peut interjeter appel si elle était déjà partie à la procédure auparavant et dans la mesure où la sentence touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières.[^221]
+<sup>1bis</sup> La partie plaignante peut interjeter appel si elle était déjà partie à la procédure auparavant et dans la mesure où la sentence touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières.[^222]
 
 <sup>2</sup> L’appel suspend l’exécution du jugement.
 
@@ -2093,13 +2122,13 @@ Les frais sont supportés par la Confédération. Ils peuvent être mis à la ch
 
 <sup>1</sup> L’appel doit être interjeté par écrit ou oralement auprès du tribunal militaire dans les cinq jours dès la communication orale du jugement. Il peut être limité à une partie du jugement.
 
-<sup>2</sup> Le tribunal donne connaissance de la déclaration d’appel aux parties.[^222]
+<sup>2</sup> Le tribunal donne connaissance de la déclaration d’appel aux parties.[^223]
 
 ###### Art. 175 Retrait
 
 <sup>1</sup> Jusqu’à la clôture de la procédure probatoire, l’appel peut être retiré soit par écrit, soit oralement avec consignation au procès-verbal.
 
-<sup>2</sup> L’accusé ou la partie plaignante qui retirent leur appel supportent en principe les frais qui en ont résulté.[^223]
+<sup>2</sup> L’accusé ou la partie plaignante qui retirent leur appel supportent en principe les frais qui en ont résulté.[^224]
 
 <sup>3</sup> La cause est rayée du rôle par le président du tribunal qui détient le dossier.
 
@@ -2115,9 +2144,9 @@ Le président du tribunal militaire d’appel examine si l’appel a été inter
 
 Le président du tribunal militaire d’appel prépare les débats et fixe aux parties un délai approprié pour formuler leurs demandes de récusation et pour indiquer leurs moyens de preuves. Après l’expiration du délai, il met les dossiers en circulation auprès des juges. Les art. 124 à 129 sont applicables par analogie.
 
-###### Art. 179 Accusé ou partie plaignante défaillante[^224]
+###### Art. 179 Accusé ou partie plaignante défaillante[^225]
 
-<sup>1</sup> Lorsque la citation aux débats n’a pu être notifiée à l’accusé ou à la partie plaignante qui ont fait appel ou que, sans dispense de comparution et quoique dûment cité, l’appelant ne se présente pas, l’instance est périmée une heure après celle qui avait été fixée pour les débats.[^225]
+<sup>1</sup> Lorsque la citation aux débats n’a pu être notifiée à l’accusé ou à la partie plaignante qui ont fait appel ou que, sans dispense de comparution et quoique dûment cité, l’appelant ne se présente pas, l’instance est périmée une heure après celle qui avait été fixée pour les débats.[^226]
 
 <sup>2</sup> La péremption d’instance est révoquée si le défaillant rend vraisemblable que c’est sans sa faute qu’il n’a pas donné suite à la citation.
 
@@ -2133,7 +2162,7 @@ Lorsque l’appel a été interjeté par l’auditeur et que l’accusé, quoiqu
 
 <sup>1</sup> Au besoin, le tribunal peut, d’office ou sur réquisition, interrompre ou ajourner les débats.
 
-<sup>2</sup> L’appelant plaide le premier. Si plusieurs parties ont appelé, l’auditeur a la parole en premier et l’accusé en dernier. Chaque partie a le droit de répliquer. L’accusé a la parole en dernier lieu.[^226]
+<sup>2</sup> L’appelant plaide le premier. Si plusieurs parties ont appelé, l’auditeur a la parole en premier et l’accusé en dernier. Chaque partie a le droit de répliquer. L’accusé a la parole en dernier lieu.[^227]
 
 <sup>3</sup> Les art. 130, 132 à 134, 135, al. 1, 136 à 142, 145 à 147, 148, al. 1, 149, 150, 152 à 154, s’appliquent par analogie aux débats devant le tribunal militaire d’appel.
 
@@ -2147,13 +2176,13 @@ Lorsque l’appel a été interjeté par l’auditeur et que l’accusé, quoiqu
 
 <sup>1</sup> Lorsque l’appel de l’accusé est admis en totalité, les frais d’appel sont supportés par la Confédération. Dans les autres cas, le tribunal militaire d’appel statue sur les frais selon son appréciation.
 
-<sup>2</sup> Le tribunal statue de la même manière sur l’allocation d’une équitable indemnité pour les frais d’avocat, à moins que l’accusé ne soit assisté d’un défenseur d’office. Si la partie plaignante est seule à avoir interjeté appel, elle peut être condamnée à rembourser les frais à la caisse du tribunal.[^227]
+<sup>2</sup> Le tribunal statue de la même manière sur l’allocation d’une équitable indemnité pour les frais d’avocat, à moins que l’accusé ne soit assisté d’un défenseur d’office. Si la partie plaignante est seule à avoir interjeté appel, elle peut être condamnée à rembourser les frais à la caisse du tribunal.[^228]
 
-<sup>2bis</sup> Lorsque l’appel de la partie plaignante est admis en totalité ou en partie, le tribunal peut lui allouer une indemnité pour ses frais d’avocat dans la mesure où elle ne bénéficiait pas de l’assistance judiciaire gratuite. Le condamné peut être astreint à rembourser les frais à la caisse du tribunal.[^228]
+<sup>2bis</sup> Lorsque l’appel de la partie plaignante est admis en totalité ou en partie, le tribunal peut lui allouer une indemnité pour ses frais d’avocat dans la mesure où elle ne bénéficiait pas de l’assistance judiciaire gratuite. Le condamné peut être astreint à rembourser les frais à la caisse du tribunal.[^229]
 
 <sup>3</sup> Le tribunal statue sur d’autres demandes d’indemnité selon les règles fixées à l’art. 117, al. 3.
 
-<sup>4</sup> Les frais de procédure peuvent être mis à la charge de la partie plaignante en vertu de l’art. 165*a*.[^229]
+<sup>4</sup> Les frais de procédure peuvent être mis à la charge de la partie plaignante en vertu de l’art. 165*a*.[^230]
 
 ### Section 3 Cassation
 
@@ -2164,7 +2193,7 @@ Lorsque l’appel a été interjeté par l’auditeur et que l’accusé, quoiqu
 La voie de la cassation est ouverte contre:
 
 - a. les jugements des tribunaux militaires d’appel et les décisions par lesquelles ils se déclarent incompétents;
-- b.[^230] les décisions des tribunaux militaires d’appel sur la révocation d’un sursis (art. 40 CPM<sup>[^231]</sup>) ou sur une réintégration (art. 89 CP<sup>[^232]</sup>);
+- b.[^231] les décisions des tribunaux militaires d’appel sur la révocation d’un sursis (art. 40 CPM<sup>[^232]</sup>) ou sur une réintégration (art. 89 CP<sup>[^233]</sup>);
 - c. les jugements rendus par défaut par les tribunaux militaires.
 
 <sup>2</sup> Dans les cas visés à la let. b, les art. 185 à 194 sont applicables par analogie.
@@ -2188,7 +2217,7 @@ La cassation sera prononcée lorsque:
 
 <sup>1</sup> Peuvent se pourvoir en cassation l’accusé ou son défenseur ainsi que l’auditeur. Si l’auditeur ne s’est pas pourvu, l’auditeur en chef a le droit de se pourvoir en cassation.
 
-<sup>1bis</sup> La partie plaignante peut se pourvoir en cassation si elle était déjà partie à la procédure auparavant et dans la mesure où la sentence touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières.[^233]
+<sup>1bis</sup> La partie plaignante peut se pourvoir en cassation si elle était déjà partie à la procédure auparavant et dans la mesure où la sentence touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières.[^234]
 
 <sup>2</sup> Le pourvoi doit être annoncé par écrit au tribunal qui a statué, dans les cinq jours dès la communication orale du jugement.
 
@@ -2236,7 +2265,7 @@ Lorsque le Tribunal militaire de cassation admet le pourvoi, il annule le jugeme
 
 <sup>2</sup> Le tribunal ne peut statuer au détriment de l’accusé lorsque celui-ci s’est pourvu seul en cassation ou lorsque l’auditeur ou l’auditeur en chef l’a fait expressément en sa faveur.
 
-###### Art. 193[^234] Frais; indemnité
+###### Art. 193[^235] Frais; indemnité
 
 Les frais et l’indemnité sont fixés conformément à l’art. 183.
 
@@ -2248,7 +2277,7 @@ Les frais et l’indemnité sont fixés conformément à l’art. 183.
 
 ### Section 4 Recours
 
-###### Art. 195[^235] Recevabilité
+###### Art. 195[^236] Recevabilité
 
 La voie du recours au Tribunal militaire de cassation est ouverte contre les décisions des tribunaux militaires et des tribunaux militaires d’appel, à moins qu’elles ne soient susceptibles d’être attaquées en appel ou en cassation, notamment dans les cas suivants:
 
@@ -2259,7 +2288,7 @@ La voie du recours au Tribunal militaire de cassation est ouverte contre les dé
 - e. confiscation;
 - f. ordonnance d’arrestation immédiate lors de la communication du jugement.
 
-###### Art. 196[^236] Qualité pour recourir
+###### Art. 196[^237] Qualité pour recourir
 
 <sup>1</sup> Peuvent recourir l’accusé, son défenseur et l’auditeur.
 
@@ -2279,7 +2308,7 @@ La voie du recours au Tribunal militaire de cassation est ouverte contre les dé
 
 Lorsque le Tribunal militaire de cassation admet le recours, il peut renvoyer la cause au tribunal qui a rendu la décision attaquée ou statuer lui-même.
 
-###### Art. 199[^237] Frais; indemnité
+###### Art. 199[^238] Frais; indemnité
 
 Les frais et l’indemnité sont fixés conformément à l’art. 183.
 
@@ -2296,7 +2325,7 @@ La révision d’une ordonnance de condamnation ou d’un jugement exécutoire p
 - c. depuis le jugement, un second jugement pénal inconciliable avec lui a été rendu;
 - d. depuis le jugement, l’accusé acquitté a fait un aveu digne de foi;
 - e. des dispositions sur la récusation ont été violées et que cette violation n’a pu être invoquée plus tôt;
-- f.[^238] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif, une violation de la Convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales (CEDH)[^239] ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH), pour autant qu’une indemnité ne soit pas de nature à remédier aux effets de la violation et que la révision soit nécessaire pour y remédier; dans ce cas, la demande de révision doit être déposée au plus tard 90 jours après que l’arrêt ou la décision de la cour est devenue définitive.
+- f.[^239] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif, une violation de la Convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales (CEDH)[^240] ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH), pour autant qu’une indemnité ne soit pas de nature à remédier aux effets de la violation et que la révision soit nécessaire pour y remédier; dans ce cas, la demande de révision doit être déposée au plus tard 90 jours après que l’arrêt ou la décision de la cour est devenue définitive.
 
 <sup>2</sup> Lorsque l’infraction est prescrite, la révision en défaveur de l’accusé acquitté ou du condamné est exclue.
 
@@ -2316,10 +2345,10 @@ En ce qui concerne l’action civile, la révision peut être demandée:
 Peuvent demander la révision:
 
 - a. l’auditeur;
-- [tab] b.[^240] le condamné ou, s’il est décédé, ses parents et alliés en ligne ascendante ou descendante, ses frères et sœurs, ainsi que son conjoint ou son partenaire enregistré;
+- [tab] b.[^241] le condamné ou, s’il est décédé, ses parents et alliés en ligne ascendante ou descendante, ses frères et sœurs, ainsi que son conjoint ou son partenaire enregistré;
 - c. le représentant légal du condamné;
-- d.[^241] la partie plaignante si elle était déjà partie à la procédure auparavant et dans la mesure où le jugement touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières;
-- e.[^242] le tiers touché par une confiscation.
+- d.[^242] la partie plaignante si elle était déjà partie à la procédure auparavant et dans la mesure où le jugement touche ses prétentions civiles ou peut avoir des effets sur le jugement de ces dernières;
+- e.[^243] le tiers touché par une confiscation.
 
 ###### Art. 203 Demande; effet suspensif
 
@@ -2329,7 +2358,7 @@ Peuvent demander la révision:
 
 <sup>3</sup> Elle ne suspend l’exécution du jugement que si le président l’ordonne.
 
-<sup>4</sup> …[^243]
+<sup>4</sup> …[^244]
 
 ###### Art. 204 Défenseur d’office
 
@@ -2369,35 +2398,35 @@ Le jugement attaqué demeure en force jusqu’à décision sur la demande de ré
 
 Un jugement devient définitif dès que le délai d’appel ou de cassation est expiré sans avoir été utilisé ou que le pourvoi a été retiré ou rejeté.
 
-###### Art. 211[^244] Canton chargé de l’exécution
+###### Art. 211[^245] Canton chargé de l’exécution
 
 <sup>1</sup> Le canton de domicile du condamné est le canton chargé de l’exécution.
 
 <sup>2</sup> Le Conseil fédéral désigne le canton chargé de l’exécution des jugements concernant des personnes qui n’ont pas de domicile en Suisse.
 
-###### Art. 212[^245] Exécution des peines et des mesures
+###### Art. 212[^246] Exécution des peines et des mesures
 
-<sup>1</sup> Le canton chargé de l’exécution exécute les peines privatives de liberté, les peines pécuniaires, les amendes et les mesures.[^246] L’exécution militaire des peines privatives de liberté au sens de l’art. 34*b* CPM[^247] est réservée.
+<sup>1</sup> Le canton chargé de l’exécution exécute les peines privatives de liberté, les peines pécuniaires, les amendes et les mesures.[^247] L’exécution militaire des peines privatives de liberté au sens de l’art. 34*b* CPM[^248] est réservée.
 
 <sup>2</sup> Le produit des peines pécuniaires, des amendes et des confiscations revient au canton qui a procédé à l’encaissement ou à la confiscation. L’art. 53 CPM est réservé.
 
-###### Art. 213[^248]
+###### Art. 213[^249]
 
 ###### Art. 214 Encaissement des frais de justice
 
 Les frais mis à la charge du condamné sont encaissés selon les dispositions sur l’exécution des jugements ordinaires. Ils ne peuvent être convertis en détention.
 
-###### Art. 215[^249] Frais d’exécution; action récursoire
+###### Art. 215[^250] Frais d’exécution; action récursoire
 
 <sup>1</sup> Les frais de l’exécution des peines et des mesures sont supportés par les cantons.
 
-<sup>2</sup> Pour les frais de l’exécution des mesures prévues aux art. 56 à 65 CP[^250], les cantons ont un droit de recours contre les intéressés.[^251]
+<sup>2</sup> Pour les frais de l’exécution des mesures prévues aux art. 56 à 65 CP[^251], les cantons ont un droit de recours contre les intéressés.[^252]
 
 ## Chapitre 5 Procédure pénale applicable aux étrangers
 
 ###### Art. 216 Conventions de Genève
 
-Dans les actions pénales dirigées en temps de guerre contre les étrangers, sont réservées les dispositions des Conventions de Genève pour la protection des victimes de la guerre[^252] qui dérogent à la présente loi.
+Dans les actions pénales dirigées en temps de guerre contre les étrangers, sont réservées les dispositions des Conventions de Genève pour la protection des victimes de la guerre[^253] qui dérogent à la présente loi.
 
 ###### Art. 217 Dérogation aux minimums de peine
 
@@ -2411,7 +2440,7 @@ Le Conseil fédéral édicte les prescriptions d’exécution.
 
 ###### Art. 219 Abrogation du droit en vigueur
 
-La loi fédérale du 28 juin 1889[^253] sur l’organisation judiciaire et la procédure pénale pour l’armée fédérale est abrogée.
+La loi fédérale du 28 juin 1889[^254] sur l’organisation judiciaire et la procédure pénale pour l’armée fédérale est abrogée.
 
 ###### Art. 220 Disposition transitoire
 
@@ -2421,7 +2450,7 @@ La loi fédérale du 28 juin 1889[^253] sur l’organisation judiciaire et la pr
 
 <sup>3</sup> Les fonctions des juges et juges suppléants des tribunaux militaires en activité sous l’empire de l’ancienne loi expirent avec l’entrée en vigueur de la présente loi.
 
-###### Art. 220a[^254] Dispositions transitoires de la modification du 17 juin 2016
+###### Art. 220a[^255] Dispositions transitoires de la modification du 17 juin 2016
 
 <sup>1</sup> Les procédures pendantes au moment de l’entrée en vigueur de la modification du 17 juin 2016 se poursuivent selon le nouveau droit, à moins que les dispositions du présent article n’en disposent autrement.
 
@@ -2441,7 +2470,7 @@ La loi fédérale du 28 juin 1889[^253] sur l’organisation judiciaire et la pr
 
 <sup>2</sup> Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1980[^255]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1980[^256]
 
 [^1]: [RS 1 3]. À la disp. mentionnée correspond actuellement l’art. 60 de la Cst. du 18 avr. 1999 (RS 101).
 [^2]: Nouvelle teneur selon le ch. V 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
@@ -2484,217 +2513,218 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1980[^255]
 [^39]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^40]: Nouvelle teneur selon l’annexe ch. 12 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avril 2004 (RO 2003 2133; FF 2001 4000).
 [^41]: RS 321.0
-[^42]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^43]: Abrogés par l’annexe ch. 4 de la LF du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^44]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^42]: Introduit par l’annexe 1 ch. II 28 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^43]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^44]: Abrogés par l’annexe ch. 4 de la LF du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^45]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^46]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^47]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^48]: Introduite par l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^49]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^50]: Introduite par l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^51]: Nouvelle teneur selon le ch. V 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
-[^52]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^53]: Nouvelle teneur selon l’annexe ch. 2 de la loi du 23 mars 2007 sur l’aide aux victimes, en vigueur depuis le 1er janv. 2009 (RO 2008 1607; FF 2005 6683).
-[^54]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^55]: Nouvelle teneur de la phrase selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle PG CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^56]: Nouvelle teneur selon le ch. 9 de l’appendice à la loi du 30 avril 1997 sur l’organisation de la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
-[^57]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^47]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^48]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^49]: Introduite par l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^50]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^51]: Introduite par l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^52]: Nouvelle teneur selon le ch. V 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
+[^53]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^54]: Nouvelle teneur selon l’annexe ch. 2 de la loi du 23 mars 2007 sur l’aide aux victimes, en vigueur depuis le 1er janv. 2009 (RO 2008 1607; FF 2005 6683).
+[^55]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^56]: Nouvelle teneur de la phrase selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle PG CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^57]: Nouvelle teneur selon le ch. 9 de l’appendice à la loi du 30 avril 1997 sur l’organisation de la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 [^58]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^59]: Introduit par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^60]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^61]: Introduit par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^62]: Nouvelle teneur selon le ch. I 4 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
-[^63]: Introduit par le ch. I 4 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
-[^64]: Nouvelle teneur de la phrase selon l’annexe ch. 2 de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^65]: RS 935.61
-[^66]: Introduit par le ch. I 8 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
-[^67]: Selon le ch. IV 2 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529), les anciens art. 66 à 70 ont reçu les nos 65 à 69.
-[^68]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^69]: RS 321.0
-[^70]: Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^71]: RS 321.0
-[^72]: Nouvelle teneur selon le ch. I 14 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^73]: RS 312.0
-[^74]: Introduit par l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^59]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^60]: Introduit par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^61]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^62]: Introduit par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^63]: Nouvelle teneur selon le ch. I 4 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
+[^64]: Introduit par le ch. I 4 de la LF du 26 sept. 2014 sur le droit de la victime à être informée, en vigueur depuis le 1er janv. 2016 (RO 2015 1623; FF 2014 863 885).
+[^65]: Nouvelle teneur de la phrase selon l’annexe ch. 2 de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^66]: RS 935.61
+[^67]: Introduit par le ch. I 8 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
+[^68]: Selon le ch. IV 2 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529), les anciens art. 66 à 70 ont reçu les nos 65 à 69.
+[^69]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^70]: RS 321.0
+[^71]: Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^72]: RS 321.0
+[^73]: Nouvelle teneur selon le ch. I 14 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^74]: RS 312.0
 [^75]: Introduit par l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^76]: RS 312.0
-[^77]: Introduit par l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^78]: Nouvelle teneur selon l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^76]: Introduit par l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^77]: RS 312.0
+[^78]: Introduit par l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 [^79]: Nouvelle teneur selon l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 [^80]: Nouvelle teneur selon l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 [^81]: Nouvelle teneur selon l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 [^82]: Nouvelle teneur selon l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 [^83]: Nouvelle teneur selon l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^84]: RS 780.1
+[^84]: Nouvelle teneur selon l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 [^85]: RS 780.1
-[^86]: Nouvelle teneur selon l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^86]: RS 780.1
 [^87]: Nouvelle teneur selon l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 [^88]: Nouvelle teneur selon l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^89]: Introduit par l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^90]: Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^91]: RS 312.0
-[^92]: Introduit par l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^89]: Nouvelle teneur selon l’annexe ch. II 2 de la loi du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^90]: Introduit par l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^91]: Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^92]: RS 312.0
 [^93]: Introduit par l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^94]: Introduit par l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^95]: Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529). Abrogé par l’annexe ch. 3 de la LF du 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication, avec effet au 1er janv. 2002 (RO 2001 3096; FF 1998 3689).
-[^96]: Introduit par l’annexe ch. 16 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par l’annexe ch. 3 de la LF du 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication, avec effet au 1er janv. 2002 (RO 2001 3096; FF 1998 3689).
-[^97]: Anciennement avant l’art. 73a. Introduite par l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^98]: Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon le ch. II de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
-[^99]: Nouvelle teneur selon l’annexe 2 ch. 3/2 de la LF du 17 juin 2022, en vigueur depuis le 1er juil. 2023 (RO 2023 468; FF 2019 6351).
-[^100]: RS 321.0
-[^101]: RS 312.0
-[^102]: Nouvelle teneur selon le ch. II de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
+[^95]: Introduit par l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^96]: Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529). Abrogé par l’annexe ch. 3 de la LF du 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication, avec effet au 1er janv. 2002 (RO 2001 3096; FF 1998 3689).
+[^97]: Introduit par l’annexe ch. 16 de la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par l’annexe ch. 3 de la LF du 6 oct. 2000 sur la surveillance de la correspondance par poste et télécommunication, avec effet au 1er janv. 2002 (RO 2001 3096; FF 1998 3689).
+[^98]: Anciennement avant l’art. 73a. Introduite par l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^99]: Introduit par le ch. IV 3 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529). Nouvelle teneur selon le ch. II de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
+[^100]: Nouvelle teneur selon l’annexe 2 ch. 3/2 de la LF du 17 juin 2022, en vigueur depuis le 1er juil. 2023 (RO 2023 468; FF 2019 6351).
+[^101]: RS 321.0
+[^102]: RS 312.0
 [^103]: Nouvelle teneur selon le ch. II de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
-[^104]: RS 812.121
-[^105]: Introduite par le ch. II de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
-[^106]: Introduite par l’annexe 1 ch. 3 de la LF du 17 déc. 2021, en vigueur depuis le 1er août 2023 (RO 2023 309; FF 2021 44).
-[^107]: RS 363
-[^108]: RS 321.0
-[^109]: RS 363
+[^104]: Nouvelle teneur selon le ch. II de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
+[^105]: RS 812.121
+[^106]: Introduite par le ch. II de la LF du 14 déc. 2012 sur l’investigation secrète et les recherches secrètes, en vigueur depuis le 1er mai 2013 (RO 2013 1051; FF 2012 5167 5183).
+[^107]: Introduite par l’annexe 1 ch. 3 de la LF du 17 déc. 2021, en vigueur depuis le 1er août 2023 (RO 2023 309; FF 2021 44).
+[^108]: RS 363
+[^109]: RS 321.0
 [^110]: RS 363
-[^111]: RS 321.0
-[^112]: RS 363
-[^113]: Selon le ch. IV 4 et 5 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529), les anciennes sections 10 à 14 ont reçu les nos 11 à 15 et les anciens art. 71 à 218, les nos 74 à 221.
-[^114]: Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^115]: Selon le ch. IV 4 et 5 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529), les anciennes sections 10 à 14 ont reçu les nos 11 à 15 et les anciens art. 71 à 218, les nos 74 à 221.
-[^116]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^117]: Introduite par l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^118]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57, FF 2015 7925).
-[^119]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^120]: RS 321.0
-[^121]: RS 311.0
-[^122]: Nouvelle teneur selon l’annexe 1 ch. 10 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2023 (RO 2022 232, 750; FF 2017 2765).
-[^123]: RS 311.0
-[^124]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^125]: Anciennement Section 11bis. Introduit par l’annexe ch. 2 de la loi du 23 mars 2007 sur l’aide aux victimes (RO 2008 1607; FF 2005 6683). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^126]: Introduit par l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions (RO 1992 2465; FF 1990 II 909). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^127]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^111]: RS 363
+[^112]: RS 321.0
+[^113]: RS 363
+[^114]: Selon le ch. IV 4 et 5 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529), les anciennes sections 10 à 14 ont reçu les nos 11 à 15 et les anciens art. 71 à 218, les nos 74 à 221.
+[^115]: Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^116]: Selon le ch. IV 4 et 5 de la LF du 23 mars 1979 sur la protection de la vie privée (RO 1979 1170; FF 1976 I 521 II 1529), les anciennes sections 10 à 14 ont reçu les nos 11 à 15 et les anciens art. 71 à 218, les nos 74 à 221.
+[^117]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^118]: Introduite par l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^119]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57, FF 2015 7925).
+[^120]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^121]: RS 321.0
+[^122]: RS 311.0
+[^123]: Nouvelle teneur selon l’annexe 1 ch. 10 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2023 (RO 2022 232, 750; FF 2017 2765).
+[^124]: RS 311.0
+[^125]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^126]: Anciennement Section 11bis. Introduit par l’annexe ch. 2 de la loi du 23 mars 2007 sur l’aide aux victimes (RO 2008 1607; FF 2005 6683). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^127]: Introduit par l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions (RO 1992 2465; FF 1990 II 909). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
 [^128]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
 [^129]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^130]: RS 312.5
-[^131]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^132]: RS 311.0
-[^133]: Nouvelle teneur selon l’annexe ch. 10 de la loi du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
-[^134]: Introduit par l’annexe ch. 2 de la loi du 23 mars 2007 sur l’aide aux victimes (RO 2008 1607; FF 2005 6683). Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^135]: Abrogé par le ch. I de la LF du 17 juin 2016, avec effet au 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^136]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^137]: RS 510.10
-[^138]: RS 170.32
-[^139]: Introduit par l’annexe ch. 2 de la loi du 23 mars 2007 sur l’aide aux victimes (RO 2008 1607; FF 2005 6683). Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^140]: Introduite par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^141]: RS 311.0
-[^142]: Introduite par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^143]: RS 311.0
+[^130]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^131]: RS 312.5
+[^132]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^133]: RS 311.0
+[^134]: Nouvelle teneur selon l’annexe ch. 10 de la loi du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
+[^135]: Introduit par l’annexe ch. 2 de la loi du 23 mars 2007 sur l’aide aux victimes (RO 2008 1607; FF 2005 6683). Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^136]: Abrogé par le ch. I de la LF du 17 juin 2016, avec effet au 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^137]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^138]: RS 510.10
+[^139]: RS 170.32
+[^140]: Introduit par l’annexe ch. 2 de la loi du 23 mars 2007 sur l’aide aux victimes (RO 2008 1607; FF 2005 6683). Nouvelle teneur selon l’annexe 1 ch. II 12 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^141]: Introduite par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^142]: RS 311.0
+[^143]: Introduite par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
 [^144]: RS 311.0
-[^145]: Introduite par le ch. I de la LF du 19 déc. 2003, en vigueur depuis le 1er juin 2004 (RO 2004 2691; FF 2003 693).
-[^146]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^147]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^148]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^149]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^145]: RS 311.0
+[^146]: Introduite par le ch. I de la LF du 19 déc. 2003, en vigueur depuis le 1er juin 2004 (RO 2004 2691; FF 2003 693).
+[^147]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^148]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^149]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^150]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^151]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^151]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
 [^152]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^153]: Introduit par l’annexe ch. 2 de la loi du 23 mars 2007 sur l’aide aux victimes, (RO 2008 1607; FF 2005 6683). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^154]: Abrogés par l’annexe ch. 4 de la LF du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^155]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
+[^153]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^154]: Introduit par l’annexe ch. 2 de la loi du 23 mars 2007 sur l’aide aux victimes, (RO 2008 1607; FF 2005 6683). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^155]: Abrogés par l’annexe ch. 4 de la LF du 18 mars 2016, avec effet au 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^156]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
-[^157]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^158]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^159]: RS 321.0
-[^160]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^161]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^162]: Introduit par l’annexe ch. 3 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^163]: Phrase introduite par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^164]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^165]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
-[^166]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^167]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^168]: Abrogé par le ch. I de la LF du 17 juin 2016, avec effet au 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^169]: RS 321.0
-[^170]: Introduit par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^171]: Abrogé par l’annexe ch. 4 de la LF du 19 juin 2015 (Réforme du droit des sanctions), avec effet au 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^172]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^173]: RS 321.0
-[^174]: Introduit par selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^175]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^157]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
+[^158]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^159]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^160]: RS 321.0
+[^161]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^162]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^163]: Introduit par l’annexe ch. 3 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^164]: Phrase introduite par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^165]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^166]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
+[^167]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^168]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^169]: Abrogé par le ch. I de la LF du 17 juin 2016, avec effet au 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^170]: RS 321.0
+[^171]: Introduit par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^172]: Abrogé par l’annexe ch. 4 de la LF du 19 juin 2015 (Réforme du droit des sanctions), avec effet au 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^173]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^174]: RS 321.0
+[^175]: Introduit par selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
 [^176]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^177]: RS 311.0
-[^178]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^179]: Introduite par le ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
-[^180]: Introduite par selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations; RO 2009 701; FF 2007 7845). Nouvelle teneur selon l’annexe ch. 7 de la LF du 20 mars 2015 (Mise en oeuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^181]: Introduite par selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^182]: Introduite par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^183]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^177]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^178]: RS 311.0
+[^179]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^180]: Introduite par le ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
+[^181]: Introduite par selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations; RO 2009 701; FF 2007 7845). Nouvelle teneur selon l’annexe ch. 7 de la LF du 20 mars 2015 (Mise en oeuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^182]: Introduite par selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^183]: Introduite par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
 [^184]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
 [^185]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^186]: Introduit par l’annexe ch. 3 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^187]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^188]: RS 321.0
-[^189]: Nouvelle teneur selon l’annexe ch. 12 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avril 2004 (RO 2003 2133; FF 2001 4000).
-[^190]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^191]: RS 321.0
-[^192]: Abrogé par le ch. II de la LF du 20 mars 1992, avec effet au 1er sept. 1992 (RO 1992 1679; FF 1991 II 1420, IV 181).
-[^193]: RS 321.0
-[^194]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^195]: Phrase introduite par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^196]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^197]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^198]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^199]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^200]: Nouvelle expression selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035). Il a été tenu compte de cette mod. dans les disp. mentionnées dans ce RO.
-[^201]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
-[^202]: Introduit par l’annexe ch. 3 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^203]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^204]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^205]: RS 321.0
-[^206]: RS 311.0
-[^207]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^208]: Abrogés par le ch. III de la LF du 3 oct. 2003, avec effet au 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^209]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^210]: RS 510.10
-[^211]: RS 170.32
-[^212]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^186]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^187]: Introduit par l’annexe ch. 3 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^188]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^189]: RS 321.0
+[^190]: Nouvelle teneur selon l’annexe ch. 12 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avril 2004 (RO 2003 2133; FF 2001 4000).
+[^191]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^192]: RS 321.0
+[^193]: Abrogé par le ch. II de la LF du 20 mars 1992, avec effet au 1er sept. 1992 (RO 1992 1679; FF 1991 II 1420, IV 181).
+[^194]: RS 321.0
+[^195]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^196]: Phrase introduite par le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^197]: Nouvelle teneur selon le ch. III de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^198]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^199]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^200]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^201]: Nouvelle expression selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035). Il a été tenu compte de cette mod. dans les disp. mentionnées dans ce RO.
+[^202]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
+[^203]: Introduit par l’annexe ch. 3 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^204]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^205]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^206]: RS 321.0
+[^207]: RS 311.0
+[^208]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^209]: Abrogés par le ch. III de la LF du 3 oct. 2003, avec effet au 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^210]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^211]: RS 510.10
+[^212]: RS 170.32
 [^213]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^214]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^215]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^214]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^215]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
 [^216]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^217]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^218]: RS 321.0
-[^219]: RS 311.0
-[^220]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^221]: Introduit par l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions (RO 1992 2465; FF 1990 II 909). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^222]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
+[^217]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^218]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^219]: RS 321.0
+[^220]: RS 311.0
+[^221]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^222]: Introduit par l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions (RO 1992 2465; FF 1990 II 909). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
 [^223]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
 [^224]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
 [^225]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
 [^226]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
 [^227]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
-[^228]: Introduit par l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
-[^229]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^230]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^231]: RS 321.0
-[^232]: RS 311.0
-[^233]: Introduit par l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions (RO 1992 2465; FF 1990 II 909). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^234]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
-[^235]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^236]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^237]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
-[^238]: Introduite par l’annexe ch. 16 de la LF du 4 oct. 1991 (RO 1992 288 337 art. 2 al. 1 let. i; FF 1991 II 461). Nouvelle teneur selon l’annexe ch. 4 de la LF du 1er oct. 2021, en vigueur depuis le 1er juil. 2022 (RO 2022 289; FF 2021 300, 889).
-[^239]: RS 0.101
-[^240]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^241]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
-[^242]: Introduite par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^243]: Abrogé par le ch. II de la LF du 20 mars 1992, avec effet au 1er sept. 1992 (RO 1992 1679; FF 1991 II 1420, IV 181).
-[^244]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^228]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
+[^229]: Introduit par l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
+[^230]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^231]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^232]: RS 321.0
+[^233]: RS 311.0
+[^234]: Introduit par l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions (RO 1992 2465; FF 1990 II 909). Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^235]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
+[^236]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^237]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^238]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
+[^239]: Introduite par l’annexe ch. 16 de la LF du 4 oct. 1991 (RO 1992 288 337 art. 2 al. 1 let. i; FF 1991 II 461). Nouvelle teneur selon l’annexe ch. 4 de la LF du 1er oct. 2021, en vigueur depuis le 1er juil. 2022 (RO 2022 289; FF 2021 300, 889).
+[^240]: RS 0.101
+[^241]: Nouvelle teneur selon l’annexe ch. 23 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^242]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 4 oct. 1991 sur l’aide aux victimes d’infractions, en vigueur depuis le 1er janv. 1993 (RO 1992 2465; FF 1990 II 909).
+[^243]: Introduite par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^244]: Abrogé par le ch. II de la LF du 20 mars 1992, avec effet au 1er sept. 1992 (RO 1992 1679; FF 1991 II 1420, IV 181).
 [^245]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^246]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^247]: RS 321.0
-[^248]: Abrogé par le ch. II de la LF du 20 mars 1992, avec effet au 1er sept. 1992 (RO 1992 1679; FF 1991 II 1420, IV 181).
-[^249]: Nouvelle teneur selon le ch. I 1 de la LF du 22 mars 1991, en vigueur depuis le 1er janv. 1993 (RO 1992 2392; FF 1988 II 1293).
-[^250]: RS 311.0. Actuellement "art. 59 à 61".
-[^251]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^252]: RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
-[^253]: [RS 3 451; RO 1951 439 ch. II, 1968 228 ch. III]
-[^254]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
-[^255]: ACF du 11 juil. 1979
+[^246]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^247]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^248]: RS 321.0
+[^249]: Abrogé par le ch. II de la LF du 20 mars 1992, avec effet au 1er sept. 1992 (RO 1992 1679; FF 1991 II 1420, IV 181).
+[^250]: Nouvelle teneur selon le ch. I 1 de la LF du 22 mars 1991, en vigueur depuis le 1er janv. 1993 (RO 1992 2392; FF 1988 II 1293).
+[^251]: RS 311.0. Actuellement "art. 59 à 61".
+[^252]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle partie générale du CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^253]: RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
+[^254]: [RS 3 451; RO 1951 439 ch. II, 1968 228 ch. III]
+[^255]: Introduit par le ch. I de la LF du 17 juin 2016, en vigueur depuis le 1er janv. 2019 (RO 2018 3911; FF 2015 5533 7035).
+[^256]: ACF du 11 juil. 1979
