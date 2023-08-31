@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/385"
 title: "Bundesgesetz vom 6. Oktober 2006 über die Biersteuer (Biersteuergesetz, BStG)"
 short: "BStG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/385/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-385-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/385/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-385-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Biersteuer
 
 (Biersteuergesetz, BStG)
 
-vom 6. Oktober 2006 (Stand am 1. Januar 2022)
+vom 6. Oktober 2006 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -196,7 +196,7 @@ Die Steuer für im Zollgebiet hergestelltes Bier ist für jedes Quartal (Abrechn
 
 <sup>2</sup> Die Steueranmeldung ist für die Herstellerin oder den Hersteller verbindlich und dient als Grundlage für die Festsetzung des Steuerbetrags. Das Ergebnis einer amtlichen Überprüfung bleibt vorbehalten.
 
-<sup>3</sup> Falls das BAZG die Steueranmeldung beanstandet, setzt es den Steuerbetrag durch Verfügung fest.
+<sup>3</sup> Falls das BAZG die Steueranmeldung beanstandet, setzt es den Steuerbetrag durch Verfügung fest. Diese kann als automatisierte Einzelentscheidung nach Artikel 21 des Datenschutzgesetzes vom 25. September 2020[^8] erfolgen.[^9]
 
 ###### Art. 18 Entrichtung der Steuer
 
@@ -336,7 +336,7 @@ Artikel 25 ist sinngemäss anwendbar.
 
 <sup>1</sup> Gegen erstinstanzliche Verfügungen der Oberzolldirektion kann innerhalb von 30 Tagen nach der Eröffnung bei der Oberzolldirektion Einsprache erhoben werden. Ausgenommen sind Verfügungen über die Sicherstellung.
 
-<sup>2</sup> Für das Einspracheverfahren gilt das Bundesgesetz vom 20. Dezember 1968[^8] über das Verwaltungsverfahren.
+<sup>2</sup> Für das Einspracheverfahren gilt das Bundesgesetz vom 20. Dezember 1968[^10] über das Verwaltungsverfahren.
 
 ###### Art. 33 Beschwerden
 
@@ -369,14 +369,14 @@ Als Steuerwiderhandlungen gelten:
 
 <sup>2</sup>
 
-Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zudem kann auf eine Freiheitsstrafe[^9] von bis zu einem Jahr erkannt werden. Als erschwerende Umstände gelten:
+Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zudem kann auf eine Freiheitsstrafe[^11] von bis zu einem Jahr erkannt werden. Als erschwerende Umstände gelten:
 
 - a. die Anwerbung einer oder mehrerer Personen für eine Widerhandlung;
 - b. die gewerbs- oder gewohnheitsmässige Verübung von Widerhandlungen.
 
 <sup>3</sup> Kann der gefährdete oder hinterzogene Steuerbetrag nicht genau ermittelt werden, so wird er vom BAZG geschätzt.
 
-<sup>4</sup> Vorbehalten bleiben die Artikel 14–16 des Bundesgesetzes vom 22. März 1974[^10] über das Verwaltungsstrafrecht (VStrR).
+<sup>4</sup> Vorbehalten bleiben die Artikel 14–16 des Bundesgesetzes vom 22. März 1974[^12] über das Verwaltungsstrafrecht (VStrR).
 
 ###### Art. 36 Steuerhehlerei
 
@@ -394,7 +394,7 @@ Mit Busse bis zum Fünffachen des Inlandwertes des Bieres wird bestraft, wer vor
 
 ###### Art. 39 Widerhandlungen in Geschäftsbetrieben
 
-Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR[^11] strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
+Fällt eine Busse von höchstens 100 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 VStrR[^13] strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann die Behörde von einer Verfolgung dieser Personen absehen und an ihrer Stelle den Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilen.
 
 ###### Art. 40 Konkurrenz
 
@@ -406,7 +406,7 @@ Wer vorsätzlich oder grobfahrlässig gegen eine Vorschrift dieses Gesetzes, ein
 
 ###### Art. 42 Strafverfolgung und Verfolgungsverjährung
 
-<sup>1</sup> Widerhandlungen werden nach dem VStrR[^12] verfolgt und beurteilt.
+<sup>1</sup> Widerhandlungen werden nach dem VStrR[^14] verfolgt und beurteilt.
 
 <sup>2</sup> Verfolgende und urteilende Behörde ist das BAZG.
 
@@ -422,7 +422,7 @@ Wer vorsätzlich oder grobfahrlässig gegen eine Vorschrift dieses Gesetzes, ein
 
 ###### Art. 44 Änderung bisherigen Rechts
 
-...[^13]
+…[^15]
 
 ###### Art. 45 Übergangsbestimmungen
 
@@ -440,7 +440,7 @@ Wer vorsätzlich oder grobfahrlässig gegen eine Vorschrift dieses Gesetzes, ein
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 2007[^14]
+Datum des Inkrafttretens: 1. Juli 2007[^16]
 
 [^1]: SR 101
 [^2]: BBl 2005 5649
@@ -449,10 +449,12 @@ Datum des Inkrafttretens: 1. Juli 2007[^14]
 [^5]: Fassung gemäss Ziff. I 20 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^6]: [BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: Art. 8 des Zollgesetzes vom 18. März 2005 (SR 631.0).
 [^7]: Ausdruck gemäss Ziff. I 20 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^8]: SR 172.021
-[^9]: Ausdruck gemäss Änderung vom 13. Dez. 2002 des Schweizerischen Strafgesetzbuches (SR 311.0; AS 2006 3459).
-[^10]: SR 313.0
-[^11]: SR 313.0
+[^8]: SR 235.1
+[^9]: Zweiter Satz eingefügt durch Anhang 1 Ziff. II 51 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^10]: SR 172.021
+[^11]: Ausdruck gemäss Änderung vom 13. Dez. 2002 des Schweizerischen Strafgesetzbuches (SR 311.0; AS 2006 3459).
 [^12]: SR 313.0
-[^13]: Die Änderung kann unter AS 2007 2895 konsultiert werden.
-[^14]: BRB vom 15. Juni 2007 (AS 2007 2907)
+[^13]: SR 313.0
+[^14]: SR 313.0
+[^15]: Die Änderung kann unter AS 2007 2895 konsultiert werden.
+[^16]: BRB vom 15. Juni 2007

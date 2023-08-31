@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/385"
 title: "Loi fédérale du 6 octobre 2006 sur l'imposition de la bière (LIB)"
 short: "LIB"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/385/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-385-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/385/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-385-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
 641.411
 
-Loi fédérale<br>sur l’imposition de la bière**<sup>[^1]∗</sup>**
+Loi fédérale<br>sur l’imposition de la bière[^1]*
 
 (LIB)
 
-du 6 octobre 2006 (Etat le 1<sup>er</sup> janvier 2022)
+du 6 octobre 2006 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -196,7 +196,7 @@ L’impôt grevant la bière fabriquée sur le territoire douanier est dû pour 
 
 <sup>2</sup> La déclaration lie le fabricant et sert à fixer le montant de l’impôt. Le résultat d’un contrôle officiel est réservé.
 
-<sup>3</sup> Si l’OFDF conteste la déclaration, il fixe le montant de l’impôt par décision.
+<sup>3</sup> Si l’OFDF conteste la déclaration, il fixe le montant de l’impôt par décision. La fixation du montant de l’impôt peut intervenir sous la forme d’une décision individuelle automatisée selon l’art. 21 de la loi fédérale du 25 septembre 2020 sur la protection des données[^9].[^10]
 
 ###### Art. 18 Paiement de l’impôt
 
@@ -274,7 +274,7 @@ La prescription est interrompue:
 
 <sup>1</sup>
 
-La Confédération a, dans les cas suivants, un droit de gage légal sur la bière fabriquée sur le territoire douanier et soumise à l’impôt:[^9]
+La Confédération a, dans les cas suivants, un droit de gage légal sur la bière fabriquée sur le territoire douanier et soumise à l’impôt:[^11]
 
 - a. si le recouvrement de l’impôt paraît compromis;
 - b. si la personne assujettie est en retard dans le paiement de l’impôt.
@@ -336,7 +336,7 @@ L’art. 25 est applicable par analogie.
 
 <sup>1</sup> Les décisions rendues en première instance par la Direction générale des douanes peuvent faire l’objet d’une réclamation à la Direction générale des douanes dans les 30 jours à compter de leur notification. Les décisions de réquisition de sûretés font exception.
 
-<sup>2</sup> La procédure de réclamation est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^10].
+<sup>2</sup> La procédure de réclamation est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^12].
 
 ###### Art. 33 Recours
 
@@ -369,14 +369,14 @@ Sont des infractions fiscales:
 
 <sup>2</sup>
 
-En cas de circonstances aggravantes, le montant maximal de l’amende est augmenté de moitié. Une peine privative de liberté d’un an au plus peut également être prononcée[^11]. Sont réputés circonstances aggravantes:
+En cas de circonstances aggravantes, le montant maximal de l’amende est augmenté de moitié. Une peine privative de liberté d’un an au plus peut également être prononcée[^13]. Sont réputés circonstances aggravantes:
 
 - a. le fait d’embaucher une ou plusieurs personnes pour commettre une infraction;
 - b. le fait de commettre des infractions par métier ou par habitude.
 
 <sup>3</sup> Si le montant d’impôt soustrait ou mis en péril ne peut être déterminé exactement, il est évalué par l’OFDF.
 
-<sup>4</sup> Les art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^12] sont réservés.
+<sup>4</sup> Les art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^14] sont réservés.
 
 ###### Art. 36 Recel de l’impôt
 
@@ -394,7 +394,7 @@ Quiconque, laissé en possession de bière saisie à titre de gage fiscal par l�
 
 ###### Art. 39 Infractions commises dans une entreprise
 
-Si l’amende prévisible n’excède pas 100 000 francs et que l’enquête portant sur des personnes punissables en vertu de l’art. 6 DPA[^13] implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de l’amende.
+Si l’amende prévisible n’excède pas 100 000 francs et que l’enquête portant sur des personnes punissables en vertu de l’art. 6 DPA[^15] implique des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise (art. 7 DPA) au paiement de l’amende.
 
 ###### Art. 40 Concours
 
@@ -406,7 +406,7 @@ Quiconque contrevient, intentionnellement ou par négligence grave, à une dispo
 
 ###### Art. 42 Poursuite pénale et prescription
 
-<sup>1</sup> Les infractions sont poursuivies et jugées conformément au DPA[^14].
+<sup>1</sup> Les infractions sont poursuivies et jugées conformément au DPA[^16].
 
 <sup>2</sup> La poursuite et le jugement incombent à l’OFDF.
 
@@ -422,7 +422,7 @@ Quiconque contrevient, intentionnellement ou par négligence grave, à une dispo
 
 ###### Art. 44 Modification du droit en vigueur
 
-...[^15]
+...[^17]
 
 ###### Art. 45 Dispositions transitoires
 
@@ -440,21 +440,23 @@ Quiconque contrevient, intentionnellement ou par négligence grave, à une dispo
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2007[^16]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2007[^18]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2005 5321
 [^4]: RS 632.10 annexe. Conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général et ses modifications ne sont pas publiés au RO. Le tarif général est disponible sous le lien Internet http://www.ezv.admin.ch. Les mod. sont également insérées dans le tarif des douanes, qui peut être consulté à l’adresse Internet: www.tares.ch.
 [^5]: RS 631.0
 [^6]: Nouvelle teneur selon le ch. I 20 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^7]: [RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7, 1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2 ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1 art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131 al. 1]. Voir actuellement l’art. 8 de la loi du 18 mars 2005 sur les douanes (RS 631.0).
+[^7]: [RS 6 469; RO 1956 635; 1959 1397 art. 11 ch. III; 1973 644; 1974 1857 annexe ch. 7; 1980 1793 ch. I 1; 1992 1670 ch. III; 1994 1634 ch. I 3; 1995 1816; 1996 3371 annexe 2 ch. 2; 1997 2465 appendice ch. 13; 2000 1300 art. 92, 1891 ch. VI 6; 2002 248 ch. I 1 art. 41; 2004 4763 annexe ch. II 1; 2006 2197 annexe ch. 50. RO 2007 1411 art. 131 al. 1]. Voir actuellement l’art. 8 de la loi du 18 mars 2005 sur les douanes (RS 631.0).
 [^8]: Nouvelle expression selon le ch. I 20 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
-[^9]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^10]: RS 172.021
-[^11]: Terminologie adaptée à celle de la modification du 13 déc. 2002 du Code pénal (RS 311.0; RO 2006 3459).
-[^12]: RS 313.0
-[^13]: RS 313.0
+[^9]: RS 235.1
+[^10]: Phrase introduite par l’annexe 1 ch. II 51 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^11]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^12]: RS 172.021
+[^13]: Terminologie adaptée à celle de la modification du 13 déc. 2002 du Code pénal (RS 311.0; RO 2006 3459).
 [^14]: RS 313.0
-[^15]: La mod. peut être consultée au RO 2007 2895.
-[^16]: ACF du 15 juin 2007 (RO 2007 2907).
+[^15]: RS 313.0
+[^16]: RS 313.0
+[^17]: La mod. peut être consultée au RO 2007 2895.
+[^18]: ACF du 15 juin 2007 (RO 2007 2907).
