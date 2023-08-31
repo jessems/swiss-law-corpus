@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "521"
 title: "Studienordnung für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2023-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/521/versions/4065/show_as_json"
+version: "2023-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/521/versions/4134/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9946"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studienordnung<br>für die Ausbildung an der Hochschule Luzern, FH Zentralschweiz
 
-vom 13.06.2014 (Stand 01.03.2023)
+vom 13.06.2014 (Stand 01.09.2023)
 
 Der Fachhochschulrat der Hochschule Luzern,
 
@@ -470,9 +470,12 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 - b. eine abgeschlossene nicht einschlägige Berufslehre mit anerkannter Berufsmaturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf,
 - c. eine anerkannte gymnasiale Maturität und mindestens ein Jahr Berufspraxis in einem einschlägigen Beruf,
 - d. der Abschluss einer Technikerschule im entsprechenden Fachgebiet oder
-- e. eine andere gleichwertige, das heisst mindestens dreijährige Ausbildung auf Sekundarstufe II, mehrjährige Berufspraxis auf dem Gebiet der gewählten Studienrichtung und ein erfolgreiches Absolvieren des Zulassungsstudiums der Hochschule Luzern – Technik und Architektur.
+- e. \* eine andere gleichwertige, das heisst mindestens dreijährige Ausbildung auf Sekundarstufe II, mehrjährige Berufspraxis auf dem Gebiet der gewählten Studienrichtung und ein erfolgreiches Absolvieren des Zulassungsstudiums der Hochschule Luzern – Technik und Architektur,
+- f. \* sowie dem Ausbildungsniveau entsprechende Kenntnisse der Unterrichtssprache.
 
 <sup>2</sup> Dem Zulassungsstudium ist eine bestandene Aufnahmeprüfung für eine andere Schweizer Fachhochschule technischer Ausrichtung gleichgestellt, sofern diese das Niveau einer Berufsmaturitätsprüfung erreicht.
+
+<sup>3</sup> Für ein praxisintegriertes Bachelor-Studium in Ingenieurwissenschaften (BSc) wird eine anerkannte gymnasiale Maturität oder eine abgeschlossene nicht einschlägige Berufslehre mit anerkannter Berufsmaturität und ein von der Hochschule Luzern – Technik und Architektur validierter Ausbildungsvertrag mit einem Unternehmen vorausgesetzt. \*
 
 # A2 Anhang 2: Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Wirtschaft
 
@@ -500,7 +503,7 @@ und stellt den Antrag zur Genehmigung der Studienpläne für die Erlangung von L
 
 # A2a Anhang 2a: Voraussetzungen für die Zulassung zur Bachelor-Ausbildung an der Hochschule Luzern – Informatik \*
 
-###### Art. A2a-1 \* Bachelor Artificial Learning, Bachelor Informatik
+###### Art. A2a-1 \* Bachelor Artificial Intelligence and Machine Learning, Bachelor Informatik \*
 
 <sup>1</sup> Als Zulassungsvoraussetzungen für das erste Studienjahr der Bachelor-Ausbildung gelten:
 
@@ -684,11 +687,15 @@ G 2014 299
 | Art. 33 Abs. 1, f. | 14.06.2018 | 01.08.2018 | geändert | G 2018-042 |
 | Art. 39 Abs. 2 | 18.06.2020 | 01.09.2020 | geändert | G 2020-048 |
 | Art. 43a | 14.06.2018 | 01.08.2018 | eingefügt | G 2018-042 |
+| Art. A1-1 Abs. 1, e. | 31.08.2023 | 01.09.2023 | geändert | G 2023-084 |
+| Art. A1-1 Abs. 1, f. | 31.08.2023 | 01.09.2023 | eingefügt | G 2023-084 |
+| Art. A1-1 Abs. 3 | 31.08.2023 | 01.09.2023 | eingefügt | G 2023-084 |
 | Art. A2-1 | 29.03.2020 | 01.03.2021 | geändert | G 2021-020 |
 | Art. A2-1 Abs. 1, a., 3. | 29.03.2023 | 01.03.2023 | geändert | G 2023-034 |
 | Titel A2a | 01.09.2016 | 01.09.2016 | eingefügt | G 2016 239 |
 | Art. A2a-1 | 01.09.2016 | 01.09.2016 | eingefügt | G 2016 239 |
 | Art. A2a-1 | 18.06.2020 | 01.09.2020 | geändert | G 2020-048 |
+| Art. A2a-1 | 31.08.2023 | 01.09.2023 | Titel geändert | G 2023-084 |
 | Art. A2a-2 | 01.09.2016 | 01.09.2016 | eingefügt | G 2016 239 |
 | Art. A2a-2 | 30.08.2019 | 01.09.2019 | geändert | G 2019-037 |
 | Art. A2a-3 | 01.09.2016 | 01.09.2016 | eingefügt | G 2016 239 |
@@ -739,6 +746,10 @@ G 2014 299
 | 25.11.2021 | 01.01.2022 | Art. A4-1 Abs. 1 | geändert | G 2021-089 |
 | 25.11.2021 | 01.01.2022 | Art. A5-1 Abs. 1, d. | geändert | G 2021-089 |
 | 29.03.2023 | 01.03.2023 | Art. A2-1 Abs. 1, a., 3. | geändert | G 2023-034 |
+| 31.08.2023 | 01.09.2023 | Art. A1-1 Abs. 1, e. | geändert | G 2023-084 |
+| 31.08.2023 | 01.09.2023 | Art. A1-1 Abs. 1, f. | eingefügt | G 2023-084 |
+| 31.08.2023 | 01.09.2023 | Art. A1-1 Abs. 3 | eingefügt | G 2023-084 |
+| 31.08.2023 | 01.09.2023 | Art. A2a-1 | Titel geändert | G 2023-084 |
 
 [^1]: SRL Nr. 520
 [^2]: SR 151.3. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
