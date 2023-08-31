@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Ordinanza del 27 maggio 2020 sull'esecuzione della legislazione sulle derrate alimentari (OELDerr)"
 short: "OELDerr"
 lang: "it"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2020-460-20230801-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2020-460-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’esecuzione della legislazione sulle derrate alimentari
 
 (OELDerr)
 
-del 27 maggio 2020 (Stato 1° agosto 2023)
+del 27 maggio 2020 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1191,11 +1191,9 @@ Le autorità cantonali di esecuzione trattano i dati personali:
 
 ###### Art. 97 Forma del trattamento
 
-<sup>1</sup> I dati personali sono conservati in collezioni di dati sicure. Se si tratta di collezioni di dati elettroniche, sono rilasciati diritti di accesso individuali.
+<sup>1</sup> e <sup>2</sup> *...*[^42]
 
-<sup>2</sup> I dati personali sono resi anonimi, se questo non ostacola lo svolgimento dei compiti stabiliti dalla legislazione sulle derrate alimentari.
-
-<sup>3</sup> I dati relativi a procedimenti e sanzioni amministrativi o penali sono trattati in modo confidenziale, fatti salvi i casi in cui una base legale ne richieda la comunicazione.
+<sup>3</sup> I dati concernenti perseguimenti e sanzioni amministrativi o penali sono trattati in modo confidenziale, fatti salvi i casi in cui una base legale ne richieda la comunicazione.[^43]
 
 <sup>4</sup> Le autorità federali, le autorità cantonali di esecuzione e i terzi emanano regolamenti interni sulla forma del trattamento dei dati.
 
@@ -1209,7 +1207,7 @@ Le autorità cantonali di esecuzione trattano i dati personali:
 
 <sup>3</sup> Il DFI può prevedere che i dati siano trattati in un sistema d’informazione predisposto dall’USAV e che siano trasmessi esclusivamente attraverso interfacce amministrate dall’USAV.
 
-<sup>4</sup> Se un documento contiene più dati personali, i dati non necessariamente indispensabili per il destinatario sono cancellati o resi illeggibili.
+<sup>4</sup> Le autorità e i terzi scambiano soltanto i dati personali che sono necessari per il destinatario. Se un documento contiene più dati personali, i dati non necessari per il destinatario sono cancellati o resi illeggibili.[^44]
 
 ###### Art. 99 Scambio di dati fra i Cantoni
 
@@ -1233,7 +1231,7 @@ L’USAV, l’UDSC e le autorità cantonali di esecuzione scambiano dati persona
 
 Allo scopo di attuare gli obiettivi prefissati dalla legge sulle derrate alimentari, le autorità cantonali di esecuzione comunicano all’Ufficio federale dell’agricoltura i casi di inganno riguardanti:
 
-- a. le designazioni protette dei prodotti agricoli e dei relativi prodotti trasformati di cui agli articoli 14–16*a* e 63 della legge del 29 aprile 1998[^42] sull’agricoltura (LAgr);
+- a. le designazioni protette dei prodotti agricoli e dei relativi prodotti trasformati di cui agli articoli 14–16*a* e 63 della legge del 29 aprile 1998[^45] sull’agricoltura (LAgr);
 - b. la designazione protetta dei prodotti agricoli in virtù di un trattato internazionale concluso con la Svizzera;
 - c. e la dichiarazione dei prodotti ottenuti mediante metodi vietati in Svizzera di cui all’articolo 18 LAgr.
 
@@ -1257,7 +1255,7 @@ Le autorità federali, le autorità cantonali di esecuzione e i terzi scambiano 
 - b. un’azienda non rispetta le esigenze della legislazione sulle derrate alimentari;
 - c.
   una delle designazioni o la dichiarazione seguenti non sono conformi alle esigenze delle relative ordinanze o del relativo trattato interazionale:
-  - 1. una designazione protetta dei prodotti agricoli e dei relativi prodotti trasformati secondo gli articoli 14–16a e 63 LAgr[^43],
+  - 1. una designazione protetta dei prodotti agricoli e dei relativi prodotti trasformati secondo gli articoli 14–16a e 63 LAgr[^46],
   - 2. una designazione relativa a prodotti agricoli, protetta in virtù di un trattato internazionale concluso con la Svizzera,
   - 3. la dichiarazione dei prodotti ottenuti mediante metodi vietati in Svizzera di cui all’articolo 18 LAgr non sono conformi alle esigenze delle rispettive ordinanze o del rispettivo trattato internazionale.
 
@@ -1284,7 +1282,7 @@ L’USAV scambia dati personali con le autorità competenti di altri Paesi o con
 
 <sup>2</sup> I dati personali sono distrutti dopo dieci anni se non sono più necessari allo svolgimento dei compiti legali. In ogni caso sono distrutti o resi anonimi al massimo trenta anni dopo la loro raccolta.
 
-<sup>3</sup> Sono fatte salve la legge del 26 giugno 1998[^44] sull’archiviazione e le legislazioni cantonali sull’archiviazione.
+<sup>3</sup> Sono fatte salve la legge del 26 giugno 1998[^47] sull’archiviazione e le legislazioni cantonali sull’archiviazione.
 
 ## Capitolo 2: Trattamento di dati allo scopo di un’analisi dei rischi
 
@@ -1328,7 +1326,7 @@ I dati resi anonimi, trattati allo scopo di un’analisi dei rischi, possono ess
 
 <sup>3</sup> Le autorità federali e, se concedono la reciprocità, le autorità dei Cantoni e dei Comuni non devono pagare emolumenti se chiedono prestazioni per se stesse.
 
-<sup>4</sup> Sempre che la presente ordinanza non contenga un disciplinamento speciale, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^45] sugli emolumenti.
+<sup>4</sup> Sempre che la presente ordinanza non contenga un disciplinamento speciale, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^48] sugli emolumenti.
 
 ###### Art. 109 Calcolo degli emolumenti
 
@@ -1336,9 +1334,9 @@ Gli emolumenti per controlli e prestazioni ufficiali nonché per controlli appro
 
 ###### Art. 110 Esborsi
 
-Sono considerati esborsi i costi supplementari per i singoli controlli o le singole prestazioni. Oltre ai costi secondo l’articolo 6 capoverso 2 dell’ordinanza generale dellʼ8 settembre 2004[^46] sugli emolumenti, si tratta segnatamente:
+Sono considerati esborsi i costi supplementari per i singoli controlli o le singole prestazioni. Oltre ai costi secondo l’articolo 6 capoverso 2 dell’ordinanza generale dellʼ8 settembre 2004[^49] sugli emolumenti, si tratta segnatamente:
 
-- a. degli onorari secondo gli articoli 8*l–*8*t* OLOGA[^47];
+- a. degli onorari secondo gli articoli 8*l–*8*t* OLOGA[^50];
 - b. dei costi generati dalla raccolta di prove o da verifiche particolari.
 
 ###### Art. 111 Riscossione
@@ -1363,7 +1361,7 @@ Applicano emolumenti fino ai seguenti importi massimi:
 
 <sup>4</sup> In caso di contestazioni di lieve entità si rinuncia alla riscossione dell’emolumento.
 
-<sup>5</sup> I Cantoni riscuotono emolumenti in ogni caso per il controllo ufficiale delle aziende di sezionamento che necessitano di un’autorizzazione secondo l’articolo 21 ODerr[^48]. Questi emolumenti sono calcolati secondo il principio di cui al capoverso 3.
+<sup>5</sup> I Cantoni riscuotono emolumenti in ogni caso per il controllo ufficiale delle aziende di sezionamento che necessitano di un’autorizzazione secondo l’articolo 21 ODerr[^51]. Questi emolumenti sono calcolati secondo il principio di cui al capoverso 3.
 
 <sup>6</sup> Per prestazioni e controlli particolari che sono eseguiti su richiesta e che richiedono tempi superiori rispetto alla normale attività di controllo gli emolumenti sono calcolati secondo il principio di cui al capoverso 3.
 
@@ -1391,13 +1389,13 @@ L’USAV è l’autorità competente per il rilascio delle autorizzazioni alle a
 
 ###### Art. 116 Abrogazione di un altro atto normativo
 
-L’ordinanza del 16 dicembre 2016[^49] sull’esecuzione della legislazione sulle derrate alimentari è abrogata.
+L’ordinanza del 16 dicembre 2016[^52] sull’esecuzione della legislazione sulle derrate alimentari è abrogata.
 
 ###### Art. 117 Modifica di altri atti normativi
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^50]
+...[^53]
 
 ###### Art. 118 Disposizioni transitorie
 
@@ -1412,7 +1410,7 @@ In casi eccezionali l’attività di ispettore delle derrate alimentari, di cont
 - a. la persona raggiunge l’età ordinaria di pensionamento al più tardi il 30 giugno 2030;
 - b. la persona svolge almeno dal 1° luglio 2010 una professione legata all’esecuzione della legislazione sulle derrate alimentari.
 
-###### Art. 118a[^51] Disposizione transitoria relativa alla modifica del 10 gennaio 2022
+###### Art. 118a[^54] Disposizione transitoria relativa alla modifica del 10 gennaio 2022
 
 Le partite con le seguenti derrate alimentari già inviate al momento dell’entrata in vigore della modifica del 10 gennaio 2022 possono essere importate fino al 26 gennaio 2022 senza attestazione ufficiale e senza risultati delle campionature e delle analisi:
 
@@ -1420,7 +1418,7 @@ Le partite con le seguenti derrate alimentari già inviate al momento dell’ent
 - b. melanzane (*Solanum melongena*), peperoni dolci (*Capsicum annuum*), peperoni del genere *Capsicum* e fagioli asparago (*Vigna unguiculata* ssp. *sesquipedalis*, V*igna unguiculata* ssp. *unguiculata*) dalla Repubblica Dominicana; e
 - c. arance, mandarini (compresi tangerini e satsuma), clementine, wilkings e altri ibridi simili di agrumi dalla Turchia.
 
-###### Art. 118b[^52] Disposizione transitoria della modifica del 26 settembre 2022
+###### Art. 118b[^55] Disposizione transitoria della modifica del 26 settembre 2022
 
 Le partite con le seguenti derrate alimentari già inviate al momento dell’entrata in vigore della modifica del 26 settembre 2022 possono essere importate fino al 1° novembre 2022 senza attestazione ufficiale e senza risultati delle campionature e delle analisi:
 
@@ -1428,7 +1426,7 @@ Le partite con le seguenti derrate alimentari già inviate al momento dell’ent
 - b. miscele di additivi alimentari contenenti farina di semi di carrube o gomma di guar provenienti dall’India; e
 - c. miscele di additivi alimentari contenenti farina di semi di carrube provenienti dalla Malaysia o dalla Turchia.
 
-###### Art. 118c[^53] Disposizione transitoria della modifica dell’8 febbraio 2023
+###### Art. 118c[^56] Disposizione transitoria della modifica dell’8 febbraio 2023
 
 Le partite con le seguenti derrate alimentari già inviate al momento dell’entrata in vigore della modifica dell’8 febbraio 2023 possono essere importate fino al 16 aprile 2023 senza attestazione ufficiale e senza risultati delle campionature e delle analisi:
 
@@ -1439,7 +1437,7 @@ Le partite con le seguenti derrate alimentari già inviate al momento dell’ent
 - e. gombo (okra) dal Vietnam;
 - f. estratto di vaniglia proveniente dagli Stati Uniti.
 
-###### Art. 118d[^54] Disposizione transitoria della modifica del 7 luglio 2023
+###### Art. 118d[^57] Disposizione transitoria della modifica del 7 luglio 2023
 
 Le partite con le seguenti derrate alimentari già inviate al momento dell’entrata in vigore della modifica del 7 luglio 2023 possono essere importate fino al 10 settembre 2023 senza attestazione ufficiale e senza risultati delle campionature e delle analisi:
 
@@ -1465,7 +1463,7 @@ Allegato 2
 
 # Derrate alimentari non di origine animale provenienti da determinati Paesi che sono soggetti temporaneamente ai controlli ufficiali approfonditi secondo gli articoli 37−43
 
-- 1. Tutte le derrate alimentari iscritte nell’allegato I del regolamento di esecuzione (UE) 2019/1793[^55].
+- 1. Tutte le derrate alimentari iscritte nell’allegato I del regolamento di esecuzione (UE) 2019/1793[^58].
 - 2. La campionatura e l’analisi si basano sull’allegato III del regolamento di esecuzione qualora allo stesso rimandi l’allegato I.
 
 Allegato 3
@@ -1474,7 +1472,7 @@ Allegato 3
 
 # Derrate alimentari di origine non animale provenienti da determinati Paesi, per la cui importazione a causa del rischio di contaminazione da micotossine, da residui di pesticidi o di contaminazione microbica valgono i controlli approfonditi con condizioni supplementari di cui agli articoli 37–43
 
-- 1. Tutte le derrate alimentari iscritte nella tabella 1 dell’allegato II del regolamento di esecuzione (UE) 2019/1793[^56], ad eccezione della gomma di guar proveniente dall’India.
+- 1. Tutte le derrate alimentari iscritte nella tabella 1 dell’allegato II del regolamento di esecuzione (UE) 2019/1793[^59], ad eccezione della gomma di guar proveniente dall’India.
 - 2. Derrate alimentari nella tabella 2 dell’allegato II del regolamento di esecuzione, che a causa del rischio di contaminazione da micotossine sono elencate nella tabella 1 dell’allegato II e contengono una quantità superiore al 20 per cento della derrata alimentare interessata indicata nella tabella 1.
 - 3. Tutte le derrate alimentari iscritte nella tabella 3 dell’allegato II del regolamento di esecuzione.
 - 4. La campionatura e l’analisi si basano sull’allegato III del regolamento di esecuzione qualora allo stesso rimandi l’allegato II.
@@ -1499,7 +1497,7 @@ Allegato 4
 
 |  | Franchi |  |  |
 |---|---|---|---|
-| 2.1 | Autorizzazioni secondo gli articoli 17, 29, 31, 35, 38 e 50 ODerr[^57] |  | 200–50 000 |
+| 2.1 | Autorizzazioni secondo gli articoli 17, 29, 31, 35, 38 e 50 ODerr[^60] |  | 200–50 000 |
 | 2.2 | Autorizzazioni secondo le disposizioni del DFI sui nuovi tipi di derrate alimentari |  | 200–50 000 |
 
 ## 3. Esami
@@ -1535,16 +1533,16 @@ Allegato 5
 
 | Analita/i | Prodotto | Metodo |
 |---|---|---|
-| Nitrato | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 1882/2006 della Commissione del 19 dicembre 2006[^58] |
-| Micotossine | Tutte le derrate alimentari | Ai sensi degli allegati I e II del regolamento (CE) n. 401/2006 della Commissione del 23 febbraio 2006[^59] |
-| Arsenico (inorganico), piombo, cadmio, mercurio e stagno (inorganico) | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 333/2007 della Commissione del 28 marzo 2007[^60] |
+| Nitrato | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 1882/2006 della Commissione del 19 dicembre 2006[^61] |
+| Micotossine | Tutte le derrate alimentari | Ai sensi degli allegati I e II del regolamento (CE) n. 401/2006 della Commissione del 23 febbraio 2006[^62] |
+| Arsenico (inorganico), piombo, cadmio, mercurio e stagno (inorganico) | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 333/2007 della Commissione del 28 marzo 2007[^63] |
 | 3-Monocloro-1,2-propandiolo <br>e glicidil esteri degli acidi grassi | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 333/2007 della Commissione del 28 marzo 2007 |
-| Diossine e PCB | Tutte le derrate alimentari | Ai sensi degli allegati I-IV del regolamento (UE) n. 2017/644 della Commissione del 5 aprile 2017[^61] |
+| Diossine e PCB | Tutte le derrate alimentari | Ai sensi degli allegati I-IV del regolamento (UE) n. 2017/644 della Commissione del 5 aprile 2017[^64] |
 | Idrocarburi policiclici aromatici | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 333/2007 della Commissione del 28 marzo 2007 |
-| Acido erucico | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (UE) n. 2015/705 della Commissione del 30 aprile 2015[^62] |
+| Acido erucico | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (UE) n. 2015/705 della Commissione del 30 aprile 2015[^65] |
 | Atropina e scopolamina | Tutte le derrate alimentari | Ai sensi dell’allegato I parte J del regolamento (CE) n. 401/2006 della Commissione del 23 febbraio 2006 |
-| Tossine microbiche ai sensi dell’allegato 9 OCont | Tutte le derrate alimentari | Ai sensi dell’allegato III del regolamento (CE) n. 2074/2005 della Commissione del 5 dicembre 2005[^63] |
-| Contaminanti vari | Gelatina e collagene | Come da Farmacopea europea (Ph. Eur.) 10<sup>a</sup> edizione, monografia novembre 2018[^64] |
+| Tossine microbiche ai sensi dell’allegato 9 OCont | Tutte le derrate alimentari | Ai sensi dell’allegato III del regolamento (CE) n. 2074/2005 della Commissione del 5 dicembre 2005[^66] |
+| Contaminanti vari | Gelatina e collagene | Come da Farmacopea europea (Ph. Eur.) 10<sup>a</sup> edizione, monografia novembre 2018[^67] |
 
 Allegato 6
 
@@ -1567,7 +1565,7 @@ Allegato 6
   - k. linearità;
   - l. incertezza delle misurazioni;
   - m. altri criteri a scelta.
-- 2. I valori di precisione di cui al numero 1 lettera e sono ottenuti in seguito a una prova interlaboratorio condotta conformemente a un protocollo riconosciuto a livello internazionale (p.es. ISO 5725 «Accuratezza (esattezza e precisione) dei risultati e dei metodi di misurazione»)[^65] oppure, qualora si siano stabiliti criteri di efficienza per i metodi analitici, sono basati su prove di conformità ai criteri.
+- 2. I valori di precisione di cui al numero 1 lettera e sono ottenuti in seguito a una prova interlaboratorio condotta conformemente a un protocollo riconosciuto a livello internazionale (p.es. ISO 5725 «Accuratezza (esattezza e precisione) dei risultati e dei metodi di misurazione»)[^68] oppure, qualora si siano stabiliti criteri di efficienza per i metodi analitici, sono basati su prove di conformità ai criteri.
 - 3. I valori di ripetibilità e riproducibilità di cui al numero 1 lettere f e g devono essere indicati in una forma riconosciuta a livello internazionale (es. intervalli di confidenza al 95% ai sensi della norma ISO 5725 «Accuratezza (esattezza e precisione) dei risultati e dei metodi di misurazione»).
 - 4. I risultati della prova interlaboratorio sono pubblicati o messi liberamente a disposizione.
 - 5. I metodi di analisi applicabili in modo unitario a diversi gruppi di prodotti sono da preferire a quelli applicabili soltanto a prodotti singoli.
@@ -1612,7 +1610,7 @@ Allegato 8
 - 2. Coordinare le attività dei laboratori ufficiali con l’obiettivo di armonizzare e migliorare i metodi delle analisi, delle prove o delle diagnosi di laboratorio e il loro utilizzo.
 - 3. Organizzare eventualmente prove comparative interlaboratorio o prove valutative fra laboratori ufficiali, adottare adeguate misure successive sulla base di queste prove e informare l’USAV sui risultati dei test e sulle misure successive.
 - 4. Garantire la trasmissione all’USAV e ai laboratori ufficiali delle informazioni fornite dal laboratorio di riferimento dell’Unione europea.
-- 5. Assistere l’USAV sul piano scientifico e tecnico all’interno del suo campo di attività nell’attuare il piano di controllo nazionale e i programmi coordinati di controllo adottati ai sensi dell’articolo 18 OPCNP[^66].
+- 5. Assistere l’USAV sul piano scientifico e tecnico all’interno del suo campo di attività nell’attuare il piano di controllo nazionale e i programmi coordinati di controllo adottati ai sensi dell’articolo 18 OPCNP[^69].
 - 6. Validare eventualmente reagenti e lotti di reagenti, nonché gestire e aggiornare gli elenchi delle sostanze di riferimento e reagenti disponibili nonché dei produttori e fornitori di tali sostanze e reagenti.
 - 7. Tenere riunioni per lo scambio di esperienze e, se necessario, corsi di formazione per il personale dei laboratori ufficiali.
 - 8. Assistere l’USAV nella diagnosi di malattie e zoonosi trasmesse per via alimentare e in caso di partite non a norma analizzando agenti patogeni isolati per la conferma delle diagnosi, la caratterizzazione e la classificazione tassonomica.
@@ -1673,28 +1671,31 @@ Allegato 9
 [^39]: Correzione del 14 lug. 2020 (RU 2020 2907).
 [^40]: RS 811.11
 [^41]: RS 414.20
-[^42]: RS 910.1
-[^43]: RS 910.1
-[^44]: RS 152.1
-[^45]: RS 172.041.1
-[^46]: RS 172.041.1
-[^47]: RS 172.010.1
-[^48]: RS 817.02
-[^49]: [RU 2017 359, 2018 1251]
-[^50]: Le mod. possono essere consultate alla RU 2020 2465.
-[^51]: Introdotto dal n. I dell’O dell’USAV del 10 gen. 2022, in vigore dal 12 gen. 2022 (RU 2022 4).
-[^52]: Introdotto dal n. I dell’O dell’USAV del 26 set. 2022, in vigore dal 15 ott. 2022 (RU 2022 565).
-[^53]: Introdotto dal n. I dell’O dell’USAV dell’8 feb. 2023, in vigore dal 1° mar. 2023 (RU 2023 63).
-[^54]: Introdotto dal n. I dell’O dell’USAV del 7 lug. 2023, in vigore dal 1° ago. 2023 (RU 2023 380).
-[^55]: Regolamento di esecuzione (UE) 2019/1793 della Commissione, del 22 ottobre 2019, relativo all’incremento temporaneo dei controlli ufficiali e delle misure di emergenza che disciplinano l’ingresso nell’Unione di determinate merci provenienti da alcuni paesi terzi, e che attua i regolamenti (UE) 2017/625 e (CE) n. 178/2002 del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 669/2009, (UE) n. 884/2014, (UE) 2015/175, (UE) 2017/186 e (UE) 2018/1660 della Commissione, GU L 277 del 29.10.2019, pag. 89; modificato da ultimo dal regolamento di esecuzione (UE) 2023/1110, GU L 147 del 7.6.2023, pag. 111.
-[^56]: Cfr. la nota a piè di pagina relativa all’allegato 2.
-[^57]: RS 817.02
-[^58]: Regolamento (CE) n. 1882/2006 della Commissione, del 19 dicembre 2006, che stabilisce metodi di campionamento ed analisi per il controllo ufficiale del tenore di nitrati in alcuni prodotti alimentari, GU L 364 del 20.12.2006, pag. 25.
-[^59]: Regolamento (CE) n. 401/2006 della Commissione, del 23 febbraio 2006, relativo ai metodi di campionamento e di analisi per il controllo ufficiale dei tenori di micotossine nei prodotti alimentari, L 70 del 9.3.2006, pag. 12, modificato da ultimo dal regolamento (UE) n. 519/2014, GU L 147 del 17.5.2014, pag. 29.
-[^60]: Regolamento (CE) n. 333/2007 della Commissione, del 28 marzo 2007, relativo ai metodi di campionamento e di analisi per il controllo ufficiale dei tenori di piombo, cadmio, mercurio, stagno inorganico, 3-MCPD e benzo(a)pirene nei prodotti alimentari, GU L 88 del 29.03.2007, pag. 29, modificato da ultimo dal regolamento (UE) n. 2016/582, GU L 101 del 16.04.2016, pag. 3.
-[^61]: Regolamento (UE) 2017/644 della Commissione, del 5 aprile 2017, che stabilisce i metodi di campionamento e di analisi per il controllo dei livelli di diossine, PCB diossina-simili e PCB non diossina-simili in alcuni prodotti alimentari e che abroga il regolamento (UE) n. 589/2014, GU L 92 del 06.04.2017, pag. 9.
-[^62]: Regolamento (UE) 2015/705 della Commissione, del 30 aprile 2015, che stabilisce i metodi di campionamento e i criteri di rendimento per i metodi di analisi per il controllo ufficiale dei tenori di acido erucico negli alimenti e che abroga la direttiva 80/891/CEE della Commissione, GU L 113 del 1.5.2015, pag. 29.
-[^63]: Regolamento (CE) n. 2074/2005 della Commissione, del 5 dicembre 2005, recante modalità di attuazione relative a taluni prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio e all’organizzazione di controlli ufficiali a norma dei regolamenti del Parlamento europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004, deroga al regolamento (CE) n. 852/2004 del Parlamento europeo e del Consiglio e modifica dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005, pag. 27; modificato da ultimo dal regolamento (UE) 2019/1139, GU L 180 del 4.7.2019, pag. 12.
-[^64]: Le versioni originali della Farmacopea europea sono pubblicate dal Consiglio d’Europa. La versione originale in francese può essere ordinata presso l’Ufficio federale delle costruzioni e della logistica, Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.admin.ch, alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni. (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, bozze di singoli testi in lingua tedesca possono essere ottenute presso la Divisione farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
-[^65]: La norma può essere consultata gratuitamente o ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^66]: RS 817.032
+[^42]: Abrogati dall’all. 2 n. II 107 dell’O del 31 ago. 2022 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 568).
+[^43]: Nuovo testo giusta l’all. 2 n. II 107 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^44]: Nuovo testo giusta l’all. 2 n. II 107 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^45]: RS 910.1
+[^46]: RS 910.1
+[^47]: RS 152.1
+[^48]: RS 172.041.1
+[^49]: RS 172.041.1
+[^50]: RS 172.010.1
+[^51]: RS 817.02
+[^52]: [RU 2017 359, 2018 1251]
+[^53]: Le mod. possono essere consultate alla RU 2020 2465.
+[^54]: Introdotto dal n. I dell’O dell’USAV del 10 gen. 2022, in vigore dal 12 gen. 2022 (RU 2022 4).
+[^55]: Introdotto dal n. I dell’O dell’USAV del 26 set. 2022, in vigore dal 15 ott. 2022 (RU 2022 565).
+[^56]: Introdotto dal n. I dell’O dell’USAV dell’8 feb. 2023, in vigore dal 1° mar. 2023 (RU 2023 63).
+[^57]: Introdotto dal n. I dell’O dell’USAV del 7 lug. 2023, in vigore dal 1° ago. 2023 (RU 2023 380).
+[^58]: Regolamento di esecuzione (UE) 2019/1793 della Commissione, del 22 ottobre 2019, relativo all’incremento temporaneo dei controlli ufficiali e delle misure di emergenza che disciplinano l’ingresso nell’Unione di determinate merci provenienti da alcuni paesi terzi, e che attua i regolamenti (UE) 2017/625 e (CE) n. 178/2002 del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 669/2009, (UE) n. 884/2014, (UE) 2015/175, (UE) 2017/186 e (UE) 2018/1660 della Commissione, GU L 277 del 29.10.2019, pag. 89; modificato da ultimo dal regolamento di esecuzione (UE) 2023/1110, GU L 147 del 7.6.2023, pag. 111.
+[^59]: Cfr. la nota a piè di pagina relativa all’allegato 2.
+[^60]: RS 817.02
+[^61]: Regolamento (CE) n. 1882/2006 della Commissione, del 19 dicembre 2006, che stabilisce metodi di campionamento ed analisi per il controllo ufficiale del tenore di nitrati in alcuni prodotti alimentari, GU L 364 del 20.12.2006, pag. 25.
+[^62]: Regolamento (CE) n. 401/2006 della Commissione, del 23 febbraio 2006, relativo ai metodi di campionamento e di analisi per il controllo ufficiale dei tenori di micotossine nei prodotti alimentari, L 70 del 9.3.2006, pag. 12, modificato da ultimo dal regolamento (UE) n. 519/2014, GU L 147 del 17.5.2014, pag. 29.
+[^63]: Regolamento (CE) n. 333/2007 della Commissione, del 28 marzo 2007, relativo ai metodi di campionamento e di analisi per il controllo ufficiale dei tenori di piombo, cadmio, mercurio, stagno inorganico, 3-MCPD e benzo(a)pirene nei prodotti alimentari, GU L 88 del 29.03.2007, pag. 29, modificato da ultimo dal regolamento (UE) n. 2016/582, GU L 101 del 16.04.2016, pag. 3.
+[^64]: Regolamento (UE) 2017/644 della Commissione, del 5 aprile 2017, che stabilisce i metodi di campionamento e di analisi per il controllo dei livelli di diossine, PCB diossina-simili e PCB non diossina-simili in alcuni prodotti alimentari e che abroga il regolamento (UE) n. 589/2014, GU L 92 del 06.04.2017, pag. 9.
+[^65]: Regolamento (UE) 2015/705 della Commissione, del 30 aprile 2015, che stabilisce i metodi di campionamento e i criteri di rendimento per i metodi di analisi per il controllo ufficiale dei tenori di acido erucico negli alimenti e che abroga la direttiva 80/891/CEE della Commissione, GU L 113 del 1.5.2015, pag. 29.
+[^66]: Regolamento (CE) n. 2074/2005 della Commissione, del 5 dicembre 2005, recante modalità di attuazione relative a taluni prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio e all’organizzazione di controlli ufficiali a norma dei regolamenti del Parlamento europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004, deroga al regolamento (CE) n. 852/2004 del Parlamento europeo e del Consiglio e modifica dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005, pag. 27; modificato da ultimo dal regolamento (UE) 2019/1139, GU L 180 del 4.7.2019, pag. 12.
+[^67]: Le versioni originali della Farmacopea europea sono pubblicate dal Consiglio d’Europa. La versione originale in francese può essere ordinata presso l’Ufficio federale delle costruzioni e della logistica, Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.admin.ch, alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni. (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, bozze di singoli testi in lingua tedesca possono essere ottenute presso la Divisione farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
+[^68]: La norma può essere consultata gratuitamente o ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^69]: RS 817.032
