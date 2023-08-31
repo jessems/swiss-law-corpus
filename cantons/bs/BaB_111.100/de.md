@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 111.100"
 title: "Gemeindeordnung der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2019-12-01"
-source: "https://www.lexfind.ch/tolv/223210/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/240823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5028"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gemeindeordnung der Bürgergemeinde der Stadt Basel
 
 1)
 
-Vom 22. Oktober 1985 (Stand 1. Dezember 2019)
+Vom 22. Oktober 1985 (Stand 1. September 2023)
 Der Weitere Bürgerrat der Stadt Basel erlässt
 gemäss den §§ 9 und 10 des Gemeindegesetzes vom 17. Oktober 1984 2) für die Bürgergemeinde
 der Stadt Basel
@@ -28,8 +28,8 @@ I. Bestand
 Auf dem Gebiet der Einwohnergemeinde der Stadt Basel besteht die Bürgergemeinde der Stadt Basel.
 1
 
-II. Aufgaben und Führungsinstrumente 3)
-(II.) 1. Aufgaben 4) 5)
+II. Aufgaben und Führungsinstrumente *
+(II.) 1. Aufgaben 3) *
 § 2
 1
 
@@ -38,7 +38,7 @@ Die Bürgergemeinde hat folgende Aufgaben und Befugnisse:
 Sie erteilt das Gemeindebürgerrecht.
 2.
 Sie betreut Kranke, Betagte und Behinderte.
-3. 6)
+3. *
 …
 4.
 Sie betreut Kinder und Jugendliche.
@@ -50,42 +50,32 @@ Sie beaufsichtigt die ihr zugeordneten Stiftungen und Korporationen.
 Sie kann weitere, im städtischen Interesse liegende, nicht in die ausschliessliche Zuständigkeit von Bund und Kanton fallende Aufgaben übernehmen.
 
 (II.) 2. Führungsinstrumente
-§ 2a 7)
+§ 2a *
 
 …
 
-§ 2b 8)
+§ 2b *
 
 Produktegruppe
 
 Der Bürgergemeinderat beschliesst jede Produktegruppe und bestimmt deren Inhalt. Er legt für jede
-Produktegruppe übergeordnete Ziele und Steuerungsvorgaben fest. 9)
+Produktegruppe übergeordnete Ziele und Steuerungsvorgaben fest. *
 2
 Die Steuerungsvorgaben bestimmen in den Grundzügen Menge und Qualität der zu erbringenden
 Leistungen und der zu erzielenden Wir-kungen.
 3
 Der Bürgergemeinderat bestimmt den Detaillierungsgrad der Vor-gaben.
+4
+Er kann für einzelne Produktegruppen auf Steuerungsvorgaben ver-zichten, wenn er dafür über keinen oder wenig Ermessensspielraum verfügt.
 1
 
 1)
 2)
 3)
-4)
-5)
-6)
-7)
-8)
-9)
 
 Vom Regierungsrat genehmigt am 12. 11. 1985.
 SG 170.000.
-Titel II in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-Titel 1 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 2b eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Fassung vom 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
 
 1
 
@@ -93,17 +83,14 @@ Gemeindeordnung
 
 BaB 111.100
 
-Er kann für einzelne Produktegruppen auf Steuerungsvorgaben ver-zichten, wenn er dafür über keinen oder wenig Ermessensspielraum verfügt.
-5
 Die Produktegruppen der Christoph Merian Stiftung betreffend die Verwendung des Ertragsanteils
 der Bürgergemeinde können vom Bürgergemeinderat wie vorgelegt beschlossen oder zurückgewiesen
-werden. Im Gegensatz zu den Produktegruppen der Institutionen bzw. der Zentralen Dienste ist hier
-eine materielle Änderung nicht möglich. 10)
+werden. Im Gegensatz zu den Produktegruppen der Institutionen bzw. der Zentralen Dienste ist hier eine materielle Änderung nicht möglich. *
 6
-Für den Fall einer Zurückweisung durch den Bürgergemeinderat bleiben die bisherigen Produktegruppen solange gültig, bis neue Produktegruppen rechtskräftig beschlossen sind. 11)
-4
+Für den Fall einer Zurückweisung durch den Bürgergemeinderat bleiben die bisherigen Produktegruppen solange gültig, bis neue Produktegruppen rechtskräftig beschlossen sind. *
+5
 
-§ 2c 12)
+§ 2c *
 
 Globalkredite
 
@@ -113,7 +100,7 @@ Sowohl Aufwendungen als auch Erträge sind darzustellen. Beschlos-sen wird die D
 Aufwand und Ertrag (Nettokredit).
 1
 
-§ 2d 13)
+§ 2d *
 
 Leistungsaufträge
 
@@ -124,14 +111,14 @@ Ohne rechtskräftigen Leistungsauftrag dürfen nur unumgängliche Verpflichtunge
 1
 2
 
-§ 2e 14)
+§ 2e *
 
 Geltungsdauer der Leistungsaufträge
 
 Die Leistungsaufträge können höchstens mit einer Geltungsdauer von sechs Jahren beschlossen werden.
 1
 
-§ 2f 15)
+§ 2f *
 
 Finanzierungsvorbehalt
 
@@ -139,7 +126,7 @@ Der Bürgergemeinderat darf nur Leistungsaufträge beschliessen, wenn die Finanz
 verbundenen Aufwendungen nachgewiesen ist.
 1
 
-§ 2g 16)
+§ 2g *
 
 Kreditübertragung
 
@@ -149,7 +136,7 @@ frei von einem Rechnungsjahr auf ein anderes übertragen.
 Bei Ablauf der Geltungsdauer verfallen nicht beanspruchte Kredite.
 1
 
-§ 2h 17)
+§ 2h *
 
 Produktesummenbudget
 
@@ -161,31 +148,7 @@ Der Bürgergemeinderat ist beim jährlichen Beschluss über die Produktesummenbu
 Vorbehalten bleibt § 12a.
 1
 
-10)
-11)
-12)
-13)
-14)
-15)
-16)
-17)
-
-Eingefügt am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Eingefügt am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 2c eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 2d eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 2e eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 2f eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 2g eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 2h eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-
-2
-
-Gemeindeordnung
-
-§ 2i 18)
-
-BaB 111.100
+§ 2i *
 
 Jahresbericht
 
@@ -197,7 +160,13 @@ Der Jahresbericht zeigt auf, wie erforderliche Korrekturen vorgenommen werden, u
 Antrag, wenn der Bürgergemeinderat für die Korrekturen zuständig ist.
 1
 
-§ 2j 19)
+2
+
+Gemeindeordnung
+
+§ 2j *
+
+BaB 111.100
 
 Produktesummenrechnung
 
@@ -209,7 +178,7 @@ Art der Rechnungslegung und Detaillierungsgrad richten sich nach dem Produktesum
 Gleichzeitig beschliesst der Bürgergemeinderat die Bilanzen.
 1
 
-§ 2k 20)
+§ 2k *
 
 Produkte mit Produktekrediten
 
@@ -219,10 +188,10 @@ Er kann die Produktegruppen mit dem entsprechenden Globalkredit in einzelne Prod
 3
 Er beauftragt die Institutionen, die Christoph Merian Stiftung und die Zentralen Dienste jährlich mit
 der Umsetzung. Er kann dafür Leistungsvereinbarungen erstellen. Er lässt den Beauftragten die für
-wirtschaftliches Verhalten nötigen Handlungsspielräume. 21)
+wirtschaftliches Verhalten nötigen Handlungsspielräume. *
 1
 
-§ 2l 22)
+§ 2l *
 
 Controlling
 
@@ -243,54 +212,36 @@ Oberstes Organ der Bürgergemeinde ist die Gesamtheit der in den Angelegenheiten
 1
 
 § 4
-1
-2
 
 Wahl- und Stimmrecht
 
-Die Stimmberechtigten üben ihr Wahl- und Stimmrecht an der Urne oder brieflich aus. 23)
-Wahl- und Stimmberechtigung richtet sich nach der Kantonsverfassung. 24)
-
-18)
-19)
-20)
-21)
-22)
-23)
-24)
-
-§ 2i eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 2j eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 2k eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Fassung vom 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 2l eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 4 Abs. 1 geändert durch § 87 der O betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel vom 8. 12. 1992 (wirksam seit 13.
-2. 1993).
-§ 4 Abs. 2 in der Fassung des BGB vom 6. 2. 2007 (wirksamm seit 5. 9. 2007).
+Die Stimmberechtigten üben ihr Wahl- und Stimmrecht an der Urne oder brieflich aus. *
+Wahl- und Stimmberechtigung richtet sich nach der Kantonsverfassung. *
+3
+Mitglieder des Regierungsrates, die vom Bürgerrat zu wählenden Mitarbeitenden und die von der
+Kommission der Christoph Merian Stiftung zu wählenden Angestellten sind in die Behörden der Bürgergemeinde nicht wählbar. *
+4
+Niemand kann gleichzeitig Mitglied des Bürgerrates und des Bürgergemeinderates sein.
+5
+Mitglieder des Bürgergemeinderates dürfen nicht als persönliche Mitarbeitende des Gesamtbürgerrates oder eines einzelnen Bürgerrates regelmässig und massgeblich den Bürgerrat bei seinen Beschlüssen und Entscheiden beraten und bei deren Vorbereitung mitwirken. Mitglieder des Bürgergemeinderates oder des Bürgerrates der Stadt Basel dürfen insbesondere nicht gleichzeitig Mitarbeitende der
+Zentralen Dienste der Bürgergemeinde der Stadt Basel sein oder als leitende Angestellte in einem
+Arbeitsverhältnis mit einer Institution der Bürgergemeinde oder mit der Christoph Merian Stiftung stehen. Im Einzelfall entscheidet der Bürgerrat abschliessend. *
+6
+Niemand kann gleichzeitig Mitglied der Aufsichtskommission und der Kommission der Christoph
+Merian Stiftung sein. *
+7
+…*
+1
+2
 
 3
 
 Gemeindeordnung
 
-BaB 111.100
-
-Mitglieder des Regierungsrates, die vom Bürgerrat zu wählenden Mitarbeitenden und die von der
-Kommission der Christoph Merian Stiftung zu wählenden Angestellten sind in die Behörden der Bürgergemeinde nicht wählbar. 25)
-4
-Niemand kann gleichzeitig Mitglied des Bürgerrates und des Bürgergemeinderates sein.
-5
-Mitglieder des Bürgergemeinderates dürfen nicht als persönliche Mitarbeitende des Gesamtbürgerrates oder eines einzelnen Bürgerrates regelmässig und massgeblich den Bürgerrat bei seinen Beschlüs sen und Entscheiden beraten und bei deren Vorbereitung mitwirken. Mitglieder des Bürgergemeinderates oder des Bürgerrates der Stadt Basel dürfen insbesondere nicht gleichzeitig Mitarbeitende der
-Zentralen Dienste der Bürgergemeinde der Stadt Basel sein oder als leitende Angestellte in einem
-Arbeitsverhältnis mit einer Institution der Bürgergemeinde oder mit der Christoph Merian Stiftung stehen. Im Einzelfall entscheidet der Bürgerrat abschliessend. 26)
-6
-Niemand kann gleichzeitig Mitglied der Aufsichtskommission und der Kommission der Christoph
-Merian Stiftung sein. 27)
-7
-… 28)
-3
-
 § 5
 1
+
+BaB 111.100
 
 Wahl des Gemeindeparlamentes
 
@@ -306,7 +257,7 @@ Tagen nach erfolgter Veröffentlichung beim Bürgerrat schriftlich verlangt wird
 Mindestens 2'000 Stimmberechtigte können beim Bürgergemeinderat mit einer Initiative das Begehren um Erlass, Abänderung oder Aufhebung einer in dessen Kompetenz fallenden Ordnung oder eines
 dem Referendum unterliegenden Beschlusses stellen.
 3
-… 29)
+…*
 1
 
 § 7
@@ -315,7 +266,7 @@ Petition
 
 Das Petitionsrecht ist gewährleistet.
 Gegenstand einer Petition können die Gemeindeverwaltung oder Angelegenheiten sein, welche die
-Interessen der Bürgergemeinde betreffen oder im Rahmen des Aufsichtsrechtes über die ihr zugeord neten Stiftungen und Korporationen liegen.
+Interessen der Bürgergemeinde betreffen oder im Rahmen des Aufsichtsrechtes über die ihr zugeordneten Stiftungen und Korporationen liegen.
 1
 2
 
@@ -327,7 +278,7 @@ Stellung, Grösse und Wahl
 Der Bürgergemeinderat ist die oberste Behörde der Bürgergemeinde. Er besteht aus 40 Mitgliedern
 und wird im Proporzverfahren jeweilen im zweiten Quartal des Wahljahres gewählt.
 2
-… 30)
+…*
 1
 
 § 9
@@ -340,33 +291,11 @@ ersten Hälfte September des Wahljahres stattzufinden hat.
 Das vierte Amtsjahr beginnt jeweils am 15. September.
 1
 
-25)
-26)
-27)
-28)
-29)
-30)
-
-§ 4 Abs. 3 in der Fassung des BGB vom 6. 2. 2007 (wirksam seit 5. 9. 2007).
-§ 4 Abs. 5 beigefügt durch BGB vom 6. 2. 2007 (wirksam seit 5. 9. 2007).
-§ 4 Abs. 6 beigefügt durch BGB vom 6. 2. 2007 (wirksam seit 5. 9. 2007).
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 6 Abs. 3 aufgehoben durch § 87 der O betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel vom 8. 12. 1992 (wirksam seit
-13. 2. 1993).
-§ 8 Abs. 2 aufgehoben durch § 87 der O betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel vom 8. 12. 1992 (wirksam seit
-13. 2. 1993).
-
-4
-
-Gemeindeordnung
-
 § 10
-
-BaB 111.100
 
 Einberufung
 
-Der Bürgergemeinderat wird durch den Präsidenten/die Präsidentin im Einvernehmen mit dem Bürgerrat jährlich wenigstens zweimal einberufen. 31)
+Der Bürgergemeinderat wird durch den Präsidenten/die Präsidentin im Einvernehmen mit dem Bürgerrat jährlich wenigstens zweimal einberufen. *
 2
 Ausserdem wird er einberufen:
 1.
@@ -384,98 +313,69 @@ Auf Beschluss des Bürgerrates.
 Aufgaben und Befugnisse
 
 In die Zuständigkeit des Bürgergemeinderates fallen folgende Geschäfte, soweit nicht gesetzliche
-Vorschriften oder von ihm genehmigte wichtige Verträge etwas anderes bestimmen: 32)
+Vorschriften oder von ihm genehmigte wichtige Verträge etwas anderes bestimmen: *
 1.
 Erlass der Gemeindeordnung;
-33)
-1a.
+1a. *
 Erlass der Ordnung betreffend die politischen Rechte;
 2.
 Erlass der eigenen Geschäftsordnung;
 3.
 Erlass der Geschäftsordnung des Bürgerrates;
-3a. 34)
+3a. *
 …
-35)
-3b.
-Beschluss der Produktegruppen mit Globalkredit und der entsprechenden Leistungsaufträge;
-3c. 36)
-Beschluss der Produktsummenbudgets;
-37)
-3d.
-Beschluss der Produktesummenrechnungen;
-3e. 38)
-Beschluss des Jahresberichts;
-4.
-Oberaufsicht über die Gemeindeverwaltung;
-5. 39)
-…
-6.
-Erlass von Ordnungen über die Erhebung von Abgaben;
-7.
-Erlass der Ordnungen über die Regelung der Dienstverhältnisse und Besoldungen der
-Mitarbeiter;
-8.
-Genehmigung der vom Bürgerrat abgeschlossenen wichtigen Verträge;
-9.
-Wahl seines Präsidenten/seiner Präsidentin, seines Statthalters/seiner Statthalterin sowie
-die übrigen sich aus seiner Geschäftsordnung ergebenden Wahlen;
-10.
-Wahl der Mitglieder des Bürgerrates und – aus deren Mitte – des Präsidenten/der Präsi dentin und des Statthalters/der Statthalterin;
-11.
-Bestätigung der ersten Wahl des Bürgerratsschreibers/der Bürgerratsschreiberin;
-11a. 40) Wahl der Mitglieder der Aufsichtskommission und der Sachkommissionen mit ihren Präsidien sowie der Einbürgerungskommission unter Vorbehalt von § 19;
-11b. 41) Bildung weiterer Departemente und Direktionen;
-12. 42)
-…
-12a. 43) Zuordnung der Vermögenswerte in das Finanz- oder Verwaltungsvermögen;
-13.
-Bewilligung von Ausgaben, soweit sie die Kompetenz des Bürgerrates übersteigen;
 1
 
-31)
-32)
-33)
-34)
-35)
-36)
-37)
-38)
-39)
-40)
-41)
-42)
-43)
-
-§ 10 Abs. 1 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 11, Einleitungssatz, in der Fassung des BGB vom 3. 4. 2001 (wirksam seit 1. 7. 2001).
-§ 11 Ziff. 1a eingefügt durch § 87 der O betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel vom 8. 12. 1992 (wirksam seit
-13. 2. 1993).
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 11 Ziff. 3b eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 11 Ziff. 3c eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 11 Ziff. 3d eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 11 Ziff. 3e eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 11 Ziff. 5 aufgehoben durch den BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 11 Ziff. 11a eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 11 Ziff. 11b eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 11 Ziff. 12 aufgehoben durch BGB vom 19. 6. 2012 (wirksam seit 22. 9. 2012).
-§ 11 Ziff. 12a eingefügt durch BGB vom 17. 12. 1991 (wirksam seit 11. 3. 1992).
-
-5
+4
 
 Gemeindeordnung
 
-14. 44)
+3b. *
+3c. *
+3d. *
+3e. *
+4.
+5. *
+6.
+7.
+8.
+9.
+10.
+11.
+11a. *
+11b. *
+12. *
+12a. *
+13.
+14. *
 15.
-16. 45)
+16. *
 17.
-18. 46)
+18. *
 
 § 12
 
 BaB 111.100
 
+Beschluss der Produktegruppen mit Globalkredit und der entsprechenden Leistungsaufträge;
+Beschluss der Produktsummenbudgets;
+Beschluss der Produktesummenrechnungen;
+Beschluss des Jahresberichts;
+Oberaufsicht über die Gemeindeverwaltung;
+…
+Erlass von Ordnungen über die Erhebung von Abgaben;
+Erlass der Ordnungen über die Regelung der Dienstverhältnisse und Besoldungen der
+Mitarbeiter;
+Genehmigung der vom Bürgerrat abgeschlossenen wichtigen Verträge;
+Wahl seines Präsidenten/seiner Präsidentin, seines Statthalters/seiner Statthalterin sowie
+die übrigen sich aus seiner Geschäftsordnung ergebenden Wahlen;
+Wahl der Mitglieder des Bürgerrates und – aus deren Mitte – des Präsidenten/der Präsi dentin und des Statthalters/der Statthalterin;
+Bestätigung der ersten Wahl des Bürgerratsschreibers/der Bürgerratsschreiberin;
+Wahl der Mitglieder der Aufsichtskommission und der Sachkommissionen mit ihren Präsidien sowie der Einbürgerungskommission unter Vorbehalt von § 19;
+Bildung weiterer Departemente und Direktionen;
+…
+Zuordnung der Vermögenswerte in das Finanz- oder Verwaltungsvermögen;
+Bewilligung von Ausgaben, soweit sie die Kompetenz des Bürgerrates übersteigen;
 Beschlussfassung über die Aufnahme von Darlehen, soweit sie die Kompetenz des Bürgerrates übersteigen;
 Bewilligung von Grundstückgeschäften, soweit sie die Kompetenz des Bürgerrates übersteigen;
 …
@@ -484,16 +384,16 @@ Verwendung des der Bürgergemeinde zustehenden Anteils am Ertrag der Christoph M
 Fakultatives Referendum und Genehmigungsvorbehalt
 
 Die Beschlüsse gemäss § 11 unterliegen mit Ausnahme der Ziff. 3c, 3d, 3e, 4, 5, 9, 10, 11, 11a, 11b,
-12, 17 und 18 dem Referendum. 47)
+12, 17 und 18 dem Referendum. *
 2
 Sie können, sofern sie dringlich sind, vom Bürgergemeinderat mit einer Mehrheit von drei Vierteln
 der Stimmenden dem Referendum entzogen werden.
 3
 Die dem Regierungsrat zur Genehmigung zu unterbreitenden Beschlüsse bestimmen sich nach dem
-Gemeindegesetz. 48)
+Gemeindegesetz. *
 1
 
-§ 12a 49)
+§ 12a *
 
 Einflussnahme des Bürgergemeinderats auf beschlossene Produktegruppen
 
@@ -504,15 +404,22 @@ bereitstellt.
 2bis
 Ist erkennbar, dass ein verabschiedeter Leistungsauftrag (Produktegruppe inklusive Globalbudget)
 während der beschlossenen Geltungsdauer vollständig oder teilweise nicht eingehalten werden kann,
-beantragt der Bürgerrat dem Bürgergemeinderat eine Anpassung. 50)
+beantragt der Bürgerrat dem Bürgergemeinderat eine Anpassung. *
 3
 Im Übrigen kann der Bürgergemeinderat seine Vorgaben während der Geltungsdauer nur dann ändern, wenn sich die Verhältnisse grundlegend verändert haben und dies nicht voraussehbar war.
-4
-Im gegenseitigen Einvernehmen zwischen Bürgergemeinderat und Bürgerrat können die Vorgaben
-jederzeit geändert werden.
 1
 
-§ 12b 51)
+5
+
+Gemeindeordnung
+
+BaB 111.100
+
+Im gegenseitigen Einvernehmen zwischen Bürgergemeinderat und Bürgerrat können die Vorgaben
+jederzeit geändert werden.
+4
+
+§ 12b *
 
 Vereinbarungen mit langer Dauer
 
@@ -521,41 +428,15 @@ Will der Bürgerrat mit den Beauftragten oder mit Dritten eine Vereinbarung absc
 
 (III.) 2a. Die Kommissionen des Bürgergemeinderats
 (III.2a.) a) Die Aufsichtskommission
-§ 12c 52)
+§ 12c *
 1
-
-Bestand
 
 Der Bürgergemeinderat wählt aus seiner Mitte die 7 Mitglieder der Aufsichtskommission.
 
-44)
-45)
-46)
-47)
-48)
-49)
-50)
-51)
-52)
-
-Fassung vom 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 11 Ziff. 18 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 12 Abs. 1 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Fassung vom 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 12a eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Eingefügt am 18. Juni 2019, in Kraft seit 1. Dezember 2019 (KB 21.09.2019)
-§ 12b eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 12c eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-
-6
-
-Gemeindeordnung
-
-§ 12d 53)
+§ 12d *
 1
 
-BaB 111.100
+Bestand
 
 Zuständigkeiten
 
@@ -581,7 +462,7 @@ Sie kann ausnahmsweise Sachverständige beiziehen.
 2
 
 (III.2a) b) Die Sachkommissionen
-§ 12e 54)
+§ 12e *
 1
 
 Bestand
@@ -589,12 +470,12 @@ Bestand
 Der Bürgergemeinderat wählt aus seiner Mitte in die
 1.
 Kommission Bürgerspital 7 Mitglieder;
-2. 55)
+2. *
 …
-3.
-Kommission Waisenhaus 5 Mitglieder.
+3. *
+Kommission Waisenhaus 7 Mitglieder.
 
-§ 12f 56)
+§ 12f *
 
 Zuständigkeiten
 
@@ -611,16 +492,22 @@ Die Sachkommissionen können innerhalb ihres Aufgabenbereichs von sich aus Probl
 und parlamentarische Vorstösse einreichen.
 3
 
-§ 12g 57)
+§ 12g *
+1
 
 Arbeitsweise
 
 Die Sachkommissionen pflegen den Kontakt zu den Institutionen.
+6
+
+Gemeindeordnung
+
+BaB 111.100
+
 Die Sachkommissionen laden in der Regel den entsprechenden Leitungsausschuss an ihre Sitzungen
 ein.
 3
 Sie können ausnahmsweise Sachverständige beiziehen.
-1
 2
 
 (III.) 3. Der Bürgerrat
@@ -631,35 +518,16 @@ Grösse, Wahl und Amtsdauer
 Der Bürgerrat besteht aus sieben Mitgliedern, die vom Bürgergemeinderat in dessen konstituierender
 Sitzung aus den Stimmberechtigten der Bürgergemeinde auf eine Amtsdauer von sechs Jahren gewählt
 werden.
-1
-
-53)
-54)
-55)
-56)
-57)
-
-§ 12d eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 12e eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 12f eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 12g eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-
-7
-
-Gemeindeordnung
-
-BaB 111.100
-
+2
 Die Wahl erfolgt im ersten und zweiten Wahlgang nach dem Grundsatz des absoluten Mehr. Erreichen im ersten und zweiten Wahlgang weniger Kandidaten als zu wählen sind das absolute Mehr, so
 entscheidet im dritten Wahlgang das relative Mehr. Bei gleicher Stimmenzahl entscheidet das Los.
 3
 In der gleichen Sitzung und, wenn keine Gesamterneuerungswahlen stattfinden, in der Junisitzung
-werden aus der Mitte des Bürgerrates Präsident/Präsidentin und Statthalter/Statthalterin für die Amtsdauer eines Jahres gewählt mit Amtsantritt an der konstituierenden Sitzung im ersten Amtsjahr und je weils am 15. September in den folgenden Jahren. Nach Ablauf seiner vollen Amtsdauer sind Präsi dent/Präsidentin und Statthalter/Statthalterin für die nächste Amtsdauer in das gleiche Amt nicht mehr
-wählbar. 58)
+werden aus der Mitte des Bürgerrates Präsident/Präsidentin und Statthalter/Statthalterin für die Amtsdauer eines Jahres gewählt mit Amtsantritt an der konstituierenden Sitzung im ersten Amtsjahr und je weils am 15. September in den folgenden Jahren. Nach Ablauf seiner vollen Amtsdauer sind Präsident/Präsidentin und Statthalter/Statthalterin für die nächste Amtsdauer in das gleiche Amt nicht mehr
+wählbar. *
 4
-… 59)
-2
+…*
+1
 
 § 14
 
@@ -669,32 +537,29 @@ Der Bürgerrat ist die ausführende Behörde und besorgt alle Geschäfte der Bü
 dem Bürgergemeinderat vorbehalten sind.
 2
 Dem Bürgerrat kommen namentlich folgende Aufgaben und Befugnisse zu, soweit nicht gesetzliche
-Vorschriften oder vom Bürgergemeinderat genehmigte wichtige Verträge etwas anderes bestimmen: 60)
+Vorschriften oder vom Bürgergemeinderat genehmigte wichtige Verträge etwas anderes bestimmen: *
 1.
 Vertretung der Gemeinde nach aussen;
 2.
 Festlegung der wesentlichen Ziele der Bürgergemeinde;
 3.
 Leitung der Gemeindeverwaltung;
-4. 61)
+4. *
 Gewährleistung der einheitlichen Anwendung des Personalrechts;
 5.
 Verwaltung des Bürgergutes im Rahmen seiner Ausgabenbefugnisse;
 6.
 Vorbereitung und Vollzug der Beschlüsse des Bürgergemeinderates;
-62)
-7.
+7. *
 …
-7a. 63)
+7a. *
 Beschluss der Produkte mit den entsprechenden Produktekrediten; Beschluss des Umsetzungsauftrages an die Institutionen, die Christoph Merian Stiftung und die Zentralen
 Dienste;
-64)
-7b.
+7b. *
 Beschluss über die Ergebnisse der Finanzbuchhaltung (Rechnungswesen);
 8.
 Behandlung der Bürgerrechtsbegehren;
-65)
-8a.
+8a. *
 Erlass der Reglemente über die Zuständigkeiten der Departemente und der Leitungsausschüsse;
 9.
 Erlass der zur Erfüllung der Gemeindeaufgaben nötigen Reglemente mit Einschluss der
@@ -709,42 +574,19 @@ Orientierung des Bürgergemeinderates über wichtige Beschlüsse;
 Information der Bevölkerung.
 1
 
-§ 14a 66)
+§ 14a *
 1
 2
 
 Finanz- und Verwaltungsvermögen
 
 Der Bürgerrat verwaltet das Finanz- und Verwaltungsvermögen.
-… 67)
-
-58)
-59)
-60)
-61)
-62)
-63)
-64)
-65)
-66)
-67)
-
-§ 13 Abs. 3 in der Fassung des BGB vom 5. 11. 1991 (wirksam seit 1. 9. 1993).
-§ 13 Abs. 4 aufgehoben durch BGB vom 5. 11. 1991 (wirksam seit 1. 9. 1993).
-§ 14 Abs. 2, Einleitungssatz, in der Fassung des BGB vom 3. 4. 2001 (wirksam seit 1. 7. 2001).
-§ 14 Abs. 2 Ziff. 4 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 14 Abs. 2 Ziff. 7 aufgehoben durch den BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Fassung vom 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 14 Abs. 2 Ziff. 7b beigefügt durch den BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 14 Abs. 2 Ziff. 8a beigefügt durch den BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 14a eingefügt durch BGB vom 17. 12. 1991 (wirksam seit 11. 3. 1992).
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-
-8
+…*
+7
 
 Gemeindeordnung
 
-§ 14b 68)
+§ 14b *
 
 BaB 111.100
 
@@ -755,11 +597,10 @@ Aufgabe erworben, veräussert oder umgelagert werden können, sowie von Dritten 
 2
 Der Bürgerrat verfügt darüber abschliessend.
 3
-Der Bürgerrat informiert den Bürgergemeinderat mit dem Jahresbericht über die Entwicklung des Finanzvermögens, über die abgewickelten Liegenschaftsgeschäfte, die Anlagen und die übrigen Transaktionen. 69)
-a) 70)
+Der Bürgerrat informiert den Bürgergemeinderat mit dem Jahresbericht über die Entwicklung des Finanzvermögens, über die abgewickelten Liegenschaftsgeschäfte, die Anlagen und die übrigen Transaktionen. *
+a) *
 …
-71)
-b)
+b) *
 …
 1
 
@@ -768,29 +609,29 @@ Der Bürgerrat verfügt abschliessend über die Verwendung des der Bürgergemein
 
 § 15
 
-Verwaltungsvermögen 72)
+Verwaltungsvermögen *
 
 Als Verwaltungsvermögen gelten Vermögenswerte, welche direkt der Erfüllung einer bestimmten
-Aufgabe der Bürgergemeinde dienen. 73)
+Aufgabe der Bürgergemeinde dienen. *
 2
-Der Bürgerrat beschliesst Investitionen bis CHF 1.5 Mio. im Einzelfall. 74)
+Der Bürgerrat beschliesst Investitionen bis CHF 1.5 Mio. im Einzelfall. *
 3
-Über gebundene Ausgaben verfügt der Bürgerrat abschliessend. 75)
+Über gebundene Ausgaben verfügt der Bürgerrat abschliessend. *
 4
 Der Bürgerrat kann abschliessend bis zum Betrag von CHF 2 Mio. Liegenschaften erwerben, verkau fen und mit Baurechten belasten. Diese Kompetenzsumme erhöht sich auf den doppelten Betrag, wenn
-die Aufsichtskommission des Bürgergemeinderates zustimmt. 76)
+die Aufsichtskommission des Bürgergemeinderates zustimmt. *
 5
 Der Bürgerrat informiert den Bürgergemeinderat mit dem Jahresbericht über die Entwicklung des
-Verwaltungsvermögens. 77)
+Verwaltungsvermögens. *
 1
 
-(III.) 4. Einbürgerungskommission 78)
-§ 16 79)
+(III.) 4. Einbürgerungskommission *
+§ 16 *
 Dem Bürgerrat steht eine Einbürgerungskommission zur Seite, welcher er einen Teil seiner Aufgaben
 und Befugnisse überträgt.
 1
 
-§ 17 80)
+§ 17 *
 
 …
 
@@ -799,55 +640,15 @@ und Befugnisse überträgt.
 Zusammensetzung
 
 Die Einbürgerungskommission besteht aus der Präsidentin oder dem Präsidenten, der Statthalterin
-oder dem Statthalter sowie weiteren 10 Mitgliedern. 81)
+oder dem Statthalter sowie weiteren 10 Mitgliedern. *
 2
 Die Einbürgerungskommission tagt in der Regel in getrennten Kammern, die durch die Präsidentin
-oder den Präsidenten beziehungsweise durch die Statthalterin oder den Statthalter geleitet werden. 82)
+oder den Präsidenten beziehungsweise durch die Statthalterin oder den Statthalter geleitet werden. *
 3
-Ausnahmsweise kann die Leitung einer Kammer durch die Präsidentin oder den Präsidenten beziehungsweise durch die Statthalterin oder den Statthalter auf ein Mitglied übertragen werden. 83)
+Ausnahmsweise kann die Leitung einer Kammer durch die Präsidentin oder den Präsidenten beziehungsweise durch die Statthalterin oder den Statthalter auf ein Mitglied übertragen werden. *
 1
 
-68)
-69)
-70)
-71)
-72)
-73)
-74)
-75)
-76)
-77)
-78)
-79)
-80)
-81)
-82)
-83)
-
-§ 14b eingefügt durch BGB vom 17. 12. 1991 (wirksam seit 11. 3. 1992).
-Fassung vom 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 15 Titel in der Fassung des BGB vom 17. 12. 1991 (wirksam seit 11. 3. 1992).
-§ 15 Abs. 1 in der Fassung des BGB vom 17. 12. 1991 (wirksam seit 11. 3. 1992).
-Fassung vom 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 15 Abs. 3 in der Fassung des BGB vom 17. 12. 1991 (wirksam seit 11. 3. 1992).
-Fassung vom 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Eingefügt am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Titel in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 16 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 17 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 18 Abs. 1 in der Fassung des BGB vom 10. 12. 2013 (wirksam seit 1. 8. 2014).
-§ 18 Abs. 2 in der Fassung des BGB vom 10. 12. 2013 (wirksam seit 1. 8. 2014).
-§ 18 Abs. 3 beigefügt durch BGB vom 10. 12. 2013 (wirksam seit 1. 8. 2014).
-
-9
-
-Gemeindeordnung
-
-§ 19 84)
-
-BaB 111.100
+§ 19 *
 
 Wahl
 
@@ -858,7 +659,13 @@ Alle übrigen Mitglieder der Einbürgerungskommission werden durch den Bürgerge
 in der Bürgergemeinde Stimmberechtigten gewählt.
 1
 
-§ 20 85)
+8
+
+Gemeindeordnung
+
+§ 20 *
+
+BaB 111.100
 
 Aufgaben und Befugnisse
 
@@ -866,12 +673,12 @@ Die Einbürgerungskommission begutachtet alle Begehren um Aufnahme in das Bürge
 Basel nach den geltenden Gesetzen und behandelt weitere Geschäfte, die sich auf Bürgerrechtsangelegenheiten beziehen. Sie besorgt die Organisation und die Durchführung von Bürgerkundekursen.
 1
 
-§ 21 86)
+§ 21 *
 
 …
 
-(III.) 5. Die Departemente 87)
-§ 21a 88)
+(III.) 5. Die Departemente *
+§ 21a *
 1
 
 Bestand
@@ -883,8 +690,7 @@ die Zentralen Dienste;
 das Bürgerspital;
 3.
 das Waisenhaus;
-89)
-4.
+4. *
 …
 5.
 die selbständige öffentlichrechltiche Christoph Merian Stiftung.
@@ -897,7 +703,7 @@ Jedem Departement und der Christoph Merian Stiftung wird aus der Mitte des Bürg
 Statthalterin oder ein Statthalter zugeordnet.
 2
 
-§ 21b 90)
+§ 21b *
 
 Zuständigkeiten
 
@@ -908,39 +714,13 @@ Bürgerrat und im Bürgergemeinderat die Geschäfte ihres Departements beziehung
 Der Bürgerrat bestimmt die weiteren Zuständigkeiten mittels Reglement.
 1
 
-(III.)5A. … 91)
-§ 21c 92)
-
-84)
-85)
-86)
-87)
-88)
-89)
-90)
-91)
-92)
+(III.)5A. … *
+§ 21c *
 
 …
 
-§ 19 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 20 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 21 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-5. Abschnitt (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 21a (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 21b (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-
-10
-
-Gemeindeordnung
-
-BaB 111.100
-
-(III.)5B. Die Leitungsausschüsse 93)
-§ 21d 94)
+(III.)5B. Die Leitungsausschüsse *
+§ 21d *
 
 Bestand
 
@@ -953,26 +733,33 @@ Vorbehalten bleiben vertraglich vereinbarte Vertretungen Dritter in den Leitungs
 Die Zuständigkeiten des Leitungsausschusses werden bei der Christoph Merian Stiftung von deren
 Kommission wahrgenommen.
 5
-… 95)
+…*
 1
 2
 
-§ 21e 96)
+§ 21e *
 
 Zuständigkeiten
 
 Die Leitungsausschüsse bereiten die Geschäfte der Institutionen und der Zentralen Dienste zuhanden
 des Bürgerrats und des Bürgergemeinderats vor.
-2
-Sie genehmigen die Bestimmungen über die Organisation und die Zuständigkeiten der Direktionen.
-3
-… 97)
-4
-Der Bürgerrat bestimmt die weiteren Zuständigkeiten der Leitungsausschüsse mittels Reglement.
 1
 
-(III.)5C. Die Direktionen 98)
-§ 21f 99)
+9
+
+Gemeindeordnung
+
+BaB 111.100
+
+Sie genehmigen die Bestimmungen über die Organisation und die Zuständigkeiten der Direktionen.
+…*
+4
+Der Bürgerrat bestimmt die weiteren Zuständigkeiten der Leitungsausschüsse mittels Reglement.
+2
+3
+
+(III.)5C. Die Direktionen *
+§ 21f *
 
 Bestand
 
@@ -982,7 +769,7 @@ und Direktoren geführt.
 Diese vollziehen die Beschlüsse der Organe der Bürgergemeinde Basel.
 1
 
-§ 21g 100)
+§ 21g *
 
 Zuständigkeiten
 
@@ -991,85 +778,56 @@ Die Direktionen stellen sicher, dass die ihnen zustehenden Aufgaben im Rahmen de
 Sie setzen die erforderlichen Führungsinstrumente ein und erfassen alle zur betrieblichen Steuerung
 notwendigen Daten, bereiten diese auf und stellen die für die politische Steuerung wesentlichen Er kenntnisse zuhanden der übergeordneten Organe zusammen.
 3
-Ihnen obliegen alle Zuständigkeiten, die nicht ausdrücklich einem anderen Organ zustehen. 101)
+Ihnen obliegen alle Zuständigkeiten, die nicht ausdrücklich einem anderen Organ zustehen. *
 4
 Sie können die Organisation und die Zuständigkeiten unter Vorbehalt der Genehmigung durch den
-Leitungsausschuss beziehungsweise durch die Kommission der Christoph Merian Stiftung selber bestimmen. 102)
+Leitungsausschuss beziehungsweise durch die Kommission der Christoph Merian Stiftung selber bestimmen. *
 1
 
-(III.)6. … 103)
-§ 21h 104)
+(III.)6. … *
+§ 21h *
 
 …
 
-§ 21i 105)
+§ 21i *
 
 …
 
-93)
-94)
-95)
-96)
-97)
-98)
-99)
-100)
-101)
-102)
-103)
-104)
-105)
-
-Abschnittstitel 5B. eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 21d (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 21e (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Abschnittstitel 5C. eingefügt durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 21f (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 21g (beigefügt durch BGB vom 27. 4. 1999) in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Fassung vom 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Eingefügt am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-
-11
-
-Gemeindeordnung
-
-§ 21j 106)
+§ 21j *
 
 …
 
-§ 21k 107)
+§ 21k *
 
 …
 
-§ 21l 108)
+§ 21l *
 
 …
 
-BaB 111.100
-
-IV. Gemeindeverwaltung 109)
+IV. Gemeindeverwaltung *
 (IV.)1. Zentralverwaltung
-§ 22 110)
+§ 22 *
 
 …
 
 (IV.)2. Bürgerspital
-§ 23 111)
+§ 23 *
 
 …
 
 (IV.)3. Sozialhilfe der Stadt Basel
-§ 24 112)
+§ 24 *
 
 …
+10
+
+Gemeindeordnung
+
+BaB 111.100
 
 (IV.)4. Bürgerliches Waisenhaus
-§ 25 113)
+§ 25 *
 
 …
 
@@ -1093,36 +851,10 @@ Mitte bestimmt.
 
 Amtsdauer
 
-Die Amtsdauer der Kommissionsmitglieder beträgt sechs Jahre. Bei grobem Fehlverhalten ist die Abberufung eines Kommissionsmitglieds durch den Bürgerrat möglich. 114)
+Die Amtsdauer der Kommissionsmitglieder beträgt sechs Jahre. Bei grobem Fehlverhalten ist die Abberufung eines Kommissionsmitglieds durch den Bürgerrat möglich. *
 1
 
-106)
-107)
-108)
-109)
-110)
-111)
-112)
-113)
-114)
-
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-Aufgehoben am 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-§ 21l (beigefügt durch BGB vom 3. 4. 2001) aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Abschn. IV aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 22 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 23 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 24 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 25 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-Fassung vom 28. März 2017, in Kraft seit 1. Oktober 2017 (KB 19.08.2017)
-
-12
-
-Gemeindeordnung
-
 § 28
-
-BaB 111.100
 
 Aufgaben
 
@@ -1130,10 +862,10 @@ Die Kommission der Christoph Merian Stiftung leitet die Geschäfte der Stiftung 
 Vermögen nach den Bestimmungen des Merianschen Testaments und nach einem vom Bürgerrat zu
 genehmigenden Reglement.
 2
-… 115)
+…*
 1
 
-§ 29 116)
+§ 29 *
 
 …
 
@@ -1155,7 +887,13 @@ Die E. Zünfte, die Ehrengesellschaften Kleinbasels, die Vorstadtgesellschaften 
 Kleinhüningen mit der Stadt Basel vom 10. Oktober 1907 und Ziff. 2 der diesbezüglichen Vereinba rung zwischen dem Bürgerrat Basel und dem Bürgerrat von Kleinhüningen vom 11. Oktober 1906 sowie § 21 lit. c des Gemeindegesetzes vom 17. Oktober 1984.
 1
 
+11
+
+Gemeindeordnung
+
 § 32
+
+BaB 111.100
 
 Organisation
 
@@ -1175,7 +913,7 @@ Der Vorstand leitet die Geschäfte, nimmt Neuaufnahmen vor und verwaltet das Ver
 Vermögensverwaltung
 
 Die Korporationen dürfen ihr Vermögen den Zwecken, denen es gemäss Stiftungsvorschriften oder
-infolge feststehender Übung gewidmet ist, nicht entfremden und sollen es möglichst ungeschmälert er halten.
+infolge feststehender Übung gewidmet ist, nicht entfremden und sollen es möglichst ungeschmälert erhalten.
 2
 Erwerb und Verkauf von Liegenschaften, deren Verpfändung und Belastung mit Baurechten, Verwendung von Vermögenswerten für Neubauten und grössere Umbauten oder für andere Unternehmungen sowie Verkauf und Verpfändung von Altertümern, Dokumenten, Kunst- und Wertgegenständen
 unterliegen der Genehmigung des Bürgerrates.
@@ -1183,19 +921,7 @@ unterliegen der Genehmigung des Bürgerrates.
 Die Korporationen haben ihre Jahresrechnung dem Bürgerrat jährlich zur Genehmigung vorzulegen.
 1
 
-115)
-116)
-
-§ 28 Abs. 2 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-§ 29 aufgehoben durch BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005).
-
-13
-
-Gemeindeordnung
-
 § 34
-
-BaB 111.100
 
 Reglement
 
@@ -1231,19 +957,2801 @@ Beschluss des Weitern Bürger-Rates betreffend Organisation der Bürger-Korporat
 Kleinhüningen vom 18. Juni 1908.
 1
 
-§ 36a 117)
+§ 36a *
 
 …
 
+12
+
+Gemeindeordnung
+
+BaB 111.100
+
 Diese Gemeindeordnung ist nach erfolgter Genehmigung durch den Regierungsrat zu publizieren. Sie
 unterliegt dem Referendum und wird gleichzeitig mit dem Gemeindegesetz vom 17. Oktober 1984
-wirksam. 118)
+wirksam. 4)
 
-117)
-118)
+4)
 
-§ 36a (eingefügt durch BGB vom 8. 11. 1994) aufgehoben durch BGB vom 27. 4. 1999 (wirksam seit 1. 1. 1999, publiziert am 12. 6. 1999).
 Vom RR genehmigt am 12. 11. 1985. Diese Gemeindeordnung ist nicht wie das Gemeindegesetz am 1. 1. 1986, sondern erst am 18. 6. 1986
 wirksam geworden, nachdem sie in der Volksabstimmung vom 6./8. 6. 1986 angenommen worden war (KtBl 1986 I 883).
 
+13
+
+BaB 111.100
+
+Gemeindeordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+22.10.1985
+
+17.10.1984
+
+Erlass
+
+Erstfassung
+
+KB 23.11.1985
+
+05.11.1991
+
+01.09.1993
+
+§ 13 Abs. 3
+
+geändert
+
+-
+
+05.11.1991
+
+01.09.1993
+
+§ 13 Abs. 4
+
+aufgehoben
+
+-
+
+17.12.1991
+
+11.03.1992
+
+§ 11 Abs. 1, lit. 12a.
+
+eingefügt
+
+-
+
+17.12.1991
+
+11.03.1992
+
+§ 14a
+
+eingefügt
+
+-
+
+17.12.1991
+
+11.03.1992
+
+§ 14b
+
+eingefügt
+
+-
+
+17.12.1991
+
+11.03.1992
+
+§ 15
+
+Titel geändert
+
+-
+
+17.12.1991
+
+11.03.1992
+
+§ 15 Abs. 1
+
+geändert
+
+-
+
+17.12.1991
+
+11.03.1992
+
+§ 15 Abs. 3
+
+geändert
+
+-
+
+08.12.1992
+
+13.02.1993
+
+§ 4 Abs. 1
+
+geändert
+
+-
+
+08.12.1992
+
+13.02.1993
+
+§ 6 Abs. 3
+
+aufgehoben
+
+-
+
+08.12.1992
+
+13.02.1993
+
+§ 8 Abs. 2
+
+aufgehoben
+
+-
+
+08.12.1992
+
+13.02.1993
+
+§ 11 Abs. 1, lit. 1a.
+
+eingefügt
+
+-
+
+27.04.1999
+
+01.01.1999
+
+§ 36a
+
+aufgehoben
+
+-
+
+03.04.2001
+
+01.07.2001
+
+§ 2 Abs. 1, lit. 3.
+
+geändert
+
+-
+
+03.04.2001
+
+01.07.2001
+
+§ 11 Abs. 1
+
+geändert
+
+-
+
+03.04.2001
+
+01.07.2001
+
+§ 14 Abs. 2
+
+geändert
+
+-
+
+03.04.2001
+
+01.07.2001
+
+Titel (III.)6.
+
+eingefügt
+
+-
+
+03.04.2001
+
+01.07.2001
+
+§ 21h
+
+eingefügt
+
+-
+
+03.04.2001
+
+01.07.2001
+
+§ 21i
+
+eingefügt
+
+-
+
+03.04.2001
+
+01.07.2001
+
+§ 21j
+
+eingefügt
+
+-
+
+03.04.2001
+
+01.07.2001
+
+§ 21k
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+Titel II.
+
+geändert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+Titel (II.) 1.
+
+geändert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 2a
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 2b
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 2c
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 2d
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 2e
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 2f
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 2g
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 2h
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 2i
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 2j
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 2k
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 2l
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 10 Abs. 1
+
+geändert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 11 Abs. 1, lit. 3a.
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 11 Abs. 1, lit. 3b.
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 11 Abs. 1, lit. 3c.
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 11 Abs. 1, lit. 3d.
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 11 Abs. 1, lit. 3e.
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 11 Abs. 1, lit. 5.
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 11 Abs. 1, lit. 11a.
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 11 Abs. 1, lit. 11b.
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 11 Abs. 1, lit. 18.
+
+geändert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 12 Abs. 1
+
+geändert
+
+-
+
 14
+
+BaB 111.100
+
+Gemeindeordnung
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+02.11.2004
+
+06.09.2005
+
+§ 12a
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 12b
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 12c
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 12d
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 12e
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 12f
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 12g
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 14 Abs. 2, lit. 4.
+
+geändert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 14 Abs. 2, lit. 7.
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 14 Abs. 2, lit. 7a.
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 14 Abs. 2, lit. 7b.
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 14 Abs. 2, lit. 8a.
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 14b Abs. 3
+
+geändert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 15 Abs. 2
+
+geändert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 15 Abs. 4
+
+geändert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+Titel (III.) 4.
+
+geändert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 16
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 17
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 19
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 20
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 21
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+Titel (III.) 5.
+
+geändert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 21a
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 21b
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+Titel (III.)5A.
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 21c
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+Titel (III.)5B.
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 21d
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 21e
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+Titel (III.)5C.
+
+eingefügt
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 21f
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 21g
+
+totalrevidiert
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 21h Abs. 3
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 21i Abs. 3
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 21j Abs. 2
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 21l
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+Titel IV.
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 22
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 23
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 24
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 25
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 28 Abs. 2
+
+aufgehoben
+
+-
+
+02.11.2004
+
+06.09.2005
+
+§ 29
+
+aufgehoben
+
+-
+
+06.02.2007
+
+05.09.2007
+
+§ 4 Abs. 2
+
+geändert
+
+-
+
+06.02.2007
+
+05.09.2007
+
+§ 4 Abs. 3
+
+geändert
+
+-
+
+06.02.2007
+
+05.09.2007
+
+§ 4 Abs. 5
+
+eingefügt
+
+-
+
+06.02.2007
+
+05.09.2007
+
+§ 4 Abs. 6
+
+eingefügt
+
+-
+
+06.02.2007
+
+05.09.2007
+
+§ 4 Abs. 7
+
+eingefügt
+
+-
+
+19.06.2012
+
+22.09.2012
+
+§ 11 Abs. 1, lit. 12.
+
+geändert
+
+-
+
+10.12.2013
+
+01.08.2014
+
+§ 18 Abs. 1
+
+geändert
+
+-
+
+15
+
+BaB 111.100
+
+Gemeindeordnung
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+10.12.2013
+
+01.08.2014
+
+§ 18 Abs. 2
+
+geändert
+
+-
+
+10.12.2013
+
+01.08.2014
+
+§ 18 Abs. 3
+
+eingefügt
+
+-
+
+28.03.2017
+
+01.10.2017
+
+§ 2 Abs. 1, lit. 3.
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 2a
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 2b Abs. 1
+
+geändert
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 2b Abs. 5
+
+eingefügt
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 2b Abs. 6
+
+eingefügt
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 2k Abs. 3
+
+geändert
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 4 Abs. 7
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 11 Abs. 1, lit. 3a.
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 11 Abs. 1, lit. 14.
+
+geändert
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 11 Abs. 1, lit. 16.
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 12 Abs. 3
+
+geändert
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 12e Abs. 1, lit. 2.
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 14 Abs. 2, lit. 7a.
+
+geändert
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 14a Abs. 2
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 14b Abs. 3
+
+geändert
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 14b Abs. 3, lit. a)
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 14b Abs. 3, lit. b)
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 15 Abs. 2
+
+geändert
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 15 Abs. 4
+
+geändert
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 15 Abs. 5
+
+eingefügt
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 21a Abs. 1, lit. 4.
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+Titel (III.)5A.
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 21c
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 21d Abs. 5
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 21e Abs. 3
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 21g Abs. 3
+
+geändert
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 21g Abs. 4
+
+eingefügt
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+Titel (III.)6.
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 21h
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 21i
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 21j
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 21k
+
+aufgehoben
+
+KB 19.08.2017
+
+28.03.2017
+
+01.10.2017
+
+§ 27 Abs. 1
+
+geändert
+
+KB 19.08.2017
+
+18.06.2019
+
+01.12.2019
+
+§ 12a Abs. 2
+
+eingefügt
+
+KB 21.09.2019
+
+21.03.2023
+
+01.09.2023
+
+§ 12e Abs. 1, lit. 3.
+
+geändert
+
+KB 17.06.2023
+
+bis
+
+16
+
+BaB 111.100
+
+Gemeindeordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+22.10.1985
+
+17.10.1984
+
+Erstfassung
+
+KB 23.11.1985
+
+Titel II.
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+Titel (II.) 1.
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+§ 2 Abs. 1, lit. 3.
+
+03.04.2001
+
+01.07.2001
+
+geändert
+
+-
+
+§ 2 Abs. 1, lit. 3.
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 2a
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 2a
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 2b
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 2b Abs. 1
+
+28.03.2017
+
+01.10.2017
+
+geändert
+
+KB 19.08.2017
+
+§ 2b Abs. 5
+
+28.03.2017
+
+01.10.2017
+
+eingefügt
+
+KB 19.08.2017
+
+§ 2b Abs. 6
+
+28.03.2017
+
+01.10.2017
+
+eingefügt
+
+KB 19.08.2017
+
+§ 2c
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 2d
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 2e
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 2f
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 2g
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 2h
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 2i
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 2j
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 2k
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 2k Abs. 3
+
+28.03.2017
+
+01.10.2017
+
+geändert
+
+KB 19.08.2017
+
+§ 2l
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 4 Abs. 1
+
+08.12.1992
+
+13.02.1993
+
+geändert
+
+-
+
+§ 4 Abs. 2
+
+06.02.2007
+
+05.09.2007
+
+geändert
+
+-
+
+§ 4 Abs. 3
+
+06.02.2007
+
+05.09.2007
+
+geändert
+
+-
+
+§ 4 Abs. 5
+
+06.02.2007
+
+05.09.2007
+
+eingefügt
+
+-
+
+§ 4 Abs. 6
+
+06.02.2007
+
+05.09.2007
+
+eingefügt
+
+-
+
+§ 4 Abs. 7
+
+06.02.2007
+
+05.09.2007
+
+eingefügt
+
+-
+
+§ 4 Abs. 7
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 6 Abs. 3
+
+08.12.1992
+
+13.02.1993
+
+aufgehoben
+
+-
+
+§ 8 Abs. 2
+
+08.12.1992
+
+13.02.1993
+
+aufgehoben
+
+-
+
+§ 10 Abs. 1
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+§ 11 Abs. 1
+
+03.04.2001
+
+01.07.2001
+
+geändert
+
+-
+
+§ 11 Abs. 1, lit. 1a.
+
+08.12.1992
+
+13.02.1993
+
+eingefügt
+
+-
+
+§ 11 Abs. 1, lit. 3a.
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 11 Abs. 1, lit. 3a.
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 11 Abs. 1, lit. 3b.
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 11 Abs. 1, lit. 3c.
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 11 Abs. 1, lit. 3d.
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 11 Abs. 1, lit. 3e.
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 11 Abs. 1, lit. 5.
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 11 Abs. 1, lit. 11a.
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 11 Abs. 1, lit. 11b.
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 11 Abs. 1, lit. 12.
+
+19.06.2012
+
+22.09.2012
+
+geändert
+
+-
+
+§ 11 Abs. 1, lit. 12a.
+
+17.12.1991
+
+11.03.1992
+
+eingefügt
+
+-
+
+§ 11 Abs. 1, lit. 14.
+
+28.03.2017
+
+01.10.2017
+
+geändert
+
+KB 19.08.2017
+
+§ 11 Abs. 1, lit. 16.
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+17
+
+BaB 111.100
+
+Gemeindeordnung
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 11 Abs. 1, lit. 18.
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+§ 12 Abs. 1
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+§ 12 Abs. 3
+
+28.03.2017
+
+01.10.2017
+
+geändert
+
+KB 19.08.2017
+
+§ 12a
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 12a Abs. 2
+
+18.06.2019
+
+01.12.2019
+
+eingefügt
+
+KB 21.09.2019
+
+§ 12b
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 12c
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 12d
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 12e
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 12e Abs. 1, lit. 2.
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 12e Abs. 1, lit. 3.
+
+21.03.2023
+
+01.09.2023
+
+geändert
+
+KB 17.06.2023
+
+§ 12f
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 12g
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 13 Abs. 3
+
+05.11.1991
+
+01.09.1993
+
+geändert
+
+-
+
+§ 13 Abs. 4
+
+05.11.1991
+
+01.09.1993
+
+aufgehoben
+
+-
+
+§ 14 Abs. 2
+
+03.04.2001
+
+01.07.2001
+
+geändert
+
+-
+
+§ 14 Abs. 2, lit. 4.
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+§ 14 Abs. 2, lit. 7.
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 14 Abs. 2, lit. 7a.
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 14 Abs. 2, lit. 7a.
+
+28.03.2017
+
+01.10.2017
+
+geändert
+
+KB 19.08.2017
+
+§ 14 Abs. 2, lit. 7b.
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 14 Abs. 2, lit. 8a.
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 14a
+
+17.12.1991
+
+11.03.1992
+
+eingefügt
+
+-
+
+§ 14a Abs. 2
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 14b
+
+17.12.1991
+
+11.03.1992
+
+eingefügt
+
+-
+
+§ 14b Abs. 3
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+§ 14b Abs. 3
+
+28.03.2017
+
+01.10.2017
+
+geändert
+
+KB 19.08.2017
+
+§ 14b Abs. 3, lit. a)
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 14b Abs. 3, lit. b)
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 15
+
+17.12.1991
+
+11.03.1992
+
+Titel geändert
+
+-
+
+§ 15 Abs. 1
+
+17.12.1991
+
+11.03.1992
+
+geändert
+
+-
+
+§ 15 Abs. 2
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+§ 15 Abs. 2
+
+28.03.2017
+
+01.10.2017
+
+geändert
+
+KB 19.08.2017
+
+§ 15 Abs. 3
+
+17.12.1991
+
+11.03.1992
+
+geändert
+
+-
+
+§ 15 Abs. 4
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+§ 15 Abs. 4
+
+28.03.2017
+
+01.10.2017
+
+geändert
+
+KB 19.08.2017
+
+§ 15 Abs. 5
+
+28.03.2017
+
+01.10.2017
+
+eingefügt
+
+KB 19.08.2017
+
+Titel (III.) 4.
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+§ 16
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 17
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 18 Abs. 1
+
+10.12.2013
+
+01.08.2014
+
+geändert
+
+-
+
+§ 18 Abs. 2
+
+10.12.2013
+
+01.08.2014
+
+geändert
+
+-
+
+§ 18 Abs. 3
+
+10.12.2013
+
+01.08.2014
+
+eingefügt
+
+-
+
+§ 19
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 20
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 21
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+Titel (III.) 5.
+
+02.11.2004
+
+06.09.2005
+
+geändert
+
+-
+
+§ 21a
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 21a Abs. 1, lit. 4.
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 21b
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+bis
+
+18
+
+BaB 111.100
+
+Gemeindeordnung
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Titel (III.)5A.
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+Titel (III.)5A.
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 21c
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 21c
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+Titel (III.)5B.
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 21d
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 21d Abs. 5
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 21e
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 21e Abs. 3
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+Titel (III.)5C.
+
+02.11.2004
+
+06.09.2005
+
+eingefügt
+
+-
+
+§ 21f
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 21g
+
+02.11.2004
+
+06.09.2005
+
+totalrevidiert
+
+-
+
+§ 21g Abs. 3
+
+28.03.2017
+
+01.10.2017
+
+geändert
+
+KB 19.08.2017
+
+§ 21g Abs. 4
+
+28.03.2017
+
+01.10.2017
+
+eingefügt
+
+KB 19.08.2017
+
+Titel (III.)6.
+
+03.04.2001
+
+01.07.2001
+
+eingefügt
+
+-
+
+Titel (III.)6.
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 21h
+
+03.04.2001
+
+01.07.2001
+
+eingefügt
+
+-
+
+§ 21h
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 21h Abs. 3
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 21i
+
+03.04.2001
+
+01.07.2001
+
+eingefügt
+
+-
+
+§ 21i
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 21i Abs. 3
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 21j
+
+03.04.2001
+
+01.07.2001
+
+eingefügt
+
+-
+
+§ 21j
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 21j Abs. 2
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 21k
+
+03.04.2001
+
+01.07.2001
+
+eingefügt
+
+-
+
+§ 21k
+
+28.03.2017
+
+01.10.2017
+
+aufgehoben
+
+KB 19.08.2017
+
+§ 21l
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+Titel IV.
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 22
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 23
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 24
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 25
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 27 Abs. 1
+
+28.03.2017
+
+01.10.2017
+
+geändert
+
+KB 19.08.2017
+
+§ 28 Abs. 2
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 29
+
+02.11.2004
+
+06.09.2005
+
+aufgehoben
+
+-
+
+§ 36a
+
+27.04.1999
+
+01.01.1999
+
+aufgehoben
+
+-
+
+19
