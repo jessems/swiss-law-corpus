@@ -3,863 +3,390 @@ jurisdiction: "NW"
 number: "842.21"
 title: "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/229531/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12098"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-842.21
-Ausführungsbestimmungen zur Vereinbarung über die
-Fischerei im Vierwaldstättersee
-vom 4. Juni 2008 (Stand 1. Juni 2017)
+Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee
+
+vom 4. Juni 2008 (Stand 1. September 2023)
 
 Die Fischereikommission,
-gestützt auf § 2 der Interkantonalen Vereinbarung über die Fischerei im
-Vierwaldstättersee vom 29. September 19781),
+
+gestützt auf § 2 der Interkantonalen Vereinbarung über die Fischerei im Vierwaldstättersee vom 29. September 1978[^1],
+
 erlässt folgende Ausführungsbestimmungen:
-1 Allgemeine Vorschriften
-1.1 Geltungsbereich
-§ 1
 
-Kantonsgrenzen und Privatfischenzen
+# 1 Allgemeine Vorschriften
 
-Die nachfolgenden Vorschriften gelten für die Ausübung der Fischerei
-auf dem ganzen Gebiet des Vierwaldstättersees. Sie gelten auch für die
-im Vierwaldstättersee liegenden Privatfischenzen.
-1
+## 1.1 Geltungsbereich
 
-1.2 Pflichten der Patentinhaberinnen und Patentinhaber
-§ 2
+###### § 1 Kantonsgrenzen und Privatfischenzen
 
-Sachkunde-Nachweis
+<sup>1</sup> Die nachfolgenden Vorschriften gelten für die Ausübung der Fischerei auf dem ganzen Gebiet des Vierwaldstättersees. Sie gelten auch für die im Vierwaldstättersee liegenden Privatfischenzen.
 
-Wer ein Patent mit einer Gültigkeitsdauer von über einem Monat erwirbt, hat den Nachweis zu erbringen, dass er ausreichende Kenntnisse
-über Fische und die tierschutzgerechte Ausübung der Fischerei hat.
-1
+## 1.2 Pflichten der Patentinhaberinnen und Patentinhaber
 
-Dieser Nachweis wird durch das Schweizer Sportfischerbrevet, den
-schweizerischen Sachkunde-Nachweis Fischerei oder eine vergleichbare Ausbildung erbracht.
-2
+###### § 2 Sachkunde-Nachweis
 
-Die Kantone befinden über die Gleichwertigkeit und die Übergangsfristen.
-3
+<sup>1</sup> Wer ein Patent mit einer Gültigkeitsdauer von über einem Monat erwirbt, hat den Nachweis zu erbringen, dass er ausreichende Kenntnisse über Fische und die tierschutzgerechte Ausübung der Fischerei hat.
 
-1)
+<sup>2</sup> Dieser Nachweis wird durch das Schweizer Sportfischerbrevet, den schweizerischen Sachkunde-Nachweis Fischerei oder eine vergleichbare Ausbildung erbracht.
 
-NG 842.2
+<sup>3</sup> Die Kantone befinden über die Gleichwertigkeit und die Übergangsfristen.
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 3 Fischereivorschriften
 
-1
+<sup>1</sup> Die Patentinhaberinnen und Patentinhaber müssen im Besitze der für sie geltenden Vorschriften sein. Sie haben das Patent auf sich zu tragen und den Aufsichtsorganen auf Verlangen vorzuweisen.
 
-842.21
-§ 3
+###### § 4 Fischfangstatistik
 
-Fischereivorschriften
+<sup>1</sup> Die Patentinhaberinnen und Patentinhaber sind zur Führung der Fischfangstatistik nach den Weisungen der Kantone verpflichtet. Die Statistikformulare werden mit dem Patent abgegeben. Die vollständig und wahrheitsgetreu ausgefüllten Formulare sind den Patentausgabestellen termingerecht einzureichen. Diese leiten die Zusammenfassung an die Geschäftsstelle weiter.
 
-Die Patentinhaberinnen und Patentinhaber müssen im Besitze der für
-sie geltenden Vorschriften sein. Sie haben das Patent auf sich zu tragen
-und den Aufsichtsorganen auf Verlangen vorzuweisen.
-1
+<sup>2</sup> In den Fangangaben der Patentinhaber und Patentinhaberinnen sind die Fangergebnisse der Gehilfen und Gäste, sowie allfälliger Sonderfänge einzuschliessen.
 
-§ 4
+<sup>3</sup> Bei Unterlassung oder unrichtiger Führung der Fischfangstatistik kann das Fischereipatent gemäss kantonalem Recht entzogen bzw. verweigert werden. Die Fischfangstatistik der Berufsfischer wird durch die Geschäftsstelle geführt.
 
-Fischfangstatistik
+## 1.3 Befugnisse der Aufsichtsorgane
 
-Die Patentinhaberinnen und Patentinhaber sind zur Führung der Fischfangstatistik nach den Weisungen der Kantone verpflichtet. Die Statistikformulare werden mit dem Patent abgegeben. Die vollständig und wahrheitsgetreu ausgefüllten Formulare sind den Patentausgabestellen termingerecht einzureichen. Diese leiten die Zusammenfassung an die Geschäftsstelle weiter.
-1
+###### § 5 Grundsatz
 
-In den Fangangaben der Patentinhaber und Patentinhaberinnen sind
-die Fangergebnisse der Gehilfen und Gäste, sowie allfälliger Sonderfänge einzuschliessen.
-2
+<sup>1</sup> Die Aufsichtsorgane sind befugt, zum Zwecke der Kontrolle Fische, Gerätschaften, Behälter, Taschen und Fahrzeuge der Fischer zu überprüfen.
 
-Bei Unterlassung oder unrichtiger Führung der Fischfangstatistik kann
-das Fischereipatent gemäss kantonalem Recht entzogen bzw. verweigert werden. Die Fischfangstatistik der Berufsfischer wird durch die Geschäftsstelle geführt.
-3
+<sup>2</sup> Verbotene oder widerrechtlich eingesetzte Fanggeräte und damit erzielte Fänge sind einzuziehen.
 
-1.3 Befugnisse der Aufsichtsorgane
-§ 5
+## 1.4 Weitergehende Bestimmungen der Kantone
 
-Grundsatz
+###### § 6 Weitere Bestimmungen der Kantone
 
-Die Aufsichtsorgane sind befugt, zum Zwecke der Kontrolle Fische,
-Gerätschaften, Behälter, Taschen und Fahrzeuge der Fischer zu überprüfen.
-1
+<sup>1</sup> Den Kantonen bleibt es vorbehalten, im Einvernehmen mit der Fischereikommission für ihr Seegebiet strengere Anforderungen an die zulässigen Gerätschaften zu stellen und weitere zeitliche und örtliche Beschränkungen der Fischerei sowie ergänzende Bestimmungen über die Ausübung der Fischerei, über wissenschaftliche Untersuchungen und ähnliche Zwecke zu erlassen.
 
-Verbotene oder widerrechtlich eingesetzte Fanggeräte und damit erzielte Fänge sind einzuziehen.
-2
+# 2 Fangausübung
 
-1.4 Weitergehende Bestimmungen der Kantone
-§ 6
+## 2.1 Allgemeine Bestimmungen
 
-Weitere Bestimmungen der Kantone
+###### § 7 Netzgerätschaften
 
-Den Kantonen bleibt es vorbehalten, im Einvernehmen mit der Fischereikommission für ihr Seegebiet strengere Anforderungen an die zulässigen Gerätschaften zu stellen und weitere zeitliche und örtliche Beschränkungen der Fischerei sowie ergänzende Bestimmungen über die
-Ausübung der Fischerei, über wissenschaftliche Untersuchungen und
-ähnliche Zwecke zu erlassen.
-1
+<sup>1</sup> Die Fanggeräte der Berufsfischer müssen markiert und mit den Anfangsbuchstaben des Patentinhabers versehen sein.
 
-2
+<sup>2</sup> Das Aufnehmen fremder Fanggeräte und der Markierungszeichen ist Nichtberechtigten untersagt.
 
-842.21
-2 Fangausübung
-2.1 Allgemeine Bestimmungen
-§ 7
+<sup>3</sup> Verfangen sich Angelgeräte in Netzen, so ist die Schnur des Angelgerätes abzuschneiden.
 
-Netzgerätschaften
+<sup>4</sup> An Sonn- und Feiertagen dürfen die Berufsfischer Netze setzen. In Ausnahmefällen wie bei Sturm, starker Strömung oder beim Laichfischfang ist auch das Heben der Netze erlaubt.
 
-Die Fanggeräte der Berufsfischer müssen markiert und mit den Anfangsbuchstaben des Patentinhabers versehen sein.
-1
+###### § 8 Fischentnahme aus Netzen
 
-Das Aufnehmen fremder Fanggeräte und der Markierungszeichen ist
-Nichtberechtigten untersagt.
-2
+<sup>1</sup> Die Berufsfischer haben Fische vom 1. Juni bis zum 30. September täglich, in der übrigen Zeit mindestens jeden dritten Tag aus den Netzen zu lösen.
 
-Verfangen sich Angelgeräte in Netzen, so ist die Schnur des Angelgerätes abzuschneiden.
-3
+<sup>2</sup> Reusen sind vom 1. Juni bis 30. September mindestens jeden zweiten Tag zu kontrollieren.
 
-An Sonn- und Feiertagen dürfen die Berufsfischer Netze setzen. In
-Ausnahmefällen wie bei Sturm, starker Strömung oder beim Laichfischfang ist auch das Heben der Netze erlaubt.
-4
+###### § 9 Platzvorrecht
 
-§ 8
+<sup>1</sup> Die Berufsfischerei hat mit ihren Gerätschaften auf den Fangplätzen gegenüber der Sportfischerei das Vorrecht zur Fischereiausübung.
 
-Fischentnahme aus Netzen
+###### § 10 Tierschutz
 
-Die Berufsfischer haben Fische vom 1. Juni bis zum 30. September
-täglich, in der übrigen Zeit mindestens jeden dritten Tag aus den Netzen
-zu lösen.
-1
+<sup>1</sup> Es ist untersagt, Fische mit einem Angelgerät absichtlich an einem andern Körperteil als dem Maul zu fangen.
 
-Reusen sind vom 1. Juni bis 30. September mindestens jeden zweiten
-Tag zu kontrollieren.
-2
+<sup>2</sup> Als überlebensfähig beurteilte Fische die generell geschützt sind, die während der Schonzeit gefangen wurden oder die das Fangmindestmass nicht erreichen, sind sofort mit aller Sorgfalt in den Vierwaldstättersee zurückzuversetzen.
 
-§ 9
+###### § 11 Fang und Handel von Fischnährtieren
 
-Platzvorrecht
+<sup>1</sup> Der Fang von Fischnährtieren erfordert eine Bewilligung der kantonalen Behörde.
 
-Die Berufsfischerei hat mit ihren Gerätschaften auf den Fangplätzen
-gegenüber der Sportfischerei das Vorrecht zur Fischereiausübung.
-1
+###### § 12 Köderfische
 
-§ 10
+<sup>1</sup> Es ist verboten lebende Köderfische zu verwenden.
 
-Tierschutz
+<sup>2</sup> Die Verwendung toter Köderfische ist erlaubt, wenn sie aus dem Vierwaldstättersee stammen.
 
-Es ist untersagt, Fische mit einem Angelgerät absichtlich an einem
-andern Körperteil als dem Maul zu fangen.
-1
+<sup>3</sup> Für den Fang von Köderfischen dürfen das Quadratnetz (Senknetz) mit einer Fläche von einem Quadratmeter sowie die Köderflasche verwendet werden.
 
-Als überlebensfähig beurteilte Fische die generell geschützt sind, die
-während der Schonzeit gefangen wurden oder die das Fangmindestmass nicht erreichen, sind sofort mit aller Sorgfalt in den Vierwaldstättersee zurückzuversetzen.
-2
+<sup>4</sup> Köderfische dürfen nur tagsüber für den Eigengebrauch gefangen werden. Der Handel mit Köderfischen ist verboten.
 
-§ 11
+###### § 13 Hilfsgeräte
 
-Fang und Handel von Fischnährtieren
+<sup>1</sup> Als Hilfsgerät zur Anlandung von gehakten oder im Netz verfangener Fische darf nur der Feumer (Unterfangnetz) verwendet werden.
 
-Der Fang von Fischnährtieren erfordert eine Bewilligung der kantonalen Behörde.
-1
+<sup>2</sup> Das Mitführen oder Verwenden von Echolotgebern mit Live-Sonar-Technologie, die geeignet sind, Bewegungen der Fische in Echtzeit darzustellen, ist verboten. \*
 
-3
+<sup>3</sup> Die kantonalen Fischereifachstellen können Ausnahmen vom Mitführ- und/oder Verwendungsverbot, insbesondere für wissenschaftliche Untersuchungen, zulassen. \*
 
-842.21
-§ 12
-1
+## 2.2 Fanggeräte und Fangmethoden
 
-Köderfische
+###### § 14 Freiangelfischerei
 
-Es ist verboten lebende Köderfische zu verwenden.
+<sup>1</sup> Von öffentlich zugänglichen Ufern, Brücken und Stegen aus, darf Jedermann ohne Bewilligung und Gebühren mit einer Angelrute die Fischerei ausüben, soweit dies Sonderrechte Dritter (Privatfischenzen) nicht ausschliessen.
 
-Die Verwendung toter Köderfische ist erlaubt, wenn sie aus dem Vierwaldstättersee stammen.
-2
+<sup>2</sup> Erlaubt ist nur eine Angelrute mit einem einfachen Angelhaken ohne Widerhaken mit natürlichem Köder. Köderfische dürfen nicht verwendet werden.
 
-Für den Fang von Köderfischen dürfen das Quadratnetz (Senknetz)
-mit einer Fläche von einem Quadratmeter sowie die Köderflasche verwendet werden.
-3
+###### § 15 \* Fanggeräte
 
-Köderfische dürfen nur tagsüber für den Eigengebrauch gefangen werden. Der Handel mit Köderfischen ist verboten.
-4
+<sup>1</sup> Für die Sportfischerei sind ausschliesslich die nachstehend erwähnten Fanggeräte und Fangmethoden erlaubt:
 
-§ 13
+- a) Die Flug-, die Spinn-, die Grundangel- und die Zapfenfischerei mit natürlichem oder künstlichem Köder mit einfachen oder mehrendigen Angelhaken. Es dürfen höchstens zwei Angelruten gleichzeitig verwendet werden.
+- b) Die Hegenenfischerei mit zwei Angelruten mit je einer Hegene mit höchstens sechs an der Leitschnur angebrachten Seitenschnüren mit je einem einfachen Angelhaken.
+- c) Die Juckerfischerei mit nur einer Angelrute und nur einem einfachen oder mehrendigen Angelhaken.
+- d) Die Schleppfischerei mit von Hand geführten Ködern, mit Ruten, Seehunden und Tiefseeschleicke mit einfachen oder mehrendigen Angelhaken. Pro Boot sind 10 Anbissstellen erlaubt und die Gerätschaften dürfen kombiniert eingesetzt werden.
 
-Hilfsgeräte
+<sup>2</sup> Bei der Schleppfischerei ist das Boot mit einem weissen Ball zu kennzeichnen.
 
-Als Hilfsgerät zur Anlandung von gehakten oder im Netz verfangener
-Fische darf nur der Feumer (Unterfangnetz) verwendet werden.
-1
+<sup>3</sup> Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen und Angler, welche über einen Sachkundenachweis nach § 2 dieser Ausführungsbestimmungen verfügen, zugelassen.
 
-2.2 Fanggeräte und Fangmethoden
-§ 14
+###### § 16 Beaufsichtigung
 
-Freiangelfischerei
+<sup>1</sup> Die Sportfischergerätschaften sind dauernd zu beaufsichtigen.
 
-Von öffentlich zugänglichen Ufern, Brücken und Stegen aus, darf Jedermann ohne Bewilligung und Gebühren mit einer Angelrute die Fischerei ausüben, soweit dies Sonderrechte Dritter (Privatfischenzen)
-nicht ausschliessen.
-1
+###### § 17 Gerätschaften der Berufsfischer
 
-Erlaubt ist nur eine Angelrute mit einem einfachen Angelhaken ohne
-Widerhaken mit natürlichem Köder. Köderfische dürfen nicht verwendet
-werden.
-2
+<sup>1</sup> Die Gerätschaften für die Berufsfischerei werden gestützt auf die Resultate der fischereibiologischen Bestandesüberwachung festgelegt und im Anhang umschrieben.
 
-§ 15 *
+# 3 Schutzvorschriften
 
-Fanggeräte
+## 3.1 Schonzeiten
 
-Für die Sportfischerei sind ausschliesslich die nachstehend erwähnten
-Fanggeräte und Fangmethoden erlaubt:
-a)
-Die Flug-, die Spinn-, die Grundangel- und die Zapfenfischerei mit
-natürlichem oder künstlichem Köder mit einfachen oder mehrendigen Angelhaken. Es dürfen höchstens zwei Angelruten gleichzeitig verwendet werden.
-b)
-Die Hegenenfischerei mit zwei Angelruten mit je einer Hegene mit
-höchstens sechs an der Leitschnur angebrachten Seitenschnüren
-mit je einem einfachen Angelhaken.
-c)
-Die Juckerfischerei mit nur einer Angelrute und nur einem einfachen oder mehrendigen Angelhaken.
-1
-
-4
-
-842.21
-d)
-
-Die Schleppfischerei mit von Hand geführten Ködern, mit Ruten,
-Seehunden und Tiefseeschleicke mit einfachen oder mehrendigen Angelhaken. Pro Boot sind 10 Anbissstellen erlaubt und die
-Gerätschaften dürfen kombiniert eingesetzt werden.
-
-Bei der Schleppfischerei ist das Boot mit einem weissen Ball zu kennzeichnen.
-2
-
-Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen und
-Angler, welche über einen Sachkundenachweis nach § 2 dieser Ausführungsbestimmungen verfügen, zugelassen.
-3
-
-§ 16
-1
-
-Beaufsichtigung
-
-Die Sportfischergerätschaften sind dauernd zu beaufsichtigen.
-
-§ 17
-
-Gerätschaften der Berufsfischer
-
-Die Gerätschaften für die Berufsfischerei werden gestützt auf die Resultate der fischereibiologischen Bestandesüberwachung festgelegt und
-im Anhang umschrieben.
-1
-
-3 Schutzvorschriften
-3.1 Schonzeiten
-§ 18
-
-Schonzeiten
-
-Die Schonzeiten für Fische und Krebse werden wie folgt festgelegt:
-a)
-Forellen:
-1. Okt.–25. Dez.
-b)
-Rötel (Seesaibling):
-1. Okt.–25. Dez.
-c)
-Albeli:
-1. Okt.–25. Dez.
-d)
-Balchen / Felchen:
-15. Okt.–25. Dez.
-e)
-Edelfisch (sommerlaichender Felchen):
-1. Jan.–31. Dez.
-f)
-Äsche:
-15. Feb.–30. April
-g) * Hecht (gilt nicht im Alpnachersee):
-15. März–30. April
-h)
-Zander:
-15. April–31. Mai
-i)
-Nase:
-1. Jan.–31. Dez.
-k)
-Alle Krebsarten:
-1. Jan.–31. Dez.
-1
+###### § 18 Schonzeiten
 
-5
+<sup>1</sup> Die Schonzeiten für Fische und Krebse werden wie folgt festgelegt:
 
-842.21
-3.2 Fangmindestmasse
-§ 19
+- a) Forellen: 1. Okt.–25. Dez.
+- b) Rötel (Seesaibling): 1. Okt.–25. Dez.
+- c) Albeli: 1. Okt.–25. Dez.
+- d) Balchen / Felchen: 15. Okt.–25. Dez.
+- e) Edelfisch (sommerlaichender Felchen): 1. Jan.–31. Dez.
+- f) Äsche: 15. Feb.–30. April
+- g) \* Hecht (gilt nicht im Alpnachersee): 15. März–30. April
+- h) Zander: 15. April–31. Mai
+- i) Nase: 1. Jan.–31. Dez.
+- k) Alle Krebsarten: 1. Jan.–31. Dez.
 
-Fangmindestmass
+## 3.2 Fangmindestmasse
 
-Die nachgenannten Fische müssen, gemessen von der Kopfspitze bis
-zu den Spitzen der natürlich ausgebreiteten Schwanzflosse, mindestens
-folgende Längen aufweisen:
-a)
-Forellen:
-35 cm
-b)
-Rötel:
-22 cm
-c)
-Albeli:
-22 cm
-d)
-Balchen / Felchen:
-30 cm
-e)
-Balchen / Felchen Alpnachersee:
-25 cm
-f)
-Edelfisch (sommerlaichender Felchen):
-30 cm
-g)
-Äsche:
-30 cm
-h) * Hecht (gilt nicht im Alpnachersee):
-50 cm
-i)
-Zander:
-40 cm
-k)
-Egli (Barsch):
-15 cm
-l)
-Aal:
-50 cm
-1
+###### § 19 Fangmindestmass
 
-3.3 Zeitliche Einschränkungen
-§ 20
+<sup>1</sup> Die nachgenannten Fische müssen, gemessen von der Kopfspitze bis zu den Spitzen der natürlich ausgebreiteten Schwanzflosse, mindestens folgende Längen aufweisen:
 
-Nachtfischerei
+- a) Forellen: 35 cm
+- b) Rötel: 22 cm
+- c) Albeli: 22 cm
+- d) Balchen / Felchen: 30 cm
+- e) Balchen / Felchen Alpnachersee: 25 cm
+- f) Edelfisch (sommerlaichender Felchen): 30 cm
+- g) Äsche: 30 cm
+- h) \* Hecht (gilt nicht im Alpnachersee): 50 cm
+- i) Zander: 40 cm
+- k) Egli (Barsch): 15 cm
+- l) Aal: 50 cm
 
-Die Ausübung der Fischerei ist verboten:
-a)
-vom 1. März bis 31. Oktober in der Zeit von 22.00 Uhr bis 04.00
-Uhr;
-b)
-vom 1. November bis Ende Februar in der Zeit von 20.00 Uhr bis
-06.00 Uhr.
-1
+## 3.3 Zeitliche Einschränkungen
 
-2
+###### § 20 Nachtfischerei
 
-Die Schleppangelfischerei ist nur bei Tageslicht gestattet.
+<sup>1</sup> Die Ausübung der Fischerei ist verboten:
 
-Die Nachtfischerei auf Aale und Trüschen ist von öffentlich zugänglichen Ufern aus erlaubt, die Kantone können weitere Fangplätze bewilligen.
-3
+- a) vom 1. März bis 31. Oktober in der Zeit von 22.00 Uhr bis 04.00 Uhr;
+- b) vom 1. November bis Ende Februar in der Zeit von 20.00 Uhr bis 06.00 Uhr.
 
-3.4 Örtliche Einschränkungen
-§ 21
+<sup>2</sup> Die Schleppangelfischerei ist nur bei Tageslicht gestattet.
 
-Flussmündungen
+<sup>3</sup> Die Nachtfischerei auf Aale und Trüschen ist von öffentlich zugänglichen Ufern aus erlaubt, die Kantone können weitere Fangplätze bewilligen.
 
-Vor den Einmündungen der Reuss, Muota, Engelberger- und Sarner
-Aa ist die Berufsfischerei mit Ausnahme des Laichfischfanges im Radius
-von 100 m vor der Einmündung verboten.
-1
+## 3.4 Örtliche Einschränkungen
 
-2
+###### § 21 Flussmündungen
 
-6
+<sup>1</sup> Vor den Einmündungen der Reuss, Muota, Engelberger- und Sarner Aa ist die Berufsfischerei mit Ausnahme des Laichfischfanges im Radius von 100 m vor der Einmündung verboten.
 
-Die übrigen Grenzen richten sich nach kantonalem Recht.
+<sup>2</sup> Die übrigen Grenzen richten sich nach kantonalem Recht.
 
-842.21
-§ 22
+###### § 22 Öffentliche Badeanlagen
 
-Öffentliche Badeanlagen
+<sup>1</sup> Innerhalb gekennzeichneter öffentlicher Badeanlagen ist die Fischerei während des Badebetriebes verboten.
 
-Innerhalb gekennzeichneter öffentlicher Badeanlagen ist die Fischerei
-während des Badebetriebes verboten.
-1
+###### § 23 Uferschutz
 
-§ 23
+<sup>1</sup> Das Betreten und Befahren von Schilf- und Binsenbeständen ist verboten. Beim Setzen von Reusen dürfen die Pflanzenbestände nicht beschädigt werden.
 
-Uferschutz
+# 4 Hebung des Fischbestandes
 
-Das Betreten und Befahren von Schilf- und Binsenbeständen ist verboten. Beim Setzen von Reusen dürfen die Pflanzenbestände nicht beschädigt werden.
-1
+## 4.1 Laichfischerei
 
-4 Hebung des Fischbestandes
-4.1 Laichfischerei
-§ 24
+###### § 24 Laichfangbewilligung
 
-Laichfangbewilligung
+<sup>1</sup> Für die künstliche Fischzucht kann der Fang von geschonten Fischen durch die zuständige kantonale Behörde bewilligt werden. Die Auflagen und Bedingungen werden in der Laichfangbewilligung festgelegt.
 
-Für die künstliche Fischzucht kann der Fang von geschonten Fischen
-durch die zuständige kantonale Behörde bewilligt werden. Die Auflagen
-und Bedingungen werden in der Laichfangbewilligung festgelegt.
-1
+###### § 25 Beginn der Laichfischerei
 
-§ 25
+<sup>1</sup> Der Beginn der Laichfischfänge wird durch die Geschäftsstelle festgelegt.
 
-Beginn der Laichfischerei
+## 4.2 Fischeinsatz
 
-Der Beginn der Laichfischfänge wird durch die Geschäftsstelle festgelegt.
-1
+###### § 26 Grundsätze
 
-4.2 Fischeinsatz
-§ 26
+<sup>1</sup> Die Fischeinsätze haben sich nach fischökologischen und fischereiwirtschaftlichen Grundsätzen zu richten. Der Einsatz von landes- und standortfremden Fischarten und Krebsen ist verboten.
 
-Grundsätze
+<sup>2</sup> Jeder Fischeinsatz braucht eine kantonale Bewilligung.
 
-Die Fischeinsätze haben sich nach fischökologischen und fischereiwirtschaftlichen Grundsätzen zu richten. Der Einsatz von landes- und
-standortfremden Fischarten und Krebsen ist verboten.
-1
+<sup>3</sup> Die Geschäftsstelle ist über die jährlichen Fischeinsätze zu orientieren. Sie führt eine Besatzstatistik.
 
-2
+###### § 27 Besatzfische Verfügungsrecht
 
-Jeder Fischeinsatz braucht eine kantonale Bewilligung.
+<sup>1</sup> Fortpflanzungsprodukte aus dem Vierwaldstättersee und daraus gezüchtete Besatzfische sind Eigentum der Kantone. Sie sind grundsätzlich in den Vierwaldstättersee einzusetzen.
 
-Die Geschäftsstelle ist über die jährlichen Fischeinsätze zu orientieren.
-Sie führt eine Besatzstatistik.
-3
+<sup>2</sup> Fortpflanzungsprodukte und daraus gezüchtete Besatzfische der Seeforelle aus den Zuflüssen und dem Abfluss des Vierwaldstättersees, sind Eigentum der Kantone und grundsätzlich wieder in das Herkunftsgewässer einzusetzen.
 
-§ 27
+<sup>3</sup> Im Einvernehmen mit der Geschäftsstelle sind Ausnahmen möglich.
 
-Besatzfische Verfügungsrecht
+## 4.3 Erhaltung und Verbesserung von Lebensräumen
 
-Fortpflanzungsprodukte aus dem Vierwaldstättersee und daraus gezüchtete Besatzfische sind Eigentum der Kantone. Sie sind grundsätzlich in den Vierwaldstättersee einzusetzen.
-1
+###### § 28 Technische Eingriffe
 
-7
+<sup>1</sup> Bei technischen Eingriffen oder im Rahmen spezieller Renaturierungsprojekte sind zur Erhaltung der natürlichen Fischfauna des Vierwaldstättersees, insbesondere die Fortpflanzungs- und Aufwuchsgebiete, sowie die freie Fischwanderung zu erhalten, zu verbessern oder wieder herzustellen.
 
-842.21
-Fortpflanzungsprodukte und daraus gezüchtete Besatzfische der Seeforelle aus den Zuflüssen und dem Abfluss des Vierwaldstättersees,
-sind Eigentum der Kantone und grundsätzlich wieder in das Herkunftsgewässer einzusetzen.
-2
+<sup>2</sup> Die Erteilung der fischereirechtlichen Bewilligung für technische Eingriffe, im Sinne von Artikel 8 des Bundesgesetzes über die Fischerei, ist Sache der zuständigen kantonalen Behörde.
 
-3
+# 5 Strafbestimmungen
 
-Im Einvernehmen mit der Geschäftsstelle sind Ausnahmen möglich.
+###### § 29 Verbot der Fischereiausübung
 
-4.3 Erhaltung und Verbesserung von Lebensräumen
-§ 28
+<sup>1</sup> Zusätzlich zu den Strafbestimmungen und der Strafverfolgung im Sinne der §§ 18, 19 und 20 der Interkantonalen Vereinbarung über die Fischerei auf dem Vierwaldstättersee können Bewilligungen widerrufen und die Fischereiberechtigung durch die zuständige kantonale Behörde administrativ entzogen werden.
 
-Technische Eingriffe
+# 6 Übergangs- und Schlussbestimmungen
 
-Bei technischen Eingriffen oder im Rahmen spezieller Renaturierungsprojekte sind zur Erhaltung der natürlichen Fischfauna des Vierwaldstättersees, insbesondere die Fortpflanzungs- und Aufwuchsgebiete, sowie
-die freie Fischwanderung zu erhalten, zu verbessern oder wieder herzustellen.
-1
+###### § 30 Genehmigung, Veröffentlichung, Aufhebung bisheriger Bestimmungen
 
-Die Erteilung der fischereirechtlichen Bewilligung für technische Eingriffe, im Sinne von Artikel 8 des Bundesgesetzes über die Fischerei, ist
-Sache der zuständigen kantonalen Behörde.
-2
+<sup>1</sup> Diese Ausführungsbestimmungen treten nach Genehmigung der Vorschriften über Bewirtschaftung, Schonbestimmungen, sowie fremder Arten und Rassen durch die zuständige Bundesbehörde, durch Beschluss der Fischereikommission auf den 1. Januar 2009 in Kraft.
 
-5 Strafbestimmungen
-§ 29
+<sup>2</sup> Sie sind durch die Kantone zu veröffentlichen.
 
-Verbot der Fischereiausübung
+<sup>3</sup> Mit der Annahme werden sämtliche den Ausführungsbestimmungen widersprechenden Beschlüsse der Fischereikommission aufgehoben.
 
-Zusätzlich zu den Strafbestimmungen und der Strafverfolgung im Sinne der §§ 18, 19 und 20 der Interkantonalen Vereinbarung über die Fischerei auf dem Vierwaldstättersee können Bewilligungen widerrufen
-und die Fischereiberechtigung durch die zuständige kantonale Behörde
-administrativ entzogen werden.
-1
+# A1 Anhang: Gerätschaften für die Berufsfischerei im Vierwaldstättersee
 
-6 Übergangs- und Schlussbestimmungen
-§ 30
+###### § A1-1 Albelifischerei
 
-Genehmigung, Veröffentlichung, Aufhebung bisheriger
-Bestimmungen
+<sup>1</sup> Das Albelischweb- und Albelibodennetz ist wie folgt zugelassen:
 
-Diese Ausführungsbestimmungen treten nach Genehmigung der Vorschriften über Bewirtschaftung, Schonbestimmungen, sowie fremder Arten und Rassen durch die zuständige Bundesbehörde, durch Beschluss
-der Fischereikommission auf den 1. Januar 2009 in Kraft.
-1
+- a) Höchstlänge: 80 m
+- b) Maximalhöhe: 180 cm
+- c) Mindestmaschenweite: 24 mm
+- d) \* Pro Patent dürfen maximal je 13 Netze verwendet werden.
 
-2
+<sup>2</sup> Das hohe Albelischweb- und Albelibodennetz ist wie folgt zugelassen:
 
-8
+- a) Höchstlänge: 80 m
+- b) Maximalhöhe: 6 m
+- c) Mindestmaschenweite: 24 mm
+- d) \* Pro Patent dürfen maximal je 16 Netze verwendet werden.
 
-Sie sind durch die Kantone zu veröffentlichen.
+<sup>3</sup> Im Alpnachersee sind keine Albelinetze zugelassen.
 
-842.21
-Mit der Annahme werden sämtliche den Ausführungsbestimmungen
-widersprechenden Beschlüsse der Fischereikommission aufgehoben.
-3
+###### § A1-2 Balchen- / Felchenfischerei
 
-A1 Anhang: Gerätschaften für die Berufsfischerei im
-Vierwaldstättersee
-§ A1-1
+<sup>1</sup> … \*
 
-Albelifischerei
+<sup>2</sup> Das hohe Balchen- / Felchenschwebnetz ist wie folgt zugelassen:
 
-Das Albelischweb- und Albelibodennetz ist wie folgt zugelassen:
-a)
-Höchstlänge:
-80 m
-b)
-Maximalhöhe:
-180 cm
-c)
-Mindestmaschenweite:
-24 mm
-d) * Pro Patent dürfen maximal je 13 Netze verwendet werden.
-1
+- a) Höchstlänge: 120 m
+- b) Maximalhöhe: 8 m
+- c) Mindestmaschenweite: 38 mm
+- d) \* Pro Patent dürfen maximal 17 Netze verwendet werden.
 
-Das hohe Albelischweb- und Albelibodennetz ist wie folgt zugelassen:
-a)
-Höchstlänge:
-80 m
-b)
-Maximalhöhe:
-6m
-c)
-Mindestmaschenweite:
-24 mm
-d) * Pro Patent dürfen maximal je 16 Netze verwendet werden.
-2
+<sup>3</sup> Im Alpnachersee haben Netze für die Balchen- / Felchenfischerei eine Mindestmaschenweite von 34 mm aufzuweisen.
 
-3
-
-Im Alpnachersee sind keine Albelinetze zugelassen.
+###### § A1-3 Rötel (Saibling)-Fischerei
 
-§ A1-2
-1
+<sup>1</sup> Das Rötel (Saibling)-Netz ist wie folgt zugelassen:
 
-Balchen- / Felchenfischerei
+- a) Höchstlänge: 80 m
+- b) Maximalhöhe: 180 cm
+- c) Mindestmaschenweite: 27 mm
+- d) Pro Patent dürfen je 16 Boden- und 16 Schwebnetze verwendet werden.
 
-…*
+###### § A1-4 Allgemeine Uferfischerei
 
-Das hohe Balchen- / Felchenschwebnetz ist wie folgt zugelassen:
-a)
-Höchstlänge:
-120 m
-b)
-Maximalhöhe:
-8m
-c)
-Mindestmaschenweite:
-38 mm
-d) * Pro Patent dürfen maximal 17 Netze verwendet werden.
-2
+<sup>1</sup> Das Bodennetz für die allgemeine Uferfischerei ist wie folgt zugelassen:
 
-Im Alpnachersee haben Netze für die Balchen- / Felchenfischerei eine
-Mindestmaschenweite von 34 mm aufzuweisen.
-3
+- 1. Höchstlänge: 80 m
+- 2. Maximalhöhe: 180 cm
+- 3. Mindestmaschenweite: 27 mm
+- 4. Pro Patent dürfen maximal 24 Netze verwendet werden.
 
-§ A1-3
+<sup>2</sup> Das hohe Bodennetz für die allgemeine Uferfischerei ist wie folgt zugelassen:
 
-Rötel (Saibling)-Fischerei
+- a) Höchstlänge: 120 m
+- b) Maximalhöhe: 8 m
+- c) Mindestmaschenweite: 45 mm
+- d) Pro Patent dürfen maximal 8 Netze verwendet werden.
 
-Das Rötel (Saibling)-Netz ist wie folgt zugelassen:
-a)
-Höchstlänge:
-80 m
-b)
-Maximalhöhe:
-180 cm
-c)
-Mindestmaschenweite:
-27 mm
-d)
-Pro Patent dürfen je 16 Boden- und 16 Schwebnetze verwendet
-werden.
-1
+###### § A1-5 Zuggarnfischerei
 
-9
+<sup>1</sup> Das Klusgarn ist mit folgenden Massen zugelassen:
 
-842.21
-§ A1-4
+- a) Maschenweite des Sackes: 40 mm
+- b) Länge des Sackzipfels: 4 m
+- c) Maschenweite des Sackzipfels: 35 mm
 
-Allgemeine Uferfischerei
+<sup>2</sup> Das Landgarn ist mit folgenden Massen zugelassen:
 
-Das Bodennetz für die allgemeine Uferfischerei ist wie folgt zugelassen:
-1.
-Höchstlänge:
-80 m
-2.
-Maximalhöhe:
-180 cm
-3.
-Mindestmaschenweite:
-27 mm
-4.
-Pro Patent dürfen maximal 24 Netze verwendet werden.
-1
+- a) Maschenweite des Sackes: 30 mm
 
-Das hohe Bodennetz für die allgemeine Uferfischerei ist wie folgt zugelassen:
-a)
-Höchstlänge:
-120 m
-b)
-Maximalhöhe:
-8m
-c)
-Mindestmaschenweite:
-45 mm
-d)
-Pro Patent dürfen maximal 8 Netze verwendet werden.
-2
+<sup>3</sup> Das Klus- und Landgarn ist vom Patentinhaber persönlich zu ziehen.
 
-§ A1-5
+###### § A1-6 Reusenfischerei
 
-Zuggarnfischerei
+<sup>1</sup> Die Reusen haben folgende Maschen- bzw. Öffnungsweite aufzuweisen:
 
-Das Klusgarn ist mit folgenden Massen zugelassen:
-a)
-Maschenweite des Sackes:
-b)
-Länge des Sackzipfels:
-c)
-Maschenweite des Sackzipfels:
+- a) Aalreuse: 20 mm
+- b) Übrige Reusen: 25 mm
 
-40 mm
-4m
-35 mm
+<sup>2</sup> Ab 1. Juni sind die Reusen täglich zu heben.
 
-Das Landgarn ist mit folgenden Massen zugelassen:
-a)
-Maschenweite des Sackes:
+###### § A1-7 Sonderfänge
 
-30 mm
+<sup>1</sup> Für die Laichfischerei werden die zulässigen Fanggeräte in der Laichfangbewilligung umschrieben.
 
-1
+<sup>2</sup> Für wissenschaftliche Untersuchungen und Demonstrationszwecke können von der Norm abweichende Fanggeräte eingesetzt werden.
 
-2
+<sup>3</sup> Die Geschäftsstelle erteilt für die Sonderfänge eine Bewilligung. Sie orientiert die Kantonalen Fischereifachstellen.
 
-3
+###### § A1-8
 
-Das Klus- und Landgarn ist vom Patentinhaber persönlich zu ziehen.
+<sup>1</sup> Dieser Anhang ist ein integrierender Bestandteil der Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee vom 4. Juni 2008.
 
-§ A1-6
+<sup>2</sup> Er tritt auf den 1. Januar 2009 in Kraft.
 
-Reusenfischerei
-
-Die Reusen haben folgende Maschen- bzw. Öffnungsweite aufzuweisen:
-a)
-Aalreuse:
-20 mm
-b)
-Übrige Reusen:
-25 mm
-1
-
-2
-
-Ab 1. Juni sind die Reusen täglich zu heben.
-
-§ A1-7
-
-Sonderfänge
-
-Für die Laichfischerei werden die zulässigen Fanggeräte in der Laichfangbewilligung umschrieben.
-1
-
-Für wissenschaftliche Untersuchungen und Demonstrationszwecke
-können von der Norm abweichende Fanggeräte eingesetzt werden.
-2
-
-Die Geschäftsstelle erteilt für die Sonderfänge eine Bewilligung. Sie
-orientiert die Kantonalen Fischereifachstellen.
-3
-
-10
-
-842.21
-§ A1-8
-Dieser Anhang ist ein integrierender Bestandteil der Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee
-vom 4. Juni 2008.
-1
-
-2
-
-Er tritt auf den 1. Januar 2009 in Kraft.
-
-11
-
-842.21
 Änderungstabelle - Nach Beschluss
-Beschluss
 
-Inkrafttreten
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 04.06.2008 | 01.01.2009 | Erlass | Erstfassung | A 2009, 91 |
+| 06.06.2011 | 01.01.2012 | § 18 Abs. 1, g) | geändert | A 2012, 16 |
+| 06.06.2011 | 01.01.2012 | § 19 Abs. 1, h) | geändert | A 2012, 16 |
+| 22.06.2015 | 01.01.2016 | § 15 | totalrevidiert | A 2015, 2112 |
+| 25.04.2017 | 01.06.2017 | § A1-1 Abs. 1, d) | geändert | A 2017, 931 |
+| 25.04.2017 | 01.06.2017 | § A1-1 Abs. 2, d) | geändert | A 2017, 931 |
+| 25.04.2017 | 01.06.2017 | § A1-2 Abs. 1 | aufgehoben | A 2017, 931 |
+| 25.04.2017 | 01.06.2017 | § A1-2 Abs. 2, d) | geändert | A 2017, 931 |
+| 26.06.2023 | 01.09.2023 | § 13 Abs. 2 | eingefügt | 2023-029 |
+| 26.06.2023 | 01.09.2023 | § 13 Abs. 3 | eingefügt | 2023-029 |
 
-Element
-
-Änderung
-
-Fundstelle
-
-04.06.2008
-
-01.01.2009
-
-Erlass
-
-Erstfassung
-
-A 2009, 91
-
-06.06.2011
-
-01.01.2012
-
-§ 18 Abs. 1, g)
-
-geändert
-
-A 2012, 16
-
-06.06.2011
-
-01.01.2012
-
-§ 19 Abs. 1, h)
-
-geändert
-
-A 2012, 16
-
-22.06.2015
-
-01.01.2016
-
-§ 15
-
-totalrevidiert
-
-A 2015, 2112
-
-25.04.2017
-
-01.06.2017
-
-§ A1-1 Abs. 1, d)
-
-geändert
-
-A 2017, 931
-
-25.04.2017
-
-01.06.2017
-
-§ A1-1 Abs. 2, d)
-
-geändert
-
-A 2017, 931
-
-25.04.2017
-
-01.06.2017
-
-§ A1-2 Abs. 1
-
-aufgehoben
-
-A 2017, 931
-
-25.04.2017
-
-01.06.2017
-
-§ A1-2 Abs. 2, d)
-
-geändert
-
-A 2017, 931
-
-12
-
-842.21
 Änderungstabelle - Nach Artikel
-Element
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.06.2008 | 01.01.2009 | Erstfassung | A 2009, 91 |
+| § 13 Abs. 2 | 26.06.2023 | 01.09.2023 | eingefügt | 2023-029 |
+| § 13 Abs. 3 | 26.06.2023 | 01.09.2023 | eingefügt | 2023-029 |
+| § 15 | 22.06.2015 | 01.01.2016 | totalrevidiert | A 2015, 2112 |
+| § 18 Abs. 1, g) | 06.06.2011 | 01.01.2012 | geändert | A 2012, 16 |
+| § 19 Abs. 1, h) | 06.06.2011 | 01.01.2012 | geändert | A 2012, 16 |
+| § A1-1 Abs. 1, d) | 25.04.2017 | 01.06.2017 | geändert | A 2017, 931 |
+| § A1-1 Abs. 2, d) | 25.04.2017 | 01.06.2017 | geändert | A 2017, 931 |
+| § A1-2 Abs. 1 | 25.04.2017 | 01.06.2017 | aufgehoben | A 2017, 931 |
+| § A1-2 Abs. 2, d) | 25.04.2017 | 01.06.2017 | geändert | A 2017, 931 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-04.06.2008
-
-01.01.2009
-
-Erstfassung
-
-A 2009, 91
-
-§ 15
-
-22.06.2015
-
-01.01.2016
-
-totalrevidiert
-
-A 2015, 2112
-
-§ 18 Abs. 1, g)
-
-06.06.2011
-
-01.01.2012
-
-geändert
-
-A 2012, 16
-
-§ 19 Abs. 1, h)
-
-06.06.2011
-
-01.01.2012
-
-geändert
-
-A 2012, 16
-
-§ A1-1 Abs. 1, d)
-
-25.04.2017
-
-01.06.2017
-
-geändert
-
-A 2017, 931
-
-§ A1-1 Abs. 2, d)
-
-25.04.2017
-
-01.06.2017
-
-geändert
-
-A 2017, 931
-
-§ A1-2 Abs. 1
-
-25.04.2017
-
-01.06.2017
-
-aufgehoben
-
-A 2017, 931
-
-§ A1-2 Abs. 2, d)
-
-25.04.2017
-
-01.06.2017
-
-geändert
-
-A 2017, 931
-
-13
+[^1]: NG 842.2
