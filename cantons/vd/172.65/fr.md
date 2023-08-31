@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.65"
 title: "LOI sur la protection des données personnelles"
 lang: "fr"
-version: "2023-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/186113db-6d7e-4c72-a77b-6be26b403f13/html"
+version: "2023-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.65?id=cf9df545-13f7-4106-a95b-9b3ab8fa8b01"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21923"
 format: "portal-html"
 ---
@@ -54,7 +54,7 @@ décrète
 
 - a. aux délibérations du Grand Conseil et des conseils généraux et communaux ;
 - b. aux procédures civiles, pénales ou administratives ;
-- c. aux données personnelles traitées en application de la loi fédérale sur le renseignement et de l'article 2, alinéa 1 de la loi sur les dossiers de police judiciaire[^3].
+- c. aux données personnelles traitées en application de la loi fédérale sur le renseignement.
 
 ###### Art. 4 Définitions
 
@@ -164,11 +164,11 @@ décrète
 - e. la personne concernée a rendu les données personnelles accessibles à tout un chacun et ne s'est pas formellement opposée à leur communication ; ou
 - f. le requérant rend vraisemblable que la personne concernée ne refuse son accord que dans le but de l'empêcher de se prévaloir de prétentions juridiques ou de faire valoir d'autres intérêts légitimes ; dans ce cas, la personne concernée est invitée, dans la mesure du possible, à se prononcer, préalablement à la communication des données.
 
-<sup>2</sup> L'alinéa 1 est également applicable aux informations transmises sur demande en vertu de la loi sur l'information[^4].
+<sup>2</sup> L'alinéa 1 est également applicable aux informations transmises sur demande en vertu de la loi sur l'information[^3].
 
-<sup>3</sup> Les autorités peuvent communiquer spontanément des données personnelles dans le cadre de l'information au public, en vertu de la loi sur l'information[^4] , à condition que la communication réponde à un intérêt public ou privé prévalant sur celui de la personne concernée.
+<sup>3</sup> Les autorités peuvent communiquer spontanément des données personnelles dans le cadre de l'information au public, en vertu de la loi sur l'information[^3] , à condition que la communication réponde à un intérêt public ou privé prévalant sur celui de la personne concernée.
 
-###### Art. 16 Procédure d'appel[^5]
+###### Art. 16 Procédure d'appel[^4]
 
 <sup>1</sup> Les données peuvent être rendues accessibles au moyen d'une procédure d'appel entre les entités soumise à la loi aux conditions de l'article 15. Les données sensibles ou les profils de la personnalité ne peuvent être rendus accessibles au moyen d'une procédure d'appel que si une loi au sens formel ou un règlement le prévoit.
 
@@ -204,7 +204,7 @@ décrète
 
 <sup>1</sup> Le Préposé cantonal à la protection des données et à l'information (ci-après : le Préposé) tient un registre des fichiers, qui est public et accessible en ligne.
 
-<sup>2</sup> Le Conseil d'Etat édicte les règles applicables à la tenue du registre[^6] .
+<sup>2</sup> Le Conseil d'Etat édicte les règles applicables à la tenue du registre[^5] .
 
 ###### Art. 20 Annonce
 
@@ -216,7 +216,7 @@ décrète
 
 <sup>1</sup> Les fichiers peuvent être opérationnels dès que le Préposé a été informé de leur constitution.
 
-###### Art. 21a Exceptions[^7]
+###### Art. 21a Exceptions[^6]
 
 <sup>1</sup> N'ont pas à être déclarés, s'ils ne contiennent pas de données sensibles ou ne constituent pas un profil de la personnalité :
 
@@ -227,9 +227,9 @@ décrète
 
 # Chapitre IV Vidéosurveillance
 
-## Section I Dispositions générales et procédure d'autorisation[^8]
+## Section I Dispositions générales et procédure d'autorisation[^7]
 
-###### Art. 22 Principes[^9]
+###### Art. 22 Principes[^8]
 
 <sup>1</sup> Les entités citées à l'article 3, alinéa 2 peuvent installer un système de vidéosurveillance dissuasive, avec ou sans système d'enregistrement, sur le domaine public ou leur patrimoine affecté à la réalisation d'une tâche publique, moyennant le respect des principes et prescriptions de la présente loi.
 
@@ -247,7 +247,7 @@ décrète
 
 <sup>7</sup> Le Conseil d'Etat précise les conditions précitées.
 
-###### Art. 22a Autorisation[^10]
+###### Art. 22a Autorisation[^9]
 
 <sup>1</sup> Préalablement à son exploitation, l'installation de vidéosurveillance doit faire l'objet d'une demande d'autorisation du responsable du traitement. Il en va de même pour toute modification ultérieure du système.
 
@@ -259,7 +259,7 @@ décrète
 
 <sup>5</sup> Le Conseil d'Etat précise dans un règlement la procédure d'autorisation.
 
-###### Art. 22b Autorités compétentes[^11]
+###### Art. 22b Autorités compétentes[^10]
 
 <sup>1</sup> Lorsque la demande émane d'une entité cantonale, l'autorité compétente est le chef du département dont dépend l'entité concernée.
 
@@ -267,7 +267,7 @@ décrète
 
 <sup>3</sup> Lorsque la demande émane d'un établissement de droit public cantonal ou d'une personne morale à laquelle le canton a confié des tâches publiques, l'autorité compétente est l'organe suprême de l'établissement.
 
-###### Art. 22c Recours[^12]
+###### Art. 22c Recours[^11]
 
 <sup>1</sup> Le Préposé a la qualité pour recourir contre une décision d'autorisation auprès du Tribunal cantonal.
 
@@ -279,11 +279,11 @@ décrète
 
 <sup>2</sup> Cette information inclut les coordonnées du responsable du traitement et mentionne le droit d'accès aux images concernées.
 
-###### Art. 23a Durée de conservation des images[^13]
+###### Art. 23a Durée de conservation des images[^12]
 
 <sup>1</sup> A moins qu'une autorité n'ordonne leur conservation dans le cadre d'une procédure pénale, les images enregistrées doivent être détruites automatiquement après un délai de sept jours, ou en cas d'atteinte aux personnes ou aux biens, après cent jours au maximum.
 
-###### Art. 23b Délégation[^14]
+###### Art. 23b Délégation[^13]
 
 <sup>1</sup> L'exploitation d'une installation de vidéosurveillance peut être déléguée à un tiers aux conditions de l'article 18.
 
@@ -291,7 +291,7 @@ décrète
 
 <sup>3</sup> Le responsable du traitement procède à des contrôles réguliers afin de s'assurer que les conditions légales sont respectées.
 
-###### Art. 23c Autorisation cadre[^15]
+###### Art. 23c Autorisation cadre[^14]
 
 <sup>1</sup> Si les besoins spécifiques d'une entité mentionnée à l'article 3, alinéa 2, lettres a à c<sup>bis</sup>le justifient, l'autorité compétente peut délivrer une autorisation de principe, dite autorisation cadre, permettant à l'entité bénéficiaire d'installer et d'exploiter, aux conditions définies par l'autorisation cadre, plusieurs installations de vidéosurveillance.
 
@@ -299,13 +299,13 @@ décrète
 
 <sup>3</sup> Le Conseil d'Etat précise dans un règlement les conditions d'octroi d'une autorisation cadre.
 
-###### Art. 23d Sécurité des données[^16]
+###### Art. 23d Sécurité des données[^15]
 
 <sup>1</sup> Le responsable du traitement prend les mesures de sécurité appropriées afin de protéger les données enregistrées ou en transfert sur les réseaux informatiques et d'éviter tout traitement illicite de celles-ci. Il limite notamment l'accès aux données et aux locaux qui les contiennent.
 
 <sup>2</sup> Il doit installer et maintenir un système de journalisation automatique permettant de contrôler les accès aux images.
 
-###### Art. 23e Traitement des données[^17]
+###### Art. 23e Traitement des données[^16]
 
 <sup>1</sup> L'accès aux images est limité aux personnes désignées par le responsable de traitement, ainsi qu'à celles qui peuvent se prévaloir d'un droit d'accès à leurs propres données, au sens du chapitre VI.
 
@@ -315,9 +315,9 @@ décrète
 
 <sup>4</sup> Le responsable du traitement ne peut transmettre les images enregistrées qu'aux autorités chargées de poursuivre l'infraction pénale.
 
-## Section II Dispositions spéciales[^18]
+## Section II Dispositions spéciales[^17]
 
-###### Art. 23f Communes[^19]
+###### Art. 23f Communes[^18]
 
 <sup>1</sup> Outre le respect des conditions posées à la section précédente, l'installation d'un système de vidéosurveillance sur le domaine public et le patrimoine affecté à la réalisation d'une tâche publique communale ou intercommunale nécessite l'adoption d'un règlement communal ou intercommunal.
 
@@ -325,11 +325,11 @@ décrète
 
 <sup>3</sup> Ce règlement ne peut déroger aux conditions minimales fixées par la loi.
 
-###### Art. 23g Etablissements scolaires[^20]
+###### Art. 23g Etablissements scolaires[^19]
 
 <sup>1</sup> L'installation d'un système de vidéosurveillance dans ou aux abords immédiats d'un établissement scolaire communal ou intercommunal nécessite, outre l'autorisation prévue à l'article 22a, l'approbation du département chargé de la formation.
 
-###### Art. 23h Etablissements pénitentiaires[^21]
+###### Art. 23h Etablissements pénitentiaires[^20]
 
 <sup>1</sup> Les établissements pénitentiaires peuvent installer un système de vidéosurveillance de sécurité.
 
@@ -349,11 +349,11 @@ décrète
 
 <sup>2</sup> Les articles 5, 6, 15 de la présente loi ne sont pas applicables.
 
-<sup>3</sup> La loi sur la statistique cantonale[^22] est pour le surplus applicable.
+<sup>3</sup> La loi sur la statistique cantonale[^21] est pour le surplus applicable.
 
 # Chapitre VI Droits de la personne concernée
 
-###### Art. 25 Droit d'accès à ses propres données[^23]
+###### Art. 25 Droit d'accès à ses propres données[^22]
 
 <sup>1</sup> Toute personne a, en tout temps, libre accès aux données la concernant.
 
@@ -381,7 +381,7 @@ décrète
 
 <sup>6</sup> Le Conseil d'Etat fixe le tarif des émoluments.
 
-###### Art. 26a Délais[^24]
+###### Art. 26a Délais[^23]
 
 <sup>1</sup> Le responsable de traitement répond dans les trente jours à compter de la date de réception de la demande par l'entité concernée.
 
@@ -393,7 +393,7 @@ décrète
 - b. un intérêt public ou privé prépondérant l'exige ;
 - c. elle est impossible ou nécessite des efforts disproportionnés.
 
-<sup>2</sup> Le droit d'accès aux données médicales est régi par la loi sur la santé publique[^25] .
+<sup>2</sup> Le droit d'accès aux données médicales est régi par la loi sur la santé publique[^24] .
 
 <sup>3</sup> Dès que le motif justifiant la restriction du devoir d'accès disparaît, le responsable du traitement doit fournir l'information.
 
@@ -430,13 +430,13 @@ décrète
 
 <sup>2</sup> Le responsable du traitement adresse une copie de sa décision au Préposé.
 
-###### Art. 31 Recours[^26] – a) En général
+###### Art. 31 Recours[^25] – a) En général
 
 <sup>1</sup> L'intéressé peut recourir au Préposé, ou directement au Tribunal cantonal.
 
-<sup>2</sup> Au surplus, la loi sur la procédure administrative[^27] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
+<sup>2</sup> Au surplus, la loi sur la procédure administrative[^26] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
-###### Art. 32 b) Recours au Préposé et conciliation[^28]
+###### Art. 32 b) Recours au Préposé et conciliation[^27]
 
 <sup>1</sup> Dès qu'il est saisi du recours, le Préposé le notifie au responsable du traitement.
 
@@ -448,7 +448,7 @@ décrète
 
 <sup>5</sup> Le responsable du traitement et l'intéressé peuvent recourir au Tribunal cantonal dans un délai de 30 jours dès la notification.
 
-###### Art. 33 Gratuité[^29]
+###### Art. 33 Gratuité[^28]
 
 <sup>1</sup> La procédure est gratuite.
 
@@ -464,7 +464,7 @@ décrète
 
 <sup>2</sup> Son mandat est renouvelable.
 
-###### Art. 35 Statut et rattachement[^30]
+###### Art. 35 Statut et rattachement[^29]
 
 <sup>1</sup> Le Préposé exerce son activité de manière indépendante.
 
@@ -472,7 +472,7 @@ décrète
 
 <sup>3</sup> Le Préposé est tenu au secret de fonction.
 
-###### Art. 36 Tâches[^31] – 1. Surveillance
+###### Art. 36 Tâches[^30] – 1. Surveillance
 
 <sup>1</sup> Le Préposé surveille l'application des prescriptions relatives à la protection des données.
 
@@ -482,11 +482,11 @@ décrète
 
 <sup>4</sup> L'entité concernée prend position par écrit. Si la recommandation du Préposé n'est pas suivie, ce dernier peut porter l'affaire devant le département ou l'entité concernée, pour décision.
 
-<sup>5</sup> Le Préposé peut recourir contre la décision rendue conformément à l'alinéa précédent, ainsi que contre la décision rendue par l'autorité compétente (article 30). La loi sur la procédure administrative[^27] est applicable.
+<sup>5</sup> Le Préposé peut recourir contre la décision rendue conformément à l'alinéa précédent, ainsi que contre la décision rendue par l'autorité compétente (article 30). La loi sur la procédure administrative[^26] est applicable.
 
 <sup>6</sup> Les rapports d'audit établis par le Préposé en application des dispositions qui précèdent sont communiqués au Président du Conseil d'Etat et au Président de la Commission de gestion du Grand Conseil.
 
-###### Art. 37 2. Autres tâches[^32]
+###### Art. 37 2. Autres tâches[^31]
 
 <sup>1</sup> Outre la surveillance mentionnée ci-dessus, le Préposé :
 
@@ -517,7 +517,7 @@ décrète
 
 <sup>3</sup> Les tiers sont également tenus de fournir les renseignements requis par le Préposé.
 
-###### Art. 40 Rapport[^33]
+###### Art. 40 Rapport[^32]
 
 <sup>1</sup> Le Préposé établit chaque année un rapport d'activité.
 
@@ -525,9 +525,9 @@ décrète
 
 <sup>3</sup> Le Préposé peut établir, en tout temps, un rapport spécial, d'office ou sur demande du Grand Conseil ou du Conseil d'Etat.
 
-# Chapitre IX Dispositions finales[^34]
+# Chapitre IX Dispositions finales[^33]
 
-###### Art. 41 Violation du devoir de discrétion[^35]
+###### Art. 41 Violation du devoir de discrétion[^34]
 
 <sup>1</sup> Toute personne ayant révélé intentionnellement, d'une manière illicite, des données personnelles ou sensibles qui ont été portées à sa connaissance dans l'exercice de sa fonction, sera punie d'une amende.
 
@@ -541,7 +541,7 @@ décrète
 
 # Chapitre X Dispositions transitoires et finales
 
-###### Art. 42 Application de la loi[^36]
+###### Art. 42 Application de la loi[^35]
 
 <sup>1</sup> Tout traitement des données doit se conformer à la présente loi, notamment en matière de légalité, dans les cinq ans suivant son entrée en vigueur.
 
@@ -551,9 +551,9 @@ décrète
 
 <sup>4</sup> Toute modification d'un système de vidéosurveillance communal, autorisé avant l'entrée en vigueur de la loi du 5 juin 2018 modifiant la loi du 11 septembre 2007 sur la protection des données personnelles, est soumise à la procédure d'autorisation prévue au chapitre IV de la présente loi.
 
-###### Art. 43 …[^37]
+###### Art. 43 …[^36]
 
-###### Art. 43a Dispositions transitoires de la loi du 05.06.2018[^38]
+###### Art. 43a Dispositions transitoires de la loi du 05.06.2018[^37]
 
 <sup>1</sup> Les demandes d'autorisations déposées avant l'entrée en vigueur de la loi du 5 juin 2018 modifiant la présente loi, et pour lesquelles une décision d'autorisation n'a pas encore été rendue, sont soumises à la procédure des articles 22 et suivants de la loi du 11 septembre 2007 sur la protection des données personnelles.
 
@@ -567,39 +567,39 @@ décrète
 
 [^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 [^2]: Historique: Modif. 4 du 05.06.2018 (Introduction Al. 2cbis, 3c; entrée en vigueur au 01.10.2018) / Modif. 5 du 24.05.2022 (Introduction Al. 2, f-g; entrée en vigueur au 01.01.2023) / Modif. 6 du 02.05.2023 (Modification Al. 3, c; entrée en vigueur au 01.09.2023)
-[^3]: Loi du 01.12.1980 sur les dossiers de police judiciaire (BLV 133.17)
-[^4]: Loi du 24.09.2002 sur l'information (BLV 170.21)
-[^5]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 1; entrée en vigueur au 01.10.2018)
-[^6]: Règlement du 29.10.2008 d'application de la loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65.1)
-[^7]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 21a; entrée en vigueur au 01.10.2018)
-[^8]: Historique: Modif. 4 du 05.06.2018 (Introduction ; entrée en vigueur au 01.10.2018)
-[^9]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 1; entrée en vigueur au 01.10.2018; Introduction Al. 1bis; entrée en vigueur au 01.10.2018; Abrogation Al. 2,3,5,6; entrée en vigueur au 01.10.2018)
-[^10]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 22a; entrée en vigueur au 01.10.2018)
-[^11]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 22b; entrée en vigueur au 01.10.2018)
-[^12]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 22c; entrée en vigueur au 01.10.2018)
-[^13]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23a; entrée en vigueur au 01.10.2018)
-[^14]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23b; entrée en vigueur au 01.10.2018)
-[^15]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23c; entrée en vigueur au 01.10.2018)
-[^16]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23d; entrée en vigueur au 01.10.2018)
-[^17]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23e; entrée en vigueur au 01.10.2018)
-[^18]: Historique: Modif. 4 du 05.06.2018 (Introduction ; entrée en vigueur au 01.10.2018)
-[^19]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23f; entrée en vigueur au 01.10.2018)
-[^20]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23g; entrée en vigueur au 01.10.2018)
-[^21]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23h; entrée en vigueur au 01.10.2018)
-[^22]: Loi du 15.09.1999 sur la statistique cantonale (BLV 431.01)
-[^23]: Historique: Modif. 4 du 05.06.2018 (Modification Al. t; entrée en vigueur au 01.10.2018)
-[^24]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 26a; entrée en vigueur au 01.10.2018)
-[^25]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^26]: Historique: Modif. 3 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Introduction Al. 2; entrée en vigueur au 01.01.2009)
-[^27]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^28]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 5; entrée en vigueur au 01.01.2008) / Modif. 2 du 06.05.2008 (Modification Al. 5; entrée en vigueur au 01.01.2009) / Modif. 4 du 05.06.2018 (Modification Al. 5; entrée en vigueur au 01.10.2018)
-[^29]: Historique: Modif. 3 du 28.10.2008 (Abrogation Al. 3; entrée en vigueur au 01.01.2009)
-[^30]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 2; entrée en vigueur au 01.10.2018)
-[^31]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 4,5; entrée en vigueur au 01.10.2018; Introduction Al. 6; entrée en vigueur au 01.10.2018)
-[^32]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 1 f; entrée en vigueur au 01.10.2018)
-[^33]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 2; entrée en vigueur au 01.10.2018)
-[^34]: Historique: Modif. 4 du 05.06.2018 (Modification ; entrée en vigueur au 01.10.2018)
-[^35]: Historique: Modif. 4 du 05.06.2018 (Introduction Al. 3bis; entrée en vigueur au 01.10.2018)
-[^36]: Historique: Modif. 4 du 05.06.2018 (Modification Al. t,1; entrée en vigueur au 01.10.2018; Abrogation Al. 2; entrée en vigueur au 01.10.2018; Introduction Al. 3,4; entrée en vigueur au 01.10.2018)
-[^37]: Historique: Modif. 4 du 05.06.2018 (Abrogation Art. 43; entrée en vigueur au 01.10.2018)
-[^38]: Correspond à l'article 2 de la loi modifiante du 05.06.2018
+[^3]: Loi du 24.09.2002 sur l'information (BLV 170.21)
+[^4]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 1; entrée en vigueur au 01.10.2018)
+[^5]: Règlement du 29.10.2008 d'application de la loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65.1)
+[^6]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 21a; entrée en vigueur au 01.10.2018)
+[^7]: Historique: Modif. 4 du 05.06.2018 (Introduction ; entrée en vigueur au 01.10.2018)
+[^8]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 1; entrée en vigueur au 01.10.2018; Introduction Al. 1bis; entrée en vigueur au 01.10.2018; Abrogation Al. 2,3,5,6; entrée en vigueur au 01.10.2018)
+[^9]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 22a; entrée en vigueur au 01.10.2018)
+[^10]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 22b; entrée en vigueur au 01.10.2018)
+[^11]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 22c; entrée en vigueur au 01.10.2018)
+[^12]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23a; entrée en vigueur au 01.10.2018)
+[^13]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23b; entrée en vigueur au 01.10.2018)
+[^14]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23c; entrée en vigueur au 01.10.2018)
+[^15]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23d; entrée en vigueur au 01.10.2018)
+[^16]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23e; entrée en vigueur au 01.10.2018)
+[^17]: Historique: Modif. 4 du 05.06.2018 (Introduction ; entrée en vigueur au 01.10.2018)
+[^18]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23f; entrée en vigueur au 01.10.2018)
+[^19]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23g; entrée en vigueur au 01.10.2018)
+[^20]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23h; entrée en vigueur au 01.10.2018)
+[^21]: Loi du 15.09.1999 sur la statistique cantonale (BLV 431.01)
+[^22]: Historique: Modif. 4 du 05.06.2018 (Modification Al. t; entrée en vigueur au 01.10.2018)
+[^23]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 26a; entrée en vigueur au 01.10.2018)
+[^24]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^25]: Historique: Modif. 3 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Introduction Al. 2; entrée en vigueur au 01.01.2009)
+[^26]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^27]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 5; entrée en vigueur au 01.01.2008) / Modif. 2 du 06.05.2008 (Modification Al. 5; entrée en vigueur au 01.01.2009) / Modif. 4 du 05.06.2018 (Modification Al. 5; entrée en vigueur au 01.10.2018)
+[^28]: Historique: Modif. 3 du 28.10.2008 (Abrogation Al. 3; entrée en vigueur au 01.01.2009)
+[^29]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 2; entrée en vigueur au 01.10.2018)
+[^30]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 4,5; entrée en vigueur au 01.10.2018; Introduction Al. 6; entrée en vigueur au 01.10.2018)
+[^31]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 1 f; entrée en vigueur au 01.10.2018)
+[^32]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 2; entrée en vigueur au 01.10.2018)
+[^33]: Historique: Modif. 4 du 05.06.2018 (Modification ; entrée en vigueur au 01.10.2018)
+[^34]: Historique: Modif. 4 du 05.06.2018 (Introduction Al. 3bis; entrée en vigueur au 01.10.2018)
+[^35]: Historique: Modif. 4 du 05.06.2018 (Modification Al. t,1; entrée en vigueur au 01.10.2018; Abrogation Al. 2; entrée en vigueur au 01.10.2018; Introduction Al. 3,4; entrée en vigueur au 01.10.2018)
+[^36]: Historique: Modif. 4 du 05.06.2018 (Abrogation Art. 43; entrée en vigueur au 01.10.2018)
+[^37]: Correspond à l'article 2 de la loi modifiante du 05.06.2018
+[^38]: Loi du 01.12.1980 sur les dossiers de police judiciaire (BLV 133.17)
