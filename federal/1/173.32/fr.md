@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Loi du 17 juin 2005 sur le Tribunal administratif fédéral (LTAF)"
 short: "LTAF"
 lang: "fr"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2006-352-20210301-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2006-352-20230901-fr-xml-6.xml"
 format: "akn"
 ---
 
 173.32
 
-Loi<br>sur le Tribunal administratif fédéral**<sup>[^1]∗</sup>**
+Loi<br>sur le Tribunal administratif fédéral<sup>[^1]∗</sup>
 
 (LTAF)
 
-du 17 juin 2005 (Etat le 1<sup>er</sup> mars 2021)
+du 17 juin 2005 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -373,9 +373,9 @@ Le recours est recevable contre les décisions:
   - 10.[^43] la révocation d’un membre du conseil d’administration du Service suisse d’attribution des sillons ou l’approbation de la résiliation des rapports de travail du directeur par le conseil d’administration, conformément à la loi fédérale du 20 décembre 1957 sur les chemins de fer[^44];
 - c. du Tribunal pénal fédéral en matière de rapports de travail de ses juges et de son personnel;
 - c<sup>bis</sup>.[^45] du Tribunal fédéral des brevets en matière de rapports de travail de ses juges et de son personnel;
-- [tab] c<sup>ter</sup>.[^46] de l’Autorité de surveillance du Ministère public de la Confédération, en matière de rapports de travail des membres du Ministère public de la Confédération élus par l’Assemblée fédérale (Chambres réunies);
-- [tab] c<sup>quater</sup>.[^47] du procureur général de la Confédération, en matière de rapports de travail des procureurs qu’il a nommés et du personnel du Ministère public de la Confédération;
-- [tab] c<sup>quinquies</sup>.[^48] de l’Autorité de surveillance du Ministère public de la Confédération, en matière de rapports de travail de son secrétariat;
+- c<sup>ter</sup>.[^46] de l’Autorité de surveillance du Ministère public de la Confédération, en matière de rapports de travail des membres du Ministère public de la Confédération élus par l’Assemblée fédérale (Chambres réunies);
+- c<sup>quater</sup>.[^47] du procureur général de la Confédération, en matière de rapports de travail des procureurs qu’il a nommés et du personnel du Ministère public de la Confédération;
+- c<sup>quinquies</sup>.[^48] de l’Autorité de surveillance du Ministère public de la Confédération, en matière de rapports de travail de son secrétariat;
 - d. de la Chancellerie fédérale, des départements et des unités de l’administration fédérale qui leur sont subordonnées ou administrativement rattachées;
 - e. des établissements et des entreprises de la Confédération;
 - f. des commissions fédérales;
@@ -392,7 +392,7 @@ Le recours est recevable contre les décisions:
 Le Tribunal administratif fédéral connaît par voie d’action en première instance:
 
 - a. des contestations qui reposent sur des contrats de droit public signés par la Confédération, ses établissements, ses entreprises ou par des organisations visées à l’art. 33, let. h;
-- b. des contestations relatives aux recommandations du préposé à la protection des données en matière de droit privé (art. 29, al. 4, de la LF du 19 juin 1992 sur la protection des données[^51]);
+- b.[^51] …
 - c. des contestations opposant la Banque nationale et la Confédération au sujet des conventions sur les services bancaires et de la convention sur la répartition du bénéfice;
 - d.[^52] des demandes de confiscation de valeurs patrimoniales conformément à la loi du 18 décembre 2015 sur les valeurs patrimoniales d’origine illicite[^53].
 
@@ -591,7 +591,7 @@ Les textes législatifs suivants sont modifiés comme suit:
 [^48]: Introduite par l’annexe ch. II 6 de la LF du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
 [^49]: Abrogé par le ch. II de la LF du 21 déc. 2007 (Financement hospitalier), avec effet au 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
 [^50]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^51]: RS 235.1
+[^51]: Abrogée par l’annexe 1 ch. II 15 de la LF du 25 sept. 2020 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^52]: Introduite par l’annexe ch. 1 de la LF du 1er oct. 2010 sur la restitution des avoirs illicites (RO 2011 275; FF 2010 2995). Nouvelle teneur selon l’art. 31 al. 2 ch. 1 de la L du 18 déc. 2015 sur les valeurs patrimoniales d’origine illicite, en vigueur depuis le 1er juil. 2016 (RO 2016 1803; FF 2014 5121).
 [^53]: RS 196.1
 [^54]: Introduite par l’annexe ch. 4 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).

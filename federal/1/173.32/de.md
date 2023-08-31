@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Bundesgesetz vom 17. Juni 2005 über das Bundesverwaltungsgericht (Verwaltungsgerichtsgesetz, VGG)"
 short: "VGG"
 lang: "de"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2006-352-20210301-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2006-352-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über das Bundesverwaltungsgericht
 
 (Verwaltungsgerichtsgesetz, VGG)
 
-vom 17. Juni 2005 (Stand am 1. März 2021)
+vom 17. Juni 2005 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -333,7 +333,7 @@ Die Beschwerde ist unzulässig gegen:
 - a. Verfügungen auf dem Gebiet der inneren und äusseren Sicherheit des Landes, der Neutralität, des diplomatischen Schutzes und der übrigen auswärtigen Angelegenheiten, soweit das Völkerrecht nicht einen Anspruch auf gerichtliche Beurteilung einräumt;
 - b. Verfügungen betreffend die politische Stimmberechtigung der Bürger und Bürgerinnen sowie Volkswahlen und -abstimmungen;
 - c. Verfügungen über leistungsabhängige Lohnanteile des Bundespersonals, soweit sie nicht die Gleichstellung der Geschlechter betreffen;
-- d.[^20] ...
+- d.[^20] …
 - e.
   Verfügungen auf dem Gebiet der Kernenergie betreffend:
   - 1. Rahmenbewilligungen von Kernanlagen,
@@ -374,8 +374,8 @@ Die Beschwerde ist zulässig gegen Verfügungen:
 - c. des Bundesstrafgerichts auf dem Gebiet des Arbeitsverhältnisses seiner Richter und Richterinnen und seines Personals;
 - c<sup>bis</sup>.[^44] des Bundespatentgerichts auf dem Gebiet des Arbeitsverhältnisses seiner Richter und Richterinnen und seines Personals;
 - c<sup>ter</sup>.[^45] der Aufsichtsbehörde über die Bundesanwaltschaft auf dem Gebiet des Arbeitsverhältnisses der von der Vereinigten Bundesversammlung gewählten Mitglieder der Bundesanwaltschaft;
-- [tab] c<sup>quater</sup>.[^46] des Bundesanwaltes oder der Bundesanwältin auf dem Gebiet des Arbeitsverhältnisses der von ihm oder ihr gewählten Staatsanwälte und Staatsanwältinnen sowie des Personals der Bundesanwaltschaft;
-- [tab] c<sup>quinquies</sup>.[^47] der Aufsichtsbehörde über die Bundesanwaltschaft auf dem Gebiet des Arbeitsverhältnisses ihres Sekretariats;
+- c<sup>quater</sup>.[^46] des Bundesanwaltes oder der Bundesanwältin auf dem Gebiet des Arbeitsverhältnisses der von ihm oder ihr gewählten Staatsanwälte und Staatsanwältinnen sowie des Personals der Bundesanwaltschaft;
+- c<sup>quinquies</sup>.[^47] der Aufsichtsbehörde über die Bundesanwaltschaft auf dem Gebiet des Arbeitsverhältnisses ihres Sekretariats;
 - d. der Bundeskanzlei, der Departemente und der ihnen unterstellten oder administrativ zugeordneten Dienststellen der Bundesverwaltung;
 - e. der Anstalten und Betriebe des Bundes;
 - f. der eidgenössischen Kommissionen;
@@ -392,7 +392,7 @@ Die Beschwerde ist zulässig gegen Verfügungen:
 Das Bundesverwaltungsgericht beurteilt auf Klage als erste Instanz:
 
 - a. Streitigkeiten aus öffentlich-rechtlichen Verträgen des Bundes, seiner Anstalten und Betriebe und der Organisationen im Sinne von Artikel 33 Buchstabe h;
-- b. Streitigkeiten über Empfehlungen des Datenschutzbeauftragten im Privatrechtsbereich (Art. 29 Abs. 4 des BG vom 19. Juni 1992[^50] über den Datenschutz);
+- b.[^50] …
 - c. Streitigkeiten zwischen Bund und Nationalbank betreffend die Vereinbarungen über Bankdienstleistungen und die Vereinbarung über die Gewinnausschüttung;
 - d.[^51] Ersuchen um Einziehung von Vermögenswerten nach dem Bundesgesetz vom 18. Dezember 2015[^52] über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen.
 
@@ -512,15 +512,15 @@ Auf Inhalt, Form, Verbesserung und Ergänzung des Revisionsgesuchs findet Artike
 
 ###### Art. 50 Koordination mit dem Zollgesetz vom 18. März 2005[^66] <br>(neues Zollgesetz)
 
-...[^67]
+…[^67]
 
 ###### Art. 51 Koordination mit dem Bundesbeschluss vom 17. Dezember 2004[^68] über die Genehmigung und die Umsetzung der bilateralen <br>Abkommen zwischen der Schweiz und der EU über <br>die Assoziierung an Schengen und Dublin, Artikel 3 Ziffer 7 <br>(Art. 182 Abs. 2 des BG vom 14. Dez. 1990[^69] über die direkte <br>Bundessteuer, DBG)
 
-...[^70]
+…[^70]
 
 ###### Art. 52 Koordination mit dem Versicherungsaufsichtsgesetz vom <br>17. Dezember 2004[^71] (neues VAG)
 
-...[^72]
+…[^72]
 
 ###### Art. 53 Übergangsbestimmungen
 
@@ -544,7 +544,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^74]
+…[^74]
 
 [^1]: SR 101
 [^2]: BBl 2001 4202
@@ -595,7 +595,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^47]: Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^48]: Aufgehoben durch Ziff. II des BG vom 21. Dez. 2007 (Spitalfinanzierung), mit Wirkung seit 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
 [^49]: Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^50]: SR 235.1
+[^50]: Aufgehoben durch Anhang 1 Ziff. II 15 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^51]: Eingefügt durch Anhang Ziff. 1 des BG vom 1. Okt. 2010 über die Rückerstattung unrechtmässig erworbener Vermögenswerte politisch exponierter Personen (AS 2011 275; BBl 2010 3309). Fassung gemäss Art. 31 Abs. 2 Ziff. 1 des BG vom 18. Dez. 2015 über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen, in Kraft seit 1. Juli 2016 (AS 2016 1803; BBl 2014 5265).
 [^52]: SR 196.1
 [^53]: Eingefügt durch Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
