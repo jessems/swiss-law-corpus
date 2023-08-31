@@ -4,8 +4,8 @@ sr: "235.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/650"
 title: "Ordinanza del 17 ottobre 2018 concernente il trattamento dei dati nel sistema «e-vent» del Servizio delle conferenze DFAE (Ordinanza «e-vent»)"
 lang: "it"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/650/20181201/it/xml/fedlex-data-admin-ch-eli-cc-2018-650-20181201-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/650/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-650-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza<br>concernente il trattamento dei dati nel sistema «e-vent»<br>del S
 
 (Ordinanza «e-vent»)
 
-del 17 ottobre 2018 (Stato 1° dicembre 2018)
+del 17 ottobre 2018 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 57*h* capoverso 3 della legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione,
+visto l’articolo 57*h*<sup>ter</sup> della legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione (LOGA),[^2]
 
 ordina:
 
@@ -105,7 +105,7 @@ Il Servizio delle conferenze DFAE emana un regolamento sul trattamento dei dati.
 
 <sup>1</sup> Gli accessi al sistema e il trattamento dei dati sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per un anno.
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^3]
 
 # Sezione 5: Entrata in vigore
 
@@ -164,3 +164,5 @@ Allegato
 - 43. Partecipazione a conferenze precedenti
 
 [^1]: RS 172.010
+[^2]: Nuovo testo giusta l’all. 2 cifra II n. 33 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^3]: Nuovo testo giusta l’all. 2 cifra II n. 33 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).

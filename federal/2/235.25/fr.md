@@ -4,8 +4,8 @@ sr: "235.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/650"
 title: "Ordonnance du 17 octobre 2018 sur le système de traitement des données «e-vent» du Service des conférences du DFAE (Ordonnance «e-vent»)"
 lang: "fr"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/650/20181201/fr/xml/fedlex-data-admin-ch-eli-cc-2018-650-20181201-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/650/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2018-650-20230901-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance<br>sur le système de traitement des données «e-vent»<br>du Servic
 
 (Ordonnance «e-vent»)
 
-du 17 octobre 2018 (Etat le 1<sup>er</sup> décembre 2018)
+du 17 octobre 2018 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^1],
+vu l’art. 57*h*<sup>ter</sup> de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^1],[^2]
 
 arrête:
 
@@ -105,7 +105,7 @@ Le Service des conférences DFAE édicte un règlement relatif au traitement des
 
 <sup>1</sup> Les accès au système et les modifications qui y sont effectuées sont journalisés en permanence.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an.
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^3]
 
 # Section 5 Entrée en vigueur
 
@@ -164,3 +164,5 @@ Annexe
 - 43. Participation à des conférences organisées précédemment
 
 [^1]: RS 172.010
+[^2]: Nouvelle teneur selon l’annexe 2 ch. II 33 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^3]: Nouvelle teneur selon l’annexe 2 ch. II 33 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
