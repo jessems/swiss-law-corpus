@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordinanza del 29 ottobre 2008 sull'organizzazione della Cancelleria federale (OrgCaF)"
 short: "OrgCaF"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2008-719-20220701-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2008-719-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’organizzazione della Cancelleria federale
 
 (OrgCaF)
 
-del 29 ottobre 2008 (Stato 1° luglio 2022)
+del 29 ottobre 2008 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -130,20 +130,20 @@ Su proposta della Cancelleria federale, la Conferenza dei segretari generali sta
 
 - a. in ciascun dipartimento e nella Cancelleria federale;
 - b. nella Delegazione delle finanze e nella Delegazione delle Commissioni della gestione delle Camere federali;
-- c. presso l’Incaricato federale della protezione dei dati e della trasparenza;
-- d. nel Controllo federale delle finanze.[^15]
+- c.[^15] presso l’Incaricato federale della protezione dei dati e della trasparenza (IFPDT);
+- d. nel Controllo federale delle finanze.[^16]
 
-<sup>4</sup> La Cancelleria federale accorda i diritti d’accesso alle persone che ne necessitano per svolgere i loro compiti e secondo l’estensione necessaria.[^16]
+<sup>4</sup> La Cancelleria federale accorda i diritti d’accesso alle persone che ne necessitano per svolgere i loro compiti e secondo l’estensione necessaria.[^17]
 
-###### Art. 6[^17] Pubblicazione di studi, valutazioni e rapporti esterni
+###### Art. 6[^18] Pubblicazione di studi, valutazioni e rapporti esterni
 
-<sup>1</sup> La Cancelleria federale offre in Internet una piattaforma sulla quale è possibile pubblicare studi, valutazioni e rapporti realizzati al di fuori dell’Amministrazione[^18].
+<sup>1</sup> La Cancelleria federale offre in Internet una piattaforma sulla quale è possibile pubblicare studi, valutazioni e rapporti realizzati al di fuori dell’Amministrazione[^19].
 
 <sup>2</sup> Con la pubblicazione sono fornite indicazioni relative in particolare al servizio mandante, al mandatario, alle spese e al bilancio gravato.
 
 <sup>3</sup> La pubblicazione avviene in modo decentralizzato per il tramite dei dipartimenti e degli uffici federali.
 
-###### Art. 6a[^19] Portale elettronico delle autorità
+###### Art. 6a[^20] Portale elettronico delle autorità
 
 La Cancelleria federale può rendere accessibile al pubblico per via elettronica l’offerta di informazioni e le prestazioni delle autorità della Confederazione, dei Cantoni e dei Comuni, nonché di altre organizzazioni che adempiono compiti statali. La collaborazione tra Confederazione e Cantoni e la partecipazione finanziaria dei Cantoni sono disciplinate da convenzioni di diritto pubblico.
 
@@ -155,7 +155,7 @@ La Cancelleria federale può rendere accessibile al pubblico per via elettronica
 
 <sup>3</sup> Essa gestisce il Centro media di Palazzo federale.
 
-<sup>4</sup> ...[^20]
+<sup>4</sup> ...[^21]
 
 <sup>5</sup> La Cancelleria federale rappresenta gli interessi dei dipartimenti in seno alla Biblioteca del Parlamento.
 
@@ -164,13 +164,13 @@ La Cancelleria federale può rendere accessibile al pubblico per via elettronica
 Nell’ambito delle legalizzazioni la Cancelleria federale è competente per le operazioni seguenti:
 
 - a. autenticazione della firma apposta in calce a un documento da unità amministrative dell’Amministrazione federale, comprese le ambasciate e i consolati svizzeri, dalle missioni diplomatiche e dai consolati esteri in Svizzera, dalle cancellerie di Stato cantonali e da organizzazioni che adempiono compiti di diritto pubblico nell’interesse dell’intero Paese;
-- b. apposizione della postilla conformemente all’articolo 2 della Convenzione internazionale dell’Aia del 5 ottobre 1961[^21] che sopprime la legalizzazione degli atti pubblici esteri e al decreto federale del 27 aprile 1972[^22] che approva detta Convenzione.
+- b. apposizione della postilla conformemente all’articolo 2 della Convenzione internazionale dell’Aia del 5 ottobre 1961[^22] che sopprime la legalizzazione degli atti pubblici esteri e al decreto federale del 27 aprile 1972[^23] che approva detta Convenzione.
 
 ###### Art. 9 Situazioni particolari o straordinarie
 
 <sup>1</sup> La Cancelleria federale assicura la formazione dell’Amministrazione federale in materia di gestione delle crisi.
 
-<sup>1bis</sup> In situazioni particolari o straordinarie che concernono più di un dipartimento la Cancelleria federale consiglia e assiste i dipartimenti sotto il profilo logistico e metodologico.[^23]
+<sup>1bis</sup> In situazioni particolari o straordinarie che concernono più di un dipartimento la Cancelleria federale consiglia e assiste i dipartimenti sotto il profilo logistico e metodologico.[^24]
 
 <sup>2</sup> Alla Cancelleria federale compete l’organizzazione dell’allarme dei membri del Consiglio federale e del cancelliere della Confederazione in caso di evento grave.
 
@@ -180,7 +180,7 @@ Nell’ambito delle legalizzazioni la Cancelleria federale è competente per le 
 
 ###### Art. 10
 
-<sup>1</sup> L’Incaricato federale della protezione dei dati e della trasparenza (IFPDT) è aggregato amministrativamente alla Cancelleria federale.
+<sup>1</sup> L’IFPDT è aggregato amministrativamente alla Cancelleria federale.[^25]
 
 <sup>2</sup> La sua organizzazione e i suoi compiti sono retti dalla legislazione sulla protezione dei dati.
 
@@ -188,7 +188,7 @@ Nell’ambito delle legalizzazioni la Cancelleria federale è competente per le 
 
 ###### Art. 11 Diritto previgente: abrogazione
 
-L’ordinanza del 5 maggio 1999[^24] sull’organizzazione della Cancelleria federale è abrogata.
+L’ordinanza del 5 maggio 1999[^26] sull’organizzazione della Cancelleria federale è abrogata.
 
 ###### Art. 12 Modifica del diritto vigente
 
@@ -204,7 +204,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^25]
+...[^27]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -220,14 +220,16 @@ Allegato
 [^12]: RS 172.010.58
 [^13]: Abrogato dall’art.13 dell’O del 6 dic. 2013 sui servizi di elenchi della Confederazione gestiti dall’UFIT, con effetto dal 1° gen. 2014 (RU 2013 4553).
 [^14]: Introdotto dal n. I dell’O del 17 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2311).
-[^15]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
+[^15]: Nuovo testo giusta l’all. 2 n. II 22 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^16]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
 [^17]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
-[^18]: Consultabile all’indirizzo: www.admin.ch > Documentazione > Studi, rapporti e valutazioni dell’Amministrazione federale.
-[^19]: Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6177).
-[^20]: Abrogato dal n. I dell’O dell’11 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5765).
-[^21]: RS 0.172.030.4
-[^22]: RU 1973 348
-[^23]: Introdotto dall’all. n. 2 dell’O del 29 nov. 2013 sull’organizzazione del Consiglio federale, in vigore dal 1° gen. 2014 (RU 2013 4561).
-[^24]: [RU 1999 1757; 2002 2827 n. III; 2004 4521; 2007 349, 4477]
-[^25]: Le mod. possono essere consultate alla RU 2008 5153.
+[^18]: Nuovo testo giusta il n. I dell’O dell’11 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5765).
+[^19]: Consultabile all’indirizzo: www.admin.ch > Documentazione > Studi, rapporti e valutazioni dell’Amministrazione federale.
+[^20]: Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6177).
+[^21]: Abrogato dal n. I dell’O dell’11 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5765).
+[^22]: RS 0.172.030.4
+[^23]: RU 1973 348
+[^24]: Introdotto dall’all. n. 2 dell’O del 29 nov. 2013 sull’organizzazione del Consiglio federale, in vigore dal 1° gen. 2014 (RU 2013 4561).
+[^25]: Nuovo testo giusta l’all. 2 n. II 22 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^26]: [RU 1999 1757; 2002 2827 n. III; 2004 4521; 2007 349, 4477]
+[^27]: Le mod. possono essere consultate alla RU 2008 5153.
