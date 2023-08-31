@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Verordnung vom 30. Juni 1993 über das Betriebs- und Unternehmensregister (BURV)"
 short: "BURV"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20220401/de/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20220401-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung<br>über das Betriebs- und Unternehmensregister
 
-(BURV)**<sup>[^1]</sup>**
+(BURV)<sup>[^1]</sup>
 
-vom 30. Juni 1993 (Stand am 1. April 2022)
+vom 30. Juni 1993 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -187,17 +187,17 @@ Der Zugriff des BFS auf die Datenquellen nach Artikel 4 erfolgt über eine Schni
 
 <sup>1</sup> Unternehmensstammdaten dürfen allen Verwaltungseinheiten von Bund, Kantonen und Gemeinden sowie Privaten bekannt gegeben werden, soweit die Daten zur Erfüllung ihrer gesetzlichen Aufgaben benötigt werden.
 
-<sup>2</sup> Für das Bearbeiten der Daten gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 1992<sup>[^54]</sup> über den Datenschutz.
+<sup>2</sup> Für das Bearbeiten der Daten gelten die Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^54] (DSG).[^55]
 
-###### Art. 10[^55] Weitergabe der Daten zu anderen Zwecken
+###### Art. 10[^56] Weitergabe der Daten zu anderen Zwecken
 
 <sup>1</sup> Das BFS kann die Identifikations-Nummern, die Art der wirtschaftlichen Tätigkeit und die Unternehmensstruktur generell bekannt geben, sofern die Betroffenen dies nicht ausdrücklich untersagen.
 
 <sup>2</sup> Die Bekanntgabe der Daten erfolgt auf Gesuch hin über eine Schnittstelle.
 
-<sup>3</sup> Für das Bearbeiten der Daten gelten die Bestimmungen des Bundesgesetzes vom 19. Juni 1992<sup>[^56]</sup> über den Datenschutz.
+<sup>3</sup> Für das Bearbeiten der Daten gelten die Bestimmungen des DSG[^57].[^58]
 
-###### Art. 11[^57] Zugriffsberechtigte Stellen
+###### Art. 11[^59] Zugriffsberechtigte Stellen
 
 <sup>1</sup> Kantonale und kommunale statistische Ämter sind für statistische Zwecke über eine Schnittstelle an das System angeschlossen.
 
@@ -205,7 +205,7 @@ Der Zugriff des BFS auf die Datenquellen nach Artikel 4 erfolgt über eine Schni
 
 <sup>3</sup> Das BFS führt eine Liste der zugriffsberechtigten Stellen.
 
-###### Art. 12[^58] Veröffentlichung der Daten
+###### Art. 12[^60] Veröffentlichung der Daten
 
 Aus dem BUR dürfen keine Daten veröffentlicht werden, die Rückschlüsse auf die Verhältnisse einzelner Betriebe und Unternehmen zulassen. Ausgenommen ist der Code der wirtschaftlichen Tätigkeit.
 
@@ -215,22 +215,26 @@ Aus dem BUR dürfen keine Daten veröffentlicht werden, die Rückschlüsse auf d
 
 <sup>2</sup> Die Weitergabe von Daten aus dem BUR an Bundesstellen und Statistikstellen der Kantone und Gemeinden sowie an übrige Stellen, die Bundesaufgaben durchführen, ist kostenlos.
 
-<sup>3</sup> Die Berechnung der Gebühr erfolgt nach der Verordnung vom 30. Juni 1993[^59] über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+<sup>3</sup> Die Berechnung der Gebühr erfolgt nach der Verordnung vom 30. Juni 1993[^61] über die Gebühren für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 
 # 4. Abschnitt: Datenschutz und -sicherheit, Strafbestimmungen
 
 ###### Art. 14 Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^60] über den Datenschutz.
+<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Vernichtungsrecht, richten sich nach den Bestimmungen des DSG[^62].[^63]
 
 <sup>2</sup> Unrichtige Daten sind zu berichtigen.
 
-###### Art. 15[^61] Datensicherheit
+###### Art. 15[^64] Datensicherheit
+
+<sup>1</sup>
 
 Für die Datensicherheit gelten:
 
-- a. die Verordnung vom 14. Juni 1993[^62] zum Bundesgesetz über den Datenschutz;
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^63].
+- a.[^65] die Datenschutzverordnung vom 31. August 2022[^66] (DSV);
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^67].
+
+<sup>2</sup> Für die Sicherheit von Daten juristischer Personen gilt die DSV sinngemäss.[^68]
 
 ###### Art. 16 Strafbestimmungen
 
@@ -240,7 +244,7 @@ Die Verletzung der Auskunftspflicht, des Datenschutzes und die Strafverfolgung s
 
 ###### Art. 17 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 12. Dezember 1988[^64] über die Führung eines Betriebs- und Unternehmensregisters wird aufgehoben.
+Die Verordnung vom 12. Dezember 1988[^69] über die Führung eines Betriebs- und Unternehmensregisters wird aufgehoben.
 
 ###### Art. 18 Inkrafttreten
 
@@ -302,13 +306,18 @@ Anhang
 [^52]: Aufgehoben durch Ziff. I der V vom 4. März 2022, mit Wirkung seit 1. April 2022 (AS 2022 176).
 [^53]: Eingefügt durch Ziff. I der V vom 4. März 2022, in Kraft seit 1. April 2022 (AS 2022 176).
 [^54]: SR 235.1
-[^55]: Fassung gemäss Ziff. I der V vom 4. März 2022, in Kraft seit 1. April 2022 (AS 2022 176).
-[^56]: SR 235.1
-[^57]: Fassung gemäss Ziff. I der V vom 4. März 2022, in Kraft seit 1. April 2022 (AS 2022 176).
-[^58]: Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
-[^59]: [AS 1993 2243; 1995 153 Anhang 1 Ziff. 3; 2000 667, 1555 Art. 18. AS 2003 2197 Art. 23]. Siehe heute die V vom 25. Juni 2003 über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes (SR 431.09).
-[^60]: SR 235.1
-[^61]: Fassung gemäss Anhang Ziff. 26 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^62]: SR 235.11
-[^63]: SR 120.73
-[^64]: [AS 1988 2187; 1990 521]
+[^55]: Fassung gemäss Anhang 2 Ziff. II 56 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^56]: Fassung gemäss Ziff. I der V vom 4. März 2022, in Kraft seit 1. April 2022 (AS 2022 176).
+[^57]: SR 235.1
+[^58]: Fassung gemäss Anhang 2 Ziff. II 56 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^59]: Fassung gemäss Ziff. I der V vom 4. März 2022, in Kraft seit 1. April 2022 (AS 2022 176).
+[^60]: Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
+[^61]: [AS 1993 2243; 1995 153 Anhang 1 Ziff. 3; 2000 667, 1555 Art. 18. AS 2003 2197 Art. 23]. Siehe heute die V vom 25. Juni 2003 über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes (SR 431.09).
+[^62]: SR 235.1
+[^63]: Fassung gemäss Anhang 2 Ziff. II 56 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^64]: Fassung gemäss Anhang Ziff. 26 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^65]: Fassung gemäss Anhang 2 Ziff. II 56 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^66]: SR 235.11
+[^67]: SR 120.73
+[^68]: Eingefügt durch Anhang 2 Ziff. II 56 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^69]: [AS 1988 2187; 1990 521]
