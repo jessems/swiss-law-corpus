@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/824"
 title: "Ordonnance du 16 décembre 2009 sur les systèmes d'information de l'armée et du DDPS (OSIAr)"
 short: "OSIAr"
 lang: "fr"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2009-824-20230401-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2009-824-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les systèmes d’information de l’armée et du DDPS
 
 (OSIAr)<sup>[^1]</sup>
 
-du 16 décembre 2009 (État le 1<sup>er</sup> avril 2023)
+du 16 décembre 2009 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -48,9 +48,9 @@ Les dispositions de la LSIA s’appliquent par analogie aussi:
 
 <sup>3</sup> Les systèmes d’information visés uniquement dans la présente ordonnance font également partie du réseau mentionné à l’art. 4 LSIA. Le transfert de données d’un système à un autre aux conditions fixées à l’art. 4, al. 2, let. b, LSIA peut notamment être opéré tant entre lesdits systèmes qu’entre ces derniers et les systèmes d’information réglés dans la LSIA.
 
-###### Art. 2a[^10] Organes responsables de la protection des données pour les systèmes d’information du Groupement Défense (art. 186, al. 1, let. a, LSIA)
+###### Art. 2a[^10] Organes responsables des systèmes d’information du Groupement Défense (art. 186, al. 1, let. a, LSIA)
 
-L’unité administrative figurant à l’annexe 1 est l’organe fédéral responsable de la protection des données pour les systèmes d’information exploités par le Groupement Défense conformément aux dispositions de la LSIA ou de la présente ordonnance.
+Les unités administratives mentionnées dans l’annexe 1 sont les organes fédéraux responsables d’assurer la protection des données en rapport avec les systèmes d’information exploités par le Groupement Défense conformément à la LSIA ou à la présente ordonnance.
 
 ###### Art. 2a<sup>bis</sup>[^11] Traitement des données par les sous-traitants (art. 186, al. 1, let. a et e, LSIA)
 
@@ -80,20 +80,55 @@ Avant de transmettre le traitement des données à un sous-traitant qui n’est 
 
 Plusieurs systèmes d’information peuvent être regroupés du point de vue technique, et exploités avec une plateforme, une infrastructure, une application ou une base de données unique, dans la mesure où:
 
-- a. et b.[^14] …
+- a.[^14] …
+- b.[^15] …
 - c. les dispositions en vigueur pour chaque système d’information concernant la protection des données, notamment celles de la LSIA et de la présente ordonnance, sont respectées sans élargissement ni de l’ampleur et du but du traitement des données ni des droits d’accès;
 - d. le règlement de traitement édicté pour chacun des systèmes d’information concernés atteste que les exigences visées à la let. c sont satisfaites et expose comment elles le sont.
 
-###### Art. 2c[^15]
-
-###### Art. 2d[^16] Contrôle, autorisation et refus de l’accès (art. 2a et 186, al. 1, let. b, c et e, LSIA)
+###### Art. 2c[^16] Journalisation (art. 186, al. 1, let. e, LSIA)
 
 <sup>1</sup>
 
-Dans les systèmes d’information et les recueils auxiliaires de données exploités en vertu de la LSIA ou de la présente ordonnance, l’unité administrative responsable peut traiter les données suivantes des utilisateurs du système d’information ou du recueil auxiliaire à des fins de contrôle et d’autorisation ou de refus de l’accès au système d’information ou au recueil auxiliaire:
+Lors du traitement automatisé des données dans un système d’information visé par la LSIA ou la présente ordonnance, l’unité administrative de la Confédération responsable de la protection des données et le sous-traitant engagé par elle journalisent:
+
+- a.
+  les types de traitement suivants:
+  - 1. l’enregistrement,
+  - 2. la modification,
+  - 3. la lecture, si les données ne sont pas généralement accessibles au public,
+  - 4. la communication, si les données ne sont pas généralement accessibles au public,
+  - 5. l’effacement,
+  - 6. la destruction;
+- b. les données concernées par le traitement, mais pas leur contenu;
+- c. l’identité de la personne qui a effectué le traitement;
+- d. l’identité du destinataire des données communiquées;
+- e. le moment du traitement.
+
+<sup>2</sup>
+
+Les données nécessaires à la journalisation des identités visées à l’al. 1, let. c et d, sont collectées:
+
+- a. auprès de la personne concernée ou des personnes de référence désignées par elle;
+- b. auprès des services supérieurs ou des supérieurs hiérarchiques de la personne concernée;
+- c. à partir des systèmes d’information réglés dans la LSIA ou dans la présente ordonnance ou à partir d’autres systèmes d’information exploités par le DDPS ou les unités administratives qui lui sont subordonnées;
+- d. auprès des services et des personnes pour lesquels le traitement à journaliser est effectué ou à partir des systèmes d’information exploités par eux.
+
+<sup>3</sup> S’il n’est pas possible de constater et de journaliser l’identité d’une personne visée à l’al. 1, let. c ou d, il convient de garantir par des mesures techniques et organisationnelles que cette personne ne puisse pas traiter les données.
+
+<sup>4</sup> Les procès-verbaux de journalisation peuvent être rendus accessibles uniquement aux organes et aux personnes chargés de vérifier l’application des dispositions relatives à la protection des données ou de préserver ou de restaurer la confidentialité, l’intégrité, la disponibilité et la traçabilité des données. Ils ne peuvent être utilisés qu’à cette fin.
+
+<sup>5</sup> Ils sont conservés séparément du système d’information.
+
+<sup>6</sup> Ils sont conservés durant un an.
+
+###### Art. 2d[^17] Contrôle, autorisation et refus de l’accès (art. 2a et 186, al. 1, let. b, c et e, LSIA)
+
+<sup>1</sup>
+
+Dans les systèmes d’information et les banques de données auxiliaires exploités en vertu de la LSIA ou de la présente ordonnance, l’unité administrative responsable peut traiter les données suivantes des utilisateurs du système d’information ou de la banque de données auxiliaire à des fins de contrôle et d’autorisation ou de refus de l’accès au système ou à la banque:[^18]
 
 - a. leur identité technique, les données et autorisations d’accès;
-- b. leurs modèles biométriques et les données biométriques enregistrées lors de la reconnaissance biométrique, si des données sensibles ou des informations classifiées SECRET ou CONFIDENTIEL sont traitées dans le système d’information ou dans le recueil auxiliaire.
+- b.[^19] leurs modèles biométriques et les données biométriques enregistrées lors de la reconnaissance biométrique si des données sensibles ou des informations classifiées SECRET ou CONFIDENTIEL sont traitées dans le système d’information ou dans la banque de données auxiliaire.
 
 <sup>2</sup>
 
@@ -104,27 +139,27 @@ Si la LSIA ou la présente ordonnance ne prévoit pas d’autre durée pour la c
 
 # Chapitre 2 Systèmes d’information sur le personnel
 
-## Section 1 Système d’information sur le personnel de l’armée et de la protection civile[^17]
+## Section 1 Système d’information sur le personnel de l’armée et de la protection civile[^20]
 
 ###### Art. 3 Prise en charge des coûts
 
 <sup>1</sup>
 
-La Confédération, sous réserve de l’al. 3, supporte les coûts:[^18]
+La Confédération, sous réserve de l’al. 3, supporte les coûts:[^21]
 
-- a.[^19] de l’exploitation et de la maintenance du Système d’information sur le personnel de l’armée et de la protection civile (SIPA);
+- a.[^22] de l’exploitation et de la maintenance du Système d’information sur le personnel de l’armée et de la protection civile (SIPA);
 - b. de l’utilisation du SIPA par les organes fédéraux concernés;
 - c. de la transmission sécurisée et cryptée des données entre la Confédération et les autres services énumérés à l’art. 16, al. 1, LSIA.
 
-<sup>2</sup> Les autres services énumérés à l’art. 16, al. 1, LSIA, sous réserve de l’al. 3, supportent les coûts générés par l’utilisation et le développement du SIPA.[^20]
+<sup>2</sup> Les autres services énumérés à l’art. 16, al. 1, LSIA, sous réserve de l’al. 3, supportent les coûts générés par l’utilisation et le développement du SIPA.[^23]
 
-<sup>3</sup> La LPPCi détermine la prise en charge des coûts relevant de la partie du SIPA destinée au contrôle des personnes astreintes à servir dans la protection civile.[^21]
+<sup>3</sup> La LPPCi détermine la prise en charge des coûts relevant de la partie du SIPA destinée au contrôle des personnes astreintes à servir dans la protection civile.[^24]
 
-###### Art. 4[^22] Données (art. 14 LSIA)
+###### Art. 4[^25] Données (art. 14 LSIA)
 
-<sup>1</sup> La liste des données[^23] contenues dans le SIPA figure à l’annexe 1*a*.
+<sup>1</sup> La liste des données[^26] contenues dans le SIPA figure à l’annexe 1*a*.
 
-<sup>2</sup> Les données visées à l’annexe 1*a*, ch. 1.10 et 2.7, ne sont recueillies qu’avec l’accord des personnes concernées.[^24]
+<sup>2</sup> Les données visées à l’annexe 1*a*, ch. 1.10 et 2.7, ne sont recueillies qu’avec l’accord des personnes concernées.[^27]
 
 <sup>3</sup> Sitôt leur attribution connue, les militaires des formations soumises à des obligations de disponibilité permanente communiquent spontanément et dans un délai de 14 jours au commandant responsable leurs numéros de téléphone, leurs adresses électroniques et celle de leur domicile ou toute modification de ces données.
 
@@ -139,24 +174,24 @@ L’Office fédéral de la protection de la population, ainsi que les services f
 
 ###### Art. 5 Collecte des données
 
-<sup>1</sup> Le Groupement Défense[^25], les commandants d’arrondissement et les autorités fédérales ou cantonales responsables de la protection civile collectent les données destinées à être versées au SIPA auprès des services et personnes visés à l’art. 15 LSIA.[^26]
+<sup>1</sup> Le Groupement Défense[^28], les commandants d’arrondissement et les autorités fédérales ou cantonales responsables de la protection civile collectent les données destinées à être versées au SIPA auprès des services et personnes visés à l’art. 15 LSIA.[^29]
 
-<sup>1bis</sup> En tant que service compétent de l’administration militaire, le Groupement Défense collecte, conformément à l’art. 32*c*, al. 4, de la loi du 20 juin 1997 sur les armes (LArm)[^27], les communications de l’office central en se servant d’une interface automatisée avec le Système d’information pour la gestion intégrée des ressources (PSN).[^28]
+<sup>1bis</sup> En tant que service compétent de l’administration militaire, le Groupement Défense collecte, conformément à l’art. 32*c*, al. 4, de la loi du 20 juin 1997 sur les armes (LArm)[^30], les communications de l’office central en se servant d’une interface automatisée avec le Système d’information pour la gestion intégrée des ressources (PSN).[^31]
 
-<sup>2</sup> Les services fédéraux, cantonaux ou communaux, les commandements militaires, ainsi que les tiers qui traitent des données conformément au droit militaire, au droit sur la taxe d’exemption de l’obligation de servir, au droit de l’assurance militaire, au droit pénal militaire, au droit sur le service civil ou au droit de la protection civile, sont tenus de communiquer gratuitement ces données aux autorités et aux personnes visées à l’al. 1.[^29]
+<sup>2</sup> Les services fédéraux, cantonaux ou communaux, les commandements militaires, ainsi que les tiers qui traitent des données conformément au droit militaire, au droit sur la taxe d’exemption de l’obligation de servir, au droit de l’assurance militaire, au droit pénal militaire, au droit sur le service civil ou au droit de la protection civile, sont tenus de communiquer gratuitement ces données aux autorités et aux personnes visées à l’al. 1.[^32]
 
 <sup>3</sup>
 
-Les autorités responsables du contrôle des habitants ou des registres officiels cantonaux de personnes communiquent au commandant d’arrondissement concerné, à l’intention du Groupement Défense, en ce qui concerne les conscrits selon les art. 11 et 27 LAAM:[^30]
+Les autorités responsables du contrôle des habitants ou des registres officiels cantonaux de personnes communiquent au commandant d’arrondissement concerné, à l’intention du Groupement Défense, en ce qui concerne les conscrits selon les art. 11 et 27 LAAM:[^33]
 
-- a.[^31] à la fin de l’année, les citoyens suisses qui ont atteint l’âge de 17 ans au cours de l’année, en indiquant leur nom, prénom, domicile, date de naissance, lieu d’origine et numéro AVS;
+- a.[^34] à la fin de l’année, les citoyens suisses qui ont atteint l’âge de 17 ans au cours de l’année, en indiquant leur nom, prénom, domicile, date de naissance, lieu d’origine et numéro AVS;
 - b. le dépôt ou le retrait des papiers;
 - c. les changements de domicile à l’intérieur de la commune;
-- d.[^32] l’acquisition de la nationalité suisse par les hommes en âge d’être soumis à l’obligation d’accomplir un service militaire;
+- d.[^35] l’acquisition de la nationalité suisse par les hommes en âge d’être soumis à l’obligation d’accomplir un service militaire;
 - e. les changements de nom;
 - f. les changements de nationalité;
 - g. les décès;
-- h. [^33] …
+- h. [^36] …
 
 <sup>4</sup>
 
@@ -167,13 +202,13 @@ Les représentations suisses à l’étranger communiquent au Groupement Défens
 
 <sup>5</sup> Les offices des poursuites et des faillites communiquent immédiatement au Groupement Défense le nom des sous-officiers, officiers et officiers spécialistes tombés en faillite par négligence ou fraude et de ceux contre lesquels il existe un acte de défaut de biens. Si le Groupement Défense en fait la demande, ils lui donnent des renseignements sur les procédures de poursuite et de faillite passées et pendantes qui ont été ouvertes contre des personnes astreintes au service militaire.
 
-<sup>6</sup> Si le Groupement Défense en fait la demande, lorsqu’il s’agit d’envisager une interdiction de convocation, un non-recrutement, une exclusion du service militaire, une mutation ou une convocation à un service d’instruction pour monter en grade ou pour examiner les motifs d’empêchement de la remise de l’arme personnelle, les autorités d’instruction et les tribunaux lui donnent les renseignements nécessaires sur les procédures pénales pendantes ou closes qui ont été ouvertes ou qui sont menées contre des conscrits et des militaires.[^34]
+<sup>6</sup> Si le Groupement Défense en fait la demande, lorsqu’il s’agit d’envisager une interdiction de convocation, un non-recrutement, une exclusion du service militaire, une mutation ou une convocation à un service d’instruction pour monter en grade ou pour examiner les motifs d’empêchement de la remise de l’arme personnelle, les autorités d’instruction et les tribunaux lui donnent les renseignements nécessaires sur les procédures pénales pendantes ou closes qui ont été ouvertes ou qui sont menées contre des conscrits et des militaires.[^37]
 
 <sup>7</sup>
 
 L’Office de l’auditeur en chef annonce au Groupement Défense, à propos des personnes astreintes aux obligations et au service militaires:
 
-- a.[^35] les enquêtes ordinaires et les enquêtes en complément de preuves ordonnées par la justice militaire;
+- a.[^38] les enquêtes ordinaires et les enquêtes en complément de preuves ordonnées par la justice militaire;
 - b. les ordonnances de non-lieu exécutoires;
 - c. les jugements exécutoires des tribunaux militaires;
 - d. les jugements par contumace annulés;
@@ -189,7 +224,7 @@ L’Office fédéral de la justice annonce immédiatement au Groupement Défense
 
 <sup>9</sup> Les institutions chargées de faire exécuter des peines ou des mesures privatives de liberté annoncent immédiatement au Groupement Défense la mise en détention et la libération des conscrits ou des personnes astreintes au service militaire.
 
-## Section 1a[^36] Système d’information pour la gestion de données de service
+## Section 1a[^39] Système d’information pour la gestion de données de service
 
 ###### Art. 5a (art. 17c LSIA)
 
@@ -197,13 +232,13 @@ La liste des données contenues dans le Système d’information pour la gestion
 
 ## Section 2 Système d’information médicale de l’armée
 
-###### Art. 6 Données (art. 26 LSIA)[^37]
+###### Art. 6 Données (art. 26 LSIA)[^40]
 
-La liste des données contenues dans le Système d’information médicale de l’armée (MEDISA) figure à l’annexe 2.[^38]
+La liste des données contenues dans le Système d’information médicale de l’armée (MEDISA) figure à l’annexe 2.[^41]
 
 ###### Art. 7 Collecte des données
 
-Le Groupement Défense collecte les données destinées à être versées au MEDISA auprès:[^39]
+Le Groupement Défense collecte les données destinées à être versées au MEDISA auprès:[^42]
 
 - a. des conscrits à partir des questionnaires médicaux collectés lors de la journée d’information, des questionnaires psychologiques et psychiatriques, des questionnaires et examens médicaux de la journée de recrutement, de la correspondance personnelle et de documents médicaux;
 - b. des personnes astreintes au service militaire, au service civil et au service de protection civile à partir de la correspondance personnelle et de documents médicaux;
@@ -211,31 +246,31 @@ Le Groupement Défense collecte les données destinées à être versées au MED
 - d. des médecins de troupe à partir des formulaires du service sanitaire;
 - e. des médecins employés, des médecins des places d’armes et des médecins spécialistes des places d’armes à partir de documents médicaux et des formulaires du service sanitaire;
 - f. des médecins civils qui traitent les conscrits et les personnes astreintes au service militaire ou au service civil, à partir de documents médicaux;
-- g. de l’Office fédéral du service civil (CIVI)[^40] et de leurs médecins-conseil;
+- g. de l’Office fédéral du service civil (CIVI)[^43] et de leurs médecins-conseil;
 - h. de l’assurance militaire à partir de la correspondance officielle et de documents médicaux;
 - i. de l’Office fédéral de la protection de la population à partir de la correspondance officielle et de documents médicaux;
-- j.[^41] du service spécialisé chargé des contrôles de sécurité relatifs aux personnes au DDPS à partir des résultats des examens concernant l’état de santé physique ou mental de la personne à évaluer;
-- k.[^42] des services et personnes, au sens de l’art. 113, al. 7 et 8, LAAM, qui fournissent des indices ou renseignements sérieux sur des motifs d’empêchement de la remise de l’arme personnelle ou de l’arme en prêt.
+- j.[^44] du service spécialisé chargé des contrôles de sécurité relatifs aux personnes au DDPS à partir des résultats des examens concernant l’état de santé physique ou mental de la personne à évaluer;
+- k.[^45] des services et personnes, au sens de l’art. 113, al. 7 et 8, LAAM, qui fournissent des indices ou renseignements sérieux sur des motifs d’empêchement de la remise de l’arme personnelle ou de l’arme en prêt.
 
 ## Section 3 Données des autres systèmes d’information sur le personnel
 
-###### Art. 8[^43]
+###### Art. 8[^46]
 
 ###### Art. 9 Systèmes d’information sur les patients (art. 32 LSIA)
 
 La liste des données contenues dans les Systèmes d’information sur les patients (SIPAT) figure à l’annexe 4.
 
-###### Art. 10[^44]
+###### Art. 10[^47]
 
-###### Art. 10a[^45] Système d’information de médecine aéronautique (art. 44 LSIA)
+###### Art. 10a[^48] Système d’information de médecine aéronautique (art. 44 LSIA)
 
 La liste des données contenues dans le Système d’information de médecine aéronautique (MEDIS FA) figure à l’annexe 5*a*.
 
-###### Art. 11[^46] Système d’information sur le personnel d’intervention du commandement des Forces spéciales (art. 50 LSIA)
+###### Art. 11[^49] Système d’information sur le personnel d’intervention du commandement des Forces spéciales (art. 50 LSIA)
 
 La liste des données contenues dans le Système d’information sur le personnel d’intervention du commandement des Forces spéciales (SIPI CFS) figure à l’annexe 6.
 
-###### Art. 12[^47] Système d’information pour l’assistance sociale (art. 56 LSIA)
+###### Art. 12[^50] Système d’information pour l’assistance sociale (art. 56 LSIA)
 
 La liste des données contenues dans le Système d’information pour l’assistance sociale (SISOC) figure à l’annexe 7.
 
@@ -251,15 +286,15 @@ La liste des données contenues dans le Système d’information sur le personne
 
 ###### Art. 15 But et organe responsable
 
-<sup>1</sup> Le Système d’information sur les contacts avec l’étranger (openIBV) sert à la gestion de la procédure d’autorisation de tous les contacts avec l’étranger des personnes visées à l’art. 1, al. 2, de l’ordonnance du 24 juin 2009 concernant les relations militaires internationales[^48], à l’évaluation de ces contacts et des rapports de voyage, ainsi qu’à l’organisation et à l’évaluation des visites de personnes, d’autorités et d’organisations étrangères.[^49]
+<sup>1</sup> Le Système d’information sur les contacts avec l’étranger (openIBV) sert à la gestion de la procédure d’autorisation de tous les contacts avec l’étranger des personnes visées à l’art. 1, al. 2, de l’ordonnance du 24 juin 2009 concernant les relations militaires internationales[^51], à l’évaluation de ces contacts et des rapports de voyage, ainsi qu’à l’organisation et à l’évaluation des visites de personnes, d’autorités et d’organisations étrangères.[^52]
 
-<sup>2</sup> Le Groupement Défense[^50] exploite l’openIBV.
+<sup>2</sup> Le Groupement Défense[^53] exploite l’openIBV.
 
 ###### Art. 16 Données
 
 La liste des données contenues dans l’openIBV figure à l’annexe 10.
 
-###### Art. 17[^51] Collecte de données
+###### Art. 17[^54] Collecte de données
 
 Le Groupement Défense collecte les données destinées à être versées à l’openIBV auprès de la personne concernée et auprès de ses supérieurs directs et indirects.
 
@@ -273,7 +308,7 @@ Les données de l’openIBV sont conservées pendant cinq ans au plus après la 
 
 ## Section 5 …
 
-###### Art. 20 à 24[^52]
+###### Art. 20 à 24[^55]
 
 ## Section 6 Système d’information sur les opérations de vérification
 
@@ -305,7 +340,7 @@ Les données du SIOV sont conservées pendant cinq ans au plus après le départ
 
 <sup>1</sup> Le Système d’information sur les pontonniers (SIPONT) sert à l’établissement des livrets de performances militaires, au contrôle des épreuves de performances des cours de pontonniers 1 à 4, au contrôle du permis de conduire militaire pour bateaux, au contrôle des indemnisations dans le domaine de l’instruction prémilitaire et au recrutement comme pontonnier.
 
-<sup>2</sup> Le Groupement Défense[^53] exploite le SIPONT.
+<sup>2</sup> Le Groupement Défense[^56] exploite le SIPONT.
 
 ###### Art. 31 Données
 
@@ -321,19 +356,19 @@ Le Groupement Défense collecte les données sur l’instruction prémilitaire v
 
 <sup>2</sup> Il peut donner accès en ligne aux données.
 
-###### Art. 34[^54] Conservation des données
+###### Art. 34[^57] Conservation des données
 
 Les données du SIPONT sont conservées pendant dix ans après leur saisie.
 
-## Section 8[^55] Système d’information pour l’administration des engagements à l’étranger
+## Section 8[^58] Système d’information pour l’administration des engagements à l’étranger
 
-###### Art. 34a[^56] Organe responsable
+###### Art. 34a[^59] Organe responsable
 
 Le Groupement Défense exploite le Système d’information pour l’administration des engagements à l’étranger (HYDRA).
 
 ###### Art. 34b But
 
-Le HYDRA sert le Groupement Défense[^57] dans:
+Le HYDRA sert le Groupement Défense[^60] dans:
 
 - a. la gestion du livret de service des militaires engagés à l’étranger;
 - b. l’attribution d’insignes de mission à l’étranger aux personnes participant à des missions de maintien de la paix;
@@ -361,7 +396,7 @@ Les données contenues dans le HYDRA sont conservées au plus tard jusqu’à l�
 
 # Chapitre 3 Systèmes d’information et de conduite
 
-## Section 1 Systèmes d’information et de conduite visés dans la LSIA[^58]
+## Section 1 Systèmes d’information et de conduite visés dans la LSIA[^61]
 
 ###### Art. 35 Système d’information et de conduite pour le Service sanitaire coordonné (art. 74 LSIA)
 
@@ -369,35 +404,35 @@ Les données contenues dans le HYDRA sont conservées au plus tard jusqu’à l�
 
 <sup>2</sup> Les données du SIC SSC sont communiquées aux experts externes responsables dans le cadre de l’évaluation de l’aptitude dans les centres de recrutement.
 
-###### Art. 36[^59]
+###### Art. 36[^62]
 
-###### Art. 37[^60] Système d’information pour l’administration des prestations (art. 86 LSIA)[^61]
+###### Art. 37[^63] Système d’information pour l’administration des prestations (art. 86 LSIA)[^64]
 
 <sup>1</sup> La liste des données contenues dans le Système d’information pour l’administration des prestations (MIL Office) figure à l’annexe 16.
 
-<sup>2</sup> …[^62]
+<sup>2</sup> …[^65]
 
-###### Art. 38[^63] Système d’information pour la gestion des compétences (art. 92 LSIA)[^64]
+###### Art. 38[^66] Système d’information pour la gestion des compétences (art. 92 LSIA)[^67]
 
-<sup>1</sup> La liste des données contenues dans le Système d’information pour la gestion des compétences (SIGC) figure à l’annexe 17.[^65]
+<sup>1</sup> La liste des données contenues dans le Système d’information pour la gestion des compétences (SIGC) figure à l’annexe 17.[^68]
 
 <sup>2</sup>
 
-Une interface permet de collecter les données destinées au SIGC dans les systèmes d’information suivants:[^66]
+Une interface permet de collecter les données destinées au SIGC dans les systèmes d’information suivants:[^69]
 
 - a. le SIPA;
 - b. le système d’information Gestion de l’instruction (Learning Management System DDPS; LMS DDPS);
-- c.[^67] le système d’information pour la gestion des données du personnel (IGDP).
+- c.[^70] le système d’information pour la gestion des données du personnel (IGDP).
 
 <sup>3</sup>
 
-Les données du SIGC sont accessibles aux ayants droit suivants:[^68]
+Les données du SIGC sont accessibles aux ayants droit suivants:[^71]
 
 - a. la personne concernée pour la consultation de ses données et leur traitement;
 - b. les supérieurs civils et militaires de la personne concernée dans l’accomplissement de leurs tâches légales;
-- c.[^69] les services et responsables du personnel compétents ainsi que les personnes au sein du DDPS chargées de la planification et du développement des cadres et de la gestion des compétences, pour l’accomplissement de leurs tâches légales.
+- c.[^72] les services et responsables du personnel compétents ainsi que les personnes au sein du DDPS chargées de la planification et du développement des cadres et de la gestion des compétences, pour l’accomplissement de leurs tâches légales.
 
-###### Art. 39[^70]
+###### Art. 39[^73]
 
 ###### Art. 40 Système d’information et de conduite des Forces terrestres (art. 104 LSIA)
 
@@ -413,13 +448,13 @@ La liste des données contenues dans le Système d’information et de conduite 
 
 ## Section 2 …
 
-###### Art. 43 à 47[^71]
+###### Art. 43 à 47[^74]
 
 ## Section 3 …
 
-###### Art. 48 à 52[^72]
+###### Art. 48 à 52[^75]
 
-# Section 3a[^73] Système d’automatisation et d’aide à la gestion à commande de processus et d’événements
+# Section 3a[^76] Système d’automatisation et d’aide à la gestion à commande de processus et d’événements
 
 ###### Art. 52a But et organe responsable
 
@@ -427,7 +462,7 @@ La liste des données contenues dans le Système d’information et de conduite 
 
 <sup>2</sup> Les données du PEGASUS visées à l’annexe 23*a*, ch. 1, 2, 4, 5, 8, 16 et 26 sont, en vue d’être communiquées à des fournisseurs externes de prestations, traitées dans une banque de données auxiliaire du PEGASUS.
 
-<sup>2bis</sup> Les données du PEGASUS peuvent être échangées à des fins de comparaison avec la base centralisée des identités visée à l’art. 13 OIAM[^74] et avec les systèmes de gestion des données d’identification (systèmes IAM) et les services d’annuaires exploités en vertu de l’OIAM, pour autant qu’elles puissent y être traitées. Le PEGASUS peut à cet effet être relié au réseau des systèmes IAM conformément à l’art. 20 OIAM.[^75]
+<sup>2bis</sup> Les données du PEGASUS peuvent être échangées à des fins de comparaison avec la base centralisée des identités visée à l’art. 13 OIAM[^77] et avec les systèmes de gestion des données d’identification (systèmes IAM) et les services d’annuaires exploités en vertu de l’OIAM, pour autant qu’elles puissent y être traitées. Le PEGASUS peut à cet effet être relié au réseau des systèmes IAM conformément à l’art. 20 OIAM.[^78]
 
 <sup>3</sup> Le Groupement Défense exploite le PEGASUS.
 
@@ -439,9 +474,9 @@ Les types de données contenues dans le PEGASUS sont énumérées dans l’annex
 
 Les données du PEGASUS sont collectées auprès:
 
-- a.[^76] du Système d’information concernant l’interface des données de la défense (SI IDD);
+- a.[^79] du Système d’information concernant l’interface des données de la défense (SI IDD);
 - b. du SIPA;
-- c.[^77] des systèmes IAM et des services d’annuaires exploités en vertu de l’OIAM[^78];
+- c.[^80] des systèmes IAM et des services d’annuaires exploités en vertu de l’OIAM[^81];
 - d. de la base centralisée des identités visée à l’art. 13 OIAM.
 
 ###### Art. 52d Communication des données
@@ -452,11 +487,11 @@ Le Groupement Défense donne accès aux données du PEGASUS:
 
 - a. aux utilisateurs du réseau de données du DDPS, pour les données visées à l’annexe 23*a*, ch. 1 à 28 et 35;
 - b. aux personnes responsables de la gestion du réseau de données du DDPS, pour les données visées à l’annexe 23*a*, ch. 29 à 37; les données visées au ch. 36 servent uniquement à des fins de configuration et ne sont pas visibles sur les interfaces d’utilisateurs;
-- c.[^79] …
-- d.[^80] au Système d’information «Plateforme militaire» (MIL PLATTFORM), pour les données visées à l’annexe 33*d*, ch. 1;
+- c.[^82] …
+- d.[^83] au Système d’information «Plateforme militaire» (MIL PLATTFORM), pour les données visées à l’annexe 33*d*, ch. 1;
 - e. aux plateformes et systèmes d’information du réseau de données du DDPS pour lesquels le PEGASUS gère les utilisateurs et leur identité technique, pour les données requises pour accéder à ces plateformes ou systèmes d’information;
-- f.[^81] aux systèmes IAM et aux services d’annuaires exploités en vertu de l’OIAM[^82];
-- g.[^83] à la base centralisée des identités visée à l’art. 13 OIAM.
+- f.[^84] aux systèmes IAM et aux services d’annuaires exploités en vertu de l’OIAM[^85];
+- g.[^86] à la base centralisée des identités visée à l’art. 13 OIAM.
 
 <sup>2</sup> Il donne accès en ligne à la banque de données auxiliaire du PEGASUS aux fournisseurs externes de prestations bénéficiant d’une autorisation.
 
@@ -466,7 +501,7 @@ Le Groupement Défense donne accès aux données du PEGASUS:
 
 <sup>2</sup> Les autres données du PEGASUS sont conservées pendant dix ans au plus après l’extinction du droit d’utilisation.
 
-## Section 3b[^84] Système d’information pour la communication militaire
+## Section 3b[^87] Système d’information pour la communication militaire
 
 ###### Art. 52f But et organe responsable
 
@@ -491,7 +526,7 @@ Le Groupement Défense collecte les données destinées à être versées au COM
   - 3. PEGASUS,
   - 4. SI IDD,
   - 5. PSN;
-- d. à partir des systèmes IAM et des services d’annuaires exploités en vertu de l’OIAM[^85];
+- d. à partir des systèmes IAM et des services d’annuaires exploités en vertu de l’OIAM[^88];
 - e. à partir de la base centralisée des identités visée à l’art. 13 OIAM.
 
 ###### Art. 52i Communication des données
@@ -507,23 +542,23 @@ Les données du COMIL sont conservées pendant cinq ans au plus après le désen
 
 ## Section 4 …
 
-###### Art. 53 à 57[^86]
+###### Art. 53 à 57[^89]
 
-## Section 5[^87] Système militaire de dosimétrie
+## Section 5[^90] Système militaire de dosimétrie
 
-###### Art. 57a[^88] But et organe responsable
+###### Art. 57a[^91] But et organe responsable
 
 <sup>1</sup> Le Système militaire de dosimétrie (SMD) sert à la saisie et au contrôle centralisés des valeurs d’alerte et des valeurs limites des doses de rayonnement auxquelles les militaires et les membres du personnel du DDPS sont exposés au cours de l’instruction ou d’un engagement.
 
 <sup>2</sup> Le Groupement Défense exploite le SMD.
 
-###### Art. 57b[^89] Données
+###### Art. 57b[^92] Données
 
 La liste des données contenues dans le SMD figure à l’annexe 24*a*.
 
 ###### Art. 57c Collecte des données
 
-Les militaires compétents pour exploiter le SMD et leurs homologues du personnel du DDPS collectent les données destinées au SMD:[^90]
+Les militaires compétents pour exploiter le SMD et leurs homologues du personnel du DDPS collectent les données destinées au SMD:[^93]
 
 - a. auprès des militaires concernés, à partir du SIPA;
 - b. auprès des membres concernés du personnel du DDPS ou de leurs supérieurs hiérarchiques;
@@ -531,64 +566,64 @@ Les militaires compétents pour exploiter le SMD et leurs homologues du personne
 
 ###### Art. 57d Communication des données
 
-Le Groupement Défense donne accès en ligne aux données du SMD aux organes et personnes suivants:[^91]
+Le Groupement Défense donne accès en ligne aux données du SMD aux organes et personnes suivants:[^94]
 
-- a.[^92] les experts en radioprotection du Centre de compétences de l’armée chargé de l’élimination des armes nucléaires, biologiques et chimiques ainsi que de la destruction des munitions non explosées et du déminage (cen comp NBC-DEMUNEX);
+- a.[^95] les experts en radioprotection du Centre de compétences de l’armée chargé de l’élimination des armes nucléaires, biologiques et chimiques ainsi que de la destruction des munitions non explosées et du déminage (cen comp NBC-DEMUNEX);
 - b. les militaires et leurs homologues du personnel du DDPS chargés des mesures et des contrôles dans leurs domaines respectifs.
 
-###### Art. 57e[^93] Conservation des données
+###### Art. 57e[^96] Conservation des données
 
 Les données contenues dans le SMD sont conservées pendant cinq ans au plus après leur saisie.
 
-## Section 6[^94] Systèmes de géolocalisation
+## Section 6[^97] Systèmes de géolocalisation
 
 ###### Art. 57f
 
-<sup>1</sup> Le Groupement Défense peut, dans le but de fournir des prestations en temps réel, ponctuellement localiser les utilisateurs de véhicules et d’appareils de communication au moyen de systèmes de géolocalisation.[^95]
+<sup>1</sup> Le Groupement Défense peut, dans le but de fournir des prestations en temps réel, ponctuellement localiser les utilisateurs de véhicules et d’appareils de communication au moyen de systèmes de géolocalisation.[^98]
 
 <sup>2</sup> Les données de localisation reçues sont détruites dans les 24 heures.
 
 # Chapitre 4 Systèmes d’information pour l’instruction
 
-## Section 1 Systèmes d’information pour l’instruction visés dans la LSIA[^96]
+## Section 1 Systèmes d’information pour l’instruction visés dans la LSIA[^99]
 
-###### Art. 58[^97] Systèmes d’information pour les simulateurs (art. 122 LSIA)
+###### Art. 58[^100] Systèmes d’information pour les simulateurs (art. 122 LSIA)
 
 La liste des données contenues dans les systèmes d’information pour les simulateurs (SISIM) figure à l’annexe 25.
 
-###### Art. 59[^98] Système d’information pour la gestion de l’instruction (art. 128 LSIA)
+###### Art. 59[^101] Système d’information pour la gestion de l’instruction (art. 128 LSIA)
 
 <sup>1</sup> La liste des données contenues dans le Système d’information pour la gestion de l’instruction (LMS DDPS) figure à l’annexe 26.
 
-<sup>2</sup> Les données destinées à être versées au LMS DDPS peuvent être collectées dans la base centralisée des identités conforme à l’art. 13 OIAM, pour autant que l’annexe 26 le prévoie.[^99]
+<sup>2</sup> Les données destinées à être versées au LMS DDPS peuvent être collectées dans la base centralisée des identités conforme à l’art. 13 OIAM, pour autant que l’annexe 26 le prévoie.[^102]
 
 ###### Art. 60 Système d’information de la Pharmacie de l’armée sur la formation (art. 134 LSIA)
 
 La liste des données contenues dans le Système d’information de la Pharmacie de l’armée sur la formation (SI PharmA) figure à l’annexe 27.
 
-###### Art. 61[^100] Système d’information sur la circulation routière et la navigation de l’armée (art. 140 LSIA)
+###### Art. 61[^103] Système d’information sur la circulation routière et la navigation de l’armée (art. 140 LSIA)
 
 La liste des données contenues dans le Système d’information sur la circulation routière et la navigation de l’armée (SI OCRNA) figure à l’annexe 28.
 
-###### Art. 61a[^101] Système d’information pour l’instruction et le perfectionnement aéronautiques (art. 143c LSIA)[^102]
+###### Art. 61a[^104] Système d’information pour l’instruction et le perfectionnement aéronautiques (art. 143c LSIA)[^105]
 
 La liste des données contenues dans le Système d’information pour l’instruction et le perfectionnement aéronautiques (SPHAIR-Expert) figure à l’annexe 28*a*.
 
-###### Art. 61b[^103] Système d’information pour l’instruction de conduite (art. 143i LSIA)
+###### Art. 61b[^106] Système d’information pour l’instruction de conduite (art. 143i LSIA)
 
 La liste des données contenues dans le Système d’information pour l’instruction de conduite (SIIC) figure à l’annexe 29.
 
 ## Section 2 …
 
-###### Art. 62 à 66[^104]
+###### Art. 62 à 66[^107]
 
-###### Art. 66a à 66e[^105]
+###### Art. 66a à 66e[^108]
 
-###### Art. 66f à 66 j[^106]
+###### Art. 66f à 66 j[^109]
 
 # Chapitre 5 Systèmes d’information sur la sécurité
 
-## Section 1 Systèmes d’information sur la sécurité visés dans la LSIA[^107]
+## Section 1 Systèmes d’information sur la sécurité visés dans la LSIA[^110]
 
 ###### Art. 67 Système d’information sur le contrôle de sécurité relatif aux personnes (art. 146 LSIA)
 
@@ -598,10 +633,10 @@ La liste des données contenues dans le Système d’information pour l’instru
 
 Les données suivantes du SICSP sont communiquées aux systèmes d’information mentionnés:
 
-- a.[^108] …
-- b. au MIL PLATTFORM: données figurant au ch. 2 de l’annexe 33*d*.[^109]
+- a.[^111] …
+- b. au MIL PLATTFORM: données figurant au ch. 2 de l’annexe 33*d*.[^112]
 
-###### Art. 68[^110] Système d’information sur le contrôle de sécurité industrielle (art. 152 LSIA)
+###### Art. 68[^113] Système d’information sur le contrôle de sécurité industrielle (art. 152 LSIA)
 
 <sup>1</sup> La liste des données extraites du SICSP contenues dans le Système d’information sur le contrôle de sécurité industrielle (SICSI) figure aux ch. 1 à 16 de l’annexe 31, celle des données concernant les entreprises aux ch. 17 à 50 de l’annexe 31.
 
@@ -611,35 +646,35 @@ Les données suivantes du SICSP sont communiquées aux systèmes d’information
 
 <sup>1</sup> La liste des données contenues dans le Système d’information sur les demandes de visite (SIDV) figure à l’annexe 32.
 
-<sup>2</sup> Les données nécessaires à l’identification de la personne concernée, fixées aux ch. 1 à 10 de l’annexe 32, peuvent être communiquées, avec la décision relative au contrôle et le niveau de sécurité accordé, aux autorités de sûreté du pays hôte chargées de traiter les demandes.[^111]
+<sup>2</sup> Les données nécessaires à l’identification de la personne concernée, fixées aux ch. 1 à 10 de l’annexe 32, peuvent être communiquées, avec la décision relative au contrôle et le niveau de sécurité accordé, aux autorités de sûreté du pays hôte chargées de traiter les demandes.[^114]
 
 ###### Art. 70 Système d’information sur le contrôle d’accès (art. 164 LSIA)
 
 La liste des données contenues dans le Système d’information sur le contrôle d’accès (SICA) figure à l’annexe 33.
 
-###### Art. 70<sup>bis</sup>[^112] Système de journal et de rapport de la Police militaire (art. 167c LSIA, art. 100, al. 3, let. a, LAAM)
+###### Art. 70<sup>bis</sup>[^115] Système de journal et de rapport de la Police militaire (art. 167c LSIA, art. 100, al. 3, let. a, LAAM)
 
 <sup>1</sup> La liste des données contenues dans le Système de journal et de rapport de la Police militaire (JORASYS) figure à l’annexe 33<sup>bis</sup>.
 
 <sup>2</sup> Le JORASYS contient également les données traitées en vertu de l’art. 100, al. 3, let. a, LAAM.
 
-###### Art. 70<sup>te</sup><sup>r</sup>[^113] Système d’information sur la protection préventive de l’armée (art. 167i LSIA, art. 100, al. 3, let. a, LAAM)
+###### Art. 70<sup>te</sup><sup>r</sup>[^116] Système d’information sur la protection préventive de l’armée (art. 167i LSIA, art. 100, al. 3, let. a, LAAM)
 
 La liste des données contenues dans le Système d’information sur la protection préventive de l’armée (SIPPA) figure à l’annexe 33<sup>ter</sup>.
 
-## Section 2[^114] Système de convocation électronique[^115]
+## Section 2[^117] Système de convocation électronique[^118]
 
-###### Art. 70a[^116] But et organe responsable
+###### Art. 70a[^119] But et organe responsable
 
 <sup>1</sup> Le Système de convocation électronique (e-convoc) sert à convoquer les militaires et les membres des états-majors de crise.
 
 <sup>2</sup> Le Groupement Défense exploite l’e-convoc.
 
-###### Art. 70b[^117] Données
+###### Art. 70b[^120] Données
 
 La liste des données contenues dans l’e-convoc figure à l’annexe 33*a*.
 
-###### Art. 70c[^118] Collecte des données
+###### Art. 70c[^121] Collecte des données
 
 Les services et personnes responsables de l’e-convoc collectent les données:
 
@@ -648,25 +683,25 @@ Les services et personnes responsables de l’e-convoc collectent les données:
 
 ###### Art. 70d Communication des données
 
-Les données ci-après de l’e-convoc sont communiquées aux personnes et organes suivants:[^119]
+Les données ci-après de l’e-convoc sont communiquées aux personnes et organes suivants:[^122]
 
 - a. l’ensemble des données: aux autorités militaires responsables et aux commandements militaires compétents;
-- b.[^120] les numéros de téléphone et les adresses électroniques nécessaires pour la convocation par voie électronique: aux tiers chargés de la convocation.
+- b.[^123] les numéros de téléphone et les adresses électroniques nécessaires pour la convocation par voie électronique: aux tiers chargés de la convocation.
 
-###### Art. 70e[^121] Conservation des données
+###### Art. 70e[^124] Conservation des données
 
 Les données saisies dans l’e-convoc sont conservées au plus tard:
 
 - a. jusqu’à ce que les militaires soient libérés des obligations militaires;
 - b. jusqu’à ce que les membres des états-majors de crise quittent les états-majors de crise concernés.
 
-## Section 3[^122] Système d’annonce pour la sécurité des vols
+## Section 3[^125] Système d’annonce pour la sécurité des vols
 
 ###### Art. 70f But et organe responsable
 
 <sup>1</sup> Le Système électronique d’annonce pour la sécurité des vols «Hazard and Risk Analysis Management» (HARAM) sert à traiter les annonces concernant des incidents particuliers, des événements extraordinaires et des lacunes au niveau de la sécurité dans le domaine des opérations de vol.
 
-<sup>2</sup> Le Groupement Défense exploite le HARAM.[^123]
+<sup>2</sup> Le Groupement Défense exploite le HARAM.[^126]
 
 ###### Art. 70g Données
 
@@ -689,9 +724,9 @@ Les données figurent dans le système pendant dix ans à compter de la date de 
 
 ## Section 4 …
 
-###### Art. 70l à 70p[^124]
+###### Art. 70l à 70p[^127]
 
-## Section 5[^125] MIL PLATTFORM
+## Section 5[^128] MIL PLATTFORM
 
 ###### Art. 70q But et organe responsable
 
@@ -715,7 +750,7 @@ Les données destinées à être versées au MIL PLATTFORM sont collectées:
 - a. auprès des personnes autorisées à accéder au MIL PLATTFORM;
 - b. auprès des commandements militaires;
 - c. auprès des unités administratives compétentes de la Confédération;
-- d.[^126] dans le PEGASUS, pour les données visées à l’annexe 33*d*, ch. 1;
+- d.[^129] dans le PEGASUS, pour les données visées à l’annexe 33*d*, ch. 1;
 - e. dans le SICSP pour les données visées au ch. 2 de l’annexe 33*d*.
 
 ###### Art. 70t Communication des données
@@ -733,17 +768,17 @@ Les données du MIL PLATTFORM sont accessibles par l’intermédiaire d’un gro
 
 # Chapitre 6 Autres systèmes d’information
 
-## Section 1 Autres systèmes d’information visés dans la LSIA[^127]
+## Section 1 Autres systèmes d’information visés dans la LSIA[^130]
 
-###### Art. 71[^128] Système d’information du Centre de dommages du DDPS (SCHAMIS) (art. 170 LSIA)
+###### Art. 71[^131] Système d’information du Centre de dommages du DDPS (SCHAMIS) (art. 170 LSIA)
 
 La liste des données contenues dans le SCHAMIS figure à l’annexe 34.
 
-###### Art. 72[^129] Systèmes d’information concernant l’interface des données de la défense (SI IDD) (art. 176 LSIA)
+###### Art. 72[^132] Systèmes d’information concernant l’interface des données de la défense (SI IDD) (art. 176 LSIA)
 
 La liste des données contenues dans le SI IDD figure à l’annexe 35.
 
-###### Art. 72<sup>bis</sup>[^130] PSN (art. 179c LSIA)
+###### Art. 72<sup>bis</sup>[^133] PSN (art. 179c LSIA)
 
 <sup>1</sup> La liste des données contenues dans le PSN figure à l’annexe 35<sup>bis</sup>.
 
@@ -758,33 +793,33 @@ Les unités administratives du Groupement Défense communiquent, dans le cadre d
 - a. à l’Office central des armes pour leur traitement dans les systèmes d’information visés à l’art. 32*a* LArm;
 - b. au système SIPA, par le truchement d’une interface, les communications de l’Office central des armes conformément à l’art. 32*c*, al. 4, LArm.
 
-###### Art. 72<sup>ter</sup>[^131] Système d’information du tir hors du service (art. 179i LSIA)
+###### Art. 72<sup>ter</sup>[^134] Système d’information du tir hors du service (art. 179i LSIA)
 
 La liste des données contenues dans le Système d’information du tir hors du service (SaD) figure à l’annexe 35<sup>ter</sup>.
 
-###### Art. 72<sup>quater</sup>[^132] Système d’information Master Data Management (art. 179o LSIA)
+###### Art. 72<sup>quater</sup>[^135] Système d’information Master Data Management (art. 179o LSIA)
 
 La liste des données contenues dans le Système d’information *Master Data Management* (MDM) figure à l’annexe 35<sup>quater</sup>.
 
 ## Section 2 …
 
-###### Art. 72a à 72e[^133]
+###### Art. 72a à 72e[^136]
 
 ## Section 3 …
 
-###### Art. 72f à 72f <sup>quinquies</sup>[^134]
+###### Art. 72f à 72f <sup>quinquies</sup>[^137]
 
 ## Section 4 …
 
-###### Art. 72g à 72g <sup>sexies</sup>[^135]
+###### Art. 72g à 72g <sup>sexies</sup>[^138]
 
 ## Section 4a …
 
-###### Art. 72g<sup>septies</sup> à 72g<sup>undecies</sup> [^136]
+###### Art. 72g<sup>septies</sup> à 72g<sup>undecies</sup> [^139]
 
-## Section 5[^137] Recueils auxiliaires de données
+## Section 5[^140] Recueils auxiliaires de données
 
-###### Art. 72h[^138] But et organe responsable
+###### Art. 72h[^141] But et organe responsable
 
 Les unités administratives du Groupement Défense et les commandements militaires peuvent traiter, à des fins internes, des données non sensibles relatives aux adresses, aux stages et aux ressources, dans les recueils auxiliaires nécessaires de données. Ces recueils servent à l’organisation des processus de travail ainsi qu’à la planification et à la direction des écoles, des cours et des manifestations, et ne nécessitent pas de bases particulières.
 
@@ -794,25 +829,25 @@ Les recueils auxiliaires de données ne peuvent traiter que les données nécess
 
 ###### Art. 72h<sup>ter</sup> Collecte des données
 
-Les unités administratives du Groupement Défense<sup>[^139]</sup> et les commandements militaires collectent les données:
+Les unités administratives du Groupement Défense<sup>[^142]</sup> et les commandements militaires collectent les données:
 
 - a. des militaires auprès des personnes concernées ou à partir du SIPA;
 - b. auprès des membres concernés du personnel du DDPS ou de leurs supérieurs hiérarchiques;
 - c. des tiers auprès des personnes concernées ou à partir de sources publiques.
 
-###### Art. 72h<sup>quater</sup>[^140] Communication des données
+###### Art. 72h<sup>quater</sup>[^143] Communication des données
 
 Les données contenues dans les recueils auxiliaires de données peuvent être rendues accessibles en ligne aux personnes compétentes du Groupement Défense et aux commandements militaires autorisés.
 
-###### Art. 72h<sup>quinquies</sup>[^141] Conservation des données
+###### Art. 72h<sup>quinquies</sup>[^144] Conservation des données
 
 Les données contenues dans les recueils auxiliaires doivent être conservées deux ans au plus après l’achèvement de l’école, du cours ou de l’engagement.
 
 ## Section 6 …
 
-###### Art. 72i à 72i <sup>quinquies</sup> [^142]
+###### Art. 72i à 72i <sup>quinquies</sup> [^145]
 
-## Section 7[^143] Système d’information sur le personnel des unités administratives du DDPS hors du Groupement Défense
+## Section 7[^146] Système d’information sur le personnel des unités administratives du DDPS hors du Groupement Défense
 
 ###### Art. 72j Organe responsable
 
@@ -850,13 +885,13 @@ Les unités administratives du DDPS qui ne font pas partie du Groupement Défens
 Elles communiquent les données du PSB:
 
 - a. à l’IGDP;
-- b. au système IAM visé à l’art. 5, al. 1, let. c, OIAM[^144].[^145]
+- b. au système IAM visé à l’art. 5, al. 1, let. c, OIAM[^147].[^148]
 
 ###### Art. 72j<sup>sexies</sup> Conservation des données
 
 Les données des membres du personnel sont conservées dix ans au plus après la fin de leurs rapports de travail avec une unité administrative du DDPS qui ne fait pas partie du Groupement Défense.
 
-## Section 8[^146] Système d’information de planification et d’aide au vol
+## Section 8[^149] Système d’information de planification et d’aide au vol
 
 ###### Art. 72k But et organe responsable
 
@@ -912,7 +947,7 @@ Le Groupement Défense donne accès en ligne aux données du PAV aux services et
 
 <sup>2</sup>
 
-Pour chaque vol exécuté pour les départements et la Chancellerie fédérale en vertu de l’ordonnance du 24 juin 2009 concernant le service de transport aérien de la Confédération[^147], il leur communique annuellement les données suivantes du PAV:
+Pour chaque vol exécuté pour les départements et la Chancellerie fédérale en vertu de l’ordonnance du 24 juin 2009 concernant le service de transport aérien de la Confédération[^150], il leur communique annuellement les données suivantes du PAV:
 
 - a. la date et le lieu d’atterrissage;
 - b. le type d’avion utilisé;
@@ -928,7 +963,7 @@ Pour chaque vol exécuté pour les départements et la Chancellerie fédérale e
 
 # Chapitre 7 …
 
-###### Art. 73[^148]
+###### Art. 73[^151]
 
 # Chapitre 8 Moyens de surveillance
 
@@ -940,18 +975,18 @@ Pour chaque vol exécuté pour les départements et la Chancellerie fédérale e
 
 <sup>3</sup>
 
-Le Groupement Défense adresse chaque année au DDPS un rapport sommaire à l’attention des Commissions de la politique de sécurité des deux Chambres concernant:[^149]
+Le Groupement Défense adresse chaque année au DDPS un rapport sommaire à l’attention des Commissions de la politique de sécurité des deux Chambres concernant:[^152]
 
-- a.[^150] le but, la durée et le nombre des engagements visés à l’art. 181, al. 2, LSIA;
+- a.[^153] le but, la durée et le nombre des engagements visés à l’art. 181, al. 2, LSIA;
 - b. le type de moyens de surveillance utilisés;
-- c.[^151] le type des autorités pour le compte desquelles les engagements sont effectués.
+- c.[^154] le type des autorités pour le compte desquelles les engagements sont effectués.
 
 ###### Art. 75 Engagement sous couverture
 
 Les moyens de surveillance peuvent être utilisés sous couverture dans les cas où l’accomplissement des missions serait compromis si l’on renonçait à cette méthode, notamment:
 
 - a. lorsque des informations à collecter ne peuvent pas l’être dans le cadre d’un engagement ostensible;
-- b.[^152] lorsque la protection des services et des personnes qui utilisent les moyens de surveillance ne peut être assurée que par ce biais;
+- b.[^155] lorsque la protection des services et des personnes qui utilisent les moyens de surveillance ne peut être assurée que par ce biais;
 - c. lorsqu’un engagement ostensible n’est pas possible.
 
 ###### Art. 76 Communication des données
@@ -967,7 +1002,11 @@ Sont considérées comme importantes pour les poursuites pénales les données s
 
 La modification du droit en vigueur est réglée à l’annexe 36.
 
-###### Art. 77a[^153]
+###### Art. 77a[^156]
+
+###### Art. 77b[^157] Disposition transitoire relative à la modification du 3 mars 2023
+
+Jusqu’au 31 août 2026, la journalisation au sens de l’art. 2*c* n’est effectuée que si elle est possible techniquement. Ensuite, elle n’a lieu qu’une fois que les systèmes d’information ont atteint la fin de leur cycle de vie.
 
 ###### Art. 78 Entrée en vigueur
 
@@ -979,7 +1018,7 @@ Annexe 1
 
 (art. 2*a*)
 
-# Organes responsables de la protection des données pour les systèmes d’information du Groupement Défense
+# Organes responsables de la protection des données <br>pour les systèmes d’information du Groupement Défense
 
 | Système d’information |  | Dispositions LSIA/OSIAr | Organe responsable de la protection des données |
 |---|---|---|---|
@@ -1168,7 +1207,7 @@ Annexe 1a
 - 1.6.16 Remise, dépôt, reprise, reprise préventive et retrait de l’arme personnelle et cession en propriété
 - 1.6.17 Remise, reprise, reprise préventive et retrait de l’arme en prêt
 - 1.6.18 Circonstances entourant la remise, le dépôt, la reprise préventive et le retrait de l’arme personnelle ou de l’arme en prêt et investigations effectuées à ce propos
-- 1.6.19 Communications de l’Office central des armes conformément à l’art. 32*c*, al, 4, LArm[^154]
+- 1.6.19 Communications de l’Office central des armes conformément à l’art. 32*c*, al, 4, LArm[^158]
 - 1.6.20 Distinction spéciale ou certificat de capacité militaires, avec l’année de l’obtention ou du renouvellement
 - 1.6.21 Première remise d’une distinction
 - 1.6.22 Appréciation et recommandation en vue d’une fonction de cadre niveaux II à IV et Z
@@ -1176,7 +1215,7 @@ Annexe 1a
 - 1.6.24 Examen d’intégrité avec la recommandation (réussi/non réussi) et la date de l’examen du militaire pour la fonction de responsable de la comptabilité de la troupe
 - 1.6.25 Données sur l’établissement du permis de conduire militaire et interdiction d’obtention ou de détention d’un permis de conduire militaire
 - 1.6.26 Désignation particulière des militaires accomplissant un service de promotion de la paix
-- 1.6.27 Appartenance à la catégorie des militaires non incorporés dans des formations selon l’art. 6 de l’ordonnance du 29 mars 2017 sur les structures de l’armée[^155]
+- 1.6.27 Appartenance à la catégorie des militaires non incorporés dans des formations selon l’art. 6 de l’ordonnance du 29 mars 2017 sur les structures de l’armée[^159]
 - 1.6.28 État de l’accomplissement des tirs obligatoires hors du service
 - 1.6.29 Convocation devant une commission de visite sanitaire
 - 1.6.30 Décisions des commissions de visite sanitaire quant à l’aptitude, restrictions en matière de remise ou d’acquisition de l’arme pour raisons médicales (R-Flag) comprises
@@ -1215,10 +1254,10 @@ Annexe 1a
 - 1.8.11 Inaptitude au service militaire
 - 1.8.12 Libération temporaire du service militaire conformément à l’art. 61 LAAM; fournir les données du requérant (numéro, désignation / nom, coordonnées)
 - 1.8.13 Dispense du service d’appui et du service actif conformément à l’art. 145 LAAM, avec l’indication de la date de la décision, du numéro du demandeur et de la tâche indispensable
-- 1.8.14 Admission au service civil conformément à l’art. 10 de la loi fédérale du 6 octobre 1995 sur le service civil[^156]
+- 1.8.14 Admission au service civil conformément à l’art. 10 de la loi fédérale du 6 octobre 1995 sur le service civil[^160]
 - 1.8.15 Annulation d’une attribution aux doubles nationaux non incorporés ou d’une exemption du service militaire
 - 1.8.16 Réadmission au service militaire
-- 1.8.17 Statut de personnel militaire ou de juge/de juge suppléant conformément à la procédure pénale militaire du 23 mars 1979[^157]
+- 1.8.17 Statut de personnel militaire ou de juge/de juge suppléant conformément à la procédure pénale militaire du 23 mars 1979[^161]
 - 1.8.18 Date de la justification ou de la modification du statut
 - 1.8.19 Incorporation dans des groupes d’engagement en rapport avec l’évaluation de la fonction
 
@@ -1231,11 +1270,11 @@ Annexe 1a
 - 1.9.5 Décisions relatives à l’échec de la mise à l’épreuve
 - 1.9.6 Données annoncées sur les procédures pénales en cours
 - 1.9.7 Données issues de procédures pénales fondées sur l’art. 14, al. 1, let. m, LSIA
-- 1.9.8 Exclusion de l’armée en vertu du code pénal militaire du 13 juin 1927[^158]
+- 1.9.8 Exclusion de l’armée en vertu du code pénal militaire du 13 juin 1927[^162]
 - 1.9.9 Dégradation
 - 1.9.10 Début de l’exécution de la peine et libération de l’exécution de la peine
 - 1.9.11 Date du jugement
-- 1.9.12 Interdiction de convocation conformément à l’art. 34 ou 38 de l’ordonnance du 22 novembre 2017 sur les obligations militaires[^159]
+- 1.9.12 Interdiction de convocation conformément à l’art. 34 ou 38 de l’ordonnance du 22 novembre 2017 sur les obligations militaires[^163]
 - 1.9.13 Communications au sens de l’art. 113, al. 7 et 8, LAAM
 
 ### 1.10 Données supplémentaires (recueillies avec l’accord de la personne concernée)
@@ -1311,7 +1350,7 @@ B. Rapport
 - 2.1.8 Commune de domicile*
 - 2.1.9 Commune(s) d’origine
 - 2.1.10 Canton(s) d’origine
-- 2.1.11 Nationalité (pour les personnes visées à l’art. 33, al. 1, let. d, LPPCi[^160])
+- 2.1.11 Nationalité (pour les personnes visées à l’art. 33, al. 1, let. d, LPPCi[^164])
 - 2.1.12 Langue maternelle*
 - 2.1.13 Employeur, avec son adresse*
 - 2.1.14 Numéro(s) de téléphone*
@@ -1744,7 +1783,7 @@ Annexe 2
   - a. nom;
   - b. prénom;
   - c. adresse;
-  - d. numéro AVS[^161].
+  - d. numéro AVS[^165].
 - 2.
   Décisions concernant l’aptitude (au service militaire, voire au service de protection civile), incluant:
   - a. les motifs médicaux (si la personne n’est pas totalement apte au service militaire);
@@ -1873,7 +1912,7 @@ Annexe 6
 - 14. État civil
 - 15. Résultats des examens d’aptitude avec date
 - 16. Données relatives à l’exécution et au résultat des contrôles de sécurité relatifs aux personnes
-- 17. Données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel de la Confédération[^162]
+- 17. Données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel de la Confédération[^166]
 
 En complément en cas d’engagement dans le détachement de reconnaissance de l’armée 10, le détachement spécial de la Police militaire ou l’état-major du commandement des Forces spéciales (CFS):
 
@@ -1976,7 +2015,7 @@ Annexe 9
 - 9. Données relatives aux rapports de travail, notamment le contrat de travail, le descriptif du poste ou les décisions reposant sur une évaluation
 - 10. Qualifications de la personne concernée faites par des organisations partenaires
 - 11. Données relatives à l’exécution et au résultat du contrôle de sécurité relatif aux personnes
-- 12. Données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel de la Confédération[^163]
+- 12. Données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel de la Confédération[^167]
 - 13. Données communiquées volontairement par la personne concernée
 - 14. Données destinées au service des militaires décédés ou disparus
 - 15. Confession
@@ -2094,7 +2133,7 @@ Annexe 14
   - a. données sur la fonction et l’instruction civiles ou militaires;
   - b. données sur l’engagement dans l’armée et dans la protection civile;
   - c. données sur le statut militaire et sur l’admission au service civil;
-  - d. données visées à l’art. 51 de la loi du 23 juin 2006 sur les professions médicales[^164] qui sont indispensables pour assurer l’exploitation médicale et technique des installations sanitaires et vétérinaires, des services de sauvetage et des centres de transfusion sanguine de la santé publique;
+  - d. données visées à l’art. 51 de la loi du 23 juin 2006 sur les professions médicales[^168] qui sont indispensables pour assurer l’exploitation médicale et technique des installations sanitaires et vétérinaires, des services de sauvetage et des centres de transfusion sanguine de la santé publique;
   - e. données communiquées volontairement par la personne concernée.
 - 4.
   Données civiles et militaires sur les patients:
@@ -2311,7 +2350,7 @@ Annexe 23a
 - 33. Mot de passe
 - 34. Droits d’accès
 - 35. Options de téléphonie (droits d’option)
-- 36. Degré de contrôle selon l’art. 9, al. 1, de l’ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes (OCSP)[^165] et date de l’entrée en force de la déclaration de sécurité émise en faveur de la personne ayant l’autorisation d’accès conformément à l’art. 22, al. 1, let. a, OCSP; date du prochain contrôle de sécurité relatif aux personnes selon l’art. 18, al. 1, OCSP
+- 36. Degré de contrôle selon l’art. 9, al. 1, de l’ordonnance du 4 mars 2011 sur les contrôles de sécurité relatifs aux personnes (OCSP)[^169] et date de l’entrée en force de la déclaration de sécurité émise en faveur de la personne ayant l’autorisation d’accès conformément à l’art. 22, al. 1, let. a, OCSP; date du prochain contrôle de sécurité relatif aux personnes selon l’art. 18, al. 1, OCSP
 - 37. Données biométriques (modèles) d’une personne: réseau veineux de la main, image de l’iris, empreintes digitales
 
 Annexe 23b
@@ -2556,7 +2595,7 @@ Annexe 30
 - 12. Séjour en Suisse depuis
 - 13. Nom et prénom de l’époux/l’épouse ou du/de la partenaire
 - 14. Fonction
-- 15. Données collectées pour le contrôle de sécurité relatif aux personnes au sens de l’art. 20 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^166]
+- 15. Données collectées pour le contrôle de sécurité relatif aux personnes au sens de l’art. 20 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^170]
 - 16. Analyse des risques
 - 17. Résultat du contrôle (notamment le degré de contrôle, la date d’octroi et la date d’échéance)
 - 18. Contrôle des affaires
@@ -2864,7 +2903,7 @@ Annexe 33d
 # Données du MIL PLATTFORM
 
 - 1. Nom, prénoms, initiales, numéro personnel, employeur, adresse professionnelle, adresse privée, adresse électronique professionnelle, numéro de téléphone professionnel et numéro AVS de la personne ayant l’autorisation d’accès
-- 2. Degré de contrôle, date du prononcé et date d’échéance d’une déclaration de sécurité émise en faveur de la personne ayant l’autorisation d’accès selon l’art. 22, al. 1, let. a, OCSP[^167]
+- 2. Degré de contrôle, date du prononcé et date d’échéance d’une déclaration de sécurité émise en faveur de la personne ayant l’autorisation d’accès selon l’art. 22, al. 1, let. a, OCSP[^171]
 - 3. Données biométriques (image numérisée des veines de la main) enregistrées par un *scanner* lors d’un accès au MIL PLATTFORM
 - 4. Modèle de l’image numérisée des veines de la main pour la personne ayant l’autorisation d’accès au MIL PLATTFORM
 - 5. Heure et lieu d’accès ou de la tentative d’accès au MIL PLATTFORM et image numérisée des veines de la main (données de consignation) enregistrée à cette occasion
@@ -3184,7 +3223,7 @@ ter
 - 19. Instruction au tir
 - 20. Résultat du tir
 - 21. Accomplissement du tir obligatoire
-- 22. Autorisation à participer à des exercices fédéraux visés à l’art. 12 de l’ordonnance du 5 décembre 2003 sur le tir[^168]
+- 22. Autorisation à participer à des exercices fédéraux visés à l’art. 12 de l’ordonnance du 5 décembre 2003 sur le tir[^172]
 - 23. Permis d’établissement et autres autorisations et attestations requises en vertu de l’art. 12 de l’ordonnance du 5 décembre 2003 sur le tir pour être autorisé à participer à des exercices fédéraux
 - 24. Données communiquées volontairement par la personne concernée
 
@@ -3288,7 +3327,7 @@ Annexe 35f
 
 # Données du PSB
 
-Les données du système IGDP ci-après visées dans l'annexe 3 de l’ordonnance du 22 novembre 2017 concernant la protection des données personnelles du personnel de la Confédération[^169] sont traitées dans le PSB et proviennent du système IGDP:
+Les données du système IGDP ci-après visées dans l'annexe 3 de l’ordonnance du 22 novembre 2017 concernant la protection des données personnelles du personnel de la Confédération[^173] sont traitées dans le PSB et proviennent du système IGDP:
 
 - – Mesures concernant le personnel
 - – Affectation organisationnelle
@@ -3358,7 +3397,7 @@ Annexe 36
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^170]
+…[^174]
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^2]: RS 510.91
@@ -3369,164 +3408,168 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^7]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^9]: RS 172.010.59
-[^10]: Introduit par le ch. I de l’O du 10 janv. 2018 (RO 2018 641). Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^10]: Introduit par le ch. I de l’O du 10 janv. 2018 (RO 2018 641). Nouvelle teneur selon l’annexe 2 ch. II 63 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^11]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^12]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^14]: Abrogées par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
-[^15]: Entre en vigueur le 1er sept. 2023 (RO 2023 133).
-[^16]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
-[^21]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
+[^14]: Abrogée par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^15]: Abrogée par le ch. II de l’O du 3 mars 2023, avec effet au 1er sept. 2023 (RO 2023 133).
+[^16]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 133).
+[^17]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^18]: Nouvelle teneur selon le ch. II de l’O du 3 mars 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 133).
+[^19]: Nouvelle teneur selon le ch. II de l’O du 3 mars 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 133).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^23]: Nouvelle expression selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133). Il a été tenu compte de cette mod. dans tout le texte, excepté à l’annexe 35f.
-[^24]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^25]: Nouvelle expression selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641). Il a été tenu compte de cette mod. dans tout le texte.
-[^26]: Nouvelle teneur le ch. 1 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le 1er janv. 2017 (RO 2015 195, 2016 4331).
-[^27]: RS 514.54
-[^28]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^29]: Nouvelle teneur le ch. 1 de l’annexe à l’O du 17 déc. 2014, en vigueur depuis le 1er janv. 2017 (RO 2015 195, 2016 4331).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^32]: Nouvelle teneur selon le ch. I 5 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
-[^33]: Abrogée par le ch. I 5 de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 5971).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2209).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2101).
-[^36]: Introduite par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^40]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
-[^41]: Introduite par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^42]: Introduite par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
-[^43]: Abrogé par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
-[^44]: Abrogé par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
-[^45]: Introduit par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^48]: RS 510.215
-[^49]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^50]: Nouvelle expression selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641). Il a été tenu compte de cette mod. dans tout le texte.
-[^51]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^52]: Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
+[^24]: Introduit par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^26]: Nouvelle expression selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133). Il a été tenu compte de cette mod. dans tout le texte, excepté à l’annexe 35f.
+[^27]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^28]: Nouvelle expression selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641). Il a été tenu compte de cette mod. dans tout le texte.
+[^29]: Nouvelle teneur l’annexe ch. 1 de l’O du 17 déc. 2014, en vigueur depuis le 1er janv. 2017 (RO 2015 195, 2016 4331).
+[^30]: RS 514.54
+[^31]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^32]: Nouvelle teneur l’annexe ch. 1 de l’O du 17 déc. 2014, en vigueur depuis le 1er janv. 2017 (RO 2015 195, 2016 4331).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^35]: Nouvelle teneur selon le ch. I 5 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
+[^36]: Abrogée par le ch. I 5 de l’O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 5971).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2209).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2101).
+[^39]: Introduite par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^43]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^44]: Introduite par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^45]: Introduite par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
+[^46]: Abrogé par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^47]: Abrogé par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^48]: Introduit par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^51]: RS 510.215
+[^52]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
 [^53]: Nouvelle expression selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641). Il a été tenu compte de cette mod. dans tout le texte.
 [^54]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^55]: Introduite par le ch. I de l’annexe 4 à l’O du 26 oct. 2011 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2012 (RO 2011 5589). Nouvelle teneur selon le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2209).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^57]: Nouvelle expression selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641). Il a été tenu compte de cette mod. dans tout le texte.
-[^58]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^59]: Abrogé par le ch. I de l’O du 26 juin 2013, avec effet au 1er août 2013 (RO 2013 2209).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^62]: Introduit par le ch. I de l’O du 20 mai 2020 (RO 2020 2035). Abrogé par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2101).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^67]: Nouvelle teneur selon le ch. II 4 de l’annexe 8 à l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2018 (RO 2017 7271).
+[^55]: Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^56]: Nouvelle expression selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641). Il a été tenu compte de cette mod. dans tout le texte.
+[^57]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^58]: Introduite par l’annexe 4 ch. I de l’O du 26 oct. 2011 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2012 (RO 2011 5589). Nouvelle teneur selon le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2209).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^60]: Nouvelle expression selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641). Il a été tenu compte de cette mod. dans tout le texte.
+[^61]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^62]: Abrogé par le ch. I de l’O du 26 juin 2013, avec effet au 1er août 2013 (RO 2013 2209).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^65]: Introduit par le ch. I de l’O du 20 mai 2020 (RO 2020 2035). Abrogé par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2101).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
 [^68]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
 [^69]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^70]: Abrogé par le ch. I de l’O du 26 juin 2013, avec effet au 1er août 2013 (RO 2013 2209).
-[^71]: Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 641).
-[^72]: Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
-[^73]: Introduite par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
-[^74]: RS 172.010.59
-[^75]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^76]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^78]: RS 172.010.59
-[^79]: Abrogée par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^70]: Nouvelle teneur selon l’annexe 8 ch. II 4 de l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2018 (RO 2017 7271).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^73]: Abrogé par le ch. I de l’O du 26 juin 2013, avec effet au 1er août 2013 (RO 2013 2209).
+[^74]: Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 641).
+[^75]: Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^76]: Introduite par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
+[^77]: RS 172.010.59
+[^78]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^79]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^80]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^81]: Introduite par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^82]: RS 172.010.59
-[^83]: Introduite par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^81]: RS 172.010.59
+[^82]: Abrogée par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^84]: Introduite par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^85]: RS 172.010.59
-[^86]: Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
-[^87]: Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2209).
-[^88]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^89]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^90]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^86]: Introduite par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^87]: Introduite par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^88]: RS 172.010.59
+[^89]: Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^90]: Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2209).
 [^91]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
 [^92]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^93]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^94]: Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2209).
-[^95]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
+[^93]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^94]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^95]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
 [^96]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^97]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^98]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^99]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
-[^100]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^101]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^102]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^103]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^104]: Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
-[^105]: Introduits par le ch. I de l’O du 6 juil. 2011 (RO 2011 3323). Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 641).
-[^106]: Introduits par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 641).
-[^107]: Introduit par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^108]: Abrogée par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
-[^109]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^110]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^111]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^112]: Introduit par le ch. I de l’O du 10 janv. 2018 (RO 2018 641). Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^113]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^114]: Introduite par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Nouvelle teneur selon le ch. I 1 de l’O du 25 janv. 2017 concernant les obligations militaires durant la transition vers le développement de l’armée, en vigueur depuis le 1er juil. 2017 (RO 2017 487).
-[^115]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^116]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^117]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^97]: Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2209).
+[^98]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
+[^99]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^100]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^101]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^102]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
+[^103]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^104]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^105]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^106]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^107]: Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^108]: Introduits par le ch. I de l’O du 6 juil. 2011 (RO 2011 3323). Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 641).
+[^109]: Introduits par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 641).
+[^110]: Introduit par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^111]: Abrogée par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^112]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^113]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^114]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^115]: Introduit par le ch. I de l’O du 10 janv. 2018 (RO 2018 641). Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^116]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^117]: Introduite par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Nouvelle teneur selon le ch. I 1 de l’O du 25 janv. 2017 concernant les obligations militaires durant la transition vers le développement de l’armée, en vigueur depuis le 1er juil. 2017 (RO 2017 487).
 [^118]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^119]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^120]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^121]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^122]: Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2209).
-[^123]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^124]: Introduits par le ch. 1 de l’annexe à l’O du 17 déc. 2014 (RO 2015 195). Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
-[^125]: Introduite par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^126]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^127]: Introduit par le ch. I de l’O du 6 juil. 2011 (RO 2011 3323). Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^128]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^122]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^123]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^124]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^125]: Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2209).
+[^126]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^127]: Introduits par l’annexe ch. 1 de l’O du 17 déc. 2014 (RO 2015 195). Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^128]: Introduite par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
 [^129]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^130]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^131]: Introduit par le ch. I de l’O du 10 janv. 2018 (RO 2018 641). Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^132]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^133]: Introduits par le ch. I de l’O du 6 juil. 2011 (RO 2011 3323). Abrogés par le ch. I de l’O du 20 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2035).
-[^134]: Introduits par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 641).
-[^135]: Introduits par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 641).
-[^136]: Introduits par le ch. I de l’O du 10 juin 2016 (RO 2016 2101). Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
-[^137]: Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2209).
-[^138]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
-[^139]: Nouvelle expression selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641). Il a été tenu compte de cette mod. dans tout le texte.
-[^140]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2101).
-[^141]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2101).
-[^142]: Introduits par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
-[^143]: Introduite par le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2101).
-[^144]: RS 172.010.59
-[^145]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^146]: Introduite par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
-[^147]: RS 172.010.331
-[^148]: Abrogé par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 641).
-[^149]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
-[^150]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
-[^151]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
+[^130]: Introduit par le ch. I de l’O du 6 juil. 2011 (RO 2011 3323). Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^131]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^132]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^133]: Introduit par le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^134]: Introduit par le ch. I de l’O du 10 janv. 2018 (RO 2018 641). Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^135]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^136]: Introduits par le ch. I de l’O du 6 juil. 2011 (RO 2011 3323). Abrogés par le ch. I de l’O du 20 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2035).
+[^137]: Introduits par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 641).
+[^138]: Introduits par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Abrogés par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 641).
+[^139]: Introduits par le ch. I de l’O du 10 juin 2016 (RO 2016 2101). Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^140]: Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2209).
+[^141]: Nouvelle teneur selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641).
+[^142]: Nouvelle expression selon le ch. I de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 641). Il a été tenu compte de cette mod. dans tout le texte.
+[^143]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2101).
+[^144]: Nouvelle teneur selon le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2101).
+[^145]: Introduits par le ch. I de l’O du 26 juin 2013 (RO 2013 2209). Abrogés par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^146]: Introduite par le ch. I de l’O du 10 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2101).
+[^147]: RS 172.010.59
+[^148]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^149]: Introduite par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^150]: RS 172.010.331
+[^151]: Abrogé par le ch. I de l’O du 10 janv. 2018, avec effet au 1er mars 2018 (RO 2018 641).
 [^152]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
-[^153]: Introduit par le ch. 1 de l’annexe à l’O du 17 déc. 2014 (RO 2015 195, 2016 4331). Abrogé par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
-[^154]: RS 514.54
-[^155]: RS 513.11
-[^156]: RS 824.0
-[^157]: RS 322.1
-[^158]: RS 321.0
-[^159]: RS 512.21
-[^160]: RS 520.1
-[^161]: Nouvelle expression selon l’annexe ch. II 18 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800). Il a été tenu compte de cette mod. dans tout le texte.
-[^162]: RS 172.220.1
-[^163]: RS 172.220.1
-[^164]: RS 811.11
-[^165]: RS 120.4
-[^166]: RS 120
-[^167]: RS 120.4
-[^168]: RS 512.31
-[^169]: RS 172.220.111.4
-[^170]: Les mod. peuvent être consultées au RO 2009 6667.
+[^153]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
+[^154]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
+[^155]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2035).
+[^156]: Introduit par l’annexe ch. 1 de l’O du 17 déc. 2014 (RO 2015 195, 2016 4331). Abrogé par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 133).
+[^157]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 133).
+[^158]: RS 514.54
+[^159]: RS 513.11
+[^160]: RS 824.0
+[^161]: RS 322.1
+[^162]: RS 321.0
+[^163]: RS 512.21
+[^164]: RS 520.1
+[^165]: Nouvelle expression selon l’annexe ch. II 18 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800). Il a été tenu compte de cette mod. dans tout le texte.
+[^166]: RS 172.220.1
+[^167]: RS 172.220.1
+[^168]: RS 811.11
+[^169]: RS 120.4
+[^170]: RS 120
+[^171]: RS 120.4
+[^172]: RS 512.31
+[^173]: RS 172.220.111.4
+[^174]: Les mod. peuvent être consultées au RO 2009 6667.
