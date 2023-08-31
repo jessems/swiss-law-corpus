@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/335_341_347"
 title: "Loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)"
 short: "LCdF"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20220101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Loi fédérale<br>sur les chemins de fer
 
-(LCdF**[^1]**)
+(LCdF[^1])
 
-du 20 décembre 1957 (Etat le 1<sup>er</sup> janvier 2022)
+du 20 décembre 1957 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -564,13 +564,11 @@ Après avoir procédé à un examen fondé sur le principe de la proportionnalit
 
 <sup>5</sup> Le Conseil fédéral règle les modalités, notamment la forme de la publication.
 
-###### Art. 16a[^75] Traitement des données par les concessionnaires
+###### Art. 16a[^75] Traitement de données par les concessionnaires
 
-<sup>1</sup> Pour leurs activités relevant de la concession et de l’autorisation, les entreprises sont soumises aux art. 16 à 25<sup>bis</sup> de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^76]. Si elles agissent selon le droit privé, elles sont assujetties aux art. 12 à 15 LPD.
+<sup>1</sup> Pour leurs activités relevant de la concession et de l’autorisation, les entreprises sont soumises aux art. 33 à 42 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^76]. Si elles agissent selon le droit privé, elles sont assujetties aux art. 30 à 32 LPD.
 
-<sup>2</sup> Les entreprises peuvent traiter des données sensibles et des profils de la personnalité si cela est nécessaire à la sécurité de l’infrastructure, en particulier sa construction et son exploitation. Il en va de même des tiers qui assurent des tâches incombant au détenteur de la concession. Ce dernier répond du respect de la législation sur la protection des données.
-
-<sup>3</sup> La surveillance est régie par l’art. 27 LPD.
+<sup>2</sup> Elles peuvent traiter des données personnelles, y compris des données sensibles, si cela est nécessaire à la sécurité de l’infrastructure, en particulier sa construction et son exploitation. Il en va de même des tiers qui assurent des tâches incombant au concessionnaire. Ce dernier répond du respect de la législation sur la protection des données.
 
 ###### Art. 16b[^77] Vidéosurveillance
 
@@ -1129,27 +1127,27 @@ L’OFT et ses mandataires règlent par écrit le contenu et l’ampleur de la t
 
 <sup>7</sup> La délégation de tâches systémiques conformément à la présente disposition n’est pas considérée comme un marché public au sens de la LMP[^181]. Elle n’est pas sujette à recours.
 
-<sup>8</sup> L’art. 10*a* LPD[^182] est applicable.
+<sup>8</sup> L’art. 9 LPD[^182] est applicable.[^183]
 
-###### Art. 37a[^183] Droit de participation des entreprises de transport ferroviaire
+###### Art. 37a[^184] Droit de participation des entreprises de transport ferroviaire
 
 <sup>1</sup> Le gestionnaire d’infrastructure donne aux entreprises de transport ferroviaire et aux raccordés concernés un droit de participation lors de la planification de projets d’investissement sur son réseau.
 
 <sup>2</sup> Le droit de participation subsiste même lorsque le gestionnaire d’infrastructure est investi d’autres tâches, notamment systémiques.
 
-## Section 10 Interruption de l’exploitation[^184]
+## Section 10 Interruption de l’exploitation[^185]
 
-###### Art. 38[^185] ...[^186]
+###### Art. 38[^186] ...[^187]
 
 <sup>1</sup> L’entreprise qui constate ou cause une interruption de l’exploitation doit en aviser immédiatement les autres entreprises concernées et convenir avec elles des mesures à prendre. Sauf en cas de force majeure, le transport régulier des voyageurs doit être maintenu en détournant le trafic ou en recourant à d’autres moyens de transport.
 
-<sup>1bis</sup> Le retrait de sillons attribués ne donne pas droit à des dommages-intérêts, dans la mesure où il est lié à la fermeture imprévisible d’un tronçon et qu’il a pour but l’exploitation optimale des capacités disponibles.[^187]
+<sup>1bis</sup> Le retrait de sillons attribués ne donne pas droit à des dommages-intérêts, dans la mesure où il est lié à la fermeture imprévisible d’un tronçon et qu’il a pour but l’exploitation optimale des capacités disponibles.[^188]
 
 <sup>2</sup> Les chemins de fer qui assurent exclusivement ou principalement le service local des voyageurs ou qui, aux termes de leur concession, n’ont pas l’obligation d’assurer leur exploitation durant toute l’année ne sont pas tenus d’organiser un service de remplacement. Il en est de même pendant les suspensions de l’exploitation nécessitées par la révision obligatoire des installations.
 
-## Section 11 Entreprises accessoires[^188]
+## Section 11 Entreprises accessoires[^189]
 
-###### Art. 39[^189]
+###### Art. 39[^190]
 
 <sup>1</sup> L’entreprise ferroviaire qui gère l’infrastructure est autorisée à installer des entreprises accessoires à but commercial dans le périmètre des gares, pour autant que ces entreprises répondent aux besoins de la clientèle des chemins de fer.
 
@@ -1157,29 +1155,29 @@ L’OFT et ses mandataires règlent par écrit le contenu et l’ampleur de la t
 
 <sup>3</sup> Les services définis comme entreprises accessoires par les entreprises ferroviaires ne sont pas soumis aux dispositions cantonales et communales sur les heures d’ouverture et de fermeture. En revanche, ils sont soumis aux dispositions de police en matière commerciale, sanitaire et économique de même qu’aux réglementations sur les rapports de travail déclarées obligatoires par les autorités compétentes.
 
-<sup>4</sup> Les litiges entre les locataires de surfaces affectées à des entreprises accessoires et l’entreprise ferroviaire relèvent de la juridiction civile.[^190]
+<sup>4</sup> Les litiges entre les locataires de surfaces affectées à des entreprises accessoires et l’entreprise ferroviaire relèvent de la juridiction civile.[^191]
 
-## Section 12 Compétences de l’OFT en matière de litiges[^191]
+## Section 12 Compétences de l’OFT en matière de litiges[^192]
 
-###### Art. 40[^192] ...[^193]
+###### Art. 40[^193] ...[^194]
 
 <sup>1</sup>
 
-Après avoir entendu les intéressés, l’OFT règle les litiges relatifs aux questions suivantes:[^194]
+Après avoir entendu les intéressés, l’OFT règle les litiges relatifs aux questions suivantes:[^195]
 
-- a.[^195] exigences en matière de construction et d’exploitation ferroviaires (art. 18 et 18*m*);
-- b.[^196] mesures à prendre pour assurer la sécurité de la construction et de l’exploitation des chemins de fer ainsi que la protection des personnes et des choses (art. 19, al. 1, 21, al. 1, 24, 30, 31, al. 1, et 32*a*);
+- a.[^196] exigences en matière de construction et d’exploitation ferroviaires (art. 18 et 18*m*);
+- b.[^197] mesures à prendre pour assurer la sécurité de la construction et de l’exploitation des chemins de fer ainsi que la protection des personnes et des choses (art. 19, al. 1, 21, al. 1, 24, 30, 31, al. 1, et 32*a*);
 - c. installation et exploitation d’appareils électriques et radioélectriques de signalisation et de télécommunication (art. 22);
-- d.[^197] refus de se prêter au raccordement ou entrave à celui-ci, répartition des coûts (art. 33 à 35*a*);
+- d.[^198] refus de se prêter au raccordement ou entrave à celui-ci, répartition des coûts (art. 33 à 35*a*);
 - e. nécessité d’installer des services accessoires et heures d’ouverture de ceux-ci (art. 39).
 
-<sup>2</sup> Il statue également sur les litiges relatifs à l’application des dispositions du présent chapitre concernant les frais et leur répartition ainsi que les indemnités (art. 19, al. 2, 21, al. 2, et 25 à 35).[^198]
+<sup>2</sup> Il statue également sur les litiges relatifs à l’application des dispositions du présent chapitre concernant les frais et leur répartition ainsi que les indemnités (art. 19, al. 2, 21, al. 2, et 25 à 35).[^199]
 
-## Section 12a <br>Commission de régulation dans le domaine des chemins de fer[^199]
+## Section 12a <br>Commission de régulation dans le domaine des chemins de fer[^200]
 
-###### Art. 40a[^200] Organisation
+###### Art. 40a[^201] Organisation
 
-<sup>1</sup> La RailCom est une commission extraparlementaire au sens de l’art. 57*a* LOGA[^201]. Elle est indépendante et ses décisions ne sont subordonnées à aucune directive du Conseil fédéral ni des autorités administratives. Sur le plan administratif, elle est rattachée au DETEC.
+<sup>1</sup> La RailCom est une commission extraparlementaire au sens de l’art. 57*a* LOGA[^202]. Elle est indépendante et ses décisions ne sont subordonnées à aucune directive du Conseil fédéral ni des autorités administratives. Sur le plan administratif, elle est rattachée au DETEC.
 
 <sup>2</sup> Le Conseil fédéral nomme les cinq à sept membres qui constituent la RailCom et il en désigne le président et le vice-président.
 
@@ -1187,15 +1185,15 @@ Après avoir entendu les intéressés, l’OFT règle les litiges relatifs aux q
 
 <sup>4</sup> La RailCom édicte un règlement relatif à son organisation et à sa direction (règlement de service), soumis à l’approbation du Conseil fédéral.
 
-###### Art. 40a<sup>bis</sup>[^202] Secrétariat
+###### Art. 40a<sup>bis</sup>[^203] Secrétariat
 
 <sup>1</sup> La RailCom dispose de son propre secrétariat. Celui-ci prépare les dossiers de la RailCom et coordonne les dossiers entre la RailCom et l’OFT.
 
 <sup>2</sup> Le président de la RailCom est compétent pour la conclusion, la modification et la résiliation des contrats de travail du personnel du secrétariat.
 
-<sup>3</sup> Les rapports de service sont soumis à la LPers[^203].
+<sup>3</sup> Les rapports de service sont soumis à la LPers[^204].
 
-###### Art. 40a<sup>ter</sup>[^204] Tâches
+###### Art. 40a<sup>ter</sup>[^205] Tâches
 
 <sup>1</sup>
 
@@ -1224,31 +1222,31 @@ Elle surveille:
 
 <sup>5</sup> Elle coordonne ses activités avec les régulateurs étrangers. Elle peut échanger avec eux les informations et les données requises.
 
-<sup>6</sup> La loi du 6 octobre 1995 sur les cartels[^205] n’est pas applicable au domaine de l’accès au réseau.
+<sup>6</sup> La loi du 6 octobre 1995 sur les cartels[^206] n’est pas applicable au domaine de l’accès au réseau.
 
-###### Art. 40a<sup>quater</sup>[^206] Mise à disposition des données et obligation de renseigner
+###### Art. 40a<sup>quater</sup>[^207] Mise à disposition des données et obligation de renseigner
 
 <sup>1</sup> Dans le cadre de la surveillance du marché, la RailCom est autorisée à collecter les données nécessaires auprès des entreprises ferroviaires et à les traiter. Les entreprises ferroviaires sont tenues de fournir les indications requises pour la statistique officielle des transports ainsi que les autres documents dont la RailCom a besoin pour accomplir ses tâches.
 
 <sup>2</sup> Les services fédéraux et cantonaux sont tenus de participer aux vérifications de la RailCom et de mettre à sa disposition les documents requis.
 
-###### Art. 40a<sup>quinquies</sup>[^207] Principes de la procédure
+###### Art. 40a<sup>quinquies</sup>[^208] Principes de la procédure
 
-<sup>1</sup> Les procédures engagées devant la RailCom sont régies par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^208] et, par analogie, par les art. 23 et 39 de la loi 17 juin 2005 sur le Tribunal administratif fédéral[^209].
+<sup>1</sup> Les procédures engagées devant la RailCom sont régies par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^209] et, par analogie, par les art. 23 et 39 de la loi 17 juin 2005 sur le Tribunal administratif fédéral[^210].
 
 <sup>2</sup> La procédure d’action est régie par analogie par les dispositions de la PA sur la procédure de recours, notamment les art. 52, 56, 57, 60 et 63 à 69.
 
-<sup>3</sup> L’intervention accessoire, le cumul des actions, le consortage et la demande reconventionnelle sont admis. Dans ces cas, les art. 15, 24, 26 et 31 de la loi fédérale du 4 décembre 1947 de procédure civile fédérale[^210] sont applicables par analogie.
+<sup>3</sup> L’intervention accessoire, le cumul des actions, le consortage et la demande reconventionnelle sont admis. Dans ces cas, les art. 15, 24, 26 et 31 de la loi fédérale du 4 décembre 1947 de procédure civile fédérale[^211] sont applicables par analogie.
 
 <sup>4</sup> Le président ouvre la procédure d’office ou en confirmant par écrit la réception du recours ou de l’action.
 
-###### Art. 40a<sup>sexies</sup>[^211] Sanctions administratives
+###### Art. 40a<sup>sexies</sup>[^212] Sanctions administratives
 
 <sup>1</sup> La RailCom inflige à une entreprise qui enfreint son devoir d’accorder l’accès non discriminatoire au réseau une sanction du montant du chiffre d’affaires qu’elle, ou un tiers, a pu réaliser grâce à cette discrimination.
 
 <sup>2</sup> Elle inflige à une entreprise qui enfreint une réglementation consensuelle, une décision de la RailCom ou un arrêt d’une instance de recours une sanction de 100 000 francs au plus.
 
-###### Art. 40a<sup>septies</sup>[^212] Financement
+###### Art. 40a<sup>septies</sup>[^213] Financement
 
 <sup>1</sup> La RailCom perçoit des émoluments pour ses décisions. Ceux-ci sont calculés en fonction du temps consacré.
 
@@ -1256,7 +1254,7 @@ Elle surveille:
 
 <sup>3</sup> Le Conseil fédéral fixe les contributions fédérales ainsi que les taux des émoluments et règle la perception de ces derniers.
 
-###### Art. 40a<sup>octies</sup>[^213] Protection juridique
+###### Art. 40a<sup>octies</sup>[^214] Protection juridique
 
 <sup>1</sup> La protection juridique est régie par les dispositions générales de la procédure fédérale.
 
@@ -1264,7 +1262,7 @@ Elle surveille:
 
 <sup>3</sup> La RailCom est autorisée, dans les domaines qui relèvent de sa compétence, à déposer un recours contre des décisions d’autres autorités fédérales, ainsi que contre des décisions du Tribunal administratif fédéral.
 
-## Section 13[^214] Responsabilité[^215]
+## Section 13[^215] Responsabilité[^216]
 
 ###### Art. 40b Principes
 
@@ -1274,10 +1272,10 @@ Elle surveille:
 
 Il répond des dommages causés:
 
-- a.[^216] aux choses se trouvant sous la garde du voyageur exclusivement en vertu de la loi du 20 mars 2009 sur le transport de voyageurs[^217];
-- b.[^218] aux choses transportées exclusivement en vertu du code des obligations[^219] et des conventions internationales pertinentes.
+- a.[^217] aux choses se trouvant sous la garde du voyageur exclusivement en vertu de la loi du 20 mars 2009 sur le transport de voyageurs[^218];
+- b.[^219] aux choses transportées exclusivement en vertu du code des obligations[^220] et des conventions internationales pertinentes.
 
-<sup>3</sup> Dans la mesure où la responsabilité visée par l’al. 2 n’est pas réglée dans la loi sur le transport de voyageurs ou dans la loi du 25 septembre 2015 sur le transport de marchandises[^220], seules les dispositions du code des obligations en matière de droit des contrats sont applicables.[^221]
+<sup>3</sup> Dans la mesure où la responsabilité visée par l’al. 2 n’est pas réglée dans la loi sur le transport de voyageurs ou dans la loi du 25 septembre 2015 sur le transport de marchandises[^221], seules les dispositions du code des obligations en matière de droit des contrats sont applicables.[^222]
 
 ###### Art. 40c Exonération
 
@@ -1306,25 +1304,25 @@ Constitue notamment un tel fait:
 
 ###### Art. 40f Application du code des obligations
 
-À moins que la présente loi n’en dispose autrement, la responsabilité est régie par les dispositions du code des obligations[^222] concernant les actes illicites.
+À moins que la présente loi n’en dispose autrement, la responsabilité est régie par les dispositions du code des obligations[^223] concernant les actes illicites.
 
-# Chapitre 5 Prestations particulières en faveur des administrations publiques[^223]
+# Chapitre 5 Prestations particulières en faveur des administrations publiques[^224]
 
 ###### Art. 41 Principe
 
 Sauf dispositions contraires de la présente loi et sauf conventions contraires entre les intéressés, les prestations particulières des entreprises de chemins de fer en faveur de la Confédération, des cantons, des communes et des autres corporations de droit public, ainsi que de leurs établissements et services, donnent droit à une indemnité d’après les principes généralement admis dans le commerce.
 
-###### Art. 42 Défense nationale[^224]
+###### Art. 42 Défense nationale[^225]
 
 <sup>1</sup> À la demande du Conseil fédéral, les installations du chemin de fer, les véhicules ainsi que le parc du matériel roulant dans son ensemble doivent être construits, complétés et tenus prêts au service, conformément aux besoins de la défense nationale militaire et économique du pays. L’art. 18 est applicable.
 
-<sup>2</sup> La Confédération supporte les frais des mesures requises.[^225]
+<sup>2</sup> La Confédération supporte les frais des mesures requises.[^226]
 
 ###### Art. 43 Transports militaires
 
 <sup>1</sup> Les entreprises de chemins de fer sont tenues, dans les limites de leur capacité, d’exécuter pour l’armée et l’administration militaire les transports ordonnés par les organes militaires compétents. Sont réservées les exceptions et restrictions décidées par le Conseil fédéral.
 
-<sup>2</sup> ...[^226]
+<sup>2</sup> ...[^227]
 
 <sup>3</sup> Si des mesures extraordinaires de sûreté doivent être prises pour l’exécution de transports militaires, les frais en seront à la charge de la Confédération.
 
@@ -1334,21 +1332,21 @@ Sauf dispositions contraires de la présente loi et sauf conventions contraires 
 
 <sup>2</sup> La Confédération répond envers les entreprises de chemins de fer, selon les règles du droit civil, de tout dommage que leur causent la construction, l’existence ou l’usage d’ouvrages et d’installations militaires se trouvant sur le domaine du chemin de fer ou à proximité.
 
-###### Art. 45[^227]
+###### Art. 45[^228]
 
-###### Art. 46[^228]
+###### Art. 46[^229]
 
 ###### Art. 47 Hygiène publique
 
 La législation fédérale concernant la santé de l’homme et des animaux, la lutte contre les parasites et le commerce de marchandises fixe les prestations que les entreprises de chemins de fer ont à fournir en vue de son application. Pour ces prestations, les entreprises ont droit à une indemnité équitable.
 
-###### Art. 48[^229] Litiges
+###### Art. 48[^230] Litiges
 
 <sup>1</sup> L’OFT statue sur les litiges résultant de l’application du présent chapitre.
 
 <sup>2</sup> Les décisions de l’OFT peuvent faire l’objet d’un recours conformément aux dispositions générales de la procédure fédérale.
 
-# Chapitre 5a[^230] Aménagement de l’infrastructure
+# Chapitre 5a[^231] Aménagement de l’infrastructure
 
 ###### Art. 48a Objectifs
 
@@ -1405,11 +1403,11 @@ L’aménagement de l’infrastructure ferroviaire poursuit les objectifs suivan
 
 <sup>3</sup> Le DETEC passe les conventions. L’OFT peut convenir de modifications mineures, notamment lorsqu’elles sont de nature technique ou organisationnelle.
 
-# Chapitre 6[^231] Financement de l’infrastructure[^232]
+# Chapitre 6[^232] Financement de l’infrastructure[^233]
 
-## Section 1[^233] Généralités
+## Section 1[^234] Généralités
 
-###### Art. 49[^234] Principes
+###### Art. 49[^235] Principes
 
 <sup>1</sup> Sous réserve de l’art. 9*b*, la Confédération prend à sa charge la part principale du financement de l’infrastructure.
 
@@ -1423,7 +1421,7 @@ Sont exclus des prestations fédérales versées en vertu de la présente loi, s
 - b. qui ne desservent pas de localités habitées toute l’année;
 - c. qui servent à acheminer uniquement de faibles volumes de marchandises.
 
-###### Art. 50[^235] Conditions
+###### Art. 50[^236] Conditions
 
 <sup>1</sup>
 
@@ -1435,7 +1433,7 @@ La Confédération indemnise les entreprises répondant aux conditions suivantes
 
 <sup>2</sup> La Confédération peut accorder des allègements aux entreprises étrangères qui exploitent peu de lignes en Suisse.
 
-###### Art. 51[^236] Conventions sur les prestations
+###### Art. 51[^237] Conventions sur les prestations
 
 <sup>1</sup> La Confédération, représentée par l’OFT, et les entreprises ferroviaires passent des conventions quadriennales sur les prestations. Ils y fixent à l’avance l’offre de prestations du secteur de l’infrastructure, l’indemnisation et les prêts prévus en se fondant sur les priorités de la Confédération en matière de politique des transports et sur les comptes prévisionnels des entreprises.
 
@@ -1450,7 +1448,7 @@ L’indemnité et les prêts sont prioritairement destinés à maintenir l’inf
 - c. les objectifs relevant de la politique d’aménagement du territoire et des agglomérations;
 - d. les objectifs relevant de la protection de l’environnement.
 
-###### Art. 51a[^237] Différends à propos des conventions sur les prestations
+###### Art. 51a[^238] Différends à propos des conventions sur les prestations
 
 <sup>1</sup> Le DETEC statue en cas de divergences entre l’OFT et les entreprises ferroviaires lors de la conclusion ou de l’exécution d’une convention sur les prestations.
 
@@ -1463,19 +1461,19 @@ Les décisions du DETEC peuvent faire l’objet d’un recours conformément aux
 
 <sup>3</sup> Les recours contre les décisions du DETEC n’ont pas d’effet suspensif.
 
-###### Art. 51b[^238] Formes de financement de l’exploitation et de la maintenance de l’infrastructure ferroviaire
+###### Art. 51b[^239] Formes de financement de l’exploitation et de la maintenance de l’infrastructure ferroviaire
 
 <sup>1</sup> Les coûts non couverts planifiés de l’exploitation et de la maintenance de l’infrastructure ferroviaire, y compris les amortissements et les coûts d’investissement non activables, donnent lieu au versement d’une indemnité.
 
-<sup>2</sup> Les investissements qui dépassent les amortissements et les réserves de liquidités font l’objet de prêts sans intérêts, conditionnellement remboursables. Si les amortissements dépassent les investissements, il y a lieu de rembourser les prêts conditionnellement remboursables octroyés au fonds d’infrastructure ferroviaire prévu par la loi du 21 juin 2013 sur le fonds d’infrastructure ferroviaire[^239] ou de les compenser avec d’autres prestations du fonds.
+<sup>2</sup> Les investissements qui dépassent les amortissements et les réserves de liquidités font l’objet de prêts sans intérêts, conditionnellement remboursables. Si les amortissements dépassent les investissements, il y a lieu de rembourser les prêts conditionnellement remboursables octroyés au fonds d’infrastructure ferroviaire prévu par la loi du 21 juin 2013 sur le fonds d’infrastructure ferroviaire[^240] ou de les compenser avec d’autres prestations du fonds.
 
 <sup>3</sup> Les prêts conditionnellement remboursables de la Confédération peuvent être convertis en capital propre sous réserve des décisions requises par le droit des sociétés anonymes. La Confédération peut renoncer au remboursement de prêts pour participer aux assainissements de bilan nécessaires ou si le canton renonce également à ce remboursement.
 
-###### Art. 52[^240] Gestion rationnelle
+###### Art. 52[^241] Gestion rationnelle
 
 <sup>1</sup> Les entreprises ferroviaires s’affilient aux associations professionnelles et organisations sectorielles qui leur permettent d’acquérir davantage d’influence sur le marché.
 
-<sup>2</sup> L’OFT peut contraindre les entreprises ferroviaires à lancer en commun des appels d’offres de grande envergure.[^241]
+<sup>2</sup> L’OFT peut contraindre les entreprises ferroviaires à lancer en commun des appels d’offres de grande envergure.[^242]
 
 <sup>3</sup>
 
@@ -1484,31 +1482,31 @@ Il peut ordonner des mesures afin d’atteindre les objectifs ou exiger le rembo
 - a. ne fournit pas les prestations commandées comme convenu;
 - b. n’atteint pas les objectifs prescrits;
 - c. ne respecte pas les délais fixés, ou
-- d. ne pratique pas une gestion économique.[^242]
+- d. ne pratique pas une gestion économique.[^243]
 
-###### Art. 53[^243]
+###### Art. 53[^244]
 
-###### Art. 54[^244]
+###### Art. 54[^245]
 
 ###### Art. 55
 
 Abrogé
 
-###### Art. 56[^245]
+###### Art. 56[^246]
 
-###### Art. 57[^246] Participation des cantons au financement
+###### Art. 57[^247] Participation des cantons au financement
 
 <sup>1</sup> Les cantons versent une contribution commune de 500 millions de francs par an au fonds d’infrastructure ferroviaire au titre du financement des coûts d’infrastructure.
 
-<sup>1bis</sup> La contribution se base sur les prix de 2016. Elle est corrigée chaque année en fonction de l’évolution du produit intérieur brut réel et suit l’indice suisse des prix à la consommation.[^247] Le Département fédéral des finances règle les modalités en accord avec le DETEC.[^248]
+<sup>1bis</sup> La contribution se base sur les prix de 2016. Elle est corrigée chaque année en fonction de l’évolution du produit intérieur brut réel et suit l’indice suisse des prix à la consommation.[^248] Le Département fédéral des finances règle les modalités en accord avec le DETEC.[^249]
 
 <sup>2</sup> La participation de chaque canton est déterminée au prorata des prestations de trafic régional commandées aux entreprises ferroviaires (voyageurs-kilomètres et trains-kilomètres), selon la clé de répartition intercantonale.
 
 <sup>3</sup> Le Conseil fédéral règle les modalités par voie d’ordonnance, après avoir entendu les cantons.
 
-## Section 2 Financement de l’aménagement de l’infrastructure[^249]
+## Section 2 Financement de l’aménagement de l’infrastructure[^250]
 
-###### Art. 58[^250] Crédits d’engagement
+###### Art. 58[^251] Crédits d’engagement
 
 <sup>1</sup> L’Assemblée fédérale statue par arrêté fédéral sur les crédits d’engagement nécessaires à la réalisation des étapes d’aménagement visées à l’art. 48*c*.
 
@@ -1516,13 +1514,13 @@ Abrogé
 
 <sup>3</sup> Le Conseil fédéral fixe les mesures visées à l’al. 2.
 
-###### Art. 58a[^251] Formes de financement de l’aménagement
+###### Art. 58a[^252] Formes de financement de l’aménagement
 
 <sup>1</sup> La Confédération met à disposition par le fonds d’infrastructure ferroviaire les moyens alloués pour financer les mesures sous la forme de prêts sans intérêt, conditionnellement remboursables, et de contributions à fonds perdu.
 
 <sup>2</sup> Les conventions de mise en œuvre visées à l’art. 48*f* règlent les modalités.
 
-###### Art. 58b[^252] Financement de mesures supplémentaires ou de substitution par des tiers
+###### Art. 58b[^253] Financement de mesures supplémentaires ou de substitution par des tiers
 
 <sup>1</sup> Les tiers, en particulier les cantons, peuvent financer des mesures supplémentaires ou de substitution lorsqu’il est possible d’intégrer ces mesures dans le programme de développement stratégique.
 
@@ -1537,34 +1535,34 @@ Les tiers prennent en charge:
 
 <sup>4</sup> La Confédération passe des conventions avec les tiers et les entreprises ferroviaires. Ces conventions précisent les prestations, les coûts et les délais, l’octroi des moyens financiers ainsi que l’organisation.
 
-###### Art. 58c[^253] Financement préalable
+###### Art. 58c[^254] Financement préalable
 
 Les entreprises ferroviaires peuvent passer, avec les cantons concernés et avec des tiers, des conventions relatives au financement préalable des mesures dont la réalisation ou la planification a été décidée par l’Assemblée fédérale. Ces conventions sont soumises à l’approbation de l’OFT.
 
-###### Art. 58d[^254] Dispositions d’exécution
+###### Art. 58d[^255] Dispositions d’exécution
 
 Le DETEC édicte les dispositions d’exécution relatives au contrôle des prestations, des coûts, des finances et des échéances des mesures approuvées.
 
-###### Art. 58e[^255] Rapports
+###### Art. 58e[^256] Rapports
 
 Le Conseil fédéral présente annuellement à l’Assemblée fédérale un rapport sur le financement de l’aménagement de l’infrastructure ferroviaire portant notamment sur:
 
 - a. l’état d’avancement et la continuation des travaux;
 - b. les dépenses effectuées au titre des crédits d’engagement alloués.
 
-# Chapitre 7 Aide en cas de grandes catastrophes naturelles[^256]
+# Chapitre 7 Aide en cas de grandes catastrophes naturelles[^257]
 
-###### Art. 59[^257]
+###### Art. 59[^258]
 
 En cas de graves dommages causés par les forces naturelles, la Confédération peut accorder aux entreprises ferroviaires des aides financières pour la remise en état ou le remplacement d’installations endommagées ou démolies, ainsi que pour les travaux de déblaiement.
 
-###### Art. 60 et 61[^258]
+###### Art. 60 et 61[^259]
 
-###### Art. 61a[^259]
+###### Art. 61a[^260]
 
-# Chapitre 8[^260] Séparation du secteur des transports et du secteur de l’infrastructure
+# Chapitre 8[^261] Séparation du secteur des transports et du secteur de l’infrastructure
 
-###### Art. 62[^261] Délimitation de l’infrastructure
+###### Art. 62[^262] Délimitation de l’infrastructure
 
 <sup>1</sup>
 
@@ -1616,45 +1614,45 @@ L’exploitation et l’entretien des constructions, installations et équipemen
 
 Les infrastructures mentionnées à l’art. 62, al. 1 et 2, sont exonérées de l’impôt immobilier communal et cantonal.
 
-# Chapitre 9 Comptabilité[^262]
+# Chapitre 9 Comptabilité[^263]
 
-###### Art. 66[^263] Principes
+###### Art. 66[^264] Principes
 
-<sup>1</sup> Sous réserve des dispositions de la présente loi, la comptabilité des entreprises ferroviaires est régie par la section 7 de la loi du 20 mars 2009 sur le transport de voyageurs[^264].
+<sup>1</sup> Sous réserve des dispositions de la présente loi, la comptabilité des entreprises ferroviaires est régie par la section 7 de la loi du 20 mars 2009 sur le transport de voyageurs[^265].
 
 <sup>2</sup> L’entreprise ferroviaire sépare le secteur de l’infrastructure des autres activités dans le bilan et dans les comptes des immobilisations.
 
 <sup>3</sup> Elle établit un compte pour le secteur de l’infrastructure dans les comptes de résultat.
 
-###### Art. 67[^265] Utilisation des bénéfices et rémunération du capital propre
+###### Art. 67[^266] Utilisation des bénéfices et rémunération du capital propre
 
-La distribution des bénéfices et la rémunération du capital propre à la charge du compte de résultats du secteur de l’infrastructure ne sont pas autorisées. Le bénéfice doit être affecté intégralement à une réserve spéciale du secteur de l’infrastructure afin de couvrir de futurs découverts ou des dépenses extraordinaires.[^266]
+La distribution des bénéfices et la rémunération du capital propre à la charge du compte de résultats du secteur de l’infrastructure ne sont pas autorisées. Le bénéfice doit être affecté intégralement à une réserve spéciale du secteur de l’infrastructure afin de couvrir de futurs découverts ou des dépenses extraordinaires.[^267]
 
-###### Art. 68 et 69[^267]
+###### Art. 68 et 69[^268]
 
-###### Art. 70 à 72[^268]
+###### Art. 70 à 72[^269]
 
-###### Art. 73[^269]
+###### Art. 73[^270]
 
-###### Art. 74[^270]
+###### Art. 74[^271]
 
-# Chapitre 10 Droit d’achat des collectivités[^271]
+# Chapitre 10 Droit d’achat des collectivités[^272]
 
-###### Art. 75[^272] Droit d’achat dans l’intérêt national
+###### Art. 75[^273] Droit d’achat dans l’intérêt national
 
 <sup>1</sup> Si elle estime que l’intérêt national l’exige, la Confédération peut acquérir à sa valeur comptable l’infrastructure de l’entreprise ferroviaire titulaire d’une concession. Les prêts octroyés à l’entreprise par la Confédération sont déduits du prix d’achat.
 
 <sup>2</sup> Le droit d’achat selon l’al. 1 appartient aussi aux cantons et aux communes auxquels il est réservé en vertu de la concession. Si des cantons ou des communes ont acquis une infrastructure ferroviaire, la Confédération peut exiger qu’elle lui soit cédée aux conditions prévues par la présente loi.
 
-###### Art. 76 à 78[^273]
+###### Art. 76 à 78[^274]
 
-###### Art. 79[^274] Contestations
+###### Art. 79[^275] Contestations
 
 L’OFT statue sur les contestations relatives à la détermination du prix d’achat.
 
-# Chapitre 11[^275] Activités impliquant la sécurité dans le domaine ferroviaire
+# Chapitre 11[^276] Activités impliquant la sécurité dans le domaine ferroviaire
 
-###### Art. 80 Examen de la capacité d’exercer une fonction déterminante pour la sécurité[^276]
+###### Art. 80 Examen de la capacité d’exercer une fonction déterminante pour la sécurité[^277]
 
 Le Conseil fédéral peut prescrire que:
 
@@ -1662,30 +1660,30 @@ Le Conseil fédéral peut prescrire que:
 - b. les personnes en formation en vue de l’exercice d’une activité mentionnée à la let. a doivent être titulaires d’un permis délivré par l’OFT;
 - c. les personnes exerçant une activité mentionnée à la let. a ou en formation dans le but d’exercer une telle activité doivent répondre à des exigences personnelles et professionnelles déterminées; le Conseil fédéral peut prévoir aussi des examens psychologiques et médicaux destinés à déterminer si les exigences personnelles sont remplies.
 
-###### Art. 80a[^277] Vérification de l’aptitude
+###### Art. 80a[^278] Vérification de l’aptitude
 
 <sup>1</sup> S’il existe des doutes quant à l’aptitude d’une personne chargée d’activités déterminantes pour la sécurité dans le domaine ferroviaire, cette personne subit un examen d’aptitude, notamment suite à une communication d’un médecin selon laquelle ladite personne n’est pas apte, en raison d’une maladie physique ou mentale ou d’une infirmité, ou pour cause de dépendance, à exercer en toute sécurité une activité déterminante pour la sécurité.
 
 <sup>2</sup> Les médecins sont libérés du secret professionnel dans le cas des communications au sens de l’al. 1. Ils peuvent notifier celles-ci directement à l’OFT, à l’employeur ou à l’autorité de surveillance des médecins.
 
-###### Art. 81 Incapacité d’assurer le service[^278]
+###### Art. 81 Incapacité d’assurer le service[^279]
 
 Quiconque n’est pas en état de fournir l’effort physique et mental nécessaire parce qu’il est sous l’influence de l’alcool, de stupéfiants ou de médicaments ou pour toute autre raison, est inapte au service et ne peut pendant ce temps exercer aucune activité impliquant la sécurité dans le domaine ferroviaire.
 
-###### Art. 82 Constatation de l’incapacité d’assurer le service[^279]
+###### Art. 82 Constatation de l’incapacité d’assurer le service[^280]
 
 <sup>1</sup> Les personnes qui exercent une fonction déterminante pour la sécurité dans le domaine ferroviaire peuvent être soumises à un alcootest.
 
-<sup>2</sup> Lorsque la personne concernée donne des signes d’incapacité d’assurer le service et que ceux-ci ne s’expliquent pas ou seulement partiellement par l’influence de l’alcool, elle peut être soumise à d’autres tests préalables, notamment à des analyses d’urine, de salive, de sueur, de cheveux et d’ongles.[^280]
+<sup>2</sup> Lorsque la personne concernée donne des signes d’incapacité d’assurer le service et que ceux-ci ne s’expliquent pas ou seulement partiellement par l’influence de l’alcool, elle peut être soumise à d’autres tests préalables, notamment à des analyses d’urine, de salive, de sueur, de cheveux et d’ongles.[^281]
 
 <sup>3</sup>
 
 Il y a lieu d’ordonner une prise de sang dans les cas suivants:
 
-- a.[^281] des signes d’incapacité d’assurer le service sont apparents;
+- a.[^282] des signes d’incapacité d’assurer le service sont apparents;
 - b. la personne refuse de se soumettre à l’alcootest, s’y soustrait ou le fait échouer.
 
-<sup>4</sup> Lorsque des raisons majeures l’imposent, la prise de sang peut être effectuée contre la volonté de la personne soupçonnée d’incapacité d’assurer le service. D’autres moyens de preuves sont réservés.[^282]
+<sup>4</sup> Lorsque des raisons majeures l’imposent, la prise de sang peut être effectuée contre la volonté de la personne soupçonnée d’incapacité d’assurer le service. D’autres moyens de preuves sont réservés.[^283]
 
 ###### Art. 83 Retrait du permis
 
@@ -1693,7 +1691,7 @@ Il y a lieu d’ordonner une prise de sang dans les cas suivants:
 
 <sup>2</sup> Le permis confisqué doit être remis immédiatement à l’autorité qui l’a établi; celle-ci statue sans délai sur le retrait. Jusqu’à sa décision, la confiscation du permis a valeur de retrait.
 
-###### Art. 83a[^283] Communications aux autorités étrangères
+###### Art. 83a[^284] Communications aux autorités étrangères
 
 <sup>1</sup>
 
@@ -1720,17 +1718,17 @@ Ont compétence pour ordonner et exécuter les mesures visées aux art. 82 et 83
 
 Le Conseil fédéral:
 
-- a.[^284] détermine la concentration d’alcool dans le sang à partir de laquelle, indépendamment d’autres preuves et de la résistance individuelle à l’alcool, l’incapactié d’assurer le service aux termes de l’art. 81 est présumée (état d’ébriété) et la concentration à partir de laquelle elle est caractérisée;
-- b.[^285] peut déterminer la concentration d’autres substances diminuant la capacité d’assurer le service à partir de laquelle, indépendamment d’autres preuves et de la résistance individuelle, l’incapacité d’assurer le service aux termes de l’art. 81 est présumée;
-- c.[^286] édicte des dispositions sur les tests préalables (art. 82, al. 2), la procédure à suivre pour l’alcootest et la prise de sang, l’évaluation de ces tests et l’examen médical supplémentaire de la personne présumée incapable d’assurer le service;
-- d.[^287] peut prescrire que, pour constater une toxicodépendance diminuant la capacité d’assurer le service d’une personne, les prélèvements mentionnés à l’art. 82, al. 2 et 3, fassent l’objet d’une analyse;
+- a.[^285] détermine la concentration d’alcool dans le sang à partir de laquelle, indépendamment d’autres preuves et de la résistance individuelle à l’alcool, l’incapactié d’assurer le service aux termes de l’art. 81 est présumée (état d’ébriété) et la concentration à partir de laquelle elle est caractérisée;
+- b.[^286] peut déterminer la concentration d’autres substances diminuant la capacité d’assurer le service à partir de laquelle, indépendamment d’autres preuves et de la résistance individuelle, l’incapacité d’assurer le service aux termes de l’art. 81 est présumée;
+- c.[^287] édicte des dispositions sur les tests préalables (art. 82, al. 2), la procédure à suivre pour l’alcootest et la prise de sang, l’évaluation de ces tests et l’examen médical supplémentaire de la personne présumée incapable d’assurer le service;
+- d.[^288] peut prescrire que, pour constater une toxicodépendance diminuant la capacité d’assurer le service d’une personne, les prélèvements mentionnés à l’art. 82, al. 2 et 3, fassent l’objet d’une analyse;
 - e. détermine les exigences personnelles, techniques et organisationnelles auxquelles doivent satisfaire les personnes et les unités d’entreprise désignées à l’art. 84, let. a.
 
 <sup>2</sup> Il définit les activités déterminantes pour la sécurité dans le domaine ferroviaire.
 
-# Chapitre 12 Dispositions pénales et mesures administratives[^288]
+# Chapitre 12 Dispositions pénales et mesures administratives[^289]
 
-###### Art. 86[^289] Contraventions
+###### Art. 86[^290] Contraventions
 
 <sup>1</sup> Est puni d’une amende quiconque pénètre ou circule intentionnellement dans une zone d’exploitation ferroviaire sans autorisation ou la perturbe d’une quelconque manière.
 
@@ -1738,22 +1736,22 @@ Le Conseil fédéral:
 
 <sup>3</sup> Le Conseil fédéral peut déclarer punissables les infractions aux dispositions d’exécution ou aux prescriptions d’utilisation.
 
-###### Art. 86a[^290] Infractions aux dispositions sur la construction et l’exploitation
+###### Art. 86a[^291] Infractions aux dispositions sur la construction et l’exploitation
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^291]
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^292]
 
 - a. exécute ou fait exécuter un projet de construction sans l’approbation des plans prescrite par l’art. 18 ou au mépris des conditions, charges ou prescriptions résultant de ladite procédure;
-- b.[^292] met ou fait mettre en exploitation une installation ou un véhicule sans posséder l’autorisation d’exploiter requise par les art. 18*w*, 23*c* ou 23*d* ou sans respecter les conditions, les charges ou les prescriptions de l’autorisation d’exploiter;
+- b.[^293] met ou fait mettre en exploitation une installation ou un véhicule sans posséder l’autorisation d’exploiter requise par les art. 18*w*, 23*c* ou 23*d* ou sans respecter les conditions, les charges ou les prescriptions de l’autorisation d’exploiter;
 - c. contrevient à une concession octroyée sur la base de la présente loi;
-- d. et e.[^293] ...
+- d. et e.[^294] ...
 - f. enregistre, conserve, utilise ou publie des signaux vidéo en violation de l’art. 16*b*;
-- g.[^294] ...
+- g.[^295] ...
 
-<sup>2</sup> Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-amende au plus.[^295]
+<sup>2</sup> Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-amende au plus.[^296]
 
-###### Art. 87[^296] Exercice d’une activité déterminante pour la sécurité dans un état d’incapacité d’assurer le service[^297]
+###### Art. 87[^297] Exercice d’une activité déterminante pour la sécurité dans un état d’incapacité d’assurer le service[^298]
 
 <sup>1</sup> Quiconque exerce en état d’ébriété une activité déterminante pour la sécurité dans le domaine ferroviaire est puni d’une amende. La sanction est une peine privative de liberté de trois ans au plus ou une peine pécuniaire si la concentration d’alcool dans le sang est caractérisée.
 
@@ -1761,13 +1759,13 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 <sup>3</sup> Tout supérieur qui provoque intentionnellement un des actes visés aux al. 1 et 2 ou ne fait pas tout son possible pour l’empêcher est puni des mêmes peines.
 
-###### Art. 87a[^298] Entrave aux mesures de constatation de l’incapacité d’assurer le service[^299]
+###### Art. 87a[^299] Entrave aux mesures de constatation de l’incapacité d’assurer le service[^300]
 
 <sup>1</sup> Quiconque exerce une activité déterminante pour la sécurité dans le domaine ferroviaire et s’oppose ou se soustrait à une prise de sang, à un alcootest ou à tout autre examen préliminaire régi par le Conseil fédéral, ces mesures étant ordonnées ou devant l’être selon toute vraisemblance, ou s’oppose ou se soustrait à un examen médical supplémentaire, ou entrave l’une ou l’autre de ces mesures est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 <sup>2</sup> Tout supérieur qui provoque intentionnellement un des actes visés à l’al. 1 ou ne fait pas tout son possible pour l’empêcher est puni des mêmes peines.
 
-###### Art. 87b[^300] Exercice d’une activité déterminante pour la sécurité sans habilitation
+###### Art. 87b[^301] Exercice d’une activité déterminante pour la sécurité sans habilitation
 
 <sup>1</sup> Quiconque exerce intentionnellement une activité déterminante pour la sécurité dans le domaine ferroviaire, bien que les documents l’y habilitant lui aient été refusés ou retirés ou que ces documents aient été annulés, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire
 
@@ -1775,17 +1773,17 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 <sup>3</sup> Tout supérieur qui provoque intentionnellement un des actes visés à l’al. 1 ou ne fait pas tout son possible pour l’empêcher est puni des mêmes peines.
 
-###### Art. 88[^301] Poursuite d’office
+###### Art. 88[^302] Poursuite d’office
 
-Les actes punissables en vertu du code pénal[^302] sont poursuivis d’office lorsqu’ils sont commis contre des employés d’entreprises ferroviaires concessionnaires au sens de l’art. 5 dans l’exercice de leurs fonctions.
+Les actes punissables en vertu du code pénal[^303] sont poursuivis d’office lorsqu’ils sont commis contre des employés d’entreprises ferroviaires concessionnaires au sens de l’art. 5 dans l’exercice de leurs fonctions.
 
-###### Art. 88a[^303] Compétence
+###### Art. 88a[^304] Compétence
 
 <sup>1</sup> La poursuite des infractions aux dispositions du présent chapitre relève de la compétence des cantons.
 
-<sup>2</sup> ...[^304]
+<sup>2</sup> ...[^305]
 
-###### Art. 89[^305] Mesures administratives
+###### Art. 89[^306] Mesures administratives
 
 <sup>1</sup>
 
@@ -1796,47 +1794,47 @@ L’OFT peut retirer des autorisations, des permis ou des certificats provisoire
 
 <sup>2</sup> Il retire les autorisations, permis ou certificats lorsque les conditions légales de leur octroi ne sont plus remplies.
 
-<sup>3</sup> Les employés, les sous-traitants ou les membres des organes d’une entreprise ferroviaire concessionnaire au sens de l’art. 5 de la présente loi ou disposant d’une concession ou d’une autorisation au sens des art. 6 à 8 de la loi du 20 mars 2009 sur le transport de voyageurs[^306] qui, dans l’exercice de leurs fonctions, ont donné lieu à plusieurs reprises à des plaintes fondées doivent être relevés de ces fonctions lorsque l’OFT le requiert.
+<sup>3</sup> Les employés, les sous-traitants ou les membres des organes d’une entreprise ferroviaire concessionnaire au sens de l’art. 5 de la présente loi ou disposant d’une concession ou d’une autorisation au sens des art. 6 à 8 de la loi du 20 mars 2009 sur le transport de voyageurs[^307] qui, dans l’exercice de leurs fonctions, ont donné lieu à plusieurs reprises à des plaintes fondées doivent être relevés de ces fonctions lorsque l’OFT le requiert.
 
 <sup>4</sup> Les mesures visées aux al. 1 à 3 peuvent être prononcées indépendamment de l’ouverture et de l’issue d’une procédure pénale.
 
-###### Art. 89a[^307] Obligation d’annoncer[^308]
+###### Art. 89a[^308] Obligation d’annoncer[^309]
 
 Les autorités pénales et policières signalent aux autorités compétentes toutes les infractions qui pourraient entraîner une mesure mentionnée à l’art. 89.
 
-###### Art. 89b[^309] Décisions de la RailCom[^310]
+###### Art. 89b[^310] Décisions de la RailCom[^311]
 
 <sup>1</sup> Quiconque, intentionnellement, contrevient à une réglementation consensuelle, à une décision entrée en force de la RailCom ou à un arrêt d’une instance de recours est puni d’une amende de 100 000 francs au plus.
 
 <sup>2</sup> Quiconque, intentionnellement, contrevient à une décision de la RailCom concernant l’obligation de renseigner (art. 40*a*<sup>bis</sup>, al. 4) est puni d’une amende de 20 000 francs au plus.
 
-<sup>3</sup> La RailCom poursuit et juge les infractions au présent article. La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^311] est applicable.
+<sup>3</sup> La RailCom poursuit et juge les infractions au présent article. La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^312] est applicable.
 
-###### Art. 90[^312]
+###### Art. 90[^313]
 
-# Chapitre 13 Dispositions finales[^313]
+# Chapitre 13 Dispositions finales[^314]
 
-###### Art. 91 Validité des anciennes concessions[^314]
+###### Art. 91 Validité des anciennes concessions[^315]
 
 <sup>1</sup> Les dispositions des concessions, qui sont contraires à la présente loi, sont abrogées; il en est de même de celles qui concernent le système de traction, le nombre des voies et celui des trains à mettre en service par jour, les vitesses des trains, le transport des bagages à main et la réduction ou le relèvement des taxes suivant le bénéfice net.
 
 <sup>2</sup> Les dispositions des concessions, qui se rapportent au rachat, restent en vigueur jusqu’à l’expiration de la durée desdites concessions.
 
-<sup>3</sup> Sauf indication contraire de la concession octroyée avant 1999, cette dernière est valable jusqu’à sa date d’expiration aussi bien en ce qui concerne la construction et l’exploitation de l’infrastructure que pour le transport régulier de voyageurs au sens de l’art. 6 de la loi du 20 mars 2009 sur le transport de voyageurs[^315].[^316]
+<sup>3</sup> Sauf indication contraire de la concession octroyée avant 1999, cette dernière est valable jusqu’à sa date d’expiration aussi bien en ce qui concerne la construction et l’exploitation de l’infrastructure que pour le transport régulier de voyageurs au sens de l’art. 6 de la loi du 20 mars 2009 sur le transport de voyageurs[^316].[^317]
 
-<sup>4</sup> Les concessions d’infrastructure qui ont été octroyées avant l’entrée en vigueur de la présente disposition sont réputées présentant un intérêt public au sens de l’art. 6, al. 1, let. a, de la présente loi lorsqu’elles bénéficient d’indemnités versées au titre de l’infrastructure.[^317]
+<sup>4</sup> Les concessions d’infrastructure qui ont été octroyées avant l’entrée en vigueur de la présente disposition sont réputées présentant un intérêt public au sens de l’art. 6, al. 1, let. a, de la présente loi lorsqu’elles bénéficient d’indemnités versées au titre de l’infrastructure.[^318]
 
-###### Art. 92[^318]
+###### Art. 92[^319]
 
 ###### Art. 93 Liquidation forcée et concordat après l’annulation de la concession
 
-<sup>1</sup> Lorsque la concession est annulée en vertu de l’art. 8 de la présente loi, la liquidation forcée de l’entreprise ferroviaire a lieu d’après les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^319]. En revanche, les biens constitués en gage conformément à l’art. 9 de la loi fédérale du 25 septembre 1917 concernant la constitution de gages sur les entreprises de chemins de fer et de navigation et la liquidation forcée de ces entreprises[^320] sont réalisés et répartis selon les dispositions de cette loi. En outre, l’art. 15 de cette loi est applicable.[^321]
+<sup>1</sup> Lorsque la concession est annulée en vertu de l’art. 8 de la présente loi, la liquidation forcée de l’entreprise ferroviaire a lieu d’après les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^320]. En revanche, les biens constitués en gage conformément à l’art. 9 de la loi fédérale du 25 septembre 1917 concernant la constitution de gages sur les entreprises de chemins de fer et de navigation et la liquidation forcée de ces entreprises[^321] sont réalisés et répartis selon les dispositions de cette loi. En outre, l’art. 15 de cette loi est applicable.[^322]
 
 <sup>2</sup> Il en est de même pour le concordat. Est applicable l’art. 52, ch. 1 et 3 à 7, de la loi fédérale du 25 septembre 1917 concernant la constitution de gages sur les entreprises de chemins de fer et de navigation et la liquidation forcée de ces entreprises.
 
-###### Art. 94[^322]
+###### Art. 94[^323]
 
-###### Art. 95[^323] Application de la législation ferroviaire à d’autres entreprises
+###### Art. 95[^324] Application de la législation ferroviaire à d’autres entreprises
 
 S’il apparaît opportun d’unifier le droit applicable aux différentes entreprises de transport, le Conseil fédéral est autorisé à étendre l’application des dispositions de la présente loi ou d’autres lois relatives aux chemins de fer à des services de transport exploités en complément ou en remplacement du chemin de fer, par celui-ci ou par d’autres entreprises.
 
@@ -1846,71 +1844,71 @@ S’il apparaît opportun d’unifier le droit applicable aux différentes entre
 
 Sont abrogées toutes les dispositions qui sont contraires à la présente loi, notamment:
 
-- 1. La loi fédérale du 23 décembre 1872 concernant l’établissement et l’exploitation des chemins de fer sur le territoire de la Confédération suisse[^324].
-- 2. La loi fédérale du 28 juin 1889 concernant les caisses de secours des compagnies de chemins de fer et de bateaux à vapeur[^325].
-- 3. La loi fédérale du 28 juin 1895 concernant le droit de vote des actionnaires des compagnies de chemins de fer et la participation de l’État à l’administration de ces dernières[^326].
-- 4. La loi fédérale du 27 mars 1896 sur la comptabilité des chemins de fer[^327].
-- 5. La loi fédérale du 21 décembre 1899 concernant l’établissement et l’exploitation des chemins de fer secondaires[^328], sous réserve de l’art. 92 de la présente loi.
-- 6. La loi fédérale du 18 juin 1914 concernant les émoluments à payer pour les concessions d’entreprises de transport[^329].
-- 7. L’art. 111, let. c à e de la loi fédérale d’organisation judiciaire du 16 décembre 1943[^330].
-- 8. L’art. 9 et la dernière phrase de l’art. 11 de la loi fédérale du 18 février 1878 concernant la police des chemins de fer[^331].
-- 9. L’art. 17, al. 1, de la loi fédérale du 29 mars 1950 sur les entreprises de trolleybus[^332].
-- 10. L’arrêté fédéral du 23 décembre 1904 donnant pouvoir au Conseil fédéral d’autoriser les modifications du système d’exploitation des chemins de fer[^333].
-- 11. L’arrêté fédéral du 14 décembre 1921 concernant le calcul du produit net des chemins de fer privés[^334], sous réserve de l’art. 92 de la présente loi.
-- 12. L’arrêté fédéral du 21 juin 1907 appliquant aux entreprises de navigation concédées la législation fédérale en matière d’expropriation pour cause d’utilité publique[^335].
+- 1. La loi fédérale du 23 décembre 1872 concernant l’établissement et l’exploitation des chemins de fer sur le territoire de la Confédération suisse[^325].
+- 2. La loi fédérale du 28 juin 1889 concernant les caisses de secours des compagnies de chemins de fer et de bateaux à vapeur[^326].
+- 3. La loi fédérale du 28 juin 1895 concernant le droit de vote des actionnaires des compagnies de chemins de fer et la participation de l’État à l’administration de ces dernières[^327].
+- 4. La loi fédérale du 27 mars 1896 sur la comptabilité des chemins de fer[^328].
+- 5. La loi fédérale du 21 décembre 1899 concernant l’établissement et l’exploitation des chemins de fer secondaires[^329], sous réserve de l’art. 92 de la présente loi.
+- 6. La loi fédérale du 18 juin 1914 concernant les émoluments à payer pour les concessions d’entreprises de transport[^330].
+- 7. L’art. 111, let. c à e de la loi fédérale d’organisation judiciaire du 16 décembre 1943[^331].
+- 8. L’art. 9 et la dernière phrase de l’art. 11 de la loi fédérale du 18 février 1878 concernant la police des chemins de fer[^332].
+- 9. L’art. 17, al. 1, de la loi fédérale du 29 mars 1950 sur les entreprises de trolleybus[^333].
+- 10. L’arrêté fédéral du 23 décembre 1904 donnant pouvoir au Conseil fédéral d’autoriser les modifications du système d’exploitation des chemins de fer[^334].
+- 11. L’arrêté fédéral du 14 décembre 1921 concernant le calcul du produit net des chemins de fer privés[^335], sous réserve de l’art. 92 de la présente loi.
+- 12. L’arrêté fédéral du 21 juin 1907 appliquant aux entreprises de navigation concédées la législation fédérale en matière d’expropriation pour cause d’utilité publique[^336].
 
 <sup>2</sup>
 
 Sont abrogés les actes législatifs suivants, sous réserve des droits et créances qui en découlent pour la Confédération, les cantons, les communes et les particuliers:
 
-- 13. La loi fédérale du 2 octobre 1919[^336] concernant l’appui financier à accorder aux chemins de fer et entreprises de navigation privés désireux d’introduire la traction électrique.
-- 14. La loi fédérale du 6 avril 1939[^337] sur l’aide aux entreprises privées de chemins de fer et de navigation.
-- 15. La loi fédérale du 21 décembre 1949[^338] complétant la loi sur l’aide aux entreprises privées de chemins de fer et de navigation.
-- 16. L’arrêté fédéral du 18 juin 1907[^339] accordant une subvention de cinq millions de francs au canton des Grisons pour la construction de lignes de chemin de fer de Bevers à Schuls et d’Ilanz à Disentis.
-- 17. L’arrêté fédéral du 18 décembre 1918 concernant le secours aux entreprises de transport en souffrance[^340].
-- 18. L’arrêté fédéral du 22 octobre 1937 instituant une aide en faveur des entreprises privées de chemin de fer et de navigation dont l’exploitation est compromise par la crise[^341].
+- 13. La loi fédérale du 2 octobre 1919[^337] concernant l’appui financier à accorder aux chemins de fer et entreprises de navigation privés désireux d’introduire la traction électrique.
+- 14. La loi fédérale du 6 avril 1939[^338] sur l’aide aux entreprises privées de chemins de fer et de navigation.
+- 15. La loi fédérale du 21 décembre 1949[^339] complétant la loi sur l’aide aux entreprises privées de chemins de fer et de navigation.
+- 16. L’arrêté fédéral du 18 juin 1907[^340] accordant une subvention de cinq millions de francs au canton des Grisons pour la construction de lignes de chemin de fer de Bevers à Schuls et d’Ilanz à Disentis.
+- 17. L’arrêté fédéral du 18 décembre 1918 concernant le secours aux entreprises de transport en souffrance[^341].
+- 18. L’arrêté fédéral du 22 octobre 1937 instituant une aide en faveur des entreprises privées de chemin de fer et de navigation dont l’exploitation est compromise par la crise[^342].
 
-<sup>3</sup> ...[^342]
+<sup>3</sup> ...[^343]
 
-###### Art. 96a[^343] Disposition transitoire relative à la modification du 17 mars 2017
+###### Art. 96a[^344] Disposition transitoire relative à la modification du 17 mars 2017
 
 Jusqu’à fin 2018, l’apport des cantons au fonds d’infrastructure ferroviaire est de 500 millions de francs par an.
 
 ###### Art. 97 Entrée en vigueur et exécution
 
-Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi et arrête les prescriptions d’exécution. Les cantons édictent les dispositions d’exécution requises pour les tâches que la loi leur attribue.[^344]
+Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi et arrête les prescriptions d’exécution. Les cantons édictent les dispositions d’exécution requises pour les tâches que la loi leur attribue.[^345]
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1958[^345]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1958[^346]
 
-# Dispositions transitoires de la modification du 24 mars 1995[^346]
+# Dispositions transitoires de la modification du 24 mars 1995[^347]
 
-# Dispositions finales de la modification du 20 mars 1998[^347]
+# Dispositions finales de la modification du 20 mars 1998[^348]
 
-# Dispositions finales de la modification du 18 juin 1999[^348]
+# Dispositions finales de la modification du 18 juin 1999[^349]
 
-<sup>1</sup> L’arrêté fédéral du 21 juin 1991 sur la procédure d’approbation des plans pour les grands projets de chemin de fer[^349] est abrogé.
+<sup>1</sup> L’arrêté fédéral du 21 juin 1991 sur la procédure d’approbation des plans pour les grands projets de chemin de fer[^350] est abrogé.
 
 <sup>2</sup> Les demandes d’approbation des plans en cours d’examen lors de l’entrée en vigueur de la présente modification sont régies par les nouvelles règles de procédure.
 
 <sup>3</sup> Les recours pendants sont régis par les anciennes règles de procédure.
 
-# Disposition transitoire de la modification du 20 mars 2009[^350]
+# Disposition transitoire de la modification du 20 mars 2009[^351]
 
-L’infrastructure ferroviaire des CFF à la date de l’entrée en vigueur du ch. 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2[^351] (révision des actes normatifs relatifs aux transports publics) est soumise au régime de la concession jusqu’au 31 décembre 2020. Toutes les modifications et tous les renouvellements sont régis par les dispositions de la présente loi.
+L’infrastructure ferroviaire des CFF à la date de l’entrée en vigueur du ch. 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2[^352] (révision des actes normatifs relatifs aux transports publics) est soumise au régime de la concession jusqu’au 31 décembre 2020. Toutes les modifications et tous les renouvellements sont régis par les dispositions de la présente loi.
 
-# Disposition transitoire relative à la modification du 16 mars 2012[^352]
+# Disposition transitoire relative à la modification du 16 mars 2012[^353]
 
 Le Conseil fédéral fixe la date jusqu’à laquelle une entreprise peut prouver qu’un sous-système au sens de l’art. 23*c* répond aux exigences essentielles d’une autre manière que par des attestations de conformité délivrées par des services d’évaluation de la conformité.
 
-# Dispositions transitoires de la modification du 28 septembre 2018[^353]
+# Dispositions transitoires de la modification du 28 septembre 2018[^354]
 
 <sup>1</sup> Le Conseil fédéral fixe la date à laquelle le service d’attribution des sillons acquiert une personnalité juridique propre. Il définit les droits, les obligations et les valeurs qui sont confiés au service d’attribution des sillons et approuve l’inventaire afférent. Il fixe la date de l’entrée en vigueur des effets juridiques et approuve le bilan d’ouverture.
 
-<sup>2</sup> Le service d’attribution des sillons peut convenir avec le service précédemment chargé de l’attribution des sillons de la reprise du patrimoine de celui-ci. Le transfert et les inscriptions nécessaires dans les registres ne sont ni imposables ni soumis à émolument; les dispositions de la loi du 3 octobre 2003 sur la fusion[^354] sont applicables dans la mesure où elles concernent le transfert de patrimoine.
+<sup>2</sup> Le service d’attribution des sillons peut convenir avec le service précédemment chargé de l’attribution des sillons de la reprise du patrimoine de celui-ci. Le transfert et les inscriptions nécessaires dans les registres ne sont ni imposables ni soumis à émolument; les dispositions de la loi du 3 octobre 2003 sur la fusion[^355] sont applicables dans la mesure où elles concernent le transfert de patrimoine.
 
 <sup>3</sup> L’AFF peut accorder au service d’attribution des sillons des prêts conformément à l’art. 9*r*, al. 2, en vue de sa mise en place.
 
-<sup>4</sup> Les personnes dont les rapports de travail sont transférés conformément à l’art. 333 du code des obligations[^355] du service précédemment chargé de l’attribution des sillons au service d’attribution des sillons reçoivent des contrats de travail de droit public. Elles ne peuvent faire valoir aucun droit au maintien d’une fonction ou au maintien dans une unité organisationnelle. Elles ne peuvent pas être soumises à une période d’essai.
+<sup>4</sup> Les personnes dont les rapports de travail sont transférés conformément à l’art. 333 du code des obligations[^356] du service précédemment chargé de l’attribution des sillons au service d’attribution des sillons reçoivent des contrats de travail de droit public. Elles ne peuvent faire valoir aucun droit au maintien d’une fonction ou au maintien dans une unité organisationnelle. Elles ne peuvent pas être soumises à une période d’essai.
 
 <sup>5</sup> Le service d’attribution des sillons est l’employeur compétent pour les bénéficiaires de rentes qui satisfont aux conditions suivantes:
 
@@ -1989,17 +1987,17 @@ Annexe
 [^62]: Abrogé par le ch. I de la LF du 18 juin 1993, avec effet au 1er janv. 1994 (RO 1993 3199; FF 1993 I 757).
 [^63]: Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
 [^64]: RS 152.3
-[^65]: Introduit par l’annexe à la LF du 1er oct. 2010 (RO 2011 1119; FF 2009 4405). Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^66]: Nouvelle teneur selon l’annexe à la LF du 1er oct. 2010, en vigueur depuis le 1er nov. 2011 (RO 2011 1119; FF 2009 4405).
-[^67]: Introduit par l’annexe à la LF du 1er oct. 2010 (RO 2011 1119; FF 2009 4405). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^65]: Introduit par l’annexe de la LF du 1er oct. 2010 (RO 2011 1119; FF 2009 4405). Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^66]: Nouvelle teneur selon l’annexe de la LF du 1er oct. 2010, en vigueur depuis le 1er nov. 2011 (RO 2011 1119; FF 2009 4405).
+[^67]: Introduit par l’annexe de la LF du 1er oct. 2010 (RO 2011 1119; FF 2009 4405). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
 [^68]: RS 172.010
 [^69]: RS 748.0
-[^70]: Introduit par l’annexe à la LF du 1er oct. 2010 (RO 2011 1119; FF 2009 4405). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^70]: Introduit par l’annexe de la LF du 1er oct. 2010 (RO 2011 1119; FF 2009 4405). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
 [^71]: RS 172.021
-[^72]: Introduit par l’annexe à la LF du 1er oct. 2010 (RO 2011 1119; FF 2009 4405). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^72]: Introduit par l’annexe de la LF du 1er oct. 2010 (RO 2011 1119; FF 2009 4405). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
 [^73]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 [^74]: Phrase introduite par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-[^75]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^75]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2 (RO 2009 5597; FF 2005 2269, 2007 2517). Nouvelle teneur selon l’annexe 1 ch. II 61 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^76]: RS 235.1
 [^77]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 [^78]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
@@ -2107,176 +2105,177 @@ Annexe
 [^180]: RS 742.140
 [^181]: RS 172.056.1
 [^182]: RS 235.1
-[^183]: Introduit par le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1889; FF 2016 8399).
-[^184]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^185]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
-[^186]: Abrogé par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^187]: Introduit par l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1845; FF 2014 3687).
-[^188]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^189]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^190]: Introduit par l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^191]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, (RO 2009 5597; FF 2005 2269, 2007 2517). Nouvelle teneur selon le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-[^192]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
-[^193]: Abrogé par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, avec effet au 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-[^194]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^195]: Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^196]: Nouvelle teneur selon le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-[^197]: Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^198]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^199]: Introduit par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2 (RO 2012 5619; FF 2011 857). Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^200]: Introduit par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853). Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^201]: RS 172.010
-[^202]: Introduit par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2 (RO 2012 5619; FF 2011 857). Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^203]: RS 172.220.1
-[^204]: Introduit par l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises (RO 2016 1845; FF 2014 3687). Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020, excepté l’al. 1, let. f, en vigueur à partir du 1er janv. 2021 (RO 2020 1889; FF 2016 8399).
-[^205]: RS 251
-[^206]: Introduit par l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises (RO 2016 1845; FF 2014 3687). Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^183]: Nouvelle teneur selon l’annexe 1 ch. II 61 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^184]: Introduit par le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1889; FF 2016 8399).
+[^185]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^186]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
+[^187]: Abrogé par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^188]: Introduit par l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1845; FF 2014 3687).
+[^189]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^190]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^191]: Introduit par l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^192]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, (RO 2009 5597; FF 2005 2269, 2007 2517). Nouvelle teneur selon le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^193]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
+[^194]: Abrogé par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, avec effet au 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^195]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^196]: Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^197]: Nouvelle teneur selon le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^198]: Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^199]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^200]: Introduit par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2 (RO 2012 5619; FF 2011 857). Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^201]: Introduit par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853). Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^202]: RS 172.010
+[^203]: Introduit par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2 (RO 2012 5619; FF 2011 857). Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^204]: RS 172.220.1
+[^205]: Introduit par l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises (RO 2016 1845; FF 2014 3687). Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020, excepté l’al. 1, let. f, en vigueur à partir du 1er janv. 2021 (RO 2020 1889; FF 2016 8399).
+[^206]: RS 251
 [^207]: Introduit par l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises (RO 2016 1845; FF 2014 3687). Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^208]: RS 172.021
-[^209]: RS 173.32
-[^210]: RS 273
-[^211]: Introduit par l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises (RO 2016 1845; FF 2014 3687). Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^212]: Introduit par le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^208]: Introduit par l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises (RO 2016 1845; FF 2014 3687). Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^209]: RS 172.021
+[^210]: RS 173.32
+[^211]: RS 273
+[^212]: Introduit par l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises (RO 2016 1845; FF 2014 3687). Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
 [^213]: Introduit par le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^214]: Introduit par le ch. I 1 de la LF du 19 déc. 2008 sur les mod. du droit des transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973; FF 2007 4147).
-[^215]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^214]: Introduit par le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^215]: Introduit par le ch. I 1 de la LF du 19 déc. 2008 sur les mod. du droit des transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973; FF 2007 4147).
 [^216]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^217]: RS 745.1
-[^218]: Nouvelle teneur selon l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1845; FF 2014 3687).
-[^219]: RS 220
-[^220]: RS 742.41
-[^221]: Nouvelle teneur selon l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1845; FF 2014 3687).
-[^222]: RS 220
-[^223]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^217]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^218]: RS 745.1
+[^219]: Nouvelle teneur selon l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1845; FF 2014 3687).
+[^220]: RS 220
+[^221]: RS 742.41
+[^222]: Nouvelle teneur selon l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1845; FF 2014 3687).
+[^223]: RS 220
 [^224]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 [^225]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^226]: Abrogé par l’art. 53 ch. 4 de la LF du 4 oct. 1985 sur les transports publics, avec effet au 1er janv. 1987 (RO 1986 1974; FF 1983 II 187).
-[^227]: Abrogé par le ch. I de la LF du 20 mars 1998, avec effet au 1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
-[^228]: Abrogé par l’annexe ch. 15 de la LF du 18 mars 2005 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1411; FF 2004 517).
-[^229]: Nouvelle teneur selon l’annexe ch. 75 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^230]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
-[^231]: Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-[^232]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^233]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
-[^234]: Nouvelle teneur selon le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
-[^235]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^236]: Nouvelle teneur selon le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
-[^237]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
+[^226]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^227]: Abrogé par l’art. 53 ch. 4 de la LF du 4 oct. 1985 sur les transports publics, avec effet au 1er janv. 1987 (RO 1986 1974; FF 1983 II 187).
+[^228]: Abrogé par le ch. I de la LF du 20 mars 1998, avec effet au 1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
+[^229]: Abrogé par l’annexe ch. 15 de la LF du 18 mars 2005 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1411; FF 2004 517).
+[^230]: Nouvelle teneur selon l’annexe ch. 75 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^231]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
+[^232]: Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
+[^233]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^234]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
+[^235]: Nouvelle teneur selon le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
+[^236]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^237]: Nouvelle teneur selon le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
 [^238]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
-[^239]: RS 742.140
-[^240]: Nouvelle teneur selon le ch. I 3 de la LF du 19 juin 2015 sur le programme de consolidation et de réexamen des tâches 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 4747; FF 2013 757, 2014 8171).
-[^241]: Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^239]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
+[^240]: RS 742.140
+[^241]: Nouvelle teneur selon le ch. I 3 de la LF du 19 juin 2015 sur le programme de consolidation et de réexamen des tâches 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 4747; FF 2013 757, 2014 8171).
 [^242]: Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^243]: Abrogé par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^244]: Abrogé par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, avec effet au 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-[^245]: Abrogé par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, avec effet au 1er janv. 2016 (RO 2015 651; FF 2012 1371).
-[^246]: Nouvelle teneur selon le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
-[^247]: Nouvelle teneur de la phrase selon le ch. I 6 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
-[^248]: Introduit par le ch. I 6 de la LF du 17 mars 2017 sur le programme de stabilisation 2017‑2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
-[^249]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
-[^250]: Nouvelle teneur selon le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
-[^251]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
+[^243]: Nouvelle teneur selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^244]: Abrogé par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^245]: Abrogé par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, avec effet au 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^246]: Abrogé par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, avec effet au 1er janv. 2016 (RO 2015 651; FF 2012 1371).
+[^247]: Nouvelle teneur selon le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
+[^248]: Nouvelle teneur de la phrase selon le ch. I 6 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, en vigueur depuis le 1er janv. 2022 (RO 2021 654; FF 2020 6767).
+[^249]: Introduit par le ch. I 6 de la LF du 17 mars 2017 sur le programme de stabilisation 2017‑2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+[^250]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
+[^251]: Nouvelle teneur selon le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
 [^252]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
 [^253]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
 [^254]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
 [^255]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
-[^256]: Anciennement avant l’art. 56. Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^257]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^258]: Abrogés par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^259]: Anciennement art. 60a. Introduit par l’annexe ch. 16 de la LF du 5 oct. 1990 sur les subventions (RO 1991 857; FF 1987 I 369). Abrogé par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^260]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^261]: Nouvelle teneur selon l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1845; FF 2014 3687).
-[^262]: Anciennement avant l’art. 63. Nouvelle teneur le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^263]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^264]: RS 745.1
-[^265]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^266]: Nouvelle teneur de la phrase selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^267]: Abrogés par le ch. I de la LF du 24 mars 1995, avec effet au 1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-[^268]: Abrogés par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^269]: Abrogé par le ch. I de la LF du 24 mars 1995, avec effet au 1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-[^270]: Abrogé par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^271]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^256]: Introduit par le ch. II 3 de la LF du 21 juin 2013 sur le financement et l’aménagement de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2016 (RO 2015 651; FF 2012 1371).
+[^257]: Anciennement avant l’art. 56. Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^258]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^259]: Abrogés par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^260]: Anciennement art. 60a. Introduit par l’annexe ch. 16 de la LF du 5 oct. 1990 sur les subventions (RO 1991 857; FF 1987 I 369). Abrogé par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^261]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^262]: Nouvelle teneur selon l’annexe ch. II 3 de la L du 25 sept. 2015 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1845; FF 2014 3687).
+[^263]: Anciennement avant l’art. 63. Nouvelle teneur le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^264]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^265]: RS 745.1
+[^266]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^267]: Nouvelle teneur de la phrase selon le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
+[^268]: Abrogés par le ch. I de la LF du 24 mars 1995, avec effet au 1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
+[^269]: Abrogés par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^270]: Abrogé par le ch. I de la LF du 24 mars 1995, avec effet au 1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
+[^271]: Abrogé par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 [^272]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^273]: Abrogés par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^274]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 3 fév. 1993 sur les autorités dont les décisions peuvent être déférées au TF ou au Tribunal fédéral des assurances, en vigueur depuis le 1er janv. 1994 (RO 1993 901).
-[^275]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^276]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^277]: Introduit par le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
-[^278]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^273]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^274]: Abrogés par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^275]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 3 fév. 1993 sur les autorités dont les décisions peuvent être déférées au TF ou au Tribunal fédéral des assurances, en vigueur depuis le 1er janv. 1994 (RO 1993 901).
+[^276]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^277]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^278]: Introduit par le ch. I 3 de la LF du 28 sept. 2018 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er juil. 2020 (RO 2020 1889; FF 2016 8399).
 [^279]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
 [^280]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
 [^281]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
 [^282]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^283]: Introduit par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-[^284]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^283]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^284]: Introduit par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
 [^285]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
 [^286]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
 [^287]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^288]: Anciennement avant l’art. 88. Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^289]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^290]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^291]: Nouvelle teneur selon le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-[^292]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^293]: Abrogées par l’annexe ch. 2 de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^294]: Introduite par l’annexe à la LF du 1er oct. 2010 (RO 2011 1119; FF 2009 4405). Abrogée par l’annexe ch. 2 de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^295]: Introduit par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-[^296]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^297]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^298]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^299]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^300]: Introduit par l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^301]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^302]: RS 311.0
-[^303]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^304]: Abrogé par l’annexe ch. 2 de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^305]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^306]: RS 745.1
-[^307]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^308]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^309]: Introduit par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-[^310]: La désignation de l’unité administrative a été adaptée au 1er juil. 2020 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
-[^311]: RS 313.0
-[^312]: Abrogé par le ch. I de la LF du 20 mars 1998, avec effet au 1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
-[^313]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^288]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^289]: Anciennement avant l’art. 88. Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^290]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^291]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^292]: Nouvelle teneur selon le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^293]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^294]: Abrogées par l’annexe ch. 2 de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^295]: Introduite par l’annexe de la LF du 1er oct. 2010 (RO 2011 1119; FF 2009 4405). Abrogée par l’annexe ch. 2 de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^296]: Introduit par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^297]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^298]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^299]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^300]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^301]: Introduit par l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^302]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^303]: RS 311.0
+[^304]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^305]: Abrogé par l’annexe ch. 2 de la LF du 26 sept. 2014, avec effet au 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^306]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^307]: RS 745.1
+[^308]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^309]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^310]: Introduit par le ch. I 4 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^311]: La désignation de l’unité administrative a été adaptée au 1er juil. 2020 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^312]: RS 313.0
+[^313]: Abrogé par le ch. I de la LF du 20 mars 1998, avec effet au 1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
 [^314]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^315]: RS 745.1
-[^316]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^315]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^316]: RS 745.1
 [^317]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^318]: Abrogé par le ch. I de la LF du 20 mars 1998, avec effet au 1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
-[^319]: RS 281.1
-[^320]: RS 742.211
-[^321]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^322]: Abrogé par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^323]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^324]: [RS 7 3; RO 1949 I 569 art. 55 let. b]
-[^325]: [RS 8 597]
-[^326]: [RS 7 219]
-[^327]: [RS 7 222]
-[^328]: [RS 7 118; RO 1949 500 art. 55 let. c 1997 2465 appendice ch. 17. RO 1998 2835 ch. II al. 1]
-[^329]: [RS 7 987]
-[^330]: [RS 3 521]
-[^331]: [RS 7 27; RO 1958 341 art. 96 al. 1 ch. 8 et al. 3, 1986 1974 art. 53 ch. 5, 2010 1881 annexe 1 ch. II 23. RO 2011 3961 art. 11 al. 1]
-[^332]: RS 744.21
-[^333]: [RS 7 31]
-[^334]: [RS 7 236; RO 1958 341 art. 96 al. 1 ch. 11. RO 2003 210 ch. I 13]
-[^335]: [RS 7 393]
-[^336]: [RS 7 243]
-[^337]: [RS 7 248; RO 1950 I 367 art. 1 et 2]
-[^338]: [RO 1950 I 367]
-[^339]: [RS 7 242]
-[^340]: [RS 7 246]
-[^341]: [RS 7 247]
-[^342]: La mod. peut être consultée au RO 1958 341.
-[^343]: Introduit par le ch. I 6 de la LF du 17 mars 2017 sur le programme de stabilisation 2017‑2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
-[^344]: Phrase introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
-[^345]: ACF du 24 juin 1958
-[^346]: RO 1995 3680; FF 1994 I 485. Abrogées par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^347]: RO 1998 2835; FF 1997 I 853 Abrogées par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
-[^348]: RO 1999 3071; FF 1998 2221
-[^349]: [RO 1991 1319]
-[^350]: RO 2009 5597; FF 2005 2269, 2007 2517
-[^351]: RO 2009 5597
-[^352]: RO 2012 5619, 2013 1603; FF 2011 857
-[^353]: RO 2020 1889; FF 2016 8399
-[^354]: RS 221.301
-[^355]: RS 220
+[^318]: Introduit par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^319]: Abrogé par le ch. I de la LF du 20 mars 1998, avec effet au 1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
+[^320]: RS 281.1
+[^321]: RS 742.211
+[^322]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^323]: Abrogé par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^324]: Nouvelle teneur selon le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+[^325]: [RS 7 3; RO 1949 I 569 art. 55 let. b]
+[^326]: [RS 8 597]
+[^327]: [RS 7 219]
+[^328]: [RS 7 222]
+[^329]: [RS 7 118; RO 1949 500 art. 55 let. c 1997 2465 appendice ch. 17. RO 1998 2835 ch. II al. 1]
+[^330]: [RS 7 987]
+[^331]: [RS 3 521]
+[^332]: [RS 7 27; RO 1958 341 art. 96 al. 1 ch. 8 et al. 3, 1986 1974 art. 53 ch. 5, 2010 1881 annexe 1 ch. II 23. RO 2011 3961 art. 11 al. 1]
+[^333]: RS 744.21
+[^334]: [RS 7 31]
+[^335]: [RS 7 236; RO 1958 341 art. 96 al. 1 ch. 11. RO 2003 210 ch. I 13]
+[^336]: [RS 7 393]
+[^337]: [RS 7 243]
+[^338]: [RS 7 248; RO 1950 I 367 art. 1 et 2]
+[^339]: [RO 1950 I 367]
+[^340]: [RS 7 242]
+[^341]: [RS 7 246]
+[^342]: [RS 7 247]
+[^343]: La mod. peut être consultée au RO 1958 341.
+[^344]: Introduit par le ch. I 6 de la LF du 17 mars 2017 sur le programme de stabilisation 2017‑2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+[^345]: Phrase introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
+[^346]: ACF du 24 juin 1958
+[^347]: RO 1995 3680; FF 1994 I 485. Abrogées par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269; 2007 2517).
+[^348]: RO 1998 2835; FF 1997 I 853 Abrogées par le ch. II 13 de la LF du 20 mars 2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269; 2007 2517).
+[^349]: RO 1999 3071; FF 1998 2221
+[^350]: [RO 1991 1319]
+[^351]: RO 2009 5597; FF 2005 2269; 2007 2517
+[^352]: RO 2009 5597
+[^353]: RO 2012 5619; 2013 1603; FF 2011 857
+[^354]: RO 2020 1889; FF 2016 8399
+[^355]: RS 221.301
+[^356]: RS 220
