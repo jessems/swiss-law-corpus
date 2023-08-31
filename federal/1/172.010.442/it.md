@@ -5,20 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/160"
 title: "Ordinanza del 22 febbraio 2012 sul trattamento di dati personali e di dati di persone giuridiche derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione (OTUIC)"
 short: "OTUIC"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/160/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2012-160-20210101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/160/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2012-160-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
 172.010.442
 
-Ordinanza<br>sul trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione
+Ordinanza<br>sul trattamento di dati personali e di dati di persone giuridiche derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione
 
-del 22 febbraio 2012 (Stato 1° gennaio 2021)
+(OTUIC)[^1]
+
+del 22 febbraio 2012 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 57*q* capoverso 1 della legge del 21 marzo 1997[^1]<br>sull’organizzazione del Governo e dell’Amministrazione (LOGA),
+visto l’articolo 57*q* capoverso 1 della legge del 21 marzo 1997[^2]<br>sull’organizzazione del Governo e dell’Amministrazione (LOGA),
 
 ordina:
 
@@ -28,8 +30,8 @@ ordina:
 
 Ai sensi della presente ordinanza s’intende per:
 
-- a. *dati amministrati:* dati personali che sono registrati e regolarmente utilizzati, analizzati o volontariamente eliminati nell’ambito dell’utilizzazione dell’infrastruttura elettronica della Confederazione;
-- b. *dati non amministrati:*dati personali che sono registrati, ma non utilizzati, analizzati o volontariamente eliminati, o per lo meno non regolarmente, nell’ambito dell’utilizzazione dell’infrastruttura elettronica della Confederazione;
+- a.[^3] *dati amministrati:* dati personali e dati di persone giuridiche che sono registrati e regolarmente utilizzati, analizzati o volontariamente eliminati nell’ambito dell’utilizzazione dell’infrastruttura elettronica della Confederazione;
+- b.[^4] *dati non amministrati:* dati personali e dati di persone giuridiche che sono registrati, ma non utilizzati, analizzati o volontariamente eliminati, o per lo meno non regolarmente, nell’ambito dell’utilizzazione dell’infrastruttura elettronica della Confederazione;
 - c. *gestore:*servizio incaricato della gestione tecnica dell’infrastruttura elettronica della Confederazione.
 
 # Sezione 2: Diritto d’accesso, conservazione e distruzione
@@ -45,9 +47,9 @@ Hanno accesso ai dati amministrati soltanto:
 
 <sup>2</sup> Ha accesso ai dati non amministrati soltanto l’organo federale che utilizza gli apparecchi su cui sono registrati tali dati.
 
-###### Art. 3 Conservazione sicura[^2]
+###### Art. 3 Conservazione sicura[^5]
 
-I dati vanno conservati in modo sicuro conformemente alle disposizioni dell’ordinanza del 27 maggio 2020[^3] sui ciber-rischi.
+I dati vanno conservati in modo sicuro conformemente alle disposizioni dell’ordinanza del 27 maggio 2020[^6] sui ciber-rischi.
 
 ###### Art. 4 Periodo di conservazione e distruzione dei dati amministrati
 
@@ -105,7 +107,7 @@ Sono responsabili per la conservazione sicura e la distruzione tempestiva:
 
 <sup>2</sup> Se la persona interessata non acconsente all’analisi, quest’ultima necessita dell’autorizzazione della direzione dell’organo federale.
 
-<sup>3</sup> Se l’organo federale che conferisce l’incarico dispone di un consulente per la protezione dei dati, questi riceve una copia dell’incarico.
+<sup>3</sup> Il consulente per la protezione dei dati dell’organo federale responsabile riceve una copia dell’incarico.[^7]
 
 ###### Art. 11 Esecuzione di analisi nominali in riferimento a persone a causa di abuso o sospetto di abuso (art. 57o cpv. 1 lett. a LOGA)
 
@@ -143,9 +145,9 @@ L’organo federale può effettuare o far effettuare analisi nominali in riferim
 - b. registrare e fatturare le prestazioni tecniche dei relativi fornitori; o
 - c. controllare i tempi di lavoro individuali degli utenti che lavorano per l’organo federale.
 
-###### Art. 14 Nessun diritto all’analisi da parte degli utenti
+###### Art. 14[^8] Nessun diritto degli utenti all’analisi
 
-Gli utenti dell’infrastruttura elettronica della Confederazione non hanno alcun diritto all’analisi dei loro dati personali ai sensi della presente ordinanza.
+Gli utenti dell’infrastruttura elettronica della Confederazione non hanno alcun diritto all’analisi dei loro dati ai sensi della presente ordinanza.
 
 # Sezione 4: Risultato dell’analisi
 
@@ -165,6 +167,11 @@ Il servizio incaricato dell’analisi conserva il risultato in modo sicuro secon
 
 La presente ordinanza entra in vigore il 1° aprile 2012.
 
-[^1]: RS 172.010
-[^2]: Nuovo testo giusta l’all. n. 7 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^3]: RS 120.73
+[^1]: Nuovo testo giusta l’all. 2 n. II 16 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^2]: RS 172.010
+[^3]: Nuovo testo giusta l’all. 2 n. II 16 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^4]: Nuovo testo giusta l’all. 2 n. II 16 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^5]: Nuovo testo giusta l’all. n. 7 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^6]: RS 120.73
+[^7]: Nuovo testo giusta l’all. 2 n. II 16 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^8]: Nuovo testo giusta l’all. 2 n. II 16 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).

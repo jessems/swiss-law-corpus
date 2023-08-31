@@ -5,20 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/160"
 title: "Ordonnance du 22 février 2012 sur le traitement des données personnelles et des données des personnes morales lors de l’utilisation de l’infrastructure électronique de la Confédération (OTUIC)"
 short: "OTUIC"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/160/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-160-20210101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/160/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-160-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
 172.010.442
 
-Ordonnance<br>sur le traitement des données personnelles liées à l’utilisation de l’infrastructure électronique de la Confédération
+Ordonnance <br>sur le traitement des données personnelles et des données <br>des personnes morales lors de l’utilisation <br>de l’infrastructure électronique de la Confédération
 
-du 22 février 2012 (Etat le 1<sup>er</sup> janvier 2021)
+(OTUIC)[^1]
+
+du 22 février 2012 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 57*q*, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^1],
+vu l’art. 57*q*, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^2],
 
 arrête:
 
@@ -28,8 +30,8 @@ arrête:
 
 Au sens de la présente ordonnance, on entend par:
 
-- a. *données administrées:*les données personnelles qui sont enregistrées lors de l’utilisation de l’infrastructure électronique de la Confédération et qui sont régulièrement utilisées, analysées ou effacées volontairement;
-- b. *données non administrées:* les données personnelles qui sont enregistrées lors de l’utilisation de l’infrastructure électronique de la Confédération mais qui ne sont pas ou qui ne sont pas régulièrement utilisées, analysées ou effacées volontairement;
+- a.[^3] *données administrées*: les données personnelles et les données des personnes morales qui sont enregistrées lors de l’utilisation de l’infrastructure électronique de la Confédération et qui sont régulièrement utilisées, analysées ou effacées volontairement;
+- b.[^4] *données non administrées*: les données personnelles et les données des personnes morales qui sont enregistrées lors de l’utilisation de l’infrastructure électronique de la Confédération mais qui ne sont pas ou qui ne sont pas régulièrement utilisées, analysées ou effacées volontairement;
 - c. *exploitant du système:* le service chargé de la gestion technique de l’infrastructure électronique de la Confédération.
 
 # Section 2 Droit d’accès, conservation et destruction
@@ -45,9 +47,9 @@ Seuls ont droit d’accéder aux données administrées:
 
 <sup>2</sup> Seul l’organe fédéral qui utilise les appareils sur lesquels les données non administrées sont enregistrées a droit d’accéder à ces données.
 
-###### Art. 3[^2] Conservation sécurisée des données
+###### Art. 3[^5] Conservation sécurisée des données
 
-Les données doivent être conservées de manière sécurisée conformément aux dispositions de l’ordonnance du 27 mai 2020 sur les cyberrisques[^3].
+Les données doivent être conservées de manière sécurisée conformément aux dispositions de l’ordonnance du 27 mai 2020 sur les cyberrisques[^6].
 
 ###### Art. 4 Durée de conservation et destruction des données administrées
 
@@ -105,7 +107,7 @@ La responsabilité de la conservation sécurisée des données et de leur destru
 
 <sup>2</sup> Si la personne concernée ne consent pas à l’analyse, le chef de l’organe fédéral doit l’autoriser.
 
-<sup>3</sup> Si l’organe fédéral qui a donné le mandat d’analyse dispose d’un préposé à la protection des données, celui-ci doit recevoir une copie du mandat.
+<sup>3</sup> Une copie du mandat doit être remise au conseiller à la protection des données de l’organe fédéral qui a donné le mandat d’analyse.[^7]
 
 ###### Art. 11 Déroulement des analyses nominales se rapportant aux personnes en cas d’utilisation abusive ou de soupçon d’utilisation abusive (art. 57o, al. 1, let. a, LOGA)
 
@@ -143,9 +145,9 @@ L’organe fédéral peut procéder lui-même ou charger des tiers de procéder 
 - b. pour saisir les prestations effectuées par les prestataires techniques et les facturer;
 - c. pour contrôler le temps de travail d’un utilisateur qui travaille pour lui.
 
-###### Art. 14 Droit des utilisateurs à une analyse
+###### Art. 14[^8] Droit des utilisateurs à une analyse
 
-Les utilisateurs de l’infrastructure électronique de la Confédération n’ont aucun droit à une analyse de leurs données personnelles au sens de la présente ordonnance.
+Les utilisateurs de l’infrastructure électronique de la Confédération n’ont aucun droit à une analyse de leurs données au sens de la présente ordonnance.
 
 # Section 4 Résultats des analyses
 
@@ -165,6 +167,11 @@ Le service chargé de l’analyse conserve les résultats de manière sécurisé
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2012.
 
-[^1]: RS 172.010
-[^2]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^3]: RS 120.73
+[^1]: Nouvelle teneur selon l’annexe 2 ch. II 16 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^2]: RS 172.010
+[^3]: Nouvelle teneur selon l’annexe 2 ch. II 16 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^4]: Nouvelle teneur selon l’annexe 2 ch. II 16 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^5]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^6]: RS 120.73
+[^7]: Nouvelle teneur selon l’annexe 2 ch. II 16 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 16 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
