@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Verordnung vom 31. Oktober 2007 über die Familienzulagen (Familienzulagenverordnung; FamZV)"
 short: "FamZV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-52-20230101-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2008-52-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Familienzulagen
 
 (Familienzulagenverordnung, FamZV)
 
-vom 31. Oktober 2007 (Stand am 1. Januar 2023)
+vom 31. Oktober 2007 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -280,9 +280,9 @@ Die folgenden Stellen haben mittels Abrufverfahren Zugang zum Familienzulagenreg
 
 Der Datenschutz und die Informatiksicherheit richten sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^41] zum Bundesgesetz über den Datenschutz;
-- b.[^42] der Cyberrisikenverordnung vom 27. Mai 2020[^43];
-- c.[^44] …
+- a.[^41] der Datenschutzverordnung vom 31. August 2022[^42];
+- b.[^43] der Cyberrisikenverordnung vom 27. Mai 2020[^44];
+- c.[^45] …
 
 <sup>2</sup> Die Zentrale Ausgleichsstelle, die Stellen nach Artikel 21*c* FamZG und die Arbeitgeber treffen die notwendigen organisatorischen und technischen Massnahmen zur Sicherung der Daten.
 
@@ -304,13 +304,13 @@ Der Datenschutz und die Informatiksicherheit richten sich nach:
 
 ###### Art. 20
 
-<sup>1</sup> Über die Familienzulagen wird eine gesamtschweizerische Statistik erstellt. Einbezogen werden alle Leistungen im Sinne des FamZG an Arbeitnehmerinnen und Arbeitnehmer, an Selbstständigerwerbende und an Nichterwerbstätige.[^45]
+<sup>1</sup> Über die Familienzulagen wird eine gesamtschweizerische Statistik erstellt. Einbezogen werden alle Leistungen im Sinne des FamZG an Arbeitnehmerinnen und Arbeitnehmer, an Selbstständigerwerbende und an Nichterwerbstätige.[^46]
 
 <sup>2</sup>
 
 Die Statistik enthält insbesondere Angaben über:
 
-- a.[^46] die Familienausgleichskassen, die ihnen angeschlossenen Arbeitgeber und Selbstständigerwerbenden sowie die der Beitragspflicht unterstellten Einkommen;
+- a.[^47] die Familienausgleichskassen, die ihnen angeschlossenen Arbeitgeber und Selbstständigerwerbenden sowie die der Beitragspflicht unterstellten Einkommen;
 - b. die Finanzierung der Familienzulagen und der Verwaltungskosten;
 - c. die Höhe der ausgerichteten Leistungen;
 - d. die anspruchsberechtigten Personen und die Kinder.
@@ -319,7 +319,7 @@ Die Statistik enthält insbesondere Angaben über:
 
 # 7. Abschnitt: Schlussbestimmungen
 
-###### Art. 21[^47] Vollzug und Aufsicht
+###### Art. 21[^48] Vollzug und Aufsicht
 
 <sup>1</sup> Das BSV vollzieht diese Verordnung unter Vorbehalt der Artikel 15 und 23 Absatz 2.
 
@@ -335,13 +335,13 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>2</sup> Die Familienausgleichskasse der EAK erstattet dem Bund die Kosten für ihre Errichtung zuzüglich einer marktüblichen Verzinsung innerhalb von drei Jahren nach dem Inkrafttreten dieser Verordnung zurück. Sie überwälzt diese Kosten auf die Arbeitgeber.
 
-###### Art. 23a[^48] Übergangsbestimmungen zur Änderung vom 8. September 2010
+###### Art. 23a[^49] Übergangsbestimmungen zur Änderung vom 8. September 2010
 
 <sup>1</sup> Das Familienzulagenregister wird im Laufe des Jahres 2011 in Betrieb genommen. Das BSV bestimmt in Absprache mit der Zentralen Ausgleichsstelle den Zeitpunkt und informiert die Stellen nach Artikel 21*c* FamZG mindestens zwei Monate im Voraus.
 
 <sup>2</sup> Die Stellen nach Artikel 21*c* FamZG melden der Zentralen Ausgleichsstelle bis zum 15. des Monats vor Inbetriebnahme die Daten nach Artikel 18*a* Absatz 1 für sämtliche Familienzulagen, die sie ab dem Zeitpunkt der Inbetriebnahme ausrichten.
 
-###### Art. 23b[^49] Übergangsbestimmung zur Änderung vom 19. Juni 2020
+###### Art. 23b[^50] Übergangsbestimmung zur Änderung vom 19. Juni 2020
 
 Die Zuordnung der Wohnsitzstaaten nach Artikel 8 Absatz 3 wird erstmals auf den Zeitpunkt des Inkrafttretens dieser Änderung vorgenommen.
 
@@ -357,7 +357,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^50]
+…[^51]
 
 [^1]: SR 836.2
 [^2]: Fassung gemäss Ziff. I der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4495).
@@ -399,13 +399,14 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^38]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
 [^39]: Ausdruck gemäss Anhang Ziff. II 40 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^40]: SR 837.0
-[^41]: SR 235.11
-[^42]: Fassung gemäss Anhang Ziff. 18 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^43]: SR 120.73
-[^44]: Aufgehoben durch Anhang Ziff. 32 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^45]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
+[^41]: Fassung gemäss Anhang 2 Ziff. II 121 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^42]: SR 235.11
+[^43]: Fassung gemäss Anhang Ziff. 18 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^44]: SR 120.73
+[^45]: Aufgehoben durch Anhang Ziff. 32 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
 [^46]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
-[^47]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
-[^48]: Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4495).
-[^49]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
-[^50]: Die Änderungen können unter AS 2008 145 konsultiert werden.
+[^47]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
+[^48]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
+[^49]: Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4495).
+[^50]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
+[^51]: Die Änderungen können unter AS 2008 145 konsultiert werden.
