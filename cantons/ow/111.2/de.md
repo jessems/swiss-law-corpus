@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "111.2"
 title: "Gesetz über den Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts"
 lang: "de"
-version: "2018-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/111.2/versions/1643/show_as_json"
+version: "2023-09-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/111.2/versions/1823/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13406"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Erwerb und den Verlust des Kantons- und Gemeindebürgerrecht
 
 (Bürgerrechtsgesetz, BRG)
 
-vom 17.05.1992 (Stand 01.01.2018)
+vom 17.05.1992 (Stand 01.09.2023)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -162,11 +162,11 @@ als Gesetz:
 
 ###### Art. 17b \* Bearbeitung von Personendaten
 
-<sup>1</sup> Die kantonalen und kommunalen Behörden können zur Erfüllung ihrer Aufgaben gemäss der eidgenössischen und kantonalen Bürgerrechtsgesetzgebung Personendaten bearbeiten, einschliesslich der Persönlichkeitsprofile und der besonders schützenswerten Daten über die religiösen Ansichten, die politischen Tätigkeiten, die Gesundheit, über Massnahmen der sozialen Hilfe und über administrative oder strafrechtliche Verfolgungen und Sanktionen.
+<sup>1</sup> Die kantonalen und kommunalen Behörden können zur Erfüllung ihrer Aufgaben gemäss der eidgenössischen und kantonalen Bürgerrechtsgesetzgebung Personendaten bearbeiten, einschliesslich der Daten, welche die Beurteilung der Eignungsvoraussetzungen des Bewerbers erlauben, und der besonders schützenswerten Daten über die religiösen Ansichten, die politischen Tätigkeiten, die Gesundheit, über Massnahmen der sozialen Hilfe und über administrative oder strafrechtliche Verfolgungen und Sanktionen. \*
 
 ###### Art. 17c \* Amtshilfe
 
-<sup>1</sup> Für die Amtshilfe gilt Art. 45 BüG. Die Behörden des Kantons und der Gemeinden sind in Einzelfällen auf begründetes und schriftliches Gesuch hin verpflichtet, den mit dem Vollzug dieses Gesetzes betrauten kommunalen und kantonalen Behörden alle Daten bekannt zu geben, die für die Erfüllung ihrer Aufgaben notwendig sind.
+<sup>1</sup> Für die Amtshilfe gilt Art. 45 BüG. Die Behörden, Anstalten und Werke des Kantons und der Gemeinden sind in Einzelfällen auf begründetes und schriftliches Gesuch hin verpflichtet, den mit dem Vollzug dieses Gesetzes betrauten kommunalen und kantonalen Behörden alle Daten bekannt zu geben, die für die Erfüllung ihrer Aufgaben notwendig sind. \*
 
 ###### Art. 18 Akteneinsichtsrecht
 
@@ -281,7 +281,11 @@ geändert durch:
 
 - Nachtrag vom 27. Januar 2006, in Kraft seit 1. April 2006 (OGS 2006, 5; dagegen wurde das Referendum eingereicht [OGS 2006, 15], der Nachtrag wurde an der Volksabstimmung vom 21. Mai 2006 angenommen [OGS 2006, 45]),
 - Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43),
-- Nachtrag vom 31. Mai 2017 (OGS 2017, 32), Botschaft und Vorlage des Regierungsrats vom 10. Januar 2017, Kantonsratssitzungen vom 24. März und 31. Mai 2017 (22.17.01), Berichtigung (Referendumsfrist) vom 14. Juni 2017 (OGS 2017, 37), in Kraft seit 1. Januar 2018
+- Nachtrag vom 31. Mai 2017 (OGS 2017, 32), Botschaft und Vorlage des Regierungsrats vom 10. Januar 2017, Kantonsratssitzungen vom 24. März und 31. Mai 2017 (22.17.01), Berichtigung (Referendumsfrist) vom 14. Juni 2017 (OGS 2017, 37), in Kraft seit 1. Januar 2018,
+
+Geändert durch:
+
+- Nachtrag zum Gesetz über den Datenschutz vom 30. Juni 2023 (OGS 2023, 21), Botschaft und Vorlage des Regierungsrats vom 27. März 2023, Kantonsratssitzungen vom 25. Mai und 30. Juni 2023 (22.23.01), in Kraft seit 1. September 2023 (OGS 2023, 26)
 
 OGS 1993, 30
 
@@ -342,6 +346,8 @@ OGS 1993, 30
 | 31.05.2017 | 01.01.2018 | Art. 26 Abs. 2 | geändert | OGS 2017, 32 |
 | 31.05.2017 | 01.01.2018 | Art. 31b | eingefügt | OGS 2017, 32 |
 | 31.05.2017 | 01.01.2018 | Art. 32 Abs. 1 | geändert | OGS 2017, 32 |
+| 30.06.2023 | 01.09.2023 | Art. 17b Abs. 1 | geändert | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 17c Abs. 1 | geändert | OGS 2023, 21 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -387,7 +393,9 @@ OGS 1993, 30
 | Art. 17 | 27.01.2006 | 01.04.2006 | aufgehoben | OGS 2006, 5 |
 | Art. 17a | 31.05.2017 | 01.01.2018 | eingefügt | OGS 2017, 32 |
 | Art. 17b | 31.05.2017 | 01.01.2018 | eingefügt | OGS 2017, 32 |
+| Art. 17b Abs. 1 | 30.06.2023 | 01.09.2023 | geändert | OGS 2023, 21 |
 | Art. 17c | 31.05.2017 | 01.01.2018 | eingefügt | OGS 2017, 32 |
+| Art. 17c Abs. 1 | 30.06.2023 | 01.09.2023 | geändert | OGS 2023, 21 |
 | Art. 18 Abs. 1 | 31.05.2017 | 01.01.2018 | geändert | OGS 2017, 32 |
 | Art. 18a | 31.05.2017 | 01.01.2018 | eingefügt | OGS 2017, 32 |
 | Titel 5. | 27.01.2006 | 01.04.2006 | geändert | OGS 2006, 5 |
