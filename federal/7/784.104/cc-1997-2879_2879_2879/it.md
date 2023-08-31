@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Ordinanza del 6 ottobre 1997 concernente gli elementi d'indirizzo nel settore delle telecomunicazioni (ORAT)"
 short: "ORAT"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20210101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20230901-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente gli elementi d’indirizzo<br>nel settore delle telecom
 
 (ORAT)
 
-del 6 ottobre 1997 (Stato 1° gennaio 2021)
+del 6 ottobre 1997 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -144,7 +144,7 @@ L’UFCOM può revocare l’attribuzione di elementi d’indirizzo se:
 - b.[^23] il titolare degli elementi d’indirizzo viola il diritto applicabile, in particolare le disposizioni della presente ordinanza, le prescrizioni dell’UFCOM o le disposizioni della decisione d’attribuzione;
 - b<sup>bis</sup>.[^24] un’altra autorità competente constata che un loro utilizzo comporta un’infrazione al diritto federale;
 - b<sup>ter</sup>.[^25] ha motivi di credere che un loro utilizzo da parte del titolare comporti un’infrazione al diritto federale;
-- [tab] b<sup>quater</sup>.[^26] il titolare si è fatto attribuire gli elementi di indirizzo per impedirne l’attribuzione ad altri interessati;
+- b<sup>quater</sup>.[^26] il titolare si è fatto attribuire gli elementi di indirizzo per impedirne l’attribuzione ad altri interessati;
 - c.[^27] il titolare non utilizza più del tutto o se utilizza solo in parte gli elementi d’indirizzo attribuitigli o se non li usa principalmente in Svizzera;
 - d. il titolare non paga le tasse amministrative;
 - d<sup>bis</sup>.[^28] il richiedente è in fallimento, in liquidazione o in una procedura concordataria;
@@ -272,7 +272,7 @@ Il delegato, o in caso di fallimento la massa fallimentare, è tenuto a collabor
 
 <sup>1</sup> I delegati possono trattare i dati personali relativi ai loro clienti nella misura e per tutto il tempo in cui ciò sarà necessario alla gestione degli elementi d’indirizzo delegati, allo svolgimento dei loro compiti e all’adempimento dei loro obblighi che derivano dalla presente ordinanza e dalle sue disposizioni d’esecuzione, come pure all’ottenimento del pagamento dovuto per le loro prestazioni.
 
-<sup>2</sup> Per il rimanente il trattamento delle informazioni da parte dei delegati e la vigilanza esercitata su di essi sono disciplinati dalle disposizioni applicabili agli organi federali della legge federale del 19 giugno 1992[^41] sulla protezione dei dati.
+<sup>2</sup> Per il rimanente il trattamento delle informazioni da parte dei delegati e la vigilanza esercitata su di essi sono disciplinati dalle disposizioni applicabili agli organi federali della legge federale del 25 settembre 2020<sup>[^41]</sup> sulla protezione dei dati.[^42]
 
 ###### Art. 13m Prescrizioni tecniche e amministrative
 
@@ -282,25 +282,25 @@ Il delegato, o in caso di fallimento la massa fallimentare, è tenuto a collabor
 
 ## Sezione 2: ...
 
-###### Art. 14 a 14c[^42]
+###### Art. 14 a 14c[^43]
 
-###### Art. 14c<sup>bis</sup>[^43]
+###### Art. 14c<sup>bis</sup> [^44]
 
-###### Art. 14c<sup>ter</sup> [^44]
+###### Art. 14c<sup>ter</sup> [^45]
 
-###### Art. 14c<sup>quater</sup>[^45]
+###### Art. 14c<sup>quater</sup> [^46]
 
-###### Art. 14d a 14f [^46]
+###### Art. 14d a 14f [^47]
 
-###### Art. 14f <sup>bis</sup>[^47]
+###### Art. 14f <sup>bis</sup> [^48]
 
-###### Art. 14g a 14i [^48]
+###### Art. 14g a 14i [^49]
 
 ###### Art. 15
 
 Abrogato
 
-## Sezione 3:[^49] Numeri brevi per servizi SMS e MMS
+## Sezione 3:[^50] Numeri brevi per servizi SMS e MMS
 
 ###### Art. 15a Campo d’applicazione
 
@@ -312,7 +312,7 @@ Abrogato
 
 <sup>1</sup> I numeri brevi per i servizi SMS e MMS sono composti da tre sino a cinque cifre, di cui la prima è compresa tra 1 e 9.
 
-<sup>2</sup> Se corrispondono ai numeri brevi ai sensi dell’articolo 31*b*, possono riprenderne il formato ed essere composti da più di cinque cifre.[^50]
+<sup>2</sup> Se corrispondono ai numeri brevi ai sensi dell’articolo 31*b*, possono riprenderne il formato ed essere composti da più di cinque cifre.[^51]
 
 ###### Art. 15c Delega
 
@@ -322,7 +322,7 @@ Abrogato
 
 <sup>3</sup> L’UFCOM pubblica la lista dei fornitori che hanno ottenuto l’autorizzazione.
 
-###### Art. 15d[^51] Obblighi
+###### Art. 15d[^52] Obblighi
 
 <sup>1</sup>
 
@@ -332,11 +332,11 @@ I titolari di un’autorizzazione per la gestione e l’attribuzione di numeri b
 - b. raccogliere e mantenere aggiornati i dati relativi ai titolari dei numeri brevi da loro attribuiti per i servizi SMS e MMS;
 - c. garantire una gestione efficiente dei numeri brevi per i servizi SMS e MMS, in particolare prevedendo un dispositivo di riciclaggio dei numeri non utilizzati o non più utilizzati.
 
-<sup>2</sup> Determinano i gruppi di numeri brevi riservati esclusivamente all’offerta di servizi a contenuto erotico o pornografico e si assicurano che tali servizi siano offerti unicamente tramite i numeri di questo gruppo.[^52]
+<sup>2</sup> Determinano i gruppi di numeri brevi riservati esclusivamente all’offerta di servizi a contenuto erotico o pornografico e si assicurano che tali servizi siano offerti unicamente tramite i numeri di questo gruppo.[^53]
 
-<sup>3</sup> ...[^53]
+<sup>3</sup> ...[^54]
 
-###### Art. 15e[^54] Attribuzione
+###### Art. 15e[^55] Attribuzione
 
 <sup>1</sup> L’UFCOM può riservare l’attribuzione di determinati gruppi di numeri brevi o autorizzarne l’utilizzo soltanto a determinate condizioni.
 
@@ -344,7 +344,7 @@ I titolari di un’autorizzazione per la gestione e l’attribuzione di numeri b
 
 <sup>3</sup> Coordinano tra di loro l’attribuzione in modo tale che tutti i fornitori possano attribuire lo stesso numero ai richiedenti.
 
-###### Art. 15f[^55] Dati messi a disposizione del pubblico
+###### Art. 15f[^56] Dati messi a disposizione del pubblico
 
 <sup>1</sup>
 
@@ -358,7 +358,7 @@ I titolari di un’autorizzazione devono mettere a disposizione del pubblico alm
 
 <sup>2</sup> Questi dati devono essere accessibili mediante una procedura di richiamo.
 
-# Capitolo 2: Elementi d’indirizzo del piano di numerazione E.164[^56]
+# Capitolo 2: Elementi d’indirizzo del piano di numerazione E.164[^57]
 
 ## Sezione 1: Indicativi
 
@@ -373,27 +373,27 @@ Gli indicativi constano di norma di due cifre precedute dal prefisso 0 (formato=
 L’UFCOM può attribuire indicativi ai fornitori di servizi di telecomunicazione per:
 
 - a. consentire il passaggio da una rete di telecomunicazione a un’altra;
-- b.[^57] consentire l’accesso a servizi speciali;
+- b.[^58] consentire l’accesso a servizi speciali;
 - c. assicurare l’esercizio interno della rete da parte del fornitore di servizi;
-- d.[^58] indirizzi di istradamento (routing numbers).
+- d.[^59] indirizzi di istradamento (routing numbers).
 
-<sup>2</sup> Gli indicativi sono attribuiti unicamente se non esistono altre soluzioni per perseguire gli obiettivi di cui al capoverso 1 o se queste soluzioni comportano conseguenze inaccettabili per il fornitore di servizi di telecomunicazione o per i suoi clienti[^59].
+<sup>2</sup> Gli indicativi sono attribuiti unicamente se non esistono altre soluzioni per perseguire gli obiettivi di cui al capoverso 1 o se queste soluzioni comportano conseguenze inaccettabili per il fornitore di servizi di telecomunicazione o per i suoi clienti[^60].
 
 ###### Art. 18 Impiego di indicativi senza attribuzione formale
 
-<sup>1</sup> L’UFCOM stabilisce gli indicativi che i fornitori di servizi di telecomunicazione possono o devono utilizzare senza attribuzione formale.[^60]
+<sup>1</sup> L’UFCOM stabilisce gli indicativi che i fornitori di servizi di telecomunicazione possono o devono utilizzare senza attribuzione formale.[^61]
 
-<sup>2</sup> ...[^61]
+<sup>2</sup> ...[^62]
 
-<sup>3</sup> L’UFCOM emana le relative prescrizioni tecniche e amministrative.[^62]
+<sup>3</sup> L’UFCOM emana le relative prescrizioni tecniche e amministrative.[^63]
 
-## Sezione 2: Numeri[^63] attribuiti sotto forma di blocchi di numeri[^64]
+## Sezione 2: Numeri[^64] attribuiti sotto forma di blocchi di numeri[^65]
 
 ###### Art. 19 Serie di numeri
 
 <sup>1</sup> I numeri dei clienti sono attribuiti in serie di 10 000 numeri individuali consecutivi.
 
-<sup>2</sup> ...[^65]
+<sup>2</sup> ...[^66]
 
 ###### Art. 20 Attribuzione primaria
 
@@ -429,25 +429,25 @@ Il titolare di serie di numeri deve fornire all’UFCOM, per la fine di ogni ann
 - c. la quantità di numeri portati;
 - d. la quantità di numeri liberi.
 
-<sup>1bis</sup> L’UFCOM può richiedere ulteriori informazioni oltre a quelle menzionate nel capoverso 1.[^66]
+<sup>1bis</sup> L’UFCOM può richiedere ulteriori informazioni oltre a quelle menzionate nel capoverso 1.[^67]
 
 <sup>2</sup> Queste informazioni devono essere rilevate il 20 novembre di ogni anno o l’ultimo giorno lavorativo che precede questa data.
 
 ###### Art. 23 Attribuzioni subordinate
 
-<sup>1</sup> Ogni titolare di una serie di numeri può attribuire a sua volta numeri della serie a fornitori registrati secondo l’articolo 4 LTC per la fornitura di un servizio di telecomunicazione.[^67]
+<sup>1</sup> Ogni titolare di una serie di numeri può attribuire a sua volta numeri della serie a fornitori registrati secondo l’articolo 4 LTC per la fornitura di un servizio di telecomunicazione.[^68]
 
 <sup>2</sup>
 
 Deve controllare che coloro ai quali vengono attribuiti:
 
 - a. rispettino le condizioni che egli stesso deve adempiere quando li attribuiscono a loro volta;
-- b.[^68] non attribuiscano numeri ad altri fornitori senza il suo consenso;
+- b.[^69] non attribuiscano numeri ad altri fornitori senza il suo consenso;
 - c. gli forniscano le informazioni di cui all’articolo 22.
 
-<sup>3</sup> ...[^69]
+<sup>3</sup> ...[^70]
 
-###### Art. 23a[^70] Serie di numeri con numeri trasferiti
+###### Art. 23a[^71] Serie di numeri con numeri trasferiti
 
 <sup>1</sup>
 
@@ -458,19 +458,19 @@ Un fornitore può rinunciare a una serie di numeri da cui sono stati trasferiti 
 
 <sup>2</sup> Se in seguito a una revoca o a una rinuncia secondo il capoverso 1 lettera b si estingue il diritto d’uso di una serie di numeri da cui sono stati trasferiti dei numeri, l’UFCOM può attribuirla immediatamente a un fornitore di sua scelta. Ciò può avvenire senza l’accordo di quest’ultimo. Il criterio per l’attribuzione è, in particolare, la quantità dei numeri della serie trasferiti ai singoli fornitori.
 
-<sup>3</sup> ...[^71]
+<sup>3</sup> ...[^72]
 
-###### Art. 23b[^72] Sorveglianza sull’utilizzazione
+###### Art. 23b[^73] Sorveglianza sull’utilizzazione
 
 <sup>1</sup> Se il titolare di una serie di numeri per la fornitura di servizi di telecomunicazione mobile attribuisce determinati numeri per i servizi prepagati, deve sorvegliare se tali numeri sono utilizzati.
 
 <sup>2</sup> Se durante 24 mesi non vengono stabilite comunicazioni da e verso uno di questi numeri, il titolare deve mettere tale numero fuori servizio e, al più tardi dodici mesi dopo, metterlo a disposizione per l’attribuzione a un nuovo cliente.
 
-###### Art. 23c[^73] Misure della SECO in caso di violazione della LCSl
+###### Art. 23c[^74] Misure della SECO in caso di violazione della LCSl
 
 <sup>1</sup>
 
-Se la Segreteria di Stato dell’economia (SECO) ha il sospetto fondato che, con l’ausilio di un numero proveniente da una serie di numeri, siano state commesse ripetute violazioni dell’articolo 3 della legge federale del 19 dicembre 1986[^74] contro la concorrenza sleale, può obbligare il fornitore al quale l’UFCOM ha attribuito la serie di numeri o il fornitore verso il quale è stato trasferito il numero a:
+Se la Segreteria di Stato dell’economia (SECO) ha il sospetto fondato che, con l’ausilio di un numero proveniente da una serie di numeri, siano state commesse ripetute violazioni dell’articolo 3 della legge federale del 19 dicembre 1986[^75] contro la concorrenza sleale, può obbligare il fornitore al quale l’UFCOM ha attribuito la serie di numeri o il fornitore verso il quale è stato trasferito il numero a:
 
 - a. bloccare immediatamente i collegamenti in entrata verso tale numero;
 - b.
@@ -486,67 +486,67 @@ Se la Segreteria di Stato dell’economia (SECO) ha il sospetto fondato che, con
 
 L’UFCOM può revocare l’attribuzione di una serie di numeri se, per un periodo di due anni civili consecutivi, i clienti del fornitore di servizi di telecomunicazione hanno utilizzato meno del 5 per cento dei numeri attribuiti.
 
-## Sezione 2a: Numeri utilizzati senza attribuzione formale[^75]
+## Sezione 2a: Numeri utilizzati senza attribuzione formale[^76]
 
-###### Art. 24a[^76] ...[^77]
+###### Art. 24a[^77] ...[^78]
 
 <sup>1</sup> L’UFCOM stabilisce i numeri che possono o devono essere utilizzati senza attribuzione formale ed emana le relative prescrizioni tecniche e amministrative.
 
-<sup>2</sup> ...[^78]
+<sup>2</sup> ...[^79]
 
-## Sezione 2b: Numeri attribuiti individualmente[^79]
+## Sezione 2b: Numeri attribuiti individualmente[^80]
 
-###### Art. 24b[^80] Disposizioni generali
+###### Art. 24b[^81] Disposizioni generali
 
-<sup>1</sup> ...[^81]
+<sup>1</sup> ...[^82]
 
 <sup>2</sup> L’UFCOM stabilisce i gruppi di numeri i cui numeri vengono attribuiti in modo individuale e ne determina l’uso.
 
-<sup>3</sup> L’UFCOM compila una lista dei numeri attribuiti individualmente. Inoltre, i fornitori di servizi di telecomunicazione devono poter disporre delle informazioni che indichino presso quale fornitore di servizi di telecomunicazione è in servizio un numero attribuito e quali sono le modalità da rispettare per i relativi collegamenti.[^82]
+<sup>3</sup> L’UFCOM compila una lista dei numeri attribuiti individualmente. Inoltre, i fornitori di servizi di telecomunicazione devono poter disporre delle informazioni che indichino presso quale fornitore di servizi di telecomunicazione è in servizio un numero attribuito e quali sono le modalità da rispettare per i relativi collegamenti.[^83]
 
-<sup>4</sup> L’UFCOM emana le prescrizioni tecniche e amministrative necessarie.[^83]
+<sup>4</sup> L’UFCOM emana le prescrizioni tecniche e amministrative necessarie.[^84]
 
-###### Art. 24c[^84] Numeri gratuiti
+###### Art. 24c[^85] Numeri gratuiti
 
 <sup>1</sup> L’UFCOM attribuisce uno o più numeri a persone giuridiche e fisiche che intendono utilizzarli per il servizio corrispondente. Le domande di attribuzione sono trattate nell’ordine cronologico d’inoltro all’UFCOM.
 
-<sup>2</sup> ...[^85]
+<sup>2</sup> ...[^86]
 
-<sup>2bis</sup> Il titolare di un numero attribuito individualmente deve garantire che in caso di esercizio, utilizzo o menzione del numero da parte di terzi sia rispettato il diritto applicabile, in particolare le disposizioni della presente ordinanza, le prescrizioni dell’UFCOM e le disposizioni della decisione d’attribuzione.[^86]
+<sup>2bis</sup> Il titolare di un numero attribuito individualmente deve garantire che in caso di esercizio, utilizzo o menzione del numero da parte di terzi sia rispettato il diritto applicabile, in particolare le disposizioni della presente ordinanza, le prescrizioni dell’UFCOM e le disposizioni della decisione d’attribuzione.[^87]
 
-<sup>3</sup> Il titolare di un numero attribuito individualmente deve, su domanda, indicare all’UFCOM quali prestazioni forniva in un determinato momento.[^87]
+<sup>3</sup> Il titolare di un numero attribuito individualmente deve, su domanda, indicare all’UFCOM quali prestazioni forniva in un determinato momento.[^88]
 
-###### Art. 24d[^88] Indicazione alfanumerica
+###### Art. 24d[^89] Indicazione alfanumerica
 
-<sup>1</sup> Per le ultime sei cifre di un numero richiesto, i richiedenti possono richiedere un’indicazione alfanumerica conformemente alla raccomandazione UIT-T E.161[^89] Essi devono assicurarsi personalmente di avere il diritto di utilizzare l’indicazione alfanumerica di un numero. L’UFCOM non verifica se essi hanno il diritto di utilizzare l’indicazione alfanumerica di un numero. Le violazioni dei diritti privati di terzi inerenti all’utilizzo d’indicazioni alfanumeriche di un numero vengono trattate conformemente alle disposizioni del diritto civile.
+<sup>1</sup> Per le ultime sei cifre di un numero richiesto, i richiedenti possono richiedere un’indicazione alfanumerica conformemente alla raccomandazione UIT-T E.161[^90] Essi devono assicurarsi personalmente di avere il diritto di utilizzare l’indicazione alfanumerica di un numero. L’UFCOM non verifica se essi hanno il diritto di utilizzare l’indicazione alfanumerica di un numero. Le violazioni dei diritti privati di terzi inerenti all’utilizzo d’indicazioni alfanumeriche di un numero vengono trattate conformemente alle disposizioni del diritto civile.
 
 <sup>2</sup> Per le ultime sei cifre, il titolare del numero può utilizzare unicamente l’indicazione alfanumerica annunciata al momento dell’attribuzione. Per la pubblicazione del numero, il titolare può completare questa indicazione aggiungendo alla fine altri segni alfanumerici. Per lo stabilimento della comunicazione, i fornitori di servizi di telecomunicazione sono tenuti ad ignorare i segni aggiunti.
 
-###### Art. 24e[^90] Condizioni d’utilizzazione
+###### Art. 24e[^91] Condizioni d’utilizzazione
 
-<sup>1</sup> È vietato stabilire connessioni verso i numeri 090x mediante programmi di tipo PC-dialer o web-dialer o programmi analoghi, allo scopo di fatturare beni e prestazioni.[^91]
+<sup>1</sup> È vietato stabilire connessioni verso i numeri 090x mediante programmi di tipo PC-dialer o web-dialer o programmi analoghi, allo scopo di fatturare beni e prestazioni.[^92]
 
-<sup>2</sup> ...[^92]
+<sup>2</sup> ...[^93]
 
-<sup>2bis</sup> ...[^93]
+<sup>2bis</sup> ...[^94]
 
 <sup>3</sup> L’UFCOM determina le altre condizioni d’utilizzazione dei numeri attribuiti individualmente ed emana le prescrizioni tecniche e amministrative necessarie.
 
-###### Art. 24f[^94] Messa in servizio e messa fuori servizio
+###### Art. 24f[^95] Messa in servizio e messa fuori servizio
 
 <sup>1</sup> Il fornitore di servizi di telecomunicazione presso il quale è messo in servizio un numero attribuito individualmente deve annunciare all’UFCOM la data della messa in servizio. Se un numero attribuito individualmente non è messo in servizio entro 180 giorni dalla sua attribuzione, questo fatto viene considerato come una rinuncia all’attribuzione e il numero può essere immediatamente riattribuito dall’UFCOM. Su richiesta fondata, l’UFCOM può prorogare tale termine.
 
 <sup>2</sup> Il fornitore di servizi di telecomunicazione presso il quale è messo fuori servizio un numero attribuito individualmente deve annunciare all’UFCOM la data della messa fuori servizio. Se il numero non è rimesso in servizio entro 30 giorni dalla sua messa fuori servizio, questo fatto viene considerato come una rinuncia all’attribuzione e il numero può essere riattribuito dall’UFCOM. Questa disposizione non si applica alla messa fuori servizio di cui all’articolo 11 capoverso 2.
 
-###### Art. 24g[^95]
+###### Art. 24g[^96]
 
-###### Art. 24h[^96] Bloccaggio da parte dei fornitori di servizi di telecomunicazioni
+###### Art. 24h[^97] Bloccaggio da parte dei fornitori di servizi di telecomunicazioni
 
 <sup>1</sup> I fornitori di servizi di telecomunicazione possono bloccare l’accesso ai numeri attribuiti individualmente fino allo spirare di un termine di quattro giorni feriali se hanno un motivo fondato di credere che il titolare utilizza questi numeri a scopo o in modo illecito e se è urgente prevenire un pregiudizio imminente e difficilmente riparabile. Essi ne informano immediatamente l’UFCOM, motivando il bloccaggio. L’UFCOM emana le prescrizioni tecniche e amministrative necessarie.
 
 <sup>2</sup> I fornitori di servizi di telecomunicazione possono parimenti bloccare l’accesso ai numeri internazionali composti automaticamente per il tramite di PC-dialer o web-dialer. Essi devono verificare almeno ogni 30 giorni se il bloccaggio è ancora giustificato.
 
-###### Art. 24i[^97] Riattribuzione
+###### Art. 24i[^98] Riattribuzione
 
 I numeri attribuiti individualmente possono essere riattribuiti immediatamente ad altri titolari con l’accordo dei titolari attuali.
 
@@ -554,25 +554,25 @@ I numeri attribuiti individualmente possono essere riattribuiti immediatamente a
 
 ###### Art. 25 Condizioni per l’attribuzione
 
-<sup>1</sup> L’UFCOM può attribuire un numero breve per uno dei servizi menzionati negli articoli 28–32 a condizione che il relativo servizio sia disponibile in qualsiasi momento in tutta la Svizzera e nelle tre lingue ufficiali.[^98]
+<sup>1</sup> L’UFCOM può attribuire un numero breve per uno dei servizi menzionati negli articoli 28–32 a condizione che il relativo servizio sia disponibile in qualsiasi momento in tutta la Svizzera e nelle tre lingue ufficiali.[^99]
 
 <sup>2</sup> Più fornitori di servizi devono utilizzare lo stesso numero breve se intendono offrire un servizio analogo.
 
 <sup>3</sup> L’Ufficio può concedere eccezioni se l’obbligo di fornire il servizio in ogni momento in tutta la Svizzera oppure l’obbligo di utilizzare lo stesso numero breve costituiscono casi di rigore eccessivo.
 
-<sup>4</sup> L’UFCOM può prevedere un termine per la messa in servizio dei numeri brevi attribuiti. Il termine è fissato nella decisione d’attribuzione.[^99]
+<sup>4</sup> L’UFCOM può prevedere un termine per la messa in servizio dei numeri brevi attribuiti. Il termine è fissato nella decisione d’attribuzione.[^100]
 
 ###### Art. 26 Formato ed esigenze tecniche
 
 I numeri brevi constano di norma di tre cifre, di cui la prima è la cifra 1 (formato=1xx). L’UFCOM può aggiungere una o due cifre supplementari.
 
-###### Art. 27[^100] Capacità di comunicazione e messa a disposizione dei clienti
+###### Art. 27[^101] Capacità di comunicazione e messa a disposizione dei clienti
 
 <sup>1</sup> Il fornitore di servizi di telecomunicazione per il cui tramite il titolare del numero breve offre il suo servizio notifica agli altri fornitori di servizi di telecomunicazione la messa in servizio di nuovi numeri brevi con almeno 60 giorni d’anticipo.
 
 <sup>2</sup> Gli altri fornitori di servizi di telecomunicazione devono mettere i numeri brevi a disposizione dei loro clienti al più tardi entro la data di messa in servizio comunicata.
 
-###### Art. 28[^101] Servizi d’emergenza
+###### Art. 28[^102] Servizi d’emergenza
 
 <sup>1</sup>
 
@@ -588,37 +588,37 @@ Diversi numeri brevi sono a disposizione dei seguenti servizi d’emergenza:
 
 <sup>2</sup> I servizi d’emergenza devono essere gestiti da organizzazioni riconosciute dalle autorità competenti.
 
-###### Art. 29[^102] Servizi di soccorso aereo
+###### Art. 29[^103] Servizi di soccorso aereo
 
 L’UFCOM può attribuire un numero breve a chiunque intende fornire servizi di pubblica utilità nell’ambito delle attività di soccorso aereo che richiedono l’intervento immediato di specialisti sul posto.
 
 ###### Art. 30 Servizi d’informazione in materia di sicurezza
 
-<sup>1</sup> L’UFCOM può attribuire un numero breve a chiunque intende fornire servizi d’informazione per garantire la sicurezza pubblica allo scopo di informare o consigliare i chiamanti in caso di situazioni concrete di pericolo.[^103]
+<sup>1</sup> L’UFCOM può attribuire un numero breve a chiunque intende fornire servizi d’informazione per garantire la sicurezza pubblica allo scopo di informare o consigliare i chiamanti in caso di situazioni concrete di pericolo.[^104]
 
 <sup>2</sup> Inoltrando la domanda, il fornitore deve dimostrare in modo credibile che la quantità di chiamate nell’ambito del servizio che intende fornire ammonta almeno a un milione all’anno.
 
-<sup>3</sup> Se tale limite non è raggiunto nel corso di due anni civili consecutivi, il numero breve può essere revocato.[^104]
+<sup>3</sup> Se tale limite non è raggiunto nel corso di due anni civili consecutivi, il numero breve può essere revocato.[^105]
 
-<sup>4</sup> *...*[^105]
+<sup>4</sup> *...*[^106]
 
-###### Art. 31[^106]
+###### Art. 31[^107]
 
-###### Art. 31a[^107] Servizi d’informazione sugli elenchi
+###### Art. 31a[^108] Servizi d’informazione sugli elenchi
 
 <sup>1</sup> L’UFCOM può attribuire un numero breve a chiunque intende fornire servizi d’informazione sugli elenchi svizzeri dei clienti al servizio telefonico pubblico.
 
-<sup>1bis</sup> Il numero attribuito può essere utilizzato per la messa a disposizione di servizi d’informazione basati sui servizi a valore aggiunto (servizi connessi). L’UFCOM determina i servizi connessi autorizzati.[^108]
+<sup>1bis</sup> Il numero attribuito può essere utilizzato per la messa a disposizione di servizi d’informazione basati sui servizi a valore aggiunto (servizi connessi). L’UFCOM determina i servizi connessi autorizzati.[^109]
 
-<sup>2</sup> Presentando la domanda, il fornitore deve dimostrare in modo credibile che la quantità di chiamate nell’ambito del servizio che intende fornire ogni anno ammonterà almeno all’1 per cento del totale delle chiamate annue effettuate verso i numeri brevi dei servizi d’informazione sugli elenchi.[^109]
+<sup>2</sup> Presentando la domanda, il fornitore deve dimostrare in modo credibile che la quantità di chiamate nell’ambito del servizio che intende fornire ogni anno ammonterà almeno all’1 per cento del totale delle chiamate annue effettuate verso i numeri brevi dei servizi d’informazione sugli elenchi.[^110]
 
-<sup>3</sup> Se tale limite non è raggiunto nel corso di due anni civili consecutivi, il numero breve può essere revocato.[^110]
+<sup>3</sup> Se tale limite non è raggiunto nel corso di due anni civili consecutivi, il numero breve può essere revocato.[^111]
 
-<sup>3bis</sup> ...[^111]
+<sup>3bis</sup> ...[^112]
 
 <sup>4</sup> L’UFCOM emana le necessarie prescrizioni tecniche e amministrative.
 
-###### Art. 31b[^112] Numeri brevi per i servizi armonizzati a livello europeo
+###### Art. 31b[^113] Numeri brevi per i servizi armonizzati a livello europeo
 
 <sup>1</sup> L’Ufficio può attribuire su richiesta un numero breve a chiunque voglia fornire un servizio con un numero breve riconosciuto dalla CEPT e armonizzato a livello europeo.
 
@@ -626,25 +626,25 @@ L’UFCOM può attribuire un numero breve a chiunque intende fornire servizi di 
 
 <sup>3</sup> Per quanto concerne il numero di cifre, i numeri brevi per i servizi armonizzati a livello europeo possono derogare dal formato previsto dall’articolo 26.
 
-<sup>3bis</sup> Le comunicazioni verso i numeri brevi dei servizi a valenza sociale armonizzati a livello europeo devono essere gratuite per il chiamante.[^113]
+<sup>3bis</sup> Le comunicazioni verso i numeri brevi dei servizi a valenza sociale armonizzati a livello europeo devono essere gratuite per il chiamante.[^114]
 
 <sup>4</sup> L’UFCOM può emanare condizioni d’utilizzazione per i numeri brevi utilizzati per fornire servizi armonizzati a livello europeo.
 
-###### Art. 32[^114] Elenco e servizio di commutazione per ipovedenti e persone con difficoltà motorie
+###### Art. 32[^115] Elenco e servizio di commutazione per ipovedenti e persone con difficoltà motorie
 
-L’accesso all’elenco e al servizio di commutazione per ipovedenti e persone con difficoltà motorie ai sensi dell’articolo 15 capoverso 1 lettera f dell’ordinanza del 9 marzo 2007[^115] sui servizi di telecomunicazione deve essere garantito tramite numeri brevi.
+L’accesso all’elenco e al servizio di commutazione per ipovedenti e persone con difficoltà motorie ai sensi dell’articolo 15 capoverso 1 lettera f dell’ordinanza del 9 marzo 2007[^116] sui servizi di telecomunicazione deve essere garantito tramite numeri brevi.
 
-###### Art. 33[^116] Libera scelta dei fornitori per le comunicazioni nazionali e internazionali
+###### Art. 33[^117] Libera scelta dei fornitori per le comunicazioni nazionali e internazionali
 
 Su domanda, l’UFCOM può attribuire a un fornitore di servizi di telecomunicazione numeri brevi per la libera scelta dei fornitori per i collegamenti nazionali e internazionali.
 
 ###### Art. 34 Obbligo d’informare
 
-<sup>1</sup> I titolari di numeri brevi devono comunicare all’UFCOM, per la fine di ogni anno civile, il numero annuo di chiamate ricevute. Sono esclusi i titolari di numeri brevi per permettere la libera scelta dei fornitori secondo l’articolo 33.[^117]
+<sup>1</sup> I titolari di numeri brevi devono comunicare all’UFCOM, per la fine di ogni anno civile, il numero annuo di chiamate ricevute. Sono esclusi i titolari di numeri brevi per permettere la libera scelta dei fornitori secondo l’articolo 33.[^118]
 
 <sup>2</sup> L’UFCOM può esigere dal fornitore di servizi di telecomunicazione, grazie al cui supporto il titolare di un numero breve offre il proprio servizio, di certificare la quantità annua di chiamate ricevute.
 
-# Capitolo 3: Elementi d’indirizzo del piano di numerazione X.121[^118] (DNIC)
+# Capitolo 3: Elementi d’indirizzo del piano di numerazione X.121[^119] (DNIC)
 
 ###### Art. 35 Attribuzione
 
@@ -663,13 +663,13 @@ La richiesta deve contenere le seguenti indicazioni:
 
 <sup>4</sup> L’UFCOM può ripartire effettivamente un DNIC fra più titolari a partire dal momento in cui il 75 per cento dei DNIC attribuiti alla Svizzera è occupato.
 
-<sup>5</sup> L’UFCOM esamina le domande di attribuzione di un decimo di DNIC nell’ordine cronologico di inoltro all’Ufficio e fintanto che vi sono DNIC attribuiti alla Svizzera.[^119]
+<sup>5</sup> L’UFCOM esamina le domande di attribuzione di un decimo di DNIC nell’ordine cronologico di inoltro all’Ufficio e fintanto che vi sono DNIC attribuiti alla Svizzera.[^120]
 
 ###### Art. 36 Riattribuzione
 
 Ogni DNIC o decimo di DNIC attribuito può essere riattribuito immediatamente dall’UFCOM a un altro titolare con l’accordo del titolare attuale.
 
-# Capitolo 4: Altri elementi d’indirizzo[^120]
+# Capitolo 4: Altri elementi d’indirizzo[^121]
 
 ###### Art. 37 Attribuzione di un nome ADMD
 
@@ -683,13 +683,13 @@ Ogni DNIC o decimo di DNIC attribuito può essere riattribuito immediatamente da
 
 ###### Art. 38 Attribuzione di un nome PRMD
 
-<sup>1</sup> L’UFCOM attribuisce al richiedente il nome PRMD richiesto, a condizione che questo nome non sia ancora stato attribuito in Svizzera.[^121]
+<sup>1</sup> L’UFCOM attribuisce al richiedente il nome PRMD richiesto, a condizione che questo nome non sia ancora stato attribuito in Svizzera.[^122]
 
 <sup>2</sup> Non verifica se il richiedente ha il diritto di utilizzare il nome richiesto.
 
 ###### Art. 39 Attribuzione di un nome RDN
 
-<sup>1</sup> L’UFCOM attribuisce al richiedente il nome RDN richiesto, a condizione che questo nome non sia ancora stato attribuito in Svizzera.[^122]
+<sup>1</sup> L’UFCOM attribuisce al richiedente il nome RDN richiesto, a condizione che questo nome non sia ancora stato attribuito in Svizzera.[^123]
 
 <sup>2</sup> Non verifica se il richiedente ha il diritto di utilizzare il nome richiesto.
 
@@ -706,9 +706,9 @@ Se intende esercitare un first level DSA, è tenuto a:
 
 ###### Art. 40 Attribuzione di indirizzi NSAP
 
-<sup>1</sup> L’UFCOM può attribuire al richiedente un indirizzo NSAP nel formato ISO-DCC o nel formato ISP-ICD così come definiti nella raccomandazione UIT-T X.213[^123] norma ISO/IEC 8348[^124].
+<sup>1</sup> L’UFCOM può attribuire al richiedente un indirizzo NSAP nel formato ISO-DCC o nel formato ISP-ICD così come definiti nella raccomandazione UIT-T X.213[^124] norma ISO/IEC 8348[^125].
 
-<sup>2</sup> L’attribuzione degli indirizzi NSAP nel formato ISO-DCC si basa sulla norma svizzera SN 074 020[^125].
+<sup>2</sup> L’attribuzione degli indirizzi NSAP nel formato ISO-DCC si basa sulla norma svizzera SN 074 020[^126].
 
 <sup>3</sup> L’attribuzione degli indirizzi NSAP nel formato ISO-ICD si basa sulle prescrizioni tecniche e amministrative dell’UFCOM.
 
@@ -718,11 +718,11 @@ Se intende esercitare un first level DSA, è tenuto a:
 
 <sup>2</sup> Il titolare è responsabile dell’unicità degli indirizzi NSAP attribuiti nel suo settore di indirizzi.
 
-<sup>3</sup> Può comunicare unicamente con sistemi i cui indirizzi NSAP sono stati attribuiti secondo le prescrizioni all’interno della gerarchia di indirizzi NSAP descritta nella raccomandazione X.213[^126] dell’UIT-T norma ISO/IEC 8348[^127], allegato A.[^128]
+<sup>3</sup> Può comunicare unicamente con sistemi i cui indirizzi NSAP sono stati attribuiti secondo le prescrizioni all’interno della gerarchia di indirizzi NSAP descritta nella raccomandazione X.213[^127] dell’UIT-T norma ISO/IEC 8348[^128], allegato A.[^129]
 
 ###### Art. 42 Attribuzione di un ICD
 
-<sup>1</sup> Chiunque intende utilizzare un codice ICD secondo la norma ISO/IEC 6523[^129] deve inoltrare una domanda all’UFCOM.[^130]
+<sup>1</sup> Chiunque intende utilizzare un codice ICD secondo la norma ISO/IEC 6523[^130] deve inoltrare una domanda all’UFCOM.[^131]
 
 <sup>2</sup> Se la domanda adempie le condizioni richieste, l’UFCOM la trasmette all’organismo internazionale competente per l’attribuzione.
 
@@ -733,74 +733,74 @@ Se intende esercitare un first level DSA, è tenuto a:
 L’UFCOM attribuisce al richiedente un object identifier, che dipende dai nodi attribuiti alla Svizzera, se:
 
 - a. esso è utilizzato conformemente alle norme internazionali;
-- b. al richiedente non è già stato attribuito un altro object identifier svizzero delle stesso tipo.[^131]
+- b. al richiedente non è già stato attribuito un altro object identifier svizzero delle stesso tipo.[^132]
 
-<sup>2</sup> Definisce la struttura degli object identifier che dipendono dai nodi attribuiti alla Svizzera.[^132]
+<sup>2</sup> Definisce la struttura degli object identifier che dipendono dai nodi attribuiti alla Svizzera.[^133]
 
-<sup>3</sup> L’attribuzione degli object identifier si basa sulla raccomandazione UIT-T X.680[^133] e sulla norma ISO/CEI 8824[^134] nonché sulle prescrizioni dell’UFCOM.[^135]
+<sup>3</sup> L’attribuzione degli object identifier si basa sulla raccomandazione UIT-T X.680[^134] e sulla norma ISO/CEI 8824[^135] nonché sulle prescrizioni dell’UFCOM.[^136]
 
 ###### Art. 44 Attribuzione di un IIN
 
-<sup>1</sup> Chiunque intende utilizzare un codice IIN secondo la raccomandazione E.118[^136] dell’UIT-T deve inoltrare una domanda all’UFCOM.[^137]
+<sup>1</sup> Chiunque intende utilizzare un codice IIN secondo la raccomandazione E.118[^137] dell’UIT-T deve inoltrare una domanda all’UFCOM.[^138]
 
 <sup>2</sup> Se la domanda adempie le condizioni richieste, l’UFCOM la trasmette all’organismo internazionale competente per l’attribuzione.
 
-###### Art. 45[^138] Attribuzione di un ISPC
+###### Art. 45[^139] Attribuzione di un ISPC
 
 <sup>1</sup> Su richiesta, l’UFCOM attribuisce un ISPC a chiunque offre un servizio di telecomunicazione internazionale pubblico collegato a sua volta con altri servizi internazionali equivalenti.
 
-<sup>1bis</sup> Esso può attribuire un ISPC a un gestore di una rete privata di radiocomunicazione GSM-R, se questi non fornisce servizi di telecomunicazione internazionali pubblici.[^139]
+<sup>1bis</sup> Esso può attribuire un ISPC a un gestore di una rete privata di radiocomunicazione GSM-R, se questi non fornisce servizi di telecomunicazione internazionali pubblici.[^140]
 
 <sup>2</sup> L’UFCOM esamina le domande d’attribuzione di ISPC in base alla successione in cui sono state ricevute e fintanto che vi sono ISPC attribuiti alla Svizzera.
 
-<sup>3</sup> L’attribuzione avviene conformemente alla raccomandazione Q.708[^140] dell’UIT-T.
+<sup>3</sup> L’attribuzione avviene conformemente alla raccomandazione Q.708[^141] dell’UIT-T.
 
 ###### Art. 46 Attribuzione di un NSPC
 
 <sup>1</sup> L’UFCOM gestisce e attribuisce i codici dei punti di segnalazione nazionali della rete intermedia (NI=11).
 
-<sup>2</sup> Il gestore di un impianto di telecomunicazione gestisce i punti di segnalazione della propria rete (NI=10) conformemente alla raccomandazione Q.705 dell’UIT‑T[^141].
+<sup>2</sup> Il gestore di un impianto di telecomunicazione gestisce i punti di segnalazione della propria rete (NI=10) conformemente alla raccomandazione Q.705 dell’UIT‑T[^142].
 
-###### Art. 47[^142] Attribuzione di un MNC
+###### Art. 47[^143] Attribuzione di un MNC
 
 <sup>1</sup>
 
-Su richiesta, l’UFCOM attribuisce a un fornitore di servizi di telecomunicazione un Mobile Network Code conformemente alla raccomandazione E.212[^143] dell’UIT-T, se il fornitore:
+Su richiesta, l’UFCOM attribuisce a un fornitore di servizi di telecomunicazione un Mobile Network Code conformemente alla raccomandazione E.212[^144] dell’UIT-T, se il fornitore:
 
 - a. dispone di una concessione di radiocomunicazione per GSM, UMTS, LTE o di una tecnologia di comunicazione mobile analoga; o
-- b. ha concluso un accordo con il titolare di una concessione di radiocomunicazione di cui alla lettera a concernente l’utilizzo della rete mobile svizzera (roaming nazionale) di quest’ultimo.[^144]
+- b. ha concluso un accordo con il titolare di una concessione di radiocomunicazione di cui alla lettera a concernente l’utilizzo della rete mobile svizzera (roaming nazionale) di quest’ultimo.[^145]
 
-<sup>1bis</sup> L’UFCOM può attribuire un MNC al gestore di una rete di telecomunicazione se questo sia necessario a identificare la rete nell’ambito di interconnessione con fornitori svizzeri o esteri.[^145]
+<sup>1bis</sup> L’UFCOM può attribuire un MNC al gestore di una rete di telecomunicazione se questo sia necessario a identificare la rete nell’ambito di interconnessione con fornitori svizzeri o esteri.[^146]
 
-<sup>2</sup> Esso può attribuire un MNC a un gestore di una rete privata di radiocomunicazione GSM-R, se questi non fornisce servizi di telecomunicazione.[^146]
+<sup>2</sup> Esso può attribuire un MNC a un gestore di una rete privata di radiocomunicazione GSM-R, se questi non fornisce servizi di telecomunicazione.[^147]
 
-<sup>2bis</sup> Esso può attribuire un MNC a un organo di cui all’articolo 47 capoverso 1 LTC per l’adempimento dei suoi compiti nell’ambito della comunicazione di sicurezza; se per questi compiti sono allestite più reti parziali, il MNC va utilizzato in comune per tutte queste reti.[^147]
+<sup>2bis</sup> Esso può attribuire un MNC a un organo di cui all’articolo 47 capoverso 1 LTC per l’adempimento dei suoi compiti nell’ambito della comunicazione di sicurezza; se per questi compiti sono allestite più reti parziali, il MNC va utilizzato in comune per tutte queste reti.[^148]
 
-<sup>3</sup> Esso esamina le domande d’attribuzione di un MNC in base alla successione in cui sono state ricevute e fintanto che vi sono MNC attribuiti alla Svizzera.[^148]
+<sup>3</sup> Esso esamina le domande d’attribuzione di un MNC in base alla successione in cui sono state ricevute e fintanto che vi sono MNC attribuiti alla Svizzera.[^149]
 
-###### Art. 47a[^149]
+###### Art. 47a[^150]
 
-###### Art. 47b[^150] Attribuzione di un T-MNC per le reti di radiocomunicazione PMR/PAMR
+###### Art. 47b[^151] Attribuzione di un T-MNC per le reti di radiocomunicazione PMR/PAMR
 
-<sup>1</sup> Su richiesta, l’UFCOM attribuisce a un fornitore di servizi di telecomunicazione un Tetra Mobile Network Code conformemente alla norma ETS 300 392-1 dell’ETSI[^151].
+<sup>1</sup> Su richiesta, l’UFCOM attribuisce a un fornitore di servizi di telecomunicazione un Tetra Mobile Network Code conformemente alla norma ETS 300 392-1 dell’ETSI[^152].
 
 <sup>2</sup> L’UFCOM esamina le domande d’attribuzione di un T-MNC in base all’ordine cronologico in cui sono pervenute e fintanto che vi sono T-MNC attribuiti alla Svizzera.
 
-###### Art. 47c[^152] Attribuzione di un indicativo di chiamata per la trasmissione dati sulle frequenze di radiocomunicazione ad uso generale
+###### Art. 47c[^153] Attribuzione di un indicativo di chiamata per la trasmissione dati sulle frequenze di radiocomunicazione ad uso generale
 
-Su richiesta, l’UFCOM attribuisce un indicativo di chiamata secondo l’appendice 42 del Regolamento delle radiocomunicazioni del 17 novembre 1995[^153] per la trasmissione dati sulle frequenze di radiocomunicazione ad uso generale conformemente al protocollo di trasmissione dati a pacchetto (packet radio).
+Su richiesta, l’UFCOM attribuisce un indicativo di chiamata secondo l’appendice 42 del Regolamento delle radiocomunicazioni del 17 novembre 1995[^154] per la trasmissione dati sulle frequenze di radiocomunicazione ad uso generale conformemente al protocollo di trasmissione dati a pacchetto (packet radio).
 
-###### Art. 47d[^154] Attribuzione di un indicativo di chiamata e di identificativi per le radiocomunicazioni d’alto mare e renane
+###### Art. 47d[^155] Attribuzione di un indicativo di chiamata e di identificativi per le radiocomunicazioni d’alto mare e renane
 
-Su domanda, l’UFCOM attribuisce un indicativo di chiamata e identificativi per l’utilizzazione di impianti di radiocomunicazione secondo l’articolo 36 capoversi 1 e 2 dell’ordinanza del 18 novembre 2020[^155] sull’utilizzazione dello spettro delle radiofrequenze (OUS) a bordo di imbarcazioni d’alto mare e renane.
+Su domanda, l’UFCOM attribuisce un indicativo di chiamata e identificativi per l’utilizzazione di impianti di radiocomunicazione secondo l’articolo 36 capoversi 1 e 2 dell’ordinanza del 18 novembre 2020[^156] sull’utilizzazione dello spettro delle radiofrequenze (OUS) a bordo di imbarcazioni d’alto mare e renane.
 
-###### Art. 47e[^156] Attribuzione di un indicativo di chiamata per le radiocomunicazioni aeronautiche
+###### Art. 47e[^157] Attribuzione di un indicativo di chiamata per le radiocomunicazioni aeronautiche
 
-Su domanda, l’UFCOM attribuisce un indicativo di chiamata per l’utilizzazione di impianti di radiocomunicazione secondo l’articolo 36 capoverso 3 OUS[^157] per le radiocomunicazioni aeronautiche.
+Su domanda, l’UFCOM attribuisce un indicativo di chiamata per l’utilizzazione di impianti di radiocomunicazione secondo l’articolo 36 capoverso 3 OUS[^158] per le radiocomunicazioni aeronautiche.
 
-###### Art. 47f[^158] Attribuzione di un indicativo di chiamata per le radiocomunicazioni amatoriali
+###### Art. 47f[^159] Attribuzione di un indicativo di chiamata per le radiocomunicazioni amatoriali
 
-<sup>1</sup> Su domanda, l’UFCOM attribuisce a persone fisiche e ad associazioni di radioamatori un indicativo di chiamata secondo l’articolo 19 e l’appendice 42 del Regolamento delle radiocomunicazioni del 17 novembre 1995[^159] e secondo l’articolo 44 OUS[^160] per la partecipazione alla radiocomunicazione amatoriale.
+<sup>1</sup> Su domanda, l’UFCOM attribuisce a persone fisiche e ad associazioni di radioamatori un indicativo di chiamata secondo l’articolo 19 e l’appendice 42 del Regolamento delle radiocomunicazioni del 17 novembre 1995[^160] e secondo l’articolo 44 OUS[^161] per la partecipazione alla radiocomunicazione amatoriale.
 
 <sup>2</sup>
 
@@ -815,11 +815,11 @@ Le persone fisiche che richiedono all’UFCOM un indicativo di chiamata per la r
 
 ###### Art. 48 Attribuzione di un codice del fabbricante
 
-Su richiesta, l’UFCOM attribuisce un codice del fabbricante conformemente alla raccomandazione T.35 dell’UIT-T[^161].
+Su richiesta, l’UFCOM attribuisce un codice del fabbricante conformemente alla raccomandazione T.35 dell’UIT-T[^162].
 
-###### Art. 49[^162] Attribuzione di un codice di esercente
+###### Art. 49[^163] Attribuzione di un codice di esercente
 
-<sup>1</sup> Chiunque intende utilizzare un codice di esercente secondo la raccomandazione UIT-T M.1400[^163], deve inoltrare una domanda all’UFCOM.
+<sup>1</sup> Chiunque intende utilizzare un codice di esercente secondo la raccomandazione UIT-T M.1400[^164], deve inoltrare una domanda all’UFCOM.
 
 <sup>2</sup> Se la domanda adempie le condizioni richieste, l’UFCOM la trasmette all’organismo internazionale competente per l’attribuzione.
 
@@ -843,25 +843,25 @@ Ogni elemento d’indirizzo attribuito può essere riattribuito immediatamente d
 
 <sup>2</sup> Può concludere accordi internazionali di natura tecnica o amministrativa che rientrano nel campo di applicazione della presente ordinanza.
 
-<sup>3</sup> ...[^164]
+<sup>3</sup> ...[^165]
 
 ## Sezione 2: Disposizioni transitorie
 
-###### Art. 53[^165]
+###### Art. 53[^166]
 
-###### Art. 54[^166] Numeri brevi
+###### Art. 54[^167] Numeri brevi
 
 <sup>1</sup> I numeri 1600, 161, 162 e 164 possono rimanere in funzione fintanto che i titolari non rinunciano all’esercizio, ma al massimo fino al 31 dicembre 2022. Possono essere utilizzati solo conformemente alla decisione di attribuzione. Se in un anno civile non è raggiunto il numero di 500 000 chiamate, il numero in questione può essere revocato. Non è consentito rilevare i numeri né assegnarli ad altri titolari.
 
-<sup>2</sup> I fornitori di servizi di soccorso stradale titolari del numero 140 devono cessare l’utilizzazione di questo numero entro il 31 dicembre 2025. Informano le persone che chiamano della sua imminente messa fuori servizio, ma non hanno il diritto di indicare loro un numero di sostituzione.[^167]
+<sup>2</sup> I fornitori di servizi di soccorso stradale titolari del numero 140 devono cessare l’utilizzazione di questo numero entro il 31 dicembre 2025. Informano le persone che chiamano della sua imminente messa fuori servizio, ma non hanno il diritto di indicare loro un numero di sostituzione.[^168]
 
-###### Art. 54a[^168]
+###### Art. 54a[^169]
 
-###### Art. 55 e 56[^169]
+###### Art. 55 e 56[^170]
 
-###### Art. 56a[^170]
+###### Art. 56a[^171]
 
-###### Art. 56b e 56c [^171]
+###### Art. 56b e 56c [^172]
 
 ## Sezione 3: Entrata in vigore
 
@@ -892,7 +892,7 @@ DSA (Directory System Agent)
 - – first level DSA: il sistema di elenchi che permette l’accesso all’elenco globale conformemente alla raccomandazione UIT-T X.500<sup>a</sup> e alla norma ISO/IEC 9594<sup>b</sup>;
 - – second level DSA: il sistema di elenchi subordinato gerarchicamente al first level DSA;
 
-ETSI (European Telecommunications Standard Institute): Istituto europeo delle norme di telecomunicazione;
+ETSI (European Telecommunications Standards Institute): Istituto europeo delle norme di telecomunicazione;
 
 fuori servizio: nell’ambito dei numeri attribuiti individualmente, quest’espressione significa che il numero non è attivo nella rete svizzera di telecomunicazione;
 
@@ -984,133 +984,134 @@ UIT-T: settore della standardizzazione dell’Unione internazionale delle teleco
 [^39]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
 [^40]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
 [^41]: RS 235.1
-[^42]: Abrogati dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^43]: Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^44]: Introdotto dal n. I dell’O del 4 nov. 2009 (RU 2009 5845). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^45]: Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^46]: Abrogati dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^47]: Introdotto dall’all. n. I dell’O del 4 nov. 2009 (RU 2009 5845). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^48]: Abrogati dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^49]: Introdotta dal n. I dell’O del 19 gen. 2005, in vigore dal 1° ott. 2005 (RU 2005 691).
-[^50]: Introdotto dall’all. n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
-[^51]: Entrato in vigore il 1° ott. 2005.
-[^52]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^53]: Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
-[^54]: Entrato in vigore il 1° ott. 2005.
+[^42]: Nuovo testo giusta l’all. 2 n. II 88 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^43]: Abrogati dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^44]: Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^45]: Introdotto dal n. I dell’O del 4 nov. 2009 (RU 2009 5845). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^46]: Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^47]: Abrogati dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^48]: Introdotto dall’all. n. I dell’O del 4 nov. 2009 (RU 2009 5845). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^49]: Abrogati dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^50]: Introdotta dal n. I dell’O del 19 gen. 2005, in vigore dal 1° ott. 2005 (RU 2005 691).
+[^51]: Introdotto dall’all. n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
+[^52]: Entrato in vigore il 1° ott. 2005.
+[^53]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^54]: Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
 [^55]: Entrato in vigore il 1° ott. 2005.
-[^56]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^57]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^58]: Introdotta dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
-[^59]: Nuova espr. giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243). Di detta mod. é tenuto conto in tutto il presente testo.
-[^60]: Nuovo testo giusta il n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
-[^61]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^62]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^63]: Nuova espr. giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243). Di detta mod. é tenuto conto in tutto il presente testo.
-[^64]: Nuovo testo giusta il n. I dell’O del 19 ott. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^65]: Abrogato dal n. I dell’O del 22 giu. 2005, con effetto dal 1° ago. 2005 (RU 2005 3383).
-[^66]: Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
-[^67]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^56]: Entrato in vigore il 1° ott. 2005.
+[^57]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^58]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^59]: Introdotta dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+[^60]: Nuova espr. giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243). Di detta mod. é tenuto conto in tutto il presente testo.
+[^61]: Nuovo testo giusta il n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
+[^62]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^63]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^64]: Nuova espr. giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243). Di detta mod. é tenuto conto in tutto il presente testo.
+[^65]: Nuovo testo giusta il n. I dell’O del 19 ott. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^66]: Abrogato dal n. I dell’O del 22 giu. 2005, con effetto dal 1° ago. 2005 (RU 2005 3383).
+[^67]: Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
 [^68]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^69]: Introdotto dal n. I dell’O del 19 feb. 2003 (RU 2003 397). Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^70]: Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^71]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^72]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^69]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^70]: Introdotto dal n. I dell’O del 19 feb. 2003 (RU 2003 397). Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^71]: Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^72]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
 [^73]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^74]: RS 241
-[^75]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^76]: Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
-[^77]: Abrogato dal n. I dell’O del 19 gen. 2005, con effetto dal 1° feb. 2005 (RU 2005 691).
-[^78]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^79]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^80]: Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^81]: Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
-[^82]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^83]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^84]: Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726). Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^85]: Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^86]: Introdotto dall’all. n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
-[^87]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^88]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^89]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^90]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^91]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4051).
-[^92]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^93]: Introdotto dal n. I dell’O del 5 nov. 2014 (RU 2014 4173). Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^94]: Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^95]: Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^96]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^74]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^75]: RS 241
+[^76]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^77]: Introdotto dal n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+[^78]: Abrogato dal n. I dell’O del 19 gen. 2005, con effetto dal 1° feb. 2005 (RU 2005 691).
+[^79]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^80]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^81]: Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^82]: Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+[^83]: Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^84]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^85]: Introdotto dal n. I dell’O del 31 ott. 2001 (RU 2001 2726). Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^86]: Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^87]: Introdotto dall’all. n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
+[^88]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^89]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^90]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^91]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^92]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4051).
+[^93]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^94]: Introdotto dal n. I dell’O del 5 nov. 2014 (RU 2014 4173). Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^95]: Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^96]: Introdotto dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
 [^97]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^98]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
-[^99]: Introdotto dal n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
-[^100]: Nuovo testo giusta il n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
-[^101]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^98]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^99]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
+[^100]: Introdotto dal n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
+[^101]: Nuovo testo giusta il n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
 [^102]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^103]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
-[^104]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^105]: Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^106]: Abrogato dal n. I dell’O del 5 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 4775).
-[^107]: Introdotto dal n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
-[^108]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
-[^109]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
-[^110]: Nuovo testo giusta il n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
-[^111]: Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
-[^112]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^113]: Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
-[^114]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^115]: RS 784.101.1
-[^116]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^103]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^104]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
+[^105]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^106]: Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^107]: Abrogato dal n. I dell’O del 5 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 4775).
+[^108]: Introdotto dal n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
+[^109]: Introdotto dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 1039).
+[^110]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
+[^111]: Nuovo testo giusta il n. I dell’O del 19 feb. 2003, in vigore dal 1° mar. 2003 (RU 2003 397).
+[^112]: Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 1039). Abrogato dal n. I dell’O del 5 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4173).
+[^113]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^114]: Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5845).
+[^115]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^116]: RS 784.101.1
 [^117]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^118]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^119]: Nuovo testo giusta il n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
-[^120]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^118]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^119]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^120]: Nuovo testo giusta il n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
 [^121]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
 [^122]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^123]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^124]: Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
-[^125]: Questa norma può essere ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^126]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^127]: Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
-[^128]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
-[^129]: Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
-[^130]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
-[^131]: Nuovo testo giusta il n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
+[^123]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^124]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^125]: Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normalizzazione, rue de Varembé 1, 1211 Ginevra 20.
+[^126]: Questa norma può essere ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^127]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^128]: Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
+[^129]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
+[^130]: Questa norma può essere ottenuta presso il Segretariato dell’Organizzazione internazionale di normazione, 1, rue de Varembé, 1211 Ginevra 20.
+[^131]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
 [^132]: Nuovo testo giusta il n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
-[^133]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^134]: Questa norma è ottenibile presso il Segretariato dell’Organizzazione internazionale di normalizzazione, 1, Rue de Varembé, 1211 Ginevra 20.
-[^135]: Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^136]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^137]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
+[^133]: Nuovo testo giusta il n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
+[^134]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^135]: Questa norma è ottenibile presso il Segretariato dell’Organizzazione internazionale di normalizzazione, 1, Rue de Varembé, 1211 Ginevra 20.
+[^136]: Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
+[^137]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
 [^138]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
-[^139]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
-[^140]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^139]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
+[^140]: Introdotto dal n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005 (RU 2005 691).
 [^141]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^142]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
-[^143]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^144]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^145]: Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
-[^146]: Nuovo testo giusta il n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 4775).
-[^147]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^148]: Introdotto dal n. I dell’O del 5 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 4775).
-[^149]: Introdotto dal n. I dell’O del 14 dic. 1998 (RU 1999 378). Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^150]: Introdotto dal n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
-[^151]: Questa norma è ottenibile presso l’Istituto europeo delle norme di telecomunicazione, 650 route des Lucioles, 06921 Sophia Antipolis, Francia.
-[^152]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6581).
-[^153]: RS 0.784.403.1
-[^154]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^155]: RS 784.102.1
-[^156]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^157]: RS 784.102.1
-[^158]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^159]: RS 0.784.403.1
-[^160]: RS 784.102.1
-[^161]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^162]: Nuovo testo giusta il n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
-[^163]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
-[^164]: Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
-[^165]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
-[^166]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4051).
-[^167]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
-[^168]: Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
-[^169]: Abrogati dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
-[^170]: Introdotto dal n. I dell’O del 19 dic. 2001 (RU 2002 273). Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
-[^171]: Introdotti dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Abrogati dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+[^142]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^143]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° feb. 1999 (RU 1999 378).
+[^144]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^145]: Nuovo testo giusta il n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^146]: Introdotto dal n. I dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4173).
+[^147]: Nuovo testo giusta il n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 4775).
+[^148]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^149]: Introdotto dal n. I dell’O del 5 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 4775).
+[^150]: Introdotto dal n. I dell’O del 14 dic. 1998 (RU 1999 378). Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^151]: Introdotto dal n. I dell’O del 31 ott. 2001, in vigore dal 15 nov. 2001 (RU 2001 2726).
+[^152]: Questa norma è ottenibile presso l’Istituto europeo delle norme di telecomunicazione, 650 route des Lucioles, 06921 Sophia Antipolis, Francia.
+[^153]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6581).
+[^154]: RS 0.784.403.1
+[^155]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^156]: RS 784.102.1
+[^157]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^158]: RS 784.102.1
+[^159]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^160]: RS 0.784.403.1
+[^161]: RS 784.102.1
+[^162]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^163]: Nuovo testo giusta il n. I dell’O del 5 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1093).
+[^164]: Raccomandazione dell’UIT-T, può essere ottenuta presso l’Unione internazionale delle telecomunicazioni, Place des Nations, 1211 Ginevra, o consultata all’indirizzo Internet www.itu.int
+[^165]: Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+[^166]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6243).
+[^167]: Nuovo testo giusta il n. I dell’O del 7 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4051).
+[^168]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6243).
+[^169]: Introdotto dal n. I dell’O del 5 apr. 2000 (RU 2000 1093). Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+[^170]: Abrogati dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+[^171]: Introdotto dal n. I dell’O del 19 dic. 2001 (RU 2002 273). Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
+[^172]: Introdotti dal n. I dell’O del 19 gen. 2005 (RU 2005 691). Abrogati dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 1039).
