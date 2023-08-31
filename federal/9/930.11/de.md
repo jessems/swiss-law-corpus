@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/347"
 title: "Bundesgesetz vom 12. Juni 2009 über die Produktesicherheit (PrSG)"
 short: "PrSG"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/347/20100701/de/xml/fedlex-data-admin-ch-eli-cc-2010-347-20100701-de-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/347/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2010-347-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Produktesicherheit
 
 (PrSG)
 
-vom 12. Juni 2009 (Stand am 1. Juli 2010)
+vom 12. Juni 2009 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -106,7 +106,7 @@ Die Pflichten nach diesem Abschnitt müssen erfüllt werden:
 
 <sup>2</sup> Er berücksichtigt dabei das entsprechende internationale Recht.
 
-###### Art. 5 Erfüllung der grundlegenden Sicherheits- und Gesundheitsanforderungen
+###### Art. 5 Erfüllung der grundlegenden Sicherheits- und <br>Gesundheitsanforderungen
 
 <sup>1</sup> Wer ein Produkt in Verkehr bringt, muss nachweisen können, dass es die grundlegenden Sicherheits- und Gesundheitsanforderungen erfüllt. Der Nachweis der Konformität richtet sich nach den Artikeln 17 und 18 des Bundesgesetzes vom 6. Oktober 1995[^3] über die technischen Handelshemmnisse.
 
@@ -201,7 +201,7 @@ Die Vollzugsorgane unterstehen der Schweigepflicht, soweit ihre Wahrnehmungen ni
 
 ###### Art. 13 Datenschutz und Amtshilfe
 
-<sup>1</sup> Die Vollzugsorgane sind berechtigt, Personendaten einschliesslich Daten über administrative und strafrechtliche Verfolgungen und Sanktionen zu bearbeiten. Dabei gelten die Bestimmungen über die Beschaffung von Personendaten nach Artikel 18 des Bundesgesetzes vom 19. Juni 1992[^5] über den Datenschutz.
+<sup>1</sup> Die Vollzugsorgane sind berechtigt, Personendaten, einschliesslich Daten über administrative und strafrechtliche Verfolgungen und Sanktionen, zu bearbeiten.[^5]
 
 <sup>2</sup> Die Vollzugsorgane können diese Daten elektronisch aufbewahren und, soweit für den einheitlichen Vollzug dieses Gesetzes erforderlich, untereinander austauschen.
 
@@ -281,11 +281,11 @@ Datum des Inkrafttretens: 1. Juli 2010[^12]
 [^2]: BBl 2008 7407
 [^3]: SR 946.51
 [^4]: SR 172.021
-[^5]: SR 235.1
+[^5]: Fassung gemäss Anhang 1 Ziff. II 88 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^6]: SR 946.51
 [^7]: SR 946.51
 [^8]: SR 313.0
 [^9]: SR 311.0
-[^10]: [AS 1977 2370, 1995 2766, 2006 2197 Anhang Ziff. 97]
+[^10]: [AS 1977 2370; 1995 2766; 2006 2197 Anhang Ziff. 97]
 [^11]: Die Änd. können unter AS 2010 2573 konsultiert werden.
 [^12]: BRB vom 19. Mai 2010

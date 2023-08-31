@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/347"
 title: "Legge federale del 12 giugno 2009 sulla sicurezza dei prodotti (LSPro)"
 short: "LSPro"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/347/20100701/it/xml/fedlex-data-admin-ch-eli-cc-2010-347-20100701-it-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/347/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2010-347-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla sicurezza dei prodotti
 
 (LSPro)
 
-del 12 giugno 2009 (Stato 1° luglio 2010)
+del 12 giugno 2009 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -106,7 +106,7 @@ Gli obblighi previsti nella presente sezione incombono:
 
 <sup>2</sup> A tal fine tiene conto del diritto internazionale in materia.
 
-###### Art. 5 Conformità con i requisiti essenziali di sicurezza e di tutela della salute
+###### Art. 5 Conformità con i requisiti essenziali di sicurezza e di tutela <br>della salute
 
 <sup>1</sup> Chiunque immette in commercio un prodotto deve poter dimostrare che esso soddisfa i requisiti essenziali di sicurezza e di tutela della salute. La prova della conformità è retta dagli articoli 17 e 18 della legge federale del 6 ottobre 1995[^3] sugli ostacoli tecnici al commercio.
 
@@ -168,7 +168,7 @@ Il produttore o un altro responsabile dell’immissione in commercio che constat
 
 ###### Art. 9 Sorveglianza del mercato e vigilanza sull’esecuzione
 
-Il Consiglio federale disciplina la sorveglianza dei prodotti sul mercato e vigila sull’esecuzione.
+Il Consiglio federale disciplina la sorveglianza dei prodotti sul mercato e vigila <br>sull’esecuzione.
 
 ###### Art. 10 Controlli e misure amministrative
 
@@ -201,7 +201,7 @@ Gli organi di esecuzione devono mantenere il segreto, per quanto i loro accertam
 
 ###### Art. 13 Protezione dei dati e assistenza amministrativa
 
-<sup>1</sup> Gli organi di esecuzione sono autorizzati a trattare dati personali, compresi quelli concernenti procedimenti e sanzioni amministrativi o penali. A tal fine si applicano le disposizioni concernenti la raccolta di dati personali di cui all’articolo 18 della legge federale del 19 giugno 1992[^5] sulla protezione dei dati.
+<sup>1</sup> Gli organi di esecuzione sono autorizzati a trattare dati personali, compresi quelli concernenti procedimenti e sanzioni amministrativi o penali.[^5]
 
 <sup>2</sup> Gli organi di esecuzione possono conservare tali dati in forma elettronica e, per quanto necessario per un’esecuzione uniforme della presente legge, scambiarseli.
 
@@ -261,7 +261,7 @@ Il perseguimento penale spetta ai Cantoni.
 
 <sup>2</sup> Le leggi qui appresso sono modificate come segue:
 
-…[^11]
+...[^11]
 
 ###### Art. 21 Disposizioni transitorie
 
@@ -281,11 +281,11 @@ Data dell’entrata in vigore:[^12] 1° luglio 2010
 [^2]: FF 2008 6513
 [^3]: RS 946.51
 [^4]: RS 172.021
-[^5]: RS 235.1
+[^5]: Nuovo testo giusta l’all. 1 n. II 88 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^6]: RS 946.51
 [^7]: RS 946.51
 [^8]: RS 313.0
 [^9]: RS 311.0
 [^10]: [RU 1977 2370, 1995 2766, 2006 2197 all. n. 97].
-[^11]: Le modifiche possono essere consultate alla RU 2010 2573.
-[^12]: DCF del 19 mag. 2010
+[^11]: Le mod. possono essere consultate alla RU 2010 2573.
+[^12]: DCF del 19 mag. 2010.
