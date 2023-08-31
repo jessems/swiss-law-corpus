@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Legge federale del 13 dicembre 1996 sul materiale bellico (LMB)"
 short: "LMB"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20230701-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20230901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul materiale bellico
 
 (LMB)
 
-del 13 dicembre 1996 (Stato 1° luglio 2023)
+del 13 dicembre 1996 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -370,7 +370,7 @@ I titolari di un’autorizzazione giusta la presente legge e i titolari e il per
 
 <sup>1</sup> Il Consiglio federale designa un Ufficio centrale per la repressione delle attività illegali concernenti materiale bellico.
 
-<sup>2</sup> L’Ufficio centrale collabora all’esecuzione della presente legge e alla prevenzione dei reati e notifica alle autorità di perseguimento penale competenti le infrazioni alle disposizioni della presente legge. Esso è autorizzato a trattare dati personali, compresi i dati personali degni di particolare protezione e i profili della personalità, nella misura e per il periodo richiesti dal suo mandato.[^37]
+<sup>2</sup> L’Ufficio centrale collabora all’esecuzione della presente legge e alla prevenzione dei reati e notifica alle autorità di perseguimento penale competenti le infrazioni alle disposizioni della presente legge.[^37] Esso è autorizzato a trattare dati personali, compresi quelli necessari per valutare il pericolo che una persona commetta infrazioni alla presente legge, a prescindere dal fatto che si tratti o meno di dati personali degni di particolare protezione, nella misura e per il periodo richiesti dall’esecuzione del suo mandato.[^38]
 
 ###### Art. 31 Emolumenti
 
@@ -390,16 +390,16 @@ Chiunque, intenzionalmente:
 
 - a. senza autorizzazione o contravvenendo alle condizioni o oneri stabiliti nell’autorizzazione fabbrica, importa, fa transitare, esporta, commercia o procura materiale bellico, oppure stipula contratti per il trasferimento di beni immateriali, «know how» compreso, che concernono materiale bellico o per il conferimento di diritti sugli stessi beni;
 - b. in una domanda fornisce indicazioni inesatte o incomplete, determinanti per il rilascio dell’autorizzazione, oppure fa uso di una siffatta domanda allestita da un terzo;
-- c.[^38] omette di notificare o non notifica correttamente materiale bellico destinato all’importazione, all’esportazione o al transito;
+- c.[^39] omette di notificare o non notifica correttamente materiale bellico destinato all’importazione, all’esportazione o al transito;
 - d. fornisce, trasferisce o procura materiale bellico a un destinatario o a un luogo di destinazione diverso da quello menzionato nell’autorizzazione;
 - e. trasferisce beni immateriali, «know how» compreso, o conferisce diritti sugli stessi beni a un destinatario o a un luogo di destinazione diverso da quello menzionato nell’autorizzazione;
 - f. partecipa al finanziamento di un traffico illecito di materiale bellico o svolge attività di mediazione per il finanziamento di un tale traffico
 
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^39]
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^40]
 
-<sup>2</sup> Nei casi gravi, la pena è una pena detentiva da uno a dieci anni.[^40]
+<sup>2</sup> Nei casi gravi, la pena è una pena detentiva da uno a dieci anni.[^41]
 
-<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^41]
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^42]
 
 <sup>4</sup> Ove si tratti di importazione o di transito non permessi, è parimenti punibile l’infrazione commessa all’estero.
 
@@ -409,15 +409,15 @@ Chiunque, intenzionalmente:
 
 Chiunque, intenzionalmente e senza poter far valere una deroga giusta l’articolo 7 capoverso 2:
 
-- a. sviluppa, fabbrica, procura, acquista, fornisce ad altri[^42], importa, esporta, fa transitare, deposita[^43] armi atomiche, biologiche o chimiche (armi ABC) o ne dispone in altro modo;
-- b. induce altri[^44] a commettere una delle infrazioni definite nella lettera a, oppure
+- a. sviluppa, fabbrica, procura, acquista, fornisce ad altri[^43], importa, esporta, fa transitare, deposita[^44] armi atomiche, biologiche o chimiche (armi ABC) o ne dispone in altro modo;
+- b. induce altri[^45] a commettere una delle infrazioni definite nella lettera a, oppure
 - c. favorisce una delle infrazioni definite nella lettera a,
 
-è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.[^45]
+è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.[^46]
 
-<sup>2</sup> ...[^46]
+<sup>2</sup> ...[^47]
 
-<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva sino a un anno o una pena pecuniaria.[^47]
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva sino a un anno o una pena pecuniaria.[^48]
 
 <sup>4</sup>
 
@@ -426,7 +426,7 @@ L’infrazione commessa all’estero è punibile, indipendentemente dal diritto 
 - a. viola convenzioni internazionali che vincolano la Svizzera, e
 - b. l’autore è cittadino svizzero o è domiciliato in Svizzera.
 
-<sup>5</sup> L’articolo 7 capoversi 4 e 5 del Codice penale[^48] è applicabile.[^49]
+<sup>5</sup> L’articolo 7 capoversi 4 e 5 del Codice penale[^49] è applicabile.[^50]
 
 ###### Art. 35 Inosservanza del divieto di mine antiuomo
 
@@ -434,17 +434,17 @@ L’infrazione commessa all’estero è punibile, indipendentemente dal diritto 
 
 Chiunque, intenzionalmente e senza poter far valere una deroga secondo l’articolo 8 capoverso 2:
 
-- a. sviluppa, fabbrica, procura, acquista, fornisce ad altri[^50], importa, esporta, fa transitare, deposita mine antiuomo o ne dispone in altro modo;
-- b. induce altri[^51] a commettere una delle infrazioni definite nella lettera a, o
+- a. sviluppa, fabbrica, procura, acquista, fornisce ad altri[^51], importa, esporta, fa transitare, deposita mine antiuomo o ne dispone in altro modo;
+- b. induce altri[^52] a commettere una delle infrazioni definite nella lettera a, o
 - c. favorisce una delle infrazioni definite nella lettera a,
 
-è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.[^52]
+è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.[^53]
 
-<sup>2</sup> ...[^53]
+<sup>2</sup> ...[^54]
 
-<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva sino a un anno o una pena pecuniaria.[^54]
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva sino a un anno o una pena pecuniaria.[^55]
 
-###### Art. 35a[^55] Inosservanza del divieto di munizioni a grappolo
+###### Art. 35a[^56] Inosservanza del divieto di munizioni a grappolo
 
 <sup>1</sup>
 
@@ -456,15 +456,15 @@ Chiunque, intenzionalmente e senza poter far valere una deroga secondo l’artic
 
 è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.
 
-<sup>2</sup> ...[^56]
+<sup>2</sup> ...[^57]
 
 <sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva sino a un anno o una pena pecuniaria.
 
-###### Art. 35b[^57] Inosservanza del divieto di finanziamento
+###### Art. 35b[^58] Inosservanza del divieto di finanziamento
 
 <sup>1</sup> Chiunque, intenzionalmente e senza poter far valere una deroga secondo gli articoli 7 capoverso 2, 8 capoverso 2 o 8*a* capoverso 3, infrange il divieto di finanziamento di cui agli articoli 8*b* o 8*c* è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
-<sup>2</sup> ...[^58]
+<sup>2</sup> ...[^59]
 
 <sup>3</sup> Non si rende punibile secondo la presente disposizione chi si limita a tollerare l’eventualità di un’infrazione al divieto di finanziamento di cui agli articoli 8*b* o 8*c*.
 
@@ -477,25 +477,25 @@ Chiunque, intenzionalmente:
 - a. rifiuta di fornire informazioni, documenti o l’accesso ai locali commerciali secondo gli articoli 27 e 28 capoverso 1 o fornisce false indicazioni in merito;
 - b. contravviene in altro modo a una disposizione della presente legge o a una disposizione esecutiva o a una decisione emanata sotto la comminatoria della pena prevista dal presente articolo, senza che tale comportamento sia punibile secondo un’altra fattispecie penale,
 
-è punito con la multa fino a 100 000 franchi.[^59]
+è punito con la multa fino a 100 000 franchi.[^60]
 
 <sup>2</sup> Il tentativo e la complicità sono punibili.
 
 <sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 40 000 franchi.
 
-<sup>4</sup> L’azione penale si prescrive in cinque anni.[^60]
+<sup>4</sup> L’azione penale si prescrive in cinque anni.[^61]
 
 ###### Art. 37 Infrazioni commesse nell’ambito della conduzione aziendale
 
-Se l’infrazione è commessa nell’ambito della conduzione aziendale, è applicabile l’articolo 6 della legge del 22 marzo 1974[^61] sul diritto penale amministrativo.
+Se l’infrazione è commessa nell’ambito della conduzione aziendale, è applicabile l’articolo 6 della legge del 22 marzo 1974[^62] sul diritto penale amministrativo.
 
-###### Art. 38[^62] Confisca di materiale bellico
+###### Art. 38[^63] Confisca di materiale bellico
 
-Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca del materiale bellico in causa nella misura in cui non è data la garanzia di un ulteriore impiego conforme al diritto. Il materiale bellico confiscato nonché l’eventuale ricavo della realizzazione sono devoluti alla Confederazione; è fatta salva l’applicazione della legge federale del 19 marzo 2004[^63] sulla ripartizione dei valori patrimoniali confiscati.
+Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca del materiale bellico in causa nella misura in cui non è data la garanzia di un ulteriore impiego conforme al diritto. Il materiale bellico confiscato nonché l’eventuale ricavo della realizzazione sono devoluti alla Confederazione; è fatta salva l’applicazione della legge federale del 19 marzo 2004[^64] sulla ripartizione dei valori patrimoniali confiscati.
 
-###### Art. 39[^64] Confisca di valori patrimoniali
+###### Art. 39[^65] Confisca di valori patrimoniali
 
-I valori patrimoniali confiscati e i risarcimenti equivalenti sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 2004[^65] sulla ripartizione dei valori patrimoniali confiscati.
+I valori patrimoniali confiscati e i risarcimenti equivalenti sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 2004[^66] sulla ripartizione dei valori patrimoniali confiscati.
 
 ###### Art. 40 Giurisdizione, obbligo di denuncia
 
@@ -543,19 +543,19 @@ Se lo Stato estero accorda la reciprocità, le autorità federali di cui al capo
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni d’esecuzione.
 
-<sup>2</sup> ...[^66]
+<sup>2</sup> ...[^67]
 
 ###### Art. 44 Diritto previgente: abrogazione
 
-La legge federale del 30 giugno 1972[^67] sul materiale bellico è abrogata.
+La legge federale del 30 giugno 1972[^68] sul materiale bellico è abrogata.
 
 ###### Art. 45 Modifica di altri atti legislativi
 
-...[^68]
+...[^69]
 
 ###### Art. 46 Disposizioni transitorie
 
-<sup>1</sup> ...[^69]
+<sup>1</sup> ...[^70]
 
 <sup>2</sup> I contratti relativi al trasferimento di beni immateriali, «know how» compreso, o al conferimento di diritti sugli stessi beni conclusi prima dell’entrata in vigore della presente legge non sono sottoposti ad autorizzazione secondo la presente legge.
 
@@ -567,7 +567,7 @@ La legge federale del 30 giugno 1972[^67] sul materiale bellico è abrogata.
 
 <sup>3</sup> Il Consiglio federale disciplina il commercio di polvere da sparo destinata ad usi civili, fintanto che saranno entrate in vigore norme legislative specifiche.
 
-Data dell’entrata in vigore: 1° aprile 1998[^70]
+Data dell’entrata in vigore: 1° aprile 1998[^71]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. II 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
@@ -606,36 +606,37 @@ Data dell’entrata in vigore: 1° aprile 1998[^70]
 [^35]: RS 172.021
 [^36]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
 [^37]: Nuovo testo giusta il n. I 6 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^38]: Nuovo testo giusta l’all. n. 5 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^39]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^40]: Nuovo testo giusta il n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^38]: Nuovo testo del per. giusta l’all. 1 n. II 43 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^39]: Nuovo testo giusta l’all. n. 5 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^40]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
 [^41]: Nuovo testo giusta il n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^42]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^42]: Nuovo testo giusta il n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^43]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
 [^44]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^45]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^46]: Abrogato dal n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^47]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^48]: RS 311.0
-[^49]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^50]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^45]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^46]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^47]: Abrogato dal n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^48]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^49]: RS 311.0
+[^50]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
 [^51]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^52]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^53]: Abrogato dal n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^54]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^55]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^56]: Abrogato dal n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^57]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^58]: Abrogato dal n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^59]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^60]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^61]: RS 313.0
-[^62]: Nuovo testo giusta il n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^63]: RS 312.4
-[^64]: Nuovo testo giusta l’all. n. 3 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
-[^65]: RS 312.4
-[^66]: Abrogato dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, con effetto dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^67]: [RU 1973 113]
-[^68]: Le mod. possono essere consultate alla RU 1998 794.
-[^69]: Abgrogato dal n. II 23 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^70]: DCF del 25 feb. 1998.
+[^52]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^53]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^54]: Abrogato dal n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^55]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^56]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; £FF 2011 5323).
+[^57]: Abrogato dal n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^58]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^59]: Abrogato dal n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^60]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^61]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^62]: RS 313.0
+[^63]: Nuovo testo giusta il n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^64]: RS 312.4
+[^65]: Nuovo testo giusta l’all. n. 3 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
+[^66]: RS 312.4
+[^67]: Abrogato dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, con effetto dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^68]: [RU 1973 113]
+[^69]: Le mod. possono essere consultate alla RU 1998 794.
+[^70]: Abgrogato dal n. II 23 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^71]: DCF del 25 feb. 1998.
