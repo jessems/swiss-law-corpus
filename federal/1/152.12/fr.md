@@ -4,8 +4,8 @@ sr: "152.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/186"
 title: "Règlement du 17 janvier 2006 sur l'archivage au Tribunal pénal fédéral"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/186/20070101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-186-20070101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/186/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2006-186-20230901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Règlement<br>sur l’archivage au Tribunal pénal fédéral
 
-du 17 janvier 2006 (État le 1<sup>er</sup> janvier 2007)
+du 17 janvier 2006 (État le 1<sup>er</sup> septembre 2023)
 
 Le Tribunal pénal fédéral,
 
@@ -39,9 +39,9 @@ arrête:
 
 <sup>2</sup> Les documents qui ont une valeur juridique, politique, économique, historique, sociale ou culturelle pour l’histoire et l’évolution du Tribunal pénal fédéral sont archivés.
 
-###### Art. 3 Dossiers pénaux
+###### Art. 3 Actes de procédure[^3]
 
-<sup>1</sup> Les actes des causes dans lesquelles le Tribunal pénal fédéral statue en tant qu’autorité de recours ou de première instance sont durablement archivés.
+<sup>1</sup> Toutes les cours du Tribunal pénal fédéral archivent durablement les actes des procédures dans lesquelles elles statuent.[^4]
 
 <sup>2</sup> Le président de la cour appelée à statuer peut, dans un cas concret, y ajouter d’autres actes.
 
@@ -51,7 +51,7 @@ Les dossiers relatifs aux contrôles téléphoniques et à l’investigation sec
 
 ###### Art. 5 Dossiers concernant le personnel et la comptabilité
 
-<sup>1</sup> Les dossiers concernant le personnel sont archivés selon les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^3].
+<sup>1</sup> Les dossiers concernant le personnel sont archivés selon les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^5].[^6]
 
 <sup>2</sup> Les pièces comptables sont archivées selon le droit fédéral en vigueur.
 
@@ -83,7 +83,7 @@ Les actes (dossiers, moyens de preuve, etc.) mis à disposition par d’autres a
 
 <sup>2</sup> Les dossiers sont soumis au délai de protection de 50 ans prévu par l’art. 11 LAr, à moins que les parties à la procédure n’aient été exclusivement des institutions ou des établissements publics.
 
-<sup>3</sup> D’autres documents peuvent bénéficier du délai de protection de 50 ans s’ils contiennent des données personnelles particulièrement dignes de protection.
+<sup>3</sup> D’autres documents peuvent bénéficier du délai de protection de 50 ans s’ils contiennent des données sensibles.[^7]
 
 <sup>4</sup> Les procès-verbaux des séances plénières, de la direction du tribunal et des cours sont soumis au délai de protection de 50 ans.
 
@@ -148,9 +148,9 @@ Elle doit fournir les informations suivantes:
 
 # Section 4 Voies de droit, émoluments et entrée en force
 
-###### Art. 18[^4] Recours
+###### Art. 18[^8] Recours
 
-Les art. 82 à 89 de la loi du 17 juin 2005 sur le Tribunal fédéral[^5] s’appliquent aux voies de recours.
+Les art. 82 à 89 de la loi du 17 juin 2005 sur le Tribunal fédéral[^9] s’appliquent aux voies de recours.
 
 ###### Art. 19 Emoluments
 
@@ -158,7 +158,7 @@ Les art. 82 à 89 de la loi du 17 juin 2005 sur le Tribunal fédéral[^5] s’ap
 
 <sup>2</sup> D’autres prestations, de même que la reproduction de documents, seront facturées en fonction du temps et du matériel utilisés.
 
-<sup>3</sup> L’ordonnance du 24 août 1994 sur les émoluments administratifs du Tribunal fédéral[^6] est applicable par analogie.
+<sup>3</sup> L’ordonnance du 24 août 1994 sur les émoluments administratifs du Tribunal fédéral[^10] est applicable par analogie.
 
 ###### Art. 20 Entrée en vigueur
 
@@ -166,7 +166,11 @@ Le présent règlement entre en vigueur avec effet rétroactif le 1<sup>er</sup>
 
 [^1]: RS 152.1
 [^2]: RS 152.11
-[^3]: RS 235.1
-[^4]: Nouvelle teneur selon le ch. I de l’O du TPF du 29 août 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4457).
-[^5]: RS 173.110
-[^6]: RS 173.118.2
+[^3]: Nouvelle teneur selon le ch. I de l’O du TPF du 9 mars 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 209).
+[^4]: Nouvelle teneur selon le ch. I de l’O du TPF du 9 mars 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 209).
+[^5]: RS 235.1
+[^6]: Nouvelle teneur selon le ch. I de l’O du TPF du 9 mars 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 209).
+[^7]: Nouvelle teneur selon le ch. I de l’O du TPF du 9 mars 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 209).
+[^8]: Nouvelle teneur selon le ch. I de l’O du TPF du 29 août 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4457).
+[^9]: RS 173.110
+[^10]: RS 173.118.2
