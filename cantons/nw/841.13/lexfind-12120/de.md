@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "841.13"
 title: "Vollzugsverordnung über die Beiträge an Abwehrmassnahmen sowie die Schatzung und Vergütung von Wildschäden"
 lang: "de"
-version: "2008-06-15"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/841.13/versions/690/show_as_json"
+version: "2023-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/841.13/versions/1143/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12120"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>über die Beiträge an Abwehrmassnahmen sowie die Schatzun
 
 (Wildschadenverordnung)
 
-vom 02.06.2008 (Stand 15.06.2008)
+vom 02.06.2008 (Stand 01.09.2023)
 
 Der Regierungsrat von Nidwalden,
 
@@ -50,7 +50,7 @@ beschliesst:
 
 ###### § 4 Beurteilung von Abwehrmassnahmen im Wald
 
-<sup>1</sup> Für die Beurteilung der Abwehrmassnahmen im Wald holt das Amt die Stellungnahme des Amtes für Wald und Energie ein.
+<sup>1</sup> Für die Beurteilung der Abwehrmassnahmen im Wald holt das Amt die Stellungnahme des Amtes für Wald und Naturgefahren ein. \*
 
 ###### § 5 Entscheid
 
@@ -164,7 +164,7 @@ beschliesst:
 
 ###### § 17 Forstwirtschaftliche Schäden
 
-<sup>1</sup> Für die Ermittlung forstwirtschaftlicher Schäden holt das Amt die Stellungnahme des Amtes für Wald und Energie ein.
+<sup>1</sup> Für die Ermittlung forstwirtschaftlicher Schäden holt das Amt die Stellungnahme des Amtes für Wald und Naturgefahren ein. \*
 
 <sup>2</sup> Die Schadenerfassung erfolgt objektweise, bezogen auf eine lokalisierbare Jungwuchs- und Pflanzenfläche oder einen eindeutig abgrenzbaren Bestand.
 
@@ -229,12 +229,16 @@ A 2008, 1175
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 02.06.2008 | 15.06.2008 | Erlass | Erstfassung | A 2008, 1175 |
+| 16.05.2023 | 01.09.2023 | § 4 Abs. 1 | geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 17 Abs. 1 | geändert | 2023-018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.06.2008 | 15.06.2008 | Erstfassung | A 2008, 1175 |
+| § 4 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
+| § 17 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
 
 [^1]: NG 841.1
 [^2]: NG 831.1; NG 831.11
