@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)"
 short: "LAVS"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-63-837_843_843-20230101-fr-xml-15.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-63-837_843_843-20230901-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’assurance-vieillesse et survivants
 
 (LAVS)[^1]
 
-du 20 décembre 1946 (État le 1<sup>er</sup> janvier 2023)
+du 20 décembre 1946 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -58,7 +58,7 @@ Ne sont pas assurés:
 
 - a.[^14] les ressortissants étrangers qui bénéficient de privilèges et d’immunités, conformément aux règles du droit international public;
 - b. les personnes affiliées à une institution officielle étrangère d’assurance-vieillesse et survivants si l’assujettissement à la présente loi constituait pour elles un cumul de charges trop lourdes;
-- c.[^15] les indépendants et les salariés dont l’employeur n’est pas tenu de payer des cotisations, lorsqu’ils ne remplissent les conditions énumérées à l’al. 1 que pour une période relativement courte; le Conseil fédéral règle les modalités.
+- c.[^15] les indépendants et les salariés dont l’employeur n’est pas tenu de payer des cotisations, lorsqu’ils ne remplissent les conditions énumérées à l’al. 1 que pour une période relativement courte; le Conseil fédéral règle les modalités.<sup><br></sup>
 
 <sup>3</sup>
 
@@ -782,7 +782,9 @@ Le Conseil fédéral peut obliger les organes d’exécution à utiliser des sys
 
 ###### Art. 49b[^228] Traitement de données personnelles
 
-Les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les données sensibles et les profils de la personnalité, qui leur sont nécessaires pour accomplir les tâches qui leur sont assignées par la présente loi ou en vertu d’accords internationaux, notamment pour:
+<sup>1</sup>
+
+Les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution sont habilités à traiter ou à faire traiter les données personnelles, y compris les données sensibles, qui leur sont nécessaires pour accomplir les tâches qui leur sont assignées par la présente loi ou en vertu d’accords internationaux, notamment pour:[^229]
 
 - a. calculer et percevoir les cotisations;
 - b. établir le droit aux prestations, les calculer, les allouer et les coordonner avec celles d’autres assurances sociales;
@@ -790,42 +792,44 @@ Les organes chargés d’appliquer la présente loi ou d’en contrôler ou surv
 - d. faire valoir une prétention récursoire contre le tiers responsable;
 - e. surveiller l’exécution de la présente loi;
 - f. établir des statistiques;
-- g.[^229] attribuer ou vérifier le numéro AVS.
+- g.[^230] attribuer ou vérifier le numéro AVS.
 
-###### Art. 50[^230]
+<sup>2</sup> Pour accomplir ces tâches, ils sont en outre habilités à traiter ou à faire traiter des données personnelles, notamment des données permettant d’évaluer la santé, la gravité de l’affection physique ou psychique, les besoins et la situation économique de la personne concernée.[^231]
 
-###### Art. 50a[^231] Communication de données
+###### Art. 50[^232]
+
+###### Art. 50a[^233] Communication de données
 
 <sup>1</sup>
 
-Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA[^232]:
+Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, les organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA[^234]:
 
 - a. à d’autres organes chargés d’appliquer la présente loi ou d’en contrôler ou surveiller l’exécution, lorsqu’elles sont nécessaires à l’accomplissement des tâches que leur assigne la présente loi;
 - b. aux organes d’une autre assurance sociale, lorsque, en dérogation à l’art. 32, al. 2, LPGA, l’obligation de les communiquer résulte d’une loi fédérale;
-- [tab] b<sup>bis</sup>.[^233] aux organes d’une autre assurance sociale et d’autres services ou institutions habilités à utiliser le numéro AVS, si ces données sont nécessaires à l’attribution ou à la vérification de ce numéro;
-- b<sup>ter</sup>.[^234] aux services chargés de l’exploitation de la banque de données centrale pour les actes de l’état civil ou de la gestion du système d’information commun aux domaines des étrangers et de l’asile[^235], si ces données sont nécessaires à l’attribution ou à la vérification du numéro AVS;
-- c. aux organes de la statistique fédérale, conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^236];
-- c<sup>bis</sup>.[^237] aux registres cantonaux des tumeurs et au registre du cancer de l’enfant conformément à la loi fédérale du 18 mars 2016 sur l’enregistrement des maladies oncologiques[^238];
+- [tab] b<sup>bis</sup>.[^235] aux organes d’une autre assurance sociale et d’autres services ou institutions habilités à utiliser le numéro AVS, si ces données sont nécessaires à l’attribution ou à la vérification de ce numéro;
+- b<sup>ter</sup>.[^236] aux services chargés de l’exploitation de la banque de données centrale pour les actes de l’état civil ou de la gestion du système d’information commun aux domaines des étrangers et de l’asile[^237], si ces données sont nécessaires à l’attribution ou à la vérification du numéro AVS;
+- c. aux organes de la statistique fédérale, conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^238];
+- c<sup>bis</sup>.[^239] aux registres cantonaux des tumeurs et au registre du cancer de l’enfant conformément à la loi fédérale du 18 mars 2016 sur l’enregistrement des maladies oncologiques[^240];
 - d. aux autorités d’instruction pénale, lorsqu’il s’agit de dénoncer ou de prévenir un crime;
-- [tab] d<sup>bis</sup>.[^239] au Service de renseignement de la Confédération (SRC) ou aux organes de sûreté des cantons à son intention, lorsqu’il existe une menace concrète pour la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale du 25 septembre 2015 sur le renseignement[^240];
+- [tab] d<sup>bis</sup>.[^241] au Service de renseignement de la Confédération (SRC) ou aux organes de sûreté des cantons à son intention, lorsqu’il existe une menace concrète pour la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale du 25 septembre 2015 sur le renseignement[^242];
 - e.
   dans des cas d’espèce et sur demande écrite et motivée:
   - 1. aux autorités compétentes en matière d’aide sociale, lorsqu’elles leur sont nécessaires pour fixer ou modifier des prestations, en exiger la restitution ou prévenir des versements indus;
   - 2. aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un litige relevant du droit de la famille ou des successions;
   - 3. aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles leur sont nécessaires pour établir les faits en cas de crime ou de délit;
-  - 4. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^241];
+  - 4. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^243];
   - 5. aux autorités fiscales, lorsqu’elles leur sont nécessaires pour appliquer les lois fiscales;
-  - 6.[^242] aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4, CC[^243];
-  - 7.[^244] ...
-  - 8.[^245] aux autorités migratoires visées à l’art. 97, al. 1, de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^246].[^247]
+  - 6.[^244] aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4, CC[^245];
+  - 7.[^246] ...
+  - 8.[^247] aux autorités migratoires visées à l’art. 97, al. 1, de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^248].[^249]
 
-<sup>2</sup> Les données nécessaires à la lutte contre le travail au noir peuvent être communiquées conformément aux art. 11 et 12 de la loi du 17 juin 2005 sur le travail au noir[^248].[^249]
+<sup>2</sup> Les données nécessaires à la lutte contre le travail au noir peuvent être communiquées conformément aux art. 11 et 12 de la loi du 17 juin 2005 sur le travail au noir[^250].[^251]
 
-<sup>3</sup> En dérogation à l’art. 33 LPGA, les données d’intérêt général qui se rapportent à l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit être garanti.[^250]
+<sup>3</sup> En dérogation à l’art. 33 LPGA, les données d’intérêt général qui se rapportent à l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit être garanti.[^252]
 
 <sup>4</sup>
 
-Dans les autres cas, des données peuvent être communiquées à des tiers, en dérogation à l’art. 33 LPGA:[^251]
+Dans les autres cas, des données peuvent être communiquées à des tiers, en dérogation à l’art. 33 LPGA:[^253]
 
 - a. s’agissant de données non personnelles, lorsqu’un intérêt prépondérant le justifie;
 - b. s’agissant de données personnelles, lorsque la personne concernée y a, en l’espèce, consenti par écrit ou, s’il n’est pas possible d’obtenir son consentement, lorsque les circonstances permettent de présumer qu’il en va de l’intérêt de l’assuré.
@@ -836,26 +840,26 @@ Dans les autres cas, des données peuvent être communiquées à des tiers, en d
 
 <sup>7</sup> Les données sont communiquées en principe par écrit et gratuitement. Le Conseil fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux particulièrement importants.
 
-###### Art. 50b[^252] Procédure d’appel
+###### Art. 50b[^254] Procédure d’appel
 
 <sup>1</sup>
 
 Ont accès par procédure d’appel au registre central des assurés et au registre central des prestations en cours (art. 71, al. 4):
 
-- a. la Centrale du 2<sup>e</sup> pilier, dans le cadre de l’art. 24*d* de la loi du 17 décembre 1993 sur le libre passage[^253];
-- b. les caisses de compensation, les offices AI et l’office fédéral compétent, pour les données nécessaires à l’accomplissement des tâches que leur assignent la présente loi et la LAI[^254];
-- c.[^255] les assureurs-accidents visés par la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^256], pour vérifier les droits des bénéficiaires de rentes en cours;
-- d.[^257] l’assurance militaire, pour vérifier les droits des bénéficiaires de rentes en cours.
+- a. la Centrale du 2<sup>e</sup> pilier, dans le cadre de l’art. 24*d* de la loi du 17 décembre 1993 sur le libre passage[^255];
+- b. les caisses de compensation, les offices AI et l’office fédéral compétent, pour les données nécessaires à l’accomplissement des tâches que leur assignent la présente loi et la LAI[^256];
+- c.[^257] les assureurs-accidents visés par la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^258], pour vérifier les droits des bénéficiaires de rentes en cours;
+- d.[^259] l’assurance militaire, pour vérifier les droits des bénéficiaires de rentes en cours.
 
-<sup>2</sup> Le Conseil fédéral règle la responsabilité de la protection des données, les données à saisir, leur durée de conservation, l’accès aux données, la collaboration entre les utilisateurs et la sécurité des données ainsi que la participation aux frais des assureurs-accidents et de l’assurance militaire.[^258]
+<sup>2</sup> Le Conseil fédéral règle la responsabilité de la protection des données, les données à saisir, leur durée de conservation, l’accès aux données, la collaboration entre les utilisateurs et la sécurité des données ainsi que la participation aux frais des assureurs-accidents et de l’assurance militaire.[^260]
 
-###### Art. 50c[^259] Numéro AVS
+###### Art. 50c[^261] Numéro AVS
 
 <sup>1</sup>
 
 Un numéro AVS est attribué à toute personne qui:
 
-- a. est domiciliée en Suisse ou qui y a sa résidence habituelle (art. 13 LPGA[^260]);
+- a. est domiciliée en Suisse ou qui y a sa résidence habituelle (art. 13 LPGA[^262]);
 - b. réside à l’étranger et s’acquitte de cotisations, ou bien perçoit des prestations ou en demande.
 
 <sup>2</sup>
@@ -863,35 +867,35 @@ Un numéro AVS est attribué à toute personne qui:
 Un numéro AVS est en outre attribué si cela s’avère nécessaire:
 
 - a. pour l’application de l’AVS;
-- b.[^261] pour le contact avec un service ou une institution habilités à utiliser ce numéro systématiquement en dehors de l’AVS.
+- b.[^263] pour le contact avec un service ou une institution habilités à utiliser ce numéro systématiquement en dehors de l’AVS.
 
 <sup>3</sup> La composition du numéro AVS ne doit permettre aucune déduction sur la personne à qui ce numéro a été attribué.
 
-###### Art. 50d à 50g[^262]
+###### Art. 50d à 50g[^264]
 
 ### B. Les employeurs
 
 ###### Art. 51 Obligations
 
-<sup>1</sup> Les employeurs doivent retenir la cotisation du salarié sur tout salaire au sens de l’art. 5, al. 2.[^263]
+<sup>1</sup> Les employeurs doivent retenir la cotisation du salarié sur tout salaire au sens de l’art. 5, al. 2.[^265]
 
-<sup>2</sup> ...[^264]
+<sup>2</sup> ...[^266]
 
-<sup>3</sup> Les employeurs doivent vérifier, sur la base des pièces d’identité officielles, les indications portées par les salariés dans la demande de certificat d’assurance. Ils sont tenus de régler périodiquement, avec les caisses de compensation, le compte des cotisations retenues sur les salaires, des cotisations dues par eux, ainsi que des rentes et allocations pour impotents servies, et d’établir les données nécessaires à la tenue des comptes individuels des salariés.[^265]
+<sup>3</sup> Les employeurs doivent vérifier, sur la base des pièces d’identité officielles, les indications portées par les salariés dans la demande de certificat d’assurance. Ils sont tenus de régler périodiquement, avec les caisses de compensation, le compte des cotisations retenues sur les salaires, des cotisations dues par eux, ainsi que des rentes et allocations pour impotents servies, et d’établir les données nécessaires à la tenue des comptes individuels des salariés.[^267]
 
 <sup>4</sup> Le Conseil fédéral peut confier aux employeurs l’exécution d’autres tâches se rapportant à la perception des cotisations ou au service des rentes.
 
-###### Art. 52[^266] Responsabilité
+###### Art. 52[^268] Responsabilité
 
 <sup>1</sup> L’employeur qui, intentionnellement ou par négligence grave, n’observe pas des prescriptions et cause ainsi un dommage à l’assurance, est tenu à réparation.
 
-<sup>2</sup> Si l’employeur est une personne morale, les membres de l’administration et toutes les personnes qui s’occupent de la gestion ou de la liquidation répondent à titre subsidiaire du dommage. Lorsque plusieurs personnes sont responsables d’un même dommage, elles répondent solidairement de la totalité du dommage.[^267]
+<sup>2</sup> Si l’employeur est une personne morale, les membres de l’administration et toutes les personnes qui s’occupent de la gestion ou de la liquidation répondent à titre subsidiaire du dommage. Lorsque plusieurs personnes sont responsables d’un même dommage, elles répondent solidairement de la totalité du dommage.[^269]
 
-<sup>3</sup> L’action en réparation du dommage se prescrit conformément aux dispositions du code des obligations[^268] sur les actes illicites.[^269]
+<sup>3</sup> L’action en réparation du dommage se prescrit conformément aux dispositions du code des obligations[^270] sur les actes illicites.[^271]
 
-<sup>4</sup> La caisse de compensation fait valoir sa créance en réparation du dommage par voie de décision.[^270]
+<sup>4</sup> La caisse de compensation fait valoir sa créance en réparation du dommage par voie de décision.[^272]
 
-<sup>5</sup> En dérogation à l’art. 58, al. 1, LPGA[^271], le tribunal des assurances du canton dans lequel l’employeur est domicilié est compétent pour traiter le recours.
+<sup>5</sup> En dérogation à l’art. 58, al. 1, LPGA[^273], le tribunal des assurances du canton dans lequel l’employeur est domicilié est compétent pour traiter le recours.
 
 <sup>6</sup> La responsabilité au sens de l’art. 78 LPGA est exclue.
 
@@ -899,30 +903,30 @@ Un numéro AVS est en outre attribué si cela s’avère nécessaire:
 
 #### I. Les caisses de compensation professionnelles
 
-###### Art. 53[^272] 1. Conditions<br>a. Création de caisses de compensation des employeurs[^273]
+###### Art. 53[^274] 1. Conditions<br>a. Création de caisses de compensation des employeurs[^275]
 
 <sup>1</sup>
 
-Sont autorisées à créer des caisses de compensation professionnelles une ou plusieurs associations professionnelles suisses, ainsi qu’une ou plusieurs associations interprofessionnelles suisses ou régionales, formées d’employeurs ou de personnes exerçant une activité lucrative indépendante, lorsque:[^274]
+Sont autorisées à créer des caisses de compensation professionnelles une ou plusieurs associations professionnelles suisses, ainsi qu’une ou plusieurs associations interprofessionnelles suisses ou régionales, formées d’employeurs ou de personnes exerçant une activité lucrative indépendante, lorsque:[^276]
 
-- a.[^275] la caisse de compensation qu’elles se proposent de créer comptera, selon toutes prévisions et d’après l’effectif et la composition des associations, 2000 employeurs ou personnes exerçant une activité lucrative indépendante, ou encaissera des cotisations s’élevant à 50 millions de francs par an au moins;
+- a.[^277] la caisse de compensation qu’elles se proposent de créer comptera, selon toutes prévisions et d’après l’effectif et la composition des associations, 2000 employeurs ou personnes exerçant une activité lucrative indépendante, ou encaissera des cotisations s’élevant à 50 millions de francs par an au moins;
 - b. lorsque la décision relative à la création d’une caisse de compensation a été prise par l’organe de l’association compétent pour la modification des statuts, à une majorité des trois quarts des voix émises, et qu’il en a été dressé acte en la forme authentique.
 
 <sup>2</sup> Si plusieurs des associations désignées à l’al. 1 créent en commun une caisse de compensation ou si une telle association veut participer à la gestion d’une caisse de compensation existante, chacune des associations doit prendre une décision conforme à l’al. 1, let. b, quant à la gestion commune de la caisse.
 
-###### Art. 54 b. Création de caisses de compensation paritaires[^276]
+###### Art. 54 b. Création de caisses de compensation paritaires[^278]
 
 <sup>1</sup> Une association d’employés ou d’ouvriers ou plusieurs de ces associations en commun, groupant la moitié au moins des employés ou ouvriers englobés par une caisse de compensation à créer ou existant déjà, ont le droit d’exiger la participation paritaire à l’administration de cette caisse de compensation. Ce droit appartient également aux associations d’employés ou d’ouvriers groupant un tiers au moins des employés ou ouvriers englobés par la caisse de compensation, si toutes les autres associations d’employés ou d’ouvriers auxquelles appartiennent, à une seule ou ensemble avec d’autres, 10 % au moins des employés ou ouvriers englobés par la caisse de compensation, consentent expressément à l’administration paritaire de la caisse.
 
 <sup>2</sup> Si les associations d’employés ou d’ouvriers font usage du droit que leur confère l’al. 1, les associations d’employeurs et les associations d’employés ou d’ouvriers intéressées doivent établir en commun un règlement de la caisse dans lequel toutes les questions importantes pour sa gestion sont entièrement réglées.
 
-<sup>3</sup> Les différends qui s’élèveraient lors de l’établissement du règlement de la caisse sont tranchés par un tribunal arbitral que choisit dans son sein la Commission fédérale de l’assurance-vieillesse, survivants et invalidité[^277], et dans lequel les employeurs et les employés ou ouvriers doivent être représentés en nombre égal. Ce tribunal est tenu, dans sa décision, de répartir à parts égales entre les associations d’employeurs et les associations d’employés ou d’ouvriers les droits et les devoirs résultant de la gestion de la caisse.[^278] La décision du tribunal arbitral peut faire l’objet d’un recours devant le Tribunal administratif fédéral.[^279] Le Conseil fédéral règle la procédure d’arbitrage.[^280]
+<sup>3</sup> Les différends qui s’élèveraient lors de l’établissement du règlement de la caisse sont tranchés par un tribunal arbitral que choisit dans son sein la Commission fédérale de l’assurance-vieillesse, survivants et invalidité[^279], et dans lequel les employeurs et les employés ou ouvriers doivent être représentés en nombre égal. Ce tribunal est tenu, dans sa décision, de répartir à parts égales entre les associations d’employeurs et les associations d’employés ou d’ouvriers les droits et les devoirs résultant de la gestion de la caisse.[^280] La décision du tribunal arbitral peut faire l’objet d’un recours devant le Tribunal administratif fédéral.[^281] Le Conseil fédéral règle la procédure d’arbitrage.[^282]
 
 <sup>4</sup> Les associations d’employés ou d’ouvriers qui n’acceptent pas la décision du tribunal arbitral perdent le droit à la participation paritaire à l’administration de la caisse; les associations d’employeurs qui n’acceptent pas la décision du tribunal arbitral perdent le droit de créer une caisse de compensation professionnelle.
 
 ###### Art. 55 2. Sûretés
 
-<sup>1</sup> Les associations voulant créer une caisse de compensation doivent fournir des sûretés pour couvrir les dommages dont elles répondent conformément à l’art. 78 LPGA[^281] et à l’art. 70 de la présente loi.[^282]
+<sup>1</sup> Les associations voulant créer une caisse de compensation doivent fournir des sûretés pour couvrir les dommages dont elles répondent conformément à l’art. 78 LPGA[^283] et à l’art. 70 de la présente loi.[^284]
 
 <sup>2</sup>
 
@@ -932,7 +936,7 @@ Ces sûretés seront constituées, au choix des associations, par:
 - b. des papiers-valeurs suisses remis en nantissement;
 - c. un acte de cautionnement.
 
-<sup>3</sup> Les sûretés doivent s’élever à un douzième du total des cotisations que la caisse de compensation encaissera annuellement, selon toutes prévisions; elles doivent toutefois s’élever à 200 000 francs au minimum et ne pas dépasser 500 000 francs. Lorsque la différence entre le total effectif des cotisations et les prévisions dépasse 10 %, les sûretés devront être adaptées.[^283]
+<sup>3</sup> Les sûretés doivent s’élever à un douzième du total des cotisations que la caisse de compensation encaissera annuellement, selon toutes prévisions; elles doivent toutefois s’élever à 200 000 francs au minimum et ne pas dépasser 500 000 francs. Lorsque la différence entre le total effectif des cotisations et les prévisions dépasse 10 %, les sûretés devront être adaptées.[^285]
 
 <sup>4</sup> Le Conseil fédéral édictera les prescriptions complémentaires relatives aux sûretés.
 
@@ -959,7 +963,7 @@ Le règlement devra contenir des dispositions concernant:
 - e. la création d’agences, leurs tâches et leurs attributions;
 - f. les principes de la perception des contributions aux frais d’administration;
 - g. la révision de la caisse et le contrôle des employeurs;
-- h.[^284] la participation des associations fondatrices – s’il y en a plusieurs – aux sûretés prévues à l’art. 55, de même que la manière dont s’exerce le droit de recours dans les cas où l’art. 78 LPGA[^285] et l’art. 70 de la présente loi seraient appliqués.
+- h.[^286] la participation des associations fondatrices – s’il y en a plusieurs – aux sûretés prévues à l’art. 55, de même que la manière dont s’exerce le droit de recours dans les cas où l’art. 78 LPGA[^287] et l’art. 70 de la présente loi seraient appliqués.
 
 ###### Art. 58 Organisation<br>1. Le comité de direction de la caisse
 
@@ -991,7 +995,7 @@ D’autres attributions et d’autres tâches peuvent être confiées par le rè
 
 <sup>1</sup> La décision de dissolution d’une caisse de compensation professionnelle doit être prise par l’organe compétent pour modifier les statuts, à une majorité des trois quarts des voix émises, faire l’objet d’un acte passé en la forme authentique et être portée sans délai à la connaissance du Conseil fédéral, qui décidera du moment de la dissolution.
 
-<sup>2</sup> Lorsque l’une des conditions énumérées aux art. 53 et 55 n’est plus remplie pendant une longue durée ou que les organes d’une caisse de compensation se sont rendus coupables de manquements graves et réitérés à leurs devoirs, le Conseil fédéral dissout la caisse de compensation. Les caisses de compensation créées avant le 1<sup>er</sup> janvier 1973 qui ne remplissent plus la condition relative au montant minimal des cotisations ne seront dissoutes que si elles n’encaissent pas des cotisations atteignant un million de francs par an. Le montant limite applicable aux caisses de compensation créées entre le 1<sup>er</sup> janvier 1973 et la date de l’entrée en vigueur de la présente disposition est de dix millions de francs.[^286]
+<sup>2</sup> Lorsque l’une des conditions énumérées aux art. 53 et 55 n’est plus remplie pendant une longue durée ou que les organes d’une caisse de compensation se sont rendus coupables de manquements graves et réitérés à leurs devoirs, le Conseil fédéral dissout la caisse de compensation. Les caisses de compensation créées avant le 1<sup>er</sup> janvier 1973 qui ne remplissent plus la condition relative au montant minimal des cotisations ne seront dissoutes que si elles n’encaissent pas des cotisations atteignant un million de francs par an. Le montant limite applicable aux caisses de compensation créées entre le 1<sup>er</sup> janvier 1973 et la date de l’entrée en vigueur de la présente disposition est de dix millions de francs.[^288]
 
 <sup>3</sup> Le Conseil Fédéral édictera les prescriptions complémentaires relatives à la liquidation des caisses de compensation professionnelles.
 
@@ -1003,7 +1007,7 @@ D’autres attributions et d’autres tâches peuvent être confiées par le rè
 
 <sup>2</sup>
 
-Le décret cantonal devra être soumis à l’approbation de la Confédération[^287] et contenir les dispositions concernant:
+Le décret cantonal devra être soumis à l’approbation de la Confédération[^289] et contenir les dispositions concernant:
 
 - a. les tâches et les attributions du gérant de la caisse;
 - b. l’organisation interne de la caisse;
@@ -1013,11 +1017,11 @@ Le décret cantonal devra être soumis à l’approbation de la Confédération[
 
 #### III. Les caisses de compensation de la Confédération
 
-###### Art. 62[^288] Création et obligations
+###### Art. 62[^290] Création et obligations
 
 <sup>1</sup> Le Conseil fédéral créera une caisse de compensation pour le personnel de l’administration fédérale et des établissements fédéraux.
 
-<sup>2</sup> Il crée une caisse de compensation chargée de mettre en œuvre l’assurance facultative, d’exécuter les tâches que lui attribuent les conventions internationales et de verser les prestations revenant aux personnes à l’étranger. La caisse de compensation affilie en outre les étudiants assurés en vertu de l’art. 1*a*, al. 3, let. b.[^289] [^290]
+<sup>2</sup> Il crée une caisse de compensation chargée de mettre en œuvre l’assurance facultative, d’exécuter les tâches que lui attribuent les conventions internationales et de verser les prestations revenant aux personnes à l’étranger. La caisse de compensation affilie en outre les étudiants assurés en vertu de l’art. 1*a*, al. 3, let. b.[^291] [^292]
 
 #### IV. Dispositions communes
 
@@ -1028,40 +1032,40 @@ Le décret cantonal devra être soumis à l’approbation de la Confédération[
 Les obligations dont les caisses de compensation doivent s’acquitter conformément à la loi sont les suivantes:
 
 - a. fixer les cotisations et décider leur réduction ou leur remise;
-- b. fixer les rentes et allocations pour impotents[^291];
-- [tab] c.[^292] percevoir les cotisations et servir les rentes et allocations pour impotents[^293], dans la mesure où un employeur n’en est pas chargé;
-- d. établir le compte des cotisations perçues et des rentes et allocations pour impotents[^294] servies, d’une part avec leurs affilies (employeurs, personnes exerçant une activité lucrative indépendante et personnes n’exerçant aucune activité lucrative), d’autre part avec la Centrale de compensation;
+- b. fixer les rentes et allocations pour impotents[^293];
+- [tab] c.[^294] percevoir les cotisations et servir les rentes et allocations pour impotents[^295], dans la mesure où un employeur n’en est pas chargé;
+- d. établir le compte des cotisations perçues et des rentes et allocations pour impotents[^296] servies, d’une part avec leurs affilies (employeurs, personnes exerçant une activité lucrative indépendante et personnes n’exerçant aucune activité lucrative), d’autre part avec la Centrale de compensation;
 - e. décider la taxation d’office et appliquer la procédure de sommation et d’exécution forcée;
-- f. tenir les comptes individuels[^295];
+- f. tenir les comptes individuels[^297];
 - g. percevoir les contributions aux frais d’administration.
 
 <sup>2</sup> Les caisses cantonales de compensation doivent en outre veiller à l’affiliation de toutes les personnes tenues de payer des cotisations.
 
-<sup>3</sup> Le Conseil fédéral peut confier encore d’autres tâches aux caisses de compensation, dans les limites de la présente loi. Il règle la collaboration entre les caisses de compensation et la centrale de compensation et veille à une utilisation rationnelle de moyens techniques.[^296]
+<sup>3</sup> Le Conseil fédéral peut confier encore d’autres tâches aux caisses de compensation, dans les limites de la présente loi. Il règle la collaboration entre les caisses de compensation et la centrale de compensation et veille à une utilisation rationnelle de moyens techniques.[^298]
 
 <sup>4</sup> La Confédération peut confier aux caisses de compensation des tâches ressortissant à d’autres domaines, en particulier en matière de soutien des militaires et de protection de la famille. Les cantons et les associations fondatrices peuvent faire de même avec l’approbation du Conseil fédéral.
 
-<sup>5</sup> Les caisses de compensation peuvent confier l’exécution de certaines tâches à des tiers. À cet effet, elles ont besoin d’une autorisation du Conseil fédéral. L’autorisation peut être subordonnée à des conditions et à des charges. Les tiers et leur personnel sont soumis à l’obligation de garder le secret conformément à l’art. 33 LPGA[^297] dans l’accomplissement des tâches incombant à la caisse. Ils sont également tenus de respecter les prescriptions de la présente loi sur le traitement et la communication des données. Les associations fondatrices et les cantons sont responsables, conformément à l’art. 78 LPGA et à l’art. 70 de la présente loi, de l’exécution par des tiers de tâches incombant aux caisses de compensation.[^298]
+<sup>5</sup> Les caisses de compensation peuvent confier l’exécution de certaines tâches à des tiers. À cet effet, elles ont besoin d’une autorisation du Conseil fédéral. L’autorisation peut être subordonnée à des conditions et à des charges. Les tiers et leur personnel sont soumis à l’obligation de garder le secret conformément à l’art. 33 LPGA[^299] dans l’accomplissement des tâches incombant à la caisse. Ils sont également tenus de respecter les prescriptions de la présente loi sur le traitement et la communication des données. Les associations fondatrices et les cantons sont responsables, conformément à l’art. 78 LPGA et à l’art. 70 de la présente loi, de l’exécution par des tiers de tâches incombant aux caisses de compensation.[^300]
 
-###### Art. 64 Affiliation aux caisses et obligation de s’annoncer[^299]
+###### Art. 64 Affiliation aux caisses et obligation de s’annoncer[^301]
 
 <sup>1</sup> Sont affiliés aux caisses de compensation créées par des associations professionnelles tous les employeurs et personnes exerçant une activité lucrative indépendante qui sont membres d’une association fondatrice. Les employeurs ou les personnes exerçant une activité lucrative indépendante qui sont membres à la fois d’une association professionnelle et d’une association interprofessionnelle peuvent choisir celle des deux caisses à laquelle ils seront affiliés.
 
 <sup>2</sup> Sont affiliés aux caisses de compensation cantonales tous les employeurs et personnes exerçant une activité lucrative indépendante qui ne sont pas membres d’une association fondatrice d’une caisse de compensation, ainsi que les personnes n’exerçant aucune activité lucrative et les assurés qui sont employés ou ouvriers d’un employeur non soumis à l’obligation de payer des cotisations.
 
-<sup>2bis</sup> Les assurés qui cessent d’exercer une activité lucrative avant d’atteindre l’âge ordinaire de la retraite mais qui ont atteint à ce moment la limite d’âge fixée par le Conseil fédéral restent affiliés en qualité de non actifs auprès de la caisse de compensation précédemment compétente. Le Conseil fédéral peut par ailleurs prévoir que leur conjoint sans activité lucrative et tenu de verser des cotisations soit affilié auprès de la même caisse de compensation.[^300]
+<sup>2bis</sup> Les assurés qui cessent d’exercer une activité lucrative avant d’atteindre l’âge ordinaire de la retraite mais qui ont atteint à ce moment la limite d’âge fixée par le Conseil fédéral restent affiliés en qualité de non actifs auprès de la caisse de compensation précédemment compétente. Le Conseil fédéral peut par ailleurs prévoir que leur conjoint sans activité lucrative et tenu de verser des cotisations soit affilié auprès de la même caisse de compensation.[^302]
 
 <sup>3</sup> L’affiliation d’un employeur à une caisse entraîne celle de tous les employés et ouvriers pour lesquels l’employeur est tenu de payer des cotisations.
 
-<sup>3bis</sup> Les personnes assurées en vertu de l’art. 1*a*, al. 4, let. c, sont affiliées à la même caisse de compensation que leur conjoint.[^301]
+<sup>3bis</sup> Les personnes assurées en vertu de l’art. 1*a*, al. 4, let. c, sont affiliées à la même caisse de compensation que leur conjoint.[^303]
 
-<sup>4</sup> Le Conseil fédéral édicte les prescriptions relatives à l’affiliation des employeurs et des personnes exerçant une activité indépendante qui sont membres de plus d’une association professionnelle ou dont l’activité s’étend à plus d’un canton.[^302]
+<sup>4</sup> Le Conseil fédéral édicte les prescriptions relatives à l’affiliation des employeurs et des personnes exerçant une activité indépendante qui sont membres de plus d’une association professionnelle ou dont l’activité s’étend à plus d’un canton.[^304]
 
-<sup>5</sup> Les employeurs, les personnes ayant une activité lucrative indépendante, les personnes sans activité lucrative et les assurés salariés dont l’employeur n’est pas tenu de payer des cotisations doivent s’ils ne sont pas déjà affiliés, s’annoncer auprès de la caisse de compensation cantonale.[^303]
+<sup>5</sup> Les employeurs, les personnes ayant une activité lucrative indépendante, les personnes sans activité lucrative et les assurés salariés dont l’employeur n’est pas tenu de payer des cotisations doivent s’ils ne sont pas déjà affiliés, s’annoncer auprès de la caisse de compensation cantonale.[^305]
 
-<sup>6</sup> En dérogation à l’art. 35 LPGA[^304], les conflits relatifs à l’affiliation aux caisses sont tranchés par l’office compétent. Une décision de celui-ci peut être requise par les caisses de compensation en cause et par l’intéressé dans les trente jours dès la réception de l’avis relatif à l’affiliation.[^305]
+<sup>6</sup> En dérogation à l’art. 35 LPGA[^306], les conflits relatifs à l’affiliation aux caisses sont tranchés par l’office compétent. Une décision de celui-ci peut être requise par les caisses de compensation en cause et par l’intéressé dans les trente jours dès la réception de l’avis relatif à l’affiliation.[^307]
 
-###### Art. 64a[^306] Compétence pour la détermination et le versement des rentes pour les personnes mariées
+###### Art. 64a[^308] Compétence pour la détermination et le versement des rentes pour les personnes mariées
 
 Le calcul et le versement des rentes pour personnes mariées incombe à la caisse de compensation qui doit verser la rente du conjoint ayant atteint le premier l’âge de la retraite. L’art. 62, al. 2, est réservé. Le Conseil fédéral règle la procédure.
 
@@ -1075,7 +1079,7 @@ Le calcul et le versement des rentes pour personnes mariées incombe à la caiss
 
 ###### Art. 66 Situation des organes des caisses et des organes de révision et de contrôle
 
-<sup>1</sup> ...[^307]
+<sup>1</sup> ...[^309]
 
 <sup>2</sup> Aucun lien de service ne doit rattacher le gérant d’une caisse de compensation professionnelle de même que son suppléant aux associations fondatrices.
 
@@ -1095,21 +1099,21 @@ Le Conseil fédéral édictera les prescriptions nécessaires relatives au règl
 
 ###### Art. 69 Couverture des frais d’administration
 
-<sup>1</sup> Pour couvrir leurs frais d’administration, les caisses de compensation perçoivent de leurs affiliés (employeurs, personnes exerçant une activité indépendante, salariés dont l’employeur n’est pas tenu de payer des cotisations, personnes n’exerçant aucune activité lucrative et personnes assurées facultativement en vertu de l’art. 2) des contributions aux frais d’administration différenciées selon leur capacité financière.[^308] L’art. 15 est applicable. Le Conseil fédéral pourra prendre les mesures nécessaires afin d’empêcher que les taux des contributions aux frais d’administration ne diffèrent trop d’une caisse à l’autre.
+<sup>1</sup> Pour couvrir leurs frais d’administration, les caisses de compensation perçoivent de leurs affiliés (employeurs, personnes exerçant une activité indépendante, salariés dont l’employeur n’est pas tenu de payer des cotisations, personnes n’exerçant aucune activité lucrative et personnes assurées facultativement en vertu de l’art. 2) des contributions aux frais d’administration différenciées selon leur capacité financière.[^310] L’art. 15 est applicable. Le Conseil fédéral pourra prendre les mesures nécessaires afin d’empêcher que les taux des contributions aux frais d’administration ne diffèrent trop d’une caisse à l’autre.
 
 <sup>2</sup> Des subsides, prélevés sur le Fonds de compensation de l’AVS, peuvent être accordés aux caisses de compensation, pour leurs frais d’administration. Les montants de ces subsides seront fixés par le Conseil fédéral, qui tiendra équitablement compte de la structure de chaque caisse de compensation, ainsi que de la tâche lui incombant.
 
-<sup>2bis</sup> Pour l’application de la procédure simplifiée prévue aux art. 2 et 3 de la loi du 17 juin 2005 sur le travail au noir[^309], les caisses de compensation sont rémunérées par le Fonds de compensation de l’AVS; le Conseil fédéral fixe le montant de la rémunération.[^310]
+<sup>2bis</sup> Pour l’application de la procédure simplifiée prévue aux art. 2 et 3 de la loi du 17 juin 2005 sur le travail au noir[^311], les caisses de compensation sont rémunérées par le Fonds de compensation de l’AVS; le Conseil fédéral fixe le montant de la rémunération.[^312]
 
 <sup>3</sup> Les contributions aux frais d’administration prélevées en vertu de l’al. 1 et les subsides accordés en vertu de l’al. 2 doivent servir exclusivement à couvrir les frais d’administration des caisses de compensation et de leurs agences, ainsi que les frais résultant des révisions et des contrôles. Les caisses de compensation doivent en tenir un compte séparé.
 
 <sup>4</sup> Les associations fondatrices peuvent passer des conventions particulières, qui doivent être consignées dans le règlement de la caisse, pour la couverture des frais d’administration des caisses de compensation professionnelles paritaires.
 
-###### Art. 70[^311] Responsabilité pour dommages
+###### Art. 70[^313] Responsabilité pour dommages
 
-<sup>1</sup> Les associations fondatrices, la Confédération et les cantons répondent envers l’AVS des dommages causés par des actes punissables ou par une violation des prescriptions intentionnelle ou due à une négligence grave, commis par les organes ou par le personnel de leur caisse. L’office compétent fait valoir le droit à réparation par décision. La procédure est réglée par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^312].
+<sup>1</sup> Les associations fondatrices, la Confédération et les cantons répondent envers l’AVS des dommages causés par des actes punissables ou par une violation des prescriptions intentionnelle ou due à une négligence grave, commis par les organes ou par le personnel de leur caisse. L’office compétent fait valoir le droit à réparation par décision. La procédure est réglée par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^314].
 
-<sup>2</sup> Les assurés et les tiers font valoir leurs demandes en réparation fondées sur l’art. 78 LPGA[^313] auprès de la caisse de compensation compétente, qui statue par décision.
+<sup>2</sup> Les assurés et les tiers font valoir leurs demandes en réparation fondées sur l’art. 78 LPGA[^315] auprès de la caisse de compensation compétente, qui statue par décision.
 
 <sup>3</sup>
 
@@ -1128,9 +1132,9 @@ Le droit à réparation s’éteint:
 
 <sup>1</sup> Le Conseil fédéral crée, dans l’administration fédérale, une centrale de compensation.
 
-<sup>1bis</sup> La Centrale est responsable de la tenue des comptes de l’assurance-vieillesse et survivants, de l’assurance-invalidité et du régime des allocations pour perte de gain. Elle tient des comptes séparés pour les trois assurances sociales et établit, à la fin de chaque mois et de chaque année, un bilan et un compte de résultat.[^314]
+<sup>1bis</sup> La Centrale est responsable de la tenue des comptes de l’assurance-vieillesse et survivants, de l’assurance-invalidité et du régime des allocations pour perte de gain. Elle tient des comptes séparés pour les trois assurances sociales et établit, à la fin de chaque mois et de chaque année, un bilan et un compte de résultat.[^316]
 
-<sup>2</sup> Les cotisations perçues et les rentes et allocations pour impotents[^315] servies font périodiquement l’objet d’un règlement de comptes entre la Centrale et les caisses de compensation. La Centrale surveille le règlement des comptes et peut, à cet effet, examiner sur place les comptes des caisses ou demander des pièces justificatives.
+<sup>2</sup> Les cotisations perçues et les rentes et allocations pour impotents[^317] servies font périodiquement l’objet d’un règlement de comptes entre la Centrale et les caisses de compensation. La Centrale surveille le règlement des comptes et peut, à cet effet, examiner sur place les comptes des caisses ou demander des pièces justificatives.
 
 <sup>3</sup> La Centrale veille à ce que les soldes résultant des comptes établis soient versés par les caisses au Fonds de compensation de l’AVS, ou bonifiés aux caisses par ce dernier. Elle peut, à cet effet, ou pour accorder des avances aux caisses de compensation, délivrer directement des ordres de paiement sur le Fonds de compensation de l’AVS.
 
@@ -1139,11 +1143,11 @@ Le droit à réparation s’éteint:
 La Centrale tient:
 
 - a. un registre central des assurés, qui recense les numéros attribués aux assurés, les numéros d’assuré étrangers nécessaires à l’exécution de traités internationaux en matière de sécurité sociale et les caisses de compensation qui tiennent des comptes individuels pour des assurés;
-- b. un registre central des prestations en cours, y compris les indications sur l’octroi de rentes étrangères, qui recense les prestations en espèces et sert à prévenir les paiements indus, à faciliter l’adaptation des prestations et à informer les caisses de compensation des cas de décès.[^316]
+- b. un registre central des prestations en cours, y compris les indications sur l’octroi de rentes étrangères, qui recense les prestations en espèces et sert à prévenir les paiements indus, à faciliter l’adaptation des prestations et à informer les caisses de compensation des cas de décès.[^318]
 
-<sup>5</sup> La Centrale veille à ce que, lors de l’ouverture du droit à une rente, tous les comptes individuels de l’assuré soient pris en considération.[^317]
+<sup>5</sup> La Centrale veille à ce que, lors de l’ouverture du droit à une rente, tous les comptes individuels de l’assuré soient pris en considération.[^319]
 
-###### Art. 71a[^318] Responsabilité
+###### Art. 71a[^320] Responsabilité
 
 L’art. 70, al. 1 à 3, s’applique par analogie à la responsabilité.
 
@@ -1151,7 +1155,7 @@ L’art. 70, al. 1 à 3, s’applique par analogie à la responsabilité.
 
 ###### Art. 72 Autorité de surveillance
 
-<sup>1</sup> Pour exercer ses fonctions de surveillance au sens de l’art. 76 LPGA[^319], le Conseil fédéral peut charger l’office compétent de donner aux organes d’exécution de l’assurance des instructions garantissant une pratique uniforme. Il peut en outre autoriser l’office à établir des tables de calcul des cotisations et des prestations dont l’usage est obligatoire.[^320]
+<sup>1</sup> Pour exercer ses fonctions de surveillance au sens de l’art. 76 LPGA[^321], le Conseil fédéral peut charger l’office compétent de donner aux organes d’exécution de l’assurance des instructions garantissant une pratique uniforme. Il peut en outre autoriser l’office à établir des tables de calcul des cotisations et des prestations dont l’usage est obligatoire.[^322]
 
 <sup>2</sup> Les fonctionnaires ou employés des caisses, s’ils ne remplissent pas leur tâche conformément aux prescriptions, seront, dans les cas de grave violation de leurs devoirs, et sur demande du Conseil fédéral, relevés de leurs fonctions par le canton ou le comité de direction de la caisse.
 
@@ -1159,35 +1163,35 @@ L’art. 70, al. 1 à 3, s’applique par analogie à la responsabilité.
 
 <sup>4</sup> Les caisses doivent faire périodiquement rapport au Conseil fédéral sur leur gestion, de la manière uniforme prescrite par ce dernier. Les bureaux de révision et de contrôle doivent, selon les instructions du Conseil fédéral, lui faire rapport sur les révisions des caisses et les contrôles des employeurs effectués par eux conformément à l’art. 68. Le Conseil fédéral fera remédier aux défauts relevés dans le rapport.
 
-<sup>5</sup> Les organes d’exécution mettent chaque année à la disposition du Conseil fédéral les données statistiques nécessaires.[^321]
+<sup>5</sup> Les organes d’exécution mettent chaque année à la disposition du Conseil fédéral les données statistiques nécessaires.[^323]
 
 ###### Art. 73 Commission fédérale de l’assurance-vieillesse, survivants et invalidité
 
-<sup>1</sup> Le Conseil fédéral nommera la Commission fédérale de l’assurance-vieillesse, survivants et invalidité[^322] dans laquelle seront représentés, dans une proportion équitable, les assurés, les associations économiques suisses, les institutions d’assurance ...[^323], la Confédération et les cantons. La commission pourra instituer des sous-commissions pour traiter les affaires particulières.
+<sup>1</sup> Le Conseil fédéral nommera la Commission fédérale de l’assurance-vieillesse, survivants et invalidité[^324] dans laquelle seront représentés, dans une proportion équitable, les assurés, les associations économiques suisses, les institutions d’assurance ...[^325], la Confédération et les cantons. La commission pourra instituer des sous-commissions pour traiter les affaires particulières.
 
-<sup>2</sup> Outre les tâches prévues expressément dans la présente loi, la commission est chargée de donner son préavis au Conseil fédéral sur l’exécution et le développement ultérieur de l’assurance-vieillesse et survivants. Le Conseil fédéral peut lui déléguer d’autres tâches. La commission a le droit de présenter, de sa propre initiative, des propositions au Conseil fédéral.[^324]
+<sup>2</sup> Outre les tâches prévues expressément dans la présente loi, la commission est chargée de donner son préavis au Conseil fédéral sur l’exécution et le développement ultérieur de l’assurance-vieillesse et survivants. Le Conseil fédéral peut lui déléguer d’autres tâches. La commission a le droit de présenter, de sa propre initiative, des propositions au Conseil fédéral.[^326]
 
 ## Chapitre V ...
 
-###### Art. 74 à 83[^325]
+###### Art. 74 à 83[^327]
 
 ## Chapitre VI Le contentieux
 
-###### Art. 84[^326] Principe
+###### Art. 84[^328] Principe
 
-En dérogation à l’art. 58, al. 1, LPGA[^327] les décisions et les décisions sur opposition prises par les caisses cantonales de compensation peuvent faire l’objet d’un recours devant le tribunal des assurances du canton où la caisse de compensation a son siège.
+En dérogation à l’art. 58, al. 1, LPGA[^329] les décisions et les décisions sur opposition prises par les caisses cantonales de compensation peuvent faire l’objet d’un recours devant le tribunal des assurances du canton où la caisse de compensation a son siège.
 
-###### Art. 85[^328]
+###### Art. 85[^330]
 
-###### Art. 85<sup>bis</sup>[^329] Autorité fédérale de recours
+###### Art. 85<sup>bis</sup>[^331] Autorité fédérale de recours
 
-<sup>1</sup> En dérogation à l’art. 58, al. 2, LPGA[^330], le Tribunal administratif fédéral connaît des recours interjetés par les personnes résidant à l’étranger. Le Conseil fédéral peut prévoir que cette compétence est attribuée au tribunal des assurances du canton dans lequel l’employeur de l’assuré a son domicile ou son siège.[^331]
+<sup>1</sup> En dérogation à l’art. 58, al. 2, LPGA[^332], le Tribunal administratif fédéral connaît des recours interjetés par les personnes résidant à l’étranger. Le Conseil fédéral peut prévoir que cette compétence est attribuée au tribunal des assurances du canton dans lequel l’employeur de l’assuré a son domicile ou son siège.[^333]
 
-<sup>2</sup> Si le litige porte sur des prestations, la procédure est gratuite pour les parties; des frais judiciaires peuvent toutefois être mis à la charge de la partie qui agit de manière téméraire ou fait preuve de légèreté. Pour les autres litiges, les frais judiciaires sont régis par l’art. 63 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^332].[^333]
+<sup>2</sup> Si le litige porte sur des prestations, la procédure est gratuite pour les parties; des frais judiciaires peuvent toutefois être mis à la charge de la partie qui agit de manière téméraire ou fait preuve de légèreté. Pour les autres litiges, les frais judiciaires sont régis par l’art. 63 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^334].[^335]
 
-<sup>3</sup> Si un examen préalable, antérieur ou postérieur à l’échange des écritures, révèle que le recours au Tribunal administratif fédéral est irrecevable ou manifestement infondé, le juge statuant comme juge unique peut refuser d’entrer en matière ou rejeter le recours en motivant sommairement sa décision.[^334]
+<sup>3</sup> Si un examen préalable, antérieur ou postérieur à l’échange des écritures, révèle que le recours au Tribunal administratif fédéral est irrecevable ou manifestement infondé, le juge statuant comme juge unique peut refuser d’entrer en matière ou rejeter le recours en motivant sommairement sa décision.[^336]
 
-###### Art. 86[^335]
+###### Art. 86[^337]
 
 ## Chapitre VII Dispositions pénales relatives à la première partie
 
@@ -1197,21 +1201,21 @@ Celui qui, par des indications fausses ou incomplètes, ou de toute autre maniè
 
 celui qui, par des indications fausses ou incomplètes, ou de toute autre manière, aura éludé, en tout ou en partie, l’obligation de payer des cotisations,
 
-celui qui, en sa qualité d’employeur, omet de s’affilier à une caisse de compensation et de décompter les salaires soumis à cotisation de ses salariés dans le délai fixé par le Conseil fédéral en vertu de l’art. 14,[^336]
+celui qui, en sa qualité d’employeur, omet de s’affilier à une caisse de compensation et de décompter les salaires soumis à cotisation de ses salariés dans le délai fixé par le Conseil fédéral en vertu de l’art. 14,[^338]
 
-celui qui, en sa qualité d’employeur, aura versé à un salarié des salaires dont il aura déduit les cotisations et qui, au lieu de payer les cotisations salariales dues à la caisse de compensation, les aura utilisées pour lui-même ou pour régler d’autres créances,[^337]
+celui qui, en sa qualité d’employeur, aura versé à un salarié des salaires dont il aura déduit les cotisations et qui, au lieu de payer les cotisations salariales dues à la caisse de compensation, les aura utilisées pour lui-même ou pour régler d’autres créances,[^339]
 
 celui qui n’aura pas observé l’obligation de garder le secret ou aura, dans l’application de la présente loi, abusé de sa fonction en tant qu’organe ou que fonctionnaire ou employé au détriment de tiers ou pour son propre profit,
 
-celui qui aura manqué à son obligation de communiquer (art. 31, al. 1, LPGA[^338]),[^339]
+celui qui aura manqué à son obligation de communiquer (art. 31, al. 1, LPGA[^340]),[^341]
 
 celui qui, en sa qualité de réviseur ou d’aide-réviseur aura gravement enfreint les obligations qui lui incombent lors d’une révision ou d’un contrôle, ou en rédigeant ou présentant le rapport de révision ou de contrôle,
 
-…[^340]
+…[^342]
 
-sera puni d’une peine pécuniaire de 180 jours-amende au plus, à moins qu’il ne s’agisse d’un crime ou d’un délit frappé d’une peine plus lourde.[^341]
+sera puni d’une peine pécuniaire de 180 jours-amende au plus, à moins qu’il ne s’agisse d’un crime ou d’un délit frappé d’une peine plus lourde.[^343]
 
-###### Art. 88[^342] Contraventions
+###### Art. 88[^344] Contraventions
 
 Celui qui viole son obligation de renseigner en donnant sciemment des renseignements inexacts ou refuse d’en donner,
 
@@ -1219,33 +1223,33 @@ celui qui s’oppose à un contrôle ordonné par l’autorité compétente ou l
 
 celui qui ne remplit pas les formules prescrites ou ne les remplit pas de façon véridique,
 
-…[^343]
+…[^345]
 
-sera puni d’une amende, à moins qu’il ne s’agisse d’un cas prévu à l’art. 87.[^344]
+sera puni d’une amende, à moins qu’il ne s’agisse d’un cas prévu à l’art. 87.[^346]
 
-###### Art. 89[^345]
+###### Art. 89[^347]
 
-###### Art. 90[^346] Notification des jugements et des ordonnances de non-lieu
+###### Art. 90[^348] Notification des jugements et des ordonnances de non-lieu
 
 Les jugements et les ordonnances de non-lieu doivent être communiqués immédiatement et intégralement à la caisse de compensation qui a dénoncé l’infraction.
 
-###### Art. 91[^347] Amendes d’ordre
+###### Art. 91[^349] Amendes d’ordre
 
-<sup>1</sup> Celui qui se rend coupable d’une infraction aux prescriptions d’ordre et de contrôle sans que cette infraction soit punissable conformément aux art. 87 et 88, sera, après avertissement, puni par la caisse de compensation d’une amende d’ordre de 1000 francs au plus. En cas de récidive dans les deux ans, une amende allant jusqu’à 5000 francs pourra être prononcée.[^348]
+<sup>1</sup> Celui qui se rend coupable d’une infraction aux prescriptions d’ordre et de contrôle sans que cette infraction soit punissable conformément aux art. 87 et 88, sera, après avertissement, puni par la caisse de compensation d’une amende d’ordre de 1000 francs au plus. En cas de récidive dans les deux ans, une amende allant jusqu’à 5000 francs pourra être prononcée.[^350]
 
-<sup>2</sup> Le prononcé d’amende doit être motivé.[^349]
+<sup>2</sup> Le prononcé d’amende doit être motivé.[^351]
 
 ## Chapitre VIII Dispositions diverses relatives à la première partie
 
-###### Art. 92[^350]
+###### Art. 92[^352]
 
-###### Art. 92a[^351]
+###### Art. 92a[^353]
 
-###### Art. 93[^352] Communication de données à l’assurance-chômage
+###### Art. 93[^354] Communication de données à l’assurance-chômage
 
 La Centrale de compensation compare les montants des indemnités journalières versées par l’assurance-chômage qui lui sont communiqués par ladite assurance avec les montants inscrits dans les comptes individuels qui lui sont communiqués par les caisses de compensation. Si, ce faisant, elle constate qu’une personne qui a bénéficié d’indemnités journalières de l’assurance-chômage a réalisé durant la même période un revenu provenant d’une activité lucrative, elle en informe d’office l’assurance-chômage pour qu’elle procède aux investigations nécessaires.
 
-###### Art. 93<sup>bis</sup>[^353] Communication de données au Secrétariat d’État aux migrations
+###### Art. 93<sup>bis</sup>[^355] Communication de données au Secrétariat d’État aux migrations
 
 <sup>1</sup> La Centrale de compensation compare périodiquement les numéros AVS qui lui sont communiqués par le Secrétariat d’État aux migrations (SEM) concernant des personnes relevant des domaines de l’asile et des étrangers pour lesquelles les cantons perçoivent des indemnités forfaitaires avec ceux des personnes pour lesquelles les montants inscrits dans les comptes individuels lui sont communiqués par les caisses de compensation.
 
@@ -1253,9 +1257,9 @@ La Centrale de compensation compare les montants des indemnités journalières v
 
 <sup>3</sup> La Confédération verse une contribution forfaitaire pour indemniser proportionnellement la Centrale de compensation et les caisses de compensation en raison des dépenses entraînées par la comparaison, la communication et la gestion des données.
 
-###### Art. 94[^354]
+###### Art. 94[^356]
 
-###### Art. 95[^355] Prise en charge des frais et taxes postales
+###### Art. 95[^357] Prise en charge des frais et taxes postales
 
 <sup>1</sup>
 
@@ -1263,73 +1267,73 @@ Le Fonds de compensation de l’AVS rembourse à la Confédération:
 
 - a. les frais d’administration dudit fonds,
 - b. les frais de la Centrale de compensation et
-- c. les frais de la caisse de compensation désignée à l’art. 62, al. 2, en tant qu’ils résultent de l’application de l’assurance-vieillesse et survivants. Les frais résultant de la mise en œuvre de l’assurance facultative ne sont remboursés que jusqu’à concurrence du montant qui n’est pas couvert par les contributions aux frais d’administration.[^356] [^357]
+- c. les frais de la caisse de compensation désignée à l’art. 62, al. 2, en tant qu’ils résultent de l’application de l’assurance-vieillesse et survivants. Les frais résultant de la mise en œuvre de l’assurance facultative ne sont remboursés que jusqu’à concurrence du montant qui n’est pas couvert par les contributions aux frais d’administration.[^358] [^359]
 
-<sup>1bis</sup> Le Fonds de compensation de l’AVS rembourse à la Confédération les frais qui découleraient pour elle de l’exercice de la surveillance, de l’application de l’assurance-vieillesse et survivants et d’une information générale des assurés concernant les cotisations et les prestations.[^358] Après avoir entendu le conseil d’administration du Fonds de compensation de l’AVS, le Conseil fédéral fixe le montant qui peut être utilisé pour l’information de l’assuré.[^359]
+<sup>1bis</sup> Le Fonds de compensation de l’AVS rembourse à la Confédération les frais qui découleraient pour elle de l’exercice de la surveillance, de l’application de l’assurance-vieillesse et survivants et d’une information générale des assurés concernant les cotisations et les prestations.[^360] Après avoir entendu le conseil d’administration du Fonds de compensation de l’AVS, le Conseil fédéral fixe le montant qui peut être utilisé pour l’information de l’assuré.[^361]
 
-<sup>1ter</sup> Le Fonds de compensation de l’AVS prend également à sa charge les frais engagés par la Confédération pour entreprendre ou faire réaliser des études scientifiques sur la mise en œuvre et les effets de la présente loi dans le but d’améliorer le fonctionnement de l’assurance.[^360]
+<sup>1ter</sup> Le Fonds de compensation de l’AVS prend également à sa charge les frais engagés par la Confédération pour entreprendre ou faire réaliser des études scientifiques sur la mise en œuvre et les effets de la présente loi dans le but d’améliorer le fonctionnement de l’assurance.[^362]
 
-<sup>1quater</sup> Sur requête de l’office compétent, le Fonds de compensation de l’AVS assume le financement du développement d’applications informatiques qui profitent à l’ensemble des caisses de compensation, des assurés et des employeurs.[^361]
+<sup>1quater</sup> Sur requête de l’office compétent, le Fonds de compensation de l’AVS assume le financement du développement d’applications informatiques qui profitent à l’ensemble des caisses de compensation, des assurés et des employeurs.[^363]
 
-<sup>2</sup> Le Fonds de compensation de l’AVS prend à sa charge les taxes postales résultant de la mise en œuvre de l’assurance-vieillesse et survivants.[^362] Ces taxes seront remboursées à forfait à la poste. Le Conseil fédéral édictera des prescriptions délimitant l’affranchissement à forfait.
+<sup>2</sup> Le Fonds de compensation de l’AVS prend à sa charge les taxes postales résultant de la mise en œuvre de l’assurance-vieillesse et survivants.[^364] Ces taxes seront remboursées à forfait à la poste. Le Conseil fédéral édictera des prescriptions délimitant l’affranchissement à forfait.
 
-<sup>3</sup> Les frais de la centrale de compensation et les dépenses pour l’affranchissement à forfait, qui résultent de l’application de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture[^363] sont couverts selon les principes posés aux art. 18, al. 4, et 19 de ladite loi.[^364]
+<sup>3</sup> Les frais de la centrale de compensation et les dépenses pour l’affranchissement à forfait, qui résultent de l’application de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture[^365] sont couverts selon les principes posés aux art. 18, al. 4, et 19 de ladite loi.[^366]
 
-###### Art. 95a[^365] Prise en charge d’autres frais
+###### Art. 95a[^367] Prise en charge d’autres frais
 
-Le Fonds de compensation AVS rembourse à la Confédération, outre les frais visés à l’art. 95, les frais de développement et d’exploitation des systèmes d’information qui servent à l’exécution des tâches définies à l’annexe II de l’accord sur la libre circulation des personnes[^366].
+Le Fonds de compensation AVS rembourse à la Confédération, outre les frais visés à l’art. 95, les frais de développement et d’exploitation des systèmes d’information qui servent à l’exécution des tâches définies à l’annexe II de l’accord sur la libre circulation des personnes[^368].
 
-###### Art. 96[^367]
+###### Art. 96[^369]
 
-###### Art. 97[^368]
+###### Art. 97[^370]
 
-###### Art. 98[^369]
+###### Art. 98[^371]
 
-###### Art. 99[^370]
+###### Art. 99[^372]
 
-###### Art. 100[^371]
+###### Art. 100[^373]
 
-###### Art. 101[^372]
+###### Art. 101[^374]
 
-###### Art. 101<sup>bis</sup>[^373] Subventions pour l’aide à la vieillesse
+###### Art. 101<sup>bis</sup>[^375] Subventions pour l’aide à la vieillesse
 
 <sup>1</sup>
 
-À titre de participation aux frais de personnel et d’organisation, l’assurance peut allouer des subventions aux institutions privées reconnues d’utilité publique et actives à l’échelle nationale, pour l’exécution des tâches suivantes en faveur de personnes âgées:[^374]
+À titre de participation aux frais de personnel et d’organisation, l’assurance peut allouer des subventions aux institutions privées reconnues d’utilité publique et actives à l’échelle nationale, pour l’exécution des tâches suivantes en faveur de personnes âgées:[^376]
 
 - a. conseiller, assister et occuper les personnes âgées;
 - b. donner des cours destinés à maintenir ou à améliorer les aptitudes intellectuelles et physiques des personnes âgées, à assurer leur indépendance et à leur permettre d’établir des contacts avec leur entourage;
-- c.[^375] assumer des tâches de coordination et de développement;
-- d.[^376] pourvoir à la formation continue du personnel auxiliaire.
+- c.[^377] assumer des tâches de coordination et de développement;
+- d.[^378] pourvoir à la formation continue du personnel auxiliaire.
 
-<sup>2</sup> L’octroi des subventions est réglé par des contrats de prestations. Le Conseil fédéral définit les critères de subvention et fixe le montant maximal des subventions. Il fixe un ordre de priorité et peut subordonner l’octroi de subventions à d’autres conditions ou charges.[^377] L’office fédéral compétent conclut les contrats de prestations et règle le calcul des subventions ainsi que les conditions d’octroi.[^378]
+<sup>2</sup> L’octroi des subventions est réglé par des contrats de prestations. Le Conseil fédéral définit les critères de subvention et fixe le montant maximal des subventions. Il fixe un ordre de priorité et peut subordonner l’octroi de subventions à d’autres conditions ou charges.[^379] L’office fédéral compétent conclut les contrats de prestations et règle le calcul des subventions ainsi que les conditions d’octroi.[^380]
 
-<sup>3</sup> *...*[^379]
+<sup>3</sup> *...*[^381]
 
 <sup>4</sup> L’assurance n’accordera pas de subventions dans la mesure où des subventions au sens de l’al. 1 sont accordées en vertu d’autres lois fédérales.
 
-###### Art. 101<sup>ter</sup>[^380]
+###### Art. 101<sup>ter</sup>[^382]
 
 # Deuxième partie La couverture financière
 
 ## Chapitre I Les ressources
 
-###### Art. 102[^381] Principe[^382]
+###### Art. 102[^383] Principe[^384]
 
 <sup>1</sup>
 
 Les prestations prévues par la première partie de la présente loi sont couvertes par:
 
 - a. les cotisations des assurés et des employeurs;
-- b.[^383] la contribution de la Confédération;
+- b.[^385] la contribution de la Confédération;
 - c. les intérêts du Fonds de compensation de l’AVS;
-- d.[^384] les recettes provenant des actions récursoires contre le tiers responsable.
+- d.[^386] les recettes provenant des actions récursoires contre le tiers responsable.
 
-<sup>2</sup> L’allocation pour impotent est financée exclusivement par la Confédération.[^385]
+<sup>2</sup> L’allocation pour impotent est financée exclusivement par la Confédération.[^387]
 
-###### Art. 103[^386] Contribution fédérale
+###### Art. 103[^388] Contribution fédérale
 
-<sup>1</sup> La contribution de la Confédération s’élève à 19,55 % des dépenses annuelles de l’assurance; la contribution à l’allocation pour impotent visée à l’art. 102, al. 2, en est déduite.[^387]
+<sup>1</sup> La contribution de la Confédération s’élève à 19,55 % des dépenses annuelles de l’assurance; la contribution à l’allocation pour impotent visée à l’art. 102, al. 2, en est déduite.[^389]
 
 <sup>1bis</sup>
 
@@ -1344,68 +1348,68 @@ La contribution fédérale au sens de l’al. 1 est augmentée. L’augmentation
 - b.
   déduction faite:
   - 1. des recettes supplémentaires liées à l’augmentation du taux de cotisation AVS, et
-  - 2. du montant de la part fédérale au pour-cent démographique en faveur de l’AVS.[^388]
+  - 2. du montant de la part fédérale au pour-cent démographique en faveur de l’AVS.[^390]
 
-<sup>1ter</sup> L’augmentation est arrondie à un vingtième de point de pourcentage.[^389]
+<sup>1ter</sup> L’augmentation est arrondie à un vingtième de point de pourcentage.[^391]
 
-<sup>1quater</sup> L’augmentation est fixée sur la base de l’estimation des valeurs au moment de l’adoption de la loi fédérale du 28 septembre 2018 relative à la réforme fiscale et au financement de l’AVS[^390].[^391]
+<sup>1quater</sup> L’augmentation est fixée sur la base de l’estimation des valeurs au moment de l’adoption de la loi fédérale du 28 septembre 2018 relative à la réforme fiscale et au financement de l’AVS[^392].[^393]
 
 <sup>2</sup> En plus, la Confédération verse à l’assurance les recettes de la taxe sur les maisons de jeux.
 
-###### Art. 104[^392] Couverture de la Contribution fédérale
+###### Art. 104[^394] Couverture de la Contribution fédérale
 
 <sup>1</sup> La Confédération fournit sa contribution en recourant en premier lieu au produit de l’imposition du tabac et des boissons distillées. Elle la prélève sur la réserve prévue à l’art. 111.
 
 <sup>2</sup> Le montant résiduel est couvert au moyen des ressources générales.
 
-###### Art. 105 et 106[^393]
+###### Art. 105 et 106[^395]
 
 ## Chapitre II Le Fonds de compensation de l’AVS
 
 ###### Art. 107 Formation
 
-<sup>1</sup> Il est créé, sous la dénomination «Fonds de compensation de l’assurance-vieillesse et survivants» (Fonds de compensation de l’AVS), un fonds au crédit duquel sont portées toutes les ressources prévues à l’art. 102 et dont sont débitées toutes les prestations effectuées conformément à la première partie, chapitre III, ainsi que les subsides prévus à l’art. 69, al. 2, de la présente loi et les dépenses nécessaires à l’exercice de l’action récursoire au sens des art. 72 à 75 LPGA[^394].[^395]
+<sup>1</sup> Il est créé, sous la dénomination «Fonds de compensation de l’assurance-vieillesse et survivants» (Fonds de compensation de l’AVS), un fonds au crédit duquel sont portées toutes les ressources prévues à l’art. 102 et dont sont débitées toutes les prestations effectuées conformément à la première partie, chapitre III, ainsi que les subsides prévus à l’art. 69, al. 2, de la présente loi et les dépenses nécessaires à l’exercice de l’action récursoire au sens des art. 72 à 75 LPGA[^396].[^397]
 
-<sup>2</sup> La Confédération verse chaque mois sa contribution au Fonds de compensation de l’AVS.[^396]
+<sup>2</sup> La Confédération verse chaque mois sa contribution au Fonds de compensation de l’AVS.[^398]
 
-<sup>3</sup> Le Fonds de compensation de l’AVS ne doit pas, en règle générale, tomber au-dessous du montant des dépenses annuelles.[^397]
+<sup>3</sup> Le Fonds de compensation de l’AVS ne doit pas, en règle générale, tomber au-dessous du montant des dépenses annuelles.[^399]
 
-###### Art. 108[^398]
+###### Art. 108[^400]
 
-###### Art. 109[^399] Administration
+###### Art. 109[^401] Administration
 
-L’administration du Fonds de compensation de l’AVS est régie par la loi du 16 juin 2017 sur les fonds de compensation[^400].
+L’administration du Fonds de compensation de l’AVS est régie par la loi du 16 juin 2017 sur les fonds de compensation[^402].
 
-###### Art. 110[^401]
+###### Art. 110[^403]
 
-## Chapitre III La réserve de la Confédération[^402]
+## Chapitre III La réserve de la Confédération[^404]
 
-###### Art. 111[^403]
+###### Art. 111[^405]
 
 Les recettes provenant de l’imposition du tabac et des boissons distillées sont créditées au fur et à mesure à la réserve de la Confédération pour l’assurance vieillesse, survivants et invalidité. La réserve ne porte pas intérêt.
 
-###### Art. 112[^404]
+###### Art. 112[^406]
 
 ## Chapitre IV ...
 
-###### Art. 113 à 153[^405]
+###### Art. 113 à 153[^407]
 
-# Troisième partie[^406] Relation avec le droit européen
+# Troisième partie[^408] Relation avec le droit européen
 
-###### Art. 153a[^407]
+###### Art. 153a[^409]
 
 <sup>1</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^408] (accord sur la libre circulation des personnes) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^410] (accord sur la libre circulation des personnes) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
-- a. le règlement (CE) n<sup>o</sup> 883/2004[^409];
-- b. le règlement (CE) n<sup>o</sup> 987/2009[^410];
-- c. le règlement (CEE) n<sup>o</sup> 1408/71[^411];
-- d. le règlement (CEE) n<sup>o</sup> 574/72[^412].
+- a. le règlement (CE) n<sup>o</sup> 883/2004[^411];
+- b. le règlement (CE) n<sup>o</sup> 987/2009[^412];
+- c. le règlement (CEE) n<sup>o</sup> 1408/71[^413];
+- d. le règlement (CEE) n<sup>o</sup> 574/72[^414].
 
 <sup>2</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^413] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^415] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
 - a. le règlement (CE) n<sup>o</sup> 883/2004;
 - b. le règlement (CE) n<sup>o</sup> 987/2009;
@@ -1416,7 +1420,7 @@ Pour les personnes qui sont ou qui ont été soumises à la législation sur la 
 
 <sup>4</sup> Les expressions «États membres de l’Union européenne», «États membres de la Communauté européenne», «États de l’Union européenne» et «États de la Communauté européenne» figurant dans la présente loi désignent les États auxquels s’applique l’accord sur la libre circulation des personnes.
 
-# Quatrième partie[^414] Utilisation systématique du numéro AVS en dehors de l’AVS
+# Quatrième partie[^416] Utilisation systématique du numéro AVS en dehors de l’AVS
 
 ###### Art. 153b Définition
 
@@ -1435,12 +1439,12 @@ Seules les autorités, organisations et personnes suivantes sont habilitées à 
   - 3. les unités des administrations cantonales et communales,
   - 4. les organisations et les personnes de droit public ou de droit privé qui sont extérieures aux administrations visées aux ch. 1 à 3 et qui sont chargées de tâches administratives par le droit fédéral, cantonal ou communal ou par contrat, si le droit applicable prévoit l’utilisation systématique du numéro AVS,
   - 5. les établissements de formation;
-- b. les entreprises d’assurances privées dans les cas prévus à l’art. 47*a* de la loi du 2 avril 1908 sur le contrat d’assurance[^415];
+- b. les entreprises d’assurances privées dans les cas prévus à l’art. 47*a* de la loi du 2 avril 1908 sur le contrat d’assurance[^417];
 - c. les organes chargés de l’exécution des contrôles prévus par une convention collective de travail déclarée de force obligatoire.
 
 <sup>2</sup> Elles ne sont pas habilitées à utiliser le numéro AVS de manière systématique dans les domaines où le droit applicable l’exclut expressément.
 
-###### Art. 153d[^416] Mesures techniques et organisationnelles
+###### Art. 153d[^418] Mesures techniques et organisationnelles
 
 Les autorités, organisations et personnes habilitées à utiliser le numéro AVS de manière systématique ne peuvent l’utiliser que si elles ont pris les mesures techniques et organisationnelles suivantes:
 
@@ -1487,47 +1491,47 @@ Le Conseil fédéral peut prévoir des émoluments pour les prestations de servi
 
 <sup>2</sup> Quiconque utilise le numéro AVS de manière systématique sans prendre les mesures techniques et organisationnelles visées à l’art. 153*d* est puni d’une amende.
 
-<sup>3</sup> L’art. 79 LPGA[^417] est applicable.
+<sup>3</sup> L’art. 79 LPGA[^419] est applicable.
 
-# Cinquième partie:[^418] Dispositions finales
+# Cinquième partie:[^420] Dispositions finales
 
 ###### Art. 154 Entrée en vigueur et exécution
 
-<sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> janvier 1948. Le Conseil fédéral est autorisé, dès la publication de la présente loi dans le *Recueil officiel des lois de la Confédéra**tion*[^419]*,* à mettre en vigueur, déjà avant le 1<sup>er</sup> janvier 1948, certaines dispositions particulières se rapportant à l’organisation[^420].
+<sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> janvier 1948. Le Conseil fédéral est autorisé, dès la publication de la présente loi dans le *Recueil officiel des lois de la Confédéra**tion*[^421]*,* à mettre en vigueur, déjà avant le 1<sup>er</sup> janvier 1948, certaines dispositions particulières se rapportant à l’organisation[^422].
 
 <sup>2</sup> Le Conseil fédéral est chargé de l’exécution de la présente loi et édictera les dispositions nécessaires à cet effet.
 
-###### Art. 155[^421]
+###### Art. 155[^423]
 
-# Dispositions finales de la modification du 28 juin 1974[^422]
+# Dispositions finales de la modification du 28 juin 1974[^424]
 
-# Dispositions finales de la modification du 24 juin 1977[^423] (9<sup>e</sup> révision de l’AVS)
+# Dispositions finales de la modification du 24 juin 1977[^425] (9<sup>e</sup> révision de l’AVS)
 
-## a. Première adaptation des rentes opérée par le Conseil fédéral[^424]
+## a. Première adaptation des rentes opérée par le Conseil fédéral[^426]
 
 <sup>1</sup> La première adaptation des rentes a lieu au moment où l’indice suisse des prix à la consommation atteint 175,5 points. À ce moment, l’indice des rentes au sens de l’art. 33<sup>ter</sup>, al. 2, LAVS est fixé à 100 points, de même que ses éléments, à savoir l’indice des prix et celui des salaires.
 
 <sup>2</sup> Le montant minimal de la rente simple complète de vieillesse au sens de l’art. 34, al. 2, LAVS sera alors, à une date aussi rapprochée que possible, porté à 550 francs. Jusqu’à cette date, le Conseil fédéral fixe chaque année le facteur de revalorisation selon l’art. 30, al. 4, LAVS sur la base d’un indice de 167,5 points.
 
-<sup>3</sup> À la même date au plus tôt, le Conseil fédéral peut aussi adapter en conséquence les limites de revenu fixées aux art. 42, al. 1, LAVS et 2, al. 1, de la loi fédérale du 19 mars 1965 sur les prestations complémentaires de l’assurance-vieillesse, survivants et invalidité[^425] ainsi que le barème dégressif des cotisations au sens des art. 6 et 8 LAVS.
+<sup>3</sup> À la même date au plus tôt, le Conseil fédéral peut aussi adapter en conséquence les limites de revenu fixées aux art. 42, al. 1, LAVS et 2, al. 1, de la loi fédérale du 19 mars 1965 sur les prestations complémentaires de l’assurance-vieillesse, survivants et invalidité[^427] ainsi que le barème dégressif des cotisations au sens des art. 6 et 8 LAVS.
 
-## b. à d. ...[^426]
+## b. à d. ...[^428]
 
-## e.[^427] Exercice du recours contre le tiers responsable
+## e.[^429] Exercice du recours contre le tiers responsable
 
-Les art. 72 à 75 LPGA[^428] s’appliquent aux cas dans lesquels l’événement donnant lieu à réparation s’est produit après l’entrée en vigueur de ces dispositions.
+Les art. 72 à 75 LPGA[^430] s’appliquent aux cas dans lesquels l’événement donnant lieu à réparation s’est produit après l’entrée en vigueur de ces dispositions.
 
 ## f. Application du nouvel art. 30, al. 2 et 2<sup>bis</sup> LAVS
 
 L’art. 30, al. 2 et 2<sup>bis</sup>LAVS s’applique aux rentes prenant naissance après l’entrée en vigueur de la présente disposition. Les dispositions actuelles continuent à faire règle pour les rentes en cours à cette date, même en cas de changement du genre de rente.
 
-## g. ...[^429]
+## g. ...[^431]
 
-# Dispositions finales de la modification du 20 mars 1981[^430]
+# Dispositions finales de la modification du 20 mars 1981[^432]
 
-# Disposition transitoire de la modification du 7 octobre 1983[^431]
+# Disposition transitoire de la modification du 7 octobre 1983[^433]
 
-# Dispositions finales de la modification du 7 octobre 1994[^432] (10<sup>e</sup> révision de l’AVS)
+# Dispositions finales de la modification du 7 octobre 1994[^434] (10<sup>e</sup> révision de l’AVS)
 
 ## a. Assujettissement
 
@@ -1535,7 +1539,7 @@ L’art. 30, al. 2 et 2<sup>bis</sup>LAVS s’applique aux rentes prenant naissa
 
 <sup>2</sup> Les personnes au sens de l’art. 1, al. 3, qui n’ont pas été assurées pendant une période inférieure à trois ans peuvent, en accord avec l’employeur, demander leur adhésion dans un délai d’une année à compter de l’entrée en vigueur de cette modification de loi.
 
-## b. ...[^433]
+## b. ...[^435]
 
 ## c. Introduction d’un nouveau système de rentes
 
@@ -1573,7 +1577,7 @@ La bonification transitoire peut être attribuée tout au plus pour le même nom
 - a. l’ancienne échelle des rentes est maintenue;
 - b. le revenu annuel moyen déterminant pour la rente est partagé en deux;
 - c. une bonification transitoire est octroyée aux ayants droit en vertu de l’al. 3;
-- d. le supplément selon l’art. 35<sup>bis</sup> est ajouté aux rentes des veuves et des veufs.[^434]
+- d. le supplément selon l’art. 35<sup>bis</sup> est ajouté aux rentes des veuves et des veufs.[^436]
 
 <sup>8</sup> L’art. 31 s’applique également aux rentes de vieillesse des veuves, veufs et des personnes divorcées déterminées selon l’ancien droit, si cela entraîne des rentes plus élevées. Il s’applique par analogie aux rentes recalculées sous l’ancien droit suite à un divorce ou à un remariage. Les rentes ainsi augmentées ne sont versées que sur demande et au plus tôt à compter de l’entrée en vigueur des nouvelles dispositions.
 
@@ -1606,7 +1610,7 @@ La bonification transitoire peut être attribuée tout au plus pour le même nom
 
 ## g. Maintien du droit en vigueur
 
-<sup>1</sup> L’art. 2 de l’arrêté fédéral du 19 juin 1992[^435] concernant l’amélioration des prestations de l’AVS et de l’AI ainsi que leur financement s’applique encore après le 31 décembre 1995 aux rentes dont le droit a pris naissance avant le 1<sup>er</sup> janvier 1997.
+<sup>1</sup> L’art. 2 de l’arrêté fédéral du 19 juin 1992[^437] concernant l’amélioration des prestations de l’AVS et de l’AI ainsi que leur financement s’applique encore après le 31 décembre 1995 aux rentes dont le droit a pris naissance avant le 1<sup>er</sup> janvier 1997.
 
 L’art. 2 s’applique par analogie aux assurés célibataires.
 
@@ -1618,35 +1622,35 @@ L’art. 2 s’applique par analogie aux assurés célibataires.
 
 L’art. 18, al. 2, s’applique également lorsque l’événement assuré est survenu avant le 1<sup>er</sup> janvier 1997 pour autant que les cotisations n’aient pas été remboursées à l’assuré. Le droit à la rente ordinaire prend naissance au plus tôt à l’entrée en vigueur. L’art. 18, al. 3, s’applique aux personnes dont les cotisations AVS n’ont pas encore été remboursées et dont le droit au remboursement n’est pas encore prescrit.
 
-# Dispositions finales de la modification du 19 mars 1999[^436]
+# Dispositions finales de la modification du 19 mars 1999[^438]
 
-<sup>1</sup> L’arrêté fédéral du 4 octobre 1985 fixant la contribution de la Confédération et des cantons au financement de l’assurance-vieillesse et survivants[^437] est abrogé.
+<sup>1</sup> L’arrêté fédéral du 4 octobre 1985 fixant la contribution de la Confédération et des cantons au financement de l’assurance-vieillesse et survivants[^439] est abrogé.
 
-<sup>2</sup> ...[^438]
+<sup>2</sup> ...[^440]
 
-# Dispositions finales de la modification du 23 juin 2000[^439]
+# Dispositions finales de la modification du 23 juin 2000[^441]
 
-<sup>1</sup> S’ils résident dans un État membre de la Communauté européenne, les ressortissants suisses qui sont soumis à l’assurance facultative au moment de l’entrée en vigueur de la présente loi peuvent le rester pendant six années consécutives au maximum à compter de l’entrée en vigueur de la présente loi[^440]. Ceux d’entre eux qui ont 50 ans révolus au moment de l’entrée en vigueur de la présente loi peuvent rester assurés jusqu’à l’âge légal de la retraite.
+<sup>1</sup> S’ils résident dans un État membre de la Communauté européenne, les ressortissants suisses qui sont soumis à l’assurance facultative au moment de l’entrée en vigueur de la présente loi peuvent le rester pendant six années consécutives au maximum à compter de l’entrée en vigueur de la présente loi[^442]. Ceux d’entre eux qui ont 50 ans révolus au moment de l’entrée en vigueur de la présente loi peuvent rester assurés jusqu’à l’âge légal de la retraite.
 
-<sup>2</sup> S’ils résident dans un État non membre de la Communauté européenne, les ressortissants suisses qui sont soumis à l’assurance facultative au moment de l’entrée en vigueur de la présente loi[^441] peuvent le rester jusqu’à ce qu’ils ne remplissent plus les conditions d’assurance.
+<sup>2</sup> S’ils résident dans un État non membre de la Communauté européenne, les ressortissants suisses qui sont soumis à l’assurance facultative au moment de l’entrée en vigueur de la présente loi[^443] peuvent le rester jusqu’à ce qu’ils ne remplissent plus les conditions d’assurance.
 
 <sup>3</sup> Les allocations de secours qui sont actuellement versées aux ressortissants suisses vivant à l’étranger continueront de l’être, après l’entrée en vigueur de la présente loi, à concurrence du montant qu’ils recevaient jusqu’à présent, aussi longtemps qu’ils rempliront les conditions en matière de revenus.
 
-# Dispositions finales de la modification du 14 décembre 2001[^442]
+# Dispositions finales de la modification du 14 décembre 2001[^444]
 
-<sup>1</sup> Si elles résident en Islande, au Liechtenstein ou en Norvège, les personnes qui sont soumises à l’assurance facultative au moment de l’entrée en vigueur de la loi fédérale relative aux dispositions concernant la libre circulation des personnes de l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange[^443] peuvent rester assurées pendant six années consécutives au maximum à compter de l’entrée en vigueur de la modification du 14 décembre 2001[^444]. Celles d’entre elles qui ont 50 ans révolus au moment de l’entrée en vigueur de cette modification peuvent rester assurées jusqu’à l’âge légal de la retraite.
+<sup>1</sup> Si elles résident en Islande, au Liechtenstein ou en Norvège, les personnes qui sont soumises à l’assurance facultative au moment de l’entrée en vigueur de la loi fédérale relative aux dispositions concernant la libre circulation des personnes de l’Accord du 21 juin 2001 amendant la Convention instituant l’Association européenne de libre-échange[^445] peuvent rester assurées pendant six années consécutives au maximum à compter de l’entrée en vigueur de la modification du 14 décembre 2001[^446]. Celles d’entre elles qui ont 50 ans révolus au moment de l’entrée en vigueur de cette modification peuvent rester assurées jusqu’à l’âge légal de la retraite.
 
 <sup>2</sup> Les allocations de secours qui sont actuellement versées aux ressortissants suisses vivant en Islande, au Liechtenstein ou en Norvège continueront de l’être, après l’entrée en vigueur de la modification du 14 décembre 2001, à concurrence du montant qu’ils recevaient jusqu’à présent, aussi longtemps qu’ils rempliront les conditions en matière de revenus.
 
-# Dispositions finales de la modification du 19 décembre 2003[^445]
+# Dispositions finales de la modification du 19 décembre 2003[^447]
 
-# Dispositions finales de la modification du 17 décembre 2004[^446]
+# Dispositions finales de la modification du 17 décembre 2004[^448]
 
-<sup>1</sup> Si elles résident en République tchèque, en Estonie, à Chypre, en Lettonie, en Lituanie, en Hongrie, à Malte, en Pologne, en Slovénie ou en Slovaquie, les personnes qui sont soumises à l’assurance facultative au moment de l’entrée en vigueur du protocole du 26 octobre 2004 relatif à l’extension de l’accord sur la libre circulation des personnes aux nouveaux États membres de la CE[^447] peuvent rester assurées pendant six années consécutives au maximum à compter de l’entrée en vigueur dudit protocole. Celles d’entre elles qui ont atteint l’âge de 50 ans au moment de l’entrée en vigueur de cette modification peuvent rester assurées jusqu’à l’âge légal de la retraite.
+<sup>1</sup> Si elles résident en République tchèque, en Estonie, à Chypre, en Lettonie, en Lituanie, en Hongrie, à Malte, en Pologne, en Slovénie ou en Slovaquie, les personnes qui sont soumises à l’assurance facultative au moment de l’entrée en vigueur du protocole du 26 octobre 2004 relatif à l’extension de l’accord sur la libre circulation des personnes aux nouveaux États membres de la CE[^449] peuvent rester assurées pendant six années consécutives au maximum à compter de l’entrée en vigueur dudit protocole. Celles d’entre elles qui ont atteint l’âge de 50 ans au moment de l’entrée en vigueur de cette modification peuvent rester assurées jusqu’à l’âge légal de la retraite.
 
 <sup>2</sup> Les allocations de secours qui sont actuellement versées aux ressortissants suisses qui résident en République tchèque, en Estonie, à Chypre, en Lettonie, en Lituanie, en Hongrie, à Malte, en Pologne, en Slovénie ou en Slovaquie continueront de l’être après l’entrée en vigueur du protocole du 26 octobre 2004 relatif à l’extension de l’accord sur la libre circulation des personnes aux nouveaux États membres de la CE, à concurrence du montant qu’ils recevaient jusqu’à présent, aussi longtemps qu’ils rempliront les conditions en matière de revenus.
 
-# Dispositions finales de la modification du 23 juin 2006[^448] (Nouveau numéro d’assuré AVS)
+# Dispositions finales de la modification du 23 juin 2006[^450] (Nouveau numéro d’assuré AVS)
 
 <sup>1</sup> Un nouveau numéro AVS sera attribué à toute personne qui, à l’entrée en vigueur de la présente modification, a déjà un numéro AVS selon l’ancien droit.
 
@@ -1654,31 +1658,31 @@ L’art. 18, al. 2, s’applique également lorsque l’événement assuré est 
 
 <sup>3</sup> Les services et les institutions qui ne satisfont pas aux exigences requises pour l’utilisation systématique du numéro AVS selon le nouveau droit pourront l’utiliser pendant cinq ans encore selon l’ancien droit.
 
-# Disposition transitoire de la modification du 6 octobre 2006[^449]
+# Disposition transitoire de la modification du 6 octobre 2006[^451]
 
-<sup>1</sup> Jusqu’à l’entrée en vigueur d’une réglementation cantonale en matière de financement de l’aide et des soins à domicile, les cantons fixent le montant de leur subvention aux institutions privées reconnues d’utilité publique (organisations Spitex) subventionnées jusque-là par l’AVS en vertu de l’ancien art. 101<sup>bis</sup>, sur la base des salaires de l’année précédente et du pourcentage déterminant pour le montant de la subvention de l’année civile précédant l’entrée en vigueur de la loi fédérale du 6 octobre 2006 concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT)[^450]. Ils paient en outre trente francs par journée passée dans un home de jour et un franc par repas pris au titre du service de repas à domicile.
+<sup>1</sup> Jusqu’à l’entrée en vigueur d’une réglementation cantonale en matière de financement de l’aide et des soins à domicile, les cantons fixent le montant de leur subvention aux institutions privées reconnues d’utilité publique (organisations Spitex) subventionnées jusque-là par l’AVS en vertu de l’ancien art. 101<sup>bis</sup>, sur la base des salaires de l’année précédente et du pourcentage déterminant pour le montant de la subvention de l’année civile précédant l’entrée en vigueur de la loi fédérale du 6 octobre 2006 concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT)[^452]. Ils paient en outre trente francs par journée passée dans un home de jour et un franc par repas pris au titre du service de repas à domicile.
 
-<sup>2</sup> ...[^451]
+<sup>2</sup> ...[^453]
 
-# Dispositions transitoires de la modification du 13 juin 2008[^452]
+# Dispositions transitoires de la modification du 13 juin 2008[^454]
 
-<sup>1</sup> Si elles résident en Bulgarie ou en Roumanie, les personnes qui sont soumises à l’assurance facultative au moment de l’entrée en vigueur du protocole du 27 mai 2008 relatif à l’extension de l’accord du 21 juin 1999 sur la libre circulation des personnes aux nouveaux États membres de la CE (Bulgarie et Roumanie)[^453] peuvent rester assurées pendant six années consécutives au plus à compter de l’entrée en vigueur dudit protocole. Celles d’entre elles qui ont atteint l’âge de 50 ans à l’entrée en vigueur de cette modification peuvent rester assurées jusqu’à l’âge légal de la retraite.
+<sup>1</sup> Si elles résident en Bulgarie ou en Roumanie, les personnes qui sont soumises à l’assurance facultative au moment de l’entrée en vigueur du protocole du 27 mai 2008 relatif à l’extension de l’accord du 21 juin 1999 sur la libre circulation des personnes aux nouveaux États membres de la CE (Bulgarie et Roumanie)[^455] peuvent rester assurées pendant six années consécutives au plus à compter de l’entrée en vigueur dudit protocole. Celles d’entre elles qui ont atteint l’âge de 50 ans à l’entrée en vigueur de cette modification peuvent rester assurées jusqu’à l’âge légal de la retraite.
 
 <sup>2</sup> Les allocations de secours qui sont actuellement versées aux ressortissants suisses qui résident en Bulgarie ou en Roumanie continueront de l’être après l’entrée en vigueur du protocole du 27 mai 2008 relatif à l’extension de l’accord sur la libre circulation des personnes aux nouveaux États membres de la CE (Bulgarie et Roumanie), à concurrence du montant versé jusqu’alors, aussi longtemps que les bénéficiaires remplissent les conditions requises en matière de revenus.
 
-# Disposition transitoire de la modification du 17 juin 2011[^454]
+# Disposition transitoire de la modification du 17 juin 2011[^456]
 
 **Prise en compte des déductions admissibles selon le droit fiscal**
 
 L’art. 9, al. 4, s’applique à tous les revenus d’une activité indépendante qui ont été communiqués par les autorités fiscales après l’entrée en vigueur de la présente modification.
 
-# Dispositions transitoires de la modification du 17 juin 2016[^455]
+# Dispositions transitoires de la modification du 17 juin 2016[^457]
 
-<sup>1</sup> Si elles résident en Croatie, les personnes qui sont soumises à l’assurance facultative au moment de l’entrée en vigueur du Protocole du 4 mars 2016[^456] à l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^457] peuvent rester assurées pendant six années consécutives au maximum à compter de l’entrée en vigueur dudit protocole. Celles d’entre elles qui ont atteint l’âge de 50 ans au moment de l’entrée en vigueur de cette modification peuvent rester assurées jusqu’à l’âge légal de la retraite.
+<sup>1</sup> Si elles résident en Croatie, les personnes qui sont soumises à l’assurance facultative au moment de l’entrée en vigueur du Protocole du 4 mars 2016[^458] à l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^459] peuvent rester assurées pendant six années consécutives au maximum à compter de l’entrée en vigueur dudit protocole. Celles d’entre elles qui ont atteint l’âge de 50 ans au moment de l’entrée en vigueur de cette modification peuvent rester assurées jusqu’à l’âge légal de la retraite.
 
 <sup>2</sup> Les allocations de secours qui sont actuellement versées aux ressortissants suisses résidant en Croatie continueront de l’être après l’entrée en vigueur dudit protocole, à concurrence du montant qu’ils recevaient jusqu’alors, aussi longtemps qu’ils remplissent les conditions fixées en matière de revenus.
 
-# Dispositions finales de la modification du 18 décembre 2020[^458]
+# Dispositions finales de la modification du 18 décembre 2020[^460]
 
 Les services et institutions qui utilisent le numéro AVS conformément à l’ancien droit sont tenus de mettre en place dans un délai d’un an après l’entrée en vigueur de la modification du 18 décembre 2020 les mesures techniques et organisationnelles visées à l’art. 153*d*.
 
@@ -1911,236 +1915,238 @@ Annexe
 [^223]: Introduit par le ch. I de la LF du 24 juin 1977 (9e révision AVS; RO 1978 391; FF 1976 III 1). Abrogé par l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^224]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^225]: RS 830.1
-[^226]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2749; FF 2000 219). Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^226]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2749; FF 2000 219). Nouvelle teneur selon l’annexe 2 ch. 5 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^227]: RS 0.142.112.681
-[^228]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2749; FF 2000 219). Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^229]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^230]: Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, avec effet au 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^231]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2749; FF 2000 219).
-[^232]: RS 830.1
-[^233]: Introduite par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^234]: Introduite par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^235]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^236]: RS 431.01
-[^237]: Introduite par l’art. 36 de la LF du 18 mars 2016 sur l’enregistrement des maladies oncologiques, en vigueur depuis le 1er janv. 2020 (RO 2018 2005; FF 2014 8547).
-[^238]: RS 818.33
-[^239]: Introduite par l’annexe ch. 8 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4473, 2010 7147). Nouvelle teneur selon l’annexe ch. II 14 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^240]: RS 121
-[^241]: RS 281.1
-[^242]: Introduit par l’annexe ch. 26 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^243]: RS 210
-[^244]: Introduit par l’annexe ch. 8 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4473, 2010 7147). Abrogé par l’annexe ch. II 14 de la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^245]: Introduit par l’annexe ch. 4 de la LF du 14 déc. 2018 (Normes procédurales et systèmes d’information), en vigueur depuis le 1er juin 2019 (RO 2019 1413; FF 2018 1673).
-[^246]: RS 142.20
-[^247]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^248]: RS 822.41
-[^249]: Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763). Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2005 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
-[^250]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^251]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^252]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2749; FF 2000 219).
-[^253]: RS 831.42
-[^254]: RS 831.20
-[^255]: Introduite par l’annexe ch. 1 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
-[^256]: RS 832.20
+[^228]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2749; FF 2000 219). Nouvelle teneur selon l’annexe 2 ch. 5 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^229]: Nouvelle teneur selon le ch. IV de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er sept. 2023 (RO 2021 758; 2022 491; FF 2019 6955).
+[^230]: Nouvelle teneur selon le ch. IV de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er sept. 2023 (RO 2021 758; 2022 491; FF 2019 6955).
+[^231]: Introduit par l’annexe 2 ch. 5 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^232]: Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, avec effet au 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^233]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2749; FF 2000 219).
+[^234]: RS 830.1
+[^235]: Introduite par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^236]: Introduite par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^237]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^238]: RS 431.01
+[^239]: Introduite par l’art. 36 de la LF du 18 mars 2016 sur l’enregistrement des maladies oncologiques, en vigueur depuis le 1er janv. 2020 (RO 2018 2005; FF 2014 8547).
+[^240]: RS 818.33
+[^241]: Introduite par l’annexe ch. 8 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4473, 2010 7147). Nouvelle teneur selon l’annexe ch. II 14 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^242]: RS 121
+[^243]: RS 281.1
+[^244]: Introduit par l’annexe ch. 26 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^245]: RS 210
+[^246]: Introduit par l’annexe ch. 8 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4473, 2010 7147). Abrogé par l’annexe ch. II 14 de la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^247]: Introduit par l’annexe ch. 4 de la LF du 14 déc. 2018 (Normes procédurales et systèmes d’information), en vigueur depuis le 1er juin 2019 (RO 2019 1413; FF 2018 1673).
+[^248]: RS 142.20
+[^249]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^250]: RS 822.41
+[^251]: Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002 (RO 2002 3453; FF 2002 763). Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2005 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
+[^252]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^253]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^254]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2749; FF 2000 219).
+[^255]: RS 831.42
+[^256]: RS 831.20
 [^257]: Introduite par l’annexe ch. 1 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
-[^258]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
-[^259]: Introduit par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^260]: RS 830.1
-[^261]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^262]: Introduits par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS) (RO 2007 5259; FF 2006 515). Abrogés par le ch. I de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^263]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-[^264]: Abrogé par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), avec effet au 1er janv. 1997 (RO 1996 2466; FF 1990 II 1). Voir aussi la let. g des disp. fin. de cette mod. à la fin du texte.
-[^265]: Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
-[^266]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^267]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^268]: RS 220
-[^269]: Nouvelle teneur selon l’annexe ch. 21 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^270]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^271]: RS 830.1
-[^272]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 217; FF 1953 II 73).
-[^273]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-[^274]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
+[^258]: RS 832.20
+[^259]: Introduite par l’annexe ch. 1 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
+[^260]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 25 sept. 2015 (Assurance-accidents et prévention des accidents), en vigueur depuis le 1er janv. 2017 (RO 2016 4375; FF 2008 4877, 2014 7691).
+[^261]: Introduit par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^262]: RS 830.1
+[^263]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^264]: Introduits par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS) (RO 2007 5259; FF 2006 515). Abrogés par le ch. I de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^265]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+[^266]: Abrogé par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), avec effet au 1er janv. 1997 (RO 1996 2466; FF 1990 II 1). Voir aussi la let. g des disp. fin. de cette mod. à la fin du texte.
+[^267]: Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
+[^268]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^269]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^270]: RS 220
+[^271]: Nouvelle teneur selon l’annexe ch. 21 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^272]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^273]: RS 830.1
+[^274]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 217; FF 1953 II 73).
 [^275]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 [^276]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-[^277]: Nouvelle dénomination selon le ch. II let. a de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-[^278]: Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-[^279]: Phrase introduite par le ch. I de la LF du 7 oct. 1994 (10e révision AVS; RO 1996 2466; FF 1990 II 1). Nouvelle teneur de la phrase selon l’annexe ch. 107 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^277]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
+[^278]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
+[^279]: Nouvelle dénomination selon le ch. II let. a de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
 [^280]: Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-[^281]: RS 830.1
-[^282]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^283]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+[^281]: Phrase introduite par le ch. I de la LF du 7 oct. 1994 (10e révision AVS; RO 1996 2466; FF 1990 II 1). Nouvelle teneur de la phrase selon l’annexe ch. 107 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^282]: Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
+[^283]: RS 830.1
 [^284]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^285]: RS 830.1
-[^286]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-[^287]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^288]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 217; FF 1953 II 73).
-[^289]: Nouvelle teneur de la phrase selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^290]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2677; FF 1999 4601).
-[^291]: Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-[^292]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
+[^285]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+[^286]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^287]: RS 830.1
+[^288]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
+[^289]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^290]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 217; FF 1953 II 73).
+[^291]: Nouvelle teneur de la phrase selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^292]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2677; FF 1999 4601).
 [^293]: Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-[^294]: Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-[^295]: Nouvelle dénomination selon le ch. II let. a de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-[^296]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1964 (RO 1964 277; FF 1963 II 497).
-[^297]: RS 830.1
-[^298]: Introduit par le ch. I de la LF du 24 juin 1977 (9e révision AVS; RO 1978 391; FF 1976 III 1). Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^299]: Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
-[^300]: Introduit par le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^301]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2677; FF 1999 4601). Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^302]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^303]: Introduit par le ch. I de la LF du 30 juin 1972. en vigueur depuis le 1er janv. 1973 (RO 1972 2537: FF 1971 II 1057).
-[^304]: RS 830.1
-[^305]: Introduit par l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^306]: Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-[^307]: Abrogé par l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^308]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^309]: RS 822.41
-[^310]: Introduit par l’annexe ch. 6 de la LF du 17 juin 2005 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
-[^311]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^312]: RS 172.021
-[^313]: RS 830.1
-[^314]: Introduit par l’annexe ch. II 4 de la L du 16 juin 2017 sur les fonds de compensation, en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
-[^315]: Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-[^316]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^317]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2749; FF 2000 219).
-[^318]: Introduit par l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^319]: RS 830.1
-[^320]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^321]: Introduit par le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III I).
-[^322]: Nouvelle dénomination selon le ch. II let. a de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-[^323]: Mot supprimé par l’annexe ch. 5 de la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RO 1983 797 827; FF 1976 I 117).
-[^324]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-[^325]: Abrogés par l’annexe ch. 5 de la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité, avec effet au 1er janv. 1985 (RO 1983 797 827; FF 1976 I 117).
-[^326]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^327]: RS 830.1
-[^328]: Abrogé par l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^329]: Introduit par le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur depuis le 1er mai 1978 (RO 1978 391; FF 1976 III 1).
-[^330]: RS 830.1
-[^331]: Nouvelle teneur selon l’annexe ch. 107 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^332]: RS 172.021
-[^333]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^334]: Nouvelle teneur selon l’annexe ch. 107 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^335]: Abrogé par l’annexe ch. 107 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^336]: Introduit par le ch. II 1 de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5521; FF 2016 141).
-[^337]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^338]: RS 830.1
-[^339]: Introduit par l’annexe ch. 3 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-[^340]: Introduit par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS) (RO 2007 5259; FF 2006 515). Abrogé par le ch. I de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^341]: Nouvelle teneur du dernier alinéa selon le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^342]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-[^343]: Abrogé par le ch. I de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^344]: Nouvelle teneur du dernier alinéa selon le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^294]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
+[^295]: Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+[^296]: Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+[^297]: Nouvelle dénomination selon le ch. II let. a de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+[^298]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1964 (RO 1964 277; FF 1963 II 497).
+[^299]: RS 830.1
+[^300]: Introduit par le ch. I de la LF du 24 juin 1977 (9e révision AVS; RO 1978 391; FF 1976 III 1). Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^301]: Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
+[^302]: Introduit par le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^303]: Introduit par le ch. I de la LF du 23 juin 2000 (RO 2000 2677; FF 1999 4601). Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^304]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^305]: Introduit par le ch. I de la LF du 30 juin 1972. en vigueur depuis le 1er janv. 1973 (RO 1972 2537: FF 1971 II 1057).
+[^306]: RS 830.1
+[^307]: Introduit par l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^308]: Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
+[^309]: Abrogé par l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^310]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^311]: RS 822.41
+[^312]: Introduit par l’annexe ch. 6 de la LF du 17 juin 2005 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
+[^313]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^314]: RS 172.021
+[^315]: RS 830.1
+[^316]: Introduit par l’annexe ch. II 4 de la L du 16 juin 2017 sur les fonds de compensation, en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
+[^317]: Nouvelle dénomination selon le ch. II let. b de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+[^318]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^319]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2749; FF 2000 219).
+[^320]: Introduit par l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^321]: RS 830.1
+[^322]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^323]: Introduit par le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III I).
+[^324]: Nouvelle dénomination selon le ch. II let. a de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+[^325]: Mot supprimé par l’annexe ch. 5 de la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RO 1983 797 827; FF 1976 I 117).
+[^326]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+[^327]: Abrogés par l’annexe ch. 5 de la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité, avec effet au 1er janv. 1985 (RO 1983 797 827; FF 1976 I 117).
+[^328]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^329]: RS 830.1
+[^330]: Abrogé par l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^331]: Introduit par le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur depuis le 1er mai 1978 (RO 1978 391; FF 1976 III 1).
+[^332]: RS 830.1
+[^333]: Nouvelle teneur selon l’annexe ch. 107 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^334]: RS 172.021
+[^335]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^336]: Nouvelle teneur selon l’annexe ch. 107 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^337]: Abrogé par l’annexe ch. 107 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^338]: Introduit par le ch. II 1 de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5521; FF 2016 141).
+[^339]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^340]: RS 830.1
+[^341]: Introduit par l’annexe ch. 3 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+[^342]: Introduit par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS) (RO 2007 5259; FF 2006 515). Abrogé par le ch. I de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^343]: Nouvelle teneur du dernier alinéa selon le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^344]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 [^345]: Abrogé par le ch. I de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^346]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^347]: Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
-[^348]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-[^349]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^350]: Abrogé par le ch. I de la LF du 23 juin 2000, avec effet au 1er janv. 2001 (RO 2000 2677; FF 1999 4601).
-[^351]: Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS; RO 1996 2466; FF 1990 II 1). Abrogé par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), avec effet au 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^352]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2005 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
-[^353]: Introduit par l’annexe ch. 3 de la LF du 25 sept. 2015, en vigueur depuis le 1er oct. 2016 (RO 2016 3101; FF 2014 7771).
-[^354]: Abrogé par l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^355]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 217; FF 1953 II 73).
-[^356]: Phrase introduite par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2677; FF 1999 4601).
-[^357]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-[^358]: Nouvelle teneur selon le ch. I 11 de la LF du 17 mars 2017 sur le programme de stabilisation 2017–2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
-[^359]: Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-[^360]: Introduit par le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^361]: Introduit par le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^362]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-[^363]: RS 836.1
-[^364]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-[^365]: Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS; RO 1996 2466; FF 1990 II 1). Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^366]: RS 0.142.112.681
-[^367]: Abrogé par l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^368]: Abrogé par l’annexe ch. 1 de la LF du 21 juin 2019, avec effet au 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^369]: Abrogé par l’art. 18 de la LF du 19 mars 1965 sur les prestations complémentaires de l’AVS, avec effet au 1er janv. 1966 (RO 1965 541; FF 1964 II 705).
-[^370]: Abrogé par l’annexe ch. 13 de la LF du 16 déc. 1994, avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-[^371]: Abrogé par le ch. II 409 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^372]: Abrogé par le ch. I 1 de la LF du 5 oct. 1984, avec effet au 1er janv. 1986 (RO 1985 2002; FF 1981 III 705).
-[^373]: Introduit par le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
-[^374]: Nouvelle teneur selon le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^375]: Nouvelle teneur selon le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^376]: Nouvelle teneur selon l’annexe ch. 36 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
-[^377]: Nouvelle teneur de la 3e phrase selon l’annexe ch. 2 de la LF du 19 juin 2020 (Développement continu de l’AI), en vigueur depuis le 1er janv. 2022 (RO 2021 705; FF 2017 2363).
-[^378]: Nouvelle teneur selon le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641). Voir aussi la disp. trans. mod. 6 oct. 2006 à la fin du texte.
-[^379]: Abrogé par le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^380]: Introduit par le ch. I de la LF du 21 juin 2002 (RO 2002 3475; FF 2002 763). Abrogé par l’annexe ch. 107 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^381]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1964 (RO 1964 277; FF 1963 II 497).
-[^382]: Nouvelle teneur selon le ch. II let. c de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
-[^383]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986 (RO 1985 2002; FF 1981 III 705).
-[^384]: Introduite par le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986 (RO 1985 2002; FF 1981 III 705).
-[^385]: Abrogé par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627). Nouvelle teneur selon le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^386]: Nouvelle teneur selon le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641). Voir aussi la disp. trans. mod. 6 oct. 2006 à la fin du texte.
-[^387]: Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597).
-[^388]: Introduit par le ch. I 5 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
-[^389]: Introduit par le ch. I 5 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
-[^390]: RO 2019 2395
+[^346]: Nouvelle teneur du dernier alinéa selon le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^347]: Abrogé par le ch. I de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^348]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^349]: Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
+[^350]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
+[^351]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^352]: Abrogé par le ch. I de la LF du 23 juin 2000, avec effet au 1er janv. 2001 (RO 2000 2677; FF 1999 4601).
+[^353]: Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS; RO 1996 2466; FF 1990 II 1). Abrogé par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), avec effet au 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^354]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 17 juin 2005 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
+[^355]: Introduit par l’annexe ch. 3 de la LF du 25 sept. 2015, en vigueur depuis le 1er oct. 2016 (RO 2016 3101; FF 2014 7771).
+[^356]: Abrogé par l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^357]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 1953, en vigueur depuis le 1er janv. 1954 (RO 1954 217; FF 1953 II 73).
+[^358]: Phrase introduite par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2677; FF 1999 4601).
+[^359]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
+[^360]: Nouvelle teneur selon le ch. I 11 de la LF du 17 mars 2017 sur le programme de stabilisation 2017–2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+[^361]: Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
+[^362]: Introduit par le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^363]: Introduit par le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^364]: Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en œuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+[^365]: RS 836.1
+[^366]: Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
+[^367]: Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS; RO 1996 2466; FF 1990 II 1). Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^368]: RS 0.142.112.681
+[^369]: Abrogé par l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^370]: Abrogé par l’annexe ch. 1 de la LF du 21 juin 2019, avec effet au 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^371]: Abrogé par l’art. 18 de la LF du 19 mars 1965 sur les prestations complémentaires de l’AVS, avec effet au 1er janv. 1966 (RO 1965 541; FF 1964 II 705).
+[^372]: Abrogé par l’annexe ch. 13 de la LF du 16 déc. 1994, avec effet au 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+[^373]: Abrogé par le ch. II 409 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^374]: Abrogé par le ch. I 1 de la LF du 5 oct. 1984, avec effet au 1er janv. 1986 (RO 1985 2002; FF 1981 III 705).
+[^375]: Introduit par le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
+[^376]: Nouvelle teneur selon le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^377]: Nouvelle teneur selon le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^378]: Nouvelle teneur selon l’annexe ch. 36 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF 2013 3265).
+[^379]: Nouvelle teneur de la 3e phrase selon l’annexe ch. 2 de la LF du 19 juin 2020 (Développement continu de l’AI), en vigueur depuis le 1er janv. 2022 (RO 2021 705; FF 2017 2363).
+[^380]: Nouvelle teneur selon le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641). Voir aussi la disp. trans. mod. 6 oct. 2006 à la fin du texte.
+[^381]: Abrogé par le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^382]: Introduit par le ch. I de la LF du 21 juin 2002 (RO 2002 3475; FF 2002 763). Abrogé par l’annexe ch. 107 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^383]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 1963, en vigueur depuis le 1er janv. 1964 (RO 1964 277; FF 1963 II 497).
+[^384]: Nouvelle teneur selon le ch. II let. c de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
+[^385]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986 (RO 1985 2002; FF 1981 III 705).
+[^386]: Introduite par le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986 (RO 1985 2002; FF 1981 III 705).
+[^387]: Abrogé par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627). Nouvelle teneur selon le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^388]: Nouvelle teneur selon le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641). Voir aussi la disp. trans. mod. 6 oct. 2006 à la fin du texte.
+[^389]: Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5953; FF 2007 597).
+[^390]: Introduit par le ch. I 5 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
 [^391]: Introduit par le ch. I 5 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
-[^392]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986 (RO 1985 2002; FF 1981 III 705).
-[^393]: Abrogés par le ch. I 1 de la LF du 5 oct. 1984, avec effet au 1er janv. 1986 (RO 1985 2002; FF 1981 III 705).
-[^394]: RS 830.1
-[^395]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 16 juin 2017 sur les fonds de compensation, en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
-[^396]: Nouvelle teneur selon le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^397]: Introduit par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627). Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
-[^398]: Abrogé par l’annexe ch. II 4 de la L du 16 juin 2017 sur les fonds de compensation, avec effet au 1er janv. 2019 (RO 2017 7563; FF 2016 271).
-[^399]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 16 juin 2017 sur les fonds de compensation, en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
-[^400]: RS 830.2
-[^401]: Abrogé par l’annexe ch. II 4 de la L du 16 juin 2017 sur les fonds de compensation, avec effet au 1er janv. 2019 (RO 2017 7563; FF 2016 271).
-[^402]: Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
-[^403]: Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
-[^404]: Abrogé par le ch. I de la LF du 19 déc. 1963, avec effet au 1er janv. 1964 (RO 1964 277; FF 1963 II 497).
-[^405]: Abrogés par l’art. 46 let. a de la LF du 21 mars 1969 sur l’imposition du tabac, avec effet au 1er janv. 1970 (RO 1969 665; FF 1968 II 945).
-[^406]: Introduit par le ch. I 4 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses États membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
-[^407]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
-[^408]: RS 0.142.112.681
-[^409]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
-[^410]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
-[^411]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
-[^412]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 6214845) et la convention AELE révisée.
-[^413]: RS 0.632.31
-[^414]: Introduite par le ch. I de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^415]: RS 221.229.1
-[^416]: V. aussi les disp. fin. de la mod. du 18 déc. 2020 à la fin de ce texte.
-[^417]: RS 830.1
-[^418]: Anciennement Troisième, respectivement Quatrième partie.
-[^419]: Actuellement «Recueil officiel du droit fédéral».
-[^420]: Les art. 9, al. 4, 17, 50, 51, al. 4, 53 à 58, 61 à 69, 71 à 73, 75, 77, al. 1, dernière phrase, 80, al. 1, 82, 85, 91, 93, 94, 96, 97, 100, 101 et 109 sont entrés en vigueur le 1er août 1947 (ACF du 28 juillet 1947; RO 63 901).
-[^421]: Introduit par le ch. I 1 de la LF du 5 oct. 1984 (RO 1985 2002; FF 1981 III 705). Abrogé par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^422]: RO 1974 1589. Abrogées par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^423]: RO 1978 391 ch. III 1; FF 1976 III 1
-[^424]: Cette adaptation a eu lieu le 1er janv. 1980 (art. 2 de l’O du 17 sept. 1979 sur l’entrée en vigueur intégrale de la 9e révision AVS; RO 1979 1365).
-[^425]: [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017, 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6 3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV. RO 2007 6055 art. 35]
-[^426]: Abrogées par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^427]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^428]: RS 830.1
-[^429]: Abrogée par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^430]: RO 1982 1676 annexe ch. 2; FF 1976 III 143. Abrogées par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^431]: RO 1984 100. Abrogée par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^432]: RO 1996 2466 ch. II 1; FF 1990 II 1
-[^433]: Abrogée par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^434]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-[^435]: [RO 1992 1982, 1995 510 3517 ch. I 5].
-[^436]: RO 1999 2374 ch. I 9 2385 al. 2 ch. 2 let. d; FF 1999 3
-[^437]: [RO 1985 2006, 1996 3441]
-[^438]: Abrogé par le ch. I 12 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003, avec effet au 1er janv. 2005 (RO 2004 1633; FF 2003 5091).
-[^439]: RO 2000 2677; FF 1999 4601
-[^440]: En vigueur depuis le 1er avr. 2001 (RO 2000 2677).
-[^441]: En vigueur depuis le 1er avr. 2001 (RO 2000 2677).
-[^442]: RO 2002 685; FF 2001 4729
-[^443]: RS 0.632.31
-[^444]: En vigueur depuis le 1er juin 2002 (RO 2002 685).
-[^445]: RO 2004 1633. Abrogées par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^446]: RO 2006 979; FF 2004 5523 6187
-[^447]: RO 2006 995
-[^448]: RO 2007 5259; FF 2006 515
-[^449]: RO 2007 5779; FF 2005 5641
-[^450]: RO 2007 5779
-[^451]: Abrogé par le ch. I 4 de la LF du 22 juin 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5953; FF 2007 597).
-[^452]: RO 2009 2411; FF 2008 1927
-[^453]: RS 0.142.112.681.1
-[^454]: RO 2011 4745; FF 2011 519
-[^455]: RO 2016 5233; FF 2016 2059
-[^456]: RO 2016 5251
-[^457]: RS 0.142.112.681
-[^458]: RO 2021 758; FF 2019 6955
+[^392]: RO 2019 2395
+[^393]: Introduit par le ch. I 5 de la LF du 28 sept. 2018 relative à la réforme fiscale et au financement de l’AVS, en vigueur depuis le 1er janv. 2020 (RO 2019 2395 2413; FF 2018 2565).
+[^394]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1986 (RO 1985 2002; FF 1981 III 705).
+[^395]: Abrogés par le ch. I 1 de la LF du 5 oct. 1984, avec effet au 1er janv. 1986 (RO 1985 2002; FF 1981 III 705).
+[^396]: RS 830.1
+[^397]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 16 juin 2017 sur les fonds de compensation, en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
+[^398]: Nouvelle teneur selon le ch. II 24 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^399]: Introduit par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627). Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
+[^400]: Abrogé par l’annexe ch. II 4 de la L du 16 juin 2017 sur les fonds de compensation, avec effet au 1er janv. 2019 (RO 2017 7563; FF 2016 271).
+[^401]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 16 juin 2017 sur les fonds de compensation, en vigueur depuis le 1er janv. 2019 (RO 2017 7563; FF 2016 271).
+[^402]: RS 830.2
+[^403]: Abrogé par l’annexe ch. II 4 de la L du 16 juin 2017 sur les fonds de compensation, avec effet au 1er janv. 2019 (RO 2017 7563; FF 2016 271).
+[^404]: Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
+[^405]: Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
+[^406]: Abrogé par le ch. I de la LF du 19 déc. 1963, avec effet au 1er janv. 1964 (RO 1964 277; FF 1963 II 497).
+[^407]: Abrogés par l’art. 46 let. a de la LF du 21 mars 1969 sur l’imposition du tabac, avec effet au 1er janv. 1970 (RO 1969 665; FF 1968 II 945).
+[^408]: Introduit par le ch. I 4 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la Suisse et, d’autre part, la CE et ses États membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
+[^409]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 17 juin 2016 (Extension de l’Ac. sur la libre circulation des personnes à la Croatie), en vigueur depuis le 1er janv. 2017 (RO 2016 5233; FF 2016 2059).
+[^410]: RS 0.142.112.681
+[^411]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
+[^412]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
+[^413]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
+[^414]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 6214845) et la convention AELE révisée.
+[^415]: RS 0.632.31
+[^416]: Introduite par le ch. I de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^417]: RS 221.229.1
+[^418]: V. aussi les disp. fin. de la mod. du 18 déc. 2020 à la fin de ce texte.
+[^419]: RS 830.1
+[^420]: Anciennement Troisième, respectivement Quatrième partie.
+[^421]: Actuellement «Recueil officiel du droit fédéral».
+[^422]: Les art. 9, al. 4, 17, 50, 51, al. 4, 53 à 58, 61 à 69, 71 à 73, 75, 77, al. 1, dernière phrase, 80, al. 1, 82, 85, 91, 93, 94, 96, 97, 100, 101 et 109 sont entrés en vigueur le 1er août 1947 (ACF du 28 juillet 1947; RO 63 901).
+[^423]: Introduit par le ch. I 1 de la LF du 5 oct. 1984 (RO 1985 2002; FF 1981 III 705). Abrogé par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^424]: RO 1974 1589. Abrogées par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^425]: RO 1978 391 ch. III 1; FF 1976 III 1
+[^426]: Cette adaptation a eu lieu le 1er janv. 1980 (art. 2 de l’O du 17 sept. 1979 sur l’entrée en vigueur intégrale de la 9e révision AVS; RO 1979 1365).
+[^427]: [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017, 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6 3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV. RO 2007 6055 art. 35]
+[^428]: Abrogées par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^429]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 2000 sur la partie générale du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^430]: RS 830.1
+[^431]: Abrogée par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^432]: RO 1982 1676 annexe ch. 2; FF 1976 III 143. Abrogées par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^433]: RO 1984 100. Abrogée par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^434]: RO 1996 2466 ch. II 1; FF 1990 II 1
+[^435]: Abrogée par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^436]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+[^437]: [RO 1992 1982, 1995 510 3517 ch. I 5].
+[^438]: RO 1999 2374 ch. I 9 2385 al. 2 ch. 2 let. d; FF 1999 3
+[^439]: [RO 1985 2006, 1996 3441]
+[^440]: Abrogé par le ch. I 12 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003, avec effet au 1er janv. 2005 (RO 2004 1633; FF 2003 5091).
+[^441]: RO 2000 2677; FF 1999 4601
+[^442]: En vigueur depuis le 1er avr. 2001 (RO 2000 2677).
+[^443]: En vigueur depuis le 1er avr. 2001 (RO 2000 2677).
+[^444]: RO 2002 685; FF 2001 4729
+[^445]: RS 0.632.31
+[^446]: En vigueur depuis le 1er juin 2002 (RO 2002 685).
+[^447]: RO 2004 1633. Abrogées par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^448]: RO 2006 979; FF 2004 5523 6187
+[^449]: RO 2006 995
+[^450]: RO 2007 5259; FF 2006 515
+[^451]: RO 2007 5779; FF 2005 5641
+[^452]: RO 2007 5779
+[^453]: Abrogé par le ch. I 4 de la LF du 22 juin 2007 (Réforme de la péréquation financière), avec effet au 1er janv. 2008 (RO 2007 5953; FF 2007 597).
+[^454]: RO 2009 2411; FF 2008 1927
+[^455]: RS 0.142.112.681.1
+[^456]: RO 2011 4745; FF 2011 519
+[^457]: RO 2016 5233; FF 2016 2059
+[^458]: RO 2016 5251
+[^459]: RS 0.142.112.681
+[^460]: RO 2021 758; FF 2019 6955
