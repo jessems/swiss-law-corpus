@@ -4,8 +4,8 @@ sr: "150.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/663"
 title: "Legge federale del 20 marzo 2009 sulla Commissione per la prevenzione della tortura"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/663/20100101/it/xml/fedlex-data-admin-ch-eli-cc-2009-663-20100101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/663/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2009-663-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Legge federale sulla Commissione per la prevenzione della tortura
 
-del 20 marzo 2009 (Stato 1° gennaio 2010)
+del 20 marzo 2009 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -98,13 +98,13 @@ La Commissione ha accesso alle informazioni di cui necessita per l’adempimento
 
 ###### Art. 10 Protezione dei dati
 
-<sup>1</sup> La Commissione è autorizzata a trattare dati personali degni di particolare protezione e altri dati personali conformemente alla legge federale del 19 giugno 1992[^5] sulla protezione dei dati, a condizione che ciò sia necessario all’adempimento dei suoi compiti e tali dati riguardino la situazione di persone private della libertà.
+<sup>1</sup> La Commissione è autorizzata a trattare dati personali degni di particolare protezione e altri dati personali conformemente alla legge federale del 25 settembre 2020[^5] sulla protezione dei dati, a condizione che ciò sia necessario all’adempimento dei suoi compiti e tali dati riguardino la situazione di persone private della libertà.[^6]
 
 <sup>2</sup> Nessun dato personale può essere comunicato senza il consenso esplicito dell’interessato.
 
 ###### Art. 11 Segreto d’ufficio e segreto professionale
 
-<sup>1</sup> I membri della Commissione e le persone cui essa fa capo sono vincolati dal segreto d’ufficio di cui all’articolo 320 del Codice penale[^6].
+<sup>1</sup> I membri della Commissione e le persone cui essa fa capo sono vincolati dal segreto d’ufficio di cui all’articolo 320 del Codice penale[^7].
 
 <sup>2</sup> La Commissione può sciogliere i suoi membri e le persone cui essa fa capo dal segreto d’ufficio o, se del caso, dal segreto professionale di cui all’articolo 321 del Codice penale, per quanto attiene ai segreti loro confidati o da loro appresi nell’adempimento delle loro funzioni. In casi urgenti, decide il presidente della Commissione.
 
@@ -120,12 +120,13 @@ La Commissione ha accesso alle informazioni di cui necessita per l’adempimento
 
 Il Consiglio federale designa il primo presidente della Commissione.
 
-Data dell’entrata in vigore: 1° gennaio 2010[^7]
+Data dell’entrata in vigore: 1° gennaio 2010[^8]
 
 [^1]: RS 101
 [^2]: RS 0.105.1
 [^3]: FF 2007 259
 [^4]: RS 0.105
 [^5]: RS 235.1
-[^6]: RS 311.0
-[^7]: DCF del 21 ott. 2009 (RU 2009 5443 5444; FF 2007 259).
+[^6]: Nuovo testo giusta l’all. 1 n. II 8 della LF 25 set. 2020 sulla protezione dei dati del, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^7]: RS 311.0
+[^8]: DCF del 21 ott. 2009 (RU 2009 5443).
