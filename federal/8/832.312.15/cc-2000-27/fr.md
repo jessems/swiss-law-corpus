@@ -4,8 +4,8 @@ sr: "832.312.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/27"
 title: "Ordonnance du 27 septembre 1999 sur les conditions de sécurité régissant l'utilisation des grues (Ordonnance sur les grues)"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20100701/fr/xml/fedlex-data-admin-ch-eli-cc-2000-27-20100701-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/27/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2000-27-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les conditions de sécurité régissant l’utilisation des gr
 
 (Ordonnance sur les grues)
 
-du 27 septembre 1999 (Etat le 1<sup>er</sup> juillet 2010)
+du 27 septembre 1999 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -29,7 +29,7 @@ arrête:
 
 <sup>1</sup> La présente ordonnance fixe les mesures qui doivent être prises pour assurer la sécurité des travailleurs lors de l’utilisation des grues.[^2]
 
-<sup>2</sup> A défaut de réglementation spéciale dans la présente ordonnance, l’ordonnance du 19 décembre 1983 sur la prévention des accidents (OPA)[^3] s’applique.
+<sup>2</sup> À défaut de réglementation spéciale dans la présente ordonnance, l’ordonnance du 19 décembre 1983 sur la prévention des accidents (OPA)[^3] s’applique.
 
 ###### Art. 2[^4] Grues
 
@@ -45,9 +45,9 @@ Sont considérés comme grues au sens de la présente ordonnance les appareils d
 
 Les grues sont classées dans les catégories suivantes:
 
-- a. les camions-grue comme les grues automobiles, les grues mobiles, les grues sur chenilles, les grues sur remorque, les élévateurs télescopiques et les grues sur rails équipés d’un treuil, de même que les grues de chargement des camions dont le moment de charge dépasse 400 000 Nm ou dont la longueur de flèche est supérieure à 22 m;
+- a.[^5] les camions-grue comme les grues automobiles, les grues mobiles, les grues sur chenilles, les grues sur remorque, les grues de chargement des camions dont le moment de charge dépasse 400 000 Nm ou dont la longueur de flèche est supérieure à 22 m, les élévateurs télescopiques et les grues sur rails équipés d’un treuil;
 - b. les grues à tour pivotantes comme les grues à tour fixe, les grues à base tournante et les grues à volée variable;
-- c. les autres grues comme les grues à portique, les ponts roulants, les grues à flèche, les grues pivotantes, les élévateurs télescopiques et les grues sur rails non équipés de treuils, de même que les grues de chargement des camions dont le moment de charge est de 400 000 Nm au plus et dont la longueur de la flèche est inférieure ou égale à 22 m.
+- c.[^6] les autres grues comme les grues à portique, les ponts roulants, les grues à flèche, les grues pivotantes, les grues de chargement des camions dont le moment de charge est de 400 000 Nm au plus et dont la longueur de flèche est de 22 m au plus, les élévateurs télescopiques et les grues sur rails non équipés de treuils.
 
 <sup>3</sup>
 
@@ -56,9 +56,9 @@ Ne sont pas considérés comme grues:
 - a. les appareils qui servent au transport de personnes;
 - b. les machines de chantier conçues pour les travaux de terrassement et équipées d’un crochet de suspension.
 
-###### Art. 3 Livre de grue et déclaration de conformité[^5]
+###### Art. 3 Livre de grue et déclaration de conformité[^7]
 
-<sup>1</sup> Chaque grue doit être pourvue d’un livre de grue. Les grues qui ont été mises en circulation après le 31 décembre 1996 doivent en outre être pourvues de la déclaration de conformité du producteur prévue par l’art. 9 de l’ordonnance du 19 mai 2010 sur la sécurité des produits[^6]. Ces documents doivent être conservés de façon à pouvoir être consultés sur demande par l’organe d’exécution compétent au sens des art. 47 à 51 OPA[^7] (organe d’exécution).[^8]
+<sup>1</sup> Chaque grue doit être pourvue d’un livre de grue. Les grues qui ont été mises en circulation après le 31 décembre 1996 doivent en outre être pourvues de la déclaration de conformité du producteur prévue par l’art. 9 de l’ordonnance du 19 mai 2010 sur la sécurité des produits[^8]. Ces documents doivent être conservés de façon à pouvoir être consultés sur demande par l’organe d’exécution compétent au sens des art. 47 à 51 OPA[^9] (organe d’exécution).[^10]
 
 <sup>2</sup>
 
@@ -72,11 +72,11 @@ Le livre de grue doit au moins contenir les données suivantes:
 
 <sup>3</sup>
 
-Doivent en outre être portés dans le livret de grue, dans l’ordre chronologique, avec la date, le nom et la signature:[^9]
+Doivent en outre être portés dans le livret de grue, dans l’ordre chronologique, avec la date, le nom et la signature:[^11]
 
 - a. le résultat des contrôles requis à l’art. 15;
 - b. les travaux de maintenance et les modifications effectuées;
-- c.[^10] les emplacements et l’état d’équipement des grues, sauf pour les camions-grue définis à l’art. 2, al. 2, let. a, et pour les grues de chargement des camions, les grues sur rails et les élévateurs télescopiques définis à l’art. 2, al. 2, let. c;
+- c.[^12] les emplacements et l’état d’équipement des grues, sauf pour les camions-grue définis à l’art. 2, al. 2, let. a, et pour les grues de chargement des camions, les grues sur rails et les élévateurs télescopiques définis à l’art. 2, al. 2, let. c;
 - d. les événements à caractère exceptionnel qui ont trait à la sécurité de la grue;
 - e. le nom du propriétaire de la grue.
 
@@ -92,17 +92,17 @@ Doivent en outre être portés dans le livret de grue, dans l’ordre chronologi
 
 <sup>4</sup> Lorsque des obstacles limitent le domaine d’action des grues, des mesures de protection doivent être prises pour éviter les collisions.
 
-<sup>5</sup> Le transport de personnes au moyen de grues qui ne sont pas expressément prévues à cet effet par le fabricant est interdit. Lorsque des circonstances spéciales rendent un tel transport nécessaire, une autorisation préalable au sens de l’art. 69 OPA[^11] doit être demandée à la Caisse nationale suisse d’assurance en cas d’accidents (CNA).
+<sup>5</sup> Le transport de personnes au moyen de grues qui ne sont pas expressément prévues à cet effet par le fabricant est interdit. Lorsque des circonstances spéciales rendent un tel transport nécessaire, une autorisation préalable au sens de l’art. 69 OPA[^13] doit être demandée à la Caisse nationale suisse d’assurance en cas d’accidents (CNA).
 
 ###### Art. 5 Exigences applicables au personnel conduisant les grues
 
 <sup>1</sup>
 
-Les travaux de levage au moyen de grues ne peuvent être exécutés que par des personnes qui:
+Les travaux de levage au moyen des grues ne peuvent être exécutés que par des personnes qui:
 
 - a. sont en mesure, compte tenu de leur état physique et psychique, de garantir la conduite d’une grue en toute sécurité;
 - b. peuvent se faire comprendre sur le lieu de travail;
-- c. sont instruites sur la manière d’utiliser une grue.
+- c.[^14] sont formées sur la manière d’utiliser une grue.
 
 <sup>2</sup>
 
@@ -110,9 +110,9 @@ Les travaux de levage au moyen de camions-grue ou de grues à tour pivotantes ne
 
 - a. permis de grutier;
 - b. permis d’élève grutier pour la période de sélection, si l’élève est accompagné d’une personne possédant un permis de grutier depuis trois ans au moins ou d’un supérieur ayant l’expérience professionnelle requise pour cette tâche;
-- c. permis d’élève grutier pour la période de travaux pratiques, si l’élève est sous la surveillance d’une personne possédant un permis de grutier depuis trois ans au moins ou d’un supérieur ayant l’expérience professionnelle requise pour cette tâche.[^12]
+- c. permis d’élève grutier pour la période de travaux pratiques, si l’élève est sous la surveillance d’une personne possédant un permis de grutier depuis trois ans au moins ou d’un supérieur ayant l’expérience professionnelle requise pour cette tâche.[^15]
 
-<sup>3</sup> Aucun permis n’est nécessaire pour les travaux de levage exécutés dans le cadre des cours de base et des examens.[^13]
+<sup>3</sup> Aucun permis n’est nécessaire pour les travaux de levage exécutés dans le cadre des cours de base et des examens.[^16]
 
 ###### Art. 6 Travaux de levage
 
@@ -120,7 +120,7 @@ Les travaux de levage au moyen de camions-grue ou de grues à tour pivotantes ne
 
 <sup>2</sup> Les systèmes de préhension des charges et les moyens de suspension doivent être adaptés à chaque transport et être en parfait état de service.
 
-<sup>3</sup> Les personnes qui élinguent des charges doivent être instruites sur la manière de procéder.
+<sup>3</sup> Les personnes qui élinguent des charges doivent être formées sur la manière de procéder.[^17]
 
 ###### Art. 7 Grue d’une autre entreprise
 
@@ -135,16 +135,16 @@ L’entreprise qui se voit mettre une grue à disposition par une autre entrepri
 Le permis de grutier est délivré pour les catégories suivantes:
 
 - a. catégorie A: pour les camions-grue;
-- b.[^14] catégorie B: pour les grues à tour pivotantes.
+- b.[^18] catégorie B: pour les grues à tour pivotantes.
 
-###### Art. 9[^15] Octroi du permis d’élève grutier
+###### Art. 9[^19] Octroi du permis d’élève grutier
 
 <sup>1</sup>
 
 Le permis d’élève grutier est délivré à quiconque:
 
 - a. a atteint l’âge de 17 ans;
-- b. est en mesure, compte tenu de son état physique et psychique, de conduire une grue en toute sécurité et de se faire comprendre sur le lieu de travail; un examen d’embauche au sens de l’art. 72 OPA[^16] est exigé pour les jeunes gens âgés de moins de 18 ans.
+- b. est en mesure, compte tenu de son état physique et psychique, de conduire une grue en toute sécurité et de se faire comprendre sur le lieu de travail; un examen d’embauche au sens de l’art. 72 OPA[^20] est exigé pour les jeunes gens âgés de moins de 18 ans.
 
 <sup>2</sup> Les personnes qui entrent en considération pour être formées au métier de grutier, mais dont l’aptitude à exercer cette activité doit encore être évaluée, reçoivent le permis d’élève grutier pour la période de sélection. Ce permis est remis à titre unique, sur demande, et il est valable au maximum pendant deux mois.
 
@@ -158,7 +158,7 @@ Le permis de grutier de la catégorie A ou B est délivré aux personnes qui:
 
 - a. sont âgées de 18 ans révolus;
 - b. sont en mesure, compte tenu de leur état physique et psychique, de garantir la conduite d’une grue en toute sécurité;
-- c.[^17] ont terminé avec succès la formation de grutier conformément à l’art. 12 ou une formation équivalente.
+- c.[^21] ont terminé avec succès la formation de grutier conformément à l’art. 12 ou une formation équivalente.
 
 ###### Art. 11 Compétence pour l’octroi et le retrait du permis
 
@@ -173,13 +173,13 @@ La CNA retire le permis lorsque:
 
 ## Section 2 Formation de grutier
 
-###### Art. 12[^18] Généralités
+###### Art. 12[^22] Généralités
 
 <sup>1</sup> La formation requise pour l’obtention d’un permis de grutier comprend un cours de base et un examen.
 
 <sup>2</sup> Le titulaire du permis de grutier de l’une des catégories peut se présenter à l’examen pour l’obtention du permis de l’autre catégorie sans avoir à suivre un nouveau cours de base.
 
-###### Art. 13[^19] Cours de base et examens
+###### Art. 13[^23] Cours de base et examens
 
 <sup>1</sup>
 
@@ -194,7 +194,7 @@ Les cours de base et les examens portent sur les matières suivantes:
 
 <sup>2</sup> L’examen peut être répété deux fois.
 
-###### Art. 14[^20] Reconnaissance des cours de base et des examens
+###### Art. 14[^24] Reconnaissance des cours de base et des examens
 
 <sup>1</sup> Les établissements de formation qui garantissent qu’ils respectent durablement les conditions visées à l’art. 13 peuvent faire reconnaître leurs cours de base et leurs examens par la Caisse nationale suisse d’assurance en cas d’accidents (CNA).
 
@@ -223,7 +223,7 @@ Ils doivent présenter à la CNA une demande, rédigée dans l’une des langues
 
 <sup>2</sup> Les contrôles doivent être exécutés par des personnes formées à cet effet.
 
-<sup>3</sup> Pour le contrôle des camions-grue et des grues à tour pivotante, il faut faire appel à un expert en grues au sens de l’art. 16, al. 1.[^21]
+<sup>3</sup> Pour le contrôle des camions-grue et des grues à tour pivotante, il faut faire appel à un expert en grues au sens de l’art. 16, al. 1.[^25]
 
 <sup>4</sup> La commission de coordination édicte des directives sur la fréquence, l’ampleur et la procédure des contrôles.
 
@@ -233,10 +233,10 @@ Ils doivent présenter à la CNA une demande, rédigée dans l’une des langues
 
 <sup>1</sup>
 
-La CNA reconnaît comme expert en grues les personnes qui:[^22]
+La CNA reconnaît comme expert en grues les personnes qui:[^26]
 
 - a. sont titulaires d’un brevet fédéral d’agent de maintenance ou d’un certificat équivalent;
-- b.[^23] peuvent justifier d’une expérience professionnelle de cinq ans au moins dans le domaine du montage, du démontage et de la maintenance de camions-grue ou de grues à tour pivotantes; et
+- b.[^27] peuvent justifier d’une expérience professionnelle de cinq ans au moins dans le domaine du montage, du démontage et de la maintenance de camions-grue ou de grues à tour pivotantes, et
 - c. ont une expérience en électrotechnique et en technique de commande usuelle dans la fabrication de grues.
 
 <sup>2</sup> Les experts en grues sont tenus de suivre une formation continue appropriée dans les domaines qui sont indispensables à l’exercice de leurs tâches, en particulier dans le domaine de la maintenance et dans celui de la technique relative aux grues.
@@ -264,13 +264,13 @@ La CNA peut décider du retrait de la reconnaissance lorsque:
 
 <sup>3</sup> En cas de danger grave et imminent pour la vie et la santé des travailleurs et si l’employeur refuse de prendre les mesures qui s’imposent, les experts en grues doivent immédiatement en aviser la CNA.
 
-###### Art. 18a[^24] Directives de la commission de coordination
+###### Art. 18a[^28] Directives de la commission de coordination
 
-La commission de coordination prévue à l’art. 85, al. 2, LAA édicte les directives visées à l’art. 52*a* OPA[^25] en vue de l’application de la présente ordonnance.
+La commission de coordination prévue à l’art. 85, al. 2, LAA édicte les directives visées à l’art. 52*a* OPA[^29] en vue de l’application de la présente ordonnance.
 
 # Chapitre 5 Voies de droit
 
-###### Art. 19[^26]
+###### Art. 19[^30]
 
 Les décisions de la CNA prises en application des art. 11, 14 et 16 sont sujettes à recours conformément aux dispositions générales de la procédure fédérale.
 
@@ -280,25 +280,25 @@ Les décisions de la CNA prises en application des art. 11, 14 et 16 sont sujett
 
 <sup>1</sup> Toute personne ayant acquis, avant l’entrée en vigueur de la présente ordonnance, une expérience professionnelle comme grutier peut obtenir le permis d’élève grutier sans avoir suivi au préalable le cours de base décrit à l’art. 13, al. 1. Si cette personne peut justifier d’une expérience professionnelle de plus de cinq ans, il lui est délivré un permis d’élève grutier valable jusqu’au 31 décembre 2004. On ne peut se présenter à l’examen de grutier qu’après avoir suivi le cours de base de la catégorie correspondante.
 
-<sup>2</sup> Toute personne qui a obtenu, avant le 1<sup>er</sup> juillet 2000, un permis de grutier reconnu par des autorités cantonales ou communales ou un permis équivalent peut demander à la CNA un permis de grutier des catégories A ou B. L’art. 10, let. b, est réservé.[^27]
+<sup>2</sup> Toute personne qui a obtenu, avant le 1<sup>er</sup> juillet 2000, un permis de grutier reconnu par des autorités cantonales ou communales ou un permis équivalent peut demander à la CNA un permis de grutier des catégories A ou B. L’art. 10, let. b, est réservé.[^31]
 
-###### Art. 21[^28] Dispositions transitoires concernant les experts en grues
+###### Art. 21[^32] Dispositions transitoires concernant les experts en grues
 
 <sup>1</sup> Toute personne qui aura acquis, avant l’entrée en vigueur de la présente ordonnance, une expérience professionnelle de 25 ans au moins dans les domaines du montage, du démontage et de la maintenance de camions-grue ou de grues à tour pivotantes et une expérience en électrotechnique et en technique de commande usuelle dans la fabrication de grues, est reconnue, sur demande, comme expert en grues par la CNA.
 
 <sup>2</sup> Toute personne qui aura acquis, avant l’entrée en vigueur de la présente ordonnance, une expérience professionnelle de dix ans au moins dans les domaines du montage, du démontage et de la maintenance de camions-grue ou de grues à tour pivotantes et une expérience en électrotechnique et en technique de commande usuelle dans la fabrication de grues, est reconnue, sur demande, sans devoir effectuer un formation complémentaire, comme expert en grues par la CNA jusqu’au 30 juin 2003.
 
-###### Art. 21a[^29] Dispositions transitoires de la modification du 5 septembre 2007
+###### Art. 21a[^33] Dispositions transitoires de la modification du 5 septembre 2007
 
 Les exigences des art. 5, al. 2, et 15, al. 3, s’appliquent à compter du 1<sup>er</sup> janvier 2010 pour les grues sur chenilles, les grues sur remorque, les élévateurs à fourche télescopique et les grues sur rails équipés de treuils, de même que pour les grues de chargement des camions dont le moment de charge dépasse 400 000 Nm ou dont la longueur de la flèche est supérieure à 22 m.
 
 ###### Art. 22 Abrogation du droit en vigueur
 
-L’ordonnance du 22 juin 1951 concernant les mesures destinées à prévenir des accidents dans l’emploi de grues et d’engins de levage[^30] est abrogée.
+L’ordonnance du 22 juin 1951 concernant les mesures destinées à prévenir des accidents dans l’emploi de grues et d’engins de levage[^34] est abrogée.
 
 ###### Art. 23 Modification du droit en vigueur
 
-...*[^31]*
+…[^35]
 
 ###### Art. 24 Entrée en vigueur
 
@@ -310,30 +310,34 @@ L’ordonnance du 22 juin 1951 concernant les mesures destinées à prévenir de
 [^2]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
 [^3]: RS 832.30
 [^4]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
-[^6]: RS 930.111
-[^7]: RS 832.30
-[^8]: Nouvelle teneur selon le ch. II 11 de l’annexe 4 à l’O du 19 mai 2010 sur la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
-[^11]: RS 832.30
+[^5]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 343).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 343).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
+[^8]: RS 930.111
+[^9]: RS 832.30
+[^10]: Nouvelle teneur selon l’annexe 4 ch. II 11 de l’O du 19 mai 2010 sur la sécurité des produits, en vigueur depuis le 1er juil. 2010 (RO 2010 2583).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
-[^13]: Introduit par le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
+[^13]: RS 832.30
+[^14]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 343).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
-[^16]: RS 832.30
-[^17]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
+[^16]: Introduit par le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 16 juin 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 343).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
+[^20]: RS 832.30
 [^21]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
-[^24]: Introduit par le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
-[^25]: RS 832.30
-[^26]: Nouvelle teneur selon le ch. II 98 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
-[^29]: Introduit par le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
-[^30]: [RO 1951 623 1160]
-[^31]: La mod. peut être consultée au RO 2000 166.
+[^28]: Introduit par le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
+[^29]: RS 832.30
+[^30]: Nouvelle teneur selon le ch. II 98 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
+[^33]: Introduit par le ch. I de l’O du 5 sept. 2007, en vigueur depuis le 1er oct. 2007 (RO 2007 4445).
+[^34]: [RO 1951 623 1160]
+[^35]: La mod. peut être consultée au RO 2000 166.
