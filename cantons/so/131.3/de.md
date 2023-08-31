@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2022-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/5332/show_as_json"
+version: "2023-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/5400/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verzeichnis der solothurnischen Gemeinden
 
-Vom 28.10.1997 (Stand 01.01.2022)
+Vom 28.10.1997 (Stand 01.09.2023)
 
 Der Kantonsrat von Solothurn
 
@@ -172,7 +172,7 @@ beschliesst:
   -  Schönenwerd
   -  Starrkirch-Wil
   -  Walterswil
-  -  Wangen
+  -  Wangen bei Olten
 - h) Bezirk Gösgen
   -  Hauenstein-Ifenthal
   -  …
@@ -313,7 +313,7 @@ beschliesst:
   -  Schönenwerd
   -  Starrkirch-Wil
   -  Walterswil
-  -  Wangen
+  -  Wangen bei Olten
 - h) Bezirk Gösgen
   -  Hauenstein-Ifenthal
   -  …
@@ -364,9 +364,9 @@ beschliesst:
   -  Solothurn (Solothurn: exkl. Ortsteil Steingrubenquartier)
   -  Bellach (Bellach)
   -  Bettlach (Bettlach)
-  -  Flumenthal (Flumenthal, Hubersdorf, Kammersrohr: exkl. Ortsteile vorderer und hinterer Mattenhof)
+  -  Flumenthal-Hubersdorf (Flumenthal, Hubersdorf, Kammersrohr: exkl. Ortsteile vorderer und hinterer Mattenhof)
   -  Grenchen (Grenchen)
-  -  Günsberg (Balm bei Günsberg, Günsberg, Kammersrohr: Ortsteile vorderer und hinterer Mattenhof, Riedholz: Ortsteil Niederwil)
+  -  Günsberg-Niederwil-Balm (Balm bei Günsberg, Günsberg, Kammersrohr: Ortsteile vorderer und hinterer Mattenhof, Riedholz: Ortsteil Niederwil)
   -  Oberdorf (Langendorf, Lommiswil, Oberdorf)
   -  Selzach (Selzach)
   -  St. Niklaus (Feldbrunnen-St. Niklaus, Riedholz: exkl. Ortsteil Niederwil, Rüttenen, Solothurn: Ortsteil Steingrubenquartier)
@@ -403,14 +403,14 @@ beschliesst:
 - e) Bezirk Olten
   -  Dulliken (Dulliken)
   -  Fulenbach (Fulenbach)
-  -  Gretzenbach (Däniken, Gretzenbach)
+  -  Gretzenbach-Däniken (Däniken, Gretzenbach)
   -  Gunzgen (Gunzgen)
   -  Hägendorf-Rickenbach (Hägendorf, Rickenbach)
-  -  Kappel (Boningen, Kappel)
-  -  Olten (Olten, Starrkirch-Wil)
-  -  Schönenwerd (Eppenberg-Wöschnau, Schönenwerd)
+  -  Kappel-Boningen (Boningen, Kappel)
+  -  Olten/Starrkirch-Wil (Olten, Starrkirch-Wil)
+  -  Schönenwerd-Eppenberg-Wöschnau (Eppenberg-Wöschnau, Schönenwerd)
   -  Walterswil-Rothacker (Walterswil)
-  -  Wangen (Wangen)
+  -  Wangen bei Olten (Wangen bei Olten)
 - f) Bezirk Gösgen
   -  Erlinsbach (Erlinsbach SO)
   -  Ifenthal (Hauenstein-Ifenthal)
@@ -431,12 +431,12 @@ beschliesst:
   -  Metzerlen-Mariastein (Metzerlen-Mariastein)
   -  Rodersdorf (Rodersdorf)
   -  Seewen (Seewen)
-  -  St. Pantaleon (Nuglar-St. Pantaleon)
+  -  St. Pantaleon-Nuglar (Nuglar-St. Pantaleon)
   -  Witterswil (Bättwil, Witterswil)
 - h) Bezirk Thierstein
   -  Bärschwil (Bärschwil)
   -  Beinwil (Beinwil)
-  -  Breitenbach (Breitenbach, Fehren, Himmelried: Ortsteil Schindelboden)
+  -  Breitenbach-Fehren-Schindelboden (Breitenbach, Fehren, Himmelried: Ortsteil Schindelboden)
   -  Büsserach (Büsserach)
   -  Erschwil (Erschwil)
   -  Grindel (Grindel)
@@ -453,9 +453,9 @@ beschliesst:
 
 - a)\* Bezirke Solothurn, Lebern, Bucheggberg und Wasseramt
   -  Solothurn (Aeschi, Balm bei Günsberg, Bellach, Biberist, Biezwil, Bolken, Buchegg, Deitingen, Derendingen, Drei Höfe, Etziken, Feldbrunnen-St. Niklaus, Flumenthal, Gerlafingen, Günsberg, Halten, Horriwil, Hubersdorf, Hüniken, Kammersrohr, Kriegstetten, Langendorf, Lohn-Ammannsegg, Lommiswil, Luterbach, Lüterkofen-Ichertswil, Lüterswil-Gächliwil, Lüsslingen-Nennigkofen, Messen, Oberdorf, Obergerlafingen, Oekingen, Recherswil, Riedholz, Rüttenen, Schnottwil, Solothurn, Subingen, Unterramsern, Zuchwil)
-  -  Grenchen (Grenchen, Bettlach, Selzach)
+  -  Grenchen/Bettlach/Selzach (Bettlach, Grenchen, Selzach)
 - b) Bezirke Thal, Gäu, Olten und Gösgen
-  -  Region Olten (Aedermannsdorf, Balsthal, Boningen, Dulliken, Egerkingen, Fulenbach, Gunzgen, Hauenstein-Ifenthal, Hägendorf, Härkingen, Herbetswil, Holderbank, Kappel, Kestenholz, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Neuendorf, Niederbuchsiten, Oberbuchsiten, Oensingen, Olten, Rickenbach, Starrkirch-Wil, Trimbach, Wangen, Welschenrohr-Gänsbrunnen, Winznau, Wisen, Wolfwil)
+  -  Region Olten (Aedermannsdorf, Balsthal, Boningen, Dulliken, Egerkingen, Fulenbach, Gunzgen, Hauenstein-Ifenthal, Hägendorf, Härkingen, Herbetswil, Holderbank, Kappel, Kestenholz, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Neuendorf, Niederbuchsiten, Oberbuchsiten, Oensingen, Olten, Rickenbach, Starrkirch-Wil, Trimbach, Wangen bei Olten, Welschenrohr-Gänsbrunnen, Winznau, Wisen, Wolfwil)
   -  …
   -  Schönenwerd-Niedergösgen (Däniken, Eppenberg-Wöschnau, Erlinsbach SO, Gretzenbach, Lostorf, Niedergösgen, Obergösgen, Schönenwerd, Stüsslingen, Walterswil)
   -  …
@@ -482,11 +482,11 @@ beschliesst:
   -  Thal (Aedermannsdorf, Balsthal, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Welschenrohr-Gänsbrunnen)
   -  …
 - e) Bezirke Gäu, Olten und Gösgen
-  -  Erlinsbach (Erlinsbach SO)
+  -  Erlinsbach SO (Erlinsbach SO)
   -  Fulenbach (Fulenbach)
   -  Gäu (Egerkingen, Gunzgen, Härkingen, Neuendorf, Niederbuchsiten, Oberbuchsiten, Wolfwil)
-  -  Oensingen (Oensingen, Kestenholz)
-  -  Olten (Boningen, Dulliken, Hauenstein-Ifenthal, Hägendorf, Kappel, Olten, Rickenbach, Starrkirch-Wil, Trimbach, Walterswil, Wangen, Winznau, Wisen)
+  -  Oensingen-Kestenholz (Kestenholz, Oensingen)
+  -  Olten (Boningen, Dulliken, Hauenstein-Ifenthal, Hägendorf, Kappel, Olten, Rickenbach, Starrkirch-Wil, Trimbach, Walterswil, Wangen bei Olten, Winznau, Wisen)
   -  Niederamt (Däniken, Eppenberg-Wöschnau, Gretzenbach, Lostorf, Niedergösgen, Obergösgen, Schönenwerd, Stüsslingen)
   -  Kienberg (Kienberg)
 - f) Bezirk Dorneck
@@ -691,6 +691,22 @@ GS 94, 269
 | 15.12.2021 | 01.01.2022 | § 2 Abs. 1, d), 17. | aufgehoben | GS 2021, 65 |
 | 15.12.2021 | 01.01.2022 | § 3 Abs. 1, d), 14. | aufgehoben | GS 2021, 65 |
 | 15.12.2021 | 01.01.2022 | § 3 Abs. 1, d), 18. | aufgehoben | GS 2021, 65 |
+| 10.05.2023 | 01.09.2023 | § 2 Abs. 1, g), 15. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 3 Abs. 1, g), 15. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 4 Abs. 1, a), 4. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 4 Abs. 1, a), 6. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 4 Abs. 1, e), 3. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 4 Abs. 1, e), 6. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 4 Abs. 1, e), 7. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 4 Abs. 1, e), 8. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 4 Abs. 1, e), 10. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 4 Abs. 1, g), 9. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 4 Abs. 1, h), 3. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 5 Abs. 1, a), 2. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 5 Abs. 1, b), 1. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 6 Abs. 1, e), 1. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 6 Abs. 1, e), 4. | geändert | GS 2023, 14 |
+| 10.05.2023 | 01.09.2023 | § 6 Abs. 1, e), 5. | geändert | GS 2023, 14 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -767,6 +783,7 @@ GS 94, 269
 | § 2 Abs. 1, f), 6. | 11.03.2008 | 01.01.2008 | aufgehoben | - |
 | § 2 Abs. 1, g), 5. | 04.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 60 |
 | § 2 Abs. 1, g), 11. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
+| § 2 Abs. 1, g), 15. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 2 Abs. 1, h), 2. | 04.11.2009 | 01.08.2009 | aufgehoben | - |
 | § 2 Abs. 1, h), 4. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
 | § 2 Abs. 1, h), 6. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
@@ -800,6 +817,7 @@ GS 94, 269
 | § 3 Abs. 1, f), 6. | 11.03.2008 | 01.01.2008 | aufgehoben | - |
 | § 3 Abs. 1, g), 5. | 04.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 60 |
 | § 3 Abs. 1, g), 11. | 24.06.2009 | 01.01.2010 | aufgehoben | - |
+| § 3 Abs. 1, g), 15. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 3 Abs. 1, h), 2. | 04.11.2009 | 01.08.2009 | aufgehoben | - |
 | § 3 Abs. 1, h), 4. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
 | § 3 Abs. 1, h), 8. | 24.09.2002 | 01.01.2002 | aufgehoben | - |
@@ -816,7 +834,9 @@ GS 94, 269
 | § 3 Abs. 1, k), 10. | 03.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 28 |
 | § 4 Abs. 1, a), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, a), 4. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 4 Abs. 1, a), 4. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 4 Abs. 1, a), 6. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 4 Abs. 1, a), 6. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 4 Abs. 1, a), 9. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, b), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, b), 2. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
@@ -830,22 +850,31 @@ GS 94, 269
 | § 4 Abs. 1, c), 10. | 09.11.2016 | 01.01.2017 | geändert | GS 2016, 37 |
 | § 4 Abs. 1, c), 10. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, c), 10. | 16.12.2020 | 01.01.2021 | geändert | GS 2020, 88 |
+| § 4 Abs. 1, e), 3. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 4 Abs. 1, e), 5. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 4 Abs. 1, e), 6. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 4 Abs. 1, e), 7. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 4 Abs. 1, e), 7. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
+| § 4 Abs. 1, e), 8. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 4 Abs. 1, e), 9. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 4 Abs. 1, e), 10. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 4 Abs. 1, f), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, f), 7. | 01.07.2020 | 01.01.2021 | geändert | GS 2020, 40 |
 | § 4 Abs. 1, f), 8. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, f), 10. | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017, 57 |
 | § 4 Abs. 1, g), 6. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, g), 6. | 01.07.2020 | 01.01.2020 | geändert | GS 2020, 40 |
+| § 4 Abs. 1, g), 9. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 4 Abs. 1, h), 3. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 4 Abs. 1, h), 3. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 4 Abs. 1, h), 7. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 5 Abs. 1, a) | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 5 Abs. 1, a), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 5 Abs. 1, a), 2. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 5 Abs. 1, b), 1. | 24.06.2009 | 01.01.2009 | geändert | - |
 | § 5 Abs. 1, b), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 5 Abs. 1, b), 1. | 16.12.2020 | 01.01.2021 | geändert | GS 2020, 88 |
+| § 5 Abs. 1, b), 1. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 5 Abs. 1, b), 2. | 24.06.2009 | 01.01.2009 | aufgehoben | - |
 | § 5 Abs. 1, b), 3. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 5 Abs. 1, b), 3. | 01.07.2020 | 01.01.2021 | geändert | GS 2020, 40 |
@@ -866,8 +895,11 @@ GS 94, 269
 | § 6 Abs. 1, d), 1. | 16.12.2020 | 01.01.2021 | geändert | GS 2020, 88 |
 | § 6 Abs. 1, d), 2. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
 | § 6 Abs. 1, e), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 6 Abs. 1, e), 1. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 6 Abs. 1, e), 3. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 6 Abs. 1, e), 4. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 6 Abs. 1, e), 5. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 6 Abs. 1, e), 5. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
 | § 6 Abs. 1, e), 6. | 08.05.2001 | 01.01.2001 | geändert | - |
 | § 6 Abs. 1, e), 6. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 6 Abs. 1, e), 6. | 01.07.2020 | 01.01.2021 | geändert | GS 2020, 40 |
