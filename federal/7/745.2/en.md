@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/565"
 title: "Federal Act of 18 June 2010 on the Security Units of Public Transport Companies (PTSA)"
 short: "PTSA"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20180101/en/xml/fedlex-data-admin-ch-eli-cc-2011-565-20180101-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2011-565-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on the Security Units of Public Transport Companies
 
 (PTSA)
 
-of 18 June 2010 (Status as of 1 January 2018)
+of 18 June 2010 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -117,7 +117,7 @@ Security units may process the following data for the purposes of carrying out t
 
 <sup>2</sup> Where security service tasks have been delegated to a private organisation pursuant to Article 5 paragraph 3 above, the data processing systems must be physically and logically separated from that organisation’s other data processing systems.
 
-<sup>3</sup> The provisions of the Data Protection Act of 19 June 1992[^9], in particular Articles 16–25<sup>bis</sup> and 27, apply.
+<sup>3</sup> The provisions of the Data Protection Act of 19 25 September 2020[^9], in particular Articles 33−42 and 49−53 apply.[^10]
 
 ###### Art. 7 Cooperation with police authorities
 
@@ -125,7 +125,7 @@ Security units may process the following data for the purposes of carrying out t
 
 <sup>2</sup> The police authorities may also disclose personal data to the transport police without the consent of the person concerned in order to avert an imminent and serious threat.
 
-<sup>2bis</sup> The police authorities shall disclose personal data to the transport police if the person concerned was required to disclose his or her identity.[^10]
+<sup>2bis</sup> The police authorities shall disclose personal data to the transport police if the person concerned was required to disclose his or her identity.[^11]
 
 <sup>3</sup> The police authorities shall inform the transport police at their request as to whether a specified person is to be handed over to them.
 
@@ -147,13 +147,13 @@ The regulatory authority for security units shall be the Federal Office of Trans
 
 ###### Art. 10 Ex officio prosecution
 
-Offences contrary to the Swiss Criminal Code[^11] committed against security personnel acting in the course of their duties shall be prosecuted *ex off**i**cio*.
+Offences contrary to the Swiss Criminal Code[^12] committed against security personnel acting in the course of their duties shall be prosecuted *ex officio*.
 
 ###### Art. 11 Repeal and amendment of existing law
 
-<sup>1</sup> The Federal Act of 18 February 1878[^12] on the Administration of the Railways Police is repealed.
+<sup>1</sup> The Federal Act of 18 February 1878[^13] on the Administration of the Railways Police is repealed.
 
-<sup>2</sup> ...[^13]
+<sup>2</sup> ...[^14]
 
 ###### Art. 12 Referendum and commencement
 
@@ -161,7 +161,7 @@ Offences contrary to the Swiss Criminal Code[^11] committed against security per
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 October 2011[^14]
+Commencement date: 1 October 2011[^15]
 
 [^1]: SR 101
 [^2]: BBl 2010 891
@@ -172,8 +172,9 @@ Commencement date: 1 October 2011[^14]
 [^7]: Inserted by Annex No 3 of the FA of 16 June 2017, in force since 1 Jan. 2018 (AS 2017 5607; BBl 2016 7133).
 [^8]: SR 364
 [^9]: SR 235.1
-[^10]: Inserted by Annex No 5 of the FA of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^11]: SR 311.0
-[^12]: [BS 7 27; AS 1958 335 art. 96 para. 1 No 8 and para. 3, 1986 1974 art. 53 No 5; 2010 1881 annexe 1 No II 23]
-[^13]: The amendments may be consulted under AS 2011 3961.
-[^14]: FCD of 17 Aug. 2011..
+[^10]: Amended by Annex 1 No II 63 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^11]: Inserted by Annex No 5 of the FA of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^12]: SR 311.0
+[^13]: [BS 7 27; AS 1958 335 Art. 96 para. 1 No 8 and para. 3, 1986 1974 Art. 53 No 5; 2010 1881 Annex 1 No II 23]
+[^14]: The amendments may be consulted under AS 2011 3961.
+[^15]: FCD of 17 Aug. 2011.

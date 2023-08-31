@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/565"
 title: "Loi fédérale du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics (LOST)"
 short: "LOST"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-565-20180101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/565/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2011-565-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les organes de sécurité des entreprises<br>de transports
 
 (LOST)
 
-du 18 juin 2010 (Etat le 1<sup>er</sup> janvier 2018)
+du 18 juin 2010 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -115,7 +115,7 @@ Les organes de sécurité peuvent traiter les données suivantes pour accomplir 
 
 <sup>2</sup> Si les tâches des services de sécurité sont confiées à une organisation privée conformément à l’art. 5, al. 3, les systèmes de traitement des données doivent être séparés sur les plans physique et logique des autres systèmes de traitement des données de l’organisation.
 
-<sup>3</sup> Les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données<sup>[^10]</sup>, notamment les art. 16 à 25<sup>bis</sup> et 27, sont applicables au surplus.
+<sup>3</sup> Les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^10], notamment les art. 33 à 42 et 49 à 53, sont applicables au surplus.[^11]
 
 ###### Art. 7 Collaboration avec les autorités de police
 
@@ -123,7 +123,7 @@ Les organes de sécurité peuvent traiter les données suivantes pour accomplir 
 
 <sup>2</sup> Les autorités de police peuvent aussi fournir des données personnelles à la police des transports sans l’accord de la personne concernée afin d’éviter un grave danger immédiat.
 
-<sup>2bis</sup> Les autorités de police fournissent des données personnelles à la police des transports lorsque la personne concernée a été tenue de donner son identité.[^11]
+<sup>2bis</sup> Les autorités de police fournissent des données personnelles à la police des transports lorsque la personne concernée a été tenue de donner son identité.[^12]
 
 <sup>3</sup> A la demande de la police des transports, les autorités de police lui indiquent si une personne donnée doit leur être remise.
 
@@ -145,13 +145,13 @@ L’Office fédéral des transports est l’autorité de surveillance des organe
 
 ###### Art. 10 Poursuite d’office
 
-Les infractions réprimées par le code pénal[^12] et commises envers des personnes chargées de tâches liées à la sécurité dans l’exercice de leur fonction sont poursuivies d’office.
+Les infractions réprimées par le code pénal[^13] et commises envers des personnes chargées de tâches liées à la sécurité dans l’exercice de leur fonction sont poursuivies d’office.
 
 ###### Art. 11 Abrogation et modification du droit en vigueur
 
-<sup>1</sup> La loi fédérale du 18 février 1878 concernant la police des chemins de fer[^13] est abrogée.
+<sup>1</sup> La loi fédérale du 18 février 1878 concernant la police des chemins de fer[^14] est abrogée.
 
-<sup>2</sup> …[^14]
+<sup>2</sup> …[^15]
 
 ###### Art. 12 Référendum et entrée en vigueur
 
@@ -159,7 +159,7 @@ Les infractions réprimées par le code pénal[^12] et commises envers des perso
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur : 1<sup>er</sup> octobre 2011[^15]
+Date de l’entrée en vigueur : 1<sup>er</sup> octobre 2011[^16]
 
 [^1]: RS 101
 [^2]: FF 2010 821
@@ -167,12 +167,13 @@ Date de l’entrée en vigueur : 1<sup>er</sup> octobre 2011[^15]
 [^4]: RS 742.101
 [^5]: RS 745.1
 [^6]: RS 170.32
-[^7]: Introduit par le ch. 3 de l’annexe à la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^7]: Introduit par l’annexe ch. 3 de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
 [^8]: RS 364
 [^9]: Rectifiée par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 [^10]: RS 235.1
-[^11]: Introduit par le ch. 5 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^12]: RS 311.0
-[^13]: [RS 7 27; RO 1958 341 art. 96 al. 1 ch. 8, al. 3, 1986 1974 art. 53 ch. 5, 2010 1881 annexe 1 ch. II 23]
-[^14]: Les mod. peuvent être consultées au RO 2011 3961.
-[^15]: ACF du 17 août 2011
+[^11]: Nouvelle teneur selon l’annexe 1 ch. II 63 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^12]: Introduit par l’annexe ch. 5 de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^13]: RS 311.0
+[^14]: [RS 7 27; RO 1958 341 art. 96 al. 1 ch. 8, al. 3, 1986 1974 art. 53 ch. 5, 2010 1881 annexe 1 ch. II 23]
+[^15]: Les mod. peuvent être consultées au RO 2011 3961.
+[^16]: ACF du 17 août 2011
