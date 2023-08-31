@@ -4,18 +4,18 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati (Ordinanza DOP/IGP)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20220101-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
 910.12
 
-Ordinanza<br>sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati**[^1]**
+Ordinanza<br>sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati[^1]
 
 (Ordinanza DOP/IGP)
 
-del 28 maggio 1997 (Stato 1° gennaio 2022)
+del 28 maggio 1997 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -357,15 +357,15 @@ L’UFAG rilascia loro su richiesta l’autorizzazione se:
   - 1. elaborazione di una strategia basata sulla valutazione dei rischi per il controllo delle aziende,
   - 2. scambio di informazioni con altri organismi di certificazione o con terzi incaricati da questi ultimi e con le autorità esecutive,
   - 3. osservanza delle misure adottate dall’UFAG in virtù dell’articolo 21*a* capoverso 5 nel caso di irregolarità,
-  - 4. rispetto delle disposizioni della legge federale del 19 giugno 1992<sup>[^59]</sup> sulla protezione dei dati.
+  - 4.[^59] rispetto delle disposizioni della legge federale del 25 settembre 2020[^60] sulla protezione dei dati.
 
 <sup>3</sup> Gli organismi di certificazione devono inoltre adempiere le esigenze stabilite in virtù dell’articolo 18 capoverso 2 dal Dipartimento federale dell’economia, della formazione e della ricerca.
 
 <sup>4</sup> L’UFAG può sospendere o revocare l’autorizzazione di un organismo di certificazione se questo non soddisfa le esigenze e gli oneri. Informa immediatamente della sua decisione il Servizio d’accreditamento svizzero.
 
-###### Art. 19a[^60] Organismi di certificazione esteri
+###### Art. 19a[^61] Organismi di certificazione esteri
 
-<sup>1</sup> L’UFAG, d’intesa con il Servizio di accreditamento svizzero, riconosce gli organismi di certificazione esteri che intendono esercitare attività sul territorio svizzero se tali organismi possono comprovare di disporre di qualifiche equivalenti a quelle richieste in Svizzera.[^61]
+<sup>1</sup> L’UFAG, d’intesa con il Servizio di accreditamento svizzero, riconosce gli organismi di certificazione esteri che intendono esercitare attività sul territorio svizzero se tali organismi possono comprovare di disporre di qualifiche equivalenti a quelle richieste in Svizzera.[^62]
 
 <sup>2</sup>
 
@@ -377,7 +377,7 @@ Gli organismi di certificazione esteri devono segnatamente:
 
 <sup>3</sup> All’atto della presentazione di una domanda di riconoscimento occorre dichiarare che le esigenze di cui ai capoversi 1 e 2 sono adempiute.
 
-<sup>4</sup> È fatto salvo l’articolo 18 capoverso 3 della legge federale del 6 ottobre 1995[^62] sugli ostacoli tecnici al commercio.
+<sup>4</sup> È fatto salvo l’articolo 18 capoverso 3 della legge federale del 6 ottobre 1995[^63] sugli ostacoli tecnici al commercio.
 
 <sup>5</sup>
 
@@ -391,11 +391,11 @@ L’UFAG può accordare riconoscimenti limitati nel tempo e subordinarli a oneri
 
 <sup>6</sup> L’UFAG può annullare il riconoscimento se le esigenze, gli obblighi e gli oneri non sono adempiuti.
 
-###### Art. 20[^63] Denuncia di irregolarità
+###### Art. 20[^64] Denuncia di irregolarità
 
 Gli organismi di certificazione notificano all’UFAG, ai chimici cantonali competenti e ai raggruppamenti le irregolarità constatate in occasione dei loro controlli.
 
-###### Art. 21[^64] Esecuzione da parte dell’UFAG
+###### Art. 21[^65] Esecuzione da parte dell’UFAG
 
 <sup>1</sup> L’UFAG esegue la presente ordinanza conformemente alla legislazione sull’agricoltura, purché non si tratti di derrate alimentari.
 
@@ -409,7 +409,7 @@ Gli organismi di certificazione notificano all’UFAG, ai chimici cantonali comp
 
 <sup>3</sup> Può ricorrere a esperti.
 
-###### Art. 21a[^65] Sorveglianza degli organismi di certificazione
+###### Art. 21a[^66] Sorveglianza degli organismi di certificazione
 
 <sup>1</sup>
 
@@ -422,11 +422,11 @@ L’attività di sorveglianza dell’UFAG comprende in particolare:
 
 <sup>3</sup> Nel quadro della sua attività di sorveglianza assicura il rispetto delle esigenze di cui agli articoli 19 e 19*a* capoverso 2.
 
-<sup>4</sup> ...[^66]
+<sup>4</sup> ...[^67]
 
 <sup>5</sup> Può emanare istruzioni all’attenzione degli organismi di certificazione. Queste comprendono altresì un elenco di misure per l’armonizzazione delle procedure degli organismi di certificazione in caso di irregolarità.
 
-###### Art. 21b[^67] Ispezione annuale degli organismi di certificazione
+###### Art. 21b[^68] Ispezione annuale degli organismi di certificazione
 
 <sup>1</sup> L’UFAG procede a un’ispezione annuale presso gli organismi di certificazione ammessi in Svizzera conformemente agli articoli 19 e 19*a*, se ciò non è garantito nel quadro dell’accreditamento.
 
@@ -437,9 +437,9 @@ Verifica in particolare se l’organismo di certificazione dispone di procedure 
 - a. elaborazione di una strategia basata sui rischi per il controllo delle aziende,
 - b. scambio di informazioni con altri organismi di certificazione o con terzi incaricati da questi ultimi e con le autorità esecutive,
 - c. applicazione e monitoraggio delle misure adottate in virtù dell’articolo 21*a* capoverso 5 nel caso di irregolarità o infrazioni,
-- d. rispetto delle disposizioni della legge federale del 19 giugno 1992[^68] sulla protezione dei dati.
+- d.[^69] rispetto delle disposizioni della legge federale del 25 settembre 2020<sup>[^70]</sup> sulla protezione dei dati.
 
-###### Art. 21c[^69] Esecuzione da parte dei Cantoni
+###### Art. 21c[^71] Esecuzione da parte dei Cantoni
 
 <sup>1</sup> Gli organi cantonali di controllo delle derrate alimentari eseguono la sezione 3 conformemente alla legislazione sulle derrate alimentari, fatto salvo l’articolo 21.
 
@@ -447,9 +447,9 @@ Verifica in particolare se l’organismo di certificazione dispone di procedure 
 
 # Sezione 5: Disposizioni finali
 
-###### Art. 22[^70]
+###### Art. 22[^72]
 
-###### Art. 23[^71] Disposizioni transitorie della modifica del 14 novembre 2007
+###### Art. 23[^73] Disposizioni transitorie della modifica del 14 novembre 2007
 
 <sup>1</sup> Le domande di registrazione pendenti all’entrata in vigore della modifica del 14 novembre 2007 sono esaminate secondo il nuovo diritto.
 
@@ -457,7 +457,7 @@ Verifica in particolare se l’organismo di certificazione dispone di procedure 
 
 <sup>3</sup> Il previgente articolo 17*a* si applica a tutte le denominazioni registrate per le quali il termine transitorio ivi previsto non è ancora scaduto.
 
-###### Art. 23a[^72] Disposizioni transitorie della modifica dell’11 novembre 2020
+###### Art. 23a[^74] Disposizioni transitorie della modifica dell’11 novembre 2020
 
 <sup>1</sup> L’articolo 5 capoverso 3 della presente ordinanza non si applica alle denominazioni già registrate prima dell’entrata in vigore della modifica dell’11 novembre 2020.
 
@@ -465,17 +465,17 @@ Verifica in particolare se l’organismo di certificazione dispone di procedure 
 
 <sup>3</sup> Gli organismi di certificazione svizzeri che, prima dell’entrata in vigore della modifica dell’11 novembre 2020, esercitavano già attività nel quadro della presente ordinanza e che sono accreditati conformemente all’articolo 19 capoverso 2 lettera a, sono considerati organismi di certificazione autorizzati conformemente all’articolo 19 capoverso 1.
 
-###### Art. 23b[^73] Disposizione transitoria della modifica del 3 novembre 2021
+###### Art. 23b[^75] Disposizione transitoria della modifica del 3 novembre 2021
 
 I prodotti che recano una denominazione registrata possono essere etichettati secondo il diritto anteriore (art. 18 cpv. 1<sup>bis</sup>) fino all’esaurimento delle scorte delle etichette o degli imballaggi.
 
 ###### Art. 24 Modifica del diritto previgente
 
-...[^74]
+...[^76]
 
-###### Art. 25[^75]
+###### Art. 25[^77]
 
-###### Art. 26[^76] Entrata in vigore
+###### Art. 26[^78] Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1997.
 
@@ -539,21 +539,23 @@ Allegato
 [^56]: Introdotto dal n. I 10 dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 303).
 [^57]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
 [^58]: RS 946.512
-[^59]: RS 235.1
-[^60]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^61]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
-[^62]: RS 946.51
-[^63]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-[^64]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^65]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^66]: Abrogato dal n. I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5445).
-[^67]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^68]: RS 235.1
-[^69]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
-[^70]: Abrogato dall’all. n. 5 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
-[^71]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
-[^72]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
-[^73]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 681).
-[^74]: La mod. può essere consultata alla RU 1997 1198.
-[^75]: Abrogato dal n. I dell’O del 12 gen. 2000, con effetto dal 1° gen. 2000 (RU 2000 379).
-[^76]: Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).
+[^59]: Nuovo testo giusta l’all. 2 n. II 125 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^60]: RS 235.1
+[^61]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+[^62]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
+[^63]: RS 946.51
+[^64]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+[^65]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+[^66]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+[^67]: Abrogato dal n. I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5445).
+[^68]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+[^69]: Nuovo testo giusta l’all. 2 n. II 125 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^70]: RS 235.1
+[^71]: Introdotto dal n. I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3281).
+[^72]: Abrogato dall’all. n. 5 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
+[^73]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6109).
+[^74]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5445).
+[^75]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 681).
+[^76]: La mod. può essere consultata alla RU 1997 1198.
+[^77]: Abrogato dal n. I dell’O del 12 gen. 2000, con effetto dal 1° gen. 2000 (RU 2000 379).
+[^78]: Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002 (RU 2002 573).

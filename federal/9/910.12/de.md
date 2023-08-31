@@ -4,18 +4,18 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und geografischen Angaben für landwirtschaftliche Erzeugnisse, verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse (GUB/GGA-Verordnung)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20220101-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
 910.12
 
-Verordnung<br>über den Schutz von Ursprungsbezeichnungen <br>und geografischen Angaben für landwirtschaftliche Erzeugnisse,<br>verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse**[^1]**
+Verordnung<br>über den Schutz von Ursprungsbezeichnungen <br>und geografischen Angaben für landwirtschaftliche Erzeugnisse,<br>verarbeitete landwirtschaftliche Erzeugnisse, waldwirtschaftliche Erzeugnisse und verarbeitete waldwirtschaftliche Erzeugnisse[^1]
 
 (GUB/GGA-Verordnung)
 
-vom 28. Mai 1997 (Stand am 1. Januar 2022)
+vom 28. Mai 1997 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -357,15 +357,15 @@ Das BLW erteilt die Zulassung auf Gesuch hin, wenn die Zertifizierungsstelle:
   - 1. Aufstellung einer risikobasierten Strategie für die Kontrolle der Unternehmen;
   - 2. Informationsaustausch mit anderen Zertifizierungsstellen oder von diesen beauftragten Dritten und mit den Vollzugsbehörden;
   - 3. Befolgung der vom BLW gestützt auf Artikel 21*a* Absatz 5 erlassenen Weisungen im Falle von Unregelmässigkeiten;
-  - 4. Einhaltung der Vorschriften des Bundesgesetzes vom 19. Juni 1992[^60] über den Datenschutz.
+  - 4.[^60] Einhaltung der Vorschriften des Datenschutzgesetzes vom 25. September 2020[^61].
 
 <sup>3</sup> Die Zertifizierungsstellen müssen zudem die vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung gestützt auf Artikel 18 Absatz 2 festgelegten Anforderungen erfüllen.
 
 <sup>4</sup> Das BLW kann die Zulassung sistieren oder entziehen, wenn die Zertifizierungsstelle die Anforderungen und die Auflagen nicht erfüllt. Es informiert die Schweizerische Akkreditierungsstelle umgehend über den Entscheid.
 
-###### Art. 19a[^61] Ausländische Zertifizierungsstellen
+###### Art. 19a[^62] Ausländische Zertifizierungsstellen
 
-<sup>1</sup> Das BLW anerkennt nach Rücksprache mit der Schweizerischen Akkreditierungsstelle ausländische Zertifizierungsstellen zur Tätigkeit auf schweizerischem Territorium, wenn diese eine gleichwertige Qualifikation wie die in der Schweiz geforderte nachweisen können.[^62]
+<sup>1</sup> Das BLW anerkennt nach Rücksprache mit der Schweizerischen Akkreditierungsstelle ausländische Zertifizierungsstellen zur Tätigkeit auf schweizerischem Territorium, wenn diese eine gleichwertige Qualifikation wie die in der Schweiz geforderte nachweisen können.[^63]
 
 <sup>2</sup>
 
@@ -377,7 +377,7 @@ Die ausländischen Zertifizierungsstellen haben insbesondere:
 
 <sup>3</sup> Mit dem Anerkennungsgesuch ist darzulegen, dass die Anforderungen nach den Absätzen 1 und 2 erfüllt werden.
 
-<sup>4</sup> Vorbehalten bleibt Artikel 18 Absatz 3 des Bundesgesetzes vom 6. Oktober 1995[^63] über die technischen Handelshemmnisse.
+<sup>4</sup> Vorbehalten bleibt Artikel 18 Absatz 3 des Bundesgesetzes vom 6. Oktober 1995[^64] über die technischen Handelshemmnisse.
 
 <sup>5</sup>
 
@@ -391,11 +391,11 @@ Das BLW kann die Anerkennung befristen und sie mit Auflagen verbinden. Insbesond
 
 <sup>6</sup> Es kann die Anerkennung aufheben, wenn die Anforderungen, Pflichten und Auflagen nicht erfüllt werden.
 
-###### Art. 20[^64] Meldung von Unregelmässigkeiten
+###### Art. 20[^65] Meldung von Unregelmässigkeiten
 
 Die Zertifizierungsstellen melden dem BLW, den zuständigen Kantonschemikern und den Gruppierungen die bei Kontrollen festgestellten Unregelmässigkeiten.
 
-###### Art. 21[^65] Vollzug durch das BLW
+###### Art. 21[^66] Vollzug durch das BLW
 
 <sup>1</sup> Das BLW vollzieht diese Verordnung gemäss der Landwirtschaftsgesetzgebung, sofern es sich nicht um Lebensmittel handelt.
 
@@ -409,7 +409,7 @@ Es wird zudem beauftragt:
 
 <sup>3</sup> Es kann Sachverständige beiziehen.
 
-###### Art. 21a[^66] Überwachung der Zertifizierungsstellen
+###### Art. 21a[^67] Überwachung der Zertifizierungsstellen
 
 <sup>1</sup>
 
@@ -422,11 +422,11 @@ Die Überwachungstätigkeit des BLW umfasst insbesondere:
 
 <sup>3</sup> Das BLW stellt im Rahmen seiner Überwachungstätigkeit sicher, dass die Anforderungen nach den Artikeln 19 und 19*a* Absatz 2 erfüllt sind.
 
-<sup>4</sup> …[^67]
+<sup>4</sup> …[^68]
 
 <sup>5</sup> Es kann Weisungen an die Zertifizierungsstellen erlassen. Die Weisungen umfassen auch einen Katalog zur Harmonisierung des Vorgehens der Zertifizierungsstellen bei Unregelmässigkeiten.
 
-###### Art. 21b[^68] Jährliche Inspektion der Zertifizierungsstellen
+###### Art. 21b[^69] Jährliche Inspektion der Zertifizierungsstellen
 
 <sup>1</sup> Das BLW führt jährlich eine Inspektion der nach den Artikeln 19 und 19*a* in der Schweiz zugelassenen Zertifizierungsstellen durch, soweit dies nicht im Rahmen der Akkreditierung gewährleistet ist.
 
@@ -437,9 +437,9 @@ Dabei überprüft das BLW insbesondere, ob die Zertifizierungsstelle über schri
 - a. Aufstellung einer risikobasierten Strategie für die Kontrolle der Unternehmen;
 - b. Informationsaustausch mit anderen Zertifizierungsstellen oder von diesen beauftragten Dritten und mit den mit Vollzugaufgaben beauftragten Behörden;
 - c. Anwendung und Weiterverfolgung der getroffenen Massnahmen nach Artikel 21*a* Absatz 5 im Falle von Unregelmässigkeiten oder Verstössen;
-- d. Einhaltung der Vorschriften des Bundesgesetzes vom 19. Juni 1992[^69] über den Datenschutz.
+- d.[^70] Einhaltung der Vorschriften des Datenschutzgesetzes vom 25. September 2020[^71].
 
-###### Art. 21c[^70] Vollzug durch die Kantone
+###### Art. 21c[^72] Vollzug durch die Kantone
 
 <sup>1</sup> Die Organe der kantonalen Lebensmittelkontrolle vollziehen Abschnitt 3 gemäss der Lebensmittelgesetzgebung, unter Vorbehalt von Artikel 21.
 
@@ -447,9 +447,9 @@ Dabei überprüft das BLW insbesondere, ob die Zertifizierungsstelle über schri
 
 # 5. Abschnitt: Schlussbestimmungen
 
-###### Art. 22[^71]
+###### Art. 22[^73]
 
-###### Art. 23[^72] Übergangsbestimmungen zur Änderung vom 14. November 2007
+###### Art. 23[^74] Übergangsbestimmungen zur Änderung vom 14. November 2007
 
 <sup>1</sup> Eintragungsgesuche, die zum Zeitpunkt des Inkrafttretens der Änderung vom 14. November 2007 hängig sind, werden nach dem neuen Recht behandelt.
 
@@ -457,7 +457,7 @@ Dabei überprüft das BLW insbesondere, ob die Zertifizierungsstelle über schri
 
 <sup>3</sup> Der bisherige Artikel 17*a* gilt für alle eingetragenen Bezeichnungen, für welche die Übergangsfrist nicht abgelaufen ist.
 
-###### Art. 23a[^73] Übergangsbestimmungen zur Änderung vom 11. November 2020
+###### Art. 23a[^75] Übergangsbestimmungen zur Änderung vom 11. November 2020
 
 <sup>1</sup> Artikel 5 Absatz 3 gilt nicht für Bezeichnungen, die bereits vor Inkrafttreten der Änderung vom 11. November 2020 eingetragen worden sind.
 
@@ -465,17 +465,17 @@ Dabei überprüft das BLW insbesondere, ob die Zertifizierungsstelle über schri
 
 <sup>3</sup> Schweizerische Zertifizierungsstellen, die nach Artikel 19 Absatz 2 Buchstabe a akkreditiert sind und bereits vor Inkrafttreten der Änderung vom 11. November 2020 Tätigkeiten nach dieser Verordnung ausgeübt haben, gelten als zugelassene Zertifizierungsstellen nach Artikel 19 Absatz 1.
 
-###### Art. 23b[^74] Übergangsbestimmung zur Änderung vom 3. November 2021
+###### Art. 23b[^76] Übergangsbestimmung zur Änderung vom 3. November 2021
 
 Erzeugnisse mit einer eingetragenen Bezeichnung können nach bisherigem Recht (Art. 18 Abs. 1<sup>bis</sup>) etikettiert werden, bis die Etiketten- oder Verpackungsbestände aufgebraucht sind.
 
 ###### Art. 24 Änderung bisherigen Rechts
 
-…[^75]
+…[^77]
 
-###### Art. 25[^76]
+###### Art. 25[^78]
 
-###### Art. 26[^77] Inkrafttreten
+###### Art. 26[^79] Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 
@@ -540,21 +540,23 @@ Anhang
 [^57]: Eingefügt durch Ziff. I 10 der V vom 7. Dez. 1998, in Kraft seit 1. Jan. 1999 (AS 1999 303).
 [^58]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
 [^59]: SR 946.512
-[^60]: SR 235.1
-[^61]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^62]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
-[^63]: SR 946.51
-[^64]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3903).
-[^65]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^66]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^67]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5445).
-[^68]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^69]: SR 235.1
-[^70]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
-[^71]: Aufgehoben durch Anhang Ziff. 1 der V vom 14. Dez. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 155).
-[^72]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
-[^73]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
-[^74]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 681).
-[^75]: Die Änderung kann unter AS 1997 1198 konsultiert werden.
-[^76]: Aufgehoben durch Ziff. I der V vom 12. Jan. 2000, mit Wirkung seit 1. Jan. 2000 (AS 2000 379).
-[^77]: Fassung gemäss Ziff. III Abs. 2 Ziff. 2 der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002 573).
+[^60]: Fassung gemäss Anhang 2 Ziff. II 125 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^61]: SR 235.1
+[^62]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^63]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
+[^64]: SR 946.51
+[^65]: Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3903).
+[^66]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^67]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^68]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5445).
+[^69]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^70]: Fassung gemäss Anhang 2 Ziff. II 125 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^71]: SR 235.1
+[^72]: Eingefügt durch Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3281).
+[^73]: Aufgehoben durch Anhang Ziff. 1 der V vom 14. Dez. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 155).
+[^74]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6109).
+[^75]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5445).
+[^76]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 681).
+[^77]: Die Änderung kann unter AS 1997 1198 konsultiert werden.
+[^78]: Aufgehoben durch Ziff. I der V vom 12. Jan. 2000, mit Wirkung seit 1. Jan. 2000 (AS 2000 379).
+[^79]: Fassung gemäss Ziff. III Abs. 2 Ziff. 2 der V vom 27. März 2002, in Kraft seit 1. Mai 2002 (AS 2002 573).
