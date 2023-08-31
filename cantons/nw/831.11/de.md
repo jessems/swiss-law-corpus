@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "831.11"
 title: "Vollzugsverordnung zum kantonalen Waldgesetz"
 lang: "de"
-version: "2022-07-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/831.11/versions/1053/show_as_json"
+version: "2023-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/831.11/versions/1150/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32105"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum kantonalen Waldgesetz \*
 
 (Kantonale Waldverordnung, kWaV)
 
-vom 25.05.1999 (Stand 01.07.2022)
+vom 25.05.1999 (Stand 01.09.2023)
 
 Der Regierungsrat von Nidwalden,
 
@@ -71,9 +71,9 @@ beschliesst:
 - 3. die Ausnahmebewilligungen keinem öffentlichen Interesse widersprechen;
 - 4. eine angemessene Entschädigung für die Benützung vorgesehen ist.
 
-###### § 4 2. durch das Oberforstamt
+###### § 4 2. durch das Amt für Wald und Naturgefahren \*
 
-<sup>1</sup> Das Oberforstamt kann aus wichtigen Gründen im Einzelfall sowie für bewilligte Veranstaltungen Ausnahmebewilligungen erteilen.
+<sup>1</sup> Das Amt für Wald und Naturgefahren kann aus wichtigen Gründen im Einzelfall sowie für bewilligte Veranstaltungen Ausnahmebewilligungen erteilen. \*
 
 ###### § 5 Ausweispflicht
 
@@ -81,7 +81,7 @@ beschliesst:
 
 <sup>2</sup> Von der Ausweispflicht ausgenommen sind Personen gemäss § 2 Abs. 2 Ziffer 3–5.
 
-<sup>3</sup> Die Ausweise werden von der jeweiligen Strasseneigentümerschaft oder dem Oberforstamt abgegeben.
+<sup>3</sup> Die Ausweise werden von der jeweiligen Strasseneigentümerschaft oder dem Amt für Wald und Naturgefahren abgegeben. \*
 
 <sup>4</sup> Der Ausweis enthält folgende Angaben:
 
@@ -97,7 +97,7 @@ beschliesst:
 
 <sup>2</sup> Die Bewilligung ist zeitlich zu befristen und mit der Auflage zu verbinden, nach Ablauf der Bewilligung den ursprünglichen Zustand des Waldes wiederherzustellen.
 
-<sup>3</sup> Das Oberforstamt kann mit der Bewilligung die Hinterlegung einer Kaution zur Deckung der Kosten für die Wiederherstellung des ursprünglichen Zustandes verfügen.
+<sup>3</sup> Das Amt für Wald und Naturgefahren kann mit der Bewilligung die Hinterlegung einer Kaution zur Deckung der Kosten für die Wiederherstellung des ursprünglichen Zustandes verfügen. \*
 
 ###### § 7 Entschädigung
 
@@ -129,7 +129,7 @@ beschliesst:
 
 ###### § 10 \* Fachkommission Naturgefahren 1. Zusammensetzung
 
-<sup>1</sup> Die Fachkommission Naturgefahren setzt sich zusammen aus je einer Vertretung des Amtes für Wald und Energie, des Amtes für Naturgefahren, des Amtes für Raumentwicklung und der Nidwaldner Sachversicherung. \*
+<sup>1</sup> Die Fachkommission Naturgefahren setzt sich zusammen aus je einer Vertretung des Amtes für Wald und Naturgefahren, des Amtes für Raumentwicklung und der Nidwaldner Sachversicherung. \*
 
 <sup>2</sup> Der Regierungsrat wählt die Mitglieder der kantonalen Ämter. Die Nidwaldner Sachversicherung bezeichnet ihre Vertretung.
 
@@ -175,11 +175,11 @@ beschliesst:
 
 ###### § 14 Verfahren
 
-<sup>1</sup> Das Oberforstamt erarbeitet unter Beizug der betroffenen kantonalen Fachstellen einen Planentwurf. Es kann weitere interessierte Kreise zur Mitarbeit einladen.
+<sup>1</sup> Das Amt für Wald und Naturgefahren erarbeitet unter Beizug der betroffenen kantonalen Fachstellen einen Planentwurf. Es kann weitere interessierte Kreise zur Mitarbeit einladen. \*
 
-<sup>2</sup> Der Planentwurf ist in den Gemeinden und beim Oberforstamt während 60 Tagen öffentlich aufzulegen. Die Auflage ist vorgängig unter Hinweis auf Abs. 3 im Amtsblatt zu veröffentlichen.
+<sup>2</sup> Der Planentwurf ist in den Gemeinden und beim Amt für Wald und Naturgefahren während 60 Tagen öffentlich aufzulegen. Die Auflage ist vorgängig unter Hinweis auf Abs. 3 im Amtsblatt zu veröffentlichen. \*
 
-<sup>3</sup> Während der Auflagefrist können alle, insbesondere die Waldeigentümerinnen und Waldeigentümer sowie die Gemeinden beim Oberforstamt Stellung nehmen und Vorschläge einreichen.
+<sup>3</sup> Während der Auflagefrist können alle, insbesondere die Waldeigentümerinnen und Waldeigentümer sowie die Gemeinden beim Amt für Wald und Naturgefahren Stellung nehmen und Vorschläge einreichen. \*
 
 <sup>4</sup> Die zuständige Direktion unterbreitet den bereinigten Entwurf dem Regierungsrat zur Beschlussfassung.
 
@@ -233,7 +233,7 @@ beschliesst:
 
 ###### § 20 Bewilligung für Holzschläge
 
-<sup>1</sup> Die Gesuche für die Bewilligung von Holzschlägen sind beim Oberforstamt unter Angabe der zu schlagenden Menge und des betroffenen Waldgebietes einzureichen.
+<sup>1</sup> Die Gesuche für die Bewilligung von Holzschlägen sind beim Amt für Wald und Naturgefahren unter Angabe der zu schlagenden Menge und des betroffenen Waldgebietes einzureichen. \*
 
 <sup>2</sup> Die Revierförsterin oder der Revierförster zeichnet im betroffenen Waldgebiet die zu schlagenden Bäume bis zur gewünschten Holzmenge an, sofern der Eingriff den Zielen des Waldentwicklungsplanes entspricht.
 
@@ -276,6 +276,15 @@ A 1999, 713
 | 13.10.2020 | 01.11.2020 | § 11 Abs. 2, 6. | geändert | A 2020, 2031 |
 | 13.10.2020 | 01.11.2020 | § 11 Abs. 2, 8. | geändert | A 2020, 2031 |
 | 21.06.2022 | 01.07.2022 | § 10 Abs. 1 | geändert | 2022-023 |
+| 16.05.2023 | 01.09.2023 | § 4 | Titel geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 4 Abs. 1 | geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 5 Abs. 3 | geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 6 Abs. 3 | geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 10 Abs. 1 | geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 14 Abs. 1 | geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 14 Abs. 2 | geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 14 Abs. 3 | geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 20 Abs. 1 | geändert | 2023-018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -284,15 +293,24 @@ A 1999, 713
 | Erlass | 25.05.1999 | 01.06.1999 | Erstfassung | A 1999, 713 |
 | Erlasstitel | 25.11.2014 | 01.01.2015 | geändert | A 2014, 2144 |
 | § 1 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | A 2014, 2144 |
+| § 4 | 16.05.2023 | 01.09.2023 | Titel geändert | 2023-018 |
+| § 4 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
+| § 5 Abs. 3 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
+| § 6 Abs. 3 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
 | § 8 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | A 2014, 2144 |
 | § 9 Abs. 3 | 25.11.2014 | 01.01.2015 | geändert | A 2014, 2144 |
 | § 10 | 10.12.2019 | 01.01.2020 | totalrevidiert | A 2019, 2233 |
 | § 10 | 13.10.2020 | 01.11.2020 | totalrevidiert | A 2020, 2031 |
 | § 10 Abs. 1 | 21.06.2022 | 01.07.2022 | geändert | 2022-023 |
+| § 10 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
 | § 11 Abs. 2, 3. | 13.10.2020 | 01.11.2020 | geändert | A 2020, 2031 |
 | § 11 Abs. 2, 5. | 13.10.2020 | 01.11.2020 | geändert | A 2020, 2031 |
 | § 11 Abs. 2, 6. | 13.10.2020 | 01.11.2020 | geändert | A 2020, 2031 |
 | § 11 Abs. 2, 8. | 13.10.2020 | 01.11.2020 | geändert | A 2020, 2031 |
+| § 14 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
+| § 14 Abs. 2 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
+| § 14 Abs. 3 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
+| § 20 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
 | § 21 | 16.12.2003 | 01.01.2004 | eingefügt | A 2003, 1827 |
 
 [^1]: NG 831.1
