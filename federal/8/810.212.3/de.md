@@ -4,8 +4,8 @@ sr: "810.212.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/609"
 title: "Verordnung vom 18. Oktober 2017 über das nationale Überkreuz-Lebendspende-Programm (Überkreuz-Lebendspende-Verordnung)"
 lang: "de"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/609/20171115/de/xml/fedlex-data-admin-ch-eli-cc-2017-609-20171115-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/609/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2017-609-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das nationale Überkreuz-Lebendspende-Programm
 
 (Überkreuz-Lebendspende-Verordnung)
 
-vom 18. Oktober 2017 (Stand am 15. November 2017)
+vom 18. Oktober 2017 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -237,15 +237,15 @@ Das SwissKiPaDoS enthält die Daten nach Artikel 5 sowie die Daten, die während
 
 ###### Art. 21 Aufgaben des BAG
 
-<sup>1</sup> Das BAG trägt als Inhaber der Datensammlung die Verantwortung für das SwissKiPaDoS. Es ist für die Sicherheit des SwissKiPaDoS und die Rechtmässigkeit der Bearbeitung der Personendaten verantwortlich.
+<sup>1</sup> Das BAG trägt die Verantwortung für das SwissKiPaDoS.[^8] Es ist für die Sicherheit des SwissKiPaDoS und die Rechtmässigkeit der Bearbeitung der Personendaten verantwortlich.
 
-<sup>2</sup> Artikel 34*c* Absatz 2 Buchstaben b–f der Organzuteilungsverordnung vom 16. März 2007[^8] gilt sinngemäss.
+<sup>2</sup> Artikel 34*c* Absatz 2 Buchstaben b–f der Organzuteilungsverordnung vom 16. März 2007[^9] gilt sinngemäss.
 
 ###### Art. 22 Aufgaben der Nationalen Zuteilungsstelle
 
 <sup>1</sup> Die Nationale Zuteilungsstelle stellt die Programmierung und in Absprache mit dem BAG die Weiterentwicklung des SwissKiPaDoS sicher.
 
-<sup>2</sup> Artikel 34*d* der Organzuteilungsverordnung vom 16. März 2007[^9] gilt sinngemäss.
+<sup>2</sup> Artikel 34*d* der Organzuteilungsverordnung vom 16. März 2007[^10] gilt sinngemäss.
 
 ###### Art. 23 Eintragung von Daten
 
@@ -274,11 +274,11 @@ Die folgenden Stellen können zur Erfüllung ihrer Aufgaben die nachstehenden Da
 
 ###### Art. 25 Zugriffsberechtigte Personen und Bearbeitungsrechte
 
-Der Zugriff auf die Daten des SwissKiPaDoS durch die Mitarbeiterinnen und Mitarbeiter der Nationalen Zuteilungsstelle, der Transplantationszentren und des BAG richtet sich nach Artikel 34*g* der Organzuteilungsverordnung vom 16. März 2007[^10].
+Der Zugriff auf die Daten des SwissKiPaDoS durch die Mitarbeiterinnen und Mitarbeiter der Nationalen Zuteilungsstelle, der Transplantationszentren und des BAG richtet sich nach Artikel 34*g* der Organzuteilungsverordnung vom 16. März 2007[^11].
 
 ###### Art. 26 Datenschutz
 
-Die Datensicherheit, die Protokollierung, die Aufbewahrung der Daten, das Auskunfts- und Berichtigungsrecht sowie die Bearbeitung der Daten zu Forschungszwecken richtet sich nach den Artikeln 34*i*–*k* und 34*m* der Organzuteilungsverordnung vom 16. März 2007[^11].
+Die Datensicherheit, die Protokollierung, die Aufbewahrung der Daten, das Auskunfts- und Berichtigungsrecht sowie die Bearbeitung der Daten zu Forschungszwecken richtet sich nach den Artikeln 34*i*–*k* und 34*m* der Organzuteilungsverordnung vom 16. März 2007[^12].
 
 ###### Art. 27 Schnittstelle mit dem SOAS
 
@@ -320,7 +320,8 @@ Diese Verordnung tritt am 15. November 2017 in Kraft.
 [^5]: SR 810.212.41
 [^6]: SR 810.212.4
 [^7]: SR 810.212.4
-[^8]: SR 810.212.4
+[^8]: Fassung gemäss Anhang 2 Ziff. II 93 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^9]: SR 810.212.4
 [^10]: SR 810.212.4
 [^11]: SR 810.212.4
+[^12]: SR 810.212.4
