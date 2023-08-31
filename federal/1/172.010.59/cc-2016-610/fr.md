@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d'identification et les services d'annuaires de la Confédération (OIAM)"
 short: "OIAM"
 lang: "fr"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-610-20230401-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-610-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les systèmes de gestion des données d’identification et le
 
 (OIAM)
 
-du 19 octobre 2016 (État le 1<sup>er</sup> avril 2023)
+du 19 octobre 2016 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -140,7 +140,7 @@ Les données des membres d’autorités cantonales ou communales et d’autres e
 
 <sup>1</sup> Les données personnelles énumérées dans l’annexe peuvent être traitées dans les systèmes IAM, les services d’annuaires et la base centralisée des identités visée à l’art. 13.
 
-<sup>2</sup> Aucun profil de la personnalité ne peut être traité dans ces systèmes.
+<sup>2</sup> …[^15]
 
 <sup>3</sup> En l’absence d’une base légale particulière en la matière, aucune donnée sensible ne peut être traitée dans ces systèmes.
 
@@ -148,9 +148,9 @@ Les données des membres d’autorités cantonales ou communales et d’autres e
 
 ###### Art. 12 Obtention de données personnelles
 
-<sup>1</sup> Les systèmes IAM et les services d’annuaires peuvent obtenir automatiquement les données relatives aux personnes gérées dans le système d’information pour la gestion des données du personnel (IGDP) au sens de l’art. 34 de l’ordonnance du 22 novembre 2017 concernant la protection des données personnelles du personnel de la Confédération[^15].[^16]
+<sup>1</sup> Les systèmes IAM et les services d’annuaires peuvent obtenir automatiquement les données relatives aux personnes gérées dans le système d’information pour la gestion des données du personnel (IGDP) au sens de l’art. 34 de l’ordonnance du 22 novembre 2017 concernant la protection des données personnelles du personnel de la Confédération[^16].[^17]
 
-<sup>2</sup> Ils peuvent obtenir automatiquement auprès des organes concernés au sens de l’art. 8 les données des personnes ne figurant pas dans IGDP[^17], dans la mesure où ces groupes de personnes ont besoin d’accéder à des systèmes d’information ou à d’autres ressources de la Confédération.
+<sup>2</sup> Ils peuvent obtenir automatiquement auprès des organes concernés au sens de l’art. 8 les données des personnes ne figurant pas dans IGDP[^18], dans la mesure où ces groupes de personnes ont besoin d’accéder à des systèmes d’information ou à d’autres ressources de la Confédération.
 
 <sup>3</sup> Ils peuvent obtenir automatiquement auprès des systèmes d’information concernés les données des personnes externes qui accèdent régulièrement aux ressources de la Confédération.
 
@@ -166,18 +166,18 @@ Les données des membres d’autorités cantonales ou communales et d’autres e
 
 Les données peuvent être transmises de manière automatisée à d’autres systèmes d’information internes à l’administration fédérale, dans lesquels elles sont reprises et harmonisées, à condition que le système concerné:
 
-- a. dispose d’une base légale et d’un règlement de traitement au sens de l’art. 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)[^18], et
-- b. ait été annoncé au Préposé fédéral à la protection des données et à la transparence ou ne doive pas être déclaré en vertu de l’art. 18 OLPD.
+- a. dispose d’une base légale et soit soumis à un règlement de traitement au sens de l’art. 6 de l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^19], et
+- b. ait été annoncé au Préposé fédéral à la protection des données et à la transparence conformément à l’art. 12, al. 4, de loi fédérale du 25 septembre 2020 sur la protection des données[^20].[^21]
 
-<sup>4bis</sup> Le numéro AVS n’est transmis que si son utilisation est annoncée à la Centrale de compensation conformément à l’art. 134<sup>ter</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^19].[^20]
+<sup>4bis</sup> Le numéro AVS n’est transmis que si son utilisation est annoncée à la Centrale de compensation conformément à l’art. 134<sup>ter</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^22].[^23]
 
-<sup>5</sup> Les données nécessaires à la publication de l’Annuaire fédéral au sens de l’art. 5 de l’ordonnance du 29 octobre 2008 sur l’organisation de la Chancellerie fédérale[^21] sont transmises régulièrement à cette dernière.
+<sup>5</sup> Les données nécessaires à la publication de l’Annuaire fédéral au sens de l’art. 5 de l’ordonnance du 29 octobre 2008 sur l’organisation de la Chancellerie fédérale[^24] sont transmises régulièrement à cette dernière.
 
 ###### Art. 14 Délai de conservation des données personnelles
 
 <sup>1</sup> Lorsqu’une personne n’est plus soumise à la présente ordonnance, ses données figurant dans les systèmes IAM et les services d’annuaires sont détruites au plus tard après deux ans.
 
-<sup>2</sup> Les dispositions de l’art. 2*a* LSIA relatives à la destruction de données biométriques sont réservées.[^22]
+<sup>2</sup> Les dispositions de l’art. 2*a* LSIA relatives à la destruction de données biométriques sont réservées.[^25]
 
 # Section 5 Communication de données inhérente aux systèmes IAM
 
@@ -205,7 +205,7 @@ Le système IAM authentifie les personnes, les machines ou les systèmes qui dem
 
 ###### Art. 18 Exigences concernant la sécurité de l’information
 
-<sup>1</sup> Les exploitants internes et externes d’éléments d’un système IAM doivent avoir des instructions clairement documentées sur la sécurité de l’information et la gestion des risques. En particulier, chaque organe responsable d’un système au sens de la présente ordonnance établit un règlement de traitement conformément à l’art. 21 OLPD[^23].
+<sup>1</sup> Les exploitants internes et externes d’éléments d’un système IAM doivent avoir des instructions clairement documentées sur la sécurité de l’information et la gestion des risques. En particulier, chaque organe responsable d’un système au sens de la présente ordonnance établit un règlement de traitement conformément à l’art. 6 OPDo[^26].[^27]
 
 <sup>2</sup> Les systèmes IAM qui ne sont pas gérés par des organes au sens de l’art. 2 ou sur mandat de ces derniers peuvent être raccordés à des systèmes IAM internes à l’administration fédérale uniquement s’ils respectent les exigences minimales prédéfinies concernant la sécurité de l’information.
 
@@ -281,7 +281,7 @@ Les systèmes IAM de la Confédération peuvent être raccordés en qualité de 
 
 <sup>1</sup> Le système IAM consigne les authentifications et la publication de données d’identification dans un procès-verbal uniquement pour la durée et dans la mesure nécessaires à une exploitation sûre et ordonnée de ses propres systèmes et de ceux en aval.
 
-<sup>2</sup> Les données des procès-verbaux sont détruites au plus tard après deux ans. Elles ne sont pas archivées.
+<sup>2</sup> Les données des procès-verbaux de journalisation sont conservées séparément du système dans lequel les données personnelles sont traitées et sont détruites au plus tard après deux ans. Elles ne sont pas archivées.[^28]
 
 <sup>3</sup> Demeurent réservés l’établissement d’un procès-verbal plus détaillé, une conservation plus longue ou un archivage des procès-verbaux concernant les accès à un système d’information précis en raison d’une base légale particulière.
 
@@ -318,7 +318,7 @@ Le secteur TNI de la ChF édicte les directives administratives et techniques co
 
 ###### Art. 30 Abrogation d’un autre acte
 
-L’ordonnance du 6 décembre 2013 sur les services d’annuaires de la Confédération exploités par l’OFIT[^24] est abrogée.
+L’ordonnance du 6 décembre 2013 sur les services d’annuaires de la Confédération exploités par l’OFIT[^29] est abrogée.
 
 ###### Art. 31 Entrée en vigueur
 
@@ -398,13 +398,18 @@ Remarque préliminaire: pour la signification des astérisques (*), voir l’art
 [^12]: RS 101
 [^13]: RS 173.71
 [^14]: Introduite par le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4739).
-[^15]: RS 172.220.111.4
-[^16]: Nouvelle teneur selon l’annexe 8 ch. II 1 de l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2018 (RO 2017 7271).
-[^17]: Nouvelle expression selon l’annexe 8 ch. II 1 de l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2018 (RO 2017 7271). Il a été tenu compte de cette mod. dans tout le texte.
-[^18]: RS 235.11
-[^19]: RS 831.101
-[^20]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 282).
-[^21]: RS 172.210.10
-[^22]: Introduit par le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4739).
-[^23]: RS 235.11
-[^24]: [RO 2013 4553]
+[^15]: Abrogé par l’annexe 2 ch. II 18 de l’O du 31 août 2022 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 568).
+[^16]: RS 172.220.111.4
+[^17]: Nouvelle teneur selon l’annexe 8 ch. II 1 de l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2018 (RO 2017 7271).
+[^18]: Nouvelle expression selon l’annexe 8 ch. II 1 de l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2018 (RO 2017 7271). Il a été tenu compte de cette mod. dans tout le texte.
+[^19]: RS 235.11
+[^20]: RS 235.1
+[^21]: Nouvelle teneur selon l’annexe 2 ch. II 18 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^22]: RS 831.101
+[^23]: Introduit par le ch. I de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 282).
+[^24]: RS 172.210.10
+[^25]: Introduit par le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4739).
+[^26]: RS 235.11
+[^27]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 18 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^28]: Nouvelle teneur selon l’annexe 2 ch. II 18 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^29]: [RO 2013 4553]

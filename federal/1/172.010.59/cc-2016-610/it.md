@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Ordinanza del 19 ottobre 2016 sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM)"
 short: "OIAM"
 lang: "it"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2016-610-20230401-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2016-610-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza <br>sui sistemi di gestione delle identità e sui servizi di elenchi d
 
 (OIAM)
 
-del 19 ottobre 2016 (Stato 1° aprile 2023)
+del 19 ottobre 2016 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
-vista la legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione (LOGA);<br>visto l’articolo 27 capoversi 5 e 6 della legge del 24 marzo 2000[^2] <br>sul personale federale; <br>visti gli articoli 2*a* capoverso 2 e 186 capoversi 1 e 2 della legge federale del 3 ottobre 2008[^3] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (LSIM),[^4]
+vista la legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione (LOGA);<br>visto l’articolo 27 capoversi 5 e 6 della legge del 24 marzo 2000[^2]<br>sul personale federale; <br>visti gli articoli 2*a* capoverso 2 e 186 capoversi 1 e 2 della legge federale del 3 ottobre 2008[^3] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (LSIM),[^4]
 
 ordina:
 
@@ -140,7 +140,7 @@ Oltre ai dati di cui all’articolo 8, nei servizi di elenchi possono essere tra
 
 <sup>1</sup> Nei sistemi IAM, nei servizi di elenchi e nell’archivio centralizzato delle identità di cui all’articolo 13 possono essere trattati dati personali conformemente all’allegato.
 
-<sup>2</sup> In questi sistemi non possono essere trattati profili personali.
+<sup>2</sup> ...[^15]
 
 <sup>3</sup> In assenza di una base legale specifica in materia, in questi sistemi non possono essere trattati dati personali degni di particolare protezione.
 
@@ -148,9 +148,9 @@ Oltre ai dati di cui all’articolo 8, nei servizi di elenchi possono essere tra
 
 ###### Art. 12 Ottenimento di dati personali
 
-<sup>1</sup> I sistemi IAM e i servizi di elenchi possono ottenere automaticamente dati delle persone registrate nel sistema d’informazione per la gestione dei dati del personale (SIGDP) conformemente all’articolo 34 dell’ordinanza del 22 novembre 2017<sup>[^15]</sup> sulla protezione dei dati personali del personale federale.[^16]
+<sup>1</sup> I sistemi IAM e i servizi di elenchi possono ottenere automaticamente dati delle persone registrate nel sistema d’informazione per la gestione dei dati del personale (SIGDP) conformemente all’articolo 34 dell’ordinanza del 22 novembre 2017<sup>[^16]</sup> sulla protezione dei dati personali del personale federale.[^17]
 
-<sup>2</sup> Possono ottenere automaticamente dai rispettivi servizi di cui all’articolo 8 dati di persone non registrate in SIGDP[^17], a condizione che il gruppo di persone interessato necessiti di principio l’accesso a sistemi d’informazione o ad altre risorse della Confederazione.
+<sup>2</sup> Possono ottenere automaticamente dai rispettivi servizi di cui all’articolo 8 dati di persone non registrate in SIGDP[^18], a condizione che il gruppo di persone interessato necessiti di principio l’accesso a sistemi d’informazione o ad altre risorse della Confederazione.
 
 <sup>3</sup> Possono ottenere automaticamente dai singoli sistemi d’informazione dati di persone esterne che accedono regolarmente alle risorse della Confederazione.
 
@@ -166,18 +166,18 @@ Oltre ai dati di cui all’articolo 8, nei servizi di elenchi possono essere tra
 
 I dati possono essere messi a disposizione automaticamente di altri sistemi d’informazione interni alla Confederazione per essere ripresi e armonizzati a condizione che il sistema interessato:
 
-- a. sia dotato di una base legale e di un regolamento per il trattamento secondo l’articolo 21 dell’ordinanza del 14 giugno 1993[^18] relativa alla legge sulla protezione dei dati (OLPD); e
-- b. sia notificato all’Incaricato federale della protezione dei dati e della trasparenza oppure non sottostia all’obbligo di notifica conformemente all’articolo 18 OLPD.
+- a. disponga di una base legale e di un regolamento per il trattamento secondo l’articolo 6 dell’ordinanza del 31 agosto 2022[^19] sulla protezione dei dati (OPDa); e
+- b. sia notificato all’Incaricato federale della protezione dei dati e della trasparenza secondo l’articolo 12 capoverso 4 della legge federale del 25 settembre 2020[^20] sulla protezione dei dati (LPD).[^21]
 
-<sup>4bis</sup> Il numero AVS è messo a disposizione a condizione che la sua utilizzazione sia annunciata all’Ufficio centrale di compensazione secondo l’articolo 134<sup>ter</sup> dell’ordinanza del 31 ottobre 1947[^19] sull’assicurazione per la vecchiaia e per i superstiti.[^20]
+<sup>4bis</sup> Il numero AVS è messo a disposizione a condizione che la sua utilizzazione sia annunciata all’Ufficio centrale di compensazione secondo l’articolo 134<sup>ter</sup> dell’ordinanza del 31 ottobre 1947[^22] sull’assicurazione per la vecchiaia e per i superstiti.[^23]
 
-<sup>5</sup> I dati necessari per la pubblicazione nell’Annuario federale secondo l’articolo 5 dell’ordinanza del 29 ottobre 2008[^21] sull’organizzazione della Cancelleria federale sono trasmessi regolarmente alla Cancelleria federale.
+<sup>5</sup> I dati necessari per la pubblicazione nell’Annuario federale secondo l’articolo 5 dell’ordinanza del 29 ottobre 2008[^24] sull’organizzazione della Cancelleria federale sono trasmessi regolarmente alla Cancelleria federale.
 
 ###### Art. 14 Termine di conservazione di dati personali
 
 <sup>1</sup> Se una persona non rientra più nel campo d’applicazione della presente ordinanza, i suoi dati nei sistemi IAM e nei servizi di elenchi sono distrutti al più tardi dopo due anni.
 
-<sup>2</sup> Sono fatte salve le disposizioni sulla distruzione di dati biometrici secondo l’articolo 2*a* LSIM.[^22]
+<sup>2</sup> Sono fatte salve le disposizioni sulla distruzione di dati biometrici secondo l’articolo 2*a* LSIM.[^25]
 
 # Sezione 5: Comunicazione di dati in relazione ai sistemi IAM
 
@@ -195,7 +195,7 @@ Il sistema IAM autentica persone, macchine o sistemi che richiedono l’accesso 
 
 <sup>1</sup> Se un sistema d’informazione della Confederazione è gestito su mandato di quest’ultima da un gestore esterno oppure se persone di cui all’articolo 8 capoversi 1 o 3 lettera a devono accedere a sistemi d’informazione esterni, i dati personali necessari a tale fine possono essere comunicati in modo automatizzato al gestore esterno a partire da sistemi d’informazione concernenti il personale, dall’archivio centralizzato delle identità o da sistemi IAM.
 
-<sup>2</sup> A tal fine il servizio competente del sistema d’informazione gestito esternamente o che necessita l’accesso al sistema d’informazione esterno formula una richiesta scritta, specificando le persone interessate, e la invia tramite il responsabile per la protezione dei dati competente all’organo federale responsabile del sistema d’informazione che fornisce i dati richiesti.
+<sup>2</sup> A tal fine il servizio competente del sistema d’informazione gestito esternamente o che necessita l’accesso al sistema d’informazione esterno formula una richiesta scritta, specificando le persone interessate, e la invia tramite il consulente per la protezione dei dati competente all’organo federale responsabile del sistema d’informazione che fornisce i dati richiesti.[^26]
 
 <sup>3</sup> Nella richiesta il servizio responsabile secondo il capoverso 2 si impegna per scritto a rispettare la legislazione federale sulla protezione dei dati, a utilizzare i dati esclusivamente per lo scopo previsto e a proteggerli conformemente allo stato della tecnica. All’organo federale responsabile del sistema d’informazione che fornisce i dati richiesti deve essere accordato un diritto di ispezione.
 
@@ -205,7 +205,7 @@ Il sistema IAM autentica persone, macchine o sistemi che richiedono l’accesso 
 
 ###### Art. 18 Requisiti in materia di sicurezza delle informazioni
 
-<sup>1</sup> I gestori interni ed esterni di componenti di un sistema IAM devono disporre di direttive documentate sulla sicurezza delle informazioni e sulla gestione dei rischi. In particolare, ogni organo responsabile di un sistema secondo la presente ordinanza emana un regolamento per il trattamento secondo l’articolo 21 OLPD[^23].
+<sup>1</sup> I gestori interni ed esterni di componenti di un sistema IAM devono disporre di direttive documentate sulla sicurezza delle informazioni e sulla gestione dei rischi. In particolare, ogni organo responsabile di un sistema secondo la presente ordinanza emana un regolamento per il trattamento secondo l’articolo 6 OPDa[^27].[^28]
 
 <sup>2</sup> I sistemi IAM che non sono gestiti da servizi secondo l’articolo 2 o su loro mandato, possono essere collegati a sistemi IAM interni alla Confederazione solo se soddisfano i requisiti minimi predefiniti in materia di sicurezza delle informazioni.
 
@@ -281,7 +281,7 @@ I sistemi IAM della Confederazione possono essere collegati, in qualità di forn
 
 <sup>1</sup> Il sistema IAM verbalizza le autenticazioni e la comunicazione di dati concernenti l’identità solo per il tempo e nella misura necessari per consentire una gestione sicura e ordinata dei propri sistemi e dei sistemi a valle.
 
-<sup>2</sup> I dati verbalizzati sono distrutti al più tardi dopo due anni. Essi non sono archiviati.
+<sup>2</sup> I dati verbalizzati sono conservati separatamente dal sistema in cui sono trattati i dati personali e distrutti entro due anni. Essi non sono archiviati.[^29]
 
 <sup>3</sup> È fatta salva una verbalizzazione più dettagliata, una conservazione prolungata o un’archiviazione dei dati protocollati concernenti gli accessi a un determinato sistema d’informazione se lo prevede su una base legale particolare.
 
@@ -289,7 +289,7 @@ I sistemi IAM della Confederazione possono essere collegati, in qualità di forn
 
 <sup>1</sup> I gestori di sistemi IAM della Confederazione possono trasmettere al servizio competente del sistema a valle i dati verbalizzati inerenti all’autenticazione e alla comunicazione di dati concernenti l’identità.
 
-<sup>2</sup> A tal fine, tramite il responsabile per la protezione dei dati, deve essere inviata all’organo responsabile del sistema IAM una richiesta scritta in cui vengono indicati lo scopo e la base legale. La trasmissione può essere concordata in maniera analoga anche nell’accordo di gestione stipulato tra l’organo responsabile e il gestore del sistema IAM.
+<sup>2</sup> A tal fine, tramite il consulente per la protezione dei dati, deve essere inviata all’organo responsabile del sistema IAM una richiesta scritta in cui vengono indicati lo scopo e la base legale. La trasmissione può essere concordata in maniera analoga anche nell’accordo di gestione stipulato tra l’organo responsabile e il gestore del sistema IAM.[^30]
 
 <sup>3</sup> In base ai principi vigenti per l’ottenimento di servizi informatici in seno alla Confederazione la trasmissione può essere soggetta a pagamento.
 
@@ -318,7 +318,7 @@ Il settore TDT della CaF emana le istruzioni amministrative e tecniche per reali
 
 ###### Art. 30 Abrogazione di un altro atto normativo
 
-L’ordinanza del 6 dicembre 2013[^24] sui servizi di elenchi della Confederazione è abrogata.
+L’ordinanza del 6 dicembre 2013[^31] sui servizi di elenchi della Confederazione è abrogata.
 
 ###### Art. 31 Entrata in vigore
 
@@ -381,7 +381,7 @@ Osservazione preliminare: per il significato degli asterischi (*) si veda l’ar
 | 1. Livello di controllo |  | x |  |
 | 2. Data della prossima ripetizione del controllo di sicurezza |  | x |  |
 | [tab] g. Dati che possono essere trattati soltanto nel sistema IAM gestito dalla Base d’aiuto alla condotta (BAC) dell’Esercito svizzero (art. 5 cpv. 1 lett. c) |  |  |  |
-| [tab]... |  |  |  |
+| 1. ... |  |  |  |
 | 2. Particolari caratteristiche biometriche personali: scansione dell’iride, scansione delle vene, impronte digitali, impronta della mano, caratteristiche della forma del viso e profilo vocale (art. 2*a* LSIM) |  | x |  |
 
 [^1]: RS 172.010
@@ -398,13 +398,20 @@ Osservazione preliminare: per il significato degli asterischi (*) si veda l’ar
 [^12]: RS 101
 [^13]: RS 173.71
 [^14]: Introdotta dal n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4739).
-[^15]: RS 172.220.111.4
-[^16]: Nuovo testo giusta il n. II 1 dell’all. 8 all’O del 22 nov. 2017 sulla protezione dei dati personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271).
-[^17]: Nuova espr. giusta il n. II 1 dell’all. 8 all’O del 22 nov. 2017 sulla protezione dei dati personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271). Di detta mod. è tenuto conto in tutto il presente testo.
-[^18]: RS 235.11
-[^19]: RS 831.101
-[^20]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 282).
-[^21]: RS 172.210.10
-[^22]: Introdotto dal n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4739).
-[^23]: RS 235.11
-[^24]: [RU 2013 4553]
+[^15]: Abrogato dall’all. 2 n. II 18 dell’O del 31 ago. 2022 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 568).
+[^16]: RS 172.220.111.4
+[^17]: Nuovo testo giusta l’all. 8 n. II 1 dell’O del 22 nov. 2017 sulla protezione dei dati personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271).
+[^18]: Nuova espr. giusta l’all. 8 n. II 1 dell’O del 22 nov. 2017 sulla protezione dei dati personali del personale federale, in vigore dal 1° gen. 2018 (RU 2017 7271). Di detta mod. è tenuto conto in tutto il presente testo.
+[^19]: RS 235.11
+[^20]: RS 235.1
+[^21]: Nuovo testo giusta l’all. 2 n. II 18 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^22]: RS 831.101
+[^23]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 282).
+[^24]: RS 172.210.10
+[^25]: Introdotto dal n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4739).
+[^26]: Nuovo testo giusta l’all. 2 n. II 18 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^27]: RS 235.11
+[^28]: Nuovo testo del per. giusta l’all. 2 n. II 18 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^29]: Nuovo testo giusta l’all. 2 n. II 18 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^30]: Nuovo testo giusta l’all. 2 n. II 18 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^31]: [RU 2013 4553]
