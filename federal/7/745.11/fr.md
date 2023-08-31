@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/739"
 title: "Ordonnance du 4 novembre 2009 sur le transport de voyageurs (OTV)"
 short: "OTV"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-739-20210101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2009-739-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le transport de voyageurs
 
 (OTV)
 
-du 4 novembre 2009 (Etat le 1<sup>er</sup> janvier 2021)
+du 4 novembre 2009 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral Suisse,
 
@@ -174,7 +174,7 @@ La concession peut être octroyée ou renouvelée pour une plus courte durée, n
 
 <sup>3</sup> Elle peut être octroyée pour une plus longue durée, mais pour 25 ans au plus, si l’amortissement des moyens d’exploitation l’exige.
 
-<sup>4</sup> ...[^16]
+<sup>4</sup> …[^16]
 
 ###### Art. 16 Renouvellement de la concession (art. 9, al. 1 et 2, LTV)
 
@@ -365,9 +365,9 @@ Les entreprises de transport suisses et les entreprises de transport étrangère
 L’autorisation peut être octroyée uniquement:
 
 - a. si les entreprises garantissent le respect des dispositions légales;
-- b.[^24] ...
+- b.[^24] …
 - c.[^25] si le service de transport n’affecte pas sérieusement, sur les tronçons directs concernés, le fonctionnement d’une offre de transport comparable relevant d’un ou plusieurs mandats de service public;
-- d.[^26] ...
+- d.[^26] …
 - e. si les courses sont effectuées au moyen de véhicules à la disposition directe de l’entreprise de transport;
 - f. si les entreprises suisses et étrangères coopèrent; les dispositions contraires des accords internationaux sont réservées.
 - g. si les entreprises participantes disposent d’une assurance minimale conforme à l’art. 3 de l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules[^27], valable dans tous les États concernés;
@@ -579,11 +579,11 @@ En trafic transfrontalier par bus de ligne soumis à autorisation fédérale, l�
 
 ###### Art. 58b[^38] Systèmes d’information sur les voyageurs sans titre de transport valable: accès et rectification (art. 20a LTV)
 
-<sup>1</sup> Si une personne demande des informations sur les données la concernant dans un système d’information sur les voyageurs sans titre de transport valable ou la rectification de ces données, elle doit en faire la demande écrite au gestionnaire du système d’information. Dans sa demande, elle doit attester son identité.
+<sup>1</sup> Si une personne demande des informations sur les données la concernant dans un système d’information sur les voyageurs sans titre de transport valable, elle doit présenter une demande au gestionnaire du système d’information dans la forme prévue à l’art. 16 de l’ordonnance du 31 août 2022 sur la protection des données[^39]. L’exercice du droit à la rectification par la personne concernée est régi par l’art. 41 de la loi fédérale du 25 septembre 2020 sur la protection des données[^40].[^41]
 
 <sup>2</sup> Le gestionnaire du système d’information vérifie au moins mensuellement quelles données doivent être effacées conformément à l’art. 20*a*, al. 4, let. b, LTV.
 
-###### Art. 59 Exclusion du transport en général (art. 12, al. 2, LTV)[^39]
+###### Art. 59 Exclusion du transport en général (art. 12, al. 2, LTV)[^42]
 
 <sup>1</sup>
 
@@ -610,7 +610,7 @@ Il y a mise en danger d’autrui notamment lorsque la personne concernée:
 - c. a enfreint les instructions et les signaux d’interdiction servant à assurer la sécurité;
 - d. a refusé de suivre les injonctions des agents chargés de la surveillance et du sauvetage.
 
-###### Art. 61[^40] Indemnisation (art. 8, al. 2, et 21b LTV)
+###### Art. 61[^43] Indemnisation (art. 8, al. 2, et 21b LTV)
 
 <sup>1</sup> Lors d’un retard de plus de 60 minutes, l’indemnisation en trafic concessionnaire et en transport ferroviaire international autorisé s’élève à au moins 25 % du prix de transport payé et à au moins 50 % du prix de transport payé lors d’un retard de plus de 120 minutes.
 
@@ -629,7 +629,7 @@ N’ont pas droit à une indemnisation les voyageurs qui:
 
 <sup>6</sup> Une indemnisation ne peut être exigée pour les retards en trafic concessionnaire effectué au moyen d’installations à câbles ou de bateaux.
 
-###### Art. 61a[^41] Assistance aux voyageurs (art. 8, al. 2, et 21c LTV)
+###### Art. 61a[^44] Assistance aux voyageurs (art. 8, al. 2, et 21c LTV)
 
 <sup>1</sup> En cas de retard au départ ou à l’arrivée en trafic concessionnaire et en transport international ferroviaire autorisé, l’entreprise informe immédiatement les voyageurs de la situation ainsi que de l’heure de départ ou d’arrivée estimée.
 
@@ -642,7 +642,7 @@ En cas de retard de plus de 60 minutes, il y a lieu de proposer aux voyageurs le
 
 <sup>3</sup> Si le train est bloqué en pleine voie ou si le voyage ne peut se poursuivre pour d’autres raisons, l’entreprise organise aussi rapidement que possible le transport des voyageurs vers un lieu de départ de rechange ou vers le lieu de destination de la course.
 
-###### Art. 61b[^42] Droit de poursuivre son voyage et remboursement du prix de transport en transport international par bus de ligne (art. 8, al. 2, LTV)
+###### Art. 61b[^45] Droit de poursuivre son voyage et remboursement du prix de transport en transport international par bus de ligne (art. 8, al. 2, LTV)
 
 <sup>1</sup>
 
@@ -659,18 +659,18 @@ Si une entreprise de transport international par bus de ligne doit s’attendre 
 
 <sup>5</sup> L’entreprise rembourse le prix du transport dans les 14 jours qui suivent l’exercice du droit au remboursement. Elle rembourse l’intégralité du prix de transport si ce dernier est devenu inutile pour la réalisation de l’objectif initial du voyageur. Les coûts des abonnements sont remboursés au prorata. Le remboursement se fait en argent à moins que les voyageurs acceptent une autre forme de remboursement.
 
-###### Art. 61c[^43] Assistance en cas d’accident en transport international <br>par bus de ligne (Art. 8, al. 2, LTV)
+###### Art. 61c[^46] Assistance en cas d’accident en transport international <br>par bus de ligne (Art. 8, al. 2, LTV)
 
 En cas d’accident lors d’un transport par bus de ligne international, l’entreprise fournit une assistance appropriée et proportionnée portant sur les besoins concrets immédiats des passagers à la suite de l’accident. Cette assistance englobe, si nécessaire, l’hébergement, la nourriture, les vêtements, le transport et la dispensation des premiers secours. Pour chaque passager, l’entreprise peut limiter le coût total de l’hébergement à un montant de 100 francs par nuit et pour deux nuits au plus.
 
-###### Art. 61d[^44] Assistance en cas d’annulation de la course ou de départ retardé en transport international par bus de ligne (Art. 8, al. 2, LTV)
+###### Art. 61d[^47] Assistance en cas d’annulation de la course ou de départ retardé en transport international par bus de ligne (Art. 8, al. 2, LTV)
 
 En cas d’annulation de la course ou de départ retardé de plus de 90 minutes pour un voyage en transport international par bus de ligne dont la durée prévue dépasse trois heures, l’entreprise offre gratuitement aux passagers:
 
 - a. de la nourriture en quantité appropriée compte tenu du délai d’attente, pour autant qu’il y en ait à bord du bus ou dans la station ou qu’ils puissent raisonnablement être livrés;
 - b. une chambre d’hôtel ou une autre forme d’hébergement ainsi qu’une aide pour assurer le transport entre la station et le lieu d’hébergement si un séjour d’une nuit ou plus s’avère nécessaire. Pour chaque passager, l’entreprise peut limiter le coût total de l’hébergement à un montant de 100 francs par nuit et pour deux nuits au plus.
 
-###### Art. 61e[^45] Avance en cas de décès (Art. 44a LTV)
+###### Art. 61e[^48] Avance en cas de décès (Art. 44a LTV)
 
 L’avance en cas de décès est d’au moins 40 000 francs par voyageur.
 
@@ -684,7 +684,7 @@ Les tarifs fixent les objets qui peuvent être emportés comme bagages à main.
 
 Sont exclus comme bagages à main:
 
-- a.[^46] les matières et les objets dont le transport est interdit, notamment par l’ordonnance du 29 novembre 2002 relative au transport des marchandises dangereuses par route (SDR)[^47];
+- a.[^49] les matières et les objets dont le transport est interdit, notamment par l’ordonnance du 29 novembre 2002 relative au transport des marchandises dangereuses par route (SDR)[^50];
 - b. les objets qui ne remplissent pas les conditions de masse, de volume et d’emballage fixées dans les tarifs;
 - c. les animaux vivants, sous réserve de l’al. 3;
 - d. les objets de nature à incommoder les voyageurs ou à causer un dommage.
@@ -701,7 +701,7 @@ Sont exclus comme bagages à main:
 
 Sont exclus comme bagages:
 
-- a.[^48] les matières et les objets dont le transport est interdit, notamment par la SDR[^49];
+- a.[^51] les matières et les objets dont le transport est interdit, notamment par la SDR[^52];
 - b. les objets qui ne remplissent pas les conditions de masse, de volume et d’emballage fixées dans les tarifs;
 - c. les animaux vivants.
 
@@ -713,7 +713,7 @@ Sont exclus comme bagages:
 
 <sup>2</sup> L’entreprise peut exclure le transport des bagages de certaines courses.
 
-###### Art. 66 Transport de bagages en transport international par bus de ligne (art. 8, al. 2)[^50]
+###### Art. 66 Transport de bagages en transport international par bus de ligne (art. 8, al. 2)[^53]
 
 <sup>1</sup> En trafic transfrontalier par bus de ligne soumis à autorisation fédérale, les bagages à main et les bagages ne sont transportés que si les voyageurs auxquels ils appartiennent participent au voyage.
 
@@ -730,7 +730,7 @@ Sont exclus comme bagages:
 En cas d’accident lors d’un transport international par bus de ligne, les voyageurs dont le bagage est perdu ou endommagé peuvent prétendre à un dédommagement. L’entreprise dédommage le lésé exclusivement:
 
 - a. du dommage prouvé à concurrence de 2000 francs maximum par bagage, et
-- b. du prix de transport, des droits de douane et des autres montants que le voyageur a payés pour le transport du bagage perdu.[^51]
+- b. du prix de transport, des droits de douane et des autres montants que le voyageur a payés pour le transport du bagage perdu.[^54]
 
 ###### Art. 67 Délai de livraison en trafic relevant de la concession (art. 26, al. 3, LTV)
 
@@ -858,9 +858,9 @@ Elles autorisent les contrôles destinés à constater l’exécution réglement
 
 <sup>4</sup> Si l’exploitation doit être interrompue en raison d’événements imprévus, notamment de phénomènes naturels ou d’accidents, l’entreprise en informe immédiatement l’OFT ainsi que les clients concernés.
 
-<sup>5</sup> Au surplus, l’ordonnance du 28 juin 2000 sur les enquêtes en cas d’accident des transports publics[^52] est applicable.
+<sup>5</sup> Au surplus, l’ordonnance du 28 juin 2000 sur les enquêtes en cas d’accident des transports publics[^55] est applicable.
 
-###### Art. 78a[^53] Rapport sur l’application des droits des passagers en transport international par bus de ligne (Art. 52 LTV)
+###### Art. 78a[^56] Rapport sur l’application des droits des passagers en transport international par bus de ligne (Art. 52 LTV)
 
 L’OFT publie tous les deux ans un rapport sur l’application des art. 52*a*, 55*b*, 61*b* à 61*d* et 66 au cours des deux années civiles précédentes. Le rapport contient notamment des statistiques sur les recours et les sanctions appliquées.
 
@@ -914,12 +914,12 @@ Il peut notamment:
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 25 novembre 1998 sur les concessions pour le transport des voyageurs[^54];
-- 2. ordonnance du 5 novembre 1986 sur le transport public[^55].
+- 1. ordonnance du 25 novembre 1998 sur les concessions pour le transport des voyageurs[^57];
+- 2. ordonnance du 5 novembre 1986 sur le transport public[^58].
 
 ###### Art. 83 Modification du droit en vigueur
 
-...*[^56]*
+…[^59]
 
 ###### Art. 84 Dispositions transitoires
 
@@ -978,7 +978,7 @@ Les demandes de concession pour les bateaux doivent contenir, en sus des points 
 
 Les demandes de concession pour les chemins de fer doivent contenir, en sus des points énumérés au ch. I:
 
-- a. l’attestation du droit d’utiliser l’infrastructure ferroviaire conformément aux art. 8*c* et 8*d* de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^57] ou à l’art. 3 de l’ordonnance du 25 novembre 1998 sur l’accès au réseau ferroviaire[^58];
+- a. l’attestation du droit d’utiliser l’infrastructure ferroviaire conformément aux art. 8*c* et 8*d* de la loi fédérale du 20 décembre 1957 sur les chemins de fer[^60] ou à l’art. 3 de l’ordonnance du 25 novembre 1998 sur l’accès au réseau ferroviaire[^61];
 - b. la part de chiffre d’affaires que l’entreprise est prête à payer au titre de la contribution de couverture d’après l’art. 20, al. 2, let. b de l’ordonnance du 25 novembre 1998 sur l’accès au réseau ferroviaire.
 
 # VI
@@ -1042,23 +1042,26 @@ Les demandes de concession pour les chemins de fer doivent contenir, en sus des 
 [^36]: Nouvelle teneur selon le ch. I de l’O du 29 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1695).
 [^37]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 3217).
 [^38]: Introduit par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 3217).
-[^39]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^40]: Nouvelle teneur selon le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
-[^41]: Introduit par le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
-[^42]: Introduit par le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
-[^43]: Introduit par le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
+[^39]: RS 235.11
+[^40]: RS 235.1
+[^41]: Nouvelle teneur selon l’annexe 2 ch. II 83 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^42]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^43]: Nouvelle teneur selon le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
 [^44]: Introduit par le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
 [^45]: Introduit par le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
-[^46]: Nouvelle teneur selon le ch. II 7 de l’annexe à l’O du 25 mai 2016 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
-[^47]: RS 741.621
-[^48]: Nouvelle teneur selon le ch. II 7 de l’annexe à l’O du 25 mai 2016 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
-[^49]: RS 741.621
-[^50]: Nouvelle teneur selon le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
-[^51]: Introduit par le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
-[^52]: [RO 2000 2103, 2004 4705 II 68, 2011 4573 art. 2 let. b 4575. RO 2015 215 art. 52 al. 2]. Voir actuellement l’O du 17 déc. 2014 sur les enquêtes de sécurité en cas d'incident dans le domaine des transports (RS 742.161).
-[^53]: Introduit par le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
-[^54]: [RO 1999 721, 2000 2103 annexe ch. II 5, 2005 1167 annexe ch. II 5, 2008 3547]
-[^55]: [RO 1986 1991, 1994 1848, 1996 3035, 1999 719, 2004 2697]
-[^56]: La mod. peut être consultée au RO 2009 6027.
-[^57]: RS 742.101
-[^58]: RS 742.122
+[^46]: Introduit par le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
+[^47]: Introduit par le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
+[^48]: Introduit par le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
+[^49]: Nouvelle teneur selon l’annexe ch. II 7 de l’O du 25 mai 2016 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
+[^50]: RS 741.621
+[^51]: Nouvelle teneur selon l’annexe ch. II 7 de l’O du 25 mai 2016 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
+[^52]: RS 741.621
+[^53]: Nouvelle teneur selon le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
+[^54]: Introduit par le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
+[^55]: [RO 2000 2103, 2004 4705 II 68, 2011 4573 art. 2 let. b 4575. RO 2015 215 art. 52 al. 2]. Voir actuellement l’O du 17 déc. 2014 sur les enquêtes de sécurité en cas d'incident dans le domaine des transports (RS 742.161).
+[^56]: Introduit par le ch. I 8 de l’O du 13 mai 2020 sur l’organisation de l’infrastructure ferroviaire, en vigueur depuis le 1er janv. 2021 (RO 2020 1915).
+[^57]: [RO 1999 721; 2000 2103 annexe ch. II 5; 2005 1167 annexe ch. II 5; 2008 3547]
+[^58]: [RO 1986 1991; 1994 1848; 1996 3035; 1999 719; 2004 2697]
+[^59]: La mod. peut être consultée au RO 2009 6027.
+[^60]: RS 742.101
+[^61]: RS 742.122
