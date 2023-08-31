@@ -4,8 +4,8 @@ sr: "172.010.441"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/253"
 title: "Verordnung vom 3. April 2019 über die elektronische Geschäftsverwaltung in der Bundesverwaltung (GEVER-Verordnung)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/253/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2019-253-20210101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/253/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2019-253-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung<br>über die elektronische Geschäftsverwaltung <br>in der Bundesverw
 
 (GEVER-Verordnung)
 
-vom 3. April 2019 (Stand am 1. Januar 2021)
+vom 3. April 2019 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 57*h* Absatz 3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] (RVOG),
+gestützt auf Artikel 57*h*<sup>ter</sup> des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] (RVOG),[^2]
 
 verordnet:
 
@@ -31,8 +31,8 @@ verordnet:
 
 Diese Verordnung gilt für:
 
-- a. die Verwaltungseinheiten der zentralen Bundesverwaltung nach Artikel 7 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^2] (RVOV);
-- b. die Stellen, die sich gemäss Artikel 2 Absatz 2 der Verordnung vom 25. November 2020[^3] über die digitale Transformation und die Informatik (VDTI) dazu verpflichten, sie einzuhalten.[^4]
+- a. die Verwaltungseinheiten der zentralen Bundesverwaltung nach Artikel 7 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^3] (RVOV);
+- b. die Stellen, die sich gemäss Artikel 2 Absatz 2 der Verordnung vom 25. November 2020[^4] über die digitale Transformation und die Informatik (VDTI) dazu verpflichten, sie einzuhalten.[^5]
 
 <sup>2</sup> Die Departemente und die Bundeskanzlei können die ihnen zugeordneten Verwaltungseinheiten der dezentralen Bundesverwaltung nach Artikel 7*a* RVOV mit einer Verordnung der vorliegenden Verordnung unterstellen, soweit die dezentralen Einheiten nicht ermächtigt sind, selbstständig zu archivieren.
 
@@ -44,9 +44,9 @@ Diese Verordnung gilt für:
 
 <sup>1</sup> Die Bundesverwaltung bearbeitet ihre geschäftsrelevanten Informationen in elektronischen Geschäftsverwaltungssystemen.
 
-<sup>2</sup> Geschäftsrelevant sind Informationen, die für den Nachweis der Geschäftstätigkeit im Sinne von Artikel 22 RVOV[^5] notwendig sind.
+<sup>2</sup> Geschäftsrelevant sind Informationen, die für den Nachweis der Geschäftstätigkeit im Sinne von Artikel 22 RVOV[^6] notwendig sind.
 
-<sup>3</sup> Als Geschäftsverwaltungssystem gilt ein Informatiksystem, das im Sinne von Artikel 57*h* RVOG der Registrierung, Verwaltung, Indexierung und Kontrolle von Schriftverkehr und Geschäften dient.
+<sup>3</sup> Als Geschäftsverwaltungssystem gilt ein Informatiksystem, das im Sinne von Artikel 57*h* RVOG der Abwicklung von Geschäftsprozessen sowie der Verwaltung von Dokumenten, einschliesslich der Korrespondenz, dient.[^7]
 
 ###### Art. 3 Nutzung des standardisierten GEVER und nicht standardisierter Geschäftsverwaltungssysteme
 
@@ -123,7 +123,7 @@ Nicht archivwürdige Informationen können nach Ablauf der von der Verwaltungsei
 
 ###### Art. 11 Bearbeitung von klassifizierten Informationen
 
-<sup>1</sup> Informationen, die nach Artikel 6 der Informationsschutzverordnung vom 4. Juli 2007[^6] als VERTRAULICH klassifiziert sind, werden in Geschäftsverwaltungssystemen verschlüsselt.
+<sup>1</sup> Informationen, die nach Artikel 6 der Informationsschutzverordnung vom 4. Juli 2007[^8] als VERTRAULICH klassifiziert sind, werden in Geschäftsverwaltungssystemen verschlüsselt.
 
 <sup>2</sup> Informationen, die nach Artikel 5 der Informationsschutzverordnung als GEHEIM klassifiziert sind, dürfen nicht in Geschäftsverwaltungssystemen bearbeitet werden.
 
@@ -139,19 +139,19 @@ Die Geschäftsverwaltungssysteme müssen Zugriffe auf Informationen, Druck und V
 
 Die Geschäftsverwaltungssysteme müssen es ermöglichen, Informationen mit elektronischen Bestätigungen zu versehen, insbesondere um die Kenntnisnahme zu bestätigen oder eine Genehmigung einzuholen oder zu erteilen.
 
-# 4. Abschnitt: GEVER-Strategie und Zuständigkeiten in der Bundesverwaltung[^7]
+# 4. Abschnitt: GEVER-Strategie und Zuständigkeiten in der Bundesverwaltung[^9]
 
-###### Art. 15[^8] GEVER-Strategie
+###### Art. 15[^10] GEVER-Strategie
 
 <sup>1</sup> Die Bundeskanzlerin oder der Bundeskanzler bestimmt auf Antrag des Bereichs digitale Transformation und IKT-Lenkung der Bundeskanzlei (Bereich DTI der BK) und nach Anhörung der Generalsekretärenkonferenz (GSK) die Strategie des Bundes im Bereich der Geschäftsverwaltung der Bundesverwaltung (GEVER-Strategie).
 
 <sup>2</sup> Die Erarbeitung und die Umsetzung der GEVER-Strategie werden vom Bereich DTI der BK koordiniert.
 
-###### Art. 16[^9]
+###### Art. 16[^11]
 
 ###### Art. 17 Fachgruppe GEVER Bund
 
-<sup>1</sup> Die Fachgruppe GEVER Bund setzt sich zusammen aus einer Vertreterin oder einem Vertreter der Fachstelle GEVER Bund sowie aus einer Vertreterin oder einem Vertreter jedes Departements und der Bundeskanzlei. Die Vertreterin oder der Vertreter der Fachstelle GEVER Bund hat den Vorsitz.[^10]
+<sup>1</sup> Die Fachgruppe GEVER Bund setzt sich zusammen aus einer Vertreterin oder einem Vertreter der Fachstelle GEVER Bund sowie aus einer Vertreterin oder einem Vertreter jedes Departements und der Bundeskanzlei. Die Vertreterin oder der Vertreter der Fachstelle GEVER Bund hat den Vorsitz.[^12]
 
 <sup>2</sup>
 
@@ -163,7 +163,7 @@ Die Vertreterinnen und Vertreter der Departemente und der Bundeskanzlei müssen:
 
 <sup>3</sup> Jedes Mitglied der Fachgruppe verfügt über eine Stimme. Bei Stimmengleichheit hat die oder der Vorsitzende den Stichentscheid.
 
-<sup>4</sup> Mit beratender Stimme nimmt je eine Vertreterin oder ein Vertreter des Bundesarchivs und des Information Service Center des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (ISCeco) an den Sitzungen teil. Fallweise können weitere Personen zur Beratung beigezogen werden.[^11]
+<sup>4</sup> Mit beratender Stimme nimmt je eine Vertreterin oder ein Vertreter des Bundesarchivs und des Information Service Center des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (ISCeco) an den Sitzungen teil. Fallweise können weitere Personen zur Beratung beigezogen werden.[^13]
 
 <sup>5</sup>
 
@@ -173,7 +173,7 @@ Die Fachgruppe unterstützt die Fachstelle GEVER Bund bei:
 - b. der Einschätzung und Konsolidierung der Geschäftsanforderungen an das standardisierte GEVER;
 - c. der Erstellung und Aktualisierung des GEVER-Leitfadens.
 
-<sup>6</sup> Sie bereitet die Entscheide des Bereichs DTI der BK betreffend das standardisierte GEVER vor, namentlich Entscheide über die fachliche Konfiguration und über die Priorisierung der Geschäftsanforderungen.[^12]
+<sup>6</sup> Sie bereitet die Entscheide des Bereichs DTI der BK betreffend das standardisierte GEVER vor, namentlich Entscheide über die fachliche Konfiguration und über die Priorisierung der Geschäftsanforderungen.[^14]
 
 ###### Art. 18 Fachstelle GEVER Bund
 
@@ -183,8 +183,8 @@ Die Fachgruppe unterstützt die Fachstelle GEVER Bund bei:
 
 Die Fachstelle hat namentlich folgende Aufgaben:
 
-- a.[^13] Sie bereitet die Geschäfte der Fachgruppe GEVER Bund vor und erfüllt die ihr von der Fachgruppe erteilten Aufträge.
-- b. und c.[^14] ...
+- a.[^15] Sie bereitet die Geschäfte der Fachgruppe GEVER Bund vor und erfüllt die ihr von der Fachgruppe erteilten Aufträge.
+- b. und c.[^16] …
 - d. Sie nimmt Geschäftsanforderungen an das standardisierte GEVER auf Stufe der Departemente und der Bundeskanzlei auf, prüft diese insbesondere auf deren Beitrag zur Umsetzung der GEVER-Geschäftsstrategie und nimmt eine Konsolidierung sowie Priorisierung der Anforderungen zuhanden der Fachgruppe GEVER Bund vor. Sie nimmt die Interessen für die Umsetzung der Geschäftsanforderungen im IKT-Standarddienst GEVER aus Geschäftssicht wahr.
 - e. Sie initiiert, begleitet und koordiniert Vorhaben zur Identifikation und Umsetzung von verwaltungseinheitsübergreifenden Geschäftsprozessen und E-Government-Vorhaben, die ganz oder teilweise mit dem standardisierten GEVER abgewickelt werden können. Sie unterstützt die Verwaltungseinheiten bei entsprechenden Umsetzungsvorhaben und stellt insbesondere die Aktualisierung der dazu notwendigen Konfigurationen des standardisierten GEVER sicher.
 - f. Sie nimmt Anforderungen an die bundesweit geltende fachliche Konfiguration des standardisierten GEVER auf Stufe der Departemente und der Bundeskanzlei auf und stellt zuhanden der Fachgruppe GEVER Bund Änderungsanträge. Sie nimmt die Interessen für die Umsetzung der fachlichen Konfiguration im standardisierten GEVER wahr.
@@ -204,14 +204,14 @@ Die Fachstelle hat namentlich folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. die GEVER-Verordnung vom 30. November 2012[^15];
-- b. die Weisungen des EDI vom 13. Juni 1999[^16] über die Aktenführung in der Bundesverwaltung.
+- a. die GEVER-Verordnung vom 30. November 2012[^17];
+- b. die Weisungen des EDI vom 13. Juni 1999[^18] über die Aktenführung in der Bundesverwaltung.
 
 ###### Art. 20 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^17]
+…[^19]
 
 ###### Art. 21 Übergangsbestimmung
 
@@ -229,19 +229,21 @@ Nicht standardisierte Geschäftsverwaltungssysteme können bis zum Ende ihres Le
 Diese Verordnung tritt am 1. April 2020 in Kraft.
 
 [^1]: SR 172.010
-[^2]: SR 172.010.1
-[^3]: SR 172.010.58
-[^4]: Fassung gemäss Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^5]: SR 172.010.1
-[^6]: SR 510.411
-[^7]: Fassung gemäss Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^8]: Fassung gemäss Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^9]: Aufgehoben durch Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, mit Wirkung seit 1. Jan. 2021 (AS 2020 5871).
+[^2]: Fassung gemäss Anhang 2 Ziff. II 15 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^3]: SR 172.010.1
+[^4]: SR 172.010.58
+[^5]: Fassung gemäss Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^6]: SR 172.010.1
+[^7]: Fassung gemäss Anhang 2 Ziff. II 15 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^8]: SR 510.411
+[^9]: Fassung gemäss Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
 [^10]: Fassung gemäss Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^11]: Fassung gemäss Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^11]: Aufgehoben durch Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, mit Wirkung seit 1. Jan. 2021 (AS 2020 5871).
 [^12]: Fassung gemäss Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
 [^13]: Fassung gemäss Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^14]: Aufgehoben durch Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, mit Wirkung seit 1. Jan. 2021 (AS 2020 5871).
-[^15]: [AS 2012 6669, 2014 723]
-[^16]: [BBl 1999 5428]
-[^17]: Die Änderungn können unter AS 2019 1311 konsultiert werden.
+[^14]: Fassung gemäss Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^15]: Fassung gemäss Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^16]: Aufgehoben durch Anhang Ziff. 6 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, mit Wirkung seit 1. Jan. 2021 (AS 2020 5871).
+[^17]: [AS 2012 6669; 2014 723]
+[^18]: [BBl 1999 5428]
+[^19]: Die Änderungn können unter AS 2019 1311 konsultiert werden.
