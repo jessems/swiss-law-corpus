@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/887"
 title: "Bundesgesetz vom 20. Dezember 2019 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)"
 short: "BZG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-887-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2020-887-20230901-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über den Bevölkerungsschutz und den Zivilschutz
 
 (Bevölkerungs- und Zivilschutzgesetz, BZG)
 
-vom 20. Dezember 2019 (Stand am 1. Januar 2022)
+vom 20. Dezember 2019 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -333,8 +333,9 @@ Die Kantone tragen die Kosten für:
 
 ###### Art. 24 Alarmierungssystem, Information im Ereignisfall und Notfallradio
 
-- [tab] <sup>1</sup> Der Bund trägt die Kosten für das Alarmierungssystem, die Systeme für die Information im Ereignisfall und das Notfallradio.
-- [tab] <sup>2</sup> Die Betreiberinnen von Stauanlagen tragen die Kosten für den Betrieb und den Unterhalt der dezentralen Komponenten des Wasseralarmsystems. Der Bundesrat regelt die Einzelheiten.
+<sup>1</sup> Der Bund trägt die Kosten für das Alarmierungssystem, die Systeme für die Information im Ereignisfall und das Notfallradio.
+
+<sup>2</sup> Die Betreiberinnen von Stauanlagen tragen die Kosten für den Betrieb und den Unterhalt der dezentralen Komponenten des Wasseralarmsystems. Der Bundesrat regelt die Einzelheiten.
 
 ###### Art. 25 Nationales sicheres Datenverbundsystem, mobiles breitbandiges Sicherheitskommunikationssystem und nationales Lageverbundsystem
 
@@ -1073,32 +1074,29 @@ Die Kantone tragen diejenigen Kosten, die nach Artikel 91 nicht der Bund trägt,
 
 <sup>1</sup>
 
-Das BABS bearbeitet zur Erfüllung seiner Aufgaben im Rahmen der Rekrutierung (Art. 34) und der Kontrollaufgaben (Art. 47) die Personendaten der Schutzdienstpflichtigen im PISA. Es kann dabei folgende besonders schützenswerten Personendaten und Persönlichkeitsprofile bearbeiten:
+Das BABS bearbeitet zur Erfüllung seiner Aufgaben im Rahmen der Rekrutierung (Art. 34) und der Kontrollaufgaben (Art. 47) die Personendaten der Schutzdienstpflichtigen im PISA. Es kann dabei folgende Daten bearbeiten:[^13]
 
 - a. Daten über die Gesundheit;
-- b.
-  Persönlichkeitsprofile:
-  - 1. für Entscheide über die Zuteilung der Grundfunktion,
-  - 2. zur Abklärung des Kaderpotenzials.
+- b.[^14] Personendaten, die es erlauben, die Zuteilung der Grundfunktion oder das Kaderpotenzial abzuklären.
 
 <sup>2</sup>
 
-Es bearbeitet die Personendaten der Kursteilnehmenden zur Durchführung der Ausbildungen im Veranstaltungsadministratorsystem. Es kann dabei folgende besonders schützenswerten Personendaten und Persönlichkeitsprofile bearbeiten:
+Es bearbeitet die Personendaten der Kursteilnehmenden zur Durchführung der Ausbildungen im Veranstaltungsadministratorsystem. Es kann dabei folgende Daten bearbeiten:[^15]
 
 - a. Daten über die Gesundheit;
-- b. Persönlichkeitsprofile zur Beurteilung des Kader- oder Spezialistenpotenzials.
+- b.[^16] Personendaten, die es erlauben, die Eignung für eine Kader- oder Spezialistenfunktion zu beurteilen.
 
 <sup>3</sup> Die Kantone können die Daten der Schutzdienstpflichtigen bearbeiten, soweit dies zur Erfüllung ihrer Aufgaben nach diesem Gesetz notwendig ist. Insbesondere können sie die für die Beurteilung der Fähigkeit einen bevorstehenden Dienst zu leisten notwendigen sanitätsdienstlichen Daten der Schutzdienstpflichtigen bearbeiten.
 
 <sup>4</sup> Die Daten nach Absatz 3 werden nach der Entlassung aus der Schutzdienstpflicht während fünf Jahren aufbewahrt und dann vernichtet.
 
-<sup>5</sup> …[^13]
+<sup>5</sup> …[^17]
 
 ###### Art. 94 Bekanntgabe von Daten
 
 <sup>1</sup> Die kontrollführenden Stellen der Kantone geben dem BABS die Daten über Schutzdienstpflichtige bekannt, die dieses zur Erfüllung der Aufgaben nach diesem Gesetz benötigt.
 
-<sup>2</sup> Sie geben der Militärversicherung die Daten über die schutzdienstpflichtigen Personen bekannt, die diese für die Erfüllung ihrer Aufgaben nach dem MVG[^14] benötigt.
+<sup>2</sup> Sie geben der Militärversicherung die Daten über die schutzdienstpflichtigen Personen bekannt, die diese für die Erfüllung ihrer Aufgaben nach dem MVG[^18] benötigt.
 
 <sup>3</sup> Das BABS kann den für die Ausbildung zuständigen Stellen der Kantone die Beurteilungen des Kader- oder Spezialistenpotenzials der an Ausbildungen des Bundes teilnehmenden Personen zur Verfügung stellen.
 
@@ -1138,7 +1136,7 @@ Die Aufhebung und die Änderung anderer Erlasse sind im Anhang geregelt.
 
 <sup>3</sup> Die Kantone können vorsehen, dass sich für Schutzdienstpflichtige, die bei Inkrafttreten des Gesetzes bereits zwölf Jahre schutzdienstpflichtig waren oder 245 Diensttage geleistet haben, die Schutzdienstpflicht bis zum Ende des Jahres, in dem sie 40 Jahre alt werden, verlängert. Die Verlängerung der Schutzdienstpflicht darf nur vorgesehen werden, wenn sie zur Erhaltung des erforderlichen Bestandes notwendig und der Unterbestand eine Folge der Reduktion der Dienstpflichtdauer nach diesem Gesetz ist. Die Verlängerung der Schutzdienstpflicht ist bis längstens fünf Jahre nach Inkrafttreten dieses Gesetzes möglich.
 
-<sup>4</sup> Die Kantone reichen bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes dem BABS die Bedarfsplanung für die Schutzanlagen nach Artikel 68 ein. Der Bund richtet den jährlichen Pauschalbetrag bis sechs Jahre nach Inkrafttreten nach bisherigem Recht aus (Art. 71 Abs. 3 des Bevölkerungs- und Zivilschutzgesetzes vom 4. Oktober 2002[^15]). In diesen sechs Jahren werden keine Genehmigungen zur Aufhebung von Schutzanlagen nach Artikel 71 erteilt.
+<sup>4</sup> Die Kantone reichen bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes dem BABS die Bedarfsplanung für die Schutzanlagen nach Artikel 68 ein. Der Bund richtet den jährlichen Pauschalbetrag bis sechs Jahre nach Inkrafttreten nach bisherigem Recht aus (Art. 71 Abs. 3 des Bevölkerungs- und Zivilschutzgesetzes vom 4. Oktober 2002[^19]). In diesen sechs Jahren werden keine Genehmigungen zur Aufhebung von Schutzanlagen nach Artikel 71 erteilt.
 
 ###### Art. 100 Referendum und Inkrafttreten
 
@@ -1146,7 +1144,7 @@ Die Aufhebung und die Änderung anderer Erlasse sind im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2021[^16]
+Datum des Inkrafttretens: 1. Januar 2021[^20]
 
 Anhang
 
@@ -1156,13 +1154,13 @@ Anhang
 
 I
 
-Das Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002[^17] wird aufgehoben.
+Das Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002[^21] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^18]
+…[^22]
 
 [^1]: SR 101
 [^2]: BBl 2019 521
@@ -1176,9 +1174,13 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^10]: SR 0.518.521
 [^11]: SR 220
 [^12]: SR 220
-[^13]: Aufgehoben durch Anhang Ziff. 17 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
-[^14]: SR 833.1
-[^15]: AS 2003 4187
-[^16]: BRB vom 11. Nov. 2020
-[^17]: [AS 2003 4187 4327, 2005 2881 Ziff. II Abs. 1 Bst. c, 2006 2197 Anhang Ziff. 47, 2009 6617 Anhang Ziff. 3, 2010 6015 Anhang Ziff. 4, 2011 5891, 2014 3545 Art. 23, 2015 187, 2016 4277 Anhang Ziff. 7, 2018 5343 Anhang Ziff. 7]
-[^18]: Die Änderungen können unter AS 2020 4995 konsultiert werden.
+[^13]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^14]: Fassung gemäss Anhang 2 Ziff. 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^15]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^16]: Fassung gemäss Anhang 2 Ziff. 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^17]: Aufgehoben durch Anhang Ziff. 17 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^18]: SR 833.1
+[^19]: AS 2003 4187
+[^20]: BRB vom 11. Nov. 2020
+[^21]: [AS 2003 4187, 4327; 2005 2881 Ziff. II Abs. 1 Bst. c; 2006 2197 Anhang Ziff. 47; 2009 6617 Anhang Ziff. 3; 2010 6015 Anhang Ziff. 4; 2011 5891; 2014 3545 Art. 23; 2015 187; 2016 4277 Anhang Ziff. 7; 2018 5343 Anhang Ziff. 7]
+[^22]: Die Änderungen können unter AS 2020 4995 konsultiert werden.

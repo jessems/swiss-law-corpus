@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/887"
 title: "Loi fédérale du 20 décembre 2019 sur la protection de la population et sur la protection civile (LPPCi)"
 short: "LPPCi"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-887-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2020-887-20230901-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection de la population <br>et sur la protection ci
 
 (LPPCi)
 
-du 20 décembre 2019 (Etat le 1<sup>er</sup> janvier 2022)
+du 20 décembre 2019 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -169,7 +169,7 @@ Le Laboratoire de Spiez est notamment chargé des tâches suivantes:
 
 <sup>4</sup> Elle gère des organisations d’intervention spécialisées dans des domaines autres que le domaine NBC et soutient les services concernés en cas d’événement en mettant ces organisations à leur disposition.
 
-- [tab] <sup>5</sup> Le Conseil fédéral peut déléguer des compétences législatives à l’OFPP afin d’assurer la disponibilité opérationnelle du matériel acquis par la Confédération.
+<sup>5</sup> Le Conseil fédéral peut déléguer des compétences législatives à l’OFPP afin d’assurer la disponibilité opérationnelle du matériel acquis par la Confédération.
 
 ###### Art. 13 Recherche et développement
 
@@ -1074,32 +1074,29 @@ Les cantons supportent les coûts qui ne sont pas pris en charge par la Conféd�
 
 <sup>1</sup>
 
-Pour accomplir les tâches qui lui incombent dans le cadre du recrutement (art. 34) et des contrôles (art. 47), l’OFPP traite les données des personnes astreintes dans le SIPA. Il peut traiter les données sensibles et les profils de personnalité suivants:
+Pour accomplir les tâches qui lui incombent dans le cadre du recrutement (art. 34) et des contrôles (art. 47), l’OFPP traite les données des personnes astreintes dans le SIPA. Il peut traiter les données suivantes:[^13]
 
 - a. les données sur la santé;
-- b.
-  les profils de personnalité:
-  - 1. permettant de décider de l’affectation à une fonction de base,
-  - 2. permettant de déterminer l’aptitude à assumer une fonction de cadre.
+- b.[^14] les données personnelles qui permettent de déterminer l’affectation à une fonction de base ou le potentiel de cadre.
 
 <sup>2</sup>
 
-Pour organiser les services de formation, l’OFPP traite les données personnelles des participants aux cours dans un système de gestion des cours. À cette fin, il peut traiter les données sensibles et les profils de personnalité suivants:
+Pour organiser les services de formation, l’OFPP traite les données personnelles des participants aux cours dans un système de gestion des cours. Il peut traiter à cette fin les données suivantes:[^15]
 
 - a. les données sur la santé;
-- b. les profils de personnalité permettant de déterminer l’aptitude à assumer une fonction de cadre ou de spécialiste.
+- b.[^16] les données personnelles permettant de déterminer le potentiel de cadre ou de spécialiste.
 
 <sup>3</sup> Les cantons peuvent traiter les données des personnes astreintes dans la mesure où elles sont nécessaires pour accomplir les tâches qui leur incombent en vertu de la présente loi. Ils peuvent notamment traiter les données sanitaires requises pour apprécier l’aptitude à effectuer un service à venir.
 
 <sup>4</sup> Les données visées à l’al. 3 sont conservées durant cinq ans à compter de la libération de l’obligation de servir, puis détruites.
 
-<sup>5</sup> …[^13]
+<sup>5</sup> …[^17]
 
 ###### Art. 94 Communication
 
 <sup>1</sup> Les services cantonaux chargés des contrôles communiquent à l’OFPP les données concernant les personnes astreintes qui lui sont nécessaires pour accomplir les tâches qui lui incombent en vertu de la présente loi.
 
-<sup>2</sup> Ils communiquent à l’assurance militaire les données concernant les personnes astreintes qui lui sont nécessaires pour accomplir les tâches qui lui incombent en vertu de la LAM[^14].
+<sup>2</sup> Ils communiquent à l’assurance militaire les données concernant les personnes astreintes qui lui sont nécessaires pour accomplir les tâches qui lui incombent en vertu de la LAM[^18].
 
 <sup>3</sup> L’OFPP peut mettre à la disposition des organes cantonaux responsables de l’instruction les évaluations de l’aptitude des participants à des services d’instruction organisés par la Confédération à assumer des fonctions de cadre ou de spécialiste.
 
@@ -1139,7 +1136,7 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 <sup>3</sup> Les cantons peuvent prévoir que, pour les personnes qui ont déjà été astreintes au service obligatoire pendant 12 ans ou qui ont déjà accompli 245 jours de service à l’entrée en vigueur de la présente loi, l’obligation de servir soit prolongée jusqu’à la fin de l’année au cours de laquelle ces personnes atteignent l’âge de 40 ans. Cette prolongation ne peut être prévue que si elle est indispensable au maintien des effectifs nécessaires et que le sous-effectif résulte de la réduction de la durée du service prévue par la présente loi. Elle est possible pendant cinq ans à compter de l’entrée en vigueur de la présente loi.
 
-<sup>4</sup> Les cantons envoient à l’OFPP la planification des besoins en matière de constructions protégées visée à l’art. 68 cinq ans au plus tard à compter de l’entrée en vigueur de la présente loi. La Confédération verse le montant forfaitaire annuel au sens de l’art. 71, al. 3, de l’ancien droit[^15] pendant six ans au plus à compter de l’entrée en vigueur de la présente loi. Aucune approbation n’est accordée pour la désaffectation des constructions protégées au sens de l’art. 71 durant cette période.
+<sup>4</sup> Les cantons envoient à l’OFPP la planification des besoins en matière de constructions protégées visée à l’art. 68 cinq ans au plus tard à compter de l’entrée en vigueur de la présente loi. La Confédération verse le montant forfaitaire annuel au sens de l’art. 71, al. 3, de l’ancien droit[^19] pendant six ans au plus à compter de l’entrée en vigueur de la présente loi. Aucune approbation n’est accordée pour la désaffectation des constructions protégées au sens de l’art. 71 durant cette période.
 
 ###### Art. 100 Référendum et entrée en vigueur
 
@@ -1147,7 +1144,7 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2021[^16]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2021[^20]
 
 Annexe
 
@@ -1157,13 +1154,13 @@ Annexe
 
 I
 
-La loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^17] est abrogée.
+La loi fédérale du 4 octobre 2002 sur la protection de la population et sur la protection civile[^21] est abrogée.
 
 II
 
-## Les actes ci-après sont modifiés comme suit:
+Les actes ci-après sont modifiés comme suit:
 
-...[^18]
+…[^22]
 
 [^1]: RS 101
 [^2]: FF 2019 515
@@ -1177,9 +1174,13 @@ II
 [^10]: RS 0.518.521
 [^11]: RS 220
 [^12]: RS 220
-[^13]: Abrogé par l’annexe ch. 17 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^14]: RS 833.1
-[^15]: RO 2003 4187
-[^16]: ACF du 11 nov. 2020
-[^17]: [RO 2003 4187 4327, 2005 2881 ch. II al. 1 let. c, 2006 2197 annexe ch. 47, 2009 6617 annexe ch. 3, 2010 6015 annexe ch. 4, 2011 5891, 2012 335, 2014 3545 art. 23, 2015 187, 2016 4277 annexe ch. 7, 2018 5343 annexe ch. 7]
-[^18]: Les mod. peuvent être consultées au RO 2020 4995.
+[^13]: Nouvelle teneur de la phrase selon l’annexe 2 ch. 3 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^14]: Nouvelle teneur selon l’annexe 2 ch. 3 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^15]: Nouvelle teneur de la phrase selon l’annexe 2 ch. 3 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^16]: Nouvelle teneur selon l’annexe 2 ch. 3 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^17]: Abrogé par l’annexe ch. 17 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^18]: RS 833.1
+[^19]: RO 2003 4187
+[^20]: ACF du 11 nov. 2020
+[^21]: [RO 2003 4187 4327, 2005 2881 ch. II al. 1 let. c, 2006 2197 annexe ch. 47, 2009 6617 annexe ch. 3, 2010 6015 annexe ch. 4, 2011 5891, 2012 335, 2014 3545 art. 23, 2015 187, 2016 4277 annexe ch. 7, 2018 5343 annexe ch. 7]
+[^22]: Les mod. peuvent être consultées au RO 2020 4995.

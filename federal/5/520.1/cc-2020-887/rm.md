@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/887"
 title: "Lescha federala dals 20 da december 2019 davart la protecziun da la populaziun e davart la protecziun civila (LPPCi)"
 short: "LPPCi"
 lang: "rm"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-2020-887-20220101-rm-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-2020-887-20230901-rm-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart la protecziun da la populaziun e davart la protecziun 
 
 (LPPCi)
 
-dals 20 da december 2019 (versiun dal 1. da schaner 2022)
+dals 20 da december 2019 (versiun dal 1. da settember 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -335,8 +335,9 @@ Ils chantuns surpiglian ils custs per:
 
 ###### Art. 24 Sistem d’alarm, infurmaziun en cas d’eveniments e radio per cas d’urgenza
 
-- [tab] <sup>1</sup> La Confederaziun surpiglia ils custs per il sistem d’alarm, per ils sistems d’infurmaziun en cas d’eveniments sco er per il radio per cas d’urgenza.
-- [tab] <sup>2</sup> Ils gestiunaris d’implants d’accumulaziun surpiglian ils custs per tegnair en funcziun e per garantir il mantegniment da las cumponentas decentralas dal sistem d’alarm d’aua. Il Cussegl federal regla ils detagls.
+<sup>1</sup> La Confederaziun surpiglia ils custs per il sistem d’alarm, per ils sistems d’infurmaziun en cas d’eveniments sco er per il radio per cas d’urgenza.
+
+<sup>2</sup> Ils gestiunaris d’implants d’accumulaziun surpiglian ils custs per tegnair en funcziun e per garantir il mantegniment da las cumponentas decentralas dal sistem d’alarm d’aua. Il Cussegl federal regla ils detagls.
 
 ###### Art. 25 Sistem naziunal per in barat da datas segir, sistem da communicaziun mobil segir a bindel lad e sistem naziunal per analisas da la situaziun coordinadas
 
@@ -1075,32 +1076,29 @@ Ils chantuns surpiglian ils custs che la Confederaziun na surpiglia betg tenor l
 
 <sup>1</sup>
 
-Per ademplir sias incumbensas en il rom da la recrutaziun (art. 34) e da las incumbensas da controlla (art. 47) elavura il UFPP las datas persunalas da las persunas obligadas da far servetsch da protecziun civila en il PISA. En quest connex po el elavurar las suandantas datas persunalas spezialmain sensiblas ed ils suandants profils da la persunalitad:
+Per ademplir sias incumbensas en il rom da la recrutaziun (art. 34) e da las incumbensas da controlla (art. 47) elavura il UFPP las datas persunalas da las persunas obligadas da far servetsch da protecziun civila en il PISA. En quest connex po el elavurar las suandantas datas:[^13]
 
 - a. datas davart la sanadad;
-- b.
-  profils da la persunalitad:
-  - 1. per decider davart l’attribuziun da la funcziun da basa,
-  - 2. per sclerir il potenzial per funcziuns da cader.
+- b.[^14] datas persunalas che permettan da sclerir l’attribuziun da la funcziun da basa u il potenzial per ina funcziun da cader.
 
 <sup>2</sup>
 
-Per organisar las instrucziuns elavura il UFPP las datas persunalas dals participants dals curs en il sistem da gestiun d’occurrenzas. En quest connex po el elavurar las suandantas datas persunalas spezialmain sensiblas ed ils suandants profils da la persunalitad:
+Per organisar las instrucziuns elavura il UFPP las datas persunalas dals participants dals curs en il sistem da gestiun d’occurrenzas. En quest connex po el elavurar las suandantas datas:[^15]
 
 - a. datas davart la sanadad;
-- b. profils da la persunalitad per giuditgar il potenzial per funcziuns da cader u da spezialists.
+- b.[^16] datas persunalas che permettan da giuditgar la qualificaziun per ina funcziun da cader u da spezialist.
 
 <sup>3</sup> Ils chantuns pon elavurar las datas da las persunas obligadas da far servetsch da protecziun civila, uschenavant che quai è necessari per ademplir lur incumbensas tenor questa lescha. En spezial pon els elavurar las datas da la sanadad da las persunas obligadas da far servetsch da protecziun civila ch’èn necessarias per giuditgar l’abilitad per in servetsch vegnint.
 
 <sup>4</sup> Las datas tenor l’alinea 3 vegnan tegnidas en salv durant 5 onns suenter la relaschada da l’obligaziun da far servetsch da protecziun civila e vegnan lura destruidas.
 
-<sup>5</sup> …[^13]
+<sup>5</sup> …[^17]
 
 ###### Art. 94 Communicaziun da datas
 
 <sup>1</sup> Ils posts chantunals ch’èn cumpetents per las controllas communitgeschan al UFPP las datas davart las persunas obligadas da far servetsch da protecziun civila che quel dovra per ademplir las incumbensas tenor questa lescha.
 
-<sup>2</sup> Els communitgeschan a l’assicuranza militara las datas davart las persunas obligadas da far servetsch da protecziun civila che quella dovra per ademplir sias incumbensas tenor la LAM[^14].
+<sup>2</sup> Els communitgeschan a l’assicuranza militara las datas davart las persunas obligadas da far servetsch da protecziun civila che quella dovra per ademplir sias incumbensas tenor la LAM[^18].
 
 <sup>3</sup> Als posts chantunals ch’èn cumpetents per l’instrucziun po il UFPP metter a disposiziun ils giudicaments dal potenzial per funcziuns da cader u da spezialists da las persunas ch’èn sa participadas las instrucziuns da la Confederaziun.
 
@@ -1140,7 +1138,7 @@ L’aboliziun e la midada d’auters decrets èn regladas en l’agiunta.
 
 <sup>3</sup> Per persunas ch’èn gia stadas obligadas durant 12 onns da far servetsch da protecziun civila u che han gia fatg 245 dis da servetsch il mument che questa lescha entra en vigur, pon ils chantuns prevair che l’obligaziun da far servetsch da protecziun civila vegnia prolungada fin la fin da l’onn ch’ellas cumpleneschan 40 onns. L’obligaziun da far servetsch da protecziun civila dastga vegnir prolungada mo, sch’ella è indispensabla per mantegnair l’effectiv necessari da la protecziun civila e sche l’effectiv insuffizient è ina consequenza da la reducziun da la durada da l’obligaziun da far servetsch da protecziun civila tenor questa lescha. La prolungaziun da l’obligaziun da far servetsch da protecziun civila è pussaivla fin maximalmain 5 onns suenter l’entrada en vigur da questa lescha.
 
-<sup>4</sup> Ils chantuns inoltreschan al UFPP la planisaziun dal basegn per ils stabiliments da protecziun tenor l’artitgel 68 fin il pli tard 5 onns suenter l’entrada en vigur da questa lescha. Fin 6 onns suenter l’entrada en vigur da questa lescha paja la Confederaziun la pauschala annuala tenor il dretg vertent (art. 71 al. 3 da la Lescha federala dals 4 d’october 2002[^15] davart la protecziun da la populaziun e la protecziun civila). Durant quests 6 onns na vegnan concedidas naginas approvaziuns per abolir stabiliments da protecziun tenor l’artitgel 71.
+<sup>4</sup> Ils chantuns inoltreschan al UFPP la planisaziun dal basegn per ils stabiliments da protecziun tenor l’artitgel 68 fin il pli tard 5 onns suenter l’entrada en vigur da questa lescha. Fin 6 onns suenter l’entrada en vigur da questa lescha paja la Confederaziun la pauschala annuala tenor il dretg vertent (art. 71 al. 3 da la Lescha federala dals 4 d’october 2002[^19] davart la protecziun da la populaziun e la protecziun civila). Durant quests 6 onns na vegnan concedidas naginas approvaziuns per abolir stabiliments da protecziun tenor l’artitgel 71.
 
 ###### Art. 100 Referendum ed entrada en vigur
 
@@ -1148,7 +1146,7 @@ L’aboliziun e la midada d’auters decrets èn regladas en l’agiunta.
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2021[^16]
+Data da l’entrada en vigur: 1. da schaner 2021[^20]
 
 Agiunta
 
@@ -1158,13 +1156,13 @@ Agiunta
 
 I
 
-La Lescha federala dals 4 d’october 2002[^17] davart la protecziun da la populaziun e davart la protecziun civila vegn abolida.
+La Lescha federala dals 4 d’october 2002[^21] davart la protecziun da la populaziun e davart la protecziun civila vegn abolida.
 
 II
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-...[^18]
+...[^22]
 
 [^1]: SR 101
 [^2]: BBl 2019 521
@@ -1178,9 +1176,13 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^10]: SR 0.518.521
 [^11]: SR 220
 [^12]: SR 220
-[^13]: Abolì tras la cifra 17 da l’agiunta da la LF dals 18 da dec. 2020 (Diever sistematic dal numer da la AVS tras las autoritads), cun effect dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
-[^14]: SR 833.1
-[^15]: AS 2003 4187
-[^16]: COCF dals 11 da nov. 2020
-[^17]: [AS 2003 4187, 4327; 2005 2881 cifra II al. 1 lit. c; 2006 2197 agiunta cifra 47; 2009 6617 agiunta cifra 3; 2010 6015 agiunta cifra 4; 2011 5891; 2014 3545 art. 23; 2015 187; 2016 4277 agiunta cifra 7; 2018 5343 agiunta cifra 7]
-[^18]: Las midadas pon vegnir consultadas en la AS 2020 4995.
+[^13]: Versiun da la segunda frasa tenor la cifra 3 da l’agiunta 2 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^14]: Versiun tenor la cifra 3 da l’agiunta 2 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^15]: Versiun da la segunda frasa tenor la cifra 3 da l’agiunta 2 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^16]: Versiun tenor la cifra 3 da l’agiunta 2 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^17]: Abolì tras la cifra 17 da l’agiunta da la LF dals 18 da dec. 2020 (Diever sistematic dal numer da la AVS tras las autoritads), cun effect dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
+[^18]: SR 833.1
+[^19]: AS 2003 4187
+[^20]: COCF dals 11 da nov. 2020
+[^21]: [AS 2003 4187, 4327; 2005 2881 cifra II al. 1 lit. c; 2006 2197 agiunta cifra 47; 2009 6617 agiunta cifra 3; 2010 6015 agiunta cifra 4; 2011 5891; 2014 3545 art. 23; 2015 187; 2016 4277 agiunta cifra 7; 2018 5343 agiunta cifra 7]
+[^22]: Las midadas pon vegnir consultadas en la AS 2020 4995.
