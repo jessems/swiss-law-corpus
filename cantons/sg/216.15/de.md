@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.15"
 title: "Statut der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.15/versions/3069/show_as_json"
+version: "2023-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.15/versions/3585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15231"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Statut<br>der Pädagogischen Hochschule St.Gallen\*
 
-vom 16.08.2007 (Stand 01.09.2021)
+vom 16.08.2007 (Stand 01.09.2023)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 
@@ -33,7 +33,7 @@ als Statut:[^2]
 
 <sup>1</sup> …\*
 
-<sup>2</sup> Die Bezeichnung der Hochschule in deutscher Sprache lautet: «Pädagogische Hochschule St.Gallen» (PHSG).\*
+<sup>2</sup> Die Bezeichnung der Hochschule lautet in deutscher Sprache: «Pädagogische Hochschule St.Gallen» (PHSG) und in englischer Sprache «St.Gallen University of Teacher Education».\*
 
 ###### Art. 3 Organe
 
@@ -44,17 +44,17 @@ als Statut:[^2]
   -  Rektorat;
   -  Rektorin oder Rektor;
   -  Prorektorinnen und Prorektoren;
-  -  Studienbereichsleitungen;
+  -  …
   -  Konvent;
   -  Rekurskommission;
   -  Disziplinarkommission;
-- c) Verwaltungsdirektion;
-- d) Dozentenschaft;
-- e) Mittelbau;
+- c)\* Verwaltungsdirektorin oder Verwaltungsdirektor;
+- d)\* …
+- e)\* …
 - f) Studentenschaft;
 - g) Finanzkontrolle.
 
-<sup>2</sup> Die Amtsdauer der Akademischen Organe beträgt vier Jahre. Sie beginnt am 1. September. Abweichende Regelungen sind vorbehalten.\*
+<sup>2</sup> Die Amtsdauer der Akademischen Organe beträgt vier Jahre. Sie beginnt am 1. August. Abweichende Regelungen sind vorbehalten.\*
 
 <sup>3</sup> Das Verfahren in den Organen der Hochschule richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^4], soweit dieser Erlass keine abweichenden Bestimmungen enthält.
 
@@ -69,21 +69,15 @@ als Statut:[^2]
 - e)\* Forschung und Entwicklung;
 - f)\* Weiterbildung und Dienstleistungen.
 
-###### Art. 5 Studienbereiche
+###### Art. 5\* …
 
-<sup>1</sup> Die Hochschule führt organisatorisch mehrere Studienbereiche, die dem Prorektorat Ausbildung unterstellt sind.\*
+###### Art. 6 Institute, Zentren und Fachstellen\*
 
-<sup>2</sup> Zweck der Studienbereiche ist es, einen die Zielstufen übergreifenden fachlichen Austausch unter den Dozierenden zu fördern sowie die wissenschaftlichen Fachdisziplinen zu vertreten und weiterzuentwickeln.
+<sup>1</sup> Der Hochschule können Institute, Zentren und Fachstellen ohne eigene Rechtspersönlichkeit angegliedert sein.\*
 
-<sup>3</sup> Die Einrichtung und Benennung der Studienbereiche werden vom Rektorat vorgenommen und dem Hochschulrat zur Kenntnis gebracht.
+<sup>2</sup> …\*
 
-###### Art. 6 Institute\*
-
-<sup>1</sup> Der Hochschule können Institute ohne eigene Rechtspersönlichkeit angegliedert sein.
-
-<sup>2</sup> Die Institute sind dem Prorektorat Forschung und Entwicklung oder dem Prorektorat Weiterbildung und Dienstleistungen unterstellt.\*
-
-<sup>3</sup> Eine vom Hochschulrat erlassene Satzung regelt Zweck, Aufgaben und Organisation der Institute.
+<sup>3</sup> Eine vom Hochschulrat erlassene Satzung regelt Zweck, Aufgaben und Organisation der Institute, Zentren und Fachstellen.\*
 
 ###### Art. 7 Wissenschaftlicher Beirat\*
 
@@ -99,9 +93,9 @@ als Statut:[^2]
 
 ###### Art. 9 Grundsatz
 
-<sup>1</sup> Die Aufgaben der Hochschule sind im Gesetz sowie im allgemeinen und besonderen Leistungsauftrag bestimmt.[^5]
+<sup>1</sup> Die Aufgaben der Hochschule sind im Gesetz sowie im Leistungsauftrag bestimmt.\*
 
-###### Art. 10 Lehre
+###### Art. 10 Ausbildung\*
 
 <sup>1</sup> Die Hochschule bietet Studiengänge gemäss Studienordnung an.\*
 
@@ -124,27 +118,30 @@ als Statut:[^2]
 
 ###### Art. 12 Forschung und Entwicklung
 
-<sup>1</sup> Die Hochschule betreibt anwendungsorientierte Forschung, Entwicklung und Evaluation.
+<sup>1</sup> Die Hochschule betreibt anwendungsorientierte Forschung und Entwicklung.\*
 
-<sup>2</sup> Die Leitung des zuständigen Prorektorats erstellt ein Forschungsprogramm, in dem die Forschungsschwerpunkte festgehalten werden.
+<sup>2</sup> Die Leiterin oder der Leiter des zuständigen Prorektorats erstellt ein Forschungsprogramm, in dem die Forschungsschwerpunkte festgehalten werden.\*
 
 ###### Art. 13 Dienstleistungen
 
-<sup>1</sup> Die Hochschule bietet in Lehre, Weiterbildung, Forschung, Entwicklung und Evaluation Dienstleistungen für Dritte an. Diese sind grundsätzlich kostendeckend zu erbringen.
+<sup>1</sup> Die Hochschule bietet Dienstleistungen für Dritte an. Diese sind grundsätzlich kostendeckend zu erbringen.\*
 
 ###### Art. 14 Öffentliche Lehrveranstaltungen
 
 <sup>1</sup> Die Hochschule kann für die Öffentlichkeit wissenschaftliche, kulturelle oder sportliche Veranstaltungen durchführen.
 
-###### Art. 15 Qualitätskontrolle und Evaluation, Qualitätsmanagement
+###### Art. 15 Qualitätsmanagement\*
 
-<sup>1</sup> Das Qualitätsmanagement umfasst die Qualitätsentwicklung und -sicherung mittels Selbstevaluation und externer Fremdevaluation, in die alle Mitarbeitenden einbezogen sind. Die Erfüllung der Aufgaben wird im Rahmen der Qualitätssicherung periodisch evaluiert. Die Ergebnisse dienen als Basis für das jährliche Mitarbeitergespräch und für Massnahmen zur Sicherung und Optimierung der Qualität.
+<sup>1</sup> Die Hochschule verfügt über:\*
 
-<sup>2</sup> Innerhalb der Verwaltungsdirektion wird das Qualitätsmanagement grundsätzlich mit den zur Verfügung stehenden Prozessen und Instrumenten der Staatsverwaltung umgesetzt.
+- a)\* eine Qualitätssicherungsstrategie;
+- b)\* ein Qualitätssicherungssystem, das der Implementierung der Qualitätssicherungsstrategie dient und eine systematische Qualitätssicherung und -entwicklung gewährleistet.
 
-<sup>3</sup> Bei Meinungsverschiedenheiten entscheidet die Rektorin oder der Rektor nach Rücksprache mit den Betroffenen und der vorgesetzten Person.
+<sup>2</sup> …\*
 
-<sup>4</sup> Der Hochschulrat kann periodisch die Leistungen überprüfen.
+<sup>3</sup> …\*
+
+<sup>4</sup> Der Hochschulrat erlässt die Qualitätssicherungsstrategie.\*
 
 # (3.) III. Angehörige der Hochschule
 
@@ -155,21 +152,28 @@ als Statut:[^2]
 <sup>1</sup> Angehörige der Hochschule sind:
 
 - a) Mitglieder des Hochschulrates;
-- b) Mitglieder des Rektorats;
-- c) Dozierende;
-- d)\* wissenschaftliche Mitarbeitende und Assistierende;
+- b)\* …
+- b<sup>bis</sup>)\* Mitarbeitende der Hochschule;
+- c)\* …
+- d)\* …
 - e) immatrikulierte Studierende;
 - f) weitere Teilnehmende an Lehr- und Weiterbildungsveranstaltungen;
-- g) Mitarbeitende der Hochschulverwaltung;
-- h) Sekretariatsmitarbeitende;
-- i) weiteres Personal;
+- g)\* …
+- h)\* …
+- i)\* …
 - j) Praktikumslehrpersonen.
+
+<sup>2</sup> Die Mitarbeitenden der Hochschule setzen sich zusammen aus:\*
+
+- a) dem akademischen Personal, bestehend aus den Professorinnen und Professoren, Dozierenden, Lehrbeauftragten, Mitarbeitenden Third Space, Specialists sowie wissenschaftlichen Mitarbeitenden;
+- b) dem Personal der Hochschulverwaltung und Administration;
+- c) den wissenschaftlichen Assistierenden, Praxislehrpersonen sowie studentischen Mitarbeitenden.
 
 ## (3.2.) B. Rechte und Pflichten
 
 ###### Art. 17 Grundsatz
 
-<sup>1</sup> Rechte und Pflichten der Angehörigen der Hochschule ergeben sich aus dem Gesetz[^6] und den darauf basierenden Erlassen.
+<sup>1</sup> Rechte und Pflichten der Angehörigen der Hochschule ergeben sich aus dem Gesetz[^5] und den darauf basierenden Erlassen.
 
 ###### Art. 18 Leitbild
 
@@ -177,25 +181,25 @@ als Statut:[^2]
 
 <sup>2</sup> Die Freiheit der Lehre und Forschung ist im Rahmen des Leistungsauftrags gewährleistet.
 
-###### Art. 19 Diversität und Chancengleichheit\*
+###### Art. 19 Diversität sowie Chancengleichheit und -gerechtigkeit\*
 
-<sup>1</sup> Die Hochschule anerkennt und wertschätzt die Diversität ihrer Angehörigen und fördert deren Chancengleichheit.\*
+<sup>1</sup> Die Hochschule anerkennt und wertschätzt die Diversität ihrer Angehörigen, fördert die Chancengleichheit und setzt sich für ein diskriminierungsfreies Umfeld ein.\*
 
-<sup>2</sup> Sie setzt sich insbesondere für die Gleichstellung von Mann und Frau ein und strebt eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und Gremien an.\*
+<sup>2</sup> Sie setzt sich insbesondere für eine diversitätsgerechte Vertretung ihrer Angehörigen in allen Funktionen und Gremien ein.\*
 
 ###### Art. 20 Mitwirkungsrecht
 
-<sup>1</sup> Angehörige nach Art. 16 Bst. c bis e haben ein Recht auf Mitwirkung bei der Organisation der Hochschule und bei der Gestaltung des Lehrbetriebs.
+<sup>1</sup> Angehörige nach Art. 16 Abs. 1 Bst. b<sup>bis</sup> sowie Bst. e dieses Erlasses haben ein Recht auf Mitwirkung bei der Organisation der Hochschule. Angehörige nach Art. 16 Abs. 2 Bst. a und c sowie nach Art. 16 Abs. 1 Bst. e dieses Erlasses haben ein Recht auf Mitwirkung bei der Gestaltung des Lehrbetriebs.\*
 
 ###### Art. 21 Informationsrecht
 
 <sup>1</sup> Angehörige der Hochschule haben das Recht, über die Tätigkeit der Hochschule und ihrer Organe informiert zu werden.
 
-<sup>2</sup> Der Rektor entscheidet über die Art der Kenntnisgabe und die zu verwendenden Kommunikationsmittel.
+<sup>2</sup> Die Rektorin oder der Rektor entscheidet über die Art der Kenntnisgabe und die zu verwendenden Kommunikationsmittel.\*
 
 ###### Art. 22 Vereinigungsrecht
 
-<sup>1</sup> Vereinigungen von Hochschulangehörigen, die mit Namen oder Zweck auf die Hochschule Bezug nehmen, bedürfen der Zustimmung des Rektors.
+<sup>1</sup> Vereinigungen von Hochschulangehörigen, die mit Namen oder Zweck auf die Hochschule Bezug nehmen, bedürfen der Zustimmung der Rektorin oder des Rektors.\*
 
 <sup>2</sup> Statuten und Vorstand werden dem Rektorat bekannt gegeben.
 
@@ -207,7 +211,7 @@ als Statut:[^2]
 
 ###### Art. 23a\* Verzicht auf Rechte an Erfindungen und urheberrechtlich geschützten Werken
 
-<sup>1</sup> Soweit dieser Artikel nichts anderes bestimmt, richtet sich der Verzicht auf die Rechte an Erfindungen und an urheberrechtlich geschützten Werken nach Art. 70 des Personalgesetzes vom 25. Januar 2011[^7].
+<sup>1</sup> Soweit dieser Artikel nichts anderes bestimmt, richtet sich der Verzicht auf die Rechte an Erfindungen und an urheberrechtlich geschützten Werken nach Art. 70 des Personalgesetzes vom 25. Januar 2011[^6].
 
 <sup>2</sup> Die Mitarbeiterin oder der Mitarbeiter behält den Anspruch, als Erfinderin oder Erfinder oder Urheberin oder Urheber genannt zu werden.
 
@@ -219,9 +223,11 @@ als Statut:[^2]
 
 <sup>1</sup> Verstösse von Teilnehmenden an Lehrveranstaltungen gegen Disziplinarvorschriften werden in einem Verfahren vor der Disziplinarkommission geahndet.
 
-###### Art. 25 Titel der Dozierenden
+###### Art. 25 Titel einer Professorin oder eines Professors\*
 
-<sup>1</sup> Hauptamtliche Dozierende erhalten den Titel «Professorin» bzw. «Professor» mit der Wahl.
+<sup>1</sup> …\*
+
+<sup>1<sup>bis</sup></sup> Der Hochschulrat regelt die Anforderungen für die Führung des Titels einer Professorin oder eines Professors. Er verleiht den Titel auf Antrag der Rektorin oder des Rektors.\*
 
 <sup>2</sup> Titel können durch den Hochschulrat aberkannt werden, wenn die Inhaberin oder der Inhaber des Titels Interessen oder Ansehen der Hochschule in schwerwiegender Weise gefährdet.
 
@@ -236,7 +242,7 @@ als Statut:[^2]
 <sup>1</sup> Teilnehmende an Lehrveranstaltungen sind:
 
 - a) immatrikulierte Studierende;
-- b) Gasthörerinnen und Gasthörer;
+- b)\* Gasthörerinnen und Gasthörer sowie Absolvierende von Ausgleichsmassnahmen;
 - c) Teilnehmende an Weiterbildungsveranstaltungen;
 - d) Besucherinnen und Besucher öffentlicher Lehrveranstaltungen.
 
@@ -257,7 +263,8 @@ als Statut:[^2]
 - a)\* den Austritt aus der Hochschule schriftlich erklären;
 - b) die Hochschule nach den Prüfungsreglementen verlassen müssen;
 - c) disziplinarisch vom Studienbetrieb ausgeschlossen werden;
-- d) dem Studium nicht mehr nachgehen.
+- d)\* dem Studium nicht mehr nachgehen;
+- e)\* den finanziellen Verpflichtungen nicht nachkommen.
 
 <sup>2</sup> Das Rektorat erlässt Vollzugsbestimmungen. Die Rektorin oder der Rektor entscheidet im Einzelfall.
 
@@ -267,25 +274,33 @@ als Statut:[^2]
 
 <sup>2</sup> Das zuständige Prorektorat kann die Zulassung zu Übungen, Seminaren und Praktika weitergehend regeln.
 
-###### Art. 30 Prüfungen
+###### Art. 30 Leistungsüberprüfungen\*
 
-<sup>1</sup> Prüfungen an der Hochschule kann absolvieren, wer immatrikuliert ist.\*
+<sup>1</sup> Leistungsüberprüfungen an der Hochschule kann absolvieren, wer immatrikuliert ist.\*
 
-<sup>2</sup> Ergebnisse der Aufnahme- und Zwischenprüfung werden von den die Prüfung durchführenden Dozierenden festgesetzt, von der Prüfungskonferenz erwahrt und vom zuständigen Prorektorat eröffnet.\*
+<sup>2</sup> Ergebnisse der Aufnahmeprüfungen sowie der Leistungsüberprüfungen werden von den für die Prüfung verantwortlichen Personen festgesetzt und von ihnen oder dem zuständigen Prorektorat eröffnet.\*
 
-<sup>3</sup> Disziplinarische Entscheide an schriftlichen Prüfungen trifft das zuständige Prorektorat, an mündlichen Prüfungen die durchführenden Dozierenden.\*
+<sup>3</sup> Disziplinarische Entscheide an schriftlichen Prüfungen trifft das zuständige Prorektorat, an mündlichen Prüfungen die für die Prüfung verantwortlichen Personen.\*
 
 <sup>4</sup> Die Studienordnung regelt die Einzelheiten.
 
 ###### Art. 31\* …
 
-### (3.3.3.) 3. Gasthörerinnen und Gasthörer
+### (3.3.3.) 3. Gasthörerinnen und Gasthörer sowie Absolvierende von Ausgleichsmassnahmen\*
 
-###### Art. 32 Grundsatz
+###### Art. 32 Gasthörerinnen und Gasthörer\*
 
 <sup>1</sup> Das zuständige Prorektorat kann nicht immatrikulierte Personen zu einzelnen nicht-öffentlichen Lehrveranstaltungen als Gasthörerinnen und Gasthörer zulassen.
 
-<sup>2</sup> Gasthörerinnen und Gasthörer können keine Prüfungen ablegen.
+<sup>2</sup> …\*
+
+###### Art. 32a\* Absolvierende von Ausgleichsmassnahmen
+
+<sup>1</sup> Als Absolvierende oder Absolvierender von Ausgleichsmassnahmen gilt, wer für die Anerkennung eines Diploms oder zur Festlegung der Gleichwertigkeit eines Diploms bestimmte Studienleistungen zu erbringen hat.
+
+###### Art. 32b\* Leistungsüberprüfungen
+
+<sup>1</sup> Soweit Gasthörerinnen und Gasthörer oder Absolvierende von Ausgleichsmassnahmen an Leistungsüberprüfungen teilnehmen, wird Art. 30 dieses Erlasses sachgemäss angewendet.
 
 ### (3.3.4.) 4. Teilnehmende an Weiterbildungsveranstaltungen
 
@@ -305,7 +320,7 @@ als Statut:[^2]
 
 ###### Art. 35 Grundsatz
 
-<sup>1</sup> Zusammensetzung und Aufgaben ergeben sich aus dem Gesetz.[^8]
+<sup>1</sup> Zusammensetzung und Aufgaben ergeben sich aus dem Gesetz.[^7]
 
 ## (4.2.) B. Akademische Organe
 
@@ -325,18 +340,21 @@ als Statut:[^2]
 
 ### (4.2.1.) 1. Rektorat
 
-###### Art. 39 Zusammensetzung und Einberufung des Rektorats\*
+###### Art. 39 Zusammensetzung, Leitung, Einberufung und Entscheidungsfindung des Rektorats[^8]\*
 
 <sup>1</sup> Dem Rektorat gehören an:
 
 - a) Rektorin oder Rektor;
 - b) Prorektorinnen und Prorektoren;
 - c) Verwaltungsdirektorin oder Verwaltungsdirektor;
-- d)\* zwei vom Konvent gewählte Vertreterinnen oder Vertreter.
+- d)\* eine Vertreterin oder ein Vertreter aus der Gruppe der Professorinnen und Professoren sowie der Dozierenden mit Schwerpunkt;
+- e)\* eine Vertreterin oder ein Vertreter aus der Gruppe der Dozierenden Stufe 2, Lehrbeauftragten, Mitarbeitenden Third Space, Specialists, wissenschaftlichen Mitarbeitenden sowie wissenschaftlichen Assistierenden;
+- f)\* eine Vertreterin oder ein Vertreter aus der Gruppe der Mitarbeitenden der Hochschulverwaltung und Administration;
+- g)\* eine Vertreterin oder ein Vertreter der immatrikulierten Studierenden.
 
-<sup>2</sup> Das Rektorat wird von der Rektorin oder vom Rektor geleitet. Die Rektorin oder der Rektor bestimmt die eigene Stellvertretung aus dem Kreis des Rektorats.
+<sup>2</sup> Das Rektorat wird von der Rektorin oder vom Rektor geleitet. Die Rektorin oder der Rektor bestimmt die eigene Stellvertretung aus dem Kreis der Prorektorinnen und Prorektoren.\*
 
-<sup>3</sup> Das Rektorat wird von der Rektorin oder vom Rektor oder auf Verlangen von wenigstens drei Mitgliedern des Rektorats einberufen. Die Rektorin oder der Rektor kann weitere Angehörige der Hochschule zu den Rektoratssitzungen beiziehen.\*
+<sup>3</sup> Das Rektorat wird von der Rektorin oder vom Rektor oder auf Verlangen von wenigstens vier Mitgliedern des Rektorats einberufen. Die Rektorin oder der Rektor kann weitere Angehörige der Hochschule beratend zu den Rektoratssitzungen beiziehen.\*
 
 <sup>4</sup> Das Rektorat strebt Einvernehmen bei der Entscheidfindung an. Wird dies nicht erreicht, entscheidet die Rektorin oder der Rektor.\*
 
@@ -344,19 +362,24 @@ als Statut:[^2]
 
 <sup>1</sup> Dem Rektorat obliegen insbesondere:
 
-- a) Umsetzung des allgemeinen und besonderen Leistungsauftrags;
+- a)\* Umsetzung des Leistungsauftrags;
 - b) strategische Planung für die Hochschule;
-- c) Koordination von Lehr- und Weiterbildungsveranstaltungen, Forschungs- und Entwicklungsprojekten sowie Dienstleistungen;
-- d) Koordination der individuellen Leistungsaufträge der Dozierenden und weiterer Angehöriger der Hochschule;
-- e) Koordination und Sicherstellung der internen und externen Kommunikation;
-- f) Koordination der Vertretung der Hochschule bei externen Veranstaltungen und Kongressen;
+- b<sup>bis</sup>)\* Verabschiedung der Leistungsvereinbarungen mit den Instituten, Zentren und Studiengängen;
+- b<sup>ter</sup>)\* Verabschiedung der Personalstrategie;
+- b<sup>quater</sup>)\* Wahl von Bereichs-, Fach-, Themen- und Fachstellenleitungen der Institute und Zentren;
+- b<sup>quinquies</sup>)\* Wahl der Mitarbeitenden mit Führungsfunktion in den Prorektoraten;
+- b<sup>sexies</sup>)\* Entscheid über die Einführung von neuen CAS- und DAS-Weiterbildungsstudiengängen;
+- c)\* Koordination von Lehrveranstaltungen, Forschungs- und Entwicklungsprojekten sowie Dienstleistungen;
+- d)\* …
+- e)\* …
+- f)\* …
 - g) Vorbereitung von Vorschriften über Studien- und Prüfungsbetrieb zuhanden des Hochschulrates und Erlass von weiteren den Studien- und Prüfungsbetrieb betreffenden allgemeinverbindlichen Vorschriften;
 - h) Erlass von Benützungsvorschriften für Räume, Anlagen und Einrichtungen sowie des Geländes der Hochschule;
 - i) Wahl von Angehörigen der Hochschule in Kommissionen ausserhalb der Hochschule;
-- j) Genehmigung von Gesuchen von Dozierenden für unbezahlten Urlaub bis zu einem Semester;
+- j)\* …
 - k) Erarbeitung und periodische Überprüfung der Umsetzung des Leitbilds der Hochschule;
 - l) Sicherstellung des Qualitätsmanagements;
-- m) Stellungnahme zum besonderen Leistungsauftrag und zu Budgetanträgen.
+- m)\* Stellungnahme zum Leistungsauftrag und zu Budgetanträgen.
 
 <sup>2</sup> Die Rektorin oder der Rektor kann dem Rektorat weitere Aufgaben übertragen.
 
@@ -382,14 +405,16 @@ als Statut:[^2]
 - h) Leitung der Strategieentwicklung der Hochschule und Erarbeitung der Entwicklungspläne zuhanden des Hochschulrates;
 - i) Vertretung der Hochschule nach aussen;
 - j) Förderung der Zusammenarbeit mit anderen Hochschulen im In- und Ausland;
-- k) Entscheid über Art und Umfang der individuellen Leistungsvereinbarung mit Dozierenden;
-- l) Delegation von Aufgaben im Zusammenhang mit Verpflichtungen in allen Leistungsaufträgen;
-- m) Urlaubsbewilligung von Dozierenden von bis zu zwei Monaten;
+- k)\* Genehmigung der individuellen Leistungsvereinbarungen mit Mitarbeitenden;
+- k<sup>bis</sup>)\* personelle Führung, Beurteilung und Förderung der Prorektorinnen und Prorektoren, der Verwaltungsdirektorin oder des Verwaltungsdirektors sowie der weiteren direkt unterstellten Mitarbeitenden;
+- k<sup>ter</sup>)\* Genehmigung von Gesuchen für unbezahlten Urlaub bis zu einem Semester und bezahlten Urlaub bis zu zwei Monaten;
+- l)\* …
+- m)\* …
 - n) Entscheid über die Gleichwertigkeit schweizerischer oder ausländischer Ausweise bei der Immatrikulation.
 
 <sup>3</sup> Die Rektorin oder der Rektor erfüllt im Übrigen alle Aufgaben, die nicht in den Verantwortungsbereich eines anderen Organs fallen.
 
-<sup>4</sup> Die Rektorin oder der Rektor kann einzelne ihr oder ihm zugewiesene Aufgaben und Befugnisse an Mitglieder des Rektorats delegieren und Dozierende zur Erfüllung von Aufgaben beiziehen.
+<sup>4</sup> Die Rektorin oder der Rektor kann einzelne ihr oder ihm zugewiesene Aufgaben und Befugnisse an Mitglieder des Rektorats delegieren und weitere Mitarbeitende zur Erfüllung von Aufgaben beiziehen.\*
 
 ###### Art. 43 Aufsicht
 
@@ -405,17 +430,19 @@ als Statut:[^2]
 
 <sup>1</sup> Die Prorektorin oder der Prorektor leitet den ihr oder ihm zugewiesenen Verantwortungsbereich. Ihr oder ihm obliegt insbesondere:
 
-- a) Weiterentwicklung der Studiengänge in Zusammenarbeit mit den Studienbereichsleitungen, den Dozierenden und Studierenden;
+- a)\* strategische Weiterentwicklung des Prorektorats Ausbildung;
+- a<sup>bis</sup>)\* Wahrnehmung von leistungsbereichsübergreifenden Schwerpunktthemen und Aufgaben;
 - b) Stärkung des Praxisbezugs durch aktive Förderung der Verbindung zwischen der fachlichen, der fachdidaktischen und der berufspraktischen Ausbildung;
-- c) Leitung der Prüfungskonferenzen;
-- d) Pensenplanung und Vorbereitung von Neuanstellungen in Absprache mit den Studienbereichsleitungen und den anderen Prorektoraten;
+- c)\* …
+- d)\* Pensenplanung und Vorbereitung von Neuanstellungen in Absprache mit den Studiengangsleitungen und den anderen Prorektoraten;
 - e) projektbezogene Zusammenarbeit mit den anderen Prorektoraten;
 - f) Erstellung des Jahresbudgets, der Jahresrechnung und des Jahresberichts im Verantwortungsbereich;
-- g) Verantwortung für die jährliche persönliche Zielvereinbarung der unterstellten Mitarbeitenden;
+- f<sup>bis</sup>)\* personelle Führung, Beurteilung und Förderung der direkt unterstellten Mitarbeitenden;
+- g)\* …
 - h) Sicherstellung des Qualitätsmanagements im Verantwortungsbereich;
 - i) Sicherstellung der Studienberatung für die Studiengänge im Verantwortungsbereich;
 - j) Kooperation mit den Vertretungen der Studierenden;
-- k) Organisation von kulturellen und gesellschaftlichen Aktivitäten und Repräsentation der Institution vor Ort.
+- k)\* Organisation von kulturellen und gesellschaftlichen Aktivitäten und Repräsentation der Institution.
 
 <sup>2</sup> Die Prorektorin oder der Prorektor kann einzelne ihm oder ihr zugewiesene Aufgaben und Befugnisse an Stabsmitarbeitende delegieren.
 
@@ -427,17 +454,20 @@ als Statut:[^2]
 
 <sup>1</sup> Die Prorektorin oder der Prorektor leitet den ihr oder ihm zugewiesenen Verantwortungsbereich. Ihr oder ihm obliegt insbesondere:
 
-- a)\* Ausarbeitung und Umsetzung der Strategie im Bereich Forschung und Entwicklung gemäss Leitbild und Entwicklungsplan;
-- b)\* Leitung der Konferenz der Leiterinnen und Leiter der dem Prorektorat unterstellten Institute;
+- a)\* strategische Weiterentwicklung des Prorektorats Forschung und Entwicklung;
+- a<sup>bis</sup>)\* Wahrnehmung von leistungsbereichsübergreifenden Schwerpunktthemen und Aufgaben;
+- b)\* …
 - c)\* …
 - d)\* …
 - e)\* …
-- f) projektbezogene Zusammenarbeit mit den anderen Prorektoraten und mit den Studienbereichsleitungen;
+- e<sup>bis</sup>)\* Pensenplanung und Vorbereitung von Neuanstellungen in Absprache mit den anderen Prorektoraten;
+- f)\* projektbezogene Zusammenarbeit mit den anderen Prorektoraten und mit den Studiengangsleitungen;
 - g) Erstellung des Jahresbudgets, der Jahresrechnung und des Jahresberichts im Verantwortungsbereich;
-- h) Verantwortung für die jährliche persönliche Zielvereinbarung der unterstellten Mitarbeitenden;
-- i) Rekrutierung, Förderung und Weiterqualifikation der wissenschaftlichen Mitarbeitenden und Assistierenden;
+- g<sup>bis</sup>)\* personelle Führung, Beurteilung und Förderung der direkt unterstellten Mitarbeitenden;
+- h)\* …
+- i)\* …
 - j) Sicherstellung des Qualitätsmanagements im Verantwortungsbereich;
-- k)\* Vertretung des Prorektorats gegen aussen;
+- k)\* …
 - l)\* Mitarbeit in Forschungsorganisationen und in Organisationen des Wissenstransfers.
 
 <sup>2</sup> Die Prorektorin oder der Prorektor kann einzelne ihr oder ihm zugewiesene Aufgaben und Befugnisse an Stabsmitarbeitende delegieren.
@@ -446,43 +476,28 @@ als Statut:[^2]
 
 <sup>1</sup> Die Prorektorin oder der Prorektor leitet den ihr oder ihm zugewiesenen Verantwortungsbereich. Ihr oder ihm obliegt insbesondere:
 
-- a) Ausarbeitung und Umsetzung der Strategie im Bereich Weiterbildung und Dienstleistungen gemäss Leitbild und Entwicklungsplan;
-- b) Leitung der Konferenz der Leiterinnen und Leiter der dem Prorektorat unterstellten Institute;
+- a)\* strategische Weiterentwicklung des Prorektorats Weiterbildung und Dienstleistungen;
+- a<sup>bis</sup>)\* Wahrnehmung von leistungsbereichsübergreifenden Schwerpunktthemen und Aufgaben;
+- b)\* …
 - c) Vorbereitung neuer Weiterbildungsangebote zuhanden des Rektorats;
-- d) Weiterentwicklung der akademischen Personalentwicklung;
-- e) Leitung der Regionalen Didaktischen Zentren (RDZ);
-- f) projektbezogene Zusammenarbeit mit den anderen Prorektoraten und mit den Studienbereichsleitungen;
+- d)\* …
+- e)\* …
+- f)\* projektbezogene Zusammenarbeit mit den anderen Prorektoraten und mit den Studiengangsleitungen;
 - g) Erstellung des Jahresbudgets, der Jahresrechnung und des Jahresberichts im Verantwortungsbereich;
-- h) Verantwortung für die jährliche persönliche Zielvereinbarung der unterstellten Mitarbeitenden;
+- g<sup>bis</sup>)\* personelle Führung, Beurteilung und Förderung der direkt unterstellten Mitarbeitenden;
+- g<sup>ter</sup>)\* Pensenplanung und Vorbereitung von Neuanstellungen in Absprache mit den anderen Prorektoraten;
+- h)\* …
 - i) Sicherstellung des Qualitätsmanagements im Verantwortungsbereich;
-- j) Vertretung des Prorektorats gegen aussen;
+- j)\* …
 - k) Mitarbeit in Organisationen der Weiterbildung und des Wissenstransfers.
 
 <sup>2</sup> Die Prorektorin oder der Prorektor kann einzelne ihr oder ihm zugewiesene Aufgaben und Befugnisse an Stabsmitarbeitende delegieren.
 
 ### (4.2.4.) 4. Studienbereichsleitungen
 
-###### Art. 48 Wahl
+###### Art. 48\* …
 
-<sup>1</sup> Die Studienbereichsleiterinnen oder Studienbereichsleiter werden durch das Rektorat für eine Amtsdauer von vier Jahren gewählt. Die Dozierenden des Studienbereichs können Vorschläge einreichen. Die Wiederwahl ist möglich.
-
-###### Art. 49 Aufgaben
-
-<sup>1</sup> Die Studienbereichsleiterinnen oder Studienbereichsleiter leiten die in einem Studienbereich zusammengefassten Fachbereiche.
-
-<sup>2</sup> Der Studienbereichsleitung obliegt insbesondere:
-
-- a) Organisation und Leitung der Studienbereichskonferenz;
-- b) wissenschaftliche und didaktische Weiterentwicklung der Fachbereiche;
-- c)\* Entwicklung von Angeboten und Projekten in den Leistungsbereichen Lehre, Weiterbildung, Forschung, Entwicklung und Dienstleistungen in Kooperation mit den Prorektorinnen oder Prorektoren;
-- d) Sicherstellung des Qualitätsmanagements im Studienbereich;
-- e) Mitwirkung bei der Personalauswahl und -entwicklung;
-- f) Kooperation mit den Prorektoraten;
-- g) Kooperation mit den Verantwortlichen der Berufspraktischen Ausbildung;
-- h)\* …
-- i) Organisation von Foren, Tagungen und Kongressen.
-
-<sup>3</sup> Die Studienbereiche organisieren sich selbst.
+###### Art. 49\* …
 
 ### (4.2.5.) 5. Konvent
 
@@ -491,23 +506,27 @@ als Statut:[^2]
 <sup>1</sup> Dem Konvent gehören an:
 
 - a) Rektorin oder Rektor;
-- b) hauptamtliche Dozierende;
-- c) nebenamtliche Dozierende mit unbefristetem Lehrauftrag;
-- d) zwei Vertreterinnen oder Vertreter der nebenamtlichen Dozierenden mit befristetem Lehrauftrag;
-- e) zwei Vertreterinnen oder Vertreter des Mittelbaus;
-- f) zwei Vertreterinnen oder Vertreter der Praktikumslehrpersonen;
+- a<sup>bis</sup>)\* akademische Mitarbeitende;
+- a<sup>ter</sup>)\* Mitarbeitende der Hochschulverwaltung und Administration;
+- b)\* …
+- c)\* …
+- d)\* …
+- e)\* wissenschaftliche Assistierende und Praxislehrpersonen;
+- f)\* vier Vertreterinnen oder Vertreter der Praktikumslehrpersonen;
 - g) vier Vertreterinnen oder Vertreter der immatrikulierten Studierenden.
 
-<sup>2</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor nimmt mit beratender Stimme am Konvent teil.
+<sup>1<sup>bis</sup></sup> Das Rektorat regelt die Wahl der Vertretungen nach Abs. 1 Bst. f dieser Bestimmung.\*
 
-<sup>3</sup> Alle nebenamtlichen Dozierenden mit befristetem Lehrauftrag sind mit beratender Stimme zur Teilnahme am Konvent berechtigt.
+<sup>2</sup> …\*
+
+<sup>3</sup> …\*
 
 <sup>4</sup> Die Rektorin oder der Rektor, bei Verhinderung ein von ihr oder ihm bezeichnetes Mitglied des Rektorats mit Ausnahme der Konventsvertretung, führt den Vorsitz.
 
 <sup>5</sup> Der Konvent wird einberufen:
 
 - a) von der Rektorin oder vom Rektor;
-- b) auf Antrag von wenigstens 20 Konventsmitgliedern.
+- b)\* auf Antrag von wenigstens 60 Konventsmitgliedern.
 
 ###### Art. 51 Aufgaben
 
@@ -516,10 +535,12 @@ als Statut:[^2]
 - a) Stellungnahme zu Erlassentwürfen;
 - b) Bestellung von Kommissionen;
 - c)\* Möglichkeit der Beteiligung der Konventsvertretung an der Vorbereitung der Wahl der Rektorin oder des Rektors sowie der Prorektorinnen oder Prorektoren;
-- c<sup>bis</sup>)\* Möglichkeit zur Unterbreitung von Vorschlägen zur Wahl der Vertretung der Dozierenden in der Rekurs- und der Disziplinarkommission;
+- c<sup>bis</sup>)\* Möglichkeit zur Unterbreitung von Vorschlägen zur Wahl der Vertretung in der Rekurskommission nach Art. 53 Abs. 1 Bst. b dieses Erlasses und in der Disziplinarkommission nach Art. 66 Abs. 2 Bst. b und c dieses Erlasses;
 - d) Mitsprache bei der Erarbeitung des Leitbilds und der Umsetzungsmassnahmen;
-- e) Stellungnahme zu Studienordnung und Studienplänen;
-- f) Wahl einer Vertretung des Konvents im Rektorat auf die Amtsdauer von zwei Jahren mit der Möglichkeit der Wiederwahl.
+- e)\* Stellungnahme zu Studienplänen;
+- f)\* …
+
+<sup>1<sup>bis</sup></sup> Die jeweilige Personalgruppe im Konvent wählt ihre jeweilige Vertreterin oder ihren jeweiligen Vertreter nach Art. 39 Abs. 1 Bst. d bis f dieses Erlasses auf die Amtsdauer von zwei Jahren mit der Möglichkeit der Wiederwahl. Der Konvent regelt das Verfahren.\*
 
 <sup>2</sup> Der Konvent hat die Möglichkeit, in allen schulischen Belangen Anträge an das Rektorat und/oder den Hochschulrat zu stellen.
 
@@ -534,12 +555,12 @@ als Statut:[^2]
 <sup>1</sup> Der Rekurskommission gehören an:
 
 - a) Präsidentin oder Präsident;
-- b) drei hauptamtliche Dozierende;
+- b)\* drei Angehörige der Professorinnen, Professoren oder Dozierenden;
 - c) eine Angehörige oder ein Angehöriger der Studentenschaft.
 
-<sup>2</sup> Die Rekurskommission wird durch den Hochschulrat gewählt. Für jedes Mitglied wird wenigstens je ein Ersatzmitglied bestimmt. Sie entscheidet stets in ordentlicher Besetzung. Sie entscheidet in erster Instanz Rekurse gegen Verfügungen, die sich auf Studien- und Prüfungsvorschriften stützen[^9]. Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^10].
+<sup>2</sup> Die Rekurskommission wird durch den Hochschulrat gewählt. Für jedes Mitglied wird wenigstens je ein Ersatzmitglied bestimmt. Die Rekurskommission entscheidet stets in ordentlicher Besetzung. Sie entscheidet in erster Instanz über Rekurse gegen Verfügungen, die sich auf Studien- und Prüfungsvorschriften stützen[^9]. Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^10].\*
 
-## (4.3.) C. Verwaltungsdirektion
+## (4.3.) C. Verwaltungsdirektorin oder Verwaltungsdirektor\*
 
 ###### Art. 54 Wahl
 
@@ -551,50 +572,33 @@ als Statut:[^2]
 
 <sup>2</sup> Ihr oder ihm obliegt insbesondere:
 
-- a) Führung der Bereiche Finanzen und Controlling, Personalwesen, Marketing und Kommunikation, Corporate Services, Informatik sowie Logistik und Infrastruktur;
+- a)\* Führung der Verwaltungsressorts;
 - b) Erarbeitung der Finanzpläne zuhanden des Hochschulrates;
-- c) Vorbereitung des besonderen Leistungsauftrages zuhanden des Hochschulrates;
-- d) Vorbereitung von Voranschlag, Rechnung und Geschäftsbericht zuhanden des Hochschulrates;
-- e) Verantwortung für die jährliche persönliche Zielvereinbarung der unterstellten Mitarbeitenden;
-- f) Sicherstellung des Controllings der Hochschule;
-- g) Koordination des Auftretens der Hochschule in der Öffentlichkeit;
+- c)\* Vorbereitung des Leistungsauftrages zuhanden des Hochschulrates;
+- d)\* Vorbereitung von Voranschlag, Jahresrechnung und Geschäftsbericht zuhanden des Hochschulrates;
+- d<sup>bis</sup>)\* personelle Führung, Beurteilung und Förderung der direkt unterstellten Mitarbeitenden;
+- e)\* …
+- f)\* Sicherstellung des Finanzcontrollings der Hochschule;
+- g)\* …
 - h) Erarbeitung von konzeptionellen Fragen zuhanden der Rektorin oder des Rektors sowie der übergeordneten Hochschulbehörden;
-- i) Gewährleistung eines reibungslosen Lehr-, Forschungs- und Weiterbildungsbetriebs;
-- j) Wahl des übrigen Personals im Einvernehmen mit den zuständigen Mitgliedern des Rektorats.
+- i)\* Gewährleistung von Verwaltungsdienstleistungen zugunsten des Hochschulbetriebs;
+- i<sup>bis</sup>)\* Verantwortung für die Begründung, Änderung und Beendigung des Anstellungsverhältnisses der Mitarbeitenden der Verwaltung und Administration;
+- j)\* …
+- j<sup>bis</sup>)\* Sicherstellung des Qualitätsmanagements im Verantwortungsbereich.
 
 ## (4.4.) D. Dozentenschaft
 
-###### Art. 56 Angehörige
-
-<sup>1</sup> Der Dozentenschaft gehören an:
-
-- a) hauptamtliche Dozierende;
-- b) nebenamtliche Dozierende mit unbefristetem oder befristetem Lehrauftrag.
-
-<sup>2</sup> Die Mitglieder der Dozentenschaft gehören einem Studienbereich an. Über die Zugehörigkeit zu mehreren Studienbereichen sowie in Zweifelsfällen entscheidet das Rektorat.
-
-<sup>3</sup> Neben ihrer Tätigkeit in Lehre und Forschung erfüllen die Mitglieder der Dozentenschaft weitere Aufgaben zugunsten der Hochschule. Sie wirken in der Selbstverwaltung mit.
+###### Art. 56\* …
 
 ###### Art. 56a\* …
 
-###### Art. 57 Mitwirkung
-
-<sup>1</sup> Hauptamtliche Dozierende und nebenamtliche Dozierende mit unbefristetem Lehrauftrag gehören dem Konvent an.
-
-<sup>2</sup> Nebenamtliche Dozierende mit befristetem Lehrauftrag sind mit zwei Mitgliedern im Konvent vertreten. Sie unterbreiten dem Rektorat einen Wahlvorschlag.
+###### Art. 57\* …
 
 ## (4.5.) E. Mittelbau
 
-###### Art. 58 Angehörige
+###### Art. 58\* …
 
-<sup>1</sup> Dem Mittelbau gehören an:
-
-- a)\* wissenschaftliche Mitarbeitende und Assistierende der Hochschule, die nicht immatrikuliert sind;
-- b)\* weitere Mitarbeitende in Leistungsbereichen der Hochschule.
-
-###### Art. 59 Mitwirkung
-
-<sup>1</sup> Der Mittelbau ist mit zwei Mitgliedern im Konvent vertreten. Er unterbreitet dem Rektorat einen Wahlvorschlag.
+###### Art. 59\* …
 
 ## (4.6.) F. Organisation der Studierenden
 
@@ -641,8 +645,8 @@ als Statut:[^2]
 <sup>2</sup> Der Disziplinarkommission gehören an:
 
 - a) eine Präsidentin oder ein Präsident, die oder der weder zur Hochschule in einem Dienstverhältnis steht, noch immatrikuliert ist;
-- b) zwei hauptamtliche Dozierende;
-- c) eine Angehörige oder ein Angehöriger der nebenamtlichen Dozierenden oder der wissenschaftlichen Mitarbeitenden;
+- b)\* zwei Angehörige der Professorinnen, Professoren oder Dozierenden;
+- c)\* eine Angehörige oder ein Angehöriger der Lehrbeauftragten, Mitarbeitenden Third Space, Specialists oder wissenschaftlichen Mitarbeitenden;
 - d) eine Angehörige oder ein Angehöriger der Studentenschaft.
 
 <sup>3</sup> Die Disziplinarkommission wird durch den Hochschulrat gewählt. Für jedes Mitglied wird wenigstens je ein Ersatzmitglied bestimmt. Sie entscheidet stets in ordentlicher Besetzung.
@@ -655,7 +659,8 @@ als Statut:[^2]
 
 - a) Behinderung von Personen an der Erfüllung ihrer Aufgaben an der Hochschule;
 - b) Stören von Veranstaltungen an der Hochschule;
-- c) Unehrlichkeit an Prüfungen.
+- c)\* Unredlichkeit bei Leistungsüberprüfungen;
+- d)\* Verstösse gegen die Regeln guter wissenschaftlicher Praxis.
 
 ###### Art. 68 Disziplinarmassnahmen
 
@@ -699,6 +704,10 @@ als Statut:[^2]
 
 <sup>1</sup> Das Statut der Pädagogischen Hochschule Rorschach vom 17. Dezember 2003[^13] wird aufgehoben.
 
+###### Art. 73<sup>bis</sup>\* Übergangsbestimmung des VIII. Nachtrags vom 15. September 2023
+
+<sup>1</sup> Wer am 31. August 2023 zur Führung eines altrechtlich verliehenen Titels als Professorin oder Professor nach Art. 25 Abs. 1 dieses Erlasses in der Fassung vor Vollzugsbeginn dieses Nachtrags berechtigt war, kann diesen während der Dauer der Anstellung weiterführen. Art. 25 Abs. 2 dieses Erlasses bleibt vorbehalten.
+
 ###### Art. 74 Vollzug
 
 <sup>1</sup> Dieses Statut wird nach Genehmigung der Regierung ab 1. September 2007 angewendet.
@@ -714,7 +723,13 @@ nGS 42–112
 | Art. 1, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 2, Abs. 1 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 2, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 2, Abs. 2 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 3, Abs. 1, b), 4. | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 3, Abs. 1, c) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 3, Abs. 1, d) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 3, Abs. 1, e) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 3, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 3, Abs. 2 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 4, Abs. 1, a) | geändert | 2020-089 | 02.09.2020 | 01.09.2021 |
 | Art. 4, Abs. 1, b) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 4, Abs. 1, b) | aufgehoben | 2020-089 | 02.09.2020 | 01.09.2021 |
@@ -723,60 +738,197 @@ nGS 42–112
 | Art. 4, Abs. 1, e) | eingefügt | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 4, Abs. 1, e) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 4, Abs. 1, f) | eingefügt | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 5 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 5, Abs. 1 | geändert | 2020-089 | 02.09.2020 | 01.09.2021 |
 | Art. 6 | Artikeltitel geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 6 | Artikeltitel geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 6, Abs. 1 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 6, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 6, Abs. 2 | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 6, Abs. 2 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 6, Abs. 3 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 7 | Artikeltitel geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 7, Abs. 1 | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 7, Abs. 3 | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 8 | aufgehoben | 2016-088 | 01.07.2016 | 01.08.2016 |
+| Art. 9, Abs. 1 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 10 | Artikeltitel geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 10, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 10, Abs. 1, a) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 10, Abs. 1, b) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 10, Abs. 1, c) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 10, Abs. 1, d) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 10, Abs. 2 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 12, Abs. 1 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 12, Abs. 2 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 13, Abs. 1 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 15 | Artikeltitel geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 15, Abs. 1 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 15, Abs. 1, a) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 15, Abs. 1, b) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 15, Abs. 2 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 15, Abs. 3 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 15, Abs. 4 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 16, Abs. 1, b) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 16, Abs. 1, b<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 16, Abs. 1, c) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 16, Abs. 1, d) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 16, Abs. 1, d) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 16, Abs. 1, g) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 16, Abs. 1, h) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 16, Abs. 1, i) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 16, Abs. 2 | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 19 | Artikeltitel geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 19 | Artikeltitel geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 19, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 19, Abs. 1 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 19, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 19, Abs. 2 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 20, Abs. 1 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 21, Abs. 2 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 22, Abs. 1 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 23a | eingefügt | 2016-089 | 01.07.2016 | 01.08.2016 |
+| Art. 25 | Artikeltitel geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 25, Abs. 1 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 25, Abs. 1<sup>bis</sup> | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 26, Abs. 1, b) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 28, Abs. 1, a) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 28, Abs. 1, d) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 28, Abs. 1, e) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 30 | Artikeltitel geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 30, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 30, Abs. 1 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 30, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 30, Abs. 2 | geändert | 2014-065 | 18.06.2014 | 01.09.2014 |
+| Art. 30, Abs. 2 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 30, Abs. 3 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 30, Abs. 3 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 31 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Gliederungstitel 3.3.3. | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 32 | Artikeltitel geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 32, Abs. 2 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 32a | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 32b | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 39 | Artikeltitel geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 39 | Artikeltitel geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 39, Abs. 1, d) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 39, Abs. 1, d) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 39, Abs. 1, e) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 39, Abs. 1, f) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 39, Abs. 1, g) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 39, Abs. 2 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 39, Abs. 3 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 39, Abs. 3 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 39, Abs. 4 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 40, Abs. 1, a) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 40, Abs. 1, b<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 40, Abs. 1, b<sup>ter</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 40, Abs. 1, b<sup>quater</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 40, Abs. 1, b<sup>quinquies</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 40, Abs. 1, b<sup>sexies</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 40, Abs. 1, c) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 40, Abs. 1, d) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 40, Abs. 1, e) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 40, Abs. 1, f) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 40, Abs. 1, j) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 40, Abs. 1, m) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 41, Abs. 1 | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 42, Abs. 2, k) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 42, Abs. 2, k<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 42, Abs. 2, k<sup>ter</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 42, Abs. 2, l) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 42, Abs. 2, m) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 42, Abs. 4 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 44, Abs. 1 | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 45 | Artikeltitel geändert | 2020-089 | 02.09.2020 | 01.09.2021 |
+| Art. 45, Abs. 1, a) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 45, Abs. 1, a<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 45, Abs. 1, c) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 45, Abs. 1, d) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 45, Abs. 1, f<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 45, Abs. 1, g) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 45, Abs. 1, k) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 46 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 47 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 47a | eingefügt | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 47a | Artikeltitel geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 47a, Abs. 1, a) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 47a, Abs. 1, a) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47a, Abs. 1, a<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 47a, Abs. 1, b) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 47a, Abs. 1, b) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 47a, Abs. 1, c) | aufgehoben | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 47a, Abs. 1, d) | aufgehoben | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 47a, Abs. 1, e) | aufgehoben | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 47a, Abs. 1, e<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47a, Abs. 1, f) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47a, Abs. 1, g<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47a, Abs. 1, h) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47a, Abs. 1, i) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 47a, Abs. 1, k) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 47a, Abs. 1, k) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 47a, Abs. 1, l) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 47b | eingefügt | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 47b, Abs. 1, a) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47b, Abs. 1, a<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47b, Abs. 1, b) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47b, Abs. 1, d) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47b, Abs. 1, e) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47b, Abs. 1, f) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47b, Abs. 1, g<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47b, Abs. 1, g<sup>ter</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47b, Abs. 1, h) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 47b, Abs. 1, j) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 48 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 49 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 49, Abs. 2, c) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 49, Abs. 2, h) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 49, Abs. 2, h) | aufgehoben | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 50, Abs. 1, a<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 50, Abs. 1, a<sup>ter</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 50, Abs. 1, b) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 50, Abs. 1, c) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 50, Abs. 1, d) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 50, Abs. 1, e) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 50, Abs. 1, f) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 50, Abs. 1<sup>bis</sup> | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 50, Abs. 2 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 50, Abs. 3 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 50, Abs. 5, b) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 51, Abs. 1, c) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
 | Art. 51, Abs. 1, c<sup>bis</sup>) | eingefügt | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 51, Abs. 1, c<sup>bis</sup>) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 51, Abs. 1, e) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 51, Abs. 1, f) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 51, Abs. 1<sup>bis</sup> | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 53, Abs. 1, b) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 53, Abs. 2 | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Gliederungstitel 4.3. | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 55, Abs. 2, a) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 55, Abs. 2, c) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 55, Abs. 2, d) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 55, Abs. 2, d<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 55, Abs. 2, e) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 55, Abs. 2, f) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 55, Abs. 2, g) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 55, Abs. 2, i) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 55, Abs. 2, i<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 55, Abs. 2, j) | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 55, Abs. 2, j<sup>bis</sup>) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 56 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 56a | eingefügt | 47–40 | 08.12.2011 | *keine Angabe* |
 | Art. 56a | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 57 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 58 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 58, Abs. 1, a) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 58, Abs. 1, b) | geändert | 2018-045 | 22.09.2017 | 01.09.2018 |
+| Art. 59 | aufgehoben | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 66, Abs. 2, b) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 66, Abs. 2, c) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 67, Abs. 1, c) | geändert | 2023-089 | 15.09.2023 | 01.09.2023 |
+| Art. 67, Abs. 1, d) | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
 | Art. 72, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 73<sup>bis</sup> | eingefügt | 2023-089 | 15.09.2023 | 01.09.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -850,17 +1002,160 @@ nGS 42–112
 | 02.09.2020 | 01.09.2021 | Art. 4, Abs. 1, b) | aufgehoben | 2020-089 |
 | 02.09.2020 | 01.09.2021 | Art. 5, Abs. 1 | geändert | 2020-089 |
 | 02.09.2020 | 01.09.2021 | Art. 45 | Artikeltitel geändert | 2020-089 |
+| 15.09.2023 | 01.09.2023 | Art. 2, Abs. 2 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 3, Abs. 1, b), 4. | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 3, Abs. 1, c) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 3, Abs. 1, d) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 3, Abs. 1, e) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 3, Abs. 2 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 5 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 6 | Artikeltitel geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 6, Abs. 1 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 6, Abs. 2 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 6, Abs. 3 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 9, Abs. 1 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 10 | Artikeltitel geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 12, Abs. 1 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 12, Abs. 2 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 13, Abs. 1 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 15 | Artikeltitel geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 15, Abs. 1 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 15, Abs. 1, a) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 15, Abs. 1, b) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 15, Abs. 2 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 15, Abs. 3 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 15, Abs. 4 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 16, Abs. 1, b) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 16, Abs. 1, b<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 16, Abs. 1, c) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 16, Abs. 1, d) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 16, Abs. 1, g) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 16, Abs. 1, h) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 16, Abs. 1, i) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 16, Abs. 2 | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 19 | Artikeltitel geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 19, Abs. 1 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 19, Abs. 2 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 20, Abs. 1 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 21, Abs. 2 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 22, Abs. 1 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 25 | Artikeltitel geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 25, Abs. 1 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 25, Abs. 1<sup>bis</sup> | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 26, Abs. 1, b) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 28, Abs. 1, d) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 28, Abs. 1, e) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 30 | Artikeltitel geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 30, Abs. 1 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 30, Abs. 2 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 30, Abs. 3 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Gliederungstitel 3.3.3. | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 32 | Artikeltitel geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 32, Abs. 2 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 32a | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 32b | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 39 | Artikeltitel geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 39, Abs. 1, d) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 39, Abs. 1, e) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 39, Abs. 1, f) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 39, Abs. 1, g) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 39, Abs. 2 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 39, Abs. 3 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 40, Abs. 1, a) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 40, Abs. 1, b<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 40, Abs. 1, b<sup>ter</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 40, Abs. 1, b<sup>quater</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 40, Abs. 1, b<sup>quinquies</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 40, Abs. 1, b<sup>sexies</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 40, Abs. 1, c) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 40, Abs. 1, d) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 40, Abs. 1, e) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 40, Abs. 1, f) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 40, Abs. 1, j) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 40, Abs. 1, m) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 42, Abs. 2, k) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 42, Abs. 2, k<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 42, Abs. 2, k<sup>ter</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 42, Abs. 2, l) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 42, Abs. 2, m) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 42, Abs. 4 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 45, Abs. 1, a) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 45, Abs. 1, a<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 45, Abs. 1, c) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 45, Abs. 1, d) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 45, Abs. 1, f<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 45, Abs. 1, g) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 45, Abs. 1, k) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47a, Abs. 1, a) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47a, Abs. 1, a<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47a, Abs. 1, b) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47a, Abs. 1, e<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47a, Abs. 1, f) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47a, Abs. 1, g<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47a, Abs. 1, h) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47a, Abs. 1, i) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47a, Abs. 1, k) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47b, Abs. 1, a) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47b, Abs. 1, a<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47b, Abs. 1, b) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47b, Abs. 1, d) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47b, Abs. 1, e) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47b, Abs. 1, f) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47b, Abs. 1, g<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47b, Abs. 1, g<sup>ter</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47b, Abs. 1, h) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 47b, Abs. 1, j) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 48 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 49 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 50, Abs. 1, a<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 50, Abs. 1, a<sup>ter</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 50, Abs. 1, b) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 50, Abs. 1, c) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 50, Abs. 1, d) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 50, Abs. 1, e) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 50, Abs. 1, f) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 50, Abs. 1<sup>bis</sup> | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 50, Abs. 2 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 50, Abs. 3 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 50, Abs. 5, b) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 51, Abs. 1, c<sup>bis</sup>) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 51, Abs. 1, e) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 51, Abs. 1, f) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 51, Abs. 1<sup>bis</sup> | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 53, Abs. 1, b) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 53, Abs. 2 | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Gliederungstitel 4.3. | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 55, Abs. 2, a) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 55, Abs. 2, c) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 55, Abs. 2, d) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 55, Abs. 2, d<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 55, Abs. 2, e) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 55, Abs. 2, f) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 55, Abs. 2, g) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 55, Abs. 2, i) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 55, Abs. 2, i<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 55, Abs. 2, j) | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 55, Abs. 2, j<sup>bis</sup>) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 56 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 57 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 58 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 59 | aufgehoben | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 66, Abs. 2, b) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 66, Abs. 2, c) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 67, Abs. 1, c) | geändert | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 67, Abs. 1, d) | eingefügt | 2023-089 |
+| 15.09.2023 | 01.09.2023 | Art. 73<sup>bis</sup> | eingefügt | 2023-089 |
 
 [^1]: sGS 216.0.
 [^2]: Von der Regierung genehmigt am 18. September 2007; im Amtsblatt veröffentlicht am 1. Oktober 2007, ABl 2007, 2805 ff.; in Vollzug ab 1. September 2007.
 [^3]: Art. 1 GPHSG, sGS 216.0.
 [^4]: sGS 951.1.
-[^5]: Art. 1 ff. und 7 f. GPHSG, sGS 216.0. Der allgemeine Leistungsauftrag, soweit er sich nicht aus dem Gesetz ergibt, wird vom Kantonsrat erteilt. Der besondere Leistungsauftrag wird von der Regierung erteilt und vom Kantonsrat zur Kenntnis genommen.
-[^6]: GPHSG, sGS 216.0.
-[^7]: sGS 143.1.
-[^8]: GPHSG, sGS 216.0.
+[^5]: GPHSG, sGS 216.0.
+[^6]: sGS 143.1.
+[^7]: GPHSG, sGS 216.0.
+[^8]: Fassung von Art. 39 gemäss VIII. Nachtrag vom 15. September 2023, nGS 2023-089, in Vollzug ab 1. Februar 2024.
 [^9]: Art. 27 GPHSG, sGS 216.0.
-[^10]: sGS 951.1
+[^10]: sGS 951.1.
 [^11]: sGS 161.3.
 [^12]: sGS 216.0.
 [^13]: nGS 39–56 (sGS 216.15).
