@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/851"
 title: "Ordonnance du 4 décembre 2009 concernant le Service de renseignement de l'armée (OSRA)"
 short: "OSRA"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2009-851-20200701-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/851/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2009-851-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant le Service de renseignement de l’armée
 
 (OSRA)
 
-du 4 décembre 2009 (Etat le 1<sup>er</sup> juillet 2020)
+du 4 décembre 2009 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -105,19 +105,19 @@ L’acquisition et l’obtention d’informations importantes pour l’armée s'
 
 # Section 5 Traitement et communication d’informations et de données personnelles
 
-###### Art. 8 Traitement des données sensibles et des profils de la personnalité
+###### Art. 8 Traitements de données personnelles[^7]
 
-Le SRA peut traiter les données personnelles nécessaires pour un engagement de l’armée, y compris les données sensibles et les profils de la personnalité pour:
+Le SRA peut traiter les données personnelles nécessaires pour un engagement de l’armée, y compris les données personnelles qui permettent d’évaluer la menace qu’une personne représente, que ces données soient sensibles ou non, pour:[^8]
 
 - a. protéger les militaires, les collaborateurs, les infrastructures et les sources de l’armée contre des activités constituant une menace pour la sécurité ou contre des activités de services secrets;
 - b. vérifier les accès aux renseignements nécessaires pour l’accomplissement de tâches;
 - c. reconnaître, parmi les événements survenus à l’étranger, ceux qui sont importants pour la politique de sécurité de la Suisse.
 
-###### Art. 9 Exception à la publication des fichiers
+###### Art. 9[^9] Exception à l’obligation de déclarer les activités de traitement au PFPDT
 
-<sup>1</sup> Les fichiers constitués dans le cadre d’une acquisition de renseignements conformément à l’art. 99, al. 2, LAAM, ne sont pas inscrits dans le registre des fichiers visé à l’art. 11*a* de la loi fédérale du 19 juin 1992 sur la protection des données[^7], si l’acquisition de renseignements est mise en péril de ce fait.
+<sup>1</sup> Les activités de traitement effectuées dans le cadre d’une acquisition de renseignements conformément à l’art. 99, al. 2, LAAM ne doivent pas être déclarées au Préposé fédéral à la protection des données et à la transparence (PFPDT) si l’acquisition de renseignements est mise en péril de ce fait.
 
-<sup>2</sup> Le SRA donne au Préposé fédéral à la protection des données et à la transparence des informations générales à propos de ces fichiers.
+<sup>2</sup> Le SRA donne au PFPDT des informations générales à propos de ces activités de traitement des données.
 
 ###### Art. 10 Communication de données personnelles
 
@@ -128,11 +128,11 @@ Le SRA peut communiquer des données personnelles, acquises conformément à l�
 - a. la communication en est requise pour l’exécution d’un mandat légal, ou si
 - b. le traitement de ces données personnelles relève de la sphère de compétence légale du service destinataire.
 
-<sup>2</sup> Aucun fichier indépendant ne sera constitué avec les données personnelles.
+<sup>2</sup> Aucune banque de données indépendante ne sera constituée avec les données personnelles.[^10]
 
 <sup>3</sup> Les données personnelles devront être détruites à la fin de l’engagement en service d’appui.
 
-# Section 5a[^8] Système informatique du Renseignement militaire
+# Section 5a[^11] Système informatique du Renseignement militaire
 
 ###### Art. 10a Organe responsable et but
 
@@ -169,7 +169,7 @@ Le SRA collecte les données destinées à l’Infm RM:
 
 Les données de l’Infm RM sont conservées jusqu’à leur retrait, mais 45 ans au plus après leur collecte.
 
-# Section 5b[^9] Imagery-Analyst-System
+# Section 5b[^12] Imagery-Analyst-System
 
 ###### Art. 10f Organe responsable et but
 
@@ -228,7 +228,7 @@ Sont notamment des sources d’information en matière de renseignement:
 - a. les personnes qui transmettent au SRA des informations sensibles;
 - b. les organes de sûreté suisses et étrangers avec qui le SRA collabore;
 - c. l’exploration radio;
-- d. le renseignement par l’image (IMINT).[^10]
+- d. le renseignement par l’image (IMINT).[^13]
 
 <sup>3</sup>
 
@@ -239,7 +239,7 @@ Lors de la pesée des intérêts effectuée au cas par cas conformément à l’
   l’identité des organes de sûreté étrangers est tenue secrète, à moins que:
   - 1. l’organe de sûreté étranger ne consente à la communication des informations, ou que
   - 2. la communication des informations ne menace pas la poursuite de la collaboration avec l’organe de sécurité étranger;
-- c.[^11] lors de l’exploration radio et des activités de renseignement par l’image, toutes les informations concernant les infrastructures, les moyens techniques engagés et les méthodes opératives sont tenues secrètes, à moins que leur communication ne menace pas l’accomplissement de la mission du SRA.
+- c.[^14] lors de l’exploration radio et des activités de renseignement par l’image, toutes les informations concernant les infrastructures, les moyens techniques engagés et les méthodes opératives sont tenues secrètes, à moins que leur communication ne menace pas l’accomplissement de la mission du SRA.
 
 <sup>4</sup> Si le SRA refuse de procéder à une communication, le DDPS rend une décision susceptible de recours. Les différends entre autorités se règlent à l’amiable.
 
@@ -251,9 +251,9 @@ Lors de la pesée des intérêts effectuée au cas par cas conformément à l’
 
 <sup>1</sup> Le SRA garantit la légalité de ses actions en les soumettant à un autocontrôle.
 
-<sup>2</sup> L’autorité de surveillance indépendante des activités de renseignement assure le contrôle du SRA en vertu de l’art. 99, al. 5, LAAM.[^12]
+<sup>2</sup> L’autorité de surveillance indépendante des activités de renseignement assure le contrôle du SRA en vertu de l’art. 99, al. 5, LAAM.[^15]
 
-###### Art. 13 à 15[^13]
+###### Art. 13 à 15[^16]
 
 # Section 8 Archivage
 
@@ -261,7 +261,7 @@ Lors de la pesée des intérêts effectuée au cas par cas conformément à l’
 
 <sup>1</sup> Le SRA propose aux Archives fédérales aux fins d’archivage les données devenues inutiles ou destinées à être détruites.
 
-<sup>2</sup> …[^14]
+<sup>2</sup> …[^17]
 
 <sup>3</sup> Il détruit les données que les Archives fédérales jugent sans valeur archivistique. Les autres dispositions légales en matière de destruction de données sont réservées.
 
@@ -282,14 +282,17 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2010.
 [^1]: RS 510.10
 [^2]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4619).
 [^3]: RS 121
-[^4]: Nouvelle teneur selon le ch. II 10 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+[^4]: Nouvelle teneur selon l’annexe 4 ch. II 10 de l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
 [^5]: Abrogé par le ch. I de l’O du 21 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4619).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4619).
-[^7]: RS 235.1
-[^8]: Introduite par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2031).
-[^9]: Introduite par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2031).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4619).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4619).
-[^12]: Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 16 août 2017 sur la surveillance des activités de renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4231).
-[^13]: Abrogés par le ch. 4 de l’annexe à l’O du 16 août 2017 sur la surveillance des activités de renseignement, avec effet au 1er sept. 2017 (RO 2017 4231).
-[^14]: Abrogé par le ch. 4 de l’annexe à l’O du 16 août 2017 sur la surveillance des activités de renseignement, avec effet au 1er sept. 2017 (RO 2017 4231).
+[^7]: Nouvelle teneur selon l’annexe 2 ch. II 59 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 59 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^9]: Nouvelle teneur selon l’annexe 2 ch. II 59 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^10]: Nouvelle teneur selon l’annexe 2 ch. II 59 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^11]: Introduite par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2031).
+[^12]: Introduite par le ch. I de l’O du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2031).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4619).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4619).
+[^15]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 16 août 2017 sur la surveillance des activités de renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4231).
+[^16]: Abrogés par l’annexe ch. 4 de l’O du 16 août 2017 sur la surveillance des activités de renseignement, avec effet au 1er sept. 2017 (RO 2017 4231).
+[^17]: Abrogé par l’annexe ch. 4 de l’O du 16 août 2017 sur la surveillance des activités de renseignement, avec effet au 1er sept. 2017 (RO 2017 4231).
