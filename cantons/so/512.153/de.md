@@ -1,27 +1,27 @@
 ---
 jurisdiction: "SO"
 number: "512.153"
-title: "Einführungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
+title: "Einführungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration und zum Asylgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/512.153/versions/4574/show_as_json"
+version: "2023-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/512.153/versions/5399/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16443"
 format: "lexwork"
 ---
 
 512.153
 
-Einführungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz
+Einführungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration und zum Asylgesetz\*
 
-(EAuV)
+(EV AIG und AsylG)
 
-Vom 21.07.2011 (Stand 01.01.2017)
+Vom 21.07.2011 (Stand 01.09.2023)
 
 Der Kantonsrat von Solothurn
 
-gestützt auf Artikel 98 Absatz 3 und Artikel 124 Absatz 2 des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005[^1]; Artikel 17 und Artikel 88 Absatz 1 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) vom 24. Oktober 2007[^2], Artikel 14 Absatz 2 und Artikel 46 des Asylgesetzes (AsylG) vom 26. Juni 1998[^3], Artikel 67 der Asylverordnung 2 über Finanzierungsfragen (Asylverordnung 2, AsylV 2) vom 11. August 1999[^4] und Artikel 71 Absatz 2 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^5]
+gestützt auf Artikel 98 Absatz 3 und 124 Absatz 2 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration (AIG) vom 16. Dezember 2005[^1]; Artikel 17 und 88 Absatz 1 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) vom 24. Oktober 2007[^2], Artikel 14 Absatz 2 und 46 des Asylgesetzes (AsylG) vom 26. Juni 1998[^3], Artikel 67 der Asylverordnung 2 über Finanzierungsfragen (Asylverordnung 2, AsylV 2) vom 11. August 1999[^4] und Artikel 71 Absatz 2 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^5]
 
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 5. April 2011 (RRB Nr. 2011/728)
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 5. April 2011 (RRB Nr. 2011/728)\*
 
 beschliesst:
 
@@ -31,13 +31,13 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 2005[^6] und des Asylgesetzes (AsylG) vom 26. Juni 1998[^7].
+<sup>1</sup> Diese Verordnung regelt den Vollzug des AIG[^6] und des AsylG[^7].\*
 
 ## 1.2 Behörden und Zuständigkeiten
 
 ###### § 2 Departement
 
-<sup>1</sup> Das Departement vollzieht das Bundesgesetz über die Ausländerinnen und Ausländer und das Asylgesetz, soweit das Bundesrecht oder kantonale Vorschriften keine andere Behörde bezeichnen.
+<sup>1</sup> Das Departement vollzieht das AIG[^8] und das AsylG[^9], soweit das Bundesrecht oder kantonale Vorschriften keine andere Behörde bezeichnen.\*
 
 <sup>2</sup> Es informiert die Gemeinden laufend über Neuerungen auf dem Gebiet der Ausländer- und Asylgesetzgebung.
 
@@ -59,7 +59,7 @@ beschliesst:
 
 ###### § 5 Anwendbares Recht
 
-<sup>1</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (VRG) vom 15. November 1970[^8].
+<sup>1</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (VRG) vom 15. November 1970[^10].
 
 <sup>2</sup> Vorbehalten bleiben abweichende Bestimmungen des Bundesrechts.
 
@@ -69,9 +69,9 @@ beschliesst:
 
 ###### § 7 Strafverfolgung, Verzeigung
 
-<sup>1</sup> Widerhandlungen gegen ausländerrechtliche Vorschriften werden nach Artikel 115 ff. AuG sowie Artikel 115 ff. AsylG verfolgt.
+<sup>1</sup> Widerhandlungen gegen ausländerrechtliche Vorschriften werden nach Artikel 115 ff. AIG[^11] sowie Artikel 115 ff. AsylG[^12] verfolgt.\*
 
-<sup>2</sup> Das Anzeigerecht der Behörden und Angestellten des Kantons und der Gemeinden richtet sich nach § 20 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung (EG StPO) vom 10. März 2010[^9].
+<sup>2</sup> Das Anzeigerecht der Behörden und Angestellten des Kantons und der Gemeinden richtet sich nach § 20 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung (EG StPO) vom 10. März 2010[^13].
 
 # 2. Bestimmungen zum Bundesgesetz über die Ausländerinnen und Ausländer
 
@@ -79,17 +79,19 @@ beschliesst:
 
 ###### § 8 Arbeitsmarktlicher Vorrang
 
-<sup>1</sup> Bei Gesuchen, die dem Vorrang inländischer Arbeitskräfte unterliegen, holt das Departement die Stellungnahme der Regionalen Arbeitsvermittlungszentren (RAV) ein.
+<sup>1</sup> Bei Gesuchen, die dem Vorrang inländischer Arbeitskräfte unterliegen, kann das Departement die Stellungnahme des Regionalen Arbeitsvermittlungszentrums (RAV) einholen.\*
 
 ## 2.2 Zwangsmassnahmen
 
-###### § 9 Anordnung (Art. 70, 73-80 AuG, Art. 9 AsylG)
+###### § 9 Anordnung (Art. 70, 73-80a AIG, Art. 9 AsylG)\*
 
 <sup>1</sup> Das Departement ordnet die Haft, die Durchsuchungen sowie die kurzfristige Festhaltung an.
 
 <sup>2</sup> Es orientiert die betroffene Person über den Zweck der Haft im Rahmen der Einvernahme und unterrichtet sie über ihre Rechte.
 
-###### § 10 Richterliche Überprüfung (Art. 73 Abs. 5, Art. 80 AuG)
+<sup>3</sup> Anordnungen nach Artikel 70 Absatz 2 AIG[^14] trifft der Haftrichter oder die Haftrichterin.\*
+
+###### § 10 Richterliche Überprüfung (Art. 73 Abs. 5, Art. 80, Art. 80a AIG)\*
 
 <sup>1</sup> Der Haftrichter oder die Haftrichterin prüft die Haft sowie die kurzfristige Festhaltung gestützt auf die bundesrechtlichen Vorschriften.
 
@@ -99,30 +101,31 @@ beschliesst:
 
 ###### § 12 Haftvollzug
 
-<sup>1</sup> Die Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft sowie die Ausschaffungshaft wegen fehlender Mitwirkung bei der Beschaffung der Reisepapiere werden nach Artikel 81 AuG[^10] und nach der kantonalen Strafvollzugsgesetzgebung vollzogen.
+<sup>1</sup> Die Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft sowie die Ausschaffungshaft wegen fehlender Mitwirkung bei der Beschaffung der Reisepapiere werden nach Artikel 81 AIG[^15] und nach der kantonalen Strafvollzugsgesetzgebung vollzogen.\*
 
 ## 2.3 Gebühren
 
 ###### § 13 Anwendbares Recht
 
-<sup>1</sup> Die im ausländerrechtlichen Verfahren anfallenden Gebühren werden gemäss der Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer (GebV-AuG) vom 24. Oktober 2007[^11] erhoben.
+<sup>1</sup> Die im ausländerrechtlichen Verfahren anfallenden Gebühren werden gemäss der Verordnung über die Gebühren zum Ausländer- und Integrationsgesetz (GebV-AIG) vom 24. Oktober 2007[^16] erhoben.\*
 
-<sup>2</sup> Für Verfügungen und Dienstleistungen, die nicht in Artikel 8 GebV-AuG vorgesehen sind, sowie für arbeitsmarktliche Begutachtungen gilt der Gebührentarif (GT) vom 24. Oktober 1979[^12].
+<sup>2</sup> Für Verfügungen und Dienstleistungen, die nicht in Artikel 8 GebV-AIG vorgesehen sind, sowie für arbeitsmarktliche Begutachtungen gilt der Gebührentarif (GT) vom 24. Oktober 1979[^17].\*
 
-###### § 13<sup>bis</sup>\* Aufteilung Gebührenertrag für Ausländerausweise ohne Erhebung der biometrischen Daten
+###### § 13<sup>bis</sup>\* Aufteilung Gebührenertrag\*
 
-<sup>1</sup> Der Gebührenertrag für Ausländerausweise ohne Erhebung der biometrischen Daten wird zwischen den Gemeinden und dem Kanton wie folgt aufgeteilt:
+<sup>1</sup> Den Gemeinden stehen die Gebühren aus folgenden Geschäftsfällen zu:\*
 
-- a) 1/3 Gemeinde;
-- b) 2/3 Kanton.
+- a)\* Adressmutationen von EU-/EFTA- und Drittstaatsangehörigen innerhalb der Gemeinde;
+- b)\* Gemeindewechsel von EU-/EFTA- und Drittstaatsangehörigen innerhalb des Kantons;
+- c)\* Kantonswechsel (Zuzug in den Kanton Solothurn) von EU-/EFTA-Staatsangehörigen.
 
-<sup>2</sup> Die Gemeinden beziehen die Gebühren für Ausländerausweise ohne Erhebung der biometrischen Daten.
+<sup>2</sup> Die Gebühren werden durch die Gemeinden direkt mittels Vorinkasso bei der Beantragung erhoben.\*
 
-<sup>3</sup> Der Kanton rechnet monatlich mit den Gemeinden ab.
+<sup>3</sup> Sämtliche Gebühren aus anderen Geschäftsfällen stehen dem Kanton zu und werden durch diesen direkt erhoben.\*
 
 # 3. Schlussbestimmungen
 
-###### § 14 Änderung des Gebührentarifs vom 24. Oktober 1979[^13]
+###### § 14 Änderung des Gebührentarifs vom 24. Oktober 1979[^18]
 
 <sup>1</sup> Die Änderung wurde im entsprechenden Erlass nachgeführt.
 
@@ -130,8 +133,8 @@ beschliesst:
 
 <sup>1</sup> Mit Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
 
-- a) Verordnung über Zwangsmassnahmen im Ausländerrecht vom 14. Mai 1996[^14];
-- b) Verordnung über die Begrenzung der Zahl der erwerbstätigen Ausländer vom 29. November 1983[^15].
+- a) Verordnung über Zwangsmassnahmen im Ausländerrecht vom 14. Mai 1996[^19];
+- b) Verordnung über die Begrenzung der Zahl der erwerbstätigen Ausländer vom 29. November 1983[^20].
 
 ###### § 16 Inkrafttreten
 
@@ -158,16 +161,54 @@ GS 2011, 34
 | 30.08.2016 | 01.01.2017 | § 3 Abs. 1 | geändert | GS 2016, 27 |
 | 30.08.2016 | 01.01.2017 | § 3 Abs. 2 | eingefügt | GS 2016, 27 |
 | 30.08.2016 | 01.01.2017 | § 13<sup>bis</sup> | eingefügt | GS 2016, 27 |
+| 21.03.2023 | 01.09.2023 | Erlasstitel | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | Ingress | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 1 Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 2 Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 7 Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 8 Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 9 | Sachüberschrift geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 9 Abs. 3 | eingefügt | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 10 | Sachüberschrift geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 12 Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13 Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13 Abs. 2 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> | Sachüberschrift geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> Abs. 1, a) | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> Abs. 1, b) | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> Abs. 1, c) | eingefügt | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> Abs. 2 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> Abs. 3 | geändert | GS 2023, 10 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.07.2011 | 01.01.2012 | Erstfassung | GS 2011, 34 |
+| Erlasstitel | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| Ingress | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 1 Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 2 Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
 | § 3 | 30.08.2016 | 01.01.2017 | Sachüberschrift geändert | GS 2016, 27 |
 | § 3 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 27 |
 | § 3 Abs. 2 | 30.08.2016 | 01.01.2017 | eingefügt | GS 2016, 27 |
+| § 7 Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 8 Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 9 | 21.03.2023 | 01.09.2023 | Sachüberschrift geändert | GS 2023, 10 |
+| § 9 Abs. 3 | 21.03.2023 | 01.09.2023 | eingefügt | GS 2023, 10 |
+| § 10 | 21.03.2023 | 01.09.2023 | Sachüberschrift geändert | GS 2023, 10 |
+| § 12 Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 13 Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 13 Abs. 2 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
 | § 13<sup>bis</sup> | 30.08.2016 | 01.01.2017 | eingefügt | GS 2016, 27 |
+| § 13<sup>bis</sup> | 21.03.2023 | 01.09.2023 | Sachüberschrift geändert | GS 2023, 10 |
+| § 13<sup>bis</sup> Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 13<sup>bis</sup> Abs. 1, a) | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 13<sup>bis</sup> Abs. 1, b) | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 13<sup>bis</sup> Abs. 1, c) | 21.03.2023 | 01.09.2023 | eingefügt | GS 2023, 10 |
+| § 13<sup>bis</sup> Abs. 2 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 13<sup>bis</sup> Abs. 3 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
 
 [^1]: SR 142.20.
 [^2]: SR 142.201.
@@ -176,11 +217,16 @@ GS 2011, 34
 [^5]: BGS 111.1.
 [^6]: SR 142.20.
 [^7]: SR 142.31.
-[^8]: BGS 124.11.
-[^9]: BGS 321.3.
-[^10]: SR 142.20.
-[^11]: SR 142.209.
-[^12]: BGS 615.11.
-[^13]: BGS 615.11.
-[^14]: BGS 512.152.
-[^15]: BGS 823.221.
+[^8]: SR 142.20.
+[^9]: SR 142.31.
+[^10]: BGS 124.11.
+[^11]: SR 142.20.
+[^12]: SR 142.31.
+[^13]: BGS 321.3.
+[^14]: SR 142.20.
+[^15]: SR 142.20.
+[^16]: SR 142.209.
+[^17]: BGS 615.11.
+[^18]: BGS 615.11.
+[^19]: BGS 512.152.
+[^20]: BGS 823.221.
