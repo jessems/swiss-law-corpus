@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/127"
 title: "Verordnung vom 12. Februar 2020 über das öffentliche Beschaffungswesen (VöB)"
 short: "VöB"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2020-127-20230123-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2020-127-20230901-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das öffentliche Beschaffungswesen
 
 (VöB)
 
-vom 12. Februar 2020 (Stand am 23. Januar 2023)
+vom 12. Februar 2020 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -251,7 +251,7 @@ Die Ausschreibungsunterlagen können überdies nur in einer Amtssprache des Bund
 
 <sup>1</sup> Bei fehlendem Wettbewerb kann die Auftraggeberin mit der Anbieterin ein Recht auf Einsicht in die Kalkulation vereinbaren, wenn der Auftragswert eine Million Franken erreicht.
 
-<sup>2</sup> Eine Überprüfung des Preises kann durch die zuständige interne Revision oder durch die Eidgenössische Finanzkontrolle (EFK) bei der Anbieterin und den Subunternehmerinnen durchgeführt werden. Bei einer ausländischen Anbieterin oder ausländischen Subunternehmerinnen kann die zuständige interne Revision oder die EFK die zuständige ausländische Stelle um die Durchführung der Überprüfung ersuchen, wenn ein angemessener Schutz im Sinne des Bundesgesetzes vom 19. Juni 1992[^5] über den Datenschutz gewährleistet ist.
+<sup>2</sup> Eine Überprüfung des Preises kann durch die zuständige interne Revision oder durch die Eidgenössische Finanzkontrolle (EFK) bei der Anbieterin und den Subunternehmerinnen durchgeführt werden. Bei einer ausländischen Anbieterin oder ausländischen Subunternehmerinnen kann die zuständige interne Revision oder die EFK die zuständige ausländische Stelle um die Durchführung der Überprüfung ersuchen, wenn ein angemessener Schutz im Sinne des Datenschutzgesetzes vom 25. September 2020[^5] gewährleistet ist.[^6]
 
 <sup>3</sup> Die Anbieterinnen sowie ihre Subunternehmerinnen, die wesentliche Leistungen erbringen, sind verpflichtet, dem zuständigen Prüforgan alle notwendigen Unterlagen und Informationen unentgeltlich zur Verfügung zu stellen.
 
@@ -308,7 +308,7 @@ Bekannt zu geben sind insbesondere:
 
 <sup>1</sup> Das SECO errechnet die Gesamtwerte der öffentlichen Aufträge nach Artikel 50 BöB.
 
-<sup>2</sup> Es erstellt und notifiziert die Statistiken nach Artikel XVI Absatz 4 des Protokolls vom 30. März 2012[^6] zur Änderung des Übereinkommens über das öffentliche Beschaffungswesen.
+<sup>2</sup> Es erstellt und notifiziert die Statistiken nach Artikel XVI Absatz 4 des Protokolls vom 30. März 2012[^7] zur Änderung des Übereinkommens über das öffentliche Beschaffungswesen.
 
 ###### Art. 29 Kosten und Vergütungen der KBBK (Art. 59 BöB)
 
@@ -328,16 +328,16 @@ Bekannt zu geben sind insbesondere:
 
 <sup>2</sup> Die internen Kontrollorgane der Auftraggeberinnen überwachen die Einhaltung dieser Verordnung.
 
-**Art. 31**Aufhebung und Änderung anderer Erlasse
+###### Art. 31 Aufhebung und Änderung anderer Erlasse
 
 <sup>1</sup>
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 11. Dezember 1995[^7] über das öffentliche Beschaffungswesen;
-- 2. Verordnung des UVEK vom 18. Juli 2002[^8] über die Nichtunterstellung unter das öffentliche Beschaffungsrecht.
+- 1. Verordnung vom 11. Dezember 1995[^8] über das öffentliche Beschaffungswesen;
+- 2. Verordnung des UVEK vom 18. Juli 2002[^9] über die Nichtunterstellung unter das öffentliche Beschaffungsrecht.
 
-<sup>2</sup> …[^9]
+<sup>2</sup> …[^10]
 
 ###### Art. 32 Inkrafttreten
 
@@ -363,14 +363,14 @@ Anhang 2
 
 # Massgebliche Übereinkommen zum Schutz der Umwelt <br>und zur Erhaltung der natürlichen Ressourcen
 
-- 1. Wiener Übereinkommen vom 22. März 1985[^10] zum Schutz der Ozonschicht und das im Rahmen dieses Übereinkommens geschlossene Montrealer Protokoll vom 16. September 1987[^11] über Stoffe, die zum Abbau der Ozonschicht führen
-- 2. Basler Übereinkommen vom 22. März 1989[^12] über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung
-- 3. Stockholmer Übereinkommen vom 22. Mai 2001[^13] über persistente organische Schadstoffe
-- 4. Rotterdamer Übereinkommen vom 10. September 1998[^14] über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel im internationalen Handel
-- 5. Übereinkommen vom 5. Juni 1992[^15] über die Biologische Vielfalt
-- 6. Rahmenübereinkommen der Vereinten Nationen vom 9. Mai 1992[^16] über Klimaänderungen
-- 7. Übereinkommen vom 3. März 1973[^17] über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen
-- 8. Übereinkommen vom 13. November 1979[^18] über weiträumige grenzüberschreitende Luftverunreinigung und die im Rahmen dieses Übereinkommens von der Schweiz ratifizierten acht Protokolle
+- 1. Wiener Übereinkommen vom 22. März 1985[^11] zum Schutz der Ozonschicht und das im Rahmen dieses Übereinkommens geschlossene Montrealer Protokoll vom 16. September 1987[^12] über Stoffe, die zum Abbau der Ozonschicht führen
+- 2. Basler Übereinkommen vom 22. März 1989[^13] über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung
+- 3. Stockholmer Übereinkommen vom 22. Mai 2001[^14] über persistente organische Schadstoffe
+- 4. Rotterdamer Übereinkommen vom 10. September 1998[^15] über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pflanzenschutz- und Schädlingsbekämpfungsmittel im internationalen Handel
+- 5. Übereinkommen vom 5. Juni 1992[^16] über die Biologische Vielfalt
+- 6. Rahmenübereinkommen der Vereinten Nationen vom 9. Mai 1992[^17] über Klimaänderungen
+- 7. Übereinkommen vom 3. März 1973[^18] über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen
+- 8. Übereinkommen vom 13. November 1979[^19] über weiträumige grenzüberschreitende Luftverunreinigung und die im Rahmen dieses Übereinkommens von der Schweiz ratifizierten acht Protokolle
 
 Anhang 3
 
@@ -408,16 +408,17 @@ Die Auftraggeberin kann zum Nachweis der Erfüllung der Teilnahmebedingungen und
 [^3]: SR 172.056.15
 [^4]: SR 172.010.21
 [^5]: SR 235.1
-[^6]: AS 2020 6493
-[^7]: [AS 1996 518; 1997 2779 Anhang Ziff. II 5; 2002 886, 1759; 2006 1667, 5613 Art. 30 Abs. 2 Ziff. 1; 2009 6149 Ziff. I und II; 2010 3175 Anhang 3 Ziff. 2; 2015 775; 2017 5161 Anhang 2 Ziff. II 3]
-[^8]: [AS 2002 2663; 2006 4777; 2007 4519]
-[^9]: Die Änderung kann unter AS 2020 691 konsultiert werden.
-[^10]: SR 0.814.02
-[^11]: SR 0.814.021
-[^12]: SR 0.814.05
-[^13]: SR 0.814.03
-[^14]: SR 0.916.21
-[^15]: SR 0.451.43
-[^16]: SR 0.814.01
-[^17]: SR 0.453
-[^18]: SR 0.814.32
+[^6]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 21 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^7]: AS 2020 6493
+[^8]: [AS 1996 518; 1997 2779 Anhang Ziff. II 5; 2002 886, 1759; 2006 1667, 5613 Art. 30 Abs. 2 Ziff. 1; 2009 6149 Ziff. I und II; 2010 3175 Anhang 3 Ziff. 2; 2015 775; 2017 5161 Anhang 2 Ziff. II 3]
+[^9]: [AS 2002 2663; 2006 4777; 2007 4519]
+[^10]: Die Änderung kann unter AS 2020 691 konsultiert werden.
+[^11]: SR 0.814.02
+[^12]: SR 0.814.021
+[^13]: SR 0.814.05
+[^14]: SR 0.814.03
+[^15]: SR 0.916.21
+[^16]: SR 0.451.43
+[^17]: SR 0.814.01
+[^18]: SR 0.453
+[^19]: SR 0.814.32
