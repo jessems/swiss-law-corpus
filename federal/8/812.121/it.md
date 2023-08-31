@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Legge federale del 3 ottobre 1951 sugli stupefacenti e sulle sostanze psicotrope (Legge sugli stupefacenti, LStup)"
 short: "LStup"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20230701-it-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20230901-it-xml-14.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli stupefacenti e sulle sostanze psicotrope
 
 (Legge sugli stupefacenti, LStup)[^1]
 
-del 3 ottobre 1951 (Stato 1° luglio 2023)
+del 3 ottobre 1951 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -382,7 +382,7 @@ Per ogni fornitura di stupefacenti dev’essere allestito un bollettino di conse
 
 # Capitolo 3a:[^77] Protezione e trattamento dei dati[^78]
 
-## Sezione 1: Protezione dei dati nell’ambito degli Accordi di associazione alla normativa di Schengen[^79]
+## Sezione 1: Protezione dei dati nell’ambito degli Accordi di associazione alla normativa di Schangen[^79]
 
 ###### Art. 18a Comunicazione di dati personali a uno Stato vincolato da un accordo di associazione alla normativa di Schengen
 
@@ -392,13 +392,13 @@ La comunicazione di dati personali alle autorità competenti di Stati vincolati 
 
 ###### Art. 18c Diritto d’accesso
 
-Il diritto d’accesso è retto dalle disposizioni federali o cantonali in materia di protezione dei dati.[^82] Il detentore della collezione di dati fornisce inoltre le informazioni di cui dispone sull’origine dei dati.
+Il diritto d’accesso è retto dalle disposizioni federali o cantonali in materia di protezione dei dati.[^82] ...[^83]
 
-## Sezione 2: Trattamento dei dati[^83]
+## Sezione 2: Trattamento dei dati[^84]
 
-###### Art. 18d[^84] In relazione alla cura di tossicomani
+###### Art. 18d[^85] In relazione alla cura di tossicomani
 
-<sup>1</sup> Le autorità e le istituzioni competenti per l’esecuzione della presente legge hanno il diritto di trattare dati personali, dati personali degni di particolare protezione e profili della personalità allo scopo di verificare le condizioni e l’andamento delle cure prestate a tossicomani.
+<sup>1</sup> Le autorità e le istituzioni competenti per l’esecuzione della presente legge hanno il diritto di trattare dati personali, inclusi dati personali degni di particolare protezione, allo scopo di verificare le condizioni e l’andamento delle cure prestate a tossicomani.[^86]
 
 <sup>2</sup> Garantiscono la protezione dei dati di cui al capoverso 1 mediante misure tecniche e organizzative.
 
@@ -411,7 +411,7 @@ Il Consiglio federale definisce i dettagli, in particolare:
 - c. i flussi di dati;
 - d. i diritti d’accesso.
 
-###### Art. 18e[^85] In relazione alle autorizzazioni di cui agli articoli 4, 5 e 8
+###### Art. 18e[^87] In relazione alle autorizzazioni di cui agli articoli 4, 5 e 8
 
 <sup>1</sup>
 
@@ -428,7 +428,7 @@ Il Consiglio federale stabilisce:
 - a. i dati che possono essere trattati;
 - b. i termini di conservazione dei dati.
 
-###### Art. 18f[^86] In relazione ai medicamenti a base di canapa
+###### Art. 18f[^88] In relazione ai medicamenti a base di canapa
 
 <sup>1</sup> L’UFSP gestisce un sistema d’informazione per il trattamento dei dati secondo l’articolo 8*b*.
 
@@ -449,9 +449,9 @@ Il Consiglio federale stabilisce:
 
 # Capitolo 4: Disposizioni penali
 
-## Sezione 1: Atti punibili[^87]
+## Sezione 1: Atti punibili[^89]
 
-###### Art. 19[^88]
+###### Art. 19[^90]
 
 <sup>1</sup>
 
@@ -467,7 +467,7 @@ Il Consiglio federale stabilisce:
 
 <sup>2</sup>
 
-L’autore è punito con una pena detentiva non inferiore a un anno se:[^89]
+L’autore è punito con una pena detentiva non inferiore a un anno se:[^91]
 
 - a. sa o deve presumere che l’infrazione può mettere direttamente o indirettamente in pericolo la salute di molte persone;
 - b. agisce come membro di una banda costituitasi per esercitare sistematicamente il traffico illecito di stupefacenti;
@@ -481,33 +481,33 @@ Il giudice può attenuare la pena secondo il suo libero apprezzamento:
 - a. in caso di infrazione ai sensi del capoverso 1 lettera g;
 - b. in caso di infrazione ai sensi del capoverso 2, se l’autore è tossicomane e l’infrazione era destinata a finanziare il proprio consumo di stupefacenti.
 
-<sup>4</sup> È altresì punibile in virtù delle disposizioni di cui ai capoversi 1 e 2 chiunque ha commesso l’atto all’estero, si trova in Svizzera e non è estradato, sempreché l’atto sia punibile anche nel luogo in cui è stato commesso. Si applica però la legge di tale luogo se è più favorevole all’autore. L’articolo 6 del Codice penale[^90] è applicabile.
+<sup>4</sup> È altresì punibile in virtù delle disposizioni di cui ai capoversi 1 e 2 chiunque ha commesso l’atto all’estero, si trova in Svizzera e non è estradato, sempreché l’atto sia punibile anche nel luogo in cui è stato commesso. Si applica però la legge di tale luogo se è più favorevole all’autore. L’articolo 6 del Codice penale[^92] è applicabile.
 
-###### Art. 19<sup>bis</sup> [^91]
+###### Art. 19<sup>bis</sup> [^93]
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, senza indicazione medica, offre, fornisce o rende accessibili in altro modo stupefacenti a una persona di età inferiore ai 18 anni.
 
-###### Art. 19a[^92]
+###### Art. 19a[^94]
 
-<sup>1.</sup> Chiunque, senza essere autorizzato, consuma intenzionalmente stupefacenti oppure chiunque commette un’infrazione giusta l’articolo 19 per assicurarsi il proprio consumo, è punito con la multa[^93].
+<sup>1.</sup> Chiunque, senza essere autorizzato, consuma intenzionalmente stupefacenti oppure chiunque commette un’infrazione giusta l’articolo 19 per assicurarsi il proprio consumo, è punito con la multa[^95].
 
 <sup>2.</sup> Nei casi poco gravi si può abbandonare il procedimento o prescindere da ogni pena. Può essere pronunciato un avvertimento.
 
 <sup>3.</sup> Si può prescindere dall’azione penale se l’autore, per aver consumato stupefacenti, sottostà o si sottopone a un’assistenza sorvegliata dal medico. L’azione penale è eseguita se l’autore si sottrae all’assistenza o al trattamento.
 
-<sup>4.</sup> Se l’autore è tossicomane, il giudice può ordinare il collocamento in una struttura specializzata. Gli articoli 60 e 63 del Codice penale[^94] si applicano per analogia.[^95]
+<sup>4.</sup> Se l’autore è tossicomane, il giudice può ordinare il collocamento in una struttura specializzata. Gli articoli 60 e 63 del Codice penale[^96] si applicano per analogia.[^97]
 
-###### Art. 19b[^96]
+###### Art. 19b[^98]
 
 <sup>1</sup> Chiunque prepara un’esigua quantità di stupefacenti soltanto per il proprio consumo o ne fornisce gratuitamente un’esigua quantità a una persona di età superiore ai 18 anni per renderne possibile il simultaneo consumo in comune non è punibile.
 
-<sup>2</sup> Per esigua quantità si intendono 10 grammi di uno stupefacente che produce effetti del tipo della canapa.[^97]
+<sup>2</sup> Per esigua quantità si intendono 10 grammi di uno stupefacente che produce effetti del tipo della canapa.[^99]
 
-###### Art. 19c[^98]
+###### Art. 19c[^100]
 
 Chiunque intenzionalmente istiga o tenta di istigare altri a consumare illecitamente stupefacenti, è punito con la multa.
 
-###### Art. 20[^99]
+###### Art. 20[^101]
 
 <sup>1</sup>
 
@@ -515,24 +515,24 @@ Chiunque intenzionalmente istiga o tenta di istigare altri a consumare illecitam
 
 - a. presenta una domanda con indicazioni false per procurare a sé o ad altri un’autorizzazione d’importazione, di transito o d’esportazione;
 - b. senza autorizzazione, in Svizzera o all’estero, avvia ad altro luogo di destinazione stupefacenti o sostanze di cui all’articolo 3 capoverso 1 per i quali è titolare di un’autorizzazione di esportazione svizzera;
-- c.[^100] senza autorizzazione, coltiva, fabbrica, importa, esporta, deposita, usa o mette in commercio sostanze di cui all’articolo 3 capoverso 1, nonché sostanze e preparati di cui all’articolo 7;
-- d. in qualità di operatore sanitario[^101], usa o dispensa stupefacenti diversamente da quanto previsto negli articoli 11 o 13;
+- c.[^102] senza autorizzazione, coltiva, fabbrica, importa, esporta, deposita, usa o mette in commercio sostanze di cui all’articolo 3 capoverso 1, nonché sostanze e preparati di cui all’articolo 7;
+- d. in qualità di operatore sanitario[^103], usa o dispensa stupefacenti diversamente da quanto previsto negli articoli 11 o 13;
 - e. in qualità di medico o veterinario, prescrive stupefacenti diversamente da quanto previsto nell’articolo 11.
 
-<sup>2</sup> L’autore è punito con una pena detentiva non inferiore a un anno se, trafficando per mestiere, realizza una grossa cifra d’affari o un guadagno considerevole. ...[^102]
+<sup>2</sup> L’autore è punito con una pena detentiva non inferiore a un anno se, trafficando per mestiere, realizza una grossa cifra d’affari o un guadagno considerevole. ...[^104]
 
-###### Art. 21[^103]
+###### Art. 21[^105]
 
 <sup>1</sup>
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, intenzionalmente:
 
-- a.[^104] non effettua le notificazioni previste negli articoli 11 capoverso 1<sup>bis</sup>, 16 e 17 capoversi 2 e 3, non allestisce i bollettini di consegna e i registri di controllo prescritti, vi iscrive indicazioni false od omette di iscrivervi indicazioni cui è tenuto;
+- a.[^106] non effettua le notificazioni previste negli articoli 11 capoverso 1<sup>bis</sup>, 16 e 17 capoversi 2 e 3, non allestisce i bollettini di consegna e i registri di controllo prescritti, vi iscrive indicazioni false od omette di iscrivervi indicazioni cui è tenuto;
 - b. si serve di bollettini di consegna o di registri di controllo contenenti indicazioni false o incomplete.
 
-<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^105]
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^107]
 
-###### Art. 22[^106]
+###### Art. 22[^108]
 
 È punito con la multa chiunque, intenzionalmente o per negligenza:
 
@@ -541,47 +541,47 @@ Chiunque intenzionalmente istiga o tenta di istigare altri a consumare illecitam
 - c. viola gli obblighi di deposito e di conservazione;
 - d. contravviene a una disposizione di esecuzione del Consiglio federale o del dipartimento competente la cui violazione è dichiarata punibile oppure a una decisione notificatagli sotto comminatoria della pena prevista nel presente articolo.
 
-###### Art. 23[^107]
+###### Art. 23[^109]
 
 <sup>1</sup> La pena è adeguatamente aumentata per il funzionario incaricato dell’esecuzione della presente legge, che commette intenzionalmente un’infrazione secondo gli articoli 19 a 22.
 
-<sup>2</sup> Il funzionario incaricato di combattere il traffico illecito di stupefacenti che, a fini d’inchiesta, accetta un’offerta di stupefacenti non è punibile neppure qualora non riveli la sua identità e la sua funzione.[^108]
+<sup>2</sup> Il funzionario incaricato di combattere il traffico illecito di stupefacenti che, a fini d’inchiesta, accetta un’offerta di stupefacenti non è punibile neppure qualora non riveli la sua identità e la sua funzione.[^110]
 
-###### Art. 24[^109]
+###### Art. 24[^111]
 
-<sup>1</sup> I vantaggi pecuniari illeciti collocati in Svizzera sono devoluti allo Stato anche quando l’infrazione è stata commessa all’estero. Se manca un foro di cui all’articolo 32 del Codice di procedura penale del 5 ottobre 2007[^110] (CPP), il Cantone in cui si trovano i beni è competente per la confisca.[^111]
+<sup>1</sup> I vantaggi pecuniari illeciti collocati in Svizzera sono devoluti allo Stato anche quando l’infrazione è stata commessa all’estero. Se manca un foro di cui all’articolo 32 del Codice di procedura penale del 5 ottobre 2007[^112] (CPP), il Cantone in cui si trovano i beni è competente per la confisca.[^113]
 
-<sup>2</sup> Le autorità competenti mettono al sicuro gli stupefacenti loro affidati in esecuzione della presente legge e provvedono a utilizzarli o a distruggerli.[^112]
+<sup>2</sup> Le autorità competenti mettono al sicuro gli stupefacenti loro affidati in esecuzione della presente legge e provvedono a utilizzarli o a distruggerli.[^114]
 
-###### Art. 25[^113]
+###### Art. 25[^115]
 
 ###### Art. 26
 
-In mancanza di prescrizioni della presente legge, sono applicabili le disposizioni generali del Codice penale svizzero[^114].
+In mancanza di prescrizioni della presente legge, sono applicabili le disposizioni generali del Codice penale svizzero[^116].
 
-###### Art. 27[^115]
+###### Art. 27[^117]
 
-<sup>1</sup> Sono fatte salve le disposizioni speciali del Codice penale[^116] e le disposizioni della legge del 20 giugno 2014[^117] sulle derrate alimentari.[^118]
+<sup>1</sup> Sono fatte salve le disposizioni speciali del Codice penale[^118] e le disposizioni della legge del 20 giugno 2014[^119] sulle derrate alimentari.[^120]
 
-<sup>2</sup> In caso di importazione, esportazione o transito non autorizzati di stupefacenti secondo l’articolo 19, le disposizioni penali della legge del 18 marzo 2005[^119] sulle dogane e dell’ordinanza del 29 marzo 2000[^120] relativa alla legge federale concernente l’imposta sul valore aggiunto non sono applicabili.
+<sup>2</sup> In caso di importazione, esportazione o transito non autorizzati di stupefacenti secondo l’articolo 19, le disposizioni penali della legge del 18 marzo 2005[^121] sulle dogane e dell’ordinanza del 29 marzo 2000[^122] relativa alla legge federale concernente l’imposta sul valore aggiunto non sono applicabili.
 
-## Sezione 2: Perseguimento penale[^121]
+## Sezione 2: Perseguimento penale[^123]
 
-###### Art. 28[^122]
+###### Art. 28[^124]
 
 <sup>1</sup> Il perseguimento penale spetta ai Cantoni.
 
-<sup>2</sup> Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^123] sul diritto penale amministrativo si applicano anche in caso di perseguimento penale da parte delle autorità cantonali.
+<sup>2</sup> Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^125] sul diritto penale amministrativo si applicano anche in caso di perseguimento penale da parte delle autorità cantonali.
 
 <sup>3</sup> Le sentenze, i decreti penali e le decisioni di abbandono pronunciati nei casi di cui all’articolo 19 capoverso 2 devono essere immediatamente comunicati, nel loro testo integrale, all’Ufficio federale di polizia se l’accusa ha chiesto una pena detentiva senza sospensione condizionale.
 
-###### Art. 28a[^124]
+###### Art. 28a[^126]
 
-Le infrazioni di cui agli articoli 20–22 accertate nell’ambito di esecuzione della Confederazione dalla competente autorità federale sono perseguite e giudicate da quest’ultima. La procedura è retta dalla legge federale del 22 marzo 1974[^125] sul diritto penale amministrativo.
+Le infrazioni di cui agli articoli 20–22 accertate nell’ambito di esecuzione della Confederazione dalla competente autorità federale sono perseguite e giudicate da quest’ultima. La procedura è retta dalla legge federale del 22 marzo 1974[^127] sul diritto penale amministrativo.
 
-###### Art. 28b a 28l[^126]
+###### Art. 28b a 28l[^128]
 
-# Capitolo 5:[^127] Compiti dei Cantoni e della Confederazione
+# Capitolo 5:[^129] Compiti dei Cantoni e della Confederazione
 
 ## Sezione 1: Compiti della Confederazione
 
@@ -593,11 +593,11 @@ Le infrazioni di cui agli articoli 20–22 accertate nell’ambito di esecuzione
 
 <sup>3</sup> La Confederazione e i Cantoni collaborano nell’adempimento dei compiti che incombono loro in virtù della presente legge e coordinano le loro misure. Possono coinvolgere altre organizzazioni interessate.
 
-<sup>4</sup> ...[^128]
+<sup>4</sup> ...[^130]
 
 ###### Art. 29a
 
-<sup>1</sup> L’UFSP provvede alla valutazione scientifica delle misure adottate in virtù della presente legge. Può trasmettere in forma anonima all’Ufficio federale di statistica i dati di cui agli articoli 18*d–*18*f*per analisi e pubblicazione.[^129]
+<sup>1</sup> L’UFSP provvede alla valutazione scientifica delle misure adottate in virtù della presente legge. Può trasmettere in forma anonima all’Ufficio federale di statistica i dati di cui agli articoli 18*d–*18*f*per analisi e pubblicazione.[^131]
 
 <sup>2</sup> Dopo la conclusione di valutazioni importanti, il Dipartimento federale dell’interno riferisce sui risultati al Consiglio federale e alle competenti commissioni dell’Assemblea federale e sottopone loro proposte circa l’ulteriore procedere.
 
@@ -607,7 +607,7 @@ Le infrazioni di cui agli articoli 20–22 accertate nell’ambito di esecuzione
 
 ###### Art. 29b
 
-<sup>1</sup> Nell’ambito della lotta contro il traffico illecito di stupefacenti, l’Ufficio federale di polizia adempie i compiti di un centro nazionale di analisi, di coordinamento e d’indagine conformemente alla legge federale del 7 ottobre 1994[^130] sugli Uffici centrali di polizia giudiziaria della Confederazione.
+<sup>1</sup> Nell’ambito della lotta contro il traffico illecito di stupefacenti, l’Ufficio federale di polizia adempie i compiti di un centro nazionale di analisi, di coordinamento e d’indagine conformemente alla legge federale del 7 ottobre 1994[^132] sugli Uffici centrali di polizia giudiziaria della Confederazione.
 
 <sup>2</sup>
 
@@ -618,7 +618,7 @@ L’Ufficio federale di polizia adempie i compiti seguenti:
 - c.
   cura i contatti con:
   - 1. gli uffici interessati dell’Amministrazione federale (UFSP, Direzione generale delle dogane),
-  - 2.[^131] la Posta svizzera,
+  - 2.[^133] la Posta svizzera,
   - 3. il Servizio per compiti speciali (DFGP),
   - 4. le autorità cantonali di polizia,
   - 5. gli uffici centrali degli altri Paesi,
@@ -626,7 +626,7 @@ L’Ufficio federale di polizia adempie i compiti seguenti:
 
 <sup>3</sup> Gli organi doganali e del Corpo delle guardie di confine segnalano all’Ufficio federale di polizia le infrazioni alla presente legge affinché siano comunicate alle autorità estere e internazionali; informano anche i Cantoni.
 
-<sup>4</sup> All’assunzione di prove nell’ambito dell’assistenza giudiziaria internazionale in procedimenti penali riguardanti stupefacenti si applicano le pertinenti disposizioni del Codice di procedura penale del 5 ottobre 2007[^132].
+<sup>4</sup> All’assunzione di prove nell’ambito dell’assistenza giudiziaria internazionale in procedimenti penali riguardanti stupefacenti si applicano le pertinenti disposizioni del Codice di procedura penale del 5 ottobre 2007[^134].
 
 ###### Art. 29c
 
@@ -659,11 +659,11 @@ I Cantoni emanano le disposizioni necessarie per l’esecuzione del diritto fede
 
 <sup>1</sup> I Governi cantonali riferiscono regolarmente al Consiglio federale sull’esecuzione della presente legge e sulle osservazioni fatte in proposito e mettono a disposizione i dati necessari (art. 29*c* cpv. 2).
 
-<sup>2</sup> I Cantoni sono tenuti a notificare tempestivamente all’Ufficio federale di polizia, conformemente alle disposizioni della legge federale del 7 ottobre 1994[^133] sugli Uffici centrali di polizia giudiziaria della Confederazione, qualsiasi procedimento penale promosso per infrazione alla presente legge. Le relative informazioni sono in linea di principio trasmesse per via elettronica o introdotte direttamente nei sistemi di elaborazione dei dati dell’Ufficio federale di polizia. Il Consiglio federale disciplina i dettagli.
+<sup>2</sup> I Cantoni sono tenuti a notificare tempestivamente all’Ufficio federale di polizia, conformemente alle disposizioni della legge federale del 7 ottobre 1994[^135] sugli Uffici centrali di polizia giudiziaria della Confederazione, qualsiasi procedimento penale promosso per infrazione alla presente legge. Le relative informazioni sono in linea di principio trasmesse per via elettronica o introdotte direttamente nei sistemi di elaborazione dei dati dell’Ufficio federale di polizia. Il Consiglio federale disciplina i dettagli.
 
 # Capitolo 6: Disposizioni finali
 
-###### Art. 30[^134]
+###### Art. 30[^136]
 
 <sup>1</sup> Il Consiglio federale emana le disposizioni necessarie per l’esecuzione della presente legge.
 
@@ -671,13 +671,13 @@ I Cantoni emanano le disposizioni necessarie per l’esecuzione del diritto fede
 
 <sup>3</sup> Nel rilasciare autorizzazioni a organizzazioni, istituzioni e autorità ai sensi dell’articolo 14*a*, il Consiglio federale definisce, caso per caso, le attribuzioni, le condizioni da adempiere per il loro esercizio e le modalità di controllo. Se necessario, nel disciplinare il controllo può emanare disposizioni deroganti alla legge.
 
-###### Art. 31 a 34[^135]
+###### Art. 31 a 34[^137]
 
-###### Art. 35[^136]
+###### Art. 35[^138]
 
-###### Art. 36[^137]
+###### Art. 36[^139]
 
-###### Art. 36a[^138] Disposizioni transitorie della modifica del 19 marzo 2021
+###### Art. 36a[^140] Disposizioni transitorie della modifica del 19 marzo 2021
 
 <sup>1</sup> Il Consiglio federale stabilisce fino a quando le autorizzazioni eccezionali rilasciate dall’UFSP in virtù del diritto anteriore per la coltivazione, l’importazione, la fabbricazione e la messa in commercio a fini medici di stupefacenti con effetti del tipo della canapa rimangono valide dopo l’entrata in vigore della modifica del 19 marzo 2021.
 
@@ -685,149 +685,149 @@ I Cantoni emanano le disposizioni necessarie per l’esecuzione del diritto fede
 
 ###### Art. 37
 
-<sup>1</sup> Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
+<sup>1</sup> Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.<sup>2</sup> A contare dalla sua entrata in vigore, sono abrogate la legge federale del 2 ottobre 1924[^141] sui prodotti stupefacenti, come pure le disposizioni contrarie delle leggi e ordinanze federali e cantonali.
 
-<sup>2</sup> A contare dalla sua entrata in vigore, sono abrogate la legge federale del 2 ottobre 1924[^139] sui prodotti stupefacenti, come pure le disposizioni contrarie delle leggi e ordinanze federali e cantonali.
+Data dell’entrata in vigore: 1° giugno 1952[^142]
 
-Data dell’entrata in vigore: 1° giugno 1952[^140]
-
-[^1]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° lug. 1996 (RU 1996 1677; FF 1994 III 1137).
+[^1]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° lug. 1996 (RU 1996 1677; FF 1994 III 1137).
 [^2]: RS 101
 [^3]: Nuovo testo giusta il n. 7 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010 (RU 2010 3387; FF 2009 5873).
 [^4]: FF 1951 I 829 ediz. ted. 841 ediz. franc.
-[^5]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106). Secondo la medesima disposizione, il testo è stato distribuito in capitoli e sezioni, al moltiplicativo bis è stata sostituita la lett. a.
-[^6]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^7]: Introdotto dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^8]: Introdotto dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^5]: Nuovo testo giusta la cifra I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106). Secondo la medesima disposizione, il testo è stato distribuito in capitoli e sezioni, al moltiplicativo bis è stata sostituita la lett. a.
+[^6]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^7]: Introdotto dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^8]: Introdotto dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 [^9]: RS 812.21
-[^10]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^11]: Introdotto dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^12]: Introdotto dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^13]: Introdotto dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^14]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^15]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
-[^16]: Introdotto dal n. I della LF del 18 dic. 1968 (RU 1970 9; FF 1968 I 489). Abrogato dal n. I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^17]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° lug. 1996 (RU 1996 1677; FF 1994 III 1137).
-[^18]: Introdotto dal n. I della LF del 24 mar. 1995 (RU 1996 1677; FF 1994 III 1137). Abrogato dal n. I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^19]: Introdotto dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^10]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^11]: Introdotto dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^12]: Introdotto dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^13]: Introdotto dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^14]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^15]: Nuovo testo giusta la cifra I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
+[^16]: Introdotto dalla cifra I della LF del 18 dic. 1968 (RU 1970 9; FF 1968 I 489). Abrogato dal n. I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^17]: Introdotto dalla cifra I della LF del 24 mar. 1995, in vigore dal 1° lug. 1996 (RU 1996 1677; FF 1994 III 1137).
+[^18]: Introdotto dalla cifra I della LF del 24 mar. 1995 (RU 1996 1677; FF 1994 III 1137). Abrogato dalla cifra I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^19]: Introdotto dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 [^20]: RS 311.0
 [^21]: Nuovo testo giusta la correzione del 20 feb. 2013, pubblicata il 4 apr. 2013 (RU 2013 973).
 [^22]: In vigore dal 1° gen. 2010 (RU 2009 2623).
-[^23]: Abrogato dal n. I della LF del 19 mar. 2021, con effetto dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
-[^24]: [RU 1984 28; 1992 1027 art. 19; 1993 901 all. 3 n. 3, 2080 all. n. 9; 1996 99; 2000 1858; 2003 4265; 2004 4261; 2006 2197 all. n. 39; 2008 433; 2010 651; 2011 4497 n. I 1; 2012 3655 n. I 13; 2013 2639. RU 2013 4425 art. 57]. Vedi ora la LF del 14 dic. 2012 sulla promozione della ricerca e dell’innovazione (RS 420.1).
-[^25]: Introdotta dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^26]: Nuova espr. giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391). Di detta mod. è tenuto conto in tutto il presente testo.
-[^27]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^28]: Nuova espr. giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^29]: Introdotta dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^30]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^23]: Abrogato dalla cifra II della LF del 19 mar. 2021, con effetto dal 1° ago. 2022 (RU 2022 385, 491; FF 2020 5391).
+[^24]: [RU 1984 28; 1992 1027 art. 19; 1993 901 all. 3 n. 3, 2080 all. n. 9; 1996 99; 2000 1858; 2003 4265; 2004 4261; 2006 2197 all. n. 39; 2008 433; 2010 651; 2011 4497 cifra I n. 1; 2012 3655 cifra I n. 13; 2013 2639. RU 2013 4425 art. 57]. Vedi ora la LF del 14 dic. 2012 sulla promozione della ricerca e dell’innovazione (RS 420.1).
+[^25]: Introdotta dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^26]: Nuova espr. giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391). Di detta mod. è tenuto conto in tutto il presente testo.
+[^27]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^28]: Nuova espr. giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^29]: Introdotta dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^30]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 [^31]: Introdotto dall’art. 3 n. 9 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. f).
 [^32]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^33]: Introdotta dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^34]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^35]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^36]: Introdotta dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^37]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^38]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
-[^39]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
-[^40]: Abrogato dal n. I della LF del 20 mar. 1975, con effetto dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
-[^41]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
-[^42]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
-[^43]: Introdotto dal n. I del DF del 9 ott. 1998 sulla prescrizione medica d’eroina (RU 1998 2293; FF 1998 I 1161). Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
-[^44]: Introdotto dal n. I del DF del 9 ott. 1998 sulla prescrizione medica d’eroina (RU 1998 2293; FF 1998 I1161). Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
-[^45]: Nuova espr. giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391). Di detta mod. è tenuto conto in tutto il presente testo.
-[^46]: Introdotto dal n. I del DF del 9 ott. 1998 sulla prescrizione medica d’eroina (RU 1998 2293; FF 1998 I1161). Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^47]: Introdotto giusta il n. I del DF del 9 ott. 1998 sulla prescrizione medica d’eroina (RU 1998 2293; FF 1998 I1161). Nuovo testo giusta il n. I della LF del 25 set. 2020, in vigore dal 15 mag. 2021 al 14 mag. 2031 (RU 2021 216; FF 2019 2187).
+[^33]: Introdotta dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^34]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^35]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^36]: Introdotta dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^37]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^38]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
+[^39]: Nuovo testo giusta la cifra I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
+[^40]: Abrogato dalla cifra I della LF del 20 mar. 1975, con effetto dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
+[^41]: Nuovo testo giusta la cifra I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
+[^42]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
+[^43]: Introdotto dalla cifra I del DF del 9 ott. 1998 sulla prescrizione medica d’eroina (RU 1998 2293; FF 1998 I 1161). Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
+[^44]: Introdotto dalla cifra I del DF del 9 ott. 1998 sulla prescrizione medica d’eroina (RU 1998 2293; FF 1998 I1161). Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
+[^45]: Nuova espr. giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391). Di detta mod. è tenuto conto in tutto il presente testo.
+[^46]: Introdotto dalla cifra I del DF del 9 ott. 1998 sulla prescrizione medica d’eroina (RU 1998 2293; FF 1998 I1161). Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^47]: Introdotto giusta la cifra I del DF del 9 ott. 1998 sulla prescrizione medica d’eroina (RU 1998 2293; FF 1998 I1161). Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 15 mag. 2021 al 14 mag. 2031 (RU 2021 216; FF 2019 2187).
 [^48]: RS 641.31
-[^49]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 al 31 lug. 2029 (RU 2022 385; FF 2020 5391).
+[^49]: Introdotto dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 al 31 lug. 2029 (RU 2022 385; FF 2020 5391).
 [^50]: O del 14 nov. 2018 sull’autorizzazione dei medicamenti (RS 812.212.1). Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
 [^51]: Testo rettificato dalla CdR dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^52]: RS 811.11
-[^53]: Nuovo testo giusta il n. II 1 della LF del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2015 2257).
-[^54]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^55]: Introdotto dal n. I della LF del 18 dic. 1968 (RU 1970 9; FF 1968 I 489). Abrogato dal n. I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^56]: Abrogato dal n. II 1 della LF del 20 mar. 2015, con effetto dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2015 2257).
+[^53]: Nuovo testo giusta la cifra II n. 1 della LF del 20 mar. 2015, in vigore dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2015 2257).
+[^54]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^55]: Introdotto dalla cifra I della LF del 18 dic. 1968 (RU 1970 9; FF 1968 I 489). Abrogato dal n. I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^56]: Abrogato dalla cifra II n. 1 della LF del 20 mar. 2015, con effetto dal 1° gen. 2018 (RU 2015 5081, 2017 2703; FF 2015 2257).
 [^57]: RS 811.11
 [^58]: Nuovo testo giusta l’all. n. 5 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
-[^59]: Introdotto dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^60]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^59]: Introdotto dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^60]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 [^61]: Definizione: O del 14 nov. 2018 sull’autorizzazione dei medicamenti (RS 812.212.1). Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-[^62]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^62]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 [^63]: RS 311.0. Vedi anche l’art. 321bis.
-[^64]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^65]: Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
-[^66]: Introdotto dal n. I della LF del 18 dic. 1968 (RU 1970 9; FF 1968 I 489). Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^67]: Abrogato dal n. I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^68]: Introdotti dal n. I della LF del 20 mar. 1975 (RU 1975 1220; FF 1973 I 1106). Abrogati dal n. I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^69]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^64]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^65]: Introdotto dalla cifra I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
+[^66]: Introdotto dalla cifra I della LF del 18 dic. 1968 (RU 1970 9; FF 1968 I 489). Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^67]: Abrogato dalla cifra I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^68]: Introdotti dalla cifra I della LF del 20 mar. 1975 (RU 1975 1220; FF 1973 I 1106). Abrogati dalla cifra I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^69]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 [^70]: Definizione: O del 14 nov. 2018 sull’autorizzazione dei medicamenti (RS 812.212.1). Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-[^71]: Nuovo testo giusta il n. I della LF del 18 dic. 1968, in vigore dal 1° gen. 1970 (RU 1970 9 13; FF 1968 I 489).
-[^72]: Nuovo testo giusta l’all. n. II 3 della LF del 15 dic. 2000 sugli agenti terapeutici, in vigore dal 1° gen. 2002 (RU 2001 2790; FF 1999 III 2959).
-[^73]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^74]: Introdotto dal n. I della LF del 18 dic. 1968, in vigore dal 1° gen. 1970 (RU 1970 9 13; FF 1968 I 489).
-[^75]: Nuovo testo giusta il n. I della LF del 18 dic. 1968, in vigore dal 1° gen. 1970 (RU 1970 9; FF 1968 I 489).
+[^71]: Nuovo testo giusta la cifra I della LF del 18 dic. 1968, in vigore dal 1° gen. 1970 (RU 1970 9 13; FF 1968 I 489).
+[^72]: Nuovo testo giusta l’all. cifra II n. 3 della LF del 15 dic. 2000 sugli agenti terapeutici, in vigore dal 1° gen. 2002 (RU 2001 2790; FF 1999 III 2959).
+[^73]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^74]: Introdotto dalla cifra I della LF del 18 dic. 1968, in vigore dal 1° gen. 1970 (RU 1970 9 13;FF 1968 I 489).
+[^75]: Nuovo testo giusta la cifra I della LF del 18 dic. 1968, in vigore dal 1° gen. 1970 (RU 1970 9; FF 1968 I 489).
 [^76]: RS 311.0. Vedi anche l’art. 321bis.
 [^77]: Introdotto dall’art. 3 n. 9 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. f).
-[^78]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
-[^79]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
+[^78]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
+[^79]: Introdotto dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
 [^80]: Acc. del 26 ott. 2004 tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.31); Acc. del 20 apr. 2005 tra la Confederazione Svizzera e il Regno di Danimarca riguardante la costituzione di diritti e di doveri tra i due Stati in vista della cooperazione Schengen (RS 0.362.33); Acc. del 17 dic. 2004 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia (RS 0.362.32); Prot. del 28 feb. 2008 tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (RS 0.362.311).
 [^81]: Abrogato dal n. 7 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010 3387; FF 2009 5873).
 [^82]: Nuovo testo giusta il n. 7 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010 (RU 2010 3387; FF 2009 5873).
-[^83]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
-[^84]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
-[^85]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
-[^86]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 al 31 lug. 2029 (RU 2022 385; FF 2020 5391).
-[^87]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451; FF 2011 7269 7295).
-[^88]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^89]: Nuovo testo giusta il n. I 29 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^90]: RS 311.0
-[^91]: Introdotto dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^92]: Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
-[^93]: Nuova espr. giusta l’all. n. 3 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 II 1669). Di detta mod. è tenuto conto in tutto il presente testo.
-[^94]: RS 311.0
-[^95]: Nuovo testo giusta il n. I 29 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^96]: Introdotto dal n. I della LF del 20 mar. 1975 (RU 1975 1220; FF 1973 I 1106). Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^97]: Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451; FF 2011 7269 7295).
-[^98]: Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
-[^99]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^100]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
-[^101]: Definizione: O del 14 nov. 2018 sull’autorizzazione dei medicamenti (RS 812.212.1). Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-[^102]: Per. abrogato dal n. I 29 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^103]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^104]: Nuovo testo giusta il n. I 29 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^105]: Nuovo testo giusta il n. I 29 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^106]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^107]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
-[^108]: Nuovo testo giusta l’art. 24 n. 2. della LF del 20 giu. 2003 sull’inchiesta mascherata, in vigore dal 1° gen. 2005 (RU 2004 1409; FF 1998 III 3319).
-[^109]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
-[^110]: RS 312.0
-[^111]: Nuovo testo del per. giusta l’all. 1 n. II 27 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-[^112]: Introdotto dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^113]: Abrogato dal n. I della LF del 20 mar. 1975, con effetto dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
-[^114]: RS 311.0. Vedi anche l’art. 321bis.
-[^115]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^116]: RS 311.0
-[^117]: RS 817.0
-[^118]: Nuovo testo giusta l’all. n. II 4 della L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
-[^119]: RS 631.0
-[^120]: [RU 2000 1347; 2001 3294 n. II 4; 2004 5387; 2006 2353, 4705 n. II 45; 2007 1469 all. 4 n. 24, 6657 all. n. 9. RU 2009 6743 art. 163]. Vedi ora l’O del 27 nov. 2009 (RS 641.201).
-[^121]: Introdotto dal n. I della LF del 28 set. 2012 (RU 2013 1451; FF 2011 7269 7295). Nuovo testo giusta l’all. n. II 3 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
-[^122]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^123]: RS 313.0
-[^124]: Introdotto dal n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^83]: Per. abrogato dall’all. 1 cifra II n. 73 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^84]: Introdotto dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
+[^85]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
+[^86]: Nuovo testo giusta la cifra II della LF del 19 mar. 2021, in vigore dal 1° set. 2023 (RU 2022 385, 491; FF 2020 5391).
+[^87]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
+[^88]: Introdotto dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 al 31 lug. 2029 (RU 2022 385; FF 2020 5391).
+[^89]: Introdotto dalla cifra I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451; FF 2011 7269 7295).
+[^90]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^91]: Nuovo testo giusta la cifra I n. 29 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^92]: RS 311.0
+[^93]: Introdotto dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^94]: Introdotto dalla cifra I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
+[^95]: Nuova espr. giusta l’all. n. 3 della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 II 1669). Di detta mod. è tenuto conto in tutto il presente testo.
+[^96]: RS 311.0
+[^97]: Nuovo testo giusta la cifra I n. 29 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^98]: Introdotto dalla cifra I della LF del 20 mar. 1975 (RU 1975 1220; FF 1973 I 1106). Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^99]: Introdotto dalla cifra I della LF del 28 set. 2012, in vigore dal 1° ott. 2013 (RU 2013 1451; FF 2011 7269 7295).
+[^100]: Introdotto dalla cifra I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
+[^101]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^102]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
+[^103]: Definizione: O del 14 nov. 2018 sull’autorizzazione dei medicamenti (RS 812.212.1). Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
+[^104]: Per. abrogato dalla cifra I n. 29 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^105]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^106]: Nuovo testo giusta la cifra I n. 29 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^107]: Nuovo testo giusta la cifra I n. 29 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^108]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^109]: Nuovo testo giusta la cifra I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
+[^110]: Nuovo testo giusta l’art. 24 n. 2. della LF del 20 giu. 2003 sull’inchiesta mascherata, in vigore dal 1° gen. 2005 (RU 2004 1409; FF 1998 III 3319).
+[^111]: Nuovo testo giusta la cifra I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
+[^112]: RS 312.0
+[^113]: Nuovo testo del per. giusta l’all. 1 cifra II n. 27 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^114]: Introdotto dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^115]: Abrogato dalla cifra I della LF del 20 mar. 1975, con effetto dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
+[^116]: RS 311.0. Vedi anche l’art. 321bis.
+[^117]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^118]: RS 311.0
+[^119]: RS 817.0
+[^120]: Nuovo testo giusta l’all. cifra II n. 4 della L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
+[^121]: RS 631.0
+[^122]: [RU 2000 1347; 2001 3294 cifra II n. 4; 2004 5387; 2006 2353, 4705 cifra II n. 45; 2007 1469 all. 4 n. 24, 6657 all. n. 9. RU 2009 6743 art. 163]. Vedi ora l’O del 27 nov. 2009 (RS 641.201).
+[^123]: Introdotto dalla cifra I della LF del 28 set. 2012 (RU 2013 1451; FF 2011 7269 7295). Nuovo testo giusta l’all. cifra II n. 3 della LF del 18 mar. 2016 sulle multe disciplinari, in vigore dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
+[^124]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
 [^125]: RS 313.0
-[^126]: Introdotti dal n. I della LF del 28 set. 2012 (RU 2013 1451; FF 2011 7269 7295). Abrogati dall’all. n. II 3 della LF del 18 mar. 2016 sulle multe disciplinari, con effetto dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
-[^127]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^128]: Abrogato dal n. I della LF del 19 mar. 2021, con effetto dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
-[^129]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
-[^130]: RS 360
-[^131]: Nuovo testo giusta l’all. n. II 5 della LF del 17 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
-[^132]: RS 312.0
-[^133]: RS 360
-[^134]: Nuovo testo giusta il n. I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^135]: Abrogati dal n. I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^136]: Abrogato dal n. I della LF de1 20 mar. 1975, con effetto dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
-[^137]: Abrogato dal n. I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
-[^138]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
-[^139]: [CS 4 439]
-[^140]: DCF del 4 mar. 1952.
+[^126]: Introdotto dalla cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^127]: RS 313.0
+[^128]: Introdotti dalla cifra I della LF del 28 set. 2012 (RU 2013 1451; FF 2011 7269 7295). Abrogati dall’all. cifra II n. 3 della LF del 18 mar. 2016 sulle multe disciplinari, con effetto dal 1° gen. 2020 (RU 2017 6559, 2019 527; FF 2015 869).
+[^129]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^130]: Abrogato dalla cifra I della LF del 19 mar. 2021, con effetto dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
+[^131]: Nuovo testo giusta la cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
+[^132]: RS 360
+[^133]: Nuovo testo giusta l’all. cifra II n. 5 della LF del 17 dic. 2010 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
+[^134]: RS 312.0
+[^135]: RS 360
+[^136]: Nuovo testo giusta la cifra I della LF del 20 mar. 2008, in vigore dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^137]: Abrogati dalla cifra I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^138]: Abrogato dalla cifra I della LF de1 20 mar. 1975, con effetto dal 1° ago. 1975 (RU 1975 1220; FF 1973 I 1106).
+[^139]: Abrogato dalla cifra I della LF del 20 mar. 2008, con effetto dal 1° lug. 2011 (RU 2009 2623, 2011 2559; FF 2006 7879 7949).
+[^140]: Introdotto dalla cifra I della LF del 19 mar. 2021, in vigore dal 1° ago. 2022 (RU 2022 385; FF 2020 5391).
+[^141]: [CS 4 439]
+[^142]: DCF del 4 mar. 1952.

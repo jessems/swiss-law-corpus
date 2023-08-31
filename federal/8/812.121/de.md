@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Bundesgesetz vom 3. Oktober 1951 über die Betäubungsmittel und die psychotropen Stoffe (Betäubungsmittelgesetz, BetmG)"
 short: "BetmG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20230701-de-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20230901-de-xml-14.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Betäubungsmittel und die psychotropen Stoffe
 
 (Betäubungsmittelgesetz, BetmG)[^1]
 
-vom 3. Oktober 1951 (Stand am 1. Juli 2023)
+vom 3. Oktober 1951 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -392,13 +392,13 @@ Die Bekanntgabe von Personendaten an die zuständigen Behörden von Staaten, die
 
 ###### Art. 18c Auskunftsrecht
 
-Das Auskunftsrecht richtet sich nach den Datenschutzbestimmungen des Bundes oder der Kantone.[^83] Der Inhaber der Datensammlung erteilt auch Auskunft über die verfügbaren Angaben zur Herkunft der Daten.
+Das Auskunftsrecht richtet sich nach den Datenschutzbestimmungen des Bundes oder der Kantone.[^83] …[^84]
 
-## 2. Abschnitt: Datenbearbeitung[^84]
+## 2. Abschnitt: Datenbearbeitung[^85]
 
-###### Art. 18d[^85] In Zusammenhang mit der Behandlung von betäubungsmittelabhängigen Personen
+###### Art. 18d[^86] In Zusammenhang mit der Behandlung von betäubungsmittelabhängigen Personen
 
-<sup>1</sup> Die für den Vollzug dieses Gesetzes zuständigen Behörden und Institutionen sind berechtigt, Personendaten, besonders schützenswerte Personendaten und Persönlichkeitsprofile zur Überprüfung der Voraussetzungen und des Verlaufs der Behandlung von betäubungsmittelabhängigen Personen zu bearbeiten.
+<sup>1</sup> Die für den Vollzug dieses Gesetzes zuständigen Behörden und Institutionen sind berechtigt, Personendaten, einschliesslich besonders schützenswerter Personendaten, zur Überprüfung der Voraussetzungen und des Verlaufs der Behandlung von betäubungsmittelabhängigen Personen zu bearbeiten.[^87]
 
 <sup>2</sup> Sie gewährleisten durch technische und organisatorische Massnahmen den Schutz der Daten nach Absatz 1.
 
@@ -411,7 +411,7 @@ Der Bundesrat legt die Einzelheiten fest, insbesondere:
 - c. die Datenflüsse;
 - d. die Zugriffsberechtigungen.
 
-###### Art. 18e[^86] In Zusammenhang mit den Bewilligungen nach den Artikeln 4, 5 und 8
+###### Art. 18e[^88] In Zusammenhang mit den Bewilligungen nach den <br>Artikeln 4, 5 und 8
 
 <sup>1</sup>
 
@@ -428,7 +428,7 @@ Der Bundesrat legt fest:
 - a. die Daten, die bearbeitet werden dürfen;
 - b. die Aufbewahrungsfristen.
 
-###### Art. 18f[^87] Im Zusammenhang mit Cannabisarzneimitteln
+###### Art. 18f[^89] Im Zusammenhang mit Cannabisarzneimitteln
 
 <sup>1</sup> Das BAG führt ein Informationssystem zur Bearbeitung der Daten nach Artikel 8*b*.
 
@@ -449,9 +449,9 @@ Der Bundesrat legt fest:
 
 # 4. Kapitel: Strafbestimmungen
 
-## 1. Abschnitt: Strafbare Handlungen[^88]
+## 1. Abschnitt: Strafbare Handlungen[^90]
 
-###### Art. 19[^89]
+###### Art. 19[^91]
 
 <sup>1</sup>
 
@@ -467,7 +467,7 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
 <sup>2</sup>
 
-Der Täter wird mit einer Freiheitsstrafe nicht unter einem Jahr bestraft, wenn er:[^90]
+Der Täter wird mit einer Freiheitsstrafe nicht unter einem Jahr bestraft, wenn er:[^92]
 
 - a. weiss oder annehmen muss, dass die Widerhandlung mittelbar oder unmittelbar die Gesundheit vieler Menschen in Gefahr bringen kann;
 - b. als Mitglied einer Bande handelt, die sich zur fortgesetzten Ausübung des unerlaubten Betäubungsmittelhandels zusammengefunden hat;
@@ -481,33 +481,33 @@ Das Gericht kann in folgenden Fällen die Strafe nach freiem Ermessen mildern:
 - a. bei einer Widerhandlung nach Absatz 1 Buchstabe g;
 - b. bei einer Widerhandlung nach Absatz 2, wenn der Täter von Betäubungsmitteln abhängig ist und diese Widerhandlung zur Finanzierung des eigenen Betäubungsmittelkonsums hätte dienen sollen.
 
-<sup>4</sup> Nach den Bestimmungen der Absätze 1 und 2 ist auch strafbar, wer die Tat im Ausland begangen hat, sich in der Schweiz befindet und nicht ausgeliefert wird, sofern die Tat auch am Begehungsort strafbar ist. Ist das Gesetz des Begehungsortes für den Täter das mildere, so ist dieses anzuwenden. Artikel 6 des Strafgesetzbuches[^91] ist anwendbar.
+<sup>4</sup> Nach den Bestimmungen der Absätze 1 und 2 ist auch strafbar, wer die Tat im Ausland begangen hat, sich in der Schweiz befindet und nicht ausgeliefert wird, sofern die Tat auch am Begehungsort strafbar ist. Ist das Gesetz des Begehungsortes für den Täter das mildere, so ist dieses anzuwenden. Artikel 6 des Strafgesetzbuches[^93] ist anwendbar.
 
-###### Art. 19<sup>bis</sup>[^92]
+###### Art. 19<sup>bis</sup>[^94]
 
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer einer Person unter 18 Jahren ohne medizinische Indikation Betäubungsmittel anbietet, abgibt oder auf andere Weise zugänglich macht.
 
-###### Art. 19a[^93]
+###### Art. 19a[^95]
 
-<sup>1.</sup> Wer unbefugt Betäubungsmittel vorsätzlich konsumiert oder wer zum eigenen Konsum eine Widerhandlung im Sinne von Artikel 19 begeht, wird mit Busse[^94] bestraft.
+<sup>1.</sup> Wer unbefugt Betäubungsmittel vorsätzlich konsumiert oder wer zum eigenen Konsum eine Widerhandlung im Sinne von Artikel 19 begeht, wird mit Busse[^96] bestraft.
 
 <sup>2.</sup> In leichten Fällen kann das Verfahren eingestellt oder von einer Strafe abgesehen werden. Es kann eine Verwarnung ausgesprochen werden.
 
 <sup>3.</sup> Untersteht oder unterzieht sich der Täter wegen Konsums von Betäubungsmitteln einer ärztlich beaufsichtigten Betreuung, so kann von einer Strafverfolgung abgesehen werden. Das Strafverfahren wird durchgeführt, wenn sich der Täter der Betreuung oder der Behandlung entzieht.
 
-<sup>4.</sup> Ist der Täter von Betäubungsmitteln abhängig, so kann ihn das Gericht in eine spezialisierte Einrichtung einweisen. Die Artikel 60 und 63 des Strafgesetzbuchs[^95] gelten sinngemäss.[^96]
+<sup>4.</sup> Ist der Täter von Betäubungsmitteln abhängig, so kann ihn das Gericht in eine spezialisierte Einrichtung einweisen. Die Artikel 60 und 63 des Strafgesetzbuchs[^97] gelten sinngemäss.[^98]
 
-###### Art. 19b[^97]
+###### Art. 19b[^99]
 
 <sup>1</sup> Wer nur eine geringfügige Menge eines Betäubungsmittels für den eigenen Konsum vorbereitet oder zur Ermöglichung des gleichzeitigen und gemeinsamen Konsums einer Person von mehr als 18 Jahren unentgeltlich abgibt, ist nicht strafbar.
 
-<sup>2</sup> 10 Gramm eines Betäubungsmittels des Wirkungstyps Cannabis gelten als geringfügige Menge.[^98]
+<sup>2</sup> 10 Gramm eines Betäubungsmittels des Wirkungstyps Cannabis gelten als geringfügige Menge.[^100]
 
-###### Art. 19c[^99]
+###### Art. 19c[^101]
 
 Wer jemanden zum unbefugten Betäubungsmittelkonsum vorsätzlich anstiftet oder anzustiften versucht, wird mit Busse bestraft.
 
-###### Art. 20[^100]
+###### Art. 20[^102]
 
 <sup>1</sup>
 
@@ -515,24 +515,24 @@ Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
 - a. ein Gesuch mit unwahren Angaben stellt, um sich oder einem andern eine Einfuhr-, Durchfuhr- oder Ausfuhrbewilligung zu verschaffen;
 - b. ohne Bewilligung Betäubungsmittel oder Stoffe nach Artikel 3 Absatz 1, für die er eine schweizerische Ausfuhrbewilligung besitzt, im In- oder Ausland nach einem anderen Bestimmungsort umleitet;
-- c.[^101] Stoffe nach Artikel 3 Absatz 1 sowie Stoffe und Präparate nach Artikel 7 ohne Bewilligung anbaut, herstellt, ein- oder ausführt, lagert, verwendet oder in Verkehr bringt;
-- d. als Medizinalperson[^102] Betäubungsmittel anders als nach Artikel 11 oder 13 verwendet oder abgibt;
+- c.[^103] Stoffe nach Artikel 3 Absatz 1 sowie Stoffe und Präparate nach Artikel 7 ohne Bewilligung anbaut, herstellt, ein- oder ausführt, lagert, verwendet oder in Verkehr bringt;
+- d. als Medizinalperson[^104] Betäubungsmittel anders als nach Artikel 11 oder 13 verwendet oder abgibt;
 - e. wer als Arzt oder Tierarzt Betäubungsmittel anders als nach Artikel 11 verschreibt.
 
-<sup>2</sup> Der Täter wird mit einer Freiheitsstrafe nicht unter einem Jahr bestraft, wenn er durch gewerbsmässigen Handel einen grossen Umsatz oder einen erheblichen Gewinn erzielt. …[^103]
+<sup>2</sup> Der Täter wird mit einer Freiheitsstrafe nicht unter einem Jahr bestraft, wenn er durch gewerbsmässigen Handel einen grossen Umsatz oder einen erheblichen Gewinn erzielt. …[^105]
 
-###### Art. 21[^104]
+###### Art. 21[^106]
 
 <sup>1</sup>
 
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-- a.[^105] die Meldungen nach den Artikeln 11 Absatz 1<sup>bis</sup>, 16 und 17 Absätze 2 und 3 nicht macht, die vorgeschriebenen Lieferscheine und Betäubungsmittelkontrollen nicht erstellt oder darin falsche Angaben macht oder Angaben, die er hätte machen sollen, einzutragen unterlässt;
+- a.[^107] die Meldungen nach den Artikeln 11 Absatz 1<sup>bis</sup>, 16 und 17 Absätze 2 und 3 nicht macht, die vorgeschriebenen Lieferscheine und Betäubungsmittelkontrollen nicht erstellt oder darin falsche Angaben macht oder Angaben, die er hätte machen sollen, einzutragen unterlässt;
 - b. von Lieferscheinen oder Betäubungsmittelkontrollen Gebrauch macht, die falsche oder unvollständige Angaben enthalten.
 
-<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe.[^106]
+<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe.[^108]
 
-###### Art. 22[^107]
+###### Art. 22[^109]
 
 Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 
@@ -541,47 +541,47 @@ Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 - c. Lagerungs- und Aufbewahrungspflichten verletzt;
 - d. gegen eine Ausführungsvorschrift des Bundesrates oder des zuständigen Departementes, deren Übertretung für strafbar erklärt wird, oder gegen eine unter Hinweis auf die Strafdrohung dieses Artikels an ihn gerichtete Verfügung verstösst.
 
-###### Art. 23[^108]
+###### Art. 23[^110]
 
 <sup>1</sup> Begeht ein mit dem Vollzug dieses Gesetzes beauftragter Beamter vorsätzlich eine Widerhandlung nach den Artikeln 19–22, so wird die Strafe angemessen erhöht.
 
-<sup>2</sup> Der Beamte, der mit der Bekämpfung des unerlaubten Betäubungsmittelverkehrs beauftragt ist und zu Ermittlungszwecken selber ein Angebot von Betäubungsmitteln annimmt, bleibt straflos, auch wenn er seine Identität und Funktion nicht bekannt gibt.[^109]
+<sup>2</sup> Der Beamte, der mit der Bekämpfung des unerlaubten Betäubungsmittelverkehrs beauftragt ist und zu Ermittlungszwecken selber ein Angebot von Betäubungsmitteln annimmt, bleibt straflos, auch wenn er seine Identität und Funktion nicht bekannt gibt.[^111]
 
-###### Art. 24[^110]
+###### Art. 24[^112]
 
-<sup>1</sup> In der Schweiz liegende unrechtmässige Vermögensvorteile verfallen dem Staat auch dann, wenn die Tat im Ausland begangen worden ist. Besteht kein Gerichtsstand nach Artikel 32 der Strafprozessordnung vom 5. Oktober 2007[^111] (StPO), so ist zur Einziehung der Kanton zuständig, in dem die Vermögenswerte liegen.[^112]
+<sup>1</sup> In der Schweiz liegende unrechtmässige Vermögensvorteile verfallen dem Staat auch dann, wenn die Tat im Ausland begangen worden ist. Besteht kein Gerichtsstand nach Artikel 32 der Strafprozessordnung vom 5. Oktober 2007[^113] (StPO), so ist zur Einziehung der Kanton zuständig, in dem die Vermögenswerte liegen.[^114]
 
-<sup>2</sup> Die zuständigen Behörden verwahren die ihnen bei der Ausführung des Gesetzes zugehenden Betäubungsmittel und sorgen für deren Verwertung oder Vernichtung.[^113]
+<sup>2</sup> Die zuständigen Behörden verwahren die ihnen bei der Ausführung des Gesetzes zugehenden Betäubungsmittel und sorgen für deren Verwertung oder Vernichtung.[^115]
 
-###### Art. 25[^114]
+###### Art. 25[^116]
 
 ###### Art. 26
 
-Die allgemeinen Bestimmungen des Strafgesetzbuches[^115] finden insoweit Anwendung, als dieses Gesetz nicht selbst Bestimmungen aufstellt.
+Die allgemeinen Bestimmungen des Strafgesetzbuches[^117] finden insoweit Anwendung, als dieses Gesetz nicht selbst Bestimmungen aufstellt.
 
-###### Art. 27[^116]
+###### Art. 27[^118]
 
-<sup>1</sup> Die besonderen Bestimmungen des Strafgesetzbuches[^117] und die Bestimmungen des Lebensmittelgesetzes vom 20. Juni 2014[^118] bleiben vorbehalten.[^119]
+<sup>1</sup> Die besonderen Bestimmungen des Strafgesetzbuches[^119] und die Bestimmungen des Lebensmittelgesetzes vom 20. Juni 2014[^120] bleiben vorbehalten.[^121]
 
-<sup>2</sup> <sub></sub>Bei unbefugter Einfuhr, Ausfuhr oder Durchfuhr von Betäubungsmitteln nach Artikel 19 finden die Strafbestimmungen des Zollgesetzes vom 18. März 2005[^120] und der Verordnung vom 29. März 2000[^121] zum Bundesgesetz über die Mehrwertsteuer keine Anwendung.
+<sup>2</sup> <sub></sub>Bei unbefugter Einfuhr, Ausfuhr oder Durchfuhr von Betäubungsmitteln nach Artikel 19 finden die Strafbestimmungen des Zollgesetzes vom 18. März 2005[^122] und der Verordnung vom 29. März 2000[^123] zum Bundesgesetz über die Mehrwertsteuer keine Anwendung.
 
-## 2. Abschnitt: Strafverfolgung[^122]
+## 2. Abschnitt: Strafverfolgung[^124]
 
-###### Art. 28[^123]
+###### Art. 28[^125]
 
 <sup>1</sup> Die Strafverfolgung ist Sache der Kantone.
 
-<sup>2</sup> Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^124] über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
+<sup>2</sup> Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^126] über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
 
 <sup>3</sup> Urteile, Strafbescheide und Einstellungsbeschlüsse in Fällen nach Artikel 19 Absatz 2 sind sofort nach ihrem Erlass in vollständiger Ausfertigung dem Bundesamt für Polizei mitzuteilen, sofern die Anklage eine unbedingte Freiheitsstrafe beantragt hat.
 
-###### Art. 28a[^125]
+###### Art. 28a[^127]
 
-Widerhandlungen nach den Artikeln 20–22, welche im Vollzugsbereich des Bundes von der zuständigen Bundesbehörde festgestellt werden, werden von dieser verfolgt und beurteilt. Für das Verfahren gilt das Bundesgesetz vom 22. März 1974[^126] über das Verwaltungsstrafrecht.
+Widerhandlungen nach den Artikeln 20–22, welche im Vollzugsbereich des Bundes von der zuständigen Bundesbehörde festgestellt werden, werden von dieser verfolgt und beurteilt. Für das Verfahren gilt das Bundesgesetz vom 22. März 1974[^128] über das Verwaltungsstrafrecht.
 
-###### Art. 28b–28l[^127]
+###### Art. 28b–28l[^129]
 
-# 5. Kapitel:[^128] Aufgaben der Kantone und des Bundes
+# 5. Kapitel:[^130] Aufgaben der Kantone und des Bundes
 
 ## 1. Abschnitt: Aufgaben des Bundes
 
@@ -593,11 +593,11 @@ Widerhandlungen nach den Artikeln 20–22, welche im Vollzugsbereich des Bundes 
 
 <sup>3</sup> Bund und Kantone arbeiten zur Erfüllung ihrer Aufgaben nach diesem Gesetz zusammen und stimmen ihre Massnahmen aufeinander ab. Sie können weitere betroffene Organisationen einbeziehen.
 
-<sup>4</sup> …[^129]
+<sup>4</sup> …[^131]
 
 ###### Art. 29a
 
-<sup>1</sup> Das BAG sorgt für die wissenschaftliche Evaluation der Massnahmen nach diesem Gesetz. Es kann die nach den Artikeln 18*d*–18*f*beschafften Daten in anonymisierter Form dem Bundesamt für Statistik zur Auswertung und Veröffentlichung übermitteln.[^130]
+<sup>1</sup> Das BAG sorgt für die wissenschaftliche Evaluation der Massnahmen nach diesem Gesetz. Es kann die nach den Artikeln 18*d*–18*f*beschafften Daten in anonymisierter Form dem Bundesamt für Statistik zur Auswertung und Veröffentlichung übermitteln.[^132]
 
 <sup>2</sup> Das Eidgenössische Departement des Innern erstattet nach Abschluss wichtiger Evaluationen dem Bundesrat und den zuständigen Kommissionen der Bundesversammlung Bericht über die Resultate und unterbreitet Vorschläge für das weitere Vorgehen.
 
@@ -607,7 +607,7 @@ Widerhandlungen nach den Artikeln 20–22, welche im Vollzugsbereich des Bundes 
 
 ###### Art. 29b
 
-<sup>1</sup> Im Bereich der Bekämpfung des unerlaubten Betäubungsmittelverkehrs erfüllt das Bundesamt für Polizei die Aufgaben eines nationalen Analyse-, Koordinations- und Ermittlungszentrums nach dem Bundesgesetz vom 7. Oktober 1994[^131] über kriminalpolizeiliche Zentralstellen des Bundes.
+<sup>1</sup> Im Bereich der Bekämpfung des unerlaubten Betäubungsmittelverkehrs erfüllt das Bundesamt für Polizei die Aufgaben eines nationalen Analyse-, Koordinations- und Ermittlungszentrums nach dem Bundesgesetz vom 7. Oktober 1994[^133] über kriminalpolizeiliche Zentralstellen des Bundes.
 
 <sup>2</sup>
 
@@ -618,7 +618,7 @@ Es hat folgende Aufgaben:
 - c.
   Es sorgt für die Verbindung mit:
   - 1. den entsprechenden Dienstzweigen der Bundesverwaltung (BAG, Oberzolldirektion);
-  - 2.[^132] der Schweizerischen Post,
+  - 2.[^134] der Schweizerischen Post,
   - 3. dem Dienst für Besondere Aufgaben (EJPD);
   - 4. den Polizeibehörden der Kantone;
   - 5. den Zentralstellen der anderen Länder;
@@ -626,7 +626,7 @@ Es hat folgende Aufgaben:
 
 <sup>3</sup> Zoll- und Grenzwachtorgane melden dem Bundesamt für Polizei Widerhandlungen gegen dieses Gesetz zwecks Weiterleitung an die ausländischen und internationalen Behörden; sie informieren auch die Kantone.
 
-<sup>4</sup> Für die Beweiserhebung im Zusammenhang mit der internationalen Rechtshilfe in Betäubungsmittelstrafsachen sind die entsprechenden Bestimmungen der Strafprozessordnung vom 5. Oktober 2007[^133] anwendbar.
+<sup>4</sup> Für die Beweiserhebung im Zusammenhang mit der internationalen Rechtshilfe in Betäubungsmittelstrafsachen sind die entsprechenden Bestimmungen der Strafprozessordnung vom 5. Oktober 2007[^135] anwendbar.
 
 ###### Art. 29c
 
@@ -659,11 +659,11 @@ Die Kantone erlassen die erforderlichen Vorschriften zur Ausführung des Bundesr
 
 <sup>1</sup> Die Kantonsregierungen berichten dem Bundesrat regelmässig über die Ausführung des Gesetzes und die dabei gemachten Beobachtungen und stellen die benötigten Daten (Art. 29*c* Abs. 2) zur Verfügung.
 
-<sup>2</sup> Die Kantone haben dem Bundesamt für Polizei gemäss den Bestimmungen des Bundesgesetzes vom 7. Oktober 1994[^134] über kriminalpolizeiliche Zentralstellen des Bundes über jede wegen Widerhandlung gegen dieses Gesetz eingeleitete Strafverfolgung rechtzeitig Mitteilung zu machen. Die entsprechenden Informationen werden grundsätzlich auf dem elektronischen Weg übermittelt oder direkt in die Datenverarbeitungssysteme des Bundesamtes für Polizei eingegeben. Der Bundesrat regelt die Einzelheiten.
+<sup>2</sup> Die Kantone haben dem Bundesamt für Polizei gemäss den Bestimmungen des Bundesgesetzes vom 7. Oktober 1994[^136] über kriminalpolizeiliche Zentralstellen des Bundes über jede wegen Widerhandlung gegen dieses Gesetz eingeleitete Strafverfolgung rechtzeitig Mitteilung zu machen. Die entsprechenden Informationen werden grundsätzlich auf dem elektronischen Weg übermittelt oder direkt in die Datenverarbeitungssysteme des Bundesamtes für Polizei eingegeben. Der Bundesrat regelt die Einzelheiten.
 
 # 6. Kapitel: Schlussbestimmungen
 
-###### Art. 30[^135]
+###### Art. 30[^137]
 
 <sup>1</sup> Der Bundesrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
 
@@ -671,13 +671,13 @@ Die Kantone erlassen die erforderlichen Vorschriften zur Ausführung des Bundesr
 
 <sup>3</sup> Er legt bei der Erteilung von Bewilligungen an Organisationen, Institutionen und Behörden im Sinne von Artikel 14*a* im Einzelfall die Befugnisse, die näheren Voraussetzungen ihrer Ausübung sowie die Art und Weise der durchzuführenden Kontrolle fest. Er kann bei der Regelung der Kontrolle nötigenfalls vom Gesetz abweichende Vorschriften erlassen.
 
-###### Art. 31–34[^136]
+###### Art. 31–34[^138]
 
-###### Art. 35[^137]
+###### Art. 35[^139]
 
-###### Art. 36[^138]
+###### Art. 36[^140]
 
-###### Art. 36a[^139] Übergangsbestimmungen zur Änderung vom 19. März 2021
+###### Art. 36a[^141] Übergangsbestimmungen zur Änderung vom 19. März 2021
 
 <sup>1</sup> Der Bundesrat legt fest, bis wann die nach bisherigem Recht erteilten Ausnahmebewilligungen des BAG für den Anbau, die Einfuhr, die Herstellung und das Inverkehrbringen von Betäubungsmitteln des Wirkungstyps Cannabis zu medizinischen Zwecken nach Inkrafttreten der Änderung vom 19. März 2021 gültig bleiben.
 
@@ -687,9 +687,9 @@ Die Kantone erlassen die erforderlichen Vorschriften zur Ausführung des Bundesr
 
 <sup>1</sup> Der Bundesrat bestimmt den Beginn der Wirksamkeit dieses Gesetzes.
 
-<sup>2</sup> Auf diesen Zeitpunkt werden das Bundesgesetz vom 2. Oktober 1924[^140] betreffend Betäubungsmittel sowie die mit dem vorliegenden Gesetz in Widerspruch stehenden Bestimmungen eidgenössischer und kantonaler Gesetze und Verordnungen aufgehoben.
+<sup>2</sup> Auf diesen Zeitpunkt werden das Bundesgesetz vom 2. Oktober 1924[^142] betreffend Betäubungsmittel sowie die mit dem vorliegenden Gesetz in Widerspruch stehenden Bestimmungen eidgenössischer und kantonaler Gesetze und Verordnungen aufgehoben.
 
-Datum des Inkrafttretens: 1. Juni 1952[^141]
+Datum des Inkrafttretens: 1. Juni 1952[^143]
 
 [^1]: Fassung des Tit. gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Juli 1996 (AS 1996 1677; BBl 1994 III 1273).
 [^2]: SR 101
@@ -713,7 +713,7 @@ Datum des Inkrafttretens: 1. Juni 1952[^141]
 [^20]: SR 311.0
 [^21]: Berichtigt von der Redaktionskommission am 20. Febr. 2013, veröffentlicht am 4. April 2013 (AS 2013 973).
 [^22]: In Kraft seit 1. Jan. 2010 (AS 2009 2623).
-[^23]: Aufgehoben durch Ziff. I des BG vom 19. März 2021, mit Wirkung seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
+[^23]: Aufgehoben durch Ziff. II des BG vom 19. März 2021, mit Wirkung seit 1. Aug. 2022 (AS 2022 385, 491; BBl 2020 6069).
 [^24]: [AS 1984 28; 1992 1027 Art. 19; 1993 901 Anhang Ziff. 4, 2080 Anhang Ziff. 9; 1996 99; 2000 1858; 2003 4265; 2004 4261; 2006 2197 Anhang Ziff. 39; 2008 433; 2010 651; 2011 4497 Ziff. I 1; 2012 3655 Ziff. I 13; 2013 2639. AS 2013 4425 Art. 57 Abs. 1]. Siehe heute: das BG vom 14. Dez. 2012 über die Förderung der Forschung und der Innovation (SR 420.1).
 [^25]: Eingefügt durch Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
 [^26]: Ausdruck gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069). Diese Änd. wurde im ganzen Erlass berücksichtigt.
@@ -774,61 +774,63 @@ Datum des Inkrafttretens: 1. Juni 1952[^141]
 [^81]: Abk. vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.362.31); Abk. vom 28. April 2005 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Begründung von Rechten und Pflichten zwischen diesen beiden Staaten hinsichtlich der Schengener Zusammenarbeit (SR 0.362.33); Übereink. vom 17. Dez. 2004 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.362.32); Prot. vom 28. Febr. 2008 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SR 0.362.311).
 [^82]: Aufgehoben durch Ziff. 7 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010 (AS 2010 3387; BBl 2009 6749).
 [^83]: Fassung gemäss Ziff. 7 des BG vom 19. März 2010 über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010 (AS 2010 3387; BBl 2009 6749).
-[^84]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
-[^85]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
+[^84]: Zweiter Satz aufgehoben durch Anhang 1 Ziff. II 73 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^85]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
 [^86]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
-[^87]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft vom 1. Aug. 2022 bis zum 31. Juli 2029 (AS 2022 385; BBl 2020 6069).
-[^88]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013 (AS 2013 1451; BBl 2011 8195, 8221).
-[^89]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
-[^90]: Fassung gemäss Ziff. I 29 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^91]: SR 311.0
-[^92]: Eingefügt durch Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
-[^93]: Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^94]: Ausdruck gemäss Anhang Ziff. 3 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 II 1979). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^95]: SR 311.0
-[^96]: Fassung gemäss Ziff. I 29 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^97]: Eingefügt durch Ziff. I des BG vom 20. März 1975 (AS 1975 1220; BBl 1973 I 1348). Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
-[^98]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013 (AS 2013 1451; BBl 2011 8195, 8221).
-[^99]: Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^100]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
-[^101]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
-[^102]: Begriff: Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018 (SR 812.212.1). Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^103]: Zweiter Satz aufgehoben durch Ziff. I 29 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^104]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
-[^105]: Fassung gemäss Ziff. I 29 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^106]: Fassung gemäss Ziff. I 29 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^107]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
-[^108]: Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^109]: Fassung gemäss Art. 24 Ziff. 2 des BG vom 20. Juni 2003 über die verdeckte Ermittlung, in Kraft seit 1. Jan. 2005 (AS 2004 1409; BBl 1998 IV 4241).
+[^87]: Fassung gemäss Ziff. II des BG vom 19. März 2021, in Kraft seit 1. Sept. 2023 (AS 2022 385, 491; BBl 2020 6069).
+[^88]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
+[^89]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft vom 1. Aug. 2022 bis zum 31. Juli 2029 (AS 2022 385; BBl 2020 6069).
+[^90]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013 (AS 2013 1451; BBl 2011 8195, 8221).
+[^91]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
+[^92]: Fassung gemäss Ziff. I 29 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^93]: SR 311.0
+[^94]: Eingefügt durch Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
+[^95]: Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^96]: Ausdruck gemäss Anhang Ziff. 3 des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 II 1979). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^97]: SR 311.0
+[^98]: Fassung gemäss Ziff. I 29 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^99]: Eingefügt durch Ziff. I des BG vom 20. März 1975 (AS 1975 1220; BBl 1973 I 1348). Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
+[^100]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Okt. 2013 (AS 2013 1451; BBl 2011 8195, 8221).
+[^101]: Eingefügt durch Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^102]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
+[^103]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
+[^104]: Begriff: Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018 (SR 812.212.1). Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^105]: Zweiter Satz aufgehoben durch Ziff. I 29 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^106]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
+[^107]: Fassung gemäss Ziff. I 29 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^108]: Fassung gemäss Ziff. I 29 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^109]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
 [^110]: Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^111]: SR 312.0
-[^112]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 27 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^113]: Eingefügt durch Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
-[^114]: Aufgehoben durch Ziff. I des BG vom 20. März 1975, mit Wirkung seit 1. Aug. 1975 (AS 1975 1220; BBl 1973 1348).
-[^115]: SR 311.0
-[^116]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
+[^111]: Fassung gemäss Art. 24 Ziff. 2 des BG vom 20. Juni 2003 über die verdeckte Ermittlung, in Kraft seit 1. Jan. 2005 (AS 2004 1409; BBl 1998 IV 4241).
+[^112]: Fassung gemäss Ziff. I des BG vom 20. März 1975, in Kraft seit 1. Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^113]: SR 312.0
+[^114]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 27 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^115]: Eingefügt durch Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
+[^116]: Aufgehoben durch Ziff. I des BG vom 20. März 1975, mit Wirkung seit 1. Aug. 1975 (AS 1975 1220; BBl 1973 1348).
 [^117]: SR 311.0
-[^118]: SR 817.0
-[^119]: Fassung gemäss Anhang Ziff. II 4 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
-[^120]: SR 631.0
-[^121]: [AS 2000 1347; 2001 3294 Ziff. II 4; 2004 5387; 2006 2353,4705 Ziff. II 45; 2007 1469 Anhang 4 Ziff. 24, 6657 Anhang Ziff. 9. AS 2009 6743 Art. 163]. Siehe heute: die Mehrwertsteuerverordnung vom 27. Nov. 2009 (SR 641.201).
-[^122]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012 (AS 2013 1451; BBl 2011 8195, 8221). Fassung gemäss Anhang Ziff. II 3 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6559; 2019 527; BBl 2015 959).
-[^123]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
-[^124]: SR 313.0
-[^125]: Eingefügt durch Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
+[^118]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
+[^119]: SR 311.0
+[^120]: SR 817.0
+[^121]: Fassung gemäss Anhang Ziff. II 4 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
+[^122]: SR 631.0
+[^123]: [AS 2000 1347; 2001 3294 Ziff. II 4; 2004 5387; 2006 2353,4705 Ziff. II 45; 2007 1469 Anhang 4 Ziff. 24, 6657 Anhang Ziff. 9. AS 2009 6743 Art. 163]. Siehe heute: die Mehrwertsteuerverordnung vom 27. Nov. 2009 (SR 641.201).
+[^124]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012 (AS 2013 1451; BBl 2011 8195, 8221). Fassung gemäss Anhang Ziff. II 3 des Ordnungsbussengesetzes vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 6559; 2019 527; BBl 2015 959).
+[^125]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
 [^126]: SR 313.0
-[^127]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012 (AS 2013 1451; BBl 2011 8195, 8221). Aufgehoben durch Anhang Ziff. II 3 des Ordnungsbussengesetzes vom 18. März 2016, mit Wirkung seit 1. Jan. 2020 (AS 2017 6559; 2019 527; BBl 2015 959).
-[^128]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
-[^129]: Aufgehoben durch Ziff. I des BG vom 19. März 2021, mit Wirkung seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
-[^130]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
-[^131]: SR 360
-[^132]: Fassung gemäss Anhang Ziff. II 5 des Postgesetzes vom 17. Dez. 2010, in Kraft seit 1. Okt. 2012 (AS 2012 4993; BBl 2009 5181).
-[^133]: SR 312.0
-[^134]: SR 360
-[^135]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
-[^136]: Aufgehoben durch Ziff. I des BG vom 20. März 2008, mit Wirkung seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
-[^137]: Aufgehoben durch Ziff. I des BG vom 20. März 1975, mit Wirkung seit 1. Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^127]: Eingefügt durch Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
+[^128]: SR 313.0
+[^129]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012 (AS 2013 1451; BBl 2011 8195, 8221). Aufgehoben durch Anhang Ziff. II 3 des Ordnungsbussengesetzes vom 18. März 2016, mit Wirkung seit 1. Jan. 2020 (AS 2017 6559; 2019 527; BBl 2015 959).
+[^130]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
+[^131]: Aufgehoben durch Ziff. I des BG vom 19. März 2021, mit Wirkung seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
+[^132]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
+[^133]: SR 360
+[^134]: Fassung gemäss Anhang Ziff. II 5 des Postgesetzes vom 17. Dez. 2010, in Kraft seit 1. Okt. 2012 (AS 2012 4993; BBl 2009 5181).
+[^135]: SR 312.0
+[^136]: SR 360
+[^137]: Fassung gemäss Ziff. I des BG vom 20. März 2008, in Kraft seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
 [^138]: Aufgehoben durch Ziff. I des BG vom 20. März 2008, mit Wirkung seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
-[^139]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
-[^140]: [BS 4 434]
-[^141]: BRB vom 4. März 1952
+[^139]: Aufgehoben durch Ziff. I des BG vom 20. März 1975, mit Wirkung seit 1. Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^140]: Aufgehoben durch Ziff. I des BG vom 20. März 2008, mit Wirkung seit 1. Juli 2011 (AS 2009 2623; 2011 2559; BBl 2006 8573, 8645).
+[^141]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Aug. 2022 (AS 2022 385; BBl 2020 6069).
+[^142]: [BS 4 434]
+[^143]: BRB vom 4. März 1952
