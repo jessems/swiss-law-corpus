@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/988"
 title: "Verordnung vom 25. November 2020 über die Koordination der digitalen Transformation und die IKT-Lenkung in der Bundesverwaltung (Verordnung über die digitale Transformation und die Informatik, VDTI)"
 short: "VDTI"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/988/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-988-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/988/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2020-988-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Koordination der digitalen Transformation <br>und die IK
 
 (Verordnung über die digitale Transformation <br>und die Informatik, VDTI)
 
-vom 25. November 2020 (Stand am 1. Januar 2022)
+vom 25. November 2020 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -310,7 +310,7 @@ Folgende Daten werden im MDG als zentrale Daten geführt:
   - 3. Verkaufskonditionen,
   - 4. Einkaufskonditionen.
 
-<sup>2</sup> Im MDG dürfen keine besonders schützenswerten Personendaten oder Persönlichkeitsprofile geführt werden.
+<sup>2</sup> Im MDG dürfen keine besonders schützenswerten Personendaten geführt werden.[^6]
 
 ###### Art. 27 Datenquellen
 
@@ -329,7 +329,7 @@ Die zentralen Daten des MDG stammen aus folgenden Quellen:
   - 5. amtliches Verzeichnis der Gebäudeadressen,
   - 6. Geografisches Informationssystem des Bundesamts für Landwirtschaft,
   - 7. Zentrales Migrationsinformationssystem,
-  - 8.[^6] zentrales Register der AHV-Versicherten;
+  - 8.[^7] zentrales Register der AHV-Versicherten;
 - d. Informationssysteme der Schweizerischen Post für die Adressvalidierung von Personen und Unternehmen in der Schweiz;
 - e. öffentlich zugängliche Datenbanken.
 
@@ -411,13 +411,13 @@ Der Bereich DTI der BK kann im Rahmen des Vollzugs des Budgets und nach Anhörun
 
 ###### Art. 35 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Bundesinformatikverordnung vom 9. Dezember 2011[^7] (BinfV) wird aufgehoben.
+<sup>1</sup> Die Bundesinformatikverordnung vom 9. Dezember 2011[^8] (BinfV) wird aufgehoben.
 
 <sup>2</sup> Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 ###### Art. 36 Übergangsbestimmungen
 
-<sup>1</sup> Die Stellen, die sich vor Inkrafttreten dieser Verordnung durch Vereinbarung mit dem Informatiksteuerungsorgan des Bundes (ISB) verpflichtet haben, die Bestimmungen der BinfV[^8] einzuhalten, unterstehen bis zum 31. Dezember 2023 den Bestimmungen dieser Verordnung im Umfang des bisherigen Rechts. Sie unterstehen ab dem 1. Januar 2024 vollständig den Bestimmungen dieser Verordnung, es sei denn, die Vereinbarung werde vorher aufgelöst. Sämtliche Rechte und Pflichten des ISB aus diesen Vereinbarungen gehen auf den Bereich DTI der BK über.
+<sup>1</sup> Die Stellen, die sich vor Inkrafttreten dieser Verordnung durch Vereinbarung mit dem Informatiksteuerungsorgan des Bundes (ISB) verpflichtet haben, die Bestimmungen der BinfV[^9] einzuhalten, unterstehen bis zum 31. Dezember 2023 den Bestimmungen dieser Verordnung im Umfang des bisherigen Rechts. Sie unterstehen ab dem 1. Januar 2024 vollständig den Bestimmungen dieser Verordnung, es sei denn, die Vereinbarung werde vorher aufgelöst. Sämtliche Rechte und Pflichten des ISB aus diesen Vereinbarungen gehen auf den Bereich DTI der BK über.
 
 <sup>2</sup> Abweichungen von der BinfV oder von darauf gestützten Weisungen, die vor Inkrafttreten dieser Verordnung bewilligt wurden, behalten ihre Gültigkeit, soweit diese Abweichungen nicht von der nach der vorliegenden Verordnung zuständigen Behörde geändert oder aufgehoben werden.
 
@@ -435,14 +435,15 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^9]
+…[^10]
 
 [^1]: SR 172.010
 [^2]: SR 172.010.1
 [^3]: SR 120.73
 [^4]: SR 172.010.441
 [^5]: MDG = Master Data Governance
-[^6]: Eingefügt durch Anhang Ziff. II 6 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
-[^7]: [AS 2011 6093; 2015 4873 Ziff. III 2; 2016 1783, 3445; 2018 1093 Anhang 3 Ziff. II 1; 2020 2107 Anhang Ziff. 1]
+[^6]: Fassung gemäss Anhang 2 Ziff. II 17 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^7]: Eingefügt durch Anhang Ziff. II 6 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
 [^8]: [AS 2011 6093; 2015 4873 Ziff. III 2; 2016 1783, 3445; 2018 1093 Anhang 3 Ziff. II 1; 2020 2107 Anhang Ziff. 1]
-[^9]: Die Änderungen können unter AS 2020 5871 konsultiert werden.
+[^9]: [AS 2011 6093; 2015 4873 Ziff. III 2; 2016 1783, 3445; 2018 1093 Anhang 3 Ziff. II 1; 2020 2107 Anhang Ziff. 1]
+[^10]: Die Änderungen können unter AS 2020 5871 konsultiert werden.
