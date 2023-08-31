@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Ordinanza del 22 settembre 1997 sull'agricoltura biologica e la designazione dei prodotti e delle derrate alimentari ottenuti biologicamente (Ordinanza sull'agricoltura biologica)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20230101-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sull’agricoltura biologica e la designazione <br>dei prodotti e d
 
 (Ordinanza sull’agricoltura biologica)
 
-del 22 settembre 1997 (Stato 1° gennaio 2023)
+del 22 settembre 1997 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1005,9 +1005,9 @@ L’UFAG ispeziona annualmente gli enti di certificazione ammessi in Svizzera se
   - 3. lo scambio di informazioni con altri enti di certificazione, o con i terzi incaricati da questi ultimi, e con le autorità di esecuzione competenti,
   - 4. lo svolgimento del controllo iniziale e dei successivi controlli delle imprese soggette al suo controllo,
   - 5. l’applicazione e il seguito delle misure prese secondo l’articolo 32 capoverso 5 in caso di irregolarità o infrazioni,
-  - 6. il rispetto delle prescrizioni della legge federale del 19 giugno 1992[^194] sulla protezione dei dati.
+  - 6.[^194] rispetto delle disposizioni della legge federale del 25 settembre 2020[^195] sulla protezione dei dati.
 
-###### Art. 33a[^195] Sistema d’informazione sulle sementi e sul materiale vegetativo di moltiplicazione biologici
+###### Art. 33a[^196] Sistema d’informazione sulle sementi e sul materiale vegetativo di moltiplicazione biologici
 
 <sup>1</sup>
 
@@ -1025,7 +1025,7 @@ Il DEFR disciplina segnatamente:
 - a. le condizioni per la registrazione di una varietà nel sistema d’informazione;
 - b. le modalità d’accesso ai dati.
 
-###### Art. 34[^196] Cantoni
+###### Art. 34[^197] Cantoni
 
 <sup>1</sup> L’esecuzione della presente ordinanza secondo la legislazione sulle derrate alimentari spetta agli organi cantonali di controllo delle derrate alimentari.
 
@@ -1037,9 +1037,9 @@ Il DEFR disciplina segnatamente:
 
 <sup>5</sup> La mancata osservanza di prescrizioni della legislazione in materia di protezione delle acque, di protezione dell’ambiente nonché di protezione della natura e del paesaggio deve essere accertata mediante una decisione passata in giudicato.
 
-###### Art. 34a[^197] Esecuzione nel caso di alimenti per animali
+###### Art. 34a[^198] Esecuzione nel caso di alimenti per animali
 
-<sup>1</sup> Nel caso di alimenti per animali, l’esecuzione delle prescrizioni secondo la presente ordinanza spetta all’UFAG in tutte le fasi della produzione, della trasformazione e della distribuzione degli alimenti per animali nel quadro della regolamentazione di cui all’articolo 70 dell’ordinanza del 26 ottobre 2011[^198] sugli alimenti per animali.
+<sup>1</sup> Nel caso di alimenti per animali, l’esecuzione delle prescrizioni secondo la presente ordinanza spetta all’UFAG in tutte le fasi della produzione, della trasformazione e della distribuzione degli alimenti per animali nel quadro della regolamentazione di cui all’articolo 70 dell’ordinanza del 26 ottobre 2011[^199] sugli alimenti per animali.
 
 <sup>2</sup> Se l’UFAG constata infrazioni concernenti alimenti per animali adotta le necessarie misure amministrative. Informa il competente organo cantonale di controllo delle derrate alimentari e gli enti di certificazione.
 
@@ -1047,79 +1047,79 @@ Il DEFR disciplina segnatamente:
 
 ###### Art. 35
 
-...[^199]
+...[^200]
 
 ## Sezione 3: Disposizioni transitorie
 
-###### Art. 36[^200]
+###### Art. 36[^201]
 
-###### Art. 36a[^201]
+###### Art. 36a[^202]
 
-###### Art. 37[^202]
+###### Art. 37[^203]
 
-###### Art. 38 Viticoltura[^203]
+###### Art. 38 Viticoltura[^204]
 
-<sup>1</sup> Fino al 31 dicembre 2008, singole particelle destinate alla viticoltura possono essere sfruttate in modo biologico indipendentemente dal resto dell’azienda, sempre che per il resto dell’azienda sia fornita la prova che le esigenze ecologiche sono rispettate secondo gli articoli 11–25 OPD[^204].[^205]
+<sup>1</sup> Fino al 31 dicembre 2008, singole particelle destinate alla viticoltura possono essere sfruttate in modo biologico indipendentemente dal resto dell’azienda, sempre che per il resto dell’azienda sia fornita la prova che le esigenze ecologiche sono rispettate secondo gli articoli 11–25 OPD[^205].[^206]
 
-<sup>1bis</sup> Le aziende che, in virtù della disposizione transitoria, secondo il capoverso 1 nel 2008 hanno sfruttato in modo biologico singole particelle destinate alla viticoltura indipendentemente dal resto dell’azienda possono sfruttare in modo biologico tali parcelle alle medesime condizioni ancora fino al 31 dicembre 2011.[^206]
+<sup>1bis</sup> Le aziende che, in virtù della disposizione transitoria, secondo il capoverso 1 nel 2008 hanno sfruttato in modo biologico singole particelle destinate alla viticoltura indipendentemente dal resto dell’azienda possono sfruttare in modo biologico tali parcelle alle medesime condizioni ancora fino al 31 dicembre 2011.[^207]
 
-<sup>2</sup> …[^207]
+<sup>2</sup> …[^208]
 
 <sup>3</sup> L’ente di certificazione prende i provvedimenti di controllo appropriati, segnatamente per quanto concerne i flussi di merci e i residui delle materie ausiliarie non autorizzate. Il DEFR può fissare le esigenze minime concernenti questi provvedimenti.
 
-<sup>4</sup> L’ente di certificazione notifica all’UFAG le aziende di cui al capoverso 1 immediatamente dopo l’inizio della procedura di controllo.[^208]
+<sup>4</sup> L’ente di certificazione notifica all’UFAG le aziende di cui al capoverso 1 immediatamente dopo l’inizio della procedura di controllo.[^209]
 
-###### Art. 39[^209] Sementi e materiale vegetativo di moltiplicazione
+###### Art. 39[^210] Sementi e materiale vegetativo di moltiplicazione
 
 Le sementi e il materiale vegetativo di moltiplicazione non conformi all’articolo 13*a* ordinati prima del 1° gennaio 2004 possono essere impiegati dopo tale data.
 
-###### Art. 39a e 39b[^210]
+###### Art. 39a e 39b[^211]
 
-###### Art. 39c[^211] Rispetto di norme generalmente ammesse per la detenzione di animali
+###### Art. 39c[^212] Rispetto di norme generalmente ammesse per la detenzione di animali
 
 Le norme generalmente ammesse dell’agricoltura biologica sono rispettate fino all’emanazione di prescrizioni relative alla detenzione di animali secondo l’articolo 15 capoverso 3.
 
-###### Art. 39d[^212] Stabulazione fissa
+###### Art. 39d[^213] Stabulazione fissa
 
 <sup>1</sup>
 
-I caprini possono essere tenuti attaccati fino al 31 dicembre 2022 negli edifici costruiti prima del 1° gennaio 2001, per quanto:[^213]
+I caprini possono essere tenuti attaccati fino al 31 dicembre 2022 negli edifici costruiti prima del 1° gennaio 2001, per quanto:[^214]
 
 - a. le prescrizioni sulle uscite regolari degli animali all’aria aperta siano rispettate; e
 - b. siano tenuti su superfici coperte di una lettiera abbondante e siano governati individualmente.
 
-<sup>2</sup> …[^214]
+<sup>2</sup> …[^215]
 
-###### Art. 39e[^215]
+###### Art. 39e[^216]
 
-###### Art. 39f[^216]
+###### Art. 39f[^217]
 
-###### Art. 39g[^217]
+###### Art. 39g[^218]
 
-###### Art. 39h[^218] Animali da trasferimento di embrioni
+###### Art. 39h[^219] Animali da trasferimento di embrioni
 
 Animali provenienti da un trasferimento di embrioni che erano già detenuti nell’azienda prima del 1° gennaio 2001 possono essere detenuti fino alla loro partenza conformemente alle disposizioni della presente ordinanza.
 
-###### Art. 39i[^219]
+###### Art. 39i[^220]
 
-###### Art. 39j[^220] Designazione
+###### Art. 39j[^221] Designazione
 
 Per la designazione dei prodotti valgono i seguenti termini transitori:
 
-- a.[^221] fino al 31 dicembre 2012 può essere indicato il numero di codice dell’ente di certificazione secondo il diritto anteriore. A partire dal 1° gennaio 2013 i prodotti e il materiale d’imballaggio possono essere ancora consegnati ai consumatori fino a loro esaurimento;
+- a.[^222] fino al 31 dicembre 2012 può essere indicato il numero di codice dell’ente di certificazione secondo il diritto anteriore. A partire dal 1° gennaio 2013 i prodotti e il materiale d’imballaggio possono essere ancora consegnati ai consumatori fino a loro esaurimento;
 - b. i lieviti e i prodotti a base di lieviti possono essere considerati ingredienti di origine non agricola fino al 31 dicembre 2013.
 
-###### Art. 39k[^222] Designazione degli alimenti per animali
+###### Art. 39k[^223] Designazione degli alimenti per animali
 
 <sup>1</sup> Gli alimenti per animali possono essere designati secondo il diritto anteriore fino al 31 dicembre 2014.
 
 <sup>2</sup> Le scorte di alimenti per animali presenti il 1° gennaio 2015 designate secondo il diritto anteriore possono essere vendute fino a esaurimento o utilizzate per l’alimentazione degli animali fino alla scadenza della data di conservabilità.
 
-###### Art. 39l[^223] Disposizione transitoria della modifica del 29 ottobre 2014
+###### Art. 39l[^224] Disposizione transitoria della modifica del 29 ottobre 2014
 
 Se l’UFAG ha rilasciato un’autorizzazione particolare secondo l’articolo 24 del diritto anteriore, i prodotti possono ancora essere commercializzati come biologici fino alla scadenza dell’autorizzazione. Le domande di rilascio di un’autorizzazione particolare inoltrate fino al 31 dicembre 2014 sono trattate secondo il diritto anteriore.
 
-###### Art. 39m[^224] Disposizioni transitorie della modifica del 18 ottobre 2017
+###### Art. 39m[^225] Disposizioni transitorie della modifica del 18 ottobre 2017
 
 <sup>1</sup> Fino al 31 dicembre 2018 i certificati di controllo possono essere rilasciati ancora in base al diritto anteriore.
 
@@ -1127,7 +1127,7 @@ Se l’UFAG ha rilasciato un’autorizzazione particolare secondo l’articolo 2
 
 <sup>3</sup> Gli enti svizzeri di certificazione già attivi prima dell’entrata in vigore della modifica del 18 ottobre 2017 nel quadro della presente ordinanza e accreditati secondo l’articolo 28 capoverso 1 lettera a, si considerano autorizzati in qualità di enti di certificazione secondo l’articolo 28 capoverso 1.
 
-###### Art. 39n[^225] Disposizione transitoria della modifica del 2 novembre 2022
+###### Art. 39n[^226] Disposizione transitoria della modifica del 2 novembre 2022
 
 Fino al 31 dicembre 2023 è ancora possibile rilasciare certificati in virtù dell’articolo 30*a*<sup>ter</sup> del diritto anteriore.
 
@@ -1227,7 +1227,7 @@ I dati relativi alla produzione vegetale sono annotati in un registro e tenuti p
 
 2. Le misure previste al numero 1.1 capoverso 1 lettera b, comprendono:
 
-- a. le registrazioni secondo l’allegato 1 numero 1 OPD[^226];
+- a. le registrazioni secondo l’allegato 1 numero 1 OPD[^227];
 - b. per quanto riguarda lo spargimento delle deiezioni animali, i contratti di presa a carico di concime aziendale conclusi con altre aziende di cui all’articolo 12 capoversi 4 e 6, che forniscono le prestazioni ecologiche richieste secondo l’OPD;
 - c. un piano di gestione per l’unità di produzione animale biologica.
 
@@ -1243,7 +1243,7 @@ Gli animali sono identificati in via permanente, mediante tecniche adatte a cias
 
 ## 3.3 Registrazioni
 
-Qualsiasi detentore di animali deve tenere un registro degli animali dell’azienda detentrice di animali, inteso a dare una descrizione completa del sistema di gestione del bestiame. Per gli animali della specie bovina, i bufali e i bisonti, per gli equidi nonché per gli animali delle specie ovina e caprina, questo registro può essere sostituito mediante l’elenco della banca dati sul traffico di animali ai sensi dell’articolo 36 capoverso 1 lettera b dell’ordinanza del 3 novembre 2021[^227] concernente Identitas AG e la banca dati sul traffico di animali. Il registro deve essere reso accessibile all’ente di certificazione. Deve contenere almeno le indicazioni seguenti:
+Qualsiasi detentore di animali deve tenere un registro degli animali dell’azienda detentrice di animali, inteso a dare una descrizione completa del sistema di gestione del bestiame. Per gli animali della specie bovina, i bufali e i bisonti, per gli equidi nonché per gli animali delle specie ovina e caprina, questo registro può essere sostituito mediante l’elenco della banca dati sul traffico di animali ai sensi dell’articolo 36 capoverso 1 lettera b dell’ordinanza del 3 novembre 2021[^228] concernente Identitas AG e la banca dati sul traffico di animali. Il registro deve essere reso accessibile all’ente di certificazione. Deve contenere almeno le indicazioni seguenti:
 
 - a. per quanto riguarda le entrate di animali: origine e data di entrata, periodo di conversione, marco d’identificazione, antecedenti veterinari;
 - b. per quanto riguarda le uscite di animali: età, numero di capi, peso in caso di macellazione, marco di identificazione e destinatario;
@@ -1580,37 +1580,38 @@ Allegato 2
 [^191]: Originario dopo tit. cap. 7. Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
 [^192]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6083).
 [^193]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^194]: RS 235.1
-[^195]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5347).
-[^196]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^197]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^198]: RS 916.307
-[^199]: Le mod. possono essere consultate alla RU 1997 2498.
-[^200]: Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
-[^201]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
-[^202]: Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
-[^203]: Nuovo testo giusta il n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-[^204]: RS 910.13
-[^205]: Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
-[^206]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6181).
-[^207]: Abrogato dal n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^208]: Introdotto dal n. I dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 399).
-[^209]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5347).
-[^210]: Introdotti dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogati dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
-[^211]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^194]: Nuovo testo giusta l’all. 2 n. II 126 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^195]: RS 235.1
+[^196]: Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5347).
+[^197]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^198]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^199]: RS 916.307
+[^200]: Le mod. possono essere consultate alla RU 1997 2498.
+[^201]: Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
+[^202]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
+[^203]: Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
+[^204]: Nuovo testo giusta il n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+[^205]: RS 910.13
+[^206]: Nuovo testo giusta l’all. 9 n. 14 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^207]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6181).
+[^208]: Abrogato dal n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^209]: Introdotto dal n. I dell’O del 7 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 399).
+[^210]: Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5347).
+[^211]: Introdotti dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogati dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5347).
 [^212]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
-[^213]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4181).
-[^214]: Introdotto dal n. I dell’O del 7 nov. 2001 (RU 2001 542). Abrogato dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3731).
-[^215]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^216]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. I dell’O del 23 nov. 2005, con effetto dal 1° gen. 2006 (RU 2005 5527).
-[^217]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^218]: Introdotto dal n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3542).
-[^219]: Introdotto dal n. I dell’O del 23 nov. 2005 (RU 2005 5527). Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 5309).
-[^220]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
-[^221]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
-[^222]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
-[^223]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
-[^224]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
-[^225]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
-[^226]: RS 910.13
-[^227]: RS 916.404.1
+[^213]: Introdotto dal n. I dell’O del 23 ago. 2000, in vigore dal 1° gen. 2001 (RU 2000 2491).
+[^214]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4181).
+[^215]: Introdotto dal n. I dell’O del 7 nov. 2001 (RU 2001 542). Abrogato dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3731).
+[^216]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^217]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. I dell’O del 23 nov. 2005, con effetto dal 1° gen. 2006 (RU 2005 5527).
+[^218]: Introdotto dal n. I dell’O del 23 ago. 2000 (RU 2000 2491). Abrogato dal n. IV 59 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^219]: Introdotto dal n. I dell’O del 7 nov. 2001, in vigore dal 1° gen. 2002 (RU 2001 3542).
+[^220]: Introdotto dal n. I dell’O del 23 nov. 2005 (RU 2005 5527). Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 5309).
+[^221]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6317).
+[^222]: Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5859).
+[^223]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6353).
+[^224]: Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3969).
+[^225]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6083).
+[^226]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 738).
+[^227]: RS 910.13
+[^228]: RS 916.404.1
