@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordonnance du 20 septembre 2002 sur les documents d'identité des ressortissants suisses (Ordonnance sur les documents d'identité, OLDI)"
 short: "OLDI"
 lang: "fr"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230201-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230901-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les documents d’identité des ressortissants suisses
 
 (Ordonnance sur les documents d’identité, OLDI)
 
-du 20 septembre 2002 (État le 1<sup>er</sup> février 2023)
+du 20 septembre 2002 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -507,7 +507,7 @@ Les données sont transmises exclusivement sous forme codée.
 
 <sup>1</sup> Tout traitement de données est journalisé.
 
-<sup>2</sup> Les procès-verbaux sont conservés pendant une année et sous une forme répondant aux exigences de la révision.
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^63]
 
 ###### Art. 41 Surveillance de la Confédération
 
@@ -521,21 +521,21 @@ Les données sont transmises exclusivement sous forme codée.
 
 ###### Art. 42 Droit à l’information et à la rectification des données
 
-<sup>1</sup> Toute personne peut demander par écrit à l’office si des données la concernant sont traitées.
+<sup>1</sup> Toute personne peut demander à l’office, dans la forme prévue à l’art. 16 de l’ordonnance du 31 août 2022 sur la protection des données[^64], si des données la concernant sont traitées.[^65]
 
 <sup>2</sup> Les renseignements sont fournis par écrit et gratuitement. Ils comprennent toutes les données sur le requérant qui sont enregistrées dans le système d’information.
 
-<sup>3</sup> L’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données[^63] s’applique au refus, à la restriction et au report de la communication des renseignements.
+<sup>3</sup> L’art. 26 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^66] s’applique au refus, à la restriction et au report de la communication des renseignements.[^67]
 
 <sup>4</sup> Toute personne peut demander la rectification des données inexactes la concernant.
 
-###### Art. 43 Autres droits des intéressés
+###### Art. 43[^68] Autres droits des intéressés
 
-L’art. 25 de la loi fédérale du 19 juin 1992 sur la protection des données[^64] s’applique aux autres droits des intéressés.
+L’art. 41 LPD[^69] s’applique aux autres droits des intéressés.
 
 ## Section 5 Répartition des coûts entre la Confédération et les cantons
 
-###### Art. 44[^65]
+###### Art. 44[^70]
 
 <sup>1</sup> La Confédération finance le raccordement et l’exploitation des circuits de transmission du centre serveur jusqu’au dispositif central de connexion (distributeur principal) du chef-lieu du canton.
 
@@ -543,13 +543,13 @@ L’art. 25 de la loi fédérale du 19 juin 1992 sur la protection des données[
 
 <sup>3</sup> Les cantons et les autres autorités raccordées à ISA prennent en charge les frais de maintenance et de remplacement des appareils acquis lors de l’introduction du passeport 03.
 
-<sup>4</sup> La Confédération définit les appareils de saisie et de contrôle des données biométriques et désigne leurs fournisseurs. L’acquisition des appareils est soumise à la loi fédérale du 16 décembre 1994 sur les marchés publics[^66].
+<sup>4</sup> La Confédération définit les appareils de saisie et de contrôle des données biométriques et désigne leurs fournisseurs. L’acquisition des appareils est soumise à la loi fédérale du 16 décembre 1994 sur les marchés publics[^71].
 
 <sup>5</sup> Les cantons acquièrent exclusivement les appareils définis par la Confédération auprès des fournisseurs désignés par celle-ci. Les cantons prennent en charge les coûts d’acquisition, de maintenance et de remplacement de l’infrastructure nécessaire à l’établissement et au contrôle des documents d’identité.
 
 # Chapitre 4 Émoluments
 
-###### Art. 45[^67] Émoluments pour les documents d’identité
+###### Art. 45[^72] Émoluments pour les documents d’identité
 
 Quiconque demande un document d’identité doit s’acquitter d’un émolument.
 
@@ -567,7 +567,7 @@ Un émolument est perçu pour les prestations suivantes:
 
 Un émolument peut être perçu pour les prestations suivantes:
 
-- a.[^68] les investigations supplémentaires liées à l’établissement d’un document d’identité ordinaire ou d’un passeport provisoire en vertu de l’art. 6, al. 4;
+- a.[^73] les investigations supplémentaires liées à l’établissement d’un document d’identité ordinaire ou d’un passeport provisoire en vertu de l’art. 6, al. 4;
 - b. le retrait d’un document d’identité;
 - c. la restitution d’un document d’identité retiré;
 - d. l’obtention de documents supplémentaires et la transmission de documents.
@@ -578,7 +578,7 @@ Le montant des émoluments figure à l’annexe 2.
 
 ###### Art. 48 Adaptation des émoluments
 
-<sup>1</sup> Le Conseil fédéral examine, après une phase de consolidation, si les émoluments permettent de couvrir les frais.[^69]
+<sup>1</sup> Le Conseil fédéral examine, après une phase de consolidation, si les émoluments permettent de couvrir les frais.[^74]
 
 <sup>2</sup> Les émoluments sont arrondis aux 5 francs supérieurs ou inférieurs.
 
@@ -594,7 +594,7 @@ Sont réputés débours les frais supplémentaires afférents à une prestation 
 - b. les frais des travaux que les unités administratives font exécuter par des tiers;
 - c. les frais de matériel et de diffusion.
 
-###### Art. 50[^70] Encaissement
+###### Art. 50[^75] Encaissement
 
 <sup>1</sup> Les émoluments sont en principe versés par le requérant à l’autorité d’établissement lorsqu’il se présente personnellement auprès d’elle. L’autorité d’établissement décide du mode de paiement.
 
@@ -602,11 +602,11 @@ Sont réputés débours les frais supplémentaires afférents à une prestation 
 
 <sup>3</sup> À l’étranger, les émoluments et les débours sont payés en monnaie locale. Le DFAE peut prévoir des dispositions dérogatoires. Les représentations déterminent le taux de change conformément aux directives du DFAE.
 
-###### Art. 51[^71] Remboursement en cas de refus de documents d’identité
+###### Art. 51[^76] Remboursement en cas de refus de documents d’identité
 
 Si le document d’identité demandé ne peut être établi, l’autorité d’établissement compétente rembourse la part des frais relative à la production selon l’annexe 3, pour autant que celle-ci n’ait pas encore eu lieu.
 
-###### Art. 52[^72] Prise en charge des frais en cas de défauts et de retards de livraison
+###### Art. 52[^77] Prise en charge des frais en cas de défauts et de retards de livraison
 
 <sup>1</sup> Si le requérant reçoit un document d’identité erroné, incomplet ou endommagé, un document de remplacement lui est fourni gratuitement s’il signale les défauts dans les 30 jours ouvrables suivant la réception du document d’identité.
 
@@ -632,7 +632,7 @@ Si le document d’identité demandé ne peut être établi, l’autorité d’�
 
 ###### Art. 54
 
-<sup>1</sup> Les décisions de l’autorité cantonale compétente sont susceptibles de recours conformément au droit cantonal applicable. Les décisions cantonales de dernière instance peuvent faire l’objet d’un recours devant le Tribunal fédéral.[^73]
+<sup>1</sup> Les décisions de l’autorité cantonale compétente sont susceptibles de recours conformément au droit cantonal applicable. Les décisions cantonales de dernière instance peuvent faire l’objet d’un recours devant le Tribunal fédéral.[^78]
 
 <sup>2</sup> L’office est l’autorité de décision pour les documents d’identité demandés à l’étranger.
 
@@ -653,17 +653,17 @@ Les passeports diplomatiques et les passeports de service peuvent être établis
 - e. pour les membres du Conseil fédéral, y compris le chancelier ou la chancelière de la Confédération, en fonction ou à la retraite, ainsi que pour les membres de leur famille et les personnes qui les accompagnent;
 - f. pour les présidents du Conseil national et du Conseil des États et pour les personnes exerçant une fonction aux Chambres fédérales qui voyagent à l’étranger dans le cadre d’une commission parlementaire.
 
-<sup>2</sup> Ils peuvent être remis aux ayants droit pour une durée limitée ou illimitée.[^74]
+<sup>2</sup> Ils peuvent être remis aux ayants droit pour une durée limitée ou illimitée.[^79]
 
-<sup>3</sup> …[^75]
+<sup>3</sup> …[^80]
 
-<sup>4</sup> Le DFAE règle les détails.[^76]
+<sup>4</sup> Le DFAE règle les détails.[^81]
 
-###### Art. 56[^77] Particularités
+###### Art. 56[^82] Particularités
 
 <sup>1</sup> Le DFAE règle les modalités relatives aux passeports diplomatiques et aux passeports de service selon les chap. 1 à 5 de la présente ordonnance.
 
-<sup>2</sup> Il exploite sa propre autorité d’établissement pour l’établissement et le contrôle des documents d’identité.[^78]
+<sup>2</sup> Il exploite sa propre autorité d’établissement pour l’établissement et le contrôle des documents d’identité.[^83]
 
 ###### Art. 57 Décisions
 
@@ -671,32 +671,32 @@ Les décisions et les prescriptions de service du DFAE relatives à l’établis
 
 # Chapitre 7 Dispositions finales
 
-###### Art. 58[^79] Exécution
+###### Art. 58[^84] Exécution
 
 <sup>1</sup> Le département est chargé de l’exécution de la présente ordonnance.
 
 <sup>2</sup> Il édicte les directives relatives aux documents d’identité nécessaires à l’exécution de la présente ordonnance.
 
-<sup>3</sup> et <sup>4</sup> …[^80]
+<sup>3 et <sup>4</sup></sup> …[^85]
 
-###### Art. 58a[^81]
+###### Art. 58a[^86]
 
 ###### Art. 59 Abrogation du droit en vigueur
 
 Sont abrogées:
 
-- 1. Ordonnance du 17 juillet 1959 relative aux passeports[^82];
-- 2. Ordonnance du 18 mai 1994 relative à la carte d’identité suisse[^83].
+- 1. Ordonnance du 17 juillet 1959 relative aux passeports[^87];
+- 2. Ordonnance du 18 mai 1994 relative à la carte d’identité suisse[^88].
 
 ###### Art. 60 Modification du droit en vigueur
 
-…[^84]
+…[^89]
 
-###### Art. 61[^85]
+###### Art. 61[^90]
 
-###### Art. 61<sup>bis</sup>[^86]
+###### Art. 61<sup>bis</sup>[^91]
 
-###### Art. 61<sup>ter</sup>et 61<sup>quater</sup>[^87]
+###### Art. 61<sup>ter</sup>et 61<sup>quater</sup>[^92]
 
 ###### Art. 62 Entrée en vigueur
 
@@ -891,28 +891,33 @@ Annexe 3
 [^60]: Nouvelle teneur selon le ch. I 7 de l’O du 15 oct. 2008 sur les adaptations découlant de la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
 [^61]: Anciennement avant l’art. 38. Remplace la section 2a.
 [^62]: Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^63]: RS 235.1
-[^64]: RS 235.1
-[^65]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^66]: RS 172.056.1
-[^67]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^69]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^63]: Nouvelle teneur selon l’annexe 2 ch. II 9 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^64]: RS 235.11
+[^65]: Nouvelle teneur selon l’annexe 2 ch. II 9 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^66]: RS 235.1
+[^67]: Nouvelle teneur selon l’annexe 2 ch. II 9 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^68]: Nouvelle teneur selon l’annexe 2 ch. II 9 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^69]: RS 235.1
 [^70]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^71]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^72]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
-[^73]: Nouvelle teneur selon le ch. IV 1 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
-[^74]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^75]: Abrogé par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
-[^76]: Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^78]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^71]: RS 172.056.1
+[^72]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^78]: Nouvelle teneur selon le ch. IV 1 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
 [^79]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
-[^80]: Abrogés par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
-[^81]: Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Abrogé par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
-[^82]: [RO 1959 603, 1969 81 ch. II let. C ch. 1]
-[^83]: [RO 1994 1412]
-[^84]: Les mod. peuvent être consultée au RO 2002 3151.
-[^85]: Abrogé par le ch. I de l’O du 2 déc. 2022, avec effet au 1er fév. 2023 (RO 2022 781).
-[^86]: Introduit par le ch. I de l’O du 2 juil. 2003 (RO 2003 2195). Abrogé par le ch. I de l’O du 2 déc. 2022, avec effet au 1er fév. 2023 (RO 2022 781).
-[^87]: Introduit par le ch. I de l’O du 21 oct. 2009 (RO 2009 5535). Abrogé par le ch. I de l’O du 1er février 2012, avec effet au 1er mars 2012 (RO 2012 779).
+[^80]: Abrogé par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+[^81]: Introduit par le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2009, en vigueur depuis le 1er mars 2010 (RO 2009 5535).
+[^84]: Nouvelle teneur selon le ch. I de l’O du 17 mars 2006, en vigueur depuis le 4 sept. 2006 (RO 2006 2611).
+[^85]: Abrogés par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+[^86]: Introduit par le ch. I de l’O du 17 mars 2006 (RO 2006 2611). Abrogé par le ch. I de l’O du 21 oct. 2009, avec effet au 1er mars 2010 (RO 2009 5535).
+[^87]: [RO 1959 603, 1969 81 ch. II let. C ch. 1]
+[^88]: [RO 1994 1412]
+[^89]: Les mod. peuvent être consultée au RO 2002 3151.
+[^90]: Abrogé par le ch. I de l’O du 2 déc. 2022, avec effet au 1er fév. 2023 (RO 2022 781).
+[^91]: Introduit par le ch. I de l’O du 2 juil. 2003 (RO 2003 2195). Abrogé par le ch. I de l’O du 2 déc. 2022, avec effet au 1er fév. 2023 (RO 2022 781).
+[^92]: Introduit par le ch. I de l’O du 21 oct. 2009 (RO 2009 5535). Abrogé par le ch. I de l’O du 1er février 2012, avec effet au 1er mars 2012 (RO 2012 779).
