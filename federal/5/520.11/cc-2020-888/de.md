@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Verordnung vom 11. November 2020 über den Zivilschutz (Zivilschutzverordnung, ZSV)"
 short: "ZSV"
 lang: "de"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2020-888-20230401-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2020-888-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Zivilschutz
 
 (Zivilschutzverordnung, ZSV)
 
-vom 11. November 2020 (Stand am 1. April 2023)
+vom 11. November 2020 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -415,7 +415,7 @@ Die Kontrollführung durch den Zivilschutz im Personalinformationssystem der Arm
 
 <sup>2</sup> Die Kontrollführung ist Sache der zuständigen Stellen der Kantone.
 
-<sup>3</sup> Inhaber der im PISA enthaltenen Daten ist das Kommando Ausbildung (Art. 2*a* und Anhang 1 MIV). Das BABS ist Datenherr der im PISA enthaltenen Daten für den Bereich Zivilschutz.
+<sup>3</sup> Das Kommando Ausbildung ist für die im PISA enthaltenen Daten verantwortlich (Art. 2*a* und Anhang 1 MIV). Für den Bereich Zivilschutz ist das BABS für die im PISA enthaltenen Daten verantwortlich.[^8]
 
 ###### Art. 38 Richtigkeit der Daten im PISA
 
@@ -469,7 +469,7 @@ Wer aus gesundheitlichen Gründen nicht einrücken kann, hat die aufbietende Ste
 
 <sup>3</sup>
 
-Als Personal der für den Zivilschutz zuständigen Stellen nach Artikel 1*a* Absatz 3 des Erwerbsersatzgesetzes vom 25. September 1952[^8] gelten folgende Personen, die in einem Voll- oder Teilzeitarbeitsverhältnis mit einer staatlichen Stelle stehen:
+Als Personal der für den Zivilschutz zuständigen Stellen nach Artikel 1*a* Absatz 3 des Erwerbsersatzgesetzes vom 25. September 1952[^9] gelten folgende Personen, die in einem Voll- oder Teilzeitarbeitsverhältnis mit einer staatlichen Stelle stehen:
 
 - a. Zivilschutzkommandanten und Zivilschutzkommandantinnen sowie ihre Stellvertreter und Stellvertreterinnen;
 - b. Zivilschutzinstruktoren und Zivilschutzinstruktorinnen.
@@ -525,7 +525,7 @@ Der Kanton, in dem der Einsatz erfolgen soll, hat den Nachweis zu erbringen, das
 
 ###### Art. 52 Überweisung eines Gewinnanteils an den Ausgleichsfonds der Erwerbsersatzordnung
 
-<sup>1</sup> Erwirtschaftet der Gesuchsteller oder die Gesuchstellerin mit dem Anlass einen namhaften Gewinn, so ist er oder sie verpflichtet, dem Ausgleichsfonds der Erwerbsersatzordnung einen angemessenen Teil zu überweisen. Dem BABS ist auf Verlangen die Schlussabrechnung des Anlasses vorzulegen.[^9]
+<sup>1</sup> Erwirtschaftet der Gesuchsteller oder die Gesuchstellerin mit dem Anlass einen namhaften Gewinn, so ist er oder sie verpflichtet, dem Ausgleichsfonds der Erwerbsersatzordnung einen angemessenen Teil zu überweisen. Dem BABS ist auf Verlangen die Schlussabrechnung des Anlasses vorzulegen.[^10]
 
 <sup>2</sup> Der zu überweisende Betrag entspricht höchstens der Summe des nach der Erwerbsersatzordnung an die eingesetzten Schutzdienstpflichtigen ausbezahlten Erwerbsersatzes.
 
@@ -869,7 +869,7 @@ Das BABS genehmigt das Projekt, sofern die folgenden Voraussetzungen erfüllt si
 
 <sup>3</sup> Bei sehr seltenen Ereignissen mit einer Wiederkehrperiode von bis zu 1000 Jahren sind allfällige Schäden durch bauliche und organisatorische Massnahmen auf ein Minimum zu begrenzen.
 
-<sup>4</sup> Kulturgüterschutzräume müssen im Hinblick auf mögliche Einwirkungen, insbesondere auch durch Naturgefahren, dem aktuellen Stand der Technik entsprechen und mindestens in der Bauwerksklasse II nach der SIA-Norm 261[^10] errichtet werden.
+<sup>4</sup> Kulturgüterschutzräume müssen im Hinblick auf mögliche Einwirkungen, insbesondere auch durch Naturgefahren, dem aktuellen Stand der Technik entsprechen und mindestens in der Bauwerksklasse II nach der SIA-Norm 261[^11] errichtet werden.
 
 <sup>5</sup> Die Schutzhülle muss auf eine Nutzungsdauer von mindestens 100 Jahren ausgerichtet sein.
 
@@ -1350,7 +1350,7 @@ Anhang 5
 | Feldweibel | – Feldweibel | – Feldweibel |
 | Fourier/in | – Fourier/in | – Fourier/in |
 | Gruppenführer/in | – Führungsunterstützungsunteroffizier/in[tab][tab]– Betreuungsunteroffizier/in– Care-Unteroffizier/in[tab]– Sanitätsunteroffizier/in[tab]– Pionierunteroffizier/in[tab]– ABC-Unteroffizier/in[tab]– Küchenunteroffizier/in[tab]– Materialunteroffizier/in[tab]– Infrastrukturunteroffizier/in[tab]– Transportunteroffizier/in[tab]– Kulturgüterschutzunteroffizier/in[tab]– Zusatzaufgabe ohne Funktionsänderung | – Telematikunteroffizier/inFührungsunterstützungsunteroffizier/in[tab]– Betreuungsunteroffizier/in– Keine gleichwertige Funktion[tab]– Sanitätsunteroffizier/in[tab]– Pionierunteroffizier/in[tab]– Keine gleichwertige Funktion[tab]– Küchenchef/in[tab]– Materialunteroffizier/in[tab]– Anlageunteroffizier/in[tab]– Transportunteroffizier/in[tab]– Kulturgüterschutzunteroffizier/in[tab]– Sicherheitsunteroffizier/in |
-| Spezialist/in (Stufe Mannschaft) | – Care-Spezialist/in[tab][tab][tab]– Sanitätsspezialist/in[tab][tab]– ABC-Spezialist/in[tab][tab][tab][tab]– Büroordonanz[tab]– Fahrer/in[tab]– Kulturgüterschutzspezialist/in[tab]– Zusatzaufgabe ohne Funktionsänderung[tab] | – Spezialist/in CarePsychologische/r Nothelfer/inSpezialist/in Notfallseelsorge[tab]– Sanitäter/inTransporthelfer/in[tab]– A-Spürer/inSachkundige/r StrahlenschutzSpezialist/in DekontaminationSpezialist/in Seuchenwehr[tab]– Keine gleichwertige Funktion[tab]– Fahrer/in[tab]– Spezialist/in Kulturgüterschutz[tab]– Spezialist/in PolycomSpezialist/in PflegeSpezialist/in HotlineSpezialist/in SchutzraumHolzer/inSpezialist/in AbsturzsicherungSpezialist/in TiefenrettungSpezialist/in Sicherheit |
+| Spezialist/in (Stufe Mannschaft) | – Care-Spezialist/in[tab][tab][tab]– Sanitätsspezialist/in[tab][tab]– ABC-Spezialist/in[tab][tab][tab][tab]– Büroordonanz[tab]– Fahrer/in[tab]– Kulturgüterschutzspezialist/in[tab]– Zusatzaufgabe ohne Funktionsänderung[tab] | – Spezialist/in CarePsychologische/r Nothelfer/inSpezialist/in Notfallseelsorge[tab]– Sanitäter/inTransporthelfer/in[tab]– A-Spürer/inSachkundige/r StrahlenschutzSpezialist/in DekontaminationSpezialist/in Seuchenwehr[tab]– Keine gleichwertige Funktion[tab]– Fahrer/in[tab]– Spezialist/in Kulturgüterschutz[tab]– Spezialist/in PolycomSpezialist/in Pflege Spezialist/in HotlineSpezialist/in SchutzraumHolzer/inSpezialist/in AbsturzsicherungSpezialist/in TiefenrettungSpezialist/in Sicherheit |
 | Grundfunktionen (Stufe Mannschaft) | – Führungsunterstützer/in– Betreuer/in– Pionier/in– Koch/Köchin– Infrastrukturwart/in– Materialwart/in | – Stabsassistent/in– Betreuer/in– Pionier/in– Koch/Köchin– Anlagewart/in– Materialwart/in |
 
 Anhang 6
@@ -1363,16 +1363,16 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 5. Dezember 2003[^11] über den Zivilschutz;
-- 2. Verordnung des VBS vom 9. Dezember 2003[^12] über die Funktionen, die Grade und den Sold im Zivilschutz;
-- 3. Verordnung vom 6. Juni 2008[^13] über Einsätze des Zivilschutzes zugunsten der Gemeinschaft;
-- 4. Verordnung vom 5. Dezember 2003[^14] über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit.
+- 1. Verordnung vom 5. Dezember 2003[^12] über den Zivilschutz;
+- 2. Verordnung des VBS vom 9. Dezember 2003[^13] über die Funktionen, die Grade und den Sold im Zivilschutz;
+- 3. Verordnung vom 6. Juni 2008[^14] über Einsätze des Zivilschutzes zugunsten der Gemeinschaft;
+- 4. Verordnung vom 5. Dezember 2003[^15] über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^15]
+…[^16]
 
 [^1]: SR 520.1
 [^2]: SR 511.12
@@ -1381,11 +1381,12 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^5]: Fassung gemäss Anhang Ziff. 8 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^6]: Fassung gemäss Anhang Ziff. 8 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^7]: SR 510.911
-[^8]: SR 834.1
-[^9]: Die Berichtigung vom 22. Jan. 2021 betrifft nur den französischen Text (AS 2021 27).
-[^10]: Die SIA-Norm 261 kann im Internet beim Schweizerischen Ingenieur- und Architektenverein kostenpflichtig abgerufen werden (www.sia.ch> sia.shop > Normenwerk > Architekt > 261).
-[^11]: [AS 2003 5147; 2006 4705 Ziff. II 41; 2008 2887 Art. 15; 2009 6667 Anhang 36 Ziff. 7; 2011 5903; 2012 6493 Anhang 2 Ziff. 3; 2015 195; 2018 641 Ziff. III]
-[^12]: [AS 2003 5161; 2012 449; 2015 3933]
-[^13]: [AS 2008 2887; 2015 195 Anhang Ziff. 2]
-[^14]: [AS 2003 5179; 2005 2885 Anhang Ziff. 6; 2012 6493 Anhang 2 Ziff. 4]
-[^15]: Die Änderungen können unter AS 2020 5031 konsultiert werden.
+[^8]: Fassung gemäss Anhang 2 Ziff. II 66 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^9]: SR 834.1
+[^10]: Die Berichtigung vom 22. Jan. 2021 betrifft nur den französischen Text (AS 2021 27).
+[^11]: Die SIA-Norm 261 kann im Internet beim Schweizerischen Ingenieur- und Architektenverein kostenpflichtig abgerufen werden (www.sia.ch> sia.shop > Normenwerk > Architekt > 261).
+[^12]: [AS 2003 5147; 2006 4705 Ziff. II 41; 2008 2887 Art. 15; 2009 6667 Anhang 36 Ziff. 7; 2011 5903; 2012 6493 Anhang 2 Ziff. 3; 2015 195; 2018 641 Ziff. III]
+[^13]: [AS 2003 5161; 2012 449; 2015 3933]
+[^14]: [AS 2008 2887; 2015 195 Anhang Ziff. 2]
+[^15]: [AS 2003 5179; 2005 2885 Anhang Ziff. 6; 2012 6493 Anhang 2 Ziff. 4]
+[^16]: Die Änderungen können unter AS 2020 5031 konsultiert werden.
