@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/230086/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231933/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 7. 23 - 121
+1. 10. 23 - 122
 
 1
 
@@ -121,9 +121,9 @@ erforderliche Anpassungen ihrer Leistungen oder Ziele.
 Staatskanzlei ist Grundlage für die Erstellung des Geschäftsberichts. Berichterstattung
 2 Sie umfasst:
 a. die für den Geschäftsbericht erforderlichen Angaben,
-b. Angaben über das Erreichen der Legislaturziele und die Umsetzung
-der Massnahmen,
-c. Angaben gemäss §§ 13–15 über das Staatsbeitrags- und Beteiligungscontrolling, das Risikocontrolling und das Vermögenscontrolling,
+b. Angaben über das Erreichen der Legislaturziele und die Umsetzung der Massnahmen,
+c.65 Angaben gemäss §§ 13, 13 a und 15 über das Staatsbeitrags-, das
+Beteiligungs- und das Vermögenscontrolling,
 d. die zur Einhaltung des Budgets des laufenden Jahres erforderlichen Korrekturmassnahmen.
 § 10. 1 Die Staatskanzlei erstellt auf Grundlage der Berichterstat- d. Berichte des
 tung der Direktionen den Geschäftsbericht nach § 27 CRG und den Regierungsrates
@@ -134,7 +134,7 @@ Beilagen als Teil des Geschäftsberichtes.
 Erreichen seiner Legislaturziele sowie zur Einhaltung des Budgets des
 laufenden Jahres erforderlichen Korrekturmassnahmen.
 
-1. 7. 23 - 121
+1. 10. 23 - 122
 
 3
 
@@ -197,43 +197,67 @@ VOG RR
 6 Bei der Bezeichnung der Vertretungen in den Institutionen ist darauf zu achten, dass keine Interessenkonflikte mit anderen Funktionen
 der Personen, welche die Vertretungen wahrnehmen, entstehen können.
 
-§ 14.53 Die Direktionen melden der Finanzverwaltung die finanziel- c. Ausweis
-len Risiken, die sich aus Beteiligungen, staatlichen Leistungsverpflich- der finanziellen
-tungen und Garantien sowie der Erfüllung der staatlichen Aufgaben Risiken
-ergeben. Die Finanzverwaltung stellt die Risiken im Geschäftsbericht
-dar.
+§ 14.65 1 Das integrale Risikomanagement umfasst folgende Auf- c. Integrales
+Risikogaben:
+management
+a. Es erfasst und steuert Risiken, die eine ausserordentliche Lage gemäss § 2 des Bevölkerungsschutzgesetzes vom 4. Februar 2008 (BSG)6
+auslösen können, und die weiteren vom Regierungsrat als wesentlich erachteten Risiken.
+b. Es zeigt den Partnerorganisationen gemäss § 3 BSG, den Behörden,
+Organisationen der Rechtspflege und bedeutenden Beteiligungen
+des Kantons auf, für welche wesentlichen Risiken die Sicherung ihrer
+Handlungsfähigkeit erforderlich ist.
+2 Der Regierungsrat legt Grundsätze für die Vorgaben des integralen Risikomanagements fest. Er nimmt jährlich den Risikobericht zur
+Kenntnis und beschliesst den Plan Risikosteuerung.
+3 Die Direktionen und die Staatskanzlei führen ein internes Risikound Kontinuitätsmanagement. Sie beachten dabei die Vorgaben des
+Regierungsrates und der Kantonspolizei und stellen dieser gestützt
+darauf die für den Risikobericht und den Plan Risikosteuerung erforderlichen Angaben zu.
+4 Die Kantonspolizei ist unter Beizug der Direktionen und der Staatskanzlei für das integrale Risikomanagement zuständig. Sie erstellt jährlich einen Risikobericht sowie einen Plan Risikosteuerung und lädt die
+Staatskanzlei ein, bei der Konferenz der Generalsekretärinnen und -sekretäre eine Stellungnahme einzuholen. Sie übermittelt den bereinigten
+Risikobericht und den Plan Risikosteuerung der Sicherheitsdirektion
+zur Antragstellung an den Regierungsrat. Sie fasst den Inhalt des Risikoberichts für den Geschäftsbericht des Regierungsrates zusammen.
+5 Die Direktionen und die Staatskanzlei melden der Finanzverwaltung zuhanden des Geschäftsberichts die finanziellen Risiken, die sich
+aus Beteiligungen, Leistungsverpflichtungen, Garantien und der Erfüllung der staatlichen Aufgaben ergeben. Die Angaben richten sich nach
+dem jeweils massgebenden Rechnungslegungsstandard.
 § 15. 1 Die Direktionen berichten im Rahmen der jährlichen Be- d.53 Vermögensrichterstattung über die für die Werterhaltung erforderlichen Massnah- controlling
 men.
-2 In ihren jährlichen Berichterstattungen stellen dar:
-a. die Baudirektion die Wertentwicklung der Liegenschaften des
-Finanzvermögens und des Verwaltungsvermögens,
-b. die Volkswirtschaftsdirektion die Wertentwicklung der Strassen
-und der Liegenschaften im Strassenfonds, sowie die Wertentwicklung der Investitionsbeiträge im öffentlichen Verkehr.
-§ 16. 1 Der Regierungsrat und die Direktionen werden bei ihrem Controlling des
-Regierungsrates
-Controlling durch Controllingdienste unterstützt.
-a. Controlling2 Controllingdienste des Regierungsrates sind insbesondere:53
-dienste
-a. die Staatskanzlei für die Regierungsaufgaben im Allgemeinen,
-b. die Finanzverwaltung für den Bereich der Staatsfinanzen,
-c. das Immobilienamt für die Liegenschaften des Finanz- und des
-Verwaltungsvermögens,
-d. das Personalamt für das Personalwesen,
-e.42 das Amt für Informatik für den Bereich der Informatik.
-§ 17. 1 Die Controllingdienste erfüllen die in diesem oder in andern b. Aufgaben
-Erlassen vorgesehenen Aufgaben. Sie beobachten die Entwicklungen
-in ihrem Zuständigkeitsbereich, koordinieren die diesbezüglichen staatlichen Tätigkeiten und erstatten Berichte zuhanden des Regierungsrates.
-2 Sie organisieren und leiten hierfür die entsprechenden Verfahren
-und arbeiten mit den weiteren zuständigen Stellen zusammen. Sie
-betreiben die erforderlichen Informationssysteme.
 
-1. 7. 23 - 121
+1. 10. 23 - 122
 
 5
 
 172.11
 
 VOG RR
+
+2
+
+In ihren jährlichen Berichterstattungen stellen dar:
+a. die Baudirektion die Wertentwicklung der Liegenschaften des
+Finanzvermögens und des Verwaltungsvermögens,
+b. die Volkswirtschaftsdirektion die Wertentwicklung der Strassen
+und der Liegenschaften im Strassenfonds, sowie die Wertentwicklung der Investitionsbeiträge im öffentlichen Verkehr.
+Controlling des
+Regierungsrates
+a. Controllingdienste
+
+§ 16. 1 Der Regierungsrat und die Direktionen werden bei ihrem
+Controlling durch Controllingdienste unterstützt.
+2 Controllingdienste des Regierungsrates sind insbesondere:53
+a. die Staatskanzlei für die Regierungsaufgaben im Allgemeinen,
+b. die Finanzverwaltung für den Bereich der Staatsfinanzen,
+c. das Immobilienamt für die Liegenschaften des Finanz- und des
+Verwaltungsvermögens,
+d. das Personalamt für das Personalwesen,
+e.42 das Amt für Informatik für den Bereich der Informatik.
+
+b. Aufgaben
+
+§ 17. 1 Die Controllingdienste erfüllen die in diesem oder in andern
+Erlassen vorgesehenen Aufgaben. Sie beobachten die Entwicklungen
+in ihrem Zuständigkeitsbereich, koordinieren die diesbezüglichen staatlichen Tätigkeiten und erstatten Berichte zuhanden des Regierungsrates.
+2 Sie organisieren und leiten hierfür die entsprechenden Verfahren
+und arbeiten mit den weiteren zuständigen Stellen zusammen. Sie
+betreiben die erforderlichen Informationssysteme.
 
 B. Aussenbeziehungen
 Aufgabenbereiche
@@ -247,19 +271,21 @@ und Gremien,
 c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im Rahmen des Bundesrechts.
 
-Zielfestlegung
-und Planung
+6
 
-§ 19. Im Rahmen der Festlegung der Richtlinien seiner Regierungspolitik legt der Regierungsrat die Ziele und Massnahmen im
+VOG RR
+
+172.11
+
+§ 19. Im Rahmen der Festlegung der Richtlinien seiner Regie- Zielfestlegung
+rungspolitik legt der Regierungsrat die Ziele und Massnahmen im und Planung
 Bereich der Aussenbeziehungen fest. Er stellt dabei deren Bezug zu
 den Aufgaben des Kantons und den übrigen Legislaturzielen des
 Regierungsrates dar.
-
-Aufgaben
-a. Regierungsrat
-
 § 20. Der Regierungsrat ist zuständig für:
-a. die Bezeichnung seiner Vertretungen in der Konferenz der Kantonsregierungen, den Fachdirektorenkonferenzen und in weiteren
+Aufgaben
+a. die Bezeichnung seiner Vertretungen in der Konferenz der Kan- a. Regierungsrat
+tonsregierungen, den Fachdirektorenkonferenzen und in weiteren
 interkantonalen und internationalen Konferenzen und Gremien,
 soweit seine Mitglieder diesen nicht von Amtes wegen angehören,
 b. Beschlüsse über Mandate gemäss § 23,
@@ -267,59 +293,55 @@ c. Vertragsabschlüsse und Genehmigung weiterer Verhandlungsergebnisse,
 d. die Ermächtigung einer Direktion zu Verhandlung und Abschluss
 interkantonaler und internationaler Verträge von untergeordneter
 Bedeutung in bestimmten Sachbereichen.
-
-b. Direktionen
-
-§ 21. 1 Die Direktionen nehmen in ihren Sachbereichen insbesondere folgende Aufgaben wahr:
+§ 21. 1 Die Direktionen nehmen in ihren Sachbereichen insbeson- b. Direktionen
+dere folgende Aufgaben wahr:
 a. Vorbereitung und Verhandlungen interkantonaler oder internationaler Verträge,
 b. Einsitznahme in interkantonalen und internationalen Konferenzen
 und Gremien,
 c. Information des Regierungsrates über besondere Vorhaben sowie
 wichtige Zwischen- und Endergebnisse aus Verhandlungen, Konferenzen und Gremien,
 d. Pflege von Aussenbeziehungen.
-
-6
-
-VOG RR
-
-172.11
-
 2 Betrifft eine Aussenbeziehung die Sachbereiche mehrerer Direktionen, betraut der Regierungsrat eine Direktion oder die Staatskanzlei mit der Federführung. Die mitbetroffenen Direktionen berichten
 dieser periodisch über ihre Aktivitäten in diesem Bereich. Sie bezeichnen zentrale Ansprechpersonen, die der federführenden Stelle für
 Rückfragen zur Verfügung stehen und rasch verbindliche Abklärungen gewährleisten.
-
 § 22. 1 Die Staatskanzlei nimmt folgende Aufgaben wahr:
 c. Staatskanzlei
 Unterstützung der Mitglieder des Regierungsrates bei der Wahrnehmung ihrer Vertretungsaufgaben in Konferenzen und Gremien, die nicht in den Zuständigkeitsbereich einer Direktion fallen,
 b. Betreuung von Aussenbeziehungen, die nicht in den Zuständigkeitsbereich einer Direktion fallen,
-c. Unterstützung des Regierungsrates beim Controlling der Aussenbeziehungen,
-d.24 Antragstellung an den Regierungsrat für die Berichterstattung
-gemäss § 34 q Abs. 2 des Kantonsratsgesetzes vom 5. April 1981.
-2 Die Staatskanzlei kann die Erfüllung ihrer Aufgaben im Einzelfall
-dem Koordinationsgremium für Aussenbeziehungen (KAB) gemäss
-§ 74 übertragen.
 a.
 
-§ 23.25 1 Die zuständige Direktion holt beim Regierungsrat in den VerhandlungsFällen von § 7 a OG RR3 ein Verhandlungsmandat ein. In weiteren mandate
-Fällen der Aufnahme von Vertragsverhandlungen oder der Mitwirkung in interkantonalen Konferenzen und Gremien kann sie ein Mandat einholen.
-2 Das Verhandlungsmandat enthält insbesondere:
-a. Vorgehens- und Terminplanung,
-b. inhaltliche Vorgaben,
-c. Berichterstattung,
-d. Zuständigkeit für Abschluss und Genehmigung von Verträgen.
-§ 24. Stellungnahmen des Regierungsrates, die eines seiner Mit- Stellungnahmen
-glieder in der Plenarversammlung der Konferenz der Kantonsregie- in der Konferenz
-Kantonsrungen abgibt, erfordern einen vorgängigen Beschluss des Regierungs- der
-regierungen
-rates.
-
-1. 7. 23 - 121
+1. 10. 23 - 122
 
 7
 
 172.11
 
 VOG RR
+
+c.
+
+Unterstützung des Regierungsrates beim Controlling der Aussenbeziehungen,
+d.24 Antragstellung an den Regierungsrat für die Berichterstattung
+gemäss § 34 q Abs. 2 des Kantonsratsgesetzes vom 5. April 1981.
+2 Die Staatskanzlei kann die Erfüllung ihrer Aufgaben im Einzelfall
+dem Koordinationsgremium für Aussenbeziehungen (KAB) gemäss
+§ 74 übertragen.
+Verhandlungsmandate
+
+§ 23.25 1 Die zuständige Direktion holt beim Regierungsrat in den
+Fällen von § 7 a OG RR3 ein Verhandlungsmandat ein. In weiteren
+Fällen der Aufnahme von Vertragsverhandlungen oder der Mitwirkung in interkantonalen Konferenzen und Gremien kann sie ein Mandat einholen.
+2 Das Verhandlungsmandat enthält insbesondere:
+a. Vorgehens- und Terminplanung,
+b. inhaltliche Vorgaben,
+c. Berichterstattung,
+d. Zuständigkeit für Abschluss und Genehmigung von Verträgen.
+
+Stellungnahmen
+in der Konferenz
+der Kantonsregierungen
+
+§ 24. Stellungnahmen des Regierungsrates, die eines seiner Mitglieder in der Plenarversammlung der Konferenz der Kantonsregierungen abgibt, erfordern einen vorgängigen Beschluss des Regierungsrates.
 
 C. Information und Kommunikation
 Leitlinien
@@ -338,12 +360,17 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-Kommunikationsabteilung
-des Regierungsrates
+8
 
-§ 27. 1 Die Kommunikationsabteilung des Regierungsrates unterstützt diesen bei seinen Informations- und Kommunikationsaufgaben
-und nimmt die Informationsaufgaben gemäss § 26 Abs. 2 lit. d und e
-OG RR3 wahr.
+VOG RR
+
+172.11
+
+§ 27. 1 Die Kommunikationsabteilung des Regierungsrates unter- Kommunikastützt diesen bei seinen Informations- und Kommunikationsaufgaben tionsabteilung
+Regierungsund nimmt die Informationsaufgaben gemäss § 26 Abs. 2 lit. d und e des
+rates
+3
+OG RR wahr.
 2 Sie erfüllt insbesondere folgende Aufgaben:
 a. Orientierung der Öffentlichkeit über aktuelle Geschäfte und Beschlüsse des Regierungsrates,
 b. Information der Stimmberechtigten im Vorfeld kantonaler Volksabstimmungen,
@@ -358,12 +385,6 @@ Direktionen,
 g. systematische Medienbeobachtung.
 3 Bei der Erfüllung ihrer Aufgaben arbeitet die Kommunikationsabteilung mit den Direktionen zusammen. Die Direktionen bezeichnen hierfür auf Stufe der Generalsekretariate eine Informationsbeauftragte oder einen Informationsbeauftragten.
 
-8
-
-VOG RR
-
-172.11
-
 2. Abschnitt: Behandlung von Geschäften des Regierungsrates
 A. Sitzungsordnung
 § 28. 1 Die Regierungspräsidentin oder der Regierungspräsident Geschäftslegt in Absprache mit den übrigen Mitgliedern des Regierungsrates planung
@@ -374,14 +395,25 @@ ein Semester.
 § 29. 1 Die Sitzungen des Regierungsrates finden in der Regel Sitzungen und
 mittwochs statt. Die Staatskanzlei erstellt am Ende der Vorwoche die Klausurtagungen
 Traktandenliste.
+
+1. 10. 23 - 122
+
+9
+
+172.11
+
+VOG RR
+
 2 Der Regierungsrat führt Klausurtagungen durch, an denen er
 insbesondere komplexe Fragen mit weit reichender Bedeutung als
 Schwerpunktthema berät.
 
 B. Geschäfte
-§ 30. Der Regierungsrat verhandelt an seinen Sitzungen folgende Geschäftsarten
-Geschäftsarten:
+Geschäftsarten
 a. Überblick
+
+§ 30. Der Regierungsrat verhandelt an seinen Sitzungen folgende
+Geschäftsarten:
 a. Mitteilungen,
 b.13 Orientierung Aussenbeziehungen,
 c. Kenntnisnahmen,
@@ -395,20 +427,14 @@ i.
 Schwerpunktthemen,
 j.
 Sitzungsplanung.
-§ 31. 1 Summarische Geschäfte sind diejenigen, die nicht unter b. Summarische
+
+b. Summarische
 Geschäfte
+
+§ 31. 1 Summarische Geschäfte sind diejenigen, die nicht unter
 eine andere Geschäftsart fallen.
 2 Der Regierungsrat beschliesst über sie ohne Einzelberatung
 gesamthaft durch Aufruf der entsprechenden Traktandenliste.
-
-1. 7. 23 - 121
-
-9
-
-172.11
-
-VOG RR
-
 3 Verlangt ein Mitglied des Regierungsrates oder die Staatsschreiberin oder der Staatsschreiber zu einem Geschäft eine Diskussion, wird
 es zurückgestellt und für die nächste Sitzung als Besonderes Geschäft
 traktandiert.
@@ -425,10 +451,20 @@ c. Stellungnahmen sowie Berichte und Anträge zu parlamentarischen
 Vorstössen, zu Initiativen und zu Ergebnissen von Kommissionsberatungen, ausgenommen Beantwortungen von Anfragen,
 d. Erlass, Änderung und Aufhebung von Verordnungen,
 e.35 Vernehmlassungen zu eidgenössischen Verfassungs- und Gesetzesvorlagen,
+
+10
+
+VOG RR
+
+172.11
+
 f.
+g.
+h.
+
 Geschäfte im Bereich der Aussenbeziehungen gemäss § 20,
-g. Vorlagen betreffend die Organisation der kantonalen Verwaltung,
-h. Geschäfte, die von den Direktionen als Besondere Geschäfte zur
+Vorlagen betreffend die Organisation der kantonalen Verwaltung,
+Geschäfte, die von den Direktionen als Besondere Geschäfte zur
 Traktandierung angemeldet werden,
 i.
 Summarische Geschäfte, zu denen eine Diskussion verlangt worden ist.
@@ -436,27 +472,17 @@ Summarische Geschäfte, zu denen eine Diskussion verlangt worden ist.
 beschlossen.
 3 Der Regierungsrat berät Verfassungs- und Gesetzesvorlagen in
 zwei Lesungen.
-
-d. Schwerpunktthemen
-
-§ 33. 1 Grundsatzdiskussionen zu besonderen Themen werden im
+§ 33. 1 Grundsatzdiskussionen zu besonderen Themen werden im d. Schwerpunktthemen
 Rahmen von Schwerpunktthemen geführt.
 2 Schwerpunktthemen sind dem Regierungsrat mündlich anzumelden. Der Regierungsrat entscheidet über die Durchführung.
 3 Ist zu einem Schwerpunktthema ein Beschluss erforderlich, ist er
 besonders zu beantragen.
+§ 34.35 Soll eine Motion oder ein Postulat entgegengenommen wer- Einzelne
+den, teilt dies die zuständige Direktion der Staatskanzlei mit einer kur- Geschäfte
+a. Entgegenzen Begründung schriftlich mit.
 
-Einzelne
-Geschäfte
-a. Entgegennahme parlamentarischer
+nahme parlamentarischer
 Vorstösse
-
-§ 34.35 Soll eine Motion oder ein Postulat entgegengenommen werden, teilt dies die zuständige Direktion der Staatskanzlei mit einer kurzen Begründung schriftlich mit.
-
-10
-
-VOG RR
-
-172.11
 
 § 35. 1 Die Mitglieder des Regierungsrates berichten mündlich b. Ergebnisse
 unter Mitteilungen über die Beratungsergebnisse der Kommissionen von Kommissionsberatungen
@@ -472,27 +498,32 @@ und nimmt dazu innert sechs Monaten Stellung. Betrifft die Petition
 ein hängiges Rechtsmittelverfahren, wird lediglich der Eingang der
 Petition bestätigt und dabei auf die Hängigkeit dieses Verfahrens hingewiesen.
 
-C. Elektronischer Geschäftsverkehr34
-§ 36 a.34 Der Geschäftsverkehr zwischen den Direktionen und der
-Staatskanzlei untereinander erfolgt elektronisch über die Geschäftsverwaltungssysteme.
-
-D.36 Vorbereitung von Geschäften
-§ 37. 1 Die Staatskanzlei weist Eingaben an den Regierungsrat Geschäftsden Direktionen und der Staatskanzlei zur Antragstellung an den zuweisung
-Regierungsrat oder zur direkten Erledigung zu.
-2 Bei Geschäften, die in den Zuständigkeitsbereich mehrerer Direktionen fallen, bezeichnet die Staatskanzlei die federführende Direktion. Diese koordiniert die Bearbeitung.
-§ 38. 1 Der Regierungsrat richtet seine laufenden Regierungs- Übereinstimgeschäfte an den Richtlinien der Regierungspolitik aus. Die Direktio- mung mit der
-Planung
-nen und die Staatskanzlei beachten diese bei der Antragstellung.
-2 Bei Geschäften von erheblicher politischer oder finanzieller Tragweite äussert sich der Antrag begründet zur Übereinstimmung mit den
-Richtlinien der Regierungspolitik. Vorbehalten bleiben zusätzliche Abklärungen der Finanzdirektion gemäss Finanzcontrollingverordnung.
-
-1. 7. 23 - 121
+1. 10. 23 - 122
 
 11
 
 172.11
 
 VOG RR
+
+C. Elektronischer Geschäftsverkehr34
+§ 36 a.34 Der Geschäftsverkehr zwischen den Direktionen und der
+Staatskanzlei untereinander erfolgt elektronisch über die Geschäftsverwaltungssysteme.
+
+D.36 Vorbereitung von Geschäften
+Geschäftszuweisung
+
+§ 37. 1 Die Staatskanzlei weist Eingaben an den Regierungsrat
+den Direktionen und der Staatskanzlei zur Antragstellung an den
+Regierungsrat oder zur direkten Erledigung zu.
+2 Bei Geschäften, die in den Zuständigkeitsbereich mehrerer Direktionen fallen, bezeichnet die Staatskanzlei die federführende Direktion. Diese koordiniert die Bearbeitung.
+
+Übereinstimmung mit der
+Planung
+
+§ 38. 1 Der Regierungsrat richtet seine laufenden Regierungsgeschäfte an den Richtlinien der Regierungspolitik aus. Die Direktionen und die Staatskanzlei beachten diese bei der Antragstellung.
+2 Bei Geschäften von erheblicher politischer oder finanzieller Tragweite äussert sich der Antrag begründet zur Übereinstimmung mit den
+Richtlinien der Regierungspolitik. Vorbehalten bleiben zusätzliche Abklärungen der Finanzdirektion gemäss Finanzcontrollingverordnung.
 
 Mitberichte und
 Besondere Stellungnahmen
@@ -516,16 +547,18 @@ Vorlage ab, kann auf die Antragsbereinigung verzichtet werden.
 Personalgeschäften, die gemäss Personalrecht das Einvernehmen mit
 dem Personalamt oder dessen Begutachtung erfordern, ist die Finanzdirektion immer zur Antragsbereinigung einzuladen.
 
-b. Verfahren
+12
 
-§ 41.35 1 Die Antragsbereinigung erfolgt schriftlich. Die Frist beträgt grundsätzlich eine Woche. Hat eine Direktion deren Erledigung
+VOG RR
+
+172.11
+
+§ 41.35 1 Die Antragsbereinigung erfolgt schriftlich. Die Frist be- b. Verfahren
+trägt grundsätzlich eine Woche. Hat eine Direktion deren Erledigung
 einer Verwaltungseinheit delegiert, gilt deren Eingabe als solche der
 Direktion.
 2 Die Eingaben werden den Akten beigefügt.
-
-Antragstellung
-
-§ 42. 1 Der Regierungsrat fasst seine Beschlüsse in der Regel
+§ 42. 1 Der Regierungsrat fasst seine Beschlüsse in der Regel Antragstellung
 gestützt auf schriftliche Anträge der Direktionen und der Staatskanzlei.
 2 Betrifft ein Geschäft die Zuständigkeitsbereiche mehrerer Direktionen oder der Staatskanzlei, stellen diese gemeinsam Antrag.
 3 Die Anträge sind in Beschlussform vorzulegen. Die Staatskanzlei
@@ -533,20 +566,10 @@ prüft diese unter formellen und rechtlichen Gesichtspunkten und
 nimmt die erforderlichen Bereinigungen vor.
 4 Die Staatskanzlei regelt die weiteren Vorgaben für das Verfassen
 von Anträgen.
-
-Fristen
-
-§ 43. 1 Für die Einhaltung von Fristen ist die Antrag stellende
+§ 43. 1 Für die Einhaltung von Fristen ist die Antrag stellende Fristen
 Stelle verantwortlich.
 2 Anträge sind in der Regel so einzureichen, dass sie spätestens auf
 die zweitletzte Sitzung vor Fristablauf traktandiert werden können.
-
-12
-
-VOG RR
-
-172.11
-
 § 44.35 1 Anträge, die bis Dienstagmittag bei der Staatskanzlei ein- Einreichung
 gereicht oder angemeldet werden, werden für die Sitzung der Folge- und
 Traktandierung
@@ -566,27 +589,36 @@ traktandierten Geschäften sicher.
 nach der Behandlung durch den Regierungsrat geändert, ist die neue neue Anträge
 Fassung als geänderter Antrag zu bezeichnen. Die Änderungen sind
 nachvollziehbar zu kennzeichnen.35
-2 Wird der Inhalt oder Aufbau umfassend geändert, wird er als
-neuer Antrag eingereicht.
 
-E.36 Verhandlung und Beschlussfassung
-§ 47. 1 Wenn es die Umstände erfordern und keine Zeit für die AusserDurchführung einer Sitzung gemäss §§ 13 ff. OG RR3 zur Verfügung ordentliche
-steht, kann die Regierungspräsidentin oder der Regierungspräsident Beschlussfassung
-einzelne Geschäfte schriftlich oder auf andere Weise verhandeln und
-beschliessen lassen.
-2 Diese Beschlüsse sind den in Sitzungen gefassten gleichgestellt.
-§ 48. 1 Das Begehren, einen Minderheitsantrag gemäss § 16 Abs. 4 MinderheitsOG RR3 im Protokoll vermerken zu lassen, ist unverzüglich nach der anträge
-Beschlussfassung zu stellen und nachfolgend sobald als möglich zu
-begründen.
-2 Der Minderheitsantrag wird unter der nächstfolgenden Beschlussnummer in das Protokoll aufgenommen. Er wird nicht veröffentlicht.
-
-1. 7. 23 - 121
+1. 10. 23 - 122
 
 13
 
 172.11
 
 VOG RR
+
+2 Wird der Inhalt oder Aufbau umfassend geändert, wird er als
+neuer Antrag eingereicht.
+
+E.36 Verhandlung und Beschlussfassung
+Ausserordentliche
+Beschlussfassung
+
+§ 47. 1 Wenn es die Umstände erfordern und keine Zeit für die
+Durchführung einer Sitzung gemäss §§ 13 ff. OG RR3 zur Verfügung
+steht, kann die Regierungspräsidentin oder der Regierungspräsident
+einzelne Geschäfte schriftlich oder auf andere Weise verhandeln und
+beschliessen lassen.
+2 Diese Beschlüsse sind den in Sitzungen gefassten gleichgestellt.
+
+Minderheitsanträge
+
+§ 48. 1 Das Begehren, einen Minderheitsantrag gemäss § 16 Abs. 4
+OG RR3 im Protokoll vermerken zu lassen, ist unverzüglich nach der
+Beschlussfassung zu stellen und nachfolgend sobald als möglich zu
+begründen.
+2 Der Minderheitsantrag wird unter der nächstfolgenden Beschlussnummer in das Protokoll aufgenommen. Er wird nicht veröffentlicht.
 
 F.36 Protokoll und Ausfertigung
 Protokoll
@@ -609,6 +641,12 @@ der Staatsschreiberin oder dem Staatsschreiber unterzeichnet.
 tragen die Namen der Regierungspräsidentin oder des Regierungspräsidenten und der Staatsschreiberin oder des Staatsschreibers.
 3 Alle übrigen Beschlüsse tragen den Namen der Staatsschreiberin
 oder des Staatsschreibers. Sie werden unterzeichnet, wenn sie verwaltungsextern in Papierform zugestellt werden.
+14
+
+VOG RR
+
+172.11
+
 4 Auf die Zustellung in Papierform kann verzichtet werden, wenn die
 Empfängerin oder der Empfänger dies wünscht.
 5 Vom Regierungsrat genehmigte Dokumente wie Statuten und Gemeindeordnungen werden als Beilage zum Beschluss ohne Unterzeichnung in das elektronische Geschäftsverwaltungssystem aufgenommen.
@@ -618,17 +656,9 @@ an.
 6 Für die Unterzeichnung von Verträgen kann der Regierungsrat
 besondere Vollmachten erteilen.
 
-Eröffnung von
+§ 51. Die Beschlüsse werden in der Regel durch Protokollauszug Eröffnung von
 Beschlüssen
-
-§ 51. Die Beschlüsse werden in der Regel durch Protokollauszug
 oder ausnahmsweise durch besondere Mitteilung eröffnet.
-
-14
-
-VOG RR
-
-172.11
 
 G. Geschäftsverwaltungssystem35
 § 52.35 1 Die Staatskanzlei betreibt ein Geschäftsverwaltungssystem zur
@@ -645,27 +675,38 @@ ben wahr:
 a. Herausgabe der amtlichen Publikationsorgane,
 b. Förderung und Koordination der Nutzung von elektronischen Mitteln für den durchgängigen Geschäftsverkehr mit der Öffentlichkeit
 (E-Government) sowie der digitalen Transformation der Verwaltung (Digitale Verwaltung),
-c. Koordination und Unterstützung der Strategieumsetzung innerhalb der Verwaltung in den Bereichen Digitale Verwaltung und
-E-Government,
-d.7 Koordination der Umsetzung des Gesetzes über die Information
-und den Datenschutz vom 12. Februar 2007 (IDG)2 durch die kantonale Verwaltung,
-e. Unterstützung des Regierungsrates bei dessen Repräsentationsaufgaben, insbesondere Organisation von Anlässen,
-f.
-Postdienst und Weibeldienst,
-g. Beglaubigungen,
-h.23 Entgegennahme von Betreibungsurkunden, insbesondere Zahlungsbefehlen, und Erhebung des Rechtsvorschlags,
-i.
-weitere Aufgaben gemäss dieser Verordnung.
-§ 54. Ist die Staatsschreiberin oder der Staatsschreiber und die AusserStellvertreterin oder der Stellvertreter an der Amtsausübung verhin- ordentliche
-dert, bezeichnet die Regierungspräsidentin oder der Regierungspräsi- Stellvertretung
-dent eine ausserordentliche Stellvertretung.
-1. 7. 23 - 121
+
+1. 10. 23 - 122
 
 15
 
 172.11
+c.
+
+d.7
+
+e.
+f.
+g.
+h.23
+i.
+Ausserordentliche
+Stellvertretung
 
 VOG RR
+
+Koordination und Unterstützung der Strategieumsetzung innerhalb der Verwaltung in den Bereichen Digitale Verwaltung und
+E-Government,
+Koordination der Umsetzung des Gesetzes über die Information
+und den Datenschutz vom 12. Februar 2007 (IDG)2 durch die kantonale Verwaltung,
+Unterstützung des Regierungsrates bei dessen Repräsentationsaufgaben, insbesondere Organisation von Anlässen,
+Postdienst und Weibeldienst,
+Beglaubigungen,
+Entgegennahme von Betreibungsurkunden, insbesondere Zahlungsbefehlen, und Erhebung des Rechtsvorschlags,
+weitere Aufgaben gemäss dieser Verordnung.
+
+§ 54. Ist die Staatsschreiberin oder der Staatsschreiber und die
+Stellvertreterin oder der Stellvertreter an der Amtsausübung verhindert, bezeichnet die Regierungspräsidentin oder der Regierungspräsident eine ausserordentliche Stellvertretung.
 
 4. Abschnitt: Kommissionen und Vertretungen des Regierungsrates
 Bestellung und
@@ -688,9 +729,13 @@ Kommissionen
 § 56. Soweit gesetzlich nichts anderes vorgesehen ist, setzt der
 Regierungsrat Kommissionen nur auf bestimmte Zeit ein.
 
-2. Teil: Die Direktionen
-Bestand
+16
 
+VOG RR
+
+172.11
+
+2. Teil: Die Direktionen
 a.
 b.
 c.
@@ -698,8 +743,6 @@ d.
 e.
 f.
 g.
-Zuständigkeit
-und Aufgaben
 
 § 57. Die Direktionen des Regierungsrates sind:
 Direktion der Justiz und des Innern (JI),
@@ -710,7 +753,10 @@ Gesundheitsdirektion (GD),
 Bildungsdirektion (BI),
 Baudirektion (BD).
 
-§ 58. 1 Die Zuständigkeitsbereiche der Direktionen richten sich
+Bestand
+
+§ 58. 1 Die Zuständigkeitsbereiche der Direktionen richten sich Zuständigkeit
+und Aufgaben
 nach Anhang 1 zu dieser Verordnung.
 2 In ihrem Zuständigkeitsbereich bereiten sie die Geschäfte des
 Regierungsrates vor und erledigen selbstständig die ihnen durch die
@@ -718,16 +764,8 @@ Gesetzgebung oder durch besondere Delegation des Regierungsrates
 übertragenen Aufgaben.
 3 Sie üben die Aufsicht über die Aufgabenerfüllung ihrer Verwaltungseinheiten und über den Geschäftsgang der ihnen angegliederten
 Einheiten aus.
-
-16
-
-VOG RR
-
-172.11
-
 4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
 der Mittel von Fonds.
-
 § 59. 1 Die Direktionen sind in Generalsekretariate und die weite- Gliederung
 ren, in Anhang 2 dieser Verordnung bezeichneten Verwaltungseinheiten gegliedert.
 2 Änderungen der Gliederung einer Direktion, welche die Verwaltungseinheiten mit Amtsstruktur betreffen, beschliesst der Regierungsrat.
@@ -741,28 +779,35 @@ Direktionsa. die Gliederung der Direktion, soweit nicht der Regierungsrat vorste
 zuständig ist,
 b. die Unterstellung der Leitungen der Verwaltungseinheiten gemäss
 Anhang 2 dieser Verordnung,
-c. die Zuweisung der einzelnen Aufgabenbereiche,
-d. Vertretungsbefugnisse und Finanzkompetenzen,
-e.7 Grundsätze der Information und Kommunikation der Direktionen, einschliesslich die zur Umsetzung des IDG2 erforderlichen
-Regelungen.
-2 Vertretungsbefugnisse und Finanzkompetenzen werden schriftlich festgehalten.
-3 Die Direktionsvorsteherin oder der Direktionsvorsteher kann ein
-Globalbudget mittels Leistungsaufträgen auf einen oder mehrere nachgeordnete Leistungserbringer aufteilen.
-§ 61. 1 Die Generalsekretärin oder der Generalsekretär leitet das Generalsekretärin oder
-Generalsekretariat.
-Generalsekretär
-2 Sie oder er vertritt die Direktionsvorsteherin oder den Direktionsvorsteher nach Massgabe der Organisationsgrundsätze innerhalb
-der Direktion und ist insoweit gegenüber den Amtsleitungen weisungsbefugt.
-3 Die Direktionsvorsteherin oder der Direktionsvorsteher kann die
-Generalsekretärin oder den Generalsekretär im Einzelfall mit weiteren Stellvertretungsaufgaben nach aussen beauftragen.
 
-1. 7. 23 - 121
+1. 10. 23 - 122
 
 17
 
 172.11
 
 VOG RR
+
+c.
+d.
+e.7
+
+die Zuweisung der einzelnen Aufgabenbereiche,
+Vertretungsbefugnisse und Finanzkompetenzen,
+Grundsätze der Information und Kommunikation der Direktionen, einschliesslich die zur Umsetzung des IDG2 erforderlichen
+Regelungen.
+2 Vertretungsbefugnisse und Finanzkompetenzen werden schriftlich festgehalten.
+3 Die Direktionsvorsteherin oder der Direktionsvorsteher kann ein
+Globalbudget mittels Leistungsaufträgen auf einen oder mehrere nachgeordnete Leistungserbringer aufteilen.
+Generalsekretärin oder
+Generalsekretär
+
+§ 61. 1 Die Generalsekretärin oder der Generalsekretär leitet das
+Generalsekretariat.
+2 Sie oder er vertritt die Direktionsvorsteherin oder den Direktionsvorsteher nach Massgabe der Organisationsgrundsätze innerhalb
+der Direktion und ist insoweit gegenüber den Amtsleitungen weisungsbefugt.
+3 Die Direktionsvorsteherin oder der Direktionsvorsteher kann die
+Generalsekretärin oder den Generalsekretär im Einzelfall mit weiteren Stellvertretungsaufgaben nach aussen beauftragen.
 
 Zentrale
 Aufgaben
@@ -783,34 +828,6 @@ und Kommunikation der
 Direktionen
 
 § 63. 1 Die Direktionen gewährleisten die Information und Kommunikation in ihrem Zuständigkeitsbereich.
-2 Medienmitteilungen und Einladungen zu Medienanlässen verbreiten die Direktionen und ihre Verwaltungseinheiten über die Kommunikationsabteilung des Regierungsrates. Hiervon ausgenommen
-sind die Informationstätigkeit der Kantonspolizei sowie diejenige im
-Zusammenhang mit Strafverfahren.
-
-Geschäftskontrolle
-
-§ 64. Das Generalsekretariat führt eine Geschäftskontrolle über
-die Direktionsgeschäfte.
-
-Verwaltungseinheiten
-a. Gliederung
-und
-Bezeichnung
-
-§ 65. 1 Verwaltungseinheiten umfassen auf der nächsttieferen
-Ebene in der Regel fünf bis zehn untergeordnete Verwaltungseinheiten.
-2 Die Verwaltungseinheiten jeder Ebene können mit einem Stab
-ergänzt werden.
-3 Untergeordnete Einheiten von Verwaltungseinheiten mit Amtsstruktur werden in der Regel als Abteilungen oder als Hauptabteilungen und Abteilungen bezeichnet.
-
-b. Kompetenzdelegation
-
-§ 66. 1 Die Verwaltungseinheiten der Direktionen entscheiden
-erstinstanzlich in eigenem Namen:
-a. in den in andern Erlassen vorgesehenen Fällen,
-b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
-2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
-Aufgabenbereichen namens der Direktion zu entscheiden.
 
 18
 
@@ -818,11 +835,30 @@ VOG RR
 
 172.11
 
+2 Medienmitteilungen und Einladungen zu Medienanlässen verbreiten die Direktionen und ihre Verwaltungseinheiten über die Kommunikationsabteilung des Regierungsrates. Hiervon ausgenommen
+sind die Informationstätigkeit der Kantonspolizei sowie diejenige im
+Zusammenhang mit Strafverfahren.
+
+§ 64. Das Generalsekretariat führt eine Geschäftskontrolle über Geschäftskontrolle
+die Direktionsgeschäfte.
+§ 65. 1 Verwaltungseinheiten umfassen auf der nächsttieferen VerwaltungsEbene in der Regel fünf bis zehn untergeordnete Verwaltungseinhei- einheiten
+a. Gliederung
+ten.
+und
+2 Die Verwaltungseinheiten jeder Ebene können mit einem Stab
+Bezeichnung
+ergänzt werden.
+3 Untergeordnete Einheiten von Verwaltungseinheiten mit Amtsstruktur werden in der Regel als Abteilungen oder als Hauptabteilungen und Abteilungen bezeichnet.
+§ 66. 1 Die Verwaltungseinheiten der Direktionen entscheiden b. Kompetenzdelegation
+erstinstanzlich in eigenem Namen:
+a. in den in andern Erlassen vorgesehenen Fällen,
+b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
+2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
+Aufgabenbereichen namens der Direktion zu entscheiden.
 3 Ist eine Verwaltungseinheit zum Entscheid in eigenem Namen
 oder im Namen der Direktion befugt, regelt deren Leiterin oder Leiter
 die Delegation dieser Kompetenz innerhalb der Einheit.
 4 Entscheidbefugnisse von Verwaltungseinheiten oder Mitarbeitenden im Namen der Direktion sind in geeigneter Weise zu veröffentlichen.
-
 § 67. 1 Die Leiterinnen und Leiter der Verwaltungseinheiten sind c. Leitungen
 gegenüber ihren Vorgesetzten für die Führung der ihnen unterstellten
 Einheiten sowie für die Erfüllung der diesen übertragenen Aufgaben
@@ -832,24 +868,7 @@ Unterschriftsberechtigung.
 3 Sie stellen in ihren Verwaltungseinheiten die Geschäftskontrolle
 und die Nachvollziehbarkeit des Verwaltungshandelns sicher.
 
-3. Teil: Koordinationsorgane der Direktionen
-§ 68. 1 Die Konferenz (GSK) setzt sich aus den Generalsekre- Konferenz
-tärinnen und Generalsekretären der Direktionen des Regierungsrates der Generalzusammen und wird von der Staatsschreiberin oder vom Staatsschrei- sekretärinnen
-und -sekretäre
-ber geleitet.
-a. Zusammen2 An den Sitzungen der GSK können sich die Generalsekretärin- setzung
-nen und -sekretäre ausnahmsweise durch die stellvertretenden Generalsekretärinnen und -sekretäre vertreten sowie nach Absprache mit
-der oder dem Vorsitzenden von Mitarbeitenden der Direktion begleiten lassen.
-3 Die stellvertretende Staatsschreiberin oder der stellvertretende
-Staatsschreiber führt das Protokoll.
-§ 69. 1 Erfordert die Erfüllung einer Aufgabe ein koordiniertes b. Koordination
-Vorgehen der Direktionen, erarbeitet die GSK vereinheitlichende Mass- und Zusammennahmen und setzt diese um. Bei Bedarf entscheidet der Regierungsrat arbeit
-auf Antrag der Staatsschreiberin oder des Staatsschreibers über solche
-Massnahmen.
-2 Die GSK tauscht Informationen über Geschäfte von wesentlicher
-politischer oder finanzieller Bedeutung sowie mit direktionsübergreifendem Charakter aus, koordiniert soweit erforderlich die Geschäftsund Terminplanung und berät Anliegen und Geschäfte, die ihre Mitglieder einbringen.
-
-1. 7. 23 - 121
+1. 10. 23 - 122
 
 19
 
@@ -857,6 +876,28 @@ politischer oder finanzieller Bedeutung sowie mit direktionsübergreifendem Char
 
 VOG RR
 
+3. Teil: Koordinationsorgane der Direktionen
+Konferenz
+der Generalsekretärinnen
+und -sekretäre
+a. Zusammensetzung
+
+§ 68. 1 Die Konferenz (GSK) setzt sich aus den Generalsekretärinnen und Generalsekretären der Direktionen des Regierungsrates
+zusammen und wird von der Staatsschreiberin oder vom Staatsschreiber geleitet.
+2 An den Sitzungen der GSK können sich die Generalsekretärinnen und -sekretäre ausnahmsweise durch die stellvertretenden Generalsekretärinnen und -sekretäre vertreten sowie nach Absprache mit
+der oder dem Vorsitzenden von Mitarbeitenden der Direktion begleiten lassen.
+3 Die stellvertretende Staatsschreiberin oder der stellvertretende
+Staatsschreiber führt das Protokoll.
+
+b. Koordination
+und Zusammenarbeit
+
+§ 69. 1 Erfordert die Erfüllung einer Aufgabe ein koordiniertes
+Vorgehen der Direktionen, erarbeitet die GSK vereinheitlichende Massnahmen und setzt diese um. Bei Bedarf entscheidet der Regierungsrat
+auf Antrag der Staatsschreiberin oder des Staatsschreibers über solche
+Massnahmen.
+2 Die GSK tauscht Informationen über Geschäfte von wesentlicher
+politischer oder finanzieller Bedeutung sowie mit direktionsübergreifendem Charakter aus, koordiniert soweit erforderlich die Geschäftsund Terminplanung und berät Anliegen und Geschäfte, die ihre Mitglieder einbringen.
 3 Sie kann Themen bearbeiten, die alle Direktionen betreffen, und
 dem Regierungsrat hierzu Bericht erstatten.
 
@@ -873,10 +914,13 @@ Verwaltung, insbesondere für Fragen der Verwaltungsführung, des
 Geschäftsverkehrs, der Information und der Öffentlichkeitsarbeit.
 2 Der Regierungsrat legt hierfür Berichterstattungs- und Genehmigungspflichten fest.
 
-d. Vollzugskontrolle
+20
 
-§ 71. 1 Erteilt der Regierungsrat Aufträge, die von mehreren
-Direktionen und der Staatskanzlei umzusetzen sind, ohne einer Stelle
+VOG RR
+
+172.11
+
+§ 71. 1 Erteilt der Regierungsrat Aufträge, die von mehreren d. VollzugsDirektionen und der Staatskanzlei umzusetzen sind, ohne einer Stelle kontrolle
 die Gesamtverantwortung für die Umsetzung zu übertragen, überträgt
 er der GSK die Vollzugskontrolle.
 2 Die Direktionen und die Staatskanzlei erstatten der GSK im vom
@@ -886,25 +930,14 @@ Stand des Vollzugs.
 fest, setzt sie den betreffenden Stellen eine angemessene Nachfrist an.
 Nach deren unbenütztem Ablauf stellt die Staatsschreiberin oder der
 Staatsschreiber dem Regierungsrat Antrag zum weiteren Vorgehen.
-
-ControllingForum
-a. Zusammensetzung
-
-§ 72. 1 Das Controlling-Forum wird von der Staatsschreiberin oder
-dem Staatsschreiber geleitet und setzt sich aus folgenden Mitgliedern
-zusammen:
+§ 72. 1 Das Controlling-Forum wird von der Staatsschreiberin oder Controllingdem Staatsschreiber geleitet und setzt sich aus folgenden Mitgliedern Forum
+a. Zusammenzusammen:
+setzung
 a. je eine Vertretung der Controllingdienste des Regierungsrates,
 b. eine Controllerin oder ein Controller aus jeder Direktion des
 Regierungsrates und der Staatskanzlei.
 2 Die Mitglieder bezeichnen ihre Stellvertretung.
 3 Vertretungen der obersten kantonalen Gerichte und der Finanzkontrolle werden zu den Sitzungen des Forums eingeladen.
-
-20
-
-VOG RR
-
-172.11
-
 § 73. 1 Das Forum koordiniert die Aufgabenerfüllung, Hilfsmittel b. Aufgaben
 und Informationssysteme der Controllingdienste, nimmt zu Fragen des
 Controllings Stellung und sorgt für den erforderlichen Informationsaustausch.
@@ -919,32 +952,41 @@ Staatskanzlei im Bereich der Aussenbeziehungen, insbesondere zu
 Geschäften interkantonaler und internationaler Konferenzen und
 Gremien und zu Europa- und grenzüberschreitenden Fragen,
 b. Koordination der Umsetzung von interkantonalen und internationalen Verträgen und bei Bedarf Begleitung ihres Vollzugs,
+
+1. 10. 23 - 122
+
+21
+
+172.11
+
+VOG RR
+
 c. Lagebeurteilung und Früherkennung von wichtigen aussenpolitischen Entwicklungen sowie Feststellung des Handlungsbedarfs
 zuhanden des Regierungsrates,
 d. Bearbeitung von Aufträgen des Regierungsrates und der Staatskanzlei.
-§ 75. 1 Die Konferenz der Informationsbeauftragten setzt sich aus Konferenz der
-den Informationsbeauftragten der Direktionen zusammen und wird Informationsvon der Regierungssprecherin oder dem Regierungssprecher geleitet. beauftragten
+Konferenz der
+Informationsbeauftragten
+
+§ 75. 1 Die Konferenz der Informationsbeauftragten setzt sich aus
+den Informationsbeauftragten der Direktionen zusammen und wird
+von der Regierungssprecherin oder dem Regierungssprecher geleitet.
 2 Sie koordiniert die Kommunikationsbelange des Regierungsrates
 mit denjenigen der Direktionen und der Staatskanzlei.
 3 Sie betreibt ein Monitoring für das kantonale Intranet.
-§ 75 a.58 1 Die Konferenz der Leiterinnen und Leiter Human Re- Konferenz der
-sources (HRK) wird von der Vorsteherin oder dem Vorsteher der Finanz- Leiterinnen
-direktion geleitet und setzt sich aus folgenden Mitgliedern zusammen: und Leiter HR
-a. Zusammena. der Chefin oder dem Chef des Personalamtes,
-setzung
+
+Konferenz der
+Leiterinnen
+und Leiter HR
+a. Zusammensetzung
+
+§ 75 a.58 1 Die Konferenz der Leiterinnen und Leiter Human Resources (HRK) wird von der Vorsteherin oder dem Vorsteher der Finanzdirektion geleitet und setzt sich aus folgenden Mitgliedern zusammen:
+a. der Chefin oder dem Chef des Personalamtes,
 b. den Leiterinnen und Leitern Human Resources (HR) der Direktionen und der Staatskanzlei.
 2 Die Mitglieder können sich vertreten lassen. Es können weitere
 Personen zu den Sitzungen beigezogen werden.
 3 Die HRK kann zur Vorbereitung ihrer Geschäfte Ausschüsse bilden.
 
-1. 7. 23 - 121
-
-21
-
-172.11
 b. Aufgaben
-
-VOG RR
 
 § 76.43, 58 Die HRK unterstützt den Regierungsrat und die Finanzdirektion bei der Erfüllung ihrer Aufgaben im Personalwesen, insbesondere durch:
 a. Erarbeitung der Grundlagen der Personalpolitik und Entwicklung
@@ -958,28 +1000,24 @@ f. Koordination der direktionsübergreifenden Personalgremien,
 g. Bearbeitung von besonderen Aufträgen des Regierungsrates und
 der Finanzdirektion.
 
-4. Teil: Aufsicht über die Bezirksverwaltung und die Gemeinden45
-Aufsicht über
-die Bezirksverwaltung
-
-§ 76 a.45 Die Direktion der Justiz und des Innern übt die Aufsicht
-über die administrative und organisatorische Führung der Bezirksverwaltung aus. Sie kann der Bezirksverwaltung Weisungen erteilen.
-
-Aufsicht über
-die Gemeinden
-
-§ 76 b.45 1 Die Direktion der Justiz und des Innern übt die allgemeine Aufsicht über die Gemeinden aus, soweit diese dem Regierungsrat zusteht.
-2 Sie legt in einer Verwaltungsverordnung fest:
-a. die Mittel der allgemeinen Aufsicht,
-b. die Aufgabenteilung und den Informationsaustausch zwischen den
-Bezirksräten und dem Gemeindeamt.
-3 Die Verwaltungsverordnung bedarf der Genehmigung des Regierungsrates.
-
 22
 
 VOG RR
 
 172.11
+
+4. Teil: Aufsicht über die Bezirksverwaltung und die Gemeinden45
+§ 76 a.45 Die Direktion der Justiz und des Innern übt die Aufsicht Aufsicht über
+über die administrative und organisatorische Führung der Bezirksver- die Bezirksverwaltung
+waltung aus. Sie kann der Bezirksverwaltung Weisungen erteilen.
+§ 76 b.45 1 Die Direktion der Justiz und des Innern übt die allge- Aufsicht über
+meine Aufsicht über die Gemeinden aus, soweit diese dem Regierungs- die Gemeinden
+rat zusteht.
+2 Sie legt in einer Verwaltungsverordnung fest:
+a. die Mittel der allgemeinen Aufsicht,
+b. die Aufgabenteilung und den Informationsaustausch zwischen den
+Bezirksräten und dem Gemeindeamt.
+3 Die Verwaltungsverordnung bedarf der Genehmigung des Regierungsrates.
 
 5.46 Teil: Schlussbestimmung
 § 77. Diese Verordnung tritt am 1. September 2007 in Kraft.
@@ -993,7 +1031,7 @@ LS 170.4.
 3 LS 172.1.
 4 LS 412.100.
 5 LS 413.21.
-6 LS 413.31.
+6 LS 520.
 7 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 332; ABl 2008, 916). In Kraft
 seit 1. Oktober 2008.
 8 Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In
@@ -1006,7 +1044,18 @@ seit 1. Juli 2010.
 seit 1. Juli 2010.
 12 Fassung gemäss RRB vom 13. Juli 2011 (OS 66, 576; ABl 2011, 2065). In Kraft
 seit 1. Juli 2011.
-13 Eingefügt durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft
+2
+
+1. 10. 23 - 122
+
+23
+
+172.11
+13
+
+VOG RR
+
+Eingefügt durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft
 seit 1. August 2011.
 14 Fassung gemäss RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft
 seit 1. August 2011.
@@ -1024,18 +1073,7 @@ In Kraft seit 1. Januar 2012.
 Kraft seit 1. November 2012.
 21 Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
 seit 1. Januar 2013.
-2
-
-1. 7. 23 - 121
-
-23
-
-172.11
-22
-
-VOG RR
-
-Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
+22 Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft
 seit 1. Januar 2013.
 23 Eingefügt durch RRB vom 24. Oktober 2012 (OS 67, 588; ABl 2012-11-02). In
 Kraft seit 1. Januar 2013.
@@ -1061,7 +1099,16 @@ Kraft seit 1. Juli 2016.
 Kraft seit 1. Juli 2016.
 34 Eingefügt durch RRB vom 23. August 2017 (OS 72, 445; ABl 2017-09-01). In
 Kraft seit 1. November 2017.
-35 Fassung gemäss RRB vom 23. August 2017 (OS 72, 445; ABl 2017-09-01). In
+
+24
+
+VOG RR
+
+172.11
+
+35
+
+Fassung gemäss RRB vom 23. August 2017 (OS 72, 445; ABl 2017-09-01). In
 Kraft seit 1. November 2017.
 36 Nummerierung gemäss RRB vom 23. August 2017 (OS 72, 445; ABl 2017-0901). In Kraft seit 1. November 2017.
 37 Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 312; ABl 2016-07-15). In
@@ -1078,16 +1125,7 @@ Kraft seit 1. Juni 2018.
 Kraft seit 1. Juli 2018.
 43 Aufgehoben durch RRB vom 25. April 2018 (OS 73, 191; ABl 2018-05-18). In
 Kraft seit 1. Juli 2018.
-
-24
-
-VOG RR
-
-172.11
-
-44
-
-Eingefügt durch RRB vom 6. Juni 2018 (OS 73, 295; ABl 2018-06-15). In Kraft
+44 Eingefügt durch RRB vom 6. Juni 2018 (OS 73, 295; ABl 2018-06-15). In Kraft
 seit 1. August 2018.
 45 Eingefügt durch RRB vom 13. Dezember 2017 (OS 73, 528; ABl 2018-11-30).
 In Kraft seit 1. Januar 2019.
@@ -1113,7 +1151,17 @@ Kraft seit 1. April 2020.
 Kraft seit 1. Januar 2021.
 56 Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 650; ABl 2020-12-11). In
 Kraft seit 1. Januar 2021.
-57 Fassung gemäss RRB vom 9. Dezember 2020 (OS 75, 674; ABl 2020-12-18). In
+
+1. 10. 23 - 122
+
+25
+
+172.11
+57
+
+VOG RR
+
+Fassung gemäss RRB vom 9. Dezember 2020 (OS 75, 674; ABl 2020-12-18). In
 Kraft seit 1. Januar 2021.
 58 Eingefügt durch RRB vom 25. August 2021 (OS 76, 351; ABl 2021-09-10). In
 Kraft seit 1. November 2021.
@@ -1129,14 +1177,14 @@ Kraft seit 1. Januar 2022.
 seit 1. Juli 2022.
 64 Fassung gemäss RRB vom 1. Februar 2023 (OS 78, 135; ABl 2023-02-10). In
 Kraft seit 1. Mai 2023.
+65 Fassung gemäss RRB vom 7. März 2023 (OS 78, 149; ABl 2023-03-17). In Kraft
+seit 1. September 2023.
 
-1. 7. 23 - 121
-
-25
-
-172.11
+26
 
 VOG RR
+
+172.11
 
 Anhang 1: Zuständigkeitsbereiche der Direktionen
 (§ 58)
@@ -1166,11 +1214,13 @@ Erwachsenenschutzrecht, Strafrecht, Zivil-, Straf- und Verwaltungsverfahrensrech
 22. Rechtsetzungstechnik
 23. Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
-26
+1. 10. 23 - 122
 
-VOG RR
+27
 
 172.11
+
+VOG RR
 
 B. Sicherheitsdirektion14, 16, 18
 1. Polizei (Kriminal-, Sicherheits-, Verkehrs-, Regional-, Flughafenpolizei)
@@ -1210,13 +1260,11 @@ Finanzpolitik einschliesslich Finanz- und Lastenausgleich mit Bund und Kantonen
 12. Zentrale Beschaffung von Drucksachen und Material
 13. Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
 
-1. 7. 23 - 121
-
-27
-
-172.11
+28
 
 VOG RR
+
+172.11
 
 D. Volkswirtschaftsdirektion11, 32, 56
 1.
@@ -1244,11 +1292,13 @@ Arbeitszeitbewilligungen (Vollzug ArG und UVG)
 weiterer Risikoaktivitäten
 17. Aufsicht über das Konsumkreditgewerbe sowie die private Arbeitsvermittlung und den Personalverleih
 
-28
+1. 10. 23 - 122
 
-VOG RR
+29
 
 172.11
+
+VOG RR
 
 18.
 
@@ -1285,16 +1335,15 @@ F. Bildungsdirektion32
 2.
 3.
 
+30
+
 Bildungswesen, einschliesslich Planung, Controlling und Aufsicht
 Bildungsplanung, -monitoring und -statistik
 Unterrichts- und Beitragswesen in den Bereichen Volksschule, Mittelschulen
 und Berufs- und Weiterbildung
 
-1. 7. 23 - 121
+VOG RR
 
-29
-
-172.11
 4.
 5.
 6.
@@ -1303,7 +1352,7 @@ und Berufs- und Weiterbildung
 9.
 10.
 
-VOG RR
+172.11
 
 Aufsicht über die Lehrbetriebe
 Hochschulwesen und -finanzierung
@@ -1339,12 +1388,11 @@ Beiträge)
 21. Naturschutz
 22. Bodenschutz
 
-30
+1. 10. 23 - 122
 
-VOG RR
+31
 
 172.11
-
 23. Landwirtschaft einschliesslich Meliorationswesen
 24. Landwirtschaftliche Berufsbildung
 25. Forstwesen
@@ -1353,13 +1401,13 @@ VOG RR
 28.31 Bergregal
 29.31 Aufsicht über das Zweitwohnungswesen
 
-1. 7. 23 - 121
-
-31
-
-172.11
+32
 
 VOG RR
+
+VOG RR
+
+172.11
 
 Anhang 2: Gliederung der Direktionen
 (§ 59)
@@ -1389,12 +1437,11 @@ d. Amt für Militär und Zivilschutz
 e. Sozialamt
 f.21 Sportamt
 
-32
+1. 10. 23 - 122
 
-VOG RR
+33
 
 172.11
-
 2.2 Weitere Verwaltungseinheiten 22
 a. Passbüro
 b.11 Eichämter
@@ -1416,11 +1463,14 @@ b.56 Amt für Mobilität
 4.2 Administrativ angegliederte Einheiten
 a. Zürcher Verkehrsverbund ZVV
 
-1. 7. 23 - 121
+34
 
-33
+VOG RR
+
+VOG RR
 
 172.11
+
 5. Gesundheitsdirektion11, 12
 5.1 Verwaltungseinheiten mit Amtsstruktur32, 60
 a. Amt für Gesundheit
@@ -1448,9 +1498,9 @@ f. Amt für Landschaft und Natur
 7.2 Weitere Verwaltungseinheiten
 a.32 Koordination Bau und Umwelt
 
-34
+1. 10. 23 - 122
 
-VOG RR
+35
 
 172.11
 
@@ -1499,7 +1549,7 @@ und Zivilschutz, Sozialamt, Sportamt
 2.238 Passbüro, Gewerbebewilligungen,
 Eichämter
 
-1. 7. 23 - 121
+36
 
 Gesamter Aufgabenbereich, unter Vorbehalt
 abweichender Regelungen in anderen
@@ -1507,13 +1557,12 @@ Verordnungen
 Gesamter Aufgabenbereich, unter Vorbehalt
 abweichender Regelungen in anderen
 Verordnungen
-
-35
 
 172.11
-Verwaltungseinheit
 
 VOG RR
+Verwaltungseinheit
+
 Sachbereiche mit Entscheidungskompetenz
 im eigenen Namen
 
@@ -1550,15 +1599,18 @@ Gesamter Aufgabenbereich.
 6.1 Hochschulamt
 6.2 Mittelschul- und Berufsbildungsamt
 
-36
+1. 10. 23 - 122
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
 Gesamter Aufgabenbereich der Mittelschulen
 und der Berufsbildung, soweit das Verordnungsrecht nichts anderes regelt.14
 
+37
+
 172.11
 
 VOG RR
+
 Verwaltungseinheit
 
 Sachbereiche mit Entscheidungskompetenz
@@ -1588,7 +1640,7 @@ g.62 Beitragsberechtigung von Spitalschulen
 gemäss § 62 a VSG4, § 31 Abs. 4 des
 Mittelschulgesetzes vom 13. Juni 19995
 und § 36 a Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die
-Berufsbildung vom 14. Januar 20086,
+Berufsbildung vom 14. Januar 2008,
 h.44 Aufsicht sowie aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den
 Gemeinden gestützt auf § 73 VSG,
 i.47 Anordnungen im Zusammenhang mit dem
@@ -1603,12 +1655,10 @@ Adoptionswesens.
 7.231 Amt für Abfall, Wasser, Energie
 und Luft
 
-1. 7. 23 - 121
+38
 
 a. Anordnungen im Bereich Bodenschutz,
 b. . . .51
 c. . . .51
 Anordnungen im Bereich Luftreinhaltung,
 soweit der Kanton zuständig ist.
-
-37
