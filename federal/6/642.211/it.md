@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Ordinanza del 19 dicembre 1966 sull'imposta preventiva (OIPrev)"
 short: "OIPrev"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20230101-it-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’imposta preventiva
 
 (OIPrev)[^1]
 
-del 19 dicembre 1966 (Stato 1° gennaio 2023)
+del 19 dicembre 1966 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -94,7 +94,7 @@ Quando il beneficiario della prestazione imponibile chiede un’attestazione spe
 
 <sup>1</sup> L’AFC può chiedere informazioni scritte od orali e convocare il contribuente per un’audizione.
 
-<sup>2</sup> Quando sembri opportuno, le informazioni date sono messe a verbale in presenza della persona escussa; il processo verbale deve essere firmato da essa e dal funzionario inquirente e, in caso, da colui che l’ha tenuto.
+<sup>2</sup> Quando sembri opportuno, le informazioni date sono messe a verbale in presenza della persona escussa; il processo verbale deve essere firmato da essa e dalla persona inquirente e, in caso, da colui che l’ha tenuto.[^8]
 
 <sup>3</sup> Prima di ogni audizione secondo il capoverso 2, la persona da escutere deve essere invitata a dire la verità ed avvertita delle conseguenze che implica il fatto di fornire informazioni inesatte (art. 62 cpv. 1 lett. *d* LIP).
 
@@ -136,11 +136,11 @@ l’AFC può esigere delle garanzie, l’esazione dell’imposta apparendo in pe
 
 ###### Art. 10
 
-<sup>1</sup> Le garanzie chieste ai termini dell’articolo 47 LIP devono essere costituite da garanzie reali, da fideiussioni, da assicurazioni di fideiussione o altre, in conformità dell’ordinanza del 21 giugno 1957[^8] concernente la costituzione di garanzie a favore della Confederazione.
+<sup>1</sup> Le garanzie chieste ai termini dell’articolo 47 LIP devono essere costituite conformemente all’articolo 49 dell’ordinanza del 5 aprile 2006[^9] sulle finanze della Confederazione.[^10]
 
 <sup>2</sup> Le garanzie fornite sono svincolate non appena siano stati pagati le imposte, gli interessi e le spese che esse cautelavano o non si dia più il motivo della garanzia.
 
-<sup>3</sup> …[^9]
+<sup>3</sup> …[^11]
 
 #### 3. Radiazione dal registro <br>di commercio
 
@@ -148,21 +148,21 @@ l’AFC può esigere delle garanzie, l’esazione dell’imposta apparendo in pe
 
 <sup>1</sup> Le società anonime, a responsabilità limitata o cooperative possono essere radiate dal registro di commercio soltanto se l’AFC ha informato l’ufficio cantonale del registro di commercio che l’imposta preventiva dovuta è stata pagata.
 
-<sup>2</sup> Il capoverso 1 è applicabile alla radiazione di un altro ente giuridico di cui all’articolo 2 lettera a dell’ordinanza del 17 ottobre 2007[^10] sul registro di commercio, se l’AFC ha comunicato all’Ufficio cantonale del registro di commercio che l’ente giuridico è diventato contribuente in base alla legge.[^11]
+<sup>2</sup> Il capoverso 1 è applicabile alla radiazione di un altro ente giuridico di cui all’articolo 2 lettera a dell’ordinanza del 17 ottobre 2007[^12] sul registro di commercio, se l’AFC ha comunicato all’Ufficio cantonale del registro di commercio che l’ente giuridico è diventato contribuente in base alla legge.[^13]
 
 ### V. Restituzione di imposte non dovute
 
-###### Art. 12
+###### Art. 12[^14]
 
 <sup>1</sup> Le imposte e gli interessi pagati, che non sono stati determinati con una decisione dell’AFC, sono restituiti non appena è accertato che non erano dovuti.
 
-<sup>2</sup> Se un’imposta non dovuta è già stata trasferita (art. 14 cpv. 1 LIP), la restituzione è concessa soltanto se è accertato che la persona cui l’imposta è stata trasferita non ne ha ottenuto il rimborso con la procedura ordinaria di rimborso e che tale persona verrà messa al benefico della restituzione secondo il capoverso 1.
+<sup>2</sup> Se un’imposta non dovuta è già stata trasferita (art. 14 cpv. 1 LIP), la restituzione è concessa soltanto se è accertato che la persona cui l’imposta è stata trasferita non ne ha ottenuto il rimborso con la procedura ordinaria di rimborso (art. 21–33 LIP) e che tale persona beneficerà della restituzione secondo il capoverso 1.
 
 <sup>3</sup> Se l’istante si avvale di fatti da cui risulta che un’altra imposta federale era dovuta, anche se nel frattempo prescritta, la restituzione è concessa soltanto per l’ammontare eccedente detta imposta.
 
 <sup>4</sup> Il diritto alla restituzione si prescrive in cinque anni dalla fine dell’anno civile nel quale il pagamento è stato fatto.
 
-<sup>5</sup> Le disposizioni della LIP e della presente ordinanza[^12] quanto alla riscossione dell’imposta si applicano per analogia; se l’istante non soddisfa agli obblighi di fornire informazioni e se il diritto alla restituzione non può essere accertato senza le informazioni chieste dall’AFC, l’istanza è respinta.
+<sup>5</sup> Le disposizioni della LIP e della presente ordinanza12 quanto alla riscossione dell’imposta si applicano per analogia; se l’istante non soddisfa agli obblighi di fornire informazioni e se il diritto alla restituzione non può essere accertato senza le informazioni chieste dall’AFC, l’istanza è respinta.senza le informazioni chieste dall’AFC, l’istanza è respinta.
 
 ### VI. Compensazione
 
@@ -182,22 +182,22 @@ L’AFC può compensare con l’imposta preventiva, di cui il debitore chiede il
 
 <sup>1</sup> Si considera reddito imponibile di obbligazioni, di cartelle ipotecarie e rendite fondiarie emesse in serie, di averi iscritti nel libro del debito pubblico e di averi di clienti, ogni prestazione valutabile in denaro fatta al creditore, che ha il suo fondamento sul rapporto debitorio e che non costituisce rimborso del debito in capitale.
 
-<sup>2</sup> …[^13]
+<sup>2</sup> …[^15]
 
 ##### 1a. Averi all’interno di <br>un gruppo
 
-###### Art. 14a[^14]
+###### Art. 14a[^16]
 
 <sup>1</sup> Indipendentemente dalla loro durata, dalla loro valuta e dal loro tasso d’interesse, gli averi tra le società di un gruppo non sono considerati né obbligazioni secondo l’articolo 4 capoverso 1 lettera a né averi di clienti secondo l’articolo 4 capoverso 1 lettera d LIP.
 
-<sup>2</sup> Sono considerate società di un gruppo le società i cui conti annuali sono integralmente o in parte consolidati nel conto di gruppo conformemente a standard contabili riconosciuti.[^15]
+<sup>2</sup> Sono considerate società di un gruppo le società i cui conti annuali sono integralmente o in parte consolidati nel conto di gruppo conformemente a standard contabili riconosciuti.[^17]
 
 <sup>3</sup>
 
 Il capoverso 1 non è applicabile se:
 
 - a. una società svizzera di un gruppo garantisce un’obbligazione di una società estera di un gruppo; e
-- b. i fondi trasferiti dalla società estera del gruppo alla società svizzera del gruppo superano, alla data di chiusura del bilancio, l’ammontare del capitale proprio della società estera del gruppo.[^16]
+- b. i fondi trasferiti dalla società estera del gruppo alla società svizzera del gruppo superano, alla data di chiusura del bilancio, l’ammontare del capitale proprio della società estera del gruppo.[^18]
 
 ##### 2. Obbligazioni <br>e titoli emessi <br>in serie
 
@@ -214,7 +214,7 @@ Si considerano obbligazioni, al portatore, all’ordine o nominative:
 
 ##### 3. Averi <br>di clienti
 
-###### Art. 16[^17]
+###### Art. 16[^19]
 
 La franchigia di cui all’articolo 5 capoverso 1 lettera c LIP è applicabile agli interessi versati una volta per anno civile per gli averi di clienti.
 
@@ -222,7 +222,7 @@ La franchigia di cui all’articolo 5 capoverso 1 lettera c LIP è applicabile a
 
 ###### Art. 17
 
-<sup>1</sup> La persona domiciliata in Svizzera (art. 9 cpv. 1 LIP) che emette obbligazioni, cartelle ipotecarie e rendite fondiarie in serie, che offre pubblicamente di accettare denari fruttiferi o accetta in modo continuo denari dietro interesse è tenuta, prima di iniziare la sua attività e senza esservi sollecitata, ad annunciarsi presso l’AFC.[^18]
+<sup>1</sup> La persona domiciliata in Svizzera (art. 9 cpv. 1 LIP) che emette obbligazioni, cartelle ipotecarie e rendite fondiarie in serie, che offre pubblicamente di accettare denari fruttiferi o accetta in modo continuo denari dietro interesse è tenuta, prima di iniziare la sua attività e senza esservi sollecitata, ad annunciarsi presso l’AFC.[^20]
 
 <sup>2</sup> La dichiarazione deve menzionare: il nome (ragione sociale) e la sede dell’impresa, come pure tutte le succursali in Svizzera che soddisfano alle condizioni del capoverso 1, o se si tratta di una persona giuridica, di una società commerciale senza personalità giuridica la cui sede statutaria si trova all’estero, la ragione sociale ed il luogo della sede principale, con l’indirizzo della direzione in Svizzera; il genere e l’inizio dell’attività; l’esercizio contabile e la data di scadenza degli interessi. La dichiarazione deve essere corredata dei giustificativi necessari al controllo dell’obbligazione fiscale (prospetto di emissione, regolamento per i libretti di risparmio o i depositi, ecc.).
 
@@ -249,21 +249,21 @@ L’imposta sui redditi delle obbligazioni di prestiti, come pure delle obbligaz
 Per evitare complicazioni sproporzionate, l’AFC può consentire o prescrivere che il rendiconto d’imposta deroghi al capoverso 1; in particolare, essa può concedere:
 
 - a. che l’imposta scaduta nei primi tre trimestri civili venga accertata in modo approssimativo e quella scaduta per tutto l’anno conteggiata definitivamente soltanto dopo la fine dell’ultimo trimestre civile;
-- b.[^19] che, quando il valore nominale complessivo delle obbligazioni e degli averi in banca, intesi nel senso del capoverso 1, non eccede 1 000 000 di franchi, l’imposta sui redditi fruttati venga conteggiata una sola volta l’anno.
+- b.[^21] che, quando il valore nominale complessivo delle obbligazioni e degli averi in banca, intesi nel senso del capoverso 1, non eccede 1 000 000 di franchi, l’imposta sui redditi fruttati venga conteggiata una sola volta l’anno.
 
-<sup>3</sup> Il contribuente deve far figurare separatamente nei suoi libri di commercio, insieme ai redditi relativi, la consistenza: delle obbligazioni di cassa (comprese obbligazioni, cartelle ipotecarie e rendite fondiarie emesse in serie loro equiparate ai fini del rendiconto d’imposta); dei titoli di credito affini alle cambiali e degli altri titoli scontabili nonché degli averi di clienti, suddivisi in averi i cui redditi non sono soggetti all’imposta preventiva (art. 5 cpv. 1 lett. c LIP) e in averi i cui redditi sono soggetti all’imposta.[^20]
+<sup>3</sup> Il contribuente deve far figurare separatamente nei suoi libri di commercio, insieme ai redditi relativi, la consistenza: delle obbligazioni di cassa (comprese obbligazioni, cartelle ipotecarie e rendite fondiarie emesse in serie loro equiparate ai fini del rendiconto d’imposta); dei titoli di credito affini alle cambiali e degli altri titoli scontabili nonché degli averi di clienti, suddivisi in averi i cui redditi non sono soggetti all’imposta preventiva (art. 5 cpv. 1 lett. c LIP) e in averi i cui redditi sono soggetti all’imposta.[^22]
 
-### B. Imposta sul reddito di azioni, quote sociali in società a garanzia limitata e in società cooperative, buoni di partecipazione di banche cooperative e buoni di godimento[^21]
+### B. Imposta sul reddito di azioni, quote sociali in società a garanzia limitata e in società cooperative, buoni di partecipazione di banche cooperative e buoni di godimento[^23]
 
 #### I. Oggetto dell’imposta
 
 ###### Art. 20
 
-<sup>1</sup> Si considera reddito imponibile di azioni, di quote sociali in società a garanzia limitata e in cooperative, ogni prestazione valutabile in denaro corrisposta dalla società ai titolari di diritti di partecipazione, o a terze persone loro vicine, che non ha il carattere di rimborso delle quote di capitale sociale versato esistenti all’atto della prestazione (dividendi, abbuoni, azioni gratuite, buoni di partecipazione gratuiti, eccedenze di liquidazione, ecc.).[^22]
+<sup>1</sup> Si considera reddito imponibile di azioni, di quote sociali in società a garanzia limitata e in cooperative, ogni prestazione valutabile in denaro corrisposta dalla società ai titolari di diritti di partecipazione, o a terze persone loro vicine, che non ha il carattere di rimborso delle quote di capitale sociale versato esistenti all’atto della prestazione (dividendi, abbuoni, azioni gratuite, buoni di partecipazione gratuiti, eccedenze di liquidazione, ecc.).[^24]
 
-<sup>2</sup> Si considera reddito imponibile di buoni di partecipazione, buoni di godimento e buoni di partecipazione di una banca cooperativa ogni prestazione valutabile in denaro corrisposta ai titolari di buoni di partecipazione, buoni di godimento o buoni di partecipazione di una banca cooperativa; il rimborso del valore nominale dei buoni di partecipazione o dei buoni di partecipazione di una banca cooperativa emessi gratuitamente non costituisce reddito imponibile in quanto la società o la banca cooperativa provi di aver pagato l’imposta preventiva sul valore nominale al momento dell’emissione dei titoli.[^23]
+<sup>2</sup> Si considera reddito imponibile di buoni di partecipazione, buoni di godimento e buoni di partecipazione di una banca cooperativa ogni prestazione valutabile in denaro corrisposta ai titolari di buoni di partecipazione, buoni di godimento o buoni di partecipazione di una banca cooperativa; il rimborso del valore nominale dei buoni di partecipazione o dei buoni di partecipazione di una banca cooperativa emessi gratuitamente non costituisce reddito imponibile in quanto la società o la banca cooperativa provi di aver pagato l’imposta preventiva sul valore nominale al momento dell’emissione dei titoli.[^25]
 
-<sup>3</sup> ...[^24]
+<sup>3</sup> ...[^26]
 
 #### II. Rendiconto d’imposta
 
@@ -280,10 +280,10 @@ Ogni società anonima o società a garanzia limitata svizzera (art. 9 cpv. 1 LIP
 - a. la somma di bilancio ammonta a oltre cinque milioni di franchi;
 - b. dalla decisione di ripartizione dell'utile deriva una prestazione imponibile;
 - c. dall'esercizio commerciale risulta una prestazione imponibile;
-- d. la società è tassata in base all’articolo 69 della legge federale del 14 dicembre 1990[^25] sull’imposta federale diretta o all’articolo 28 della legge federale del 14 dicembre 1990[^26] sull’armonizzazione delle imposte dirette dei Comuni e dei Cantoni; oppure
-- e. la società ha fatto valere una convenzione di doppia imposizione conclusa dalla Svizzera con un altro Stato.[^27]
+- d. la società è tassata in base all’articolo 69 della legge federale del 14 dicembre 1990[^27] sull’imposta federale diretta o all’articolo 28 della legge federale del 14 dicembre 1990[^28] sull’armonizzazione delle imposte dirette dei Comuni e dei Cantoni; oppure
+- e. la società ha fatto valere una convenzione di doppia imposizione conclusa dalla Svizzera con un altro Stato.[^29]
 
-<sup>1bis</sup> Negli altri casi i documenti vanno presentati su richiesta dell’AFC.[^28]
+<sup>1bis</sup> Negli altri casi i documenti vanno presentati su richiesta dell’AFC.[^30]
 
 <sup>2</sup> L’imposta sui redditi non maturati in seguito all’approvazione del conto annuale o che non sono versati in base al conto annuale (acconti di dividendo, interessi per il periodo di avviamento, azioni gratuite, eccedenze di liquidazione, riscatto di buoni di godimento, prestazioni valutabili in denaro di altro genere) deve essere pagata spontaneamente all’AFC nei 30 giorni successivi alla scadenza del reddito, in base ad un rendiconto da farsi su modulo ufficiale.
 
@@ -295,7 +295,7 @@ Ogni società anonima o società a garanzia limitata svizzera (art. 9 cpv. 1 LIP
 
 ###### Art. 22
 
-<sup>1</sup> Se una società anonima o a garanzia limitata viene sciolta (art. 736 e 820 Codice delle obbligazioni[^29]), essa deve informarne senza indugio l’AFC.
+<sup>1</sup> Se una società anonima o a garanzia limitata viene sciolta (art. 736 e 821 Codice delle obbligazioni[^31]), essa deve informarne senza indugio l’AFC.[^32]
 
 <sup>2</sup> La società disciolta è tenuta ad inviare all’AFC una copia firmata del bilancio compilato dai liquidatori e ad informarla regolarmente, secondo le istruzioni da essa impartite, quanto allo stato della liquidazione e, segnatamente, quanto all’impiego dell’attivo; terminata la liquidazione, una copia firmata del conto di liquidazione, corredata di una distinta concernente la ripartizione dell’eccedenza che ne risulta, deve essere inviata all’AFC.
 
@@ -309,11 +309,11 @@ Ogni società anonima o società a garanzia limitata svizzera (art. 9 cpv. 1 LIP
 
 ###### Art. 23
 
-<sup>1</sup> Ogni società cooperativa svizzera i cui statuti prevedono delle prestazioni pecuniarie dei soci o la costituzione di capitale mediante quote sociali e ogni banca cooperativa i cui statuti prevedono la costituzione di capitale di partecipazione mediante buoni di partecipazione è tenuta ad annunciarsi all’AFC, spontaneamente e senza indugio, non appena sia iscritta nel registro di commercio o le relative disposizioni siano riprese negli statuti; la dichiarazione deve essere corredata di una copia firmata degli statuti.[^30]
+<sup>1</sup> Ogni società cooperativa svizzera i cui statuti prevedono delle prestazioni pecuniarie dei soci o la costituzione di capitale mediante quote sociali e ogni banca cooperativa i cui statuti prevedono la costituzione di capitale di partecipazione mediante buoni di partecipazione è tenuta ad annunciarsi all’AFC, spontaneamente e senza indugio, non appena sia iscritta nel registro di commercio o le relative disposizioni siano riprese negli statuti; la dichiarazione deve essere corredata di una copia firmata degli statuti.[^33]
 
-<sup>2</sup> Gli articoli 21 e 22 si applicano per analogia al rendiconto d’imposta, alla presentazione del conto annuale e allo scioglimento della società cooperativa.[^31]
+<sup>2</sup> Gli articoli 21 e 22 si applicano per analogia al rendiconto d’imposta, alla presentazione del conto annuale e allo scioglimento della società cooperativa.[^34]
 
-<sup>3</sup> a <sup>5</sup> …[^32]
+<sup>3</sup> a <sup>5</sup> …[^35]
 
 #### III. Notifica <br>sostitutiva del pagamento dell’imposta
 
@@ -330,11 +330,11 @@ La società può essere autorizzata, su richiesta, a soddisfare alle sue obbliga
 - c. si dia distribuzione di dividendi in natura o di eccedenze di liquidazione mediante cessione dell’attivo;
 - d. si dia trasferimento della sede all’estero.
 
-<sup>2</sup> La procedura della notifica è ammessa soltanto se è accertato che le persone a carico delle quali l’imposta dovrebbe essere trasferita (beneficiari della prestazione) avrebbero diritto al suo rimborso, ai termini della LIP o della presente ordinanza[^33], e se il loro numero non supera venti persone.
+<sup>2</sup> La procedura della notifica è ammessa soltanto se è accertato che le persone a carico delle quali l’imposta dovrebbe essere trasferita (beneficiari della prestazione) avrebbero diritto al suo rimborso, ai termini della LIP o della presente ordinanza[^36], e se il loro numero non supera venti persone.
 
 ##### 2. Notifica <br>nel caso di <br>riscatto dei <br>propri diritti di partecipazione
 
-###### Art. 24a[^34]
+###### Art. 24a[^37]
 
 La società o la società cooperativa può essere autorizzata, su richiesta, a soddisfare ai suoi obblighi fiscali mediante la notifica della prestazione imponibile se:
 
@@ -343,7 +343,7 @@ La società o la società cooperativa può essere autorizzata, su richiesta, a s
 - c. al momento della vendita il venditore era assoggettato illimitatamente all’imposta in Svizzera; e
 - d. la vendita è stata contabilizzata correttamente dal venditore.
 
-##### 3. Istanza; <br>autorizzazione<sup>[^35]</sup>
+##### 3. Istanza; <br>autorizzazione<sup>[^38]</sup>
 
 ###### Art. 25
 
@@ -358,7 +358,7 @@ L’istanza deve essere presentata per iscritto all’AFC; essa deve menzionare:
 
 <sup>3</sup> L’autorizzazione non dispensa la società dall’obbligo di assicurarsi, prima di fare la notifica, che il beneficiario aveva ancora in Svizzera il domicilio o la dimora durevole alla scadenza della prestazione.
 
-##### 4. Notifica; riscossione <br>posticipata dell’imposta<sup>[^36]</sup>
+##### 4. Notifica; riscossione <br>posticipata dell’imposta<sup>[^39]</sup>
 
 ###### Art. 26
 
@@ -372,13 +372,13 @@ L’istanza deve essere presentata per iscritto all’AFC; essa deve menzionare:
 
 ##### 5. Notifica <br>sostitutiva del pagamento <br>dell’imposta <br>per i dividendi all’interno di <br>un gruppo
 
-###### Art. 26a[^37]
+###### Art. 26a[^40]
 
-<sup>1</sup> La persona giuridica, l’investimento collettivo di capitale o l’ente pubblico ai sensi dell’articolo 24 capoverso 1 LIP che partecipa direttamente per almeno il 10 per cento al capitale sociale di una società di capitali o di una società cooperativa può ordinare a quest’ultima, tramite istanza redatta su modulo ufficiale, di versarle i dividendi senza dedurre l’imposta preventiva.[^38]
+<sup>1</sup> La persona giuridica, l’investimento collettivo di capitale o l’ente pubblico ai sensi dell’articolo 24 capoverso 1 LIP che partecipa direttamente per almeno il 10 per cento al capitale sociale di una società di capitali o di una società cooperativa può ordinare a quest’ultima, tramite istanza redatta su modulo ufficiale, di versarle i dividendi senza dedurre l’imposta preventiva.[^41]
 
 <sup>2</sup> La società contribuente, da parte sua, completa l’istanza e la presenta spontaneamente all’AFC entro 30 giorni dalla scadenza dei dividendi unitamente al modulo ufficiale da allegare al conto annuale. È applicabile l’articolo 21.
 
-<sup>3</sup> La procedura di notifica è ammessa soltanto se è accertato che la persona giuridica, l’investimento collettivo di capitale oppure l’ente pubblico, a carico della o del quale l’imposta dovrebbe essere trasferita, avrebbe diritto al suo rimborso secondo la LIP o la presente ordinanza.[^39]
+<sup>3</sup> La procedura di notifica è ammessa soltanto se è accertato che la persona giuridica, l’investimento collettivo di capitale oppure l’ente pubblico, a carico della o del quale l’imposta dovrebbe essere trasferita, avrebbe diritto al suo rimborso secondo la LIP o la presente ordinanza.[^42]
 
 <sup>4</sup> Se dal controllo dell’AFC risulta che si è a torto usato della procedura di notifica, l’imposta preventiva deve essere riscossa posticipatamente; se il credito fiscale è contestato, l’AFC emana una corrispondente decisione. È fatta salva l’apertura di un procedimento penale.
 
@@ -390,19 +390,19 @@ L’istanza deve essere presentata per iscritto all’AFC; essa deve menzionare:
 
 <sup>2</sup> L’AFC può esigere dall’istante le informazioni e i documenti giustificativi necessari quanto a tutti i fatti che potrebbero essere di qualche momento per il condono; l’istanza è respinta se il richiedente non soddisfa agli obblighi impostigli.
 
-### C. Imposta sui redditi delle quote in investimento collettivo di capitale[^40]
+### C. Imposta sui redditi delle quote in investimento collettivo di capitale[^43]
 
 #### I. Oggetto <br>dell’imposta
 
 ##### 1. Reddito imponibile
 
-###### Art. 28[^41]
+###### Art. 28[^44]
 
 <sup>1</sup> Si considera reddito imponibile di quote in un investimento collettivo di capitale ogni prestazione valutabile in denaro, fondata sulle quote, corrisposta al loro portatore, la quale non è versata mediante cedola che serve esclusivamente alla distribuzione di profitti in capitale, di proventi derivanti dal possesso fondiario diretto o al rimborso di versamenti di capitale (art. 5 cpv. 1 lett. b LIP).
 
 <sup>2</sup> In caso di ripresa delle quote l’imposta è riscossa soltanto se la ripresa è dovuta a scioglimento o liquidazione dell’investimento collettivo di capitale.
 
-<sup>3</sup> Se sono state emesse quote senza cedole, se la prestazione è corrisposta dietro consegna della quota o se non si danno quote, i profitti in capitale, i versamenti di capitale e i proventi derivanti dal possesso fondiario diretto sono esentati dall’imposta, qualora figurino separatamente nel conteggio destinato al portatore delle quote.
+<sup>3</sup> Se sono state emesse quote senza cedole o se la prestazione è corrisposta dietro consegna della quota, i profitti in capitale, i versamenti di capitale e i proventi derivanti dal possesso fondiario diretto sono esentati dall’imposta qualora figurino separatamente nel conteggio destinato al portatore delle quote.[^45]
 
 ##### 2. Ripartizione delle perdite <br>e delle spese
 
@@ -410,11 +410,11 @@ L’istanza deve essere presentata per iscritto all’AFC; essa deve menzionare:
 
 Le perdite subite da un investimento collettivo di capitale e le spese relative al conseguimento di profitti in capitale (spese di conseguimento del profitto, commissione di distribuzione, ecc.) devono essere addebitate ai profitti in capitale conseguiti ed al capitale.
 
-##### 3. Direzione del fondo e banca depositaria<sup>[^42]</sup>
+##### 3. Direzione del fondo e banca depositaria<sup>[^46]</sup>
 
 ###### Art. 30
 
-<sup>1</sup> …[^43]
+<sup>1</sup> …[^47]
 
 <sup>2</sup> Le disposizioni che trattano di «direzione del fondo» o di «banca depositaria», si applicano per analogia alle persone che esercitano queste funzioni.
 
@@ -422,9 +422,9 @@ Le perdite subite da un investimento collettivo di capitale e le spese relative 
 
 ###### Art. 31
 
-<sup>1</sup> La persona domiciliata in Svizzera che è contribuente ai termini dell’articolo 10 capoverso 2 LIP è tenuta, prima di iniziare l’emissione delle quote e senza esservi sollecitata, a dichiararsi come contribuente all’AFC.[^44]
+<sup>1</sup> La persona domiciliata in Svizzera che è contribuente ai termini dell’articolo 10 capoverso 2 LIP è tenuta, prima di iniziare l’emissione delle quote e senza esservi sollecitata, a dichiararsi come contribuente all’AFC.[^48]
 
-<sup>2</sup> La dichiarazione deve indicare: il nome (ditta) e la sede della direzione del fondo, quelli della banca depositaria e, se l’una e l’altra si trovano all’estero, quelli della persona domiciliata in Svizzera che ha emesso unitamente a loro le quote, come pure quelli di qualsiasi persona che presta in Svizzera la sua opera come ufficio di pagamento (art. 10 cpv. 2 LIP); il nome dell'investimento collettivo di capitale; la data alla quale s’inizierà l’emissione delle quote; l’esercizio contabile e la durata del fondo.[^45]
+<sup>2</sup> La dichiarazione deve indicare: il nome (ditta) e la sede della direzione del fondo, quelli della banca depositaria e, se l’una e l’altra si trovano all’estero, quelli della persona domiciliata in Svizzera che ha emesso unitamente a loro le quote, come pure quelli di qualsiasi persona che presta in Svizzera la sua opera come ufficio di pagamento (art. 10 cpv. 2 LIP); il nome dell'investimento collettivo di capitale; la data alla quale s’inizierà l’emissione delle quote; l’esercizio contabile e la durata del fondo.[^49]
 
 <sup>2bis</sup>
 
@@ -433,9 +433,9 @@ La dichiarazione deve essere corredata dei seguenti documenti:
 - a. il contratto di investimento collettivo del fondo di investimento contrattuale;
 - b. gli statuti e il regolamento di investimento della società di investimento a capitale variabile (SICAV);
 - c. il contratto di società della società in accomandita per investimenti collettivi di capitale;
-- d. gli statuti e il regolamento di investimento della società di investimento a capitale fisso (SICAF).[^46]
+- d. gli statuti e il regolamento di investimento della società di investimento a capitale fisso (SICAF).[^50]
 
-<sup>3</sup> Le modificazioni sopravvenute dopo l’inizio dell’attività relativamente ai dati o ai documenti di cui ai capoversi 2 e 2<sup>bis</sup>, in particolare l’apertura di nuovi uffici di pagamento, devono essere dichiarate spontaneamente all’AFC.[^47]
+<sup>3</sup> Le modificazioni sopravvenute dopo l’inizio dell’attività relativamente ai dati o ai documenti di cui ai capoversi 2 e 2<sup>bis</sup>, in particolare l’apertura di nuovi uffici di pagamento, devono essere dichiarate spontaneamente all’AFC.[^51]
 
 <sup>4</sup> Se delle quote vengono emesse da una persona domiciliata all’estero unitamente a una persona domiciliata in Svizzera, quest’ultima è tenuta, su richiesta dell’AFC, a presentare la contabilità dell'investimento collettivo di capitale, corredata dei documenti giustificativi.
 
@@ -447,11 +447,11 @@ La dichiarazione deve essere corredata dei seguenti documenti:
 
 <sup>1</sup> Il contribuente, inteso ai termini dell’articolo 10 capoverso 2 LIP, deve pagare spontaneamente l’imposta all’AFC entro 30 giorni dalla scadenza del reddito (scadenza della cedola), in base a un rendiconto da farsi su modulo ufficiale.
 
-<sup>2</sup> Nei sei mesi successivi alla fine dell’esercizio, il contribuente è tenuto a consegnare spontaneamente all’AFC il rapporto annuale e il conto annuale dell’investimento collettivo di capitale di cui alla legge federale del 23 giugno 2006[^48] sugli investimenti collettivi di capitale (LICol).[^49]
+<sup>2</sup> Nei sei mesi successivi alla fine dell’esercizio, il contribuente è tenuto a consegnare spontaneamente all’AFC il rapporto annuale e il conto annuale dell’investimento collettivo di capitale di cui alla legge federale del 23 giugno 2006[^52] sugli investimenti collettivi di capitale (LICol).[^53]
 
 <sup>3</sup> Il conto annuale da consegnarsi conformemente al capoverso 2 indicherà quale parte dei profitti in capitale che vi figurano è stata conseguita in società che appartengono al fondo.
 
-<sup>4</sup> Se il rapporto annuale e il conto annuale non sono stati ancora compilati nei sei mesi successivi alla fine dell’esercizio, il contribuente è tenuto a informare l’AFC, prima della scadenza del settimo mese, dei motivi del ritardo e della data in cui verranno presumibilmente compilati il rapporto annuale e il conto annuale.[^50]
+<sup>4</sup> Se il rapporto annuale e il conto annuale non sono stati ancora compilati nei sei mesi successivi alla fine dell’esercizio, il contribuente è tenuto a informare l’AFC, prima della scadenza del settimo mese, dei motivi del ritardo e della data in cui verranno presumibilmente compilati il rapporto annuale e il conto annuale.[^54]
 
 ##### 2. Liquidazione; trasferimento della sede all’estero
 
@@ -459,13 +459,13 @@ La dichiarazione deve essere corredata dei seguenti documenti:
 
 <sup>1</sup> Se un investimento collettivo di capitale viene sciolto, il contribuente deve informarne l’AFC prima di procedere a qualsiasi operazione di liquidazione.
 
-<sup>2</sup> La negoziazione delle quote in sedi di negoziazione o in sistemi organizzati di negoziazione sarà sospesa a partire dal momento in cui il fondo viene sciolto.[^51]
+<sup>2</sup> La negoziazione delle quote in sedi di negoziazione o in sistemi organizzati di negoziazione sarà sospesa a partire dal momento in cui il fondo viene sciolto.[^55]
 
 <sup>3</sup> La ripartizione del ricavato della liquidazione è consentita soltanto dopo che l’AFC vi abbia dato il suo assenso.
 
 <sup>4</sup> Se il contribuente vuol trasferire la sede all’estero e se un’altra persona domiciliata in Svizzera non gli succede nelle sue obbligazioni fiscali, conformemente all’articolo 10 capoverso 2 LIP, egli è tenuto ad informarne senza indugio l’AFC.
 
-#### IV. Non <br>riscossione dell’imposta dietro <br>presentazione <br>di una <br>dichiarazione di domicilio[^52]
+#### IV. Non <br>riscossione dell’imposta dietro <br>presentazione <br>di una <br>dichiarazione di domicilio[^56]
 
 ##### 1. Condizioni
 
@@ -473,7 +473,7 @@ La dichiarazione deve essere corredata dei seguenti documenti:
 
 <sup>1</sup> Se il contribuente rende plausibile che il reddito imponibile delle quote in un investimento collettivo di capitale perverrà almeno per l’80 per cento da fonti estere, per un periodo presunto durevole, l’AFC può autorizzarlo, su richiesta, a non pagare l’imposta nella misura in cui il reddito è pagato, girato o accreditato a stranieri dietro presentazione di una dichiarazione di domicilio (affidavit).
 
-<sup>2</sup> L’autorizzazione è concessa se il contribuente dà tutte le garanzie per un controllo efficace dei conti annuali e delle dichiarazioni di domicilio che gli vengono consegnate; essa può essere limitata alle dichiarazioni di determinati istituti.[^53]
+<sup>2</sup> L’autorizzazione è concessa se il contribuente dà tutte le garanzie per un controllo efficace dei conti annuali e delle dichiarazioni di domicilio che gli vengono consegnate; essa può essere limitata alle dichiarazioni di determinati istituti.[^57]
 
 <sup>3</sup> L’AFC revoca la autorizzazione se non sono più garantiti il suo uso corretto o il controllo.
 
@@ -495,15 +495,15 @@ La dichiarazione deve essere corredata dei seguenti documenti:
 
 Una dichiarazione di domicilio può essere rilasciata soltanto dai seguenti istituti:
 
-- a. banche ai sensi della legge dell’8 novembre 1934[^54] su le banche e le casse di risparmio;
-- b.[^55] direzioni dei fondi svizzere secondo l’articolo 32 della legge del 15 giugno 2018[^56] sugli istituti finanziari (LIsFi);
-- c.[^57] gestori svizzeri di patrimoni collettivi secondo l’articolo 24 LIsFi;
+- a. banche ai sensi della legge dell’8 novembre 1934[^58] su le banche e le casse di risparmio;
+- b.[^59] direzioni dei fondi svizzere secondo l’articolo 32 della legge del 15 giugno 2018[^60] sugli istituti finanziari (LIsFi);
+- c.[^61] gestori svizzeri di patrimoni collettivi secondo l’articolo 24 LIsFi;
 - d. depositari svizzeri sottoposti a vigilanza ufficiale;
-- e.[^58] società svizzere di intermediazione mobiliare secondo l’articolo 41 LIsFi.[^59]
+- e.[^62] società svizzere di intermediazione mobiliare secondo l’articolo 41 LIsFi.[^63]
 
 <sup>2</sup>
 
-Nella dichiarazione l’istituto è tenuto ad attestare per iscritto che:[^60]
+Nella dichiarazione l’istituto è tenuto ad attestare per iscritto che:[^64]
 
 - a. alla scadenza del reddito imponibile il diritto di godimento sulla quota competeva ad uno straniero;
 - b. alla scadenza del reddito imponibile la quota si trovava presso di essa in deposito aperto;
@@ -511,19 +511,19 @@ Nella dichiarazione l’istituto è tenuto ad attestare per iscritto che:[^60]
 
 <sup>3</sup> L’AFC delimita le categorie di stranieri a favore dei quali può essere rilasciata una dichiarazione di domicilio.
 
-<sup>4</sup> Un istituto che, alla scadenza del reddito imponibile, non detiene le quote in deposito proprio può rilasciare una dichiarazione di domicilio solo fondandosi su una dichiarazione corrispondente di un altro istituto svizzero.[^61]
+<sup>4</sup> Un istituto che, alla scadenza del reddito imponibile, non detiene le quote in deposito proprio può rilasciare una dichiarazione di domicilio solo fondandosi su una dichiarazione corrispondente di un altro istituto svizzero.[^65]
 
-<sup>5</sup> L’AFC può accettare anche le dichiarazioni di domicilio di una banca o di un depositario esteri sottoposti a vigilanza ufficiale.[^62]
+<sup>5</sup> L’AFC può accettare anche le dichiarazioni di domicilio di una banca o di un depositario esteri sottoposti a vigilanza ufficiale.[^66]
 
-<sup>6</sup> Le dichiarazioni di domicilio possono essere consegnate in formato elettronico solo su autorizzazione dell’AFC.[^63]
+<sup>6</sup> Le dichiarazioni di domicilio possono essere consegnate in formato elettronico solo su autorizzazione dell’AFC.[^67]
 
 ##### b. Controllo
 
 ###### Art. 37
 
-<sup>1</sup> L’istituto che rilascia una dichiarazione di domicilio deve presentare, su richiesta dell’AFC, i documenti giustificativi necessari al controllo, compresi quelli che, se del caso, deve procurarsi presso la banca o il depositario esteri (art. 36 cpv. 5).[^64]
+<sup>1</sup> L’istituto che rilascia una dichiarazione di domicilio deve presentare, su richiesta dell’AFC, i documenti giustificativi necessari al controllo, compresi quelli che, se del caso, deve procurarsi presso la banca o il depositario esteri (art. 36 cpv. 5).[^68]
 
-<sup>2</sup> Se l’istituto si rifiuta di presentare i documenti giustificativi, se quelli presentati sono insufficienti o se esso rilascia una dichiarazione inesatta, l’imposta deve essere pagata. L’AFC può interdire all’istituto di rilasciare dichiarazioni; in questo caso informa gli altri istituti e il contribuente che, in avvenire, le dichiarazioni di detto istituto sono inefficaci. È fatta salva l’apertura di un procedimento penale.[^65]
+<sup>2</sup> Se l’istituto si rifiuta di presentare i documenti giustificativi, se quelli presentati sono insufficienti o se esso rilascia una dichiarazione inesatta, l’imposta deve essere pagata. L’AFC può interdire all’istituto di rilasciare dichiarazioni; in questo caso informa gli altri istituti e il contribuente che, in avvenire, le dichiarazioni di detto istituto sono inefficaci. È fatta salva l’apertura di un procedimento penale.[^69]
 
 ##### 4. Rendiconto
 
@@ -537,35 +537,35 @@ Nella dichiarazione l’istituto è tenuto ad attestare per iscritto che:[^60]
 
 #### V. Notifica sostitutiva del pagamento dell’imposta
 
-###### Art. 38a[^66]
+###### Art. 38a[^70]
 
 <sup>1</sup> Su richiesta, l’AFC può autorizzare l’investimento collettivo di capitale a soddisfare ai suoi obblighi fiscali mediante la notifica dei redditi imponibili, se i suoi investitori sono esclusivamente istituti svizzeri di previdenza professionale o di previdenza vincolata, istituti di libero passaggio, assicurazioni sociali o casse di compensazione esentati dalle imposte nonché società d’assicurazione sulla vita soggette alla vigilanza della Confederazione oppure società svizzere d'assicurazione sulla vita di diritto pubblico.
 
-<sup>2</sup> La procedura di notifica è ammessa soltanto se è accertato che i beneficiari delle prestazioni a carico dei quali l’imposta dovrebbe essere trasferita avrebbero diritto al suo rimborso secondo la LIP o la presente ordinanza[^67]. La procedura è retta per analogia dagli articoli 25 e 26 capoversi 1, 2 e 4.
+<sup>2</sup> La procedura di notifica è ammessa soltanto se è accertato che i beneficiari delle prestazioni a carico dei quali l’imposta dovrebbe essere trasferita avrebbero diritto al suo rimborso secondo la LIP o la presente ordinanza[^71]. La procedura è retta per analogia dagli articoli 25 e 26 capoversi 1, 2 e 4.
 
-## Capo terzo: Imposta sulle vincite ai giochi in denaro, alle lotterie e ai giochi di destrezza destinati a promuovere le vendite (art. 6 LIP)[^68]
+## Capo terzo: Imposta sulle vincite ai giochi in denaro, alle lotterie e ai giochi di destrezza destinati a promuovere le vendite (art. 6 LIP)[^72]
 
 ### I. e II. …
 
-###### Art. 39 e 40[^69]
+###### Art. 39 e 40[^73]
 
 ### III. Pagamento dell’imposta; attestazione
 
 #### 1. Vincite ai giochi in denaro
 
-##### a. Vincite in denaro[^70]
+##### a. Vincite in denaro[^74]
 
 ###### Art. 41
 
-<sup>1</sup> L’imposta è calcolata sull’ammontare delle singole vincite in denaro risultanti dalla partecipazione a giochi in denaro di oltre un milione di franchi. Essa deve essere pagata spontaneamente all’AFC entro 30 giorni dalla determinazione del risultato sulla base di un rendiconto su modulo ufficiale.[^71]
+<sup>1</sup> L’imposta è calcolata sull’ammontare delle singole vincite in denaro imponibili secondo l’articolo 6 LIP risultanti dalla partecipazione a giochi in denaro.[^75] Essa deve essere pagata spontaneamente all’AFC entro 30 giorni dalla determinazione del risultato sulla base di un rendiconto su modulo ufficiale.[^76]
 
 <sup>2</sup> Se desidera procedere all’estrazione prima che si sia iniziata o terminata la vendita dei biglietti, l’organizzatore deve informarne l’AFC. Essa stabilisce, allora, i termini per il pagamento dell’imposta.
 
-<sup>3</sup> …[^72]
+<sup>3</sup> …[^77]
 
 ##### b. Vincite in natura
 
-###### Art. 41a[^73]
+###### Art. 41a[^78]
 
 Le vincite in natura superiori a un milione di franchi risultanti dalla partecipazione a giochi in denaro devono essere dichiarate spontaneamente su modulo ufficiale all’AFC entro 90 giorni dalla determinazione del risultato. Al modulo va allegato un certificato di domicilio valido del vincitore. L’articolo 41 capoverso 2 è applicabile per analogia.
 
@@ -573,13 +573,13 @@ Le vincite in natura superiori a un milione di franchi risultanti dalla partecip
 
 ##### a. Vincite in denaro
 
-###### Art. 41b[^74]
+###### Art. 41b[^79]
 
 L’imposta è calcolata sulle singole vincite in denaro di oltre 1000 franchi a lotterie e giochi di destrezza destinati a promuovere le vendite. Essa deve essere pagata spontaneamente all’AFC entro 30 giorni dalla determinazione del risultato sulla base di un rendiconto su modulo ufficiale.
 
 ##### b. Vincite in natura
 
-###### Art. 41c[^75]
+###### Art. 41c[^80]
 
 Le vincite in natura superiori a 1000 franchi a giochi di destrezza o lotterie destinati a promuovere le vendite devono essere dichiarate spontaneamente su modulo ufficiale all’AFC entro 90 giorni dalla determinazione del risultato. Al modulo va allegato un certificato di domicilio valido del vincitore.
 
@@ -709,7 +709,7 @@ L’imposta sulle prestazioni d’assicurazione, alla cui notifica è stata fatt
 
 <sup>2</sup> L’istanza di rimborso, redatta su modulo ufficiale, deve essere presentata all’AFC.
 
-<sup>3</sup> ...[^76]
+<sup>3</sup> ...[^81]
 
 #### 3. Casse <br>d’assicurazioni e istituzioni <br>di previdenza
 
@@ -727,9 +727,9 @@ L’imposta sulle prestazioni d’assicurazione, alla cui notifica è stata fatt
 
 ###### Art. 54
 
-<sup>1</sup> Un’associazione di risparmio o una cassa di risparmio ai sensi dell’articolo 9 capoverso 2 LIP ha diritto al rimborso dell’imposta preventiva per conto del depositante se la sua quota al reddito lordo non eccede 200 franchi per anno civile. L’istanza deve essere presentata all’AFC.[^77]
+<sup>1</sup> Un’associazione di risparmio o una cassa di risparmio ai sensi dell’articolo 9 capoverso 2 LIP ha diritto al rimborso dell’imposta preventiva per conto del depositante se la sua quota al reddito lordo non eccede 200 franchi per anno civile. L’istanza deve essere presentata all’AFC.[^82]
 
-<sup>2</sup> Se l’ammontare della quota eccede 200 franchi, l’associazione o la cassa informa il depositante che egli deve chiedere in proprio il rimborso dell’imposta preventiva e che esso gli sarà concesso soltanto in base a un’attestazione secondo l’articolo 3 capoverso 2. L’attestazione è rilasciata dall’associazione o dalla cassa su richiesta del depositante.[^78]
+<sup>2</sup> Se l’ammontare della quota eccede 200 franchi, l’associazione o la cassa informa il depositante che egli deve chiedere in proprio il rimborso dell’imposta preventiva e che esso gli sarà concesso soltanto in base a un’attestazione secondo l’articolo 3 capoverso 2. L’attestazione è rilasciata dall’associazione o dalla cassa su richiesta del depositante.[^83]
 
 <sup>3</sup> Per evitare complicazioni sproporzionate, l’AFC può, con gli oneri e alle condizioni da essa stabiliti, consentire che un’associazione o una cassa chieda il rimborso senza tener conto dell’ammontare della quota ai redditi spettanti ai depositanti.
 
@@ -739,7 +739,7 @@ L’imposta sulle prestazioni d’assicurazione, alla cui notifica è stata fatt
 
 Alla stessa stregua delle persone giuridiche hanno diritto al rimborso dell’imposta preventiva:
 
-- a.[^79] le imprese gestite in comune (consorzi di costruzione ecc.) e le comunioni di proprietari per piani (art. 712*a* segg. Codice civile[^80]) per la quota spettante ai comproprietari domiciliati in Svizzera, se l’imposta preventiva è stata dedotta dai redditi di capitali su beni patrimoniali utilizzati esclusivamente per gli scopi dell’impresa comune, rispettivamente per finanziare spese e oneri comuni della comunione di proprietari per piani e se una distinta di tutti i partecipanti (con cognome, nome, indirizzo, domicilio e quota di partecipazione) è allegata all’istanza di rimborso;
+- a.[^84] le imprese gestite in comune (consorzi di costruzione ecc.) e le comunioni di proprietari per piani (art. 712*a* segg. Codice civile[^85]) per la quota spettante ai comproprietari domiciliati in Svizzera, se l’imposta preventiva è stata dedotta dai redditi di capitali su beni patrimoniali utilizzati esclusivamente per gli scopi dell’impresa comune, rispettivamente per finanziare spese e oneri comuni della comunione di proprietari per piani e se una distinta di tutti i partecipanti (con cognome, nome, indirizzo, domicilio e quota di partecipazione) è allegata all’istanza di rimborso;
 - b. le unioni di persone senza personalità giuridica, ma che dispongono di un’organizzazione propria e svolgono la loro attività esclusivamente o principalmente in Svizzera, se i loro membri non sono assoggettati ad imposta sulla loro quota ai redditi ed alla sostanza dell’unione e non fanno valere personalmente un diritto al rimborso per la loro quota ai redditi dell’unione;
 - c. le masse patrimoniali amministrate in Svizzera, destinate a scopi speciali, senza pur tuttavia avere la personalità giuridica, se i beni e il loro reddito non possono essere fiscalmente attribuiti a persone determinate.
 
@@ -749,15 +749,15 @@ Alla stessa stregua delle persone giuridiche hanno diritto al rimborso dell’im
 
 ###### Art. 56
 
-<sup>1</sup> I banchieri privati sottoposti alla legge federale dell’8 novembre 1934[^81] su le banche e le casse di risparmio, che esercitano la loro attività come ditta individuale, devono presentare all’AFC l’istanza di rimborso dell’imposta preventiva dedotta dai redditi fruttati dall’attivo dell’impresa.
+<sup>1</sup> I banchieri privati sottoposti alla legge federale dell’8 novembre 1934[^86] su le banche e le casse di risparmio, che esercitano la loro attività come ditta individuale, devono presentare all’AFC l’istanza di rimborso dell’imposta preventiva dedotta dai redditi fruttati dall’attivo dell’impresa.
 
 <sup>2</sup> Le disposizioni dell’articolo 25 LIP, concernenti la perdita del diritto al rimborso quando non si dia registrazione dei redditi nei libri di commercio, si applicano all’imposta preventiva dedotta dai redditi fruttati dall’attivo dell’impresa.
 
-#### 2. Rappresentante <br>e successore <br>fiscale
+#### 2. Rappresentante e successore fiscale
 
-###### Art. 57
+###### Art. 57[^87]
 
-<sup>1</sup> Chiunque rappresenta un terzo (per es. il marito, il detentore della patria potestà ecc.) o lo sostituisce nell’obbligazione fiscale quanto ai redditi colpiti dall’imposta preventiva o alla sostanza da cui derivano, ha diritto al rimborso dell’imposta in luogo e vece del terzo.
+<sup>1</sup> Chiunque, in qualità di detentore dell’autorità parentale, rappresenta un figlio nell’obbligazione fiscale quanto ai redditi colpiti dall’imposta preventiva o alla sostanza da cui derivano o sostituisce un’altra persona nell’obbligazione fiscale, ha diritto al rimborso dell’imposta in luogo di tale persona.
 
 <sup>2</sup> Il rimborso è concesso conformemente alle norme che si applicano al rappresentato o all’autore del diritto.
 
@@ -775,7 +775,7 @@ Alla stessa stregua delle persone giuridiche hanno diritto al rimborso dell’im
 
 ##### b. Procedura
 
-###### Art. 59[^82]
+###### Art. 59[^88]
 
 <sup>1</sup> Se una prestazione colpita dall’imposta preventiva matura prima dell’apertura di una successione, l’istanza di rimborso di questa imposta deve essere presentata da tutti gli eredi in comune o dal loro rappresentante comune all’autorità fiscale cui competeva il rimborso dell’imposta preventiva all’autore della successione.
 
@@ -783,13 +783,13 @@ Alla stessa stregua delle persone giuridiche hanno diritto al rimborso dell’im
 
 <sup>3</sup> Nei casi di cui al capoverso 2 l’autorità fiscale cui competeva il rimborso dell’imposta preventiva all’autore della successione comunica all’autorità fiscale competente per gli eredi il nome e l’indirizzo degli altri eredi come pure le loro quote successorie.
 
-#### 4. Pluralità di aventi diritto (club d’investimento, giochi in denaro, giochi di destrezza e lotterie destinati a promuovere le vendite, prestazioni d’assicurazione)[^83]
+#### 4. Pluralità di aventi diritto (club d’investimento, giochi in denaro, giochi di destrezza e lotterie destinati a promuovere le vendite, prestazioni d’assicurazione)[^89]
 
 ###### Art. 60
 
 <sup>1</sup> Se venti persone, al massimo, sono legate fra di loro per contratto allo scopo di effettuare ed amministrare in comune degli investimenti in titoli (club d’investimento), l’AFC può consentire, con gli oneri e alle condizioni da essa stabiliti, che il rimborso dell’imposta preventiva dedotta dal reddito dei titoli venga chiesto con istanza comune da presentarsi alla Confederazione.
 
-<sup>2</sup> Se, con una partecipazione comune, più persone hanno realizzato una vincita da cui è stata dedotta l’imposta preventiva a un gioco in denaro oppure a una lotteria o un gioco di destrezza destinati a promuovere le vendite, il rimborso deve essere richiesto da tutti i partecipanti in funzione della loro quota di vincita; l’istanza deve essere corredata di un’attestazione firmata dal titolare dell’attestazione originale (art. 3 cpv. 2), nella quale devono figurare tutte le informazioni dell’attestazione originale e la quota della vincita che spetta all’istante. Se tutti i partecipanti sono assoggettati ad imposta nel medesimo Cantone, l’autorità cantonale competente può consentire, secondo gli oneri e alle condizioni da essa stabiliti, che il rimborso venga chiesto mediante istanza comune.[^84]
+<sup>2</sup> Se, con una partecipazione comune, più persone hanno realizzato una vincita da cui è stata dedotta l’imposta preventiva a un gioco in denaro oppure a una lotteria o un gioco di destrezza destinati a promuovere le vendite, il rimborso deve essere richiesto da tutti i partecipanti in funzione della loro quota di vincita; l’istanza deve essere corredata di un’attestazione firmata dal titolare dell’attestazione originale (art. 3 cpv. 2), nella quale devono figurare tutte le informazioni dell’attestazione originale e la quota della vincita che spetta all’istante. Se tutti i partecipanti sono assoggettati ad imposta nel medesimo Cantone, l’autorità cantonale competente può consentire, secondo gli oneri e alle condizioni da essa stabiliti, che il rimborso venga chiesto mediante istanza comune.[^90]
 
 <sup>3</sup> Se più persone avevano diritto ad una prestazione d’assicurazione da cui è stata dedotta l’imposta preventiva e se è stata rilasciata una sola attestazione quanto alla deduzione, il rimborso dell’imposta può essere chiesto soltanto da quella persona che presenta l’attestazione.
 
@@ -831,19 +831,19 @@ Se il reddito fruttato da un titolo che è oggetto di un’operazione a termine 
 
 ### III. Rimborso <br>per acconti
 
-#### 1. Condizioni e procedura<sup>[^85]</sup>
+#### 1. Condizioni e procedura<sup>[^91]</sup>
 
 ###### Art. 65
 
 <sup>1</sup> Se l’avente diritto rende plausibile che il suo diritto al rimborso calcolato per l’anno intiero è di almeno 4000 franchi, l’AFC gli concede, a richiesta, dei rimborsi per acconti.
 
-<sup>2</sup> …[^86]
+<sup>2</sup> …[^92]
 
 <sup>3</sup> Chiunque ha ottenuto dei rimborsi per acconti è tenuto, nei tre mesi successivi alla fine dell’anno di cui trattasi, a presentare un’istanza per l’ammontare totale dell’imposta preventiva menzionando gli acconti ricevuti.
 
 #### 2. Calcolo
 
-###### Art. 65a[^87]
+###### Art. 65a[^93]
 
 <sup>1</sup> I rimborsi per acconti vengono fatti alla fine di ciascuno dei tre primi trimestri e calcolati di principio in modo che corrispondano circa a un quarto dell’ammontare probabile da rimborsare per l’anno civile o per l’esercizio commerciale di cui trattasi.
 
@@ -870,7 +870,7 @@ L’AFC vigila che le prescrizioni federali siano applicate in modo uniforme ed 
 - c. prendere parte alla procedura dinanzi all’autorità di ricorso e a presentare le sue conclusioni;
 - d. chiedere la revisione di una procedura chiusa con decisioni passata in giudicato.
 
-<sup>3</sup> L’AFC ha facoltà di ricorrere davanti al Tribunale federale.[^88]
+<sup>3</sup> L’AFC ha facoltà di ricorrere davanti al Tribunale federale.[^94]
 
 #### 2. Autorità <br>cantonali
 
@@ -896,12 +896,12 @@ L’AFC vigila che le prescrizioni federali siano applicate in modo uniforme ed 
 
 Un’attestazione relativa alla deduzione dell’imposta (art. 3 cpv. 2) deve essere allegata spontaneamente all’istanza, se l’imposta di cui è chiesto il rimborso è stata dedotta:
 
-- a.[^89] da vincite a giochi in denaro o da vincite a lotterie e giochi di destrezza destinati a promuovere le vendite;
+- a.[^95] da vincite a giochi in denaro o da vincite a lotterie e giochi di destrezza destinati a promuovere le vendite;
 - b. dal reddito fruttato da investimenti operati da associazioni di risparmio o da casse di risparmio aziendali, se il rimborso deve essere chiesto dal depositante (art. 54 cpv. 2).
 
 #### 2. …
 
-###### Art. 69[^90]
+###### Art. 69[^96]
 
 # Titolo III. Disposizione finale
 
@@ -911,27 +911,27 @@ Un’attestazione relativa alla deduzione dell’imposta (art. 3 cpv. 2) deve es
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1967.
 
-<sup>2</sup> A partire da tale data sono abrogate le ordinanze del Dipartimento federale delle finanze e delle dogane concernenti l’imposta preventiva, n. 1*a* del 20 novembre 1944[^91], n. 2 del 30 giugno 1944[^92], n. 3, del 21 gennaio 1946[^93], n. 4*b* del 19 dicembre 1951[^94], e l’ordinanza del 31 agosto 1945[^95] per garantire i diritti fiscali in materia di assicurazioni.
+<sup>2</sup> A partire da tale data sono abrogate le ordinanze del Dipartimento federale delle finanze e delle dogane concernenti l’imposta preventiva, n. 1*a* del 20 novembre 1944[^97], n. 2 del 30 giugno 1944[^98], n. 3, del 21 gennaio 1946[^99], n. 4*b* del 19 dicembre 1951[^100], e l’ordinanza del 31 agosto 1945[^101] per garantire i diritti fiscali in materia di assicurazioni.
 
-# Disposizioni finali della modifica del 22 novembre 2000[^96]
+# Disposizioni finali della modifica del 22 novembre 2000[^102]
 
 <sup>1</sup> Le nuove disposizioni sono applicabili alle prestazioni imponibili che scadono dopo il 31 dicembre 2000. L’articolo 24*a* è applicabile ai casi in cui il termine secondo l’articolo 4*a* capoverso 2 LIP decorre dopo il 31 dicembre 2000.
 
 <sup>2</sup> L’abrogazione dell’articolo 14 capoverso 2 vale per le obbligazioni, le cartelle ipotecarie e le rendite fondiarie emesse in serie dopo il 31 dicembre 2000.
 
-# Disposizione transitoria della modifica del 15 ottobre 2008[^97]
+# Disposizione transitoria della modifica del 15 ottobre 2008[^103]
 
 La presente modifica è applicabile alle prestazioni imponibili che scadono dopo il 31 dicembre 2008.
 
-# Disposizione transitoria della modifica del 18 giugno 2010[^98]
+# Disposizione transitoria della modifica del 18 giugno 2010[^104]
 
 Le disposizioni modificate sono applicabili alle prestazioni imponibili che scadono dopo il 31 luglio 2010.
 
-# Disposizione transitoria della modifica del 3 febbraio 2021[^99]
+# Disposizione transitoria della modifica del 3 febbraio 2021[^105]
 
 La presente modifica è applicabile alle prestazioni imponibili che scadono a decorrere dal 1° gennaio 2022.
 
-# Disposizione transitoria della modifica del 4 maggio 2022[^100]
+# Disposizione transitoria della modifica del 4 maggio 2022[^106]
 
 Alle istanze pendenti al momento dell’entrata in vigore della modifica del 4 maggio 2022 è applicabile l’articolo 26*a* capoversi 1 e 3 del diritto anteriore.
 
@@ -942,96 +942,102 @@ Alle istanze pendenti al momento dell’entrata in vigore della modifica del 4 m
 [^5]: Introdotto dal n. II 46 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 [^6]: Nuova espr. giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Di detta mod. è tenuto conto in tutto il presente testo.
 [^7]: Nuova espr. giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Di detta mod. è tenuto conto in tutto il presente testo.
-[^8]: [RU 1957 527, 1975 2373 art. 19 cpv. 1 lett. b. RU 1986 154 art. 51 n. 3]. Ora: in conformità dell’O del 5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
-[^9]: Abrogato dall’all. 3 n. 14 dell’O del 3 feb. 1993 concernente l’organizzazione e la procedura delle commissioni federali di ricorso e di arbitrato, con effetto dal 1° gen. 1994 (RU 1993 879).
-[^10]: RS 221.411
-[^11]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^12]: Nuova espr. giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
-[^13]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2994). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^14]: Introdotto dal n. I 2 dell’O del 18 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 2963).
-[^15]: Nuovo testo giusta il n. I dell’O del 10 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 775).
-[^16]: Nuovo testo giusta il n. I dell’O del 10 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 775).
-[^17]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
-[^18]: Nuovo testo giusta il n. II dell’O del 15 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 791).
-[^19]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^8]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^9]: RS 611.01
+[^10]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^11]: Abrogato dall’all. 3 n. 14 dell’O del 3 feb. 1993 concernente l’organizzazione e la procedura delle commissioni federali di ricorso e di arbitrato, con effetto dal 1° gen. 1994 (RU 1993 879).
+[^12]: RS 221.411
+[^13]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^14]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^15]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2994). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^16]: Introdotto dal n. I 2 dell’O del 18 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 2963).
+[^17]: Nuovo testo giusta il n. I dell’O del 10 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 775).
+[^18]: Nuovo testo giusta il n. I dell’O del 10 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 775).
+[^19]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
 [^20]: Nuovo testo giusta il n. II dell’O del 15 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 791).
-[^21]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^22]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^21]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^22]: Nuovo testo giusta il n. II dell’O del 15 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 791).
 [^23]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^24]: Abrogato dal n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, con effetto dal 1° gen. 2023 (RU 2022 307).
-[^25]: RS 642.11
-[^26]: RS 642.14
-[^27]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^28]: Introdotto dal n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^29]: RS 220
-[^30]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^31]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^32]: Abrogati dal n. I 2 dell’O del 15 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5073).
-[^33]: Nuova espr. giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
-[^34]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^35]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^36]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^37]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^38]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^39]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^40]: Nuova espr. giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073). Di detta mod. è tenuto conto in tutto il presente testo.
-[^41]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^42]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^43]: Abrogato dal n. I 2 dell’O del 15 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5073).
+[^24]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^25]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^26]: Abrogato dal n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, con effetto dal 1° gen. 2023 (RU 2022 307).
+[^27]: RS 642.11
+[^28]: RS 642.14
+[^29]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^30]: Introdotto dal n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^31]: RS 220
+[^32]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^33]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^34]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^35]: Abrogati dal n. I 2 dell’O del 15 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5073).
+[^36]: Nuova espr. giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
+[^37]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^38]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^39]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^40]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^41]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^42]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^43]: Nuova espr. giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073). Di detta mod. è tenuto conto in tutto il presente testo.
 [^44]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^45]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^46]: Introdotto dal n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^47]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^48]: RS 951.31
+[^45]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^46]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^47]: Abrogato dal n. I 2 dell’O del 15 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5073).
+[^48]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
 [^49]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^50]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^51]: Nuovo testo giusta l’all. 1 n. 9 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
-[^52]: Nuova espr. giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073). Di detta mod. é tenuto conto in tutto il presente testo.
+[^50]: Introdotto dal n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^51]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^52]: RS 951.31
 [^53]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^54]: RS 952.0
-[^55]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^56]: RS 954.1
-[^57]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^58]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^59]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^60]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^61]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^62]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^63]: Introdotto dal n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^54]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^55]: Nuovo testo giusta l’all. 1 n. 9 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
+[^56]: Nuova espr. giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073). Di detta mod. é tenuto conto in tutto il presente testo.
+[^57]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^58]: RS 952.0
+[^59]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^60]: RS 954.1
+[^61]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^62]: Nuovo testo giusta l’all. 1 n. II 5 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^63]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
 [^64]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
 [^65]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^66]: Introdotto dal n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
-[^67]: Nuova espr. giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
-[^68]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^69]: Abrogati dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, con effetto dal 1° gen. 2019 (RU 2018 5155).
-[^70]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^71]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^72]: Abrogato dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, con effetto dal 1° gen. 2019 (RU 2018 5155).
-[^73]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^74]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^75]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^76]: Abrogato dal n. I dell’O del 3 feb. 2021, con effetto dal 1° gen 2022 (RU 2021 77).
-[^77]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
-[^78]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
-[^79]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^80]: RS 210
-[^81]: RS 952.0
-[^82]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° gen 2022 (RU 2021 77).
-[^83]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^84]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^85]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^86]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2994).
-[^87]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^88]: Nuovo testo giusta il n. II 46 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^66]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^67]: Introdotto dal n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^68]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^69]: Nuovo testo giusta il n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^70]: Introdotto dal n. I 2 dell’O del 15 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5073).
+[^71]: Nuova espr. giusta il n. I 1 dell’O del 4 mag. 2022 sulla procedura di notifica all’interno di un gruppo ai fini dell’imposta preventiva, in vigore dal 1° gen. 2023 (RU 2022 307).
+[^72]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^73]: Abrogati dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, con effetto dal 1° gen. 2019 (RU 2018 5155).
+[^74]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^75]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^76]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^77]: Abrogato dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, con effetto dal 1° gen. 2019 (RU 2018 5155).
+[^78]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^79]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^80]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^81]: Abrogato dal n. I dell’O del 3 feb. 2021, con effetto dal 1° gen 2022 (RU 2021 77).
+[^82]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
+[^83]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
+[^84]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^85]: RS 210
+[^86]: RS 952.0
+[^87]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^88]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° gen 2022 (RU 2021 77).
 [^89]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^90]: Abrogato dall’all. n. II 4 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
-[^91]: [CS 6 346]
-[^92]: [CS 6 349]
-[^93]: [CS 6 351]
-[^94]: [RU 1951 1314]
-[^95]: [CS 6 356]
-[^96]: RU 2000 2994
-[^97]: RU 2008 5073
-[^98]: RU 2010 2963
-[^99]: RU 2021 77
-[^100]: RU 2022 307
+[^90]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^91]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^92]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2994).
+[^93]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^94]: Nuovo testo giusta il n. II 46 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^95]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^96]: Abrogato dall’all. n. II 4 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
+[^97]: [CS 6 346]
+[^98]: [CS 6 349]
+[^99]: [CS 6 351]
+[^100]: [RU 1951 1314]
+[^101]: [CS 6 356]
+[^102]: RU 2000 2994
+[^103]: RU 2008 5073
+[^104]: RU 2010 2963
+[^105]: RU 2021 77
+[^106]: RU 2022 307

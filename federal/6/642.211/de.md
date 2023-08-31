@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Verordnung vom 19. Dezember 1966 über die Verrechnungssteuer (Verrechnungssteuerverordnung, VStV)"
 short: "VStV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20230101-de-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Verrechnungssteuer
 
 (Verrechnungssteuerverordnung, VStV)<sup>[^1]</sup>
 
-vom 19. Dezember 1966 (Stand am 1. Januar 2023)
+vom 19. Dezember 1966 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -94,7 +94,7 @@ Verlangt der Empfänger der steuerbaren Leistung eine besondere Bescheinigung (A
 
 <sup>1</sup> Die ESTV kann Auskünfte schriftlich oder mündlich einholen und den Steuerpflichtigen zur Einvernahme laden.
 
-<sup>2</sup> Wo es angezeigt erscheint, sind die Auskünfte in Gegenwart des Einvernommenen zu protokollieren; das Protokoll ist von diesem und vom einvernehmenden Beamten und vom allenfalls beigezogenen Protokollführer zu unterzeichnen.
+<sup>2</sup> Wo es angezeigt erscheint, sind die Auskünfte in Gegenwart der einvernommenen Person zu protokollieren; das Protokoll ist von dieser und der einvernehmenden Person sowie allenfalls von der beigezogenen protokollführenden Person zu unterzeichnen.[^8]
 
 <sup>3</sup> Vor jeder Einvernahme nach Absatz 2 ist der Einzuvernehmende zur Wahrheit zu ermahnen und auf die Folgen unrichtiger Auskünfte (Art. 62 Abs. 1 Bst. *d* VStG) hinzuweisen.
 
@@ -122,7 +122,7 @@ Verlangt der Empfänger der steuerbaren Leistung eine besondere Bescheinigung (A
 
 ###### Art. 9
 
-<sup>1</sup> Sind am Grundkapital einer Aktiengesellschaft oder am Stammkapital einer Gesellschaft mit beschränkter Haftung zu mehr als 80 Prozent (direkt oder indirekt) Personen mit Wohnsitz im Ausland beteiligt, und befinden sich die Aktiven der Gesellschaft zur Hauptsache im Ausland oder bestehen sie überwiegend aus Forderungen oder anderen Rechten gegenüber Ausländern, und schüttet die Gesellschaft nicht alljährlich einen angemessenen Teil des Reinertrages als Dividende oder Gewinnanteil an die Inhaber der Aktien, Stammanteile oder Genuss- scheine aus, so kann die ESTV wegen Gefährdung des Steuerbezuges eine Sicherstellung verfügen (Art. 47 Abs. 1 Bst. *a* VStG).[^8]
+<sup>1</sup> Sind am Grundkapital einer Aktiengesellschaft oder am Stammkapital einer Gesellschaft mit beschränkter Haftung zu mehr als 80 Prozent (direkt oder indirekt) Personen mit Wohnsitz im Ausland beteiligt, und befinden sich die Aktiven der Gesellschaft zur Hauptsache im Ausland oder bestehen sie überwiegend aus Forderungen oder anderen Rechten gegenüber Ausländern, und schüttet die Gesellschaft nicht alljährlich einen angemessenen Teil des Reinertrages als Dividende oder Gewinnanteil an die Inhaber der Aktien, Stammanteile oder Genuss- scheine aus, so kann die ESTV wegen Gefährdung des Steuerbezuges eine Sicherstellung verfügen (Art. 47 Abs. 1 Bst. *a* VStG).[^9]
 
 <sup>2</sup> Der sicherzustellende Betrag hat der Steuer zu entsprechen, die bei einer Liquidation der Gesellschaft zu entrichten wäre, und wird nötigenfalls alljährlich aufgrund der Jahresrechnung neu festgesetzt.
 
@@ -130,11 +130,11 @@ Verlangt der Empfänger der steuerbaren Leistung eine besondere Bescheinigung (A
 
 ###### Art. 10
 
-<sup>1</sup> Die nach Artikel 47 VStG verfügte Sicherstellung ist gemäss der Verordnung vom 21. Juni 1957[^9] über Sicherstellungen zugunsten der Eidgenossenschaft durch Realkaution, Bürgschaften, Garantien oder Kautionsversicherung zu leisten.
+<sup>1</sup> Die nach Artikel 47 VStG verfügte Sicherstellung ist gemäss Artikel 49 der Finanzhaushaltverordnung vom 5. April 2006[^10] zu leisten.[^11]
 
 <sup>2</sup> Eine geleistete Sicherheit ist freizugeben, sobald die sichergestellten Steuern, Zinsen und Kosten bezahlt sind oder der Grund der Sicherstellung dahingefallen ist.
 
-<sup>3</sup> …[^10]
+<sup>3</sup> …[^12]
 
 #### 3. Löschung im Handelsregister
 
@@ -142,21 +142,21 @@ Verlangt der Empfänger der steuerbaren Leistung eine besondere Bescheinigung (A
 
 <sup>1</sup> Eine Aktiengesellschaft, Gesellschaft mit beschränkter Haftung oder Genossenschaft darf im Handelsregister erst dann gelöscht werden, wenn die ESTV dem kantonalen Handelsregisteramt angezeigt hat, dass die geschuldeten Verrechnungssteuern bezahlt sind.
 
-<sup>2</sup> Auf die Löschung einer anderen Rechtseinheit im Sinne von Artikel 2 Buchstabe a der Handelsregisterverordnung vom 17. Oktober 2007[^11] findet Absatz 1 Anwendung, wenn die ESTV dem kantonalen Handelsregisteramt mitgeteilt hat, dass die Rechtseinheit aufgrund des VStG steuerpflichtig geworden ist.[^12]
+<sup>2</sup> Auf die Löschung einer anderen Rechtseinheit im Sinne von Artikel 2 Buchstabe a der Handelsregisterverordnung vom 17. Oktober 2007[^13] findet Absatz 1 Anwendung, wenn die ESTV dem kantonalen Handelsregisteramt mitgeteilt hat, dass die Rechtseinheit aufgrund des VStG steuerpflichtig geworden ist.[^14]
 
-### V. Rückerstattung der nicht geschuldeten Steuer
+### V. Rückvergütung der nicht geschuldeten Steuer
 
-###### Art. 12
+###### Art. 12[^15]
 
-<sup>1</sup> Bezahlte Steuern und Zinsen, die nicht durch Entscheid der ESTV festgesetzt worden sind, werden zurückerstattet, sobald feststeht, dass sie nicht geschuldet waren.
+<sup>1</sup> Bezahlte Steuern und Zinsen, die nicht durch Entscheid der ESTV festgesetzt worden sind, werden zurückvergütet, sobald feststeht, dass sie nicht geschuldet waren.
 
-<sup>2</sup> Ist eine nicht geschuldete Steuer schon überwälzt worden, (Art. 14 Abs. 1 VStG), so wird die Rückerstattung nur gewährt, wenn feststeht, dass der von der Überwälzung Betroffene die Rückerstattung nicht im ordentlichen Rückerstattungsverfahren erlangt hat und dass er in den Genuss der Rückerstattung gemäss Absatz 1 gebracht wird.
+<sup>2</sup> Ist eine nicht geschuldete Steuer schon überwälzt worden (Art. 14 Abs. 1 VStG), so wird die Rückvergütung nur gewährt, wenn feststeht, dass die von der Überwälzung betroffene Person die Rückerstattung nicht im ordentlichen Rückerstattungsverfahren (Art. 21–33 VStG) erlangt hat und dass sie in den Genuss der Rückvergütung gemäss Absatz 1 gebracht wird.
 
-<sup>3</sup> Die Rückerstattung ist insoweit ausgeschlossen, als nach dem Sachverhalt, den der Rückfordernde geltend macht, eine andere, wenn auch inzwischen verjährte Bundessteuer geschuldet war.
+<sup>3</sup> Die Rückvergütung ist insoweit ausgeschlossen, als nach dem Sachverhalt, den die rückfordernde Person geltend macht, eine andere, wenn auch inzwischen verjährte Bundessteuer geschuldet war.
 
-<sup>4</sup> Der Rückerstattungsanspruch verjährt fünf Jahre nach Ablauf des Kalenderjahres, in dem die Zahlung geleistet worden ist.
+<sup>4</sup> Der Rückvergütungsanspruch verjährt fünf Jahre nach Ablauf des Kalenderjahres, in dem die Zahlung geleistet worden ist.
 
-<sup>5</sup> Die Vorschriften des VStG und dieser Verordnung über die Steuererhebung finden sinngemässe Anwendung; kommt der Gesuchsteller seinen Auskunftspflichten nicht nach, und kann der Anspruch ohne die von der ESTV verlangten Auskünfte nicht abgeklärt werden, so wird das Gesuch abgewiesen.
+<sup>5</sup> Die Vorschriften des VStG und dieser Verordnung über die Steuererhebung finden sinngemässe Anwendung; kommt die gesuchstellende Person ihren Auskunftspflichten nicht nach und kann der Anspruch ohne die von der ESTV verlangten Auskünfte nicht abgeklärt werden, so wird das Gesuch abgewiesen.
 
 ### VI. Verrechnung
 
@@ -176,22 +176,22 @@ Die ESTV kann eine gefährdete fällige Steuerforderung mit der Verrechnungssteu
 
 <sup>1</sup> Steuerbarer Ertrag von Obligationen, Serienschuldbriefen, Seriengülten und Schuldbuchguthaben sowie von Kundenguthaben ist jede auf dem Schuldverhältnis beruhende geldwerte Leistung an den Gläubiger, die sich nicht als Rückzahlung der Kapitalschuld darstellt.
 
-<sup>2</sup> …[^13]
+<sup>2</sup> …[^16]
 
 ##### 1a. Guthaben <br>im Konzern
 
-###### Art. 14a[^14]
+###### Art. 14a[^17]
 
 <sup>1</sup> Zwischen Konzerngesellschaften bestehende Guthaben gelten weder als Obligationen nach Artikel 4 Absatz 1 Buchstabe a noch als Kundenguthaben nach Artikel 4 Absatz 1 Buchstabe d VStG; dies gilt unabhängig von ihrer Laufzeit, ihrer Währung und ihrem Zinssatz.
 
-<sup>2</sup> Als Konzerngesellschaften gelten Gesellschaften, deren Jahresrechnungen nach anerkannten Standards zur Rechnungslegung in der Konzernrechnung voll- oder teilkonsolidiert werden.[^15]
+<sup>2</sup> Als Konzerngesellschaften gelten Gesellschaften, deren Jahresrechnungen nach anerkannten Standards zur Rechnungslegung in der Konzernrechnung voll- oder teilkonsolidiert werden.[^18]
 
 <sup>3</sup>
 
 Absatz 1 ist nicht anwendbar, wenn:
 
 - a. eine inländische Konzerngesellschaft eine Obligation einer ausländischen Konzerngesellschaft garantiert; und
-- b. die von der ausländischen Konzerngesellschaft an die inländische Konzerngesellschaft weitergeleiteten Mittel per Bilanzstichtag den Umfang des Eigenkapitals der ausländischen Konzerngesellschaft übersteigen.[^16]
+- b. die von der ausländischen Konzerngesellschaft an die inländische Konzerngesellschaft weitergeleiteten Mittel per Bilanzstichtag den Umfang des Eigenkapitals der ausländischen Konzerngesellschaft übersteigen.[^19]
 
 ##### 2. Begriff der Obligationen und Serientitel
 
@@ -206,7 +206,7 @@ Absatz 1 ist nicht anwendbar, wenn:
 
 ##### 3. Kunden <br>guthaben
 
-###### Art. 16[^17]
+###### Art. 16[^20]
 
 Die Freigrenze nach Artikel 5 Absatz 1 Buchstabe c VStG gilt für Zinsbeträge, die für das Kundenguthaben einmal pro Kalenderjahr vergütet werden.
 
@@ -214,7 +214,7 @@ Die Freigrenze nach Artikel 5 Absatz 1 Buchstabe c VStG gilt für Zinsbeträge, 
 
 ###### Art. 17
 
-<sup>1</sup> Der Inländer (Art. 9 Abs. 1 VStG), der Obligationen, Serienschuldbriefe oder Seriengülten ausgibt, sich öffentlich zur Annahme verzinslicher Gelder empfiehlt oder fortgesetzt Gelder gegen Zins entgegennimmt, hat sich, bevor er mit seinem Vorhaben beginnt, unaufgefordert bei der ESTV anzumelden.[^18]
+<sup>1</sup> Der Inländer (Art. 9 Abs. 1 VStG), der Obligationen, Serienschuldbriefe oder Seriengülten ausgibt, sich öffentlich zur Annahme verzinslicher Gelder empfiehlt oder fortgesetzt Gelder gegen Zins entgegennimmt, hat sich, bevor er mit seinem Vorhaben beginnt, unaufgefordert bei der ESTV anzumelden.[^21]
 
 <sup>2</sup> In der Anmeldung sind anzugeben: der Name (die Firma) und der Sitz des Unternehmens sowie aller inländischen Zweigniederlassungen, auf welche die Voraussetzungen von Absatz 1 zutreffen, oder, wenn es sich um eine juristische Person oder um eine Handelsgesellschaft ohne juristische Persönlichkeit mit statutarischem Sitz im Ausland handelt, die Firma und der Sitz der Hauptniederlassung und die Adresse der inländischen Leitung; die Art der Tätigkeit und das Datum ihrer Aufnahme; das Rechnungsjahr und die Zinstermine. Mit der Anmeldung sind die für die Überprüfung der Steuerpflicht erforderlichen Belege (Emissionsprospekt, Reglement für die Sparhefte oder Einlagen u.dgl.) einzureichen.
 
@@ -239,21 +239,21 @@ Die Steuer auf dem Ertrag von Anleihensobligationen, der ihnen von der ESTV für
 <sup>2</sup> Um unverhältnismässige Umtriebe zu vermeiden, kann die ESTV eine von Absatz 1 abweichende Art der Steuerabrechnung gestatten oder anordnen; sie kann insbesondere zulassen,
 
 - a. dass die in den ersten drei Geschäftsvierteljahren fällig gewordenen Steuern annäherungsweise ermittelt werden und über die im ganzen Geschäftsjahr fällig gewordenen Steuern erst nach Ablauf des letzten Geschäftsvierteljahres genau abgerechnet wird;
-- b.[^19] dass in Fällen, wo der Gesamtwert der Obligationen und Kundenguthaben im Sinne von Absatz 1 nicht mehr als 1 000 000 Franken beträgt, über die auf ihren Erträgen fällig gewordenen Steuern nur einmal jährlich abgerechnet wird.
+- b.[^22] dass in Fällen, wo der Gesamtwert der Obligationen und Kundenguthaben im Sinne von Absatz 1 nicht mehr als 1 000 000 Franken beträgt, über die auf ihren Erträgen fällig gewordenen Steuern nur einmal jährlich abgerechnet wird.
 
-<sup>3</sup> Der Steuerpflichtige hat in seinen Geschäftsbüchern gesondert die folgenden Bestände mit den entsprechenden Erträgen auszuweisen: Kassenobligationen (mit Einschluss der ihnen für die Steuerabrechnung gleichgestellten Obligationen, Serienschuldbriefe und Seriengülten); wechselähnliche Schuldverschreibungen und andere Diskontopapiere sowie Kundenguthaben, unterteilt in Guthaben, deren Zinsen von der Steuer ausgenommen sind (Art. 5 Abs. 1 Bst. c VStG) und in Guthaben, deren Zinsen der Steuer unterliegen.[^20]
+<sup>3</sup> Der Steuerpflichtige hat in seinen Geschäftsbüchern gesondert die folgenden Bestände mit den entsprechenden Erträgen auszuweisen: Kassenobligationen (mit Einschluss der ihnen für die Steuerabrechnung gleichgestellten Obligationen, Serienschuldbriefe und Seriengülten); wechselähnliche Schuldverschreibungen und andere Diskontopapiere sowie Kundenguthaben, unterteilt in Guthaben, deren Zinsen von der Steuer ausgenommen sind (Art. 5 Abs. 1 Bst. c VStG) und in Guthaben, deren Zinsen der Steuer unterliegen.[^23]
 
-### B. Steuer auf dem Ertrag von Aktien, Stammanteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen, Beteiligungsscheinen von Genossenschaftsbanken und Genussscheinen[^21]
+### B. Steuer auf dem Ertrag von Aktien, Stammanteilen an Gesellschaften mit beschränkter Haftung, Genossenschaftsanteilen, Beteiligungsscheinen von Genossenschaftsbanken und Genussscheinen[^24]
 
 #### I. Gegenstand der Steuer
 
 ###### Art. 20
 
-<sup>1</sup> Steuerbarer Ertrag von Aktien, Stammanteilen an Gesellschaften mit beschränkter Haftung und Genossenschaftsanteilen ist jede geldwerte Leistung der Gesellschaft oder Genossenschaft an die Inhaber gesellschaftlicher Beteiligungsrechte oder an ihnen nahestehende Dritte, die sich nicht als Rückzahlung der im Zeitpunkt der Leistung bestehenden Anteile am einbezahlten Grund- oder Stammkapital darstellt (Dividenden, Boni, Gratisaktien, Gratis-Partizipationsscheine, Liquidationsüberschüsse und dergleichen).[^22]
+<sup>1</sup> Steuerbarer Ertrag von Aktien, Stammanteilen an Gesellschaften mit beschränkter Haftung und Genossenschaftsanteilen ist jede geldwerte Leistung der Gesellschaft oder Genossenschaft an die Inhaber gesellschaftlicher Beteiligungsrechte oder an ihnen nahestehende Dritte, die sich nicht als Rückzahlung der im Zeitpunkt der Leistung bestehenden Anteile am einbezahlten Grund- oder Stammkapital darstellt (Dividenden, Boni, Gratisaktien, Gratis-Partizipationsscheine, Liquidationsüberschüsse und dergleichen).[^25]
 
-<sup>2</sup> Steuerbarer Ertrag von Partizipations-, Genuss- und Beteiligungsscheinen ist jede geldwerte Leistung an den Inhaber des Partizipations-, Genuss- oder Beteiligungsscheins; die Rückzahlung des Nennwertes von unentgeltlich ausgegebenen Partizipationsscheinen oder Beteiligungsscheinen bildet nicht Bestandteil des steuerbaren Ertrags, wenn die Gesellschaft oder die Genossenschaftsbank nachweist, dass sie die Verrechnungssteuer auf dem Nennwert bei der Ausgabe der Titel entrichtet hat.[^23]
+<sup>2</sup> Steuerbarer Ertrag von Partizipations-, Genuss- und Beteiligungsscheinen ist jede geldwerte Leistung an den Inhaber des Partizipations-, Genuss- oder Beteiligungsscheins; die Rückzahlung des Nennwertes von unentgeltlich ausgegebenen Partizipationsscheinen oder Beteiligungsscheinen bildet nicht Bestandteil des steuerbaren Ertrags, wenn die Gesellschaft oder die Genossenschaftsbank nachweist, dass sie die Verrechnungssteuer auf dem Nennwert bei der Ausgabe der Titel entrichtet hat.[^26]
 
-<sup>3</sup> …[^24]
+<sup>3</sup> …[^27]
 
 #### II. Steuerabrechnung
 
@@ -270,10 +270,10 @@ Jede inländische Aktiengesellschaft oder Gesellschaft mit beschränkter Haftung
 - a. die Bilanzsumme mehr als fünf Millionen Franken beträgt;
 - b. mit der beschlossenen Gewinnverteilung eine steuerbare Leistung vorliegt;
 - c. im Geschäftsjahr eine steuerbare Leistung vorgelegen ist;
-- d. die Gesellschaft aufgrund von Artikel 69 des Bundesgesetzes vom 14. Dezember 1990[^25] über die direkte Bundessteuer oder Artikel 28 des Bundesgesetzes vom 14. Dezember 1990[^26] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden veranlagt wird; oder
-- e. die Gesellschaft ein Doppelbesteuerungsabkommen zwischen der Schweiz und einem anderen Staat in Anspruch genommen hat.[^27]
+- d. die Gesellschaft aufgrund von Artikel 69 des Bundesgesetzes vom 14. Dezember 1990[^28] über die direkte Bundessteuer oder Artikel 28 des Bundesgesetzes vom 14. Dezember 1990[^29] über die Harmonisierung der direkten Steuern der Kantone und Gemeinden veranlagt wird; oder
+- e. die Gesellschaft ein Doppelbesteuerungsabkommen zwischen der Schweiz und einem anderen Staat in Anspruch genommen hat.[^30]
 
-<sup>1bis</sup> In den übrigen Fällen sind die Unterlagen auf Verlangen der ESTV einzureichen.[^28]
+<sup>1bis</sup> In den übrigen Fällen sind die Unterlagen auf Verlangen der ESTV einzureichen.[^31]
 
 <sup>2</sup> Die Steuer auf Erträgen, die nicht mit Genehmigung der Jahresrechnung fällig oder die nicht aufgrund der Jahresrechnung ausgerichtet werden (Interimsdividenden, Bauzinsen, Gratisaktien, Liquidationsüberschüsse, Ablösung von Genussscheinen, geldwerte Leistungen anderer Art) ist aufgrund der Abrechnung nach amtlichem Formular innert 30 Tagen nach der Fälligkeit des Ertrages unaufgefordert der ESTV zu entrichten.
 
@@ -285,7 +285,7 @@ Jede inländische Aktiengesellschaft oder Gesellschaft mit beschränkter Haftung
 
 ###### Art. 22
 
-<sup>1</sup> Wird eine Aktiengesellschaft oder Gesellschaft mit beschränkter Haf- tung aufgelöst (Art. 736 und 820 des Obligationenrechts[^29]), so hat sie das unverzüglich der ESTV mitzuteilen.
+<sup>1</sup> Wird eine Aktiengesellschaft oder Gesellschaft mit beschränkter Haftung aufgelöst (Art. 736 und 821 des Obligationenrechts[^32]), so hat sie das unverzüglich der ESTV mitzuteilen.[^33]
 
 <sup>2</sup> Die aufgelöste Gesellschaft hat der ESTV eine unterzeichnete Abschrift der von den Liquidatoren aufgestellten Bilanz einzureichen und nach ihrer Anordnung regelmässig über den Stand der Liquidation und über die Verwendung der Aktiven Auskunft zu erteilen; nach Beendigung der Liquidation ist der ESTV eine unterzeichnete Abschrift der Liquidationsrechnung mit einer Aufstellung über die Verteilung des Liquidationsüberschusses einzureichen.
 
@@ -299,11 +299,11 @@ Jede inländische Aktiengesellschaft oder Gesellschaft mit beschränkter Haftung
 
 ###### Art. 23
 
-<sup>1</sup> Jede inländische Genossenschaft, deren Statuten Geldleistungen der Genossenschafter oder die Schaffung eines Genossenschaftskapitals durch Genossenschaftsanteile und jede Genossenschaftsbank, deren Statuten die Schaffung eines Beteiligungskapitals durch Beteiligungsscheine vorsehen, haben sich nach ihrer Eintragung in das Handelsregister oder nach Aufnahme entsprechender Bestimmungen in ihre Statuten unverzüglich und unaufgefordert bei der ESTV anzumelden; der Anmeldung ist ein unterzeichnetes Exemplar der Statuten beizulegen.[^30]
+<sup>1</sup> Jede inländische Genossenschaft, deren Statuten Geldleistungen der Genossenschafter oder die Schaffung eines Genossenschaftskapitals durch Genossenschaftsanteile und jede Genossenschaftsbank, deren Statuten die Schaffung eines Beteiligungskapitals durch Beteiligungsscheine vorsehen, haben sich nach ihrer Eintragung in das Handelsregister oder nach Aufnahme entsprechender Bestimmungen in ihre Statuten unverzüglich und unaufgefordert bei der ESTV anzumelden; der Anmeldung ist ein unterzeichnetes Exemplar der Statuten beizulegen.[^34]
 
-<sup>2</sup> Für die Steuerabrechnung, die Einreichung der Jahresrechnung und die Auflösung der Genossenschaft finden die Artikel 21 und 22 sinngemäss Anwendung.[^31]
+<sup>2</sup> Für die Steuerabrechnung, die Einreichung der Jahresrechnung und die Auflösung der Genossenschaft finden die Artikel 21 und 22 sinngemäss Anwendung.[^35]
 
-<sup>3–5</sup> …[^32]
+<sup>3–5</sup> …[^36]
 
 #### III. Meldung statt Steuerentrichtung
 
@@ -311,7 +311,9 @@ Jede inländische Aktiengesellschaft oder Gesellschaft mit beschränkter Haftung
 
 ###### Art. 24
 
-<sup>1</sup> Der Gesellschaft oder Genossenschaft kann auf Gesuch hin gestattet werden, ihre Steuerpflicht durch Meldung der steuerbaren Leistung zu erfüllen (Art. 20 VStG),
+<sup>1</sup>
+
+Der Gesellschaft oder Genossenschaft kann auf Gesuch hin gestattet werden, ihre Steuerpflicht durch Meldung der steuerbaren Leistung zu erfüllen (Art. 20 VStG):
 
 - a. wenn die anlässlich einer amtlichen Kontrolle oder Buchprüfung geltend gemachte Steuer eine Leistung betrifft, die in einem Vorjahre fällig geworden ist;
 - b. bei der Ausgabe oder Nennwerterhöhung von Aktien, Gesellschafts- oder Genossenschaftsanteilen zulasten der Reserven der Gesellschaft oder Genossenschaft (Gratisaktien u. dgl.);
@@ -322,7 +324,7 @@ Jede inländische Aktiengesellschaft oder Gesellschaft mit beschränkter Haftung
 
 ##### 2. Meldung <br>beim Rückkauf eigener Beteiligungsrechte
 
-###### Art. 24a[^33]
+###### Art. 24a[^37]
 
 Der Gesellschaft oder Genossenschaft kann auf Gesuch hin gestattet werden, ihre Steuerpflicht durch Meldung der steuerbaren Leistung zu erfüllen, wenn:
 
@@ -331,7 +333,7 @@ Der Gesellschaft oder Genossenschaft kann auf Gesuch hin gestattet werden, ihre 
 - c. der Verkäufer zum Zeitpunkt des Verkaufs im Inland unbeschränkt steuerpflichtig war; und
 - d. der Verkauf vom Verkäufer ordnungsgemäss verbucht worden ist.
 
-##### 3. Gesuch; <br>Bewilligung<sup>[^34]</sup>
+##### 3. Gesuch; <br>Bewilligung<sup>[^38]</sup>
 
 ###### Art. 25
 
@@ -346,7 +348,7 @@ Das Gesuch ist der ESTV schriftlich einzureichen; im Gesuch sind anzugeben:
 
 <sup>3</sup> Die Bewilligung entbindet die Gesellschaft oder Genossenschaft nicht von der Pflicht, sich vor der Meldung zu vergewissern, ob der Leistungsempfänger auch noch bei Fälligkeit der Leistung im Inland Wohnsitz oder dauernden Aufenthalt hatte.
 
-##### 4. Meldung; nachträgliche Einforderung <br>der Steuer<sup>[^35]</sup>
+##### 4. Meldung; nachträgliche Einforderung <br>der Steuer<sup>[^39]</sup>
 
 ###### Art. 26
 
@@ -360,13 +362,13 @@ Das Gesuch ist der ESTV schriftlich einzureichen; im Gesuch sind anzugeben:
 
 ##### 5. Meldung <br>statt Steuerentrichtung für Di- videnden im Konzernverhältnis
 
-###### Art. 26a[^36]
+###### Art. 26a[^40]
 
-<sup>1</sup> Ist eine juristische Person, eine kollektive Kapitalanlage oder ein Gemeinwesen nach Artikel 24 Absatz 1 VStG unmittelbar zu mindestens 10 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft beteiligt, so kann sie diese mittels eines amtlichen Formulars anweisen, ihr die Dividende ohne Abzug der Verrechnungssteuer auszurichten.[^37]
+<sup>1</sup> Ist eine juristische Person, eine kollektive Kapitalanlage oder ein Gemeinwesen nach Artikel 24 Absatz 1 VStG unmittelbar zu mindestens 10 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft beteiligt, so kann sie diese mittels eines amtlichen Formulars anweisen, ihr die Dividende ohne Abzug der Verrechnungssteuer auszurichten.[^41]
 
 <sup>2</sup> Die steuerpflichtige Gesellschaft ihrerseits vervollständigt das Gesuch und reicht dieses der ESTV innert 30 Tagen nach Fälligkeit der Dividende zusammen mit dem amtlichen Formular zur Jahresrechnung unaufgefordert ein. Artikel 21 findet Anwendung.
 
-<sup>3</sup> Das Meldeverfahren ist nur zulässig, wenn feststeht, dass die juristische Person, die kollektive Kapitalanlage oder das Gemeinwesen, worauf die Steuer zu überwälzen wäre, nach VStG oder dieser Verordnung Anspruch auf Rückerstattung dieser Steuer hätte.[^38]
+<sup>3</sup> Das Meldeverfahren ist nur zulässig, wenn feststeht, dass die juristische Person, die kollektive Kapitalanlage oder das Gemeinwesen, worauf die Steuer zu überwälzen wäre, nach VStG oder dieser Verordnung Anspruch auf Rückerstattung dieser Steuer hätte.[^42]
 
 <sup>4</sup> Ergibt die Nachprüfung durch die ESTV, dass vom Meldeverfahren zu Unrecht Gebrauch gemacht wurde, ist die Verrechnungssteuer nachzuerheben; wird die Steuerforderung bestritten, so trifft die ESTV einen entsprechenden Entscheid. Vorbehalten bleibt die Einleitung eines Strafverfahrens.
 
@@ -378,19 +380,19 @@ Das Gesuch ist der ESTV schriftlich einzureichen; im Gesuch sind anzugeben:
 
 <sup>2</sup> Die ESTV kann vom Gesuchsteller über alle Tatsachen, die für den Erlass von Bedeutung sein können, die erforderlichen Auskünfte und Belege verlangen; kommt der Gesuchsteller seinen Auskunftspflichten nicht nach, so wird das Gesuch abgewiesen.
 
-### C. Steuer auf dem Ertrag von Anteilen an kollektiven Kapitalanlagen[^39]
+### C. Steuer auf dem Ertrag von Anteilen an kollektiven Kapitalanlagen[^43]
 
 #### I. Gegenstand <br>der Steuer
 
 ##### 1. Steuerbarer Ertrag
 
-###### Art. 28[^40]
+###### Art. 28[^44]
 
-<sup>1</sup> Steuerbarer Ertrag von Anteilen an einer kollektiven Kapitalanlage ist jede auf dem Anteil beruhende geldwerte Leistung an den Anteilsinhaber, die nicht über einen ausschliesslich der Ausschüttung von Kapitalgewinnen, von Erträgen aus direktem Grundbesitz oder der Rückzahlung der Kapitaleinzahlungen dienenden Coupon ausgerichtet wird (Art. 5 Abs. 1 Bst. b VStG).
+<sup>1</sup> Steuerbarer Ertrag von Anteilen an einer kollektiven Kapitalanlage ist jede auf dem Anteil beruhende geldwerte Leistung an die Anteilsinhaberin oder den Anteilsinhaber, die nicht über einen ausschliesslich der Ausschüttung von Kapitalgewinnen, von Erträgen aus direktem Grundbesitz oder der Rückzahlung der Kapitaleinzahlungen dienenden Coupon ausgerichtet wird (Art. 5 Abs. 1 Bst. b VStG).[^45]
 
 <sup>2</sup> Bei der Rückzahlung von Anteilen wird die Steuer nur erhoben, wenn die Rückzahlung infolge Auflösung oder Liquidation der kollektiven Kapitalanlage erfolgt.
 
-<sup>3</sup> Sind Anteilscheine ohne Coupons ausgegeben worden, wird die Leistung gegen Rückgabe des Anteilscheins erbracht oder bestehen keine Anteilscheine, so bleiben die ausgerichteten Kapitalgewinne, Kapitalauszahlungen und Erträge aus direktem Grundbesitz von der Steuer ausgenommen, wenn sie in der Abrechnung für den Anteilsinhaber gesondert ausgewiesen werden.
+<sup>3</sup> Sind Anteilscheine ohne Coupons ausgegeben worden oder wird die Leistung gegen Rückgabe des Anteilscheins erbracht, so bleiben die ausgerichteten Kapitalgewinne, Kapitalauszahlungen und Erträge aus direktem Grundbesitz von der Steuer ausgenommen, wenn sie in der Abrechnung für die Anteilsinhaberin oder den Anteilsinhaber gesondert ausgewiesen werden.[^46]
 
 ##### 2. Verlegung von Verlusten und Kosten
 
@@ -398,11 +400,11 @@ Das Gesuch ist der ESTV schriftlich einzureichen; im Gesuch sind anzugeben:
 
 Die in einer kollektiven Kapitalanlage eingetretenen Verluste sowie die mit Kapitalgewinnen zusammenhängenden Kosten (Gewinnungskosten, Ausschüttungskommissionen usw.) sind zulasten der erzielten Kapitalgewinne und des Kapitals zu verbuchen.
 
-##### 3. Fondsleitung und Depotbank<sup>[^41]</sup>
+##### 3. Fondsleitung und Depotbank<sup>[^47]</sup>
 
 ###### Art. 30
 
-<sup>1</sup> …[^42]
+<sup>1</sup> …[^48]
 
 <sup>2</sup> Wo von Fondsleitung oder Depotbank die Rede ist, gelten die Vorschriften sinngemäss für alle Personen, welche diese Funktionen ausüben.
 
@@ -410,9 +412,9 @@ Die in einer kollektiven Kapitalanlage eingetretenen Verluste sowie die mit Kapi
 
 ###### Art. 31
 
-<sup>1</sup> Der nach Artikel 10 Absatz 2 VStG steuerpflichtige Inländer hat sich, bevor mit der Ausgabe von Anteilen begonnen wird, unaufgefordert bei der ESTV anzumelden.[^43]
+<sup>1</sup> Der nach Artikel 10 Absatz 2 VStG steuerpflichtige Inländer hat sich, bevor mit der Ausgabe von Anteilen begonnen wird, unaufgefordert bei der ESTV anzumelden.[^49]
 
-<sup>2</sup> In der Anmeldung sind anzugeben: der Name (die Firma) und der Sitz der Fondsleitung und der Depotbank sowie, wenn sich Fondsleitung und Depotbank im Ausland befinden, des Inländers, der sich mit ihnen zur Ausgabe der Anteilscheine verbunden hat, und aller inländischen Zahlstellen (Art. 10 Abs. 2 VStG); der Name des Anlagefonds; das Datum, von dem an Anteile ausgegeben werden; das Rechnungsjahr und die Dauer des Anlagefonds.[^44]
+<sup>2</sup> In der Anmeldung sind anzugeben: der Name (die Firma) und der Sitz der Fondsleitung und der Depotbank sowie, wenn sich Fondsleitung und Depotbank im Ausland befinden, des Inländers, der sich mit ihnen zur Ausgabe der Anteilscheine verbunden hat, und aller inländischen Zahlstellen (Art. 10 Abs. 2 VStG); der Name des Anlagefonds; das Datum, von dem an Anteile ausgegeben werden; das Rechnungsjahr und die Dauer des Anlagefonds.[^50]
 
 <sup>2bis</sup>
 
@@ -421,9 +423,9 @@ Mit der Anmeldung sind folgende Dokumente einzureichen:
 - a. der Kollektivanlagevertrag des vertraglichen Anlagefonds;
 - b. die Statuten und das Anlagereglement der Investmentgesellschaft mit variablem Kapital (SICAV);
 - c. der Gesellschaftsvertrag der Kommanditgesellschaft für kollektive Kapitalanlagen;
-- d. die Statuten und das Anlagereglement der Investmentgesellschaft mit festem Kapital (SICAF).[^45]
+- d. die Statuten und das Anlagereglement der Investmentgesellschaft mit festem Kapital (SICAF).[^51]
 
-<sup>3</sup> Nach Aufnahme der Geschäftstätigkeit eintretende Änderungen an den Angaben und Dokumenten nach den Absätzen 2 und 2<sup>bis</sup>, insbesondere die Errichtung neuer Zahlstellen, sind unaufgefordert der ESTV zu melden.[^46]
+<sup>3</sup> Nach Aufnahme der Geschäftstätigkeit eintretende Änderungen an den Angaben und Dokumenten nach den Absätzen 2 und 2<sup>bis</sup>, insbesondere die Errichtung neuer Zahlstellen, sind unaufgefordert der ESTV zu melden.[^52]
 
 <sup>4</sup> Werden die Anteile von einem Ausländer in Verbindung mit einem Inländer ausgegeben, so ist der Inländer verpflichtet, die Bücher der kollektiven Kapitalanlage samt den Belegen der ESTV auf Verlangen vorzulegen.
 
@@ -435,11 +437,11 @@ Mit der Anmeldung sind folgende Dokumente einzureichen:
 
 <sup>1</sup> Der nach Artikel 10 Absatz 2 VStG Steuerpflichtige hat die Steuer aufgrund der Abrechnung nach amtlichem Formular innert 30 Tagen nach Fälligkeit des Ertrages (Coupontermin) unaufgefordert der ESTV zu entrichten.
 
-<sup>2</sup> Innert sechs Monaten nach Ablauf des Rechnungsjahres hat der Steuerpflichtige unaufgefordert der ESTV den Jahresbericht und die Jahresrechnung gemäss Kollektivanlagengesetz vom 23. Juni 2006[^47] (KAG) einzureichen.[^48]
+<sup>2</sup> Innert sechs Monaten nach Ablauf des Rechnungsjahres hat der Steuerpflichtige unaufgefordert der ESTV den Jahresbericht und die Jahresrechnung gemäss Kollektivanlagengesetz vom 23. Juni 2006[^53] (KAG) einzureichen.[^54]
 
 <sup>3</sup> In der gemäss Absatz 2 einzureichenden Jahresrechnung ist anzugeben, welcher Betrag der ausgewiesenen Kapitalgewinne in der zur kollektiven Kapitalanlage gehörenden Gesellschaften erzielt worden ist.
 
-<sup>4</sup> Liegen der Jahresbericht und die Jahresrechnung innert sechs Monaten nach Ablauf des Rechnungsjahres noch nicht vor, so hat der Steuerpflichtige der ESTV vor Ablauf des siebenten Monats den Grund der Verzögerung und den mutmasslichen Zeitpunkt der Erstellung des Jahresberichts und der Jahresrechnung mitzuteilen.[^49]
+<sup>4</sup> Liegen der Jahresbericht und die Jahresrechnung innert sechs Monaten nach Ablauf des Rechnungsjahres noch nicht vor, so hat der Steuerpflichtige der ESTV vor Ablauf des siebenten Monats den Grund der Verzögerung und den mutmasslichen Zeitpunkt der Erstellung des Jahresberichts und der Jahresrechnung mitzuteilen.[^55]
 
 ##### 2. Liquidation; Sitzverlegung ins Ausland
 
@@ -447,13 +449,13 @@ Mit der Anmeldung sind folgende Dokumente einzureichen:
 
 <sup>1</sup> Wird eine kollektive Kapitalanlage aufgelöst, so hat das der Steuerpflichtige, bevor er mit einer Liquidationshandlung beginnt, der ESTV mitzuteilen.
 
-<sup>2</sup> Auf den Zeitpunkt der Auflösung ist der Handel der Anteilscheine an einem Handelsplatz oder organisierten Handelssystem einzustellen.[^50]
+<sup>2</sup> Auf den Zeitpunkt der Auflösung ist der Handel der Anteilscheine an einem Handelsplatz oder organisierten Handelssystem einzustellen.[^56]
 
 <sup>3</sup> Die Verteilung des Liquidationsergebnisses ist erst zulässig, nachdem die ESTV zugestimmt hat.
 
 <sup>4</sup> Will der Steuerpflichtige seinen Sitz ins Ausland verlegen, und tritt an seiner Stelle nicht gemäss Artikel 10 Absatz 2 VStG ein anderer Inländer in die Steuerpflicht ein, so hat er sein Vorhaben unverzüglich der ESTV mitzuteilen.
 
-#### IV. Nichterhebung der Steuer gegen Domizilerklärung<sup>[^51]</sup>
+#### IV. Nichterhebung der Steuer gegen Domizilerklärung<sup>[^57]</sup>
 
 ##### 1. Voraussetzungen
 
@@ -461,7 +463,7 @@ Mit der Anmeldung sind folgende Dokumente einzureichen:
 
 <sup>1</sup> Macht der Steuerpflichtige glaubhaft, dass der steuerbare Ertrag von Anteilen an einer kollektiven Kapitalanlage voraussichtlich dauernd zu mindestens 80 Prozent ausländischen Quellen entstammen wird, so kann ihn die ESTV auf sein Gesuch hin ermächtigen, die Steuer insoweit nicht zu entrichten, als der Ertrag gegen Domizilerklärung (Affidavit) zugunsten eines Ausländers ausbezahlt, überwiesen oder gutgeschrieben wird.
 
-<sup>2</sup> Die Ermächtigung wird erteilt, wenn der Steuerpflichtige für eine zuverlässige Überprüfung der Jahresrechnung und der ihm abgegebenen Domizilerklärungen Gewähr bietet; sie kann auf die Erklärung bestimmter Institute beschränkt werden.[^52]
+<sup>2</sup> Die Ermächtigung wird erteilt, wenn der Steuerpflichtige für eine zuverlässige Überprüfung der Jahresrechnung und der ihm abgegebenen Domizilerklärungen Gewähr bietet; sie kann auf die Erklärung bestimmter Institute beschränkt werden.[^58]
 
 <sup>3</sup> Die ESTV hat die Ermächtigung zu widerrufen, wenn die Gewähr für ihren zuverlässigen Gebrauch oder für die Überprüfung nicht mehr besteht.
 
@@ -483,15 +485,15 @@ Mit der Anmeldung sind folgende Dokumente einzureichen:
 
 Eine Domizilerklärung darf nur durch folgende Institute ausgestellt werden:
 
-- a. Banken im Sinne des Bankengesetzes vom 8. November 1934[^53];
-- b.[^54] inländische Fondsleitungen nach Artikel 32 des Finanzinstitutsgesetzes vom 15. Juni 2018[^55] (FINIG);
-- c.[^56] inländische Verwalter von Kollektivvermögen nach Artikel 24 FINIG;
+- a. Banken im Sinne des Bankengesetzes vom 8. November 1934[^59];
+- b.[^60] inländische Fondsleitungen nach Artikel 32 des Finanzinstitutsgesetzes vom 15. Juni 2018[^61] (FINIG);
+- c.[^62] inländische Verwalter von Kollektivvermögen nach Artikel 24 FINIG;
 - d. inländische Depotstellen, die einer behördlichen Aufsicht unterstellt sind;
-- e.[^57] inländische Wertpapierhäuser nach Artikel 41 FINIG.[^58]
+- e.[^63] inländische Wertpapierhäuser nach Artikel 41 FINIG.[^64]
 
 <sup>2</sup>
 
-Das Institut hat in der Erklärung schriftlich zu bestätigen, dass:[^59]
+Das Institut hat in der Erklärung schriftlich zu bestätigen, dass:[^65]
 
 - a. bei Fälligkeit des steuerbaren Ertrages ein Ausländer das Recht zur Nutzung am Anteil besitzt;
 - b. der Anteil bei Fälligkeit des steuerbaren Ertrages bei ihr im offenen Depot liegt;
@@ -499,15 +501,15 @@ Das Institut hat in der Erklärung schriftlich zu bestätigen, dass:[^59]
 
 <sup>3</sup> Die ESTV umschreibt den Kreis der Ausländer, zu deren Gunsten eine Domizilerklärung ausgestellt werden darf.
 
-<sup>4</sup> Ein Institut, das den Anteil bei Fälligkeit des steuerbaren Ertrages nicht im eigenen Depot hat, darf eine Domizilerklärung nur gestützt auf die entsprechende Erklärung eines anderen inländischen Instituts ausstellen.[^60]
+<sup>4</sup> Ein Institut, das den Anteil bei Fälligkeit des steuerbaren Ertrages nicht im eigenen Depot hat, darf eine Domizilerklärung nur gestützt auf die entsprechende Erklärung eines anderen inländischen Instituts ausstellen.[^66]
 
-<sup>5</sup> Die ESTV kann auch Domizilerklärungen einer ausländischen Bank oder Depotstelle zulassen, die der behördlichen Aufsicht unterstellt ist.[^61]
+<sup>5</sup> Die ESTV kann auch Domizilerklärungen einer ausländischen Bank oder Depotstelle zulassen, die der behördlichen Aufsicht unterstellt ist.[^67]
 
-<sup>6</sup> Domizilerklärungen in elektronischer Form dürfen nur ausgestellt werden, wenn die ESTV sie bewilligt hat.[^62]
+<sup>6</sup> Domizilerklärungen in elektronischer Form dürfen nur ausgestellt werden, wenn die ESTV sie bewilligt hat.[^68]
 
 ##### b. Überprüfung
 
-###### Art. 37[^63]
+###### Art. 37[^69]
 
 <sup>1</sup> Das Institut, das eine Domizilerklärung abgibt, hat die zu ihrer Überprüfung erforderlichen Unterlagen, einschliesslich der nötigenfalls zu beschaffenden Unterlagen der ausländischen Bank oder Depotstelle (Art. 36 Abs. 5), der ESTV auf Verlangen vorzuweisen.
 
@@ -525,35 +527,35 @@ Das Institut hat in der Erklärung schriftlich zu bestätigen, dass:[^59]
 
 #### V. Meldung statt Steuerentrichtung
 
-###### Art. 38a[^64]
+###### Art. 38a[^70]
 
 <sup>1</sup> Sind die Anleger einer kollektiven Kapitalanlage ausschliesslich steuerbefreite inländische Einrichtungen der beruflichen Vorsorge, der gebundenen Vorsorge, Freizügigkeitseinrichtungen oder Sozialversicherungs- oder Ausgleichskassen sowie der Aufsicht des Bundes unterstellte Lebensversicherer oder inländische öffentlich-rechtliche Lebensversicherer, so kann die ESTV der kollektiven Kapitalanlage auf Gesuch hin gestatten, ihre Steuerpflicht durch Meldung der steuerbaren Ausschüttung zu erfüllen.
 
 <sup>2</sup> Das Meldeverfahren ist in allen Fällen nur zulässig, wenn feststeht, dass die Leistungsempfänger, auf die die Steuer zu überwälzen wäre, nach dem VStG oder dieser Verordnung Anspruch auf Rückerstattung dieser Steuer hätten. Das Verfahren richtet sich sinngemäss nach den Artikeln 25 und 26 Absätze 1, 2 und 4.
 
-## Dritter Abschnitt: Steuer auf Gewinnen aus Geldspielen sowie Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung <br>(Art. 6 VStG)[^65]
+## Dritter Abschnitt: Steuer auf Gewinnen aus Geldspielen sowie Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung <br>(Art. 6 VStG)[^71]
 
 ### I. und II. …
 
-###### Art. 39 und 40[^66]
+###### Art. 39 und 40[^72]
 
 ### III. Steuerentrichtung: <br>Bescheinigung
 
 #### 1. Gewinne aus Geldspielen
 
-##### a. Geldgewinne[^67]
+##### a. Geldgewinne[^73]
 
 ###### Art. 41
 
-<sup>1</sup> Die Steuer ist auf dem Betrag der einzelnen Geldgewinne aus der Teilnahme an Geldspielen von über 1 Million Franken zu berechnen. Sie ist aufgrund der Abrechnung auf amtlichem Formular innert 30 Tagen nach der Resultatermittlung unaufgefordert der ESTV zu entrichten.[^68]
+<sup>1</sup> Die Steuer ist auf dem Betrag der einzelnen nach Artikel 6 VStG steuerbaren Geldgewinne aus der Teilnahme an Geldspielen zu berechnen.[^74] Sie ist aufgrund der Abrechnung auf amtlichem Formular innert 30 Tagen nach der Resultatermittlung unaufgefordert der ESTV zu entrichten.[^75]
 
 <sup>2</sup> Der Veranstalter hat der ESTV Mitteilung zu machen, wenn er vor dem Verkauf der Lose oder bevor der Verkauf aller Lose abgeschlossen ist, zu einer Ziehung schreiten will. Die ESTV setzt hierauf die Zahlungstermine fest.
 
-<sup>3</sup> …[^69]
+<sup>3</sup> …[^76]
 
 ##### b. Naturalgewinne
 
-###### Art. 41a[^70]
+###### Art. 41a[^77]
 
 Die Meldung von Naturalgewinnen von über einer Million Franken aus der Teilnahme an Geldspielen ist auf amtlichem Formular innert 90 Tagen nach der Resultatermittlung unaufgefordert der ESTV einzureichen. Dem Formular ist eine gültige Wohnsitzbestätigung der Gewinnerin oder des Gewinners beizulegen. Artikel 41 Absatz 2 gilt sinngemäss.
 
@@ -561,13 +563,13 @@ Die Meldung von Naturalgewinnen von über einer Million Franken aus der Teilnahm
 
 ##### a. Geldgewinne
 
-###### Art. 41b[^71]
+###### Art. 41b[^78]
 
 Die Steuer ist auf den einzelnen Geldgewinnen von über 1000 Franken aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung zu berechnen; sie ist aufgrund der Abrechnung auf amtlichem Formular innert 30 Tagen nach der Resultatermittlung unaufgefordert der ESTV zu entrichten.
 
 ##### b. Naturalgewinne
 
-###### Art. 41c[^72]
+###### Art. 41c[^79]
 
 Die Meldung von Naturalgewinnen von über 1000 Franken aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung ist auf amtlichem Formular innert 90 Tagen nach der Resultatermittlung unaufgefordert der ESTV einzureichen. Dem Formular ist eine gültige Wohnsitzbestätigung der Gewinnerin oder des Gewinners beizulegen.
 
@@ -697,7 +699,7 @@ Die Steuer auf Versicherungsleistungen, gegen deren Meldung Einspruch erhoben wu
 
 <sup>2</sup> Der Antrag auf Rückerstattung ist auf dem amtlichen Formular der ESTV einzureichen.
 
-<sup>3</sup> …[^73]
+<sup>3</sup> …[^80]
 
 #### 3. Versicherungskassen und Fürsorgeein- richtungen
 
@@ -715,9 +717,9 @@ Die Steuer auf Versicherungsleistungen, gegen deren Meldung Einspruch erhoben wu
 
 ###### Art. 54
 
-<sup>1</sup> Ein Sparverein oder eine Betriebssparkasse im Sinne von Artikel 9 Absatz 2 VStG hat Anspruch auf Rückerstattung der Verrechnungssteuer für Rechnung des Einlegers, wenn dessen Anteil am Bruttoertrag 200 Franken im Kalenderjahr nicht übersteigt. Der Antrag ist bei der ESTV einzureichen.[^74]
+<sup>1</sup> Ein Sparverein oder eine Betriebssparkasse im Sinne von Artikel 9 Absatz 2 VStG hat Anspruch auf Rückerstattung der Verrechnungssteuer für Rechnung des Einlegers, wenn dessen Anteil am Bruttoertrag 200 Franken im Kalenderjahr nicht übersteigt. Der Antrag ist bei der ESTV einzureichen.[^81]
 
-<sup>2</sup> Übersteigt dieser Anteil 200 Franken, so muss der Verein oder die Kasse den Einleger darauf hinweisen, dass dieser die Rückerstattung der Verrechnungssteuer selbst zu beantragen hat und sie nur aufgrund einer Bescheinigung nach Artikel 3 Absatz 2 zurückerhält. Auf Verlangen des Einlegers muss der Verein oder die Kasse die Bescheinigung ausstellen.[^75]
+<sup>2</sup> Übersteigt dieser Anteil 200 Franken, so muss der Verein oder die Kasse den Einleger darauf hinweisen, dass dieser die Rückerstattung der Verrechnungssteuer selbst zu beantragen hat und sie nur aufgrund einer Bescheinigung nach Artikel 3 Absatz 2 zurückerhält. Auf Verlangen des Einlegers muss der Verein oder die Kasse die Bescheinigung ausstellen.[^82]
 
 <sup>3</sup> Um unverhältnismässige Umtriebe zu vermeiden, kann die ESTV unter den von ihr festzulegenden Bedingungen und Auflagen einem Verein oder einer Kasse gestatten, die Rückerstattung der Verrechnungssteuer unbekümmert um die Höhe der Einlegeranteile zu beantragen.
 
@@ -727,7 +729,7 @@ Die Steuer auf Versicherungsleistungen, gegen deren Meldung Einspruch erhoben wu
 
 Gleich den juristischen Personen haben Anspruch auf Rückerstattung der Verrechnungssteuer:
 
-- a.[^76] Gemeinschaftsunternehmen (Baukonsortien und dgl.) und Stockwerkeigentümergemeinschaften (Art. 712*a* ff. Zivilgesetzbuch[^77]) für den auf Teilhaber mit Domizil im Inland entfallenden Anteil, wenn die Verrechnungssteuer von Kapitalerträgen auf Vermögenswerten abgezogen wurde, die ausschliesslich für Zwecke des Gemeinschaftsunternehmens bzw. zur Finanzierung der gemeinsamen Kosten und Lasten der Stockwerkeigentümergemeinschaft eingesetzt werden und sofern dem Rückerstattungsantrag ein Verzeichnis aller Beteiligten (enthaltend Name, Adresse, Wohnsitz und Beteiligungsquote) beigelegt wird;
+- a.[^83] Gemeinschaftsunternehmen (Baukonsortien und dgl.) und Stockwerkeigentümergemeinschaften (Art. 712*a* ff. Zivilgesetzbuch[^84]) für den auf Teilhaber mit Domizil im Inland entfallenden Anteil, wenn die Verrechnungssteuer von Kapitalerträgen auf Vermögenswerten abgezogen wurde, die ausschliesslich für Zwecke des Gemeinschaftsunternehmens bzw. zur Finanzierung der gemeinsamen Kosten und Lasten der Stockwerkeigentümergemeinschaft eingesetzt werden und sofern dem Rückerstattungsantrag ein Verzeichnis aller Beteiligten (enthaltend Name, Adresse, Wohnsitz und Beteiligungsquote) beigelegt wird;
 - b. Personenvereinigungen, die das Recht der Persönlichkeit nicht erlangt haben, aber über eine eigene Organisation verfügen und ausschliesslich oder vorwiegend im Inland tätig sind, wenn die Mitglieder für ihren Anteil am Einkommen und Vermögen der Vereinigung nicht steuerpflichtig sind und für ihren Anteil an den Einkünften der Vereinigung persönlich keinen Rückerstattungsanspruch geltend machen;
 - c. im Inland verwaltete Vermögensmassen, die einem besonderen Zweck gewidmet sind, jedoch das Recht der Persönlichkeit nicht erlangt haben, wenn die Vermögenswerte und ihr Ertrag steuerlich nicht bestimmten Personen zugerechnet werden können.
 
@@ -737,17 +739,17 @@ Gleich den juristischen Personen haben Anspruch auf Rückerstattung der Verrechn
 
 ###### Art. 56
 
-<sup>1</sup> Die dem Bankengesetz vom 8. November 1934[^78] unterstellten Privatbankiers, die ihr Geschäft als Einzelfirma betreiben, haben den Antrag auf Rückerstattung der Verrechnungssteuer, die von Einkünften aus Geschäftsaktiven abgezogen wurde, bei der ESTV einzureichen.
+<sup>1</sup> Die dem Bankengesetz vom 8. November 1934[^85] unterstellten Privatbankiers, die ihr Geschäft als Einzelfirma betreiben, haben den Antrag auf Rückerstattung der Verrechnungssteuer, die von Einkünften aus Geschäftsaktiven abgezogen wurde, bei der ESTV einzureichen.
 
 <sup>2</sup> Auf die von den Einkünften aus Geschäftsaktiven abgezogene Verrechnungssteuer findet die Vorschrift von Artikel 25 VStG über die Verwirkung des Rückerstattungsanspruchs mangels Verbuchung Anwendung.
 
-#### 2. Steuervertreter und Steuernachfolger
+#### 2. Steuervertretung und Steuernachfolge
 
-###### Art. 57
+###### Art. 57[^86]
 
-<sup>1</sup> Wer für die mit der Verrechnungssteuer belasteten Einkünfte oder für das Vermögen, woraus diese Einkünfte fliessen, einen andern in der Steuerpflicht vertritt (Ehemann, Inhaber der elterlichen Gewalt u.dgl.) oder in die Steuerpflicht eines andern eingetreten ist, hat an Stelle des Vertretenen oder Rechtsvorgängers Anspruch auf Rückerstattung der Verrechnungssteuer.
+<sup>1</sup> Wer für die mit der Verrechnungssteuer belasteten Einkünfte oder für das Vermögen, woraus diese Einkünfte fliessen, als Inhaberin oder Inhaber der elterlichen Sorge ein Kind in der Steuerpflicht vertritt oder in die Steuerpflicht einer anderen Person eingetreten ist, hat anstelle dieser Person Anspruch auf Rückerstattung der Verrechnungssteuer.
 
-<sup>2</sup> Die Rückerstattung richtet sich nach den für den Vertretenen oder Rechtsvorgänger massgebenden Bestimmungen.
+<sup>2</sup> Die Rückerstattung richtet sich nach den für die vertretene Person, die Rechtsvorgängerin oder den Rechtsvorgänger massgebenden Bestimmungen.
 
 #### 3. Erbfälle
 
@@ -755,15 +757,15 @@ Gleich den juristischen Personen haben Anspruch auf Rückerstattung der Verrechn
 
 ###### Art. 58
 
-<sup>1</sup> Ist eine mit der Verrechnungssteuer belastete Leistung bei Lebzeiten des Erblassers fällig geworden, so steht der Anspruch auf Rückerstattung dieser Steuer an seiner Stelle den Erben zu, ohne Rücksicht auf ihren Wohnsitz oder Aufenthalt.
+<sup>1</sup> Ist eine mit der Verrechnungssteuer belastete Leistung zu Lebzeiten des Erblassers fällig geworden, so steht der Anspruch auf Rückerstattung dieser Steuer an seiner Stelle den Erben zu, ohne Rücksicht auf ihren Wohnsitz oder Aufenthalt.[^87]
 
-<sup>2</sup> Wird ein der Verrechnungssteuer unterliegender Ertrag eines Erbschaftsgegenstandes nach dem Tode des Erblassers und vor der Teilung der Erbschaft fällig, so steht jedem Erben, soweit er persönlich die Voraussetzungen erfüllt, nach Massgabe seines Anteils[^79]an der Erbschaft ein Anspruch auf Rückerstattung dieser Steuer zu.
+<sup>2</sup> Wird ein der Verrechnungssteuer unterliegender Ertrag eines Erbschaftsgegenstandes nach dem Tode des Erblassers und vor der Teilung der Erbschaft fällig, so steht jedem Erben, soweit er persönlich die Voraussetzungen erfüllt, nach Massgabe seines Anteils[^88]an der Erbschaft ein Anspruch auf Rückerstattung dieser Steuer zu.
 
 <sup>3</sup> Ist nach der kantonalen Steuergesetzgebung eine Erbengemeinschaft als solche verpflichtet, auf den der Verrechnungssteuer unterliegenden Einkünften oder auf dem Vermögen, woraus solche Einkünfte fliessen, Einkommens- oder Vermögenssteuern zu entrichten, so findet Absatz 2 sinngemässe Anwendung.
 
 ##### b. Verfahren
 
-###### Art. 59[^80]
+###### Art. 59[^89]
 
 <sup>1</sup> Ist eine mit der Verrechnungssteuer belastete Leistung zu Lebzeiten des Erblassers fällig geworden, so ist der Antrag auf Rückerstattung dieser Steuer durch alle Erben gemeinsam oder durch deren gemeinsamen Vertreter bei der Steuerbehörde zu stellen, die für die Rückerstattung der Verrechnungssteuer an den Erblasser zuständig war.
 
@@ -771,13 +773,13 @@ Gleich den juristischen Personen haben Anspruch auf Rückerstattung der Verrechn
 
 <sup>3</sup> In den Fällen nach Absatz 2 gibt die für die Rückerstattung der Verrechnungssteuer an den Erblasser zuständige Steuerbehörde der für den Erben zuständigen Steuerbehörde die Namen und Adressen der übrigen Erben und deren Anteile an der Erbschaft bekannt.
 
-#### 4. Mehrheit von Anspruchsberechtigten (Investment- Klub, Geldspiele, Lotterien und Geschicklichkeitsspiele zur Verkaufsförderung, Versicherungsleistung)[^81]
+#### 4. Mehrheit von Anspruchsberechtigten (Investment- Klub, Geldspiele, Lotterien und Geschicklichkeitsspiele zur Verkaufsförderung, Versicherungsleistung)[^90]
 
 ###### Art. 60
 
 <sup>1</sup> Haben sich nicht mehr als 20 Personen vertragsmässig miteinander verbunden, um gemeinsam Anlagen in Wertpapieren zu tätigen und zu verwalten (Investment-Klub), so kann ihnen die ESTV unter den von ihr festzulegenden Bedingungen und Auflagen gestatten, die Rückerstattung der Verrechnungssteuer, die vom Ertrag der Wertpapiere abgezogen wurde, durch gemeinsamen Antrag beim Bund geltend zu machen.
 
-<sup>2</sup> Haben mehrere Personen durch gemeinsame Teilnahme einen um die Verrechnungssteuer gekürzten Geldspielgewinn oder Gewinn aus einer Lotterie oder einem Geschicklichkeitsspiel zur Verkaufsförderung erzielt, so ist die Rückerstattung von allen Teilnehmenden nach Massgabe ihres Anteils am Gewinn zu beantragen; dem Antrag ist eine vom Inhaber der Originalbescheinigung (Art. 3 Abs. 2) unterzeichnete Bescheinigung beizulegen, die alle Angaben der Originalbescheinigung enthält sowie den Gewinnanteil des Antragstellers nennt. Sind alle Teilnehmenden im gleichen Kanton steuerpflichtig, so kann ihnen die zuständige kantonale Behörde unter den von ihr festzulegenden Bedingungen und Auflagen gestatten, die Rückerstattung durch gemeinsamen Antrag geltend zu machen.[^82]
+<sup>2</sup> Haben mehrere Personen durch gemeinsame Teilnahme einen um die Verrechnungssteuer gekürzten Geldspielgewinn oder Gewinn aus einer Lotterie oder einem Geschicklichkeitsspiel zur Verkaufsförderung erzielt, so ist die Rückerstattung von allen Teilnehmenden nach Massgabe ihres Anteils am Gewinn zu beantragen; dem Antrag ist eine vom Inhaber der Originalbescheinigung (Art. 3 Abs. 2) unterzeichnete Bescheinigung beizulegen, die alle Angaben der Originalbescheinigung enthält sowie den Gewinnanteil des Antragstellers nennt. Sind alle Teilnehmenden im gleichen Kanton steuerpflichtig, so kann ihnen die zuständige kantonale Behörde unter den von ihr festzulegenden Bedingungen und Auflagen gestatten, die Rückerstattung durch gemeinsamen Antrag geltend zu machen.[^91]
 
 <sup>3</sup> Waren auf eine um die Verrechnungssteuer gekürzte Versicherungsleistung mehrere Personen anspruchsberechtigt, ist aber nur eine Abzugsbescheinigung ausgestellt worden, so kann die Rückerstattung der Steuer nur von demjenigen beantragt werden, der die Abzugsbescheinigung vorlegt.
 
@@ -819,19 +821,19 @@ Wird der Ertrag eines Wertpapiers, das Gegenstand eines an oder ausserhalb der B
 
 ### III. Abschlagsrückerstattungen
 
-#### 1. Voraussetzungen und <br>Verfahren<sup>[^83]</sup>
+#### 1. Voraussetzungen und <br>Verfahren<sup>[^92]</sup>
 
 ###### Art. 65
 
 <sup>1</sup> Macht der Berechtigte glaubhaft, dass sich sein für das ganze Jahr berechneter Rückerstattungsanspruch auf mindestens 4 000 Franken belaufen wird, so gewährt ihm die ESTV auf Antrag Abschlagsrückerstattungen.
 
-<sup>2</sup> …[^84]
+<sup>2</sup> …[^93]
 
 <sup>3</sup> Wer Abschlagsrückerstattungen erhalten hat, ist verpflichtet, innert drei Monaten nach Ablauf des betreffenden Jahres einen vollständigen Rückerstattungsantrag einzureichen und in ihm die erhaltenen Abschlagsrückerstattungen anzugeben.
 
 #### 2. Bemessung
 
-###### Art. 65a[^85]
+###### Art. 65a[^94]
 
 <sup>1</sup> Die Abschlagsrückerstattungen werden jeweils auf das Ende der ersten drei Vierteljahre geleistet und grundsätzlich so bemessen, dass sie annähernd je einem Viertel des voraussichtlichen Rückerstattungsanspruchs des betreffenden Kalender- oder Geschäftsjahres entsprechen.
 
@@ -858,7 +860,7 @@ Die ESTV sorgt für die gleichmässige Handhabung der Bundesvorschriften und erl
 - c. am Verfahren vor der kantonalen Rekurskommission teilzunehmen und Anträge zu stellen;
 - d. ein Begehren um Revision eines rechtskräftig abgeschlossenen Verfahrens zu stellen.
 
-<sup>3</sup> Die ESTV ist zur Beschwerde an das Bundesgericht berechtigt.[^86]
+<sup>3</sup> Die ESTV ist zur Beschwerde an das Bundesgericht berechtigt.[^95]
 
 #### 2. Kantonale Behörden
 
@@ -885,11 +887,11 @@ Die ESTV sorgt für die gleichmässige Handhabung der Bundesvorschriften und erl
 Dem Antrag ist unaufgefordert eine Bescheinigung über den Steuerabzug (Art. 3 Abs. 2) beizulegen, wenn die Steuer, deren Rückerstattung beantragt wird:
 
 - a. aus Geldspielgewinnen oder Gewinnen aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung stammt;
-- b. aus dem Ertrag der Anlagen eines Sparvereins oder einer Betriebssparkasse stammt, sofern die Rückerstattung vom Einleger zu beantragen ist (Art. 54 Abs. 2).[^87]
+- b. aus dem Ertrag der Anlagen eines Sparvereins oder einer Betriebssparkasse stammt, sofern die Rückerstattung vom Einleger zu beantragen ist (Art. 54 Abs. 2).[^96]
 
 #### 2. …
 
-###### Art. 69[^88]
+###### Art. 69[^97]
 
 # Dritter Titel: Schlussbestimmung
 
@@ -899,27 +901,27 @@ Dem Antrag ist unaufgefordert eine Bescheinigung über den Steuerabzug (Art. 3 A
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 1967 in Kraft.
 
-<sup>2</sup> Auf den gleichen Zeitpunkt sind die Verfügungen des Eidgenössischen Finanz- und Zolldepartements Nr. 1 a vom 20. November 1944<sup>[^89]</sup>, Nr. 2 vom 30. Juni 1944<sup>[^90]</sup>, Nr. 3 vom 21. Januar 1946<sup>[^91]</sup> und Nr. 4 b vom 19. Dezember 1951<sup>[^92]</sup> über die Verrechnungssteuer sowie vom 31. August 1945<sup>[^93]</sup> über die Sicherung der Steueransprüche bei Versicherungen aufgehoben.
+<sup>2</sup> Auf den gleichen Zeitpunkt sind die Verfügungen des Eidgenössischen Finanz- und Zolldepartements Nr. 1 a vom 20. November 1944<sup>[^98]</sup>, Nr. 2 vom 30. Juni 1944<sup>[^99]</sup>, Nr. 3 vom 21. Januar 1946<sup>[^100]</sup> und Nr. 4 b vom 19. Dezember 1951<sup>[^101]</sup> über die Verrechnungssteuer sowie vom 31. August 1945<sup>[^102]</sup> über die Sicherung der Steueransprüche bei Versicherungen aufgehoben.
 
-# Schlussbestimmungen der Änderung vom 22. November 2000[^94]
+# Schlussbestimmungen der Änderung vom 22. November 2000[^103]
 
 <sup>1</sup> Die geänderten Bestimmungen gelten für die nach dem 31. Dezember 2000 fällig werdenden steuerbaren Leistungen. Artikel 24a gilt für Fälle, in denen die Frist nach Artikel 4a Absatz 2 VStG nach dem 31. Dezember 2000 abläuft.
 
 <sup>2</sup> Die Aufhebung von Artikel 14 Absatz 2 gilt für die nach dem 31. Dezember 2000 neu ausgegebenen Obligationen, Serienschuldbriefe und Seriengülten.
 
-# Übergangsbestimmung zur Änderung vom 15. Oktober 2008[^95]
+# Übergangsbestimmung zur Änderung vom 15. Oktober 2008[^104]
 
 Diese Änderung gilt für die nach dem 31. Dezember 2008 fällig werdenden steuerbaren Leistungen.
 
-# Übergangsbestimmung zur Änderung vom 18. Juni 2010[^96]
+# Übergangsbestimmung zur Änderung vom 18. Juni 2010[^105]
 
 Die geänderten Bestimmungen gelten für die nach dem 31. Juli 2010 fällig werdenden steuerbaren Leistungen.
 
-# Übergangsbestimmung zur Änderung vom 3. Februar 2021[^97]
+# Übergangsbestimmung zur Änderung vom 3. Februar 2021[^106]
 
 Diese Änderung ist auf steuerbare Leistungen anwendbar, die ab dem 1. Januar 2022 fällig werden.
 
-# Übergangsbestimmung zur Änderung vom 4. Mai 2022[^98]
+# Übergangsbestimmung zur Änderung vom 4. Mai 2022[^107]
 
 Auf Gesuche, die beim Inkrafttreten der Änderung vom 4. Mai 2022 hängig sind, ist Artikel 26*a* Absätze 1 und 3 bisherigen Rechts anwendbar.
 
@@ -930,94 +932,103 @@ Auf Gesuche, die beim Inkrafttreten der Änderung vom 4. Mai 2022 hängig sind, 
 [^5]: Eingefügt durch Ziff. II 46 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
 [^6]: Ausdruck gemäss Ziff. I 1 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307). Diese Änd. wurde im ganzen Text berücksichtigt.
 [^7]: Ausdruck gemäss Ziff. I 1 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307). Diese Änd. wurde im ganzen Text berücksichtigt.
-[^8]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^9]: [AS 1957 509, 1975 2373 Art. 19 Abs. 1 Bst. b. AS 1986 154 Art. 51 Ziff. 3]. Heute: gemäss Art. 49 der Finanzhaushaltverordnung vom 5. April 2006 (SR 611.01).
-[^10]: Aufgehoben durch Anhang 3 Ziff. 14 der V vom 3. Febr. 1993 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen, mit Wirkung seit 1. Jan. 1994 (AS 1993 879).
-[^11]: SR 221.411
-[^12]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^13]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2994). Siehe die UeB dieser Änd. am Schluss des Textes.
-[^14]: Eingefügt durch Ziff. I 2 der V vom 18. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 2963).
-[^15]: Fassung gemäss Ziff. I der V vom 10. März 2017, in Kraft seit 1. April 2017 (AS 2017 775).
-[^16]: Fassung gemäss Ziff. I der V vom 10. März 2017, in Kraft seit 1. April 2017 (AS 2017 775).
-[^17]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
-[^18]: Fassung gemäss Ziff. II der V vom 15. Febr. 2012, in Kraft seit 1. März 2012 (AS 2012 791).
-[^19]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-[^20]: Fassung gemäss Ziff. II der V vom 15. Febr. 2012, in Kraft seit 1. März 2012 (AS 2012 791).
-[^21]: Fassung gemäss Anhang 1 Ziff. II 5 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^22]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^23]: Fassung gemäss Anhang 1 Ziff. II 5 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^24]: Aufgehoben durch Ziff. I 1 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, mit Wirkung seit 1. Jan. 2023 (AS 2022 307).
-[^25]: SR 642.11
-[^26]: SR 642.14
-[^27]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^28]: Eingefügt durch Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^29]: SR 220
-[^30]: Fassung gemäss Anhang 1 Ziff. II 5 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^31]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^32]: Aufgehoben durch Ziff. I 2 der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5073).
-[^33]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994). Siehe dazu die SchlB am Ende dieses Textes.
-[^34]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-[^35]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-[^36]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-[^37]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^38]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^39]: Ausdruck gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^40]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^41]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^42]: Aufgehoben durch Ziff. I 2 der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5073).
-[^43]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^8]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 305).
+[^9]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^10]: SR 611.01
+[^11]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 305).
+[^12]: Aufgehoben durch Anhang 3 Ziff. 14 der V vom 3. Febr. 1993 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen, mit Wirkung seit 1. Jan. 1994 (AS 1993 879).
+[^13]: SR 221.411
+[^14]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^15]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 305).
+[^16]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2994). Siehe die UeB dieser Änd. am Schluss des Textes.
+[^17]: Eingefügt durch Ziff. I 2 der V vom 18. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 2963).
+[^18]: Fassung gemäss Ziff. I der V vom 10. März 2017, in Kraft seit 1. April 2017 (AS 2017 775).
+[^19]: Fassung gemäss Ziff. I der V vom 10. März 2017, in Kraft seit 1. April 2017 (AS 2017 775).
+[^20]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
+[^21]: Fassung gemäss Ziff. II der V vom 15. Febr. 2012, in Kraft seit 1. März 2012 (AS 2012 791).
+[^22]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+[^23]: Fassung gemäss Ziff. II der V vom 15. Febr. 2012, in Kraft seit 1. März 2012 (AS 2012 791).
+[^24]: Fassung gemäss Anhang 1 Ziff. II 5 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^25]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^26]: Fassung gemäss Anhang 1 Ziff. II 5 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^27]: Aufgehoben durch Ziff. I 1 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, mit Wirkung seit 1. Jan. 2023 (AS 2022 307).
+[^28]: SR 642.11
+[^29]: SR 642.14
+[^30]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^31]: Eingefügt durch Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^32]: SR 220
+[^33]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 305).
+[^34]: Fassung gemäss Anhang 1 Ziff. II 5 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^35]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^36]: Aufgehoben durch Ziff. I 2 der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5073).
+[^37]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994). Siehe dazu die SchlB am Ende dieses Textes.
+[^38]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+[^39]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+[^40]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+[^41]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^42]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über das Meldeverfahren im Konzern bei der Verrechnungssteuer, in Kraft seit 1. Jan. 2023 (AS 2022 307). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^43]: Ausdruck gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073). Diese Änd. ist im ganzen Erlass berücksichtigt.
 [^44]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^45]: Eingefügt durch Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^46]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^47]: SR 951.31
-[^48]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^45]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 305).
+[^46]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 305).
+[^47]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^48]: Aufgehoben durch Ziff. I 2 der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5073).
 [^49]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^50]: Fassung gemäss Anhang 1 Ziff. 9 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-[^51]: Ausdruck gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^50]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^51]: Eingefügt durch Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
 [^52]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^53]: SR 952.0
-[^54]: Fassung gemäss Anhang 1 Ziff. II 5 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^55]: SR 954.1
-[^56]: Fassung gemäss Anhang 1 Ziff. II 5 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^57]: Fassung gemäss Anhang 1 Ziff. II 5 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^53]: SR 951.31
+[^54]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^55]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^56]: Fassung gemäss Anhang 1 Ziff. 9 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+[^57]: Ausdruck gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073). Diese Änd. ist im ganzen Erlass berücksichtigt.
 [^58]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^59]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^60]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^61]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^62]: Eingefügt durch Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^63]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^64]: Eingefügt durch Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
-[^65]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^66]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 5155).
-[^67]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^68]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^69]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 5155).
-[^70]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^71]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^72]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^73]: Aufgehoben durch Ziff. I der V vom 3. Febr. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 77).
-[^74]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
-[^75]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
-[^76]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-[^77]: SR 210
-[^78]: SR 952.0
-[^79]: Ausdruck gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 77).
-[^80]: Fassung gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 77).
-[^81]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^82]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^59]: SR 952.0
+[^60]: Fassung gemäss Anhang 1 Ziff. II 5 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^61]: SR 954.1
+[^62]: Fassung gemäss Anhang 1 Ziff. II 5 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^63]: Fassung gemäss Anhang 1 Ziff. II 5 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^64]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^65]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^66]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^67]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^68]: Eingefügt durch Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^69]: Fassung gemäss Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^70]: Eingefügt durch Ziff. I 2 der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5073).
+[^71]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^72]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 5155).
+[^73]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^74]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 305).
+[^75]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^76]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 5155).
+[^77]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^78]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^79]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^80]: Aufgehoben durch Ziff. I der V vom 3. Febr. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 77).
+[^81]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
+[^82]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
 [^83]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-[^84]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1.Jan. 2001 (AS 2000 2994).
-[^85]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-[^86]: Fassung gemäss Ziff. II 46 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^87]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^88]: Aufgehoben durch Anhang Ziff. 4 der V vom 14. Aug. 2013 über die zeitliche Bemessung der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014 (AS 2013 2773).
-[^89]: [BS 6 338]
-[^90]: [BS 6 341]
-[^91]: [BS 6 343]
-[^92]: [AS 1951 1274]
-[^93]: [BS 6 348]
-[^94]: AS 2000 2994
-[^95]: AS 2008 5073
-[^96]: AS 2010 2963
-[^97]: AS 2021 77
-[^98]: AS 2022 307
+[^84]: SR 210
+[^85]: SR 952.0
+[^86]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 305).
+[^87]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 305).
+[^88]: Ausdruck gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 77).
+[^89]: Fassung gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 77).
+[^90]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^91]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^92]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+[^93]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1.Jan. 2001 (AS 2000 2994).
+[^94]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+[^95]: Fassung gemäss Ziff. II 46 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^96]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^97]: Aufgehoben durch Anhang Ziff. 4 der V vom 14. Aug. 2013 über die zeitliche Bemessung der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014 (AS 2013 2773).
+[^98]: [BS 6 338]
+[^99]: [BS 6 341]
+[^100]: [BS 6 343]
+[^101]: [AS 1951 1274]
+[^102]: [BS 6 348]
+[^103]: AS 2000 2994
+[^104]: AS 2008 5073
+[^105]: AS 2010 2963
+[^106]: AS 2021 77
+[^107]: AS 2022 307
