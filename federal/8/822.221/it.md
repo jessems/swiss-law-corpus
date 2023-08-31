@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Ordinanza del 19 giugno 1995 sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore (Ordinanza per gli autisti, OLR 1)"
 short: "OLR 1"
 lang: "it"
-version: "2022-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20220803/it/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20220803-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
 822.221
 
-Ordinanza<br>sulla durata del lavoro e del riposo <br>dei conducenti professionali di veicoli a motore**<sup>[^1]</sup>**
+Ordinanza<br>sulla durata del lavoro e del riposo <br>dei conducenti professionali di veicoli a motore<sup>[^1]</sup>
 
 (Ordinanza per gli autisti, OLR 1)
 
-del 19 giugno 1995 (Stato 3 agosto 2022) (Stato 3 agosto 2022)
+del 19 giugno 1995 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -466,6 +466,7 @@ Se il veicolo è provvisto di tachigrafo digitale, i datori di lavoro e i conduc
   - 1. al più tardi ogni tre mesi a partire dal primo giorno della registrazione,
   - 2. prima che un veicolo o un tachigrafo sia noleggiato a un’altra azienda o venduto; oppure
   - 3. se il tachigrafo non funziona più correttamente, ma i dati possono ancora essere scaricati;
+
 - b.
   i dati siano scaricati dalla carta del conducente:
   - 1. settimanalmente,
@@ -524,7 +525,7 @@ I datori di lavoro e i conducenti indipendenti devono conservare per tre anni, o
 
 <sup>5</sup> Su richiesta, i documenti e i dati devono essere presentati o inviati all’autorità d’esecuzione nella forma richiesta da quest’ultima.[^119]
 
-<sup>6</sup> Le informazioni a scopo di ricerca o di statistica si fondano sulle disposizioni della legge federale del 19 giugno 1992[^120] sulla protezione dei dati e dell’ordinanza del 14 giugno 1993[^121] relativa alla legge federale sulla protezione dei dati nonché della legge federale del 9 ottobre 1992[^122] sulla statistica federale.[^123]
+<sup>6</sup> Le informazioni a fini statistici o di ricerca sono rette dalle disposizioni della legge federale del 25 settembre 2020[^120] sulla protezione dei dati, dell’ordinanza del 31 agosto 2022[^121] sulla protezione dei dati e della legge federale del 9 ottobre 1992[^122] sulla statistica federale.[^123]
 
 # Sezione 5: Disposizioni speciali
 
@@ -763,7 +764,7 @@ La presente ordinanza entra in vigore il 1° ottobre 1995.
 [^120]: RS 235.1
 [^121]: RS 235.11
 [^122]: RS 431.01
-[^123]: Introdotto dal n. I dell’O del 29 mar. 2006, in vigore dal 1° nov. 2006 (RU 2006 1689).
+[^123]: Introdotto dal n. I dell’O del 29 mar. 2006 (RU 2006 1689). Nuovo testo giusta l’all. 2 n. II 111 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^124]: Nuovo testo giusta il n. I dell’O dell’11 feb. 2015, in vigore dal 1° mag. 2015 (RU 2015 1089).
 [^125]: RS 741.51
 [^126]: Introdotto dal n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 792).

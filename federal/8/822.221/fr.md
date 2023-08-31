@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Ordonnance du 19 juin 1995 sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles (Ordonnance sur les chauffeurs, OTR 1)"
 short: "OTR 1"
 lang: "fr"
-version: "2022-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20220803/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20220803-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20230901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la durée du travail et du repos des conducteurs professionnel
 
 (Ordonnance sur les chauffeurs, OTR 1)
 
-du 19 juin 1995 (Etat le 3 août 2022)
+du 19 juin 1995 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -524,7 +524,7 @@ L’employeur et tout conducteur indépendant conservent pendant trois ans, au s
 
 <sup>5</sup> Sur demande, les documents et les données sont présentés aux autorités d’exécu-tion ou envoyés sous la forme exigée par elles.[^119]
 
-<sup>6</sup> Les renseignements à des fins de statistique ou de recherche se fondent sur les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^120], sur l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^121] et sur la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^122].[^123]
+<sup>6</sup> Les renseignements à des fins de statistique ou de recherche se fondent sur les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^120], sur l’ordonnance du 31 août 2022 sur la protection des données[^121] et sur la loi fédérale du 9 octobre 1992 sur la statistique fédérale[^122].[^123]
 
 # Section 5 Dispositions spéciales
 
@@ -578,7 +578,7 @@ Dans les cas visés à l’al. 1, les dispositions suivantes s’appliquent:
 
 ###### Art. 21 Dispositions pénales
 
-<sup>1</sup> Quiconque enfreint les dispositions sur la durée du travail, de la conduite, de la disponibilité, des pauses et du repos (art. 5 à 11) sera puni de l’amende. [^127]
+<sup>1</sup> Quiconque enfreint les dispositions sur la durée du travail, de la conduite, de la disponibilité, des pauses et du repos (art. 5 à 11) sera puni de l’amende.[^127]
 
 <sup>2</sup>
 
@@ -763,7 +763,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 1995.
 [^120]: RS 235.1
 [^121]: RS 235.11
 [^122]: RS 431.01
-[^123]: Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
+[^123]: Introduit par le ch. I de l’O du 29 mars 2006 (RO 2006 1689). Nouvelle teneur selon l’annexe 2 ch. II 111 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^124]: Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1089).
 [^125]: RS 741.51
 [^126]: Introduit par le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 792).
