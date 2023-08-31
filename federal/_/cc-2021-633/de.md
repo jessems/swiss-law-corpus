@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/633"
 title: "Verordnung vom 20. Oktober 2021 über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte (VREG)"
 short: "VREG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/633/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-633-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/633/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2021-633-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Rückgabe, die Rücknahme und die Entsorgung elektrische
 
 (VREG)
 
-vom 20. Oktober 2021 (Stand am 1. Januar 2022)
+vom 20. Oktober 2021 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -89,9 +89,9 @@ Wer sich eines Gerätes oder eines Bestandteils entledigen will, muss dieses ein
 
 Rücknahmepflichtige müssen auf die kostenlose Rücknahme von Geräten und Bestandteilen hinweisen. Ausgenommen von dieser Pflicht sind die Rücknahmepflichtigen von Geräten gemäss Artikel 2 Absatz 2.
 
-###### Art. 8 Datenschutz
+###### Art. 8[^2] Datenschutz
 
-Die Rücknahmepflichtigen, die Betreiber von öffentlichen Sammelstellen sowie die Entsorgungsunternehmen müssen bei Datenträgern, die ihnen übergeben wurden und auf denen Personendaten gespeichert sind, die Vorgaben des Bundesgesetzes vom 19. Juni 1992[^2] über den Datenschutz oder die entsprechenden kantonalen Vorschriften einhalten.
+Die Rücknahmepflichtigen, die Betreiber von öffentlichen Sammelstellen sowie die Entsorgungsunternehmen müssen bei Datenträgern, die ihnen übergeben wurden und auf denen Personendaten gespeichert sind, die Vorgaben des Datenschutzgesetzes vom 25. September 2020[^3] oder die entsprechenden kantonalen Vorschriften einhalten.
 
 ###### Art. 9 Entsorgungspflicht
 
@@ -116,7 +116,7 @@ Wer Geräte und Bestandteile entsorgt, muss sicherstellen, dass die Entsorgung u
 
 - a. Geräte und Bestandteile, von denen eine besondere Gefährdung für Mensch und Umwelt ausgeht, beispielsweise Brand- und Explosionsgefahr oder die Freisetzung gefährlicher Substanzen, unter Einhaltung der rechtlichen und betrieblichen Sicherheitsvorschriften gesondert entsorgt werden;
 - b.
-  besonders schadstoffhaltige Bestandteile gemäss der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^3] im Behandlungsprozess frühzeitig entfernt und getrennt entsorgt werden, um die Verschleppung von Schadstoffen zu vermeiden; dazu gehören insbesondere:
+  besonders schadstoffhaltige Bestandteile gemäss der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005[^4] im Behandlungsprozess frühzeitig entfernt und getrennt entsorgt werden, um die Verschleppung von Schadstoffen zu vermeiden; dazu gehören insbesondere:
   - 1. quecksilber- und cadmiumhaltige Bestandteile,
   - 2. klimaschädliche und ozonschichtabbauende Gase,
   - 3. Kunststoffe mit verbotenen Flammschutzmitteln und Schwermetallen,
@@ -170,16 +170,17 @@ Anhang
 
 ## I
 
-Die Verordnung vom 14. Januar 1998[^4] über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte wird aufgehoben.
+Die Verordnung vom 14. Januar 1998[^5] über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte wird aufgehoben.
 
 ## II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^5]
+…[^6]
 
 [^1]: SR 814.01
-[^2]: SR 235.1
-[^3]: SR 814.81
-[^4]: [AS 1998 827; 2000 703 Ziff. II 10; 2004 3529; 2005 4199 Anhang Ziff. II 7]
-[^5]: Die Änderungen können unter AS 2021 633 konsultiert werden.
+[^2]: Fassung gemäss Anhang 2 Ziff. II 105 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^3]: SR 235.1
+[^4]: SR 814.81
+[^5]: [AS 1998 827; 2000 703 Ziff. II 10; 2004 3529; 2005 4199 Anhang Ziff. II 7]
+[^6]: Die Änderungen können unter AS 2021 633 konsultiert werden.
