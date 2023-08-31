@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/496"
 title: "Ordinanza del 16 agosto 2017 sui sistemi d'informazione e di memorizzazione del Servizio delle attività informative della Confederazione (OSIME-SIC)"
 short: "OSIME-SIC"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/496/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2017-496-20210401-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/496/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2017-496-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sui sistemi d’informazione e di memorizzazione <br>del Servizio 
 
 (OSIME-SIC)
 
-del 16 agosto 2017 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
+del 16 agosto 2017 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -190,10 +190,10 @@ Il SIC disciplina la responsabilità e le competenze per i suoi sistemi d’info
 
 Per garantire la sicurezza dei dati si applicano:
 
-- a. l’articolo 20 dell’ordinanza del 14 giugno 1993[^3] relativa alla legge federale sulla protezione dei dati;
-- b.[^4] l’ordinanza del 27 maggio 2020[^5] sui ciber-rischi;
-- c. l’ordinanza del 4 luglio 2007[^6] sulla protezione delle informazioni;
-- d.[^7] ...
+- a.[^3] dagli articoli 1–4 e 6 dell’ordinanza del 31 agosto 2022[^4] sulla protezione dei dati;
+- b.[^5] l’ordinanza del 27 maggio 2020[^6] sui ciber-rischi;
+- c. l’ordinanza del 4 luglio 2007[^7] sulla protezione delle informazioni;
+- d.[^8] ...
 
 <sup>2</sup> Il SIC disciplina nei regolamenti per il trattamento dei dati le misure organizzative e tecniche intese a evitare il trattamento non autorizzato dei dati.
 
@@ -209,7 +209,7 @@ Per garantire la sicurezza dei dati si applicano:
 
 ###### Art. 15 Trasmissione dei dati al di fuori diSiLAN
 
-Alla trasmissione dei dati del SIC al di fuori di SiLAN si applicano le disposizioni dell’ordinanza del 4 luglio 2007[^8] sulla protezione delle informazioni.
+Alla trasmissione dei dati del SIC al di fuori di SiLAN si applicano le disposizioni dell’ordinanza del 4 luglio 2007[^9] sulla protezione delle informazioni.
 
 # Sezione 4: Disposizioni particolari relative a IASA SIC
 
@@ -226,7 +226,7 @@ IASA SIC si compone di:
 
 <sup>2</sup> Gli oggetti e i metadocumenti, nonché le reciproche relazioni, possono essere visualizzati graficamente e le visualizzazioni possono essere memorizzate.
 
-<sup>3</sup> IASA SIC può contenere dati personali degni di particolare protezione e profili della personalità.
+<sup>3</sup> IASA SIC può contenere dati personali, degni di particolare protezione o no, compresi dati personali che permettono di valutare il grado di pericolosità di una persona.[^10]
 
 <sup>4</sup> Il catalogo dei dati personali figura nell’allegato 1.
 
@@ -240,7 +240,7 @@ Contrassegnano i metadocumenti:
 
 - a. le cui informazioni sono valutate come disinformazione o informazione falsa e sono necessari per la valutazione della situazione o di una fonte; o
 - b. che sono stati rilevati in virtù dell’articolo 5 capoverso 6 LAIn.
-- [tab] <sup>3</sup> Contrassegnano oggetti concernenti persone fisiche o giuridiche che sono stati registrati sulla base della lista d’osservazione di cui all’articolo 72 LAIn o di una procedura di controllo secondo l’articolo 37 OAIn[^9].
+- [tab] <sup>3</sup> Contrassegnano oggetti concernenti persone fisiche o giuridiche che sono stati registrati sulla base della lista d’osservazione di cui all’articolo 72 LAIn o di una procedura di controllo secondo l’articolo 37 OAIn[^11].
 
 ###### Art. 19 Diritti d’accesso
 
@@ -304,7 +304,7 @@ IASA-GEX SIC contiene dati:
 
 <sup>2</sup> Gli oggetti e i metadocumenti, nonché le reciproche relazioni, possono essere visualizzati graficamente e le visualizzazioni possono essere memorizzate.
 
-<sup>3</sup> IASA-GEX SIC può contenere dati personali degni di particolare protezione e profili della personalità.
+<sup>3</sup> IASA-GEX SIC può contenere dati personali, degni di particolare protezione o no, compresi dati personali che permettono di valutare il grado di pericolosità di una persona.[^12]
 
 <sup>4</sup> Il catalogo dei dati personali figura nell’allegato 1.
 
@@ -324,7 +324,7 @@ I collaboratori competenti contrassegnano i metadocumenti fondati su dati che:
 
 Contrassegnano oggetti concernenti persone fisiche o giuridiche che:
 
-- a. sono stati registrati sulla base della lista d’osservazione di cui all’articolo 72 LAIn o di una procedura di controllo secondo l’articolo 37 OAIn[^10];
+- a. sono stati registrati sulla base della lista d’osservazione di cui all’articolo 72 LAIn o di una procedura di controllo secondo l’articolo 37 OAIn[^13];
 - b. non appartengono a un gruppo designato dal Consiglio federale secondo l’articolo 70 capoverso 1 lettera c LAIn; o
 - c. hanno un nesso individuabile con un oggetto, ma non presentano una rilevanza propria per quanto concerne il settore di compiti dell’estremismo violento (terzi).
 
@@ -392,7 +392,7 @@ INDEX SIC si compone di:
 
 <sup>2</sup> Se è necessario per motivi di protezione delle fonti secondo l’articolo 35 LAIn, a titolo eccezionale i dati di persone fisiche o giuridiche trattati in IASA SIC o IASA‑GEX SIC non compaiono in IASA INDEX.
 
-<sup>3</sup> INDEX SIC può contenere dati personali degni di particolare protezione e profili della personalità.
+<sup>3</sup> INDEX SIC può contenere dati personali, degni di particolare protezione o no, compresi dati personali che permettono di valutare il grado di pericolosità di una persona.[^14]
 
 <sup>4</sup> I dati concernenti terzi trattati in IASA-GEX SIC non compaiono in IASA INDEX.
 
@@ -445,7 +445,7 @@ GEVER SIC si compone di:
 
 <sup>1</sup> Il contenuto di GEVER SIC è retto dall’articolo 52 capoverso 2 LAIn.
 
-<sup>2</sup> In deroga all’articolo 11 dell’ordinanza GEVER del 3 aprile 2019[^11], in GEVER SIC sono archiviati dati del livello di classificazione «confidenziale» e «segreto» non criptati.[^12]
+<sup>2</sup> In deroga all’articolo 11 dell’ordinanza GEVER del 3 aprile 2019[^15], in GEVER SIC sono archiviati dati del livello di classificazione «confidenziale» e «segreto» non criptati.[^16]
 
 <sup>3</sup> Il catalogo dei dati personali figura nell’allegato 1.
 
@@ -457,7 +457,7 @@ GEVER SIC si compone di:
 
 ###### Art. 38 Controllo della qualità
 
-<sup>1</sup> I collaboratori del SIC competenti per i dossier in GEVER verificano annualmente, tenendo conto della situazione attuale, se le raccolte di dati dei dossier sono ancora necessarie per il trattamento e il controllo degli affari nonché per garantire processi di lavoro efficienti in seno al SIC.
+<sup>1</sup> I collaboratori del SIC competenti per i dossier in GEVER verificano annualmente, tenendo conto della situazione attuale, se i dati dei dossier sono ancora necessari per il trattamento e il controllo degli affari nonché per garantire processi di lavoro efficienti in seno al SIC.[^17]
 
 <sup>2</sup> Cancellano i dati non più necessari.
 
@@ -497,7 +497,7 @@ PES si compone di sezioni organizzate per eventi e tematiche finalizzate all’a
 
 <sup>1</sup> I diritti d’accesso sono retti dall’articolo 53 capoversi 3 e 4 LAIn.
 
-<sup>2</sup> Le autorità e gli uffici di cui all’allegato 3 OAIn[^13] hanno accesso a PES per gli scopi ivi indicati e alle condizioni ivi stabilite.
+<sup>2</sup> Le autorità e gli uffici di cui all’allegato 3 OAIn[^18] hanno accesso a PES per gli scopi ivi indicati e alle condizioni ivi stabilite.
 
 <sup>3</sup>
 
@@ -513,7 +513,7 @@ Il SIC può concedere a servizi privati nonché ad autorità di sicurezza e di p
 
 ###### Art. 44 Controllo della qualità
 
-<sup>1</sup> I collaboratori del SIC competenti per l’archiviazione e il trattamento dei dati in PES verificano annualmente, tenendo conto della situazione attuale, se le raccolte di dati in PES sono ancora necessarie per l’adempimento dei compiti secondo l’articolo 6 LAIn. Sono esclusi da tale verifica i dati archiviati secondo il capoverso 4.
+<sup>1</sup> I collaboratori del SIC competenti per l’archiviazione e il trattamento dei dati in PES verificano annualmente, tenendo conto della situazione attuale, se i dati dei dossier in PES sono ancora necessari per l’adempimento dei compiti secondo l’articolo 6 LAIn. Sono esclusi da tale verifica i dati archiviati secondo il capoverso 4.[^19]
 
 <sup>2</sup> I collaboratori competenti cancellano i dati non più necessari.
 
@@ -623,7 +623,7 @@ ISCO si compone di un archivio di dati che consente di dirigere l’esplorazione
 
 ###### Art. 59 Controllo della qualità
 
-<sup>1</sup> I collaboratori del SIC competenti per l’archiviazione dei dati in ISCO verificano annualmente, tenendo conto della situazione attuale, se le raccolte di dati di ISCO sono ancora necessarie per dirigere i mezzi d’esplorazione, procedere a verifiche e redigere rapporti.
+<sup>1</sup> I collaboratori del SIC competenti per l’archiviazione dei dati in ISCO verificano annualmente, tenendo conto della situazione attuale, se i dati dei dossier in ISCO sono ancora necessari per dirigere i mezzi d’esplorazione, procedere a verifiche e redigere rapporti.[^20]
 
 <sup>2</sup> Cancellano i dati non più necessari concernenti mandati di esplorazione conclusi.
 
@@ -675,7 +675,7 @@ La durata di conservazione dei dati nella Memoria dei dati residui è di cinque 
 
 <sup>1</sup> I sistemi di memorizzazione contengono dati concernenti persone fisiche e giuridiche, oggetti ed eventi.
 
-<sup>2</sup> Possono contenere dati personali degni di particolare protezione e profili della personalità.
+<sup>2</sup> Possono contenere dati personali, degni di particolare protezione o no, compresi dati personali che permettono di valutare il grado di pericolosità di una persona.[^21]
 
 <sup>3</sup> Il catalogo dei dati personali figura nell’allegato 1.
 
@@ -683,7 +683,7 @@ La durata di conservazione dei dati nella Memoria dei dati residui è di cinque 
 
 <sup>1</sup> I diritti d’accesso sono retti dall’articolo 58 capoverso 5 LAIn.
 
-<sup>2</sup> Per ogni operazione secondo l’articolo 12 OAIn[^14] devono essere disposti diritti d’accesso separati, i quali si applicano a tutti i dati provenienti da misure di acquisizione eseguite in relazione con l’operazione.
+<sup>2</sup> Per ogni operazione secondo l’articolo 12 OAIn[^22] devono essere disposti diritti d’accesso separati, i quali si applicano a tutti i dati provenienti da misure di acquisizione eseguite in relazione con l’operazione.
 
 <sup>3</sup> I diritti d’accesso individuali sono disciplinati nell’allegato 13 e sono autorizzati dal SIC per ogni misura di acquisizione.
 
@@ -713,18 +713,18 @@ Il SIC cancella i dati provenienti da misure di acquisizione soggette ad autoriz
 
 I seguenti atti normativi sono abrogati:
 
-- 1. ordinanza dell’8 ottobre 2014[^15] sui sistemi d’informazione del Servizio delle attività informative della Confederazione;
-- 2. ordinanza del DDPS del 27 luglio 2015[^16] concernente i campi di dati e i diritti d’accesso dei sistemi d’informazione ISAS e ISIS.
+- 1. ordinanza dell’8 ottobre 2014[^23] sui sistemi d’informazione del Servizio delle attività informative della Confederazione;
+- 2. ordinanza del DDPS del 27 luglio 2015[^24] concernente i campi di dati e i diritti d’accesso dei sistemi d’informazione ISAS e ISIS.
 
 ###### Art. 72 Disposizione transitoria concernente il controllo della qualità
 
-<sup>1</sup> I termini previsti negli articoli 20, 27 e 33 concernenti la verifica periodica dei record di dati personali decorrono dal momento della loro registrazione originaria o della loro ultima verifica periodica nei sistemi d’informazione Sicurezza esterna (ISAS) e Sicurezza interna (ISIS) ai sensi dell’articolo 1 lettere a e b dell’ordinanza dell’8 ottobre 2014[^17] sui sistemi d’informazione del Servizio delle attività informative della Confederazione.
+<sup>1</sup> I termini previsti negli articoli 20, 27 e 33 concernenti la verifica periodica dei record di dati personali decorrono dal momento della loro registrazione originaria o della loro ultima verifica periodica nei sistemi d’informazione Sicurezza esterna (ISAS) e Sicurezza interna (ISIS) ai sensi dell’articolo 1 lettere a e b dell’ordinanza dell’8 ottobre 2014[^25] sui sistemi d’informazione del Servizio delle attività informative della Confederazione.
 
 <sup>2</sup> Le verifiche annuali previste negli articoli 38, 44 e 59 nonché la verifica periodica secondo l’articolo 54 sono eseguite la prima volta nel 2018.
 
 ###### Art. 73 Disposizione transitoria concernente la durata di conservazione
 
-Le durate di conservazione dei dati nei sistemi d’informazione di cui all’articolo 1 decorrono dal momento della loro registrazione originaria nei sistemi d’informazione di cui all’articolo 1 dell’ordinanza dell’8 ottobre 2014[^18] sui sistemi d’informazione del Servizio delle attività informative della Confederazione.
+Le durate di conservazione dei dati nei sistemi d’informazione di cui all’articolo 1 decorrono dal momento della loro registrazione originaria nei sistemi d’informazione di cui all’articolo 1 dell’ordinanza dell’8 ottobre 2014[^26] sui sistemi d’informazione del Servizio delle attività informative della Confederazione.
 
 ###### Art. 74 Disposizioni transitorie concernenti SICant INDEX
 
@@ -893,7 +893,7 @@ Allegato 6
 |---|---|---|---|
 | Manager d’applicazione SIC (a livello specialistico) | A | A | A |
 | Archivista SIC | X | X | X |
-| Autorità secondo l’allegato 3 OAIn[^19] | E | E | – |
+| Autorità secondo l’allegato 3 OAIn[^27] | E | E | – |
 | Datatipista fedpol | XX | XX | – |
 | Datatipista Centro federale di situazione | X | X | X |
 | Collaboratore Controllo della qualità SIC | S | S | S |
@@ -1085,20 +1085,28 @@ X = leggere, mutare, archiviare, cancellare
 
 [^1]: RS 121
 [^2]: RS 121.1
-[^3]: RS 235.11
-[^4]: Nuovo testo giusta l’all. n. 2 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^5]: RS 120.73
-[^6]: RS 510.411
-[^7]: Abrogata dall’all. n. 2 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^8]: RS 510.411
-[^9]: RS 121.1
-[^10]: RS 121.1
-[^11]: RS 170.010.441
-[^12]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 3 apr. 2019 sulla gestione elettronica degli affari nell’Amministrazione federale, in vigore dal 1° apr. 2020 (RU 2019 1311).
+[^3]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^4]: RS 235.11
+[^5]: Nuovo testo giusta l’all. n. 2 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^6]: RS 120.73
+[^7]: RS 510.411
+[^8]: Abrogata dall’all. n. 2 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^9]: RS 510.411
+[^10]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^11]: RS 121.1
+[^12]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^13]: RS 121.1
-[^14]: RS 121.1
-[^15]: [RU 2014 3231]
-[^16]: [RU 2015 2685]
-[^17]: [RU 2014 3231]
-[^18]: [RU 2014 3231]
-[^19]: RS 121.1
+[^14]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^15]: RS 170.010.441
+[^16]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 3 apr. 2019 sulla gestione elettronica degli affari nell’Amministrazione federale, in vigore dal 1° apr. 2020 (RU 2019 1311).
+[^17]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^18]: RS 121.1
+[^19]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^20]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^21]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^22]: RS 121.1
+[^23]: [RU 2014 3231]
+[^24]: [RU 2015 2685]
+[^25]: [RU 2014 3231]
+[^26]: [RU 2014 3231]
+[^27]: RS 121.1
