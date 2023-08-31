@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 lang: "fr"
-version: "2023-03-25"
-source: "https://www.lexfind.ch/tolv/229641/fr"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/232205/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 25 mars 2023
+Dernières modifications au 1er septembre 2023
 
 Loi d'application du code civil
 suisse et d'autres lois fédérales
@@ -114,8 +114,7 @@ n) demander à l’autorité compétente la levée du secret professionnel (art.
 o) désigner un curateur au sens de l’article 449a CC;
 p) requérir d’office la déclaration d’absence (art. 550, al. 1, CC);
 q) requérir l’établissement d'un inventaire dans le cadre d'une succession (art. 553, al. 1, ch. 3, CC);
-r) modifier le lieu de placement en matière de placement à des fins d’assistance (art. 426 et ss, art. 314b
-CC);
+r) modifier le lieu de placement en matière de placement à des fins d’assistance (art. 426 et ss, art. 314b CC);
 s) statuer en matière de décisions d’instruction nécessaires (art. 124 CPC) et de décisions incidentes (art.
 237 CPC);
 t) statuer en matière d’interprétation et de rectification des décisions (art. 334 CPC);
@@ -143,11 +142,11 @@ désigner une personne ou office qualifié (art. 392 CC);
 h) instaurer ou lever une mesure de curatelle d’accompagnement (art. 393 CC);
 i) (7)
 j) intervenir en cas d’empêchement du curateur ou de conflit d’intérêts (art. 403, al. 1, CC);
+k) assurer la collaboration à l'établissement de l'inventaire dressé à l'entrée en fonction du curateur et
+ordonner, au besoin, un inventaire public (art. 405, al. 2 et 3, CC);
 Source SILGENEVE PUBLIC, 2
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-k) assurer la collaboration à l'établissement de l'inventaire dressé à l'entrée en fonction du curateur et
-ordonner, au besoin, un inventaire public (art. 405, al. 2 et 3, CC);
 l) délivrer l'information selon laquelle une personne déterminée fait l'objet d'une mesure de protection (art.
 451, al. 2, CC).
 3 Dans les cas concernant les enfants, le juge est compétent pour :
@@ -156,7 +155,7 @@ a) déposer une requête en modification de l'attribution de l'autorité parenta
 b) enregistrer le consentement donné à l'adoption par les père et mère de l'enfant (art. 265a, al. 2, CC) ou
 faire abstraction du consentement d’un des parents (art. 265d, al. 1, CC);
 c) approuver et modifier la convention conclue entre les parents adoptifs et les parents biologiques sur le droit
-d’entretenir des relations personnelles indiquées par les circonstances; (11)
+d’entretenir des relations personnelles indiquées par les circonstances;(11)
 d) entendre l’enfant et recueillir son consentement s’il est capable de discernement; (11)
 e) statuer en cas de divergence et si le bien de l’enfant est menacé;(11)
 f) rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs et leur donner des instructions
@@ -190,12 +189,8 @@ lettre b, CPC).(11)
 4 Le juge peut renoncer à sa compétence exclusive au profit du tribunal.
 
 Sous-section 3 Cour de justice
-Art. 6
-Cour de justice
-1 La compétence de la Cour de justice en matière d’adoption s’étend aux adoptions devant être prononcées en
-Suisse conformément à la Convention de La Haye sur la protection des enfants et la coopération en matière
-d’adoption internationale, du 29 mai 1993.
-2 De même, la Cour de justice est le tribunal compétent au sens de la loi fédérale sur l’enlèvement international
+Art. 6(18) Cour de justice
+La Cour de justice est le tribunal compétent au sens de l’article 7 de la loi fédérale sur l’enlèvement international
 d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes, du 21 décembre 2007.
 [Art. 7, 8](10)
 
@@ -208,18 +203,17 @@ Accès aux données personnelles
 Le Tribunal de première instance, siégeant à huis clos, statue sur les actions en exécution du droit d’accès aux
 données personnelles (art. 15, al. 4, de la loi fédérale sur la protection des données, du 19 juin 1992).
 Art. 10
-
 Partenariat enregistré
-Source SILGENEVE PUBLIC, 3
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 1 Le Tribunal de protection est l’autorité compétente pour accorder à un partenaire enregistré le droit d’entretenir
-
 des relations personnelles avec l’enfant d’un autre partenaire (art. 27, al. 2, de la loi fédérale sur le partenariat
 enregistré entre personnes du même sexe, du 18 juin 2004).
 2 L’expression « partenariat enregistré » ou « partenaire enregistré » s’entend dans l’ensemble de la législation
 cantonale comme se rapportant à la loi fédérale, sauf si le texte légal en dispose autrement. (10)
+Source SILGENEVE PUBLIC, 3
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 3 Dans tous les domaines où le droit fédéral impose le traitement identique des partenaires enregistrés et des
+
 conjoints, les dispositions de la législation cantonale relatives aux personnes mariées s’appliquent par analogie
 aux partenaires enregistrés.(10)
 Art. 11
@@ -255,7 +249,10 @@ obligations).
 a) intenter l’action en annulation de mariage (art. 106 CC);
 b) défendre à l’action en paternité (art. 261, al. 2, CC);
 c) intenter l’action en annulation de partenariat enregistré (art. 9, al. 2, de la loi fédérale sur le partenariat
-enregistré entre personnes du même sexe, du 18 juin 2004).
+enregistré entre personnes du même sexe, du 18 juin 2004);
+d) prononcer l’adoption (art. 268, al. 1, CC), également en matière d’adoption prononcée en Suisse,
+conformément à la convention de La Haye sur la protection des enfants et la coopération en matière
+d’adoption internationale, du 29 mai 1993.(18)
 3 Le département compétent désigne l’office ou le service habilité à le représenter dans les procédures.
 
 Titre II
@@ -281,12 +278,12 @@ Les mandataires professionnellement qualifiés peuvent assister ou représenter 
 commission de conciliation en matière de baux et loyers, le Tribunal des baux et loyers et le Tribunal des
 prud’hommes, ainsi que devant la chambre des baux et loyers et la chambre des prud’hommes de la Cour de
 justice.
+Art. 16
+
+Langue de la procédure
 Source SILGENEVE PUBLIC, 4
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-
-Art. 16
-Langue de la procédure
 Les parties procèdent en langue française.
 Art. 17
 Médiation
@@ -345,13 +342,13 @@ pour le surplus.
 Art. 22
 Gratuité
 1 Il n’est pas prélevé de frais dans les causes soumises à la juridiction des baux et loyers.
+2 Il n’est pas alloué de dépens ni d’indemnité pour la représentation en justice dans les causes soumises à la
+juridiction des prud’hommes.
 Source SILGENEVE PUBLIC, 5
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-2 Il n’est pas alloué de dépens ni d’indemnité pour la représentation en justice dans les causes soumises à la
-
-juridiction des prud’hommes.
 3 Il n’est pas prélevé de frais judiciaires, ni alloué de dépens à la charge de l’assuré, dans les causes :
+
 a) portant sur les assurances complémentaires à l’assurance-accidents obligatoire prévue par la loi fédérale
 sur l’assurance-accidents, du 20 mai 1981, y compris celles servies par les entreprises d’assurance
 soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004;
@@ -409,13 +406,13 @@ conciliation, notamment pour favoriser la conclusion d’accords de rattrapage d
 du locataire en vue du retrait du congé.
 2 Il peut, avec l’accord des parties, les reconvoquer en présence de représentants du département chargé du
 logement et de représentants des services sociaux.
+3 Lorsqu’il est appelé à statuer sur l’exécution d’un jugement d’évacuation d’un logement, il siège en présence
+de ces représentants.
 Source SILGENEVE PUBLIC, 6
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-3 Lorsqu’il est appelé à statuer sur l’exécution d’un jugement d’évacuation d’un logement, il siège en présence
-
-de ces représentants.
 4 Après leur audition et l’audition des parties, il peut, pour des motifs humanitaires, surseoir à l’exécution du
+
 jugement d’évacuation dans la mesure nécessaire pour permettre le relogement du locataire ou du fermier.
 5 Dans ce dernier cas, la loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, est applicable.
 Est réservé le recours de l’Etat contre le locataire ou le fermier à raison des sommes qu’il a payées.
@@ -483,14 +480,14 @@ employés des communes, les policiers, les travailleurs sociaux, les éducateurs
 milieu scolaire et éducatif, les psychomotriciens et les logopédistes. (12)
 4 Les personnes astreintes à l’obligation de signaler une situation de mineur sont réputées avoir satisfait à cette
 obligation par le signalement au service de protection des mineurs.
+5 Le signalement au service de protection des mineurs comprend le nom, le prénom et l’adresse du signalant.
+Les personnes astreintes à l’obligation de faire un signalement au sens des alinéas 2 et 3 l'adressent par voie
+écrite ou électronique.
 Source SILGENEVE PUBLIC, 7
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-5 Le signalement au service de protection des mineurs comprend le nom, le prénom et l’adresse du signalant.
-
-Les personnes astreintes à l’obligation de faire un signalement au sens des alinéas 2 et 3 l'adressent par voie
-écrite ou électronique.
 6 Le service de protection des mineurs n’entre pas en matière sur les signalements et requêtes anonymes,
+
 abusifs, ou manifestement mal fondés.
 7 Si des mesures de protection de l’enfant s’avèrent nécessaires, le service de protection des mineurs saisit le
 Tribunal de protection. Demeurent réservées ses interventions dans les cas de péril.
@@ -529,7 +526,7 @@ Art. 37
 Citation
 1 La citation à comparaître est expédiée 6 jours au moins avant la date de comparution.
 2 En cas de nécessité, ce délai peut être abrégé. Dans de tels cas, la convocation peut être envoyée par
-télécopie, par courrier électronique ou par tout autre mode de communication. (7)
+télécopie, par courrier électronique ou par tout autre mode de communication.(7)
 Art. 38
 Audition des mineurs et des père et mère
 Dans les procédures concernant les mineurs, le Tribunal de protection :
@@ -545,15 +542,15 @@ d) ordonne si nécessaire les mesures utiles à l’observation éducative ou cl
 Art. 39
 Organisation de l’audition et obligation de collaborer
 1 Le Tribunal de protection n’est pas tenu de procéder à l’exhortation des parties.
+2 Conformément à l’article 448 CC, les parties et tout tiers ont l’obligation de collaborer à la procédure devant
+le Tribunal de protection. Le refus et les restrictions à l’obligation de témoigner telles que prévues par les articles
+165 et 166 CPC ne peuvent pas être invoqués devant le Tribunal de protection.
 
 Source SILGENEVE PUBLIC, 8
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-2 Conformément à l’article 448 CC, les parties et tout tiers ont l’obligation de collaborer à la procédure devant
-
-le Tribunal de protection. Le refus et les restrictions à l’obligation de témoigner telles que prévues par les articles
-165 et 166 CPC ne peuvent pas être invoqués devant le Tribunal de protection.
 3 Si, bien que régulièrement convoquée, la personne concernée ne comparaît pas, le Tribunal de protection
+
 peut la faire amener par la force publique lorsqu’une des mesures suivantes est instruite à son égard : curatelle
 de représentation, de coopération ou de portée générale, ou placement à des fins d’assistance.
 Art. 40
@@ -612,14 +609,15 @@ adressée au Tribunal de protection, dans les 10 jours de sa nomination ou de la
 récusation.
 2 Le Tribunal de protection statue après avoir entendu les parties et, s’il l’estime utile, l’expert dont la récusation
 est demandée.
-Source SILGENEVE PUBLIC, 9
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 Art. 47
 Rapport et comparution de l’expert
 1 Si l'objet de l'expertise n'exige pas d'explications écrites, le rapport est donné verbalement à l'audience à
 laquelle l’expert est régulièrement convoqué.
+Source SILGENEVE PUBLIC, 9
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 2 Si le Tribunal de protection ordonne un rapport écrit, le rapport énonce l'avis motivé de l'expert. Il est daté,
+
 signé et remis au greffe en 2 exemplaires.
 3 Si plusieurs experts ont été désignés et font un rapport commun, ils établissent leur rapport après en avoir
 conféré entre eux. En cas de diversité d'opinions, le rapport énonce l'avis de chacun d'eux.
@@ -682,17 +680,20 @@ Chapitre II
 
 Procédure en matière de placement à des fins d’assistance (art. 426 à
 439 CC)
-Source SILGENEVE PUBLIC, 10
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 
 Section 1
 
 Droit applicable – Compétence générale
 
 Art. 54
+
 Compétences du Tribunal de protection
-1 Le Tribunal de protection prend les mesures prévues par les articles 426 et suivants CC et intervient
+Source SILGENEVE PUBLIC, 10
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
+1 Le
+
+Tribunal de protection prend les mesures prévues par les articles 426 et suivants CC et intervient
 conformément aux dispositions de la présente loi.
 2 Lorsqu’il se prononce sur la prolongation du placement ou dans les cas de recours, le Tribunal de protection
 a accès aux éléments pertinents du dossier médical de la personne concernée.
@@ -749,12 +750,12 @@ Décision de placement
 1 La décision de placement du médecin est fondée sur l’article 426, alinéa 1, CC.
 2 Cette décision est établie en 2 exemplaires qui sont remis à la personne concernée et à l’institution de santé.
 3 La décision informe la personne concernée de ses droits, conformément aux articles 430 et 439 CC.
+Art. 62
+
+Appel à la force publique
 Source SILGENEVE PUBLIC, 11
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-
-Art. 62
-Appel à la force publique
 S'il y a lieu, le médecin fait appel à des personnes qualifiées ou, s'il n'est pas possible de procéder autrement,
 à la force publique afin de faire exécuter le placement.
 Art. 63
@@ -816,12 +817,13 @@ Art. 70
 Requête de fin de placement
 1 La personne concernée, ses proches, la personne habilitée à décider des soins en son nom, la personne de
 confiance choisie par la personne concernée ou le médecin responsable du service dans lequel la prise en
+charge a lieu peuvent en tout temps adresser une requête au Tribunal de protection visant à mettre fin au
+placement.
 Source SILGENEVE PUBLIC, 12
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-charge a lieu peuvent en tout temps adresser une requête au Tribunal de protection visant à mettre fin au
-placement.
 2 Le Tribunal de protection doit statuer dans les 5 jours ouvrables.
+
 Art. 71
 Information au Tribunal de protection
 Toute sortie sans autorisation, réhospitalisation, décès ou accident grave d’une personne placée par le Tribunal
@@ -891,13 +893,11 @@ Art. 78A(7) Collaboration de tiers et coordination dans la protection de la jeun
 1 Lors de l'examen de la situation personnelle du mineur, le Tribunal de protection collabore avec les autorités,
 services et professionnels chargés des mesures de droit civil pour la protection de l'enfance, du droit pénal des
 mineurs et d'autres formes d'aide à la jeunesse; il requiert les renseignements dont il a besoin.
+2 Ces autorités, services et professionnels sont tenus de fournir les renseignements demandés; le secret
+professionnel est réservé (art. 448 et 453 CC, applicables par analogie).
 Source SILGENEVE PUBLIC, 13
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-2 Ces
-
-autorités, services et professionnels sont tenus de fournir les renseignements demandés; le secret
-professionnel est réservé (art. 448 et 453 CC, applicables par analogie).
 Art. 78B(17) Validation des mesures superprovisionnelles
 En cas de retrait du droit de déterminer le lieu de résidence de l’enfant, de retrait de sa garde de fait ou de
 suspension d’un droit à des relations personnelles, le Tribunal de protection rend, dans un délai de 30 jours dès
@@ -958,17 +958,15 @@ indiquant la mesure envisagée.
 3 Ceux-ci désignent les collaborateurs qui peuvent être nommés comme curateurs et qui répondent chacun
 valablement de l'exécution du mandat.
 Art. 86
-
 Inventaire
-
-Source SILGENEVE PUBLIC, 14
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 1 L’inventaire prévu par l’article 405, alinéa 2, CC est dressé dans les 3 mois, conformément aux articles 106 à
-
 109 de la présente loi.
 2 L’inventaire public prévu par l’article 405, alinéa 3, CC est dressé conformément aux dispositions régissant
 l’inventaire public du droit des successions (art. 580 et ss CC).
+Source SILGENEVE PUBLIC, 14
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
+
 Art. 87
 Rapport d’activité et rémunération du curateur
 1 Lors de la remise de son compte de curatelle (art. 410 et 411 CC), le curateur doit présenter un rapport écrit
@@ -1032,15 +1030,15 @@ majeurs ayant connu le de cujus et ne tombant pas, par rapport à ce dernier, so
 prévue à l'article 503 CC.
 2 En cas d'existence de dispositions pour cause de mort, la qualité d'héritier est attestée, dans le cadre de
 l'article 559 CC, par un certificat d'héritier dressé selon les modalités prévues à l'alinéa 1, complété par la
-Source SILGENEVE PUBLIC, 15
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 mention des dispositions pour cause de mort et l'attestation que le délai d'opposition au testament est échu. Le
 certificat d'héritier est homologué par la Justice de paix.
 
 Chapitre II
 
 Scellés
+Source SILGENEVE PUBLIC, 15
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 
 Section 1
 
@@ -1100,13 +1098,14 @@ dont l'existence est annoncée.
 suscription, s'il y en a, et en paraphe l'enveloppe, avec les parties présentes.
 3 L'ouverture d'un pli ou d'un paquet cachetés se fait en présence du ou des destinataires éventuellement
 mentionnés.
-Source SILGENEVE PUBLIC, 16
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 Art. 100 En cas d'inventaire civil
 1 Lorsqu'un inventaire ordonné en application des articles 490 ou 553 CC est clos, les scellés ne peuvent être
 apposés à moins que l'inventaire ne soit attaqué.
+Source SILGENEVE PUBLIC, 16
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 2 Si l'apposition des scellés est requise pendant le cours de l'inventaire, les scellés ne sont apposés que pour
+
 les objets non inventoriés.
 
 Section 2
@@ -1161,14 +1160,13 @@ c) le procès-verbal comprend en outre :
 1° la date de l'ouverture et de la clôture de l'inventaire,
 2° la signature des comparants et déclarants ou, à défaut, un constat de carence.
 2 Sur la base de l'inventaire, le juge de paix rend une ordonnance de clôture de la procédure d'inventaire.
-Source SILGENEVE PUBLIC, 17
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 
 Chapitre IV
 
 Ouverture des testaments
+Source SILGENEVE PUBLIC, 17
 
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 Art. 110 Procédure
 1 Tout testament découvert lors du décès est remis sans délai au juge de paix qui procède à son ouverture (art.
 557 CC); lorsque le testament est public, le notaire qui en a la minute en remet une expédition au juge de paix
@@ -1223,10 +1221,6 @@ Art. 118 Curateur
 Dans les cas prévus aux articles 548, alinéa 1, et 609, alinéas 1 et 2, CC, le juge de paix commet un curateur
 pour intervenir au partage en lieu et place de l'héritier.
 
-Source SILGENEVE PUBLIC, 18
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-
 Titre V
 
 Droits réels et registre foncier
@@ -1234,6 +1228,9 @@ Droits réels et registre foncier
 Chapitre I
 
 Droits réels
+Source SILGENEVE PUBLIC, 18
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 
 Section 1
 
@@ -1289,18 +1286,16 @@ nécessaires pour que le nouvel ouvrage ne soit pas nuisible aux droits de l'aut
 Art. 127 Ecoulement des eaux pluviales
 Tout propriétaire doit établir les toits de manière que les eaux pluviales s'écoulent sur son terrain ou sur la voie
 publique; il ne peut les faire verser sur le fonds de son voisin.
-Art. 128
-
-Droit transitoire
-Source SILGENEVE PUBLIC, 19
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
+Art. 128 Droit transitoire
 Les jours et vues construits avant le 20 avril 1929 demeurent régis par l'ancien droit en vigueur au 1 er janvier
 1998.
 
 Section 4
 
 Plantations et clôtures
+Source SILGENEVE PUBLIC, 19
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 
 Sous-section 1 Plantations
 Art. 129 Plantation des arbres et haies
@@ -1353,17 +1348,14 @@ Art. 133 Renonciation tacite
 distances et hauteurs qui ne sont plus respectées en cas de modifications cadastrales volontaires.
 2 Le renoncement inséré dans l'acte de modification cadastrale et mentionné au registre foncier devient
 opposable à tout tiers acquéreur.
-Art. 134
-
-Disposition transitoire
-Source SILGENEVE PUBLIC, 20
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
+Art. 134 Disposition transitoire
 1 Sous réserve de l'alinéa 2, les plantations existantes au 10 juillet 1999 demeurent régies par l'ancien droit
-
 dans sa teneur au 1er janvier 1998.
 2 L'article 129, alinéa 3, est applicable aux plantations existantes situées à plus de 2 mètres de la limite
 parcellaire et dont la hauteur, au 10 juillet 1999, ne dépasse pas :
+Source SILGENEVE PUBLIC, 20
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 a) 8 mètres, entre 2 et 5 mètres de la limite parcellaire;
 b) 16 mètres, entre 5 et 10 mètres de cette limite.
 
@@ -1421,17 +1413,18 @@ frais et celle des plus et moins-values relèvent de la compétence du Tribunal 
 Art. 140 Alluvion
 L'alluvion profite au propriétaire riverain, à la charge, s'il y a lieu, de laisser le marchepied, conformément aux
 règlements (art. 659 CC).
-Art. 141
-
-Relais d'une rive à l'autre
-Source SILGENEVE PUBLIC, 21
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
+Art. 141 Relais d'une rive à l'autre
 Il en est de même des relais que forme l'eau courante qui se retire insensiblement de l'une de ses rives en se
 portant sur l'autre; le propriétaire de la rive découverte profite du relais, sans que le riverain du côté opposé y
 puisse venir réclamer le terrain qu'il a perdu.
-Art. 142 Lac et étang
+Art. 142
+
+Lac et étang
+Source SILGENEVE PUBLIC, 21
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 1 Le propriétaire d'un lac ou d'un étang conserve toujours le terrain que l'eau couvre quand elle est à la hauteur
+
 de la décharge du lac ou de l'étang, encore que le volume de l'eau vienne à diminuer.
 2 Réciproquement, il n'acquiert aucun droit sur les terres riveraines que l'eau de son lac ou de son étang vient
 à couvrir dans des crues extraordinaires.
@@ -1451,7 +1444,7 @@ Art. 145 Inscription au registre foncier
 1 Les droits de propriété dérivant des articles 139 à 144 sont inscrits au registre foncier.
 Limites naturelles fluctuantes
 2 Lorsque les limites d'un immeuble par rapport au domaine public font l'objet de modifications en raison des
-effets naturels du lac ou d'un cours d'eau, la direction de l'information du territoire (14) doit requérir l'inscription au
+effets naturels du lac ou d'un cours d'eau, la direction de l'information du territoire(14) doit requérir l'inscription au
 registre foncier de la mention « limite naturelle fluctuante » pour les parcelles concernées. Les propriétaires en
 sont avisés par lettre recommandée.
 
@@ -1484,14 +1477,14 @@ Art. 147 Enumération
 1 Sont au bénéfice d'une hypothèque légale au sens de l'article 836 CC :
 a) les impôts désignés à l'article 41 de la loi relative à la perception et aux garanties des impôts des personnes
 physiques et des personnes morales, du 26 juin 2008;
-Source SILGENEVE PUBLIC, 22
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 b) les droits d’enregistrement;(13)
 c) les droits de succession;
 d) les créances résultant, au profit de l'Etat, des communes et des particuliers :
 1° de la loi sur les routes, du 28 avril 1967 (art. 91),
 2° de la loi sur le remembrement foncier urbain, du 11 juin 1965 (art. 49 à 54, 59, 105 à 108, 122 et 126),
+Source SILGENEVE PUBLIC, 22
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 3° de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9
 mars 1929 (art. 21),
 4° de la loi générale sur les zones de développement, du 29 juin 1957 (art. 8),
@@ -1556,13 +1549,12 @@ Registre foncier
 
 (14)
 
-Source SILGENEVE PUBLIC, 23
-
-rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-
 Sous-section 1 Dispositions générales
 Art. 150 Arrondissement
 Le territoire du canton de Genève forme un seul arrondissement du registre foncier (art. 953 CC).
+Source SILGENEVE PUBLIC, 23
+
+rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
 Art. 151 Organisation de l'office du registre foncier(14)
 1 Le département chargé du registre foncier (5) exerce la surveillance administrative sur ledit registre(5).
 2 Le Conseil d'Etat arrête l'organisation de l'office du registre foncier (14) et désigne les personnes autorisées à
@@ -1611,15 +1603,16 @@ Art. 158 Réquisitions et actes authentiques
 2 Les dispositions du droit fédéral demeurant réservées, le Conseil d'Etat arrête les normes fixant le contenu et
 la présentation des réquisitions donnant lieu à une inscription au registre foncier.
 3 Seules les requêtes figurant sur la réquisition sont exécutées au registre foncier.
+4 Les actes authentiques relatifs aux droits réels sur les immeubles sis dans le canton ne peuvent être
+instrumentés que par un notaire du canton.
+Art. 159
+
+Communications et transactions électroniques
 Source SILGENEVE PUBLIC, 24
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-4 Les
-
-actes authentiques relatifs aux droits réels sur les immeubles sis dans le canton ne peuvent être
-instrumentés que par un notaire du canton.
-Art. 159 Communications et transactions électroniques
 1 L'office du registre foncier(14) est autorisé à communiquer et à conduire des transactions par voie électronique.
+
 Le Conseil d'Etat règle les modalités de communication et de transaction. A cet effet, il est habilité à faire usage
 de toutes les facultés réservées aux cantons par le droit fédéral.
 2 Les notaires du canton sont autorisés à établir des expéditions électroniques des actes qu'ils instrumentent.
@@ -1668,17 +1661,15 @@ Art. 164 Réclamation
 statue en notifiant sa décision à chaque intéressé.
 2 Cette décision est susceptible de recours auprès de la chambre de surveillance de la Cour de justice dans un
 délai de 30 jours.
-Art. 165
-
-Mise en vigueur
+Art. 165 Mise en vigueur
+1 A l'expiration du délai de recours, le conservateur adresse un rapport au Conseil d'Etat qui procède, par voie
+d'arrêté, à la clôture des anciens documents et à la mise en vigueur des nouveaux.
+2 Cet arrêté est publié dans la Feuille d'avis officielle.
 Source SILGENEVE PUBLIC, 25
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-1 A l'expiration du délai de recours, le conservateur adresse un rapport au Conseil d'Etat qui procède, par voie
-
-d'arrêté, à la clôture des anciens documents et à la mise en vigueur des nouveaux.
-2 Cet arrêté est publié dans la Feuille d'avis officielle.
 3 En cas de recours portant sur des droits déterminés, le Conseil d'Etat peut néanmoins mettre en vigueur les
+
 nouveaux registres. Les droits litigieux sont dans ce cas inscrits par le conservateur à titre provisoire, jusqu'à
 décision définitive et exécutoire. Lors de l'inscription définitive, ces droits prennent le rang que leur assignait
 l'inscription d'origine.
@@ -1733,13 +1724,14 @@ mensuration officielle (au sens des art. 3 et 42, al. 2, de l’ordonnance féd�
 18 novembre 1992) sous la haute surveillance de la Direction fédérale des mensurations cadastrales.
 4 La direction de l’information du territoire (14) coordonne les travaux de mensuration officielle en fonction des
 exigences de la gestion du territoire.
+5 La direction de l’information du territoire (14) établit et met à jour les produits et les prestations cartographiques
+liés aux données de la mensuration officielle.
 Source SILGENEVE PUBLIC, 26
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-5 La direction de l’information du territoire(14) établit et met à jour les produits et les prestations cartographiques
+6 La direction de l’information du territoire (14) participe
 
-liés aux données de la mensuration officielle.
-6 La direction de l’information du territoire (14) participe à l'établissement et à la mise à jour de données de
+à l'établissement et à la mise à jour de données de
 références et de produits cartographiques relatifs à l'agglomération franco-valdo-genevoise.
 7 La direction de l’information du territoire (14) peut mandater des spécialistes en mensuration pour l'exécution de
 tout ou partie des tâches qui lui incombent.
@@ -1792,12 +1784,12 @@ la mention peut être radiée.
 4 Le règlement sur la mensuration officielle et les cadastres des restrictions de droit public à la propriété foncière,
 du sous-sol et 3D(14), du 24 juin 2015, et les directives de la direction de l'information du territoire(14) précisent les
 conditions techniques et financières d'exécution et d'inscription au registre foncier de telles mutations.
+Art. 176(3) Construction débordant une limite
 Source SILGENEVE PUBLIC, 27
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-
-Art. 176(3) Construction débordant une limite
 1 Suite à une mutation de projet avec abornement différé, si une construction prévue en limite de parcelles
+
 déborde la limite de parcelles, l'ingénieur géomètre officiel doit, lorsque ce débordement est de peu
 d'importance, procéder d'office aux rectifications de limites.
 2 A cette fin, il doit préalablement soumettre pour accord un projet de tableau de mutation aux propriétaires
@@ -1849,12 +1841,11 @@ a) les piquets, marques ou signes de délimitation;
 b) les bornes, chevilles ou autres signes de démarcation;
 c) les signes de démarcation territoriaux;
 d) les points fixes ou signaux de mensuration.
+2 Les frais de rétablissement sont à la charge des personnes responsables, soit les propriétaires des biensfonds pour les lettres a et b ci-dessus.
 Source SILGENEVE PUBLIC, 28
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
-2 Les frais de rétablissement sont à la charge des personnes responsables, soit les propriétaires des biens-
 
-fonds pour les lettres a et b ci-dessus.
 Art. 184(3) Amende
 1 Est puni de l'amende celui qui supprime, dégrade, détruit ou déplace les points fixes de la mensuration et les
 repères de nivellement placés par les soins des autorités fédérales ou cantonales dans le territoire du canton,
@@ -1913,6 +1904,7 @@ forme authentique sont annexés à l'acte.
 Art. 206
 
 Publications
+
 Source SILGENEVE PUBLIC, 29
 
 rsGE E 1 05: Loi d'application du code civil suisse et d'autres lois fédérales en matière civile ...
@@ -2062,7 +2054,7 @@ Art. 228 Registre du commerce – Préposé
 1 La tenue du registre du commerce est assurée par un préposé, assisté de substituts ou d’adjoints.
 2 Le préposé est responsable de la conservation de l’ancien registre des régimes matrimoniaux.
 Art. 229 Département chargé de la sécurité(14) et département chargé de la santé(14)
-1 Le département chargé de la sécurité(14) est compétent pour les avis concernant les enfants trouvés (art. 330
+1 Le département chargé de la sécurité (14) est compétent pour les avis concernant les enfants trouvés (art. 330
 CC).
 2 Il est également compétent pour :
 a) la défense de pénétrer, de circuler ou de stationner sur le fonds d'autrui (art. 641 et 699 CC);
@@ -2187,7 +2179,7 @@ Les inscriptions hypothécaires non périmées le 31 décembre 1911 rendent impr
 l'article 807 CC, les créances qu'elles garantissent et n'ont dès cette date plus besoin d'être renouvelées
 (art. 807 CC).
 Art. 247 Droits distincts et permanents
-Les droits distincts et permanents inscrits au registre foncier avant le 1er janvier 1982, dont l'assiette est modifiée
+Les droits distincts et permanents inscrits au registre foncier avant le 1 er janvier 1982, dont l'assiette est modifiée
 ou la durée étendue, doivent être figurés sur le plan du registre foncier, conformément aux dispositions de
 l'article 194 de la présente loi.
 Art. 248 Exemption de publication
@@ -2219,7 +2211,7 @@ Sont abrogées :
 a) la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010;
 b) la loi concernant la privation de liberté à des fins d’assistance, du 7 avril 2006;
 c) la loi sur les repères de la mensuration cadastrale, du 16 mars 1912;(3)
-d) la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979.(3)
+d) la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979. (3)
 Art. 252(6) Dispositions transitoires(10)
 1 Les articles 15, 22, alinéa 1, et 30 de la présente loi succèdent et correspondent, inchangés, aux articles de
 la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010,
@@ -2345,6 +2337,7 @@ section 2 du chap. II du titre V, 170
 15. n.t. : 22/5
 16. n. : 147/1d 17°
 17. n. : 78B
+18. n. : 12A/2d; n.t. : 6
 
 26.02.2016
 
@@ -2375,9 +2368,11 @@ section 2 du chap. II du titre V, 170
 13.09.2019
 22.11.2019
 27.01.2023
+27.01.2023
 
 09.11.2019
 25.01.2020
 25.03.2023
+01.09.2023
 
 Source SILGENEVE PUBLIC, 36
