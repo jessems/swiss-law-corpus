@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordinanza del 15 ottobre 2008 sul Registro nazionale di polizia"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2008-701-20230101-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2008-701-20230901-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>sul Registro nazionale di polizia
 
-del 15 ottobre 2008 (Stato 1° gennaio 2023)
+del 15 ottobre 2008 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -36,11 +36,11 @@ La presente ordinanza disciplina la gestione e l’utilizzazione del Registro na
 Al Registro sono collegati i sistemi d’informazione seguenti:
 
 - a. il sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli dell’Ufficio federale di polizia (IPAS) di cui agli articoli 12 e 14 LSIP;
-- b. il sistema d’informazione della Polizia giudiziaria federale (JANUS) di cui agli articoli 10, 11 e 13 LSIP;
+- b.[^2] il sistema nazionale di indagine (SNI) di cui agli articoli 10–13 e 18 LSIP;
 - c. il sistema di ricerca informatizzato di polizia (RIPOL) di cui all’articolo 15 LSIP;
 - d. la parte nazionale del sistema d’informazione Schengen di cui all’articolo 16 LSIP.
 
-<sup>3</sup> Non sono collegate al Registro le categorie di dati di cui all’articolo 4 capoverso 1 lettere e–f dell’ordinanza IPAS del 15 ottobre 2008[^2].
+<sup>3</sup> Non sono collegate al Registro le categorie di dati di cui all’articolo 4 capoverso 1 lettere e–f dell’ordinanza IPAS del 15 ottobre 2008[^3].
 
 <sup>4</sup> Al Registro possono inoltre essere collegati i sistemi d’informazione di polizia dei Cantoni.
 
@@ -75,18 +75,19 @@ Ai dati elencati nell’articolo 4 hanno accesso, per mezzo di una procedura di 
 
 - a. la Polizia giudiziaria federale;
 - b. il Ministero pubblico della Confederazione;
-- c.[^3] il Servizio delle attività informative della Confederazione;
+- c.[^4] il Servizio delle attività informative della Confederazione;
 - d. il Servizio federale di sicurezza;
 - e. l’Ufficio di comunicazione in materia di riciclaggio di denaro;
 - f. il servizio incaricato della gestione del RIPOL;
-- g. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^4] sull’assistenza internazionale in materia penale;
-- h.[^5] il Corpo delle guardie di confine e la divisione principale Antifrode doganale;
+- g. l’Ufficio federale di giustizia, per l’adempimento dei compiti conferitigli dalla legge federale del 20 marzo 1981[^5] sull’assistenza internazionale in materia penale;
+- h.[^6] il Corpo delle guardie di confine e la divisione principale Antifrode doganale;
 - i. le autorità della giustizia militare;
 - j. il Comando della sicurezza militare, per l’adempimento dei suoi compiti di polizia giudiziaria e di polizia di sicurezza in ambito militare;
-- k.[^6] le autorità incaricate di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 della legge federale del 21 marzo1997[^7] sulle misure per la salvaguardia della sicurezza interna (LMSI);
+- k.[^7] le autorità incaricate di effettuare i controlli di sicurezza conformemente all’articolo 21 capoverso 1 della legge federale del 21 marzo1997[^8] sulle misure per la salvaguardia della sicurezza interna (LMSI);
 - l. il consulente per la protezione dei dati di fedpol;
 - m. il responsabile di progetto e gli amministratori di sistema del fornitore di servizi informatici incaricato dal Dipartimento federale di giustizia e polizia per la manutenzione tecnica del sistema;
-- n.[^8] il servizio di fedpol competente per l’adempimento dei compiti secondo la legge federale del 25 settembre 2020[^9] sui precursori di sostanze esplodenti.
+- n.[^9] il servizio di fedpol competente per l’adempimento dei compiti secondo la legge federale del 25 settembre 2020[^10] sui precursori di sostanze esplodenti;
+- o.[^11] la Segreteria di Stato della migrazione per l’adempimento dei suoi compiti ai sensi degli articoli 5 capoverso 1 lettera c, 98*c* e 99 della legge federale del 16 dicembre 2005[^12] sugli stranieri e la loro integrazione nonché degli articoli 5*a*, 26 capoverso 2 e 53 lettera b della legge del 26 giugno 1998[^13] sull’asilo.
 
 <sup>2</sup>
 
@@ -101,17 +102,17 @@ Ai dati elencati nell’articolo 4 hanno inoltre accesso per mezzo di una proced
 
 La durata di conservazione dei dati è retta:
 
-- a. per i dati del sistema IPAS, dall’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^10];
-- b. per i dati del sistema JANUS, dall’articolo 22 dell’ordinanza JANUS del 15 ottobre 2008[^11];
-- c. per i dati del sistema RIPOL, dall’articolo 20 dell’ordinanza RIPOL del 15 ottobre 2008[^12];
-- d. per i dati del sistema N-SIS, dagli articoli 43–45 dell’ordinanza N-SIS del 7 maggio 2008[^13];
+- a. per i dati del sistema IPAS, dall’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^14];
+- b.[^15] per i dati del sistema SNI, dall’articolo 22 dell’ordinanza del 15 ottobre 2008<sup>[^16]</sup> sul sistema nazionale di indagine;
+- c. per i dati del sistema RIPOL, dall’articolo 20 dell’ordinanza RIPOL del 15 ottobre 2008[^17];
+- d. per i dati del sistema N-SIS, dagli articoli 43–45 dell’ordinanza N-SIS del 7 maggio 2008[^18];
 - e. per i dati dei sistemi d’informazione di polizia dei Cantoni partecipanti, dal diritto cantonale applicabile.
 
 ###### Art. 7 Archiviazione
 
-<sup>1</sup> In virtù dell’articolo 21 della legge federale del 19 giugno 1992[^14] sulla protezione dei dati, la consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di cui all’articolo 2 capoverso 2 lettere a–c è retta dalla legge federale del 26 giugno 1998[^15] sull’archiviazione.
+<sup>1</sup> La consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di cui all’articolo 2 capoverso 2 lettere a–c è retta dall’articolo 38 della legge federale del 25 settembre 2020[^19] sulla protezione dei dati e dalla legge federale del 26 giugno 1998[^20] sull’archiviazione.[^21]
 
-<sup>2</sup> La consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di cui all’articolo 2 capoverso 2 lettera d è disciplinata dall’articolo 47 dell’ordinanza N-SIS del 7 maggio 2008[^16].
+<sup>2</sup> La consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di cui all’articolo 2 capoverso 2 lettera d è disciplinata dall’articolo 47 dell’ordinanza N-SIS del 7 maggio 2008[^22].
 
 <sup>3</sup> La consegna per l’archiviazione di dati provenienti dai sistemi d’informazione di polizia dei Cantoni partecipanti è disciplinata dal diritto cantonale applicabile.
 
@@ -121,12 +122,12 @@ La durata di conservazione dei dati è retta:
 
 <sup>1</sup>
 
-Il diritto delle persone iscritte nel Registro all’accesso, alla rettifica e alla cancellazione dei dati è retto:
+Il diritto delle persone iscritte nel Registro all’accesso, alla rettifica e alla distruzione dei dati è retto:[^23]
 
-- a. per le registrazioni del sistema JANUS, dall’articolo 25 dell’ordinanza JANUS del 15 ottobre 2008[^17];
-- b. per le registrazioni del sistema IPAS, dall’articolo 11 dell’ordinanza IPAS del 15 ottobre 2008[^18];
-- c. per le registrazioni del sistema RIPOL, dall’articolo 17 dell’ordinanza RIPOL 15 ottobre 2008[^19];
-- d. per le registrazioni del sistema N-SIS, dagli articoli 49–50 dell’ordinanza N‑SIS del 7 maggio 2008[^20];
+- a.[^24] per le registrazioni del sistema SNI, dall’articolo 25 dell’ordinanza del 15 ottobre 2008[^25] sul sistema nazionale di indagine;
+- b. per le registrazioni del sistema IPAS, dall’articolo 11 dell’ordinanza IPAS del 15 ottobre 2008[^26];
+- c.[^27] per le registrazioni del sistema RIPOL, dall’articolo 13 dell’ordinanza RIPOL del 26 ottobre 2016[^28];
+- d.[^29] per le registrazioni del sistema N-SIS, dall’articolo 50 dell’ordinanza N-SIS dell’8 marzo 2013[^30];
 - e. per le registrazioni dai sistemi d’informazione di polizia dei Cantoni partecipanti, dal diritto cantonale applicabile.
 - [tab] <sup>2</sup> Le persone i cui dati non sono stati trattati nei sistemi ne sono informate da fedpol tre anni dopo la ricezione della loro richiesta.
 
@@ -149,7 +150,7 @@ Il consulente per la protezione dei dati può esaminare il verbale per i seguent
 - a. con riferimento a persone: per accertare violazioni della protezione dei dati;
 - b. in modo statistico e anonimo: per lo sviluppo e l’ottimizzazione del sistema.
 
-<sup>3</sup> I verbali sono conservati per un anno.
+<sup>3</sup> I verbali sono conservati per un anno, separatamente dal sistema in cui sono trattati i dati personali.[^31]
 
 ###### Art. 12 Sicurezza dei dati
 
@@ -157,8 +158,8 @@ Il consulente per la protezione dei dati può esaminare il verbale per i seguent
 
 Per la salvaguardia della sicurezza dei dati si applicano:
 
-- a. l’ordinanza del 14 giugno 1993[^21] relativa alla legge federale sulla protezione dei dati;
-- b. l’ordinanza del 27 maggio 2020[^22] sui ciber-rischi.[^23]
+- a.[^32] l’ordinanza del 31 agosto 2022<sup>[^33]</sup> sulla protezione dei dati;
+- b. l’ordinanza del 27 maggio 2020[^34] sui ciber-rischi.[^35]
 
 <sup>2</sup> I servizi collegati prendono i provvedimenti tecnici e organizzativi necessari conformemente alle disposizioni in materia di protezione dei dati, al fine di impedire l’accesso ai dati alle persone non autorizzate.
 
@@ -182,7 +183,7 @@ b. per l’installazione e la gestione della distribuzione capillare sul loro te
 
 ###### Art. 15 Diritto previgente: abrogazione
 
-L’ordinanza del 22 novembre 2006[^24] sulla fase pilota del Registro nazionale di polizia è abrogata.
+L’ordinanza del 22 novembre 2006[^36] sulla fase pilota del Registro nazionale di polizia è abrogata.
 
 ###### Art. 16 Entrata in vigore
 
@@ -206,15 +207,20 @@ vide = nessun accesso
 | Servizio giuridico | X | X | X | X | X |
 | Ufficio di comunicazione in materia di riciclaggio di denaro | X | X | X | X | X |
 
-## Polizia giudiziaria federale
+## fedpol – Sistemi di polizia e identificazione (SPI)
 
-|  | Identificazione delle persone | Data dell’iscri-zione | Motivo dell’iscri-zione | Autorità competente | Fonte d’informa-zione |
+|  | Identificazione delle persone | Data dell’iscrizione | Motivo dell’iscrizione | Autorità competente | Fonte d’informazione |
 |---|---|---|---|---|---|
-| Centrale operativa Com I | X | X | X | X | X |
-| Commissariato Controllo JANUS & IPAS | X | X | X | X | X |
-| Divisione Coordinazione | X | X | X | X | X |
-| Divisioni Indagini, Osservazione e Comando | X | X | X | X | X |
-| Servizio di protezione dei testimoni | X | X | X | X | X |
+| Sistemi di polizia | X | X | X | X | X |
+| Uffici centrali Esplosivi e Armi | X | X | X | X | X |
+| Servizio di sorveglianza di fedpol | X | X | X | X | X |
+| C SPI | X | X | X | X | X |
+
+## Polizia giudiziaria federale (PGF)
+
+|  | Identificazione delle persone | Data dell’iscrizione | Motivo dell’iscrizione | Autorità competente | Fonte d’informazione |
+|---|---|---|---|---|---|
+| Collab. e C PGF | X | X | X | X | X |
 
 ## Ministero pubblico della Confederazione
 
@@ -230,23 +236,28 @@ vide = nessun accesso
 | Consulente per la protezione dei dati | X | X | X | X | X |
 | Comitato operativo del Ministero pubblico | X | X | X | X | X |
 
-## Cooperazione internazionale di polizia
+## Cooperazione internazionale di polizia (CIP)
 
-|  | Identificazione delle persone | Data dell’iscri-zione | Motivo dell’iscri-zione | Autorità competente | Fonte d’informa-zione |
+|  | Identificazione delle persone | Data dell’iscrizione | Motivo dell’iscrizione | Autorità competente | Fonte d’informazione |
 |---|---|---|---|---|---|
-| Divisione Interventi e ricerche | X | X | X | X | X |
-| Divisione Cooperazione operativa di polizia | X | X | X | X | X |
+| Centrale operativa e d’allarme / SIRENE CH | X | X | X | X | X |
+| Cooperazione operativa di polizia | X | X | X | X | X |
+| Affari internazionali | X | X | X | X | X |
+| Gestione e pianificazione | X | X | X | X | X |
+| C CIP | X | X | X | X | X |
 
-## Servizio federale di sicurezza
+## Servizio federale di sicurezza (SFS)
 
-|  | Identificazione delle persone | Data dell’iscri-zione | Motivo dell’iscri-zione | Autorità competente | Fonte d’informa-zione |
+|  | Identificazione delle persone | Data dell’iscrizione | Motivo dell’iscrizione | Autorità competente | Fonte d’informazione |
 |---|---|---|---|---|---|
-| Settore Analisi dei rischi | X | X | X | X | X |
-| Divisione Sicurezza delle persone | X | X | X | X | X |
-| Commissariato Sicurezza dei magistrati e delle rappresentanze estere | X | X | X | X | X |
-| Commissariato Sicurezza dei visitatori stranieri | X | X | X | X | X |
-| Divisione Sicurezza degli edifici | X | X | X | X | X |
-| Sezione Protezione degli immobili | X | X | X | X | X |
+| Capodivisione Impieghi, formazione e pianificazione | X | X | X | X | X |
+| Protezione e vigilanza BEWA | X | X | X | X | X |
+| SIBEL | X | X | X | X | X |
+| Capodivisione Sicurezza persone ed edifici | X | X | X | X | X |
+| Situazione della minaccia GELA | X | X | X | X | X |
+| Gestione minacce e sicurezza edifici | X | X | X | X | X |
+| Protezione persone ed edifici | X | X | X | X | X |
+| C SFS | X | X | X | X | X |
 
 ## Servizi
 
@@ -324,27 +335,55 @@ vide = nessun accesso
 |---|---|---|---|---|---|
 | Responsabile di progetto e amministratori di sistema | X | X | X | X | X |
 
+## Prevenzione della criminalità e diritto
+
+|  | Identificazione delle persone | Data dell’iscrizione | Motivo dell’iscrizione | Autorità competente | Fonte d’informazione |
+|---|---|---|---|---|---|
+| Consulente per la protezione dei dati e suppl. | X | X | X | X | X |
+| Punto nazionale d’informazione sul calcio | X | X | X | X | X |
+| Prevenzione della criminalità | X | X | X | X | X |
+| Ufficio di comunicazione in materia di riciclaggio di denaro | X | X | X | X | X |
+
+## Segreteria di Stato della migrazione
+
+|  | Identificazione delle persone | Data dell’iscrizione | Motivo dell’iscrizione | Autorità competente | Fonte d’informazione |
+|---|---|---|---|---|---|
+| Relatore specializzato Sicurezza | X | X | X | X | X |
+| Sezione Identificazione e consultazione visti | X | X | X | X | X |
+
 [^1]: RS 361
-[^2]: RS 361.2
-[^3]: Nuovo testo giusta l’all. 4 n. II 17 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-[^4]: RS 351.1
-[^5]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4613).
-[^6]: Nuovo testo giusta l’all. 3 n. 5 dell’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
-[^7]: RS 120
-[^8]: Introdotto dall’all. 2 n. 8 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
-[^9]: RS 941.42
-[^10]: RS 361.2
-[^11]: RS 360.2
-[^12]: RS 361.0
-[^13]: [RU 2008 2229, 4943, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
-[^14]: RS 235.1
-[^15]: RS 152.1
-[^16]: [RU 2008 2229, 4943, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
-[^17]: RS 360.2
-[^18]: RS 361.2
-[^19]: RS 361.0
-[^20]: [RU 2008 2229, 4943, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
-[^21]: RS 235.11
-[^22]: RS 120.73
-[^23]: Nuovo testo giusta l’all. n. 21 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^24]: [RU 2006 4875, 2008 3215]
+[^2]: Nuovo testo giusta l’all. 3 n. 3 dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^3]: RS 361.2
+[^4]: Nuovo testo giusta l’all. 4 n. II 17 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^5]: RS 351.1
+[^6]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4613).
+[^7]: Nuovo testo giusta l’all. 3 n. 5 dell’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
+[^8]: RS 120
+[^9]: Introdotta dall’all. 2 n. 8 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^10]: RS 941.42
+[^11]: Introdotta dall’all. 3 n. 3 dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^12]: RS 142.20
+[^13]: RS 142.31
+[^14]: RS 361.2
+[^15]: Nuovo testo giusta l’all. 3 n. 3 dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^16]: RS 360.2
+[^17]: RS 361.0
+[^18]: [RU 2008 2229, 4943, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^19]: RS 235.1
+[^20]: RS 152.1
+[^21]: Nuovo testo giusta l’all. 2 n. II 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^22]: [RU 2008 2229, 4943, 6305 all. n. 17; 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
+[^23]: Nuovo testo giusta l’all. 2 n. II 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^24]: Nuovo testo giusta l’all. 3 n. 3 dell’O del 16 ago. 2023, in vigore dal 1° set. 2023 (RU 2023 464).
+[^25]: RS 360.2
+[^26]: RS 361.2
+[^27]: Nuovo testo giusta l’all. 2 n. II 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^28]: RS 361.0
+[^29]: Nuovo testo giusta l’all. 2 n. II 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^30]: RS 362.0
+[^31]: Nuovo testo giusta l’all. 2 n. II 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^32]: Nuovo testo giusta l’all. 2 n. II 45 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^33]: RS 235.1
+[^34]: RS 120.73
+[^35]: Nuovo testo giusta l’all. n. 21 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^36]: [RU 2006 4875, 2008 3215]
