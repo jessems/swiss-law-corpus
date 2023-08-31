@@ -4,8 +4,8 @@ sr: "150.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/663"
 title: "Bundesgesetz vom 20. März 2009 über die Kommission zur Verhütung von Folter"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/663/20100101/de/xml/fedlex-data-admin-ch-eli-cc-2009-663-20100101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/663/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2009-663-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Bundesgesetz<br>über die Kommission zur Verhütung von Folter
 
-vom 20. März 2009 (Stand am 1. Januar 2010)
+vom 20. März 2009 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 54 Absatz 1 der Bundesverfassung[^1],<br>in Ausführung des Fakultativprotokolls vom 18. Dezember 2002[^2]<br>zum Übereinkommen gegen Folter und andere grausame, unmenschliche <br>oder erniedrigende Behandlung oder Strafe,<br>nach Einsicht in die Botschaft des Bundesrates vom 8. Dezember 2006[^3],
+gestützt auf Artikel 54 Absatz 1 der Bundesverfassung[^1], <br>in Ausführung des Fakultativprotokolls vom 18. Dezember 2002[^2] <br>zum Übereinkommen gegen Folter und andere grausame, unmenschliche <br>oder erniedrigende Behandlung oder Strafe, <br>nach Einsicht in die Botschaft des Bundesrates vom 8. Dezember 2006[^3],
 
 beschliesst:
 
@@ -98,13 +98,13 @@ Die Kommission hat Zugang zu denjenigen Informationen, die sie zur Erfüllung ih
 
 ###### Art. 10 Datenschutz
 
-<sup>1</sup> Die Kommission darf besonders schützenswerte und andere Personendaten nach dem Bundesgesetz vom 19. Juni 1992[^5] über den Datenschutz bearbeiten, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist und diese Daten die Situation von Personen betreffen, denen die Freiheit entzogen ist.
+<sup>1</sup> Die Kommission darf besonders schützenswerte und andere Personendaten nach dem Datenschutzgesetz vom 25. September 2020[^5] bearbeiten, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist und diese Daten die Situation von Personen betreffen, denen die Freiheit entzogen ist.[^6]
 
 <sup>2</sup> Personendaten dürfen nur bekannt gegeben werden, wenn die betroffene Person ausdrücklich eingewilligt hat.
 
 ###### Art. 11 Amts- und Berufsgeheimnis
 
-<sup>1</sup> Die Kommissionsmitglieder und die von ihr beigezogenen Personen unterstehen dem Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches[^6].
+<sup>1</sup> Die Kommissionsmitglieder und die von ihr beigezogenen Personen unterstehen dem Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches[^7].
 
 <sup>2</sup> Die Kommission kann ihre Mitglieder und die von ihr beigezogenen Personen vom Amtsgeheimnis oder gegebenenfalls vom Berufsgeheimnis nach Artikel 321 des Strafgesetzbuches entbinden für Geheimnisse, die ihnen im Rahmen ihrer Tätigkeit anvertraut worden sind oder die sie in diesem Rahmen wahrgenommen haben. In dringenden Fällen entscheidet die Präsidentin oder der Präsident der Kommission.
 
@@ -120,12 +120,13 @@ Die Kommission hat Zugang zu denjenigen Informationen, die sie zur Erfüllung ih
 
 Die erste Präsidentin oder der erste Präsident der Kommission wird vom Bundesrat bestimmt.
 
-Datum des Inkrafttretens: 1. Januar 2010[^7]
+Datum des Inkrafttretens: 1. Januar 2010[^8]
 
 [^1]: SR 101
 [^2]: SR 0.105.1
 [^3]: BBl 2007 265
 [^4]: SR 0.105
 [^5]: SR 235.1
-[^6]: SR 311.0
-[^7]: BRB vom 21. Okt. 2009 (AS 2009 5443 5444. BBl 2007 265)
+[^6]: Fassung gemäss Anhang 1 Ziff. II 8 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^7]: SR 311.0
+[^8]: BRB vom 21. Okt. 2009 (AS 2009 5443)
