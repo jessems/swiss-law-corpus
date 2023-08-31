@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "332.11"
 title: "Verordnung über den Schutz der Moore und Trockenstandorte"
 lang: "de"
-version: "2017-05-17"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/332.11/versions/659/show_as_json"
+version: "2023-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/332.11/versions/1140/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13749"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Schutz der Moore und Trockenstandorte
 
 (Biotopschutzverordnung, BSchV)
 
-vom 04.04.2017 (Stand 17.05.2017)
+vom 04.04.2017 (Stand 01.09.2023)
 
 Der Regierungsrat von Nidwalden,
 
@@ -81,7 +81,7 @@ beschliesst:
 <sup>3</sup> Erlaubt sind:
 
 - 1. von der Fachstelle für Natur- und Landschaftsschutz angeordnete Massnahmen zur Förderung der Schutzziele oder zur Bekämpfung von gebietsfremden Tier- und Pflanzenarten, die sich negativ auf die standortgerechten einheimischen Arten auswirken;
-- 2. vom Amt für Wald und Energie angeordnete Massnahmen zur Pflege von Waldareal; die Fachstelle für Natur- und Landschaftsschutz ist anzuhören.
+- 2. \* vom Amt für Wald und Naturgefahren angeordnete Massnahmen zur Pflege von Waldareal; die Fachstelle für Natur- und Landschaftsschutz ist anzuhören.
 
 ###### § 6 Verträge 1. über die Pflege und Bewirtschaftung
 
@@ -107,7 +107,7 @@ beschliesst:
 
 <sup>1</sup> Die Direktion kann unter Beachtung des Bundesrechts von den Schutzbestimmungen dieser Verordnung Ausnahmen bewilligen, wenn die Voraussetzungen gemäss Art. 25 NSchG[^8] erfüllt sind.
 
-<sup>2</sup> Wird durch ein Vorhaben Waldgebiet berührt, hat die Direktion das Amt für Wald und Energie anzuhören.
+<sup>2</sup> Wird durch ein Vorhaben Waldgebiet berührt, hat die Direktion das Amt für Wald und Naturgefahren anzuhören. \*
 
 <sup>3</sup> Die Ausnahmebewilligung befreit nicht von der Einholung der im Bundesrecht und im kantonalen Recht vorgesehenen Bewilligungen.
 
@@ -306,12 +306,16 @@ A 2017, 680
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 04.04.2017 | 17.05.2017 | Erlass | Erstfassung | A 2017, 680 |
+| 16.05.2023 | 01.09.2023 | § 5 Abs. 3, 2. | geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 9 Abs. 2 | geändert | 2023-018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.04.2017 | 17.05.2017 | Erstfassung | A 2017, 680 |
+| § 5 Abs. 3, 2. | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
+| § 9 Abs. 2 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
 
 [^1]: SR 451; 451.32; 451.33; 451.37
 [^2]: NG 331.1
