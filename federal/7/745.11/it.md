@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/739"
 title: "Ordinanza del 4 novembre 2009 sul trasporto di viaggiatori (OTV)"
 short: "OTV"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2009-739-20210101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2009-739-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul trasporto di viaggiatori
 
 (OTV)
 
-del 4 novembre 2009 (Stato 1° gennaio 2021)
+del 4 novembre 2009 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -578,11 +578,11 @@ Nel servizio di linea internazionale con autobus soggetto ad autorizzazione fede
 
 ###### Art. 58b[^35] Sistemi d’informazione sui viaggiatori senza titolo di trasporto valido: accesso e rettifica (art. 20a LTV)
 
-<sup>1</sup> Per chiedere l’accesso ai propri dati contenuti in un sistema d’informazione sui viaggiatori senza titolo di trasporto valido o la rettifica dei dati stessi, occorre presentare una domanda scritta al gestore del sistema d’informazione. Nella domanda è necessario identificarsi.
+<sup>1</sup> Se una persona chiede l’accesso ai propri dati contenuti in un sistema d’informazione sui viaggiatori senza titolo di trasporto valido, deve presentare una domanda al gestore del sistema d’informazione nella forma prevista dall’articolo 16 dell’ordinanza del 31 agosto 2022[^36] sulla protezione dei dati. La pretesa del diritto alla rettifica è retta dall’articolo 41 della legge federale del 25 settembre 2020[^37] sulla protezione dei dati.[^38]
 
 <sup>2</sup> Il gestore del sistema d’informazione deve verificare almeno una volta al mese se vi sono dati da cancellare secondo l’articolo 20*a* capoverso 4 lettera b LTV.
 
-###### Art. 59 Esclusione dal trasporto in generale (art. 12 cpv. 2 LTV)[^36]
+###### Art. 59 Esclusione dal trasporto in generale (art. 12 cpv. 2 LTV)[^39]
 
 <sup>1</sup>
 
@@ -612,7 +612,7 @@ Un pericolo per terzi può essere dato in particolare dal fatto che la persona i
 - c. proseguire il viaggio con la prossima corsa adatta; se necessario, l’impresa deve modificare il titolo di trasporto (proroga della validità, cambiamento d’itinerario, validazione per una classe superiore o una categoria diversa di veicoli), senza chiedere un sovrapprezzo;
 - d. acconsentire al proseguimento del viaggio con un altro vettore di trasporto.
 
-###### Art. 61[^37] Indennizzo per il prezzo del trasporto (art. 8 cpv. 2 e art. 21b LTV)
+###### Art. 61[^40] Indennizzo per il prezzo del trasporto (art. 8 cpv. 2 e art. 21b LTV)
 
 <sup>1</sup> L’indennizzo nel traffico concessionario e nel traffico internazionale ferroviario autorizzato ammonta almeno al 25 per cento del prezzo del trasporto pagato in caso di ritardo superiore a 60 minuti e almeno al 50 per cento in caso di ritardo superiore a 120 minuti.
 
@@ -631,7 +631,7 @@ I viaggiatori non hanno diritto all’indennizzo se:
 
 <sup>6</sup> Il ritardo nel trasporto a fune o nella navigazione concessionari non dà diritto a un indennizzo.
 
-###### Art. 61a[^38] Assistenza ai viaggiatori (art. 8 cpv. 2 e art. 21c LTV)
+###### Art. 61a[^41] Assistenza ai viaggiatori (art. 8 cpv. 2 e art. 21c LTV)
 
 <sup>1</sup> In caso di ritardo alla partenza o all’arrivo nel traffico concessionario e nel traffico internazionale ferroviario autorizzato l’impresa informa senza indugio i viaggiatori della situazione e dell’orario previsto di partenza e di arrivo.
 
@@ -644,7 +644,7 @@ In caso di ritardo superiore a 60 minuti i viaggiatori ricevono inoltre gratuita
 
 <sup>3</sup> Se il treno è bloccato sui binari o se per altri motivi il viaggio non può più essere proseguito, l’impresa organizza quanto prima un trasporto dei viaggiatori a un luogo di partenza alternativo o alla destinazione finale della corsa.
 
-###### Art. 61b[^39] Diritto a proseguire il viaggio e al rimborso del prezzo del trasporto nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)
+###### Art. 61b[^42] Diritto a proseguire il viaggio e al rimborso del prezzo del trasporto nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)
 
 <sup>1</sup>
 
@@ -661,18 +661,18 @@ L’impresa che nel servizio di linea internazionale con autobus prevede ragione
 
 <sup>5</sup> L’impresa rimborsa il prezzo del trasporto entro 14 giorni dal momento in cui è stato fatto valere il diritto. Rimborsa il prezzo del trasporto integrale se il viaggio non serve più allo scopo originario del viaggiatore. In caso di abbonamenti il rimborso è pari alla corrispondente percentuale del costo completo dell’abbonamento. Il rimborso è corrisposto in denaro, salvo che il viaggiatore accetti un’altra forma.
 
-###### Art. 61c[^40] Assistenza in caso d’incidente nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)
+###### Art. 61c[^43] Assistenza in caso d’incidente nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)
 
 Nel servizio di linea internazionale con autobus in caso d’incidente l’impresa presta assistenza ragionevole e proporzionata alle esigenze pratiche immediate del viaggiatore a seguito dell’incidente stesso. Tale assistenza comprende, ove necessario, alloggio, vitto, indumenti, trasporto e prima assistenza. Per ciascun viaggiatore, l’impresa può limitare il costo complessivo dell’alloggio a 100 franchi a notte, per un massimo di due notti.
 
-###### Art. 61d[^41] Assistenza in caso di cancellazione della corsa o ritardo alla partenza nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)
+###### Art. 61d[^44] Assistenza in caso di cancellazione della corsa o ritardo alla partenza nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)
 
 Nel servizio di linea internazionale con autobus, in caso di cancellazione o ritardo alla partenza superiore a 90 minuti di una corsa la cui durata prevista supera le tre ore, l’impresa offre al viaggiatore gratuitamente:
 
 - a. vitto in quantità adeguata in funzione dei tempi di attesa, sempre che sia disponibile sull’autobus o nella stazione o fermata o possa essere ragionevolmente fornito;
 - b. sistemazione in albergo o in altro alloggio, nonché assistenza nell’organizzazione del trasporto tra la stazione o fermata e il luogo di alloggio, qualora risulti necessario un soggiorno di una o più notti. Per ciascun viaggiatore, l’impresa può limitare il costo complessivo dell’alloggio a 100 franchi a notte, per un massimo di due notti.
 
-###### Art. 61e[^42] Pagamento anticipato in caso di decesso (art. 44a LTV)
+###### Art. 61e[^45] Pagamento anticipato in caso di decesso (art. 44a LTV)
 
 Il pagamento anticipato in caso di decesso ammonta a un minimo di 40 000 franchi per viaggiatore.
 
@@ -686,7 +686,7 @@ Le tariffe disciplinano quali oggetti possono essere portati come bagagli a mano
 
 Non possono essere portati come bagagli a mano:
 
-- a.[^43] le materie e gli oggetti il cui trasporto è vietato, in particolare in base all’ordinanza del 29 novembre 2002[^44] concernente il trasporto di merci pericolose su strada (SDR);
+- a.[^46] le materie e gli oggetti il cui trasporto è vietato, in particolare in base all’ordinanza del 29 novembre 2002[^47] concernente il trasporto di merci pericolose su strada (SDR);
 - b. le cose che non soddisfano le disposizioni tariffali su massa, dimensioni e imballaggio;
 - c. animali viventi; è fatto salvo il capoverso 3;
 - d. le cose che recano incomodo agli altri viaggiatori o che possono provocare danni.
@@ -703,7 +703,7 @@ Non possono essere portati come bagagli a mano:
 
 Non possono essere inviati come bagagli:
 
-- a. [^45] le materie e gli oggetti il cui trasporto è vietato, in particolare in base alla SDR[^46];
+- a. [^48] le materie e gli oggetti il cui trasporto è vietato, in particolare in base alla SDR[^49];
 - b. le cose che non soddisfano le disposizioni tariffali su massa, dimensioni e imballaggio;
 - c. animali viventi.
 
@@ -715,7 +715,7 @@ Non possono essere inviati come bagagli:
 
 <sup>2</sup> L’impresa può escludere il trasporto di bagagli da determinate corse.
 
-###### Art. 66 Trasporto di bagagli nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)[^47]
+###### Art. 66 Trasporto di bagagli nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)[^50]
 
 <sup>1</sup> Nel servizio di linea internazionale con autobus soggetto ad autorizzazione federale possono essere trasportati solo i bagagli a mano e i bagagli dei passeggeri che viaggiano con la stessa corsa.
 
@@ -732,7 +732,7 @@ Non possono essere inviati come bagagli:
 Nel servizio di linea internazionale con autobus i viaggiatori hanno diritto a un risarcimento o rimborso per la perdita o il danneggiamento del bagaglio in seguito a un incidente. L’impresa risarcisce o rimborsa esclusivamente:
 
 - a. il danno comprovato, tuttavia per un massimo di 2000 franchi per unità di bagaglio; e
-- b. il prezzo di trasporto, i dazi ed eventuali altri importi pagati dal viaggiatore per i bagagli persi.[^48]
+- b. il prezzo di trasporto, i dazi ed eventuali altri importi pagati dal viaggiatore per i bagagli persi.[^51]
 
 ###### Art. 67 Termine di riconsegna nel traffico concessionario (art. 26 cpv. 3 LTV)
 
@@ -860,9 +860,9 @@ Le imprese permettono lo svolgimento di controlli intesi a garantire che i trasp
 
 <sup>4</sup> Le interruzioni dell’esercizio impreviste, segnatamente in caso di calamità naturali o incidenti, devono essere annunciate immediatamente all’UFT e alla clientela interessata.
 
-<sup>5</sup> Per il resto, si applica l’ordinanza del 28 giugno 2000[^49] concernente le inchieste sugli infortuni.
+<sup>5</sup> Per il resto, si applica l’ordinanza del 28 giugno 2000[^52] concernente le inchieste sugli infortuni.
 
-###### Art. 78a[^50] Relazione sull’applicazione dei diritti dei passeggeri nel servizio di linea internazionale con autobus (art. 52 LTV)
+###### Art. 78a[^53] Relazione sull’applicazione dei diritti dei passeggeri nel servizio di linea internazionale con autobus (art. 52 LTV)
 
 L’UFT pubblica ogni due anni un rapporto sull’applicazione degli articoli 52*a*, 55*b*, 61*b–*61*d* e 66 nei due anni civili precedenti. Il rapporto contiene in particolare statistiche relative ai reclami e alle sanzioni irrogate.
 
@@ -916,12 +916,12 @@ L’UFT può in particolare:
 
 Sono abrogate le seguenti ordinanze:
 
-- 1. ordinanza del 25 novembre 1998[^51] sulla concessione per il trasporto di viaggiatori,
-- 2. ordinanza del 5 novembre 1986[^52] sul trasporto pubblico.
+- 1. ordinanza del 25 novembre 1998[^54] sulla concessione per il trasporto di viaggiatori,
+- 2. ordinanza del 5 novembre 1986[^55] sul trasporto pubblico.
 
 ###### Art. 83 Modifica del diritto vigente
 
-...[^53]
+...[^56]
 
 ###### Art. 84 Disposizioni transitorie
 
@@ -980,7 +980,7 @@ Le domande di concessione per i battelli devono contenere, oltre a quanto menzio
 
 Le domande di concessione per le ferrovie devono contenere, oltre a quanto menzionato nel numero I:
 
-- a. l’attestazione del diritto di utilizzare l’infrastruttura ferroviaria conformemente agli articoli 8*c* e 8*d* della legge federale del 20 dicembre 1957[^54] sulle ferrovie o all’articolo 3 dell’ordinanza del 25 novembre 1998[^55] concernente l’accesso alla rete ferroviaria;
+- a. l’attestazione del diritto di utilizzare l’infrastruttura ferroviaria conformemente agli articoli 8*c* e 8*d* della legge federale del 20 dicembre 1957[^57] sulle ferrovie o all’articolo 3 dell’ordinanza del 25 novembre 1998[^58] concernente l’accesso alla rete ferroviaria;
 - b. la quota del fatturato che l’impresa è disposta a versare come contributo di copertura conformemente all’articolo 20 capoverso 2 lettera b dell’ordinanza del 25 novembre 1998 concernente l’accesso alla rete ferroviaria.
 
 # VI
@@ -1041,23 +1041,26 @@ Le domande di concessione per le ferrovie devono contenere, oltre a quanto menzi
 [^33]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
 [^34]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3217).
 [^35]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3217).
-[^36]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512)
-[^37]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^38]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^39]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^40]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^36]: RS 235.11
+[^37]: RS 235.1
+[^38]: Nuovo testo giusta l’all. 2 n. II 83 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^39]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512)
+[^40]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
 [^41]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
 [^42]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^43]: Nuovo testo giusta l’all. n. II 7 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
-[^44]: RS 741.621
-[^45]: Nuovo testo giusta l’all. n. II 7 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
-[^46]: RS 741.621
-[^47]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^48]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^49]: [RU 2000 2103, 2006 4705 II 68, 2011 4573 art. 2 lett. b 4575. RU 2015 215 art. 59. n. 2]. Vedi ora l’O del 17 dic. 2014 concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti (RS 742.161).
-[^50]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^51]: [RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 all. n. II 5, 2008 3547]
-[^52]: [RU 1986 1991, 1994 1848 2714, 1996 3035, 1999 719, 2004 2697]
-[^53]: La mod. può essere consultata alla RU 2009 6027.
-[^54]: RS 742.101
-[^55]: RS 742.122
+[^43]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^44]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^45]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^46]: Nuovo testo giusta l’all. n. II 7 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
+[^47]: RS 741.621
+[^48]: Nuovo testo giusta l’all. n. II 7 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
+[^49]: RS 741.621
+[^50]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^51]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^52]: [RU 2000 2103, 2006 4705 II 68, 2011 4573 art. 2 lett. b 4575. RU 2015 215 art. 59. n. 2]. Vedi ora l’O del 17 dic. 2014 concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti (RS 742.161).
+[^53]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^54]: [RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 all. n. II 5, 2008 3547]
+[^55]: [RU 1986 1991; 1994 1848, 2714; 1996 3035; 1999 719; 2004 2697]
+[^56]: La mod. può essere consultata alla RU 2009 6027.
+[^57]: RS 742.101
+[^58]: RS 742.122

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/739"
 title: "Verordnung vom 4. November 2009 über die Personenbeförderung (VPB)"
 short: "VPB"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2009-739-20210101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2009-739-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Personenbeförderung
 
 (VPB)
 
-vom 4. November 2009 (Stand am 1. Januar 2021)
+vom 4. November 2009 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -579,11 +579,11 @@ Im grenzüberschreitenden Linienbusverkehr mit eidgenössischer Bewilligung muss
 
 ###### Art. 58b[^35] Informationssysteme über Reisende ohne gültigen Fahrausweis: Auskunft und Berichtigung (Art. 20a PBG)
 
-<sup>1</sup> Verlangt eine Person Auskunft über ihre Daten in einem Informationssystem über Reisende ohne gültigen Fahrausweis oder die Berichtigung dieser Daten, so muss sie beim Betreiber des Informationssystems ein schriftliches Gesuch einreichen. Sie muss sich im Gesuch über ihre Identität ausweisen.
+<sup>1</sup> Verlangt eine Person Auskunft über ihre Daten in einem Informationssystem über Reisende ohne gültigen Fahrausweis, so muss sie in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^36] ein Gesuch beim Betreiber des Informationssystems einreichen. Die Geltendmachung des Berichtigungsrechts durch die betroffene Person richtet sich nach Artikel 41 des Datenschutzgesetzes vom 25. September 2020[^37].[^38]
 
 <sup>2</sup> Der Betreiber des Informationssystems muss mindestens monatlich prüfen, welche Daten nach Artikel 20*a* Absatz 4 Buchstabe b PBG zu löschen sind.
 
-###### Art. 59 Ausschluss vom Transport im Allgemeinen (Art. 12 Abs. 2 PBG)[^36]
+###### Art. 59 Ausschluss vom Transport im Allgemeinen (Art. 12 Abs. 2 PBG)[^39]
 
 <sup>1</sup>
 
@@ -610,7 +610,7 @@ Eine Gefährdung Dritter kann namentlich darin bestehen, dass die betreffende Pe
 - c. Weisungs- und Verbotstafeln, die der Sicherheit dienen, missachtet hat;
 - d. sich den Sicherheitsanordnungen des Aufsichts- und des Rettungsdienstes widersetzt hat.
 
-###### Art. 61[^37] Fahrpreisentschädigung (Art. 8 Abs. 2 und Art. 21b PBG)
+###### Art. 61[^40] Fahrpreisentschädigung (Art. 8 Abs. 2 und Art. 21b PBG)
 
 <sup>1</sup> Die Entschädigung im konzessionierten Verkehr und im bewilligten grenzüberschreitenden Eisenbahnverkehr beträgt mindestens 25 Prozent des bezahlten Fahrpreises, wenn die Verspätung mehr als 60 Minuten beträgt, und mindestens 50 Prozent des bezahlten Fahrpreises, wenn die Verspätung mehr als 120 Minuten beträgt.
 
@@ -629,7 +629,7 @@ Keinen Anspruch auf Entschädigung haben Reisende, die:
 
 <sup>6</sup> Für Verspätungen im konzessionierten Seilbahn- oder Schifffahrtsverkehr kann keine Entschädigung verlangt werden.
 
-###### Art. 61a[^38] Unterstützung der Reisenden (Art. 8 Abs. 2 und Art. 21c PBG)
+###### Art. 61a[^41] Unterstützung der Reisenden (Art. 8 Abs. 2 und Art. 21c PBG)
 
 <sup>1</sup> Bei verspäteter Abfahrt oder Ankunft im konzessionierten Verkehr und im bewilligten grenzüberschreitenden Eisenbahnverkehr muss das Unternehmen die Reisenden umgehend über die Situation und die geschätzte Abfahrts- oder Ankunftszeit informieren.
 
@@ -642,7 +642,7 @@ Bei einer Verspätung von mehr als 60 Minuten ist den Reisenden Folgendes kosten
 
 <sup>3</sup> Ist der Zug auf der Strecke blockiert oder besteht aus anderen Gründen keine Möglichkeit zur Fortsetzung der Reise, so organisiert das Unternehmen so rasch wie möglich eine Beförderung der Reisenden zu einem alternativen Abfahrtsort oder zum Zielort des Kurses.
 
-###### Art. 61b[^39] Anspruch auf Weiterfahrt und Fahrpreiserstattung im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
+###### Art. 61b[^42] Anspruch auf Weiterfahrt und Fahrpreiserstattung im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
 
 <sup>1</sup>
 
@@ -659,18 +659,18 @@ Muss ein Unternehmen im grenzüberschreitenden Linienbusverkehr vernünftigerwei
 
 <sup>5</sup> Das Unternehmen muss den Fahrpreis binnen 14 Tagen erstatten, nachdem der Anspruch auf Erstattung geltend gemacht worden ist. Es muss den vollen Fahrpreis für die gesamte Fahrt erstatten, falls diese nach den ursprünglichen Reiseplänen der Reisenden zwecklos geworden ist. Die Kosten für Abonnemente werden anteilsmässig erstattet. Die Erstattung erfolgt in Geld, es sei denn, die Reisenden sind mit einer anderen Erstattungsform einverstanden.
 
-###### Art. 61c[^40] Hilfeleistung bei Unfällen im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
+###### Art. 61c[^43] Hilfeleistung bei Unfällen im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
 
 Im grenzüberschreitenden Linienbusverkehr muss das Unternehmen bei Unfällen im Hinblick auf die unmittelbaren praktischen Bedürfnisse der Reisenden nach dem Unfall angemessene und verhältnismässige Hilfe leisten. Diese Hilfe umfasst bei Bedarf die Unterbringung, Verpflegung, Kleidung, Beförderung und Bereitstellung erster Hilfe. Das Unternehmen kann die Gesamtkosten der Unterbringung pro reisende Person auf 100 Franken pro Nacht und die Dauer auf höchstens zwei Nächte beschränken.
 
-###### Art. 61d[^41] Hilfeleistung bei Annullierung der Fahrt oder Verzögerung der Abfahrt im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
+###### Art. 61d[^44] Hilfeleistung bei Annullierung der Fahrt oder Verzögerung der Abfahrt im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
 
 Im grenzüberschreitenden Linienbusverkehr muss das Unternehmen bei Fahrten mit einer planmässigen Dauer von über drei Stunden den Reisenden bei einer Annullierung der Fahrt sowie bei einer Verzögerung der Abfahrt um mehr als 90 Minuten kostenlos Folgendes anbieten:
 
 - a. Verpflegung in angemessenem Verhältnis zur Wartezeit, sofern sie im Bus oder in der Station verfügbar oder in zumutbarer Weise zu beschaffen ist;
 - b. ein Hotelzimmer oder eine andere Unterbringungsmöglichkeit sowie Hilfe bei der Organisation der Beförderung zwischen der Station und dem Ort der Unterbringung, sofern ein Aufenthalt von einer oder mehreren Nächten notwendig ist. Das Unternehmen kann die Gesamtkosten der Unterbringung pro reisende Person auf 100 Franken pro Nacht und die Dauer auf höchstens zwei Nächte beschränken.
 
-###### Art. 61e[^42] Vorschuss im Todesfall (Art. 44a PBG)
+###### Art. 61e[^45] Vorschuss im Todesfall (Art. 44a PBG)
 
 Der Vorschuss im Todesfall beträgt mindestens 40 000 Franken je reisende Person.
 
@@ -684,7 +684,7 @@ Die Tarife regeln, welche Gegenstände als Handgepäck mitgenommen werden dürfe
 
 Als Handgepäck dürfen nicht mitgenommen werden:
 
-- a.[^43] Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der Verordnung vom 29. November 2002[^44] über die Beförderung gefährlicher Güter auf der Strasse (SDR);
+- a.[^46] Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der Verordnung vom 29. November 2002[^47] über die Beförderung gefährlicher Güter auf der Strasse (SDR);
 - b. Sachen, die den Tarifbestimmungen über Masse, Umfang und Verpackung nicht entsprechen;
 - c. lebende Tiere; vorbehalten bleibt Absatz 3;
 - d. Sachen, die den Mitreisenden lästig fallen oder einen Schaden verursachen können.
@@ -701,7 +701,7 @@ Als Handgepäck dürfen nicht mitgenommen werden:
 
 Als Reisegepäck dürfen nicht gesendet werden:
 
-- a.[^45] Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der SDR[^46];
+- a.[^48] Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der SDR[^49];
 - b. Sachen, die den Tarifbestimmungen über Masse, Umfang und Verpackung nicht entsprechen;
 - c. lebende Tiere.
 
@@ -713,7 +713,7 @@ Als Reisegepäck dürfen nicht gesendet werden:
 
 <sup>2</sup> Das Unternehmen kann den Transport von Reisegepäck mit bestimmten Kursen ausschliessen.
 
-###### Art. 66 Transport von Gepäck im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2)[^47]
+###### Art. 66 Transport von Gepäck im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2)[^50]
 
 <sup>1</sup> Im grenzüberschreitenden Linienbusverkehr mit eidgenössischer Bewilligung darf nur Hand- und Reisegepäck von Reisenden transportiert werden, die an der gleichen Fahrt teilnehmen.
 
@@ -730,7 +730,7 @@ Als Reisegepäck dürfen nicht gesendet werden:
 Im grenzüberschreitenden Linienbusverkehr haben Reisende Anspruch auf Entschädigung, wenn ihr Gepäck bei Unfällen verloren geht oder beschädigt wird. Das Unternehmen schuldet ausschliesslich Ersatz für:
 
 - a. den nachgewiesenen Sachschaden, jedoch höchstens 2000 Franken je Gepäckstück; und
-- b. den Transportpreis, Zölle und sonstige Beträge, die die reisende Person für das verlorene Reisegepäck bezahlt hat.[^48]
+- b. den Transportpreis, Zölle und sonstige Beträge, die die reisende Person für das verlorene Reisegepäck bezahlt hat.[^51]
 
 ###### Art. 67 Lieferfrist im konzessionierten Verkehr (Art. 26 Abs. 3 PBG)
 
@@ -858,9 +858,9 @@ Die Unternehmen lassen Kontrollen zur Feststellung der ordnungsgemässen Durchf�
 
 <sup>4</sup> Muss der Betrieb wegen unvorhergesehener Ereignisse, insbesondere wegen Naturereignissen oder Unfällen, unterbrochen werden, so muss das Unternehmen dies unverzüglich dem BAV sowie den betroffenen Kundinnen und Kunden mitteilen.
 
-<sup>5</sup> Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 2000[^49].
+<sup>5</sup> Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 2000[^52].
 
-###### Art. 78a[^50] Berichterstattung über die Durchsetzung der Fahrgastrechte im grenzüberschreitenden Linienbusverkehr (Art. 52 PBG)
+###### Art. 78a[^53] Berichterstattung über die Durchsetzung der Fahrgastrechte im grenzüberschreitenden Linienbusverkehr (Art. 52 PBG)
 
 Das BAV veröffentlicht alle zwei Jahre einen Bericht über die Durchsetzung der Artikel 52*a*, 55*b*, 61*b–*61*d* und 66 in den vorangegangenen zwei Kalenderjahren. Der Bericht enthält insbesondere Statistiken über Beschwerden und verhängte Sanktionen.
 
@@ -914,12 +914,12 @@ Es kann insbesondere:
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 25. November 1998[^51] über die Personenbeförderungskonzession;
-- 2. Verordnung vom 5. November 1986[^52] über den Transport im öffentlichen Verkehr.
+- 1. Verordnung vom 25. November 1998[^54] über die Personenbeförderungskonzession;
+- 2. Verordnung vom 5. November 1986[^55] über den Transport im öffentlichen Verkehr.
 
 ###### Art. 83 Änderung bisherigen Rechts
 
-...[^53]
+...[^56]
 
 ###### Art. 84 Übergangsbestimmungen
 
@@ -978,7 +978,7 @@ Konzessionsgesuche für Schiffe müssen zusätzlich zu Ziffer I Angaben über di
 
 Konzessionsgesuche für Eisenbahnen müssen zusätzlich zu Ziffer I enthalten:
 
-- a. den Nachweis des Rechts zur Benützung der Eisenbahninfrastruktur nach den Artikeln 8*c* und 8*d* des Eisenbahngesetzes vom 20. Dezember 1957[^54] oder nach Artikel 3 der Eisenbahn-Netzzugangsverordnung vom 25. November 1998[^55];
+- a. den Nachweis des Rechts zur Benützung der Eisenbahninfrastruktur nach den Artikeln 8*c* und 8*d* des Eisenbahngesetzes vom 20. Dezember 1957[^57] oder nach Artikel 3 der Eisenbahn-Netzzugangsverordnung vom 25. November 1998[^58];
 - b. den Umsatzanteil, den das Unternehmen als Deckungsbeitrag nach Artikel 20 Absatz 2 Buchstabe b der Eisenbahn-Netzzugangsverordnung vom 25. November 1998 zu zahlen bereit ist.
 
 # VI
@@ -1039,23 +1039,26 @@ Konzessionsgesuche für Eisenbahnen müssen zusätzlich zu Ziffer I enthalten:
 [^33]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
 [^34]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3217).
 [^35]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3217).
-[^36]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^37]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^38]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^39]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^40]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^36]: SR 235.11
+[^37]: SR 235.1
+[^38]: Fassung gemäss Anhang 2 Ziff. II 83 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^39]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^40]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
 [^41]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
 [^42]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^43]: Fassung gemäss Anhang Ziff. II 7 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
-[^44]: SR 741.621
-[^45]: Fassung gemäss Anhang Ziff. II 7 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
-[^46]: SR 741.621
-[^47]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^48]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^49]: [AS 2000 2103, 2006 4705 Ziff. II 68, 2011 4573 Art. 2 Bst. b 4575. AS 2015 215 Art. 59 Ziff. 2]. Siehe heute: V vom 17. Dezember 2014 über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen (SR 742.161).
-[^50]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^51]: [AS 1999 721, 2000 2103 Anhang Ziff. II 5, 2005 1167 Anhang Ziff. II 5, 2008 3547]
-[^52]: [AS 1986 1991, 1994 1848 2714, 1996 3035, 1999 719, 2004 2697]
-[^53]: Die Änderung kann unter AS 2009 6027 konsultiert werden.
-[^54]: SR 742.101
-[^55]: SR 742.122
+[^43]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^44]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^45]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^46]: Fassung gemäss Anhang Ziff. II 7 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
+[^47]: SR 741.621
+[^48]: Fassung gemäss Anhang Ziff. II 7 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
+[^49]: SR 741.621
+[^50]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^51]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^52]: [AS 2000 2103, 2006 4705 Ziff. II 68, 2011 4573 Art. 2 Bst. b 4575. AS 2015 215 Art. 59 Ziff. 2]. Siehe heute: V vom 17. Dezember 2014 über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen (SR 742.161).
+[^53]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^54]: [AS 1999 721, 2000 2103 Anhang Ziff. II 5, 2005 1167 Anhang Ziff. II 5, 2008 3547]
+[^55]: [AS 1986 1991, 1994 1848 2714, 1996 3035, 1999 719, 2004 2697]
+[^56]: Die Änderung kann unter AS 2009 6027 konsultiert werden.
+[^57]: SR 742.101
+[^58]: SR 742.122
