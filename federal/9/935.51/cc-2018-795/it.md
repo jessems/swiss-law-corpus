@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/795"
 title: "Legge federale del 29 settembre 2017 sui giochi in denaro (LGD)"
 short: "LGD"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2018-795-20210101-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/795/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-795-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui giochi in denaro
 
 (LGD)
 
-del 29 settembre 2017 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 29 settembre 2017 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -647,7 +647,14 @@ L’autorizzazione è rilasciata se la casa da gioco dimostra di essere titolare
 
 <sup>1</sup> Per lottare contro la manipolazione di competizioni sportive e perseguirla, l’Autorità intercantonale collabora con gli organizzatori di scommesse sportive, le organizzazioni di cui all’articolo 64 capoverso 2 e le corrispondenti organizzazioni con sede all’estero.
 
-<sup>2</sup> Se vi sono fondati motivi di sospettare la manipolazione di una competizione sportiva, l’Autorità intercantonale può segnatamente trasmettere dati agli organizzatori e alle organizzazioni, inclusi dati personali degni di particolare protezione su procedimenti penali o amministrativi e profili della personalità degli scommettitori. Se il sospetto si rivela infondato, i dati sono cancellati senza indugio.
+<sup>2</sup>
+
+Se vi sono fondati motivi di sospettare la manipolazione di una competizione sportiva, l’Autorità intercantonale può segnatamente trasmettere i dati personali seguenti agli organizzatori e alle organizzazioni, inclusi dati personali degni di particolare protezione su procedimenti penali o amministrativi:
+
+- a. dati personali degli scommettitori;
+- b. dati personali che consentono di valutare il comportamento degli interessati nell’ambito di scommesse sportive.[^7]
+
+<sup>2bis</sup> Se il sospetto si rivela infondato, i dati sono cancellati senza indugio.[^8]
 
 <sup>3</sup> Il Consiglio federale disciplina l’oggetto e le modalità della trasmissione dei dati a dette organizzazioni.
 
@@ -659,7 +666,7 @@ Gli organizzatori di giochi di grande estensione possono negare a chiunque di pa
 
 ###### Art. 67 Applicazione della legge sul riciclaggio di denaro
 
-<sup>1</sup> Le case da gioco e gli organizzatori di giochi di grande estensione sottostanno alla legge del 10 ottobre 1997[^7] sul riciclaggio di denaro (LRD).
+<sup>1</sup> Le case da gioco e gli organizzatori di giochi di grande estensione sottostanno alla legge del 10 ottobre 1997[^9] sul riciclaggio di denaro (LRD).
 
 <sup>2</sup> La portata degli obblighi di diligenza nell’ambito della lotta contro il riciclaggio di denaro è determinata in funzione dei rischi e delle caratteristiche dei giochi nonché del canale di distribuzione.
 
@@ -671,7 +678,7 @@ Gli organizzatori di giochi di grande estensione possono negare a chiunque di pa
 
 <sup>1</sup> Per i giochi in linea, l’identificazione della controparte in occasione dell’avvio della relazione d’affari può avvenire sulla base di un’autocertificazione.
 
-<sup>2</sup> La controparte deve essere identificata conformemente all’articolo 3 capoverso 1 LRD[^8], se le poste mensili oppure le vincite singole o mensili sono di importo rilevante.
+<sup>2</sup> La controparte deve essere identificata conformemente all’articolo 3 capoverso 1 LRD[^10], se le poste mensili oppure le vincite singole o mensili sono di importo rilevante.
 
 <sup>3</sup> La CFCG stabilisce gli importi da ritenersi rilevanti nel settore dei giochi da casinò e, se necessario, li adegua.
 
@@ -855,7 +862,7 @@ Le case da gioco e gli organizzatori di giochi di grande estensione presentano a
 
 <sup>1</sup> La CFCG e l’Autorità intercantonale pubblicano sul proprio sito Internet i rispettivi elenchi delle offerte bloccate e aggiungono un rimando al sito Internet dell’altra autorità.
 
-<sup>2</sup> Mediante una procedura semplice e sicura, la CFCG e l’Autorità intercantonale comunicano gli elenchi ai fornitori di servizi di telecomunicazione registrati ai sensi dell’articolo 4 della legge del 30 aprile 1997[^9] sulle telecomunicazioni.[^10]
+<sup>2</sup> Mediante una procedura semplice e sicura, la CFCG e l’Autorità intercantonale comunicano gli elenchi ai fornitori di servizi di telecomunicazione registrati ai sensi dell’articolo 4 della legge del 30 aprile 1997[^11] sulle telecomunicazioni.[^12]
 
 <sup>3</sup> Entro 30 giorni dalla comunicazione di cui al capoverso 2, i fornitori di servizi di telecomunicazione possono fare opposizione scritta contro la decisione dinanzi all’autorità che l’ha emanata, se ritengono che la misura necessaria per bloccare l’accesso alle offerte sia sproporzionata sotto il profilo tecnico o operativo.
 
@@ -940,7 +947,8 @@ Oltre agli altri compiti che le conferisce la presente legge, la CFCG:
 - c. lotta contro i giochi in denaro illegali;
 - d. collabora con le autorità di vigilanza nazionali ed estere;
 - e. redige e pubblica ogni anno un rapporto d’attività all’attenzione del Consiglio federale; il rapporto comprende anche informazioni sui conti annuali, sui bilanci e sui rapporti delle case da gioco.
-- [tab] <sup>2</sup> Nell’adempimento dei propri compiti, la CFCG tiene debitamente conto dell’esigenza di proteggere i giocatori dal gioco eccessivo.
+
+<sup>2</sup> Nell’adempimento dei propri compiti, la CFCG tiene debitamente conto dell’esigenza di proteggere i giocatori dal gioco eccessivo.
 
 ###### Art. 98 Facoltà
 
@@ -986,7 +994,7 @@ Il Consiglio federale disciplina i dettagli, in particolare:
 
 ###### Art. 101 Trattamento dei dati
 
-<sup>1</sup> Per adempiere i propri compiti legali, la CFCG può trattare dati personali, inclusi dati degni di particolare protezione relativi allo stato di salute, a misure di aiuto sociale, a perseguimenti e a sanzioni amministrative o penali, nonché profili della personalità.
+<sup>1</sup> Per adempiere i propri compiti legali, la CFCG può trattare dati personali, inclusi dati degni di particolare protezione relativi allo stato di salute, a misure di aiuto sociale, a perseguimenti e a sanzioni amministrativi o penali, nonché dati che consentono di valutare le attività degli organizzatori di giochi in denaro illegali.[^13]
 
 <sup>2</sup>
 
@@ -1004,7 +1012,7 @@ Il Consiglio federale disciplina i dettagli del trattamento dei dati, in partico
 
 <sup>2</sup> La CFCG e le autorità di perseguimento penale della Confederazione, dei Cantoni e dei Comuni si prestano mutua assistenza giudiziaria e amministrativa. Se necessario e possibile, coordinano le proprie indagini.
 
-<sup>3</sup> Se ha notizia di crimini o delitti secondo il Codice penale (CP)[^11], la CFCG informa le competenti autorità di perseguimento penale.
+<sup>3</sup> Se ha notizia di crimini o delitti secondo il Codice penale (CP)[^14], la CFCG informa le competenti autorità di perseguimento penale.
 
 <sup>4</sup> Se ha notizia di violazioni della presente legge il cui perseguimento non è di sua competenza, la CFCG informa le competenti autorità di perseguimento penale e l’Autorità intercantonale.
 
@@ -1102,9 +1110,9 @@ Per adempiere i propri compiti, l’Autorità intercantonale può segnatamente:
 
 <sup>4</sup> Se il concordato tra i Cantoni non disciplina la procedura, l’Autorità intercantonale applica la procedura amministrativa del Cantone in cui è stata commessa la violazione.
 
-###### Art. 110 Trattamento dei dati
+###### Art. 110[^15] Trattamento dei dati
 
-Per adempiere i propri compiti legali, l’Autorità intercantonale può trattare dati personali, inclusi dati degni di particolare protezione relativi allo stato di salute, a misure di aiuto sociale, a perseguimenti e a sanzioni amministrative o penali, nonché profili della personalità.
+Per adempiere i propri compiti legali, l’Autorità intercantonale può trattare dati personali, inclusi dati degni di particolare protezione relativi allo stato di salute, a misure di aiuto sociale, a perseguimenti e a sanzioni amministrativi o penali, nonché dati che consentono di valutare le attività degli organizzatori di giochi in denaro illegali.
 
 ###### Art. 111 Assistenza amministrativa in Svizzera
 
@@ -1112,7 +1120,7 @@ Per adempiere i propri compiti legali, l’Autorità intercantonale può trattar
 
 <sup>2</sup> L’Autorità intercantonale e le autorità di perseguimento penale della Confederazione, dei Cantoni e dei Comuni si prestano mutua assistenza amministrativa.
 
-<sup>3</sup> Se ha notizia di crimini o delitti secondo il CP[^12] o di infrazioni alla presente legge, l’Autorità intercantonale ne informa le competenti autorità di perseguimento penale.
+<sup>3</sup> Se ha notizia di crimini o delitti secondo il CP[^16] o di infrazioni alla presente legge, l’Autorità intercantonale ne informa le competenti autorità di perseguimento penale.
 
 ###### Art. 112 Assistenza amministrativa internazionale
 
@@ -1167,7 +1175,7 @@ Per adempiere i propri compiti, l’organo di coordinamento può:
 - a. rivolgere raccomandazioni alle autorità d’esecuzione della presente legge;
 - b. far capo a periti.
 
-<sup>2</sup> L’organo di coordinamento non può emanare decisioni impugnabili ai sensi degli articoli 5 e 44 della legge federale del 20 dicembre 1968[^13] sulla procedura amministrativa.
+<sup>2</sup> L’organo di coordinamento non può emanare decisioni impugnabili ai sensi degli articoli 5 e 44 della legge federale del 20 dicembre 1968[^17] sulla procedura amministrativa.
 
 ###### Art. 116 Funzionamento e decisioni
 
@@ -1321,7 +1329,7 @@ I Cantoni disciplinano in un atto normativo:
 - c. fa pubblicità per giochi in denaro autorizzati destinata a persone escluse dal gioco o a minorenni;
 - d. autorizza a giocare persone che non hanno raggiunto l’età legale secondo l’articolo 72 capoversi 1 e 2 o sono escluse dal gioco in virtù dell’articolo 80 oppure versa a dette persone una vincita superiore al valore soglia di cui all’articolo 80 capoverso 3;
 - e. fa in modo che l’utile netto destinato a scopi d’utilità pubblica non sia dichiarato integralmente;
-- f. viola gli obblighi di diligenza nell’ambito della lotta contro il riciclaggio di denaro previsti dal capitolo 5, sezione 4 della presente legge, dal capitolo 2 LRD[^14] e dalle sue disposizioni d’esecuzione;
+- f. viola gli obblighi di diligenza nell’ambito della lotta contro il riciclaggio di denaro previsti dal capitolo 5, sezione 4 della presente legge, dal capitolo 2 LRD[^18] e dalle sue disposizioni d’esecuzione;
 - g. disattende l’ingiunzione dell’autorità competente di ripristinare lo stato legale o sopprimere le irregolarità;
 - h. rivende a fini commerciali partecipazioni a lotterie e scommesse sportive senza il consenso dell’organizzatore.
 
@@ -1333,7 +1341,7 @@ Chiunque intenzionalmente fa in modo che una tassazione non sia effettuata o sia
 
 ###### Art. 133 Infrazioni commesse nell’azienda
 
-<sup>1</sup> Se la multa applicabile non supera i 100 000 franchi e la determinazione delle persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974[^15] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare l’azienda al pagamento della multa.
+<sup>1</sup> Se la multa applicabile non supera i 100 000 franchi e la determinazione delle persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974[^19] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare l’azienda al pagamento della multa.
 
 <sup>2</sup> Gli articoli 6 e 7 DPA si applicano anche al perseguimento penale da parte delle autorità cantonali.
 
@@ -1341,7 +1349,7 @@ Chiunque intenzionalmente fa in modo che una tassazione non sia effettuata o sia
 
 ###### Art. 134 Infrazioni nell’ambito dei giochi da casinò e sottrazione della tassa sulle case da gioco
 
-<sup>1</sup> Nel caso di infrazioni nell’ambito dei giochi da casinò e di sottrazione della tassa sulle case da gioco è applicabile la DPA[^16].
+<sup>1</sup> Nel caso di infrazioni nell’ambito dei giochi da casinò e di sottrazione della tassa sulle case da gioco è applicabile la DPA[^20].
 
 <sup>2</sup> L’autorità di perseguimento è il segretariato della CFCG, quella giudicante la CFCG.
 
@@ -1385,7 +1393,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 140 Case da gioco
 
-<sup>1</sup> Le concessioni rilasciate in virtù della legge del 18 dicembre 1998[^17] sulle case da gioco scadono sei anni civili dopo l’entrata in vigore della presente legge.
+<sup>1</sup> Le concessioni rilasciate in virtù della legge del 18 dicembre 1998[^21] sulle case da gioco scadono sei anni civili dopo l’entrata in vigore della presente legge.
 
 <sup>2</sup> L’esercizio dei diritti e degli obblighi conferiti dalla concessione è retto dalla presente legge.
 
@@ -1440,7 +1448,7 @@ Entro al massimo due anni dall’entrata in vigore della presente legge, i Canto
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^18] <br>Art. 1–85, 94–146: 1° gennaio 2019<br>Art. 86–93: 1° luglio 2019
+Data dell’entrata in vigore:[^22] <br>Art. 1–85, 94–146: 1° gennaio 2019<br>Art. 86–93: 1° luglio 2019
 
 Allegato
 
@@ -1452,14 +1460,14 @@ I
 
 Sono abrogate:
 
-- 1. la legge federale dell’8 giugno 1923[^19] concernente le lotterie e le scommesse professionalmente organizzate;
-- 2. la legge del 18 dicembre 1998[^20] sulle case da gioco.
+- 1. la legge federale dell’8 giugno 1923[^23] concernente le lotterie e le scommesse professionalmente organizzate;
+- 2. la legge del 18 dicembre 1998[^24] sulle case da gioco.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^21]
+...[^25]
 
 [^1]: RS 101
 [^2]: FF 2015 6849
@@ -1467,18 +1475,22 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^4]: RS 241
 [^5]: RS 220
 [^6]: RS 220
-[^7]: RS 955.0
-[^8]: RS 955.0
-[^9]: RS 784.10
-[^10]: Nuovo testo giusta l’all. n. 7 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^11]: RS 311.0
-[^12]: RS 311.0
-[^13]: RS 172.021
-[^14]: RS 955.0
-[^15]: RS 313.0
-[^16]: RS 313.0
-[^17]: RU 2000 677, 2006 2197 5599
-[^18]: DCF del 7 nov. 2018.
-[^19]: [CS 10 250; 2006 2197 all. n. 132, 2008 3437 II 54, 2010 1881 all. 1 n. II 31]
-[^20]: [RU 2000 677, 2006 2197 all. n. 133 5599 I 15]
-[^21]: Le mod. possono essere consultate alla RU 2018 5103.
+[^7]: Nuovo testo giusta l’all. 1 cifra II 90 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^8]: Introdotto dall’all. 1 cifra II 90 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^9]: RS 955.0
+[^10]: RS 955.0
+[^11]: RS 784.10
+[^12]: Nuovo testo giusta l’all. n. 7 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^13]: Nuovo testo giusta l’all. 1 cifra II 90 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^14]: RS 311.0
+[^15]: Nuovo testo giusta l’all. 1 cifra II 90 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^16]: RS 311.0
+[^17]: RS 172.021
+[^18]: RS 955.0
+[^19]: RS 313.0
+[^20]: RS 313.0
+[^21]: RU 2000 677, 2006 2197 5599
+[^22]: DCF del 7 nov. 2018.
+[^23]: [CS 10 250; 2006 2197 all. n. 132, 2008 3437 II 54, 2010 1881 all. 1 cifra II 31]
+[^24]: [RU 2000 677; 2006 2197 all. n. 133, 5599 I 15]
+[^25]: Le mod. possono essere consultate alla RU 2018 5103.
