@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/272"
 title: "Verordnung vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette (ISLK-V)"
 short: "ISLK-V"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/272/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2022-272-20230101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/272/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2022-272-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über Informationssysteme des BLV für die Lebensmittelkette
 
 (ISLK-V)
 
-vom 27. April 2022 (Stand am 1. Januar 2023)
+vom 27. April 2022 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -318,14 +318,14 @@ Das BLV betreibt zur Auswertung und Analyse der Daten aus seinem Zuständigkeits
 
 Die Rechte der Personen, über die im ASAN, im ARES oder im Fleko Daten bearbeitet werden, insbesondere das Recht auf Auskunft über ihre Daten oder auf Berichtigung oder Vernichtung von Daten sowie über die Beschaffung von Daten, richten sich nach:
 
-- a. dem Bundesgesetz vom 19. Juni 1992[^24] über den Datenschutz, wenn sie ihre Rechte gegenüber dem BLV geltend machen;
+- a.[^24] dem Datenschutzgesetz vom 25. September 2020[^25], wenn sie ihre Rechte gegenüber dem BLV geltend machen;
 - b. dem jeweiligen kantonalen Datenschutzrecht, wenn sie ihre Rechte gegenüber einer kantonalen Vollzugsbehörde geltend machen.
 
 ###### Art. 26 Aufbewahrung und Archivierung der Daten
 
 <sup>1</sup> Die Daten des ASAN, des ARES und des Fleko dürfen längstens 30 Jahre in den Informationssystemen aufbewahrt werden.
 
-<sup>2</sup> Die Archivierung richtet sich nach dem Archivierungsgesetz vom 26. Juni 1998[^25]. Das BLV informiert die Kantone über bevorstehende Archivierungen und unterstützt sie bei Bedarf beim Export der von ihnen erfassten Daten aus den Informationssystemen.
+<sup>2</sup> Die Archivierung richtet sich nach dem Archivierungsgesetz vom 26. Juni 1998[^26]. Das BLV informiert die Kantone über bevorstehende Archivierungen und unterstützt sie bei Bedarf beim Export der von ihnen erfassten Daten aus den Informationssystemen.
 
 <sup>3</sup> Anonymisierte Daten dürfen über die Frist nach Absatz 1 hinaus in den Informationssystemen aufbewahrt werden.
 
@@ -347,7 +347,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 4 geregelt.
 
 ###### Art. 29 Übergangsbestimmung zur Änderung vom 27. April 2022
 
-Für die Finanzierung der Informationssysteme gilt bis zum 31. Dezember 2022 Artikel 29*a* der Verordnung vom 6. Juni 2014[^26] über die Informationssysteme für den öffentlichen Veterinärdienst in der bisherigen Fassung.
+Für die Finanzierung der Informationssysteme gilt bis zum 31. Dezember 2022 Artikel 29*a* der Verordnung vom 6. Juni 2014[^27] über die Informationssysteme für den öffentlichen Veterinärdienst in der bisherigen Fassung.
 
 ###### Art. 30 Inkrafttreten
 
@@ -397,7 +397,7 @@ Anhang 1
 - 2.2.3 Lebensmittelsicherheit
 - 2.2.4 Tierarzneimittel
 - **2.3** **Kontrollen**
-- 2.3.1 Kontrollen, zu denen nach den Artikeln 6–9 ISLV[^27] die Daten im Informationssystem für Kontrolldaten erfasst oder in dieses hochgeladen werden
+- 2.3.1 Kontrollen, zu denen nach den Artikeln 6–9 ISLV[^28] die Daten im Informationssystem für Kontrolldaten erfasst oder in dieses hochgeladen werden
 - 2.3.2 Sonstige Kontrollen
 - **2.4** **Entscheide****,****Massnahmen****und****Massnahmenverfahren**
 
@@ -478,7 +478,7 @@ Anhang 3
 ## 1 Stammdaten
 
 - 1.1 Identifikation, Name und Adresse der Schlachtbetriebe
-- 1.2 Meldungen aus der Tierverkehrsdatenbank zur Schlachtung von Tieren nach Anhang 1 Ziffer 1 Buchstabe e, Ziffer 2 Buchstabe e, Ziffer 3 Buchstabe c und Ziffer 4 Buchstabe j IdTVD-V[^28]
+- 1.2 Meldungen aus der Tierverkehrsdatenbank zur Schlachtung von Tieren nach Anhang 1 Ziffer 1 Buchstabe e, Ziffer 2 Buchstabe e, Ziffer 3 Buchstabe c und Ziffer 4 Buchstabe j IdTVD-V[^29]
 - 1.3 Identifikation und Name der für die Fleischkontrolle zuständigen Personen
 
 ## 2 Vollzugsdaten
@@ -510,13 +510,13 @@ Anhang 4
 
 I
 
-Die Verordnung vom 6. Juni 2014[^29] über die Informationssysteme für den öffentlichen Veterinärdienst wird aufgehoben.
+Die Verordnung vom 6. Juni 2014[^30] über die Informationssysteme für den öffentlichen Veterinärdienst wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^30]
+…[^31]
 
 [^1]: SR 916.40
 [^2]: SR 817.0
@@ -541,10 +541,11 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^21]: SR 455.61
 [^22]: Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr. 1151/2012, (EU) Nr. 652/2014, (EU) 2016/429 und (EU) 2016/2031 des Europäischen Parlaments und des Rates, der Verordnungen (EG) Nr. 1/2005 und (EG) Nr. 1099/2009 des Rates sowie der Richtlinien 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG und 2008/120/EG des Rates und zur Aufhebung der Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates, der Richtlinien 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EEG, 96/23/EG, 96/93/EG und 97/78/EG des Rates und des Beschlusses 92/438/EWG des Rates (Verordnung über amtliche Kontrollen), ABl. L 95 vom 7.4.2017, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2019/2127, ABl. L 321 vom 12.12.2019, S. 111.
 [^23]: SR 916.443.10
-[^24]: SR 235.1
-[^25]: SR 152.1
-[^26]: AS 2014 1691; 2018 4543
-[^27]: SR 919.117.71
-[^28]: SR 916.404.1
-[^29]: [AS 2014 1691; 2015 4269; 2018 4353 Art. 20 Ziff. 3,4543; 2021 132 Anhang Ziff. 34, 751 Anhang 3 Ziff. II 11]
-[^30]: Die Änderungen können unter AS 2022 272 konsultiert werden.
+[^24]: Fassung gemäss Anhang 2 Ziff. II 129 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^25]: SR 235.1
+[^26]: SR 152.1
+[^27]: AS 2014 1691; 2018 4543
+[^28]: SR 919.117.71
+[^29]: SR 916.404.1
+[^30]: [AS 2014 1691; 2015 4269; 2018 4353 Art. 20 Ziff. 3,4543; 2021 132 Anhang Ziff. 34, 751 Anhang 3 Ziff. II 11]
+[^31]: Die Änderungen können unter AS 2022 272 konsultiert werden.
