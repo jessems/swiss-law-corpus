@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Verordnung vom 17. Januar 1961 über die Invalidenversicherung (IVV)"
 short: "IVV"
 lang: "de"
-version: "2023-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20230207/de/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20230207-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Invalidenversicherung
 
 (IVV)<sup>[^1]</sup>
 
-vom 17. Januar 1961 (Stand am 7. Februar 2023)
+vom 17. Januar 1961 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -2498,7 +2498,7 @@ Bestehende Vereinbarungen zwischen dem BSV und der Zulassungsinhaberin, die vor 
 [^345]: Eingefügt durch Ziff. 2 der V vom 18. Okt. 1974 (AS 1974 1594). Fassung gemäss Ziff. I der V vom 15. Juni 1992, in Kraft seit 1. Juli 1992 (AS 1992 1251).
 [^346]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^347]: Berichtigung vom 7. Febr. 2023 (AS 2023 53).
-[^348]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^348]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706). Die Änd. der Abs. 1 und 3 durch die Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023, betrifft nur den französischen Text (AS 2022 568 Anhang 2 Ziff. II 118).
 [^349]: SR 832.102
 [^350]: SR 431.012.1
 [^351]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
