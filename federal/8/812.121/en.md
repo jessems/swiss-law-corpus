@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Federal Act of 3 October 1951 on Narcotics and Psychotropic Substances (Narcotics Act, NarcA)"
 short: "NarcA"
 lang: "en"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20230701-en-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20230901-en-xml-10.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Narcotics and Psychotropic Substances
 
 (Narcotics Act, NarcA)[^1]
 
-of 3 October 1951 (Status as of 1 July 2023)
+of 3 October 1951 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -394,13 +394,13 @@ The disclosure of personal data to the relevant authorities of states bound by o
 
 ###### Art. 18c Right to information
 
-The right to information is governed by the federal or cantonal data protection provisions.[^83] The proprietor of the data collection shall also provide information on the details available on the origin of the data.
+The right to information is governed by the federal or cantonal data protection provisions.[^83] …[^84]
 
-## Section 2 Data Processing[^84]
+## Section 2 Data Processing[^85]
 
-###### Art. 18d[^85] In connection with the treatment of persons dependent on narcotics
+###### Art. 18d[^86] In connection with the treatment of persons dependent on narcotics
 
-<sup>1</sup> The authorities and institutions responsible for the implementation of this Act are entitled to process personal data, and in particular sensitive personal data and personality profiles in order to review the requirements for and the progress with the treatment of persons dependent on narcotics.
+<sup>1</sup> The authorities and institutions responsible for the implementation of this Act are entitled to process personal data, including sensitive personal data a in order to review the requirements for and the progress with the treatment of persons dependent on narcotics.[^87]
 
 <sup>2</sup> They shall take technical and organisational measures to guarantee the protection of data in accordance with paragraph 1.
 
@@ -413,7 +413,7 @@ The Federal Council shall regulate the details, in particular:
 - c. the data flows;
 - d. the rights of access.
 
-###### Art. 18e[^86] In connection with licences under Articles 4, 5 and 8
+###### Art. 18e[^88] In connection with licences under Articles 4, 5 and 8
 
 <sup>1</sup>
 
@@ -430,7 +430,7 @@ The Federal Council shall specify:
 - a. the data that may be processed;
 - b. the retention periods.
 
-###### Art. 18f[^87] In connection with medicinal cannabis products
+###### Art. 18f[^89] In connection with medicinal cannabis products
 
 <sup>1</sup> The FOPH shall operate an information system to process data under Article 8*b*.
 
@@ -451,9 +451,9 @@ The Federal Council shall specify:
 
 # Chapter 4 Criminal Provisions
 
-## Section 1 Offences[^88]
+## Section 1 Offences[^90]
 
-###### Art. 19[^89]
+###### Art. 19[^91]
 
 <sup>1</sup>
 
@@ -471,7 +471,7 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 <sup>2</sup>
 
-The offender shall be liable to a custodial sentence of not less than one year if he or she:[^90]
+The offender shall be liable to a custodial sentence of not less than one year if he or she:[^92]
 
 - a. knows or must assume that the offence relates to a quantity of narcotic substances that could directly or indirectly endanger the health of a large number of people;
 - b. acts as a member of a group that has been formed in order to trade unlawfully in narcotic substances;
@@ -485,33 +485,33 @@ The court may at its discretion mitigate the penalty in the following cases:
 - a. an offence under paragraph 1 letter g;
 - b. an offence under paragraph 2, where the offender is dependent on narcotic substances and the offence was intended to finance his or her own consumption of narcotic substances.
 
-<sup>4</sup> The offender also commits an offence under the provisions of paragraphs 1 and 2 if he or she committed the offence abroad but is apprehended in Switzerland and is not extradited, provided the act is also an offence at the place of commission. If the law at the place of commission is more lenient, it shall be applied. Article 6 of the Criminal Code[^91] applies.
+<sup>4</sup> The offender also commits an offence under the provisions of paragraphs 1 and 2 if he or she committed the offence abroad but is apprehended in Switzerland and is not extradited, provided the act is also an offence at the place of commission. If the law at the place of commission is more lenient, it shall be applied. Article 6 of the Criminal Code[^93] applies.
 
-###### Art. 19<sup>bis</sup>[^92]
+###### Art. 19<sup>bis</sup>[^94]
 
 Any person who offers, supplies or in any other way makes accessible narcotics to a person under 18 without medical grounds for doing so shall be liable to a custodial sentence not exceeding three years or a monetary penalty.
 
-###### Art. 19a[^93]
+###### Art. 19a[^95]
 
-<sup>1.</sup> Any person who wilfully consumes without authorisation narcotics or any person who commits an offence in terms of Article 19 for his or her own consumption shall be liable to a fine[^94].
+<sup>1.</sup> Any person who wilfully consumes without authorisation narcotics or any person who commits an offence in terms of Article 19 for his or her own consumption shall be liable to a fine[^96].
 
 <sup>2.</sup> In minor cases, no proceedings may be taken or the penalty may be waived. An official caution may be issued.
 
 <sup>3.</sup> If the offender is or makes himself or herself subject to medically supervised care due to consumption of narcotics, prosecution may be waived. Criminal proceedings shall be conducted if the offender withdraws from care or treatment.
 
-<sup>4.</sup> If the offender is dependent on narcotics, the court may order him or her to be admitted to a specialised facility. Articles 60 and 63 of the Criminal Code[^95] apply *mutatis mutandis*.[^96]
+<sup>4.</sup> If the offender is dependent on narcotics, the court may order him or her to be admitted to a specialised facility. Articles 60 and 63 of the Criminal Code[^97] apply *mutatis mutandis*.[^98]
 
-###### Art. 19b[^97]
+###### Art. 19b[^99]
 
 <sup>1</sup> Any person who prepares a negligible quantity of a narcotic for his or her own consumption or supplies a person over the age of 18 free of charge for the purpose of consuming the narcotic together at the same time does not commit an offence.
 
-<sup>2</sup> 10 grams of a narcotic containing an effective concentration of cannabinoids constitutes a negligible quantity.[^98]
+<sup>2</sup> 10 grams of a narcotic containing an effective concentration of cannabinoids constitutes a negligible quantity.[^100]
 
-###### Art. 19c[^99]
+###### Art. 19c[^101]
 
 Any person who wilfully incites or attempts to incite another to consume narcotics without authorisation shall be liable to a fine.
 
-###### Art. 20[^100]
+###### Art. 20[^102]
 
 <sup>1</sup>
 
@@ -519,28 +519,28 @@ Any person who:
 
 - a. makes an application containing false information in order to obtain an import, transit or export licence for him or herself or for another;
 - b. without a licence diverts narcotics or substances in accordance with Article 3 paragraph 1 for which he or she holds a Swiss export licence to a different destination in Switzerland or abroad;
-- c.[^101] without a licence cultivates, produces, imports or exports, stores or places on the market substances in accordance with Article 3 paragraph 1 and substances and preparations in accordance with Article 7;
-- d. as a medical professional[^102] uses or dispenses narcotics other than in accordance with Articles 11 or 13;
+- c.[^103] without a licence cultivates, produces, imports or exports, stores or places on the market substances in accordance with Article 3 paragraph 1 and substances and preparations in accordance with Article 7;
+- d. as a medical professional[^104] uses or dispenses narcotics other than in accordance with Articles 11 or 13;
 - e. as a physician or veterinary surgeon prescribes narcotics other than in accordance with Article 11;
 
 shall be liable to a custodial sentence not exceeding three years or to monetary penalty.
 
-<sup>2</sup> The offender shall be liable to a custodial sentence of no less than one year if he or she achieves a large turnover or substantial profit through commercial trading. …[^103]
+<sup>2</sup> The offender shall be liable to a custodial sentence of no less than one year if he or she achieves a large turnover or substantial profit through commercial trading. …[^105]
 
-###### Art. 21[^104]
+###### Art. 21[^106]
 
 <sup>1</sup>
 
 Any person who wilfully:
 
-- a.[^105] fails to file reports under Articles 11 paragraph 1<sup>bis</sup>, 16 and 17 paragraphs 2 and 3, issue the required delivery notes or make narcotics controls or provides false information therein or omits to enter information that he or she should have included;
+- a.[^107] fails to file reports under Articles 11 paragraph 1<sup>bis</sup>, 16 and 17 paragraphs 2 and 3, issue the required delivery notes or make narcotics controls or provides false information therein or omits to enter information that he or she should have included;
 - b. uses delivery notes or narcotics controls that contain false or incomplete information,
 
 shall be liable to a custodial sentence not exceeding three years or monetary penalty.
 
-<sup>2</sup> The offender shall be liable to a monetary penalty if he or she acts through negligence.[^106]
+<sup>2</sup> The offender shall be liable to a monetary penalty if he or she acts through negligence.[^108]
 
-###### Art. 22[^107]
+###### Art. 22[^109]
 
 Any person who wilfully or negligently:
 
@@ -551,47 +551,47 @@ Any person who wilfully or negligently:
 
 shall be liable to a fine.
 
-###### Art. 23[^108]
+###### Art. 23[^110]
 
 <sup>1</sup> If a public official responsible for implementing this Act wilfully commits an offence under Articles 19–22, the penalty shall be increased appropriately.
 
-<sup>2</sup> A public official responsible for combating unauthorised dealings in narcotics who accepts an offer of narcotics in order to assist with investigations does not commit an offence, even if he or she does not disclose his or her identity and function.[^109]
+<sup>2</sup> A public official responsible for combating unauthorised dealings in narcotics who accepts an offer of narcotics in order to assist with investigations does not commit an offence, even if he or she does not disclose his or her identity and function.[^111]
 
-###### Art. 24[^110]
+###### Art. 24[^112]
 
-<sup>1</sup> Unlawful assets located in Switzerland shall be forfeited to the State even if the offence is committed abroad. Where there is no place of jurisdiction under Article 32 of the Criminal Procedure Code of 5 October 2007[^111] (CPC), the canton in which the assets are located is responsible for arranging their forfeiture.[^112]
+<sup>1</sup> Unlawful assets located in Switzerland shall be forfeited to the State even if the offence is committed abroad. Where there is no place of jurisdiction under Article 32 of the Criminal Procedure Code of 5 October 2007[^113] (CPC), the canton in which the assets are located is responsible for arranging their forfeiture.[^114]
 
-<sup>2</sup> The relevant authorities shall confiscate the narcotics obtained in implementing this Act and arrange for their disposal or destruction.[^113]
+<sup>2</sup> The relevant authorities shall confiscate the narcotics obtained in implementing this Act and arrange for their disposal or destruction.[^115]
 
-###### Art. 25[^114]
+###### Art. 25[^116]
 
 ###### Art. 26
 
-The general provisions of the Criminal Code[^115] apply unless this Act itself contains provisions.
+The general provisions of the Criminal Code[^117] apply unless this Act itself contains provisions.
 
-###### Art. 27[^116]
+###### Art. 27[^118]
 
-<sup>1</sup> The special provisions of the Criminal Code[^117] and the provisions of the Foodstuffs Act of 20 June 2014[^118] are reserved.[^119]
+<sup>1</sup> The special provisions of the Criminal Code[^119] and the provisions of the Foodstuffs Act of 20 June 2014[^120] are reserved.[^121]
 
-<sup>2</sup> <sub></sub>In the event of the unauthorised import, export or transit of narcotics in accordance with Article 19, the criminal provisions of the Customs Act of 18 March 2005[^120] and the Ordinance of 29 March 2000[^121] to the Federal Act on Value Added Tax do not apply.
+<sup>2</sup> <sub></sub>In the event of the unauthorised import, export or transit of narcotics in accordance with Article 19, the criminal provisions of the Customs Act of 18 March 2005[^122] and the Ordinance of 29 March 2000[^123] to the Federal Act on Value Added Tax do not apply.
 
-## Section 2 Prosecution[^122]
+## Section 2 Prosecution[^124]
 
-###### Art. 28[^123]
+###### Art. 28[^125]
 
 <sup>1</sup> Prosecution is the responsibility of the cantons.
 
-<sup>2</sup> Articles 6 and 7 of the Federal Act of 22 March 1974[^124] on Administrative Criminal Law also apply to prosecution by cantonal authorities.
+<sup>2</sup> Articles 6 and 7 of the Federal Act of 22 March 1974[^126] on Administrative Criminal Law also apply to prosecution by cantonal authorities.
 
 <sup>3</sup> Notice of convictions, penalty orders and decisions not to proceed in cases under Article 19 paragraph 2 must be given in full written form to the Federal Office of Police immediately after they are issued where the indictment demanded an unsuspended custodial sentence.
 
-###### Art. 28a[^125]
+###### Art. 28a[^127]
 
-Offences under Articles 20–22 that are established by the relevant federal authority in the area subject to federal law enforcement shall be prosecuted and judged by that authority. The procedure is governed by the Federal Act of 22 March 1974[^126] on Administrative Criminal Law.
+Offences under Articles 20–22 that are established by the relevant federal authority in the area subject to federal law enforcement shall be prosecuted and judged by that authority. The procedure is governed by the Federal Act of 22 March 1974[^128] on Administrative Criminal Law.
 
-###### Art. 28b–28l[^127]
+###### Art. 28b–28l[^129]
 
-# Chapter 5[^128] Tasks of the Cantons and the Confederation
+# Chapter 5[^130] Tasks of the Cantons and the Confederation
 
 ## Section 1 Tasks of the Confederation
 
@@ -603,11 +603,11 @@ Offences under Articles 20–22 that are established by the relevant federal aut
 
 <sup>3</sup> The Confederation and the cantons work together to fulfil their tasks under this Act and shall coordinate their measures. They may call on the assistance of other organisations concerned.
 
-<sup>4</sup> ...[^129]
+<sup>4</sup> ...[^131]
 
 ###### Art. 29a
 
-<sup>1</sup> The FOPH shall arrange for the scientific evaluation of the measures under this Act. It may give the data obtained under Articles 18*d*–18*f* in anonymised form to the Federal Statistical Office for evaluation and publication.[^130]
+<sup>1</sup> The FOPH shall arrange for the scientific evaluation of the measures under this Act. It may give the data obtained under Articles 18*d*–18*f* in anonymised form to the Federal Statistical Office for evaluation and publication.[^132]
 
 <sup>2</sup> On completion of important evaluations, the Federal Department of Home Affairs shall submit a report to the Federal Council and the relevant committees of the Federal Assembly on the results and shall submit proposals for further action.
 
@@ -617,7 +617,7 @@ Offences under Articles 20–22 that are established by the relevant federal aut
 
 ###### Art. 29b
 
-<sup>1</sup> In relation to combating unauthorised dealing in narcotics, the Federal Office of Police acts as a national analysis, coordination and investigation agency in accordance with the Federal Act of 7 October 1994[^131] on the Central Offices of the Federal Criminal Police.
+<sup>1</sup> In relation to combating unauthorised dealing in narcotics, the Federal Office of Police acts as a national analysis, coordination and investigation agency in accordance with the Federal Act of 7 October 1994[^133] on the Central Offices of the Federal Criminal Police.
 
 <sup>2</sup>
 
@@ -628,7 +628,7 @@ It has the following tasks:
 - c.
   It liaises with:
   - 1. corresponding services in the Federal Administration (FOPH, Directorate General of Customs);
-  - 2.[^132] Swiss Post;
+  - 2.[^134] Swiss Post;
   - 3. the Special Tasks Service (FDJP);
   - 4. the cantonal police authorities;
   - 5. the central agencies in other countries;
@@ -636,7 +636,7 @@ It has the following tasks:
 
 <sup>3</sup> Customs and Border Guard authorities shall report offences against this Act to the Federal Office of Police so that the information can be passed on to foreign and international authorities; they shall also inform the cantons.
 
-<sup>4</sup> Taking evidence in connection with international mutual assistance in criminal cases relating to narcotics is governed by the relevant provisions of the Criminal Procedure Code of 5 October 2007[^133].
+<sup>4</sup> Taking evidence in connection with international mutual assistance in criminal cases relating to narcotics is governed by the relevant provisions of the Criminal Procedure Code of 5 October 2007[^135].
 
 ###### Art. 29c
 
@@ -669,11 +669,11 @@ The cantons shall issue the required regulations for implementing the federal la
 
 <sup>1</sup> The cantonal governments shall report to the Federal Council regularly on the implementation of this Act and the observations made in doing so, and shall provide the required data (Art. 29*c* para. 2).
 
-<sup>2</sup> The cantons must notify the Federal Office of Police promptly in accordance with the provisions of the Federal Act of 7 October 1994[^134] on the Central Offices of the Federal Criminal Police of any prosecutions initiated due to offences against this Act. The relevant information shall be transmitted electronically or entered directly in the data processing systems of the Federal Office of Police. The Federal Council shall regulate the details.
+<sup>2</sup> The cantons must notify the Federal Office of Police promptly in accordance with the provisions of the Federal Act of 7 October 1994[^136] on the Central Offices of the Federal Criminal Police of any prosecutions initiated due to offences against this Act. The relevant information shall be transmitted electronically or entered directly in the data processing systems of the Federal Office of Police. The Federal Council shall regulate the details.
 
 # Chapter 6 Final Provisions
 
-###### Art. 30[^135]
+###### Art. 30[^137]
 
 <sup>1</sup> The Federal Council shall issue the required implementing provisions.
 
@@ -681,13 +681,13 @@ The cantons shall issue the required regulations for implementing the federal la
 
 <sup>3</sup> It shall specify in specific cases the powers, the detailed requirements for their exercise and the methods for the required controls when granting licences to organisations, institutions and authorities as defined in Article 14*a*. It may if necessary issue alternative regulations to the Act when regulating the controls.
 
-###### Art. 31–34[^136]
+###### Art. 31–34[^138]
 
-###### Art. 35[^137]
+###### Art. 35[^139]
 
-###### Art. 36[^138]
+###### Art. 36[^140]
 
-###### Art. 36a[^139] Transitional provisions to the Amendment of 19 March 2021
+###### Art. 36a[^141] Transitional provisions to the Amendment of 19 March 2021
 
 <sup>1</sup> The Federal Council shall specify how long the exceptional licences issued under the previous law by the FOPH for the import, production and placing on the market of narcotics containing an effective concentration of cannabis for medical purposes remain valid after the Amendment of 19 March 2021 comes into force.
 
@@ -697,9 +697,9 @@ The cantons shall issue the required regulations for implementing the federal la
 
 <sup>1</sup> The Federal Council shall specify the date on which this Act takes effect.
 
-<sup>2</sup> On this date, the Federal Act of 2 October 1924[^140] concerning Narcotics and provisions of federal and cantonal acts and ordinances that conflict with this Act shall be repealed.
+<sup>2</sup> On this date, the Federal Act of 2 October 1924[^142] concerning Narcotics and provisions of federal and cantonal acts and ordinances that conflict with this Act shall be repealed.
 
-Commencement Date: 1 June 1952[^141]
+Commencement Date: 1 June 1952[^143]
 
 [^1]: Title amended by No I of the FA of 24 March 1995, in force since 1 July 1996 (AS 1996 1677; BBl 1994 III 1273).
 [^2]: SR 101
@@ -784,61 +784,63 @@ Commencement Date: 1 June 1952[^141]
 [^81]: Agreement of 26 Oct. 2004 between the Swiss Confederation, the European Union and the European Community on the Swiss Confederation's association with the implementation, application and development of the Schengen Acquis (SR 0.362.31); Agreement of 28 April 2005 between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community (SR 0.362.33); Agreement of 17 Dec. 2004 between the Swiss Confederation, Republic of Iceland and the Kingdom of Norway on the Implementation, Application and Development of the Schengen Acquis and on the Criteria and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway (SR 0.362.32); Protocol of 28 Feb. 2008 between the Swiss Confederation, the European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation that European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis (SR 0.362.311).
 [^82]: Repealed by No 7 of the FA of 19 March 2010 on the implementation of Council Framework Decision 2008/977/JI on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS 2010 3387; BBl 2009 6749).
 [^83]: Amended by No 7 of the FA of 19 March 2010 on the implementation of Council Framework Decision 2008/977/JI on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, in force since 1 Dec. 2010 (AS 2010 3387; BBl 2009 6749).
-[^84]: Inserted by No I of the FA of 19 March 2021, in force since 1 Aug. 2022 (AS 2022 385; BBl 2020 6069).
-[^85]: Amended by No I of the FA of 19 March 2021, in force since 1 Aug. 2022 (AS 2022 385; BBl 2020 6069).
+[^84]: Second sentence repealed by Annex 1 No II 73 of the Data Protection Act of 25 Sept. 2020, with effect from 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^85]: Inserted by No I of the FA of 19 March 2021, in force since 1 Aug. 2022 (AS 2022 385; BBl 2020 6069).
 [^86]: Amended by No I of the FA of 19 March 2021, in force since 1 Aug. 2022 (AS 2022 385; BBl 2020 6069).
-[^87]: Inserted by No I of the FA of 19 March 2021, in force from 1 Aug. 2022 until 31 July 2029 (AS 2022 385; BBl 2020 6069).
-[^88]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^89]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^90]: Amended by No I 29 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^91]: SR 311.0
-[^92]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^93]: Inserted by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^94]: Term in accordance with Annex No 3 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979). This amendment has been made throughout the text.
-[^95]: SR 311.0.
-[^96]: Amended by No I 29 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^97]: Inserted by No I of the FA of 20 March 1975 (AS 1975 1220; BBl 1973 I 1348). Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^98]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^99]: Inserted by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^100]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^101]: Amended by No I of the FA of 19 March 2021, in force since 1 Aug. 2022 (AS 2022 385; BBl 2020 6069).
-[^102]: Term: Medicinal Products Licensing Ordinance of 14 Nov. 2018 (SR 812.212.1). The reference was adapted in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512) on 1. Jan. 2019.
-[^103]: Second sentence repealed by No I 29 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^104]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^105]: Amended by No I 29 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^106]: Amended by No I 29 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^107]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^108]: Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^109]: Amended by Art. 24 No 2 of the FA of 20 June 2003 on Covert Investigations, in force since 1 Jan. 2005 (AS 2004 1409; BBl 1998 4241).
+[^87]: Amended by No II of the FA of 19 March 2021, in force since 1 Sept. 2023 (AS 2022 385, 491; BBl 2020 6069).
+[^88]: Amended by No I of the FA of 19 March 2021, in force since 1 Aug. 2022 (AS 2022 385; BBl 2020 6069).
+[^89]: Inserted by No I of the FA of 19 March 2021, in force from 1 Aug. 2022 until 31 July 2029 (AS 2022 385; BBl 2020 6069).
+[^90]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
+[^91]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^92]: Amended by No I 29 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^93]: SR 311.0
+[^94]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^95]: Inserted by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^96]: Term in accordance with Annex No 3 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979). This amendment has been made throughout the text.
+[^97]: SR 311.0.
+[^98]: Amended by No I 29 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^99]: Inserted by No I of the FA of 20 March 1975 (AS 1975 1220; BBl 1973 I 1348). Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^100]: Inserted by No I of the FA of 28 Sept. 2012, in force since 1 Oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
+[^101]: Inserted by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^102]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^103]: Amended by No I of the FA of 19 March 2021, in force since 1 Aug. 2022 (AS 2022 385; BBl 2020 6069).
+[^104]: Term: Medicinal Products Licensing Ordinance of 14 Nov. 2018 (SR 812.212.1). The reference was adapted in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512) on 1. Jan. 2019.
+[^105]: Second sentence repealed by No I 29 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^106]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^107]: Amended by No I 29 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^108]: Amended by No I 29 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^109]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^110]: Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^111]: SR 312.0
-[^112]: Second sentence amended by Annex 1 No II 27 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^113]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^114]: Repealed by No I of the FA of 20 March 1975, with effect from 1 Aug. 1975 (AS 1975 1220; BBl 1973 1348).
-[^115]: SR 311.0
-[^116]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^111]: Amended by Art. 24 No 2 of the FA of 20 June 2003 on Covert Investigations, in force since 1 Jan. 2005 (AS 2004 1409; BBl 1998 4241).
+[^112]: Amended by No I of the FA of 20 March 1975, in force since 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^113]: SR 312.0
+[^114]: Second sentence amended by Annex 1 No II 27 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^115]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^116]: Repealed by No I of the FA of 20 March 1975, with effect from 1 Aug. 1975 (AS 1975 1220; BBl 1973 1348).
 [^117]: SR 311.0
-[^118]: SR 817.0
-[^119]: Amended by Annex No II 4 of the Foodstuffs Act of 20 June 2014, in force since 1 May 2017 (AS 2017 249; BBl 2011 5571).
-[^120]: SR 631.0
-[^121]: [AS 2000 1347; 2001 3294 No II 4; 2004 5387; 2006 2353,4705 No II 45; 2007 1469 Annex 4 No 24, 6657 Annex No 9. AS 2009 6743 Art. 163]. See now the Value Added Tax Ordinance of 27 Nov. 2009 (SR 641.201).
-[^122]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 1451; BBl 2011 8195 8221). Amended by Annex No II 3 of the Fixed Penalties Act of 18 March 2016, in force since 1 Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^123]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^124]: SR 313.0
-[^125]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^118]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^119]: SR 311.0
+[^120]: SR 817.0
+[^121]: Amended by Annex No II 4 of the Foodstuffs Act of 20 June 2014, in force since 1 May 2017 (AS 2017 249; BBl 2011 5571).
+[^122]: SR 631.0
+[^123]: [AS 2000 1347; 2001 3294 No II 4; 2004 5387; 2006 2353,4705 No II 45; 2007 1469 Annex 4 No 24, 6657 Annex No 9. AS 2009 6743 Art. 163]. See now the Value Added Tax Ordinance of 27 Nov. 2009 (SR 641.201).
+[^124]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 1451; BBl 2011 8195 8221). Amended by Annex No II 3 of the Fixed Penalties Act of 18 March 2016, in force since 1 Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^125]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^126]: SR 313.0
-[^127]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 1451; BBl 2011 8195 8221). Repealed by Annex No II 3 of the Fixed Penalties Act of 18 March 2016, with effect from 1 Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^128]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^129]: Repealed by No I of the FA of 19 March 2021, with effect from 1 Aug. 2022 (AS 2022 385; BBl 2020 6069).
-[^130]: Amended by No I of the FA of 19 March 2021, in force since 1 Aug. 2022 (AS 2022 385; BBl 2020 6069).
-[^131]: SR 360
-[^132]: Amended by Annex No II 5 of the Postal Services Act of 17 Dec. 2010, in force since 1 Oct. 2012 (AS 2012 4993; BBl 2009 5181).
-[^133]: SR 312.0
-[^134]: SR 360
-[^135]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^136]: Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^137]: Repealed by No I of the FA of 20 March 1975, with effect from 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^127]: Inserted by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^128]: SR 313.0
+[^129]: Inserted by No I of the FA of 28 Sept. 2012 (AS 2013 1451; BBl 2011 8195 8221). Repealed by Annex No II 3 of the Fixed Penalties Act of 18 March 2016, with effect from 1 Jan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^130]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^131]: Repealed by No I of the FA of 19 March 2021, with effect from 1 Aug. 2022 (AS 2022 385; BBl 2020 6069).
+[^132]: Amended by No I of the FA of 19 March 2021, in force since 1 Aug. 2022 (AS 2022 385; BBl 2020 6069).
+[^133]: SR 360
+[^134]: Amended by Annex No II 5 of the Postal Services Act of 17 Dec. 2010, in force since 1 Oct. 2012 (AS 2012 4993; BBl 2009 5181).
+[^135]: SR 312.0
+[^136]: SR 360
+[^137]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^138]: Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^139]: Inserted by No I of the FA of 19 March 2021, in force since 1 Aug. 2022 (AS 2022 385; BBl 2020 6069).
-[^140]: [BS 4 434]
-[^141]: FCD of 4 March 1952.
+[^139]: Repealed by No I of the FA of 20 March 1975, with effect from 1 Aug. 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^140]: Repealed by No I of the FA of 20 March 2008, with effect from 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^141]: Inserted by No I of the FA of 19 March 2021, in force since 1 Aug. 2022 (AS 2022 385; BBl 2020 6069).
+[^142]: [BS 4 434]
+[^143]: FCD of 4 March 1952.
