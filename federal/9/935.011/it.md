@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/510"
 title: "Ordinanza del 26 giugno 2013 sull'obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate (ODPS)"
 short: "ODPS"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/510/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2013-510-20210401-it-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/510/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2013-510-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’obbligo di dichiarazione e sulla verifica <br>delle qualific
 
 (ODPS)
 
-del 26 giugno 2013 (Stato 1° aprile 2021)
+del 26 giugno 2013 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -101,7 +101,7 @@ La dichiarazione e il suo rinnovo sono considerati validamente notificati non ap
 
 <sup>2</sup> Essa mette in copia l’autorità competente per l’esercizio della professione del Cantone in cui la prestazione di servizi verrà effettuata per la prima volta.
 
-# Sezione 4: Collezione di dati
+# Sezione 4: Trattamento di dati[^11]
 
 ###### Art. 9
 
@@ -163,7 +163,7 @@ Essa comunica al prestatore, entro un mese al massimo a partire dalla notifica d
 Il prestatore può usare il titolo professionale utilizzato in Svizzera purché:
 
 - a. le sue qualifiche siano state verificate ai sensi dell’articolo 3 capoversi 2 o 3 LDPS;
-- b. egli possa pretendere un riconoscimento automatico delle sue qualifiche professionali in applicazione del titolo III capo III della direttiva 2005/36/CE<sup>[^11]</sup>.
+- b. egli possa pretendere un riconoscimento automatico delle sue qualifiche professionali in applicazione del titolo III capo III della direttiva 2005/36/CE<sup>[^12]</sup>.
 
 <sup>2</sup> Negli altri casi il prestatore usa il titolo professionale del suo Stato di residenza, nella lingua ufficiale di tale Stato. Se esiste il rischio di confusione con un titolo professionale svizzero o se il titolo estero è identico al titolo svizzero, il prestatore deve indicare tra parentesi il Paese d’origine del titolo professionale.
 
@@ -197,7 +197,7 @@ Allegato 2
 
 Le ordinanze qui appresso sono state modificate come segue:
 
-...[^12]
+...[^13]
 
 [^1]: RS 935.01
 [^2]: Nuovo testo giusta il n. I dell’O del 17 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 136).
@@ -208,6 +208,7 @@ Le ordinanze qui appresso sono state modificate come segue:
 [^7]: Nuovo testo giusta il n. I dell’O del 17 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 136).
 [^8]: www.sefri.admin.ch > Formazione > Riconoscimento dei diplomi esteri > Prestatori di servizi.
 [^9]: Introdotto dal n. I dell’O del 21 ago. 2019, in vigore dal 1° ott. 2019 (RU 2019 2685).
-[^10]: Direttiva 2005/36/CE del Parlamento europeo e del Consiglio, del 7 set. 2005, relativa al riconoscimento delle qualifiche professionali (GU L 225 del 30.9.2005, pag. 22), nella versione che vincola la Svizzera conformemente all’all. III sez. A n. 1 dell’Acc. del 21 giu. 1999 sulla libera circolazione delle persone (RS 0.142.112.681).
-[^11]: Si veda la nota relativa all’art. 7 cpv. 2.
-[^12]: Le mod. possono essere consultate alla RU 2013 2421.
+[^10]: Direttiva 2005/36/CE del Parlamento europeo e del Consiglio, del 7 set. 2005, relativa al riconoscimento delle qualifiche professionali (GU L 225 del 30.9.2005, pag. 22), nella versione che vincola la Svizzera conformemente all’all. III Sez. A n. 1 dell’Acc. del 21 giu. 1999 sulla libera circolazione delle persone (RS 0.142.112.681).
+[^11]: Nuovo testo giusta l’all. 2 n. II 131 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^12]: Si veda la nota relativa all’art. 7 cpv. 2.
+[^13]: Le mod. possono essere consultate alla RU 2013 2421.
