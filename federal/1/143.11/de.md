@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Verordnung vom 20. September 2002 über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG)"
 short: "VAwG"
 lang: "de"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230201-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2002-468-20230901-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ausweise für Schweizer Staatsangehörige
 
 (Ausweisverordnung, VAwG)
 
-vom 20. September 2002 (Stand am 1. Februar 2023)
+vom 20. September 2002 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -507,7 +507,7 @@ Die Datenübertragung hat lückenlos in chiffrierter Form zu erfolgen.
 
 <sup>1</sup> Jede Datenbearbeitung ist zu protokollieren.
 
-<sup>2</sup> Die Protokolle sind während eines Jahres revisionsgerecht aufzubewahren.
+<sup>2</sup> Die Protokolle sind während eines Jahres getrennt vom System, in welchem die Personendaten bearbeitet werden, aufzubewahren.[^62]
 
 ###### Art. 41 Aufsicht des Bundes
 
@@ -521,21 +521,21 @@ Die Datenübertragung hat lückenlos in chiffrierter Form zu erfolgen.
 
 ###### Art. 42 Auskunfts- und Berichtigungsrecht
 
-<sup>1</sup> Jede Person kann beim Bundesamt schriftlich Auskunft verlangen, ob Daten über sie bearbeitet werden.
+<sup>1</sup> Jede Person kann beim Bundesamt in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^63] Auskunft verlangen, ob Daten über sie bearbeitet werden.[^64]
 
 <sup>2</sup> Die Auskunft erfolgt schriftlich und ist kostenlos. Sie enthält sämtliche im Informationssystem gespeicherten Daten über die ersuchende Person.
 
-<sup>3</sup> Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt Artikel 9 des Datenschutzgesetzes vom 19. Juni 1992[^62].
+<sup>3</sup> Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt Artikel 26 des Datenschutzgesetzes vom 25. September 2020[^65] (DSG).[^66]
 
 <sup>4</sup> Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
 
-###### Art. 43 Weitere Ansprüche der Betroffenen
+###### Art. 43[^67] Weitere Ansprüche der Betroffenen
 
-Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Datenschutzgesetzes vom 19. Juni 1992[^63].
+Weitere Ansprüche der Betroffenen richten sich nach Artikel 41 DSG[^68].
 
 ## 5. Abschnitt: Aufteilung der Kosten zwischen Bund und Kantonen
 
-###### Art. 44[^64]
+###### Art. 44[^69]
 
 <sup>1</sup> Der Bund finanziert die Erschliessung und den Betrieb der Datenleitungen vom Zentralrechner zu einem zentralen Anschlusspunkt (Hauptverteiler) am Kantonshauptort.
 
@@ -543,13 +543,13 @@ Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Datenschutzg
 
 <sup>3</sup> Die Kantone und die anderen am ISA angeschlossenen Behörden übernehmen die Kosten für den Unterhalt und den Ersatz der im Rahmen der Einführung des Passes 03 angeschafften Geräte.
 
-<sup>4</sup> Der Bund bestimmt die Geräte zur Erfassung und Kontrolle biometrischer Daten und deren Lieferanten. Die Beschaffung der Geräte erfolgt gemäss dem Bundesgesetz vom 16. Dezember 1994[^65] über das öffentliche Beschaffungswesen.
+<sup>4</sup> Der Bund bestimmt die Geräte zur Erfassung und Kontrolle biometrischer Daten und deren Lieferanten. Die Beschaffung der Geräte erfolgt gemäss dem Bundesgesetz vom 16. Dezember 1994[^70] über das öffentliche Beschaffungswesen.
 
 <sup>5</sup> Die Kantone beziehen ausschliesslich die vom Bund bestimmten Geräte bei dem vom Bund bestimmten Lieferanten. Sie übernehmen die Kosten für die Anschaffung, den Unterhalt und den Ersatz der für die Ausstellung und Kontrolle von Ausweisen notwendigen Infrastruktur.
 
 # 4. Kapitel: Gebühren
 
-###### Art. 45[^66] Gebühren für Ausweise
+###### Art. 45[^71] Gebühren für Ausweise
 
 Wer einen Ausweis beantragt, muss eine Gebühr entrichten.
 
@@ -565,9 +565,9 @@ Für die folgenden weiteren Dienstleistungen werden Gebühren erhoben:
 
 <sup>2</sup>
 
-Für die folgenden Dienstleistungen kann eine Gebühr erhoben werden:[^67]
+Für die folgenden Dienstleistungen kann eine Gebühr erhoben werden:[^72]
 
-- a.[^68] Zusätzliche Abklärungen in Zusammenhang mit dem Ausstellen eines ordentlichen Ausweises oder eines provisorischen Passes nach Artikel 6 Absatz 4;
+- a.[^73] Zusätzliche Abklärungen in Zusammenhang mit dem Ausstellen eines ordentlichen Ausweises oder eines provisorischen Passes nach Artikel 6 Absatz 4;
 - b. Entzug eines Ausweises;
 - c. Rückgabe eines entzogenen Ausweises;
 - d. Einholung von zusätzlichen Unterlagen und Übermittlung von Dokumenten.
@@ -578,7 +578,7 @@ Die Gebührensätze sind im Anhang 2 aufgeführt.
 
 ###### Art. 48 Gebührenanpassungen
 
-<sup>1</sup> Der Bundesrat überprüft nach einer Konsolidierungsphase, ob die Gebühren kostendeckend sind.[^69]
+<sup>1</sup> Der Bundesrat überprüft nach einer Konsolidierungsphase, ob die Gebühren kostendeckend sind.[^74]
 
 <sup>2</sup> Die Gebühren werden auf ganze Fünffrankenbeträge auf- oder abgerundet.
 
@@ -594,7 +594,7 @@ Als Auslagen gelten alle Kosten, welche für die einzelnen Dienstleistungen zus�
 - b. Kosten für Arbeiten, welche Verwaltungseinheiten durch Dritte verrichten lassen;
 - c. Material- und Vertriebskosten.
 
-###### Art. 50[^70] Inkasso
+###### Art. 50[^75] Inkasso
 
 <sup>1</sup> Die Gebühren für Ausweise sind grundsätzlich bei der persönlichen Vorsprache bei der ausstellenden Behörde zu entrichten. Diese bestimmt die Zahlungsart.
 
@@ -602,11 +602,11 @@ Als Auslagen gelten alle Kosten, welche für die einzelnen Dienstleistungen zus�
 
 <sup>3</sup> Im Ausland sind die Gebühren und Auslagen in der entsprechenden Landeswährung zu bezahlen. Das EDA kann abweichende Bestimmungen erlassen. Den Umrechnungskurs bestimmen die Vertretungen nach Weisung des EDA.
 
-###### Art. 51[^71] Kostenrückerstattung bei abgelehnten Ausweisen
+###### Art. 51[^76] Kostenrückerstattung bei abgelehnten Ausweisen
 
 Kann der beantragte Ausweis nicht ausgestellt werden, so erstattet die zuständige ausstellende Behörde den Anteil für die Ausfertigung gemäss Anhang 3 zurück, sofern die Ausfertigung noch nicht erfolgt ist.
 
-###### Art. 52[^72] Kostenübernahme bei Mängeln und Versäumnis der Zustellfrist
+###### Art. 52[^77] Kostenübernahme bei Mängeln und Versäumnis der Zustellfrist
 
 <sup>1</sup> Erhält die antragstellende Person einen fehlerhaften, unvollständigen oder beschädigten Ausweis, so wird ihr kostenloser Ersatz geliefert, wenn sie den Mangel innerhalb von 30 Arbeitstagen nach Empfang des Ausweises geltend macht.
 
@@ -632,7 +632,7 @@ Kann der beantragte Ausweis nicht ausgestellt werden, so erstattet die zuständi
 
 ###### Art. 54
 
-<sup>1</sup> Gegen Verfügungen der zuständigen kantonalen Behörde kann gestützt auf das kantonale Recht Beschwerde geführt werden. Letztinstanzliche kantonale Entscheide unterliegen der Beschwerde an das Bundesgericht.[^73]
+<sup>1</sup> Gegen Verfügungen der zuständigen kantonalen Behörde kann gestützt auf das kantonale Recht Beschwerde geführt werden. Letztinstanzliche kantonale Entscheide unterliegen der Beschwerde an das Bundesgericht.[^78]
 
 <sup>2</sup> Für Ausweise, die im Ausland beantragt worden sind, ist das Bundesamt die verfügende Behörde.
 
@@ -653,17 +653,17 @@ Diplomaten- und Dienstpässe können ausgestellt werden:
 - e. für Mitglieder des Bundesrates, inklusive Bundeskanzlerin oder Bundeskanzler, im Amt oder im Ruhestand, sowie für deren Familienmitglieder beziehungsweise Begleitpersonen;
 - f. für die Präsidentinnen oder Präsidenten des Nationalrates und des Ständerates und für Funktionsträgerinnen und Funktionsträger der eidgenössischen Räte, die im Rahmen einer parlamentarischen Kommission ins Ausland reisen.
 
-<sup>2</sup> Sie können der anspruchsberechtigten Person zeitlich beschränkt oder unbeschränkt überlassen werden.[^74]
+<sup>2</sup> Sie können der anspruchsberechtigten Person zeitlich beschränkt oder unbeschränkt überlassen werden.[^79]
 
-<sup>3</sup> …[^75]
+<sup>3</sup> …[^80]
 
-<sup>4</sup> Das EDA regelt die Einzelheiten.[^76]
+<sup>4</sup> Das EDA regelt die Einzelheiten.[^81]
 
-###### Art. 56[^77] Besonderheiten
+###### Art. 56[^82] Besonderheiten
 
 <sup>1</sup> Das EDA regelt die Besonderheiten für die Diplomaten- und Dienstpässe bezüglich der Kapitel 1–5 dieser Verordnung.
 
-<sup>2</sup> Zur Ausstellung und Kontrolle von Ausweisen betreibt es eine eigene ausstellende Behörde.[^78]
+<sup>2</sup> Zur Ausstellung und Kontrolle von Ausweisen betreibt es eine eigene ausstellende Behörde.[^83]
 
 ###### Art. 57 Entscheide
 
@@ -671,34 +671,32 @@ Entscheide und dienstliche Anordnungen des EDA bezüglich der Ausstellung und Ab
 
 # 7. Kapitel: Schlussbestimmungen
 
-###### Art. 58[^79] Vollzug
+###### Art. 58[^84] Vollzug
 
 <sup>1</sup> Das Departement vollzieht diese Verordnung.
 
 <sup>2</sup> Es erlässt die zur Durchführung dieser Verordnung erforderlichen Weisungen über Ausweise.
 
-<sup>3</sup> und <sup>4</sup> …[^80]
+<sup>3 und <sup>4</sup></sup> …[^85]
 
-###### Art. 58a[^81]
+###### Art. 58a[^86]
 
 ###### Art. 59 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 17. Juli 1959[^82] über den Schweizerpass;
-- 2. Verordnung vom 18. Mai 1994[^83] über die schweizerische Identitätskarte.
+- 1. Verordnung vom 17. Juli 1959[^87] über den Schweizerpass;
+- 2. Verordnung vom 18. Mai 1994[^88] über die schweizerische Identitätskarte.
 
 ###### Art. 60 Änderung bisherigen Rechts
 
-Die nachstehenden Verordnungen werden wie folgt geändert:
+…[^89]
 
-…[^84]
+###### Art. 61[^90]
 
-###### Art. 61[^85]
+###### Art. 61<sup>bis</sup>[^91]
 
-###### Art. 61<sup>bis</sup>[^86]
-
-###### Art. 61<sup>ter</sup> und 61<sup>quater</sup>[^87]
+###### Art. 61<sup>ter</sup> und 61<sup>quater</sup>[^92]
 
 ###### Art. 62 Inkrafttreten
 
@@ -892,29 +890,34 @@ Anhang 3
 [^59]: Fassung gemäss Ziff. I 7 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
 [^60]: Vormals: vor Art. 38. Ersezt Abschnitt 2a.
 [^61]: Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^62]: SR 235.1
-[^63]: SR 235.1
-[^64]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^65]: SR 172.056.1
-[^66]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^67]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^68]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^62]: Fassung gemäss Anhang 2 Ziff. II 9 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^63]: SR 235.11
+[^64]: Fassung gemäss Anhang 2 Ziff. II 9 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^65]: SR 235.1
+[^66]: Fassung gemäss Anhang 2 Ziff. II 9 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^67]: Fassung gemäss Anhang 2 Ziff. II 9 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^68]: SR 235.1
 [^69]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^70]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^71]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^72]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
-[^73]: Fassung gemäss Ziff. IV 1 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
-[^74]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^75]: Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
-[^76]: Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^77]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
-[^78]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^70]: SR 172.056.1
+[^71]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
+[^72]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
+[^73]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^74]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^75]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^76]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^77]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^78]: Fassung gemäss Ziff. IV 1 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
 [^79]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
 [^80]: Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
-[^81]: Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
-[^82]: [AS 1959 581; 1969 77 Ziff. II Bst. C Ziff. 1]
-[^83]: [AS 1994 1412]
-[^84]: Die Änderungen können unter AS 2002 3151 konsultiert werden.
-[^85]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2022, mit Wirkung seit 1. Febr. 2023 (AS 2022 781).
-[^86]: Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2195). Aufgehoben durch Ziff. I der V vom 2. Dez. 2022, mit Wirkung seit 1. Febr. 2023 (AS 2022 781).
-[^87]: Eingefügt durch Ziff. I der V vom 21. Okt. 2009 (AS 2009 5535). Aufgehoben durch Ziff. I der V vom 1. Febr. 2012, mit Wirkung seit 1. März 2012 (AS 2012 779).
+[^81]: Eingefügt durch Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
+[^82]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
+[^83]: Fassung gemäss Ziff. I der V vom 21. Okt. 2009, in Kraft seit 1. März 2010 (AS 2009 5535).
+[^84]: Fassung gemäss Ziff. I der V vom 17. März 2006, in Kraft seit 4. Sept. 2006 (AS 2006 2611).
+[^85]: Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
+[^86]: Eingefügt durch Ziff. I der V vom 17. März 2006 (AS 2006 2611). Aufgehoben durch Ziff. I der V vom 21. Okt. 2009, mit Wirkung seit 1. März 2010 (AS 2009 5535).
+[^87]: [AS 1959 581; 1969 77 Ziff. II Bst. C Ziff. 1]
+[^88]: [AS 1994 1412]
+[^89]: Die Änderungen können unter AS 2002 3151 konsultiert werden.
+[^90]: Aufgehoben durch Ziff. I der V vom 2. Dez. 2022, mit Wirkung seit 1. Febr. 2023 (AS 2022 781).
+[^91]: Eingefügt durch Ziff. I der V vom 2. Juli 2003 (AS 2003 2195). Aufgehoben durch Ziff. I der V vom 2. Dez. 2022, mit Wirkung seit 1. Febr. 2023 (AS 2022 781).
+[^92]: Eingefügt durch Ziff. I der V vom 21. Okt. 2009 (AS 2009 5535). Aufgehoben durch Ziff. I der V vom 1. Febr. 2012, mit Wirkung seit 1. März 2012 (AS 2012 779).
