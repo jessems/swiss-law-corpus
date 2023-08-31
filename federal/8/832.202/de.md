@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/38_38_38"
 title: "Verordnung vom 20. Dezember 1982 über die Unfallversicherung (UVV)"
 short: "UVV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20230101-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/38_38_38/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1983-38_38_38-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Unfallversicherung
 
 (UVV)
 
-vom 20. Dezember 1982 (Stand am 1. Januar 2023)
+vom 20. Dezember 1982 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -715,11 +715,11 @@ Die Verordnung vom 3. Juli 2002[^114] über die Kostenermittlung und die Leistun
 
 <sup>1</sup> Die Auskünfte, die vom Versicherer den Arbeitgebern und den Versicherten erteilt werden, sind grundsätzlich kostenlos.
 
-<sup>2</sup> Sind für diese Auskünfte besondere Nachforschungen oder andere Arbeiten nötig, die Kosten verursachen, so kann in sinngemässer Anwendung von Artikel 16 der Verordnung vom 10. September 1969[^125] über Kosten und Entschädigungen im Verwaltungsverfahren eine Gebühr erhoben werden. Vorbehalten bleibt Artikel 2 der Verordnung vom 14. Juni 1993[^126] zum Bundesgesetz über den Datenschutz.
+<sup>2</sup> Sind für diese Auskünfte besondere Nachforschungen oder andere Arbeiten nötig, die Kosten verursachen, so kann in sinngemässer Anwendung von Artikel 16 der Verordnung vom 10. September 1969[^125] über Kosten und Entschädigungen im Verwaltungsverfahren eine Gebühr erhoben werden. Vorbehalten bleibt Artikel 19 der Datenschutzverordnung vom 31. August 2022[^126].[^127]
 
 ### 2. Abschnitt: Schweizerische Unfallversicherungsanstalt
 
-###### Art. 72b[^127]
+###### Art. 72b[^128]
 
 ###### Art. 73 Bau- und Installationsgewerbe, Leitungsbau
 
@@ -814,16 +814,16 @@ Als Betriebe für die Überwachung von Arbeiten im Sinne von Artikel 66 Absatz 1
 
 ###### Art. 84 Lehr- und Invalidenwerkstätten
 
-Als Lehr- beziehungsweise Invalidenwerkstätten im Sinne von Artikel 66 Absatz 1 Buchstabe n UVG gelten:[^128]
+Als Lehr- beziehungsweise Invalidenwerkstätten im Sinne von Artikel 66 Absatz 1 Buchstabe n UVG gelten:[^129]
 
 - a. Lehrwerkstätten zur Ausbildung für Arbeiten nach Artikel 66 Absatz 1 Buchstaben b-m des Gesetzes, wobei sich die Versicherung auf die Lehrlinge und Kursteilnehmer sowie auf die Lehrer und das übrige Personal erstreckt;
 - b. Invaliden- und Eingliederungswerkstätten, wobei sich die Versicherung auf die Behinderten sowie auf das Personal erstreckt.
 
-###### Art. 85[^129] Betriebe für temporäre Arbeit
+###### Art. 85[^130] Betriebe für temporäre Arbeit
 
 Die Betriebe für temporäre Arbeit im Sinne von Artikel 66 Absatz 1 Buchstabe o UVG umfassen ihr eigenes und das von ihnen verliehene Personal.
 
-###### Art. 86[^130] Bundesverwaltung, Bundesbetriebe und Bundesanstalten
+###### Art. 86[^131] Bundesverwaltung, Bundesbetriebe und Bundesanstalten
 
 Unter Artikel 66 Absatz 1 Buchstabe p UVG fallen auch die Mitglieder des Bundesrates, die Bundeskanzlerin oder der Bundeskanzler, die eidgenössischen Gerichte sowie Institutionen, die der Eidgenössischen Versicherungskasse angeschlossen sind.
 
@@ -847,7 +847,7 @@ Als Arbeiten auf eigene Rechnung im Sinne von Artikel 66 Absatz 2 Buchstabe d de
 
 ###### Art. 90 Registrierung
 
-<sup>1</sup> Die Versicherer nach Artikel 68 des Gesetzes können sich jeweils ab dem Beginn eines Kalenderjahres an der Durchführung der Unfallversicherung beteiligen. Sie müssen hiefür bis zum 30. Juni des Vorjahres beim BAG[^131] um die Registrierung nachsuchen.
+<sup>1</sup> Die Versicherer nach Artikel 68 des Gesetzes können sich jeweils ab dem Beginn eines Kalenderjahres an der Durchführung der Unfallversicherung beteiligen. Sie müssen hiefür bis zum 30. Juni des Vorjahres beim BAG[^132] um die Registrierung nachsuchen.
 
 <sup>2</sup>
 
@@ -855,37 +855,37 @@ Das Gesuch um Registrierung muss schriftlich und in drei Exemplaren eingereicht 
 
 - a. von den privaten Versicherungseinrichtungen: Unterlagen, aus denen die Ermächtigung zum Betrieb der Unfallversicherung hervorgeht;
 - b. von den öffentlichen Unfallversicherungskassen: die gesetzlichen Erlasse und Reglemente unter Hinweis auf die für die Durchführung der Versicherung nach dem Gesetz vorgesehenen Änderungen;
-- c.[^132] von den Krankenkassen im Sinne des KVG[^133]: die die Unfallversicherung betreffenden Statuten- und Reglementsbestimmungen unter Hinweis auf die für die Durchführung der Versicherung nach dem Gesetz vorgesehenen Änderungen sowie ein Original der Vereinbarung mit einem anderen Versicherer über die gegenseitige Zusammenarbeit im Sinne von Artikel 70 Absatz 2 des Gesetzes.
+- c.[^133] von den Krankenkassen im Sinne des KVG[^134]: die die Unfallversicherung betreffenden Statuten- und Reglementsbestimmungen unter Hinweis auf die für die Durchführung der Versicherung nach dem Gesetz vorgesehenen Änderungen sowie ein Original der Vereinbarung mit einem anderen Versicherer über die gegenseitige Zusammenarbeit im Sinne von Artikel 70 Absatz 2 des Gesetzes.
 
 <sup>3</sup> Das BAG prüft, ob die Voraussetzungen des Gesetzes erfüllt sind und der Gesuchsteller in der Lage ist, die Versicherung nach dem Gesetz ordnungsgemäss durchzuführen. Das BAG eröffnet dem Gesuchsteller den Registereintrag oder die Ablehnung durch Verfügung.
 
-<sup>4</sup> Das BAG veröffentlicht die Liste der registrierten Versicherer.[^134] Versicherer, mit denen Krankenkassen die gegenseitige Zusammenarbeit vereinbart haben (Art. 70 Abs. 2 UVG), werden ebenfalls in der Liste aufgeführt.
+<sup>4</sup> Das BAG veröffentlicht die Liste der registrierten Versicherer.[^135] Versicherer, mit denen Krankenkassen die gegenseitige Zusammenarbeit vereinbart haben (Art. 70 Abs. 2 UVG), werden ebenfalls in der Liste aufgeführt.
 
 <sup>5</sup> Mit der Registrierung übernehmen die Versicherer die Verpflichtung, die gesetzliche Unfallversicherung ordnungsgemäss durchzuführen. Strukturelle Veränderungen, die die Erfüllung dieser Aufgabe in Frage stellen, sind dem BAG ohne Verzug zu melden.
 
 ###### Art. 91 Berichterstattung
 
-Die registrierten Versicherer müssen jeweils bis zum 30. Juni des nachfolgenden Jahres dem BAG Jahresbericht und Jahresrechnungen nach Artikel 109 einreichen. Die privaten Versicherungseinrichtungen stellen zudem der Eidgenössischen Finanzmarktaufsicht[^135] ein Doppel der beiden Unterlagen zu.
+Die registrierten Versicherer müssen jeweils bis zum 30. Juni des nachfolgenden Jahres dem BAG Jahresbericht und Jahresrechnungen nach Artikel 109 einreichen. Die privaten Versicherungseinrichtungen stellen zudem der Eidgenössischen Finanzmarktaufsicht[^136] ein Doppel der beiden Unterlagen zu.
 
 ###### Art. 92 Wahl des Versicherers
 
 Die Wahl einer Krankenkasse schliesst die Wahl des Versicherers ein, mit dem diese eine Vereinbarung nach Artikel 70 Absatz 2 des Gesetzes getroffen hat.
 
-###### Art. 93[^136]
+###### Art. 93[^137]
 
 ### 4. Abschnitt: Ersatzkasse
 
 ###### Art. 94 Deckung der Aufwendungen
 
-Die Ersatzkasse ordnet im Reglement die Beitragspflicht der einzelnen Versicherer. Sie setzt die Höhe der Beiträge der Versicherer jährlich fest. Ist ein Versicherer mit den für ihn festgesetzten Beiträgen nicht einverstanden, so erlässt die Ersatzkasse eine Verfügung nach Artikel 5 des Bundesgesetz vom 20. Dezember 1968[^137] über das Verwaltungsverfahren.[^138]
+Die Ersatzkasse ordnet im Reglement die Beitragspflicht der einzelnen Versicherer. Sie setzt die Höhe der Beiträge der Versicherer jährlich fest. Ist ein Versicherer mit den für ihn festgesetzten Beiträgen nicht einverstanden, so erlässt die Ersatzkasse eine Verfügung nach Artikel 5 des Bundesgesetz vom 20. Dezember 1968[^138] über das Verwaltungsverfahren.[^139]
 
 ###### Art. 95 Zuweisung zu Versicherern
 
 <sup>1</sup> Bei der Zuweisung von Arbeitgebern an einen Versicherer achtet die Ersatzkasse auf eine ausgewogene Risikoverteilung und trägt den Interessen der betroffenen Arbeitgeber und Arbeitnehmer angemessen Rechnung.
 
-<sup>2</sup> Die Ersatzkasse teilt die Zuweisung den betroffenen Versicherern und Arbeitgebern in Form einer Verfügung im Sinne von Artikel 49 ATSG mit. Artikel 52 ATSG ist anwendbar.[^139]
+<sup>2</sup> Die Ersatzkasse teilt die Zuweisung den betroffenen Versicherern und Arbeitgebern in Form einer Verfügung im Sinne von Artikel 49 ATSG mit. Artikel 52 ATSG ist anwendbar.[^140]
 
-###### Art. 95a[^140] Aufgaben der Ersatzkasse bei Grossereignissen
+###### Art. 95a[^141] Aufgaben der Ersatzkasse bei Grossereignissen
 
 <sup>1</sup> Bei Grossereignissen legt die Ersatzkasse die Prämienzuschläge nach Artikel 90 Absatz 4 UVG einheitlich für alle Versicherer nach Artikel 68 UVG jährlich in Promillen des versicherten Verdiensts pro Versicherungszweig so fest, dass die laufenden Kosten gemäss den Meldungen der einzelnen Versicherer zum geschätzten Gesamtschadenaufwand und die erbrachten Zahlungen nach Artikel 78 UVG voraussichtlich gedeckt werden können. Der Gesamtschadenaufwand wird nach anerkannten aktuariellen Grundsätzen geschätzt. Die Teuerungszulagen und die Anpassung der Hilflosenentschädigungen infolge Erhöhung des höchstversicherten Verdienstes werden nicht berücksichtigt.
 
@@ -899,7 +899,7 @@ Die Ersatzkasse ordnet im Reglement die Beitragspflicht der einzelnen Versichere
 
 ###### Art. 96 Weitere Aufgaben und Berichterstattung
 
-<sup>1</sup> Die Ersatzkasse teilt die durch die Leistungsaushilfe anfallenden Kosten nach Artikel 103*a* Absatz 2 unter den Versicherern nach Artikel 68 des Gesetzes auf.[^141]
+<sup>1</sup> Die Ersatzkasse teilt die durch die Leistungsaushilfe anfallenden Kosten nach Artikel 103*a* Absatz 2 unter den Versicherern nach Artikel 68 des Gesetzes auf.[^142]
 
 <sup>2</sup> Für die Berichterstattung gilt Artikel 91 sinngemäss.
 
@@ -909,7 +909,7 @@ Die Ersatzkasse ordnet im Reglement die Beitragspflicht der einzelnen Versichere
 
 Geht ein Betrieb auf einen anderen Inhaber über, so muss dieser den Übergang innert 14 Tagen dem bisherigen Versicherer melden.
 
-###### Art. 98[^142] Wahlrecht der öffentlichen Verwaltungen
+###### Art. 98[^143] Wahlrecht der öffentlichen Verwaltungen
 
 <sup>1</sup> Zweige der öffentlichen Verwaltungen und öffentliche Betriebe bilden je eine Einheit, wenn sie organisatorisch selbstständig sind und eine eigene Rechnung führen. Solche Einheiten müssen beim gleichen Versicherer versichert werden.
 
@@ -917,7 +917,7 @@ Geht ein Betrieb auf einen anderen Inhaber über, so muss dieser den Übergang i
 
 <sup>3</sup> Die öffentlichen Verwaltungen üben ihr Wahlrecht aus, indem sie dem gewählten Versicherer einen schriftlichen Versicherungsantrag unter Angabe der davon betroffenen Verwaltungs- und Betriebseinheiten zustellen.
 
-###### Art. 99[^143] Leistungspflicht bei Versicherten mit mehreren Arbeitgebern
+###### Art. 99[^144] Leistungspflicht bei Versicherten mit mehreren Arbeitgebern
 
 <sup>1</sup> Erleidet ein Versicherter, der bei mehreren Arbeitgebern beschäftigt ist, einen Berufsunfall, so ist der Versicherer desjenigen Arbeitgebers leistungspflichtig, in dessen Dienst der Versicherte verunfallt ist.
 
@@ -925,7 +925,7 @@ Geht ein Betrieb auf einen anderen Inhaber über, so muss dieser den Übergang i
 
 <sup>3</sup> Kann der zuständige Versicherer nicht nach den Absätzen 1 und 2 ermittelt werden, so ist der Versicherer, bei dem der höchste Verdienst versichert ist, zuständig.
 
-###### Art. 100[^144] Leistungspflicht bei mehreren Unfallereignissen
+###### Art. 100[^145] Leistungspflicht bei mehreren Unfallereignissen
 
 <sup>1</sup> Verunfallt ein Versicherter, während aufgrund eines früheren versicherten Unfalles ein Anspruch auf Taggeld besteht, so erbringt der bisher leistungspflichtige Versicherer auch die Pflegeleistungen und Kostenvergütungen nach den Artikeln 10–13 UVG sowie die Taggelder für den neuen Unfall. Die beteiligten Versicherer können untereinander von dieser Regelung abweichende Vereinbarungen treffen, namentlich wenn der neue Unfall wesentlich schwerwiegendere Folgen hat als der frühere. Die Leistungspflicht des für den früheren Unfall leistungspflichtigen Versicherers endet, wenn der frühere Unfall für den weiterbestehenden Gesundheitsschaden nicht mehr ursächlich ist.
 
@@ -949,15 +949,15 @@ Sterben Vater und Mutter an den Folgen versicherter Unfälle, so erhält die Vol
 
 <sup>2</sup> Bezieht sich die Leistungspflicht auf eine Staublunge oder auf eine Lärmschwerhörigkeit, so müssen die andern beteiligten Versicherer dem leistungspflichtigen Versicherer einen Teil der Versicherungsleistungen zurückerstatten. Ihr Anteil richtet sich nach dem Verhältnis der Dauer der gefährdenden Arbeit bei den jeweiligen Arbeitgebern zur Gesamtdauer der Gefährdung.
 
-###### Art. 102a[^145] Vorleistungspflicht
+###### Art. 102a[^146] Vorleistungspflicht
 
 Können sich mehrere Versicherer nicht einigen, wer von ihnen für Unfallfolgen leistungspflichtig ist, so muss derjenige Versicherer die Leistungen im Sinne von Vorleistungen erbringen, der dem Auftreten der Unfallfolgen in zeitlicher Hinsicht am nächsten ist.
 
-###### Art. 103[^146] Zusammenwirken der Versicherer
+###### Art. 103[^147] Zusammenwirken der Versicherer
 
 Die Versicherer müssen sich auf Anfrage gegenseitig über Unfälle, Berufskrankheiten, Leistungen und die Einteilung in die Risikoklassifikation unentgeltlich Auskunft geben, soweit es die Durchführung der Unfallversicherung erfordert.
 
-###### Art. 103a[^147] Erfüllung internationaler Verpflichtungen
+###### Art. 103a[^148] Erfüllung internationaler Verpflichtungen
 
 <sup>1</sup> Die Suva ist für die Durchführung der Leistungsaushilfe in der Unfallversicherung nach den internationalen Verpflichtungen der Schweiz zuständig.
 
@@ -973,7 +973,7 @@ Die Versicherer müssen sich auf Anfrage gegenseitig über Unfälle, Berufskrank
 
 <sup>1</sup> Das BAG übt die Aufsicht über die einheitliche Anwendung des Gesetzes durch die Versicherer aus.
 
-<sup>2</sup> Das BAG übt überdies die Stiftungsaufsicht über die Ersatzkasse aus. …[^148]
+<sup>2</sup> Das BAG übt überdies die Stiftungsaufsicht über die Ersatzkasse aus. …[^149]
 
 <sup>3</sup> Die Eidgenössische Finanzmarktaufsicht übt die Aufsicht über die Versicherungseinrichtungen, die dem Versicherungsaufsichtsgesetz vom 23. Juni 1978 unterstehen, nach Massgabe der Versicherungsaufsichtsgesetzgebung aus.
 
@@ -981,7 +981,7 @@ Die Versicherer müssen sich auf Anfrage gegenseitig über Unfälle, Berufskrank
 
 ###### Art. 105 Einheitliche Statistiken
 
-<sup>1</sup> Das EDI erlässt in Absprache mit den Versicherern Vorschriften über die Führung einheitlicher Statistiken nach Artikel 79 Absatz 1 des Gesetzes.[^149]
+<sup>1</sup> Das EDI erlässt in Absprache mit den Versicherern Vorschriften über die Führung einheitlicher Statistiken nach Artikel 79 Absatz 1 des Gesetzes.[^150]
 
 <sup>2</sup>
 
@@ -992,11 +992,11 @@ Zur Beschaffung versicherungstechnischer Grundlagen sind insbesondere Statistike
 - c. die Wiederverheiratung der Witwen und der Witwer;
 - d. das Alter der Waisen beim Ende des Rentenanspruchs und die Anwartschaft auf Vollwaisenrenten.
 
-<sup>3</sup> Zur Beschaffung von Unterlagen für die Prämienbemessung erstellen die Versicherer jährlich eine Risikostatistik nach Betrieben oder Betriebsarten, nach Klassen der Prämientarife und nach Versicherungszweigen im Sinne von Artikel 89 Absatz 2 des Gesetzes.[^150]
+<sup>3</sup> Zur Beschaffung von Unterlagen für die Prämienbemessung erstellen die Versicherer jährlich eine Risikostatistik nach Betrieben oder Betriebsarten, nach Klassen der Prämientarife und nach Versicherungszweigen im Sinne von Artikel 89 Absatz 2 des Gesetzes.[^151]
 
 <sup>4</sup> Zur Beschaffung von Unterlagen für die Verhütung von Unfällen und Berufskrankheiten sind Statistiken über die Ursachen von Berufsunfällen und Berufskrankheiten sowie von Nichtberufsunfällen zu führen.
 
-<sup>5</sup> Die Versicherer stellen dem Bundesamt für Statistik alle bei der Sammelstelle für Statistik der Unfallversicherung nach der Verordnung vom 15. August 1994[^151] über die Statistiken der Unfallversicherung vorhandenen Angaben aus den Unfallakten über Löhne, Lohnformen, Arbeitszeit und weitere wichtige Merkmale der Verunfallten zur Verfügung. Einzelheiten sind im Anhang der Verordnung vom 30. Juni 1993[^152] über die Durchführung von statistischen Erhebungen des Bundes geregelt.[^153]
+<sup>5</sup> Die Versicherer stellen dem Bundesamt für Statistik alle bei der Sammelstelle für Statistik der Unfallversicherung nach der Verordnung vom 15. August 1994[^152] über die Statistiken der Unfallversicherung vorhandenen Angaben aus den Unfallakten über Löhne, Lohnformen, Arbeitszeit und weitere wichtige Merkmale der Verunfallten zur Verfügung. Einzelheiten sind im Anhang der Verordnung vom 30. Juni 1993[^153] über die Durchführung von statistischen Erhebungen des Bundes geregelt.[^154]
 
 ### 2. Abschnitt: Aufgaben der Kantone
 
@@ -1016,7 +1016,7 @@ Die Kantone orientieren die Arbeitgeber in zweckmässiger Weise periodisch über
 
 ###### Art. 108 Rechnungsgrundlagen
 
-<sup>1</sup> Die Versicherer arbeiten gemeinsam für die Durchführung der Unfallversicherung einheitliche Rechnungsgrundlagen aus und unterbreiten sie dem EDI zur Genehmigung. Mit der Genehmigung werden die Rechnungsgrundlagen für alle Versicherer verbindlich. Können sich die Versicherer nicht einigen, so erlässt das EDI im Einvernehmen mit der Eidgenössischen Finanzmarktaufsicht (FINMA) Weisungen.[^154]
+<sup>1</sup> Die Versicherer arbeiten gemeinsam für die Durchführung der Unfallversicherung einheitliche Rechnungsgrundlagen aus und unterbreiten sie dem EDI zur Genehmigung. Mit der Genehmigung werden die Rechnungsgrundlagen für alle Versicherer verbindlich. Können sich die Versicherer nicht einigen, so erlässt das EDI im Einvernehmen mit der Eidgenössischen Finanzmarktaufsicht (FINMA) Weisungen.[^155]
 
 <sup>2</sup> Die Rechnungsgrundlagen sind periodisch zu überprüfen.
 
@@ -1034,25 +1034,25 @@ Für jedes Rechnungsjahr sind zu erstellen:
 
 <sup>3</sup> Die übrigen Erträge sind nach ihrer Herkunft und die übrigen Aufwendungen nach ihrer Verursachung auf die Betriebsrechnungen aufzuteilen.
 
-###### Art. 110[^155]
+###### Art. 110[^156]
 
-###### Art. 111[^156] Reserven
+###### Art. 111[^157] Reserven
 
-<sup>1</sup> Die Versicherer nach Artikel 68 Absatz 1 Buchstabe a UVG erfüllen die Reserveanforderungen nach Artikel 90 Absatz 3 UVG, wenn sie die Eigenmittelanforderungen des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^157] unter der Aufsicht der FINMA einhalten.
+<sup>1</sup> Die Versicherer nach Artikel 68 Absatz 1 Buchstabe a UVG erfüllen die Reserveanforderungen nach Artikel 90 Absatz 3 UVG, wenn sie die Eigenmittelanforderungen des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^158] unter der Aufsicht der FINMA einhalten.
 
 <sup>2</sup> Für die Versicherer nach Artikel 68 Absatz 1 Buchstabe b UVG gelten die Reservebestimmungen des jeweiligen Gemeinwesens.
 
-<sup>3</sup> Die Versicherer nach Artikel 68 Absatz 1 Buchstabe c UVG müssen ihre relevanten Risiken und Szenarien im Bereich der Unfallversicherung nach den Artikeln 10–13 der Krankenversicherungsaufsichtsverordnung vom 18. November 2015[^158] (KVAV) quantifizieren und darüber dem BAG jährlich Bericht erstatten. Bei der Ausübung der Gesetzgebungskompetenzen gemäss denselben Bestimmungen der KVAV berücksichtigt das EDI die Eigenheiten der Unfallversicherung.
+<sup>3</sup> Die Versicherer nach Artikel 68 Absatz 1 Buchstabe c UVG müssen ihre relevanten Risiken und Szenarien im Bereich der Unfallversicherung nach den Artikeln 10–13 der Krankenversicherungsaufsichtsverordnung vom 18. November 2015[^159] (KVAV) quantifizieren und darüber dem BAG jährlich Bericht erstatten. Bei der Ausübung der Gesetzgebungskompetenzen gemäss denselben Bestimmungen der KVAV berücksichtigt das EDI die Eigenheiten der Unfallversicherung.
 
 <sup>4</sup> Die Suva stellt ihre finanzielle Sicherheit in einem jährlichen Bericht an den Bundesrat dar. Der Bericht legt insbesondere die vorhandenen anrechenbaren Eigenmittel der Suva und die erforderlichen Eigenmittel offen. Letztere werden mit Hilfe eines Modells zur Quantifizierung der relevanten Risiken und Szenarien für zukünftige Entwicklungen so festgelegt, dass bei einem voraussichtlichen Jahrhundertverlust die Forderungen gedeckt werden können. Die vorhandenen anrechenbaren Eigenmittel müssen höher als die erforderlichen Eigenmittel sein.
 
-###### Art. 112[^159] Wechsel des Versicherers
+###### Art. 112[^160] Wechsel des Versicherers
 
 <sup>1</sup> Für Unfälle, die sich vor dem Wechsel des Versicherers ereignet haben, bleibt der bisherige Versicherer zuständig.
 
 <sup>2</sup> Für Renten aus Unfällen, die sich vor dem Wechsel des Versicherers ereignet haben, hat der bisherige Versicherer gegenüber der Ersatzkasse oder der Suva eine Forderung für denjenigen Teil der Teuerungszulagen, der nicht durch Zinsüberschüsse aus deren Deckungskapitalien finanziert werden kann.
 
-###### Art. 112a[^160] Finanzierung der Teuerungszulagen bei den Versicherern nach Artikel 68 Absatz 1 Buchstabe a UVG und bei der Ersatzkasse
+###### Art. 112a[^161] Finanzierung der Teuerungszulagen bei den Versicherern nach Artikel 68 Absatz 1 Buchstabe a UVG und bei der Ersatzkasse
 
 Der Verein nach Artikel 90*a* Absatz 1 UVG erstellt eine Gesamtrechnung über die gesonderten Rückstellungen nach Artikel 90*a* Absatz 2 UVG.
 
@@ -1060,41 +1060,41 @@ Der Verein nach Artikel 90*a* Absatz 1 UVG erstellt eine Gesamtrechnung über di
 
 ###### Art. 113 Klassen und Stufen
 
-<sup>1</sup> Die Betriebe oder Betriebsteile sind so in Klassen des Prämientarifs einzureihen und ihre Prämien sind so zu berechnen, dass die Kosten der Berufsunfälle und Berufskrankheiten sowie der Nichtberufsunfälle einer Risikogemeinschaft voraussichtlich aus den Nettoprämien bestritten werden können.[^161]
+<sup>1</sup> Die Betriebe oder Betriebsteile sind so in Klassen des Prämientarifs einzureihen und ihre Prämien sind so zu berechnen, dass die Kosten der Berufsunfälle und Berufskrankheiten sowie der Nichtberufsunfälle einer Risikogemeinschaft voraussichtlich aus den Nettoprämien bestritten werden können.[^162]
 
 <sup>2</sup> Wegen Zuwiderhandlung gegen Vorschriften über die Verhütung von Unfällen und Berufskrankheiten erfolgt die Einreihung in eine höhere Stufe nach den Bestimmungen der Verordnung über die Unfallverhütung. In der Regel soll der Betrieb in eine Stufe mit einem um mindestens 20 Prozent höheren Prämiensatz versetzt werden. Ist dies innerhalb des Tarifs nicht möglich, so wird der Prämiensatz der höchsten Stufe der betreffenden Klasse entsprechend erhöht.
 
-<sup>3</sup> Änderungen der Prämientarife sowie der Zuteilung der Betriebe zu den Klassen und Stufen der Prämientarife aufgrund von Artikel 92 Absatz 5 des Gesetzes sind den betroffenen Betrieben bis spätestens zwei Monate vor Ende des laufenden Rechnungsjahres mitzuteilen. Anträge von Betriebsinhabern auf Änderung der Zuteilung für das nächste Rechnungsjahr müssen bis zum gleichen Termin eingereicht werden.[^162]
+<sup>3</sup> Änderungen der Prämientarife sowie der Zuteilung der Betriebe zu den Klassen und Stufen der Prämientarife aufgrund von Artikel 92 Absatz 5 des Gesetzes sind den betroffenen Betrieben bis spätestens zwei Monate vor Ende des laufenden Rechnungsjahres mitzuteilen. Anträge von Betriebsinhabern auf Änderung der Zuteilung für das nächste Rechnungsjahr müssen bis zum gleichen Termin eingereicht werden.[^163]
 
 <sup>4</sup>
 
 Die registrierten Versicherer reichen dem BAG ein:
 
 - a. jeweils bis spätestens Ende Mai des laufenden Jahres: die Tarife des Folgejahres;
-- b. jeweils im laufenden Jahr: die Risikostatistiken des Vorjahres.[^163]
+- b. jeweils im laufenden Jahr: die Risikostatistiken des Vorjahres.[^164]
 
-###### Art. 114[^164] Prämienzuschläge für Verwaltungskosten
+###### Art. 114[^165] Prämienzuschläge für Verwaltungskosten
 
 <sup>1</sup> Die Prämienzuschläge für Verwaltungskosten dienen der Deckung der ordentlichen Aufwendungen, die den Versicherern aus der Durchführung der Unfallversicherung erwachsen, einschliesslich der nicht der Heilbehandlung dienenden Aufwendungen für Dienstleistungen Dritter wie Rechts-, Beratungs- und Begutachtungskosten.
 
 <sup>2</sup> Das BAG kann von den Versicherern Auskünfte über die Erhebung der Prämienzuschläge für Verwaltungskosten verlangen.
 
-###### Art. 115 Prämienpflichtiger Verdienst[^165]
+###### Art. 115 Prämienpflichtiger Verdienst[^166]
 
 <sup>1</sup>
 
 Die Prämien werden auf dem versicherten Verdienst im Sinne von Artikel 22 Absätze 1 und 2 erhoben. Dabei gelten die folgenden Abweichungen:
 
 - a. auf Familienzulagen, die als Kinder-, Ausbildungs- oder Haushaltszulagen im orts- oder branchenüblichen Rahmen gewährt werden, ist keine Prämie zu entrichten;
-- b.[^166] für Praktikanten, Volontäre und zur Abklärung der Berufswahl oder in Lehrwerkstätten tätige Personen sind die Prämien ab vollendetem 20. Altersjahr auf einem Betrag von mindestens 20 Prozent, vor vollendetem 20. Altersjahr von mindestens 10 Prozent des Höchstbetrages des versicherten Tagesverdienstes zu entrichten;
-- c.[^167] für Personen, die in beruflichen Eingliederungsstätten sowie Werkstätten für die Dauerbeschäftigung Behinderter tätig sind, sind die Prämien auf einem Betrag zu entrichten, der mindestens dem zwölffachen Betrag des höchstversicherten Tagesverdienstes entspricht;
-- d.[^168] auf Taggeldern der IV, Taggeldern der Militärversicherung und Entschädigungen nach dem Erwerbsersatzgesetz vom 25. September 1952[^169] sind keine Prämien zu entrichten.
+- b.[^167] für Praktikanten, Volontäre und zur Abklärung der Berufswahl oder in Lehrwerkstätten tätige Personen sind die Prämien ab vollendetem 20. Altersjahr auf einem Betrag von mindestens 20 Prozent, vor vollendetem 20. Altersjahr von mindestens 10 Prozent des Höchstbetrages des versicherten Tagesverdienstes zu entrichten;
+- c.[^168] für Personen, die in beruflichen Eingliederungsstätten sowie Werkstätten für die Dauerbeschäftigung Behinderter tätig sind, sind die Prämien auf einem Betrag zu entrichten, der mindestens dem zwölffachen Betrag des höchstversicherten Tagesverdienstes entspricht;
+- d.[^169] auf Taggeldern der IV, Taggeldern der Militärversicherung und Entschädigungen nach dem Erwerbsersatzgesetz vom 25. September 1952[^170] sind keine Prämien zu entrichten.
 
-<sup>2</sup> Bei Mehrfachbeschäftigten wird der Lohn je Arbeitsverhältnis erfasst, insgesamt jedoch nur bis zum Höchstbetrag des versicherten Verdienstes. Übersteigt die Summe der Löhne diesen Höchstbetrag, so ist er entsprechend den prozentualen Verdienstanteilen auf die einzelnen Arbeitsverhältnisse aufzuteilen. Dies gilt auch für Personen, die neben der unselbstständigen eine selbstständige, nach dem UVG freiwillig versicherte Tätigkeit ausüben.[^170]
+<sup>2</sup> Bei Mehrfachbeschäftigten wird der Lohn je Arbeitsverhältnis erfasst, insgesamt jedoch nur bis zum Höchstbetrag des versicherten Verdienstes. Übersteigt die Summe der Löhne diesen Höchstbetrag, so ist er entsprechend den prozentualen Verdienstanteilen auf die einzelnen Arbeitsverhältnisse aufzuteilen. Dies gilt auch für Personen, die neben der unselbstständigen eine selbstständige, nach dem UVG freiwillig versicherte Tätigkeit ausüben.[^171]
 
-<sup>3</sup> Bei einer Beschäftigungsdauer von weniger als einem Jahr wird der Höchstbetrag des versicherten Verdienstes anteilmässig berechnet.[^171]
+<sup>3</sup> Bei einer Beschäftigungsdauer von weniger als einem Jahr wird der Höchstbetrag des versicherten Verdienstes anteilmässig berechnet.[^172]
 
-<sup>4</sup> Werden Kurzarbeits-, Schlechtwetterentschädigungen, Einarbeitungs- oder Ausbildungszuschüsse der Arbeitslosenversicherung ausgerichtet, ist der Arbeitgeber verpflichtet, die vollen Unfallversicherungsprämien entsprechend der normalen Arbeitszeit zu bezahlen.[^172]
+<sup>4</sup> Werden Kurzarbeits-, Schlechtwetterentschädigungen, Einarbeitungs- oder Ausbildungszuschüsse der Arbeitslosenversicherung ausgerichtet, ist der Arbeitgeber verpflichtet, die vollen Unfallversicherungsprämien entsprechend der normalen Arbeitszeit zu bezahlen.[^173]
 
 ###### Art. 116 Lohnaufzeichnungen und Abrechnungen
 
@@ -1106,15 +1106,15 @@ Die Prämien werden auf dem versicherten Verdienst im Sinne von Artikel 22 Absä
 
 ###### Art. 117 Zuschlag für ratenweise Prämienzahlung und Verzugszinsen
 
-<sup>1</sup> Der Zuschlag für ratenweise Prämienzahlung beträgt bei halbjährlicher Prämienzahlung 0,25 Prozent und bei vierteljährlicher Prämienzahlung 0,375 Prozent der Jahresprämie. Der Versicherer kann pro Rate einen Mindestzuschlag von 10 Franken erheben.[^173]
+<sup>1</sup> Der Zuschlag für ratenweise Prämienzahlung beträgt bei halbjährlicher Prämienzahlung 0,25 Prozent und bei vierteljährlicher Prämienzahlung 0,375 Prozent der Jahresprämie. Der Versicherer kann pro Rate einen Mindestzuschlag von 10 Franken erheben.[^174]
 
-<sup>1bis</sup> Ist der Arbeitgeber oder der freiwillig Versicherte mit mehr als einer Ratenzahlung in Verzug, so ist der Versicherer berechtigt, den Ratenzahlungsmodus aufzuheben. Der Versicherer informiert den Arbeitgeber oder den freiwillig Versicherten über die Aufhebung des Prämienzahlungsmodus. Mit der Aufhebung des Prämienzahlungsmodus wird der Restbetrag der Prämie fällig.[^174]
+<sup>1bis</sup> Ist der Arbeitgeber oder der freiwillig Versicherte mit mehr als einer Ratenzahlung in Verzug, so ist der Versicherer berechtigt, den Ratenzahlungsmodus aufzuheben. Der Versicherer informiert den Arbeitgeber oder den freiwillig Versicherten über die Aufhebung des Prämienzahlungsmodus. Mit der Aufhebung des Prämienzahlungsmodus wird der Restbetrag der Prämie fällig.[^175]
 
-<sup>2</sup> Die Zahlungsfrist für Prämien beträgt einen Monat nach Fälligkeit. Nach dieser Frist ist pro Monat 0,5 Prozent Verzugszins zu erheben.[^175]
+<sup>2</sup> Die Zahlungsfrist für Prämien beträgt einen Monat nach Fälligkeit. Nach dieser Frist ist pro Monat 0,5 Prozent Verzugszins zu erheben.[^176]
 
 <sup>3</sup> Zuschlag und Verzugszinsen dürfen dem Arbeitnehmer nicht vom Lohn abgezogen werden.
 
-###### Art. 117a[^176] Vergütungszinsen
+###### Art. 117a[^177] Vergütungszinsen
 
 <sup>1</sup> Vergütungszinsen nach Artikel 26 Absatz 1 ATSG werden ausgerichtet für nicht geschuldete Prämien, die von der Versicherung zurückerstattet oder verrechnet werden.
 
@@ -1130,13 +1130,13 @@ Die Prämien werden auf dem versicherten Verdienst im Sinne von Artikel 22 Absä
 
 <sup>7</sup> Die Zinsen werden tageweise berechnet. Ganze Monate werden zu 30 Tagen angerechnet.
 
-###### Art. 118 Spezielle Abrechnungsverfahren[^177]
+###### Art. 118 Spezielle Abrechnungsverfahren[^178]
 
-<sup>1</sup> Arbeitgeber, die Löhne im vereinfachten Abrechnungsverfahren nach den Artikeln 2 und 3 des Bundesgesetzes vom 17. Juni 2005[^178] über Massnahmen gegen die Bekämpfung der Schwarzarbeit abrechnen, können in den gleichen Perioden, nach den gleichen Regeln und anhand der gleichen Unterlagen abrechnen wie für die AHV. Dabei wird der Zuschlag für eine Prämienzahlung in Raten nicht erhoben.[^179]
+<sup>1</sup> Arbeitgeber, die Löhne im vereinfachten Abrechnungsverfahren nach den Artikeln 2 und 3 des Bundesgesetzes vom 17. Juni 2005[^179] über Massnahmen gegen die Bekämpfung der Schwarzarbeit abrechnen, können in den gleichen Perioden, nach den gleichen Regeln und anhand der gleichen Unterlagen abrechnen wie für die AHV. Dabei wird der Zuschlag für eine Prämienzahlung in Raten nicht erhoben.[^180]
 
-<sup>2</sup> Die kantonalen Ausgleichskassen können mit den bei ihnen angeschlossenen Arbeitgebern und den Versicherern verabreden, gegen angemessene Vergütung die Prämien zusammen mit den Beträgen der AHV zu erheben. Für Verbandsausgleichskassen gelten die Artikel 131 und 132 der Verordnung vom 31. Oktober 1947[^180] über die AHV.
+<sup>2</sup> Die kantonalen Ausgleichskassen können mit den bei ihnen angeschlossenen Arbeitgebern und den Versicherern verabreden, gegen angemessene Vergütung die Prämien zusammen mit den Beträgen der AHV zu erheben. Für Verbandsausgleichskassen gelten die Artikel 131 und 132 der Verordnung vom 31. Oktober 1947[^181] über die AHV.
 
-###### Art. 119[^181] Minimalprämie
+###### Art. 119[^182] Minimalprämie
 
 Die Versicherer können für jeden Zweig der obligatorischen Versicherung eine Minimalprämie von höchstens 100 Franken pro Jahr vorsehen. In diesem Betrag sind die Prämienzuschläge nach Artikel 92 Absatz 1 des Gesetzes enthalten.
 
@@ -1148,7 +1148,7 @@ Die Versicherer können für jeden Zweig der obligatorischen Versicherung eine M
 
 <sup>3</sup> Hat der Arbeitgeber die für die Festsetzung der Prämien erforderlichen Angaben nicht gemacht, so setzt der Versicherer die geschuldeten Beträge durch Verfügung fest.
 
-###### Art. 121[^182] Verzugszinsen bei Ersatzprämien
+###### Art. 121[^183] Verzugszinsen bei Ersatzprämien
 
 Ist als Ersatzprämie der einfache Prämienbetrag zu entrichten, so wird ein Verzugszins gemäss Artikel 117 Absatz 2 erhoben.
 
@@ -1156,11 +1156,11 @@ Ist als Ersatzprämie der einfache Prämienbetrag zu entrichten, so wird ein Ver
 
 ## 1. Kapitel: Verfahren
 
-###### Art. 122[^183]
+###### Art. 122[^184]
 
-###### Art. 123[^184]
+###### Art. 123[^185]
 
-###### Art. 123a[^185]
+###### Art. 123a[^186]
 
 ###### Art. 124 Verfügungen
 
@@ -1173,11 +1173,11 @@ Eine schriftliche Verfügung ist insbesondere zu erlassen über:
 - e. die Einforderung von Ersatzprämien und die Zuweisung eines Arbeitgebers an einen Versicherer durch die Ersatzkasse;
 - f. die Festsetzung der Prämien, wenn der Arbeitgeber die erforderlichen Angaben nicht gemacht hat.
 
-###### Art. 125[^186] Kosten der Bekanntgabe und Publikation von Daten
+###### Art. 125[^187] Kosten der Bekanntgabe und Publikation von Daten
 
-<sup>1</sup> In den Fällen nach Artikel 97 Absatz 6 des Gesetzes wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert.[^187] Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 1969[^188] über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
+<sup>1</sup> In den Fällen nach Artikel 97 Absatz 6 des Gesetzes wird eine Gebühr erhoben, wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert.[^188] Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 1969[^189] über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 
-<sup>2</sup> Für Publikationen nach Artikel 97 Absatz 4 des Gesetzes wird eine kostendeckende Gebühr erhoben.[^189]
+<sup>2</sup> Für Publikationen nach Artikel 97 Absatz 4 des Gesetzes wird eine kostendeckende Gebühr erhoben.[^190]
 
 <sup>3</sup> Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus anderen wichtigen Gründen ermässigt oder erlassen werden.
 
@@ -1189,35 +1189,35 @@ Eine schriftliche Verfügung ist insbesondere zu erlassen über:
 
 <sup>2</sup> Solange der Versicherer für die aktuelle Verschlimmerung der Gesundheitsschädigung leistungspflichtig ist, erbringt er auch die Leistungen für Spätfolgen und Rückfälle aus einem früheren Unfall. Nachher werden die Leistungen von jenem Versicherer erbracht, der für den früheren Unfall leistungspflichtig war.
 
-<sup>3</sup> Verunfallt ein aus einem früheren Unfall Rentenberechtigter erneut und führt der neue Unfall zu einer Änderung des Invaliditätsgrades, so muss der für den ersten Unfall leistungspflichtige Versicherer die frühere Rente weiterhin erbringen. Der zweite Versicherer muss eine Rente entrichten, die der Differenz zwischen der Gesamtinvalidität und der vor dem zweiten Unfall bestehenden Invalidität entspricht. Richtet die Militärversicherung nach Artikel 4 Absatz 3 MVG[^190] die volle Rente für die Schädigung des zweiten paarigen Organs aus, so überweist ihr der Unfallversicherer, der für die zweite Schädigung eine Rente zu erbringen hätte, den Barwert dieser Rente ohne Teuerungszulage, bemessen nach den für ihn geltenden gesetzlichen Bestimmungen.[^191]
+<sup>3</sup> Verunfallt ein aus einem früheren Unfall Rentenberechtigter erneut und führt der neue Unfall zu einer Änderung des Invaliditätsgrades, so muss der für den ersten Unfall leistungspflichtige Versicherer die frühere Rente weiterhin erbringen. Der zweite Versicherer muss eine Rente entrichten, die der Differenz zwischen der Gesamtinvalidität und der vor dem zweiten Unfall bestehenden Invalidität entspricht. Richtet die Militärversicherung nach Artikel 4 Absatz 3 MVG[^191] die volle Rente für die Schädigung des zweiten paarigen Organs aus, so überweist ihr der Unfallversicherer, der für die zweite Schädigung eine Rente zu erbringen hätte, den Barwert dieser Rente ohne Teuerungszulage, bemessen nach den für ihn geltenden gesetzlichen Bestimmungen.[^192]
 
 <sup>4</sup> Steht ein Unfall im Zusammenhang mit einer vorbestandenen Gesundheitsschädigung, so ist der Versicherer, unter dessen Versicherungsschutz sich der neue Unfall ereignete, nur für die Folgen dieses Unfalles leistungspflichtig.
 
 <sup>5</sup> Besteht ein Rentenanspruch sowohl gegen die Unfallversicherung wie auch gegen die Militärversicherung, so meldet der Unfallversicherer seine Rente oder Komplementärrente der Militärversicherung. Beide Versicherer berechnen ihre Rente nach den für sie geltenden gesetzlichen Bestimmungen.
 
-<sup>6</sup> …[^192]
+<sup>6</sup> …[^193]
 
-###### Art. 127[^193]
+###### Art. 127[^194]
 
-###### Art. 128[^194] Leistungen bei Unfall und Krankheit
+###### Art. 128[^195] Leistungen bei Unfall und Krankheit
 
 <sup>1</sup> Erkrankt ein verunfallter Versicherter in einem Spital, so erbringt der Unfallversicherer für die Dauer der stationären Behandlung der Unfallfolgen die Pflegeleistungen, Kostenvergütungen und Taggelder für die gesamte Gesundheitsschädigung. Der Krankenversicherer erbringt subsidiär die Taggelder, soweit keine Überversicherung besteht.
 
 <sup>2</sup> Verunfallt ein erkrankter Versicherter in einem Spital, so erbringt der Krankenversicherer für die Dauer der stationären Behandlung der Krankheit die versicherten Leistungen für die gesamte Gesundheitsschädigung. Der Unfallversicherer ist im Ausmass der Leistungen des Krankenversicherers von der Leistungspflicht befreit.
 
-# Achter Titel: Unfallversicherung von arbeitslosen Personen[^195]
+# Achter Titel: Unfallversicherung von arbeitslosen Personen[^196]
 
-###### Art. 129[^196] Höhe des Taggeldes
+###### Art. 129[^197] Höhe des Taggeldes
 
-<sup>1</sup> Während Warte- oder Einstelltagen entspricht das Taggeld der Unfallversicherung der Nettoentschädigung der Arbeitslosenversicherung nach den Artikeln 22 und 22*a* des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^197] (AVIG), die ohne Warte- oder Einstelltage ausgerichtet würde.
+<sup>1</sup> Während Warte- oder Einstelltagen entspricht das Taggeld der Unfallversicherung der Nettoentschädigung der Arbeitslosenversicherung nach den Artikeln 22 und 22*a* des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^198] (AVIG), die ohne Warte- oder Einstelltage ausgerichtet würde.
 
 <sup>2</sup> Zu den Taggeldern richtet die Unfallversicherung die Zuschläge in der Höhe der gesetzlichen Kinder- und Ausbildungszulagen nach Artikel 22 Absatz 1 AVIG aus.
 
 <sup>3</sup> Bei einem Unfall im Rahmen eines Programms zur vorübergehenden Beschäftigung oder eines Berufspraktikums entspricht das Taggeld demjenigen, das der versicherten Person ohne Programm zur vorübergehenden Beschäftigung oder Berufspraktikum ausgerichtet würde.
 
-###### Art. 130[^198] Zwischenverdienst nach Artikel 24 AVIG
+###### Art. 130[^199] Zwischenverdienst nach Artikel 24 AVIG
 
-<sup>1</sup> Erzielt die versicherte Person einen Zwischenverdienst nach Artikel 24 AVIG[^199] aus unselbstständiger Erwerbstätigkeit, so erbringt bei Berufsunfällen der Versicherer des betreffenden Betriebs die Leistungen.
+<sup>1</sup> Erzielt die versicherte Person einen Zwischenverdienst nach Artikel 24 AVIG[^200] aus unselbstständiger Erwerbstätigkeit, so erbringt bei Berufsunfällen der Versicherer des betreffenden Betriebs die Leistungen.
 
 <sup>2</sup> Sofern der Zwischenverdienst die Versicherung gegen Nichtberufsunfälle begründet, erbringt der Versicherer des betreffenden Betriebs die Leistungen bei Nichtberufsunfällen, die sich an Tagen ereignen, an denen die arbeitslose Person Zwischenverdienst erzielt oder erzielt hätte. Artikel 99 Absatz 2 ist nicht anwendbar.
 
@@ -1227,7 +1227,7 @@ Eine schriftliche Verfügung ist insbesondere zu erlassen über:
 
 <sup>5</sup> Bei Teilarbeitslosigkeit gelten die Absätze 1–4 sinngemäss.
 
-###### Art. 131[^200] Prämien
+###### Art. 131[^201] Prämien
 
 <sup>1</sup> Die Prämien werden in Promillen der Entschädigung der Arbeitslosenversicherung festgesetzt.
 
@@ -1241,17 +1241,17 @@ Eine schriftliche Verfügung ist insbesondere zu erlassen über:
 
 <sup>6</sup> Die Suva führt über die Unfälle der arbeitslosen Personen eine Risikostatistik.
 
-# Achter Titel a: Unfallversicherung von Personen nach Artikel 1a Absatz 1 Buchstabe c des Gesetzes[^201]
+# Achter Titel a: Unfallversicherung von Personen nach Artikel 1a Absatz 1 Buchstabe c des Gesetzes[^202]
 
-###### Art. 132[^202] Beginn und Ende der Versicherung
+###### Art. 132[^203] Beginn und Ende der Versicherung
 
 <sup>1</sup> Für Personen nach Artikel 1*a* Absatz 1 Buchstabe c des Gesetzes beginnt die Versicherung an dem Tag, an dem die Massnahme anfängt, in jedem Fall aber im Zeitpunkt, da die betreffende Person sich auf den Weg zur Massnahme begibt.
 
 <sup>2</sup> Sie endet mit dem 31. Tag nach dem Tag, an dem die Massnahme beendet wird.
 
-###### Art. 132a[^203] Höhe des Taggeldes
+###### Art. 132a[^204] Höhe des Taggeldes
 
-<sup>1</sup> Der Nettobetrag des Taggeldes nach Artikel 17 Absatz 4 des Gesetzes umfasst die Grundentschädigung nach Artikel 23 oder 24<sup>ter</sup> IVG[^204] abzüglich der Beiträge an die Sozialversicherungen nach Artikel 25 IVG.
+<sup>1</sup> Der Nettobetrag des Taggeldes nach Artikel 17 Absatz 4 des Gesetzes umfasst die Grundentschädigung nach Artikel 23 oder 24<sup>ter</sup> IVG[^205] abzüglich der Beiträge an die Sozialversicherungen nach Artikel 25 IVG.
 
 <sup>2</sup> Zu den Taggeldern der Personen nach Artikel 1*a* Absatz 1 Buchstabe c des Gesetzes richtet die Unfallversicherung das Kindergeld nach Artikel 23<sup>bis</sup> IVG aus.
 
@@ -1259,15 +1259,15 @@ Eine schriftliche Verfügung ist insbesondere zu erlassen über:
 
 <sup>4</sup> Für Personen nach Artikel 1*a* Absatz 1 Buchstabe c des Gesetzes erbringt die Unfallversicherung die ganze Leistung unabhängig von der Höhe des Grades der Arbeitsunfähigkeit, bis die Massnahme der Invalidenversicherung wiederaufgenommen wird oder aus medizinischer Sicht wiederaufgenommen werden könnte. Die Unfallversicherung bestimmt in Rücksprache mit der Durchführungsstelle der Invalidenversicherung den Zeitpunkt, in dem die Massnahme der Invalidenversicherung wiederaufgenommen werden könnte.
 
-###### Art. 132b[^205] Bemessung der Renten
+###### Art. 132b[^206] Bemessung der Renten
 
 <sup>1</sup> Für Personen nach Artikel 1*a* Absatz 1 Buchstabe c des Gesetzes, die ein Taggeld der Invalidenversicherung beziehen, gilt als versicherter Verdienst für die Bemessung der Renten das Erwerbseinkommen, das die IV-Stelle ihrer Taggeldberechnung zugrunde gelegt hat.
 
 <sup>2</sup> Für Personen nach Artikel 1*a*Absatz 1 Buchstabe c des Gesetzes, die weder einen Anspruch auf ein Taggeld der Invalidenversicherung noch auf eine Rente der Invalidenversicherung haben, gilt als versicherter Verdienst für die Bemessung der Renten ab vollendetem 20. Altersjahr ein Jahresverdienst von mindestens 20 Prozent, vor vollendetem 20. Altersjahr ein Jahresverdienst von mindestens 10 Prozent des Höchstbetrags des versicherten Jahresverdienstes. Bei Vollendung des 20. Altersjahres wird der Jahresverdienst auf mindestens 20 Prozent des Höchstbetrages des versicherten Jahresverdienstes erhöht.
 
-<sup>3</sup> <sup>3</sup> Für Personen nach Artikel 1*a* Absatz 1 Buchstabe c des Gesetzes, die eine Rente der Invalidenversicherung beziehen, reduziert sich der versicherte Verdienst nach Absatz 2 um den Prozentsatz des Invaliditätsgrads nach Artikel 28*a* IVG[^206]. Wurde im Sinne von Artikel 15 Absatz 2 des Gesetzes ein höherer Verdienst erzielt, gilt dieser versicherte Verdienst als Grundlage für die Bemessung der Rente.
+<sup>3</sup> <sup>3</sup> Für Personen nach Artikel 1*a* Absatz 1 Buchstabe c des Gesetzes, die eine Rente der Invalidenversicherung beziehen, reduziert sich der versicherte Verdienst nach Absatz 2 um den Prozentsatz des Invaliditätsgrads nach Artikel 28*a* IVG[^207]. Wurde im Sinne von Artikel 15 Absatz 2 des Gesetzes ein höherer Verdienst erzielt, gilt dieser versicherte Verdienst als Grundlage für die Bemessung der Rente.
 
-###### Art. 132c[^207] Prämien
+###### Art. 132c[^208] Prämien
 
 <sup>1</sup>
 
@@ -1285,7 +1285,7 @@ Die Prämien werden festgesetzt in Promillen:
 
 <sup>5</sup> Die Suva führt über die Unfälle der Personen nach Artikel 1*a*Absatz 1 Buchstabe c des Gesetzes eine Risikostatistik.
 
-###### Art. 133[^208]
+###### Art. 133[^209]
 
 # Neunter Titel: Freiwillige Versicherung
 
@@ -1295,7 +1295,7 @@ Die Prämien werden festgesetzt in Promillen:
 
 <sup>2</sup> Personen, die ins AHV-Alter eintreten, haben nur dann ein Anrecht, eine freiwillige Versicherung neu zu begründen, wenn sie unmittelbar zuvor während eines Jahres obligatorisch versichert waren.
 
-<sup>3</sup> Der Versicherer kann in begründeten Fällen, namentlich bei bestehenden erheblichen und dauernden Gesundheitsschädigungen sowie bei Vorliegen einer besonderen Gefährdung im Sinne von Artikel 78 Absatz 2 der Verordnung vom 19. Dezember 1983[^209] über die Unfallverhütung, den Abschluss der Versicherung ablehnen.[^210]
+<sup>3</sup> Der Versicherer kann in begründeten Fällen, namentlich bei bestehenden erheblichen und dauernden Gesundheitsschädigungen sowie bei Vorliegen einer besonderen Gefährdung im Sinne von Artikel 78 Absatz 2 der Verordnung vom 19. Dezember 1983[^210] über die Unfallverhütung, den Abschluss der Versicherung ablehnen.[^211]
 
 ###### Art. 135 Versicherer
 
@@ -1320,11 +1320,11 @@ Die Versicherung endet:
 
 <sup>2</sup> Der Vertrag kann vorsehen, dass die Versicherung nach Aufgabe der Erwerbstätigkeit bis zu drei Monaten fortbesteht.
 
-<sup>3</sup> Der Versicherte kann die Versicherung nach Ablauf der Mindestdauer mit einer im Vertrag festzusetzenden Kündigungsfrist von höchstens drei Monaten jeweils auf das Ende eines Versicherungsjahres kündigen. Die gleiche Möglichkeit steht dem Versicherer zu. In diesem Fall ist die Kündigung schriftlich zu begründen.[^211]
+<sup>3</sup> Der Versicherte kann die Versicherung nach Ablauf der Mindestdauer mit einer im Vertrag festzusetzenden Kündigungsfrist von höchstens drei Monaten jeweils auf das Ende eines Versicherungsjahres kündigen. Die gleiche Möglichkeit steht dem Versicherer zu. In diesem Fall ist die Kündigung schriftlich zu begründen.[^212]
 
 <sup>4</sup> Der Versicherer kann den Versicherten, der trotz schriftlicher Mahnung die Prämie nicht bezahlt oder bei Abschluss des Vertrages oder über einen Unfall unwahre Angaben macht, von der Versicherung ausschliessen.
 
-###### Art. 138[^212] Grundlage für die Bemessung der Prämien und Geldleistungen
+###### Art. 138[^213] Grundlage für die Bemessung der Prämien und Geldleistungen
 
 Die Prämien und Geldleistungen werden im Rahmen von Artikel 22 Absatz 1 nach dem versicherten Verdienst bemessen, der bei Vertragsabschluss vereinbart wird und jeweils auf Beginn eines Kalenderjahres angepasst werden kann. Dieser Verdienst darf bei Selbstständigerwerbenden nicht weniger als 45 Prozent und bei Familiengliedern nicht weniger als 30 Prozent des Höchstbetrags des versicherten Verdienstes betragen.
 
@@ -1338,15 +1338,15 @@ Die Prämien und Geldleistungen werden im Rahmen von Artikel 22 Absatz 1 nach de
 
 In der freiwilligen Versicherung werden Teuerungszulagen nur so weit gewährt, als sie durch Zinsüberschüsse gedeckt sind.
 
-# Zehnter Titel:[^213] Rechtspflege
+# Zehnter Titel:[^214] Rechtspflege
 
 ###### Art. 140a
 
-<sup>1</sup> Die kantonalen Schiedsgerichte nach Artikel 57 UVG, die kantonalen Versicherungsgerichte nach Artikel 57 ATSG[^214] und das Bundesverwaltungsgericht bei Beschwerden nach Artikel 109 UVG stellen ihre Entscheide dem BAG zu.
+<sup>1</sup> Die kantonalen Schiedsgerichte nach Artikel 57 UVG, die kantonalen Versicherungsgerichte nach Artikel 57 ATSG[^215] und das Bundesverwaltungsgericht bei Beschwerden nach Artikel 109 UVG stellen ihre Entscheide dem BAG zu.
 
 <sup>2</sup> Das BAG ist berechtigt, gegen Entscheide der kantonalen Schiedsgerichte, der kantonalen Versicherungsgerichte und des Bundesverwaltungsgerichts Beschwerde beim Bundesgericht zu erheben.
 
-# Elfter Titel: Schlussbestimmungen[^215]
+# Elfter Titel: Schlussbestimmungen[^216]
 
 ## 1. Kapitel: Aufhebung von Verordnungen
 
@@ -1354,29 +1354,29 @@ In der freiwilligen Versicherung werden Teuerungszulagen nur so weit gewährt, a
 
 Es werden aufgehoben:
 
-- a. die Verordnung I vom 25. März 1916[^216] über die Unfallversicherung;
-- b. die Verordnung II vom 3. Dezember 1917[^217] über die Unfallversicherung;
-- c. die Verordnung vom 17. Dezember 1973[^218] über Berufskrankheiten;
-- d. die Verordnung vom 9. März 1954[^219] über die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft;
-- e. die Verordnung vom 23. Dezember 1966[^220] über die Aufhebung von Beschränkungen der Vertragsfreiheit bei kantonalen obligatorischen Unfallversicherungen.
+- a. die Verordnung I vom 25. März 1916[^217] über die Unfallversicherung;
+- b. die Verordnung II vom 3. Dezember 1917[^218] über die Unfallversicherung;
+- c. die Verordnung vom 17. Dezember 1973[^219] über Berufskrankheiten;
+- d. die Verordnung vom 9. März 1954[^220] über die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft;
+- e. die Verordnung vom 23. Dezember 1966[^221] über die Aufhebung von Beschränkungen der Vertragsfreiheit bei kantonalen obligatorischen Unfallversicherungen.
 
 ## 2. Kapitel: Änderung von Verordnungen
 
-###### Art. 142[^221]
+###### Art. 142[^222]
 
 ###### Art. 143 Verordnung über die Alters- und Hinterlassenenversicherung
 
-…[^222]
+…[^223]
 
 ###### Art. 144 Verordnung über die Invalidenversicherung
 
-…[^223]
+…[^224]
 
 ## 3. Kapitel: Übergangsbestimmungen
 
 ###### Art. 145 Versicherungsleistungen für Berufskrankheiten
 
-Für die in Anhang 1 aufgeführten Krankheiten, die nach der Verordnung vom 17. Dezember 1973[^224] über Berufskrankheiten keinen Anspruch begründeten, werden Versicherungsleistungen ab dem Inkrafttreten dieser Verordnung ausgerichtet.
+Für die in Anhang 1 aufgeführten Krankheiten, die nach der Verordnung vom 17. Dezember 1973[^225] über Berufskrankheiten keinen Anspruch begründeten, werden Versicherungsleistungen ab dem Inkrafttreten dieser Verordnung ausgerichtet.
 
 ###### Art. 146 Teuerungszulagen
 
@@ -1390,15 +1390,15 @@ Zu Hinterlassenenrenten, die Geschwistern, Eltern oder Grosseltern des Versicher
 
 <sup>3</sup> Bei Versicherungsverträgen, die neben andern Risiken auch das Unfallrisiko decken, kann der Rücktritt gemäss Absatz 2 mit Bezug auf das Unfallrisiko erklärt werden, sofern es sich nicht um Lebensversicherungen handelt.
 
-###### Art. 147a[^225] Übergangsbestimmung zur Änderung vom 15. Dezember 1997
+###### Art. 147a[^226] Übergangsbestimmung zur Änderung vom 15. Dezember 1997
 
 Versicherungsleistungen für Unfälle, die sich vor Inkrafttreten dieser Änderung ereignet haben, und Berufskrankheiten, die vor diesem Zeitpunkt ausgebrochen sind, werden nach bisherigem Recht gewährt.
 
-###### Art. 147b[^226] Übergangsbestimmung zur Änderung vom 9. November 2016
+###### Art. 147b[^227] Übergangsbestimmung zur Änderung vom 9. November 2016
 
 <sup>1</sup>
 
-Der abgestufte Kürzungssatz nach Ziffer II Absatz 2 der Änderung vom 25. September 2015[^227] des UVG findet wie folgt Anwendung:
+Der abgestufte Kürzungssatz nach Ziffer II Absatz 2 der Änderung vom 25. September 2015[^228] des UVG findet wie folgt Anwendung:
 
 - a. wenn die Rentenbezüger das ordentliche Pensionierungsalter im Jahr 2025 erreichen: ein Fünftel;
 - b. wenn die Rentenbezüger das ordentliche Pensionierungsalter im Jahr 2026 erreichen: zwei Fünftel;
@@ -1415,11 +1415,11 @@ Der abgestufte Kürzungssatz nach Ziffer II Absatz 2 der Änderung vom 25. Septe
 
 Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
-# Schlussbestimmungen der Änderung vom 9. Dezember 1996[^228]
+# Schlussbestimmungen der Änderung vom 9. Dezember 1996[^229]
 
 <sup>1</sup> Für Komplementärrenten im Sinne der Artikel 20 Absatz 2 und 31 Absatz 4 des Gesetzes, die vor Inkrafttreten der vorliegenden Änderung festgesetzt wurden, gilt das bisherige Recht.
 
-<sup>2</sup> Werden laufende Renten der AHV oder der IV nach den Übergangsbestimmungen der 10. AHV-Revision[^229] durch Altersrenten oder Invalidenrenten nach neuem Recht ersetzt, so erfolgt keine Neuberechnung der Komplementärrenten.
+<sup>2</sup> Werden laufende Renten der AHV oder der IV nach den Übergangsbestimmungen der 10. AHV-Revision[^230] durch Altersrenten oder Invalidenrenten nach neuem Recht ersetzt, so erfolgt keine Neuberechnung der Komplementärrenten.
 
 Anhang 1
 
@@ -1660,106 +1660,107 @@ Skala der Integritätsentschädigung
 [^124]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3914).
 [^125]: SR 172.041.0
 [^126]: SR 235.11
-[^127]: Eingefügt durch Ziff. I der V vom 25. Juni 2003 (AS 2003 2184). Aufgehoben durch Ziff. I der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
-[^128]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^127]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 120 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^128]: Eingefügt durch Ziff. I der V vom 25. Juni 2003 (AS 2003 2184). Aufgehoben durch Ziff. I der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
 [^129]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^130]: Fassung gemäss Anhang Ziff. 3 der Organisationsverordnung vom 29. Nov. 2013 für den Bundesrat, in Kraft seit 1. Jan. 2014 (AS 2013 4561).
-[^131]: Ausdruck gemäss Ziff. I Abs. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^132]: Fassung gemäss Anhang Ziff. 4 der V vom 27. Juni 1995 über die Krankenversicherung, in Kraft seit 1. Jan. 1996 (AS 1995 3867).
-[^133]: SR 832.10
-[^134]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^135]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^136]: Aufgehoben durch Ziff. I der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
-[^137]: SR 172.021
-[^138]: Fassung des letzten Satzes gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3914).
-[^139]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^140]: Eingefügt durch Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^141]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^142]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^130]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^131]: Fassung gemäss Anhang Ziff. 3 der Organisationsverordnung vom 29. Nov. 2013 für den Bundesrat, in Kraft seit 1. Jan. 2014 (AS 2013 4561).
+[^132]: Ausdruck gemäss Ziff. I Abs. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^133]: Fassung gemäss Anhang Ziff. 4 der V vom 27. Juni 1995 über die Krankenversicherung, in Kraft seit 1. Jan. 1996 (AS 1995 3867).
+[^134]: SR 832.10
+[^135]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^136]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^137]: Aufgehoben durch Ziff. I der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
+[^138]: SR 172.021
+[^139]: Fassung des letzten Satzes gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3914).
+[^140]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^141]: Eingefügt durch Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^142]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
 [^143]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
 [^144]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^145]: Eingefügt durch Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^146]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^147]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^148]: Satz aufgehoben durch Anhang Ziff. 4 der V vom 27. Juni 1995 über die Krankenversicherung, mit Wirkung seit 1. Jan. 1996 (AS 1995 3867).
-[^149]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^145]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^146]: Eingefügt durch Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^147]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^148]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^149]: Satz aufgehoben durch Anhang Ziff. 4 der V vom 27. Juni 1995 über die Krankenversicherung, mit Wirkung seit 1. Jan. 1996 (AS 1995 3867).
 [^150]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^151]: SR 431.835
-[^152]: SR 431.012.1
-[^153]: Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001 (AS 2001 1740).
-[^154]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^155]: Aufgehoben durch Ziff. I der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
-[^156]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^157]: SR 961.01
-[^158]: SR 832.121
-[^159]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^160]: Eingefügt durch Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^161]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^162]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^163]: Eingefügt durch Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^164]: Fassung gemäss Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5261).
-[^165]: Fassung gemäss Ziff. I der V vom 21. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987 1498).
-[^166]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^167]: Eingefügt durch Ziff. I der V vom 21. Okt. 1987 (AS 1987 1498). Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^168]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151). Fassung gemäss Art. 45 Ziff. 2 der V vom 24. Nov. 2004 zum Erwerbsersatzgesetz, in Kraft seit 1. Juli 2005 (AS 2005 1251).
-[^169]: SR 834.1
-[^170]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^171]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^151]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^152]: SR 431.835
+[^153]: SR 431.012.1
+[^154]: Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001 (AS 2001 1740).
+[^155]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^156]: Aufgehoben durch Ziff. I der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
+[^157]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^158]: SR 961.01
+[^159]: SR 832.121
+[^160]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^161]: Eingefügt durch Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^162]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^163]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^164]: Eingefügt durch Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^165]: Fassung gemäss Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5261).
+[^166]: Fassung gemäss Ziff. I der V vom 21. Okt. 1987, in Kraft seit 1. Jan. 1988 (AS 1987 1498).
+[^167]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^168]: Eingefügt durch Ziff. I der V vom 21. Okt. 1987 (AS 1987 1498). Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^169]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151). Fassung gemäss Art. 45 Ziff. 2 der V vom 24. Nov. 2004 zum Erwerbsersatzgesetz, in Kraft seit 1. Juli 2005 (AS 2005 1251).
+[^170]: SR 834.1
+[^171]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
 [^172]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^173]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Jan. 2023 (AS 2022 380).
-[^174]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Jan. 2023 (AS 2022 380).
-[^175]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^176]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3914).
-[^177]: Fassung gemäss Anhang Ziff. 3 der V vom 6. Sept. 2006 gegen die Schwarzarbeit, in Kraft seit 1. Jan. 2008 (AS 2007 373).
-[^178]: SR 822.41
-[^179]: Fassung gemäss Anhang Ziff. 3 der V vom 6. Sept. 2006 gegen die Schwarzarbeit, in Kraft seit 1. Jan. 2008 (AS 2007 373).
-[^180]: SR 831.101
-[^181]: Fassung gemäss Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5261).
-[^182]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3914).
-[^183]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2913).
-[^184]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3914).
-[^185]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151). Aufgehoben durch Ziff. I der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
-[^186]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2913).
-[^187]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3914).
-[^188]: SR 172.041.0
-[^189]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3914).
-[^190]: SR 833.1
-[^191]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^192]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3914).
+[^173]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^174]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Jan. 2023 (AS 2022 380).
+[^175]: Eingefügt durch Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. Jan. 2023 (AS 2022 380).
+[^176]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^177]: Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3914).
+[^178]: Fassung gemäss Anhang Ziff. 3 der V vom 6. Sept. 2006 gegen die Schwarzarbeit, in Kraft seit 1. Jan. 2008 (AS 2007 373).
+[^179]: SR 822.41
+[^180]: Fassung gemäss Anhang Ziff. 3 der V vom 6. Sept. 2006 gegen die Schwarzarbeit, in Kraft seit 1. Jan. 2008 (AS 2007 373).
+[^181]: SR 831.101
+[^182]: Fassung gemäss Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5261).
+[^183]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3914).
+[^184]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2913).
+[^185]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3914).
+[^186]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997 (AS 1998 151). Aufgehoben durch Ziff. I der V vom 9. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4393).
+[^187]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2913).
+[^188]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3914).
+[^189]: SR 172.041.0
+[^190]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3914).
+[^191]: SR 833.1
+[^192]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
 [^193]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3914).
-[^194]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^195]: Ursprünglich: vor Art. 130. Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^196]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^197]: SR 837.0
-[^198]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^199]: SR 837.0
-[^200]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^201]: Eingefügt durch Anhang Ziff. 5 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^202]: Fassung gemäss Anhang Ziff. 5 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^203]: Eingefügt durch Anhang Ziff. 5 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^204]: SR 831.20
-[^205]: Eingefügt durch Anhang Ziff. 5 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^206]: SR 831.20
-[^207]: Eingefügt durch Anhang Ziff. 5 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^208]: Aufgehoben durch Anhang 3 Ziff. 17 der V vom 3. Febr. 1993 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen, mit Wirkung seit 1. März 1993 (AS 1993 879).
-[^209]: SR 832.30
-[^210]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^211]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^212]: Fassung gemäss Ziff. I der V vom 18. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3815).
-[^213]: Eingefügt durch Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^214]: SR 830.1
-[^215]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^216]: [BS 8 352; AS 1952 900 Art. 3; 1953 1314; 1957 999; 1960 1660 Art. 29 Abs. 1]
-[^217]: [BS 8 367; AS 1972 615 Art. 36 Abs. 2; 1974 273; 1975 1456]
-[^218]: [AS 1974 47]
-[^219]: [AS 1954 464; 1970 338]
-[^220]: [AS 1966 1682]
-[^221]: Aufgehoben durch Anhang Ziff. 4 der V vom 27. Juni 1995 über die Krankenversicherung, mit Wirkung seit 1. Jan. 1996 (AS 1995 3867).
-[^222]: Die Änderung kann unter AS 1983 38 konsultiert werden.
+[^194]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3914).
+[^195]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^196]: Ursprünglich: vor Art. 130. Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^197]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^198]: SR 837.0
+[^199]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^200]: SR 837.0
+[^201]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^202]: Eingefügt durch Anhang Ziff. 5 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^203]: Fassung gemäss Anhang Ziff. 5 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^204]: Eingefügt durch Anhang Ziff. 5 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^205]: SR 831.20
+[^206]: Eingefügt durch Anhang Ziff. 5 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^207]: SR 831.20
+[^208]: Eingefügt durch Anhang Ziff. 5 der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^209]: Aufgehoben durch Anhang 3 Ziff. 17 der V vom 3. Febr. 1993 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen, mit Wirkung seit 1. März 1993 (AS 1993 879).
+[^210]: SR 832.30
+[^211]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^212]: Fassung gemäss Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^213]: Fassung gemäss Ziff. I der V vom 18. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3815).
+[^214]: Eingefügt durch Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^215]: SR 830.1
+[^216]: Fassung gemäss Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^217]: [BS 8 352; AS 1952 900 Art. 3; 1953 1314; 1957 999; 1960 1660 Art. 29 Abs. 1]
+[^218]: [BS 8 367; AS 1972 615 Art. 36 Abs. 2; 1974 273; 1975 1456]
+[^219]: [AS 1974 47]
+[^220]: [AS 1954 464; 1970 338]
+[^221]: [AS 1966 1682]
+[^222]: Aufgehoben durch Anhang Ziff. 4 der V vom 27. Juni 1995 über die Krankenversicherung, mit Wirkung seit 1. Jan. 1996 (AS 1995 3867).
 [^223]: Die Änderung kann unter AS 1983 38 konsultiert werden.
-[^224]: [AS 1974 47]
-[^225]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
-[^226]: Eingefügt durch Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
-[^227]: AS 2016 4375
-[^228]: AS 1996 3456
-[^229]: SR 831.10
+[^224]: Die Änderung kann unter AS 1983 38 konsultiert werden.
+[^225]: [AS 1974 47]
+[^226]: Eingefügt durch Ziff. I der V vom 15. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 151).
+[^227]: Eingefügt durch Ziff. I der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
+[^228]: AS 2016 4375
+[^229]: AS 1996 3456
+[^230]: SR 831.10
