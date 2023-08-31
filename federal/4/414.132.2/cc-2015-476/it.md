@@ -4,8 +4,8 @@ sr: "414.132.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/476"
 title: "Ordinanza del 30 giugno 2015 sulla verifica degli studi che portano al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla verifica degli studi al PFL)"
 lang: "it"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2015-476-20211101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/476/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-476-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla verifica degli studi che portano al bachelor<br>e al master p
 
 (Ordinanza sulla verifica degli studi al PFL)
 
-del 30 giugno 2015 (Stato 1° novembre 2021)
+del 30 giugno 2015 (Stato 1° settembre 2023)
 
 La Direzione del Politecnico federale di Losanna (Direzione del PFL),
 
@@ -153,7 +153,7 @@ Gli insegnanti svolgono in particolare i seguenti compiti:
 - a. fornire le informazioni necessarie sulle materie d’insegnamento per la pubblicazione nella scheda dei corsi;
 - b. informare gli studenti, se necessario, sul contenuto delle materie e sullo svolgimento delle prove;
 - c. procedere alle prove;
-- d. prendere, durante ogni prova orale, appunti che dovranno essere prodotti se la conferenza d’esame o le autorità di ricorso ne fanno richiesta;
+- d.[^3] prendere, durante ogni prova orale, appunti che potranno servire da base per fornire, se necessario, un parere alla conferenza d’esame o alle autorità di ricorso;
 - e. assegnare i voti delle prove e il voto finale della disciplina;
 - f. conservare per i sei mesi successivi alla fine del ciclo interessato (cap. 2*–*4) le prove scritte e gli appunti presi durante le prove orali; in caso di ricorso questo termine è prolungato fino alla conclusione della procedura.
 
@@ -175,13 +175,13 @@ Per le discipline di semestre possono essere istituite commissioni di valutazion
 
 ###### Art. 17 Conferenza d’esame
 
-<sup>1</sup> La conferenza d’esame si riunisce alla fine di ogni sessione. Ne fanno parte il vicepresidente per l’educazione, che la presiede, il direttore di sezione e il responsabile del servizio accademico. I membri della conferenza d’esame possono farsi sostituire dai loro supplenti.[^3]
+<sup>1</sup> La conferenza d’esame si riunisce alla fine di ogni sessione. Ne fanno parte il vicepresidente per gli affari accademici o il suo delegato, che la presiede, il direttore di sezione e il responsabile del servizio accademico. I membri della conferenza d’esame possono farsi sostituire dai loro supplenti.[^4]
 
 <sup>2</sup> La conferenza d’esame si pronuncia sui casi particolari in base alle disposizioni legali.
 
-###### Art. 18[^4] Comportamento fraudolento
+###### Art. 18[^5] Comportamento fraudolento
 
-Le sanzioni per i comportamenti fraudolenti durante le verifiche delle prestazioni sono disciplinate dall’ordinanza disciplinare del PFL del 2 agosto 2021[^5].
+Le sanzioni per i comportamenti fraudolenti durante le verifiche delle prestazioni sono disciplinate dall’ordinanza disciplinare del PFL del 2 agosto 2021[^6].
 
 ###### Art. 19 Notifica dei risultati e comunicazioni
 
@@ -193,7 +193,7 @@ Le sanzioni per i comportamenti fraudolenti durante le verifiche delle prestazio
 
 ###### Art. 20 Domanda di riesame e ricorso amministrativo
 
-<sup>1</sup> Le decisioni possono essere oggetto di una domanda di riesame da presentare alla scuola entro dieci giorni dalla notifica. Si applica l’articolo 63 capoversi 1, 3 e 4 della legge federale del 20 dicembre 1968[^6] sulla procedura amministrativa.
+<sup>1</sup> Le decisioni possono essere oggetto di una domanda di riesame da presentare alla scuola entro dieci giorni dalla notifica. Si applica l’articolo 63 capoversi 1, 3 e 4 della legge federale del 20 dicembre 1968[^7] sulla procedura amministrativa.
 
 <sup>2</sup> Contro le decisioni può inoltre essere interposto ricorso amministrativo presso la Commissione di ricorso dei PF entro 30 giorni dalla notifica.
 
@@ -232,11 +232,11 @@ Superano il ciclo propedeutico gli studenti che, conformemente al piano di studi
 
 <sup>1</sup> Gli studenti che vengono a trovarsi per la prima volta nella situazione di cui all’articolo 22 capoverso 1 lettere b e c o che hanno raggiunto una media di almeno 4,00 al corso di recupero sono ammessi una seconda volta al primo semestre del ciclo propedeutico dell’anno accademico successivo.
 
-<sup>1bis</sup> In deroga all’articolo 22 capoverso 4 della presente ordinanza e all’articolo 7 capoverso 3 dell’ordinanza del 14 giugno 2004[^7] sulla formazione al PFL, gli studenti che, dopo aver superato il corso di recupero, non superano il ciclo propedeutico al termine del secondo semestre, possono ripetere il secondo semestre l’anno successivo.[^8]
+<sup>1bis</sup> In deroga all’articolo 22 capoverso 4 della presente ordinanza e all’articolo 7 capoverso 3 dell’ordinanza del 14 giugno 2004[^8] sulla formazione al PFL, gli studenti che, dopo aver superato il corso di recupero, non superano il ciclo propedeutico al termine del secondo semestre, possono ripetere il secondo semestre l’anno successivo.[^9]
 
 <sup>2</sup> Le discipline di un blocco o di un gruppo superati (art. 21 cpv. 2 lett. b) sono acquisite e non possono essere ripetute.
 
-<sup>3</sup> La ripetizione delle altre discipline non superate è obbligatoria. La ripetizione delle discipline superate è facoltativa, salvo per gli studenti che si sono venuti a trovare nella situazione di cui all’articolo 22 capoverso 1 lettera a, per i quali è obbligatoria al primo semestre. Il regolamento di applicazione può tuttavia prevedere che determinate discipline di semestre superate non possano essere ripetute.[^9]
+<sup>3</sup> La ripetizione delle altre discipline non superate è obbligatoria. La ripetizione delle discipline superate è facoltativa, salvo per gli studenti che si sono venuti a trovare nella situazione di cui all’articolo 22 capoverso 1 lettera a, per i quali è obbligatoria al primo semestre. Il regolamento di applicazione può tuttavia prevedere che determinate discipline di semestre superate non possano essere ripetute.[^10]
 
 <sup>4</sup> In caso di assenza giustificata ai sensi dell’articolo 10, la scuola valuta se sia ragionevole esigere che gli studenti completino il ciclo propedeutico nella sessione ordinaria corrispondente dell’anno successivo o se si debba considerare l’assenza come non superamento.
 
@@ -252,7 +252,7 @@ Il regolamento di applicazione o la scheda dei corsi definisce le discipline di 
 
 ###### Art. 26 Condizioni per il superamento
 
-<sup>1</sup> I crediti richiesti per il ciclo bachelor e per il ciclo master devono essere acquisiti in conformità alla presente ordinanza, all’ordinanza del 14 giugno 2004[^10] sulla formazione al PFL e al regolamento di applicazione.
+<sup>1</sup> I crediti richiesti per il ciclo bachelor e per il ciclo master devono essere acquisiti in conformità alla presente ordinanza, all’ordinanza del 14 giugno 2004[^11] sulla formazione al PFL e al regolamento di applicazione.
 
 <sup>2</sup> Nel ciclo bachelor devono essere acquisiti almeno 60 crediti nell’arco di due anni.
 
@@ -264,7 +264,7 @@ Il regolamento di applicazione o la scheda dei corsi definisce le discipline di 
 
 ###### Art. 28 Esclusione definitiva dagli studi
 
-Gli studenti che non acquisiscono i credit richiesti conformemente alla presente ordinanza e al regolamento di applicazione entro il periodo massimo fissato dall’ordinanza del 14 giugno 2004[^11] sulla formazione al PFL sono esclusi definitivamente dagli studi.
+Gli studenti che non acquisiscono i credit richiesti conformemente alla presente ordinanza e al regolamento di applicazione entro il periodo massimo fissato dall’ordinanza del 14 giugno 2004[^12] sulla formazione al PFL sono esclusi definitivamente dagli studi.
 
 ###### Art. 29 Ammissione con riserva al ciclo successivo
 
@@ -292,9 +292,18 @@ Possono essere ammessi con riserva al progetto di master gli studenti:
 
 <sup>2</sup> Su richiesta, il direttore di sezione può affidare la direzione del progetto di master a un professore, a un collaboratore scientifico con funzioni direttive di un’altra sezione o a un collaboratore scientifico.
 
-<sup>3</sup> L’esame del progetto di master consiste nella valutazione della presentazione finale seguita da un’interrogazione orale condotta dall’insegnante che ha diretto il progetto e da un esperto esterno al PFL designato dall’insegnante, in accordo con il direttore di sezione. Soltanto l’insegnante può invitare altre persone all’interrogazione orale; queste non partecipano alla valutazione.
+<sup>2bis</sup> Il progetto di master deve essere consegnato entro il termine fissato dal PFL. Se non è consegnato entro tale termine, il progetto di master è considerato non superato.[^13]
 
-<sup>4</sup> Se ritiene insufficiente il progetto dal punto di vista redazionale, l’insegnante può esigere dallo studente che lo rielabori entro due settimane dall’interrogazione orale.
+<sup>3</sup>
+
+L’esame del progetto di master consiste nella valutazione da parte dell’insegnante che ha diretto il progetto e di un esperto designato dall’insegnante d’intesa con il direttore di sezione:
+
+- a. del progetto di master; e
+- b. della discussione di fronte all’insegnante e all’esperto.[^14]
+
+<sup>3bis</sup> Soltanto l’insegnante può invitare altre persone alla discussione; queste ultime non partecipano alla valutazione.[^15]
+
+<sup>4</sup> Se la qualità redazionale del progetto di master è giudicata insufficiente, l’insegnante può esigere dallo studente che siano apportati i dovuti miglioramenti entro due settimane dalla discussione.[^16]
 
 ###### Art. 31 Condizioni per il superamento
 
@@ -304,7 +313,7 @@ Possono essere ammessi con riserva al progetto di master gli studenti:
 
 ###### Art. 32 Ripetizione
 
-<sup>1</sup> In caso di non superamento può essere presentato un nuovo progetto di master entro la durata massima prevista dall’ordinanza del 14 giugno 2004[^12] sulla formazione al PFL.
+<sup>1</sup> In caso di non superamento può essere presentato un nuovo progetto di master entro la durata massima prevista dall’ordinanza del 14 giugno 2004[^17] sulla formazione al PFL.
 
 <sup>2</sup> Un secondo non superamento comporta l’esclusione definitiva.
 
@@ -312,11 +321,11 @@ Possono essere ammessi con riserva al progetto di master gli studenti:
 
 ###### Art. 33 Abrogazione
 
-L’ordinanza del 14 giugno 2004[^13] sulla verifica degli studi al PFL è abrogata.
+L’ordinanza del 14 giugno 2004[^18] sulla verifica degli studi al PFL è abrogata.
 
 ###### Art. 34 Disposizione transitoria
 
-Il capitolo 2 dell’ordinanza del 14 giugno 2004[^14] sulla verifica degli studi al PFL si applica fino al 31 agosto 2017 agli studenti che ripetono il ciclo propedeutico nel corso dell’anno accademico 2016–2017.
+Il capitolo 2 dell’ordinanza del 14 giugno 2004[^19] sulla verifica degli studi al PFL si applica fino al 31 agosto 2017 agli studenti che ripetono il ciclo propedeutico nel corso dell’anno accademico 2016–2017.
 
 ###### Art. 35 Entrata in vigore
 
@@ -324,15 +333,20 @@ La presente ordinanza entra in vigore il 1° settembre 2016.
 
 [^1]: RS 414.110.37
 [^2]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 20 ago. 2019, in vigore dal 15 set. 2019 (RU 2019 2641).
-[^3]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 20 ago. 2019, in vigore dal 15 set. 2019 (RU 2019 2641).
-[^4]: Nuovo testo giusta l’art. 16 dell’O del 2 ago. 2021 sui provvedimenti disciplinari, in vigore dal 1° nov. 2021 (RU 2021 482).
-[^5]: RS 414.138.2
-[^6]: RS 172.021
-[^7]: RS 414.132.3
-[^8]: Introdotto dal n. I dell’O della Direzione del PFL, del 20 ago. 2019, in vigore dal 1° giu. 2019 (RU 2019 2641).
-[^9]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 20 ago. 2019, in vigore dal 15 set. 2019 (RU 2019 2641).
-[^10]: RS 414.132.3
+[^3]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
+[^4]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
+[^5]: Nuovo testo giusta l’art. 16 dell’O del 2 ago. 2021 sui provvedimenti disciplinari, in vigore dal 1° nov. 2021 (RU 2021 482).
+[^6]: RS 414.138.2
+[^7]: RS 172.021
+[^8]: RS 414.132.3
+[^9]: Introdotto dal n. I dell’O della Direzione del PFL, del 20 ago. 2019, in vigore dal 1° giu. 2019 (RU 2019 2641).
+[^10]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 20 ago. 2019, in vigore dal 15 set. 2019 (RU 2019 2641).
 [^11]: RS 414.132.3
 [^12]: RS 414.132.3
-[^13]: [RU 2004 4323, 2006 4124, 2008 3721]
-[^14]: RU 2004 4323, 2006 4124, 2008 3721
+[^13]: Introdotto dal n. I dell’O della Direzione del PFL, del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
+[^14]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
+[^15]: Introdotto dal n. I dell’O della Direzione del PFL, del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
+[^16]: Nuovo testo giusta il n. I dell’O della Direzione del PFL, del 27 lug. 2023, in vigore dal 1° set. 2023 (RU 2023 447).
+[^17]: RS 414.132.3
+[^18]: [RU 2004 4323, 2006 4124, 2008 3721]
+[^19]: RU 2004 4323, 2006 4124, 2008 3721
