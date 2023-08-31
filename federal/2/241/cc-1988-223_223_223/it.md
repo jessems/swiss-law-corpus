@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20221201/it/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20221201-it-xml-9.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20230901-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>contro la concorrenza sleale
 
 (LCSl)
 
-del 19 dicembre 1986 (Stato 1° dicembre 2022)
+del 19 dicembre 1986 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -263,43 +263,43 @@ Nell’ambito della collaborazione prevista all’articolo 21, le autorità fede
 - c. le modalità finanziarie dell’operazione;
 - d. il blocco di caselle postali.
 
-<sup>2</sup> Esse possono comunicare i dati se i destinatari garantiscono la reciprocità e assicurano di trattare i dati unicamente per combattere le pratiche d’affari sleali. È fatto salvo l’articolo 6 della legge federale del 19 giugno 1992[^49] sulla protezione dei dati.
+<sup>2</sup> Esse possono comunicare i dati se i destinatari garantiscono la reciprocità e assicurano di trattare i dati unicamente per combattere le pratiche d’affari sleali. Per il rimanente si applicano gli articoli 16 e 17 della legge federale del 25 settembre 2020[^49] sulla protezione dei dati.[^50]
 
 <sup>3</sup> Se il destinatario dei dati è un’organizzazione internazionale o un ente internazionale, i dati possono essere comunicati anche in assenza di reciprocità.
 
 # Capitolo 4: Disposizioni penali
 
-###### Art. 23[^50] Concorrenza sleale
+###### Art. 23[^51] Concorrenza sleale
 
-<sup>1</sup> Chiunque, intenzionalmente, si rende colpevole di concorrenza sleale ai sensi degli articoli 3, 4, 5 o 6 è punito, a querela di parte, con una pena detentiva sino a tre anni o con una pena pecuniaria.[^51]
+<sup>1</sup> Chiunque, intenzionalmente, si rende colpevole di concorrenza sleale ai sensi degli articoli 3, 4, 5 o 6 è punito, a querela di parte, con una pena detentiva sino a tre anni o con una pena pecuniaria.[^52]
 
 <sup>2</sup> Può sporgere querela chiunque è legittimato all’azione civile secondo gli articoli 9 e 10.
 
-<sup>3</sup> La Confederazione ha i diritti procedurali di un accusatore privato.[^52]
+<sup>3</sup> La Confederazione ha i diritti procedurali di un accusatore privato.[^53]
 
 ###### Art. 24 Violazione dell’obbligo d’indicare i prezzi al consumatore
 
 <sup>1</sup>
 
-Chiunque, intenzionalmente:[^53]
+Chiunque, intenzionalmente:[^54]
 
-- a.[^54] viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16*a*);
+- a.[^55] viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16*a*);
 - b. contravviene alle prescrizioni sull’indicazione dei prezzi nella pubblicità (art. 17);
 - c. indica prezzi in modo fallace (art. 18);
 - d. disattende l’obbligo di informare in materia d’indicazione dei prezzi (art. 19);
-- e.[^55] contravviene alle disposizioni esecutive del Consiglio federale in merito all’indicazione dei prezzi e all’indicazione del prezzo unitario (art. 16, 16*a* e 20),
+- e.[^56] contravviene alle disposizioni esecutive del Consiglio federale in merito all’indicazione dei prezzi e all’indicazione del prezzo unitario (art. 16, 16*a* e 20),
 
-è punito con una multa sino a 20 000 franchi.[^56]
+è punito con una multa sino a 20 000 franchi.[^57]
 
 <sup>2</sup> Se l’autore ha agito per negligenza, la pena è della multa.
 
-###### Art. 25[^57]
+###### Art. 25[^58]
 
 ###### Art. 26 Infrazioni commesse nell’azienda
 
-Alle infrazioni commesse nell’azienda da mandatari e simili si applicano gli articoli 6 e 7 della legge federale del 22 marzo 1974[^58] sul diritto penale amministrativo.
+Alle infrazioni commesse nell’azienda da mandatari e simili si applicano gli articoli 6 e 7 della legge federale del 22 marzo 1974[^59] sul diritto penale amministrativo.
 
-###### Art. 26a[^59] Revoca e blocco di nomi di dominio e di numeri di telefono
+###### Art. 26a[^60] Revoca e blocco di nomi di dominio e di numeri di telefono
 
 <sup>1</sup>
 
@@ -314,13 +314,13 @@ Se un nome di dominio o un numero di telefono è stato utilizzato per commettere
 
 <sup>1</sup> Il perseguimento penale spetta ai Cantoni.
 
-<sup>2</sup> Le autorità cantonali comunicano al Ministero pubblico della Confederazione e al Dipartimento federale dell’economia, della formazione e della ricerca[^60], in copia integrale, immediatamente e gratuitamente, tutte le sentenze, tutti i decreti penali e tutte le decisioni di non doversi procedere.[^61]
+<sup>2</sup> Le autorità cantonali comunicano al Ministero pubblico della Confederazione e al Dipartimento federale dell’economia, della formazione e della ricerca[^61], in copia integrale, immediatamente e gratuitamente, tutte le sentenze, tutti i decreti penali e tutte le decisioni di non doversi procedere.[^62]
 
 # Capitolo 5: Disposizioni finali
 
 ###### Art. 28 Diritto previgente: abrogazione
 
-La legge federale del 30 settembre 1943[^62] sulla concorrenza sleale è abrogata.
+La legge federale del 30 settembre 1943[^63] sulla concorrenza sleale è abrogata.
 
 ###### Art. 29 Referendum ed entrata in vigore
 
@@ -328,16 +328,16 @@ La legge federale del 30 settembre 1943[^62] sulla concorrenza sleale è abrogat
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° marzo 1988[^63]
+Data dell’entrata in vigore: 1° marzo 1988[^64]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
 [^3]: FF 1983 II 985
 [^4]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° nov. 1995 (RU 1995 4086; FF 1994 III 403).
-[^5]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 III 2697).
-[^6]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 III 2697).
+[^5]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 III2697).
+[^6]: Nuovo testo giusta l’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 III2697).
 [^7]: Nuovo testo giusta il n. II della LF del 13 dic. 2013 (Abrogazione delle disposizioni concernenti il contratto di vendita a rate anticipate), in vigore dal 1° lug. 2014 (RU 2014 869; FF 2013 3959 5017).
-[^8]: Introdotta dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 III 2697).
+[^8]: Introdotta dall’all. 2 n. II 2 della LF del 23 mar. 2001 sul credito al consumo, in vigore dal 1° gen. 2003 (RU 2002 3846; FF 1999 III2697).
 [^9]: Introdotta dall’all. n. 1 della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
 [^10]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
 [^11]: Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
@@ -379,17 +379,18 @@ Data dell’entrata in vigore: 1° marzo 1988[^63]
 [^47]: Nuovo testo giusta l’all. 1 n. II 7 del Codice di procedura penale del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^48]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
 [^49]: RS 235.1
-[^50]: Nuovo testo giusta l’art. 2 n. 1 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189).
-[^51]: Nuovo testo giusta il n. II 1 della LF del 25 set. 2015 (Disposizioni penali sulla corruzione), in vigore dal 1° lug. 2016 (RU 2016 1287; FF 2014 3099).
-[^52]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
-[^53]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+[^50]: Nuovo testo del per. giusta l’all. 1 n. II 23 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^51]: Nuovo testo giusta l’art. 2 n. 1 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot. aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189).
+[^52]: Nuovo testo giusta il n. II 1 della LF del 25 set. 2015 (Disposizioni penali sulla corruzione), in vigore dal 1° lug. 2016 (RU 2016 1287; FF 2014 3099).
+[^53]: Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
 [^54]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
 [^55]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
-[^56]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 II 1669).
-[^57]: Abrogato dal n. I della LF del 24 mar. 1995, con effetto dal 1° nov. 1995 (RU 1995 4086; FF 1994 III 403).
-[^58]: RS 313.0
-[^59]: Introdotto dall’all. n. 2 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^60]: Nuova espr. giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
-[^61]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
-[^62]: [CS 2 935; RU 1962 1085 art. 2 , 1970 308, 1978 2057]
-[^63]: DCF del 14 dic. 1987.
+[^56]: Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+[^57]: Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 II1669).
+[^58]: Abrogato dal n. I della LF del 24 mar. 1995, con effetto dal 1° nov. 1995 (RU 1995 4086; FF 1994 III 403).
+[^59]: RS 313.0
+[^60]: Introdotto dall’all. n. 2 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^61]: Nuova espr. giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
+[^62]: Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909; FF 2009 5337).
+[^63]: [CS 2 935; RU 1962 1085 art. 2 , 1970 308, 1978 2057]
+[^64]: DCF del 14 dic. 1987.

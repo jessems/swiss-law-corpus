@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20221201-fr-xml-9.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20230901-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>contre la concurrence déloyale
 
 (LCD)
 
-du 19 décembre 1986 (État le 1<sup>er</sup> décembre 2022)
+du 19 décembre 1986 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -265,19 +265,19 @@ Les autorités fédérales compétentes pour l’exécution de la présente loi 
 - c. les modalités financières de l’opération;
 - d. la fermeture de cases postales.
 
-<sup>2</sup> Elles peuvent communiquer les données si les destinataires garantissent qu’ils accordent la réciprocité et ne traiteront les données que pour lutter contre les pratiques commerciales déloyales. L’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données[^49] est réservé.
+<sup>2</sup> Elles peuvent communiquer les données si les destinataires garantissent qu’ils accordent la réciprocité et ne traiteront les données que pour lutter contre les pratiques commerciales déloyales. Les art. 16 et 17 de la loi fédérale du 25 septembre 2020 sur la protection des données[^49] s’appliquent pour le surplus.[^50]
 
 <sup>3</sup> Lorsque le destinataire des données est une organisation ou un organisme international, les données peuvent lui être communiquées même s’il n’accorde pas la réciprocité.
 
 # Chapitre 4 Dispositions pénales
 
-###### Art. 23[^50] Concurrence déloyale
+###### Art. 23[^51] Concurrence déloyale
 
-<sup>1</sup> Quiconque, intentionnellement, se rend coupable de concurrence déloyale au sens des art. 3, 4, 5 ou 6 est, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^51]
+<sup>1</sup> Quiconque, intentionnellement, se rend coupable de concurrence déloyale au sens des art. 3, 4, 5 ou 6 est, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^52]
 
 <sup>2</sup> Peut porter plainte celui qui a qualité pour intenter une action civile selon les art. 9 et 10.
 
-<sup>3</sup> Dans la procédure, la Confédération a les mêmes droits qu’une partie plaignante.[^52]
+<sup>3</sup> Dans la procédure, la Confédération a les mêmes droits qu’une partie plaignante.[^53]
 
 ###### Art. 24 Violation de l’obligation d’indiquer les prix au consommateur
 
@@ -285,23 +285,23 @@ Les autorités fédérales compétentes pour l’exécution de la présente loi 
 
 Quiconque, intentionnellement:
 
-- a.[^53] viole l’obligation d’indiquer les prix (art. 16) et le prix unitaire (art. 16*a*);
+- a.[^54] viole l’obligation d’indiquer les prix (art. 16) et le prix unitaire (art. 16*a*);
 - b. contrevient aux prescriptions sur l’indication des prix dans la publicité (art. 17);
 - c. indique des prix de manière fallacieuse (art. 18);
 - d. ne satisfait pas à l’obligation de renseigner en vue de l’établissement des faits (art. 19);
-- e.[^54] contrevient aux dispositions d’exécution du Conseil fédéral relatives à l’indication du prix et à l’indication du prix unitaire (art. 16, 16*a* et 20);
+- e.[^55] contrevient aux dispositions d’exécution du Conseil fédéral relatives à l’indication du prix et à l’indication du prix unitaire (art. 16, 16*a* et 20);
 
-est puni de l’amende jusqu’à 20 000 francs.[^55]
+est puni de l’amende jusqu’à 20 000 francs.[^56]
 
 <sup>2</sup> Si l’auteur a agi par négligence, la peine sera l’amende.
 
-###### Art. 25[^56]
+###### Art. 25[^57]
 
 ###### Art. 26 Infractions commises dans une entreprise
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^57] s’appliquent aux infractions commises dans une entreprise, par un mandataire, etc.
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^58] s’appliquent aux infractions commises dans une entreprise, par un mandataire, etc.
 
-###### Art. 26a[^58] Révocation et blocage de noms de domaine et de numéros de téléphone
+###### Art. 26a[^59] Révocation et blocage de noms de domaine et de numéros de téléphone
 
 <sup>1</sup> Si un nom de domaine ou un numéro de téléphone a été utilisé pour commettre un acte punissable en vertu de l’art. 23 en relation avec l’art. 3 ou en vertu de l’art. 24 et
 
@@ -316,13 +316,13 @@ que cela est nécessaire pour empêcher de nouvelles infractions, le ministère 
 
 <sup>1</sup> La poursuite pénale incombe aux cantons.
 
-<sup>2</sup> Les autorités cantonales communiquent en expédition intégrale, immédiatement et sans frais, les jugements, les prononcés administratifs et les ordonnances de non-lieu au Ministère public de la Confédération et au Département fédéral de l’économie, de la formation et de la recherche[^59].[^60]
+<sup>2</sup> Les autorités cantonales communiquent en expédition intégrale, immédiatement et sans frais, les jugements, les prononcés administratifs et les ordonnances de non-lieu au Ministère public de la Confédération et au Département fédéral de l’économie, de la formation et de la recherche[^60].[^61]
 
 # Chapitre 5 Dispositions finales
 
 ###### Art. 28 Abrogation du droit fédéral
 
-La loi fédérale du 30 septembre 1943 sur la concurrence déloyale[^61] est abrogée.
+La loi fédérale du 30 septembre 1943 sur la concurrence déloyale[^62] est abrogée.
 
 ###### Art. 29 Référendum et entrée en vigueur
 
@@ -330,7 +330,7 @@ La loi fédérale du 30 septembre 1943 sur la concurrence déloyale[^61] est abr
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> mars 1988[^62]
+Date de l’entrée en vigueur: 1<sup>er</sup> mars 1988[^63]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
@@ -381,16 +381,17 @@ Date de l’entrée en vigueur: 1<sup>er</sup> mars 1988[^62]
 [^47]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 [^48]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 [^49]: RS 235.1
-[^50]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
-[^51]: Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
-[^52]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
-[^53]: Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+[^50]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 23 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^51]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
+[^52]: Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
+[^53]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 [^54]: Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
-[^55]: Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 II 1787).
-[^56]: Abrogé par le ch. I de la LF du 24 mars 1995, avec effet au 1er nov. 1995 (RO 1995 4086; FF 1994 III 449).
-[^57]: RS 313.0
-[^58]: Introduit par l’annexe ch. 2 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^59]: Nouvelle expression selon le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
-[^60]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
-[^61]: [RS 2 945; RO 1962 1082 art. 2, 1970 308, 1978 2057]
-[^62]: ACF du 14 déc. 1987
+[^55]: Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+[^56]: Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 II 1787).
+[^57]: Abrogé par le ch. I de la LF du 24 mars 1995, avec effet au 1er nov. 1995 (RO 1995 4086; FF 1994 III 449).
+[^58]: RS 313.0
+[^59]: Introduit par l’annexe ch. 2 de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^60]: Nouvelle expression selon le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+[^61]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^62]: [RS 2 945; RO 1962 1082 art. 2, 1970 308, 1978 2057]
+[^63]: ACF du 14 déc. 1987
