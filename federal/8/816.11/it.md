@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/204"
 title: "Ordinanza del 22 marzo 2017 sulla cartella informatizzata del paziente (OCIP)"
 short: "OCIP"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-204-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2017-204-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla cartella informatizzata del paziente
 
 (OCIP)
 
-del 22 marzo 2017 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 22 marzo 2017 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -165,7 +165,7 @@ Il DFI stabilisce i requisiti che deve soddisfare il portale d’accesso per i p
 Le comunità devono dotarsi di un sistema di gestione della protezione e della sicurezza dei dati adeguato ai rischi. Tale sistema deve in particolare comprendere i seguenti elementi:
 
 - a. un sistema di monitoraggio e gestione degli incidenti relativi alla sicurezza;
-- b. un registro dei mezzi informatici e delle raccolte di dati;
+- b.[^3] un registro dei mezzi informatici e delle attività di trattamento;
 - c. i requisiti in materia di protezione e sicurezza dei dati che le strutture sanitarie affiliate e i terzi devono soddisfare.
 
 <sup>2</sup> Le comunità designano un responsabile della protezione e della sicurezza dei dati.
@@ -260,14 +260,14 @@ Le comunità di riferimento devono designare un Servizio di assistenza incaricat
 
 Lo strumento d’identificazione deve:
 
-- a. soddisfare il grado di riservatezza 3 della norma ISO/IEC 29115:2013(E)[^3];
+- a. soddisfare il grado di riservatezza 3 della norma ISO/IEC 29115:2013(E)[^4];
 - b. essere concepito in modo che possa essere utilizzato unicamente dalla persona autorizzata;
 - c. impiegare una procedura di autenticazione conforme all’attuale stato della tecnica con un minimo di due fattori di autenticazione; e
 - d. avere una durata di validità massima di cinque anni.
 
 ###### Art. 24 Verifica dell’identità
 
-<sup>1</sup> L’emittente dello strumento d’identificazione è tenuto a verificare l’identità della persona che ne richiede uno. A questo scopo il richiedente deve esibire un documento d’identità secondo la legge del 22 giugno 2001[^4] sui documenti d’identità o una carta di soggiorno secondo gli articoli 41–41*b* della legge federale del 16 dicembre 2005[^5] sugli stranieri e la loro integrazione[^6] oppure inviare per via elettronica una domanda corredata di firma elettronica qualificata secondo la legge federale del 18 marzo 2016[^7] sulla firma elettronica.
+<sup>1</sup> L’emittente dello strumento d’identificazione è tenuto a verificare l’identità della persona che ne richiede uno. A questo scopo il richiedente deve esibire un documento d’identità secondo la legge del 22 giugno 2001[^5] sui documenti d’identità o una carta di soggiorno secondo gli articoli 41–41*b* della legge federale del 16 dicembre 2005[^6] sugli stranieri e la loro integrazione[^7] oppure inviare per via elettronica una domanda corredata di firma elettronica qualificata secondo la legge federale del 18 marzo 2016[^8] sulla firma elettronica.
 
 <sup>2</sup> La verifica dell’identità del richiedente può essere delegata a terzi.
 
@@ -289,7 +289,7 @@ In base al documento d’identità presentato secondo l’articolo 24 capoverso 
 
 Se lo strumento d’identificazione deve servire anche come prova della qualifica professionale di un professionista della salute, l’emittente deve attribuire a quest’ultimo anche i seguenti dati:
 
-- a. il numero univoco d’identificazione (GLN[^8]);
+- a. il numero univoco d’identificazione (GLN[^9]);
 - b. la qualifica professionale verificata mediante un registro federale o cantonale.
 
 <sup>4</sup> L’emittente può trasmettere i dati di cui ai capoversi 1, 2 lettere a–d e 3 alle comunità e alle comunità di riferimento ai fini dell’identificazione.
@@ -316,11 +316,11 @@ Il titolare può in ogni tempo disporre il blocco temporaneo o definitivo dello 
 
 Gli organismi che certificano le comunità, le comunità di riferimento e i portali di accesso devono essere riconosciuti per quanto concerne l’audit e la certificazione di sistemi di gestione:
 
-- a. dal Servizio di accreditamento svizzero (SAS) secondo l’ordinanza del 17 giugno 1996<sup>[^9]</sup> sull’accreditamento e sulla designazione;
+- a. dal Servizio di accreditamento svizzero (SAS) secondo l’ordinanza del 17 giugno 1996<sup>[^10]</sup> sull’accreditamento e sulla designazione;
 - b. da un organismo d’accreditamento estero membro dell’European Cooperation for Accreditation;
-- c. da un organismo d’accreditamento riconosciuto dalla Svizzera nel quadro di un accordo internazionale.[^10]
+- c. da un organismo d’accreditamento riconosciuto dalla Svizzera nel quadro di un accordo internazionale.[^11]
 
-<sup>2</sup> Gli organismi che certificano gli emittenti di strumenti d’identificazione devono essere riconosciuti per l’audit e la certificazione di prodotti, processi e servizi da un organismo di cui al capoverso 1 lettere a, b o c.[^11]
+<sup>2</sup> Gli organismi che certificano gli emittenti di strumenti d’identificazione devono essere riconosciuti per l’audit e la certificazione di prodotti, processi e servizi da un organismo di cui al capoverso 1 lettere a, b o c.[^12]
 
 <sup>3</sup>
 
@@ -463,11 +463,11 @@ Le comunità e le comunità di riferimento inseriscono i seguenti dati nel servi
   per le strutture sanitarie e i gruppi di professionisti della salute:
   - 1. la designazione e l’indirizzo,
   - 2. l’OID,
-  - 3.[^12] ...
+  - 3.[^13] ...
 - b.
   per i professionisti della salute:
   - 1. le generalità,
-  - 2.[^13] il GLN,
+  - 2.[^14] il GLN,
   - 3. la designazione e l’indirizzo delle strutture sanitarie o dei gruppi di professionisti della salute a cui sono affiliati.
 
 <sup>2</sup> Il DFI può stabilire altri dati che le comunità e le comunità di riferimento devono inserire nel servizio di ricerca di dati delle strutture sanitarie e dei professionisti della salute.
@@ -480,7 +480,7 @@ Il servizio di ricerca di dati degli OID gestisce gli OID delle comunità, delle
 
 <sup>1</sup> L’UFSP riscuote dalle comunità e dalle comunità di riferimento un emolumento annuo forfettario di 40 000 franchi per la messa a disposizione dei servizi di ricerca di dati.
 
-<sup>2</sup> Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^14] sugli emolumenti.
+<sup>2</sup> Per il resto si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004[^15] sugli emolumenti.
 
 # Capitolo 8: Entrata in vigore
 
@@ -490,15 +490,16 @@ La presente ordinanza entra in vigore il 15 aprile 2017.
 
 [^1]: RS 816.1
 [^2]: Nuovo testo giusta l’all. n. II 32 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^3]: La norma menzionata può essere richiesta a pagamento presso l’Associazione svizzera di normalizzazione (SNV, www.snv.ch) o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
-[^4]: RS 143.1
-[^5]: RS 142.20
-[^6]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019.
-[^7]: RS 943.03
-[^8]: GLN è l’acronimo di Global Location Number
-[^9]: RS 946.512
-[^10]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 717).
+[^3]: Nuovo testo giusta l’all. 2 n. II 106 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^4]: La norma menzionata può essere richiesta a pagamento presso l’Associazione svizzera di normalizzazione (SNV, www.snv.ch) o consultata gratuitamente presso l’UFSP, Schwarzenburgstrasse 157, 3003 Berna.
+[^5]: RS 143.1
+[^6]: RS 142.20
+[^7]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019.
+[^8]: RS 943.03
+[^9]: GLN è l’acronimo di Global Location Number
+[^10]: RS 946.512
 [^11]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 717).
-[^12]: Abrogato dal n. I dell’O dell’8 mar. 2019, con effetto dal 1° apr. 2019 (RU 2019 937).
-[^13]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 717).
-[^14]: RS 172.041.1
+[^12]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 717).
+[^13]: Abrogato dal n. I dell’O dell’8 mar. 2019, con effetto dal 1° apr. 2019 (RU 2019 937).
+[^14]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 717).
+[^15]: RS 172.041.1

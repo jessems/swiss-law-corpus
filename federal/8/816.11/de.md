@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/204"
 title: "Verordnung vom 22. März 2017 über das elektronische Patientendossier (EPDV)"
 short: "EPDV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-204-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/204/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2017-204-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das elektronische Patientendossier
 
 (EPDV)
 
-vom 22. März 2017 (Stand am 1. Januar 2022)
+vom 22. März 2017 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -108,7 +108,7 @@ Die Stammgemeinschaft stellt der ZAS folgende Daten für die Vergabe der Patient
 
 ###### Art. 9 Objektidentifikator und Verwaltung
 
-<sup>1</sup> Gemeinschaften müssen beim Dienst zur Abfrage der Objektindentifikatoren (OID) nach Artikel 42 für sich sowie für die ihnen angehörenden Gesundheitseinrichtungen einen OID beantragen.
+<sup>1</sup> Gemeinschaften müssen beim Dienst zur Abfrage der Objektidentifikatoren (OID) nach Artikel 42 für sich sowie für die ihnen angehörenden Gesundheitseinrichtungen einen OID beantragen.
 
 <sup>2</sup>
 
@@ -165,7 +165,7 @@ Das EDI legt die Anforderungen an das Zugangsportal für Gesundheitsfachpersonen
 Gemeinschaften müssen ein risikogerechtes Datenschutz- und Datensicherheitsmanagementsystem betreiben. Dieses muss insbesondere folgende Elemente umfassen:
 
 - a. ein System zur Erkennung von und zum Umgang mit Sicherheitsvorfällen;
-- b. ein Inventar der Informatikmittel und Datensammlungen;
+- b.[^3] ein Inventar der Informatikmittel und ein Verzeichnis der Bearbeitungstätigkeiten;
 - c. die Datenschutz- und Datensicherheitsanforderungen an die angeschlossenen Gesundheitseinrichtungen und Dritte.
 
 <sup>2</sup> Die Gemeinschaften bezeichnen eine Datenschutz- und Datensicherheitsverantwortliche oder einen Datenschutz- und Datensicherheitsverantwortlichen.
@@ -260,14 +260,14 @@ Stammgemeinschaften müssen eine Kontaktstelle bezeichnen, die die Patientinnen 
 
 Das Identifikationsmittel muss:
 
-- a. der Vertrauensstufe 3 der Norm ISO/IEC 29115:2013(E)[^3] entsprechen;
+- a. der Vertrauensstufe 3 der Norm ISO/IEC 29115:2013(E)[^4] entsprechen;
 - b. so aufgebaut sein, dass es nur von der berechtigten Person verwendet werden kann;
 - c. ein Authentifizierungsverfahren nach dem aktuellen Stand der Technik mit mindestens zwei Authentifizierungsfaktoren verwenden; und
 - d. eine Gültigkeitsdauer von höchstens fünf Jahren aufweisen.
 
 ###### Art. 24 Identitätsprüfung
 
-<sup>1</sup> Der Herausgeber des Identifikationsmittels muss die Identität der antragstellenden Person überprüfen. Diese muss sich mit einem Ausweis nach dem Ausweisgesetz vom 22. Juni 2001[^4] oder einem Ausweis nach den Artikeln 41–41*b* des Ausländer- und Integrationsgesetzes[^5] vom 16. Dezember 2005[^6] ausweisen oder einen mit einer qualifizierten elektronischen Signatur nach dem Bundesgesetz vom 18. März 2016[^7] über die elektronische Signatur signierten Antrag auf elektronischem Weg einreichen.
+<sup>1</sup> Der Herausgeber des Identifikationsmittels muss die Identität der antragstellenden Person überprüfen. Diese muss sich mit einem Ausweis nach dem Ausweisgesetz vom 22. Juni 2001[^5] oder einem Ausweis nach den Artikeln 41–41*b* des Ausländer- und Integrationsgesetzes[^6] vom 16. Dezember 2005[^7] ausweisen oder einen mit einer qualifizierten elektronischen Signatur nach dem Bundesgesetz vom 18. März 2016[^8] über die elektronische Signatur signierten Antrag auf elektronischem Weg einreichen.
 
 <sup>2</sup> Die Prüfung der Identität der antragstellenden Person kann an Dritte delegiert werden.
 
@@ -289,7 +289,7 @@ Er ordnet anhand des Identitätsnachweises nach Artikel 24 Absatz 1 der antragst
 
 Soll das Identifikationsmittel auch als Nachweis der beruflichen Qualifikation einer Gesundheitsfachperson verwendet werden, so muss er diesem zusätzlich folgende Daten zuordnen:
 
-- a. die eindeutige Identifikationsnummer (GLN[^8]);
+- a. die eindeutige Identifikationsnummer (GLN[^9]);
 - b. die durch einen Abgleich mit einem eidgenössischen oder kantonalen Register überprüfte berufliche Qualifikation.
 
 <sup>4</sup> Er kann die Angaben nach den Absätzen 1, 2 Buchstaben a–d und 3 zur Identifizierung an Gemeinschaften und Stammgemeinschaften übermitteln.
@@ -316,11 +316,11 @@ Die Inhaberin oder der Inhaber kann das Identifikationsmittel jederzeit vorüber
 
 Stellen, die Gemeinschaften, Stammgemeinschaften und Zugangsportale zertifizieren, müssen für die Auditierung und Zertifizierung von Managementsystemen akkreditiert sein durch:
 
-- a. die Schweizerische Akkreditierungsstelle (SAS) nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^9];
+- a. die Schweizerische Akkreditierungsstelle (SAS) nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^10];
 - b. eine ausländische Akkreditierungsstelle, die Mitglied der European co-operation for Accreditation ist; oder
-- c. eine von der Schweiz gestützt auf ein internationales Abkommen anerkannten Akkreditierungsstelle.[^10]
+- c. eine von der Schweiz gestützt auf ein internationales Abkommen anerkannten Akkreditierungsstelle.[^11]
 
-<sup>2</sup> Stellen, die Herausgeber von Identifikationsmitteln zertifizieren, müssen für die Auditierung und Zertifizierung von Produkten, Prozessen und Dienstleistungen akkreditiert sein durch eine Stelle nach Absatz 1 Buchstabe a, b oder c.[^11]
+<sup>2</sup> Stellen, die Herausgeber von Identifikationsmitteln zertifizieren, müssen für die Auditierung und Zertifizierung von Produkten, Prozessen und Dienstleistungen akkreditiert sein durch eine Stelle nach Absatz 1 Buchstabe a, b oder c.[^12]
 
 <sup>3</sup>
 
@@ -463,11 +463,11 @@ Gemeinschaften und Stammgemeinschaften tragen im Dienst zur Abfrage der Gesundhe
   zu Gesundheitseinrichtungen und Gruppen von Gesundheitsfachpersonen:
   - 1. die Bezeichnung und die Adresse,
   - 2. den OID,
-  - 3.[^12] …
+  - 3.[^13] …
 - b.
   zu Gesundheitsfachpersonen:
   - 1. die Personalien,
-  - 2.[^13] die GLN,
+  - 2.[^14] die GLN,
   - 3. die Bezeichnung und die Adresse der Gesundheitseinrichtungen oder der Gruppen von Gesundheitsfachpersonen, der sie angehört.
 
 <sup>2</sup> Das EDI kann weitere Daten bestimmen, die Gemeinschaften und Stammgemeinschaften im Dienst zur Abfrage der Gesundheitseinrichtungen und Gesundheitsfachpersonen eintragen müssen.
@@ -480,7 +480,7 @@ Der Dienst zur Abfrage der OID verwaltet die OID der Gemeinschaften und Stammgem
 
 <sup>1</sup> Das BAG erhebt von den Gemeinschaften und Stammgemeinschaften pauschal eine jährliche Gebühr von 40 000 Franken für die Bereitstellung der Abfragedienste.
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^14].
+<sup>2</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^15].
 
 # 8. Kapitel: Inkrafttreten
 
@@ -490,15 +490,16 @@ Diese Verordnung tritt am 15. April 2017 in Kraft.
 
 [^1]: SR 816.1
 [^2]: Fassung gemäss Anhang Ziff. II 32 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
-[^3]: Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung (SNV, www.snv.ch) gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
-[^4]: SR 143.1
-[^5]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^6]: SR 142.20
-[^7]: SR 943.03
-[^8]: GLN steht für Global Location Number
-[^9]: SR 946.512
-[^10]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 717).
+[^3]: Fassung gemäss Anhang 2 Ziff. II 106 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^4]: Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung (SNV, www.snv.ch) gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
+[^5]: SR 143.1
+[^6]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^7]: SR 142.20
+[^8]: SR 943.03
+[^9]: GLN steht für Global Location Number
+[^10]: SR 946.512
 [^11]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 717).
-[^12]: Aufgehoben durch Ziff. I der V vom 8. März 2019, mit Wirkung seit 1. April 2019 (AS 2019 937).
-[^13]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 717).
-[^14]: SR 172.041.1
+[^12]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 717).
+[^13]: Aufgehoben durch Ziff. I der V vom 8. März 2019, mit Wirkung seit 1. April 2019 (AS 2019 937).
+[^14]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 717).
+[^15]: SR 172.041.1
