@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/533"
 title: "Federal Act of 16 December 2005 on the Licensing and Oversight of Auditors (Auditor Oversight Act, AOA)"
 short: "AOA"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20200101/en/xml/fedlex-data-admin-ch-eli-cc-2007-533-20200101-en-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2007-533-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Federal Act<br>on the Licensing and Oversight <br>of Auditors
 
 (Auditor Oversight Act, AOA)
 
-of 16 December 2005 (status as at 1 January 2020)
+of 16 December 2005 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -246,20 +246,24 @@ The following persons and companies must provide the Oversight Authority with al
 
 <sup>2</sup> Furthermore, persons and companies in accordance with paragraph 1 letters a and b must notify the Oversight Authority immediately in writing of incidents relevant to the licence or the oversight.
 
+###### Art. 15b[^32] Processing of personal data and data relating to legal entities
+
+In order to fulfil its statutory duty, the Oversight Authority may process personal data and data relating to legal entities, including sensitive personal data as defined in the Data Protection Act of 25 September 2020[^33] and sensitive data relating to legal entities as defined in the Government and Administration Organisation Act of 21 March 1997[^34].
+
 ###### Art. 16 Inspection of audit firms under state oversight
 
-<sup>1</sup> The Oversight Authority shall subject audit firms under state oversight to a detailed inspection at least once every three years.[^32]
+<sup>1</sup> The Oversight Authority shall subject audit firms under state oversight to a detailed inspection at least once every three years.[^35]
 
-<sup>1bis</sup> ...[^33]
+<sup>1bis</sup> ...[^36]
 
-<sup>1</sup> <sup>ter</sup> In the event of suspected violations of legal duties, the Oversight Authority shall conduct a corresponding inspection independent of the inspection cycle in accordance with paragraph 1.[^34]
+<sup>1</sup> <sup>ter</sup> In the event of suspected violations of legal duties, the Oversight Authority shall conduct a corresponding inspection independent of the inspection cycle in accordance with paragraph 1.[^37]
 
 <sup>2</sup>
 
 It shall verify:
 
 - a. the accuracy of the details contained in the licensing documents;
-- b.[^35] compliance with legal duties, audit and quality control standards recognised by it, professional standards, codes of ethics and, if applicable, listing rules;
+- b.[^38] compliance with legal duties, audit and quality control standards recognised by it, professional standards, codes of ethics and, if applicable, listing rules;
 - c. the quality of the audit services provided by means of individual control samples;
 - d. compliance with and implementation of the instructions it has issued.
 
@@ -267,7 +271,7 @@ It shall verify:
 
 <sup>4</sup> If it identifies infringements of statutory duties, it shall issue a written reprimand to the audit firm under state oversight, provide instructions on how to rectify the situation and set the firm a maximum period of twelve months in which to do this. It may extend this period appropriately if there are compelling reasons for doing so.
 
-###### Art. 16a[^36] Standards for audits and quality control
+###### Art. 16a[^39] Standards for audits and quality control
 
 <sup>1</sup> Audit firms under state oversight must comply with standards for audits and quality control when providing auditing services in accordance with Article 2 letter a number 1.
 
@@ -275,13 +279,13 @@ It shall verify:
 
 ###### Art. 17 Withdrawal of licence
 
-<sup>1</sup> If a licensed auditor or audit firm no longer satisfies the licensing requirements under Articles 4−6 or 9*a*, the Oversight Authority may withdraw the licence for a limited or unlimited period. If it is possible for compliance with the licensing requirements to be restored, a warning must be given prior to such withdrawal. The Oversight Authority issues a written reprimand if the withdrawal of the licence is disproportionate.[^37]
+<sup>1</sup> If a licensed auditor or audit firm no longer satisfies the licensing requirements under Articles 4−6 or 9*a*, the Oversight Authority may withdraw the licence for a limited or unlimited period. If it is possible for compliance with the licensing requirements to be restored, a warning must be given prior to such withdrawal. The Oversight Authority issues a written reprimand if the withdrawal of the licence is disproportionate.[^40]
 
 <sup>2</sup> If an audit firm under state oversight no longer satisfies the licensing requirements or commits repeated or serious infringements of the statutory provisions, the Oversight Authority may withdraw its licence for a limited or unlimited period. A warning must be given prior to such withdrawal, unless the matter involves a serious infringement of the law.
 
 <sup>3</sup> The Oversight Authority shall inform the companies concerned and the stock exchange of the withdrawal of the licence.
 
-<sup>4</sup> During the limited withdrawal period, the concerned individual or audit firm remains subject to the information and notification duty in accordance with Article 15*a*.[^38]
+<sup>4</sup> During the limited withdrawal period, the concerned individual or audit firm remains subject to the information and notification duty in accordance with Article 15*a*.[^41]
 
 ###### Art. 18 Actions against individuals working for audit firms under state oversight
 
@@ -311,9 +315,9 @@ If an individual who is working for an audit firm under state oversight infringe
 
 # Section 6 Administrative and Legal Assistance
 
-###### Art. 22 Swiss regulatory bodies[^39]
+###### Art. 22 Swiss regulatory bodies[^42]
 
-<sup>1</sup> The Oversight Authority and other Swiss regulatory bodies must exchange any information and documents that may be required for the purpose of enforcing the relevant legislation.[^40] They shall coordinate their oversight activities to avoid any duplication.
+<sup>1</sup> The Oversight Authority and other Swiss regulatory bodies must exchange any information and documents that may be required for the purpose of enforcing the relevant legislation.[^43] They shall coordinate their oversight activities to avoid any duplication.
 
 <sup>2</sup> They shall inform each other about pending proceedings and decisions that may be important with regard to their respective oversight activities.
 
@@ -337,18 +341,18 @@ If an individual who is working for an audit firm under state oversight infringe
 
 The criminal prosecution authorities shall notify the Oversight Authority of all proceedings that are connected with an auditing service provided by an audit firm under state oversight; they shall pass on judgments and orders to dismiss cases to the Oversight Authority. Notification shall be provided, in particular, of proceedings relating to the following provisions:
 
-- a. Articles 146, 152, 153, 161, 166, 251, 253–255 and 321 of the Swiss Criminal Code[^41];
-- b. Article 47 of the Banking Act of 8 November 1934[^42];
-- c.[^43] Article 69 of the Financial Institutions Act of 15 June 2018[^44];
-- d.[^45] Article 147 of the Financial Market Infrastructure Act of 19 June 2015[^46].
+- a. Articles 146, 152, 153, 161, 166, 251, 253–255 and 321 of the Swiss Criminal Code[^44];
+- b. Article 47 of the Banking Act of 8 November 1934[^45];
+- c.[^46] Article 69 of the Financial Institutions Act of 15 June 2018[^47];
+- d.[^48] Article 147 of the Financial Market Infrastructure Act of 19 June 2015[^49].
 
 ###### Art. 25 Civil courts
 
-The cantonal civil courts and the Federal Supreme Court shall notify the Oversight Authority of all proceedings relating to auditors’ liability (Article 755 CO[^47]) that are connected with an auditing service provided by an audit firm under state oversight. They shall supply it with the judgments and other decisions that conclude such proceedings.
+The cantonal civil courts and the Federal Supreme Court shall notify the Oversight Authority of all proceedings relating to auditors’ liability (Article 755 CO[^50]) that are connected with an auditing service provided by an audit firm under state oversight. They shall supply it with the judgments and other decisions that conclude such proceedings.
 
-###### Art. 25a[^48] Self-regulatory organisations
+###### Art. 25a[^51] Self-regulatory organisations
 
-Self-regulatory organisations (SRO) under the Anti-Money Laundering Act of 10 October 1997[^49] shall notify the Oversight Authority of any incidents in connection with an audit company or a lead auditor and provide it with all the information and documents that the Oversight Authority requires to fulfil its tasks.
+Self-regulatory organisations (SRO) under the Anti-Money Laundering Act of 10 October 1997[^52] shall notify the Oversight Authority of any incidents in connection with an audit company or a lead auditor and provide it with all the information and documents that the Oversight Authority requires to fulfil its tasks.
 
 ###### Art. 26 Cooperation with foreign audit oversight authorities
 
@@ -359,7 +363,7 @@ Self-regulatory organisations (SRO) under the Anti-Money Laundering Act of 10 Oc
 It may transfer information and documents that are not publicly accessible to foreign audit oversight authorities, provided that these authorities:
 
 - a. only use the information supplied for the direct oversight of individuals and firms providing audit services;
-- b.[^50] are bound by official or professional secrecy, notwithstanding provisions on the public nature of proceedings and the notification of the general public about such proceedings;
+- b.[^53] are bound by official or professional secrecy, notwithstanding provisions on the public nature of proceedings and the notification of the general public about such proceedings;
 - c. pass on the information to authorities and bodies that perform oversight tasks in the public interest and are bound by official and professional secrecy only if this is done on the basis of authorisation conferred by a treaty or with the Oversight Authority’s prior consent.
 
 <sup>3</sup> The Oversight Authority shall refuse to give its consent if the information is to be passed on to criminal prosecution authorities or authorities and bodies with powers to impose sanctions under administrative law and, due to the nature of the offence, mutual legal assistance in criminal matters would be excluded. The Oversight Authority shall reach its decision in agreement with the Federal Office of Justice.
@@ -370,13 +374,13 @@ It may transfer information and documents that are not publicly accessible to fo
 
 <sup>1</sup> In order to enforce this Act, the Oversight Authority may ask foreign audit oversight authorities to perform oversight activities abroad. It may perform oversight activities abroad itself on the basis of authorisation conferred by a treaty or with the foreign audit oversight authority’s prior consent.
 
-<sup>2</sup> At the request of foreign audit oversight authorities, the Oversight Authority may perform oversight activities in Switzerland on behalf of these authorities, if the requesting state grants reciprocity. Article 26 paragraphs 2 and 3 apply by analogy.[^51]
+<sup>2</sup> At the request of foreign audit oversight authorities, the Oversight Authority may perform oversight activities in Switzerland on behalf of these authorities, if the requesting state grants reciprocity. Article 26 paragraphs 2 and 3 apply by analogy.[^54]
 
 <sup>3</sup> On the basis of authorisation conferred by a treaty or with the Oversight Authority’s prior consent, foreign audit oversight authorities may perform oversight activities in Switzerland themselves, if the requesting state grants reciprocity. Article 26 paragraphs 2 and 3 apply by analogy.
 
 <sup>4</sup> The Oversight Authority may accompany foreign audit oversight authorities during their oversight activities in Switzerland. The person or company concerned may request that it does so.
 
-<sup>4bis</sup> For oversight activities on behalf of foreign audit oversight authorities (paragraph 2) and accompanying foreign audit oversight authorities in their oversight activities in Switzerland (paragraph 4), the Oversight Authority has the same powers over the audit firms and audited companies concerned as they have over audit firms under state oversight and the companies audited by them.[^52]
+<sup>4bis</sup> For oversight activities on behalf of foreign audit oversight authorities (paragraph 2) and accompanying foreign audit oversight authorities in their oversight activities in Switzerland (paragraph 4), the Oversight Authority has the same powers over the audit firms and audited companies concerned as they have over audit firms under state oversight and the companies audited by them.[^55]
 
 <sup>5</sup> Within the context of paragraph 2 and 3, the Federal Council shall be authorised to regulate the cooperation with foreign audit oversight authorities in treaties.
 
@@ -386,23 +390,23 @@ It may transfer information and documents that are not publicly accessible to fo
 
 <sup>1</sup> Oversight in accordance with this Act shall be the responsibility of the Federal Audit Oversight Authority (the Oversight Authority).
 
-<sup>2</sup> The Oversight Authority is a public law institution with its own legal personality. It carries out its oversight independently (Article 38).[^53]
+<sup>2</sup> The Oversight Authority is a public law institution with its own legal personality. It carries out its oversight independently (Article 38).[^56]
 
 <sup>3</sup> It is independent with regard to its organisation and management and keeps its own accounts.
 
-<sup>4</sup> The Oversight Authority is managed in accordance with business management principles.[^54]
+<sup>4</sup> The Oversight Authority is managed in accordance with business management principles.[^57]
 
-<sup>5</sup> Within the scope of this Act, the Oversight Authority is entitled to file appeals with the Federal Supreme Court.[^55]
+<sup>5</sup> Within the scope of this Act, the Oversight Authority is entitled to file appeals with the Federal Supreme Court.[^58]
 
 ###### Art. 29 Governing Bodies
 
 The governing bodies of the Oversight Authority are:
 
 - a. the Board of Directors;
-- b.[^56] the Executive Board;
+- b.[^59] the Executive Board;
 - c. the Auditor.
 
-###### Art. 30[^57] Board of Directors
+###### Art. 30[^60] Board of Directors
 
 <sup>1</sup> The Board of Directors is the highest supervisory body comprising a maximum of five expert members independent of the audit profession.
 
@@ -414,9 +418,9 @@ The governing bodies of the Oversight Authority are:
 
 <sup>5</sup> The Federal Council may recall a member or several members of the Board of Directors for important reasons.
 
-<sup>6</sup> It determines the remuneration of the members of the Board of Directors. Article 6a paragraphs 1-4 of the Federal Personnel Act of 24 March 2000[^58] (FPA) applies to the fee paid to the members of the Board of Directors and the other contractual terms and conditions agreed with these persons.
+<sup>6</sup> It determines the remuneration of the members of the Board of Directors. Article 6a paragraphs 1-4 of the Federal Personnel Act of 24 March 2000[^61] (FPA) applies to the fee paid to the members of the Board of Directors and the other contractual terms and conditions agreed with these persons.
 
-###### Art. 30a<sup>[^59]</sup> Tasks of the Board of Directors
+###### Art. 30a<sup>[^62]</sup> Tasks of the Board of Directors
 
 The Board of Directors has the following tasks:
 
@@ -434,7 +438,7 @@ The Board of Directors has the following tasks:
 - 1. It approves the budget.
 - m. It drafts and approves an annual report for each fiscal year; it submits the revised annual report to the Federal Council for approval; simultaneously it requests discharge from the Federal Council and publishes the annual report following approval.
 
-###### Art. 31[^60] Executive Board
+###### Art. 31[^63] Executive Board
 
 <sup>1</sup> The Executive Board is the operative body headed by the Chief Executive.
 
@@ -451,7 +455,7 @@ In particular, it has the following tasks:
 - g. It participates in international organisations and bodies, addressing matters of audit oversight.
 - h. It fulfils all tasks not assigned to another body by this Act.
 
-###### Art. 32[^61] Auditor
+###### Art. 32[^64] Auditor
 
 <sup>1</sup> The Swiss Federal Audit Office is the external auditor.
 
@@ -461,16 +465,16 @@ In particular, it has the following tasks:
 
 <sup>1</sup> The Oversight Authority shall employ its staff in accordance with private law.
 
-<sup>2</sup> …[^62]
+<sup>2</sup> …[^65]
 
-<sup>3</sup> Article 6a paragraphs 1-4 FPA[^63] applies to the salary of the Chief Executive and of the members of the Executive Board and other personnel remunerated in comparable ways and to the other contractual provisions agreed with these persons.[^64]
+<sup>3</sup> Article 6a paragraphs 1-4 FPA[^66] applies to the salary of the Chief Executive and of the members of the Executive Board and other personnel remunerated in comparable ways and to the other contractual provisions agreed with these persons.[^67]
 
-###### Art. 33a[^65] Pensions Fund
+###### Art. 33a[^68] Pensions Fund
 
-- [tab] <sup>1</sup><sup></sup>The Executive Board and the other personnel are insured with PUBLICA in accordance with Articles 32*a*-32*m* FPA[^66].
+- [tab] <sup>1</sup><sup></sup>The Executive Board and the other personnel are insured with PUBLICA in accordance with Articles 32*a*-32*m* FPA[^69].
 - [tab] <sup>2</sup><sup></sup>The Oversight Authority is the employer in accordance with Article 32*b* paragraph 2 FPA.
 
-###### Art. 34[^67] Official secrecy
+###### Art. 34[^70] Official secrecy
 
 <sup>1</sup> The bodies of the Oversight Authority and its staff are bound by official secrecy.
 
@@ -478,11 +482,11 @@ In particular, it has the following tasks:
 
 <sup>3</sup> In hearings and court procedures, the employees and members of the Oversight Authority bodies may not without the authorisation of the Oversight Authority speak about impressions they have formed while fulfilling their tasks and which relate to their official tasks as parties, witnesses or technical experts.
 
-###### Art. 34a[^68] Reporting duties, reporting rights and protection
+###### Art. 34a[^71] Reporting duties, reporting rights and protection
 
 <sup>1</sup> Employees are required to report all felonies and misdemeanours that are prosecuted ex officio that are related to internal cases and which they observe during their official activities or which have been reported to them, to their superiors, the Board of Directors, the Swiss Federal Audit Office or to the law enforcement agency.
 
-<sup>2</sup> The duty to report does not apply to persons who are entitled to refuse to testify or to give evidence under Articles 113 paragraph 1, 168 and 169 of the Criminal Procedure Code[^69].
+<sup>2</sup> The duty to report does not apply to persons who are entitled to refuse to testify or to give evidence under Articles 113 paragraph 1, 168 and 169 of the Criminal Procedure Code[^72].
 
 <sup>3</sup> Employees are entitled to report to their superiors, the Board of Directors or the Swiss Federal Audit Office other irregularities which they observe during their internal official activity or which have been reported to them.
 
@@ -490,7 +494,7 @@ In particular, it has the following tasks:
 
 <sup>5</sup> The duty to report in relation to external circumstances is based on Article 24 paragraph 3.
 
-###### Art. 34b[^70] Annual report
+###### Art. 34b[^73] Annual report
 
 <sup>1</sup> The annual report includes the activity report (Article 19 paragraph 1), the annual financial statements and the audit report.
 
@@ -500,7 +504,7 @@ In particular, it has the following tasks:
 
 <sup>1</sup> The budget and annual financial statements of the Oversight Authority shall be managed independently of the budget and accounts of the Confederation.
 
-<sup>2</sup> For accounting, the provisions on commercial bookkeeping and accounting of the CO[^71] apply by analogy.[^72]
+<sup>2</sup> For accounting, the provisions on commercial bookkeeping and accounting of the CO[^74] apply by analogy.[^75]
 
 <sup>3</sup> The Oversight Authority shall create the reserves it requires to perform its oversight activities. These shall not exceed the amount of one year’s budget.
 
@@ -510,9 +514,9 @@ In particular, it has the following tasks:
 
 <sup>2</sup> The Confederation shall grant the Oversight Authority loans at market interest rates for the purposes of its establishment and to ensure its solvency.
 
-###### Art. 36a[^73] Responsibility
+###### Art. 36a[^76] Responsibility
 
-<sup>1</sup> The Oversight Authority, its bodies, its personnel and third parties engaged by the Oversight Authority are responsible under the Government Liability Act of 14 March 1958[^74] with the reservation of paragraph 2.
+<sup>1</sup> The Oversight Authority, its bodies, its personnel and third parties engaged by the Oversight Authority are responsible under the Government Liability Act of 14 March 1958[^77] with the reservation of paragraph 2.
 
 <sup>2</sup>
 
@@ -521,13 +525,13 @@ The Oversight Authority is liable only if:
 - a. it has violated essential official duties; and
 - b. the loss or damage is not attributable to the breach of duty by an auditor, an audit expert or an audit firm.
 
-<sup>2bis</sup> The mandated audit company in accordance with Article 24 paragraph 1 letter a of the FINMASA[^75] is responsible under the provisions of the Stock Company Law (Articles 752-760 CO[^76]).[^77]
+<sup>2bis</sup> The mandated audit company in accordance with Article 24 paragraph 1 letter a of the FINMASA[^78] is responsible under the provisions of the Stock Company Law (Articles 752-760 CO[^79]).[^80]
 
 ###### Art. 37 Tax exemption
 
 The Oversight Authority is exempt from any taxation by the Confederation, cantons or communes.
 
-###### Art. 38[^78] Professional independence and oversight
+###### Art. 38[^81] Professional independence and oversight
 
 <sup>1</sup> The Oversight Authority fulfils its tasks professionally independently.
 
@@ -553,8 +557,8 @@ It is subject to the administrative supervision of the Federal Council. The latt
 
 Any person who contravenes:
 
-- a. the principles of independence in accordance with Articles 11 and 728 of the CO[^79];
-- b.[^80] the duties to notify in accordance with Article 15*a* paragraph 2;
+- a. the principles of independence in accordance with Articles 11 and 728 of the CO[^82];
+- b.[^83] the duties to notify in accordance with Article 15*a* paragraph 2;
 - c. the duty to inform in accordance with Article 15 paragraph 3;
 - d. an implementing provision of this Act, the contravention of which is declared by the Federal Council to be an offence;
 - e. a decision or measure of the Oversight Authority that has been issued with a reference to the penalties set out in this Article,
@@ -563,27 +567,27 @@ shall be liable to a fine not exceeding 100 000 francs.
 
 <sup>2</sup> If the offence is committed through negligence, the fine shall not exceed 50 000 francs.
 
-<sup>3</sup> The Oversight Authority shall prosecute and judge such contraventions in accordance with the provisions of the Federal Act of 22 March 1974[^81] on Administrative Criminal Law.
+<sup>3</sup> The Oversight Authority shall prosecute and judge such contraventions in accordance with the provisions of the Federal Act of 22 March 1974[^84] on Administrative Criminal Law.
 
 <sup>4</sup> The right to prosecute contraventions is limited to seven years.
 
-###### Art. 39a[^82] Contraventions in business operations
+###### Art. 39a[^85] Contraventions in business operations
 
 The identification of the specific offenders in accordance with Article 39 may be dispensed with and the business establishment may be ordered to pay the fine if:
 
-- a. the identification of the offenders under Article 6 of the Federal Act of 22 March 1974[^83] on Administrative Criminal Law requires investigation measures which would be disproportionate to the penalty that may be imposed; and
+- a. the identification of the offenders under Article 6 of the Federal Act of 22 March 1974[^86] on Administrative Criminal Law requires investigation measures which would be disproportionate to the penalty that may be imposed; and
 - b. a fine of no more than 20 000 francs comes into consideration for the contraventions of the provisions of this Act.
 
 ###### Art. 40 Misdemeanours
 
 <sup>1</sup>
 
-Any person who commits any of the following offences shall be liable to a custodial sentence not exceeding three years or a monetary penalty:[^84]
+Any person who commits any of the following offences shall be liable to a custodial sentence not exceeding three years or a monetary penalty:[^87]
 
 - a. providing an auditing service without the necessary licence or despite being prohibited from practising his or her profession;
-- [tab] a<sup>bis</sup>.[^85] providing false information in the audit report or in the audit report or audit confirmation about essential facts or withholds essential facts;
-- b.[^86] failing to grant the Oversight Authority access to his or her business premises (Article 13 paragraph 2), fails to provide it with the requested information or fails to submit the requested documents (Art. 15*a* para. 1) or provides it with false or incomplete information;
-- c. failing to comply with the duties to document and retain records as an audit firm under state oversight (Art. 730*c* CO[^87]);
+- [tab] a<sup>bis</sup>.[^88] providing false information in the audit report or in the audit report or audit confirmation about essential facts or withholds essential facts;
+- b.[^89] failing to grant the Oversight Authority access to his or her business premises (Article 13 paragraph 2), fails to provide it with the requested information or fails to submit the requested documents (Art. 15*a* para. 1) or provides it with false or incomplete information;
+- c. failing to comply with the duties to document and retain records as an audit firm under state oversight (Art. 730*c* CO[^90]);
 - d. as a third party engaged by the Oversight Authority (Article 20), disclosing a secret, during or after completion of the activity, that was entrusted to it in this capacity or that came to its attention in this capacity (the federal and cantonal provisions on the duty to testify and the duty to inform an authority shall continue to apply).
 
 <sup>2</sup> If the offence is committed through negligence, the fine shall not exceed 100 000 francs.
@@ -608,19 +612,19 @@ The amendment of current legislation is regulated in the Annex.
 
 <sup>3</sup> Individuals and audit firms that submit an application to be licensed as an auditor, audit expert or audit firm under state oversight to the Oversight Authority within four months following the commencement of this Act may provide audit services in the sense of Article 2 letter a until the decision on the licence is taken. The Oversight Authority shall confirm timely receipt of the application to the applicant in writing. It shall notify the stock exchange of applications that are submitted for licensing as an audit firm under state oversight.
 
-<sup>4</sup> Professional experience that has been acquired up to two years following the commencement of this Act under the oversight of persons who satisfy the requirements in accordance with the Ordinance of 15 June 1992[^88] on the professional requirements for specially qualified auditors shall be regarded as professional experience in the sense of Article 4.
+<sup>4</sup> Professional experience that has been acquired up to two years following the commencement of this Act under the oversight of persons who satisfy the requirements in accordance with the Ordinance of 15 June 1992[^91] on the professional requirements for specially qualified auditors shall be regarded as professional experience in the sense of Article 4.
 
 <sup>5</sup> Professional experience that has been acquired up to two years following the commencement of this Act under the oversight of persons who satisfy the requirements relating to education in accordance with Article 4 paragraph 2 shall be regarded as professional experience in the sense of Article 5.
 
 <sup>6</sup> In cases of hardship, the Oversight Authority may also recognise professional experience that does not meet the statutory requirements, provided that it can be demonstrated, on the basis of many years of practical experience, that audit services are provided faultlessly.
 
-###### Art. 43a[^89] Transitional provisions to the amendment of 20 June 2014
+###### Art. 43a[^92] Transitional provisions to the amendment of 20 June 2014
 
 <sup>1</sup> Auditing services the conduct of which requires a licence from the Oversight Authority under the new law may be performed up to one year after the commencement of the amendment of 20 June 2014 with the FINMA licence under former law.
 
-<sup>2</sup> The Oversight Authority takes over all proceedings from FINMA which were initiated against audit companies performing audits under the financial market acts (Article 1 paragraph 1 FINMASA[^90]) as well as against lead auditors of such audits and which by the enactment of the amendment of 20 June 2014 have not yet been legally decided.
+<sup>2</sup> The Oversight Authority takes over all proceedings from FINMA which were initiated against audit companies performing audits under the financial market acts (Article 1 paragraph 1 FINMASA[^93]) as well as against lead auditors of such audits and which by the enactment of the amendment of 20 June 2014 have not yet been legally decided.
 
-###### Art. 43b[^91] Transitional provisions to the amendment of 30 September 2016
+###### Art. 43b[^94] Transitional provisions to the amendment of 30 September 2016
 
 The following applies to audit firms that provide audit services to the companies described in Article 8 paragraph 1 letter b and that have bonds listed on a Swiss stock exchange on the date on which the amendment of 30 September 2016 comes into force:
 
@@ -630,7 +634,7 @@ b. Any audit firm exempted from the licensing obligation must register with the 
 
 ###### Art. 44 Transitional provision on rights of appeal
 
-Until the Administrative Court Act of 17 June 2005[^92] comes into force, rights of appeal shall be regulated as follows, supplementing the general provisions on the administration of federal justice: the Appeals Commission of the Federal Department of Economic Affairs shall decide on appeals against decisions of the Oversight Authority.
+Until the Administrative Court Act of 17 June 2005[^95] comes into force, rights of appeal shall be regulated as follows, supplementing the general provisions on the administration of federal justice: the Appeals Commission of the Federal Department of Economic Affairs shall decide on appeals against decisions of the Oversight Authority.
 
 ###### Art. 45 Referendum and commencement
 
@@ -638,7 +642,7 @@ Until the Administrative Court Act of 17 June 2005[^92] comes into force, rights
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date:[^93] 1 September 2007<br>Articles 28, 29, 30 paragraphs 1, 2, 3 letter a–c and e and 4, 31, 32, 33 paragraphs 1 and 3, 34, 35 paragraphs 1 and 2, 36, 37 and 38 paragraph 1: 1 November 2006<br>Article 8 paragraph 1 letter a and 2: 1 October 2015[^94]<br>Article 8 paragraph 1 letter b and 3: 1 October 2017[^95]<br>Article 8 paragraph 1 letters c and d: irrelevant and do not come into force[^96]
+Commencement date:[^96] 1 September 2007<br>Articles 28, 29, 30 paragraphs 1, 2, 3 letter a–c and e and 4, 31, 32, 33 paragraphs 1 and 3, 34, 35 paragraphs 1 and 2, 36, 37 and 38 paragraph 1: 1 November 2006<br>Article 8 paragraph 1 letter a and 2: 1 October 2015[^97]<br>Article 8 paragraph 1 letter b and 3: 1 October 2017[^98]<br>Article 8 paragraph 1 letters c and d: irrelevant and do not come into force[^99]
 
 Annex
 
@@ -648,7 +652,7 @@ Annex
 
 The federal acts listed below are amended as follows:
 
-... [^97]
+... [^100]
 
 [^1]: SR 101
 [^2]: BBl 2004 3969
@@ -681,69 +685,72 @@ The federal acts listed below are amended as follows:
 [^29]: SR 956.1
 [^30]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 [^31]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^32]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^33]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857). Repealed by Annex No II 3 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^34]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857). Amended by Annex No II 3 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^32]: Inserted by Annex 1 No II 21 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^33]: SR 235.1
+[^34]: SR 172.010
 [^35]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^36]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^37]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^38]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^39]: Amended by Annex No 1 of the Health Insurance Oversight Act of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^40]: Amended by Annex No 1 of the Health Insurance Oversight Act of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 5137; BBl 2012 1941).
-[^41]: SR 311.0
-[^42]: SR 952.0
-[^43]: Amended by Annex No II 3 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^44]: SR 954.1
-[^45]: Inserted by Annex No 2 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
-[^46]: SR 958.1
-[^47]: SR 220
-[^48]: Inserted by Annex No II 3 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^49]: SR 955.0
-[^50]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^51]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^52]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^36]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857). Repealed by Annex No II 3 of the Financial Institutions Act of 15 June 2018, with effect from 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^37]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857). Amended by Annex No II 3 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^38]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
+[^39]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^40]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
+[^41]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^42]: Amended by Annex No 1 of the Health Insurance Oversight Act of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^43]: Amended by Annex No 1 of the Health Insurance Oversight Act of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 5137; BBl 2012 1941).
+[^44]: SR 311.0
+[^45]: SR 952.0
+[^46]: Amended by Annex No II 3 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^47]: SR 954.1
+[^48]: Inserted by Annex No 2 of the Financial Market Infrastructure Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5339; BBl 2014 7483).
+[^49]: SR 958.1
+[^50]: SR 220
+[^51]: Inserted by Annex No II 3 of the Financial Institutions Act of 15 June 2018, in force since 1 Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^52]: SR 955.0
 [^53]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^54]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^54]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
 [^55]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 [^56]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^57]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^58]: SR 172.220.1
-[^59]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^57]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^58]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^59]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
 [^60]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^61]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^62]: Repealed by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^63]: SR 172.220.1
+[^61]: SR 172.220.1
+[^62]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^63]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
 [^64]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^65]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^65]: Repealed by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), with effect from 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 [^66]: SR 172.220.1
 [^67]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
 [^68]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^69]: SR 312.0
-[^70]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^71]: SR 220
-[^72]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^73]: Inserted by Annex No 3 of the Federal Act of 23 Dec. 2011 (Accounting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^74]: SR 170.32
-[^75]: SR 956.1
-[^76]: SR 220
-[^77]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^78]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
+[^69]: SR 172.220.1
+[^70]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
+[^71]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^72]: SR 312.0
+[^73]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^74]: SR 220
+[^75]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
+[^76]: Inserted by Annex No 3 of the Federal Act of 23 Dec. 2011 (Accounting Law), in force since 1 Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^77]: SR 170.32
+[^78]: SR 956.1
 [^79]: SR 220
-[^80]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^81]: SR 313.0
-[^82]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^83]: SR 313.0
-[^84]: Amended by Art. 333 of the Swiss Criminal Code in the wording of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^80]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^81]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
+[^82]: SR 220
+[^83]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
+[^84]: SR 313.0
 [^85]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^86]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
-[^87]: SR 220
-[^88]: [AS 1992 1210]
-[^89]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^90]: SR 956.1
-[^91]: Inserted by No I of the FA of 30 Sept. 2016 (Extra-territorial Scope of Audit Oversight), in force since 1 Oct. 2017 (AS 2017 4859; BBl 2015 5717).
-[^92]: SR 173.32,in force since 1 Jan. 2007.
-[^93]: O of 22 Aug 2007 (AS 2007 3969).
-[^94]: O of 1 July 2015 (AS 2015 2437).
-[^95]: FA of 30 Sept. 2016 (AS 2017 4859; BBl 2015 5717).
-[^96]: FA of 30 Sept. 2016 (AS 2017 4859; BBl 2015 5717).
-[^97]: The amendments may be consulted under AS 2007 3971.
+[^86]: SR 313.0
+[^87]: Amended by Art. 333 of the Swiss Criminal Code in the wording of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^88]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^89]: Amended by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073, BBl 2013 6857).
+[^90]: SR 220
+[^91]: [AS 1992 1210]
+[^92]: Inserted by No I of the FA of 20 June 2014 (Bundling of Audit Oversight), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^93]: SR 956.1
+[^94]: Inserted by No I of the FA of 30 Sept. 2016 (Extra-territorial Scope of Audit Oversight), in force since 1 Oct. 2017 (AS 2017 4859; BBl 2015 5717).
+[^95]: SR 173.32,in force since 1 Jan. 2007.
+[^96]: O of 22 Aug 2007 (AS 2007 3969).
+[^97]: O of 1 July 2015 (AS 2015 2437).
+[^98]: FA of 30 Sept. 2016 (AS 2017 4859; BBl 2015 5717).
+[^99]: FA of 30 Sept. 2016 (AS 2017 4859; BBl 2015 5717).
+[^100]: The amendments may be consulted under AS 2007 3971.
