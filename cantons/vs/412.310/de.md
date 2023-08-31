@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "412.310"
 title: "Verordnung betreffend die Organisation und die Direktionen der kantonalen Berufsfachschulen der Sekundarstufe II"
 lang: "de"
-version: "2012-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/412.310/versions/1255/show_as_json"
+version: "2023-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.310/versions/3338/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18848"
 format: "lexwork"
 ---
 
 412.310
 
-Verordnung<br>betreffend die Organisation und die Direktionen der kantonalen Berufsfachschulen der Sekundarstufe II
+Verordnung<br>betreffend die Organisation und die Direktionen der kantonalen Berufsfachschulen der Sekundarstufe II \*
 
-vom 10.01.2013 (Stand 01.09.2012)
+(VODKBS)
+
+vom 10.01.2013 (Stand 01.09.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -49,8 +51,8 @@ verordnet:
 
 - a) das Gremium der Direktion bestehend aus:
   -  dem Direktor,
-  -  den Abteilungsleitern,
-  -  Verwaltungsverantwortlichen, je nach Grösse und Struktur der Schule;
+  -  den Abteilungsleitern.
+  -  …
 - b) das Lehrpersonal:
   -  die Verantwortlichen/Koordinatoren der Bildungsgänge, Berufe, Abteilungen oder Bereiche,
   -  die Klassenlehrer,
@@ -94,7 +96,7 @@ verordnet:
 
 <sup>1</sup> Der Abteilungsleiter wird vom Staatsrat auf Antrag des Departements und nach Vormeinung des Direktors ernannt.
 
-<sup>2</sup> Er wendet 80 Prozent seiner Zeit für die Abteilung auf, die restlichen 20 Prozent sind für den Unterricht reserviert.
+<sup>2</sup> Er übt seine Tätigkeit als Abteilungsleiter in der Regel in Vollzeit aus. \*
 
 <sup>3</sup> Er muss eine besondere Ausbildung für seine Funktion, die vom Departement anerkannt wird, absolvieren.
 
@@ -107,11 +109,7 @@ verordnet:
 - c) die Führung der Lernenden und der Schüler;
 - d) die vertikalen und transversalen Führungsaufgaben, die ihm vom Direktor übertragen werden.
 
-###### Art. 9 Der Verantwortliche der Verwaltung
-
-<sup>1</sup> Die Schaffung und der Status des Verantwortlichen der Verwaltung werden im Gesetz über das Personal des Staates Wallis und den dazugehörigen Bestimmungen geregelt. Seine Aufgaben werden in einem Pflichtenheft festgehalten.
-
-<sup>2</sup> Der Direktor ist zuständig, ihm Aufgaben zu übertragen, die nicht ausdrücklich im Pflichtenheft erwähnt werden, aber die in Zusammenhang mit dem Schulbetrieb stehen.
+###### Art. 9 \* …
 
 ###### Art. 10 Das Direktionskollegium
 
@@ -200,9 +198,19 @@ CSW BO/Abl. 3/2013
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 10.01.2013 | 01.09.2012 | Erlass | Erstfassung | BO/Abl. 3/2013 |
+| 03.07.2024 | 01.09.2023 | Erlasstitel | geändert | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 3 Abs. 1, a), 2. | geändert | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 3 Abs. 1, a), 3. | aufgehoben | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 7 Abs. 2 | geändert | RO/AGS 2024-080 |
+| 03.07.2024 | 01.09.2023 | Art. 9 | aufgehoben | RO/AGS 2024-080 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 10.01.2013 | 01.09.2012 | Erstfassung | BO/Abl. 3/2013 |
+| Erlasstitel | 03.07.2024 | 01.09.2023 | geändert | RO/AGS 2024-080 |
+| Art. 3 Abs. 1, a), 2. | 03.07.2024 | 01.09.2023 | geändert | RO/AGS 2024-080 |
+| Art. 3 Abs. 1, a), 3. | 03.07.2024 | 01.09.2023 | aufgehoben | RO/AGS 2024-080 |
+| Art. 7 Abs. 2 | 03.07.2024 | 01.09.2023 | geändert | RO/AGS 2024-080 |
+| Art. 9 | 03.07.2024 | 01.09.2023 | aufgehoben | RO/AGS 2024-080 |
