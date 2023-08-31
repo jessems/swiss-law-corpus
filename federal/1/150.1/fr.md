@@ -4,8 +4,8 @@ sr: "150.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/663"
 title: "Loi fédérale du 20 mars 2009 sur la Commission de prévention de la torture"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/663/20100101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-663-20100101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/663/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2009-663-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Loi fédérale<br>sur la Commission de prévention de la torture
 
-du 20 mars 2009 (Etat le 1<sup>er</sup> janvier 2010)
+du 20 mars 2009 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -98,13 +98,13 @@ La commission a accès aux renseignements dont elle a besoin pour accomplir ses 
 
 ###### Art. 10 Protection des données
 
-<sup>1</sup> La commission est autorisée à traiter des données sensibles et d’autres données personnelles conformément à la loi fédérale du 19 juin 1992 sur la protection des données[^5] à condition que l’accomplissement de ses tâches l’exige et que ces données portent sur la situation de personnes privées de liberté ou s’y rapportent.
+<sup>1</sup> La commission est autorisée à traiter des données sensibles et d’autres données personnelles conformément à la loi fédérale du 25 septembre 2020 sur la protection des données[^5] à condition que l’accomplissement de ses tâches l’exige et que ces données portent sur la situation de personnes privées de liberté ou s’y rapportent.[^6]
 
 <sup>2</sup> Aucune donnée personnelle ne peut être communiquée sans que la personne concernée y ait consenti expressément.
 
 ###### Art. 11 Secret de fonction et secret professionnel
 
-<sup>1</sup> Les membres de la commission et les personnes aux services desquelles la commission recourt sont tenus au secret de fonction en vertu de l’art. 320 du code pénal[^6].
+<sup>1</sup> Les membres de la commission et les personnes aux services desquelles la commission recourt sont tenus au secret de fonction en vertu de l’art. 320 du code pénal[^7].
 
 <sup>2</sup> La commission peut délier ses membres et les personnes aux services desquelles elle recourt du secret de fonction ou, le cas échéant, du secret professionnel, en vertu de l’art. 321 du code pénal, s’agissant de secrets qui leur ont été confiés en leur qualité de membre de la commission ou qu’ils ont recueillis en cette qualité. En cas d’urgence, le président de la commission décide.
 
@@ -120,12 +120,13 @@ La commission a accès aux renseignements dont elle a besoin pour accomplir ses 
 
 Le Conseil fédéral désigne le premier président de la commission.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010[^7]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010[^8]
 
 [^1]: RS 101
 [^2]: RS 0.105.1
 [^3]: FF 2007 261
 [^4]: RS 0.105
 [^5]: RS 235.1
-[^6]: RS 311.0
-[^7]: ACF du 21 oct. 2009 (RO 2009 5443 5444; FF 2007 261)
+[^6]: Nouvelle teneur selon l’annexe 1 ch. II 8 de la LF du 25 sept. 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^7]: RS 311.0
+[^8]: ACF du 21 oct. 2009 (RO 2009 5443)
