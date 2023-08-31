@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.121.2"
 title: "Arrêté fixant la liste des hôpitaux admis à pratiquer à charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-maladie (LAMal))"
 lang: "fr"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/226258/fr"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/232286/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11780"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ l'assurance obligatoire des soins (loi fédérale sur
 l'assurance-maladie (LAMal))
 
 Etat au
-1er octobre 2021
+1er septembre 2023
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -160,18 +160,13 @@ FO 2011 N° 51 et FO 2012 N° 2
 
 821.121.2
 
-Paquet de base
-Paquet de base programmé
+
 
-BP
 BPE
 
-Paquet de base
 Paquet de base programmé
 
-
-
-Dermatologie
+
 
 DER1
 DER1.1
@@ -186,27 +181,22 @@ Affections cutanées graves
 Traitement des plaies
 Oto-rhino-laryngologie (chirurgie ORL)
 Chirurgie cervico-faciale
-Interventions ORL complexes (chirurgie tumorale
-interdisciplinaire)
-Chirurgie élargie du nez et des sinus
-Chirurgie élargie du nez et des sinus avec ouverture de la duremère (chirurgie interdisciplinaire de la base du crâne)
-Chirurgie de l'oreille moyenne (tympanoplasie, chirurgie
-mastoïdienne, ossiculoplastie y c. chirurgie stapédienne)
-Chirurgie élargie de l'oreille interne et/ou ouverture de la duremère
 
-
+
 
-Oto-rhino-laryngologie
+
+1
+1
 
 HNO1.1.1
+
+Interventions ORL complexes (chirurgie tumorale interdisciplinaire)
+
+1
+
 HNO1.2
-HNO1.2.1
-HNO1.3
-HNO1.3.1
 
-Neurochirurgie
-
-11)
+1
 
 HNO1.3.2
 HNO2
@@ -216,6 +206,13 @@ NCH1.1
 NCH2
 NCH3
 
+Chirurgie élargie du nez et des sinus
+Chirurgie élargie du nez et des sinus avec ouverture de la dure-mère
+(chirurgie interdisciplinaire de la base du crâne)
+Chirurgie de l'oreille moyenne (tympanoplasie, chirurgie
+mastoïdienne, ossiculoplastie y c. chirurgie stapédienne)
+Chirurgie élargie de l'oreille avec oreille interne et/ou ouverture de la
+dure-mère
 Implants cochléaires (CIMHS)
 Chirurgie de la thyroïde et des parathyroïdes
 Chirurgie maxillaire
@@ -224,21 +221,54 @@ Neurochirurgie spécialisée
 Neurochirurgie spinale
 Neurochirurgie périphérique
 
+NEU1
+
+Neurologie
+
+
+
+HNO1.2.1
+HNO1.3
+HNO1.3.1
+
+Neurochirurgie
+
+Neurologie
+11)
+
+Teneur selon A du 30 août 2023 (FO 2023 N° 352) avec effet au 1er septembre 2023
+
+4
+
+ 
+
 INSEL
+
+Paquet de base
 
 HUG
 
+BP
+
 CHUV
+
+Oto-rhino-laryngologie
 
 Désignations
 
 TILIA
 
+Paquet de base
+Paquet de base
+programmé
+Dermatologie
+
 Sigle
 
 HJU
 
-Domaine de prestations
+Domaine de
+prestations
 
 SMNH
 
@@ -246,57 +276,66 @@ Groupes de prestations
 
 RHNe
 
-Annexe 1
-Liste hospitalière pour les soins somatiques aigus, valable dès le 1er janvier 201611)
+Annexe 111)
 
- 
+
 
-
+
 
- 
-  
-  
-
+
 
-1
-1
+
 
-1
+
+
 
-1
-1
-  
-1
-  
-1
-1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+
+1
+
+1
+1
 
 *
 
-  
-  
-
-
-
- 
-
-Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat et A du 14 septembre 2022 (FO 2022 N° 37) avec effet rétroactif au 17 septembre 2021, date de la
-décision du Tribunal administratif fédéral
-
-4
-
 821.121.2
-NEU1
-
-Neurologie
-
-
-
 NEU2
 
 Tumeur maligne secondaire du système nerveux
-
-*
 
 NEU2.1
 NEU3
@@ -320,17 +359,77 @@ Chirurgie spécialisée du segment antérieur
 
 AUG1.4
 AUG1.5
+Endocrinologie
+
+*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+1
+1
+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+- -
+ 
+- -
+- -
 
 Cataracte
 Affections du corps vitré/de la cornée
 
-Endocrinologie
+
+
+
+1
+1
+
+
+
+
+
+
+
+
+
+
+-
+-
+
+-
+-
 
 END1
 
 Endocrinologie
 
-
+
 
 Gastroentérologie
 
@@ -340,8 +439,8 @@ GAE1.1
 Gastroentérologie
 Gastroentérologie spécialisée
 
-
-
+
+
 
 Chirurgie viscérale
 
@@ -354,34 +453,54 @@ VIS1.4.1
 VIS1.5
 HAE1
 
-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 HAE2
 
 Chirurgie viscérale
 Interventions majeures sur le pancréas (CIMHS)
 Interventions majeures sur le foie (CIMHS)
-Chirurgie de l'œsophage (CIMHS)
+Chirurgie de l’œsophage (CIMHS)
 Chirurgie bariatrique
 Chirurgie bariatrique spécialisée (CIMHS)
 Interventions sur le bas rectum (CIMHS)
 Lymphomes agressifs et leucémies aiguës
-Lymphomes très agressifs et leucémies aiguës avec
-chimiothéraphie curative
+Lymphomes très agressifs et leucémies aiguës avec chimiothéraphie
+curative
 Lymphomes indolents et leucémies chroniques
 
 HAE3
 
 Affections myéloprolifératives et syndromes myélodysplasiques
 
-
+
 
 HAE4
 
-Transplantation autologue de cellules souches
-hématopoïétiques
+Transplantation autologue de cellules souches hématopoïétiques
 
-Neurologie
+HAE5
+
+Transplantation allogénique de cellules souches hématopoïétiques
+(CIMHS)
 
 Ophthalmologie
 
@@ -389,126 +508,100 @@ Hématologie
 
 HAE1.1
 
-
-
-
-
-
-
-  
-
-
 
 
-
+
 
-1
-1
-1
-1
+
 
- 
--
+
 
-1
-1
-
--
-
--
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
+
 
 5
 
 821.121.2
+Vaisseaux
 
 GEF1
 
-Transplantation allogénique de cellules souches
-hématopoïétiques (CIMHS)
 Chirurgie vasculaire périphérique (artérielle)
 
-
+
 
 ANG1
 
 Interventions sur les vaisseaux périphériques (artérielles)
 
-
+
 
 GEF2
+
+Chirurgie des vaisseaux intra-abdominaux
+
+
+
 ANG2
 GEF3
 ANG3
 
-Chirurgie des vaisseaux intra-abdominaux
 Interventions sur les vaisseaux intra-abdominaux
 Chirurgie carotidienne
 Interventions sur la carotide et les vaisseaux extracrâniens
 Chirurgie vasculaire des vaisseaux intracrâniens (interventions
 électives, excl. AVC)
-Interventions sur les vaisseaux intracrâniens (interventions
-électives, excl. AVC)
+Interventions sur les vaisseaux intracrâniens (interventions électives,
+excl. AVC)
+Radiologie interventionnelle (ou seulement diagnostique pour les
+vaisseaux)
 
-
-
-
+
+
 
+GEF4
+ANG4
 RAD1
+Cœur
 
-Radiologie interventionnelle (ou seulement diagnostique pour
-les vaisseaux)
+
 
-
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 HER1
 
 Chirurgie cardiaque simple
 
- 
+
 
-
+
+
+
 
 HER1.1
 
 Chirurgie cardiaque et chirurgie vasculaire avec machine cœurpoumons (sans chirurgie coronarienne)
 
- 
-
-
+
 
 
-
-
-
-
 
-
-
-
-
-
-
-HAE5
-Vaisseaux
-
-GEF4
-ANG4
-
-Cœur
+
 
 HER1.1.1
 HER1.1.2
@@ -519,16 +612,6 @@ KAR1
 KAR1.1
 KAR1.1.1
 KAR1.2
-KAR1.3
-Néphrologie
-
-NEP1
-
-Urologie
-
-URO1
-
-6
 
 Chirurgie coronarienne (PAC)
 Chirurgie cardiaque congénitale complexe
@@ -539,74 +622,114 @@ Cardiologie (y c. stimulateur cardiaque)
 Cardiologie interventionnelle (interventions coronariennes)
 Cardiologie interventionnelle (interventions spéciales)
 Electrophysiologie (ablations)
-Défibrillateur implantable (ICD) / Pacemaker biventriculaire
-(CRT)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+KAR1.3
+
+Défibrillateur implantable (ICD) / Pacemaker biventriculaire (CRT)
+
+
+
+Néphrologie
+
+NEP1
+
 Néphrologie (défaillance rénale aiguë et insuffisance rénale
 chronique terminale)
-Urologie sans titre de formation approfondie ‘Urologie
-opératoire'
 
-  
-  
-
+* 
 
-
-
+
 
-
-* 
-1 1
+
 
-
+
 
-
-
-
-
+
 
-
+
 
- 
-
- 
-
-  
+Urologie
 
-821.121.2
+URO1
+
+Urologie sans titre de formation approfondie ‘Urologie opératoire'
+
+1 *1
+
+
+
+
+
+
+
+
+
+
+
 URO1.1
 
-Urologie avec titre de formation approfondie ‘Urologie
-opératoire'
+Urologie avec titre de formation approfondie ‘Urologie opératoire'
 
-1 1
+1 *1
+
+
+
+
+
+
+
+
+
+
 
 URO1.1.1
 
 Prostatectomie radicale
 
-1
+1
 
+6
+
+
+
+
+821.121.2
 URO1.1.2
-
-*1
 
 URO1.1.4
 URO1.1.5
-
-Cystectomie radicale
-Chirurgie complexe des reins (néphrectomie pour tumeur et
-résection partielle du rein)
-Surrénalectomie isolée
-Plastie reconstructive de la jonction pyélo-urétérale
-
 URO1.1.6
 URO1.1.7
 URO1.1.8
-
-Plastie reconstructive de l’urètre
-Implantation d’un sphincter urinaire artificiel
-Néphrostomie percutanée avec fragmentation de calculs
-
 PNE1
 PNE1.1
 PNE1.2
@@ -615,23 +738,17 @@ Pneumologie
 Pneumologie avec assistance ventilatoire spéciale
 Evaluation avant ou status après transplantation
 
-1
-1
-1
-
-
-
 PNE1.3
 PNE2
 
 Mucoviscidose
 Polysomnographie
 
-
+
 
 THO1
 
-
+
 
 THO1.2
 TPL1
@@ -643,9 +760,9 @@ TPL6
 TPL7
 
 Chirurgie thoracique
-Néoplasmes malins du système respiratoire (résection curative
-par lobectomie / pneumonectomie)
-Chirurgie du médiastin
+Néoplasmes malins du système respiratoire (résection curative par
+lobectomie / pneumonectomie)
+Opérations sur le médiastin
 Transplantations cardiaques (CIMHS)
 Transplantations pulmonaires (CIMHS)
 Transplantations hépatiques (CIMHS)
@@ -659,12 +776,20 @@ BEW2
 BEW3
 BEW4
 BEW5
+BEW6
+BEW7
+BEW8
+BEW8.1
 
 Chirurgie de l'appareil locomoteur
 Orthopédie
 Chirurgie de la main
 Arthroscopie de l'épaule et du coude
 Arthroscopie du genou
+Reconstruction de membres supérieurs
+Reconstruction de membres inférieurs
+Chirurgie de la colonne vertébrale
+Chirurgie spécialisée de la colonne vertébrale
 
 URO1.1.3
 
@@ -677,41 +802,101 @@ Transplantations
 
 Orthopédie
 
-1
-1
-1
+*1
 
-*
-  
+Cystectomie radicale
+Chirurgie complexe des reins (néphrectomie pour tumeur et résection
+partielle du rein)
+Surrénalectomie isolée
+Plastie reconstructive de la jonction pyélo-urétérale
+Plastie reconstructive de l’urètre
+Implantation d’un sphincter urinaire artificiel
+Néphrostomie percutanée avec fragmentation de calculs
+
+1
+1
+1
+1
+1
+1
+
+
+*
+
 *
 
-
-
-
-
-
+
 
 *
 
-
+
 
+1 1
+1 1
+1 1
+1 1
+1 1
+1 1
+1 1
+1 1
+
+
+
+
+
+
+
+
 
 
 
+
+
+
+
+
+
+
 
- 
- 
-1
-1
-1
-1
-1
+
+
+
+
+
+
+
+
+
 
-1
-1
-1
-1
-1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 7
 
@@ -722,25 +907,13 @@ Gynécologie
 
 Obstétrique
 
-BEW6
-BEW7
-BEW8
-BEW8.1
 BEW9
 BEW10
 BEW11
 
-Reconstruction de membres supérieurs
-Reconstruction de membres inférieurs
-Chirurgie de la colonne vertébrale
-Chirurgie spécialisée de la colonne vertébrale
 Tumeurs osseuses
 Chirurgie du plexus
 Réimplantations
-
-1 1
-1 1
-1 1
 
 RHE1
 RHE2
@@ -748,6 +921,7 @@ GYN1
 GYN1.1
 GYN1.2
 GYN1.3
+GYN1.4
 
 Rhumatologie
 Rhumatologie interdisciplinaire
@@ -755,25 +929,21 @@ Gynécologie
 Néoplasmes malins de la vulve et du vagin
 Néoplasmes malins du col de l’utérus
 Néoplasmes malins du corps utérin
-
-1
-1
-1
-1
-1
-1
-
-GYN1.4
-
 Néoplasmes malins de l’ovaire
 
-1
+1
+1
+ **
+
+
+
+
 
 GYN2
 
 Néoplasmes malins de la glande mammaire
 
-1
+
 
 PLC1
 
@@ -781,146 +951,161 @@ Interventions liées à la transsexualité
 
 GEBH
 
+ONK1
+RAO1
+NUK1
+UNF1
+UNF1.1
+UNF2
+KINM
+
+Pédiatrie
+
+
+
+
+
+KINB
+
+Chirurgie pédiatrique de base
+
+
+
+
+
+NEO1
+NEO1.1
+NEO1.1.1
+NEO1.1.1.1
+
+(Radio-)oncologie
+
+Traumatismes graves
+
+Domaines
+pluridisciplinaires
+
+8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*
+
+GEB1.1
+GEB1.1.1
+
+
+
+
+
+
+
+*
+
 Maisons de naissance (à partir de la 37e sem.)
 Soins de base en obstétrique (à partir de la 34e semaine et >=
 2000g)
+Obstétrique (à partir de la 32e semaine et >= 1250g)
+Obstétrique spécialisée
+Soins de base aux nouveau-nés (dès âge gestationnel 34 0/7 SA et
+PN 2000g)
+Néonatologie (dès âge gestationnel 32 0/7 SA et PN 1250g)
+Néonatologie spécialisée (dès âge gestationnel 28 0/7 SA et PN
+1000g)
+Néonatologie très spécialisée (âge gestationnel <28 0/7 SA et PN
+<1000g)
+Oncologie
+Radio-oncologie
+Médecine nucléaire
+Chirurgie d’urgence (polytraumatismes)
+Chirurgie d’urgence spécialisée (traumatismes cranio-cérébraux)
+Brûlures étendues (CIMHS)
 
 GEB1
 
 Nouveau-nés
 
-8
-
-
-
-
-
-
-*
-
-
-Obstétrique (à partir de la 32e semaine et >= 1250g)
-
-
-
-GEB1.1.1
-
-Obstétrique spécialisée
+
 
 
-
-NEO1
-
-Soins de base aux nouveau-nés (dès âge gestationnel 34 0/7
-SA et PN 2000g)
-
-
-
-NEO1.1
-
-Néonatologie (dès âge gestationnel 32 0/7 SA et PN 1250g)
-
-
-
-Néonatologie spécialisée (dès âge gestationnel 28 0/7 SA et PN
-1000g)
-Néonatologie très spécialisée (âge gestationnel <28 0/7 SA et
-NEO1.1.1.1
-PN <1000g)
-ONK1
-Oncologie
-RAO1
-Radio-oncologie
-
-
-
-
+
 
 
-
+
+
+
+
+
 
-GEB1.1
-
-NEO1.1.1
-
-(Radio-)oncologie
-
-
-
-
-
-
-
-
-  
-
-  
-
+
 *
+
+
 
-  
-
-*
-
-
-
-
-
-
-
+
 
 821.121.2
-
-Traumatismes graves
-
-
-
-
-UNF2
-
-Médecine nucléaire
-Chirurgie d’urgence (polytraumatismes)
-Chirurgie d’urgence spécialisée (traumatismes craniocérébraux)
-Brûlures étendues (CIMHS)
-
-KINM
-KINB
 KINC
 
-Pédiatrie
-Chirurgie pédiatrique de base
 Chirurgie pédiatrique
-
-
-
-
-
-
-
-Centre de compétence en gériatrie aiguë
-
-
-
-
-
-NUK1
-UNF1
-UNF1.1
-
-Domaines pluridisciplinaires
 
 GER
 
-  
+Centre de compétence en gériatrie aiguë
+
+
+
+
+
 
 
 
 
 
-  
+*mandat attribué sous conditions.
+**mandat attribué sous conditions et limitation des volumes d’activité en vertu de la convention relative à l’inscription de l’hôpital de la Providence et de la
 
-* mandat attribué sous conditions
-1 mandat attribué avec une limitation des volumes d'activité
+clinique Montbrillant sur la liste hospitalière pour le groupe de prestations GYN1 Gynécologie signée entre l’État et Swiss Medical Network Hospitals SA
+(SMNH SA), du 16 août 2023.
+1mandat attribué avec une limitation des volumes d'activité.
 
 9
 
