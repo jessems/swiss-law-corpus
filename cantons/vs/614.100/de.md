@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "614.100"
 title: "Reglement betreffend das kantonale Finanzinspektorat"
 lang: "de"
-version: "1995-09-29"
-source: "https://lex.vs.ch/api/fr/texts_of_law/614.100/versions/1193/show_as_json"
+version: "2023-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/614.100/versions/3234/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19217"
 format: "lexwork"
 ---
 
 614.100
 
-Reglement<br>betreffend das kantonale Finanzinspektorat
+Reglement<br>betreffend das kantonale Finanzinspektorat \*
 
-vom 20.05.1981 (Stand 29.09.1995)
+(RKFI)
+
+vom 20.05.1981 (Stand 01.09.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -69,7 +71,7 @@ beschliesst:
 
 <sup>2</sup> Die Dienststellen und Institutionen sind für ihre interne Kontrolltätigkeit verantwortlich. Die unterzeichnungsberechtigten Personen bestätigen die Durchführung dieser Kontrolle mit ihrer Unterschrift auf allen Belegen und Zahlungsanweisungen.
 
-<sup>3</sup> Die kantonale Finanzverwaltung durch ihre Sektion Zahlungen kontrolliert und visiert alle durch die Dienststellen und Anstalten überwiesenen Belege gemäss den Weisungen des kantonalen Finanzinspektorates. Sie ist mit der Ausführung sämtlicher Zahlungen beauftragt. Die kantonale Finanzverwaltung entwertet alle Belege bevor sie abgelegt werden. \*
+<sup>3</sup> Die Finanzverwaltung durch die für die Freigabe der Zahlungen zuständige Sektion kontrolliert und visiert die von den Dienststellen und Anstalten eingereichten Belege gemäss den Weisungen des kantonalen Finanzinspektorates. Sie ist mit der Ausführung sämtlicher Zahlungen beauftragt. \*
 
 <sup>4</sup> Das Finanzinspektorat überwacht die Einhaltung der an die Dienststellen und Institutionen delegierten Finanzkompetenzen sowie die vom Staatsrat festgelegten Bestimmungen betreffend die Vergebung und Bezahlung von Lieferungen und Arbeiten.
 
@@ -145,11 +147,15 @@ CSW RO/AGS 1981 f 195 | d 199
 | 20.05.1981 | 01.01.1982 | Erlass | Erstfassung | RO/AGS 1981 f 195 \| d 199 |
 | 14.01.1987 | 17.04.1987 | Art. 6 Abs. 3 | geändert | RO/AGS 1987 f 228 \| d 236 |
 | 17.05.1995 | 29.09.1995 | Art. 6 Abs. 3 | geändert | RO/AGS 1995 f 155, 226 \| d 159, 234 |
+| 07.12.2022 | 01.09.2023 | Erlasstitel | geändert | RO/AGS 2023-092 |
+| 07.12.2022 | 01.09.2023 | Art. 6 Abs. 3 | geändert | RO/AGS 2023-092 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 20.05.1981 | 01.01.1982 | Erstfassung | RO/AGS 1981 f 195 \| d 199 |
+| Erlasstitel | 07.12.2022 | 01.09.2023 | geändert | RO/AGS 2023-092 |
 | Art. 6 Abs. 3 | 14.01.1987 | 17.04.1987 | geändert | RO/AGS 1987 f 228 \| d 236 |
 | Art. 6 Abs. 3 | 17.05.1995 | 29.09.1995 | geändert | RO/AGS 1995 f 155, 226 \| d 159, 234 |
+| Art. 6 Abs. 3 | 07.12.2022 | 01.09.2023 | geändert | RO/AGS 2023-092 |

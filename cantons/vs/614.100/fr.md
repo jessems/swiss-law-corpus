@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "614.100"
 title: "Reglement betreffend das kantonale Finanzinspektorat"
 lang: "fr"
-version: "1995-09-29"
-source: "https://lex.vs.ch/api/fr/texts_of_law/614.100/versions/1193/show_as_json"
+version: "2023-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/614.100/versions/3234/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19217"
 format: "lexwork"
 ---
 
 614.100
 
-Règlement<br>concernant l'Inspection cantonale des finances
+Règlement<br>concernant l'Inspection cantonale des finances \*
 
-du 20.05.1981 (état 29.09.1995)
+(RICF)
+
+du 20.05.1981 (état 01.09.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -69,7 +71,7 @@ arrête:
 
 <sup>2</sup> Les services et institutions sont responsables de leur activité de contrôle interne. Les personnes habilitées confirment l'exécution de ce contrôle en apposant leur signature sur toutes les pièces et ordres de paiement.
 
-<sup>3</sup> L'Administration cantonale des finances, par sa section des paiements, contrôle et vise toutes les pièces transmises par les services et institutions conformément aux directives de l'Inspection cantonale des finances. L'Administration cantonale des finances est chargée de la libération de tous les paiements. L'Inspection cantonale des finances oblitère toutes les pièces avant leur classement. \*
+<sup>3</sup> L'Administration des finances, par sa section en charge de la libération des paiements, contrôle et vise les pièces transmises par les services et institutions conformément aux directives de l'Inspection cantonale des finances. L'Administration cantonale des finances est chargée de la libération de tous les paiements. \*
 
 <sup>4</sup> L'Inspection des finances veille au respect des compétences financières attribuées aux départements, services et institutions et s'assure que la procédure arrêtée par le Conseil d'Etat en matière d'adjudication et de paiement de fournitures et de travaux est appliquée correctement.
 
@@ -145,11 +147,15 @@ RCV RO/AGS 1981 f 195 | d 199
 | 20.05.1981 | 01.01.1982 | Acte législatif | première version | RO/AGS 1981 f 195 \| d 199 |
 | 14.01.1987 | 17.04.1987 | Art. 6 al. 3 | modifié | RO/AGS 1987 f 228 \| d 236 |
 | 17.05.1995 | 29.09.1995 | Art. 6 al. 3 | modifié | RO/AGS 1995 f 155, 226 \| d 159, 234 |
+| 07.12.2022 | 01.09.2023 | Titre de l'acte législatif | modifié | RO/AGS 2023-092 |
+| 07.12.2022 | 01.09.2023 | Art. 6 al. 3 | modifié | RO/AGS 2023-092 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 20.05.1981 | 01.01.1982 | première version | RO/AGS 1981 f 195 \| d 199 |
+| Titre de l'acte législatif | 07.12.2022 | 01.09.2023 | modifié | RO/AGS 2023-092 |
 | Art. 6 al. 3 | 14.01.1987 | 17.04.1987 | modifié | RO/AGS 1987 f 228 \| d 236 |
 | Art. 6 al. 3 | 17.05.1995 | 29.09.1995 | modifié | RO/AGS 1995 f 155, 226 \| d 159, 234 |
+| Art. 6 al. 3 | 07.12.2022 | 01.09.2023 | modifié | RO/AGS 2023-092 |
