@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/231591/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
 
-Strafprozess / Rechtshilfe / Opferhilfe
+Strafprozess · Rechtshilfe · Opferhilfe
 
 257.110
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 1. Juli 2022)
+Vom 21. Dezember 2010 (Stand 1. September 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 1) sowie §§ 7, 12, 19 und 28 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG StPO) vom 13. Oktober 2010 2),
 beschliesst:
@@ -71,20 +71,20 @@ nach den Bestimmungen der Art. 306 und 307 StPO.
 SR 312.0.
 SG 257.100.
 Justiz- und Sicherheitsdepartement: Weisung über die Zuständigkeit betreffend die Ermittlungsverfahren bei Übertretungen (Reglement) vom
-1. Oktober 2021.
+1. 10. 2021.
 Diese
 Weisung
 kann
 eingesehen
 werden
-unter
+unter:
 https://www.jsd.bs.ch/dam/jcr:f9c86fe6-25e7-4369-9e433f5da8951949/211001_Verfahrensweisung.pdf
 Fassung vom 12. April 2022, in Kraft seit 1. Juli 2022 (KB 16.04.2022)
 Eingefügt am 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
 
 1
 
-Strafprozess / Rechtshilfe / Opferhilfe
+Strafprozess · Rechtshilfe · Opferhilfe
 
 257.110
 
@@ -217,7 +217,7 @@ Anhang 2 257.110
 
 Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
 
-Anhang 2 1)
+Anhang 21)
 Zuständigkeit für die Durchführung des polizeilichen Ermittlungsverfahrens bei Übertretungen
 Erlass
 
@@ -288,20 +288,13 @@ Zivilprozessordnung (SR 272)
 
 JSD
 
-septies
-
-JSD
-
-Bundeserlasse
-Ausländer- und Integrationsgesetz
-(SR 142.20)
-
 Schweizerisches Strafgesetzbuch
 (SR 311.0)
 
-1)
+179septies
 
-179
+JSD
+
 199
 
 JSD
@@ -343,7 +336,11 @@ Heimatschutz (SR 451)
 
 JSD, BVD
 
-Fassung vom 12. April 2022, in Kraft seit 1. Juli 2022 (KB 16.04.2022)
+Bundeserlasse
+Ausländer- und Integrationsgesetz
+(SR 142.20)
+
+1) Fassung vom 22. August 2023, in Kraft seit 1. September 2023 (KB 26.08.2023)
 
 1
 
@@ -380,8 +377,8 @@ GWK, EZV
 Bevölkerungs- und Zivilschutzgesetz
 (SR 520.1)
 
-68 Abs. 2 - 4,
-69 Abs. 1 und 2
+88 Abs. 2 - 4,
+89 Abs. 1 und 2
 
 JSD
 
