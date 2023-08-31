@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/71"
 title: "Loi fédérale du 17 juin 2005 concernant des mesures en matière de lutte contre le travail au noir (Loi sur le travail au noir, LTN)"
 short: "LTN"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/71/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-71-20200101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/71/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-71-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
 822.41
 
-Loi fédérale<br>concernant des mesures en matière de lutte contre le travail au noir**<sup>[^1]∗</sup>**
+Loi fédérale<br>concernant des mesures en matière de lutte contre le travail au noir[^1]*
 
 (Loi sur le travail au noir, LTN)
 
-du 17 juin 2005 (Etat le 1<sup>er</sup> janvier 2020)
+du 17 juin 2005 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -211,18 +211,18 @@ Dans le cadre d’une procédure de renvoi ou d’expulsion, les autorités sign
 
 <sup>3</sup> La Confédération peut faire supporter au fonds de compensation de l’assurance-vieillesse et survivants, au fonds de l’assurance-chômage, à la Caisse nationale suisse d’assurance en cas d’accidents et à la caisse supplétive au sens de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^27] une partie des frais qu’elle est appelée à prendre en charge. Le Conseil fédéral règle la part qui peut faire l’objet de cette répercussion. La contribution du fonds de compensation de l’assurance-vieillesse et survivants est financée au moyen des suppléments perçus en vertu de l’art. 14<sup>bis</sup> de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^28].
 
-# Section 11 Protection des données et dispositions pénales
+# Section 11 Traitement de données et dispositions pénales[^29]
 
-###### Art. 17 Protection des données
+###### Art. 17 Traitement de données personnelles[^30]
 
 <sup>1</sup>
 
-L’organe de contrôle cantonal peut traiter les données suivantes sur les personnes physiques et morales:
+L’organe de contrôle cantonal peut traiter les données personnelles suivantes:[^31]
 
 - a. données contenues dans les procès-verbaux, dans la mesure où les contrôles ont mis au jour un ou plusieurs cas de non-respect des obligations d’annonce et d’autorisation mentionnées à l’art. 6;
 - b. données communiquées à l’organe de contrôle cantonal par les autorités compétentes dans le domaine dont relève le contrôle.
 
-<sup>2</sup> Les autorités cantonales compétentes chargées des sanctions visées à l’art. 13 sont habilitées à traiter les données de personnes physiques ou morales qui se sont vu infliger une sanction administrative ou pénale.
+<sup>2</sup> Les autorités cantonales compétentes chargées des sanctions visées à l’art. 13 sont habilitées à traiter les données des personnes physiques qui se sont vu infliger une sanction administrative ou pénale.[^32]
 
 <sup>3</sup>
 
@@ -233,7 +233,18 @@ Le Conseil fédéral édicte les dispositions d’exécution. Il règle en parti
 - c. la durée de conservation des données;
 - d. l’anonymisation et la destruction des données à l’échéance de la durée de conservation.
 
-<sup>4</sup> Les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^29] relatives à l’exactitude des données et au droit d’accès sont applicables.
+<sup>4</sup> Les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^33] relatives à l’exactitude des données et au droit d’accès sont applicables.[^34]
+
+###### Art. 17a[^35] Traitement de données concernant des personnes morales
+
+<sup>1</sup>
+
+L’organe de contrôle cantonal peut traiter les données suivantes concernant des personnes morales:
+
+- a. données contenues dans les procès-verbaux, dans la mesure où les contrôles ont mis au jour un ou plusieurs cas de non-respect des obligations d’annonce et d’autorisation mentionnées à l’art. 6;
+- b. données communiquées à l’organe de contrôle cantonal par les autorités compétentes dans le domaine dont relève le contrôle.
+
+<sup>2</sup> Les autorités cantonales compétentes chargées des sanctions visées à l’art. 13 sont habilitées à traiter les données concernant des personnes morales qui se sont vu infliger une sanction administrative ou pénale.
 
 ###### Art. 18 Contraventions
 
@@ -241,7 +252,7 @@ Est puni de l’amende quiconque, intentionnellement, s’oppose aux contrôles 
 
 ###### Art. 19 Infractions contre les devoirs de fonction
 
-Les art. 312 ss du code pénal[^30] s’appliquent aux organes de contrôle cantonaux en cas d’infractions contre les devoirs de fonction.
+Les art. 312 ss du code pénal[^36] s’appliquent aux organes de contrôle cantonaux en cas d’infractions contre les devoirs de fonction.
 
 # Section 12 Évaluation
 
@@ -249,7 +260,7 @@ Les art. 312 ss du code pénal[^30] s’appliquent aux organes de contrôle cant
 
 <sup>1</sup> Le Conseil fédéral veille à ce que les mesures fondées sur la présente loi fassent l’objet d’une évaluation.
 
-<sup>2</sup> Le Département fédéral de l’économie, de la formation et de la recherche[^31] présente un rapport au Conseil fédéral lorsque l’évaluation est terminée, mais au plus tard cinq ans après l’entrée en vigueur de la présente loi, et lui soumet des propositions.
+<sup>2</sup> Le Département fédéral de l’économie, de la formation et de la recherche[^37] présente un rapport au Conseil fédéral lorsque l’évaluation est terminée, mais au plus tard cinq ans après l’entrée en vigueur de la présente loi, et lui soumet des propositions.
 
 # Section 13 Dispositions finales
 
@@ -263,7 +274,7 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2008[^32]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2008[^38]
 
 Annexe
 
@@ -271,9 +282,9 @@ Annexe
 
 # Modification du droit en vigueur
 
-...[^33]
+...[^39]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2002 3371
 [^4]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5521; FF 2016 141).
@@ -301,8 +312,14 @@ Annexe
 [^26]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5521; FF 2016 141).
 [^27]: RS 832.20
 [^28]: RS 831.10
-[^29]: RS 235.1
-[^30]: RS 311.0
-[^31]: Nouvelle expression selon le ch. I 19 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
-[^32]: ACF du 6 sept. 2006
-[^33]: Les mod. peuvent être consultées au RO 2007 359.
+[^29]: Nouvelle teneur selon l’annexe 1 ch. II 78 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^30]: Nouvelle teneur selon l’annexe 1 ch. II 78 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^31]: Nouvelle teneur selon l’annexe 1 ch. II 78 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^32]: Nouvelle teneur selon l’annexe 1 ch. II 78 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^33]: RS 235.1
+[^34]: Nouvelle teneur selon l’annexe 1 ch. II 78 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^35]: Introduit par l’annexe 1 ch. II 78 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^36]: RS 311.0
+[^37]: Nouvelle expression selon le ch. I 19 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+[^38]: ACF du 6 sept. 2006
+[^39]: Les mod. peuvent être consultées au RO 2007 359.
