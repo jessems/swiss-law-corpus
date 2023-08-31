@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Tierseuchengesetz vom 1. Juli 1966 (TSG)"
 short: "TSG"
 lang: "de"
-version: "2022-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20221101/de/xml/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20221101-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20230901-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,17 +16,17 @@ Tierseuchengesetz
 
 (TSG)[^1]
 
-vom 1. Juli 1966 (Stand am 1. November 2022)
+vom 1. Juli 1966 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 95 Absatz 1 und 118 Absatz 2 Buchstabe b <br>der Bundesverfassung[^2],[^3]
+gestützt auf die Artikel 95 Absatz 1 und 118 Absatz 2 Buchstabe b <br>der Bundesverfassung[^2],[^3]<br>nach Einsicht in eine Botschaft des Bundesrates vom 3. September 1965[^4],
 
 beschliesst:
 
-# I.[^4] Grundsätze und Ziele
+# I.[^5] Grundsätze und Ziele
 
-###### Art. 1 Tierseuchen[^5]
+###### Art. 1 Tierseuchen[^6]
 
 <sup>1</sup>
 
@@ -40,7 +40,7 @@ Tierseuchen im Sinne des vorliegenden Gesetzes sind die übertragbaren Tierkrank
 
 <sup>2</sup>
 
-Der Bundesrat bezeichnet die einzelnen Tierseuchen. Er unterscheidet dabei hochansteckende Seuchen und andere Seuchen.[^6] Als hochansteckend gelten Seuchen von besonderer Schwere hinsichtlich:
+Der Bundesrat bezeichnet die einzelnen Tierseuchen. Er unterscheidet dabei hochansteckende Seuchen und andere Seuchen.[^7] Als hochansteckend gelten Seuchen von besonderer Schwere hinsichtlich:
 
 - a. der schnellen Ausbreitung, auch über die Landesgrenzen hinaus;
 - b. der gesundheitlichen, gesellschaftlichen und wirtschaftlichen Folgen; und
@@ -71,34 +71,34 @@ Der Bundesrat erlässt allgemeine Vorschriften über die Befugnisse und Obliegen
 
 ###### Art. 3 Kantonale Organisation, Kantonstierarzt, amtliche und nichtamtliche Tierärzte
 
-Die Kantone organisieren den kantonalen und örtlichen seuchenpolizeilichen Dienst selbstständig unter Vorbehalt von Artikel 5 und der folgenden Bestimmungen:[^7]
+Die Kantone organisieren den kantonalen und örtlichen seuchenpolizeilichen Dienst selbstständig unter Vorbehalt von Artikel 5 und der folgenden Bestimmungen:[^8]
 
-- 1.[^8] Jeder Kanton bezeichnet einen Kantonstierarzt und nach Bedarf weitere amtliche Tierärzte. Der Kantonstierarzt leitet die Tierseuchenpolizei unter Aufsicht der kantonalen Regierung.
+- 1.[^9] Jeder Kanton bezeichnet einen Kantonstierarzt und nach Bedarf weitere amtliche Tierärzte. Der Kantonstierarzt leitet die Tierseuchenpolizei unter Aufsicht der kantonalen Regierung.
 - 2. Die nichtamtlichen Tierärzte sind verpflichtet, im Rahmen des Möglichen Aufträge zur Durchführung tierseuchenpolizeilicher Massnahmen zu übernehmen.
 - 3. Die kantonale Organisation muss geeignet sein, die wirksame Durchführung dieses Gesetzes und der gestützt darauf erlassenen Vorschriften zu sichern.
 
-###### Art. 3a[^9] Prüfungskommissionen[^10]
+###### Art. 3a[^10] Prüfungskommissionen[^11]
 
 <sup>1</sup>
 
-Der Bundesrat kann Prüfungskommissionen ernennen, welche die Prüfungen durchführen von:[^11]
+Der Bundesrat kann Prüfungskommissionen ernennen, welche die Prüfungen durchführen von:[^12]
 
 - a. Personen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen;
-- b.[^12] amtlichen Tierärzten und amtlichen Fachassistenten, die Funktionen beim Vollzug des Lebensmittelgesetzes vom 20. Juni 2014[^13] wahrnehmen.
+- b.[^13] amtlichen Tierärzten und amtlichen Fachassistenten, die Funktionen beim Vollzug des Lebensmittelgesetzes vom 20. Juni 2014[^14] wahrnehmen.
 
-<sup>2</sup> Die Prüfungskommissionen eröffnen die Prüfungsergebnisse in Form einer Verfügung.[^14]
+<sup>2</sup> Die Prüfungskommissionen eröffnen die Prüfungsergebnisse in Form einer Verfügung.[^15]
 
-<sup>3</sup> Der Bundesrat kann die Durchführung von Prüfungen von Personen, die bestimmte Funktionen beim Vollzug dieses Gesetzes oder des Lebensmittelgesetzes vom 20. Juni 2014 wahrnehmen, an die Kantone delegieren.[^15]
+<sup>3</sup> Der Bundesrat kann die Durchführung von Prüfungen von Personen, die bestimmte Funktionen beim Vollzug dieses Gesetzes oder des Lebensmittelgesetzes vom 20. Juni 2014 wahrnehmen, an die Kantone delegieren.[^16]
 
-###### Art. 4[^16]
+###### Art. 4[^17]
 
 ###### Art. 5 Bieneninspektor
 
 <sup>1</sup> Die Kantone bezeichnen die Bieneninspektoren und ihre Stellvertreter und entschädigen sie.
 
-<sup>2</sup> …[^17]
+<sup>2</sup> …[^18]
 
-###### Art. 6[^18]
+###### Art. 6[^19]
 
 ###### Art. 7 Mitwirkung von Organisationen
 
@@ -108,7 +108,7 @@ Der Bundesrat kann Prüfungskommissionen ernennen, welche die Prüfungen durchf�
 
 <sup>3</sup> Die Verantwortlichkeit der Organe und Angestellten dieser Organisationen richtet sich nach der Bundesgesetzgebung über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten, soweit sie nicht durch die Kantone selbst geregelt wird.
 
-###### Art. 7a[^19] Identitas AG
+###### Art. 7a[^20] Identitas AG
 
 <sup>1</sup> Die Identitas AG betreibt das Informationssystem zu Tierdaten (Tierverkehrsdatenbank) nach Artikel 45*b*.
 
@@ -132,11 +132,11 @@ Der Bundesrat kann Prüfungskommissionen ernennen, welche die Prüfungen durchf�
 
 # III. Bekämpfungsmassnahmen
 
-###### Art. 9[^20] Grundsatz
+###### Art. 9[^21] Grundsatz
 
 Bund und Kantone treffen alle Massnahmen, die nach dem jeweiligen Stand der Wissenschaft und der Erfahrung angezeigt erscheinen, um das Auftreten und die Ausdehnung einer Tierseuche zu verhindern.
 
-###### Art. 9a[^21] Hochansteckende Seuchen
+###### Art. 9a[^22] Hochansteckende Seuchen
 
 <sup>1</sup> Sind in einem Bestand ein Tier oder mehrere Tiere von einer hochansteckenden Seuche befallen, so müssen in der Regel alle für die Seuche empfänglichen Tiere dieses Bestandes unverzüglich abgetan und entsorgt werden.
 
@@ -148,23 +148,23 @@ Der Bundesrat regelt:
 - b. die Fälle, in denen nicht der gesamte verseuchte Bestand abgetan und entsorgt werden muss;
 - c. das Vorgehen für den Fall, dass sich die Seuche durch Abtun und Entsorgung der verseuchten Bestände nicht ausrotten lässt.
 
-###### Art. 10 Allgemeine Bekämpfungsmassnahmen[^22]
+###### Art. 10 Allgemeine Bekämpfungsmassnahmen[^23]
 
 <sup>1</sup>
 
-Der Bundesrat regelt bei hochansteckenden und andern Seuchen die allgemeinen Bekämpfungsmassnahmen. Bei den andern Seuchen legt er zudem das Bekämpfungsziel fest und berücksichtigt Kosten und Nutzen der Tierseuchenbekämpfung. Er regelt insbesondere:[^23]
+Der Bundesrat regelt bei hochansteckenden und andern Seuchen die allgemeinen Bekämpfungsmassnahmen. Bei den andern Seuchen legt er zudem das Bekämpfungsziel fest und berücksichtigt Kosten und Nutzen der Tierseuchenbekämpfung. Er regelt insbesondere:[^24]
 
 - 1. die Behandlung der verseuchten oder seuchenverdächtigen oder ansteckungsgefährdeten Tiere;
-- 2.[^24] die Abschlachtung oder Tötung und Entsorgung solcher Tiere;
-- 3.[^25] die Entsorgung der Kadaver und Materialien, die Träger des Ansteckungsstoffes einer Seuche sein können;
+- 2.[^25] die Abschlachtung oder Tötung und Entsorgung solcher Tiere;
+- 3.[^26] die Entsorgung der Kadaver und Materialien, die Träger des Ansteckungsstoffes einer Seuche sein können;
 - 4. die Absonderung der verseuchten und seuchenverdächtigen Tiere, die Absperrung von Ställen, Gehöften, Weiden und Ortschaften für den Tierverkehr, die Desinfektion und die Einschränkung des Personen- und Warenverkehrs;
 - 5. die Beobachtung seuchenverdächtiger Tiere;
-- 6.[^26] das Verbot von Märkten, Ausstellungen, Tierversteigerungen und ähnlichen Veranstaltungen sowie die Einschränkung oder das Verbot des Tierverkehrs oder der Freilandhaltung von Tieren;
-- 7.[^27] die periodische Untersuchung der Tierbestände und die weiteren Massnahmen zur Gesunderhaltung der Tierbestände sowie die Erhebungen zur Erfassung der Seuchenlage;
+- 6.[^27] das Verbot von Märkten, Ausstellungen, Tierversteigerungen und ähnlichen Veranstaltungen sowie die Einschränkung oder das Verbot des Tierverkehrs oder der Freilandhaltung von Tieren;
+- 7.[^28] die periodische Untersuchung der Tierbestände und die weiteren Massnahmen zur Gesunderhaltung der Tierbestände sowie die Erhebungen zur Erfassung der Seuchenlage;
 - 8. die unentgeltliche Mithilfe des Tierhalters bei Bekämpfungsmassnahmen;
 - 9. die Mitwirkung der Transportanstalten bei Bekämpfungsmassnahmen;
-- [tab] 10.[^28] die Zulassung und Verwendung von Desinfektionsmitteln für die Tierseuchenbekämpfung;
-- [tab] 11.[^29] die Genehmigung der nationalen Bekämpfungsprogramme von Tiergesundheitsdiensten für Seuchen, die im Rahmen des internationalen Handels mit Tieren von Bedeutung sind.
+- 10.[^29] die Zulassung und Verwendung von Desinfektionsmitteln für die Tierseuchenbekämpfung;
+- 11.[^30] die Genehmigung der nationalen Bekämpfungsprogramme von Tiergesundheitsdiensten für Seuchen, die im Rahmen des internationalen Handels mit Tieren von Bedeutung sind.
 
 <sup>2</sup>
 
@@ -172,29 +172,29 @@ Der Bund kann:
 
 - a. den Verkehr mit Tieren und Tierprodukten in einem Gebiet einschränken, um die übrigen Landesteile vor der Verbreitung einer Tierseuche zu bewahren;
 - b. anordnen, dass die Massnahmen zur Ausrottung einer Tierseuche auf bestimmte Gebiete beschränkt werden, sofern die landesweite Ausrottung kurzfristig nicht möglich ist oder nicht angestrebt wird;
-- c. Gebiete, in denen während einer bestimmten Zeit keine Tierseuche aufgetreten ist, als seuchenfrei erklären.[^30]
+- c. Gebiete, in denen während einer bestimmten Zeit keine Tierseuche aufgetreten ist, als seuchenfrei erklären.[^31]
 
-<sup>3</sup> Der Bundesrat kann zur Verhütung von Seuchen bei der Nutztierhaltung Vorschriften zur Betriebshygiene erlassen.[^31]
+<sup>3</sup> Der Bundesrat kann zur Verhütung von Seuchen bei der Nutztierhaltung Vorschriften zur Betriebshygiene erlassen.[^32]
 
-###### Art. 10a[^32] Vorbereitungsmassnahmen
+###### Art. 10a[^33] Vorbereitungsmassnahmen
 
 Der Bundesrat bestimmt im Einvernehmen mit den Kantonen Zahl und Art der Fachleute und der Einrichtungen (Seuchenwagen, Schlacht-, Entsorgungs- und Desinfektionsanlagen usw.), über welche die Kantone zur Bekämpfung von hochansteckenden Tierseuchen verfügen müssen.
 
-###### Art. 10b[^33] Beschränkung des Verkehrs mit Lebensmitteln
+###### Art. 10b[^34] Beschränkung des Verkehrs mit Lebensmitteln
 
 Der Bundesrat kann den Verkehr mit Lebensmitteln aus tierseuchenpolizeilichen Gründen beschränken. Er kann die Kontrolle den Organen der Lebensmittelkontrolle übertragen.
 
-###### Art. 11[^34] Sorgfalts- und Meldepflicht
+###### Art. 11[^35] Sorgfalts- und Meldepflicht
 
 <sup>1</sup> Personen, die Tiere halten, betreuen, behandeln, Kontrollen in Tierbeständen durchführen oder sonst wie Zutritt zu Tierbeständen haben, müssen im Rahmen ihrer Tätigkeit und ihrer Möglichkeiten dafür sorgen, dass die Tiere keiner Gefährdung durch Tierseuchen ausgesetzt werden.
 
-<sup>2</sup> Sie sind verpflichtet, den Ausbruch von Seuchen und seuchenverdächtige Erscheinungen unverzüglich einem Tierarzt, bei Bienenseuchen dem Bieneninspektor, zu melden und alle Vorkehren zu treffen, um eine Übertragung auf andere Tiere zu verhindern. Dieser Meldepflicht unterstehen auch amtliche Fachassistenten, Metzger, das Personal von Entsorgungsbetrieben sowie die Polizei- und Zollorgane.[^35]
+<sup>2</sup> Sie sind verpflichtet, den Ausbruch von Seuchen und seuchenverdächtige Erscheinungen unverzüglich einem Tierarzt, bei Bienenseuchen dem Bieneninspektor, zu melden und alle Vorkehren zu treffen, um eine Übertragung auf andere Tiere zu verhindern. Dieser Meldepflicht unterstehen auch amtliche Fachassistenten, Metzger, das Personal von Entsorgungsbetrieben sowie die Polizei- und Zollorgane.[^36]
 
 <sup>3</sup> Für Tierärzte, Untersuchungsinstitute und Bieneninspektoren besteht eine Meldepflicht an die zuständige kantonale Stelle, welche die Meldung an die Kantons- und Gemeindebehörden weiterleitet. Tierärzte und Bieneninspektoren treffen unverzüglich alle notwendigen Massnahmen, um die Verschleppung der Seuche zu verhindern.
 
-# IIIa. Tiergesundheitsdienste[^36]
+# IIIa. Tiergesundheitsdienste[^37]
 
-###### Art. 11a[^37]
+###### Art. 11a[^38]
 
 <sup>1</sup> Tiergesundheitsdienste fördern die Gesundheit und das Wohlergehen der Tiere, die tiergerechte Haltung und die Produktion von einwandfreien Lebensmitteln.
 
@@ -218,15 +218,15 @@ Der Bundesrat kann Vorschriften erlassen über:
 
 Der Verkehr mit verseuchten und seuchenverdächtigen Tieren sowie mit solchen, von denen nach den Umständen anzunehmen ist, dass sie Träger des Ansteckungsstoffes einer Seuche sind, ist verboten. Seuchenpolizeilich begründete Ausnahmen werden vom Bundesrat geregelt.
 
-###### Art. 13[^38] Kontrolle des Tierverkehrs
+###### Art. 13[^39] Kontrolle des Tierverkehrs
 
 <sup>1</sup> Der Tierverkehr untersteht der Kontrolle der Tierseuchenpolizei.
 
 <sup>2</sup> Der Tierhalter ist verpflichtet, den Vollzugsorganen der Tierseuchen-, der Lebensmittel- und der Landwirtschaftsgesetzgebung Auskunft über die Herkunft und den Bestimmungsort der Tiere zu erteilen.
 
-###### Art. 14[^39] Kennzeichnung und Registrierung
+###### Art. 14[^40] Kennzeichnung und Registrierung
 
-<sup>1</sup> Jedes Tier der Rinder-, Schaf-, Ziegen- und Schweinegattung muss gekennzeichnet und in der Tierverkehrsdatenbank registriert sein. Die Kosten der Kennzeichnung und Registrierung gehen zulasten der Tierhalter.[^40]
+<sup>1</sup> Jedes Tier der Rinder-, Schaf-, Ziegen- und Schweinegattung muss gekennzeichnet und in der Tierverkehrsdatenbank registriert sein. Die Kosten der Kennzeichnung und Registrierung gehen zulasten der Tierhalter.[^41]
 
 <sup>2</sup> Der Bund führt gestützt auf die Angaben der Kantone ein Register aller Betriebe, in denen Tiere der Rinder‑, Schaf‑, Ziegen- und Schweinegattung gehalten werden.
 
@@ -234,30 +234,32 @@ Der Verkehr mit verseuchten und seuchenverdächtigen Tieren sowie mit solchen, v
 
 <sup>4</sup> Der Bundesrat regelt die Führung des Verzeichnisses und die Kennzeichnung der Tiere. Er kann Ausnahmen von der Kennzeichnungs- und Registrierungspflicht vorsehen.
 
-###### Art. 15[^41] Begleitdokument
+###### Art. 15[^42] Begleitdokument
 
-<sup>1</sup> Der Tierhalter muss für Tiere der Rinder‑, Schaf‑, Ziegen- und Schweinegattung, die den Betrieb verlassen, ein Begleitdokument ausstellen. Dieses ist mit den Tieren mitzuführen und dem neuen Tierhalter abzugeben. Beim Transport, auf Märkten und an Ausstellungen ist das Begleitdokument auf Verlangen den Vollzugsorganen der Tierseuchen-, der Lebensmittel- und der Landwirtschaftsgesetzgebung vorzuweisen. In den Schlachtanlagen ist es dem amtlichen Tierarzt abzugeben.[^42]
+<sup>1</sup> Der Tierhalter muss für Tiere der Rinder‑, Schaf‑, Ziegen- und Schweinegattung, die den Betrieb verlassen, ein Begleitdokument ausstellen. Dieses ist mit den Tieren mitzuführen und dem neuen Tierhalter abzugeben. Beim Transport, auf Märkten und an Ausstellungen ist das Begleitdokument auf Verlangen den Vollzugsorganen der Tierseuchen-, der Lebensmittel- und der Landwirtschaftsgesetzgebung vorzuweisen. In den Schlachtanlagen ist es dem amtlichen Tierarzt abzugeben.[^43]
 
-<sup>2</sup> Der Bundesrat regelt Inhalt und Form des Begleitdokuments. Er kann vorsehen, dass das Begleitdokument
+<sup>2</sup>
+
+Der Bundesrat regelt Inhalt und Form des Begleitdokuments. Er kann vorsehen, dass das Begleitdokument:
 
 - a. in Gebieten mit erhöhter Seuchengefahr von einer vom Kanton bestimmten Stelle ausgestellt wird;
 - b. in bestimmten Fällen nicht ausgestellt oder mitgeführt werden muss.
 
-###### Art. 15a[^43] Erfassung des Tierverkehrs
+###### Art. 15a[^44] Erfassung des Tierverkehrs
 
 <sup>1</sup> Der Verkehr von Tieren der Rinder-, Schaf-, Ziegen- und Schweinegattung muss in der Tierverkehrsdatenbank erfasst werden.
 
 <sup>2</sup> Die Tierhalter sind verpflichtet, alle Zu- und Abgänge in der Tierverkehrsdatenbank zu erfassen.
 
-###### Art. 15b[^44]
+###### Art. 15b[^45]
 
-###### Art. 16[^45] Erweiterter Geltungsbereich der Kontrollvorschriften
+###### Art. 16[^46] Erweiterter Geltungsbereich der Kontrollvorschriften
 
 Der Bundesrat kann den Geltungsbereich der Vorschriften der Artikel 14–15*a* auf Tiere anderer Gattungen ausdehnen, wenn diese eine Gefahr der Übertragung von Seuchen darstellen oder die Herkunft von Lebensmitteln tierischen Ursprungs nachgewiesen werden soll.
 
 ###### Art. 17 Beförderung von Tieren und tierischen Stoffen
 
-<sup>1</sup> …[^46]
+<sup>1</sup> …[^47]
 
 <sup>2</sup> Der Bundesrat wird über den Transport von Tieren und tierischen Stoffen sowie über die Mittel für ihre Beförderung die erforderlichen Vorschriften aufstellen.
 
@@ -267,27 +269,27 @@ Der Bundesrat kann den Geltungsbereich der Vorschriften der Artikel 14–15*a* a
 
 <sup>2</sup> Tiere dürfen ausserdem auf einen Nutztiermarkt nur gebracht werden, wenn sie bei der tierärztlichen Auffuhrkontrolle weder krank noch krankheitsverdächtig befunden worden sind.
 
-<sup>3</sup> Für lokale Schauen kann der Bundesrat Ausnahmen von den Bestimmungen in den Absätzen 1 und 2 und in Artikel 15 gestatten; sofern andere Tiergattungen eine Gefahr der Übertragung von Seuchen darstellen, kann der Bundesrat die tierärztliche und polizeiliche Überwachung auf Märkten oder an Ausstellungen auf diese Tiergattungen ausdehnen.[^47]
+<sup>3</sup> Für lokale Schauen kann der Bundesrat Ausnahmen von den Bestimmungen in den Absätzen 1 und 2 und in Artikel 15 gestatten; sofern andere Tiergattungen eine Gefahr der Übertragung von Seuchen darstellen, kann der Bundesrat die tierärztliche und polizeiliche Überwachung auf Märkten oder an Ausstellungen auf diese Tiergattungen ausdehnen.[^48]
 
 ###### Art. 19 Sömmerung und Winterung
 
 Der Bundesrat kann seuchenpolizeiliche Vorschriften über die Sömmerung und Winterung sowie über andere vorübergehende Ortsveränderungen von Tieren erlassen.
 
-###### Art. 20[^48] Viehhandel
+###### Art. 20[^49] Viehhandel
 
 <sup>1</sup> Gegen die Verschleppung von Seuchen bei der Berufsausübung, insbesondere beim gewerbsmässigen Viehhandel, kann der Bundesrat tierseuchenpolizeiliche Vorschriften erlassen.
 
-<sup>2</sup> Als Viehhandel im Sinne von Absatz 1 gilt der gewerbsmässige An‑ und Verkauf, der Tausch und die Vermittlung von Tieren der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung. Der Ankauf solcher Tiere durch Metzger zum Schlachten im eigenen Betrieb gilt ebenfalls als Viehhandel. Der mit dem Betrieb eines landwirtschaftlichen oder alpwirtschaftlichen Gewerbes oder mit einer Mästerei ordentlicherweise verbundene Wechsel des Viehbestandes sowie der Verkauf von selbstgezüchtetem oder selbstgemästetem Vieh fallen nicht unter den Begriff des Viehhandels.[^49]
+<sup>2</sup> Als Viehhandel im Sinne von Absatz 1 gilt der gewerbsmässige An‑ und Verkauf, der Tausch und die Vermittlung von Tieren der Pferde-, Rinder-, Schaf-, Ziegen- und Schweinegattung. Der Ankauf solcher Tiere durch Metzger zum Schlachten im eigenen Betrieb gilt ebenfalls als Viehhandel. Der mit dem Betrieb eines landwirtschaftlichen oder alpwirtschaftlichen Gewerbes oder mit einer Mästerei ordentlicherweise verbundene Wechsel des Viehbestandes sowie der Verkauf von selbstgezüchtetem oder selbstgemästetem Vieh fallen nicht unter den Begriff des Viehhandels.[^50]
 
 <sup>3</sup> Der Bundesrat regelt die Voraussetzungen für die Berufszulassung als Viehhändler sowie die Aufsicht über den Viehhandel.
 
 ###### Art. 21 Hausierhandel, Wanderherden
 
-<sup>1</sup> Der Hausierhandel mit Tieren ist verboten.[^50]
+<sup>1</sup> Der Hausierhandel mit Tieren ist verboten.[^51]
 
 <sup>2</sup> Der Bundesrat kann das Treiben von Wanderherden einschränkenden Bestimmungen unterwerfen oder verbieten.
 
-###### Art. 22[^51] Sanitätspolizeiliche Vorschriften für Betriebe
+###### Art. 22[^52] Sanitätspolizeiliche Vorschriften für Betriebe
 
 Über die Einrichtung, den Betrieb und die Beaufsichtigung von Schlacht- und Entsorgungsanlagen, Gerbereien und ähnlichen Einrichtungen erlässt der Bundesrat die nötigen sanitätspolizeilichen Vorschriften.
 
@@ -295,67 +297,67 @@ Der Bundesrat kann seuchenpolizeiliche Vorschriften über die Sömmerung und Win
 
 Alle der Tierbeförderung dienenden Fahrzeuge, Einrichtungen und Geräte sind nach jeder Verwendung für Tiertransporte zu reinigen und auf behördliche Anordnung hin zu desinfizieren.
 
-###### Art. 24[^52] Ein-, Aus- und Durchfuhr
+###### Art. 24[^53] Ein-, Aus- und Durchfuhr
 
 <sup>1</sup> Der Bundesrat bestimmt, unter welchen Bedingungen die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten sowie von Stoffen, die Träger eines Seuchenerregers sein können, zugelassen sind.
 
-<sup>2</sup> Ist eine Prüfung der Seuchenlage im Herkunftsgebiet, des Gesundheitszustandes und der Immunitätslage von Tieren oder der Quarantäne erforderlich, so kann der Bundesrat vorschreiben, dass die Ein-, Durch- und Ausfuhr von einer Bewilligung des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV)[^53] abhängig gemacht werden.[^54]
+<sup>2</sup> Ist eine Prüfung der Seuchenlage im Herkunftsgebiet, des Gesundheitszustandes und der Immunitätslage von Tieren oder der Quarantäne erforderlich, so kann der Bundesrat vorschreiben, dass die Ein-, Durch- und Ausfuhr von einer Bewilligung des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV)[^54] abhängig gemacht werden.[^55]
 
 <sup>3</sup>
 
 Das BLV kann zur Verhinderung einer Seuchenverschleppung:
 
-- a.[^55] die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten sowie von Stoffen, die Träger eines Seuchenerregers sein können, einschränken oder verbieten; für die Festlegung von Gebieten und Zonen, die von Verkehrseinschränkungen oder -verboten betroffen sind, darf es dafür auf Durchführungsbeschlüsse der Europäischen Union verweisen, auch wenn darin die Gebiete und Zonen nur in der Landessprache des betroffenen Staates festgelegt sind;
+- a.[^56] die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten sowie von Stoffen, die Träger eines Seuchenerregers sein können, einschränken oder verbieten; für die Festlegung von Gebieten und Zonen, die von Verkehrseinschränkungen oder -verboten betroffen sind, darf es dafür auf Durchführungsbeschlüsse der Europäischen Union verweisen, auch wenn darin die Gebiete und Zonen nur in der Landessprache des betroffenen Staates festgelegt sind;
 - b. den Grenzverkehr von Personen einschränken oder verbieten;
 - c. Bewilligungen mit einschränkenden Bedingungen versehen oder verweigern.
 
-<sup>4</sup> Das BLV bezeichnet im Einvernehmen mit dem Bundesamt für Zoll und Grenzsicherheit (BAZG) die Ein-, Durch- und Ausfuhrstellen.[^56]
+<sup>4</sup> Das BLV bezeichnet im Einvernehmen mit dem Bundesamt für Zoll und Grenzsicherheit (BAZG) die Ein-, Durch- und Ausfuhrstellen.[^57]
 
-###### Art. 25[^57] Amtstierärztliche Untersuchung
+###### Art. 25[^58] Amtstierärztliche Untersuchung
 
 <sup>1</sup> Der Bundesrat bestimmt, welche Tiere, Tierprodukte sowie Stoffe, die Träger eines Seuchenerregers sein können, bei der Ein-, Durch- oder Ausfuhr amtstierärztlich zu untersuchen sind.
 
 <sup>2</sup> Sind die Ein-, Durch- oder Ausfuhrbedingungen nicht erfüllt, so werden Tiere, Tierprodukte sowie Stoffe, die Träger eines Seuchenerregers sein können, zurückgewiesen.
 
-<sup>3</sup> Ist eine Rückweisung nicht möglich oder mit dem Risiko einer Seuchenverschleppung verbunden, so kann die zuständige Behörde das Töten von Tieren und das Einziehen von Tierprodukten sowie von Stoffen, die Träger eines Seuchenerregers sein können, anordnen.[^58]
+<sup>3</sup> Ist eine Rückweisung nicht möglich oder mit dem Risiko einer Seuchenverschleppung verbunden, so kann die zuständige Behörde das Töten von Tieren und das Einziehen von Tierprodukten sowie von Stoffen, die Träger eines Seuchenerregers sein können, anordnen.[^59]
 
-###### Art. 26[^59]
+###### Art. 26[^60]
 
 ###### Art. 27 Immunbiologische Erzeugnisse und andere Präparate
 
-<sup>1</sup> …[^60]
+<sup>1</sup> …[^61]
 
-<sup>2</sup> Der Bundesrat setzt die Bedingungen fest, unter denen Stoffe und Stoffgemische sowie einfache und zusammengesetzte Präparate angeboten oder verkauft werden dürfen, sofern sie zur Verhütung oder Behandlung von Tierseuchen dienen, zu deren Bekämpfung staatliche Massnahmen getroffen werden.[^61]
+<sup>2</sup> Der Bundesrat setzt die Bedingungen fest, unter denen Stoffe und Stoffgemische sowie einfache und zusammengesetzte Präparate angeboten oder verkauft werden dürfen, sofern sie zur Verhütung oder Behandlung von Tierseuchen dienen, zu deren Bekämpfung staatliche Massnahmen getroffen werden.[^62]
 
-<sup>3</sup> Ist eine Prüfung von Erzeugnissen im Sinne von Absatz 2 vorgeschrieben, so hat der Hersteller oder Importeur deren Kosten zu tragen.[^62]
+<sup>3</sup> Ist eine Prüfung von Erzeugnissen im Sinne von Absatz 2 vorgeschrieben, so hat der Hersteller oder Importeur deren Kosten zu tragen.[^63]
 
 <sup>4</sup> Öffentliche und private Institute sowie Personen, die pathogene Mikroorganismen halten oder damit arbeiten, treffen alle Massnahmen, damit daraus keine Schäden bei Menschen und Tieren entstehen. Für Schadenfälle sind sie haftbar.
 
 <sup>5</sup> Die zuständigen kantonalen Stellen können Kontrollen vornehmen und Anordnungen treffen.
 
-###### Art. 28[^63]
+###### Art. 28[^64]
 
 ###### Art. 29 Grenzverkehr/Durchfuhr im Flugverkehr
 
 Für den Grenzverkehr und für die Durchfuhr im Flugverkehr kann der Bundesrat besondere, von den Artikeln 24–27 abweichende Bestimmungen aufstellen.
 
-###### Art. 30[^64] Hundekontrolle
+###### Art. 30[^65] Hundekontrolle
 
 <sup>1</sup> Hunde müssen gekennzeichnet sein. Der Bundesrat regelt die Kennzeichnung.
 
 <sup>2</sup> Die Hunde müssen in einer zentralen Datenbank registriert sein. Die Kantone sorgen für die Registrierung. Die Datenbank kann auch Daten über Hunde mit Verhaltensstörungen und über Tierhalteverbote enthalten.
 
-# V. Kosten der Tierseuchenbekämpfung[^65]
+# V. Kosten der Tierseuchenbekämpfung[^66]
 
-###### Art. 31 Kostenträger<sup>[^66]</sup>
+###### Art. 31 Kostenträger<sup>[^67]</sup>
 
-<sup>1</sup> Die Kantone, in denen sich die Tiere befinden, leisten die Entschädigungen für Tierverluste und übernehmen ganz oder teilweise die Bekämpfungskosten.[^67]
+<sup>1</sup> Die Kantone, in denen sich die Tiere befinden, leisten die Entschädigungen für Tierverluste und übernehmen ganz oder teilweise die Bekämpfungskosten.[^68]
 
-<sup>2</sup> …[^68]
+<sup>2</sup> …[^69]
 
-<sup>3</sup> Der Bund leistet die Entschädigungen für Tierverluste im Zusammenhang mit hochansteckenden Seuchen.[^69]
+<sup>3</sup> Der Bund leistet die Entschädigungen für Tierverluste im Zusammenhang mit hochansteckenden Seuchen.[^70]
 
-###### Art. 31a[^70] Finanzierung von Programmen zur Bekämpfung von Tierseuchen
+###### Art. 31a[^71] Finanzierung von Programmen zur Bekämpfung von Tierseuchen
 
 <sup>1</sup> Der Bundesrat kann vorsehen, dass für Programme zur Bekämpfung von Tierseuchen bei den Tierhaltern zeitlich befristet Abgaben erhoben werden.
 
@@ -374,17 +376,17 @@ Entschädigungen für Tierverluste werden geleistet für:
 - a. Tiere, die wegen einer Seuche umstehen oder abgetan werden müssen;
 - b. erkrankte Tiere, die wegen einer behördlich angeordneten Behandlung umstehen oder abgetan werden müssen;
 - c. Tiere, die auf behördliche Anordnung hin geschlachtet oder abgetan und entsorgt werden müssen, um der Ausdehnung einer Seuche vorzubeugen;
-- d. gesunde Tiere, die wegen eines vom zuständigen Organ der Tierseuchenpolizei angeordneten Eingriffs umstehen, geschlachtet oder abgetan und entsorgt werden müssen.[^71]
+- d. gesunde Tiere, die wegen eines vom zuständigen Organ der Tierseuchenpolizei angeordneten Eingriffs umstehen, geschlachtet oder abgetan und entsorgt werden müssen.[^72]
 
-<sup>1bis</sup> Der Bundesrat regelt, bei welchen andern Seuchen bestimmte Tierverluste von den Kantonen nicht entschädigt werden; er berücksichtigt dabei die Verbreitung der Seuche sowie das Ziel und die Möglichkeiten der Seuchenbekämpfung.[^72]
+<sup>1bis</sup> Der Bundesrat regelt, bei welchen andern Seuchen bestimmte Tierverluste von den Kantonen nicht entschädigt werden; er berücksichtigt dabei die Verbreitung der Seuche sowie das Ziel und die Möglichkeiten der Seuchenbekämpfung.[^73]
 
 <sup>2</sup> Leistet ein Kanton nach Massgabe der vorstehenden Bestimmungen Entschädigungen für Tierverluste an Tiereigentümer, die in anderen Kantonen wohnen, so steht dem entschädigenden Kanton das Recht des Rückgriffes auf die Wohnsitzkantone der Eigentümer für die Hälfte der geleisteten Schadenbeträge zu. Wenn die Ansteckung im Zeitpunkte der Einfuhr bereits bestand, erstreckt sich das Rückgriffsrecht gegenüber den Wohnsitzkantonen der Tiereigentümer auf die ganzen Schadenbeträge. Verständigungen zwischen den Kantonen bleiben vorbehalten. In Streitfällen entscheidet der Bundesrat als einzige Instanz.
 
 <sup>3</sup> Handelt es sich um Tiere, die an einer interkantonalen oder schweizerischen Ausstellung oder einem Markt in einem andern Kanton aufgeführt werden, so leistet der Wohnsitzkanton des Tiereigentümers die Entschädigung im Rahmen seiner Vorschriften.
 
-###### Art. 33[^73] Entschädigungen in speziellenFällen
+###### Art. 33[^74] Entschädigungen in speziellenFällen
 
-<sup>1</sup> Die Kantone können Entschädigungen leisten, auch wenn sie der Bund hiezu nicht verpflichtet. Artikel 36 ist sinngemäss anwendbar.[^74]
+<sup>1</sup> Die Kantone können Entschädigungen leisten, auch wenn sie der Bund hiezu nicht verpflichtet. Artikel 36 ist sinngemäss anwendbar.[^75]
 
 <sup>2</sup> Die Kantone können Entschädigungen an Verluste für Tiere leisten, die sich zur Sömmerung oder zu ähnlichen Zwecken mit Bewilligung des Kantonstierarztes vorübergehend im Ausland befinden und deren Eigentümer in der Schweiz Wohnsitz haben. Artikel 36 ist sinngemäss anwendbar.
 
@@ -399,11 +401,11 @@ Insbesondere werden keine Entschädigungen geleistet:
 - 1. für Hunde und Katzen, für Wild, exotische Tiere und solche von geringem Wert;
 - 2. für Tiere in zoologischen Gärten, Menagerien und ähnlichen Unternehmen;
 - 3. für Schlachttiere ausländischer Herkunft;
-- 4. …[^75]
+- 4. …[^76]
 - 5. für Tiere, die im Ausland wohnhaften Personen gehören und die sich nur vorübergehend, wie zum Zwecke der Sömmerung oder Winterung, in der Schweiz befinden;
 - 6. für Nutztiere ausländischer Herkunft, die in der Schweiz wohnhaften Personen gehören, wenn nicht der Nachweis erbracht wird, dass die Ansteckung erst nach der Einfuhr erfolgte.
 
-<sup>3</sup> …[^76]
+<sup>3</sup> …[^77]
 
 ###### Art. 35 Prämien für Wild
 
@@ -419,9 +421,9 @@ Für die Beseitigung von Wild, die behördlich angeordnet wird, um der Ausbreitu
 
 <sup>4</sup> Das BLV bestimmt im Einvernehmen mit den Kantonen, wie und unter welchen Bedingungen die nutzbaren Teile von umgestandenen oder geschlachteten Tieren verwertet werden sollen.
 
-###### Art. 37[^77]
+###### Art. 37[^78]
 
-###### Art. 38[^78] Kürzung, Verweigerung und Rückerstattung von <br>Beiträgen
+###### Art. 38[^79] Kürzung, Verweigerung und Rückerstattung von <br>Beiträgen
 
 <sup>1</sup> Die Beiträge können gekürzt oder verweigert werden, wenn der Beitragsberechtigte dieses Gesetz, die Ausführungsbestimmungen oder eine gestützt darauf erlassene Verfügung verletzt.
 
@@ -429,23 +431,23 @@ Für die Beseitigung von Wild, die behördlich angeordnet wird, um der Ausbreitu
 
 <sup>3</sup> Zu Unrecht bezogene Beiträge sind unabhängig von der Anwendung der Strafbestimmungen zurückzuerstatten oder zu verrechnen.
 
-###### Art. 39 und 40[^79]
+###### Art. 39 und 40[^80]
 
-###### Art. 41[^80]
+###### Art. 41[^81]
 
-###### Art. 42[^81] Forschung, Diagnostik, Impfstoffe[^82]
+###### Art. 42[^82] Forschung, Diagnostik, Impfstoffe[^83]
 
 <sup>1</sup>
 
 Der Bund:
 
 - a. erforscht und beschafft die für die Anwendung dieses Gesetzes erforderlichen wissenschaftlichen Grundlagen, wobei Fachleute und Institute ausserhalb der Bundesverwaltung damit betraut werden können;
-- b.[^83] betreibt für die Erforschung und Diagnostik hochansteckender Seuchen das Institut für Virologie und Immunologie (IVI);
+- b.[^84] betreibt für die Erforschung und Diagnostik hochansteckender Seuchen das Institut für Virologie und Immunologie (IVI);
 - c. bezeichnet das für die Überwachung der Diagnostik einer Tierseuche notwendige nationale Referenzlaboratorium; er kann Laboratorien ausserhalb der Bundesverwaltung mit dieser Aufgabe betrauen;
 - d. erteilt an Laboratorien die Bewilligung zur Diagnostik von Seuchen im Rahmen der Tierseuchenbekämpfung;
 - e. kann Untersuchungsmethoden für die Diagnostik von Tierseuchen vorschreiben;
-- f.[^84] kann Impfstoffe gegen Tierseuchen beschaffen und sie unentgeltlich oder verbilligt abgeben;
-- g.[^85] kann Impfstoffbanken betreiben.
+- f.[^85] kann Impfstoffe gegen Tierseuchen beschaffen und sie unentgeltlich oder verbilligt abgeben;
+- g.[^86] kann Impfstoffbanken betreiben.
 
 <sup>2</sup> Der Bundesrat kann dem IVI weitere Aufgaben im Zusammenhang mit der Tierseuchenbekämpfung übertragen.
 
@@ -454,9 +456,9 @@ Der Bund:
 Das IVI kann gewerbliche Leistungen anbieten. Das Angebot muss folgende Voraussetzungen erfüllen:
 
 - a. Die Leistungen müssen in einem engen Zusammenhang mit den Forschungsbereichen oder den Vollzugsaufgaben des IVI stehen.
-- b. Die Leistungen dürfen nicht unter den Gestehungskosten erbracht und nicht mit Erträgen aus dem Grundangebot verbilligt werden.[^86]
+- b. Die Leistungen dürfen nicht unter den Gestehungskosten erbracht und nicht mit Erträgen aus dem Grundangebot verbilligt werden.[^87]
 
-###### Art. 43[^87]
+###### Art. 43[^88]
 
 ###### Art. 44 Viehversicherungskassen
 
@@ -464,13 +466,13 @@ Der Bundesrat bestimmt, ob und inwieweit in Seuchenfällen neben den in diesem A
 
 ###### Art. 45 Rückerstattung
 
-<sup>1</sup> Zu Unrecht bezogene Entschädigungen können zurückgefordert werden.[^88]
+<sup>1</sup> Zu Unrecht bezogene Entschädigungen können zurückgefordert werden.[^89]
 
-<sup>2</sup> Die Rückerstattungsansprüche verjähren mit Ablauf von drei Jahren, nachdem die zuständigen Organe vom Anspruch Kenntnis erlangt haben, spätestens jedoch innert zehn Jahren seit dem Entstehen des Anspruches.[^89]
+<sup>2</sup> Die Rückerstattungsansprüche verjähren mit Ablauf von drei Jahren, nachdem die zuständigen Organe vom Anspruch Kenntnis erlangt haben, spätestens jedoch innert zehn Jahren seit dem Entstehen des Anspruches.[^90]
 
-<sup>3</sup> Hat der Empfänger durch sein Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Rückerstattung frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.[^90]
+<sup>3</sup> Hat der Empfänger durch sein Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Rückerstattung frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.[^91]
 
-# Va.[^91] Beiträge zur Entsorgung tierischer Nebenprodukte
+# Va.[^92] Beiträge zur Entsorgung tierischer Nebenprodukte
 
 ###### Art. 45a
 
@@ -482,9 +484,9 @@ Der Bundesrat bestimmt, ob und inwieweit in Seuchenfällen neben den in diesem A
 
 <sup>4</sup> Beiträge an die Schlachtbetriebe werden nur dann ausgerichtet, wenn die tierischen Nebenprodukte in zugelassenen Entsorgungsbetrieben entsorgt worden sind. Der Schlachtbetrieb muss dies anhand von Verträgen und der Rechnungen der Entsorgungsbetriebe belegen.
 
-<sup>5</sup> Die Summe der Beiträge darf die Einnahmen aus der Versteigerung der Zollkontingente für Schlachtvieh und Fleisch nach Artikel 48 des Landwirtschaftsgesetzes vom 29. April 1998[^92] nicht übersteigen.
+<sup>5</sup> Die Summe der Beiträge darf die Einnahmen aus der Versteigerung der Zollkontingente für Schlachtvieh und Fleisch nach Artikel 48 des Landwirtschaftsgesetzes vom 29. April 1998[^93] nicht übersteigen.
 
-# Vb.[^93] Informationssysteme
+# Vb.[^94] Informationssysteme
 
 ###### Art. 45b Tierverkehrsdatenbank
 
@@ -520,7 +522,7 @@ Das BLV betreibt zur Unterstützung des Vollzugs der Gesetzgebung in den Bereich
 Die folgenden Stellen und Personen können im Rahmen ihrer gesetzlichen Aufgaben Daten in den Informationssystemen nach Artikel 45*c* Absatz 1 Buchstaben a und b online bearbeiten:
 
 - a. das BLV und das BLW: zur Gewährleistung der Sicherheit und der Hygiene von Lebensmitteln, der Futtermittelsicherheit, der Tiergesundheit und des Tierschutzes sowie einer einwandfreien Primärproduktion;
-- b. das BAZG[^94]: zur Gewährleistung der Sicherheit und der Hygiene von Lebensmitteln, der Futtermittelsicherheit, der Tiergesundheit und des Tierschutzes sowie einer einwandfreien Primärproduktion im Zusammenhang mit dem Verbringen von Waren ins Zollgebiet oder aus dem Zollgebiet;
+- b. das BAZG[^95]: zur Gewährleistung der Sicherheit und der Hygiene von Lebensmitteln, der Futtermittelsicherheit, der Tiergesundheit und des Tierschutzes sowie einer einwandfreien Primärproduktion im Zusammenhang mit dem Verbringen von Waren ins Zollgebiet oder aus dem Zollgebiet;
 - c. die kantonalen Vollzugsbehörden sowie Dritte, die mit Vollzugsaufgaben betraut sind: zur Erfüllung der Aufgaben in ihrem jeweiligen Zuständigkeitsbereich.
 
 <sup>3</sup> Der Bundesrat kann vorsehen, dass weitere Bundesstellen im Rahmen ihrer gesetzlichen Aufgaben Daten in den Informationssystemen nach Artikel 45*c*Absatz 1 Buchstaben a und b online abrufen können.
@@ -546,19 +548,19 @@ Der Bundesrat regelt für die Tierverkehrsdatenbank sowie die Informationssystem
 - g. die Pflicht zur Aufbewahrung und Vernichtung der Daten;
 - h. die Archivierung der Daten.
 
-# VI. Strafbestimmungen[^95]
+# VI. Strafbestimmungen[^96]
 
-###### Art. 46[^96]
+###### Art. 46[^97]
 
-###### Art. 47[^97] Übertretungen und Vergehen
+###### Art. 47[^98] Übertretungen und Vergehen
 
-<sup>1</sup> Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch[^98] vorliegt, wird mit Busse bis zu 40 000 Franken bestraft, wer vorsätzlich den Bestimmungen der Artikel 10, 11, 12, 20, 24, 25 und 27 zuwiderhandelt.
+<sup>1</sup> Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch[^99] vorliegt, wird mit Busse bis zu 40 000 Franken bestraft, wer vorsätzlich den Bestimmungen der Artikel 10, 11, 12, 20, 24, 25 und 27 zuwiderhandelt.
 
 <sup>2</sup> In schweren Fällen ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
 
 <sup>3</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 20 000 Franken.
 
-###### Art. 48[^99] Übertretungen
+###### Art. 48[^100] Übertretungen
 
 <sup>1</sup> Mit Busse wird bestraft, wer vorsätzlich den Bestimmungen der Artikel 13 Absatz 2, 14 Absätze 1 und 3, 15 Absatz 1, 15*a*Absatz 2, 16, 18 Absätze 1 und 2, 21, 23 und 30 zuwiderhandelt.
 
@@ -566,43 +568,43 @@ Der Bundesrat regelt für die Tierverkehrsdatenbank sowie die Informationssystem
 
 <sup>3</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 5000 Franken.
 
-###### Art. 48a[^100] Zuwiderhandlung gegen eine Verfügung
+###### Art. 48a[^101] Zuwiderhandlung gegen eine Verfügung
 
 Mit Busse wird bestraft, wer vorsätzlich einer unter Hinweis auf die Strafandrohung dieses Artikels an ihn gerichteten Verfügung zuwiderhandelt.
 
-###### Art. 48b[^101] Widerhandlungen in Geschäftsbetrieben
+###### Art. 48b[^102] Widerhandlungen in Geschäftsbetrieben
 
-Die Bestimmungen über Widerhandlungen in Geschäftsbetrieben nach den Artikeln 6 und 7 des Bundesgesetzes vom 22. März 1974[^102] über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
+Die Bestimmungen über Widerhandlungen in Geschäftsbetrieben nach den Artikeln 6 und 7 des Bundesgesetzes vom 22. März 1974[^103] über das Verwaltungsstrafrecht gelten auch bei der Strafverfolgung durch kantonale Behörden.
 
 ###### Art. 49 Nachzahlung von Gebühren
 
 Der Täter kann überdies zur Bezahlung der umgangenen Gebühren verurteilt werden.
 
-###### Art. 50 und 51[^103]
+###### Art. 50 und 51[^104]
 
-###### Art. 52[^104] Strafverfolgung
+###### Art. 52[^105] Strafverfolgung
 
 <sup>1</sup> Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
 
-<sup>2</sup> Das BLV verfolgt und beurteilt Widerhandlungen bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten, die an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^105] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^106] vor, so verfolgt und beurteilt das BAZG die Widerhandlungen.[^107]
+<sup>2</sup> Das BLV verfolgt und beurteilt Widerhandlungen bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten, die an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^106] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^107] vor, so verfolgt und beurteilt das BAZG die Widerhandlungen.[^108]
 
-<sup>3</sup> Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009 vor, so verfolgt und beurteilt das BAZG die Widerhandlungen.[^108]
+<sup>3</sup> Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009 vor, so verfolgt und beurteilt das BAZG die Widerhandlungen.[^109]
 
-<sup>4</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^109] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Tierschutzgesetz vom 16. Dezember 2005[^110], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^111], das Jagdgesetz vom 20. Juni 1986[^112] oder das Bundesgesetz vom 21. Juni 1991[^113] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^114]
+<sup>4</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^110] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Tierschutzgesetz vom 16. Dezember 2005[^111], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^112], das Jagdgesetz vom 20. Juni 1986[^113] oder das Bundesgesetz vom 21. Juni 1991[^114] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^115]
 
 # VII. Vollzugs‑, Schluss- und Übergangsbestimmungen
 
 ###### Art. 53 Befugnisse des Bundesrates
 
-<sup>1</sup> Der Bundesrat erlässt zum Vollzug dieses Gesetzes die erforderlichen Vorschriften.[^115]
+<sup>1</sup> Der Bundesrat erlässt zum Vollzug dieses Gesetzes die erforderlichen Vorschriften.[^116]
 
-<sup>1bis</sup> Er regelt die Aus- und Weiterbildung der Personen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.[^116]
+<sup>1bis</sup> Er regelt die Aus- und Weiterbildung der Personen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.[^117]
 
 <sup>2</sup> Der Bundesrat übt die Aufsicht aus über den Vollzug dieses Gesetzes durch die Kantone.
 
-<sup>3</sup> Er kann die Kantone verpflichten, den Bund über Vollzugsmassnahmen und über Kontroll- und Untersuchungsergebnisse zu informieren.[^117]
+<sup>3</sup> Er kann die Kantone verpflichten, den Bund über Vollzugsmassnahmen und über Kontroll- und Untersuchungsergebnisse zu informieren.[^118]
 
-###### Art. 53a[^118] Übernahme international harmonisierter Vorschriften <br>und Normen
+###### Art. 53a[^119] Übernahme international harmonisierter Vorschriften <br>und Normen
 
 <sup>1</sup> Der Bundesrat berücksichtigt beim Erlass seiner Bestimmungen international harmonisierte Richtlinien und Empfehlungen sowie international harmonisierte technische Vorschriften und Normen.
 
@@ -610,7 +612,7 @@ Der Täter kann überdies zur Bezahlung der umgangenen Gebühren verurteilt werd
 
 <sup>3</sup> Ausnahmsweise kann er eine besondere Art der Veröffentlichung der für anwendbar erklärten Vorschriften und Normen festlegen und bestimmen, dass auf eine Übersetzung in die Amtssprachen verzichtet wird.
 
-###### Art. 53b[^119] Internationale Zusammenarbeit
+###### Art. 53b[^120] Internationale Zusammenarbeit
 
 <sup>1</sup> Der Bundesrat kann völkerrechtliche Verträge abschliessen über die Diagnostik, die Ausbildung, die Durchführung von Kontrollen, die Entwicklungszusammenarbeit und den Informationsaustausch im Bereich der Tiergesundheit.
 
@@ -618,15 +620,15 @@ Der Täter kann überdies zur Bezahlung der umgangenen Gebühren verurteilt werd
 
 ###### Art. 54 Vollzug
 
-<sup>1</sup> Soweit dieses Gesetz oder die Vorschriften des Bundesrates keine Ausnahmen vorsehen, ist der Vollzug Sache der Kantone; für die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen ist er Sache des Bundes.[^120]
+<sup>1</sup> Soweit dieses Gesetz oder die Vorschriften des Bundesrates keine Ausnahmen vorsehen, ist der Vollzug Sache der Kantone; für die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen ist er Sache des Bundes.[^121]
 
-<sup>1bis</sup> Werden strafbare Verstösse gegen die Vorschriften dieses Gesetzes festgestellt, so erstatten die für den Vollzug zuständigen Behörden Strafanzeige.[^121]
+<sup>1bis</sup> Werden strafbare Verstösse gegen die Vorschriften dieses Gesetzes festgestellt, so erstatten die für den Vollzug zuständigen Behörden Strafanzeige.[^122]
 
-<sup>1ter</sup> In leichten Fällen kann die für den Vollzug zuständige Behörde auf eine Strafanzeige verzichten.[^122]
+<sup>1ter</sup> In leichten Fällen kann die für den Vollzug zuständige Behörde auf eine Strafanzeige verzichten.[^123]
 
-<sup>2</sup> Massnahmen eines Kantons, die den Verkehr mit andern Kantonen betreffen, sind nur mit Zustimmung des Eidgenössischen Departements des Innern (EDI)[^123] zulässig.
+<sup>2</sup> Massnahmen eines Kantons, die den Verkehr mit andern Kantonen betreffen, sind nur mit Zustimmung des Eidgenössischen Departements des Innern (EDI)[^124] zulässig.
 
-###### Art. 54a[^124]
+###### Art. 54a[^125]
 
 ###### Art. 55 Disziplinarverfahren
 
@@ -638,17 +640,17 @@ Ohne Rücksicht auf die Einleitung oder den Ausgang eines allfälligen Strafverf
 
 <sup>2</sup> Die Gebühren, die für die Untersuchungen von Tieren, Fleisch und andern tierischen Stoffen an der Zollgrenze sowie für die Prüfung der Erzeugnisse gemäss Artikel 27 Absatz 3 erhoben werden, sind zur Deckung der dem Bunde aus diesem Gesetze erwachsenden Ausgaben bestimmt.
 
-<sup>3</sup> Die Kantone erheben Gebühren für die Kontrollen zur Überwachung des schweizerischen Viehbestandes (Art. 57 Abs. 3 Bst. c), die zu Beanstandungen geführt haben.[^125]
+<sup>3</sup> Die Kantone erheben Gebühren für die Kontrollen zur Überwachung des schweizerischen Viehbestandes (Art. 57 Abs. 3 Bst. c), die zu Beanstandungen geführt haben.[^126]
 
-###### Art. 56a[^126] Schlachtabgabe
+###### Art. 56a[^127] Schlachtabgabe
 
-<sup>1</sup> Wer Tiere der Rinder-, Schaf-, Ziegen- und Schweinegattung zur Schlachtung bringt, hat für jedes Tier eine Abgabe zu entrichten.[^127]
+<sup>1</sup> Wer Tiere der Rinder-, Schaf-, Ziegen- und Schweinegattung zur Schlachtung bringt, hat für jedes Tier eine Abgabe zu entrichten.[^128]
 
 <sup>2</sup> Der Bundesrat legt die Abgaben unter Berücksichtigung des Schlachtwertes nach Tierkategorien abgestuft fest. Er regelt die Erhebung der Abgaben.
 
-<sup>3</sup> Der Bund verwendet den Ertrag aus den Abgaben für die Abgeltung an die Kantone für das nationale Überwachungsprogramm nach Artikel 57*a*.[^128]
+<sup>3</sup> Der Bund verwendet den Ertrag aus den Abgaben für die Abgeltung an die Kantone für das nationale Überwachungsprogramm nach Artikel 57*a*.[^129]
 
-###### Art. 57[^129] Befugnisse des BLV
+###### Art. 57[^130] Befugnisse des BLV
 
 <sup>1</sup> Das BLV kann Ausführungsvorschriften technischer Art erlassen.
 
@@ -657,19 +659,19 @@ Ohne Rücksicht auf die Einleitung oder den Ausgang eines allfälligen Strafverf
 Es kann in dringlichen Fällen:
 
 - a. zeitlich beschränkte Vorschriften erlassen, wenn überraschend eine bisher nicht geregelte Tierseuche auftritt oder auf die Schweiz überzugreifen droht;
-- b.[^130] vorübergehende Massnahmen nach Artikel 10 Absatz 1 Ziffern 4 und 6 landesweit oder für bestimmte Gebiete anordnen, wenn eine hochansteckende Seuche auftritt oder auf die Schweiz überzugreifen droht.[^131]
+- b.[^131] vorübergehende Massnahmen nach Artikel 10 Absatz 1 Ziffern 4 und 6 landesweit oder für bestimmte Gebiete anordnen, wenn eine hochansteckende Seuche auftritt oder auf die Schweiz überzugreifen droht.[^132]
 
 <sup>3</sup>
 
 Das BLV:
 
 - a. nimmt die durch die internationale Zusammenarbeit bedingten Aufgaben wahr; es erstattet namentlich die notwendigen Meldungen, leistet Amtshilfe und beteiligt sich an amtlichen Inspektionen;
-- b.[^132] fördert die Tierseuchenprävention; es führt insbesondere Projekte und andere Aktivitäten zur Stärkung der Tiergesundheit sowie zur Früherkennung und Überwachung von Tierseuchen durch;
-- c.[^133] legt zur Überwachung des schweizerischen Tierbestandes gemeinsam mit den Kantonen jährlich ein nationales Überwachungsprogramm fest.
+- b.[^133] fördert die Tierseuchenprävention; es führt insbesondere Projekte und andere Aktivitäten zur Stärkung der Tiergesundheit sowie zur Früherkennung und Überwachung von Tierseuchen durch;
+- c.[^134] legt zur Überwachung des schweizerischen Tierbestandes gemeinsam mit den Kantonen jährlich ein nationales Überwachungsprogramm fest.
 
-<sup>4</sup> Für das nationale Überwachungsprogramm bestimmt es im Einvernehmen mit den Kantonen die Betriebe, die von ihnen kontrolliert werden müssen, und die Tierseuchen, auf welche hin die Tiere untersucht werden müssen. Es legt die Kriterien für die Kontrollen fest und schreibt vor, was ihm zu melden ist.[^134]
+<sup>4</sup> Für das nationale Überwachungsprogramm bestimmt es im Einvernehmen mit den Kantonen die Betriebe, die von ihnen kontrolliert werden müssen, und die Tierseuchen, auf welche hin die Tiere untersucht werden müssen. Es legt die Kriterien für die Kontrollen fest und schreibt vor, was ihm zu melden ist.[^135]
 
-###### Art. 57a[^135] Abgeltung für das nationale Überwachungsprogramm
+###### Art. 57a[^136] Abgeltung für das nationale Überwachungsprogramm
 
 <sup>1</sup> Die Leistungen der Kantone nach Artikel 57 Absätze 3 Buchstabe c und 4 werden durch einen Pauschalbeitrag zur teilweisen Deckung der Kosten des nationalen Überwachungsprogramms abgegolten.
 
@@ -685,13 +687,13 @@ Die Vorschriften des Bundes über Tiere, die in militärischen Kursen, Truppenü
 
 <sup>2</sup> Hat ein Kanton die notwendigen Anordnungen nicht rechtzeitig getroffen, so erlässt der Bundesrat vorläufig die erforderlichen Verordnungen anstelle des Kantons.
 
-###### Art. 59a[^136] Ersatzvornahme
+###### Art. 59a[^137] Ersatzvornahme
 
 <sup>1</sup> Das EDI erlässt anstelle säumiger Kantone die allgemeinverbindlichen Anordnungen, die nach Bundesrecht zur Seuchenbekämpfung notwendig sind.
 
 <sup>2</sup> Das BLV verfügt anstelle säumiger kantonaler Vollzugsorgane im Einzelfall die notwendigen Massnahmen.
 
-###### Art. 59b[^137] Einsprache
+###### Art. 59b[^138] Einsprache
 
 <sup>1</sup> Verfügungen des BLV können mit Einsprache angefochten werden.
 
@@ -699,7 +701,7 @@ Die Vorschriften des Bundes über Tiere, die in militärischen Kursen, Truppenü
 
 <sup>3</sup> Die Einsprachefrist beträgt 10 Tage.
 
-###### Art. 60[^138] Mitteilung
+###### Art. 60[^139] Mitteilung
 
 Die Kantone bringen die Ausführungsvorschriften dem EDI zur Kenntnis.
 
@@ -707,163 +709,164 @@ Die Kantone bringen die Ausführungsvorschriften dem EDI zur Kenntnis.
 
 <sup>1</sup> Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-<sup>2</sup> Auf den nämlichen Zeitpunkt sind alle diesem Gesetz widersprechenden Vorschriften aufgehoben, insbesondere das Bundesgesetz vom 13. Juni 1917[^139] betreffend die Bekämpfung von Tierseuchen und das Bundesgesetz vom 28. September 1962[^140] über die Bekämpfung der Rindertuberkulose.
+<sup>2</sup> Auf den nämlichen Zeitpunkt sind alle diesem Gesetz widersprechenden Vorschriften aufgehoben, insbesondere das Bundesgesetz vom 13. Juni 1917[^140] betreffend die Bekämpfung von Tierseuchen und das Bundesgesetz vom 28. September 1962[^141] über die Bekämpfung der Rindertuberkulose.
 
 <sup>3</sup> Die aufgehobenen Bestimmungen bleiben auf alle während ihrer Gültigkeitsdauer eingetretenen Tatsachen anwendbar.
 
-###### Art. 62[^141]
+###### Art. 62[^142]
 
-###### Art. 62a[^142] Koordinationsbestimmung
+###### Art. 62a[^143] Koordinationsbestimmung
 
-Unabhängig davon, ob das Bundesgesetz vom 16. März 2012[^143] über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES) oder die Änderung vom 16. März 2012 des TSG zuerst in Kraft tritt, wird Artikel 52 TSG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt geändert:
+Unabhängig davon, ob das Bundesgesetz vom 16. März 2012[^144] über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES) oder die Änderung vom 16. März 2012 des TSG zuerst in Kraft tritt, wird Artikel 52 TSG mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie folgt geändert:
 
-…[^144]
+…[^145]
 
-Datum des Inkrafttretens: <br>Art. 53 Abs. 1: 1. Jan. 1967[^145] <br>die übrigen Bestimmungen: 1. Januar 1968[^146]
+Datum des Inkrafttretens: <br>Art. 53 Abs. 1: 1. Jan. 1967[^146] <br>die übrigen Bestimmungen: 1. Januar 1968[^147]
 
 [^1]: Fassung des Tit. gemäss Ziff. I des BG vom 19. Dez. 1975, in Kraft seit 1. Juli 1977 (AS 1977 1187; BBl 1975 II 106).
 [^2]: SR 101
 [^3]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^4]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^5]: Randtitel in Sachüberschrift umgewandelt gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^6]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^7]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^4]: BBl 1965 II 1058
+[^5]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^6]: Randtitel in Sachüberschrift umgewandelt gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^7]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
 [^8]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^9]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
-[^10]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^9]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^10]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
 [^11]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^12]: Fassung gemäss Anhang Ziff. II 7 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
-[^13]: SR 817.0
-[^14]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^15]: Fassung gemäss Anhang Ziff. II 7 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
-[^16]: Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^17]: Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Jan. 2014 (AS 2013 907; BBl 2011 7027).
-[^18]: Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^19]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021, Abs. 1 und 5–7 in Kraft seit 1. Jan. 2022 (AS 2020 5749; 2021 680; BBl 2019 4175).
-[^20]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^21]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^22]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^12]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^13]: Fassung gemäss Anhang Ziff. II 7 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
+[^14]: SR 817.0
+[^15]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^16]: Fassung gemäss Anhang Ziff. II 7 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
+[^17]: Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^18]: Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Jan. 2014 (AS 2013 907; BBl 2011 7027).
+[^19]: Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^20]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021, Abs. 1 und 5–7 in Kraft seit 1. Jan. 2022 (AS 2020 5749; 2021 680; BBl 2019 4175).
+[^21]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^22]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
 [^23]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
 [^24]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
 [^25]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^26]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
-[^27]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^28]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^26]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^27]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
+[^28]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
 [^29]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^30]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^31]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1975 (AS 1977 1187; BBl 1975 II 106). Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^32]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980 (AS 1980 1976; BBl 1980 I 477). Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^33]: Eingefügt durch Art. 59 Ziff. 2 des Lebensmittelgesetzes, in Kraft seit 1. Juli 1995 (AS 1995 1469; BBl 1989 I 893).
-[^34]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
-[^35]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^36]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1975, in Kraft seit 1. Juli 1977 (AS 1977 1187; BBl 1975 II 106).
-[^37]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1975 (AS 1977 1187; BBl 1975 II 106). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^38]: Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999 (AS 1999 1347; BBl 1996 IV I).
+[^30]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^31]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^32]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1975 (AS 1977 1187; BBl 1975 II 106). Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^33]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980 (AS 1980 1976; BBl 1980 I 477). Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^34]: Eingefügt durch Art. 59 Ziff. 2 des Lebensmittelgesetzes, in Kraft seit 1. Juli 1995 (AS 1995 1469; BBl 1989 I 893).
+[^35]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
+[^36]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^37]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1975, in Kraft seit 1. Juli 1977 (AS 1977 1187; BBl 1975 II 106).
+[^38]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1975 (AS 1977 1187; BBl 1975 II 106). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
 [^39]: Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999 (AS 1999 1347; BBl 1996 IV I).
-[^40]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^41]: Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999 (AS 1999 1347; BBl 1996 IV I).
-[^42]: Fassung des vierten Satzes gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
-[^43]: Eingefügt durch Ziff. I des BG vom 26. Juni 1998 (AS 1999 1347; BBl 1996 IV I). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 5749; 2021 680; BBl 2019 4175).
-[^44]: Eingefügt durch Ziff. I des BG vom 26. Juni 1998 (AS 1999 1347; BBl 1996 IV I). Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^45]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^46]: Aufgehoben durch Ziff. I des BG vom 26. Juni 1998, mit Wirkung seit 1. Juli 1999 (AS 1999 1347; BBl 1996 IV I).
-[^47]: Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999 (AS 1999 1347; BBl 1996 IV I).
-[^48]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4237; BBl 2002 4721).
-[^49]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2014 (AS 2008 2269, 2013 943; BBl 2006 6337).
-[^50]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^40]: Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999 (AS 1999 1347; BBl 1996 IV I).
+[^41]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
+[^42]: Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999 (AS 1999 1347; BBl 1996 IV I).
+[^43]: Fassung des vierten Satzes gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
+[^44]: Eingefügt durch Ziff. I des BG vom 26. Juni 1998 (AS 1999 1347; BBl 1996 IV I). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 5749; 2021 680; BBl 2019 4175).
+[^45]: Eingefügt durch Ziff. I des BG vom 26. Juni 1998 (AS 1999 1347; BBl 1996 IV I). Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
+[^46]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
+[^47]: Aufgehoben durch Ziff. I des BG vom 26. Juni 1998, mit Wirkung seit 1. Juli 1999 (AS 1999 1347; BBl 1996 IV I).
+[^48]: Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999 (AS 1999 1347; BBl 1996 IV I).
+[^49]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4237; BBl 2002 4721).
+[^50]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2014 (AS 2008 2269, 2013 943; BBl 2006 6337).
 [^51]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^52]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
-[^53]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^54]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^55]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^56]: Fassung gemäss Ziff. I 34 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^57]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
-[^58]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^59]: Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^60]: Aufgehoben durch Anhang Ziff. II 9 des Heilmittelgesetzes vom 15. Dez. 2000, mit Wirkung seit 1. Jan. 2002 (AS 2001 2790; BBl 1999 3452).
-[^61]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^62]: Fassung gemäss Anhang Ziff. II 9 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2002 (AS 2001 2790; BBl 1999 3452).
-[^63]: Aufgehoben durch Ziff. I des BG vom 26. Juni 1998, mit Wirkung seit 1. Juli 1999 (AS 1999 1347; BBl 1996 IV I).
-[^64]: Fassung und gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
-[^65]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^52]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^53]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
+[^54]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^55]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^56]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
+[^57]: Fassung gemäss Ziff. I 34 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^58]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
+[^59]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^60]: Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^61]: Aufgehoben durch Anhang Ziff. II 9 des Heilmittelgesetzes vom 15. Dez. 2000, mit Wirkung seit 1. Jan. 2002 (AS 2001 2790; BBl 1999 3452).
+[^62]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^63]: Fassung gemäss Anhang Ziff. II 9 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2002 (AS 2001 2790; BBl 1999 3452).
+[^64]: Aufgehoben durch Ziff. I des BG vom 26. Juni 1998, mit Wirkung seit 1. Juli 1999 (AS 1999 1347; BBl 1996 IV I).
+[^65]: Fassung und gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
 [^66]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
 [^67]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^68]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1975 (AS 1977 1187; BBl 1975 II 106). Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^69]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^70]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^71]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^72]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^73]: Fassung gemäss Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
-[^74]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^75]: Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^76]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1975 (AS 1977 1187; BBl 1975 II 106). Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^77]: Aufgehoben durch Ziff. I des BG vom 20. Juni 1980, mit Wirkung seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
-[^78]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4237; BBl 2002 4721).
-[^79]: Aufgehoben durch Ziff. I des BG vom 20. Juni 1980, mit Wirkung seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
-[^80]: Aufgehoben durch Ziff. I des BG vom 19. Dez. 1975, mit Wirkung seit 1. Juli 1977 (AS 1977 1187; BBl 1975 II 106).
-[^81]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^82]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^68]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^69]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1975 (AS 1977 1187; BBl 1975 II 106). Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^70]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^71]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^72]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^73]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^74]: Fassung gemäss Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
+[^75]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^76]: Aufgehoben durch Ziff. I des BG vom 16. März 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^77]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1975 (AS 1977 1187; BBl 1975 II 106). Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^78]: Aufgehoben durch Ziff. I des BG vom 20. Juni 1980, mit Wirkung seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
+[^79]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4237; BBl 2002 4721).
+[^80]: Aufgehoben durch Ziff. I des BG vom 20. Juni 1980, mit Wirkung seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
+[^81]: Aufgehoben durch Ziff. I des BG vom 19. Dez. 1975, mit Wirkung seit 1. Juli 1977 (AS 1977 1187; BBl 1975 II 106).
+[^82]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
 [^83]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^84]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^84]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
 [^85]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^86]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
-[^87]: Aufgehoben durch Ziff. I des BG vom 20. Juni 1980, mit Wirkung seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
-[^88]: Fassung gemäss Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
-[^89]: Fassung gemäss Anhang Ziff. 26 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^86]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^87]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBl 2006 6337).
+[^88]: Aufgehoben durch Ziff. I des BG vom 20. Juni 1980, mit Wirkung seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
+[^89]: Fassung gemäss Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
 [^90]: Fassung gemäss Anhang Ziff. 26 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^91]: Eingefügt durch Anhang Ziff. 8 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^92]: SR 910.1
-[^93]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021, Art. 45b Abs. 4 in Kraft seit 1. Jan. 2022 (AS 2020 5749; 2021 680; BBl 2019 4175).
-[^94]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^95]: Fassung gemäss Anhang Ziff. 126 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^96]: Aufgehoben durch Anhang Ziff. 126 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^97]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^98]: SR 311.0
-[^99]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^100]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1975 (AS 1977 1187; BBl 1975 II 106). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^101]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^102]: SR 313.0
-[^103]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^104]: Fassung gemäss Anhang 2 des BG vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095; BBl 2011 6985).
-[^105]: SR 631.0
-[^106]: SR 641.20
-[^107]: Fassung gemäss Ziff. I 34 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^91]: Fassung gemäss Anhang Ziff. 26 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^92]: Eingefügt durch Anhang Ziff. 8 des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^93]: SR 910.1
+[^94]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021, Art. 45b Abs. 4 in Kraft seit 1. Jan. 2022 (AS 2020 5749; 2021 680; BBl 2019 4175).
+[^95]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^96]: Fassung gemäss Anhang Ziff. 126 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^97]: Aufgehoben durch Anhang Ziff. 126 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^98]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
+[^99]: SR 311.0
+[^100]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
+[^101]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1975 (AS 1977 1187; BBl 1975 II 106). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
+[^102]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
+[^103]: SR 313.0
+[^104]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
+[^105]: Fassung gemäss Anhang 2 des BG vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095; BBl 2011 6985).
+[^106]: SR 631.0
+[^107]: SR 641.20
 [^108]: Fassung gemäss Ziff. I 34 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^109]: SR 453
-[^110]: SR 455
-[^111]: SR 817.0
-[^112]: SR 922.0
-[^113]: SR 923.0
-[^114]: Fassung gemäss Anhang Ziff. II 7 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
-[^115]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^116]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^109]: Fassung gemäss Ziff. I 34 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^110]: SR 453
+[^111]: SR 455
+[^112]: SR 817.0
+[^113]: SR 922.0
+[^114]: SR 923.0
+[^115]: Fassung gemäss Anhang Ziff. II 7 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
+[^116]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
 [^117]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^118]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBL 2006 6337).
-[^119]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^120]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^121]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^118]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^119]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008 (AS 2008 2269; BBL 2006 6337).
+[^120]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^121]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
 [^122]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^123]: Ausdruck gemäss Ziff. I 29 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^124]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007 (AS 2008 2269; BBl 2006 6337). Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^125]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4237; BBl 2002 4721).
-[^126]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2014 (AS 2008 2269, 2013 943; BBl 2006 6337).
-[^127]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Jan. 2014 (AS 2013 907; BBl 2011 7027).
-[^128]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^129]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
-[^130]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^131]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 AS 2003 4237; BBl 2002 4721).
-[^132]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^133]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003 (AS 2003 4237; BBl 2002 4721). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^134]: Eingefügt durch Ziff. I des BG vom 16. März 2012 (AS 2013 907; BBl 2011 7027). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
-[^135]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021, Abs. 2 in Kraft seit 1. Nov. 2022 (AS 2020 5749; 2022 486; BBl 2019 4175).
-[^136]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
-[^137]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^138]: Fassung gemäss Ziff. II 53 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^139]: [BS 9 261; AS 1950 II 1482 Art. 12 Abs. 2 1523, 1954 559 Ziff. I 1 937 Art. 1 Abs. 1, 1956 134 Art. 1 1203, 1959 620]
-[^140]: [AS 1963 185]
-[^141]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980 (AS 1980 1776; BBl 1980 I 477). Aufgehoben durch Anhang Ziff. 8 des BG vom 22. März 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
-[^142]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
-[^143]: SR 453; BBl 2012 3465
-[^144]: Die Änd. kann unter AS 2013 907 konsultiert werden.
-[^145]: BRB vom 16. Dez. 1966
-[^146]: BRB vom 15. Dez. 1967 (AS 1967 2115)
+[^123]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^124]: Ausdruck gemäss Ziff. I 29 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^125]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007 (AS 2008 2269; BBl 2006 6337). Aufgehoben durch Anhang 2 Ziff. 6 des BG vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^126]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4237; BBl 2002 4721).
+[^127]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Jan. 2014 (AS 2008 2269, 2013 943; BBl 2006 6337).
+[^128]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Jan. 2014 (AS 2013 907; BBl 2011 7027).
+[^129]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
+[^130]: Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995 (AS 1995 3711; BBl 1993 I 805).
+[^131]: Fassung gemäss Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^132]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 AS 2003 4237; BBl 2002 4721).
+[^133]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
+[^134]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003 (AS 2003 4237; BBl 2002 4721). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
+[^135]: Eingefügt durch Ziff. I des BG vom 16. März 2012 (AS 2013 907; BBl 2011 7027). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5749; BBl 2019 4175).
+[^136]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021, Abs. 2 in Kraft seit 1. Nov. 2022 (AS 2020 5749; 2022 486; BBl 2019 4175).
+[^137]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981 (AS 1980 1776; BBl 1980 I 477).
+[^138]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^139]: Fassung gemäss Ziff. II 53 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^140]: [BS 9 261; AS 1950 II 1482 Art. 12 Abs. 2 1523, 1954 559 Ziff. I 1 937 Art. 1 Abs. 1, 1956 134 Art. 1 1203, 1959 620]
+[^141]: [AS 1963 185]
+[^142]: Eingefügt durch Ziff. I des BG vom 20. Juni 1980 (AS 1980 1776; BBl 1980 I 477). Aufgehoben durch Anhang Ziff. 8 des BG vom 22. März 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^143]: Eingefügt durch Ziff. I des BG vom 16. März 2012, in Kraft seit 1. Mai 2013 (AS 2013 907; BBl 2011 7027).
+[^144]: SR 453; BBl 2012 3465
+[^145]: Die Änd. kann unter AS 2013 907 konsultiert werden.
+[^146]: BRB vom 16. Dez. 1966
+[^147]: BRB vom 15. Dez. 1967 (AS 1967 2115)
