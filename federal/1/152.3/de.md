@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Bundesgesetz vom 17. Dezember 2004 über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz, BGÖ)"
 short: "BGÖ"
 lang: "de"
-version: "2014-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20140819/de/xml/fedlex-data-admin-ch-eli-cc-2006-355-20140819-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2006-355-20230901-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über das Öffentlichkeitsprinzip der Verwaltung
 
 (Öffentlichkeitsgesetz, BGÖ)
 
-vom 17. Dezember 2004 (Stand am 19. August 2014)
+vom 17. Dezember 2004 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -66,7 +66,7 @@ Dieses Gesetz gilt nicht für:
   - 6. Schiedsverfahren;
 - b. die Einsichtnahme einer Partei in die Akten eines erstinstanzlichen Verwaltungsverfahrens.
 
-<sup>2</sup> Der Zugang zu amtlichen Dokumenten, die persönliche Daten der Gesuchstellerin oder des Gesuchstellers enthalten, richtet sich nach dem Bundesgesetz vom 19. Juni 1992[^5] über den Datenschutz (Datenschutzgesetz).
+<sup>2</sup> Der Zugang zu amtlichen Dokumenten, die Personendaten der Gesuchstellerin oder des Gesuchstellers enthalten, richtet sich nach dem Datenschutzgesetz vom 25. September 2020[^5] (DSG).[^6]
 
 ###### Art. 4 Vorbehalt von Spezialbestimmungen
 
@@ -134,11 +134,11 @@ Der Zugang zu amtlichen Dokumenten wird eingeschränkt, aufgeschoben oder verwei
 
 <sup>5</sup> Der Zugang zu Berichten über die Evaluation der Leistungsfähigkeit der Bundesverwaltung und die Wirksamkeit ihrer Massnahmen ist gewährleistet.
 
-###### Art. 9 Schutz von Personendaten
+###### Art. 9[^7] Schutz von Personendaten und von Daten juristischer Personen
 
-<sup>1</sup> Amtliche Dokumente, welche Personendaten enthalten, sind nach Möglichkeit vor der Einsichtnahme zu anonymisieren.
+<sup>1</sup> Amtliche Dokumente, die Personendaten oder Daten juristischer Personen enthalten, sind nach Möglichkeit vor der Einsichtnahme zu anonymisieren.
 
-<sup>2</sup> Zugangsgesuche, die sich auf amtliche Dokumente beziehen, welche nicht anonymisiert werden können, sind nach Artikel 19 des Datenschutzgesetzes[^6] zu beurteilen. Das Zugangsverfahren richtet sich nach dem vorliegenden Gesetz.
+<sup>2</sup> Zugangsgesuche, die sich auf amtliche Dokumente beziehen, die nicht anonymisiert werden können, sind für Personendaten nach Artikel 36 DSG[^8] und für Daten juristischer Personen nach Artikel 57*s* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^9] zu beurteilen. Das Zugangsverfahren richtet sich nach dem vorliegenden Gesetz.
 
 # 3. Abschnitt: Verfahren für den Zugang zu amtlichen Dokumenten
 
@@ -158,19 +158,19 @@ Der Bundesrat regelt die Einzelheiten des Verfahrens:
 - b. Er kann für Fälle, in denen eine Vielzahl von Gesuchen sich auf dieselben Dokumente bezieht, andere Modalitäten des Zugangs vorsehen.
 - c. Er kann für Gesuche, die eine besonders aufwendige Bearbeitung erfordern, längere Bearbeitungsfristen vorsehen.
 
-###### Art. 11 Anhörung
+###### Art. 11[^10] Anhörung
 
-<sup>1</sup> Betrifft das Gesuch amtliche Dokumente, die Personendaten enthalten, und zieht die Behörde die Gewährung des Zugangs in Betracht, so konsultiert sie die betroffene Person und gibt ihr Gelegenheit zur Stellungnahme innert zehn Tagen.
+<sup>1</sup> Zieht die Behörde in Erwägung, den Zugang zu amtlichen Dokumenten zu gewähren, durch deren Zugänglichmachung die Privatsphäre Dritter beeinträchtigt werden kann, so konsultiert sie den betroffenen Dritten und gibt ihm Gelegenheit zur Stellungnahme innert zehn Tagen.
 
-<sup>2</sup> Die Behörde informiert die angehörte Person über ihre Stellungnahme zum Gesuch.
+<sup>2</sup> Sie informiert die angehörte Person über ihre Stellungnahme zum Gesuch.
 
 ###### Art. 12 Stellungnahme der Behörde
 
 <sup>1</sup> Die Behörde nimmt so rasch als möglich Stellung, in jedem Fall aber innert 20 Tagen nach Eingang des Gesuches.
 
-<sup>2</sup> Die Frist kann ausnahmsweise um 20 Tage verlängert werden, wenn das Gesuch umfangreiche, komplexe oder schwer beschaffbare Dokumente betrifft. Sie wird um die erforderliche Dauer verlängert, wenn sich ein Gesuch auf amtliche Dokumente bezieht, welche Personendaten enthalten.
+<sup>2</sup> Die Frist kann ausnahmsweise um 20 Tage verlängert werden, wenn das Gesuch umfangreiche, komplexe oder schwer beschaffbare Dokumente betrifft. Sie wird um die erforderliche Dauer verlängert, wenn sich ein Gesuch auf amtliche Dokumente bezieht, durch deren Zugänglichmachung die Privatsphäre Dritter beeinträchtigt werden kann.[^11]
 
-<sup>3</sup> Betrifft das Gesuch amtliche Dokumente, welche Personendaten enthalten, so schiebt die Behörde den Zugang bis zur Klärung der Rechtslage auf.
+<sup>3</sup> Betrifft das Gesuch amtliche Dokumente, durch deren Zugänglichmachung die Privatsphäre Dritter beeinträchtigt werden kann, so schiebt die Behörde den Zugang auf, bis die Rechtslage geklärt ist.[^12]
 
 <sup>4</sup> Die Behörde informiert die Gesuchstellerinnen und Gesuchsteller über eine Fristverlängerung oder über eine Beschränkung oder Verweigerung des Zugangs und begründet sie summarisch. Die Information über die Beschränkung oder Verweigerung des Zugangs sowie die Begründung erfolgen schriftlich.
 
@@ -184,28 +184,28 @@ Einen Schlichtungsantrag stellen kann eine Person:
 - b. zu deren Gesuch die Behörde nicht fristgerecht Stellung genommen hat; oder
 - c. die nach Artikel 11 angehört worden ist, wenn die Behörde gegen ihren Willen den Zugang gewähren will.
 
-<sup>2</sup> Der Schlichtungsantrag ist der oder dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten innert 20 Tagen nach Empfang der Stellungnahme oder nach Ablauf der der Behörde für die Stellungnahme zur Verfügung stehenden Frist schriftlich zu stellen.
+<sup>2</sup> Der Schlichtungsantrag ist dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) innert 20 Tagen nach Empfang der Stellungnahme oder nach Ablauf der der Behörde für die Stellungnahme zur Verfügung stehenden Frist schriftlich zu stellen.[^13]
 
 <sup>3</sup> Kommt eine Schlichtung zustande, so gilt das Verfahren als erledigt.
 
 ###### Art. 14 Empfehlung
 
-Kommt keine Schlichtung zustande, so gibt die oder der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte innert 30 Tagen nach Empfang des Schlichtungsantrages den am Schlichtungsverfahren Beteiligten eine schriftliche Empfehlung ab.
+Kommt keine Schlichtung zustande, so gibt der EDÖB[^14] innert 30 Tagen nach Empfang des Schlichtungsantrages den am Schlichtungsverfahren Beteiligten eine schriftliche Empfehlung ab.
 
 ###### Art. 15 Verfügung
 
-<sup>1</sup> Der Gesuchsteller, die Gesuchstellerin oder die angehörte Person kann innerhalb von zehn Tagen nach Erhalt der Empfehlung den Erlass einer Verfügung nach Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^7] verlangen.
+<sup>1</sup> Der Gesuchsteller, die Gesuchstellerin oder die angehörte Person kann innerhalb von zehn Tagen nach Erhalt der Empfehlung den Erlass einer Verfügung nach Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^15] verlangen.
 
 <sup>2</sup>
 
 Im Übrigen erlässt die Behörde eine Verfügung, wenn sie in Abweichung von der Empfehlung:
 
 - a. das Recht auf Zugang zu einem amtlichen Dokument einschränken, aufschieben oder verweigern will;
-- b. den Zugang zu einem amtlichen Dokument, das Personendaten enthält, gewähren will.
+- b.[^16] den Zugang zu einem amtlichen Dokument gewähren will, durch dessen Zugänglichmachung die Privatsphäre Dritter beeinträchtigt werden kann.
 
 <sup>3</sup> Die Verfügung ist innert 20 Tagen nach Empfang der Empfehlung oder nach Eingang des Gesuches nach Absatz 1 zu erlassen.
 
-###### Art. 16[^8] Beschwerde
+###### Art. 16[^17] Beschwerde
 
 <sup>1</sup> Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
@@ -213,7 +213,7 @@ Im Übrigen erlässt die Behörde eine Verfügung, wenn sie in Abweichung von de
 
 ###### Art. 17 Gebühren
 
-<sup>1</sup> Für den Zugang zu amtlichen Dokumenten wird in der Regel eine Gebühr erhoben.[^9]
+<sup>1</sup> Für den Zugang zu amtlichen Dokumenten wird in der Regel eine Gebühr erhoben.[^18]
 
 <sup>2</sup>
 
@@ -227,29 +227,29 @@ Keine Gebühren werden erhoben:
 
 <sup>4</sup> Für die Abgabe von Berichten, Broschüren oder anderen Drucksachen und Informationsträgern kann in jedem Fall eine Gebühr erhoben werden.
 
-# 4. Abschnitt: Die oder der Eidgenössische Datenschutz- und <br>Öffentlichkeitsbeauftragte
+# 4. Abschnitt: Der EDÖB
 
 ###### Art. 18 Aufgaben und Kompetenzen
 
-Die oder der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (die oder der Beauftragte) nach Artikel 26 des Datenschutzgesetzes[^10] hat nach dem vorliegenden Gesetz insbesondere folgende Aufgaben und Kompetenzen:
+Der EDÖB hat nach dem vorliegenden Gesetz insbesondere folgende Aufgaben und Kompetenzen:[^19]
 
-- a. Sie oder er leitet das Schlichtungsverfahren (Art. 13) und gibt, für den Fall, dass es zu keiner Schlichtung kommt, eine Empfehlung ab (Art. 14).
-- b. Sie oder er informiert von Amtes wegen oder auf Anfrage Private und Behörden über die Modalitäten des Zugangs zu amtlichen Dokumenten.
-- c. Sie oder er kann sich zu Erlassentwürfen und Massnahmen des Bundes, welche das Öffentlichkeitsprinzip wesentlich betreffen, äussern.
+- a.[^20] Er leitet das Schlichtungsverfahren (Art. 13) und gibt, für den Fall, dass es zu keiner Schlichtung kommt, eine Empfehlung ab (Art. 14).
+- b.[^21] Er informiert von Amtes wegen oder auf Anfrage Private und Behörden über die Modalitäten des Zugangs zu amtlichen Dokumenten.
+- c.[^22] Er kann sich zu Erlassentwürfen und Massnahmen des Bundes, welche das Öffentlichkeitsprinzip wesentlich betreffen, äussern.
 
 ###### Art. 19 Evaluation
 
-<sup>1</sup> Die oder der Beauftragte überprüft den Vollzug und die Wirksamkeit dieses Gesetzes sowie insbesondere die durch seine Umsetzung verursachten Kosten und erstattet dem Bundesrat regelmässig Bericht.
+<sup>1</sup> Der EDÖB überprüft den Vollzug und die Wirksamkeit dieses Gesetzes sowie insbesondere die durch seine Umsetzung verursachten Kosten und erstattet dem Bundesrat regelmässig Bericht.
 
 <sup>2</sup> Ein erster Bericht über die Umsetzungskosten ist dem Bundesrat innert drei Jahren nach Inkrafttreten dieses Gesetzes vorzulegen.
 
-<sup>3</sup> Die Berichte der oder des Beauftragten werden veröffentlicht.
+<sup>3</sup> Die Berichte des EDÖB werden veröffentlicht.
 
 ###### Art. 20 Auskunfts- und Einsichtsrechte
 
-<sup>1</sup> Im Rahmen des Schlichtungsverfahrens hat die oder der Beauftragte auch Zugang zu amtlichen Dokumenten, die der Geheimhaltung unterliegen.
+<sup>1</sup> Im Rahmen des Schlichtungsverfahrens hat der EDÖB auch Zugang zu amtlichen Dokumenten, die der Geheimhaltung unterliegen.
 
-<sup>2</sup> Die oder der Beauftragte und ihr beziehungsweise sein Sekretariat unterstehen dem Amtsgeheimnis im gleichen Ausmass wie die Behörden, in deren amtliche Dokumente sie Einsicht nehmen oder die ihnen Auskunft erteilen.
+<sup>2</sup> Der EDÖB untersteht dem Amtsgeheimnis im gleichen Ausmass wie die Behörden, in deren amtliche Dokumente er Einsicht nimmt oder die ihm Auskunft erteilen.[^23]
 
 # 5. Abschnitt: Schlussbestimmungen
 
@@ -275,7 +275,7 @@ Dieses Gesetz ist auf amtliche Dokumente anwendbar, die nach seinem Inkrafttrete
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 2006[^11]
+Datum des Inkrafttretens: 1. Juli 2006[^24]
 
 Anhang
 
@@ -285,17 +285,30 @@ Anhang
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-…[^12]
+…[^25]
 
 [^1]: SR 101
 [^2]: BBl 2003 1963
 [^3]: SR 172.021
 [^4]: Fassung gemäss Anhang Ziff. 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 [^5]: SR 235.1
-[^6]: SR 235.1
-[^7]: SR 172.021
-[^8]: Fassung gemäss Anhang Ziff. 7 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^9]: Berichtigung vom 19. Aug. 2014 (AS 2014 2599). Betrifft nur den italienischen Text.
-[^10]: SR 235.1
-[^11]: BRB vom 24. Mai 2006
-[^12]: Die Änderungen können unter AS 2006 2319 konsultiert werden.
+[^6]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^7]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^8]: SR 235.1
+[^9]: SR 172.010
+[^10]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^11]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^12]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^13]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^14]: Ausdruck gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^15]: SR 172.021
+[^16]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^17]: Fassung gemäss Anhang Ziff. 7 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^18]: Berichtigung vom 19. Aug. 2014 (AS 2014 2599). Betrifft nur den italienischen Text.
+[^19]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^20]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^21]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^22]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^23]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^24]: BRB vom 24. Mai 2006
+[^25]: Die Änderungen können unter AS 2006 2319 konsultiert werden.

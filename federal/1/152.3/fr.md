@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Loi fédérale du 17 décembre 2004 sur le principe de la transparence dans l'administration (Loi sur la transparence, LTrans)"
 short: "LTrans"
 lang: "fr"
-version: "2014-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20140819/fr/xml/fedlex-data-admin-ch-eli-cc-2006-355-20140819-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2006-355-20230901-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur le principe de la transparence dans l’administration
 
 (Loi sur la transparence, LTrans)
 
-du 17 décembre 2004 (Etat le 19 août 2014)
+du 17 décembre 2004 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -28,7 +28,7 @@ arrête:
 
 ###### Art. 1 But et objet
 
-La présente loi vise à promouvoir la transparence quant à la mission, l’organisation et l’activité de l’administration. A cette fin, elle contribue à l’information du public en garantissant l’accès aux documents officiels.
+La présente loi vise à promouvoir la transparence quant à la mission, l’organisation et l’activité de l’administration. À cette fin, elle contribue à l’information du public en garantissant l’accès aux documents officiels.
 
 ###### Art. 2 Champ d’application à raison de la personne
 
@@ -66,7 +66,7 @@ La présente loi ne s’applique pas:
   - 6. d’arbitrage;
 - b. à la consultation du dossier par une partie dans une procédure administrative de première instance.
 
-<sup>2</sup> L’accès aux documents officiels contenant les données personnelles du demandeur est régi par la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^5].
+<sup>2</sup> L’accès aux documents officiels contenant des données personnelles du demandeur est régi par la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^5].[^6]
 
 ###### Art. 4 Dispositions spéciales réservées
 
@@ -134,11 +134,11 @@ Le droit d’accès est limité, différé ou refusé, lorsque l’accès à un 
 
 <sup>5</sup> L’accès aux rapports d’évaluation des prestations fournies par l’administration fédérale et de l’efficacité des mesures prises par cette dernière est garanti.
 
-###### Art. 9 Protection des données personnelles
+###### Art. 9[^7] Protection des données personnelles et des données concernant des personnes morales
 
-<sup>1</sup> Les documents officiels contenant des données personnelles doivent être si possible rendus anonymes avant qu’ils soient consultés.
+<sup>1</sup> Les documents officiels contenant des données personnelles ou des données concernant des personnes morales doivent être si possible rendus anonymes avant qu’ils soient consultés.
 
-<sup>2</sup> Lorsque la demande d’accès porte sur des documents officiels qui ne peuvent pas être rendus anonymes, l’art. 19 LPD[^6] est applicable. La procédure d’accès est régie par la présente loi.
+<sup>2</sup> Lorsque la demande d’accès porte sur des documents officiels qui ne peuvent pas être rendus anonymes, l’art. 36 LPD[^8] est applicable pour les données personnelles et l’art. 57*s* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^9] pour les données concernant des personnes morales. La procédure d’accès est régie par la présente loi.
 
 # Section 3 Procédure d’accès aux documents officiels
 
@@ -158,19 +158,19 @@ Le Conseil fédéral règle les modalités de la procédure:
 - b. il peut prévoir d’autres modalités d’accès lorsqu’un grand nombre de demandes portent sur les mêmes documents;
 - c. il peut prolonger les délais de traitement des demandes nécessitant un surcroît important de travail.
 
-###### Art. 11 Droit d’être entendu
+###### Art. 11[^10] Droit d’être entendu
 
-<sup>1</sup> Lorsqu’un tiers dépose une demande portant sur des documents officiels contenant des données personnelles et que l’autorité envisage d’y donner suite, elle consulte la personne concernée et l’invite à se prononcer dans un délai de dix jours.
+<sup>1</sup> Lorsque l’autorité envisage d’accorder l’accès à un document officiel dont la consultation est susceptible de porter atteinte à la sphère privée de tiers, elle consulte les tiers concernés et les invite à se prononcer dans un délai de dix jours.
 
-<sup>2</sup> L’autorité informe la personne entendue de sa prise de position sur la demande d’accès.
+<sup>2</sup> Elle les informe de sa prise de position sur la demande d’accès.
 
 ###### Art. 12 Prise de position de l’autorité
 
 <sup>1</sup> L’autorité prend position aussitôt que possible, mais au plus tard dans un délai de 20 jours à compter de la date de la réception de la demande.
 
-<sup>2</sup> Ce délai peut être exceptionnellement prolongé de 20 jours lorsque la demande d’accès porte sur un grand nombre de documents ou sur des documents complexes ou difficiles à se procurer. Il est prolongé de la durée nécessaire lorsque la demande porte sur des documents officiels contenant des données personnelles.
+<sup>2</sup> Ce délai peut être exceptionnellement prolongé de 20 jours lorsque la demande d’accès porte sur un grand nombre de documents ou sur des documents complexes ou difficiles à se procurer. Il est prolongé de la durée nécessaire lorsque la demande porte sur des documents officiels dont la consultation est susceptible de porter atteinte à la sphère privée de tiers.[^11]
 
-<sup>3</sup> Lorsque la demande porte sur des documents officiels contenant des données personnelles, l’autorité diffère l’accès jusqu’à droit connu.
+<sup>3</sup> Lorsque la demande porte sur des documents officiels dont la consultation est susceptible de porter atteinte à la sphère privée de tiers, l’autorité diffère l’accès jusqu’à droit connu.[^12]
 
 <sup>4</sup> L’autorité informe le demandeur, en motivant sommairement sa prise de position, lorsque le délai est prolongé ou le droit d’accès limité ou refusé. La limitation ou le refus du droit d’accès et son motif sont communiqués par écrit.
 
@@ -184,28 +184,28 @@ Toute personne peut déposer une demande en médiation:
 - b. lorsque l’autorité n’a pas pris position sur sa demande dans les délais;
 - c. lorsque l’autorité, après l’avoir entendue selon l’art. 11, entend accorder l’accès aux documents malgré son opposition.
 
-<sup>2</sup> La demande en médiation est déposée par écrit auprès du Préposé fédéral à la protection des données et à la transparence dans un délai de 20 jours à compter de la date de réception de la prise de position de l’autorité ou à l’échéance des délais fixés à l’autorité pour prendre position.
+<sup>2</sup> La demande en médiation est déposée par écrit auprès du Préposé fédéral à la protection des données et à la transparence (PFPDT) dans un délai de 20 jours à compter de la date de réception de la prise de position de l’autorité ou à l’échéance des délais fixés à l’autorité pour prendre position.[^13]
 
 <sup>3</sup> Lorsque la médiation aboutit, l’affaire est classée.
 
 ###### Art. 14 Recommandation
 
-Lorsque la médiation n’aboutit pas, le Préposé fédéral à la protection des données et à la transparence établit une recommandation écrite à l’attention des participants à la procédure dans les 30 jours qui suivent la réception de la demande en médiation.
+Lorsque la médiation n’aboutit pas, le PFPDT[^14] établit une recommandation écrite à l’attention des participants à la procédure dans les 30 jours qui suivent la réception de la demande en médiation.
 
 ###### Art. 15 Décision
 
-<sup>1</sup> Le demandeur ou la personne qui a été entendue peut demander dans les dix jours qui suivent la réception de la recommandation que l’autorité rende une décision selon l’art. 5 PA[^7].
+<sup>1</sup> Le demandeur ou la personne qui a été entendue peut demander dans les dix jours qui suivent la réception de la recommandation que l’autorité rende une décision selon l’art. 5 PA[^15].
 
 <sup>2</sup>
 
 Au surplus, l’autorité rend une décision si, en dérogation à la recommandation:
 
 - a. elle entend limiter, différer ou refuser le droit d’accès;
-- b. elle entend accorder le droit d’accès à un document officiel contenant des données personnelles.
+- b.[^16] elle entend accorder l’accès à un document officiel dont la consultation est susceptible de porter atteinte à la sphère privée de tiers.
 
 <sup>3</sup> Une décision est rendue dans un délai de 20 jours à compter de la date de réception de la recommandation ou de la requête en décision au sens de l’al. 1.
 
-###### Art. 16[^8] Recours
+###### Art. 16[^17] Recours
 
 <sup>1</sup> La procédure de recours est régie par les dispositions générales de la procédure fédérale.
 
@@ -213,7 +213,7 @@ Au surplus, l’autorité rend une décision si, en dérogation à la recommanda
 
 ###### Art. 17 Emoluments
 
-<sup>1</sup> L’accès aux documents officiels est en principe soumis au paiement d’un émolument.[^9]
+<sup>1</sup> L’accès aux documents officiels est en principe soumis au paiement d’un émolument.[^18]
 
 <sup>2</sup>
 
@@ -227,11 +227,11 @@ Il n’est pas perçu d’émolument:
 
 <sup>4</sup> La remise de rapports, de brochures ou d’autres imprimés et supports d’information, peut, dans tous les cas, être subordonnée au paiement d’un émolument.
 
-# Section 4 Préposé fédéral à la protection des données et à la transparence
+# Section 4 PFPDT
 
 ###### Art. 18 Tâches et compétences
 
-En vertu de la présente loi, le Préposé fédéral à la protection des données et à la transparence (préposé) selon l’art. 26 LPD[^10] a en particulier les tâches et compétences suivantes:
+En vertu de la présente loi, le PFPDT a en particulier les tâches et compétences suivantes:[^19]
 
 - a. conduire la procédure de médiation (art. 13) et formuler une recommandation (art. 14) lorsque la médiation n’aboutit pas;
 - b. informer d’office ou à la demande de particuliers ou d’autorités sur les modalités d’accès à des documents officiels;
@@ -239,17 +239,17 @@ En vertu de la présente loi, le Préposé fédéral à la protection des donné
 
 ###### Art. 19 Evaluation
 
-<sup>1</sup> Le préposé évalue l’application, l’efficacité et en particulier les coûts engendrés par la mise en œuvre de la présente loi; il en fait régulièrement rapport au Conseil fédéral.
+<sup>1</sup> Le PFPDT évalue l’application, l’efficacité et en particulier les coûts engendrés par la mise en œuvre de la présente loi; il en fait régulièrement rapport au Conseil fédéral.
 
 <sup>2</sup> Il soumet au Conseil fédéral un premier rapport sur les coûts de mise en œuvre de la présente loi dans un délai de trois ans à compter de l’entrée en vigueur de celle-ci.
 
-<sup>3</sup> Les rapports du préposé sont publiés.
+<sup>3</sup> Les rapports du PFPDT sont publiés.
 
 ###### Art. 20 Droit d’obtenir des renseignements et de consulter les documents
 
-<sup>1</sup> Le préposé a accès aux documents officiels dans le cadre de la procédure de médiation, même si ceux-ci sont secrets.
+<sup>1</sup> Le PFPDT a accès aux documents officiels dans le cadre de la procédure de médiation, même si ceux-ci sont secrets.
 
-<sup>2</sup> Le préposé et son secrétariat sont soumis au secret de fonction dans la même mesure que les autorités dont ils consultent les documents officiels ou dont ils obtiennent des renseignements.
+<sup>2</sup> Le PFPDT est soumis au secret de fonction dans la même mesure que les autorités dont il consulte les documents officiels ou dont il obtient des renseignements.[^20]
 
 # Section 5 Dispositions finales
 
@@ -285,16 +285,26 @@ Annexe
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^11]
+…[^21]
 
 [^1]: RS 101
 [^2]: FF 2003 1807
 [^3]: RS 172.021
-[^4]: Nouvelle teneur selon le ch. 1 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^4]: Nouvelle teneur selon l’annexe ch. 1 de la L du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 [^5]: RS 235.1
-[^6]: RS 235.1
-[^7]: RS 172.021
-[^8]: Nouvelle teneur selon le ch. 7 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^9]: Erratum du 19 août 2014, ne concerne que le texte italien (RO 2014 2599).
-[^10]: RS 235.1
-[^11]: Les mod. peuvent être consultées au RO 2006 2319.
+[^6]: Nouvelle teneur selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^7]: Nouvelle teneur selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^8]: RS 235.1
+[^9]: RS 172.010
+[^10]: Nouvelle teneur selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^11]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^12]: Nouvelle teneur selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^13]: Nouvelle teneur selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^14]: Nouvelle expression selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565). Il a été tenu compte de cette mod. dans tout le texte.
+[^15]: RS 172.021
+[^16]: Nouvelle teneur selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^17]: Nouvelle teneur selon l’annexe ch. 7 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^18]: Erratum du 19 août 2014, ne concerne que le texte italien (RO 2014 2599).
+[^19]: Nouvelle teneur selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^20]: Nouvelle teneur selon l’annexe 1 ch. II 10 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^21]: Les mod. peuvent être consultées au RO 2006 2319.
