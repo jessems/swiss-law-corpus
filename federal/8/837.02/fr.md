@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2023-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20230207/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20230207-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assurance-chômage obligatoire et l’indemnité en cas d�
 
 (Ordonnance sur l’assurance-chômage, OACI)
 
-du 31 août 1983 (État le 7 février 2023)
+du 31 août 1983 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1679,9 +1679,11 @@ Sont réputées avances:
 
 Au moment où les personnes concernées s’annoncent ou font valoir leurs droits, elles seront renseignées sur:
 
-- a.[^339] le but des systèmes d’information;
-- b. les données traitées et leurs destinataires réguliers;
-- c. leurs droits.
+- a. l’identité et les coordonnées du responsable du traitement;
+- b. la finalité des systèmes d’information;
+- c. les données traitées;
+- d. le cas échéant, les destinataires ou les catégories de destinataires auxquelles des données sont transmises;
+- e. leurs droits.[^339]
 
 <sup>2</sup>
 
@@ -2115,7 +2117,7 @@ Annexe
 [^336]: Introduit par le ch. I de l’O du 25 avr. 1985 (RO 1985 648). Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3945).
 [^337]: Nouvelle teneur selon le ch. I de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
 [^338]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3945).
-[^339]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2921).
+[^339]: Nouvelle teneur selon l’annexe 2 ch. II 122 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^340]: Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 2921).
 [^341]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2921).
 [^342]: Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2921).
