@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "216.14"
 title: "Studienordnung der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.14/versions/3316/show_as_json"
+version: "2023-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.14/versions/3481/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16787"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studienordnung der Pädagogischen Hochschule St.Gallen\*
 
-vom 11.04.2008 (Stand 01.08.2022)
+vom 11.04.2008 (Stand 01.09.2023)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 
@@ -31,7 +31,7 @@ als Studienordnung:[^2]
 
 <sup>2</sup> …
 
-###### Art. 2\* Studiengänge a) zur Lehrperson der Volksschule
+###### Art. 2\* Studiengänge a) zur Lehrperson der Volksschule und an Maturitätsschulen\*
 
 <sup>1</sup> Die PHSG bietet folgende Studiengänge zur Lehrperson der Volksschule an:
 
@@ -40,7 +40,12 @@ als Studienordnung:[^2]
 - c) Bachelor-/Master für die Sekundarstufe I, phil. I;
 - d) Bachelor-/Master für die Sekundarstufe I, phil. II.
 
-<sup>2</sup> Sie bietet den Studiengang zur Lehrperson der Sekundarstufe I integriert oder konsekutiv an.
+<sup>1<sup>bis</sup></sup> Die PHSG kann folgende Studiengänge zur Lehrperson der Volksschule und an Maturitätsschulen anbieten:\*
+
+- a) Master für die Sekundarstufe I auf der Basis eines fachwissenschaftlichen Bachelorabschlusses;
+- b) kombinierter Master für die Sekundarstufe I und Maturitätsschulen auf der Basis eines fachwissenschaftlichen Masterabschlusses.
+
+<sup>2</sup> Sie bietet den Studiengang zur Lehrperson der Sekundarstufe I nach Abs.1 dieser Bestimmung integriert oder konsekutiv an.\*
 
 <sup>3</sup> Die PHSG kann zur Erweiterung der Unterrichtsberechtigung oder zur Nachqualifikation amtierender Lehrpersonen Teilstudien für die Zielstufen nach Abs. 1 dieser Bestimmung anbieten.
 
@@ -64,15 +69,15 @@ als Studienordnung:[^2]
 
 <sup>2</sup> Ein ECTS-Kreditpunkt entspricht einer Studienleistung, die in 25 bis 30 Arbeitsstunden erbracht werden kann.
 
-# (2.) II. Studiengänge zur Lehrperson der Volksschule\*
+# (2.) II. Studiengänge zur Lehrperson der Volksschule und an Maturitätsschulen\*
 
-## (2.1.) 1. Zulassung\*
+## (2.1.) 1. Allgemeines\*
 
-###### Art. 3\* Allgemeines
+###### Art. 3\* Zulassung\*
 
 <sup>1</sup> Die Zulassung zu den Studiengängen zur Lehrperson der Volksschule ist im Gesetz über die PHSG (abgekürzt GPHSG)[^3] und der dazugehörigen Verordnung[^4] der Regierung geregelt.
 
-<sup>2</sup> Die Zulassung zum Master-Studiengang setzt einen Bachelorabschluss oder einen gleichwertigen Hochschulabschluss voraus.
+<sup>2</sup> Die Zulassung zu einem Master-Studiengang setzt einen Bachelorabschluss oder einen gleichwertigen Hochschulabschluss voraus. Vorbehalten bleibt die Voraussetzung eines fachwissenschaftlichen Masterabschlusses für den kombinierten Master nach Art. 1 Abs. 1<sup>bis</sup> Bst. b dieses Erlasses.\*
 
 ###### Art. 4 Aufnahmereglement
 
@@ -84,6 +89,20 @@ als Studienordnung:[^2]
 - b) zusätzliche Zulassungsvoraussetzungen für einzelne Studiengänge;
 - c) den Wechsel des Studiengangs;
 - d) den Übertritt von einer anderen Hochschule in die PHSG.
+
+###### Art. 4<sup>bis</sup>\* Ausbildungsreglement für Studiengänge nach Art. 2 Abs. 1<sup>bis</sup> dieses Erlasses
+
+<sup>1</sup> Der Rat der Hochschule erlässt ein Ausbildungsreglement für Studiengänge nach Art. 2 Abs. 1<sup>bis</sup> dieses Erlasses.
+
+<sup>2</sup> Es regelt insbesondere:
+
+- a) Zulassung und Aufnahmeverfahren;
+- b) Anrechnung von Vorkenntnissen;
+- c) Umfang, Aufbau und Inhalt der Studiengänge;
+- d) Module sowie weitere zu erbringende Leistungen mit den zugehörigen ECTS-Punkten;
+- e) Prüfungen und Abschluss.
+
+<sup>3</sup> Soweit das Ausbildungsreglement nichts anderes bestimmt, werden dieser Erlass oder ihm nachgelagerte Erlasse sachgemäss angewendet.
 
 ## (2.2.) 2. Struktur\*
 
@@ -168,7 +187,7 @@ als Studienordnung:[^2]
 
 <sup>3</sup> Das Rektorat regelt das Verfahren. Es entscheidet über die Anrechnung von Studienleistungen, die an ausländischen Hochschulen erbracht wurden.
 
-## (2.4.) Studienabschluss\*
+## (2.4.) 4. Studienabschluss\*
 
 ###### Art. 15\* Diplom a) Allgemeines
 
@@ -191,7 +210,7 @@ als Studienordnung:[^2]
 - a) die vorgeschriebene Anzahl ECTS-Punkte erworben ist;
 - b) die Bachelorarbeit angenommen ist.
 
-###### Art. 18 d) Masterabschluss Studiengänge Sekundarstufe I
+###### Art. 18 d) Masterabschluss Studiengänge Sekundarstufe I und Maturitätsschulen\*
 
 <sup>1</sup> Der Masterabschluss setzt voraus, dass:
 
@@ -209,7 +228,8 @@ als Studienordnung:[^2]
 <sup>1</sup> Die Erteilung eines st.gallischen Lehrdiploms setzt voraus:
 
 - a) für den Kindergarten und die Primarschule: einen Bachelorabschluss in einem der Studiengänge nach Art. 2 Abs. 1 Bst. a oder b dieses Erlasses;
-- b) für die Sekundarstufe I: einen Masterabschluss in einem der Studiengänge nach Art. 2 Abs. 1 Bst. c oder d dieses Erlasses.
+- b)\* für die Sekundarstufe I: einen Masterabschluss in einem der Studiengänge nach Art. 2 Abs. 1 Bst. c oder d oder nach Art. 2 Abs. 1<sup>bis</sup> Bst. a dieses Erlasses;
+- c)\* für die Sekundarstufe I und Maturitätsschulen: einen Masterabschluss im Studiengang nach Art. 2 Abs. 1<sup>bis</sup> Bst. b dieses Erlasses.
 
 # (3.) III. Studiengänge zur Lehrperson der Berufsbildung
 
@@ -251,12 +271,17 @@ als Studienordnung:[^2]
 
 <sup>2</sup> Auf der Urkunde wird der folgende Zusatz angebracht: «Der vorliegende akademische Titel beinhaltet keine Lehrbefähigung.»[^9]\*
 
-###### Art. 23 c) Masterabschluss Studiengänge Sekundarstufe I
+###### Art. 23 c) Masterabschluss Studiengänge Sekundarstufe I und Maturitätsschulen\*
 
 <sup>1</sup> Mit Abschluss der Studiengänge nach Art. 2 Abs. 1 Bst. c und d dieses Erlasses werden auf Masterstufe folgende akademische Titel[^10] und Diplomtitel[^11] verliehen:\*
 
 - a)\* Lehrperson für die Sekundarstufe I, phil. I: «Master of Arts PHSG in Secondary Education» und Lehrdiplom für die Sekundarstufe I;
 - b)\* Lehrperson für die Sekundarstufe I, phil. II: «Master of Science PHSG in Secondary Education» und Lehrdiplom für die Sekundarstufe I.
+
+<sup>2</sup> Mit Abschluss der Studiengänge nach Art. 2 Abs. 1<sup>bis</sup> Bst. a und b dieses Erlasses werden auf Masterstufe folgende akademische Titel[^12] und Diplomtitel[^13] verliehen:\*
+
+- a) Lehrperson für die Sekundarstufe I: «Master of Arts PHSG in Secondary Education» und Lehrdiplom für die Sekundarstufe I;
+- b) Lehrperson für die Sekundarstufe I und Maturitätsschulen: «Master of Arts PHSG in Secondary Education» und Lehrdiplom für die Sekundarstufe I und Maturitätsschulen.
 
 ###### Art. 23<sup>bis</sup>\* d) Masterabschluss konsekutive und nicht konsekutive Masterstudiengänge
 
@@ -266,7 +291,7 @@ als Studienordnung:[^2]
 
 ###### Art. 24\* Rechtspflege
 
-<sup>1</sup> Die Rechtspflege richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule St.Gallen vom 1. April 2006[^12]
+<sup>1</sup> Die Rechtspflege richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule St.Gallen vom 1. April 2006[^14]
 
 ###### Art. 25 Vollzug
 
@@ -283,6 +308,9 @@ nGS 43–113
 | Art. 1 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 2 | geändert | 45–87 | 29.04.2010 | *keine Angabe* |
 | Art. 2 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
+| Art. 2 | Artikeltitel geändert | 2023-017 | 08.12.2022 | 01.09.2023 |
+| Art. 2, Abs. 1<sup>bis</sup> | eingefügt | 2023-017 | 08.12.2022 | 01.09.2023 |
+| Art. 2, Abs. 2 | geändert | 2023-017 | 08.12.2022 | 01.09.2023 |
 | Art. 2<sup>bis</sup> | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 2<sup>bis</sup>, Abs. 1 | geändert | 2022-003 | 09.12.2021 | 01.08.2022 |
 | Art. 2<sup>bis</sup>, Abs. 1, c) | geändert | 2022-003 | 09.12.2021 | 01.08.2022 |
@@ -291,8 +319,13 @@ nGS 43–113
 | Art. 2<sup>ter</sup> | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 2<sup>quater</sup> | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Gliederungstitel 2. | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
+| Gliederungstitel 2. | geändert | 2023-017 | 08.12.2022 | 01.09.2023 |
 | Gliederungstitel 2.1. | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
+| Gliederungstitel 2.1. | geändert | 2023-017 | 08.12.2022 | 01.09.2023 |
 | Art. 3 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
+| Art. 3 | Artikeltitel geändert | 2023-017 | 08.12.2022 | 01.09.2023 |
+| Art. 3, Abs. 2 | geändert | 2023-017 | 08.12.2022 | 01.09.2023 |
+| Art. 4<sup>bis</sup> | eingefügt | 2023-017 | 08.12.2022 | 01.09.2023 |
 | Gliederungstitel 2.2. | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 5 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 6 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
@@ -306,9 +339,13 @@ nGS 43–113
 | Art. 13, Abs. 1 | geändert | 2014-064 | 18.06.2014 | 01.09.2014 |
 | Art. 14 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
 | Gliederungstitel 2.4. | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
+| Gliederungstitel 2.4. | geändert | 2023-017 | 08.12.2022 | 01.09.2023 |
 | Art. 15 | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 16, Abs. 1, b) | aufgehoben | 2014-064 | 18.06.2014 | 01.09.2014 |
+| Art. 18 | Artikeltitel geändert | 2023-017 | 08.12.2022 | 01.09.2023 |
 | Art. 18, Abs. 1, c) | aufgehoben | 2014-064 | 18.06.2014 | 01.09.2014 |
+| Art. 20, Abs. 1, b) | geändert | 2023-017 | 08.12.2022 | 01.09.2023 |
+| Art. 20, Abs. 1, c) | eingefügt | 2023-017 | 08.12.2022 | 01.09.2023 |
 | Art. 20<sup>bis</sup> | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Art. 20<sup>ter</sup> | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
 | Gliederungstitel 4. | eingefügt | 47–120 | 14.06.2012 | 01.09.2012 |
@@ -322,10 +359,12 @@ nGS 43–113
 | Art. 21, Abs. 1, b) | geändert | 2020-062 | 24.06.2020 | 01.06.2020 |
 | Art. 22, Abs. 1 | geändert | 2020-062 | 24.06.2020 | 01.06.2020 |
 | Art. 22, Abs. 2 | geändert | 2020-062 | 24.06.2020 | 01.06.2020 |
+| Art. 23 | Artikeltitel geändert | 2023-017 | 08.12.2022 | 01.09.2023 |
 | Art. 23, Abs. 1 | geändert | 2019-066 | 13.09.2019 | 01.09.2019 |
 | Art. 23, Abs. 1 | geändert | 2020-062 | 24.06.2020 | 01.06.2020 |
 | Art. 23, Abs. 1, a) | geändert | 2019-066 | 13.09.2019 | 01.09.2019 |
 | Art. 23, Abs. 1, b) | geändert | 2019-066 | 13.09.2019 | 01.09.2019 |
+| Art. 23, Abs. 2 | eingefügt | 2023-017 | 08.12.2022 | 01.09.2023 |
 | Art. 23<sup>bis</sup> | eingefügt | 45–87 | 29.04.2010 | *keine Angabe* |
 | Art. 23<sup>bis</sup> | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
 | Gliederungstitel 5. | geändert | 47–120 | 14.06.2012 | 01.09.2012 |
@@ -387,6 +426,20 @@ nGS 43–113
 | 09.12.2021 | 01.08.2022 | Art. 2<sup>bis</sup>, Abs. 1, c) | geändert | 2022-003 |
 | 09.12.2021 | 01.08.2022 | Art. 2<sup>bis</sup>, Abs. 1, d) | eingefügt | 2022-003 |
 | 09.12.2021 | 01.08.2022 | Art. 2<sup>bis</sup>, Abs. 1, e) | eingefügt | 2022-003 |
+| 08.12.2022 | 01.09.2023 | Art. 2 | Artikeltitel geändert | 2023-017 |
+| 08.12.2022 | 01.09.2023 | Art. 2, Abs. 1<sup>bis</sup> | eingefügt | 2023-017 |
+| 08.12.2022 | 01.09.2023 | Art. 2, Abs. 2 | geändert | 2023-017 |
+| 08.12.2022 | 01.09.2023 | Gliederungstitel 2. | geändert | 2023-017 |
+| 08.12.2022 | 01.09.2023 | Gliederungstitel 2.1. | geändert | 2023-017 |
+| 08.12.2022 | 01.09.2023 | Art. 3 | Artikeltitel geändert | 2023-017 |
+| 08.12.2022 | 01.09.2023 | Art. 3, Abs. 2 | geändert | 2023-017 |
+| 08.12.2022 | 01.09.2023 | Art. 4<sup>bis</sup> | eingefügt | 2023-017 |
+| 08.12.2022 | 01.09.2023 | Gliederungstitel 2.4. | geändert | 2023-017 |
+| 08.12.2022 | 01.09.2023 | Art. 18 | Artikeltitel geändert | 2023-017 |
+| 08.12.2022 | 01.09.2023 | Art. 20, Abs. 1, b) | geändert | 2023-017 |
+| 08.12.2022 | 01.09.2023 | Art. 20, Abs. 1, c) | eingefügt | 2023-017 |
+| 08.12.2022 | 01.09.2023 | Art. 23 | Artikeltitel geändert | 2023-017 |
+| 08.12.2022 | 01.09.2023 | Art. 23, Abs. 2 | eingefügt | 2023-017 |
 
 [^1]: sGS 216.0.
 [^2]: nGS 43–113. Von der Regierung genehmigt am 14. Mai 2008, im Amtsblatt veröffentlicht am 26. Mai 2008, ABl 2008, 2019 ff.; in Vollzug ab 1. September 2007.
@@ -399,4 +452,6 @@ nGS 43–113
 [^9]: Art. 8 Abs. 2 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), EDK-Erlasssammlung 4.2.2.10.
 [^10]: Art. 18 Abs. 2 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), EDK-Erlasssammlung 4.2.2.10.
 [^11]: Art. 18 Abs. 1 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), EDK-Erlasssammlung 4.2.2.10.
-[^12]: sGS 216.0.
+[^12]: Art. 18 Abs. 2 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), EDK-Erlasssammlung 4.2.2.10.
+[^13]: Art. 18 Abs. 1 des Reglements über die Anerkennung von Lehrdiplomen für den Unterricht auf der Primarstufe, der Sekundarstufe I und an Maturitätsschulen vom 28. März 2019 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), EDK-Erlasssammlung 4.2.2.10.
+[^14]: sGS 216.0.
