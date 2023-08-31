@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "841.11"
 title: "Vollzugsverordnung zum kantonalen Jagdgesetz"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/229518/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231900/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12141"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 zum kantonalen Jagdgesetz
 (Kantonale Jagdverordnung, kJSV)
-vom 2. Juni 2008 (Stand 1. April 2022)
+vom 2. Juni 2008 (Stand 1. September 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 49
@@ -79,8 +79,8 @@ nicht nachteilig erweist.
 
 Wildschadenbericht
 
-Das Amt für Wald und Energie erstellt jährlich über die Wildschadensituation im Wald bis zum 30. April einen schriftlichen Bericht zu Handen
-des Amtes.
+Das Amt für Wald und Naturgefahren erstellt jährlich über die Wildschadensituation im Wald bis zum 30. April einen schriftlichen Bericht
+zu Handen des Amtes. *
 1
 
 § 3
@@ -1246,8 +1246,9 @@ Jagdkommission
 1. Zusammensetzung
 
 Die Vorsteherin oder der Vorsteher der Direktion gehört der Jagdkommission von Amtes wegen als Präsidentin oder Präsident an. Das Amt
-für Wald und Energie, die Landwirtschaft, der Patentjägerverein Nidwalden und die Fachstelle für Natur- und Landschaftsschutz haben je einen
-Sitz. Die Wahl der übrigen Mitglieder erfolgt unter angemessener Berücksichtigung der betroffenen Interessen.
+für Wald und Naturgefahren, die Landwirtschaft, der Patentjägerverein
+Nidwalden und die Fachstelle für Natur- und Landschaftsschutz haben
+je einen Sitz. Die Wahl der übrigen Mitglieder erfolgt unter angemessener Berücksichtigung der betroffenen Interessen. *
 1
 
 § 53
@@ -2004,6 +2005,26 @@ aufgehoben
 
 2022-007
 
+16.05.2023
+
+01.09.2023
+
+§ 2 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 52 Abs. 1
+
+geändert
+
+2023-018
+
 29
 
 841.11
@@ -2027,6 +2048,16 @@ Erlass
 Erstfassung
 
 A 2008, 1141
+
+§ 2 Abs. 1
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
 
 § 7 Abs. 1
 
@@ -2267,6 +2298,16 @@ A 2013, 207
 eingefügt
 
 A 2013, 1380
+
+§ 52 Abs. 1
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
 
 § 54 Abs. 1
 
