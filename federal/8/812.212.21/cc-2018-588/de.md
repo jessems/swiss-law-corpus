@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Verordnung vom 21. September 2018 über die Arzneimittel (Arzneimittelverordnung, VAM)"
 short: "VAM"
 lang: "de"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2018-588-20230801-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-588-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Arzneimittel
 
 (Arzneimittelverordnung, VAM)
 
-vom 21. September 2018 (Stand am 1. August 2023)
+vom 21. September 2018 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -919,7 +919,7 @@ Online-Zugriff auf die Informationssysteme erhalten die folgenden Stellen und Pe
 - b. die im Bereich des Verwaltungsstrafrechts tätigen Mitarbeiterinnen und Mitarbeiter der Swissmedic;
 - c. Administratorinnen und Administratoren der Swissmedic und beauftragter Dritter.
 
-<sup>2</sup> Die Zugriffe auf die Informationssysteme werden protokolliert. Die Protokolldaten werden zwei Jahre aufbewahrt.
+<sup>2</sup> Die Zugriffe auf die Informationssysteme werden protokolliert. Die Protokolldaten werden während zwei Jahren getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^38]
 
 ###### Art. 77 Aufbewahrung undVernichtung der Daten
 
@@ -946,19 +946,19 @@ Die Swissmedic kann technische Anforderungen und Einzelheiten zum Vollzug dieser
 
 <sup>2</sup> Es nimmt Anpassungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung vor.
 
-<sup>3</sup> Bei der Anpassung von Anhang 1 wird es von der Fachkommission für Radiopharmazeutika gemäss Artikel 32 der Strahlenschutzverordnung vom 22. Juni 1994[^38] beraten.
+<sup>3</sup> Bei der Anpassung von Anhang 1 wird es von der Fachkommission für Radiopharmazeutika gemäss Artikel 32 der Strahlenschutzverordnung vom 22. Juni 1994[^39] beraten.
 
 <sup>4</sup> Für die Anpassung von Anhang 2 kann es Expertinnen und Experten zur Beratung beiziehen.
 
-###### Art. 80[^39]
+###### Art. 80[^40]
 
 ###### Art. 81 Mitwirkung des Bundesamts für Umwelt
 
 <sup>1</sup> Bevor ein Wirkstoff zum ersten Mal als Bestandteil eines Tierarzneimittels zugelassen wird, ist die Zustimmung des Bundesamtes für Umwelt (BAFU) einzuholen. Beim übrigen Vollzug ist das BAFU in Fällen mit besonderer Umweltrelevanz oder auf dessen Antrag anzuhören.
 
-<sup>2</sup> Bevor ein Wirkstoff zum ersten Mal als Bestandteil eines Humanarzneimittels zugelassen wird, sind die Umweltrisiken zu beurteilen. Die Beurteilung richtet sich nach der Leitlinie der EMA vom 1. Juni 2006[^40] über die Beurteilung des Umweltrisikos von Arzneimitteln zum menschlichen Gebrauch. Das BAFU ist in Fällen mit besonderer Umweltrelevanz oder auf dessen Antrag anzuhören.
+<sup>2</sup> Bevor ein Wirkstoff zum ersten Mal als Bestandteil eines Humanarzneimittels zugelassen wird, sind die Umweltrisiken zu beurteilen. Die Beurteilung richtet sich nach der Leitlinie der EMA vom 1. Juni 2006[^41] über die Beurteilung des Umweltrisikos von Arzneimitteln zum menschlichen Gebrauch. Das BAFU ist in Fällen mit besonderer Umweltrelevanz oder auf dessen Antrag anzuhören.
 
-<sup>3</sup> Beim Vollzug von Bestimmungen über Arzneimittel mit GVO richtet sich die Mitwirkung nach der Freisetzungsverordnung vom 10. September 2008[^41].
+<sup>3</sup> Beim Vollzug von Bestimmungen über Arzneimittel mit GVO richtet sich die Mitwirkung nach der Freisetzungsverordnung vom 10. September 2008[^42].
 
 ###### Art. 82 Bekanntgabe von Daten
 
@@ -998,7 +998,7 @@ Ein Unterlagenschutz nach Artikel 11*b* HMG wird nur für Arzneimittel erteilt, 
 
 ###### Art. 89 Drogistinnen und Drogisten ohne eidgenössisches Diplom
 
-Drogistinnen und Drogisten ohne eidgenössisches Diplom, die am 1. Januar 2019 gestützt auf Artikel 44*c*der Arzneimittelverordnung vom 17. Oktober 2001[^42] zur Abgabe von Arzneimitteln der Abgabekategorie D berechtigt waren, dürfen diese Arzneimittel bis zum 1. Januar 2024 weiterhin abgeben.
+Drogistinnen und Drogisten ohne eidgenössisches Diplom, die am 1. Januar 2019 gestützt auf Artikel 44*c*der Arzneimittelverordnung vom 17. Oktober 2001[^43] zur Abgabe von Arzneimitteln der Abgabekategorie D berechtigt waren, dürfen diese Arzneimittel bis zum 1. Januar 2024 weiterhin abgeben.
 
 ## 3. Abschnitt: Inkrafttreten
 
@@ -1056,7 +1056,7 @@ Anhang 2
 
 (Art. 45 Abs. 2)
 
-# Indikationen und Arzneimittel nach Artikel 45 Absatz 1 Buchstabe a[^43]
+# Indikationen und Arzneimittel nach Artikel 45 Absatz 1 Buchstabe a[^44]
 
 Anhang 3
 
@@ -1066,16 +1066,16 @@ Anhang 3
 
 - 1.
   Als Regeln der Guten Vigilance-Praxis bei Humanarzneimitteln sind anwendbar:
-  - a. für den Risikomanagement-Plan: Leitlinie E2E der Internationalen Harmonisierungskonferenz (ICH) in der Fassung vom 18. November 2004[^44] sowie Richtlinie der EMA vom 31. März 2017[^45] (Guideline on good pharmacovigilance practices [GVP] – Module V.A und V.B, EMA/838713/2011 Rev 2);
-  - b. für den periodischen Bericht über die Arzneimittelsicherheit und das Nutzen-Risiko-Verhältnis: Leitlinie E2C (R2) der ICH in der Fassung vom 17. Dezember 2012[^46];
-  - c. für Meldungen über vermutete unerwünschte Arzneimittelwirkungen: Leitlinie E2B (R2) der ICH in der Fassung vom 5. Februar 2001[^47], Leitlinie E2B (R3) der ICH in der Fassung vom 10. November 2016[^48] sowie Leitlinie E2D der ICH in der Fassung vom 1. November 2003[^49];
-  - d. für das Meldesystem: Richtlinie der EMA vom 2. Juli 2012[^50] (Guideline on good pharmacovigilance practices [GVP] – Module I, EMA/541760/2011);
-  - e. für die Pharmacovigilance: Richtlinie der Food and Drug Administration (FDA) vom März 2005[^51] (Good Pharmacovigilance Practices and Pharmacoepidemiologic Assessment).
+  - a. für den Risikomanagement-Plan: Leitlinie E2E der Internationalen Harmonisierungskonferenz (ICH) in der Fassung vom 18. November 2004[^45] sowie Richtlinie der EMA vom 31. März 2017[^46] (Guideline on good pharmacovigilance practices [GVP] – Module V.A und V.B, EMA/838713/2011 Rev 2);
+  - b. für den periodischen Bericht über die Arzneimittelsicherheit und das Nutzen-Risiko-Verhältnis: Leitlinie E2C (R2) der ICH in der Fassung vom 17. Dezember 2012[^47];
+  - c. für Meldungen über vermutete unerwünschte Arzneimittelwirkungen: Leitlinie E2B (R2) der ICH in der Fassung vom 5. Februar 2001[^48], Leitlinie E2B (R3) der ICH in der Fassung vom 10. November 2016[^49] sowie Leitlinie E2D der ICH in der Fassung vom 1. November 2003[^50];
+  - d. für das Meldesystem: Richtlinie der EMA vom 2. Juli 2012[^51] (Guideline on good pharmacovigilance practices [GVP] – Module I, EMA/541760/2011);
+  - e. für die Pharmacovigilance: Richtlinie der Food and Drug Administration (FDA) vom März 2005[^52] (Good Pharmacovigilance Practices and Pharmacoepidemiologic Assessment).
 - 2.
   Als Regeln der Guten Vigilance-Praxis bei Tierarzneimitteln sind anwendbar:
-  - a. für den periodischen Bericht über die Arzneimittelsicherheit: VICH GL29 (Pharmacovigilance) der Leitlinie der Internationalen Harmonisierungskonferenz für Tierarzneimittel (VICH) in der Fassung vom Juni 2006[^52];
-  - a<sup>bis</sup>. für den periodischen Bericht über die Tierarzneimittelsicherheit <br> in Form eines Jahresberichts: Durchführungsverordnung (EU) 2021/1281[^53];
-  - b. für die Pharmacovigilance: VICH GL 24 (Pharmacovigilance) der Leitlinie der VICH in der Fassung vom Oktober 2007[^54].
+  - a. für den periodischen Bericht über die Arzneimittelsicherheit: VICH GL29 (Pharmacovigilance) der Leitlinie der Internationalen Harmonisierungskonferenz für Tierarzneimittel (VICH) in der Fassung vom Juni 2006[^53];
+  - a<sup>bis</sup>. für den periodischen Bericht über die Tierarzneimittelsicherheit <br> in Form eines Jahresberichts: Durchführungsverordnung (EU) 2021/1281[^54];
+  - b. für die Pharmacovigilance: VICH GL 24 (Pharmacovigilance) der Leitlinie der VICH in der Fassung vom Oktober 2007[^55].
 
 Anhang 4
 
@@ -1138,15 +1138,15 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. die Arzneimittelverordnung vom 17. Oktober 2001[^55];
-- 2. die Verordnung vom 28. September 2001[^56] über das Personal des Schweizerischen Heilmittelinstitutes;
-- 3. die Organisationsverordnung vom 28. September 2001[^57] für das Schweizerische Heilmittelinstitut.
+- 1. die Arzneimittelverordnung vom 17. Oktober 2001[^56];
+- 2. die Verordnung vom 28. September 2001[^57] über das Personal des Schweizerischen Heilmittelinstitutes;
+- 3. die Organisationsverordnung vom 28. September 2001[^58] für das Schweizerische Heilmittelinstitut.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^58]
+…[^59]
 
 [^1]: SR 812.21
 [^2]: SR 814.01
@@ -1185,24 +1185,25 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^35]: Eingefügt durch Anhang 8 Ziff. II 3 der Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5029).
 [^36]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
 [^37]: SR 813.112.1
-[^38]: SR 814.501
-[^39]: Aufgehoben durch Anhang Ziff. 2 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
-[^40]: Doc.Ref.EMEA/CHMP/SWP/4447/00 vom 1. Juni 2006. Der Text kann bei der EMA bezogen werden: www.ema.europa.eu.
-[^41]: SR 814.911
-[^42]: AS 2004 4037
-[^43]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/230 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils.
-[^44]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
+[^38]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 99 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^39]: SR 814.501
+[^40]: Aufgehoben durch Anhang Ziff. 2 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
+[^41]: Doc.Ref.EMEA/CHMP/SWP/4447/00 vom 1. Juni 2006. Der Text kann bei der EMA bezogen werden: www.ema.europa.eu.
+[^42]: SR 814.911
+[^43]: AS 2004 4037
+[^44]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/230 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils.
 [^45]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
 [^46]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
 [^47]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
 [^48]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
 [^49]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
-[^50]: Der Text der Richtlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
+[^50]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
 [^51]: Der Text der Richtlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
-[^52]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
-[^53]: Durchführungsverordnung (EU) 2021/1281 der Kommission vom 2. August 2021 mit Bestimmungen zur Anwendung der Verordnung (EU) 2019/6 des Europäischen Parlaments und des Rates in Bezug auf die gute Pharmakovigilanz-Praxis sowie das Format, den Inhalt und die Zusammenfassung der Pharmakovigilanz-Stammdokumentation für Tierarzneimittel; Fassung gemäss ABl. L 279 vom 3.8.2021, S. 15.
-[^54]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
-[^55]: [AS 2001 3420; 2003 4793 Ziff. I 1; 2004 4037 Ziff. I 3 4057 Anhang 3 Ziff. 1; 2005 2695 Ziff. II 6; 2007 1961 Anhang 7 Ziff. 2; 2008 4377 Anhang 5 Ziff. 1; 2009 2643; 2010 1295, 4039; 2016 277 Anhang Ziff. 1 1171 Ziff. I 4; 2017 2787 Ziff. II]
-[^56]: [AS 2001 3010; 2006 4705 Ziff. II 79; 2007 2235 Anhang Ziff. 2; 2008 1919; 2015 5019 Ziff. I 3]
-[^57]: [AS 2001 3025]
-[^58]: Die Änderungen können unter AS 2018 3577 konsultiert werden.
+[^52]: Der Text der Richtlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
+[^53]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
+[^54]: Durchführungsverordnung (EU) 2021/1281 der Kommission vom 2. August 2021 mit Bestimmungen zur Anwendung der Verordnung (EU) 2019/6 des Europäischen Parlaments und des Rates in Bezug auf die gute Pharmakovigilanz-Praxis sowie das Format, den Inhalt und die Zusammenfassung der Pharmakovigilanz-Stammdokumentation für Tierarzneimittel; Fassung gemäss ABl. L 279 vom 3.8.2021, S. 15.
+[^55]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
+[^56]: [AS 2001 3420; 2003 4793 Ziff. I 1; 2004 4037 Ziff. I 3 4057 Anhang 3 Ziff. 1; 2005 2695 Ziff. II 6; 2007 1961 Anhang 7 Ziff. 2; 2008 4377 Anhang 5 Ziff. 1; 2009 2643; 2010 1295, 4039; 2016 277 Anhang Ziff. 1 1171 Ziff. I 4; 2017 2787 Ziff. II]
+[^57]: [AS 2001 3010; 2006 4705 Ziff. II 79; 2007 2235 Anhang Ziff. 2; 2008 1919; 2015 5019 Ziff. I 3]
+[^58]: [AS 2001 3025]
+[^59]: Die Änderungen können unter AS 2018 3577 konsultiert werden.
