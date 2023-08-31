@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Legge federale del 17 giugno 2011 sulla promozione dello sport e dell'attività fisica (Legge sulla promozione dello sport, LPSpo)"
 short: "LPSpo"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2012-460-20230701-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2012-460-20230901-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla promozione dello sport e dell’attività fisica
 
 (Legge sulla promozione dello sport, LPSpo)
 
-del 17 giugno 2011 (Stato 1° luglio 2023)
+del 17 giugno 2011 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -237,7 +237,7 @@ Possono eseguire controlli antidoping:
 
 <sup>3</sup>
 
-Gli organi di controllo antidoping di cui al capoverso 2 sono autorizzati a trattare i dati personali rilevati in relazione alla propria attività di controllo, compresi i dati personali degni di particolare protezione e i profili della personalità, e a trasmetterli all’organo competente per:
+Gli organi di controllo antidoping di cui al capoverso 2 sono autorizzati a trattare i dati personali rilevati in relazione alla propria attività di controllo, compresi i dati personali degni di particolare protezione, e a trasmetterli all’organo competente per:[^8]
 
 - a. valutare i controlli;
 - b. pronunciare una sanzione contro gli sportivi che praticano il doping.
@@ -248,7 +248,7 @@ Gli organi di controllo antidoping di cui al capoverso 2 sono autorizzati a trat
 
 <sup>1</sup> Chiunque a scopo di doping fabbrica, acquista, importa, esporta, fa transitare, procura per mediazione, smercia, prescrive, mette in circolazione, consegna o possiede prodotti dopanti di cui all’articolo 19 capoverso 3 o applica a terzi metodi dopanti di cui all’articolo 19 capoverso 3, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-<sup>2</sup> Nei casi gravi la pena è una pena detentiva sino a cinque anni o una pena pecunia-ria.[^8]
+<sup>2</sup> Nei casi gravi la pena è una pena detentiva sino a cinque anni o una pena pecunia-ria.[^9]
 
 <sup>3</sup>
 
@@ -263,13 +263,13 @@ Il caso è considerato grave segnatamente se l’autore:
 
 ###### Art. 23 Azione penale
 
-<sup>1</sup> L’azione penale compete ai Cantoni. Nell’ambito dell’inchiesta, le autorità cantonali di perseguimento penale possono far capo all’organo competente per le misure antidoping di cui all’articolo 19 e all’UDSC.[^9]
+<sup>1</sup> L’azione penale compete ai Cantoni. Nell’ambito dell’inchiesta, le autorità cantonali di perseguimento penale possono far capo all’organo competente per le misure antidoping di cui all’articolo 19 e all’UDSC.[^10]
 
 <sup>2</sup> Se i controlli antidoping dimostrano il ricorso a prodotti o metodi di cui all’articolo 19 capoverso 3, l’organo che ha eseguito i controlli informa le competenti autorità di perseguimento penale e trasmette loro tutti gli atti.
 
 <sup>3</sup>
 
-Conformemente all’articolo 104 capoverso 2 del Codice di procedura penale[^10], l’organo competente per le misure antidoping di cui all’articolo 19 dispone dei seguenti diritti di parte:
+Conformemente all’articolo 104 capoverso 2 del Codice di procedura penale[^11], l’organo competente per le misure antidoping di cui all’articolo 19 dispone dei seguenti diritti di parte:
 
 - a. il diritto di impugnare i decreti di non luogo a procedere e di abbandono;
 - b. il diritto di fare opposizione ai decreti d’accusa;
@@ -283,7 +283,7 @@ Le competenti autorità di perseguimento penale e giudiziarie informano l’orga
 
 <sup>1</sup>
 
-L’organo competente per le misure antidoping di cui all’articolo 19 è autorizzato, ai fini della lotta contro il doping, a scambiare dati personali, compresi dati personali degni di particolare protezione e profili della personalità, con organi antidoping esteri o internazionali riconosciuti, se tale scambio di dati è necessario per:
+L’organo competente per le misure antidoping di cui all’articolo 19 è autorizzato, ai fini della lotta contro il doping, a scambiare dati personali, compresi dati personali degni di particolare protezione, con organi antidoping esteri o internazionali riconosciuti, se tale scambio di dati è necessario per:[^12]
 
 - a. trattare richieste mediche e rilasciare autorizzazioni mediche per uno sportivo;
 - b. pianificare, coordinare ed eseguire controlli antidoping su uno sportivo;
@@ -298,9 +298,9 @@ Nei casi di cui al capoverso 1 lettera b possono essere comunicati soltanto i da
 - a. le generalità;
 - b. le indicazioni mediche e geografiche necessarie affinché i controlli antidoping possano svolgersi conformemente alle norme internazionali.
 
-<sup>4</sup> L’organo competente per le misure antidoping di cui all’articolo 19 provvede affinché i dati da esso trasmessi non vengano inoltrati a terzi non autorizzati. Rifiuta di comunicare i dati se teme una violazione dei diritti della personalità, in particolare se l’organo ricevente non può garantire una protezione adeguata di tali dati.
+<sup>4</sup> L’organo competente per le misure antidoping di cui all’articolo 19 provvede affinché i dati personali da esso trasmessi non vengano inoltrati a terzi non autorizzati. Per il rimanente si applicano gli articoli 16 e 17 della legge federale del 25 settembre 2020[^13] sulla protezione dei dati.[^14]
 
-## Sezione 3:[^11] Misure contro la manipolazione di competizioni
+## Sezione 3:[^15] Misure contro la manipolazione di competizioni
 
 ###### Art. 25a Disposizioni penali
 
@@ -310,14 +310,14 @@ Nei casi di cui al capoverso 1 lettera b possono essere comunicati soltanto i da
 
 <sup>3</sup>
 
-Nei casi gravi la pena è una pena detentiva sino a cinque anni o una pena pecunia-ria. Vi è caso grave segnatamente se l’autore:[^12]
+Nei casi gravi la pena è una pena detentiva sino a cinque anni o una pena pecunia-ria. Vi è caso grave segnatamente se l’autore:[^16]
 
 - a. agisce come membro di una banda costituitasi per esercitare sistematicamente la manipolazione diretta o indiretta delle competizioni;
 - b. realizza una grossa cifra d’affari o un guadagno considerevole agendo per mestiere.
 
 ###### Art. 25b Perseguimento penale
 
-<sup>1</sup> Le competenti autorità di perseguimento penale possono far capo all’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 della legge federale del 29 settembre 2017[^13] sui giochi in denaro (LGD).
+<sup>1</sup> Le competenti autorità di perseguimento penale possono far capo all’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 della legge federale del 29 settembre 2017[^17] sui giochi in denaro (LGD).
 
 <sup>2</sup> In caso di sospetto di manipolazione di una competizione sportiva sulla quale sono proposte scommesse, l’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD informa l'autorità di perseguimento penale competente e le trasmette tutti gli atti.
 
@@ -331,7 +331,7 @@ L’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 
 
 ###### Art. 25c Informazione
 
-<sup>1</sup> Le competenti autorità di perseguimento penale e giudiziarie informano l’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD[^14] in merito ai procedimenti penali avviati per violazioni dell’articolo 25*a* e alle loro decisioni.
+<sup>1</sup> Le competenti autorità di perseguimento penale e giudiziarie informano l’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 105 LGD[^18] in merito ai procedimenti penali avviati per violazioni dell’articolo 25*a* e alle loro decisioni.
 
 <sup>2</sup> Il Consiglio federale stabilisce quali informazioni sono comunicate.
 
@@ -343,7 +343,7 @@ L’autorità intercantonale di vigilanza e d’esecuzione secondo l’articolo 
 
 <sup>1</sup> L’UFSPO adempie i compiti che spettano alla Confederazione in virtù della presente legge sempre che non se ne occupino altri servizi della Confederazione.
 
-<sup>2</sup> È responsabile dei sistemi d’informazione conformemente alla legge federale del 17 giugno 2011[^15] sui sistemi d’informazione della Confederazione nel campo dello sport.
+<sup>2</sup> È responsabile dei sistemi d’informazione conformemente alla legge federale del 17 giugno 2011[^19] sui sistemi d’informazione della Confederazione nel campo dello sport.
 
 <sup>3</sup> Gestisce la Scuola universitaria federale dello sport e due centri per i corsi e la formazione, uno a Macolin e l’altro a Tenero.
 
@@ -415,17 +415,17 @@ La Confederazione può negare aiuti finanziari oppure chiederne la restituzione,
 
 <sup>2</sup> Le organizzazioni inadempienti possono essere escluse da ogni altro sostegno.
 
-<sup>3</sup> Gli articoli 37–39 della legge del 5 ottobre 1990[^16] sui sussidi non sono applicabili nei casi di cui al capoverso 1 lettera c.
+<sup>3</sup> Gli articoli 37–39 della legge del 5 ottobre 1990[^20] sui sussidi non sono applicabili nei casi di cui al capoverso 1 lettera c.
 
 # Capitolo 8: Disposizioni finali
 
 ###### Art. 33 Diritto previgente: abrogazione
 
-La legge federale del 17 marzo 1972[^17] che promuove la ginnastica e lo sport è abrogata.
+La legge federale del 17 marzo 1972[^21] che promuove la ginnastica e lo sport è abrogata.
 
 ###### Art. 34 Modifica del diritto vigente
 
-...[^18]
+...[^22]
 
 ###### Art. 35 Disposizioni transitorie
 
@@ -436,7 +436,7 @@ Fino all’entrata in vigore della legislazione sull’aiuto alle scuole univers
 
 ###### Art. 36 Coordinamento dell’articolo 367 capoverso 2<sup>quinquies</sup> del Codice penale con la modifica del 19 marzo 2010 della legge militare
 
-Indipendentemente dal fatto che entri prima in vigore la modifica del 19 marzo 2010[^19] della legge militare del 3 febbraio 1995[^20] o la presente modifica, alla seconda di queste entrate in vigore o all’entrata in vigore simultanea delle due leggi, l’articolo 367 capoverso 2<sup>quinquies</sup> del Codice penale[^21] diviene l’articolo 367 capoverso 2<sup>sexies</sup>.
+Indipendentemente dal fatto che entri prima in vigore la modifica del 19 marzo 2010[^23] della legge militare del 3 febbraio 1995[^24] o la presente modifica, alla seconda di queste entrate in vigore o all’entrata in vigore simultanea delle due leggi, l’articolo 367 capoverso 2<sup>quinquies</sup> del Codice penale[^25] diviene l’articolo 367 capoverso 2<sup>sexies</sup>.
 
 ###### Art. 37 Referendum ed entrata in vigore
 
@@ -444,7 +444,7 @@ Indipendentemente dal fatto che entri prima in vigore la modifica del 19 marzo 2
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 2012[^22]
+Data dell’entrata in vigore: 1° ottobre 2012[^26]
 
 [^1]: RS 101
 [^2]: FF 2009 7113
@@ -453,18 +453,22 @@ Data dell’entrata in vigore: 1° ottobre 2012[^22]
 [^5]: Nuovo testo giusta l’all. n. II 1 della LF 20 dic. 2019 sulla protezione della popolazione e sulla protezione civile, in vigore dal 1° gen. 2021 (RU 2020 4995; FF 2019 477).
 [^6]: Nuovo testo giusta il n. I 9 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
 [^7]: Nuovo testo giusta il n. I 9 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^8]: Nuovo testo giusta il n. I 15 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^9]: Nuovo testo giusta il n. I 9 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^10]: RS 312.0
-[^11]: Introdotta dall’all. n. II 3 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
-[^12]: Nuovo testo giusta il n. I 15 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^13]: RS 935.51
-[^14]: RS 935.51
-[^15]: [RU 2012 4639. RU 2016 3541 art. 37]. Vedi ora la LF del 19 giu. 2015 (RS 415.1).
-[^16]: RS 616.1
-[^17]: [RU 1972 1069,1987 107,1994 1390, 1995 1458,2000 1891 n. V 2,2001 2790 all. n. 1, 2007 5779 n. II 6]
-[^18]: Le mod. possono essere consultate alla RU 2012 3953.
-[^19]: RU 2010 6015 e 2011 487
-[^20]: RS 510.10
-[^21]: RS 311.0
-[^22]: DCF del 23 mag. 2012.
+[^8]: Nuovo testo giusta l’all. 1 n. II 33 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^9]: Nuovo testo giusta il n. I 15 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^10]: Nuovo testo giusta il n. I 9 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^11]: RS 312.0
+[^12]: Nuovo testo giusta l’all. 1 n. II 33 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^13]: RS 235.1
+[^14]: Nuovo testo giusta l’all. 1 n. II 33 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^15]: Introdotta dall’all. n. II 3 della LF del 29 set. 2017 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5103; FF 2015 6849).
+[^16]: Nuovo testo giusta il n. I 15 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^17]: RS 935.51
+[^18]: RS 935.51
+[^19]: [RU 2012 4639. RU 2016 3541 art. 37]. Vedi ora la LF del 19 giu. 2015 (RS 415.1).
+[^20]: RS 616.1
+[^21]: [RU 1972 1069,1987 107,1994 1390, 1995 1458,2000 1891 n. V 2,2001 2790 all. n. 1, 2007 5779 n. II 6]
+[^22]: Le mod. possono essere consultate alla RU 2012 3953.
+[^23]: RU 2010 6015 e 2011 487
+[^24]: RS 510.10
+[^25]: RS 311.0
+[^26]: DCF del 23 mag. 2012.
