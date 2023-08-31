@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222628/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11784"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Steuerung der Finanzen und
 Leistungen
 (FLV)
-vom 17. Dezember 2010 (Stand 1. November 2022)
+vom 17. Dezember 2010 (Stand 1. September 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9 Absatz 1, 20f Absatz 2, 20h Absatz 3, 20i Absatz 5, 23 Absatz 2,
@@ -35,9 +35,7 @@ und die Landwirtschaftliche Kreditkasse des Kantons Luzern kommt die Verordnung
 sinngemäss zur Anwendung. *
 2
 
-Für das Luzerner Kantonsspital, die Luzerner Psychiatrie und den Verkehrsverbund
-Luzern gilt Teil 4 der Verordnung, soweit dies für die Erstellung der konsolidierten
-Rechnung erforderlich ist.
+Für die Luzerner Kantonsspital Gruppe, die Luzerner Psychiatrie AG und den Verkehrsverbund Luzern gilt Teil 4 der Verordnung, soweit dies für die Erstellung der konsolidierten Rechnung erforderlich ist. *
 3
 
 1
@@ -1123,6 +1121,7 @@ Element
 Erlass
 Ingress
 § 1 Abs. 2
+§ 1 Abs. 3
 Titel 2.0
 § 2a
 § 3 Abs. 1
@@ -1174,11 +1173,13 @@ Anhang 1
 Anhang 1
 Anhang 2
 Anhang 2
+Anhang 2
 
 Beschlussdatum
 17.12.2010
 06.12.2012
 21.05.2013
+29.08.2023
 19.12.2017
 19.12.2017
 19.12.2017
@@ -1230,11 +1231,13 @@ Beschlussdatum
 27.09.2022
 21.05.2013
 27.11.2015
+23.05.2023
 
 Inkrafttreten
 01.01.2011
 01.01.2013
 01.08.2013
+01.09.2023
 30.12.2017
 30.12.2017
 30.12.2017
@@ -1286,9 +1289,11 @@ Inkrafttreten
 01.11.2022
 01.08.2013
 01.01.2016
+01.09.2023
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 eingefügt
@@ -1342,11 +1347,13 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2010 371
 G 2012 389
 G 2013 266
+G 2023-079
 G 2017-119
 G 2017-119
 G 2017-119
@@ -1398,6 +1405,7 @@ G 2017-119
 G 2022-054
 G 2013 266
 G 2015 348
+G 2023-061
 
 22
 
@@ -1459,6 +1467,8 @@ Beschlussdatum
 27.09.2022
 27.09.2022
 27.09.2022
+23.05.2023
+29.08.2023
 
 Inkrafttreten
 01.01.2011
@@ -1515,6 +1525,8 @@ Inkrafttreten
 01.11.2022
 01.11.2022
 01.11.2022
+01.09.2023
+01.09.2023
 
 Element
 Erlass
@@ -1571,6 +1583,8 @@ Anhang 1
 § 52 Abs. 2, d.
 § 52 Abs. 2, e.
 Anhang 1
+Anhang 2
+§ 1 Abs. 3
 
 Änderung
 Erstfassung
@@ -1627,6 +1641,8 @@ geändert
 geändert
 eingefügt
 Inhalt geändert
+Inhalt geändert
+geändert
 
 Fundstelle G
 G 2010 371
@@ -1683,6 +1699,8 @@ G 2022-054
 G 2022-054
 G 2022-054
 G 2022-054
+G 2023-061
+G 2023-079
 
 Nr. 600a-A1
 
@@ -1765,7 +1783,7 @@ Nr. 600a-A2
 
 1
 Anhang 2
-(Stand 01.01.2016)
+(Stand 01.09.2023)
 
 Bestimmungen gemäss § 32 Absatz 1c
 1. Zuständigkeitsbereich Bau-, Umwelt- und Wirtschaftsdepartement
@@ -1840,9 +1858,9 @@ Beiträge pro Studierenden und Studierende und Semester (Art. 4).
 für Hochbegabte vom 20. Februar 2003
 Beiträge pro Schüler und Schülerin und Semester (Art. 7).
 
-2.16 Vereinbarung zwischen dem Kanton Luzern und der Interkantonalen Hochschule
-für Heilpädagogik Zürich (hfh) vom 24. Januar 2007
-Restkosten pro Studienplatz und Studienjahr (Ziff. 6).
+2.16 Vereinbarung über die Finanzierung von Studienplätzen der Interkantonalen
+Hochschule für Heilpädagogik vom 13. Juni 2023
+Vollkosten pro Studienplatz und Semester (Ziff. 3).
 
 2.17 Vereinbarung zwischen dem Kanton Luzern und dem Kanton Zug über die Aufnahme von Volksschülerinnen und -schülern aus der Gemeinde Meierskappel in die
 Schulen von Rotkreuz, Gemeinde Risch, vom 4. Oktober 2005
