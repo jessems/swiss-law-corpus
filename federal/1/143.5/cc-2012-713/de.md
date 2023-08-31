@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Verordnung vom 14. November 2012 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV)"
 short: "RDV"
 lang: "de"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20230201/de/xml/fedlex-data-admin-ch-eli-cc-2012-713-20230201-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2012-713-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ausstellung von Reisedokumenten <br>für ausländische 
 
 (RDV)
 
-vom 14. November 2012 (Stand am 1. Februar 2023)
+vom 14. November 2012 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -344,19 +344,19 @@ Die Berechtigung zur Abfrage und zur Bearbeitung von Daten des ISR nach Artikel 
 
 ###### Art. 30 Datenschutz
 
-<sup>1</sup> Jede ausländische Person kann beim SEM schriftlich Auskunft verlangen, ob Daten über sie im ISR bearbeitet werden.
+<sup>1</sup> Jede ausländische Person kann beim SEM in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^44] Auskunft verlangen, ob Daten über sie im ISR bearbeitet werden.[^45]
 
 <sup>2</sup> Die Auskunft erfolgt schriftlich und ist kostenlos. Sie enthält sämtliche im ISR gespeicherten Daten über die Auskunft verlangende Person.
 
-<sup>3</sup> Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt Artikel 9 des Bundesgesetzes vom 19. Juni 1992[^44] über den Datenschutz.
+<sup>3</sup> Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt Artikel 26 des Datenschutzgesetzes vom 25. September 2020[^46] (DSG).[^47]
 
 <sup>4</sup> Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
 
-<sup>5</sup> Weitere Ansprüche der Betroffenen richten sich nach Artikel 25 des Bundesgesetzes vom 19. Juni 1992 über den Datenschutz.
+<sup>5</sup> Weitere Ansprüche der Betroffenen richten sich nach Artikel 41 DSG.[^48]
 
 ###### Art. 31 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 20. Januar 2010[^45] über die Ausstellung von Reisedokumenten für ausländische Personen wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 20. Januar 2010[^49] über die Ausstellung von Reisedokumenten für ausländische Personen wird aufgehoben.
 
 <sup>2</sup> Die Änderung bisherigen Rechts wird in Anhang 4 geregelt.
 
@@ -422,9 +422,9 @@ A = Abfrage; B = Bearbeitung und Abfrage
 
 Abkürzungen
 
-Bundesstellenfedpol Bundesamt für Polizei, SIRENE-Büro (Art. 7*a* Abs. 3 Bst. g und 9 Abs. 1 Bst. c und p, Abs. 2 Bst. c des Bundesgesetzes vom 20. Juni 2003<sup>[^46]</sup> über das Informationssystem für den Ausländer- und den Asylbereich)SEM Admin Staatssekretariat für Migration, Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1)SEM User Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt und Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1 dieser Verordnung und Art. 111 Abs. 4 AIG)SEM Leser Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt und Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1)BBL Bundesamt für Bauten und Logistik, Hersteller der Reisedokumente (Art. 111 Abs. 5 Bst. a AIG)GWK Grenzwachtkorps sowie Grenzposten der Polizeibehörden der Kantone (Art. 111 Abs. 5 Bst. b AIG)
+Bundesstellenfedpol Bundesamt für Polizei, SIRENE-Büro (Art. 7*a* Abs. 3 Bst. g und 9 Abs. 1 Bst. c und p, Abs. 2 Bst. c des Bundesgesetzes vom 20. Juni 2003<sup>[^50]</sup> über das Informationssystem für den Ausländer- und den Asylbereich)SEM Admin Staatssekretariat für Migration, Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1)SEM User Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt und Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1 dieser Verordnung und Art. 111 Abs. 4 AIG)SEM Leser Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt und Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1)BBL Bundesamt für Bauten und Logistik, Hersteller der Reisedokumente (Art. 111 Abs. 5 Bst. a AIG)GWK Grenzwachtkorps sowie Grenzposten der Polizeibehörden der Kantone (Art. 111 Abs. 5 Bst. b AIG)
 
-Kantonale und kommunale Stellen[tab]Ausländerbehörden und PassämterZuständige kantonale und kommunale Behörden (Art. 14–16)Polizeistellen Von den Kantonen bezeichnete Polizeistellen zur Identitätsabklärung und zur Aufnahme von Meldungen verlorener Reisedokumente (Art. 20 Abs. 5 Bst. a dieser Verordnung und Art. 111 Abs. 5 Bst. c AIG)[tab]
+Kantonale und kommunale Stellen[tab]Ausländerbehörden und PassämterZuständige kantonale und kommunale Behörden (Art. 14–16)Polizeistellen Von den Kantonen bezeichnete Polizeistellen zur Identitätsabklärung und zur Aufnahme von Meldungen verlorener Reisedokumente (Art. 20 Abs. 5 Bst. a dieser Verordnung und Art. 111 Abs. 5 Bst. c AIG)
 
 Anhang 2
 
@@ -443,7 +443,7 @@ Anhang 2
 
 |  | EUR |
 |---|---|
-| 2.1 für Kinder unter 6 Jahren (Art. 13 der Gebührenverordnung AIG vom 24. Okt. 2007[^47]) | gebührenfrei |
+| 2.1 für Kinder unter 6 Jahren (Art. 13 der Gebührenverordnung AIG vom 24. Okt. 2007[^51]) | gebührenfrei |
 | 2.2 für Personen zwischen 6 und 12 Jahren | 40.– |
 | 2.3 für Personen ab 13 Jahren | 80.– |
 
@@ -456,7 +456,7 @@ Anhang 2
 |  | CHF |
 |---|---|
 | 4.1 Gebühr für die Entgegennahme des Gesuchs | 25.– |
-| 4.2 Gebühr für die Zustellung einer Ablehnungsverfügung (Art. 2 der Allgemeinen Gebührenverordnung vom 8. Sept. 2004[^48]) | 150.– |
+| 4.2 Gebühr für die Zustellung einer Ablehnungsverfügung (Art. 2 der Allgemeinen Gebührenverordnung vom 8. Sept. 2004[^52]) | 150.– |
 
 Anhang 3
 
@@ -477,8 +477,8 @@ Anhang 3
 | Personen ab 13 Jahren |  | EUR 80.– | CHF 25.– | – |
 | Rückreisevisa mit biometrischen Daten |  |  |  |  |
 | Kinder unter 6 Jahren |  | – | – | – |
-| Personen zwischen 6 und 12 Jahren |  | Restbetrag[^49] | – | CHF 20.– |
-| Personen ab 13 Jahren |  | Restbetrag<sup>[^50]</sup> | CHF 25.– | CHF 20.– |
+| Personen zwischen 6 und 12 Jahren |  | Restbetrag[^53] | – | CHF 20.– |
+| Personen ab 13 Jahren |  | Restbetrag<sup>[^54]</sup> | CHF 25.– | CHF 20.– |
 
 Anhang 4
 
@@ -488,7 +488,7 @@ Anhang 4
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^51]
+…[^55]
 
 [^1]: SR 142.20
 [^2]: SR 142.31
@@ -533,11 +533,15 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^41]: [AS 2006 5321. AS 2015 3849 Art. 17]. Siehe heute: die Gebührenverordnung vom 7. Okt. 2015 (SR 191.11).
 [^42]: SR 172.041.1
 [^43]: Fassung gemäss Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^44]: SR 235.1
-[^45]: [AS 2010 621]
-[^46]: SR 142.51
-[^47]: SR 142.209
-[^48]: SR 172.041.1
-[^49]: 40 Euro für das Visum abzüglich der 20 Franken für den Kanton.
-[^50]: 80 Euro für das Visum abzüglich der 20 Franken für den Kanton.
-[^51]: Die Änderungen können unter AS 2012 6049 konsultiert werden.
+[^44]: SR 235.11
+[^45]: Fassung gemäss Anhang 2 Ziff. II 10 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^46]: SR 235.1
+[^47]: Fassung gemäss Anhang 2 Ziff. II 10 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^48]: Fassung gemäss Anhang 2 Ziff. II 10 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^49]: [AS 2010 621]
+[^50]: SR 142.51
+[^51]: SR 142.209
+[^52]: SR 172.041.1
+[^53]: 40 Euro für das Visum abzüglich der 20 Franken für den Kanton.
+[^54]: 80 Euro für das Visum abzüglich der 20 Franken für den Kanton.
+[^55]: Die Änderungen können unter AS 2012 6049 konsultiert werden.
