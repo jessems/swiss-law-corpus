@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20230101-de-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2008-389-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Geoinformation
 
 (Geoinformationsverordnung, GeoIV)
 
-vom 21. Mai 2008 (Stand am 1. Januar 2023)
+vom 21. Mai 2008 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -60,6 +60,10 @@ In dieser Verordnung bedeuten:
 <sup>1</sup> Das Bundesamt für Landestopografie bezeichnet unter Mitwirkung der übrigen zuständigen Fachstellen des Bundes die für Geobasisdaten und Geometadaten verbindlichen Normen. Es berücksichtigt dabei den Stand der Technik und die Normierung auf internationaler Ebene.
 
 <sup>2</sup> Andere Qualitätsanforderungen dürfen nur dann ausschliesslich an Geobasisdaten und Geometadaten gestellt werden, wenn eine Verordnung des Bundesrates dies vorsieht.
+
+###### Art. 3a[^4] Verzeichnis der Bearbeitungstätigkeiten
+
+Soweit Geobasisdatensätze nach Anhang 1 Personendaten im Sinne der Datenschutzgesetzgebung darstellen, entfällt für die Bearbeitung dieser Daten die Pflicht, ein Verzeichnis der Bearbeitungstätigkeiten zu führen.
 
 # 2. Abschnitt: Geodätische Bezugssysteme und Bezugsrahmen
 
@@ -160,7 +164,7 @@ Enthalten die fachgesetzlichen Vorschriften keine Bestimmungen über Zeitpunkt u
 
 ###### Art. 15 Archivierung
 
-<sup>1</sup> Liegt die Zuständigkeit nach Artikel 8 Absatz 1 GeoIG bei einer Stelle des Bundes, richtet sich die Archivierung nach dem Archivierungsgesetz vom 26. Juni 1998[^4] und den zugehörigen Ausführungsvorschriften.
+<sup>1</sup> Liegt die Zuständigkeit nach Artikel 8 Absatz 1 GeoIG bei einer Stelle des Bundes, richtet sich die Archivierung nach dem Archivierungsgesetz vom 26. Juni 1998[^5] und den zugehörigen Ausführungsvorschriften.
 
 <sup>2</sup> Liegt die Zuständigkeit beim Kanton, bezeichnet dieser durch Rechtssatz die für die Archivierung zuständige Stelle.
 
@@ -168,7 +172,7 @@ Enthalten die fachgesetzlichen Vorschriften keine Bestimmungen über Zeitpunkt u
 
 ###### Art. 16 Archivierungskonzept
 
-<sup>1</sup> Liegt die Zuständigkeit nach Artikel 8 Absatz 1 GeoIG bei einer Stelle des Bundes, richtet sich die Archivierung nach dem Archivierungsgesetz vom 26. Juni 1998[^5] und den zugehörigen Ausführungsvorschriften.
+<sup>1</sup> Liegt die Zuständigkeit nach Artikel 8 Absatz 1 GeoIG bei einer Stelle des Bundes, richtet sich die Archivierung nach dem Archivierungsgesetz vom 26. Juni 1998[^6] und den zugehörigen Ausführungsvorschriften.
 
 <sup>2</sup>
 
@@ -294,9 +298,9 @@ Werden Geobasisdaten widerrechtlich genutzt, so wird das Verfahren zur Erteilung
 
 ###### Art. 28 Nutzung zum Eigengebrauch
 
-Für die Nutzung zum Eigengebrauch gelten die entsprechenden Bestimmungen des Urheberrechtsgesetzes vom 9. Oktober 1992[^6] sinngemäss.
+Für die Nutzung zum Eigengebrauch gelten die entsprechenden Bestimmungen des Urheberrechtsgesetzes vom 9. Oktober 1992[^7] sinngemäss.
 
-###### Art. 28a[^7] Offene Verwaltungsdaten
+###### Art. 28a[^8] Offene Verwaltungsdaten
 
 <sup>1</sup> Die nach Artikel 8 Absatz 1 GeoIG zuständige Stelle kann Geobasisdaten der Zugangsberechtigungsstufe A durch Geodienste als offene Verwaltungsdaten zugänglich machen.
 
@@ -363,7 +367,7 @@ Das Bundesamt für Landestopografie betreibt folgende sachbereichsübergreifende
 - c. Dienst für die Transformation zwischen den amtlichen Bezugsrahmen (Art. 4);
 - d. Dienst für die Transformation zwischen den amtlichen Bezugssystemen und ‑rahmen (Art. 4 und 5) und anderen geodätischen Bezugssystemen und ‑rahmen (Art. 6);
 - e. vernetzter Zugang zu den Geobasisdaten;
-- f.[^8] Adressdienste.
+- f.[^9] Adressdienste.
 
 # 10. Abschnitt: Datenaustausch unter Behörden
 
@@ -410,7 +414,7 @@ Die pauschale Abgeltung wird unter Berücksichtigung folgender Elemente festgele
 - b. gewährte Abgeltungen und Finanzhilfen des Bundes;
 - c. geschätzte Gebühreneinnahmen.
 
-###### Art. 42a[^9] Internationale Organisationen
+###### Art. 42a[^10] Internationale Organisationen
 
 <sup>1</sup> Der Datenaustausch mit internationalen Organisationen auf der Grundlage völkerrechtlicher Verpflichtungen gilt als Datenaustausch unter Behörden.
 
@@ -418,17 +422,17 @@ Die pauschale Abgeltung wird unter Berücksichtigung folgender Elemente festgele
 
 # 11. Abschnitt: Grundsätze für die Gebührenregelungen des Bundes
 
-###### Art. 43[^10] Geltungsbereich des Abschnitts
+###### Art. 43[^11] Geltungsbereich des Abschnitts
 
 <sup>1</sup> Dieser Abschnitt findet auf alle Verfügungen und Dienstleistungen Anwendung, für die nach dieser Verordnung Gebühren erhoben werden.
 
-<sup>2</sup> Er gilt nicht für den Austausch unter Behörden und die Nutzung durch Behörden im Rahmen ihres gesetzlichen Auftrags, wenn eine vertragliche Regelung nach Artikel 14 Absatz 3 GeoIG besteht. Vorbehalten bleibt Artikel 41.[^11]
+<sup>2</sup> Er gilt nicht für den Austausch unter Behörden und die Nutzung durch Behörden im Rahmen ihres gesetzlichen Auftrags, wenn eine vertragliche Regelung nach Artikel 14 Absatz 3 GeoIG besteht. Vorbehalten bleibt Artikel 41.[^12]
 
-###### Art. 43a[^12] Anwendbarkeit der Allgemeinen Gebührenverordnung
+###### Art. 43a[^13] Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^13].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^14].
 
-###### Art. 44[^14] Gebühren
+###### Art. 44[^15] Gebühren
 
 <sup>1</sup>
 
@@ -454,7 +458,7 @@ Gebühren werden erhoben für:
 
 <sup>5</sup> Bereitstellungs- und Transportkosten können zusätzlich zu den Gebühren nach den Absätzen 3 und 4 in Rechnung gestellt werden.
 
-###### Art. 44a[^15] Bereitstellungskosten
+###### Art. 44a[^16] Bereitstellungskosten
 
 <sup>1</sup> Zur Abgeltung des Aufwands für die Bereitstellung ausserhalb des Zugangs nach Artikel 28*a* wird eine Gebühr nach dem Gebührentarif des Departements erhoben.
 
@@ -465,38 +469,38 @@ Für die Bereitstellung werden zusätzlich die folgenden Kosten in Rechnung gest
 - a. Datenträger: Einstandspreis pro Einheit;
 - b. Verpackung und Versand: 0–25 Franken pro Versandeinheit.
 
-###### Art. 45[^16] Mehrwertsteuer
+###### Art. 45[^17] Mehrwertsteuer
 
 Für die amtlichen Leistungen, die der Mehrwertsteuer unterliegen, wird die Steuer zusätzlich zu den Gebühren erhoben.
 
-###### Art. 45a–45e[^17]
+###### Art. 45a–45e[^18]
 
-###### Art. 45f[^18] Transportkosten
+###### Art. 45f[^19] Transportkosten
 
 <sup>1</sup> Das Porto wird entsprechend den Tarifen der Schweizerischen Post in Rechnung gestellt.
 
 <sup>2</sup> Erfolgt der Transport aus technischen Gründen oder auf Wunsch der Bestellerin oder des Bestellers mit anderen Anbieterinnen und Anbietern von Transportdiensten, so werden die effektiven Transportkosten in Rechnung gestellt.
 
-###### Art. 46[^19] Pauschalgebühren
+###### Art. 46[^20] Pauschalgebühren
 
 <sup>1</sup>
 
 Pauschalgebühren werden erhoben für:
 
 - a. analoge Karten und Atlanten;
-- b.[^20] die Nutzung besonderer Dienste und Leistungen;
+- b.[^21] die Nutzung besonderer Dienste und Leistungen;
 - c. Software;
 - d. Berichte und Studien;
-- e. und f.[^21] …
+- e. und f.[^22] …
 - g. Änderungen von Einwilligungen und Lizenzen;
 - h. das Verfahren der nachträglichen Einwilligung (Art. 27);
 - i. die Verfügung der Vernichtung oder Einziehung (Art. 33).
 
-<sup>2</sup> Zusätzlich zur Pauschalgebühr können die Bereitstellungskosten und die Transportkosten erhoben werden.[^22]
+<sup>2</sup> Zusätzlich zur Pauschalgebühr können die Bereitstellungskosten und die Transportkosten erhoben werden.[^23]
 
-<sup>3</sup> …[^23]
+<sup>3</sup> …[^24]
 
-###### Art. 46a[^24] Gebührentarif
+###### Art. 46a[^25] Gebührentarif
 
 <sup>1</sup> Das zuständige Departement erlässt einen Gebührentarif. Darin legt es die Ansätze für die Gebühren nach Artikel 44 Absätze 2–4, die Bereitstellungskosten und die Pauschalgebühren fest.
 
@@ -507,13 +511,13 @@ Es kann im Gebührentarif Ausnahmen von der Gebührenerhebung oder Gebührenredu
 - a. dies im Interesse des Bundes liegt;
 - b. die Nutzung für Bildungs- und Forschungszwecke erfolgt.
 
-###### Art. 47[^25]
+###### Art. 47[^26]
 
 # 12. Abschnitt: Koordination, Mitwirkung
 
 ###### Art. 48 Koordinationsorgan
 
-<sup>1</sup> Für die Koordination im Bereich der Geoinformation des Bundes wird ein Koordinationsorgan nach Artikel 55 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^26] eingesetzt.
+<sup>1</sup> Für die Koordination im Bereich der Geoinformation des Bundes wird ein Koordinationsorgan nach Artikel 55 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^27] eingesetzt.
 
 <sup>2</sup>
 
@@ -564,7 +568,7 @@ Die Änderung bisherigen Rechts wird im Anhang 2 geregelt.
 
 <sup>1</sup> Für die Umsetzung der Artikel 3, 8–19 und 34–36 wird den Kantonen eine Frist von fünf Jahren ab dem Inkrafttreten dieser Verordnung gewährt. Verweist die Verordnung auf technische Normen und Vorgaben, die beim Inkrafttreten noch nicht bestehen, so gilt die Übergangsfrist ab dem Zeitpunkt, in dem diese den Kantonen mitgeteilt werden.
 
-<sup>1bis</sup> Für die Geobasisdaten, die öffentlich-rechtliche Eigentumsbeschränkungen abbilden, gelten die Artikel 25–30 der Verordnung vom 2. September 2009[^27] über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen.[^28]
+<sup>1bis</sup> Für die Geobasisdaten, die öffentlich-rechtliche Eigentumsbeschränkungen abbilden, gelten die Artikel 25–30 der Verordnung vom 2. September 2009[^28] über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen.[^29]
 
 <sup>2</sup>
 
@@ -575,7 +579,7 @@ Für den Wechsel des Lagebezugssystems und -rahmens von CH1903/LV03 zu CH1903+/L
 
 <sup>3</sup> Artikel 4 Absatz 1 Buchstabe a tritt am 1. Januar 2021 ausser Kraft.
 
-###### Art. 53a[^29] Übergangsbestimmungen zur Änderung vom 18. November 2009
+###### Art. 53a[^30] Übergangsbestimmungen zur Änderung vom 18. November 2009
 
 <sup>1</sup> Für hängige Einwilligungsverfahren gelten die vor dem Inkrafttreten der Änderung geltenden Gebührenregelungen.
 
@@ -681,7 +685,7 @@ Anhang 1
 | Strassenverkehrsunfallorte | SR *741.57* | ASTRA |  |  | B |  | 95 |
 | Projektierungszonen Eisenbahnanlagen | SR *742.101* Art. 18*n* | BAV |  | X | A | X | 96 |
 | Baulinien Eisenbahnanlagen | SR *742.101*Art. 18*q* | BAV |  | X | A | X | 97 |
-| Schienennetz und Haltestellen des öffentlichen Verkehrs | SR *510.625* <br>Art. 28 SR *742.120*[^30]<br>Art. 4 SR *745.1* Art. 13 Abs. 2 | BAV |  |  | A | X | 98 |
+| Schienennetz und Haltestellen des öffentlichen Verkehrs | SR *510.625* <br>Art. 28 SR *742.120*[^31]<br>Art. 4 SR *745.1* Art. 13 Abs. 2 | BAV |  |  | A | X | 98 |
 | Seilbahnen mit Bundeskonzession | SR *743.011*, <br>Art. 10 | BAV |  |  | A | X | 99 |
 | Einschränkungen für die Binnenschifffahrt | SR *747.201* Art. 3 | Kantone <br>[BAV] |  |  | A | X | 100 |
 | Sachplan Verkehr, Teil Infrastruktur Schifffahrt | SR *747.219.1* Art. 5 SR *700.1* Art. 14 ff. | BAV [ARE] |  |  | A | X | 101 |
@@ -693,7 +697,7 @@ Anhang 1
 | Sendernetzpläne Radio und Fernsehen | SR *784.10*, <br>Art. 13, 24 f. | BAKOM |  |  | A |  | 109 |
 | Standorte Funkanlagen (Betriebsdaten) | SR *784.10* <br>Art. 13*a* SR *784.102.1* <br>Art. 13, 17 | BAKOM |  |  | B |  | 110 |
 | Antennenkataster der Anlagen der öffentlichen Mobilfunknetze | SR *784.10* <br>Art. 24 f. | BAKOM |  |  | A |  | 111 |
-| Gesamtschweizerische Datensammlung zur Störfallverordnung | SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | BAFU |  |  | B |  | 112 |
+| Gesamtschweizerische Daten zur Störfallverordnung | SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | BAFU |  |  | B |  | 112 |
 | Risikokataster (Erhebungen der Kantone) | SR *814.01* Art. 10 SR *814.012* Art. 13, 16, 17 | Kantone [BAFU] |  |  | B |  | 113 |
 | Abfallanlagen | SR *814.01* Art. 31 SR *814.600* <br>Art. 4, 6 | Kantone <br>[BAFU] |  |  | A | X | 114 |
 | Kataster der belasteten Standorte | SR *814.01* <br>Art. 32*c* SR *814.680* Art. 5 | Kantone <br>[BAFU] |  | X | A | X | 116 |
@@ -753,7 +757,7 @@ Anhang 1
 | Übereinkommen zum Schutz des Kultur- und Naturgutes der Welt (UNESCO-Welterbe Kulturstätten) | SR *0.451.41* | BAK |  |  | A | X | 179 |
 | Statistischer Atlas der Schweiz | SR *510.62* <br>Art. 22 ff. SR *510.626* <br>Art. 23 | BFS |  |  | A |  | 180 |
 | Amtliches Ortschaftenverzeichnis mit Postleitzahl und Perimeter | SR *510.625* <br>Art. 24 | swisstopo |  |  | A | X | 181 |
-| Radondatenbank | SR *814.501* <br>Art. 162[^31] | Kantone<br>[BAG] |  |  | B |  | 182 |
+| Radondatenbank | SR *814.501* <br>Art. 162[^32] | Kantone<br>[BAG] |  |  | B |  | 182 |
 | Stromversorgungssicherheit: Netzgebiete | SR *734.7* <br>Art. 5 Abs. 1 | Kantone <br>[ElCom] |  |  | A | X | 183 |
 | Kantonale Ausnahmetransportrouten | SR *741.11* Art. 78 ff. | Kantone [ASTRA] |  |  | A | X | 184 |
 | Rodungen und Rodungsersatz | SR *921.0* <br>Art. 5, 7 SR *921.01* <br>Art. 7, 8 | Kantone <br>[BAFU] |  |  | A |  | 185 |
@@ -764,8 +768,8 @@ Anhang 1
 | Gewässerraum | SR *814.20* Art. 36*a* SR *814.201* Art. 41*a*, 41*b* | Kantone [BAFU] |  | X | A | X | 190 |
 | Planung der Revitalisierungen von Gewässern | SR *814.20* <br>Art. 38*a* SR *814.201* <br>Art. 41*d* | Kantone <br>[BAFU] |  |  | A | X | 191 |
 | Planung und Berichterstattung der Sanierung Wasserkraft | SR *814.20* <br>Art. 83*b* SR *814.201* <br>Art. 41*f*, 42*b* SR *923.01* Art. 9*b* | Kantone <br>[BAFU] |  |  | A |  | 192 |
-| Stauanlagen unter Bundesaufsicht | SR *721.101*<br>Art. 2, 3 Abs. 2, 22, 24 SR *721.101.1*<br>Art. 29[^32] | BFE |  |  | A | X | 193 |
-| Stauanlagen unter <br>kantonaler Aufsicht | SR *721.101*<br>Art. 2, 23, 24[^33] | Kantone <br>[BFE] |  |  | A | X | 194 |
+| Stauanlagen unter Bundesaufsicht | SR *721.101*<br>Art. 2, 3 Abs. 2, 22, 24 SR *721.101.1*<br>Art. 29[^33] | BFE |  |  | A | X | 193 |
+| Stauanlagen unter <br>kantonaler Aufsicht | SR *721.101*<br>Art. 2, 23, 24[^34] | Kantone <br>[BFE] |  |  | A | X | 194 |
 | Ruhezonen für Wildtiere (inkl. Routennetz) | SR *922.01* Art. 4<sup>ter</sup> | Kantone [BAFU] |  |  | A | X | 195 |
 | Amtliches Verzeichnis der Strassen | SR *510.625* Art. 26*a* | swisstopo | X |  | A | X | 196 |
 | Amtliches Verzeichnis der Gebäudeadressen | SR *510.625* Art. 26*c* | swisstopo | X |  | A | X | 197 |
@@ -775,12 +779,12 @@ Anhang 1
 | Hindernisbegrenzungsflächen-Kataster für Militärflugplätze | SR *510.10* Art. 126 | VBS |  |  | A |  | 201 |
 | Wohnungsinventar und Zweitwohnungsanteil | SR *702.1* Art. 2 Abs. 4 | ARE |  |  | A | X | 202 |
 | Richtfunkverbindungen | SR *784.10* Art. 24*f*, Art 25 Abs. 1 | BAKOM |  |  | A |  | 203 |
-| Datensammlung zur Störfallverordnung im Bereich Nationalstrassen | SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | ASTRA [BAFU] |  |  | B |  | 204 |
-| Datensammlung zur Störfallverordnung im Bereich Eisenbahnanlagen | SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | BAV [BAFU] |  |  | B |  | 205 |
-| Datensammlung zur Störfallverordnung im Bereich Rohrleitungsanlagen | SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | BFE [BAFU] |  |  | B |  | 206 |
-| Datensammlung zur Störfallverordnung im Bereich militärische Anlagen | SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | VBS [BAFU] |  |  | B |  | 207 |
-| Datensammlung zur Störfallverordnung im Bereich geschützte militärische Anlagen im Sinne des Bundesgesetzes über den Schutz militärischer Anlagen | SR *510.518* Art. 1 SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | VBS [BAFU] |  |  | C |  | 208 |
-| Datensammlung zur Störfallverordnung im Bereich ziviler Flugplätze | SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | BAZL [BAFU] |  |  | B |  | 209 |
+| Daten zur Störfallverordnung im Bereich Nationalstrassen | SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | ASTRA [BAFU] |  |  | B |  | 204 |
+| Daten zur Störfallverordnung im Bereich Eisenbahnanlagen | SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | BAV [BAFU] |  |  | B |  | 205 |
+| Daten zur Störfallverordnung im Bereich Rohrleitungsanlagen | SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | BFE [BAFU] |  |  | B |  | 206 |
+| Daten zur Störfallverordnung im Bereich militärische Anlagen | SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | VBS [BAFU] |  |  | B |  | 207 |
+| Daten zur Störfallverordnung im Bereich geschützte militärische Anlagen im Sinne des Bundesgesetzes über den Schutz militärischer Anlagen | SR *510.518* Art. 1 SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | VBS [BAFU] |  |  | C |  | 208 |
+| Daten zur Störfallverordnung im Bereich ziviler Flugplätze | SR *814.01* Art. 10 SR *814.012* Art. 16, 17 | BAZL [BAFU] |  |  | B |  | 209 |
 | Lage und angrenzende Bereiche gemäss Störfallverordnung (Erhebungen der Kantone) | SR *814.01* Art. 10 SR *814.012* Art. 13 | Kantone [BAFU] |  |  | A |  | 210 |
 | Lage und angrenzende Bereiche gemäss Störfallverordnung im Bereich Nationalstrassen | SR *814.01* Art. 10 SR *814.012* Art. 20 | ASTRA [BAFU] |  |  | A |  | 211 |
 | Lage und angrenzende Bereiche gemäss Störfallverordnung im Bereich Eisenbahnanlagen | SR *814.01* Art. 10 SR *814.012* Art. 20 | BAV [BAFU] |  |  | A |  | 212 |
@@ -808,39 +812,40 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^34]
+…[^35]
 
 [^1]: SR 510.62
 [^2]: Fassung gemäss Anhang Ziff. 3 der Grundbuchverordnung vom 23. Sept. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4659).
 [^3]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
-[^4]: SR 152.1
+[^4]: Eingefügt durch Anhang 2 Ziff. II 62 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^5]: SR 152.1
-[^6]: SR 231.1
-[^7]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
-[^8]: Eingefügt durch Anhang 2 Ziff. II 2 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
-[^9]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^10]: Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^11]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6653).
-[^12]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^13]: SR 172.041.1
-[^14]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
-[^15]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
-[^16]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
-[^17]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009 (AS 2009 6189). Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
-[^18]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^19]: Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^20]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
-[^21]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
-[^22]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
-[^23]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
-[^24]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009 (AS 2009 6189). Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
-[^25]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
-[^26]: SR 172.010
-[^27]: SR 510.622.4
-[^28]: Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (AS 2009 4723).
-[^29]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
-[^30]: [AS 1999 689; 2009 5981 Art. 26 Bst. c].
-[^31]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2018 angepasst.
-[^32]: Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^6]: SR 152.1
+[^7]: SR 231.1
+[^8]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^9]: Eingefügt durch Anhang 2 Ziff. II 2 der V vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister, in Kraft seit 1. Juli 2017 (AS 2017 3459).
+[^10]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
+[^11]: Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
+[^12]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6653).
+[^13]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
+[^14]: SR 172.041.1
+[^15]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^16]: Eingefügt durch Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^17]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^18]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009 (AS 2009 6189). Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
+[^19]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
+[^20]: Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
+[^21]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^22]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
+[^23]: Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^24]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
+[^25]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009 (AS 2009 6189). Fassung gemäss Ziff. I der V vom 3. April 2020, in Kraft seit 1. März 2021 (AS 2021 37).
+[^26]: Aufgehoben durch Ziff. I der V vom 3. April 2020, mit Wirkung seit 1. März 2021 (AS 2021 37).
+[^27]: SR 172.010
+[^28]: SR 510.622.4
+[^29]: Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2009 über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen, in Kraft seit 1. Okt. 2009 (AS 2009 4723).
+[^30]: Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6189).
+[^31]: [AS 1999 689; 2009 5981 Art. 26 Bst. c].
+[^32]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2018 angepasst.
 [^33]: Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^34]: Die Änderungen können unter AS 2008 2809 konsultiert werden.
+[^34]: Die Verweise wurden in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^35]: Die Änderungen können unter AS 2008 2809 konsultiert werden.

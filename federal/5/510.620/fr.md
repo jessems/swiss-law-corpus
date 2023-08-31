@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20230101-fr-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-389-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la géoinformation
 
 (OGéo)
 
-du 21 mai 2008 (État le 1<sup>er</sup> janvier 2023)
+du 21 mai 2008 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -59,6 +59,10 @@ Dans la présente ordonnance, on entend par:
 <sup>1</sup> L’Office fédéral de topographie spécifie les normes applicables aux géodonnées de base et aux géométadonnées, en collaboration avec les autres services spécialisés compétents de la Confédération. Il tient compte à cet effet de l’état de la technique et de la normalisation internationale.
 
 <sup>2</sup> Les géodonnées de base et les géométadonnées ne peuvent être soumises exclusivement à d’autres exigences de qualité que si une ordonnance du Conseil fédéral le prévoit.
+
+###### Art. 3a[^4] Registre des activités de traitement
+
+Lorsque les jeux de géodonnées de base, visés à l’annexe 1, constituent des données personnelles au sens de la législation sur la protection des données, l’obligation de tenir un registre des activités de traitement ne s’applique pas au traitement de ces données.
 
 # Section 2 Systèmes et cadres de référence géodésiques
 
@@ -159,7 +163,7 @@ Si les lois spéciales ne comportent aucune disposition régissant la date et la
 
 ###### Art. 15 Archivage
 
-<sup>1</sup> Si un service fédéral est compétent au sens prévu par l’art. 8, al. 1, LGéo, l’archivage s’effectue dans le respect de la loi sur l’archivage du 26 juin 1998[^4] et de ses dispositions d’exécution.
+<sup>1</sup> Si un service fédéral est compétent au sens prévu par l’art. 8, al. 1, LGéo, l’archivage s’effectue dans le respect de la loi sur l’archivage du 26 juin 1998[^5] et de ses dispositions d’exécution.
 
 <sup>2</sup> Si la compétence relève du canton, ce dernier désigne le service chargé de l’archivage dans sa législation.
 
@@ -167,7 +171,7 @@ Si les lois spéciales ne comportent aucune disposition régissant la date et la
 
 ###### Art. 16 Concept d’archivage
 
-<sup>1</sup> Si un service fédéral est compétent au sens prévu par l’art. 8, al. 1, LGéo, l’archivage s’effectue dans le respect de la loi sur l’archivage du 26 juin 1998[^5] et de ses dispositions d’exécution.
+<sup>1</sup> Si un service fédéral est compétent au sens prévu par l’art. 8, al. 1, LGéo, l’archivage s’effectue dans le respect de la loi sur l’archivage du 26 juin 1998[^6] et de ses dispositions d’exécution.
 
 <sup>2</sup>
 
@@ -291,9 +295,9 @@ Si des géodonnées de base sont utilisées de manière illicite, une procédure
 
 ###### Art. 28 Usage privé
 
-Les dispositions de la loi du 9 octobre 1992 sur le droit d’auteur[^6] régissant l’usage privé des œuvres s’appliquent également aux géodonnées de base.
+Les dispositions de la loi du 9 octobre 1992 sur le droit d’auteur[^7] régissant l’usage privé des œuvres s’appliquent également aux géodonnées de base.
 
-###### Art. 28a[^7] Données publiques en libre accès
+###### Art. 28a[^8] Données publiques en libre accès
 
 <sup>1</sup> Le service compétent visé à l’art. 8, al. 1, LGéo peut rendre des géodonnées de base de niveau A accessibles en tant que données publiques en libre accès via des géoservices.
 
@@ -360,7 +364,7 @@ L’Office fédéral de topographie exploite les géoservices suivants, engloban
 - c. un service de transformation entre les cadres de référence officiels (art. 4);
 - d. un service de transformation entre les cadres et systèmes officiels (art. 4 et 5) et d’autres cadres et systèmes de référence géodésiques (art. 6);
 - e. un accès en réseau aux géodonnées de base;
-- f.[^8] les services d’adresses.
+- f.[^9] les services d’adresses.
 
 # Section 10 Échange de données entre autorités
 
@@ -407,7 +411,7 @@ L’indemnisation forfaitaire est fixée en tenant compte des éléments suivant
 - b. indemnisations accordées et aides financières de la Confédération;
 - c. estimation des émoluments perçus.
 
-###### Art. 42a[^9] Organisations internationales
+###### Art. 42a[^10] Organisations internationales
 
 <sup>1</sup> L’échange de données avec des organisations internationales sur la base d’obligations prévues par le droit international public est considéré comme un échange de données entre autorités.
 
@@ -415,17 +419,17 @@ L’indemnisation forfaitaire est fixée en tenant compte des éléments suivant
 
 # Section 11 Principes régissant la perception d’émolument par la Confédération
 
-###### Art. 43[^10] Champ d’application
+###### Art. 43[^11] Champ d’application
 
 <sup>1</sup> Les dispositions de la présente section s’appliquent à toutes les décisions et prestations de service qui aux termes de la présente ordonnance donnent lieu à la perception d’émoluments.
 
-<sup>2</sup> Elles ne s’appliquent ni à l’échange de géodonnées de base entre autorités, ni à leur utilisation par des autorités dans le cadre de leurs tâches légales, s’il existe un contrat au sens de l’art. 14, al. 3, LGéo. L’art. 41 est réservé.[^11]
+<sup>2</sup> Elles ne s’appliquent ni à l’échange de géodonnées de base entre autorités, ni à leur utilisation par des autorités dans le cadre de leurs tâches légales, s’il existe un contrat au sens de l’art. 14, al. 3, LGéo. L’art. 41 est réservé.[^12]
 
-###### Art. 43a[^12] Applicabilité de l’ordonnance générale sur les émoluments
+###### Art. 43a[^13] Applicabilité de l’ordonnance générale sur les émoluments
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments[^13] est applicable, sauf disposition contraire prévue par la présente ordonnance.
+L’ordonnance générale du 8 septembre 2004 sur les émoluments[^14] est applicable, sauf disposition contraire prévue par la présente ordonnance.
 
-###### Art. 44[^14] Émoluments
+###### Art. 44[^15] Émoluments
 
 <sup>1</sup>
 
@@ -451,7 +455,7 @@ Des émoluments sont perçus pour:
 
 <sup>5</sup> Les frais de préparation et de transport peuvent être facturés en plus des émoluments prévus aux al. 3 et 4.
 
-###### Art. 44a[^15] Frais de préparation
+###### Art. 44a[^16] Frais de préparation
 
 <sup>1</sup> Un émolument défini dans le tarif des émoluments du département est perçu au titre des frais de préparation lorsque l’accès ne s’effectue pas selon l’art. 28*a*.
 
@@ -462,38 +466,38 @@ Les frais suivants sont facturés en plus pour la préparation:
 - a. support de données: prix de revient par unité;
 - b. emballage et expédition: de 0 à 25 francs par unité d’expédition.
 
-###### Art. 45[^16] Taxe sur la valeur ajoutée
+###### Art. 45[^17] Taxe sur la valeur ajoutée
 
 La taxe sur la valeur ajoutée est perçue, en sus des émoluments dus, pour les prestations officielles qui y sont soumises.
 
-###### Art. 45a à 45e[^17]
+###### Art. 45a à 45e[^18]
 
-###### Art. 45f[^18] Frais de transport
+###### Art. 45f[^19] Frais de transport
 
 <sup>1</sup> Le port est facturé selon les tarifs de La Poste Suisse.
 
 <sup>2</sup> Les frais de transport réels sont facturés si, pour des raisons techniques ou pour répondre au souhait exprimé par l’auteur de la commande, le transport est pris en charge par d’autres prestataires de services de transport.
 
-###### Art. 46[^19] Émoluments forfaitaires
+###### Art. 46[^20] Émoluments forfaitaires
 
 <sup>1</sup>
 
 Des émoluments forfaitaires sont perçus pour:
 
 - a. les cartes analogiques et les atlas;
-- b.[^20] l’utilisation de prestations et de services particuliers;
+- b.[^21] l’utilisation de prestations et de services particuliers;
 - c. les logiciels;
 - d. les rapports et les études;
-- e. et f.[^21] ...
+- e. et f.[^22] ...
 - g. les modifications d’autorisations ou de licences;
 - h. la procédure d’autorisation a posteriori (art. 27);
 - i. la décision de destruction ou de confiscation (art. 33).
 
-<sup>2</sup> Les frais de préparation et les frais de transport peuvent être perçus en complément de l’émolument forfaitaire.[^22]
+<sup>2</sup> Les frais de préparation et les frais de transport peuvent être perçus en complément de l’émolument forfaitaire.[^23]
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^24]
 
-###### Art. 46a[^24] Tarif des émoluments
+###### Art. 46a[^25] Tarif des émoluments
 
 <sup>1</sup> Le département compétent édicte un tarif des émoluments. Il y définit les prix unitaires des émoluments selon l’art. 44, al. 2 à 4, les frais de préparation et les émoluments forfaitaires.
 
@@ -504,13 +508,13 @@ Il peut prévoir des exceptions à la perception d’émoluments ou des réducti
 - a. c’est dans l’intérêt de la Confédération;
 - b. l’utilisation concerne la formation et la recherche.
 
-###### Art. 47[^25]
+###### Art. 47[^26]
 
 # Section 12 Coordination, participation
 
 ###### Art. 48 Organe de coordination
 
-<sup>1</sup> Un organe de coordination au sens de l’art. 55 de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^26] est instauré pour coordonner le domaine de la géoinformation au niveau fédéral.
+<sup>1</sup> Un organe de coordination au sens de l’art. 55 de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^27] est instauré pour coordonner le domaine de la géoinformation au niveau fédéral.
 
 <sup>2</sup>
 
@@ -561,7 +565,7 @@ La modification du droit en vigueur est réglée dans l’annexe 2.
 
 <sup>1</sup> Un délai de cinq ans à compter de la date d’entrée en vigueur de la présente ordonnance est accordé aux cantons pour la mise en œuvre des art. 3, 8 à 19 et 34 à 36. Si l’ordonnance renvoie à des normes techniques et à des prescriptions non encore disponibles lors de l’entrée en vigueur de la présente ordonnance, le délai de transition court à compter de la date à laquelle elles sont communiquées aux cantons.
 
-<sup>1bis</sup> Pour les géodonnées de base reproduisant des restrictions de droit public à la propriété foncière, les art. 25 à 30 de l’ordonnance du 2 septembre 2009 sur le cadastre des restrictions de droit public à la propriété foncière[^27] s’appliquent.[^28]
+<sup>1bis</sup> Pour les géodonnées de base reproduisant des restrictions de droit public à la propriété foncière, les art. 25 à 30 de l’ordonnance du 2 septembre 2009 sur le cadastre des restrictions de droit public à la propriété foncière[^28] s’appliquent.[^29]
 
 <sup>2</sup>
 
@@ -572,7 +576,7 @@ Les délais de transition ci-après sont fixés pour le passage des systèmes et
 
 <sup>3</sup> L’art. 4, al. 1, let. a cesse d’être en vigueur le 1<sup>er</sup> janvier 2021.
 
-###### Art. 53a[^29] Dispositions transitoires pour la modification du 18 novembre 2009
+###### Art. 53a[^30] Dispositions transitoires pour la modification du 18 novembre 2009
 
 <sup>1</sup> Les règles qui s’appliquaient en matière d’émoluments avant l’entrée en vigueur de la présente modification restent valables pour les procédures d’autorisation en suspens.
 
@@ -678,7 +682,7 @@ Annexe 1
 | Lieux des accidents de la circulation routière | RS 741.57 | OFROU |  |  | B |  | 95 |
 | Zones réservées des installations ferroviaires | RS *742.101*art. 18*n* | OFT |  | X | A | X | 96 |
 | Alignements des installations ferroviaires | RS *742.101*art. 18*q* | OFT |  | X | A | X | 97 |
-| Réseau ferré et arrêts des transports publics | RS *510.625* art. 28 RS *742.120*[^30] *<br>*art. 4 RS *745.1* art. 13 al. 2 | OFT |  |  | A | X | 98 |
+| Réseau ferré et arrêts des transports publics | RS *510.625* art. 28 RS *742.120*[^31] *<br>*art. 4 RS *745.1* art. 13 al. 2 | OFT |  |  | A | X | 98 |
 | Installations à câbles à concession fédérale | RS *743.011* art. 10 | OFT |  |  | A | X | 99 |
 | Restrictions pour la navigation intérieure | RS *747.201* art. 3 | Cantons [OFT] |  |  | A | X | 100 |
 | Plan sectoriel des transports Partie infrastructure des voies navigables | RS *747.219.1* art. 5 RS *700.1* art. 14 ss | OFT [ARE] |  |  | A | X | 101 |
@@ -750,7 +754,7 @@ Annexe 1
 | Convention pour la protection du patrimoine mondial culturel et naturel (UNESCO sites culturels) | RS 0.451.41 | OFC |  |  | A | X | 179 |
 | Atlas statistique de la Suisse | RS *510.62* art. 22 ss. RS *510.626* art. 23 | OFS |  |  | A |  | 180 |
 | Répertoire officiel des localités avec le code postal et le périmètre | RS *510.625* art. 24 | swisstopo |  |  | A | X | 181 |
-| Banque de données du radon | RS *814.501* art. 162[^31] | Cantons [OFSP] |  |  | B |  | 182 |
+| Banque de données du radon | RS *814.501* art. 162[^32] | Cantons [OFSP] |  |  | B |  | 182 |
 | Sécurité de l’approvisionnement en électricité: Zones de desserte | RS *734.7* art. 5, al. 1 | Cantons [ElCom] |  |  | A | X | 183 |
 | Itinéraires cantonaux pour convois exceptionnels | RS *741.11* art. 78 ss. | Cantons [OFROU] |  |  | A | X | 184 |
 | Défrichement et compensation du défrichement | RS *921.0* art. 5, 7 RS*921.01* art. 7, 8 | Cantons [OFEV] |  |  | A |  | 185 |
@@ -761,8 +765,8 @@ Annexe 1
 | Espace réservé aux eaux | RS *814.20* art. 36*a* RS *814.201* art. 41*a,* 41*b* | Cantons [OFEV] |  | X | A | X | 190 |
 | Planification de la revitalisation des eaux | RS *814.20* art. 38*a* RS *814.201* art. 41*d* | Cantons [OFEV] |  |  | A | X | 191 |
 | Planification et rapport de l’assainissement des centrales hydroélectriques | RS *814.20* art. 83*b* RS *814.201* art. 41*f*, 42*b* RS *923.01* art. 9*b* | Cantons [OFEV] |  |  | A |  | 192 |
-| Barrages sous surveillance de la Confédération | RS *721.101*art. 2, 3 al. 2, 22, 24 RS *721.101.1*art. 29[^32] | OFEN |  |  | A | X | 193 |
-| Barrages sous surveillance des cantons | RS *721.101*art. 2, 23, 24[^33] | Cantons [OFEN] |  |  | A | X | 194 |
+| Barrages sous surveillance de la Confédération | RS *721.101*art. 2, 3 al. 2, 22, 24 RS *721.101.1*art. 29[^33] | OFEN |  |  | A | X | 193 |
+| Barrages sous surveillance des cantons | RS *721.101*art. 2, 23, 24[^34] | Cantons [OFEN] |  |  | A | X | 194 |
 | Zones de tranquillité pour la faune sauvage (y compris réseau d’itinéraires) | RS *922.01* art. 4<sup>ter</sup> | Cantons [OFEV] |  |  | A | X | 195 |
 | Répertoire officiel des rues | RS *510.625* art. 26*a* | swisstopo | X |  | A | X | 196 |
 | Répertoire officiel des adresses de bâtiments | RS *510.625* art. 26*c* | swisstopo | X |  | A | X | 197 |
@@ -805,39 +809,40 @@ Annexe 2
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-…[^34]
+…[^35]
 
 [^1]: RS 510.62
 [^2]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
 [^3]: Introduite par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
-[^4]: RS 152.1
+[^4]: Introduit par l’annexe 2 ch. II 62 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^5]: RS 152.1
-[^6]: RS 231.1
-[^7]: Introduit par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
-[^8]: Introduite par l’annexe 2 ch. II 2 de l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
-[^9]: Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6653).
-[^12]: Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
-[^13]: RS 172.041.1
-[^14]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
-[^15]: Introduit par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
-[^17]: Introduits par le ch. I de l’O du 18 nov. 2009 (RO 2009 6189). Abrogés par le ch. I de l’O du 3 avr. 2020 avec effet au 1er mars 2021 (RO 2021 37).
-[^18]: Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
-[^21]: Abrogées par le ch. I de l’O du 3 avr. 2020, avec effet au 1er mars 2021 (RO 2021 37).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
-[^23]: Abrogé par le ch. I de l’O du 3 avr. 2020, avec effet au 1er mars 2021 (RO 2021 37).
-[^24]: Introduit par le ch. I de l’O du 18 nov. 2009 (RO 2009 6189). Nouvelle teneur selon le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
-[^25]: Abrogé par le ch. I de l’O du 3 avr. 2020, avec effet au 1er mars 2021 (RO 2021 37).
-[^26]: RS 172.010
-[^27]: RS 510.622.4
-[^28]: Introduit par l’annexe ch. 2 de l’O du 2 sept. 2009 sur le cadastre des restrictions de droit public à la propriété foncière, en vigueur depuis le 1er oct. 2009 (RO 2009 4723).
-[^29]: Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
-[^30]: [RO 1999 689, 2009 5981, art. 26, let. c].
-[^31]: Le renvoi a été adapté au 1er janv. 2018 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^32]: Les renvois ont été adaptés en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^6]: RS 152.1
+[^7]: RS 231.1
+[^8]: Introduit par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
+[^9]: Introduite par l’annexe 2 ch. II 2 de l’O du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements, en vigueur depuis le 1er juil. 2017 (RO 2017 3459).
+[^10]: Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6653).
+[^13]: Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
+[^14]: RS 172.041.1
+[^15]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
+[^16]: Introduit par le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
+[^18]: Introduits par le ch. I de l’O du 18 nov. 2009 (RO 2009 6189). Abrogés par le ch. I de l’O du 3 avr. 2020 avec effet au 1er mars 2021 (RO 2021 37).
+[^19]: Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
+[^22]: Abrogées par le ch. I de l’O du 3 avr. 2020, avec effet au 1er mars 2021 (RO 2021 37).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
+[^24]: Abrogé par le ch. I de l’O du 3 avr. 2020, avec effet au 1er mars 2021 (RO 2021 37).
+[^25]: Introduit par le ch. I de l’O du 18 nov. 2009 (RO 2009 6189). Nouvelle teneur selon le ch. I de l’O du 3 avr. 2020, en vigueur depuis le 1er mars 2021 (RO 2021 37).
+[^26]: Abrogé par le ch. I de l’O du 3 avr. 2020, avec effet au 1er mars 2021 (RO 2021 37).
+[^27]: RS 172.010
+[^28]: RS 510.622.4
+[^29]: Introduit par l’annexe ch. 2 de l’O du 2 sept. 2009 sur le cadastre des restrictions de droit public à la propriété foncière, en vigueur depuis le 1er oct. 2009 (RO 2009 4723).
+[^30]: Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6189).
+[^31]: [RO 1999 689, 2009 5981, art. 26, let. c].
+[^32]: Le renvoi a été adapté au 1er janv. 2018 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^33]: Les renvois ont été adaptés en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^34]: Les mod. peuvent être consultées au RO 2008 2809.
+[^34]: Les renvois ont été adaptés en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^35]: Les mod. peuvent être consultées au RO 2008 2809.
