@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/719_735_717"
 title: "Bundesgesetz vom 2. April 1908 über den Versicherungsvertrag (Versicherungsvertragsgesetz, VVG)"
 short: "VVG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20220101/de/xml/fedlex-data-admin-ch-eli-cc-24-719_735_717-20220101-de-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20230901/de/xml/fedlex-data-admin-ch-eli-cc-24-719_735_717-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Bundesgesetz<br>über den Versicherungsvertrag
 
-(Versicherungsvertragsgesetz, VVG)**[^1]**
+(Versicherungsvertragsgesetz, VVG)[^1]
 
-vom 2. April 1908 (Stand am 1. Januar 2022)
+vom 2. April 1908 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-in Vollziehung des Artikels 64 der Bundesverfassung[^2]<sup>,</sup>[^3]<br>nach Einsicht in eine Botschaft des Bundesrates vom 2. Februar 1904[^4],
+in Vollziehung des Artikels 64 der Bundesverfassung[^2]<sup>,</sup>[^3] <br>nach Einsicht in eine Botschaft des Bundesrates vom 2. Februar 1904[^4],
 
 beschliesst:
 
@@ -90,18 +90,18 @@ Das Versicherungsunternehmen muss den Versicherungsnehmer vor Abschluss des Vers
 - d. Laufzeit und Beendigung des Versicherungsvertrages;
 - e. die für die Überschussermittlung und die Überschussbeteiligung geltenden Berechnungsgrundlagen und Verteilungsgrundsätze und -methoden;
 - f.[^14] die Rückkaufs- und Umwandlungswerte sowie die mit einer rückkaufsfähigen Lebensversicherung im Falle des Rückkaufs verbundenen wesentlichen Kostenarten;
-- g. die Bearbeitung der Personendaten einschliesslich Zweck und Art der Datensammlung sowie Empfänger und Aufbewahrung der Daten;
-- h.[^15] das Widerrufsrecht nach Artikel 2*a* sowie über Form und Frist des Widerrufs;
-- i.[^16] eine Frist für das Einreichen der Schadenanzeige nach Artikel 38 Absatz 1;
-- j.[^17] die zeitliche Geltung des Versicherungsschutzes insbesondere in den Fällen, in denen das befürchtete Ereignis während der Laufzeit des Vertrags, der daraus entstehende Schaden aber erst nach Beendigung des Vertrags eintritt.
+- g.[^15] die Bearbeitung der Personendaten einschliesslich Zweck und Art der Datenbank sowie Empfänger und Aufbewahrung der Daten;
+- h.[^16] das Widerrufsrecht nach Artikel 2*a* sowie über Form und Frist des Widerrufs;
+- i.[^17] eine Frist für das Einreichen der Schadenanzeige nach Artikel 38 Absatz 1;
+- j.[^18] die zeitliche Geltung des Versicherungsschutzes insbesondere in den Fällen, in denen das befürchtete Ereignis während der Laufzeit des Vertrags, der daraus entstehende Schaden aber erst nach Beendigung des Vertrags eintritt.
 
 <sup>2</sup> Diese Angaben sind dem Versicherungsnehmer so zu übergeben, dass er sie kennen kann, wenn er den Versicherungsvertrag beantragt oder annimmt. In jedem Fall muss er zu diesem Zeitpunkt im Besitz der Allgemeinen Versicherungsbedingungen und der Information nach Absatz 1 Buchstabe g sein.
 
-<sup>3</sup> Schliesst ein Arbeitgeber zum Schutz seiner Arbeitnehmer eine kollektive Personenversicherung ab, so ist er verpflichtet, die Arbeitnehmer über den wesentlichen Inhalt des Vertrags sowie dessen Änderungen und Auflösung schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zu informieren. Das Versicherungsunternehmen stellt dem Arbeitgeber die dazu erforderlichen Unterlagen zur Verfügung.[^18]
+<sup>3</sup> Schliesst ein Arbeitgeber zum Schutz seiner Arbeitnehmer eine kollektive Personenversicherung ab, so ist er verpflichtet, die Arbeitnehmer über den wesentlichen Inhalt des Vertrags sowie dessen Änderungen und Auflösung schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zu informieren. Das Versicherungsunternehmen stellt dem Arbeitgeber die dazu erforderlichen Unterlagen zur Verfügung.[^19]
 
 ### Verletzung der Informationspflicht
 
-###### Art. 3a[^19]
+###### Art. 3a[^20]
 
 <sup>1</sup> Hat das Versicherungsunternehmen die Informationspflicht nach Artikel 3 verletzt, so ist der Versicherungsnehmer berechtigt, den Versicherungsvertrag schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zu kündigen. Die Kündigung wird mit Zugang beim Versicherungsunternehmen wirksam.
 
@@ -109,17 +109,17 @@ Das Versicherungsunternehmen muss den Versicherungsnehmer vor Abschluss des Vers
 
 ### Anzeigepflicht
 
-#### a. Im <br>Allgemeinen[^20]
+#### a. Im <br>Allgemeinen[^21]
 
 ###### Art. 4
 
-<sup>1</sup> Der Antragsteller hat dem Versicherungsunternehmen anhand eines Fragebogens oder auf sonstiges Befragen alle für die Beurteilung der Gefahr erheblichen Tatsachen, soweit und so wie sie ihm bekannt sind oder bekannt sein müssen, mitzuteilen. Sowohl das Befragen als auch die Mitteilung haben schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zu erfolgen.[^21]
+<sup>1</sup> Der Antragsteller hat dem Versicherungsunternehmen anhand eines Fragebogens oder auf sonstiges Befragen alle für die Beurteilung der Gefahr erheblichen Tatsachen, soweit und so wie sie ihm bekannt sind oder bekannt sein müssen, mitzuteilen. Sowohl das Befragen als auch die Mitteilung haben schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zu erfolgen.[^22]
 
 <sup>2</sup> Erheblich sind diejenigen Gefahrstatsachen, die geeignet sind, auf den Entschluss des Versicherungsunternehmens, den Vertrag überhaupt oder zu den vereinbarten Bedingungen abzuschliessen, einen Einfluss auszuüben.
 
-<sup>3</sup> Die Gefahrstatsachen, auf welche die Fragen des Versicherungsunternehmens in bestimmter, unzweideutiger Fassung gerichtet sind, werden als erheblich vermutet.[^22]
+<sup>3</sup> Die Gefahrstatsachen, auf welche die Fragen des Versicherungsunternehmens in bestimmter, unzweideutiger Fassung gerichtet sind, werden als erheblich vermutet.[^23]
 
-#### b. Bei Stellvertretung[^23]
+#### b. Bei Stellvertretung[^24]
 
 #### c. Bei der Fremdversicherung
 
@@ -127,19 +127,19 @@ Das Versicherungsunternehmen muss den Versicherungsnehmer vor Abschluss des Vers
 
 <sup>1</sup> Wird der Vertrag durch einen Stellvertreter abgeschlossen, so sind sowohl die erheblichen Gefahrstatsachen anzuzeigen, die dem Vertretenen, als auch diejenigen, die dem Vertreter bekannt sind oder bekannt sein müssen.
 
-<sup>2</sup> Bei Fremdversicherungen (Art. 16) sind auch diejenigen erheblichen Gefahrstatsachen anzuzeigen, die dem versicherten Dritten selbst oder seinem Zwischenbeauftragten bekannt sind oder bekannt sein müssen, es sei denn, der Vertrag wird ohne Wissen dieser Personen abgeschlossen oder die rechtzeitige Benachrichtigung des Antragstellers ist nicht möglich.[^24]
+<sup>2</sup> Bei Fremdversicherungen (Art. 16) sind auch diejenigen erheblichen Gefahrstatsachen anzuzeigen, die dem versicherten Dritten selbst oder seinem Zwischenbeauftragten bekannt sind oder bekannt sein müssen, es sei denn, der Vertrag wird ohne Wissen dieser Personen abgeschlossen oder die rechtzeitige Benachrichtigung des Antragstellers ist nicht möglich.[^25]
 
 ### Folgen der <br>verletzten <br>Anzeigepflicht
 
 #### a. Im <br>Allgemeinen
 
-###### Art. 6[^25]
+###### Art. 6[^26]
 
-<sup>1</sup> Hat der Anzeigepflichtige bei der Beantwortung der Fragen gemäss Artikel 4 Absatz 1 eine erhebliche Gefahrstatsache, die er kannte oder kennen musste und über die er befragt worden ist, unrichtig mitgeteilt oder verschwiegen, so ist das Versicherungsunternehmen berechtigt, den Vertrag schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zu kündigen.[^26] Die Kündigung wird mit Zugang beim Versicherungsnehmer wirksam.
+<sup>1</sup> Hat der Anzeigepflichtige bei der Beantwortung der Fragen gemäss Artikel 4 Absatz 1 eine erhebliche Gefahrstatsache, die er kannte oder kennen musste und über die er befragt worden ist, unrichtig mitgeteilt oder verschwiegen, so ist das Versicherungsunternehmen berechtigt, den Vertrag schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zu kündigen.[^27] Die Kündigung wird mit Zugang beim Versicherungsnehmer wirksam.
 
-<sup>2</sup> Das Kündigungsrecht erlischt vier Wochen, nachdem das Versicherungsunternehmen von der Verletzung der Anzeigepflicht Kenntnis erhalten hat.[^27]
+<sup>2</sup> Das Kündigungsrecht erlischt vier Wochen, nachdem das Versicherungsunternehmen von der Verletzung der Anzeigepflicht Kenntnis erhalten hat.[^28]
 
-<sup>3</sup> Wird der Vertrag durch Kündigung nach Absatz 1 aufgelöst, so erlischt auch die Leistungspflicht des Versicherungsunternehmens für bereits eingetretene Schäden, soweit deren Eintritt oder Umfang durch die nicht oder unrichtig angezeigte erhebliche Gefahrstatsache beeinflusst worden ist. Soweit die Leistungspflicht schon erfüllt wurde, hat das Versicherungsunternehmen Anspruch auf Rückerstattung.[^28]
+<sup>3</sup> Wird der Vertrag durch Kündigung nach Absatz 1 aufgelöst, so erlischt auch die Leistungspflicht des Versicherungsunternehmens für bereits eingetretene Schäden, soweit deren Eintritt oder Umfang durch die nicht oder unrichtig angezeigte erhebliche Gefahrstatsache beeinflusst worden ist. Soweit die Leistungspflicht schon erfüllt wurde, hat das Versicherungsunternehmen Anspruch auf Rückerstattung.[^29]
 
 <sup>4</sup> Wird ein Lebensversicherungsvertrag, der nach Massgabe dieses Gesetzes rückkauffähig ist (Art. 90 Abs. 2) aufgelöst, so hat das Versicherungsunternehmen die für den Rückkauf festgestellte Leistung zu gewähren.
 
@@ -153,20 +153,20 @@ Umfasst der Vertrag mehrere Gegenstände oder Personen und ist die Anzeigepflich
 
 ###### Art. 8
 
-Trotz der Anzeigepflichtverletzung (Art. 6) kann das Versicherungsunternehmen den Vertrag nicht kündigen:[^29]
+Trotz der Anzeigepflichtverletzung (Art. 6) kann das Versicherungsunternehmen den Vertrag nicht kündigen:[^30]
 
 - 1. wenn die verschwiegene oder unrichtig angezeigte Tatsache vor Eintritt des befürchteten Ereignisses weggefallen ist;
 - 2. wenn das Versicherungsunternehmen die Verschweigung oder unrichtige Angabe veranlasst hat;
 - 3. wenn das Versicherungsunternehmen die verschwiegene Tatsache gekannt hat oder gekannt haben muss;
 - 4. wenn das Versicherungsunternehmen die unrichtig angezeigte Tatsache richtig gekannt hat oder gekannt haben muss;
-- 5.[^30] wenn das Versicherungsunternehmen auf das Kündigungsrecht verzichtet hat;
+- 5.[^31] wenn das Versicherungsunternehmen auf das Kündigungsrecht verzichtet hat;
 - 6. wenn der Anzeigepflichtige auf eine ihm vorgelegte Frage eine Antwort nicht erteilt, und das Versicherungsunternehmen den Vertrag gleichwohl abgeschlossen hat. Diese Bestimmung findet keine Anwendung, wenn die Frage, auf Grund der übrigen Mitteilungen des Anzeigepflichtigen, als in einem bestimmten Sinne beantwortet angesehen werden muss und wenn diese Antwort sich als Verschweigen oder unrichtige Mitteilung einer erheblichen Gefahrstatsache darstellt, die der Anzeigepflichtige kannte oder kennen musste.
 
-## 3. Abschnitt: Inhalt und Verbindlichkeit des Vertrags[^31]
+## 3. Abschnitt: Inhalt und Verbindlichkeit des Vertrags[^32]
 
 ### Vorläufige Deckungszusage
 
-###### Art. 9[^32]
+###### Art. 9[^33]
 
 <sup>1</sup> Für die Begründung der Leistungspflicht des Versicherungsunternehmens bei einer vorläufigen Deckungszusage genügt es, wenn die versicherten Risiken und der Umfang des vorläufigen Versicherungsschutzes bestimmbar sind. Entsprechend reduziert sich die Informationspflicht des Versicherungsunternehmens.
 
@@ -178,7 +178,7 @@ Trotz der Anzeigepflichtverletzung (Art. 6) kann das Versicherungsunternehmen de
 
 ### Rückwärtsversicherung
 
-###### Art. 10[^33]
+###### Art. 10[^34]
 
 <sup>1</sup> Die Wirkungen des Vertrags können auf einen Zeitpunkt vor dessen Abschluss zurückbezogen werden, sofern ein versicherbares Interesse besteht.
 
@@ -188,23 +188,23 @@ Trotz der Anzeigepflichtverletzung (Art. 6) kann das Versicherungsunternehmen de
 
 #### a. Inhalt
 
-###### Art. 11[^34]
+###### Art. 11[^35]
 
 <sup>1</sup> Das Versicherungsunternehmen stellt dem Versicherungsnehmer eine Police aus, welche die Rechte und Pflichten der Parteien festhält.
 
 <sup>2</sup> Es muss dem Versicherungsnehmer auf Verlangen eine Kopie der im Antrag enthaltenen oder anderweitig abgegebenen Erklärungen des Antragstellers, auf deren Grundlage die Versicherung abgeschlossen wurde, ausstellen.
 
-#### b. ...
+#### b. …
 
-###### Art. 12[^35]
+###### Art. 12[^36]
 
 #### c. Kraftloserklärung
 
 ###### Art. 13
 
-<sup>1</sup> ...[^36]
+<sup>1</sup> …[^37]
 
-<sup>2</sup> Für die Kraftloserklärung von Policen kommen die für die Kraftloserklärung von Inhaberpapieren geltenden Bestimmungen des Bundesgesetzes vom 14. Juni 1881[^37] über das Obligationenrecht sinngemäss zur Anwendung, mit der Abänderung, dass die Anmeldungsfrist höchstens ein Jahr beträgt.
+<sup>2</sup> Für die Kraftloserklärung von Policen kommen die für die Kraftloserklärung von Inhaberpapieren geltenden Bestimmungen des Bundesgesetzes vom 14. Juni 1881[^38] über das Obligationenrecht sinngemäss zur Anwendung, mit der Abänderung, dass die Anmeldungsfrist höchstens ein Jahr beträgt.
 
 ### Schuldhafte <br>Herbeiführung <br>des befürchteten Ereignisses
 
@@ -226,7 +226,7 @@ Hat eine der in Artikel 14 dieses Gesetzes genannten Personen gemäss einem Gebo
 
 ### Gegenstand der Versicherung
 
-###### Art. 16[^38]
+###### Art. 16[^39]
 
 <sup>1</sup> Gegenstand der Versicherung ist ein versicherbares Interesse des Versicherungsnehmers (Versicherung für eigene Rechnung) oder eines Dritten (Versicherung für fremde Rechnung). Sie kann sich auf die Person, auf Sachen oder auf das übrige Vermögen des Versicherungsnehmers (Eigenversicherung) oder eines Dritten (Fremdversicherung) beziehen.
 
@@ -234,27 +234,27 @@ Hat eine der in Artikel 14 dieses Gesetzes genannten Personen gemäss einem Gebo
 
 <sup>3</sup> Bei der Versicherung für fremde Rechnung kann das Versicherungsunternehmen Einreden, die ihm gegen den Versicherungsnehmer zustehen, auch gegenüber dem Dritten erheben.
 
-###### Art. 17 und 18[^39]
+###### Art. 17 und 18[^40]
 
-## 4. Abschnitt: Prämie[^40]
+## 4. Abschnitt: Prämie[^41]
 
-### Fälligkeit[^41]
+### Fälligkeit[^42]
 
 ###### Art. 19
 
 <sup>1</sup> Wenn der Vertrag nicht anders bestimmt, ist die Prämie für die erste Versicherungsperiode mit dem Abschlusse der Versicherung fällig. Unter Versicherungsperiode wird der Zeitabschnitt, nach dem die Prämieneinheit berechnet wird, verstanden. Die Versicherungsperiode umfasst im Zweifel den Zeitraum eines Jahres.
 
-<sup>2</sup> ...[^42]
+<sup>2</sup> …[^43]
 
 <sup>3</sup> Die folgenden Prämien sind im Zweifel jeweilen mit Beginn einer neuen Versicherungsperiode fällig.
 
-### Mahnpflicht des Versicherungsunternehmens; Verzugsfolgen[^43]
+### Mahnpflicht des Versicherungsunternehmens; Verzugsfolgen[^44]
 
 ###### Art. 20
 
-<sup>1</sup> Wird die Prämie zur Verfallzeit oder während der im Vertrag eingeräumten Nachfrist nicht entrichtet, so ist der Schuldner unter Androhung der Säumnisfolgen auf seine Kosten schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, aufzufordern, binnen 14 Tagen, von der Absendung der Mahnung an gerechnet, Zahlung zu leisten.[^44]
+<sup>1</sup> Wird die Prämie zur Verfallzeit oder während der im Vertrag eingeräumten Nachfrist nicht entrichtet, so ist der Schuldner unter Androhung der Säumnisfolgen auf seine Kosten schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, aufzufordern, binnen 14 Tagen, von der Absendung der Mahnung an gerechnet, Zahlung zu leisten.[^45]
 
-<sup>2</sup> Wird die Prämie beim Schuldner abgeholt, so kann die Mahnung mündlich erfolgen.[^45]
+<sup>2</sup> Wird die Prämie beim Schuldner abgeholt, so kann die Mahnung mündlich erfolgen.[^46]
 
 <sup>3</sup> Bleibt die Mahnung ohne Erfolg, so ruht die Leistungspflicht des Versicherungsunternehmens vom Ablaufe der Mahnfrist an.
 
@@ -262,25 +262,25 @@ Hat eine der in Artikel 14 dieses Gesetzes genannten Personen gemäss einem Gebo
 
 ### Vertragsverhältnis nach <br>eingetretenem <br>Verzuge
 
-###### Art. 21[^46]
+###### Art. 21[^47]
 
 <sup>1</sup> Wird die rückständige Prämie nicht binnen zwei Monaten nach Ablauf der in Artikel 20 dieses Gesetzes festgesetzten Frist rechtlich eingefordert, so wird angenommen, dass das Versicherungsunternehmen, unter Verzicht auf die Bezahlung der rückständigen Prämie, vom Vertrage zurücktritt.
 
 <sup>2</sup> Wird die Prämie vom Versicherungsunternehmen eingefordert oder nachträglich angenommen, so lebt seine Haftung mit dem Zeitpunkte, in dem die rückständige Prämie samt Zinsen und Kosten bezahlt wird, wieder auf.
 
-###### Art. 22 und 23[^47]
+###### Art. 22 und 23[^48]
 
-### Teilbarkeit[^48]
+### Teilbarkeit[^49]
 
-###### Art. 24[^49]
+###### Art. 24[^50]
 
 <sup>1</sup> Bei vorzeitiger Auflösung oder Beendigung des Versicherungsvertrages ist die Prämie nur für die Zeit bis zur Vertragsauflösung geschuldet. Artikel 42 Absatz 3 bleibt vorbehalten.
 
-<sup>2</sup> Die auf die laufende Versicherungsperiode entfallene Prämie ist ganz geschuldet, wenn das Versicherungsunternehmen zufolge des Wegfalls des Risikos die Versicherungsleistung erbracht hat.[^50]
+<sup>2</sup> Die auf die laufende Versicherungsperiode entfallene Prämie ist ganz geschuldet, wenn das Versicherungsunternehmen zufolge des Wegfalls des Risikos die Versicherungsleistung erbracht hat.[^51]
 
-###### Art. 25–27[^51]
+###### Art. 25–27[^52]
 
-## 5. Abschnitt: Änderung des Vertrags[^52]
+## 5. Abschnitt: Änderung des Vertrags[^53]
 
 ### Gefahrserhöhung mit Zutun des <br>Versicherungsnehmers
 
@@ -288,13 +288,13 @@ Hat eine der in Artikel 14 dieses Gesetzes genannten Personen gemäss einem Gebo
 
 <sup>1</sup> Wenn der Versicherungsnehmer im Laufe der Versicherung eine wesentliche Gefahrserhöhung herbeigeführt hat, so ist das Versicherungsunternehmen für die Folgezeit an den Vertrag nicht gebunden.
 
-<sup>2</sup> Die Gefahrserhöhung ist wesentlich, wenn sie auf der Änderung einer für die Beurteilung der Gefahr erheblichen Tatsache (Art. 4) beruht, deren Umfang die Parteien bei der Beantwortung der Fragen nach Artikel 4 Absatz 1 festgestellt haben.[^53]
+<sup>2</sup> Die Gefahrserhöhung ist wesentlich, wenn sie auf der Änderung einer für die Beurteilung der Gefahr erheblichen Tatsache (Art. 4) beruht, deren Umfang die Parteien bei der Beantwortung der Fragen nach Artikel 4 Absatz 1 festgestellt haben.[^54]
 
 <sup>3</sup> Der Vertrag kann bestimmen, ob, in welchem Umfange und in welchen Fristen der Versicherungsnehmer dem Versicherungsunternehmen von solchen Gefahrserhöhungen Mitteilung zu machen hat.
 
 ### Gefahrsminderung
 
-###### Art. 28a[^54]
+###### Art. 28a[^55]
 
 <sup>1</sup> Bei einer wesentlichen Gefahrsminderung ist der Versicherungsnehmer berechtigt, den Vertrag mit einer Frist von vier Wochen schriftlich, oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zu kündigen oder eine Prämienreduktion zu verlangen.
 
@@ -343,7 +343,7 @@ Soweit dieses Gesetz nicht anders bestimmt, haftet das Versicherungsunternehmen 
 
 ### Verantwortlichkeit des Versicherungsunternehmens für seine Vermittler
 
-###### Art. 34[^55]
+###### Art. 34[^56]
 
 Gegenüber dem Versicherungsnehmer hat das Versicherungsunternehmen für das Verhalten seines Vermittlers wie für sein eigenes einzustehen.
 
@@ -353,11 +353,11 @@ Gegenüber dem Versicherungsnehmer hat das Versicherungsunternehmen für das Ver
 
 Werden im Laufe der Versicherung die allgemeinen Versicherungsbedingungen derselben Versicherungsart abgeändert, so kann der Versicherungsnehmer verlangen, dass der Vertrag zu den neuen Bedingungen fortgesetzt werde. Er muss jedoch, wenn für die Versicherung zu den neuen Bedingungen eine höhere Gegenleistung erforderlich ist, das entsprechende Entgelt gewähren.
 
-## 6. Abschnitt: Beendigung des Vertrags[^56]
+## 6. Abschnitt: Beendigung des Vertrags[^57]
 
 ### Ordentliche Kündigung
 
-###### Art. 35a[^57]
+###### Art. 35a[^58]
 
 <sup>1</sup> Der Vertrag kann, auch wenn er für eine längere Dauer vereinbart wurde, auf das Ende des dritten oder jedes darauf folgenden Jahres unter Einhaltung einer Frist von drei Monaten schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, gekündigt werden.
 
@@ -365,11 +365,11 @@ Werden im Laufe der Versicherung die allgemeinen Versicherungsbedingungen dersel
 
 <sup>3</sup> Die Lebensversicherung ist vom ordentlichen Kündigungsrecht ausgenommen.
 
-<sup>4</sup> In der Zusatzversicherung zur sozialen Krankenversicherung (Art. 2 Abs. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^58]) stehen das ordentliche Kündigungsrecht und das Kündigungsrecht im Schadenfall (Art. 42 Abs. 1 des vorliegenden Gesetzes) nur dem Versicherungsnehmer zu. In der kollektiven Taggeldversicherung stehen diese Rechte beiden Parteien zu.
+<sup>4</sup> In der Zusatzversicherung zur sozialen Krankenversicherung (Art. 2 Abs. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^59]) stehen das ordentliche Kündigungsrecht und das Kündigungsrecht im Schadenfall (Art. 42 Abs. 1 des vorliegenden Gesetzes) nur dem Versicherungsnehmer zu. In der kollektiven Taggeldversicherung stehen diese Rechte beiden Parteien zu.
 
 ### Ausserordentliche Kündigung
 
-###### Art. 35b[^59]
+###### Art. 35b[^60]
 
 <sup>1</sup> Aus wichtigem Grund kann der Vertrag jederzeit schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, gekündigt werden.
 
@@ -382,19 +382,19 @@ Als wichtiger Grund gilt namentlich:
 
 ### Hängige Versicherungsfälle
 
-###### Art. 35c[^60]
+###### Art. 35c[^61]
 
 <sup>1</sup> Vertragsbestimmungen, welche ein Versicherungsunternehmen berechtigen, bei Beendigung des Vertrags nach Eintritt des befürchteten Ereignisses bestehende periodische Leistungsverpflichtungen als Folge von Krankheit oder Unfall bezüglich Dauer oder Umfang einseitig zu beschränken oder aufzuheben, sind nichtig.
 
 <sup>2</sup> Vorbehalten bleibt die Weiterversicherung der Leistungsverpflichtungen gemäss Absatz 1 bezüglich Dauer oder Umfang durch ein anderes Versicherungsunternehmen bei einem Versicherungswechsel.
 
-### Entzug der <br>Bewilligung <br>zum Geschäftsbetrieb; privatrechtliche Folgen<sup>[^61]</sup>
+### Entzug der <br>Bewilligung <br>zum Geschäftsbetrieb; privatrechtliche Folgen<sup>[^62]</sup>
 
 ###### Art. 36
 
-<sup>1</sup> Der Versicherungsnehmer ist berechtigt, den Vertrag jederzeit zu kündigen, wenn das am Vertrag beteiligte Versicherungsunternehmen nicht über die nach dem Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^62] (VAG) notwendige Bewilligung zur Versicherungstätigkeit verfügt oder ihm diese entzogen worden ist.[^63]
+<sup>1</sup> Der Versicherungsnehmer ist berechtigt, den Vertrag jederzeit zu kündigen, wenn das am Vertrag beteiligte Versicherungsunternehmen nicht über die nach dem Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^63] (VAG) notwendige Bewilligung zur Versicherungstätigkeit verfügt oder ihm diese entzogen worden ist.[^64]
 
-<sup>2</sup> ...[^64]
+<sup>2</sup> …[^65]
 
 <sup>3</sup> Tritt der Versicherungsnehmer von einem Lebensversicherungsvertrage zurück, so kann er das Deckungskapital zurückfordern.
 
@@ -404,15 +404,15 @@ Als wichtiger Grund gilt namentlich:
 
 ###### Art. 37
 
-<sup>1</sup> Wird über das Versicherungsunternehmen der Konkurs eröffnet, so erlischt der Vertrag mit dem Ablaufe von vier Wochen, von dem Tage an gerechnet, da die Konkurseröffnung bekannt gemacht worden ist. Artikel 55 VAG[^65] bleibt vorbehalten.[^66]
+<sup>1</sup> Wird über das Versicherungsunternehmen der Konkurs eröffnet, so erlischt der Vertrag mit dem Ablaufe von vier Wochen, von dem Tage an gerechnet, da die Konkurseröffnung bekannt gemacht worden ist. Artikel 55 VAG[^66] bleibt vorbehalten.[^67]
 
-<sup>2</sup> Der Versicherungsnehmer kann die Forderung nach Artikel 36 Absatz 3 geltend machen.[^67]
+<sup>2</sup> Der Versicherungsnehmer kann die Forderung nach Artikel 36 Absatz 3 geltend machen.[^68]
 
 <sup>3</sup> Steht ihm aus der laufenden Versicherungsperiode ein Ersatzanspruch gegen das Versicherungsunternehmen zu, so kann er nach seiner Wahl entweder diesen Ersatzanspruch oder jene Forderung geltend machen.
 
 <sup>4</sup> Überdies bleiben ihm Schadenersatzansprüche vorbehalten.
 
-## 7. Abschnitt: Eintritt des befürchteten Ereignisses[^68]
+## 7. Abschnitt: Eintritt des befürchteten Ereignisses[^69]
 
 ### Anzeigepflicht <br>nach Eintritt <br>des befürchteten <br>Ereignisses
 
@@ -426,7 +426,7 @@ Als wichtiger Grund gilt namentlich:
 
 ### Rettungspflicht
 
-###### Art. 38a[^69]
+###### Art. 38a[^70]
 
 <sup>1</sup> Der Anspruchsberechtigte ist verpflichtet, nach Eintritt des befürchteten Ereignisses tunlichst für Minderung des Schadens zu sorgen. Er muss, wenn nicht Gefahr im Verzug liegt, über die zu ergreifenden Massnahmen die Weisung des Versicherungsunternehmens einholen und befolgen.
 
@@ -434,7 +434,7 @@ Als wichtiger Grund gilt namentlich:
 
 ### Veränderungsverbot
 
-###### Art. 38b[^70]
+###### Art. 38b[^71]
 
 <sup>1</sup> Bevor der Schaden ermittelt ist, darf der Anspruchsberechtigte ohne Zustimmung des Versicherungsunternehmens an den beschädigten Gegenständen keine Veränderung vornehmen, welche die Feststellung der Schadensursache oder des Schadens erschweren oder vereiteln könnte, es sei denn die Veränderung erscheint zum Zweck der Schadensminderung oder im öffentlichen Interesse als geboten.
 
@@ -442,7 +442,7 @@ Als wichtiger Grund gilt namentlich:
 
 ### Schadenminderungskosten
 
-###### Art. 38c[^71]
+###### Art. 38c[^72]
 
 <sup>1</sup> Das Versicherungsunternehmen ist gehalten, dem Anspruchsberechtigten die zum Zwecke der Schadensminderung (Art. 38*a*Abs. 1) nicht offenbar unzweckmässig aufgewendeten Kosten auch dann zu vergüten, wenn die getroffenen Massnahmen ohne Erfolg geblieben sind, oder wenn diese Kosten und der Schadenersatz zusammen den Betrag der Versicherungssumme übersteigen.
 
@@ -463,9 +463,9 @@ Der Vertrag kann verfügen:
 
 ### Früherfassung
 
-###### Art. 39a[^72]
+###### Art. 39a[^73]
 
-<sup>1</sup> Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen zur Früherfassung Daten an die zuständige IV-Stelle bekannt gegeben werden nach Artikel 3*b* des Bundesgesetzes vom 19. Juni 1959[^73] über die Invalidenversicherung (IVG).
+<sup>1</sup> Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen zur Früherfassung Daten an die zuständige IV-Stelle bekannt gegeben werden nach Artikel 3*b* des Bundesgesetzes vom 19. Juni 1959[^74] über die Invalidenversicherung (IVG).
 
 <sup>2</sup> Es dürfen nur die Daten bekannt gegeben werden, welche für den in Frage stehenden Zweck erforderlich sind. Unter dieser Voraussetzung ist die Versicherungseinrichtung von ihrer Schweigepflicht entbunden.
 
@@ -473,11 +473,11 @@ Der Vertrag kann verfügen:
 
 ### Inter-<br>institutionelle <br>Zusammenarbeit
 
-###### Art. 39b[^74]
+###### Art. 39b[^75]
 
 <sup>1</sup>
 
-Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen im Rahmen der interinstitutionellen Zusammenarbeit nach Artikel 68<sup>bis</sup> IVG[^75] Daten bekannt gegeben werden an:
+Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen im Rahmen der interinstitutionellen Zusammenarbeit nach Artikel 68<sup>bis</sup> IVG[^76] Daten bekannt gegeben werden an:
 
 - a. die IV-Stellen;
 - b. die privaten Versicherungseinrichtungen nach Artikel 68<sup>bis</sup> Absatz 1 Buchstabe b IVG;
@@ -503,7 +503,7 @@ Hat der Anspruchsberechtigte oder sein Vertreter Tatsachen, welche die Leistungs
 
 ### Abschlagszahlungen
 
-###### Art. 41a[^76]
+###### Art. 41a[^77]
 
 <sup>1</sup> Bestreitet das Versicherungsunternehmen seine Leistungspflicht, so kann die anspruchsberechtigte Person nach Ablauf der in Artikel 41 Absatz 1 genannten Frist Abschlagszahlungen bis zur Höhe des unbestrittenen Betrags verlangen.
 
@@ -515,13 +515,13 @@ Hat der Anspruchsberechtigte oder sein Vertreter Tatsachen, welche die Leistungs
 
 <sup>1</sup> Ist nur ein Teilschaden eingetreten und wird dafür Ersatz beansprucht, so ist das Versicherungsunternehmen wie der Versicherungsnehmer berechtigt, spätestens bei der Auszahlung der Entschädigung vom Vertrage zurückzutreten.
 
-<sup>2</sup> Wird der Vertrag gekündigt, so erlischt die Haftung des Versicherungsunternehmens 14 Tage, nachdem der anderen Partei die Kündigung mitgeteilt wurde.[^77]
+<sup>2</sup> Wird der Vertrag gekündigt, so erlischt die Haftung des Versicherungsunternehmens 14 Tage, nachdem der anderen Partei die Kündigung mitgeteilt wurde.[^78]
 
-<sup>3</sup> Dem Versicherungsunternehmen bleibt der Anspruch auf die Prämie für die laufende Versicherungsperiode gewahrt, falls der Versicherungsnehmer den Vertrag während des auf den Vertragsabschluss folgenden Jahres kündigt.[^78]
+<sup>3</sup> Dem Versicherungsunternehmen bleibt der Anspruch auf die Prämie für die laufende Versicherungsperiode gewahrt, falls der Versicherungsnehmer den Vertrag während des auf den Vertragsabschluss folgenden Jahres kündigt.[^79]
 
 <sup>4</sup> Tritt weder das Versicherungsunternehmen noch der Versicherungsnehmer vom Vertrage zurück, so haftet das Versicherungsunternehmen für die Folgezeit, wenn nichts anderes vereinbart ist, mit dem Restbetrage der Versicherungssumme.
 
-## 8. Abschnitt: Weitere Bestimmungen[^79]
+## 8. Abschnitt: Weitere Bestimmungen[^80]
 
 ### Mitteilungen des Versicherungsunternehmens
 
@@ -533,13 +533,13 @@ Die Mitteilungen, die das Versicherungsunternehmen nach Massgabe dieses Gesetzes
 
 ###### Art. 44
 
-<sup>1</sup> Das Versicherungsunternehmen ist verpflichtet, für alle Mitteilungen, die ihm nach Massgabe des Vertrags oder dieses Gesetzes gemacht werden müssen, mindestens eine inländische Meldestelle zu bezeichnen und dem Versicherungsnehmer sowie dem Anspruchsberechtigten, der seine Rechte beim Versicherungsunternehmen schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, angemeldet hat, zur Kenntnis zu bringen.[^80]
+<sup>1</sup> Das Versicherungsunternehmen ist verpflichtet, für alle Mitteilungen, die ihm nach Massgabe des Vertrags oder dieses Gesetzes gemacht werden müssen, mindestens eine inländische Meldestelle zu bezeichnen und dem Versicherungsnehmer sowie dem Anspruchsberechtigten, der seine Rechte beim Versicherungsunternehmen schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, angemeldet hat, zur Kenntnis zu bringen.[^81]
 
 <sup>2</sup> Kommt das Versicherungsunternehmen diesen Verpflichtungen nicht nach, so treten die Folgen nicht ein, die nach Massgabe des Vertrages oder dieses Gesetzes für den Fall vorgesehen sind, dass eine Mitteilung gar nicht oder verspätet erstattet wird.
 
 <sup>3</sup> Der Versicherungsnehmer oder der Anspruchsberechtigte kann die ihm obliegenden Mitteilungen, nach seiner Wahl, entweder der bezeichneten Meldestelle oder dem Versicherungsunternehmen direkt oder jedem Agenten des Versicherungsunternehmens erstatten. Durch Vereinbarung der Parteien kann die Befugnis des Agenten, für das Versicherungsunternehmen Mitteilungen entgegenzunehmen, ausgeschlossen werden.
 
-### Vertragsverletzung[^81]
+### Vertragsverletzung[^82]
 
 ###### Art. 45
 
@@ -548,7 +548,7 @@ Die Mitteilungen, die das Versicherungsunternehmen nach Massgabe dieses Gesetzes
 Ist vereinbart worden, dass der Versicherungsnehmer oder der Anspruchsberechtigte wegen Verletzung einer Obliegenheit von einem Rechtsnachteil betroffen wird, so tritt dieser Nachteil nicht ein, wenn:
 
 - a. die Verletzung den Umständen nach als eine unverschuldete anzusehen ist; oder
-- b. der Versicherungsnehmer nachweist, dass die Verletzung keinen Einfluss auf den Eintritt des befürchteten Ereignisses und auf den Umfang der vom Versicherungsunternehmen geschuldeten Leistungen gehabt hat.[^82]
+- b. der Versicherungsnehmer nachweist, dass die Verletzung keinen Einfluss auf den Eintritt des befürchteten Ereignisses und auf den Umfang der vom Versicherungsunternehmen geschuldeten Leistungen gehabt hat.[^83]
 
 <sup>2</sup> Die wegen Zahlungsunfähigkeit des Prämienschuldners versäumte Prämienzahlung gilt nicht als unverschuldet.
 
@@ -558,23 +558,23 @@ Ist vereinbart worden, dass der Versicherungsnehmer oder der Anspruchsberechtigt
 
 ###### Art. 46
 
-<sup>1</sup> Die Forderungen aus dem Versicherungsvertrag verjähren unter Vorbehalt von Absatz 3 fünf Jahre nach Eintritt der Tatsache, welche die Leistungspflicht begründet.[^83] Artikel 41 des Bundesgesetzes vom 25. Juni 1982[^84] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge bleibt vorbehalten.[^85]
+<sup>1</sup> Die Forderungen aus dem Versicherungsvertrag verjähren unter Vorbehalt von Absatz 3 fünf Jahre nach Eintritt der Tatsache, welche die Leistungspflicht begründet.[^84] Artikel 41 des Bundesgesetzes vom 25. Juni 1982[^85] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge bleibt vorbehalten.[^86]
 
 <sup>2</sup> Vertragsabreden, die den Anspruch gegen das Versicherungsunternehmen einer kürzern Verjährung oder einer zeitlich kürzern Beschränkung unterwerfen, sind ungültig. Vorbehalten bleibt die Bestimmung des Artikels 39 Absatz 2 Ziffer 2 dieses Gesetzes.
 
-<sup>3</sup> Die Forderungen aus dem Vertrag der kollektiven Krankentaggeld-Versicherung verjähren in zwei Jahren nach Eintritt der Tatsache, welche die Leistungspflicht begründet.[^86]
+<sup>3</sup> Die Forderungen aus dem Vertrag der kollektiven Krankentaggeld-Versicherung verjähren in zwei Jahren nach Eintritt der Tatsache, welche die Leistungspflicht begründet.[^87]
 
 ### Konkurs des Versicherungsnehmers
 
-###### Art. 46a[^87]
+###### Art. 46a[^88]
 
 <sup>1</sup> Wird über den Versicherungsnehmer der Konkurs eröffnet, so bleibt der Vertrag bestehen und die Konkursverwaltung ist zu dessen Erfüllung verpflichtet. Artikel 81 und die Vorschriften dieses Gesetzes über die Beendigung des Vertrags bleiben vorbehalten.
 
-<sup>2</sup> Ansprüche und Leistungen aus der Versicherung von unpfändbaren Vermögenswerten nach Artikel 92 des Bundesgesetzes vom 11. April 1889[^88] über Schuldbetreibung und Konkurs fallen nicht in die Konkursmasse.
+<sup>2</sup> Ansprüche und Leistungen aus der Versicherung von unpfändbaren Vermögenswerten nach Artikel 92 des Bundesgesetzes vom 11. April 1889[^89] über Schuldbetreibung und Konkurs fallen nicht in die Konkursmasse.
 
 ### Mehrfachversicherung
 
-###### Art. 46b[^89]
+###### Art. 46b[^90]
 
 <sup>1</sup> Wird dasselbe Interesse gegen dieselbe Gefahr und für dieselbe Zeit bei mehr als einem Versicherungsunternehmen dergestalt versichert, dass die Versicherungssummen zusammen den Versicherungswert übersteigen (Mehrfachversicherung), so ist der Versicherungsnehmer verpflichtet, dies allen Versicherungsunternehmen ohne Verzug schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, zur Kenntnis zu bringen.
 
@@ -586,7 +586,7 @@ Ist vereinbart worden, dass der Versicherungsnehmer oder der Anspruchsberechtigt
 
 ### Ersatzpflicht bei Mehrfachversicherung
 
-###### Art. 46c[^90]
+###### Art. 46c[^91]
 
 <sup>1</sup> Bei Mehrfachversicherung haftet jedes Versicherungsunternehmen für den Schaden in dem Verhältnis, in dem seine Versicherungssumme zum Gesamtbetrag der Versicherungssummen steht.
 
@@ -600,20 +600,20 @@ Ist vereinbart worden, dass der Versicherungsnehmer oder der Anspruchsberechtigt
 
 Die Abrede, dass der Versicherungsvertrag mangels Kündigung als erneuert gelten soll, ist insoweit nichtig, als die Erneuerung für mehr als je ein Jahr ausbedungen wird.
 
-### AHV-Nummer[^91]
+### AHV-Nummer[^92]
 
-###### Art. 47a[^92]
+###### Art. 47a[^93]
 
-Dem VAG[^93] unterstehende private Versicherungsunternehmen sind nur berechtigt, die AHV-Nummer nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1946[^94] über die Alters- und Hinterlassenenversicherung für die Durchführung der privaten Zusatzversicherungen im Rahmen der Krankenversicherung oder der Unfallversicherung systematisch zu verwenden, wenn sie:
+Dem VAG[^94] unterstehende private Versicherungsunternehmen sind nur berechtigt, die AHV-Nummer nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1946[^95] über die Alters- und Hinterlassenenversicherung für die Durchführung der privaten Zusatzversicherungen im Rahmen der Krankenversicherung oder der Unfallversicherung systematisch zu verwenden, wenn sie:
 
-- a. die in Artikel 12 Absatz 2 des Bundesgesetzes vom 18. März 1994[^95] über die Krankenversicherung (KVG) vorgesehenen Zusatzversicherungen zur sozialen Krankenversicherung anbieten;
-- b. nach Artikel 68 Absatz 2 des Bundesgesetzes vom 20. März 1981[^96] über die Unfallversicherung (UVG) im Register der UVG-Versicherer eingetragen sind und die Zusatzversicherungen zum UVG anbieten.
+- a. die in Artikel 12 Absatz 2 des Bundesgesetzes vom 18. März 1994[^96] über die Krankenversicherung (KVG) vorgesehenen Zusatzversicherungen zur sozialen Krankenversicherung anbieten;
+- b. nach Artikel 68 Absatz 2 des Bundesgesetzes vom 20. März 1981[^97] über die Unfallversicherung (UVG) im Register der UVG-Versicherer eingetragen sind und die Zusatzversicherungen zum UVG anbieten.
 
-# 2. Kapitel: Besondere Bestimmungen[^97]
+# 2. Kapitel: Besondere Bestimmungen[^98]
 
-## 1. Abschnitt: Sachversicherung[^98]
+## 1. Abschnitt: Sachversicherung[^99]
 
-###### Art. 48 und 49[^99]
+###### Art. 48 und 49[^100]
 
 ### Verminderung <br>des Versicherungswertes
 
@@ -621,7 +621,7 @@ Dem VAG[^93] unterstehende private Versicherungsunternehmen sind nur berechtigt,
 
 <sup>1</sup> Hat sich im Laufe der Versicherung der Versicherungswert wesentlich vermindert, so kann sowohl das Versicherungsunternehmen wie der Versicherungsnehmer die verhältnismässige Herabsetzung der Versicherungssumme verlangen.
 
-<sup>2</sup> ...[^100]
+<sup>2</sup> …[^101]
 
 ### Überversicherung
 
@@ -631,27 +631,27 @@ Dem VAG[^93] unterstehende private Versicherungsunternehmen sind nur berechtigt,
 
 ### Versicherungssumme; Ersatzpflicht bei Unterversicherung
 
-###### Art. 51a[^101]
+###### Art. 51a[^102]
 
 <sup>1</sup> Soweit der Vertrag oder dieses Gesetz (Art. 38*c*) nichts anderes bestimmt, haftet das Versicherungsunternehmen für den Schaden nur bis auf die Höhe der Versicherungssumme.
 
 <sup>2</sup> Erreicht die Versicherungssumme den Ersatzwert nicht (Unterversicherung), so ist der Schaden, wenn nichts anderes vereinbart ist, in dem Verhältnisse zu ersetzen, in dem die Versicherungssumme zum Ersatzwerte steht.
 
-###### Art. 52 und 53[^102]
+###### Art. 52 und 53[^103]
 
 ### Handänderung
 
-###### Art. 54[^103]
+###### Art. 54[^104]
 
 <sup>1</sup> Wechselt der Gegenstand des Vertrages den Eigentümer, so gehen die Rechte und Pflichten aus dem Versicherungsvertrag auf den neuen Eigentümer über.
 
-<sup>2</sup> Der neue Eigentümer kann den Übergang des Vertrags durch eine Erklärung schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, bis spätestens 30 Tage nach der Handänderung ablehnen.[^104]
+<sup>2</sup> Der neue Eigentümer kann den Übergang des Vertrags durch eine Erklärung schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, bis spätestens 30 Tage nach der Handänderung ablehnen.[^105]
 
-<sup>3</sup> Das Versicherungsunternehmen kann den Vertrag innert 14 Tagen nach Kenntnis des neuen Eigentümers schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, kündigen.[^105] Der Vertrag endet frühstens 30 Tage nach der Kündigung.
+<sup>3</sup> Das Versicherungsunternehmen kann den Vertrag innert 14 Tagen nach Kenntnis des neuen Eigentümers schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, kündigen.[^106] Der Vertrag endet frühstens 30 Tage nach der Kündigung.
 
 <sup>4</sup> Ist mit der Handänderung eine Gefahrserhöhung verbunden, so gelten die Artikel 28–32 sinngemäss.
 
-###### Art. 55[^106]
+###### Art. 55[^107]
 
 ### Pfändung und <br>Arrest
 
@@ -669,7 +669,7 @@ Ist eine versicherte Sache auf dem Wege der Schuldbetreibung gepfändet oder mit
 
 ### Schadensermittlung
 
-###### Art. 58[^107]
+###### Art. 58[^108]
 
 <sup>1</sup> Das Versicherungsunternehmen sowohl als der Anspruchsberechtigte kann verlangen, dass der Schaden von den Parteien ohne Verzug festgestellt werde. Sind landwirtschaftliche Erzeugnisse nur teilweise vernichtet worden, insbesondere durch Hagelschlag, so ist auf Begehren der einen oder andern Partei die Abschätzung des Schadens bis zur Ernte aufzuschieben.
 
@@ -681,13 +681,13 @@ Ist eine versicherte Sache auf dem Wege der Schuldbetreibung gepfändet oder mit
 
 <sup>5</sup> Die Kosten der Schadensermittlung tragen die Parteien zu gleichen Teilen.
 
-## 2. Abschnitt: Haftpflichtversicherung[^108]
+## 2. Abschnitt: Haftpflichtversicherung[^109]
 
 ### Haftpflichtversicherung
 
 #### a. Umfang
 
-###### Art. 59[^109]
+###### Art. 59[^110]
 
 <sup>1</sup> Hat sich der Versicherungsnehmer gegen die Folgen der mit einem gewerblichen Betrieb verbundenen gesetzlichen Haftpflicht versichert, so erstreckt sich die Versicherung auch auf die Haftpflicht der Vertreter des Versicherungsnehmers sowie auf die Haftpflicht der mit der Leitung oder Beaufsichtigung des Betriebes betrauten Personen sowie aller weiteren Arbeitnehmenden des Betriebes.
 
@@ -701,21 +701,21 @@ Ist eine versicherte Sache auf dem Wege der Schuldbetreibung gepfändet oder mit
 
 <sup>1</sup> An dem Ersatzanspruche, der dem Versicherungsnehmer aus der Versicherung gegen die Folgen gesetzlicher Haftpflicht zusteht, besitzt der geschädigte Dritte im Umfange seiner Schadenersatzforderung Pfandrecht. Der Versicherer ist berechtigt, die Ersatzleistung direkt an den geschädigten Dritten auszurichten.
 
-<sup>1bis</sup> Dem geschädigten Dritten oder dessen Rechtsnachfolger steht im Rahmen einer allfällig bestehenden Versicherungsdeckung und unter Vorbehalt der Einwendungen und Einreden, die ihm das Versicherungsunternehmen aufgrund des Gesetzes oder des Vertrags entgegenhalten kann, ein direktes Forderungsrecht gegenüber dem Versicherungsunternehmen zu.[^110]
+<sup>1bis</sup> Dem geschädigten Dritten oder dessen Rechtsnachfolger steht im Rahmen einer allfällig bestehenden Versicherungsdeckung und unter Vorbehalt der Einwendungen und Einreden, die ihm das Versicherungsunternehmen aufgrund des Gesetzes oder des Vertrags entgegenhalten kann, ein direktes Forderungsrecht gegenüber dem Versicherungsunternehmen zu.[^111]
 
 <sup>2</sup> Das Versicherungsunternehmen ist für jede Handlung, durch die es den Dritten in seinem Rechte verkürzt, verantwortlich.
 
-<sup>3</sup> Der geschädigte Dritte kann in Fällen, in denen eine obligatorische Haftpflichtversicherung besteht, vom haftpflichtigen Versicherten oder von der zuständigen Aufsichtsbehörde die Nennung des Versicherungsunternehmens verlangen. Dieses hat Auskunft zu geben über Art und Umfang des Versicherungsschutzes.[^111]
+<sup>3</sup> Der geschädigte Dritte kann in Fällen, in denen eine obligatorische Haftpflichtversicherung besteht, vom haftpflichtigen Versicherten oder von der zuständigen Aufsichtsbehörde die Nennung des Versicherungsunternehmens verlangen. Dieses hat Auskunft zu geben über Art und Umfang des Versicherungsschutzes.[^112]
 
-###### Art. 61–72[^112]
+###### Art. 61–72[^113]
 
-## 3. Abschnitt: Lebensversicherung[^113]
+## 3. Abschnitt: Lebensversicherung[^114]
 
 ### Rechtliche Natur <br>der Police; <br>Abtretung und <br>Verpfändung
 
 ###### Art. 73
 
-<sup>1</sup> Der Anspruch aus einem Summenversicherungsvertrag kann weder durch Indossierung noch durch einfache Übergabe der Police abgetreten oder verpfändet werden. Abtretung und Verpfändung bedürfen zu ihrer Gültigkeit der schriftlichen Form und der Übergabe der Police sowie der schriftlichen Anzeige an das Versicherungsunternehmen.[^114]
+<sup>1</sup> Der Anspruch aus einem Summenversicherungsvertrag kann weder durch Indossierung noch durch einfache Übergabe der Police abgetreten oder verpfändet werden. Abtretung und Verpfändung bedürfen zu ihrer Gültigkeit der schriftlichen Form und der Übergabe der Police sowie der schriftlichen Anzeige an das Versicherungsunternehmen.[^115]
 
 <sup>2</sup> Bestimmt die Police, dass das Versicherungsunternehmen an den Inhaber leisten darf, so ist das gutgläubige Versicherungsunternehmen befugt, jeden Inhaber als anspruchsberechtigt zu betrachten.
 
@@ -729,7 +729,7 @@ Ist eine versicherte Sache auf dem Wege der Schuldbetreibung gepfändet oder mit
 
 <sup>3</sup> Der Vertrag kann verfügen, dass die Bestimmungen der Artikel 6 und 28 dieses Gesetzes auch dann zur Anwendung kommen, wenn derjenige, auf dessen Tod die Versicherung gestellt ist, die Anzeigepflicht verletzt oder die Gefahrserhöhung herbeigeführt hat.
 
-###### Art. 75[^115]
+###### Art. 75[^116]
 
 ### Versicherung zugunsten Dritter
 
@@ -737,7 +737,7 @@ Ist eine versicherte Sache auf dem Wege der Schuldbetreibung gepfändet oder mit
 
 ###### Art. 76
 
-<sup>1</sup> Der Versicherungsnehmer ist befugt, ohne Zustimmung des Versicherungsunternehmens einen Dritten als Begünstigten zu bezeichnen.[^116]
+<sup>1</sup> Der Versicherungsnehmer ist befugt, ohne Zustimmung des Versicherungsunternehmens einen Dritten als Begünstigten zu bezeichnen.[^117]
 
 <sup>2</sup> Die Begünstigung kann sich auf den gesamten Versicherungsanspruch oder nur auf einen Teil desselben beziehen.
 
@@ -745,7 +745,7 @@ Ist eine versicherte Sache auf dem Wege der Schuldbetreibung gepfändet oder mit
 
 ###### Art. 77
 
-<sup>1</sup> Der Versicherungsnehmer kann auch dann, wenn ein Dritter als Begünstigter bezeichnet ist, über den Anspruch aus der Versicherung unter Lebenden und von Todes wegen frei verfügen.[^117]
+<sup>1</sup> Der Versicherungsnehmer kann auch dann, wenn ein Dritter als Begünstigter bezeichnet ist, über den Anspruch aus der Versicherung unter Lebenden und von Todes wegen frei verfügen.[^118]
 
 <sup>2</sup> Das Recht, die Begünstigung zu widerrufen, fällt nur dann dahin, wenn der Versicherungsnehmer in der Police auf den Widerruf unterschriftlich verzichtet und die Police dem Begünstigten übergeben hat.
 
@@ -765,15 +765,15 @@ Die Begünstigung begründet, unter Vorbehalt von Verfügungen nach Artikel 77 A
 
 #### e. Ausschluss <br>der betreibungs- und konkursrechtlichen <br>Verwertung des <br>Versicherungsanspruchs
 
-###### Art. 80[^118]
+###### Art. 80[^119]
 
 Sind der Ehegatte, die eingetragene Partnerin, der eingetragene Partner oder Nachkommen des Versicherungsnehmers Begünstigte, so unterliegt, vorbehältlich allfälliger Pfandrechte, weder der Versicherungsanspruch des Begünstigten noch derjenige des Versicherungsnehmers der Zwangsvollstreckung zugunsten der Gläubiger des Versicherungsnehmers.
 
-#### f. Eintrittsrecht<sup>[^119]</sup>
+#### f. Eintrittsrecht<sup>[^120]</sup>
 
 ###### Art. 81
 
-<sup>1</sup> Sind der Ehegatte, die eingetragene Partnerin, der eingetragene Partner oder Nachkommen des Versicherungsnehmers Begünstigte aus einem Lebensversicherungsvertrag, so treten sie, sofern sie es nicht ausdrücklich ablehnen, im Zeitpunkt, in dem gegen den Versicherungsnehmer ein Verlustschein vorliegt oder über ihn der Konkurs eröffnet wird, an seiner Stelle in die Rechte und Pflichten aus dem Versicherungsvertrag ein.[^120]
+<sup>1</sup> Sind der Ehegatte, die eingetragene Partnerin, der eingetragene Partner oder Nachkommen des Versicherungsnehmers Begünstigte aus einem Lebensversicherungsvertrag, so treten sie, sofern sie es nicht ausdrücklich ablehnen, im Zeitpunkt, in dem gegen den Versicherungsnehmer ein Verlustschein vorliegt oder über ihn der Konkurs eröffnet wird, an seiner Stelle in die Rechte und Pflichten aus dem Versicherungsvertrag ein.[^121]
 
 <sup>2</sup> Die Begünstigten sind verpflichtet, den Übergang der Versicherung durch Vorlage einer Bescheinigung des Betreibungsamtes oder der Konkursverwaltung dem Versicherungsunternehmen anzuzeigen. Sind mehrere Begünstigte vorhanden, so müssen sie einen Vertreter bezeichnen, der die dem Versicherungsunternehmen obliegenden Mitteilungen entgegenzunehmen hat.
 
@@ -781,7 +781,7 @@ Sind der Ehegatte, die eingetragene Partnerin, der eingetragene Partner oder Nac
 
 ###### Art. 82
 
-Gegenüber den Bestimmungen dieses Gesetzes über die Versicherung zugunsten Dritter werden die Vorschriften der Artikel 285 ff. des Bundesgesetzes vom 11. April 1889[^121] über Schuldbetreibung und Konkurs vorbehalten.
+Gegenüber den Bestimmungen dieses Gesetzes über die Versicherung zugunsten Dritter werden die Vorschriften der Artikel 285 ff. des Bundesgesetzes vom 11. April 1889[^122] über Schuldbetreibung und Konkurs vorbehalten.
 
 #### h. Auslegung <br>der Begünstigungsklauseln
 
@@ -793,15 +793,15 @@ Gegenüber den Bestimmungen dieses Gesetzes über die Versicherung zugunsten Dri
 
 <sup>2</sup> Unter dem Ehegatten ist der überlebende Ehegatte zu verstehen.
 
-<sup>2bis</sup> Unter der eingetragenen Partnerin oder dem eingetragenen Partner ist die überlebende eingetragene Partnerin oder der überlebende eingetragene Partner zu verstehen.[^122]
+<sup>2bis</sup> Unter der eingetragenen Partnerin oder dem eingetragenen Partner ist die überlebende eingetragene Partnerin oder der überlebende eingetragene Partner zu verstehen.[^123]
 
-<sup>3</sup> Unter den Hinterlassenen, Erben oder Rechtsnachfolgern sind die erbberechtigten Nachkommen und der überlebende Ehegatte oder die überlebende eingetragene Partnerin beziehungsweise der überlebende eingetragene Partner zu verstehen; sind keine dieser Personen vorhanden, so sind darunter die anderen Personen zu verstehen, denen ein Erbrecht am Nachlass zusteht.[^123]
+<sup>3</sup> Unter den Hinterlassenen, Erben oder Rechtsnachfolgern sind die erbberechtigten Nachkommen und der überlebende Ehegatte oder die überlebende eingetragene Partnerin beziehungsweise der überlebende eingetragene Partner zu verstehen; sind keine dieser Personen vorhanden, so sind darunter die anderen Personen zu verstehen, denen ein Erbrecht am Nachlass zusteht.[^124]
 
 ##### bb. Hinsichtlich <br>der Anteile
 
 ###### Art. 84
 
-<sup>1</sup> Fällt der Versicherungsanspruch den erbberechtigten Nachkommen und dem überlebenden Ehegatten oder der überlebenden eingetragenen Partnerin oder dem überlebenden eingetragenen Partner als Begünstigten zu, so erhalten der Ehegatte, die Partnerin oder der Partner die Hälfte der Versicherungssumme und die Nachkommen nach Massgabe ihrer Erbberechtigung die andere Hälfte.[^124]
+<sup>1</sup> Fällt der Versicherungsanspruch den erbberechtigten Nachkommen und dem überlebenden Ehegatten oder der überlebenden eingetragenen Partnerin oder dem überlebenden eingetragenen Partner als Begünstigten zu, so erhalten der Ehegatte, die Partnerin oder der Partner die Hälfte der Versicherungssumme und die Nachkommen nach Massgabe ihrer Erbberechtigung die andere Hälfte.[^125]
 
 <sup>2</sup> Sind andere Erben als Begünstigte bezeichnet, so fällt ihnen der Versicherungsanspruch nach Massgabe ihrer Erbberechtigung zu.
 
@@ -811,13 +811,13 @@ Gegenüber den Bestimmungen dieses Gesetzes über die Versicherung zugunsten Dri
 
 #### i. Ausschlagung <br>der Erbschaft
 
-###### Art. 85[^125]
+###### Art. 85[^126]
 
 Sind erbberechtigte Nachkommen, ein Ehegatte, eine eingetragene Partnerin, ein eingetragener Partner, Eltern, Grosseltern oder Geschwister die Begünstigten, so fällt ihnen der Versicherungsanspruch zu, auch wenn sie die Erbschaft nicht antreten.
 
 ### Betreibungs- <br>und konkursrechtliche <br>Verwertung des <br>Versicherungsanspruchs
 
-###### Art. 86[^126]
+###### Art. 86[^127]
 
 <sup>1</sup> Unterliegt der Anspruch aus einem Lebensversicherungsvertrag, den der Schuldner auf sein eigenes Leben abgeschlossen hat, der betreibungs- oder konkursrechtlichen Verwertung, so können der Ehegatte, die eingetragene Partnerin, der eingetragene Partner oder die Nachkommen des Schuldners mit dessen Zustimmung verlangen, dass der Versicherungsanspruch ihnen gegen Erstattung des Rückkaufspreises übertragen wird.
 
@@ -825,21 +825,21 @@ Sind erbberechtigte Nachkommen, ein Ehegatte, eine eingetragene Partnerin, ein e
 
 <sup>3</sup> Der Ehegatte, die eingetragene Partnerin, der eingetragene Partner oder die Nachkommen müssen ihr Begehren vor der Verwertung der Forderung bei dem Betreibungsamt oder der Konkursverwaltung geltend machen.
 
-###### Art. 87 und 88[^127]
+###### Art. 87 und 88[^128]
 
 ### Lebensversicherung; Vorzeitige Beendigung
 
-###### Art. 89[^128]
+###### Art. 89[^129]
 
 Der Versicherungsnehmer kann den Vertrag unabhängig von der vereinbarten Dauer nach Ablauf eines Jahres schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, kündigen.
 
-###### Art. 89a[^129]
+###### Art. 89a[^130]
 
 ### Umwandlung und Rückkauf
 
 #### a. Im Allgemeinen
 
-###### Art. 90[^130]
+###### Art. 90[^131]
 
 <sup>1</sup> Hat die Versicherung einen Umwandlungswert, so kann der Versicherungsnehmer verlangen, dass sie ganz oder teilweise in eine prämienfreie Versicherung umgewandelt wird. Der Vertrag kann dafür einen Mindestwert vorsehen.
 
@@ -855,15 +855,15 @@ Der Versicherungsnehmer kann den Vertrag unabhängig von der vereinbarten Dauer 
 
 <sup>2</sup> Die Bestimmungen über Umwandlung und Rückkauf sind in die allgemeinen Versicherungsbedingungen aufzunehmen.
 
-<sup>3</sup> Die Eidgenössische Finanzmarktaufsicht (FINMA) entscheidet, ob die vorgesehenen Abfindungswerte angemessen sind.[^131]
+<sup>3</sup> Die Eidgenössische Finanzmarktaufsicht (FINMA) entscheidet, ob die vorgesehenen Abfindungswerte angemessen sind.[^132]
 
-#### c. Obliegenheiten des Versicherungsunternehmens; Nachprüfung durch <br>die FINMA; Fälligkeit der Rückkaufsforderung[^132]
+#### c. Obliegenheiten des Versicherungsunternehmens; Nachprüfung durch <br>die FINMA; Fälligkeit der Rückkaufsforderung[^133]
 
 ###### Art. 92
 
 <sup>1</sup> Das Versicherungsunternehmen ist verpflichtet, auf Anfrage des Anspruchsberechtigten binnen vier Wochen den Umwandlungswert oder den Rückkaufswert der Versicherung zu berechnen und dem Anspruchsberechtigten mitzuteilen. Das Versicherungsunternehmen muss, wenn der Anspruchsberechtigte es verlangt, überdies diejenigen Angaben machen, die zur Ermittlung des Umwandlungswertes oder des Rückkaufswertes für Sachverständige erforderlich sind.
 
-<sup>2</sup> Die FINMA hat auf Ersuchen des Anspruchsberechtigten die vom Versicherungsunternehmen festgestellten Werte unentgeltlich auf ihre Richtigkeit hin zu prüfen.[^133]
+<sup>2</sup> Die FINMA hat auf Ersuchen des Anspruchsberechtigten die vom Versicherungsunternehmen festgestellten Werte unentgeltlich auf ihre Richtigkeit hin zu prüfen.[^134]
 
 <sup>3</sup> Stellt der Anspruchsberechtigte das Rückkaufsbegehren, so wird die Rückkaufsforderung nach drei Monaten, vom Eintreffen des Begehrens an gerechnet, fällig.
 
@@ -881,15 +881,15 @@ Der Versicherungsnehmer kann den Vertrag unabhängig von der vereinbarten Dauer 
 
 Die Vorschriften dieses Gesetzes über die Umwandlung und den Rückkauf der Lebensversicherung gelten auch für solche Leistungen, die das Versicherungsunternehmen aus angefallenen Anteilen am Geschäftsergebnis dem Anspruchsberechtigten in Form der Erhöhung der Versicherungsleistungen gewährt hat.
 
-###### Art. 94a[^134]
+###### Art. 94a[^135]
 
 ### Pfandrecht des Versicherungsunternehmens; Liquidation
 
-###### Art. 95[^135]
+###### Art. 95[^136]
 
 Hat der Anspruchsberechtigte den Anspruch aus dem Lebensversicherungsvertrag dem Versicherungsunternehmen verpfändet, so ist das Versicherungsunternehmen berechtigt, seine Forderung mit dem Rückkaufswert der Versicherung zu verrechnen, nachdem es unter Androhung der Säumnisfolgen den Schuldner ohne Erfolg schriftlich oder in einer anderen Form, die den Nachweis durch Text ermöglicht, aufgefordert hat, binnen sechs Monaten, vom Empfang der Aufforderung an gerechnet, die Schuld zu bezahlen.
 
-## 4. Abschnitt:[^136] Unfall- und Krankenversicherung
+## 4. Abschnitt:[^137] Unfall- und Krankenversicherung
 
 ### Kollektive Unfall- und Krankenversicherung; Forderungsrecht des Begünstigten
 
@@ -905,11 +905,11 @@ Aus der kollektiven Unfall- oder Krankenversicherung steht demjenigen, zu dessen
 
 <sup>2</sup> Der Vertrag kann bestimmen, dass Zwischenrenten gewährt und von der Entschädigung in Abzug gebracht werden.
 
-## 5. Abschnitt: Koordination[^137]
+## 5. Abschnitt: Koordination[^138]
 
 ### Regressrecht des Versicherungsunternehmens
 
-###### Art. 95c[^138]
+###### Art. 95c[^139]
 
 <sup>1</sup> Leistungen aus Schadenversicherungen sind nicht mit anderen schadenausgleichenden Leistungen kumulierbar.
 
@@ -925,27 +925,27 @@ Absatz 2 findet keine Anwendung, wenn der Schaden durch eine Person, die in eine
 
 ### Ausschluss des Regressrechtes des Versicherungsunternehmens
 
-###### Art. 96[^139]
+###### Art. 96[^140]
 
 In der Summenversicherung gehen die Ansprüche, die dem Anspruchsberechtigten infolge Eintritts des befürchteten Ereignisses gegenüber Dritten zustehen, nicht auf das Versicherungsunternehmen über.
 
-# 3. Kapitel: Zwingende Bestimmungen[^140]
+# 3. Kapitel: Zwingende Bestimmungen[^141]
 
 ## Vorschriften, die nicht abgeändert werden dürfen
 
-###### Art. 97[^141]
+###### Art. 97[^142]
 
 Folgende Vorschriften dieses Gesetzes dürfen durch Vertragsabrede nicht geändert werden: die Artikel 10 Absatz 2, 13, 24, 35*b*, 35*c*, 41 Absatz 2, 46*a*, 46*b*Absätze 1 und 2, 46*c*Absatz 1, 47, 51, 58 Absatz 4, 60, 73, 74 Absatz 1 sowie 95*c*Absätze 1 und 2.
 
 ## Vorschriften, die nicht zuungunsten des Versicherungsnehmers oder des Anspruchsberechtigten abgeändert werden dürfen
 
-###### Art. 98[^142]
+###### Art. 98[^143]
 
 Die folgenden Vorschriften dieses Gesetzes dürfen durch Vertragsabrede nicht zuungunsten des Versicherungsnehmers oder des Anspruchsberechtigten geändert werden: die Artikel 1−3*a*, 6, 9, 11, 14 Absatz 4, 15, 20, 21, 28, 28*a*, 29 Absatz 2, 30, 32, 34, 35*a*, 38*c*Absatz 2, 39 Absatz 2 Ziffer 2 zweiter Satz, 41*a*, 42 Absätze 1−3, 44−46, 54, 56, 57, 59, 76 Absatz 1, 77 Absatz 1, 89, 90−95*a*, 95*b*Absatz 1, 95*c*Absatz 3 und 96.
 
 ## Ausnahmen
 
-###### Art. 98a[^143]
+###### Art. 98a[^144]
 
 <sup>1</sup>
 
@@ -959,8 +959,8 @@ Die Artikel 97 und 98 gelten nicht bei:
 Als professionelle Versicherungsnehmer gelten:
 
 - a. Vorsorgeeinrichtungen und Einrichtungen, die der beruflichen Vorsorge dienen;
-- b. Finanzintermediäre nach dem Bankengesetz vom 8. November 1934[^144] und dem Kollektivanlagengesetz vom 23. Juni 2006[^145];
-- c. Versicherungsunternehmen nach dem VAG[^146];
+- b. Finanzintermediäre nach dem Bankengesetz vom 8. November 1934[^145] und dem Kollektivanlagengesetz vom 23. Juni 2006[^146];
+- c. Versicherungsunternehmen nach dem VAG[^147];
 - d. ausländische Versicherungsnehmer, die einer gleichwertigen prudenziellen Aufsicht unterstehen wie die Personen nach den Buchstaben a–c;
 - e. öffentlich-rechtliche Körperschaften, öffentlich-rechtliche Anstalten und öffentlich-rechtliche Stiftungen mit professionellem Risikomanagement;
 - f. Unternehmen mit professionellem Risikomanagement;
@@ -980,7 +980,7 @@ Als professionelle Versicherungsnehmer gelten:
 
 Der Bundesrat kann durch Verordnung verfügen, dass die in Artikel 98 dieses Gesetzes festgestellten Beschränkungen der Vertragsfreiheit bei einzelnen Versicherungsarten soweit ausser Kraft treten, als die Eigenart oder die besondern Verhältnisse einer Versicherungsart es erfordern.
 
-# 4. Kapitel: Schlussbestimmungen[^147]
+# 4. Kapitel: Schlussbestimmungen[^148]
 
 ## Verhältnis zum Obligationenrechte
 
@@ -988,36 +988,36 @@ Der Bundesrat kann durch Verordnung verfügen, dass die in Artikel 98 dieses Ges
 
 <sup>1</sup> Soweit dieses Gesetz keine Vorschriften enthält, finden auf den Versicherungsvertrag die Bestimmungen des Obligationenrechtes Anwendung.
 
-<sup>2</sup> Für Versicherungsnehmer und Versicherte, die nach Artikel 10 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^148] als arbeitslos gelten, sind überdies die Artikel 71 Absätze 1 und 2 und 73 KVG[^149] sinngemäss anwendbar.[^150]
+<sup>2</sup> Für Versicherungsnehmer und Versicherte, die nach Artikel 10 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^149] als arbeitslos gelten, sind überdies die Artikel 71 Absätze 1 und 2 und 73 KVG[^150] sinngemäss anwendbar.[^151]
 
 ## Nicht unter das <br>Gesetz fallende Rechtsverhältnisse
 
-###### Art. 101[^151]
+###### Art. 101[^152]
 
 <sup>1</sup>
 
 Dieses Gesetz findet keine Anwendung:
 
 - 1. auf Rückversicherungsverträge;
-- 2.[^152] auf die privaten Rechtsverhältnisse zwischen den der Versicherungsaufsicht nicht unterstellten Versicherungsunternehmen (Art. 2 Abs. 2 VAG[^153]) und ihren Versicherten, mit Ausnahme der Rechtsverhältnisse, für deren Durchführung diese Versicherungsunternehmen der Versicherungsaufsicht unterstellt sind.
+- 2.[^153] auf die privaten Rechtsverhältnisse zwischen den der Versicherungsaufsicht nicht unterstellten Versicherungsunternehmen (Art. 2 Abs. 2 VAG[^154]) und ihren Versicherten, mit Ausnahme der Rechtsverhältnisse, für deren Durchführung diese Versicherungsunternehmen der Versicherungsaufsicht unterstellt sind.
 
-<sup>2</sup> Für diese Rechtsverhältnisse gilt das Obligationenrecht[^154].
+<sup>2</sup> Für diese Rechtsverhältnisse gilt das Obligationenrecht[^155].
 
-###### Art. 101a–101c[^155]
+###### Art. 101a–101c[^156]
 
-###### Art. 102[^156]
+###### Art. 102[^157]
 
 ## Aufhebung <br>bestehender <br>Vorschriften
 
 ###### Art. 103
 
-<sup>1</sup> ...[^157]
+<sup>1</sup> …[^158]
 
 <sup>2</sup> Indessen werden durch dieses Gesetz die kantonalen Vorschriften über Versicherungsverhältnisse, die bei den von den Kantonen organisierten Versicherungsanstalten entstehen, nicht berührt.
 
 ## Übergangsbestimmung zur Änderung vom 19. Juni 2020
 
-###### Art. 103a[^158]
+###### Art. 103a[^159]
 
 Für Verträge, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 abgeschlossen worden sind, gelten folgende Bestimmungen des neuen Rechts:
 
@@ -1028,9 +1028,9 @@ Für Verträge, die vor dem Inkrafttreten der Änderung vom 19. Juni 2020 abgesc
 
 ###### Art. 104
 
-Der Bundesrat wird beauftragt, auf Grundlage der Bestimmungen des Bundesgesetzes vom 17. Juni 1874[^159] betreffend Volksabstimmung über Bundesgesetze und Bundesbeschlüsse, dieses Gesetz bekannt zu machen und den Beginn seiner Wirksamkeit festzusetzen.
+Der Bundesrat wird beauftragt, auf Grundlage der Bestimmungen des Bundesgesetzes vom 17. Juni 1874[^160] betreffend Volksabstimmung über Bundesgesetze und Bundesbeschlüsse, dieses Gesetz bekannt zu machen und den Beginn seiner Wirksamkeit festzusetzen.
 
-Datum des Inkrafttretens: 1. Januar 1910[^160]
+Datum des Inkrafttretens: 1. Januar 1910[^161]
 
 [^1]: Kurztit. und Abkürzung eingefügt durch Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
 [^2]: [BS 1 3]. Der genannten Bestimmung entspricht heute Art. 122 der BV vom 18. April 1999 (SR 101).
@@ -1046,149 +1046,150 @@ Datum des Inkrafttretens: 1. Januar 1910[^160]
 [^12]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^13]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^14]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^15]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^15]: Fassung gemäss Anhang 1 Ziff. II 20 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^16]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^17]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^18]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^19]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2004 (AS 2005 5245; BBl 2003 3789). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^20]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^18]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^19]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^20]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2004 (AS 2005 5245; BBl 2003 3789). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^21]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^22]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^23]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^24]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^25]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
-[^26]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^25]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^26]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
 [^27]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^28]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^29]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
+[^29]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^30]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
-[^31]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^32]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^31]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
+[^32]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^33]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^34]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^35]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^36]: Aufgehoben durch Anhang 1 Ziff. II 8 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^37]: [AS 5 635, 11 490; BS 2 3. SchlT Art. 60 Abs. 2 199 am Schluss, Art. 18 Schl- und UeB zu den Tit. XXIV–XXXIII 784 Art. 103 Abs. 1]. Heute: die Bestimmungen des OR (SR 220).
-[^38]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^39]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^40]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^41]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^42]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^43]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^35]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^36]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^37]: Aufgehoben durch Anhang 1 Ziff. II 8 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^38]: [AS 5 635, 11 490; BS 2 3. SchlT Art. 60 Abs. 2 199 am Schluss, Art. 18 Schl- und UeB zu den Tit. XXIV–XXXIII 784 Art. 103 Abs. 1]. Heute: die Bestimmungen des OR (SR 220).
+[^39]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^40]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^41]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^42]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^43]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^44]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^45]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^46]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^47]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^48]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^49]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
-[^50]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^51]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
-[^52]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^53]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^54]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^55]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
-[^56]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^47]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^48]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^49]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^50]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
+[^51]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^52]: Aufgehoben durch Ziff. I des BG vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
+[^53]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^54]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^55]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^56]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
 [^57]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^58]: SR 832.12
-[^59]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^58]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^59]: SR 832.12
 [^60]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^61]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
-[^62]: SR 961.01
-[^63]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^64]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^65]: SR 961.01
-[^66]: Zweiter Satz eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^67]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^68]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^61]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^62]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
+[^63]: SR 961.01
+[^64]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^65]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^66]: SR 961.01
+[^67]: Zweiter Satz eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^68]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^69]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^70]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^71]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^72]: Eingefügt durch Anhang Ziff. 1 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^73]: SR 831.20
-[^74]: Eingefügt durch Anhang Ziff. 1 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^75]: SR 831.20
-[^76]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^77]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
+[^72]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^73]: Eingefügt durch Anhang Ziff. 1 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^74]: SR 831.20
+[^75]: Eingefügt durch Anhang Ziff. 1 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^76]: SR 831.20
+[^77]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^78]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
-[^79]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^80]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^79]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
+[^80]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^81]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^82]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^83]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^84]: SR 831.40
-[^85]: Fassung gemäss Ziff. 3 des Anhangs zum BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985 (AS 1983 797 827 Art. 1 Abs. 1; BBl 1976 I 149).
-[^86]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^87]: Eingefügt durch Ziff. 3 des Anhangs zum Versicherungsaufsichtsgesetz vom 23. Juni 1978 (AS 1978 1836; BBl 1976 II 873). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^88]: SR 281.1
-[^89]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^84]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^85]: SR 831.40
+[^86]: Fassung gemäss Ziff. 3 des Anhangs zum BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985 (AS 1983 797 827 Art. 1 Abs. 1; BBl 1976 I 149).
+[^87]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^88]: Eingefügt durch Ziff. 3 des Anhangs zum Versicherungsaufsichtsgesetz vom 23. Juni 1978 (AS 1978 1836; BBl 1976 II 873). Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^89]: SR 281.1
 [^90]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^91]: Ausdruck gemäss Anhang Ziff. 4 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^92]: Eingefügt durch Anhang Ziff. 2 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^93]: SR 961.01
-[^94]: SR 831.10
-[^95]: SR 832.10. Dieser Art. ist heute aufgehoben. Siehe seit dem 1. Jan. 2016: Art. 2 Abs. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014 (SR 832.12).
-[^96]: SR 832.20
-[^97]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^98]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^99]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^91]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^92]: Ausdruck gemäss Anhang Ziff. 4 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^93]: Eingefügt durch Anhang Ziff. 2 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^94]: SR 961.01
+[^95]: SR 831.10
+[^96]: SR 832.10. Dieser Art. ist heute aufgehoben. Siehe seit dem 1. Jan. 2016: Art. 2 Abs. 2 des Krankenversicherungsaufsichtsgesetzes vom 26. Sept. 2014 (SR 832.12).
+[^97]: SR 832.20
+[^98]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^99]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^100]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^101]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^102]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^103]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Juli 2009 (AS 2009 2799; BBl 2008 7693 7703).
-[^104]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^101]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^102]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^103]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^104]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2008, in Kraft seit 1. Juli 2009 (AS 2009 2799; BBl 2008 7693 7703).
 [^105]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^106]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^107]: Ursprünglich: Art. 67
-[^108]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^109]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^110]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^106]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^107]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^108]: Ursprünglich: Art. 67
+[^109]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^110]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^111]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^112]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^113]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^112]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^113]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^114]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^115]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^116]: Siehe jedoch Art. 1 der V vom 1. März 1966 über die Aufhebung von Beschränkungen der Vertragsfreiheit in Versicherungsverträgen (SR 221.229.11).
+[^115]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^116]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^117]: Siehe jedoch Art. 1 der V vom 1. März 1966 über die Aufhebung von Beschränkungen der Vertragsfreiheit in Versicherungsverträgen (SR 221.229.11).
-[^118]: Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^118]: Siehe jedoch Art. 1 der V vom 1. März 1966 über die Aufhebung von Beschränkungen der Vertragsfreiheit in Versicherungsverträgen (SR 221.229.11).
 [^119]: Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^120]: Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^121]: SR 281.1
-[^122]: Eingefügt durch Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^123]: Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^121]: Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^122]: SR 281.1
+[^123]: Eingefügt durch Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^124]: Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^125]: Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^126]: Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^127]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^128]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^129]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993 (AS 1993 3175; BBl 1993 I 805). Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^130]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^131]: Fassung gemäss Anhang Ziff. 7 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^127]: Fassung gemäss Anhang Ziff. 13 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^128]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^129]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^130]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993 (AS 1993 3175; BBl 1993 I 805). Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^131]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^132]: Fassung gemäss Anhang Ziff. 7 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
 [^133]: Fassung gemäss Anhang Ziff. 7 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^134]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993 (AS 1993 3175; BBl 1993 I 805). Aufgehoben durch Ziff. I des BG vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
-[^135]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^136]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^134]: Fassung gemäss Anhang Ziff. 7 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^135]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993 (AS 1993 3175; BBl 1993 I 805). Aufgehoben durch Ziff. I des BG vom 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
+[^136]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^137]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^138]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^139]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^139]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^140]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^141]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^142]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^143]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^144]: SR 952.0
-[^145]: SR 951.31
-[^146]: SR 961.01
-[^147]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^148]: SR 837.0
-[^149]: SR 832.10
-[^150]: Eingefügt durch Art. 115 des Arbeitslosenversicherungsgesetzes (AS 1982 2184, 1983 1204; BBl 1980 III 489). Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
-[^151]: Fassung gemäss Ziff. 3 des Anhangs zum Versicherungsaufsichtsgesetz vom 23. Juni 1978, in Kraft seit 1. Jan. 1979 (AS 1978 1836; BBl 1976 II 873).
-[^152]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
-[^153]: SR 961.01
-[^154]: SR 220
-[^155]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993 (AS 1993 3175; BBl 1993 I 805). Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^156]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^143]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^144]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^145]: SR 952.0
+[^146]: SR 951.31
+[^147]: SR 961.01
+[^148]: Fassung gemäss Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^149]: SR 837.0
+[^150]: SR 832.10
+[^151]: Eingefügt durch Art. 115 des Arbeitslosenversicherungsgesetzes (AS 1982 2184, 1983 1204; BBl 1980 III 489). Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
+[^152]: Fassung gemäss Ziff. 3 des Anhangs zum Versicherungsaufsichtsgesetz vom 23. Juni 1978, in Kraft seit 1. Jan. 1979 (AS 1978 1836; BBl 1976 II 873).
+[^153]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5245; BBl 2003 3789).
+[^154]: SR 961.01
+[^155]: SR 220
+[^156]: Eingefügt durch Ziff. I des BG vom 18. Juni 1993 (AS 1993 3175; BBl 1993 I 805). Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
 [^157]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
-[^158]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; 2021 357; BBl 2017 5089).
-[^159]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3. AS 1978 688 Art. 89 Bst. b]
-[^160]: BRB vom 17. Juli 1908 (AS 24 756).
+[^158]: Aufgehoben durch Ziff. I des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2022 (AS 2020 4969; BBl 2017 5089).
+[^159]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2022 (AS 2020 4969; 2021 357; BBl 2017 5089).
+[^160]: [BS 1 173; AS 1962 789 Art. 11 Abs. 3. AS 1978 688 Art. 89 Bst. b]
+[^161]: BRB vom 17. Juli 1908 (AS 24 756).
