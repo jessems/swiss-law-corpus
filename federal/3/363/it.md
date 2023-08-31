@@ -4,8 +4,8 @@ sr: "363"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
 title: "Legge federale del 20 giugno 2003 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Legge sui profili del DNA)"
 lang: "it"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2004-811-20230801-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2004-811-20230901-it-xml-20.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sull’utilizzo di profili del DNA nel procedimento penale<br>
 
 (Legge sui profili del DNA)
 
-del 20 giugno 2003 (Stato 1° agosto 2023)
+del 20 giugno 2003 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -147,9 +147,9 @@ Durante la sua conservazione, il campione può essere utilizzato unicamente per 
 
 Nel sistema d’informazione sono registrati i profili del DNA concernenti:
 
-- a. persone sospettate di essere gli autori di crimini o delitti oppure di avervi partecipato (art. 3);
-- b. persone condannate (art. 5);
-- c. tracce e persone defunte (art. 4).
+- a. persone sospettate di essere gli autori di crimini o delitti oppure di avervi partecipato (art. 3[^25]);
+- b. persone condannate (art. 5[^26]);
+- c. tracce e persone defunte (art. 4[^27]).
 
 <sup>2</sup>
 
@@ -161,27 +161,27 @@ Nel sistema d’informazione sono inoltre registrati i profili del DNA di:
 
 <sup>3</sup> Se risulta adempiuta una delle condizioni di cui ai capoversi 1 e 2, nel sistema d’informazione sono registrati i profili del DNA trasmessi dall’estero nell’ambito della collaborazione internazionale e necessari in procedimenti svizzeri (art. 13).
 
-<sup>3bis</sup> Nel sistema d’informazione possono essere registrati i profili del DNA del cromosoma Y allestiti giusta l’articolo 255 capoverso 3 CPP[^25].[^26]
+<sup>3bis</sup> Nel sistema d’informazione possono essere registrati i profili del DNA del cromosoma Y allestiti giusta l’articolo 255 capoverso 3 CPP[^28].[^29]
 
 <sup>4</sup>
 
 Non sono registrati nel sistema d’informazione i profili del DNA concernenti:
 
-- a. vittime identificate (art. 3 cpv. 1 lett. b);
-- b. persone autorizzate ad accedere al luogo del reato e le cui tracce vanno distinte da quelle dell’autore del reato (art. 3 cpv. 1 lett. b);
-- c.[^27] persone scagionate nell’ambito di un’indagine a tappeto di cui all’articolo 256 CPP o 73*t* PPM[^28];
+- a. vittime identificate (art. 3 cpv. 1 lett. b[^30]);
+- b. persone autorizzate ad accedere al luogo del reato e le cui tracce vanno distinte da quelle dell’autore del reato (art. 3 cpv. 1 lett. b[^31]);
+- c.[^32] persone scagionate nell’ambito di un’indagine a tappeto di cui all’articolo 256 CPP o 73*t* PPM[^33];
 - d. persone scagionate dal sospetto di aver commesso il crimine o il delitto in questione;
 - e. persone che erano implicate in un procedimento che è stato abbandonato.
 
 ###### Art. 12 Autorità federale responsabile
 
-<sup>1</sup> L’Ufficio federale di polizia (fedpol) è responsabile del sistema d’informazione di cui all’articolo 10.[^29]
+<sup>1</sup> L’Ufficio federale di polizia (fedpol) è responsabile del sistema d’informazione di cui all’articolo 10.[^34]
 
 <sup>2</sup> I laboratori riconosciuti possono essere collegati online al sistema d’informazione. La decisione in merito al collegamento spetta al Dipartimento.
 
 ###### Art. 13 Collaborazione internazionale
 
-<sup>1</sup> Nell’ambito della collaborazione con Interpol e con Europol ai sensi, rispettivamente, degli articoli 350 e 352 nonché 355*a* del Codice penale (CP)[^30], fedpol può trasmettere richieste estere di esame di profili del DNA e presentare richieste svizzere ad autorità estere.[^31]
+<sup>1</sup> Nell’ambito della collaborazione con Interpol e con Europol ai sensi, rispettivamente, degli articoli 350 e 352 nonché 355*a* del Codice penale (CP)[^35], fedpol può trasmettere richieste estere di esame di profili del DNA e presentare richieste svizzere ad autorità estere.[^36]
 
 <sup>2</sup> La collaborazione internazionale presuppone che siano soddisfatte le condizioni del prelievo dei campioni giusta la presente legge e che sia garantita la possibilità di confrontare i profili del DNA.
 
@@ -189,7 +189,7 @@ Non sono registrati nel sistema d’informazione i profili del DNA concernenti:
 
 ###### Art. 14
 
-<sup>1</sup> L’autorità competente comunica a fedpol[^32] le generalità note e informazioni sul luogo del reato e del ritrovamento di tracce (altri dati).
+<sup>1</sup> L’autorità competente comunica a fedpol[^37] le generalità note e informazioni sul luogo del reato e del ritrovamento di tracce (altri dati).
 
 <sup>2</sup> Fedpol tratta tali altri dati in un sistema d’informazione separato dal sistema d’informazione basato sui profili del DNA.
 
@@ -203,13 +203,13 @@ Non sono registrati nel sistema d’informazione i profili del DNA concernenti:
 
 <sup>2</sup> Ognuno ha il diritto di informarsi presso fedpol se nel sistema d’informazione è registrato sotto il suo nome un profilo del DNA.
 
-<sup>3</sup> Il diritto all’informazione nonché il rifiuto, la limitazione o il differimento della stessa sono disciplinati dagli articoli 8 e 9 della legge federale del 19 giugno 1992[^33] sulla protezione dei dati.
+<sup>3</sup> Il diritto all’informazione nonché il rifiuto, la limitazione o il differimento della stessa sono disciplinati dagli articoli 25 e 26 della legge federale del 25 settembre 2020[^38] sulla protezione dei dati.[^39]
 
-###### Art. 16[^34] Cancellazione dei profili del DNA
+###### Art. 16[^40] Cancellazione dei profili del DNA
 
 <sup>1</sup>
 
-Fedpol cancella i profili del DNA allestiti giusta gli articoli 255 e 257 CPP[^35] o 73*s* e 73*u* PPM[^36]:
+Fedpol cancella i profili del DNA allestiti giusta gli articoli 255 e 257 CPP[^41] o 73*s* e 73*u* PPM[^42]:
 
 - a. non appena, nel corso del procedimento, si è potuto scagionare la persona implicata;
 - b. dieci anni dopo la morte della persona implicata;
@@ -224,9 +224,9 @@ Fedpol cancella il profilo del DNA allestito giusta gli articoli 255 e 257 CPP o
 - b. in caso di condanna a una pena detentiva sino a tre anni senza condizionale, a una pena detentiva sostitutiva o a una pena pecuniaria senza condizionale, dopo 20 anni;
 - c. in caso di condanna a una pena detentiva superiore a tre anni ma non eccedente dieci anni, dopo 30 anni;
 - d. in caso di condanna a una pena detentiva superiore a dieci anni, dopo 40 anni;
-- e. in caso di misura protettiva ai sensi degli articoli 12–14 del diritto penale minorile del 20 giugno 2003[^37] (DPMin), di ammonizione oppure di condanna a una prestazione personale o a una multa ai sensi degli articoli 22–24 DPMin, dopo cinque anni;
+- e. in caso di misura protettiva ai sensi degli articoli 12–14 del diritto penale minorile del 20 giugno 2003[^43] (DPMin), di ammonizione oppure di condanna a una prestazione personale o a una multa ai sensi degli articoli 22–24 DPMin, dopo cinque anni;
 - f. in caso di privazione della libertà ai sensi dell’articolo 25 DPMin o di collocamento ai sensi dell’articolo 15 DPMin, dopo dieci anni;
-- g. in caso di interdizione di esercitare un’attività o di divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67 o 67*b* CP[^38], 50 o 50*b* del Codice penale militare del 13 giugno 1927[^39] (CPM) oppure 16*a* DPMin, se non sono state inflitte altre sanzioni, dopo cinque anni;
+- g. in caso di interdizione di esercitare un’attività o di divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67 o 67*b* CP[^44], 50 o 50*b* del Codice penale militare del 13 giugno 1927[^45] (CPM) oppure 16*a* DPMin, se non sono state inflitte altre sanzioni, dopo cinque anni;
 - h. in caso di espulsione ai sensi degli articoli 66*a* o 66*a*<sup>bis</sup> CP oppure 49*a* o 49*a*<sup>bis</sup> CPM, dopo 30 anni; se la misura è stata pronunciata a vita, dopo la morte della persona implicata.
 
 <sup>3</sup> I termini di cancellazione di cui al capoverso 2 decorrono dalla data della sentenza, sempre che quest’ultima sia passata in giudicato.
@@ -239,19 +239,19 @@ Fedpol cancella il profilo del DNA allestito giusta gli articoli 255 e 257 CPP o
 
 <sup>7</sup> In tutti i casi non contemplati dai capoversi 2–6, il profilo del DNA è cancellato dopo dieci anni a partire dalla data in cui la sentenza è passata in giudicato.
 
-###### Art. 17 Proroga della durata di conservazione da parte dell’autorità giudicante[^40]
+###### Art. 17 Proroga della durata di conservazione da parte dell’autorità giudicante[^46]
 
-<sup>1</sup> Nei casi di cui all’articolo 16 capoverso 2 lettere a–f e h e capoverso 6, il profilo del DNA può essere conservato, con il consenso della competente autorità giudicante, per una durata massima di dieci anni oltre la scadenza del termine di cancellazione se sussiste il sospetto concreto di un crimine o delitto non caduto in prescrizione o si teme una recidiva.[^41]
+<sup>1</sup> Nei casi di cui all’articolo 16 capoverso 2 lettere a–f e h e capoverso 6, il profilo del DNA può essere conservato, con il consenso della competente autorità giudicante, per una durata massima di dieci anni oltre la scadenza del termine di cancellazione se sussiste il sospetto concreto di un crimine o delitto non caduto in prescrizione o si teme una recidiva.[^47]
 
 <sup>2</sup> Si può prescindere dal chiedere il consenso a un’autorità estera.
 
-###### Art. 17a[^42] Cancellazione del profilo del DNA del cromosoma Y
+###### Art. 17a[^48] Cancellazione del profilo del DNA del cromosoma Y
 
 Se, oltre al profilo del DNA, in virtù dell’articolo 11 capoverso 3<sup>bis</sup> è stato registrato nel sistema d’informazione anche il profilo del DNA del cromosoma Y allestito a partire dalla traccia o dal campione di una persona, tale profilo è cancellato contemporaneamente al profilo del DNA.
 
 ###### Art. 18 Cancellazione dei profili del DNA di tracce e di campioni di persone defunte
 
-Fedpol cancella i profili del DNA ricavati secondo l’articolo 255 capoverso 1 lettere c e d CPP[^43] o 73*s* capoverso 1 lettere c e d PPM[^44] da campioni di persone defunte o da tracce:[^45]
+Fedpol cancella i profili del DNA ricavati secondo l’articolo 255 capoverso 1 lettere c e d CPP[^49] o 73*s* capoverso 1 lettere c e d PPM[^50] da campioni di persone defunte o da tracce:[^51]
 
 - a. su richiesta dell’autorità competente; questa chiede la cancellazione non appena la traccia può essere attribuita a una persona che non entra in linea di conto come autrice del reato;
 - b. d’ufficio dopo 30 anni, eccetto in caso di reati imprescrittibili.
@@ -268,13 +268,13 @@ I profili del DNA allestiti al di fuori di procedimenti penali ai sensi dell’a
 
 <sup>2</sup> L’autorità competente sopperisce alle spese relative al rilevamento e alla trasmissione dei campioni nonché a quelle di analisi e di valutazione.
 
-###### Art. 20a[^46] Valutazione
+# Sezione 8: Disposizioni finali
+
+###### Art. 20a[^52] Valutazione
 
 <sup>1</sup> Con il concorso di scienziati e ricercatori, fedpol valuta all’attenzione del Consiglio federale l’adeguatezza e l’efficacia della presente legge cinque anni dopo l’entrata in vigore della modifica del 17 dicembre 2021 della presente legge.
 
 <sup>2</sup> Entro sei anni dall’entrata in vigore della modifica del 17 dicembre 2021 della presente legge, il Consiglio federale presenta al Parlamento un rapporto concernente in particolare l’attuazione dell’articolo 2*b*.
-
-# Sezione 8: Disposizioni finali
 
 ###### Art. 21 Esecuzione cantonale
 
@@ -290,22 +290,22 @@ Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in par
 - d. le condizioni e la procedura di riconoscimento dei laboratori;
 - e. la comunicazione della conclusione del procedimento a fedpol;
 - f. la registrazione dei profili del DNA allestiti all’estero;
-- g.[^47] la ricerca di legami di parentela di cui all’articolo 2*a*;
-- h.[^48] la fenotipizzazione di cui all’articolo 2*b*.
+- g.[^53] la ricerca di legami di parentela di cui all’articolo 2*a*;
+- h.[^54] la fenotipizzazione di cui all’articolo 2*b*.
 
 ###### Art. 23 Disposizioni transitorie
 
-<sup>1</sup> La presente legge è parimenti applicabile ai profili del DNA già registrati nel sistema d’informazione in virtù dell’ordinanza del 31 maggio 2000[^49] concernente il sistema d’informazione basato sui profili di DNA (ordinanza SIDNA).
+<sup>1</sup> La presente legge è parimenti applicabile ai profili del DNA già registrati nel sistema d’informazione in virtù dell’ordinanza del 31 maggio 2000[^55] concernente il sistema d’informazione basato sui profili di DNA (ordinanza SIDNA).
 
 <sup>2</sup> Il riconoscimento provvisorio dei laboratori secondo l’articolo 20 dell’ordinanza SIDNA permane valido per due anni dopo l’entrata in vigore della presente legge.
 
-<sup>3</sup> Nei confronti di persone che, prima dell’entrata in vigore della presente legge, sono state condannate senza condizionale a una pena detentiva superiore a un anno o contro le quali è stata ordinata una misura privativa della libertà secondo gli articoli secondo gli articoli 59, 61 o 64 CP[^50], può essere prelevato un campione, nonché allestito e registrato nel sistema d’informazione un profilo del DNA, fintanto che dura la pena o la misura, ma comunque non oltre un anno dopo l’entrata in vigore della presente legge.
+<sup>3</sup> Nei confronti di persone che, prima dell’entrata in vigore della presente legge, sono state condannate senza condizionale a una pena detentiva superiore a un anno o contro le quali è stata ordinata una misura privativa della libertà secondo gli articoli secondo gli articoli 59, 61 o 64 CP[^56], può essere prelevato un campione, nonché allestito e registrato nel sistema d’informazione un profilo del DNA, fintanto che dura la pena o la misura, ma comunque non oltre un anno dopo l’entrata in vigore della presente legge.
 
-###### Art. 23a[^51] Disposizioni transitorie della modifica del 17 dicembre 2021
+###### Art. 23a[^57] Disposizioni transitorie della modifica del 17 dicembre 2021
 
 <sup>1</sup> Le disposizioni concernenti la cancellazione di cui agli articoli 16 e 17 si applicano anche ai profili del DNA allestiti prima dell’entrata in vigore della modifica del 17 dicembre 2021 della presente legge e la cui cancellazione non abbia a tale data ottenuto il consenso dell’autorità giudiziaria necessario secondo il diritto anteriore.
 
-<sup>2</sup> Per ogni profilo del DNA di una persona, i Cantoni e le autorità della Confederazione che fanno allestire profili del DNA giusta gli articoli 255 e 257 CPP[^52] o 73*s* e 73*u* PPM[^53] comunicano a fedpol entro cinque anni dall’entrata in vigore della modifica del 17 dicembre 2021 della presente legge il nuovo termine di cancellazione risultante da tale modifica. In casi eccezionali debitamente motivati, il Dipartimento può concedere una proroga del termine.
+<sup>2</sup> Per ogni profilo del DNA di una persona, i Cantoni e le autorità della Confederazione che fanno allestire profili del DNA giusta gli articoli 255 e 257 CPP[^58] o 73*s* e 73*u* PPM[^59] comunicano a fedpol entro cinque anni dall’entrata in vigore della modifica del 17 dicembre 2021 della presente legge il nuovo termine di cancellazione risultante da tale modifica. In casi eccezionali debitamente motivati, il Dipartimento può concedere una proroga del termine.
 
 ###### Art. 24 Referendum ed entrata in vigore
 
@@ -313,7 +313,7 @@ Il Consiglio federale emana le disposizioni d’esecuzione; vi disciplina in par
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2005[^54]
+Data dell’entrata in vigore: 1° gennaio 2005[^60]
 
 [^1]: RS 101
 [^2]: FF 2001 11
@@ -339,33 +339,39 @@ Data dell’entrata in vigore: 1° gennaio 2005[^54]
 [^22]: RS 322.1
 [^23]: Nuovo testo giusta l’all. n. II 1 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
 [^24]: Introdotto dall’all. n. II 1 della LF del 15 giu. 2018 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 537; FF 2017 4807).
-[^25]: RS 312.0
-[^26]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
-[^27]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
-[^28]: RS 322.1
-[^29]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
-[^30]: RS 311.0
-[^31]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
-[^32]: Nuova espressione giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44). Di detta mod. è tenuto conto in tutto il testo.
-[^33]: RS 235.1
-[^34]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
-[^35]: RS 312.0
-[^36]: RS 322.1
-[^37]: RS 311.1
-[^38]: RS 311.0
-[^39]: RS 321.0
+[^25]: Ora: art. 255 cpv. 1 lett. a CPP o art. 73s cpv. 1 lett. a PPM
+[^26]: Ora: art. 257 CPP o art. 73u PPM
+[^27]: Ora: art. 255 cpv. 1 lett. c e d CPP o art. 73s cpv. 1 lett. c e d PPM
+[^28]: RS 312.0
+[^29]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^30]: Ora: art. 255 cpv. 1 lett. b CPP o art. 73s cpv. 1 lett. b PPM
+[^31]: Ora: art. 255 cpv. 1 lett. b CPP o art. 73s cpv. 1 lett. b PPM
+[^32]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^33]: RS 322.1
+[^34]: Nuovo testo giusta l’all. 2 n. 1 della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^35]: RS 311.0
+[^36]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^37]: Nuova espressione giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44). Di detta mod. è tenuto conto in tutto il testo.
+[^38]: RS 235.1
+[^39]: Nuovo testo giusta l’all. 1 n. II 31 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^40]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
-[^41]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
-[^42]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
-[^43]: RS 312.0
-[^44]: RS 322.1
-[^45]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
-[^46]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
-[^47]: Introdotta dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
-[^48]: Introdotta dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
-[^49]: [RU 2000 1715, 2002 111 art. 19 n. 1]
-[^50]: RS 311.0
-[^51]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
-[^52]: RS 312.0
-[^53]: RS 322.1
-[^54]: DCF del 3 dic. 2004.
+[^41]: RS 312.0
+[^42]: RS 322.1
+[^43]: RS 311.1
+[^44]: RS 311.0
+[^45]: RS 321.0
+[^46]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^47]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^48]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^49]: RS 312.0
+[^50]: RS 322.1
+[^51]: Nuovo testo giusta il n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^52]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^53]: Introdotta dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^54]: Introdotta dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^55]: [RU 2000 1715, 2002 111 art. 19 n. 1]
+[^56]: RS 311.0
+[^57]: Introdotto dal n. I della LF del 17 dic. 2021, in vigore dal 1° ago. 2023 (RU 2023 309; FF 2021 44).
+[^58]: RS 312.0
+[^59]: RS 322.1
+[^60]: DCF del 3 dic. 2004.

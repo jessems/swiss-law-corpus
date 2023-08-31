@@ -4,8 +4,8 @@ sr: "363"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
 title: "Bundesgesetz vom 20. Juni 2003 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz)"
 lang: "de"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2004-811-20230801-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2004-811-20230901-de-xml-20.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz <br>über die Verwendung von DNA-Profilen <br>im Strafverfahren und
 
 (DNA-Profil-Gesetz)
 
-vom 20. Juni 2003 (Stand am 1. August 2023)
+vom 20. Juni 2003 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -147,9 +147,9 @@ Während ihrer Aufbewahrung darf die Probe einzig für Nachtypisierungen verwend
 
 In das Informationssystem werden die DNA-Profile aufgenommen von:
 
-- a. Personen, die als Täter oder Teilnehmer eines Verbrechens oder Vergehens verdächtigt werden (Art. 3);
-- b. verurteilten Personen (Art. 5);
-- c. Spuren und toten Personen (Art. 4)
+- a. Personen, die als Täter oder Teilnehmer eines Verbrechens oder Vergehens verdächtigt werden (Art. 3[^26]);
+- b. verurteilten Personen (Art. 5[^27]);
+- c. Spuren und toten Personen (Art. 4[^28]).
 
 <sup>2</sup>
 
@@ -161,27 +161,27 @@ In das Informationssystem aufgenommen werden zudem die DNA-Profile von:
 
 <sup>3</sup> Falls eine der unter den Absätzen 1 und 2 dieses Artikels vorgesehenen Bedingungen erfüllt ist, werden in das Informationssystem die DNA-Profile aufgenommen, die im Rahmen der internationalen Zusammenarbeit aus dem Ausland übermittelt und in schweizerischen Verfahren benötigt werden (Art. 13).
 
-<sup>3bis</sup> In das Informationssystem können die gestützt auf Artikel 255 Absatz 3 StPO[^26] erstellten Y-DNA-Profile aufgenommen werden.[^27]
+<sup>3bis</sup> In das Informationssystem können die gestützt auf Artikel 255 Absatz 3 StPO[^29] erstellten Y-DNA-Profile aufgenommen werden.[^30]
 
 <sup>4</sup>
 
 Nicht in das Informationssystem aufgenommen werden die DNA-Profile von:
 
-- a. identifizierten Opfern (Art. 3 Abs. 1 Bst. b);
-- b. tatortberechtigten Personen, deren Spuren von Täterspuren unterschieden werden müssen (Art. 3 Abs. 1 Bst. b);
-- c.[^28] Personen, die in einer Massenuntersuchung nach Artikel 256 StPO oder 73*t* MStP[^29] als Täter ausgeschlossen worden sind;
+- a. identifizierten Opfern (Art. 3 Abs. 1 Bst. b[^31]);
+- b. tatortberechtigten Personen, deren Spuren von Täterspuren unterschieden werden müssen (Art. 3 Abs. 1 Bst. b[^32]);
+- c.[^33] Personen, die in einer Massenuntersuchung nach Artikel 256 StPO oder 73*t* MStP[^34] als Täter ausgeschlossen worden sind;
 - d. verdächtigten Personen, bei denen sich herausgestellt hat, dass sie als Täter des in Frage stehenden Verbrechens oder Vergehens ausgeschlossen werden können;
 - e. Personen, die in ein Verfahren verwickelt waren, das eingestellt worden ist.
 
 ###### Art. 12 Verantwortliche Bundesbehörde
 
-<sup>1</sup> Das Bundesamt für Polizei (fedpol) ist für das Informationssystem nach Artikel 10 verantwortlich.[^30]
+<sup>1</sup> Das Bundesamt für Polizei (fedpol) ist für das Informationssystem nach Artikel 10 verantwortlich.[^35]
 
 <sup>2</sup> Die anerkannten Labors können online an das Informationssystem angeschlossen werden. Das Departement entscheidet über den Anschluss.
 
 ###### Art. 13 Internationale Zusammenarbeit
 
-<sup>1</sup> Fedpol kann im Rahmen der Zusammenarbeit mit Interpol und jener mit Europol nach den Artikeln 350 und 352 beziehungsweise 355*a* des Strafgesetzbuches[^31] (StGB) ausländische Ersuchen um Überprüfung der DNA-Profile vermitteln und schweizerische Gesuche stellen.[^32]
+<sup>1</sup> Fedpol kann im Rahmen der Zusammenarbeit mit Interpol und jener mit Europol nach den Artikeln 350 und 352 beziehungsweise 355*a* des Strafgesetzbuches[^36] (StGB) ausländische Ersuchen um Überprüfung der DNA-Profile vermitteln und schweizerische Gesuche stellen.[^37]
 
 <sup>2</sup> Die internationale Zusammenarbeit setzt voraus, dass die Bedingungen für die Probenahme nach diesem Gesetz erfüllt sind und die Vergleichbarkeit der DNA-Profile gesichert ist.
 
@@ -189,7 +189,7 @@ Nicht in das Informationssystem aufgenommen werden die DNA-Profile von:
 
 ###### Art. 14
 
-<sup>1</sup> Die anordnende Behörde teilt fedpol[^33] die bekannten Personalien sowie Tatort- und Fundortangaben mit (weitere Daten).
+<sup>1</sup> Die anordnende Behörde teilt fedpol[^38] die bekannten Personalien sowie Tatort- und Fundortangaben mit (weitere Daten).
 
 <sup>2</sup> Fedpol bearbeitet diese weiteren Daten in einem vom DNA-Profil-Informationssystem getrennten Informationssystem.
 
@@ -203,13 +203,13 @@ Nicht in das Informationssystem aufgenommen werden die DNA-Profile von:
 
 <sup>2</sup> Jede Person hat das Recht, bei fedpol darüber Auskunft zu verlangen, ob unter ihrem Namen ein DNA-Profil im Informationssystem aufgenommen ist.
 
-<sup>3</sup> Das Auskunftsrecht sowie die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft richten sich nach den Artikeln 8 und 9 des Bundesgesetzes vom 19. Juni 1992[^34] über den Datenschutz.
+<sup>3</sup> Das Auskunftsrecht sowie die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft richten sich nach den Artikeln 25 und 26 des Datenschutzgesetzes vom 25. September 2020[^39].[^40]
 
-###### Art. 16[^35] Löschung der DNA-Profile von Personen
+###### Art. 16[^41] Löschung der DNA-Profile von Personen
 
 <sup>1</sup>
 
-Fedpol löscht die DNA-Profile, die nach den Artikeln 255 und 257 StPO[^36] oder 73*s* und 73*u* MStP[^37] erstellt worden sind:
+Fedpol löscht die DNA-Profile, die nach den Artikeln 255 und 257 StPO[^42] oder 73*s* und 73*u* MStP[^43] erstellt worden sind:
 
 - a. sobald die betroffene Person im Verlaufe des Verfahrens als Täter ausgeschlossen werden kann;
 - b. zehn Jahre nach dem Tod der betroffenen Person;
@@ -224,9 +224,9 @@ Es löscht das DNA-Profil, das nach den Artikeln 255 und 257 StPO oder 73*s* und
 - b. im Falle der Verurteilung zu einer unbedingten Freiheitsstrafe von bis zu drei Jahren, zu einer Ersatzfreiheitsstrafe oder zu einer unbedingten Geldstrafe: nach 20 Jahren;
 - c. im Falle der Verurteilung zu einer Freiheitsstrafe von mehr als drei und bis zu zehn Jahren: nach 30 Jahren;
 - d. im Falle der Verurteilung zu einer Freiheitsstrafe von mehr als zehn Jahren: nach 40 Jahren;
-- e. im Falle der Anordnung einer Schutzmassnahme nach den Artikeln 12–14 des Jugendstrafgesetzes vom 20. Juni 2003[^38] (JStG) sowie der Erteilung eines Verweises und der Verurteilung zu einer persönlichen Leistung oder zu einer Busse nach den Artikeln 22–24 JStG: nach fünf Jahren;
+- e. im Falle der Anordnung einer Schutzmassnahme nach den Artikeln 12–14 des Jugendstrafgesetzes vom 20. Juni 2003[^44] (JStG) sowie der Erteilung eines Verweises und der Verurteilung zu einer persönlichen Leistung oder zu einer Busse nach den Artikeln 22–24 JStG: nach fünf Jahren;
 - f. im Falle eines Freiheitsentzugs nach Artikel 25 JStG oder einer Unterbringung nach Artikel 15 JStG: nach 10 Jahren;
-- g. im Falle eines Tätigkeitsverbots oder eines Kontakt- und Rayonverbots nach Artikel 67 beziehungsweise 67*b* StGB[^39], Artikel 50 beziehungsweise 50*b* des Militärstrafgesetzes vom 13. Juni 1927[^40] (MStG) oder Artikel 16*a* JStG, das als einzige Sanktion verhängt worden ist: nach 5 Jahren;
+- g. im Falle eines Tätigkeitsverbots oder eines Kontakt- und Rayonverbots nach Artikel 67 beziehungsweise 67*b* StGB[^45], Artikel 50 beziehungsweise 50*b* des Militärstrafgesetzes vom 13. Juni 1927[^46] (MStG) oder Artikel 16*a* JStG, das als einzige Sanktion verhängt worden ist: nach 5 Jahren;
 - h. im Falle einer Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB oder Artikel 49*a* oder 49*a*<sup>bis</sup> MStG: nach 30 Jahren; ist die Massnahme lebenslänglich angeordnet worden: nach dem Tod der betroffenen Person.
 
 <sup>3</sup> Die Fristen zur Löschung nach Absatz 2 laufen ab dem Datum des Urteils, sofern dieses in Rechtskraft erwachsen ist.
@@ -239,19 +239,19 @@ Es löscht das DNA-Profil, das nach den Artikeln 255 und 257 StPO oder 73*s* und
 
 <sup>7</sup> In allen übrigen Fällen, die von den Absätzen 2–6 nicht erfasst sind, wird das DNA-Profil nach zehn Jahren gerechnet ab dem Datum des in Rechtskraft erwachsenen Urteils gelöscht.
 
-###### Art. 17 Verlängerung der Aufbewahrungsdauer durch die urteilende Behörde[^41]
+###### Art. 17 Verlängerung der Aufbewahrungsdauer durch die urteilende Behörde[^47]
 
-<sup>1</sup> In den Fällen nach Artikel 16 Absatz 2 Buchstaben a–f und h und Absatz 6 kann das DNA-Profil mit Zustimmung der zuständigen urteilenden Behörde für eine Dauer von höchstens zehn Jahren über den Ablauf der Löschfrist hinaus aufbewahrt werden, wenn der konkrete Verdacht auf ein nicht verjährtes Verbrechen oder Vergehen nicht behoben ist oder eine Wiederholungstat befürchtet wird.[^42]
+<sup>1</sup> In den Fällen nach Artikel 16 Absatz 2 Buchstaben a–f und h und Absatz 6 kann das DNA-Profil mit Zustimmung der zuständigen urteilenden Behörde für eine Dauer von höchstens zehn Jahren über den Ablauf der Löschfrist hinaus aufbewahrt werden, wenn der konkrete Verdacht auf ein nicht verjährtes Verbrechen oder Vergehen nicht behoben ist oder eine Wiederholungstat befürchtet wird.[^48]
 
 <sup>2</sup> Auf die Einholung der Zustimmung einer ausländischen Behörde kann verzichtet werden.
 
-###### Art. 17a[^43] Löschung des Y-DNA-Profils
+###### Art. 17a[^49] Löschung des Y-DNA-Profils
 
 Ist zusätzlich zum DNA-Profil aus der Spur oder der Personenprobe das entsprechende Y-DNA-Profil nach Artikel 11 Absatz 3<sup>bis</sup> in das Informationssystem aufgenommen worden, so wird letzteres gleichzeitig mit dem DNA-Profil gelöscht.
 
 ###### Art. 18 Löschung der DNA-Profile von Spuren und von Proben <br>toter Personen
 
-Fedpol löscht die DNA-Profile, die nach Artikel 255 Absatz 1 Buchstaben c und d StPO[^44] oder Artikel 73*s* Absatz 1 Buchstaben c und d MStP[^45] von Proben toter Personen und von Spuren erstellt worden sind:[^46]
+Fedpol löscht die DNA-Profile, die nach Artikel 255 Absatz 1 Buchstaben c und d StPO[^50] oder Artikel 73*s* Absatz 1 Buchstaben c und d MStP[^51] von Proben toter Personen und von Spuren erstellt worden sind:[^52]
 
 - a. auf Verlangen der anordnenden Behörde; diese verlangt die Löschung, sobald die Spur einer Person zugeordnet werden kann, die als Täter ausgeschlossen worden ist;
 - b. von Amtes wegen nach 30 Jahren, ausgenommen bei unverjährbaren Straftaten.
@@ -270,7 +270,7 @@ DNA-Profile, die nach Artikel 6 ausserhalb von Strafverfahren erstellt worden si
 
 # 8. Abschnitt: Schlussbestimmungen
 
-###### Art. 20a[^47] Evaluation
+###### Art. 20a[^53] Evaluation
 
 <sup>1</sup> Fedpol überprüft unter Einbezug der Wissenschaft und Forschung zu Handen des Bundesrates die Zweckmässigkeit und die Wirksamkeit dieses Gesetzes fünf Jahre nach dem Inkrafttreten der Änderung vom 17. Dezember 2021.
 
@@ -290,22 +290,22 @@ Der Bundesrat erlässt die Vollzugsbestimmungen; darin regelt er insbesondere:
 - d. die Voraussetzungen und das Verfahren für die Anerkennung der Labors;
 - e. die Mitteilung des Verfahrensabschlusses an fedpol;
 - f. die Aufnahme von im Ausland erstellten DNA-Profilen;
-- g.[^48] den Suchlauf nach Verwandtschaftsbezug nach Artikel 2*a*;
-- h.[^49] die Phänotypisierung nach Artikel 2*b*.
+- g.[^54] den Suchlauf nach Verwandtschaftsbezug nach Artikel 2*a*;
+- h.[^55] die Phänotypisierung nach Artikel 2*b*.
 
 ###### Art. 23 Übergangsbestimmungen
 
-<sup>1</sup> Dieses Gesetz findet auch Anwendung auf die gestützt auf die Verordnung vom 31. Mai 2000[^50] über das DNA-Profil-Informationssystem (EDNA-Verordnung) bereits im Informationssystem aufgenommenen DNA-Profile.
+<sup>1</sup> Dieses Gesetz findet auch Anwendung auf die gestützt auf die Verordnung vom 31. Mai 2000[^56] über das DNA-Profil-Informationssystem (EDNA-Verordnung) bereits im Informationssystem aufgenommenen DNA-Profile.
 
 <sup>2</sup> Die provisorische Anerkennung der Labors nach Artikel 20 der EDNA-Verordnung behält ihre Gültigkeit während zweier Jahre nach dem Inkrafttreten dieses Gesetzes.
 
-<sup>3</sup> Von Personen, die vor Inkrafttreten dieses Gesetzes entweder zu einer unbedingten Freiheitsstrafe von mehr als einem Jahr verurteilt worden sind, oder gegenüber denen eine freiheitsentziehende Massnahme nach den Artikeln 59, 61 oder 64 StGB[^51] angeordnet worden ist, kann eine Probe genommen sowie ein DNA-Profil erstellt und in das Informationssystem aufgenommen werden, solange die Freiheitsstrafe oder die freiheitsentziehende Massnahme andauert, jedoch längstens bis ein Jahr nach Inkrafttreten dieses Gesetzes.
+<sup>3</sup> Von Personen, die vor Inkrafttreten dieses Gesetzes entweder zu einer unbedingten Freiheitsstrafe von mehr als einem Jahr verurteilt worden sind, oder gegenüber denen eine freiheitsentziehende Massnahme nach den Artikeln 59, 61 oder 64 StGB[^57] angeordnet worden ist, kann eine Probe genommen sowie ein DNA-Profil erstellt und in das Informationssystem aufgenommen werden, solange die Freiheitsstrafe oder die freiheitsentziehende Massnahme andauert, jedoch längstens bis ein Jahr nach Inkrafttreten dieses Gesetzes.
 
-###### Art. 23a[^52] Übergangsbestimmungen zur Änderung vom 17. Dezember 2021
+###### Art. 23a[^58] Übergangsbestimmungen zur Änderung vom 17. Dezember 2021
 
 <sup>1</sup> Die Regelung der Löschung nach den Artikeln 16 und 17 ist auch anwendbar auf die DNA-Profile von Personen, die vor dem Inkrafttreten der Änderung vom 17. Dezember 2021 erstellt worden sind und bei denen zu diesem Zeitpunkt die nach altem Recht notwendige richterliche Zustimmung zur Löschung nicht vorliegt.
 
-<sup>2</sup> Die Kantone und die Behörden des Bundes, die nach den Artikeln 255 und 257 StPO[^53] oder 73*s* und 73*u* MStP[^54] DNA-Profile erstellen lassen, melden fedpol bis fünf Jahre nach dem Inkrafttreten der Änderung vom 17. Dezember 2021 für jedes DNA-Profil einer Person die sich gemäss dieser Änderung ergebende neue Löschfrist. In begründeten Ausnahmefällen kann das Departement eine Fristverlängerung gewähren.
+<sup>2</sup> Die Kantone und die Behörden des Bundes, die nach den Artikeln 255 und 257 StPO[^59] oder 73*s* und 73*u* MStP[^60] DNA-Profile erstellen lassen, melden fedpol bis fünf Jahre nach dem Inkrafttreten der Änderung vom 17. Dezember 2021 für jedes DNA-Profil einer Person die sich gemäss dieser Änderung ergebende neue Löschfrist. In begründeten Ausnahmefällen kann das Departement eine Fristverlängerung gewähren.
 
 ###### Art. 24 Referendum und Inkrafttreten
 
@@ -313,7 +313,7 @@ Der Bundesrat erlässt die Vollzugsbestimmungen; darin regelt er insbesondere:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2005[^55]
+Datum des Inkrafttretens: 1. Januar 2005[^61]
 
 [^1]: SR 101
 [^2]: BBl 2001 29
@@ -340,33 +340,39 @@ Datum des Inkrafttretens: 1. Januar 2005[^55]
 [^23]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
 [^24]: Fassung gemäss Anhang Ziff. II 1 des BG vom 15. Juni 2018 über genetische Untersuchungen beim Menschen, in Kraft seit 1. Dez. 2022 (AS 2022 537; BBl 2017 5597).
 [^25]: Eingefügt durch Anhang Ziff. II 1 des BG vom 15. Juni 2018 über genetische Untersuchungen beim Menschen, in Kraft seit 1. Dez. 2022 (AS 2022 537; BBl 2017 5597).
-[^26]: SR 312.0
-[^27]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^28]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^29]: SR 322.1
-[^30]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^31]: SR 311.0
-[^32]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^33]: Ausdruck gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^34]: SR 235.1
-[^35]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^36]: SR 312.0
-[^37]: SR 322.1
-[^38]: SR 311.1
-[^39]: SR 311.0
-[^40]: SR 321.0
+[^26]: Heute: Art. 255 Abs. 1 Bst. a StPO oder Art. 73s Abs. 1 Bst. a MStP
+[^27]: Heute: Art. 257 StPO oder Art. 73u MStP
+[^28]: Heute: Art. 255 Abs. 1 Bst. c und d StPO oder Art. 73s Abs. 1 Bst. c und d MStP
+[^29]: SR 312.0
+[^30]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^31]: Heute: 255 Abs. 1 Bst. b StPO oder Art. 73s Abs. 1 Bst. b MStP
+[^32]: Heute: 255 Abs. 1 Bst. b StPO oder Art. 73s Abs. 1 Bst. b MStP
+[^33]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^34]: SR 322.1
+[^35]: Fassung gemäss Anhang 2 Ziff. 1 des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^36]: SR 311.0
+[^37]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^38]: Ausdruck gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^39]: SR 235.1
+[^40]: Fassung gemäss Anhang 1 Ziff. II 31 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^41]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^42]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^43]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^44]: SR 312.0
-[^45]: SR 322.1
-[^46]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^47]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^48]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^42]: SR 312.0
+[^43]: SR 322.1
+[^44]: SR 311.1
+[^45]: SR 311.0
+[^46]: SR 321.0
+[^47]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^48]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
 [^49]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^50]: [AS 2000 1715; 2002 111 Art. 19 Ziff. 1]
-[^51]: SR 311.0
-[^52]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^53]: SR 312.0
-[^54]: SR 322.1
-[^55]: BRB vom 3. Dez. 2004
+[^50]: SR 312.0
+[^51]: SR 322.1
+[^52]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^53]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^54]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^55]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^56]: [AS 2000 1715; 2002 111 Art. 19 Ziff. 1]
+[^57]: SR 311.0
+[^58]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021, in Kraft seit 1. Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^59]: SR 312.0
+[^60]: SR 322.1
+[^61]: BRB vom 3. Dez. 2004

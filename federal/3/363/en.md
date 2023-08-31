@@ -4,8 +4,8 @@ sr: "363"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
 title: "Federal Act of 20 June 2003 on the Use of DNA Profiles in Criminal Proceedings and for Identifying Unidentified or Missing Persons (DNA Profiles Act)"
 lang: "en"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20230801/en/xml/fedlex-data-admin-ch-eli-cc-2004-811-20230801-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2004-811-20230901-en-xml-15.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Federal Act <br>on the Use of DNA Profiles <br>in Criminal Proceedings and for <
 
 (DNA Profiles Act)
 
-of 20 June 2003 (Status as of 1 August 2023)
+of 20 June 2003 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -149,9 +149,9 @@ While retained, the sample may only be used for retyping if this is required:
 
 The DNA profiles of the following shall be recorded in the information system:
 
-- a. persons suspected of committing or taking part in a felony or a misdemeanour (Art. 3);
-- b. convicted persons (Art. 5);
-- c. forensic evidence and deceased persons (Art. 4).
+- a. persons suspected of committing or taking part in a felony or a misdemeanour (Art. 3[^26]);
+- b. convicted persons (Art. 5[^27]);
+- c. forensic evidence and deceased persons (Art. 4[^28]).
 
 <sup>2</sup>
 
@@ -163,7 +163,7 @@ The DNA profiles of the following shall also be recorded in the information syst
 
 <sup>3</sup> DNA profiles transmitted from abroad as part of international co-operation and required in Swiss proceedings (Art. 13) shall be recorded in the information system if any of the conditions defined under paragraphs 1 and 2 of this Article is met.
 
-<sup>3bis</sup> Y-DNA profiles generated on the basis of Article 255 paragraph 3 CrimPC[^26] may be recorded in the information system.[^27]
+<sup>3bis</sup> Y-DNA profiles generated on the basis of Article 255 paragraph 3 CrimPC[^29] may be recorded in the information system.[^30]
 
 <sup>4</sup>
 
@@ -171,19 +171,19 @@ The DNA profiles of the following shall not be recorded in the information syste
 
 - a. identified victims (Art. 3 para. 1 let. b);
 - b. persons authorised to be at the scene of a crime whose biological material must be distinguished from those of perpetrators (Art. 3 para. 1 let. b);
-- c.[^28] persons who have been excluded from being the perpetrator in mass testing in accordance with Article 256 CrimPC or 73*t* MCPC[^29];
+- c.[^31] persons who have been excluded from being the perpetrator in mass testing in accordance with Article 256 CrimPC or 73*t* MCPC[^32];
 - d. suspects who have been excluded from being the perpetrator of the felony or misdemeanour in question;
 - e. persons who were involved in proceedings that have been abandoned.
 
 ###### Art. 12 Responsible federal authority
 
-<sup>1</sup> The Federal Office of Police (fedpol) is responsible for the information system in accordance with Article 10.[^30]
+<sup>1</sup> The Federal Office of Police (fedpol) is responsible for the information system in accordance with Article 10.[^33]
 
 <sup>2</sup> Authorised laboratories may be connected online with the information system. The Department decides on the connection.
 
 ###### Art. 13 International cooperation
 
-<sup>1</sup> In terms of its cooperation with Interpol in accordance with Articles 350 and 352 and with Europol in accordance 355*a* of the Swiss Criminal Code[^31] (SCC), fedpol may handle foreign requests for the verification of DNA profiles and submit Swiss requests.[^32]
+<sup>1</sup> In terms of its cooperation with Interpol in accordance with Articles 350 and 352 and with Europol in accordance 355*a* of the Swiss Criminal Code[^34] (SCC), fedpol may handle foreign requests for the verification of DNA profiles and submit Swiss requests.[^35]
 
 <sup>2</sup> The provision of international cooperation is conditional on the conditions for taking samples complying with this Act and on the comparability of the DNA profiles.
 
@@ -191,7 +191,7 @@ The DNA profiles of the following shall not be recorded in the information syste
 
 ###### Art. 14
 
-<sup>1</sup> The ordering authority shall provide fedpol[^33] with the known personal data, and with details of the location of the crime and where the forensic evidence was found (additional data).
+<sup>1</sup> The ordering authority shall provide fedpol[^36] with the known personal data, and with details of the location of the crime and where the forensic evidence was found (additional data).
 
 <sup>2</sup> fedpol shall process the additional data in an information system that is separate from the DNA profile information system.
 
@@ -205,13 +205,13 @@ The DNA profiles of the following shall not be recorded in the information syste
 
 <sup>2</sup> Any person has the right to ask fedpol whether a DNA profile is recorded in the information system under their name.
 
-<sup>3</sup> Articles 8 and 9 of the Federal Act of 19 June 1992[^34] on Data Protection govern the right to, and the refusal, restriction or deferral of information.
+<sup>3</sup> Articles 25 and 26 of the Data Protection Act of 25 September 2020[^37] on Data Protection govern the right to, and the refusal, restriction or deferral of information.[^38]
 
-###### Art. 16[^35] Deletion of the DNA profiles of persons
+###### Art. 16[^39] Deletion of the DNA profiles of persons
 
 <sup>1</sup>
 
-fedpol shall delete the DNA profiles of persons generated in accordance with Articles 255 and 257 CrimPC[^36] or 73*s* and 73*u* MCPC[^37]:
+fedpol shall delete the DNA profiles of persons generated in accordance with Articles 255 and 257 CrimPC[^40] or 73*s* and 73*u* MCPC[^41]:
 
 - a. as soon as the person concerned can be excluded as the perpetrator during the proceedings;
 - b. ten years after the death of the person concerned;
@@ -226,9 +226,9 @@ It shall delete a DNA profile that has been generated in accordance with Article
 - b. in the event of conviction and an unsuspended custodial sentence not exceeding three years, an alternative custodial sentence or an unsuspended monetary penalty being imposed: after 20 years;
 - c. in the event of conviction and a custodial sentence of more than three but no more than ten years being imposed: after 30 years;
 - d. in the event of conviction and a custodial sentence of more than ten years being imposed: after 40 years;
-- e. in the event of a protective measure under Articles 12–14 of the Juvenile Criminal Law Act of 20 June 2003[^38] (JCLA) being imposed or a reprimand being issued or conviction and a personal work order or a fine in accordance with Articles 22–24 JCLA being imposed: after 5 years;
+- e. in the event of a protective measure under Articles 12–14 of the Juvenile Criminal Law Act of 20 June 2003[^42] (JCLA) being imposed or a reprimand being issued or conviction and a personal work order or a fine in accordance with Articles 22–24 JCLA being imposed: after 5 years;
 - f. in the event of a custody order being imposed in accordance with Article 25 JCLA or a placement in accordance with Article 15 JCLA: after 10 years;
-- g. in the event of an order prohibiting the offender from carrying on an activity or a contact prohibition and exclusion order in accordance with Article 67 and 67*b* SCC<sup>[^39]</sup>, Articles 50 and 50*b* of the Military Criminal Code of 13 June 1927<sup>[^40]</sup> (MCC) or Article 16*a* JCLA being imposed as the only sanction: after 5 years;
+- g. in the event of an order prohibiting the offender from carrying on an activity or a contact prohibition and exclusion order in accordance with Article 67 and 67*b* SCC<sup>[^43]</sup>, Articles 50 and 50*b* of the Military Criminal Code of 13 June 1927<sup>[^44]</sup> (MCC) or Article 16*a* JCLA being imposed as the only sanction: after 5 years;
 - h. in the event of judicial expulsion in accordance with Article 66*a* or 66*a*<sup>bis</sup> SCC or Article 49*a* or 49*a*<sup>bis</sup> MCC being ordered: after 30 years; if lifelong expulsion is ordered: after the death of the person concerned.
 
 <sup>3</sup> The periods specified in paragraph 2 begin from the date on which the judgment becomes final.
@@ -241,19 +241,19 @@ It shall delete a DNA profile that has been generated in accordance with Article
 
 <sup>7</sup> In all other cases that are not covered by paragraphs 2–6, a DNA profile shall be deleted after ten years counting from the date on which the judgment becomes final.
 
-###### Art. 17 Extension of the retention period by the adjudicating authority[^41]
+###### Art. 17 Extension of the retention period by the adjudicating authority[^45]
 
-<sup>1</sup> In cases under Article 16 paragraph 2 letters a–f and h and paragraph 6, a DNA profile may with the consent of the competent adjudicating authority be retained for a maximum of ten years beyond the expiry of the deletion deadline if there is still reasonable suspicion that the person concerned has committed a felony or a misdemeanour that is not time-barred, or if there is concern about a repeat offence.[^42]
+<sup>1</sup> In cases under Article 16 paragraph 2 letters a–f and h and paragraph 6, a DNA profile may with the consent of the competent adjudicating authority be retained for a maximum of ten years beyond the expiry of the deletion deadline if there is still reasonable suspicion that the person concerned has committed a felony or a misdemeanour that is not time-barred, or if there is concern about a repeat offence.[^46]
 
 <sup>2</sup> Obtaining the authorisation of a foreign authority may be waived.
 
-###### Art. 17a[^43] Deletion of a Y-DNA profile
+###### Art. 17a[^47] Deletion of a Y-DNA profile
 
 If, in addition to a DNA profile generated from forensic evidence or a personal sample, a corresponding Y-DNA profile in accordance with Article 11 paragraph 3<sup>bis</sup> has been recorded in the information system, the Y-DNA profile shall be deleted at the same time as the DNA profile.
 
 ###### Art. 18 Deletion of DNA profiles generated from forensic evidence and samples taken from deceased persons
 
-fedpol shall delete DNA profiles generated from samples taken from deceased persons or from forensic evidence in accordance with Article 255 paragraph 1 letters c and d CrimPC[^44] or Article 73*s* paragraph 1 letters c and d MCPC[^45]:[^46]
+fedpol shall delete DNA profiles generated from samples taken from deceased persons or from forensic evidence in accordance with Article 255 paragraph 1 letters c and d CrimPC[^48] or Article 73*s* paragraph 1 letters c and d MCPC[^49]:[^50]
 
 - a. at the request of the ordering authority; the ordering authority shall request deletion as soon as the forensic evidence can be matched to a person who has been ruled out as the perpetrator;
 - b. automatically after 30 years, except for offences that are not subject to a statute of limitations.
@@ -264,12 +264,6 @@ DNA profiles that have been generated outside criminal proceedings in accordance
 
 # Section 7 Funding
 
-###### Art. 20a[^47] Evaluation
-
-<sup>1</sup> With the assistance of scientific experts and researchers, fedpol shall prepare a report on the expediency and efficacy of this Act that shall be submitted to the Federal council five years after the Amendment of 17 December 2021 comes into force.
-
-<sup>2</sup> No later than six years after Amendment of 17 December 2021 comes into force, the Federal Council shall submit a report to Parliament, in particular with regard to the implementation of Article 2*b*.
-
 ###### Art. 20
 
 <sup>1</sup> The Confederation shall fund the establishment and operation of the information system.
@@ -277,6 +271,12 @@ DNA profiles that have been generated outside criminal proceedings in accordance
 <sup>2</sup> The ordering authority shall fund the collection and transmission of samples, and analysis and evaluation.
 
 # Section 8 Final Provisions
+
+###### Art. 20a[^51] Evaluation
+
+<sup>1</sup> With the assistance of scientific experts and researchers, fedpol shall prepare a report on the expediency and efficacy of this Act that shall be submitted to the Federal council five years after the Amendment of 17 December 2021 comes into force.
+
+<sup>2</sup> No later than six years after Amendment of 17 December 2021 comes into force, the Federal Council shall submit a report to Parliament, in particular with regard to the implementation of Article 2*b*.
 
 ###### Art. 21 Implementation by the cantons
 
@@ -292,22 +292,22 @@ The Federal Council shall issue the implementing provisions, in which it shall r
 - d. the conditions and the procedure for approving the laboratories;
 - e. the notification of fedpol on procedure completion;
 - f. the registration of DNA profiles generated abroad;
-- g.[^48] familial DNA searches in accordance with Article 2*a*;
-- h.[^49] phenotyping in accordance with Article 2*b*.
+- g.[^52] familial DNA searches in accordance with Article 2*a*;
+- h.[^53] phenotyping in accordance with Article 2*b*.
 
 ###### Art. 23 Transitional provisions
 
-<sup>1</sup> This Act also applies to DNA profiles already recorded in the information system under the Ordinance of 31 May 2000[^50] on the DNA Profiles Information System (EDNA Ordinance).
+<sup>1</sup> This Act also applies to DNA profiles already recorded in the information system under the Ordinance of 31 May 2000[^54] on the DNA Profiles Information System (EDNA Ordinance).
 
 <sup>2</sup> The temporary approval of laboratories under Article 20 of the EDNA Ordinance remains valid for two years after this Act comes into force.
 
-<sup>3</sup> A sample may be taken and a DNA profile generated and recorded in the information system from persons who before this Act comes into force were sentenced to an unsuspended custodial sentence exceeding one year or to a custodial measure under Articles 59, 61 or 64 SCC[^51], provided that the custodial sentence or custodial measure remains in effect, but within a maximum of one year after this Act comes into force.
+<sup>3</sup> A sample may be taken and a DNA profile generated and recorded in the information system from persons who before this Act comes into force were sentenced to an unsuspended custodial sentence exceeding one year or to a custodial measure under Articles 59, 61 or 64 SCC[^55], provided that the custodial sentence or custodial measure remains in effect, but within a maximum of one year after this Act comes into force.
 
-###### Art. 23a[^52] Transitional provision to the Amendment of 17 December 2021
+###### Art. 23a[^56] Transitional provision to the Amendment of 17 December 2021
 
 <sup>1</sup> The rules on deletion in Articles 16 and 17 also apply to DNA profiles generated before the Amendment of 17 December 2021 comes into force and for which no judicial consent to deletion as required under the previous law had been obtained at that time.
 
-<sup>2</sup> The cantons and the federal authorities that have DNA profiles generated in accordance with Articles 255 and 257 CrimPC[^53] or 73*s* and 73*u* MCPC[^54] shall notify fedpol within five years after the Amendment of 17 December 2021 comes into force of the new deletion deadline in accordance with this Amendment for every DNA profile. In justified exceptional cases, the Department may grant an extension of this period.
+<sup>2</sup> The cantons and the federal authorities that have DNA profiles generated in accordance with Articles 255 and 257 CrimPC[^57] or 73*s* and 73*u* MCPC[^58] shall notify fedpol within five years after the Amendment of 17 December 2021 comes into force of the new deletion deadline in accordance with this Amendment for every DNA profile. In justified exceptional cases, the Department may grant an extension of this period.
 
 ###### Art. 24 Referendum and commencement
 
@@ -315,7 +315,7 @@ The Federal Council shall issue the implementing provisions, in which it shall r
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2005[^55]
+Commencement date: 1 January 2005[^59]
 
 [^1]: SR 101
 [^2]: BBl 2001 29
@@ -342,33 +342,37 @@ Commencement date: 1 January 2005[^55]
 [^23]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
 [^24]: Amended by Annex No II 1 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 (AS 2022 537; BBl 2017 5597).
 [^25]: Inserted by Annex No II 1 of the FA of 15 June 2018 on Human Genetic Testing, in force since 1 Dec. 2022 (AS 2022 537; BBl 2017 5597).
-[^26]: SR 312.0
-[^27]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^28]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^29]: SR 322.1
-[^30]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^31]: SR 311.0
-[^32]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^33]: Name in accordance with No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44). This change has been made throughout the text.
-[^34]: SR 235.1
+[^26]: Presently: art. 255 para. 1 lett. a CrimPC or art. 73s para. 1 lett. a MStP.
+[^27]: Presently: art. 257 CrimPC or art. 73u MStP.
+[^28]: Presently: art. 255 para. 1 lett. c and d CrimPC or art. 73s para. 1 lett. c and d MStP.
+[^29]: SR 312.0
+[^30]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^31]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^32]: SR 322.1
+[^33]: Amended by Annex 2 No 1 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^34]: SR 311.0
 [^35]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^36]: SR 312.0
-[^37]: SR 322.1
-[^38]: SR 311.1
-[^39]: SR 311.0
-[^40]: SR 321.0
-[^41]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^42]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^43]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^44]: SR 312.0
-[^45]: SR 322.1
+[^36]: Name in accordance with No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44). This change has been made throughout the text.
+[^37]: SR 235.1
+[^38]: Amended by Annex 1 No II 31 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^39]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^40]: SR 312.0
+[^41]: SR 322.1
+[^42]: SR 311.1
+[^43]: SR 311.0
+[^44]: SR 321.0
+[^45]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
 [^46]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
 [^47]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^48]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^49]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^50]: [AS 2000 1715, 2002 111 Art. 19 No 1]
-[^51]: SR 311.0
+[^48]: SR 312.0
+[^49]: SR 322.1
+[^50]: Amended by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^51]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
 [^52]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^53]: SR 312.0
-[^54]: SR 322.1
-[^55]: FCD of 3 Dec. 2004.
+[^53]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^54]: [AS 2000 1715, 2002 111 Art. 19 No 1]
+[^55]: SR 311.0
+[^56]: Inserted by No I of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^57]: SR 312.0
+[^58]: SR 322.1
+[^59]: FCD of 3 Dec. 2004.
