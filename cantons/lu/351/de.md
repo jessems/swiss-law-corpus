@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2023-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/4072/show_as_json"
+version: "2023-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/4125/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Luzerner Polizei \*
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.07.2023)
+vom 06.04.2004 (Stand 01.09.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -234,9 +234,9 @@ beschliesst:
   -  Ruswil: Ruswil, Buttisholz, Grosswangen
   -  Wolhusen: Wolhusen, Werthenstein
 - h. Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden:
-  -  Schüpfheim: Schüpfheim
-  -  Entlebuch: Entlebuch, Doppleschwand, Hasle, Romoos
-  -  Escholzmatt: Escholzmatt-Marbach
+  -  Schüpfheim: Schüpfheim, Entlebuch, Escholzmatt-Marbach, Doppleschwand, Hasle, Romoos
+  -  …
+  -  …
   -  Sörenberg: Flühli
 
 # 4 Dienstgrade
@@ -390,7 +390,10 @@ G 2004 293
 | § 9 Abs. 1, g., 3. | 20.08.2019 | 01.01.2020 | geändert | G 2019-036 |
 | § 9 Abs. 1, g., 4. | 25.04.2023 | 01.07.2023 | aufgehoben | G 2023-040 |
 | § 9 Abs. 1, g., 6. | 13.12.2005 | 01.01.2006 | geändert | G 2005 501 |
+| § 9 Abs. 1, h., 1. | 25.04.2023 | 01.09.2023 | geändert | G 2023-040 |
+| § 9 Abs. 1, h., 2. | 25.04.2023 | 01.09.2023 | aufgehoben | G 2023-040 |
 | § 9 Abs. 1, h., 3. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
+| § 9 Abs. 1, h., 3. | 25.04.2023 | 01.09.2023 | aufgehoben | G 2023-040 |
 | Titel 5 | 14.12.2010 | 01.01.2011 | eingefügt | G 2010 358 |
 | § 13 | 14.12.2010 | 01.01.2011 | eingefügt | G 2010 358 |
 | § 13a | 14.12.2010 | 01.01.2011 | eingefügt | G 2010 358 |
@@ -469,6 +472,9 @@ G 2004 293
 | 25.04.2023 | 01.07.2023 | § 8 Abs. 1, e. | geändert | G 2023-040 |
 | 25.04.2023 | 01.07.2023 | § 9 Abs. 1, g., 1. | geändert | G 2023-040 |
 | 25.04.2023 | 01.07.2023 | § 9 Abs. 1, g., 4. | aufgehoben | G 2023-040 |
+| 25.04.2023 | 01.09.2023 | § 9 Abs. 1, h., 1. | geändert | G 2023-040 |
+| 25.04.2023 | 01.09.2023 | § 9 Abs. 1, h., 2. | aufgehoben | G 2023-040 |
+| 25.04.2023 | 01.09.2023 | § 9 Abs. 1, h., 3. | aufgehoben | G 2023-040 |
 
 [^1]: SRL Nr. 350
 [^2]: SRL Nr. 51
