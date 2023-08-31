@@ -5,22 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1964/99_95_95"
 title: "Legge federale del 4 ottobre 1963 sugli impianti di trasporto in condotta di combustibili e carburanti liquidi o gassosi (Legge sugli impianti di trasporto in condotta, LITC)"
 short: "LITC"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20230701-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
 746.1
 
-Legge federale <br>sugli impianti di trasporto in condotta <br>di combustibili e carburanti liquidi o gassosi
+Legge federale<br>sugli impianti di trasporto in condotta <br>di combustibili e carburanti liquidi o gassosi
 
 (Legge sugli impianti di trasporto in condotta, LITC[^1])
 
-del 4 ottobre 1963 (Stato 1° luglio 2023)
+del 4 ottobre 1963 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 81 e 91 capoverso 2 della Costituzione federale[^2];[^3]<br>visto il messaggio del Consiglio federale del 28 settembre 1962[^4],
+visti gli articoli 81 e 91 capoverso 2 della Costituzione federale[^2];[^3]
+
+visto il messaggio del Consiglio federale del 28 settembre 1962[^4],
 
 decreta:
 
@@ -90,7 +92,7 @@ Un’impresa estera deve avere un’amministrazione e una direzione dell’eserc
 
 ###### Art. 10[^18]
 
-All’impresa che domanda un’approvazione dei piani spetta il diritto di espropriazione.
+All’impresa che domanda un’approvazione dei piani spetta il diritto di espropriazione.<br>
 
 ## 4. Diritto all’incrocio delle vie di comunicazione<sup>[^19]</sup>
 
@@ -234,7 +236,7 @@ La procedura semplificata di approvazione dei piani è applicata a:
 
 ###### Art. 25
 
-La costruzione non può essere incominciata prima dell’approvazione definitiva dei piani.
+La costruzione non può essere incominciata prima dell’approvazione definitiva dei piani.<br>
 
 ### 5. Procedura di conciliazione e di stima; immissione in possesso anticipata[^47]
 
@@ -254,7 +256,7 @@ La costruzione non può essere incominciata prima dell’approvazione definitiva
 
 <sup>2</sup> Ove i lavori di costruzione tocchino opere pubbliche, come vie di comunicazione, altre condotte e simili impianti, l’impresa deve vegliare affinché siano mantenute all’uso in conformità del pubblico interesse.
 
-<sup>3</sup> Durante la costruzione, dev’essere assicurata l’utilizzazione economica della proprietà fondiaria.
+<sup>3</sup> Durante la costruzione, dev’essere assicurata l’utilizzazione economica della proprietà fondiaria.<br>
 
 ### 7. Progetti di costruzione di terzi
 
@@ -498,7 +500,7 @@ Le disposizioni speciali della legge federale del 22 marzo 1974[^74] sul diritto
 
 <sup>1</sup> Le autorità incaricate dell’esecuzione trattano i dati personali necessari all’applicazione della presente legge, compresi i dati relativi ai procedimenti amministrativi e penali e alle sanzioni secondo gli articoli 44 e seguenti.
 
-<sup>2</sup> Possono conservare tali dati in forma elettronica e, se necessario per l’esecuzione unitaria della presente legge, scambiarseli.
+<sup>2</sup> Possono scambiarsi tali dati se necessario per l’esecuzione unitaria della presente legge.[^82]
 
 # VI. Disposizioni transitorie e finali
 
@@ -534,7 +536,7 @@ Le disposizioni speciali della legge federale del 22 marzo 1974[^74] sul diritto
 
 ## 2. Disposizioni transitorie relative alla modifica del 18 giugno 1999
 
-###### Art. 51[^82]
+###### Art. 51[^83]
 
 <sup>1</sup> Le concessioni esistenti al momento dell’entrata in vigore della presente modifica non sono rinnovate alla loro scadenza. Gli impianti possono essere tenuti in esercizio.
 
@@ -554,16 +556,16 @@ Le disposizioni speciali della legge federale del 22 marzo 1974[^74] sul diritto
 
 <sup>2</sup>
 
-Esso emana le necessarie prescrizioni d’applicazione, che indicano segnatamente:[^83]
+Esso emana le necessarie prescrizioni d’applicazione, che indicano segnatamente:[^84]
 
 - 1. gli uffici federali incaricati dell’esecuzione, i loro compiti e la loro collaborazione con gli altri uffici interessati;
 - 2. i requisiti che gli impianti devono avere a tutela delle persone, delle cose e dei diritti importanti;
-- 3.[^84] la procedura di approvazione dei piani;
-- 4.[^85] le tasse per l’attività dell’Ufficio federale.
+- 3.[^85] la procedura di approvazione dei piani;
+- 4.[^86] le tasse per l’attività dell’Ufficio federale.
 
 <sup>3</sup> I Cantoni regolano, in quanto occorra, le competenze per i compiti loro assegnati e la procedura applicabile.
 
-Data dell’entrata in vigore: 1° marzo 1964[^86]
+Data dell’entrata in vigore: 1° marzo 1964[^87]
 
 [^1]: Abbreviazione introdotta dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
 [^2]: RS 101
@@ -578,58 +580,58 @@ Data dell’entrata in vigore: 1° marzo 1964[^86]
 [^11]: Introdotto dall’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
 [^12]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
 [^13]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^14]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^15]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^16]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^14]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^15]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^16]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
 [^17]: Abrogati dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^18]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^19]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^20]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^18]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^19]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^20]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
 [^21]: Abrogato dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
-[^22]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^23]: Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il presente testo.
-[^24]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^25]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^22]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^23]: Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il presente testo.
+[^24]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^25]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
 [^26]: Abrogati dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^27]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^28]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^29]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^30]: Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il presente testo.
-[^31]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^32]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^33]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^27]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^28]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^29]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^30]: Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il presente testo.
+[^31]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^32]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^33]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
 [^34]: Abrogato dall’all. n. 15 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
 [^35]: Abrogato dall’all. n. 15 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^36]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^36]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
 [^37]: RS 172.021
 [^38]: Nuovo testo giusta l’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
 [^39]: RS 711
 [^40]: Nuovo testo giusta l’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^41]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^41]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
 [^42]: RS 172.010
-[^43]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^44]: Abrogato dall’all. n. 78 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 FF 2001 3764).
-[^45]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^46]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^43]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^44]: Abrogato dall’all. n. 78 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197, 1069; FF 2001 FF 2001 3764).
+[^45]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^46]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
 [^47]: Nuovo testo giusta l’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^48]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^48]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
 [^49]: RS 711
 [^50]: Nuovo testo giusta l’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
 [^51]: Abrogato dall’all. n. 15 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^52]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^53]: Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il presente testo.
-[^54]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^55]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^52]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^53]: Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il presente testo.
+[^54]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071. 3124; FF 1998 2029).
+[^55]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071. 3124; FF 1998 2029).
 [^56]: RS 711
 [^57]: Nuovo testo giusta l’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^58]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^59]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^60]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^61]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^62]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^58]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^59]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^60]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^61]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^62]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
 [^63]: RS 220
 [^64]: RS 220
-[^65]: Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il presente testo.
+[^65]: Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il presente testo.
 [^66]: RS 221.229.1
 [^67]: Nuovo testo giusta l’all. n. 13 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^68]: RS 220
@@ -645,9 +647,10 @@ Data dell’entrata in vigore: 1° marzo 1964[^86]
 [^78]: Introdotto dall’all. n. 14 al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 [^79]: RS 313.0
 [^80]: Abrogato dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^81]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^82]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^83]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^84]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^85]: 75 Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^86]: DCF del 25 feb. 1964.
+[^81]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^82]: Nuovo testo giusta l’all. 1 n. II 64 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^83]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^84]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071, 3124; FF 1998 2029).
+[^85]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^86]: 75 Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^87]: DCF del 25 feb. 1964.

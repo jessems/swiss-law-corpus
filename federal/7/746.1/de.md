@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1964/99_95_95"
 title: "Bundesgesetz vom 4. Oktober 1963 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz, RLG)"
 short: "RLG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20230701-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
 746.1
 
-Bundesgesetz<br>über Rohrleitungsanlagen zur Beförderung <br>flüssiger oder gasförmiger Brenn- oder Treibstoffe
+Bundesgesetz<br>über Rohrleitungsanlagen zur Beförderung<br>flüssiger oder gasförmiger Brenn- oder Treibstoffe
 
 (Rohrleitungsgesetz, RLG<sup>[^1]</sup>)
 
-vom 4. Oktober 1963 (Stand am 1. Juli 2023)
+vom 4. Oktober 1963 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -353,7 +353,9 @@ Art und Umfang des Schadenersatzes, die Zusprechung einer Genugtuungssumme, die 
 
 <sup>1</sup> Die Unternehmung hat bei einer zum Geschäftsbetrieb in der Schweiz zugelassenen Versicherungsunternehmung eine Versicherung zur Deckung der versicherbaren Risiken seiner Haftpflicht gemäss den Artikeln 33 und 34 abzuschliessen.
 
-<sup>2</sup> Die Versicherung muss die Ersatzrechte der Geschädigten für jedes Schadenereignis decken bis zum Betrage von mindestens
+<sup>2</sup>
+
+Die Versicherung muss die Ersatzrechte der Geschädigten für jedes Schadenereignis decken bis zum Betrage von mindestens:
 
 - a. 10 Millionen Franken bei Rohrleitungsanlagen für flüssige Brenn- oder Treibstoffe;
 - b. 5 Millionen Franken bei Rohrleitungsanlagen für gasförmige Brenn- oder Treibstoffe.
@@ -496,7 +498,7 @@ Die besonderen Bestimmungen des Bundesgesetzes vom 22. März 1974[^73] über das
 
 <sup>1</sup> Die mit dem Vollzug betrauten Stellen bearbeiten die für die Anwendung dieses Gesetzes erforderlichen Personendaten einschliesslich der Daten über administrative und strafrechtliche Verfolgung und Sanktionen nach den Artikeln 44 ff.
 
-<sup>2</sup> Sie können die Daten elektronisch aufbewahren und, soweit dies für den einheitlichen Vollzug dieses Gesetzes erforderlich ist, untereinander austauschen.
+<sup>2</sup> Sie können die Daten untereinander austauschen, soweit dies für den einheitlichen Vollzug dieses Gesetzes erforderlich ist.[^81]
 
 # VI. Übergangs- und Schlussbestimmungen
 
@@ -532,7 +534,7 @@ Die besonderen Bestimmungen des Bundesgesetzes vom 22. März 1974[^73] über das
 
 ## 2. Übergangsbestimmungen <br>zur Änderung <br>vom 18. Juni 1999
 
-###### Art. 51[^81]
+###### Art. 51[^82]
 
 <sup>1</sup> Konzessionen, die im Zeitpunkt des Inkrafttretens dieser Änderung bestehen, werden nach Ablauf der Konzessionsdauer nicht erneuert. Die Anlagen können weiterbetrieben werden.
 
@@ -552,16 +554,16 @@ Die besonderen Bestimmungen des Bundesgesetzes vom 22. März 1974[^73] über das
 
 <sup>2</sup>
 
-Er erlässt die erforderlichen Ausführungsvorschriften, namentlich über:[^82]
+Er erlässt die erforderlichen Ausführungsvorschriften, namentlich über:[^83]
 
 - 1. die mit dem Vollzug betrauten Amtsstellen des Bundes, ihre Aufgaben sowie ihre Zusammenarbeit mit andern beteiligten Amtsstellen;
 - 2. die Anforderungen, denen die Rohrleitungsanlagen zum Schutze von Personen, Sachen und wichtigen Rechtsgütern zu entsprechen haben;
-- 3.[^83] das Plangenehmigungsverfahren;
-- 4.[^84] die Gebühren für die Tätigkeit des Bundesamtes.
+- 3.[^84] das Plangenehmigungsverfahren;
+- 4.[^85] die Gebühren für die Tätigkeit des Bundesamtes.
 
 <sup>3</sup> Die Kantone regeln soweit nötig die Zuständigkeiten zur Erfüllung der ihnen zugewiesenen Aufgaben und das dabei anwendbare Verfahren.
 
-Datum des Inkrafttretens: 1. März 1964[^85]
+Datum des Inkrafttretens: 1. März 1964[^86]
 
 [^1]: Abkürzung eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
 [^2]: SR 101
@@ -643,8 +645,9 @@ Datum des Inkrafttretens: 1. März 1964[^85]
 [^78]: SR 313.0
 [^79]: Aufgehoben durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
 [^80]: Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^81]: Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^81]: Fassung gemäss Anhang 1 Ziff. II 64 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^82]: Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
 [^83]: Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
 [^84]: Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^85]: BRB vom 25. Febr. 1964
+[^85]: Fassung gemäss Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^86]: BRB vom 25. Febr. 1964
