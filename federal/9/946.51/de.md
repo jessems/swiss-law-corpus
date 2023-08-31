@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725"
 title: "Bundesgesetz vom 6. Oktober 1995 über die technischen Handelshemmnisse (THG)"
 short: "THG"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20170501/de/xml/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20170501-de-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über die technischen Handelshemmnisse
 
 (THG)
 
-vom 6. Oktober 1995 (Stand am 1. Mai 2017)
+vom 6. Oktober 1995 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten <br>sowie auf die Artikel 31<sup>bis</sup> Absätze 1 und 2 und 64<sup>bis</sup> der Bundesverfassung[^1], <br>in Anwendung des Abkommens vom 21. Juni 2001[^2] zur Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) und seines Anhanges H, <br>in Anwendung des Abkommens vom 22. Juli 1972<sup>[^3]</sup> zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft, <br>in Anwendung des WTO-Übereinkommens vom 15. April 1994<sup>[^4]</sup> <br>über technische Handelshemmnisse, <br>nach Einsicht in die Botschaft des Bundesrates vom 15. Februar 1995[^5],[^6]
+gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten <br>sowie auf die Artikel 31<sup>bis</sup> Absätze 1 und 2 und 64<sup>bis</sup> der Bundesverfassung[^1], <br>in Anwendung des Abkommens vom 21. Juni 2001[^2] zur Änderung des <br>Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen <br>Freihandelsassoziation (EFTA) und seines Anhanges H, <br>in Anwendung des Abkommens vom 22. Juli 1972<sup>[^3]</sup> zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft, <br>in Anwendung des WTO-Übereinkommens vom 15. April 1994<sup>[^4]</sup> über technische Handelshemmnisse, <br>nach Einsicht in die Botschaft des Bundesrates vom 15. Februar 1995[^5],[^6]
 
 beschliesst:
 
@@ -124,7 +124,7 @@ Technische Vorschriften über Produkteanforderungen sind nach folgenden Grundsä
 
 <sup>6</sup> Eine Zulassungspflicht für ein Produkt darf nur vorgesehen werden, wenn dies für die Wahrung überwiegender öffentlicher Interessen nach Absatz 4 unerlässlich ist.[^16]
 
-###### Art. 4a[^17] Ausgestaltung der technischen Vorschriften über die Produktinformation
+###### Art. 4a[^17] Ausgestaltung der technischen Vorschriften<br>über die Produktinformation
 
 <sup>1</sup>
 
@@ -143,7 +143,7 @@ Für folgende importierte Produkte kann vorgesehen werden, dass eine verantwortl
 - b. anmeldepflichtige Stoffe oder meldepflichtige Stoffe und Zubereitungen nach der Chemikaliengesetzgebung;
 - c. Produkte, die einer besonderen Verbrauchssteuer unterliegen.
 
-###### Art. 5 Ausgestaltung der technischen Vorschriften über die Verfahren zum Inverkehrbringen von Produkten[^18]
+###### Art. 5 Ausgestaltung der technischen Vorschriften über die Verfahren <br>zum Inverkehrbringen von Produkten[^18]
 
 <sup>1</sup>
 
@@ -156,7 +156,7 @@ Soweit Artikel 4 nicht etwas Abweichendes erfordert, werden in der Regel:
 
 <sup>3</sup> Für Produkte, die einer Zulassungspflicht unterliegen und im Ausland nach gleichwertigen Vorschriften zugelassen sind, sind Vereinfachungen, namentlich in Bezug auf die Begutachtung, und ermässigte Gebühren vorzusehen.[^19]
 
-###### Art. 5a[^20] Ausgestaltung der technischen Vorschriften über Einbau, Inbetriebnahme und Verwendung
+###### Art. 5a[^20] Ausgestaltung der technischen Vorschriften über Einbau,<br>Inbetriebnahme und Verwendung
 
 Technische Vorschriften über Einbau, Inbetriebnahme und Verwendung eines Produkts dürfen keine Anforderungen enthalten, die im Widerspruch zu den Anforderungen für das Inverkehrbringen des Produkts stehen oder dessen bauliche Änderung erfordern.
 
@@ -169,7 +169,7 @@ Im Rahmen von internationalen Abkommen werden:
 
 # 3. Kapitel: Kompetenzen und Aufgaben des Bundesrates
 
-## 1. Abschnitt: Prüfung, Konformitätsbewertung, Anmeldung, Zulassung, Konformitätszeichen
+## 1. Abschnitt: Prüfung, Konformitätsbewertung, Anmeldung, Zulassung, <br>Konformitätszeichen
 
 ###### Art. 7 Verfahren
 
@@ -287,7 +287,7 @@ Absatz 1 gilt nicht für:
 
 <sup>3</sup> Behindert die EG oder ein EG- oder EWR-Mitgliedstaat das Inverkehrbringen schweizerischer Produkte, die den technischen Vorschriften des Bestimmungslandes entsprechen, so kann der Bundesrat verordnen, dass Absatz 1 auf alle oder bestimmte Produkte dieses Handelspartners nicht anwendbar ist.
 
-###### Art. 16b Massnahmen zur Verhinderung einer Diskriminierung inländischer Hersteller
+###### Art. 16b Massnahmen zur Verhinderung einer Diskriminierung <br>inländischer Hersteller
 
 Hersteller in der Schweiz, die nur für den inländischen Markt produzieren, können ihre Produkte nach den technischen Vorschriften gemäss Artikel 16*a* Absatz 1 Buchstabe a in Verkehr bringen.
 
@@ -404,7 +404,7 @@ Sie können insbesondere:
 
 Die Inverkehrbringer und allfällige weitere betroffene Personen sind beim Vollzug, soweit notwendig, zur Mitwirkung verpflichtet. Sie haben insbesondere unentgeltlich den Vollzugsorganen alle erforderlichen Auskünfte zu erteilen sowie die erforderlichen Nachweise und Unterlagen herauszugeben.
 
-###### Art. 20 Marktüberwachung von nach ausländischen technischen Vorschriften hergestellten Produkten
+###### Art. 20 Marktüberwachung von nach ausländischen technischen <br>Vorschriften hergestellten Produkten
 
 <sup>1</sup>
 
@@ -433,7 +433,7 @@ Für die Marktüberwachung eines Produkts, das nach Artikel 16*a* Absatz 1 in Ve
 
 ###### Art. 20b Datenschutz
 
-<sup>1</sup> Die Vollzugsorgane sind berechtigt, Personendaten einschliesslich Daten über administrative und strafrechtliche Verfolgungen und Sanktionen zu bearbeiten. Dabei gelten die Bestimmungen über die Beschaffung von Personendaten nach Artikel 18 des Bundesgesetzes vom 19. Juni 1992[^41] über den Datenschutz.
+<sup>1</sup> Die Vollzugsorgane sind berechtigt, Personendaten, einschliesslich Daten über administrative und strafrechtliche Verfolgungen und Sanktionen, zu bearbeiten.[^41]
 
 <sup>2</sup> Die Vollzugsorgane können die Daten elektronisch aufbewahren und, soweit für den einheitlichen Vollzug dieses Gesetzes erforderlich, untereinander austauschen.
 
@@ -587,7 +587,7 @@ Anhang
 [^38]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
 [^39]: SR 172.021
 [^40]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG; SR 171.10).
-[^41]: SR 235.1
+[^41]: Fassung gemäss Anhang 1 Ziff. II 93 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^42]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
 [^43]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
 [^44]: Fassung gemäss Ziff. I des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725"
 title: "Legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio (LOTC)"
 short: "LOTC"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20170501/it/xml/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20170501-it-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1725_1725_1725/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1996-1725_1725_1725-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sugli ostacoli tecnici al commercio
 
 (LOTC)
 
-del 6 ottobre 1995 (Stato 1° maggio 2017)
+del 6 ottobre 1995 (Stato 1° settembre 2023)
 
-Ingresso
+l’Assemblea federale della Confederazione Svizzera,
 
-vista la competenza della Confederazione in materia di affari esteri <br>e visti gli articoli 31<sup>bis</sup> capoversi 1 e 2 e 64<sup>bis</sup> della Costituzione federale[^1];<br>in applicazione dell’Accordo del 21 giugno 2001[^2] di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS) e del suo allegato H;<br>in applicazione dell’Accordo del 22 luglio 1972[^3] tra la Confederazione Svizzera <br>e la Comunità economica europea;<br>in applicazione dell’Accordo OMC del 15 aprile 1994[^4] <br>sugli ostacoli tecnici agli scambi;<br>visto il messaggio del Consiglio federale del 15 febbraio 1995[^5],[^6]
+vista la competenza della Confederazione in materia di affari esteri e visti gli<br>articoli 31<sup>bis</sup> capoversi 1 e 2 e 64<sup>bis</sup> della Costituzione federale[^1];<br>in applicazione dell’Accordo del 21 giugno 2001[^2] di emendamento della<br>Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (AELS) e del suo allegato H;<br>in applicazione dell’Accordo del 22 luglio 1972[^3] tra la Confederazione Svizzera e la Comunità economica europea;<br>in applicazione dell’Accordo OMC del 15 aprile 1994[^4] sugli ostacoli tecnici agli scambi;<br>visto il messaggio del Consiglio federale del 15 febbraio 1995[^5],[^6]
 
 decreta:
 
@@ -143,7 +143,7 @@ Per i seguenti prodotti importati può essere richiesta l’indicazione di una p
 - b. sostanze soggette all’obbligo di notifica o sostanze e preparati soggetti all’obbligo di annuncio secondo la legislazione in materia di prodotti chimici;
 - c. prodotti soggetti a un’imposta speciale di consumo.
 
-###### Art. 5 Elaborazione delle prescrizioni tecniche sulle procedure per l’immissione in commercio[^16]
+###### Art. 5 Elaborazione delle prescrizioni tecniche sulle procedure<br>per l’immissione in commercio[^16]
 
 <sup>1</sup>
 
@@ -156,7 +156,7 @@ Per quanto l’articolo 4 non esiga una deroga, di regola:
 
 <sup>3</sup> Per i prodotti soggetti a omologazione già omologati all’estero secondo prescrizioni equivalenti, vanno previste semplificazioni, segnatamente per quanto riguarda la perizia, e applicati emolumenti ridotti.[^17]
 
-###### Art. 5a[^18] Elaborazione delle prescrizioni tecniche sull’istallazione, la messa in servizio e l’impiego
+###### Art. 5a[^18] Elaborazione delle prescrizioni tecniche sull’istallazione,<br>la messa in servizio e l’impiego
 
 Le prescrizioni tecniche sull’istallazione, la messa in servizio e l’impiego di un prodotto non possono prevedere esigenze in contrasto con le esigenze per l’immissione in commercio del prodotto o che richiedano una modifica strutturale dello stesso.
 
@@ -169,7 +169,7 @@ Nell’ambito di accordi internazionali sono trasmessi:
 
 # Capitolo 3: Competenze e compiti del Consiglio federale
 
-## Sezione 1: Esame, valutazione della conformità, registrazione, omologazione, marchio di conformità
+## Sezione 1: Esame, valutazione della conformità, registrazione, omologazione,<br>marchio di conformità
 
 ###### Art. 7 Procedure
 
@@ -260,9 +260,9 @@ Con l’intento di impedire la formazione di ostacoli tecnici al commercio, di r
 
 <sup>1</sup> Gli organismi incaricati di compiti d’esecuzione in virtù della presente legge o di altre disposizioni nel settore delle prescrizioni tecniche possono riscuotere emolumenti.
 
-<sup>2</sup> …[^27]
+<sup>2</sup> ...[^27]
 
-# Capitolo 3a:[^28] Immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere
+# Capitolo 3a:[^28] Immissione in commercio di prodotti fabbricati conformemente<br>a prescrizioni tecniche estere
 
 ## Sezione 1: Disposizioni generali
 
@@ -404,7 +404,7 @@ In particolare, gli organi di esecuzione possono:
 
 Se necessario, chi immette un prodotto in commercio e le eventuali altre persone interessate sono tenuti a collaborare all’esecuzione. Devono in particolare fornire gratuitamente agli organi di esecuzione tutte le informazioni necessarie e consegnare le prove e la documentazione necessarie.
 
-###### Art. 20 Sorveglianza dei prodotti fabbricati conformemente a prescrizioni tecniche estere
+###### Art. 20 Sorveglianza dei prodotti fabbricati conformemente a prescrizioni<br>tecniche estere
 
 <sup>1</sup>
 
@@ -433,7 +433,7 @@ Ai fini della sorveglianza di un prodotto immesso in commercio in virtù dell’
 
 ###### Art. 20b Protezione dei dati
 
-<sup>1</sup> Gli organi di esecuzione sono autorizzati a trattare dati personali, compresi quelli concernenti procedimenti e sanzioni amministrativi o penali. A tal fine si applicano le disposizioni concernenti la raccolta di dati personali di cui all’articolo 18 della legge federale del 19 giugno 1992[^38] sulla protezione dei dati.
+<sup>1</sup> Gli organi di esecuzione sono autorizzati a trattare dati personali, compresi quelli concernenti procedimenti e sanzioni amministrativi o penali.[^38]
 
 <sup>2</sup> Gli organi di esecuzione possono conservare tali dati in forma elettronica e, per quanto necessario per un’esecuzione uniforme della presente legge, scambiarseli.
 
@@ -496,7 +496,7 @@ Può trasmettere alle autorità estere oppure alle istituzioni estere o internaz
 
 Gli articoli 23–26 e 28 sono parimenti applicabili ai documenti esteri.
 
-###### Art. 28 Rilascio illegittimo di dichiarazioni di conformità, apposizione e uso non autorizzato di marchi di conformità
+###### Art. 28 Rilascio illegittimo di dichiarazioni di conformità, apposizione <br>e uso non autorizzato di marchi di conformità
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque a scopo d’inganno, nelle relazioni giuridiche:[^47]
 
@@ -552,7 +552,7 @@ Le leggi fedeali qui appresso sono modificate come segue:
 [^1]: [CS 1 3]. A queste disp. corrispondono ora gli articoli 54, 95 e 101 della Cost. federale del 18 apr. 1999 (RS 101).
 [^2]: RS 0.632.31
 [^3]: RS 0.632.401
-[^4]: RS 0.632.20 All. 1A.6
+[^4]: RS 0.632.20, All. 1A.6
 [^5]: FF 1995 II 393
 [^6]: Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° giu. 2002 (RU 2002 883; FF 2001 4435).
 [^7]: Introdotta dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
@@ -567,26 +567,26 @@ Le leggi fedeali qui appresso sono modificate come segue:
 [^16]: Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^17]: Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^18]: Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^19]: Nuovo testo giusta il n. I del 14 dic. 2001, in vigore dal 1° giu. 2002 (RU 2002 883; FF 2001 4435).
+[^19]: Nuovo testo giusta il n. I del 14 dic. 2001, in vigore dal 1° giugno 2002 (RU 2002 883; FF 2001 4435).
 [^20]: Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^21]: Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^22]: Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^23]: Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^24]: Nuovo testo giusta il n. I del 14 dic. 2001, in vigore dal 1° giu. 2002 (RU 2002 883; FF 2001 4435).
+[^24]: Nuovo testo giusta il n. I del 14 dicembre 2001, in vigore dal 1° giugno 2002 (RU 2002 883; FF 2001 4435).
 [^25]: Introdotto dal n. I del 14 dic. 2001, in vigore dal 1° giu. 2002 (RU 2002 883; FF 2001 4435).
 [^26]: Nuovo testo giusta il n. I del 14 dic. 2001, in vigore dal 1° giu. 2002 (RU 2002 883; FF 2001 4435).
 [^27]: Abrogato dal n. I della LF del 12 giu. 2009, con effetto dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^28]: Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^29]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
 [^30]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^31]: Nuovo testo giusta il n. II 10 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
+[^31]: Nuovo testo giusta l’all. n. II 10 della L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
 [^32]: RS 817.0
 [^33]: Introdotta dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^34]: Introdotto dal n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^35]: Oggi: «Segreteria di Stato dell’economia (SECO)» (art. 5 dell’O del 14 giu. 1999 sull’organizzazione del Dipartimento federale dell’economia, della formazione e della ricerca; RS 172.216.1, RU 2000 187 art. 16).
 [^36]: Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^37]: RS 172.021
-[^38]: RS 235.1
+[^38]: Nuovo testo giusta l’all. 1 n. II 93 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^39]: Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^40]: Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
 [^41]: Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
@@ -601,5 +601,5 @@ Le leggi fedeali qui appresso sono modificate come segue:
 [^50]: RS 311.0
 [^51]: Nuovo testo giusta l’art. 333 del Codice penale, nel testo della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1787).
 [^52]: Nuovo testo giusta il n. I della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^53]: DCF del 17 giu. 1996
+[^53]: DCF del 17 giu. 1996.
 [^54]: Le mod. possono essere consultate alla RU 1996 1725.
