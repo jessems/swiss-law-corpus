@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Loi fédérale du 18 mars 2011 sur les professions relevant du domaine de la psychologie (Loi sur les professions de la psychologie, LPsy)"
 short: "LPsy"
 lang: "fr"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20200201/fr/xml/fedlex-data-admin-ch-eli-cc-2012-268-20200201-fr-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-268-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les professions relevant du domaine de la psychologie<sup>
 
 (Loi sur les professions de la psychologie, LPsy)
 
-du 18 mars 2011 (État le 1<sup>er</sup> février 2020)
+du 18 mars 2011 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -44,7 +44,7 @@ La présente loi vise les buts suivants:
 - c. les conditions d’obtention d’un titre postgrade fédéral;
 - d. l’accréditation périodique des filières de formation postgrade;
 - e. la reconnaissance de diplômes et de titres postgrades étrangers;
-- f. les exigences liées à l’exercice de la profession de psychothérapeute …[^5], sous sa propre responsabilité professionnelle;
+- f. les exigences liées à l’exercice de la profession de psychothérapeute ...[^5], sous sa propre responsabilité professionnelle;
 - g. les conditions d’utilisation des dénominations professionnelles protégées et des titres postgrades fédéraux.
 
 <sup>3</sup> La formation postgrade en psychothérapie et l’exercice de la profession dans ce domaine sont régis, pour les titulaires d’un diplôme fédéral en médecine humaine, par la loi du 23 juin 2006 sur les professions médicales[^6].
@@ -249,7 +249,7 @@ L’accréditation des filières de formation postgrade est financée par des é
 
 <sup>1</sup> Pour exercer sa profession sous sa propre responsabilité professionnelle, le psychothérapeute doit avoir obtenu une autorisation du canton sur le territoire duquel il exerce.
 
-<sup>2</sup> …[^9]
+<sup>2</sup> ...[^9]
 
 ###### Art. 23[^10] Obligation de s’annoncer
 
@@ -410,7 +410,7 @@ Les buts du registre sont les suivants:
 
 ###### Art. 40 Contenu
 
-<sup>1</sup> Le registre contient les données nécessaires à la poursuite des buts fixés. Les données sensibles au sens de l’art. 3, let. c, de la loi fédérale du 19 juin 1992 sur la protection des données[^18] en font partie.
+<sup>1</sup> Le registre contient les données nécessaires à la poursuite des buts fixés. Les données sensibles au sens de l’art. 5, let. c, de la loi fédérale du 25 septembre 2020 sur la protection des données[^18] en font partie.[^19]
 
 <sup>2</sup> Le Conseil fédéral édicte des dispositions sur les données personnelles contenues dans le registre et sur les modalités de leur traitement.
 
@@ -420,7 +420,7 @@ Les buts du registre sont les suivants:
 
 <sup>2</sup> Les organisations responsables d’une filière de formation postgrade annoncent tout octroi d’un titre postgrade fédéral.
 
-###### Art. 42[^19] Communication de données
+###### Art. 42[^20] Communication de données
 
 <sup>1</sup> Les données concernant les mesures disciplinaires ainsi que les raisons du refus de l’autorisation ou de son retrait en vertu de l’art. 26 ne peuvent être consultées que par les autorités chargées d’octroyer les autorisations de pratiquer et par les autorités de surveillance.
 
@@ -438,7 +438,7 @@ Les buts du registre sont les suivants:
 
 <sup>3</sup> L’inscription dans le registre d’une interdiction temporaire de pratiquer est complétée, dix ans après la levée de la mesure disciplinaire en question, par la mention «radié».
 
-<sup>4</sup> Toutes les inscriptions relatives à une personne sont éliminées du registre dès qu’une autorité annonce son décès. Les données peuvent être ensuite utilisées à des fins statistiques sous une forme anonymisée.[^20]
+<sup>4</sup> Toutes les inscriptions relatives à une personne sont éliminées du registre dès qu’une autorité annonce son décès. Les données peuvent être ensuite utilisées à des fins statistiques sous une forme anonymisée.[^21]
 
 # Chapitre 7 Voies de droit et dispositions pénales
 
@@ -446,7 +446,7 @@ Les buts du registre sont les suivants:
 
 <sup>1</sup>
 
-Pour autant qu’elles ne soient pas des autorités cantonales, les organisations responsables des filières de formation postgrade accréditées, se conformant à la loi fédérale du 20 décembre 1968 sur la procédure administrative[^21], prennent des décisions portant sur les points suivants:
+Pour autant qu’elles ne soient pas des autorités cantonales, les organisations responsables des filières de formation postgrade accréditées, se conformant à la loi fédérale du 20 décembre 1968 sur la procédure administrative[^22], prennent des décisions portant sur les points suivants:
 
 - a. la validation d’acquis et de périodes de formation postgrade;
 - b. l’admission à des filières de formation postgrade accréditées;
@@ -481,7 +481,7 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^22]
+…[^23]
 
 ###### Art. 49 Dispositions transitoires
 
@@ -491,9 +491,9 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 
 <sup>3</sup> Les autorisations d’exercer la psychothérapie à titre indépendant ou sous sa propre responsabilité professionnelle qui ont été octroyées en conformité avec le droit cantonal avant l’entrée en vigueur de la présente loi conservent leur validité dans le canton en question.
 
-<sup>4</sup> Les personnes qui, avant l’entrée en vigueur de la présente loi, n’avaient pas besoin d’une autorisation en vertu du droit cantonal pour exercer la psychothérapie sous leur propre responsabilité professionnelle doivent être titulaires d’une autorisation valable au plus tard cinq ans après l’entrée en vigueur de la présente loi.[^23]
+<sup>4</sup> Les personnes qui, avant l’entrée en vigueur de la présente loi, n’avaient pas besoin d’une autorisation en vertu du droit cantonal pour exercer la psychothérapie sous leur propre responsabilité professionnelle doivent être titulaires d’une autorisation valable au plus tard cinq ans après l’entrée en vigueur de la présente loi.[^24]
 
-###### Art. 49a[^24] Dispositions transitoires relatives à la modification du 30 septembre 2016
+###### Art. 49a[^25] Dispositions transitoires relatives à la modification du 30 septembre 2016
 
 <sup>1</sup> Les autorisations d’exercer la psychothérapie sous sa propre responsabilité professionnelle dans un service public cantonal ou communal qui ont été octroyées en conformité avec le droit cantonal avant l’entrée en vigueur de la présente modification conservent leur validité dans le canton en question.
 
@@ -505,7 +505,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:[^25] 1<sup>er</sup> avril 2013<br>Art. 36 et 37: 1<sup>er</sup> mai 2012.<br>Art. 38 à 43:[^26] 1<sup>er</sup> août 2016.
+Date de l’entrée en vigueur:[^26] 1<sup>er</sup> avril 2013<br>Art. 36 et 37: 1<sup>er</sup> mai 2012.<br>Art. 38 à 43:[^27] 1<sup>er</sup> août 2016.
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -513,8 +513,8 @@ Date de l’entrée en vigueur:[^25] 1<sup>er</sup> avril 2013<br>Art. 36 et 37:
 [^4]: FF 2009 6235
 [^5]: Expression supprimée par l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925). Il a été tenu compte de cette mod. dans tout le texte.
 [^6]: RS 811.11
-[^7]: [RO 2000 948; 2003 187 annexe ch. II 3; 2004 2013; 2007 5779 ch. II 5; 2008 307, 3437 ch. II 18; 2011 5871; 2012 3655 ch. I 10. RO 2014 4103 annexe ch. I 1]. Voir actuellement la LF du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles (RS 414.20).
-[^8]: [RO 1996 2588; 2002 953; 2005 4635; 2006 2197 annexe ch. 37; 2012 3655 ch. I 11. RO 2014 4103 annexe ch. I 2]. Voir actuellement la LF du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles (RS 414.20).
+[^7]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2011 5871, 2012 3655 ch. I 10. RO 2014 4103 annexe ch. I 1]. Voir actuellement la LF du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles (RS 414.20).
+[^8]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11. RO 2014 4103 annexe ch. I 2]. Voir actuellement la LF du 30 sept. 2011 sur l’encouragement et la coordination des hautes écoles (RS 414.20).
 [^9]: Abrogé par l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, avec effet au 1er fév. 2020 (RO 2020 57; FF 2015 7925).
 [^10]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
 [^11]: RS 0.142.112.681
@@ -525,11 +525,12 @@ Date de l’entrée en vigueur:[^25] 1<sup>er</sup> avril 2013<br>Art. 36 et 37:
 [^16]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
 [^17]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
 [^18]: RS 235.1
-[^19]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
-[^20]: Nouvelle teneur selon le ch. II 2 de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081; 2017 2703; FF 2013 5583).
-[^21]: RS 172.021
-[^22]: Les mod. peuvent être consultées au RO 2012 1929.
-[^23]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
-[^24]: Introduit par l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
-[^25]: O du 15 mars 2013 (RO 2013 915)
-[^26]: O du 6 juil. 2016 (RO 2016 2601)
+[^19]: Nouvelle teneur selon l’annexe 1 ch. II 91 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^20]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^21]: Nouvelle teneur selon le ch. II 2 de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^22]: RS 172.021
+[^23]: Les mod. peuvent être consultées au RO 2012 1929.
+[^24]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^25]: Introduit par l’annexe ch. 6 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^26]: O du 15 mars 2013 (RO 2013 915)
+[^27]: O du 6 juil. 2016 (RO 2016 2601)
