@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Verordnung vom 30. Juni 1993 über die Organisation der Bundesstatistik"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20210401/de/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20210401-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Organisation der Bundesstatistik
 
-vom 30. Juni 1993 (Stand am 1. April 2021)
+vom 30. Juni 1993 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -122,21 +122,21 @@ Die Kommission für die Bundesstatistik (Kommission) berät den Bundesrat und di
 
 ###### Art. 9 Koordination
 
-<sup>1</sup> Die Statistikproduzenten des Bundes haben das Bundesamt vor der Einführung, vor grundlegenden Änderungen und vor der Aufhebung von statistischen Arbeiten nach Artikel 3 Absatz 2 Buchstaben a–c zu konsultieren. Das Bundesamt muss ebenfalls vor der Schaffung, vor grundlegenden Änderungen und vor der Aufhebung von administrativen Datensammlungen und Registern des Bundes, welche für die Zwecke der Bundesstatistik geeignet sind, konsultiert werden.
+<sup>1</sup> Die Statistikproduzenten des Bundes haben das Bundesamt vor der Einführung, vor grundlegenden Änderungen und vor der Aufhebung von statistischen Arbeiten nach Artikel 3 Absatz 2 Buchstaben a–c zu konsultieren. Das Bundesamt muss ebenfalls vor der Schaffung, vor grundlegenden Änderungen und vor der Aufhebung von Beständen von administrativen Daten und Registern des Bundes, welche für die Zwecke der Bundesstatistik geeignet sind, konsultiert werden.[^4]
 
 <sup>2</sup> Das Bundesamt berät die Statistikproduzenten des Bundes sowie die regionalen statistischen Ämter in statistischen Angelegenheiten. Es bietet ihnen eine entsprechende statistische Aus- und Weiterbildung an.
 
 <sup>3</sup> Das Bundesamt kann zwecks Koordination und Harmonisierung der Bundesstatistik, nach Anhörung der betroffenen Kreise und im Einvernehmen mit der Statistikkommission, Empfehlungen sowie technische und methodologische Richtlinien über die statistischen Arbeiten nach Artikel 3 Absatz 2 Buchstaben a–c erlassen.
 
-<sup>4</sup> Das Bundesamt erstellt ein Inventar der statistischen Arbeiten nach Artikel 3 Absatz 2 Buchstaben a–c, der administrativen Datensammlungen und Register des Bundes, welche für die Zwecke der Bundesstatistik geeignet sind, sowie der Beobachtungs- und Messnetze. Das Inventar wird jährlich nachgeführt.
+<sup>4</sup> Das Bundesamt erstellt ein Inventar der statistischen Arbeiten nach Artikel 3 Absatz 2 Buchstaben a–c, der Bestände von administrativen Daten und der Register des Bundes, welche für die Zwecke der Bundesstatistik geeignet sind, sowie der Beobachtungs- und Messnetze. Das Inventar wird jährlich nachgeführt.[^5]
 
-<sup>5</sup> Das Bundesamt koordiniert die Beziehungen des Bundes zu internationalen Organisationen im Bereich der Statistik. Es stellt zudem den Datenaustausch der Bundesstatistik mit den zuständigen internationalen Organisationen sicher, sofern er nicht durch andere Statistikproduzenten des Bundes gewährleistet wird. Der Datenaustausch über Netzwerke geschieht in Zusammenarbeit mit dem Bundesamt für Informatik und Telekommunikation[^4].
+<sup>5</sup> Das Bundesamt koordiniert die Beziehungen des Bundes zu internationalen Organisationen im Bereich der Statistik. Es stellt zudem den Datenaustausch der Bundesstatistik mit den zuständigen internationalen Organisationen sicher, sofern er nicht durch andere Statistikproduzenten des Bundes gewährleistet wird. Der Datenaustausch über Netzwerke geschieht in Zusammenarbeit mit dem Bundesamt für Informatik und Telekommunikation[^6].
 
-###### Art. 10[^5] Datenschutz und Datensicherheit
+###### Art. 10[^7] Datenschutz und Datensicherheit
 
-<sup>1</sup> Für die Gewährleistung des Datenschutzes gelten neben den Bestimmungen des Gesetzes und der Verordnung vom 30. Juni 1993[^6] über die Durchführung von statistischen Erhebungen des Bundes auch die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^7] über den Datenschutz und der Verordnung vom 14. Juni 1993[^8] zum Bundesgesetz über den Datenschutz.
+<sup>1</sup> Für die Gewährleistung des Datenschutzes von Personendaten gelten neben den Bestimmungen des Gesetzes und der Verordnung vom 30. Juni 1993[^8] über die Durchführung von statistischen Erhebungen des Bundes auch die Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^9] und der Datenschutzverordnung vom 31. August 2022[^10] (DSV).
 
-<sup>2</sup> Für die Gewährleistung der Datensicherheit gelten neben den Bestimmungen des Gesetzes auch diejenigen der Cyberrisikenverordnung vom 27. Mai 2020[^9] und der Verordnung vom 14. Juni 1993 zum Bundesgesetz über den Datenschutz.
+<sup>2</sup> Für die Gewährleistung der Datensicherheit von Personendaten sowie von Daten juristischer Personen gelten neben den Bestimmungen des Gesetzes auch diejenigen der Cyberrisikenverordnung vom 27. Mai 2020[^11] und der DSV. Für Daten juristischer Personen gilt die DSV sinngemäss.
 
 ###### Art. 11 Diffusion
 
@@ -147,11 +147,11 @@ Die Kommission für die Bundesstatistik (Kommission) berät den Bundesrat und di
 Das Bundesamt führt:
 
 - a. eine integrierte und strukturierte Sammlung statistischer und geographischer Daten (Datawarehouse);
-- b. ein zentrales Online-Diffusionssystem, das statistische Ergebnisse und Metadaten aus den damit verbundenen Datenbanken in Ausprägungen für verschiedene Zielgruppen zugänglich macht.[^10]
+- b. ein zentrales Online-Diffusionssystem, das statistische Ergebnisse und Metadaten aus den damit verbundenen Datenbanken in Ausprägungen für verschiedene Zielgruppen zugänglich macht.[^12]
 
-<sup>3</sup> Es stellt diese Einrichtungen den Statistikproduzenten des Bundes und weiteren Datenlieferanten für die Diffusion zur Verfügung.[^11]
+<sup>3</sup> Es stellt diese Einrichtungen den Statistikproduzenten des Bundes und weiteren Datenlieferanten für die Diffusion zur Verfügung.[^13]
 
-<sup>4</sup> Es kann Empfehlungen und Richtlinien für die Lieferung von Daten in diese Einrichtungen erlassen.[^12]
+<sup>4</sup> Es kann Empfehlungen und Richtlinien für die Lieferung von Daten in diese Einrichtungen erlassen.[^14]
 
 ###### Art. 12 Inkrafttreten
 
@@ -181,14 +181,16 @@ Schweizerische Fachstelle für Alkoholfragen (SFA)
 Stiftung Gemeinsame Einrichtung KVG
 
 [^1]: SR 431.01
-[^2]: [AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1, 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093Anhang Ziff. 2 4362 Art. 1 5050 Anhang Ziff. 1, 1996 1486 1498 Anhang Ziff. 1, 546Anhang Ziff. 1. AS 1997 2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (SR 172.010).
-[^3]: [AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b]. Siehe heute die Verordnung über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen (SR 172.311).
-[^4]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-[^5]: Fassung gemäss Anhang Ziff. 10 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^6]: SR 431.012.1
-[^7]: SR 235.1
-[^8]: SR 235.11
-[^9]: SR 120.73
-[^10]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).
-[^11]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).
-[^12]: Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).
+[^2]: [AS 1979 114; 1983 170, 931 Art. 59 Ziff. 2, 1985 699; 1987 226 Ziff. II 2, 808; 1989 2116; 1990 3 Art. 1, 1530 Ziff. II 1, 1587 Art. 1; 1991 362 Ziff. I; 1992 2 Art. 1; 288 Anhang Ziff. 2, 510, 581 Anhang Ziff. 2; 1993 1770; 1995 978, 4093Anhang Ziff. 2, 4362 Art. 1, 5050 Anhang Ziff. 1; 1996 1486, 1498 Anhang Ziff. 1; 546Anhang Ziff. 1. AS 1997 2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (SR 172.010).
+[^3]: [AS 1973 1559; 1989 50; 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b]. Siehe heute die Verordnung über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen (SR 172.311).
+[^4]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 51 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^5]: Fassung gemäss Anhang 2 Ziff. II 51 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^6]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+[^7]: Fassung gemäss Anhang 2 Ziff. II 51 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^8]: SR 431.012.1
+[^9]: SR 235.1
+[^10]: SR 235.11
+[^11]: SR 120.73
+[^12]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).
+[^13]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).
+[^14]: Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).

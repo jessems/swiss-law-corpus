@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Ordinance of 30 June 1993 on the Organisation of Federal Statistics"
 lang: "en"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20210401/en/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20210401-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 Ordinance<br>on the Organisation of Federal Statistics
 
-of 30 June 1993 (Status as on 1 April 2021)
+of 30 June 1993 (Status as on 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -124,21 +124,21 @@ The Federal Statistics Committee (the Committee) advises the Federal Council and
 
 ###### Art. 9 Coordination
 
-<sup>1</sup> The federal statistics generators must consult the Federal Office before the start, the fundamental modification or the termination of statistical projects in terms of Article 3 paragraph 2 letters a–c. The Federal Office must likewise be consulted before the creation, fundamental modification or termination of federal administrative data collections and federal registers that are suitable for the federal statistical purposes.
+<sup>1</sup> The federal statistics generators must consult the Federal Office before the start, the fundamental modification or the termination of statistical projects in terms of Article 3 paragraph 2 letters a–c. The Federal Office must likewise be consulted before the creation, fundamental modification or termination of the Federal Administration’s administrative data collections and registers that are suitable for federal statistical purposes.[^4]
 
 <sup>2</sup> The Federal Office advises the federal statistics generators as well as the regional statistical offices on statistical matters. It offers them suitable basic and advanced in statistics.
 
 <sup>3</sup> The Federal Office may for the purpose of the coordination and harmonisation of federal statistics, after consulting with the parties concerned and with the agreement of the Statistics Committee, issue recommendations and technical and methodological guidelines on the statistical work in terms of Article 3 paragraph 2 letters a–c.
 
-<sup>4</sup> The Federal Office shall draw up an inventory of the statistical activities in terms of Article 3 paragraph 2 letters a–c, of the federal administrative data collections and federal registers that are suitable for federal statistical purposes, and of the observation and monitoring networks. The inventory shall be updated annually.
+<sup>4</sup> The Federal Office shall draw up an inventory of the statistical activities in terms of Article 3 paragraph 2 letters a–c, of the Federal Administration’s administrative data collections and registers that are suitable for federal statistical purposes, and of the observation and monitoring networks. The inventory shall be updated annually.[^5]
 
-<sup>5</sup> The Federal Office coordinates the relations of the Confederation with international organisations in the field of statistics. It also guarantees the exchange of data between the federal statistical bodies and the relevant international organisations, insofar as this is not guaranteed by other federal statistics generators. The exchange of data via networks is carried out in cooperation with the Federal Office for Information Technology and Systems[^4].
+<sup>5</sup> The Federal Office coordinates the relations of the Confederation with international organisations in the field of statistics. It also guarantees the exchange of data between the federal statistical bodies and the relevant international organisations, insofar as this is not guaranteed by other federal statistics generators. The exchange of data via networks is carried out in cooperation with the Federal Office for Information Technology and Systems[^6].
 
-###### Art. 10[^5] Data protection and data security
+###### Art. 10[^7] Data protection and data security
 
-<sup>1</sup> In order to guarantee data protection, in addition to the provisions of the Act and the Ordinance of 30 June 1993[^6] on the Conduct of Federal Statistical Surveys, the provisions of the Federal Act of 19 June 1992[^7] on Data Protection and the Ordinance of 14 June 1993[^8] to the Data Protection Act apply.
+<sup>1</sup> In order to guarantee the protection of personal data, in addition to the provisions of the Act and the Ordinance of 30 June 1993[^8] on the Conduct of Federal Statistical Surveys, the provisions of the Data Protection Act of 25 September 2020[^9] and the Data Protection Ordinance of 31 August 2022[^10] (DPO) apply.
 
-<sup>2</sup> In order to guarantee data security, in addition to the provisions of the Act, the provisions of the Cyber Risks Ordinance of 27 May 2020[^9] and the Ordinance to the Federal Act on Data Protection also apply.
+<sup>2</sup> In order to guarantee security of personal data and data relating to legal entities, in addition to the provisions of the Act, the provisions of the Cyber Risks Ordinance of 27 May 2020[^11] and the DPO apply. For data relating to legal entities, the DPO applies *mutatis mutandis*.
 
 ###### Art. 11 Statistical information
 
@@ -149,11 +149,11 @@ The Federal Statistics Committee (the Committee) advises the Federal Council and
 The Federal Office maintains:
 
 - a. an integrated and structured collection of statistical and geographical data (data warehouse);
-- b. a central online statistical information system that provides access to statistical results and metadata from affiliated databases for various target groups.[^10]
+- b. a central online statistical information system that provides access to statistical results and metadata from affiliated databases for various target groups.[^12]
 
-<sup>3</sup> It provides these facilities to the federal statistics generators and other data providers for the provision of statistical information.[^11]
+<sup>3</sup> It provides these facilities to the federal statistics generators and other data providers for the provision of statistical information.[^13]
 
-<sup>4</sup> It may issue recommendations and guidelines for the provision of data by these facilities.[^12]
+<sup>4</sup> It may issue recommendations and guidelines for the provision of data by these facilities.[^14]
 
 ###### Art. 12 Commencement
 
@@ -183,14 +183,16 @@ Swiss Service for Alcohol-related Issues (Fachstelle für Alkoholfragen) (SFA)
 HIA Collective Institution (Gemeinsame Einrichtung KVG)
 
 [^1]: SR 431.01
-[^2]: [AS 1979 114, 1983 170 931 Art. 59 No 2, 1985 699, 1987 226 No II 2 808, 1989 2116, 1990 3 Art. 1 1530 No II 1 1587 Art. 1, 1991 362 No I, 1992 2 Art. 1, 288 Annex No 2 510 581 Annex No 2, 1993 1770, 1995 978 4093Annex No 2 4362 Art. 1 5050 Annex No 1, 1996 1486 1498 Annex No 1, 546Annex No 1. AS 1997 2022 Art. 63]. See now the Government and Administration Organisation Act of 21 March 1997 (SR 172.010).
+[^2]: [AS 1979 114; 1983 170, 931 Art. 59 No 2; 1985 699; 1987 226 No II 2, 808; 1989 2116; 1990 3 Art. 1, 1530 No II 1, 1587 Art. 1; 1991 362 No I; 1992 2 Art. 1; 288 Annex No 2, 510, 581 Annex No 2; 1993 1770; 1995 978, 4093Annex No 2, 4362 Art. 1, 5050 Annex No 1; 1996 1486, 1498 Annex No 1, 546Annex No 1. AS 1997 2022 Art. 63]. See now the Government and Administration Organisation Act of 21 March 1997 (SR 172.010).
 [^3]: [AS 1973 1559, 1989 50, 1996 518 Art. 72 No 2. AS 1996 1651 Art. 21 let. b]. See now the Ordinance on the Daily Allowances and Remuneration of the Members of Extra-Parliamentary Committees (SR 172.311).
-[^4]: Term in accordance with the unpublished FCF of 19 Dec. 1997.
-[^5]: Amended by Annex No 10 of the O of 24 Feb. 2021, in force since 1 April 2021 (AS 2021 132).
-[^6]: SR 431.012.1
-[^7]: SR 235.1
-[^8]: SR 235.11
-[^9]: SR 120.73
-[^10]: Amended by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
-[^11]: Amended by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
-[^12]: Inserted by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
+[^4]: Second sentence amended by Annex 2 No II 51 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^5]: Amended by Annex 2 No II 51 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^6]: Term in accordance with the unpublished FCF of 19 Dec. 1997.
+[^7]: Amended by Annex 2 No II 51 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^8]: SR 431.012.1
+[^9]: SR 235.1
+[^10]: SR 235.11
+[^11]: SR 120.73
+[^12]: Amended by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
+[^13]: Amended by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
+[^14]: Inserted by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
