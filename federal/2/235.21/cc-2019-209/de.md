@@ -4,8 +4,8 @@ sr: "235.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/209"
 title: "Verordnung vom 22. März 2019 über das Informationssystem Ordipro (Ordipro-Verordnung)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2019-209-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/209/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2019-209-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Informationssystem Ordipro
 
 (Ordipro-Verordnung)
 
-vom 22. März 2019 (Stand am 1. Januar 2022)
+vom 22. März 2019 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -133,7 +133,7 @@ Im Ordipro können alle Dokumente zu im System erfassten Personen gespeichert we
 
 ###### Art. 10 Vernichtung von Datensätzen
 
-<sup>1</sup> Fünf Jahre nach der Erfassung der Angabe «abgemeldet» werden die Daten dem Bundesarchiv übergeben und anschliessend, spätestens jedoch ein Jahr nach der Übergabe vernichtet, es sei denn, die betroffene Person weist eine Pendenz auf, die <br><br>insbesondere Schulden, einen Streitfall oder ein Straf-, Zivil- oder Verwaltungsverfahren betrifft.
+<sup>1</sup> Fünf Jahre nach der Erfassung der Angabe «abgemeldet» werden die Daten dem Bundesarchiv übergeben und anschliessend, spätestens jedoch ein Jahr nach der Übergabe vernichtet, es sei denn, die betroffene Person weist eine Pendenz auf, die insbesondere Schulden, einen Streitfall oder ein Straf-, Zivil- oder Verwaltungsverfahren betrifft.
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen der Archivierungsgesetzgebung des Bundes.
 
@@ -169,19 +169,19 @@ Das Protokoll EDA und die Mission Genf erlassen ein Bearbeitungsreglement. Diese
 
 <sup>1</sup> Die Zugriffe auf das System und die Bearbeitungen werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden ein Jahr aufbewahrt.
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^10]
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 16 Aufhebung eines anderen Erlasses
 
-Die Ordipro-Verordnung vom 7. Juni 2004[^10] wird aufgehoben.
+Die Ordipro-Verordnung vom 7. Juni 2004[^11] wird aufgehoben.
 
 ###### Art. 17 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^11]
+…[^12]
 
 ###### Art. 18 Inkrafttreten
 
@@ -574,5 +574,6 @@ Bearbeitungsrechte
 [^7]: SR 431.012.1
 [^8]: SR 431.021
 [^9]: SR 784.40
-[^10]: [AS 2004 2951; 2007 6657 Anhang Ziff. 6, 6719 Anhang Ziff. 3; 2009 6937 Anhang 4 Ziff. II 11; 2016 2151 Ziff. III]
-[^11]: Die Änderungen können unter AS 2019 1089 konsultiert werden.
+[^10]: Fassung gemäss Anhang 2 Ziff. II 30 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^11]: [AS 2004 2951; 2007 6657 Anhang Ziff. 6, 6719 Anhang Ziff. 3; 2009 6937 Anhang 4 Ziff. II 11; 2016 2151 Ziff. III]
+[^12]: Die Änderungen können unter AS 2019 1089 konsultiert werden.
