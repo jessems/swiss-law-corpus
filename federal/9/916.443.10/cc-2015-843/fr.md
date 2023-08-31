@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Ordonnance du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT)"
 short: "OITE-PT"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-843-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-843-20230901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>réglant les échanges d’importation, de transit et d’exporta
 
 (OITE-PT)
 
-du 18 novembre 2015 (Etat le 1<sup>er</sup> janvier 2022)
+du 18 novembre 2015 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -34,7 +34,8 @@ La présente ordonnance est applicable:
 
 - a. à l’importation et au transit d’animaux et de produits animaux en provenance des pays tiers et à l’exportation d’animaux et de produits animaux vers ces pays;
 - b.[^6] à l’importation et au transit d’animaux, excepté les animaux de l’aquaculture, de semences, d’ovules et d’embryons animaux en provenance d’Islande, et à l’exportation vers l’Islande de ces animaux et produits animaux.
-- [tab] <sup>2</sup> Elle s’applique à l’importation, au transit et à l’exportation d’animaux de compagnie, pour autant que l’ordonnance du 28 novembre 2014 concernant l’importation, le transit et l’exportation d’animaux de compagnie[^7] ne soit pas applicable.
+
+<sup>2</sup> Elle s’applique à l’importation, au transit et à l’exportation d’animaux de compagnie, pour autant que l’ordonnance du 28 novembre 2014 concernant l’importation, le transit et l’exportation d’animaux de compagnie[^7] ne soit pas applicable.
 
 <sup>3</sup> Elle ne s’applique pas au transit des denrées alimentaires d’origine animale qui sont destinées au ravitaillement à bord d’un avion en trafic international et qui sont gardées à bord du même avion pour un autre vol.
 
@@ -438,7 +439,7 @@ L’établissement de destination doit annoncer au vétérinaire cantonal, dans 
 
 <sup>4</sup> Ladite viande de bœuf ne peut être transformée en préparations de viande ou produits à base de viande que si ces préparations ou produits sont cédés directement au consommateur par des entreprises de vente au détail. Une déclaration conforme à l’al. 1 doit leur être apposée.
 
-<sup>5</sup> Les parties et chutes de ladite viande de bœuf qui ne sont pas employées conformément aux al. 3 et 4 du présent article doivent être éliminées comme matières de catégorie 3 au sens de l’OESPA[^63].
+<sup>5</sup> Les parties et chutes de ladite viande de bœuf qui ne sont pas employées conformément aux al. 3 et 4 du présent article doivent être éliminées comme matières de catégorie 3 au sens de l’OSPA[^63].
 
 ###### Art. 31[^64] Bétail de boucherie
 
@@ -644,7 +645,7 @@ Les modèles visés à l’al. 2 ne peuvent être validés qu’aux conditions s
 Les sous-produits animaux ci-après ne peuvent être exportés qu’avec une autorisation de l’OSAV:
 
 - a.[^76] sous-produits animaux des catégories 1 et 2 visés aux art. 5 et 6 OSPA[^77], à l’exception des échantillons destinés à des fins de recherche et de diagnostic, des échantillons commerciaux et des pièces d’exposition au sens des art. 11 et 12 du règlement (UE) n<sup>o</sup> 142/2011[^78];
-- b. sous-produits animaux de catégorie 3 visés à l’art. 7 OESPA, à l’exception des produits visés à l’art. 39, al. 3, OESPA.
+- b. sous-produits animaux de catégorie 3 visés à l’art. 7 OSPA, à l’exception des produits visés à l’art. 39, al. 3, OSPA.
 
 <sup>2</sup>
 
@@ -652,7 +653,7 @@ L’OSAV délivre l’autorisation aux conditions suivantes:
 
 - a. aucun motif de police des épizooties ne s’oppose à l’exportation;
 - b. l’établissement d’exportation garantit le respect des conditions d’importation posées par le pays de destination;
-- c. l’établissement d’exportation prouve qu’il pourrait éliminer les sous-produits animaux en Suisse conformément à l’art. 39, al. 2, OESPA, au cas où le pays de destination limiterait l’importation;
+- c. l’établissement d’exportation prouve qu’il pourrait éliminer les sous-produits animaux en Suisse conformément à l’art. 39, al. 2, OSPA, au cas où le pays de destination limiterait l’importation;
 - d. le pays de destination a autorisé l’importation des sous-produits animaux des catégories 1 et 2.
 
 <sup>3</sup> Avant de délivrer l’autorisation, l’OSAV soumet la demande d’autorisation d’exportation au vétérinaire cantonal compétent pour l’entreprise d’élimination qui procéderait à l’élimination dans le cas visé à l’al. 2, let. c.
@@ -930,7 +931,7 @@ Le Service vétérinaire de frontière confisque:
 
 <sup>3</sup> Les animaux confisqués pour des raisons de police des épizooties sont euthanasiés.
 
-<sup>4</sup> L’OSAV élimine les produits animaux confisqués et les animaux péris conformément à l’OESPA[^104].
+<sup>4</sup> L’OSAV élimine les produits animaux confisqués et les animaux péris conformément à l’OSPA[^104].
 
 ###### Art. 73 Mesures immédiates
 
@@ -1010,7 +1011,7 @@ Si la vérification des données indique que la libération n’a pas été effe
 
 ###### Art. 80 Élimination de denrées alimentaires utilisées à des fins de ravitaillement à bord des avions
 
-<sup>1</sup> Les denrées alimentaires d’origine animale qui étaient destinées au ravitaillement à bord d’un avion en trafic international et qui ne sont pas gardées dans le même avion pour un autre vol doivent être éliminées par les entreprises de restauration conformément à l’art. 22 OESPA[^112].
+<sup>1</sup> Les denrées alimentaires d’origine animale qui étaient destinées au ravitaillement à bord d’un avion en trafic international et qui ne sont pas gardées dans le même avion pour un autre vol doivent être éliminées par les entreprises de restauration conformément à l’art. 22 OSPA[^112].
 
 <sup>2</sup> Les filières d’élimination choisies par les entreprises de restauration doivent être autorisées par le canton concerné.
 
@@ -1018,9 +1019,9 @@ Si la vérification des données indique que la libération n’a pas été effe
 
 ###### Art. 81 Mesures applicables au trafic voyageurs et à l’envoi de lots par lettre ou colis à des particuliers[^113]
 
-<sup>1</sup> Si le bureau de douane constate qu’un lot de produits animaux transporté dans le trafic voyageurs ne remplit pas les conditions d’importation ou de transit de l’art. 13, il fait détruire le lot par la personne assujettie à l’obligation de déclarer. Si celle-ci s’oppose à la destruction du lot, le bureau de douane informe l’autorité cantonale compétente ou, dans un poste d’inspection frontalier, le Service vétérinaire de frontière. Ceux-ci confisquent le lot et organisent son élimination conformément à l’OESPA[^114].
+<sup>1</sup> Si le bureau de douane constate qu’un lot de produits animaux transporté dans le trafic voyageurs ne remplit pas les conditions d’importation ou de transit de l’art. 13, il fait détruire le lot par la personne assujettie à l’obligation de déclarer. Si celle-ci s’oppose à la destruction du lot, le bureau de douane informe l’autorité cantonale compétente ou, dans un poste d’inspection frontalier, le Service vétérinaire de frontière. Ceux-ci confisquent le lot et organisent son élimination conformément à l’OSPA[^114].
 
-<sup>2</sup> Si les lots de produits animaux acheminés par lettre ou colis à des particuliers ne remplissent pas les conditions d’importation visées à l’art. 14, le transitaire les transmet au Service vétérinaire de frontière. Celui-ci confisque le lot et organise son élimination conformément à l’OESPA.[^115]
+<sup>2</sup> Si les lots de produits animaux acheminés par lettre ou colis à des particuliers ne remplissent pas les conditions d’importation visées à l’art. 14, le transitaire les transmet au Service vétérinaire de frontière. Celui-ci confisque le lot et organise son élimination conformément à l’OSPA.[^115]
 
 ###### Art. 82[^116] Mesures applicables aux importations par bateau sur le Rhin et aux aéroports dépourvus d’un poste d’inspection frontalier agréé
 
@@ -1243,25 +1244,25 @@ Le système d’information OITE contient les données suivantes concernant l’
 
 ###### Art. 102d Protection des données
 
-L’OSAV veille à ce que les dispositions sur la protection des données soient respectées. Il édicte un règlement d’exploitation fixant les mesures organisationnelles et techniques nécessaires à cet effet.
+L’OSAV veille à ce que les dispositions sur la protection des données soient respectées. Il édicte un règlement de traitement fixant les mesures organisationnelles et techniques nécessaires à cet effet.[^128]
 
-###### Art. 102e Droits des personnes concernées
+###### Art. 102e[^129] Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes dont les données sont traitées dans le système d’information OITE, notamment les droits d’accès, de rectification et d’effacement, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^128].
+<sup>1</sup> Les droits des personnes dont les données sont traitées dans le système d’information OITE, notamment les droits d’accès, de rectification et de destruction, sont régis par la loi fédérale du 25 septembre 2020 sur la protection des données[^130].
 
-<sup>2</sup> Pour faire valoir ses droits, la personne concernée doit justifier de son identité et adresser une demande écrite à l’OSAV.
+<sup>2</sup> Pour faire valoir ses droits, la personne concernée adresse une demande à l’OSAV dans la forme prévue à l’art. 16 de l’ordonnance du 31 août 2022 sur la protection des données[^131].
 
 ###### Art. 102f Rectification des données
 
 L’OSAV veille à la rectification des données erronées.
 
-###### Art. 102g[^129] Sécurité informatique
+###### Art. 102g[^132] Sécurité informatique
 
-Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^130].
+Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^133].
 
 ###### Art. 102h Archivage et effacement des données
 
-<sup>1</sup> L’archivage des données est régi par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^131].
+<sup>1</sup> L’archivage des données est régi par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^134].
 
 <sup>2</sup> Les données relatives aux autorisations délivrées sont effacées 20 ans après le dernier traitement, celles relatives aux demandes rejetées 5 ans après le dernier traitement.
 
@@ -1277,12 +1278,12 @@ Le système d’information OITE peut être couplé avec le système «e-dec» e
 
 Sont facturés à l’importateur les émoluments et coûts d’importation ci-après:
 
-- a. les émoluments pour les prestations et décisions de l’OSAV fixés dans l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV[^132];
+- a. les émoluments pour les prestations et décisions de l’OSAV fixés dans l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV[^135];
 - b. les émoluments et coûts inhérents aux mesures et aux contrôles ordonnés par la Confédération et les cantons;
-- c.[^133] les coûts des analyses de laboratoire visés à l’art. 64, al. 2 et 3;
+- c.[^136] les coûts des analyses de laboratoire visés à l’art. 64, al. 2 et 3;
 - d. les coûts des analyses de laboratoire ordonnées dans le cadre des contrôles par sondage si les résultats en sont défavorables;
 - e. les coûts liés à la quarantaine visée à l’art. 85;
-- e<sup>bis</sup>.[^134] les coûts occasionnés par les mesures de sauvegarde à prendre temporairement selon l’art. 5, al. 1, let. e;
+- e<sup>bis</sup>.[^137] les coûts occasionnés par les mesures de sauvegarde à prendre temporairement selon l’art. 5, al. 1, let. e;
 - f. les coûts occasionnés par une analyse des risques réalisée au cas par cas visée à l’art. 5, al. 4.
 
 <sup>2</sup> Les coûts des analyses de laboratoire sont facturés directement par le laboratoire mandaté.
@@ -1307,9 +1308,9 @@ Les cantons peuvent percevoir des émoluments sur la base du droit cantonal pour
 
 ###### Art. 107 Décisions et voies de droit
 
-<sup>1</sup> Les autorisations et les autres décisions de l’OSAV sont régies par la loi du 20 décembre 1968 sur la procédure administrative[^135]. Pour les oppositions, l’art. 59*b* LFE est également applicable.
+<sup>1</sup> Les autorisations et les autres décisions de l’OSAV sont régies par la loi du 20 décembre 1968 sur la procédure administrative[^138]. Pour les oppositions, l’art. 59*b* LFE est également applicable.
 
-<sup>2</sup> Les oppositions et recours relevant du champ d’application de la législation sur les denrées alimentaires sont régis par les art. 67 à 71 LDAl.[^136]
+<sup>2</sup> Les oppositions et recours relevant du champ d’application de la législation sur les denrées alimentaires sont régis par les art. 67 à 71 LDAl.[^139]
 
 <sup>3</sup> La procédure des autorités d’exécution cantonales est régie par le droit cantonal de procédure administrative.
 
@@ -1317,7 +1318,7 @@ Les cantons peuvent percevoir des émoluments sur la base du droit cantonal pour
 
 <sup>1</sup>
 
-Le vétérinaire cantonal ou le chimiste cantonal chargé de prendre des mesures annonce à l’autorité de poursuite pénale compétente les infractions graves aux législations sur les épizooties, sur la protection des animaux, sur les denrées alimentaires et sur l’élevage, en particulier celles portant sur:[^137]
+Le vétérinaire cantonal ou le chimiste cantonal chargé de prendre des mesures annonce à l’autorité de poursuite pénale compétente les infractions graves aux législations sur les épizooties, sur la protection des animaux, sur les denrées alimentaires et sur l’élevage, en particulier celles portant sur:[^140]
 
 - a. l’identité et la provenance des animaux ou des produits animaux;
 - b. la protection de la santé de l’être humain et des animaux;
@@ -1327,13 +1328,13 @@ Le vétérinaire cantonal ou le chimiste cantonal chargé de prendre des mesures
 
 ###### Art. 109 Poursuite pénale
 
-<sup>1</sup> En cas d’importation illégale ou de transit illégal, l’autorité de poursuite pénale cantonale ou l’OSAV ouvre une poursuite pénale. S’il y a simultanément infraction à la LD[^138] ou à la loi du 12 juin 2009 sur la TVA[^139], l’OFDF ouvre une poursuite pénale.
+<sup>1</sup> En cas d’importation illégale ou de transit illégal, l’autorité de poursuite pénale cantonale ou l’OSAV ouvre une poursuite pénale. S’il y a simultanément infraction à la LD[^141] ou à la loi du 12 juin 2009 sur la TVA[^142], l’OFDF ouvre une poursuite pénale.
 
 <sup>2</sup> L’OFDF notifie et exécute, à la demande des autorités de poursuite pénale cantonales, les mandats de répression et les prononcés pénaux pour les infractions sur lesquelles il a lui-même enquêté.
 
 <sup>3</sup> En cas d’exportation illégale, l’autorité de poursuite pénale cantonale ouvre une poursuite pénale.
 
-<sup>4</sup> L’art. 37 LDAl est réservé.[^140]
+<sup>4</sup> L’art. 37 LDAl est réservé.[^143]
 
 # Chapitre 10 Dispositions finales
 
@@ -1384,15 +1385,15 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 18 avril 2007 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux[^141];
-- 2. l’ordonnance du 18 avril 2007 concernant l’importation et le transit d’animaux par voie aérienne en provenance de pays tiers[^142];
-- 3. l’ordonnance du 27 août 2008 concernant l’importation et le transit de produits animaux par voie aérienne en provenance de pays tiers[^143].
+- 1. l’ordonnance du 18 avril 2007 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux[^144];
+- 2. l’ordonnance du 18 avril 2007 concernant l’importation et le transit d’animaux par voie aérienne en provenance de pays tiers[^145];
+- 3. l’ordonnance du 27 août 2008 concernant l’importation et le transit de produits animaux par voie aérienne en provenance de pays tiers[^146].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^144]
+...[^147]
 
 [^1]: RS 455
 [^2]: RS 817.0
@@ -1470,7 +1471,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^74]: RS 817.02
 [^75]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
 [^76]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
-[^77]: RS 916.404.22
+[^77]: RS 916.441.22
 [^78]: Règlement (UE) no 142/2011 de la Commission du 25 février 2011 portant application du règlement (CE) no 1069/2009 du Parlement européen et du Conseil établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation humaine et portant application de la directive 97/78/CE du Conseil en ce qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2019/1177, JO L 185 du 11.7.2019, p. 26
 [^79]: Introduit par le ch. III de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
 [^80]: Règlement (CE) no 999/2001 du Parlement européen et du Conseil du 22 mai 2001 fixant des règles pour la prévention, le contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le règlement (UE) 2017/894 du 24 mai 2017, JO L 138 du 25.5.2017, p. 117.
@@ -1521,20 +1522,23 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^125]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
 [^126]: Introduit par le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017 (RO 2017 1661).
 [^127]: Introduite par le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017 (RO 2017 1661).
-[^128]: RS 235.1
-[^129]: Nouvelle teneur selon l’annexe ch. 35 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^130]: RS 120.73
-[^131]: RS 152.1
-[^132]: RS 916.472
-[^133]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
-[^134]: Introduite par le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
-[^135]: RS 172.021
+[^128]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 130 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^129]: Nouvelle teneur selon l’annexe 2 ch. II 130 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^130]: RS 235.1
+[^131]: RS 235.11
+[^132]: Nouvelle teneur selon l’annexe ch. 35 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^133]: RS 120.73
+[^134]: RS 152.1
+[^135]: RS 916.472
 [^136]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
-[^137]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017 (RO 2017 1661).
-[^138]: RS 631.0
-[^139]: RS 641.20
-[^140]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
-[^141]: [RO 2007 1847, 2008 2985 annexe 6 ch. II 1 4157 5197, 2009 1567, 2011 2699 annexe 8 ch. II 6 5803 annexe 2 ch. II 7, 2012 2855, 2013 949 3041 I 15, 2014 1691 annexe 3 ch. II 10 2243 annexe ch. 3]
-[^142]: [RO 2007 2743, 2008 4167 4867, 2012 28616407 annexe 2 ch. 3, 2014 4521 annexe 6 ch. II 3]
-[^143]: [RO 2008 4173 4869, 2009 1569, 2011 2699 annexe 8 ch. II 7, 2012 2863, 2015 1827 II]
-[^144]: Les mod. peuvent être consultées au RO 2015 5201.
+[^137]: Introduite par le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
+[^138]: RS 172.021
+[^139]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
+[^140]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017 (RO 2017 1661).
+[^141]: RS 631.0
+[^142]: RS 641.20
+[^143]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
+[^144]: [RO 2007 1847, 2008 2985 annexe 6 ch. II 1 4157 5197, 2009 1567, 2011 2699 annexe 8 ch. II 6 5803 annexe 2 ch. II 7, 2012 2855, 2013 949 3041 I 15, 2014 1691 annexe 3 ch. II 10 2243 annexe ch. 3]
+[^145]: [RO 2007 2743, 2008 4167 4867, 2012 28616407 annexe 2 ch. 3, 2014 4521 annexe 6 ch. II 3]
+[^146]: [RO 2008 4173 4869, 2009 1569, 2011 2699 annexe 8 ch. II 7, 2012 2863, 2015 1827 II]
+[^147]: Les mod. peuvent être consultées au RO 2015 5201.
