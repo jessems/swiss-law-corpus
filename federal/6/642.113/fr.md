@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2997_2997_2997"
 title: "Ordonnance du 16 novembre 1994 sur l'établissement de l'inventaire de la succession en vue de l'impôt fédéral direct (Oinv)"
 short: "Oinv"
 lang: "fr"
-version: "1995-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2997_2997_2997/19950101/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2997_2997_2997-19950101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2997_2997_2997/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2997_2997_2997-20230901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’établissement de l’inventaire de la succession en vue d
 
 (Oinv)
 
-du 16 novembre 1994 (Etat le 1<sup>er</sup> janvier 1995)
+du 16 novembre 1994 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -47,7 +47,7 @@ L’inventaire sert à déterminer les biens faisant partie de la succession.
 
 Peuvent être assimilés à un inventaire à des fins fiscales:
 
-- a. le compte final établi par le tuteur d’un pupille à son décès (art. 451 CC[^2]);
+- a.[^2] le compte final établi par le tuteur au décès d’un enfant sous tutelle ou par le curateur au décès d’une personne sous curatelle (art. 327*c*, al. 2, et 425 du code civil, CC[^3]);
 - b. l’inventaire dressé à titre de mesure conservatoire après le décès du défunt (art. 553 CC) et l’inventaire auquel on a procédé dans le cadre du bénéfice d’inventaire (art. 580 et s. CC).
 
 <sup>2</sup> Le cas échéant, l’autorité chargée de dresser l’inventaire complète ces décomptes.
@@ -72,7 +72,7 @@ Tout officier public qui collabore à l’établissement de l’inventaire et à
 
 <sup>1</sup> L’officier de l’état civil du dernier domicile ou du dernier lieu de séjour fiscal du défunt annonce le décès de ce dernier dans un délai de huit jours à l’autorité chargée de dresser l’inventaire.
 
-<sup>2</sup> Si une personne meurt hors du lieu de son dernier domicile ou de son dernier lieu de séjour fiscal, l’officier de l’état civil qui a dressé l’acte de décès annonce le décès dans les huit jours à l’officier de l’état civil du dernier domicile ou du dernier lieu de séjour fiscal du défunt, conformément à l’art. 120, al. 1, ch. 2, de l’ordonnance du 1<sup>er</sup> juin 1953[^3] sur l’état civil.
+<sup>2</sup> ...[^4]
 
 <sup>3</sup> L’autorité chargée de dresser l’inventaire joint l’annonce prévue à l’al. 1 au dossier de l’inventaire. Elle y porte la mention du jour de sa réception.
 
@@ -88,7 +88,7 @@ Lorsque des scellés ont été apposés avant la prise d’inventaire, conformé
 
 ###### Art. 10 Obligations des héritiers et des tiers
 
-<sup>1</sup> Au moins un des héritiers capables d’exercer les droits civils, ainsi que les représentants légaux des héritiers mineurs ou sous tutelle assistent à la prise d’inventaire.
+<sup>1</sup> Au moins un des héritiers capables d’exercer les droits civils ainsi que les représentants légaux des héritiers en incapacité d’exercer les droits civils ou dont la capacité d’exercer les droits civils est restreinte assistent à la prise d’inventaire.[^5]
 
 <sup>2</sup>
 
@@ -108,7 +108,7 @@ L’autorité chargée de dresser l’inventaire attire l’attention des person
 
 <sup>3</sup> Le cas échéant, les avoirs et les dépôts du défunt et des personnes mentionnées à l’art. 155, al. 1, LIFD seront bloqués de la même manière, dans la mesure et pour le temps nécessaire à assurer la prise d’inventaire.
 
-###### Art. 12 Etat des biens; recherches complémentaires
+###### Art. 12 État des biens; recherches complémentaires
 
 <sup>1</sup> L’autorité chargée de dresser l’inventaire dresse un état des biens dont l’existence est constatée. Si elle ne peut clore cet état immédiatement, elle procède sans délai aux recensements et recherches nécessaires. En cas de besoin, elle procède à l’apposition immédiate de scellés (art. 156, al. 2, LIFD).
 
@@ -268,7 +268,7 @@ L’autorité chargée d’apposer les scellés tient à jour un livre de contr�
 
 <sup>2</sup> Elle établit une attestation qui précise si les sceaux étaient ou non intacts au moment de la levée des scellés. Elle joint cette attestation à l’inventaire.
 
-<sup>3</sup> Si, au moment de la levée des scellés, les sceaux sont endommagés, l’autorité chargée de dresser l’inventaire enquête immédiatement pour savoir s’il y a eu des agissements illicites et si oui, par qui et dans quelles circonstances ils ont été commis. Elle consigne le résultat de son enquête dans un procès-verbal. Le cas échéant, elle dépose une plainte pénale pour bris de scellés (art. 290 CP[^4]).
+<sup>3</sup> Si, au moment de la levée des scellés, les sceaux sont endommagés, l’autorité chargée de dresser l’inventaire enquête immédiatement pour savoir s’il y a eu des agissements illicites et si oui, par qui et dans quelles circonstances ils ont été commis. Elle consigne le résultat de son enquête dans un procès-verbal. Le cas échéant, elle dépose une plainte pénale pour bris de scellés (art. 290 CP[^6]).
 
 ###### Art. 35 Apposition des scellés en cours d’inventaire
 
@@ -280,7 +280,7 @@ L’autorité chargée d’apposer les scellés tient à jour un livre de contr�
 
 ###### Art. 36 Abrogation du droit en vigueur
 
-L’ordonnance du DFFD du 7 décembre 1944[^5] sur l’établissement de l’inventaire de la succession en vue de l’impôt fédéral direct est abrogée.
+L’ordonnance du DFFD du 7 décembre 1944[^7] sur l’établissement de l’inventaire de la succession en vue de l’impôt fédéral direct est abrogée.
 
 ###### Art. 37 Disposition transitoire
 
@@ -291,7 +291,9 @@ Les inventaires portant sur des successions ouvertes avant le 31 décembre 1994 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1995.
 
 [^1]: RS 642.11
-[^2]: RS 210
-[^3]: RS 211.112.1
-[^4]: RS 311.0
-[^5]: [RS 6 408; RO 1982 1587]
+[^2]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 304).
+[^3]: RS 210
+[^4]: Abrogé par le ch. I de l’O du 9 juin 2023, avec effet au 1er sept. 2023 (RO 2023 304).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 304).
+[^6]: RS 311.0
+[^7]: [RS 6 408; RO 1982 1587]

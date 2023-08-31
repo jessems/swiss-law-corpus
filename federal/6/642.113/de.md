@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2997_2997_2997"
 title: "Verordnung vom 16. November 1994 über die Errichtung des Nachlassinventars für die direkte Bundessteuer (InvV)"
 short: "InvV"
 lang: "de"
-version: "1995-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2997_2997_2997/19950101/de/xml/fedlex-data-admin-ch-eli-cc-1994-2997_2997_2997-19950101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2997_2997_2997/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1994-2997_2997_2997-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Errichtung des Nachlassinventars <br>für die direkte Bu
 
 (InvV)
 
-vom 16. November 1994 (Stand am 1. Januar 1995)
+vom 16. November 1994 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -47,7 +47,7 @@ Das Inventar dient der Feststellung der zum Nachlass gehörenden Vermögensgegen
 
 Für steuerliche Zwecke können dem Inventar gleichgestellt werden:
 
-- a. die Schlussrechnung, die der Vormund nach dem Tod einer bevormundeten Person erstellt (Art. 451 ZGB[^2]);
+- a.[^2] die Schlussrechnung, die der Vormund nach dem Tod eines bevormundeten Kindes oder die Beiständin oder der Beistand nach dem Tod einer verbeiständeten Person erstellt (Art. 327*c* Abs. 2 und 425 des Zivilgesetzbuches, ZGB[^3]);
 - b. das Sicherungsinventar oder das öffentliche Inventar, das nach dem Tod des Erblassers aufgenommen wurde (Art. 553 und 580 ff. ZGB).
 
 <sup>2</sup> Die Inventarbehörde ergänzt nötigenfalls diese Zusammenstellungen.
@@ -72,7 +72,7 @@ Alle Amtspersonen, die bei der Inventaraufnahme und bei der Siegelung mitwirken,
 
 <sup>1</sup> Das Zivilstandsamt des letzten steuerrechtlichen Wohnsitzes oder Aufenthaltes meldet der Inventarbehörde jeden Todesfall innerhalb von acht Tagen.
 
-<sup>2</sup> Stirbt eine Person ausserhalb ihres letzten steuerrechtlichen Wohnsitzes oder Aufenthaltes, so meldet dies das Zivilstandsamt, das den Tod dieser Person verurkundet, nach Artikel 120 Absatz 1 Ziffer 2 der Zivilstandsverordnung vom 1. Juni 1953[^3] innerhalb von acht Tagen dem Zivilstandsamt des letzten steuerrechtlichen Wohnsitzes oder Aufenthaltes.
+<sup>2</sup> …[^4]
 
 <sup>3</sup> Die Inventarbehörde legt die Meldung nach Absatz 1 mit einem Vermerk über den Tag des Eingangs den Inventarisationsakten bei.
 
@@ -88,7 +88,7 @@ Findet vor der Inventaraufnahme eine Siegelung nach den Bestimmungen des vierten
 
 ###### Art. 10 Pflichten der Erbinnen, Erben und Dritter
 
-<sup>1</sup> Mindestens eine oder einer der handlungsfähigen Erbinnen und Erben und die gesetzlichen Vertreterinnen und Vertreter der minderjährigen oder bevormundeten Erbinnen und Erben müssen der Inventaraufnahme beiwohnen.
+<sup>1</sup> Mindestens eine oder einer der handlungsfähigen Erbinnen und Erben sowie die gesetzlichen Vertreterinnen und Vertreter der eingeschränkt oder nicht handlungsfähigen Erbinnen und Erben müssen der Inventaraufnahme beiwohnen.[^5]
 
 <sup>2</sup>
 
@@ -140,7 +140,7 @@ Sobald die Inventarbehörde das Inventar aufgenommen hat:
 Das Inventar enthält:
 
 - a. die Personalien der verstorbenen Person, einschliesslich Geburtsdatum, Sterbe‑, Wohn- und Heimatort;
-- b. die Personalien des Ehegatten und der unter elterlicher Gewalt stehenden Kinder (Art. 155 Abs. 1 DBG);
+- b.[^6] die Personalien des Ehegatten und der unter elterlicher Sorge stehenden Kinder (Art. 155 Abs. 1 DBG);
 - c. das Datum der Eheschliessung;
 - d. den Güterstand;
 - e. das Datum des Todestages;
@@ -268,7 +268,7 @@ Die Siegelungsbehörde führt eine Kontrolle über die Siegelungen. Dazu trägt 
 
 <sup>2</sup> In einer Bescheinigung stellt sie fest, ob die Siegel im Zeitpunkt der Entsiegelung unbeschädigt waren oder nicht. Sie legt die Bescheinigung dem Inventar bei.
 
-<sup>3</sup> Sind die Siegel im Zeitpunkt der Entsiegelung beschädigt, so untersucht die Inventarbehörde unverzüglich, ob, durch wen und unter welchen Umständen ein unberechtigter Zugriff erfolgte. Sie hält das Ergebnis der Untersuchung in einem Protokoll fest. Gegebenenfalls erstattet sie Strafanzeige wegen Siegelbruchs (Art. 290 StGB[^4]).
+<sup>3</sup> Sind die Siegel im Zeitpunkt der Entsiegelung beschädigt, so untersucht die Inventarbehörde unverzüglich, ob, durch wen und unter welchen Umständen ein unberechtigter Zugriff erfolgte. Sie hält das Ergebnis der Untersuchung in einem Protokoll fest. Gegebenenfalls erstattet sie Strafanzeige wegen Siegelbruchs (Art. 290 StGB[^7]).
 
 ###### Art. 35 Erneuerung oder Nachholung der Siegelung
 
@@ -280,7 +280,7 @@ Die Siegelungsbehörde führt eine Kontrolle über die Siegelungen. Dazu trägt 
 
 ###### Art. 36 Aufhebung bisherigen Rechts
 
-Die Verordnung des Eidgenössischen Finanz- und Zolldepartementes vom 7. Dezember 1944[^5] über die Errichtung des Nachlassinventars für die direkte Bundessteuer wird aufgehoben.
+Die Verordnung des Eidgenössischen Finanz- und Zolldepartementes vom 7. Dezember 1944[^8] über die Errichtung des Nachlassinventars für die direkte Bundessteuer wird aufgehoben.
 
 ###### Art. 37 Übergangsbestimmung
 
@@ -291,7 +291,10 @@ Die Inventare über die Nachlässe in den bis zum 31. Dezember 1994 eröffneten 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
 [^1]: SR 642.11
-[^2]: SR 210
-[^3]: SR 211.112.1
-[^4]: SR 311.0
-[^5]: [BS 6 406; AS 1982 1587]
+[^2]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 304).
+[^3]: SR 210
+[^4]: Aufgehoben durch Ziff. I der V vom 9. Juni 2023, mit Wirkung seit 1. Sept. 2023 (AS 2023 304).
+[^5]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 304).
+[^6]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 304).
+[^7]: SR 311.0
+[^8]: [BS 6 406; AS 1982 1587]
