@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Ordinanza del 27 novembre 2000 sugli esplosivi (OEspl)"
 short: "OEspl"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2001-78-20230101-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2001-78-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli esplosivi
 
 (OEspl)
 
-del 27 novembre 2000 (Stato 1° gennaio 2023)
+del 27 novembre 2000 (Stato 1° settembre 2023) (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1365,7 +1365,7 @@ Su richiesta, l’UCE può trasmettere dati registrati nella banca dati in parti
 
 ###### Art. 117g Verbalizzazione
 
-Il trattamento dei dati in BARBARA è verbalizzato. I verbali sono conservati per un anno.
+Il trattamento dei dati in BARBARA è verbalizzato. I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^165]
 
 ###### Art. 117h Durata di conservazione e distruzione dei dati
 
@@ -1373,24 +1373,24 @@ Il trattamento dei dati in BARBARA è verbalizzato. I verbali sono conservati pe
 
 <sup>2</sup> Allo scadere della durata di conservazione i dati sono distrutti, sempreché non debbano essere consegnati all’Archivio federale.
 
-###### Art. 117i Archiviazione
+###### Art. 117i[^166] Archiviazione
 
-L’offerta di dati all’Archivio federale è retta dall’articolo 21 della legge federale del 19 giugno 1992[^165] sulla protezione dei dati e dall’articolo 6 della legge del 26 giugno 1998[^166] sull’archiviazione.
+L’offerta di dati all’Archivio federale è retta dall’articolo 38 della legge federale del 25 settembre 2020[^167] sulla protezione dei dati (LPD) e dall’articolo 6 della legge del 26 giugno 1998[^168] sull’archiviazione.
 
 ###### Art. 117j Sicurezza dei dati
 
 <sup>1</sup>
 
-La sicurezza dei dati è retta:
+La sicurezza dei dati è disciplinata:[^169]
 
-- a. dall’articolo 7 della legge federale del 19 giugno 1992[^167] sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^168] sui ciber-rischi.[^169]
+- a.[^170] dall’articolo 8 LPD[^171];
+- b. dall’ordinanza del 27 maggio 2020[^172] sui ciber-rischi.[^173]
 
 <sup>2</sup> L’UCE adotta le misure organizzative necessarie per impedire l’accesso non autorizzato ai dati.
 
-###### Art. 117k Diritto all’informazione
+###### Art. 117k[^174] Diritto all’informazione
 
-Il diritto all’informazione, alla rettifica e alla distruzione dei dati è retto dalle disposizioni della legge federale del 19 giugno 1992[^170] sulla protezione dei dati.
+Il diritto d’accesso, alla rettifica e alla cancellazione dei dati è retto dalle <sup>disposizioni</sup> della LPD[^175].
 
 ###### Art. 117l Regolamento sul trattamento dei dati
 
@@ -1398,22 +1398,22 @@ Fedpol emana un regolamento sul trattamento dei dati in Barbara.
 
 # Titolo 10: Disposizioni finali
 
-###### Art. 118[^171] Allegati
+###### Art. 118[^176] Allegati
 
 Il Dipartimento federale di giustizia e polizia può adeguare gli allegati 1–16 alle circostanze.
 
-###### Art. 119[^172]
+###### Art. 119[^177]
 
-###### Art. 119a[^173] Disposizioni transitorie concernenti la modifica del 12 maggio 2010
+###### Art. 119a[^178] Disposizioni transitorie concernenti la modifica del 12 maggio 2010
 
-<sup>1</sup> e <sup>2</sup> ...[^174]
+<sup>1</sup> e <sup>2</sup> ...[^179]
 
 - a. 1° gennaio 2012 per i fuochi d’artificio delle categorie F1–F3;
 - b. 1° gennaio 2014 per le categorie T1, T2, P1, P2, P3 e F4.
 
 <sup>3</sup> Con l’entrata in vigore della modifica del 12 maggio 2010, i pezzi pirotecnici non necessitano di alcun attestato di conformità, se la loro ammissione è avvenuta conformemente al diritto anteriore e non è ancora scaduta. Quest’esenzione è valida fino alla scadenza dell’ammissione, tuttavia non oltre il 3 luglio 2017.
 
-<sup>4</sup> ...[^175]
+<sup>4</sup> ...[^180]
 
 <sup>5</sup> Se per un pezzo pirotecnico non sono state ancora definite le norme necessarie per la procedura di valutazione della conformità, prevista dall’articolo 25, l’UCE è competente per l’ammissione secondo le disposizioni dell’allegato 16.
 
@@ -1425,15 +1425,15 @@ Il Dipartimento federale di giustizia e polizia può adeguare gli allegati 1–1
 
 <sup>9</sup> I permessi di brillamento A con data anteriore al 1° gennaio 1991 nonché la menzione speciale per staccare valanghe con data d’esame anteriore al 1° gennaio 1988 abilitano soltanto all’utilizzazione entro i limiti finora ammessi.
 
-###### Art. 119b[^176] Disposizione transitoria concernente l’identificazione e la tracciabilità degli esplosivi
+###### Art. 119b[^181] Disposizione transitoria concernente l’identificazione e la tracciabilità degli esplosivi
 
-I requisiti in materia d’identificazione e di tracciabilità degli esplosivi di cui agli articoli 20, 21, 23 e all’allegato 14 devono essere soddisfatti a decorrere dal 5 aprile 2013. I requisiti di cui all’allegato 14 numero 2 capoverso 10 e numeri 12 e 13 devono essere invece soddisfatti soltanto a decorrere dal 5 aprile 2015.[^177]
+I requisiti in materia d’identificazione e di tracciabilità degli esplosivi di cui agli articoli 20, 21, 23 e all’allegato 14 devono essere soddisfatti a decorrere dal 5 aprile 2013. I requisiti di cui all’allegato 14 numero 2 capoverso 10 e numeri 12 e 13 devono essere invece soddisfatti soltanto a decorrere dal 5 aprile 2015.[^182]
 
-###### Art. 119c[^178] Disposizione transitoria concernente le etichette dei pezzi pirotecnici
+###### Art. 119c[^183] Disposizione transitoria concernente le etichette dei pezzi pirotecnici
 
 Le etichette dei pezzi pirotecnici recanti la vecchia denominazione delle categorie (1–4) sono ammesse sul mercato al massimo fino al 31 gennaio 2026.
 
-###### Art. 119d[^179] Disposizioni transitorie della modifica del 12 aprile 2017
+###### Art. 119d[^184] Disposizioni transitorie della modifica del 12 aprile 2017
 
 <sup>1</sup>
 
@@ -1444,19 +1444,19 @@ Le autorizzazioni di fabbricazione o d’importazione possono essere rilasciate 
 
 <sup>2</sup> Le autorizzazioni di fabbricazione o d’importazione rilasciate prima del 3 luglio 2017 rimangono valide fino alla loro scadenza.
 
-<sup>3</sup> ...[^180]
+<sup>3</sup> ...[^185]
 
-###### Art. 119e[^181] Disposizione transitoria della modifica del 18 novembre 2020
+###### Art. 119e[^186] Disposizione transitoria della modifica del 18 novembre 2020
 
 I pezzi pirotecnici la cui fabbricazione o importazione è stata autorizzata secondo l’articolo 119*d* capoversi 1 e 2 possono essere messi a disposizione sul mercato al massimo fino al 31 gennaio 2023.
 
-###### Art. 119f[^182] Disposizione transitoria della modifica del 25 maggio 2022
+###### Art. 119f[^187] Disposizione transitoria della modifica del 25 maggio 2022
 
-I dati di cui agli articoli 117*c* lettera c e 117*d* capoverso 2 contenuti in BARBARA al momento dell’entrata in vigore della modifica del 25 maggio 2022, sono trasferiti nel sistema d’informazione di cui all’articolo 21 della legge federale del 25 settembre 2020[^183] sui precursori di sostanze esplodenti (LPre) (art. 22 lett. f LPre).
+I dati di cui agli articoli 117*c* lettera c e 117*d* capoverso 2 contenuti in BARBARA al momento dell’entrata in vigore della modifica del 25 maggio 2022, sono trasferiti nel sistema d’informazione di cui all’articolo 21 della legge federale del 25 settembre 2020[^188] sui precursori di sostanze esplodenti (LPre) (art. 22 lett. f LPre).
 
 ###### Art. 120 Abrogazione del diritto previgente
 
-L’ordinanza sugli esplosivi del 26 marzo 1980[^184] è abrogata.
+L’ordinanza sugli esplosivi del 26 marzo 1980[^189] è abrogata.
 
 ###### Art. 121 Entrata in vigore
 
@@ -1916,7 +1916,7 @@ Allegato 15
 
 # Equivalenze terminologiche
 
-Per interpretare correttamente le direttive 2014/28/UE[^185], 2013/29/UE[^186] e 2008/43/CE[^187] a cui rimanda la presente ordinanza, occorre tener conto delle equivalenze seguenti:
+Per interpretare correttamente le direttive 2014/28/UE[^190], 2013/29/UE[^191] e 2008/43/CE[^192] a cui rimanda la presente ordinanza, occorre tener conto delle equivalenze seguenti:
 
 ## 1. Espressioni in tedesco
 
@@ -2205,26 +2205,31 @@ vuoto = nessun accesso
 [^162]: RS 312.0
 [^163]: RS 312.2
 [^164]: Nuovo testo giusta il n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^165]: RS 235.1
-[^166]: RS 152.1
+[^165]: Nuovo testo del per. giusta l’all. 2 n. II 135 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^166]: Nuovo testo giusta l’all. 2 n. II 135 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^167]: RS 235.1
-[^168]: RS 120.73
-[^169]: Nuovo testo giusta l’all. n. 37 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^170]: RS 235.1
-[^171]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^172]: Abrogato dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
-[^173]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^174]: Abrogati dal n. I dell’O del 12 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2627).
-[^175]: Abrogata dal n. I dell’O del 21 mar. 2012, con effetto dal 4 apr. 2012 (RU 2012 1485).
-[^176]: Introdotto dal n. I dell’O del 21 mar. 2012, in vigore dal 4 apr. 2012 (RU 2012 1485).
-[^177]: Nuovo testo del per. giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5315).
-[^178]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^179]: Introdotto dal n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2627).
-[^180]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° feb. 2021 (RU 2020 5763).
-[^181]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° feb. 2021 (RU 2020 5763).
-[^182]: Introdotto dall’all. 2 n. 10 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
-[^183]: RS 941.42
-[^184]: [RU 1980 536; 1984 424; 1990 1982; 1998 993; 2000 187 art. 21 n. 9, 291 n. II 8]
-[^185]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
-[^186]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
-[^187]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^168]: RS 152.1
+[^169]: Nuovo testo giusta l’all. 2 n. II 135 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^170]: Nuovo testo giusta l’all. 2 n. II 135 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^171]: RS 235.1
+[^172]: RS 120.73
+[^173]: Nuovo testo giusta l’all. n. 37 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^174]: Nuovo testo giusta l’all. 2 n. II 135 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^175]: RS 235.1
+[^176]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^177]: Abrogato dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
+[^178]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^179]: Abrogati dal n. I dell’O del 12 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2627).
+[^180]: Abrogata dal n. I dell’O del 21 mar. 2012, con effetto dal 4 apr. 2012 (RU 2012 1485).
+[^181]: Introdotto dal n. I dell’O del 21 mar. 2012, in vigore dal 4 apr. 2012 (RU 2012 1485).
+[^182]: Nuovo testo del per. giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5315).
+[^183]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^184]: Introdotto dal n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2627).
+[^185]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° feb. 2021 (RU 2020 5763).
+[^186]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° feb. 2021 (RU 2020 5763).
+[^187]: Introdotto dall’all. 2 n. 10 dell’O del 25 mag. 2022 sui precursori di sostanze esplodenti, in vigore dal 1° gen. 2023 (RU 2022 353).
+[^188]: RS 941.42
+[^189]: [RU 1980 536; 1984 424; 1990 1982; 1998 993; 2000 187 art. 21 n. 9, 291 n. II 8]
+[^190]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^191]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
+[^192]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
