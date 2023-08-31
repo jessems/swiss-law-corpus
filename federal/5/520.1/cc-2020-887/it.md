@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/887"
 title: "Legge federale del 20 dicembre 2019 sulla protezione della popolazione e sulla protezione civile (LPPC)"
 short: "LPPC"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-887-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2020-887-20230901-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione della popolazione<br>e sulla protezione civil
 
 (LPPC)
 
-del 20 dicembre 2019 (Stato 1° gennaio 2022)
+del 20 dicembre 2019 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1062,7 +1062,8 @@ Il Consiglio federale stabilisce:
 
 ###### Art. 92 Cantoni
 
-- [tab] I Cantoni si assumono i costi non assunti dalla Confederazione secondo l’articolo 91, segnatamente:
+I Cantoni si assumono i costi non assunti dalla Confederazione secondo l’articolo 91, segnatamente:
+
 - a. i costi per l’istruzione e gli interventi dei militi;
 - b. i costi per l’istruzione che la Confederazione ha convenuto con i Cantoni secondo l’articolo 54 capoverso 3;
 - c. i costi per il materiale d’intervento e l’equipaggiamento personale dei militi come pure i costi sostenuti dalla Confederazione per l’acquisizione secondo l’articolo 76 capoverso 2.
@@ -1073,32 +1074,29 @@ Il Consiglio federale stabilisce:
 
 <sup>1</sup>
 
-Per adempiere i suoi compiti nel quadro del reclutamento (art. 34) e dei controlli (art. 47), l’UFPP tratta i dati personali riguardanti i militi nel sistema PISA. A tal fine può trattare i seguenti dati personali degni di particolare protezione e profili della personalità:
+Per adempiere i suoi compiti nel quadro del reclutamento (art. 34) e dei controlli (art. 47), l’UFPP tratta i dati personali riguardanti i militi nel sistema PISA. A tal fine può trattare i seguenti dati:[^13]
 
 - a. dati concernenti la salute;
-- b.
-  profili della personalità:
-  - 1. per decisioni concernenti l’attribuzione della funzione di base,
-  - 2. per la valutazione del potenziale per funzioni di quadro.
+- b.[^14] dati personali che permettono di valutare l’attribuzione della funzione di base o il potenziale per funzioni di quadro.
 
 <sup>2</sup>
 
-Per organizzare i servizi d’istruzione, l’UFPP tratta i dati personali riguardanti i partecipanti ai corsi in un apposito sistema di gestione. A tal fine può trattare i seguenti dati personali degni di particolare protezione e profili della personalità:
+Per organizzare i servizi d’istruzione, l’UFPP tratta i dati personali riguardanti i partecipanti ai corsi in un apposito sistema di gestione. A tal fine può trattare i seguenti dati:[^15]
 
 - a. dati concernenti la salute;
-- b. profili della personalità per la valutazione del potenziale per funzioni di quadro o di specialista.
+- b.[^16] dati personali che permettono di valutare il potenziale per funzioni di quadro o di specialista.
 
 <sup>3</sup> Se necessario per l’adempimento dei loro compiti secondo la presente legge, i Cantoni possono trattare i dati personali riguardanti i militi. In particolare, possono trattare i dati sanitari riguardanti i militi necessari per la valutazione dell’idoneità a prestare un servizio imminente.
 
 <sup>4</sup> Dopo il proscioglimento dall’obbligo di prestare servizio di protezione civile, i dati di cui al capoverso 3 sono conservati per cinque anni e poi distrutti.
 
-<sup>5</sup> ...[^13]
+<sup>5</sup> ...[^17]
 
 ###### Art. 94 Comunicazione di dati
 
 <sup>1</sup> Gli organi cantonali addetti ai controlli comunicano all’UFPP i dati riguardanti i militi di cui lo stesso necessita per l’adempimento dei compiti secondo la presente legge.
 
-<sup>2</sup> Comunicano all’assicurazione militare i dati riguardanti i militi di cui la stessa necessita per adempiere i suoi compiti secondo la LAM[^14].
+<sup>2</sup> Comunicano all’assicurazione militare i dati riguardanti i militi di cui la stessa necessita per adempiere i suoi compiti secondo la LAM[^18].
 
 <sup>3</sup> L’UFPP può mettere a disposizione degli organi cantonali responsabili dell’istruzione le valutazioni del potenziale per funzioni di quadro o di specialista dei partecipanti ai servizi d’istruzione della Confederazione.
 
@@ -1138,7 +1136,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>3</sup> I Cantoni possono disporre che, per le persone le quali all’entrata in vigore della presente legge sono già state soggette all’obbligo di prestare servizio di protezione civile per 12 anni oppure hanno già prestato 245 giorni di servizio, l’obbligo di prestare servizio sia prolungato sino alla fine dell’anno in cui compiono i 40 anni. Il prolungamento può essere disposto soltanto se necessario per mantenere l’effettivo richiesto e se la carenza di militi è una conseguenza della riduzione della durata del servizio prevista dalla presente legge. Il prolungamento è ammesso soltanto nei cinque anni successivi all’entrata in vigore della presente legge.
 
-<sup>4</sup> I Cantoni sottopongono all’UFPP la pianificazione del fabbisogno di impianti di protezione secondo l’articolo 68 entro cinque anni dall’entrata in vigore della presente legge. La Confederazione versa il contributo forfettario annuale secondo il diritto previgente (art. 71 cpv. 3 della legge federale del 4 ottobre 2002[^15] sulla protezione della popolazione e sulla protezione civile) per sei anni dall’entrata in vigore della presente legge. In questi sei anni non sono concesse autorizzazioni per la soppressione di impianti di protezione secondo l’articolo 71 della presente legge.
+<sup>4</sup> I Cantoni sottopongono all’UFPP la pianificazione del fabbisogno di impianti di protezione secondo l’articolo 68 entro cinque anni dall’entrata in vigore della presente legge. La Confederazione versa il contributo forfettario annuale secondo il diritto previgente (art. 71 cpv. 3 della legge federale del 4 ottobre 2002[^19] sulla protezione della popolazione e sulla protezione civile) per sei anni dall’entrata in vigore della presente legge. In questi sei anni non sono concesse autorizzazioni per la soppressione di impianti di protezione secondo l’articolo 71 della presente legge.
 
 ###### Art. 100 Referendum ed entrata in vigore
 
@@ -1146,7 +1144,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2021[^16]
+Data dell’entrata in vigore: 1° gennaio 2021[^20]
 
 Allegato
 
@@ -1156,13 +1154,13 @@ Allegato
 
 I
 
-La legge federale del 4 ottobre 2002[^17] sulla protezione della popolazione e sulla protezione civile è abrogata.
+La legge federale del 4 ottobre 2002[^21] sulla protezione della popolazione e sulla protezione civile è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^18]
+...[^22]
 
 [^1]: RS 101
 [^2]: FF 2019 477
@@ -1176,9 +1174,13 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^10]: RS 0.518.521
 [^11]: RS 220
 [^12]: RS 220
-[^13]: Abrogato dall’all. n. 17 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^14]: RS 833.1
-[^15]: RU 2003 4187
-[^16]: DCF dell’11 nov. 2020.
-[^17]: [RU 2003 4187 4327, 2005 2881 n. II cpv. 1 lett. c, 2006 2197 all. n. 47, 2009 6617 all. n. 3, 2010 6015 all. n. 4, 2011 5891, 2014 3545 art. 23, 2015 187, 2016 4277 all. n. 7, 2018 5343 all. n. 7]
-[^18]: Le mod. possono essere consultate alla RU 2020 4995.
+[^13]: Nuovo testo del per. giusta l’all. 2 n. 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^14]: Nuovo testo giusta l’all. 2 n. 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^15]: Nuovo testo del per. giusta l’all. 2 n. 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^16]: Nuovo testo giusta l’all. 2 n. 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^17]: Abrogato dall’all. n. 17 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^18]: RS 833.1
+[^19]: RU 2003 4187
+[^20]: DCF dell’11 nov. 2020.
+[^21]: [RU 2003 4187 4327, 2005 2881 n. II cpv. 1 lett. c, 2006 2197 all. n. 47, 2009 6617 all. n. 3, 2010 6015 all. n. 4, 2011 5891, 2014 3545 art. 23, 2015 187, 2016 4277 all. n. 7, 2018 5343 all. n. 7]
+[^22]: Le mod. possono essere consultate alla RU 2020 4995.
