@@ -3,22 +3,22 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/414"
 title: "Loi fédérale du 25 septembre 2020 sur la Haute école fédérale en formation professionnelle (Loi sur la HEFP)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/414/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-414-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/414/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2021-414-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
 412.106
 
-Loi fédérale<br>sur la Haute école fédérale en formation professionnelle*
+Loi fédérale<br>sur la Haute école fédérale en formation professionnelle[^1]*
 
 (Loi sur la HEFP)
 
-du 25 septembre 2020 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 septembre 2020 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 63, al. 1 et 63*a,* al. 1, 2<sup>e</sup> phrase, de la Constitution[^1],<br>vu le message du Conseil fédéral du 27 novembre 2019[^2],
+vu les art. 63, al. 1 et 63*a,* al. 1, 2<sup>e</sup> phrase, de la Constitution[^2],<br>vu le message du Conseil fédéral du 27 novembre 2019[^3],
 
 arrête:
 
@@ -38,7 +38,7 @@ arrête:
 
 <sup>6</sup> La HEFP est inscrite au registre du commerce.
 
-<sup>7</sup> Elle fait l’objet d’une accréditation au sens de l’art. 28, al. 1, let. a, de la loi fédérale du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)[^3].
+<sup>7</sup> Elle fait l’objet d’une accréditation au sens de l’art. 28, al. 1, let. a, de la loi fédérale du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)[^4].
 
 ###### Art. 2 Buts
 
@@ -63,7 +63,7 @@ La HEFP propose:
 - a. des formations et des formations continues destinées aux enseignants de la formation professionnelle, aux experts et aux autres responsables de la formation professionnelle;
 - b. des filières d’études destinées aux spécialistes de la formation professionnelle.
 
-<sup>2</sup> Elle œuvre à la conception et au développement de la formation professionnelle initiale, de la formation professionnelle supérieure et de la formation continue à des fins professionnelles et soutient à cet égard la Confédération, les cantons et les organisations du monde du travail au sens de l’art. 1, al. 1, de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^4].
+<sup>2</sup> Elle œuvre à la conception et au développement de la formation professionnelle initiale, de la formation professionnelle supérieure et de la formation continue à des fins professionnelles et soutient à cet égard la Confédération, les cantons et les organisations du monde du travail au sens de l’art. 1, al. 1, de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^5].
 
 <sup>3</sup> Elle mène des activités de recherche dans le domaine de la formation professionnelle.
 
@@ -96,7 +96,7 @@ La HEFP décerne:
 
 ###### Art. 7 Admission
 
-<sup>1</sup> Les conditions d’admission aux filières d’études sanctionnées par un diplôme ou par un certificat ainsi qu’aux filières de formation continue sont régies par le chap. 6 LFPr[^5] et les ordonnances correspondantes.
+<sup>1</sup> Les conditions d’admission aux filières d’études sanctionnées par un diplôme ou par un certificat ainsi qu’aux filières de formation continue sont régies par le chap. 6 LFPr[^6] et les ordonnances correspondantes.
 
 <sup>2</sup> L’admission au premier cycle (bachelor) des filières d’études requiert une maturité gymnasiale, une maturité professionnelle, une maturité spécialisée ou une formation jugée équivalente.
 
@@ -104,7 +104,7 @@ La HEFP décerne:
 
 <sup>4</sup> L’admission à toutes les filières de la HEFP requiert en outre une expérience du monde du travail de deux ans.
 
-<sup>5</sup> Dans le cadre de l’accréditation d’institution, les conditions prévues dans le présent article sont assimilées aux conditions d’admission visées à l’art. 30, al. 1, let. a, ch. 2, LEHE[^6].
+<sup>5</sup> Dans le cadre de l’accréditation d’institution, les conditions prévues dans le présent article sont assimilées aux conditions d’admission visées à l’art. 30, al. 1, let. a, ch. 2, LEHE[^7].
 
 <sup>6</sup> Le Conseil de la HEFP fixe les modalités par voie d’ordonnance.
 
@@ -126,7 +126,7 @@ Les organes de la HEFP sont:
 
 <sup>3</sup> Le Conseil fédéral nomme les membres du Conseil de la HEFP et désigne son président. La période de fonction est de quatre ans. Le mandat du président est limité à douze ans, celui des autres membres à huit ans. Le Conseil fédéral peut révoquer un membre en tout temps pour de justes motifs.
 
-<sup>4</sup> Le Conseil fédéral fixe les honoraires des membres du Conseil de la HEFP et les autres conditions contractuelles. Le contrat qui lie les membres du Conseil à la HEFP est régi par le droit public. Pour le reste, les dispositions du code des obligations (CO)[^7] s’appliquent par analogie.
+<sup>4</sup> Le Conseil fédéral fixe les honoraires des membres du Conseil de la HEFP et les autres conditions contractuelles. Le contrat qui lie les membres du Conseil à la HEFP est régi par le droit public. Pour le reste, les dispositions du code des obligations (CO)[^8] s’appliquent par analogie.
 
 <sup>5</sup> Les membres du Conseil de la HEFP remplissent leurs tâches et leurs obligations avec diligence et veillent fidèlement aux intérêts de la HEFP.
 
@@ -145,7 +145,7 @@ Il accomplit les tâches suivantes:
 - a. il assure la conduite stratégique de la HEFP;
 - b. il veille à la mise en œuvre des objectifs stratégiques fixés par le Conseil fédéral, à qui il présente chaque année un rapport sur leur réalisation;
 - c. il édicte le règlement d’organisation, un règlement sur l’acceptation et la gestion des fonds de tiers, une ordonnance sur le personnel et une ordonnance sur les émoluments; il édicte également les autres ordonnances et règlements qu’il est habilité à édicter en vertu de la présente loi; il soumet l’ordonnance sur le personnel et l’ordonnance sur les émoluments à l’approbation du Conseil fédéral;
-- d. il représente la HEFP en qualité de partie au contrat d’affiliation à la Caisse fédérale de pensions (PUBLICA) au sens de l’art. 32*d*, al. 2, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^8];
+- d. il représente la HEFP en qualité de partie au contrat d’affiliation à la Caisse fédérale de pensions (PUBLICA) au sens de l’art. 32*d*, al. 2, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^9];
 - e. il décide de la conclusion, de la modification et de la résiliation des rapports de travail du directeur et des collaborateurs du secrétariat ainsi que, sur proposition du directeur, des rapports de travail des autres membres de la direction; la conclusion et la résiliation des rapports de travail du directeur sont soumises à l’approbation du Conseil fédéral;
 - f. il nomme le directeur suppléant sur proposition du directeur;
 - g. il exerce la surveillance sur la direction;
@@ -213,7 +213,7 @@ Les personnes relevant de la haute école sont:
 
 ###### Art. 14 Rapport de travail relevant de la LPers
 
-<sup>1</sup> Les membres de la direction et les autres membres du personnel sont soumis à la LPers[^9], pour autant que la présente loi n’en dispose pas autrement.
+<sup>1</sup> Les membres de la direction et les autres membres du personnel sont soumis à la LPers[^10], pour autant que la présente loi n’en dispose pas autrement.
 
 <sup>2</sup> La HEFP est l’employeur au sens de l’art. 3, al. 2, LPers.
 
@@ -223,7 +223,7 @@ Les personnes relevant de la haute école sont:
 
 <sup>1</sup>
 
-La HEFP peut soumettre au CO[^10] le contrat de travail du personnel suivant:
+La HEFP peut soumettre au CO[^11] le contrat de travail du personnel suivant:
 
 - a. doctorants;
 - b. employés participant à des projets financés par des fonds de tiers;
@@ -233,7 +233,7 @@ La HEFP peut soumettre au CO[^10] le contrat de travail du personnel suivant:
 
 ###### Art. 16 Caisse de pensions
 
-<sup>1</sup> Les membres de la direction et les autres membres du personnel sont assurés auprès de PUBLICA conformément aux art. 32*a*à 32*m* LPers[^11].
+<sup>1</sup> Les membres de la direction et les autres membres du personnel sont assurés auprès de PUBLICA conformément aux art. 32*a*à 32*m* LPers[^12].
 
 <sup>2</sup> La HEFP est l’employeur au sens de l’art. 32*b*, al. 2, LPers. Elle est affiliée à la Caisse de prévoyance de la Confédération. L’art. 32*d*, al. 3, LPers s’applique.
 
@@ -272,7 +272,7 @@ La HEFP perçoit des émoluments:
 
 <sup>2</sup> Les émoluments pour les formations et les filières d’études doivent être fixés de manière à ce qu’ils contribuent à couvrir les coûts sans restreindre pour autant l’accès aux études.
 
-<sup>3</sup> Les émoluments pour les formations continues sont fixés conformément aux principes énoncés à l’art. 9 de la loi fédérale du 20 juin 2014 sur la formation continue[^12].
+<sup>3</sup> Les émoluments pour les formations continues sont fixés conformément aux principes énoncés à l’art. 9 de la loi fédérale du 20 juin 2014 sur la formation continue[^13].
 
 <sup>4</sup> Les émoluments pour les autres prestations doivent couvrir les coûts. Il peut cependant être dérogé à ce principe lorsqu’il s’agit de prestations présentant un intérêt public prépondérant.
 
@@ -426,19 +426,19 @@ Est puni d’une amende quiconque:
 
 ###### Art. 33 Systèmes d’information
 
-<sup>1</sup> La HEFP exploite pour l’accomplissement de ses tâches légales des systèmes d’information contenant les données personnelles des candidats, des étudiants, des auditeurs et des anciens étudiants. Ces systèmes peuvent traiter les données sensibles et les profils de la personnalité.
+<sup>1</sup> La HEFP exploite pour l’accomplissement de ses tâches légales des systèmes d’information contenant les données personnelles des candidats, des étudiants, des auditeurs et des anciens étudiants. Ces systèmes peuvent traiter les données sensibles.[^14]
 
 <sup>2</sup> Elle peut traiter les données relatives aux études, au premier emploi et au parcours professionnel des anciens étudiants s’ils y consentent.
 
-<sup>3</sup> Elle peut communiquer ou rendre accessibles en ligne les données contenues dans les systèmes d’information si cela est nécessaire pour l’accomplissement de tâches légales. Les données sensibles et les profils de la personnalité sont communiqués uniquement aux services chargés de la gestion des études au sein de la HEFP, et ceux-ci sont seuls à pouvoir y accéder en ligne.
+<sup>3</sup> Elle peut communiquer ou rendre accessibles en ligne les données contenues dans les systèmes d’information si cela est nécessaire pour l’accomplissement de tâches légales. Les données sensibles sont communiquées uniquement aux services chargés de la gestion des études au sein de la HEFP, et ceux-ci sont seuls à pouvoir y accéder en ligne.[^15]
 
-<sup>4</sup> Elle est habilitée à utiliser systématiquement le numéro d’assuré AVS au sens de l’art. 50*c* de la loi du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^13] dans l’accomplissement de ses tâches légales.
+<sup>4</sup> Elle est habilitée à utiliser systématiquement le numéro d’assuré AVS au sens de l’art. 50*c* de la loi du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^16] dans l’accomplissement de ses tâches légales.
 
 <sup>5</sup> Le droit du personnel de la Confédération s’applique au traitement des données du personnel de la HEFP.
 
 ###### Art. 34 Projets de recherche
 
-<sup>1</sup> La HEFP traite des données personnelles, y compris des données sensibles et des profils de la personnalité, dans le cadre de projets de recherche, dans la mesure où le projet concerné l’exige.
+<sup>1</sup> La HEFP traite des données personnelles, y compris des données sensibles, dans le cadre de projets de recherche, dans la mesure où le projet concerné l’exige.[^17]
 
 <sup>2</sup> Elle veille à ce que les données personnelles soient anonymisées dès que le but du traitement le permet, de telle manière qu’il ne soit pas possible d’identifier les personnes concernées. Les données anonymisées peuvent être conservées jusqu’à échéance du délai fixé pour le projet concerné. Le Conseil de la HEFP fixe les modalités dans le règlement d’organisation.
 
@@ -454,21 +454,13 @@ Le Conseil fédéral édicte les dispositions d’exécution, pour autant que la
 
 ###### Art. 36 Modification d’un autre acte
 
-...[^14]
+…[^18]
 
 ###### Art. 37 Coordination avec la loi fédérale sur la protection des données
 
-À l’entrée en vigueur de la loi fédérale du 25 septembre 2020 sur la protection des données*[^15]*, les dispositions ci-après de la présente loi auront la teneur suivante:
+À l’entrée en vigueur de la loi fédérale du 25 septembre 2020 sur la protection des données[^19], les dispositions ci-après de la présente loi auront la teneur suivante:
 
-Art. 33, al. 1, 2<sup>e</sup> phrase et 3, 2<sup>e</sup> phrase
-
-<sup>1</sup> ... Ces systèmes peuvent traiter les données sensibles.
-
-<sup>3</sup> ... Les données sensibles sont communiquées uniquement aux services chargés de la gestion des études au sein de la HEFP, et ceux-ci sont seuls à pouvoir y accéder en ligne.
-
-Art. 34, al. 1
-
-<sup>1</sup> La HEFP traite des données personnelles, y compris des données sensibles, dans le cadre de projets de recherche, dans la mesure où le projet concerné l’exige.
+…[^20]
 
 ###### Art. 38 Référendum et entrée en vigueur
 
@@ -476,21 +468,26 @@ Art. 34, al. 1
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Dates de l’entrée en vigueur:[^16]<br>art. 1 à 13 et 16 à 38 le 1<sup>er</sup> août 2021;<br>art. 14 et 15 le 1<sup>er</sup> janvier 2022.
+Dates de l’entrée en vigueur:[^21]<br>art. 1 à 13 et 16 à 38: 1<sup>er</sup> août 2021<br>art. 14 et 15: 1<sup>er</sup> janvier 2022.
 
-[^1]: RS 101
-[^2]: FF 2020 641
-[^3]: RS 414.20
-[^4]: RS 412.10
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 101
+[^3]: FF 2020 641
+[^4]: RS 414.20
 [^5]: RS 412.10
-[^6]: RS 414.20
-[^7]: RS 220
-[^8]: RS 172.220.1
+[^6]: RS 412.10
+[^7]: RS 414.20
+[^8]: RS 220
 [^9]: RS 172.220.1
-[^10]: RS 220
-[^11]: RS 172.220.1
-[^12]: RS 419.1
-[^13]: RS 831.10
-[^14]: La mod. peut être consultée au RO 2021 414.
-[^15]: RS 235.1; FF 2020 7397
-[^16]: ACF du 18 juin 2021
+[^10]: RS 172.220.1
+[^11]: RS 220
+[^12]: RS 172.220.1
+[^13]: RS 419.1
+[^14]: Teneur de la phrase selon l’art. 37 ci-après, en vigueur depuis le 1er sept. 2023.
+[^15]: Teneur de la phrase selon l’art. 37 ci-après, en vigueur depuis le 1er sept. 2023.
+[^16]: RS 831.10
+[^17]: Teneur selon l’art. 37 ci-après, en vigueur depuis le 1er sept. 2023.
+[^18]: La mod. peut être consultée au RO 2021 414.
+[^19]: RO 2022 491; FF 2020 7397
+[^20]: La disp. de coordination peut être consultée au RO 2021 414.
+[^21]: ACF du 18 juin 2021
