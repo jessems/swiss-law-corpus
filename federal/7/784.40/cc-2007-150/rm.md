@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/150"
 title: "Lescha federala dals 24 da mars 2006 davart radio e televisiun (LRTV)"
 short: "LRTV"
 lang: "rm"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-2007-150-20220101-rm-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-2007-150-20230901-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart radio e televisiun
 
 (LRTV)
 
-dals 24 da mars 2006 (versiun dal 1. da schaner 2022)
+dals 24 da mars 2006 (versiun dal 1. da settember 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -913,7 +913,7 @@ L’organ d’incassament po decretar disposiziuns:
 
 ###### Art. 69f Elavuraziun da datas tras l’organ d’incassament
 
-<sup>1</sup> Per sclerir la dispensaziun da l’obligaziun da pajar la taxa tenor l’artitgel 69*b* alinea 1 litera a po l’organ d’incassament elavurar datas che permettan da trair conclusiuns davart la sanadad d’ina persuna sco er davart mesiras da l’agid social che concernan questa persuna. L’elavuraziun da datas e la surveglianza respectiva sa drizzan tenor las disposiziuns da la Lescha federala dals 19 da zercladur 1992[^64] davart la protecziun da datas che valan per ils organs federals.
+<sup>1</sup> Per sclerir la dispensaziun da l’obligaziun da pajar la taxa tenor l’artitgel 69*b* alinea 1 litera a po l’organ d’incassament elavurar datas che permettan da trair conclusiuns davart la sanadad d’ina persuna sco er davart mesiras da l’agid social che concernan questa persuna. L’elavuraziun da datas sa drizza tenor las disposiziuns da la Lescha federala dals 25 da settember 2020[^64] davart la protecziun da datas (LPD) che valan per ils organs federals.[^65]
 
 <sup>2</sup> L’organ d’incassament prenda las mesiras organisatoricas e tecnicas, per che las datas sajan segiradas cunter elavuraziuns nunautorisadas. Las datas ch’el obtegna en connex cun sia activitad tenor questa lescha dastga el elavurar mo per incassar la taxa, ed el dastga surdar questas datas a terzas persunas mo per quests intents.
 
@@ -927,7 +927,7 @@ L’organ d’incassament po decretar disposiziuns:
 
 Las datas davart las chasadas e davart las persunas appartegnentas ch’èn necessarias per incassar la taxa retira l’organ d’incassament dals suandants registers:
 
-- a. dals registers d’abitants (art. 2 al. 2 lit. a LAR[^65]);
+- a. dals registers d’abitants (art. 2 al. 2 lit. a LAR[^66]);
 - b. dal sistem d’infurmaziun Ordipro dal Departament federal d’affars exteriurs (art. 2 al. 1 lit. c LAR).
 
 <sup>2</sup> El retira las datas da la plattafurma d’informatica e da communicaziun da la Confederaziun tenor l’artitgel 10 alinea 3 LAR.
@@ -938,7 +938,7 @@ Las datas davart las chasadas e davart las persunas appartegnentas ch’èn nece
 
 <sup>5</sup>
 
-L’organ d’incassament po duvrar sistematicamain il numer da la AVS[^66] tenor l’artitgel 50*c* da la Lescha federala dals 20 da december 1946[^67] davart l’assicuranza per vegls e survivents (LAVS):
+L’organ d’incassament po duvrar sistematicamain il numer da la AVS[^67] tenor l’artitgel 50*c* da la Lescha federala dals 20 da december 1946[^68] davart l’assicuranza per vegls e survivents (LAVS):
 
 - a. per ademplir sias incumbensas en connex cun l’incassament da la taxa;
 - b. per survegnir da las vischnancas e dals chantuns indicaziuns pli precisas davart las datas furnidas.
@@ -949,9 +949,9 @@ L’organ d’incassament po duvrar sistematicamain il numer da la AVS[^66] teno
 
 ###### Art. 70 Obligaziun da las interpresas da pajar la taxa
 
-<sup>1</sup> Ina interpresa è obligada da pajar la taxa, sch’ella ha cuntanschì, durant la perioda fiscala terminada l’onn chalendar precedent tenor l’artitgel 34 da la Lescha federala dals 12 da zercladur 2009[^68] davart la taglia sin la plivalur (LTPV), la svieuta minimala fixada dal Cussegl federal.
+<sup>1</sup> Ina interpresa è obligada da pajar la taxa, sch’ella ha cuntanschì, durant la perioda fiscala terminada l’onn chalendar precedent tenor l’artitgel 34 da la Lescha federala dals 12 da zercladur 2009[^69] davart la taglia sin la plivalur (LTPV), la svieuta minimala fixada dal Cussegl federal.
 
-<sup>2</sup> Sco interpresa vala, tgi ch’è inscrit tar la AFT en il register da las persunas obligadas da pajar la taglia sin la plivalur ed ha sia sedia, ses domicil u ses stabiliment en Svizra. Betg sco interpresa na vala ina societad simpla tenor l’artitgel 530 dal Dretg d’obligaziuns[^69].[^70]
+<sup>2</sup> Sco interpresa vala, tgi ch’è inscrit tar la AFT en il register da las persunas obligadas da pajar la taglia sin la plivalur ed ha sia sedia, ses domicil u ses stabiliment en Svizra. Betg sco interpresa na vala ina societad simpla tenor l’artitgel 530 dal Dretg d’obligaziuns[^70].[^71]
 
 <sup>3</sup> Sco svieuta en il senn da l’alinea 1 vala la svieuta totala ch’ina interpresa ha cuntanschì e ch’è da declerar tenor la LTPV, senza la taglia sin la plivalur, independentamain da sia qualificaziun sut l’aspect da la taglia sin la plivalur. Nua ch’i vegn applitgada la taxaziun da gruppa, è decisiva la svieuta totala da la gruppa da la taglia sin la plivalur.
 
@@ -973,15 +973,15 @@ L’organ d’incassament po duvrar sistematicamain il numer da la AVS[^66] teno
 
 <sup>1</sup> La taxa sto mintgamai vegnir pajada entaifer 60 dis suenter ch’ella è vegnida messa a quint, ed ella surannescha 5 onns suenter ch’ella avess stuì vegnir pajada. Per pajaments retardads vegn debità senza admoniziun in tschains da retard da 5 pertschient per onn.
 
-<sup>2</sup> Sche la persuna ch’è obligada da pajar la taxa fa opposiziun, decretescha la AFT ina disposiziun davart l’autezza da la taxa debitada ed eliminescha a medem temp l’opposiziun tenor l’artitgel 79 LSC[^71].
+<sup>2</sup> Sche la persuna ch’è obligada da pajar la taxa fa opposiziun, decretescha la AFT ina disposiziun davart l’autezza da la taxa debitada ed eliminescha a medem temp l’opposiziun tenor l’artitgel 79 LSC[^72].
 
 <sup>3</sup> En cas da contestaziun ha la collocaziun definitiva lieu pir, cur ch’ina disposiziun ha survegnì forza legala.
 
 <sup>4</sup> La taxa debitada e messa a quint po vegnir scuntrada cun indemnisaziuns da la taglia sin la plivalur.
 
-<sup>5</sup> Per garantir la taxa valan ils artitgels 93–95 LTPV[^72]. Per la cunresponsabladad e per la successiun valan ils artitgels 15 e 16 LTPV.
+<sup>5</sup> Per garantir la taxa valan ils artitgels 93–95 LTPV[^73]. Per la cunresponsabladad e per la successiun valan ils artitgels 15 e 16 LTPV.
 
-<sup>6</sup> La procedura sa drizza tenor la LFPA[^73].
+<sup>6</sup> La procedura sa drizza tenor la LFPA[^74].
 
 ###### Art. 70c Rapport da la AFT
 
@@ -991,13 +991,13 @@ L’organ d’incassament po duvrar sistematicamain il numer da la AVS[^66] teno
 
 ###### Art. 70d Elavuraziun da datas ed obligaziun da secretezza
 
-<sup>1</sup> La AFT elavura mo las datas ch’ella dovra per ademplir las incumbensas tenor questa lescha. Valair valan las disposiziuns da la LTPV[^74] davart l’elavuraziun da datas.
+<sup>1</sup> La AFT elavura mo las datas ch’ella dovra per ademplir las incumbensas tenor questa lescha. Valair valan las disposiziuns da la LTPV[^75] davart l’elavuraziun da datas.
 
 <sup>2</sup> L’obligaziun da secretezza e sias excepziuns tenor l’artitgel 74 LTPV valan er en il rom da l’incassament da la taxa.
 
-## 3. chapitel Taxas d’utilisaziun per la recepziun terrestra senza fil[^75]
+## 3. chapitel Taxas d’utilisaziun per la recepziun terrestra senza fil[^76]
 
-###### Art. 71 ...[^76]
+###### Art. 71 ...[^77]
 
 Ils chantuns pon prevair taxas per la recepziun da programs da radio e televisiun che vegnan derasads sin via terrestra e senza fil, e quai sin basa d’in mandat da distribuziun public.
 
@@ -1026,9 +1026,9 @@ Els dattan als emetturs da programs interessads:
 
 <sup>2</sup> Il DATEC maina ed actualisescha regularmain ina glista d’eveniments naziunals ed internaziunals d’ina impurtanza considerabla per la societad.
 
-<sup>3</sup> Las glistas che vegnan manadas dals stadis contractants da la Convenziun europeica dals 5 da matg 1989[^77] davart la televisiun transcunfinala èn impegnativas per ils emetturs da programs da televisiun svizzers en il stadi respectiv.
+<sup>3</sup> Las glistas che vegnan manadas dals stadis contractants da la Convenziun europeica dals 5 da matg 1989[^78] davart la televisiun transcunfinala èn impegnativas per ils emetturs da programs da televisiun svizzers en il stadi respectiv.
 
-## 2. chapitel Mesiras cunter la periclitaziun da la diversitad da las opiniuns e da las purschidas[^78]
+## 2. chapitel Mesiras cunter la periclitaziun da la diversitad da las opiniuns e da las purschidas[^79]
 
 ###### Art. 74 Periclitaziun da la diversitad d’opiniun e da purschida
 
@@ -1039,7 +1039,7 @@ Ina periclitaziun da la diversitad d’opiniun e da purschida datti, sche:
 - a. in emettur da programs fa abus da sia posiziun predominanta sin il martgà relevant;
 - b. in emettur da programs u in’autra interpresa ch’è activa sin il martgà da radio e televisiun fa abus da sia posiziun predominanta sin in u plirs martgads relevants per las medias.
 
-<sup>2</sup> Il DATEC consultescha la Cumissiun da concurrenza per giuditgar, sch’in emettur u ina interpresa ha ina posiziun dominanta sin il martgà en il senn da l’artitgel 4 alinea 2 da la Lescha da cartels dals 6 d’october 1995[^79]. La Cumissiun da concurrenza applitgescha ils princips da la legislaziun davart ils cartels e po publitgar sia posiziun.[^80]
+<sup>2</sup> Il DATEC consultescha la Cumissiun da concurrenza per giuditgar, sch’in emettur u ina interpresa ha ina posiziun dominanta sin il martgà en il senn da l’artitgel 4 alinea 2 da la Lescha da cartels dals 6 d’october 1995[^80]. La Cumissiun da concurrenza applitgescha ils princips da la legislaziun davart ils cartels e po publitgar sia posiziun.[^81]
 
 ###### Art. 75 Mesiras
 
@@ -1053,7 +1053,7 @@ El po pretender da l’emettur da programs u da l’interpresa pertutgada ch’e
 - b. prendia mesiras cunter in schurnalissem da concern, sco decretar ina charta per garantir la libertad redacziunala;
 - c. adatteschia, sche las mesiras èn evidentamain nunsuffizientas, las structuras da l’interpresa pertutgant sia gestiun e sia organisaziun.
 
-## 3. chapitel Scolaziun e furmaziun supplementara dal persunal da program[^81]
+## 3. chapitel Scolaziun e furmaziun supplementara dal persunal da program[^82]
 
 ###### Art. 76
 
@@ -1085,7 +1085,7 @@ Il Cussegl federal regla las premissas ed ils criteris da calculaziun ch’èn a
 
 <sup>1</sup> La fundaziun regla sia organisaziun e sias activitads en in reglament che sto vegnir approvà dal DATEC.
 
-<sup>2</sup> Il cussegl da fundaziun ha tuttina blers represchentants da la SSR sco represchentants dals ulteriurs emetturs svizzers. Ultra da quai vegnan elegidas autras persunas en il cussegl da fundaziun. I vegn guardà che las regiuns linguisticas e las schlattainas sajan represchentadas adequatamain en il cussegl da fundaziun.[^82]
+<sup>2</sup> Il cussegl da fundaziun ha tuttina blers represchentants da la SSR sco represchentants dals ulteriurs emetturs svizzers. Ultra da quai vegnan elegidas autras persunas en il cussegl da fundaziun. I vegn guardà che las regiuns linguisticas e las schlattainas sajan represchentadas adequatamain en il cussegl da fundaziun.[^83]
 
 <sup>3</sup> Il DATEC elegia il cussegl da fundaziun. El resguarda las propostas da las instanzas pertutgadas.
 
@@ -1095,7 +1095,7 @@ Il Cussegl federal regla las premissas ed ils criteris da calculaziun ch’èn a
 
 <sup>2</sup> Il Cussegl federal fixescha l’import il mument ch’el determinescha l’autezza da las taxas da radio e televisiun.
 
-<sup>3</sup> La Lescha da subvenziuns dals 5 d’october 1990[^83] è applitgabla. Las activitads tenor ils artitgels 78 e 79 ston vegnir separadas d’eventualas autras activitads en la contabilitad da la fundaziun e d’eventualas filialas.
+<sup>3</sup> La Lescha da subvenziuns dals 5 d’october 1990[^84] è applitgabla. Las activitads tenor ils artitgels 78 e 79 ston vegnir separadas d’eventualas autras activitads en la contabilitad da la fundaziun e d’eventualas filialas.
 
 # 6. titel Autoritad independenta da recurs davart radio e televisiun
 
@@ -1121,7 +1121,7 @@ A l’autoritad da recurs na dastgan betg appartegnair:
 
 L’autoritad da recurs è cumpetenta per:
 
-- a.[^84] tractar recurs concernent il cuntegn da publicaziuns redacziunalas sco er concernent la refusa da l’access al program u a l’ulteriura purschida publicistica da la SSR (art. 94–98);
+- a.[^85] tractar recurs concernent il cuntegn da publicaziuns redacziunalas sco er concernent la refusa da l’access al program u a l’ulteriura purschida publicistica da la SSR (art. 94–98);
 - b. eleger e survegliar ils posts da mediaziun (art. 91).
 
 <sup>2</sup> Ella fa mintga onn in rapport da lavur per mauns dal Cussegl federal.
@@ -1132,7 +1132,7 @@ L’autoritad da recurs è independenta e n’è betg liada a directivas da l’
 
 ###### Art. 85 Organisaziun
 
-<sup>1</sup> Sch’il Cussegl federal na prevesa betg reglas divergentas, è applitgabla l’Ordinaziun dals 3 da zercladur 1996[^85] davart las cumissiuns.
+<sup>1</sup> Sch’il Cussegl federal na prevesa betg reglas divergentas, è applitgabla l’Ordinaziun dals 3 da zercladur 1996[^86] davart las cumissiuns.
 
 <sup>2</sup> L’autoritad da recurs s’organisescha sezza. Ella decretescha in reglament davart sia organisaziun e sia gestiun. Quest reglament sto vegnir approvà dal Cussegl federal.
 
@@ -1146,15 +1146,15 @@ L’autoritad da recurs è independenta e n’è betg liada a directivas da l’
 
 ###### Art. 86 Princips
 
-<sup>1</sup> Il UFCOM guarda che questa lescha e las disposiziuns executivas, la concessiun sco er las convenziuns internaziunalas respectivas vegnian observadas. Per tractar recurs concernent il cuntegn da publicaziuns redacziunalas sco er concernent la refusa da l’access al program u a l’ulteriura purschida publicistica da la SSR (art. 83 al. 1 lit. a ed art. 94–98) è cumpetenta l’autoritad da recurs.[^86]
+<sup>1</sup> Il UFCOM guarda che questa lescha e las disposiziuns executivas, la concessiun sco er las convenziuns internaziunalas respectivas vegnian observadas. Per tractar recurs concernent il cuntegn da publicaziuns redacziunalas sco er concernent la refusa da l’access al program u a l’ulteriura purschida publicistica da la SSR (art. 83 al. 1 lit. a ed art. 94–98) è cumpetenta l’autoritad da recurs.[^87]
 
-<sup>2</sup> Mesiras da surveglianza che sa refereschan a la producziun ed a la preparaziun dals programs e da l’ulteriura purschida publicistica da la SSR sco er puras controllas da l’opportunitad n’èn betg admessas.[^87]
+<sup>2</sup> Mesiras da surveglianza che sa refereschan a la producziun ed a la preparaziun dals programs e da l’ulteriura purschida publicistica da la SSR sco er puras controllas da l’opportunitad n’èn betg admessas.[^88]
 
-<sup>3</sup> Las disposiziuns da la LFPA[^88] vegnan applitgadas per la procedura da surveglianza, sche la lescha qua avant maun na divergescha betg da quai.
+<sup>3</sup> Las disposiziuns da la LFPA[^89] vegnan applitgadas per la procedura da surveglianza, sche la lescha qua avant maun na divergescha betg da quai.
 
-<sup>4</sup> En la procedura da surveglianza da l’autoritad da recurs (art. 91–98) n’èn admessas naginas mesiras preventivas.[^89]
+<sup>4</sup> En la procedura da surveglianza da l’autoritad da recurs (art. 91–98) n’èn admessas naginas mesiras preventivas.[^90]
 
-<sup>5</sup> L’autoritad da recurs giuditgescha mo recurs concernent publicaziuns redacziunalas cumparidas e concernent la refusa da l’access al program u a l’ulteriura purschida publicistica da la SSR. Ella n’intervegn betg d’uffizi.[^90]
+<sup>5</sup> L’autoritad da recurs giuditgescha mo recurs concernent publicaziuns redacziunalas cumparidas e concernent la refusa da l’access al program u a l’ulteriura purschida publicistica da la SSR. Ella n’intervegn betg d’uffizi.[^91]
 
 ###### Art. 87 Publicitad
 
@@ -1166,7 +1166,7 @@ L’autoritad da recurs è independenta e n’è betg liada a directivas da l’
 
 <sup>1</sup> Las autoritads da surveglianza pon elavurar datas ch’èn spezialmain degnas da vegnir protegidas, sche quai è necessari per ademplir las incumbensas surdadas da questa lescha.
 
-<sup>2</sup> L’elavuraziun da datas tras las autoritads da surveglianza e la surveglianza respectiva sa drizzan tenor las disposiziuns da la Lescha federala dals 19 da zercladur 1992[^91] davart la protecziun da datas, che valan per ils organs federals.
+<sup>2</sup> L’elavuraziun da datas sa drizza tenor las disposiziuns da la LPD[^92] che valan per ils organs federals.[^93]
 
 ### 2. secziun Mesiras en cas da violaziun dal dretg
 
@@ -1183,7 +1183,7 @@ Sche l’autoritad da surveglianza constatescha ina violaziun dal dretg, po ella
   - 3. ch’ella consegnia a la Confederaziun las entradas finanzialas ch’ella ha obtegnì tras la violaziun;
 - b. proponer al DATEC da cumplettar la concessiun cun cundiziuns, da la restrenscher, da la suspender u da la retrair.
 
-<sup>2</sup> Sin dumonda da l’autoritad da recurs (art. 97 al. 4) po il DATEC scumandar il program u decretar cundiziuns per l’activitad da diffusiun.[^92]
+<sup>2</sup> Sin dumonda da l’autoritad da recurs (art. 97 al. 4) po il DATEC scumandar il program u decretar cundiziuns per l’activitad da diffusiun.[^94]
 
 ###### Art. 90 Sancziuns administrativas
 
@@ -1198,7 +1198,7 @@ L’autoritad da surveglianza po engrevgiar cun in import da fin 10 pertschient 
 - e. n’observa betg l’obligaziun da conceder il dretg da rapportar en cas d’eveniments publics (art. 72);
 - f. na conceda betg il liber access ad eveniments d’ina impurtanza considerabla per la societad (art. 73);
 - g. cuntrafa a mesiras en il senn da l’artitgel 75 (concentraziun da las medias);
-- h.[^93] ...
+- h.[^95] ...
 
 <sup>2</sup>
 
@@ -1221,7 +1221,7 @@ Cun in import fin 10 000 francs po vegnir engrevgià, tgi che n’ademplescha be
 
 <sup>3</sup> L’autoritad da surveglianza resguarda en spezial la grevezza da la cuntravenziun sco er las relaziuns finanzialas da la persuna giuridica u natirala sancziunada per fixar l’import da la sancziun.
 
-## 2. chapitel Surveglianza tras l’autoritad da recurs[^94]
+## 2. chapitel Surveglianza tras l’autoritad da recurs[^96]
 
 ### 1. secziun Procedura da reclamaziun tar il post da mediaziun
 
@@ -1236,12 +1236,12 @@ Cun in import fin 10 000 francs po vegnir engrevgià, tgi che n’ademplescha be
 Ils posts da mediaziun tractan reclamaziuns cunter:
 
 - a. emissiuns redacziunalas emessas pervia da violaziun dals artitgels 4 e 5 da questa lescha u dal dretg internaziunal ch’è impegnativ per ils emetturs da programs svizzers;
-- a<sup>bis</sup>.[^95] contribuziuns concepidas da la redacziun e cumparidas en l’ulteriura purschida publicistica da la SSR pervia da violaziun da l’artitgel 5*a*;
-- b.[^96] la refusa da l’access al program d’emetturs svizzers u a la part da l’ulteriura purschida publicistica da la SSR concepida da la redacziun.
+- a<sup>bis</sup>.[^97] contribuziuns concepidas da la redacziun e cumparidas en l’ulteriura purschida publicistica da la SSR pervia da violaziun da l’artitgel 5*a*;
+- b.[^98] la refusa da l’access al program d’emetturs svizzers u a la part da l’ulteriura purschida publicistica da la SSR concepida da la redacziun.
 
 <sup>4</sup> Ils posts da mediaziun da las regiuns linguisticas èn suttamess a la surveglianza da l’autoritad da recurs.
 
-###### Art. 92[^97] Reclamaziun
+###### Art. 92[^99] Reclamaziun
 
 <sup>1</sup>
 
@@ -1277,20 +1277,20 @@ Il post da mediaziun examinescha la fatschenta ed intermediescha tranter las par
 
 <sup>5</sup> Il post da mediaziun metta a quint ils custs che derivan da la liquidaziun a l’emettur da programs suenter avair tractà la reclamaziun. Sin dumonda dal post da mediaziun u da l’emettur po l’autoritad da recurs – en il cas d’ina reclamaziun da levsenn – adossar ils custs da procedura a quella persuna che ha inoltrà la reclamaziun.
 
-### 2. secziun Procedura da recurs tar l’autoritad da recurs[^98]
+### 2. secziun Procedura da recurs tar l’autoritad da recurs[^100]
 
 ###### Art. 94 Dretg da far recurs
 
 <sup>1</sup>
 
-Recurs cunter ina publicaziun redacziunala cumparida u cunter ina refusa da l’access pon vegnir inoltrads:[^99]
+Recurs cunter ina publicaziun redacziunala cumparida u cunter ina refusa da l’access pon vegnir inoltrads:[^101]
 
 - a. è stà participà a la procedura da reclamaziun davant il post da mediaziun; e
-- b.[^100] da persunas che cumprovan ina stretga relaziun tar l’object da las publicaziuns redacziunalas contestadas u da persunas, da las qualas la dumonda d’access (art. 91 al. 3 lit. b) è vegnida refusada.
+- b.[^102] da persunas che cumprovan ina stretga relaziun tar l’object da las publicaziuns redacziunalas contestadas u da persunas, da las qualas la dumonda d’access (art. 91 al. 3 lit. b) è vegnida refusada.
 
-<sup>2</sup> Er persunas natiralas che na cumprovan betg ina stretga relaziun tar l’object da las publicaziuns redacziunalas contestadas pon far recurs, sch’ellas preschentan almain 20 suttascripziuns.[^101]
+<sup>2</sup> Er persunas natiralas che na cumprovan betg ina stretga relaziun tar l’object da las publicaziuns redacziunalas contestadas pon far recurs, sch’ellas preschentan almain 20 suttascripziuns.[^103]
 
-<sup>3</sup> Persunas natiralas che fan in recurs tenor l’alinea 2, ston avair almain 18 onns ed avair il dretg da burgais svizzer ubain ina permissiun da domicil u da dimora.[^102]
+<sup>3</sup> Persunas natiralas che fan in recurs tenor l’alinea 2, ston avair almain 18 onns ed avair il dretg da burgais svizzer ubain ina permissiun da domicil u da dimora.[^104]
 
 <sup>4</sup> Recurs po far er il DATEC; en quest cas na valan betg las premissas tenor l’alinea 1.
 
@@ -1305,7 +1305,7 @@ Recurs cunter ina publicaziun redacziunala cumparida u cunter ina refusa da l’
 Il recurs sto inditgar curtamain:
 
 - a. en tge reguard che la publicaziun redacziunala contestada ha violà las disposiziuns davart il cuntegn tenor ils artitgels 4, 5 e 5*a* u il dretg internaziunal liant per ils emetturs da programs svizzers; u
-- b. quant enavant che la refusa da l’access (art. 91 al. 3 lit. b) cuntrafa al dretg.[^103]
+- b. quant enavant che la refusa da l’access (art. 91 al. 3 lit. b) cuntrafa al dretg.[^105]
 
 ###### Art. 96 Entrada en chaussa e correspundenza
 
@@ -1324,21 +1324,21 @@ Il recurs sto inditgar curtamain:
 L’autoritad da recurs constatescha, sche:
 
 - a. las publicaziuns redacziunalas contestadas han violà disposiziuns davart il cuntegn tenor ils artitgels 4, 5 e 5*a* u tenor il dretg internaziunal respectiv; u
-- b. la refusa da l’access (art. 91 al. 3 lit. b) cuntrafa al dretg.[^104]
+- b. la refusa da l’access (art. 91 al. 3 lit. b) cuntrafa al dretg.[^106]
 
 <sup>3</sup> Sche l’autoritad da recurs constatescha ina violaziun, po ella prender u proponer las mesiras previsas en l’artitgel 89.
 
-<sup>4</sup> En cas da grevas cuntravenziuns repetidas cunter las obligaziuns tenor l’artitgel 4 alineas 1 e 3 sco er tenor l’artitgel 5 concernent il program u cunter las obligaziuns correspundentas concernent l’ulteriura purschida publicistica da la SSR (art. 5*a*) po l’autoritad da recurs inoltrar al DATEC ina dumonda per in scumond d’emissiun (art. 89 al. 2).[^105]
+<sup>4</sup> En cas da grevas cuntravenziuns repetidas cunter las obligaziuns tenor l’artitgel 4 alineas 1 e 3 sco er tenor l’artitgel 5 concernent il program u cunter las obligaziuns correspundentas concernent l’ulteriura purschida publicistica da la SSR (art. 5*a*) po l’autoritad da recurs inoltrar al DATEC ina dumonda per in scumond d’emissiun (art. 89 al. 2).[^107]
 
 ###### Art. 98 Custs
 
 <sup>1</sup> La procedura da recurs davant l’autoritad da recurs è gratuita.
 
-<sup>2</sup> Per recurs da levsenn pon vegnir adossads ils custs da procedura a la persuna recurrenta. La LFPA[^106] è applitgabla.
+<sup>2</sup> Per recurs da levsenn pon vegnir adossads ils custs da procedura a la persuna recurrenta. La LFPA[^108] è applitgabla.
 
 ## 3. chapitel Protecziun giuridica
 
-###### Art. 99[^107]
+###### Art. 99[^109]
 
 <sup>1</sup> La protecziun giuridica sa drizza tenor las disposiziuns generalas da la giurisdicziun federala.
 
@@ -1367,7 +1367,7 @@ L’autoritad cumpetenta incassescha taxas administrativas en spezial per:
 
 ###### Art. 101 Cuntravenziuns
 
-<sup>1</sup> ...[^108]
+<sup>1</sup> ...[^110]
 
 <sup>2</sup> Cun ina multa da fin 100 000 francs vegn chastià tgi che cuntrafa intenziunadamain ad ina disposiziun en vigur da l’autoritad da surveglianza cumpetenta u ad ina decisiun en vigur da las instanzas da meds legals.
 
@@ -1377,9 +1377,9 @@ L’autoritad cumpetenta incassescha taxas administrativas en spezial per:
 
 ###### Art. 102 Cumpetenza e procedura
 
-<sup>1</sup> La persecuziun ed il giudicament d’acts chastiabels èn chaussa dal UFCOM. La Lescha federala dals 22 da mars 1974[^109] davart il dretg penal administrativ è applitgabla.
+<sup>1</sup> La persecuziun ed il giudicament d’acts chastiabels èn chaussa dal UFCOM. La Lescha federala dals 22 da mars 1974[^111] davart il dretg penal administrativ è applitgabla.
 
-<sup>2</sup> ...[^110]
+<sup>2</sup> ...[^112]
 
 # 10. titel Disposiziuns finalas
 
@@ -1389,25 +1389,25 @@ L’autoritad cumpetenta incassescha taxas administrativas en spezial per:
 
 Il Cussegl federal exequescha questa lescha, nun che las incumbensas sajan vegnidas surdadas ad in’autra autoritad. El decretescha las disposiziuns executivas. El po delegar al DATEC da decretar las prescripziuns administrativas e tecnicas.
 
-###### Art. 104 Cunvegnas internaziunalas[^111]
+###### Art. 104 Cunvegnas internaziunalas[^113]
 
 <sup>1</sup> Il Cussegl federal po concluder contracts internaziunals d’ina impurtanza limitada che pertutgan il champ d’applicaziun da questa lescha.
 
-<sup>2</sup> Il Cussegl federal po delegar al DATEC u al UFCOM la cumpetenza da concluder contracts internaziunals che reglan dumondas tecnicas u administrativas.[^112]
+<sup>2</sup> Il Cussegl federal po delegar al DATEC u al UFCOM la cumpetenza da concluder contracts internaziunals che reglan dumondas tecnicas u administrativas.[^114]
 
 ###### Art. 105 Aboliziun e midada dal dretg vertent
 
 L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta.
 
-###### Art. 106 Coordinaziun cun la midada dals 24 da mars 2006[^113] da la Lescha da telecommunicaziun dals 30 d’avrigl 1997 e cun la midada dals 24 da mars 2006 da la Lescha davart il Tribunal federal dals 17 da zercladur 2005
+###### Art. 106 Coordinaziun cun la midada dals 24 da mars 2006[^115] da la Lescha da telecommunicaziun dals 30 d’avrigl 1997 e cun la midada dals 24 da mars 2006 da la Lescha davart il Tribunal federal dals 17 da zercladur 2005
 
-<sup>1.</sup> Independentamain dal fatg, sche la lescha qua avant maun (LRTV) u sche la midada dals 24 da mars 2006 da la Lescha da telecommunicaziun dals 30 d’avrigl 1997*[^114]* entra en vigur sco emprim, sa cloma – cun l’entrada en vigur da la lescha che entra pli tard en vigur sco er sche omaduas leschas entran en vigur a medem temp – l’artitgel 56 alinea 4 LRTV*[^115]* sco suonda: ...
+<sup>1.</sup> Independentamain dal fatg, sche la lescha qua avant maun (LRTV) u sche la midada dals 24 da mars 2006 da la Lescha da telecommunicaziun dals 30 d’avrigl 1997[^116] entra en vigur sco emprim, sa cloma – cun l’entrada en vigur da la lescha che entra pli tard en vigur sco er sche omaduas leschas entran en vigur a medem temp – l’artitgel 56 alinea 4 LRTV[^117] sco suonda: ...
 
 #### Art. 56 al. 4
 
 ...
 
-<sup>2.</sup> e 3.*[^116]*
+<sup>2.</sup> e 3.[^118]
 
 ...
 
@@ -1415,7 +1415,7 @@ L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta.
 
 ###### Art. 107 Concessiuns da radio e televisiun
 
-<sup>1</sup> Las concessiuns per ils programs da radio e televisiun ch’èn vegnidas dadas sin fundament da la Lescha federala dals 21 da zercladur 1991[^117] davart radio e televisiun (LRTV 1991), valan vinavant – cun resalva da l’alinea 2 – fin a lur scadenza, sch’ils emetturs na desistan betg expressivamain da talas.
+<sup>1</sup> Las concessiuns per ils programs da radio e televisiun ch’èn vegnidas dadas sin fundament da la Lescha federala dals 21 da zercladur 1991[^119] davart radio e televisiun (LRTV 1991), valan vinavant – cun resalva da l’alinea 2 – fin a lur scadenza, sch’ils emetturs na desistan betg expressivamain da talas.
 
 <sup>2</sup> Suenter l’entrada en vigur da questa lescha po il Cussegl federal disdir las concessiuns da la SSR, da swissinfo/SRI, da la Teletext SA sco er da quels emetturs che organiseschan lur programs en collavuraziun cun la SSR tenor l’artitgel 31 alinea 3 LRTV 1991, per la fin d’in onn chalendar observond in termin da 9 mais per la disditga.
 
@@ -1429,11 +1429,11 @@ L’aboliziun e la midada dal dretg vertent vegnan regladas en l’agiunta.
 
 ###### Art. 108 Plan da rait d’emetturs
 
-Il Cussegl federal po prolungar u – suenter avair tadlà la Cumissiun federala da communicaziun – midar las directivas per la planisaziun da rait d’emetturs tenor l’artitgel 8 alinea 1 LRTV 1991[^118] fin maximalmain 5 onns suenter l’entrada en vigur da questa lescha.
+Il Cussegl federal po prolungar u – suenter avair tadlà la Cumissiun federala da communicaziun – midar las directivas per la planisaziun da rait d’emetturs tenor l’artitgel 8 alinea 1 LRTV 1991[^120] fin maximalmain 5 onns suenter l’entrada en vigur da questa lescha.
 
 ###### Art. 109 Contribuziuns or da las taxas da radio e televisiun
 
-<sup>1</sup> Ils emetturs da programs da radio e televisiun che survegnan il mument da l’entrada en vigur da questa lescha ina part dal retgav da las taxas da radio e televisiun tenor l’artitgel 17 alinea 2 LRTV 1991[^119], pon far valair vinavant in dretg d’ina part da la taxa fin a la scadenza da lur concessiun tenor l’artitgel 107. L’autorisaziun per ina part da la taxa e la calculaziun da la part sa drizzan tenor l’artitgel 17 alinea 2 da la LRTV 1991 sco er tenor l’artitgel 10 da l’Ordinaziun dals 6 d’october 1997[^120] davart radio e televisiun.
+<sup>1</sup> Ils emetturs da programs da radio e televisiun che survegnan il mument da l’entrada en vigur da questa lescha ina part dal retgav da las taxas da radio e televisiun tenor l’artitgel 17 alinea 2 LRTV 1991[^121], pon far valair vinavant in dretg d’ina part da la taxa fin a la scadenza da lur concessiun tenor l’artitgel 107. L’autorisaziun per ina part da la taxa e la calculaziun da la part sa drizzan tenor l’artitgel 17 alinea 2 da la LRTV 1991 sco er tenor l’artitgel 10 da l’Ordinaziun dals 6 d’october 1997[^122] davart radio e televisiun.
 
 <sup>2</sup> Il UFCOM po – en il rom da las premissas tenor l’alinea 1 – pajar parts da la taxa ad emetturs che han ina concessiun tenor la LRTV 1991 e che han cumenzà ad emetter suenter l’entrada en vigur da questa lescha.
 
@@ -1441,7 +1441,7 @@ Il Cussegl federal po prolungar u – suenter avair tadlà la Cumissiun federala
 
 <sup>4</sup> La regulaziun transitorica tenor l’alinea 1 finescha quel mument ch’i vegnan dadas las concessiuns cun dretg d’ina part da la taxa tenor ils artitgels 38–42, il pli tard dentant 5 onns suenter l’entrada en vigur da questa lescha.
 
-###### Art. 109a[^121] Surplis da las parts da la taxa
+###### Art. 109a[^123] Surplis da las parts da la taxa
 
 <sup>1</sup>
 
@@ -1456,11 +1456,11 @@ Ils surplis da las parts da la taxa per ils emetturs da programs regiunals e loc
 
 <sup>4</sup> Il UFCOM conceda sin dumonda las singulas contribuziuns tenor l’alinea 1. Il Cussegl federal regla las premissas ed ils criteris da calculaziun, tenor ils quals il UFCOM paja las contribuziuns.
 
-###### Art. 109b[^122] Introducziun da la taxa da radio e televisiun
+###### Art. 109b[^124] Introducziun da la taxa da radio e televisiun
 
 <sup>1</sup> Il Cussegl federal determinescha la data, a partir da la quala vegn incassada la nova taxa da radio e televisiun.
 
-<sup>2</sup> Fin lura vegn la taxa da recepziun per la recepziun privata e commerziala da programs incassada tenor il dretg vertent (art. 68–70 ed art. 101 al. 1 da la Lescha federala dals 24 da mars 2006[^123] davart radio e televisiun).
+<sup>2</sup> Fin lura vegn la taxa da recepziun per la recepziun privata e commerziala da programs incassada tenor il dretg vertent (art. 68–70 ed art. 101 al. 1 da la Lescha federala dals 24 da mars 2006[^125] davart radio e televisiun).
 
 <sup>3</sup> L’utilisaziun dal retgav da la taxa da recepziun sa drizza tenor las disposiziuns dal nov dretg davart la taxa da radio e televisiun.
 
@@ -1468,7 +1468,7 @@ Ils surplis da las parts da la taxa per ils emetturs da programs regiunals e loc
 
 <sup>5</sup> Per l’emprima perioda da la taxa d’interpresas po el fixar ina perioda da calculaziun che divergescha da l’artitgel 70 alinea 1.
 
-###### Art. 109c[^124] Chasadas privatas senza pussaivladads da recepziun
+###### Art. 109c[^126] Chasadas privatas senza pussaivladads da recepziun
 
 <sup>1</sup> Sin dumonda vegnan tut ils commembers d’ina chasada privata, nua che nagins apparats adattads per recepir programs da radio u televisiun n’èn pronts per il diever u en funcziun, dispensads da la taxa per ina perioda da taxaziun.
 
@@ -1486,7 +1486,7 @@ Ils surplis da las parts da la taxa per ils emetturs da programs regiunals e loc
 
 ###### Art. 110 Concessiuns da lingias
 
-<sup>1</sup> Las concessiuns existentas per l’ulteriura diffusiun da programs da radio e televisiun sur lingias tenor l’artitgel 39 LRTV 1991[^125] (concessiuns da lingias) restan valaivlas fin che lur possessurs survegnan ina concessiun da servetsch da telecommunicaziun tenor ils artitgels 4 ss. LTC[^126], il pli ditg dentant fin 2 onns suenter l’entrada en vigur da questa lescha.
+<sup>1</sup> Las concessiuns existentas per l’ulteriura diffusiun da programs da radio e televisiun sur lingias tenor l’artitgel 39 LRTV 1991[^127] (concessiuns da lingias) restan valaivlas fin che lur possessurs survegnan ina concessiun da servetsch da telecommunicaziun tenor ils artitgels 4 ss. LTC[^128], il pli ditg dentant fin 2 onns suenter l’entrada en vigur da questa lescha.
 
 <sup>2</sup>
 
@@ -1499,7 +1499,7 @@ Ils concessiunaris da lingias èn suttamess vinavant a:
 
 ###### Art. 111 Concessiuns da rediffusiun
 
-Las concessiuns existentas per la diffusiun senza fil da programs da radio e televisiun tenor l’artitgel 43 LRTV 1991[^127] (concessiuns da rediffusiun) restan valaivlas fin che lur possessur survegn ina concessiun da radiocommunicaziun e da servetschs da telecommunicaziun tenor ils artitgels 4 ss. respectivamain tenor ils artitgels 22 ss. LTC[^128], il pli ditg dentant fin 2 onns suenter l’entrada en vigur da la lescha.
+Las concessiuns existentas per la diffusiun senza fil da programs da radio e televisiun tenor l’artitgel 43 LRTV 1991[^129] (concessiuns da rediffusiun) restan valaivlas fin che lur possessur survegn ina concessiun da radiocommunicaziun e da servetschs da telecommunicaziun tenor ils artitgels 4 ss. respectivamain tenor ils artitgels 22 ss. LTC[^130], il pli ditg dentant fin 2 onns suenter l’entrada en vigur da la lescha.
 
 ###### Art. 112 Structura organisatorica da la SSR
 
@@ -1507,9 +1507,9 @@ La SSR sto realisar la structura organisatorica (art. 31–33) per il mument da 
 
 ###### Art. 113 Proceduras da surveglianza pendentas
 
-<sup>1</sup> Las proceduras ch’èn pendentas il mument da l’entrada en vigur da questa lescha tenor ils artitgels 56 ss. e 70 ss. da la LRTV 1991[^129] vegnan giuditgadas tras l’autoritad ch’è cumpetenta tenor il dretg nov. Il nov dretg processual sto vegnir applitgà.
+<sup>1</sup> Las proceduras ch’èn pendentas il mument da l’entrada en vigur da questa lescha tenor ils artitgels 56 ss. e 70 ss. da la LRTV 1991[^131] vegnan giuditgadas tras l’autoritad ch’è cumpetenta tenor il dretg nov. Il nov dretg processual sto vegnir applitgà.
 
-<sup>2</sup> Sche fatgs tenor il dretg da surveglianza èn capitads avant l’entrada en vigur da questa lescha e sch’ina procedura è pendenta, è applitgabla la LRTV 1991. Sche fatgs duran suenter l’entrada en vigur e sch’ina procedura è pendenta, vegnan giuditgadas quellas cuntravenziuns ch’èn capitadas avant l’entrada en vigur da questa lescha tenor la LRTV 1991. Resalvada resta l’applicaziun da l’artitgel 2 alinea 2 dal Cudesch penal[^130].
+<sup>2</sup> Sche fatgs tenor il dretg da surveglianza èn capitads avant l’entrada en vigur da questa lescha e sch’ina procedura è pendenta, è applitgabla la LRTV 1991. Sche fatgs duran suenter l’entrada en vigur e sch’ina procedura è pendenta, vegnan giuditgadas quellas cuntravenziuns ch’èn capitadas avant l’entrada en vigur da questa lescha tenor la LRTV 1991. Resalvada resta l’applicaziun da l’artitgel 2 alinea 2 dal Cudesch penal[^132].
 
 ###### Art. 114 Referendum ed entrada en vigur
 
@@ -1517,7 +1517,7 @@ La SSR sto realisar la structura organisatorica (art. 31–33) per il mument da 
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. d’avrigl 2007[^131]
+Data da l’entrada en vigur: 1. d’avrigl 2007[^133]
 
 Agiunta
 
@@ -1527,13 +1527,13 @@ Agiunta
 
 I
 
-La Lescha federala dals 21 da zercladur 1991[^132] davart radio e televisiun (LRTV) vegn abolida.
+La Lescha federala dals 21 da zercladur 1991[^134] davart radio e televisiun (LRTV) vegn abolida.
 
 II
 
 Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
-...[^133]
+...[^135]
 
 [^1]: SR 101
 [^2]: BBl 2003 1569
@@ -1599,39 +1599,39 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 [^62]: SR 172.021
 [^63]: SR 281.1
 [^64]: SR 235.1
-[^65]: SR 431.02
-[^66]: Expressiun tenor la cifra 16 da l’agiunta da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
-[^67]: SR 831.10
-[^68]: SR 641.20
-[^69]: SR 220
-[^70]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (obligaziun da las interpresas da pajar la taxa), en vigur dapi il 1. da schan. 2021 (AS 2021 239; BBl 2020 4485).
-[^71]: SR 281.1
-[^72]: SR 641.20
-[^73]: SR 172.021
-[^74]: SR 641.20
-[^75]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^76]: Abolì tras la cifra I da la LF dals 26 da sett. 2014, cun effect dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^77]: SR 0.784.405
-[^78]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^79]: SR 251
-[^80]: Versiun da la frasa tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^81]: Questa midada tenor la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017, concerna mo il text talian (AS 2016 689; BBl 2013 3729).
-[^82]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^83]: SR 616.1
-[^84]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^85]: [AS 1996 1651, 2000 1157, 2008 5949 cifra II. AS 2009 6137 cifra II 1]. Guardar ussa: ils art. 8a ss. da l’O dals 25 da nov. 1998 davart l’organisaziun da la regenza e da l’administraziun (SR 172.010.1).
-[^86]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^65]: Versiun da la segunda frasa tenor la cifra II 69 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^66]: SR 431.02
+[^67]: Expressiun tenor la cifra 16 da l’agiunta da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
+[^68]: SR 831.10
+[^69]: SR 641.20
+[^70]: SR 220
+[^71]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (obligaziun da las interpresas da pajar la taxa), en vigur dapi il 1. da schan. 2021 (AS 2021 239; BBl 2020 4485).
+[^72]: SR 281.1
+[^73]: SR 641.20
+[^74]: SR 172.021
+[^75]: SR 641.20
+[^76]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^77]: Abolì tras la cifra I da la LF dals 26 da sett. 2014, cun effect dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^78]: SR 0.784.405
+[^79]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^80]: SR 251
+[^81]: Versiun da la frasa tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^82]: Questa midada tenor la LF dals 20 da zer. 2014 davart il perfecziunament, en vigur dapi il 1. da schan. 2017, concerna mo il text talian (AS 2016 689; BBl 2013 3729).
+[^83]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^84]: SR 616.1
+[^85]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^86]: [AS 1996 1651, 2000 1157, 2008 5949 cifra II. AS 2009 6137 cifra II 1]. Guardar ussa: ils art. 8a ss. da l’O dals 25 da nov. 1998 davart l’organisaziun da la regenza e da l’administraziun (SR 172.010.1).
 [^87]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^88]: SR 172.021
-[^89]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^88]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^89]: SR 172.021
 [^90]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^91]: SR 235.1
-[^92]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^93]: Abolì tras la cifra I da la LF dals 26 da sett. 2014, cun effect dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^91]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^92]: SR 235.1
+[^93]: Versiun tenor la cifra II 69 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
 [^94]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^95]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^95]: Abolì tras la cifra I da la LF dals 26 da sett. 2014, cun effect dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
 [^96]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^97]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^97]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
 [^98]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
 [^99]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
 [^100]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
@@ -1640,31 +1640,33 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 [^103]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
 [^104]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
 [^105]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^106]: SR 172.021
+[^106]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
 [^107]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^108]: Abolì tras la cifra I da la LF dals 26 da sett. 2014, cun effect dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^109]: SR 313.0
+[^108]: SR 172.021
+[^109]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
 [^110]: Abolì tras la cifra I da la LF dals 26 da sett. 2014, cun effect dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^111]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^112]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^113]: AS 2007 921
-[^114]: SR 784.10
-[^115]: Integrà text qua survart.
-[^116]: Las midadas pon vegnir consultadas en la AS 2007 737.
-[^117]: [AS 1992 601; 1993 3354; 1997 2187 agiunta cifra 4; 2000 1891 cifra VIII 2; 2001 2790 agiunta cifra 2; 2002 1904 art. 36 cifra 2; 2004 297 cifra I 3, 1633 cifra I 9, 4929 art. 21 cifra 3; 2006 1039 art. 2]
-[^118]: [AS 1992 601; 1993 3354; 1997 2187 agiunta cifra 4; 2000 1891 cifra VIII 2; 2001 2790 agiunta cifra 2; 2002 1904 art. 36 cifra 2; 2004 297 cifra I 3, 1633 cifra I 9, 4929 art. 21 cifra 3; 2006 1039 art. 2]
+[^111]: SR 313.0
+[^112]: Abolì tras la cifra I da la LF dals 26 da sett. 2014, cun effect dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^113]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^114]: Versiun tenor la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
+[^115]: AS 2007 921
+[^116]: SR 784.10
+[^117]: Integrà text qua survart.
+[^118]: Las midadas pon vegnir consultadas en la AS 2007 737.
 [^119]: [AS 1992 601; 1993 3354; 1997 2187 agiunta cifra 4; 2000 1891 cifra VIII 2; 2001 2790 agiunta cifra 2; 2002 1904 art. 36 cifra 2; 2004 297 cifra I 3, 1633 cifra I 9, 4929 art. 21 cifra 3; 2006 1039 art. 2]
-[^120]: [AS 1997 2903, 2004 4531, 2006 4395]
-[^121]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^122]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^123]: AS 2007 737
+[^120]: [AS 1992 601; 1993 3354; 1997 2187 agiunta cifra 4; 2000 1891 cifra VIII 2; 2001 2790 agiunta cifra 2; 2002 1904 art. 36 cifra 2; 2004 297 cifra I 3, 1633 cifra I 9, 4929 art. 21 cifra 3; 2006 1039 art. 2]
+[^121]: [AS 1992 601; 1993 3354; 1997 2187 agiunta cifra 4; 2000 1891 cifra VIII 2; 2001 2790 agiunta cifra 2; 2002 1904 art. 36 cifra 2; 2004 297 cifra I 3, 1633 cifra I 9, 4929 art. 21 cifra 3; 2006 1039 art. 2]
+[^122]: [AS 1997 2903, 2004 4531, 2006 4395]
+[^123]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
 [^124]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
-[^125]: [AS 1992 601; 1993 3354; 1997 2187 agiunta cifra 4; 2000 1891 cifra VIII 2; 2001 2790 agiunta cifra 2; 2002 1904 art. 36 cifra 2; 2004 297 cifra I 3, 1633 cifra I 9, 4929 art. 21 cifra 3; 2006 1039 art. 2]
-[^126]: SR 784.10
+[^125]: AS 2007 737
+[^126]: Integrà tras la cifra I da la LF dals 26 da sett. 2014, en vigur dapi il 1. da fan. 2016 (AS 2016 2131; BBl 2013 4975).
 [^127]: [AS 1992 601; 1993 3354; 1997 2187 agiunta cifra 4; 2000 1891 cifra VIII 2; 2001 2790 agiunta cifra 2; 2002 1904 art. 36 cifra 2; 2004 297 cifra I 3, 1633 cifra I 9, 4929 art. 21 cifra 3; 2006 1039 art. 2]
 [^128]: SR 784.10
 [^129]: [AS 1992 601; 1993 3354; 1997 2187 agiunta cifra 4; 2000 1891 cifra VIII 2; 2001 2790 agiunta cifra 2; 2002 1904 art. 36 cifra 2; 2004 297 cifra I 3, 1633 cifra I 9, 4929 art. 21 cifra 3; 2006 1039 art. 2]
-[^130]: SR 311.0
-[^131]: COCF dals 9 da mars 2007.
-[^132]: [AS 1992 601; 1993 3354; 1997 2187 agiunta cifra 4; 2000 1891 cifra VIII 2; 2001 2790 agiunta cifra 2; 2002 1904 art. 36 cifra 2; 2004 297 cifra I 3, 1633 cifra I 9, 4929 art. 21 cifra 3; 2006 1039 art. 2]
-[^133]: Las midadas pon vegnir consultadas en la AS 2007 737.
+[^130]: SR 784.10
+[^131]: [AS 1992 601; 1993 3354; 1997 2187 agiunta cifra 4; 2000 1891 cifra VIII 2; 2001 2790 agiunta cifra 2; 2002 1904 art. 36 cifra 2; 2004 297 cifra I 3, 1633 cifra I 9, 4929 art. 21 cifra 3; 2006 1039 art. 2]
+[^132]: SR 311.0
+[^133]: COCF dals 9 da mars 2007.
+[^134]: [AS 1992 601; 1993 3354; 1997 2187 agiunta cifra 4; 2000 1891 cifra VIII 2; 2001 2790 agiunta cifra 2; 2002 1904 art. 36 cifra 2; 2004 297 cifra I 3, 1633 cifra I 9, 4929 art. 21 cifra 3; 2006 1039 art. 2]
+[^135]: Las midadas pon vegnir consultadas en la AS 2007 737.
