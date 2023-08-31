@@ -4,8 +4,8 @@ sr: "363.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/812"
 title: "Ordinanza del 3 dicembre 2004 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Ordinanza sui profili del DNA)"
 lang: "it"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2004-812-20230801-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2004-812-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sull’utilizzo di profili del DNA nel procedimento penale e per l�
 
 (Ordinanza sui profili del DNA)
 
-del 3 dicembre 2004 (Stato 1° agosto 2023)
+del 3 dicembre 2004 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -145,7 +145,7 @@ L’autorità che ordina la misura informa fedpol entro sei mesi dal momento del
 
 ###### Art. 8[^26] Principio
 
-<sup>1</sup> Fedpol è detentore del sistema d’informazione ai sensi della legge federale del 19 giugno 1992[^27] sulla protezione dei dati ed è responsabile della sua intera gestione.
+<sup>1</sup> Fedpol è l’organo federale titolare del sistema d’informazione.[^27]
 
 <sup>2</sup> Emana un regolamento per il trattamento.
 
@@ -290,11 +290,11 @@ Quando fedpol riceve il profilo del DNA di una persona nell’ambito della coope
 
 ###### Art. 17 Protezione dei dati e segreto d’ufficio[^44]
 
-<sup>1</sup> Il trattamento dei dati in base alla presente ordinanza è retto dalle disposizioni della legge federale del 19 giugno 1992[^45] sulla protezione dei dati.
+<sup>1</sup> Il trattamento dei dati in base alla presente ordinanza è retto dalle disposizioni della legge federale del 25 settembre 2020[^45] sulla protezione dei dati (LPD).[^46]
 
 <sup>2</sup> Chiunque tratta dati nel sistema d’informazione si accerta della loro esattezza.
 
-<sup>3</sup> I collaboratori dei laboratori sono tenuti al segreto conformemente all’articolo 35 della legge federale del 19 giugno 1992 sulla protezione dei dati. Se occupano una funzione ufficiale, sono inoltre soggetti al segreto d’ufficio ai sensi dell’articolo 320 del Codice penale[^46].[^47]
+<sup>3</sup> Alla violazione dell’obbligo professionale al segreto dei collaboratori dei laboratori si applica l’articolo 62 LPD.[^47] Se occupano una funzione ufficiale, sono inoltre soggetti al segreto d’ufficio ai sensi dell’articolo 320 del Codice penale[^48].[^49]
 
 ###### Art. 18 Pianificazione e statistica
 
@@ -304,7 +304,7 @@ Quando fedpol riceve il profilo del DNA di una persona nell’ambito della coope
 
 <sup>3</sup> Il fedpol mette a disposizione dell’Ufficio federale di statistica, in forma anonimizzata, i dati del sistema d’informazione necessari all’adempimento dei suoi compiti.
 
-###### Art. 18a[^48] Messa a disposizione di dati del sistema d’informazione per scopi di ricerca
+###### Art. 18a[^50] Messa a disposizione di dati del sistema d’informazione per scopi di ricerca
 
 <sup>1</sup> Su richiesta dell’istituzione responsabile dell’esecuzione del progetto di ricerca, fedpol può mettere a disposizione, sotto forma anonimizzata e per scopi di ricerca, dati tratti dall’indice delle persone e dall’indice delle tracce del sistema d’informazione.
 
@@ -321,8 +321,8 @@ Con l’istituzione responsabile concorda per iscritto:
 
 La sicurezza dei dati è disciplinata:
 
-- a. dagli articoli 20–23 dell’ordinanza del 14 giugno 1993[^49] relativa alla legge federale sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^50] sui ciber-rischi.[^51]
+- a.[^51] dagli articoli 1–4 e 6 dell’ordinanza del 31 agosto 2022[^52] sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^53] sui ciber-rischi.[^54]
 
 <sup>2</sup> I Cantoni garantiscono la sicurezza dei dati nel loro settore conformemente alle disposizioni di cui al capoverso 1. Sono fatte salve disposizioni cantonali più restrittive in materia di protezione dei dati.
 
@@ -336,17 +336,17 @@ Il DFGP e i Cantoni eseguono la presente ordinanza nei loro rispettivi settori.
 
 ###### Art. 21 Modifica del diritto vigente
 
-...[^52]
+...[^55]
 
 ###### Art. 22 Disposizioni transitorie
 
-<sup>1</sup> Entro il 31 dicembre 2009 i Cantoni comunicano al fedpol la data di cancellazione per ogni profilo del DNA registrato nel sistema d’informazione e allestito in base all’ordinanza SIDNA del 31 maggio 2000[^53].
+<sup>1</sup> Entro il 31 dicembre 2009 i Cantoni comunicano al fedpol la data di cancellazione per ogni profilo del DNA registrato nel sistema d’informazione e allestito in base all’ordinanza SIDNA del 31 maggio 2000[^56].
 
 <sup>2</sup> In casi motivati, il DFGP può concedere una proroga.
 
-###### Art. 22a[^54] Valutazione delle modifiche del 17 dicembre 2021[^55] della legge sui profili del DNA
+###### Art. 22a[^57] Valutazione delle modifiche del 17 dicembre 2021[^58] della legge sui profili del DNA
 
-<sup>1</sup> I pubblici ministeri dei Cantoni, il Ministero pubblico della Confederazione e l’Uditore in capo della giustizia militare comunicano a fedpol, in vista della valutazione secondo l’articolo 20*a* della legge sui profili del DNA, le decisioni pronunciate in virtù degli articoli 255 capoverso 3, 256, 258*a* o 258*b* CPP[^56] o degli articoli 73*s* capoverso 2, 73*t*, 73*w* o 73*x* della Procedura penale militare del 23 marzo 1979[^57]. Le comunicazioni avvengono sotto forma anonimizzata con indicazione del numero del caso.
+<sup>1</sup> I pubblici ministeri dei Cantoni, il Ministero pubblico della Confederazione e l’Uditore in capo della giustizia militare comunicano a fedpol, in vista della valutazione secondo l’articolo 20*a* della legge sui profili del DNA, le decisioni pronunciate in virtù degli articoli 255 capoverso 3, 256, 258*a* o 258*b* CPP[^59] o degli articoli 73*s* capoverso 2, 73*t*, 73*w* o 73*x* della Procedura penale militare del 23 marzo 1979[^60]. Le comunicazioni avvengono sotto forma anonimizzata con indicazione del numero del caso.
 
 <sup>2</sup> Fedpol può chiedere informazioni supplementari ai servizi di polizia scientifica dei Cantoni, all’Ufficio di coordinamento e ai laboratori che trattano mandati di analisi per conto delle autorità di cui al capoverso 1.
 
@@ -382,12 +382,12 @@ La presente ordinanza entra in vigore il 1° gennaio 2005.
 [^24]: Introdotto dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
 [^25]: Nuovo testo giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
 [^26]: Nuovo testo giusta il n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3467).
-[^27]: RS 235.1
+[^27]: Nuovo testo giusta l’all. 2 n. II 47 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^28]: Introdotto dal n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3467).
 [^29]: Introdotto dal n. I dell’O del 22 ott. 2014 (RU 2014 3467). Nuovo testo giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
 [^30]: Introdotto dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
 [^31]: Introdotto dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
-[^32]: Nuova espressione giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325). Di detta mod. é tenuto conto in tutto il presente testo.
+[^32]: Nuova espr. giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325). Di detta mod. é tenuto conto in tutto il presente testo.
 [^33]: Nuovo testo giusta il n. I 14 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
 [^34]: Nuovo testo giusta il n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3467).
 [^35]: Nuovo testo giusta il n. I dell’O del 22 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3467).
@@ -401,15 +401,18 @@ La presente ordinanza entra in vigore il 1° gennaio 2005.
 [^43]: Nuovo testo giusta il n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
 [^44]: Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005 (RU 2005 3337).
 [^45]: RS 235.1
-[^46]: RS 311.0
-[^47]: Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005 (RU 2005 3337).
-[^48]: Introdotto dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
-[^49]: RS 235.11
-[^50]: RS 120.73
-[^51]: Nuovo testo giusta l’all. n. 23 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^52]: Le mod. possono essere consultate alla RU 2004 5279.
-[^53]: [RU 2000 1715, 2002 111 art. 19 n. 1]
-[^54]: Introdotto dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
-[^55]: RU 2023 309
-[^56]: RS 312.0
-[^57]: RS 322.1
+[^46]: Nuovo testo giusta l’all. 2 n. II 47 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^47]: Nuovo testo giusta l’all. 2 n. II 47 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^48]: RS 311.0
+[^49]: Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005 (RU 2005 3337).
+[^50]: Introdotto dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
+[^51]: Nuovo testo giusta l’all. 2 n. II 47 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^52]: RS 235.11
+[^53]: RS 120.73
+[^54]: Nuovo testo giusta l’all. n. 23 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^55]: Le mod. possono essere consultate alla RU 2004 5279.
+[^56]: [RU 2000 1715, 2002 111 art. 19 n. 1]
+[^57]: Introdotto dal n. I dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
+[^58]: RU 2023 309
+[^59]: RS 312.0
+[^60]: RS 322.1
