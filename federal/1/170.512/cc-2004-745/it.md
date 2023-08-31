@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Legge federale del 18 giugno 2004 sulle raccolte del diritto federale e sul Foglio federale (Legge sulle pubblicazioni ufficiali, LPubb)"
 short: "LPubb"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2004-745-20220701-it-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2004-745-20230901-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale<br>sulle raccolte del diritto federale e sul Foglio federale
 
-(Legge sulle pubblicazioni ufficiali, LPubb)**[^1]**
+(Legge sulle pubblicazioni ufficiali, LPubb)[^1]
 
-del 18 giugno 2004 (Stato 1° luglio 2022)
+del 18 giugno 2004 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -240,34 +240,34 @@ Il Consiglio federale stabilisce le misure necessarie volte a garantire l’aute
 
 ###### Art. 16b[^41] Protezione dei dati
 
-<sup>1</sup> Le pubblicazioni secondo la presente legge possono contenere dati personali; possono in particolare contenere anche dati personali degni di particolare protezione secondo l’articolo 3 lettera c della legge federale del 19 giugno 1992[^42] sulla protezione dei dati, sempre che questo sia necessario per una pubblicazione prevista in una legge federale.
+<sup>1</sup> Le pubblicazioni secondo la presente legge possono contenere dati personali; possono in particolare contenere anche dati personali degni di particolare protezione secondo l’articolo 5 lettera c della legge federale del 25 settembre 2020[^42] sulla protezione dei dati, sempre che questo sia necessario per una pubblicazione prevista in una legge federale.[^43]
 
 <sup>2</sup> I testi contenenti dati personali degni di particolare protezione non devono rimanere pubblicamente accessibili in linea o contenere più informazioni di quanto sia giustificato dal loro scopo.
 
 <sup>3</sup> Il Consiglio federale stabilisce le altre misure necessarie per assicurare la protezione dei dati personali degni di particolare protezione nell’ambito della pubblicazione in linea; a tal fine tiene conto dello stato della tecnica.
 
-###### Art. 17[^43]
+###### Art. 17[^44]
 
-###### Art. 18[^44] Consultazione
+###### Art. 18[^45] Consultazione
 
 Presso la Cancelleria federale e le sedi designate dai Cantoni si possono consultare:
 
 - a. i contenuti della piattaforma di pubblicazione; e
 - b. gli atti normativi pubblicati in via straordinaria che non sono ancora stati inseriti nella RU (art. 7 cpv. 4).
 
-###### Art. 19[^45] Emolumenti
+###### Art. 19[^46] Emolumenti
 
 <sup>1</sup> La consultazione della piattaforma di pubblicazione e la consultazione secondo l’articolo 18 sono gratuite.
 
 <sup>2</sup> Il Consiglio federale determina gli emolumenti per la fornitura dei testi stampati e dei dati elettronici secondo la presente legge.
 
-###### Art. 19a[^46] Terzi offerenti
+###### Art. 19a[^47] Terzi offerenti
 
 Il Consiglio federale può prevedere condizioni particolari per terzi offerenti, in particolare oneri per lo sfruttamento di dati.
 
 # Sezione 6: Disposizioni finali
 
-###### Art. 19b[^47] Esecuzione
+###### Art. 19b[^48] Esecuzione
 
 <sup>1</sup> La Cancelleria federale gestisce la piattaforma di pubblicazione.
 
@@ -275,13 +275,13 @@ Il Consiglio federale può prevedere condizioni particolari per terzi offerenti,
 
 ###### Art. 20 Diritto previgente: abrogazione
 
-La legge del 21 marzo 1986[^48] sulle pubblicazioni ufficiali è abrogata.
+La legge del 21 marzo 1986[^49] sulle pubblicazioni ufficiali è abrogata.
 
 ###### Art. 21 Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^49]
+…[^50]
 
 ###### Art. 22 Referendum ed entrata in vigore
 
@@ -289,7 +289,7 @@ Le leggi federali qui appresso sono modificate come segue:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2005[^50]
+Data dell’entrata in vigore: 1° gennaio 2005[^51]
 
 [^1]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^2]: RS 101
@@ -323,21 +323,22 @@ Data dell’entrata in vigore: 1° gennaio 2005[^50]
 [^30]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^31]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° lug. 2022 (RU 2015 3977; 2021 693; FF 2013 6069).
 [^32]: RS 172.061 e 172.061.1
-[^33]: Introdotto dal n. III della LF del 26 set. 2014, in vigore dal 1° apr. 2016 (RU 20153977, 2016 925; FF 2013 6069 7619).
+[^33]: Introdotto dal n. III della LF del 26 set. 2014, in vigore dal 1° apr. 2016 (RU 2015 3977, 2016 925; FF 2013 6069 7619).
 [^34]: RS 441.1
 [^35]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^36]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^37]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^38]: Abrogato dall’all. n. II 1 della L del 5 ott. 2007 sulle lingue (RU 2009 6605). Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^38]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^39]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^40]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^41]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^42]: RS 235.1
-[^43]: Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^44]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^43]: Nuovo testo giusta l’all. 1 n. II 11 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^44]: Abrogato dal n. I della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^45]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^46]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^46]: Nuovo testo giusta il n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
 [^47]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^48]: [RU 1987 600]
-[^49]: Le mod. possono essere consultate alla RU 2004 4929.
-[^50]: DCF del 18 giu. 2004.
+[^48]: Introdotto dal n. I della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^49]: [RU 1987 600]
+[^50]: Le mod. possono essere consultate alla RU 2004 4929.
+[^51]: DCF del 18 giu. 2004.

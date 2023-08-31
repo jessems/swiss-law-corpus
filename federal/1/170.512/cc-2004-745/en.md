@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/745"
 title: "Federal Act of 18 June 2004 on the Compilations of Federal Legislation and the Federal Gazette (Publications Act, PublA)"
 short: "PublA"
 lang: "en"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20220701/en/xml/fedlex-data-admin-ch-eli-cc-2004-745-20220701-en-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/745/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2004-745-20230901-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on the Compilations of Federal Legislation <br>and the Federal G
 
 (Publications Act, PublA)
 
-of 18 June 2004 (Status as of 1 July 2022)
+of 18 June 2004 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -242,34 +242,34 @@ The Federal Council shall determine the measures required to guarantee the authe
 
 ###### Art. 16b[^40] Data protection
 
-<sup>1</sup> Publications under this Act may contain personal data; in particular, they may also contain sensitive personal data in terms of Article 3 letter c of the Federal Act of 19 June 1992[^41] on Data Protection, where this is required for a publication provided for in a federal act.
+<sup>1</sup> Publications under this Act may contain personal data; in particular, they may also contain sensitive personal data in terms of Article 5 letter c of the Data Protection Act of 25 September 2020[^41] where this is required for a publication provided for in a federal act.[^42]
 
 <sup>2</sup> Texts that contain sensitive personal data may not be made publicly available online for longer or contain more information than their purpose requires.
 
 <sup>3</sup> The Federal Council shall determine any further measures required in order to ensure the protection of sensitive personal data in online publications; in doing so, it shall take account of the state of the art.
 
-###### Art. 17[^42]
+###### Art. 17[^43]
 
-###### Art. 18[^43] Inspection
+###### Art. 18[^44] Inspection
 
 The following may be inspected at the Federal Chancellery and at the offices designated by the cantons:
 
 - a. the content on the publications platform; and
 - b. enactments published under the exceptional procedure that have not yet been included in the AS (Art. 7 para. 4).
 
-###### Art. 19[^44] Fees
+###### Art. 19[^45] Fees
 
 <sup>1</sup> Consultation of the publications platform and inspections in terms of Article 18 are free of charge.
 
 <sup>2</sup> The Federal Council shall regulate the fees for the provision of printed texts and electronic data under this Act.
 
-###### Art. 19a[^45] Third-party suppliers
+###### Art. 19a[^46] Third-party suppliers
 
 The Federal Council may make third party suppliers subject to special conditions, in particular in relation to the use of data.
 
 # Section 6 Final Provisions
 
-###### Art. 19b[^46] Implementation
+###### Art. 19b[^47] Implementation
 
 <sup>1</sup> The Federal Chancellery manages the publications platform.
 
@@ -277,13 +277,13 @@ The Federal Council may make third party suppliers subject to special conditions
 
 ###### Art. 20 Repeal of current legislation
 
-The Publications Act of 21 March 1986[^47] is repealed.
+The Publications Act of 21 March 1986[^48] is repealed.
 
 ###### Art. 21 Amendment of current legislation
 
 The following federal acts are amended as follows:
 
-…[^48]
+…[^49]
 
 ###### Art. 22 Referendum and commencement
 
@@ -291,7 +291,7 @@ The following federal acts are amended as follows:
 
 <sup>2</sup> The Federal Council shall determine the date on which this Act comes into force.
 
-Commencement date: 1 January 2005[^49]
+Commencement date: 1 January 2005[^50]
 
 [^1]: SR 101
 [^2]: BBl 2003 7711
@@ -334,11 +334,12 @@ Commencement date: 1 January 2005[^49]
 [^39]: Inserted by No I of the FA of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^40]: Inserted by No I of the FA of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^41]: SR 235.1
-[^42]: Repealed by No I of the FA of 26 Sept. 2014, with effect from 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
-[^43]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
+[^42]: Amended by Annex 1 No II 11 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^43]: Repealed by No I of the FA of 26 Sept. 2014, with effect from 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^44]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
-[^45]: Inserted by No I of the FA of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
+[^45]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
 [^46]: Inserted by No I of the FA of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
-[^47]: [AS 1987 600]
-[^48]: The amendments may be consulted under AS 2004 4929.
-[^49]: FCD of 17 Nov. 2004.
+[^47]: Inserted by No I of the FA of 26 Sept. 2014, in force since 1 Jan. 2016 (AS 2015 3977; BBl 2013 7057).
+[^48]: [AS 1987 600]
+[^49]: The amendments may be consulted under AS 2004 4929.
+[^50]: FCD of 17 Nov. 2004.
