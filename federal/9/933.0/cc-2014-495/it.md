@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/495"
 title: "Legge federale del 21 marzo 2014 concernente i prodotti da costruzione (Legge sui prodotti da costruzione, LProdC)"
 short: "LProdC"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/495/20141001/it/xml/fedlex-data-admin-ch-eli-cc-2014-495-20141001-it-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/495/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2014-495-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>concernente i prodotti da costruzione
 
 (Legge sui prodotti da costruzione, LProdC)
 
-del 21 marzo 2014 (Stato 1° ottobre 2014)
+del 21 marzo 2014 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -85,9 +85,9 @@ Nella presente legge s’intende per:
 - 26. «controllo della produzione in fabbrica»: il controllo interno permanente e documentato della produzione in una fabbrica, conformemente alle pertinenti specifiche tecniche armonizzate;
 - 27. «microimpresa»: un’impresa di qualsiasi forma giuridica che esercita un’attività economica, occupa meno di dieci persone e realizza un fatturato annuo oppure un totale di bilancio annuo non superiore a tre milioni di franchi.
 
-# Sezione 2: Condizioni per l’immissione in commercio e la messa a disposizione sul mercato di prodotti da costruzione
+# Sezione 2: Condizioni per l’immissione in commercio e la messa a disposizione<br>sul mercato di prodotti da costruzione
 
-###### Art. 3 Caratteristiche essenziali dei prodotti da costruzione e requisiti di base delle opere di costruzione
+###### Art. 3 Caratteristiche essenziali dei prodotti da costruzione e requisiti<br>di base delle opere di costruzione
 
 <sup>1</sup> Nel complesso e nelle loro singole parti, le opere di costruzione devono essere adatte all’uso cui sono destinate; occorre in particolare tenere conto della salute e della sicurezza delle persone durante l’intero ciclo di vita delle opere.
 
@@ -97,7 +97,7 @@ Fatta salva l’ordinaria manutenzione, le opere di costruzione devono soddisfar
 
 - a. resistenza meccanica e stabilità;
 - b. sicurezza in caso d’incendio;
-- c. igiene, salute e protezione dell’ambiente;
+- c. igiene, salute e protezione dell'ambiente;
 - d. sicurezza nell’uso e accessibilità;
 - e. protezione contro il rumore;
 - f. risparmio energetico e ritenzione del calore;
@@ -188,7 +188,7 @@ Il Consiglio federale può definire:
 
 ###### Art. 9 Presunzione di conformità e inversione dell’onere della prova
 
-Se un prodotto da costruzione è conforme alla presente legge e alle sue disposizioni d’esecuzione per quanto riguarda i rischi che comporta, si presume che rispetti l’obbligo generale di sicurezza secondo l’articolo 4.
+Se un prodotto da costruzione è conforme alla presente legge e alle sue disposizioni d’esecuzione per quanto riguarda i rischi che comporta, si presume che rispetti l'obbligo generale di sicurezza secondo l’articolo 4.
 
 # Sezione 3: Prescrizioni per gli operatori economici
 
@@ -228,7 +228,7 @@ Per un periodo stabilito dal Consiglio federale, gli operatori economici, su ric
 
 <sup>2</sup> Se non è in vigore o in corso d’elaborazione alcuna specifica tecnica armonizzata, previa consultazione degli uffici federali interessati e della Commissione federale dei prodotti da costruzione, l’UFCL può designare altre norme tecniche che contengono procedure di valutazione per certificare i requisiti di sicurezza secondo l’articolo 4 capoverso 3.
 
-###### Art. 13 Valutazione tecnica in base a un documento per la valutazione europea
+###### Art. 13 Valutazione tecnica in base a un documento<br>per la valutazione europea
 
 <sup>1</sup> Se un prodotto da costruzione non rientra o non rientra interamente nell’ambito di applicazione di una norma tecnica armonizzata, il fabbricante può chiedere a un organismo di valutazione tecnica di cui all’articolo 17 una valutazione tecnica europea.
 
@@ -252,7 +252,7 @@ Il Consiglio federale disciplina:
 
 <sup>3</sup> Se l’UFCL ha designato un documento per la valutazione europea, può essere rilasciata una valutazione tecnica europea anche nel caso in cui sia stato conferito un mandato relativo a una norma armonizzata, tuttavia al più tardi nel momento in cui una norma armonizzata designata può essere applicata per la prima volta per redigere una dichiarazione di prestazione relativa a un prodotto da costruzione che rientra nel suo ambito di applicazione.
 
-# Sezione 5: Organismi designati, organismi di valutazione tecnica e punto di contatto per prodotti
+# Sezione 5: Organismi designati, organismi di valutazione tecnica <br>e punto di contatto per prodotti
 
 ###### Art. 15 Organismi designati
 
@@ -301,7 +301,7 @@ L’UFCL è organizzato e gestito in modo da:
 
 <sup>7</sup> Il Consiglio federale definisce i requisiti che gli organismi di valutazione tecnica devono soddisfare e disciplina la procedura di nomina di tali organismi.
 
-###### Art. 18 Indennità per il coordinamento degli organismi di valutazione tecnica
+###### Art. 18 Indennità per il coordinamento degli organismi <br>di valutazione tecnica
 
 <sup>1</sup> Su richiesta, la Confederazione indennizza gli organismi di valutazione tecnica per i costi derivanti dalla loro appartenenza all’organizzazione degli organismi di valutazione tecnica e dalle attività che vi svolgono, sempre che questi costi non possano essere imputati nel quadro di una prestazione fornita a terzi.
 
@@ -482,7 +482,7 @@ Il perseguimento penale incombe ai Cantoni.
 
 <sup>3</sup> L’UFCL è l’organo centrale di vigilanza del mercato.
 
-<sup>4</sup> Il Consiglio federale può conferire compiti di vigilanza del mercato ai Cantoni e a organizzazioni qualificate. L’UFCL coordina e sorveglia l’esecuzione di tali compiti.
+<sup>4</sup> Il Consiglio federale può conferire compiti di vigilanza del mercato ai Cantoni e a organizzazioni qualificate. L’UFCL coordina e sorveglia l'esecuzione di tali compiti.
 
 <sup>5</sup> L’UFCL coordina l’esecuzione della vigilanza del mercato con altri organismi attivi nel campo della sicurezza dei prodotti. Questo compito comprende anche la loro partecipazione a sistemi d’informazione e di esecuzione internazionali secondo i relativi atti legislativi federali.
 
@@ -512,7 +512,7 @@ L’UFCL tiene ai fini della vigilanza del mercato una banca dati centrale d’e
 - d. i perseguimenti e le sanzioni di natura amministrativa e penale secondo gli articoli 20–23, 26 e 27;
 - e. lo scambio d’informazioni a livello internazionale e la concessione dell’assistenza amministrativa.
 
-<sup>2</sup> Gli organi di vigilanza del mercato sono autorizzati a trattare dati personali, compresi quelli concernenti perseguimenti e sanzioni di natura amministrativa e penale. Forniscono i relativi dati alla banca dati centrale d’esecuzione della vigilanza del mercato. Al riguardo si applicano le disposizioni concernenti la raccolta di dati personali di cui all’articolo 18 della legge federale del 19 giugno 1992[^11] sulla protezione dei dati.
+<sup>2</sup> Gli organi di vigilanza del mercato sono autorizzati a trattare dati personali, compresi quelli concernenti perseguimenti e sanzioni di natura amministrativa e penale. Forniscono i relativi dati alla banca dati centrale d’esecuzione della vigilanza del mercato.[^11]
 
 <sup>3</sup> L’UFCL coordina il trattamento dei dati da parte degli organi di vigilanza del mercato e controlla se i dati sono trattati conformemente alle prescrizioni. Può rettificare da sé dati sbagliati oppure chiedere all’organo di vigilanza interessato di provvedere alla rettificazione.
 
@@ -587,7 +587,7 @@ Data dell’entrata in vigore: 1° ottobre 2014[^14]
 [^8]: RS 0.946.526.81
 [^9]: RS 946.51
 [^10]: RS 313.0
-[^11]: RS 235.1
+[^11]: Nuovo testo giusta l’all. 1 n. II 89 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^12]: RS 946.51
-[^13]: [RU 2000 3104, 2008 3437 II 52, 2010 2573 art. 20 cpv. 2 n. 3 2617 all. n. 4]
-[^14]: DF del 28 ago. 2014.
+[^13]: [RU 2000 3104; 2008 3437 II 52; 2010 2573 art. 20 cpv. 2 n. 3, 2617 all. n. 4]
+[^14]: DCF del 28 ago. 2014.
