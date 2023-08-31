@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/730"
 title: "Verordnung vom 21. November 2018 über die Militärische Sicherheit (VMS)"
 short: "VMS"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-730-20230101-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-730-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Militärische Sicherheit
 
 (VMS)
 
-vom 21. November 2018 (Stand am 1. Januar 2023)
+vom 21. November 2018 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -66,13 +66,13 @@ Zur Erfüllung der Aufgaben nach dieser Verordnung arbeiten die Organe der Milit
 
 <sup>2</sup> Im Assistenz- und im Aktivdienst können die Organe der Militärischen Sicherheit Personendaten nach Absatz 1 ohne Wissen der betroffenen Personen bearbeiten, soweit es aufgrund überwiegender öffentlicher Interessen erforderlich ist.
 
-<sup>3</sup> Im Übrigen sind die Bestimmungen des Bundesgesetzes vom 21. März 1997[^2] über Massnahmen zur Wahrung der inneren Sicherheit, des Militärstrafprozesses vom 23. März 1979[^3] und des Bundesgesetzes vom 19. Juni 1992[^4] über den Datenschutz (DSG) anwendbar.
+<sup>3</sup> Im Übrigen sind die Bestimmungen des Bundesgesetzes vom 21. März 1997[^2] über Massnahmen zur Wahrung der inneren Sicherheit, des Militärstrafprozesses vom 23. März 1979[^3] und des Datenschutzgesetzes vom 25. September 2020[^4] anwendbar.[^5]
 
-###### Art. 5 Ausnahme von der Registrierung der Datensammlungen im Assistenz- und im Aktivdienst
+###### Art. 5[^6] Ausnahme von der Pflicht zur Meldung der Bearbeitungstätigkeiten an den EDÖB
 
-<sup>1</sup> Datensammlungen, die im Rahmen eines Assistenz- oder eines Aktivdienstes angelegt werden, müssen nicht zur Aufnahme in das Register der Datensammlungen nach Artikel 11*a* DSG[^5] angemeldet werden, wenn dies die Informationsbeschaffung und die Erfüllung der Aufgaben nach dieser Verordnung gefährden würde.
+<sup>1</sup> Datenbearbeitungstätigkeiten, die im Rahmen eines Assistenz- oder eines Aktivdienstes durchgeführt werden, müssen dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) nicht gemeldet werden, wenn dies die Informationsbeschaffung und die Erfüllung der Aufgaben nach dieser Verordnung gefährden würde.
 
-<sup>2</sup> Die Organe der Militärischen Sicherheit informieren die Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte oder den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten in einer allgemeinen Form über diese Datensammlungen.
+<sup>2</sup> Die Organe der Militärischen Sicherheit informieren den EDÖB in einer allgemeinen Form über diese Datenbearbeitungstätigkeiten.
 
 # 3. Abschnitt: IOS
 
@@ -150,7 +150,7 @@ Er erfüllt folgende Aufgaben:
 - b. Er koordiniert den damit zusammenhängenden Informationsaustausch innerhalb der Armee und mit den zivilen Behörden.
 - c. Er berät und unterstützt die armeeinternen Stellen im Bereich Eigenschutz.
 
-<sup>3</sup> Er kann zur Erfüllung seiner gesetzlichen Aufgaben im Rahmen von Einsätzen im Ausland mit ausländischen Behörden und Kommandostellen auf bi- und multilateraler Ebene zusammenarbeiten. Regelmässige Kontakte bedürfen einer jährlichen Genehmigung durch den Bundesrat.[^6]
+<sup>3</sup> Er kann zur Erfüllung seiner gesetzlichen Aufgaben im Rahmen von Einsätzen im Ausland mit ausländischen Behörden und Kommandostellen auf bi- und multilateraler Ebene zusammenarbeiten. Regelmässige Kontakte bedürfen einer jährlichen Genehmigung durch den Bundesrat.[^7]
 
 ###### Art. 12 Organisation
 
@@ -164,7 +164,7 @@ Die Generalsekretärin oder der Generalsekretär des VBS und die Chefin oder der
 
 ###### Art. 14 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 14. Dezember 1998<sup>[^7]</sup> über die Militärische Sicherheit wird aufgehoben.
+Die Verordnung vom 14. Dezember 1998<sup>[^8]</sup> über die Militärische Sicherheit wird aufgehoben.
 
 ###### Art. 15 Inkrafttreten
 
@@ -174,6 +174,7 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 [^2]: SR 120
 [^3]: SR 322.1
 [^4]: SR 235.1
-[^5]: SR 235.1
-[^6]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 774).
-[^7]: [AS 1999 887; 2003 5011 Ziff. II 2; 2008 6405 Ziff. III; 2016 1785 Anhang Ziff. 3]
+[^5]: Fassung gemäss Anhang 2 Ziff. II 64 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^6]: Fassung gemäss Anhang 2 Ziff. II 64 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^7]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 774).
+[^8]: [AS 1999 887; 2003 5011 Ziff. II 2; 2008 6405 Ziff. III; 2016 1785 Anhang Ziff. 3]

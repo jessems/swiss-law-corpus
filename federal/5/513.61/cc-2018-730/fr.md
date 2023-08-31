@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/730"
 title: "Ordonnance du 21 novembre 2018 sur la sécurité militaire (OSM)"
 short: "OSM"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-730-20230101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2018-730-20230901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la sécurité militaire
 
 (OSM)
 
-du 21 novembre 2018 (État le 1<sup>er</sup> janvier 2023)
+du 21 novembre 2018 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -66,13 +66,13 @@ Afin d’accomplir les tâches prévues par la présente ordonnance, les organes
 
 <sup>2</sup> En cas de service d’appui et de service actif, les organes de la sécurité militaire peuvent traiter des données personnelles, en vertu de l’al. 1, à l’insu des personnes concernées, dans la mesure où un intérêt public prépondérant le requiert.
 
-<sup>3</sup> Au surplus, les dispositions en matière de protection des données de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^2], de la procédure pénale militaire du 23 mars 1979[^3] et de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^4] s’appliquent.
+<sup>3</sup> Au surplus, les dispositions en matière de protection des données de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^2], de la procédure pénale militaire du 23 mars 1979[^3] et de la loi fédérale du 25 septembre 2020 sur la protection des données[^4] s’appliquent.[^5]
 
-###### Art. 5 Exception à l’enregistrement de fichiers en service d’appui et en service actif
+###### Art. 5[^6] Exception à l’obligation de déclarer les activités de traitement au PFPDT
 
-<sup>1</sup> Les fichiers constitués dans le cadre d’un service d’appui ou d’un service actif ne sont pas déclarés au registre prévu par l’art. 11*a* LPD[^5] si cela compromet la recherche d’informations et l’accomplissement des tâches prévues par la présente ordonnance.
+<sup>1</sup> Les activités de traitement effectuées dans le cadre d’un service d’appui ou d’un service actif ne sont pas être déclarées au Préposé fédéral à la protection des données et à la transparence (PFPDT) si cela compromet la recherche d’informations et l’accomplissement des tâches prévues par la présente ordonnance.
 
-<sup>2</sup> Les organes de la sécurité militaire informent le Préposé fédéral à la protection des données et à la transparence de manière générale sur ces fichiers.
+<sup>2</sup> Les organes de la sécurité militaire informent le PFPDT de manière générale sur ces activités de traitement.
 
 # Section 3 SIO
 
@@ -150,7 +150,7 @@ Ses tâches sont les suivantes:
 - b. il coordonne l’échange d’informations à ce sujet au sein de l’armée et avec les autorités civiles;
 - c. il conseille et appuie les services et unités internes à l’armée en matière de protection.
 
-<sup>3</sup> Il peut, pour l’exécution de son mandat légal dans le cadre d’engagements à l’étranger, recourir à une collaboration bilatérale ou multilatérale avec des autorités ou des commandements étrangers. Des contacts réguliers requièrent, chaque année, l’approbation du Conseil fédéral.[^6]
+<sup>3</sup> Il peut, pour l’exécution de son mandat légal dans le cadre d’engagements à l’étranger, recourir à une collaboration bilatérale ou multilatérale avec des autorités ou des commandements étrangers. Des contacts réguliers requièrent, chaque année, l’approbation du Conseil fédéral.[^7]
 
 ###### Art. 12 Organisation
 
@@ -164,7 +164,7 @@ Le secrétaire général du DDPS et le chef de l’Armée exécutent la présent
 
 ###### Art. 14 Abrogation d’un autre acte
 
-L’ordonnance du 14 décembre 1998 sur la sécurité militaire<sup>[^7]</sup> est abrogée.
+L’ordonnance du 14 décembre 1998 sur la sécurité militaire<sup>[^8]</sup> est abrogée.
 
 ###### Art. 15 Entrée en vigueur
 
@@ -174,6 +174,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 [^2]: RS 120
 [^3]: RS 322.1
 [^4]: RS 235.1
-[^5]: RS 235.1
-[^6]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 774).
-[^7]: [RO 1999 887; 2003 5011 ch. II 2; 2008 6405 ch. III; 2016 1785 annexe ch. 3]
+[^5]: Nouvelle teneur selon l’annexe 2 ch. II 64 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 64 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^7]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 774).
+[^8]: [RO 1999 887; 2003 5011 ch. II 2; 2008 6405 ch. III; 2016 1785 annexe ch. 3]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/730"
 title: "Ordinanza del 21 novembre 2018 sulla sicurezza militare (OSM)"
 short: "OSM"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-730-20230101-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/730/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-730-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla sicurezza militare
 
 (OSM)
 
-del 21 novembre 2018 (Stato 1° gennaio 2023)
+del 21 novembre 2018 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -66,13 +66,13 @@ Per l’adempimento dei compiti secondo la presente ordinanza, gli organi della 
 
 <sup>2</sup> In servizio d’appoggio e in servizio attivo, gli organi della sicurezza militare possono trattare dati personali secondo il capoverso 1 all’insaputa della persona interessata, nella misura in cui interessi pubblici preponderanti lo rendano necessario.
 
-<sup>3</sup> Del rimanente, sono applicabili le disposizioni della legge federale del 21 marzo 1997[^2] sulle misure per la salvaguardia della sicurezza interna, della procedura penale militare del 23 marzo 1979[^3] e della legge federale del 19 giugno 1992[^4] sulla protezione dei dati (LPD).
+<sup>3</sup> Del rimanente, sono applicabili le disposizioni della legge federale del 21 marzo 1997[^2] sulle misure per la salvaguardia della sicurezza interna, della procedura penale militare del 23 marzo 1979[^3] e della legge federale del 25 settembre 2020[^4] sulla protezione dei dati.[^5]
 
-###### Art. 5 Deroga alla registrazione di collezioni di dati nel quadro del servizio d’appoggio e del servizio attivo
+###### Art. 5[^6] Deroga all’obbligo di notificare le attività di trattamento all’IFPDT
 
-<sup>1</sup> Le collezioni di dati registrate nel quadro di un servizio d’appoggio o di un servizio attivo non devono essere notificate per la registrazione nel registro delle collezioni di dati di cui all’articolo 11*a* LPD[^5] se ciò può pregiudicare l’acquisizione d’informazioni e l’adempimento dei compiti secondo la presente ordinanza.
+<sup>1</sup> Le attività di trattamento di dati eseguite nel quadro di un servizio d’appoggio o di un servizio attivo non devono essere notificate all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT), se ciò può pregiudicare l’acquisizione d’informazioni e l’adempimento dei compiti secondo la presente ordinanza.
 
-<sup>2</sup> Gli organi della sicurezza militare informano in maniera generale l’Incaricato federale della protezione dei dati e della trasparenza su tali collezioni di dati.
+<sup>2</sup> Gli organi della sicurezza militare informano in maniera generale l’IFPDT su tali attività di trattamento di dati.
 
 # Sezione 3: SIO
 
@@ -150,7 +150,7 @@ Il SPPEs adempie i compiti seguenti:
 - b. coordina il relativo scambio di informazioni in seno all’esercito e con le autorità civili;
 - c. fornisce consulenza e sostegno agli organi interni all’esercito nell’ambito dell’autoprotezione.
 
-<sup>3</sup> Per adempiere i suoi compiti stabiliti dalla legge, nel quadro di impieghi all’estero può collaborare con autorità e posti di comando stranieri a livello bilaterale e multilaterale. In caso di contatti regolari è necessaria un’autorizzazione annuale da parte del Consiglio federale.[^6]
+<sup>3</sup> Per adempiere i suoi compiti stabiliti dalla legge, nel quadro di impieghi all’estero può collaborare con autorità e posti di comando stranieri a livello bilaterale e multilaterale. In caso di contatti regolari è necessaria un’autorizzazione annuale da parte del Consiglio federale.[^7]
 
 ###### Art. 12 Organizzazione
 
@@ -164,7 +164,7 @@ Il segretario generale del DDPS e il capo dell’esercito sono incaricati dell�
 
 ###### Art. 14 Abrogazione di un altro atto normativo
 
-L’ordinanza del 14 dicembre 1998[^7] sulla sicurezza militare è abrogata.
+L’ordinanza del 14 dicembre 1998[^8] sulla sicurezza militare è abrogata.
 
 ###### Art. 15 Entrata in vigore
 
@@ -174,6 +174,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2019.
 [^2]: RS 120
 [^3]: RS 322.1
 [^4]: RS 235.1
-[^5]: RS 235.1
-[^6]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 774).
-[^7]: [RU 1999 887, 2003 5011 n. II 2, 2008 6405 n. III, 2016 1785 all. n. 3]
+[^5]: Nuovo testo giusta l’all. 2 n. II 64 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^6]: Nuovo testo giusta l’all. 2 n. II 64 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^7]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 774).
+[^8]: [RU 1999 887, 2003 5011 n. II 2, 2008 6405 n. III, 2016 1785 all. n. 3]
