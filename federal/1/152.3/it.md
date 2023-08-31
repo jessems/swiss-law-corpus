@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Legge federale del 17 dicembre 2004 sul principio di trasparenza dell'amministrazione (Legge sulla trasparenza, LTras)"
 short: "LTras"
 lang: "it"
-version: "2014-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20140819/it/xml/fedlex-data-admin-ch-eli-cc-2006-355-20140819-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2006-355-20230901-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul principio di trasparenza dell’amministrazione
 
 (Legge sulla trasparenza, LTras)
 
-del 17 dicembre 2004 (Stato 19 agosto 2014)
+del 17 dicembre 2004 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -65,7 +65,7 @@ La presente legge non si applica:
   - 6. procedimenti arbitrali;
 - b. al diritto di una parte di consultare gli atti nell’ambito di una procedura amministrativa di prima istanza.
 
-<sup>2</sup> L’accesso ai documenti ufficiali che contengono dati del richiedente è retto dalla legge federale del 19 giugno 1992[^5] sulla protezione dei dati (LPD).
+<sup>2</sup> L’accesso ai documenti ufficiali che contengono dati personali del richiedente è retto dalla legge federale del 25 settembre 2020[^5] sulla protezione dei dati (LPD).[^6]
 
 ###### Art. 4 Riserva di disposizioni speciali
 
@@ -133,11 +133,11 @@ Il diritto di accesso a un documento ufficiale è limitato, differito o negato s
 
 <sup>5</sup> L’accesso ai rapporti di valutazione dell’efficienza dell’Amministrazione federale e dell’efficacia delle sue misure è garantito.
 
-###### Art. 9 Protezione dei dati personali
+###### Art. 9[^7] Protezione dei dati personali e dei dati concernenti persone giuridiche
 
-<sup>1</sup> I documenti ufficiali che contengono dati personali devono, se possibile, essere resi anonimi prima di essere consultati.
+<sup>1</sup> I documenti ufficiali che contengono dati personali o dati concernenti persone giuridiche devono, se possibile, essere resi anonimi prima di essere consultati.
 
-<sup>2</sup> Se la domanda di accesso concerne documenti ufficiali che non possono essere resi anonimi, si applica l’articolo 19 LPD[^6]. La procedura di accesso è retta dalla presente legge.
+<sup>2</sup> Se la domanda di accesso concerne documenti ufficiali che non possono essere resi anonimi, ai dati personali si applica l’articolo 36 LPD[^8] e ai dati concernenti persone giuridiche l’articolo 57*s* della legge del 21 marzo 1997[^9] sull’organizzazione del Governo e dell’Amministrazione. La procedura di accesso è retta dalla presente legge.
 
 # Sezione 3: Procedura di accesso ai documenti ufficiali
 
@@ -157,19 +157,19 @@ Il Consiglio federale disciplina le modalità della procedura:
 - b. può prevedere altre modalità di accesso allorquando un numero rilevante di domande si riferisca agli stessi documenti;
 - c. può prevedere termini di trattamento più lunghi per domande che richiedono un trattamento particolarmente dispendioso.
 
-###### Art. 11 Diritto di essere consultati
+###### Art. 11[^10] Diritto di essere consultati
 
-<sup>1</sup> Se la domanda di accesso concerne documenti ufficiali che contengono dati personali, l’autorità, qualora preveda di accordare l’accesso, consulta la persona interessata e le dà la possibilità di presentare le proprie osservazioni entro dieci giorni.
+<sup>1</sup> Se prevede di accordare l’accesso a documenti ufficiali la cui consultazione potrebbe ledere la sfera privata di terzi, l’autorità consulta il terzo interessato e gli dà la possibilità di presentare le proprie osservazioni entro dieci giorni.
 
-<sup>2</sup> L’autorità informa la persona consultata della sua presa di posizione sulla domanda di accesso.
+<sup>2</sup> Informa la persona consultata della sua presa di posizione sulla domanda di accesso.
 
 ###### Art. 12 Presa di posizione dell’autorità
 
 <sup>1</sup> L’autorità si pronuncia il più presto possibile, ma al più tardi venti giorni dopo la ricezione della domanda.
 
-<sup>2</sup> Il termine può essere eccezionalmente prorogato di venti giorni se la domanda concerne documenti voluminosi, complessi o difficili da reperire. È prorogato della durata necessaria se la domanda concerne documenti ufficiali che contengono dati personali.
+<sup>2</sup> Il termine può essere eccezionalmente prorogato di venti giorni se la domanda concerne documenti voluminosi, complessi o difficili da reperire. È prorogato della durata necessaria se la domanda concerne documenti ufficiali la cui consultazione potrebbe ledere la sfera privata di terzi.[^11]
 
-<sup>3</sup> Se la domanda concerne documenti ufficiali che contengono dati personali, l’accesso è sospeso fino a quando la situazione giuridica sia chiarita.
+<sup>3</sup> Se la domanda concerne documenti ufficiali la cui consultazione potrebbe ledere la sfera privata di terzi, l’accesso è sospeso fino a quando la situazione giuridica sia chiarita.[^12]
 
 <sup>4</sup> L’autorità informa il richiedente quando il termine è prorogato o il diritto di accesso limitato o negato e ne indica sommariamente i motivi. L’informazione e la motivazione relative alla limitazione o al diniego dell’accesso devono avvenire per scritto.
 
@@ -183,28 +183,28 @@ Può presentare una domanda scritta di mediazione la persona:
 - b. sulla cui domanda l’autorità non si è pronunciata entro il termine; o
 - c. che è stata consultata secondo l’articolo 11, se l’autorità intende accordare l’accesso contro la sua volontà.
 
-<sup>2</sup> La domanda di mediazione deve essere presentata per scritto all’Incaricato federale della protezione dei dati e della trasparenza entro venti giorni dalla ricezione della presa di posizione dell’autorità o dallo scadere del termine di cui l’autorità dispone per prendere posizione.
+<sup>2</sup> La domanda di mediazione deve essere presentata per scritto all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT) entro venti giorni dalla ricezione della presa di posizione dell’autorità o dallo scadere del termine di cui l’autorità dispone per prendere posizione.[^13]
 
 <sup>3</sup> Se la mediazione ha successo, la pratica è tolta dal ruolo.
 
 ###### Art. 14 Raccomandazione
 
-Se la mediazione non ha successo, l’Incaricato federale della protezione dei dati e della trasparenza emana, entro trenta giorni dalla ricezione della domanda di mediazione, una raccomandazione scritta all’attenzione dei partecipanti alla procedura.
+Se la mediazione non ha successo, l’IFPDT[^14] emana, entro trenta giorni dalla ricezione della domanda di mediazione, una raccomandazione scritta all’attenzione dei partecipanti alla procedura.
 
 ###### Art. 15 Decisione
 
-<sup>1</sup> Il richiedente o la persona consultata può chiedere, entro dieci giorni dalla ricezione della raccomandazione, l’emanazione di una decisione ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^7] sulla procedura amministrativa.
+<sup>1</sup> Il richiedente o la persona consultata può chiedere, entro dieci giorni dalla ricezione della raccomandazione, l’emanazione di una decisione ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^15] sulla procedura amministrativa.
 
 <sup>2</sup>
 
 Per il resto l’autorità pronuncia una decisione se, diversamente da quanto raccomandato:
 
 - a. intende limitare, differire o negare il diritto di accesso a un documento ufficiale;
-- b. intende accordare il diritto di accesso a un documento ufficiale che contiene dati personali.
+- b.[^16] intende accordare il diritto di accesso a un documento ufficiale la cui consultazione potrebbe ledere la sfera privata di terzi.
 
 <sup>3</sup> La decisione è pronunciata entro venti giorni dalla ricezione della raccomandazione o dalla ricezione della richiesta di decisione ai sensi del capoverso 1.
 
-###### Art. 16[^8] Ricorso
+###### Art. 16[^17] Ricorso
 
 <sup>1</sup> La procedura di ricorso è retta dalle disposizioni generali della procedura amministrativa federale.
 
@@ -212,7 +212,7 @@ Per il resto l’autorità pronuncia una decisione se, diversamente da quanto ra
 
 ###### Art. 17 Emolumenti
 
-<sup>1</sup> L’accesso a documenti ufficiali è di norma soggetto al versamento di un emolumento.[^9]
+<sup>1</sup> L’accesso a documenti ufficiali è di norma soggetto al versamento di un emolumento.[^18]
 
 <sup>2</sup>
 
@@ -226,11 +226,11 @@ Non vengono riscossi emolumenti per:
 
 <sup>4</sup> Per la fornitura di rapporti, opuscoli o altri documenti stampati e supporti di informazione può in ogni caso essere riscosso un emolumento.
 
-# Sezione 4: Incaricato federale della protezione dei dati e della trasparenza
+# Sezione 4: IFPDT
 
 ###### Art. 18 Compiti e competenze
 
-Secondo la presente legge, l’Incaricato federale della protezione dei dati e della trasparenza (Incaricato), di cui all’articolo 26 LPD[^10], ha in particolare i compiti e le competenze seguenti:
+Secondo la presente legge, l’IFPDT ha in particolare i compiti e le competenze seguenti:[^19]
 
 - a. dirige la procedura di mediazione (art. 13) ed emana una raccomandazione se la mediazione non ha successo (art. 14);
 - b. d’ufficio o su richiesta, informa i privati e le autorità sulle modalità di accesso ai documenti ufficiali;
@@ -238,17 +238,17 @@ Secondo la presente legge, l’Incaricato federale della protezione dei dati e d
 
 ###### Art. 19 Valutazione
 
-<sup>1</sup> L’Incaricato valuta l’applicazione, gli effetti e, in particolare, i costi provocati dall’esecuzione della presente legge e redige periodicamente un rapporto all’attenzione del Consiglio federale.
+<sup>1</sup> L’IFPDT valuta l’applicazione, gli effetti e, in particolare, i costi provocati dall’esecuzione della presente legge e redige periodicamente un rapporto all’attenzione del Consiglio federale.
 
 <sup>2</sup> Un primo rapporto sui costi provocati dall’esecuzione della presente legge è sottoposto al Consiglio federale entro tre anni dall’entrata in vigore della legge.
 
-<sup>3</sup> I rapporti dell’Incaricato sono pubblicati.
+<sup>3</sup> I rapporti dell’IFPDT sono pubblicati.
 
 ###### Art. 20 Diritto di ottenere informazioni e di consultare i documenti
 
-<sup>1</sup> Nell’ambito della procedura di mediazione, l’Incaricato ha anche accesso ai documenti ufficiali soggetti al segreto d’ufficio.
+<sup>1</sup> Nell’ambito della procedura di mediazione, l’IFPDT ha anche accesso ai documenti ufficiali soggetti al segreto d’ufficio.
 
-<sup>2</sup> L’Incaricato e il suo segretariato sottostanno al segreto d’ufficio nella stessa misura delle autorità di cui consultano i documenti ufficiali o da cui ottengono informazioni.
+<sup>2</sup> L’IFPDT sottostà al segreto d’ufficio nella stessa misura delle autorità di cui consulta i documenti ufficiali o da cui ottiene informazioni.[^20]
 
 # Sezione 5: Disposizioni finali
 
@@ -274,7 +274,7 @@ La presente legge è applicabile ai documenti ufficiali stilati o ricevuti da un
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 2006[^11]
+Data dell’entrata in vigore: 1° luglio 2006[^21]
 
 Allegato
 
@@ -284,17 +284,27 @@ Allegato
 
 Le leggi qui appresso sono modificate come segue:
 
-…[^12]
+…[^22]
 
 [^1]: RS 101
 [^2]: FF 2003 1783
 [^3]: RS 172.021
-[^4]: Nuovo testo giusta il n. 1 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^4]: Nuovo testo giusta il n. 1 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 [^5]: RS 235.1
-[^6]: RS 235.1
-[^7]: RS 172.021
-[^8]: Nuovo testo giusta il n. 7 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^9]: Correzione del 16 giu. 2014 (RU 2014 2599).
-[^10]: RS 235.1
-[^11]: DCF del 24 mag. 2006.
-[^12]: Le mod. possono essere consultate alla RU2006 2319.
+[^6]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^7]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^8]: RS 235.1
+[^9]: RS 172.010
+[^10]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^11]: Nuovo testo del per. giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^12]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^13]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^14]: Nuova espr. giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939). Di detta mod. é tenuto conto in tutto il presente testo.
+[^15]: RS 172.021
+[^16]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^17]: Nuovo testo giusta il n. 7 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^18]: Correzione del 16 giu. 2014 (RU 2014 2599).
+[^19]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^20]: Nuovo testo giusta l’all. 1 n. II 10 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^21]: DCF del 24 mag. 2006.
+[^22]: Le mod. possono essere consultate alla RU 2006 2319.
