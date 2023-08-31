@@ -4,8 +4,8 @@ sr: "150.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/733"
 title: "Ordinanza del 2 novembre 2016 concernente la legge federale relativa alla Convenzione internazionale per la protezione di tutte le persone dalla sparizione forzata"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/733/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2016-733-20170101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/733/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2016-733-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>concernente la legge federale relativa alla <br>Convenzione internazionale per la protezione di tutte <br>le persone dalla sparizione forzata
 
-del 2 novembre 2016 (Stato 1° gennaio 2017)
+del 2 novembre 2016 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -99,7 +99,7 @@ I collaboratori di fedpol responsabili della conduzione del servizio di coordina
 
 <sup>1</sup> I dati inseriti nel sistema di gestione delle pratiche e degli atti sono distrutti 20 anni dopo la prima registrazione.
 
-<sup>2</sup> L’archiviazione dei dati si basa sull’articolo 21 della legge federale del 19 giugno 1992[^3] sulla protezione dei dati e sulle disposizioni della legge federale del 26 giugno 1998[^4] sull’archiviazione.
+<sup>2</sup> L’archiviazione dei dati si basa sull’articolo 38 della legge federale del 25 settembre 2020[^3] sulla protezione dei dati e sulle disposizioni della legge federale del 26 giugno 1998[^4] sull’archiviazione. [^5]
 
 # Sezione 3: Disposizione finale
 
@@ -111,3 +111,4 @@ La presente ordinanza entra in vigore il 1° gennaio 2017.
 [^2]: RS 312.0
 [^3]: RS 235.1
 [^4]: RS 152.1
+[^5]: Nuovo testo giusta l’all. 2 n. II 11 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
