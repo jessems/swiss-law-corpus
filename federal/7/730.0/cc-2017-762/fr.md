@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
 title: "Loi du 30 septembre 2016 sur l'énergie (LEne)"
 short: "LEne"
 lang: "fr"
-version: "2023-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20230315/fr/xml/fedlex-data-admin-ch-eli-cc-2017-762-20230315-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-762-20230901-fr-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’énergie[^1]*
 
 (LEne)
 
-du 30 septembre 2016 (État le 15 mars 2023)
+du 30 septembre 2016 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -810,7 +810,7 @@ Sont réputés coûts imputables:
 
 <sup>1</sup>
 
-Les informations et données personnelles nécessaires aux analyses et au suivi visés à l’art. 55 ainsi qu’aux fins d’évaluation statistique sont fournies à l’OFEN, à sa demande, par les services suivants:
+Les informations, les données personnelles et les données concernant des personnes morales nécessaires aux analyses et au suivi visés à l’art. 55 ainsi qu’aux fins d’évaluation statistique sont fournies à l’OFEN, à sa demande, par les services suivants:[^56]
 
 - a. l’Office fédéral de l’environnement (OFEV);
 - b. l’Office fédéral des transports;
@@ -818,7 +818,7 @@ Les informations et données personnelles nécessaires aux analyses et au suivi 
 - d. l’Office fédéral du développement territorial;
 - e. l’Office fédéral de l’aviation civile;
 - f. l’ElCom;
-- g. la société nationale du réseau de transport (art. 18 LApEl[^56]);
+- g. la société nationale du réseau de transport (art. 18 LApEl[^57]);
 - h. l’organe d’exécution;
 - i. les entreprises d’approvisionnement en énergie;
 - j. les cantons et les communes.
@@ -831,19 +831,19 @@ Les informations et données personnelles nécessaires aux analyses et au suivi 
 
 <sup>2</sup> Les personnes concernées fournissent les documents nécessaires aux autorités et leur garantissent l’accès à leurs installations pendant les heures de travail normales.
 
-###### Art. 58 Traitement des données personnelles
+###### Art. 58 Traitement des données personnelles et des données concernant des personnes morales[^58]
 
-<sup>1</sup> Dans les limites des objectifs visés par la présente loi, les autorités fédérales concernées et l’organe d’exécution visé à l’art. 64 peuvent traiter des données personnelles, y compris des données sensibles concernant des sanctions et les procédures correspondantes.
+<sup>1</sup> Dans les limites des objectifs visés par la présente loi, les autorités fédérales compétentes et l’organe d’exécution visé à l’art. 64 peuvent traiter des données personnelles et des données concernant des personnes morales, y compris les données sensibles concernant des sanctions et les procédures correspondantes.[^59]
 
 <sup>2</sup> Ils peuvent conserver ces données sur support électronique.
 
-<sup>3</sup> Le Conseil fédéral définit les données personnelles dont le traitement est autorisé et en fixe la durée de conservation.
+<sup>3</sup> Le Conseil fédéral définit les données personnelles ainsi que les données concernant des personnes morales dont le traitement est autorisé et en fixe la durée de conservation.[^60]
 
-###### Art. 59 Communication des données personnelles
+###### Art. 59 Communication de données personnelles et de données concernant les personnes morales[^61]
 
 <sup>1</sup>
 
-Aux fins de transparence et d’information des consommateurs finaux, le Conseil fédéral peut obliger les entreprises de la branche énergétique à publier des données personnelles anonymisées ou à les communiquer aux autorités fédérales compétentes. Cette obligation peut notamment porter sur les données suivantes:
+Aux fins de transparence et d’information des consommateurs finaux, le Conseil fédéral peut obliger les entreprises de la branche énergétique à publier des données personnelles et des données concernant des personnes morales sous une forme anonymisée ou à les communiquer aux autorités fédérales compétentes. Cette obligation peut notamment porter sur les données suivantes:[^62]
 
 - a. la consommation électrique et la consommation de chaleur de la totalité des clients ou de certains groupes de clients;
 - b. les offres dans le domaine des énergies renouvelables et de l’utilisation économe et efficace de l’énergie;
@@ -851,7 +851,7 @@ Aux fins de transparence et d’information des consommateurs finaux, le Conseil
 
 <sup>2</sup>
 
-Les autorités fédérales compétentes peuvent publier ces données personnelles anonymisées sous une forme adéquate si les conditions suivantes sont réunies:
+Les autorités fédérales compétentes peuvent publier les données anonymisées visées à l’al. 1 sous une forme adéquate si les conditions suivantes sont réunies:[^63]
 
 - a. la publication répond à un intérêt public;
 - b. les données ne contiennent ni secrets d’affaires ni secrets de fabrication.
@@ -870,7 +870,7 @@ Les autorités fédérales compétentes peuvent publier ces données personnelle
 
 ###### Art. 61 Émoluments
 
-<sup>1</sup> La perception des émoluments est régie par l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^57]. Le Conseil fédéral prévoit notamment que des émoluments sont perçus pour les prestations qui sont liées au remboursement du supplément visé aux art. 39 à 43 de la présente loi.
+<sup>1</sup> La perception des émoluments est régie par l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^64]. Le Conseil fédéral prévoit notamment que des émoluments sont perçus pour les prestations qui sont liées au remboursement du supplément visé aux art. 39 à 43 de la présente loi.
 
 <sup>2</sup> Il peut en outre prévoir des émoluments pour les enquêtes et les contrôles.
 
@@ -880,7 +880,7 @@ Les autorités fédérales compétentes peuvent publier ces données personnelle
 
 <sup>1</sup> L’OFEN prend les mesures et rend les décisions prévues par la présente loi, pour autant que la Confédération soit compétente en la matière et que la présente loi n’en attribue pas la compétence à une autre autorité.
 
-<sup>2</sup> D’entente avec le canton concerné, l’OFEV statue sur l’indemnisation des coûts visée à l’art. 34, en règle générale dans les six mois suivant le dépôt de la demande.[^58]
+<sup>2</sup> D’entente avec le canton concerné, l’OFEV statue sur l’indemnisation des coûts visée à l’art. 34, en règle générale dans les six mois suivant le dépôt de la demande.[^65]
 
 <sup>3</sup> Sous réserve de l’al. 4, l’ElCom tranche en cas de litige lié à l’application des art. 15, 16 à 18 et 73, al. 4 et 5.
 
@@ -901,7 +901,7 @@ L’organe d’exécution visé à l’art. 64 est compétent pour l’exécutio
 - b. système de rétribution de l’injection (art. 19);
 - c. rétribution de l’injection en vertu de l’ancien droit;
 - d. rétribution unique allouée pour les installations photovoltaïques (art. 25);
-- e. remboursement des frais[^59] supplémentaires découlant des contrats visés à l’art. 73, al. 4;
+- e. remboursement des frais[^66] supplémentaires découlant des contrats visés à l’art. 73, al. 4;
 - f. autres tâches déléguées par le Conseil fédéral qui portent sur l’utilisation des moyens issus du supplément ou qui sont liées aux garanties d’origine.
 
 <sup>2</sup> L’organe d’exécution prend les mesures et rend les décisions nécessaires.
@@ -972,7 +972,7 @@ Toute personne chargée de la mise en œuvre de la présente loi est soumise au 
 
 <sup>1</sup> Pour mettre en place des installations d’intérêt public destinées à l’utilisation de la géothermie ou d’hydrocarbures, au stockage de l’énergie ou à l’utilisation et à la distribution des rejets de chaleur, les cantons peuvent procéder à des expropriations ou confier ce droit à des tiers.
 
-<sup>2</sup> Les cantons peuvent déclarer applicable la loi fédérale du 20 juin 1930 sur l’expropriation[^60]. …[^61]
+<sup>2</sup> Les cantons peuvent déclarer applicable la loi fédérale du 20 juin 1930 sur l’expropriation[^67]. …[^68]
 
 <sup>3</sup> Lorsque les installations visées à l’al. 1 s’étendent sur le territoire de plusieurs cantons, il est possible de demander l’application de la loi fédérale du 20 juin 1930 sur l’expropriation.
 
@@ -985,7 +985,7 @@ Toute personne chargée de la mise en œuvre de la présente loi est soumise au 
 Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
 - a. enfreint les dispositions relatives à la garantie d’origine, à la comptabilité électrique et au marquage (art. 9);
-- b.[^62] fournit des renseignements erronés ou incomplets dans le cadre du système de rétribution de l’injection (art. 19) ou des contributions d’investissement (art. 25 à 27*b*);
+- b.[^69] fournit des renseignements erronés ou incomplets dans le cadre du système de rétribution de l’injection (art. 19) ou des contributions d’investissement (art. 25 à 27*b*);
 - c. fournit des renseignements erronés ou incomplets en lien avec la prime de marché rétribuant l’électricité produite par de grandes installations hydroélectriques (art. 30 et 31);
 - d. fournit des renseignements erronés ou incomplets dans le cadre de la perception du supplément (art. 35), de son remboursement (art. 39 à 43) ou en relation avec la convention d’objectifs conclue en vue du remboursement du supplément (art. 40, let. a, et 41);
 - e. enfreint des dispositions relatives aux installations, véhicules et appareils fabriqués en série (art. 44);
@@ -996,27 +996,27 @@ Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
 ###### Art. 71 Poursuite et jugement
 
-<sup>1</sup> Les infractions commises contre la présente loi sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^63]. L’autorité compétente est l’OFEN.
+<sup>1</sup> Les infractions commises contre la présente loi sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^70]. L’autorité compétente est l’OFEN.
 
 <sup>2</sup> Lorsque l’amende entrant en ligne de compte ne dépasse pas 20 000 francs et que l’enquête rendrait nécessaires à l’égard des personnes punissables conformément à l’art. 6 DPA des mesures d’instruction hors de proportion avec la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner à leur place l’entreprise au paiement de l’amende (art. 7 DPA).
 
 # Chapitre 14 Dispositions finales
 
-###### Art. 71a[^64] Dispositions transitoires relatives à la modification du 30 septembre 2022 (production supplémentaire d’électricité provenant de grandes installations photovoltaïques)
+###### Art. 71a[^71] Dispositions transitoires relatives à la modification du 30 septembre 2022 (production supplémentaire d’électricité provenant de grandes installations photovoltaïques)
 
 <sup>1</sup>
 
-Jusqu’à ce que la construction en Suisse de grandes installations photovoltaïques au sens de l’al. 2 permette une production annuelle totale de 2 TWh, les conditions suivantes s’appliquent à ces installations ainsi qu’à leurs lignes de raccordement:[^65]
+Jusqu’à ce que la construction en Suisse de grandes installations photovoltaïques au sens de l’al. 2 permette une production annuelle totale de 2 TWh, les conditions suivantes s’appliquent à ces installations ainsi qu’à leurs lignes de raccordement:
 
 - a. leur nécessité est démontrée;
-- b. elles sont considérées comme des constructions relevant d’un intérêt national et dont l’implantation est imposée par leur destination; pour les installations situées dans les objets visés à l’art. 5 LPN[^66], l’obligation de ménager l’objet le plus possible, y compris au moyen de mesures de reconstitution ou de remplacement, demeure s’il est dérogé au principe de conservation intacte;
+- b. elles sont considérées comme des constructions relevant d’un intérêt national et dont l’implantation est imposée par leur destination; pour les installations situées dans les objets visés à l’art. 5 LPN[^72], l’obligation de ménager l’objet le plus possible, y compris au moyen de mesures de reconstitution ou de remplacement, demeure s’il est dérogé au principe de conservation intacte;
 - c. elles ne sont pas soumises à l’obligation d’aménager le territoire;
 - d. l’intérêt de les réaliser prime en principe d’autres intérêts nationaux, régionaux et locaux;
 - e.
   leur mise en place est exclue dans:
   - 1. les marais et les sites marécageux visés à l’art. 78, al. 5, de la Constitution,
   - 2. les biotopes d’importance nationale visés à l’art. 18*a*, LPN, et
-  - 3. les réserves de sauvagine et d’oiseaux migrateurs visées à l’art. 11 de la loi du 20 juin 1986 sur la chasse[^67].
+  - 3. les réserves de sauvagine et d’oiseaux migrateurs visées à l’art. 11 de la loi du 20 juin 1986 sur la chasse[^73].
 
 <sup>2</sup>
 
@@ -1033,7 +1033,7 @@ Les grandes installations photovoltaïques sont celles qui remplissent les exige
 
 <sup>6</sup> Le présente article reste applicable aux demandes mises à l’enquête publique avant le 31 décembre 2025 ainsi qu’aux éventuelles procédures de recours.
 
-###### Art. 71b[^68] Dispositions transitoires relatives à la modification du 30 septembre 2022 (production d’électricité supplémentaire à l’aide de centrales hydroélectriques à accumulation)
+###### Art. 71b[^74] Dispositions transitoires relatives à la modification du 30 septembre 2022 (production d’électricité supplémentaire à l’aide de centrales hydroélectriques à accumulation)
 
 <sup>1</sup>
 
@@ -1049,7 +1049,7 @@ Les conditions suivantes s’appliquent à l’extension de la centrale hydroél
 
 ###### Art. 72 Dispositions transitoires relatives au système de rétribution de l’injection et au supplément
 
-<sup>1</sup> Les exploitants d’installation qui, à l’entrée en vigueur de la présente loi, reçoivent une rétribution en vertu de l’ancien droit (art. 7*a* de la loi du 26 juin 1998 sur l’énergie[^69]), continueront d’en bénéficier. L’exploitation courante est régie par le nouveau droit; le Conseil fédéral peut prévoir des dérogations dans la mesure où les intérêts d’un exploitant d’installation dignes de protection le requièrent.
+<sup>1</sup> Les exploitants d’installation qui, à l’entrée en vigueur de la présente loi, reçoivent une rétribution en vertu de l’ancien droit (art. 7*a* de la loi du 26 juin 1998 sur l’énergie[^75]), continueront d’en bénéficier. L’exploitation courante est régie par le nouveau droit; le Conseil fédéral peut prévoir des dérogations dans la mesure où les intérêts d’un exploitant d’installation dignes de protection le requièrent.
 
 <sup>2</sup>
 
@@ -1073,13 +1073,13 @@ Lorsqu’un exploitant a reçu une décision positive garantissant l’octroi d�
 
 ###### Art. 73 Dispositions transitoires relatives aux autres affectations du supplément
 
-<sup>1</sup> et <sup>2</sup> …[^70]
+<sup>1</sup> et <sup>2</sup> …[^76]
 
 <sup>3</sup> Quiconque a reçu, entre le 1<sup>er</sup> août 2013 et l’entrée en vigueur de la présente loi, une décision de principe contraignante quant à l’octroi d’une caution couvrant à hauteur de 50 % des coûts d’investissement les risques des installations géothermiques, peut demander auprès de l’OFEN, pendant une période de six mois au plus à compter de l’entrée en vigueur de la présente loi, un réexamen de ladite décision de principe fondé sur le nouveau droit. Nul ne peut prétendre à une augmentation de la garantie.
 
 <sup>4</sup>
 
-En ce qui concerne les contrats existants liant les gestionnaires de réseau à des producteurs indépendants pour la reprise d’électricité produite par des installations utilisant des énergies renouvelables (financement des frais[^71] supplémentaires), les conditions de raccordement prévues à l’art. 7 de l’ancien droit, dans la teneur du 26 juin 1998[^72], sont applicables:
+En ce qui concerne les contrats existants liant les gestionnaires de réseau à des producteurs indépendants pour la reprise d’électricité produite par des installations utilisant des énergies renouvelables (financement des frais[^77] supplémentaires), les conditions de raccordement prévues à l’art. 7 de l’ancien droit, dans la teneur du 26 juin 1998[^78], sont applicables:
 
 - a. jusqu’au 31 décembre 2035 pour les installations hydroélectriques;
 - b. jusqu’au 31 décembre 2025 pour toutes les autres installations.
@@ -1102,15 +1102,15 @@ En ce qui concerne les contrats existants liant les gestionnaires de réseau à 
 
 Pour les consommateurs finaux qui ont conclu une convention d’objectifs selon l’ancien droit, l’obligation de consacrer au moins 20 % du montant remboursé à des mesures visant à accroître leur efficacité énergétique est supprimée pour les périodes de remboursement ultérieures à l’entrée en vigueur de la présente loi.
 
-###### Art. 75a[^73] Dispositions transitoires relatives aux contributions d’investissement ainsi qu’aux contributions à la recherche de ressources géothermiques et aux garanties pour la géothermie
+###### Art. 75a[^79] Dispositions transitoires relatives aux contributions d’investissement ainsi qu’aux contributions à la recherche de ressources géothermiques et aux garanties pour la géothermie
 
-<sup>1</sup> Lorsque l’exploitant d’une installation a reçu, avant l’entrée en vigueur de la modification du 1<sup>er</sup> octobre 2021, une décision de garantie de principe lui confirmant l’octroi d’une rétribution unique, pour les installations photovoltaïques, ou d’une contribution d’investissement, pour les installations hydroélectriques ou les installations de biomasse, il continue d’y avoir droit. Les dispositions du chapitre 5 de l’ancien droit sont applicables dans la version du 30 septembre 2016[^74].
+<sup>1</sup> Lorsque l’exploitant d’une installation a reçu, avant l’entrée en vigueur de la modification du 1<sup>er</sup> octobre 2021, une décision de garantie de principe lui confirmant l’octroi d’une rétribution unique, pour les installations photovoltaïques, ou d’une contribution d’investissement, pour les installations hydroélectriques ou les installations de biomasse, il continue d’y avoir droit. Les dispositions du chapitre 5 de l’ancien droit sont applicables dans la version du 30 septembre 2016[^80].
 
 <sup>2</sup> Les demandes complètes de contribution d’investissement pour les installations hydroélectriques d’une puissance supérieure à 10 MW qui ont été déposées au plus tard le dernier jour de référence précédant l’entrée en vigueur de la modification du 1<sup>er</sup> octobre 2021 sont évaluées selon les dispositions du chapitre 5 de l’ancien droit dans la version du 30 septembre 2016.
 
 <sup>3</sup> Quiconque a déposé, avant l’entrée en vigueur de la modification du 1<sup>er</sup> octobre 2021, une demande de contribution à la recherche de ressources géothermiques ou une demande de garantie pour la géothermie en vertu de l’art. 33 de l’ancien droit dans la version du 30 septembre 2016 ou a déjà conclu un contrat correspondant, peut demander à l’OFEN, dans les six mois qui suivent l’entrée en vigueur de cette modification, une contribution d’investissement au sens de l’art. 27*b*, al. 1, let. b, en remplacement de la contribution à la recherche de ressources géothermiques ou de la garantie pour la géothermie.
 
-###### Art. 75b[^75] Disposition transitoire relative à la modification du 30 septembre 2022 (obligation d’utiliser l’énergie solaire pour les bâtiments)
+###### Art. 75b[^81] Disposition transitoire relative à la modification du 30 septembre 2022 (obligation d’utiliser l’énergie solaire pour les bâtiments)
 
 Les cantons édictent les exceptions visées à l’art. 45*a*, al. 2, d’ici au 1<sup>er</sup> janvier 2023. Les demandes déposées avant cette date ne sont pas soumises à l’obligation prévue à l’art. 45*a*, al. 1.
 
@@ -1124,7 +1124,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2018[^76]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2018[^82]
 
 Annexe
 
@@ -1134,13 +1134,13 @@ Annexe
 
 I
 
-La loi du 26 juin 1998 sur l’énergie[^77] est abrogée.
+La loi du 26 juin 1998 sur l’énergie[^83] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^78]
+…[^84]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -1182,7 +1182,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^38]: RS 923.0
 [^39]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 [^40]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
-[^41]: Introduite par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
+[^41]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
 [^42]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
 [^43]: Introduite par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
 [^44]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
@@ -1197,26 +1197,32 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^53]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
 [^54]: RS 641.71
 [^55]: RS 420.1
-[^56]: RS 734.7
-[^57]: RS 172.010
-[^58]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
-[^59]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^60]: RS 711
-[^61]: Abrogée par l’annexe ch. 10 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^62]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
-[^63]: RS 313.0
-[^64]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
-[^65]: L’erratum de la CdR de l’Ass. féd. du 14 mars 2023, publié le 15 mars 2023, ne concerne que le texte italien (RO 2023 129).
-[^66]: RS 451
-[^67]: RS 922.0
-[^68]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
-[^69]: RO 2007 3425
-[^70]: Abrogés par le ch. I de la LF du 1er oct. 2021, avec effet au 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
-[^71]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^72]: RO 1999 197
-[^73]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
-[^74]: RO 2017 6839
-[^75]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543, ici art. 75a; FF 2022 1536, 1540).
-[^76]: ACF du 1er nov. 2017.
-[^77]: [RO 1999 197, 2004 4719 annexe ch. II 6, 2006 2197 annexe ch. 69, 2007 3425 annexe ch. 2, 2010 4285 II 2 5061 I 2 5065, 2012 3231, 2013 4505, 2014 899 ch. II, 2016 689 annexe ch. 26]
-[^78]: Les mod. peuvent être consultées au RO 2017 6839.
+[^56]: Nouvelle teneur selon l’annexe 1 ch. II 56 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^57]: RS 734.7
+[^58]: Nouvelle teneur selon l’annexe 1 ch. II 56 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^59]: Nouvelle teneur selon l’annexe 1 ch. II 56 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^60]: Nouvelle teneur selon l’annexe 1 ch. II 56 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^61]: Nouvelle teneur selon l’annexe 1 ch. II 56 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^62]: Nouvelle teneur selon l’annexe 1 ch. II 56 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^63]: Nouvelle teneur selon l’annexe 1 ch. II 56 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^64]: RS 172.010
+[^65]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^66]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^67]: RS 711
+[^68]: Abrogée par l’annexe ch. 10 de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^69]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^70]: RS 313.0
+[^71]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
+[^72]: RS 451
+[^73]: RS 922.0
+[^74]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
+[^75]: RO 2007 3425
+[^76]: Abrogés par le ch. I de la LF du 1er oct. 2021, avec effet au 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^77]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^78]: RO 1999 197
+[^79]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^80]: RO 2017 6839
+[^81]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543, ici art. 75a; FF 2022 1536, 1540).
+[^82]: ACF du 1er nov. 2017.
+[^83]: [RO 1999 197, 2004 4719 annexe ch. II 6, 2006 2197 annexe ch. 69, 2007 3425 annexe ch. 2, 2010 4285 II 2 5061 I 2 5065, 2012 3231, 2013 4505, 2014 899 ch. II, 2016 689 annexe ch. 26]
+[^84]: Les mod. peuvent être consultées au RO 2017 6839.
