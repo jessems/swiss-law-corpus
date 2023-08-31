@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "431.0.1"
 title: "Gesetz über die Universität"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/220507/fr"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/234683/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6586"
 format: "pdf"
 ---
 
 431.0.1
 Loi sur l'Université (LUni)
-du 19.11.1997 (version entrée en vigueur le 01.01.2016)
+du 19.11.1997 (version entrée en vigueur le 01.09.2023)
 
 Le Grand Conseil du canton de Fribourg 1)
 Vu le message du Conseil d'Etat du 2 avril 1996;
@@ -28,8 +28,8 @@ Mission
 L'Université a pour mission:
 a) de transmettre et de faire progresser les connaissances scientifiques
 avec objectivité et dans un esprit de tolérance,
-b) de promouvoir chez les étudiants, les chercheurs et les enseignants le
-sens de leur responsabilité envers l'homme, la société et l'environnement, et
+b) de promouvoir chez les étudiants et étudiantes, les chercheurs et chercheuses et les enseignants et enseignantes le sens de leur responsabilité
+envers l'être humain, la société et l'environnement, et
 c) de contribuer au développement culturel, social et économique de la société.
 Art. 2
 Mise en œuvre
@@ -40,7 +40,7 @@ a) dispense un enseignement qui prépare aux professions et activités exigeant 
 b) concourt par la recherche et une diffusion adéquate des résultats de
 celle-ci à faire progresser les connaissances scientifiques;
 c) veille à la relève scientifique;
-d) contribue à la formation continue de niveau universitaire.
+d) contribue à la formation continue.
 1)
 
 Acte classé sous 430.1 jusqu'au 31.12.2015.
@@ -129,7 +129,7 @@ budget.
 5
 L'Université dispose librement de l'enveloppe budgétaire et du budget, dans
 les limites de la législation sur le personnel de l'Etat et de la convention d'objectifs fixant ses obligations. Elle bénéficie des dérogations aux principes de
-l'annualité et de la spécification du budget prévues dans le règlement financier ratifié par le Conseil d'Etat.
+l'annualité et de la spécification du budget prévues dans le règlement financier approuvé par le Conseil d'Etat.
 6
 Les compétences budgétaires du Grand Conseil sont réservées.
 7
@@ -163,8 +163,8 @@ Le montant des taxes d'inscription et d'examens ne doit pas constituer un
 obstacle à l'accès aux études.
 3
 Des taxes plus élevées peuvent, dans le respect des traités internationaux et
-des accords intercantonaux, être prélevées pour les étudiants non titulaires
-d'un permis d'établissement.
+des accords intercantonaux, être prélevées pour les étudiants et étudiantes
+non titulaires d'un permis d'établissement.
 4
 L'Université peut prélever des émoluments auprès des membres de la communauté universitaire pour ses prestations particulières, notamment pour financer des institutions sociales et culturelles ainsi que des activités sportives.
 5
@@ -172,20 +172,21 @@ Le Conseil d'Etat fixe la taxe d'inscription, et l'Université fixe les autres
 taxes et émoluments.
 Art. 10c Mise en valeur de la connaissance – Propriété intellectuelle
 1
-Les inventions faites par les collaborateurs de l'Université appartiennent à
-celle-ci. Une indemnité équitable est versée à l'auteur de l'invention si l'exploitation de celle-ci engendre des bénéfices.
+Les inventions faites par les collaborateurs et collaboratrices de l'Université
+appartiennent à celle-ci. Une indemnité équitable est versée à l'auteur-e de
+l'invention si l'exploitation de celle-ci engendre des bénéfices.
 2
 Les conditions d'engagement précisent que tous les droits des collaborateurs
-sur d'éventuelles inventions sont cédés à l'Université.
+et collaboratrices sur d'éventuelles inventions sont cédés à l'Université.
 3
-Si l'Université renonce, dans les six mois suivant la requête de l'inventeur, à
-entreprendre des mesures adéquates de mise en valeur des résultats de la recherche, l'inventeur peut exiger d'être réinvesti de la propriété intellectuelle
-ou de la titularité des droits.
-Art. 10d
-
-Mise en valeur de la connaissance – Entreprises (soutien, création, participation)
+Si l'Université renonce, dans les six mois suivant la requête de l'inventeur
+ou l'inventrice, à entreprendre des mesures adéquates de mise en valeur des
+résultats de la recherche, il ou elle peut exiger d'être réinvesti-e de la propriété intellectuelle ou de la titularité des droits.
+Art. 10c bis Droits d'auteur
 1
-En vue de la mise en valeur des résultats scientifiques, l'Université peut soutenir la création d'entreprises et, en accord avec le Conseil d'Etat, créer ellemême des entreprises ou y participer.
+L'Université est titulaire des droits d'auteur sur toutes les œuvres, notamment les résultats de recherche, les supports de cours et d'examens, ainsi que
+les logiciels, réalisées par ses collaborateurs et collaboratrices dans l'exercice
+de leur activité au service de l'Université.
 
 4
 
@@ -193,11 +194,26 @@ En vue de la mise en valeur des résultats scientifiques, l'Université peut sou
 
 Université – L
 
+Sont réservées les publications, pour lesquelles les droits d'auteur appartiennent au collaborateur ou à la collaboratrice.
+3
+L'Université peut céder ses droits d'auteur, notamment au collaborateur ou à
+la collaboratrice ayant réalisé des supports de cours ou d'examens.
+4
+Les dispositions particulières prévues par les organismes de financement de
+la recherche sont réservées.
+5
+L'Université peut préciser les détails, notamment le versement d'une indemnité équitable au collaborateur ou à la collaboratrice.
+2
+
+Art. 10d
+
+Mise en valeur de la connaissance – Entreprises (soutien, création, participation)
+1
+En vue de la mise en valeur des résultats scientifiques, l'Université peut soutenir la création d'entreprises et, en accord avec le Conseil d'Etat, créer ellemême des entreprises ou y participer.
+2
 Dans le cas de la création d'entreprises par des tiers qui résulte directement
 de la recherche et du développement universitaires, l'Université peut réclamer
 un droit de participation équitable.
-2
-
 Art. 10e Participation financière
 1
 L'Université fixe et perçoit des taxes et des émoluments pour ses prestations
@@ -221,33 +237,30 @@ Par titres universitaires, on entend les dénominations attribuées aux titulair
 Les grades et les titres universitaires sont protégés par la présente loi.
 Art. 11b Disposition pénale
 1
-Est puni de l'amende celui qui porte un titre protégé au sens de la présente
-loi sans être titulaire du grade correspondant.
-2
-La poursuite et le jugement de ces contraventions ont lieu conformément au
-code de procédure pénale. Pour le surplus, les dispositions de la législation
-spéciale sont applicables.
-3
-Les dispositions du code pénal suisse sont réservées.
-Art. 11c Sanctions disciplinaires
-1
-L'étudiant ou l'auditeur qui porte atteinte à l'ordre universitaire est passible
-des sanctions disciplinaires suivantes prononcées par le Rectorat, compte
-tenu notamment de la gravité de l'infraction:
-a) le blâme;
-b) l'amende, jusqu'à 500 francs au maximum;
-c) l'avertissement;
-d) la suspension;
+Est puni-e de l'amende celui ou celle qui porte un titre protégé au sens de la
+présente loi sans être titulaire du grade correspondant.
 5
 
 431.0.1
 
 Université – L
 
-e)
+La poursuite et le jugement de ces contraventions ont lieu conformément au
+code de procédure pénale. Pour le surplus, les dispositions de la législation
+spéciale sont applicables.
+3
+Les dispositions du code pénal suisse sont réservées.
+2
 
-l'exclusion.
-
+Art. 11c Sanctions disciplinaires
+1
+L'étudiant ou l'étudiante ou l'auditeur ou l'auditrice qui porte atteinte à
+l'ordre universitaire est passible des sanctions disciplinaires suivantes prononcées par le Rectorat, compte tenu notamment de la gravité de l'infraction:
+a) l'avertissement;
+b) le blâme;
+c) l'amende, jusqu'à 500 francs au maximum;
+d) la suspension;
+e) l'exclusion.
 Art. 11d Statut du personnel
 1
 Le statut des personnes travaillant au service de l'Université est régi par la
@@ -272,32 +285,32 @@ Art. 12
 Membres
 1
 La communauté universitaire comprend:
-a) les professeurs 3);
-b) les chargés de cours et les privat-docents;
-c) les collaborateurs scientifiques;
-d) les étudiants et les auditeurs;
-e) le personnel administratif et technique.
-Art. 13
-Corps universitaires – En général
-1
-Les professeurs, les collaborateurs scientifiques, les étudiants et les auditeurs, les membres du personnel administratif et technique appartiennent de
-plein droit au corps dont ils relèvent.
-2
-Les statuts de l'Université règlent la représentation des chargés de cours et
-des privat-docents dans les assemblées du corps professoral.
-3
-Ils règlent également le statut des personnes qui appartiendraient simultanément à plusieurs corps.
-3)
-
-Note d'auteur: Les dénominations de qualités ou de fonctions utilisées dans la présente loi
-sont applicables sans distinction aux personnes de sexe féminin et à celles de sexe masculin.
-
+a) les professeur-e-s;
+b) les chargé-e-s de cours et les privat-docents et privat-docentes;
+c) les collaborateurs et collaboratrices scientifiques;
 6
 
 431.0.1
 
 Université – L
 
+d)
+e)
+
+les étudiants et étudiantes et les auditeurs et auditrices;
+le personnel administratif et technique.
+
+Art. 13
+Corps universitaires – En général
+1
+Les professeur-e-s, les collaborateurs et collaboratrices scientifiques, les
+étudiants et étudiantes et les auditeurs et auditrices, les membres du personnel
+administratif et technique appartiennent de plein droit au corps dont ils relèvent.
+2
+Les statuts de l'Université règlent la représentation des chargé-e-s de cours
+et des privat-docents et privat-docentes dans les assemblées du corps professoral.
+3
+Ils règlent également le statut des personnes qui appartiendraient simultanément à plusieurs corps.
 Art. 14
 Corps universitaires – Organisation et tâches
 1
@@ -309,9 +322,10 @@ l'Université et de veiller aux intérêts de leurs membres au sein de la commun
 Art. 15
 Activités accessoires
 1
-Les collaborateurs de l'Université engagés à plein temps ne peuvent avoir
-des activités accessoires rémunérées ou exigeant beaucoup de temps qu'avec
-l'autorisation écrite du Rectorat et à la condition que leurs activités universitaires n'en souffrent pas.
+Les collaborateurs et collaboratrices de l'Université engagés à plein temps
+ne peuvent avoir des activités accessoires rémunérées ou exigeant beaucoup
+de temps qu'avec l'autorisation écrite du Rectorat et à la condition que leurs
+activités universitaires n'en souffrent pas.
 2
 Si l'activité accessoire est importante et durable, le Rectorat peut exiger une
 réduction du taux d'occupation à l'Université.
@@ -327,6 +341,13 @@ Composition
 Les statuts de l'Université déterminent les catégories du corps professoral et
 fixent leurs droits et leurs obligations, dans les limites de la législation sur le
 personnel de l'Etat.
+
+7
+
+431.0.1
+
+Université – L
+
 Art. 17
 Engagement
 1
@@ -340,18 +361,12 @@ Tâches
 Les membres du corps professoral enseignent et font de la recherche; ils
 peuvent être tenus d'enseigner également dans une autre haute école.
 2
-Ils dirigent les travaux d'étudiants et les thèses de doctorat, font passer les
-examens prévus par les règlements, veillent à la formation de leurs collaborateurs scientifiques et participent aux activités de formation continue et de services.
-
-7
-
-431.0.1
-
-Université – L
-
-Ils assument également les responsabilités et charges administratives nécessaires au fonctionnement de l'Université.
+Ils dirigent les travaux des étudiants et étudiantes et les thèses de doctorat,
+font passer les examens prévus par les règlements, veillent à la formation de
+leurs collaborateurs et collaboratrices scientifiques et participent aux activités
+de formation continue et de services.
 3
-
+Ils assument également les responsabilités et charges administratives nécessaires au fonctionnement de l'Université.
 Art. 19
 Fin des rapports de service
 1
@@ -359,40 +374,25 @@ Les rapports de service des membres du corps professoral de l'Université
 cessent de plein droit à la fin de l'année universitaire au cours de laquelle ils
 ont atteint l'âge fixé dans la législation sur le personnel de l'Etat.
 2
-Les membres du corps professoral et du corps des collaborateurs scientifiques permanents ne peuvent donner leur démission que pour la fin d'un semestre et moyennant un avertissement adressé à l'autorité d'engagement par
-voie hiérarchique, sauf accord particulier, six mois avant cette date.
+Les membres du corps professoral et du corps des collaborateurs et collaboratrices scientifiques permanents ne peuvent donner leur démission que pour
+la fin d'un semestre et moyennant un avis adressé à l'autorité d'engagement
+par voie hiérarchique, sauf accord particulier, six mois avant cette date.
 2.2
 
-Chargés de cours et privat-docents
+Chargé-e-s de cours et privat-docents et privat-docentes
 
 Art. 20
-Chargés de cours
+Chargé-e-s de cours
 1
-Les chargés de cours sont engagés par le Rectorat, sur la proposition de la
-faculté.
+Les chargé-e-s de cours sont engagés par le Rectorat, sur la proposition de
+la faculté.
 2
-Ils assument les tâches d'enseignement qui leur sont confiées par les facultés; ils peuvent être appelés à fonctionner comme examinateurs.
+Ils assument les tâches d'enseignement qui leur sont confiées par les facultés; ils peuvent être appelés à fonctionner comme examinateurs ou examinatrices.
 3
-Sur la proposition de la faculté, le Rectorat peut accorder le titre de profes seur titulaire aux chargés de cours qui ont les qualités scientifiques et didactiques requises d'un professeur d'université.
+Sur la proposition de la faculté, le Rectorat peut accorder le titre de profes seur-e titulaire aux chargé-e-s de cours qui ont les qualités scientifiques et didactiques requises d'un ou d'une professeur-e d'université.
 4
-Les statuts de l'Université déterminent les catégories de chargés de cours et
-fixent leur statut, dans les limites de la législation sur le personnel de l'Etat.
-Art. 21
-Privat-docents
-1
-Les statuts de l'Université fixent les droits et les obligations des personnes
-auxquelles une faculté a accordé le droit d'enseigner au terme d'une procédure d'habilitation.
-2.3
-
-Collaborateurs scientifiques
-
-Art. 22
-Tâches et statut
-1
-Les collaborateurs scientifiques soutiennent le corps professoral dans l'encadrement des étudiants et l'enseignement et font de la recherche.
-2
-Les statuts de l'Université déterminent les catégories de collaborateurs
-scientifiques et fixent leur statut, dans les limites de la législation sur le personnel de l'Etat.
+Les statuts de l'Université déterminent les catégories de chargé-e-s de cours
+et fixent leur statut, dans les limites de la législation sur le personnel de l'Etat.
 
 8
 
@@ -400,45 +400,43 @@ scientifiques et fixent leur statut, dans les limites de la législation sur le 
 
 Université – L
 
+Art. 21
+Privat-docents et privat-docentes
+1
+Les statuts de l'Université fixent les droits et les obligations des personnes
+auxquelles une faculté a accordé le droit d'enseigner au terme d'une procédure d'habilitation.
+2.3
+
+Collaborateurs et collaboratrices scientifiques
+
+Art. 22
+Tâches et statut
+1
+Les collaborateurs et collaboratrices scientifiques soutiennent le corps professoral dans l'enseignement et l'encadrement des étudiants et étudiantes et
+font de la recherche.
+2
+Les statuts de l'Université déterminent les catégories de collaborateurs et
+collaboratrices scientifiques et fixent leur statut, dans les limites de la législation sur le personnel de l'Etat.
 Art. 23
 Engagement
 1
-Les collaborateurs scientifiques sont engagés par le Rectorat, sur la proposition de celui qui sera leur supérieur et le préavis du doyen; s'ils sont appelés à
-assumer un enseignement régulier, la faculté doit en outre approuver la proposition.
-2.4 Etudiants et auditeurs
+Les collaborateurs et collaboratrices scientifiques sont engagés par le Rectorat, sur la proposition de celui ou celle qui sera leur supérieur-e et le préavis
+du doyen ou de la doyenne; s'ils sont appelés à assumer un enseignement régulier, la faculté doit en outre approuver la proposition.
+2.4 Etudiants et étudiantes et auditeurs et auditrices
 Art. 24
 Admission
 1
 Sont admis à suivre l'enseignement dispensé à l'Université les étudiants et
-les auditeurs qui remplissent les conditions fixées par voie de règlement.
+étudiantes et les auditeurs et auditrices qui remplissent les conditions fixées
+par voie de règlement.
 2
-L'admission étudiants et d'auditeurs peut être exceptionnellement limitée
-pour certains domaines d'enseignement, dans la mesure où:
+L'admission des étudiants et étudiantes et des auditeurs et auditrices peut
+être exceptionnellement limitée pour certains domaines d'enseignement, dans
+la mesure où:
 a) la capacité d'accueil de l'Université l'exige, ou
 b) il n'est pas possible de garantir au-delà d'un certain nombre d'étudiants
-la poursuite dans une autre université suisse d'études que l'Université ne
-permet pas de terminer.
-3
-Le Conseil d'Etat est compétent pour introduire, d'année en année, une telle
-mesure et pour déterminer les modalités du choix entre les candidats en tenant compte de la coordination interuniversitaire. Dans chaque cas, il entend
-l'Université. La sélection des candidats est opérée en fonction de leurs aptitudes aux études dans les branches considérées. Les candidats peuvent être
-astreints à s'acquitter d'une participation proportionnée aux frais engagés pour
-l'organisation et la mise en œuvre de la mesure de sélection.
-4
-En cas de restriction d'admission, des conditions d'admission particulières
-peuvent être fixées pour les candidats de nationalité étrangère, notamment en
-ce qui concerne le domicile, le statut d'étranger et le titre de fin d'études. Le
-Conseil d'Etat règle les modalités de détail par voie d'ordonnance.
-Art. 25
-
-…
-
-Art. 25a Durée des études
-1
-Les programmes d'études doivent être conçus de telle façon que les étudiants à plein temps puissent achever leurs études dans les délais ordinaires
-fixés par les règlements d'études.
-2
-Les règlements d'études peuvent limiter la durée des études dans les différentes filières ou parties de formation. Ils contiennent des dispositions autorisant la prolongation des délais pour de justes motifs.
+et d'étudiantes la poursuite dans une autre université suisse d'études que
+l'Université ne permet pas de terminer.
 
 9
 
@@ -446,9 +444,31 @@ Les règlements d'études peuvent limiter la durée des études dans les différ
 
 Université – L
 
-Les règlements peuvent prévoir l'exclusion de la filière suivie en cas de dépassement de délais sans juste motif.
+Le Conseil d'Etat est compétent pour introduire, d'année en année, une telle
+mesure et pour déterminer les modalités du choix entre les candidats et candidates en tenant compte de la coordination interuniversitaire. Dans chaque cas,
+il entend l'Université. La sélection des candidats et candidates est opérée en
+fonction de leurs aptitudes aux études dans les branches considérées. Les candidats et candidates peuvent être astreints à s'acquitter d'une participation proportionnée aux frais engagés pour l'organisation et la mise en œuvre de la
+mesure de sélection.
+4
+En cas de restriction d'admission, des conditions d'admission particulières
+peuvent être fixées pour les candidats et candidates de nationalité étrangère,
+notamment en ce qui concerne le domicile, le statut d'étranger ou d'étrangère
+et le titre de fin d'études. Le Conseil d'Etat règle les modalités de détail par
+voie d'ordonnance.
 3
 
+Art. 25
+
+…
+
+Art. 25a Durée des études
+1
+Les programmes d'études doivent être conçus de telle façon que les étudiants et étudiantes à plein temps puissent achever leurs études dans les délais
+ordinaires fixés par les règlements d'études.
+2
+Les règlements d'études peuvent limiter la durée des études dans les différentes filières ou parties de formation. Ils contiennent des dispositions autorisant la prolongation des délais pour de justes motifs.
+3
+Les règlements peuvent prévoir l'exclusion de la filière suivie en cas de dépassement de délais sans juste motif.
 2.5
 
 Personnel administratif et technique
@@ -468,33 +488,6 @@ En général
 L'Université, qui est dirigée par les organes centraux, dans le cadre de leurs
 compétences respectives, est structurée en facultés, lesquelles sont subdivisées en d'autres unités d'enseignement et de recherche. Certaines unités
 peuvent être interfacultaires.
-2
-A l'exception du personnel administratif et technique dépendant des organes
-centraux, chaque membre de la communauté universitaire est rattaché à une
-faculté au moins.
-Art. 28
-Participation
-1
-Dans les collèges et commissions institués en exécution de la présente loi,
-des représentants du corps des collaborateurs scientifiques et du corps des
-étudiants ont le droit de participer aux séances soit avec voix délibérative,
-soit avec voix consultative.
-2
-Il en va de même des représentants du personnel administratif et technique
-pour les commissions traitant de questions qui le concernent.
-3
-Dans la mesure où la présente loi ne comprend pas d'indication contraire, les
-statuts de l'Université déterminent les modalités de cette participation.
-Art. 29
-Ratifications
-1
-Doivent être ratifiés par le Conseil d'Etat:
-a) les statuts de l'Université;
-b) les règlements régissant l'admission à l'Université ainsi que les règlements concernant le personnel et les finances;
-c) la création ou la suppression de facultés; et
-d)
-
-l'élection du recteur.
 
 10
 
@@ -502,13 +495,36 @@ l'élection du recteur.
 
 Université – L
 
-Doivent être ratifiés par la Direction:
+A l'exception du personnel administratif et technique dépendant des organes
+centraux, chaque membre de la communauté universitaire est rattaché à une
+faculté au moins.
+2
+
+Art. 28
+Participation
+1
+Dans les collèges et commissions institués en exécution de la présente loi,
+des représentants et représentantes du corps des collaborateurs et collaboratrices scientifiques et du corps des étudiants et étudiantes ont le droit de participer aux séances soit avec voix délibérative, soit avec voix consultative.
+2
+Il en va de même des représentants et représentantes du personnel administratif et technique pour les commissions traitant de questions qui le
+concernent.
+3
+Dans la mesure où la présente loi ne comprend pas d'indication contraire, les
+statuts de l'Université déterminent les modalités de cette participation.
+Art. 29
+Approbations
+1
+Doivent être approuvés par le Conseil d'Etat:
+a) les statuts de l'Université;
+b) les règlements régissant l'admission à l'Université ainsi que les règlements concernant le personnel et les finances;
+c) la création ou la suppression de facultés; et
+d) l'élection du recteur ou de la rectrice.
+2
+Doivent être approuvés par la Direction:
 a) …
 b) …
 c) les règlements concernant l'octroi des grades universitaires;
-d) les règlements et les plans d'études concernant la formation des enseignants.
-2
-
+d) les règlements et les plans d'études concernant la formation des enseignants et enseignantes.
 3.1
 
 Organes centraux
@@ -522,44 +538,43 @@ Sénat – Composition
 1
 Le Sénat est composé de douze membres, dont six sont désignés par l'Etat et
 six par la communauté universitaire.
-2
-Les membres désignés par l'Etat sont choisis en dehors de l'Université et
-sont élus pour cinq ans. Le Grand Conseil élit trois de ses membres; les trois
-autres sont élus par le Conseil d'Etat. Un d'entre eux au moins est choisi hors
-canton.
-3
-La communauté universitaire est représentée par trois professeurs, un collaborateur scientifique, un étudiant et un membre du personnel administratif et
-technique, élus selon les modalités fixées par les statuts de l'Université.
-4
-Le conseiller d'Etat-Directeur peut assister aux séances; il peut se faire accompagner ou représenter par le chef du service chargé des affaires universitaires 4).
-5
-Le recteur assiste aux séances; les vice-recteurs peuvent également y assister.
-6
-Les membres du Sénat ne sont rééligibles que deux fois.
-Art. 32
-Sénat – Organisation
-1
-Le Sénat se constitue lui-même. Il désigne un président, qui est choisi parmi
-les membres désignés par l'Etat, et un vice-président, qui est choisi parmi les
-représentants de la communauté universitaire.
-2
-Le Sénat ne peut prendre de décisions valables que si la moitié de ses
-membres sont présents. Les décisions sont prises à la majorité des membres
-présents; en cas d'égalité des voix, le président tranche.
-4)
-
-Actuellement: Service des affaires universitaires.
-
 11
 
 431.0.1
 
 Université – L
 
-Le Sénat constitue un bureau en vue de la préparation des délibérations. Le
-recteur assiste aux séances du bureau.
+Les membres désignés par l'Etat sont choisis en dehors de l'Université et
+sont élus pour cinq ans. Le Grand Conseil élit trois de ses membres; les trois
+autres sont élus par le Conseil d'Etat. Un d'entre eux au moins est choisi hors
+canton.
 3
+La communauté universitaire est représentée par trois professeur-e-s, un
+collaborateur ou une collaboratrice scientifique, un étudiant ou une étudiante
+et un membre du personnel administratif et technique, élus selon les modalités fixées par les statuts de l'Université.
+4
+Le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice peut assister aux séances; il ou elle peut se faire accompagner ou représenter par le ou
+la chef-fe du service chargé des affaires universitaires.
+5
+Le recteur ou la rectrice assiste aux séances; les vice-recteurs et vice-rectrices peuvent également y assister.
+6
+Les membres du Sénat ne sont rééligibles que deux fois.
+2
 
+Art. 32
+Sénat – Organisation
+1
+Le Sénat se constitue lui-même. Il désigne un président ou une présidente,
+qui est choisi-e parmi les membres désignés par l'Etat, et un vice-président ou
+une vice-présidente, qui est choisi-e parmi les représentants et représentantes
+de la communauté universitaire.
+2
+Le Sénat ne peut prendre de décisions valables que si la moitié de ses
+membres sont présents. Les décisions sont prises à la majorité des membres
+présents; en cas d'égalité des voix, le président ou la présidente tranche.
+3
+Le Sénat constitue un bureau en vue de la préparation des délibérations. Le
+recteur ou la rectrice assiste aux séances du bureau.
 Art. 33
 Sénat – Compétences et tâches
 1
@@ -575,43 +590,50 @@ les questions d'intérêt général concernant l'Université;
 3.
 soumettre périodiquement à évaluation, en accord avec le Rectorat, tout ou partie de la politique générale, des activités, des cours
 et du fonctionnement de l'Université;
-4.
-assurer la liberté académique;
-b) Financières:
-1.
-préaviser, à l'intention de la Direction et du Conseil d'Etat, la proposition rectorale de convention d'objectifs et d'enveloppe budgétaire, le budget et les comptes de l'Université ainsi que le rapport
-de réalisation de la convention d'objectifs;
-c) Législatives:
-1.
-adopter les statuts de l'Université ainsi que les règlements et
-conventions qui concernent l'ensemble de l'Université;
-2.
-ratifier les statuts des unités d'enseignement et de recherche et des
-corps universitaires;
-d) Electives:
-1.
-élire le recteur, sur la proposition de l'Assemblée plénière;
-2.
-élire les vice-recteurs, sur la proposition du recteur.
-Art. 34
-Rectorat – Composition
-1
-Le Rectorat comprend le recteur ainsi que deux à quatre vice-recteurs. Le
-nombre des vice-recteurs est fixé par les statuts de l'Université.
-2
-En règle générale, le recteur est choisi parmi les membres du corps professoral. Il est élu pour cinq ans et est rééligible. Il est libéré entièrement ou partiellement de ses tâches d'enseignement et de recherche.
-
 12
 
 431.0.1
 
 Université – L
 
-En règle générale, les vice-recteurs sont choisis parmi les membres du corps
-professoral. Ils sont élus pour cinq ans et ne sont rééligibles qu'une fois. Ils
-sont libérés partiellement de leurs tâches d'enseignement et de recherche.
-3
+b)
 
+c)
+
+d)
+
+4.
+assurer la liberté académique;
+Financières:
+1.
+préaviser, à l'intention de la Direction et du Conseil d'Etat, la proposition rectorale de convention d'objectifs et d'enveloppe budgétaire, le budget et les comptes de l'Université ainsi que le rapport
+de réalisation de la convention d'objectifs;
+Législatives:
+1.
+adopter les statuts de l'Université ainsi que les règlements et
+conventions qui concernent l'ensemble de l'Université;
+2.
+approuver les statuts des unités d'enseignement et de recherche et
+des corps universitaires;
+Electives:
+1.
+élire le recteur ou la rectrice sur la proposition de l'Assemblée plénière;
+2.
+élire les vice-recteurs et vice-rectrices, sur la proposition du recteur ou de la rectrice.
+
+Art. 34
+Rectorat – Composition
+1
+Le Rectorat comprend le recteur ainsi que deux à quatre vice-recteurs. Le
+nombre des vice-recteurs est fixé par les statuts de l'Université.
+2
+En règle générale, le recteur ou la rectrice est choisi-e parmi les membres du
+corps professoral. Il ou elle est élu-e pour cinq ans et est rééligible. Il ou elle
+est libéré-e entièrement ou partiellement de ses tâches d'enseignement et de
+recherche.
+3
+En règle générale, les vice-recteurs ou vice-rectrices sont choisis parmi les
+membres du corps professoral. Ils sont élus pour cinq ans et ne sont rééligibles qu'une fois. Ils sont libérés partiellement de leurs tâches d'enseignement et de recherche.
 Art. 35
 Rectorat – Compétences et tâches
 1
@@ -621,11 +643,23 @@ a) Stratégiques et qualitatives:
 élaborer les documents définissant la politique générale de l'Université et les grandes lignes du développement de celle-ci, notamment les planifications pluriannuelles;
 2.
 favoriser la coordination avec les autres institutions d'enseignement ou de recherche;
+13
+
+431.0.1
+
+Université – L
+
 3.
+
+b)
+
+c)
+
+d)
+
 valider les programmes d'enseignement et décider la création, la
-suppression ainsi que la repourvue de tous les postes du corps professoral et du corps des collaborateurs scientifiques permanents,
-en conformité avec la stratégie générale de l'Université et les
-grandes lignes du développement de celle-ci;
+suppression ainsi que la repourvue de tous les postes du corps professoral et du corps des collaborateurs et collaboratrices scientifiques permanents, en conformité avec la stratégie générale de
+l'Université et les grandes lignes du développement de celle-ci;
 4.
 assurer la coordination de l'enseignement et de la recherche au
 sein de l'Université et la réglementation des études interfacultaires;
@@ -635,7 +669,7 @@ organiser le contrôle de qualité de l'enseignement et de la recherche et trans
 élaborer une stratégie de communication et d'information;
 7.
 assurer les relations avec l'Etat et les autres hautes écoles;
-b) Financières:
+Financières:
 1.
 négocier et conclure la convention d'objectifs, élaborer la proposition d'enveloppe budgétaire ainsi que le budget et les comptes de
 l'Université;
@@ -643,27 +677,19 @@ l'Université;
 décider de l'utilisation du fonds en faveur de l'innovation et du développement de l'Université;
 3.
 établir le rapport de réalisation de la convention d'objectifs;
-c) Législatives:
+Législatives:
 1.
 proposer au Sénat les statuts de l'Université et les règlements et
 conventions qui concernent l'ensemble de l'Université;
 2.
 approuver les statuts des unités d'enseignement et de recherche et
 des corps universitaires;
-
-13
-
-431.0.1
-
-Université – L
-
 3.
-4.
-
 approuver les règlements élaborés par les facultés;
+4.
 adopter les directives concernant l'administration centrale de
 l'Université et les services et commissions qui lui sont rattachés;
-d) Exécutives:
+Exécutives:
 1.
 proposer aux organes de l'Université et des facultés toutes les mesures utiles dans l'intérêt de l'Université;
 2.
@@ -675,7 +701,16 @@ disciplinaires prévues par la présente loi;
 4.
 veiller à l'application de la loi, des statuts et des règlements au
 sein de l'Université;
-e) Administratives:
+
+14
+
+431.0.1
+
+Université – L
+
+e)
+
+Administratives:
 1.
 assurer la gestion des ressources humaines de l'Université, sa gestion budgétaire et comptable ainsi qu'une utilisation rationnelle de
 ses locaux et équipements;
@@ -688,51 +723,52 @@ confient pas à un autre organe ou qu'il n'a pas lui-même déléguées.
 3
 Le Rectorat peut être assisté de commissions permanentes ou temporaires.
 Art. 36
-Rectorat – Recteur
+Rectorat – Recteur ou rectrice
 1
-Le recteur dirige et préside le Rectorat, veille à la mise en œuvre des déci sions de celui-ci et traite les affaires courantes.
+Le recteur ou la rectrice dirige et préside le Rectorat, veille à la mise en
+œuvre des décisions de celui-ci et traite les affaires courantes.
 2
-Il veille à la bonne marche de l'Université et prend toutes les mesures et initiatives utiles à cette fin.
+Il ou elle veille à la bonne marche de l'Université et prend toutes les mesures et initiatives utiles à cette fin.
 3
-Il représente l'Université dans le cadre de la loi et des statuts, avec pouvoir
-de substitution.
+Il ou elle représente l'Université dans le cadre de la loi et des statuts, avec
+pouvoir de substitution.
 4
-Il dirige l'administration centrale de l'Université.
+Il ou elle dirige l'administration centrale de l'Université.
 Art. 37
-Rectorat – Vice-recteurs
+Rectorat – Vice-recteurs et vice-rectrices
 1
-Les vice-recteurs collaborent avec le recteur à la bonne marche de l'Université.
+Les vice-recteurs et vice-rectrices collaborent avec le recteur ou la rectrice à
+la bonne marche de l'Université.
 2
 Ils sont responsables des tâches qui leur sont attribuées par le Rectorat.
-
-14
-
-431.0.1
-
-Université – L
-
 Art. 38
 Rectorat – Administration centrale
 1
 L'administration centrale est organisée de manière rationnelle, efficace et
 transparente. Elle exécute les tâches qui lui sont confiées par le Rectorat, le
-recteur ou les personnes désignées par lui.
+recteur ou la rectrice ou les personnes désignées par lui ou elle.
 Art. 39
 Assemblée plénière
 1
 L'Assemblée plénière est réunie en vue de faire au Sénat une proposition
-pour la nomination du recteur.
-2
+pour la nomination du recteur ou de la rectrice.
+
+15
+
+431.0.1
+
+Université – L
+
 Elle est composée des membres du corps professoral ainsi que des personnes suivantes, élues par leurs corps respectifs selon les modalités fixées
 dans les statuts de l'Université:
-a) par faculté, deux représentants du corps des collaborateurs scientifiques, deux représentants du corps des étudiants et un représentant du
-personnel administratif et technique;
-b) cinq représentants du personnel administratif et technique dépendant
-des organes centraux.
+a) par faculté, deux représentants ou représentantes du corps des collaborateurs et collaboratrices scientifiques, deux représentants ou représentantes du corps des étudiants et étudiantes et un représentant ou une représentante du personnel administratif et technique;
+b) cinq représentants ou représentantes du personnel administratif et technique dépendant des organes centraux.
 3
-Elle est présidée par le président de l'assemblée du corps professoral ou, à
-défaut, par le doyen le plus âgé. Cette personne prend les mesures nécessaires
-à la convocation de l'Assemblée.
+Elle est présidée par le président ou la présidente de l'assemblée du corps
+professoral ou, à défaut, par le doyen ou la doyenne le ou la plus âgé-e. Cette
+personne prend les mesures nécessaires à la convocation de l'Assemblée.
+2
+
 Art. 40
 
 …
@@ -762,13 +798,7 @@ responsabilité d'un domaine scientifique est confiée à plusieurs facultés.
 Tout en tenant compte des impératifs de la politique générale de l'Université
 et des grandes lignes du développement de celle-ci, notamment en matière de
 coordination universitaire et interuniversitaire, les facultés élaborent les programmes d'enseignement.
-
-15
-
-431.0.1
-
-Université – L
-
+3bis
 Elles confèrent les grades universitaires et adoptent les règlements fixant
 les conditions de leur octroi.
 4
@@ -776,12 +806,18 @@ Elles peuvent octroyer le grade de docteur honoris causa.
 5
 L'accord passé entre les autorités ecclésiales et l'Etat au sujet du statut de la
 Faculté de théologie est réservé.
-3bis
+
+16
+
+431.0.1
+
+Université – L
 
 Art. 44
 Organisation – En général
 1
-Chaque faculté est dotée d'un Conseil de faculté et d'un doyen.
+Chaque faculté est dotée d'un Conseil de faculté et d'un doyen ou d'une
+doyenne.
 2
 Dans les affaires qui sont de la compétence des organes centraux et qui
 touchent spécialement une faculté, celle-ci est consultée.
@@ -791,48 +827,55 @@ Art. 45
 Organisation – Conseil de faculté
 1
 Le Conseil de faculté est composé des membres du corps professoral ou de
-représentants de ceux-ci ainsi que de représentants du corps des collaborateurs scientifiques et du corps des étudiants; les chargés de cours, les privatdocents ainsi que des représentants du personnel administratif et technique
-peuvent être invités à assister aux séances avec voix consultative.
+représentants et représentantes de ceux-ci et celles-ci ainsi que de représentants et représentantes du corps des collaborateurs et collaboratrices scientifiques et du corps des étudiants et étudiantes; les chargé-e-s de cours, les privat-docents et privat-docentes ainsi que des représentants et représentantes du
+personnel administratif et technique peuvent être invités à assister aux
+séances avec voix consultative.
 2
 Le Conseil de faculté;
 a) arrête les statuts et règlements de la faculté:
 b) assure la qualité de l'enseignement et de la recherche, selon les directives du Rectorat;
-c) élit le doyen, sous réserve de la ratification par le recteur; et
+c) élit le doyen ou la doyenne, sous réserve de la ratification par le recteur
+ou la rectrice; et
 d) exerce les autres compétences qui lui sont attribuées par les statuts de
 l'Université et de la faculté.
 Art. 46
-Organisation – Doyen
+Organisation – Doyen ou doyenne
 1
-Le doyen de la faculté est choisi parmi les membres du corps professoral de
-la faculté. Il est élu au moins pour trois ans et est rééligible. Le recteur ratifie
-son élection. Le doyen est libéré partiellement de ses tâches d'enseignement
-et de recherche.
+Le doyen ou la doyenne de la faculté est choisi-e parmi les membres du
+corps professoral de la faculté. Il ou elle est élu-e au moins pour trois ans et
+est rééligible. Le recteur ou la rectrice ratifie son élection. Le doyen ou la
+doyenne est libéré-e partiellement de ses tâches d'enseignement et de recherche.
 2
-Le doyen est l'organe dirigeant et exécutif de la faculté, sous réserve des
-compétences des organes centraux; au besoin, il est assisté par un conseil décanal et par un administrateur de faculté.
-
-16
+Le doyen ou la doyenne est l'organe dirigeant et exécutif de la faculté, sous
+réserve des compétences des organes centraux; au besoin, il ou elle est assisté-e par un conseil décanal et par un administrateur ou une administratrice de
+faculté.
+3
+Le doyen ou la doyenne:
+a) préside et dirige le Conseil de faculté, veille à la mise en œuvre des décisions de celui-ci, prend les décisions placées dans sa compétence et
+traite les affaires courantes;
+17
 
 431.0.1
 
 Université – L
 
-Le doyen:
-a) préside et dirige le Conseil de faculté, veille à la mise en œuvre des décisions de celui-ci, prend les décisions placées dans sa compétence et
-traite les affaires courantes;
-b) représente la faculté dans le cadre de la loi et des statuts, avec pouvoir
-de substitution;
-c) correspond avec le Rectorat pour tout ce qui concerne la faculté, et
-d) exerce les autres attributions qui lui sont conférées par les statuts et règlements.
-3
+b)
+c)
+d)
 
-Art. 46a Conférence des doyens
+représente la faculté dans le cadre de la loi et des statuts, avec pouvoir
+de substitution;
+correspond avec le Rectorat pour tout ce qui concerne la faculté, et
+exerce les autres attributions qui lui sont conférées par les statuts et règlements.
+
+Art. 46a Conférence des doyens et doyennes
 1
-Le Recteur réunit régulièrement les doyens en conférence.
+Le recteur ou la rectrice réunit régulièrement les doyens et doyennes en
+conférence.
 Art. 47
 Délégation de compétences
 1
-Sous réserve des compétences des organes centraux et des ratifications nécessaires, les facultés peuvent constituer des unités d'enseignement et de recherche telles que sections, départements ou instituts, auxquelles elles délèguent une partie de leurs compétences.
+Sous réserve des compétences des organes centraux et des approbations nécessaires, les facultés peuvent constituer des unités d'enseignement et de recherche telles que sections, départements ou instituts, auxquelles elles délèguent une partie de leurs compétences.
 2
 L'organisation de ces unités est fixée par les statuts de l'Université et des facultés; les dispositions de la présente loi régissant l'organisation des facultés
 s'appliquent par analogie.
@@ -854,7 +897,7 @@ associé dans la planification stratégique.
 3
 Le Conseil d'Etat approuve la convention lorsqu'elle entraîne des répercussions sur les contributions cantonales au financement de l'Université.
 
-17
+18
 
 431.0.1
 
@@ -868,14 +911,16 @@ Art. 47b Statut et composition
 1
 La Commission de recours de l'Université est une autorité spéciale de la juridiction administrative ayant le statut d'autorité judiciaire.
 2
-Elle est composée d'un président, d'un vice-président, de six assesseurs et de
-six suppléants des assesseurs, qui sont élus par le Grand Conseil sur le préavis du Conseil de la magistrature.
+Elle est composée d'un président ou d'une présidente, d'un vice-président ou
+d'une vice-présidente, de six assesseur-e-s et de six suppléants ou suppléantes
+des assesseur-e-s, qui sont élus par le Grand Conseil sur le préavis du Conseil
+de la magistrature.
 3
-Le président et le vice-président sont choisis parmi les juges professionnels
-au sens de la loi sur la justice; les autres membres de la Commission doivent
-être titulaires d'une licence ou d'un master. Les juges professionnels doivent
-soit être titulaires du brevet d'avocat, soit être titulaires d'une licence ou d'un
-master en droit. Ils doivent faire preuve de connaissances pratiques suffisantes pour l'exercice de la fonction.
+Le président ou la présidente, le vice-président ou la vice-présidente sont
+choisis parmi les juges professionnels au sens de la loi sur la justice; les
+autres membres de la Commission doivent être titulaires d'une licence ou d'un
+master. Les juges professionnels doivent soit être titulaires du brevet d'avocat, soit être titulaires d'une licence ou d'un master en droit. Ils doivent faire
+preuve de connaissances pratiques suffisantes pour l'exercice de la fonction.
 4
 Pour le surplus, les dispositions de la loi sur la justice relatives à la fonction
 de juge sont applicables par analogie aux membres de la Commission.
@@ -890,8 +935,8 @@ personnel de l'Etat sont réservés.
 Les décisions de la Commission sont sujettes à recours au Tribunal cantonal, conformément au code de procédure et de juridiction administrative.
 Art. 47d Fonctionnement
 1
-Pour siéger, la Commission est composée du président ou du vice-président
-et de quatre assesseurs désignés par lui.
+Pour siéger, la Commission est composée du président ou de la présidente
+ou du vice-président ou de la vice-présidente et de quatre assesseur-e-s désignés par lui ou elle.
 2
 Elle est indépendante dans l'exercice de ses attributions et placée sous la
 surveillance du Conseil de la magistrature; les dispositions de la loi sur la justice relatives à la surveillance s'appliquent par analogie.
@@ -903,8 +948,7 @@ La Commission assure l'information du public sur ses activités et la publicité
 5
 Le Conseil d'Etat précise au besoin l'organisation et le fonctionnement de la
 Commission.
-
-18
+19
 
 431.0.1
 
@@ -916,8 +960,9 @@ La procédure devant la Commission est régie par le code de procédure et de
 juridiction administrative.
 2
 Elle est gratuite; toutefois, un émolument global d'un montant maximal de
-500 francs peut être mis à la charge du recourant qui succombe:
-a) si ce dernier a occasionné des frais supplémentaires par sa faute;
+500 francs peut être mis à la charge du recourant ou de la recourante qui succombe:
+a) si ce dernier ou cette dernière a occasionné des frais supplémentaires
+par sa faute;
 b) en cas de procédure téméraire, abusive ou introduite à la légère;
 c) si le recours a causé un travail excessif à la Commission.
 4
@@ -941,12 +986,23 @@ Art. 50
 1
 Le Sénat est reconstitué dans les six mois qui suivent l'entrée en vigueur de
 la modification du 27 juin 2014 de la présente loi.
+Art. 50a
+1
+L'Université détermine les dispositions transitoires internes nécessaires au
+regroupement de la formation à l'enseignement, découlant de la modification
+du 29 juin 2023 (ROF 2023_059)
 Art. 51
 Statuts et règlements
 1
 Les organes universitaires arrêtent les statuts et règlements nécessaires à la
 mise en œuvre de la présente loi.
-2
+
+20
+
+431.0.1
+
+Université – L
+
 Dans la mesure où ils ne sont pas contraires à la présente loi, les statuts et
 règlements actuels de l'Université et des facultés demeurent en vigueur.
 3
@@ -954,12 +1010,7 @@ Les statuts de l'Université sont adaptés à la présente loi dans les deux ans
 qui suivent l'entrée en vigueur de celle-ci; les autres statuts et règlements y
 sont adaptés au plus tard deux ans après l'entrée en vigueur des statuts révisés
 de l'Université.
-
-19
-
-431.0.1
-
-Université – L
+2
 
 Art. 51a Fin des rapports de service
 1
@@ -974,13 +1025,13 @@ Art. 52
 Exécution et entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe la
-date d'entrée en vigueur. 5)
+date d'entrée en vigueur. 3)
 
-5)
+3)
 
 Date d'entrée en vigueur: 1er avril 1998 (ACE 17.03.1998).
 
-20
+21
 
 431.0.1
 
@@ -1142,7 +1193,7 @@ modifié
 modifié
 modifié
 
-21
+22
 
 Entrée en
 vigueur
@@ -1267,6 +1318,44 @@ Elément touché
 27.06.2014
 27.06.2014
 10.09.2015
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
 
 Art. 46
 Art. 46a
@@ -1281,6 +1370,44 @@ Art. 50
 Art. 51a
 Art. 51b
 Art. 31
+Art. 1 al. 1, b)
+Art. 2 al. 1, d)
+Art. 9 al. 5
+Art. 10b al. 3
+Art. 10c al. 1
+Art. 10c al. 2
+Art. 10c al. 3
+Art. 10c bis
+Art. 11b al. 1
+Art. 11c al. 1
+Art. 11c al. 1, a)
+Art. 11c al. 1, b)
+Art. 11c al. 1, c)
+Art. 12 al. 1, a)
+Art. 12 al. 1, b)
+Art. 12 al. 1, c)
+Art. 12 al. 1, d)
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 15 al. 1
+Art. 18 al. 2
+Art. 19 al. 2
+Section 2.2
+Art. 20
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 20 al. 3
+Art. 20 al. 4
+Art. 21
+Section 2.3
+Art. 22 al. 1
+Art. 22 al. 2
+Art. 23 al. 1
+Section 2.4
+Art. 24 al. 1
+Art. 24 al. 2
+Art. 24 al. 2, b)
+Art. 24 al. 3
 
 Type de
 modification
@@ -1297,6 +1424,46 @@ modifié
 introduit
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+23
 
 Entrée en
 vigueur
@@ -1313,44 +1480,46 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2016
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.04.1998
-01.01.2003
-01.01.2015
-01.04.2001
-01.01.2015
-01.04.2001
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2003
-01.01.2015
-01.01.2003
-01.01.2015
-01.01.2015
-01.02.2001
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Source (ROF depuis 2002)
-
 2014_060
 2014_060
 2014_060
@@ -1364,55 +1533,468 @@ Source (ROF depuis 2002)
 2014_060
 2014_060
 2015_089
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+
+431.0.1
+
+Université – L
+Adoption
+
+Elément touché
+
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+
+Art. 24 al. 4
+Art. 25a al. 1
+Art. 28 al. 1
+Art. 28 al. 2
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 1, d)
+Art. 29 al. 2
+Art. 29 al. 2, d)
+Art. 31 al. 3
+Art. 31 al. 4
+Art. 31 al. 5
+Art. 32 al. 1
+Art. 32 al. 2
+Art. 32 al. 3
+Art. 33 al. 1, c), 2.
+Art. 33 al. 1, d), 1.
+Art. 33 al. 1, d), 2.
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 35 al. 1, a), 3.
+Art. 36
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 36 al. 4
+Art. 37
+Art. 37 al. 1
+Art. 38 al. 1
+Art. 39 al. 1
+Art. 39 al. 2, a)
+Art. 39 al. 2, b)
+Art. 39 al. 3
+Art. 44 al. 1
+Art. 45 al. 1
+Art. 45 al. 2, c)
+Art. 46
+Art. 46 al. 1
+Art. 46 al. 2
+Art. 46 al. 3
+Art. 46 al. 3, a)
+Art. 46 al. 3, b)
+Art. 46 al. 3, d)
+Art. 46a
+Art. 46a al. 1
+Art. 47 al. 1
+Art. 47b al. 2
+Art. 47b al. 3
+Art. 47b al. 4
+Art. 47d al. 1
+Art. 47e al. 2
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+24
+
+Entrée en
+vigueur
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+
+Source (ROF depuis 2002)
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+
+431.0.1
+
+Université – L
+Adoption
+
+Elément touché
+
+29.06.2023
+29.06.2023
+29.06.2023
+
+Art. 47e al. 2, a)
+Art. 47e al. 2, b)
+Art. 50a
+
+Type de
+modification
+modifié
+modifié
+introduit
+
+Entrée en
+vigueur
+01.09.2023
+01.09.2023
+01.09.2023
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.04.1998
+01.09.2023
+01.09.2023
+01.01.2003
+01.01.2015
+01.09.2023
+01.04.2001
+01.01.2015
+01.04.2001
+01.01.2015
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.01.2015
+01.01.2003
+01.01.2015
+01.09.2023
+01.01.2003
+
+Source (ROF depuis 2002)
+
+2023_059
+2023_059
+2023_059
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 1 al. 1, b)
+Art. 2 al. 1, d)
 Art. 4
 Art. 9
+Art. 9 al. 5
 Art. 10a
 Art. 10a
 Art. 10b
 Art. 10b
+Art. 10b al. 3
 Art. 10c
+Art. 10c al. 1
+Art. 10c al. 2
+Art. 10c al. 3
+Art. 10c bis
 Art. 10d
 Art. 10e
 Art. 11a
 Art. 11b
+Art. 11b al. 1
 Art. 11c
+Art. 11c al. 1
+Art. 11c al. 1, a)
+Art. 11c al. 1, b)
+Art. 11c al. 1, c)
 Art. 11d
+Art. 12 al. 1, a)
+Art. 12 al. 1, b)
+Art. 12 al. 1, c)
+Art. 12 al. 1, d)
+Art. 13 al. 1
+Art. 13 al. 2
 Art. 15
+Art. 15 al. 1
 Art. 16
 Art. 17
 Art. 17
+Art. 18 al. 2
 Art. 19
-Art. 19
-Art. 20
-Art. 24
-Art. 24
-Art. 25
-Art. 25a
-Art. 26
-Section 3
-Art. 27
-Art. 29
-Art. 30
 
 Type de
 modification
 acte de base
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 introduit
 modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
 introduit
 introduit
+modifié
 introduit
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -1422,9 +2004,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-abrogé
-introduit
 modifié
 modifié
 modifié
@@ -1433,84 +2012,386 @@ modifié
 
 Adoption
 19.11.1997
+29.06.2023
+29.06.2023
 14.11.2002
 27.06.2014
+29.06.2023
 14.11.2000
 27.06.2014
 14.11.2000
 27.06.2014
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
 27.06.2014
 27.06.2014
 27.06.2014
 27.06.2014
+29.06.2023
 27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
 27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
 27.06.2014
-27.06.2014
+29.06.2023
 27.06.2014
 11.12.2002
 27.06.2014
+29.06.2023
 11.12.2002
-27.06.2014
-27.06.2014
-21.09.2000
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
 
-22
+25
 
 BL/AGS 1997 f 568 / d 553
+2023_059
+2023_059
 2002_120
 2014_060
+2023_059
 BL/AGS 2000 f 695 / d 672
 2014_060
 BL/AGS 2000 f 695 / d 672
 2014_060
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+2023_059
 2014_060
 2014_060
 2014_060
 2014_060
+2023_059
 2014_060
+2023_059
+2023_059
+2023_059
+2023_059
 2014_060
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
 2014_060
-2014_060
+2023_059
 2014_060
 2002_149
 2014_060
+2023_059
 2002_149
-2014_060
-2014_060
-BL/AGS 2000 f 566 d 543
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
 
 431.0.1
 
 Université – L
 Elément touché
+Art. 19
+Art. 19 al. 2
+Section 2.2
+Art. 20
+Art. 20
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 20 al. 3
+Art. 20 al. 4
+Art. 21
+Section 2.3
+Art. 22 al. 1
+Art. 22 al. 2
+Art. 23 al. 1
+Section 2.4
+Art. 24
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 2
+Art. 24 al. 2, b)
+Art. 24 al. 3
+Art. 24 al. 4
+Art. 25
+Art. 25a
+Art. 25a al. 1
+Art. 26
+Section 3
+Art. 27
+Art. 28 al. 1
+Art. 28 al. 2
+Art. 29
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 1, d)
+Art. 29 al. 2
+Art. 29 al. 2, d)
+Art. 30
 Art. 31
 Art. 31
 Art. 31
+Art. 31 al. 3
+Art. 31 al. 4
+Art. 31 al. 5
 Art. 32
+Art. 32 al. 1
+Art. 32 al. 2
+Art. 32 al. 3
 Art. 33
 Art. 33
+Art. 33 al. 1, c), 2.
+Art. 33 al. 1, d), 1.
+
+Type de
+modification
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+Adoption
+27.06.2014
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+21.09.2000
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+27.06.2014
+27.06.2014
+29.06.2023
+27.06.2014
+27.06.2014
+27.06.2014
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+27.06.2014
+14.11.2002
+27.06.2014
+10.09.2015
+29.06.2023
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+13.02.1998
+27.06.2014
+29.06.2023
+29.06.2023
+
+26
+
+Entrée en
+vigueur
+01.01.2015
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.02.2001
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.01.2015
+01.09.2023
+01.01.2015
+01.01.2015
+01.01.2015
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.01.2003
+01.01.2015
+01.01.2016
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.04.1998
+01.01.2015
+01.09.2023
+01.09.2023
+
+Source (ROF depuis 2002)
+2014_060
+2023_059
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+BL/AGS 2000 f 566 d 543
+2014_060
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2014_060
+2014_060
+2023_059
+2014_060
+2014_060
+2014_060
+2023_059
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2014_060
+2002_120
+2014_060
+2015_089
+2023_059
+2023_059
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+ABl 1998/8
+2014_060
+2023_059
+2023_059
+
+431.0.1
+
+Université – L
+Elément touché
+Art. 33 al. 1, d), 2.
 Art. 34
+Art. 34 al. 2
+Art. 34 al. 3
 Art. 35
+Art. 35 al. 1, a), 3.
 Art. 36
+Art. 36
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 36 al. 4
+Art. 37
+Art. 37 al. 1
 Art. 38
+Art. 38 al. 1
 Art. 39
+Art. 39 al. 1
+Art. 39 al. 2, a)
+Art. 39 al. 2, b)
+Art. 39 al. 3
 Art. 40
 Art. 40
 Art. 41
@@ -1519,19 +2400,28 @@ Art. 42
 Art. 42
 Art. 43
 Art. 44
+Art. 44 al. 1
 Art. 45
+Art. 45 al. 1
+Art. 45 al. 2, c)
 Art. 46
+Art. 46
+Art. 46 al. 1
+Art. 46 al. 2
+Art. 46 al. 3
+Art. 46 al. 3, a)
+Art. 46 al. 3, b)
+Art. 46 al. 3, d)
 Art. 46a
+Art. 46a
+Art. 46a al. 1
 Art. 47
+Art. 47 al. 1
 Art. 47a
 Section 3a
 Art. 47b
-Art. 47c
-Art. 47d
-Art. 47e
-Art. 50
-Art. 51a
-Art. 51b
+Art. 47b al. 2
+Art. 47b al. 3
 
 Type de
 modification
@@ -1542,6 +2432,16 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1556,30 +2456,49 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
+titre modifié
+modifié
+modifié
 modifié
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
 modifié
-introduit
-introduit
+modifié
 
 Adoption
-14.11.2002
+29.06.2023
 27.06.2014
-10.09.2015
+29.06.2023
+29.06.2023
 27.06.2014
-13.02.1998
+29.06.2023
 27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
 27.06.2014
+29.06.2023
 27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
 11.05.2007
 27.06.2014
 08.01.2008
@@ -1588,35 +2507,54 @@ Adoption
 27.06.2014
 27.06.2014
 27.06.2014
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
 27.06.2014
 27.06.2014
 27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
+29.06.2023
+29.06.2023
 
-23
+27
 
 Entrée en
 vigueur
-01.01.2003
+01.09.2023
 01.01.2015
-01.01.2016
+01.09.2023
+01.09.2023
 01.01.2015
-01.04.1998
+01.09.2023
 01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
 01.01.2015
+01.09.2023
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
 01.01.2008
 01.01.2015
 01.01.2008
@@ -1625,32 +2563,51 @@ vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.09.2023
+01.09.2023
 
 Source (ROF depuis 2002)
-2002_120
+2023_059
 2014_060
-2015_089
+2023_059
+2023_059
 2014_060
-ABl 1998/8
+2023_059
 2014_060
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
 2014_060
+2023_059
 2014_060
-2014_060
-2014_060
-2014_060
+2023_059
+2023_059
+2023_059
+2023_059
 2007_060
 2014_060
 2008_001
@@ -1659,16 +2616,102 @@ ABl 1998/8
 2014_060
 2014_060
 2014_060
+2023_059
+2014_060
+2023_059
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2014_060
+2023_059
+2023_059
+2014_060
+2023_059
 2014_060
 2014_060
 2014_060
+2023_059
+2023_059
+
+431.0.1
+
+Université – L
+Elément touché
+Art. 47b al. 4
+Art. 47c
+Art. 47d
+Art. 47d al. 1
+Art. 47e
+Art. 47e al. 2
+Art. 47e al. 2, a)
+Art. 47e al. 2, b)
+Art. 50
+Art. 50a
+Art. 51a
+Art. 51b
+
+Type de
+modification
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+
+Adoption
+29.06.2023
+27.06.2014
+27.06.2014
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+27.06.2014
+27.06.2014
+
+28
+
+Entrée en
+vigueur
+01.09.2023
+01.01.2015
+01.01.2015
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.01.2015
+01.01.2015
+
+Source (ROF depuis 2002)
+2023_059
 2014_060
 2014_060
+2023_059
 2014_060
+2023_059
+2023_059
+2023_059
 2014_060
-2014_060
-2014_060
-2014_060
-2014_060
+2023_059
 2014_060
 2014_060

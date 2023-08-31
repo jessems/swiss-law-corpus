@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "431.0.1"
 title: "Gesetz über die Universität"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/220507/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/234683/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6586"
 format: "pdf"
 ---
 
 431.0.1
 Gesetz über die Universität (UniG)
-vom 19.11.1997 (Fassung in Kraft getreten am 01.01.2016)
+vom 19.11.1997 (Fassung in Kraft getreten am 01.09.2023)
 
 Der Grosse Rat des Kantons Freiburg 1)
 nach Einsicht in die Botschaft des Staatsrats vom 2. April 1996;
@@ -40,7 +40,7 @@ ethischen Denkens auf Berufe und Tätigkeiten vorbereitet, die eine höhere Ausb
 b) Sie trägt mit Hilfe der Forschung und einer angemessenen Verbreitung
 der Resultate dazu bei, die wissenschaftlichen Erkenntnisse zu mehren.
 c) Sie sorgt für wissenschaftlichen Nachwuchs.
-d) Sie trägt zur Weiterbildung auf Universitätsstufe bei.
+d) Sie trägt zur Weiterbildung bei.
 1)
 
 Erlass bis 31.12.2015 unter 430.1 eingeordnet.
@@ -127,7 +127,7 @@ Nach demselben Verfahren beschliesst er die Investitionskredite.
 Im Rahmen dieses Globalbudgets arbeitet die Universität einen Budgetvorschlag aus.
 5
 Die Universität verfügt im Rahmen der Gesetzgebung über das Staatspersonal und der Zielvereinbarung, in der ihre Verpflichtungen festgelegt sind, frei
-über das Globalbudget und ihr Budget. Sie kann vom Prinzip der Jährlichkeit
+über das Globalbudget und das Budget. Sie kann vom Prinzip der Jährlichkeit
 und der Spezifikation des Budgets abweichen, soweit dies in dem vom
 Staatsrat genehmigten Finanzreglement vorgesehen ist.
 6
@@ -172,15 +172,38 @@ Der Staatsrat legt die Einschreibegebühr fest und die Universität die übrigen
 Gebühren und Beiträge.
 Art. 10c Verwertung der Kenntnisse – Geistiges Eigentum
 1
-Erfindungen von Universitätsmitarbeitern gehören der Universität. Der Erfinder erhält eine angemessene Entschädigung, wenn die Nutzung der Erfindung gewinnbringend ist.
+Erfindungen von Universitätsmitarbeiterinnen und -mitarbeitern gehören
+der Universität. Die Erfinderin oder der Erfinder erhält eine angemessene
+Entschädigung, wenn die Nutzung der Erfindung gewinnbringend ist.
 2
-Die Anstellungsbedingungen halten fest, dass alle Rechte der Mitarbeiter an
-allfälligen Erfindungen an die Universität abgetreten werden.
+Die Anstellungsbedingungen halten fest, dass alle Rechte der Mitarbeiterinnen und Mitarbeiter an allfälligen Erfindungen an die Universität abgetreten
+werden.
 3
-Wenn die Universität innerhalb von 6 Monaten, nachdem der Erfinder das
-Gesuch eingereicht hat, darauf verzichtet, angemessene Massnahmen zur
-Verwertung der Forschungsergebnisse zu treffen, kann der Erfinder verlangen, dass ihm das geistige Eigentum oder die Verfügungsgewalt über die
-Rechte verliehen wird.
+Wenn die Universität innerhalb von 6 Monaten, nachdem die Erfinderin
+oder der Erfinder das Gesuch eingereicht hat, darauf verzichtet, angemessene
+Massnahmen zur Verwertung der Forschungsergebnisse zu treffen, kann sie
+oder er verlangen, dass ihr oder ihm das geistige Eigentum oder die Verfügungsgewalt über die Rechte verliehen wird.
+Art. 10c bis Urheberrechte
+1
+Die Universität ist Inhaberin der Urheberrechte an allen Werken, namentlich an Forschungsergebnissen, Kurs- und Prüfungsunterlagen und an Software, die von ihren Mitarbeiterinnen und Mitarbeitern in Ausübung ihrer Tätigkeit im Dienste der Universität geschaffen werden.
+4
+
+431.0.1
+
+Universität – G
+
+Vorbehalten sind Veröffentlichungen, bei denen das Urheberrecht der Mitarbeiterin oder dem Mitarbeiter zusteht.
+3
+Die Universität kann ihre Urheberrechte abtreten, insbesondere an die Mitarbeiterin oder den Mitarbeiter, die oder der Kurs- oder Prüfungsunterlagen
+erstellt hat.
+4
+Besondere Bestimmungen, die von den Forschungsförderungsagenturen
+vorgesehen sind, bleiben vorbehalten.
+5
+Die Universität kann die Einzelheiten festlegen, insbesondere die Zahlung
+einer angemessenen Entschädigung an die Mitarbeiterin oder den Mitarbeiter.
+2
+
 Art. 10d
 
 Verwertung der Kenntnisse – Unternehmen (Unterstützung,
@@ -189,17 +212,9 @@ Gründung, Beteiligung)
 Um die wissenschaftlichen Ergebnisse zu verwerten, kann die Universität
 die Gründung von Unternehmen unterstützen und mit der Zustimmung des
 Staatsrats selber Unternehmen gründen oder sich an Unternehmen beteiligen.
-
-4
-
-431.0.1
-
-Universität – G
-
+2
 Wenn Dritte ein Unternehmen gründen, das sich direkt auf die Forschung
 und die Entwicklung an der Universität stützt, kann die Universität eine angemessene Beteiligung verlangen.
-2
-
 Art. 10e Kursgelder
 1
 Die Universität legt Gebühren für ihre Leistungen auf dem Gebiet der Weiterbildung fest und zieht diese auch ein. Die Gebühren müssen grundsätzlich
@@ -218,10 +233,17 @@ Die akademischen Grade werden in den Statuten der Universität beschrieben.
 Unter akademischen Titeln versteht man die Bezeichnungen für die Inhaberinnen und Inhaber von akademischen Graden.
 3
 Die akademischen Grade und Titel sind nach diesem Gesetz geschützt.
+
+5
+
+431.0.1
+
+Universität – G
+
 Art. 11b Strafbestimmung
 1
-Wer einen nach diesem Gesetz geschützten Titel trägt, ohne Inhaber des
-entsprechenden Grades zu sein, wird mit Busse bestraft.
+Wer einen nach diesem Gesetz geschützten Titel trägt, ohne Inhaberin oder
+Inhaber des entsprechenden Grades zu sein, wird mit Busse bestraft.
 2
 Die Verfolgung und die Beurteilung dieser Übertretungen werden durch die
 Strafprozessordnung geregelt. Im Übrigen gelten die Bestimmungen der
@@ -232,20 +254,10 @@ Art. 11c Disziplinarmassnahmen
 1
 Gegen Studierende oder Hörerinnen und Hörer, die gegen die Universitätsordnung verstossen, ergreift das Rektorat unter Berücksichtigung der Schwere des Verstosses folgende Disziplinarmassnahmen:
 a) Verwarnung;
-b) Busse bis maximal 500 Franken;
-c) Verweis;
-5
-
-431.0.1
-
-Universität – G
-
-d)
-e)
-
-Suspendierung;
-Ausschluss.
-
+b) Verweis;
+c) Busse bis maximal 500 Franken;
+d) Suspendierung;
+e) Ausschluss.
 Art. 11d Dienstverhältnis des Personals
 1
 Das Dienstverhältnis der an der Universität tätigen Personen wird durch die
@@ -263,6 +275,13 @@ Das von der Universität erlassene Personalreglement bedarf der Genehmigung durc
 4
 Die Personalbewirtschaftung wird von einer Zentraleinheit der Universität
 wahrgenommen.
+
+6
+
+431.0.1
+
+Universität – G
+
 2
 
 Universitätsgemeinschaft
@@ -271,33 +290,22 @@ Art. 12
 Mitglieder
 1
 Die Universitätsgemeinschaft umfasst:
-a) die Professoren 3);
-b) die Lehrbeauftragten und die Privatdozenten;
-c) die wissenschaftlichen Mitarbeiter;
-d) die Studierenden und die Hörer;
+a) die Professorinnen und Professoren;
+b) die Lehrbeauftragten und die Privatdozentinnen und Privatdozenten;
+c) die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter;
+d) die Studierenden und die Hörerinnen und Hörer;
 e) das administrative und technische Personal.
 Art. 13
 Universitäre Körperschaften – Allgemeines
 1
-Die Professoren, die wissenschaftlichen Mitarbeiter, die Studierenden und
-die Hörer sowie das administrative und technische Personal gehören von
-Rechts wegen zu der ihnen entsprechenden Körperschaft.
+Die Professorinnen und Professoren, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter, die Studierenden und die Hörerinnen und Hörer sowie
+das administrative und technische Personal gehören von Rechts wegen zu der
+ihnen entsprechenden Körperschaft.
 2
 Die Statuten der Universität regeln die Vertretung der Lehrbeauftragten und
-der Privatdozenten an den Versammlungen der Professorenschaft.
-3)
-
-Anmerkung des Autors: Die Personenbezeichnungen in diesem Gesetz gelten ohne Unterschied für Frauen und Männer.
-
-6
-
-431.0.1
-
-Universität – G
-
-Sie regeln ebenfalls den Status der Personen, die gleichzeitig mehreren Körperschaften angehören.
+der Privatdozentinnen und Privatdozenten an den Versammlungen der Professorenschaft.
 3
-
+Sie regeln ebenfalls den Status der Personen, die gleichzeitig mehreren Körperschaften angehören.
 Art. 14
 Universitäre Körperschaften – Organisation und Aufgaben
 1
@@ -308,14 +316,20 @@ Die Körperschaften haben insbesondere die Aufgabe, an der Meinungsbildung zu wi
 Art. 15
 Nebenbeschäftigung
 1
-Vollamtliche Mitarbeiter der Universität dürfen bezahlte oder zeitraubende
-Nebenbeschäftigungen nur mit einer schriftlichen Bewilligung des Rektorats
-und unter der Voraussetzung ausüben, dass dadurch ihre Tätigkeit an der
-Universität nicht beeinträchtigt wird.
+Vollamtliche Mitarbeiterinnen und Mitarbeiter der Universität dürfen bezahlte oder zeitraubende Nebenbeschäftigungen nur mit einer schriftlichen
+Bewilligung des Rektorats und unter der Voraussetzung ausüben, dass dadurch ihre Tätigkeit an der Universität nicht beeinträchtigt wird.
 2
 Bei einer andauernden umfangreichen Nebenbeschäftigung kann das Rektorat eine Herabsetzung des Beschäftigungsgrades an der Universität verlangen.
-3
+
+7
+
+431.0.1
+
+Universität – G
+
 Wird bei der Nebenbeschäftigung die Infrastruktur der Universität beansprucht, so wird eine Gebühr im Verhältnis zur Benützung erhoben.
+3
+
 2.1
 
 Professorenschaft
@@ -338,21 +352,14 @@ Aufgaben
 1
 Die Mitglieder der Professorenschaft lehren und betreiben Forschung. Sie
 können verpflichtet werden, auch an einer anderen Hochschule zu unterrichten.
-7
-
-431.0.1
-
-Universität – G
-
-Sie leiten die Arbeiten von Studierenden sowie die Doktorarbeiten, nehmen
+2
+Sie leiten die Arbeiten von Studierenden und die Doktorarbeiten, nehmen
 die in den Reglementen vorgesehenen Prüfungen ab, kümmern sich um die
-Ausbildung ihrer wissenschaftlichen Mitarbeiter und beteiligen sich an den
-Weiterbildungsveranstaltungen und Dienstleistungen.
+Ausbildung ihrer wissenschaftlichen Mitarbeiterinnen und Mitarbeiter und
+beteiligen sich an den Weiterbildungsveranstaltungen und Dienstleistungen.
 3
 Sie übernehmen ebenfalls die administrativen Verantwortungen und die
 Aufgaben, die für den Betrieb der Universität notwendig sind.
-2
-
 Art. 19
 Beendigung des Dienstverhältnisses
 1
@@ -361,10 +368,16 @@ endet von Rechts wegen am Ende des akademischen Jahres, in dem sie das in
 der Gesetzgebung über das Staatspersonal festgelegte Altersjahr erreicht haben.
 2
 Die Mitglieder der Professorenschaft und der ständigen wissenschaftlichen
-Mitarbeitenden können ihren Rücktritt nur auf das Ende eines Semesters mit
-einer auf dem Dienstweg an die Anstellungsbehörde gerichteten Kündigung
-einreichen. Die Kündigungsfrist beträgt sechs Monate. Besondere Abmachungen bleiben vorbehalten.
-2.2 Lehrbeauftragte und Privatdozenten
+Mitarbeiterinnen und Mitarbeiter können ihren Rücktritt nur auf das Ende eines Semesters mit einer auf dem Dienstweg an die Anstellungsbehörde gerichteten Kündigung einreichen. Die Kündigungsfrist beträgt sechs Monate.
+Besondere Abmachungen bleiben vorbehalten.
+
+8
+
+431.0.1
+
+Universität – G
+
+2.2 Lehrbeauftragte und Privatdozentinnen und Privatdozenten
 Art. 20
 Lehrbeauftragte
 1
@@ -373,67 +386,41 @@ Die Lehrbeauftragten werden vom Rektorat auf Antrag der Fakultät angestellt.
 Sie erfüllen die Lehraufträge, die ihnen von den Fakultäten anvertraut werden. Sie können mit der Abnahme von Prüfungen betraut werden.
 3
 Auf Antrag der Fakultät kann das Rektorat Lehrbeauftragten, die über die
-wissenschaftlichen und didaktischen Qualitäten eines Universitätsprofessors
-verfügen, den Titel eines Titularprofessors verleihen.
+wissenschaftlichen und didaktischen Qualitäten einer Universitätsprofessorin
+oder eines Universitätsprofessors verfügen, den Titel einer Titularprofessorin
+oder eines Titularprofessors verleihen.
 4
 Die Statuten der Universität legen die Kategorien der Lehrbeauftragten fest
 und bestimmen ihr Dienstverhältnis im Rahmen der Gesetzgebung über das
 Staatspersonal.
 Art. 21
-Privatdozenten
+Privatdozentinnen und Privatdozenten
 1
 Die Statuten der Universität regeln die Rechte und Pflichten der Personen,
 denen eine Fakultät aufgrund eines Habilitationsverfahrens das Recht zu lesen verliehen hat.
-
-8
-
-431.0.1
-
-Universität – G
-
 2.3
 
-Wissenschaftliche Mitarbeiter
+Wissenschaftliche Mitarbeiterinnen und Mitarbeiter
 
 Art. 22
+
 Aufgaben und Status
-1
-Die wissenschaftlichen Mitarbeiter unterstützen die Professorenschaft bei
-der Betreuung der Studierenden und in der Lehre; sie betreiben Forschung.
+
+Die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter unterstützen die
+Professorenschaft bei der Betreuung der Studierenden und in der Lehre; sie
+betreiben Forschung.
 2
 Die Statuten der Universität legen die Kategorien der wissenschaftlichen
-Mitarbeiter fest und bestimmen ihr Dienstverhältnis im Rahmen der Gesetzgebung über das Staatspersonal.
+Mitarbeiterinnen und Mitarbeiter fest und bestimmen ihr Dienstverhältnis im
+Rahmen der Gesetzgebung über das Staatspersonal.
+1
+
 Art. 23
 Anstellung
 1
-Die wissenschaftlichen Mitarbeiter werden auf Antrag ihres zukünftigen
-Vorgesetzten und nach Stellungnahme des Dekans vom Rektorat angestellt;
-sind sie für eine regelmässige Lehrtätigkeit vorgesehen, so muss der Antrag
-zudem von der Fakultät genehmigt werden.
-2.4 Studierende und Hörer
-Art. 24
-Zulassung
-1
-Zur Teilnahme am Unterricht der Universität sind die Studierenden und die
-Hörer zugelassen, die die im Reglement festgelegten Voraussetzungen erfüllen.
-2
-Die Zulassung von Studierenden und Hörern kann ausnahmsweise für bestimmte Lehrgebiete eingeschränkt werden, soweit:
-a)
-b)
-
-dies die Aufnahmefähigkeit der Universität erfordert, oder
-ab einer bestimmten Anzahl von Studierenden keine Gewähr mehr besteht, dass ein Studium, das an dieser Universität nicht abgeschlossen
-werden kann, an einer anderen schweizerischen Universität fortgesetzt
-werden kann.
-3
-Der Staatsrat kann eine solche Massnahme von Jahr zu Jahr treffen und das
-Vorgehen für die Auswahl unter den Studienanwärtern unter Berücksichtigung der interuniversitären Koordination festlegen; in jedem Fall hört er die
-Universität an. Bei der Auswahl wird die Eignung der Studienanwärter zum
-Studium in den betreffenden Fächern berücksichtigt. Die Studienanwärter
-können zur Entrichtung eines angemessenen Beitrags an die Kosten der Organisation und Durchführung der Selektionsmassnahme verpflichtet werden.
-4
-Bei Zulassungsbeschränkungen können für ausländische Studienanwärterinnen und -anwärter besondere Zulassungsbedingungen festgelegt werden, insbesondere was Wohnsitz, Ausländerstatus und Vorbildungsausweis betrifft.
-Der Staatsrat regelt die Einzelheiten in einer Verordnung.
+Die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter werden auf Antrag
+ihrer oder ihres zukünftigen Vorgesetzten und nach Stellungnahme der Dekanin oder des Dekans vom Rektorat angestellt; sind sie für eine regelmässige
+Lehrtätigkeit vorgesehen, so muss der Antrag zudem von der Fakultät genehmigt werden.
 
 9
 
@@ -441,6 +428,29 @@ Der Staatsrat regelt die Einzelheiten in einer Verordnung.
 
 Universität – G
 
+2.4 Studierende und Hörerinnen und Hörer
+Art. 24
+Zulassung
+1
+Zur Teilnahme am Unterricht der Universität sind die Studierenden und die
+Hörerinnen und Hörer zugelassen, welche die im Reglement festgelegten
+Voraussetzungen erfüllen.
+2
+Die Zulassung von Studierenden und von Hörerinnen und Hörern kann ausnahmsweise für bestimmte Lehrgebiete eingeschränkt werden, soweit:
+a) dies die Aufnahmefähigkeit der Universität erfordert, oder
+b) ab einer bestimmten Anzahl von Studierenden keine Gewähr mehr besteht, dass ein Studium, das an dieser Universität nicht abgeschlossen
+werden kann, an einer anderen schweizerischen Universität fortgesetzt
+werden kann.
+3
+Der Staatsrat kann eine solche Massnahme von Jahr zu Jahr treffen und das
+Vorgehen für die Auswahl unter den Studienanwärterinnen und -anwärtern
+unter Berücksichtigung der interuniversitären Koordination festlegen; in jedem Fall hört er die Universität an. Bei der Auswahl wird die Eignung der
+Studienanwärterinnen und -anwärter zum Studium in den betreffenden Fächern berücksichtigt. Die Studienanwärterinnen und -anwärter können zur
+Entrichtung eines angemessenen Beitrags an die Kosten der Organisation und
+der Durchführung der Selektionsmassnahme verpflichtet werden.
+4
+Bei Zulassungsbeschränkungen können für ausländische Studienanwärterinnen und -anwärter besondere Zulassungsbedingungen festgelegt werden, insbesondere was Wohnsitz, Ausländerstatus und Vorbildungsausweis betrifft.
+Der Staatsrat regelt die Einzelheiten in einer Verordnung.
 Art. 25
 
 …
@@ -457,6 +467,13 @@ Gründen vor.
 3
 Sie können den Ausschluss vom betreffenden Studiengang vorsehen, wenn
 eine Frist ohne wichtigen Grund überschritten wird.
+
+10
+
+431.0.1
+
+Universität – G
+
 2.5
 
 Administratives und technisches Personal
@@ -483,19 +500,13 @@ Art. 28
 Mitbestimmung
 1
 In den ständigen Kollegialorganen und Kommissionen, die in Anwendung
-dieses Gesetzes geschaffen werden, haben Vertreter der Körperschaften der
-wissenschaftlichen Mitarbeiter und der Studierenden das Recht, an den Sitzungen mit beschliessender oder beratender Stimme teilzunehmen.
+dieses Gesetzes geschaffen werden, haben Vertreterinnen und Vertreter der
+Körperschaften der wissenschaftlichen Mitarbeiterinnen und Mitarbeiter und
+der Studierenden das Recht, an den Sitzungen mit beschliessender oder beratender Stimme teilzunehmen.
 2
 Dies gilt auch für Angehörige des administrativen und technischen Personals in Kommissionen, die sie betreffende Fragen behandeln.
 3
 Soweit dieses Gesetz nichts anderes bestimmt, regeln die Statuten der Universität diese Mitbestimmung im Einzelnen.
-
-10
-
-431.0.1
-
-Universität – G
-
 Art. 29
 Genehmigungen
 1
@@ -504,13 +515,25 @@ a) die Statuten der Universität;
 b) die Reglemente über die Zulassung zur Universität und die Reglemente
 über das Personal und die Finanzen;
 c) die Schaffung oder Aufhebung von Fakultäten; und
-d) die Wahl des Rektors.
+d) die Wahl der Rektorin oder des Rektors.
 2
 Der Genehmigung der Direktion bedürfen:
 a) …
-b) …
-c) die Reglemente über die Verleihung von akademischen Graden;
-d) die Reglemente und die Studienpläne zur Lehrerinnen- und Lehrerbildung.
+b)
+c)
+
+…
+die Reglemente über die Verleihung von akademischen Graden;
+11
+
+431.0.1
+
+Universität – G
+
+d)
+
+die Reglemente und die Studienpläne zur Lehrerinnen- und Lehrerbildung.
+
 3.1 Zentrale Organe
 Art. 30
 Grundsatz
@@ -526,41 +549,37 @@ Die vom Staat bezeichneten Mitglieder werden von ausserhalb der Universität und
 drei Mitglieder aus seinen Reihen; die drei übrigen werden vom Staatsrat
 gewählt. Mindestens eines von ihnen stammt von ausserhalb des Kantons.
 3
-Die Universitätsgemeinschaft wird durch drei Professoren, einen wissenschaftlichen Mitarbeiter, einen Studierenden und ein Mitglied des
+Die Universitätsgemeinschaft wird durch drei Professorinnen oder Professoren, eine wissenschaftliche Mitarbeiterin oder einen wissenschaftlichen Mitarbeiter, eine Studierende oder einen Studierenden und ein Mitglied des
 administrativen und technischen Personals vertreten; sie werden nach den in
 den Statuten der Universität festgelegten Modalitäten gewählt.
 4
-Der Direktionsvorsteher kann an den Sitzungen teilnehmen; er kann sich
-vom Vorsteher des für Universitätsfragen zuständigen Amts 4) begleiten oder
-vertreten lassen.
+Die Direktionsvorsteherin oder der Direktionsvorsteher kann an den Sitzungen teilnehmen; sie oder er kann sich von der Vorsteherin oder vom Vorsteher des für Universitätsfragen zuständigen Amts begleiten oder vertreten lassen.
 5
-Der Rektor nimmt an den Sitzungen teil; die Vizerektoren können ebenfalls
-daran teilnehmen.
-4)
+Die Rektorin oder der Rektor nimmt an den Sitzungen teil; die Vizerektorinnen und Vizerektoren können ebenfalls daran teilnehmen.
+6
+Die Mitglieder des Senats können nur zweimal wiedergewählt werden.
+Art. 32
+Senat – Organisation
+1
+Der Senat konstituiert sich selber. Er bestimmt eine Präsidentin oder einen
+Präsidenten und eine Vizepräsidentin oder einen Vizepräsidenten; die Präsidentin oder der Präsident wird unter den vom Staat bezeichneten Mitgliedern
+und die Vizepräsidentin oder der Vizepräsident unter den Vertreterinnen und
+Vertretern der Universitätsgemeinschaft gewählt.
+2
+Der Senat ist beschlussfähig, wenn die Hälfte der Mitglieder anwesend ist.
+Die Beschlüsse werden mit der Stimmenmehrheit der anwesenden Mitglieder
+gefasst; bei Stimmengleichheit entscheidet die Präsidentin oder der Präsident.
 
-Heute: Amt für Universitätsfragen.
-
-11
+12
 
 431.0.1
 
 Universität – G
-6
 
-Die Mitglieder des Senats können nur zweimal wiedergewählt werden.
-
-Art. 32
-Senat – Organisation
-1
-Der Senat konstituiert sich selber. Er bestimmt einen Präsidenten und einen
-Vizepräsidenten; der Präsident wird unter den vom Staat bezeichneten Mitgliedern und der Vizepräsident unter den Vertretern der Universitätsgemeinschaft gewählt.
-2
-Der Senat ist beschlussfähig, wenn die Hälfte der Mitglieder anwesend ist.
-Die Beschlüsse werden mit der Stimmenmehrheit der anwesenden Mitglieder
-gefasst; bei Stimmengleichheit entscheidet der Präsident.
+Der Senat setzt zur Vorbereitung der Beratungen ein Büro ein. Die Rektorin
+oder der Rektor nimmt an den Sitzungen des Büros teil.
 3
-Der Senat setzt zur Vorbereitung der Beratungen ein Büro ein. Der Rektor
-nimmt an den Sitzungen des Büros teil.
+
 Art. 33
 Senat – Kompetenzen und Aufgaben
 1
@@ -592,32 +611,31 @@ Vereinbarungen, die die gesamte Universität betreffen.
 2.
 Er genehmigt die Statuten der Lehr- und Forschungseinheiten und
 der universitären Körperschaften.
-12
-
-431.0.1
-
-Universität – G
-
-d)
-
-Wahlkompetenzen und -aufgaben:
+d) Wahlkompetenzen und -aufgaben:
 1.
-Er wählt den Rektor auf Antrag der Plenarversammlung.
+Er wählt die Rektorin oder den Rektor auf Antrag der Plenarversammlung.
 2.
-Er wählt die Vizerektoren auf Antrag des Rektors.
-
+Er wählt die Vizerektorinnen und Vizerektoren auf Antrag der
+Rektorin oder des Rektors.
 Art. 34
 Rektorat – Zusammensetzung
 1
 Dem Rektorat gehören der Rektor und zwei bis vier Vizerektoren an. Die
 Statuten der Universität bestimmen die Anzahl der Vizerektoren.
-2
-In der Regel wird der Rektor aus der Professorenschaft gewählt. Er wird für
-fünf Jahre gewählt und ist wiederwählbar. Er wird von seinen Lehr- und Forschungsaufgaben vollständig oder teilweise befreit.
+
+13
+
+431.0.1
+
+Universität – G
+
+In der Regel wird die Rektorin oder der Rektor aus der Professorenschaft
+gewählt. Sie oder er wird für fünf Jahre gewählt und ist wiederwählbar. Sie
+oder er wird von ihren oder seinen Lehr- und Forschungsaufgaben vollständig oder teilweise befreit.
 3
-In der Regel werden die Vizerektoren aus der Professorenschaft gewählt.
-Sie werden für fünf Jahre gewählt und können nur einmal wiedergewählt
-werden. Sie werden teilweise von ihren Lehr- und Forschungsaufgaben befreit.
+In der Regel werden die Vizerektorinnen und Vizerektoren aus der Professorenschaft gewählt. Sie werden für fünf Jahre gewählt und können nur einmal wiedergewählt werden. Sie werden teilweise von ihren Lehr- und Forschungsaufgaben befreit.
+2
+
 Art. 35
 Rektorat – Kompetenzen und Aufgaben
 1
@@ -631,9 +649,8 @@ Mehrjahresplanung.
 2.
 Es fördert die Koordination mit den anderen Lehr- und Forschungseinrichtungen.
 3.
-bestätigt die Lehrprogramme und entscheidet in Übereinstimmung
-mit der allgemeinen Politik der Universität und ihrem Entwicklungskonzept über die Schaffung, Aufhebung und Besetzung
-sämtlicher Stellen der Professorenschaft und der ständigen wissenschaftlichen Mitarbeiter.
+Es bestätigt die Lehrprogramme und entscheidet in Übereinstimmung mit der allgemeinen Politik der Universität und ihrem Entwicklungskonzept über die Schaffung, Aufhebung und Besetzung
+sämtlicher Stellen der Professorenschaft und der ständigen wissenschaftlichen Mitarbeiterinnen und Mitarbeiter.
 4.
 Es gewährleistet die Koordination von Lehre und Forschung innerhalb der Universität und erlässt Reglemente über interfakultäre
 Studien.
@@ -644,16 +661,7 @@ Es organisiert die Qualitätskontrolle in Lehre und Forschung und
 Es arbeitet eine Kommunikations- und Informationsstrategie aus.
 7.
 Es pflegt die Beziehungen zum Staat und zu den anderen Hochschulen.
-
-13
-
-431.0.1
-
-Universität – G
-
-b)
-
-Finanzielle Kompetenzen und Aufgaben:
+b) Finanzielle Kompetenzen und Aufgaben:
 1.
 Es handelt die Zielvereinbarung aus, schliesst diese ab und erarbeitet den Vorschlag für das Globalbudget sowie das jährliche
 Budget und die Jahresrechnung der Universität.
@@ -661,7 +669,15 @@ Budget und die Jahresrechnung der Universität.
 Es entscheidet über die Verwendung des Fonds zur Innovationsund Entwicklungsförderung.
 3.
 Es erstellt den Bericht über die Umsetzung der Zielvereinbarung.
-c) Gesetzgeberische Kompetenzen und Aufgaben:
+14
+
+431.0.1
+
+Universität – G
+
+c)
+
+Gesetzgeberische Kompetenzen und Aufgaben:
 1.
 Es beantragt dem Senat die Statuten der Universität sowie die Reglemente und Vereinbarungen, die die gesamte Universität betreffen.
 2.
@@ -697,29 +713,32 @@ Organ überträgt oder die das Rektorat nicht einem anderen Organ übertragen
 hat.
 3
 Das Rektorat kann ständige oder temporäre Kommissionen beiziehen.
-14
+Art. 36
+Rektorat – Rektorin oder Rektor
+1
+Die Rektorin oder der Rektor leitet und präsidiert das Rektorat, sorgt für die
+Ausführung der Rektoratsbeschlüsse und erledigt die laufenden Geschäfte.
+2
+Sie oder er sorgt für einen guten Betrieb der Universität und ergreift alle
+dazu erforderlichen Massnahmen und Initiativen.
+
+15
 
 431.0.1
 
 Universität – G
 
-Art. 36
-Rektorat – Rektor
-1
-Der Rektor leitet und präsidiert das Rektorat; er sorgt für die Ausführung
-der Rektoratsbeschlüsse und erledigt die laufenden Geschäfte.
-2
-Er sorgt für einen guten Betrieb der Universität und ergreift alle dazu erforderlichen Massnahmen und Initiativen.
-3
-Er vertritt die Universität im Rahmen des Gesetzes und der Statuten; er
-kann sich vertreten lassen.
+Sie oder er vertritt die Universität im Rahmen des Gesetzes und der Statuten
+und kann sich vertreten lassen.
 4
-Er leitet die zentrale Verwaltung der Universität.
+Sie oder er leitet die zentrale Verwaltung der Universität.
+3
+
 Art. 37
-Rektorat – Vizerektoren
+Rektorat – Vizerektorinnen und Vizerektoren
 1
-Die Vizerektoren arbeiten mit dem Rektor zusammen für einen guten
-Betrieb der Universität.
+Die Vizerektorinnen und Vizerektoren arbeiten mit der Rektorin oder dem
+Rektor zusammen für einen guten Betrieb der Universität.
 2
 Sie sind verantwortlich für die Aufgaben, die ihnen vom Rektorat zugeteilt
 werden.
@@ -727,24 +746,26 @@ Art. 38
 Rektorat – Zentrale Verwaltung
 1
 Die zentrale Verwaltung ist rationell, effizient und transparent organisiert.
-Sie führt die Aufgaben aus, die ihr vom Rektorat, vom Rektor oder von den
-von ihm bezeichneten Personen übertragen werden.
+Sie führt die Aufgaben aus, die ihr vom Rektorat, von der Rektorin oder vom
+Rektor oder von den von ihr oder ihm bezeichneten Personen übertragen werden.
 Art. 39
 Plenarversammlung
 1
 Die Plenarversammlung wird einberufen, um dem Senat einen Antrag für
-die Ernennung des Rektors zu stellen.
+die Ernennung der Rektorin oder des Rektors zu stellen.
 2
 Sie setzt sich zusammen aus Mitgliedern der Professorenschaft und aus den
 folgenden Personen, die von ihren jeweiligen Körperschaften nach den Verfahrensregeln der Statuten der Universität gewählt werden:
-a) je Fakultät zwei Vertreter der Körperschaft der wissenschaftlichen Mitarbeiter, zwei Vertreter der Studierenden und ein Vertreter des
-administrativen und technischen Personals;
-b) fünf Vertreter des administrativen und technischen Personals, das in
-den zentralen Organen tätig ist.
+a) je Fakultät zwei Vertreterinnen oder Vertreter der Körperschaft der wissenschaftlichen Mitarbeiterinnen und Mitarbeiter, zwei Vertreterinnen
+oder Vertreter der Studierenden und eine Vertreterin oder ein Vertreter
+des administrativen und technischen Personals;
+b) fünf Vertreterinnen oder Vertreter des administrativen und technischen
+Personals, das in den zentralen Organen tätig ist.
 3
-Die Plenarversammlung wird vom Präsidenten der Versammlung der Professoren oder, wenn dies nicht möglich ist, vom ältesten Dekan präsidiert.
-Diese Person trifft die zur Einberufung der Plenarversammlung notwendigen
-Massnahmen.
+Die Plenarversammlung wird von der Präsidentin oder vom Präsidenten der
+Versammlung der Professorenschaft oder, wenn dies nicht möglich ist, von
+der ältesten Dekanin oder vom ältesten Dekan präsidiert. Diese Person trifft
+die zur Einberufung der Plenarversammlung notwendigen Massnahmen.
 Art. 40
 
 …
@@ -752,16 +773,18 @@ Art. 40
 Art. 41
 
 …
-15
+
+Art. 42
+
+…
+
+16
 
 431.0.1
 
 Universität – G
 
-Art. 42
 3.2
-
-…
 
 Fakultäten
 
@@ -788,7 +811,8 @@ Theologische Fakultät bleibt vorbehalten.
 Art. 44
 Organisation – Allgemeines
 1
-Jede Fakultät verfügt über einen Fakultätsrat und einen Dekan.
+Jede Fakultät verfügt über einen Fakultätsrat und eine Dekanin oder einen
+Dekan.
 2
 In Belangen, die in den Zuständigkeitsbereich der zentralen Organe fallen,
 aber besonders eine Fakultät betreffen, wird diese angehört.
@@ -797,14 +821,15 @@ Die Beziehungen der Fakultäten zum Staat werden über das Rektorat abgewickelt.
 Art. 45
 Organisation – Fakultätsrat
 1
-Der Fakultätsrat besteht aus den Mitgliedern der Professorenschaft oder deren Vertretern und aus Vertretern der Körperschaften der wissenschaftlichen
-Mitarbeiter und der Studierenden; die Lehrbeauftragten, die Privatdozenten
-und die Vertreter des administrativen und technischen Personals können eingeladen werden, an den Sitzungen mit beratender Stimme teilzunehmen.
+Der Fakultätsrat besteht aus den Mitgliedern der Professorenschaft oder deren Vertreterinnen und Vertretern und aus den Vertreterinnen und Vertretern
+der Körperschaften der wissenschaftlichen Mitarbeiterinnen und Mitarbeiter
+und der Studierenden; die Lehrbeauftragten, die Privatdozentinnen und Privatdozenten und die Vertreterinnen und Vertreter des administrativen und
+technischen Personals können eingeladen werden, an den Sitzungen mit beratender Stimme teilzunehmen.
 2
 Der Fakultätsrat:
 a) erlässt die Statuten und Reglemente der Fakultät;
 b) gewährleistet die Qualität von Lehre und Forschung nach den Weisungen des Rektorats;
-16
+17
 
 431.0.1
 
@@ -813,30 +838,33 @@ Universität – G
 c)
 d)
 
-wählt den Dekan, unter Vorbehalt der Bestätigung durch den Rektor;
-und
+wählt die Dekanin oder den Dekan, unter Vorbehalt der Bestätigung
+durch die Rektorin oder den Rektor; und
 übt die anderen Befugnisse aus, die ihm durch die Statuten der Universität und der Fakultät übertragen werden.
 
 Art. 46
-Organisation – Dekan
+Organisation – Dekanin oder Dekan
 1
-Der Dekan der Fakultät wird aus den Mitgliedern der Professorenschaft der
-Fakultät gewählt. Er wird für mindestens drei Jahre gewählt und kann wiedergewählt werden. Der Rektor bestätigt die Wahl des Dekans. Dieser wird
-von seinen Lehr- und Forschungsaufgaben teilweise befreit.
+Die Dekanin oder der Dekan der Fakultät wird aus den Mitgliedern der Professorenschaft der Fakultät gewählt. Sie oder er wird für mindestens drei Jahre gewählt und ist wiederwählbar. Die Rektorin oder der Rektor bestätigt die
+Wahl der Dekanin oder des Dekans. Diese oder dieser wird von ihren oder
+seinen Lehr- und Forschungsaufgaben vollständig oder teilweise befreit.
 2
-Der Dekan ist das leitende und vollziehende Organ der Fakultät, unter Vorbehalt der Zuständigkeit der zentralen Organe; bei Bedarf wird er durch einen
-Dekanatsrat und einen Fakultätsverwalter unterstützt.
+Die Dekanin oder der Dekan ist das leitende und vollziehende Organ der
+Fakultät, unter Vorbehalt der Zuständigkeit der zentralen Organe; bei Bedarf
+wird sie oder er durch einen Dekanatsrat und eine Fakultätsverwalterin oder
+einen Fakultätsverwalter unterstützt.
 3
-Der Dekan:
-a) präsidiert und leitet den Fakultätsrat, sorgt für die Ausführung der Ratsbeschlüsse, trifft die Entscheide, die in seine Zuständigkeit fallen, und
-erledigt die laufenden Geschäfte;
-b) vertritt die Fakultät im Rahmen des Gesetzes und der Statuten; er kann
-sich vertreten lassen;
+Die Dekanin oder der Dekan:
+a) präsidiert und leitet den Fakultätsrat, sorgt für die Ausführung der Ratsbeschlüsse, trifft die Entscheide, die in ihre oder seine Zuständigkeit
+fallen, und erledigt die laufenden Geschäfte;
+b) vertritt die Fakultät im Rahmen des Gesetzes und der Statuten; sie oder
+er kann sich vertreten lassen;
 c) steht für alle Belange der Fakultät mit dem Rektorat in Verbindung, und
-d) übt die anderen Befugnisse aus, die ihm durch die Statuten und Reglemente übertragen werden.
-Art. 46a Konferenz der Dekane
+d) übt die anderen Befugnisse aus, die ihr oder ihm durch die Statuten und
+Reglemente übertragen werden.
+Art. 46a Konferenz der Dekaninnen und Dekane
 1
-Der Rektor beruft regelmässig die Konferenz der Dekane ein.
+Die Rektorin oder der Rektor beruft regelmässig die Konferenz der Dekaninnen und Dekane ein.
 Art. 47
 Abtretung von Kompetenzen
 1
@@ -848,8 +876,7 @@ und der Fakultäten geregelt; die Vorschriften dieses Gesetzes über die Organis
 3
 Eine Lehr- und Forschungseinheit kann gleichzeitig mehreren Fakultäten
 angehören.
-
-17
+18
 
 431.0.1
 
@@ -879,32 +906,33 @@ Art. 47b Status und Zusammensetzung
 1
 Die Rekurskommission der Universität ist eine besondere Verwaltungsjustizbehörde mit dem Status einer Gerichtsbehörde.
 2
-Die Rekurskommission besteht aus einem Präsidenten, einem Vizepräsidenten, sechs Beisitzern und sechs Ersatzbeisitzern, die vom Grossen Rat auf
-Antrag des Justizrats gewählt werden.
+Die Rekurskommission besteht aus einer Präsidentin oder einem Präsidenten, einer Vizepräsidentin oder einem Vizepräsidenten, sechs Beisitzerinnen
+oder Beisitzern und sechs Ersatzbeisitzerinnen oder -beisitzern, die vom
+Grossen Rat auf Antrag des Justizrats gewählt werden.
 3
-Der Präsident und der Vizepräsident werden aus den Berufsrichtern im Sinne des Justizgesetzes ausgewählt; die übrigen Mitglieder der Kommission
-müssen im Besitz eines Lizentiats oder Masters sein. Berufsrichter müssen
-entweder im Besitz eines Anwaltspatentes oder eines Lizentiates oder Masters der Rechtswissenschaften sein und genügende praktische Kenntnisse zur
-Ausübung des Amtes nachweisen.
+Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident werden aus dem Kreis der Berufsrichterinnen und Berufsrichter im Sinne des Justizgesetzes gewählt; die übrigen Mitglieder der Kommission müssen im Besitz eines Lizentiats oder Masters sein. Die Berufsrichterinnen und
+Berufsrichter müssen entweder im Besitz eines Anwaltspatentes oder eines
+Lizentiates oder Masters der Rechtswissenschaften sein und genügende praktische Kenntnisse zur Ausübung des Amtes nachweisen.
 4
-Im Übrigen gelten die Bestimmungen des Justizgesetzes über das Amt des
-Richters sinngemäss für die Mitglieder der Kommission.
-Art. 47c Zuständigkeiten
-1
-Die Rekurskommission entscheidet über Beschwerden gegen letztinstanzliche Entscheide des Rektorats, einer Fakultät, einer anderen Lehr- und Forschungseinheit, einer universitären Kommission oder eines Organs einer universitären Körperschaft; Artikel 35 Abs. 1 Bst. d Ziff. 2 und die Gesetzgebung über das Staatspersonal bleiben vorbehalten.
-18
+Im Übrigen gelten die Bestimmungen des Justizgesetzes über das Amt der
+Richterin oder des Richters sinngemäss für die Mitglieder der Kommission.
+
+19
 
 431.0.1
 
 Universität – G
 
+Art. 47c Zuständigkeiten
+1
+Die Rekurskommission entscheidet über Beschwerden gegen letztinstanzliche Entscheide des Rektorats, einer Fakultät, einer anderen Lehr- und Forschungseinheit, einer universitären Kommission oder eines Organs einer universitären Körperschaft; Artikel 35 Abs. 1 Bst. d Ziff. 2 und die Gesetzgebung über das Staatspersonal bleiben vorbehalten.
+2
 Entscheide der Rekurskommission können nach dem Gesetz über die Verwaltungsrechtspflege mit Beschwerde an das Kantonsgericht angefochten
 werden.
-2
-
 Art. 47d Arbeitsweise
 1
-Die Kommission tagt unter dem Vorsitz des Präsidenten oder des Vizepräsidenten mit vier von ihm bestimmten Beisitzern.
+Die Kommission tagt unter dem Vorsitz der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten mit vier von ihr oder
+ihm bestimmten Beisitzerinnen oder Beisitzern.
 2
 Die Rekurskommission ist in der Ausübung ihrer Zuständigkeiten unabhängig und untersteht der Aufsicht durch den Justizrat; die Bestimmungen des
 Justizgesetzes zur Aufsicht gelten sinngemäss.
@@ -920,12 +948,19 @@ Art. 47e Verfahren
 Das Verfahren vor der Kommission richtet sich nach dem Gesetz über die
 Verwaltungsrechtspflege.
 2
-Das Verfahren ist unentgeltlich; dem unterliegenden Beschwerdeführer
-kann jedoch für das Verfahren vor der Rekurskommission eine Pauschalgebühr von höchstens 500 Franken auferlegt werden, wenn:
-a) durch sein Verschulden Mehrkosten entstanden sind;
-b) er mutwillig, missbräuchlich oder leichtfertig ein Verfahren eingeleitet
-hat;
+Es ist unentgeltlich; der unterliegenden Beschwerdeführerin oder dem unterliegenden Beschwerdeführer kann jedoch für das Verfahren vor der Rekurskommission eine Pauschalgebühr von höchstens 500 Franken auferlegt
+werden, wenn:
+a) durch ihr oder sein Verschulden Mehrkosten entstanden sind;
+b) sie oder er mutwillig, missbräuchlich oder leichtfertig ein Verfahren
+eingeleitet hat;
 c) der Rekurskommission durch die Beschwerde ein übermässiger Aufwand entstanden ist.
+
+20
+
+431.0.1
+
+Universität – G
+
 4 Schlussbestimmungen
 Art. 48
 Aufhebung bisherigen Rechts
@@ -934,12 +969,6 @@ Es werden aufgehoben:
 a) das Gesetz vom 1. Dezember 1899 betreffend die Organisation der Universität (SGF 430.1);
 b) das Gesetz vom 27. November 1970 zur Ergänzung und Abänderung
 des Gesetzes vom 1. Dezember 1899 über die Organisation der Universität (SGF 430.1a).
-19
-
-431.0.1
-
-Universität – G
-
 Art. 49
 Änderung bisherigen Rechts
 1
@@ -949,6 +978,10 @@ Das Gesetz vom 22. Mai 1975 über das Dienstverhältnis des Staatspersonals
 Art. 50
 1
 Der neue Senat wird innert sechs Monaten nach dem Inkrafttreten der Änderung vom 27. Juni 2014 dieses Gesetzes eingesetzt.
+Art. 50a
+1
+Die Universität legt die für die Zusammenführung der Lehrpersonenausbildung notwendigen internen Übergangsbestimmungen zur Änderung vom 29.
+Juni 2023 (ASF 2023_059) fest.
 Art. 51
 Statuten und Reglemente
 1
@@ -964,6 +997,13 @@ Art. 51a Beendigung des Dienstverhältnisses
 1
 Die Beendigung der Dienstverhältnisse der Professorinnen und Professoren,
 die vor dem 1. Januar 2003 angestellt wurden, richtet sich nach den Bestimmungen, die bei ihrer Anstellung galten.
+
+21
+
+431.0.1
+
+Universität – G
+
 Art. 51b Rekurskommission – Übergangsbestimmungen
 1
 Beschwerden, die beim Inkrafttreten der Änderung vom 27. Juni 2014 dieses Gesetzes bei der Rekurskommission der Universität hängig sind und bei
@@ -974,13 +1014,13 @@ Art. 52
 Vollzug und Inkrafttreten
 1
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt
-den Zeitpunkt des Inkrafttretens. 5)
+den Zeitpunkt des Inkrafttretens. 3)
 
-5)
+3)
 
 Datum des Inkrafttretens: 1. April 1998 (StRB 17.03.1998).
 
-20
+22
 
 431.0.1
 
@@ -1142,7 +1182,7 @@ geändert
 geändert
 geändert
 
-21
+23
 
 Inkrafttreten
 01.04.1998
@@ -1264,6 +1304,46 @@ Beschluss
 27.06.2014
 27.06.2014
 10.09.2015
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
 
 Berührtes Element
 Art. 46a
@@ -1278,6 +1358,46 @@ Art. 50
 Art. 51a
 Art. 51b
 Art. 31
+Art. 1 Abs. 1, b)
+Art. 2 Abs. 1, d)
+Art. 9 Abs. 5
+Art. 10b Abs. 3
+Art. 10c Abs. 1
+Art. 10c Abs. 2
+Art. 10c Abs. 3
+Art. 10c bis
+Art. 11b Abs. 1
+Art. 11c Abs. 1
+Art. 11c Abs. 1, a)
+Art. 11c Abs. 1, b)
+Art. 11c Abs. 1, c)
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 1, b)
+Art. 12 Abs. 1, c)
+Art. 12 Abs. 1, d)
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 15 Abs. 1
+Art. 18 Abs. 2
+Art. 19 Abs. 2
+Abschnitt 2.2
+Art. 20
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20 Abs. 4
+Art. 21
+Abschnitt 2.3
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 23 Abs. 1
+Abschnitt 2.4
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 2, b)
+Art. 24 Abs. 3
+Art. 24 Abs. 4
+Art. 25a Abs. 1
 
 Änderungstyp
 eingefügt
@@ -1292,6 +1412,48 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+24
 
 Inkrafttreten
 01.01.2015
@@ -1306,6 +1468,46 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2016
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
 
 Quelle (ASF seit 2002)
 2014_060
@@ -1320,128 +1522,649 @@ Quelle (ASF seit 2002)
 2014_060
 2014_060
 2015_089
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+
+431.0.1
+
+Universität – G
+Beschluss
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+
+Berührtes Element
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 1, d)
+Art. 29 Abs. 2
+Art. 29 Abs. 2, d)
+Art. 31 Abs. 3
+Art. 31 Abs. 4
+Art. 31 Abs. 5
+Art. 32 Abs. 1
+Art. 32 Abs. 2
+Art. 32 Abs. 3
+Art. 33 Abs. 1, c), 2.
+Art. 33 Abs. 1, d), 1.
+Art. 33 Abs. 1, d), 2.
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 35 Abs. 1, a), 3.
+Art. 36
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 36 Abs. 3
+Art. 36 Abs. 4
+Art. 37
+Art. 37 Abs. 1
+Art. 38 Abs. 1
+Art. 39 Abs. 1
+Art. 39 Abs. 2, a)
+Art. 39 Abs. 2, b)
+Art. 39 Abs. 3
+Art. 44 Abs. 1
+Art. 45 Abs. 1
+Art. 45 Abs. 2, c)
+Art. 46
+Art. 46 Abs. 1
+Art. 46 Abs. 2
+Art. 46 Abs. 3
+Art. 46 Abs. 3, a)
+Art. 46 Abs. 3, b)
+Art. 46 Abs. 3, d)
+Art. 46a
+Art. 46a Abs. 1
+Art. 47 Abs. 1
+Art. 47b Abs. 2
+Art. 47b Abs. 3
+Art. 47b Abs. 4
+Art. 47d Abs. 1
+Art. 47e Abs. 2
+Art. 47e Abs. 2, a)
+Art. 47e Abs. 2, b)
+Art. 50a
+
+Änderungstyp
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+25
 
 Inkrafttreten
-01.04.1998
-01.01.2003
-01.01.2015
-01.04.2001
-01.01.2015
-01.04.2001
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2003
-01.01.2015
-01.01.2003
-01.01.2015
-01.01.2015
-01.02.2001
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2003
-01.01.2015
-01.01.2016
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
 
 Quelle (ASF seit 2002)
-BL/AGS 1997 f 568 / d 553
-2002_120
-2014_060
-BL/AGS 2000 f 695 / d 672
-2014_060
-BL/AGS 2000 f 695 / d 672
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2002_149
-2014_060
-2002_149
-2014_060
-2014_060
-BL/AGS 2000 f 566 d 543
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2002_120
-2014_060
-2015_089
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
 
+431.0.1
+
+Universität – G
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 1, b)
+Art. 2 Abs. 1, d)
 Art. 4
 Art. 9
+Art. 9 Abs. 5
 Art. 10a
 Art. 10a
 Art. 10b
 Art. 10b
+Art. 10b Abs. 3
 Art. 10c
+Art. 10c Abs. 1
+Art. 10c Abs. 2
+Art. 10c Abs. 3
+Art. 10c bis
 Art. 10d
 Art. 10e
 Art. 11a
 Art. 11b
+Art. 11b Abs. 1
 Art. 11c
+Art. 11c Abs. 1
+Art. 11c Abs. 1, a)
+Art. 11c Abs. 1, b)
+Art. 11c Abs. 1, c)
 Art. 11d
+Art. 12 Abs. 1, a)
+Art. 12 Abs. 1, b)
+Art. 12 Abs. 1, c)
+Art. 12 Abs. 1, d)
+Art. 13 Abs. 1
+Art. 13 Abs. 2
 Art. 15
+Art. 15 Abs. 1
 Art. 16
 Art. 17
 Art. 17
+Art. 18 Abs. 2
 Art. 19
 Art. 19
+Art. 19 Abs. 2
+Abschnitt 2.2
 Art. 20
-Art. 24
-Art. 24
-Art. 25
-Art. 25a
-Art. 26
-Abschnitt 3
-Art. 27
-Art. 29
-Art. 30
-Art. 31
-Art. 31
-Art. 31
+Art. 20
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20 Abs. 4
+Art. 21
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
-eingefügt
+geändert
+geändert
 geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+
+Beschluss
+19.11.1997
+29.06.2023
+29.06.2023
+14.11.2002
+27.06.2014
+29.06.2023
+14.11.2000
+27.06.2014
+14.11.2000
+27.06.2014
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+27.06.2014
+27.06.2014
+27.06.2014
+27.06.2014
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+27.06.2014
+11.12.2002
+27.06.2014
+29.06.2023
+11.12.2002
+27.06.2014
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+
+26
+
+Inkrafttreten
+01.04.1998
+01.09.2023
+01.09.2023
+01.01.2003
+01.01.2015
+01.09.2023
+01.04.2001
+01.01.2015
+01.04.2001
+01.01.2015
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.01.2015
+01.01.2003
+01.01.2015
+01.09.2023
+01.01.2003
+01.01.2015
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+
+Quelle (ASF seit 2002)
+BL/AGS 1997 f 568 / d 553
+2023_059
+2023_059
+2002_120
+2014_060
+2023_059
+BL/AGS 2000 f 695 / d 672
+2014_060
+BL/AGS 2000 f 695 / d 672
+2014_060
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+2023_059
+2014_060
+2014_060
+2014_060
+2014_060
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2014_060
+2023_059
+2014_060
+2002_149
+2014_060
+2023_059
+2002_149
+2014_060
+2023_059
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+
+431.0.1
+
+Universität – G
+Berührtes Element
+Abschnitt 2.3
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 23 Abs. 1
+Abschnitt 2.4
+Art. 24
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 2, b)
+Art. 24 Abs. 3
+Art. 24 Abs. 4
+Art. 25
+Art. 25a
+Art. 25a Abs. 1
+Art. 26
+Abschnitt 3
+Art. 27
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+Art. 29
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 1, d)
+Art. 29 Abs. 2
+Art. 29 Abs. 2, d)
+Art. 30
+Art. 31
+Art. 31
+Art. 31
+Art. 31 Abs. 3
+Art. 31 Abs. 4
+Art. 31 Abs. 5
+Art. 32
+Art. 32 Abs. 1
+Art. 32 Abs. 2
+Art. 32 Abs. 3
+Art. 33
+Art. 33
+Art. 33 Abs. 1, c), 2.
+Art. 33 Abs. 1, d), 1.
+Art. 33 Abs. 1, d), 2.
+Art. 34
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Art. 35
+Art. 35 Abs. 1, a), 3.
+Art. 36
+Art. 36
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 36 Abs. 3
+
+Änderungstyp
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1460,57 +2183,216 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 geändert
 
 Beschluss
-19.11.1997
-14.11.2002
-27.06.2014
-14.11.2000
-27.06.2014
-14.11.2000
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-11.12.2002
-27.06.2014
-11.12.2002
-27.06.2014
-27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
 21.09.2000
 27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+27.06.2014
+27.06.2014
+29.06.2023
 27.06.2014
 27.06.2014
 27.06.2014
+29.06.2023
+29.06.2023
 27.06.2014
-27.06.2014
-27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
 27.06.2014
 14.11.2002
 27.06.2014
 10.09.2015
+29.06.2023
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+13.02.1998
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
 
-22
+27
+
+Inkrafttreten
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.02.2001
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.01.2015
+01.09.2023
+01.01.2015
+01.01.2015
+01.01.2015
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.01.2003
+01.01.2015
+01.01.2016
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.04.1998
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+
+Quelle (ASF seit 2002)
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+BL/AGS 2000 f 566 d 543
+2014_060
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2014_060
+2014_060
+2023_059
+2014_060
+2014_060
+2014_060
+2023_059
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2014_060
+2002_120
+2014_060
+2015_089
+2023_059
+2023_059
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+ABl 1998/8
+2014_060
+2023_059
+2023_059
+2023_059
+2014_060
+2023_059
+2023_059
+2014_060
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+2023_059
 
 431.0.1
 
 Universität – G
 Berührtes Element
-Art. 32
-Art. 33
-Art. 33
-Art. 34
-Art. 35
-Art. 36
+Art. 36 Abs. 4
+Art. 37
+Art. 37 Abs. 1
 Art. 38
+Art. 38 Abs. 1
 Art. 39
+Art. 39 Abs. 1
+Art. 39 Abs. 2, a)
+Art. 39 Abs. 2, b)
+Art. 39 Abs. 3
 Art. 40
 Art. 40
 Art. 41
@@ -1519,22 +2401,44 @@ Art. 42
 Art. 42
 Art. 43
 Art. 44
+Art. 44 Abs. 1
 Art. 45
+Art. 45 Abs. 1
+Art. 45 Abs. 2, c)
 Art. 46
+Art. 46
+Art. 46 Abs. 1
+Art. 46 Abs. 2
+Art. 46 Abs. 3
+Art. 46 Abs. 3, a)
+Art. 46 Abs. 3, b)
+Art. 46 Abs. 3, d)
 Art. 46a
+Art. 46a
+Art. 46a Abs. 1
 Art. 47
+Art. 47 Abs. 1
 Art. 47a
 Abschnitt 3a
 Art. 47b
+Art. 47b Abs. 2
+Art. 47b Abs. 3
+Art. 47b Abs. 4
 Art. 47c
 Art. 47d
+Art. 47d Abs. 1
 Art. 47e
+Art. 47e Abs. 2
+Art. 47e Abs. 2, a)
+Art. 47e Abs. 2, b)
 Art. 50
+Art. 50a
 Art. 51a
 Art. 51b
 
 Änderungstyp
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -1542,37 +2446,61 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 geändert
 aufgehoben
 geändert
 aufgehoben
 geändert
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
 geändert
 eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
 eingefügt
 eingefügt
 
 Beschluss
+29.06.2023
+29.06.2023
+29.06.2023
 27.06.2014
-13.02.1998
+29.06.2023
 27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
 11.05.2007
 27.06.2014
 08.01.2008
@@ -1581,31 +2509,54 @@ Beschluss
 27.06.2014
 27.06.2014
 27.06.2014
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
+29.06.2023
+27.06.2014
+29.06.2023
 27.06.2014
 27.06.2014
 27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
 27.06.2014
 27.06.2014
+29.06.2023
 27.06.2014
+29.06.2023
+29.06.2023
+29.06.2023
 27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
-27.06.2014
+29.06.2023
 27.06.2014
 27.06.2014
 
-23
+28
 
 Inkrafttreten
+01.09.2023
+01.09.2023
+01.09.2023
 01.01.2015
-01.04.1998
+01.09.2023
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
 01.01.2008
 01.01.2015
 01.01.2008
@@ -1614,29 +2565,52 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
+01.09.2023
+01.01.2015
+01.09.2023
 01.01.2015
 01.01.2015
 01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
 01.01.2015
 01.01.2015
+01.09.2023
 01.01.2015
+01.09.2023
+01.09.2023
+01.09.2023
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.09.2023
 01.01.2015
 01.01.2015
 
 Quelle (ASF seit 2002)
+2023_059
+2023_059
+2023_059
 2014_060
-ABl 1998/8
+2023_059
 2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
+2023_059
+2023_059
+2023_059
+2023_059
 2007_060
 2014_060
 2008_001
@@ -1645,16 +2619,43 @@ ABl 1998/8
 2014_060
 2014_060
 2014_060
+2023_059
+2014_060
+2023_059
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2023_059
+2014_060
+2023_059
+2023_059
+2014_060
+2023_059
 2014_060
 2014_060
 2014_060
+2023_059
+2023_059
+2023_059
 2014_060
 2014_060
+2023_059
+2014_060
+2023_059
+2023_059
+2023_059
+2014_060
+2023_059
 2014_060
 2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
-2014_060
+
+431.0.1
+
+Universität – G
+
+29
