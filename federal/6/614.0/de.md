@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547"
 title: "Bundesgesetz vom 28. Juni 1967 über die Eidgenössische Finanzkontrolle (Finanzkontrollgesetz, FKG)"
 short: "FKG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1967-1505_1553_1547-20210101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1967-1505_1553_1547-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Bundesgesetz <br>über die Eidgenössische Finanzkontrolle
 
-(Finanzkontrollgesetz, FKG)**[^1]**
+(Finanzkontrollgesetz, FKG)[^1]
 
-Vom 28. Juni 1967 (Stand am 1. Januar 2021)
+Vom 28. Juni 1967 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -87,7 +87,7 @@ Die Eidgenössische Finanzkontrolle hat insbesondere folgende Aufgaben:
 - h.[^19] Sie prüft, ob EDV-Anwendungen in Bereichen des Finanzgebarens die erforderliche Sicherheit und Funktionalität aufweisen, insbesondere ob die von der Bundeskanzlei (BK) oder vom Bereich digitale Transformation und IKT-Lenkung der BK (Bereich DTI der BK) erlassenen Weisungen eingehalten werden.
 - i. Sie nimmt Kontrollmandate bei internationalen Organisationen wahr.
 - j.[^20] Sie prüft die Berechnungen des Ressourcen- und Lastenausgleichs nach dem Bundesgesetz vom 3. Oktober 2003[^21] über den Finanz- und Lastenausgleich und die für diese Berechnungen von den Kantonen und den beteiligten Bundesstellen gelieferten Daten.
-- k.[^22] ...
+- k.[^22] …
 
 ###### Art. 7 Begutachtung und Beratung
 
@@ -107,7 +107,7 @@ Unter Vorbehalt der Sonderregelungen nach Artikel 19 sowie der spezialgesetzlich
 - d. Körperschaften, Anstalten und Organisationen jeglicher Rechtsform, denen durch den Bund die Erfüllung öffentlicher Aufgaben übertragen wurde;
 - e. Unternehmungen, an deren Stamm-, Grund- oder Aktienkapital der Bund mit mehr als 50 Prozent beteiligt ist.[^23]
 
-<sup>1bis</sup> ...[^24]
+<sup>1bis</sup> …[^24]
 
 <sup>2</sup> Die eidgenössischen Gerichte, die Eidgenössische Finanzmarktaufsicht, die Eidgenössische Revisionsaufsichtsbehörde, die Aufsichtsbehörde über die Bundesanwaltschaft und die Bundesanwaltschaft unterstehen der Finanzaufsicht durch die Eidgenössische Finanzkontrolle, soweit sie der Ausübung der Oberaufsicht durch die Bundesversammlung dient.[^25]
 
@@ -127,7 +127,7 @@ Unter Vorbehalt der Sonderregelungen nach Artikel 19 sowie der spezialgesetzlich
 
 <sup>2</sup> Wer der Aufsicht der Eidgenössischen Finanzkontrolle unterstellt ist, hat ihr überdies jede Unterstützung bei der Durchführung ihrer Aufgabe zu gewähren.
 
-<sup>3</sup> Die Verwaltungseinheiten des Bundes räumen der Eidgenössischen Finanzkontrolle das Recht ein, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den entsprechenden Datensammlungen abzurufen. Bei Bedarf erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten. Die Eidgenössische Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens speichern. Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten Zwecke müssen protokolliert werden.[^28]
+<sup>3</sup> Die Verwaltungseinheiten des Bundes räumen der Eidgenössischen Finanzkontrolle das Recht ein, im Abrufverfahren auf die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten zuzugreifen. Bei Bedarf erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten. Die Eidgenössische Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens speichern. Die Zugriffe auf die verschiedenen Systeme und die damit verfolgten Zwecke müssen protokolliert werden.[^28]
 
 ###### Art. 11[^29] Stellen für interne Revision der zentralen Bundesverwaltung
 
@@ -161,11 +161,11 @@ Die Stellen für interne Revision legen der Departements- oder Amtsleitung und d
 
 <sup>5</sup> Die geprüfte Verwaltungseinheit kann den Entscheid der Eidgenössischen Finanzkontrolle beim Bundesrat anfechten.[^33]
 
-<sup>6</sup> ...[^34]
+<sup>6</sup> …[^34]
 
 ###### Art. 13[^35] Zusammenarbeit mit andern Kontrollstellen
 
-<sup>1</sup> Die Eidgenössische Finanzkontrolle tauscht ...[^36] mit der Parlamentarischen Verwaltungskontrollstelle die Revisions- beziehungsweise Prüfungsprogramme aus und koordiniert ihre Tätigkeit mit dieser Stelle im direkten Verkehr.
+<sup>1</sup> Die Eidgenössische Finanzkontrolle tauscht …[^36] mit der Parlamentarischen Verwaltungskontrollstelle die Revisions- beziehungsweise Prüfungsprogramme aus und koordiniert ihre Tätigkeit mit dieser Stelle im direkten Verkehr.
 
 <sup>2</sup> Stellt sie Mängel in der Organisation, Verwaltungsführung oder Aufgabenerfüllung fest, so teilt sie dies den betroffenen Querschnittsämtern und -organen mit. Sie bringt ihre Feststellungen je nach Problembereich insbesondere der Eidgenössischen Finanzverwaltung, dem Eidgenössischen Personalamt, dem Bundesamt für Informatik und Telekommunikation, dem Nationalen Zentrum für Cybersicherheit, dem Bundesamt für Bauten und Logistik, der BK, dem Bereich DTI der BK oder dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten zur Kenntnis.[^37]
 
@@ -177,7 +177,7 @@ Die Stellen für interne Revision legen der Departements- oder Amtsleitung und d
 
 <sup>1</sup> Die Eidgenössische Finanzkontrolle verfasst über jede von ihr abgeschlossene Prüfung einen Bericht. Diesen und sämtliche dazugehörenden Akten einschliesslich der Stellungnahme der geprüften Stelle sowie einer Zusammenfassung stellt sie der Finanzdelegation der eidgenössischen Räte zu. Gleichzeitig mit der Berichterstattung an die Finanzdelegation bringt sie den Geschäftsprüfungskommissionen beziehungsweise der Geschäftsprüfungsdelegation die von ihr festgestellten wesentlichen Mängel in der Geschäftsführung zur Kenntnis und informiert darüber den zuständigen Departementsvorsteher oder die zuständige Departementsvorsteherin.[^41] Über länger dauernde Revisionen verfasst sie Zwischenberichte.
 
-<sup>1bis</sup> Die Eidgenössiche Finanzkontrolle stellt den Prüfbericht und die Zusammenfassung betreffend die verselbstständigten Einheiten nach Artikel 8 Absatz 5 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^42], für welche strategische Ziele festgelegt worden sind, auch dem Bundesrat zu.[^43]
+<sup>1bis</sup> Die Eidgenössische Finanzkontrolle stellt den Prüfbericht und die Zusammenfassung betreffend die verselbstständigten Einheiten nach Artikel 8 Absatz 5 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^42], für welche strategische Ziele festgelegt worden sind, auch dem Bundesrat zu.[^43]
 
 <sup>2</sup> Nachdem die Finanzdelegation einen Prüfbericht der Eidgenössischen Finanzkontrolle behandelt hat, kann diese ihren Bericht zusammen mit der Stellungnahme der geprüften Stelle veröffentlichen.[^44]
 
@@ -215,7 +215,7 @@ Die Stellen für interne Revision legen der Departements- oder Amtsleitung und d
 
 <sup>2</sup> Stellt die Eidgenössische Finanzkontrolle im Sinne von Artikel 16 Absatz 2 Mängel fest, so gibt sie davon zugleich der Kantonsregierung und der in der Sache zuständigen Dienststelle des Bundes Kenntnis und stellt die erforderlichen Anträge.
 
-# V. ...
+# V. …
 
 ###### Art. 18[^52]
 
@@ -273,7 +273,7 @@ Datum des Inkrafttretens: 1. Januar 1968[^56]
 [^25]: Fassung gemäss Anhang Ziff. II 13 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 [^26]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020 (Reorganisation im Informatikbereich), in Kraft seit 1. Jan. 2021 (AS 2020 6077).
 [^27]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995 (AS 1995 836; BBl 1994 II 721).
-[^28]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995 (AS 1995 836; BBl 1994 II 721).
+[^28]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 836; BBl 1994 II 721). Fassung gemäss Anhang 1 Ziff. II 47 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^29]: Fassung gemäss Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4883; BBl 2016 7117).
 [^30]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995 (AS 1995 836; BBl 1994 II 721).
 [^31]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4883; BBl 2016 7117).
