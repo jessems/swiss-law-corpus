@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
 title: "Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)"
 short: "IPRG"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20220701/de/xml/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20220701-de-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1988-1776_1776_1776-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über das Internationale Privatrecht
 
 (IPRG)
 
-vom 18. Dezember 1987 (Stand am 1. Juli 2022)
+vom 18. Dezember 1987 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1402,13 +1402,13 @@ Für Klagen aus ungerechtfertigter Bereicherung sind die schweizerischen Gericht
 
 <sup>2</sup> Sind nach diesem Übereinkommen die schweizerischen Gerichte zuständig, so ist die Klage in dem Kanton einzureichen, auf dessen Gebiet das Ereignis eingetreten ist, oder, wenn der Ort des Ereignisses ausserhalb der Hoheitsgebiete der Vertragsparteien liegt oder nicht mit Sicherheit bestimmt werden kann, in demjenigen Kanton, auf dessen Gebiet sich die Kernanlage des haftpflichtigen Inhabers befindet. Bestehen nach diesen Regeln mehrere Gerichtsstände, so ist die Klage in demjenigen Kanton einzureichen, der im Sinne von Artikel 13 Absatz (f) Ziffer (ii) des Übereinkommens die engste Verbindung zum Ereignis aufweist und am meisten von seinen Auswirkungen betroffen ist.
 
-<sup>3</sup> Die Zuständigkeitsordnung nach Absatz 2 gilt sinngemäss auch für Klagen aus nuklearen Ereignissen, auf die das Übereinkommen nicht anwendbar ist. Befinden sich bei einer solchen Klage weder der Ort des Ereignisses noch die Kernanlage in der Schweiz, so kann auch in demjenigen Kanton geklagt werden, auf dessen Gebiet der geltend gemachte Schaden eingetreten ist. Ist in mehreren Kantonen ein Schaden eingetreten, ist derjenige Kanton zuständig, der am meisten von den Auswirkungen des Ereignisses betroffen ist.
+<sup>3</sup> Die Zuständigkeitsordnung nach Absatz 2 gilt sinngemäss auch für Klagen aus nuklearen Ereignissen, auf die das Übereinkommen nicht anwendbar ist. Befinden sich bei einer solchen Klage weder der Ort des Ereignisses noch die Kernanlage in der Schweiz, so kann auch in demjenigen Kanton geklagt werden, auf dessen Gebiet der geltend gemachte Schaden eingetreten ist. Ist in mehreren Kantonen ein Schaden eingetreten, ist derjenige Kanton zuständig, der am meisten von den Auswirkungen des Ereignisses betroffen ist.[^79]
 
-##### b. Auskunftsrecht <br>im Zusammenhang mit Datensammlungen
+##### b. Auskunfts- und Einsichtsrechte im Zusammenhang mit Personendaten
 
-###### Art. 130a[^79]
+###### Art. 130a[^80]
 
-Klagen zur Durchsetzung des Auskunftsrechts gegen den Inhaber einer Datensammlung können bei den in Artikel 129 genannten Gerichten oder bei den schweizerischen Gerichten am Ort, wo die Datensammlung geführt oder verwendet wird, eingereicht werden.
+Klagen zur Durchsetzung des Auskunfts- oder Einsichtsrechts im Zusammenhang mit der Bearbeitung von Personendaten können bei den in Artikel 129 genannten Gerichten eingereicht werden.
 
 #### 3. Unmittelbares Forderungsrecht
 
@@ -1442,7 +1442,7 @@ Die Parteien können nach Eintritt des schädigenden Ereignisses stets vereinbar
 
 ###### Art. 134
 
-Für Ansprüche aus Strassenverkehrsunfällen gilt das Haager Übereinkommen vom 4. Mai 1971[^80] über das auf Strassenverkehrsunfälle anwendbare Recht.
+Für Ansprüche aus Strassenverkehrsunfällen gilt das Haager Übereinkommen vom 4. Mai 1971[^81] über das auf Strassenverkehrsunfälle anwendbare Recht.
 
 ##### b. Produktemängel
 
@@ -1483,13 +1483,13 @@ Ansprüche aus schädigenden Einwirkungen, die von einem Grundstück ausgehen, u
 
 ##### e<sup>bis</sup>. Nukleare<br>Ereignisse
 
-###### Art. 138a[^81]
+###### Art. 138a[^82]
 
 <sup>1</sup> Ansprüche aus nuklearen Ereignissen unterstehen schweizerischem Recht.
 
 <sup>2</sup>
 
-Ist die Kernanlage des haftpflichtigen Inhabers in einem Vertragsstaat des Pariser Übereinkommens[^82] gelegen, so bestimmt sich nach dem Recht dieses Vertragsstaates:
+Ist die Kernanlage des haftpflichtigen Inhabers in einem Vertragsstaat des Pariser Übereinkommens[^83] gelegen, so bestimmt sich nach dem Recht dieses Vertragsstaates:
 
 - a. ob sich die Ersatzpflicht des Inhabers für nukleare Schäden über den in Artikel 2 Absatz (b) des Übereinkommens genannten Anwendungsbereich hinaus erstreckt;
 - b. ob und inwieweit ein nuklearer Schaden in den Fällen von Artikel 9 des Übereinkommens ersetzt wird.
@@ -1510,7 +1510,7 @@ Ansprüche aus Verletzung der Persönlichkeit durch Medien, insbesondere durch P
 
 <sup>2</sup> Das Gegendarstellungsrecht gegenüber periodisch erscheinenden Medien richtet sich ausschliesslich nach dem Recht des Staates, in dem das Druckerzeugnis erschienen ist oder von dem aus die Radio- oder Fernsehsendung verbreitet wurde.
 
-<sup>3</sup> Absatz 1 ist auch anwendbar auf Ansprüche aus Verletzung der Persönlichkeit durch das Bearbeiten von Personendaten sowie aus Beeinträchtigung des Rechts auf Auskunft über Personendaten.[^83]
+<sup>3</sup> Absatz 1 ist auch anwendbar auf Ansprüche aus Verletzung der Persönlichkeit durch das Bearbeiten von Personendaten sowie aus Beeinträchtigung des Rechts auf Auskunft über Personendaten.[^84]
 
 #### 3. Besondere <br>Bestimmungen
 
@@ -1570,7 +1570,7 @@ Hat der Gläubiger Ansprüche gegen mehrere Schuldner, so unterstehen die Rechts
 
 #### 1a. Übertragung mittels <br>eines Titels
 
-###### Art. 145a[^84]
+###### Art. 145a[^85]
 
 <sup>1</sup> Ob eine Forderung durch einen Titel in Papier- oder gleichwertiger Form vertreten und mittels dieses Titels übertragen wird, bestimmt das darin bezeichnete Recht. Ist im Titel kein Recht bezeichnet, so gilt das Recht des Staates, in dem der Aussteller seinen Sitz oder, wenn ein solcher fehlt, seinen gewöhnlichen Aufenthalt hat.
 
@@ -1619,20 +1619,20 @@ Ausländische Entscheidungen über obligationenrechtliche Ansprüche werden in d
 
 Eine ausländische Entscheidung wird ferner anerkannt:
 
-- a.[^85] wenn sie eine vertragliche Leistung betrifft, im Staat der Erfüllung der charakteristischen Leistung ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte;
+- a.[^86] wenn sie eine vertragliche Leistung betrifft, im Staat der Erfüllung der charakteristischen Leistung ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte;
 - b. wenn sie Ansprüche aus Verträgen mit Konsumenten betrifft und am Wohnsitz oder am gewöhnlichen Aufenthalt des Konsumenten ergangen ist, und die Voraussetzungen von Artikel 120 Absatz 1 erfüllt sind;
 - c. wenn sie Ansprüche aus einem Arbeitsvertrag betrifft, am Arbeits- oder Betriebsort ergangen ist und der Arbeitnehmer seinen Wohnsitz nicht in der Schweiz hatte;
 - d. wenn sie Ansprüche aus dem Betrieb einer Niederlassung betrifft und am Sitz dieser Niederlassung ergangen ist;
 - e. wenn sie Ansprüche aus ungerechtfertigter Bereicherung betrifft, am Handlungs- oder am Erfolgsort ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte; <br> oder
-- f.[^86] wenn sie Ansprüche aus unerlaubter Handlung betrifft, am Handlungs- oder am Erfolgsort oder, bei nuklearen Ereignissen, am Ort, an dem sich die Kernanlage des haftpflichtigen Inhabers befindet, ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
+- f.[^87] wenn sie Ansprüche aus unerlaubter Handlung betrifft, am Handlungs- oder am Erfolgsort oder, bei nuklearen Ereignissen, am Ort, an dem sich die Kernanlage des haftpflichtigen Inhabers befindet, ergangen ist und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
 
-# 9a. Kapitel:[^87] Trusts
+# 9a. Kapitel:[^88] Trusts
 
 ## I. Begriff
 
 ###### Art. 149a
 
-Als Trusts gelten rechtsgeschäftlich errichtete Trusts im Sinne des Haager Übereinkommens vom 1. Juli 1985[^88] über das auf Trusts anzuwendende Recht und über ihre Anerkennung, unabhängig davon, ob sie im Sinne von Artikel 3 des Übereinkommens schriftlich nachgewiesen sind.
+Als Trusts gelten rechtsgeschäftlich errichtete Trusts im Sinne des Haager Übereinkommens vom 1. Juli 1985[^89] über das auf Trusts anzuwendende Recht und über ihre Anerkennung, unabhängig davon, ob sie im Sinne von Artikel 3 des Übereinkommens schriftlich nachgewiesen sind.
 
 ## II. Zuständigkeit
 
@@ -1661,7 +1661,7 @@ Fehlt eine gültige Gerichtsstandswahl oder ist nach ihr das bezeichnete Gericht
 
 ###### Art. 149c
 
-<sup>1</sup> Für das auf Trusts anwendbare Recht gilt das Haager Übereinkommen vom 1. Juli 1985[^89] über das auf Trusts anzuwendende Recht und über ihre Anerkennung.
+<sup>1</sup> Für das auf Trusts anwendbare Recht gilt das Haager Übereinkommen vom 1. Juli 1985[^90] über das auf Trusts anzuwendende Recht und über ihre Anerkennung.
 
 <sup>2</sup> Das vom Übereinkommen bezeichnete anwendbare Recht ist auch dort massgebend, wo nach Artikel 5 des Übereinkommens dieses nicht anzuwenden ist oder wo nach Artikel 13 des Übereinkommens keine Verpflichtung zur Anerkennung eines Trusts besteht.
 
@@ -1713,7 +1713,7 @@ Ausländische Entscheidungen in trustrechtlichen Angelegenheiten werden in der S
 
 <sup>3</sup> Für Klagen aus Verantwortlichkeit infolge öffentlicher Ausgabe von Beteiligungspapieren und Anleihen sind ausserdem die schweizerischen Gerichte am Ausgabeort zuständig. Diese Zuständigkeit kann durch eine Gerichtsstandsvereinbarung nicht ausgeschlossen werden.
 
-<sup>4</sup> …[^90]
+<sup>4</sup> …[^91]
 
 ### 2. Haftung für ausländische <br>Gesellschaften
 
@@ -1798,7 +1798,7 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 ### 1. Verlegung der <br>Gesellschaft vom <br>Ausland in die Schweiz
 
-#### a. Grundsatz<sup>[^91]</sup>
+#### a. Grundsatz<sup>[^92]</sup>
 
 ###### Art. 161
 
@@ -1806,7 +1806,7 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 <sup>2</sup> Der Bundesrat kann die Unterstellung unter das schweizerische Recht auch ohne Berücksichtigung des ausländischen Rechts zulassen, insbesondere wenn erhebliche schweizerische Interessen es erfordern.
 
-#### b. Massgeblicher Zeitpunkt<sup>[^92]</sup>
+#### b. Massgeblicher Zeitpunkt<sup>[^93]</sup>
 
 ###### Art. 162
 
@@ -1814,23 +1814,23 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 <sup>2</sup> Eine Gesellschaft, die nach schweizerischem Recht nicht eintragungspflichtig ist, untersteht dem schweizerischen Recht, sobald der Wille, dem schweizerischen Recht zu unterstehen, deutlich erkennbar ist, eine genügende Beziehung zur Schweiz besteht und die Anpassung an das schweizerische Recht erfolgt ist.
 
-<sup>3</sup> Eine Kapitalgesellschaft hat vor der Eintragung durch den Bericht eines zugelassenen Revisionsexperten im Sinne des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^93] nachzuweisen, dass ihr Grundkapital nach schweizerischem Recht gedeckt ist.[^94]
+<sup>3</sup> Eine Kapitalgesellschaft hat vor der Eintragung durch den Bericht eines zugelassenen Revisionsexperten im Sinne des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^94] nachzuweisen, dass ihr Grundkapital nach schweizerischem Recht gedeckt ist.[^95]
 
 ### 2. Verlegung <br>der Gesellschaft von der Schweiz ins Ausland
 
-###### Art. 163[^95]
+###### Art. 163[^96]
 
 <sup>1</sup> Eine schweizerische Gesellschaft kann sich ohne Liquidation und Neugründung dem ausländischen Recht unterstellen, wenn die Voraussetzungen nach schweizerischem Recht erfüllt sind und sie nach dem ausländischen Recht fortbesteht.
 
-<sup>2</sup> Die Gläubiger sind unter Hinweis auf die bevorstehende Änderung des Gesellschaftsstatuts öffentlich zur Anmeldung ihrer Forderungen aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 2003[^96] findet sinngemäss Anwendung.
+<sup>2</sup> Die Gläubiger sind unter Hinweis auf die bevorstehende Änderung des Gesellschaftsstatuts öffentlich zur Anmeldung ihrer Forderungen aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 2003[^97] findet sinngemäss Anwendung.
 
-<sup>3</sup> Die Bestimmungen über vorsorgliche Schutzmassnahmen im Falle internationaler Konflikte im Sinne von Artikel 61 des Landesversorgungsgesetzes vom 8. Oktober 1982[^97] sind vorbehalten.
+<sup>3</sup> Die Bestimmungen über vorsorgliche Schutzmassnahmen im Falle internationaler Konflikte im Sinne von Artikel 61 des Landesversorgungsgesetzes vom 8. Oktober 1982[^98] sind vorbehalten.
 
 ### 3. Fusion
 
 #### a. Fusion vom <br>Ausland in die <br>Schweiz
 
-###### Art. 163a[^98]
+###### Art. 163a[^99]
 
 <sup>1</sup> Eine schweizerische Gesellschaft kann eine ausländische Gesellschaft übernehmen (Immigrationsabsorption) oder sich mit ihr zu einer neuen schweizerischen Gesellschaft zusammenschliessen (Immigrationskombination), wenn das auf die ausländische Gesellschaft anwendbare Recht dies gestattet und dessen Voraussetzungen erfüllt sind.
 
@@ -1838,7 +1838,7 @@ Werden die Geschäfte einer Gesellschaft, die nach ausländischem Recht gegründ
 
 #### b. Fusion von <br>der Schweiz <br>ins Ausland
 
-###### Art. 163b[^99]
+###### Art. 163b[^100]
 
 <sup>1</sup>
 
@@ -1849,13 +1849,13 @@ Eine ausländische Gesellschaft kann eine schweizerische Gesellschaft übernehme
 
 <sup>2</sup> Die schweizerische Gesellschaft hat alle Vorschriften des schweizerischen Rechts zu erfüllen, die für die übertragende Gesellschaft gelten.
 
-<sup>3</sup> Die Gläubiger sind unter Hinweis auf die bevorstehende Fusion in der Schweiz öffentlich zur Anmeldung ihrer Ansprüche aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 2003[^100] findet sinngemäss Anwendung.
+<sup>3</sup> Die Gläubiger sind unter Hinweis auf die bevorstehende Fusion in der Schweiz öffentlich zur Anmeldung ihrer Ansprüche aufzufordern. Artikel 46 des Fusionsgesetzes vom 3. Oktober 2003[^101] findet sinngemäss Anwendung.
 
 <sup>4</sup> Im Übrigen untersteht die Fusion dem Recht der übernehmenden ausländischen Gesellschaft.
 
 #### c. Fusionsvertrag
 
-###### Art. 163c[^101]
+###### Art. 163c[^102]
 
 <sup>1</sup> Der Fusionsvertrag hat den zwingenden gesellschaftsrechtlichen Vorschriften der auf die beteiligten Gesellschaften anwendbaren Rechte mit Einschluss der Formvorschriften zu entsprechen.
 
@@ -1863,7 +1863,7 @@ Eine ausländische Gesellschaft kann eine schweizerische Gesellschaft übernehme
 
 ### 4. Spaltung und Vermögensübertragung
 
-###### Art. 163d[^102]
+###### Art. 163d[^103]
 
 <sup>1</sup> Auf die Spaltung und die Vermögensübertragung, an welchen eine schweizerische und eine ausländische Gesellschaft beteiligt sind, finden die Vorschriften dieses Gesetzes über die Fusion sinngemäss Anwendung. Artikel 163*b* Absatz 3 findet keine Anwendung auf die Vermögensübertragung.
 
@@ -1875,32 +1875,32 @@ Eine ausländische Gesellschaft kann eine schweizerische Gesellschaft übernehme
 
 #### a. Löschung im <br>Handelsregister
 
-###### Art. 164[^103]
+###### Art. 164[^104]
 
-<sup>1</sup> Eine im schweizerischen Handelsregister eingetragene Gesellschaft kann nur gelöscht werden, wenn durch einen Bericht eines zugelassenen Revisionsexperten bestätigt wird, dass die Forderungen der Gläubiger im Sinne von Artikel 46 des Fusionsgesetzes vom 3. Oktober 2003[^104] sichergestellt oder erfüllt worden sind oder dass die Gläubiger mit der Löschung einverstanden sind.[^105]
+<sup>1</sup> Eine im schweizerischen Handelsregister eingetragene Gesellschaft kann nur gelöscht werden, wenn durch einen Bericht eines zugelassenen Revisionsexperten bestätigt wird, dass die Forderungen der Gläubiger im Sinne von Artikel 46 des Fusionsgesetzes vom 3. Oktober 2003[^105] sichergestellt oder erfüllt worden sind oder dass die Gläubiger mit der Löschung einverstanden sind.[^106]
 
 <sup>2</sup>
 
 Übernimmt eine ausländische Gesellschaft eine schweizerische, schliesst sie sich mit ihr zu einer neuen ausländischen Gesellschaft zusammen oder spaltet sich eine schweizerische Gesellschaft in ausländische Gesellschaften auf, so muss überdies:
 
 - a. nachgewiesen werden, dass die Fusion oder die Spaltung gemäss dem auf die ausländische Gesellschaft anwendbaren Recht rechtsgültig geworden ist; und
-- b.[^106] ein zugelassener Revisionsexperte bestätigen, dass die ausländische Gesellschaft den anspruchsberechtigten Gesellschaftern der schweizerischen Gesellschaft die Anteils- oder Mitgliedschaftsrechte eingeräumt oder eine allfällige Ausgleichszahlung oder Abfindung ausgerichtet oder sichergestellt hat.
+- b.[^107] ein zugelassener Revisionsexperte bestätigen, dass die ausländische Gesellschaft den anspruchsberechtigten Gesellschaftern der schweizerischen Gesellschaft die Anteils- oder Mitgliedschaftsrechte eingeräumt oder eine allfällige Ausgleichszahlung oder Abfindung ausgerichtet oder sichergestellt hat.
 
 #### b. Betreibungsort <br>und Gerichtsstand
 
-###### Art. 164a[^107]
+###### Art. 164a[^108]
 
-<sup>1</sup> Übernimmt eine ausländische Gesellschaft eine schweizerische, schliesst sie sich mit ihr zu einer neuen ausländischen Gesellschaft zusammen oder spaltet sich eine schweizerische Gesellschaft in ausländische Gesellschaften auf, so kann die Klage auf Überprüfung der Anteils- oder Mitgliedschaftsrechte gemäss Artikel 105 des Fusionsgesetzes vom 3. Oktober 2003[^108] auch am schweizerischen Sitz des übertragenden Rechtsträgers erhoben werden.
+<sup>1</sup> Übernimmt eine ausländische Gesellschaft eine schweizerische, schliesst sie sich mit ihr zu einer neuen ausländischen Gesellschaft zusammen oder spaltet sich eine schweizerische Gesellschaft in ausländische Gesellschaften auf, so kann die Klage auf Überprüfung der Anteils- oder Mitgliedschaftsrechte gemäss Artikel 105 des Fusionsgesetzes vom 3. Oktober 2003[^109] auch am schweizerischen Sitz des übertragenden Rechtsträgers erhoben werden.
 
 <sup>2</sup> Der bisherige Betreibungsort und Gerichtsstand in der Schweiz bleibt bestehen, bis die Forderungen der Gläubiger oder Anteilsinhaber sichergestellt oder befriedigt sind.
 
 #### c. Verlegung, <br>Fusion, Spaltung <br>und Vermögensübertragung im <br>Ausland
 
-###### Art. 164b[^109]
+###### Art. 164b[^110]
 
 Die Unterstellung einer ausländischen Gesellschaft unter eine andere ausländische Rechtsordnung und die Fusion, Spaltung und Vermögensübertragung zwischen ausländischen Gesellschaften werden in der Schweiz als gültig anerkannt, wenn sie nach den beteiligten Rechtsordnungen gültig sind.
 
-## VII. Ausländische Entscheidungen<sup>[^110]</sup>
+## VII. Ausländische Entscheidungen<sup>[^111]</sup>
 
 ###### Art. 165
 
@@ -1917,7 +1917,7 @@ Ausländische Entscheidungen über gesellschaftsrechtliche Ansprüche werden in 
 
 ## I. Anerkennung
 
-###### Art. 166[^111]
+###### Art. 166[^112]
 
 <sup>1</sup>
 
@@ -1930,7 +1930,7 @@ Ein ausländisches Konkursdekret wird auf Antrag der ausländischen Konkursverwa
   - 1. im Wohnsitzstaat des Schuldners, oder
   - 2. im Staat des Mittelpunktes der hauptsächlichen Interessen des Schuldners, vorausgesetzt, dieser hatte im Zeitpunkt der Eröffnung des ausländischen Verfahrens seinen Wohnsitz nicht in der Schweiz.
 
-<sup>2</sup> Hat der Schuldner eine Zweigniederlassung in der Schweiz, so ist ein Verfahren nach Artikel 50 Absatz 1 des Bundesgesetzes vom 11. April 1889[^112] über Schuldbetreibung und Konkurs (SchKG) bis zur Veröffentlichung der Anerkennung nach Artikel 169 dieses Gesetzes zulässig.
+<sup>2</sup> Hat der Schuldner eine Zweigniederlassung in der Schweiz, so ist ein Verfahren nach Artikel 50 Absatz 1 des Bundesgesetzes vom 11. April 1889[^113] über Schuldbetreibung und Konkurs (SchKG) bis zur Veröffentlichung der Anerkennung nach Artikel 169 dieses Gesetzes zulässig.
 
 <sup>3</sup> Ist ein Verfahren nach Artikel 50 Absatz 1 SchKG bereits eröffnet und die Frist nach Artikel 250 SchKG nicht abgelaufen, so wird dieses Verfahren nach der Anerkennung des ausländischen Konkursdekrets eingestellt. Bereits angemeldete Forderungen werden nach Massgabe von Artikel 172 in den Kollokationsplan des Hilfskonkursverfahrens aufgenommen. Die aufgelaufenen Verfahrenskosten werden dem Hilfskonkursverfahren zugeschlagen.
 
@@ -1940,9 +1940,9 @@ Ein ausländisches Konkursdekret wird auf Antrag der ausländischen Konkursverwa
 
 ###### Art. 167
 
-<sup>1</sup> Hat der Schuldner in der Schweiz eine im Handelsregister eingetragene Zweigniederlassung, so ist der Antrag auf Anerkennung des ausländischen Konkursdekrets an das zuständige Gericht an ihrem Sitz zu richten. In allen anderen Fällen ist der Antrag an das Gericht am Ort des Vermögens in der Schweiz zu richten. Artikel 29 ist sinngemäss anwendbar.[^113]
+<sup>1</sup> Hat der Schuldner in der Schweiz eine im Handelsregister eingetragene Zweigniederlassung, so ist der Antrag auf Anerkennung des ausländischen Konkursdekrets an das zuständige Gericht an ihrem Sitz zu richten. In allen anderen Fällen ist der Antrag an das Gericht am Ort des Vermögens in der Schweiz zu richten. Artikel 29 ist sinngemäss anwendbar.[^114]
 
-<sup>2</sup> Hat der Schuldner mehrere Zweigniederlassungen oder befindet sich Vermögen an mehreren Orten, so ist das zuerst angerufene Gericht zuständig.[^114]
+<sup>2</sup> Hat der Schuldner mehrere Zweigniederlassungen oder befindet sich Vermögen an mehreren Orten, so ist das zuerst angerufene Gericht zuständig.[^115]
 
 <sup>3</sup> Forderungen des Gemeinschuldners gelten als dort gelegen, wo der Schuldner des Gemeinschuldners seinen Wohnsitz hat.
 
@@ -1950,7 +1950,7 @@ Ein ausländisches Konkursdekret wird auf Antrag der ausländischen Konkursverwa
 
 ###### Art. 168
 
-Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das Gericht auf Begehren des Antragstellers die sichernden Massnahmen nach den Artikeln 162–165 und 170 SchKG[^115] [^116] anordnen.
+Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das Gericht auf Begehren des Antragstellers die sichernden Massnahmen nach den Artikeln 162–165 und 170 SchKG[^116] [^117] anordnen.
 
 ### 3. Veröffentlichung
 
@@ -1958,7 +1958,7 @@ Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das
 
 <sup>1</sup> Die Entscheidung über die Anerkennung des ausländischen Konkursdekrets wird veröffentlicht.
 
-<sup>2</sup> Diese Entscheidung wird dem Betreibungsamt, dem Konkursamt, dem Grundbuchamt und dem Handelsregister am Ort des Vermögens sowie gegebenenfalls dem eidgenössischen Institut für geistiges Eigentum[^117] mitgeteilt. Das Gleiche gilt für den Abschluss und die Einstellung des Hilfskonkursverfahrens, für den Widerruf des Konkurses sowie für den Verzicht auf die Durchführung eines Hilfskonkursverfahrens.[^118]
+<sup>2</sup> Diese Entscheidung wird dem Betreibungsamt, dem Konkursamt, dem Grundbuchamt und dem Handelsregister am Ort des Vermögens sowie gegebenenfalls dem eidgenössischen Institut für geistiges Eigentum[^118] mitgeteilt. Das Gleiche gilt für den Abschluss und die Einstellung des Hilfskonkursverfahrens, für den Widerruf des Konkurses sowie für den Verzicht auf die Durchführung eines Hilfskonkursverfahrens.[^119]
 
 ## III. Rechtsfolgen
 
@@ -1970,15 +1970,15 @@ Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das
 
 <sup>2</sup> Die Fristen nach schweizerischem Recht beginnen mit der Veröffentlichung der Entscheidung über die Anerkennung.
 
-<sup>3</sup> Der Konkurs wird im summarischen Verfahren durchgeführt, sofern nicht die ausländische Konkursverwaltung oder ein Gläubiger nach Artikel 172 Absatz 1 vor der Verteilung des Erlöses beim Konkursamt das ordentliche Verfahren verlangt und für die voraussichtlich ungedeckten Kosten hinreichende Sicherheit leistet.[^119]
+<sup>3</sup> Der Konkurs wird im summarischen Verfahren durchgeführt, sofern nicht die ausländische Konkursverwaltung oder ein Gläubiger nach Artikel 172 Absatz 1 vor der Verteilung des Erlöses beim Konkursamt das ordentliche Verfahren verlangt und für die voraussichtlich ungedeckten Kosten hinreichende Sicherheit leistet.[^120]
 
 ### 2. Anfechtungsklage
 
 ###### Art. 171
 
-<sup>1</sup> Die Anfechtungsklage untersteht den Artikeln 285–292 SchKG[^120]. Sie kann auch durch die ausländische Konkursverwaltung oder durch einen dazu berechtigten Konkursgläubiger erhoben werden.
+<sup>1</sup> Die Anfechtungsklage untersteht den Artikeln 285–292 SchKG[^121]. Sie kann auch durch die ausländische Konkursverwaltung oder durch einen dazu berechtigten Konkursgläubiger erhoben werden.
 
-<sup>2</sup> Massgebend für die Berechnung der Fristen nach den Artikeln 285–288*a* und 292 SchKG ist der Zeitpunkt der ausländischen Konkurseröffnung.[^121]
+<sup>2</sup> Massgebend für die Berechnung der Fristen nach den Artikeln 285–288*a* und 292 SchKG ist der Zeitpunkt der ausländischen Konkurseröffnung.[^122]
 
 ### 3. Kollokationsplan
 
@@ -1988,11 +1988,11 @@ Sobald die Anerkennung des ausländischen Konkursdekrets beantragt ist, kann das
 
 In den Kollokationsplan werden nur aufgenommen:
 
-- a. die pfandgesicherten Forderungen nach Artikel 219 SchKG[^122];
+- a. die pfandgesicherten Forderungen nach Artikel 219 SchKG[^123];
 - b. die nicht pfandgesicherten, aber privilegierten Forderungen von Gläubigern mit Wohnsitz in der Schweiz; und
-- c. die Forderungen aus Verbindlichkeiten, die auf Rechnung einer im Handelsregister eingetragenen Zweigniederlassung des Schuldners eingegangen worden sind.[^123]
+- c. die Forderungen aus Verbindlichkeiten, die auf Rechnung einer im Handelsregister eingetragenen Zweigniederlassung des Schuldners eingegangen worden sind.[^124]
 
-<sup>2</sup> Zur Kollokationsklage nach Artikel 250 SchKG sind nur Gläubiger nach Absatz 1 sowie die ausländische Konkursverwaltung berechtigt.[^124]
+<sup>2</sup> Zur Kollokationsklage nach Artikel 250 SchKG sind nur Gläubiger nach Absatz 1 sowie die ausländische Konkursverwaltung berechtigt.[^125]
 
 <sup>3</sup> Ist ein Gläubiger in einem ausländischen Verfahren, das mit dem Konkurs in Zusammenhang steht, teilweise befriedigt worden, so ist dieser Teil nach Abzug der ihm entstandenen Kosten im schweizerischen Verfahren auf die Konkursdividende anzurechnen.
 
@@ -2012,13 +2012,13 @@ In den Kollokationsplan werden nur aufgenommen:
 
 ###### Art. 174
 
-<sup>1</sup> Wird der ausländische Kollokationsplan nicht anerkannt, so ist ein Überschuss an die Gläubiger der dritten Klasse mit Wohnsitz in der Schweiz gemäss Artikel 219 Absatz 4 SchKG[^125] zu verteilen.[^126]
+<sup>1</sup> Wird der ausländische Kollokationsplan nicht anerkannt, so ist ein Überschuss an die Gläubiger der dritten Klasse mit Wohnsitz in der Schweiz gemäss Artikel 219 Absatz 4 SchKG[^126] zu verteilen.[^127]
 
 <sup>2</sup> Das Gleiche gilt, wenn der Kollokationsplan nicht innert der vom Richter angesetzten Frist zur Anerkennung vorgelegt wird.
 
 ### 5. Verzicht auf Durchführung eines Hilfskonkursverfahrens
 
-###### Art. 174a[^127]
+###### Art. 174a[^128]
 
 <sup>1</sup> Auf Antrag der ausländischen Konkursverwaltung kann auf die Durchführung eines Hilfskonkursverfahrens verzichtet werden, wenn keine Forderungen nach Artikel 172 Absatz 1 angemeldet wurden.
 
@@ -2030,13 +2030,13 @@ In den Kollokationsplan werden nur aufgenommen:
 
 ## III<sup>bis</sup>. Koordination
 
-###### Art. 174b[^128]
+###### Art. 174b[^129]
 
 Bei Verfahren, die in einem sachlichen Zusammenhang stehen, können die beteiligten Behörden und Organe ihre Handlungen untereinander sowie mit ausländischen Behörden und Organen koordinieren.
 
 ## III<sup>ter</sup>. Anerkennung ausländischer Entscheidungen über Anfechtungsansprüche und ähnlicher Entscheidungen
 
-###### Art. 174c[^129]
+###### Art. 174c[^130]
 
 Ausländische Entscheidungen über Anfechtungsansprüche und andere gläubigerschädigende Handlungen, die in einem engen Zusammenhang mit einem in der Schweiz anerkannten Konkursdekret stehen, werden nach den Artikeln 25–27 anerkannt, wenn sie im Ursprungsstaat des Konkursdekrets ergangen sind oder in diesem Staat anerkannt werden und der Beklagte seinen Wohnsitz nicht in der Schweiz hatte.
 
@@ -2044,7 +2044,7 @@ Ausländische Entscheidungen über Anfechtungsansprüche und andere gläubigersc
 
 ###### Art. 175
 
-Eine von der zuständigen ausländischen Behörde ausgesprochene Genehmigung eines Nachlassvertrages oder eines ähnlichen Verfahrens wird in der Schweiz anerkannt. Die Artikel 166–170 und 174*a*–174*c* gelten sinngemäss.[^130] Die Gläubiger mit Wohnsitz in der Schweiz werden angehört.
+Eine von der zuständigen ausländischen Behörde ausgesprochene Genehmigung eines Nachlassvertrages oder eines ähnlichen Verfahrens wird in der Schweiz anerkannt. Die Artikel 166–170 und 174*a*–174*c* gelten sinngemäss.[^131] Die Gläubiger mit Wohnsitz in der Schweiz werden angehört.
 
 # 12. Kapitel: Internationale Schiedsgerichtsbarkeit
 
@@ -2052,11 +2052,11 @@ Eine von der zuständigen ausländischen Behörde ausgesprochene Genehmigung ein
 
 ###### Art. 176
 
-<sup>1</sup> Die Bestimmungen dieses Kapitels gelten für Schiedsgerichte mit Sitz in der Schweiz, sofern wenigstens eine Partei der Schiedsvereinbarung beim Abschluss ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder ihren Sitz nicht in der Schweiz hatte.[^131]
+<sup>1</sup> Die Bestimmungen dieses Kapitels gelten für Schiedsgerichte mit Sitz in der Schweiz, sofern wenigstens eine Partei der Schiedsvereinbarung beim Abschluss ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder ihren Sitz nicht in der Schweiz hatte.[^132]
 
-<sup>2</sup> Die Parteien können die Geltung dieses Kapitels durch eine Erklärung in der Schiedsvereinbarung oder in einer späteren Übereinkunft ausschliessen und die Anwendung des dritten Teils der ZPO[^132] vereinbaren. Die Erklärung bedarf der Form gemäss Artikel 178 Absatz 1.[^133]
+<sup>2</sup> Die Parteien können die Geltung dieses Kapitels durch eine Erklärung in der Schiedsvereinbarung oder in einer späteren Übereinkunft ausschliessen und die Anwendung des dritten Teils der ZPO[^133] vereinbaren. Die Erklärung bedarf der Form gemäss Artikel 178 Absatz 1.[^134]
 
-<sup>3</sup> Der Sitz des Schiedsgerichts wird von den Parteien oder der von ihnen benannten Schiedsgerichtsinstitution, andernfalls vom Schiedsgericht[^134] bezeichnet.
+<sup>3</sup> Der Sitz des Schiedsgerichts wird von den Parteien oder der von ihnen benannten Schiedsgerichtsinstitution, andernfalls vom Schiedsgericht[^135] bezeichnet.
 
 ## II. Schiedsfähigkeit
 
@@ -2066,23 +2066,23 @@ Eine von der zuständigen ausländischen Behörde ausgesprochene Genehmigung ein
 
 <sup>2</sup> Ist eine Partei ein Staat, ein staatlich beherrschtes Unternehmen oder eine staatlich kontrollierte Organisation, so kann sie nicht unter Berufung auf ihr eigenes Recht ihre Parteifähigkeit im Schiedsverfahren oder die Schiedsfähigkeit einer Streitsache in Frage stellen, die Gegenstand der Schiedsvereinbarung ist.
 
-## III. Schiedsvereinbarung und Schiedsklausel[^135]
+## III. Schiedsvereinbarung und Schiedsklausel[^136]
 
 ###### Art. 178
 
-<sup>1</sup> Die Schiedsvereinbarung hat schriftlich oder in einer anderen Form zu erfolgen, die den Nachweis durch Text ermöglicht.[^136]
+<sup>1</sup> Die Schiedsvereinbarung hat schriftlich oder in einer anderen Form zu erfolgen, die den Nachweis durch Text ermöglicht.[^137]
 
 <sup>2</sup> Die Schiedsvereinbarung ist im Übrigen gültig, wenn sie dem von den Parteien gewählten, dem auf die Streitsache, insbesondere dem auf den Hauptvertrag anwendbaren oder dem schweizerischen Recht entspricht.
 
 <sup>3</sup> Gegen eine Schiedsvereinbarung kann nicht eingewendet werden, der Hauptvertrag sei ungültig oder die Schiedsvereinbarung beziehe sich auf einen noch nicht entstandenen Streit.
 
-<sup>4</sup> Für eine Schiedsklausel, die in einem einseitigen Rechtsgeschäft oder in Statuten vorgesehen ist, gelten die Bestimmungen dieses Kapitels sinngemäss.[^137]
+<sup>4</sup> Für eine Schiedsklausel, die in einem einseitigen Rechtsgeschäft oder in Statuten vorgesehen ist, gelten die Bestimmungen dieses Kapitels sinngemäss.[^138]
 
 ## IV. Mitglieder des Schiedsgerichts
 
 ### 1. Ernennung und Ersetzung
 
-###### Art. 179[^138]
+###### Art. 179[^139]
 
 <sup>1</sup> Die Mitglieder des Schiedsgerichts werden gemäss Vereinbarung der Parteien ernannt oder ersetzt. Haben die Parteien nichts anderes vereinbart, besteht das Schiedsgericht aus drei Mitgliedern, wobei die Parteien je ein Mitglied ernennen; die Mitglieder wählen einstimmig eine Präsidentin oder einen Präsidenten.
 
@@ -2098,25 +2098,25 @@ Eine von der zuständigen ausländischen Behörde ausgesprochene Genehmigung ein
 
 ### 2. Ablehnung
 
-#### a. Gründe[^139]
+#### a. Gründe[^140]
 
 ###### Art. 180
 
 <sup>1</sup>
 
-Ein Mitglied des Schiedsgerichts kann abgelehnt werden:[^140]
+Ein Mitglied des Schiedsgerichts kann abgelehnt werden:[^141]
 
 - a. wenn es nicht den von den Parteien vereinbarten Anforderungen entspricht;
 - b. wenn ein in der von den Parteien vereinbarten Verfahrensordnung enthaltener Ablehnungsgrund vorliegt, oder
-- c.[^141] wenn Umstände vorliegen, die Anlass zu berechtigten Zweifeln an seiner Unabhängigkeit oder seiner Unparteilichkeit geben.
+- c.[^142] wenn Umstände vorliegen, die Anlass zu berechtigten Zweifeln an seiner Unabhängigkeit oder seiner Unparteilichkeit geben.
 
-<sup>2</sup> Eine Partei kann ein Mitglied des Schiedsgerichts, das sie ernannt hat oder an dessen Ernennung sie mitgewirkt hat, nur aus Gründen ablehnen, von denen sie trotz gehöriger Aufmerksamkeit erst nach dessen Ernennung Kenntnis erhalten hat.[^142]
+<sup>2</sup> Eine Partei kann ein Mitglied des Schiedsgerichts, das sie ernannt hat oder an dessen Ernennung sie mitgewirkt hat, nur aus Gründen ablehnen, von denen sie trotz gehöriger Aufmerksamkeit erst nach dessen Ernennung Kenntnis erhalten hat.[^143]
 
-<sup>3</sup> …[^143]
+<sup>3</sup> …[^144]
 
 #### b. Verfahren
 
-###### Art. 180a[^144]
+###### Art. 180a[^145]
 
 <sup>1</sup> Haben die Parteien nichts anderes vereinbart und ist das Schiedsverfahren noch nicht abgeschlossen, so ist das Ablehnungsgesuch schriftlich und begründet innert 30 Tagen seit die gesuchstellende Partei Kenntnis vom Ablehnungsgrund hat oder bei gehöriger Aufmerksamkeit haben konnte an das abgelehnte Mitglied des Schiedsgerichts zu richten und den übrigen Mitgliedern des Schiedsgerichts mitzuteilen.
 
@@ -2126,7 +2126,7 @@ Ein Mitglied des Schiedsgerichts kann abgelehnt werden:[^140]
 
 ### 3. Abberufung
 
-###### Art. 180b[^145]
+###### Art. 180b[^146]
 
 <sup>1</sup> Jedes Mitglied des Schiedsgerichts kann durch Vereinbarung der Parteien abberufen werden.
 
@@ -2134,7 +2134,7 @@ Ein Mitglied des Schiedsgerichts kann abgelehnt werden:[^140]
 
 ## V. Rechtshängigkeit
 
-###### Art. 181[^146]
+###### Art. 181[^147]
 
 Das Schiedsverfahren ist hängig, sobald eine Partei mit einem Rechtsbegehren das in der Schiedsvereinbarung bezeichnete Mitglied oder die darin bezeichneten Mitglieder des Schiedsgerichts anruft oder, wenn die Vereinbarung kein Mitglied des Schiedsgerichts bezeichnet, sobald eine Partei das Verfahren zur Bestellung des Schiedsgerichts einleitet.
 
@@ -2144,13 +2144,13 @@ Das Schiedsverfahren ist hängig, sobald eine Partei mit einem Rechtsbegehren da
 
 ###### Art. 182
 
-<sup>1</sup> Die Parteien können das schiedsgerichtliche Verfahren selber oder durch Verweis auf eine schiedsgerichtliche Verfahrensordnung regeln; sie können es auch einem Verfahrensrecht ihrer Wahl unterstellen.[^147]
+<sup>1</sup> Die Parteien können das schiedsgerichtliche Verfahren selber oder durch Verweis auf eine schiedsgerichtliche Verfahrensordnung regeln; sie können es auch einem Verfahrensrecht ihrer Wahl unterstellen.[^148]
 
 <sup>2</sup> Haben die Parteien das Verfahren nicht selber geregelt, so wird dieses, soweit nötig, vom Schiedsgericht festgelegt, sei es direkt, sei es durch Bezugnahme auf ein Gesetz oder eine schiedsgerichtliche Verfahrensordnung.
 
 <sup>3</sup> Unabhängig vom gewählten Verfahren muss das Schiedsgericht in allen Fällen die Gleichbehandlung der Parteien sowie ihren Anspruch auf rechtliches Gehör in einem kontradiktorischen Verfahren gewährleisten.
 
-<sup>4</sup> Eine Partei, die das Schiedsverfahren fortsetzt, ohne einen erkannten oder bei gehöriger Aufmerksamkeit erkennbaren Verstoss gegen die Verfahrensregeln unverzüglich zu rügen, kann diesen später nicht mehr geltend machen.[^148]
+<sup>4</sup> Eine Partei, die das Schiedsverfahren fortsetzt, ohne einen erkannten oder bei gehöriger Aufmerksamkeit erkennbaren Verstoss gegen die Verfahrensregeln unverzüglich zu rügen, kann diesen später nicht mehr geltend machen.[^149]
 
 ### 2. Vorsorgliche <br>und sichernde Massnahmen
 
@@ -2158,9 +2158,9 @@ Das Schiedsverfahren ist hängig, sobald eine Partei mit einem Rechtsbegehren da
 
 <sup>1</sup> Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht auf Antrag einer Partei vorsorgliche oder sichernde Massnahmen anordnen.
 
-<sup>2</sup> Unterzieht sich die betroffene Partei nicht freiwillig der angeordneten Massnahme, so kann das Schiedsgericht oder eine Partei das staatliche Gericht um Mitwirkung ersuchen; dieses wendet sein eigenes Recht an.[^149]
+<sup>2</sup> Unterzieht sich die betroffene Partei nicht freiwillig der angeordneten Massnahme, so kann das Schiedsgericht oder eine Partei das staatliche Gericht um Mitwirkung ersuchen; dieses wendet sein eigenes Recht an.[^150]
 
-<sup>3</sup> Das Schiedsgericht oder das staatliche Gericht[^150] können die Anordnung vorsorglicher oder sichernder Massnahmen von der Leistung angemessener Sicherheiten abhängig machen.
+<sup>3</sup> Das Schiedsgericht oder das staatliche Gericht[^151] können die Anordnung vorsorglicher oder sichernder Massnahmen von der Leistung angemessener Sicherheiten abhängig machen.
 
 ### 3. Beweisaufnahme
 
@@ -2168,9 +2168,9 @@ Das Schiedsverfahren ist hängig, sobald eine Partei mit einem Rechtsbegehren da
 
 <sup>1</sup> Das Schiedsgericht nimmt die Beweise selber ab.
 
-<sup>2</sup> Ist für die Durchführung des Beweisverfahrens staatliche Rechtshilfe erforderlich, so kann das Schiedsgericht oder eine Partei mit Zustimmung des Schiedsgerichts das staatliche Gericht am Sitz des Schiedsgerichts um Mitwirkung ersuchen.[^151]
+<sup>2</sup> Ist für die Durchführung des Beweisverfahrens staatliche Rechtshilfe erforderlich, so kann das Schiedsgericht oder eine Partei mit Zustimmung des Schiedsgerichts das staatliche Gericht am Sitz des Schiedsgerichts um Mitwirkung ersuchen.[^152]
 
-<sup>3</sup> Das staatliche Gericht wendet sein eigenes Recht an. Auf Antrag kann es andere Verfahrensformen anwenden oder berücksichtigen.[^152]
+<sup>3</sup> Das staatliche Gericht wendet sein eigenes Recht an. Auf Antrag kann es andere Verfahrensformen anwenden oder berücksichtigen.[^153]
 
 ### 4. Weitere <br>Mitwirkung <br>des staatlichen Richters
 
@@ -2180,7 +2180,7 @@ Ist eine weitere Mitwirkung des staatlichen Gerichts erforderlich, so ist der Ri
 
 ### 5. Mitwirkung des staatlichen Gerichts bei ausländischen Schiedsverfahren
 
-###### Art. 185a[^153]
+###### Art. 185a[^154]
 
 <sup>1</sup> Ein Schiedsgericht mit Sitz im Ausland oder eine Partei eines ausländischen Schiedsverfahrens kann das staatliche Gericht am Ort, an dem eine vorsorgliche oder sichernde Massnahme vollstreckt werden soll, um Mitwirkung ersuchen. Artikel 183 Absätze 2 und 3 gilt sinngemäss.
 
@@ -2192,7 +2192,7 @@ Ist eine weitere Mitwirkung des staatlichen Gerichts erforderlich, so ist der Ri
 
 <sup>1</sup> Das Schiedsgericht entscheidet selbst über seine Zuständigkeit.
 
-<sup>1bis</sup> Es entscheidet über seine Zuständigkeit ungeachtet einer bereits vor einem staatlichen Gericht oder einem anderen Schiedsgericht hängigen Klage über denselben Gegenstand zwischen denselben Parteien, es sei denn, dass beachtenswerte Gründe ein Aussetzen des Verfahrens erfordern.[^154]
+<sup>1bis</sup> Es entscheidet über seine Zuständigkeit ungeachtet einer bereits vor einem staatlichen Gericht oder einem anderen Schiedsgericht hängigen Klage über denselben Gegenstand zwischen denselben Parteien, es sei denn, dass beachtenswerte Gründe ein Aussetzen des Verfahrens erfordern.[^155]
 
 <sup>2</sup> Die Einrede der Unzuständigkeit ist vor der Einlassung auf die Hauptsache zu erheben.
 
@@ -2200,11 +2200,11 @@ Ist eine weitere Mitwirkung des staatlichen Gerichts erforderlich, so ist der Ri
 
 ## VIII. Schiedsentscheid
 
-### 1. Anwendbares Recht[^155]
+### 1. Anwendbares Recht[^156]
 
 ###### Art. 187
 
-<sup>1</sup> Das Schiedsgericht entscheidet die Streitsache nach den von den Parteien gewählten Rechtsregeln oder, bei Fehlen einer Rechtswahl, nach den Rechtsregeln, mit denen die Streitsache am engsten zusammenhängt.[^156]
+<sup>1</sup> Das Schiedsgericht entscheidet die Streitsache nach den von den Parteien gewählten Rechtsregeln oder, bei Fehlen einer Rechtswahl, nach den Rechtsregeln, mit denen die Streitsache am engsten zusammenhängt.[^157]
 
 <sup>2</sup> Die Parteien können das Schiedsgericht ermächtigen, nach Billigkeit zu entscheiden.
 
@@ -2214,17 +2214,17 @@ Ist eine weitere Mitwirkung des staatlichen Gerichts erforderlich, so ist der Ri
 
 Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht Teilentscheide treffen.
 
-### 3. Verfahren und Form[^157]
+### 3. Verfahren und Form[^158]
 
 ###### Art. 189
 
 <sup>1</sup> Der Entscheid ergeht nach dem Verfahren und in der Form, welche die Parteien vereinbart haben.
 
-<sup>2</sup> Fehlt eine solche Vereinbarung, so wird er mit Stimmenmehrheit gefällt oder, falls sich keine Stimmenmehrheit ergibt, durch die Präsidentin oder den Präsidenten[^158] des Schiedsgerichts. Der Entscheid ist schriftlich abzufassen, zu begründen, zu datieren und zu unterzeichnen. Es genügt die Unterschrift der Präsidentin oder des Präsidenten.
+<sup>2</sup> Fehlt eine solche Vereinbarung, so wird er mit Stimmenmehrheit gefällt oder, falls sich keine Stimmenmehrheit ergibt, durch die Präsidentin oder den Präsidenten[^159] des Schiedsgerichts. Der Entscheid ist schriftlich abzufassen, zu begründen, zu datieren und zu unterzeichnen. Es genügt die Unterschrift der Präsidentin oder des Präsidenten.
 
 ### 4. Berichtigung, Erläuterung und Ergänzung
 
-###### Art. 189a[^159]
+###### Art. 189a[^160]
 
 <sup>1</sup> Haben die Parteien nichts anderes vereinbart, kann jede Partei beim Schiedsgericht innert 30 Tagen seit Eröffnung des Entscheids beantragen, dass dieses Redaktions- und Rechnungsfehler im Entscheid berichtigt, bestimmte Teile des Entscheids erläutert oder einen ergänzenden Schiedsentscheid über Ansprüche fällt, die im Schiedsverfahren zwar geltend gemacht wurden, im Entscheid aber nicht behandelt worden sind. Innert gleicher Frist kann das Schiedsgericht von sich aus eine Berichtigung, Erläuterung oder Ergänzung vornehmen.
 
@@ -2232,7 +2232,7 @@ Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht Teilent
 
 ## IX. Endgültigkeit, Anfechtung, Revision
 
-### 1. Anfechtung[^160]
+### 1. Anfechtung[^161]
 
 ###### Art. 190
 
@@ -2242,7 +2242,7 @@ Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht Teilent
 
 Der Entscheid kann nur angefochten werden:
 
-- a. wenn die Einzelschiedsrichterin oder der Einzelschiedsrichter[^161] vorschriftswidrig ernannt oder das Schiedsgericht vorschriftswidrig zusammengesetzt wurde;
+- a. wenn die Einzelschiedsrichterin oder der Einzelschiedsrichter[^162] vorschriftswidrig ernannt oder das Schiedsgericht vorschriftswidrig zusammengesetzt wurde;
 - b. wenn sich das Schiedsgericht zu Unrecht für zuständig oder unzuständig erklärt hat;
 - c. wenn das Schiedsgericht über Streitpunkte entschieden hat, die ihm nicht unterbreitet wurden oder wenn es Rechtsbegehren unbeurteilt gelassen hat;
 - d. wenn der Grundsatz der Gleichbehandlung der Parteien oder der Grundsatz des rechtlichen Gehörs verletzt wurde;
@@ -2250,11 +2250,11 @@ Der Entscheid kann nur angefochten werden:
 
 <sup>3</sup> Vorentscheide können nur aus den in Absatz 2, Buchstaben a und b genannten Gründen angefochten werden; die Beschwerdefrist beginnt mit der Zustellung des Vorentscheides.
 
-<sup>4</sup> Die Beschwerdefrist beträgt 30 Tage ab Eröffnung des Entscheids.[^162]
+<sup>4</sup> Die Beschwerdefrist beträgt 30 Tage ab Eröffnung des Entscheids.[^163]
 
 ### 2. Revision
 
-###### Art. 190a[^163]
+###### Art. 190a[^164]
 
 <sup>1</sup>
 
@@ -2268,25 +2268,25 @@ Eine Partei kann die Revision eines Entscheids verlangen, wenn:
 
 ### 3. Einzige Rechtsmittelinstanz
 
-###### Art. 191[^164]
+###### Art. 191[^165]
 
-Einzige Rechtsmittelinstanz ist das schweizerische Bundesgericht. Die Verfahren richten sich nach den Artikeln 77 und 119*a* des Bundesgerichtsgesetzes vom 17. Juni 2005[^165].
+Einzige Rechtsmittelinstanz ist das schweizerische Bundesgericht. Die Verfahren richten sich nach den Artikeln 77 und 119*a* des Bundesgerichtsgesetzes vom 17. Juni 2005[^166].
 
 ## X. Verzicht auf Rechtsmittel
 
 ###### Art. 192
 
-<sup>1</sup> Hat keine der Parteien ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder ihren Sitz in der Schweiz, so können sie durch eine Erklärung in der Schiedsvereinbarung oder in einer späteren Übereinkunft Rechtsmittel gegen Schiedsentscheide vollständig oder teilweise ausschliessen; auf eine Revision gemäss Artikel 190*a* Absatz 1 Buchstabe b kann nicht verzichtet werden. Die Übereinkunft bedarf der Form gemäss Artikel 178 Absatz 1.[^166]
+<sup>1</sup> Hat keine der Parteien ihren Wohnsitz, ihren gewöhnlichen Aufenthalt oder ihren Sitz in der Schweiz, so können sie durch eine Erklärung in der Schiedsvereinbarung oder in einer späteren Übereinkunft Rechtsmittel gegen Schiedsentscheide vollständig oder teilweise ausschliessen; auf eine Revision gemäss Artikel 190*a* Absatz 1 Buchstabe b kann nicht verzichtet werden. Die Übereinkunft bedarf der Form gemäss Artikel 178 Absatz 1.[^167]
 
-<sup>2</sup> Haben die Parteien eine Anfechtung der Entscheide vollständig ausgeschlossen und sollen die Entscheide in der Schweiz vollstreckt werden, so gilt das New Yorker Übereinkommen vom 10. Juni 1958[^167] über die Anerkennung und Vollstreckung ausländischer Schiedssprüche sinngemäss.
+<sup>2</sup> Haben die Parteien eine Anfechtung der Entscheide vollständig ausgeschlossen und sollen die Entscheide in der Schweiz vollstreckt werden, so gilt das New Yorker Übereinkommen vom 10. Juni 1958[^168] über die Anerkennung und Vollstreckung ausländischer Schiedssprüche sinngemäss.
 
-## XI. Hinterlegung und Vollstreckbarkeitsbescheinigung[^168]
+## XI. Hinterlegung und Vollstreckbarkeitsbescheinigung[^169]
 
 ###### Art. 193
 
-<sup>1</sup> Jede Partei kann auf ihre Kosten beim staatlichen Gericht am Sitz des Schiedsgerichts eine Ausfertigung des Entscheides hinterlegen.[^169]
+<sup>1</sup> Jede Partei kann auf ihre Kosten beim staatlichen Gericht am Sitz des Schiedsgerichts eine Ausfertigung des Entscheides hinterlegen.[^170]
 
-<sup>2</sup> Auf Antrag einer Partei stellt das staatliche Gericht am Sitz des Schiedsgerichts eine Vollstreckbarkeitsbescheinigung aus.[^170]
+<sup>2</sup> Auf Antrag einer Partei stellt das staatliche Gericht am Sitz des Schiedsgerichts eine Vollstreckbarkeitsbescheinigung aus.[^171]
 
 <sup>3</sup> Auf Antrag einer Partei bescheinigt das Schiedsgericht, dass der Schiedsspruch nach den Bestimmungen dieses Gesetzes ergangen ist; eine solche Bescheinigung ist der gerichtlichen Hinterlegung gleichwertig.
 
@@ -2294,7 +2294,7 @@ Einzige Rechtsmittelinstanz ist das schweizerische Bundesgericht. Die Verfahren 
 
 ###### Art. 194
 
-Für die Anerkennung und Vollstreckung ausländischer Schiedssprüche gilt das New Yorker Übereinkommen vom 10. Juni 1958[^171] über die Anerkennung und Vollstreckung ausländischer Schiedssprüche.
+Für die Anerkennung und Vollstreckung ausländischer Schiedssprüche gilt das New Yorker Übereinkommen vom 10. Juni 1958[^172] über die Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 
 # 13. Kapitel: Schlussbestimmungen
 
@@ -2344,7 +2344,7 @@ Für Begehren auf Anerkennung oder Vollstreckung ausländischer Entscheide, die 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 1989[^172]
+Datum des Inkrafttretens: 1. Januar 1989[^173]
 
 Anhang
 
@@ -2354,17 +2354,17 @@ Anhang
 
 Es werden aufgehoben:
 
-- a. das Bundesgesetz vom 25. Juni 1891[^173] betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter;
-- b. Artikel 418*b* Absatz 2 des Obligationenrechts[^174];
+- a. das Bundesgesetz vom 25. Juni 1891[^174] betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter;
+- b. Artikel 418*b* Absatz 2 des Obligationenrechts[^175];
 - c. Artikel 14 der Schluss- und Übergangsbestimmungen zum Obligationenrecht;
-- d. Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^175];
-- e. Artikel 30 des Bundesgesetzes vom 26. September 1890[^176] betreffend den Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
-- f. Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 1900[^177] betreffend die gewerblichen Muster und Modelle;
-- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975[^178] über den Schutz von Pflanzenzüchtungen.
+- d. Artikel 85 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^176];
+- e. Artikel 30 des Bundesgesetzes vom 26. September 1890[^177] betreffend den Schutz der Fabrik- und Handelsmarken, der Auszeichnungen;
+- f. Artikel 14 Absatz 3 des Bundesgesetzes vom 30. März 1900[^178] betreffend die gewerblichen Muster und Modelle;
+- g. Artikel 41 Absatz 2 des Bundesgesetzes vom 20. März 1975[^179] über den Schutz von Pflanzenzüchtungen.
 
 ## II. Änderung des geltenden Bundesrechts
 
-…[^179]
+…[^180]
 
 [^1]: Dieser Zuständigkeitsumschreibung entspricht Art. 54 Abs. 1 der neuen Bundesverfassung vom 18. April 1999 (SR 101).
 [^2]: [BS 1 3]. Dieser Bestimmung entspricht Art. 122 der neuen Bundesverfassung vom 18. April 1999 (SR 101).
@@ -2387,7 +2387,7 @@ Es werden aufgehoben:
 [^19]: SR 210
 [^20]: Fassung gemäss Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551).
 [^21]: SR 0.142.40
-[^22]: [AS 1980 1718; 1986 2062; 1987 1674; 1990 938, 1587 Art. 3 Abs. 1; 1994 1634 Ziff. I 8.1, 2876, 1995 146 Ziff. II 1, 4356; 1997 2372, 2394; 1998 1582. AS 1999 2262 Art. 120 Bst. a]. Heute: BG vom 26. Juni 1998 (SR 142.31).
+[^22]: [AS 1980 1718; 1986 2062; 1987 1674; 1990 938, 1587 Art. 3 Abs. 1; 1994 1634 Ziff. I 8.1, 2876; 1995 146 Ziff. II 1, 4356; 1997 2372, 2394; 1998 1582. AS 1999 2262 Art. 120 Bst. a]. Heute: BG vom 26. Juni 1998 (SR 142.31).
 [^23]: Eingefügt durch Ziff. II des BG vom 18. Dez. 2020 (Änderung des Geschlechts im Personenstandsregister), in Kraft seit 1. Jan. 2022 (AS 2021 668; BBl 2020 799).
 [^24]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
 [^25]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
@@ -2444,104 +2444,105 @@ Es werden aufgehoben:
 [^76]: Aufgehoben durch Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), mit Wirkung seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
 [^77]: Fassung gemäss Anhang Ziff. II 3 des Kernenergiehaftpflichtgesetzes vom 13. Juni 2008, in Kraft seit 1. Jan. 2022, veröffentlicht am 27. Jan. 2022 (AS 2022 43; BBl 2007 5397).
 [^78]: SR 0.732.44
-[^79]: Eingefügt durch Anhang Ziff. II 3 des Kernenergiehaftpflichtgesetzes vom 13. Juni 2008, in Kraft seit 1. Jan. 2022, veröffentlicht am 27. Jan. 2022 (AS 2022 43; BBl 2007 5397).
-[^80]: SR 0.741.31
-[^81]: Eingefügt durch Anhang Ziff. II 3 des Kernenergiehaftpflichtgesetzes vom 13. Juni 2008, in Kraft seit 1. Jan. 2022, veröffentlicht am 27. Jan. 2022 (AS 2022 43; BBl 2007 5397).
-[^82]: SR 0.732.44
-[^83]: Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 1992 über den Datenschutz, in Kraft seit 1. Juli 1993 (AS 1993 1945; BBl 1988 II 413).
-[^84]: Eingefügt durch Ziff. I 3 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
-[^85]: Fassung gemäss Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^86]: Fassung gemäss Anhang Ziff. II 3 des Kernenergiehaftpflichtgesetzes vom 13. Juni 2008, in Kraft seit 1. Jan. 2022, veröffentlicht am 27. Jan. 2022 (AS 2022 43; BBl 2007 5397).
-[^87]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551).
-[^88]: SR 0.221.371
+[^79]: Fassung gemäss Anhang 2 Ziff. 1 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^80]: Eingefügt durch Anhang Ziff. II 3 des Kernenergiehaftpflichtgesetzes vom 13. Juni 2008 (AS 2022 43; BBl 2007 5397). Fassung gemäss Anhang 2 Ziff. 1 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^81]: SR 0.741.31
+[^82]: Eingefügt durch Anhang Ziff. II 3 des Kernenergiehaftpflichtgesetzes vom 13. Juni 2008, in Kraft seit 1. Jan. 2022, veröffentlicht am 27. Jan. 2022 (AS 2022 43; BBl 2007 5397).
+[^83]: SR 0.732.44
+[^84]: Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 1992 über den Datenschutz, in Kraft seit 1. Juli 1993 (AS 1993 1945; BBl 1988 II 413).
+[^85]: Eingefügt durch Ziff. I 3 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).
+[^86]: Fassung gemäss Art. 3 Ziff. 3 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^87]: Fassung gemäss Anhang Ziff. II 3 des Kernenergiehaftpflichtgesetzes vom 13. Juni 2008, in Kraft seit 1. Jan. 2022, veröffentlicht am 27. Jan. 2022 (AS 2022 43; BBl 2007 5397).
+[^88]: Eingefügt durch Art. 2 des BB vom 20. Dez. 2006 über die Genehmigung und Umsetzung des Haager Übereink. über das auf Trusts anzuwendende Recht und über ihre Anerkennung, in Kraft seit 1. Juli 2007 (AS 2007 2849; BBl 2006 551).
 [^89]: SR 0.221.371
-[^90]: Eingefügt durch Anhang 1 Ziff. II 18 der Zivilprozessordnung vom 19. Dez. 2008 (AS 2010 1739; BBl 2006 7221). Aufgehoben durch Ziff. II 2 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 1103; BBl 2011 6873).
-[^91]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+[^90]: SR 0.221.371
+[^91]: Eingefügt durch Anhang 1 Ziff. II 18 der Zivilprozessordnung vom 19. Dez. 2008 (AS 2010 1739; BBl 2006 7221). Aufgehoben durch Ziff. II 2 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 1103; BBl 2011 6873).
 [^92]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
-[^93]: SR 221.302
-[^94]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^95]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
-[^96]: SR 221.301
-[^97]: [AS 1983 931, 1992 288 Anhang Ziff. 24, 1995 1018 1794, 1996 3371 Anhang 2 Ziff. 1, 2001 1439, 2006 2197 Anhang Ziff. 48, 2010 1881 Anhang 1 Ziff. II 18, 2012 3655 Ziff. I 15. AS 2017 3097 Anhang 2 Ziff. I]. Siehe heute: das Landesversorgungsgesetz vom 17. Juni 2016 (SR 531).
-[^98]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+[^93]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+[^94]: SR 221.302
+[^95]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^96]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+[^97]: SR 221.301
+[^98]: [AS 1983 931, 1992 288 Anhang Ziff. 24, 1995 1018 1794, 1996 3371 Anhang 2 Ziff. 1, 2001 1439, 2006 2197 Anhang Ziff. 48, 2010 1881 Anhang 1 Ziff. II 18, 2012 3655 Ziff. I 15. AS 2017 3097 Anhang 2 Ziff. I]. Siehe heute: das Landesversorgungsgesetz vom 17. Juni 2016 (SR 531).
 [^99]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
-[^100]: SR 221.301
-[^101]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+[^100]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+[^101]: SR 221.301
 [^102]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
-[^103]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
-[^104]: SR 221.301
-[^105]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^103]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+[^104]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+[^105]: SR 221.301
 [^106]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^107]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
-[^108]: SR 221.301
-[^109]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
-[^110]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
-[^111]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^112]: SR 281.1
-[^113]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^107]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^108]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+[^109]: SR 221.301
+[^110]: Eingefügt durch Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+[^111]: Fassung gemäss Anhang Ziff. 4 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit 1. Juli 2004 (AS 2004 2617; BBl 2000 4337).
+[^112]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^113]: SR 281.1
 [^114]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^115]: SR 281.1
-[^116]: Ausdruck gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). Die Änd. wurde im ganzen Text berücksichtigt.
-[^117]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-[^118]: Fassung des Satzes gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^119]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^120]: SR 281.1
-[^121]: Eingefügt durch Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^122]: SR 281.1
-[^123]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^115]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^116]: SR 281.1
+[^117]: Ausdruck gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125). Die Änd. wurde im ganzen Text berücksichtigt.
+[^118]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+[^119]: Fassung des Satzes gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^120]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^121]: SR 281.1
+[^122]: Eingefügt durch Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^123]: SR 281.1
 [^124]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^125]: SR 281.1
-[^126]: Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^127]: Eingefügt durch Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^125]: Fassung gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^126]: SR 281.1
+[^127]: Fassung gemäss Anhang Ziff. 22 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^128]: Eingefügt durch Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
 [^129]: Eingefügt durch Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^130]: Fassung des Satzes gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
-[^131]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^132]: SR 272
-[^133]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^134]: Ausdruck gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^135]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^130]: Eingefügt durch Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^131]: Fassung des Satzes gemäss Ziff. I des BG vom 16. März 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3263; BBl 2017 4125).
+[^132]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^133]: SR 272
+[^134]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^135]: Ausdruck gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^136]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^137]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^138]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^137]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^138]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^139]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^140]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^141]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^142]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^143]: Aufgehoben durch Ziff. 1 des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^144]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^143]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^144]: Aufgehoben durch Ziff. 1 des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^145]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^146]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^146]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^147]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^148]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^149]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^150]: Ausdruck gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163). Die Änd. wurde im ganzen Text berücksichtigt.
-[^151]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^152]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^148]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^149]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^150]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^151]: Ausdruck gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163). Die Änd. wurde im ganzen Text berücksichtigt.
+[^152]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^153]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^154]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (Schiedsgerichtsbarkeit. Zuständigkeit), in Kraft seit 1. März 2007 (AS 2007 387; BBl 2006 4677 4691).
-[^155]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^154]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^155]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (Schiedsgerichtsbarkeit. Zuständigkeit), in Kraft seit 1. März 2007 (AS 2007 387; BBl 2006 4677 4691).
 [^156]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^157]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^158]: Ausdruck gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163). Diese Änd. wurde in der in der AS genannten Bestimmung vorgenommen.
-[^159]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^160]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^161]: Ausdruck gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^162]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^158]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^159]: Ausdruck gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163). Diese Änd. wurde in der in der AS genannten Bestimmung vorgenommen.
+[^160]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^161]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^162]: Ausdruck gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^163]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^164]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^165]: SR 173.110
-[^166]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^167]: SR 0.277.12
-[^168]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^164]: Eingefügt durch Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^165]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^166]: SR 173.110
+[^167]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^168]: SR 0.277.12
 [^169]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
 [^170]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^171]: SR 0.277.12
-[^172]: BRB vom 27. Okt. 1988
-[^173]: [BS 2 737; AS 1972 2819 Ziff. II 1; 1977 237 Ziff. II 1; 1986 122 Ziff. II 1]
-[^174]: SR 220
-[^175]: SR 741.01
-[^176]: [BS 2 845; AS 1951 903 Art. 1; 1971 1617; 1992 288 Anhang Ziff. 8. AS 1993 274 Art. 74]
-[^177]: [BS 2 881; AS 1962 459; 1988 1776 Anhang Ziff. I Bst. f; 1992 288 Anhang Ziff. 9; 1995 1784, 5050 Anhang Ziff. 3. AS 2002 1456 Anhang Ziff. 1]
-[^178]: SR 232.16
-[^179]: Die Änderungen können unter AS 1988 1776 konsultiert werden.
+[^171]: Fassung gemäss Ziff. 1 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^172]: SR 0.277.12
+[^173]: BRB vom 27. Okt. 1988
+[^174]: [BS 2 737; AS 1972 2819 Ziff. II 1; 1977 237 Ziff. II 1; 1986 122 Ziff. II 1]
+[^175]: SR 220
+[^176]: SR 741.01
+[^177]: [BS 2 845; AS 1951 903 Art. 1; 1971 1617; 1992 288 Anhang Ziff. 8. AS 1993 274 Art. 74]
+[^178]: [BS 2 881; AS 1962 459; 1988 1776 Anhang Ziff. I Bst. f; 1992 288 Anhang Ziff. 9; 1995 1784, 5050 Anhang Ziff. 3. AS 2002 1456 Anhang Ziff. 1]
+[^179]: SR 232.16
+[^180]: Die Änderungen können unter AS 1988 1776 konsultiert werden.
