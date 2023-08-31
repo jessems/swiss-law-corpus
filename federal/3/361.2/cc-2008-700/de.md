@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Verordnung vom 15. Oktober 2008 über das informatisierte Personennachweis, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung)"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230123-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das informatisierte Personennachweis‑, <br>Aktennachweis-
 
 (IPAS-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 23. Januar 2023)
+vom 15. Oktober 2008 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -96,7 +96,7 @@ Das IPAS enthält die folgenden Daten und Unterlagen:
 
 ###### Art. 5 Geschäfts- und Aktenverwaltungssystem von fedpol
 
-<sup>1</sup> Das Geschäfts- und Aktenverwaltungssystem von fedpol dient dazu, die Verwaltung der Unterlagen und Dossiers zu erleichtern, die sich auf Geschäfte beziehen, die natürliche und juristische Personen oder Objekte betreffen; ausgenommen sind Unterlagen und fallbezogene Einträge zu Geschäften, die die BKP im Informationssystem JANUS bearbeitet.
+<sup>1</sup> Das Geschäfts- und Aktenverwaltungssystem von fedpol dient dazu, die Verwaltung der Unterlagen und Dossiers zu erleichtern, die sich auf Geschäfte beziehen, die natürliche und juristische Personen oder Objekte betreffen; ausgenommen sind Unterlagen und fallbezogene Einträge zu Geschäften, die im Nationalen Ermittlungssystem bearbeitet werden.[^2]
 
 <sup>2</sup> Das Geschäfts- und Aktenverwaltungssystem von fedpol kann alle Mitteilungen umfassen, insbesondere solche, die per Telefon, E-Mails, Briefe und Fax an fedpol gerichtet sind oder von ihm ausgehen. Es umfasst insbesondere die im Rahmen der Zusammenarbeit mit dem Europäischen Polizeiamt (Europol) ergangenen Mitteilungen.
 
@@ -122,19 +122,19 @@ Es erlaubt den Zugriff auf:
 
 <sup>1</sup>
 
-Fedpol kann im Rahmen der Amtshilfe aus dem IPAS stammende Daten folgenden Behörden auf Anfrage bekannt geben, soweit die Daten zur Erfüllung der gesetzlichen Aufgabe der anfragenden Behörde erforderlich sind:[^2]
+Fedpol kann im Rahmen der Amtshilfe aus dem IPAS stammende Daten folgenden Behörden auf Anfrage bekannt geben, soweit die Daten zur Erfüllung der gesetzlichen Aufgabe der anfragenden Behörde erforderlich sind:[^3]
 
 - a. den Polizei- oder Strafverfolgungsbehörden des Bundes, der Kantone und des Auslandes;
 - b. dem Nationalen Zentralbüros Interpol und das Generalsekretariat Interpol;
-- c.[^3] den Diensten des Staatssekretariates für Migration, die für die Identifikation von Flüchtlingen und Schutzbedürftigen sowie für die Erfüllung der Aufgaben laut Bundesgesetz vom 16. Dezember 2005[^4] über die Ausländerinnen und Ausländer und laut Bürgerrechtsgesetz vom 20. Juni 2014[^5] zuständig sind;
+- c.[^4] den Diensten des Staatssekretariates für Migration, die für die Identifikation von Flüchtlingen und Schutzbedürftigen sowie für die Erfüllung der Aufgaben laut Bundesgesetz vom 16. Dezember 2005[^5] über die Ausländerinnen und Ausländer und laut Bürgerrechtsgesetz vom 20. Juni 2014[^6] zuständig sind;
 - d. Europol;
-- e. den zuständigen Diensten des Bundesamtes für Zoll und Grenzsicherheit[^6];
+- e. den zuständigen Diensten des Bundesamtes für Zoll und Grenzsicherheit[^7];
 - f. den für die Erteilung von Visa zuständigen schweizerischen Vertretungen im Ausland;
-- g.[^7] dem Nachrichtendienst des Bundes, im Rahmen seiner Tätigkeiten nach dem BWIS;
-- h.[^8] der registerführenden Stelle im Bundesamt für Justiz für die Personenidentifikation im Strafregister-Informationssystem VOSTRA beim Verdacht auf falsch verknüpfte Daten;
-- i.[^9] den zentralen Koordinationsstellen der Kantone für die Abklärung der gesetzlichen Voraussetzungen für die Löschung von Profilen nach den Artikeln 16–19 des DNA-Profil-Gesetzes vom 20. Juni 2003[^10] sowie für die Löschung der biometrischen erkennungsdienstlichen Daten nach den Artikeln 17–21 der Verordnung vom 6. Dezember 2013[^11] über die Bearbeitung biometrischer erkennungsdienstlicher Daten.
+- g.[^8] dem Nachrichtendienst des Bundes, im Rahmen seiner Tätigkeiten nach dem BWIS;
+- h.[^9] der registerführenden Stelle im Bundesamt für Justiz für die Personenidentifikation im Strafregister-Informationssystem VOSTRA beim Verdacht auf falsch verknüpfte Daten;
+- i.[^10] den zentralen Koordinationsstellen der Kantone für die Abklärung der gesetzlichen Voraussetzungen für die Löschung von Profilen nach den Artikeln 16–19 des DNA-Profil-Gesetzes vom 20. Juni 2003[^11] sowie für die Löschung der biometrischen erkennungsdienstlichen Daten nach den Artikeln 17–21 der Verordnung vom 6. Dezember 2013[^12] über die Bearbeitung biometrischer erkennungsdienstlicher Daten.
 
-<sup>2</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Behandlung von erkennungsdienstlichen Daten, Daten aus Interpol, Europol, N-SIS sowie Daten über die Nachforschung nach vermissten Personen und Ausweisen.[^12]
+<sup>2</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Behandlung von erkennungsdienstlichen Daten, Daten aus Interpol, Europol, N-SIS sowie Daten über die Nachforschung nach vermissten Personen und Ausweisen.[^13]
 
 ###### Art. 8 Weitere Bestimmungen zur Weitergabe von Daten
 
@@ -150,9 +150,9 @@ Fedpol kann im Rahmen der Amtshilfe aus dem IPAS stammende Daten folgenden Behö
 
 ###### Art. 9 Aufbewahrungsdauer
 
-<sup>1</sup> Die im IPAS gespeicherten Daten, die einen Bezug aufweisen zu den im Automatischen Fingerabdruck-Identifizierungssystem (V vom 6. Dez. 2013[^13] über die Bearbeitung biometrischer erkennungsdienstlicher Daten) gespeicherten Daten oder zu den im DNA-Profil-Informationssystem (DNA-Profil-Verordnung vom 3. Dez. 2004[^14]) gespeicherten DNA-Profilen, werden gleichzeitig mit den entsprechenden, in diesen Informationssystemen abgelegten Daten gelöscht.[^15]
+<sup>1</sup> Die im IPAS gespeicherten Daten, die einen Bezug aufweisen zu den im Automatischen Fingerabdruck-Identifizierungssystem (V vom 6. Dez. 2013[^14] über die Bearbeitung biometrischer erkennungsdienstlicher Daten) gespeicherten Daten oder zu den im DNA-Profil-Informationssystem (DNA-Profil-Verordnung vom 3. Dez. 2004[^15]) gespeicherten DNA-Profilen, werden gleichzeitig mit den entsprechenden, in diesen Informationssystemen abgelegten Daten gelöscht.[^16]
 
-<sup>1bis</sup> Ausgenommen von der Löschung nach Absatz 1 sind die «Hit»-Geschäfte nach Anhang 1. Sie bleiben gespeichert, solange mindestens ein Geschäft mit einer Prozesskontrollnummer der Kategorie AFIS oder DNA im IPAS verbleibt. Nach der Löschung der letzten noch verbliebenen Daten der Kategorien AFIS oder DNA bleibt das «Hit»-Geschäft noch während einer Dauer von höchstens 5 Jahren im IPAS gespeichert.[^16]
+<sup>1bis</sup> Ausgenommen von der Löschung nach Absatz 1 sind die «Hit»-Geschäfte nach Anhang 1. Sie bleiben gespeichert, solange mindestens ein Geschäft mit einer Prozesskontrollnummer der Kategorie AFIS oder DNA im IPAS verbleibt. Nach der Löschung der letzten noch verbliebenen Daten der Kategorien AFIS oder DNA bleibt das «Hit»-Geschäft noch während einer Dauer von höchstens 5 Jahren im IPAS gespeichert.[^17]
 
 <sup>2</sup> Bei der Löschung der DNA-Profile werden auch alle anderen, im IPAS aufbewahrten Daten der betroffenen Person gelöscht, wenn sich kein weiteres erkennungsdienstliches Material auf dieselbe Person bezieht. Können die weiteren im IPAS gespeicherten Daten nicht gelöscht werden, so ist gleichzeitig mit der Löschung des DNA-Profils auch der Vermerk über das Bestehen eines solchen Profils im IPAS zu löschen.
 
@@ -162,42 +162,42 @@ Fedpol kann im Rahmen der Amtshilfe aus dem IPAS stammende Daten folgenden Behö
 
 <sup>5</sup> Die in der Kategorie *Interpol* gespeicherten Daten werden nach zehn Jahren gelöscht.
 
-<sup>6</sup> Die in der Kategorie *Europol* gespeicherten Daten werden entsprechend Artikel 9 Ziffer 8 des Abkommen vom 24. September 2004[^17] zwischen der Schweiz und dem Europäischen Polizeiamt gelöscht.
+<sup>6</sup> Die in der Kategorie *Europol* gespeicherten Daten werden entsprechend Artikel 9 Ziffer 8 des Abkommen vom 24. September 2004[^18] zwischen der Schweiz und dem Europäischen Polizeiamt gelöscht.
 
-<sup>7</sup> Die in der Kategorie *N-SIS* gespeicherten Daten, die als Zusatzinformation im Rahmen der Zusammenarbeit mit anderen Schengen-Staaten übermittelt wurden, werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 2008[^18] gelöscht.
+<sup>7</sup> Die in der Kategorie *N-SIS* gespeicherten Daten, die als Zusatzinformation im Rahmen der Zusammenarbeit mit anderen Schengen-Staaten übermittelt wurden, werden gemäss Artikel 45 der N-SIS Verordnung vom 7. Mai 2008[^19] gelöscht.
 
 <sup>8</sup> Die im Geschäfts- und Aktenverwaltungssystem, gespeicherten Daten, die keinen Bezug aufweisen zu anderen Kategorien werden nach drei Jahren gelöscht.
 
-###### Art. 9a[^19] Protokollierung der Löschmutationen
+###### Art. 9a[^20] Protokollierung der Löschmutationen
 
-Die Löschmutationen werden ab dem Zeitpunkt der Löschung der Daten während eines Jahres aufbewahrt. Sie sind ausschliesslich dem oder der Datenschutzbeauftragten des Amtes zugänglich und dürfen nur zur Überwachung der Datenschutzvorschriften verwendet werden.
+Die Löschmutationen werden ab dem Zeitpunkt der Löschung der Daten während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt. Sie sind ausschliesslich der Datenschutzberaterin oder dem Datenschutzberater des Amtes zugänglich und dürfen nur zur Überwachung der Datenschutzvorschriften verwendet werden.
 
-###### Art. 10 Archivierung
+###### Art. 10[^21] Archivierung
 
-Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet sich gemäss Artikel 21 des Bundesgesetzes vom 19. Juni 1992[^20] über den Datenschutz (DSG) und nach dem Archivierungsgesetz vom 26. Juni 1998[^21].
+Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet sich nach Artikel 38 des Datenschutzgesetzes vom 25. September 2020[^22] (DSG) und nach dem Archivierungsgesetz vom 26. Juni 1998[^23].
 
 # 4. Abschnitt: Datenschutz und Datensicherheit
 
 ###### Art. 11 Rechte der Betroffenen
 
-Das Recht auf Auskunft, Berichtigung oder Löschung von Daten richtet sich nach den Bestimmungen des DSG[^22]. Für Daten, die durch Interpol vermittelt wurden, bleibt Artikel 13 der Verordnung vom 1. Dezember 1986[^23] über das Nationale Zentralbüro Interpol Bern vorbehalten. Für Daten, die durch Europol vermittelt wurden, bleibt Artikel 7 Ziffer 5 des Abkommens vom 24. September 2004[^24] zwischen der Schweiz und dem Europäischen Polizeiamt vorbehalten. Für Daten, die einen Bezug aufweisen zu einer Ausschreibung im N-SIS, bleibt Artikel 49 der N-SIS-Verordnung vom 7. Mai 2008[^25] vorbehalten. Für den Eintrag von Daten ins Geschäfts- und Aktenverwaltungssystem von fedpol, die in die Zuständigkeit der BKP fallen, bleibt Artikel 8 BPI vorbehalten.
+Das Recht auf Auskunft, Berichtigung oder Löschung von Daten richtet sich nach den Bestimmungen des DSG[^24]. Für Daten, die durch Interpol vermittelt wurden, bleibt Artikel 13 der Verordnung vom 1. Dezember 1986[^25] über das Nationale Zentralbüro Interpol Bern vorbehalten. Für Daten, die durch Europol vermittelt wurden, bleibt Artikel 7 Ziffer 5 des Abkommens vom 24. September 2004[^26] zwischen der Schweiz und dem Europäischen Polizeiamt vorbehalten. Für Daten, die einen Bezug aufweisen zu einer Ausschreibung im N-SIS, bleibt Artikel 49 der N-SIS-Verordnung vom 7. Mai 2008[^27] vorbehalten. Für den Eintrag von Daten ins Geschäfts- und Aktenverwaltungssystem von fedpol, die in die Zuständigkeit der BKP fallen, bleibt Artikel 8 BPI vorbehalten.
 
-###### Art. 12[^26] Datensicherheit
+###### Art. 12[^28] Datensicherheit
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a. die Verordnung vom 14. Juni 1993[^27] zum Bundesgesetz über den Datenschutz;
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^28].
+- a.[^29] die Datenschutzverordnung vom 31. August 2022[^30];
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^31].
 
 ###### Art. 13 Protokollierung
 
-Jede Bearbeitung von Daten im IPAS ist in einem Protokoll festzuhalten. Die Protokollierungen sind während eines Jahres aufzubewahren.
+Jede Bearbeitung von Daten im IPAS ist in einem Protokoll festzuhalten. Die Protokollierungen werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^32]
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 14 Aufhebung bisherigen Rechts
 
-Die IPAS-Verordnung vom 21. November 2001[^29] wird aufgehoben.
+Die IPAS-Verordnung vom 21. November 2001[^33] wird aufgehoben.
 
 ###### Art. 15 Inkrafttreten
 
@@ -295,8 +295,8 @@ Geschäftsinhalt der natürlichen und juristischen Personen und der Objekte
 - 3. Angaben über vorhandene Fotos, Fingerabdrücke und DNA-Profile
 - 4. Anmerkungen (Fragen und Antworten in Bezug auf das Geschäft)
 - 5. «Hits» (Vergleiche, Ergebnisse)
-- 6. Massnahmen[^30]
-- 7. Anmerkungen (Text bestehend aus 600 Zeichen über Vorgänge und Tatbestände, die die Person oder das Objekt betreffen.)[^31]
+- 6. Massnahmen[^34]
+- 7. Anmerkungen (Text bestehend aus 600 Zeichen über Vorgänge und Tatbestände, die die Person oder das Objekt betreffen.)[^35]
 - 8. Besondere Bemerkungen
 
 Geschäfts- und Aktenverwaltungssystem von fedpol
@@ -415,33 +415,37 @@ Legende
 - GAV Geschäfts- und Aktenverwaltungssystem von fedpol
 
 [^1]: SR 361
-[^2]: Fassung gemäss Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^3]: Fassung gemäss Anhang Ziff. II 5 der Bürgerrechtsverordnung vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 2577).
-[^4]: SR 142.20
-[^5]: SR 141.0
-[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^7]: Eingefügt durch Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^8]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (AS 2014 163). Fassung gemäss Anhang 10 Ziff. II 14 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
-[^9]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-[^10]: SR 363
-[^11]: SR 361.3
-[^12]: Eingefügt durch Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-[^13]: SR 361.3
-[^14]: SR 363.1
-[^15]: Fassung gemäss Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-[^16]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-[^17]: SR 0.362.2
-[^18]: [AS 2008 2229, 4943 Ziff. I 21, 6305 Anhang Ziff. 17; 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute die V vom 8. März 2013 (SR 362.0).
-[^19]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-[^20]: SR 235.1
-[^21]: SR 152.1
+[^2]: Fassung gemäss Anhang 3 Ziff. 2 der V vom 16. Aug. 2023, in Kraft seit 1. Sept. 2023 (AS 2023 464).
+[^3]: Fassung gemäss Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+[^4]: Fassung gemäss Anhang Ziff. II 5 der Bürgerrechtsverordnung vom 17. Juni 2016, in Kraft seit 1. Jan. 2018 (AS 2016 2577).
+[^5]: SR 142.20
+[^6]: SR 141.0
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^8]: Eingefügt durch Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+[^9]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (AS 2014 163). Fassung gemäss Anhang 10 Ziff. II 14 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^10]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+[^11]: SR 363
+[^12]: SR 361.3
+[^13]: Eingefügt durch Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+[^14]: SR 361.3
+[^15]: SR 363.1
+[^16]: Fassung gemäss Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+[^17]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+[^18]: SR 0.362.2
+[^19]: [AS 2008 2229, 4943 Ziff. I 21, 6305 Anhang Ziff. 17; 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute die V vom 8. März 2013 (SR 362.0).
+[^20]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (AS 2014 163). Fassung gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^21]: Fassung gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^22]: SR 235.1
-[^23]: [AS 1986 2318; 1987 279; 1992 1618 Anhang Ziff. 5; 1993 1962 Art. 36 Ziff. 7; 1996 3097; 1998 1561; 2001 3316; 2005 1351; 2008 4943 Ziff. I 11; 2012 6731 Anhang Ziff. 6. AS 2013 2201 Art. 18]. Siehe heute: Art. 16 der Interpol-Verordnung vom 21. Juni 2013 (SR 366.1).
-[^24]: SR 0.362.2
-[^25]: [AS 2008 2229, 4943 Ziff. I 21, 6305 Anhang Ziff. 17; 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute die V vom 8. März 2013 (SR 362.0).
-[^26]: Fassung gemäss Anhang Ziff. 19 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^27]: SR 235.11
-[^28]: SR 120.73
-[^29]: [AS 2002 111; 2004 4813 Anhang Ziff. 10; 2006 945]
-[^30]: Die unter Punkte 1–6 aufgeführten Datenfelder werden nur für die Kategorie AFIS-DNA verwendet.
-[^31]: Das unter Punkt 7 aufgeführte Datenfeld wird nur für die Kategorien Interpol, Nachforschung nach vermissten Personen und Identitätsausweise verwendet.
+[^23]: SR 152.1
+[^24]: SR 235.1
+[^25]: [AS 1986 2318; 1987 279; 1992 1618 Anhang Ziff. 5; 1993 1962 Art. 36 Ziff. 7; 1996 3097; 1998 1561; 2001 3316; 2005 1351; 2008 4943 Ziff. I 11; 2012 6731 Anhang Ziff. 6. AS 2013 2201 Art. 18]. Siehe heute: Art. 16 der Interpol-Verordnung vom 21. Juni 2013 (SR 366.1).
+[^26]: SR 0.362.2
+[^27]: [AS 2008 2229, 4943 Ziff. I 21, 6305 Anhang Ziff. 17; 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute die V vom 8. März 2013 (SR 362.0).
+[^28]: Fassung gemäss Anhang Ziff. 19 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^29]: Fassung gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^30]: SR 235.11
+[^31]: SR 120.73
+[^32]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 43 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^33]: [AS 2002 111; 2004 4813 Anhang Ziff. 10; 2006 945]
+[^34]: Die unter Punkte 1–6 aufgeführten Datenfelder werden nur für die Kategorie AFIS-DNA verwendet.
+[^35]: Das unter Punkt 7 aufgeführte Datenfeld wird nur für die Kategorien Interpol, Nachforschung nach vermissten Personen und Identitätsausweise verwendet.
