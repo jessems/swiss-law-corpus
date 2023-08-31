@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Ordinanza del 30 novembre 2001 sull'adempimento di compiti di polizia giudiziaria in seno all'Ufficio federale di polizia"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2002-29-20220601-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2002-29-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sull’adempimento di compiti di polizia giudiziaria<br>in seno all’Ufficio federale di polizia
 
-del 30 novembre 2001 (Stato 1° giugno 2022) (Stato 1° giugno 2022)
+del 30 novembre 2001 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -137,15 +137,15 @@ Per ottenere le informazioni di cui necessita e per motivare le sue domande d’
 
 - a. altri servizi del fedpol;
 - b. autorità competenti in materia di corrispondenza postale, telefonica e telegrafica, per ordinare ed eseguire misure di sorveglianza ufficiale;
-- c. autorità di altri Paesi che svolgono funzioni di perseguimento penale e di polizia nella misura in cui siano adempiute le premesse di cui all’articolo 13 capoverso 2 LUC;
-- d. organizzazioni internazionali che svolgono compiti in materia di perseguimento penale e di polizia (segnatamente EUROPOL e INTERPOL) sempreché siano adempiute le premesse di cui all’articolo 13 capoverso 2 LUC;
+- c.[^25] autorità di altri Paesi che svolgono funzioni di perseguimento penale e di polizia, conformemente all’articolo 13 capoverso 2 LUC;
+- d.[^26] organizzazioni internazionali che svolgono compiti in materia di perseguimento penale e di polizia (segnatamente EUROPOL e INTERPOL), conformemente all’articolo 13 capoverso 2 LUC;
 - e. autorità federali e cantonali competenti in materia di finanze;
 - f. Amministrazione federale delle finanze;
-- g. Autorità federale di vigilanza sui mercati finanziari[^25];
+- g. Autorità federale di vigilanza sui mercati finanziari[^27];
 - h. Commissione federale delle case da gioco;
-- i. Autorità federale di vigilanza sui mercati finanziari[^26];
-- j. Segreteria di Stato dell’economia[^27];
-- k. autorità federali competenti in materia di controlli di sicurezza relativi alle persone nonché di misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 4 lettere c nonché d LMSI[^28];
+- i. Autorità federale di vigilanza sui mercati finanziari[^28];
+- j. Segreteria di Stato dell’economia[^29];
+- k. autorità federali competenti in materia di controlli di sicurezza relativi alle persone nonché di misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 4 lettere c nonché d LMSI[^30];
 - l. Ufficio federale dell’aviazione civile;
 - m. autorità competenti in materia di acquisto di fondi da parte di persone all’estero;
 - n. organizzazioni non governative, segnatamente quelle che operano in favore della lotta contro lo sfruttamento sessuale a fini commerciali, sempreché si tratti di impedire e d’individuare forme particolari di criminalità;
@@ -153,22 +153,22 @@ Per ottenere le informazioni di cui necessita e per motivare le sue domande d’
 
 <sup>2</sup>
 
-La Polizia giudiziaria federale può inoltre comunicare spontaneamente i dati personali alle seguenti autorità, affinché possano adempiere i loro compiti legali:[^29]
+La Polizia giudiziaria federale può inoltre comunicare spontaneamente i dati personali alle seguenti autorità, affinché possano adempiere i loro compiti legali:[^31]
 
 - a. altri servizi del fedpol;
-- b. autorità di altri Paesi, che svolgono funzioni di perseguimento penale, per le loro investigazioni di polizia giudiziaria sempreché siano adempiute le premesse di cui all’articolo 13 capoverso 2 LUC;
-- c. organizzazioni internazionali che svolgono compiti in materia di perseguimento penale e di polizia (segnatamente EUROPOL e INTERPOL) sempreché siano adempiute le premesse di cui all’articolo 13 capoverso 2 LUC;
+- b.[^32] autorità di altri Paesi, che svolgono funzioni di perseguimento penale, per le loro investigazioni di polizia giudiziaria, conformemente all’articolo 13 capoverso 2 LUC;
+- c.[^33] organizzazioni internazionali che svolgono compiti in materia di perseguimento penale e di polizia (segnatamente EUROPOL e INTERPOL), conformemente all’articolo 13 capoverso 2 LUC;
 - d. autorità federali e cantonali competenti in materia di finanze, per le loro investigazioni di polizia giudiziaria in ambito fiscale;
 - e. Amministrazione federale delle finanze, per i suoi procedimenti penali amministrativi;
-- f.[^30] Autorità federale di vigilanza sui mercati finanziari, a sostegno della sua attività di vigilanza svolta nell’ambito delle leggi sui mercati finanziari giusta l’articolo 1 capoverso 1 della legge federale del 22 giugno 2007[^31] sulla vigilanza dei mercati finanziari, sempreché si tratti di informazioni attendibili, necessarie in sede di procedimento o atte ad avviare un procedimento;
+- f.[^34] Autorità federale di vigilanza sui mercati finanziari, a sostegno della sua attività di vigilanza svolta nell’ambito delle leggi sui mercati finanziari giusta l’articolo 1 capoverso 1 della legge federale del 22 giugno 2007[^35] sulla vigilanza dei mercati finanziari, sempreché si tratti di informazioni attendibili, necessarie in sede di procedimento o atte ad avviare un procedimento;
 - g. Commissione federale delle case da gioco, a sostegno dell’attività di vigilanza svolta nell’ambito della legislazione sulle case da gioco;
-- h.[^32] ...
-- i.[^33] autorità federali competenti in materia di controlli di sicurezza relativi alle persone nonché di misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 2 lettere a e b LMSI[^34], per i loro accertamenti, sempreché si tratti di informazioni attendibili;
-- j.[^35] servizio di polizia cantonale competente in materia di controllo dei precedenti personali ai sensi degli articoli 108*b*–108*e*della legge federale del 21 dicembre 1948[^36] sulla navigazione aerea, al fine di accertare un eventuale rischio per la sicurezza, sempreché si tratti di informazioni attendibili.k. autorità federali competenti in materia di controlli di sicurezza relativi alle persone nonché di misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 4 lettere c nonché d LMSI[^37];
+- h.[^36] ...
+- i.[^37] autorità federali competenti in materia di controlli di sicurezza relativi alle persone nonché di misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 2 lettere a e b LMSI[^38], per i loro accertamenti, sempreché si tratti di informazioni attendibili;
+- j.[^39] servizio di polizia cantonale competente in materia di controllo dei precedenti personali ai sensi degli articoli 108*b*–108*e*della legge federale del 21 dicembre 1948[^40] sulla navigazione aerea, al fine di accertare un eventuale rischio per la sicurezza, sempreché si tratti di informazioni attendibili.k. autorità federali competenti in materia di controlli di sicurezza relativi alle persone nonché di misure atte a tutelare la sicurezza ai sensi dell’articolo 2 capoverso 4 lettere c nonché d LMSI[^41].
 
-<sup>3</sup> Tutti i dati personali sono comunicati, su richiesta, alle autorità di vigilanza della Confederazione e dei Cantoni nonché all’Incaricato federale della protezione dei dati e della trasparenza[^38] per l’adempimento delle loro funzioni di controllo.
+<sup>3</sup> Tutti i dati personali sono comunicati, su richiesta, alle autorità di vigilanza della Confederazione e dei Cantoni nonché all’Incaricato federale della protezione dei dati e della trasparenza[^42] per l’adempimento delle loro funzioni di controllo.
 
-<sup>4</sup> La Polizia giudiziaria federale deve offrire all’Archivio federale, per l’archiviazione, tutti i documenti di cui non ha più bisogno in modo permanente ai sensi della legge federale del 26 giugno 1998[^39] sull’archiviazione.
+<sup>4</sup> La Polizia giudiziaria federale deve offrire all’Archivio federale, per l’archiviazione, tutti i documenti di cui non ha più bisogno in modo permanente ai sensi della legge federale del 26 giugno 1998[^43] sull’archiviazione.
 
 ###### Art. 7 Restrizioni della comunicazione di dati
 
@@ -180,13 +180,13 @@ La Polizia giudiziaria federale può inoltre comunicare spontaneamente i dati pe
 
 <sup>4</sup> In occasione di ogni comunicazione, i destinatari devono essere informati sull’attendibilità e attualità dei dati. Essi possono utilizzare i dati soltanto per lo scopo per il quale sono stati loro comunicati. Devono essere messi a conoscenza delle restrizioni d’uso e del fatto che la Polizia giudiziaria federale si riserva il diritto di informarsi in merito all’impiego dei dati.
 
-###### Art. 8 Agenti di collegamento di fedpol[^40]
+###### Art. 8 Agenti di collegamento di fedpol[^44]
 
-<sup>1</sup> Gli agenti di collegamento di fedpol sono annunciati presso lo Stato ospitante in qualità di addetti diplomatici dell’Ambasciata di Svizzera. Sul piano tecnico sono subordinati alla divisione principale Cooperazione internazionale di polizia.[^41]
+<sup>1</sup> Gli agenti di collegamento di fedpol sono annunciati presso lo Stato ospitante in qualità di addetti diplomatici dell’Ambasciata di Svizzera. Sul piano tecnico sono subordinati alla divisione principale Cooperazione internazionale di polizia.[^45]
 
 <sup>2</sup>
 
-Gli agenti di collegamento di fedpol adempiono segnatamente i compiti seguenti:[^42]
+Gli agenti di collegamento di fedpol adempiono segnatamente i compiti seguenti:[^46]
 
 - a. tutela di tutti gli interessi delle autorità svizzere di perseguimento penale nello Stato ospitante nei settori della criminalità organizzata come pure in altri casi rilevanti di polizia giudiziaria suscettibili d’assistenza giudiziaria, nonché, a titolo supplementare, nel campo della criminalità economica;
 - b. sostegno alle autorità di perseguimento penale dello Stato ospitante in casi rilevanti di polizia giudiziaria suscettibili d’assistenza giudiziaria;
@@ -195,11 +195,11 @@ Gli agenti di collegamento di fedpol adempiono segnatamente i compiti seguenti:[
 - e. partecipazione a conferenze e congressi organizzati nella regione di stazionamento sui temi di competenza della Polizia giudiziaria federale;
 - f. collaborazione nel quadro di tutte le questioni d’assistenza giudiziaria e d’estradizione riguardanti autorità svizzere.
 
-<sup>3</sup> Per adempiere i loro compiti gli agenti di collegamento di fedpol collaborano con le autorità estere ai sensi dell’articolo 13 capoverso 2 LUC e dell’articolo 6 capoverso 2 lettere a e b della presente ordinanza.[^43] Per la collaborazione con le autorità svizzere si applicano gli articoli 4–7.
+<sup>3</sup> Per adempiere i loro compiti gli agenti di collegamento di fedpol collaborano con le autorità estere ai sensi dell’articolo 13 capoverso 2 LUC e dell’articolo 6 capoverso 2 lettere a e b della presente ordinanza.[^47] Per la collaborazione con le autorità svizzere si applicano gli articoli 4–7.
 
-<sup>3bis</sup> ...[^44]
+<sup>3bis</sup> ...[^48]
 
-<sup>4</sup> La conclusione di accordi con l’estero sullo stazionamento degli agenti di collegamento di fedpol spetta al Dipartimento federale di giustizia e polizia.[^45]
+<sup>4</sup> La conclusione di accordi con l’estero sullo stazionamento degli agenti di collegamento di fedpol spetta al Dipartimento federale di giustizia e polizia.[^49]
 
 ###### Art. 9 Obbligo d’informazione nel settore della criminalità organizzata
 
@@ -218,11 +218,11 @@ Vanno comunicate l’apertura e l’archiviazione di procedure d’investigazion
 
 ###### Art. 10 Obbligo d’informazione nel settore del traffico illegale di stupefacenti
 
-<sup>1</sup> Soggiacciono all’obbligo d’informazione di cui all’articolo 10 LUC le autorità di perseguimento penale, segnatamente i pubblici ministeri, i giudici istruttori, le autorità preposte all’assistenza giudiziaria nonché gli organi della polizia giudiziaria dei Cantoni, incaricati di perseguire le infrazioni alla legge federale del 3 ottobre 1951[^46] sugli stupefacenti.
+<sup>1</sup> Soggiacciono all’obbligo d’informazione di cui all’articolo 10 LUC le autorità di perseguimento penale, segnatamente i pubblici ministeri, i giudici istruttori, le autorità preposte all’assistenza giudiziaria nonché gli organi della polizia giudiziaria dei Cantoni, incaricati di perseguire le infrazioni alla legge federale del 3 ottobre 1951[^50] sugli stupefacenti.
 
 <sup>2</sup> Conformemente all’articolo 10 LUC vanno comunicate tutte le procedure d’investigazione avviate per infrazioni alla legge federale del 3 ottobre 1951 sugli stupefacenti, nonché le relative misure tecniche di vigilanza. Ove l’infrazione riguardi soltanto il consumo e il traffico di esigue quantità di stupefacenti, ci si può limitare, indicando tale circostanza, a fornire informazioni concise.
 
-###### Art. 10a[^47] Sovvenzioni all’Istituto svizzero di polizia
+###### Art. 10a[^51] Sovvenzioni all’Istituto svizzero di polizia
 
 <sup>1</sup> Sono in particolare considerate prestazioni per le quali la Confederazione versa sovvenzioni all’Istituto svizzero di polizia (ISP) i corsi di formazione e di aggiornamento concernenti la sicurezza interna e organizzati per i collaboratori della Confederazione o degli organi cantonali di sicurezza. La sovvenzione è stabilita in modo forfettario in base al programma annuale dell’ISP.
 
@@ -230,9 +230,9 @@ Vanno comunicate l’apertura e l’archiviazione di procedure d’investigazion
 
 ###### Art. 11 Diritto previgente: abrogazione
 
-L’ordinanza del 19 novembre 1997[^48] sugli Uffici centrali di polizia giudiziaria in seno all’Ufficio federale di polizia è abrogata.
+L’ordinanza del 19 novembre 1997[^52] sugli Uffici centrali di polizia giudiziaria in seno all’Ufficio federale di polizia è abrogata.
 
-###### Art. 12[^49] Entrata in vigore
+###### Art. 12[^53] Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
@@ -260,28 +260,32 @@ La presente ordinanza entra in vigore il 1° gennaio 2002.
 [^22]: Introdotta dal n. I 8 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^23]: Introdotta dal n. I 8 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^24]: RS 120
-[^25]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo. Precedentemente: Commissione federale delle banche.
-[^26]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo. Precedentemente: Servizio di controllo in materia di riciclaggio di denaro.
-[^27]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^28]: RS 120
-[^29]: Nuovo testo giusta il n. I 8 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^30]: Nuovo testo giusta l’all. 1 n. 4 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
-[^31]: RS 956.1
-[^32]: Abrogata dall’all. 1 n. 4 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5413).
-[^33]: Nuovo testo giusta il n. I 8 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^34]: RS 120
-[^35]: Nuovo testo giusta il n. I 8 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^36]: RS 748.0
-[^37]: RS 120
-[^38]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^39]: RS 152.1
-[^40]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
-[^41]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
-[^42]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
-[^43]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
-[^44]: Introdotto dal n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane (RU 2016 4525). Abrogato dal n. I 8 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
+[^25]: Nuovo testo giusta l’all. 2 n. II 40 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^26]: Nuovo testo giusta l’all. 2 n. II 40 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^27]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo. Precedentemente: Commissione federale delle banche.
+[^28]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo. Precedentemente: Servizio di controllo in materia di riciclaggio di denaro.
+[^29]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^30]: RS 120
+[^31]: Nuovo testo giusta il n. I 8 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^32]: Nuovo testo giusta l’all. 2 n. II 40 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^33]: Nuovo testo giusta l’all. 2 n. II 40 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^34]: Nuovo testo giusta l’all. 1 n. 4 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
+[^35]: RS 956.1
+[^36]: Abrogata dall’all. 1 n. 4 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, con effetto dal 1° gen. 2016 (RU 2015 5413).
+[^37]: Nuovo testo giusta il n. I 8 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^38]: RS 120
+[^39]: Introdotta dal n. I 8 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^40]: RS 748.0
+[^41]: RS 120
+[^42]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^43]: RS 152.1
+[^44]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
 [^45]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
-[^46]: RS 812.121
-[^47]: Introdotto dall’all. 4 n. II 5 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^48]: [RU 1998 34, 2000 766 art. 125 n. 1]
-[^49]: Nuovo testo giusta il n. I 12 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^46]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
+[^47]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
+[^48]: Introdotto dal n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane (RU 2016 4525). Abrogato dal n. I 8 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
+[^49]: Nuovo testo giusta il n. I 2 dell’O del 23 nov. 2016 sull’adempimento reciproco di compiti da parte di agenti di collegamento dell’Ufficio federale di polizia e agenti di collegamento dell’Amministrazione federale delle dogane, in vigore dal 1° gen. 2017 (RU 2016 4525).
+[^50]: RS 812.121
+[^51]: Introdotto dall’all. 4 n. II 5 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^52]: [RU 1998 34, 2000 766 art. 125 n. 1]
+[^53]: Nuovo testo giusta il n. I 12 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
