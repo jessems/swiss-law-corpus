@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)"
 short: "LFE"
 lang: "fr"
-version: "2022-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20221101/fr/xml/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20221101-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20230901-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,17 +16,17 @@ Loi sur les épizooties
 
 (LFE)[^1]
 
-du 1<sup>er</sup> juillet 1966 (État le 1<sup>er</sup> novembre 2022)
+du 1<sup>er</sup> juillet 1966 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 95, al. 1, et 118, al. 2, let. b, de la Constitution[^2],[^3]
+vu les art. 95, al. 1, et 118, al. 2, let. b, de la Constitution[^2],[^3]<br>vu le message du Conseil fédéral du 3 septembre 1965[^4],
 
 arrête:
 
-# I.[^4] Principes et buts
+# I.[^5] Principes et buts
 
-###### Art. 1 Épizooties[^5]
+###### Art. 1 Épizooties[^6]
 
 <sup>1</sup>
 
@@ -40,7 +40,7 @@ Sont considérées comme épizooties au sens de la présente loi, les maladies a
 
 <sup>2</sup>
 
-Le Conseil fédéral établit la liste des épizooties. Il distingue les épizooties hautement contagieuses des autres épizooties.[^6] Par épizooties hautement contagieuses, on entend les épizooties qui sont d’une gravité particulière en raison de:
+Le Conseil fédéral établit la liste des épizooties. Il distingue les épizooties hautement contagieuses des autres épizooties.[^7] Par épizooties hautement contagieuses, on entend les épizooties qui sont d’une gravité particulière en raison de:
 
 - a. leur diffusion rapide, à l’intérieur des frontières nationales ou au-delà;
 - b. leurs conséquences sanitaires, sociales et économiques;
@@ -71,34 +71,34 @@ Le Conseil fédéral édicte des prescriptions générales sur les attributions 
 
 ###### Art. 3 Organisation cantonale. Vétérinaire cantonal. Vétérinaires officiels et non officiels
 
-Les cantons organisent le service cantonal et local de police des épizooties de façon autonome, sous réserve de l’art. 5 et des dispositions suivantes:[^7]
+Les cantons organisent le service cantonal et local de police des épizooties de façon autonome, sous réserve de l’art. 5 et des dispositions suivantes:[^8]
 
-- 1.[^8] chaque canton désigne un vétérinaire cantonal et, selon les besoins, d’autres vétérinaires officiels; le vétérinaire cantonal dirige la police des épizooties sous la surveillance du gouvernement cantonal;
+- 1.[^9] chaque canton désigne un vétérinaire cantonal et, selon les besoins, d’autres vétérinaires officiels; le vétérinaire cantonal dirige la police des épizooties sous la surveillance du gouvernement cantonal;
 - 2. les vétérinaires non officiels sont tenus, dans la limite de leurs possibilités, d’accepter les tâches qui leur sont confiées dans le cadre de l’application des mesures de police des épizooties;
 - 3. l’organisation cantonale doit être propre à assurer une application efficace de la présente loi et des dispositions fondées sur elle.
 
-###### Art. 3a[^9] Commissions d’examens[^10]
+###### Art. 3a[^10] Commissions d’examens[^11]
 
 <sup>1</sup>
 
-Le Conseil fédéral peut nommer des commissions chargées d’organiser les examens auxquels les personnes suivantes sont soumises:[^11]
+Le Conseil fédéral peut nommer des commissions chargées d’organiser les examens auxquels les personnes suivantes sont soumises:[^12]
 
 - a. les personnes qui exercent des fonctions dans le cadre de l’exécution de la présente loi;
-- b.[^12] les vétérinaires officiels et les auxiliaires officiels qui exercent des fonctions dans le cadre de l’exécution de la loi du 20 juin 2014 sur les denrées alimentaires[^13].
+- b.[^13] les vétérinaires officiels et les auxiliaires officiels qui exercent des fonctions dans le cadre de l’exécution de la loi du 20 juin 2014 sur les denrées alimentaires[^14].
 
-<sup>2</sup> Les commissions d’examens notifient les résultats des examens par voie de décision.[^14]
+<sup>2</sup> Les commissions d’examens notifient les résultats des examens par voie de décision.[^15]
 
-<sup>3</sup> Le Conseil fédéral peut déléguer aux cantons la compétence d’organiser les examens pour les personnes exerçant des fonctions spécifiques dans le cadre de l’exécution de la présente loi ou de la loi du 20 juin 2014 sur les denrées alimentaires.[^15]
+<sup>3</sup> Le Conseil fédéral peut déléguer aux cantons la compétence d’organiser les examens pour les personnes exerçant des fonctions spécifiques dans le cadre de l’exécution de la présente loi ou de la loi du 20 juin 2014 sur les denrées alimentaires.[^16]
 
-###### Art. 4[^16]
+###### Art. 4[^17]
 
 ###### Art. 5 Inspecteur des ruchers
 
 <sup>1</sup> Les cantons désignent les inspecteurs des ruchers et leurs suppléants et les indemnisent.
 
-<sup>2</sup> …[^17]
+<sup>2</sup> …[^18]
 
-###### Art. 6[^18]
+###### Art. 6[^19]
 
 ###### Art. 7 Collaboration d’organismes
 
@@ -108,7 +108,7 @@ Le Conseil fédéral peut nommer des commissions chargées d’organiser les exa
 
 <sup>3</sup> La responsabilité des organes et employés de ces organismes est régie par la législation sur la responsabilité de la Confédération, des membres de ses autorités et de ses fonctionnaires, à moins qu’elle ne le soit par des dispositions du canton même.
 
-###### Art. 7a[^19] Identitas SA
+###### Art. 7a[^20] Identitas SA
 
 <sup>1</sup> Identitas SA exploite le système d’information sur les données animales (banque de données sur le trafic des animaux) visé à l’art. 45*b*.
 
@@ -132,11 +132,11 @@ Le Conseil fédéral peut nommer des commissions chargées d’organiser les exa
 
 # III. Mesures de lutte
 
-###### Art. 9[^20] Principe
+###### Art. 9[^21] Principe
 
 La Confédération et les cantons prennent toutes les mesures qui, d’après l’état de la science et de l’expérience, paraissent propres à empêcher l’apparition et la propagation d’une épizootie.
 
-###### Art. 9a[^21] Épizooties hautement contagieuses
+###### Art. 9a[^22] Épizooties hautement contagieuses
 
 <sup>1</sup> Si un ou plusieurs animaux d’un troupeau sont atteints d’une épizootie hautement contagieuse, tous les animaux du troupeau qui sont sensibles à l’épizootie doivent en principe être immédiatement tués et éliminés.
 
@@ -148,49 +148,53 @@ Le Conseil fédéral règle:
 - b. les cas où les animaux du troupeau atteint ne doivent pas tous être tués ou éliminés;
 - c. la procédure à suivre dans le cas où l’épizootie ne peut être éradiquée par la mise à mort et l’élimination des troupeaux infectés.
 
-###### Art. 10 Mesures générales de lutte[^22]
+###### Art. 10 Mesures générales de lutte[^23]
 
 <sup>1</sup>
 
-Le Conseil fédéral édicte les prescriptions générales de lutte contre les épizooties hautement contagieuses et les autres épizooties. Il fixe en outre l’objectif de la lutte contre les autres épizooties en tenant compte du coût et du bénéfice de la lutte. Il règle notamment:[^23]
+Le Conseil fédéral édicte les prescriptions générales de lutte contre les épizooties hautement contagieuses et les autres épizooties. Il fixe en outre l’objectif de la lutte contre les autres épizooties en tenant compte du coût et du bénéfice de la lutte. Il règle notamment:[^24]
 
 - 1. le traitement des animaux infectés, suspects ou en danger d’être infectés;
-- 2.[^24] l’abattage ou la mise à mort et l’élimination de ces animaux;
-- 3.[^25] l’élimination des cadavres et matériaux pouvant être porteurs de l’agent d’une épizootie;
+- 2.[^25] l’abattage ou la mise à mort et l’élimination de ces animaux;
+- 3.[^26] l’élimination des cadavres et matériaux pouvant être porteurs de l’agent d’une épizootie;
 - 4. l’isolement des animaux infectés ou suspects de l’être, la mise sous séquestre d’étables, de fermes, de pâturages et de localités pour le trafic du bétail, la désinfection et la restriction à la circulation des personnes et au trafic des marchandises;
 - 5. l’observation des animaux suspects d’avoir contracté une maladie épizootique;
-- 6.[^26] l’interdiction d’organiser des marchés, des expositions, des ventes d’animaux aux enchères et autres manifestations semblables, ainsi que la limitation ou l’interdiction du trafic d’animaux ou de la détention d’animaux en plein air;
-- 7.[^27] l’examen périodique des troupeaux et les autres mesures destinées à maintenir leur état de santé, ainsi que les enquêtes épidémiologiques;
+- 6.[^27] l’interdiction d’organiser des marchés, des expositions, des ventes d’animaux aux enchères et autres manifestations semblables, ainsi que la limitation ou l’interdiction du trafic d’animaux ou de la détention d’animaux en plein air;
+- 7.[^28] l’examen périodique des troupeaux et les autres mesures destinées à maintenir leur état de santé, ainsi que les enquêtes épidémiologiques;
 - 8. l’aide gratuite du propriétaire des animaux à l’application des mesures de lutte;
 - 9. la participation des entreprises de transport aux mesures de lutte;
-- 10.[^28] l’autorisation et l’emploi des produits de désinfection utilisés dans la lutte contre les épizooties;
-- 11.[^29] l’approbation des programmes nationaux de lutte contre des épizooties présentant une importance pour le commerce international d’animaux, appliqués dans le cadre des services de santé animale.
-- [tab] <sup>2</sup> La Confédération peut:
+- 10.[^29] l’autorisation et l’emploi des produits de désinfection utilisés dans la lutte contre les épizooties;
+- 11.[^30] l’approbation des programmes nationaux de lutte contre des épizooties présentant une importance pour le commerce international d’animaux, appliqués dans le cadre des services de santé animale.
+
+<sup>2</sup>
+
+La Confédération peut:
+
 - a. restreindre à une région la circulation des animaux et des produits animaux afin de protéger d’une épizootie les autres parties du pays;
 - b. ordonner que les mesures d’éradication soient limitées à certaines régions s’il n’est pas possible ni envisagé à court terme d’éradiquer une épizootie dans l’ensemble du pays;
-- c. déclarer indemnes les régions où aucune épizootie n’a été constatée pendant une durée déterminée.[^30]
+- c. déclarer indemnes les régions où aucune épizootie n’a été constatée pendant une durée déterminée.[^31]
 
-<sup>3</sup> Le Conseil fédéral peut édicter des dispositions d’hygiène en exploitation pour la prévention des épizooties des animaux de rente.[^31]
+<sup>3</sup> Le Conseil fédéral peut édicter des dispositions d’hygiène en exploitation pour la prévention des épizooties des animaux de rente.[^32]
 
-###### Art. 10a[^32] Mesures préparatoires
+###### Art. 10a[^33] Mesures préparatoires
 
 Le Conseil fédéral décide, en accord avec les cantons, du nombre et des qualifications des experts ainsi que du nombre et du genre d’installations (véhicules étanches pour le transport des animaux contaminés, abattoirs, installations d’élimination, stations de désinfection, etc.) dont les cantons doivent disposer dans la lutte contre les épizooties hautement contagieuses.
 
-###### Art. 10b[^33] Restriction au commerce des denrées alimentaires
+###### Art. 10b[^34] Restriction au commerce des denrées alimentaires
 
 Le Conseil fédéral peut, pour des motifs relevant de la police des épizooties, décider des restrictions au commerce des denrées alimentaires. Il peut en confier le contrôle aux organes du contrôle des denrées alimentaires.
 
-###### Art. 11[^34] Devoir de diligence et obligation d’annoncer
+###### Art. 11[^35] Devoir de diligence et obligation d’annoncer
 
 <sup>1</sup> Les personnes qui détiennent, gardent ou soignent des animaux, effectuent des contrôles dans les troupeaux ou ont accès d’une autre manière aux troupeaux doivent veiller dans le cadre de leur activité et dans la mesure de leurs possibilités à ce que les animaux ne soient pas exposés à un danger d’épizootie.
 
-<sup>2</sup> Elles sont tenues d’annoncer sans délai à un vétérinaire – à l’inspecteur des ruchers s’il s’agit d’abeilles – l’apparition d’épizooties ainsi que tout élément suspect; elles doivent en outre prendre toutes précautions pour empêcher la transmission de la maladie à d’autres animaux. Les auxiliaires officiels, les bouchers, le personnel travaillant dans les établissements d’élimination et les organes de la police et des douanes sont également soumis à cette obligation.[^35]
+<sup>2</sup> Elles sont tenues d’annoncer sans délai à un vétérinaire – à l’inspecteur des ruchers s’il s’agit d’abeilles – l’apparition d’épizooties ainsi que tout élément suspect; elles doivent en outre prendre toutes précautions pour empêcher la transmission de la maladie à d’autres animaux. Les auxiliaires officiels, les bouchers, le personnel travaillant dans les établissements d’élimination et les organes de la police et des douanes sont également soumis à cette obligation.[^36]
 
 <sup>3</sup> Les vétérinaires, les instituts de diagnostic et les inspecteurs des ruchers sont tenus d’annoncer les cas au service cantonal compétent, qui les transmet aux autorités cantonales et communales. Les vétérinaires et les inspecteurs des ruchers prennent sans délai les mesures nécessaires pour empêcher la propagation de l’épizootie.
 
-# IIIa. Services de santé animale[^36]
+# IIIa. Services de santé animale[^37]
 
-###### Art. 11a[^37]
+###### Art. 11a[^38]
 
 <sup>1</sup> Les services de santé animale œuvrent en faveur de la santé et du bien-être des animaux, de leur détention convenable, et de la production de denrées alimentaires irréprochables.
 
@@ -214,15 +218,15 @@ Le Conseil fédéral peut édicter des prescriptions concernant:
 
 Le trafic d’animaux infectés ou suspects d’être infectés d’une maladie épizootique, ainsi que de ceux qu’on peut considérer, d’après les circonstances, comme les vecteurs de l’agent d’une épizootie, est interdit. Les dérogations compatibles avec la police des épizooties sont réglées par le Conseil fédéral.
 
-###### Art. 13[^38] Contrôle du trafic des animaux
+###### Art. 13[^39] Contrôle du trafic des animaux
 
 <sup>1</sup> Le trafic des animaux est soumis au contrôle de la police des épizooties.
 
 <sup>2</sup> Le détenteur d’animaux est tenu d’indiquer la provenance et la destination des animaux aux organes d’exécution de la législation sur les épizooties, les denrées alimentaires et l’agriculture.
 
-###### Art. 14[^39] Identification et enregistrement
+###### Art. 14[^40] Identification et enregistrement
 
-<sup>1</sup> Tout animal d’espèce bovine, ovine, caprine ou porcine doit être identifié et enregistré dans la banque de données sur le trafic des animaux. Les coûts liés à l’identification et à l’enregistrement des animaux sont à la charge de leurs détenteurs.[^40]
+<sup>1</sup> Tout animal d’espèce bovine, ovine, caprine ou porcine doit être identifié et enregistré dans la banque de données sur le trafic des animaux. Les coûts liés à l’identification et à l’enregistrement des animaux sont à la charge de leurs détenteurs.[^41]
 
 <sup>2</sup> La Confédération tient un registre de toutes les exploitations détenant des animaux des espèces bovine, ovine, caprine et porcine, fondé sur les indications des cantons.
 
@@ -230,9 +234,9 @@ Le trafic d’animaux infectés ou suspects d’être infectés d’une maladie 
 
 <sup>4</sup> Le Conseil fédéral règle la tenue du registre et l’identification des animaux. Il peut prévoir des dérogations à l’identification et à l’enregistrement obligatoires.
 
-###### Art. 15[^41] Document d’accompagnement
+###### Art. 15[^42] Document d’accompagnement
 
-<sup>1</sup> Le détenteur doit établir un document d’accompagnement pour les animaux des espèces bovine, ovine, caprine et porcine qui quittent l’exploitation. Ce document doit accompagner les animaux et être remis au nouveau détenteur. Lors du transport, sur les marchés ou lors des expositions, il doit être présenté sur demande aux organes d’exécution de la législation sur les épizooties, les denrées alimentaires et l’agriculture. À l’abattoir, il doit être remis au vétérinaire officiel.[^42]
+<sup>1</sup> Le détenteur doit établir un document d’accompagnement pour les animaux des espèces bovine, ovine, caprine et porcine qui quittent l’exploitation. Ce document doit accompagner les animaux et être remis au nouveau détenteur. Lors du transport, sur les marchés ou lors des expositions, il doit être présenté sur demande aux organes d’exécution de la législation sur les épizooties, les denrées alimentaires et l’agriculture. À l’abattoir, il doit être remis au vétérinaire officiel.[^43]
 
 <sup>2</sup>
 
@@ -241,21 +245,21 @@ Le Conseil fédéral règle le contenu et la forme du document d’accompagnemen
 - a. soit délivré par un organe désigné par le canton, dans les régions présentant un danger d’épizootie accru;
 - b. ne soit pas établi ou ne doive pas accompagner l’animal dans certains cas.
 
-###### Art. 15a[^43] Enregistrement du trafic des animaux
+###### Art. 15a[^44] Enregistrement du trafic des animaux
 
 <sup>1</sup> Le trafic des animaux des espèces bovine, ovine, caprine et porcine doit être enregistré dans la banque de données sur le trafic des animaux.
 
 <sup>2</sup> Les détenteurs d’animaux sont tenus d’enregistrer toutes les augmentations et diminutions d’effectif dans la banque de données sur le trafic des animaux.
 
-###### Art. 15b[^44]
+###### Art. 15b[^45]
 
-###### Art. 16[^45] Extension du champ d’application des dispositions de contrôle
+###### Art. 16[^46] Extension du champ d’application des dispositions de contrôle
 
 Le Conseil fédéral peut étendre le champ d’application des art. 14 à 15*a* à des animaux d’autres espèces, si ceux-ci constituent un danger de transmission d’une épizootie ou si la provenance de denrées alimentaires d’origine animale doit être établie.
 
 ###### Art. 17 Acheminement d’animaux et des produits qui en sont issus
 
-<sup>1</sup> …[^46]
+<sup>1</sup> …[^47]
 
 <sup>2</sup> Le Conseil fédéral édicte les prescriptions nécessaires en ce qui concerne le transport d’animaux et de matières animales ainsi que sur les moyens utilisés à cet effet.
 
@@ -265,27 +269,27 @@ Le Conseil fédéral peut étendre le champ d’application des art. 14 à 15*a*
 
 <sup>2</sup> En outre, seuls peuvent être introduits sur un marché d’animaux de rente ceux qui, au contrôle vétérinaire d’entrée, n’ont pas été trouvés malades ou suspects de l’être.
 
-<sup>3</sup> Le Conseil fédéral peut autoriser des dérogations aux al. 1 et 2 et à l’art. 15 lorsqu’il s’agit de concours locaux et étendre la surveillance vétérinaire et de police concernant les marchés ou expositions aux animaux d’autres espèces si ceux-ci constituent un danger de transmission d’une épizootie.[^47]
+<sup>3</sup> Le Conseil fédéral peut autoriser des dérogations aux al. 1 et 2 et à l’art. 15 lorsqu’il s’agit de concours locaux et étendre la surveillance vétérinaire et de police concernant les marchés ou expositions aux animaux d’autres espèces si ceux-ci constituent un danger de transmission d’une épizootie.[^48]
 
 ###### Art. 19 Estivage et hivernage
 
 Le Conseil fédéral peut édicter des prescriptions de police des épizooties pour l’estivage, l’hivernage ou d’autres déplacements temporaires d’animaux.
 
-###### Art. 20[^48] Commerce du bétail
+###### Art. 20[^49] Commerce du bétail
 
 <sup>1</sup> Le Conseil fédéral peut édicter des prescriptions de police des épizooties pour éviter la propagation d’épizooties dans l’exercice de professions, notamment le commerce professionnel du bétail.
 
-<sup>2</sup> Par commerce professionnel du bétail au sens de l’al. 1, on entend l’achat, la vente et l’échange professionnels, ainsi que le courtage des animaux des espèces équine, bovine, ovine, caprine et porcine. L’achat de ces animaux par des bouchers qui les abattront dans leur propre entreprise est également considéré comme du commerce professionnel du bétail. Ne sont pas réputées telles les mutations ordinaires du bétail que comportent l’agriculture, l’économie alpestre ou l’engraissement, ni la vente d’animaux élevés ou engraissés par l’intéressé lui-même.[^49]
+<sup>2</sup> Par commerce professionnel du bétail au sens de l’al. 1, on entend l’achat, la vente et l’échange professionnels, ainsi que le courtage des animaux des espèces équine, bovine, ovine, caprine et porcine. L’achat de ces animaux par des bouchers qui les abattront dans leur propre entreprise est également considéré comme du commerce professionnel du bétail. Ne sont pas réputées telles les mutations ordinaires du bétail que comportent l’agriculture, l’économie alpestre ou l’engraissement, ni la vente d’animaux élevés ou engraissés par l’intéressé lui-même.[^50]
 
 <sup>3</sup> Le Conseil fédéral réglemente les conditions à remplir pour l’exercice de la profession et la surveillance du commerce de bétail.
 
 ###### Art. 21 Colportage, transhumance
 
-<sup>1</sup> Le colportage d’animaux est interdit.[^50]
+<sup>1</sup> Le colportage d’animaux est interdit.[^51]
 
 <sup>2</sup> Le Conseil fédéral peut prendre des dispositions limitatives à l’égard de la circulation des troupeaux transhumants ou l’interdire.
 
-###### Art. 22[^51] Prescriptions de police sanitaire applicables aux entreprises
+###### Art. 22[^52] Prescriptions de police sanitaire applicables aux entreprises
 
 Le Conseil fédéral édicte les prescriptions relevant de la police sanitaire applicables à l’aménagement, à l’exploitation et à la surveillance des abattoirs, des installations d’élimination, des tanneries et entreprises semblables.
 
@@ -293,67 +297,67 @@ Le Conseil fédéral édicte les prescriptions relevant de la police sanitaire a
 
 Tous les véhicules, installations et ustensiles servant au transport des animaux doivent être nettoyés et, sur ordre de l’autorité, désinfectés après toute utilisation pour un transport d’animaux.
 
-###### Art. 24[^52] Importation, transit et exportation
+###### Art. 24[^53] Importation, transit et exportation
 
 <sup>1</sup> Le Conseil fédéral décide à quelles conditions l’importation, le transit et l’exportation d’animaux, de produits animaux et de substances susceptibles d’être les vecteurs d’épizooties sont autorisés.
 
-<sup>2</sup> Si un examen de la situation épizootique dans la région de provenance, de l’état sanitaire ou immunitaire des animaux ou de la quarantaine est nécessaire, le Conseil fédéral peut soumettre l’importation, le transit et l’exportation à une autorisation de l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^53].[^54]
+<sup>2</sup> Si un examen de la situation épizootique dans la région de provenance, de l’état sanitaire ou immunitaire des animaux ou de la quarantaine est nécessaire, le Conseil fédéral peut soumettre l’importation, le transit et l’exportation à une autorisation de l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^54].[^55]
 
 <sup>3</sup>
 
 En vue de prévenir la diffusion d’une épizootie, l’OSAV peut:
 
-- a.[^55] restreindre ou interdire l’importation, le transit et l’exportation d’animaux, de produits animaux ainsi que de substances susceptibles d’être les vecteurs d’épizooties; pour la définition des régions et zones concernées par de telles restrictions et interdictions, il peut renvoyer aux décisions d’exécution de l’Union européenne, même lorsque ces régions et zones n’y sont définies que dans la langue du pays touché;
+- a.[^56] restreindre ou interdire l’importation, le transit et l’exportation d’animaux, de produits animaux ainsi que de substances susceptibles d’être les vecteurs d’épizooties; pour la définition des régions et zones concernées par de telles restrictions et interdictions, il peut renvoyer aux décisions d’exécution de l’Union européenne, même lorsque ces régions et zones n’y sont définies que dans la langue du pays touché;
 - b. limiter ou interdire le passage de la frontière aux personnes;
 - c. assortir l’autorisation de conditions restrictives ou la refuser.
 
-<sup>4</sup> L’OSAV désigne, en accord avec l’Office fédéral de la douane et de la sécurité des frontières (OFDF), les postes d’importation, de transit ou d’exportation.[^56]
+<sup>4</sup> L’OSAV désigne, en accord avec l’Office fédéral de la douane et de la sécurité des frontières (OFDF), les postes d’importation, de transit ou d’exportation.[^57]
 
-###### Art. 25[^57] Contrôle vétérinaire officiel
+###### Art. 25[^58] Contrôle vétérinaire officiel
 
 <sup>1</sup> Le Conseil fédéral décide quels animaux, produits animaux et substances susceptibles d’être les vecteurs d’épizooties doivent être contrôlés par un vétérinaire officiel au moment de leur importation, de leur transit ou de leur exportation.
 
 <sup>2</sup> Si les conditions d’importation, de transit ou d’exportation ne sont pas remplies, les animaux, les produits animaux et les substances susceptibles d’être les vecteurs d’épizooties sont refoulés.
 
-<sup>3</sup> Si un refoulement n’est pas possible ou qu’il risque d’entraîner la propagation d’une épizootie, l’autorité compétente peut ordonner la mise à mort des animaux ou la confiscation des produits animaux et des substances susceptibles d’être les vecteurs d’épizooties.[^58]
+<sup>3</sup> Si un refoulement n’est pas possible ou qu’il risque d’entraîner la propagation d’une épizootie, l’autorité compétente peut ordonner la mise à mort des animaux ou la confiscation des produits animaux et des substances susceptibles d’être les vecteurs d’épizooties.[^59]
 
-###### Art. 26[^59]
+###### Art. 26[^60]
 
 ###### Art. 27 Produits immuno-biologiques
 
-<sup>1</sup> …[^60]
+<sup>1</sup> …[^61]
 
-<sup>2</sup> Lorsque des mesures officielles sont prises pour combattre des épizooties, le Conseil fédéral fixe les conditions auxquelles des corps simples ou composés et des produits naturels ou combinés peuvent être proposés à la vente ou vendus pour prévenir ou traiter ces épizooties.[^61]
+<sup>2</sup> Lorsque des mesures officielles sont prises pour combattre des épizooties, le Conseil fédéral fixe les conditions auxquelles des corps simples ou composés et des produits naturels ou combinés peuvent être proposés à la vente ou vendus pour prévenir ou traiter ces épizooties.[^62]
 
-<sup>3</sup> Lorsqu’un contrôle des produits visés à l’al. 2 est prescrit, les frais sont à la charge du fabricant ou de l’importateur.[^62]
+<sup>3</sup> Lorsqu’un contrôle des produits visés à l’al. 2 est prescrit, les frais sont à la charge du fabricant ou de l’importateur.[^63]
 
 <sup>4</sup> Les instituts officiels ou privés ainsi que les personnes qui détiennent ou utilisent des microorganismes pathogènes pour leurs travaux prennent toutes mesures pour empêcher que ceux-ci ne soient la cause de dommages pour les hommes et les animaux. Ils répondent des suites éventuelles.
 
 <sup>5</sup> Les services cantonaux compétents peuvent procéder à des contrôles et prendre des dispositions.
 
-###### Art. 28[^63]
+###### Art. 28[^64]
 
 ###### Art. 29 Trafic de frontière. Transits par voie aérienne
 
 Le Conseil fédéral peut arrêter des dispositions spéciales, dérogeant aux art. 24 à 27, pour ce qui concerne le trafic de frontière et le transit par voie aérienne.
 
-###### Art. 30[^64] Contrôle des chiens
+###### Art. 30[^65] Contrôle des chiens
 
 <sup>1</sup> Les chiens doivent être identifiés. Le Conseil fédéral règle l’identification.
 
 <sup>2</sup> Les chiens doivent être enregistrés dans une banque de données centrale. Les cantons se chargent de l’enregistrement. La banque de données peut aussi contenir des données sur les chiens présentant des troubles du comportement et sur les interdictions de détention d’animaux.
 
-# V. Frais de la lutte contre les épizooties[^65]
+# V. Frais de la lutte contre les épizooties[^66]
 
-###### Art. 31 Prise en charge des frais[^66]
+###### Art. 31 Prise en charge des frais[^67]
 
-<sup>1</sup> Les cantons dans lesquels se trouvent les animaux atteints d’épizooties allouent les indemnités pour pertes d’animaux et couvrent tout ou partie des frais de la lutte.[^67]
+<sup>1</sup> Les cantons dans lesquels se trouvent les animaux atteints d’épizooties allouent les indemnités pour pertes d’animaux et couvrent tout ou partie des frais de la lutte.[^68]
 
-<sup>2</sup> …[^68]
+<sup>2</sup> …[^69]
 
-<sup>3</sup> La Confédération verse les indemnités pour pertes d’animaux dues aux épizooties hautement contagieuses.[^69]
+<sup>3</sup> La Confédération verse les indemnités pour pertes d’animaux dues aux épizooties hautement contagieuses.[^70]
 
-###### Art. 31a[^70] Financement des programmes de lutte contre les épizooties
+###### Art. 31a[^71] Financement des programmes de lutte contre les épizooties
 
 <sup>1</sup> Le Conseil fédéral peut prévoir qu’une taxe sera perçue pour une durée limitée auprès des détenteurs d’animaux pour financer des programmes de lutte contre les épizooties.
 
@@ -372,17 +376,17 @@ Des indemnités pour pertes d’animaux sont allouées lorsque:
 - a. des animaux périssent ou doivent être tués en raison d’une épizootie;
 - b. des animaux atteints d’épizootie périssent ou doivent être tués par suite du traitement auquel ils ont été soumis par ordre de l’autorité;
 - c. des animaux doivent être abattus ou tués et éliminés sur ordre de l’autorité pour prévenir la propagation d’une épizootie;
-- d. des animaux sains périssent ou doivent être abattus ou tués et éliminés par suite d’une intervention ordonnée par l’organe compétent de la police des épizooties.[^71]
+- d. des animaux sains périssent ou doivent être abattus ou tués et éliminés par suite d’une intervention ordonnée par l’organe compétent de la police des épizooties.[^72]
 
-<sup>1bis</sup> Le Conseil fédéral détermine pour quelles autres épizooties certaines pertes d’animaux ne donnent pas droit à une indemnité cantonale; il tient compte à cet effet de la diffusion de l’épizootie ainsi que du but et des possibilités de la lutte.[^72]
+<sup>1bis</sup> Le Conseil fédéral détermine pour quelles autres épizooties certaines pertes d’animaux ne donnent pas droit à une indemnité cantonale; il tient compte à cet effet de la diffusion de l’épizootie ainsi que du but et des possibilités de la lutte.[^73]
 
 <sup>2</sup> Lorsqu’un canton verse des indemnités, conformément aux dispositions ci-dessus, pour la perte d’animaux dont les propriétaires sont domiciliés dans d’autres cantons, il a le droit de se faire rembourser la moitié de ces indemnités par les cantons de domicile. Si cependant la contamination est antérieure à l’importation, les cantons de domicile sont tenus au remboursement de la totalité des indemnités versées. Les conventions entre cantons sont réservées. En cas de contestation, le Conseil fédéral tranche en instance unique.
 
 <sup>3</sup> Lorsqu’il s’agit d’animaux présentés à une exposition intercantonale ou suisse, ou sur un marché tenu dans un autre canton, le canton de domicile du propriétaire alloue l’indemnité prévue par sa législation.
 
-###### Art 33[^73] Indemnités dans des cas spéciaux
+###### Art 33[^74] Indemnités dans des cas spéciaux
 
-<sup>1</sup> Les cantons peuvent aussi allouer des indemnités non prescrites par la Confédération. L’art. 36 s’applique par analogie.[^74]
+<sup>1</sup> Les cantons peuvent aussi allouer des indemnités non prescrites par la Confédération. L’art. 36 s’applique par analogie.[^75]
 
 <sup>2</sup> Les cantons peuvent indemniser les propriétaires domiciliés en Suisse de la perte d’animaux stationnés temporairement à l’étranger s’ils y ont été conduits pour l’estivage ou à d’autres fins similaires avec l’assentiment du vétérinaire cantonal. L’art. 36 est applicable par analogie.
 
@@ -397,11 +401,11 @@ En outre, aucune indemnité n’est notamment versée:
 - 1. pour les chiens et les chats, pour le gibier, les animaux exotiques et ceux de peu de valeur;
 - 2. pour les animaux de jardins zoologiques, de ménageries et d’entreprises du même genre;
 - 3. pour les animaux de boucherie de provenance étrangère;
-- 4.[^75] …
+- 4.[^76] …
 - 5. pour des animaux qui appartiennent à des personnes domiciliées à l’étranger et qui ne se trouvent en Suisse que passagèrement, par exemple en estivage ou en hivernage;
 - 6. pour les animaux de rente de provenance étrangère qui appartiennent à des personnes domiciliées en Suisse, à moins que la preuve ne soit faite que l’infection est postérieure à l’importation.
 
-<sup>3</sup> …[^76]
+<sup>3</sup> …[^77]
 
 ###### Art. 35 Primes pour gibier
 
@@ -417,9 +421,9 @@ Les cantons peuvent verser des primes pour la destruction de gibier opérée sur
 
 <sup>4</sup> L’OSAV fixe, d’entente avec les cantons, la façon et les conditions sous lesquelles les parties utilisables d’animaux péris ou abattus doivent être mises en valeur.
 
-###### Art. 37[^77]
+###### Art. 37[^78]
 
-###### Art. 38[^78] Réduction, refus et restitution de contributions
+###### Art. 38[^79] Réduction, refus et restitution de contributions
 
 <sup>1</sup> Les contributions peuvent être réduites ou refusées si l’ayant droit viole la présente loi, ses dispositions d’exécution ou une décision qui en découle.
 
@@ -427,23 +431,23 @@ Les cantons peuvent verser des primes pour la destruction de gibier opérée sur
 
 <sup>3</sup> Les contributions indûment obtenues doivent être restituées ou compensées indépendamment de l’application des dispositions pénales.
 
-###### Art. 39 et 40[^79]
+###### Art. 39 et 40[^80]
 
-###### Art. 41[^80]
+###### Art. 41[^81]
 
-###### Art. 42[^81] Recherche, diagnostic et vaccins[^82]
+###### Art. 42[^82] Recherche, diagnostic et vaccins[^83]
 
 <sup>1</sup>
 
 La Confédération:
 
 - a. acquiert les bases scientifiques nécessaires à l’application de la présente loi; elle peut confier de tels travaux à des spécialistes et à des instituts qui ne relèvent pas de l’administration fédérale;
-- b.[^83] gère l’Institut de virologie et d’immunologie (IVI) aux fins de recherche et de diagnostic en matière d’épizooties hautement contagieuses;
+- b.[^84] gère l’Institut de virologie et d’immunologie (IVI) aux fins de recherche et de diagnostic en matière d’épizooties hautement contagieuses;
 - c. désigne le laboratoire national de référence chargé de contrôler le diagnostic d’une épizootie donnée; elle peut confier cette tâche à des laboratoires qui ne relèvent pas de l’administration fédérale;
 - d. accorde aux laboratoires l’autorisation d’établir le diagnostic dans le cadre de la lutte contre les épizooties;
 - e. peut prescrire certaines méthodes d’examen pour l’établissement du diagnostic d’épizooties;
-- f.[^84] peut acquérir des vaccins contre les épizooties et les distribuer gratuitement ou à des prix réduits;
-- g.[^85] peut exploiter des banques de vaccins.
+- f.[^85] peut acquérir des vaccins contre les épizooties et les distribuer gratuitement ou à des prix réduits;
+- g.[^86] peut exploiter des banques de vaccins.
 
 <sup>2</sup> Le Conseil fédéral peut aussi confier à l’IVI d’autres tâches en matière de lutte contre les épizooties.
 
@@ -452,9 +456,9 @@ La Confédération:
 L’IVI peut offrir des prestations commerciales. L’offre doit satisfaire aux conditions suivantes:
 
 - a. les prestations sont en lien étroit avec les domaines de recherche ou les tâches d’exécution de l’IVI;
-- b. les prestations ne sont pas fournies à des prix inférieurs au prix de revient ni à des prix réduits grâce aux recettes des prestations de base.[^86]
+- b. les prestations ne sont pas fournies à des prix inférieurs au prix de revient ni à des prix réduits grâce aux recettes des prestations de base.[^87]
 
-###### Art. 43[^87]
+###### Art. 43[^88]
 
 ###### Art. 44 Caisses d’assurance du bétail
 
@@ -462,13 +466,13 @@ Le Conseil fédéral détermine si, et dans quelle mesure, en cas d’épizootie
 
 ###### Art. 45 Remboursement
 
-<sup>1</sup> Le remboursement des indemnités indûment touchées peut être réclamé.[^88]
+<sup>1</sup> Le remboursement des indemnités indûment touchées peut être réclamé.[^89]
 
-<sup>2</sup> Le droit au remboursement se prescrit par trois ans à compter du moment où les organes compétents ont eu connaissance de ce droit, mais au plus tard par dix ans à compter du jour où il a pris naissance.[^89]
+<sup>2</sup> Le droit au remboursement se prescrit par trois ans à compter du moment où les organes compétents ont eu connaissance de ce droit, mais au plus tard par dix ans à compter du jour où il a pris naissance.[^90]
 
-<sup>3</sup> Si le fait qui donne lieu à la prétention résulte d’un acte punissable du bénéficiaire, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.[^90]
+<sup>3</sup> Si le fait qui donne lieu à la prétention résulte d’un acte punissable du bénéficiaire, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.[^91]
 
-# Va.[^91] Contributions à l’élimination des sous-produits animaux
+# Va.[^92] Contributions à l’élimination des sous-produits animaux
 
 ###### Art. 45a
 
@@ -480,9 +484,9 @@ Le Conseil fédéral détermine si, et dans quelle mesure, en cas d’épizootie
 
 <sup>4</sup> Les contributions destinées aux abattoirs ne sont versées que si les sous-produits animaux ont été éliminés dans des entreprises d’élimination agréées. L’abattoir doit en apporter la preuve en présentant les contrats et les factures des entreprises d’élimination.
 
-<sup>5</sup> La somme des contributions ne doit pas dépasser les recettes de la mise aux enchères des contingents tarifaires pour le bétail de boucherie et la viande prévue par l’art. 48 de la loi du 29 avril 1998 sur l’agriculture[^92].
+<sup>5</sup> La somme des contributions ne doit pas dépasser les recettes de la mise aux enchères des contingents tarifaires pour le bétail de boucherie et la viande prévue par l’art. 48 de la loi du 29 avril 1998 sur l’agriculture[^93].
 
-# Vb.[^93] Systèmes d’information
+# Vb.[^94] Systèmes d’information
 
 ###### Art. 45b Banque de données sur le trafic des animaux
 
@@ -518,7 +522,7 @@ L’OSAV exploite d’autres systèmes d’information destinés à faciliter l�
 Les personnes et les services mentionnés ci-après peuvent traiter en ligne des données dans les systèmes d’information visés à l’art. 45*c*, al. 1, let. a et b, dans les limites de leurs tâches légales:
 
 - a. l’OSAV et l’OFAG: afin de garantir la sécurité et l’hygiène des denrées alimentaires, la sécurité des aliments pour animaux, la santé animale, la protection des animaux et une production primaire irréprochable;
-- b. l’OFDF[^94]: afin de garantir la sécurité et l’hygiène des denrées alimentaires, la sécurité des aliments pour animaux, la santé animale, la protection des animaux et une production primaire irréprochable eu égard aux marchandises introduites dans le territoire douanier suisse ou acheminées hors de celui-ci;
+- b. l’OFDF[^95]: afin de garantir la sécurité et l’hygiène des denrées alimentaires, la sécurité des aliments pour animaux, la santé animale, la protection des animaux et une production primaire irréprochable eu égard aux marchandises introduites dans le territoire douanier suisse ou acheminées hors de celui-ci;
 - c. les autorités d’exécution cantonales et les tiers chargés de tâches d’exécution: afin de remplir leurs tâches dans leur domaine de compétence.
 
 <sup>3</sup> Le Conseil fédéral peut habiliter d’autres autorités fédérales à consulter en ligne des données dans les systèmes d’information visés à l’art. 45*c*, al. 1, let. a et b, dans les limites de leurs tâches légales.
@@ -544,19 +548,19 @@ Pour la banque de données sur le trafic des animaux et les systèmes d’inform
 - g. les obligations de conservation et de destruction des données;
 - h. l’archivage des données.
 
-# VI. Dispositions pénales[^95]
+# VI. Dispositions pénales[^96]
 
-###### Art. 46[^96]
+###### Art. 46[^97]
 
-###### Art. 47[^97] Contraventions et délits
+###### Art. 47[^98] Contraventions et délits
 
-<sup>1</sup> Quiconque enfreint intentionnellement les art. 10, 11, 12, 20, 24, 25 et 27 est puni d’une amende de 40 000 francs au plus, à moins qu’il n’ait commis une infraction plus grave au sens du code pénal[^98].
+<sup>1</sup> Quiconque enfreint intentionnellement les art. 10, 11, 12, 20, 24, 25 et 27 est puni d’une amende de 40 000 francs au plus, à moins qu’il n’ait commis une infraction plus grave au sens du code pénal[^99].
 
 <sup>2</sup> Dans les cas graves, la peine est une peine privative de liberté d’un an au plus ou une peine pécuniaire.
 
 <sup>3</sup> Si l’auteur agit par négligence, il est puni d’une amende de 20 000 francs au plus.
 
-###### Art. 48[^99] Contraventions
+###### Art. 48[^100] Contraventions
 
 <sup>1</sup> Est puni d’une amende quiconque enfreint intentionnellement les art. 13, al. 2, 14, al. 1 et 3, 15, al. 1, 15*a,*al. 2, 16, 18, al. 1 et 2, 21, 23 et 30.
 
@@ -564,43 +568,43 @@ Pour la banque de données sur le trafic des animaux et les systèmes d’inform
 
 <sup>3</sup> Si l’auteur agit par négligence, il est puni d’une amende de 5000 francs au plus.
 
-###### Art. 48a[^100] Infractions à une décision
+###### Art. 48a[^101] Infractions à une décision
 
 Est puni d’une amende quiconque contrevient intentionnellement à une décision assortie de la menace de la peine prévue au présent article.
 
-###### Art. 48b[^101] Infractions commises dans une entreprise
+###### Art. 48b[^102] Infractions commises dans une entreprise
 
-Les dispositions sur les infractions commises dans les entreprises figurant aux art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^102] s’appliquent également en cas de poursuite pénale par les autorités cantonales.
+Les dispositions sur les infractions commises dans les entreprises figurant aux art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^103] s’appliquent également en cas de poursuite pénale par les autorités cantonales.
 
 ###### Art. 49 Paiement des taxes éludées
 
 L’auteur peut en outre être condamné au paiement des taxes éludées.
 
-###### Art. 50 et 51[^103]
+###### Art. 50 et 51[^104]
 
-###### Art. 52[^104] Poursuite pénale
+###### Art. 52[^105] Poursuite pénale
 
 <sup>1</sup> La poursuite et le jugement des infractions sont du ressort des cantons.
 
-<sup>2</sup> L’OSAV poursuit et juge les infractions qui sont constatées lors de l’importation, du transit ou de l’exportation d’animaux ou de produits animaux aux postes d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^105] ou à la loi du 12 juin 2009 sur la TVA[^106], l’OFDF poursuit et juge ces infractions.[^107]
+<sup>2</sup> L’OSAV poursuit et juge les infractions qui sont constatées lors de l’importation, du transit ou de l’exportation d’animaux ou de produits animaux aux postes d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^106] ou à la loi du 12 juin 2009 sur la TVA[^107], l’OFDF poursuit et juge ces infractions.[^108]
 
-<sup>3</sup> En cas d’importation, de transit ou d’exportation d’animaux ou de produits animaux en dehors des postes d’inspection frontaliers agréés, l’OFDF poursuit et juge l’infraction s’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la TVA.[^108]
+<sup>3</sup> En cas d’importation, de transit ou d’exportation d’animaux ou de produits animaux en dehors des postes d’inspection frontaliers agréés, l’OFDF poursuit et juge l’infraction s’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la TVA.[^109]
 
-<sup>4</sup> Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la loi fédérale du 16 mars 2012 sur les espèces protégées[^109], à la loi fédérale du 16 décembre 2005 sur la protection des animaux[^110], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^111], à la loi du 20 juin 1986 sur la chasse[^112] ou à la loi fédérale du 21 juin 1991 sur la pêche[^113] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^114]
+<sup>4</sup> Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la loi fédérale du 16 mars 2012 sur les espèces protégées[^110], à la loi fédérale du 16 décembre 2005 sur la protection des animaux[^111], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^112], à la loi du 20 juin 1986 sur la chasse[^113] ou à la loi fédérale du 21 juin 1991 sur la pêche[^114] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^115]
 
 # VII. Dispositions d’exécution, finales et transitoires
 
 ###### Art. 53 Compétence du Conseil fédéral
 
-<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution.[^115]
+<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution.[^116]
 
-<sup>1bis</sup> Il réglemente la formation et la formation continue des personnes qui exercent des fonctions dans le cadre de l’exécution de la présente loi.[^116]
+<sup>1bis</sup> Il réglemente la formation et la formation continue des personnes qui exercent des fonctions dans le cadre de l’exécution de la présente loi.[^117]
 
 <sup>2</sup> Le Conseil fédéral surveille l’exécution de la présente loi par les cantons.
 
-<sup>3</sup> Il peut obliger les cantons à informer la Confédération des mesures d’exécution qu’ils ont prises et des résultats des contrôles et des examens qu’ils ont effectués.[^117]
+<sup>3</sup> Il peut obliger les cantons à informer la Confédération des mesures d’exécution qu’ils ont prises et des résultats des contrôles et des examens qu’ils ont effectués.[^118]
 
-###### Art. 53a[^118] Reprise de dispositions et de normes internationales harmonisées
+###### Art. 53a[^119] Reprise de dispositions et de normes internationales harmonisées
 
 <sup>1</sup> Lorsqu’il édicte des dispositions, le Conseil fédéral tient compte des directives et des recommandations ainsi que des dispositions et des normes techniques harmonisées sur le plan international.
 
@@ -608,7 +612,7 @@ L’auteur peut en outre être condamné au paiement des taxes éludées.
 
 <sup>3</sup> À titre exceptionnel, il peut fixer un mode de publication particulier des dispositions et des normes déclarées applicables et décider de renoncer à une traduction dans les langues officielles.
 
-###### Art. 53b[^119] Collaboration internationale
+###### Art. 53b[^120] Collaboration internationale
 
 <sup>1</sup> Le Conseil fédéral peut conclure des traités internationaux portant sur le diagnostic, la formation, l’exécution des contrôles, la coopération au développement et l’échange d’informations dans le domaine de la santé animale.
 
@@ -616,15 +620,15 @@ L’auteur peut en outre être condamné au paiement des taxes éludées.
 
 ###### Art. 54 Exécution
 
-<sup>1</sup> Sauf exception prévue par la présente loi ou les dispositions édictées par le Conseil fédéral, l’exécution est du ressort des cantons; la surveillance de l’importation, du transit et de l’exportation d’animaux et de produits animaux aux postes d’inspection frontaliers agréés est du ressort de la Confédération.[^120]
+<sup>1</sup> Sauf exception prévue par la présente loi ou les dispositions édictées par le Conseil fédéral, l’exécution est du ressort des cantons; la surveillance de l’importation, du transit et de l’exportation d’animaux et de produits animaux aux postes d’inspection frontaliers agréés est du ressort de la Confédération.[^121]
 
-<sup>1bis</sup> Toute constatation d’une violation de la présente loi fait l’objet d’une dénonciation pénale par les autorités chargées de l’exécution.[^121]
+<sup>1bis</sup> Toute constatation d’une violation de la présente loi fait l’objet d’une dénonciation pénale par les autorités chargées de l’exécution.[^122]
 
-<sup>1ter</sup> Dans les cas de peu de gravité, l’autorité chargée de l’exécution peut renoncer à une dénonciation pénale.[^122]
+<sup>1ter</sup> Dans les cas de peu de gravité, l’autorité chargée de l’exécution peut renoncer à une dénonciation pénale.[^123]
 
-<sup>2</sup> Un canton ne peut prendre des mesures concernant le trafic avec d’autres cantons sans y avoir été autorisé par le Département fédéral de l’intérieur (DFI)[^123].
+<sup>2</sup> Un canton ne peut prendre des mesures concernant le trafic avec d’autres cantons sans y avoir été autorisé par le Département fédéral de l’intérieur (DFI)[^124].
 
-###### Art. 54a[^124]
+###### Art. 54a[^125]
 
 ###### Art. 55 Mesures disciplinaires
 
@@ -636,17 +640,17 @@ L’autorité cantonale compétente peut punir disciplinairement un fonctionnair
 
 <sup>2</sup> Le montant des taxes perçues pour l’examen d’animaux, de viandes et d’autres produits animaux à la frontière douanière ainsi que pour le contrôle des produits visés par l’art. 27, al. 3, est destiné à couvrir les dépenses résultant pour la Confédération de l’exécution des tâches que lui confie la présente loi.
 
-<sup>3</sup> Les cantons perçoivent les taxes pour les contrôles de surveillance du cheptel suisse (art. 57, al. 3, let. c) ayant donné lieu à des contestations.[^125]
+<sup>3</sup> Les cantons perçoivent les taxes pour les contrôles de surveillance du cheptel suisse (art. 57, al. 3, let. c) ayant donné lieu à des contestations.[^126]
 
-###### Art. 56a[^126] Taxe perçue à l’abattage
+###### Art. 56a[^127] Taxe perçue à l’abattage
 
-<sup>1</sup> Quiconque conduit des animaux des espèces bovine, ovine, caprine et porcine à l’abattage acquitte une taxe pour chaque animal.[^127]
+<sup>1</sup> Quiconque conduit des animaux des espèces bovine, ovine, caprine et porcine à l’abattage acquitte une taxe pour chaque animal.[^128]
 
 <sup>2</sup> Le Conseil fédéral fixe le montant des taxes en les échelonnant selon les catégories animales et en tenant compte de la valeur de boucherie. Il règle leur perception.
 
-<sup>3</sup> La Confédération affecte le produit de la taxe à l’indemnisation des cantons pour l’exécution du programme national de surveillance selon l’art. 57*a*.[^128]
+<sup>3</sup> La Confédération affecte le produit de la taxe à l’indemnisation des cantons pour l’exécution du programme national de surveillance selon l’art. 57*a*.[^129]
 
-###### Art. 57[^129] Compétences de l’OSAV
+###### Art. 57[^130] Compétences de l’OSAV
 
 <sup>1</sup> L’OSAV est autorisé à édicter des dispositions d’exécution de caractère technique.
 
@@ -655,19 +659,19 @@ L’autorité cantonale compétente peut punir disciplinairement un fonctionnair
 Il peut, en cas d’urgence:
 
 - a. édicter des prescriptions de durée limitée si une épizootie qui ne faisait pas jusque-là l’objet d’une réglementation survient brusquement ou menace de s’étendre à la Suisse;
-- b.[^130] prendre pour l’ensemble du territoire ou certaines régions des mesures temporaires au sens de l’art. 10, al. 1, ch. 4 et 6, lorsqu’une épizootie hautement contagieuse survient ou menace de s’étendre à la Suisse.[^131]
+- b.[^131] prendre pour l’ensemble du territoire ou certaines régions des mesures temporaires au sens de l’art. 10, al. 1, ch. 4 et 6, lorsqu’une épizootie hautement contagieuse survient ou menace de s’étendre à la Suisse.[^132]
 
 <sup>3</sup>
 
 L’OSAV:
 
 - a. assume les tâches qui lui incombent dans le cadre de la collaboration internationale; il transmet notamment les informations nécessaires, assure l’entraide administrative et participe aux inspections officielles;
-- b.[^132] encourage la prévention des épizooties; il conduit notamment des projets et d’autres activités de renforcement de la santé animale ainsi que de détection précoce et de surveillance des épizooties;
-- c.[^133] définit chaque année, avec les cantons, un programme national de surveillance du cheptel suisse.
+- b.[^133] encourage la prévention des épizooties; il conduit notamment des projets et d’autres activités de renforcement de la santé animale ainsi que de détection précoce et de surveillance des épizooties;
+- c.[^134] définit chaque année, avec les cantons, un programme national de surveillance du cheptel suisse.
 
-<sup>4</sup> Pour la mise en œuvre du programme national de surveillance, il détermine d’entente avec les cantons les exploitations que ceux-ci doivent contrôler et les épizooties à dépister. Il fixe les critères des contrôles et prescrit ce qui doit lui être communiqué.[^134]
+<sup>4</sup> Pour la mise en œuvre du programme national de surveillance, il détermine d’entente avec les cantons les exploitations que ceux-ci doivent contrôler et les épizooties à dépister. Il fixe les critères des contrôles et prescrit ce qui doit lui être communiqué.[^135]
 
-###### Art. 57a[^135] Indemnité versée pour l’exécution du programme national de surveillance
+###### Art. 57a[^136] Indemnité versée pour l’exécution du programme national de surveillance
 
 <sup>1</sup> Les cantons sont indemnisés pour les prestations visées à l’art. 57, al. 3, let. c, et 4, au moyen d’une contribution forfaitaire destinée à couvrir une partie des coûts du programme national de surveillance.
 
@@ -683,13 +687,13 @@ Sont réservées les prescriptions fédérales concernant les animaux employés 
 
 <sup>2</sup> Si un canton n’a pas pris en temps utile les dispositions indispensables, le Conseil fédéral édictera provisoirement en lieu et place de ce canton les ordonnances nécessaires.
 
-###### Art. 59a[^136] Substitution
+###### Art. 59a[^137] Substitution
 
 <sup>1</sup> Le DFI édicte les dispositions de portée générale nécessaires selon le droit fédéral à la lutte contre les épizooties, lorsque les cantons négligent de le faire.
 
 <sup>2</sup> L’OSAV arrête, s’il y a lieu, les mesures requises en lieu et place des organes d’exécution défaillants des cantons.
 
-###### Art. 59b[^137] Opposition
+###### Art. 59b[^138] Opposition
 
 <sup>1</sup> Les décisions de l’OSAV peuvent faire l’objet d’une opposition.
 
@@ -697,7 +701,7 @@ Sont réservées les prescriptions fédérales concernant les animaux employés 
 
 <sup>3</sup> Le délai d’opposition est de 10 jours.
 
-###### Art. 60[^138] Communication
+###### Art. 60[^139] Communication
 
 Les dispositions cantonales d’exécution sont communiquées au DFI.
 
@@ -705,163 +709,164 @@ Les dispositions cantonales d’exécution sont communiquées au DFI.
 
 <sup>1</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> Sont abrogées à cette date toutes les dispositions contraires à cette loi, notamment la loi fédérale du 13 juin 1917 sur les mesures à prendre pour combattre les épizooties[^139] et la loi fédérale du 28 septembre 1962 sur la lutte contre la tuberculose bovine[^140].
+<sup>2</sup> Sont abrogées à cette date toutes les dispositions contraires à cette loi, notamment la loi fédérale du 13 juin 1917 sur les mesures à prendre pour combattre les épizooties[^140] et la loi fédérale du 28 septembre 1962 sur la lutte contre la tuberculose bovine[^141].
 
 <sup>3</sup> Les dispositions abrogées restent applicables à tous les faits qui se sont produits durant leur validité.
 
-###### Art. 62[^141]
+###### Art. 62[^142]
 
-###### Art. 62a[^142] Disposition de coordination
+###### Art. 62a[^143] Disposition de coordination
 
-Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les espèces protégées (LCITES)[^143] ou la modification du 16 mars 2012 de la LFE entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, l’art. 52 LFE est modifié comme suit:
+Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les espèces protégées (LCITES)[^144] ou la modification du 16 mars 2012 de la LFE entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, l’art. 52 LFE est modifié comme suit:
 
-…[^144]
+…[^145]
 
-Date de l’entrée en vigueur: <br>Art. 53, al. 1: 1<sup>er</sup> janvier 1967[^145] <br>Les autres dispositions: 1<sup>er</sup> janvier 1968[^146]
+Date de l’entrée en vigueur: <br>Art. 53, al. 1: 1<sup>er</sup> janvier 1967[^146] <br>Les autres dispositions: 1<sup>er</sup> janvier 1968[^147]
 
 [^1]: Nouvelle teneur du titre selon le ch. I de la LF du 19 déc. 1975, en vigueur depuis le 1er juil. 1977 (RO 1977 1187; FF 1975 II 114).
 [^2]: RS 101
 [^3]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^4]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^5]: Les tit. marginaux ont été transformés en tit. selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^6]: Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^7]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^4]: FF 1965 II 1082
+[^5]: Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^6]: Les tit. marginaux ont été transformés en tit. selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^7]: Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
 [^8]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^9]: Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
-[^10]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^9]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^10]: Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
 [^11]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^12]: Nouvelle teneur selon l’annexe ch. II 7 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
-[^13]: [RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II, 2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I]. Voir actuellement la L du 20 juin 2014 (RS 817.0).
-[^14]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^15]: Nouvelle teneur selon l’annexe ch. II 7 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
-[^16]: Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^17]: Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er janv. 2014 (RO 2013 907; FF 2011 6479).
-[^18]: Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^19]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021, al. 1 et 5 à 7 depuis le 1er janv. 2022 (RO 2020 5749; 2021 680; FF 2019 4013).
-[^20]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^21]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^22]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757)
-[^23]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^12]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^13]: Nouvelle teneur selon l’annexe ch. II 7 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
+[^14]: [RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II, 2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I]. Voir actuellement la L du 20 juin 2014 (RS 817.0).
+[^15]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^16]: Nouvelle teneur selon l’annexe ch. II 7 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
+[^17]: Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^18]: Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er janv. 2014 (RO 2013 907; FF 2011 6479).
+[^19]: Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^20]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021, al. 1 et 5 à 7 depuis le 1er janv. 2022 (RO 2020 5749; 2021 680; FF 2019 4013).
+[^21]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^22]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^23]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757)
 [^24]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
 [^25]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^26]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
-[^27]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^28]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^29]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1995 3711; FF 1993 I 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^30]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^31]: Introduit par le ch. I de la LF du 19 déc. 1975 (RO 1977 1187; FF 1975 II 114). Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^32]: Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981 (RO 1980 1776; FF 1980 I 477). Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^33]: Introduit par l’art. 59 ch. 2 de la loi du 9 oct. 1992 sur les denrées alimentaires, en vigueur depuis le 1er juil. 1995 (RO 1995 1469; FF 1989 I 849).
-[^34]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
-[^35]: Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^36]: Introduit par le ch. I de la LF du 19 déc. 1975, en vigueur depuis le 1er juil. 1977 (RO 1977 1187; FF 1975 II 114).
-[^37]: Introduit par le ch. I de la LF du 19 déc. 1975 (RO 1977 1187; FF 1975 II 114). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^38]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er juil. 1999 (RO 1999 1347; FF 1996 IV 1).
+[^26]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^27]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
+[^28]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^29]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^30]: Introduit par le ch. I de la LF du 18 juin 1993 (RO 1995 3711; FF 1993 I 757). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^31]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^32]: Introduit par le ch. I de la LF du 19 déc. 1975 (RO 1977 1187; FF 1975 II 114). Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^33]: Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981 (RO 1980 1776; FF 1980 I 477). Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^34]: Introduit par l’art. 59 ch. 2 de la loi du 9 oct. 1992 sur les denrées alimentaires, en vigueur depuis le 1er juil. 1995 (RO 1995 1469; FF 1989 I 849).
+[^35]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
+[^36]: Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^37]: Introduit par le ch. I de la LF du 19 déc. 1975, en vigueur depuis le 1er juil. 1977 (RO 1977 1187; FF 1975 II 114).
+[^38]: Introduit par le ch. I de la LF du 19 déc. 1975 (RO 1977 1187; FF 1975 II 114). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
 [^39]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er juil. 1999 (RO 1999 1347; FF 1996 IV 1).
-[^40]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^41]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er juil. 1999 (RO 1999 1347; FF 1996 IV 1).
-[^42]: Nouvelle teneur de la phrase selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
-[^43]: Introduit par le ch. I de la LF du 26 juin 1998 (RO 1999 1347; FF 1996 IV 1). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5749; 2021 680; FF 2019 4013).
-[^44]: Introduit par le ch. I de la LF du 26 juin 1998 (RO 1999 1347; FF 1996 IV 1). Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^45]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^46]: Abrogé par le ch. I de la LF du 26 juin 1998, avec effet au 1er juil. 1999 (RO 1999 1347; FF 1996 IV 1).
-[^47]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er juil. 1999 (RO 1999 1347; FF 1996 IV 1).
-[^48]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4237; FF 2002 4395).
-[^49]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2014 (RO 2008 2269, 2013 943; FF 2006 6027).
-[^50]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^40]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er juil. 1999 (RO 1999 1347; FF 1996 IV 1).
+[^41]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^42]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er juil. 1999 (RO 1999 1347; FF 1996 IV 1).
+[^43]: Nouvelle teneur de la phrase selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
+[^44]: Introduit par le ch. I de la LF du 26 juin 1998 (RO 1999 1347; FF 1996 IV 1). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5749; 2021 680; FF 2019 4013).
+[^45]: Introduit par le ch. I de la LF du 26 juin 1998 (RO 1999 1347; FF 1996 IV 1). Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^46]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^47]: Abrogé par le ch. I de la LF du 26 juin 1998, avec effet au 1er juil. 1999 (RO 1999 1347; FF 1996 IV 1).
+[^48]: Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er juil. 1999 (RO 1999 1347; FF 1996 IV 1).
+[^49]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4237; FF 2002 4395).
+[^50]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2014 (RO 2008 2269, 2013 943; FF 2006 6027).
 [^51]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^52]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
-[^53]: Nouvelle expression selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479). La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^54]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^55]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^56]: Nouvelle teneur selon le ch. I 34 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^57]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
-[^58]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^59]: Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^60]: Abrogé par l’annexe ch. II 9 de la loi du 15 déc. 2000 sur les produits thérapeutiques, avec effet au 1er janv. 2002 (RO 2001 2790; FF 1999 3151).
-[^61]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^62]: Nouvelle teneur selon l’annexe ch. II 9 de la loi du 15 déc. 2000 sur les produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RO 2001 2790; FF 1999 3151).
-[^63]: Abrogé par le ch. I de la LF du 26 juin 1998, avec effet au 1er juil. 1999 (RO 1999 1347; FF 1996 IV 1).
-[^64]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
-[^65]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^52]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^53]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
+[^54]: Nouvelle expression selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479). La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^55]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^56]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^57]: Nouvelle teneur selon le ch. I 34 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^58]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
+[^59]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^60]: Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^61]: Abrogé par l’annexe ch. II 9 de la loi du 15 déc. 2000 sur les produits thérapeutiques, avec effet au 1er janv. 2002 (RO 2001 2790; FF 1999 3151).
+[^62]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^63]: Nouvelle teneur selon l’annexe ch. II 9 de la loi du 15 déc. 2000 sur les produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RO 2001 2790; FF 1999 3151).
+[^64]: Abrogé par le ch. I de la LF du 26 juin 1998, avec effet au 1er juil. 1999 (RO 1999 1347; FF 1996 IV 1).
+[^65]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
 [^66]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
 [^67]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^68]: Introduit par le ch. I de la LF du 19 déc. 1975 (RO 1977 1187; FF 1975 II 114). Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^69]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^70]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^71]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^72]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^73]: Nouvelle teneur selon le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
-[^74]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^75]: Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^76]: Introduit par le ch. I de la LF du 19 déc. 1975 (RO 1977 1187; FF 1975 II 114). Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^77]: Abrogé par le ch. I de la LF du 20 juin 1980, avec effet au 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
-[^78]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4237; FF 2002 4395).
-[^79]: Abrogés par le ch. I de la LF du 20 juin 1980, avec effet au 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
-[^80]: Abrogé par le ch. I de la LF du 19 déc. 1975, avec effet au 1er juil. 1997 (RO 1977 1187; FF 1975 II 114).
-[^81]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^82]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^68]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^69]: Introduit par le ch. I de la LF du 19 déc. 1975 (RO 1977 1187; FF 1975 II 114). Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^70]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^71]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^72]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^73]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^74]: Nouvelle teneur selon le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
+[^75]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^76]: Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^77]: Introduit par le ch. I de la LF du 19 déc. 1975 (RO 1977 1187; FF 1975 II 114). Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^78]: Abrogé par le ch. I de la LF du 20 juin 1980, avec effet au 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
+[^79]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4237; FF 2002 4395).
+[^80]: Abrogés par le ch. I de la LF du 20 juin 1980, avec effet au 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
+[^81]: Abrogé par le ch. I de la LF du 19 déc. 1975, avec effet au 1er juil. 1997 (RO 1977 1187; FF 1975 II 114).
+[^82]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
 [^83]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^84]: Introduite par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^84]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
 [^85]: Introduite par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^86]: Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
-[^87]: Abrogé par le ch. I de la LF du 20 juin 1980, avec effet au 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
-[^88]: Nouvelle teneur selon le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
-[^89]: Nouvelle teneur selon l’annexe ch. 26 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^86]: Introduite par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^87]: Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
+[^88]: Abrogé par le ch. I de la LF du 20 juin 1980, avec effet au 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
+[^89]: Nouvelle teneur selon le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
 [^90]: Nouvelle teneur selon l’annexe ch. 26 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^91]: Introduit par l’annexe ch. 8 de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^92]: RS 910.1
-[^93]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021, art. 45b al. 4 depuis le 1er janv. 2022 (RO 2020 5749; 2021 680; FF 2019 4013).
-[^94]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^95]: Nouvelle teneur selon l’annexe ch. 126 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^96]: Abrogé par l’annexe ch. 126 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^97]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^98]: RS 311.0
-[^99]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^100]: Introduit par le ch. I de la LF du 19 déc. 1975 (RO 1977 1187; FF 1975 II 114). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^101]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^102]: RS 313.0
-[^103]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^104]: Nouvelle teneur selon l’annexe 2 de la LF du 16 mars 2012 sur les espèces protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
-[^105]: RS 631.0
-[^106]: RS 641.20
-[^107]: Nouvelle teneur selon le ch. I 34 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^91]: Nouvelle teneur selon l’annexe ch. 26 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^92]: Introduit par l’annexe ch. 8 de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^93]: RS 910.1
+[^94]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021, art. 45b al. 4 depuis le 1er janv. 2022 (RO 2020 5749; 2021 680; FF 2019 4013).
+[^95]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^96]: Nouvelle teneur selon l’annexe ch. 126 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^97]: Abrogé par l’annexe ch. 126 de la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+[^98]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^99]: RS 311.0
+[^100]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^101]: Introduit par le ch. I de la LF du 19 déc. 1975 (RO 1977 1187; FF 1975 II 114). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^102]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^103]: RS 313.0
+[^104]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^105]: Nouvelle teneur selon l’annexe 2 de la LF du 16 mars 2012 sur les espèces protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
+[^106]: RS 631.0
+[^107]: RS 641.20
 [^108]: Nouvelle teneur selon le ch. I 34 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^109]: RS 453
-[^110]: RS 455
-[^111]: [RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II, 2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I]. Voir actuellement la L du 20 juin 2014 (RS 817.0).
-[^112]: RS 922.0
-[^113]: RS 923.0
-[^114]: Nouvelle teneur selon l’annexe ch. II 7 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
-[^115]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^116]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^109]: Nouvelle teneur selon le ch. I 34 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^110]: RS 453
+[^111]: RS 455
+[^112]: [RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II, 2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3. RO 2017 249 annexe ch. I]. Voir actuellement la L du 20 juin 2014 (RS 817.0).
+[^113]: RS 922.0
+[^114]: RS 923.0
+[^115]: Nouvelle teneur selon l’annexe ch. II 7 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
+[^116]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
 [^117]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^118]: Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
-[^119]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^120]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^121]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^118]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^119]: Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008 (RO 2008 2269; FF 2006 6027).
+[^120]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^121]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
 [^122]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^123]: Nouvelle expression selon le ch. I 29 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
-[^124]: Introduit par le ch. I de la LF du 5 oct. 2007 (RO 2008 2269; FF 2006 6027). Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^125]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4237; FF 2002 4395).
-[^126]: Introduit par ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2014 (RO 2008 2269, 2013 943; FF 2006 6027).
-[^127]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er janv. 2014 (RO 2013 907; FF 2011 6479).
-[^128]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^129]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
-[^130]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^131]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4237; FF 2002 4395).
-[^132]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^133]: Introduite par le ch. I de la LF du 20 juin 2003 (RO 2003 4237; FF 2002 4395). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^134]: Introduit par le ch. I de la LF du 16 mars 2012 (RO 2013 907; FF 2011 6479). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
-[^135]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021, sous réserve de l’al. 2, en vigueur depuis le 1er nov. 2022 (RO 2020 5749; 2022 486; FF 2019 4013).
-[^136]: Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
-[^137]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^138]: Nouvelle teneur selon le ch. II 53 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^139]: [RS 9 257; RO 1950 II 1528 art. 12 al. 2 1566, 1954 573 ch. I 1 963 art. 1 al. 1, 1956 138 art. 1 1285, 1959 642]
-[^140]: [RO 1963 181]
-[^141]: Introduit par le ch. I de la LF du 20 juin 1980 (RO 1980 1776; FF 1980 I 477). Abrogé par l’annexe ch. 8 de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
-[^142]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-[^143]: RS 453; FF 2012 3227
-[^144]: La mod. peut être consultée au RO 2013 907.
-[^145]: ACF du 16 déc. 1966
-[^146]: ACF du 15 déc. 1967
+[^123]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^124]: Nouvelle expression selon le ch. I 29 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
+[^125]: Introduit par le ch. I de la LF du 5 oct. 2007 (RO 2008 2269; FF 2006 6027). Abrogé par l’annexe 2 ch. 6 de la LF du 25 sept. 2020 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^126]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4237; FF 2002 4395).
+[^127]: Introduit par ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2014 (RO 2008 2269, 2013 943; FF 2006 6027).
+[^128]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er janv. 2014 (RO 2013 907; FF 2011 6479).
+[^129]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^130]: Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
+[^131]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^132]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4237; FF 2002 4395).
+[^133]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^134]: Introduite par le ch. I de la LF du 20 juin 2003 (RO 2003 4237; FF 2002 4395). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^135]: Introduit par le ch. I de la LF du 16 mars 2012 (RO 2013 907; FF 2011 6479). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5749; FF 2019 4013).
+[^136]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021, sous réserve de l’al. 2, en vigueur depuis le 1er nov. 2022 (RO 2020 5749; 2022 486; FF 2019 4013).
+[^137]: Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
+[^138]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^139]: Nouvelle teneur selon le ch. II 53 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^140]: [RS 9 257; RO 1950 II 1528 art. 12 al. 2 1566, 1954 573 ch. I 1 963 art. 1 al. 1, 1956 138 art. 1 1285, 1959 642]
+[^141]: [RO 1963 181]
+[^142]: Introduit par le ch. I de la LF du 20 juin 1980 (RO 1980 1776; FF 1980 I 477). Abrogé par l’annexe ch. 8 de la LF du 22 mars 2013, avec effet au 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^143]: Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+[^144]: RS 453; FF 2012 3227
+[^145]: La mod. peut être consultée au RO 2013 907.
+[^146]: ACF du 16 déc. 1966
+[^147]: ACF du 15 déc. 1967
