@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Verordnung vom 4. Dezember 2009 über verwaltungspolizeiliche Massnahmen des Bundesamtes für Polizei und über das Informationssystem HOOGAN (VVMH)"
 short: "VVMH"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2009-847-20220601-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2009-847-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Verordnung <br>über verwaltungspolizeiliche Massnahmen <br>des Bundesamtes für Polizei und <br>über das Informationssystem HOOGAN<br>(VVMH)<sup>[^1]</sup>
 
-vom 4. Dezember 2009 (Stand am 1. Juni 2022)
+vom 4. Dezember 2009 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -151,39 +151,39 @@ Auf HOOGAN haben die folgenden Behörden ausschliesslich zu den folgenden Zwecke
   die folgenden Stellen innerhalb von fedpol:
   - 1.[^22] der Bereich Hooliganismus: für den Betrieb von HOOGAN, für das Verfügen von Ausreisebeschränkungen, für den gesetzlich vorgesehenen Informationsaustausch sowie für Analyse- und Lagebeurteilungen,
   - 2. die Einsatzzentrale von fedpol: zur Personenidentifikation im Zusammenhang mit Gewalt an Sportveranstaltungen,
-  - 3. die oder der Datenschutz- und Informationsschutzbeauftragte von <br> fedpol: für die Bearbeitung der Auskunfts- und Löschgesuche für HOOGAN;
+  - 3.[^23] die Datenschutzberaterin oder der Datenschutzberater von fedpol: für die Bearbeitung der Auskunfts- und Löschgesuche für HOOGAN;
 - b. die für die Verhinderung von Gewalt an Sportveranstaltungen verantwortlichen Mitarbeiter und Mitarbeiterinnen der Polizeibehörden der Kantone: für den Erlass von Rayonverboten, Meldeauflagen und Polizeigewahrsam, für die Analyse- und Lagebeurteilung und die Weitergabe von Personendaten an Organisatoren von Sportveranstaltungen in der Schweiz;
 - c. die Dienststellen der Polizeibehörden der Kantone: zur Personenidentifikation im Zusammenhang mit Gewalt an Sportveranstaltungen;
-- d.[^23] die für die Personenkontrolle eingesetzten Mitarbeiter und Mitarbeiterinnen des BAZG: zum Vollzug der Ausreisebeschränkungen und Einreiseverbote;
-- e. …[^24]
+- d.[^24] die für die Personenkontrolle eingesetzten Mitarbeiter und Mitarbeiterinnen des BAZG: zum Vollzug der Ausreisebeschränkungen und Einreiseverbote;
+- e. …[^25]
 
-<sup>2</sup> Für HOOGAN können Berechtigungen für Voll- und Kurzzugriffe erteilt werden. Der Vollzugriff ermöglicht das Lesen, das Erfassen, das Mutieren und das Löschen von Daten. Der Kurzzugriff ermöglicht nur das Lesen von jeweils aktiven Daten im konkreten Fall.[^25]
+<sup>2</sup> Für HOOGAN können Berechtigungen für Voll- und Kurzzugriffe erteilt werden. Der Vollzugriff ermöglicht das Lesen, das Erfassen, das Mutieren und das Löschen von Daten. Der Kurzzugriff ermöglicht nur das Lesen von jeweils aktiven Daten im konkreten Fall.[^26]
 
 <sup>3</sup>
 
 Über den Vollzugriff verfügen:
 
 - a. der Bereich Hooliganismus;
-- b. die für die Verhinderung von Gewalt an Sportveranstaltungen verantwortlichen Mitarbeiter und Mitarbeiterinnen der Polizeibehörden der Kantone und Gemeinden sowie die für die Personenkontrolle eingesetzten Mitarbeiter und Mitarbeiterinnen des BAZG.[^26]
+- b. die für die Verhinderung von Gewalt an Sportveranstaltungen verantwortlichen Mitarbeiter und Mitarbeiterinnen der Polizeibehörden der Kantone und Gemeinden sowie die für die Personenkontrolle eingesetzten Mitarbeiter und Mitarbeiterinnen des BAZG.[^27]
 
 <sup>4</sup>
 
 Über den Kurzzugriff verfügen:
 
 - a. die Einsatzzentrale von fedpol;
-- b. die oder der Datenschutz- und Informationsschutzbeauftragte von fedpol;
+- b.[^28] die Datenschutzberaterin oder der Datenschutzberater von fedpol;
 - c. die Polizeibehörden der Kantone;
-- d.[^27] die für die Personenkontrolle eingesetzten Mitarbeiter und Mitarbeiterinnen des BAZG.
+- d.[^29] die für die Personenkontrolle eingesetzten Mitarbeiter und Mitarbeiterinnen des BAZG.
 
-<sup>5</sup> Der Kurzzugriff der Polizeibehörden der Kantone und des BAZG erfolgt via Schnittstelle im RIPOL.[^28]
+<sup>5</sup> Der Kurzzugriff der Polizeibehörden der Kantone und des BAZG erfolgt via Schnittstelle im RIPOL.[^30]
 
-<sup>6</sup> Die Datenfelder und Bearbeitungsrechte sind im Anhang aufgeführt.[^29]
+<sup>6</sup> Die Datenfelder und Bearbeitungsrechte sind im Anhang aufgeführt.[^31]
 
-<sup>7</sup> Die Behörden nach Absatz 1 stellen sicher, dass die Datenschutz- und Informatiksicherheitsbestimmungen eingehalten werden.[^30]
+<sup>7</sup> Die Behörden nach Absatz 1 stellen sicher, dass die Datenschutz- und Informatiksicherheitsbestimmungen eingehalten werden.[^32]
 
-<sup>8</sup> Die Leiterin oder der Leiter des Bereichs Hooliganismus von fedpol oder deren oder dessen Stellvertreterin oder Stellvertreter entscheidet über individuelle Zugriffsanträge der Behörden nach Absatz 1.[^31]
+<sup>8</sup> Die Leiterin oder der Leiter des Bereichs Hooliganismus von fedpol oder deren oder dessen Stellvertreterin oder Stellvertreter entscheidet über individuelle Zugriffsanträge der Behörden nach Absatz 1.[^33]
 
-<sup>9</sup> Die Verantwortung für HOOGAN liegt beim Bereich Hooliganismus.[^32]
+<sup>9</sup> Die Verantwortung für HOOGAN liegt beim Bereich Hooliganismus.[^34]
 
 ###### Art. 10 Verwendung und Weitergabe der Daten durch Organisatoren <br>von Sportveranstaltungen
 
@@ -224,8 +224,8 @@ Es weist den Empfänger oder die Empfängerin darauf hin, dass:
 
 Für die Gewährleistung der Datensicherheit gelten:
 
-- a. Artikel 20 der Verordnung vom 14. Juni 1993[^33] zum Bundesgesetz über den Datenschutz (VDSG);
-- b.[^34] die Cyberrisikenverordnung vom 27. Mai 2020[^35].
+- a.[^35] die Artikel 1–4 und 6 der Datenschutzverordnung vom 31. August 2022[^36];
+- b.[^37] die Cyberrisikenverordnung vom 27. Mai 2020[^38].
 
 <sup>2</sup>
 
@@ -237,7 +237,7 @@ Fedpol regelt in einem Bearbeitungsreglement:
 
 # 5. Abschnitt: …
 
-###### Art. 14–28[^36]
+###### Art. 14–28[^39]
 
 # 6. Abschnitt: Inkrafttreten
 
@@ -308,17 +308,20 @@ Anhang
 [^20]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^21]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^22]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^23]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^24]: Aufgehoben durch Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
-[^25]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^26]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^23]: Fassung gemäss Anhang 2 Ziff. II 2 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^24]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^25]: Aufgehoben durch Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
+[^26]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^27]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^28]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^29]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^30]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
-[^31]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^32]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012 (AS 2013 1). Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^33]: SR 235.11
-[^34]: Fassung gemäss Anhang Ziff. 1 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^35]: SR 120.73
-[^36]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6781).
+[^28]: Fassung gemäss Anhang 2 Ziff. II 2 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^29]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^30]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^31]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^32]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
+[^33]: Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^34]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012 (AS 2013 1). Fassung gemäss Ziff. I 1 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^35]: Fassung gemäss Anhang 2 Ziff. II 2 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^36]: SR 235.11
+[^37]: Fassung gemäss Anhang Ziff. 1 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^38]: SR 120.73
+[^39]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6781).

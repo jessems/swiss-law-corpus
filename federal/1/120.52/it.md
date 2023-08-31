@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Ordinanza del 4 dicembre 2009 sulle misure di polizia amministrativa dell'Ufficio federale di polizia e sul sistema d'informazione HOOGAN (OMPAH)"
 short: "OMPAH"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2009-847-20220601-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2009-847-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulle misure di polizia amministrativa dell’Ufficio federale di 
 
 (OMPAH)[^1]
 
-del 4 dicembre 2009 (Stato 1° giugno 2022)
+del 4 dicembre 2009 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -153,39 +153,39 @@ Le seguenti autorità possono accedere a HOOGAN esclusivamente per gli scopi seg
   i servizi seguenti di fedpol:
   - 1.[^27] il settore Tifoseria violenta: per gestire HOOGAN, per pronunciare divieti limitati di lasciare la Svizzera, per scambiare informazioni come previsto dalla legge nonché per analizzare e valutare la situazione,
   - 2. la Centrale operativa di fedpol: per identificare le persone in relazione alla violenza in occasione di manifestazioni sportive,
-  - 3. l’Incaricato della protezione dei dati e della protezione delle informazioni di fedpol: per trattare le richieste d’informazione e di cancellazione dei dati registrati in HOOGAN;
-- b.[^28] i collaboratori delle autorità di polizia dei Cantoni responsabili di prevenire la violenza in occasione di manifestazioni sportive: per pronunciare divieti di accedere a un’area determinata, obblighi di presentarsi e fermi preventivi di polizia, per analizzare e valutare la situazione e per trasmettere dati personali agli organizzatori di manifestazioni sportive in Svizzera;
+  - 3.[^28] il consulente per la protezione dei dati di fedpol: per trattare le richieste d’informazione e di cancellazione dei dati registrati in HOOGAN;
+- b.[^29] i collaboratori delle autorità di polizia dei Cantoni responsabili di prevenire la violenza in occasione di manifestazioni sportive: per pronunciare divieti di accedere a un’area determinata, obblighi di presentarsi e fermi preventivi di polizia, per analizzare e valutare la situazione e per trasmettere dati personali agli organizzatori di manifestazioni sportive in Svizzera;
 - c. i servizi delle autorità di polizia dei Cantoni: per identificare le persone in relazione alla violenza in occasione di manifestazioni sportive;
-- d.[^29] i collaboratori dell’UDSC impiegati per il controllo delle persone: per applicare i divieti limitati di lasciare la Svizzera e i divieti di entrata;
-- e.[^30] ...
+- d.[^30] i collaboratori dell’UDSC impiegati per il controllo delle persone: per applicare i divieti limitati di lasciare la Svizzera e i divieti di entrata;
+- e.[^31] ...
 
-<sup>2</sup> Per accedere a HOOGAN può essere concesso un diritto d’accesso integrale o limitato. L’accesso integrale consente di leggere, inserire, modificare e cancellare i dati. L’accesso limitato consente unicamente di leggere i dati attivi al momento della consultazione concernenti un caso concreto.[^31]
+<sup>2</sup> Per accedere a HOOGAN può essere concesso un diritto d’accesso integrale o limitato. L’accesso integrale consente di leggere, inserire, modificare e cancellare i dati. L’accesso limitato consente unicamente di leggere i dati attivi al momento della consultazione concernenti un caso concreto.[^32]
 
 <sup>3</sup>
 
 Beneficiano dell’accesso integrale:
 
 - a. il settore Tifoseria violenta;
-- b. i collaboratori delle autorità di polizia dei Cantoni e dei Comuni responsabili di prevenire la violenza in occasione di manifestazioni sportive nonché i collaboratori dell’UDSC impiegati per il controllo delle persone.[^32]
+- b. i collaboratori delle autorità di polizia dei Cantoni e dei Comuni responsabili di prevenire la violenza in occasione di manifestazioni sportive nonché i collaboratori dell’UDSC impiegati per il controllo delle persone.[^33]
 
 <sup>4</sup>
 
 Beneficiano dell’accesso limitato:
 
 - a. la Centrale operativa di fedpol;
-- b. l’Incaricato della protezione dei dati e della protezione delle informazioni di fedpol;
+- b.[^34] il consulente per la protezione dei dati di fedpol;
 - c. le autorità di polizia dei Cantoni;
-- d.[^33] i collaboratori dell’UDSC impiegati per il controllo delle persone.
+- d.[^35] i collaboratori dell’UDSC impiegati per il controllo delle persone.
 
-<sup>5</sup> L’accesso limitato delle autorità di polizia dei Cantoni e dell’UDSC funziona per mezzo di un’interfaccia in RIPOL.[^34]
+<sup>5</sup> L’accesso limitato delle autorità di polizia dei Cantoni e dell’UDSC funziona per mezzo di un’interfaccia in RIPOL.[^36]
 
-<sup>6</sup> I campi di dati e i diritti di trattamento sono elencati nell’allegato.[^35]
+<sup>6</sup> I campi di dati e i diritti di trattamento sono elencati nell’allegato.[^37]
 
-<sup>7</sup> Le autorità di cui al capoverso 1 garantiscono il rispetto delle disposizioni applicabili in materia di protezione dei dati e di sicurezza informatica.[^36]
+<sup>7</sup> Le autorità di cui al capoverso 1 garantiscono il rispetto delle disposizioni applicabili in materia di protezione dei dati e di sicurezza informatica.[^38]
 
-<sup>8</sup> Il capo del settore Tifoseria violenta di fedpol o il suo supplente decide in merito alle richieste d’accesso individuali delle autorità di cui al capoverso 1.[^37]
+<sup>8</sup> Il capo del settore Tifoseria violenta di fedpol o il suo supplente decide in merito alle richieste d’accesso individuali delle autorità di cui al capoverso 1.[^39]
 
-<sup>9</sup> La responsabilità per HOOGAN è assunta dal settore Tifoseria violenta.[^38]
+<sup>9</sup> La responsabilità per HOOGAN è assunta dal settore Tifoseria violenta.[^40]
 
 ###### Art. 10 Utilizzazione e trasmissione dei dati da parte di organizzatori di manifestazioni sportive
 
@@ -226,8 +226,8 @@ Fedpol avverte il destinatario che:
 
 La sicurezza dei dati è retta:
 
-- a. dall’articolo 20 dell’ordinanza del 14 giugno 1993[^39] relativa alla legge federale sulla protezione dei dati (OLPD);
-- b.[^40] dall’ordinanza del 27 maggio 2020[^41] sui ciber-rischi.
+- a.[^41] dagli articoli 1–4 e 6 dell’ordinanza del 31 agosto 2022[^42] sulla protezione dei dati;
+- b.[^43] dall’ordinanza del 27 maggio 2020[^44] sui ciber-rischi.
 
 <sup>2</sup>
 
@@ -239,7 +239,7 @@ Fedpol disciplina in un regolamento sul trattamento dei dati:
 
 # Sezione 5: ...
 
-###### Art. 14 a28[^42]
+###### Art. 14 a28[^45]
 
 # Sezione 6: Entrata in vigore
 
@@ -314,18 +314,21 @@ Allegato
 [^25]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
 [^26]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
 [^27]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^28]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^28]: Nuovo testo giusta l’all. 2 n. II 2 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^29]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^30]: Abrogata dal n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
-[^31]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
-[^32]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^30]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^31]: Abrogata dal n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, con effetto dal 1° giu. 2022 (RU 2022 301).
+[^32]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
 [^33]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^34]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^35]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
-[^36]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
-[^37]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^38]: Introdotto dal n. I dell’O del 14 dic. 2012 (RU 2013 1). Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^39]: RS 235.11
-[^40]: Nuovo testo giusta l’all. n. 1 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^41]: RS 120.73
-[^42]: Abrogati dall’appendice 2 n. 1 dell’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6781).
+[^34]: Nuovo testo giusta l’all. 2 n. II 2 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^35]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^36]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^37]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^38]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
+[^39]: Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^40]: Introdotto dal n. I dell’O del 14 dic. 2012 (RU 2013 1). Nuovo testo giusta il n. I 1 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^41]: Nuovo testo giusta l’all. 2 n. II 2 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^42]: RS 235.11
+[^43]: Nuovo testo giusta l’all. n. 1 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^44]: RS 120.73
+[^45]: Abrogati dall’appendice 2 n. 1 dell’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6781).
