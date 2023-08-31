@@ -4,8 +4,8 @@ sr: "810.212.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/609"
 title: "Ordinanza del 18 ottobre 2017 concernente il programma nazionale di trapianto incrociato tra vivi (Ordinanza sul trapianto incrociato tra vivi)"
 lang: "it"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/609/20171115/it/xml/fedlex-data-admin-ch-eli-cc-2017-609-20171115-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/609/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2017-609-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente il programma nazionale <br>di trapianto incrociato tra 
 
 (Ordinanza sul trapianto incrociato tra vivi)
 
-del 18 ottobre 2017 (Stato 15 novembre 2017) (Stato 15 novembre 2017)
+del 18 ottobre 2017 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -237,15 +237,15 @@ SwissKiPaDoS contiene i dati di cui all’articolo 5 e i dati generati durante l
 
 ###### Art. 21 Compiti dell’UFSP
 
-<sup>1</sup> In qualità di detentore della banca dati, l’UFSP è responsabile di SwissKiPaDoS. Risponde della sicurezza di SwissKiPaDoS e della legittimità del trattamento dei dati personali.
+<sup>1</sup> L’UFSP è titolare di SwissKiPaDoS.[^8] Risponde della sicurezza di SwissKiPaDoS e della legittimità del trattamento dei dati personali.
 
-<sup>2</sup> L’articolo 34*c* capoverso 2 lettere b–f dell’ordinanza del 16 marzo 2007[^8] sull’attribuzione di organi si applica per analogia.
+<sup>2</sup> L’articolo 34*c* capoverso 2 lettere b–f dell’ordinanza del 16 marzo 2007[^9] sull’attribuzione di organi si applica per analogia.
 
 ###### Art. 22 Compiti del servizio nazionale di attribuzione
 
 <sup>1</sup> Il servizio nazionale di attribuzione garantisce la programmazione e, d’intesa con l’UFSP, l’ulteriore sviluppo di SwissKiPaDoS.
 
-<sup>2</sup> L’articolo 34*d* dell’ordinanza del 16 marzo 2007[^9] sull’attribuzione di organi si applica per analogia.
+<sup>2</sup> L’articolo 34*d* dell’ordinanza del 16 marzo 2007[^10] sull’attribuzione di organi si applica per analogia.
 
 ###### Art. 23 Registrazione dei dati
 
@@ -274,11 +274,11 @@ Per adempiere i loro compiti, i servizi qui appresso possono consultare online i
 
 ###### Art. 25 Persone autorizzate all’accesso e diritti di trattamento
 
-L’accesso ai dati di SwissKiPaDoS da parte dei collaboratori del servizio nazionale di attribuzione, dei centri di trapianto e dell’UFSP è retto dall’articolo 34*g* dell’ordinanza del 16 marzo 2007[^10] sull’attribuzione di organi.
+L’accesso ai dati di SwissKiPaDoS da parte dei collaboratori del servizio nazionale di attribuzione, dei centri di trapianto e dell’UFSP è retto dall’articolo 34*g* dell’ordinanza del 16 marzo 2007[^11] sull’attribuzione di organi.
 
 ###### Art. 26 Protezione dei dati
 
-La sicurezza dei dati, la registrazione in protocolli, la conservazione dei dati, il diritto d’accesso e di rettifica nonché il trattamento dei dati per scopi di ricerca sono retti dagli articoli 34*i*–*k* e 34*m* dell’ordinanza del 16 marzo 2007[^11] sull’attribuzione di organi.
+La sicurezza dei dati, la registrazione in protocolli, la conservazione dei dati, il diritto d’accesso e di rettifica nonché il trattamento dei dati per scopi di ricerca sono retti dagli articoli 34*i*–*k* e 34*m* dell’ordinanza del 16 marzo 2007[^12] sull’attribuzione di organi.
 
 ###### Art. 27 Interfaccia con SOAS
 
@@ -320,7 +320,8 @@ La presente ordinanza entra in vigore il 15 novembre 2017.
 [^5]: RS 810.212.41
 [^6]: RS 810.212.4
 [^7]: RS 810.212.4
-[^8]: RS 810.212.4
+[^8]: Nuovo testo giusta l’all. 2 n. II 93 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^9]: RS 810.212.4
 [^10]: RS 810.212.4
 [^11]: RS 810.212.4
+[^12]: RS 810.212.4
