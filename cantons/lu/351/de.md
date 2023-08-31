@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230785/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/237039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,13 +13,13 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. Juli 2023)
+vom 6. April 2004 (Stand 1. September 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 4sexies Absatz 3, 4septies Absatz 4, 4octies Absatz 3,
 4novies Absatz 3, 13b Absatz 5, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die
 Luzerner Polizei vom 27. Januar 19981, auf § 81 des Personalgesetzes vom 26. Juni
-20012 und auf Artikel 7 des Polizeikonkordats Zentralschweiz vom 6. November 2009 3,
+20012 und auf Artikel 7 des Polizeikonkordats Zentralschweiz vom 6. November 20093,
 auf Antrag des Justiz- und Sicherheitsdepartementes, *
 beschliesst:
 
@@ -30,9 +30,10 @@ Zuständigkeit
 Zuständiges Departement gemäss dem Gesetz über die Luzerner Polizei vom 27. Januar 19984 ist das Justiz- und Sicherheitsdepartement.
 1
 
+2
+
 Dieses ist auch für Begehren im Rahmen von interkantonalen Unterstützungseinsätzen
 zuständig. Bei Dringlichkeit trifft die Luzerner Polizei die unaufschiebbaren Massnahmen. *
-2
 
 1
 2
@@ -62,6 +63,8 @@ zusammen mit den zuständigen Dienststellen die Aufgaben der Umweltschutz-, der
 Gewässerschutz- und der Veterinärpolizei wahr.
 1
 
+2
+
 Die Luzerner Polizei ist zuständig für *
 a. * Massnahmen nach dem Bundesgesetz über Massnahmen zur Wahrung der inneren
 Sicherheit (BWIS) vom 21. März 19975; insbesondere beantragt sie beim zuständigen Bundesamt Ausreisebeschränkungen und Massnahmen zur Verhinderung
@@ -77,21 +80,19 @@ Absätze 2–4, 3b und 4–9 sowie Meldungen nach Artikel 13 Absatz 3 des Konkor
 3
 Die in Anwendung des BWIS und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19728 angefochten werden. Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS,
 im Konkordat oder im Gesetz über die Luzerner Polizei. *
-2
+4
 
 Die Luzerner Polizei nimmt die Aufgaben gemäss der Interkantonalen Vereinbarung
 über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von
 Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 20099 wahr, soweit diese Aufgaben
 nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS-Aussenstelle Zentralschweiz. *
-4
-
 5
 
 …*
 
-Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 2015 10. *
 6
 
+Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 201510. *
 5
 6
 7
@@ -110,9 +111,10 @@ Nr. 351
 
 3
 
+7
+
 Das Polizeikommando kann die Überwachung des Post- und Fernmeldeverkehrs anordnen, um eine verurteilte Person zu finden (Art. 36 und 37 Bundesgesetz betreffend
 die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 201611). Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes. *
-7
 
 § 2a *
 
@@ -136,9 +138,10 @@ Zusammenarbeit zwischen der Luzerner Polizei, anderen Behörden sowie Dritten be
 Gefährdungsmeldungen nach § 13b des Gesetzes über die Luzerner Polizei.
 1
 
+2
+
 Innerhalb des Departementssekretariates sind einzig die Mitarbeitenden der Anlaufstelle Kantonales Bedrohungsmanagement berechtigt, die Personendaten gemäss § 13b des
 Gesetzes über die Luzerner Polizei einzusehen und zu bearbeiten.
-2
 
 § 3b *
 
@@ -147,6 +150,8 @@ Analysesysteme zur seriellen Kriminalität unterstützen die Luzerner Polizei da
 zu erkennen und in der Folge polizeiliche Massnahmen darauf abzustimmen. Die Ergebnisse der Analyse dürfen in Echtzeit auf verschiedenen elektronischen Geräten angezeigt
 werden.
 1
+
+2
 
 In den Analysesystemen können folgende Kategorien von Daten bearbeitet werden:
 a.
@@ -164,8 +169,6 @@ Geburtsdatum,
 Identifikationsnummer in Ausweispapieren,
 4.
 Heimat- und Geburtsort sowie Nationalität,
-2
-
 11
 
 SR 780.1
@@ -270,10 +273,11 @@ sich der Inhalt der Datenbanken, deren Daten ausgetauscht werden können, nach d
 Bundesrecht.
 1
 
+3
+
 Die Angehörigen der Luzerner Polizei haben Zugriff auf die polizeiliche Abfrageplattform nach Absatz 1a, soweit sie Zugriffsberechtigung zu den einzelnen Systemen haben.
 Die Zugriffsberechtigungen auf das Ermittlungssystem des Bundes sind im Bundesrecht
 geregelt.
-3
 
 § 3e *
 
@@ -283,6 +287,8 @@ sowie deren mögliche Entwicklungen in den Bereichen Umwelt, Gefahren, Bedrohung
 polizeiliche Mittel und Mittel der Blaulichtorganisationen von anderen Kantonen dargestellt. Das Lagebild darf in Echtzeit auf verschiedenen elektronischen Geräten angezeigt
 werden.
 1
+
+2
 
 In den Systemen zur Darstellung von Lagebildern können folgende Kategorien von
 Daten bearbeitet werden:
@@ -306,18 +312,18 @@ i.
 Bewachungsaufträge,
 j.
 Lagerapport für die strategische Polizeiführung.
-2
 
 6
 
 Nr. 351
+
+3
 
 Die Luzerner Polizei legt die Zugriffsberechtigungen auf Inhalte des Lagebildes für die
 einzelnen Benutzerrollen in einem Informationssicherheits- und Datenschutzkonzept fest. Als intern klassifizierte Inhalte können von allen Angehörigen der Luzerner
 Polizei eingesehen werden, die Zugriff auf die Stammdatenbank der Luzerner Polizei
 haben. Die Einsicht in sensible Daten, namentlich in besonders schützenswerte Personendaten, sowie weiter gehende Datenbearbeitungsrechte sind speziell bezeichneten
 Angehörigen der Luzerner Polizei vorbehalten.
-3
 
 2 Dienstrechtliche Vorschriften
 § 4
@@ -468,11 +474,9 @@ Pfaffnau: Pfaffnau, Roggliswil
 Ruswil: Ruswil, Buttisholz, Grosswangen
 6. * Wolhusen: Wolhusen, Werthenstein
 Polizeiregion Entlebuch mit folgenden Postenkreisen und zugeteilten Gemeinden:
-1.
-Schüpfheim: Schüpfheim
-2.
-Entlebuch: Entlebuch, Doppleschwand, Hasle, Romoos
-3. * Escholzmatt: Escholzmatt-Marbach
+1. * Schüpfheim: Schüpfheim, Entlebuch, Escholzmatt-Marbach, Doppleschwand, Hasle, Romoos
+2. * …
+3. * …
 4.
 Sörenberg: Flühli
 
@@ -484,17 +488,18 @@ Den Angestellten, welche die in § 11 aufgeführten Funktionen bei der Luzerner 
 ausüben, können bestimmte Dienstgrade zugewiesen werden.
 1
 
+2
+
 Bei der Luzerner Polizei gibt es folgende Grade:
 a.
 Anwärter
-b.
-Polizist
-2
 
 Nr. 351
 
 9
 
+b.
+Polizist
 c.
 Gefreiter
 d.
@@ -550,9 +555,10 @@ Oberleutnant, Hauptmann, Major, Oberstleutnant
 2
 Ist zur Ausübung einer Tätigkeit ein höherer Dienstgrad angezeigt, kann die zuständige
 Wahlbehörde in Einzelfällen nach eigenem Ermessen einen höheren Dienstgrad zuweisen.
+3
+
 Der Dienstgrad der Kommandantin oder des Kommandanten wird von der Vorsteherin
 oder vom Vorsteher des Justiz- und Sicherheitsdepartementes festgelegt.
-3
 
 § 12
 
@@ -561,10 +567,11 @@ Werden Angestellte infolge Veränderung ihrer beruflichen Tätigkeit in eine tie
 Funktion eingereiht, behalten sie in der Regel den erworbenen Dienstgrad.
 1
 
+2
+
 Werden Angestellte wegen Verletzung von Dienstpflichten oder wegen Nichterfüllens
 der Leistungserwartung in eine tiefere Funktion eingereiht, kann deren Dienstgrad der
 neuen Funktion angepasst werden.
-2
 
 10
 
@@ -587,13 +594,14 @@ Abs. 5 StPO).
 
 6 Gewerbsmässige Gefahrenabwehr
 § 14
+1
+
 Ist die Gesuchstellerin eine juristische Person, hat deren Vertreterin oder Vertreter die
 Bewilligungsvoraussetzungen nach § 30 des Gesetzes über die Luzerner Polizei zu erfüllen.
-1
+2
 
 Juristische Personen haben Änderungen ihres Personalbestands der Luzerner Polizei
 unaufgefordert innert zehn Tagen zu melden.
-2
 
 7 Schlussbestimmungen
 § 15
@@ -944,6 +952,9 @@ Element
 § 9 Abs. 1, g., 3.
 § 9 Abs. 1, g., 4.
 § 9 Abs. 1, g., 6.
+§ 9 Abs. 1, h., 1.
+§ 9 Abs. 1, h., 2.
+§ 9 Abs. 1, h., 3.
 § 9 Abs. 1, h., 3.
 Titel 5
 § 13
@@ -957,7 +968,10 @@ Beschlussdatum
 20.08.2019
 25.04.2023
 13.12.2005
+25.04.2023
+25.04.2023
 04.12.2012
+25.04.2023
 14.12.2010
 14.12.2010
 14.12.2010
@@ -969,7 +983,10 @@ Inkrafttreten
 01.01.2020
 01.07.2023
 01.01.2006
+01.09.2023
+01.09.2023
 01.01.2013
+01.09.2023
 01.01.2011
 01.01.2011
 01.01.2011
@@ -982,6 +999,9 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
+geändert
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -993,7 +1013,10 @@ G 2012 349
 G 2019-036
 G 2023-040
 G 2005 501
+G 2023-040
+G 2023-040
 G 2012 349
+G 2023-040
 G 2010 358
 G 2010 358
 G 2010 358
@@ -1325,6 +1348,9 @@ Beschlussdatum
 25.04.2023
 25.04.2023
 25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
 
 Nr. 351
 Inkrafttreten
@@ -1338,6 +1364,9 @@ Inkrafttreten
 01.07.2023
 01.07.2023
 01.07.2023
+01.09.2023
+01.09.2023
+01.09.2023
 
 Element
 § 3b
@@ -1350,6 +1379,9 @@ Element
 § 8 Abs. 1, e.
 § 9 Abs. 1, g., 1.
 § 9 Abs. 1, g., 4.
+§ 9 Abs. 1, h., 1.
+§ 9 Abs. 1, h., 2.
+§ 9 Abs. 1, h., 3.
 
 Änderung
 eingefügt
@@ -1362,12 +1394,18 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+aufgehoben
+aufgehoben
 
 Fundstelle G
 G 2022-081
 G 2022-081
 G 2022-081
 G 2022-081
+G 2023-040
+G 2023-040
+G 2023-040
 G 2023-040
 G 2023-040
 G 2023-040
