@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV)"
 short: "FDV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2007-166-20230101-de-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-166-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Fernmeldedienste
 
 (FDV)
 
-vom 9. März 2007 (Stand am 1. Januar 2023)
+vom 9. März 2007 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -755,17 +755,17 @@ Ein Schlichtungsbegehren ist nur zulässig, wenn:
 
 <sup>2</sup> Personen, die für die Schlichtungsstelle eine Aufgabe erfüllen, sind an das Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches[^89] gebunden.[^90]
 
-<sup>3</sup> Die Schlichtungsstelle kann das BAKOM ersuchen, ihr persönliche Informationen zu übermitteln, die sich für die Streitbeilegung als nötig erweisen. Insbesondere kann sie es um Informationen über administrative oder strafrechtliche Verfolgungen und Sanktionen gegen eine Anbieterin von Fernmelde- oder Mehrwertdiensten ersuchen.
+<sup>3</sup> Die Schlichtungsstelle kann das BAKOM ersuchen, ihr persönliche Informationen zu übermitteln, die sich für die Streitbeilegung als nötig erweisen. Insbesondere kann sie es um Informationen über verwaltungs- und strafrechtliche Verfolgungen oder Sanktionen gegen eine Anbieterin von Fernmelde- oder Mehrwertdiensten ersuchen.[^91]
 
 <sup>4</sup> Die Schlichtungsstelle kann ihre Schlichtungsvorschläge vollständig oder teilweise im Internet veröffentlichen, ohne Hinweise auf die Identität der Parteien zu geben. Sie veröffentlicht eine Zusammenfassung ihrer wichtigsten Vorschläge.
 
-<sup>4bis</sup> Sie kann Statistiken über die Fallzahlen aufgeschlüsselt nach Anbieterinnen von Fernmelde- und Mehrwertdiensten veröffentlichen.[^91]
+<sup>4bis</sup> Sie kann Statistiken über die Fallzahlen aufgeschlüsselt nach Anbieterinnen von Fernmelde- und Mehrwertdiensten veröffentlichen.[^92]
 
-<sup>5</sup> Sie muss einer neuen Beauftragten oder dem BAKOM die persönlichen Daten, über die sie zum Zeitpunkt der Einstellung ihrer Schlichtungstätigkeit verfügt, unentgeltlich mitteilen.[^92]
+<sup>5</sup> Sie muss einer neuen Beauftragten oder dem BAKOM die persönlichen Daten, über die sie zum Zeitpunkt der Einstellung ihrer Schlichtungstätigkeit verfügt, unentgeltlich mitteilen.[^93]
 
 ###### Art. 49 Finanzierung
 
-<sup>1</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) oder die Beauftragte setzt die Verfahrensgebühren und die anderen Einnahmequellen zur Finanzierung der Schlichtungsstelle fest.[^93]
+<sup>1</sup> Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) oder die Beauftragte setzt die Verfahrensgebühren und die anderen Einnahmequellen zur Finanzierung der Schlichtungsstelle fest.[^94]
 
 <sup>2</sup> Die von den Kundinnen und Kunden verlangte Verfahrensgebühr muss gering sein, ausser bei offensichtlich missbräuchlich eingeleiteten Schlichtungsverfahren.
 
@@ -796,7 +796,7 @@ Stellt das BAKOM fest, dass die Beauftragte ihre Verpflichtungen nicht erfüllt,
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 51[^94] Berechtigung
+###### Art. 51[^95] Berechtigung
 
 Zum Zugang zu den Einrichtungen und Diensten der marktbeherrschenden Anbieterin berechtigt sind alle Anbieterinnen von Fernmeldediensten.
 
@@ -804,13 +804,13 @@ Zum Zugang zu den Einrichtungen und Diensten der marktbeherrschenden Anbieterin 
 
 <sup>1</sup> Die marktbeherrschende Anbieterin gewährt anderen Anbieterinnen den Zugang zu ihren Einrichtungen und Diensten sowie zu den dazugehörigen Informationen auf nichtdiskriminierende Weise.
 
-<sup>2</sup> Andere Anbieterinnen dürfen nicht schlechter gestellt werden als Geschäftseinheiten, Tochterfirmen oder andere Partnerinnen der marktbeherrschenden Anbieterin.[^95]
+<sup>2</sup> Andere Anbieterinnen dürfen nicht schlechter gestellt werden als Geschäftseinheiten, Tochterfirmen oder andere Partnerinnen der marktbeherrschenden Anbieterin.[^96]
 
-<sup>2bis</sup> Die Differenz zwischen den von der marktbeherrschenden Anbieterin angebotenen Zugangspreisen und ihren Endkundenpreisen muss einer vergleichbaren, effizienten Anbieterin erlauben, kostendeckende Erträge zu erwirtschaften.[^96]
+<sup>2bis</sup> Die Differenz zwischen den von der marktbeherrschenden Anbieterin angebotenen Zugangspreisen und ihren Endkundenpreisen muss einer vergleichbaren, effizienten Anbieterin erlauben, kostendeckende Erträge zu erwirtschaften.[^97]
 
 <sup>3</sup> Die marktbeherrschende Anbieterin darf nur die technischen Reserven vorsehen, die für den aktuellen Betrieb, Unterhalt und Ersatz ihrer eigenen Anlagen nötig sind. Auf Verlangen muss sie den anderen Anbieterinnen die Besichtigung ihrer Anlagen erlauben und gegebenenfalls schriftlich begründen, weshalb die Kapazitäten nicht ausreichen.
 
-<sup>4</sup> Sie bearbeitet die Bestellungen anderer Anbieterinnen unverzüglich in der Reihenfolge des Eingangs. Sie kann eine Bestellung zurückweisen, wenn begründete Zweifel daran bestehen, dass diese dem tatsächlichen Bedarf der anderen Anbieterin entspricht.[^97]
+<sup>4</sup> Sie bearbeitet die Bestellungen anderer Anbieterinnen unverzüglich in der Reihenfolge des Eingangs. Sie kann eine Bestellung zurückweisen, wenn begründete Zweifel daran bestehen, dass diese dem tatsächlichen Bedarf der anderen Anbieterin entspricht.[^98]
 
 ###### Art. 53 Transparenz
 
@@ -824,7 +824,7 @@ Zum Zugang zu den Einrichtungen und Diensten der marktbeherrschenden Anbieterin 
 
 <sup>5</sup> Die marktbeherrschende Anbieterin veröffentlicht regelmässig eine Statistik über die von ihr erbrachten Zugangs- und Kollokationsdienstleistungen mit den relevanten Angaben zu Nachfrage, tatsächlicher Verfügbarkeit und Bereitstellungsfristen. Sind Dienstleistungen vergleichbar, vergleicht sie die Angaben zu ihren eigenen Kundinnen und Kunden mit denjenigen für andere Anbieterinnen.
 
-###### Art. 54[^98] Kostenorientierte Preisgestaltung: Grundsatz
+###### Art. 54[^99] Kostenorientierte Preisgestaltung: Grundsatz
 
 <sup>1</sup> Die Zugangspreise dürfen höchstens den Kosten entsprechen, die mit der Gewährung des Zugangs zu Diensten und Einrichtungen im Sinne von Artikel 11 Absatz 1 FMG in einem kausalen Zusammenhang stehen (relevant costs).
 
@@ -834,12 +834,12 @@ Wo nicht anders bestimmt, beruht die Berechnung auf den Kosten, die einer effizi
 
 - a. Die Kosten entsprechen den Wiederbeschaffungskosten von modernen, funktionsäquivalenten Anlagen (modern equivalent assets, MEA).
 - b. Berücksichtigt werden die langfristigen Zusatzkosten der in Anspruch genommenen Netzkomponenten und die langfristigen Zusatzkosten, die ausschliesslich durch Zugangsdienstleistungen hervorgerufen werden (long run incremental costs, LRIC).
-- c.[^99] Es sind die relevanten anteiligen gemeinsamen Kosten sowie ein konstanter Zusatz für die Gemeinkosten hinzuzurechnen.
+- c.[^100] Es sind die relevanten anteiligen gemeinsamen Kosten sowie ein konstanter Zusatz für die Gemeinkosten hinzuzurechnen.
 - d. Dazu kommt ein branchenüblicher Kapitalertrag für die eingesetzten Investitionen.
 
 <sup>3</sup> Die Zugangsdienstleistungen sind getrennt von den übrigen Diensten abzurechnen und in Rechnung zu stellen.
 
-###### Art. 54a[^100] Kostenorientierte Preisgestaltung: <br>Bewertung von Kabelkanalisationen
+###### Art. 54a[^101] Kostenorientierte Preisgestaltung: <br>Bewertung von Kabelkanalisationen
 
 <sup>1</sup> Die Kosten der Kabelkanalisationen werden gestützt auf die Kosten der marktbeherrschenden Anbieterin zur Erhaltung und Anpassung der Kabelkanalisationen bestimmt.
 
@@ -854,17 +854,17 @@ Als eingesetztes Kapital gilt das durchschnittlich gebundene Kapital; dieses ber
 - a. Im ersten Berechnungsjahr wird das durchschnittlich gebundene Kapital berechnet, indem die Hälfte der Wiederbeschaffungsinvestition einer effizienten Anbieterin in die Kabelkanalisationsinfrastruktur um die Infrastrukturerhaltungs- und -anpassungsrate reduziert und um die im Vorjahr durch die marktbeherrschende Anbieterin getätigten Investitionen erhöht wird.
 - b. In den Folgejahren wird das durchschnittlich gebundene Kapital berechnet, indem der Vorjahreswert mit einem gemittelten Produktionskostenindex für die Sparten Werkleitungs- und Belagsbau im Verhältnis von 7:3 indexiert wird; dieser Wert wird anschliessend um die Infrastrukturerhaltungs- und -anpassungsrate reduziert und um die im Vorjahr durch die marktbeherrschende Anbieterin getätigten Investitionen erhöht.
 
-###### Art. 54b[^101] Kostenorientierte Preisgestaltung: Preisuntergrenze
+###### Art. 54b[^102] Kostenorientierte Preisgestaltung: Preisuntergrenze
 
 <sup>1</sup> Für die nach den Artikeln 54 und 54*a* berechneten Zugangspreise gilt eine Preisuntergrenze.
 
 <sup>2</sup> Die Preisuntergrenze entspricht den Kosten einer effizienten Anbieterin, die sich zusammensetzen aus den kurzfristigen Zusatzkosten der in Anspruch genommenen Netzkomponenten, den kurzfristigen Zusatzkosten, die ausschliesslich durch Zugangsdienstleistungen hervorgerufen werden, sowie den gemeinsamen Kosten und den Gemeinkosten (short run incremental costs plus, SRIC+).
 
-###### Art. 54c[^102] Kostenorientierte Preisgestaltung: preisliche Diskriminierung
+###### Art. 54c[^103] Kostenorientierte Preisgestaltung: preisliche Diskriminierung
 
 Führt die Anwendung der Artikel 54–54*b* dazu, dass im Sinne von Artikel 52 Absatz 2<sup>bis</sup> keine kostendeckenden Erträge möglich sind, so werden die betreffenden Zugangspreise berechnet, indem die Umsätze, welche die marktbeherrschende Anbieterin mit den auf Basis der jeweiligen Zugangsform erbrachten Endkundendiensten erzielt, um die nachgelagerten Kosten für die Bereitstellung dieser Dienste reduziert und anschliessend auf eine Einheit heruntergebrochen werden (retail minus).
 
-###### Art. 55[^103] Schnittstellen
+###### Art. 55[^104] Schnittstellen
 
 <sup>1</sup> Das BAKOM veröffentlicht einen Katalog der für den Zugang empfohlenen Schnittstellen und ihrer technischen Spezifikationen. Dabei sind international harmonisierte Schnittstellen zu bevorzugen.
 
@@ -924,11 +924,11 @@ Ist für die Bestimmung der Wiederbeschaffungskosten einer modernen funktionsäq
 - a. Der Wertunterschied der Anlagen leitet sich aus den unterschiedlichen Erträgen ab, die auf dem Endkundenmarkt erzielt werden können, unter Berücksichtigung unterschiedlicher variabler nachgelagerter Kosten (variable downstream costs).
 - b. Die unterschiedlichen Ertragsmöglichkeiten und die variablen nachgelagerten Kosten beziehen sich auf Dienste und Dienstebündel, die mit den unterschiedlichen Anlagen bereitgestellt werden.
 - c. Aus den unterschiedlichen Werten ist ein Quotient zu bilden, der im Zähler aus dem Wert der auf Doppelader-Metallleitungen basierenden Anlage und im Nenner aus dem Wert der modernen, funktionsäquivalenten Anlage besteht (Quotientenmethode).
-- d. Die Wiederbeschaffungskosten ergeben sich durch Multiplikation des Quotienten mit den Wiederbeschaffungskosten der modernen funktionsäquivalenten Anlage.[^104]
+- d. Die Wiederbeschaffungskosten ergeben sich durch Multiplikation des Quotienten mit den Wiederbeschaffungskosten der modernen funktionsäquivalenten Anlage.[^105]
 
-<sup>4</sup> Beim Zugang zum Teilabschnitt darf die marktbeherrschende Anbieterin in ihren Anlagen mit Verteilausrüstungen jene Platzreserven frei halten, die sie benötigt, um die in naher Zukunft zu erwartende Nachfrage ihrer Kundinnen und Kunden nach den über die Verteilanlage erbrachten Diensten zu befriedigen. Sie legt die erwartete Nachfrage und die Platzreserven auf Anfrage hin offen und begründet sie.[^105]
+<sup>4</sup> Beim Zugang zum Teilabschnitt darf die marktbeherrschende Anbieterin in ihren Anlagen mit Verteilausrüstungen jene Platzreserven frei halten, die sie benötigt, um die in naher Zukunft zu erwartende Nachfrage ihrer Kundinnen und Kunden nach den über die Verteilanlage erbrachten Diensten zu befriedigen. Sie legt die erwartete Nachfrage und die Platzreserven auf Anfrage hin offen und begründet sie.[^106]
 
-###### Art. 59 und 60[^106]
+###### Art. 59 und 60[^107]
 
 ###### Art. 61 Interkonnektion
 
@@ -948,7 +948,7 @@ Die marktbeherrschende Anbieterin des öffentlichen Telefondienstes bietet minde
 - c. den Zugang zu den Mehrwertdiensten 08xx und 09xx;
 - d. die physische Verbindung von Fernmeldeanlagen verschiedener Anbieterinnen, die für die Verbindung von Diensten notwendig ist.
 
-<sup>3</sup> Die marktbeherrschende Anbieterin bietet nebst den minuten- und anrufbasierten Zugangspreisen auch kapazitätsbasierte Zugangspreise (capacity based charges) an, entsprechend der von der Interkonnektionspartnerin maximal beanspruchten Bandbreite.[^107]
+<sup>3</sup> Die marktbeherrschende Anbieterin bietet nebst den minuten- und anrufbasierten Zugangspreisen auch kapazitätsbasierte Zugangspreise (capacity based charges) an, entsprechend der von der Interkonnektionspartnerin maximal beanspruchten Bandbreite.[^108]
 
 <sup>4</sup>
 
@@ -956,7 +956,7 @@ Ist für die Bestimmung der Wiederbeschaffungskosten einer modernen funktionsäq
 
 - a. Bei der erstmaligen Preisbestimmung werden die Kosten gemäss Artikel 54 Absatz 2 zu zwei Dritteln nach Massgabe der letztmals verwendeten, bisherigen Anlage und zu einem Drittel nach Massgabe der neuen Anlage bestimmt.
 - b. Im nachfolgenden Jahr werden die Kosten gemäss Artikel 54 Absatz 2 zu einem Drittel nach Massgabe der letztmals verwendeten, bisherigen Anlage und zu zwei Dritteln nach Massgabe der neuen Anlage bestimmt.
-- c. In den Folgejahren werden die Kosten gemäss Artikel 54 Absatz 2 vollumfänglich nach Massgabe der neuen Anlage bestimmt.[^108]
+- c. In den Folgejahren werden die Kosten gemäss Artikel 54 Absatz 2 vollumfänglich nach Massgabe der neuen Anlage bestimmt.[^109]
 
 ###### Art. 62 Mietleitungen
 
@@ -974,7 +974,7 @@ Ist für die Bestimmung der Wiederbeschaffungskosten einer modernen funktionsäq
 
 - a. Bei der erstmaligen Preisbestimmung werden die Kosten gemäss Artikel 54 Absatz 2 zu zwei Dritteln nach Massgabe der letztmals verwendeten, bisherigen Anlage und zu einem Drittel nach Massgabe der neuen Anlage bestimmt.
 - b. Im nachfolgenden Jahr werden die Kosten gemäss Artikel 54 Absatz 2 zu einem Drittel nach Massgabe der letztmals verwendeten, bisherigen Anlage und zu zwei Dritteln nach Massgabe der neuen Anlage bestimmt.
-- c. In den Folgejahren werden die Kosten gemäss Artikel 54 Absatz 2 vollumfänglich nach Massgabe der neuen Anlage bestimmt.[^109]
+- c. In den Folgejahren werden die Kosten gemäss Artikel 54 Absatz 2 vollumfänglich nach Massgabe der neuen Anlage bestimmt.[^110]
 
 ###### Art. 63 Zugang zu den Kabelkanalisationen
 
@@ -995,7 +995,7 @@ Das Online-System der marktbeherrschenden Anbieterin bietet der anderen Anbieter
 
 ## 3. Abschnitt: Zugangsvereinbarungen und Verfahren
 
-###### Art. 63a[^110] Geltung
+###### Art. 63a[^111] Geltung
 
 Die Artikel 64–68 gelten nur für Zugangsvereinbarungen mit einer marktbeherrschenden Anbieterin.
 
@@ -1040,7 +1040,7 @@ Ausgenommen bleibt die Verwendung der Information, dass eine Kundin oder ein Kun
 
 Das BAKOM gewährt auf Ersuchen Einsicht in die Zugangsvereinbarungen und Zugangsverfügungen.
 
-###### Art. 69[^111]
+###### Art. 69[^112]
 
 ###### Art. 70 Gesuch um Erlass einer Zugangsverfügung
 
@@ -1050,10 +1050,10 @@ Das Gesuch um Erlass einer Zugangsverfügung umfasst:
 
 - a. die Anträge;
 - b. die wesentlichen Tatsachen;
-- c.[^112] das vom BAKOM bereitgestellte Formular, wenn das Gesuch durch die marktbeherrschende Stellung der Gesuchsgegnerin begründet ist und diese die marktbeherrschende Stellung bestreitet;
-- d.[^113] …
+- c.[^113] das vom BAKOM bereitgestellte Formular, wenn das Gesuch durch die marktbeherrschende Stellung der Gesuchsgegnerin begründet ist und diese die marktbeherrschende Stellung bestreitet;
+- d.[^114] …
 
-<sup>2</sup> …[^114]
+<sup>2</sup> …[^115]
 
 <sup>3</sup> Das BAKOM führt die Instruktion durch. Beurteilt es das Gesuch als unvollständig oder unklar, so räumt es der Gesuchstellerin eine kurze Nachfrist zur Verbesserung ein. Es weist sie darauf hin, dass es der ComCom beantragen wird, nicht auf das Gesuch einzutreten, falls die Mängel nicht innert dieser Frist behoben werden.
 
@@ -1077,7 +1077,7 @@ Das BAKOM kann im Rahmen der Instruktion eine Schlichtungsverhandlung durchführ
 
 <sup>3</sup> Kann die marktbeherrschende Anbieterin die Einhaltung der Kostenorientierung nicht nachweisen, so verfügt die ComCom auf Grund von markt- und branchenüblichen Vergleichswerten. Sie kann die Preise auch gestützt auf eigene Preis- und Kostenmodellierungen oder andere geeignete Methoden verfügen, insbesondere, wenn keine geeigneten Vergleichswerte verfügbar sind.
 
-# 8. Kapitel: Inanspruchnahme von Grund und Boden im Gemeingebrauch, <br>weitere Anschlüsse und Mitbenutzung[^115]
+# 8. Kapitel: Inanspruchnahme von Grund und Boden im Gemeingebrauch, <br>weitere Anschlüsse und Mitbenutzung[^116]
 
 ###### Art. 75 Koordination mit anderen Bauvorhaben
 
@@ -1116,21 +1116,21 @@ Die Kosten der Verlegung werden in der Regel von der Anbieterin getragen. Eigent
 
 <sup>4</sup> Artikel 76 Absatz 2 Buchstabe a kommt bei Strassenanlagen, mit Ausnahme von Erschliessungsstrassen, nicht zur Anwendung.
 
-###### Art. 78a[^116] Mitbenutzung von bestehenden Anlagen der Liegenschaftserschliessung
+###### Art. 78a[^117] Mitbenutzung von bestehenden Anlagen der Liegenschaftserschliessung
 
 Die Verpflichtung von Liegenschaftseigentümerinnen und -eigentümern, nach Artikel 35*a* Absatz 1 FMG weitere kabelgebundene Anschlüsse zu dulden sowie nach Artikel 35*b* Absatz 1 FMG den Zugang zum Gebäudeeinführungspunkt zu gewähren und die Mitbenutzung bestehender gebäudeinterner Anlagen zu dulden, umfasst auch:
 
 - a. sofern die vorhandene Kapazität ausreicht: die Duldung der Mitbenutzung der bestehenden Kabelkanalisationen, die der Liegenschaftserschliessung dienen;
 - b. sofern die vorhandene Kapazität nicht ausreicht: die Duldung der Erstellung weiterer Anlagen, die der Liegenschaftserschliessung dienen.
 
-###### Art. 78b[^117] Mitbenutzung von bestehenden Anlagen der Gebäudeinstallation
+###### Art. 78b[^118] Mitbenutzung von bestehenden Anlagen der Gebäudeinstallation
 
 Die Verpflichtung von Liegenschaftseigentümerinnen und -eigentümern sowie von Anbieterinnen von Fernmeldediensten, nach Artikel 35*b* Absatz 1 FMG die Mitbenutzung bestehender gebäudeinterner Anlagen zu dulden, umfasst auch die Duldung:
 
 - a. der Mitbenutzung der Stromanschlüsse;
 - b. der Installation von Anlagen, die einer mitbenutzenden Anbieterin zur Erbringung ihrer Fernmeldedienste dienen.
 
-###### Art. 78c[^118] Gemeinsame Regeln für die Mitbenutzung von bestehenden Anlagen der Liegenschaftserschliessung und der Gebäudeinstallation
+###### Art. 78c[^119] Gemeinsame Regeln für die Mitbenutzung von bestehenden Anlagen der Liegenschaftserschliessung und der Gebäudeinstallation
 
 <sup>1</sup> Will eine Anbieterin von Fernmeldediensten bestehende Anlagen der Liegenschaftserschliessung oder der Gebäudeinstallation für die Erbringung eigener Fernmeldedienste mitbenutzen, so muss sie die Liegenschaftseigentümerin oder den Liegenschaftseigentümer sowie die bereits bestehenden Anbieterinnen darüber informieren.
 
@@ -1144,13 +1144,13 @@ Die Verpflichtung von Liegenschaftseigentümerinnen und -eigentümern sowie von 
 
 <sup>6</sup> Das Verfahren bei Streitigkeiten über den Zugang zum Gebäudeeinführungspunkt und die Mitbenutzung gebäudeinterner Anlagen richtet sich sinngemäss nach den Artikeln 70–74.
 
-###### Art. 79[^119] Mitbenutzung von Anlagen nach Artikel 36 Absatz 2 FMG
+###### Art. 79[^120] Mitbenutzung von Anlagen nach Artikel 36 Absatz 2 FMG
 
 Als angemessenes Entgelt für die Mitbenutzung von Anlagen anderer Anbieterinnen nach Artikel 36 Absatz 2 FMG gilt der massgebende Anteil an den Vollkosten.
 
-# 9. Kapitel: Fernmeldegeheimnis, Datenschutz sowie Kinder- und Jugendschutz[^120]
+# 9. Kapitel: Fernmeldegeheimnis, Datenschutz sowie Kinder- und Jugendschutz[^121]
 
-###### Art. 80[^121] Bearbeitung von Verkehrsdaten
+###### Art. 80[^122] Bearbeitung von Verkehrsdaten
 
 <sup>1</sup>
 
@@ -1163,21 +1163,21 @@ Die Anbieterinnen von Fernmeldediensten dürfen die Verkehrsdaten der Kundinnen 
 
 <sup>2</sup> Für andere Zwecke dürfen sie die Verkehrsdaten nur mit Einwilligung der betroffenen Kundinnen und Kunden oder anonymisiert bearbeiten.
 
-###### Art. 81 Mitteilung der für die Rechnungstellung verwendeten Daten[^122]
+###### Art. 81 Mitteilung der für die Rechnungstellung verwendeten Daten[^123]
 
-<sup>1</sup> Solange die Möglichkeit der Anfechtung ihrer Rechnung besteht, können die Kundinnen und Kunden von ihrer Anbieterin verlangen, ihnen im Einzelfall oder bei jeder Rechnungsstellung alle Daten mitzuteilen, welche für die Rechnungsstellung verwendet werden. Sofern dafür Nummern der anrufenden Anschlüsse verwendet werden, sind diese ohne die letzten vier Ziffern anzugeben.[^123]
+<sup>1</sup> Solange die Möglichkeit der Anfechtung ihrer Rechnung besteht, können die Kundinnen und Kunden von ihrer Anbieterin verlangen, ihnen im Einzelfall oder bei jeder Rechnungsstellung alle Daten mitzuteilen, welche für die Rechnungsstellung verwendet werden. Sofern dafür Nummern der anrufenden Anschlüsse verwendet werden, sind diese ohne die letzten vier Ziffern anzugeben.[^124]
 
-<sup>2</sup> Nicht mitgeteilt werden dürfen die Daten bei Anrufen auf die telefonische Hilfe für Kinder und Jugendliche nach Artikel 28 Buchstabe f AEFV[^124].[^125]
+<sup>2</sup> Nicht mitgeteilt werden dürfen die Daten bei Anrufen auf die telefonische Hilfe für Kinder und Jugendliche nach Artikel 28 Buchstabe f AEFV[^125].[^126]
 
 <sup>3</sup> Bei Anschlüssen mit Vorbezahlung der Dienste müssen die Daten während eines Monats nach Belastung des Entgelts auf Verlangen mitgeteilt werden.
 
 <sup>4</sup> Wenn Kundinnen oder Kunden die Rechnung für einen Mehrwertdienst anfechten oder nicht fristgemäss bezahlen, kann die Anbieterin von Fernmeldediensten der betroffenen Anbieterin von Mehrwertdiensten die vorhandenen und zur Geltendmachung der Forderung notwendigen Personendaten dieser Kundinnen oder Kunden mitteilen.
 
-###### Art. 82[^126] Mitteilung von Daten zur Ermittlung missbräuchlicher Anrufe <br>und unlauterer Werbung
+###### Art. 82[^127] Mitteilung von Daten zur Ermittlung missbräuchlicher Anrufe <br>und unlauterer Werbung
 
 <sup>1</sup>
 
-Macht eine Kundin oder ein Kunde schriftlich glaubhaft, dass sie oder er missbräuchlich angerufen worden sei oder unlautere Werbung im Sinne von Artikel 3 Absatz 1 Buchstabe o, u oder v des Bundesgesetzes vom 19. Dezember 1986[^127] gegen den unlauteren Wettbewerb (UWG) erhalten habe, so muss die Anbieterin von Fernmeldediensten ihr oder ihm folgende Daten, soweit vorhanden, mitteilen:
+Macht eine Kundin oder ein Kunde schriftlich glaubhaft, dass sie oder er missbräuchlich angerufen worden sei oder unlautere Werbung im Sinne von Artikel 3 Absatz 1 Buchstabe o, u oder v des Bundesgesetzes vom 19. Dezember 1986[^128] gegen den unlauteren Wettbewerb (UWG) erhalten habe, so muss die Anbieterin von Fernmeldediensten ihr oder ihm folgende Daten, soweit vorhanden, mitteilen:
 
 - a. Datum, Zeit und Dauer der Verbindungen oder Datum und Zeit der Mitteilung;
 - b. die Adressierungselemente sowie Namen und Adressen derjenigen Kundinnen und Kunden, von deren Anschlüssen aus die Verbindungen erfolgt sind oder die unlautere Werbung versandt wurde.
@@ -1186,9 +1186,9 @@ Macht eine Kundin oder ein Kunde schriftlich glaubhaft, dass sie oder er missbr�
 
 <sup>3</sup> Erfolgen missbräuchliche Anrufe oder der Versand von unlauterer Werbung von Anschlüssen von Kundinnen oder Kunden einer anderen Anbieterin aus, so müssen sämtliche an der Kommunikation beteiligten Anbieterinnen der nach Absatz 1 auskunftspflichtigen Anbieterin die notwendigen Informationen liefern.
 
-###### Art. 83[^128] Bekämpfung unlauterer Werbung
+###### Art. 83[^129] Bekämpfung unlauterer Werbung
 
-<sup>1</sup> Die Anbieterinnen von Fernmeldediensten müssen ihre Kundinnen und Kunden vor dem Erhalt unlauterer Werbung im Sinne von Artikel 3 Absatz 1 Buchstabe o, u oder v UWG[^129] schützen, soweit es der Stand der Technik zulässt.
+<sup>1</sup> Die Anbieterinnen von Fernmeldediensten müssen ihre Kundinnen und Kunden vor dem Erhalt unlauterer Werbung im Sinne von Artikel 3 Absatz 1 Buchstabe o, u oder v UWG[^130] schützen, soweit es der Stand der Technik zulässt.
 
 <sup>2</sup> Sie stellen den Kundinnen und Kunden ein dazu geeignetes Mittel zur Verfügung, das die Anbieterinnen betreiben müssen. Sie informieren die Kundinnen und Kunden bei Vertragsabschluss sowie einmal jährlich über die Vor- und Nachteile dieses Mittels. Die Kundinnen und Kunden müssen das Mittel jederzeit kostenlos deaktivieren und reaktivieren können.
 
@@ -1210,7 +1210,7 @@ Macht eine Kundin oder ein Kunde schriftlich glaubhaft, dass sie oder er missbr�
 
 <sup>2</sup> Sie müssen ihre Kundinnen und Kunden beim Abschluss des Abonnementsvertrags ausdrücklich auf diese Möglichkeit hinweisen.
 
-<sup>3</sup> In allen Fällen garantieren müssen sie die Anzeige der Rufnummer der Anrufenden für die Verbindungen, bei denen die Standortidentifikation nach den Artikeln 29 Absatz 1 und 90 Absatz 5 gewährleistet werden muss, sowie für Anrufe auf den Transkriptionsdienst für Hörbehinderte nach Artikel 15 Absatz 1 Buchstabe e. Ausser für Anrufe auf den eigenen Störungsdienst darf anderen Kundinnen und Kunden die Anzeige der Rufnummer der Anrufenden, die den Dienst Rufnummerunterdrückung gewählt haben, nicht gewährt werden.[^130]
+<sup>3</sup> In allen Fällen garantieren müssen sie die Anzeige der Rufnummer der Anrufenden für die Verbindungen, bei denen die Standortidentifikation nach den Artikeln 29 Absatz 1 und 90 Absatz 5 gewährleistet werden muss, sowie für Anrufe auf den Transkriptionsdienst für Hörbehinderte nach Artikel 15 Absatz 1 Buchstabe e. Ausser für Anrufe auf den eigenen Störungsdienst darf anderen Kundinnen und Kunden die Anzeige der Rufnummer der Anrufenden, die den Dienst Rufnummerunterdrückung gewählt haben, nicht gewährt werden.[^131]
 
 ###### Art. 85 Anzeige der Nummer der Angerufenen
 
@@ -1230,21 +1230,21 @@ Wenn es mit vertretbarem Aufwand technisch möglich ist, müssen die Anbieterinn
 
 ###### Art. 88 Verzeichnisse
 
-<sup>1</sup> Die in einem Verzeichnis aufgeführten Kundinnen und Kunden sind berechtigt, eindeutig vermerken zu lassen, dass sie keine Werbemitteilungen von Personen erhalten möchten, mit denen sie in keiner Geschäftsbeziehung stehen, und dass ihre Daten zu Zwecken der Direktwerbung nicht weitergegeben werden dürfen.[^131]
+<sup>1</sup> Die in einem Verzeichnis aufgeführten Kundinnen und Kunden sind berechtigt, eindeutig vermerken zu lassen, dass sie keine Werbemitteilungen von Personen erhalten möchten, mit denen sie in keiner Geschäftsbeziehung stehen, und dass ihre Daten zu Zwecken der Direktwerbung nicht weitergegeben werden dürfen.[^132]
 
-<sup>2</sup> und<sup>3</sup> …[^132]
+<sup>2</sup> und<sup>3</sup> …[^133]
 
 <sup>4</sup> Die Anbieterin eines Online-Verzeichnisses muss die geeigneten technischen und organisatorischen Massnahmen treffen, um zu verhindern, dass der Inhalt einer Eintragung oder eines Teils des Verzeichnisses durch Unbefugte geändert oder gelöscht wird.
 
-###### Art. 89 Datenschutzgesetzgebung
+###### Art. 89[^134] Datenschutzgesetzgebung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gilt das Bundesgesetz vom 19. Juni 1992[^133] über den Datenschutz.
+Soweit diese Verordnung keine besondere Regelung enthält, gilt das Datenschutzgesetz vom 25. September 2020[^135].
 
-###### Art. 89a[^134] Informationen über Kinder- und Jugendschutz
+###### Art. 89a[^136] Informationen über Kinder- und Jugendschutz
 
 Die Anbieterinnen von Internetzugängen informieren ihre Kundinnen und Kunden über die Möglichkeiten zum Schutz von Kindern und Jugendlichen im Internet. Sie unterstützen ihre Kundinnen und Kunden individuell bei der Anwendung konkreter Schutzmöglichkeiten.
 
-###### Art. 89b[^135] Verbotene Pornografie
+###### Art. 89b[^137] Verbotene Pornografie
 
 <sup>1</sup> Die Anbieterinnen von Internetzugängen sorgen dafür, dass sie die Hinweise des Bundesamts für Polizei nach Artikel 46*a* Absatz 3 erster Satz FMG erhalten können. Sie setzen die aufgrund der Hinweise erforderlichen Massnahmen umgehend in ihren Systemen um.
 
@@ -1252,9 +1252,9 @@ Die Anbieterinnen von Internetzugängen informieren ihre Kundinnen und Kunden ü
 
 # 10. Kapitel: Wichtige Landesinteressen
 
-## 1. Abschnitt: Sicherheitskommunikation[^136]
+## 1. Abschnitt: Sicherheitskommunikation[^138]
 
-###### Art. 90[^137] Leistungen
+###### Art. 90[^139] Leistungen
 
 <sup>1</sup>
 
@@ -1271,17 +1271,17 @@ Die Anbieterinnen von Fernmeldediensten können zur Unterstützung der Organe na
 
 <sup>5</sup> Auf Gesuch der berechtigten Organe bestimmt das BAKOM die Nummern, für die die Standortidentifikation zu garantieren ist. Für diese Nummern erhalten die Organe Zugang zum Dienst nach Artikel 29*b*.
 
-###### Art. 91[^138]
+###### Art. 91[^140]
 
 ###### Art. 92 Verpflichtung von Anbieterinnen
 
-<sup>1</sup> Grundsätzlich bestellen die Organe nach Artikel 47 Absatz 1 FMG die benötigten Leistungen auf vertraglicher Basis bei einer Anbieterin von Fernmeldediensten ihrer Wahl.[^139]
+<sup>1</sup> Grundsätzlich bestellen die Organe nach Artikel 47 Absatz 1 FMG die benötigten Leistungen auf vertraglicher Basis bei einer Anbieterin von Fernmeldediensten ihrer Wahl.[^141]
 
-<sup>2</sup> Erfolgt im Rahmen einer öffentlichen Ausschreibung kein Angebot, so können sie das BAKOM unter Vorlage der Ausschreibungsunterlagen ersuchen, eine Anbieterin zur Erbringung der benötigten Leistungen zu verpflichten.[^140]
+<sup>2</sup> Erfolgt im Rahmen einer öffentlichen Ausschreibung kein Angebot, so können sie das BAKOM unter Vorlage der Ausschreibungsunterlagen ersuchen, eine Anbieterin zur Erbringung der benötigten Leistungen zu verpflichten.[^142]
 
 <sup>3</sup> Der Bundesrat kann Anbieterinnen von Fernmeldediensten, deren Anlagen oder Dienste in ausserordentlichen Lagen von Bedeutung sind, verpflichten, sich im Hinblick auf solche Situationen zu organisieren.
 
-###### Art. 93[^141] Entschädigung
+###### Art. 93[^143] Entschädigung
 
 <sup>1</sup> Die Entschädigung von Anbieterinnen von Fernmeldediensten für ihre Leistungen wird mit den Organen nach Artikel 47 Absatz 1 FMG vertraglich geregelt. Dabei sind grundsätzlich die marktüblichen Preise der nachgefragten Leistungen zu berücksichtigen.
 
@@ -1293,7 +1293,7 @@ Die Anbieterinnen von Fernmeldediensten können zur Unterstützung der Organe na
 
 ## 2. Abschnitt: Einschränkung des Fernmeldeverkehrs
 
-###### Art. 94[^142] Massnahmen
+###### Art. 94[^144] Massnahmen
 
 <sup>1</sup> Soweit es die gewählte Technik zulässt, kann das UVEK in ausserordentlichen Lagen anordnen, dass der zivile Fernmeldeverkehr zugunsten der Organe nach Artikel 47 Absatz 1 FMG eingeschränkt wird.
 
@@ -1301,13 +1301,13 @@ Die Anbieterinnen von Fernmeldediensten können zur Unterstützung der Organe na
 
 <sup>3</sup> Die Anbieterinnen von Fernmeldediensten können den zivilen Fernmeldeverkehr zugunsten der Organe nach Artikel 47 Absatz 1 FMG für höchstens 36 Stunden einschränken, wenn sie eine Überlastung ihrer Netze feststellen. Sie informieren das BAKOM unverzüglich.
 
-###### Art. 95[^143] Vorbereitungsmassnahmen
+###### Art. 95[^145] Vorbereitungsmassnahmen
 
 <sup>1</sup> Die Eidgenössische Kommission für Telematik im Bereich Rettung und Sicherheit bereitet zusammen mit den Anbieterinnen von Fernmeldediensten die Massnahmen nach Artikel 94 Absätze 1 und 2 vor.
 
 <sup>2</sup> Soweit die Einschränkungen nach Artikel 94 den Anbieterinnen keine kommerziellen Vorteile bringen, trägt der Bund die Kosten der Vorbereitungsmassnahmen.
 
-## 3. Abschnitt:[^144] Störungsmeldung
+## 3. Abschnitt:[^146] Störungsmeldung
 
 ###### Art. 96
 
@@ -1315,7 +1315,7 @@ Die Anbieterinnen von Fernmeldediensten können zur Unterstützung der Organe na
 
 <sup>2</sup> Die Nationale Alarmzentrale informiert das BAKOM über die gemeldeten Störungen.
 
-## 4. Abschnitt:[^145] Unbefugte Manipulation von Fernmeldeanlagen
+## 4. Abschnitt:[^147] Unbefugte Manipulation von Fernmeldeanlagen
 
 ###### Art. 96a Sicherheitsmassnahmen
 
@@ -1338,7 +1338,7 @@ Die Anbieterinnen von Internetzugängen betreiben eine Stelle, die Meldungen üb
 
 Das BAKOM vollzieht die Bestimmungen dieses Abschnitts in Zusammenarbeit mit dem Nationalen Zentrum für Cybersicherheit.
 
-## 5. Abschnitt:[^146] Sicherheit von Netzen und Diensten der Mobilfunkkonzessionärinnen
+## 5. Abschnitt:[^148] Sicherheit von Netzen und Diensten der Mobilfunkkonzessionärinnen
 
 ###### Art. 96d Geltung
 
@@ -1370,7 +1370,7 @@ Die Artikel 96*e*–96*g* gelten für Mobilfunknetze, die den international fest
 
 <sup>2</sup> Es stellt die Erhebung und Bearbeitung der Daten sowie sämtliche statistischen Arbeiten im Rahmen von Absatz 1 sicher.
 
-<sup>3</sup> In Anwendung der Verordnung vom 30. Juni 1993[^147] über die Organisation der Bundesstatistik koordiniert es seine statistischen Arbeiten mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.
+<sup>3</sup> In Anwendung der Verordnung vom 30. Juni 1993[^149] über die Organisation der Bundesstatistik koordiniert es seine statistischen Arbeiten mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.
 
 ###### Art. 98 Durch das BAKOM erhobene Daten
 
@@ -1433,9 +1433,9 @@ Die mit der Durchführung von statistischen Arbeiten betrauten Personen unterlie
 
 ###### Art. 104
 
-<sup>1</sup> Anbieterinnen von internationalen Fernmeldediensten oder Anbieterinnen, deren Dienste schädliche Störungen verursachen könnten, gelten als anerkannte Betriebsunternehmen im Sinne von Artikel 19 der Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992[^148] (ITU-Konvention).
+<sup>1</sup> Anbieterinnen von internationalen Fernmeldediensten oder Anbieterinnen, deren Dienste schädliche Störungen verursachen könnten, gelten als anerkannte Betriebsunternehmen im Sinne von Artikel 19 der Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992[^150] (ITU-Konvention).
 
-<sup>2</sup> Die Generalsekretärin oder der Generalsekretär der Internationalen Fernmeldeunion (ITU) kann andere Anbieterinnen von Fernmeldediensten sowie andere Organisationen und Institutionen mit Sitz oder Geschäftstätigkeit in der Schweiz als Mitglieder der Sektoren im Sinne von Artikel 19 der ITU-Konvention anerkennen, wenn sie Gewähr bieten, dass sie die Anforderungen der ITU erfüllen.[^149]
+<sup>2</sup> Die Generalsekretärin oder der Generalsekretär der Internationalen Fernmeldeunion (ITU) kann andere Anbieterinnen von Fernmeldediensten sowie andere Organisationen und Institutionen mit Sitz oder Geschäftstätigkeit in der Schweiz als Mitglieder der Sektoren im Sinne von Artikel 19 der ITU-Konvention anerkennen, wenn sie Gewähr bieten, dass sie die Anforderungen der ITU erfüllen.[^151]
 
 # 13. Kapitel: Schlussbestimmungen
 
@@ -1451,29 +1451,29 @@ Die mit der Durchführung von statistischen Arbeiten betrauten Personen unterlie
 
 ###### Art. 106 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 31. Oktober 2001[^150] über Fernmeldedienste wird aufgehoben.
+Die Verordnung vom 31. Oktober 2001[^152] über Fernmeldedienste wird aufgehoben.
 
-###### Art. 106a[^151] Aufhebung eines anderen Erlasses
+###### Art. 106a[^153] Aufhebung eines anderen Erlasses
 
-Die Verordnung des UVEK vom 15. Dezember 1997[^152] über Fernmeldeanschlüsse ausserhalb des Siedlungsgebiets wird aufgehoben.
+Die Verordnung des UVEK vom 15. Dezember 1997[^154] über Fernmeldeanschlüsse ausserhalb des Siedlungsgebiets wird aufgehoben.
 
 ###### Art. 107 Änderung bisherigen Rechts
 
-…[^153]
+…[^155]
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
-###### Art. 108[^154]
+###### Art. 108[^156]
 
-###### Art. 108a[^155] Übergangsbestimmung zur Änderung vom 2. Dezember 2016
+###### Art. 108a[^157] Übergangsbestimmung zur Änderung vom 2. Dezember 2016
 
 Die Grundversorgungskonzessionärin muss bis 31. Dezember 2021 auf Ersuchen der Kundinnen und Kunden am Netzabschlusspunkt analoge und ISDN-Schnittstellen (ISDN: Integrated Services Digital Network) bereitstellen. Sie darf dafür keine Kosten in Rechnung stellen.
 
-###### Art. 108b[^156] Übergangsbestimmung zur Änderung vom 18. November 2020
+###### Art. 108b[^158] Übergangsbestimmung zur Änderung vom 18. November 2020
 
 Die Anbieterinnen von Mehrwertdiensten, die im Zeitpunkt des Inkrafttretens dieser Verordnung weder ihren Sitz noch eine Niederlassung in der Schweiz haben, müssen innerhalb von sechs Monaten einen Sitz oder eine Niederlassung in der Schweiz bezeichnen.
 
-###### Art. 108c[^157] Übergangsbestimmung zur Änderung vom 16. November 2022
+###### Art. 108c[^159] Übergangsbestimmung zur Änderung vom 16. November 2022
 
 Artikel 96*a* Absätze 2 und 3 ist spätestens bis zum 1. Januar 2024 umzusetzen.
 
@@ -1577,70 +1577,72 @@ Artikel 96*a* Absätze 2 und 3 ist spätestens bis zum 1. Januar 2024 umzusetzen
 [^88]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5821).
 [^89]: SR 311.0
 [^90]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4161).
-[^91]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^92]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5821).
-[^93]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^91]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 87 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^92]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^93]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5821).
 [^94]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^95]: Fassung gemäss Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
-[^96]: Eingefügt durch Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
-[^97]: Fassung gemäss Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
+[^95]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^96]: Fassung gemäss Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
+[^97]: Eingefügt durch Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
 [^98]: Fassung gemäss Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
-[^99]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^100]: Eingefügt durch Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
+[^99]: Fassung gemäss Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
+[^100]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^101]: Eingefügt durch Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
 [^102]: Eingefügt durch Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
-[^103]: Fassung gemäss Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
+[^103]: Eingefügt durch Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
 [^104]: Fassung gemäss Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
-[^105]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^106]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
-[^107]: Fassung gemäss Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
-[^108]: Eingefügt durch Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
+[^105]: Fassung gemäss Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
+[^106]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^107]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
+[^108]: Fassung gemäss Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
 [^109]: Eingefügt durch Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
-[^110]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^111]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
-[^112]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5821).
-[^113]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 5821).
+[^110]: Eingefügt durch Ziff. I der V vom 14. März 2014, in Kraft seit 1. Juli 2014 (AS 2014 729).
+[^111]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^112]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
+[^113]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5821).
 [^114]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 5821).
-[^115]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^116]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^115]: Aufgehoben durch Ziff. I der V vom 4. Nov. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 5821).
+[^116]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^117]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^118]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^119]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^119]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^120]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^121]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^122]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^123]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4161).
-[^124]: SR 784.104
-[^125]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^126]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Juli 2021 (AS 2020 6183).
-[^127]: SR 241
-[^128]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Juli 2021 (AS 2020 6183).
-[^129]: SR 241
-[^130]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^123]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^124]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4161).
+[^125]: SR 784.104
+[^126]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^127]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Juli 2021 (AS 2020 6183).
+[^128]: SR 241
+[^129]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Juli 2021 (AS 2020 6183).
+[^130]: SR 241
 [^131]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^132]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4161).
-[^133]: SR 235.1
-[^134]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^135]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^136]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^137]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^138]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
+[^132]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^133]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4161).
+[^134]: Fassung gemäss Anhang 2 Ziff. II 87 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^135]: SR 235.1
+[^136]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^137]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^138]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^139]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^140]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^140]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
 [^141]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^142]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^143]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^144]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
-[^145]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
-[^146]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
-[^147]: SR 431.011
-[^148]: SR 0.784.02
-[^149]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^150]: [AS 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
-[^151]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
-[^152]: [AS 1998 483; 2006 4393; 2009 477; 2013 4077]
-[^153]: Die Änderungen können unter AS 2007 945 konsultiert werden.
-[^154]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
-[^155]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
-[^156]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^157]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^144]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^145]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^146]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^147]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^148]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^149]: SR 431.011
+[^150]: SR 0.784.02
+[^151]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^152]: [AS 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
+[^153]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
+[^154]: [AS 1998 483; 2006 4393; 2009 477; 2013 4077]
+[^155]: Die Änderungen können unter AS 2007 945 konsultiert werden.
+[^156]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
+[^157]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
+[^158]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^159]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
