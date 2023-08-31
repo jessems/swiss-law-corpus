@@ -4,16 +4,16 @@ sr: "631.053"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/257"
 title: "Ordonnance du 4 avril 2007 régissant l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance par l’Office fédéral de la douane et de la sécurité des frontières"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-257-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-257-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
 631.053
 
-Ordonnance <br>régissant l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance par l’Office fédéral de la douane et de la sécurité des frontières**[^1]**
+Ordonnance <br>régissant l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance par l’Office fédéral de la douane et de la sécurité des frontières[^1]
 
-du 4 avril 2007 (Etat le 1<sup>er</sup> janvier 2022)
+du 4 avril 2007 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -115,7 +115,7 @@ Se prononcent sur la remise de relevés aux autorités fédérales ou cantonales
 
 ###### Art. 10 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes concernées par les relevés, en particulier le droit d’accès aux données et le droit à leur destruction, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^6] et ses dispositions d’exécution.
+<sup>1</sup> Les droits des personnes concernées par les relevés, en particulier le droit d’accès aux données et le droit à leur destruction, sont régis par la loi fédérale du 25 septembre 2020 sur la protection des données[^6] et ses dispositions d’exécution.[^7]
 
 <sup>2</sup> Les demandes doivent être présentées à la Direction générale des douanes.
 
@@ -125,7 +125,7 @@ Les relevés doivent être conservés en lieu sûr et être protégés contre to
 
 ###### Art. 12 Abrogation du droit en vigueur
 
-L’ordonnance du 26 octobre 1994 réglant la surveillance de la frontière verte au moyen d’appareils vidéo[^7] est abrogée.
+L’ordonnance du 26 octobre 1994 réglant la surveillance de la frontière verte au moyen d’appareils vidéo[^8] est abrogée.
 
 ###### Art. 13 Entrée en vigueur
 
@@ -133,8 +133,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2007.
 
 [^1]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
 [^2]: RS 631.0
-[^3]: Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4671).
+[^3]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4671).
 [^4]: RS 170.32
 [^5]: Introduit par l’art. 16 de l’O du 23 août 2017 sur le traitement des données dans l’AFD, en vigueur depuis le 1er oct. 2017 (RO 2017 4891).
 [^6]: RS 235.1
-[^7]: [RO 1994 2471; 2005 1101]
+[^7]: Nouvelle teneur selon l’annexe 2 ch. II 70 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^8]: [RO 1994 2471; 2005 1101]

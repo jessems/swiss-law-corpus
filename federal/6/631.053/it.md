@@ -4,8 +4,8 @@ sr: "631.053"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/257"
 title: "Ordinanza del 4 aprile 2007 sull’impiego di telecamere, videoregistratori e altri apparecchi di sorveglianza da parte dell’Ufficio federale della dogana e della sicurezza dei confini"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-257-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2007-257-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sull’impiego di telecamere, videoregistratori e altri <br>apparecchi di sorveglianza da parte dell’Ufficio federale della dogana e della sicurezza dei confini
 
-del 4 aprile 2007 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 4 aprile 2007 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -115,7 +115,7 @@ La decisione relativa alla messa a disposizione delle registrazioni alle autorit
 
 ###### Art. 10 Diritti delle persone interessate
 
-<sup>1</sup> I diritti delle persone interessate dalle registrazioni, segnatamente il diritto d’accesso e di distruzione, sono retti dalla legge federale del 19 giugno 1992[^7] sulla protezione dei dati e sulle relative disposizioni d’esecuzione.[^8]
+<sup>1</sup> I diritti delle persone interessate dalle registrazioni, segnatamente il diritto d’accesso e di distruzione, sono retti dalla legge federale del 25 settembre 2020[^7] sulla protezione dei dati e sulle relative disposizioni d’esecuzione.[^8]
 
 <sup>2</sup> Le corrispondenti domande vanno presentate alla Direzione generale delle dogane.
 
@@ -138,5 +138,5 @@ La presente ordinanza entra in vigore il 1° maggio 2007.
 [^5]: RS 170.32
 [^6]: Introdotto dall’art. 16 dell’O del 23 ago. 2017 sul trattamento dei dati nell’AFD, in vigore dal 1° ott. 2017 (RU 2017 4891).
 [^7]: RS 235.1
-[^8]: Nuovo testo giusta l’art. 16 dell’O del 23 ago. 2017 sul trattamento dei dati nell’AFD, in vigore dal 1° ott. 2017 (RU 2017 4891).
+[^8]: Nuovo testo giusta l’all. 2 n. II 70 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^9]: [RU 1994 2471, 2005 1101]

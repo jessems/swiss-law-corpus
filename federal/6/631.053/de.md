@@ -4,16 +4,16 @@ sr: "631.053"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/257"
 title: "Verordnung vom 4. April 2007 über den Einsatz von Bildaufnahme-, Bildaufzeichnungs- und anderen Überwachungsgeräten durch das Bundesamt für Zoll und Grenzsicherheit"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-257-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/257/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-257-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
 631.053
 
-Verordnung <br>über den Einsatz von Bildaufnahme-, <br>Bildaufzeichnungs- und anderen Überwachungsgeräten <br>durch das Bundesamt für Zoll und Grenzsicherheit**[^1]**
+Verordnung <br>über den Einsatz von Bildaufnahme-, <br>Bildaufzeichnungs- und anderen Überwachungsgeräten <br>durch das Bundesamt für Zoll und Grenzsicherheit[^1]
 
-vom 4. April 2007 (Stand am 1. Januar 2022)
+vom 4. April 2007 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -115,7 +115,7 @@ Das BAZG darf im Einzelfall Aufzeichnungen herausgeben:
 
 ###### Art. 10 Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der von Aufzeichnungen betroffenen Personen, insbesondere das Auskunfts- und Vernichtungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^7] über den Datenschutz und seinen Ausführungsbestimmungen.[^8]
+<sup>1</sup> Die Rechte der von Aufzeichnungen betroffenen Personen, insbesondere das Auskunfts- und Vernichtungsrecht, richten sich nach dem Datenschutzgesetz vom 25. September 2020[^7] und seinen Ausführungsbestimmungen.[^8]
 
 <sup>2</sup> Entsprechende Gesuche sind an das BAZG zu richten.
 
@@ -138,5 +138,5 @@ Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 [^5]: SR 170.32
 [^6]: Eingefügt durch Art. 16 der Datenbearbeitungsverordnung für die EZV vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4891).
 [^7]: SR 235.1
-[^8]: Fassung gemäss Art. 16 der Datenbearbeitungsverordnung für die EZV vom 23. Aug. 2017, in Kraft seit 1. Okt. 2017 (AS 2017 4891).
+[^8]: Fassung gemäss Anhang 2 Ziff. II 70 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^9]: [AS 1994 2471; 2005 1101]
