@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/835"
 title: "Regolamento del Tribunale federale dell' 11 settembre 2006 concernente la vigilanza sul Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale federale dei brevetti (Regolamento sulla vigilanza del Tribunale federale, RVTF)"
 short: "RVTF"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/835/20120101/it/xml/fedlex-data-admin-ch-eli-cc-2006-835-20120101-it-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/835/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2006-835-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento del Tribunale federale <br>concernente la vigilanza sul Tribunale pe
 
 (Regolamento sulla vigilanza del Tribunale federale, RVTF)
 
-dell’11 settembre 2006 (Stato 1° gennaio 2012)
+dell’11 settembre 2006 (Stato 1° settembre 2023)
 
 Il Tribunale federale svizzero,
 
@@ -26,7 +26,7 @@ adotta il seguente regolamento:
 
 ###### Art. 1 Competenza
 
-<sup>1</sup> La vigilanza amministrativa compete alla Commissione amministrativa del Tribunale federale. Essa è assistita dal Segretariato generale del Tribunale federale.
+<sup>1</sup> La vigilanza amministrativa compete alla Commissione amministrativa del Tribunale federale. Quest’ultima è assistita dal Segretariato generale e dall’Incaricato della protezione dei dati del Tribunale federale.[^3]
 
 <sup>2</sup> La Commissione amministrativa può affidare a un membro del Tribunale che non fa parte della stessa i lavori preliminari e le inchieste necessari per l’esercizio della vigilanza.
 
@@ -34,7 +34,7 @@ adotta il seguente regolamento:
 
 ###### Art. 2 Oggetto e scopo della vigilanza
 
-<sup>1</sup> Sottostanno alla vigilanza tutti gli aspetti della gestione, in particolare la direzione del tribunale, l’organizzazione, il disbrigo degli incarti come pure le questioni riguardanti il personale e le finanze.
+<sup>1</sup> Sottostanno alla vigilanza tutti gli aspetti della gestione, in particolare la direzione del tribunale, l’organizzazione, il disbrigo degli incarti, le questioni riguardanti il personale e le finanze, nonché la protezione dei dati.[^4]
 
 <sup>2</sup> La giurisprudenza non è sottomessa alla vigilanza.
 
@@ -47,19 +47,20 @@ La Commissione amministrativa esercita la vigilanza segnatamente per mezzo degli
 - a. esame del rapporto sulla gestione;
 - b. discussione con le direzioni dei tribunali e controllo dell’andamento degli affari;
 - c. vigilanza sulle finanze;
+- c<sup>bis</sup>.[^5] vigilanza sulla protezione dei dati;
 - d. inchieste;
 - e. comunicazioni all’autorità di alta vigilanza;
 - f. disbrigo delle istanze indirizzate all’autorità di vigilanza.
 
 ###### Art. 4 Rapporti sulla gestione
 
-<sup>1</sup> Il Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale federale dei brevetti presentano al Tribunale federale i rispettivi rapporti sulla gestione.[^3]
+<sup>1</sup> Il Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale federale dei brevetti presentano al Tribunale federale i rispettivi rapporti sulla gestione.[^6]
 
 <sup>2</sup> Il rapporto informa in merito alla composizione dei collegi giudicanti, al tipo e al volume dei casi evasi, come pure su altri temi pertinenti alla vigilanza.
 
 ###### Art. 5 Riunioni e controlli
 
-<sup>1</sup> La Commissione amministrativa organizza periodicamente riunioni e controlli con il Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale federale dei brevetti, ove sono discussi l’andamento degli affari e le questioni di interesse comune.[^4]
+<sup>1</sup> La Commissione amministrativa organizza periodicamente riunioni e controlli con il Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale federale dei brevetti, ove sono discussi l’andamento degli affari e le questioni di interesse comune.[^7]
 
 <sup>2</sup> I Tribunali devono fornire le informazioni necessarie.
 
@@ -72,6 +73,12 @@ La vigilanza sulle finanze è effettuata tramite:
 - a. una pianificazione finanziaria comune su più anni;
 - b. l’esame e la discussione dei progetti di preventivo e consuntivo;
 - c. direttive tecniche per la stesura del preventivo e dei conti.
+
+###### Art. 6a[^8] Vigilanza sulla protezione dei dati
+
+<sup>1</sup> Il Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale federale dei brevetti presentano il proprio rapporto sulla protezione dei dati al Tribunale federale.
+
+<sup>2</sup> Il rapporto informa in merito al registro delle attività di trattamento ai sensi dell’articolo 12 della legge federale del 25 settembre 2020[^9] sulla protezione dei dati, a eventuali violazioni della sicurezza dei dati e ad altri temi pertinenti alla vigilanza sulla protezione dei dati.
 
 ###### Art. 7 Inchieste
 
@@ -89,7 +96,7 @@ La vigilanza sulle finanze è effettuata tramite:
 
 ###### Art. 9 Istanze indirizzate all’autorità di vigilanza
 
-<sup>1</sup> La Commissione amministrativa si occupa delle istanze con cui si critica l’andamento degli affari del Tribunale penale federale, del Tribunale amministrativo federale o del Tribunale federale dei brevetti.[^5]
+<sup>1</sup> La Commissione amministrativa si occupa delle istanze con cui si critica l’andamento degli affari del Tribunale penale federale, del Tribunale amministrativo federale o del Tribunale federale dei brevetti.[^10]
 
 <sup>2</sup> L’introduzione di un’istanza di vigilanza non conferisce alcun diritto di parte.
 
@@ -107,7 +114,8 @@ Le direttive concernono in particolare i seguenti campi:
 - b. il personale;
 - c. il rapporto sulla gestione;
 - d. il preventivo e il consuntivo;
-- e. il disbrigo degli incarti.
+- e. il disbrigo degli incarti;
+- f.[^11] la protezione dei dati.
 
 <sup>3</sup> Prima di emanare le direttive, i Tribunali vengono interpellati.
 
@@ -115,7 +123,7 @@ Le direttive concernono in particolare i seguenti campi:
 
 <sup>1</sup> La Commissione amministrativa controlla che i servizi dei Tribunali federali collaborino adeguatamente e operino in sinergia in ambito amministrativo, in particolare per quel che concerne l’informatica, la statistica, il «benchmarking», l’amministrazione del Tribunale e la gestione del personale.
 
-<sup>2</sup> Il Segretario generale2F[^6] del Tribunale federale presenta annualmente un rapporto su questa collaborazione.
+<sup>2</sup> Il Segretario generale2F[^12] del Tribunale federale presenta annualmente un rapporto su questa collaborazione.
 
 <sup>3</sup> Il Tribunale federale rappresenta i Tribunali federali nella Conferenza delle risorse umane della Confederazione.
 
@@ -125,7 +133,7 @@ Il Tribunale federale informa sul suo esercizio della vigilanza nel suo rapporto
 
 ###### Art. 13 Procedura
 
-Salvo disposizioni contrarie del presente regolamento, la legge federale del 20 dicembre 19683F[^7] sulla procedura amministrativa è applicabile per analogia.
+Salvo disposizioni contrarie del presente regolamento, la legge federale del 20 dicembre 19683F[^13] sulla procedura amministrativa è applicabile per analogia.
 
 ###### Art. 14 Entrata in vigore
 
@@ -133,8 +141,14 @@ Il presente regolamento entra in vigore il 1° gennaio 2007.
 
 [^1]: Nuovo testo giusta il n. I dell’O del TF del 6 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 2239).
 [^2]: RS 173.110
-[^3]: Nuovo testo giusta il n. I dell’O del TF del 6 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 2239).
-[^4]: Nuovo testo giusta il n. I dell’O del TF del 6 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 2239).
-[^5]: Nuovo testo giusta il n. I dell’O del TF del 6 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 2239).
-[^6]: Le designazioni delle funzioni contenute in questo Reg. valgono indistintamente per le persone dei due sessi.
-[^7]: RS 172.021
+[^3]: Nuovo testo giusta il n. I dell’O del TF del 12 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 408).
+[^4]: Nuovo testo giusta il n. I dell’O del TF del 12 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 408).
+[^5]: Introdotta dal n. I dell’O del TF del 12 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 408).
+[^6]: Nuovo testo giusta il n. I dell’O del TF del 6 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 2239).
+[^7]: Nuovo testo giusta il n. I dell’O del TF del 6 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 2239).
+[^8]: Introdotto dal n. I dell’O del TF del 12 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 408).
+[^9]: RS 235.1
+[^10]: Nuovo testo giusta il n. I dell’O del TF del 6 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 2239).
+[^11]: Introdotta dal n. I dell’O del TF del 12 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 408).
+[^12]: Le designazioni delle funzioni contenute in questo Regolamento valgono indistintamente per le persone dei due sessi.
+[^13]: RS 172.021
