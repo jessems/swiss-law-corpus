@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten"
 lang: "de"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2014-23-20230801-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2014-23-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Bearbeitung biometrischer <br>erkennungsdienstlicher Daten
 
-vom 6. Dezember 2013 (Stand am 1. August 2023)
+vom 6. Dezember 2013 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -59,7 +59,7 @@ Die zuständigen Dienste von fedpol bearbeiten erkennungsdienstliche Daten bei d
 
 ###### Art. 3a[^7] Befugnis des SEM
 
-Das SEM kann die Fingerabdrücke und Gesichtsbilder bei Ausschreibungen zur Rückkehr oder zur Einreise- und Aufenthaltsverweigerung aus dem AFIS dem N-SIS automatisch liefern. Die betreffende Person wird über die Verwendung dieser Daten informiert in Einklang mit Artikel 14 des Bundesgesetzes vom 19. Juni 1992[^8] über den Datenschutz (DSG).
+Das SEM kann die Fingerabdrücke und Gesichtsbilder bei Ausschreibungen zur Rückkehr oder zur Einreise- und Aufenthaltsverweigerung aus dem AFIS dem N-SIS automatisch liefern. Die betreffende Person wird über die Verwendung dieser Daten informiert in Einklang mit den Artikeln 19 und 20 des Datenschutzgesetzes vom 25. September 2020[^8] (DSG).[^9]
 
 ###### Art. 4 Auftraggebende Behörden
 
@@ -68,9 +68,9 @@ Das SEM kann die Fingerabdrücke und Gesichtsbilder bei Ausschreibungen zur Rüc
 Folgende Behörden können beim für die Führung des AFIS zuständigen Dienst biometrische erkennungsdienstliche Daten abgleichen lassen:
 
 - a. die für die Bundeskriminalpolizei und für die internationale Polizeikooperation zuständigen Dienste von fedpol;
-- b.[^9] die für die Identifikation von Asylsuchenden und Schutzbedürftigen, für die Prüfung der Einreisevoraussetzungen sowie für ausländerrechtliche Verfahren zuständigen Dienste des SEM;
+- b.[^10] die für die Identifikation von Asylsuchenden und Schutzbedürftigen, für die Prüfung der Einreisevoraussetzungen sowie für ausländerrechtliche Verfahren zuständigen Dienste des SEM;
 - c. der für die internationale Rechtshilfe zuständige Dienst des Bundesamtes für Justiz;
-- d. die für die Identifikation von Personen zuständigen Dienste des Bundesamts für Zoll und Grenzsicherheit[^10];
+- d. die für die Identifikation von Personen zuständigen Dienste des Bundesamts für Zoll und Grenzsicherheit[^11];
 - e. die für die Erteilung von Visa zuständigen schweizerischen Vertretungen im Ausland;
 - f. der Nachrichtendienst des Bundes (NDB);
 - g. die gemäss kantonalem Recht mit Aufgaben des Erkennungsdienstes und der Personenidentifikation betrauten polizeilichen Dienste in den Kantonen;
@@ -80,13 +80,13 @@ Folgende Behörden können beim für die Führung des AFIS zuständigen Dienst b
 
 ###### Art. 5 Rechte der betroffenen Person
 
-<sup>1</sup> Die Rechte der betroffenen Person, insbesondere das Auskunftsrecht und das Recht auf Berichtigung oder Vernichtung von Daten, richten sich nach dem DSG[^11].[^12]
+<sup>1</sup> Die Rechte der betroffenen Person, insbesondere das Auskunftsrecht und das Recht auf Berichtigung oder Vernichtung von Daten, richten sich nach dem DSG[^12].[^13]
 
-<sup>2</sup> Macht eine betroffene Person ihr Recht geltend, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch bei fedpol einzureichen.
+<sup>2</sup> Macht eine betroffene Person ihr Recht geltend, so muss sie in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^14] (DSV) ein Gesuch bei fedpol einreichen.[^15]
 
-###### Art. 6 Archivierung der Daten
+###### Art. 6[^16] Archivierung der Daten
 
-Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet sich nach Artikel 21 DSG[^13] und nach dem Archivierungsgesetz vom 26. Juni 1998[^14].
+Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet sich nach Artikel 38 DSG[^17] und nach dem Archivierungsgesetz vom 26. Juni 1998[^18].
 
 # 2. Abschnitt: AFIS
 
@@ -108,7 +108,7 @@ In das AFIS werden nach erfolgtem Abgleich aufgenommen:
 
 - a.
   die biometrischen erkennungsdienstlichen Daten, die erhoben worden sind:
-  - 1. von Personen zur Feststellung der Identität in einem Vorverfahren gemäss der Strafprozessordnung[^15],
+  - 1. von Personen zur Feststellung der Identität in einem Vorverfahren gemäss der Strafprozessordnung[^19],
   - 2. bei der Abklärung einer strafbaren Handlung,
   - 3. durch eine schweizerische oder ausländische Polizeibehörde im Rahmen der internationalen Amtshilfe;
 - b.
@@ -155,14 +155,14 @@ Für die Geschäftsplanung sowie für Tests, Systemoptimierungen und Schulungen 
 
 Die Datensicherheit richtet sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^16] zum Bundesgesetz über den Datenschutz;
-- b.[^17] der Cyberrisikenverordnung vom 27. Mai 2020[^18].
+- a.[^20] der DSV[^21];
+- b.[^22] der Cyberrisikenverordnung vom 27. Mai 2020[^23].
 
 # 3. Abschnitt: Datenbearbeitung in anderen Informationssystemen
 
 ###### Art. 15
 
-<sup>1</sup> Die Prozesskontrollnummer und die entsprechenden Personendaten oder Fallangaben werden im IPAS oder im ZEMIS des SEM bearbeitet.[^19]
+<sup>1</sup> Die Prozesskontrollnummer und die entsprechenden Personendaten oder Fallangaben werden im IPAS oder im ZEMIS des SEM bearbeitet.[^24]
 
 <sup>2</sup> Die Prozesskontrollnummer wird vom für die Führung des AFIS zuständigen Dienst mit den weiteren Personen- oder Spurendaten des IPAS oder ZEMIS verknüpft.
 
@@ -214,7 +214,7 @@ Bei der Bekanntgabe des Vergleichsergebnisses nach Artikel 3 Buchstabe e teilt d
 
 # 5. Abschnitt: Löschung der Daten
 
-###### Art. 17[^20] Löschung von ausländischen biometrischen erkennungsdienstlichen Daten bei der internationalen Zusammenarbeit
+###### Art. 17[^25] Löschung von ausländischen biometrischen erkennungsdienstlichen Daten bei der internationalen Zusammenarbeit
 
 Erhält fedpol biometrische erkennungsdienstliche Daten einer Person bei der internationalen Zusammenarbeit, so löscht es diese auf Verlangen der ausländischen Behörde. Ohne entsprechende Meldung löscht es die Daten 30 Jahre nach der Erfassung im IPAS.
 
@@ -224,7 +224,7 @@ Erhält fedpol biometrische erkennungsdienstliche Daten einer Person bei der int
 
 <sup>2</sup> Wird im Zeitpunkt der Löschung der biometrischen erkennungsdienstlichen Daten einer bestimmten Person im IPAS aufgrund der dort verzeichneten Angaben festgestellt, dass diese Daten einen Treffer auf eine Spur erzielt haben, so wird die Löschung der Daten dem Kanton, der diese Spur besitzt, mitgeteilt.
 
-###### Art. 19–21[^21]
+###### Art. 19–21[^26]
 
 ###### Art. 22 Meldung über zu löschende Daten
 
@@ -242,11 +242,11 @@ Die folgenden Behörden melden dem für die Führung von AFIS zuständigen Diens
 
 ###### Art. 23 Bearbeitung der Löschmeldungen
 
-<sup>1</sup> Der für die Führung von AFIS zuständige Dienst löscht aufgrund der Meldung nach Artikel 22 die Daten im IPAS gemäss Artikel 9 der IPAS-Verordnung vom 15. Oktober 2008[^22]. Gleichzeitig löst er die Löschung der biometrischen erkennungsdienstlichen Daten im AFIS aus.
+<sup>1</sup> Der für die Führung von AFIS zuständige Dienst löscht aufgrund der Meldung nach Artikel 22 die Daten im IPAS gemäss Artikel 9 der IPAS-Verordnung vom 15. Oktober 2008[^27]. Gleichzeitig löst er die Löschung der biometrischen erkennungsdienstlichen Daten im AFIS aus.
 
-<sup>2</sup> Ohne entsprechende Meldung löscht fedpol die biometrischen erkennungsdienstlichen Daten 30 Jahre nach der erkennungsdienstlichen Erfassung der betroffenen Person.[^23]
+<sup>2</sup> Ohne entsprechende Meldung löscht fedpol die biometrischen erkennungsdienstlichen Daten 30 Jahre nach der erkennungsdienstlichen Erfassung der betroffenen Person.[^28]
 
-###### Art. 23a[^24] Zurverfügungstellung von Daten aus dem AFIS zu Forschungszwecken
+###### Art. 23a[^29] Zurverfügungstellung von Daten aus dem AFIS zu Forschungszwecken
 
 <sup>1</sup> Fedpol kann Daten aus dem AFIS auf Ersuchen der für die Durchführung des Forschungsprojekts verantwortlichen Institution in anonymisierter Form für Forschungszwecke zur Verfügung stellen.
 
@@ -261,7 +261,7 @@ Es vereinbart mit der verantwortlichen Institution schriftlich:
 
 ###### Art. 24 Aufhebung eines andern Erlasses
 
-Die Verordnung vom 21. November 2001[^25] über die Bearbeitung biometrischer erkennungsdienstlicher Daten wird aufgehoben.
+Die Verordnung vom 21. November 2001[^30] über die Bearbeitung biometrischer erkennungsdienstlicher Daten wird aufgehoben.
 
 ###### Art. 25 Änderung anderer Erlasse
 
@@ -285,7 +285,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^26]
+…[^31]
 
 [^1]: SR 311.0
 [^2]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 650).
@@ -295,21 +295,26 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^6]: ISO/IEC 17025: 2005 Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien. Die Norm kann bei fedpol kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^7]: Eingefügt durch Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS (AS 2019 1257). Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 650).
 [^8]: SR 235.1
-[^9]: Fassung gemäss Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
-[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^11]: SR 235.1
-[^12]: Fassung gemäss Ziff. III der V vom 11. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 368).
-[^13]: SR 235.1
-[^14]: SR 152.1
-[^15]: SR 312.0
-[^16]: SR 235.11
-[^17]: Fassung gemäss Anhang Ziff. 20 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^18]: SR 120.73
-[^19]: Fassung gemäss Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
-[^20]: Fassung gemäss Anhang Ziff. 2 der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
-[^21]: Aufgehoben durch Anhang 10 Ziff. II 15 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
-[^22]: SR 361.2
-[^23]: Eingefügt durch Anhang Ziff. 2 der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
-[^24]: Eingefügt durch Anhang Ziff. 2 der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
-[^25]: [AS 2002 171; 2004 2577, 4813 Anhang Ziff. 11; 2006 957, 1945 Anhang 3 Ziff. 7; 2008 4943 Ziff. I 13]
-[^26]: Die Änderungen können unter AS 2014 163 konsultiert werden.
+[^9]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 44 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^10]: Fassung gemäss Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
+[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^12]: SR 235.1
+[^13]: Fassung gemäss Ziff. III der V vom 11. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 368).
+[^14]: SR 235.11
+[^15]: Fassung gemäss Anhang 2 Ziff. II 44 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^16]: Fassung gemäss Anhang 2 Ziff. II 44 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^17]: SR 235.1
+[^18]: SR 152.1
+[^19]: SR 312.0
+[^20]: Fassung gemäss Anhang 2 Ziff. II 44 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^21]: SR 235.11
+[^22]: Fassung gemäss Anhang Ziff. 20 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^23]: SR 120.73
+[^24]: Fassung gemäss Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
+[^25]: Fassung gemäss Anhang Ziff. 2 der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^26]: Aufgehoben durch Anhang 10 Ziff. II 15 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
+[^27]: SR 361.2
+[^28]: Eingefügt durch Anhang Ziff. 2 der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^29]: Eingefügt durch Anhang Ziff. 2 der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 325).
+[^30]: [AS 2002 171; 2004 2577, 4813 Anhang Ziff. 11; 2006 957, 1945 Anhang 3 Ziff. 7; 2008 4943 Ziff. I 13]
+[^31]: Die Änderungen können unter AS 2014 163 konsultiert werden.
