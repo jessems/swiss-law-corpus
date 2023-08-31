@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Ordinanza del 23 agosto 2017 sul trattamento dei dati personali nell’Ufficio federale della dogana e della sicurezza dei confini (Ordinanza sul trattamento dei dati nell’UDSC, OTDD)"
 short: "OTDD"
 lang: "it"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2017-535-20230801-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2017-535-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza <br>sul trattamento dei dati personali nell’Ufficio federale della d
 
 (Ordinanza sul trattamento dei dati nell’UDSC, OTDD)[^1]
 
-del 23 agosto 2017 (Stato 1° agosto 2023)
+del 23 agosto 2017 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 2 capoverso 2, 110 capoverso 3 e 112 capoverso 5 della legge <br>del 18 marzo 2005[^2] sulle dogane (LD); <br>visto l’articolo 57*h* capoverso 3 della legge del 21 marzo 1997[^3] sull’organizzazione del Governo e dell’Amministrazione; <br>visto l’articolo 27 capoverso 2 della legge del 24 marzo 2000[^4] sul personale federale; <br>visto l’articolo 19 della legge del 20 giugno 1933[^5] sul controllo dei metalli preziosi; <br>in esecuzione della Convenzione del 20 maggio 1987[^6] relativa ad un regime comune di transito,
+visti gli articoli 2 capoverso 2, 110 capoverso 3 e 112 capoverso 5 della legge del 18 marzo 2005[^2] sulle dogane (LD); <br>visto l’articolo 57*h*<sup>ter</sup> della legge del 21 marzo 1997[^3] sull’organizzazione del Governo e dell’Amministrazione (LOGA); <br>visto l’articolo 27 capoverso 2 della legge del 24 marzo 2000[^4] <br>sul personale federale; <br>visto l’articolo 19 della legge del 20 giugno 1933[^5] sul controllo dei metalli preziosi; <br>in esecuzione della Convenzione del 20 maggio 1987[^6] relativa ad un regime comune di transito,[^7]
 
 ordina:
 
@@ -30,9 +30,9 @@ ordina:
 
 <sup>1</sup> La presente ordinanza disciplina il trattamento dei dati personali nell’Ufficio federale della dogana e della sicurezza dei confini (UDSC).
 
-<sup>2</sup> Il sistema d’informazione in materia penale (art. 110*a* LD) è disciplinato nell’ordinanza del 20 settembre 2013[^7] sul sistema d’informazione in materia penale dell’Ufficio federale della dogana e della sicurezza dei confini.
+<sup>2</sup> Il sistema d’informazione in materia penale (art. 110*a* LD) è disciplinato nell’ordinanza del 20 settembre 2013[^8] sul sistema d’informazione in materia penale dell’Ufficio federale della dogana e della sicurezza dei confini.
 
-<sup>3</sup> Il sistema d’informazione per telecamere, videoregistratori e altri apparecchi di sorveglianza (art. 110*f* LD) è disciplinato nell’ordinanza del 4 aprile 2007[^8] sull’impiego di telecamere, videoregistratori e altri apparecchi di sorveglianza da parte dell’Ufficio federale della dogana e della sicurezza dei confini.
+<sup>3</sup> Il sistema d’informazione per telecamere, videoregistratori e altri apparecchi di sorveglianza (art. 110*f* LD) è disciplinato nell’ordinanza del 4 aprile 2007[^9] sull’impiego di telecamere, videoregistratori e altri apparecchi di sorveglianza da parte dell’Ufficio federale della dogana e della sicurezza dei confini.
 
 ###### Art. 2 Allegati
 
@@ -86,9 +86,9 @@ Laddove negli allegati si parla di dati personali, si devono intendere, per quan
 
 <sup>2</sup> Nella procedura di richiamo, i dati possono essere comunicati solo se ciò è espressamente previsto nel rispettivo allegato.
 
-###### Art. 8 Diritti delle persone interessate
+###### Art. 8[^10] Diritti delle persone interessate
 
-I diritti delle persone interessate, in particolare i diritti d’accesso, di rettifica e di distruzione, si fondano sulla legge federale del 19 giugno 1992[^9] sulla protezione dei dati e sulle sue disposizioni d’esecuzione.
+I diritti delle persone interessate, in particolare i diritti d’accesso, di rettifica e di distruzione, si fondano sulla legge federale del 25 settembre 2020<sup>[^11]</sup> sulla protezione dei dati e sulle sue disposizioni d’esecuzione.
 
 ###### Art. 9 Obblighi dell’UDSC
 
@@ -104,11 +104,11 @@ I dati inesatti nonché quelli non conformi alla presente ordinanza devono esser
 
 ###### Art. 11 Archiviazione dei dati
 
-I dati non più necessari nonché i dati il cui termine di conservazione è scaduto sono offerti all’Archivio federale. L’offerta, la valutazione e il versamento sono retti dalla legge del 26 giugno 1998[^10] sull’archiviazione.
+I dati non più necessari nonché i dati il cui termine di conservazione è scaduto sono offerti all’Archivio federale. L’offerta, la valutazione e il versamento sono retti dalla legge del 26 giugno 1998[^12] sull’archiviazione.
 
 ###### Art. 12 Sicurezza dei dati
 
-<sup>1</sup> Per garantire la sicurezza dei dati sono applicabili gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^11] relativa alla legge federale sulla protezione dei dati nonché l’ordinanza del 27 maggio 2020[^12] sui ciber-rischi.[^13]
+<sup>1</sup> Per garantire la sicurezza dei dati sono applicabili gli articoli 1–4 e 6 dell’ordinanza del 31 agosto 2022[^13] sulla protezione dei dati nonché l’ordinanza del 27 maggio 2020 sui ciber-rischi[^14].[^15]
 
 <sup>2</sup> I dati, i programmi e la rispettiva documentazione devono essere protetti contro qualsiasi trattamento non autorizzato nonché contro la distruzione e il furto. Essi devono poter essere ripristinati.
 
@@ -136,15 +136,15 @@ I dati non più necessari nonché i dati il cui termine di conservazione è scad
 
 ###### Art. 15 Abrogazione di un altroatto normativo
 
-L’ordinanza del 4 aprile 2007[^14] sul trattamento dei dati nell’AFD è abrogata.
+L’ordinanza del 4 aprile 2007[^16] sul trattamento dei dati nell’AFD è abrogata.
 
 ###### Art. 16 Modifica di un altro atto normativo
 
-...[^15]
+...[^17]
 
 ###### Art. 17 Disposizioni transitorie
 
-I dati desunti dai seguenti sistemi d’informazione ai sensi dell’ordinanza del 4 aprile 2007[^16] sul trattamento dei dati nell’AFD che, all’entrata in vigore della presente ordinanza, non sono più operativi vengono distrutti, sempre che non vengano archiviati, non appena non sono più necessari o al più tardi cinque anni dopo il rilevamento:
+I dati desunti dai seguenti sistemi d’informazione ai sensi dell’ordinanza del 4 aprile 2007[^18] sul trattamento dei dati nell’AFD che, all’entrata in vigore della presente ordinanza, non sono più operativi vengono distrutti, sempre che non vengano archiviati, non appena non sono più necessari o al più tardi cinque anni dopo il rilevamento:
 
 - a. prove dell’imposizione doganale per l’ammissione di aeromobili; modulo 15.15 (allegato A 14);
 - b. controllo dell’imposizione doganale di aeromobili svizzeri ed esteri (allegato A 15);
@@ -294,7 +294,7 @@ Il sistema d’informazione può contenere i seguenti dati:
 - 2.1 in caso di constatazioni ed eventi al confine: dati personali delle persone coinvolte, immagini del viso, descrizione delle persone, registrazioni audio e video delle persone interrogate, indicazioni in merito a veicoli e merci nonché ora, luogo e genere di traffico del controllo, ufficio di servizio, genere d’impiego e ambito giuridico interessato;
 - 2.2 in caso di notifiche relative a fermi al confine: dati personali delle persone coinvolte, immagini del viso, descrizione delle persone, indicazioni in merito a veicoli e merci nonché ora, luogo e genere di traffico del controllo, ufficio di servizio, genere d’impiego e ambito giuridico interessato;
 - 2.3
-  i seguenti dati, notificati secondo l’articolo 6 dell’ordinanza dell’11 febbraio 2009[^17] concernente il controllo dei movimenti transfrontalieri di liquidità:
+  i seguenti dati, notificati secondo l’articolo 6 dell’ordinanza dell’11 febbraio 2009[^19] concernente il controllo dei movimenti transfrontalieri di liquidità:
   - a. dati personali delle persone tenute a dare informazioni,
   - b. importo delle liquidità,
   - c. indicazioni sulla provenienza delle liquidità e sullo scopo d’impiego previsto,
@@ -329,7 +329,7 @@ Allegato 5
   - a. la riscossione dei tributi;
   - b. la gestione dei debitori e dei creditori;
   - c. la gestione delle garanzie prestate;
-  - d. la gestione dei provvedimenti d’incasso secondo la legge federale dell’11 aprile 1889[^18] sulla esecuzione e sul fallimento.
+  - d. la gestione dei provvedimenti d’incasso secondo la legge federale dell’11 aprile 1889[^20] sulla esecuzione e sul fallimento.
 - 1.2 I dati personali possono essere utilizzati per la stesura di rapporti e statistiche nonché per la pianificazione di controlli nel settore delle finanze e della contabilità.
 
 ## 2. Contenuto
@@ -527,7 +527,7 @@ Allegato 14
 
 ## 1. Scopo
 
-Il sistema d’informazione serve come strumento di lavoro al fine di adempiere l’obbligo di sorveglianza secondo l’ordinanza del 23 maggio 2012[^19] sul rilascio di prove dell’origine.
+Il sistema d’informazione serve come strumento di lavoro al fine di adempiere l’obbligo di sorveglianza secondo l’ordinanza del 23 maggio 2012[^21] sul rilascio di prove dell’origine.
 
 ## 2. Contenuto
 
@@ -668,7 +668,7 @@ Il sistema d’informazione può contenere i seguenti dati:
 
 - 2.1 dati personali delle persone che presentano una domanda per la concessione della franchigia doganale;
 - 2.2 data della domanda;
-- 2.3 indicazioni relative all’adempimento delle condizioni per la concessione della franchigia doganale ai sensi degli articoli 19, 20 e 21 dell’ordinanza del 1° novembre 2006[^20] sulle dogane;
+- 2.3 indicazioni relative all’adempimento delle condizioni per la concessione della franchigia doganale ai sensi degli articoli 19, 20 e 21 dell’ordinanza del 1° novembre 2006[^22] sulle dogane;
 - 2.4 numero d’incarto.
 
 Allegato 21
@@ -1311,7 +1311,7 @@ Allegato 48
 
 ## 1. Scopo
 
-Il sistema d’informazione serve a controllare se gli importatori registrati come contribuenti in Svizzera hanno ottenuto dall’Amministrazione federale delle contribuzioni un’autorizzazione per il riporto del pagamento dell’imposta sull’importazione secondo l’articolo 63 della legge del 12 giugno 2009[^21] sull’IVA.
+Il sistema d’informazione serve a controllare se gli importatori registrati come contribuenti in Svizzera hanno ottenuto dall’Amministrazione federale delle contribuzioni un’autorizzazione per il riporto del pagamento dell’imposta sull’importazione secondo l’articolo 63 della legge del 12 giugno 2009[^23] sull’IVA.
 
 ## 2. Contenuto
 
@@ -1460,7 +1460,7 @@ Allegato 56
 Il sistema d’informazione serve per:
 
 - 1.1 l’identificazione delle imprese estere che realizzano in Svizzera una cifra d’affari superiore a 100 000 franchi svizzeri;
-- 1.2 la prestazione dell’assistenza amministrativa ai sensi dell’articolo 75*a* della legge del 12 giugno 2009[^22] sull’IVA.
+- 1.2 la prestazione dell’assistenza amministrativa ai sensi dell’articolo 75*a* della legge del 12 giugno 2009[^24] sull’IVA.
 
 ## 2. Contenuto
 
@@ -1491,7 +1491,7 @@ Il sistema d’informazione può contenere i seguenti dati:
 
 - 2.1 dati personali delle persone assoggettate all’imposta sugli oli minerali;
 - 2.2 indicazioni relative a depositi autorizzati e merci assoggettate all’imposta sugli oli minerali;
-- 2.3 indicazioni relative al deposito, al commercio e all’imposizione delle merci che soggiacciono alla legge del 21 giugno 1996[^23] sull’imposizione degli oli minerali e alla legge del 23 dicembre 2011[^24] sul CO<sub>2</sub>;
+- 2.3 indicazioni relative al deposito, al commercio e all’imposizione delle merci che soggiacciono alla legge del 21 giugno 1996[^25] sull’imposizione degli oli minerali e alla legge del 23 dicembre 2011[^26] sul CO<sub>2</sub>;
 - 2.4 indicazioni in relazione con i solleciti e gli interessi relativi ai crediti d’imposta non pagati entro i termini.
 
 ## 3. Pubblicazione
@@ -1653,7 +1653,7 @@ Il sistema d’informazione può contenere i seguenti dati:
 - 2.2 numero della prova;
 - 2.3 designazione della merce, voce di tariffa e numero convenzionale di statistica;
 - 2.4 indicazioni sulla provenienza delle materie prime e sulla fabbricazione delle merci, come pure sui fabbricanti o sui fornitori delle merci;
-- 2.5 data della comunicazione del numero della prova secondo l’articolo 19*g* capoverso 4 dell’ordinanza del 20 novembre 1996[^25] sull’imposizione degli oli minerali;
+- 2.5 data della comunicazione del numero della prova secondo l’articolo 19*g* capoverso 4 dell’ordinanza del 20 novembre 1996[^27] sull’imposizione degli oli minerali;
 - 2.6 durata dell’agevolazione fiscale concessa;
 - 2.7 numero e data dell’ultimo controllo;
 - 2.8 risultato del controllo e rinvio a un controllo a posteriori.
@@ -1683,7 +1683,7 @@ Il sistema d’informazione può contenere i seguenti dati:
 - 2.3 indicazioni sulla provenienza delle materie prime e sulla fabbricazione delle merci, come pure sui fabbricanti o sui fornitori delle merci;
 - 2.4 informazioni sulla procedura di fabbricazione e sull’azienda;
 - 2.5
-  in caso di agevolazione fiscale ai sensi dell’articolo 19*b* dell’ordinanza del 20 novembre 1996[^26] sull’imposizione degli oli minerali:
+  in caso di agevolazione fiscale ai sensi dell’articolo 19*b* dell’ordinanza del 20 novembre 1996[^28] sull’imposizione degli oli minerali:
   - a. numero della prova,
   - b. data della comunicazione del numero della prova secondo l’articolo 19*g* capoverso 4 dell’ordinanza sull’imposizione degli oli minerali,
   - c. durata dell’agevolazione fiscale concessa;
@@ -1726,7 +1726,7 @@ Allegato 66
 
 I sistemi d’informazione servono per:
 
-- 1.1 la registrazione e il controllo delle autorizzazioni ai sensi dell’articolo 21 capoverso 1<sup>bis</sup> dell’ordinanza del 12 novembre 1997[^27] relativa alla tassa d’incentivazione sui composti organici volatili (OCOV);
+- 1.1 la registrazione e il controllo delle autorizzazioni ai sensi dell’articolo 21 capoverso 1<sup>bis</sup> dell’ordinanza del 12 novembre 1997[^29] relativa alla tassa d’incentivazione sui composti organici volatili (OCOV);
 - 1.2 la registrazione e il controllo delle autorizzazioni ai sensi dell’articolo 21 capoverso 2 OCOV;
 - 1.3 la registrazione delle persone che fabbricano COV in Svizzera.
 
@@ -1751,7 +1751,7 @@ Il sistema d’informazione serve per:
 - 1.3 la restituzione della TTPCP per i trasporti di legname e per i trasporti nel traffico combinato non accompagnato;
 - 1.4 la concessione delle autorizzazioni e il controllo delle officine che si occupano del montaggio e della manutenzione degli apparecchi di rilevazione TTPCP (officine di montaggio TTPCP);
 - 1.5 la gestione degli apparecchi di rilevazione TTPCP consegnati;
-- 1.6 in caso di informazioni fornite ai sensi dell’articolo 36*a* dell’ordinanza del 6 marzo 2000[^28] sul traffico pesante (OTTP): la registrazione, la gestione e il controllo dei dati personali delle persone solidalmente responsabili;
+- 1.6 in caso di informazioni fornite ai sensi dell’articolo 36*a* dell’ordinanza del 6 marzo 2000[^30] sul traffico pesante (OTTP): la registrazione, la gestione e il controllo dei dati personali delle persone solidalmente responsabili;
 - 1.7 la registrazione, la gestione e il controllo dei provvedimenti adottati in relazione con le persone di cui al numero 1.6.
 
 ## 2. Contenuto
@@ -1881,7 +1881,7 @@ Allegato 72a
 
 ## 1. Scopo
 
-Il sistema d’informazione serve per gli scopi previsti all’articolo 12*a* della legge del 19 marzo 2010[^29] sul contrassegno stradale (LUSN).
+Il sistema d’informazione serve per gli scopi previsti all’articolo 12*a* della legge del 19 marzo 2010[^31] sul contrassegno stradale (LUSN).
 
 ## 2. Contenuto
 
@@ -1911,7 +1911,7 @@ Il sistema d’informazione può contenere i seguenti dati:
   La consultazione e la ripresa di dati dal sistema d’informazione sull’ammissione alla circolazione (SIAC) sono ammesse per:
   - – la verifica del pagamento della tassa per l’utilizzazione delle strade nazionali;
   - – il perseguimento e il giudizio di infrazioni alla LUSN; e
-  - – la verifica del trasferimento del contrassegno elettronico su un’altra targa di controllo (art. 5 dell’ordinanza del 16 giugno 2023[^30] sul contrassegno stradale).
+  - – la verifica del trasferimento del contrassegno elettronico su un’altra targa di controllo (art. 5 dell’ordinanza del 16 giugno 2023[^32] sul contrassegno stradale).
 
 4.2 Lo scambio di dati con i sistemi d’informazione per le finanze e la contabilità (allegato 5) è ammesso per l’incasso della tassa per l’utilizzazione delle strade nazionali.
 
@@ -1925,24 +1925,24 @@ I dati sono cancellati al più tardi un anno dopo la scadenza della validità de
 
 Allegato 73
 
-# Collezioni ausiliarie di dati
+# Banche dati ausiliarie
 
 ## 1. Scopo
 
-Le unità organizzative dell’UDSC possono gestire le collezioni ausiliarie di dati necessarie per pianificare e controllare i propri compiti nonché stendere rapporti su tali compiti.
+Le unità organizzative dell’UDSC possono gestire le banche dati ausiliarie necessarie per pianificare e controllare i propri compiti nonché stendere rapporti su tali compiti.
 
 ## 2. Contenuto
 
-Le collezioni ausiliarie di dati possono contenere esclusivamente i dati che si trovano nei sistemi d’informazione previsti per il compito in questione ai sensi degli allegati 1–72*a*.
+Le banche dati ausiliarie possono contenere esclusivamente i dati che si trovano nei sistemi d’informazione previsti per il compito in questione ai sensi degli allegati 1–72*a*.
 
 ## 3. Autorizzazioni e comunicazione
 
 - 3.1 Le autorizzazioni sono disciplinate dall’articolo 5 capoverso 3 e da eventuali disposizioni negli allegati di pertinenza.
-- 3.2 La comunicazione di dati desunti dalle collezioni ausiliarie di dati ad autorità e persone esterne all’UDSC non è ammessa.
+- 3.2 La comunicazione di dati desunti dalle banche dati ausiliarie ad autorità e persone esterne all’UDSC non è ammessa.
 
 ## 4. Conservazione dei dati
 
-I dati contenuti nelle collezioni ausiliarie di dati non possono essere conservati più a lungo di quanto previsto per i rispettivi dati negli allegati 1–72*a*.
+I dati contenuti nelle banche dati ausiliarie non possono essere conservati più a lungo di quanto previsto per i rispettivi dati negli allegati 1–72*a*.
 
 [^1]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo
 [^2]: RS 631.0
@@ -1950,27 +1950,29 @@ I dati contenuti nelle collezioni ausiliarie di dati non possono essere conserva
 [^4]: RS 172.220.1
 [^5]: RS 941.31
 [^6]: RS 0.631.242.04
-[^7]: RS 313.041
-[^8]: RS 631.053
-[^9]: RS 235.1
-[^10]: RS 152.1
-[^11]: RS 235.11
-[^12]: RS 120.73
-[^13]: Nuovo testo giusta l’all. n. 17 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^14]: [RU 2007 1715, 2008 583 n. III 2, 2009 709 art. 10 5577 art. 44 n. 1 6233 III, 2012 3477 all. n. 3, 2013 3111 all. n. II 2 3835, 2015 4917 all. n. 1,2016 2667 all. n. 2 4525 n. I 4]
-[^15]: Le mod. possono essere consultate alla RU 2017 4891.
-[^16]: [RU 2007 1715, 2008 583 n. III 2, 2009 709 art. 10 5577 art. 44 n. 1 6233 III, 2012 3477 all. n. 3, 2013 3111 all. n. II 2 3835, 2015 4917 all. n. 1,2016 2667 all. n. 2 4525 n. I 4]
-[^17]: RS 631.052
-[^18]: RS 281.1
-[^19]: RS 946.32
-[^20]: RS 631.01
-[^21]: RS 641.20
-[^22]: RS 641.20
-[^23]: RS 641.61
-[^24]: RS 641.71
-[^25]: RS 641.611
-[^26]: RS 641.611
-[^27]: RS 814.018
-[^28]: RS 641.811
-[^29]: RS 741.71
-[^30]: RS 741.711
+[^7]: Nuovo testo giusta l’all. 2 n. II 71 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^8]: RS 313.041
+[^9]: RS 631.053
+[^10]: Nuovo testo giusta l’all. 2 n. II 71 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^11]: RS 235.1
+[^12]: RS 152.1
+[^13]: RS 235.11
+[^14]: RS 120.73
+[^15]: Nuovo testo giusta l’all. 2 n. II 71 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^16]: [RU 2007 1715; 2008 583 n. III 2; 2009 709 art. 10, 5577 art. 44 n. 1, 6233 III; 2012 3477 all. n. 3; 2013 3111 all. n. II 2, 3835; 2015 4917 all. n. 1;2016 2667 all. n. 2, 4525 n. I 4]
+[^17]: Le mod. possono essere consultate alla RU 2017 4891.
+[^18]: [RU 2007 1715; 2008 583 n. III 2; 2009 709 art. 10, 5577 art. 44 n. 1, 6233 III; 2012 3477 all. n. 3; 2013 3111 all. n. II 2, 3835; 2015 4917 all. n. 1;2016 2667 all. n. 2, 4525 n. I 4]
+[^19]: RS 631.052
+[^20]: RS 281.1
+[^21]: RS 946.32
+[^22]: RS 631.01
+[^23]: RS 641.20
+[^24]: RS 641.20
+[^25]: RS 641.61
+[^26]: RS 641.71
+[^27]: RS 641.611
+[^28]: RS 641.611
+[^29]: RS 814.018
+[^30]: RS 641.811
+[^31]: RS 741.71
+[^32]: RS 741.711
