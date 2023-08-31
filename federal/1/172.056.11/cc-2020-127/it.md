@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/127"
 title: "Ordinanza del 12 febbraio 2020 sugli appalti pubblici (OAPub)"
 short: "OAPub"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2020-127-20230123-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2020-127-20230901-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli appalti pubblici
 
 (OAPub)
 
-del 12 febbraio 2020 (Stato 23 gennaio 2023)
+del 12 febbraio 2020 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -251,7 +251,7 @@ La documentazione del bando può inoltre essere redatta in una sola lingua uffic
 
 <sup>1</sup> In assenza di concorrenza il committente può concordare con l’offerente un diritto d’esame per quanto concerne il calcolo del prezzo, se il valore della commessa raggiunge un milione di franchi.
 
-<sup>2</sup> La verifica del prezzo può essere eseguita presso l’offerente e i subappaltatori dal competente servizio di revisione interna o dal Controllo federale delle finanze (CDF). Nel caso di un offerente estero o di subappaltatori esteri, il competente servizio di revisione interna o il CDF può chiedere al servizio estero competente di eseguire la verifica se è assicurata una protezione adeguata ai sensi della legge federale del 19 giugno 1992[^5] sulla protezione dei dati.
+<sup>2</sup> La verifica del prezzo può essere eseguita presso l’offerente e i subappaltatori dal competente servizio di revisione interna o dal Controllo federale delle finanze (CDF). Nel caso di un offerente estero o di subappaltatori esteri, il competente servizio di revisione interna o il CDF può chiedere al servizio estero competente di eseguire la verifica se è assicurata una protezione adeguata ai sensi della legge federale del 25 settembre 2020[^5] sulla protezione dei dati.[^6]
 
 <sup>3</sup> Gli offerenti e i subappaltatori che forniscono prestazioni essenziali sono tenuti a mettere gratuitamente a disposizione dell’organo di verifica competente tutte le informazioni e tutti i documenti necessari.
 
@@ -308,7 +308,7 @@ Devono essere pubblicati in particolare:
 
 <sup>1</sup> La SECO calcola i valori complessivi delle commesse pubbliche secondo l’articolo 50 LAPub.
 
-<sup>2</sup> La SECO allestisce e comunica le statistiche conformemente all’articolo XVI paragrafo 4 del Protocollo del 30 marzo 2012[^6] che modifica l’Accordo sugli appalti pubblici.
+<sup>2</sup> La SECO allestisce e comunica le statistiche conformemente all’articolo XVI paragrafo 4 del Protocollo del 30 marzo 2012[^7] che modifica l’Accordo sugli appalti pubblici.
 
 ###### Art. 29 Costi e indennizzo della Commissione degli appalti pubblici Confederazione-Cantoni (art. 59 LAPub)
 
@@ -334,10 +334,10 @@ Devono essere pubblicati in particolare:
 
 Sono abrogate:
 
-- 1. l’ordinanza dell’11 dicembre 1995[^7] sugli acquisti pubblici;
-- 2. l’ordinanza del DATEC del 18 luglio 2002[^8] sull’esenzione dall’assoggettamento al diritto sugli acquisti pubblici.
+- 1. l’ordinanza dell’11 dicembre 1995[^8] sugli acquisti pubblici;
+- 2. l’ordinanza del DATEC del 18 luglio 2002[^9] sull’esenzione dall’assoggettamento al diritto sugli acquisti pubblici.
 
-<sup>2</sup> ...[^9]
+<sup>2</sup> ...[^10]
 
 ###### Art. 32 Entrata in vigore
 
@@ -363,14 +363,14 @@ Allegato 2
 
 # Convenzioni rilevanti in materia di protezione dell’ambiente e di conservazione delle risorse naturali
 
-- 1. Convenzione di Vienna del 22 marzo 1985[^10] per la protezione dello strato d’ozono e Protocollo di Montreal del 16 settembre 1987[^11] sulle sostanze che impoveriscono lo strato d’ozono concluso nell’ambito della Convenzione
-- 2. Convenzione di Basilea del 22 marzo 1989[^12] sul controllo dei movimenti oltre frontiera di rifiuti pericolosi e sulla loro eliminazione
-- 3. Convenzione di Stoccolma del 22 maggio 2001[^13] sugli inquinanti organici persistenti
-- 4. Convenzione di Rotterdam del 10 settembre 1998[^14] concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e antiparassitari pericolosi nel commercio internazionale
-- 5. Convenzione del 5 giugno 1992[^15] sulla diversità biologica
-- 6. Convenzione quadro delle Nazioni Unite del 9 maggio 1992[^16] sui cambiamenti climatici
-- 7. Convenzione del 3 marzo 1973[^17] sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione
-- 8. Convenzione del 13 novembre 1979[^18] sull’inquinamento atmosferico attraverso le frontiere a lunga distanza e gli otto protocolli ratificati dalla Svizzera nell’ambito della Convenzione
+- 1. Convenzione di Vienna del 22 marzo 1985[^11] per la protezione dello strato d’ozono e Protocollo di Montreal del 16 settembre 1987[^12] sulle sostanze che impoveriscono lo strato d’ozono concluso nell’ambito della Convenzione
+- 2. Convenzione di Basilea del 22 marzo 1989[^13] sul controllo dei movimenti oltre frontiera di rifiuti pericolosi e sulla loro eliminazione
+- 3. Convenzione di Stoccolma del 22 maggio 2001[^14] sugli inquinanti organici persistenti
+- 4. Convenzione di Rotterdam del 10 settembre 1998[^15] concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e antiparassitari pericolosi nel commercio internazionale
+- 5. Convenzione del 5 giugno 1992[^16] sulla diversità biologica
+- 6. Convenzione quadro delle Nazioni Unite del 9 maggio 1992[^17] sui cambiamenti climatici
+- 7. Convenzione del 3 marzo 1973[^18] sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione
+- 8. Convenzione del 13 novembre 1979[^19] sull’inquinamento atmosferico attraverso le frontiere a lunga distanza e gli otto protocolli ratificati dalla Svizzera nell’ambito della Convenzione
 
 Allegato 3
 
@@ -408,16 +408,17 @@ A prova dell’adempimento delle condizioni di partecipazione e dei criteri di i
 [^3]: RS 172.056.15
 [^4]: RS 172.010.21
 [^5]: RS 235.1
-[^6]: RU 2020 6493
-[^7]: [RU 1996 518, 1997 2432 2779 all. n. II 5, 2002 886 1759, 2006 1667 5613 art. 30 cpv. 2 n. 1, 2009 6149, 2010 3175 all. 3 n. 2, 2015 775, 2017 5161 all. 2 n. II 3]
-[^8]: [RU 2002 2663, 2006 4777, 2007 4519]
-[^9]: Le mod. possono essere consultate alla RU 2020 691.
-[^10]: RS 0.814.02
-[^11]: RS 0.814.021
-[^12]: RS 0.814.05
-[^13]: RS 0.814.03
-[^14]: RS 0.916.21
-[^15]: RS 0.451.43
-[^16]: RS 0.814.01
-[^17]: RS 0.453
-[^18]: RS 0.814.32
+[^6]: Nuovo test del per. Nuovo testo giusta l’all. 2 n. II 21 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^7]: RU 2020 6493
+[^8]: [RU 1996 518, 1997 2432 2779 all. n. II 5, 2002 886 1759, 2006 1667 5613 art. 30 cpv. 2 n. 1, 2009 6149, 2010 3175 all. 3 n. 2, 2015 775, 2017 5161 all. 2 n. II 3]
+[^9]: [RU 2002 2663, 2006 4777, 2007 4519]
+[^10]: Le mod. possono essere consultate alla RU 2020 691.
+[^11]: RS 0.814.02
+[^12]: RS 0.814.021
+[^13]: RS 0.814.05
+[^14]: RS 0.814.03
+[^15]: RS 0.916.21
+[^16]: RS 0.451.43
+[^17]: RS 0.814.01
+[^18]: RS 0.453
+[^19]: RS 0.814.32
