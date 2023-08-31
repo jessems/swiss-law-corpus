@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "721.13"
 title: "Vollzugsverordnung zur kurzfristigen Bekämpfung übermässiger Luftschadstoff-Immissionen"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/721.13/versions/905/show_as_json"
+version: "2023-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/721.13/versions/1149/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13449"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zur kurzfristigen Bekämpfung übermässiger Luftschadstof
 
 (SMOG-Verordnung)
 
-vom 03.02.2009 (Stand 01.01.2010)
+vom 03.02.2009 (Stand 01.09.2023)
 
 Der Regierungsrat von Nidwalden,
 
@@ -37,9 +37,9 @@ beschliesst:
 
 <sup>2</sup> Es informiert bei übermässigen Immissionen die Zentralschweizer Umweltdirektorenkonferenz (ZUDK).
 
-###### § 3 Amt für Umwelt
+###### § 3 Amt für Umwelt und Energie \*
 
-<sup>1</sup> Das Amt für Umwelt vollzieht die Bestimmungen dieser Verordnung, soweit der Vollzug nicht einer anderen Instanz übertragen ist.
+<sup>1</sup> Das Amt für Umwelt und Energie vollzieht die Bestimmungen dieser Verordnung, soweit der Vollzug nicht einer anderen Instanz übertragen ist. \*
 
 # 2 Massnahmen bei übermässigen Immissionen
 
@@ -79,7 +79,7 @@ beschliesst:
 
 ###### § 9 Kontrolle
 
-<sup>1</sup> Das Amt für Umwelt kontrolliert die Einhaltung und die Wirkung der Massnahmen.
+<sup>1</sup> Das Amt für Umwelt und Energie kontrolliert die Einhaltung und die Wirkung der Massnahmen. \*
 
 <sup>2</sup> Es arbeitet mit der Kantonspolizei und den Gemeinden zusammen.
 
@@ -108,13 +108,19 @@ A 2009, 221
 |---|---|---|---|---|
 | 03.02.2009 | 15.02.2009 | Erlass | Erstfassung | A 2009, 221 |
 | 03.02.2009 | 01.01.2010 | § 6 Abs. 2 | eingefügt | A 2009, 221 |
+| 16.05.2023 | 01.09.2023 | § 3 | Titel geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 3 Abs. 1 | geändert | 2023-018 |
+| 16.05.2023 | 01.09.2023 | § 9 Abs. 1 | geändert | 2023-018 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.02.2009 | 15.02.2009 | Erstfassung | A 2009, 221 |
+| § 3 | 16.05.2023 | 01.09.2023 | Titel geändert | 2023-018 |
+| § 3 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
 | § 6 Abs. 2 | 03.02.2009 | 01.01.2010 | eingefügt | A 2009, 221 |
+| § 9 Abs. 1 | 16.05.2023 | 01.09.2023 | geändert | 2023-018 |
 
 [^1]: NG 721.1
 [^2]: www.holzenergie.ch
