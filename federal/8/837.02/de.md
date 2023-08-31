@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2023-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20230207/de/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20230207-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die obligatorische Arbeitslosenversicherung <br>und die Inso
 
 (Arbeitslosenversicherungsverordnung, AVIV)
 
-vom 31. August 1983 (Stand am 7. Februar 2023)
+vom 31. August 1983 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1676,9 +1676,11 @@ Als Vorschussleistungen gelten:
 
 Bei der Anmeldung und der Geltendmachung von Ansprüchen werden die betroffenen Personen orientiert über:
 
-- a.[^324] den Zweck der Informationssysteme;
-- b. die bearbeiteten Daten und über deren regelmässige Empfänger;
-- c. ihre Rechte.
+- a. die Identität und die Kontaktdaten des Verantwortlichen;
+- b. den Zweck der Informationssysteme;
+- c. die bearbeiteten Daten;
+- d. gegebenenfalls die Empfänger oder die Kategorien von Empfängern, denen die Personendaten bekanntgegeben werden;
+- e. ihre Rechte.[^324]
 
 <sup>2</sup>
 
@@ -2097,7 +2099,7 @@ Anhang
 [^321]: Eingefügt durch Ziff. I der V vom 25. April 1985 (AS 1985 648). Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3945).
 [^322]: Fassung gemäss Ziff. I der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
 [^323]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3945).
-[^324]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2921).
+[^324]: Fassung gemäss Anhang 2 Ziff. II 122 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^325]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2921).
 [^326]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2921).
 [^327]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2921).
