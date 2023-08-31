@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685"
 title: "Verordnung vom 11. September 1996 über den zivilen Ersatzdienst (Zivildienstverordnung, ZDV)"
 short: "ZDV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20230101-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den zivilen Ersatzdienst
 
 (Zivildienstverordnung, ZDV)
 
-vom 11. September 1996 (Stand am 1. Januar 2023)
+vom 11. September 1996 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1645,13 +1645,13 @@ Wer gestützt auf die Haftungsbestimmungen des ZDG einen Schaden geltend macht, 
 
 <sup>2</sup> Es kann ihre Verfügungen mit maschinell ausgefertigten Unterschriften versehen.
 
-###### Art. 110[^285] Datensammlung des ZIVI zur Evaluation von Einführungstagen, Ausbildungskursen und Einsätzen (Art. 32, 36 Abs. 3 und 45 Bst. c ZDG)
+###### Art. 110[^285] Datenbank des ZIVI zur Evaluation von Einführungstagen, Ausbildungskursen und Einsätzen (Art. 32, 36 Abs. 3 und 45 Bst. c ZDG)[^286]
 
-<sup>1</sup> Das ZIVI führt eine Datensammlung zur Evaluation von Einführungstagen, Ausbildungskursen und Einsätzen.
+<sup>1</sup> Das ZIVI führt eine Datenbank zur Evaluation von Einführungstagen, Ausbildungskursen und Einsätzen.[^287]
 
 <sup>2</sup>
 
-Die Datensammlung enthält die Daten, die mit Fragebogen anlässlich dieser Tage, Kurse oder Einsätze erhoben werden von:
+Die Datenbank enthält die Daten, die mit Fragebogen anlässlich dieser Tage, Kurse oder Einsätze erhoben werden von:[^288]
 
 - a. gesuchstellenden und zivildienstpflichtigen Personen;
 - b. anerkannten Einsatzbetrieben;
@@ -1676,7 +1676,7 @@ Die Fragebogen, die durch zivildienstpflichtige Personen nach Einsätzen ausgef�
 
 <sup>5</sup> Die Fragebogen, die durch Kursleiterinnen und Kursleiter nach Ausbildungskursen ausgefüllt werden, enthalten deren Namen.
 
-###### Art. 110a[^286] Datenbank des ZIVI für das Partnermanagement (Art. 15a und 79 ZDG)
+###### Art. 110a[^289] Datenbank des ZIVI für das Partnermanagement (Art. 15a und 79 ZDG)
 
 <sup>1</sup>
 
@@ -1716,32 +1716,32 @@ In der Datenbank werden folgende Personendaten erfasst:
 Das WBF kann, ohne dass diese Verordnung vorgängig angepasst wird, das ZIVI ermächtigen, folgende Änderungen im Vollzug des Zivildienstes zu erproben:
 
 - a. Ausdehnung des Anwendungsbereichs der Probeeinsätze (Art. 33);
-- b.[^287] Verlängerung und Verkürzung der Mindestdauer der Einsätze (Art. 37 und 38);
-- c.[^288] Erweiterung der Möglichkeiten, Einsätze zu leisten, die kürzer als 26 Tagen dauern (Art. 38);
-- d.[^289] Ermöglichung einer weiteren Aufteilung des langen Einsatzes (Art. 37);
-- e.[^290] Ausdehnung des Katalogs der Urlaubsgründe sowie der Urlaubsdauer (Art. 71);
-- f.[^291] Erproben alternativer Möglichkeiten zur Führung der Kontrolldaten nach Artikel 75.
-- g.[^292] …
+- b.[^290] Verlängerung und Verkürzung der Mindestdauer der Einsätze (Art. 37 und 38);
+- c.[^291] Erweiterung der Möglichkeiten, Einsätze zu leisten, die kürzer als 26 Tagen dauern (Art. 38);
+- d.[^292] Ermöglichung einer weiteren Aufteilung des langen Einsatzes (Art. 37);
+- e.[^293] Ausdehnung des Katalogs der Urlaubsgründe sowie der Urlaubsdauer (Art. 71);
+- f.[^294] Erproben alternativer Möglichkeiten zur Führung der Kontrolldaten nach Artikel 75.
+- g.[^295] …
 
 <sup>2</sup> Es begrenzt die Geltungsdauer der Versuche.
 
-###### Art. 111a[^293]
+###### Art. 111a[^296]
 
-###### Art. 111b[^294] Gebühr für Aufgebote von Amtes wegen[^295] (Art. 46a RVOG)
+###### Art. 111b[^297] Gebühr für Aufgebote von Amtes wegen[^298] (Art. 46a RVOG)
 
-<sup>1</sup> Das ZIVI erhebt für die Ausstellung eines Aufgebots von Amtes wegen (Art. 31*a* Abs. 4) eine Gebühr.[^296]
+<sup>1</sup> Das ZIVI erhebt für die Ausstellung eines Aufgebots von Amtes wegen (Art. 31*a* Abs. 4) eine Gebühr.[^299]
 
-<sup>2</sup> Die Gebühr wird nach dem Zeitaufwand berechnet; sie beträgt jedoch höchstens 540 Franken. Pro aufgewendete Stunde werden 90 Franken berechnet.[^297]
+<sup>2</sup> Die Gebühr wird nach dem Zeitaufwand berechnet; sie beträgt jedoch höchstens 540 Franken. Pro aufgewendete Stunde werden 90 Franken berechnet.[^300]
 
-###### Art. 111c[^298] Anwendbarkeit der allgemeinen Gebührenverordnung (Art. 46a RVOG)
+###### Art. 111c[^301] Anwendbarkeit der allgemeinen Gebührenverordnung (Art. 46a RVOG)
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^299].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^302].
 
 # 13. Kapitel: Übergangsbestimmungen
 
-###### Art. 112 und 113[^300]
+###### Art. 112 und 113[^303]
 
-###### Art. 114[^301] Übergangsbestimmung zur Änderung vom 15. Oktober 2008
+###### Art. 114[^304] Übergangsbestimmung zur Änderung vom 15. Oktober 2008
 
 <sup>1</sup> Wer vor dem 1. Januar 2009 mit einer rechtskräftigen Verfügung zum Zivildienst zugelassen worden ist und das 26. Altersjahr vollendet hat, leistet bis Ende 2010 mindestens so viele Zivildiensttage, dass in den Folgejahren bis zum Erreichen der ordentlichen Altersgrenze nach Artikel 11 ZDG im Durchschnitt noch maximal 26 zu leistende Diensttage verbleiben.
 
@@ -1749,7 +1749,7 @@ Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmung
 
 <sup>3</sup> Anerkennungen von Einsatzbetrieben im Tätigkeitsbereich der Landwirtschaft gelten bis zum Ablauf der Befristung der Anerkennungsverfügung, der zugesprochenen Kontingente oder der Pflichtenhefte.
 
-###### Art. 115[^302] Übergangsbestimmungen zur Änderung vom 6. März 2009
+###### Art. 115[^305] Übergangsbestimmungen zur Änderung vom 6. März 2009
 
 <sup>1</sup>
 
@@ -1760,9 +1760,9 @@ Einsatzbetriebe, die vor dem 1. April 2009 anerkannt worden sind, melden dem ZIV
 
 <sup>2</sup> Muss in der Anerkennungsverfügung eines Einsatzbetriebes die Kategorie nach Anhang 2*a* angepasst werden, so bezahlt der Einsatzbetrieb so lange noch die Abgabe gestützt auf die bisher festgelegte Kategorie, bis die Änderung rechtskräftig ist.
 
-###### Art. 116[^303]
+###### Art. 116[^306]
 
-###### Art. 117[^304] Übergangsbestimmungen zur Änderung vom 3. Juni 2016
+###### Art. 117[^307] Übergangsbestimmungen zur Änderung vom 3. Juni 2016
 
 <sup>1</sup> Vor Inkrafttreten der Änderung vom 3. Juni 2016 abgeschlossene Einsatzvereinbarungen und verfügte Aufgebote gelten weiterhin.
 
@@ -1780,7 +1780,7 @@ Einsatzbetriebe, die vor dem 1. April 2009 anerkannt worden sind, melden dem ZIV
 
 <sup>8</sup> Muss im Anerkennungsentscheid eines Einsatzbetriebs die Kategorie nach Anhang 2*a* angepasst werden, so bezahlt der Einsatzbetrieb die Abgabe gestützt auf die bisher festgelegte Kategorie, bis die Änderung rechtskräftig ist. Für Einsätze, die vor Inkrafttreten der Änderung vom 3. Juni 2016 vereinbart wurden, gelten die Tarife nach Anhang 2*a* bisherigen Rechts.
 
-###### Art. 118[^305] Übergangsbestimmungen zur Änderung vom 22. November 2017
+###### Art. 118[^308] Übergangsbestimmungen zur Änderung vom 22. November 2017
 
 Für Personen, die vor dem Inkrafttreten der Änderung vom 22. November 2017 zum Zivildienst zugelassen worden sind, gelten zur Abfolge der Einsätze die folgenden Regeln:
 
@@ -1791,19 +1791,19 @@ Für Personen, die vor dem Inkrafttreten der Änderung vom 22. November 2017 zum
 - e. Die zivildienstpflichtige Person, die das 26. Altersjahr vollendet hat, leistet im Jahr nach der Rückkehr aus einem Auslandurlaub oder nach der Beendigung der Dienstbefreiung mindestens so viele Zivildiensttage, dass in den Folgejahren bis zum Erreichen der ordentlichen Altersgrenze nach Artikel 11 ZDG in der Fassung vor dem 1. Januar 2018 im Durchschnitt noch maximal 26 zu leistende Diensttage verbleiben.
 - f. Die zivildienstpflichtige Person kann eine jährliche Einsatzpflicht nach Buchstabe a um ein Jahr vor- oder nachholen, wenn sie mit einem Einsatzbetrieb eine Einsatzvereinbarung über die entsprechende Anzahl Diensttage abgeschlossen hat. Das Nachholen im Jahr der Entlassung aus der Zivildienstpflicht ist nicht möglich.
 
-###### Art. 118a[^306] Übergangsbestimmungen zur Änderung vom 20. Juni 2018
+###### Art. 118a[^309] Übergangsbestimmungen zur Änderung vom 20. Juni 2018
 
 <sup>1</sup> Muss aufgrund der Änderung vom 20. Juni 2018 für einen Einsatzbetrieb die Kategorie nach Anhang 2*a* neu festgelegt werden, so bezahlt der Einsatzbetrieb die Abgabe gestützt auf die bisher festgelegte Kategorie, bis der angepasste Anerkennungsentscheid rechtskräftig ist.
 
 <sup>2</sup> Für Einsätze, die vor dem Inkrafttreten der Änderung vereinbart wurden, gelten die Tarife nach Anhang 2*a* bisherigen Rechts.
 
-###### Art. 118<sup>bis</sup>[^307]
+###### Art. 118<sup>bis</sup>[^310]
 
-###### Art. 118<sup>ter</sup>[^308]
+###### Art. 118<sup>ter</sup>[^311]
 
-###### Art. 118<sup>quater</sup>[^309]
+###### Art. 118<sup>quater</sup>[^312]
 
-###### Art. 118<sup>quinquies</sup>[^310]
+###### Art. 118<sup>quinquies</sup>[^313]
 
 # 14. Kapitel: Inkrafttreten (Art. 84 ZDG)
 
@@ -1858,7 +1858,7 @@ Bei Einsatzbetrieben mit mehr als 60 Vollzeitstellen wird die maximale Anzahl gl
 |---|---|---|
 |  | 1 |  |
 
-| b. Gemeinschaftsweide- und Sömmerungsbetriebe | Anzahl Normalstösse (Art. 39 Abs. 2 DZV[^311]) | Maximale Anzahl zivildienstleistender Personen |
+| b. Gemeinschaftsweide- und Sömmerungsbetriebe | Anzahl Normalstösse (Art. 39 Abs. 2 DZV[^314]) | Maximale Anzahl zivildienstleistender Personen |
 |---|---|---|
 |  |  | Maximum |
 |  | 0– 9 | 0 |
@@ -1952,9 +1952,9 @@ Anhang 3
 
 # Aufhebung und Änderung bisherigen Rechts
 
-## 1. Die Verordnung vom 1. Juli 1992[^312] über die Arbeitsleistung infolge Militärdienstverweigerung (VAL) wird aufgehoben.
+## 1. Die Verordnung vom 1. Juli 1992[^315] über die Arbeitsleistung infolge Militärdienstverweigerung (VAL) wird aufgehoben.
 
-## 2.–9. …[^313]
+## 2.–9. …[^316]
 
 [^1]: SR 824.0
 [^2]: SR 172.010
@@ -2241,31 +2241,34 @@ Anhang 3
 [^283]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 [^284]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
 [^285]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
-[^286]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
-[^287]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^288]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^289]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^286]: Fassung gemäss Anhang 2 Ziff. II 114 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^287]: Fassung gemäss Anhang 2 Ziff. II 114 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^288]: Fassung gemäss Anhang 2 Ziff. II 114 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^289]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
 [^290]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^291]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^292]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
-[^293]: Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2000 3083). Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
-[^294]: Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2687).
-[^295]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^296]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^297]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^298]: Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2687).
-[^299]: SR 172.041.1
-[^300]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
-[^301]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
-[^302]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
+[^292]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^293]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^294]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^295]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
+[^296]: Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2000 3083). Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
+[^297]: Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2687).
+[^298]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
+[^299]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
+[^300]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
+[^301]: Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2687).
+[^302]: SR 172.041.1
 [^303]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
-[^304]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^305]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^306]: Eingefügt durch Ziff. I der V vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2563).
-[^307]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Aufgehoben durch Ziff. IV 41 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^308]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
-[^309]: Eingefügt durch Ziff. I der V vom 27. Juni 2007 (AS 2007 3461). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
-[^310]: Eingefügt durch Ziff. I der V vom 15. Okt. 2008 (AS 2008 4877). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
-[^311]: SR 910.13
-[^312]: [AS 1992 1516; 1994 3094; 1996 1477]
-[^313]: Die Änderungen können unter AS 1996 2685 konsultiert werden.
+[^304]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
+[^305]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
+[^306]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
+[^307]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^308]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+[^309]: Eingefügt durch Ziff. I der V vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2563).
+[^310]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Aufgehoben durch Ziff. IV 41 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^311]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
+[^312]: Eingefügt durch Ziff. I der V vom 27. Juni 2007 (AS 2007 3461). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
+[^313]: Eingefügt durch Ziff. I der V vom 15. Okt. 2008 (AS 2008 4877). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
+[^314]: SR 910.13
+[^315]: [AS 1992 1516; 1994 3094; 1996 1477]
+[^316]: Die Änderungen können unter AS 1996 2685 konsultiert werden.
