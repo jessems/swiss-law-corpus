@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (Loi sur les produits thérapeutiques, LPTh)"
 short: "LPTh"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230701-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230901-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les médicaments et les dispositifs médicaux[^1]*
 
 (Loi sur les produits thérapeutiques, LPTh)
 
-du 15 décembre 2000 (État le 1<sup>er</sup> juillet 2023)
+du 15 décembre 2000 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -308,7 +308,7 @@ L’institut prévoit des procédures simplifiées d’autorisation de mise sur 
 - [tab] a<sup>quater</sup>.[^54] les médicaments dont il est avéré, au moment du dépôt de la demande, qu’ils sont autorisés en tant que médicaments dans un canton depuis au moins 15 ans;
 - b. les médicaments de la médecine complémentaire;
 - c.[^55] ...
-- c<sup>bis</sup>*.*[^56] les phytomédicaments;
+- c<sup>bis</sup>.[^56] les phytomédicaments;
 - d.[^57] les médicaments qui sont fabriqués dans une pharmacie d’hôpital ou le service de radiopharmacie d’un hôpital et qui sont destinés aux besoins hospitaliers;
 - e. les médicaments qui sont fabriqués par l’armée et qui sont utilisés dans le cadre du service sanitaire coordonné;
 - f. les médicaments importants pour des maladies rares;
@@ -1119,7 +1119,7 @@ Les personnes chargées de l’exécution de la présente loi ont l’obligation
 
 <sup>1</sup>
 
-Les services fédéraux et cantonaux, les centres régionaux et les tiers chargés de tâches d’exécution peuvent, dans la mesure où ils en ont besoin pour accomplir les tâches qui leur incombent aux termes de la présente loi, traiter les données sensibles suivantes:[^148]
+Les services de la Confédération et des cantons, les centres régionaux et les tiers chargés de tâches d’exécution peuvent, dans la mesure où ils en ont besoin pour accomplir les tâches qui leur incombent aux termes de la présente loi, traiter les données sensibles suivantes: [^148]
 
 - a.
   des données sur la santé dans le cadre:
@@ -1146,7 +1146,7 @@ Le Conseil fédéral édicte les dispositions d’exécution régissant:
 
 ###### Art. 62b[^151] Collaboration avec le secteur privé
 
-<sup>1</sup> Suite à une pesée des intérêts, l’institut et l’Office fédéral de la douane et de la sécurité des frontières (OFDF) sont habilités à communiquer dans le cas d’espèce au titulaire d’une autorisation d’exploitation ou de mise sur le marché d’un médicament ou à quiconque met sur le marché un dispositif médical, des données confidentielles collectées en vertu de la présente loi, y compris des données sensibles au sens de l’art. 3, let. c, ch. 4, de la loi fédérale du 19 juin 1992 sur la protection des données[^152], si cette mesure paraît nécessaire pour mettre au jour et combattre un trafic illégal suspecté de produits thérapeutiques.[^153]
+<sup>1</sup> Suite à une pesée des intérêts, l’institut et l’Office fédéral de la douane et de la sécurité des frontières (OFDF) sont habilités à communiquer dans le cas d’espèce au titulaire d’une autorisation d’exploitation ou de mise sur le marché d’un médicament ou à quiconque met sur le marché un dispositif médical, des données confidentielles collectées en vertu de la présente loi, y compris des données sensibles au sens de l’art. 5, let. c, ch. 5, de la loi fédérale du 25 septembre 2020 sur la protection des données[^152], si cette mesure paraît nécessaire pour mettre au jour et combattre un trafic illégal suspecté de produits thérapeutiques.[^153]
 
 <sup>2</sup> Les données personnelles de patients ne peuvent pas être communiquées.
 
@@ -2074,12 +2074,12 @@ Le droit en vigueur est modifié comme suit:
 [^145]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^146]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^147]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
-[^148]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^148]: Nouvelle teneur selon l’annexe 1 ch. II 74 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^149]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
 [^150]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
 [^151]: Introduit par l’annexe ch. 2 de l’AF du 29 sept. 2017 (Convention Médicrime), en vigueur depuis le 1er janv. 2019 (RO 2018 4771; FF 2017 2945).
 [^152]: RS 235.1
-[^153]: Nouvelle teneur selon le ch. I 30 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^153]: Nouvelle teneur selon l’annexe 1 ch. II 74 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^154]: Introduit par le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
 [^155]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2019 (RO 2017 2745, 2018 3575; FF 2013 1).
 [^156]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
