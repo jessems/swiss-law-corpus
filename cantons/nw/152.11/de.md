@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/229221/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung
 zum Gesetz über die Organisation des Regierungsrates
 und der Verwaltung *
 (Regierungsratsverordnung, RRV)
-vom 7. Juli 1998 (Stand 1. Juli 2022)
+vom 7. Juli 1998 (Stand 1. September 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 26,
@@ -1076,9 +1076,9 @@ Berichtigung vom 22.09.2022 gemäss § 13 Publikationsverordnung
 17
 
 152.11
-c.
+c. *
 
-Heizverbund untere Kniri AG Stans
+…
 
 § A1-4
 
@@ -1323,9 +1323,9 @@ Planung und Organisation
 
 b.
 
-c.
+c. *
 
-d.
+d. *
 
 2.
 Vorbereitung von Geschäften
@@ -1356,7 +1356,7 @@ Pflanzenschutz gemäss Landwirtschaftsgesetzgebung
 Soziale Begleitmassnahmen
 9.
 Beratung und Weiterbildung
-Amt für Wald und Energie
+Amt für Wald und Naturgefahren
 1.
 Waldwirtschaft
 2.
@@ -1364,21 +1364,19 @@ Verwaltung der Staatswaldungen und der Waldungen
 kantonaler Stiftungen
 3.
 Forstliche Erschliessungen und Verbauungen
-4.
-Naturgefahren (Lawinen, Rutschungen und Steinschlag)
+4. * Naturgefahren
 5.
 Wanderwege
 6.
 Luftseilbahnen und Skilifte
-7.
-Energiewirtschaft (ohne Bergregal), einschliesslich fossile
-und erneuerbare Energien
-8.
-Elektrizitätsversorgung
-9.
-Energieberatung und Förderprogramm
-10. Wasserkraft
-Amt für Umwelt
+7.–10. * …
+11. * Wasserbau Engelberger-Aa
+12. * Gewässerunterhalt der Engelberger-Aa und des Vierwaldstättersees
+13. * Aufsicht über den Wasserbau und den Gewässerunterhalt
+der Gemeinden und Privater
+14. * Regulierung Vierwaldstättersee
+15. * Überwachung von Stauanlagen
+Amt für Umwelt und Energie
 1.
 Schutz ober- und unterirdischer Gewässer
 2.
@@ -1397,38 +1395,42 @@ Luftreinhaltung
 Umweltverträglichkeitsprüfung
 9.
 Bodenschutz
-10. Umweltgefährdende Stoffe
-11. Nichtionisierende Strahlung (NIS) einschliesslich Lichtimmissionen
 21
 
 152.11
+10.
+11.
+12.
+13. *
+14.
+15.
+16.
+17.
+18. *
 
 e. *
 
-12. Trinkwasserversorgung in Notlagen
-13. * Gewässernutzung (ohne Wasserkraft)
-14. Bergregal, Nutzung des Untergrundes
-15. Kantonsgeologie
-16. Klima
-17. Störfallvorsorge
-Amt für Naturgefahren
-1.
-Wasserbau Engelberger-Aa
-2.
-Gewässerunterhalt der Engelberger-Aa und des Vierwaldstättersees
-3.
-Aufsicht über den Wasserbau und den Gewässerunterhalt
-der Gemeinden und Privater
-4.
-Regulierung Vierwaldstättersee
-5.
-Naturgefahren (Wasser, Erdbeben)
-6.
-Überwachung von Stauanlagen
+19. *
+20. *
+…
+
+Umweltgefährdende Stoffe
+Nichtionisierende Strahlung (NIS) einschliesslich Lichtimmissionen
+Trinkwasserversorgung in Notlagen
+Gewässernutzung
+Bergregal, Nutzung des Untergrundes
+Kantonsgeologie
+Klima
+Störfallvorsorge
+Energiewirtschaft, einschliesslich fossile und erneuerbare
+Energien
+Elektrizitätsversorgung
+Energieberatung und Förderprogramm
 
 Der Landwirtschafts- und Umweltdirektion sind zugewiesen:
 a.
 Kantonales Elektrizitätswerk Nidwalden (EWN)
+b. * Heizverbund untere Kniri AG Stans
 2
 
 § A1-7
@@ -1951,7 +1953,210 @@ eingefügt
 
 2022-023
 
+16.05.2023
+
+01.09.2023
+
+§ A1-3 Abs. 2, c.
+
+aufgehoben
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, c.
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, c., 4.
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, c., 7.
+
+aufgehoben
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, c., 8.
+
+aufgehoben
+
+2023-018
+
 26
+
+152.11
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, c., 9.
+
+aufgehoben
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, c., 10.
+
+aufgehoben
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, c., 11.
+
+eingefügt
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, c., 12.
+
+eingefügt
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, c., 13.
+
+eingefügt
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, c., 14.
+
+eingefügt
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, c., 15.
+
+eingefügt
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, d.
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, d., 13.
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, d., 18.
+
+eingefügt
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, d., 19.
+
+eingefügt
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, d., 20.
+
+eingefügt
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 1, e.
+
+aufgehoben
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ A1-6 Abs. 2, b.
+
+eingefügt
+
+2023-018
+
+27
 
 152.11
 Änderungstabelle - Nach Artikel
@@ -2215,6 +2420,16 @@ aufgehoben
 
 2022-023
 
+§ A1-3 Abs. 2, c.
+
+16.05.2023
+
+01.09.2023
+
+aufgehoben
+
+2023-018
+
 § A1-4 Abs. 1, c., 16
 
 14.12.2021
@@ -2245,6 +2460,139 @@ geändert
 
 A 2020, 1837
 
+§ A1-6 Abs. 1, c.
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
+§ A1-6 Abs. 1, c., 4.
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
+§ A1-6 Abs. 1, c., 7.
+
+16.05.2023
+
+01.09.2023
+
+aufgehoben
+
+2023-018
+
+§ A1-6 Abs. 1, c., 8.
+
+16.05.2023
+
+01.09.2023
+
+aufgehoben
+
+2023-018
+
+§ A1-6 Abs. 1, c., 9.
+
+16.05.2023
+
+01.09.2023
+
+aufgehoben
+
+2023-018
+
+§ A1-6 Abs. 1, c., 10.
+
+16.05.2023
+
+01.09.2023
+
+aufgehoben
+
+2023-018
+
+28
+
+152.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ A1-6 Abs. 1, c., 11.
+
+16.05.2023
+
+01.09.2023
+
+eingefügt
+
+2023-018
+
+§ A1-6 Abs. 1, c., 12.
+
+16.05.2023
+
+01.09.2023
+
+eingefügt
+
+2023-018
+
+§ A1-6 Abs. 1, c., 13.
+
+16.05.2023
+
+01.09.2023
+
+eingefügt
+
+2023-018
+
+§ A1-6 Abs. 1, c., 14.
+
+16.05.2023
+
+01.09.2023
+
+eingefügt
+
+2023-018
+
+§ A1-6 Abs. 1, c., 15.
+
+16.05.2023
+
+01.09.2023
+
+eingefügt
+
+2023-018
+
+§ A1-6 Abs. 1, d.
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
 § A1-6 Abs. 1, d., 13.
 
 21.06.2022
@@ -2254,6 +2602,46 @@ A 2020, 1837
 geändert
 
 2022-023
+
+§ A1-6 Abs. 1, d., 13.
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
+§ A1-6 Abs. 1, d., 18.
+
+16.05.2023
+
+01.09.2023
+
+eingefügt
+
+2023-018
+
+§ A1-6 Abs. 1, d., 19.
+
+16.05.2023
+
+01.09.2023
+
+eingefügt
+
+2023-018
+
+§ A1-6 Abs. 1, d., 20.
+
+16.05.2023
+
+01.09.2023
+
+eingefügt
+
+2023-018
 
 § A1-6 Abs. 1, e.
 
@@ -2265,4 +2653,24 @@ eingefügt
 
 2022-023
 
-27
+§ A1-6 Abs. 1, e.
+
+16.05.2023
+
+01.09.2023
+
+aufgehoben
+
+2023-018
+
+§ A1-6 Abs. 2, b.
+
+16.05.2023
+
+01.09.2023
+
+eingefügt
+
+2023-018
+
+29
