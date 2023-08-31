@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773"
 title: "Loi fédérale du 18 décembre 1992 sur la Bibliothèque nationale suisse (Loi sur la Bibliothèque nationale, LBNS)"
 short: "LBNS"
 lang: "fr"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20210201-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la Bibliothèque nationale suisse
 
 (Loi sur la Bibliothèque nationale, LBNS)
 
-du 18 décembre 1992 (Etat le 1<sup>er</sup> février 2021)
+du 18 décembre 1992 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -38,7 +38,7 @@ La présente loi règle les tâches et l’organisation de la Bibliothèque nati
 
 <sup>1</sup> La Bibliothèque nationale a pour mandat de collectionner, de répertorier, de conserver, de rendre accessible et de faire connaître les informations imprimées ou conservées sur d’autres supports que le papier, ayant un lien avec la Suisse.
 
-<sup>2</sup> Elle dresse et tient à jour la liste des banques de données qui ont un lien avec la Suisse et qui sont accessibles au public.
+<sup>2</sup> Elle dresse et tient à jour la liste des banques de données qui ont un lien avec la Suisse et qui sont accessibles au public.[^4]
 
 <sup>3</sup> Elle contribue au développement de la bibliothéconomie au niveau national et au niveau international.
 
@@ -78,7 +78,7 @@ La Bibliothèque nationale facilite l’accès public de ses collections, notamm
 
 ###### Art. 7 Liste des banques de données
 
-La Bibliothèque nationale dresse et tient à jour la liste des banques de données accessibles au public:
+La Bibliothèque nationale dresse et tient à jour la liste des banques de données accessibles au public:[^5]
 
 - a. qui sont gérées en Suisse;
 - b. qui sont gérées à l’étranger, mais qui contiennent des données ayant une importance particulière pour la Suisse.
@@ -87,7 +87,7 @@ La Bibliothèque nationale dresse et tient à jour la liste des banques de donn�
 
 La Bibliothèque nationale fournit des prestations dans le domaine de la diffusion de l’information. Elle peut accepter des mandats de documentation ou de recherche en bibliothéconomie.
 
-###### Art. 8a[^4] Prestations commerciales
+###### Art. 8a[^6] Prestations commerciales
 
 <sup>1</sup>
 
@@ -127,12 +127,12 @@ Le Conseil fédéral peut charger la Bibliothèque nationale d’autres activit�
 
 La Confédération peut allouer des aides financières aux institutions publiques des cantons et des communes qui travaillent en collaboration avec la Bibliothèque nationale et qui:
 
-- a. [^5] ...
+- a. [^7] …
 - b. possèdent et complètent d’importants stocks d’imprimés ou d’autres supports d’information tombant sous le coup du mandat.
 
 <sup>2</sup> Le versement des aides financières peut être subordonné à l’obligation de rendre accessibles au public les informations imprimées ou conservées sur d’autres supports que le papier acquises ou produites avec l’aide de la Confédération.
 
-<sup>3</sup> Des aides financières peuvent aussi être accordées en vertu d’un contrat de prestations conformément à l’art. 16, al. 2, de la loi du 5 octobre 1990 sur les subventions[^6].[^7]
+<sup>3</sup> Des aides financières peuvent aussi être accordées en vertu d’un contrat de prestations conformément à l’art. 16, al. 2, de la loi du 5 octobre 1990 sur les subventions[^8].[^9]
 
 ###### Art. 13 Rattachement d’institutions
 
@@ -140,9 +140,9 @@ La Confédération peut allouer des aides financières aux institutions publique
 
 <sup>2</sup> Le Conseil fédéral décide de la reprise.
 
-# Section 5 ...
+# Section 5 …
 
-###### Art. 14[^8]
+###### Art. 14[^10]
 
 # Section 6 Dispositions finales
 
@@ -154,7 +154,7 @@ La Confédération peut allouer des aides financières aux institutions publique
 
 ###### Art. 16 Abrogation du droit en vigueur
 
-La loi fédérale du 29 septembre 1911 sur la Bibliothèque nationale suisse[^9] est abrogée.
+La loi fédérale du 29 septembre 1911 sur la Bibliothèque nationale suisse[^11] est abrogée.
 
 ###### Art. 17 Référendum et entrée en vigueur
 
@@ -162,15 +162,17 @@ La loi fédérale du 29 septembre 1911 sur la Bibliothèque nationale suisse[^9]
 
 <sup>2</sup> Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juin 1993[^10]
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 1993[^12]
 
 [^1]: RS 101
 [^2]: Phrase introduite par le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 47; FF 2020 3037).
 [^3]: FF 1992 II 1421
-[^4]: Introduit par le ch. 2 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
-[^5]: Abrogée par le ch. II 1 de l’annexe à la LF du 11 déc. 2009 sur l’encouragement de la culture, avec effet au 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
-[^6]: RS 616.1
-[^7]: Introduit par le ch. II 1 de l’annexe à la LF du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
-[^8]: Abrogé par le ch. I de la LF du 25 sept. 2020, avec effet au 1er fév. 2021 (RO 2021 47; FF 2020 3037).
-[^9]: [RS 4 193 204 art. 3 al. 2]
-[^10]: ACF du 21 mai 1993
+[^4]: La mod. selon l’annexe 1 ch. II 37 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023, ne concerne que le texte allemand (RO 2022 491; FF 2017 6565).
+[^5]: La mod. selon l’annexe 1 ch. II 37 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023, ne concerne que le texte allemand (RO 2022 491; FF 2017 6565).
+[^6]: Introduit par l’annexe ch. 2 de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+[^7]: Abrogée par l’annexe ch. II 1 de la LF du 11 déc. 2009 sur l’encouragement de la culture, avec effet au 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^8]: RS 616.1
+[^9]: Introduit par l’annexe ch. II 1 de la LF du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^10]: Abrogé par le ch. I de la LF du 25 sept. 2020, avec effet au 1er fév. 2021 (RO 2021 47; FF 2020 3037).
+[^11]: [RS 4 193 204 art. 3 al. 2]
+[^12]: ACF du 21 mai 1993
