@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/16"
 title: "Bundesgesetz vom 30. September 2016 über die Gesundheitsberufe (Gesundheitsberufegesetz, GesBG)"
 short: "GesBG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-16-20220101-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2020-16-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Gesundheitsberufe
 
 (Gesundheitsberufegesetz, GesBG)
 
-vom 30. September 2016 (Stand am 1. Januar 2022)
+vom 30. September 2016 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -299,9 +299,9 @@ Registriert werden müssen:
 - b. die Inhaberinnen und Inhaber einer Berufsausübungsbewilligung nach Artikel 11;
 - c. die Personen, die sich nach Artikel 15 gemeldet haben.
 
-<sup>2</sup> Das Register enthält die Daten, die zur Erreichung des Zwecks nach Artikel 23 Absatz 2 benötigt werden. Dazu gehören auch besonders schützenswerte Personendaten im Sinne von Artikel 3 Buchstabe c des Bundesgesetzes vom 19. Juni 1992[^11] über den Datenschutz.
+<sup>2</sup> Das Register enthält die Daten, die zur Erreichung des Zwecks nach Artikel 23 Absatz 2 benötigt werden. Dazu gehören auch besonders schützenswerte Personendaten im Sinne von Artikel 5 Buchstabe c des Datenschutzgesetzes vom 25. September 2020[^11].[^12]
 
-<sup>3</sup> Im Register wird die AHV-Nummer zur eindeutigen Identifizierung der im Register aufgeführten Personen sowie zur Aktualisierung der Personendaten systematisch verwendet.[^12]
+<sup>3</sup> Im Register wird die AHV-Nummer zur eindeutigen Identifizierung der im Register aufgeführten Personen sowie zur Aktualisierung der Personendaten systematisch verwendet.[^13]
 
 <sup>4</sup> Der Bundesrat erlässt nähere Bestimmungen über die im Register enthaltenen Personendaten sowie über deren Bearbeitungsmodalitäten.
 
@@ -319,7 +319,7 @@ Registriert werden müssen:
 
 <sup>2</sup> Das BAG gibt den für ein hängiges Disziplinarverfahren zuständigen Behörden auf Antrag die Daten zu aufgehobenen Einschränkungen sowie zu befristeten Berufsausübungsverboten, die mit dem Vermerk «gelöscht» versehen sind, bekannt.
 
-<sup>3</sup> Die AHV-Nummer ist nicht öffentlich zugänglich und steht einzig der registerführenden Stelle sowie den für die Erteilung der Berufsausübungsbewilligung zuständigen kantonalen Behörden zur Verfügung.[^13]
+<sup>3</sup> Die AHV-Nummer ist nicht öffentlich zugänglich und steht einzig der registerführenden Stelle sowie den für die Erteilung der Berufsausübungsbewilligung zuständigen kantonalen Behörden zur Verfügung.[^14]
 
 <sup>4</sup> Alle anderen Daten sind über das Internet öffentlich zugänglich.
 
@@ -347,7 +347,7 @@ Registriert werden müssen:
 
 # 7. Kapitel: Finanzhilfen
 
-###### Art. 29 und 30[^14]
+###### Art. 29 und 30[^15]
 
 # 8. Kapitel: Schlussbestimmungen
 
@@ -373,13 +373,13 @@ Die Änderung anderer Erlasse ist im Anhang geregelt.
 
 <sup>4</sup> Die Studiengänge nach Artikel 2 Absatz 2 Buchstabe a, die schon bei Inkrafttreten dieses Gesetzes durchgeführt werden, müssen spätestens sieben Jahre nach Inkrafttreten dieses Gesetzes akkreditiert sein.
 
-<sup>5</sup> Hochschulen, die nach dem Universitätsförderungsgesetz vom 8. Oktober 1999[^15] oder nach dem Fachhochschulgesetz vom 6. Oktober 1995[^16] als beitragsberechtigt anerkannt waren, können ihre Studiengänge bis zum 31. Dezember 2022 akkreditieren lassen, auch wenn sie die Voraussetzungen nach Artikel 7 Buchstabe a nicht erfüllen.
+<sup>5</sup> Hochschulen, die nach dem Universitätsförderungsgesetz vom 8. Oktober 1999[^16] oder nach dem Fachhochschulgesetz vom 6. Oktober 1995[^17] als beitragsberechtigt anerkannt waren, können ihre Studiengänge bis zum 31. Dezember 2022 akkreditieren lassen, auch wenn sie die Voraussetzungen nach Artikel 7 Buchstabe a nicht erfüllen.
 
-<sup>6</sup> ...[^17]
+<sup>6</sup> …[^18]
 
 ###### Art. 35 Koordinationsbestimmungen
 
-Die Koordinationsbestimmungen zur Änderung zum Medizinalberufegesetz vom 20. März 2015[^18] finden sich im Anhang Ziff. 4.
+Die Koordinationsbestimmungen zur Änderung zum Medizinalberufegesetz vom 20. März 2015[^19] finden sich im Anhang Ziff. 4.
 
 ###### Art. 36 Referendum und Inkrafttreten
 
@@ -389,7 +389,7 @@ Die Koordinationsbestimmungen zur Änderung zum Medizinalberufegesetz vom 20. M�
 
 <sup>3</sup> Die Artikel 29 und 30 gelten während vier Jahren nach Inkrafttreten dieses Gesetzes.
 
-Inkrafttreten[^19]: 1. Februar 2020, <br>Artikel 29, 30 und 34 Absatz 6 zu einem späteren Zeitpunkt.
+Inkrafttreten[^20]: 1. Februar 2020, <br>Artikel 29, 30 und 34 Absatz 6 zu einem späteren Zeitpunkt.
 
 Anhang
 
@@ -399,7 +399,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^20]
+…[^21]
 
 [^1]: SR 101
 [^2]: BBl 2015 8715
@@ -412,12 +412,13 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^9]: SR 0.632.31
 [^10]: SR 935.01
 [^11]: SR 235.1
-[^12]: Fassung gemäss Anhang Ziff. 24 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^12]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 72 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^13]: Fassung gemäss Anhang Ziff. 24 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
-[^14]: Noch nicht in Kraft (AS 2020 57).
-[^15]: [AS 2000 948; 2003 187 Anhang Ziff. II 3; 2004 2013; 2007 5779 Ziff. II 5; 2008 307, 3437 Ziff. II 18; 2011 5871; 2012 3655 Ziff. I 10; 2014 4103 Anhang Ziff. I 1]
-[^16]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Anhang Ziff. 37; 2012 3655 Ziff. I 11; 2014 4103 Anhang Ziff. I 2]
-[^17]: Noch nicht in Kraft (AS 2020 57).
-[^18]: AS 2015 5081
-[^19]: BRB vom 13. Dez. 2019
-[^20]: Die Änderungen können unter AS 2020 57 konsultiert werden.
+[^14]: Fassung gemäss Anhang Ziff. 24 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^15]: Noch nicht in Kraft (AS 2020 57).
+[^16]: [AS 2000 948; 2003 187 Anhang Ziff. II 3; 2004 2013; 2007 5779 Ziff. II 5; 2008 307, 3437 Ziff. II 18; 2011 5871; 2012 3655 Ziff. I 10; 2014 4103 Anhang Ziff. I 1]
+[^17]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Anhang Ziff. 37; 2012 3655 Ziff. I 11; 2014 4103 Anhang Ziff. I 2]
+[^18]: Noch nicht in Kraft (AS 2020 57).
+[^19]: AS 2015 5081
+[^20]: BRB vom 13. Dez. 2019
+[^21]: Die Änderungen können unter AS 2020 57 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/16"
 title: "Loi fédérale du 30 septembre 2016 sur les professions de la santé (LPSan)"
 short: "LPSan"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-16-20220101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/16/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2020-16-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les professions de la santé[^1]*
 
 (LPSan)
 
-du 30 septembre 2016 (Etat le 1<sup>er</sup> janvier 2022)
+du 30 septembre 2016 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -299,9 +299,9 @@ Les personnes suivantes doivent être enregistrées:
 - b. les titulaires d’une autorisation de pratiquer au sens de l’art. 11;
 - c. les personnes qui se sont annoncées en vertu de l’art. 15.
 
-<sup>2</sup> Le registre contient les données nécessaires pour atteindre les buts visés à l’art. 23, al. 2. En font aussi partie les données sensibles au sens de l’art. 3, let. c, de la loi fédérale du 19 juin 1992 sur la protection des données[^12].
+<sup>2</sup> Le registre contient les données nécessaires pour atteindre les buts visés à l’art. 23, al. 2. En font aussi partie les données sensibles au sens de l’art. 5, let. c, de la loi fédérale du 25 septembre 2020 sur la protection des données[^12].[^13]
 
-<sup>3</sup> Dans le registre, le numéro AVS est utilisé systématiquement en vue de l’identification univoque des personnes qui y figurent, ainsi que pour la mise à jour des données personnelles.[^13]
+<sup>3</sup> Dans le registre, le numéro AVS est utilisé systématiquement en vue de l’identification univoque des personnes qui y figurent, ainsi que pour la mise à jour des données personnelles.[^14]
 
 <sup>4</sup> Le Conseil fédéral édicte des dispositions plus détaillées sur les données personnelles contenues dans le registre et sur les modalités de leur traitement.
 
@@ -319,7 +319,7 @@ Les personnes suivantes doivent être enregistrées:
 
 <sup>2</sup> L’OFSP communique aux autorités chargées des procédures disciplinaires en cours, à leur demande, des renseignements sur les données concernant les restrictions levées et les interdictions temporaires de pratiquer signalées par la mention «radié».
 
-<sup>3</sup> Le numéro AVS n’est pas accessible au public; il est accessible uniquement au service chargé de la tenue du registre et aux autorités cantonales chargées de l’octroi des autorisations de pratiquer.[^14]
+<sup>3</sup> Le numéro AVS n’est pas accessible au public; il est accessible uniquement au service chargé de la tenue du registre et aux autorités cantonales chargées de l’octroi des autorisations de pratiquer.[^15]
 
 <sup>4</sup> Toutes les autres données sont accessibles au public en ligne.
 
@@ -347,7 +347,7 @@ Les personnes suivantes doivent être enregistrées:
 
 # Chapitre 7 Aides financières
 
-###### Art. 29 et 30[^15]
+###### Art. 29 et 30[^16]
 
 # Chapitre 8 Dispositions finales
 
@@ -373,13 +373,13 @@ La modification d’autres actes est réglée en annexe.
 
 <sup>4</sup> Les filières d’études au sens de l’art. 2, al. 2, let. a, qui existaient déjà à l’entrée en vigueur de la présente loi doivent être accréditées dans les sept années qui suivent ladite entrée en vigueur.
 
-<sup>5</sup> Les hautes écoles qui étaient reconnues comme ayant droit à une subvention en vertu de la loi du 8 octobre 1999 sur l’aide aux universités[^16] ou de la loi du 6 octobre 1995 sur les hautes écoles spécialisées[^17] peuvent faire accréditer leurs filières d’études jusqu’au 31 décembre 2022, même si elles ne satisfont pas aux conditions prévues à l’art. 7, let. a.
+<sup>5</sup> Les hautes écoles qui étaient reconnues comme ayant droit à une subvention en vertu de la loi du 8 octobre 1999 sur l’aide aux universités[^17] ou de la loi du 6 octobre 1995 sur les hautes écoles spécialisées[^18] peuvent faire accréditer leurs filières d’études jusqu’au 31 décembre 2022, même si elles ne satisfont pas aux conditions prévues à l’art. 7, let. a.
 
-<sup>6</sup> ...[^18]
+<sup>6</sup> ...[^19]
 
 ###### Art. 35 Dispositions de coordination
 
-Les coordinations avec la modification du 20 mars 2015 de la loi sur les professions médicales[^19] se trouvent au ch. 4 de l’annexe.
+Les coordinations avec la modification du 20 mars 2015 de la loi sur les professions médicales[^20] se trouvent au ch. 4 de l’annexe.
 
 ###### Art. 36 Référendum et entrée en vigueur
 
@@ -389,7 +389,7 @@ Les coordinations avec la modification du 20 mars 2015 de la loi sur les profess
 
 <sup>3</sup> Les art. 29 et 30 sont applicables pendant quatre ans à compter de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 2020[^20]<br>Art. 29, 30 et 34, al. 6: entrent ultérieurement en vigueur.
+Date de l’entrée en vigueur: 1<sup>er</sup> février 2020[^21]<br>Art. 29, 30 et 34, al. 6: entrent ultérieurement en vigueur.
 
 Annexe
 
@@ -399,7 +399,7 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^21]
+...[^22]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -413,12 +413,13 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^10]: RS 0.632.31
 [^11]: RS 935.01
 [^12]: RS 235.1
-[^13]: Nouvelle teneur selon l’annexe ch. 24 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^13]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 72 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^14]: Nouvelle teneur selon l’annexe ch. 24 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^15]: Entrent en vigueur ultérieurement (RO 2020 57).
-[^16]: RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2011 5871, 2012 3655 ch. I 10, 2014 4103 annexe ch. I 1
-[^17]: RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11, 2014 4103 annexe ch. I 2
-[^18]: Entre en vigueur ultérieurement (RO 2020 57).
-[^19]: RO 2015 5081
-[^20]: ACF du 13 déc. 2019
-[^21]: Les mod. peuvent être consultées au RO 2020 57.
+[^15]: Nouvelle teneur selon l’annexe ch. 24 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^16]: Entrent en vigueur ultérieurement (RO 2020 57).
+[^17]: [RO 2000 948, 2003 187 annexe ch. II 3, 2004 2013, 2007 5779 ch. II 5, 2008 307 3437 ch. II 18, 2011 5871, 2012 3655 ch. I 10, 2014 4103 annexe ch. I 1]
+[^18]: [RO 1996 2588, 2002 953, 2005 4635, 2006 2197 annexe ch. 37, 2012 3655 ch. I 11, 2014 4103 annexe ch. I 2]
+[^19]: Entre en vigueur ultérieurement (RO 2020 57).
+[^20]: RO 2015 5081
+[^21]: ACF du 13 déc. 2019
+[^22]: Les mod. peuvent être consultées au RO 2020 57.
