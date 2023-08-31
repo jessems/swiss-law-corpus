@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Bundesgesetz vom 17. Juni 2011 über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG)"
 short: "SpoFöG"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2012-460-20230701-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2012-460-20230901-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Förderung von Sport und Bewegung
 
 (Sportförderungsgesetz, SpoFöG)
 
-vom 17. Juni 2011 (Stand am 1. Juli 2023)
+vom 17. Juni 2011 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -237,7 +237,7 @@ Dopingkontrollen können durchführen:
 
 <sup>3</sup>
 
-Die Dopingkontrollstellen nach Absatz 2 sind berechtigt, die im Zusammenhang mit ihrer Kontrolltätigkeit erhobenen Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, zu bearbeiten und an die zuständige Stelle weiterzuleiten für:
+Die Dopingkontrollstellen nach Absatz 2 sind berechtigt, die im Zusammenhang mit ihrer Kontrolltätigkeit erhobenen Personendaten, einschliesslich besonders schützenswerter Personendaten, zu bearbeiten und an die zuständige Stelle weiterzuleiten für:[^8]
 
 - a. die Auswertung der Kontrollen;
 - b. die Sanktionierung der dopenden Sportlerinnen und Sportler.
@@ -248,7 +248,7 @@ Die Dopingkontrollstellen nach Absatz 2 sind berechtigt, die im Zusammenhang mit
 
 <sup>1</sup> Wer zu Dopingzwecken Mittel nach Artikel 19 Absatz 3 herstellt, erwirbt, einführt, ausführt, durchführt, vermittelt, vertreibt, verschreibt, in Verkehr bringt, abgibt oder besitzt oder Methoden nach Artikel 19 Absatz 3 bei Dritten anwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-<sup>2</sup> In schweren Fällen ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.[^8]
+<sup>2</sup> In schweren Fällen ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.[^9]
 
 <sup>3</sup>
 
@@ -263,13 +263,13 @@ Ein schwerer Fall liegt namentlich vor, wenn die Täterin oder der Täter:
 
 ###### Art. 23 Strafverfolgung
 
-<sup>1</sup> Die Strafverfolgung ist Sache der Kantone. Die kantonalen Strafverfolgungsbehörden können die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle und das BAZG zur Untersuchung beiziehen.[^9]
+<sup>1</sup> Die Strafverfolgung ist Sache der Kantone. Die kantonalen Strafverfolgungsbehörden können die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle und das BAZG zur Untersuchung beiziehen.[^10]
 
 <sup>2</sup> Werden bei einer Dopingkontrolle Mittel oder Methoden nach Artikel 19 Absatz 3 nachgewiesen, so informiert das Organ, das die Kontrolle durchgeführt hat, die zuständigen Strafverfolgungsbehörden und leitet sämtliche Unterlagen an diese weiter.
 
 <sup>3</sup>
 
-Der nach Artikel 19 für Massnahmen gegen Doping zuständigen Stelle stehen im Sinne von Artikel 104 Absatz 2 der Strafprozessordnung[^10] die folgenden Parteirechte zu:
+Der nach Artikel 19 für Massnahmen gegen Doping zuständigen Stelle stehen im Sinne von Artikel 104 Absatz 2 der Strafprozessordnung[^11] die folgenden Parteirechte zu:
 
 - a. die Beschwerde gegen Nichtanhandnahme- und Einstellungsverfügungen;
 - b. die Einsprache gegen Strafbefehle;
@@ -283,7 +283,7 @@ Die zuständigen Strafverfolgungs- und Gerichtsbehörden informieren die nach Ar
 
 <sup>1</sup>
 
-Die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle ist berechtigt, Personendaten, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile, zum Zweck der Dopingbekämpfung mit anerkannten ausländischen oder internationalen Dopingbekämpfungsstellen auszutauschen, wenn ein solcher Datenaustausch notwendig ist:
+Die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle ist berechtigt, Personendaten, einschliesslich besonders schützenswerter Personendaten, zum Zweck der Dopingbekämpfung mit anerkannten ausländischen oder internationalen Dopingbekämpfungsstellen auszutauschen, wenn ein solcher Datenaustausch notwendig ist:[^12]
 
 - a. zur Bearbeitung von medizinischen Anträgen und zur Ausstellung von medizinischen Bewilligungen für eine Sportlerin oder einen Sportler;
 - b. zur Planung, zur Koordination und zur Durchführung von Dopingkontrollen bei einer Sportlerin oder einem Sportler;
@@ -298,9 +298,9 @@ In den Fällen nach Absatz 1 Buchstabe b dürfen nur die folgenden Daten weiterg
 - a. Personalien;
 - b. die notwendigen sachlichen und örtlichen Hinweise, damit Dopingkontrollen nach internationalen Standards durchgeführt werden können.
 
-<sup>4</sup> Die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle hat dafür zu sorgen, dass die von ihr übermittelten Daten nicht an unberechtigte Dritte weitergegeben werden. Sie verweigert die Datenweitergabe, wenn eine Verletzung von Persönlichkeitsrechten droht, insbesondere wenn die Stelle, die die Daten erhält, keinen angemessenen Schutz der Daten gewährleisten kann.
+<sup>4</sup> Die nach Artikel 19 für Massnahmen gegen Doping zuständige Stelle hat dafür zu sorgen, dass die von ihr übermittelten Personendaten nicht an unberechtigte Dritte weitergegeben werden. Im Übrigen sind die Artikel 16 und 17 des Datenschutzgesetzes vom 25. September 2020[^13] anwendbar.[^14]
 
-## 3. Abschnitt:[^11] Massnahmen gegen Wettkampfmanipulation
+## 3. Abschnitt:[^15] Massnahmen gegen Wettkampfmanipulation
 
 ###### Art. 25a Strafbestimmung
 
@@ -310,14 +310,14 @@ In den Fällen nach Absatz 1 Buchstabe b dürfen nur die folgenden Daten weiterg
 
 <sup>3</sup>
 
-In schweren Fällen ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Ein schwerer Fall liegt namentlich vor, wenn die Täterin oder der Täter:[^12]
+In schweren Fällen ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Ein schwerer Fall liegt namentlich vor, wenn die Täterin oder der Täter:[^16]
 
 - a. als Mitglied einer Bande handelt, die sich zur fortgesetzten Ausübung der indirekten oder direkten Wettkampfmanipulation zusammengefunden hat;
 - b. durch gewerbsmässiges Handeln einen grossen Umsatz oder einen erheblichen Gewinn erzielt.
 
 ###### Art. 25b Strafverfolgung
 
-<sup>1</sup> Die zuständigen Strafverfolgungsbehörden können die interkantonale Aufsichts- und Vollzugsbehörde nach Artikel 105 des Geldspielgesetzes vom 29. September 2017[^13] (BGS) zur Untersuchung beiziehen.
+<sup>1</sup> Die zuständigen Strafverfolgungsbehörden können die interkantonale Aufsichts- und Vollzugsbehörde nach Artikel 105 des Geldspielgesetzes vom 29. September 2017[^17] (BGS) zur Untersuchung beiziehen.
 
 <sup>2</sup> Bei einem Verdacht auf eine Manipulation eines Sportwettkampfs, auf den Sportwetten angeboten werden, informiert die interkantonale Aufsichts- und Vollzugsbehörde nach Artikel 105 BGS die zuständigen Strafverfolgungsbehörden und leitet sämtliche Unterlagen an diese weiter.
 
@@ -331,7 +331,7 @@ Der nach Artikel 105 BGS bezeichneten interkantonalen Aufsichts- und Vollzugsbeh
 
 ###### Art. 25c Informationen
 
-<sup>1</sup> Die zuständigen Strafverfolgungs- und Gerichtsbehörden informieren die interkantonale Aufsichts- und Vollzugsbehörde nach Artikel 105 BGS[^14] über Strafverfahren, die sie wegen Verstössen nach Artikel 25*a* einleitet, sowie über ihre Entscheide.
+<sup>1</sup> Die zuständigen Strafverfolgungs- und Gerichtsbehörden informieren die interkantonale Aufsichts- und Vollzugsbehörde nach Artikel 105 BGS[^18] über Strafverfahren, die sie wegen Verstössen nach Artikel 25*a* einleitet, sowie über ihre Entscheide.
 
 <sup>2</sup> Der Bundesrat legt fest, welche Informationen weitergegeben werden.
 
@@ -343,7 +343,7 @@ Der nach Artikel 105 BGS bezeichneten interkantonalen Aufsichts- und Vollzugsbeh
 
 <sup>1</sup> Das BASPO erfüllt die Aufgaben, die dem Bund aus dem vorliegenden Gesetz erwachsen, soweit nicht andere Bundesstellen damit befasst sind.
 
-<sup>2</sup> Es ist verantwortlich für die Informationssysteme nach dem Bundesgesetz vom 17. Juni 2011[^15] über die Informationssysteme des Bundes im Bereich Sport.
+<sup>2</sup> Es ist verantwortlich für die Informationssysteme nach dem Bundesgesetz vom 17. Juni 2011[^19] über die Informationssysteme des Bundes im Bereich Sport.
 
 <sup>3</sup> Es führt die Eidgenössische Hochschule für Sport sowie je ein Kurs- und Ausbildungszentrum in Magglingen und in Tenero.
 
@@ -415,17 +415,17 @@ Der Bund kann Finanzhilfen verweigern oder zurückfordern, wenn:
 
 <sup>2</sup> Fehlbare Organisationen können von der weiteren Förderung ausgeschlossen werden.
 
-<sup>3</sup> Die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 1990[^16] sind in Fällen nach Absatz 1 Buchstabe c nicht anwendbar.
+<sup>3</sup> Die Artikel 37–39 des Subventionsgesetzes vom 5. Oktober 1990[^20] sind in Fällen nach Absatz 1 Buchstabe c nicht anwendbar.
 
 # 8. Kapitel: Schlussbestimmungen
 
 ###### Art. 33 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 17. März 1972[^17] über die Förderung von Turnen und Sport wird aufgehoben.
+Das Bundesgesetz vom 17. März 1972[^21] über die Förderung von Turnen und Sport wird aufgehoben.
 
 ###### Art. 34 Änderung bisherigen Rechts
 
-…[^18]
+…[^22]
 
 ###### Art. 35 Übergangsbestimmungen
 
@@ -436,7 +436,7 @@ Bis zum Inkrafttreten der Gesetzgebung über die Förderung der Hochschulen und 
 
 ###### Art. 36 Koordination von Artikel 367 Absatz 2<sup>quinquies</sup> StGB mit der Änderung vom 19. März 2010 des Militärgesetzes
 
-Unabhängig davon, ob die Änderung vom 19. März 2010[^19] des Militärgesetzes vom 3. Februar 1995[^20] oder die vorliegende Änderung zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 367 Absatz 2<sup>quinquies</sup> des Strafgesetzbuchs (StGB)[^21] zu Artikel 367 Absatz 2<sup>sexies</sup>StGB.
+Unabhängig davon, ob die Änderung vom 19. März 2010[^23] des Militärgesetzes vom 3. Februar 1995[^24] oder die vorliegende Änderung zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Artikel 367 Absatz 2<sup>quinquies</sup> des Strafgesetzbuchs (StGB)[^25] zu Artikel 367 Absatz 2<sup>sexies</sup>StGB.
 
 ###### Art. 37 Referendum und Inkrafttreten
 
@@ -444,7 +444,7 @@ Unabhängig davon, ob die Änderung vom 19. März 2010[^19] des Militärgesetzes
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 2012[^22]
+Datum des Inkrafttretens: 1. Oktober 2012[^26]
 
 [^1]: SR 101
 [^2]: BBl 2009 8189
@@ -453,18 +453,22 @@ Datum des Inkrafttretens: 1. Oktober 2012[^22]
 [^5]: Fassung gemäss Anhang Ziff. II 1 des Bevölkerungs- und Zivilschutzgesetzes vom 20. Dez. 2019, in Kraft seit 1. Jan. 2021 (AS 2020 4995; BBl 2019 8687).
 [^6]: Fassung gemäss Ziff. I 9 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^7]: Fassung gemäss Ziff. I 9 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^8]: Fassung gemäss Ziff. I 15 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^9]: Fassung gemäss Ziff. I 9 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^10]: SR 312.0
-[^11]: Eingefügt durch Anhang Ziff. II 3 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^12]: Fassung gemäss Ziff. I 15 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^13]: SR 935.51
-[^14]: SR 935.51
-[^15]: [AS 2012 4639. AS 2016 3541 Art. 37]. Siehe heute: das BG vom 19. Juni 2015 (SR 415.1).
-[^16]: SR 616.1
-[^17]: [AS 1972 897; 1987 107; 1994 1390; 1995 1458; 2000 1891 Ziff. V 2; 2001 2790 Anhang Ziff. 1; 2007 5779 Ziff. II 6]
-[^18]: Die Änderungen können unter AS 2012 3953 konsultiert werden.
-[^19]: AS 2010 6015 und 2011 487
-[^20]: SR 510.10
-[^21]: SR 311.0
-[^22]: BRB vom 23. Mai 2012
+[^8]: Fassung gemäss Anhang 1 Ziff. II 33 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^9]: Fassung gemäss Ziff. I 15 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^10]: Fassung gemäss Ziff. I 9 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^11]: SR 312.0
+[^12]: Fassung gemäss Anhang 1 Ziff. II 33 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^13]: SR 235.1
+[^14]: Fassung gemäss Anhang 1 Ziff. II 33 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^15]: Eingefügt durch Anhang Ziff. II 3 des Geldspielgesetzes vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^16]: Fassung gemäss Ziff. I 15 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^17]: SR 935.51
+[^18]: SR 935.51
+[^19]: [AS 2012 4639. AS 2016 3541 Art. 37]. Siehe heute: das BG vom 19. Juni 2015 (SR 415.1).
+[^20]: SR 616.1
+[^21]: [AS 1972 897; 1987 107; 1994 1390; 1995 1458; 2000 1891 Ziff. V 2; 2001 2790 Anhang Ziff. 1; 2007 5779 Ziff. II 6]
+[^22]: Die Änderungen können unter AS 2012 3953 konsultiert werden.
+[^23]: AS 2010 6015 und 2011 487
+[^24]: SR 510.10
+[^25]: SR 311.0
+[^26]: BRB vom 23. Mai 2012

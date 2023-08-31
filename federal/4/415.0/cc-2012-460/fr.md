@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Loi fédérale du 17 juin 2011 sur l'encouragement du sport et de l'activité physique (Loi sur l'encouragement du sport, LESp)"
 short: "LESp"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2012-460-20230701-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-460-20230901-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’encouragement du sport et de l’activité physique[^1
 
 (Loi sur l’encouragement du sport, LESp)
 
-du 17 juin 2011 (État le 1<sup>er</sup> juillet 2023)
+du 17 juin 2011 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -237,7 +237,7 @@ Sont habilités à réaliser des contrôles antidopage:
 
 <sup>3</sup>
 
-Les organes visés à l’al. 2 sont habilités à traiter les données qu’ils recueillent dans le cadre de leurs activités de contrôle, y compris les données sensibles et les profils de la personnalité, et à les transmettre à l’autorité compétente dans les buts suivants:
+Les organes visés à l’al. 2 sont habilités à traiter les données qu’ils recueillent dans le cadre de leurs activités de contrôle, y compris les données sensibles, et à les transmettre à l’autorité compétente dans les buts suivants:[^9]
 
 - a. évaluer les contrôles;
 - b. sanctionner les athlètes qui se dopent.
@@ -248,7 +248,7 @@ Les organes visés à l’al. 2 sont habilités à traiter les données qu’ils
 
 <sup>1</sup> Quiconque, à des fins de dopage, fabrique, acquiert, importe, exporte, fait transiter, procure, distribue, prescrit, met sur le marché, remet ou détient des produits visés à l’art. 19, al. 3, ou applique à des tiers des méthodes qui y sont visées est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2</sup> Dans les cas graves, la peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire.[^9]
+<sup>2</sup> Dans les cas graves, la peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire.[^10]
 
 <sup>3</sup>
 
@@ -263,13 +263,13 @@ Le cas est grave notamment lorsque l’auteur:
 
 ###### Art. 23 Poursuite pénale
 
-<sup>1</sup> La poursuite pénale est du ressort des cantons. Les autorités cantonales de poursuite pénale peuvent associer à l’enquête l’autorité compétente en matière de lutte contre le dopage (art. 19) et l’OFDF.[^10]
+<sup>1</sup> La poursuite pénale est du ressort des cantons. Les autorités cantonales de poursuite pénale peuvent associer à l’enquête l’autorité compétente en matière de lutte contre le dopage (art. 19) et l’OFDF.[^11]
 
 <sup>2</sup> Lorsqu’un contrôle antidopage révèle l’usage d’une méthode ou d’un produit visé à l’art. 19, al. 3, l’organe ayant réalisé le contrôle en informe les autorités de poursuite pénale compétentes et leur transmet les documents en sa possession.
 
 <sup>3</sup>
 
-Conformément à l’art. 104, al. 2, du code de procédure pénale[^11], l’autorité compétente en matière de lutte contre le dopage visée à (art. 19) est reconnue comme partie et dispose par conséquent des droits suivants:
+Conformément à l’art. 104, al. 2, du code de procédure pénale[^12], l’autorité compétente en matière de lutte contre le dopage visée à (art. 19) est reconnue comme partie et dispose par conséquent des droits suivants:
 
 - a. droit de faire recours contre les ordonnances de non entrée en matière et de classement;
 - b. droit de former opposition contre les ordonnances pénales;
@@ -283,7 +283,7 @@ Les autorités judiciaires et les autorités de poursuite pénale compétentes i
 
 <sup>1</sup>
 
-L’autorité compétente en matière de lutte contre le dopage (art. 19) est habilitée à échanger des données personnelles, y compris des données sensibles et des profils de la personnalité, avec des organes de lutte contre le dopage étrangers ou internationaux reconnus lorsque l’échange est nécessaire aux actes suivants:
+L’autorité compétente en matière de lutte contre le dopage (art. 19) est habilitée à échanger des données personnelles, y compris des données sensibles, avec des organes de lutte contre le dopage étrangers ou internationaux reconnus, lorsque l’échange est nécessaire aux actes suivants:[^13]
 
 - a. élaborer des requêtes médicales et délivrer des autorisations médicales à l’intention d’un athlète;
 - b. planifier, coordonner et réaliser des contrôles antidopage sur un athlète;
@@ -298,9 +298,9 @@ Dans les cas visés à l’al. 1, let. b, seules les données suivantes peuvent 
 - a. l’identité;
 - b. les indications nécessaires, notamment médicales et géographiques, pour réaliser les contrôles antidopage conformément aux normes internationales.
 
-<sup>4</sup> L’autorité compétente en matière de lutte contre le dopage (art. 19) veille à ce que les données qu’elle communique ne soient pas transmises à des tiers non autorisés. Elle refuse de transmettre les données lorsque des droits de la personnalité sont menacés, en particulier lorsque le destinataire n’assure pas un niveau de protection des données adéquat.
+<sup>4</sup> L’autorité compétente en matière de lutte contre le dopage (art. 19) veille à ce que les données qu’elle communique ne soient pas transmises à des tiers non autorisés. Les art. 16 et 17 de la loi fédérale du 25 septembre 2020 sur la protection des données[^14] s’appliquent pour le surplus.[^15]
 
-## Section 3[^12] Mesures contre la manipulation des compétitions
+## Section 3[^16] Mesures contre la manipulation des compétitions
 
 ###### Art. 25a Disposition pénale
 
@@ -310,14 +310,14 @@ Dans les cas visés à l’al. 1, let. b, seules les données suivantes peuvent 
 
 <sup>3</sup>
 
-Dans les cas graves, le juge prononce une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. Le cas est grave notamment lorsque le délinquant:[^13]
+Dans les cas graves, le juge prononce une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. Le cas est grave notamment lorsque le délinquant:[^17]
 
 - a. agit comme membre d’une bande formée pour se livrer de manière systématique à la manipulation indirecte ou directe de compétitions;
 - b. réalise un chiffre d’affaires ou un gain importants en faisant métier de manipuler des compétitions.
 
 ###### Art. 25b Poursuite pénale
 
-<sup>1</sup> Les autorités de poursuite pénale compétentes peuvent associer à l’instruction l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 de la loi fédérale du 29 septembre 2017 sur les jeux d’argent (LJAr)[^14].
+<sup>1</sup> Les autorités de poursuite pénale compétentes peuvent associer à l’instruction l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 de la loi fédérale du 29 septembre 2017 sur les jeux d’argent (LJAr)[^18].
 
 <sup>2</sup> En cas de soupçons de manipulation d’une compétition sportive pour laquelle des paris sont offerts, l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 LJAr informe les autorités de poursuite pénale compétentes et leur transmet tous les documents pertinents.
 
@@ -331,7 +331,7 @@ L’autorité intercantonale de surveillance et d’exécution visée à l’art
 
 ###### Art. 25c Informations
 
-<sup>1</sup> Les autorités de poursuite pénale et les autorités judiciaires compétentes informent l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 LJAr[^15] des poursuites engagées pour des infractions au sens de l’art. 25*a*, ainsi que de leurs prononcés.
+<sup>1</sup> Les autorités de poursuite pénale et les autorités judiciaires compétentes informent l’autorité intercantonale de surveillance et d’exécution visée à l’art. 105 LJAr[^19] des poursuites engagées pour des infractions au sens de l’art. 25*a*, ainsi que de leurs prononcés.
 
 <sup>2</sup> Le Conseil fédéral détermine les informations qui doivent être transmises.
 
@@ -343,7 +343,7 @@ L’autorité intercantonale de surveillance et d’exécution visée à l’art
 
 <sup>1</sup> L’OFSPO exécute les tâches qui incombent à la Confédération en vertu de la présente loi, pour autant qu’elles ne relèvent pas d’autres organes fédéraux.
 
-<sup>2</sup> Il est responsable des systèmes d’information visés par la loi fédérale du 17 juin 2011 sur les systèmes d’information de la Confédération dans le domaine du sport[^16].
+<sup>2</sup> Il est responsable des systèmes d’information visés par la loi fédérale du 17 juin 2011 sur les systèmes d’information de la Confédération dans le domaine du sport[^20].
 
 <sup>3</sup> Il gère la Haute école fédérale de sport et deux centres de cours et de formation, l’un à Macolin, l’autre à Tenero.
 
@@ -415,17 +415,17 @@ La Confédération peut refuser des aides financières ou exiger leur restitutio
 
 <sup>2</sup> Les organisations fautives peuvent se voir refuser tout nouveau soutien.
 
-<sup>3</sup> Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions[^17] ne sont pas applicables dans les cas visés à l’al. 1, let. c.
+<sup>3</sup> Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions[^21] ne sont pas applicables dans les cas visés à l’al. 1, let. c.
 
 # Chapitre 8 Dispositions finales
 
 ###### Art. 33 Abrogation du droit en vigueur
 
-La loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports[^18] est abrogée.
+La loi fédérale du 17 mars 1972 encourageant la gymnastique et les sports[^22] est abrogée.
 
 ###### Art. 34 Modification du droit en vigueur
 
-…[^19]
+…[^23]
 
 ###### Art. 35 Dispositions transitoires
 
@@ -436,7 +436,7 @@ Jusqu’à l’entrée en vigueur de la législation sur l’aide aux hautes éc
 
 ###### Art. 36 Coordination de l’art. 367, al. 2<sup>quinquies</sup>, du code pénal avec la modification du 19 mars 2010 de la loi sur l’armée
 
-Quel que soit l’ordre dans lequel la modification du 19 mars 2010[^20] de la loi du 3 février 1995 sur l’armée[^21] et la présente modification entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée, l’art. 367, al. 2<sup>quinquies</sup>, CP[^22] devient l’art. 367, al. 2<sup>sexies</sup>, CP.
+Quel que soit l’ordre dans lequel la modification du 19 mars 2010[^24] de la loi du 3 février 1995 sur l’armée[^25] et la présente modification entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois ou à leur entrée en vigueur simultanée, l’art. 367, al. 2<sup>quinquies</sup>, CP[^26] devient l’art. 367, al. 2<sup>sexies</sup>, CP.
 
 ###### Art. 37 Référendum et entrée en vigueur
 
@@ -444,7 +444,7 @@ Quel que soit l’ordre dans lequel la modification du 19 mars 2010[^20] de la l
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2012[^23]
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2012[^27]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -454,18 +454,22 @@ Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2012[^23]
 [^6]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 19 déc. 2019 sur la protection de la population et sur la protection civile, en vigueur depuis le 1er janv. 2021 (RO 2020 4995; FF 2019 515).
 [^7]: Nouvelle teneur selon le ch. I 9 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
 [^8]: Nouvelle teneur selon le ch. I 9 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^9]: Nouvelle teneur selon le ch. I 15 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^10]: Nouvelle teneur selon le ch. I 9 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^11]: RS 312.0
-[^12]: Introduite par l’annexe ch. II 3 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
-[^13]: Nouvelle teneur selon le ch. I 15 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^14]: RS 935.51
-[^15]: RS 935.51
-[^16]: [RO 2012 4639. RO 2016 3541 art. 37]. Voir actuellement la LF du 19 juin 2015 (RS 415.1).
-[^17]: RS 616.1
-[^18]: [RO 1972 909, 1987 107, 1994 1390, 1995 1458, 2000 1891, 2001 2790, 2007 5779]
-[^19]: Les mod. peuvent être consultées au RO 2012 3953.
-[^20]: RO 2010 6015, 2011 487
-[^21]: RS 510.10
-[^22]: RS 311.0
-[^23]: ACF du 23 mai 2012
+[^9]: Nouvelle teneur selon l’annexe 1 ch. II 33 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^10]: Nouvelle teneur selon le ch. I 15 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^11]: Nouvelle teneur selon le ch. I 9 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^12]: RS 312.0
+[^13]: Nouvelle teneur selon l’annexe 1 ch. II 33 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^14]: RS 235.1
+[^15]: Nouvelle teneur selon l’annexe 1 ch. II 33 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^16]: Introduite par l’annexe ch. II 3 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
+[^17]: Nouvelle teneur selon le ch. I 15 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^18]: RS 935.51
+[^19]: RS 935.51
+[^20]: [RO 2012 4639. RO 2016 3541 art. 37]. Voir actuellement la LF du 19 juin 2015 (RS 415.1).
+[^21]: RS 616.1
+[^22]: [RO 1972 909, 1987 107, 1994 1390, 1995 1458, 2000 1891, 2001 2790, 2007 5779]
+[^23]: Les mod. peuvent être consultées au RO 2012 3953.
+[^24]: RO 2010 6015, 2011 487
+[^25]: RS 510.10
+[^26]: RS 311.0
+[^27]: ACF du 23 mai 2012
