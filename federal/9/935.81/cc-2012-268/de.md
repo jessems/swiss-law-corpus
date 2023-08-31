@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Bundesgesetz vom 18. März 2011 über die Psychologieberufe (Psychologieberufegesetz, PsyG)"
 short: "PsyG"
 lang: "de"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20200201/de/xml/fedlex-data-admin-ch-eli-cc-2012-268-20200201-de-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2012-268-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
 935.81
 
-Bundesgesetz <br>über die Psychologieberufe
+Bundesgesetz über die Psychologieberufe
 
 (Psychologieberufegesetz, PsyG)
 
-vom 18. März 2011 (Stand am 1. Februar 2020)
+vom 18. März 2011 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -410,7 +410,7 @@ Das Register dient:
 
 ###### Art. 40 Inhalt
 
-<sup>1</sup> Das Register enthält die Daten, die zur Erreichung des Zwecks benötigt werden. Dazu gehören auch besonders schützenswerte Personendaten im Sinne von Artikel 3 Buchstabe c des Bundesgesetzes vom 19. Juni 1992[^18] über den Datenschutz.
+<sup>1</sup> Das Register enthält die Daten, die zur Erreichung des Zwecks benötigt werden. Dazu gehören auch besonders schützenswerte Personendaten im Sinne von Artikel 5 Buchstabe c des Datenschutzgesetzes vom 25. September 2020[^18].[^19]
 
 <sup>2</sup> Der Bundesrat erlässt nähere Bestimmungen über die im Register enthaltenen Personendaten sowie über deren Bearbeitung.
 
@@ -420,7 +420,7 @@ Das Register dient:
 
 <sup>2</sup> Die für einen Weiterbildungsgang verantwortlichen Organisationen melden jede Erteilung eines eidgenössischen Weiterbildungstitels.
 
-###### Art. 42[^19] Datenbekanntgabe
+###### Art. 42[^20] Datenbekanntgabe
 
 <sup>1</sup> Die Daten zu Disziplinarmassnahmen sowie die Gründe für die Verweigerung der Bewilligung oder für deren Entzug nach Artikel 26 stehen nur den Behörden zur Verfügung, die für die Erteilung der Berufsausübungsbewilligung und die Aufsicht zuständig sind.
 
@@ -438,7 +438,7 @@ Das Register dient:
 
 <sup>3</sup> Bei einem befristeten Berufsausübungsverbot wird zehn Jahre nach seiner Aufhebung im Register der Vermerk «gelöscht» angebracht.
 
-<sup>4</sup> Alle Einträge zu einer Person werden aus dem Register entfernt, sobald eine Behörde deren Ableben meldet. Die Daten können danach in anonymisierter Form für statistische Zwecke verwendet werden.[^20]
+<sup>4</sup> Alle Einträge zu einer Person werden aus dem Register entfernt, sobald eine Behörde deren Ableben meldet. Die Daten können danach in anonymisierter Form für statistische Zwecke verwendet werden.[^21]
 
 # 7. Kapitel: Rechtsschutz und Strafbestimmungen
 
@@ -446,7 +446,7 @@ Das Register dient:
 
 <sup>1</sup>
 
-Die für akkreditierte Weiterbildungsgänge verantwortlichen Organisationen erlassen, sofern sie nicht kantonale Behörden sind, Verfügungen nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^21] über:
+Die für akkreditierte Weiterbildungsgänge verantwortlichen Organisationen erlassen, sofern sie nicht kantonale Behörden sind, Verfügungen nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^22] über:
 
 - a. die Anrechenbarkeit von Bildungsleistungen und Weiterbildungsperioden;
 - b. die Zulassung zu akkreditierten Weiterbildungsgängen;
@@ -481,7 +481,7 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^22]
+…[^23]
 
 ###### Art. 49 Übergangsbestimmungen
 
@@ -493,7 +493,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 <sup>4</sup> Personen, die vor Inkrafttreten des Gesetzes für die Berufsausübung in eigener fachlicher Verantwortung nach kantonalem Recht keine Bewilligung brauchten, müssen spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes über eine gültige Bewilligung verfügen.
 
-###### Art. 49a[^23] Übergangsbestimmungen zur Änderung vom 30. September 2016
+###### Art. 49a[^24] Übergangsbestimmungen zur Änderung vom 30. September 2016
 
 <sup>1</sup> Die in Übereinstimmung mit dem kantonalen Recht vor dem Inkrafttreten dieser Änderung erteilten Bewilligungen für die Berufsausübung der Psychotherapie in eigener fachlicher Verantwortung im öffentlichen Dienst von Kantonen und Gemeinden behalten ihre Gültigkeit im entsprechenden Kanton.
 
@@ -505,7 +505,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten:[^24] 1. April 2013<br>Artikel 36 und 37: 1. Mai 2012, <br>Art. 38-43:[^25] 1. August 2016.
+Inkrafttreten:[^25] 1. April 2013 <br>Artikel 36 und 37: 1. Mai 2012, <br>Art. 38-43:[^26] 1. August 2016.
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 6 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
@@ -513,7 +513,7 @@ Inkrafttreten:[^24] 1. April 2013<br>Artikel 36 und 37: 1. Mai 2012, <br>Art. 38
 [^4]: Ausdruck gestrichen durch Anhang Ziff. 6 des Gesundheitsberufegesetzes vom 30. Sept. 2016, mit Wirkung seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^5]: SR 811.11
 [^6]: [AS 2000 948; 2003 187 Anhang Ziff. II 3; 2004 2013; 2007 5779 Ziff. II 5; 2008 307, 3437 Ziff. II 18; 2011 5871; 2012 3655 Ziff. I 10. AS 2014 4103 Anhang Ziff. I 1]. Siehe heute: das Hochschulförderungs- und -koordinationsgesetz vom 30. Sep. 2011 (SR 414.20).
-[^7]: [AS 1996 2588; 2002 953; 2005 4635; 2006 2197 Anhang Ziff. 37; 2012 3655 Ziff. I 11. AS 2014 4103 Anhang Ziff. I 2]. Siehe heute: das Hochschulförderungs- und ‑koordinationsgesetz vom 30. Sep. 2011 (SR 414.20).
+[^7]: [AS 1996 2588, 2002 953, 2005 4635, 2006 2197 Anhang Ziff. 37, 2012 3655 Ziff. I 11. AS 2014 4103 Anhang Ziff. I 2]. Siehe heute: das Hochschulförderungs- und ‑koordinationsgesetz vom 30. Sep. 2011 (SR 414.20).
 [^8]: Aufgehoben durch Anhang Ziff. 6 des Gesundheitsberufegesetzes vom 30. Sept. 2016, mit Wirkung seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
 [^9]: Fassung gemäss Art. 8 Ziff. 2 des BG vom 14. Dez. 2012 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und ‑erbringern in reglementierten Berufen, in Kraft seit 1. Sept. 2013 (AS 2013 2417; BBl 2012 4401).
 [^10]: SR 0.142.112.681
@@ -525,10 +525,11 @@ Inkrafttreten:[^24] 1. April 2013<br>Artikel 36 und 37: 1. Mai 2012, <br>Art. 38
 [^16]: Fassung gemäss Anhang Ziff. 6 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
 [^17]: Fassung gemäss Anhang Ziff. 6 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
 [^18]: SR 235.1
-[^19]: Fassung gemäss Anhang Ziff. 6 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
-[^20]: Fassung gemäss Ziff. II 2 des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081; 2017 2703; BBl 2013 6205).
-[^21]: SR 172.021
-[^22]: Die Änd. können unter AS 2012 1929 konsultiert werden.
-[^23]: Eingefügt durch Anhang Ziff. 6 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
-[^24]: V vom 15. März 2013 (AS 2013 915).
-[^25]: V vom 6. Juli 2016 (AS 2016 2601).
+[^19]: Fassung gemäss Anhang 1 Ziff. II 91 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^20]: Fassung gemäss Anhang Ziff. 6 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
+[^21]: Fassung gemäss Ziff. II 2 des BG vom 20. März 2015, in Kraft seit 1. Jan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^22]: SR 172.021
+[^23]: Die Änd. können unter AS 2012 1929 konsultiert werden.
+[^24]: Eingefügt durch Anhang Ziff. 6 des Gesundheitsberufegesetzes vom 30. Sept. 2016, in Kraft seit 1. Febr. 2020 (AS 2020 57; BBl 2015 8715).
+[^25]: V vom 15. März 2013 (AS 2013 915)
+[^26]: V vom 6. Juli 2016 (AS 2016 2601)
