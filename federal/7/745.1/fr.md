@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Loi du 20 mars 2009 sur le transport de voyageurs (LTV)"
 short: "LTV"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-680-20230101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2009-680-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur le transport de voyageurs<sup>[^1]</sup>
 
 (LTV)
 
-du 20 mars 2009[^2] (État le 1<sup>er</sup> janvier 2023)
+du 20 mars 2009[^2] (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -858,13 +858,11 @@ Après avoir procédé à un examen fondé sur le principe de la proportionnalit
 
 <sup>5</sup> Le Conseil fédéral règle les modalités, notamment la forme de la publication.
 
-###### Art. 54 Traitement des données par les concessionnaires
+###### Art. 54[^80] Traitement des données par les concessionnaires
 
-<sup>1</sup> Pour leurs activités relevant de la concession et de l’autorisation, les entreprises sont soumises aux art. 16 à 25<sup>bis</sup> de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^80]. Si elles agissent selon le droit privé, elles sont assujetties aux art. 12 à 15 LPD.
+<sup>1</sup> Pour leurs activités relevant de la concession et de l’autorisation, les entreprises sont soumises aux art. 33 à 42 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^81]. Si elles agissent selon le droit privé, elles sont assujetties aux art. 30 à 32 LPD.
 
-<sup>2</sup> Les entreprises peuvent traiter des données sensibles et des profils de la personnalité si cela est nécessaire au transport des voyageurs ou à l’exploitation ou encore à la sécurité des voyageurs, de l’exploitation ou de l’infrastructure. Il en va de même des tiers qui assurent des tâches incombant à l’entreprise titulaire d’une concession ou d’une autorisation au sens des art. 6 à 8. L’entreprise répond du respect de la législation sur la protection des données.
-
-<sup>3</sup> La surveillance est régie par l’art. 27 LPD.
+<sup>2</sup> Elles peuvent traiter des données sensibles si cela est nécessaire au transport des voyageurs ou à l’exploitation ou encore à la sécurité des voyageurs, de l’exploitation ou de l’infrastructure. Il en va de même des tiers qui assurent des tâches incombant à l’entreprise titulaire d’une concession ou d’une autorisation au sens des art. 6 à 8. L’entreprise répond du respect de la législation sur la protection des données.
 
 ###### Art. 55 Vidéosurveillance
 
@@ -886,11 +884,11 @@ Après avoir procédé à un examen fondé sur le principe de la proportionnalit
 
 <sup>1</sup> Les litiges d’ordre pécuniaire qui opposent le client et l’entreprise relèvent de la juridiction civile.
 
-<sup>2</sup> Les autres litiges sont soumis aux dispositions générales sur la procédure administrative fédérale.[^81]
+<sup>2</sup> Les autres litiges sont soumis aux dispositions générales sur la procédure administrative fédérale.[^82]
 
-<sup>3</sup> Lors de la procédure de recours contre une décision prise en vertu de l’art. 32*i*, le grief de l’inopportunité n’est pas recevable.[^82]
+<sup>3</sup> Lors de la procédure de recours contre une décision prise en vertu de l’art. 32*i*, le grief de l’inopportunité n’est pas recevable.[^83]
 
-###### Art. 57[^83] Contraventions
+###### Art. 57[^84] Contraventions
 
 <sup>1</sup>
 
@@ -919,7 +917,7 @@ Est puni, sur plainte, d’une amende quiconque, intentionnellement:
 
 <sup>5</sup> Le Conseil fédéral peut déclarer punissables les infractions aux dispositions d’exécution ou aux prescriptions d’utilisation.
 
-###### Art. 58[^84] Délits
+###### Art. 58[^85] Délits
 
 <sup>1</sup> Quiconque enregistre, conserve, utilise ou fait connaître intentionnellement des signaux vidéo en contrevenant à l’art. 55 est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -927,18 +925,18 @@ Est puni, sur plainte, d’une amende quiconque, intentionnellement:
 
 ###### Art. 59 Poursuite d’office
 
-Les infractions prévues par le code pénal[^85] sont poursuivies d’office lorsqu’elles sont commises contre les personnes suivantes dans l’exercice de leurs fonctions:
+Les infractions prévues par le code pénal[^86] sont poursuivies d’office lorsqu’elles sont commises contre les personnes suivantes dans l’exercice de leurs fonctions:
 
 - a. les employés des entreprises qui disposent d’une concession ou d’une autorisation selon les art. 6 à 8;
 - b. les personnes qui exécutent une tâche à la place d’un employé visé à la let. a.
 
-###### Art. 60[^86] Compétence
+###### Art. 60[^87] Compétence
 
-<sup>1</sup> La poursuite et le jugement des contraventions visées à l’art. 57, al. 1 et 2, relèvent de la compétence de l’OFT.[^87]
+<sup>1</sup> La poursuite et le jugement des contraventions visées à l’art. 57, al. 1 et 2, relèvent de la compétence de l’OFT.[^88]
 
-<sup>2</sup> La poursuite et le jugement des contraventions visées aux art. 57, al. 3 à 5, et des délits visés à l’art. 58 relèvent de la compétence des cantons.[^88]
+<sup>2</sup> La poursuite et le jugement des contraventions visées aux art. 57, al. 3 à 5, et des délits visés à l’art. 58 relèvent de la compétence des cantons.[^89]
 
-<sup>3</sup> La procédure devant l’OFT est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^89].
+<sup>3</sup> La procédure devant l’OFT est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^90].
 
 ###### Art. 61 Mesures administratives
 
@@ -953,9 +951,9 @@ L’OFT et l’autorité concédante peuvent retirer temporairement ou définiti
 
 <sup>3</sup> Les employés, les sous-traitants ou les membres des organes d’une entreprise au bénéfice d’une concession ou d’une autorisation selon les art. 6 à 8 qui, dans l’exercice de leurs fonctions, ont donné lieu à plusieurs reprises à des plaintes fondées doivent être relevés de ces fonctions lorsque l’OFT le requiert.
 
-<sup>4</sup> S’il y a lieu de suspecter une contravention visée à l’art. 57, al. 1 et 2, la course des véhicules concernés peut être subordonnée au dépôt du montant de l’amende présumée.[^90]
+<sup>4</sup> S’il y a lieu de suspecter une contravention visée à l’art. 57, al. 1 et 2, la course des véhicules concernés peut être subordonnée au dépôt du montant de l’amende présumée.[^91]
 
-<sup>5</sup> Les mesures prévues aux al. 1 à 4 peuvent être prises indépendamment de l’ouverture et de l’issue d’une procédure pénale.[^91]
+<sup>5</sup> Les mesures prévues aux al. 1 à 4 peuvent être prises indépendamment de l’ouverture et de l’issue d’une procédure pénale.[^92]
 
 ###### Art. 62 Obligation de signaler
 
@@ -975,19 +973,19 @@ Les autorités pénales et policières ainsi que les bureaux de douane signalent
 
 ###### Art. 64 Abrogation du droit en vigueur
 
-La loi du 18 juin 1993 sur le transport de voyageurs[^92] est abrogée.
+La loi du 18 juin 1993 sur le transport de voyageurs[^93] est abrogée.
 
 ###### Art. 65 Disposition transitoire
 
 Les membres de conseils d’administration ou d’organes comparables qui ne remplissent pas les conditions prévues à l’art. 29, al. 1, let. e, peuvent rester en fonction jusqu’à trois ans après l’entrée en vigueur de la présente loi, sans que l’entreprise perde son droit à l’indemnisation.
 
-###### Art. 66[^93]
+###### Art. 66[^94]
 
-###### Art. 67[^94] Disposition transitoire relative à la modification du 17 mars 2017
+###### Art. 67[^95] Disposition transitoire relative à la modification du 17 mars 2017
 
 Les concessions pour les installations à câbles qui ont été octroyées ou renouvelées avant la modification du 17 mars 2017 pour la durée maximale prévue selon l’ancien droit sont considérées comme octroyées ou renouvelées pour une durée de 40 ans.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010<br>Art. 29, al. 1, let. d: 1<sup>er</sup> janvier 2012[^95]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010<br>Art. 29, al. 1, let. d: 1<sup>er</sup> janvier 2012[^96]
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: Annexe 1 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2 (RO 2009 5597).
@@ -1068,19 +1066,20 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2010<br>Art. 29, al. 1, l
 [^77]: RS 152.3
 [^78]: Phrase introduite par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
 [^79]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619,2013 1603; FF 2011 857).
-[^80]: RS 235.1
-[^81]: RO 2010 3621
-[^82]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
-[^83]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^84]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619; FF 2011 857).
-[^85]: RS 311.0
-[^86]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619; FF 2011 857).
-[^87]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^80]: Nouvelle teneur selon l’annexe 1 ch. II 62 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^81]: RS 235.1
+[^82]: RO 2010 3621
+[^83]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er juil. 2013 (RO 2012 5619, 2013 1603; FF 2011 857).
+[^84]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^85]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619; FF 2011 857).
+[^86]: RS 311.0
+[^87]: Nouvelle teneur selon le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2, en vigueur depuis le 1er déc. 2012 (RO 2012 5619; FF 2011 857).
 [^88]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^89]: RS 313.0
-[^90]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^91]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
-[^92]: [RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753 annexe ch. 2]
-[^93]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2 (RO 2012 5619; FF 2011 857). Abrogé par le ch. I de la LF du 16 juin 2017, avec effet au 1er mars 2018 (RO 2018 869; FF 2016 8553).
-[^94]: Introduit par le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation 2017‑2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
-[^95]: ACF du 4 nov. 2009 (RO 2009 5597).
+[^89]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^90]: RS 313.0
+[^91]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^92]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3205; FF 2013 6441).
+[^93]: [RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753 annexe ch. 2]
+[^94]: Introduit par le ch. I 7 de la LF du 16 mars 2012 sur la 2e partie de la réforme des chemins de fer 2 (RO 2012 5619; FF 2011 857). Abrogé par le ch. I de la LF du 16 juin 2017, avec effet au 1er mars 2018 (RO 2018 869; FF 2016 8553).
+[^95]: Introduit par le ch. I 9 de la LF du 17 mars 2017 sur le programme de stabilisation 2017‑2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
+[^96]: ACF du 4 nov. 2009 (RO 2009 5597).
