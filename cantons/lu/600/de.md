@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600"
 title: "Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2017-12-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/600/versions/3152/show_as_json"
+version: "2023-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/600/versions/4160/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Steuerung der Finanzen und Leistungen
 
 (FLG)
 
-vom 13.09.2010 (Stand 01.12.2017)
+vom 13.09.2010 (Stand 01.09.2023)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -101,7 +101,9 @@ beschliesst:
 
 ###### § 7 Auswirkung der Schuldenbremsen auf den Aufgaben- und Finanzplan \*
 
-<sup>1</sup> Zeichnet sich im Aufgaben- und Finanzplan eine Überschreitung der Schuldengrenze ab oder liegt der Ertragsüberschuss des Ausgleichskontos im letzten Planjahr unter 100 Millionen Franken, leitet der Regierungsrat Massnahmen ein und integriert sie in den nächsten Aufgaben- und Finanzplan. \*
+<sup>1</sup> Im Aufgaben- und Finanzplan ist anzustreben, dass der Handlungsspielraum bei den Nettoschulden zur Einhaltung der Schuldengrenze und der Saldo des statistischen Ausgleichskontos mindestens 100 Millionen Franken plus den doppelten Betrag der durchschnittlich eingeplanten jährlichen Ausschüttungen der Schweizerischen Nationalbank betragen. \*
+
+<sup>1<sup>bis</sup></sup> Zeichnet sich im letzten Planjahr des Aufgaben- und Finanzplans ab, dass beim Handlungsspielraum bei den Nettoschulden oder beim Saldo des Ausgleichskontos der Mindestbetrag gemäss Absatz 1 unterschritten wird, leitet der Regierungsrat Massnahmen ein und integriert diese in den nächsten Aufgaben- und Finanzplan. \*
 
 <sup>2</sup> … \*
 
@@ -110,6 +112,8 @@ beschliesst:
 <sup>1</sup> Im Voranschlag muss das Ausgleichskonto mindestens ausgeglichen sein und die Schuldengrenze eingehalten werden.
 
 <sup>2</sup> Ein Aufwandüberschuss in der Erfolgsrechnung darf im Voranschlag nur vorgesehen werden, wenn die Vorgaben von Absatz 1 eingehalten werden. Er darf höchstens 4 Prozent des Bruttoertrages einer Einheit der Staatssteuern betragen.
+
+<sup>3</sup> Liegt der im Voranschlag berücksichtigte Ertrag aus der Ausschüttung der Schweizerischen Nationalbank unter dem im Aufgaben- und Finanzplan des Vorjahres für das erste Planjahr eingeplanten Wert, erhöht sich der gemäss Absatz 2 zulässige Aufwandüberschuss um diese Differenz. \*
 
 ###### § 7b \* Auswirkung der Schuldenbremsen auf die Jahresrechnung
 
@@ -320,7 +324,7 @@ Beteiligungsstrategie zur Genehmigung vor.
 
 <sup>1</sup> Wird die Erfüllung kantonaler Aufgaben Personen oder Organisationen ausserhalb der Verwaltung übertragen, schliesst das zuständige Departement oder die zuständige Dienststelle mit ihnen unter Vorbehalt der Ausgabenbefugnis auf der Grundlage der mehrjährigen Leistungsplanung eine Leistungsvereinbarung ab.
 
-<sup>2</sup> Das Departement oder die Dienststelle berücksichtigt dabei die der Aufgabe zugrunde liegenden Spezialgesetze sowie das Gesetz über die öffentlichen Beschaffungen vom 19. Oktober 1998[^5] und das Staatsbeitragsgesetz vom 17. September 1996[^6].
+<sup>2</sup> Das Departement oder die Dienststelle berücksichtigt dabei die der Aufgabe zugrunde liegenden Spezialgesetze sowie die Interkantonale Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019[^5], das Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 12. September 2022[^6] und das Staatsbeitragsgesetz vom 17. September 1996[^7]. \*
 
 <sup>3</sup> Die Leistungsvereinbarung regelt insbesondere
 
@@ -525,8 +529,8 @@ Genehmigung zu unterbreiten.
 
 - a. die Universität Luzern,
 - b. die Lustat Statistik Luzern,
-- c. das Luzerner Kantonsspital,
-- d. die Luzerner Psychiatrie,
+- c. \* die Luzerner Kantonsspital Gruppe,
+- d. \* die Luzerner Psychiatrie AG,
 - e. den Verkehrsverbund Luzern,
 - f. \* die Pädagogische Hochschule Luzern.
 
@@ -616,21 +620,21 @@ Genehmigung zu unterbreiten.
 
 ###### § 51 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Finanzhaushaltgesetz vom 13. September 1977[^7] wird aufgehoben.
+<sup>1</sup> Das Finanzhaushaltgesetz vom 13. September 1977[^8] wird aufgehoben.
 
 ###### § 52 Änderung von Erlassen
 
-<sup>1</sup> Die folgenden Erlasse werden gemäss Anhang[^8] geändert:
+<sup>1</sup> Die folgenden Erlasse werden gemäss Anhang[^9] geändert:
 
-- a. Organisationsgesetz vom 13. März 1995[^9],
-- b. Kantonsratsgesetz vom 28. Juni 1976[^10],
-- c. Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Straf-verfahren vom 10. Mai 2010[^11],
-- d. Kulturförderungsgesetz vom 13. September 1994[^12],
-- e. Universitätsgesetz vom 17. Januar 2000[^13],
-- f. Staatsbeitragsgesetz vom 17. September 1996[^14],
-- g. Finanzkontrollgesetz vom 8. März 2004[^15],
-- h. Umwandlungsgesetz vom 8. Mai 2000[^16],
-- i. Spitalgesetz vom 11. September 2006[^17].
+- a. Organisationsgesetz vom 13. März 1995[^10],
+- b. Kantonsratsgesetz vom 28. Juni 1976[^11],
+- c. Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Straf-verfahren vom 10. Mai 2010[^12],
+- d. Kulturförderungsgesetz vom 13. September 1994[^13],
+- e. Universitätsgesetz vom 17. Januar 2000[^14],
+- f. Staatsbeitragsgesetz vom 17. September 1996[^15],
+- g. Finanzkontrollgesetz vom 8. März 2004[^16],
+- h. Umwandlungsgesetz vom 8. Mai 2000[^17],
+- i. Spitalgesetz vom 11. September 2006[^18].
 
 ###### § 53 Übergangsbestimmungen
 
@@ -651,7 +655,7 @@ Genehmigung zu unterbreiten.
 
 ###### § 54 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum[^18].
+<sup>1</sup> Das Gesetz tritt am 1. Januar 2011 in Kraft. Es unterliegt dem fakultativen Referendum[^19].
 
 K 2010 2598 | G 2010 252
 
@@ -676,8 +680,11 @@ K 2010 2598 | G 2010 252
 | § 6a | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
 | § 7 | 11.09.2017 | 01.12.2017 | Titel geändert | G 2017-100 |
 | § 7 Abs. 1 | 11.09.2017 | 01.12.2017 | geändert | G 2017-100 |
+| § 7 Abs. 1 | 19.06.2023 | 01.09.2023 | geändert | G 2023-078 |
+| § 7 Abs. 1<sup>bis</sup> | 19.06.2023 | 01.09.2023 | eingefügt | G 2023-078 |
 | § 7 Abs. 2 | 11.09.2017 | 01.12.2017 | aufgehoben | G 2017-100 |
 | § 7a | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
+| § 7a Abs. 3 | 19.06.2023 | 01.09.2023 | eingefügt | G 2023-078 |
 | § 7b | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
 | § 7c | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
 | § 12 Abs. 3 | 11.09.2017 | 01.12.2017 | geändert | G 2017-100 |
@@ -696,8 +703,11 @@ K 2010 2598 | G 2010 252
 | § 20h | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | Titel 2.8 | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | § 20i | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
+| § 20i Abs. 2 | 19.06.2023 | 01.09.2023 | geändert | G 2023-078 |
 | § 20j | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | § 41 Abs. 1, d. | 11.09.2017 | 01.12.2017 | geändert | G 2017-100 |
+| § 42 Abs. 1, c. | 19.06.2023 | 01.09.2023 | geändert | G 2023-078 |
+| § 42 Abs. 1, d. | 19.06.2023 | 01.09.2023 | geändert | G 2023-078 |
 | § 42 Abs. 1, f. | 10.12.2012 | 01.08.2013 | eingefügt | G 2013 133 |
 | § 53a | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
 | § 53b | 11.09.2017 | 01.12.2017 | eingefügt | G 2017-100 |
@@ -748,22 +758,29 @@ K 2010 2598 | G 2010 252
 | 11.09.2017 | 01.12.2017 | § 41 Abs. 1, d. | geändert | G 2017-100 |
 | 11.09.2017 | 01.12.2017 | § 53a | eingefügt | G 2017-100 |
 | 11.09.2017 | 01.12.2017 | § 53b | eingefügt | G 2017-100 |
+| 19.06.2023 | 01.09.2023 | § 7 Abs. 1 | geändert | G 2023-078 |
+| 19.06.2023 | 01.09.2023 | § 7 Abs. 1<sup>bis</sup> | eingefügt | G 2023-078 |
+| 19.06.2023 | 01.09.2023 | § 7a Abs. 3 | eingefügt | G 2023-078 |
+| 19.06.2023 | 01.09.2023 | § 20i Abs. 2 | geändert | G 2023-078 |
+| 19.06.2023 | 01.09.2023 | § 42 Abs. 1, c. | geändert | G 2023-078 |
+| 19.06.2023 | 01.09.2023 | § 42 Abs. 1, d. | geändert | G 2023-078 |
 
 [^1]: KR 2010 1265
 [^2]: SRL Nr. 20. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^3]: SRL Nr. 30
 [^4]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 11, 16 und 23 die Bezeichnung «Obergericht und/oder Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^5]: SRL Nr. 733
-[^6]: SRL Nr. 601
-[^7]: G 1977 138 und G 1978 34 (SRL Nr. 600). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^8]: Die Erlassänderungen, die der Kantonsrat am 13. September 2010 zusammen mit dem Gesetz über die Steuerung der Finanzen und Leistungen beschlossen hat, bilden gemäss § 52 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 27. November 2010 in der Gesetzessammlung veröffentlicht wurde (G 2010 268). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^9]: SRL Nr. 20
-[^10]: SRL Nr. 30
-[^11]: SRL Nr. 260 (G 2010 129)
-[^12]: SRL Nr. 402
-[^13]: SRL Nr. 539
-[^14]: SRL Nr. 601
-[^15]: SRL Nr. 615
-[^16]: SRL Nr. 690
-[^17]: SRL Nr. 800a
-[^18]: Die Referendumsfrist lief am 17. November 2010 unbenützt ab (K 2010 3367).
+[^5]: SRL Nr. 733b
+[^6]: SRL Nr. 733c
+[^7]: SRL Nr. 601
+[^8]: G 1977 138 und G 1978 34 (SRL Nr. 600). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^9]: Die Erlassänderungen, die der Kantonsrat am 13. September 2010 zusammen mit dem Gesetz über die Steuerung der Finanzen und Leistungen beschlossen hat, bilden gemäss § 52 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 27. November 2010 in der Gesetzessammlung veröffentlicht wurde (G 2010 268). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^10]: SRL Nr. 20
+[^11]: SRL Nr. 30
+[^12]: SRL Nr. 260 (G 2010 129)
+[^13]: SRL Nr. 402
+[^14]: SRL Nr. 539
+[^15]: SRL Nr. 601
+[^16]: SRL Nr. 615
+[^17]: SRL Nr. 690
+[^18]: SRL Nr. 800a
+[^19]: Die Referendumsfrist lief am 17. November 2010 unbenützt ab (K 2010 3367).
