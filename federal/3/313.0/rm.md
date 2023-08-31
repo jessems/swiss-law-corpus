@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857"
 title: "Lescha federala dals 22 da mars 1974 davart il dretg penal administrativ (DPA)"
 short: "DPA"
 lang: "rm"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20230701/rm/xml/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20230701-rm-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20230901-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart il dretg penal administrativ
 
 (DPA)
 
-dals 22 da mars 1974 (versiun dal 1. da fanadur 2023)
+dals 22 da mars 1974 (versiun dal 1. da settember 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -214,6 +214,45 @@ vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 Uschenavant che organisaziuns incaricadas cun incumbensas da dretg public e lur organs u mandataris ston applitgar la legislaziun administrativa federala, han els, en ils artitgels 14–17, la medema posiziun sco la communitad e sia administraziun.
 
+## Terz chapitel:[^15] Protecziun da datas persunalas
+
+### A. Procuraziun da datas persunalas
+
+###### Art. 18a
+
+<sup>1</sup> Las datas persunalas ston vegnir procuradas tar la persuna pertutgada u en ina moda ch’è visibla per ella, sche quai na periclitescha betg la procedura u na chaschuna betg in volumen da lavur sproporziunà.
+
+<sup>2</sup> Sche las datas persunalas èn vegnidas procuradas senza che la persuna pertutgada saveva quai, sto ella vegnir infurmada immediatamain en chaussa. Per proteger interess publics u privats predominants po l’infurmaziun vegnir tralaschada u suspendida.
+
+### B. Elavuraziun da datas persunalas
+
+###### Art. 18b
+
+Cura che l’autoritad administrativa da la Confederaziun elavura datas persunalas, guarda ella da distinguer uschè bain sco pussaivel:
+
+- a. tranter las differentas categorias da persunas pertutgadas;
+- b. tranter datas persunalas che sa basan sin fatgs e datas persunalas che sa basan sin valitaziuns persunalas.
+
+### C. Communicaziun ed utilisaziun da datas persunalas en cas da proceduras pendentas
+
+###### Art. 18c
+
+L’autoritad administrativa da la Confederaziun dastga communitgar datas persunalas d’ina procedura penala administrativa pendenta per utilisar quellas en in’autra procedura pendenta, sch’igl è da supponer che las datas persunalas possian furnir infurmaziuns essenzialas.
+
+### D. Dretg da survegnir infurmaziuns en cas da proceduras pendentas
+
+###### Art. 18d
+
+Uschè ditg ch’ina procedura è pendenta, han las partidas e las autras persunas participadas a la procedura il dretg da vegnir infurmadas davart las datas persunalas che las concernan, quai a norma da lur dretg da prender invista da las actas.
+
+### E. Correctadad da las datas persunalas
+
+###### Art. 18e
+
+<sup>1</sup> L’autoritad administrativa da la Confederaziun rectifitgescha immediatamain datas persunalas incorrectas.
+
+<sup>2</sup> Davart questa rectificaziun infurmescha ella immediatamain l’autoritad, la quala ha transmess u mess a disposiziun las datas persunalas u a la quala ella ha communitgà questas datas.
+
 # Terz titel: Procedura penala administrativa
 
 ## Emprim chapitel: Autoritads; prescripziuns generalas da procedura
@@ -240,7 +279,7 @@ Uschenavant che organisaziuns incaricadas cun incumbensas da dretg public e lur 
 
 <sup>2</sup> La polizia chantunala e communala sustegna l’administraziun tar sia inquisiziun; en spezial dastga il funcziunari che fa l’inquisiziun far diever da l’agid polizial, sch’i vegn fatg resistenza cunter in act d’inquisiziun che tutga tar sias cumpetenzas uffizialas.
 
-<sup>3</sup> Sche tant la cumpetenza da l’administraziun respectiva sco er la giurisdicziun federala u chantunala èn dadas en ina chaussa penala, po il departament, al qual l’administraziun respectiva appartegna, ordinar d’unir la persecuziun penala tar l’autoritad da persecuziun penala che s’occupa gia da la chaussa, premess ch’igl existia in stretg connex da la materia e premess che l’autoritad da persecuziun penala haja dà ordavant ses consentiment d’unir la persecuziun penala.[^15]
+<sup>3</sup> Sche tant la cumpetenza da l’administraziun respectiva sco er la giurisdicziun federala u chantunala èn dadas en ina chaussa penala, po il departament, al qual l’administraziun respectiva appartegna, ordinar d’unir la persecuziun penala tar l’autoritad da persecuziun penala che s’occupa gia da la chaussa, premess ch’igl existia in stretg connex da la materia e premess che l’autoritad da persecuziun penala haja dà ordavant ses consentiment d’unir la persecuziun penala.[^16]
 
 #### III. Giudicament
 
@@ -248,7 +287,7 @@ Uschenavant che organisaziuns incaricadas cun incumbensas da dretg public e lur 
 
 ###### Art. 21
 
-<sup>1</sup> Per il giudicament è cumpetenta l’administraziun respectiva; sch’il departament surordinà è dentant da l’avis che las premissas per in chasti da detenziun, per ina mesira da detenziun u per in’expulsiun tenor l’artitgel 66*a* u 66*a*<sup>bis</sup> dal Cudesch penal<sup>[^16]</sup> sajan ademplidas, è cumpetenta la dretgira.<sup>[^17]</sup>
+<sup>1</sup> Per il giudicament è cumpetenta l’administraziun respectiva; sch’il departament surordinà è dentant da l’avis che las premissas per in chasti da detenziun, per ina mesira da detenziun u per in’expulsiun tenor l’artitgel 66*a* u 66*a*<sup>bis</sup> dal Cudesch penal<sup>[^17]</sup> sajan ademplidas, è cumpetenta la dretgira.<sup>[^18]</sup>
 
 <sup>2</sup> Tgi ch’è pertutgà d’ina disposiziun penala da l’administraziun, po dumandar da vegnir giuditgà da la dretgira.
 
@@ -260,37 +299,37 @@ Uschenavant che organisaziuns incaricadas cun incumbensas da dretg public e lur 
 
 ###### Art. 22
 
-<sup>1</sup> Cumpetenta è la dretgira che vegn designada tenor ils artitgels 31–37 dal Cudesch da procedura penala dals 5 d’october 2007[^18] (CPP) u la dretgira al lieu da domicil da l’inculpà.[^19] L’administraziun tscherna tranter ina da las duas dretgiras.
+<sup>1</sup> Cumpetenta è la dretgira che vegn designada tenor ils artitgels 31–37 dal Cudesch da procedura penala dals 5 d’october 2007[^19] (CPP) u la dretgira al lieu da domicil da l’inculpà.[^20] L’administraziun tscherna tranter ina da las duas dretgiras.
 
-<sup>2</sup> L’artitgel 40 alinea 2 CPP vala tenor il senn.[^20] Il Tribunal penal federal[^21] prenda sia decisiun senza esser lià vi da la tscherna fatga da l’administraziun.
+<sup>2</sup> L’artitgel 40 alinea 2 CPP vala tenor il senn.[^21] Il Tribunal penal federal[^22] prenda sia decisiun senza esser lià vi da la tscherna fatga da l’administraziun.
 
 #### IV. Procedura cunter giuvenils
 
 ###### Art. 23
 
-<sup>1</sup> Sch’in giuvenil commetta in malfatg chastiabel suenter ch’el ha cumplenì 15avel, ma avant ch’el ha cumplenì 18avel onn da vegliadetgna, èn las prescripziuns da questa lescha decisivas per l’inquisiziun e per il giudicament. Sche retschertgas spezialas paran dentant necessarias per giuditgar il giuvenil u per ordinar mesiras previsas dal dretg da giuvenils u sche l’autoritad chantunala cumpetenta per la giurisdicziun da giuvenils dumonda quai u sch’il giuvenil pertutgà da la disposiziun penala da l’administraziun ha pretendì in giudicament giudizial, sto l’administraziun surdar la procedura a l’autoritad chantunala cumpetenta per la giurisdicziun da giuvenils, eventualmain cun separar la procedura da quella cunter auters inculpads; ils artitgels 73–83 da questa lescha valan tenor il senn.[^22]
+<sup>1</sup> Sch’in giuvenil commetta in malfatg chastiabel suenter ch’el ha cumplenì 15avel, ma avant ch’el ha cumplenì 18avel onn da vegliadetgna, èn las prescripziuns da questa lescha decisivas per l’inquisiziun e per il giudicament. Sche retschertgas spezialas paran dentant necessarias per giuditgar il giuvenil u per ordinar mesiras previsas dal dretg da giuvenils u sche l’autoritad chantunala cumpetenta per la giurisdicziun da giuvenils dumonda quai u sch’il giuvenil pertutgà da la disposiziun penala da l’administraziun ha pretendì in giudicament giudizial, sto l’administraziun surdar la procedura a l’autoritad chantunala cumpetenta per la giurisdicziun da giuvenils, eventualmain cun separar la procedura da quella cunter auters inculpads; ils artitgels 73–83 da questa lescha valan tenor il senn.[^23]
 
-<sup>2</sup> En divergenza da l’artitgel 22 vegn la dretgira cumpetenta fixada tenor l’artitgel 10 da la Procedura penala per giuvenils dals 20 da mars 2009[^23].[^24]
+<sup>2</sup> En divergenza da l’artitgel 22 vegn la dretgira cumpetenta fixada tenor l’artitgel 10 da la Procedura penala per giuvenils dals 20 da mars 2009[^24].[^25]
 
-<sup>3</sup> Ultra dal titular da la tgira genituriala, da l’avugà u dal procuratur po il minoren ch’è abel da giuditgar prender independentamain ils meds legals.[^25]
+<sup>3</sup> Ultra dal titular da la tgira genituriala, da l’avugà u dal procuratur po il minoren ch’è abel da giuditgar prender independentamain ils meds legals.[^26]
 
 #### V. Procura publica da la Confederaziun
 
-###### Art. 24[^26]
+###### Art. 24[^27]
 
 La Procura publica da la Confederaziun po intervegnir en mintga procedura giudiziala.**<br>**
 
-#### VI. Chombra da recurs<sup>[^27]</sup>
+#### VI. Chombra da recurs<sup>[^28]</sup>
 
 ###### Art. 25
 
-<sup>1</sup> La Chombra da recurs dal Tribunal penal federal[^28] decida davart ils recurs e las contestaziuns che la vegnan attribuids tenor questa lescha.
+<sup>1</sup> La Chombra da recurs dal Tribunal penal federal[^29] decida davart ils recurs e las contestaziuns che la vegnan attribuids tenor questa lescha.
 
 <sup>2</sup> Sche quai è necessari per sia decisiun, ordinescha la Chombra da recurs ina registraziun da las cumprovas; per quest intent po ella far diever dals servetschs da l’administraziun respectiva e da l’inquisitur federal dal territori linguistic correspundent.
 
 <sup>3</sup> Sche quai è necessari per proteger interess publics u privats impurtants, sto la Chombra da recurs prender enconuschientscha d’in mussament cun exclusiun dal recurrent u dal petent.
 
-<sup>4</sup> L’obligaziun da surpigliar ils custs en la procedura da recurs davant la Chombra da recurs sa drizza tenor l’artitgel 73 da la Lescha dals 19 da mars 2010[^29] davart l’organisaziun da las autoritads penalas.[^30]
+<sup>4</sup> L’obligaziun da surpigliar ils custs en la procedura da recurs davant la Chombra da recurs sa drizza tenor l’artitgel 73 da la Lescha dals 19 da mars 2010[^30] davart l’organisaziun da las autoritads penalas.[^31]
 
 ### B. Recurs cunter acts d’inquisiziun
 
@@ -346,8 +385,8 @@ Il recurs sto vegnir inoltrà:
 Funcziunaris che han da far ina inquisiziun, da pronunziar u da preparar ina decisiun, sco er experts, translaturs ed interprets prendan recusaziun, sch’els:
 
 - a. han in interess persunal da la chaussa;
-- b.[^31] èn colliads cun l’inculpà tras lètg u tras partenadi registrà u mainan facticamain ina communitad da vita cun el;
-- b<sup>bis</sup>.[^32] èn parents u quinads da l’inculpà en lingia directa u fin al terz grad en lingia laterala;
+- b.[^32] èn colliads cun l’inculpà tras lètg u tras partenadi registrà u mainan facticamain ina communitad da vita cun el;
+- b<sup>bis</sup>.[^33] èn parents u quinads da l’inculpà en lingia directa u fin al terz grad en lingia laterala;
 - c. pudessan esser implitgads per auters motivs en la chaussa.
 
 <sup>2</sup> Sche la recusaziun è dispitaivla, vegn la chaussa decidida – cun resalva dal recurs tar la Chombra da recurs dal Tribunal penal federal (art. 27 al. 3) – tras il superiur dal funcziunari respectiv u da quel che ha consultà l’expert, il translatur u l’interpret.
@@ -360,9 +399,9 @@ Funcziunaris che han da far ina inquisiziun, da pronunziar u da preparar ina dec
 
 <sup>1</sup> Ademplind lur incumbensas ston las autoritads administrativas federalas, chantunalas e communalas prestar assistenza giudiziala a las autoritads ch’èn incaricadas da persequitar e da giuditgar chaussas penalas administrativas; en spezial ston ellas dar las infurmaziuns necessarias e permetter da prender invista d’actas uffizialas che pudessan avair ina impurtanza per la persecuziun penala.
 
-<sup>2</sup> L’assistenza giudiziala dastga vegnir refusada mo, sch’i s’opponan interess publics impurtants, en spezial la segirezza interna ed externa da la Confederaziun u dals chantuns, u sche l’assistenza giudiziala pregiuditgass considerablamain l’autoritad contactada da realisar sias incumbensas. Ils secrets professiunals en il senn dals artitgels 171–173 CPP[^33] ston vegnir mantegnids.[^34]
+<sup>2</sup> L’assistenza giudiziala dastga vegnir refusada mo, sch’i s’opponan interess publics impurtants, en spezial la segirezza interna ed externa da la Confederaziun u dals chantuns, u sche l’assistenza giudiziala pregiuditgass considerablamain l’autoritad contactada da realisar sias incumbensas. Ils secrets professiunals en il senn dals artitgels 171–173 CPP[^34] ston vegnir mantegnids.[^35]
 
-<sup>3</sup> Dal rest èn ils artitgels 43–48 CPP applitgabels per l’assistenza giudiziala.[^35]
+<sup>3</sup> Dal rest èn ils artitgels 43–48 CPP applitgabels per l’assistenza giudiziala.[^36]
 
 <sup>4</sup> En il rom da questas incumbensas èn las organisaziuns ch’èn incaricadas cun incumbensas da dretg public obligadas da prestar assistenza giudiziala da medema maniera sco las autoritads.
 
@@ -372,13 +411,13 @@ Funcziunaris che han da far ina inquisiziun, da pronunziar u da preparar ina dec
 
 ###### Art. 31
 
-<sup>1</sup> Per la calculaziun e per la prolungaziun dals termins sco er per il restabiliment da termins pervia da l’inobservanza da tals valan ils artitgels 20–24 da la Lescha federala dals 20 da december 1968[^36] davart la procedura administrativa tenor il senn.
+<sup>1</sup> Per la calculaziun e per la prolungaziun dals termins sco er per il restabiliment da termins pervia da l’inobservanza da tals valan ils artitgels 20–24 da la Lescha federala dals 20 da december 1968[^37] davart la procedura administrativa tenor il senn.
 
-<sup>2</sup> En la procedura giudiziala sa drizzan ils termins tenor il CPP[^37].[^38]
+<sup>2</sup> En la procedura giudiziala sa drizzan ils termins tenor il CPP[^38].[^39]
 
 #### IV. Furma da las communicaziuns e da la consegna
 
-###### Art. 31a[^39]
+###### Art. 31a[^40]
 
 <sup>1</sup> Las communicaziuns vegnan fatgas en scrit, nun che questa lescha fixeschia insatge auter.
 
@@ -435,7 +474,7 @@ Sche l’inculpà n’è betg autramain sut curatella, nominescha l’administra
 
 ##### I. Domicil da consegna
 
-###### Art. 34[^40]
+###### Art. 34[^41]
 
 <sup>1</sup> Las communicaziuns ston vegnir tramessas al domicil, al lieu da dimora usità u a la sedia dals adressats.
 
@@ -447,7 +486,7 @@ Sche l’inculpà n’è betg autramain sut curatella, nominescha l’administra
 
 ##### II. Consegna tras publicaziun
 
-###### Art. 34a[^41]
+###### Art. 34a[^42]
 
 <sup>1</sup>
 
@@ -475,7 +514,7 @@ La communicaziun vegn consegnada tras ina publicaziun en il Fegl uffizial federa
 
 ###### Art. 36
 
-Ils artitgels 26–28 da la Lescha federala dals 20 da december 1968[^42] davart la procedura administrativa valan tenor il senn.
+Ils artitgels 26–28 da la Lescha federala dals 20 da december 1968[^43] davart la procedura administrativa valan tenor il senn.
 
 ### Segund sutchapitel: Inquisiziun
 
@@ -531,7 +570,7 @@ Il funcziunari che fa l’inquisiziun po dumandar infurmaziuns a bucca u en scri
 
 <sup>1</sup> Sch’ils fatgs na sa laschan betg eruir suffizientamain en in’autra moda e maniera, pon vegnir interrogadas perditgas.
 
-<sup>2</sup> Per l’interrogaziun e per l’indemnisaziun da las perditgas èn applitgabels tenor il senn ils artitgels 163–166 e 168–176 CPP[^43] e l’artitgel 48 da la Lescha federala dals 4 da december 1947[^44] davart la procedura civila; sch’ina perditga refusa senza basa legala da far deposiziuns, suenter ch’ella è vegnida envidada da far quai renviond a l’artitgel 292 dal Cudesch penal[^45] e smanatschond il chasti previs, sto ella vegnir surdada al derschader penal pervia da malobedientscha cunter questa disposiziun.[^46]
+<sup>2</sup> Per l’interrogaziun e per l’indemnisaziun da las perditgas èn applitgabels tenor il senn ils artitgels 163–166 e 168–176 CPP[^44] e l’artitgel 48 da la Lescha federala dals 4 da december 1947[^45] davart la procedura civila; sch’ina perditga refusa senza basa legala da far deposiziuns, suenter ch’ella è vegnida envidada da far quai renviond a l’artitgel 292 dal Cudesch penal[^46] e smanatschond il chasti previs, sto ella vegnir surdada al derschader penal pervia da malobedientscha cunter questa disposiziun.[^47]
 
 <sup>3</sup> L’inculpà e ses defensur han il dretg d’assister a las interrogaziuns da perditgas e da far dumondas cumplementaras tras il funcziunari che fa l’inquisiziun.
 
@@ -551,7 +590,7 @@ Il funcziunari che fa l’inquisiziun po dumandar infurmaziuns a bucca u en scri
 
 <sup>1</sup> Sch’i dovra enconuschientschas spezialas per constatar u per giuditgar ils fatgs, pon vegnir consultads experts.
 
-<sup>2</sup> L’inculpà sto survegnir la chaschun da pudair s’exprimer davart l’elecziun dals experts e davart las dumondas che vegnan tschentadas a quels.[^47] Per la nominaziun dals experts sco er per lur dretgs e per lur obligaziuns valan dal rest tenor il senn ils artitgels 183–185, 187, 189 sco er 191 CPP[^48] e l’artitgel 61 da la Lescha federala dals 4 da december 1947[^49] davart la procedura civila.[^50]
+<sup>2</sup> L’inculpà sto survegnir la chaschun da pudair s’exprimer davart l’elecziun dals experts e davart las dumondas che vegnan tschentadas a quels.[^48] Per la nominaziun dals experts sco er per lur dretgs e per lur obligaziuns valan dal rest tenor il senn ils artitgels 183–185, 187, 189 sco er 191 CPP[^49] e l’artitgel 61 da la Lescha federala dals 4 da december 1947[^50] davart la procedura civila.[^51]
 
 #### E. Inspecziun al lieu
 
@@ -587,7 +626,7 @@ Il funcziunari che fa l’inquisiziun sequestrescha:
 
 <sup>2</sup> Auters objects ed autras valurs da facultad che han servì a commetter la cuntravenziun u ch’èn il product da tala pon vegnir sequestrads, sche quai para dad esser necessari per evitar novas cuntravenziuns u per segirar in dretg da pegn legal.
 
-<sup>3</sup> Objects e documents dal contact d’ina persuna cun ses advocat na dastgan betg vegnir sequestrads, uschenavant che l’advocat è autorisà da represchentar partidas davant dretgiras svizras tenor la Lescha dals 23 da zercladur 2000[^51] davart las advocatas ed ils advocats ed uschenavant ch’el n’è betg inculpà sez en connex cun la medema chaussa.[^52]
+<sup>3</sup> Objects e documents dal contact d’ina persuna cun ses advocat na dastgan betg vegnir sequestrads, uschenavant che l’advocat è autorisà da represchentar partidas davant dretgiras svizras tenor la Lescha dals 23 da zercladur 2000[^52] davart las advocatas ed ils advocats ed uschenavant ch’el n’è betg inculpà sez en connex cun la medema chaussa.[^53]
 
 ##### 2. Procedura
 
@@ -609,7 +648,7 @@ Il funcziunari che fa l’inquisiziun sequestrescha:
 
 <sup>2</sup> En cas da basegn dastga l’inculpà vegnir perquirì. La perquisiziun sto vegnir fatga d’ina persuna da la medema schlattaina u d’in medi.
 
-<sup>3</sup> La perquisiziun vegn fatga sin fundament d’in cumond en scrit dal directur u dal schef da l’administraziun respectiva.[^53]
+<sup>3</sup> La perquisiziun vegn fatga sin fundament d’in cumond en scrit dal directur u dal schef da l’administraziun respectiva.[^54]
 
 <sup>4</sup> Sch’in privel resulta dal retard e sch’i n’è betg pussaivel da survegnir a temp in cumond da perquisiziun, dastga il funcziunari che fa l’inquisiziun ordinar u far da sai anora ina perquisiziun. La mesira sto vegnir motivada en las actas.
 
@@ -723,7 +762,7 @@ Sche l’intent da l’inquisiziun admetta quai, ha l’arrestà il dretg da las
 
 <sup>2</sup> L’arrestà dastga communitgar cun ses defensur a bucca u en scrit cun la permissiun dal funcziunari che fa l’inquisiziun; quel dastga restrenscher u scumandar la communicaziun mo, sche quai è necessari tenor l’intent da l’arrest. Per restrenscher u per scumandar questa communicaziun per passa 3 dis dovri il consentiment da l’autoritad che ha pronunzià il cumond d’arrest; quest consentiment dastga mintgamai vegnir concedì per maximalmain 10 dis.
 
-<sup>3</sup> L’execuziun da l’arrest sa drizza dal rest tenor ils artitgels 234–236 CPP[^54].[^55]
+<sup>3</sup> L’execuziun da l’arrest sa drizza dal rest tenor ils artitgels 234–236 CPP[^55].[^56]
 
 ##### 6. Relaschada da l’arrest
 
@@ -741,7 +780,7 @@ Sche l’intent da l’inquisiziun admetta quai, ha l’arrestà il dretg da las
 
 <sup>1</sup> Sch’el dumonda quai, po l’inculpà, che stuess vegnir arrestà u ch’è arrestà sin fundament da l’artitgel 52 alinea 1 litera *a*, vegnir laschà liber cunter cauziun.
 
-<sup>2</sup> Per la liberaziun cunter cauziun valan ils artitgels 238–240 CPP[^56] tenor il senn.[^57] La cauziun sto dentant vegnir pajada al Departament federal da finanzas[^58]; ella scroda er, sche l’inculpà vul mitschar da l’execuziun da la multa pronunziada, ed in eventual surpli da la cauziun scrudada va a la Confederaziun.
+<sup>2</sup> Per la liberaziun cunter cauziun valan ils artitgels 238–240 CPP[^57] tenor il senn.[^58] La cauziun sto dentant vegnir pajada al Departament federal da finanzas[^59]; ella scroda er, sche l’inculpà vul mitschar da l’execuziun da la multa pronunziada, ed in eventual surpli da la cauziun scrudada va a la Confederaziun.
 
 #### G. Protocol final
 
@@ -755,7 +794,7 @@ Sche l’intent da l’inquisiziun admetta quai, ha l’arrestà il dretg da las
 
 <sup>4</sup> Cunter la communicaziun dal protocol final e da ses cuntegn na poi betg vegnir fatg recurs. Cunter la refusa d’ina dumonda da cumplettar l’inquisiziun poi vegnir fatg recurs mo ensemen cun il mandat penal.
 
-<sup>5</sup> …[^59]
+<sup>5</sup> …[^60]
 
 ### Terz sutchapitel: Decisiun da l’administraziun
 
@@ -799,13 +838,13 @@ Il mandat penal sto vegnir pronunzià en scrit e constatescha:
 
 <sup>2</sup> Sch’il mandat penal divergescha considerablamain dal protocol final, e quai per il dischavantatg da l’inculpà, ston questas divergenzas vegnir inditgadas e motivadas curtamain.
 
-<sup>3</sup> …[^60]
+<sup>3</sup> …[^61]
 
 ##### II. En la procedura scursanida
 
 ###### Art. 65
 
-<sup>1</sup> Sche la cuntravenziun è evidenta, sche la multa n’importa betg dapli che 2000 francs e sche l’inculpà desista expressivamain da prender meds legals suenter la communicaziun da l’autezza da la multa e da l’obligaziun da prestaziun u da restituziun, po il mandat penal vegnir pronunzià senza stuair far l’emprim in protocol final.[^61]
+<sup>1</sup> Sche la cuntravenziun è evidenta, sche la multa n’importa betg dapli che 2000 francs e sche l’inculpà desista expressivamain da prender meds legals suenter la communicaziun da l’autezza da la multa e da l’obligaziun da prestaziun u da restituziun, po il mandat penal vegnir pronunzià senza stuair far l’emprim in protocol final.[^62]
 
 <sup>2</sup> Il mandat penal, che vegn suttascrit da l’inculpà e dal funcziunari che fa l’inquisiziun en la procedura scursanida, ha il medem status sco ina sentenzia cun vigur legala; sche l’inculpà refusa da suttascriver, scroda il mandat penal pronunzià tenor l’alinea 1.
 
@@ -881,17 +920,17 @@ Sin proposta u cun il consentiment dal protestader po l’administraziun tractar
 
 ###### Art. 73
 
-<sup>1</sup> Sch’igl è vegnì pretendì in giudicament giudizial u sch’il departament surordinà è da l’avis che las premissas per in chasti da detenziun, per ina mesira da detenziun u per in’expulsiun tenor l’artitgel 66*a* u 66*a*<sup>bis</sup> dal Cudesch penal<sup>[^62]</sup> sajan dadas, accepta l’administraziun respectiva las actas da la procura publica chantunala per mauns da la dretgira penala cumpetenta.<sup>[^63]</sup> Uscheditg che l’obligaziun da prestaziun u da restituziun, sin la quala sa basa la procedura penala, n’è betg vegnida decidida cun vigur legala u uscheditg ch’ella n’è betg renconuschida tras in pajament senza resalvas, na vegnan las actas betg surdadas.
+<sup>1</sup> Sch’igl è vegnì pretendì in giudicament giudizial u sch’il departament surordinà è da l’avis che las premissas per in chasti da detenziun, per ina mesira da detenziun u per in’expulsiun tenor l’artitgel 66*a* u 66*a*<sup>bis</sup> dal Cudesch penal<sup>[^63]</sup> sajan dadas, accepta l’administraziun respectiva las actas da la procura publica chantunala per mauns da la dretgira penala cumpetenta.<sup>[^64]</sup> Uscheditg che l’obligaziun da prestaziun u da restituziun, sin la quala sa basa la procedura penala, n’è betg vegnida decidida cun vigur legala u uscheditg ch’ella n’è betg renconuschida tras in pajament senza resalvas, na vegnan las actas betg surdadas.
 
 <sup>2</sup> La surdada da las actas vala sco accusaziun. Ella sto cuntegnair ils fatgs ed inditgar las disposiziuns penalas applitgablas u renviar a la disposiziun penala.
 
-<sup>3</sup> Ina inquisiziun tenor il CPP[^64] n’ha betg lieu; resalvada resta la cumplettaziun da las actas tenor l’artitgel 75 alinea 2.[^65]
+<sup>3</sup> Ina inquisiziun tenor il CPP[^65] n’ha betg lieu; resalvada resta la cumplettaziun da las actas tenor l’artitgel 75 alinea 2.[^66]
 
 #### II. Partidas
 
 ###### Art. 74
 
-<sup>1</sup> Partidas en la procedura giudiziala èn l’inculpà, la procura publica dal chantun respectiv u da la Confederaziun e l’administraziun respectiva.[^66]
+<sup>1</sup> Partidas en la procedura giudiziala èn l’inculpà, la procura publica dal chantun respectiv u da la Confederaziun e l’administraziun respectiva.[^67]
 
 <sup>2</sup> La persuna pertutgada da la confiscaziun ha ils medems dretgs da partida e po prender ils medems meds legals sco l’inculpà.
 
@@ -905,7 +944,7 @@ Sin proposta u cun il consentiment dal protestader po l’administraziun tractar
 
 <sup>3</sup> Las partidas ston vegnir infurmadas a temp davart la tractativa principala.
 
-<sup>4</sup> Ils represchentants da la Procura publica da la Confederaziun e da l’administraziun na ston betg cumparair persunalmain.[^67]
+<sup>4</sup> Ils represchentants da la Procura publica da la Confederaziun e da l’administraziun na ston betg cumparair persunalmain.[^68]
 
 <sup>5</sup> Sin sia dumonda po l’inculpà vegnir dispensà da cumparair.
 
@@ -937,7 +976,7 @@ Sin proposta u cun il consentiment dal protestader po l’administraziun tractar
 
 ###### Art. 78
 
-<sup>1</sup> Cun il consentiment da la Procura publica da la Confederaziun po l’administraziun revocar la disposiziun penala u la disposiziun da confiscaziun, nun che la sentenzia d’emprima instanza saja vegnida communitgada.[^68]
+<sup>1</sup> Cun il consentiment da la Procura publica da la Confederaziun po l’administraziun revocar la disposiziun penala u la disposiziun da confiscaziun, nun che la sentenzia d’emprima instanza saja vegnida communitgada.[^69]
 
 <sup>2</sup> Fin a quest termin po er l’inculpà revocar la dumonda d’in giudicament giudizial.
 
@@ -965,9 +1004,9 @@ La sentenzia constatescha:
 
 #### VIII. Meds legals
 
-###### Art. 80[^69]
+###### Art. 80[^70]
 
-<sup>1</sup> Cunter decisiuns da las dretgiras chantunalas pon ins prender ils meds legals dal CPP[^70].
+<sup>1</sup> Cunter decisiuns da las dretgiras chantunalas pon ins prender ils meds legals dal CPP[^71].
 
 <sup>2</sup> Er la Procura publica da la Confederaziun e l’administraziun respectiva pon prender mintgina independentamain quests meds legals.
 
@@ -979,11 +1018,11 @@ Las disposiziuns davart la procedura giudiziala valan tenor il senn er per la pr
 
 ### C. Prescripziuns cumplementaras
 
-###### Art. 82[^71]
+###### Art. 82[^72]
 
-Uschenavant ch’ils artitgels 73–81 na disponan betg autramain, valan per la procedura davant las dretgiras chantunalas e per la procedura davant il Tribunal penal federal las prescripziuns correspundentas dal CPP[^72].
+Uschenavant ch’ils artitgels 73–81 na disponan betg autramain, valan per la procedura davant las dretgiras chantunalas e per la procedura davant il Tribunal penal federal las prescripziuns correspundentas dal CPP[^73].
 
-###### Art. 83[^73]
+###### Art. 83[^74]
 
 ## Quart chapitel: Revisiun
 
@@ -1013,7 +1052,7 @@ Ina procedura penala terminada da l’administraziun cun vigur legala tras in ma
 
 ###### Art. 85
 
-<sup>1</sup> La revisiun po vegnir dumandada da l’inculpà e, sch’el è mort, da ses conjugal, da ses partenari registrà, da ses parents en lingia directa e da ses fragliuns.[^74]
+<sup>1</sup> La revisiun po vegnir dumandada da l’inculpà e, sch’el è mort, da ses conjugal, da ses partenari registrà, da ses parents en lingia directa e da ses fragliuns.[^75]
 
 <sup>2</sup> La dumonda da revisiun sto vegnir inoltrada en scrit ed inditgond ils motivs ed ils mussaments, a quella administraziun che ha prendì la decisiun contestada.
 
@@ -1055,9 +1094,9 @@ Sche l’administraziun introducescha d’uffizi la revisiun, po ella puspè avr
 
 ### B. Sentenzias da las dretgiras penalas
 
-###### Art. 89[^75]
+###### Art. 89[^76]
 
-Per la revisiun da sentenzias cun vigur legala da dretgiras chantunalas u dal Tribunal penal federal valan ils artitgels 379–392 sco er ils artitgels 410–415 CPP[^76].
+Per la revisiun da sentenzias cun vigur legala da dretgiras chantunalas u dal Tribunal penal federal valan ils artitgels 379–392 sco er ils artitgels 410–415 CPP[^77].
 
 ## Tschintgavel chapitel: Execuziun
 
@@ -1095,7 +1134,7 @@ Per la revisiun da sentenzias cun vigur legala da dretgiras chantunalas u dal Tr
 
 <sup>1</sup> Sche la legislaziun na dispona betg autramain, van las multas, ils objects, las valurs da facultad, ils regals ed autras donaziuns confiscads, ils pajaments en daners adossads sco mesira sco er il retgav dals objects confiscads u utilisads tenor l’artitgel 92 a favur da la Confederaziun.
 
-<sup>2</sup> Sche l’administraziun respectiva refusa ina part pretendida tenor l’artitgel 59 cifra 1 alinea 2 dal Cudesch penal[^77] vi dal retgav da l’utilisaziun d’in object confiscà u d’ina valur da facultad confiscada, decretescha ella ina disposiziun tenor la Lescha federala dals 20 da december 1968[^78] davart la procedura administrativa.[^79]
+<sup>2</sup> Sche l’administraziun respectiva refusa ina part pretendida tenor l’artitgel 59 cifra 1 alinea 2 dal Cudesch penal[^78] vi dal retgav da l’utilisaziun d’in object confiscà u d’ina valur da facultad confiscada, decretescha ella ina disposiziun tenor la Lescha federala dals 20 da december 1968[^79] davart la procedura administrativa.[^80]
 
 ## Sisavel chapitel: Custs, indemnisaziun e regress
 
@@ -1133,7 +1172,7 @@ Per la revisiun da sentenzias cun vigur legala da dretgiras chantunalas u dal Tr
 
 ###### Art. 97
 
-<sup>1</sup> Ils custs da la procedura giudiziala e lur adossament vegnan fixads, cun resalva da l’artitgel 78 alinea 4, tenor ils artitgels 417–428 CPP[^80].[^81]
+<sup>1</sup> Ils custs da la procedura giudiziala e lur adossament vegnan fixads, cun resalva da l’artitgel 78 alinea 4, tenor ils artitgels 417–428 CPP[^81].[^82]
 
 <sup>2</sup> Ils custs da la procedura davant l’administraziun pon vegnir adossads en la sentenzia da medema maniera sco ils custs da la procedura giudiziala.
 
@@ -1143,7 +1182,7 @@ Per la revisiun da sentenzias cun vigur legala da dretgiras chantunalas u dal Tr
 
 <sup>1</sup> Il chantun po pretender da la Confederaziun la restituziun dals custs da process e d’execuziun, per ils quals l’inculpà n’è betg vegnì sentenzià u ch’il sentenzià n’è betg abel da pajar. Exceptads èn salarisaziuns e diarias da funcziunaris sco er taxas e buls.
 
-<sup>1bis</sup> Sch’i èn resultads custs extraordinaris pervia da la delegaziun da proceduras tenor l’artitgel 20 alinea 3, po la Confederaziun, sin dumonda, als rembursar per part u dal tuttafatg als chantuns.[^82]
+<sup>1bis</sup> Sch’i èn resultads custs extraordinaris pervia da la delegaziun da proceduras tenor l’artitgel 20 alinea 3, po la Confederaziun, sin dumonda, als rembursar per part u dal tuttafatg als chantuns.[^83]
 
 <sup>2</sup> Differenzas tranter la Confederaziun ed in chantun pertutgant il rembursament dals custs vegnan decididas da la Chombra da recurs dal Tribunal penal federal (art. 25 al. 1).
 
@@ -1213,7 +1252,7 @@ Per la revisiun da sentenzias cun vigur legala da dretgiras chantunalas u dal Tr
 
 <sup>1</sup> Las midadas dal dretg federal vertent sa chattan en l’agiunta ch’è part da questa lescha.
 
-<sup>2</sup> Il Cussegl federal vegn autorisà d’adattar a questa lescha l’Ordinaziun executiva dals 27 da november 1934[^83] tar il conclus dal Cussegl federal dals 4 d’avust 1934 concernent ina taglia federala sin las bavrondas.
+<sup>2</sup> Il Cussegl federal vegn autorisà d’adattar a questa lescha l’Ordinaziun executiva dals 27 da november 1934[^84] tar il conclus dal Cussegl federal dals 4 d’avust 1934 concernent ina taglia federala sin las bavrondas.
 
 ## B. Novas cumpetenzas
 
@@ -1225,7 +1264,7 @@ Là, nua ch’il dretg vertent attribuescha la cumpetenza da decretar disposiziu
 
 ###### Art. 106
 
-<sup>1</sup> Las proceduras penalas, en las qualas la disposiziun penala da l’administraziun tenor l’artitgel 293 u 324 da la Lescha federala dals 15 da zercladur 1934[^84] davart l’organisaziun giudiziala è vegnida decretada avant l’entrada en vigur da las novas prescripziuns, cuntinueschan tenor il dretg vertent.
+<sup>1</sup> Las proceduras penalas, en las qualas la disposiziun penala da l’administraziun tenor l’artitgel 293 u 324 da la Lescha federala dals 15 da zercladur 1934[^85] davart l’organisaziun giudiziala è vegnida decretada avant l’entrada en vigur da las novas prescripziuns, cuntinueschan tenor il dretg vertent.
 
 <sup>2</sup> La chastiabladad e la cunresponsabladad da la persuna represchentada, da l’incumbensader u dal patrun dal manaschi pervia da cuntravenziuns ch’èn vegnidas commessas avant l’entrada en vigur da questa lescha, sa drizzan exclusivamain tenor il dretg vegl.
 
@@ -1237,13 +1276,13 @@ Là, nua ch’il dretg vertent attribuescha la cumpetenza da decretar disposiziu
 
 <sup>2</sup> El fixescha l’entrada en vigur da questa lescha.
 
-Data da l’entrada en vigur: 1. da schaner 1975[^85]
+Data da l’entrada en vigur: 1. da schaner 1975[^86]
 
 Agiunta
 
 # Midada da decrets federals
 
-...[^86]
+...[^87]
 
 [^1]: SR 101
 [^2]: Versiun tenor la cifra I 13 da la LF dals 17 da dec. 2021 davart l’armonisaziun dal rom penal, en vigur dapi il 1. da fan. 2023 (AS 2023 259; BBl 2018 2827).
@@ -1259,75 +1298,76 @@ Agiunta
 [^12]: Versiun tenor la cifra I 13 da la LF dals 17 da dec. 2021 davart l’armonisaziun dal rom penal, en vigur dapi il 1. da fan. 2023 (AS 2023 259; BBl 2018 2827).
 [^13]: Versiun tenor la cifra I 13 da la LF dals 17 da dec. 2021 davart l’armonisaziun dal rom penal, en vigur dapi il 1. da fan. 2023 (AS 2023 259; BBl 2018 2827).
 [^14]: Versiun tenor la cifra I 13 da la LF dals 17 da dec. 2021 davart l’armonisaziun dal rom penal, en vigur dapi il 1. da fan. 2023 (AS 2023 259; BBl 2018 2827).
-[^15]: Integrà tras la cifra I da la LF dals 22 da dec. 1999, en vigur dapi il 1. d’oct. 2000 (AS 2000 2141; BBl 1998 1529).
-[^16]: SR 311.0
-[^17]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 20 da mars 2015 (realisaziun da l’art. 121 al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
-[^18]: SR 312.0
-[^19]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^15]: Integrà tras la cifra II 27 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^16]: Integrà tras la cifra I da la LF dals 22 da dec. 1999, en vigur dapi il 1. d’oct. 2000 (AS 2000 2141; BBl 1998 1529).
+[^17]: SR 311.0
+[^18]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 20 da mars 2015 (realisaziun da l’art. 121 al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^19]: SR 312.0
 [^20]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^21]: Expressiun tenor la cifra 10 da l’agiunta da la LF dals 4 d’oct. 2002 davart il TAF, en vigur dapi il 1. d’avr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
-[^22]: Versiun tenor l’art. 44 cifra 2 dal Dretg penal per giuvenils dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2007 (AS 2006 3545; BBl 1999 1979).
-[^23]: SR 312.1
-[^24]: Versiun tenor la cifra 2 da l’agiunta da la Procedura penala per giuvenils dals 20 da mars 2009, en vigur dapi il 1. da schan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
-[^25]: Versiun tenor la cifra 15 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^26]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^27]: Expressiun tenor la cifra 10 da l’agiunta da la LF dals 4 d’oct. 2002 davart il TAF, en vigur dapi il 1. d’avr. 2004 (AS 2003 2133 2131; BBl 2001 4202). Questa midada è resguardada en l’entir decret.
+[^21]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^22]: Expressiun tenor la cifra 10 da l’agiunta da la LF dals 4 d’oct. 2002 davart il TAF, en vigur dapi il 1. d’avr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
+[^23]: Versiun tenor l’art. 44 cifra 2 dal Dretg penal per giuvenils dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2007 (AS 2006 3545; BBl 1999 1979).
+[^24]: SR 312.1
+[^25]: Versiun tenor la cifra 2 da l’agiunta da la Procedura penala per giuvenils dals 20 da mars 2009, en vigur dapi il 1. da schan. 2011 (AS 2010 1573; BBl 2006 1085, 2008 3121).
+[^26]: Versiun tenor la cifra 15 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^27]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^28]: Expressiun tenor la cifra 10 da l’agiunta da la LF dals 4 d’oct. 2002 davart il TAF, en vigur dapi il 1. d’avr. 2004 (AS 2003 2133 2131; BBl 2001 4202). Questa midada è resguardada en l’entir decret.
-[^29]: SR 173.71
-[^30]: Versiun tenor la cifra II 9 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^31]: Versiun tenor la cifra 21 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^32]: Integrà tras la cifra 21 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^33]: SR 312.0
-[^34]: Versiun da la segunda frasa tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^35]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^36]: SR 172.021
-[^37]: SR 312.0
-[^38]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^39]: Integrà tras la cifra 2 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, en vigur dapi il 1. da schan 2020 (AS 2019 4417; BBl 2015 8901).
-[^40]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, en vigur dapi il 1. da schan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^41]: Integrà tras la cifra 2 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, en vigur dapi il 1. da schan 2020 (AS 2019 4417; BBl 2015 8901).
-[^42]: SR 172.021
-[^43]: SR 312.0
-[^44]: SR 273
-[^45]: SR 311.0
-[^46]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^47]: Versiun tenor la cifra 10 da l’agiunta da la LF dals 4 d’oct. 2002 davart il TAF, en vigur dapi il 1. d’avr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
-[^48]: SR 312.0
-[^49]: SR 273
-[^50]: Versiun da la segunda frasa tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^51]: SR 935.61
-[^52]: Integrà tras la cifra I 7 da la LF dals 28 da sett. 2012 davart l’adattaziun da disposiziuns da procedura concernent il secret professiunal dals advocats, en vigur dapi il 1. da matg 2013 (AS 2013 847; BBl 2011 8181).
-[^53]: Versiun tenor la cifra I da l’O dals 21 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4587).
-[^54]: SR 312.0
-[^55]: Integrà tras la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^56]: SR 312.0
-[^57]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^58]: Designaziun tenor il COCF betg publitgà dals 19 da dec. 1997.
-[^59]: Abolì tras la cifra 2 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, cun effect dapi il 1. da schan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^29]: Expressiun tenor la cifra 10 da l’agiunta da la LF dals 4 d’oct. 2002 davart il TAF, en vigur dapi il 1. d’avr. 2004 (AS 2003 2133 2131; BBl 2001 4202). Questa midada è resguardada en l’entir decret.
+[^30]: SR 173.71
+[^31]: Versiun tenor la cifra II 9 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^32]: Versiun tenor la cifra 21 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^33]: Integrà tras la cifra 21 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^34]: SR 312.0
+[^35]: Versiun da la segunda frasa tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^36]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^37]: SR 172.021
+[^38]: SR 312.0
+[^39]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^40]: Integrà tras la cifra 2 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, en vigur dapi il 1. da schan 2020 (AS 2019 4417; BBl 2015 8901).
+[^41]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, en vigur dapi il 1. da schan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^42]: Integrà tras la cifra 2 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, en vigur dapi il 1. da schan 2020 (AS 2019 4417; BBl 2015 8901).
+[^43]: SR 172.021
+[^44]: SR 312.0
+[^45]: SR 273
+[^46]: SR 311.0
+[^47]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^48]: Versiun tenor la cifra 10 da l’agiunta da la LF dals 4 d’oct. 2002 davart il TAF, en vigur dapi il 1. d’avr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
+[^49]: SR 312.0
+[^50]: SR 273
+[^51]: Versiun da la segunda frasa tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^52]: SR 935.61
+[^53]: Integrà tras la cifra I 7 da la LF dals 28 da sett. 2012 davart l’adattaziun da disposiziuns da procedura concernent il secret professiunal dals advocats, en vigur dapi il 1. da matg 2013 (AS 2013 847; BBl 2011 8181).
+[^54]: Versiun tenor la cifra I da l’O dals 21 da nov. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4587).
+[^55]: SR 312.0
+[^56]: Integrà tras la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^57]: SR 312.0
+[^58]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^59]: Designaziun tenor il COCF betg publitgà dals 19 da dec. 1997.
 [^60]: Abolì tras la cifra 2 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, cun effect dapi il 1. da schan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^61]: Versiun tenor la cifra 3 da l’agiunta da la Lescha da duana dals 18 da mars 2005, en vigur dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
-[^62]: SR 311.0
-[^63]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 20 da mars 2015 (realisaziun da l’art. 121 al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
-[^64]: SR 312.0
-[^65]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^61]: Abolì tras la cifra 2 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, cun effect dapi il 1. da schan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^62]: Versiun tenor la cifra 3 da l’agiunta da la Lescha da duana dals 18 da mars 2005, en vigur dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
+[^63]: SR 311.0
+[^64]: Versiun tenor la cifra 6 da l’agiunta da la LF dals 20 da mars 2015 (realisaziun da l’art. 121 al. 3–6 Cst. davart l’expulsiun da persunas estras criminalas), en vigur dapi il 1. d’oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^65]: SR 312.0
 [^66]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^67]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^68]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^69]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^70]: SR 312.0
-[^71]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^72]: SR 312.0
-[^73]: Abolì tras la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^74]: Versiun tenor la cifra 21 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^75]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^76]: SR 312.0
-[^77]: SR 311.0. Ussa: tenor l’art. 70 al. 1.
-[^78]: SR 172.021
-[^79]: Versiun tenor la cifra 10 da l’agiunta da la LF dals 4 d’oct. 2002 davart il TAF, en vigur dapi il 1. d’avr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
-[^80]: SR 312.0
-[^81]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^82]: Integrà tras la cifra I da la LF dals 22 da dec. 1999, en vigur dapi il 1. d’oct. 2000 (AS 2000 2141; BBl 1998 1529).
-[^83]: [BS 6 283; AS 1974 1955, 2007 1469 agiunta 4 cifra 27. AS 2007 2909 art. 23 cifra 1]. Guardar ussa: O dals 15 da zer. 2007 davart la taglia sin la biera (SR 641.411.1).
-[^84]: [BS 3 303; AS 1971 777 cifra III 4; 1974 1857 agiunta cifra 2; 1978 688 art. 88 cifra 4; 1979 1170; 1992 288 agiunta cifra 15, 2465 agiunta cifra 2; 1993 1993; 1997 2465 agiunta cifra 7; 2000 505 cifra I 3, 2719 cifra II 3, 2725 cifra II; 2001 118 cifra I 3, 3071 cifra II 1, 3096 agiunta cifra 2, 3308; 2003 2133 agiunta cifra 9; 2004 1633 cifra I 4; 2005 5685 agiunta cifra 19; 2006 1205 agiunta cifra 10; 2007 6087; 2008 1607 agiunta cifra 1, 4989 agiunta 1 cifra 6, 5463 agiunta cifra 3; 2009 6605 agiunta cifra II 3. AS 2010 1881 agiunta 1 cifra I 1]
-[^85]: COCF dals 25 da nov. 1974
-[^86]: Las midadas pon vegnir consultadas en la AS 1974 1857.
+[^70]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^71]: SR 312.0
+[^72]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^73]: SR 312.0
+[^74]: Abolì tras la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, cun effect dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^75]: Versiun tenor la cifra 21 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^76]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^77]: SR 312.0
+[^78]: SR 311.0. Ussa: tenor l’art. 70 al. 1.
+[^79]: SR 172.021
+[^80]: Versiun tenor la cifra 10 da l’agiunta da la LF dals 4 d’oct. 2002 davart il TAF, en vigur dapi il 1. d’avr. 2004 (AS 2003 2133 2131; BBl 2001 4202).
+[^81]: SR 312.0
+[^82]: Versiun tenor la cifra II 11 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^83]: Integrà tras la cifra I da la LF dals 22 da dec. 1999, en vigur dapi il 1. d’oct. 2000 (AS 2000 2141; BBl 1998 1529).
+[^84]: [BS 6 283; AS 1974 1955, 2007 1469 agiunta 4 cifra 27. AS 2007 2909 art. 23 cifra 1]. Guardar ussa: O dals 15 da zer. 2007 davart la taglia sin la biera (SR 641.411.1).
+[^85]: [BS 3 303; AS 1971 777 cifra III 4; 1974 1857 agiunta cifra 2; 1978 688 art. 88 cifra 4; 1979 1170; 1992 288 agiunta cifra 15, 2465 agiunta cifra 2; 1993 1993; 1997 2465 agiunta cifra 7; 2000 505 cifra I 3, 2719 cifra II 3, 2725 cifra II; 2001 118 cifra I 3, 3071 cifra II 1, 3096 agiunta cifra 2, 3308; 2003 2133 agiunta cifra 9; 2004 1633 cifra I 4; 2005 5685 agiunta cifra 19; 2006 1205 agiunta cifra 10; 2007 6087; 2008 1607 agiunta cifra 1, 4989 agiunta 1 cifra 6, 5463 agiunta cifra 3; 2009 6605 agiunta cifra II 3. AS 2010 1881 agiunta 1 cifra I 1]
+[^86]: COCF dals 25 da nov. 1974
+[^87]: Las midadas pon vegnir consultadas en la AS 1974 1857.
