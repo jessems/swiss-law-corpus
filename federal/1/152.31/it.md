@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Ordinanza del 24 maggio 2006 sul principio di trasparenza dell'amministrazione (Ordinanza sulla trasparenza, OTras)"
 short: "OTras"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230101-it-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230901-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul principio di trasparenza dell’amministrazione
 
 (Ordinanza sulla trasparenza, OTras)
 
-del 24 maggio 2006 (Stato 1° gennaio 2023)
+del 24 maggio 2006 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -136,28 +136,28 @@ Nel trattare le domande inoltrate dai professionisti dei media, l’autorità ti
 
 ###### Art. 12 Mediazione (art. 13 LTras)
 
-<sup>1</sup> L’Incaricato federale della protezione dei dati e della trasparenza (Incaricato) esamina se l’autorità ha agito in modo lecito e opportuno nel trattare la domanda.
+<sup>1</sup> L’Incaricato federale della protezione dei dati e della trasparenza (IFPDT) esamina se l’autorità ha agito in modo lecito e opportuno nel trattare la domanda.[^6]
 
-<sup>2</sup> L’Incaricato ascolta i partecipanti alla procedura di mediazione e tenta di giungere a un compromesso. Se necessario, sottopone delle proposte. La procedura può essere scritta o orale.
+<sup>2</sup> Ascolta i partecipanti alla procedura di mediazione e tenta di giungere a un compromesso. Se necessario, sottopone delle proposte. [^7]La procedura può essere scritta o orale.
 
-<sup>3</sup> L’Incaricato constata il risultato della procedura di mediazione e lo comunica per scritto ai partecipanti.
+<sup>3</sup> L’IFPDT constata il risultato della procedura di mediazione e lo comunica per scritto ai partecipanti.[^8]
 
-###### Art. 12a[^6] Domande di mediazione che richiedono un trattamento particolarmente dispendioso (art. 10 cpv. 4 lett. c, 13 e 14 LTras)
+###### Art. 12a[^9] Domande di mediazione che richiedono un trattamento particolarmente dispendioso (art. 10 cpv. 4 lett. c, 13 e 14 LTras)
 
 <sup>1</sup>
 
-Una domanda di mediazione richiede un trattamento particolarmente dispendioso da parte dellʼIncaricato in particolare se:
+Una domanda di mediazione richiede un trattamento particolarmente dispendioso da parte dellʼIFPDT in particolare se:[^10]
 
 - a. riguarda documenti particolarmente numerosi o complessi;
 - b. solleva questioni giuridiche, tecniche o politiche particolarmente ardue.
 
-<sup>2</sup> Se una domanda di mediazione richiede un trattamento particolarmente dispendioso da parte dellʼIncaricato, questi può concedere una proroga ragionevole per portare a termine la mediazione o per emanare la raccomandazione.
+<sup>2</sup> Se una domanda di mediazione richiede un trattamento particolarmente dispendioso da parte dellʼIFPDT, questi può concedere una proroga ragionevole per portare a termine la mediazione o per emanare la raccomandazione.[^11]
 
-###### Art. 12b[^7] Obbligo di collaborare alla procedura di mediazione (art. 13 e 20 LTras)
+###### Art. 12b[^12] Obbligo di collaborare alla procedura di mediazione (art. 13 e 20 LTras)
 
 <sup>1</sup>
 
-Non appena è stata presentata una domanda di mediazione, lʼIncaricato ne informa lʼautorità e le impartisce un termine per:
+Non appena è stata presentata una domanda di mediazione, lʼIFPDT ne informa lʼautorità e le impartisce un termine per:[^13]
 
 - a. completare, se necessario, la motivazione della sua presa di posizione;
 - b. trasmettergli i documenti necessari;
@@ -173,27 +173,27 @@ Le parti sono tenute a:
 
 <sup>3</sup> Se il richiedente non partecipa alla mediazione, la domanda è considerata ritirata e la pratica è stralciata dal ruolo.
 
-<sup>4</sup> Se le parti rifiutano di partecipare alla ricerca di un accordo o se ritardano la procedura di mediazione in modo abusivo, lʼIncaricato può constatare lʼinsuccesso della mediazione.
+<sup>4</sup> Se le parti rifiutano di partecipare alla ricerca di un accordo o se ritardano la procedura di mediazione in modo abusivo, lʼIFPDT può constatare lʼinsuccesso della mediazione.[^14]
 
 ###### Art. 13 Raccomandazione (art. 14 LTras)
 
-<sup>1</sup> Nella raccomandazione l’Incaricato menziona in particolare il diritto dei partecipanti alla procedura di mediazione di chiedere all’autorità responsabile l’emanazione di una decisione secondo l’articolo 15 LTras e li informa del termine a loro disposizione.
+<sup>1</sup> Nella raccomandazione l’IFPDT menziona in particolare il diritto dei partecipanti alla procedura di mediazione di chiedere all’autorità responsabile l’emanazione di una decisione secondo l’articolo 15 LTras e li informa del termine a loro disposizione.[^15]
 
 <sup>2</sup> La raccomandazione non deve contenere alcun tipo di informazione che potrebbe ledere uno degli interessi tutelati nell’articolo 7 capoverso 1 LTras.
 
-<sup>3</sup> L’Incaricato pubblica le raccomandazioni e prende gli opportuni provvedimenti per garantire la protezione dei dati personali dei partecipanti alla procedura di mediazione.
+<sup>3</sup> L’IFPDT pubblica le raccomandazioni e prende gli opportuni provvedimenti per garantire la protezione dei dati delle persone fisiche e giuridiche che partecipano alla procedura di mediazione.[^16]
 
-<sup>4</sup> Se la protezione di dati personali non è possibile, l’Incaricato rinuncia a pubblicare la raccomandazione.
+<sup>4</sup> Se la protezione di dati di cui al capoverso 3 non è possibile, l’IFPDT rinuncia a pubblicare la raccomandazione.[^17]
 
-###### Art. 13a[^8] Informazione dellʼIncaricato da parte dellʼautorità (art. 15 e 16 LTras)
+###### Art. 13a[^18] Informazione dell’IFPDT da parte dell’autorità (art. 15 e 16 LTrans)
 
-Le unità amministrative dellʼAmministrazione federale centrale trasmettono inoltre allʼIncaricato una copia della propria decisione ed eventuali decisioni delle autorità di ricorso.
+Le unità amministrative dellʼAmministrazione federale centrale trasmettono allʼIFPDT una copia della propria decisione ed eventuali decisioni delle autorità di ricorso.
 
 # Sezione 5: Emolumenti
 
 ###### Art. 14 Principio
 
-Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 2004[^9], fatte salve le disposizioni speciali della presente ordinanza.
+Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 2004[^19], fatte salve le disposizioni speciali della presente ordinanza.
 
 ###### Art. 15 Condono o riduzione degli emolumenti (art. 17 cpv. 2 e 3 LTras)
 
@@ -203,7 +203,7 @@ Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8
 
 <sup>3</sup> L’autorità può condonare o ridurre gli emolumenti se rifiuta l’accesso o lo accorda solo parzialmente.
 
-<sup>4</sup> L’autorità riduce almeno del 50 per cento l’emolumento riscosso per una domanda di accesso presentata da professionisti dei media. Può rinunciare alla riduzione se la domanda richiede un trattamento particolarmente dispendioso.[^10]
+<sup>4</sup> L’autorità riduce almeno del 50 per cento l’emolumento riscosso per una domanda di accesso presentata da professionisti dei media. Può rinunciare alla riduzione se la domanda richiede un trattamento particolarmente dispendioso.[^20]
 
 ###### Art. 16 Tariffa degli emolumenti e informazione sui costi previsti (art. 17 cpv. 3 LTras)
 
@@ -215,7 +215,7 @@ Si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8
 
 ###### Art. 17 Gestione dei documenti ufficiali (art. 21 lett. a LTras)
 
-La gestione dei documenti ufficiali, e in particolare la loro registrazione, è retta dall’articolo 22 dell’ordinanza del 25 novembre 1998[^11] sull’organizzazione del Governo e dell’Amministrazione e dalle disposizioni emanate dal Dipartimento competente in applicazione della legislazione sull’archiviazione.
+La gestione dei documenti ufficiali, e in particolare la loro registrazione, è retta dall’articolo 22 dell’ordinanza del 25 novembre 1998[^21] sull’organizzazione del Governo e dell’Amministrazione e dalle disposizioni emanate dal Dipartimento competente in applicazione della legislazione sull’archiviazione.
 
 ###### Art. 18 Informazione sui documenti ufficiali (art. 21 lett. b LTras)
 
@@ -245,7 +245,7 @@ La Cancelleria federale e i Dipartimenti designano almeno un consulente per la t
 
 ###### Art. 21
 
-Ogni autorità comunica annualmente all’Incaricato:
+Ogni autorità comunica annualmente all’IFPDT:[^22]
 
 - a. il numero di domande di accesso inoltrate durante l’anno;
 - b. il numero di domande accettate, respinte o parzialmente respinte;
@@ -257,7 +257,7 @@ Ogni autorità comunica annualmente all’Incaricato:
 
 La modifica del diritto vigente è disciplinata nell’allegato 2.
 
-###### Art. 22a[^12] Disposizione transitoria della modifica del 20 aprile 2011
+###### Art. 22a[^23] Disposizione transitoria della modifica del 20 aprile 2011
 
 Alle domande di mediazione presentate prima dellʼentrata in vigore della presente modifica si applica il diritto anteriore.
 
@@ -303,18 +303,29 @@ Allegato 2
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^13]
+...[^24]
 
 [^1]: RS 152.3
 [^2]: Introdotta dall’all. n. 1 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
 [^3]: RS 955.0
 [^4]: RS 941.31
 [^5]: RS 172.010
-[^6]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
-[^7]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
-[^8]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
-[^9]: RS 172.041.1
-[^10]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° set. 2014 (RU 2014 2169).
-[^11]: RS 172.010.1
+[^6]: Nuovo testo giusta l’all. 2 n. II 13 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^7]: Nuovo testo del primo e secondo per. giusta l’all. 2 n. II 13 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^8]: Nuovo testo giusta l’all. 2 n. II 13 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^9]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
+[^10]: Nuovo testo giusta l’all. 2 n. II 13 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^11]: Nuovo testo giusta l’all. 2 n. II 13 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^12]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
-[^13]: Le mod. possono essere consultate alla RU 2006 2331.
+[^13]: Nuovo testo giusta l’all. 2 n. II 13 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^14]: Nuovo testo giusta l’all. 2 n. II 13 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^15]: Nuovo testo giusta l’all. 2 n. II 13 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^16]: Nuovo testo giusta l’all. 2 n. II 13 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^17]: Nuovo testo giusta l’all. 2 n. II 13 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^18]: Introdotto dal n. I dell’O del 20 apr. 2011 (RU 2011 1741). Nuovo testo giusta l’all. 2 n. II 13 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^19]: RS 172.041.1
+[^20]: Introdotto dal n. I dell’O del 25 giu. 2014, in vigore dal 1° set. 2014 (RU 2014 2169).
+[^21]: RS 172.010.1
+[^22]: Nuovo testo giusta l’all. 2 n. II 13 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^23]: Introdotto dal n. I dell’O del 20 apr. 2011, in vigore dal 1° lug. 2011 (RU 2011 1741).
+[^24]: Le mod. possono essere consultate alla RU 2006 2331.
