@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Ordonnance du 15 octobre 2008 sur le système informatisé de gestion et d'indexation de dossiers et de personnes de l'Office fédéral de la police (Ordonnance IPAS)"
 lang: "fr"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230123-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-700-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système informatisé de gestion et d’indexation de dossi
 
 (Ordonnance IPAS)
 
-du 15 octobre 2008 (État le 23 janvier 2023)
+du 15 octobre 2008 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -96,7 +96,7 @@ Le système IPAS contient les données et documents suivants:
 
 ###### Art. 5 Système de gestion des affaires et des dossiers de fedpol
 
-<sup>1</sup> Le système de gestion des affaires et des dossiers de fedpol permet de faciliter la gestion des documents et des dossiers qui se rapportent à des affaires impliquant des personnes physiques, des personnes morales ou des objets, à l’exception des documents et des entrées relatifs aux affaires traitées par la PJF dans le système informatisé JANUS.
+<sup>1</sup> Le système de gestion des affaires et des dossiers de fedpol permet de faciliter la gestion des documents et des dossiers qui se rapportent à des affaires impliquant des personnes physiques, des personnes morales ou des objets, à l’exception des documents et des entrées relatifs aux affaires traitées dans le Système national d’enquête.[^2]
 
 <sup>2</sup> Il peut comporter toutes les communications, notamment les appels téléphoniques, les courriers électroniques et les lettres adressés à fedpol ou émanant de lui. Il contient en particulier les communications échangées dans le cadre de la coopération avec l’Office européen de police (Europol).
 
@@ -122,19 +122,19 @@ Il donne accès:
 
 <sup>1</sup>
 
-Fedpol peut, dans le cadre de l’entraide administrative, communiquer sur demande des informations enregistrées dans IPAS aux autorités suivantes, pour autant que cela soit nécessaire à l’accomplissement de leurs tâches légales:[^2]
+Fedpol peut, dans le cadre de l’entraide administrative, communiquer sur demande des informations enregistrées dans IPAS aux autorités suivantes, pour autant que cela soit nécessaire à l’accomplissement de leurs tâches légales:[^3]
 
 - a. les autorités de police ou de poursuite pénale fédérales, cantonales et étrangères;
 - b. les bureaux centraux nationaux Interpol et le Secrétariat général d’Interpol;
-- c.[^3] les services du Secrétariat d’État aux migrations compétents pour l’identification des requérants d’asile et des personnes à protéger, et pour l’accomplissement des tâches prévues par la loi fédérale du 16 décembre 2005 sur le séjour et l’établissement des étrangers[^4] et la loi du 20 juin 2014 sur la nationalité suisse[^5];
+- c.[^4] les services du Secrétariat d’État aux migrations compétents pour l’identification des requérants d’asile et des personnes à protéger, et pour l’accomplissement des tâches prévues par la loi fédérale du 16 décembre 2005 sur le séjour et l’établissement des étrangers[^5] et la loi du 20 juin 2014 sur la nationalité suisse[^6];
 - d. Europol;
-- e. les services compétents de l’Office fédéral de la douane et de la sécurité des frontières[^6];
+- e. les services compétents de l’Office fédéral de la douane et de la sécurité des frontières[^7];
 - f. les représentations de la Suisse à l’étranger compétentes pour la délivrance de visas;
-- g.[^7] le Service de renseignement de la Confédération dans le cadre de ses activités selon la LMSI;
-- h.[^8] le Service du casier judiciaire de l’Office fédéral de la justice pour l’identification de personnes enregistrées dans le casier judiciaire informatique VOSTRA lorsque l’on soupçonne une erreur dans la mise en relation entre des données et des personnes;
-- i.[^9] les services centraux des cantons pour la clarification des conditions légales requises pour l’effacement de profils d’ADN selon les art. 16 à 19 de la loi du 20 juin 2003 sur les profils d’ADN[^10] et pour l’effacement des données signalétiques biométriques selon les art. 17 à 21 de l’ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques[^11].
+- g.[^8] le Service de renseignement de la Confédération dans le cadre de ses activités selon la LMSI;
+- h.[^9] le Service du casier judiciaire de l’Office fédéral de la justice pour l’identification de personnes enregistrées dans le casier judiciaire informatique VOSTRA lorsque l’on soupçonne une erreur dans la mise en relation entre des données et des personnes;
+- i.[^10] les services centraux des cantons pour la clarification des conditions légales requises pour l’effacement de profils d’ADN selon les art. 16 à 19 de la loi du 20 juin 2003 sur les profils d’ADN[^11] et pour l’effacement des données signalétiques biométriques selon les art. 17 à 21 de l’ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques[^12].
 
-<sup>2</sup> Sont réservées les dispositions légales régissant le traitement des données signalétiques, les données Interpol, Europol, N-SIS et les données relatives à la recherche de personnes disparues et de documents d’identité perdus.[^12]
+<sup>2</sup> Sont réservées les dispositions légales régissant le traitement des données signalétiques, les données Interpol, Europol, N-SIS et les données relatives à la recherche de personnes disparues et de documents d’identité perdus.[^13]
 
 ###### Art. 8 Modalités de la communication
 
@@ -150,9 +150,9 @@ Fedpol peut, dans le cadre de l’entraide administrative, communiquer sur deman
 
 ###### Art. 9 Durée de conservation des données
 
-<sup>1</sup> Les données enregistrées dans IPAS en relation avec des données dactyloscopiques mémorisées dans le système automatique d’identification des empreintes digitales (ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques[^13]) ou en relation avec des profils d’ADN mémorisés dans le système d’information fondé sur les profils d’ADN (ordonnance du 3 décembre 2004 sur les profils d’ADN[^14]) sont effacées en même temps que les données correspondantes stockées dans ces systèmes d’information.[^15]
+<sup>1</sup> Les données enregistrées dans IPAS en relation avec des données dactyloscopiques mémorisées dans le système automatique d’identification des empreintes digitales (ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques[^14]) ou en relation avec des profils d’ADN mémorisés dans le système d’information fondé sur les profils d’ADN (ordonnance du 3 décembre 2004 sur les profils d’ADN[^15]) sont effacées en même temps que les données correspondantes stockées dans ces systèmes d’information.[^16]
 
-<sup>1bis</sup> Sont exclues de l’effacement selon l’al. 1 les affaires «hit» conformément à l’annexe 1. Elles restent enregistrées aussi longtemps qu’une affaire portant un numéro de contrôle du processus de catégorie AFIS ou ADN subsiste dans IPAS. Après l’effacement des dernières données des catégories AFIS ou ADN encore enregistrées, l’affaire «hit» reste enregistrée encore pendant cinq ans au plus dans IPAS.[^16]
+<sup>1bis</sup> Sont exclues de l’effacement selon l’al. 1 les affaires «hit» conformément à l’annexe 1. Elles restent enregistrées aussi longtemps qu’une affaire portant un numéro de contrôle du processus de catégorie AFIS ou ADN subsiste dans IPAS. Après l’effacement des dernières données des catégories AFIS ou ADN encore enregistrées, l’affaire «hit» reste enregistrée encore pendant cinq ans au plus dans IPAS.[^17]
 
 <sup>2</sup> Lors de l’effacement de profils d’ADN, les autres données relatives à la personne concernée, conservées dans IPAS, sont effacées si aucun autre matériel signalétique ne se rapporte à la même personne. Lorsque les autres données conservées dans IPAS ne peuvent pas être effacées, la note portant sur l’existence d’un profil d’ADN doit être effacée en même temps que le profil d’ADN.
 
@@ -162,42 +162,42 @@ Fedpol peut, dans le cadre de l’entraide administrative, communiquer sur deman
 
 <sup>5</sup> Les données de la catégorie *Interpol* sont effacées après dix ans.
 
-<sup>6</sup> Les données de la catégorie *Europol* sont effacées conformément à l’art. 9, ch. 8, de l’Accord du 24 septembre 2004 entre la Suisse et l’Office européen de la police[^17].
+<sup>6</sup> Les données de la catégorie *Europol* sont effacées conformément à l’art. 9, ch. 8, de l’Accord du 24 septembre 2004 entre la Suisse et l’Office européen de la police[^18].
 
-<sup>7</sup> Les données saisies dans le *N-SIS* qui sont transmises à titre d’informations supplémentaires dans le cadre de la coopération avec d’autres États Schengen sont effacées conformément à l’art. 45 de l’ordonnance N-SIS du 7 mai 2008[^18].
+<sup>7</sup> Les données saisies dans le *N-SIS* qui sont transmises à titre d’informations supplémentaires dans le cadre de la coopération avec d’autres États Schengen sont effacées conformément à l’art. 45 de l’ordonnance N-SIS du 7 mai 2008[^19].
 
 <sup>8</sup> Les données qui figurent dans le système de gestion des affaires et des dossiers et ne présentent aucun lien avec d’autres catégories sont effacées après trois ans.
 
-###### Art. 9a[^19] Journalisation des effacements
+###### Art. 9a[^20] Journalisation des effacements
 
-Les procès-verbaux de journalisation des effacements sont conservés durant un an à compter de l’effacement des données. Ils ne peuvent être consultés que par le conseiller à la protection des données de l’office et ne peuvent être utilisés que pour la surveillance du respect des dispositions relatives à la protection des données.
+Les procès-verbaux de journalisation des effacements sont conservés durant un an à compter de l’effacement des données, séparément du système dans lequel les données personnelles sont traitées. Ils ne peuvent être consultés que par le conseiller à la protection des données de l’office et ne peuvent être utilisés que pour la surveillance du respect des dispositions relatives à la protection des données.
 
-###### Art. 10 Archivage
+###### Art. 10[^21] Archivage
 
-Conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^20], la remise de données du système d’information aux Archives fédérales est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^21].
+Conformément à l’art. 38 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^22], la remise de données du système d’information aux Archives fédérales est régie par la loi fédérale du 26 juin 1998 sur l’archivage[^23].
 
 # Section 4 Protection et sécurité des données
 
 ###### Art. 11 Droits des personnes concernées
 
-Le droit à la consultation, à la rectification et à la suppression des données est régi par les dispositions de la LPD[^22]. L’art. 13 de l’ordonnance Interpol du 1<sup>er</sup> décembre 1986[^23] est réservé s’agissant des données transmises par le canal Interpol. L’art. 7, ch. 5, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^24] est réservé s’agissant des données transmises par Europol. L’art. 49 de l’ordonnance N-SIS du 7 mai 2008[^25] est réservé pour les données en relation avec un signalement dans le N-SIS. L’art. 8 LSIP est réservé pour l’inscription de données relevant de la compétence de la PJF dans le Système de gestion des affaires et des dossiers de fedpol.
+Le droit à la consultation, à la rectification et à la suppression des données est régi par les dispositions de la LPD[^24]. L’art. 13 de l’ordonnance Interpol du 1<sup>er</sup> décembre 1986[^25] est réservé s’agissant des données transmises par le canal Interpol. L’art. 7, ch. 5, de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police[^26] est réservé s’agissant des données transmises par Europol. L’art. 49 de l’ordonnance N-SIS du 7 mai 2008[^27] est réservé pour les données en relation avec un signalement dans le N-SIS. L’art. 8 LSIP est réservé pour l’inscription de données relevant de la compétence de la PJF dans le Système de gestion des affaires et des dossiers de fedpol.
 
-###### Art. 12[^26] Sécurité des données
+###### Art. 12[^28] Sécurité des données
 
 La sécurité des données est garantie par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^27];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^28].
+- a.[^29] l’ordonnance du 31 août 2022 sur la protection des données[^30];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^31].
 
 ###### Art. 13 Journalisation
 
-Tout traitement de données figurant dans IPAS est consigné dans un procès-verbal. Les procès-verbaux de journalisation sont conservés durant un an.
+Tout traitement de données figurant dans IPAS est consigné dans un procès-verbal. Les procès-verbaux de journalisation sont conservés durant un an, séparément du système dans lequel les données personnelles sont traitées.[^32]
 
 # Section 5 Dispositions finales
 
 ###### Art. 14 Abrogation du droit en vigueur
 
-L’ordonnance IPAS du 21 novembre 2001[^29] est abrogée.
+L’ordonnance IPAS du 21 novembre 2001[^33] est abrogée.
 
 ###### Art. 15 Entrée en vigueur
 
@@ -295,8 +295,8 @@ Annexe 1
 - 3. Informations sur les photographies, les empreintes digitales et les profils d’ADN disponibles
 - 4. Remarques (questions et réponses liées à l’affaire)
 - 5. «Hits» (comparaisons effectuées, résultat)
-- 6. Mesures[^30]
-- 7. Remarques (texte libre de 600 caractères avec antécédents et état de fait relatifs à la personne ou à l’objet)[^31]
+- 6. Mesures[^34]
+- 7. Remarques (texte libre de 600 caractères avec antécédents et état de fait relatifs à la personne ou à l’objet)[^35]
 - 8. Remarques particulières
 
 ## Système de gestion des affaires et des dossiers de fedpol
@@ -404,7 +404,7 @@ Légende
 |---|---|
 | INTERPOL | Catégorie «Interpol» |
 | EUROPOL | Catégorie «Europol» |
-| NSIS | Catégorie «N-SIS » |
+| NSIS | Catégorie «N-SIS» |
 | RECHERCHE DISPARUS | Catégorie «Recherche de personnes disparues» |
 | DOC. D’IDENTITE | Catégorie «Documents d’identité» |
 | D-B | Données de base |
@@ -414,33 +414,37 @@ Légende
 | GAD | Système de gestion des affaires et des dossiers de fedpol |
 
 [^1]: RS 361
-[^2]: Nouvelle teneur selon l’annexe 4 ch. II 16 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937.
-[^3]: Nouvelle teneur selon l’annexe ch. II 5 de l’O du 17 juin 2016 sur la nationalité, en vigueur depuis le 1er janv. 2018 (RO 2016 2577).
-[^4]: RS 142.20
-[^5]: RS 141.0
-[^6]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^7]: Introduite par l’annexe 4 ch. II 16 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-[^8]: Introduite par l’annexe ch. 2 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques (RO 2014 163). Nouvelle teneur selon l’annexe 10 ch. II 14 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
-[^9]: Introduite par l’annexe ch. 2 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
-[^10]: RS 363
-[^11]: RS 361.3
-[^12]: Introduit par l’annexe 4 ch. II 16 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-[^13]: RS 361.3
-[^14]: RS 363.1
-[^15]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
-[^16]: Introduit par l’annexe ch. 2 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
-[^17]: RS 0.362.2
-[^18]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
-[^19]: Introduit par l’annexe ch. 2 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
-[^20]: RS 235.1
-[^21]: RS 152.1
+[^2]: Nouvelle teneur selon l’annexe 3 ch. 2 de l’O du 16 août 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 464).
+[^3]: Nouvelle teneur selon l’annexe 4 ch. II 16 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+[^4]: Nouvelle teneur selon l’annexe ch. II 5 de l’O du 17 juin 2016 sur la nationalité, en vigueur depuis le 1er janv. 2018 (RO 2016 2577).
+[^5]: RS 142.20
+[^6]: RS 141.0
+[^7]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^8]: Introduite par l’annexe 4 ch. II 16 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+[^9]: Introduite par l’annexe ch. 2 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques (RO 2014 163). Nouvelle teneur selon l’annexe 10 ch. II 14 de l’O du 19 oct. 2022 sur le casier judiciaire, en vigueur depuis le 23 janv. 2023 (RO 2022 698).
+[^10]: Introduite par l’annexe ch. 2 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
+[^11]: RS 363
+[^12]: RS 361.3
+[^13]: Introduit par l’annexe 4 ch. II 16 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+[^14]: RS 361.3
+[^15]: RS 363.1
+[^16]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
+[^17]: Introduit par l’annexe ch. 2 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques, en vigueur depuis le 1er sept. 2014 (RO 2014 163).
+[^18]: RS 0.362.2
+[^19]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
+[^20]: Introduit par l’annexe ch. 2 de l’O du 6 déc. 2013 sur le traitement des données signalétiques biométriques (RO 2014 163). Nouvelle teneur selon l’annexe 2 ch. II 43 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^21]: Nouvelle teneur selon l’annexe 2 ch. II 43 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^22]: RS 235.1
-[^23]: [RO 1986 2318, 1987 279, 1992 1618, 1993 1962, 1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943, 2012 6731. RO 2013 2201 art. 18]
-[^24]: RS 0.362.2
-[^25]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
-[^26]: Nouvelle teneur selon l’annexe ch. 19 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^27]: RS 235.11
-[^28]: RS 120.73
-[^29]: [RO 2002 111, 2004 4813 annexe ch. 10, 2006 945]
-[^30]: Les champs de données mentionnés selon numéros 1 à 6 ne sont utilisés que pour la catégorie «AFIS-ADN».
-[^31]: Le champ de données selon numéro 7 n’est utilisé que pour les catégories Interpol, Recherche de personnes disparues et Documents d’identité.
+[^23]: RS 152.1
+[^24]: RS 235.1
+[^25]: [RO 1986 2318, 1987 279, 1992 1618, 1993 1962, 1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943, 2012 6731. RO 2013 2201 art. 18]
+[^26]: RS 0.362.2
+[^27]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
+[^28]: Nouvelle teneur selon l’annexe ch. 19 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^29]: Nouvelle teneur selon l’annexe 2 ch. II 43 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^30]: RS 235.11
+[^31]: RS 120.73
+[^32]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 43 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^33]: [RO 2002 111, 2004 4813 annexe ch. 10, 2006 945]
+[^34]: Les champs de données mentionnés selon numéros 1 à 6 ne sont utilisés que pour la catégorie «AFIS-ADN».
+[^35]: Le champ de données selon numéro 7 n’est utilisé que pour les catégories Interpol, Recherche de personnes disparues et Documents d’identité.
