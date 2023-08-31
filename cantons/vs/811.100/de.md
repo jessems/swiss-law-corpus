@@ -3,1305 +3,331 @@ jurisdiction: "VS"
 number: "811.100"
 title: "Verordnung über die Ausübung der Gesundheitsberufe"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193050/de"
+version: "2023-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/3235/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
-format: "pdf"
+format: "lexwork"
 ---
 
 811.100
 
-Verordnung
-über die Ausübung der Gesundheitsberufe *
-vom 18.03.2009 (Stand 01.01.2021)
+Verordnung<br>über die Ausübung der Gesundheitsberufe
+
+(VAG)
+
+vom 20.09.2023 (Stand 01.09.2023)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Bestimmungen des Bundesgesetzes über die universitären
-Medizinalberufe vom 23. Juni 2006 (MedBG);
+
+eingesehen die Bestimmungen des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006 (MedBG);
+
 eingesehen die Bestimmungen des Bundesgesetzes über die Psychologieberufe vom 18. März 2011 (PsyG);
-eingesehen die Bestimmungen des Bundesgesetzes über die Gesundheitsberufe (GesBG) vom 30. September 2016;
-eingesehen die Bestimmungen des Gesundheitsgesetzes vom 12. März
-2020 (GG);
+
+eingesehen die Bestimmungen des Bundesgesetzes über die Gesundheitsberufe vom 30. September 2016 (GesBG);
+
+eingesehen die Bestimmungen des Gesundheitsgesetzes vom 12. März 2020 (GG);
+
 auf Antrag des für die Gesundheit zuständigen Departements,
-*
-verordnet: 1)
 
-1 Allgemeine Grundsätze
-Art. 1
-1
+verordnet: [^1]
 
-Liste der Gesundheitsberufe
+# 1 Allgemeine Grundsätze
 
-Die der Bewilligungspflicht unterliegenden Gesundheitsberufe umfassen: *
+###### Art. 1 Gesundheitsberufe, die der Bewilligungspflicht unterliegen
 
-a) * die Medizinalberufe im Sinne des Bundesgesetzes über die Medizinalberufe (MedBG), nämlich: Arzt, Zahnarzt, Chiropraktiker, Apotheker;
-b) * die Psychologieberufe im Sinne des Bundesgesetzes über die
-Psychologieberufe (PsyG), nämlich: Psychologe-Psychotherapeut;
-c) * die Gesundheitsberufe im Sinne des Bundesgesetzes über die Gesundheitsberufe (GesBG), nämlich: Pflegefachmann, Physiotherapeut, Osteopath, Ergotherapeut, Hebamme, Ernährungsberater, Optometrist;
-1)
+<sup>1</sup> Vorbehaltlich der in Artikel 9 und 12 fortfolgende der vorliegenden Verordnung vorgesehenen besonderen Bestimmungen umfassen die der Bewilligungspflicht unterliegenden Gesundheitsberufe:
 
-In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der
-Funktion in gleicher Weise für Mann oder Frau.
-* Änderungstabellen am Schluss des Erlasses
+- a) die Medizinalberufe im Sinne des Bundesgesetzes über die Medizinalberufe (MedBG), nämlich: Arzt, Zahnarzt, Chiropraktiker, Apotheker;
+- b) die psychologischen Psychotherapeuten im Sinne des Bundesgesetzes über die Psychologieberufe (PsyG);
+- c) die Gesundheitsberufe im Sinne des Bundesgesetzes über die Gesundheitsberufe (GesBG), nämlich: Pflegefachperson, einschliesslich Advanced Practice Nurse, Physiotherapeut, Osteopath, Ergotherapeut, Hebamme, Ernährungsberater, Optometrist;
+- d) die folgenden Gesundheitsberufe im Sinne des kantonalen Gesundheitsgesetzes (GG): Ambulanzpersonal, Drogist, Dentalhygieniker, Logopäde-Orthophonist, Naturheilpraktiker, Optiker, Fusspfleger-Podologe.
 
-1
+<sup>2</sup> Das für Gesundheit zuständige Departement (nachfolgend: das Departement) kann Richtlinien erlassen, in denen die Modalitäten für die Bewilligungserteilung genauer festgeschrieben sind.
 
-811.100
-d) * die übrigen Gesundheitsberufe im Sinne des Gesundheitsgesetzes
-(GG), nämlich: Ambulanzpersonal, Drogist, Dentalhygieniker, Logopäde-Orthophonist, Naturheilpraktiker, Optiker, Fusspfleger-Podologe.
+<sup>3</sup> Die besonderen Bestimmungen, die für die Modalitäten der Bewilligung zur Ausübung eines Gesundheitsberufs im Spital Riviera-Chablais gelten, sind vorbehalten.
 
-2 Ausübung der Gesundheitsberufe
-2.1 Medizinalberufe
-Art. 2
-1
+# 2 Ausübung der Gesundheitsberufe
 
-Bewilligungspflicht
+## 2.1 Medizinalberufe
 
-Über eine Bewilligung verfügen muss:
+###### Art. 2 Bewilligungspflicht
 
-a)
-b)
+<sup>1</sup> Über eine Bewilligung verfügen müssen:
 
-c)
+- a) alle Personen, die einen Medizinalberuf im Sinne des MedBG in eigener fachlicher Verantwortung ausüben wollen;
+- b) alle Personen, die während ihrer Weiterbildung einen Medizinalberuf ausüben.
 
-jede Person, die einen Medizinalberuf im Sinne des MedBG selbständig ausüben will;
-jede Person, die einen Medizinalberuf im Sinne des MedBG unselbständig ausüben will, das heisst die einen Lohn empfängt und sich in
-einem Abhängigkeitsverhältnis zu einem Arbeitgeber befindet;
-jede Person, die einen Medizinalberuf im Sinne des MedBG unselbständig ausüben will, deren Weiterbildung jedoch noch nicht abgeschlossen ist (nachstehend: Assistent).
+###### Art. 3 Bedingungen für die Erteilung einer Bewilligung
 
-Art. 3
+<sup>1</sup> Die Bewilligung zur Ausübung eines Medizinalberufs wird zu den Bedingungen ausgestellt, wie sie im MedBG festgelegt sind.
 
-Assistent
+<sup>2</sup> Der Weiterbildungstitel ist nicht erforderlich für die Ärzte, Chiropraktiker und Apotheker, die im Rahmen ihrer Weiterbildung eine Bewilligung besitzen.
 
-Eine Person, die einen Medizinalberuf ausübt und gleichzeitig eine Weiterbildung verfolgt, muss über eine Bewilligung als Assistent verfügen. Die Bewilligung ist zeitlich beschränkt und berücksichtigt die Dauer der Ausbildung, die für die gewählte Spezialisierung erforderlich ist.
-1
+###### Art. 4 Berufsausübung im Rahmen einer Weiterbildung
 
-Ausnahmsweise kann das Departement, dem das Gesundheitswesen zugewiesen ist (nachstehend: das Departement), aus Gründen der öffentlichen Gesundheit, insbesondere bei Mangel in einer Region oder in einem
-Fachgebiet, für eine bestimmte Zeitspanne die Anstellung von diplomierten
-Ärzten, die sich nicht in Weiterbildung befinden, als Assistenten erlauben.
-Das Departement vergewissert sich der Qualifikationen des Assistenten
-und kann nötigenfalls die Aufsichtskommission der Gesundheitsberufe
-(nachstehend: die Aufsichtskommission) zu Rate ziehen.
-2
+<sup>1</sup> Die einer Person in Weiterbildung erteilte Bewilligung ist zeitlich beschränkt und berücksichtigt die Dauer der Ausbildung, die für die gewählte Spezialisierung erforderlich ist.
 
-Grundsätzlich ist in derselben Praxis nur eine Vollzeitstelle eines Assistenten zugelassen; das Departement kann nach Stellungnahme der Aufsichtskommission Ausnahmen gewähren, wenn es die Umstände rechtfertigen.
-3
+<sup>2</sup> Wenn die Weiterbildung ausserhalb einer Institution stattfindet, ist nur eine Vollzeitstelle für die Weiterbildung pro Vollzeitstelle einer Fachperson mit Berufsausübungsbewilligung zugelassen; das Departement kann Ausnahmen gewähren, wenn es die Umstände rechtfertigen.
 
-2
+###### Art. 5 Ärzte ohne anerkannten Weiterbildungstitel
 
-811.100
-Art. 4
+<sup>1</sup> Ausnahmsweise und im Interesse der öffentlichen Gesundheit, insbesondere bei Mangel in einer Region oder in einem Fachgebiet, können diplomierte Ärzte, die sich nicht in Weiterbildung befinden, für einen begrenzten Zeitraum eine Berufsausübungsbewilligung erhalten.
 
-Bedingungen für das Ausstellen einer Bewilligung
+<sup>2</sup> Die Dienststelle für Gesundheitswesen (nachfolgend: die Dienststelle) stellt sicher, dass die Gesundheitsfachperson über die entsprechenden Qualifikationen verfügt.
 
-Die Bewilligung zur Ausübung eines Medizinalberufs wird vom Departement zu den Bedingungen ausgestellt, wie sie im MedBG festgelegt sind.
-1
+###### Art. 6 Zuständige Behörden
 
-Der Weiterbildungstitel ist nicht erforderlich für die Ärzte und Chiropraktiker, die im Rahmen ihrer Weiterbildung eine Bewilligung als Assistenten
-besitzen.
-2
+<sup>1</sup> Die Bewilligung für die Ausübung eines Medizinalberufs in eigener fachlicher Verantwortung wird vom Departement erteilt.
 
-2.2 Übrige Gesundheitsberufe
-Art. 5
+<sup>2</sup> Die Bewilligung für die Ausübung eines Medizinalberufs im Rahmen einer Weiterbildung in einem Listenspital wird von der Institution erteilt, in der die Gesundheitsfachperson angestellt ist. Ausschliesslich von der Dienststelle erteilte Bewilligungen im Rahmen einer Weiterbildung, die von einem Arzt betreut wird, der über kein anerkanntes eidgenössisches Diplom verfügt, bleiben vorbehalten.
 
-Bewilligungsregelung für die selbständige Berufsausübung
+<sup>3</sup> Die Bewilligung für die Ausübung eines Medizinalberufs im Rahmen einer Weiterbildung ausserhalb eines Listenspitals wird von der Dienststelle erteilt.
 
-Jede Person, die im Sinne des GG einen übrigen Gesundheitsberuf selbständig, das heisst unter ihrer eigenen Verantwortung, ausüben will, muss
-über eine Bewilligung verfügen.
-1
+<sup>4</sup> Die Bewilligung für die Ausübung eines Medizinalberufs im Rahmen der Weiterbildung einer Gesundheitsfachperson, die über ein in der Schweiz nicht anerkanntes Diplom verfügt, (MEBEKO) wird von der Dienststelle erteilt.
 
-Art. 6
+<sup>5</sup> Die Berufsausübungsbewilligung für Ärzte im Sinne von Artikel 5 der vorliegenden Verordnung wird vom Departement erteilt.
 
-Bedingungen für das Ausstellen einer Bewilligung
+## 2.2 Übrige Gesundheitsberufe
 
-Die Bewilligung zur selbständigen Ausübung eines übrigen Gesundheitsberufes wird vom Departement zu den Bedingungen von Artikel 67 GG erteilt.
-1
+###### Art. 7 Bewilligungspflicht
 
-Nach dem Beizug der betroffenen Berufsvereinigungen und der Aufsichtskommission kann das Departement für jeden Beruf mittels Weisungen die
-spezifischen Anforderungen an die Grundausbildung, die praktische Erfahrung, die Weiterbildung und die Fortbildung näher festlegen.
-2
+<sup>1</sup> Alle Personen, die einen der übrigen Gesundheitsberuf in eigener fachlicher Verantwortung ausüben wollen, müssen grundsätzlich über eine formelle Bewilligung verfügen.
 
-Art. 7
+###### Art. 8 Bedingungen für die Erteilung einer Bewilligung
 
-Unselbständige Ausübung
+<sup>1</sup> Die Bewilligung zur Ausübung eines der übrigen Gesundheitsberufes wird zu den Bedingungen von Artikel 53 GG erteilt.
 
-Die unselbständige Ausübung eines der übrigen Gesundheitsberufe, das
-heisst unter der Verantwortung und direkten Aufsicht einer Gesundheitsfachperson mit einer Bewilligung oder im Rahmen einer öffentlichen oder
-privaten Krankenanstalt oder -institution, unterliegt keiner Bewilligung.
-1
+<sup>2</sup> Das Departement kann für jeden Beruf mittels Richtlinien die spezifischen Anforderungen an die Grundausbildung, die praktische Erfahrung, die Weiterbildung und die Fortbildung näher festlegen.
 
-Der Arbeitgeber muss sich vergewissern, dass die Gesundheitsfachperson oder -personen, für die er verantwortlich ist, die Bedingungen von Artikel 6 der vorliegenden Verordnung erfüllen. Artikel 11 Absatz 3 bleibt vorbehalten.
-2
+###### Art. 9 Berufsausübung in eigener fachlicher Verantwortung in einem Listenspital
 
-3
+<sup>1</sup> Das Spital muss sich vergewissern, dass die Gesundheitsfachperson oder -personen, die bei ihm angestellt sind, die Bedingungen unter Artikel 8 der vorliegenden Verordnung erfüllen.
 
-811.100
-2.3 Modalitäten der Berufsausübungsbewilligung
-Art. 8
+###### Art. 10 Von der formellen Bewilligungspflicht befreite Berufe
 
-Bewilligungsgesuch
+<sup>1</sup> Die Berufe Ambulanzpersonal (mit Ausnahme von verantwortlichen Sanitätern eines Unternehmens), Drogist (mit Ausnahme von verantwortlichen Drogisten einer Drogerie), Dentalhygieniker, Optiker (mit Ausnahme von verantwortlichen Optikern eines Optikergeschäfts) sind von der formellen Bewilligungspflicht befreit.
 
-Die Bewilligungsgesuche werden schriftlich oder auf elektronischem Weg
-an das Departement gerichtet, unter Beilegung der nützlichen Dokumente.
-Das Departement kann verlangen, dass aktualisierte Dokumente vorgelegt
-werden, wenn sie Umstände betreffen, die sich im Laufe der Zeit ändern
-können (Strafregister usw.).
-1
+###### Art. 11 Zuständige Behörde
 
-Bestehen Zweifel daran, ob die Bedingungen für die Erteilung gegeben
-sind, kann das Departement vom Gesuchsteller alle weiteren Auskünfte
-oder nützlichen Belegstücke verlangen. Zu diesem Zweck kann sich das
-Departement insbesondere bei anderen kantonalen Gesundheitsbehörden
-erkundigen oder verlangen, dass sich der Gesuchsteller einer ärztlichen
-Begutachtung unterzieht.
-2
+<sup>1</sup> Die formelle Bewilligung zur Ausübung eines Gesundheitsberufs, der kein Medizinalberuf ist, wird von der Dienststelle erteilt.
 
-Falls das Departement feststellt, dass die Bedingungen für die Erteilung
-erfüllt sind, stellt es die Bewilligung gegen eine Gebühr aus.
-3
+## 2.3 Besondere Bedingungen für bestimmte Berufe
 
-4
+###### Art. 12 Berufsausübung im Rahmen einer Weiterbildung als psychologische Psychotherapeut
 
-Die Berufsausübungsbewilligung ist streng persönlich.
+<sup>1</sup> Die psychologischen Psychotherapeuten in Weiterbildung müssen über eine Berufsausübungsbewilligung verfügen, um unter der Aufsicht und Verantwortung eines anerkannten zugelassenen psychologischen Psychotherapeuten oder Psychiater praktizieren zu können.
 
-Art. 9
+<sup>2</sup> Die psychologischen Psychotherapeuten in Weiterbildung in einem Listenspital werden von diesem Spital zugelassen.
 
-Verweigerung, Entzug oder Einschränkung der Bewilligung
+###### Art. 13 Ambulanzpersonal
 
-Die Bewilligung wird verweigert, wenn die Bedingungen für die Erteilung
-nicht erfüllt sind.
-1
+<sup>1</sup> Das Ambulanzpersonal, das unter der Verantwortung eines verantwortlichen Sanitäters in einem Rettungsunternehmen arbeitet, dessen Betrieb gemäss Gesetz über das Rettungswesen bewilligt ist, ist von der Bewilligungspflicht befreit.
 
-Sie kann eingeschränkt oder entzogen werden, wenn die zum Zeitpunkt
-der Erteilung vorhandenen Bedingungen nicht mehr erfüllt sind.
-2
+###### Art. 14 Osteopathen
 
-Ist das Departement der Ansicht, dass die Bedingungen für die Bewilligung nicht oder nicht mehr erfüllt sind, so übermittelt es das Gesuch oder
-das Dossier unter Vorbehalt allfälliger vorsorglicher Massnahmen an die
-Aufsichtskommission der Gesundheitsberufe zur Untersuchung und Stellungnahme, bevor es seinen Entscheid trifft.
-3
+<sup>1</sup> Die Berufsausübungsbewilligung als Osteopath wird den Personen mit einem interkantonalen Diplom, welches von der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK) verliehen wird, erteilt.
 
-Art. 10
+###### Art. 15 Naturheilpraktiker
 
-Meldung
+<sup>1</sup> Die Berufsausübungsbewilligung als Naturheilpraktiker wird Personen erteilt, die das eidgenössische Diplom in Naturheilkunde besitzen.
 
-Die Gesundheitsfachperson, die nach Artikel 63 GG meldepflichtig ist,
-muss dem Departement ihre Meldung vor Beginn der beruflichen Tätigkeit
-auf dem Kantonsgebiet zukommen lassen.
-1
+## 2.4 Erteilung, Einschränkung oder Entzug der Bewilligung
 
-4
+###### Art. 16 Bewilligungsgesuch
 
-811.100
-Soweit möglich, erteilt sie dem Departement Auskunft über die vorgesehenen Beschäftigungstage im Kanton. Das Departement kann am Ende des
-Kalenderjahres die Einzelheiten zu den gearbeiteten Tagen sowie die Dokumente verlangen, die sie für die korrekte Führung ihrer Akten als nützlich
-erachtet.
-2
+<sup>1</sup> Die Bewilligungsgesuche werden schriftlich oder auf elektronischem Weg an die Dienststelle gerichtet, unter Beilegung der nützlichen Dokumente.
 
-Die Meldung ist einzig für ein Kalenderjahr gültig und muss wenn nötig alljährlich erneuert werden.
-3
+<sup>2</sup> Die Dienststelle kann verlangen, dass aktualisierte Dokumente vorgelegt werden, wenn sie Umstände betreffen, die sich im Laufe der Zeit ändern können (Strafregister usw.).
 
-Art. 11
+<sup>3</sup> Wenn Zweifel bestehen, kann die Dienststelle vom Gesuchsteller alle weiteren Auskünfte oder nützlichen Nachweisdokumente verlangen oder Auskünfte bei anderen kantonalen Gesundheitsbehörden einholen. Sie kann verlangen, dass auf Kosten des Gesuchstellers eine medizinische Expertise erstellt wird, um die körperliche oder psychische Eignung zur Berufsausübung zu beurteilen. Die Dienststelle bezeichnet den Experten.
 
-Eintragung im Register
+###### Art. 17 Erteilung der Bewilligung
 
-Das Ausstellen einer Bewilligung zieht die Eintragung der Gesundheitsfachperson in das Register ihres Berufes nach sich.
-1
+<sup>1</sup> Wenn die zuständige Behörde feststellt, dass die Bedingungen für die Erteilung erfüllt sind, stellt es die Bewilligung gegen eine Gebühr aus; die Bestimmungen des Bundesgesetzes über den Binnenmarkt bleiben vorbehalten. Für die von Listenspitälern erteilten Bewilligungen fällt keine Gebühr an.
 
-Die Gesundheitsfachperson ist verpflichtet, das Departement von sich aus
-über jeden Umstand zu informieren, der eine Änderung ihres Registereintrags nach sich zieht. Das Departement kann von den Gesundheitsfachpersonen Dokumente verlangen, die es für die korrekte Führung seiner Akten
-und für die Verwaltung der Gesundheitsberufe als nützlich erachtet. Die erhobenen Daten werden in Übereinstimmung mit den gesetzlichen Vorschriften vertraulich behandelt. *
-2
+<sup>2</sup> Die Berufsausübungsbewilligung ist strikt personenbezogen.
 
-Aus Gründen der öffentlichen Gesundheit, insbesondere im Rahmen der
-Bekämpfung von übertragbaren Krankheiten, müssen Krankenanstalt oder
-–institution sowie selbständige Gesundheitsfachpersonen, die eine oder
-mehrere unselbständige Gesundheitsfachpersonen als Pflegefachpersonen
-beschäftigen, dem Departement hierüber Meldung erstatten. Das Departement führt ein Register dieser Gesundheitsfachpersonen.
-3
+###### Art. 18 Verweigerung oder Einschränkung der Bewilligung
 
-Art. 12
+<sup>1</sup> Die Bewilligung wird verweigert, wenn die Bedingungen für die Erteilung nicht erfüllt sind.
 
-Dauer der Bewilligung
+<sup>2</sup> Sie kann eingeschränkt werden, wenn die Bedingungen nicht vollständig erfüllt sind.
 
-Ab einem Alter von siebzig Jahren muss der Inhaber einer Bewilligung,
-der seine Berufstätigkeit fortsetzen möchte, alle zwei Jahre um die Erneuerung seiner Bewilligung ersuchen, indem er ein Arztzeugnis vorlegt, das bestätigt, dass sein Gesundheitszustand ihm erlaubt, seinen Beruf weiterhin
-unter Gewährung der Sicherheit für die Patienten auszuüben.
-1
+###### Art. 19 Einschränkung oder Entzug der Bewilligung nach der Erteilung
 
-Das Departement kann verlangen, dass auf Kosten des Gesuchstellers
-eine Expertise erstellt wird, um die physische oder psychische Eignung zur
-Berufsausübung zu beurteilen. Das Departement bezeichnet den Experten.
-2
+<sup>1</sup> Die Bewilligung kann eingeschränkt oder entzogen werden, wenn die zum Zeitpunkt der Erteilung gegebenen Bedingungen nicht mehr erfüllt sind.
 
-Die Nichterneuerung der Bewilligung kommt einem Bewilligungsentzug
-gleich.
-3
+<sup>2</sup> Wenn Zweifel bestehen, kann das Departement insbesondere verlangen, dass auf Kosten der Gesundheitsfachperson eine medizinische Expertise erstellt wird, um die körperliche oder psychische Eignung zur Berufsausübung zu beurteilen. Das Departement bezeichnet den Experten.
 
-5
+<sup>3</sup> Das Departement kann im Fall eines Entzugs oder einer Einschränkung vorsorgliche Massnahmen aussprechen; es kann eine Vormeinung der Beratenden Aufsichtskommission der Gesundheitsberufe einholen.
 
-811.100
-Art. 13
-1
+###### Art. 20 Eintrag im Register
 
-Aufgabe der Tätigkeit
+<sup>1</sup> Das Erteilen einer Bewilligung zieht den Eintrag der Gesundheitsfachperson in das Register ihres Berufes nach sich.
 
-Die Aufgabe der Tätigkeit muss dem Departement gemeldet werden.
+<sup>2</sup> Die Gesundheitsfachperson ist verpflichtet, die Dienststelle von sich aus über jeden Umstand zu informieren, der eine Änderung ihres Registereintrags nach sich zieht, insbesondere: Namens- oder Adressänderung oder Änderung der E-Mailadresse; seit der Erteilung der Bewilligung auferlegte berufliche Auflagen und Beschränkungen; vorübergehende oder endgültige Aufgabe der Tätigkeit; schwerwiegendes gesundheitliches Problem usw.
 
-Die Ankündigung bewirkt den Entzug der Bewilligung, ausser die Gesundheitsfachperson gebe dem Departement bekannt, dass sie ihre Tätigkeit
-provisorisch aufgibt. Wird die Tätigkeit nicht nach spätestens fünf Jahren
-wiederaufgenommen, ist der Verlust der Bewilligung endgültig.
-2
+<sup>3</sup> Die Dienststelle kann von den Gesundheitsfachpersonen Dokumente verlangen, die es für die korrekte Führung seiner Akten und für die Verwaltung der Gesundheitsberufe als nützlich erachtet. Die erhobenen Daten werden gemäss den gesetzlichen Vorschriften verarbeitet.
 
-2.4 Berufliche Rechte und Pflichten
-Art. 14
+## 2.5 Dauer der Bewilligung und Aufgabe der Tätigkeit
 
-Medizinalberufe
+###### Art. 21 Dauer der Bewilligung
 
-Jede Person, die selbständig oder unselbständig einen Medizinalberuf
-ausübt, muss die im MedBG vorgesehenen Berufspflichten einhalten.
-1
+<sup>1</sup> Die Bewilligung zur Berufsausübung in eigener Verantwortung gilt bis zum Alter von 70 Jahren unbegrenzt.
 
-Art. 15
+<sup>2</sup> Ab dem Alter von 70 Jahren müssen Inhaber einer Bewilligung, die ihre berufliche Tätigkeit fortsetzen wollen, alle 2 Jahre ein Gesuch um Erneuerung der Bewilligung stellen. Sie müssen sich gemäss Artikel 54 GG einer medizinischen Beurteilung durch einen von der Dienststelle anerkannten Vertrauensarzt unterziehen, durch die bescheinigt wird, dass ihr Gesundheitszustand es ihnen ermöglicht, ihren Beruf weiterhin unter Gewährung der Sicherheit für die Patienten auszuüben.
 
-Übrige Gesundheitsberufe
+<sup>3</sup> Ab dem Alter von 80 Jahren muss die Bewilligung jedes Jahr erneuert werden.
 
-Jede Person, die selbständig oder unselbständig einen der übrigen Gesundheitsberufe ausübt, muss die im GG vorgesehenen Berufspflichten
-einhalten.
-1
+<sup>4</sup> Durch die Nichterneuerung der Bewilligung wird diese nichtig.
 
-Art. 16
+###### Art. 22 Aufgabe der Tätigkeit
 
-Spezifische Weisungen
+<sup>1</sup> Die Aufgabe der Tätigkeit muss der Dienststelle gemeldet werden.
 
-Nach Vernehmlassung bei den betreffenden Berufsvereinigungen und bei
-der Aufsichtskommission kann das Departement Weisungen erlassen, welche die beruflichen Pflichten näher festlegen, die von Gesetzes wegen mit
-der Ausübung jedes Gesundheitsberufes verbunden sind.
-1
+<sup>2</sup> Die Ankündigung bewirkt den Entzug der Bewilligung, es sei denn, die Gesundheitsfachperson kündigt lediglich eine vorübergehende Aufgabe der Tätigkeit an. In diesem Fall wird die Bewilligung jedoch entzogen, wenn die Tätigkeit nicht nach spätestens 12 Monaten wiederaufgenommen wird.
 
-Art. 16a * Ärztliche Weiterbildung
-In Anwendung von Artikel 76 GG muss sich jede Ärztin und jeder Arzt kontinuierlich weiterbilden.
-1
+###### Art. 23 Nichtaufnahme der Tätigkeit
 
-Die fortlaufende Weiterbildung wird grundsätzlich durch die Teilnahme an
-Weiterbildungsprogrammen gewährleistet, die von den Berufsschulen und
-Berufsverbänden angeboten werden. Sie kann weitere Formen annehmen,
-dazu gehört ein Kurs über die Kenntnisse zum Walliser Gesundheitswesen,
-der von der Dienststelle für Gesundheitswesen organisiert wird und zu dessen Besuch Ärztinnen und Ärzte verpflichtet werden können, die über eine
-neue Berufsausübungsbewilligung verfügen. Sonderfälle bleiben vorbehalten.
-2
+<sup>1</sup> Wird die Tätigkeit in den 12 Monaten nach der Erteilung der Bewilligung nicht aufgenommen, muss dies gemeldet werden und die Bewilligung wird dadurch nichtig.
 
-6
+## 2.6 Meldepflicht für ausländische Staatsangehörige und Inhaber von Bewilligungen eines anderen Schweizer Kantons
 
-811.100
-Die Dienststelle für Gesundheitswesen kann auf der Grundlage der Fortbildungsordnung (FBO) des Schweizerischen Instituts für ärztliche Weiterund Fortbildung (SIWF) Kontrollen durchführen. Die Kontrolle ist kostenlos,
-wenn die Ärztin oder der Arzt ein Diplom eines Weiterbildungsprogramms
-des SIWF absolviert. Ansonsten wird sie mit 300 Franken in Rechnung gestellt.
-3
+###### Art. 24 Meldung
 
-Die Dienststelle für Gesundheitswesen kann die Kontrolle der fortlaufenden Weiterbildung ihrer angestellten Ärztinnen und Ärzte an die Gesundheitseinrichtungen delegieren. Gegebenenfalls werden die Modalitäten der
-Delegation in einer Richtlinie der Dienststelle für Gesundheitswesen festgehalten.
-4
+<sup>1</sup> Die Gesundheitsfachperson, die nach Artikel 48 GG meldepflichtig ist, muss der Dienststelle ihre Meldung vor Beginn der beruflichen Tätigkeit auf dem Kantonsgebiet zukommen lassen.
 
-Vorbehalten bleibt die Sondersituation der Ärztinnen und Ärzte, die im
-Spital Riviera-Chablais (HRC) angestellt sind.
-5
+<sup>2</sup> Soweit möglich, erteilen sie der Dienststelle Auskunft über die vorgesehenen Arbeitstage im Kanton.
 
-2.5 Bereitschaftsdienst
-Art. 17
+<sup>3</sup> Die Meldung ist nur für ein Kalenderjahr gültig und muss, wenn nötig, jedes Jahr erneuert werden.
 
-Pflicht der Gesundheitsfachpersonen
+<sup>4</sup> Die Gesundheitsfachpersonen informieren einmal im Jahr bis zum 31. Januar des Folgejahres über die Gesamtzahl der im Kanton geleisteten Arbeitstage.
 
-Jede Gesundheitsfachperson ist verpflichtet, sich am eingerichteten Bereitschaftsdienst in dem Ausmass zu beteiligen, wie es in den Bestimmun gen des Gesundheitsgesetzes und der vorliegenden Verordnung vorgesehen ist. Im Falle der Unterlassung finden die Sanktionen von Artikel 133 GG
-Anwendung.
-1
+# 3 Berufliche Rechte und Pflichten
 
-Art. 18
+## 3.1 Besondere Bestimmungen für bestimmte Berufe
 
-Kantonale Koordinationskommission
+###### Art. 25
 
-Der Staatsrat ernennt zu Beginn jeder Amtsperiode eine Koordinationskommission für den Bereitschaftsdienst (nachstehend: die Koordinationskommission), die insbesondere aus Vertretern der betreffenden Berufsverbände, der Sanitätsnotrufzentrale, des Gesundheitsnetzes Wallis und der
-Dienststelle für Gesundheitswesen besteht.
-1
+<sup>1</sup> Advanced Practice Nurses verfügen über eine Ausbildung auf Master-Niveau, die es ihnen ermöglicht, in ihrem Kompetenzbereich eigenständig folgende medizinische Verantwortlichkeiten zu übernehmen:
 
-Die Koordinationskommission ist beauftragt für das optimale Funktionieren des Bereitschaftsdienstes zu sorgen, der zur Deckung der Bedürfnisse
-der Bevölkerung geschaffen wurde.
-2
+- a) Anordnung und Interpretation bestimmter diagnostischer Tests;
+- b) Durchführung bestimmter medizinischer Handlungen;
+- c) Verschreibung bestimmter Medikamente und Überwachung und Anpassung dieser Medikation.
 
-Zu diesem Zweck erarbeitet die Koordinationskommission die nützlichen
-Instruktionen und Weisungen und richtet diese an die Partner. Sie betreffen
-insbesondere die folgenden Punkte:
-3
+<sup>2</sup> Das Departement kann mittels einer Richtlinie besondere Bestimmungen erlassen.
 
-a)
+###### Art. 26 Optiker, diplomierte Optiker und Optometristen
 
-die Vereinigungen, die verpflichtet sind, zur Deckung der Bedürfnisse
-der Bevölkerung einen Bereitschaftsdienst einzurichten;
+<sup>1</sup> Fachpersonen aus dem Bereich der Optik werden in zwei Gruppen von Praktikern eingeteilt:
 
-7
+- a) Optiker oder Optometristen mit eidgenössischem Diplom einer höheren Fachausbildung, einem Titel einer Fachhochschule (HES) oder mit einem als gleichwertig eingestuften Titel (nachfolgend: diplomierte Optiker und Optometristen);
+- b) Optiker mit eidgenössischem Fähigkeitszeugnis oder mit einem als gleichwertig eingestuften Titel (nachfolgend: Optiker).
 
-811.100
-b)
-c)
+<sup>2</sup> Unter Vorbehalt der Kompetenzen der Augenärzte sind einzig diplomierte Optiker und Optometristen dazu berechtigt, Augenuntersuchungen vorzunehmen, Kontaktlinsen aller Art anzupassen und/oder abzugeben sowie entsprechend der betreffenden Gesetzgebung Sehtests, wie sie für den Fahrausweis verlangt werden, durchzuführen.
 
-d)
-e)
+<sup>3</sup> Einzig diplomierte Optiker, Optometristen und Optiker sind berechtigt, Brillengläser, die für eine Sehkorrektur bestimmt sind und die von einem Augenarzt, einem diplomierten Optiker oder einem Optometristen verschrieben wurden, anzufertigen und abzugeben.
 
-die Befreiung oder die Verpflichtung der Gesundheitsfachpersonen
-zur Beteiligung am Bereitschaftsdienst;
-die Modalitäten der Organisation des Bereitschaftsdienstes, insbesondere des ärztlichen Bereitschaftsdienstes, durch die Berufsvereinigungen auf dem gesamten Kantonsgebiet und im Rahmen der Gesundheitsplanung;
-die Ausbildung und Fortbildung der Gesundheitsfachpersonen, die
-zum Bereitschaftsdienst verpflichtet sind;
-die Evaluation der Qualität und der Sicherheit des eingerichteten Bereitschaftsdienstes.
+<sup>4</sup> Jedes Optikergeschäft muss der Verantwortung eines diplomierten Optikers, eines Optometristen oder eines Optikers unterstellt sein, der über eine Bewilligung des Departements verfügt. Der Name des Verantwortlichen ist leserlich auf der Türe oder im Schaufenster des Geschäfts aufzuführen. Während mindestens 80 Prozent der Öffnungszeiten des Geschäfts muss ein Bereitschaftsdienst durch eine oder mehrere qualifizierte Personen gewährleistet sein. Eine qualifizierte Person ist ein diplomierter Optiker, Optometrist oder Optiker.
 
-Die Koordinationskommission unterbreitet den Gesundheitsbehörden alle
-nützlichen Vorschläge, insbesondere bezüglich der vorzunehmenden
-Kontrollen und der Korrekturmassnahmen, die sie beim Auftreten von Unzulänglichkeiten zu ergreifen hat.
-4
+###### Art. 27 Naturheilpraktiker
 
-Art. 19
+<sup>1</sup> Ein Naturheilpraktiker kann nur Leistungen erbringen, für die sie oder er entsprechend ausgebildet ist und über die nötige Erfahrung verfügt.
 
-Subventionen
+<sup>2</sup> Naturheilpraktiker sind befugt, individuelle Diagnosen vorzunehmen, die sicherstellen, dass mit alternativmedizinischen Therapiemitteln wirksam gearbeitet werden kann.
 
-Der Staatsrat kann subsidiär im Rahmen seiner Finanzkompetenzen und
-des Budgets vorübergehend oder andauernd die berücksichtigten Ausgaben der Bereitschaftsdienste decken, die gemäss den Bestimmungen des
-Gesundheitsgesetzes und der vorliegenden Verordnung geschaffen wurden, um den Bedürfnissen der Bevölkerung nachzukommen.
-1
+<sup>3</sup> Naturheilpraktikern ist es untersagt, offizielle Bescheinigungen und Gutachten auszustellen, die in die Zuständigkeit von Ärztinnen und Ärzten fallen, einschliesslich Bescheinigungen über Arbeitsunfähigkeit.
 
-Um Subventionen zu erhalten, muss jedes Bereitschaftsdienstprojekt, sei
-es in Form eines ärztlichen Leitstellendienstes, in Form von Bereitschaftspraxen oder in einer anderen Form dem Department vorgängig mit einem
-Konzept, einem Budget, einem Finanzierungsplan und einem bezifferten
-Vorschlag für die subsidiäre Subventionierung durch den Kanton vorgelegt
-werden.
-2
+###### Art. 28 Spezifische Richtlinien
 
-Die Subventionsgesuche werden der Koordinationskommission zur Stellungnahme unterbreitet. Jedes Gesuch bildet Gegenstand eines Staatsratsentscheids, der den Satz der gewährten Subventionen bestimmt und deren
-Bedingungen und Modalitäten festlegt.
-3
+<sup>1</sup> Das Departement kann Richtlinien erlassen, welche die beruflichen Pflichten näher festlegen, die von Gesetzes wegen mit der Ausübung jedes Gesundheitsberufes verbunden sind.
 
-8
+## 3.2 Schutz der Patientendaten
 
-811.100
-2.6 Zwangsmassnahmen
-Art. 20
+###### Art. 29 Patientendossiers
 
-Zwangsmassnahmen
+<sup>1</sup> Jede Gesundheitsfachperson, die Gesundheitsleistungen erbringt, muss für jeden ihrer Patienten ein Dossier führen.
 
-Nach Vernehmlassung bei den betroffenen Anstalten und Institutionen, bei
-der Aufsichtskommission und nötigenfalls bei Experten kann das Departement mittels Weisungen die in den Artikeln 26 und 27 GG vorgesehenen
-Modalitäten zur Anwendung von Zwangsmassnahmen präzisieren.
-1
+<sup>2</sup> Die Anamnese des Patienten und gegebenenfalls die Ergebnisse der körperlichen und/oder psychischen Untersuchung und durchgeführten Analysen, die Beurteilung des Zustandes des Patienten, die vorgeschlagenen und die tatsächlich durchgeführten Behandlungen müssen ins Patientendossier aufgenommen und ordnungsgemäss datiert werden.
 
-2.7 Schutz der Patientendaten
-Art. 21
+<sup>3</sup> Das Ambulanzpersonal ist von der Verpflichtung befreit, für die von ihm betreuten Patienten ein Dossier zu führen. Es muss jedoch ein Einsatzprotokoll erstellen, das die Informationen enthält, die in einer vom Departement nach Konsultation der Dachorganisation für das Rettungswesen erlassenen Richtlinie vorgesehen sind.
 
-Patientendossiers
+<sup>4</sup> Drogisten sind von der Verpflichtung, ein Dossier zu führen, befreit.
 
-Jede Gesundheitsfachperson, die Pflegeleistungen erbringt, muss für jeden ihrer Patienten ein Dossier führen.
-1
+###### Art. 30 Führung der Patientendossiers
 
-Die Anamnese des Patienten und gegebenenfalls die Ergebnisse der körperlichen und/oder psychischen Untersuchung und durchgeführten Analysen, die Beurteilung des Zustandes des Patienten, die vorgeschlagenen sowie die erbrachten Behandlungen müssen ins Patientendossier aufgenommen und datiert werden. Ausgenommen von dieser Verpflichtung sind die
-Drogisten. *
-2
+<sup>1</sup> Die Patientendossiers müssen so geführt und aufbewahrt werden, dass die Einsichtnahme durch unbefugte Personen verhindert wird.
 
-Art. 22
+<sup>2</sup> Nötigenfalls erlässt das Departement Richtlinien über die Form, die Erstellung, die Verarbeitung, die Aufbewahrung und die Weitergabe der Dossiers und der dazugehörigen Schriftstücke.
 
-Führung der Patientendossiers
+###### Art. 31 Patientendossiers bei Aufgabe der Tätigkeit
 
-Die Patientendossiers müssen so geführt und aufbewahrt werden, dass
-die Einsichtnahme durch unbefugte Personen verhindert wird.
-1
+<sup>1</sup> Gesundheitsfachperson, die ihre Tätigkeit einstellen, teilen dies ihren Patienten mit. Nach deren Wunsch übergeben sie ihnen ihr Dossier oder übermitteln es der neuen von jedem Patienten frei gewählten Gesundheitsfachperson.
 
-Das Departement legt mittels Weisungen insbesondere die technischen
-Modalitäten der Führung von elektronischen Patientendossiers fest.
-2
+<sup>2</sup> Im Fall des Todes der Gesundheitsfachperson oder im Falle von höherer Gewalt gehen die Dossiers in die Verantwortung der Dienststelle über. Sie bemüht sich, das Dossier den betreffenden Patienten oder der neuen von jedem Patienten frei gewählten Gesundheitsfachperson zu übergeben; sie kann diese Aufgabe an Dritte delegieren, die der ärztlichen Schweigepflicht unterliegen. Die Dienststelle stellt diese Aufgaben dem Arzt oder dem Nachlass des Verstorbenen in Rechnung.
 
-Nötigenfalls erlässt es Weisungen über die Form, die Erstellung, die Bearbeitung, die Aufbewahrung und die Übergabe der Dossiers und der dazugehörigen Schriftstücke.
-3
+## 3.3 Fortbildung
 
-Art. 23
+###### Art. 32 Grundsatz
 
-Patientendossiers bei Aufgabe der Tätigkeit
+<sup>1</sup> In Anwendung von Artikel 63 Absatz 4 GG müssen Gesundheitsfachpersonen Fortbildungen absolvieren.
 
-Die Gesundheitsfachperson, die ihre Tätigkeit einstellt, teilt dies ihren Patienten mit. Auf deren Begehren übergibt sie ihnen ihr Dossier oder übermittelt es der neuen Gesundheitsfachperson, die von jedem Patient frei bezeichnet wurde.
-1
+<sup>2</sup> Der Gegenstand der Fortbildung, die Modalitäten der Kontrolle und die Verrechnung der Kontrollen werden von einer Richtlinie des Departements geregelt.
 
-9
+## 3.4 Bereitschaftsdienst
 
-811.100
-Im Fall des Todes der Gesundheitsfachperson oder im Falle von höherer
-Gewalt gehen die Dossiers in die Verantwortung der Aufsichtskommission
-über.
-2
+###### Art. 33 Grundsatz
 
-2.8 Spezifische Bestimmungen für gewisse Berufe
-Art. 24
+<sup>1</sup> Jede Gesundheitsfachperson ist verpflichtet, sich am eingerichteten Bereitschaftsdienst in dem Ausmass zu beteiligen, wie es in den Bestimmungen des GG und der vorliegenden Verordnung vorgesehen ist. Im Falle der Unterlassung finden die Sanktionen von Artikel 154 GG Anwendung.
 
-Nachdiplomausbildung
+###### Art. 34 Kantonale Koordinationskommission
 
-Die Ernährungsberater, Ergotherapeuten, Dentalhygieniker, Pflegefachpersonen, Logopäden-Orthophonisten, Physiotherapeuten, PsychologenPsychotherapeuten und Hebammen müssen ihren Beruf mindestens während zwei Jahren unselbständig ausgeübt haben, um eine Bewilligung zur
-selbständigen Ausübung erhalten zu können. *
-1
+<sup>1</sup> Der Staatsrat ernennt zu Beginn jeder Amtsperiode eine Koordinationskommission für den Bereitschaftsdienst (nachstehend: die Koordinationskommission), die insbesondere aus Vertretern der betreffenden Berufsverbände, der Kantonalen Walliser Rettungsorganisation (KWRO), der Spitäler mit Notfalldienst und der Dienststelle für Gesundheitswesen besteht.
 
-Art. 25
+<sup>2</sup> Die Koordinationskommission hat den Auftrag, für das optimale Funktionieren des Bereitschaftsdienstes zu sorgen, der zur Deckung der Bedürfnisse der Bevölkerung geschaffen wurde.
 
-Ambulanzpersonal
+<sup>3</sup> Zu diesem Zweck kann die Koordinationskommission nützliche Instruktionen und Richtlinien erarbeiten und an die Partner übermitteln, insbesondere betreffend:
 
-Das Ambulanzpersonal, das unselbständig in einem Rettungsunternehmen arbeitet, dessen Betrieb gemäss Gesetz über das Rettungswesen bewilligt ist, ist von der Pflicht zum Erhalt einer Bewilligung befreit.
-1
+- a) die Vereinigungen, die verpflichtet sind, zur Deckung der Bedürfnisse der Bevölkerung einen Bereitschaftsdienst einzurichten;
+- b) die Befreiung oder die Verpflichtung der Gesundheitsfachpersonen zur Beteiligung am Bereitschaftsdienst;
+- c) die Modalitäten der Organisation des Bereitschaftsdienstes durch die Berufsvereinigungen auf dem gesamten Kantonsgebiet und im Rahmen der Gesundheitsplanung, insbesondere des ärztlichen Bereitschaftsdienstes;
+- d) die Ausbildung und Fortbildung der Gesundheitsfachpersonen, die zum Bereitschaftsdienst verpflichtet sind;
+- e) die Evaluation der Qualität und der Sicherheit des eingerichteten Bereitschaftsdienstes.
 
-Das Ambulanzpersonal ist von der Verpflichtung entbunden, für die von
-ihm betreuten Patienten ein Dossier zu führen. Es muss aber ein Einsatzprotokoll erstellen, das die Informationen enthält, die in einer vom Departement nach Anhörung der Dachorganisation für das Rettungswesen erlassenen Weisung vorgesehen sind.
-2
+<sup>4</sup> Die Koordinationskommission unterbreitet den Gesundheitsbehörden alle nützlichen Vorschläge, insbesondere bezüglich der vorzunehmenden Kontrollen und der Korrekturmassnahmen, die sie beim Auftreten von Unzulänglichkeiten zu ergreifen haben.
 
-Art. 26 *
-1
+###### Art. 35 Subventionen
 
-Optiker, diplomierte Optiker und Optometrist
+<sup>1</sup> Der Staatsrat kann subsidiär vorübergehend oder andauernd die berücksichtigten Ausgaben der Bereitschaftsdienste finanzieren, die gemäss den Bestimmungen des Gesundheitsgesetzes und der vorliegenden Verordnung geschaffen wurden, um den Bedürfnissen der Bevölkerung nachzukommen.
 
-Die Augenspezialisten werden in zwei Gruppen von Praktikern eingeteilt:
+<sup>2</sup> Um Subventionen zu erhalten, muss jedes Bereitschaftsdienstprojekt, sei es in Form eines ärztlichen Leitstellendienstes, in Form von Bereitschaftspraxen oder in einer anderen Form, dem Departement vorgängig mit einem Konzept, einem Budget, einem Finanzierungsplan und einem bezifferten Vorschlag für die subsidiäre Subventionierung durch den Kanton vorgelegt werden.
 
-a)
+<sup>3</sup> Die Subventionsgesuche werden der Koordinationskommission zur Vormeinung unterbreitet. Jedes Gesuch bildet Gegenstand eines Staatsratsentscheids, der die Bedingungen und Modalitäten der gewährten Subventionen festlegt.
 
-b)
+# 4 Schlussbestimmung
 
-Optiker oder Optometrist mit eidgenössischem Diplom einer höheren
-Fachausbildung, einem Titel einer Fachhochschule (HES) oder mit einem als gleichwertig eingestuften Titel (nachfolgend: diplomierter Optiker und Optometrist);
-Optiker mit eidgenössischem Fähigkeitszeugnis oder mit einem als
-gleichwertig eingestuften Titel (nachfolgend: Optiker).
+###### Art. 36 Ausführungsbestimmung
 
-Unter Vorbehalt der Kompetenzen der Augenärzte sind einzig die diplomierten Optiker und die Optometristen dazu berechtigt, Augenuntersuchungen vorzunehmen, Kontaktlinsen aller Art anzupassen und/oder abzugeben
-sowie im Rahmen der betreffenden Gesetzgebung Sehtests wie sie für den
-Fahrausweis verlangt werden, durchzuführen.
-2
+<sup>1</sup> Das Departement ist mit dem Vollzug der vorliegenden Verordnung beauftragt.
 
-10
+# T1 Übergangsbestimmung
 
-811.100
-Die diplomierten Optiker, die Optometristen sind einzig berechtigt, die Brillengläser, die für eine Sehkorrektur bestimmt sind und die von einem Augenarzt, einem diplomierten Optiker oder einem Optometrist verschrieben
-wurden, zu formen und abzugeben.
-3
+###### Art. T1-1 Übergangsbestimmung
 
-Jedes Optikergeschäft muss der Verantwortung eines diplomierten Optikers, eines Optometrists oder eines Optikers unterstellt sein, der über eine
-Bewilligung des Departements verfügt. Der Name des Verantwortlichen ist
-leserlich auf der Türe oder im Schaufenster des Geschäfts aufzuführen.
-Für mindestens 80 Prozent der Öffnungszeiten des Geschäfts muss ein
-Bereitschaftsdienst durch eine oder mehrere qualifizierte Personen
-gewährleistet sein. Eine qualifizierte Person ist ein diplomierter Optiker, Optometrist oder Optiker. *
-4
+<sup>1</sup> Die Gesundheitsfachpersonen, die bis zum Inkrafttreten der vorliegenden Verordnung keiner formellen Bewilligung bedurften, haben 12 Monate Zeit, um eine Berufsausübungsbewilligung zu erhalten.
 
-Art. 26a * Osteopathen
-Die Ausübungsbewilligung als Osteopath wird den Personen mit einem interkantonalen Diplom, welches von der Schweizerischen Konferenz der
-kantonalen Gesundheitsdirektorinnen und -direktoren verliehen wird, erteilt.
-1
+CSW RO/AGS 2023-097
 
-Die vorgesehene Anforderung im vorhergehenden Abschnitt ist ab dem 1.
-Januar 2013 bindend.
-2
+# Änderungstabelle - Nach Beschluss
 
-Art. 26b * Naturheilpraktikerinnen und Naturheilpraktiker
-Die Bewilligung zur Ausübung des Berufs als Naturheilpraktikerin oder Naturheilpraktiker wird Personen erteilt, die das eidgenössische Diplom in Naturheilkunde besitzen. Die Berufsbezeichnung ist geschützt.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 20.09.2023 | 01.09.2023 | Erlass | Erstfassung | RO/AGS 2023-097 |
 
-Eine Naturheilpraktikerin oder ein Naturheilpraktiker kann nur Leistungen
-erbringen, für die sie oder er entsprechend ausgebildet ist und über die nötige Erfahrung verfügt.
-2
+# Änderungstabelle - Nach Artikel
 
-Naturheilpraktikerinnen und Naturheilpraktiker sind befugt, eine individuelle Diagnose vorzunehmen, die sicherstellt, dass mit alternativmedizinischen
-Therapiemitteln wirksam gearbeitet werden kann.
-3
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 20.09.2023 | 01.09.2023 | Erstfassung | RO/AGS 2023-097 |
 
-Naturheilpraktikerinnen und Naturheilpraktikern ist es untersagt, offizielle
-Bescheinigungen und Gutachten auszustellen, die in die Zuständigkeit von
-Ärztinnen und Ärzten fallen, einschliesslich Bescheinigungen über Arbeitsunfähigkeit.
-4
-
-11
-
-811.100
-Art. 27
-
-Psychologen-Psychotherapeuten
-
-Die Psychologen-Psychotherapeuten im Sinne vom Bundesgesetz über
-die Psychologieberufe, die eine berufliche Tätigkeit ausüben wollen, müssen eine Berufsausübungsbewilligung erhalten. Die Berufsbezeichnung ist
-geschützt. Das Departement ist zuständig um die Bewilligungen zur Berufsausübung auszustellen. *
-1
-
-Die Psychologen-Psychotherapeuten in Weiterbildung müssen auch eine
-Berufsausübungsbewilligung besitzen, um unter der Anleitungen und Überwachung von einem anerkannten bewilligten Psychologe-Psychotherapeut
-oder Psychiater ausüben zu können. Das Departement ist zuständig, um
-die Bewilligungen zur Berufsausübung auszustellen. *
-2
-
-Das Departement kann die Zuständigkeit für die Erteilung von Berufsausübungsbewilligungen an Gesundheitseinrichtungen mit öffentlichem Auftrag
-delegieren. *
-3
-
-3…*
-3.1 … *
-Art. 28 *
-
-…
-
-Art. 29 *
-
-…
-
-Art. 30 *
-
-…
-
-Art. 31 *
-
-…
-
-Art. 32 *
-
-…
-
-3.2 … *
-Art. 33 *
-
-…
-
-Art. 34 *
-
-…
-
-12
-
-811.100
-Art. 35 *
-
-…
-
-Art. 36 *
-
-…
-
-Art. 37 *
-
-…
-
-Art. 38 *
-
-…
-
-Art. 39 *
-
-…
-
-Art. 40 *
-
-…
-
-Art. 41 *
-
-…
-
-3.3 … *
-Art. 42 *
-
-…
-
-Art. 43 *
-
-…
-
-Art. 44 *
-
-…
-
-Art. 45 *
-
-…
-
-Art. 46 *
-
-…
-
-Art. 47 *
-
-…
-
-Art. 48 *
-
-…
-
-13
-
-811.100
-4 Übergangs- und Schlussbestimmungen
-Art. 49 *
-
-…
-
-Art. 50
-
-Aufhebungsbestimmungen
-
-Alle Bestimmungen, die mit der vorliegenden Verordnung in Widerspruch
-stehen, insbesondere die Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe vom 20. November 1996, sind aufgehoben.
-1
-
-Art. 51
-
-Übergangsbestimmungen
-
-Die Gesundheitsfachpersonen, die nach dem Gesundheitsgesetz von
-1996 einen Medizinalberuf unselbständig und ohne Bewilligungspflicht ausüben, verfügen ab Inkrafttreten des Gesundheitsgesetzes über ein Jahr,
-um eine Bewilligung zur unselbständigen Berufsausübung zu erlangen.
-1
-
-Art. 52
-
-Inkrafttreten
-
-Das Departement ist mit dem Vollzug der vorliegenden Verordnung beauftragt.
-1
-
-Sie wird im Amtsblatt veröffentlicht, und tritt gleichzeitig mit dem Gesund heitsgesetz vom 14. Februar 2008 in Kraft.
-2
-
-T1 Übergangsbestimmung der Änderung vom 16.06.2020 *
-Art. T1-1 *
-Personen, die Naturheilkunde praktizieren und die Voraussetzungen von
-Artikel 26b Absatz 1 erfüllen, müssen sich innerhalb von sechs Monaten
-nach Inkrafttreten des Artikels 26b anmelden; sie müssen innerhalb von
-zwölf Monaten ein Gesuch für eine Bewilligung zur Berufsausübung einreichen.
-1
-
-Personen, die Naturheilkunde praktizieren und die Voraussetzungen des
-Artikels 26b Absatz 1 nicht erfüllen, müssen innerhalb von sechs Monaten
-nach Inkrafttreten des Artikels 26b ihre Bezeichnung so ändern, dass eine
-Verwechslung mit Naturheilpraktikerinnen und Naturheilpraktikern ausgeschlossen ist.
-2
-
-14
-
-811.100
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-18.03.2009
-16.12.2010
-16.12.2010
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-18.12.2013
-23.08.2017
-23.08.2017
-23.08.2017
-23.08.2017
-23.08.2017
-23.08.2017
-23.08.2017
-23.08.2017
-25.10.2017
-25.10.2017
-25.10.2017
-08.08.2018
-20.11.2019
-16.06.2020
-16.06.2020
-16.06.2020
-16.06.2020
-16.06.2020
-16.06.2020
-16.06.2020
-16.06.2020
-16.06.2020
-16.06.2020
-16.06.2020
-16.06.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-
-Inkrafttreten
-01.07.2009
-01.01.2011
-01.01.2011
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.10.2018
-01.03.2020
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Element
-Erlass
-Art. 1 Abs. 1, b)
-Art. 26a
-Ingress
-Art. 1 Abs. 1, b)
-Art. 11 Abs. 2
-Art. 21 Abs. 2
-Art. 24 Abs. 1
-Art. 26
-Art. 27 Abs. 1
-Art. 27 Abs. 2
-Art. 27 Abs. 3
-Titel 3.3
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-Art. 49 Abs. 2
-Art. 49 Abs. 3
-Art. 49 Abs. 4
-Art. 16a
-Art. 26 Abs. 4
-Ingress
-Art. 1 Abs. 1
-Art. 1 Abs. 1, a)
-Art. 1 Abs. 1, b)
-Art. 1 Abs. 1, c)
-Art. 1 Abs. 1, d)
-Art. 26b
-Art. 27 Abs. 1
-Art. 27 Abs. 2
-Art. 27 Abs. 3
-Titel T1
-Art. T1-1
-Erlasstitel
-Ingress
-Titel 3
-Titel 3.1
-Art. 28
-Art. 29
-Art. 30
-Art. 31
-Art. 32
-Titel 3.2
-Art. 33
-Art. 34
-Art. 35
-Art. 36
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 18/2009
-BO/Abl. 2/2011
-BO/Abl. 2/2011
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-BO/Abl. 44/2017
-BO/Abl. 44/2017
-BO/Abl. 44/2017
-BO/Abl. 33/2018
-RO/AGS 2019-104
-RO/AGS 2020-046
-RO/AGS 2020-046
-RO/AGS 2020-046
-RO/AGS 2020-046
-RO/AGS 2020-046
-RO/AGS 2020-046
-RO/AGS 2020-046
-RO/AGS 2020-046
-RO/AGS 2020-046
-RO/AGS 2020-046
-RO/AGS 2020-046
-RO/AGS 2020-046
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-
-15
-
-811.100
-Beschluss
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-
-16
-
-Inkrafttreten
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Element
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Art. 49
-
-Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-Quelle Publikation
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-
-811.100
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Erlasstitel
-Ingress
-Ingress
-Ingress
-Art. 1 Abs. 1
-Art. 1 Abs. 1, a)
-Art. 1 Abs. 1, b)
-Art. 1 Abs. 1, b)
-Art. 1 Abs. 1, b)
-Art. 1 Abs. 1, c)
-Art. 1 Abs. 1, d)
-Art. 11 Abs. 2
-Art. 16a
-Art. 21 Abs. 2
-Art. 24 Abs. 1
-Art. 26
-Art. 26 Abs. 4
-Art. 26a
-Art. 26b
-Art. 27 Abs. 1
-Art. 27 Abs. 1
-Art. 27 Abs. 2
-Art. 27 Abs. 2
-Art. 27 Abs. 3
-Art. 27 Abs. 3
-Titel 3
-Titel 3.1
-Art. 28
-Art. 29
-Art. 30
-Art. 31
-Art. 32
-Titel 3.2
-Art. 33
-Art. 34
-Art. 35
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Art. 40
-Art. 41
-Titel 3.3
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-
-Beschluss
-18.03.2009
-25.11.2020
-18.12.2013
-16.06.2020
-25.11.2020
-16.06.2020
-16.06.2020
-16.12.2010
-18.12.2013
-16.06.2020
-16.06.2020
-16.06.2020
-18.12.2013
-08.08.2018
-18.12.2013
-18.12.2013
-18.12.2013
-20.11.2019
-16.12.2010
-16.06.2020
-18.12.2013
-16.06.2020
-18.12.2013
-16.06.2020
-18.12.2013
-16.06.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-25.11.2020
-23.08.2017
-23.08.2017
-23.08.2017
-23.08.2017
-23.08.2017
-23.08.2017
-23.08.2017
-23.08.2017
-
-Inkrafttreten
-01.07.2009
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2011
-01.01.2014
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2014
-01.10.2018
-01.01.2014
-01.01.2014
-01.01.2014
-01.03.2020
-01.01.2011
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-Quelle Publikation
-BO/Abl. 18/2009
-RO/AGS 2020-117
-BO/Abl. 52/2013
-RO/AGS 2020-046
-RO/AGS 2020-117
-RO/AGS 2020-046
-RO/AGS 2020-046
-BO/Abl. 2/2011
-BO/Abl. 52/2013
-RO/AGS 2020-046
-RO/AGS 2020-046
-RO/AGS 2020-046
-BO/Abl. 52/2013
-BO/Abl. 33/2018
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-BO/Abl. 52/2013
-RO/AGS 2019-104
-BO/Abl. 2/2011
-RO/AGS 2020-046
-BO/Abl. 52/2013
-RO/AGS 2020-046
-BO/Abl. 52/2013
-RO/AGS 2020-046
-BO/Abl. 52/2013
-RO/AGS 2020-046
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-RO/AGS 2020-117
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-BO/Abl. 47/2017
-
-17
-
-811.100
-Element
-Art. 49
-Art. 49 Abs. 2
-Art. 49 Abs. 3
-Art. 49 Abs. 4
-Titel T1
-Art. T1-1
-
-18
-
-Beschluss
-25.11.2020
-25.10.2017
-25.10.2017
-25.10.2017
-16.06.2020
-16.06.2020
-
-Inkrafttreten
-01.01.2021
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2021
-01.01.2021
-
-Änderung
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-RO/AGS 2020-117
-BO/Abl. 44/2017
-BO/Abl. 44/2017
-BO/Abl. 44/2017
-RO/AGS 2020-046
-RO/AGS 2020-046
+[^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
