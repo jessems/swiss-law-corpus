@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400.11"
 title: "Verordnung zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/230655/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2497"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Raumplanungs- und Baugesetz (RBV)
-Vom 27. Oktober 1998 (Stand 1. Juni 2023)
+Vom 27. Oktober 1998 (Stand 1. September 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Kantonsverfassung1),
 beschliesst:
@@ -1336,15 +1336,15 @@ Inanspruchnahme von öffentlichem Areal
 1
 Bei der Inanspruchnahme von öffentlichem Areal ist vor der Aufnahme der
 Bauarbeiten die Bewilligung der Eigentümerin bzw. des Eigentümers einzuholen.
+2
+Die gemäss § 26 Abs. 4 Strassengesetz27) für die Bewilligung von Werkleitungen in Strassen zuständige Behörde koordiniert diese Bewilligung mit der
+Rückbaubewilligung. *
 § 81
 Abschrankungen
 1
 Baustellen sind sachgerecht, insbesondere durch Abschrankungen, Markierungen oder Beleuchtungseinrichtungen zu sichern.
-§ 82
-Aushubarbeiten
-1
-Aushubarbeiten sind entsprechend der Bodenbeschaffenheit durchzuführen.
-Wo es notwendig ist, sind sie mit den Bauarbeiten zu koordinieren.
+
+27) SGS 430
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1354,13 +1354,17 @@ GS 33.0340
 
 400.11
 
+§ 82
+Aushubarbeiten
+1
+Aushubarbeiten sind entsprechend der Bodenbeschaffenheit durchzuführen.
+Wo es notwendig ist, sind sie mit den Bauarbeiten zu koordinieren.
+2
 Durch die Aushubarbeiten darf die Standfestigkeit anderer baulicher Anlagen
 nicht gefährdet und das Nachbargrundstück nicht beeinträchtigt werden.
 3
 Die Freilegung archäologischer Funde ist unverzüglich der zuständigen Fachstelle der Erziehungs- und Kulturdirektion mitzuteilen. Die Aushubarbeiten sind
 in diesem Bereich einzustellen. Die zuständige Fachstelle hat den Befund unverzüglich zu dokumentieren und anschliessend die Aushubarbeiten freizugeben.
-2
-
 § 83
 Personenschutz
 1
@@ -1386,6 +1390,15 @@ und Wohnhygiene genügen.
 2
 Bewilligungspflichtige Bauten und Anlagen sind nach der Erstellung der Baubewilligungsbehörde zur Abnahme zu melden. Die Meldepflicht gilt auch für
 Zweckänderungen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+28
+
+400.11
+
 5.6 Ausnahmen von den Baupolizeivorschriften *
 § 85
 Ausnahmen
@@ -1398,21 +1411,13 @@ a.
 für Bauten im Ortskern;
 b.
 für unter Schutz gestellte Bauten;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-400.11
-
-28
 c.
-d.
-e.
-f.
-
 für den Wiederaufbau von zerstörten Gebäuden;
+d.
 für die Sanierung bestehender Bauten;
+e.
 für Bauten und Anlagen, die befristet aufgestellt werden oder
+f.
 zur Vermeidung von Härtefällen.
 
 6 Baubewilligungswesen
@@ -1427,7 +1432,7 @@ Wird das Baugesuch nicht von der Grundeigentümer- bzw. von der Baurechtsnehmers
 3
 Alle Planunterlagen sind von den projektverantwortlichen Personen zu unterzeichnen.
 § 87
-Unterlagen für die Baueingabe
+Unterlagen für die Bau- und Rückbaueingabe *
 1
 Die Baubewilligungsbehörde stellt die Baugesuchsformulare und Spezialformulare zur Verfügung.
 2
@@ -1444,7 +1449,16 @@ sofern notwendig, der Parkplatznachweis;
 e.
 die Kopie des Situationsplanes mit eingezeichnetem Projekt, Grenzabstandspolygon, Baulinien, Fixpunkt, EG-Kote, Nordpfeil, Strassenname
 oder Flurbezeichnung in 4-facher Ausfertigung;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+29
+
+400.11
+
 f.
+
 die vollständige Darstellung des Projektes im Maßstab von mindestens
 1:100 mit Angabe der wichtigsten Masse und Koten, der Terrainlinien
 (gewachsen, neu) sowie der Zweckbestimmung der Räume in 4-facher
@@ -1456,37 +1470,49 @@ bei Neubauten sowie wesentlichen Umbauten und Zweckänderungen der
 energietechnische Nachweis (Gesuch NEM);
 b.
 bei Zentralheizungsanlagen, welche mit flüssigen, festen oder gasförmigen Brennstoffen betrieben werden, das Teilgesuch W;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-29
-
-400.11
-
 c.
-
 bei Einrichtungen, die dem Umschlag oder der Lagerung von mehr als
 450 Liter wassergefährdenden Flüssigkeiten dienen, das Teilgesuch T;
 d.
 bei Neubauten, in denen sich regelmässig Personen aufhalten, das Formular über bauliche Zivilschutzmassnahmen;
+*
 e.
-bei Bauvorhaben, in denen in grösserem Umfang Aushub- oder Abbruchmaterial anfällt sowie bei Vorhaben, welche das Grundwasser direkt tangieren, die Deklaration «Boden - Abfall - Grundwasser»;
-f.
-bei Industrie-, Gewerbe- oder landwirtschaftlichen Bauten, die Planunterlagen zusammen mit dem Einrichtungsgesuch und sofern notwendig mit
+bei Bauvorhaben, bei denen Aushub- oder Abbruchmaterial anfällt, sowie
+bei Vorhaben, welche das Grundwasser direkt tangieren, die Deklaration
+«Boden – Abfall – Grundwasser»;
+f. * bei Industrie-, Gewerbe- oder landwirtschaftlichen Bauten die Planunterlagen zusammen mit dem Einrichtungsgesuch und, sofern notwendig, mit
 der entsprechenden Emissionserklärung in 5-facher Ausfertigung;
 g. * die statischen Berechnungen auf Verlangen der Baubewilligungsbehörde.
 Im statischen Nachweis sind die Belastungsannahmen, die massgebenden Grundlagen und die Materialbeanspruchungen in den Haupttragelementen darzulegen. Der Ingenieur trägt die Verantwortung für die statischen Berechnungen;
+h. * der Nachweis von Massnahmen zum Schutz vor Schäden durch gravitative Naturgefahren gemäss § 101 Abs. 1 Bst. c. Raumplanungs- und Baugesetz28);
 *
-h.
-der Nachweis von Massnahmen zum Schutz vor Schäden durch gravitative Naturgefahren.27)
+i.
+bei Bau- und Rückbauvorhaben, bei denen mehr als 200 m³ Bauabfälle
+oder bei denen belastete Bauabfälle anfallen, sowie beim Rückbau von
+Gebäuden ein Entsorgungskonzept mit Angaben, wie insbesondere zur
+Vorgehensweise, zu den vorgesehenen Verwertungs- und Entsorgungswegen sowie zur Art, Qualität und Menge der anfallenden Abfälle;
+j. * bei Rückbauvorhaben von Gebäuden oder Gebäudeteilen, die vor 1990
+erstellt wurden, bei Boden- und Aushubarbeiten, bei denen ein Verdacht
+auf eine Schadstoffbelastung besteht, sowie bei Strassenrückbauten ein
+Bericht über die Schadstoffermittlung.
 4
 Die Baubewilligungsbehörde kann:
 a.
 weitere Unterlagen verlangen, sofern dies für die Beurteilung des Baugesuches notwendig ist;
 b.
 die nachträgliche Einreichung gewisser Unterlagen gestatten oder auf deren Einreichung verzichten, wie insbesondere beim Gesuch NEM;
+28) RBG; SGS 400
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+30
+
+400.11
+
 c.
+
 die Eingabe von Plänen in einem andern Massstab verlangen oder bewilligen, insbesondere bei Wohn-, Industrie- und Gewerbebauten.
 5
 Umbauten und Zweckänderungen sind farblich wie folgt anzulegen:
@@ -1507,17 +1533,7 @@ Bauprofile
 Das Aufstellen der Bauprofile soll den Nachbarn und weiteren Interessenten
 ermöglichen, sich eine Vorstellung über das Bauvorhaben zu machen. Für die
 Prüfung und Beurteilung des Projektes sind allein die Pläne und die darin ent haltenen Masse verbindlich.
-
-27) § 101 Abs. 1 Bst. c RBG, SGS 400
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-30
-
-400.11
-
+2
 Bauten über der Erde sind ausreichend zu profilieren. Die Höhe des Erdgeschosses (roh) ist wenigstens an einer Stange mit einer Querlatte anzugeben.
 Die Dachart (Steil- oder Flachdach) ist an allen Stangen mit Latten zu bezeichnen.
 3
@@ -1527,8 +1543,6 @@ der Profilierung.
 4
 Bei Bauten, die unter der Erde liegen oder deren Konturen erst nach Erdbewegungen sichtbar werden, sind die Ecken mit Pfählen von wenigstens 1 m
 Höhe zu markieren.
-2
-
 6.2 Vereinfachtes Verfahren
 § 89
 Verfahren ohne Publikation und Planauflage
@@ -1544,7 +1558,16 @@ Einbau von Bädern, WC, Küchen sowie der Ausbau von vorhandenen
 Dachräumen ohne neue Dachaufbauten;
 d.
 Einbau von Heizanlagen und Öltanks in bestehende Bauten;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+31
+
+400.11
+
 e.
+
 Umorganisation von Fabrikanlagen, Einbau von Zwischengeschossen,
 Maschineneinrichtungen etc.
 2
@@ -1558,15 +1581,6 @@ Vor Einreichung eines Baugesuches kann auf schriftliches Gesuch der Bauherrschaf
 2
 Dem Gesuch sind die Unterlagen beizulegen, die zur Beurteilung erforderlich
 sind.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-31
-
-400.11
-
 § 91
 Vorentscheid (mit Publikation)
 1
@@ -1599,7 +1613,16 @@ Einfriedigungen zwischen Nachbarparzellen sowie an Verkehrsflächen
 mit Zustimmung des jeweiligen Strasseneigentümers;
 d.
 Antennenanlagen für Funk- und Fernsehempfang;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+32
+
+400.11
+
 e.
+
 Unterhaltsarbeiten und Renovationen an geschützten Gebäuden nach
 Anhörung der Denkmalpflege;
 f.
@@ -1620,14 +1643,7 @@ Dieser kann ergänzende Unterlagen nachverlangen.
 2
 Der Gemeinderat orientiert die Grundeigentümerinnen und Grundeigentümer
 der benachbarten Grundstücke in geeigneter Form über das Gesuch.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-32
-
-400.11
-
+3
 Die Nachbarschaft kann innert 10 Tagen seit der Orientierung beim Gemeinderat Einsprache erheben.
 4
 Der Gemeinderat entscheidet über die Einsprachen. Gegen diesen Entscheid
@@ -1640,13 +1656,20 @@ Nebenbestimmungen.
 Die Bestimmungen der Raumplanungs- und Baugesetzgebung über Baubeginn, Baueinstellung sowie über die Verpflichtung, rechtswidrige oder entgegen
 den genehmigten Plänen erstellte Bauten und Anlagen entfernen bzw. abändern zu lassen, gelten entsprechend. Zuständig für den Vollzug ist der
 Gemeinderat.
-3
-
 § 93a * Kompetenzdelegation
 1
 Die Einwohnergemeinde kann gemäss § 77 Gemeindegesetz durch Gemeindereglement die Kompetenz zum Erlass von Verfügungen und Entscheiden im
 kleinen Baubewilligungsverfahren an ein einzelnes Gemeinderatsmitglied, eine
 Kommission oder an eine Amtsstelle innerhalb der Gemeindeverwaltung delegieren.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+33
+
+400.11
+
 6.5 Bewilligungsfreie Bauten und Anlagen
 § 94
 Bauten und Anlagen, die keiner Baubewilligung bedürfen
@@ -1670,48 +1693,23 @@ f.
 Stützmauern bis maximal 1,20 m Höhe generell sowie geringfügige Terrainveränderungen im Rahmen der ortsüblichen Gartengestaltung. Liegen
 (bewilligungsfreie) Stützmauern an einer Strasse, ist die Zustimmung des
 Strasseneigentümers einzuholen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-33
-
-400.11
-
 g.
-
 im ortsüblichen Rahmen Anlagen der Garten- oder Aussenraumgestaltung wie Wege, Treppen, Brunnen, Teiche, offene, ungedeckte Sitzplätze, Gartencheminées, Sandkästen und Planschbecken sowie ungedeckte
 Autoabstellpätze etc.;
 h. * Umnutzungen in Gewerbezonen, falls dies mit geringen Auswirkungen
 auf Verkehr und Umwelt verbunden ist. Diese sind der Baubewilligungsbehörde anzuzeigen;
-i. * freistehende Velounterstände in Leichtbauweise ausserhalb von Kernzonen, Ortsbild- und Denkmalschutzzonen sowie Quartierplanperimetern,
+*
+i.
+freistehende Velounterstände in Leichtbauweise ausserhalb von Kernzonen, Ortsbild- und Denkmalschutzzonen sowie Quartierplanperimetern,
 sofern sie eine Höhe von 1,50 m und eine insgesamte Grundfläche von 6
 m² pro Parzelle nicht überschreiten;
-*
-j
+j*
 aussen aufgestellte Luft/Wasser-Wärmepumpen bis zu einem Volumen
 von 2 m³, sofern sie nicht in einer Kernzone, einer Ortsbildschutzzone, einer Denkmalschutzzone oder in der Umgebung eines geschützten Kulturdenkmals erstellt werden sollen; kommunale Gestaltungsvorschriften sind
 zu beachten; ohne schriftliche Einwilligung der betroffenen Grundeigentümerin oder des betroffenen Grundeigentümers haben sie, unter Beachtung der Lärmschutzvorschriften, einen Abstand von mindestens 2 m zur
 Nachbarparzelle einzuhalten; bei einem Standort zwischen Bau- und
 Strassenlinie ist die schriftliche Zustimmung der Strasseneigentümerin
 oder des Strasseneigentümers einzuholen.
-2
-Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet nicht
-von der Einhaltung aller übrigen Bauvorschriften.
-§ 94a * Meldepflicht für Solaranlagen und Wärmepumpen *
-1
-Solaranlagen und Wärmepumpen gemäss § 94 Abs. 1 Bst. e und j unterstehen einer vorgängigen Meldepflicht bei der zuständigen Baubewilligungsbehörde gemäss § 118 Abs. 1 und 3 RBG. Im Rahmen der Meldepflicht ist bei Wärmepumpen zudem ein Lärmschutznachweis zu erbringen. *
-2
-Die Meldung hat mindestens 30 Tage vor Baubeginn schriftlich an die zuständige Baubewilligungsbehörde zu erfolgen mittels Meldung im Internet unter
-www.bauinspektorat.bl.ch oder mit den Formularen «Meldung Solaranlagen»
-bzw. «Meldung Wärmepumpen», welche bei der Baubewilligungsbehörde bezogen oder vom Internet heruntergeladen werden können. *
-6.6 Beschwerdeverfahren (Organisation und Verfahren der
-Baurekurskommission)
-§ 95
-Verfahren
-1
-Der Präsident oder die Präsidentin setzt zusammen mit dem Aktuariat die Sitzungstermine fest.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -1720,6 +1718,41 @@ GS 33.0340
 
 400.11
 
+Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet nicht
+von der Einhaltung aller übrigen Bauvorschriften.
+2
+
+§ 94a * Meldepflicht für Solaranlagen und Wärmepumpen *
+1
+Solaranlagen und Wärmepumpen gemäss § 94 Abs. 1 Bst. e und j unterstehen einer vorgängigen Meldepflicht bei der zuständigen Baubewilligungsbehörde gemäss § 118 Abs. 1 und 3 RBG. Im Rahmen der Meldepflicht ist bei Wärmepumpen zudem ein Lärmschutznachweis zu erbringen. *
+2
+Die Meldung hat mindestens 30 Tage vor Baubeginn schriftlich an die zuständige Baubewilligungsbehörde zu erfolgen mittels Meldung im Internet unter
+www.bauinspektorat.bl.ch oder mit den Formularen «Meldung Solaranlagen»
+bzw. «Meldung Wärmepumpen», welche bei der Baubewilligungsbehörde bezogen oder vom Internet heruntergeladen werden können. *
+§ 94b * Rückbauten, die keiner Bewilligung bedürfen
+1
+Keiner Rückbaubewilligung bedürfen:
+a.
+der Rückbau der in § 92 Abs. 1 und § 94 Abs. 1 aufgeführten Bauten und
+Anlagen;
+b.
+Rückbauten, die nicht im Zusammenhang mit einem Neubau erfolgen und
+bei denen voraussichtlich weniger als 50 m³ Abfall anfällt;
+c.
+Grabungen für Leitungsbauten oder ähnliches, bei denen weniger als
+200 m³ Aushubmaterial anfällt.
+2
+Der bewilligungsfreie Rückbau von Bauten und Anlagen sowie bauliche
+Massnahmen, die keiner Rückbaubewilligung bedürfen, entbinden die Bauherrschaft nicht von der Einhaltung der Vorschriften über den Rückbau, über die
+Trennung, Verwertung und Entsorgung der anfallenden Abfälle sowie über die
+Schadstoffermittlung und -entfernung.
+6.6 Beschwerdeverfahren (Organisation und Verfahren der
+Baurekurskommission)
+§ 95
+Verfahren
+1
+Der Präsident oder die Präsidentin setzt zusammen mit dem Aktuariat die Sitzungstermine fest.
+2
 Die Baubewilligungsbehörde sowie die übrigen Verfahrensbeteiligten sind zur
 Vernehmlassung einzuladen.
 3
@@ -1727,7 +1760,14 @@ Auf Verlangen einer Partei wird zu einer mündlichen Verhandlung geladen.
 4
 Bei der Beschlussfassung muss die Kommission vollzählig sein. Dringende
 Fälle können auf dem Zirkulationsweg entschieden werden.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+35
+
+400.11
 
 § 96
 Augenscheine
@@ -1752,7 +1792,7 @@ Die übrigen verfahrensleitenden Entscheide trifft das Aktuariat.
 3
 In allen anderen Fällen entscheidet die Kommission.
 
-7 Bestimmungen IVHB28) *
+7 Bestimmungen IVHB29) *
 § 8 IVHB *
 Massgebendes Terrain
 1
@@ -1763,8 +1803,15 @@ abweichend festgelegt werden.
 2
 Wurde das Terrain verändert, wird der für das Bauvorhaben massgebende
 Geländeverlauf nach Anhörung der Gemeinde von der Baubewilligungsbehörde festgelegt.
+§ 46 IVHB *
+Anrechenbare Grundstücksfläche (aGSF)
+1
+Zur anrechenbaren Grundstücksfläche (aGSF) gehören die in der entsprechenden Bauzone liegenden Parzellenflächen bzw. Parzellenteile im Zeitpunkt
+der Erteilung der Baubewilligung.
+2
+Parzellenteile, die mit anderen Zonen (beispielsweise Uferschutzzonen) überlagert sind, können ganz oder teilweise in die Nutzungsberechnung einbezogen werden, sofern die Zonenvorschriften dies vorsehen.
 
-28) Die Nummerierung der Bestimmungen im vorliegenden Abschnitt 7 (Bestimmungen IVHB) entspricht der Nummerierung
+29) Die Nummerierung der Bestimmungen im vorliegenden Abschnitt 7 (Bestimmungen IVHB) entspricht der Nummerierung
 derjenigen Bestimmungen, an deren Stelle sie nach Umsetzung der IVHB treten (siehe jeweilige Paragrafen und Absät ze: nicht erwähnte Absätze eines angeführten Paragrafen bleiben bestehen). Allfällige Titel und Untertitel werden jeweils
 VOR den nachfolgenden Paragrafen eingefügt werden. Gemäss § 1a RBV gelten die Regelungen unter Abschnitt 7 für
 jene Gemeinden, welche ihre Zonenvorschriften an die IVHB angepasst haben.
@@ -1773,20 +1820,14 @@ jene Gemeinden, welche ihre Zonenvorschriften an die IVHB angepasst haben.
 
 GS 33.0340
 
-35
+36
 
 400.11
 
-§ 46 IVHB *
-Anrechenbare Grundstücksfläche (aGSF)
-1
-Zur anrechenbaren Grundstücksfläche (aGSF) gehören die in der entsprechenden Bauzone liegenden Parzellenflächen bzw. Parzellenteile im Zeitpunkt
-der Erteilung der Baubewilligung.
-2
-Parzellenteile, die mit anderen Zonen (beispielsweise Uferschutzzonen) überlagert sind, können ganz oder teilweise in die Nutzungsberechnung einbezogen werden, sofern die Zonenvorschriften dies vorsehen.
-3
 Der Gemeinderat kann den Einbezug von für Strassen und Anlagen abgetretenem Land bei der Nutzungsberechnung gestatten, sofern dies bei der
 Landentschädigung berücksichtigt wurde und die Zonenvorschriften dies vorsehen.
+3
+
 § 47 IVHB *
 Berechnung der Überbauungsziffer
 1
@@ -1818,16 +1859,7 @@ c.
 Untergeschossflächen inkl. zugehörige Trennwände und Umfassungsmauern, Treppen und Zugänge, welche unabhängig von der Nutzung die
 wohnhygienischen Voraussetzungen erfüllen (10 % Fensterfläche, 2,30 m
 Raumhöhe);
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-36
-
-400.11
-
 d.
-
 Flächen von unbeheizten Zwischenklimaräumen wie verglaste Balkone,
 Wintergärten, vorgelagerte Windfänge und dergleichen.
 3
@@ -1836,6 +1868,15 @@ a.
 mindestens einseitig offene, gedeckte oder ungedeckte Balkone;
 b.
 mindestens einseitig offene, gedeckte Eingangsbereiche und Sitzplätze.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+37
+
+400.11
+
 4.3.1 IVHB Oberirdische Bauten (Bauten und Bauteile, die über dem
 massgebenden Terrain liegen) *
 § 52 IVHB *
@@ -1847,50 +1888,51 @@ bis zum Schnittpunkt der Fassade mit der Oberkante Sparren (Rohmass).
 a.
 Giebeldreiecke von mehr als 6 m Höhe (Schnittpunkt der Fassade mit der
 Oberkante Sparren bis First Oberkante Sparren) werden um ihre halbe
-Höhe zur Höhe hinzugerechnet.29)
+Höhe zur Höhe hinzugerechnet.30)
 b.
 Beträgt die Dachneigung traufseits mehr als 60°, wird die Fassade bei
 Satteldächern bis zum First und bei Mansardendächern bis zum Mittelfirst
-voll gerechnet.30)
+voll gerechnet.31)
 c.
 Fassadeneinschnitte werden nicht berücksichtigt, wenn der Einschnitt
-nicht mindestens 4,00 m lang ist oder 1/4 der Fassadenlänge beträgt. 31)
+nicht mindestens 4,00 m lang ist oder 1/4 der Fassadenlänge beträgt. 32)
 § 52a IVHB *
 Gebäudelänge
 1
-Die Gebäudelänge ist die längere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst.32)
+Die Gebäudelänge ist die längere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst.33)
 § 52b IVHB *
 Gebäudebreite
 1
-Die Gebäudebreite ist die kürzere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst.33)
+Die Gebäudebreite ist die kürzere Seite des flächenkleinsten Rechtecks, welches die projizierte Fassadenlinie umfasst.34)
 § 52c IVHB *
 Gebäudehöhe
 1
 Die Gebäudehöhe ist der grösste Höhenunterschied zwischen der Schnittlinie
 der giebelseitigen Fassadenflucht mit der Oberkante der Dachkonstruktion und
-der dazugehörigen Fassadenlinie.34)
-
-29) Vgl. Anhang 1, S. 1.
-30) Vgl. Anhang 1, S. 2.
-31) Vgl. Anhang 1, S. 3.
-32) Vgl. Anhang 2, S. 1.
-33) Vgl. Anhang 2, S. 1.
-34) Vgl. Anhang 2, S. 2.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-37
-
-400.11
-
+der dazugehörigen Fassadenlinie.35)
 § 52d IVHB *
 Kniestockhöhe
 1
 Die Kniestockhöhe ist der Höhenunterschied zwischen der Oberkante des
 Dachgeschossbodens im Rohbau und der Schnittlinie der Fassadenflucht mit
-der Oberkante der Dachkonstruktion.35)
+der Oberkante der Dachkonstruktion.36)
+
+30) Vgl. Anhang 1, S. 1.
+31) Vgl. Anhang 1, S. 2.
+32) Vgl. Anhang 1, S. 3.
+33) Vgl. Anhang 2, S. 1.
+34) Vgl. Anhang 2, S. 1.
+35) Vgl. Anhang 2, S. 2.
+36) Vgl. Anhang 2, S. 3 und 4.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+38
+
+400.11
+
 § 52e IVHB *
 Lichte Höhe
 1
@@ -1900,7 +1942,7 @@ Nutzbarkeit eines Geschosses durch die Balkenlage bestimmt wird.
 Vollgeschosse
 1
 Vollgeschosse sind alle Geschosse von Gebäuden ausser Unter-, Dach- und
-Attikageschosse.36)
+Attikageschosse.37)
 2
 Bei zusammengebauten Gebäuden und bei Gebäuden, die in der Höhe oder
 in der Situation gestaffelt sind, wird die Vollgeschosszahl für jeden Gebäudeteil
@@ -1910,7 +1952,7 @@ Untergeschosse
 1
 Untergeschosse sind Geschosse, bei denen die Oberkante des fertigen Bodens, gemessen in der Fassadenflucht, im Mittel höchstens bis zum zulässigen
 Mass über die Fassadenlinie hinausragt. Das Mittel ergibt sich aus dem Durchschnitt der maximalen Untergeschosshöhen je Fassadenflucht über dem
-massgebenden Terrain.37)
+massgebenden Terrain.38)
 2
 Untergeschosse dürfen, sofern die Gemeinde nichts anderes vorsieht, in
 Hanglage maximal 1,20 m und in der Ebene maximal 80 cm über das massgebende, respektive über das tiefer gelegte Terrain hinausragen.
@@ -1921,63 +1963,18 @@ Fassadenlinie betragen und maximal 1 m tief sein.
 Dachgeschosse
 1
 Dachgeschosse sind Geschosse, deren Kniestockhöhen das zulässige Mass
-von 1,20 m nicht überschreiten.38)
-
-35) Vgl. Anhang 2, S. 3 und 4.
-36) Vgl. Anhang 2, S. 5.
-37) Vgl. Anhang 2, S. 5.
-38) Vgl. Anhang 2, S. 4 und 5.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-38
-
-400.11
-
+von 1,20 m nicht überschreiten.39)
 § 52i IVHB *
 Attikageschosse
 1
 Attikageschosse sind auf Flachdächern aufgesetzte, zusätzliche Geschosse.
 Das Attikageschoss muss, soweit die Gemeinde nichts anderes vorsieht, bei
-mindestens einer ganzen Fassade gegenüber dem darunter liegenden Geschoss um 3 m zurückversetzt sein und darf maximal 50 % der darunter liegenden Fläche umfassen.39)
-§ 52j IVHB *
-Fassadenhöhe
-1
-Die Fassadenhöhe ist der grösste Höhenunterschied zwischen der Schnittlinie der Fassadenflucht mit der Oberkante der Dachkonstruktion und der dazu gehörigen Fassadenlinie.40)
-§ 53a IVHB *
-Fassadenflucht
-1
-Die Fassadenflucht ist die Mantelfläche, gebildet aus den lotrechten Geraden
-durch die äussersten Punkte des Baukörpers über dem massgebenden Terrain: Vorspringende und unbedeutend rückspringende Gebäudeteile werden
-nicht berücksichtigt.41)
-§ 53b IVHB *
-Fassadenlinie
-1
-Die Fassadenlinie ist die Schnittlinie von Fassadenflucht und massgebendem
-Terrain.42)
-§ 53c IVHB *
-Projizierte Fassadenlinie
-1
-Die projizierte Fassadenlinie ist die Projektion der Fassadenlinie auf die Ebene der amtlichen Vermessung.43)
-§ 57 IVHB *
-Klein- und Anbauten
-1
-Kleinbauten sind freistehende Gebäude, die in ihren Dimensionen die zulässigen Masse nicht überschreiten und die nur Nebennutzflächen enthalten. 44)
-2
-Anbauten sind mit einem anderen Gebäude zusammengebaut, überschreiten
-in ihren Dimensionen die zulässigen Masse nicht und enthalten nur Nebennutzflächen.
-3
-Eingeschossige Kleinbauten wie Garagen, Schöpfe und andere dürfen beliebig nahe zu einer Hauptbaute auf derselben Parzelle oder mit schriftlicher Zu stimmung des Nachbarn beliebig nahe an die Grenze gestellt werden, wenn:
-a.
-die Baute nicht mit einem Hauptbau verbunden ist,
-39) Vgl. Anhang 2, S. 5 und 6.
-40) Vgl. Anhang 2, S. 2.
-41) Vgl. Anhang 2, S. 7.
-42) Vgl. Anhang 2, S. 7.
-43) Vgl. Anhang 2, S. 8.
-44) Vgl. Anhang 2, S. 9.
+mindestens einer ganzen Fassade gegenüber dem darunter liegenden Geschoss um 3 m zurückversetzt sein und darf maximal 50 % der darunter liegenden Fläche umfassen.40)
+
+37) Vgl. Anhang 2, S. 5.
+38) Vgl. Anhang 2, S. 5.
+39) Vgl. Anhang 2, S. 4 und 5.
+40) Vgl. Anhang 2, S. 5 und 6.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1987,15 +1984,58 @@ GS 33.0340
 
 400.11
 
+§ 52j IVHB *
+Fassadenhöhe
+1
+Die Fassadenhöhe ist der grösste Höhenunterschied zwischen der Schnittlinie der Fassadenflucht mit der Oberkante der Dachkonstruktion und der dazu gehörigen Fassadenlinie.41)
+§ 53a IVHB *
+Fassadenflucht
+1
+Die Fassadenflucht ist die Mantelfläche, gebildet aus den lotrechten Geraden
+durch die äussersten Punkte des Baukörpers über dem massgebenden Terrain: Vorspringende und unbedeutend rückspringende Gebäudeteile werden
+nicht berücksichtigt.42)
+§ 53b IVHB *
+Fassadenlinie
+1
+Die Fassadenlinie ist die Schnittlinie von Fassadenflucht und massgebendem
+Terrain.43)
+§ 53c IVHB *
+Projizierte Fassadenlinie
+1
+Die projizierte Fassadenlinie ist die Projektion der Fassadenlinie auf die Ebene der amtlichen Vermessung.44)
+§ 57 IVHB *
+Klein- und Anbauten
+1
+Kleinbauten sind freistehende Gebäude, die in ihren Dimensionen die zulässigen Masse nicht überschreiten und die nur Nebennutzflächen enthalten. 45)
+2
+Anbauten sind mit einem anderen Gebäude zusammengebaut, überschreiten
+in ihren Dimensionen die zulässigen Masse nicht und enthalten nur Nebennutzflächen.
+3
+Eingeschossige Kleinbauten wie Garagen, Schöpfe und andere dürfen beliebig nahe zu einer Hauptbaute auf derselben Parzelle oder mit schriftlicher Zu stimmung des Nachbarn beliebig nahe an die Grenze gestellt werden, wenn:
+a.
+die Baute nicht mit einem Hauptbau verbunden ist,
 b.
-c.
-
 die Baute nicht dem Wohnzweck dient,
+c.
 die Grundfläche von 36 m² für Garagen bzw. von 20 m² für die übrigen
 Kleinbauten nicht überschritten wird,
 d.
 die Fassadenhöhe der gegen die Hauptbaute oder den Nachbarn gerichteten Gebäudewand 2,5 m nicht überschreitet.
-4
+
+41) Vgl. Anhang 2, S. 2.
+42) Vgl. Anhang 2, S. 7.
+43) Vgl. Anhang 2, S. 7.
+44) Vgl. Anhang 2, S. 8.
+45) Vgl. Anhang 2, S. 9.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+40
+
+400.11
+
 Stimmt ein Nachbar einer Klein- oder Anbaute mit geringerem Grenzabstand
 zu, erhält er gleichzeitig das Recht, eine vergleichbare Baute mit demselben
 Grenzabstand an der gegenüberliegenden Stelle auf seiner Parzelle zu errichten.
@@ -2005,12 +2045,14 @@ RBG).
 6
 Der Grenzabstand von Schwimmbassins darf ohne schriftliche Zustimmung
 der Nachbarschaft nicht weniger als 2 m betragen.
+4
+
 4.3.2 IVHB Unterirdische Bauten *
 § 65 IVHB *
 Unterirdische Bauten und deren Abstand zum Nachbarn
 1
 Unterirdische Bauten, die entlang der Nachbargrenze unterhalb des massgebenden Terrains liegen, können an oder mit schriftlicher Zustimmung des
-Nachbarn auf die Grenze gestellt werden.45)
+Nachbarn auf die Grenze gestellt werden.46)
 2
 Unterirdische Bauten sind Gebäude, die mit Ausnahme der Erschliessung sowie der Geländer und Brüstungen, vollständig unter dem massgebenden, respektive unter dem tiefer gelegten Terrain liegen.
 3
@@ -2026,13 +2068,14 @@ Gebäude an Grenzen
 3
 Die Baubewilligungsbehörde kann bei eingeschossigen Klein- oder Anbauten
 Ausnahmen gestatten.
-45) Vgl. Anhang 1, S. 7, und Anhang 2, S. 9.
+
+46) Vgl. Anhang 1, S. 7, und Anhang 2, S. 9.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
 
-40
+41
 
 400.11
 
@@ -2042,16 +2085,16 @@ Aufhebung bisherigen Rechts
 1
 Durch diese Verordnung werden aufgehoben:
 a.
-die Regierungsverordnung vom 30. Dezember 1968 46) über die Baupolizeivorschriften;
+die Regierungsverordnung vom 30. Dezember 1968 47) über die Baupolizeivorschriften;
 b.
-Verordnung vom 19. Mai 199247) über die Reduktionsfaktoren für Autoparkplätze.
+Verordnung vom 19. Mai 199248) über die Reduktionsfaktoren für Autoparkplätze.
 § 99
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-46) GS 23.776, SGS 400.11
-47) GS 31.54, SGS 400.13
+47) GS 23.776, SGS 400.11
+48) GS 31.54, SGS 400.13
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2059,7 +2102,7 @@ GS 33.0340
 
 400.11
 
-41
+42
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -2458,7 +2501,7 @@ GS 33.0340
 
 400.11
 
-42
+43
 Beschluss
 
 Inkraft seit
@@ -2885,7 +2928,7 @@ GS 33.0340
 
 400.11
 
-43
+44
 Beschluss
 
 Inkraft seit
@@ -3312,7 +3355,7 @@ GS 33.0340
 
 400.11
 
-44
+45
 Beschluss
 
 Inkraft seit
@@ -3363,13 +3406,93 @@ eingefügt
 
 GS 2023.034
 
+20.06.2023
+
+01.09.2023
+
+§ 80 Abs. 2
+
+eingefügt
+
+GS 2023.047
+
+20.06.2023
+
+01.09.2023
+
+§ 87
+
+Titel geändert
+
+GS 2023.047
+
+20.06.2023
+
+01.09.2023
+
+§ 87 Abs. 3, lit. e.
+
+geändert
+
+GS 2023.047
+
+20.06.2023
+
+01.09.2023
+
+§ 87 Abs. 3, lit. f.
+
+geändert
+
+GS 2023.047
+
+20.06.2023
+
+01.09.2023
+
+§ 87 Abs. 3, lit. h.
+
+geändert
+
+GS 2023.047
+
+20.06.2023
+
+01.09.2023
+
+§ 87 Abs. 3, lit. i.
+
+eingefügt
+
+GS 2023.047
+
+20.06.2023
+
+01.09.2023
+
+§ 87 Abs. 3, lit. j.
+
+eingefügt
+
+GS 2023.047
+
+20.06.2023
+
+01.09.2023
+
+§ 94b
+
+eingefügt
+
+GS 2023.047
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
 
 400.11
 
-45
+46
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3768,7 +3891,7 @@ GS 33.0340
 
 400.11
 
-46
+47
 Element
 
 Beschluss
@@ -4195,7 +4318,7 @@ GS 33.0340
 
 400.11
 
-47
+48
 Element
 
 Beschluss
@@ -4216,6 +4339,16 @@ geändert
 
 GS 37.1037
 
+§ 80 Abs. 2
+
+20.06.2023
+
+01.09.2023
+
+eingefügt
+
+GS 2023.047
+
 Titel 5.6
 
 11.09.2012
@@ -4225,6 +4358,36 @@ Titel 5.6
 geändert
 
 GS 37.1037
+
+§ 87
+
+20.06.2023
+
+01.09.2023
+
+Titel geändert
+
+GS 2023.047
+
+§ 87 Abs. 3, lit. e.
+
+20.06.2023
+
+01.09.2023
+
+geändert
+
+GS 2023.047
+
+§ 87 Abs. 3, lit. f.
+
+20.06.2023
+
+01.09.2023
+
+geändert
+
+GS 2023.047
 
 § 87 Abs. 3, lit. g.
 
@@ -4245,6 +4408,36 @@ GS 2017.045
 eingefügt
 
 GS 2017.045
+
+§ 87 Abs. 3, lit. h.
+
+20.06.2023
+
+01.09.2023
+
+geändert
+
+GS 2023.047
+
+§ 87 Abs. 3, lit. i.
+
+20.06.2023
+
+01.09.2023
+
+eingefügt
+
+GS 2023.047
+
+§ 87 Abs. 3, lit. j.
+
+20.06.2023
+
+01.09.2023
+
+eingefügt
+
+GS 2023.047
 
 § 93a
 
@@ -4345,6 +4538,16 @@ GS 2022.054
 geändert
 
 GS 2022.054
+
+§ 94b
+
+20.06.2023
+
+01.09.2023
+
+eingefügt
+
+GS 2023.047
 
 Titel 7
 
@@ -4536,6 +4739,23 @@ eingefügt
 
 GS 2014.106
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+400.11
+
+49
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 53b IVHB
 
 02.12.2014
@@ -4615,23 +4835,6 @@ Titel 8
 eingefügt
 
 GS 2014.106
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-400.11
-
-48
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Anhang 1
 
