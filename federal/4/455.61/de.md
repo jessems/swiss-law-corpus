@@ -4,8 +4,8 @@ sr: "455.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/563"
 title: "Verordnung vom 1. September 2010 über das Informationssystem im Bereich der Tierversuche (Animex-ch-Verordnung)"
 lang: "de"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20220201/de/xml/fedlex-data-admin-ch-eli-cc-2010-563-20220201-de-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2010-563-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Verordnung<br>über das Informationssystem <br>im Bereich der Tierversuche
 
-(Animex-ch-Verordnung)**[^1]**
+(Animex-ch-Verordnung)[^1]
 
-vom 1. September 2010 (Stand am 1. Februar 2022)
+vom 1. September 2010 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -127,7 +127,7 @@ Das Informationssystem Animex-ch umfasst:[^9]
 
 Das Informationssystem Animex-ch enthält folgende Arten von Daten:[^12]
 
-- a. *Stammdaten über Personen, I**nstitute**, Laboratorien und Versuc**hstierhaltu**n**gen:* Daten, die die Grundlage für den Systemzugriff bilden oder der Identifikation der Personen, Institute, Laboratorien und Versuchstierhaltungen dienen;
+- a. *Stammdaten über Personen, Institute**, Laboratorien und Versuchstierhaltungen:* Daten, die die Grundlage für den Systemzugriff bilden oder der Identifikation der Personen, Institute, Laboratorien und Versuchstierhaltungen dienen;
 - b.[^13] *Vollzugsdaten*: Gesuche, Bewilligungen und andere Entscheide, Berichte, Meldungen, Kontrollergebnisse sowie allfällige administrative Anweisungen, Rückfragen und Rückantworten im Rahmen des Bewilligungs- und des Überwachungsverfahrens für Tierversuche und Versuchstierhaltungen, Unterlagen zur Verwaltung der Aus- und Weiterbildungsnachweise sowie Verweise auf weitere kantonale Verfügungen im Bereich Tierversuche und Versuchstierhaltungen;
 - c.[^14] *Systemdaten*: Daten, die der Verwaltung und der Anpassung des Informationssystems an die Vollzugsbedürfnisse dienen: Referenzlisten nach Anhang 1 Ziffer 4, Profile, Informationsmaterial, Textbausteine, Hilfetexte und ähnliche Daten;
 - d.[^15] *Historisierungsdaten:* Daten, die die Nachverfolgung von Änderungen eines Gesuchs, einer Bewilligung, eines Entscheids, eines Berichts, einer Meldung oder von Anwenderrollen im System ermöglichen.
@@ -240,9 +240,9 @@ Das BLV und die kantonalen Behörden sorgen dafür, dass die Bestimmungen zum Da
 
 ###### Art. 18 Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der Personen, über die im Informationssystem Animex-ch Daten bearbeitet werden, insbesondere das Auskunfts-, das Berichtigungs- und das Löschungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^24] über den Datenschutz.
+<sup>1</sup> Die Rechte der Personen, über die im Animex-ch Daten bearbeitet werden, insbesondere das Auskunfts-, das Berichtigungs- und das Vernichtungsrecht, richten sich nach dem Datenschutzgesetz vom 25. September 2020[^24].[^25]
 
-<sup>2</sup> Will eine betroffene Person Rechte geltend machen, so muss sie sich über ihre Identität ausweisen und ein schriftliches Gesuch bei der Vollzugsbehörde des Kantons, in dem sie ihren Wohnsitz hat, oder beim BLV einreichen.
+<sup>2</sup> Will eine betroffene Person Rechte geltend machen, so muss sie in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^26] ein Gesuch bei der Vollzugsbehörde des Kantons, in dem sie ihren Wohnsitz hat, oder beim BLV einreichen.[^27]
 
 <sup>3</sup> Die jeweilige kantonale Behörde und das BLV informieren sich gegenseitig über eingegangene Gesuche.
 
@@ -252,17 +252,17 @@ Das Institut, das Laboratorium, die Versuchstierhaltung oder die Behörde, welch
 
 ###### Art. 20 Informatiksicherheit
 
-<sup>1</sup> Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Cyberrisikenverordnung vom 27. Mai 2020[^25].[^26]
+<sup>1</sup> Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Cyberrisikenverordnung vom 27. Mai 2020[^28].[^29]
 
 <sup>2</sup> Das BLV sorgt dafür, dass die Bestimmungen über die Informatiksicherheit Teil der Nutzungsvereinbarungen mit den Kantonen und mit den Instituten, Laboratorien und Versuchstierhaltungen sowie Teil der Vereinbarungen mit den Leistungserbringern sind.
 
 <sup>3</sup> Die Kantone sorgen für die Informatiksicherheit in der kantonalen Behörde und bei den Mitgliedern der kantonalen Tierversuchskommission.
 
-###### Art. 21[^27] Aufbewahrung, Archivierung und Vernichtung der Daten
+###### Art. 21[^30] Aufbewahrung, Archivierung und Vernichtung der Daten
 
 <sup>1</sup> Die Daten des Informationssystems Animex-ch dürfen längstens 30 Jahre im Informationssystem aufbewahrt werden.
 
-<sup>2</sup> Die Archivierung richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^28].
+<sup>2</sup> Die Archivierung richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^31].
 
 <sup>3</sup> Anonymisierte Daten dürfen über die Frist nach Absatz 1 hinaus im Informationssystem aufbewahrt werden.
 
@@ -270,7 +270,7 @@ Das Institut, das Laboratorium, die Versuchstierhaltung oder die Behörde, welch
 
 ###### Art. 22 Gebühren
 
-Die Gebühren für die Benützung des Informationssystems Animex-ch richten sich nach Artikel 24*b* der Gebührenverordnung BLV vom 30. Oktober 1985[^29].
+Die Gebühren für die Benützung des Informationssystems Animex-ch richten sich nach Artikel 24*b* der Gebührenverordnung BLV vom 30. Oktober 1985[^32].
 
 ###### Art. 23 Kosten für kantonsspezifische Funktionalitäten
 
@@ -280,7 +280,7 @@ Kosten für spezielle kantonsspezifische Funktionalitäten im Informationssystem
 
 ###### Art. 24 Vollzug
 
-Das Eidgenössische Departement des Innern[^30] kann Ausführungsvorschriften erlassen.
+Das Eidgenössische Departement des Innern[^33] kann Ausführungsvorschriften erlassen.
 
 ###### Art. 25 Änderung bisherigen Rechts
 
@@ -295,7 +295,7 @@ Die Änderung bisherigen Rechts wird in Anhang 2 geregelt.
 Es treten am 1. Januar 2012 in Kraft:
 
 - a. Artikel 22;
-- b. Artikel 24*b* der Verordnung vom 30. Oktober 1985[^31] über die Gebühren des Bundesamtes für Veterinärwesen in der Fassung von Anhang 2 Ziffer 2 der vorliegenden Verordnung.
+- b. Artikel 24*b* der Verordnung vom 30. Oktober 1985[^34] über die Gebühren des Bundesamtes für Veterinärwesen in der Fassung von Anhang 2 Ziffer 2 der vorliegenden Verordnung.
 
 Anhang 1
 
@@ -389,46 +389,46 @@ Haben während eines Bearbeitungsschrittes mehrere Personen ein Mutationsrecht, 
 | 5.1 | Angaben zum Institut, Laboratorium oder zur Versuchstierhaltung (Art. 10 Abs. 1 Bst. a) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.1.1 | Name, Adresse, eidgenössischer Gebäudeidentifikator, Sprache, Telefon, Fax, E-Mail | INST, VH, KT | X | R | R | R | R | R | R | R | R | R | W | R | W | R |
 | 5.2 | Angaben zur Person (Art. 10 Abs. 1 Bst. a) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.2.1 | Anrede, Name, Vorname, Geburtsdatum, Büro-Nr., Tel., Fax, Mobiltelefon, E-Mail, Systemrollen, <br>Anerkennungen, Titel, Funktion, Aus- und Weiterbildungen, Gebäude | INST, VH, KT | X | W | R[^32] | W | R[^33] | R[^34] | R[^35] | R[^36] | W | W | W | R[^37] | W | W |
+| 5.2.1 | Anrede, Name, Vorname, Geburtsdatum, Büro-Nr., Tel., Fax, Mobiltelefon, E-Mail, Systemrollen, <br>Anerkennungen, Titel, Funktion, Aus- und Weiterbildungen, Gebäude | INST, VH, KT | X | W | R[^35] | W | R[^36] | R[^37] | R[^38] | R[^39] | W | W | W | R[^40] | W | W |
 | 5.2.2 | Zugehörigkeit zum Institut, Laboratorium oder zur Versuchstierhaltung und untergeordnete Rolle von <br>Mitarbeitenden im eigenen Bereich | INST, VH, KT | X | W | R | W | R | R | R | R | W | W | W | R | W | W |
 | 5.3 | Daten betreffend Bewilligungen von Tierversuchen (Art. 10 Abs. 1 Bst. b und Abs. 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.3.1 | Gesuch (Form-A; inkl. Beilagen) während der Entwurfsphase beim Institut oder Laboratorium | INST | X | – | – | W | W | – | W | – | W[^38] | – | – | – | – | – |
-| 5.3.2 | Einreichen des Gesuchs bei <br>der kantonalen Behörde | INST | X[^39] | – | – | W[^40] | W[^41] | – | – | – | W | – | – | – | – | – |
-| 5.3.3 | Eingereichtes Gesuch bei <br>der kantonalen Behörde (Form-A; inkl. Beilagen) | KT | X | – | – | R | R | – | R | – | R | – | W[^42] | – | – | – |
+| 5.3.1 | Gesuch (Form-A; inkl. Beilagen) während der Entwurfsphase beim Institut oder Laboratorium | INST | X | – | – | W | W | – | W | – | W[^41] | – | – | – | – | – |
+| 5.3.2 | Einreichen des Gesuchs bei <br>der kantonalen Behörde | INST | X[^42] | – | – | W[^43] | W[^44] | – | – | – | W | – | – | – | – | – |
+| 5.3.3 | Eingereichtes Gesuch bei <br>der kantonalen Behörde (Form-A; inkl. Beilagen) | KT | X | – | – | R | R | – | R | – | R | – | W[^45] | – | – | – |
 | 5.3.4 | Arbeitsnotizen CO | KT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
-| 5.3.5 | Rückfragen/Anweisungen zu <br>Form-A durch die kantonale Behörde oder die kantonale Tierversuchskommission (Kommission) | KT, KOM | – | – | – | – | – | – | – | – | – | – | W | W[^43] | – | – |
+| 5.3.5 | Rückfragen/Anweisungen zu <br>Form-A durch die kantonale Behörde oder die kantonale Tierversuchskommission (Kommission) | KT, KOM | – | – | – | – | – | – | – | – | – | – | W | W[^46] | – | – |
 | 5.3.6 | Rückfragen/Anweisungen zu <br>Form-A zur Beantwortung/Bearbeitung bei Institut oder Laboratorium | INST | X | – | – | W | W | – | W | – | W | – | R | R | – | – |
 | 5.3.7 | Prüfauftrag an die Kommission (inkl. Beilagen) | KT | – | – | – | – | – | – | – | – | – | – | W | R | – | – |
 | 5.3.8 | Entscheidantrag durch die Kommission an die kantonale Behörde (inkl. Beilagen) | KOM | – | – | – | – | – | – | – | – | – | – | R | W | – | – |
-| 5.3.9 | Bearbeitung Entscheid zu Tierversuch durch die kantonale Behörde (Form-AB; inkl. Beilagen) | KT | – | – | – | – | – | – | – | – | – | – | W[^44] | – | – | – |
-| 5.3.10 | Eröffnung Entscheid zu Tierversuch (Form-AB; inkl. Form-A, Beilagen und Antrag der Kommission) | KT | X | R[^45] | – | R | R | – | R | – | R | – | W[^46] | R[^47] | R[^48] | – |
+| 5.3.9 | Bearbeitung Entscheid zu Tierversuch durch die kantonale Behörde (Form-AB; inkl. Beilagen) | KT | – | – | – | – | – | – | – | – | – | – | W[^47] | – | – | – |
+| 5.3.10 | Eröffnung Entscheid zu Tierversuch (Form-AB; inkl. Form-A, Beilagen und Antrag der Kommission) | KT | X | R[^48] | – | R | R | – | R | – | R | – | W[^49] | R[^50] | R[^51] | – |
 | 5.3.11 | Arbeitsnotizen FVO | BLV | – | – | – | – | – |  |  |  | – | – | – | – | W | – |
 | 5.4 | Daten betreffend Bewilligungen von Versuchstierhaltungen und vereinfachte Bewilligungen zum Erzeugen <br>von gentechnisch veränderten Tieren mit anerkannten Methoden (Art. 10 Abs. 1 Bst. b und 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.4.1 | Gesuch (Form-H oder Form-G inkl. Beilagen) während der Entwurfsphase bei der Versuchstierhaltung | VH | X | W | R | – | – | R[^49] | – | R[^50] | – | W | – | – | – | – |
-| 5.4.2 | Einreichen des Gesuchs bei <br>der kantonalen Behörde | VH | – | W | – | – | – | – | – | – | – | W[^51] | – | – | – | – |
-| 5.4.3 | Eingereichtes Gesuch bei <br>der kantonalen Behörde <br>(inkl. Beilagen) | VH | X | R | R | – | – | R[^52] | – | R[^53] | – | R | R | R | – | – |
+| 5.4.1 | Gesuch (Form-H oder Form-G inkl. Beilagen) während der Entwurfsphase bei der Versuchstierhaltung | VH | X | W | R | – | – | R[^52] | – | R[^53] | – | W | – | – | – | – |
+| 5.4.2 | Einreichen des Gesuchs bei <br>der kantonalen Behörde | VH | – | W | – | – | – | – | – | – | – | W[^54] | – | – | – | – |
+| 5.4.3 | Eingereichtes Gesuch bei <br>der kantonalen Behörde <br>(inkl. Beilagen) | VH | X | R | R | – | – | R[^55] | – | R[^56] | – | R | R | R | – | – |
 | 5.4.4 | Arbeitsnotizen CO | KT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
 | 5.4.5 | Bearbeitung Entscheid zu Versuchstierhaltung durch die kantonale Behörde (inkl. Beilagen) | KT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
-| 5.4.6 | Eröffnung Entscheid zu Versuchstierhaltung (Form-HB oder Form-GB inkl. Form-H oder Form-G und Beilagen) | KT | X | R | R | – | – | R | – | R | – | R | W[^54] | R[^55] | R | – |
+| 5.4.6 | Eröffnung Entscheid zu Versuchstierhaltung (Form-HB oder Form-GB inkl. Form-H oder Form-G und Beilagen) | KT | X | R | R | – | – | R | – | R | – | R | W[^57] | R[^58] | R | – |
 | 5.4.7 | Arbeitsnotizen FVO | BLV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.5 | Daten betreffend Entscheid über die Zulässigkeit belasteter Linien und Stämme (Art. 10 Abs. 1 Bst. b und 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.5.1 | Meldung (Form-M) über belastete Tierlinien und -stämme während der Entwurfsphase beim Institut oder Laboratorium oder bei der Versuchstierhaltung (inkl. Beilagen) | VH, INST | X | W | W | W[^56] | W[^57] | W | W[^58] | W | W[^59] | W | – | – | – | – |
-| 5.5.2 | Einreichen der Meldung über belastete Tierlinien und -stämme bei der kantonalen Behörde | VH | – | W | – | – | – | – | – | – | W[^60] | W[^61] | – | – | – | – |
-| 5.5.3 | Eingereichte Meldung über belastete Tierlinien und -stämme bei der kantonalen Behörde (inkl. Beilagen) | VH | X | R | R | R[^62] | R[^63] | R | R[^64] | R | R[^65] | R | R | – | – | – |
+| 5.5.1 | Meldung (Form-M) über belastete Tierlinien und -stämme während der Entwurfsphase beim Institut oder Laboratorium oder bei der Versuchstierhaltung (inkl. Beilagen) | VH, INST | X | W | W | W[^59] | W[^60] | W | W[^61] | W | W[^62] | W | – | – | – | – |
+| 5.5.2 | Einreichen der Meldung über belastete Tierlinien und -stämme bei der kantonalen Behörde | VH | – | W | – | – | – | – | – | – | W[^63] | W[^64] | – | – | – | – |
+| 5.5.3 | Eingereichte Meldung über belastete Tierlinien und -stämme bei der kantonalen Behörde (inkl. Beilagen) | VH | X | R | R | R[^65] | R[^66] | R | R[^67] | R | R[^68] | R | R | – | – | – |
 | 5.5.4 | Arbeitsnotizen CO | KT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
 | 5.5.5 | Anweisungen zur Meldung durch die kantonale Behörde oder die Kommission | KT, KOM | – | – | – | – | – | – | – | – | – | – | W | W | – | – |
-| 5.5.6 | Anweisungen zur Bearbeitung beim Institut, Laboratorium oder bei der Versuchstierhaltung | VH, INST | X | W | W | W[^66] | W[^67] | W | W[^68] | W | W[^69] | W | R | R | – | – |
-| 5.5.7 | Prüfauftrag an die Kommission (inkl. Beilagen) | KT | – | – | – | – | – | – | – | – | – | – | W[^70] | R | – | – |
+| 5.5.6 | Anweisungen zur Bearbeitung beim Institut, Laboratorium oder bei der Versuchstierhaltung | VH, INST | X | W | W | W[^69] | W[^70] | W | W[^71] | W | W[^72] | W | R | R | – | – |
+| 5.5.7 | Prüfauftrag an die Kommission (inkl. Beilagen) | KT | – | – | – | – | – | – | – | – | – | – | W[^73] | R | – | – |
 | 5.5.8 | Entscheidantrag durch die Kommission an die kantonale Behörde (inkl. Beilagen) | KOM | – | – | – | – | – | – | – | – | – | – | R | W | – | – |
 | 5.5.9 | Bearbeitung Entscheid zu belasteten Tierlinien und -stämmen durch die kantonale Behörde (inkl. Beilagen) | KT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
-| 5.5.10 | Eröffnung Entscheid zu belasteten Tierlinien und -stämmen (Form-MB, inkl. Meldung, Beilagen und Antrag der Tierversuchskommission) | KT | X | R | R | R[^71] | R[^72] | R | R[^73] | R | R[^74] | R | W[^75] | R[^76] | R[^77] | – |
+| 5.5.10 | Eröffnung Entscheid zu belasteten Tierlinien und -stämmen (Form-MB, inkl. Meldung, Beilagen und Antrag der Tierversuchskommission) | KT | X | R | R | R[^74] | R[^75] | R | R[^76] | R | R[^77] | R | W[^78] | R[^79] | R[^80] | – |
 | 5.5.11 | Arbeitsnotizen FVO | BLV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.6 | Daten betreffend Überwachung von Tierversuchen und Versuchstierhaltungen (Art. 10 Abs. 1 Bst. b und 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.6.1 | Inspektionsplanung (Datum, Inspektorinnen/Inspektoren, Betriebe etc.) | KT | – | – | – | – | – | – | – | – | – | – | W | R | – | – |
-| 5.6.2 | Inspektionsbericht inkl. festgestellte Mängel (inkl. Beilagen) | KT, KOM | X | R | R | R | R | R | R | R | R | R | W | W[^78] | – | – |
+| 5.6.2 | Inspektionsbericht inkl. festgestellte Mängel (inkl. Beilagen) | KT, KOM | X | R | R | R | R | R | R | R | R | R | W | W[^81] | – | – |
 | 5.6.3 | Verfügung | KT | X | R | R | R | R | R | R | R | R | R | W | R | R | – |
-| 5.6.4 | Angaben zur Aus- und Weiterbildung (inkl. Beilagen) | INST, VH, KT, KOM | X | W | W | W | W | W | W | W | W | W | W | W[^79] | W[^80] | R |
-| 5.6.5 | Prüfung/Annahme der Aus- und Weiterbildungsnachweise | KT | X | R | R | R | R | R | R | R | R | R | W[^81] | R | W[^82] | R |
+| 5.6.4 | Angaben zur Aus- und Weiterbildung (inkl. Beilagen) | INST, VH, KT, KOM | X | W | W | W | W | W | W | W | W | W | W | W[^82] | W[^83] | R |
+| 5.6.5 | Prüfung/Annahme der Aus- und Weiterbildungsnachweise | KT | X | R | R | R | R | R | R | R | R | R | W[^84] | R | W[^85] | R |
 | 5.7 | Daten aus den Berichten über Tierversuche (Art. 10 Abs. 1 Bst. b und 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.7.1 | Bericht während der Entwurfsphase beim Institut oder Laboratorium <br>(Report-AC; inkl. Beilagen) | INST | X | – | – | W | W | – | W | – | W | – | – | – | – | – |
 | 5.7.2 | Einreichen des Berichts bei <br>der kantonalen Behörde | INST | – | – | – | W | – | – | – | – | W | – | – | – | – | – |
@@ -436,11 +436,11 @@ Haben während eines Bearbeitungsschrittes mehrere Personen ein Mutationsrecht, 
 | 5.7.4 | Rückfragen durch <br>die kantonale Behörde | KT | – | – | – | – | – | – | – | – | – | – | W | – |  | – |
 | 5.7.5 | Korrekturen durch Institut, Laboratorium | INST | X | – | – | W | W | – | W | – | W | – | R | R | – | – |
 | 5.7.6 | Korrekturen zur Statistik durch CO | KT | X | – | – | R | R | – | R | – | R | – | W | R | – | – |
-| 5.7.7 | Freigabe des Berichts durch <br>die kantonale Behörde inkl. Korrekturmöglichkeit | KT | X | – | – | R | R | – | R | – | R | – | W[^83] | R[^84] | R | – |
+| 5.7.7 | Freigabe des Berichts durch <br>die kantonale Behörde inkl. Korrekturmöglichkeit | KT | X | – | – | R | R | – | R | – | R | – | W[^86] | R[^87] | R | – |
 | 5.7.8 | Arbeitsnotizen FVO | BLV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.7.9 | Rückfragen durch das BLV | BLV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.7.10 | Korrekturen zur Statistik durch FVO | BLV | X | – | – | R | R | – | R | – | R | – | R | R | W | – |
-| 5.7.11 | Freigabe des Berichtes durch FVO | BLV | X | – | – | R | R | – | R | – | R | – | R[^85] | R[^86] | W | – |
+| 5.7.11 | Freigabe des Berichtes durch FVO | BLV | X | – | – | R | R | – | R | – | R | – | R[^88] | R[^89] | W | – |
 | 5.8 | Daten aus den Berichten über Versuchstierhaltungen (Art. 10 Abs. 1 Bst. b und 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.8.1 | Bericht während der Entwurfsphase bei der Versuchstierhaltung (Report-HC; inkl. Beilagen) | VH | X | W | R | – | – | W | – | W | – | W | – | – | – | – |
 | 5.8.2 | Einreichen des Berichts bei <br>der kantonalen Behörde | VH | – | W | – | – | – | – | – | – | – | W | – | – | – | – |
@@ -448,18 +448,18 @@ Haben während eines Bearbeitungsschrittes mehrere Personen ein Mutationsrecht, 
 | 5.8.4 | Rückfragen durch die kantonale Behörde | KT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
 | 5.8.5 | Korrekturen durch die Versuchstierhaltung | VH | X | W | R | – | – | W | – | W | – | W | R | R | – | – |
 | 5.8.6 | Korrekturen zur Statistik durch CO | KT | X | R | R | – | – | R | – | R | – | R | W | R | – | – |
-| 5.8.7 | Freigabe des Berichts durch die kantonale Behörde inkl. Korrekturmöglichkeit | KT | X | R | R | – | – | R | – | R | – | R | W[^87] | R[^88] | R | – |
+| 5.8.7 | Freigabe des Berichts durch die kantonale Behörde inkl. Korrekturmöglichkeit | KT | X | R | R | – | – | R | – | R | – | R | W[^90] | R[^91] | R | – |
 | 5.8.8 | Rückfragen durch FVO | BLV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.8.9 | Korrekturen zur Statistik durch FVO | BLV | X | R | R | – | – | R | – | R | – | R | R | R | W | – |
-| 5.8.10 | Freigabe des Berichts durch FVO | BLV | X | R | R | – | – | R | – | R | – | R | R[^89] | R[^90] | W |  |
+| 5.8.10 | Freigabe des Berichts durch FVO | BLV | X | R | R | – | – | R | – | R | – | R | R[^92] | R[^93] | W |  |
 | 5.9 | Datenblatt über gentechnisch veränderte Linien und belastete Stämme (Art. 10 Abs. 1 Bst. b) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.9.1 | Erstellen Datenblatt | VH, INST | X | W | W | W[^91] | W[^92] | W | W[^93] | W | W[^94] | W | – | – | – | – |
+| 5.9.1 | Erstellen Datenblatt | VH, INST | X | W | W | W[^94] | W[^95] | W | W[^96] | W | W[^97] | W | – | – | – | – |
 | 5.9.2 | Einreichen Kopie des Datenblatts mit Gesuch, oder Meldung | VH | – | W | R | R | R | R | R | R | W | W | – | – | – | – |
-| 5.9.3 | Eingereichte Kopie des Datenblatts mit Gesuch oder Meldung | VH | – | R | R | R | R | R | R | R | R | R | R[^95] | R[^96] | R[^97] | – |
+| 5.9.3 | Eingereichte Kopie des Datenblatts mit Gesuch oder Meldung | VH | – | R | R | R | R | R | R | R | R | R | R[^98] | R[^99] | R[^100] | – |
 | 5.10 | Diverses (Art. 10 Abs. 1 Bst. c und d) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.10.1 | Statistische Zusammenstellungen, vorbereitete Abfragen und Berichte | BLV, SYSTEM | – | – | – | – | – | – | – | – | – | – | R | – | W | W |
 | 5.10.2 | Aufwand- und Verrechnungsdaten | KT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
-| 5.10.3 | Angaben zur Systemeinstellung | KT, BLV, AP | – | – | – | – | – | – | – | – | – | – | W[^98] | – | W[^99] | W |
+| 5.10.3 | Angaben zur Systemeinstellung | KT, BLV, AP | – | – | – | – | – | – | – | – | – | – | W[^101] | – | W[^102] | W |
 | 5.10.4 | Verwaltung der Adressen (Tierhaltung, Lieferantinnen/<br>Lieferanten etc.) | KT, BLV | – | – | – | – | – | – | – | – | – | – | W | – | W | R |
 | 5.10.5 | Verwaltung der Tierarten, Tierlinien und Tierstämme | BLV | – | – | – | – | – | – | – | – | – | – | – | – | W | R |
 | 5.10.6 | Systemmeldung (Audit Log) | SYSTEM | – | – | – | – | – | – | – | – | – | – | – | – | – | R |
@@ -478,7 +478,7 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^100]
+…[^103]
 
 [^1]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Febr. 2022 (AS 2021 926).
 [^2]: SR 455
@@ -504,79 +504,82 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^22]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Febr. 2022 (AS 2021 926).
 [^23]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Febr. 2022 (AS 2021 926).
 [^24]: SR 235.1
-[^25]: SR 120.73
-[^26]: Fassung gemäss Anhang Ziff. 28 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^27]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Febr. 2022 (AS 2021 926).
-[^28]: SR 152.1
-[^29]: SR 916.472
-[^30]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^31]: SR 916.472
-[^32]: Leserecht auf eigenen Daten, Mutationsrecht auf den Feldern Büro-Nr., Tel., Fax und Mobiltelefon, Gebäude, Aus- und Weiterbildungen.
-[^33]: Leserecht auf eigenen Daten, Mutationsrecht auf den Feldern Büro-Nr., Tel., Fax und Mobiltelefon, Gebäude, Aus- und Weiterbildungen.
-[^34]: Leserecht auf eigenen Daten, Mutationsrecht auf den Feldern Büro-Nr., Tel., Fax und Mobiltelefon, Gebäude, Aus- und Weiterbildungen.
+[^25]: Fassung gemäss Anhang 2 Ziff. II 58 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^26]: SR 235.11
+[^27]: Fassung gemäss Anhang 2 Ziff. II 58 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^28]: SR 120.73
+[^29]: Fassung gemäss Anhang Ziff. 28 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^30]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. Febr. 2022 (AS 2021 926).
+[^31]: SR 152.1
+[^32]: SR 916.472
+[^33]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^34]: SR 916.472
 [^35]: Leserecht auf eigenen Daten, Mutationsrecht auf den Feldern Büro-Nr., Tel., Fax und Mobiltelefon, Gebäude, Aus- und Weiterbildungen.
 [^36]: Leserecht auf eigenen Daten, Mutationsrecht auf den Feldern Büro-Nr., Tel., Fax und Mobiltelefon, Gebäude, Aus- und Weiterbildungen.
 [^37]: Leserecht auf eigenen Daten, Mutationsrecht auf den Feldern Büro-Nr., Tel., Fax und Mobiltelefon, Gebäude, Aus- und Weiterbildungen.
-[^38]: Je nach Institut oder Laboratorium überprüft und kommentiert AWO die Gesuche obligatorisch oder fakultativ.
-[^39]: Nur Ergänzungsgesuche für Fristverlängerungen und Personaländerungen können durch ASI, SDI und RM eingereicht werden.
-[^40]: Nur Ergänzungsgesuche für Fristverlängerungen und Personaländerungen können durch ASI, SDI und RM eingereicht werden.
-[^41]: Nur Ergänzungsgesuche für Fristverlängerungen und Personaländerungen können durch ASI, SDI und RM eingereicht werden.
-[^42]: Der Kanton hat lediglich bei einigen Feldern technischen Inhalts ein Mutationsrecht.
-[^43]: Je nach Kanton können die CM selbstständig Fragen an die Institute oder Laboratorien senden.
-[^44]: Titel, Schweregrad und statistische Angaben können in Form-A angepasst werden.
-[^45]: 46 Leserecht für erteilte Bewilligungen, wenn Versuchstierhaltung in Form-A zugewiesen ist.
-[^46]: Leserecht für alle Kantone.
-[^47]: Leserecht für alle Tierversuchskommissionen.
-[^48]: Das BLV besitzt nach Art. 25 TSchG das Beschwerderecht und kann im Informationssystem angeben, wenn es eine Beschwerde eingereicht hat.
-[^49]: Zugriff auf Form G nur, wenn Systemrolle SDF zugewiesen und der Name in Form G als SD eingetragen ist.
-[^50]: Zugriff auf Form G nur, wenn Systemrolle IPF zugewiesen und der Name in Form G als IP eingetragen ist.
-[^51]: Je nach Institut oder Laboratorium kann auch AWO das Gesuch bei der kantonalen Behörde einreichen.
-[^52]: Zugriff auf Form-G nur, wenn Systemrolle SDF zugewiesen und der Name in Form-G als SD eingetragen ist.
-[^53]: Zugriff auf Form-G nur, wenn Systemrolle IPF zugewiesen und der Name in Form-G als IP eingetragen ist.
-[^54]: Leserecht für alle Kantone.
-[^55]: Leserecht für alle Tierversuchskommissionen.
-[^56]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
-[^57]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
-[^58]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^38]: Leserecht auf eigenen Daten, Mutationsrecht auf den Feldern Büro-Nr., Tel., Fax und Mobiltelefon, Gebäude, Aus- und Weiterbildungen.
+[^39]: Leserecht auf eigenen Daten, Mutationsrecht auf den Feldern Büro-Nr., Tel., Fax und Mobiltelefon, Gebäude, Aus- und Weiterbildungen.
+[^40]: Leserecht auf eigenen Daten, Mutationsrecht auf den Feldern Büro-Nr., Tel., Fax und Mobiltelefon, Gebäude, Aus- und Weiterbildungen.
+[^41]: Je nach Institut oder Laboratorium überprüft und kommentiert AWO die Gesuche obligatorisch oder fakultativ.
+[^42]: Nur Ergänzungsgesuche für Fristverlängerungen und Personaländerungen können durch ASI, SDI und RM eingereicht werden.
+[^43]: Nur Ergänzungsgesuche für Fristverlängerungen und Personaländerungen können durch ASI, SDI und RM eingereicht werden.
+[^44]: Nur Ergänzungsgesuche für Fristverlängerungen und Personaländerungen können durch ASI, SDI und RM eingereicht werden.
+[^45]: Der Kanton hat lediglich bei einigen Feldern technischen Inhalts ein Mutationsrecht.
+[^46]: Je nach Kanton können die CM selbstständig Fragen an die Institute oder Laboratorien senden.
+[^47]: Titel, Schweregrad und statistische Angaben können in Form-A angepasst werden.
+[^48]: 46 Leserecht für erteilte Bewilligungen, wenn Versuchstierhaltung in Form-A zugewiesen ist.
+[^49]: Leserecht für alle Kantone.
+[^50]: Leserecht für alle Tierversuchskommissionen.
+[^51]: Das BLV besitzt nach Art. 25 TSchG das Beschwerderecht und kann im Informationssystem angeben, wenn es eine Beschwerde eingereicht hat.
+[^52]: Zugriff auf Form G nur, wenn Systemrolle SDF zugewiesen und der Name in Form G als SD eingetragen ist.
+[^53]: Zugriff auf Form G nur, wenn Systemrolle IPF zugewiesen und der Name in Form G als IP eingetragen ist.
+[^54]: Je nach Institut oder Laboratorium kann auch AWO das Gesuch bei der kantonalen Behörde einreichen.
+[^55]: Zugriff auf Form-G nur, wenn Systemrolle SDF zugewiesen und der Name in Form-G als SD eingetragen ist.
+[^56]: Zugriff auf Form-G nur, wenn Systemrolle IPF zugewiesen und der Name in Form-G als IP eingetragen ist.
+[^57]: Leserecht für alle Kantone.
+[^58]: Leserecht für alle Tierversuchskommissionen.
 [^59]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
-[^60]: AWO eines Instituts oder Laboratoriums kann das Gesuch bei der kantonalen Behörde einreichen, falls es mit einem Form-A zusammen eingereicht wird und HAF dies ermöglicht.
-[^61]: Je nach Versuchstierhaltung kann auch AWO das Gesuch bei der kantonalen Behörde einreichen.
-[^62]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
-[^63]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
-[^64]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^60]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^61]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^62]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^63]: AWO eines Instituts oder Laboratoriums kann das Gesuch bei der kantonalen Behörde einreichen, falls es mit einem Form-A zusammen eingereicht wird und HAF dies ermöglicht.
+[^64]: Je nach Versuchstierhaltung kann auch AWO das Gesuch bei der kantonalen Behörde einreichen.
 [^65]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
-[^66]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt ein Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
-[^67]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt ein Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
-[^68]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt ein Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^66]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^67]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^68]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
 [^69]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt ein Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
-[^70]: Falls mit Form-A zusammen eingereicht, ist Form-M auch für andere in Form-A aufgeführte Kantone einsehbar.
-[^71]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
-[^72]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
-[^73]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^70]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt ein Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^71]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt ein Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^72]: Schreibrecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt ein Schreibrecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^73]: Falls mit Form-A zusammen eingereicht, ist Form-M auch für andere in Form-A aufgeführte Kantone einsehbar.
 [^74]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
-[^75]: Leserecht für alle Kantone.
-[^76]: Leserecht für alle Tierversuchskommissionen.
-[^77]: Das BLV besitzt nach Art. 25 TSchG das Beschwerderecht und kann im Informationssystem angeben, wenn es eine Beschwerde eingereicht hat.
-[^78]: Je nach Kanton haben die CM ein Schreibrecht.
-[^79]: Die CM können einzig die eigene Aus- und Weiterbildung erfassen.
-[^80]: CA des BLV erfasst einzig Ausbildungen nach Art. 197 und Kurse nach Art. 198 Abs. 2 TSchV (SR 455.1).
-[^81]: CA des Kantons anerkennt die Weiterbildung im Tierversuchsbereich nach Art. 199 Abs. 4 TSchV.
-[^82]: CA des BLV anerkennt einzig Ausbildungen nach Art. 197 und Kurse nach Art. 198 Abs. 2 TSchV.
-[^83]: Leserecht für alle Kantone.
-[^84]: Leserecht für alle Tierversuchskommissionen.
-[^85]: Leserecht für alle Kantone.
-[^86]: Leserecht für alle Tierversuchskommissionen.
-[^87]: Leserecht für alle Kantone.
-[^88]: Leserecht für alle Tierversuchskommissionen.
-[^89]: Leserecht für alle Kantone.
-[^90]: Leserecht für alle Tierversuchskommissionen.
-[^91]: HAF muss das Institut als «beteiligtes Institut» in Form H und das Erstellen des Datenblatts freigeben.
-[^92]: HAF muss das Institut als «beteiligtes Institut» in Form H und das Erstellen des Datenblatts freigeben.
-[^93]: HAF muss das Institut als «beteiligtes Institut» in Form H und das Erstellen des Datenblatts freigeben.
+[^75]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^76]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^77]: Leserecht, falls das Institut in Form-M aufgeführt ist. Falls Form-M zusätzlich mit Form-A eingereicht wird, gilt das Leserecht nur, falls die Rolle in Form-A aufgeführt ist. Falls Form-M nicht mit Form-A eingereicht wird, gilt ein Leserecht nur, falls das Institut in Form-D aufgeführt ist.
+[^78]: Leserecht für alle Kantone.
+[^79]: Leserecht für alle Tierversuchskommissionen.
+[^80]: Das BLV besitzt nach Art. 25 TSchG das Beschwerderecht und kann im Informationssystem angeben, wenn es eine Beschwerde eingereicht hat.
+[^81]: Je nach Kanton haben die CM ein Schreibrecht.
+[^82]: Die CM können einzig die eigene Aus- und Weiterbildung erfassen.
+[^83]: CA des BLV erfasst einzig Ausbildungen nach Art. 197 und Kurse nach Art. 198 Abs. 2 TSchV (SR 455.1).
+[^84]: CA des Kantons anerkennt die Weiterbildung im Tierversuchsbereich nach Art. 199 Abs. 4 TSchV.
+[^85]: CA des BLV anerkennt einzig Ausbildungen nach Art. 197 und Kurse nach Art. 198 Abs. 2 TSchV.
+[^86]: Leserecht für alle Kantone.
+[^87]: Leserecht für alle Tierversuchskommissionen.
+[^88]: Leserecht für alle Kantone.
+[^89]: Leserecht für alle Tierversuchskommissionen.
+[^90]: Leserecht für alle Kantone.
+[^91]: Leserecht für alle Tierversuchskommissionen.
+[^92]: Leserecht für alle Kantone.
+[^93]: Leserecht für alle Tierversuchskommissionen.
 [^94]: HAF muss das Institut als «beteiligtes Institut» in Form H und das Erstellen des Datenblatts freigeben.
-[^95]: Leserechte für Form-D entsprechen den Leserechten für Form-A und Form-M.
-[^96]: Leserechte für Form-D entsprechen den Leserechten für Form-A und Form-M.
-[^97]: Leserechte für Form-D entsprechen den Leserechten für Form-A und Form-M.
-[^98]: Mutationsrechte einzig für kantonale Daten.
-[^99]: Mutationsrechte einzig für kantonale Daten.
-[^100]: Die Änderungen können unter AS 2010 3953 konsultiert werden.
+[^95]: HAF muss das Institut als «beteiligtes Institut» in Form H und das Erstellen des Datenblatts freigeben.
+[^96]: HAF muss das Institut als «beteiligtes Institut» in Form H und das Erstellen des Datenblatts freigeben.
+[^97]: HAF muss das Institut als «beteiligtes Institut» in Form H und das Erstellen des Datenblatts freigeben.
+[^98]: Leserechte für Form-D entsprechen den Leserechten für Form-A und Form-M.
+[^99]: Leserechte für Form-D entsprechen den Leserechten für Form-A und Form-M.
+[^100]: Leserechte für Form-D entsprechen den Leserechten für Form-A und Form-M.
+[^101]: Mutationsrechte einzig für kantonale Daten.
+[^102]: Mutationsrechte einzig für kantonale Daten.
+[^103]: Die Änderungen können unter AS 2010 3953 konsultiert werden.

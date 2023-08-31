@@ -4,8 +4,8 @@ sr: "455.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/563"
 title: "Ordinanza del 1° settembre 2010 concernente il sistema di informazione nell’ambito della sperimentazione animale (Ordinanza animex-ch)"
 lang: "it"
-version: "2022-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20220201/it/xml/fedlex-data-admin-ch-eli-cc-2010-563-20220201-it-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2010-563-20230901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordinanza<br>concernente il sistema di informazione nell’ambito <br>della sperimentazione animale
 
-(Ordinanza animex-ch)**[^1]**
+(Ordinanza animex-ch)[^1]
 
-del 1° settembre 2010 (Stato 1° febbraio 2022) (Stato 1° febbraio 2022)
+del 1° settembre 2010 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -240,9 +240,9 @@ L’USAV e le autorità cantonali provvedono affinché le disposizioni in materi
 
 ###### Art. 18 Diritti degli interessati
 
-<sup>1</sup> I diritti delle persone i cui dati sono trattati nel sistema d’informazione animex-ch, in particolare i diritti d’informazione, di rettifica e di cancellazione dei dati, sono retti dalla legge federale del 19 giugno 1992[^24] sulla protezione dei dati.
+<sup>1</sup> I diritti delle persone i cui dati sono trattati in animex‑ch, in particolare i diritti d’accesso, di rettifica e di distruzione dei dati, sono retti dalla legge federale del 25 settembre 2020[^24] sulla protezione dei dati.[^25]
 
-<sup>2</sup> Se un interessato intende far valere determinati diritti, deve dimostrare la propria identità e presentare domanda scritta all’autorità d’esecuzione del Cantone di domicilio oppure all’USAV.
+<sup>2</sup> Se un interessato intende far valere i suoi diritti, deve presentare una domanda all’autorità di esecuzione del Cantone in cui è domiciliato o all’USAV nella forma prevista dall’articolo 16 dell’ordinanza del 31 agosto 2022[^26] sulla protezione dei dati.[^27]
 
 <sup>3</sup> L’autorità cantonale e l’USAV si informano reciprocamente sulle domande pervenute.
 
@@ -252,17 +252,17 @@ L’istituto, il laboratorio, il centro di detenzione di animali da laboratorio 
 
 ###### Art. 20 Sicurezza informatica
 
-<sup>1</sup> Le misure per garantire la sicurezza informatica si basano sull’ordinanza del 27 maggio 2020[^25] sui ciber-rischi.[^26]
+<sup>1</sup> Le misure per garantire la sicurezza informatica si basano sull’ordinanza del 27 maggio 2020[^28] sui ciber-rischi.[^29]
 
 <sup>2</sup> L’USAV provvede affinché le disposizioni concernenti la sicurezza informatica siano integrate negli accordi di utilizzazione con i Cantoni e con gli istituti, i laboratori e i centri di detenzione degli animali da laboratorio nonché negli accordi con i fornitori di prestazioni.
 
 <sup>3</sup> I Cantoni provvedono alla sicurezza informatica per quanto concerne l’autorità cantonale e i membri della commissione cantonale per gli esperimenti sugli animali.
 
-###### Art. 21[^27] Conservazione, archiviazione e distruzione dei dati
+###### Art. 21[^30] Conservazione, archiviazione e distruzione dei dati
 
 <sup>1</sup> I dati del sistema d’informazione animex-ch possono essere conservati per 30 anni al massimo nel sistema d’informazione.
 
-<sup>2</sup> L’archiviazione è retta dalla legge del 26 giugno 1998[^28] sull’archiviazione.
+<sup>2</sup> L’archiviazione è retta dalla legge del 26 giugno 1998[^31] sull’archiviazione.
 
 <sup>3</sup> I dati resi anonimi possono essere conservati nel sistema d’informazione oltre il termine di cui al capoverso 1.
 
@@ -270,7 +270,7 @@ L’istituto, il laboratorio, il centro di detenzione di animali da laboratorio 
 
 ###### Art. 22 Tasse
 
-Le tasse per l’utilizzo del sistema d’informazione animex-ch sono disciplinate dall’articolo 24*b* dell’ordinanza del 30 ottobre 1985[^29] sulle tasse dell’Ufficio federale di veterinaria.
+Le tasse per l’utilizzo del sistema d’informazione animex-ch sono disciplinate dall’articolo 24*b* dell’ordinanza del 30 ottobre 1985[^32] sulle tasse dell’Ufficio federale di veterinaria.
 
 ###### Art. 23 Costi per funzionalità specifiche di un Cantone
 
@@ -280,7 +280,7 @@ I costi connessi con le funzionalità specifiche per un Cantone del sistema d’
 
 ###### Art. 24 Esecuzione
 
-Il Dipartimento federale dell’interno[^30] può emanare prescrizioni esecutive.
+Il Dipartimento federale dell’interno[^33] può emanare prescrizioni esecutive.
 
 ###### Art. 25 Modifica del diritto vigente
 
@@ -295,7 +295,7 @@ La modifica del diritto vigente è disciplinata nell’allegato 2.
 Entrano in vigore il 1° gennaio 2012:
 
 - a. l’articolo 22;
-- b. l’articolo 24*b* dell’ordinanza del 30 ottobre 1985[^31] sulle tasse dell’Ufficio federale di veterinaria nella versione dell’allegato 2 cifra 2 della presente ordinanza.
+- b. l’articolo 24*b* dell’ordinanza del 30 ottobre 1985[^34] sulle tasse dell’Ufficio federale di veterinaria nella versione dell’allegato 2 cifra 2 della presente ordinanza.
 
 Allegato 1
 
@@ -399,46 +399,46 @@ Le persone che hanno diritti di modifica durante una determinata fase di elabora
 | 5.1 | Dati relativi all’istituto, al laboratorio o al centro di detenzione di animali da laboratorio (art. 10 cpv. 1 lett. a |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.1.1 | Nome, indirizzo, identificatore federale degli edifici, lingua, telefono, fax, e-mail | IST, CD, CT | X | R | R | R | R | R | R | R | R | R | W | R | W | R |
 | 5.2 | Dati relativi a persone (art. 10 cpv. 1 lett. a) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.2.1 | Appellativo, cognome, nome, data di nascita, numero dell’ufficio, telefono, fax, cellulare, e-mail, ruoli di sistema, riconoscimenti, titolo, funzione, corsi di formazione <br>e formazione continua, edificio | IST, CD, CT | X | W | R[^32] | W | R[^33] | R[^34] | R[^35] | R[^36] | W | W | W | R[^37] | W | W |
+| 5.2.1 | Appellativo, cognome, nome, data di nascita, numero dell’ufficio, telefono, fax, cellulare, e-mail, ruoli di sistema, riconoscimenti, titolo, funzione, corsi di formazione <br>e formazione continua, edificio | IST, CD, CT | X | W | R[^35] | W | R[^36] | R[^37] | R[^38] | R[^39] | W | W | W | R[^40] | W | W |
 | 5.2.2 | Appartenenza all’istituto, al laboratorio o al centro di detenzione di animali da laboratorio e ruolo subordinato di collaboratori nel proprio settore di competenza | IST, CD, CT | X | W | R | W | R | R | R | R | W | W | W | R | W | W |
 | 5.3 | Dati relativi alle autorizzazioni di esperimenti sugli animali (art. 10 cpv. 1 lett. b e cpv. 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.3.1 | Allestimento della domanda <br>(modulo A; allegati inclusi) da parte dell’istituto o del laboratorio durante la fase di progetto | IST | X | – | – | W | W | – | W | – | W[^38] | – | – | – | – | – |
-| 5.3.2 | Presentazione della domanda all’autorità cantonale | IST | X[^39] | – | – | W[^40] | W[^41] | – | – | – | W | – | – | – | – | – |
-| 5.3.3 | Domanda presentata all’autorità cantonale (modulo A; allegati inclusi) | CT | X | – | – | R | R | – | R | – | R | – | W[^42] | – | – | – |
+| 5.3.1 | Allestimento della domanda <br>(modulo A; allegati inclusi) da parte dell’istituto o del laboratorio durante la fase di progetto | IST | X | – | – | W | W | – | W | – | W[^41] | – | – | – | – | – |
+| 5.3.2 | Presentazione della domanda all’autorità cantonale | IST | X[^42] | – | – | W[^43] | W[^44] | – | – | – | W | – | – | – | – | – |
+| 5.3.3 | Domanda presentata all’autorità cantonale (modulo A; allegati inclusi) | CT | X | – | – | R | R | – | R | – | R | – | W[^45] | – | – | – |
 | 5.3.4 | Inserimento di annotazioni del CO | CT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
-| 5.3.5 | Domande di informazioni/istruzioni dell’autorità cantonale o della commissione per gli esperimenti su animali (commissione) relative al modulo A | CT, COM | – | – | – | – | – | – | – | – | – | – | W | W[^43] | – | – |
+| 5.3.5 | Domande di informazioni/istruzioni dell’autorità cantonale o della commissione per gli esperimenti su animali (commissione) relative al modulo A | CT, COM | – | – | – | – | – | – | – | – | – | – | W | W[^46] | – | – |
 | 5.3.6 | Risposte dell’istituto o del laboratorio alle domande di informazioni/istruzioni relative al modulo A | IST | X | – | – | W | W | – | W | – | W | – | R | R | – | – |
 | 5.3.7 | Esame della domanda da parte della commissione (allegati inclusi) | CT | – | – | – | – | – | – | – | – | – | – | W | R | – | – |
 | 5.3.8 | Proposta di decisione della commissione sottoposta all’autorità cantonale (allegati inclusi) | COM | – | – | – | – | – | – | – | – | – | – | R | W | – | – |
-| 5.3.9 | Redazione della decisione sull’esperimento su animali da parte dell’autorità cantonale (modulo AB; allegati inclusi) | CT | – | – | – | – | – | – | – | – | – | – | W[^44] | – | – | – |
-| 5.3.10 | Notifica della decisione sull’esperimento su animali (modulo AB; incluso modulo A, allegati e proposta della commissione) | CT | X | R[^45] | – | R | R | – | R | – | R | – | W[^46] | R[^47] | R[^48] | – |
+| 5.3.9 | Redazione della decisione sull’esperimento su animali da parte dell’autorità cantonale (modulo AB; allegati inclusi) | CT | – | – | – | – | – | – | – | – | – | – | W[^47] | – | – | – |
+| 5.3.10 | Notifica della decisione sull’esperimento su animali (modulo AB; incluso modulo A, allegati e proposta della commissione) | CT | X | R[^48] | – | R | R | – | R | – | R | – | W[^49] | R[^50] | R[^51] | – |
 | 5.3.11 | Inserimento di annotazioni del FVO | USAV | – | – | – | – | – |  |  |  | – | – | – | – | W | – |
 | 5.4 | Dati relativi alle autorizzazioni di centri di detenzione di animali da laboratorio e alle autorizzazioni semplificate <br>per la produzione di animali geneticamente modificati mediante metodi riconosciuti (art. 10 cpv. 1 lett. b e cpv. 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.4.1 | Allestimento della domanda (modulo H o modulo G; allegati inclusi) da parte del centro di detenzione di animali da laboratorio durante la fase di progetto | CD | X | W | R | – | – | R[^49] | – | R[^50] | – | W | – | – | – | – |
-| 5.4.2 | Presentazione della domanda all’autorità cantonale | CD | – | W | – | – | – | – | – | – | – | W[^51] | – | – | – | – |
-| 5.4.3 | Domanda presentata all’autorità cantonale (allegati inclusi) | CD | X | R | R | – | – | R[^52] | – | R[^53] | – | R | R | R | – | – |
+| 5.4.1 | Allestimento della domanda (modulo H o modulo G; allegati inclusi) da parte del centro di detenzione di animali da laboratorio durante la fase di progetto | CD | X | W | R | – | – | R[^52] | – | R[^53] | – | W | – | – | – | – |
+| 5.4.2 | Presentazione della domanda all’autorità cantonale | CD | – | W | – | – | – | – | – | – | – | W[^54] | – | – | – | – |
+| 5.4.3 | Domanda presentata all’autorità cantonale (allegati inclusi) | CD | X | R | R | – | – | R[^55] | – | R[^56] | – | R | R | R | – | – |
 | 5.4.4 | Inserimento di annotazioni del CO | CT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
 | 5.4.5 | Redazione da parte dell’autorità cantonale della decisione concernente la domanda del centro di detenzione di animali da laboratorio (allegati inclusi) | CT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
-| 5.4.6 | Notifica della decisione sulla domanda del centro di detenzione di animali da laboratorio (modulo HB o modulo GB, inclusi modulo H o modulo G e allegati) | CT | X | R | R | – | – | R | – | R | – | R | W[^54] | R[^55] | R | – |
+| 5.4.6 | Notifica della decisione sulla domanda del centro di detenzione di animali da laboratorio (modulo HB o modulo GB, inclusi modulo H o modulo G e allegati) | CT | X | R | R | – | – | R | – | R | – | R | W[^57] | R[^58] | R | – |
 | 5.4.7 | Inserimento di annotazioni del FVO | USAV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.5 | Dati relativi alla decisione sull’ammissibilità di linee e ceppi con mutazioni patologiche (art. 10 cpv. 1 lett. b e 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.5.1 | Allestimento della notifica (modulo M) delle linee e dei ceppi animali con mutazioni patologiche da parte dell’istituto o del laboratorio o del centro di detenzione di animali da laboratorio durante la fase di progetto (allegati inclusi) | CD, IST | X | W | W | W[^56] | W[^57] | W | W[^58] | W | W[^59] | W | – | – | – | – |
-| 5.5.2 | Presentazione della notifica delle linee e dei ceppi animali con mutazioni patologiche all’autorità cantonale | CD | – | W | – | – | – | – | – | – | W[^60] | W[^61] | – | – | – | – |
-| 5.5.3 | Notifica presentata all’autorità cantonale delle linee e dei ceppi animali con mutazioni patologiche (allegati inclusi) | CD | X | R | R | R[^62] | R[^63] | R | R[^64] | R | R[^65] | R | R | – | – | – |
+| 5.5.1 | Allestimento della notifica (modulo M) delle linee e dei ceppi animali con mutazioni patologiche da parte dell’istituto o del laboratorio o del centro di detenzione di animali da laboratorio durante la fase di progetto (allegati inclusi) | CD, IST | X | W | W | W[^59] | W[^60] | W | W[^61] | W | W[^62] | W | – | – | – | – |
+| 5.5.2 | Presentazione della notifica delle linee e dei ceppi animali con mutazioni patologiche all’autorità cantonale | CD | – | W | – | – | – | – | – | – | W[^63] | W[^64] | – | – | – | – |
+| 5.5.3 | Notifica presentata all’autorità cantonale delle linee e dei ceppi animali con mutazioni patologiche (allegati inclusi) | CD | X | R | R | R[^65] | R[^66] | R | R[^67] | R | R[^68] | R | R | – | – | – |
 | 5.5.4 | Inserimento di annotazioni del CO | CT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
 | 5.5.5 | Istruzioni dell’autorità cantonale o della commissione sulla notifica | CT, COM | – | – | – | – | – | – | – | – | – | – | W | W | – | – |
-| 5.5.6 | Istruzioni dell’istituto, del laboratorio o del centro di detenzione di animali da laboratorio sull’elaborazione | CD, IST | X | W | W | W[^66] | W[^67] | W | W[^68] | W | W[^69] | W | R | R | – | – |
-| 5.5.7 | Esame della domanda da parte della commissione (allegati inclusi) | CT | – | – | – | – | – | – | – | – | – | – | W[^70] | R | – | – |
+| 5.5.6 | Istruzioni dell’istituto, del laboratorio o del centro di detenzione di animali da laboratorio sull’elaborazione | CD, IST | X | W | W | W[^69] | W[^70] | W | W[^71] | W | W[^72] | W | R | R | – | – |
+| 5.5.7 | Esame della domanda da parte della commissione (allegati inclusi) | CT | – | – | – | – | – | – | – | – | – | – | W[^73] | R | – | – |
 | 5.5.8 | Proposta di decisione della commissione sottoposta all’autorità cantonale (allegati inclusi) | COM | – | – | – | – | – | – | – | – | – | – | R | W | – | – |
 | 5.5.9 | Redazione da parte dell’autorità cantonale della decisione su linee e ceppi di animali con mutazioni patologiche (allegati inclusi) | CT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
-| 5.5.10 | Notifica della decisione su linee e ceppi di animali con mutazioni patologiche (modulo MB, incl. notifica, allegati e proposta della Commissione per gli esperimenti su animali) | CT | X | R | R | R[^71] | R[^72] | R | R[^73] | R | R[^74] | R | W[^75] | R[^76] | R[^77] | – |
+| 5.5.10 | Notifica della decisione su linee e ceppi di animali con mutazioni patologiche (modulo MB, incl. notifica, allegati e proposta della Commissione per gli esperimenti su animali) | CT | X | R | R | R[^74] | R[^75] | R | R[^76] | R | R[^77] | R | W[^78] | R[^79] | R[^80] | – |
 | 5.5.11 | Inserimento di annotazioni del FVO | USAV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.6 | Dati relativi alla sorveglianza degli esperimenti sugli animali e dei centri di detenzione degli animali da laboratorio <br>(art. 10 cpv. 1 lett. b e 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.6.1 | Pianificazione dell’ispezione (data, ispettori, aziende ecc.) | CT | – | – | – | – | – | – | – | – | – | – | W | R | – | – |
-| 5.6.2 | Rapporto d’ispezione con le lacune riscontrate (allegati inclusi) | CT, COM | X | R | R | R | R | R | R | R | R | R | W | W[^78] | – | – |
+| 5.6.2 | Rapporto d’ispezione con le lacune riscontrate (allegati inclusi) | CT, COM | X | R | R | R | R | R | R | R | R | R | W | W[^81] | – | – |
 | 5.6.3 | Decisione | CT | X | R | R | R | R | R | R | R | R | R | W | R | R | – |
-| 5.6.4 | Dati relativi alla formazione e alla formazione continua <br>(allegati compresi) | IST, CD, CT, COM | X | W | W | W | W | W | W | W | W | W | W | W[^79] | W[^80] | R |
-| 5.6.5 | Verifica / approvazionee dei certificati di formazione e di formazione continua | CT | X | R | R | R | R | R | R | R | R | R | W[^81] | R | W[^82] | R |
+| 5.6.4 | Dati relativi alla formazione e alla formazione continua <br>(allegati compresi) | IST, CD, CT, COM | X | W | W | W | W | W | W | W | W | W | W | W[^82] | W[^83] | R |
+| 5.6.5 | Verifica / approvazionee dei certificati di formazione e di formazione continua | CT | X | R | R | R | R | R | R | R | R | R | W[^84] | R | W[^85] | R |
 | 5.7 | Dati provenienti dai rapporti su esperimenti sugli animali (art. 10 cpv. 1 lett. b e 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.7.1 | Rapporto dell’istituto o del laboratorio durante la fase di progetto (rapporto AC; allegati inclusi) | IST | X | – | – | W | W | – | W | – | W | – | – | – | – | – |
 | 5.7.2 | Presentazione del rapporto all’autorità cantonale | IST | – | – | – | W | – | – | – | – | W | – | – | – | – | – |
@@ -446,11 +446,11 @@ Le persone che hanno diritti di modifica durante una determinata fase di elabora
 | 5.7.4 | Domande dell’autorità cantonale | CT | – | – | – | – | – | – | – | – | – | – | W | – |  | – |
 | 5.7.5 | Correzioni da parte dell’istituto o del laboratorio | IST | X | – | – | W | W | – | W | – | W | – | R | R | – | – |
 | 5.7.6 | Correzioni statistiche da parte del CO | CT | X | – | – | R | R | – | R | – | R | – | W | R | – | – |
-| 5.7.7 | Approvazione ed eventuale correzione del rapporto da parte dell’autorità cantonale | CT | X | – | – | R | R | – | R | – | R | – | W[^83] | R[^84] | R | – |
+| 5.7.7 | Approvazione ed eventuale correzione del rapporto da parte dell’autorità cantonale | CT | X | – | – | R | R | – | R | – | R | – | W[^86] | R[^87] | R | – |
 | 5.7.8 | Inserimento di annotazioni del FVO | USAV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.7.9 | Domande dell’USAV | USAV | – | – | – | – | – | – | – | – | – | – | – | – | W | – |
 | 5.7.10 | Correzioni statistiche da parte del FVO | USAV | X | – | – | R | R | – | R | – | R | – | R | R | W | – |
-| 5.7.11 | Approvazione del rapporto da parte del FVO | USAV | X | – | – | R | R | - | R | – | R | - | R[^85] | R[^86] | W | – |
+| 5.7.11 | Approvazione del rapporto da parte del FVO | USAV | X | – | – | R | R | - | R | – | R | - | R[^88] | R[^89] | W | – |
 | 5.8 | Dati provenienti dai rapporti sui centri di detenzione di animali da laboratorio (art. 10 cpv. 1 lett. b e 2) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.8.1 | Rapporto del centro di detenzione di animali da laboratorio durante la fase di progetto (rapporto HC; allegati inclusi) | CD | X | W | R | – | – | W | – | W | – | W | – | – | – | – |
 | 5.8.2 | Presentazione del rapporto all’autorità cantonale | CD | – | W | – | – | – | – | – | – | – | W | – | – | – | – |
@@ -458,18 +458,18 @@ Le persone che hanno diritti di modifica durante una determinata fase di elabora
 | 5.8.4 | Domande dell’autorità cantonale | CT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
 | 5.8.5 | Correzione del rapporto da parte del centro di detenzione di animali da laboratorio | CD | X | W | R | – | – | W | – | W | – | W | R | R | – | – |
 | 5.8.6 | Correzioni statistiche da parte del CO | CT | X | R | R | – | – | R | – | R | – | R | W | R | – | – |
-| 5.8.7 | Approvazione ed eventuale correzione del rapporto da parte dell’autorità cantonale | CT | X | R | R | – | – | R | – | R | – | R | W[^87] | R[^88] | R | – |
+| 5.8.7 | Approvazione ed eventuale correzione del rapporto da parte dell’autorità cantonale | CT | X | R | R | – | – | R | – | R | – | R | W[^90] | R[^91] | R | – |
 | 5.8.8 | Domande del FVO | USAV | – | – | - | – | – | – | – | – | – | – | – | – | W | – |
 | 5.8.9 | Correzioni statistiche da parte del FVO | USAV | X | R | R | – | – | R | – | R | – | R | R | R | W | – |
-| 5.8.10 | Approvazione del rapporto da parte del FVO | USAV | X | R | R | – | – | R | – | R | – | R | R[^89] | R[^90] | W |  |
+| 5.8.10 | Approvazione del rapporto da parte del FVO | USAV | X | R | R | – | – | R | – | R | – | R | R[^92] | R[^93] | W |  |
 | 5.9 | Scheda tecnica per linee geneticamente modificate e ceppi con mutazioni patologiche (art. 10 cpv. 1 lett. b) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 5.9.1 | Redazione della scheda tecnica | CD, IST | X | W | W | W[^91] | W[^92] | W | W[^93] | W | W[^94] | W | – | – | – | – |
+| 5.9.1 | Redazione della scheda tecnica | CD, IST | X | W | W | W[^94] | W[^95] | W | W[^96] | W | W[^97] | W | – | – | – | – |
 | 5.9.2 | Presentazione della copia della scheda tecnica unitamente alla domanda o alla notifica | CD | – | W | R | R | R | R | R | R | W | W | – | – | – | – |
-| 5.9.3 | Copia della scheda tecnica presentata unitamente alla domanda o alla notifica | CD | – | R | R | R | R | R | R | R | R | R | R[^95] | R[^96] | R[^97] | – |
+| 5.9.3 | Copia della scheda tecnica presentata unitamente alla domanda o alla notifica | CD | – | R | R | R | R | R | R | R | R | R | R[^98] | R[^99] | R[^100] | – |
 | 5.10 | Varie (art. 10 cpv. 1 lett. c e d) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5.10.1 | Compendi statistici, interrogazioni e rapporti preparati | USAV, SISTEMA | – | – | – | – | – | – | – | – | – | – | R | – | W | W |
 | 5.10.2 | Dati relativi alle spese e alla fatturazione | CT | – | – | – | – | – | – | – | – | – | – | W | – | – | – |
-| 5.10.3 | Dati sulle impostazioni di sistema | CT, USAV, AP | – | – | – | – | – | – | – | – | – | – | W[^98] | – | W[^99] | W |
+| 5.10.3 | Dati sulle impostazioni di sistema | CT, USAV, AP | – | – | – | – | – | – | – | – | – | – | W[^101] | – | W[^102] | W |
 | 5.10.4 | Gestione degli indirizzi (centro di detenzione di animali da laboratorio, fornitori ecc.) | CT, USAV | – | – | – | – | – | – | – | – | – | – | W | – | W | R |
 | 5.10.5 | Gestione delle specie, delle linee e dei ceppi animali | USAV | – | – | – | – | – | – | – | – | – | – | – | – | W | R |
 | 5.10.6 | Messaggi di sistema (Audit Log) | SISTEMA | – | – | – | – | – | – | – | – | – | – | – | – | – | R |
@@ -488,15 +488,15 @@ Allegato 2
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^100]
+...[^103]
 
 [^1]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926).
 [^2]: RS 455
 [^3]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926).
-[^4]: Nuova espressione giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926). Di detta mod. è tenuto conto in tutto il presente testo.
+[^4]: Nuova espr. giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926). Di detta mod. è tenuto conto in tutto il presente testo.
 [^5]: RS 455.1
 [^6]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3789).
-[^7]: Nuova espressione giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3789). Di detta mod. é tenuto conto in tutto il presente testo.
+[^7]: Nuova esp. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3789). Di detta mod. é tenuto conto in tutto il presente testo.
 [^8]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926).
 [^9]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926).
 [^10]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926).
@@ -514,79 +514,82 @@ Le seguenti ordinanze sono modificate come segue:
 [^22]: Introdotto dal n. I dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926).
 [^23]: Introdotto dal n. I dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926).
 [^24]: RS 235.1
-[^25]: RS 120.73
-[^26]: Nuovo testo giusta l’all. n. 28 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^27]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926).
-[^28]: RS 152.1
-[^29]: RS 916.472
-[^30]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^31]: RS 916.472
-[^32]: Diritto di lettura per i propri dati, diritto di modifica nei campi del numero dell’ufficio, del telefono, del fax e del cellulare, dell’edificio, dei corsi di formazione e formazione continua.
-[^33]: Diritto di lettura per i propri dati, diritto di modifica nei campi del numero dell’ufficio, del telefono, del fax e del cellulare, dell’edificio, dei corsi di formazione e formazione continua.
-[^34]: Diritto di lettura per i propri dati, diritto di modifica nei campi del numero dell’ufficio, del telefono, del fax e del cellulare, dell’edificio, dei corsi di formazione e formazione continua.
+[^25]: Nuovo testo giusta l’all. 2 n. II 58 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^26]: RS 235.11
+[^27]: Nuovo testo giusta l’all. 2 n. II 58 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^28]: RS 120.73
+[^29]: Nuovo testo giusta l’all. n. 28 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^30]: Nuovo testo giusta il n. I dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926).
+[^31]: RS 152.1
+[^32]: RS 916.472
+[^33]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^34]: RS 916.472
 [^35]: Diritto di lettura per i propri dati, diritto di modifica nei campi del numero dell’ufficio, del telefono, del fax e del cellulare, dell’edificio, dei corsi di formazione e formazione continua.
 [^36]: Diritto di lettura per i propri dati, diritto di modifica nei campi del numero dell’ufficio, del telefono, del fax e del cellulare, dell’edificio, dei corsi di formazione e formazione continua.
 [^37]: Diritto di lettura per i propri dati, diritto di modifica nei campi del numero dell’ufficio, del telefono, del fax e del cellulare, dell’edificio, dei corsi di formazione e formazione continua.
-[^38]: A seconda dell’istituto o del laboratorio, l’AWO esamina e commenta le domande obbligatoriamente o facoltativamente.
-[^39]: ASI, SDI e RM possono presentare solo domande complementari per proroghe dei termini e cambiamenti di personale.
-[^40]: ASI, SDI e RM possono presentare solo domande complementari per proroghe dei termini e cambiamenti di personale.
-[^41]: ASI, SDI e RM possono presentare solo domande complementari per proroghe dei termini e cambiamenti di personale.
-[^42]: Il Cantone ha un diritto di modifica soltanto in alcuni campi a contenuto tecnico.
-[^43]: A seconda del Cantone, i CM possono inviare in maniera autonoma domande agli istituti o ai laboratori.
-[^44]: Titolo, livello di gravità e dati statistici possono essere adeguati nel modulo A.
-[^45]: Diritto di lettura per le autorizzazioni rilasciate, se il centro di detenzione di animali da laboratorio è indicato nel modulo A.
-[^46]: Diritto di lettura per tutti i Cantoni.
-[^47]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
-[^48]: L’USAV ha diritto di ricorso secondo l’art. 25 della legge sulla protezione degli animali (LPAn; RS 455) e può indicare nel sistema d’informazione se ne ha presentato uno.
-[^49]: Accesso al modulo G soltanto se il ruolo di sistema SDF è assegnato e il nome nel modulo G è inserito come SD.
-[^50]: Accesso al modulo G soltanto se il ruolo di sistema IPF è assegnato e il nome nel modulo G è inserito come IP.
-[^51]: A seconda dell’istituto o del laboratorio, anche l’AWO può presentare la domanda all’autorità cantonale.
+[^38]: Diritto di lettura per i propri dati, diritto di modifica nei campi del numero dell’ufficio, del telefono, del fax e del cellulare, dell’edificio, dei corsi di formazione e formazione continua.
+[^39]: Diritto di lettura per i propri dati, diritto di modifica nei campi del numero dell’ufficio, del telefono, del fax e del cellulare, dell’edificio, dei corsi di formazione e formazione continua.
+[^40]: Diritto di lettura per i propri dati, diritto di modifica nei campi del numero dell’ufficio, del telefono, del fax e del cellulare, dell’edificio, dei corsi di formazione e formazione continua.
+[^41]: A seconda dell’istituto o del laboratorio, l’AWO esamina e commenta le domande obbligatoriamente o facoltativamente.
+[^42]: ASI, SDI e RM possono presentare solo domande complementari per proroghe dei termini e cambiamenti di personale.
+[^43]: ASI, SDI e RM possono presentare solo domande complementari per proroghe dei termini e cambiamenti di personale.
+[^44]: ASI, SDI e RM possono presentare solo domande complementari per proroghe dei termini e cambiamenti di personale.
+[^45]: Il Cantone ha un diritto di modifica soltanto in alcuni campi a contenuto tecnico.
+[^46]: A seconda del Cantone, i CM possono inviare in maniera autonoma domande agli istituti o ai laboratori.
+[^47]: Titolo, livello di gravità e dati statistici possono essere adeguati nel modulo A.
+[^48]: Diritto di lettura per le autorizzazioni rilasciate, se il centro di detenzione di animali da laboratorio è indicato nel modulo A.
+[^49]: Diritto di lettura per tutti i Cantoni.
+[^50]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
+[^51]: L’USAV ha diritto di ricorso secondo l’art. 25 della legge sulla protezione degli animali (LPAn; RS 455) e può indicare nel sistema d’informazione se ne ha presentato uno.
 [^52]: Accesso al modulo G soltanto se il ruolo di sistema SDF è assegnato e il nome nel modulo G è inserito come SD.
-[^53]: Accesso al modulo G solo se il ruolo di sistema IPF è assegnato e il nome nel modulo G è inserito come IP.
-[^54]: Diritto di lettura per tutti i Cantoni.
-[^55]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
-[^56]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
-[^57]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
-[^58]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^53]: Accesso al modulo G soltanto se il ruolo di sistema IPF è assegnato e il nome nel modulo G è inserito come IP.
+[^54]: A seconda dell’istituto o del laboratorio, anche l’AWO può presentare la domanda all’autorità cantonale.
+[^55]: Accesso al modulo G soltanto se il ruolo di sistema SDF è assegnato e il nome nel modulo G è inserito come SD.
+[^56]: Accesso al modulo G solo se il ruolo di sistema IPF è assegnato e il nome nel modulo G è inserito come IP.
+[^57]: Diritto di lettura per tutti i Cantoni.
+[^58]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
 [^59]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
-[^60]: L’AWO di un istituto o di un laboratorio può presentare la domanda allʼautorità cantonale se questa è accompagnata da un modulo A e il HAF lo permette.
-[^61]: A seconda del centro di detenzione di animali da laboratorio, anche l’AWO può presentare la domanda all’autorità cantonale.
-[^62]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
-[^63]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
-[^64]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^60]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^61]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^62]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^63]: L’AWO di un istituto o di un laboratorio può presentare la domanda allʼautorità cantonale se questa è accompagnata da un modulo A e il HAF lo permette.
+[^64]: A seconda del centro di detenzione di animali da laboratorio, anche l’AWO può presentare la domanda all’autorità cantonale.
 [^65]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
-[^66]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
-[^67]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
-[^68]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^66]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^67]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^68]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
 [^69]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
-[^70]: Se è stato presentato insieme al modulo A, il modulo M è visualizzabile anche per gli altri Cantoni elencati nel modulo A.
-[^71]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
-[^72]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
-[^73]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^70]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^71]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^72]: Diritto di scrittura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di scrittura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^73]: Se è stato presentato insieme al modulo A, il modulo M è visualizzabile anche per gli altri Cantoni elencati nel modulo A.
 [^74]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
-[^75]: Diritto di lettura per tutti i Cantoni.
-[^76]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
-[^77]: L’USAV ha diritto di ricorso secondo l’art. 25 LPAn e può indicare nel sistema d’informazione se ne ha presentato uno.
-[^78]: A seconda del Cantone, i CM hanno diritto di scrittura.
-[^79]: I CM possono registrare solo la propria formazione e formazione continua.
-[^80]: Il CA dell’USAV registra soltanto le formazioni secondo l’art. 197 e i corsi secondo l’art. 198 cp. 2 OPAn (RS 455.1).
-[^81]: Il CA del Cantone riconosce la formazione continua nell’ambito della sperimentazione animale secondo l’art. 199 cpv. 4 OPAn.
-[^82]: Il CA dell’USAV riconosce soltanto le formazioni secondo l’art. 197 e i corsi secondo l’art. 198 cpv. 2 OPAn.
-[^83]: Diritto di lettura per tutti i Cantoni.
-[^84]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
-[^85]: Diritto di lettura per tutti i Cantoni.
-[^86]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
-[^87]: Diritto di lettura per tutti i Cantoni.
-[^88]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
-[^89]: Diritto di lettura per tutti i Cantoni.
-[^90]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
-[^91]: Il HAF deve approvare l’istituto come «istituto coinvolto» nel modulo H e la redazione della scheda tecnica.
-[^92]: Il HAF deve approvare l’istituto come «istituto coinvolto» nel modulo H e la redazione della scheda tecnica.
-[^93]: Il HAF deve approvare l’istituto come «istituto coinvolto» nel modulo H e la redazione della scheda tecnica.
+[^75]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^76]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^77]: Diritto di lettura, se l’istituto è elencato nel modulo M. Se il modulo M è presentato in aggiunta al modulo A, il diritto di lettura si applica solo se il ruolo è elencato nel modulo A. Se il modulo M non è presentato con il modulo A, il diritto di lettura si applica solo se l’istituto è elencato nel modulo D.
+[^78]: Diritto di lettura per tutti i Cantoni.
+[^79]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
+[^80]: L’USAV ha diritto di ricorso secondo l’art. 25 LPAn e può indicare nel sistema d’informazione se ne ha presentato uno.
+[^81]: A seconda del Cantone, i CM hanno diritto di scrittura.
+[^82]: I CM possono registrare solo la propria formazione e formazione continua.
+[^83]: Il CA dell’USAV registra soltanto le formazioni secondo l’art. 197 e i corsi secondo l’art. 198 cp. 2 OPAn (RS 455.1).
+[^84]: Il CA del Cantone riconosce la formazione continua nell’ambito della sperimentazione animale secondo l’art. 199 cpv. 4 OPAn.
+[^85]: Il CA dell’USAV riconosce soltanto le formazioni secondo l’art. 197 e i corsi secondo l’art. 198 cpv. 2 OPAn.
+[^86]: Diritto di lettura per tutti i Cantoni.
+[^87]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
+[^88]: Diritto di lettura per tutti i Cantoni.
+[^89]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
+[^90]: Diritto di lettura per tutti i Cantoni.
+[^91]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
+[^92]: Diritto di lettura per tutti i Cantoni.
+[^93]: Diritto di lettura per tutte le commissioni per gli esperimenti sugli animali.
 [^94]: Il HAF deve approvare l’istituto come «istituto coinvolto» nel modulo H e la redazione della scheda tecnica.
-[^95]: I diritti di lettura del modulo D corrispondono ai diritti di lettura del modulo A e del modulo M.
-[^96]: I diritti di lettura del modulo D corrispondono ai diritti di lettura del modulo A e del modulo M.
-[^97]: I diritti di lettura del modulo D corrispondono ai diritti di lettura del modulo A e del modulo M.
-[^98]: Diritti di modifica soltanto per i dati cantonali.
-[^99]: Diritti di modifica soltanto per i dati cantonali.
-[^100]: Le mod. possono essere consultate alla RU 2010 3953.
+[^95]: Il HAF deve approvare l’istituto come «istituto coinvolto» nel modulo H e la redazione della scheda tecnica.
+[^96]: Il HAF deve approvare l’istituto come «istituto coinvolto» nel modulo H e la redazione della scheda tecnica.
+[^97]: Il HAF deve approvare l’istituto come «istituto coinvolto» nel modulo H e la redazione della scheda tecnica.
+[^98]: I diritti di lettura del modulo D corrispondono ai diritti di lettura del modulo A e del modulo M.
+[^99]: I diritti di lettura del modulo D corrispondono ai diritti di lettura del modulo A e del modulo M.
+[^100]: I diritti di lettura del modulo D corrispondono ai diritti di lettura del modulo A e del modulo M.
+[^101]: Diritti di modifica soltanto per i dati cantonali.
+[^102]: Diritti di modifica soltanto per i dati cantonali.
+[^103]: Le mod. possono essere consultate alla RU 2010 3953.
