@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/26"
 title: "Ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d'incident dans le domaine des transports (OEIT)"
 short: "OEIT"
 lang: "fr"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20150201/fr/xml/fedlex-data-admin-ch-eli-cc-2015-26-20150201-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-26-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les enquêtes de sécurité en cas d’incident <br>dans le do
 
 (OEIT)
 
-du 17 décembre 2014 (Etat le 1<sup>er</sup> février 2015)
+du 17 décembre 2014 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -50,7 +50,7 @@ On entend par incident:
 
 - a. dans le domaine des transports publics: tout événement au sens des art. 15 et 16;
 - b. dans le domaine de l’aviation civile: tout accident ou incident au sens de l’art. 2 du règlement (UE) n<sup>o</sup> 996/2010;
-- c. dans le domaine de la navigation maritime: tout incident imprévu sur lequel l’Etat du pavillon est tenu d’ordonner une enquête conformément à l’art. 94, ch. 7 de la Convention des Nations Unies du 10 décembre 1982 sur le droit de la mer[^9].
+- c. dans le domaine de la navigation maritime: tout incident imprévu sur lequel l’État du pavillon est tenu d’ordonner une enquête conformément à l’art. 94, ch. 7 de la Convention des Nations Unies du 10 décembre 1982 sur le droit de la mer[^9].
 
 ###### Art. 4 Transports publics: définitions spécifiques
 
@@ -210,9 +210,11 @@ Les incidents dans le domaine de l’aviation civile doivent être déclarés im
 
 L’Office suisse de la navigation maritime, le capitaine du navire, les compagnies suisses de navigation ainsi que les sociétés suisses de classification reconnues déclarent immédiatement à l’organe d’alerte les incidents au sens de l’art. 3, let. c.
 
-###### Art. 19 Déclaration aux autorités étrangères
+###### Art. 19[^16] Déclaration aux autorités étrangères
 
-Lorsqu’une entreprise étrangère est impliquée dans un incident survenu sur le territoire suisse, le SESE en avise les autorités compétentes de l’Etat dans lequel l’entreprise a son siège. La déclaration ne doit comporter aucune donnée sensible au sens de l’art. 3 de la loi fédérale du 19 juin 1992 sur la protection des données[^16].
+<sup>1</sup> Lorsqu’une entreprise étrangère est impliquée dans un incident survenu sur le territoire suisse, le SESE en avise les autorités compétentes de l’État dans lequel l’entreprise a son siège.
+
+<sup>2</sup> La déclaration ne doit comporter aucune donnée sensible au sens de l’art. 5, let. c, de la loi fédérale du 25 septembre 2020 sur la protection des données[^17].
 
 # Section 4 Procédure d’enquête
 
@@ -225,7 +227,7 @@ Lorsqu’une entreprise étrangère est impliquée dans un incident survenu sur 
 Il enquête sur les incidents survenus à l’étranger, uniquement lorsque:
 
 - a. les autorités suisses sont chargées d’enquêter sur un incident impliquant à l’étranger un aéronef suisse ou un aéronef construit en Suisse;
-- b. l’incident est survenu sur un territoire ne relevant d’aucun Etat; ou
+- b. l’incident est survenu sur un territoire ne relevant d’aucun État; ou
 - c. lorsqu’aucune autorité étrangère ne s’occupe de l’enquête.
 
 <sup>3</sup> Il enquête sur des incidents impliquant des aéronefs utilisés à des fins de douane ou de police, uniquement s’il y a lieu de supposer qu’une enquête est susceptible de fournir des résultats importants pour la prévention de futurs incidents.
@@ -296,7 +298,7 @@ Les autorités de poursuite pénale, les responsables de l’entreprise concern�
 
 <sup>2</sup> Les personnes chargées des travaux de sécurisation et de sauvetage et les autorités de poursuite pénale ont libre accès au lieu de l’accident.
 
-<sup>3</sup> L’accès est accordé aux représentants des autorités fédérales compétentes, aux personnes accréditées d’un Etat étranger, ainsi qu’à toute personne qui rend plausible l’existence d’un intérêt juridique à l’issue de l’enquête, à condition que le déroulement de celle-ci n’en soit pas entravé.
+<sup>3</sup> L’accès est accordé aux représentants des autorités fédérales compétentes, aux personnes accréditées d’un État étranger, ainsi qu’à toute personne qui rend plausible l’existence d’un intérêt juridique à l’issue de l’enquête, à condition que le déroulement de celle-ci n’en soit pas entravé.
 
 ###### Art. 29 Mesures d’enquête
 
@@ -318,7 +320,7 @@ Les autorités de poursuite pénale, les responsables de l’entreprise concern�
 
 ###### Art. 31 Mandat de comparution
 
-<sup>1</sup> Le bureau d’enquête peut citer à comparaître toute personne susceptible de fournir des renseignements utiles. La forme et le contenu de la citation à comparaître sont régis par l’art. 201 du Code de procédure pénale (CPP)[^17].
+<sup>1</sup> Le bureau d’enquête peut citer à comparaître toute personne susceptible de fournir des renseignements utiles. La forme et le contenu de la citation à comparaître sont régis par l’art. 201 du Code de procédure pénale (CPP)[^18].
 
 <sup>2</sup> Le mandat de comparution est notifié au moins trois jours avant la date fixée. Lorsqu’elle fixe les dates de comparution aux actes de procédure, l’autorité tient compte de manière appropriée des disponibilités des personnes citées.
 
@@ -332,7 +334,7 @@ Les autorités de poursuite pénale, les responsables de l’entreprise concern�
 
 <sup>3</sup> Le consentement de l’ayant droit n’est pas nécessaire s’il y a lieu de présumer que le bureau d’enquête sera privé d’informations déterminantes lui permettant de clarifier les incidents.
 
-<sup>4</sup> Les perquisitions sont régies par les art. 245 à 247 et 248, al. 1, 2 et 4, CPP[^18].
+<sup>4</sup> Les perquisitions sont régies par les art. 245 à 247 et 248, al. 1, 2 et 4, CPP[^19].
 
 <sup>5</sup> Le Tribunal administratif fédéral statue définitivement sur la demande de levée des scellés déposée par le bureau d’enquête dans un délai d’un mois. La décision est définitive.
 
@@ -340,7 +342,7 @@ Les autorités de poursuite pénale, les responsables de l’entreprise concern�
 
 <sup>1</sup> Le bureau d’enquête peut séquestrer des objets liés à l’accident, leurs éléments et d’autres objets utiles pour l’enquête.
 
-<sup>2</sup> Le séquestre est régi par les art. 264, al. 1 et 3, 265, al. 1, 2 et 4, 266, al. 1 et 2 et 267, al. 5 et 6, CPP[^19].
+<sup>2</sup> Le séquestre est régi par les art. 264, al. 1 et 3, 265, al. 1, 2 et 4, 266, al. 1 et 2 et 267, al. 5 et 6, CPP[^20].
 
 ###### Art. 34 Examen médical
 
@@ -348,7 +350,7 @@ Les autorités de poursuite pénale, les responsables de l’entreprise concern�
 
 <sup>2</sup> Des atteintes à l’intégrité corporelle peuvent être ordonnées si elles ne causent pas de douleurs particulières et ne nuisent pas à la santé.
 
-<sup>3</sup> L’exécution de l’examen est régie par l’art. 252 CPP[^20].
+<sup>3</sup> L’exécution de l’examen est régie par l’art. 252 CPP[^21].
 
 ###### Art. 35 Autopsies
 
@@ -362,7 +364,7 @@ Les autorités de poursuite pénale, les responsables de l’entreprise concern�
 
 <sup>1</sup> Le bureau d’enquête peut recourir à des expertises.
 
-<sup>2</sup> Les art. 182, 183, al. 1, 184, à l’exception des al. 2, let. f et 7, 185, à l’exception du recours à la police mentionné à l’al. 4, et 187, 189 et 190 CPP[^21] sont applicables.
+<sup>2</sup> Les art. 182, 183, al. 1, 184, à l’exception des al. 2, let. f et 7, 185, à l’exception du recours à la police mentionné à l’al. 4, et 187, 189 et 190 CPP[^22] sont applicables.
 
 ###### Art. 37 Navigation maritime: mesures de contrainte
 
@@ -489,7 +491,7 @@ Peuvent demander à consulter le dossier:
 - a. les personnes directement concernées par l’enquête;
 - b. l’office fédéral compétent;
 - c. les autorités pénales;
-- d. les personnes impliquées dans l’enquête qui représentent un Etat étranger.
+- d. les personnes impliquées dans l’enquête qui représentent un État étranger.
 
 <sup>2</sup> La consultation du dossier peut être restreinte, refusée ou différée aussi longtemps que l’exigent les besoins de l’enquête en vertu de la présente ordonnance ou d’une autre enquête en cours.
 
@@ -573,9 +575,9 @@ Le SESE peut préparer et publier des informations générales utiles pour la pr
 
 Sont abrogées:
 
-- 1. l’ordonnance du 23 mars 2011 sur l’organisation du SESA[^22];
-- 2. l’ordonnance du 28 juin 2000 sur les enquêtes en cas d’accident des transports publics[^23];
-- 3. l’ordonnance du 23 novembre 1994 relative aux enquêtes sur les accidents d’aviation et sur les incidents graves[^24].
+- 1. l’ordonnance du 23 mars 2011 sur l’organisation du SESA[^23];
+- 2. l’ordonnance du 28 juin 2000 sur les enquêtes en cas d’accident des transports publics[^24];
+- 3. l’ordonnance du 23 novembre 1994 relative aux enquêtes sur les accidents d’aviation et sur les incidents graves[^25].
 
 ###### Art. 60 Modification d’autres actes
 
@@ -593,7 +595,7 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-… [^25]
+…[^26]
 
 [^1]: RS 742.101
 [^2]: RS 742.141.5
@@ -610,13 +612,14 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^13]: RS 0.742.403.12
 [^14]: RS 172.010
 [^15]: RS 311.0
-[^16]: RS 235.1
-[^17]: RS 312.0
+[^16]: Nouvelle teneur selon l’annexe 2 ch. II 81 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^17]: RS 235.1
 [^18]: RS 312.0
 [^19]: RS 312.0
 [^20]: RS 312.0
 [^21]: RS 312.0
-[^22]: [RO 2011 4589 4573 art. 2 let. a]
-[^23]: [RO 2000 2103 2845, 2006 4705 ch. II 68, 2011 4573 art. 2 let. b 4575]
-[^24]: [RO 1994 3037, 1999 2495, 2011 4573 art. 2 let. c 4579]
-[^25]: Les mod. peuvent être consultées au RO 2015 215.
+[^22]: RS 312.0
+[^23]: [RO 2011 4589, 4573 art. 2 let. a]
+[^24]: [RO 2000 2103, 2845; 2006 4705 ch. II 68; 2011 4573 art. 2 let. b, 4575]
+[^25]: [RO 1994 3037; 1999 2495; 2011 4573 art. 2 let. c, 4579]
+[^26]: Les mod. peuvent être consultées au RO 2015 215.

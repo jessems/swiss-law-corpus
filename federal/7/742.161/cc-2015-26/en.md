@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/26"
 title: "Ordinance of 17 December 2014 on the Safety Investigation of Transport Incidents (OSITI)"
 short: "OSITI"
 lang: "en"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20150201/en/xml/fedlex-data-admin-ch-eli-cc-2015-26-20150201-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2015-26-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Safety Investigation of Transport Incidents
 
 (OSITI)
 
-of 17 December 2014 (Status as of 1 February 2015)
+of 17 December 2014 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -214,11 +214,11 @@ Civil aviation incidents must be reported to the reporting office immediately by
 
 The Swiss Maritime Navigation Office, the ship’s command, the Swiss Shipowners’ Association and the classification societies recognised by Switzerland shall report incidents under Article 3 letter c immediately to the reporting office.
 
-###### Art. 19 Report to foreign authorities
+###### Art. 19[^17] Report to foreign authorities
 
 <sup>1</sup> The STSB shall report incidents on Swiss sovereign territory involving foreign undertakings to the competent authorities in the states in which such undertakings are registered.
 
-<sup>2</sup> The report must not include sensitive personal data under Article 3 of the Federal Act of 19 June 1992[^17] on Data Protection.
+<sup>2</sup> The report must not include sensitive personal data under Article 5 letter c of the Data Protection Act of 25 September 2020[^18].
 
 # Section 4 Investigations
 
@@ -324,7 +324,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 ###### Art. 31 Summons
 
-<sup>1</sup> The Investigation Bureau may summon persons who can provide the useful information. The form and content of the summons are governed by Article 201 of the Criminal Procedure Code[^18] (CrimPC).
+<sup>1</sup> The Investigation Bureau may summon persons who can provide the useful information. The form and content of the summons are governed by Article 201 of the Criminal Procedure Code[^19] (CrimPC).
 
 <sup>2</sup> The summons shall be served at least three days prior to the date fixed. When determining the date, appropriate account shall be taken of the availability of the person being summoned.
 
@@ -338,7 +338,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>3</sup> The consent of the authorised proprietor is not required if there is reason to believe that important information relating to the cause of the incident is being withheld from the Investigation Bureau.
 
-<sup>4</sup> Searches are governed by Articles 245–247 and 248 paragraphs 1, 2 and 4 CrimPC[^19].
+<sup>4</sup> Searches are governed by Articles 245–247 and 248 paragraphs 1, 2 and 4 CrimPC[^20].
 
 <sup>5</sup> The Federal Administrative Court shall decide within one month on any request for the removal of seals filed by the Investigation Bureau. The decision is final.
 
@@ -346,7 +346,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>1</sup> The Investigation Bureau may seize incident-related items of property, their constituent parts and any other useful items.
 
-<sup>2</sup> Seizure is governed by Articles 264 paragraphs 1 and 3, 265 paragraphs 1, 2 and 4, 266 paragraphs 1 and 2 and 267 paragraphs 5 and 6 CrimPC[^20].
+<sup>2</sup> Seizure is governed by Articles 264 paragraphs 1 and 3, 265 paragraphs 1, 2 and 4, 266 paragraphs 1 and 2 and 267 paragraphs 5 and 6 CrimPC[^21].
 
 ###### Art. 34 Medical investigations
 
@@ -354,7 +354,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>2</sup> Intervention in a person’s physical integrity may be ordered provided it does not cause particular pain or any risk to health.
 
-<sup>3</sup> Examinations are governed by Article 252 CrimPC[^21].
+<sup>3</sup> Examinations are governed by Article 252 CrimPC[^22].
 
 ###### Art. 35 Autopsies
 
@@ -368,7 +368,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>1</sup> The Investigation Bureau may obtain expert opinions.
 
-<sup>2</sup> The procedure is governed by Articles 182, 183 paragraph 1, 184 with the exception of paragraph 2 letter f and paragraph 7, 185 with the exception of an appearance enforced by the police in paragraph 4, 187, 189 and 190 CrimPC[^22].
+<sup>2</sup> The procedure is governed by Articles 182, 183 paragraph 1, 184 with the exception of paragraph 2 letter f and paragraph 7, 185 with the exception of an appearance enforced by the police in paragraph 4, 187, 189 and 190 CrimPC[^23].
 
 ###### Art. 37 Maritime navigation: Compulsory measures
 
@@ -579,9 +579,9 @@ The STSB may prepare and publish general information on accident prevention.
 
 The following ordinances are repealed:
 
-- 1. the STSB Organisation Ordinance of 23 March 2011[^23];
-- 2. the Accident Investigation Ordinance of 28 June 2000[^24];
-- 3. Ordinance of 23 November 1994[^25] on the Investigation of Aviation Accidents and Serious Incidents.
+- 1. the STSB Organisation Ordinance of 23 March 2011[^24];
+- 2. the Accident Investigation Ordinance of 28 June 2000[^25];
+- 3. Ordinance of 23 November 1994[^26] on the Investigation of Aviation Accidents and Serious Incidents.
 
 ###### Art. 60 Amendment of other legislation
 
@@ -599,7 +599,7 @@ Annex
 
 The following Ordinances are amended as follows
 
-...[^26]
+...[^27]
 
 [^1]: SR 742.101
 [^2]: SR 742.141.5
@@ -617,13 +617,14 @@ The following Ordinances are amended as follows
 [^14]: This Article is only of relevance to the Swiss language versions.
 [^15]: SR 172.010
 [^16]: SR 311.0
-[^17]: SR 235.1
-[^18]: SR 312.0
+[^17]: Amended by Annex 2 No II 81 of the Data Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^18]: SR 235.1
 [^19]: SR 312.0
 [^20]: SR 312.0
 [^21]: SR 312.0
 [^22]: SR 312.0
-[^23]: [AS 2011 4589, 4573 art. 2 let. a]
-[^24]: [AS 2000 2103; 2006 4705 n. II 68; 2011 4573 art. 2 let. 6, 4575]
-[^25]: [AS 1994 3037; 1999 2495; 2011 4573 art. 2 let. c, 4579]
-[^26]: The amendments may be consulted under AS 2015 215..
+[^23]: SR 312.0
+[^24]: [AS 2011 4589, 4573 art. 2 let. a]
+[^25]: [AS 2000 2103; 2006 4705 n. II 68; 2011 4573 art. 2 let. 6, 4575]
+[^26]: [AS 1994 3037; 1999 2495; 2011 4573 art. 2 let. c, 4579]
+[^27]: The amendments may be consulted under AS 2015 215..
