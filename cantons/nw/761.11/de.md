@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.11"
 title: "Vollzugsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/761.11/versions/1099/show_as_json"
+version: "2023-09-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/761.11/versions/1176/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32108"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesetz über die Sozialhilfe
 
 (Sozialhilfeverordnung, SHV)
 
-vom 16.12.2014 (Stand 01.01.2023)
+vom 16.12.2014 (Stand 01.09.2023)
 
 Der Regierungsrat von Nidwalden,
 
@@ -66,11 +66,12 @@ beschliesst:
 - 4. die Leistung von persönlicher Sozialhilfe durch Beratung und Betreuung;
 - 5. die Vermittlung von hilfebedürftigen und hilfeempfangenden Personen an Institutionen der Sozialhilfe;
 - 6. die Budgetberatung, die freiwillige Einkommensverwaltung und die Beratung bezüglich einer Schuldensanierung;
-- 7. die Durchführung des Alimenteninkassos;
-- 8. die Abklärung und Antragstellung an die Sozialbehörde der Politischen Gemeinde betreffend die Gewährung von wirtschaftlicher Sozialhilfe und von Sonderhilfen;
+- 7. \* die Durchführung der Inkassohilfe;
+- 8. \* die Abklärung und Antragstellung an die Sozialbehörde der Politischen Gemeinde betreffend die Gewährung von wirtschaftlicher Sozialhilfe und von Alimentenhilfe;
 - 9. die Abklärung und Antragstellung an die Direktion betreffend Rückerstattung von Leistungen der wirtschaftlichen Sozialhilfe, die vom Kanton gewährt wurde;
-- 10. die Abklärungen im Zusammenhang mit der Anordnung von Kindes- und Erwachsenenschutzmassnahmen im Auftrag der Kindes- und Erwachsenenschutzbehörde oder der Justizbehörden; und
-- 11. die Abklärungen im Zusammenhang mit Adoptionsverfahren im Auftrag der Justizbehörden.
+- 10. \* die Abklärungen im Zusammenhang mit der Anordnung von Kindes- und Erwachsenenschutzmassnahmen im Auftrag der Kindes- und Erwachsenenschutzbehörde oder der Justizbehörden;
+- 11. \* die Abklärungen im Zusammenhang mit Adoptionsverfahren im Auftrag der Justizbehörden sowie die Auskunftserteilung bei der Herkunftssuche; und
+- 12. \* die Erteilung der Bewilligungen gemäss Art. 13 Abs. 1 lit. b PAVO[^9], einschliesslich der Aufsicht.
 
 ###### § 5 Kantonale Sozialkommission 1. Zusammensetzung
 
@@ -94,7 +95,17 @@ beschliesst:
 
 <sup>1</sup> Die kantonale Sozialkommission ist jährlich zu mindestens zwei Sitzungen einzuberufen.
 
-<sup>2</sup> Das Verfahren richtet sich sinngemäss nach den Bestimmungen der Landratsgesetzgebung[^9].
+<sup>2</sup> Das Verfahren richtet sich sinngemäss nach den Bestimmungen der Landratsgesetzgebung[^10].
+
+###### § 6a \* Innerkantonale Zuständigkeitskonflikte
+
+<sup>1</sup> Erachtet sich eine angerufene Gemeinde nicht als zuständig, teilt sie dies unverzüglich der ihrer Meinung nach zuständigen Gemeinde mit.
+
+<sup>2</sup> Können sich die Gemeinden nicht einigen, hat die erstangerufene Gemeinde binnen 30 Tagen seit Gesuchseingang die Direktion um einen Entscheid über die Zuständigkeit zu ersuchen. Reicht sie binnen dieser Frist kein Gesuch bei der Direktion ein, gilt ihre innerkantonale Zuständigkeit als anerkannt.
+
+<sup>3</sup> Ist der Zuständigkeitskonflikt bei der Direktion hängig, ist die erstangerufene Gemeinde rückwirkend auf den Zeitpunkt des Gesuchseingangs vorleistungspflichtig.
+
+<sup>4</sup> Nach Rechtskraft des Entscheids über die Zuständigkeit entscheidet die zuständige Gemeinde über den Umfang der Sozialhilfe und erstattet der vorleistungspflichtigen Gemeinde die getätigten Leistungen zurück.
 
 # 2 Individuelle Sozialhilfe
 
@@ -110,7 +121,7 @@ beschliesst:
 
 <sup>1</sup> Die Bemessung der wirtschaftlichen Sozialhilfe:
 
-- 1. \* orientiert sich an den Empfehlungen der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien)[^10] in der Fassung per 1. Januar 2021 (5. Ausgabe), mit Ergänzung per 1. Januar 2022 und per 1. Januar 2023;
+- 1. \* orientiert sich an den Empfehlungen der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien)[^11] in der Fassung per 1. Januar 2021 (5. Ausgabe), mit Ergänzung per 1. Januar 2022 und per 1. Januar 2023;
 - 2. richtet sich nach den in Anhang 1 aufgeführten Abweichungen von den SKOS-Richtlinien und den in Anhang 2 verbindlich erklärten Richtlinien der kantonalen Sozialkommission.
 
 <sup>2</sup> Der Anhang 1 geht den SKOS-Richtlinien vor.
@@ -119,55 +130,49 @@ beschliesst:
 
 ###### § 9 Interkantonale Verhältnisse
 
-<sup>1</sup> Ansprüche der Politischen Gemeinde gegenüber einem andern Kanton oder dem Ausland sind im Rahmen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG)[^11] über die Direktion beim zahlungspflichtigen Gemeinwesen geltend zu machen.
+<sup>1</sup> Ansprüche der Politischen Gemeinde gegenüber einem andern Kanton oder dem Ausland sind im Rahmen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG)[^12] über die Direktion beim zahlungspflichtigen Gemeinwesen geltend zu machen.
 
 ###### § 10 Wirtschaftliche Sozialhilfe für bestimmte ausländische Personen
 
 <sup>1</sup> Die Direktion hat die Sozialbehörde der Wohnsitzgemeinde über die Gewährung oder Aufhebung der Leistung von wirtschaftlicher Sozialhilfe für anerkannte Flüchtlinge zu informieren.
 
-## 2.2 Sonderhilfen
+## 2.2 Alimentenhilfe \*
 
 ###### § 11 Geltendmachung
 
-<sup>1</sup> Der Anspruch auf Alimenteninkasso und Alimentenbevorschussung ist von der unterhaltsberechtigten Person beziehungsweise von deren gesetzlichen Vertretung geltend zu machen.
+<sup>1</sup> Die unterhaltsberechtigte Person beziehungsweise deren gesetzliche Vertretung hat den Anspruch auf Inkassohilfe und Alimentenbevorschussung geltend zu machen. \*
 
 <sup>2</sup> Die Geltendmachung hat durch die Unterzeichnung einer Inkassovollmacht mit Abtretungserklärung zu erfolgen; die Abtretungserklärung ermächtigt das kantonale Sozialamt, die rückständigen und laufenden Unterhaltsbeiträge einzukassieren und die eingehenden Zahlungen für laufende Unterhaltsbeiträge mit den bevorschussten laufenden Unterhaltsbeiträgen zu verrechnen.
 
-###### § 12 Alimenteninkasso 1. anerkannte Rechtstitel
+###### § 12 Inkassohilfe 1. anerkannte Unterhaltstitel \*
 
-<sup>1</sup> Als anerkannte Rechtstitel für das Alimenteninkasso gemäss Art. 31 Abs. 2 SHG[^12] gelten insbesondere:
+<sup>1</sup> Als anerkannte Unterhaltstitel für die Inkassohilfe gelten die Unterhaltstitel gemäss Art. 4 der Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (Inkassohilfeverordnung, InkHV)[^13]. \*
 
-- 1. rechtskräftige Urteile sowie Entscheide schweizerischer Gerichte, soweit diese Unterhaltsbeiträge gemäss den Bestimmungen über die Ehe und die eingetragene Partnerschaft sowie die Unterhaltspflicht der Eltern festlegen;
-- 2. von der Kindes- und Erwachsenenschutzbehörde oder vom Gericht genehmigte Unterhaltsverträge (Art. 287 ZGB[^13]).
-
-<sup>2</sup> Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige kantonale Behörde gemäss der Schweizerischen Zivilprozessordnung (ZPO)[^14], dem EG Lugano-Übereinkommen (EG LugÜ)[^15] sowie dem Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG)[^16] anerkennt.
+<sup>2</sup> … \*
 
 ###### § 13 2. Unentgeltlichkeit
 
 <sup>1</sup> Die Beratungstätigkeit des kantonalen Sozialamtes im Zusammenhang mit der Inkassohilfe ist für Unterhaltsberechtigte unentgeltlich.
 
-<sup>2</sup> Bei der Hilfe zum Inkasso von Unterhaltsbeiträgen für Kinder trägt die Politische Gemeinde die nicht einbringbaren Betreibungs- und Gerichtskosten.
+<sup>2</sup> Den unterhaltsberechtigten Erwachsenen werden die bei der verpflichteten Person nicht einbringlichen Kosten Dritter in Rechnung gestellt, wenn sie über die erforderlichen Mittel verfügen. \*
 
-<sup>3</sup> Im Weiteren richtet sich die Leistung von Auslagen und Kostenvorschüssen nach den Bestimmungen zur wirtschaftlichen Sozialhilfe.
+<sup>3</sup> … \*
 
-###### § 14 Alimentenbevorschussung 1. anerkannte Rechtstitel
+###### § 14 Alimentenbevorschussung 1. anerkannte Unterhaltstitel \*
 
-<sup>1</sup> Als anerkannte Rechtstitel für die Alimentenbevorschussung gemäss Art. 32 SHG[^17] gelten:
+<sup>1</sup> Als anerkannte Unterhaltstitel für die Alimentenbevorschussung gelten die Unterhaltstitel gemäss Art. 4 InkHV[^14]. \*
 
-- 1. rechtskräftige Urteile sowie Entscheide schweizerischer Gerichte, soweit diese Unterhaltsbeiträge zugunsten von Kindern gemäss den Bestimmungen über die Ehe und die eingetragene Partnerschaft sowie die Unterhaltspflicht der Eltern festlegen;
-- 2. von der Kindes- und Erwachsenenschutzbehörde oder vom Gericht genehmigte Unterhaltsverträge (Art. 287 ZGB[^18]).
-
-<sup>2</sup> Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige kantonale Behörde gemäss ZPO[^19], EG LugÜ[^20] oder EG SchKG[^21] anerkennt.
+<sup>2</sup> … \*
 
 ###### § 15 2. Umfang
 
-<sup>1</sup> Der bevorschusste Betrag entspricht dem im anerkannten Rechtstitel anerkannten und nicht geleisteten Betrag, höchstens jedoch der Differenz zwischen den anrechenbaren Ausgaben und den anrechenbaren Einnahmen.
+<sup>1</sup> Der bevorschusste Betrag entspricht dem im Unterhaltstitel anerkannten und nicht geleisteten Betrag, höchstens jedoch der Differenz zwischen den anrechenbaren Ausgaben und den anrechenbaren Einnahmen. \*
 
-<sup>2</sup> Der bevorschusste Betrag darf die einfache maximale Waisenrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG)[^22]2 nicht übersteigen.
+<sup>2</sup> Der bevorschusste Betrag darf die einfache maximale Waisenrente gemäss dem Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG)[^15]2 nicht übersteigen.
 
 ###### § 16 3. Berechnung a) allgemein
 
-<sup>1</sup> Die Festlegung der anrechenbaren Ausgaben und Einnahmen richtet sich grundsätzlich nach Art. 10 und 11 des Bundesgesetzes über Ergänzungsleistungen zur Alters‑, Hinterlassenen- und Invalidenversicherung (ELG)[^23]; vorbehalten bleiben abweichende Regelungen in § 17 und § 18.
+<sup>1</sup> Die Festlegung der anrechenbaren Ausgaben und Einnahmen richtet sich grundsätzlich nach Art. 10 und 11 des Bundesgesetzes über Ergänzungsleistungen zur Alters‑, Hinterlassenen- und Invalidenversicherung (ELG)[^16]; vorbehalten bleiben abweichende Regelungen in § 17 und § 18.
 
 <sup>2</sup> Bei der Berechnung sind auch die anrechenbaren Ausgaben und Einnahmen für die unterhaltsberechtigten Kinder, die im gleichen Haushalt wie die gesuchstellende Person leben, zu berücksichtigen.
 
@@ -175,30 +180,30 @@ beschliesst:
 
 ###### § 17 b) anrechenbare Ausgaben
 
-<sup>1</sup> Bei den anrechenbaren Ausgaben gelten folgende Abweichungen zu Art. 10 ELG[^24]; als Ausgaben sind anrechenbar:
+<sup>1</sup> Bei den anrechenbaren Ausgaben gelten folgende Abweichungen zu Art. 10 ELG[^17]; als Ausgaben sind anrechenbar:
 
-- 1. für Mieterinnen und Mieter in Abweichung von Art. 10 Abs. 1 lit. b ELG[^25] der Nettomietzins und die Mietnebenkosten gemäss Mietvertrag; höchstens jedoch bis zum Höchstbetrag gemäss den allgemeinen Grundsätzen zur wirtschaftlichen Sozialhilfe;
-- 2. für Inhaberinnen und Inhaber von Wohneigentum in Abweichung von Art. 10 Abs. 1 lit. b und Art. 10 Abs. 3 lit. b ELG[^26]:
-  -  der Eigenmietwert gemäss Art. 24 des Gesetzes über die Steuern des Kantons und der Gemeinden (Steuergesetz, StG)[^27] sowie die Pauschale für Nebenkosten gemäss der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)[^28]; höchstens jedoch bis zum Höchstbetrag gemäss den allgemeinen Grundsätzen zur wirtschaftlichen Sozialhilfe; und
+- 1. \* für Mieterinnen und Mieter der Nettomietzins und die Mietnebenkosten gemäss Mietvertrag bis zum höheren Höchstbetrag gemäss Art. 10 Abs. 1 lit. b ELG oder gemäss der wirtschaftlichen Sozialhilfe;
+- 2. \* für Wohneigentümerinnen und Wohneigentümer in Abweichung von Art. 10 Abs. 1 lit. b und Art. 10 Abs. 3 lit. b ELG:
+  -  der Eigenmietwert gemäss Art. 24 des Gesetzes über die Steuern des Kantons und der Gemeinden (Steuergesetz, StG)[^18] sowie die Pauschale für Nebenkosten gemäss der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)[^19]; es sei denn, die Ansätze der wirtschaftlichen Sozialhilfe sind höher; und
   -  die Hypothekarzinsen sowie die Gebäudeunterhaltskosten, höchstens jedoch bis zur Höhe des Bruttoertrags der Liegenschaft;
-- 3. die Kosten aufgrund des Selbstbehaltes und der Franchise bei Krankheit. Die Berechnung wird nach den allgemeinen Grundsätzen der wirtschaftlichen Sozialhilfe vorgenommen;
-- 4. die Prämien für Lebens , Haftpflicht- und Hausratversicherungen. Die Berechnung wird nach den allgemeinen Grundsätzen der wirtschaftlichen Sozialhilfe vorgenommen;
-- 5. in Abweichung von Art. 10 Abs. 3 lit. a ELG[^29] die tatsächlich durch die Erwerbstätigkeit anfallenden Unkosten, insbesondere die Fahrt zum Arbeitsort, die auswärtige Verpflegung und die Kinderbetreuung. Die Berechnung wird nach den allgemeinen Grundsätzen der wirtschaftlichen Sozialhilfe vorgenommen.
+- 3. \* die Kosten für Krankenversicherungsprämien, Selbstbehalte und Franchise. Die Berechnung wird nach den Grundsätzen der wirtschaftlichen Sozialhilfe vorgenommen;
+- 4. \* die Prämien für Fahrzeug-, Lebens-, Haftpflicht- und Hausratversicherungen. Die Berechnung wird nach den Grundsätzen der wirtschaftlichen Sozialhilfe vorgenommen;
+- 5. \* in Abweichung von Art. 10 Abs. 3 lit. a ELG die tatsächlich infolge der Erwerbstätigkeit anfallenden Kosten, insbesondere die Fahrt zum Arbeitsort, die auswärtige Verpflegung und die Kinderbetreuung. Die Berechnung wird gemäss Art. 29 StG vorgenommen.
 
 <sup>2</sup> Befindet sich das unterhaltsberechtigte Kind nicht bei der Inhaberin beziehungsweise beim Inhaber der elterlichen Sorge, ist das festgelegte Pflegegeld als allgemeiner Lebensbedarf des unterhaltsberechtigten Kindes als Ausgabe anzurechnen; im Übrigen erfolgt die Berechnung gestützt auf die Ausgaben und Einnahmen der Inhaberin beziehungsweise des Inhabers der elterlichen Sorge.
 
 ###### § 18 c) anrechenbare Einnahmen
 
-<sup>1</sup> Bei den anrechenbaren Einnahmen gelten folgende Abweichungen zu Art. 11 ELG[^30]; als Einnahmen sind anrechenbar:
+<sup>1</sup> Bei den anrechenbaren Einnahmen gelten folgende Abweichungen zu Art. 11 ELG[^20]; als Einnahmen sind anrechenbar:
 
 - 1. die tatsächlich geleistete oder angerechnete Entschädigung für die Haushaltführung gemäss Abs. 2;
-- 2. die Verwandtenunterstützungen gemäss Art. 328 ff. ZGB[^31];
+- 2. die Verwandtenunterstützungen gemäss Art. 328 ff. ZGB[^21];
 - 3. die Hilflosenentschädigungen der Sozialversicherungen;
 - 4. die Stipendien und anderen Ausbildungsbeihilfen;
 - 5. die Prämienverbilligung für die Krankenversicherung;
-- 6. für Inhaberinnen und Inhaber von Wohneigentum der Eigenmietwert gemäss Art. 24 StG[^32].
+- 6. für Inhaberinnen und Inhaber von Wohneigentum der Eigenmietwert gemäss Art. 24 StG[^22].
 
-<sup>2</sup> Erwerbstätige Kinder oder andere erwerbstätige Personen, die im gleichen Haushalt wie die gesuchstellende Person leben, haben die von ihnen verursachten Kosten und beanspruchten Dienstleistungen, insbesondere für die Haushaltführung, abzugelten; die Abgeltung richtet sich nach den allgemeinen Grundsätzen der wirtschaftlichen Sozialhilfe.
+<sup>2</sup> Erwerbstätige Kinder oder andere erwerbstätige Personen, die im gleichen Haushalt wie die gesuchstellende Person leben, haben die von ihnen verursachten Kosten und beanspruchten Dienstleistungen, insbesondere für die Haushaltführung, abzugelten; die Abgeltung richtet sich nach den Höchstansätzen gemäss SKOS-Richtlinien für die Haushaltsführung und nach dem Grad der Erwerbstätigkeit. \*
 
 ###### § 19 4. mehrere Schuldnerinnen oder Schuldner
 
@@ -214,13 +219,13 @@ beschliesst:
 
 ###### § A1-1
 
-<sup>1</sup> Leistungskürzungen sind gemäss Art. 22 Abs. 2 SHG[^33] bis auf das bundesverfassungsmässige Minimum der Nothilfe zulässig (Abweichung von Kapitel A.8.2 der SKOS-Richtlinien[^34]).
+<sup>1</sup> Leistungskürzungen sind gemäss Art. 22 Abs. 2 SHG[^23] bis auf das bundesverfassungsmässige Minimum der Nothilfe zulässig (Abweichung von Kapitel A.8.2 der SKOS-Richtlinien[^24]).
 
 # A2 Anhang 2: Verbindliche Richtlinien der kantonalen Sozialkommission (§ 8 SHV)
 
 ###### § A1-2
 
-<sup>1</sup> Die Richtwerte zu den anrechenbaren Wohnkosten vom 29. Juni 2006[^35] im Handbuch Sozialhilfe (Kapitel B.3) sind verbindlich.
+<sup>1</sup> Die Richtwerte zu den anrechenbaren Wohnkosten vom 29. Juni 2006[^25] im Handbuch Sozialhilfe (Kapitel B.3) sind verbindlich.
 
 A 2014, 2355
 
@@ -235,18 +240,74 @@ A 2014, 2355
 | 22.12.2020 | 01.01.2021 | § 8 Abs. 1, 1. | geändert | A 2021, 24 |
 | 14.12.2021 | 01.01.2022 | § 8 Abs. 1, 1. | geändert | A 2021, 2305 |
 | 10.01.2023 | 01.01.2023 | § 8 Abs. 1, 1. | geändert | 2023-003 |
+| 22.08.2023 | 01.09.2023 | § 4 Abs. 2, 7. | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 4 Abs. 2, 8. | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 4 Abs. 2, 10. | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 4 Abs. 2, 11. | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 4 Abs. 2, 12. | eingefügt | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 6a | eingefügt | 2023-030 |
+| 22.08.2023 | 01.09.2023 | Titel 2.2 | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 11 Abs. 1 | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 12 | Titel geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 12 Abs. 1 | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 12 Abs. 1, 1. | aufgehoben | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 12 Abs. 1, 2. | aufgehoben | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 12 Abs. 2 | aufgehoben | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 13 Abs. 2 | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 13 Abs. 3 | aufgehoben | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 14 | Titel geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 14 Abs. 1 | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 14 Abs. 1, 1. | aufgehoben | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 14 Abs. 1, 2. | aufgehoben | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 14 Abs. 2 | aufgehoben | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 15 Abs. 1 | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 17 Abs. 1, 1. | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 17 Abs. 1, 2. | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 17 Abs. 1, 2., a) | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 17 Abs. 1, 3. | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 17 Abs. 1, 4. | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 17 Abs. 1, 5. | geändert | 2023-030 |
+| 22.08.2023 | 01.09.2023 | § 18 Abs. 2 | geändert | 2023-030 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | A 2014, 2355 |
+| § 4 Abs. 2, 7. | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 4 Abs. 2, 8. | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 4 Abs. 2, 10. | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 4 Abs. 2, 11. | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 4 Abs. 2, 12. | 22.08.2023 | 01.09.2023 | eingefügt | 2023-030 |
+| § 6a | 22.08.2023 | 01.09.2023 | eingefügt | 2023-030 |
 | § 8 Abs. 1, 1. | 09.12.2015 | 01.01.2016 | geändert | A 2015, 2023 |
 | § 8 Abs. 1, 1. | 20.12.2016 | 01.01.2017 | geändert | A 2017, 8 |
 | § 8 Abs. 1, 1. | 03.09.2019 | 01.01.2020 | geändert | A 2019, 1485 |
 | § 8 Abs. 1, 1. | 22.12.2020 | 01.01.2021 | geändert | A 2021, 24 |
 | § 8 Abs. 1, 1. | 14.12.2021 | 01.01.2022 | geändert | A 2021, 2305 |
 | § 8 Abs. 1, 1. | 10.01.2023 | 01.01.2023 | geändert | 2023-003 |
+| Titel 2.2 | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 11 Abs. 1 | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 12 | 22.08.2023 | 01.09.2023 | Titel geändert | 2023-030 |
+| § 12 Abs. 1 | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 12 Abs. 1, 1. | 22.08.2023 | 01.09.2023 | aufgehoben | 2023-030 |
+| § 12 Abs. 1, 2. | 22.08.2023 | 01.09.2023 | aufgehoben | 2023-030 |
+| § 12 Abs. 2 | 22.08.2023 | 01.09.2023 | aufgehoben | 2023-030 |
+| § 13 Abs. 2 | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 13 Abs. 3 | 22.08.2023 | 01.09.2023 | aufgehoben | 2023-030 |
+| § 14 | 22.08.2023 | 01.09.2023 | Titel geändert | 2023-030 |
+| § 14 Abs. 1 | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 14 Abs. 1, 1. | 22.08.2023 | 01.09.2023 | aufgehoben | 2023-030 |
+| § 14 Abs. 1, 2. | 22.08.2023 | 01.09.2023 | aufgehoben | 2023-030 |
+| § 14 Abs. 2 | 22.08.2023 | 01.09.2023 | aufgehoben | 2023-030 |
+| § 15 Abs. 1 | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 17 Abs. 1, 1. | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 17 Abs. 1, 2. | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 17 Abs. 1, 2., a) | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 17 Abs. 1, 3. | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 17 Abs. 1, 4. | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 17 Abs. 1, 5. | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
+| § 18 Abs. 2 | 22.08.2023 | 01.09.2023 | geändert | 2023-030 |
 
 [^1]: NG 711.1
 [^2]: NG 761.1
@@ -256,30 +317,20 @@ A 2014, 2355
 [^6]: NG 122.21
 [^7]: NG 761.1
 [^8]: NG 761.1
-[^9]: NG 151.1
-[^10]: www.skos.ch
-[^11]: SR 851.1
-[^12]: NG 761.1
-[^13]: SR 210
-[^14]: SR 272
-[^15]: NG 271.5
-[^16]: NG 271.1
-[^17]: NG 761.1
-[^18]: SR 210
-[^19]: SR 272
-[^20]: NG 271.5
-[^21]: NG 271.1
-[^22]: SR 831.10
-[^23]: SR 831.30
-[^24]: SR 831.30
-[^25]: SR 831.30
-[^26]: SR 831.30
-[^27]: NG 521.1
-[^28]: SR 831.301
-[^29]: SR 831.30
-[^30]: SR 831.30
-[^31]: SR 210
-[^32]: NG 521.1
-[^33]: NG 761.1
-[^34]: www.skos.ch
-[^35]: Das Handbuch mit den Richtwerten ist bei der Gesundheits- und Sozialdirektion einsehbar.
+[^9]: SR 221.222.338
+[^10]: NG 151.1
+[^11]: www.skos.ch
+[^12]: SR 851.1
+[^13]: SR 211.214.32
+[^14]: SR 211.214.32
+[^15]: SR 831.10
+[^16]: SR 831.30
+[^17]: SR 831.30
+[^18]: NG 521.1
+[^19]: SR 831.301
+[^20]: SR 831.30
+[^21]: SR 210
+[^22]: NG 521.1
+[^23]: NG 761.1
+[^24]: www.skos.ch
+[^25]: Das Handbuch mit den Richtwerten ist bei der Gesundheits- und Sozialdirektion einsehbar.
