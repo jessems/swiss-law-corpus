@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/279"
 title: "Verordnung des ETH-Rates vom 15. März 2001 über das Personal im Bereich der Eidgenössischen Technischen Hochschulen (Personalverordnung ETH-Bereich, PVO-ETH)"
 short: "PVO-ETH"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2001-279-20220101-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2001-279-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung des ETH-Rates <br>über das Personal im Bereich der Eidgenössischen <br>Technischen Hochschulen
 
-(Personalverordnung ETH-Bereich, PVO-ETH)**<sup>[^1]</sup>**
+(Personalverordnung ETH-Bereich, PVO-ETH)<sup>[^1]</sup>
 
-vom 15. März 2001 (Stand am 1. Januar 2022)
+vom 15. März 2001 (Stand am 1. September 2023)
 
 vom Bundesrat genehmigt am 25. April 2001
 
@@ -1001,78 +1001,21 @@ Kommt bei einer Verletzung der arbeitsrechtlichen Pflichten zugleich der Tatbest
 
 # 6. Kapitel: Schlussbestimmungen
 
-## 1. Abschnitt: Schutz von Personen- und Gesundheitsdaten (Art. 27, 28 Abs. 3 und 4 BPG)
+## 1. Abschnitt: …
 
-###### Art. 59 Zuständigkeiten
-
-<sup>1</sup> Die beiden ETH und die Forschungsanstalten sorgen für die Einhaltung der Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^137] über den Datenschutz (DSG) und der Verordnung vom 14. Juni 1993[^138] zum Bundesgesetz über den Datenschutz (VDSG).
-
-<sup>2</sup>
-
-Die beiden ETH und die Forschungsanstalten bestimmen für ihren Bereich die zuständigen Stellen für die Bearbeitung:
-
-- a. der allgemeinen Personaldossiers;
-- b. von Persönlichkeitsprofilen (Art. 3 Bst. d DSG);
-- c. der Daten über Sozialmassnahmen;
-- d. der Daten über betreibungsrechtliche Massnahmen;
-- e. der Daten über strafrechtliche Massnahmen;
-- f. der Daten über administrative Massnahmen.
-
-<sup>3</sup> Die Angestellten oder die Personalverbände, die sie vertreten, werden vorgängig zur Einführung oder zu einer Änderung eines Systems oder einer Datensammlung angehört.
-
-<sup>4</sup> Die beiden ETH und die Forschungsanstalten melden sämtliche Datensammlungen vor deren Eröffnung selbständig beim Datenschutz- und Öffentlichkeitsbeauftragten[^139] zur Registrierung an (Art. 11 DSG, Art. 3 VDSG).
-
-###### Art. 60 Bearbeitungsgrundsätze
-
-<sup>1</sup> Daten nach Artikel 59 Absatz 2 Buchstaben c–f dürfen nur bearbeitet werden, soweit dafür eine betriebliche Notwendigkeit besteht.
-
-<sup>2</sup> Persönlichkeitsprofile dürfen nur bearbeitet werden, wenn sie für die Personalentwicklung notwendig sind und die betroffenen Personen schriftlich zugestimmt haben.
-
-<sup>3</sup> Über die Daten nach Artikel 59 Absatz 2 Buchstaben b bis f hinaus dürfen besonders schützenswerte Personendaten nur in Ausnahmefällen bearbeitet werden, wenn sie für die Personalentwicklung notwendig sind und die betroffenen Personen schriftlich zugestimmt haben.
-
-<sup>4</sup> Die Daten sind nur der zuständigen Stelle nach Artikel 59 Absatz 2 zugänglich. Datensammlungen in Papierform sind unter Verschluss zu halten.
-
-<sup>5</sup>
-
-Für die Aufbewahrung der Daten gelten folgende Fristen:
-
-- a. für die allgemeinen Personaldossiers: zehn Jahre nach Beendigung des Arbeitsverhältnisses;
-- b. für die Dossiers von Aushilfspersonal: zwei Jahre nach Beendigung des Arbeitsverhältnisses;
-- c. für Daten über Sozialmassnahmen, administrative, betreibungs- und strafrechtliche Massnahmen: fünf Jahre nach Umsetzung der Massnahme;
-- d. für Persönlichkeitsprofile: fünf Jahre nach Erhebung der Daten wenn die betroffene Person nicht einer längeren Aufbewahrung schriftlich zugestimmt hat.
-
-<sup>6</sup> Nach Ablauf der Aufbewahrungsfrist ist nach den Artikeln 21 und 22 DSG[^140] zu verfahren. In begründeten Einzelfällen kann der ETH-Rat auf Antrag der zuständigen Stelle die Fristen nach Absatz 5 verlängern.
-
-<sup>7</sup>
-
-Die beiden ETH und die Forschungsanstalten regeln für ihr Personal die Einzelheiten. Sie legen die Sicherheitsmassnahmen für die elektronischen Datensammlungen fest. Dabei kann mit Ausnahme von besonders schützenswerten Personendaten im Sinne von Artikel 3 Buchstabe c DSG und von Persönlichkeitsprofilen nach Artikel 3 Buchstabe d DSG der Datenzugriff im Abrufverfahren vorgesehen werden für:
-
-- a. die Zentrale Ausgleichsstelle der Alters- und Hinterlassenenversicherung zwecks Aktualisierung der individuellen Konten;
-- b.[^141] …
-- c. die Pensionskasse des Bundes zwecks Aktualisierung der individuellen Konten des Personals;
-- d. die Post zwecks Überweisung der Löhne des Personals.
-
-###### Art. 61 Gesundheitsdaten
-
-<sup>1</sup> Die medizinischen Akten enthalten den Anstellungsfragebogen, die Arztberichte und -zeugnisse sowie die Beurteilungen des ärztlichen Dienstes, die für die Eignungsbeurteilung der Angestellten bei der Anstellung und während dem Arbeitsverhältnis notwendig sind. Die medizinischen Akten werden beim ärztlichen Dienst nach Artikel 47 aufbewahrt.
-
-<sup>2</sup> Die medizinischen Akten werden in Papierform gesammelt. Gewisse Daten, wie beispielsweise der Name der angestellten Person und die Diagnose, können zwecks Fakturierung oder im Hinblick auf die Erhebung statistischer Daten in automatisierter Form bearbeitet werden.
-
-<sup>3</sup> Das automatisierte Bearbeitungssystem medizinischer Daten muss ein geschlossenes System sein; es darf an kein anderes elektronisches Datenverarbeitungssystem angeschlossen sein.
-
-<sup>4</sup> Dem Personaldienst wird nur die Beurteilung des ärztlichen Dienstes weitergegeben. Der Inhalt der medizinischen Akten wird dem Personaldienst oder Dritten nur dann weitergegeben, wenn die Betroffenen ihre Einwilligung erteilt haben. Der ETH-Rat kann die Ermächtigung zur Weitergabe von Gesundheitsdaten erteilen, wenn keine Zustimmung der betroffenen Person vorliegt.
+###### Art. 59–61[^137]
 
 ## 2. Abschnitt: Beschwerden
 
-###### Art. 62[^142] Interne Beschwerdeinstanz und Verfahren (Art. 37 Abs. 3 ETH-Gesetz)[^143]
+###### Art. 62[^138] Interne Beschwerdeinstanz und Verfahren (Art. 37 Abs. 3 ETH-Gesetz)[^139]
 
 <sup>1</sup> Interne Beschwerdeinstanz für erstinstanzliche Verfügungen der beiden ETH und der Forschungsanstalten ist die ETH-Beschwerdekommission.
 
-<sup>2</sup> Gegen Verfügungen des ETH-Rates und Entscheide der ETH-Beschwerdekommission kann Beschwerde beim Bundesverwaltungsgericht geführt werden.[^144]
+<sup>2</sup> Gegen Verfügungen des ETH-Rates und Entscheide der ETH-Beschwerdekommission kann Beschwerde beim Bundesverwaltungsgericht geführt werden.[^140]
 
 ###### Art. 63 Verjährung (Art. 34 BPG)
 
-Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach den Artikeln 127 und 128 des Obligationenrechts[^145].
+Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich nach den Artikeln 127 und 128 des Obligationenrechts[^141].
 
 ## 3. Abschnitt: Aufhebung und Änderung bisherigen Rechts
 
@@ -1080,23 +1023,23 @@ Die Verjährungsfristen für Ansprüche aus dem Arbeitsverhältnis richten sich 
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 25. Februar 1987[^146] über besondere Dienstverhältnisse an den Eidgenössischen Technischen Hochschulen und ihren Annexanstalten
-- 2. ETH-Assistenten-Verordnung vom 23. Januar 1991[^147]
-- 3. Reglement vom 14. November 1969[^148] über die Anstellung von Hilfsassistenten an den Eidgenössischen Technischen Hochschulen
-- 4. Verordnung vom 31. März 1993[^149] über die Wahl der Bediensteten des ETH-Bereiches
-- 5.[^150] Verordnung vom 19. September 2002[^151] über die Versicherung der Angestellten des ETH-Bereichs in der Pensionskasse des Bundes PUBLICA.
+- 1. Verordnung vom 25. Februar 1987[^142] über besondere Dienstverhältnisse an den Eidgenössischen Technischen Hochschulen und ihren Annexanstalten
+- 2. ETH-Assistenten-Verordnung vom 23. Januar 1991[^143]
+- 3. Reglement vom 14. November 1969[^144] über die Anstellung von Hilfsassistenten an den Eidgenössischen Technischen Hochschulen
+- 4. Verordnung vom 31. März 1993[^145] über die Wahl der Bediensteten des ETH-Bereiches
+- 5.[^146] Verordnung vom 19. September 2002[^147] über die Versicherung der Angestellten des ETH-Bereichs in der Pensionskasse des Bundes PUBLICA.
 
 ###### Art. 65 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^152]
+…[^148]
 
-###### Art. 65a[^153] Übergangsbestimmung zur Änderung vom 5. März 2020
+###### Art. 65a[^149] Übergangsbestimmung zur Änderung vom 5. März 2020
 
 Ansprüche auf Lohnfortzahlung bei Krankheit oder Unfall, die vor dem Inkrafttreten der Änderung vom 5. März 2020 entstanden sind, richten sich nach dem bisherigen Recht.
 
-###### Art. 65b[^154] Übergangsbestimmung zur Änderung vom 22. September 2021
+###### Art. 65b[^150] Übergangsbestimmung zur Änderung vom 22. September 2021
 
 Mitarbeiterinnen und Mitarbeiter, die vor dem 1. Januar 2022 das 59. Altersjahr vollendet haben und sich spätestens am 1. Januar 2025 vorzeitig pensionieren lassen, können die Überbrückungsrente nach bisheriger Regelung in Anspruch nehmen.
 
@@ -1245,7 +1188,7 @@ Es gelten folgende Jahresbruttolöhne als Minimallöhne:
 | 1. Doktorandinnen und Doktoranden <br>(unter Berücksichtigung der für die eigene Doktorarbeit gewährten Zeit und unabhängig vom Beschäftigungsgrad; wird der Lohn durch verschiedene Quellen finanziert, muss der Mindestlohn insgesamt erreicht sein) | Fr. 47 040 |
 |---|---|
 | 2. Postdoktorandinnen und Postdoktoranden <br>(bei vollem Beschäftigungsgrad) | Fr. 80 000 |
-| 3. Weitere Mitarbeiterinnen und Mitarbeiter[^155]<br>(bei vollem Beschäftigungsgrad)[tab]a) ohne Promotion[tab]b) mit Promotion | [tab]<br>[tab]Fr. 40 000[tab]Fr. 68 630 |
+| 3. Weitere Mitarbeiterinnen und Mitarbeiter[^151]<br>(bei vollem Beschäftigungsgrad)[tab]a) ohne Promotion[tab]b) mit Promotion | [tab]Fr. 40 000[tab]Fr. 68 630 |
 
 Anhang 4
 
@@ -1398,22 +1341,18 @@ Anhang 5
 [^134]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
 [^135]: Fassung gemäss Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
 [^136]: Eingefügt durch Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-[^137]: SR 235.1
-[^138]: SR 235.11
-[^139]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^140]: SR 235.1
-[^141]: Aufgehoben durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und mit Wirkung seit 1. Jan. 2009 (AS 2009 809).
-[^142]: Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
-[^143]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^144]: Eingefügt durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
-[^145]: SR 220
-[^146]: [AS 1987 812]
-[^147]: [AS 1991 806]
-[^148]: In der AS nicht veröffentlicht.
-[^149]: [AS 1994 2262]
-[^150]: Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
-[^151]: [AS 2002 4153; 2005 11, 2163, 4795 Ziff. II; 2007 463 Art. 6 Ziff. 3]
-[^152]: Die Änderungen können unter AS 2001 1789 konsultiert werden.
-[^153]: Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 (AS 2005 4795). Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
-[^154]: Eingefügt durch Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
-[^155]: Die Kategorie «Weitere Mitarbeiterinnen und Mitarbeiter» umfasst: diplomierte Mitarbeiterinnen und Mitarbeiter, die keine Promotion anstreben; promovierte Mitarbeiterinnen und Mitarbeiter, die die Bedingungen der Kategorie «Postdocs» bezüglich Anstellungsdauer und Zeitfenster nicht erfüllen; technische Mitarbeiterinnen und Mitarbeiter sowie Hilfskräfte.
+[^137]: Aufgehoben durch Art. 49 Ziff. 1 der Personendatenschutzverordnung ETH-Bereich vom 8. Dez. 2022, vom BR genehmigt am 22. Febr. 2023 und mit Wirkung seit 1. Sept. 2023 (AS 2023 124).
+[^138]: Fassung gemäss Ziff. I der V des ETH-Rates vom 24. März 2004, vom BR genehmigt am 23. Juni 2004 und in Kraft seit 1. Juli 2004 (AS 2004 3301).
+[^139]: Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^140]: Eingefügt durch Ziff. I der V des ETH-Rates vom 11. Dez. 2008, vom BR genehmigt am 18. Febr. 2009 und in Kraft seit 1. Jan. 2009 (AS 2009 809).
+[^141]: SR 220
+[^142]: [AS 1987 812]
+[^143]: [AS 1991 806]
+[^144]: In der AS nicht veröffentlicht.
+[^145]: [AS 1994 2262]
+[^146]: Eingefügt durch Ziff. I der V des ETH-Rates vom 2. Okt. 2007, vom BR genehmigt am 14. Mai 2008 und in Kraft seit 1. Juli 2008 (AS 2008 2293).
+[^147]: [AS 2002 4153; 2005 11, 2163, 4795 Ziff. II; 2007 463 Art. 6 Ziff. 3]
+[^148]: Die Änderungen können unter AS 2001 1789 konsultiert werden.
+[^149]: Eingefügt durch Ziff. I der V des ETH-Rates vom 29. Juni 2005, vom BR genehmigt am 23. Sept. 2005 (AS 2005 4795). Fassung gemäss Ziff. I der V des ETH-Rates vom 5. März 2020, vom BR genehmigt am 19. Aug. 2020 und in Kraft seit 1. Okt. 2020 (AS 2020 3653).
+[^150]: Eingefügt durch Ziff. I der V des ETH-Rates vom 22. Sept. 2021, vom BR genehmigt am 3. Dez. 2021 und in Kraft seit 1. Jan. 2022 (AS 2021 845).
+[^151]: Die Kategorie «Weitere Mitarbeiterinnen und Mitarbeiter» umfasst: diplomierte Mitarbeiterinnen und Mitarbeiter, die keine Promotion anstreben; promovierte Mitarbeiterinnen und Mitarbeiter, die die Bedingungen der Kategorie «Postdocs» bezüglich Anstellungsdauer und Zeitfenster nicht erfüllen; technische Mitarbeiterinnen und Mitarbeiter sowie Hilfskräfte.

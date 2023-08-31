@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/279"
 title: "Ordinanza del Consiglio dei PF del 15 marzo 2001 sul personale del settore dei politecnici federali (Ordinanza sul personale del settore dei PF, OPers PF)"
 short: "OPers PF"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2001-279-20220101-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2001-279-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>del Consiglio dei PF sul personale del settore<br>dei politecnici federali
 
-(Ordinanza sul personale del settore dei PF, OPers PF)**[^1]**
+(Ordinanza sul personale del settore dei PF, OPers PF)[^1]
 
-del 15 marzo (Stato 1° gennaio 2022)
+del 15 marzo (Stato 1° settembre 2023)
 
 Approvata dal Consiglio federale il 25 aprile 2001
 
@@ -56,7 +56,7 @@ Il Consiglio dei PF è competente per l’avvio, la modifica e la cessazione dei
 
 <sup>4</sup> Il Consiglio dei PF è competente per l’applicazione della presente ordinanza ai suoi collaboratori.
 
-<sup>5</sup> ...[^14]
+<sup>5</sup> …[^14]
 
 ###### Art. 3 Disciplinamento delle questioni di dettaglio
 
@@ -241,7 +241,7 @@ Il contratto di lavoro disciplina almeno i seguenti punti:
 
 <sup>1</sup> Il rapporto di lavoro è, di regola, di durata indeterminata.
 
-<sup>2</sup> ... [^25]
+<sup>2</sup> …[^25]
 
 <sup>3</sup> I rapporti di lavoro di durata determinata non possono essere conclusi allo scopo di eludere le disposizioni relative alla protezione contro la disdetta di cui all’articolo 10 LPers.[^26]
 
@@ -315,7 +315,7 @@ In deroga al capoverso 1 il rapporto di lavoro può essere risolto:
 
 Hanno priorità rispetto al licenziamento:
 
-- a.[^35] ...
+- a.[^35] …
 - b. la mutazione dei collaboratori a un altro posto adeguato all’interno del settore dei PF;
 - c.[^36] il sostegno in caso di riorientamento professionale o ricerca di un altro posto ritenuto ragionevolmente esigibile all'esterno del settore dei PF;
 - d.[^37] il sostegno in caso di formazione professionale continua;
@@ -622,7 +622,7 @@ In caso di invalidità dovuta a infortunio professionale o ad altra malattia pro
 - a.[^74] al 100 per cento dello stipendio determinante in caso di incapacità lavorativa totale fino al raggiungimento del limite d’età di cui all’articolo 21 LAVS[^75];
 - b. alla quota corrispondente al grado di invalidità ai sensi della legge federale del 20 marzo 1981[^76] sull’assicurazione contro gli infortuni in caso di incapacità lavorativa parziale.
 
-<sup>2</sup> ...[^77]
+<sup>2</sup> …[^77]
 
 <sup>3</sup> Sono computate le prestazioni assicurative.
 
@@ -717,7 +717,7 @@ Le attività di cui al capoverso 2 lettera d si presentano nei casi seguenti:
 
 <sup>2</sup> D’intesa con il servizio competente, i collaboratori possono usare apparecchi, materiale e indumenti protettivi propri. Può essere concordata a tale effetto un’apposita indennità.
 
-<sup>3</sup> ...[^91]
+<sup>3</sup> …[^91]
 
 ###### Art. 44 Spese (art. 18 cpv. 2 LPers)
 
@@ -731,7 +731,7 @@ Le attività di cui al capoverso 2 lettera d si presentano nei casi seguenti:
 
 <sup>1</sup> Dopo il 10° e il 15° anno di impiego è corrisposto un premio di fedeltà consistente in metà mese di congedo pagato o in metà mese di stipendio. Dopo il 20° anno di impiego è corrisposto un premio di fedeltà consistente in un mese di congedo pagato o in un mese di stipendio.
 
-<sup>2</sup> ...[^92]
+<sup>2</sup> …[^92]
 
 <sup>3</sup> Il congedo pagato deve essere preso entro cinque anni, in seguito il diritto decade.[^93]
 
@@ -826,7 +826,7 @@ Durante i giorni festivi abituali nel luogo di servizio non si lavora.
 | a. per il proprio matrimonio | 6 giorni |
 |---|---|
 | b. per il matrimonio di parenti | 1 giorno |
-| c.[^102] ... |  |
+| c.[^102] … |  |
 | d.[^103] per le prime cure e l’organizzazione delle cure successive di malati all’interno della propria economia domestica o dei propri genitori, a condizione che non vi siano altre possibilità di custodia | il tempo necessario fino a 3 giorni <br>per ogni evento |
 | e. per il disbrigo di questioni scolastiche importanti e di consultazioni mediche che riguardano minori sotto i 16 anni da parte di adulti con compiti educativi | fino a 5 giorni per anno civile |
 | f. per trasloco | 1 giorno per anno civile |
@@ -844,7 +844,7 @@ Durante i giorni festivi abituali nel luogo di servizio non si lavora.
 
 <sup>4</sup> Per il disbrigo di faccende private non è accordato alcun congedo pagato.
 
-<sup>5</sup> ...[^110]
+<sup>5</sup> …[^110]
 
 ###### Art. 52a[^111] Congedo non pagato o parzialmente pagato (art. 17 e 31 cpv. 5 LPers)
 
@@ -960,9 +960,9 @@ La comunicazione o la domanda di autorizzazione deve essere presentata al superi
 
 ###### Art. 56b[^128] Accettazione di vantaggi (art. 21 cpv. 3 LPers)
 
-<sup>1</sup> <sup></sup>Nell’esercizio della loro attività professionale, i collaboratori non possono accettare né per sé né per i loro familiari regali di terzi o altri vantaggi che oltrepassano gesti esigui conformi agli usi sociali o che potrebbero condurre a un rapporto di dipendenza. Sono considerati vantaggi esigui gli omaggi in natura il cui valore di mercato non supera i 200 franchi.[^129]
+<sup>1<sup></sup></sup> Nell’esercizio della loro attività professionale, i collaboratori non possono accettare né per sé né per i loro familiari regali di terzi o altri vantaggi che oltrepassano gesti esigui conformi agli usi sociali o che potrebbero condurre a un rapporto di dipendenza. Sono considerati vantaggi esigui gli omaggi in natura il cui valore di mercato non supera i 200 franchi.[^129]
 
-<sup>2</sup> <sup></sup>In caso di dubbio decide il superiore gerarchico.[^130]
+<sup>2<sup></sup></sup> In caso di dubbio decide il superiore gerarchico.[^130]
 
 ###### Art. 57 Segreto professionale, di affari e d’ufficio (art. 22 LPers)
 
@@ -984,9 +984,9 @@ Un’inchiesta amministrativa è avviata dall’autorità competente ai sensi de
 
 <sup>2</sup> Con la cessazione del rapporto di lavoro termina anche l’inchiesta disciplinare.
 
-<sup>3</sup>
+<sup>3<sup></sup></sup>
 
-<sup></sup>Se non sussiste alcun motivo di disdetta ai sensi dell’articolo 10 capoversi 3 e 4 LPers, l’autorità competente ai sensi dell’articolo 2 può, sulla base dell’esito dell’inchiesta, disporre le seguenti misure:[^135]
+Se non sussiste alcun motivo di disdetta ai sensi dell’articolo 10 capoversi 3 e 4 LPers, l’autorità competente ai sensi dell’articolo 2 può, sulla base dell’esito dell’inchiesta, disporre le seguenti misure:[^135]
 
 - a.[^136] in caso di violazione degli obblighi per negligenza: ammonizione o modifica dell’ambito d’attività;
 - b. in caso di violazione degli obblighi intenzionale o per negligenza grave: oltre alle misure di cui alla lettera a, la riduzione dello stipendio fino al 10 per cento durante un anno al massimo, la modifica della durata del lavoro o il cambiamento del luogo di lavoro.
@@ -1001,80 +1001,21 @@ Se una violazione degli obblighi professionali adempie in pari tempo la fattispe
 
 # Capitolo 6: Disposizioni finali
 
-## Sezione 1: Protezione di dati personali e relativi alla salute
+## Sezione 1: …
 
-(art. 27 nonché 28 cpv. 3 e 4 LPers)
-
-###### Art. 59 Competenze
-
-<sup>1</sup> I due PF e gli istituti di ricerca provvedono affinché siano osservate le disposizioni della legge federale del 19 giugno 1992[^138] sulla protezione dei dati (LPD) e dell’ordinanza del 14 giugno 1993[^139] relativa alla legge federale sulla protezione dei dati (OLPD).
-
-<sup>2</sup>
-
-I due PF e gli istituti di ricerca designano per il proprio settore i servizi competenti per il trattamento:
-
-- a. dei fascicoli generali relativi al personale;
-- b. dei profili della personalità (art. 3 lett. d LPD);
-- c. dei dati relativi a misure sociali;
-- d. dei dati relativi a procedimenti esecutivi;
-- e. dei dati relativi a procedimenti penali;
-- f. dei dati relativi a procedimenti amministrativi.
-
-<sup>3</sup> Prima dell’introduzione o della modifica di un sistema o di una collezione di dati, sono consultati gli impiegati o le associazioni del personale che li rappresentano.
-
-<sup>4</sup> I due PF e gli istituti di ricerca notificano autonomamente per registrazione all’Incaricato federale della protezione dei dati e della trasparenza[^140] tutte le collezioni di dati prima che queste ultime siano rese operative (art. 11 LPD, art. 3 OLPD).
-
-###### Art. 60 Principi in materia di trattamento
-
-<sup>1</sup> I dati di cui all’articolo 59 capoverso 2 lettere c-f possono essere trattati solo nella misura in cui ve ne sia una necessità.
-
-<sup>2</sup> I profili della personalità possono essere trattati solo se sono necessari ai fini dello sviluppo del personale e se le persone interessate vi hanno acconsentito per scritto.
-
-<sup>3</sup> Oltre ai dati di cui all’articolo 59 capoverso 2 lettere b-f, i dati personali degni di particolare protezione possono essere trattati solo in casi eccezionali se sono necessari ai fini dello sviluppo del personale e se le persone interessate vi hanno acconsentito per scritto.
-
-<sup>4</sup> I dati sono accessibili solo al servizio competente di cui all’articolo 59 capoverso 2. Le collezioni di dati manuali devono essere tenute sotto chiave.
-
-<sup>5</sup>
-
-Per la conservazione dei dati valgono i seguenti termini:
-
-- a. per i fascicoli generali relativi al personale: dieci anni dopo la fine del rapporto di lavoro;
-- b. per i fascicoli relativi al personale ausiliario: due anni dopo la fine del rapporto di lavoro;
-- c. per i dati relativi a misure sociali e provvedimenti amministrativi, esecutivi e penali: cinque anni dopo l’applicazione della misura o del provvedimento;
-- d. per profili della personalità: cinque anni dopo il rilevamento dei dati se la persona interessata non ha acconsentito per scritto a una durata di conservazione più lunga.
-
-<sup>6</sup> Decorso il termine di conservazione si procede conformemente agli articoli 21 e 22 LPD[^141]. In singoli casi motivati il Consiglio dei PF può prolungare, dietro richiesta del servizio competente, i termini di cui al capoverso 3.
-
-<sup>7</sup>
-
-I due PF e gli istituti di ricerca disciplinano le questioni di dettaglio relative al proprio personale. Stabiliscono le misure di sicurezza per le collezioni di dati elettroniche. Ad eccezione dei dati personali degni di particolare protezione di cui all’articolo 3 lettera c LPD e dei profili della personalità di cui all’articolo 3 lettera d LPD, è possibile prevedere l’accesso ai dati nella procedura di richiamo per:
-
-- a. la Centrale di compensazione dell’assicurazione per la vecchiaia e per i superstiti: dati necessari all’aggiornamento dei conti individuali;
-- b.[^142] ...
-- c. la Cassa pensioni della Confederazione: dati necessari all’aggiornamento dei conti individuali del personale;
-- d. La Posta: dati necessari al versamento degli stipendi del personale.
-
-###### Art. 61 Dati relativi alla salute
-
-<sup>1</sup> I documenti medici contengono il questionario di assunzione, i rapporti e i certificati medici, nonché le valutazioni del servizio medico necessarie per valutare le attitudini dell’impiegato al momento dell’assunzione e durante il rapporto di lavoro. I documenti medici sono conservati presso il servizio medico conformemente all’articolo 47.
-
-<sup>2</sup> I documenti medici sono costituiti su carta. Taluni dati, quali il nome dell’impiegato e la diagnosi, possono essere trattati in modo automatizzato ai fini della fatturazione o in vista del rilevamento di dati statistici.
-
-<sup>3</sup> Il sistema automatizzato di trattamento dei dati medici deve essere un sistema chiuso; non può essere allacciato a nessun altro sistema elettronico di trattamento dei dati.
-
-<sup>4</sup> Al servizio del personale è comunicata unicamente la valutazione del servizio medico. Il contenuto dei documenti medici è comunicato al servizio del personale o a terzi soltanto se l’impiegato interessato vi ha previamente acconsentito. Se l’impiegato non dà il suo consenso, il Consiglio dei PF può dare l’autorizzazione a comunicare dati relativi alla salute.
+###### Art. 59–61[^138]
 
 ## Sezione 2: Ricorsi
 
-###### Art. 62[^143] Autorità interna di ricorso e procedura (art. 37 cpv. 3 legge sui PF)[^144]
+###### Art. 62[^139] Autorità interna di ricorso e procedura (art. 37 cpv. 3 legge sui PF)[^140]
 
 <sup>1</sup> L’autorità interna di ricorso contro decisioni in prima istanza dei due PF e degli istituti di ricerca è la Commissione di ricorso dei PF.
 
-<sup>2</sup> Contro le decisioni del Consiglio dei PF e della Commissione di ricorso dei PF può essere interposto ricorso al Tribunale amministrativo federale.[^145]
+<sup>2</sup> Contro le decisioni del Consiglio dei PF e della Commissione di ricorso dei PF può essere interposto ricorso al Tribunale amministrativo federale.[^141]
 
 ###### Art. 63 Prescrizione (art. 34 LPers)
 
-I termini di prescrizione per pretese derivanti dal (rapporto di lavoro si conformano agli articoli 127 e 128 del Codice delle obbligazioni[^146].
+I termini di prescrizione per pretese derivanti dal (rapporto di lavoro si conformano agli articoli 127 e 128 del Codice delle obbligazioni[^142].
 
 ## Sezione 3: Modifica e abrogazione di testi normativi
 
@@ -1082,21 +1023,21 @@ I termini di prescrizione per pretese derivanti dal (rapporto di lavoro si confo
 
 Sono abrogati:
 
-- 1. l’ordinanza del 25 febbraio 1987[^147] sui rapporti di servizio speciali nei Politecnici federali e negli istituti annessi;
-- 2. l’ordinanza sugli assistenti dei PF del 23 gennaio 1991[^148] sui rapporti di servizio degli assistenti dei Politecnici federali;
-- 3. il regolamento del 14 novembre 1969[^149] sull’assunzione di assistenti ausiliari presso i politecnici federali;
-- 4. l’ordinanza del 31 marzo 1993[^150] sulla nomina degli agenti nel settore dei PF;
-- 5.[^151] l’ordinanza del 19 settembre 2002[^152] sull’assicurazione del personale del settore dei politecnici federali nella Cassa pensioni della Confederazione PUBLICA.
+- 1. l’ordinanza del 25 febbraio 1987[^143] sui rapporti di servizio speciali nei Politecnici federali e negli istituti annessi;
+- 2. l’ordinanza sugli assistenti dei PF del 23 gennaio 1991[^144] sui rapporti di servizio degli assistenti dei Politecnici federali;
+- 3. il regolamento del 14 novembre 1969[^145] sull’assunzione di assistenti ausiliari presso i politecnici federali;
+- 4. l’ordinanza del 31 marzo 1993[^146] sulla nomina degli agenti nel settore dei PF;
+- 5.[^147] l’ordinanza del 19 settembre 2002[^148] sull’assicurazione del personale del settore dei politecnici federali nella Cassa pensioni della Confederazione PUBLICA.
 
 ###### Art. 65 Modifica del diritto vigente
 
-#### ...[^153]
+#### …[^149]
 
-###### Art. 65a[^154] Disposizione transitoria della modifica del 5 marzo 2020
+###### Art. 65a[^150] Disposizione transitoria della modifica del 5 marzo 2020
 
 I diritti allo stipendio in caso di malattia o infortunio maturati prima dell’entrata in vigore della modifica del 5 marzo 2020 si basano sul diritto previgente.
 
-###### Art. 65b[^155] Disposizione transitoria concernente la modifica <br>del 22 settembre 2021
+###### Art. 65b[^151] Disposizione transitoria concernente la modifica <br>del 22 settembre 2021
 
 I collaboratori che hanno compiuto il 59° anno d’età prima del 1° gennaio 2022 e che vanno in pensione anticipata al più tardi entro il 1° gennaio 2025 possono far valere il diritto alla rendita transitoria secondo il diritto previgente.
 
@@ -1245,7 +1186,7 @@ Sono considerati stipendi minimi i seguenti importi annui lordi:
 | 1. Dottorandi <br>(tenendo conto del tempo concesso per redigere la tesi di dottorato, indipendentemente dal tasso di occupazione; se lo stipendio è finanziato da diverse fonti l’importo complessivo deve raggiungere lo stipendio minimo) | [tab]47 040 fr. |
 |---|---|
 | 2. Postdottorandi <br>(impiegati al 100%) | 80 000 fr. |
-| 3. Altri collaboratori (impiegati al 100%)[^156][tab]a) senza dottorato[tab]b) con dottorato | [tab][tab]40 000 fr.[tab]68 630 fr. |
+| 3. Altri collaboratori (impiegati al 100%)[^152][tab]a) senza dottorato[tab]b) con dottorato | [tab]40 000 fr.[tab]68 630 fr. |
 
 Allegato 4
 
@@ -1262,159 +1203,155 @@ Allegato 5
 | 63 | 85 % | 65 % | 50 % | 45 % | 45 % |
 | 64 | 90 % | 70 % | 55 % | 50 % | 50 % |
 
-[^1]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+[^1]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
 [^2]: RS 172.220.1
 [^3]: RS 172.220.11
-[^4]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+[^4]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° nov. 2021.
 [^6]: RS 414.110
-[^7]: Introdotta dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+[^7]: Introdotta dalla cifra I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
 [^8]: RS 172.220.113.40
-[^9]: [RU 1979 1687, 1985 660 n. I 21, 1987 600 art. 17 n. 3, 1991 857 all. n. 4, 1992 288 all. n. 17 2521 art. 55 n. 1, 1996 2588 art. 25 cpv. 2 ed all. n. 1, 1998 1822 art. 2, 1999 2374 n. I 2, 2003 187 all. n. II 2. RU 2003 4557 all. n. I 1]. Attualmente la LF del 13 dic. 2002 (RS 412.10).
-[^10]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^11]: Introdotta dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
-[^12]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
-[^13]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
-[^14]: Abrogato dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, con effetto dal 1° lug. 2004 (RU 2004 3301).
-[^15]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^16]: Introdotta dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
+[^9]: [RU 1979 1687; 1985 660 cifra I n. 21; 1987 600 art. 17 n. 3; 1991 857 all. n. 4; 1992 288 all. n. 17, 2521 art. 55 n. 1; 1996 2588 art. 25 cpv. 2 ed all. n. 1; 1998 1822 art. 2; 1999 2374 cifra I n. 2; 2003 187 all. cifra II n. 2. RU 2003 4557 all. cifra I n. 1]. Attualmente la LF del 13 dic. 2002 (RS 412.10).
+[^10]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^11]: Introdotta dalla cifra I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+[^12]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+[^13]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+[^14]: Abrogato dalla cifra I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, con effetto dal 1° lug. 2004 (RU 2004 3301).
+[^15]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^16]: Introdotta dalla cifra I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 [^17]: RS 414.110
-[^18]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^19]: Introdotta dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
+[^18]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^19]: Introdotta dalla cifra I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 [^20]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^21]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^21]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
 [^22]: RS 823.111
-[^23]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^24]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^25]: Abrogato dal n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1777).
-[^26]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^27]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^23]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^24]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^25]: Abrogato dalla cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1777).
+[^26]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^27]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
 [^28]: RS 831.10
-[^29]: Introdotto dal n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^30]: Introdotto dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^29]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^30]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
 [^31]: RS 220
-[^32]: Introdotto dal n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^32]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
 [^33]: RS 831.10
-[^34]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^35]: Abrogata dal n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1777).
-[^36]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^37]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^38]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
-[^39]: Introdotto dal n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^34]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^35]: Abrogata dalla cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 1777).
+[^36]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^37]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^38]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^39]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
 [^40]: RS 172.220.142.1
 [^41]: RS 831.101
 [^42]: RS 831.10
-[^43]: Introdotto dal n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
-[^44]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^43]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^44]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
 [^45]: RS 414.110
-[^46]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
-[^47]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^48]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
-[^49]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^50]: Introdotto dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^51]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
-[^52]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^53]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^54]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^55]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^56]: Introdotto dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^57]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
-[^58]: Introdotto dal n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
-[^59]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
-[^60]: Introdotto dal n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^61]: Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
-[^62]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
-[^63]: Abrogato dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, con effetto dal 1° gen. 2006 (RU 2005 4795).
-[^64]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^65]: Abrogato dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3653).
-[^66]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^67]: Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008 approvata dal CF il 18 feb. 2009 (RU 2009 809). Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^68]: Introdotto dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^69]: Introdotto dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^70]: Introdotto dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^71]: Introdotto dal n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
-[^72]: Introdotto dal n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
-[^73]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
-[^74]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^46]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
+[^47]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^48]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
+[^49]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^50]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^51]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
+[^52]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^53]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^54]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^55]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^56]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^57]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^58]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^59]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
+[^60]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^61]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
+[^62]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
+[^63]: Abrogato dalla cifra I dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il 23 set. 2005, con effetto dal 1° gen. 2006 (RU 2005 4795).
+[^64]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^65]: Abrogato dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3653).
+[^66]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^67]: Introdotto dalla cifra I dell’O del Consiglio dei PF dell’11 dic. 2008 approvata dal CF il 18 feb. 2009 (RU 2009 809). Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^68]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^69]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^70]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^71]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^72]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^73]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+[^74]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
 [^75]: RS 831.10
 [^76]: RS 832.20
-[^77]: Abrogato dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, con effetto dal 1° lug. 2004 (RU 2004 3301).
-[^78]: Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008 (RU 2008 2293). Abrogato dal n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 845).
-[^79]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^80]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^77]: Abrogato dalla cifra I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, con effetto dal 1° lug. 2004 (RU 2004 3301).
+[^78]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008 (RU 2008 2293). Abrogato dalla cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 845).
+[^79]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^80]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
 [^81]: RS 836.2
-[^82]: Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009 (RU 2009 809). Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^82]: Introdotto dalla cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009 (RU 2009 809). Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
 [^83]: RS 836.2
-[^84]: Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^85]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
+[^84]: Introdotto dalla cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^85]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
 [^86]: RS 172.222.1
-[^87]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^87]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
 [^88]: RS 172.220.142.1
-[^89]: Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008 (RU 2008 2293). Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^89]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008 (RU 2008 2293). Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
 [^90]: RS 831.10
-[^91]: Abrogato dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3653).
-[^92]: Abrogato dal n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 845).
-[^93]: Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^94]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^95]: Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008 (RU 2008 2293). Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^96]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^91]: Abrogato dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, con effetto dal 1° ott. 2020 (RU 2020 3653).
+[^92]: Abrogato dalla cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 845).
+[^93]: Introdotto dalla cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^94]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^95]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008 (RU 2008 2293). Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^96]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
 [^97]: RS 414.110.3
-[^98]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^99]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^100]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^101]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
-[^102]: Abrogata dal n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 845).
-[^103]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^104]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^105]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^106]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^107]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^108]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^109]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^110]: Abrogato dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2293).
-[^111]: Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
-[^112]: Introdotto dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^113]: Introdotto dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^114]: Introdotto dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020 (RU 2020 3653). Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
-[^115]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^116]: Introdotto dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^117]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^118]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^98]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^99]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^100]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^101]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^102]: Abrogata dalla cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 845).
+[^103]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^104]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^105]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^106]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^107]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^108]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^109]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^110]: Abrogato dalla cifra I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2293).
+[^111]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
+[^112]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^113]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^114]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020 (RU 2020 3653). Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^115]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^116]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^117]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^118]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
 [^119]: RS 822.11
-[^120]: Introdotto dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020 (RU 2020 3653). Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
-[^121]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^122]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^123]: Introdotto dal n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
-[^124]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^125]: Introdotto dal n. I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
+[^120]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020 (RU 2020 3653). Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^121]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^122]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^123]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^124]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^125]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 6 mar. 2013, approvata dal CF il 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1777).
 [^126]: RS 414.110.3
 [^127]: RS 172.220.12
-[^128]: Originario art. 56a. Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^129]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^130]: Introdotto dal n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^131]: Introdotto dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
-[^132]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^128]: Originario art. 56a. Introdotto dalla cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^129]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^130]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^131]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+[^132]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
 [^133]: RS 172.010.1
-[^134]: Introdotto dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
-[^135]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^136]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^137]: Introdotto dal n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
-[^138]: RS 235.1
-[^139]: RS 235.11
-[^140]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^141]: RS 235.1
-[^142]: Abrogata dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, con effetto dal 1° gen. 2009 (RU 2009 809).
-[^143]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
-[^144]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^145]: Introdotto dal n. I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
-[^146]: RS 220
-[^147]: [RU 1987 812]
-[^148]: [RU 1991 806]
-[^149]: Non pubblicato nella RU (vedi FF 2008 5254).
-[^150]: [RU 1994 2262]
-[^151]: Introdotto dal n. I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
-[^152]: [RU 2002 4153, 2005 11 4795, 2007 463 art. 6 n. 3]
-[^153]: Le mod. possono essere consultate alla RU 2001 1789.
-[^154]: Introdotto dal n. I dell’O del Consiglio dei PF del 29 giu. 2005, approvato dal CF il 23 set. 2005 (RU 2005 4795). Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
-[^155]: Introdotto dal n. I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
-[^156]: La categoria «Altri collaboratori» comprende: collaboratori laureati che non intendono conseguire il dottorato; collaboratori in possesso di un dottorato che non adempiono i requisiti della categoria «Postdottorandi» per quanto concerne la durata dell’impiego e il periodo di permanenza, nonché i collaboratori tecnici e il personale ausiliario
+[^134]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+[^135]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^136]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^137]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+[^138]: Abrogati dall’art. 49 n. 1 dell’O dell’8 dic. 2022 sulla protezione dei dati personali nel settore dei PF, approvata dal CF il 22 feb. 2023, con effetto dal 1° set. 2023 (RU 2023 124).
+[^139]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 24 mar. 2004, approvata dal CF il 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3301).
+[^140]: Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^141]: Introdotto dalla cifra I dell’O del Consiglio dei PF dell’11 dic. 2008, approvata dal CF il 18 feb. 2009, in vigore dal 1° gen. 2009 (RU 2009 809).
+[^142]: RS 220
+[^143]: [RU 1987 812]
+[^144]: [RU 1991 806]
+[^145]: Non pubblicato nella RU (vedi FF 2008 5254).
+[^146]: [RU 1994 2262]
+[^147]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 2 ott. 2007, approvata dal CF il 14 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2293).
+[^148]: [RU 2002 4153; 2005 11, 4795; 2007 463 art. 6 n. 3]
+[^149]: Le mod. possono essere consultate alla RU 2001 1789.
+[^150]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 29 giu. 2005, approvato dal CF il 23 set. 2005 (RU 2005 4795). Nuovo testo giusta la cifra I dell’O del Consiglio dei PF del 5 mar. 2020, approvata dal CF il 19 ago. 2020, in vigore dal 1° ott. 2020 (RU 2020 3653).
+[^151]: Introdotto dalla cifra I dell’O del Consiglio dei PF del 22 set. 2021, approvata dal CF il 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 845).
+[^152]: La categoria «Altri collaboratori» comprende: collaboratori laureati che non intendono conseguire il dottorato; collaboratori in possesso di un dottorato che non adempiono i requisiti della categoria «Postdottorandi» per quanto concerne la durata dell’impiego e il periodo di permanenza, nonché i collaboratori tecnici e il personale ausiliario
