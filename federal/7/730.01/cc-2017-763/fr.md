@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/763"
 title: "Ordonnance du 1<sup>er</sup> novembre 2017 sur l'énergie (OEne)"
 short: "OEne"
 lang: "fr"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-763-20230401-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/763/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-763-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’énergie
 
 (OEne)
 
-du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> avril 2023)
+du 1<sup>er</sup> novembre 2017 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1023,9 +1023,9 @@ L’OFEN établit et publie une vue d’ensemble contenant en particulier les in
 
 <sup>4</sup> Si l’organe d’exécution dispose d’indications sur l’orientation et l’inclinaison des modules des installations photovoltaïques, l’OFEN les publie également.
 
-###### Art. 70 Traitement des données personnelles
+###### Art. 70[^62] Traitement des données personnelles et des données des personnes morales
 
-Les données personnelles, y compris les données particulièrement sensibles sur des poursuites administratives ou pénales et sur des sanctions, peuvent être conservées pendant dix ans au plus.
+Les données personnelles, ainsi que les données des personnes morales, y compris les données sensibles sur des poursuites administratives ou pénales et sur des sanctions, peuvent être conservées pendant dix ans au plus.
 
 # Chapitre 11 Exécution
 
@@ -1065,9 +1065,9 @@ Les données personnelles, y compris les données particulièrement sensibles su
 
 <sup>1</sup> L’exercice comptable correspond à l’année civile.
 
-<sup>2</sup> Les comptes annuels doivent être établis conformément aux dispositions du CO[^62] relatives à la comptabilité commerciale et à la présentation des comptes ainsi que conformément aux «Recommandations relatives à la présentation des comptes» (Swiss GAAP RPC)[^63] de la Fondation pour les recommandations relatives à la présentation des comptes.
+<sup>2</sup> Les comptes annuels doivent être établis conformément aux dispositions du CO[^63] relatives à la comptabilité commerciale et à la présentation des comptes ainsi que conformément aux «Recommandations relatives à la présentation des comptes» (Swiss GAAP RPC)[^64] de la Fondation pour les recommandations relatives à la présentation des comptes.
 
-###### Art. 76[^64] Rapport
+###### Art. 76[^65] Rapport
 
 L’organe d’exécution transmet à l’OFEN les données requises pour les rapports financiers de l’administration fédérale le 6 janvier de l’année suivante au plus tard.
 
@@ -1087,7 +1087,7 @@ L’abrogation et la modification d’autres actes législatifs sont réglées �
 
 <sup>2</sup> Le marquage de l’électricité pour les contrats pluriannuels conclus avant le 1<sup>er</sup> novembre 2017 peut être effectué jusqu’à l’année de livraison 2020, conformément à l’ancien droit.
 
-<sup>3</sup> Le mix du fournisseur peut être publié selon la règle fixée à l’art. 4, al. 3, jusqu’à fin 2019 pour l’année de livraison 2018.[^65]
+<sup>3</sup> Le mix du fournisseur peut être publié selon la règle fixée à l’art. 4, al. 3, jusqu’à fin 2019 pour l’année de livraison 2018.[^66]
 
 ###### Art. 80 Disposition transitoire concernant le remboursement du supplément
 
@@ -1107,7 +1107,7 @@ Annexe 2
 
 ## 1 Exigences minimales
 
-- Les garanties pour la géothermie peuvent seulement être accordées si l’installation planifiée satisfait vraisemblablement aux exigences minimales de l’annexe 1.4, ch. 3, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^66].
+- Les garanties pour la géothermie peuvent seulement être accordées si l’installation planifiée satisfait vraisemblablement aux exigences minimales de l’annexe 1.4, ch. 3, de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^67].
 
 ## 2 Coûts d’investissement imputables
 
@@ -1178,12 +1178,12 @@ Annexe 2
 - 3.4.5 Sur demande, l’OFEN établit si le projet est un succès, une réussite partielle ou un échec et fixe le cas échéant par décision le montant à verser sur la base de la garantie pour la géothermie. Il se fonde pour ce faire sur les critères recommandés par le groupe d’experts et sur le rapport de celui-ci.
 - 3.5 Calcul du montant versé
 - 3.5.1 En cas de versement au prorata, l’OFEN calcule le montant du versement à effectuer sur la base d’une évaluation de la valeur actuelle nette de toutes les entrées et sorties de trésorerie escomptées.
-- 3.5.2 Les intérêts du capital calculés s’obtiennent en multipliant le capital nécessaire à l’exploitation par le taux d’intérêt calculé, conformément à l’annexe 3 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^67].
+- 3.5.2 Les intérêts du capital calculés s’obtiennent en multipliant le capital nécessaire à l’exploitation par le taux d’intérêt calculé, conformément à l’annexe 3 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur l’encouragement de la production d’électricité issue d’énergies renouvelables[^68].
 
 ## 4 Géodonnées
 
 - 4.1 Le requérant met gratuitement à la disposition de swisstopo et du canton d’implantation, au plus tard six mois après leur relevé, les géodonnées correspondantes, conformément aux prescriptions techniques de swisstopo.
-- 4.2 swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^68] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^69]; les cantons d’implantation peuvent le faire conformément à leur propre réglementation cantonale.
+- 4.2 swisstopo peut utiliser et adapter ces géodonnées conformément aux objectifs de la loi du 5 octobre 2007 sur la géoinformation[^69] et de l’ordonnance du 21 mai 2008 sur la géologie nationale[^70]; les cantons d’implantation peuvent le faire conformément à leur propre réglementation cantonale.
 - 4.3 Lorsque la garantie pour la géothermie est payée, swisstopo met les géodonnées primaires et les géodonnées primaires traitées à la disposition du public.
 
 Annexe 3
@@ -1214,7 +1214,7 @@ Annexe 3
 
 -
   L’autorité cantonale compétente et l’OFEV évaluent la demande en fonction des critères suivants:
-  - a. le respect des exigences selon les art. 39*a* et 43*a* LEaux[^70] et selon l’art. 10 LFSP[^71];
+  - a. le respect des exigences selon les art. 39*a* et 43*a* LEaux[^71] et selon l’art. 10 LFSP[^72];
   - b. le caractère économique des mesures.
 
 ## 3 Coûts imputables
@@ -1253,7 +1253,7 @@ Annexe 5
 
 # Calcul de la valeur ajoutée brute
 
-Dans le cas des entreprises qui répondent aux exigences de la révision ordinaire selon l’art. 727, al. 1, CO[^72] (art. 43, al. 1), la valeur ajoutée brute est calculée comme suit:
+Dans le cas des entreprises qui répondent aux exigences de la révision ordinaire selon l’art. 727, al. 1, CO[^73] (art. 43, al. 1), la valeur ajoutée brute est calculée comme suit:
 
 - a. Selon l’approche de la production:
 
@@ -1302,13 +1302,13 @@ Annexe 7
 
 I
 
-L’ordonnance du 7 décembre 1998 sur l’énergie[^73] est abrogée.
+L’ordonnance du 7 décembre 1998 sur l’énergie[^74] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^74]
+…[^75]
 
 [^1]: RS 730.0
 [^2]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 783).
@@ -1371,16 +1371,17 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^59]: RS 172.010
 [^60]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
 [^61]: Introduit par le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
-[^62]: RS 220
-[^63]: www.fer.ch
-[^64]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
-[^65]: Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
-[^66]: RS 730.03
+[^62]: Nouvelle teneur selon l’annexe 2 ch. II 74 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^63]: RS 220
+[^64]: www.fer.ch
+[^65]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6121).
+[^66]: Introduit par le ch. I de l’O du 27 fév. 2019, en vigueur depuis le 1er avr. 2019 (RO 2019 913).
 [^67]: RS 730.03
-[^68]: RS 510.62
-[^69]: RS 510.624
-[^70]: RS 814.20
-[^71]: RS 923.0
-[^72]: RS 220
-[^73]: [RO 1999 207, 2002 181 3005 II, 2004 4709, 2006 2411 ch. II 4889 annexe 2 ch 2, 2007 4477 ch. IV 19 4525 ch. II 4, 2008 1223 annexe ch. 2, 2009 3473, 2010 809 6125 ch. II, 2011 1955 annexe ch. 2 3477 4067 4799, 2012 607 4555, 2013 3631 4479 annexe ch. 2 4593 art. 62 al. 2 ch. 2, 2014 611 2193 ch. II 2229 3683, 2015 1415 4781, 2016 2479 ch. II 2729 2871 4617]
-[^74]: Les mod. peuvent être consultées au RO 2017 6889.
+[^68]: RS 730.03
+[^69]: RS 510.62
+[^70]: RS 510.624
+[^71]: RS 814.20
+[^72]: RS 923.0
+[^73]: RS 220
+[^74]: [RO 1999 207, 2002 181 3005 II, 2004 4709, 2006 2411 ch. II 4889 annexe 2 ch 2, 2007 4477 ch. IV 19 4525 ch. II 4, 2008 1223 annexe ch. 2, 2009 3473, 2010 809 6125 ch. II, 2011 1955 annexe ch. 2 3477 4067 4799, 2012 607 4555, 2013 3631 4479 annexe ch. 2 4593 art. 62 al. 2 ch. 2, 2014 611 2193 ch. II 2229 3683, 2015 1415 4781, 2016 2479 ch. II 2729 2871 4617]
+[^75]: Les mod. peuvent être consultées au RO 2017 6889.
