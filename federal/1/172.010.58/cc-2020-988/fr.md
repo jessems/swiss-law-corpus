@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/988"
 title: "Ordonnance du 25 novembre 2020 sur la coordination de la transformation numérique et la gouvernance de l'informatique dans l'administration fédérale (Ordonnance sur la transformation numérique et l'informatique, OTNI)"
 short: "OTNI"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/988/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-988-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/988/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2020-988-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la coordination de la transformation <br>numérique et la gouv
 
 (Ordonnance sur la transformation numérique et l’informatique, OTNI)
 
-du 25 novembre 2020 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 novembre 2020 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -310,7 +310,7 @@ Les données suivantes sont gérées de manière centralisée dans le GDR:
   - 3. conditions de vente,
   - 4. conditions d’achat.
 
-<sup>2</sup> Aucune donnée sensible et aucun profil de la personnalité ne peuvent être gérés dans le GDR.
+<sup>2</sup> Aucune donnée sensible ne peut être gérée dans le GDR.[^5]
 
 ###### Art. 27 Sources des données
 
@@ -329,7 +329,7 @@ Les données centralisées dans le GDR proviennent des sources suivantes:
   - 5. répertoire officiel des adresses de bâtiments,
   - 6. système d’information géographique de l’Office fédéral de l’agriculture,
   - 7. système d’information central sur la migration,
-  - 8.[^5] registre central des assurés AVS;
+  - 8.[^6] registre central des assurés AVS;
 - d. systèmes d’information de La Poste Suisse pour la validation des adresses des personnes et des entreprises en Suisse;
 - e. banques de données accessibles au public.
 
@@ -411,13 +411,13 @@ Le secteur TNI de la ChF peut attribuer, dans le cadre de l’exécution budgét
 
 ###### Art. 35 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 9 décembre 2011 sur l’informatique et la télécommunication dans l’administration fédérale (OIAF)[^6] est abrogée.
+<sup>1</sup> L’ordonnance du 9 décembre 2011 sur l’informatique et la télécommunication dans l’administration fédérale (OIAF)[^7] est abrogée.
 
 <sup>2</sup> La modification d’autres actes est réglée en annexe.
 
 ###### Art. 36 Dispositions transitoires
 
-<sup>1</sup> Les autorités, organisations et personnes qui, avant l’entrée en vigueur de la présente ordonnance, se sont engagées par un accord avec l’Unité de pilotage informatique de la Confédération (UPIC) à respecter les dispositions de l’OIAF[^7] sont soumises jusqu’au 31 décembre 2023 à la présente ordonnance dans la mesure de l’ancien droit. Elles sont soumises à la présente ordonnance à partir du 1<sup>er</sup> janvier 2024, à moins que l’accord ait été résilié avant cette date. Tous les droits et obligations de l’UPIC prévus dans ces accords passent au secteur TNI de la ChF.
+<sup>1</sup> Les autorités, organisations et personnes qui, avant l’entrée en vigueur de la présente ordonnance, se sont engagées par un accord avec l’Unité de pilotage informatique de la Confédération (UPIC) à respecter les dispositions de l’OIAF[^8] sont soumises jusqu’au 31 décembre 2023 à la présente ordonnance dans la mesure de l’ancien droit. Elles sont soumises à la présente ordonnance à partir du 1<sup>er</sup> janvier 2024, à moins que l’accord ait été résilié avant cette date. Tous les droits et obligations de l’UPIC prévus dans ces accords passent au secteur TNI de la ChF.
 
 <sup>2</sup> Les dérogations à l’OIAF ou aux directives fondées sur l’OIAF qui ont été approuvées avant l’entrée en vigueur de la présente ordonnance conservent leur validité, dans la mesure où elles ne sont pas modifiées ou abrogées par l’autorité compétente au sens de la présente ordonnance.
 
@@ -435,13 +435,14 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^8]
+…[^9]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
 [^3]: RS 120.73
 [^4]: RS 172.010.441
-[^5]: Introduit par l’annexe ch. II 6 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^6]: [RO 2011 6093, 2015 4873 ch. III 2, 2016 1783 3445, 2018 1093 annexe 3 ch. II 1, 2020 2107 annexe ch. 1]
+[^5]: Nouvelle teneur selon l’annexe 2 ch. II 17 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^6]: Introduit par l’annexe ch. II 6 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
 [^7]: [RO 2011 6093, 2015 4873 ch. III 2, 2016 1783 3445, 2018 1093 annexe 3 ch. II 1, 2020 2107 annexe ch. 1]
-[^8]: Les mod. peuvent être consultées au RO 2020 5871.
+[^8]: [RO 2011 6093; 2015 4873 ch. III 2; 2016 1783, 3445; 2018 1093 annexe 3 ch. II 1; 2020 2107 annexe ch. 1]
+[^9]: Les mod. peuvent être consultées au RO 2020 5871.
