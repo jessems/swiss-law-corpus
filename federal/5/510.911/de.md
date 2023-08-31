@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/824"
 title: "Verordnung vom 16. Dezember 2009 über militärische und andere Informationssysteme im VBS (MIV)"
 short: "MIV"
 lang: "de"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2009-824-20230401-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2009-824-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über militärische und andere <br>Informationssysteme im VBS
 
 (MIV)[^1]
 
-vom 16. Dezember 2009 (Stand am 1. April 2023)
+vom 16. Dezember 2009 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -50,7 +50,7 @@ Die Bestimmungen des MIG gelten sinngemäss auch für:
 
 ###### Art. 2a[^10] Verantwortliche Organe bei den Informationssystemen der Gruppe Verteidigung (Art. 186 Abs. 1 Bst. a MIG)
 
-Bei den Informationssystemen, die gemäss den Bestimmungen des MIG oder dieser Verordnung von der Gruppe Verteidigung betrieben werden, ist die im Anhang 1 jeweils aufgeführte Verwaltungseinheit das für den Datenschutz verantwortliche Bundesorgan.
+Bei den Informationssystemen, die gemäss den Bestimmungen des MIG oder dieser Verordnung von der Gruppe Verteidigung betrieben werden, ist die in Anhang 1 jeweils aufgeführte Verwaltungseinheit das für den Datenschutz verantwortliche Bundesorgan.
 
 ###### Art. 2a<sup>bis</sup>[^11] Datenbearbeitung durch Auftragsbearbeiterinnen und Auftragsbearbeiter (Art. 186 Abs. 1 Bst. a und e MIG)
 
@@ -84,16 +84,50 @@ Mehrere Informationssysteme können technisch zusammengeführt und über dieselb
 - c. für jedes einzelne Informationssystem die jeweils geltenden datenschutzrechtlichen Bestimmungen, insbesondere diejenigen im MIG und in dieser Verordnung, eingehalten und Umfang und Zweck der Datenbearbeitung sowie die Zugriffsrechte nicht erweitert werden; und
 - d. in den Bearbeitungsreglementen der betreffenden Informationssysteme aufgezeigt wird, dass und wie die Anforderungen gemäss Buchstabe c erfüllt werden.
 
-###### Art. 2c[^15]
+###### Art. 2c[^15] Protokollierung (Art. 186 Abs. 1 Bst. e MIG)
+
+<sup>1</sup>
+
+Die für den Datenschutz verantwortliche Verwaltungseinheit des Bundes und die von ihr eingesetzten Auftragsbearbeiterinnen und Auftragsbearbeiter protokollieren bei der automatisierten Bearbeitung von Daten in einem Informationssystem nach dem MIG oder dieser Verordnung:
+
+- a.
+  die folgenden Arten der Bearbeitung:
+  - 1. das Speichern,
+  - 2. das Verändern,
+  - 3. das Lesen, sofern die Daten nicht allgemein öffentlich zugänglich sind,
+  - 4. das Bekanntgeben, sofern die Daten nicht allgemein öffentlich zugänglich sind,
+  - 5. das Löschen,
+  - 6. das Vernichten;
+- b. die von der Bearbeitung betroffenen Daten, jedoch nicht deren Inhalt;
+- c. die Identität der bearbeitenden Person;
+- d. die Identität der Empfängerin oder des Empfängers bekanntgegebener Daten;
+- e. den Zeitpunkt der Bearbeitung.
+
+<sup>2</sup>
+
+Die für die Protokollierung der Identitäten nach Absatz 1 Buchstaben c und d erforderlichen Daten werden beschafft:
+
+- a. bei der betreffenden Person oder bei den von ihr bezeichneten Referenzpersonen;
+- b. bei den vorgesetzten Stellen und Personen der betreffenden Person;
+- c. aus den im MIG oder in dieser Verordnung geregelten Informationssystemen oder aus weiteren Informationssystemen, die vom VBS oder von den ihm untergeordneten Verwaltungseinheiten betrieben werden;
+- d. bei den Stellen und Personen, für welche die zu protokollierende Bearbeitung erfolgt, oder aus den von diesen betriebenen Informationssystemen.
+
+<sup>3</sup> Lässt sich die Identität einer Person nach Absatz 1 Buchstabe c oder d nicht feststellen und protokollieren, so ist mit technischen und organisatorischen Massnahmen sicherzustellen, dass diese Person die Daten nicht bearbeiten kann.
+
+<sup>4</sup> Die Protokolle dürfen ausschliesslich den Organen und Personen zugänglich gemacht werden, denen die Überprüfung der Anwendung der Datenschutzvorschriften oder die Wahrung oder Wiederherstellung der Vertraulichkeit, Integrität, Verfügbarkeit und Nachvollziehbarkeit der Daten obliegen. Sie dürfen nur zu diesem Zweck verwendet werden.
+
+<sup>5</sup> Sie werden getrennt vom jeweiligen Informationssystem aufbewahrt.
+
+<sup>6</sup> Sie werden während einem Jahr aufbewahrt.
 
 ###### Art. 2d[^16] Kontrolle, Gewährung und Verweigerung des Zugangs (Art. 2a und 186 Abs. 1 Bst. b, c und e MIG)
 
 <sup>1</sup>
 
-In den nach dem MIG oder dieser Verordnung betriebenen Informationssystemen und Hilfsdatensammlungen kann die jeweils zuständige Verwaltungseinheit zwecks Kontrolle, Gewährung oder Verweigerung des Zugangs zum Informationssystem oder zur Hilfsdatensammlung die folgenden Daten der Benutzerinnen und Benutzer des Informationssystems oder der Hilfsdatensammlung bearbeiten:
+In den nach dem MIG oder dieser Verordnung betriebenen Informationssystemen und Hilfsdatenbanken kann die jeweils zuständige Verwaltungseinheit zwecks Kontrolle, Gewährung oder Verweigerung des Zugangs zum Informationssystem oder zur Hilfsdatenbank die folgenden Daten der Benutzerinnen und Benutzer des Informationssystems oder der Hilfsdatenbank bearbeiten:[^17]
 
 - a. ihre technischen Identitäten, Zugangsdaten und -berechtigungen;
-- b. ihre biometrischen Templates und bei der biometrischen Erkennung erfassten biometrischen Daten, sofern im Informationssystem oder in der Hilfsdatensammlung besonders schützenswerte Daten oder als GEHEIM oder VERTRAULICH klassifizierte Informationen bearbeitet werden.
+- b.[^18] ihre biometrischen Templates und bei der biometrischen Erkennung erfassten biometrischen Daten, sofern im Informationssystem oder in der Hilfsdatenbank besonders schützenswerte Daten oder als GEHEIM oder VERTRAULICH klassifizierte Informationen bearbeitet werden.
 
 <sup>2</sup>
 
@@ -104,29 +138,29 @@ Diese Daten einer Benutzerin oder eines Benutzers sind wie folgt zu vernichten, 
 
 # 2. Kapitel: Personalinformationssysteme
 
-## 1. Abschnitt: Personalinformationssystem der Armee und des Zivilschutzes[^17]
+## 1. Abschnitt: Personalinformationssystem der Armee und des Zivilschutzes[^19]
 
 ###### Art. 3 Kostentragung
 
 <sup>1</sup>
 
-Der Bund trägt unter Vorbehalt von Absatz 3 die Kosten:[^18]
+Der Bund trägt unter Vorbehalt von Absatz 3 die Kosten:[^20]
 
-- a.[^19] des Betriebs und der Wartung des Personalinformationssystems der Armee und des Zivilschutzes (PISA);
+- a.[^21] des Betriebs und der Wartung des Personalinformationssystems der Armee und des Zivilschutzes (PISA);
 - b. der Benützung des PISA durch die beteiligten Organe des Bundes;
 - c. der gesicherten und verschlüsselten Datenübermittlung zwischen dem Bund und den übrigen Stellen nach Artikel 16 Absatz 1 MIG.
 
-<sup>2</sup> Die übrigen Stellen nach Artikel 16 Absatz 1 MIG tragen unter Vorbehalt von Absatz 3 die Kosten, die ihnen durch die Anwendung und den Weiterausbau des PISA entstehen.[^20]
+<sup>2</sup> Die übrigen Stellen nach Artikel 16 Absatz 1 MIG tragen unter Vorbehalt von Absatz 3 die Kosten, die ihnen durch die Anwendung und den Weiterausbau des PISA entstehen.[^22]
 
-<sup>3</sup> Die Kosten desjenigen Teils des PISA, der zur Führung der Kontrolle über die Schutzdienstpflichtigen dient, werden gemäss BZG getragen.[^21]
+<sup>3</sup> Die Kosten desjenigen Teils des PISA, der zur Führung der Kontrolle über die Schutzdienstpflichtigen dient, werden gemäss BZG getragen.[^23]
 
-###### Art. 4[^22] Daten (Art. 14 MIG)
+###### Art. 4[^24] Daten (Art. 14 MIG)
 
-<sup>1</sup> Die im PISA enthaltenen Daten[^23] sind in Anhang 1*a* aufgeführt.
+<sup>1</sup> Die im PISA enthaltenen Daten[^25] sind in Anhang 1*a* aufgeführt.
 
-<sup>2</sup> Die Daten nach Anhang 1*a* Ziffern 1.10 und 2.7 werden nur mit Einwilligung der betroffenen Personen erhoben.[^24]
+<sup>2</sup> Die Daten nach Anhang 1*a* Ziffern 1.10 und 2.7 werden nur mit Einwilligung der betroffenen Personen erhoben.[^26]
 
-<sup>3</sup> Angehörige von Formationen mit ständigen Bereitschaftsauflagen melden ab Zuteilung in die Formation der für sie zuständigen Kommandantin oder dem für sie zuständigen Kommandanten ihre Telefonnummern, ihre E-Mail-Adressen und ihre Wohnadresse sowie Änderungen dieser Daten unaufgefordert innert 14 Tagen.[^25]
+<sup>3</sup> Angehörige von Formationen mit ständigen Bereitschaftsauflagen melden ab Zuteilung in die Formation der für sie zuständigen Kommandantin oder dem für sie zuständigen Kommandanten ihre Telefonnummern, ihre E-Mail-Adressen und ihre Wohnadresse sowie Änderungen dieser Daten unaufgefordert innert 14 Tagen.[^27]
 
 <sup>4</sup>
 
@@ -139,35 +173,35 @@ Das Bundesamt für Bevölkerungsschutz und die für den Zivilschutz zuständigen
 
 ###### Art. 5 Datenbeschaffung
 
-<sup>1</sup> Die Gruppe Verteidigung, die Kreiskommandantinnen und Kreiskommandanten sowie die für den Zivilschutz zuständigen Stellen von Bund und Kantonen beschaffen die Daten für das PISA bei den Stellen und Personen nach Artikel 15 MIG.[^26]
+<sup>1</sup> Die Gruppe Verteidigung, die Kreiskommandantinnen und Kreiskommandanten sowie die für den Zivilschutz zuständigen Stellen von Bund und Kantonen beschaffen die Daten für das PISA bei den Stellen und Personen nach Artikel 15 MIG.[^28]
 
-<sup>1bis</sup> Die Gruppe Verteidigung beschafft als zuständige Stelle der Militärverwaltung nach Artikel 32*c* Absatz 4 des Waffengesetzes vom 20. Juni 1997[^27] (WG) die Meldungen der Zentralstelle automatisiert über eine Schnittstelle aus dem Informationssystem integrierte Ressourcenbewirtschaftung (PSN).[^28]
+<sup>1bis</sup> Die Gruppe Verteidigung beschafft als zuständige Stelle der Militärverwaltung nach Artikel 32*c* Absatz 4 des Waffengesetzes vom 20. Juni 1997[^29] (WG) die Meldungen der Zentralstelle automatisiert über eine Schnittstelle aus dem Informationssystem integrierte Ressourcenbewirtschaftung (PSN).[^30]
 
-<sup>2</sup> Verwaltungseinheiten des Bundes, der Kantone und der Gemeinden, militärische Kommandos sowie Dritte, die Daten nach Militärrecht, Wehrpflichtersatzabgaberecht, Militärversicherungsrecht, Militärstrafrecht, Zivildienstrecht oder Zivilschutzrecht bearbeiten, sind verpflichtet, diese Daten den beschaffenden Stellen und Personen nach Absatz 1 kostenlos zu melden.[^29]
+<sup>2</sup> Verwaltungseinheiten des Bundes, der Kantone und der Gemeinden, militärische Kommandos sowie Dritte, die Daten nach Militärrecht, Wehrpflichtersatzabgaberecht, Militärversicherungsrecht, Militärstrafrecht, Zivildienstrecht oder Zivilschutzrecht bearbeiten, sind verpflichtet, diese Daten den beschaffenden Stellen und Personen nach Absatz 1 kostenlos zu melden.[^31]
 
 <sup>3</sup>
 
-Die für die Einwohnerregister oder vergleichbaren kantonalen Personenregister zuständigen Behörden melden der zuständigen Kreiskommandantin oder dem zuständigen Kreiskommandanten zuhanden der Gruppe Verteidigung bezüglich der Stellungspflichtigen nach den Artikeln 11 und 27 MG:[^30]
+Die für die Einwohnerregister oder vergleichbaren kantonalen Personenregister zuständigen Behörden melden der zuständigen Kreiskommandantin oder dem zuständigen Kreiskommandanten zuhanden der Gruppe Verteidigung bezüglich der Stellungspflichtigen nach den Artikeln 11 und 27 MG:[^32]
 
-- a.[^31] am Ende eines Jahres die Schweizer Bürger, die während des Jahres das 17. Altersjahr vollendet haben, mit Namen, Vornamen, Wohnadresse, Geburtsdatum, Heimatort und AHV-Nummer;
+- a.[^33] am Ende eines Jahres die Schweizer Bürger, die während des Jahres das 17. Altersjahr vollendet haben, mit Namen, Vornamen, Wohnadresse, Geburtsdatum, Heimatort und AHV-Nummer;
 - b. die Hinterlegung oder die Herauslösung der Ausweisschriften;
 - c. die Änderung der Wohnadresse innerhalb der Gemeinde;
-- d.[^32] die Aufnahme von Männern im militärdienstpflichtigen Alter in das Schweizer Bürgerrecht;
+- d.[^34] die Aufnahme von Männern im militärdienstpflichtigen Alter in das Schweizer Bürgerrecht;
 - e. Änderungen des Namens;
 - f. Änderungen im Bürgerrecht;
 - g. den Eintritt des Todes;
-- h. [^33] …
+- h. [^35] …
 
 <sup>4</sup>
 
-Die schweizerischen Vertretungen im Ausland melden der Gruppe Verteidigung[^34]:
+Die schweizerischen Vertretungen im Ausland melden der Gruppe Verteidigung[^36]:
 
 - a. die Stellungspflichtigen im Ausland;
 - b. den Eintritt des Todes im Ausland von Schweizern im wehrpflichtigen Alter.
 
 <sup>5</sup> Die Betreibungs- und die Konkursämter melden der Gruppe Verteidigung unverzüglich Unteroffiziere, Offiziere und Fachoffiziere, die leichtsinnig oder betrügerisch in Konkurs fallen oder fruchtlos gepfändet werden. Sie geben der Gruppe Verteidigung auf Anfrage Auskunft über bisherige und hängige Betreibungs- und Konkursverfahren gegen Militärdienstpflichtige.
 
-<sup>6</sup> Die Untersuchungsbehörden und die Gerichte geben der Gruppe Verteidigung auf Anfrage Auskunft über hängige und abgeschlossene Strafverfahren gegen Stellungspflichtige und Angehörige der Armee, sofern die Auskunft benötigt wird zur Erwägung eines Aufgebotsstopps, einer Nichtrekrutierung, eines Ausschlusses von der Militärdienstleistung, einer Mutation, einer Einberufung zu Ausbildungsdiensten für einen höheren Grad oder zur Prüfung von Hinderungsgründen für die Abgabe[^35] der persönlichen Waffe.[^36]
+<sup>6</sup> Die Untersuchungsbehörden und die Gerichte geben der Gruppe Verteidigung auf Anfrage Auskunft über hängige und abgeschlossene Strafverfahren gegen Stellungspflichtige und Angehörige der Armee, sofern die Auskunft benötigt wird zur Erwägung eines Aufgebotsstopps, einer Nichtrekrutierung, eines Ausschlusses von der Militärdienstleistung, einer Mutation, einer Einberufung zu Ausbildungsdiensten für einen höheren Grad oder zur Prüfung von Hinderungsgründen für die Abgabe[^37] der persönlichen Waffe.[^38]
 
 <sup>7</sup>
 
@@ -189,7 +223,7 @@ Das Bundesamt für Justiz meldet der Gruppe Verteidigung über Stellungspflichti
 
 <sup>9</sup> Die mit dem Vollzug von Freiheitsstrafen und freiheitsentziehenden Massnahmen betrauten Institutionen melden der Gruppe Verteidigung unverzüglich den Eintritt und die Entlassung von Stellungspflichtigen oder Militärdienstpflichtigen.
 
-## 1a. Abschnitt:[^37] Informationssystem Dienstmanager
+## 1a. Abschnitt:[^39] Informationssystem Dienstmanager
 
 ###### Art. 5a (Art. 17c MIG)
 
@@ -197,45 +231,45 @@ Die im Informationssystem Dienstmanager (DIM) enthaltenen Daten sind im Anhang 1
 
 ## 2. Abschnitt: Medizinisches Informationssystem der Armee
 
-###### Art. 6 Daten (Art. 26 MIG)[^38]
+###### Art. 6 Daten (Art. 26 MIG)[^40]
 
 Die im Medizinischen Informationssystem der Armee (MEDISA) enthaltenen Daten sind im Anhang 2 aufgeführt.
 
 ###### Art. 7 Datenbeschaffung
 
-Die Gruppe Verteidigung beschafft die Daten für das MEDISA bei:[^39]
+Die Gruppe Verteidigung beschafft die Daten für das MEDISA bei:[^41]
 
 - a. den Stellungspflichtigen aus ärztlichen Fragebogen am Orientierungstag; aus psychologischen und psychiatrischen Fragebogen sowie weiteren medizinischen Befragungen und Untersuchungen am Rekrutierungstag, aus persönlichen Schreiben sowie aus ärztlichen Unterlagen;
 - b. den Militärdienst-, Zivildienst- und Schutzdienstpflichtigen aus persönlichen Schreiben sowie aus ärztlichen Unterlagen;
-- c.[^40] den Militärärztinnen und Militärärzten der Untersuchungskommissionen aus sanitätsdienstlichen Formularen;
-- d.[^41] den Truppenärztinnen und Truppenärzten aus sanitätsdienstlichen Formularen;
-- e.[^42] den angestellten Ärztinnen und Ärzten, Waffenplatz‑Ärztinnen und -Ärzten sowie Waffenplatz-Spezialärztinnen und -ärzten aus ärztlichen Unterlagen und sanitätsdienstlichen Formularen;
-- f.[^43] den zivilen Ärztinnen und Ärzten, die Stellungspflichtige, Militärdienstpflichtige und Zivildienstpflichtige behandeln, aus ärztlichen Unterlagen;
-- g.[^44] dem Bundesamt für Zivildienst (ZIVI) und den von ihm beigezogenen Vertrauensärztinnen und -ärzten;
+- c.[^42] den Militärärztinnen und Militärärzten der Untersuchungskommissionen aus sanitätsdienstlichen Formularen;
+- d.[^43] den Truppenärztinnen und Truppenärzten aus sanitätsdienstlichen Formularen;
+- e.[^44] den angestellten Ärztinnen und Ärzten, Waffenplatz‑Ärztinnen und -Ärzten sowie Waffenplatz-Spezialärztinnen und -ärzten aus ärztlichen Unterlagen und sanitätsdienstlichen Formularen;
+- f.[^45] den zivilen Ärztinnen und Ärzten, die Stellungspflichtige, Militärdienstpflichtige und Zivildienstpflichtige behandeln, aus ärztlichen Unterlagen;
+- g.[^46] dem Bundesamt für Zivildienst (ZIVI) und den von ihm beigezogenen Vertrauensärztinnen und -ärzten;
 - h. der Militärversicherung aus amtlichen Schreiben und ärztlichen Unterlagen;
 - i. dem Bundesamt für Bevölkerungsschutz aus amtlichen Schreiben und ärztlichen Unterlagen;
-- j.[^45] der Fachstelle für Personensicherheitsprüfungen im VBS aus Prüfungsergebnissen, die sich auf den körperlichen oder geistigen Gesundheitszustand der zu beurteilenden Person beziehen;
-- k.[^46] den Stellen und Personen nach Artikel 113 Absätze 7 und 8 MG, die ernstzunehmende Anzeichen oder Hinweise zu Hinderungsgründen für die Abgabe der persönlichen Waffe oder der Leihwaffe melden.
+- j.[^47] der Fachstelle für Personensicherheitsprüfungen im VBS aus Prüfungsergebnissen, die sich auf den körperlichen oder geistigen Gesundheitszustand der zu beurteilenden Person beziehen;
+- k.[^48] den Stellen und Personen nach Artikel 113 Absätze 7 und 8 MG, die ernstzunehmende Anzeichen oder Hinweise zu Hinderungsgründen für die Abgabe der persönlichen Waffe oder der Leihwaffe melden.
 
 ## 3. Abschnitt: Daten weiterer Personalinformationssysteme
 
-###### Art. 8[^47]
+###### Art. 8[^49]
 
 ###### Art. 9 Informationssysteme Patientenerfassung (Art. 32 MIG)
 
 Die in den Informationssystemen Patientenerfassung (ISPE) enthaltenen Daten sind im Anhang 4 aufgeführt.
 
-###### Art. 10[^48]
+###### Art. 10[^50]
 
-###### Art. 10a[^49] Informationssystem Flugmedizin (Art. 44 MIG)
+###### Art. 10a[^51] Informationssystem Flugmedizin (Art. 44 MIG)
 
 Die im Informationssystem Flugmedizin (MEDIS LW) enthaltenen Daten sind in Anhang 5*a* aufgeführt.
 
-###### Art. 11[^50] Informationssystem Einsatzpersonal Kommando Spezialkräfte (Art. 50 MIG)
+###### Art. 11[^52] Informationssystem Einsatzpersonal Kommando Spezialkräfte (Art. 50 MIG)
 
 Die im Informationssystem Einsatzpersonal Kommando Spezialkräfte (ISEP KSK) enthaltenen Daten sind im Anhang 6 aufgeführt.
 
-###### Art. 12[^51] Informationssystem für die soziale Beratung (Art. 56 MIG)
+###### Art. 12[^53] Informationssystem für die soziale Beratung (Art. 56 MIG)
 
 Die im Informationssystem für die soziale Beratung (ISB) enthaltenen Daten sind im Anhang 7 aufgeführt.
 
@@ -251,15 +285,15 @@ Die im Informationssystem Personalbewirtschaftung Auslandeinsätze (PERAUS) enth
 
 ###### Art. 15 Zweck und verantwortliches Organ
 
-<sup>1</sup> Das Informationssystem Auslandkontakte (OpenIBV) dient dem Bewilligungsverfahren für alle Auslandkontakte von Personen nach Artikel 1 Absatz 2 der Verordnung vom 24. Juni 2009[^52] über internationale militärische Kontakte, der Auswertung dieser Kontakte und der Reiseberichte sowie der Organisation und Auswertung von Besuchen ausländischer Personen, Behörden und Organisationen.[^53]
+<sup>1</sup> Das Informationssystem Auslandkontakte (OpenIBV) dient dem Bewilligungsverfahren für alle Auslandkontakte von Personen nach Artikel 1 Absatz 2 der Verordnung vom 24. Juni 2009[^54] über internationale militärische Kontakte, der Auswertung dieser Kontakte und der Reiseberichte sowie der Organisation und Auswertung von Besuchen ausländischer Personen, Behörden und Organisationen.[^55]
 
-<sup>2</sup> Die Gruppe Verteidigung[^54] betreibt das OpenIBV.
+<sup>2</sup> Die Gruppe Verteidigung[^56] betreibt das OpenIBV.
 
 ###### Art. 16 Daten
 
 Die im OpenIBV enthaltenen Daten sind im Anhang 10 aufgeführt.
 
-###### Art. 17[^55] Datenbeschaffung
+###### Art. 17[^57] Datenbeschaffung
 
 Die Gruppe Verteidigung beschafft die Daten für das OpenIBV bei der betroffenen Person und deren direkten und indirekten Vorgesetzten.
 
@@ -273,7 +307,7 @@ Die Daten des OpenIBV werden nach Abschluss des Auslandkontakts längstens währ
 
 ## 5. Abschnitt: …
 
-###### Art. 20–24[^56]
+###### Art. 20–24[^58]
 
 ## 6. Abschnitt: Informationssystem Verifikationseinsätze
 
@@ -305,7 +339,7 @@ Die Daten des IVE werden nach dem Ausscheiden aus dem Personalpool längstens f�
 
 <sup>1</sup> Das Informationssystem Pontoniere (IPont) dient der Ausstellung militärischer Leistungsausweise, der Kontrollführung über die Leistungsprüfungen der Pontonierkurse 1–4 und über den militärischen Schiffsführerausweis, der Kontrolle von Entschädigungen im Bereich der vordienstlichen Ausbildung sowie der Rekrutierung als Pontonier.
 
-<sup>2</sup> Die Gruppe Verteidigung[^57] betreibt das IPont.
+<sup>2</sup> Die Gruppe Verteidigung[^59] betreibt das IPont.
 
 ###### Art. 31 Daten
 
@@ -317,23 +351,23 @@ Die Gruppe Verteidigung beschafft die Daten für das IPont über die freiwillige
 
 ###### Art. 33 Datenbekanntgabe
 
-<sup>1</sup> Die Gruppe Verteidigung gibt die Daten des IPont auf Anfrage den für das Pontonierwesen zuständigen Kommandos, den Pontonier- und Wasserfahrvereinen, den Pontonieroffizierinnen und Pontonieroffizieren, den Pontonierinstruktorinnen und Pontonierinstruktoren sowie den Rekrutierungszentren bekannt.[^58]
+<sup>1</sup> Die Gruppe Verteidigung gibt die Daten des IPont auf Anfrage den für das Pontonierwesen zuständigen Kommandos, den Pontonier- und Wasserfahrvereinen, den Pontonieroffizierinnen und Pontonieroffizieren, den Pontonierinstruktorinnen und Pontonierinstruktoren sowie den Rekrutierungszentren bekannt.[^60]
 
 <sup>2</sup> Sie kann die Daten durch Abrufverfahren zugänglich machen.
 
-###### Art. 34[^59] Datenaufbewahrung
+###### Art. 34[^61] Datenaufbewahrung
 
 Die Daten des IPont werden während zehn Jahren ab Erfassung aufbewahrt.
 
-## 8. Abschnitt:[^60] Informationssystem Auslandeinsatzadministration
+## 8. Abschnitt:[^62] Informationssystem Auslandeinsatzadministration
 
-###### Art. 34a[^61] Verantwortliches Organ
+###### Art. 34a[^63] Verantwortliches Organ
 
 Die Gruppe Verteidigung betreibt das Informationssystem Auslandeinsatzadministration (HYDRA).
 
 ###### Art. 34b Zweck
 
-Das HYDRA dient der Gruppe Verteidigung[^62] für:
+Das HYDRA dient der Gruppe Verteidigung[^64] für:
 
 - a. die Administration des Dienstbüchleins bei Auslandeinsätzen von Angehörigen der Armee;
 - b. bei Erstellung von Auslandauszeichnungen für Personen, die an friedenserhaltenden Missionen teilnehmen;
@@ -361,7 +395,7 @@ Die Daten im HYDRA werden längstens bis zum Erreichen der Altersgrenze für ein
 
 # 3. Kapitel: Führungsinformationssysteme
 
-## 1. Abschnitt: Führungsinformationssysteme nach MIG[^63]
+## 1. Abschnitt: Führungsinformationssysteme nach MIG[^65]
 
 ###### Art. 35 Informations- und Einsatz-System Koordinierter Sanitätsdienst (Art. 74 MIG)
 
@@ -369,35 +403,35 @@ Die Daten im HYDRA werden längstens bis zum Erreichen der Altersgrenze für ein
 
 <sup>2</sup> Die Daten des IES-KSD werden im Rahmen der Tauglichkeitsbeurteilung in Rekrutierungszentren den zuständigen externen Gutachterinnen und Gutachtern bekannt gegeben.
 
-###### Art. 36[^64]
+###### Art. 36[^66]
 
-###### Art. 37[^65] Informationssystem Administration für Dienstleistungen (Art. 86 MIG)[^66]
+###### Art. 37[^67] Informationssystem Administration für Dienstleistungen (Art. 86 MIG)[^68]
 
 <sup>1</sup> Die im Informationssystem Administration für Dienstleistungen (MIL Office) enthaltenen Daten sind in Anhang 16 aufgeführt.
 
-<sup>2</sup> …[^67]
+<sup>2</sup> …[^69]
 
-###### Art. 38[^68] Informationssystem Kompetenzmanagement[^69] (Art. 92 MIG)
+###### Art. 38[^70] Informationssystem Kompetenzmanagement[^71] (Art. 92 MIG)
 
-<sup>1</sup> Die im Informationssystem Kompetenzmanagement (ISKM) enthaltenen Daten sind in Anhang 17 aufgeführt.[^70]
+<sup>1</sup> Die im Informationssystem Kompetenzmanagement (ISKM) enthaltenen Daten sind in Anhang 17 aufgeführt.[^72]
 
 <sup>2</sup>
 
-Die Daten für das ISKM können über eine Schnittstelle beschafft werden aus:[^71]
+Die Daten für das ISKM können über eine Schnittstelle beschafft werden aus:[^73]
 
 - a. dem PISA;
 - b. dem Informationssystem Ausbildungsmanagement (Learning Management System VBS; LMS VBS);
-- c.[^72] dem Informationssystem Personaldatenmanagement (IPDM).
+- c.[^74] dem Informationssystem Personaldatenmanagement (IPDM).
 
 <sup>3</sup>
 
-Die Daten des ISKM werden zugänglich gemacht:[^73]
+Die Daten des ISKM werden zugänglich gemacht:[^75]
 
 - a. der betreffenden Person für die Einsicht in ihre Daten und für deren Bearbeitung;
 - b. den zivilen und militärischen Vorgesetzten der betreffenden Person zur Erfüllung ihrer gesetzlichen Aufgaben;
-- c.[^74] den zuständigen Personalfachstellen und Personalverantwortlichen sowie den für die Kaderplanung und -entwicklung und das Kompetenzmanagement zuständigen Personen des VBS zur Erfüllung ihrer gesetzlichen Aufgaben.
+- c.[^76] den zuständigen Personalfachstellen und Personalverantwortlichen sowie den für die Kaderplanung und -entwicklung und das Kompetenzmanagement zuständigen Personen des VBS zur Erfüllung ihrer gesetzlichen Aufgaben.
 
-###### Art. 39[^75]
+###### Art. 39[^77]
 
 ###### Art. 40 Führungsinformationssystem Heer (Art. 104 MIG)
 
@@ -413,21 +447,21 @@ Die im Führungsinformationssystem Soldat (IMESS) enthaltenen Daten sind im Anha
 
 ## 2. Abschnitt: …
 
-###### Art. 43–47[^76]
+###### Art. 43–47[^78]
 
 ## 3. Abschnitt: …
 
-###### Art. 48–52[^77]
+###### Art. 48–52[^79]
 
-# 3a. Abschnitt:[^78] Prozess- und ereignisgesteuertes Automatisierungs- und Steuerungsunterstützungs-System
+# 3a. Abschnitt:[^80] Prozess- und ereignisgesteuertes Automatisierungs- und Steuerungsunterstützungs-System
 
 ###### Art. 52a Zweck und verantwortliches Organ
 
 <sup>1</sup> Das Informationssystem Prozess- und ereignisgesteuertes Automatisierungs- und Steuerungsunterstützungs-System (PEGASUS) dient der Verwaltung von Benutzerinnen und Benutzern des Datennetzwerks des VBS sowie der automatischen Erstellung der technischen Identitäten dieser Personen für den Zugang zu unterschiedlich klassifizierten Plattformen und Informationssystemen dieses Datennetzwerks.
 
-<sup>2</sup> Die Daten des PEGASUS nach Anhang 23*a* Ziffern 1, 2, 4, 5, 8, 16 und 26 werden zwecks Bekanntgabe an externe Leistungserbringerinnen und Leistungserbringer in einer Hilfsdatenbank des PEGASUS bearbeitet.[^79]
+<sup>2</sup> Die Daten des PEGASUS nach Anhang 23*a* Ziffern 1, 2, 4, 5, 8, 16 und 26 werden zwecks Bekanntgabe an externe Leistungserbringerinnen und Leistungserbringer in einer Hilfsdatenbank des PEGASUS bearbeitet.[^81]
 
-<sup>2bis</sup> Die Daten des PEGASUS können zwecks Abgleich mit dem Zentralen Identitätsspeicher nach Artikel 13 IAMV[^80] und den gestützt auf die IAMV betriebenen Identitätsverwaltungs-Systemen (IAM-Systemen) und Verzeichnisdiensten ausgetauscht werden, soweit sie dort bearbeitet werden dürfen. Das PEGASUS kann hierzu in den Verbund der IAM-Systeme nach Artikel 20 IAMV eingebunden werden.[^81]
+<sup>2bis</sup> Die Daten des PEGASUS können zwecks Abgleich mit dem Zentralen Identitätsspeicher nach Artikel 13 IAMV[^82] und den gestützt auf die IAMV betriebenen Identitätsverwaltungs-Systemen (IAM-Systemen) und Verzeichnisdiensten ausgetauscht werden, soweit sie dort bearbeitet werden dürfen. Das PEGASUS kann hierzu in den Verbund der IAM-Systeme nach Artikel 20 IAMV eingebunden werden.[^83]
 
 <sup>3</sup> Die Gruppe Verteidigung betreibt das PEGASUS.
 
@@ -439,9 +473,9 @@ Die im PEGASUS enthaltenen Daten sind im Anhang 23*a* aufgeführt.
 
 Die Daten des PEGASUS werden beschafft:
 
-- a.[^82] aus dem Informationssystem Datendrehscheibe Verteidigung (DDSV);
+- a.[^84] aus dem Informationssystem Datendrehscheibe Verteidigung (DDSV);
 - b. aus dem PISA;
-- c.[^83] aus den nach der IAMV[^84] betriebenen IAM-Systemen und Verzeichnisdiensten;
+- c.[^85] aus den nach der IAMV[^86] betriebenen IAM-Systemen und Verzeichnisdiensten;
 - d. aus dem zentralen Identitätsspeicher nach Artikel 13 IAMV.
 
 ###### Art. 52d Datenbekanntgabe
@@ -452,13 +486,13 @@ Die Gruppe Verteidigung macht die Daten des PEGASUS zugänglich:
 
 - a. den Benutzerinnen und Benutzern des Datennetzwerkes des VBS: die Daten nach Anhang 23*a* Ziffern 1–28 und 35;
 - b. den für die Verwaltung des Datennetzwerkes des VBS zuständigen Personen: die Daten nach Anhang 23*a* Ziffern 29–37; die Daten nach Ziffer 36 dürfen nur für Konfigurationszwecke verwendet werden und nicht über Benutzerschnittstellen ersichtlich sein;
-- c.[^85] …
+- c.[^87] …
 - d. dem Informationssystem «Militärische Plattform» (MIL PLATTFORM): die Daten nach Anhang 33*d* Ziffer 1;
 - e. den Plattformen und Informationssystemen des Datennetzwerkes des VBS, für welche die Benutzerinnen und Benutzer sowie deren technische Identitäten im PEGASUS verwaltet werden: die für den Zugang zu diesen Plattformen und Informationssystemen benötigten Daten;
-- f.[^86] den nach der IAMV[^87] betriebenen IAM-Systemen und Verzeichnisdiensten;
-- g.[^88] dem zentralen Identitätsspeicher nach Artikel 13 IAMV.
+- f.[^88] den nach der IAMV[^89] betriebenen IAM-Systemen und Verzeichnisdiensten;
+- g.[^90] dem zentralen Identitätsspeicher nach Artikel 13 IAMV.
 
-<sup>2</sup> Sie macht die Daten der Hilfsdatenbank des PEGASUS berechtigten externen Leistungserbringerinnen und Leistungserbringern durch Abrufverfahren zugänglich.[^89]
+<sup>2</sup> Sie macht die Daten der Hilfsdatenbank des PEGASUS berechtigten externen Leistungserbringerinnen und Leistungserbringern durch Abrufverfahren zugänglich.[^91]
 
 ###### Art. 52e Datenaufbewahrung
 
@@ -466,7 +500,7 @@ Die Gruppe Verteidigung macht die Daten des PEGASUS zugänglich:
 
 <sup>2</sup> Die übrigen Daten des PEGASUS werden längstens während zehn Jahren nach Erlöschen des Benutzungsrechts aufbewahrt.
 
-## 3b. Abschnitt:[^90] Informationssystem Militärische Kommunikation
+## 3b. Abschnitt:[^92] Informationssystem Militärische Kommunikation
 
 ###### Art. 52f Zweck und verantwortliches Organ
 
@@ -491,7 +525,7 @@ Die Gruppe Verteidigung beschafft die Daten für das MilKo:
   - 3. PEGASUS,
   - 4. DDSV,
   - 5. PSN;
-- d. aus den nach der IAMV[^91] betriebenen IAM-Systemen und Verzeichnisdiensten;
+- d. aus den nach der IAMV[^93] betriebenen IAM-Systemen und Verzeichnisdiensten;
 - e. aus dem zentralen Identitätsspeicher nach Artikel 13 IAMV.
 
 ###### Art. 52i Datenbekanntgabe
@@ -507,88 +541,88 @@ Die Daten des MilKo werden nach der Deregistrierung einer Benutzerin oder eines 
 
 ## 4. Abschnitt: …
 
-###### Art. 53–57[^92]
+###### Art. 53–57[^94]
 
-## 5. Abschnitt:[^93] Militärisches Dosimetriesystem
+## 5. Abschnitt:[^95] Militärisches Dosimetriesystem
 
-###### Art. 57a[^94] Zweck und verantwortliches Organ
+###### Art. 57a[^96] Zweck und verantwortliches Organ
 
-<sup>1</sup> Das militärische Dosimetriesystem (MDS) dient der zentralen Erfassung und Kontrolle der Warn- und Grenzwerte von Strahlendosen, denen Angehörige der Armee sowie Mitarbeiterinnen und Mitarbeiter des VBS während der Ausbildung oder eines Einsatzes ausgesetzt sind.[^95]
+<sup>1</sup> Das militärische Dosimetriesystem (MDS) dient der zentralen Erfassung und Kontrolle der Warn- und Grenzwerte von Strahlendosen, denen Angehörige der Armee sowie Mitarbeiterinnen und Mitarbeiter des VBS während der Ausbildung oder eines Einsatzes ausgesetzt sind.[^97]
 
 <sup>2</sup> Die Gruppe Verteidigung betreibt das MDS.
 
-###### Art. 57b[^96] Daten
+###### Art. 57b[^98] Daten
 
 Die im MDS enthaltenen Daten sind in Anhang 24*a* aufgeführt.
 
 ###### Art. 57c Datenbeschaffung
 
-Die für das MDS zuständigen Angehörigen der Armee sowie die entsprechenden Mitarbeiterinnen und Mitarbeiter des VBS beschaffen die Daten für das MDS:[^97]
+Die für das MDS zuständigen Angehörigen der Armee sowie die entsprechenden Mitarbeiterinnen und Mitarbeiter des VBS beschaffen die Daten für das MDS:[^99]
 
 - a. bei den betreffenden Angehörigen der Armee aus dem PISA;
-- b.[^98] bei den betreffenden Mitarbeiterinnen und Mitarbeitern des VBS oder bei deren Vorgesetzten;
+- b.[^100] bei den betreffenden Mitarbeiterinnen und Mitarbeitern des VBS oder bei deren Vorgesetzten;
 - c. durch den Einsatz elektronischer Dosimeter.
 
 ###### Art. 57d Datenbekanntgabe
 
-Die Gruppe Verteidigung macht die Daten des MDS folgenden Stellen und Personen durch Abrufverfahren zugänglich:[^99]
+Die Gruppe Verteidigung macht die Daten des MDS folgenden Stellen und Personen durch Abrufverfahren zugänglich:[^101]
 
-- a.[^100] den Strahlenschutzsachverständigen des Kompetenzzentrums der Armee zur Beseitigung von atomaren, biologischen und chemischen Kampfmitteln sowie zur Minenräumung (Komp Zen ABC-KAMIR);
-- b.[^101] den für die Messung und Kontrolle zuständigen Angehörigen der Armee sowie den entsprechenden Mitarbeiterinnen und Mitarbeitern des VBS für ihren jeweiligen Bereich.
+- a.[^102] den Strahlenschutzsachverständigen des Kompetenzzentrums der Armee zur Beseitigung von atomaren, biologischen und chemischen Kampfmitteln sowie zur Minenräumung (Komp Zen ABC-KAMIR);
+- b.[^103] den für die Messung und Kontrolle zuständigen Angehörigen der Armee sowie den entsprechenden Mitarbeiterinnen und Mitarbeitern des VBS für ihren jeweiligen Bereich.
 
-###### Art. 57e[^102] Datenaufbewahrung
+###### Art. 57e[^104] Datenaufbewahrung
 
 Die Daten im MDS werden nach der Erfassung längstens während fünf Jahren aufbewahrt.
 
-## 6. Abschnitt:[^103] Geolokalisierungssysteme
+## 6. Abschnitt:[^105] Geolokalisierungssysteme
 
 ###### Art. 57f
 
-<sup>1</sup> Die Gruppe Verteidigung kann zum Zweck der zeitgerechten Dienstleistungserbringung den Standort der Nutzerinnen und Nutzer von Fahrzeugen und Kommunikationsgeräten mittels ausschaltbarer Geolokalisierungssysteme bestimmen.[^104]
+<sup>1</sup> Die Gruppe Verteidigung kann zum Zweck der zeitgerechten Dienstleistungserbringung den Standort der Nutzerinnen und Nutzer von Fahrzeugen und Kommunikationsgeräten mittels ausschaltbarer Geolokalisierungssysteme bestimmen.[^106]
 
 <sup>2</sup> Aufgezeichnete Standortdaten werden innerhalb von 24 Stunden vernichtet.
 
 # 4. Kapitel: Ausbildungsinformationssysteme
 
-## 1. Abschnitt: Ausbildungsinformationssysteme nach MIG[^105]
+## 1. Abschnitt: Ausbildungsinformationssysteme nach MIG[^107]
 
 ###### Art. 58 Informationssysteme von Simulatoren (Art. 122 MIG)
 
 Die in Informationssystemen von Simulatoren enthaltenen Daten sind im Anhang 25 aufgeführt.
 
-###### Art. 59[^106] Informationssystem Ausbildungsmanagement (Learning Management System VBS) (Art. 128 MIG)
+###### Art. 59[^108] Informationssystem Ausbildungsmanagement (Learning Management System VBS) (Art. 128 MIG)
 
 <sup>1</sup> Die im Informationssystem Ausbildungsmanagement (Learning Management System VBS; LMS VBS) enthaltenen Daten sind in Anhang 26 aufgeführt.
 
-- [tab] <sup>2</sup> Die Daten für das LMS VBS können aus dem zentralen Identitätsspeicher nach Artikel 13 IAMV beschafft werden, soweit dies in Anhang 26 vorgesehen ist.[^107]
+- [tab] <sup>2</sup> Die Daten für das LMS VBS können aus dem zentralen Identitätsspeicher nach Artikel 13 IAMV beschafft werden, soweit dies in Anhang 26 vorgesehen ist.[^109]
 
 ###### Art. 60 Informationssystem Schulungsnachweis Gute Herstellungspraxis (Art. 134 MIG)
 
 Die im Informationssystem Schulungsnachweis Gute Herstellungspraxis (ISGMP) enthaltenen Daten sind im Anhang 27 aufgeführt.
 
-###### Art. 61[^108] Informationssystem Strassenverkehr und Schifffahrt der Armee (Art. 140 MIG)
+###### Art. 61[^110] Informationssystem Strassenverkehr und Schifffahrt der Armee (Art. 140 MIG)
 
 Die im Informationssystem Strassenverkehr und Schifffahrt der Armee (FA-SVSAA) enthaltenen Daten sind im Anhang 28 aufgeführt.
 
-###### Art. 61a[^109] Informationssystem Fliegerische Aus- und Weiterbildung (Art. 143c MIG)[^110]
+###### Art. 61a[^111] Informationssystem Fliegerische Aus- und Weiterbildung (Art. 143c MIG)[^112]
 
 Die im Informationssystem Fliegerische Aus- und Weiterbildung (SPHAIR-Expert) enthaltenen Daten sind in Anhang 28*a* aufgeführt.
 
-###### Art. 61b[^111] Informationssystem Führungsausbildung (Art. 143i MIG)
+###### Art. 61b[^113] Informationssystem Führungsausbildung (Art. 143i MIG)
 
 Die im Informationssystem Führungsausbildung (ISFA) enthaltenen Daten sind im Anhang 29 aufgeführt.
 
 ## 2. Abschnitt: …
 
-###### Art. 62–66[^112]
+###### Art. 62–66[^114]
 
-###### Art. 66a–66e[^113]
+###### Art. 66a–66e[^115]
 
-###### Art. 66f–66j[^114]
+###### Art. 66f–66j[^116]
 
 # 5. Kapitel: Sicherheitsinformationssysteme
 
-## 1. Abschnitt: Sicherheitsinformationssysteme nach MIG[^115]
+## 1. Abschnitt: Sicherheitsinformationssysteme nach MIG[^117]
 
 ###### Art. 67 Informationssystem Personensicherheitsprüfung (Art. 146 MIG)
 
@@ -598,48 +632,48 @@ Die im Informationssystem Führungsausbildung (ISFA) enthaltenen Daten sind im A
 
 Folgenden Informationssystemen werden die nachstehenden Daten des SIBAD bekannt gegeben:
 
-- a.[^116] …
-- b. dem MIL PLATTFORM: die Daten nach Anhang 33*d* Ziffer 2.[^117]
+- a.[^118] …
+- b. dem MIL PLATTFORM: die Daten nach Anhang 33*d* Ziffer 2.[^119]
 
-###### Art. 68[^118] Informationssystem Industriesicherheitskontrolle (Art. 152 MIG)
+###### Art. 68[^120] Informationssystem Industriesicherheitskontrolle (Art. 152 MIG)
 
 <sup>1</sup> Die im Informationssystem Industriesicherheitskontrolle (ISKO) enthaltenen, aus dem SIBAD bezogenen Daten sind in Anhang 31 Ziffern 1–16, die enthaltenen Firmendaten in Anhang 31 Ziffern 17–50 aufgeführt.
 
-<sup>2</sup> Mit dem Prüfungsentscheid und der Sicherheitsstufe dürfen der oder dem Geheimschutzbeauftragten der Arbeitgeberin oder des Arbeitgebers die für die Identifikation der betreffenden Person notwendigen Daten gemäss Anhang 31 Ziffern 1–10 bekannt gegeben werden.[^119]
+<sup>2</sup> Mit dem Prüfungsentscheid und der Sicherheitsstufe dürfen der oder dem Geheimschutzbeauftragten der Arbeitgeberin oder des Arbeitgebers die für die Identifikation der betreffenden Person notwendigen Daten gemäss Anhang 31 Ziffern 1–10 bekannt gegeben werden.[^121]
 
 ###### Art. 69 Informationssystem Besuchsanträge (Art. 158 MIG)
 
 <sup>1</sup> Die im Informationssystem Besuchsanträge (SIBE) enthaltenen Daten sind im Anhang 32 aufgeführt.
 
-<sup>2</sup> Mit dem Prüfungsentscheid und der Sicherheitsstufe dürfen den für die Bearbeitung der Besuchsanträge zuständigen Sicherheitsbehörden des zu besuchenden Landes die für die Identifikation der betreffenden Person notwendigen Daten gemäss Anhang 32 Ziffern 1–10 bekannt gegeben werden.[^120]
+<sup>2</sup> Mit dem Prüfungsentscheid und der Sicherheitsstufe dürfen den für die Bearbeitung der Besuchsanträge zuständigen Sicherheitsbehörden des zu besuchenden Landes die für die Identifikation der betreffenden Person notwendigen Daten gemäss Anhang 32 Ziffern 1–10 bekannt gegeben werden.[^122]
 
 ###### Art. 70 Informationssystem Zutrittskontrolle (Art. 164 MIG)
 
 Die im Informationssystem Zutrittskontrolle (ZUKO) enthaltenen Daten sind im Anhang 33 aufgeführt.
 
-###### Art. 70<sup>bis</sup>[^121] Journal- und Rapportsystem der Militärpolizei (Art. 167c MIG, Art. 100 Abs. 3 Bst. a MG)
+###### Art. 70<sup>bis</sup>[^123] Journal- und Rapportsystem der Militärpolizei (Art. 167c MIG, Art. 100 Abs. 3 Bst. a MG)
 
 <sup>1</sup> Die im Journal- und Rapportsystem der Militärpolizei (JORASYS) enthaltenen Daten sind in Anhang 33<sup>bis</sup> aufgeführt.
 
 <sup>2</sup> Das JORASYS enthält auch die gestützt auf Artikel 100 Absatz 3 Buchstabe a MG bearbeiteten Daten.
 
-###### Art. 70<sup>ter</sup>[^122] Informationssystem Präventiver Schutz der Armee (Art. 167i MIG, Art. 100 Abs. 3 Bst. a MG)
+###### Art. 70<sup>ter</sup>[^124] Informationssystem Präventiver Schutz der Armee (Art. 167i MIG, Art. 100 Abs. 3 Bst. a MG)
 
 Die im Informationssystem Präventiver Schutz der Armee (IPSA) enthaltenen Daten sind in Anhang 33<sup>ter</sup> aufgeführt.
 
-## 2. Abschnitt:[^123] Elektronisches Aufgebotssystem[^124]
+## 2. Abschnitt:[^125] Elektronisches Aufgebotssystem[^126]
 
-###### Art. 70a[^125] Zweck und verantwortliches Organ
+###### Art. 70a[^127] Zweck und verantwortliches Organ
 
 <sup>1</sup> Das elektronische Aufgebotssystem (E-Aufgebot) dient dem Aufgebot der Angehörigen der Armee sowie der Mitglieder von Krisenstäben.
 
 <sup>2</sup> Die Gruppe Verteidigung betreibt das E-Aufgebot.
 
-###### Art. 70b[^126] Daten
+###### Art. 70b[^128] Daten
 
 Die im E-Aufgebot enthaltenen Daten sind in Anhang 33*a* aufgeführt.
 
-###### Art. 70c[^127] Datenbeschaffung
+###### Art. 70c[^129] Datenbeschaffung
 
 Die für das E-Aufgebot verantwortlichen Stellen und Personen beschaffen die Daten:
 
@@ -648,25 +682,25 @@ Die für das E-Aufgebot verantwortlichen Stellen und Personen beschaffen die Dat
 
 ###### Art. 70d Datenbekanntgabe
 
-Folgende Daten des E-Aufgebots werden nachstehenden Stellen und Personen bekannt gegeben:[^128]
+Folgende Daten des E-Aufgebots werden nachstehenden Stellen und Personen bekannt gegeben:[^130]
 
 - a. sämtliche Daten: den verantwortlichen Militärbehörden und den zuständigen militärischen Kommandos;
-- b.[^129] die für das elektronische Aufgebot notwendigen Telefonnummern und E‑Mail-Adressen: den mit dem elektronischen Aufgebot beauftragten Dritten.
+- b.[^131] die für das elektronische Aufgebot notwendigen Telefonnummern und E‑Mail-Adressen: den mit dem elektronischen Aufgebot beauftragten Dritten.
 
-###### Art. 70e[^130] Datenaufbewahrung
+###### Art. 70e[^132] Datenaufbewahrung
 
 Die im E-Aufgebot erfassten Daten werden längstens aufbewahrt bis:
 
 - a. zur Entlassung der Angehörigen der Armee aus der Militärdienstpflicht;
 - b. zum Ausscheiden der Mitglieder von Krisenstäben aus dem jeweiligen Krisenstab.
 
-## 3. Abschnitt:[^131] Flugsicherheitsmeldesystem
+## 3. Abschnitt:[^133] Flugsicherheitsmeldesystem
 
 ###### Art. 70f Zweck und verantwortliches Organ
 
 <sup>1</sup> Das elektronische Flugsicherheitsmeldesystem «Hazard and Risk Analysis Management» (HARAM) dient der Bearbeitung von Meldungen über besondere Vorkommnisse, aussergewöhnliche Ereignisse und Sicherheitslücken im Bereich der militärischen Flugoperationen.
 
-<sup>2</sup> Die Gruppe Verteidigung betreibt das HARAM.[^132]
+<sup>2</sup> Die Gruppe Verteidigung betreibt das HARAM.[^134]
 
 ###### Art. 70g Daten
 
@@ -689,9 +723,9 @@ Personenbezogene Daten werden zehn Jahre nach der Meldung anonymisiert und ohne 
 
 ## 4. Abschnitt: …
 
-###### Art. 70l–70p[^133]
+###### Art. 70l–70p[^135]
 
-## 5. Abschnitt:[^134] MIL PLATTFORM
+## 5. Abschnitt:[^136] MIL PLATTFORM
 
 ###### Art. 70q Zweck und verantwortliches Organ
 
@@ -715,10 +749,10 @@ Die Daten des MIL PLATTFORM werden beschafft:
 - a. bei den zum MIL PLATTFORM zugangsberechtigten Personen;
 - b. bei den militärischen Kommandos;
 - c. bei den zuständigen Verwaltungseinheiten des Bundes;
-- d.[^135] aus dem PEGASUS: die Daten nach Anhang 33*d* Ziffer 1;
+- d.[^137] aus dem PEGASUS: die Daten nach Anhang 33*d* Ziffer 1;
 - e. aus dem SIBAD: die Daten nach Anhang 33*d* Ziffer 2.
 
-###### Art. 70t[^136] Datenbekanntgabe
+###### Art. 70t[^138] Datenbekanntgabe
 
 Die Daten des MIL PLATTFORM werden über eine geschlossene Benutzerinnen- und Benutzergruppe zugänglich gemacht:
 
@@ -733,17 +767,17 @@ Die Daten des MIL PLATTFORM werden über eine geschlossene Benutzerinnen- und Be
 
 # 6. Kapitel: Übrige Informationssysteme
 
-## 1. Abschnitt: Übrige Informationssysteme nach MIG[^137]
+## 1. Abschnitt: Übrige Informationssysteme nach MIG[^139]
 
-###### Art. 71[^138] Informationssystem Schadenzentrum VBS (SCHAMIS) (Art. 170 MIG)
+###### Art. 71[^140] Informationssystem Schadenzentrum VBS (SCHAMIS) (Art. 170 MIG)
 
 Die im SCHAMIS enthaltenen Daten sind in Anhang 34 aufgeführt.
 
-###### Art. 72[^139] Informationssystem Datendrehscheibe Verteidigung (DDSV) (Art. 176 MIG)
+###### Art. 72[^141] Informationssystem Datendrehscheibe Verteidigung (DDSV) (Art. 176 MIG)
 
 Die im DDSV enthaltenen Daten sind in Anhang 35 aufgeführt.
 
-###### Art. 72<sup>bis</sup>[^140] PSN (Art. 179c MIG)
+###### Art. 72<sup>bis</sup>[^142] PSN (Art. 179c MIG)
 
 <sup>1</sup> Die im PSN enthaltenen Daten sind in Anhang 35<sup>bis</sup> aufgeführt.
 
@@ -758,61 +792,61 @@ Die Verwaltungseinheiten der Gruppe Verteidigung geben die Daten des PSN zur Erf
 - a. der Zentralstelle Waffen für die Bearbeitung in den Informationssystemen nach Artikel 32*a* WG;
 - b. dem PISA über eine Schnittstelle: die Meldungen der Zentralstelle Waffen nach Artikel 32*c* Absatz 4 WG.
 
-###### Art. 72<sup>ter</sup>[^141] Informationssystem Schiesswesen ausser Dienst (Art. 179i MIG)
+###### Art. 72<sup>ter</sup>[^143] Informationssystem Schiesswesen ausser Dienst (Art. 179i MIG)
 
 Die im Informationssystem Schiesswesen ausser Dienst (SaD) enthaltenen Daten sind in Anhang 35<sup>ter</sup> aufgeführt.
 
-###### Art. 72<sup>quater</sup>[^142] Informationssystem Master Data Management (Art. 179o MIG)
+###### Art. 72<sup>quater</sup>[^144] Informationssystem Master Data Management (Art. 179o MIG)
 
 Die im Informationssystem Master Data Management (MDM) enthaltenen Daten sind in Anhang 35<sup>quater</sup> aufgeführt.
 
 ## 2. Abschnitt: …
 
-###### Art. 72a–72e[^143]
+###### Art. 72a–72e[^145]
 
 ## 3. Abschnitt: …
 
-###### Art. 72f–72f <sup>quinquies</sup>[^144]
+###### Art. 72f–72f <sup>quinquies</sup>[^146]
 
 ## 4. Abschnitt: …
 
-###### Art. 72g–72g <sup>sexies</sup>[^145]
+###### Art. 72g–72g <sup>sexies</sup>[^147]
 
 ## 4a. Abschnitt: …
 
-###### Art. 72g <sup>septies</sup>–72g<sup>undecies</sup>[^146]
+###### Art. 72g <sup>septies</sup>–72g<sup>undecies</sup>[^148]
 
-## 5. Abschnitt:[^147] Hilfsdatensammlungen
+## 5. Abschnitt:[^149] Hilfsdatenbanken[^150]
 
-###### Art. 72h Zweck und verantwortliches Organ
+###### Art. 72h[^151] Zweck und verantwortliches Organ
 
-Die Verwaltungseinheiten der Gruppe Verteidigung und die militärischen Kommandos dürfen zur Bewirtschaftung von Adressen, Lehrgängen und Ressourcen in dafür notwendigen Hilfsdatensammlungen nicht besonders schützenswerte Daten bearbeiten, sofern die Bearbeitung internen Zwecken dient. Diese Hilfsdatensammlungen dienen der Organisation der Arbeitsabläufe sowie der Planung und Führung von Schulen, Kursen und Anlässen und bedürfen keiner eigenständigen Grundlage.
+Die Verwaltungseinheiten der Gruppe Verteidigung und die militärischen Kommandos dürfen zur Bewirtschaftung von Adressen, Lehrgängen und Ressourcen in dafür notwendigen Hilfsdatenbanken nicht besonders schützenswerte Personendaten bearbeiten, sofern die Bearbeitung internen Zwecken dient. Diese Hilfsdatenbanken dienen der Organisation der Arbeitsabläufe sowie der Planung und Führung von Schulen, Kursen und Anlässen und bedürfen keiner eigenständigen Grundlage.
 
-###### Art. 72h<sup>bis</sup> Daten
+###### Art. 72h<sup>bis</sup>[^152] Daten
 
-In den Hilfsdatensammlungen dürfen ausschliesslich die für die jeweilige Aufgabenerfüllung notwendigen Daten nach Anhang 35*d* bearbeitet werden.
+In den Hilfsdatenbanken dürfen ausschliesslich die für die jeweilige Aufgabenerfüllung notwendigen Daten nach Anhang 35*d* bearbeitet werden.
 
 ###### Art. 72h<sup>ter</sup> Datenbeschaffung
 
-Die Verwaltungseinheiten der Gruppe Verteidigung[^148] und die militärischen Kommandos beschaffen die Daten:
+Die Verwaltungseinheiten der Gruppe Verteidigung[^153] und die militärischen Kommandos beschaffen die Daten:
 
 - a. von Angehörigen der Armee bei den betreffenden Personen oder aus dem PISA;
 - b. bei den betreffenden Angestellten des VBS oder bei deren Vorgesetzten;
 - c. von Dritten bei den betreffenden Personen oder über offen zugängliche Quellen.
 
-###### Art. 72h<sup>quater</sup> Datenbekanntgabe
+###### Art. 72h<sup>quater</sup>[^154] Datenbekanntgabe
 
-Die Daten von Hilfsdatensammlungen können den zuständigen Personen der Gruppe Verteidigung und den berechtigten militärischen Kommandos durch Abrufverfahren zugänglich gemacht werden.
+Die Daten von Hilfsdatenbanken können den zuständigen Personen der Gruppe Verteidigung und den berechtigten militärischen Kommandos durch Abrufverfahren zugänglich gemacht werden.
 
-###### Art. 72h<sup>quinquies</sup> Datenaufbewahrung
+###### Art. 72h<sup>quinquies</sup>[^155] Datenaufbewahrung
 
-Die Daten in Hilfsdatensammlungen dürfen nach Abschluss der Schule, des Kurses oder des Anlasses und nach Auflösung des Lieferanten- und Arbeitsverhältnisses längstens während zwei Jahren aufbewahrt werden.
+Die Daten in Hilfsdatenbanken dürfen nach Abschluss der Schule, des Kurses oder des Anlasses und nach Auflösung des Lieferanten- und Arbeitsverhältnisses längstens während zwei Jahren aufbewahrt werden.
 
 ## 6. Abschnitt: ...
 
-###### Art. 72i–72i <sup>quinquies</sup>[^149]
+###### Art. 72i–72i <sup>quinquies</sup>[^156]
 
-## 7. Abschnitt:[^150] Informationssystem über das Personal der Verwaltungseinheiten des VBS ausserhalb der Gruppe Verteidigung
+## 7. Abschnitt:[^157] Informationssystem über das Personal der Verwaltungseinheiten des VBS ausserhalb der Gruppe Verteidigung
 
 ###### Art. 72j Verantwortliches Organ
 
@@ -830,11 +864,11 @@ Die im PSB enthaltenen Daten sind im Anhang 35*f* aufgeführt.
 
 Die Verwaltungseinheiten des VBS ausserhalb der Gruppe Verteidigung beschaffen die Daten für das PSB:
 
-- a.[^151] bei den betreffenden Mitarbeiterinnen und Mitarbeitern dieser Verwaltungseinheiten;
-- b.[^152] bei den direkten Vorgesetzten der betreffenden Mitarbeiterinnen und Mitarbeiter;
+- a.[^158] bei den betreffenden Mitarbeiterinnen und Mitarbeitern dieser Verwaltungseinheiten;
+- b.[^159] bei den direkten Vorgesetzten der betreffenden Mitarbeiterinnen und Mitarbeiter;
 - c. aus dem IPDM.
 
-###### Art. 72j<sup>quinquies</sup>[^153] Datenbekanntgabe
+###### Art. 72j<sup>quinquies</sup>[^160] Datenbekanntgabe
 
 <sup>1</sup>
 
@@ -850,13 +884,13 @@ Die Verwaltungseinheiten des VBS ausserhalb der Gruppe Verteidigung machen die D
 Sie geben die Daten des PSB bekannt:
 
 - a. dem IPDM;
-- b. dem IAM-System nach Artikel 5 Absatz 1 Buchstabe c IAMV[^154].
+- b. dem IAM-System nach Artikel 5 Absatz 1 Buchstabe c IAMV[^161].
 
-###### Art. 72j<sup>sexies</sup>[^155] Datenaufbewahrung
+###### Art. 72j<sup>sexies</sup>[^162] Datenaufbewahrung
 
 Die Personaldaten der Mitarbeiterinnen und Mitarbeiter werden nach Beendigung des Arbeitsverhältnisses mit einer Verwaltungseinheit ausserhalb der Gruppe Verteidigung längstens während zehn Jahren aufbewahrt.
 
-## 8. Abschnitt:[^156] Informationssystem Flugplanung und Flugunterstützung
+## 8. Abschnitt:[^163] Informationssystem Flugplanung und Flugunterstützung
 
 ###### Art. 72k Zweck und verantwortliches Organ
 
@@ -912,7 +946,7 @@ Die Gruppe Verteidigung macht die Daten des FPU den folgenden Stellen und Person
 
 <sup>2</sup>
 
-Sie teilt den Departementen und der Bundeskanzlei je zu den Flügen, die für diese gestützt auf die Verordnung vom 24. Juni 2009[^157] über den Lufttransportdienst des Bundes durchgeführt wurden, jährlich aus dem FPU mit:
+Sie teilt den Departementen und der Bundeskanzlei je zu den Flügen, die für diese gestützt auf die Verordnung vom 24. Juni 2009[^164] über den Lufttransportdienst des Bundes durchgeführt wurden, jährlich aus dem FPU mit:
 
 - a. das Datum und den Ort der Landung;
 - b. den eingesetzten Flugzeugtyp;
@@ -928,7 +962,7 @@ Sie teilt den Departementen und der Bundeskanzlei je zu den Flügen, die für di
 
 # 7. Kapitel: …
 
-###### Art. 73[^158]
+###### Art. 73[^165]
 
 # 8. Kapitel: Überwachungsmittel
 
@@ -938,17 +972,17 @@ Sie teilt den Departementen und der Bundeskanzlei je zu den Flügen, die für di
 
 <sup>2</sup> Die zivilen Behörden erbringen bei der Einreichung eines Gesuches um Einsatz von luftgestützten Überwachungsmitteln den Nachweis, dass die Rechtsgrundlagen nach Artikel 183 Absatz 2 MIG bestehen. Die Gruppe Verteidigung überprüft den Nachweis. Fehlen die Rechtsgrundlagen, so wird das Gesuch nicht bewilligt.
 
-- [tab] <sup>3</sup> Die Gruppe Verteidigung berichtet dem VBS jährlich zuhanden der Sicherheitspolitischen Kommissionen beider Räte summarisch über:[^159]
-- a.[^160] den Zweck sowie die Dauer und Anzahl der Einsätze nach Artikel 181 Absatz 2 MIG;
+- [tab] <sup>3</sup> Die Gruppe Verteidigung berichtet dem VBS jährlich zuhanden der Sicherheitspolitischen Kommissionen beider Räte summarisch über:[^166]
+- a.[^167] den Zweck sowie die Dauer und Anzahl der Einsätze nach Artikel 181 Absatz 2 MIG;
 - b. die Art der verwendeten Überwachungsmittel;
-- c.[^161] die Art der Behörden, zugunsten derer die Einsätze erfolgt sind.
+- c.[^168] die Art der Behörden, zugunsten derer die Einsätze erfolgt sind.
 
 ###### Art. 75 Verdeckter Einsatz
 
 Überwachungsmittel dürfen verdeckt eingesetzt werden, wenn sonst die Erfüllung der Aufgaben gefährdet wäre; insbesondere:
 
 - a. wenn Informationen beschafft werden müssen, die bei einem offenen Einsatz nicht preisgegeben würden;
-- b.[^162] zum Schutz der Stellen und Personen, die die Überwachungsmittel einsetzen;
+- b.[^169] zum Schutz der Stellen und Personen, die die Überwachungsmittel einsetzen;
 - c. wenn ein offener Einsatz unmöglich ist.
 
 ###### Art. 76 Datenbekanntgabe
@@ -964,7 +998,11 @@ Als für die Strafverfolgung von Bedeutung gelten Daten über:
 
 Die Änderung bisherigen Rechts wird im Anhang 36 geregelt.
 
-###### Art. 77a[^163]
+###### Art. 77a[^170]
+
+###### Art. 77b[^171] Übergangsbestimmung zur Änderung vom 3. März 2023
+
+Bis zum 31. August 2026 muss die Protokollierung nach Artikel 2*c* nur erfolgen, wenn dies technisch möglich ist. Danach muss sie bei bestehenden Informationssystemen erst erfolgen, wenn deren Lebenszyklus endet.
 
 ###### Art. 78 Inkrafttreten
 
@@ -976,9 +1014,9 @@ Anhang 1
 
 (Art. 2*a*)
 
-# Für den Datenschutz verantwortliche Organe bei den Informationssystemen der Gruppe Verteidigung
+# Für den Datenschutz verantwortliche Organe <br>bei den Informationssystemen der Gruppe Verteidigung
 
-| Informationssystem |  | Bestimmungen MIG/MIV | Für den Datenschutz verantwortliches Organ |
+| Informationssystem |  | Bestimmungen MIG/MIV | Für den Datenschutz <br>verantwortliches Organ |
 |---|---|---|---|
 | PISA | Personalinformationssystem der Armee und des Zivilschutzes | Art. 12–17 MIG,<br>Art. 3–5 MIV,<br>Anhang 1*a* MIV | Kommando <br>Ausbildung <br>(Kdo Ausb) |
 | DIM | Informationssystem Dienstmanager | Art. 17*a*–17*f* MIG,<br>Art. 5*a* MIV,<br>Anhang 1*b* MIV | Armeestab (A Stab) |
@@ -1165,7 +1203,7 @@ Anhang 1a
 - 1.6.16 Abgabe, Hinterlegung, Rücknahme, Abnahme und Entzug der persönlichen Waffe sowie Übernahme ins Eigentum
 - 1.6.17 Abgabe, Rücknahme, Abnahme und Entzug der Leihwaffe
 - 1.6.18 die mit Abgabe, Hinterlegung, Abnahme und Entzug der persönlichen Waffe oder Leihwaffe zusammenhängenden Abklärungen und Umstände
-- 1.6.19 Meldungen der Zentralstelle nach Artikel 32*c* Absatz 4 WG[^164]
+- 1.6.19 Meldungen der Zentralstelle nach Artikel 32*c* Absatz 4 WG[^172]
 - 1.6.20 Militärische Fach- oder Fähigkeitsausweise, mit Jahr des Erwerbs oder der Erneuerung
 - 1.6.21 Erstmalige Verleihung einer Auszeichnung
 - 1.6.22 Kaderbeurteilung und -empfehlung Stufen II–IV und Z
@@ -1173,7 +1211,7 @@ Anhang 1a
 - 1.6.24 Integritätsprüfung mit Empfehlung (erfüllt/nicht erfüllt) und Datum der Prüfung von Angehörigen der Armee für die Funktion einer Truppenrechnungsführerin oder eines Truppenrechnungsführers
 - 1.6.25 Daten zur Ausstellung des militärischen Führerausweises sowie Ausschluss vom Erwerb oder Besitz eines militärischen Führerausweises
 - 1.6.26 Besondere Bezeichnung der Angehörigen der Armee, die Einsätze im Friedensförderungsdienst leisten
-- 1.6.27 Zugehörigkeit zu den nicht in Formationen Eingeteilten nach Artikel 6 der Verordnung vom 29. März 2017[^165] über die Strukturen der Armee
+- 1.6.27 Zugehörigkeit zu den nicht in Formationen Eingeteilten nach Artikel 6 der Verordnung vom 29. März 2017[^173] über die Strukturen der Armee
 - 1.6.28 Status der Erfüllung der ausserdienstlichen Schiesspflicht
 - 1.6.29 Aufgebot vor eine sanitarische Untersuchungskommission
 - 1.6.30 Verfügungen sanitarischer Untersuchungskommissionen über die Tauglichkeit samt medizinisch bedingter Waffenabgabe- oder Waffenbezugseinschränkung (R-Flag)
@@ -1212,10 +1250,10 @@ Anhang 1a
 - 1.8.11 Dienstuntauglichkeit
 - 1.8.12 Freistellung vom Militärdienst nach Artikel 61 MG; mit Angaben (Nummer, Bezeichnung/Name, Kontaktangaben) zur Gesuchstellerin oder zum Gesuchsteller
 - 1.8.13 Dispensation vom Assistenz- und Aktivdienst nach Artikel 145 MG, mit Angabe des Datums der Anordnung, der Nummer der Antragstellerin oder des Antragstellers und der unentbehrlichen Tätigkeit
-- 1.8.14 Zulassung zum Zivildienst nach Artikel 10 des Zivildienstgesetzes vom 6. Oktober 1995[^166]
+- 1.8.14 Zulassung zum Zivildienst nach Artikel 10 des Zivildienstgesetzes vom 6. Oktober 1995[^174]
 - 1.8.15 Aufhebung einer Zuweisung zu den nicht eingeteilten Doppelbürgern oder einer Befreiung von der Militärdienstpflicht
 - 1.8.16 Wiederzulassung zur Militärdienstpflicht
-- 1.8.17 Status als militärisches Personal, als Richterin oder Richter oder als Ersatzrichterin oder Ersatzrichter nach Militärstrafprozess vom 23. März 1979[^167]
+- 1.8.17 Status als militärisches Personal, als Richterin oder Richter oder als Ersatzrichterin oder Ersatzrichter nach Militärstrafprozess vom 23. März 1979[^175]
 - 1.8.18 Datum der Statusbegründung oder -änderung
 - 1.8.19 Einteilung in Einsatzgruppen im Zusammenhang mit der Funktionsbewertung
 
@@ -1228,11 +1266,11 @@ Anhang 1a
 - 1.9.5 Entscheide betreffend Nichtbewährung
 - 1.9.6 Gemeldete Daten über hängige Strafverfahren
 - 1.9.7 Daten aus Strafverfahren nach Artikel 14 Absatz 1 Buchstabe m MIG
-- 1.9.8 Ausschluss aus der Armee gestützt auf das Militärstrafgesetz vom 13. Juni 1927[^168]
+- 1.9.8 Ausschluss aus der Armee gestützt auf das Militärstrafgesetz vom 13. Juni 1927[^176]
 - 1.9.9 Degradation
 - 1.9.10 Antritt des Strafvollzuges und Entlassung aus dem Strafvollzug
 - 1.9.11 Datum des Urteils
-- 1.9.12 Aufgebotsstopp nach Artikel 34 oder 38 der Verordnung vom 22. November 2017[^169] über die Militärdienstpflicht
+- 1.9.12 Aufgebotsstopp nach Artikel 34 oder 38 der Verordnung vom 22. November 2017[^177] über die Militärdienstpflicht
 - 1.9.13 Meldungen nach Artikel 113 Absätze 7 und 8 MG
 
 ### 1.10 Zusatzdaten (mit Einwilligung der betroffenen Person)
@@ -1308,7 +1346,7 @@ B. Fallbericht
 - 2.1.8 Wohngemeinde*
 - 2.1.9 Heimatgemeinde(n)
 - 2.1.10 Heimatkanton(e)
-- 2.1.11 Staatsangehörigkeit (für Personen nach Art. 33 Abs. 1 Bst. d BZG[^170])
+- 2.1.11 Staatsangehörigkeit (für Personen nach Art. 33 Abs. 1 Bst. d BZG[^178])
 - 2.1.12 Muttersprache*
 - 2.1.13 Arbeitgeberin oder Arbeitgeber mit Adresse*
 - 2.1.14 Telefonnummer(n)*
@@ -1741,7 +1779,7 @@ Anhang 2
   - a. Name;
   - b. Vorname;
   - c. Adresse;
-  - d. AHV-Nummer[^171].
+  - d. AHV-Nummer[^179].
 - 2.
   Entscheide betreffend Tauglichkeit (Militär, bei Bedarf Zivilschutz), inklusive:
   - a. medizinische Begründung (wenn nicht uneingeschränkt militärdiensttauglich);
@@ -1870,7 +1908,7 @@ Anhang 6
 - 14. Zivilstand
 - 15. Resultate der Eignungsprüfungen mit Datum
 - 16. Daten über die Durchführung und das Ergebnis von Personensicherheitsüberprüfungen
-- 17. Daten nach den Artikeln 27 und 28 des Bundespersonalgesetzes vom 24. März 2000[^172]
+- 17. Daten nach den Artikeln 27 und 28 des Bundespersonalgesetzes vom 24. März 2000[^180]
 
 Zusätzlich bei einer Anstellung im Armee-Aufklärungsdetachement (AAD) 10, im Militärpolizei-Spezialdetachement oder im Stab Kommando Spezialkräfte (KSK):
 
@@ -1973,7 +2011,7 @@ Anhang 9
 - 9. Angaben zu den Arbeitsverhältnissen, insbesondere Arbeitsvertrag, Stellenbeschreibung oder auf einer Personalbeurteilung beruhende Entscheide
 - 10. von Partnerorganisationen abgegebene Qualifikationen der betreffenden Person
 - 11. Daten über die Durchführung und das Ergebnis der Personensicherheitsprüfung
-- 12. Daten nach den Artikeln 27 und 28 des Bundespersonalgesetzes vom 24. März 2000[^173]
+- 12. Daten nach den Artikeln 27 und 28 des Bundespersonalgesetzes vom 24. März 2000[^181]
 - 13. Daten, die von der betreffenden Person freiwillig gemeldet wurden
 - 14. Daten für den Verstorbenen- und Vermisstendienst
 - 15. Religionszugehörigkeit
@@ -2092,7 +2130,7 @@ Anhang 14
   - a. Daten über die zivile oder militärische Funktion und Ausbildung;
   - b. Daten über den Einsatz in der Armee und im Zivilschutz;
   - c. Daten über den militärischen Status sowie über die Zulassung zum Zivildienst;
-  - d. Daten nach Artikel 51 des Medizinalberufegesetzes vom 23. Juni 20061[^174], die für die Sicherstellung des medizinischen und technischen Betriebs von sanitäts- und veterinärdienstlichen Einrichtungen sowie der Rettungs- und Blutspendedienste des Gesundheitswesens unentbehrlich sind;
+  - d. Daten nach Artikel 51 des Medizinalberufegesetzes vom 23. Juni 20061[^182], die für die Sicherstellung des medizinischen und technischen Betriebs von sanitäts- und veterinärdienstlichen Einrichtungen sowie der Rettungs- und Blutspendedienste des Gesundheitswesens unentbehrlich sind;
   - e. Daten, die von der betreffenden Person freiwillig gemeldet wurden.
 - 4.
   Zivile und militärische Daten der Patientinnen und Patienten:
@@ -2309,7 +2347,7 @@ Anhang 23a
 - 33. Passwort
 - 34. Zutritts- und Zugangsberechtigungen
 - 35. Telefonie-Optionen (Wahlberechtigungen)
-- 36. Prüfstufe nach Artikel 9 Absatz 1 der Verordnung vom 4. März 2011[^175] über die Personensicherheitsprüfungen (PSPV) und Datum der Rechtskraft der einer zugangsberechtigten Person eröffneten Sicherheitserklärung nach Artikel 22 Absatz 1 Buchstabe a PSPV; Zeitpunkt der nächsten Wiederholung der Personensicherheitsprüfung nach Artikel 18 Absatz 1 PSPV
+- 36. Prüfstufe nach Artikel 9 Absatz 1 der Verordnung vom 4. März 2011[^183] über die Personensicherheitsprüfungen (PSPV) und Datum der Rechtskraft der einer zugangsberechtigten Person eröffneten Sicherheitserklärung nach Artikel 22 Absatz 1 Buchstabe a PSPV; Zeitpunkt der nächsten Wiederholung der Personensicherheitsprüfung nach Artikel 18 Absatz 1 PSPV
 - 37. Folgende biometrische Daten (Templates) einer Person: Handvenenmuster, Irisbild, Fingerabdruck
 
 Anhang 23b
@@ -2554,7 +2592,7 @@ Anhang 30
 - 12. Aufenthalt in der Schweiz seit
 - 13. Name und Vorname der Ehefrau oder des Ehemanns bzw. der Lebenspartnerin oder des Lebenspartners
 - 14. Funktion
-- 15. die für die Personensicherheitsprüfung erhobenen Daten nach Artikel 20 des Bundesgesetzes vom 21. März 1997[^176] über Massnahmen zur Wahrung der inneren Sicherheit
+- 15. die für die Personensicherheitsprüfung erhobenen Daten nach Artikel 20 des Bundesgesetzes vom 21. März 1997[^184] über Massnahmen zur Wahrung der inneren Sicherheit
 - 16. die Risikoanalyse
 - 17. Prüfergebnis (inklusive Prüfstufe und Erteilungs-/Verfalldatum)
 - 18. Geschäftskontrolle
@@ -2862,7 +2900,7 @@ Anhang 33d
 # Daten des MIL PLATTFORM
 
 - 1. Name, Vornamen, Initialen, Personalnummer, Arbeitgeberin oder Arbeitgeber, Geschäftsadresse, Privatadresse, Geschäfts-E-Mail, Geschäftstelefonnummer und AHV-Nummer der zugangsberechtigten Person
-- 2. Prüfstufe, Erteilungs- und Verfalldatum einer der zugangsberechtigten Person erteilten Sicherheitserklärung nach Artikel 22 Absatz 1 Buchstabe a PSPV[^177]
+- 2. Prüfstufe, Erteilungs- und Verfalldatum einer der zugangsberechtigten Person erteilten Sicherheitserklärung nach Artikel 22 Absatz 1 Buchstabe a PSPV[^185]
 - 3. über einen Handvenenscanner beim Zugang auf das MIL PLATTFORM erfasste biometrische Daten (Handvenenscan) der Person
 - 4. Template des Handvenenscans der zum MIL PLATTFORM zugangsberechtigten Person
 - 5. Zeitpunkt und Ort des erfolgten oder versuchten Zugangs einer Person zum MIL PLATTFORM sowie der dabei erfasste Handvenenscan (Logdaten)
@@ -3233,7 +3271,7 @@ ter
 - 19. Daten zur Schiessausbildung
 - 20. Schiessresultate
 - 21. Angaben zur Schiesspflichterfüllung
-- 22. Zulassung zur freiwilligen Teilnahme an Bundesübungen nach Artikel 12 der Schiessverordnung vom 5. Dezember 2003[^178]
+- 22. Zulassung zur freiwilligen Teilnahme an Bundesübungen nach Artikel 12 der Schiessverordnung vom 5. Dezember 2003[^186]
 - 23. Niederlassungsbewilligung sowie sonstige Bewilligungen und Bestätigungen, die nach Artikel 12 der Schiessverordnung vom 5. Dezember 2003 für die Zulassung zur freiwilligen Teilnahme an Bundesübungen erforderlich sind
 - 24. Daten, die von den betreffenden Personen freiwillig gemeldet wurden
 
@@ -3306,7 +3344,7 @@ Anhang 35d
 
 (Art. 72*h*<sup>bis</sup>)
 
-# Daten der Hilfsdatensammlungen
+# Daten der Hilfsdatenbanken
 
 - 1. Name
 - 2. Vorname
@@ -3340,7 +3378,7 @@ Anhang 35f
 
 # Daten des PSB
 
-Folgende Daten des IPDM gemäss Anhang 3 der Verordnung vom 22. November 2017[^179] über den Schutz von Personendaten des Bundespersonals werden im PSB bearbeitet und aus dem IPDM bezogen:
+Folgende Daten des IPDM gemäss Anhang 3 der Verordnung vom 22. November 2017[^187] über den Schutz von Personendaten des Bundespersonals werden im PSB bearbeitet und aus dem IPDM bezogen:
 
 - – Personalmassnahmen
 - – Organisatorische Zuordnung
@@ -3411,7 +3449,7 @@ Anhang 36
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^180]
+…[^188]
 
 [^1]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^2]: SR 510.91
@@ -3422,174 +3460,182 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^7]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^8]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^9]: SR 172.010.59
-[^10]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018 (AS 2018 641). Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^10]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018 (AS 2018 641). Fassung gemäss Anhang 2 Ziff. II 63 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^11]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^12]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
 [^13]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^14]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^15]: Tritt am 1. Sept. 2023 in Kraft (AS 2023 133).
+[^15]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. Sept. 2023 (AS 2023 133).
 [^16]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^17]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^18]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
+[^17]: Fassung gemäss Ziff. II der V vom 3. März 2023, in Kraft seit 1. Sept. 2023 (AS 2023 133).
+[^18]: Fassung gemäss Ziff. II der V vom 3. März 2023, in Kraft seit 1. Sept. 2023 (AS 2023 133).
 [^19]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
 [^20]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
-[^21]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
-[^22]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^23]: Ausdruck gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133). Diese Änd. wurde im ganzen Erlass, ausser in Artikel 1 und in Anhang 35f vorgenommen.
-[^24]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^25]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^21]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^22]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
+[^23]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
+[^24]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^25]: Ausdruck gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133). Diese Änd. wurde im ganzen Erlass, ausser in Artikel 1 und in Anhang 35f vorgenommen.
 [^26]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^27]: SR 514.54
-[^28]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^29]: Fassung gemäss Anhang Ziff. 1 der V vom 17. Dez. 2014, in Kraft seit 1. Jan. 2017 (AS 2015 195, 2016 4331).
-[^30]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^31]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^32]: Fassung gemäss Ziff. I 5 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^33]: Aufgehoben durch Ziff. I 5 der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5971).
-[^34]: Ausdruck Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641). Die Änd. wurde im ganzen Erlass berücksichtigt.
-[^35]: Ausdruck gemäss Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2101). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^36]: Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
-[^37]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^38]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^39]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^40]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^27]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^28]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^29]: SR 514.54
+[^30]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^31]: Fassung gemäss Anhang Ziff. 1 der V vom 17. Dez. 2014, in Kraft seit 1. Jan. 2017 (AS 2015 195, 2016 4331).
+[^32]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^33]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^34]: Fassung gemäss Ziff. I 5 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^35]: Aufgehoben durch Ziff. I 5 der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 5971).
+[^36]: Ausdruck Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^37]: Ausdruck gemäss Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2101). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^38]: Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
+[^39]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^40]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
 [^41]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^42]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^43]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^44]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^45]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^46]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
-[^47]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^48]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^49]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^50]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^51]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^52]: SR 510.215
-[^53]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^54]: Ausdruck Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^45]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^46]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^47]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^48]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
+[^49]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
+[^50]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
+[^51]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^52]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^53]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^54]: SR 510.215
 [^55]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^56]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^57]: Ausdruck Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641). Die Änd. wurde im ganzen Erlass berücksichtigt.
-[^58]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^59]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^60]: Eingefügt durch Anhang 4 Ziff. I der V vom 26. Okt. 2011 über den Schutz von Personendaten des Bundespersonals (AS 2011 5589). Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
+[^56]: Ausdruck Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^57]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^58]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
+[^59]: Ausdruck Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^60]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^61]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^62]: Ausdruck Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641). Die Änd. wurde im ganzen Erlass berücksichtigt.
+[^62]: Eingefügt durch Anhang 4 Ziff. I der V vom 26. Okt. 2011 über den Schutz von Personendaten des Bundespersonals (AS 2011 5589). Fassung gemäss Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
 [^63]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^64]: Aufgehoben durch Ziff. I der V vom 26. Juni 2013, mit Wirkung seit 1. Aug. 2013 (AS 2013 2209).
+[^64]: Ausdruck Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641). Die Änd. wurde im ganzen Erlass berücksichtigt.
 [^65]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^66]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^67]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 2035). Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^68]: Fassung gemäss Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2101).
-[^69]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^70]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^66]: Aufgehoben durch Ziff. I der V vom 26. Juni 2013, mit Wirkung seit 1. Aug. 2013 (AS 2013 2209).
+[^67]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^68]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^69]: Eingefügt durch Ziff. I der V vom 20. Mai 2020 (AS 2020 2035). Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
+[^70]: Fassung gemäss Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2101).
 [^71]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^72]: Fassung gemäss Anhang 8 Ziff. II 4 der V vom 22. Nov. 2017 über den Schutz von Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
+[^72]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
 [^73]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^74]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^75]: Aufgehoben durch Ziff. I der V vom 26. Juni 2013, mit Wirkung seit 1. Aug. 2013 (AS 2013 2209).
-[^76]: Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 641).
-[^77]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^78]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
-[^79]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^80]: SR 172.010.59
-[^81]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^82]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^83]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^84]: SR 172.010.59
-[^85]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^86]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^87]: SR 172.010.59
+[^74]: Fassung gemäss Anhang 8 Ziff. II 4 der V vom 22. Nov. 2017 über den Schutz von Personendaten des Bundespersonals, in Kraft seit 1. Jan. 2018 (AS 2017 7271).
+[^75]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^76]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^77]: Aufgehoben durch Ziff. I der V vom 26. Juni 2013, mit Wirkung seit 1. Aug. 2013 (AS 2013 2209).
+[^78]: Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 641).
+[^79]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
+[^80]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
+[^81]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^82]: SR 172.010.59
+[^83]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^84]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^85]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^86]: SR 172.010.59
+[^87]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
 [^88]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^89]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^89]: SR 172.010.59
 [^90]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^91]: SR 172.010.59
-[^92]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^93]: Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
-[^94]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^95]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^91]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^92]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^93]: SR 172.010.59
+[^94]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
+[^95]: Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
 [^96]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
 [^97]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^98]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^99]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^100]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^101]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^98]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^99]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^100]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^101]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
 [^102]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^103]: Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
-[^104]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
-[^105]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^106]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^107]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
-[^108]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^109]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^103]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^104]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^105]: Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
+[^106]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
+[^107]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^108]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^109]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
 [^110]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^111]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^112]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^113]: Eingefügt durch Ziff. I der V vom 6. Juli 2011 (AS 2011 3323). Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 641).
-[^114]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^115]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^116]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^117]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^118]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^119]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^111]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^112]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^113]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^114]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
+[^115]: Eingefügt durch Ziff. I der V vom 6. Juli 2011 (AS 2011 3323). Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 641).
+[^116]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^117]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^118]: Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
+[^119]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
 [^120]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^121]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018 (AS 2018 641). Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^122]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^123]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Fassung gemäss Ziff. I 1 der V vom 25. Jan. 2017 über die Militärdienstpflicht im Übergang zur Weiterentwicklung der Armee, in Kraft seit 1. Juli 2017 (AS 2017 487).
-[^124]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^125]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^121]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^122]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^123]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018 (AS 2018 641). Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^124]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^125]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Fassung gemäss Ziff. I 1 der V vom 25. Jan. 2017 über die Militärdienstpflicht im Übergang zur Weiterentwicklung der Armee, in Kraft seit 1. Juli 2017 (AS 2017 487).
 [^126]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^127]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^128]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^129]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^130]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^131]: Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
-[^132]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^133]: Eingefügt durch Anhang Ziff. 1 der V vom 17. Dez. 2014 (AS 2015 195). Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^134]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^135]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^136]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^137]: Eingefügt durch Ziff. I der V vom 6. Juli 2011 (AS 2011 3323). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^131]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^132]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^133]: Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
+[^134]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^135]: Eingefügt durch Anhang Ziff. 1 der V vom 17. Dez. 2014 (AS 2015 195). Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
+[^136]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^137]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^138]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^139]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^140]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
-[^141]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018 (AS 2018 641). Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^142]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^143]: Eingefügt durch Ziff. I der V vom 6. Juli 2011 (AS 2011 3323). Aufgehoben durch Ziff. I der V vom 20. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2035).
-[^144]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 641).
-[^145]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 641).
-[^146]: Eingefügt durch Ziff. I der V vom 10. Juni 2016 (AS 2016 2101). Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^147]: Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
-[^148]: Ausdruck gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^149]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^150]: Eingefügt durch Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2101).
-[^151]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^152]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^153]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^154]: SR 172.010.59
-[^155]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^156]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^157]: SR 172.010.331
-[^158]: Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 641).
-[^159]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
-[^160]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
-[^161]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
-[^162]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
-[^163]: Eingefügt durch Anhang Ziff. 1 der V vom 17. Dez. 2014 (AS 2015 195, 2016 4331). Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
-[^164]: SR 514.54
-[^165]: SR 513.11
-[^166]: SR 824.0
-[^167]: SR 322.1
-[^168]: SR 321.0
-[^169]: SR 512.21
-[^170]: SR 520.1
-[^171]: Ausdruck gemäss Anhang Ziff. II 18 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^172]: SR 172.220.1
-[^173]: SR 172.220.1
-[^174]: SR 811.11
-[^175]: SR 120.4
-[^176]: SR 120
-[^177]: SR 120.4
-[^178]: SR 512.31
-[^179]: SR 172.220.111.4
-[^180]: Die Änderungen können unter AS 2009 6667 konsultiert werden.
+[^139]: Eingefügt durch Ziff. I der V vom 6. Juli 2011 (AS 2011 3323). Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^140]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^141]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^142]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641).
+[^143]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018 (AS 2018 641). Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^144]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^145]: Eingefügt durch Ziff. I der V vom 6. Juli 2011 (AS 2011 3323). Aufgehoben durch Ziff. I der V vom 20. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2035).
+[^146]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 641).
+[^147]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 641).
+[^148]: Eingefügt durch Ziff. I der V vom 10. Juni 2016 (AS 2016 2101). Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
+[^149]: Eingefügt durch Ziff. I der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2209).
+[^150]: Fassung gemäss Anhang 2 Ziff. II 63 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^151]: Fassung gemäss Anhang 2 Ziff. II 63 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^152]: Fassung gemäss Anhang 2 Ziff. II 63 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^153]: Ausdruck gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 641). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^154]: Fassung gemäss Anhang 2 Ziff. II 63 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^155]: Fassung gemäss Anhang 2 Ziff. II 63 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^156]: Eingefügt durch Ziff. I der V vom 26. Juni 2013 (AS 2013 2209). Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
+[^157]: Eingefügt durch Ziff. I der V vom 10. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2101).
+[^158]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^159]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^160]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^161]: SR 172.010.59
+[^162]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^163]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^164]: SR 172.010.331
+[^165]: Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 641).
+[^166]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
+[^167]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
+[^168]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
+[^169]: Fassung gemäss Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2035).
+[^170]: Eingefügt durch Anhang Ziff. 1 der V vom 17. Dez. 2014 (AS 2015 195, 2016 4331). Aufgehoben durch Ziff. I der V vom 3. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 133).
+[^171]: Eingefügt durch Ziff. I der V vom 3. März 2023, in Kraft seit 1. Sept. 2023 (AS 2023 133).
+[^172]: SR 514.54
+[^173]: SR 513.11
+[^174]: SR 824.0
+[^175]: SR 322.1
+[^176]: SR 321.0
+[^177]: SR 512.21
+[^178]: SR 520.1
+[^179]: Ausdruck gemäss Anhang Ziff. II 18 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^180]: SR 172.220.1
+[^181]: SR 172.220.1
+[^182]: SR 811.11
+[^183]: SR 120.4
+[^184]: SR 120
+[^185]: SR 120.4
+[^186]: SR 512.31
+[^187]: SR 172.220.111.4
+[^188]: Die Änderungen können unter AS 2009 6667 konsultiert werden.
