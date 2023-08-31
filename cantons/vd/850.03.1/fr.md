@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.03.1"
 title: "RÈGLEMENT d'application de la loi du 9 novembre 2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2020-10-07"
-source: "https://www.lexfind.ch/tolv/211286/fr"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/233046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24296"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 07.10.2020 (Actuelle)
-Document généré le : 01.01.2022
+Entrée en vigueur dès le 01.09.2023 (Actuelle)
+Document généré le : 12.12.2023
 
 RÈGLEMENT
 850.03.1
@@ -744,7 +744,7 @@ des articles 14 à 24 du présent règlement avec effet au 1er août 2013, ainsi
 circonstancielles d'offre d'accueil de jour des enfants au sens de l'article 2, alinéa 1, lettre b) de la loi,
 pour lesquelles l'entrée en vigueur est fixée au 1er août 2025.
 
-Annexes 11
+Annexes 11, 12
 1. Annexe accès RLHPS
 
 Modifié par le règlement du 26.06.2013 entré en vigueur le 01.07.2013
@@ -759,6 +759,7 @@ Modifié par le règlement du 17.02.2016 entré en vigueur le 01.03.2016
 Modifié par le règlement du 13.12.2017 entré en vigueur le 01.01.2018
 10 Modifié par le règlement du 05.06.2019 entré en vigueur le 01.07.2019
 11 Modifié par le règlement du 07.10.2020 entré en vigueur le 07.10.2020
+12 Modifié par le règlement du 06.12.2023 entré en vigueur le 01.09.2023
 2
 3
 
@@ -766,259 +767,249 @@ Modifié par le règlement du 13.12.2017 entré en vigueur le 01.01.2018
 
 Annexe accès RLHPS
 
+OV
+AM
+BR
+AP
+A
+Un
+ité
+log
 em
+OC
+en
+tS
+BE
+GDIN
+Ag
+T:
+en
+AIL
+ce
+sd
+'as
+Co
+su
+mm
+ran
+un
+ce
+e
+ss
+sA
+DG
+oc
+IL
+CS
+iale
+-A
+s
+p
+ha
+Un
+gi
+ité
+log
+em
+SP
 en
 Jb
 tS
-ure
-GDI
+Gure
+DIN
 a
 ud
-As
-NT
-s is
+SC
+T:
 es
-:A
-ta n
+TP
+Aid
 co
-id e
+eà
 ntr
+ibu
+la
+Ag
+t
+pie
+ion
+en
 ce
-àl
-i
-Au
-bu
-j
-ap
-u
-d
-tio
-to r
-ic ia
-ie r
-ns
-ité
-re
-i
-r
-; re
+rre
+s
+;
 sd
+r
 e
 sp
+'as
+As
+on
+su
+sis
+sa
+ran
+tan
+ble
+ce
+ce
+ss
+div
+Au
+jud
+o
+isio
+tor
+c
+i
+c
+i
+ale
+iair
+nU
+ité
+s
+sd
+e
+LF
 'ap
 CR
-on
-p li
-D
-sa
-ca
--G
-b le
+p
+Dlica
+Ge
 tio
-es
 nd
-d iv
+stio
 Au
-tio
-e
-n
-is io
-to r
-n
-l
-a
-a
+el
+nn
+tor
+al
+air
 ité
-nU
-l
-i
-o
-r
+oi
 es
 se
-is
-LF
-ur
-PC
-to
+su
+P
+r l'a
+t
 OA
-l'ac
-rga
-Fa
+CF
+org
+ctio
 IV
-tio
+a
+a
 m
-n is
+nis
 D:
 ns
 et
 me
+oc
 AM
 ren
-oc
+s
 Ge
-sa
-IN
-ia l
-te s ti
-H
-p
-ev
-p li
-po
-on
-q
-au
-nt
-na
+iale
+INH
+ap
+t
+e
+stio
+-po
+pliq
+va
+nn
+ud
+n
 u
-a
-do
-ir e
-nt
+t
+an
+air
+ois
 Co
-is e
-l'ai
-A ll
+t l'a
+eA
+e(
 mm
-(LA
-o
-d
-ca
-ee
-un
+ide
+LA
+lloc
 SV
-tio
+un
+a
 e
 t
-le
-ns
-Ré
-dé
-)
-m
-lé g
-se
-ma
-a
-au
-int
-ué
-te r
-ie n
-xd
+t
+i
 es
-n
-ité
+)
+on
+l
+e
+Ré
+sm
+m
+d
+é
+a
+se
+lég
+int
+ate
+au
+i
+u
+e
+r
+ée
+xd
+nà
+nit
+sa
+éC
 'ac
-A id
-àd
-CC
+do
+ide
 cu
-eà
-om
-e il
-VD
-icil
+CV
+mi
+eil
+cile
+à
+D
 la
 de
-e(
+(LA
 pie
 jou
-LA
 r
+PR
 re
 rd
-PR
-es
 AM
+es
 en
 S)
-fa n
+fan
 ts
 
-Prestations Circonstancielles & Vitales
-Intermédiaires
+Accès des autorités et autres instances d'application aux données du SI RDU (art. 15, al. 1er RLHPS)
 
-es
+O = Oui
 
-ACV
-
-ss
-oc
-
-ia l
-ce
-
-log
-
-ité
-
-CS
--A
-
-ph
-
-ag
-
-i
-
-ran
-su
-
-A IL
-es
-DG
-
-mm
-un
-
-'as
-Co
-
-ce
-sd
-en
-Ag
+N = Non
 
 Prestations catégorielles
 ACV
 Interm.
 
-SP
+ACV
 
-A IL
-T:
-IN
-GD
-tS
-en
-log
-
-BE
-
-OC
-
-ité
-Un
-
-AP
-A
-
-em
-
-N = Non
-
-BR
-
-AM
-OV
-
-O = Oui
-
-Un
-
-Accès des autorités et autres instances d'application aux données du SI RDU (art. 15, al. 1er RLHPS)
+Prestations Circonstancielles & Vitales
+Intermédiaires
 
 Données civiles
 Accès aux données en provenance de RCPers
@@ -1075,7 +1066,12 @@ O
 O
 O
 
-Données financières et documents justificatifs
+O
+O
+
+O
+O
+
 Accès aux informations de base de la dernière taxation (1)
 Actualisation financière possible
 Accès aux informations détaillées de la dernière taxation (2)
@@ -1141,6 +1137,20 @@ O
 
 O
 N
+O
+O
+O
+O
+
+O
+N
+O
+O
+O
+O
+
+O
+O
 O
 O
 O
@@ -1247,6 +1257,10 @@ N
 O
 N
 
+O
+N
+O
+
 N
 O
 N
@@ -1256,8 +1270,8 @@ O
 N
 
 N
-N
 O
+N
 
 N
 N
@@ -1274,5 +1288,11 @@ O
 N
 N
 O
+
+N
+N
+O
+
+Données financières
 
 (1) et (2) en référence à l'article 14, alinéa 2 RLHPS
