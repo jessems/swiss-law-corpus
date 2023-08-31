@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordonnance du Conseil des EPF du 18 septembre 2003 sur le corps professoral des écoles polytechniques fédérales (Ordonnance sur le corps professoral des EPF)"
 lang: "fr"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-2003-747-20220801-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2003-747-20230901-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du Conseil des EPF<br>sur le corps professoral <br>des écoles polyte
 
 (Ordonnance sur le corps professoral des EPF)
 
-du 18 septembre 2003 (Etat le 1<sup>er</sup> août 2022)
+du 18 septembre 2003 (État le 1<sup>er</sup> septembre 2023)
 
 Approuvée par le Conseil fédéral le 26 novembre 2003
 
@@ -35,8 +35,7 @@ La présente ordonnance règle les conditions d’emploi des membres ci-dessous 
 
 - a. professeurs ordinaires;
 - b. professeurs associés;
-
-c. professeurs assistants.
+- c. professeurs assistants.
 
 <sup>2</sup> L’engagement de professeurs soumis au droit privé est réglé par le code des obligations[^5].
 
@@ -127,13 +126,13 @@ Ils doivent obtenir l’autorisation préalable du président de l’EPF:
 
 <sup>1</sup> Le Conseil des EPF nomme les professeurs sur proposition du président de l’EPF.
 
-<sup>2</sup> La proposition est accompagnée:
+<sup>2</sup>
 
-a. d’un rapport sur le candidat;
+La proposition est accompagnée:
 
-b. d’un rapport sur la procédure de sélection;
-
-c. du projet de contrat de travail établi lors des négociations préalables.
+- a. d’un rapport sur le candidat;
+- b. d’un rapport sur la procédure de sélection;
+- c. du projet de contrat de travail établi lors des négociations préalables.
 
 <sup>3</sup> Le président de l’EPF constitue en général une commission chargée d’élaborer la proposition. Une proposition peut exceptionnellement être soumise au Conseil des EPF par voie d’appel.
 
@@ -141,11 +140,12 @@ c. du projet de contrat de travail établi lors des négociations préalables.
 
 <sup>1</sup> Une fois le professeur nommé, le Conseil des EPF conclut avec lui un contrat de travail écrit.
 
-<sup>2</sup> Le contrat de travail contient notamment:
+<sup>2</sup>
 
-a. la description du domaine d’enseignement et de recherche;
+Le contrat de travail contient notamment:
 
-b. le montant du salaire initial;
+- a. la description du domaine d’enseignement et de recherche;
+- b. le montant du salaire initial.
 
 <sup>3</sup> Il règle une éventuelle participation de l’employeur au rachat d’années d’assurance à la caisse fédérale de pension (PUBLICA).[^12]
 
@@ -477,27 +477,27 @@ Ils doivent communiquer:
 
 # Section 8 Protection des données relatives aux personnes et à leur santé
 
-###### Art. 33
+###### Art. 33[^72]
 
-Les art. 59 à 61 Opers-EPF[^72] sont applicables à la protection des données relatives aux personnes et à leur santé.
+L’ordonnance du 8 décembre 2022 sur la protection des données personnelles dans le domaine des EPF[^73] est applicable à la protection des données relatives aux personnes et à leur santé.
 
 # Section 9 Dispositions de procédure
 
 ###### Art. 34 Prescription
 
-Les délais de prescription des droits découlant des rapports de travail se fondent sur les art. 127 et 128 du code des obligations[^73].
+Les délais de prescription des droits découlant des rapports de travail se fondent sur les art. 127 et 128 du code des obligations[^74].
 
 ###### Art. 35 Recours internes
 
 <sup>1</sup> Un recours peut être formé auprès de la Commission de recours des EPF contre les décisions des organes des EPF.
 
-<sup>2</sup> Les décisions du Conseil des EPF et de la Commission de recours interne des EPF peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.[^74]
+<sup>2</sup> Les décisions du Conseil des EPF et de la Commission de recours interne des EPF peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.[^75]
 
-<sup>3</sup> La procédure de recours se fonde sur la loi fédérale du 20 décembre 1968 sur la procédure administrative[^75].
+<sup>3</sup> La procédure de recours se fonde sur la loi fédérale du 20 décembre 1968 sur la procédure administrative[^76].
 
-###### Art. 36[^76] Manquements aux obligations professionnelles
+###### Art. 36[^77] Manquements aux obligations professionnelles
 
-Les art. 58 à 58*b* Opers-EPF[^77] s’appliquent en cas de manquement aux obligations professionnelles.
+Les art. 58 à 58*b* Opers-EPF[^78] s’appliquent en cas de manquement aux obligations professionnelles.
 
 # Section 10 Dispositions transitoires
 
@@ -507,7 +507,7 @@ Les art. 58 à 58*b* Opers-EPF[^77] s’appliquent en cas de manquement aux obli
 
 <sup>2</sup> Sur proposition du président de l’EPF, le conseil des EPF soumet avant le 15 janvier 2004 aux professeurs ordinaires, aux professeurs associés et aux professeurs assistants un contrat de travail écrit selon l’art. 8 LPers, et leur imparti un délai de signature de deux mois au moins.
 
-<sup>3</sup> Si aucun contrat de travail écrit conforme aux dispositions de l’art. 7 de la présente ordonnance n’a été conclu au 30 juin 2004 au plus tard, le Conseil des EPF résilie les rapports de travail avant le 31 décembre 2004, avec effet au 30 juin 2005 au plus tard, par un contrat écrit de résiliation ou par une décision. L’art. 13 ne s’applique pas.[^78]
+<sup>3</sup> Si aucun contrat de travail écrit conforme aux dispositions de l’art. 7 de la présente ordonnance n’a été conclu au 30 juin 2004 au plus tard, le Conseil des EPF résilie les rapports de travail avant le 31 décembre 2004, avec effet au 30 juin 2005 au plus tard, par un contrat écrit de résiliation ou par une décision. L’art. 13 ne s’applique pas.[^79]
 
 ###### Art. 38 Maintien du droit en vigueur
 
@@ -525,7 +525,7 @@ Le droit en vigueur s’applique sans changement jusqu’au 31 mars 2004 aux rap
 
 La durée des rapports de service antérieurs des professeurs assistants est prise en compte dans le calcul de la durée maximale autorisée de leur emploi.
 
-###### Art. 40a[^79] Dispositions transitoires concernant la modification du 29 juin 2005
+###### Art. 40a[^80] Dispositions transitoires concernant la modification du 29 juin 2005
 
 <sup>1</sup> Le président de l’EPF fixe la date de la mise en application des art. 4*a* et 17. La date limite est le 1<sup>er</sup> janvier 2008.
 
@@ -608,11 +608,12 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2004.
 [^69]: Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008 (RO 2008 2291). Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 10 mars 2022, approuvée par le CF le 29 juin 2022, en vigueur depuis le 1er août 2022 (RO 2022 398).
 [^70]: RS 831.441.1
 [^71]: Introduit par le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^72]: RS 172.220.113
-[^73]: RS 220
-[^74]: Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^75]: RS 172.021
-[^76]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
-[^77]: RS 172.220.113
-[^78]: RO 2004 725
-[^79]: Introduit par le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
+[^72]: Nouvelle teneur selon l’art. 49 ch. 2 de l’O du 8 déc. 2022 sur la protection des données personnelles dans le domaine des EPF, approuvée par le CF le 22 fév. 2023, en vigueur depuis le 1er sept. 2023 (RO 2023 124).
+[^73]: RS 172.220.113.42
+[^74]: RS 220
+[^75]: Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^76]: RS 172.021
+[^77]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
+[^78]: RS 172.220.113
+[^79]: RO 2004 725
+[^80]: Introduit par le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
