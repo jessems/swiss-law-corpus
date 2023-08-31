@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordinanza del 29 aprile 2015 concernente la lotta contro le malattie trasmissibili dell'essere umano (Ordinanza sulle epidemie, OEp)"
 short: "OEp"
 lang: "it"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20230401-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la lotta contro le malattie trasmissibili <br>dell’es
 
 (Ordinanza sulle epidemie, OEp)
 
-del 29 aprile 2015 (Stato 1° aprile 2023)
+del 29 aprile 2015 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1122,7 +1122,7 @@ Distruggono i seguenti documenti e dati dopo la valutazione, ma al più tardi do
 
 <sup>3</sup> Le autorità esecutive che utilizzano il sistema d’informazione sono responsabili nel loro ambito dell’attuazione dei provvedimenti di cui al capoverso 2. I Cantoni adottano provvedimenti organizzativi e tecnici per impedire ogni trattamento non autorizzato nonché la sottrazione dei dati.
 
-###### Art. 90 Struttura del sistema d’informazione e contenuto delle raccolte di dati
+###### Art. 90 Struttura e contenuto del sistema d’informazione[^40]
 
 <sup>1</sup>
 
@@ -1131,7 +1131,7 @@ Il sistema d’informazione si compone:
 - a. del sistema «dichiarazioni»;
 - b. del modulo «gestione dei contatti».
 
-<sup>2</sup> Il modulo «gestione dei contatti» è integrato come modulo a sé stante nel Sistema d’informazione e d’impiego del Servizio sanitario coordinato di cui all’articolo 35 dell’ordinanza del 16 dicembre 2009[^40] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS.[^41]
+<sup>2</sup> Il modulo «gestione dei contatti» è integrato come modulo a sé stante nel Sistema d’informazione e d’impiego del Servizio sanitario coordinato di cui all’articolo 35 dell’ordinanza del 16 dicembre 2009[^41] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS.[^42]
 
 <sup>3</sup> Il sistema «dichiarazioni» contiene i dati sulle osservazioni soggette all’obbligo di dichiarazione.
 
@@ -1183,7 +1183,7 @@ La registrazione dei dati di cui al capoverso 1 si effettua solo se le seguenti 
 Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguenti persone hanno accesso al sistema «dichiarazioni»:
 
 - a. i collaboratori della divisione Malattie trasmissibili dell’UFSP;
-- a<sup>bis</sup>.[^42] ...
+- a<sup>bis</sup>.[^43] ...
 - b. mediante procedura di richiamo: i medici cantonali e i collaboratori dei servizi medici cantonali.
 
 <sup>2</sup> Le persone con diritto di accesso possono leggere, registrare, modificare e cancellare dati nel sistema «dichiarazioni».
@@ -1198,7 +1198,7 @@ Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguen
 
 - a. i collaboratori della Divisione malattie trasmissibili dell’UFSP;
 - b. mediante procedura di richiamo: i medici cantonali e i collaboratori dei servizi medici cantonali;
-- c.[^43] mediante procedura di richiamo: i collaboratori del Servizio sanitario coordinato e del Servizio medico militare.
+- c.[^44] mediante procedura di richiamo: i collaboratori del Servizio sanitario coordinato e del Servizio medico militare.
 
 <sup>2</sup> Le persone con diritto di accesso possono leggere, registrare, modificare e cancellare dati nel modulo «gestione dei contatti».
 
@@ -1210,13 +1210,13 @@ Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguen
 
 <sup>2</sup> I diritti di accesso e i provvedimenti necessari a garantire la protezione dei dati devono essere stabiliti nell’ambito del mandato.
 
-###### Art. 96 Sicurezza dei dati
+###### Art. 96[^45] Sicurezza dei dati
 
-Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^44] relativa alla legge federale sulla protezione dei dati.
+Per garantire la sicurezza dei dati si applicano gli articoli 1–4 e 6 dell’ordinanza del 31 agosto 2022[^46] sulla protezione dei dati.
 
 ###### Art. 97 Verbalizzazione
 
-Gli accessi al sistema d’informazione sono costantemente verbalizzati. Le verbalizzazioni sono conservate per un anno.
+Gli accessi al sistema d’informazione sono costantemente verbalizzati. Le verbalizzazioni sono conservate per un anno. Le verbalizzazioni sono conservate per un anno separatamente dal sistema in cui sono trattati i dati personali.[^47]
 
 ###### Art. 98 Conservazione dei dati per l’identificazione delle persone
 
@@ -1284,7 +1284,7 @@ I Cantoni sorvegliano l’osservanza:
 
 <sup>1</sup> Le autorità esecutive cantonali e federali collaborano tra loro nell’ambito delle loro competenze, in particolare negli ambiti della preparazione, dell’informazione, dell’individuazione e della sorveglianza di malattie, dei provvedimenti nel trasporto internazionale di viaggiatori e della collaborazione internazionale.
 
-<sup>2</sup> La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI[^45].
+<sup>2</sup> La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI[^48].
 
 ###### Art. 104 Rapporto
 
@@ -1323,15 +1323,15 @@ L’UFSP collabora con le competenti autorità della Confederazione e dei Canton
 
 Sono abrogate le seguenti ordinanze:
 
-- 1. ordinanza del 20 novembre 2002[^46] concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
-- 2. ordinanza del 27 aprile 2005[^47] sulla pandemia d’influenza;
-- 3. ordinanza del 17 giugno 1974[^48] concernente il Servizio sanitario di confine;
-- 4. ordinanza del DFI del 9 dicembre 2005[^49] concernente i provvedimenti del Servizio sanitario di confine;
-- 5. ordinanza del DFI del 15 dicembre 2003[^50] per impedire l’introduzione di malattie infettive emergenti;
-- 6. ordinanza del 22 dicembre 1976[^51] sulle vaccinazioni gratuite;
-- 7. ordinanza del 13 gennaio 1999[^52] sulla dichiarazione;
-- 8. ordinanza del 2 dicembre 1985[^53] concernente l’assegnazione di sussidi per la lotta contro le malattie;
-- 9. ordinanza del 17 giugno 1974[^54] concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di quest’ultimo.
+- 1. ordinanza del 20 novembre 2002[^49] concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
+- 2. ordinanza del 27 aprile 2005[^50] sulla pandemia d’influenza;
+- 3. ordinanza del 17 giugno 1974[^51] concernente il Servizio sanitario di confine;
+- 4. ordinanza del DFI del 9 dicembre 2005[^52] concernente i provvedimenti del Servizio sanitario di confine;
+- 5. ordinanza del DFI del 15 dicembre 2003[^53] per impedire l’introduzione di malattie infettive emergenti;
+- 6. ordinanza del 22 dicembre 1976[^54] sulle vaccinazioni gratuite;
+- 7. ordinanza del 13 gennaio 1999[^55] sulla dichiarazione;
+- 8. ordinanza del 2 dicembre 1985[^56] concernente l’assegnazione di sussidi per la lotta contro le malattie;
+- 9. ordinanza del 17 giugno 1974[^57] concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di quest’ultimo.
 
 ###### Art. 108 Disposizioni transitorie
 
@@ -1339,7 +1339,7 @@ Sono abrogate le seguenti ordinanze:
 
 <sup>2</sup> Le precedenti autorizzazioni a eseguire vaccinazioni contro la febbre gialla rimangono valide fino alla scadenza, tuttavia al massimo due anni dall’entrata in vigore della presente ordinanza.
 
-###### Art. 108a[^55] Disposizioni transitorie relative alla modifica del 24 agosto 2022
+###### Art. 108a[^58] Disposizioni transitorie relative alla modifica del 24 agosto 2022
 
 Le fatture collettive di cui all’articolo 64*h* capoverso 1 e 64*j* capoverso 1 devono essere trasmesse per la prima volta alle autorità cantonali competenti entro la fine di dicembre 2022.
 
@@ -1371,7 +1371,7 @@ Allegato 1
 - 3.
   Assume i costi soltanto se i medicamenti sono:
   - a.
-    prescritti dai seguenti fornitori di prestazioni secondo la LAMal[^56]:
+    prescritti dai seguenti fornitori di prestazioni secondo la LAMal[^59]:
     - 1. medici,
     - 2. ospedali;
   - b.
@@ -1439,20 +1439,23 @@ Allegato 2
 [^37]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta modifica è tenuto conto in tutto il presente testo.
 [^38]: RS 0.818.61
 [^39]: RS 811.11
-[^40]: RS 510.911
-[^41]: Nuovo testo giusta l’all. n. 9 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
-[^42]: Introdotta dal n. III dell’O del 18 nov. 2020, in vigore fino al 30 giu. 2022 (RU 2020 4733). Abrogata dall’art. 6 dell’O del 30 mar. 2022 sulla sospensione del sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e del sistema di segnalazione di un possibile contagio da coronavirus SARS CoV-2 durante una manifestazione, con effetto dal 1° apr. 2022 (RU 2022 207).
-[^43]: Nuovo testo giusta il n. II 3 dell’O del 23 set.2022, in vigore dal 1° gen. 2023 (RU 2022 570).
-[^44]: RS 235.11
-[^45]: RS 0.818.103
-[^46]: [RU 2002 3902]
-[^47]: [RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
-[^48]: [RU 1974 1103, 2003 4837]
-[^49]: [RU 2005 6643]
-[^50]: [RU 2003 4839, 2009 2805]
-[^51]: [RU 1976 2820]
-[^52]: [RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
-[^53]: [RU 1985 1997, 1986 326, 2006 4705 n. II 83]
-[^54]: [RU 1974 1106, 1991 370 all. n. 12]
-[^55]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
-[^56]: RS 832.10
+[^40]: Nuovo testo giusta l’all. 2 n. II 108 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^41]: RS 510.911
+[^42]: Nuovo testo giusta l’all. n. 9 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
+[^43]: Introdotta dal n. III dell’O del 18 nov. 2020, in vigore fino al 30 giu. 2022 (RU 2020 4733). Abrogata dall’art. 6 dell’O del 30 mar. 2022 sulla sospensione del sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e del sistema di segnalazione di un possibile contagio da coronavirus SARS CoV-2 durante una manifestazione, con effetto dal 1° apr. 2022 (RU 2022 207).
+[^44]: Nuovo testo giusta il n. II 3 dell’O del 23 set.2022, in vigore dal 1° gen. 2023 (RU 2022 570).
+[^45]: Nuovo testo giusta l’all. 2 n. II 108 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^46]: RS 235.11
+[^47]: Nuovo testo del per. giusta l’all. 2 n. II 108 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^48]: RS 0.818.103
+[^49]: [RU 2002 3902]
+[^50]: [RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
+[^51]: [RU 1974 1103, 2003 4837]
+[^52]: [RU 2005 6643]
+[^53]: [RU 2003 4839, 2009 2805]
+[^54]: [RU 1976 2820]
+[^55]: [RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
+[^56]: [RU 1985 1997, 1986 326, 2006 4705 n. II 83]
+[^57]: [RU 1974 1106, 1991 370 all. n. 12]
+[^58]: Introdotto dal n. I dell’O del 24 ago. 2022, in vigore dal 1° set. 2022 al 31 dic. 2023 (RU 2022 467).
+[^59]: RS 832.10
