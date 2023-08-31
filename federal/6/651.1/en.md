@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/31"
 title: "Federal Act of 28 September 2012 on International Administrative Assistance in Tax Matters (Tax Administrative Assistance Act, TAAA)"
 short: "TAAA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2013-31-20220101-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/31/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2013-31-20230901-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on International Administrative Assistance in Tax Matters
 
 (Tax Administrative Assistance Act, TAAA)
 
-of 28 September 2012 (Status as of 1 January 2022)
+of 28 September 2012 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -79,11 +79,11 @@ For the purposes of this Act:
 
 ###### Art. 5a[^15] Agreements on the data protection
 
-If the applicable convention provides that the informing authority may stipulate data protection provisions that must be observed by the recipient authority, the Federal Council may enter into agreements on data protection. The data protection provisions that must be observed must provide at least the same level of protection as the Federal Act of 19 June 1992[^16] on Data Protection.
+If the applicable convention provides that the informing authority may stipulate data protection provisions that must be observed by the recipient authority, the Federal Council may enter into agreements on data protection. The data protection provisions that must be observed must provide at least the same level of protection as the Data Protection Act of 25 September 2020[^16].[^17]
 
-# Chapter 2 Exchange of Information on Request[^17]
+# Chapter 2 Exchange of Information on Request[^18]
 
-## Section 1 Administrative Assistance Requests by Foreign States[^18]
+## Section 1 Administrative Assistance Requests by Foreign States[^19]
 
 ###### Art. 6 Requests
 
@@ -101,9 +101,9 @@ If the applicable agreement does not specify any requirements for the content of
 - f. a declaration that the request complies with the legal and regulatory requirements and the administrative practices of the requesting state, such that the requesting authority would be entitled to receive the information in application of its law or within the scope of its normal administrative practices if the information was under its jurisdiction;
 - g. a declaration that the requesting state has exhausted all regular sources of information available under its domestic tax procedure.
 
-<sup>2bis</sup> The Federal Council determines the required content of a group request. [^19]
+<sup>2bis</sup> The Federal Council determines the required content of a group request. [^20]
 
-<sup>3</sup> If the requirements under paragraphs 1 and 2 are not met, the FTA shall notify the requesting authority of this in writing, and give it the opportunity to supplement its request in writing.[^20]
+<sup>3</sup> If the requirements under paragraphs 1 and 2 are not met, the FTA shall notify the requesting authority of this in writing, and give it the opportunity to supplement its request in writing.[^21]
 
 ###### Art. 7 Non-consideration
 
@@ -113,7 +113,7 @@ The request will not be considered if:
 - b. it requests information not covered by the administrative assistance provisions of the applicable agreement; or
 - c. it violates the principle of good faith, particularly if it is based on information obtained through a criminal offence under Swiss law.
 
-## Section 2 Procurement of Information[^21]
+## Section 2 Procurement of Information[^22]
 
 ###### Art. 8 Principles
 
@@ -127,7 +127,7 @@ The request will not be considered if:
 
 <sup>5</sup> Information procurement costs are not reimbursed.
 
-<sup>6</sup> Lawyers who are authorised to represent parties before judicial authorities in Switzerland under the Lawyers Act of 23 June 2000[^22] (LawA) may refuse to surrender documents and information protected under the provisions on professional secrecy for lawyers.
+<sup>6</sup> Lawyers who are authorised to represent parties before judicial authorities in Switzerland under the Lawyers Act of 23 June 2000[^23] (LawA) may refuse to surrender documents and information protected under the provisions on professional secrecy for lawyers.
 
 ###### Art. 9 Procurement of information from the person concerned
 
@@ -139,7 +139,7 @@ The request will not be considered if:
 
 <sup>4</sup> The FTA shall undertake administrative measures such as audits or inspections insofar as this is necessary to respond to the request for administrative assistance. It shall inform the cantonal tax administration responsible for assessing the person concerned of the measures envisaged and allow it to participate in their execution.
 
-<sup>5</sup> …[^23]
+<sup>5</sup> …[^24]
 
 ###### Art. 10 Procurement of information from the information holder
 
@@ -149,7 +149,7 @@ The request will not be considered if:
 
 <sup>3</sup> The information holder must produce all relevant information that is in its possession or under its control.
 
-<sup>4</sup> …[^24]
+<sup>4</sup> …[^25]
 
 ###### Art. 11 Procurement of information in the possession of the cantonal tax administrations
 
@@ -188,13 +188,13 @@ The FTA may use only the following compulsory measures to obtain information:
 
 <sup>6</sup> The cantonal tax administrations concerned may participate in the execution of compulsory measures.
 
-<sup>7</sup> Furthermore, Articles 42 and 45 to 50 paragraphs 1 and 2 of the Federal Act of 22 March 1974[^25] on Administrative Criminal Law apply.
+<sup>7</sup> Furthermore, Articles 42 and 45 to 50 paragraphs 1 and 2 of the Federal Act of 22 March 1974[^26] on Administrative Criminal Law apply.
 
 ###### Art. 14 Notification of persons entitled to appeal
 
-<sup>1</sup> The FTA shall notify the person concerned about the main parts of the request.<sup></sup>[^26]
+<sup>1</sup> The FTA shall notify the person concerned about the main parts of the request.<sup></sup>[^27]
 
-<sup>2</sup> It shall notify the other persons whom it must assume on the basis of the files are entitled to appeal under Article 19 paragraph 2 about the administrative assistance procedure.[^27]
+<sup>2</sup> It shall notify the other persons whom it must assume on the basis of the files are entitled to appeal under Article 19 paragraph 2 about the administrative assistance procedure.[^28]
 
 <sup>3</sup> If a person under paragraph 1 or 2 (person entitled to appeal) is resident abroad, the FTA shall request the information holder to ask this person to designate a person in Switzerland who is authorised to accept service. It prescribes a deadline for this.
 
@@ -203,11 +203,11 @@ The FTA may use only the following compulsory measures to obtain information:
 The FTA may directly inform a person entitled to appeal who is resident abroad provided:
 
 - a. it is permitted to serve documents in the state concerned by post; or
-- b. the requesting authority expressly consents to this procedure in the case at hand.[^28]
+- b. the requesting authority expressly consents to this procedure in the case at hand.[^29]
 
-<sup>5</sup> If a person entitled to appeal cannot be reached, the FTA shall notify him by way of the requesting authority or by means of a publication in the Federal Gazette on the request. It shall request the person to designate a person in Switzerland who is authorised to accept service. It prescribes a deadline for this of ten days.[^29].
+<sup>5</sup> If a person entitled to appeal cannot be reached, the FTA shall notify him by way of the requesting authority or by means of a publication in the Federal Gazette on the request. It shall request the person to designate a person in Switzerland who is authorised to accept service. It prescribes a deadline for this of ten days.[^30].
 
-###### Art. 14a[^30] Notification in the case of group requests
+###### Art. 14a[^31] Notification in the case of group requests
 
 <sup>1</sup> At the request of the FTA, the information holder must identify the persons concerned by a group request.
 
@@ -220,14 +220,14 @@ The FTA may directly inform a person entitled to appeal who is resident abroad p
 It may notify a person entitled to appeal who is resident or domiciled abroad directly if:
 
 - a. it is permitted to serve documents in the state concerned by post; or
-- b. the requesting authority expressly agrees to this procedure in the case at hand.[^31]
+- b. the requesting authority expressly agrees to this procedure in the case at hand.[^32]
 
 <sup>4</sup>
 
 It shall further notify persons concerned by the group request anonymously via a publication in the Federal Gazette:
 
 - a. about the receipt and content of the request;
-- b.[^32]
+- b.[^33]
   about their obligation to provide the FTA with one of the following addresses:
   - 1. their address in Switzerland if they are resident or domiciled there,
   - 2. their foreign address, provided it is permitted to serve documents in the state concerned by post, or
@@ -235,7 +235,7 @@ It shall further notify persons concerned by the group request anonymously via a
 - c. about the simplified procedure in accordance with Article 16; and
 - d. that a conclusive decree will be issued for each person entitled to appeal who has not consented to the simplified procedure.
 
-<sup>5</sup> The period allowed for providing an address under paragraph 4 letter b is 20 days; it commences on the day following the Federal Gazette publication.[^33]
+<sup>5</sup> The period allowed for providing an address under paragraph 4 letter b is 20 days; it commences on the day following the Federal Gazette publication.[^34]
 
 <sup>6</sup> If the FTA is unable to deliver a conclusive decree to persons entitled to appeal, it shall notify them of such decree anonymously via a publication in the Federal Gazette. The period allowed for filing an appeal commences on the day following notification in the Federal Gazette
 
@@ -243,9 +243,9 @@ It shall further notify persons concerned by the group request anonymously via a
 
 <sup>1</sup> The persons entitled to appeal may participate in the procedure and inspect the files.
 
-<sup>2</sup> If the foreign authority demonstrates grounds for secrecy regarding certain case documents, the FTA may refuse to allow a person entitled to appeal to inspect the corresponding files in accordance with Article 27 of the APA[^34].[^35]
+<sup>2</sup> If the foreign authority demonstrates grounds for secrecy regarding certain case documents, the FTA may refuse to allow a person entitled to appeal to inspect the corresponding files in accordance with Article 27 of the APA[^35].[^36]
 
-## Section 3 Transmission of Information[^36]
+## Section 3 Transmission of Information[^37]
 
 ###### Art. 16 Simplified procedure
 
@@ -261,7 +261,7 @@ It shall further notify persons concerned by the group request anonymously via a
 
 <sup>2</sup> Information that is likely to be immaterial may not be transmitted. The FTA shall remove or redact such information.
 
-<sup>3</sup> If a person entitled to appeal is resident abroad, the FTA shall notify them of the final decree by sending it to the person authorised to accept service, or directly if it is permitted to serve documents in the state concerned by post. It shall otherwise give notice of the decree by publication in the Federal Gazette.[^37]
+<sup>3</sup> If a person entitled to appeal is resident abroad, the FTA shall notify them of the final decree by sending it to the person authorised to accept service, or directly if it is permitted to serve documents in the state concerned by post. It shall otherwise give notice of the decree by publication in the Federal Gazette.[^38]
 
 <sup>4</sup> At the same time, the FTA shall inform the cantonal tax administrations concerned of the issue and content of the final decree.
 
@@ -278,7 +278,7 @@ The FTA may charge the person concerned or the information holder for some or al
 
 <sup>3</sup> The Federal Council shall specify the circumstances relevant to paragraph 2 and rule on the details.
 
-###### Art. 18a[^38] Deceased persons
+###### Art. 18a[^39] Deceased persons
 
 Administrative assistance may be provided in connection with deceased persons. Their legal successors are granted party status.
 
@@ -286,7 +286,7 @@ Administrative assistance may be provided in connection with deceased persons. T
 
 <sup>1</sup> Any order preceding the final decree, including an order concerning compulsory measures, may be enforced immediately and may be contested only together with the final decree.
 
-<sup>2</sup> The person concerned and other persons as specified in Article 48 of the APA[^39] are entitled to appeal.
+<sup>2</sup> The person concerned and other persons as specified in Article 48 of the APA[^40] are entitled to appeal.
 
 <sup>3</sup> The appeal has suspensive effect. Article 55 paragraphs 2 to 4 of the APA apply.
 
@@ -300,7 +300,7 @@ Administrative assistance may be provided in connection with deceased persons. T
 
 <sup>2</sup> The FTA shall notify the requesting authority of the restrictions on the usability of the transmitted information and of the confidentiality obligations under the administrative assistance provisions of the applicable agreement.
 
-<sup>3</sup> If the agreement stipulates that the information obtained through administrative assistance may also be used for purposes other than tax matters or may be forwarded to a third state if the competent authority of the requested state consents to such use or forwarding, the FTA shall give its consent after examining the situation.[^40] If the information obtained is to be forwarded to criminal authorities, the FTA shall give its consent in consultation with the Federal Office of Justice.
+<sup>3</sup> If the agreement stipulates that the information obtained through administrative assistance may also be used for purposes other than tax matters or may be forwarded to a third state if the competent authority of the requested state consents to such use or forwarding, the FTA shall give its consent after examining the situation.[^41] If the information obtained is to be forwarded to criminal authorities, the FTA shall give its consent in consultation with the Federal Office of Justice.
 
 ###### Art. 21 Use of the information for enforcement of Swiss tax law
 
@@ -310,7 +310,7 @@ Administrative assistance may be provided in connection with deceased persons. T
 
 <sup>3</sup> If the information was obtained on the basis of a person's duty to cooperate, it may be used in criminal proceedings against that person only if the person consents to this or if such information could also have been obtained without his cooperation.
 
-###### Art. 21a[^41] Procedure with deferred notification of persons entitled to appeal[^42]
+###### Art. 21a[^42] Procedure with deferred notification of persons entitled to appeal[^43]
 
 <sup>1</sup> Exceptionally, the FTA shall notify persons entitled to appeal about a request by means of a decree after the information has been transmitted if the requesting authority demonstrates that the purpose of the administrative assistance and the success of its investigation would be compromised by prior notification.
 
@@ -318,9 +318,9 @@ Administrative assistance may be provided in connection with deceased persons. T
 
 <sup>3</sup> The FTA shall inform the information holders and authorities who were made aware of the request about the deferred notification. These persons and authorities may not inform persons entitled to appeal about the request until after their deferred notification.
 
-<sup>4</sup> and <sup>5</sup> …[^43]
+<sup>4</sup> and <sup>5</sup> …[^44]
 
-## Section 4 Swiss Requests for Administrative Assistance[^44]
+## Section 4 Swiss Requests for Administrative Assistance[^45]
 
 ###### Art. 22
 
@@ -334,13 +334,13 @@ Administrative assistance may be provided in connection with deceased persons. T
 
 <sup>5</sup> The FTA shall transmit the information received from abroad to the interested tax authorities and at the same time notify them of the restrictions on the use of the transmitted information and of the confidentiality obligation under the administrative assistance provisions of the applicable agreement.
 
-<sup>5bis</sup> The FTA shall examine whether the information received from abroad is of interest to other Swiss authorities, and shall forward the information to these authorities provided this is permitted under the applicable convention and provided for by Swiss law. If required, it shall obtain the consent of the competent authority in the requested state.[^45]
+<sup>5bis</sup> The FTA shall examine whether the information received from abroad is of interest to other Swiss authorities, and shall forward the information to these authorities provided this is permitted under the applicable convention and provided for by Swiss law. If required, it shall obtain the consent of the competent authority in the requested state.[^46]
 
 <sup>6</sup> Administrative assistance concerning bank information may be requested only if such information could be obtained under Swiss law.
 
-<sup>7</sup> Paragraph 6 does not apply to states from which Switzerland may receive information without prior request.[^46]
+<sup>7</sup> Paragraph 6 does not apply to states from which Switzerland may receive information without prior request.[^47]
 
-# Chapter 3[^47] Spontaneous Exchange of Information
+# Chapter 3[^48] Spontaneous Exchange of Information
 
 ###### Art. 22a Principles
 
@@ -356,7 +356,7 @@ Administrative assistance may be provided in connection with deceased persons. T
 
 ###### Art. 22b Notification of persons entitled to appeal
 
-<sup>1</sup> The FTA shall notify the person concerned and other persons whom they must assume based on the files to be entitled to appeal under Article 48 APA[^48] of the planned spontaneous exchange of information.
+<sup>1</sup> The FTA shall notify the person concerned and other persons whom they must assume based on the files to be entitled to appeal under Article 48 APA[^49] of the planned spontaneous exchange of information.
 
 <sup>2</sup> By way of exception, they shall notify these persons of the spontaneous exchange of information after it has been carried out if the purpose of the administrative assistance and the success of an investigation would otherwise be compromised. Article 21*a* paragraphs 2 and 3 also applies by analogy.
 
@@ -376,7 +376,7 @@ Articles 16, 17, 19 and 20 apply by analogy to the procedure.
 
 <sup>2</sup> It shall forward the information spontaneously transmitted by another state to other Swiss authorities to which the information is of interest provided this is permitted under the applicable convention and provided for by Swiss law. If required, it shall obtain the consent of the competent authority in the requested state.
 
-# Chapter 4[^49] Data Processing, Duty of Confidentiality and Statistics
+# Chapter 4[^50] Data Processing, Duty of Confidentiality and Statistics
 
 ###### Art. 22f Data processing
 
@@ -398,7 +398,8 @@ The information system assists the FTA in fulfilling its duties under the applic
 - d. to process requests for mutual administrative and legal assistance;
 - e. to combat the commission of tax offences;
 - f. to compile statistics.
-- [tab] <sup>3bis</sup> The FTA may grant the Swiss tax authorities to which they forward information spontaneously transmitted from abroad online access to the data in the information system that these authorities require to fulfil their statutory duties.[^50]
+
+<sup>3bis</sup> The FTA may grant the Swiss tax authorities to which they forward information spontaneously transmitted from abroad online access to the data in the information system that these authorities require to fulfil their statutory duties.[^51]
 
 <sup>4</sup>
 
@@ -428,13 +429,13 @@ No duty of confidentiality applies:
 
 <sup>2</sup> There is no right of access to information beyond that published in accordance with paragraph 1.
 
-# Chapter 4a[^51] Transparency of Legal Entities based abroad with De Facto Management in Switzerland
+# Chapter 4a[^52] Transparency of Legal Entities based abroad with De Facto Management in Switzerland
 
 ###### Art. 22i<sup>bis</sup>
 
 If a legal entity that is based abroad is in fact managed in Switzerland, it must keep a register of its proprietors at its actual place of management. The register must record the first name and surname or company name and the address of these persons.
 
-# Chapter 5[^52] Criminal Provisions
+# Chapter 5[^53] Criminal Provisions
 
 ###### Art. 22j Infringements of official orders
 
@@ -446,11 +447,11 @@ Any person who wilfully or negligently violates the ban on providing information
 
 ###### Art. 22l Procedure
 
-<sup>1</sup> The prosecution and adjudication of offences under this Act are governed by the Federal Act of 22 March 1974[^53] on the Administrative Criminal Law.
+<sup>1</sup> The prosecution and adjudication of offences under this Act are governed by the Federal Act of 22 March 1974[^54] on the Administrative Criminal Law.
 
 <sup>2</sup> The prosecuting and adjudicating authority is the FTA.
 
-# Chapter 6 Final Provisions[^54]
+# Chapter 6 Final Provisions[^55]
 
 ###### Art. 23 Amendment of existing legislation
 
@@ -458,9 +459,9 @@ Amendments to existing legislation are set out in the Annex.
 
 ###### Art. 24 Transitional provision
 
-Implementing provisions that are based on the Federal Decree of 22 June 1951[^55] on the Implementation of Intergovernmental Federal Conventions on the Avoidance of Double Taxation continue to apply for administrative assistance requests that have already been submitted when this Act comes into force.
+Implementing provisions that are based on the Federal Decree of 22 June 1951[^56] on the Implementation of Intergovernmental Federal Conventions on the Avoidance of Double Taxation continue to apply for administrative assistance requests that have already been submitted when this Act comes into force.
 
-###### Art. 24a[^56] Transitional provisions to the amendment of 21 March 2014
+###### Art. 24a[^57] Transitional provisions to the amendment of 21 March 2014
 
 <sup>1</sup> Article 6 paragraph 2bis and Article 14a apply to group requests submitted after 1 February 2013.
 
@@ -472,7 +473,7 @@ Implementing provisions that are based on the Federal Decree of 22 June 1951[^55
 
 <sup>2</sup> The Federal Council will determine the commencement date.
 
-Commencement date: 1 February 2013[^57]
+Commencement date: 1 February 2013[^58]
 
 Annex
 
@@ -482,7 +483,7 @@ Annex
 
 The enactments below are amended as follows:
 
-…*[^58]*
+…[^59]
 
 [^1]: SR 101
 [^2]: BBl 2011 6193
@@ -500,45 +501,46 @@ The enactments below are amended as follows:
 [^14]: SR 172.021
 [^15]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
 [^16]: SR 235.1
-[^17]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^18]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^19]: Inserted by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^20]: Amended by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^21]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^22]: SR 935.61
-[^23]: Repealed by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and the Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, with effect from 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^17]: Second sentence amended by Annex 1 No II 54 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^18]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^19]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^20]: Inserted by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^21]: Amended by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^22]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^23]: SR 935.61
 [^24]: Repealed by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and the Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, with effect from 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^25]: SR 313.0
-[^26]: Amended by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^25]: Repealed by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and the Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, with effect from 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^26]: SR 313.0
 [^27]: Amended by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^28]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^29]: Third sentence amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^30]: Inserted by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^31]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^32]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^28]: Amended by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^29]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^30]: Third sentence amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^31]: Inserted by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^32]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
 [^33]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^34]: SR 172.021
-[^35]: Amended by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^36]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^34]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^35]: SR 172.021
+[^36]: Amended by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
 [^37]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^38]: Inserted by No I 3 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
-[^39]: SR 172.021
-[^40]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^41]: Inserted by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^42]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^43]: Repealed by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, with effect from 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^44]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^45]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^46]: Inserted by Art. 40 of the Federal Act of 18 Dec. 2015 on the Automatic International Exchange of Information on Tax Matters (AS 2016 1297; BBl 2015 5437). Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^47]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^48]: SR 172.021
-[^49]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^50]: Inserted by No I 3 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^38]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^39]: Inserted by No I 3 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^40]: SR 172.021
+[^41]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^42]: Inserted by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^43]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^44]: Repealed by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, with effect from 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^45]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^46]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^47]: Inserted by Art. 40 of the Federal Act of 18 Dec. 2015 on the Automatic International Exchange of Information on Tax Matters (AS 2016 1297; BBl 2015 5437). Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^48]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^49]: SR 172.021
+[^50]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
 [^51]: Inserted by No I 3 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
-[^52]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^53]: SR 313.0
-[^54]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
-[^55]: SR 672.2
-[^56]: Inserted by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
-[^57]: FCD of 16 Jan. 2013.
-[^58]: The amendments may be consulted under AS 2013 231.
+[^52]: Inserted by No I 3 of the FA of 21 June 2019 on the Implementation of the Recommendations of the Global Forum on Transparency and the Exchange of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^53]: Inserted by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^54]: SR 313.0
+[^55]: Amended by the Annex to the Federal Decree of 18 Dec. 2015 on the Approval and Implementation of the Convention of the Council of Europe and the OECD on Mutual Administrative Assistance in Tax Matters, in force since 1 Jan. 2017 (AS 2016 5059; BBl 2015 5585).
+[^56]: SR 672.2
+[^57]: Inserted by No I of the Federal Act of 21 March 2014, in force since 1 Aug. 2014 (AS 2014 2309; BBl 2013 8369).
+[^58]: FCD of 16 Jan. 2013.
+[^59]: The amendments may be consulted under AS 2013 231.
