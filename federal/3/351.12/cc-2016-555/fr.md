@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/555"
 title: "Ordonnance du 23 septembre 2016 sur le système électronique de gestion de personnes, de dossiers et d'affaires de l'Office fédéral de la justice (Ordonnance GPDA)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-555-20230101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-555-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance<br>sur le système électronique de gestion de personnes, de dossiers
 
 (Ordonnance GPDA)
 
-du 23 septembre 2016 (État le 1<sup>er</sup> janvier 2023)
+du 23 septembre 2016 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement <br>et de l’administration[^1], <br>vu l’art. 11*a*, al. 4, de la loi du 20 mars 1981 sur l’entraide pénale internationale (EIMP)[^2],<br>vu la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée[^3],[^4]
+vu l’art. 57*h*<sup>ter</sup> de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^1], <br>vu l’art. 11*a*, al. 4, de la loi fédérale du 20 mars 1981 sur l’entraide pénale internationale (EIMP)[^2],<br>vu la loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée[^3],[^4]
 
 arrête:
 
@@ -164,19 +164,19 @@ Les unités organisationnelles du Service de renseignement de la Confédération
 
 <sup>1</sup>
 
-La sécurité informatique est régie par les dispositions suivantes:
+La sécurité des données est régie par les dispositions suivantes:
 
-- a. ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^10];
-- b.[^11] ordonnance du 27 mai 2020 sur les cyberrisques[^12];
-- c.[^13] …
+- a.[^10] ordonnance du 31 août 2022 sur la protection des données[^11];
+- b.[^12] ordonnance du 27 mai 2020 sur les cyberrisques[^13];
+- c.[^14] …
 
-<sup>2</sup> En dérogation à l’art. 12, al. 2, de l’ordonnance GEVER du 30 novembre 2012[^14], les documents enregistrés dans le système ne sont pas chiffrés; ils sont cependant techniquement protégés contre les accès non autorisés.
+<sup>2</sup> En dérogation à l’art. 12, al. 2, de l’ordonnance GEVER du 30 novembre 2012[^15], les documents enregistrés dans le système ne sont pas chiffrés; ils sont cependant techniquement protégés contre les accès non autorisés.
 
 ###### Art. 15 Journalisation
 
 <sup>1</sup> Tout accès à des données ou traitement de données dans le système doit faire l’objet d’une journalisation électronique.
 
-<sup>2</sup> Les journaux sont conservés pendant deux ans à compter de la date de leur établissement.
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant deux ans, séparément du système dans lequel les données personnelles sont traitées.[^16]
 
 ###### Art. 16 Durée de conservation et archivage
 
@@ -186,7 +186,7 @@ La sécurité informatique est régie par les dispositions suivantes:
 
 ###### Art. 17 Statistiques
 
-<sup>1</sup> L’utilisation à des fins de statistique de données personnelles enregistrées dans le système est régie par l’art. 22 de la loi fédérale du 19 juin 1992 sur la protection des données[^15].
+<sup>1</sup> L’utilisation à des fins de statistique de données personnelles enregistrées dans le système est régie par l’art. 39 de la loi fédérale du 25 septembre 2020 sur la protection des données[^17].[^18]
 
 <sup>2</sup> Les données utilisées et publiées à des fins de statistique doivent être présentées sous une forme qui empêche toute identification des personnes concernées.
 
@@ -194,7 +194,7 @@ La sécurité informatique est régie par les dispositions suivantes:
 
 ###### Art. 18 Abrogation d’un autre acte
 
-L’ordonnance PAGIRUS du 16 décembre 2009[^16] est abrogée.
+L’ordonnance PAGIRUS du 16 décembre 2009[^19] est abrogée.
 
 ###### Art. 19 Dispositions transitoires
 
@@ -207,11 +207,11 @@ Les données suivantes sont saisies dans le nouveau système en vertu de la pré
 - a. toutes les données électroniques de PAGIRUS;
 - b. les documents papier nécessaires à la poursuite d’une procédure.
 
-<sup>3</sup> Les documents relevant des dossiers PAGIRUS qui sont saisis dans le nouveau système sont soumis au nouveau droit. La numérisation des documents papier est notamment régie par l’art. 10 de l’ordonnance GEVER du 30 novembre 2012[^17] et par les dispositions du règlement de traitement relatives à la conversion de documents.
+<sup>3</sup> Les documents relevant des dossiers PAGIRUS qui sont saisis dans le nouveau système sont soumis au nouveau droit. La numérisation des documents papier est notamment régie par l’art. 10 de l’ordonnance GEVER du 30 novembre 2012[^20] et par les dispositions du règlement de traitement relatives à la conversion de documents.
 
 <sup>4</sup> Les autres dossiers papier PAGIRUS et les documents qu’ils contiennent restent soumis à l’ancien droit.
 
-###### Art. 19a[^18] Disposition transitoire relative à la modification du 2 novembre 2022
+###### Art. 19a[^21] Disposition transitoire relative à la modification du 2 novembre 2022
 
 Les données de l’ancien registre des donneurs de sperme sont migrées dans le système et sont ensuite détruites dans l’ancien registre.
 
@@ -222,18 +222,21 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> novembre 2016.
 [^1]: RS 172.010
 [^2]: RS 351.1
 [^3]: RS 810.11
-[^4]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 648).
+[^4]: Nouvelle teneur selon l’annexe 2 ch. II 39 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568, 648).
 [^5]: [RO 2010 6669; 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
 [^6]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 648).
 [^7]: RS 810.112.2
 [^8]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
 [^9]: RS 120
-[^10]: RS 235.11
-[^11]: Nouvelle teneur selon l’annexe ch. 16 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^12]: RS 120.73
-[^13]: Abrogée par l’annexe ch. 16 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
-[^14]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
-[^15]: RS 235.1
-[^16]: [RO 2010 1, 2012 6731 annexe ch. 5, 2014 3789 ch. I 3]
-[^17]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
-[^18]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 648).
+[^10]: Nouvelle teneur selon l’annexe 2 ch. II 39 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^11]: RS 235.11
+[^12]: Nouvelle teneur selon l’annexe ch. 16 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^13]: RS 120.73
+[^14]: Abrogée par l’annexe ch. 16 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^15]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
+[^16]: Nouvelle teneur selon l’annexe 2 ch. II 39 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^17]: RS 235.1
+[^18]: Nouvelle teneur selon l’annexe 2 ch. II 39 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^19]: [RO 2010 1, 2012 6731 annexe ch. 5, 2014 3789 ch. I 3]
+[^20]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
+[^21]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 648).

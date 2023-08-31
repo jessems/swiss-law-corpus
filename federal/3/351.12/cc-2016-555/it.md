@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/555"
 title: "Ordinanza del 23 settembre 2016 sul sistema elettronico di gestione delle persone, degli atti e delle pratiche dell'Ufficio federale di giustizia (Ordinanza EGPAP)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2016-555-20230101-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2016-555-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza<br>sul sistema elettronico di gestione delle persone, degli atti<br>e 
 
 (Ordinanza EGPAP)
 
-del 23 settembre 2016 (Stato 1° gennaio 2023)
+del 23 settembre 2016 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 57*h* capoverso 3 della legge del 21 marzo 1997[^1] <br>sull’organizzazione del Governo e dell’Amministrazione;<br>visto l’articolo 11*a* capoverso 4 della legge federale del 20 marzo 1981[^2] sull’assistenza internazionale in materia penale (AIMP); <br>vista la legge del 18 dicembre 1998[^3] sulla medicina della procreazione,[^4]
+visti l’articolo 57*h*<sup>ter</sup> della legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione (LOGA);<br>visto l’articolo 11*a* capoverso 4 della legge federale del 20 marzo 1981[^2] sull’assistenza internazionale in materia penale (AIMP); <br>vista la legge del 18 dicembre 1998[^3] sulla medicina della procreazione,[^4]
 
 ordina:
 
@@ -166,17 +166,17 @@ Le unità organizzative del Servizio delle attività informative della Confedera
 
 La sicurezza dei dati è retta:
 
-- a. dall’ordinanza del 14 giugno 1993[^10] relativa alla legge federale sulla protezione dei dati;
-- b.[^11] dall’ordinanza del 27 maggio 2020[^12] sui ciber-rischi;
-- c.[^13] ...
+- a.[^10] dall’ordinanza del 31 agosto 2022<sup>[^11]</sup> sulla protezione dei dati;
+- b.[^12] dall’ordinanza del 27 maggio 2020[^13] sui ciber-rischi;
+- c.[^14] ...
 
-<sup>2</sup> In deroga all’articolo 12 capoverso 2 dell’ordinanza GEVER del 30 novembre 2012[^14] i documenti nel sistema non sono criptati; sono tuttavia protetti da accessi non autorizzati mediante misure tecniche.
+<sup>2</sup> In deroga all’articolo 12 capoverso 2 dell’ordinanza GEVER del 30 novembre 2012[^15] i documenti nel sistema non sono criptati; sono tuttavia protetti da accessi non autorizzati mediante misure tecniche.
 
 ###### Art. 15 Verbalizzazione
 
 <sup>1</sup> Ogni accesso e trattamento di dati nel sistema deve essere verbalizzato elettronicamente.
 
-<sup>2</sup> I verbali sono conservati per due anni a decorrere dalla data del loro allestimento.
+<sup>2</sup> I verbali sono conservati per due anni separatamente dal sistema in cui sono trattati i dati personali.[^16]
 
 ###### Art. 16 Durata di conservazione e archiviazione
 
@@ -186,7 +186,7 @@ La sicurezza dei dati è retta:
 
 ###### Art. 17 Statistica
 
-<sup>1</sup> L’utilizzazione dei dati personali rilevati nel sistema per scopi statistici è retto dall’articolo 22 della legge federale del 19 giugno 1992[^15] sulla protezione dei dati.
+<sup>1</sup> L’utilizzazione dei dati personali rilevati nel sistema per scopi statistici è retto dall’articolo 39 della legge federale del 25 settembre 2020[^17] sulla protezione dei dati.[^18]
 
 <sup>2</sup> I dati utilizzati e pubblicati per scopi statistici devono essere trattati in modo da rendere impossibile risalire alle persone in questione.
 
@@ -194,7 +194,7 @@ La sicurezza dei dati è retta:
 
 ###### Art. 18 Abrogazione di un altro atto normativo
 
-L’ordinanza PAGIRUS del 16 dicembre 2009[^16] è abrogata.
+L’ordinanza PAGIRUS del 16 dicembre 2009[^19] è abrogata.
 
 ###### Art. 19 Disposizioni transitorie
 
@@ -207,11 +207,11 @@ Sono rilevati elettronicamente nel sistema secondo la presente ordinanza e cance
 - a. tutti i dati disponibili in PAGIRUS in formato elettronico;
 - b. i documenti cartacei necessari per l’ulteriore trattamento di un caso.
 
-<sup>3</sup> I documenti dei dossier PAGIRUS rilevati elettronicamente nel sistema soggiacciono al nuovo diritto. Al rilevamento elettronico di documenti cartacei si applicano in particolare l’articolo 10 dell’ordinanza GEVER del 30 novembre 2012[^17] e le pertinenti disposizioni del regolamento sul trattamento concernenti il cambio di supporto.
+<sup>3</sup> I documenti dei dossier PAGIRUS rilevati elettronicamente nel sistema soggiacciono al nuovo diritto. Al rilevamento elettronico di documenti cartacei si applicano in particolare l’articolo 10 dell’ordinanza GEVER del 30 novembre 2012[^20] e le pertinenti disposizioni del regolamento sul trattamento concernenti il cambio di supporto.
 
 <sup>4</sup> I rimanenti dossier cartacei PAGIRUS con i documenti che ancora contengono continuano a essere assoggettati al diritto anteriore.
 
-###### Art. 19a[^18] Disposizione transitoria della modifica del 2 novembre 2022
+###### Art. 19a[^21] Disposizione transitoria della modifica del 2 novembre 2022
 
 I dati contenuti nel precedente registro dei donatori di sperma sono trasferiti nel sistema e successivamente eliminati dal precedente registro.
 
@@ -222,18 +222,21 @@ La presente ordinanza entra in vigore il 1° novembre 2016.
 [^1]: RS 172.010
 [^2]: RS 351.1
 [^3]: RS 810.11
-[^4]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 648).
+[^4]: Nuovo testo giusta l’all. 2 n. II 39 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568, 648).
 [^5]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
 [^6]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 648).
 [^7]: RS 810.112.2
 [^8]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
 [^9]: RS 120
-[^10]: RS 235.11
-[^11]: Nuovo testo giusta l’all. n. 16 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^12]: RS 120.73
-[^13]: Abrogata dall’all. n. 16 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^14]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
-[^15]: RS 235.1
-[^16]: [RU 2010 1, 2012 6731 all. n. 5, 2014 3789 I 3]
-[^17]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
-[^18]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 648).
+[^10]: Nuovo testo giusta l’all. 2 n. II 39 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^11]: RS 235.11
+[^12]: Nuovo testo giusta l’all. n. 16 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^13]: RS 120.73
+[^14]: Abrogata dall’all. n. 16 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^15]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
+[^16]: Nuovo testo giusta l’all. 2 n. II 39 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^17]: RS 235.1
+[^18]: Nuovo testo giusta l’all. 2 n. II 39 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^19]: [RU 2010 1, 2012 6731 all. n. 5, 2014 3789 I 3]
+[^20]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
+[^21]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 648).
