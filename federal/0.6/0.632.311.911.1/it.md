@@ -4,8 +4,8 @@ sr: "0.632.311.911.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/20"
 title: "Accordo agricolo del 24 giugno 2013 tra la Svizzera e la Bosnia ed Erzegovina (con all.)"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/20/20150101/it/xml/fedlex-data-admin-ch-eli-cc-2015-20-20150101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/20/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-20-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,30 +13,26 @@ format: "akn"
 
 RU **2015** 115; FF **2014** 1099 1219
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo agricolo <br>tra la Svizzera e la Bosnia ed Erzegovina
 
-Firmato a Trondheim il 24 giugno 2013
+Firmato a Trondheim il 24 giugno 2013<br>Approvato dall’Assemblea federale il 17 marzo 2014[^1]<br>Entrato in vigore il 1° gennaio 2015
 
-Approvato dall’Assemblea federale il 17 marzo 2014[^2]
-
-Entrato in vigore il 1° gennaio 2015
-
-(Stato 1° gennaio 2015)
+(Stato 1° settembre 2023)
 
 ###### Art. 1 Portata e campo d’applicazione
 
-<sup>1.</sup> Il presente Accordo concernente lo scambio di prodotti agricoli tra la Confederazione Svizzera (di seguito denominata «Svizzera») e la Bosnia ed Erzegovina è concluso facendo seguito all’Accordo di libero scambio tra gli Stati dell’AELS e la Bosnia ed Erzegovina (di seguito denominato «Accordo di libero scambio»), firmato il 24 giugno 2013[^3], e, in particolare, conformemente al paragrafo 2 dell’articolo 7 dell’Accoro di libero scambio.
+<sup>1.</sup> Il presente Accordo concernente lo scambio di prodotti agricoli tra la Confederazione Svizzera (di seguito denominata «Svizzera») e la Bosnia ed Erzegovina è concluso facendo seguito all’Accordo di libero scambio tra gli Stati dell’AELS e la Bosnia ed Erzegovina (di seguito denominato «Accordo di libero scambio»), firmato il 24 giugno 2013[^2], e, in particolare, conformemente al paragrafo 2 dell’articolo 7 dell’Accoro di libero scambio.
 
 <sup>2.</sup>
 
 Il presente Accordo si applica agli scambi commerciali tra le Parti relativi ai prodotti agricoli:
 
-- (a) classificati nei capitoli 1–24 del Sistema armonizzato di designazione e codificazione delle merci[^4] (di seguito denominato «SA») e non compresi negli allegati II o III dell’Accordo di libero scambio; e
+- (a) classificati nei capitoli 1–24 del Sistema armonizzato di designazione e codificazione delle merci[^3] (di seguito denominato «SA») e non compresi negli allegati II o III dell’Accordo di libero scambio; e
 - (b) compresi nell’allegato I, cui è fatto riferimento nel paragrafo 1 lettera (a) dell’articolo 7 dell’Accordo di libero scambio.
 
-<sup>3.</sup> Il presente Accordo si applica anche al Principato del Liechtenstein fino a quando il Trattato di unione doganale concluso il 29 marzo 1923[^5] tra la Svizzera e il Principato del Liechtenstein rimane in vigore.
+<sup>3.</sup> Il presente Accordo si applica anche al Principato del Liechtenstein fino a quando il Trattato di unione doganale concluso il 29 marzo 1923[^4] tra la Svizzera e il Principato del Liechtenstein rimane in vigore.
 
 ###### Art. 2 Concessioni tariffarie
 
@@ -44,11 +40,9 @@ Il presente Accordo si applica agli scambi commerciali tra le Parti relativi ai 
 
 <sup>2.</sup> La Bosnia ed Erzegovina accorda concessioni tariffarie per prodotti agricoli originari della Svizzera specificati nell’allegato 2 a condizione che per questi prodotti non siano pagate sovvenzioni all’esportazione dalla Svizzera.
 
-###### Art. 3 Regole d’origine e cooperazione amministrativa
+###### Art. 3[^5] Regole di origine e cooperazione amministrativa
 
-<sup>1.</sup> L’articolo 8 dell’Accordo di libero scambio si applica *mutatis mutandis* al presente Accordo, fatto salvo quanto disposto nel paragrafo 2.
-
-<sup>2.</sup> Ai fini del presente Accordo è consentito unicamente il cumulo bilaterale tra le Parti.
+L’allegato IX dell’Accordo di libero scambio si applica *mutatis mutandis*al presente Accordo.
 
 ###### Art. 4 Dialogo
 
@@ -1830,9 +1824,9 @@ Allegato 2
 | 3504 00 10 00 | – Concentrated milk proteins specified in <br> additional note 1 to this chapter | 5 |  |  | 100 % reduction |  |
 | 3504 00 90 00 | – Other | 5 |  |  | 100 % reduction |  |
 
-[^1]: Dall’originale inglese.
-[^2]: Art. 1 cpv. 1 lett. b del DF del 17 mar. 2014 (RU 2015 83).
-[^3]: RS 0.632.311.911
-[^4]: RS 0.632.11
-[^5]: RS 0.631.112.514
-[^6]: RS 0.632.20, allegato 1A.3
+[^1]: Art. 1 cpv. 1 lett. b del DF del 17 mar. 2014 (RU 2015 83).
+[^2]: RS 0.632.311.911
+[^3]: RS 0.632.11
+[^4]: RS 0.631.112.514
+[^5]: Nuovo testo giusta il Prot. del 7 lug. 2022, approivato dall’AF il 18 mar. 2021, in vigore per la Svizzera dal 1° set. 2023 (RU 2023 578; 2021 664 art. 1 cpv. 2 lett. e n. 2; FF 2021 344).
+[^6]: RS 0.632.20, Allegato 1A.3

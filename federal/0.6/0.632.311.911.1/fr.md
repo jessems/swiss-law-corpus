@@ -4,39 +4,35 @@ sr: "0.632.311.911.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/20"
 title: "Accord agricole du 24 juin 2013 entre la Confédération suisse et la Bosnie et Herzégovine (avec annexes)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/20/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-20-20150101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/20/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-20-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.632.311.911.1
 
-RO **2015** 115; FF**2014**1137 1291
+<sup></sup>RO **2015** 115; FF**2014**1137 1291
 
-Traduction*[^1]*
+Traduction
 
 Accord agricole<br>entre la Confédération suisse et la Bosnie et Herzégovine
 
-Signé à Trondheim, le 24 juin 2013
+Signé à Trondheim, le 24 juin 2013<br>Approuvé par l’Assemblée fédérale le 17 mars 2014[^1]<br>Entré en vigueur le 1<sup>er</sup> janvier 2015
 
-Approuvé par l’Assemblée fédérale le 17 mars 2014[^2]
-
-Entré en vigueur le 1<sup>er</sup> janvier 2015
-
-(Etat le 1<sup>er</sup> janvier 2015)
+(État le 1<sup>er</sup> septembre 2023)
 
 ###### Art. 1 Portée et champ d’application
 
-<sup>1.</sup> Le présent Accord concernant le commerce de produits agricoles entre la Confédération suisse (ci-après dénommée «Suisse») et la Bosnie et Herzégovine est conclu en complément à l’Accord de libre-échange entre les Etats de l’AELE et la Bosnie et Herzégovine[^3] (ci-après dénommé «accord de libre-échange»), qui a été signé le 24 juin 2013, en particulier en vertu de l’art. 7, al. 2, dudit accord.
+<sup>1.</sup> Le présent Accord concernant le commerce de produits agricoles entre la Confédération suisse (ci-après dénommée «Suisse») et la Bosnie et Herzégovine est conclu en complément à l’Accord de libre-échange entre les États de l’AELE et la Bosnie et Herzégovine[^2] (ci-après dénommé «accord de libre-échange»), qui a été signé le 24 juin 2013, en particulier en vertu de l’art. 7, al. 2, dudit accord.
 
 <sup>2.</sup>
 
 Le présent Accord s’applique aux produits agricoles suivants faisant l’objet d’un commerce entre les Parties:
 
-- (a) les produits relevant des chap. 1 à 24 du Système harmonisé de désignation et de codification des marchandises[^4] (ci-après dénommé «SH») et qui ne figurent pas dans les Annexes II ou III de l’accord de libre-échange; et
+- (a) les produits relevant des chap. 1 à 24 du Système harmonisé de désignation et de codification des marchandises[^3] (ci-après dénommé «SH») et qui ne figurent pas dans les Annexes II ou III de l’accord de libre-échange, et
 - (b) les produits figurant dans l’Annexe I visée à l’art. 7, al. 1, let. a, de l’accord de libre-échange.
 
-<sup>3.</sup> Il s’applique par analogie à la Principauté de Liechtenstein tant que le Traité d’union douanière du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein[^5] reste en vigueur.
+<sup>3.</sup> Il s’applique par analogie à la Principauté de Liechtenstein tant que le Traité d’union douanière du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein[^4] reste en vigueur.
 
 ###### Art. 2 Concessions tarifaires
 
@@ -44,11 +40,9 @@ Le présent Accord s’applique aux produits agricoles suivants faisant l’obje
 
 <sup>2.</sup> La Bosnie et Herzégovine accorde des concessions tarifaires aux produits agricoles originaires de Suisse conformément à l’Annexe 2, à condition que la Suisse ne subventionne pas les exportations des produits en question.
 
-###### Art. 3 Règles d’origine et coopération administrative
+###### Art. 3[^5] Règles d’origine et coopération administrative
 
-<sup>1.</sup> L’art. 8 de l’accord de libre-échange s’applique *mutatis mutandis* au présent Accord, sous réserve de l’al. 2.
-
-<sup>2.</sup> Aux fins du présent Accord, seul le cumul bilatéral entre les Parties est autorisé.
+L’annexe IX de l’accord de libre-échange s’applique *mutatis mutandis* au présent accord.
 
 ###### Art. 4 Dialogue
 
@@ -56,7 +50,7 @@ Les Parties examinent les difficultés susceptibles d’émaner de leurs échang
 
 ###### Art. 5 Libéralisation accrue des échanges
 
-Les Parties s’engagent à poursuivre leurs efforts en vue d’une libéralisation accrue de leurs échanges de produits agricoles, tout en tenant compte de la structure de leurs relations commerciales dans ce domaine, de la sensibilité particulière de ces produits et du développement de leurs politiques agricoles respectives. A la demande de l’une des Parties, celles-ci peuvent se consulter sur la façon d’atteindre cet objectif, y compris en améliorant l’accès aux marchés par la réduction ou la suppression de droits de douane sur les produits agricoles et par l’extension du champ d’application du présent Accord à d’autres produits agricoles.
+Les Parties s’engagent à poursuivre leurs efforts en vue d’une libéralisation accrue de leurs échanges de produits agricoles, tout en tenant compte de la structure de leurs relations commerciales dans ce domaine, de la sensibilité particulière de ces produits et du développement de leurs politiques agricoles respectives. À la demande de l’une des Parties, celles-ci peuvent se consulter sur la façon d’atteindre cet objectif, y compris en améliorant l’accès aux marchés par la réduction ou la suppression de droits de douane sur les produits agricoles et par l’extension du champ d’application du présent Accord à d’autres produits agricoles.
 
 ###### Art. 6 Accord de l’OMC sur l’agriculture
 
@@ -64,7 +58,7 @@ Les Parties confirment leurs droits et obligations au titre de l’Accord de l�
 
 ###### Art. 7 Dispositions de l’accord de libre-échange
 
-Les dispositions concernant l’application territoriale (art. 4), les relations avec d’autres accords internationaux (art. 3) les gouvernements centraux, régionaux et locaux (art. 5), la transparence (art. 6), les restrictions quantitatives (art. 11), l’imposition et les réglementations intérieures (art. 12), les mesures sanitaires et phytosanitaires (art. 13), les réglementations techniques (art. 14), la facilitation des échanges (art. 15), les entreprises commerciales d’Etat (art. 17), les mesures antidumping (art. 20), les mesures de sauvegarde bilatérales (art. 22), les exceptions (art. 24), les paiements pour transactions courantes (art. 29), les difficultés de balance des paiements (art. 31), l’exécution des obligations (art. 47), les amendements (art. 50), ainsi que le chap. 8, qui porte sur le règlement des différends, de l’accord de libre-échange s’appliquent au présent Accord *mutatis mutandis*.
+Les dispositions concernant l’application territoriale (art. 4), les relations avec d’autres accords internationaux (art. 3) les gouvernements centraux, régionaux et locaux (art. 5), la transparence (art. 6), les restrictions quantitatives (art. 11), l’imposition et les réglementations intérieures (art. 12), les mesures sanitaires et phytosanitaires (art. 13), les réglementations techniques (art. 14), la facilitation des échanges (art. 15), les entreprises commerciales d’État (art. 17), les mesures antidumping (art. 20), les mesures de sauvegarde bilatérales (art. 22), les exceptions (art. 24), les paiements pour transactions courantes (art. 29), les difficultés de balance des paiements (art. 31), l’exécution des obligations (art. 47), les amendements (art. 50), ainsi que le chap. 8, qui porte sur le règlement des différends, de l’accord de libre-échange s’appliquent au présent Accord *mutatis mutandis*.
 
 ###### Art. 8 Mesures de sauvegarde agricoles
 
@@ -74,10 +68,10 @@ Les dispositions concernant l’application territoriale (art. 4), les relations
 
 Une mesure de sauvegarde n’est pas appliquée pour une durée supérieure à un an et peut consister:
 
-- (a) à relever le taux du droit de douane applicable au produit en question jusqu’à un niveau ne dépassant pas le taux NPF appliqué au moment où la mesure est prise; ou
+- (a) à relever le taux du droit de douane applicable au produit en question jusqu’à un niveau ne dépassant pas le taux NPF appliqué au moment où la mesure est prise, ou
 - (b) à instaurer un contingent tarifaire pour les échanges préférentiels, fondé sur les volumes échangés au cours des cinq années précédentes, à l’exclusion de l’accroissement du volume d’importation ayant motivé l’adoption de la mesure de sauvegarde.
 
-<sup>3.</sup> La Partie qui entend prendre une mesure de sauvegarde relative à un produit agricole le notifie immédiatement, et dans tous les cas avant de prendre la mesure, à l’autre Partie. Dans les 60 jours suivant la notification, la Partie ayant adressé la notification fournit toutes les informations pertinentes concernant la mesure de sauvegarde. A la demande de la Partie visée par la mesure, la Partie émettrice entre en consultations avec la Partie visée au sujet des conditions d’application de la mesure.
+<sup>3.</sup> La Partie qui entend prendre une mesure de sauvegarde relative à un produit agricole le notifie immédiatement, et dans tous les cas avant de prendre la mesure, à l’autre Partie. Dans les 60 jours suivant la notification, la Partie ayant adressé la notification fournit toutes les informations pertinentes concernant la mesure de sauvegarde. À la demande de la Partie visée par la mesure, la Partie émettrice entre en consultations avec la Partie visée au sujet des conditions d’application de la mesure.
 
 <sup>4.</sup> Dans un délai de cinq ans à compter de la date d’entrée en vigueur du présent Accord, les Parties réexaminent le présent article et déterminent si des modifications sont requises.
 
@@ -829,7 +823,7 @@ Annexe 1
 |  | – – autres: |  |  |  |  |
 |  | – – – fruits à noyau, autres, entiers: |  |  |  |  |
 | 0813.4089 | – – – – autres | 0.00 |  |  |  |
-| 0814 | Ecorces d’agrumes ou de melons<br>(y compris de pastèques), fraîches, congelées, présentées dans l’eau salée, soufrée ou additionnée d’autres substances servant à assurer provisoirement leur conservation ou bien séchées |  |  |  |  |
+| 0814 | Écorces d’agrumes ou de melons<br>(y compris de pastèques), fraîches, congelées, présentées dans l’eau salée, soufrée ou additionnée d’autres substances servant à assurer provisoirement leur conservation ou bien séchées |  |  |  |  |
 | 0814.0000 | Écorces d’agrumes ou de melons<br>(y compris de pastèques), fraîches, congelées, présentées dans l’eau salée, soufrée ou additionnée d’autres substances servant à assurer provisoirement leur conservation ou bien séchées | 0.00 |  |  |  |
 | 09 | Café, thé, maté et épices |  |  |  |  |
 | 0904 | Poivre (du genre Piper); piments du genre Capsicum ou du genre Pimenta, séchés ou broyés ou pulvérisés |  |  |  |  |
@@ -1423,7 +1417,7 @@ Annexe 2
 | 0201 20 50 10 | – – – Calves | 10 | 2.5 | KM/kg | 10 % reduction |  |
 | 0202 10 00 00 | – Carcases and half−carcases | 10 | 1.8 | KM/kg | 10 % reduction |  |
 | 0202 10 00 20 | – – Bullcalves | 10 | 1.8 | KM/kg | 10 % reduction |  |
-| 0202 20 10 00 | – – 'Compensated' quarters | 10 | 1.5 | KM/kg | 10 % reduction |  |
+| 0202 20 10 00 | – – ’Compensated’ quarters | 10 | 1.5 | KM/kg | 10 % reduction |  |
 | 0202 20 30 00 | – – Unseparated or separated forequarters | 10 | 1.5 | KM/kg | 10 % reduction |  |
 | 0202 20 30 10 | – – – Calves | 10 | 1.5 | KM/kg | 10 % reduction |  |
 | 0202 20 30 20 | – – – Bullcalves | 10 | 1.5 | KM/kg | 10 % reduction |  |
@@ -1432,7 +1426,7 @@ Annexe 2
 | 0202 20 50 20 | – – – Bullcalves | 10 | 2 | KM/kg | 10 % reduction |  |
 | 0202 20 90 10 | – – – Calves | 10 | 2 | KM/kg | 10 % reduction |  |
 | 0202 20 90 20 | – – – Bullcalves | 10 | 1.5 | KM/kg | 10 % reduction |  |
-| 0202 30 10 00 | – – Forequarters, whole or cut into a maximum<br> of five pieces, each quarter being in <br> a single block; 'compensated' quarters <br> in two blocks, one of which contains the<br> forequarter, whole or cut into a maximum<br> of five pieces, and the other, the <br> hindquarter, ex | 10 | 1.5 | KM/kg | 10 % reduction |  |
+| 0202 30 10 00 | – – Forequarters, whole or cut into a maximum<br> of five pieces, each quarter being in <br> a single block; ’compensated’ quarters <br> in two blocks, one of which contains the<br> forequarter, whole or cut into a maximum<br> of five pieces, and the other, the <br> hindquarter, ex | 10 | 1.5 | KM/kg | 10 % reduction |  |
 | 0202 30 10 10 | – – – Calves | 10 | 2 | KM/kg | 10 % reduction |  |
 | 0202 30 50 10 | – – – Calves | 10 | 2 | KM/kg | 10 % reduction |  |
 | 0202 30 50 20 | – – – Bullcalves | 10 | 2 | KM/kg | 10 % reduction |  |
@@ -1549,10 +1543,10 @@ Annexe 2
 | 0406 90 13 00 | – – – Emmentaler | 10 | 0.8 | KM/kg | 100 % reduction |  |
 | 0406 90 15 00 | – – – Gruyère, Sbrinz | 10 | 0.8 | KM/kg | 100 % reduction |  |
 | 0406 90 17 00 | – – – Bergkäse, Appenzell | 10 | 0.8 | KM/kg | 100 % reduction |  |
-| 0406 90 18 00 | – – – Fromage fribourgeois, Vacherin Mont d'Or and Tête de Moine | 10 | 0.8 | KM/kg | 100 % reduction |  |
+| 0406 90 18 00 | – – – Fromage fribourgeois, Vacherin Mont d’Or and Tête de Moine | 10 | 0.8 | KM/kg | 100 % reduction |  |
 | 0406 90 19 00 | – – – Glarus herb cheese (known as <br> Schabziger) made from skimmed milk <br> and mixed with finely ground herbs | 10 | 0.8 | KM/kg | 100 % reduction |  |
 | 0406 90 21 00 | – – – Cheddar | 10 | 0.8 | KM/kg | 100 % reduction |  |
-| 0406 90 23 00 | – – – Edam | 10 | 0.8 | KM/kg | 100 % reduction |  |
+| 0406 90 23 00 | – – – Édam | 10 | 0.8 | KM/kg | 100 % reduction |  |
 | 0406 90 25 00 | – – – Tilsit | 10 | 0.8 | KM/kg | 100 % reduction |  |
 | 0406 90 27 00 | – – – Butterkäse | 10 | 0.8 | KM/kg | 100 % reduction |  |
 | 0406 90 29 00 | – – – Kashkaval | 10 | 0.8 | KM/kg | 100 % reduction |  |
@@ -1560,7 +1554,7 @@ Annexe 2
 | 0406 90 35 00 | – – – Kefalo−Tyri | 10 | 0.8 | KM/kg | 100 % reduction |  |
 | 0406 90 37 00 | – – – Finlandia | 10 | 0.8 | KM/kg | 100 % reduction |  |
 | 0406 90 39 00 | – – – Jarlsberg | 10 | 0.8 | KM/kg | 100 % reduction |  |
-| 0406 90 50 00 | – – – – Cheese of sheep's milk or buffalo milk<br> in containers containing brine, or in<br> sheepskin or goatskin bottles | 10 | 0.8 | KM/kg | 100 % reduction |  |
+| 0406 90 50 00 | – – – – Cheese of sheep’s milk or buffalo milk<br> in containers containing brine, or in<br> sheepskin or goatskin bottles | 10 | 0.8 | KM/kg | 100 % reduction |  |
 | 0406 90 61 00 | – – – – – – – Grana Padano, <br> Parmigiano Reggiano | 10 | 0.8 | KM/kg | 100 % reduction |  |
 | 0406 90 63 00 | – – – – – – – Fiore Sardo, Pecorino | 10 | 0.8 | KM/kg | 100 % reduction |  |
 | 0406 90 69 00 | – – – – – – – Other | 10 | 0.8 | KM/kg | 100 % reduction |  |
@@ -1830,9 +1824,9 @@ Annexe 2
 | 3504 00 10 00 | – Concentrated milk proteins specified in <br> additional note 1 to this chapter | 5 |  |  | 100 % reduction |  |
 | 3504 00 90 00 | – Other | 5 |  |  | 100 % reduction |  |
 
-[^1]: Texte original anglais.
-[^2]: Art. 1 al. 1 let. b de l’AF du 17 mars 2014 (RO 2015 83).
-[^3]: RS 0.632.311.911
-[^4]: RS 0.632.11
-[^5]: RS 0.631.112.514
+[^1]: Art. 1 al. 1 let. b de l’AF du 17 mars 2014 (RO 2015 83).
+[^2]: RS 0.632.311.911
+[^3]: RS 0.632.11
+[^4]: RS 0.631.112.514
+[^5]: Nouvelle teneur selon l’annexe du Prot. du 7 juil. 2022, approuvé par l’Ass. féd. le 18 mars 2021, en vigueur pour la Suisse depuis le 1er sept. 2023 (RO 2023 578; 2021 644 art. 1, al. 2, let. e, no 2; FF 2021 344).
 [^6]: RS 0.632.20, annexe 1A.3

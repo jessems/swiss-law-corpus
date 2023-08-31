@@ -4,8 +4,8 @@ sr: "0.632.311.911.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/20"
 title: "Landwirtschaftsabkommen vom 24. Juni 2013 zwischen der Schweizerischen Eidgenossenschaft und Bosnien und Herzegowina (mit Anhängen)"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/20/20150101/de/xml/fedlex-data-admin-ch-eli-cc-2015-20-20150101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/20/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-20-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 AS **2015** 85; BBl **2014**1185 1309
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
 Landwirtschaftsabkommen<br>zwischen der Schweizerischen Eidgenossenschaft und <br>Bosnien und Herzegowina
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 17. März 2014[^2]
 
 In Kraft getreten am 1. Januar 2015
 
-(Stand am 1. Januar 2015)
+(Stand am 1. September 2023)
 
 ###### Art. 1 Anwendungs- und Geltungsbereich
 
@@ -44,11 +44,9 @@ Dieses Abkommen findet Anwendung auf den Handel zwischen den Vertragsparteien mi
 
 <sup>2.</sup> Bosnien und Herzegowina gewährt auf landwirtschaftlichen Erzeugnissen schweizerischen Ursprungs Zollkonzessionen nach Anhang 2, sofern für Ausfuhren solcher Erzeugnisse keine Ausfuhrsubventionen durch die Schweiz ausgerichtet werden.
 
-###### Art. 3 Ursprungsregeln und administrative Zusammenarbeit
+###### Art. 3[^6] Ursprungsregeln und administrative Zusammenarbeit
 
-<sup>1.</sup> Vorbehältlich der Ausnahme nach Absatz 2 findet Artikel 8 des Freihandelsabkommens *mut**a**tis mutandis*Anwendung auf dieses Abkommen.
-
-<sup>2.</sup> Für die Zwecke dieses Abkommens ist zwischen den Vertragsparteien ausschliesslich die bilaterale Kumulation zulässig.
+Anhang IX des Freihandelsabkommens findet auf dieses Abkommen sinngemäss Anwendung.
 
 ###### Art. 4 Dialog
 
@@ -60,7 +58,7 @@ Die Vertragsparteien verpflichten sich, ihre Bemühungen zur Erreichung einer we
 
 ###### Art. 6 WTO-Übereinkommen über die Landwirtschaft
 
-Die Vertragsparteien bekräftigen mit Ausnahme der Ausfuhrsubventionen nach Artikel 2 Absätze 1 und 2 dieses Abkommens ihre Rechte und Pflichten aus dem WTO-Übereinkommen über die Landwirtschaft[^6].
+Die Vertragsparteien bekräftigen mit Ausnahme der Ausfuhrsubventionen nach Artikel 2 Absätze 1 und 2 dieses Abkommens ihre Rechte und Pflichten aus dem WTO-Übereinkommen über die Landwirtschaft[^7].
 
 ###### Art. 7 Bestimmungen des Freihandelsabkommens
 
@@ -430,7 +428,7 @@ Anhang 1
 |  | – – – – vom 15. Februar bis<br> 20. Dezember: |  |  |  |  |
 | 0705.1991 | – – – – – innerhalb des Zollkontin-<br> gents (K-Nr. 15) einge-<br> führt | 5.00 |  |  |  |
 |  | – Zichorien: |  |  |  |  |
-|  | – – Witloof-Zichorie (*Cichorium<br> intybus var. foliosum*): |  |  |  |  |
+|  | – – Witloof-Zichorie (*Cichorium**<br> intybus var. foliosum*): |  |  |  |  |
 | 0705.2110 | – – – vom 21. Mai bis 30. September | 3.50 |  |  |  |
 |  | – – – vom 1. Oktober bis 20. Mai: |  |  |  |  |
 | 0705.2111 | – – – – innerhalb des Zollkontin-<br> gents (K-Nr. 15) eingeführt | 3.50 |  |  |  |
@@ -557,13 +555,13 @@ Anhang 1
 |  | – Pilze und Trüffeln: |  |  |  |  |
 | 0709.5100 | – – Pilze der Gattung *Agaricus* | 0.00 |  |  |  |
 | 0709.5900 | – – andere | 0.00 |  |  |  |
-|  | – Früchte der Gattungen *Caps**i**cum*<br> oder *Pimenta*: |  |  |  |  |
+|  | – Früchte der Gattungen *Capsicum*<br> oder *Pimenta*: |  |  |  |  |
 |  | – – Peperoni: |  |  |  |  |
 | 0709.6011 | – – – vom 1. November bis 31. März | 0.00 |  |  |  |
 | 0709.6012 | – – – vom 1. April bis 31. Oktober | 5.00 |  |  |  |
 | 0709.6090 | – – andere | 0.00 |  |  |  |
-|  | – Spinat, Neuseelandspinat (*Tetrag**o**nia*) und Gartenmelde: |  |  |  |  |
-|  | – – Spinat, Neuseelandspinat<br> (*Tetr**a**gonia*): |  |  |  |  |
+|  | – Spinat, Neuseelandspinat (*Tetragonia*) und Gartenmelde: |  |  |  |  |
+|  | – – Spinat, Neuseelandspinat<br> (*Tetragonia*): |  |  |  |  |
 | 0709.7010 | – – – vom 16. Dezember bis<br> 14. Februar | 5.00 |  |  |  |
 |  | – – – vom 15. Februar bis<br> 15. Dezember: |  |  |  |  |
 | 0709.7011 | – – – – innerhalb des Zollkontin-<br> gents (K-Nr. 15) eingeführt | 5.00 |  |  |  |
@@ -597,10 +595,10 @@ Anhang 1
 | 0711.9020 | – – Kapern | 0.00 |  |  |  |
 | 0712 | Gemüse, getrocknet, auch in Stücke oder Scheiben geschnitten, oder anders zerkleinert oder in Pulverform, aber nicht weiter zubereitet |  |  |  |  |
 | 0712.2000 | – Speisezwiebeln | 0.00 |  |  |  |
-|  | – Pilze, Judasohren (*Auricularia* <br> spp.), Zitterlinge, Silberohren<br> (*Tr**e**mella* spp.) und Trüffeln: |  |  |  |  |
+|  | – Pilze, Judasohren (*Auricularia* <br> spp.), Zitterlinge, Silberohren<br> (*Tremella* spp.) und Trüffeln: |  |  |  |  |
 | 0712.3100 | – – Pilze der Gattung *Agaricus* | 0.00 |  |  |  |
 | 0712.3200 | – – Judasohren (*Auricularia* spp.) | 0.00 |  |  |  |
-| 0712.3300 | – – Zitterlinge, Silberohren<br> (*Tr**e**mella* spp.) | 0.00 |  |  |  |
+| 0712.3300 | – – Zitterlinge, Silberohren<br> (*Tremella* spp.) | 0.00 |  |  |  |
 | 0712.3900 | – – andere | 0.00 |  |  |  |
 |  | – andere Gemüse; Gemüse-<br> mischungen: |  |  |  |  |
 |  | – – Kartoffeln, auch in Stücke oder<br> Scheiben geschnitten, aber <br> nicht weiter zubereitet: |  |  |  |  |
@@ -620,7 +618,7 @@ Anhang 1
 |  | – – andere: |  |  |  |  |
 | 0713.2099 | – – – andere | 0.00 |  |  |  |
 |  | – Bohnen (*Vigna* spp., *Phaseolus*<br> spp.): |  |  |  |  |
-|  | – – Bohnen der Arten *Vigna mu**n**go*<br> (L.) Hepper oder *Vigna radiata*<br> (L.) Wilczek: |  |  |  |  |
+|  | – – Bohnen der Arten *Vigna mungo*<br> (L.) Hepper oder *Vigna radiata*<br> (L.) Wilczek: |  |  |  |  |
 |  | – – – ganz, unbearbeitet: |  |  |  |  |
 | 0713.3119 | – – – – andere | 0.00 |  |  |  |
 |  | – – – andere: |  |  |  |  |
@@ -630,7 +628,7 @@ Anhang 1
 | 0713.3219 | – – – – andere | 0.00 |  |  |  |
 |  | – – – andere: |  |  |  |  |
 | 0713.3299 | – – – – andere | 0.00 |  |  |  |
-|  | – – Gartenbohnen (*Phaseolus*<br> *vulg**a**ris*): |  |  |  |  |
+|  | – – Gartenbohnen (*Phaseolus*<br> *vulgaris*): |  |  |  |  |
 |  | – – – ganz, unbearbeitet: |  |  |  |  |
 | 0713.3319 | – – – – andere | 0.00 |  |  |  |
 |  | – – – andere: |  |  |  |  |
@@ -645,10 +643,10 @@ Anhang 1
 | 0713.4019 | – – – andere | 0.00 |  |  |  |
 |  | – – andere: |  |  |  |  |
 | 0713.4099 | – – – andere | 0.00 |  |  |  |
-|  | – Puffbohnen, Saubohnen oder Dicke<br> Bohnen (*Vicia faba var. major*) und<br> Pferdebohnen oder Ackerbohnen<br> (*Vicia faba var. equ**i**na*, *Vicia faba<br> var. minor*): |  |  |  |  |
+|  | – Puffbohnen, Saubohnen oder Dicke<br> Bohnen (*Vicia faba var. major*) und<br> Pferdebohnen oder Ackerbohnen<br> (*Vicia faba var. equina*, *Vicia faba**<br> var. minor*): |  |  |  |  |
 |  | – – ganz, unbearbeitet: |  |  |  |  |
 |  | – – – zur Aussaat: |  |  |  |  |
-| 0713.5015 | – – – – Ackerbohnen (*Vicia faba<br> var. minor*) | 0.00 |  |  |  |
+| 0713.5015 | – – – – Ackerbohnen (*Vicia faba**<br> var. minor*) | 0.00 |  |  |  |
 | 0713.5018 | – – – – andere | 0.00 |  |  |  |
 | 0713.5019 | – – – andere | 0.00 |  |  |  |
 |  | – – andere: |  |  |  |  |
@@ -690,7 +688,7 @@ Anhang 1
 | 0802.3190 | – – – andere | 0.00 |  |  |  |
 |  | – – ohne Schale: |  |  |  |  |
 | 0802.3290 | – – – andere | 0.00 |  |  |  |
-| 0802.4000 | – Esskastanien und Maronen<br> (*Cast**a**nea* spp.) | 0.00 |  |  |  |
+| 0802.4000 | – Esskastanien und Maronen<br> (*Castanea* spp.) | 0.00 |  |  |  |
 | 0802.5000 | – Pistazien | 0.00 |  |  |  |
 | 0802.6000 | – Macadamianüsse | 0.00 |  |  |  |
 |  | – andere: |  |  |  |  |
@@ -708,7 +706,7 @@ Anhang 1
 | 0805.1000 | – Orangen | 0.00 |  |  |  |
 | 0805.2000 | – Mandarinen (einschliesslich<br> Tangerinen und Satsumas);<br> Clementinen, Wilkings und<br> ähnliche Kreuzungen von Zitrus-<br> früchten | 0.00 |  |  |  |
 | 0805.4000 | – Pampelmusen und Grapefruits | 0.00 |  |  |  |
-| 0805.5000 | – Zitronen (*Citrus limon*, *Citrus<br> limonum*) und Limetten (*Citrus<br> aurantifolia*, *Citrus latifolia*) | 0.00 |  |  |  |
+| 0805.5000 | – Zitronen (*Citrus limon*, *Citrus**<br> limonum*) und Limetten (*Citrus**<br> aurantifolia*, *Citrus latifolia*) | 0.00 |  |  |  |
 | 0805.9000 | – andere | 0.00 |  |  |  |
 | 0806 | Weintrauben, frisch oder getrocknet |  |  |  |  |
 |  | – frisch: |  |  |  |  |
@@ -790,7 +788,7 @@ Anhang 1
 |  | – – – vom 1. Juli bis 31. Oktober: |  |  |  |  |
 | 0810.2021 | – – – – innerhalb des Zollkontin-<br> gents (K-Nr. 19) eingeführt | 0.00 |  |  |  |
 | 0810.2030 | – – Maulbeeren und Loganbeeren | 0.00 |  |  |  |
-| 0810.4000 | – Preiselbeeren, Heidelbeeren und<br> andere Früchte der Gattung<br> *Vacc**i**nium* | 0.00 |  |  |  |
+| 0810.4000 | – Preiselbeeren, Heidelbeeren und<br> andere Früchte der Gattung<br> *Vaccinium* | 0.00 |  |  |  |
 | 0810.5000 | – Kiwi | 0.00 |  |  |  |
 | 0810.6000 | – Durian | 0.00 |  |  |  |
 |  | – andere: |  |  |  |  |
@@ -842,7 +840,7 @@ Anhang 1
 | 0905.0000 | Vanille | 0.00 |  |  |  |
 | 0906 | Zimt und Zimtblüten |  |  |  |  |
 |  | – weder zerrieben noch in<br> Pulverform: |  |  |  |  |
-| 0906.1100 | – – Cinnamon (*Cinnamomum<br> zeyl**a**nicum* Blume) | 0.00 |  |  |  |
+| 0906.1100 | – – Cinnamon (*Cinnamomum**<br> zeylanicum* Blume) | 0.00 |  |  |  |
 | 0906.1900 | – – andere | 0.00 |  |  |  |
 | 0906.2000 | – zerrieben oder in Pulverform | 0.00 |  |  |  |
 | 0907 | Gewürznelken (Mutternelken, Nelkenstiele) |  |  |  |  |
@@ -974,8 +972,8 @@ Anhang 1
 | 1209.2100 | – – von Luzerne | 0.00 |  |  |  |
 | 1209.2200 | – – von Klee (Trifolium spp.) | 0.00 |  |  |  |
 | 1209.2300 | – – von Schwingel | 0.00 |  |  |  |
-| 1209.2400 | – – von Wiesenrispengras<br> (*Poa prate**n**sis* L.) | 0.00 |  |  |  |
-| 1209.2500 | – – von Weidelgras (*Lolium muti-*<br> *florum Lam*., *Lolium p**e**renne* L.) | 0.00 |  |  |  |
+| 1209.2400 | – – von Wiesenrispengras<br> (*Poa pratensis* L.) | 0.00 |  |  |  |
+| 1209.2500 | – – von Weidelgras (*Lolium muti-*<br> *florum Lam*., *Lolium perenne* L.) | 0.00 |  |  |  |
 |  | – – andere: |  |  |  |  |
 |  | – – – von Wicken und Lupinen: |  |  |  |  |
 | 1209.2919 | – – – – andere | 0.00 |  |  |  |
@@ -996,7 +994,7 @@ Anhang 1
 | 1211.3000 | – Cocablätter | 0.00 |  |  |  |
 | 1211.4000 | – Mohnstroh | 0.00 |  |  |  |
 | 1211.9000 | – andere | 0.00 |  |  |  |
-| 1212 | Johannisbrot, Algen, Zuckerrüben und Zuckerrohr, frisch, gekühlt, gefroren oder getrocknet, auch in Pulverform; Fruchtkerne und Fruchtsteine und andere pflanzliche Waren (einschliesslich Zichorienwurzeln der Varietät *Cichor**i**um intybus sativum*, nicht geröstet), der hauptsächlich zur menschlichen Ernährung dienenden Art, anderweit weder genannt noch inbegriffen |  |  |  |  |
+| 1212 | Johannisbrot, Algen, Zuckerrüben und Zuckerrohr, frisch, gekühlt, gefroren oder getrocknet, auch in Pulverform; Fruchtkerne und Fruchtsteine und andere pflanzliche Waren (einschliesslich Zichorienwurzeln der Varietät *Cichorium intybus sativum*, nicht geröstet), der hauptsächlich zur menschlichen Ernährung dienenden Art, anderweit weder genannt noch inbegriffen |  |  |  |  |
 |  | – Algen: |  |  |  |  |
 | 1212.2090 | – – andere | 0.00 |  |  |  |
 |  | – andere: |  |  |  |  |
@@ -1834,4 +1832,5 @@ Anhang 2
 [^3]: SR 0.632.311.911
 [^4]: SR 0.632.11
 [^5]: SR 0.631.112.514
-[^6]: SR 0.632.20, Anhang 1A.3
+[^6]: Fassung gemäss Anhang des Abk. vom 7. Juli 2022, von der Bundesversammlung genehmigt am 18. März 2021, in Kraft für die schweiz seit 1. Sept. 2023 (AS 2023 577; 2021 644 Art. 1 Abs. 2 Bst. b Ziff. 3; BBl 2021 344).
+[^7]: SR 0.632.20, Anhang 1A.3
