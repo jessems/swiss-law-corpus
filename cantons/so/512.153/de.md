@@ -1,308 +1,232 @@
 ---
 jurisdiction: "SO"
 number: "512.153"
-title: "Einführungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz"
+title: "Einführungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration und zum Asylgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/81232/de"
+version: "2023-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/512.153/versions/5399/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16443"
-format: "pdf"
+format: "lexwork"
 ---
 
 512.153
-Einführungsverordnung zum
-Bundesgesetz über die Ausländerinnen
-und Ausländer und zum Asylgesetz
-(EAuV)
-Vom 21. Juli 2011 (Stand 1. Januar 2017)
+
+Einführungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration und zum Asylgesetz\*
+
+(EV AIG und AsylG)
+
+Vom 21.07.2011 (Stand 01.09.2023)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 98 Absatz 3 und Artikel 124 Absatz 2 des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember
-20051); Artikel 17 und Artikel 88 Absatz 1 der Verordnung über Zulassung,
-Aufenthalt und Erwerbstätigkeit (VZAE) vom 24. Oktober 20072), Artikel 14
-Absatz 2 und Artikel 46 des Asylgesetzes (AsylG) vom 26. Juni 19983), Artikel 67 der Asylverordnung 2 über Finanzierungsfragen (Asylverordnung 2,
-AsylV 2) vom 11. August 19994) und Artikel 71 Absatz 2 der Verfassung des
-Kantons Solothurn (KV) vom 8. Juni 19865)
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
-5. April 2011 (RRB Nr. 2011/728)
+
+gestützt auf Artikel 98 Absatz 3 und 124 Absatz 2 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration (AIG) vom 16. Dezember 2005[^1]; Artikel 17 und 88 Absatz 1 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) vom 24. Oktober 2007[^2], Artikel 14 Absatz 2 und 46 des Asylgesetzes (AsylG) vom 26. Juni 1998[^3], Artikel 67 der Asylverordnung 2 über Finanzierungsfragen (Asylverordnung 2, AsylV 2) vom 11. August 1999[^4] und Artikel 71 Absatz 2 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^5]
+
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 5. April 2011 (RRB Nr. 2011/728)\*
+
 beschliesst:
 
-1. Gemeinsame Bestimmungen
-1.1 Allgemeines
-§ 1
-Zweck
-Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Ausländerinnen und Ausländer (AuG) vom 16. Dezember 20056) und des Asylgesetzes (AsylG) vom 26. Juni 19987).
+# 1. Gemeinsame Bestimmungen
 
-1
+## 1.1 Allgemeines
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
+###### § 1 Zweck
 
-SR 142.20.
-SR 142.201.
-SR 142.31.
-SR 142.312.
-BGS 111.1.
-SR 142.20.
-SR 142.31.
+<sup>1</sup> Diese Verordnung regelt den Vollzug des AIG[^6] und des AsylG[^7].\*
+
+## 1.2 Behörden und Zuständigkeiten
+
+###### § 2 Departement
+
+<sup>1</sup> Das Departement vollzieht das AIG[^8] und das AsylG[^9], soweit das Bundesrecht oder kantonale Vorschriften keine andere Behörde bezeichnen.\*
+
+<sup>2</sup> Es informiert die Gemeinden laufend über Neuerungen auf dem Gebiet der Ausländer- und Asylgesetzgebung.
+
+<sup>3</sup> Es koordiniert die Tätigkeit der am Vollzug der Ausländer- und Asylgesetzgebung beteiligten Behörden.
+
+<sup>4</sup> Es kann weitere Behörden und Stellen zur Erfüllung seiner Aufgaben beiziehen. Diese wirken unterstützend am Vollzug der Ausländer- und Asylgesetzgebung mit.
+
+###### § 3 Gemeinden\*
+
+<sup>1</sup> Die Gemeinden unterstützen den Vollzug der Ausländer- und Asylgesetzgebung.\*
+
+<sup>2</sup> Die Gemeinden nehmen Gesuche für Ausländerausweise mit oder ohne Datenchip entgegen.\*
+
+###### § 4 Polizei Kanton Solothurn
+
+<sup>1</sup> Die Polizei Kanton Solothurn kann zur Unterstützung beigezogen werden, insbesondere im Bereich der Sachverhaltsermittlungen sowie der Zwangsmassnahmen.
+
+## 1.3 Verfahren, Rechtsweg und Strafverfolgung
+
+###### § 5 Anwendbares Recht
+
+<sup>1</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (VRG) vom 15. November 1970[^10].
+
+<sup>2</sup> Vorbehalten bleiben abweichende Bestimmungen des Bundesrechts.
+
+###### § 6 Verwaltungsgerichtsbeschwerde
+
+<sup>1</sup> Gegen Verfügungen des Departements kann innert zehn Tagen beim kantonalen Verwaltungsgericht Beschwerde eingereicht werden.
+
+###### § 7 Strafverfolgung, Verzeigung
+
+<sup>1</sup> Widerhandlungen gegen ausländerrechtliche Vorschriften werden nach Artikel 115 ff. AIG[^11] sowie Artikel 115 ff. AsylG[^12] verfolgt.\*
+
+<sup>2</sup> Das Anzeigerecht der Behörden und Angestellten des Kantons und der Gemeinden richtet sich nach § 20 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung (EG StPO) vom 10. März 2010[^13].
+
+# 2. Bestimmungen zum Bundesgesetz über die Ausländerinnen und Ausländer
+
+## 2.1 Erwerbstätigkeit
+
+###### § 8 Arbeitsmarktlicher Vorrang
+
+<sup>1</sup> Bei Gesuchen, die dem Vorrang inländischer Arbeitskräfte unterliegen, kann das Departement die Stellungnahme des Regionalen Arbeitsvermittlungszentrums (RAV) einholen.\*
+
+## 2.2 Zwangsmassnahmen
+
+###### § 9 Anordnung (Art. 70, 73-80a AIG, Art. 9 AsylG)\*
+
+<sup>1</sup> Das Departement ordnet die Haft, die Durchsuchungen sowie die kurzfristige Festhaltung an.
+
+<sup>2</sup> Es orientiert die betroffene Person über den Zweck der Haft im Rahmen der Einvernahme und unterrichtet sie über ihre Rechte.
+
+<sup>3</sup> Anordnungen nach Artikel 70 Absatz 2 AIG[^14] trifft der Haftrichter oder die Haftrichterin.\*
+
+###### § 10 Richterliche Überprüfung (Art. 73 Abs. 5, Art. 80, Art. 80a AIG)\*
+
+<sup>1</sup> Der Haftrichter oder die Haftrichterin prüft die Haft sowie die kurzfristige Festhaltung gestützt auf die bundesrechtlichen Vorschriften.
+
+###### § 11 Rechtsweg
+
+<sup>1</sup> Gegen Entscheide der Haftrichterin oder des Haftrichters kann innert zehn Tagen beim kantonalen Verwaltungsgericht Beschwerde erhoben werden.
+
+###### § 12 Haftvollzug
+
+<sup>1</sup> Die Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft sowie die Ausschaffungshaft wegen fehlender Mitwirkung bei der Beschaffung der Reisepapiere werden nach Artikel 81 AIG[^15] und nach der kantonalen Strafvollzugsgesetzgebung vollzogen.\*
+
+## 2.3 Gebühren
+
+###### § 13 Anwendbares Recht
+
+<sup>1</sup> Die im ausländerrechtlichen Verfahren anfallenden Gebühren werden gemäss der Verordnung über die Gebühren zum Ausländer- und Integrationsgesetz (GebV-AIG) vom 24. Oktober 2007[^16] erhoben.\*
+
+<sup>2</sup> Für Verfügungen und Dienstleistungen, die nicht in Artikel 8 GebV-AIG vorgesehen sind, sowie für arbeitsmarktliche Begutachtungen gilt der Gebührentarif (GT) vom 24. Oktober 1979[^17].\*
+
+###### § 13<sup>bis</sup>\* Aufteilung Gebührenertrag\*
+
+<sup>1</sup> Den Gemeinden stehen die Gebühren aus folgenden Geschäftsfällen zu:\*
+
+- a)\* Adressmutationen von EU-/EFTA- und Drittstaatsangehörigen innerhalb der Gemeinde;
+- b)\* Gemeindewechsel von EU-/EFTA- und Drittstaatsangehörigen innerhalb des Kantons;
+- c)\* Kantonswechsel (Zuzug in den Kanton Solothurn) von EU-/EFTA-Staatsangehörigen.
+
+<sup>2</sup> Die Gebühren werden durch die Gemeinden direkt mittels Vorinkasso bei der Beantragung erhoben.\*
+
+<sup>3</sup> Sämtliche Gebühren aus anderen Geschäftsfällen stehen dem Kanton zu und werden durch diesen direkt erhoben.\*
+
+# 3. Schlussbestimmungen
+
+###### § 14 Änderung des Gebührentarifs vom 24. Oktober 1979[^18]
+
+<sup>1</sup> Die Änderung wurde im entsprechenden Erlass nachgeführt.
+
+###### § 15 Aufhebung bisheriger Erlasse
+
+<sup>1</sup> Mit Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
+
+- a) Verordnung über Zwangsmassnahmen im Ausländerrecht vom 14. Mai 1996[^19];
+- b) Verordnung über die Begrenzung der Zahl der erwerbstätigen Ausländer vom 29. November 1983[^20].
+
+###### § 16 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.
+
+KRB Nr. RG 051/2011 vom 21. Juni 2011.
+
+Dieser Beschluss unterliegt dem fakultativen Referendum.
+
+Die Referendumsfrist ist am 13. Oktober 2011 unbenutzt abgelaufen.
+
+Inkrafttreten am 1. Januar 2012.
+
+Publiziert im Amtsblatt vom 11. November 2011.
 
 GS 2011, 34
 
-1
+# \* Änderungstabelle - Nach Beschluss
 
-512.153
-1.2 Behörden und Zuständigkeiten
-§ 2
-Departement
-Das Departement vollzieht das Bundesgesetz über die Ausländerinnen
-und Ausländer und das Asylgesetz, soweit das Bundesrecht oder kantonale
-Vorschriften keine andere Behörde bezeichnen.
-2
-Es informiert die Gemeinden laufend über Neuerungen auf dem Gebiet
-der Ausländer- und Asylgesetzgebung.
-3
-Es koordiniert die Tätigkeit der am Vollzug der Ausländer- und Asylgesetzgebung beteiligten Behörden.
-4
-Es kann weitere Behörden und Stellen zur Erfüllung seiner Aufgaben
-beiziehen. Diese wirken unterstützend am Vollzug der Ausländer- und
-Asylgesetzgebung mit.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 21.07.2011 | 01.01.2012 | Erlass | Erstfassung | GS 2011, 34 |
+| 30.08.2016 | 01.01.2017 | § 3 | Sachüberschrift geändert | GS 2016, 27 |
+| 30.08.2016 | 01.01.2017 | § 3 Abs. 1 | geändert | GS 2016, 27 |
+| 30.08.2016 | 01.01.2017 | § 3 Abs. 2 | eingefügt | GS 2016, 27 |
+| 30.08.2016 | 01.01.2017 | § 13<sup>bis</sup> | eingefügt | GS 2016, 27 |
+| 21.03.2023 | 01.09.2023 | Erlasstitel | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | Ingress | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 1 Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 2 Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 7 Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 8 Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 9 | Sachüberschrift geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 9 Abs. 3 | eingefügt | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 10 | Sachüberschrift geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 12 Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13 Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13 Abs. 2 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> | Sachüberschrift geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> Abs. 1 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> Abs. 1, a) | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> Abs. 1, b) | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> Abs. 1, c) | eingefügt | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> Abs. 2 | geändert | GS 2023, 10 |
+| 21.03.2023 | 01.09.2023 | § 13<sup>bis</sup> Abs. 3 | geändert | GS 2023, 10 |
 
-§ 3
-Gemeinden*
-1
-Die Gemeinden unterstützen den Vollzug der Ausländer- und Asylgesetzgebung.*
-2
-Die Gemeinden nehmen Gesuche für Ausländerausweise mit oder ohne
-Datenchip entgegen.*
-§ 4
-Polizei Kanton Solothurn
-1
-Die Polizei Kanton Solothurn kann zur Unterstützung beigezogen werden, insbesondere im Bereich der Sachverhaltsermittlungen sowie der
-Zwangsmassnahmen.
+# \* Änderungstabelle - Nach Artikel
 
-1.3 Verfahren, Rechtsweg und Strafverfolgung
-§ 5
-Anwendbares Recht
-Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über den
-Rechtsschutz in Verwaltungssachen (VRG) vom 15. November 19701).
-2
-Vorbehalten bleiben abweichende Bestimmungen des Bundesrechts.
-1
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.07.2011 | 01.01.2012 | Erstfassung | GS 2011, 34 |
+| Erlasstitel | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| Ingress | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 1 Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 2 Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 3 | 30.08.2016 | 01.01.2017 | Sachüberschrift geändert | GS 2016, 27 |
+| § 3 Abs. 1 | 30.08.2016 | 01.01.2017 | geändert | GS 2016, 27 |
+| § 3 Abs. 2 | 30.08.2016 | 01.01.2017 | eingefügt | GS 2016, 27 |
+| § 7 Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 8 Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 9 | 21.03.2023 | 01.09.2023 | Sachüberschrift geändert | GS 2023, 10 |
+| § 9 Abs. 3 | 21.03.2023 | 01.09.2023 | eingefügt | GS 2023, 10 |
+| § 10 | 21.03.2023 | 01.09.2023 | Sachüberschrift geändert | GS 2023, 10 |
+| § 12 Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 13 Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 13 Abs. 2 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 13<sup>bis</sup> | 30.08.2016 | 01.01.2017 | eingefügt | GS 2016, 27 |
+| § 13<sup>bis</sup> | 21.03.2023 | 01.09.2023 | Sachüberschrift geändert | GS 2023, 10 |
+| § 13<sup>bis</sup> Abs. 1 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 13<sup>bis</sup> Abs. 1, a) | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 13<sup>bis</sup> Abs. 1, b) | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 13<sup>bis</sup> Abs. 1, c) | 21.03.2023 | 01.09.2023 | eingefügt | GS 2023, 10 |
+| § 13<sup>bis</sup> Abs. 2 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
+| § 13<sup>bis</sup> Abs. 3 | 21.03.2023 | 01.09.2023 | geändert | GS 2023, 10 |
 
-§ 6
-Verwaltungsgerichtsbeschwerde
-Gegen Verfügungen des Departements kann innert zehn Tagen beim
-kantonalen Verwaltungsgericht Beschwerde eingereicht werden.
-
-1
-
-§ 7
-Strafverfolgung, Verzeigung
-Widerhandlungen gegen ausländerrechtliche Vorschriften werden nach
-Artikel 115 ff. AuG sowie Artikel 115 ff. AsylG verfolgt.
-2
-Das Anzeigerecht der Behörden und Angestellten des Kantons und der
-Gemeinden richtet sich nach § 20 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung (EG StPO) vom 10. März 20102).
-1
-
-1)
-2)
-
-2
-
-BGS 124.11.
-BGS 321.3.
-
-512.153
-2. Bestimmungen zum Bundesgesetz über die
-Ausländerinnen und Ausländer
-2.1 Erwerbstätigkeit
-§ 8
-Arbeitsmarktlicher Vorrang
-Bei Gesuchen, die dem Vorrang inländischer Arbeitskräfte unterliegen,
-holt das Departement die Stellungnahme der Regionalen Arbeitsvermittlungszentren (RAV) ein.
-
-1
-
-2.2 Zwangsmassnahmen
-§ 9
-Anordnung (Art. 70, 73-80 AuG, Art. 9 AsylG)
-1
-Das Departement ordnet die Haft, die Durchsuchungen sowie die kurzfristige Festhaltung an.
-2
-Es orientiert die betroffene Person über den Zweck der Haft im Rahmen
-der Einvernahme und unterrichtet sie über ihre Rechte.
-§ 10
-Richterliche Überprüfung (Art. 73 Abs. 5, Art. 80 AuG)
-Der Haftrichter oder die Haftrichterin prüft die Haft sowie die kurzfristige
-Festhaltung gestützt auf die bundesrechtlichen Vorschriften.
-1
-
-§ 11
-Rechtsweg
-1
-Gegen Entscheide der Haftrichterin oder des Haftrichters kann innert
-zehn Tagen beim kantonalen Verwaltungsgericht Beschwerde erhoben
-werden.
-§ 12
-Haftvollzug
-Die Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft sowie die
-Ausschaffungshaft wegen fehlender Mitwirkung bei der Beschaffung der
-Reisepapiere werden nach Artikel 81 AuG1) und nach der kantonalen Strafvollzugsgesetzgebung vollzogen.
-1
-
-2.3 Gebühren
-§ 13
-Anwendbares Recht
-Die im ausländerrechtlichen Verfahren anfallenden Gebühren werden
-gemäss der Verordnung über die Gebühren zum Bundesgesetz über die
-Ausländerinnen und Ausländer (GebV-AuG) vom 24. Oktober 20072) erhoben.
-
-1
-
-1)
-2)
-
-SR 142.20.
-SR 142.209.
-
-3
-
-512.153
-2
-
-Für Verfügungen und Dienstleistungen, die nicht in Artikel 8 GebV-AuG
-vorgesehen sind, sowie für arbeitsmarktliche Begutachtungen gilt der Gebührentarif (GT) vom 24. Oktober 19791).
-
-§ 13bis* Aufteilung Gebührenertrag für Ausländerausweise ohne Erhebung der biometrischen Daten
-1
-Der Gebührenertrag für Ausländerausweise ohne Erhebung der biometrischen Daten wird zwischen den Gemeinden und dem Kanton wie folgt
-aufgeteilt:
-a)
-1/3 Gemeinde;
-b)
-2/3 Kanton.
-2
-Die Gemeinden beziehen die Gebühren für Ausländerausweise ohne Erhebung der biometrischen Daten.
-3
-Der Kanton rechnet monatlich mit den Gemeinden ab.
-
-3. Schlussbestimmungen
-§ 14
-Änderung des Gebührentarifs vom 24. Oktober 19792)
-Die Änderung wurde im entsprechenden Erlass nachgeführt.
-
-1
-
-§ 15
-Aufhebung bisheriger Erlasse
-1
-Mit Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
-a)
-Verordnung über Zwangsmassnahmen im Ausländerrecht vom
-14. Mai 19963);
-b)
-Verordnung über die Begrenzung der Zahl der erwerbstätigen Ausländer vom 29. November 19834).
-§ 16
-Inkrafttreten
-1
-Der Regierungsrat bestimmt das Inkrafttreten.
-KRB Nr. RG 051/2011 vom 21. Juni 2011.
-Dieser Beschluss unterliegt dem fakultativen Referendum.
-Die Referendumsfrist ist am 13. Oktober 2011 unbenutzt abgelaufen.
-Inkrafttreten am 1. Januar 2012.
-Publiziert im Amtsblatt vom 11. November 2011.
-
-1)
-2)
-3)
-4)
-
-4
-
-BGS 615.11.
-BGS 615.11.
-BGS 512.152.
-BGS 823.221.
-
-512.153
-* Änderungstabelle - Nach Beschluss
-Beschluss
-30.08.2016
-
-Inkrafttreten
-01.01.2017
-
-Element
-§3
-
-30.08.2016
-30.08.2016
-30.08.2016
-
-01.01.2017
-01.01.2017
-01.01.2017
-
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 13bis
-
-Änderung
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2016, 27
-GS 2016, 27
-GS 2016, 27
-GS 2016, 27
-
-5
-
-512.153
-* Änderungstabelle - Nach Artikel
-Element
-§3
-
-Beschluss
-30.08.2016
-
-Inkrafttreten
-01.01.2017
-
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 13bis
-
-30.08.2016
-30.08.2016
-30.08.2016
-
-01.01.2017
-01.01.2017
-01.01.2017
-
-6
-
-Änderung
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-
-GS Fundstelle
-GS 2016, 27
-GS 2016, 27
-GS 2016, 27
-GS 2016, 27
+[^1]: SR 142.20.
+[^2]: SR 142.201.
+[^3]: SR 142.31.
+[^4]: SR 142.312.
+[^5]: BGS 111.1.
+[^6]: SR 142.20.
+[^7]: SR 142.31.
+[^8]: SR 142.20.
+[^9]: SR 142.31.
+[^10]: BGS 124.11.
+[^11]: SR 142.20.
+[^12]: SR 142.31.
+[^13]: BGS 321.3.
+[^14]: SR 142.20.
+[^15]: SR 142.20.
+[^16]: SR 142.209.
+[^17]: BGS 615.11.
+[^18]: BGS 615.11.
+[^19]: BGS 512.152.
+[^20]: BGS 823.221.
