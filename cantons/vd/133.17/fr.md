@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "133.17"
 title: "LOI sur les dossiers de police judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/43ee8b72-0efd-4412-9ccf-0715bd1f5817/html"
+version: "2023-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/133.17?id=d0c8d8b2-e486-4e7c-a579-108991ea9394"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19101"
 format: "portal-html"
 ---
@@ -27,15 +27,15 @@ décrète
 
 ###### Art. 1 Définition[^1]
 
-<sup>1</sup> Sont considérées comme dossiers de police judiciaire toutes les informations personnelles conservées par la police et relatives à un crime, un délit ou une contravention relevant du droit pénal fédéral, exception faite des condamnations portées au registre des contraventions de circulation.
+<sup>1</sup> Sont considérées comme dossiers de police judiciaire toutes les informations personnelles conservées par la police et relatives à un crime, un délit ou une contravention relevant du droit pénal fédéral, cantonal ou communal.
 
-<sup>2</sup> Les dossiers comprennent les documents littéraux ou photographiques (dossiers proprement dits) et les fichiers, quel que soit leur support matériel.
+<sup>2</sup> Les dossiers comprennent les documents littéraux ou d'imagerie (dossiers proprement dits) et les fichiers, quel que soit leur support matériel.
 
 ###### Art. 2 Contenu des dossiers[^2]
 
 <sup>1</sup> Seules les informations utiles à la prévention, la recherche et la répression des infractions peuvent être enregistrées.
 
-<sup>2</sup> Il est notamment interdit de réunir et de conserver des informations sur les convictions politiques, morales ou religieuses des individus, à moins que celles-ci ne soient en relation étroite avec un crime ou un délit.
+<sup>2</sup> Il est notamment interdit de réunir et de conserver des informations sur les convictions politiques, morales, religieuses ou concernant l'orientation sexuelle des individus, à moins que celles-ci ne soient en relation étroite avec un crime ou un délit.
 
 <sup>3</sup> Les données non pertinentes ou inadéquates doivent être radiées.
 
@@ -69,15 +69,17 @@ décrète
 
 ###### Art. 8 Modalités[^6]
 
-<sup>1</sup> Le droit d'accès est strictement limité aux besoins du service ou de la procédure de renseignements ou de rectification. Les dossiers sont consultés sur place, sous réserve des exceptions consenties par le commandement de la police cantonale.
+<sup>1</sup> Le droit d'accès est strictement limité aux besoins du service ou de la procédure de renseignements, de rectification ou de suppression. Les dossiers sont consultés sur place, sous réserve des exceptions consenties par le commandement de la police cantonale.
 
 <sup>2</sup> Aucun document tiré directement d'un dossier ni aucune fiche ne peuvent être emportés.
 
 <sup>3</sup> Les photocopies sont interdites, sauf autorisation expresse du commandement de la police cantonale.
 
-###### Art. 8a Droit aux renseignements[^7]
+###### Art. 8a Droit aux renseignements ou à la constatation d'un traitement illicite de donnés[^7]
 
 <sup>1</sup> Toute personne peut demander des renseignements sur les données personnelles la concernant qui sont contenues dans les dossiers de police judiciaire.
+
+<sup>1bis</sup> Toute personne peut demander la constatation du caractère illicite d'un traitement de données la concernant.
 
 <sup>2</sup> Le droit d'obtenir des renseignements peut être limité, suspendu ou refusé si un intérêt public prépondérant l'exige. Il en va de même si la communication des renseignements est contraire à des intérêts prépondérants ou légitimes de tiers ou de la personne concernée elle-même.
 
@@ -85,23 +87,28 @@ décrète
 
 ###### Art. 8b Autorités compétentes[^9]
 
-<sup>1</sup> Hors procédure pénale, la demande de renseignements est traitée par un juge cantonal (ci-après: le juge) désigné à cet effet au début de chaque législature par le Tribunal cantonal.
+<sup>1</sup> Hors procédure pénale, les demandes de renseignements sur les données personnelles et de constatation du caractère illicite d'un traitement de données sont traitées par un juge cantonal (ci-après: le juge) désigné à cet effet au début de chaque législature par le Tribunal cantonal.
 
 ###### Art. 8c Procédure[^10]
 
-<sup>1</sup> La demande de renseignements est adressée au juge.
+<sup>1</sup> La demande de renseignements sur les données personnelles ou de constatation du caractère illicite d'un traitement de données est adressée au juge.
 
 <sup>2</sup> Le requérant doit justifier de son identité par la production d'une pièce de légitimation officielle.
 
-<sup>3</sup> A l'appui de sa demande, le requérant doit rendre vraisemblable que des renseignements personnels à son sujet sont susceptibles de porter atteinte à sa liberté personnelle. A défaut, le juge pourra écarter préjudiciellement la demande.
+<sup>3</sup> Lorsque les demandes d'une personne concernée sont manifestement infondées ou excessives, notamment en raison de leur caractère répétitif, le juge peut :
+
+- a. soit exiger le paiement de frais raisonnables qui tiennent compte des coûts administratifs supportés pour fournir les informations, procéder à la communication ou prendre les mesures demandées;
+- b. soit refuser de donner suite à la demande. Il incombe au juge de démontrer le caractère manifestement infondé ou excessif de la demande.
 
 <sup>4</sup> Si les données personnelles ont été communiquées à la police par des autorités de poursuite ou des organes de police d'autres cantons ou par la Confédération, le juge peut transmettre la requête pour décision à ces autorités ou organes.
 
-<sup>5</sup> Le juge communique par écrit sa décision à la personne qui a demandé des renseignements et à la police. En cas d'acceptation, il lui fait transmettre par écrit les renseignements personnels qui la concernent. En cas de refus, il en indique brièvement les motifs. Sa décision est définitive.
+<sup>5</sup> Le juge communique par écrit sa décision à la personne qui a demandé des renseignements et à la police. En cas de refus, il en indique brièvement les motifs.
 
-###### Art. 8d Droit de rectification[^11]
+<sup>6</sup> La décision du juge peut faire l'objet d'un recours au Tribunal cantonal.
 
-<sup>1</sup> Celui qui apprend qu'une information inexacte le concernant figure dans un dossier de police judiciaire peut en demander la rectification.
+###### Art. 8d Droit de rectification ou de suppression[^11]
+
+<sup>1</sup> Celui qui apprend qu'une information inexacte le concernant figure dans un dossier de police judiciaire peut en demander la rectification ou la suppression.
 
 <sup>2</sup> L'autorité compétente et la procédure sont celles prévues aux articles 8b et 8c.
 
@@ -111,7 +118,7 @@ décrète
 
 <sup>5</sup> Lorsque ni l'exactitude d'une donnée ni son inexactitude ne peuvent être établies, il en sera fait mention au dossier.
 
-<sup>6</sup> Le juge renseigne le requérant sur les mesures qu'il a ordonnées. Sa décision est définitive.
+<sup>6</sup> Le juge renseigne le requérant sur les mesures qu'il a ordonnées.
 
 ###### Art. 8e Emolument[^12]
 
@@ -123,9 +130,13 @@ décrète
 
 <sup>1</sup> Les articles 8b à 8e s'appliquent par analogie à la radiation des données non pertinentes ou inadéquates (art. 2).
 
+###### Art. 8g Droit supplétif[^14]
+
+<sup>1</sup> La loi sur la protection des données et la loi sur la protection des données personnelles dans le cadre de l'application de l'acquis de Schengen dans le domaine pénal s'appliquent à titre supplétif.
+
 # Chapitre III Communication de renseignements
 
-###### Art. 9 Destinataire[^14]
+###### Art. 9 Destinataire[^15]
 
 <sup>1</sup> Le commandement de la police cantonale est autorisé à renseigner:
 
@@ -152,7 +163,7 @@ décrète
 
 <sup>1</sup> Les renseignements sont communiqués à titre confidentiel et ne peuvent être utilisés qu'aux fins pour lesquelles leur transmission a été autorisée. Ces renseignements ne peuvent pas être enregistrés dans un autre fichier.
 
-# Chapitre IV …[^15]
+# Chapitre IV …[^16]
 
 # Chapitre V Disposition finale
 
@@ -160,18 +171,19 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Historique: Modif. 4 du 02.05.2023 (Modification Al. 1-2; entrée en vigueur au 01.09.2023; Introduction Art. 8a, Al. 1bis; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 3, a-b; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
-[^2]: Historique: Modif. 4 du 02.05.2023 (Modification Al. 2; entrée en vigueur au 01.09.2023; Introduction Art. 8a, Al. 1bis; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 3, a-b; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
+[^1]: Historique: Modif. 4 du 02.05.2023 (Modification Al. 1-2; entrée en vigueur au 01.09.2023)
+[^2]: Historique: Modif. 4 du 02.05.2023 (Modification Al. 2; entrée en vigueur au 01.09.2023)
 [^3]: Historique: Modif. 3 du 02.02.2010 (Modification Al. 2; entrée en vigueur au 01.01.2011)
 [^4]: Historique: Modif. 1 du 22.05.1989 (Modification Al. 2; entrée en vigueur au 25.07.1989)
 [^5]: Historique: Modif. 1 du 22.05.1989 (Modification Art. 7; entrée en vigueur au 25.07.1989)
-[^6]: Historique: Modif. 1 du 22.05.1989 (Modification Al. 1; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification Al. 1; entrée en vigueur au 01.09.2023; Introduction Art. 8a, Al. 1bis; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 3, a-b; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
-[^7]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8a; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification tArt; entrée en vigueur au 01.09.2023; Introduction Al. 1bis; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 3, a-b; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
+[^6]: Historique: Modif. 1 du 22.05.1989 (Modification Al. 1; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification Al. 1; entrée en vigueur au 01.09.2023)
+[^7]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8a; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification tArt; entrée en vigueur au 01.09.2023; Introduction Al. 1bis; entrée en vigueur au 01.09.2023)
 [^8]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[^9]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8b; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Introduction Art. 8a, Al. 1bis; entrée en vigueur au 01.09.2023; Modification Al. 1; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 3, a-b; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
-[^10]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8c; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Introduction Art. 8a, Al. 1bis; entrée en vigueur au 01.09.2023; Modification Al. 1,3; entrée en vigueur au 01.09.2023; Introduction Al. 3, a-b; entrée en vigueur au 01.09.2023; Modification Al. 5; entrée en vigueur au 01.09.2023; Introduction Al. 6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
-[^11]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8d; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Introduction Art. 8a, Al. 1bis; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 3, a-b; entrée en vigueur au 01.09.2023; Introduction Art. 8c, Al. 6; entrée en vigueur au 01.09.2023; Modification tArt; entrée en vigueur au 01.09.2023; Modification Al. 1,6; entrée en vigueur au 01.09.2023; Introduction Art. 8g; entrée en vigueur au 01.09.2023)
+[^9]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8b; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification Al. 1; entrée en vigueur au 01.09.2023)
+[^10]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8c; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification Al. 1,3; entrée en vigueur au 01.09.2023; Introduction Al. 3, a-b; entrée en vigueur au 01.09.2023; Modification Al. 5; entrée en vigueur au 01.09.2023; Introduction Al. 6; entrée en vigueur au 01.09.2023)
+[^11]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8d; entrée en vigueur au 25.07.1989) / Modif. 4 du 02.05.2023 (Modification tArt; entrée en vigueur au 01.09.2023; Modification Al. 1,6; entrée en vigueur au 01.09.2023)
 [^12]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8e; entrée en vigueur au 25.07.1989)
 [^13]: Historique: Modif. 1 du 22.05.1989 (Introduction Art. 8f; entrée en vigueur au 25.07.1989)
-[^14]: Historique: Modif. 2 du 18.01.2005 (Modification Al. 1 a; entrée en vigueur au 01.05.2005)
-[^15]: Historique: Modif. 1 du 22.05.1989 (Abrogation ; entrée en vigueur au 25.07.1989)
+[^14]: Historique: Modif. 4 du 02.05.2023 (Introduction Art. 8g; entrée en vigueur au 01.09.2023)
+[^15]: Historique: Modif. 2 du 18.01.2005 (Modification Al. 1 a; entrée en vigueur au 01.05.2005)
+[^16]: Historique: Modif. 1 du 22.05.1989 (Abrogation ; entrée en vigueur au 25.07.1989)
