@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV)"
 short: "StFV"
 lang: "de"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20190801/de/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20190801-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Schutz vor Störfällen
 
 (Störfallverordnung, StFV)
 
-vom 27. Februar 1991 (Stand am 1. August 2019)
+vom 27. Februar 1991 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -262,17 +262,17 @@ Die Kantone koordinieren bei Betrieben und Verkehrswegen soweit möglich die Kon
 
 # 5. Abschnitt: Aufgaben des Bundes
 
-###### Art. 17 Datensammlung des BAFU[^54]
+###### Art. 17 Datenerhebung des BAFU[^54]
 
-<sup>1</sup> Die zuständigen Stellen des Bundes und der Kantone teilen dem BAFU auf Anfrage die Angaben mit, die sie in Anwendung dieser Verordnung erhoben haben.
+<sup>1</sup> Die zuständigen Stellen des Bundes und der Kantone teilen dem BAFU[^55] auf Anfrage die Angaben mit, die sie in Anwendung dieser Verordnung erhoben haben.
 
 <sup>2</sup> Das BAFU sorgt für die Verarbeitung der Angaben und stellt sie den zuständigen Stellen zur Verfügung, soweit dies für die Anwendung dieser Verordnung erforderlich ist.
 
 <sup>3</sup> Vorbehalten bleiben die gesetzlichen Geheimhaltungspflichten.
 
-###### Art. 18 und 19[^55]
+###### Art. 18 und 19[^56]
 
-###### Art. 20[^56] Information
+###### Art. 20[^57] Information
 
 <sup>1</sup>
 
@@ -283,7 +283,7 @@ Die zuständigen Stellen des Bundes informieren die Öffentlichkeit über:
 
 <sup>2</sup> Bei Störfällen, die erhebliche Einwirkungen über die Landesgrenze hinaus haben können, informieren die zuständigen Stellen des Bundes die interessierten schweizerischen Vertretungen im Ausland und die betroffenen ausländischen Behörden.
 
-###### Art. 21[^57]
+###### Art. 21[^58]
 
 ###### Art. 22 Richtlinien
 
@@ -291,15 +291,15 @@ Das BAFU veröffentlicht bei Bedarf Richtlinien, welche die wesentlichen Bestimm
 
 # 6. Abschnitt: Schlussbestimmungen
 
-###### Art. 23[^58] Vollzug
+###### Art. 23[^59] Vollzug
 
 <sup>1</sup> Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem Bund überträgt.
 
 <sup>2</sup> Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarungen oder Beschlüsse an, die Gegenstände dieser Verordnung betreffen, so vollziehen sie dabei auch diese Verordnung. Für die Mitwirkung des BAFU und der Kantone gilt Artikel 41 Absätze 2 und 4 USG; gesetzliche Geheimhaltungspflichten bleiben vorbehalten.
 
-<sup>3</sup> Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^59] als Fachstelle des Bundes bezeichnet ist.[^60]
+<sup>3</sup> Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^60] als Fachstelle des Bundes bezeichnet ist.[^61]
 
-###### Art. 23a[^61] Änderung von Anhängen
+###### Art. 23a[^62] Änderung von Anhängen
 
 <sup>1</sup> Das UVEK kann, nach Anhörung der Betroffenen und soweit dies gemäss dem Stand der Sicherheitstechnik, dem Gefahrenpotenzial und dem Gefahrgutaufkommen erforderlich ist, die Anhänge 1.1 Ziff 3 und 1.2*a* dieser Verordnung anpassen.
 
@@ -307,17 +307,17 @@ Das BAFU veröffentlicht bei Bedarf Richtlinien, welche die wesentlichen Bestimm
 
 ###### Art. 24 Änderung bisherigen Rechts
 
-…[^62]
+…[^63]
 
-###### Art. 25[^63]
+###### Art. 25[^64]
 
-###### Art. 25a[^64] Übergangsbestimmungen zur Änderung vom 13. Februar 2013
+###### Art. 25a[^65] Übergangsbestimmungen zur Änderung vom 13. Februar 2013
 
 <sup>1</sup> Der Inhaber einer Rohrleitungsanlage muss der Vollzugsbehörde den Kurzbericht (Art. 5 Abs. 3) spätestens 5 Jahre nach Inkrafttreten dieser Verordnungsänderung einreichen.
 
 <sup>2</sup> Die Vollzugsbehörde befreit die Auskunftspflichtigen von ihrer Pflicht nach Absatz 1, wenn sie bereits über entsprechende Angaben verfügt.
 
-###### Art. 25b[^65] Übergangsbestimmungen zur Änderung vom 29. April 2015
+###### Art. 25b[^66] Übergangsbestimmungen zur Änderung vom 29. April 2015
 
 Inhaber von Betrieben, die mit der Änderung vom 29. April 2015 neu in den Geltungsbereich dieser Verordnung fallen, müssen der Vollzugsbehörde den Kurzbericht spätestens drei Jahre nach Inkrafttreten der Verordnungsänderung einreichen.
 
@@ -343,13 +343,13 @@ Anhang 1.1
 
 <sup>1</sup> Für Stoffe oder Zubereitungen, die in der Tabelle von Ziffer 3 aufgeführt sind, gelten die dort festgelegten Mengenschwellen.
 
-<sup>2</sup> Für die übrigen Stoffe oder Zubereitungen ermittelt der Inhaber die Mengenschwelle nach den in Ziffer 4 gemäss Anhang I der Verordnung (EG) Nr. 1272/2008[^66] festgelegten Kriterien und den in Ziffer 5 festgelegten Kriterien für hochaktive Stoffe und Zubereitungen. Massgebend ist die tiefste der so ermittelten Mengenschwellen.
+<sup>2</sup> Für die übrigen Stoffe oder Zubereitungen ermittelt der Inhaber die Mengenschwelle nach den in Ziffer 4 gemäss Anhang I der Verordnung (EG) Nr. 1272/2008[^67] festgelegten Kriterien und den in Ziffer 5 festgelegten Kriterien für hochaktive Stoffe und Zubereitungen. Massgebend ist die tiefste der so ermittelten Mengenschwellen.
 
 <sup>3</sup> Die Mengenschwelle für ein Kriterium oder für einen Bereich muss nicht ermittelt werden, wenn der Inhaber glaubhaft darlegen kann, dass die Daten nur mit unverhältnismässigem Aufwand beschafft werden können.
 
 ### 22 Sonderabfälle
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bezeichnet die Mengenschwellen für Sonderabfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 2005[^67] über den Verkehr mit Abfällen erlassen wurde, als Sonderabfälle bezeichnet sind. Es berücksichtigt dabei insbesondere:
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bezeichnet die Mengenschwellen für Sonderabfälle, die im Abfallverzeichnis, das nach Artikel 2 der Verordnung vom 22. Juni 2005[^68] über den Verkehr mit Abfällen erlassen wurde, als Sonderabfälle bezeichnet sind. Es berücksichtigt dabei insbesondere:
 
 - a. Gesundheitsgefahren;
 - b. physikalische Gefahren;
@@ -397,7 +397,7 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 |---|---|---|---|---|
 |  | MS<sup>1</sup> = 200 kg | MS<sup>1</sup> = 2000 kg | MS<sup>1</sup> = 20 000 kg | MS<sup>1</sup> = 200 000 kg |
 | Einstufung/Kennzeichnung<sup>2</sup> | H330 | H300<sup>3</sup>, H310, H331, H370 | H301<sup>3</sup>, H302<sup>3</sup>, H311, H 312, H314<sup>4</sup>, H 332, H371 |  |
-| <sup>1</sup>MS = Mengenschwelle<sup>2</sup> Chemikalienverordnung, SR **813.11**<sup>3</sup> Falls der Stoff oder die Zubereitung nachweislich weder inhalativ noch dermal toxisch ist, so gilt für die CLP-Kategorien 1+2 (H300) eine Mengenschwelle von 20 000 kg und für die CLP-Kategorien 3+4 (H301/H302) eine Mengenschwelle von 200 000 kg.<sup>4</sup> Ätzende Stoffe und Zubereitungen (H314), welche zugleich als «Gase unter Druck» (H280/ H281) und/oder als oxidierende Gase, Flüssigkeiten oder Feststoffe (H270/H 271/H272) eingestuft und gekennzeichnet sind, haben eine Mengenschwelle von 2000 kg, falls sie nicht aufgrund eines anderen Kriteriums eine tiefere Mengenschwelle haben. |  |  |  |  |
+| <sup>1</sup> MS = Mengenschwelle<sup>2</sup> Chemikalienverordnung, SR **813.11**<sup>3</sup> Falls der Stoff oder die Zubereitung nachweislich weder inhalativ noch dermal toxisch ist, so gilt für die CLP-Kategorien 1+2 (H300) eine Mengenschwelle von 20 000 kg und für die CLP-Kategorien 3+4 (H301/H302) eine Mengenschwelle von 200 000 kg.<sup>4</sup> Ätzende Stoffe und Zubereitungen (H314), welche zugleich als «Gase unter Druck» (H280/ H281) und/oder als oxidierende Gase, Flüssigkeiten oder Feststoffe (H270/H 271/H272) eingestuft und gekennzeichnet sind, haben eine Mengenschwelle von 2000 kg, falls sie nicht aufgrund eines anderen Kriteriums eine tiefere Mengenschwelle haben. |  |  |  |  |
 
 ### 42 Physikalische Gefahren
 
@@ -405,7 +405,7 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 |---|---|---|---|---|
 |  | MS<sup>1</sup> = 200 kg | MS<sup>1</sup> = 2000 kg | MS<sup>1</sup> = 20 000 kg | MS<sup>1</sup> = 50 000 kg |
 | Einstufung/Kennzeichnung<sup>2</sup> |  | H200<sup>3</sup>, H201<sup>3</sup>, H202<sup>3</sup>, H203<sup>3</sup>, H240, H241 | H220, H221, H224, H225, H226, H242, H250, H251, H252, H260, H261, H270, H271, H272 | H222<sup>4</sup>, H223<sup>4</sup>, <br>H228 |
-| <sup>1</sup>MS = Mengenschwelle<sup>2</sup> Chemikalienverordnung, SR **813.11**<sup>3</sup> Die Mengenschwelle bezieht sich auf die Nettomenge an aktivem Explosivstoff.<sup>4</sup> Zur Bestimmung, ob eine Mengenschwelle überschritten ist, sind die gelagerten Mengen an brennbaren Aerosolpackungen der entsprechenden CLP-Kategorien bezogen auf die Nettomasse zu addieren. |  |  |  |  |
+| <sup>1</sup> MS = Mengenschwelle<sup>2</sup> Chemikalienverordnung, SR **813.11**<sup>3</sup> Die Mengenschwelle bezieht sich auf die Nettomenge an aktivem Explosivstoff.<sup>4</sup> Zur Bestimmung, ob eine Mengenschwelle überschritten ist, sind die gelagerten Mengen an brennbaren Aerosolpackungen der entsprechenden CLP-Kategorien bezogen auf die Nettomasse zu addieren. |  |  |  |  |
 
 ### 43 Umweltgefahren
 
@@ -413,7 +413,7 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 |---|---|---|---|---|
 |  | MS<sup>1</sup> = 200 kg | MS<sup>1</sup> = 2000 kg | MS<sup>1</sup> = 20 000 kg | MS<sup>1</sup> = 200 000 kg |
 | Einstufung/Kennzeichnung<sup>2</sup> |  | H400, H410 | H411 |  |
-| <sup>1</sup>MS = Mengenschwelle<sup>2</sup> Chemikalienverordnung, SR **813.11** |  |  |  |  |
+| <sup>1</sup> MS = Mengenschwelle<sup>2</sup> Chemikalienverordnung, SR **813.11** |  |  |  |  |
 
 ### 44 Andere Gefahren
 
@@ -421,7 +421,7 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 |---|---|---|---|---|
 |  | MS<sup>1</sup> = 200 kg | MS<sup>1</sup> = 2000 kg | MS<sup>1</sup> = 20 000 kg | MS<sup>1</sup> = 200 000 kg |
 | Einstufung/Kennzeichnung<sup>2</sup> | EUH032 | EUH014, EUH029, EUH031 |  |  |
-| <sup>1</sup>MS = Mengenschwelle<sup>2</sup> Chemikalienverordnung, SR **813.11** |  |  |  |  |
+| <sup>1</sup> MS = Mengenschwelle<sup>2</sup> Chemikalienverordnung, SR **813.11** |  |  |  |  |
 
 ## 5 Hochaktive Stoffe (HAS)
 
@@ -443,7 +443,7 @@ Anhang 1.2a
 
 ## 1 Streckenabschnitte
 
-Der Störfallverordnung unterstellt sind die Streckenabschnitte zwischen den folgenden Betriebspunkten (ohne Streckenabschnitte auf ausländischem Hoheitsgebiet). Die Betriebspunkte beruhen auf dem Geobasisdatenidentifikator 98.1 nach der Verordnung vom 21. Mai 2008[^68] über Geoinformation (GeoIV).
+Der Störfallverordnung unterstellt sind die Streckenabschnitte zwischen den folgenden Betriebspunkten (ohne Streckenabschnitte auf ausländischem Hoheitsgebiet). Die Betriebspunkte beruhen auf dem Geobasisdatenidentifikator 98.1 nach der Verordnung vom 21. Mai 2008[^69] über Geoinformation (GeoIV).
 
 | Kilometrierungslinie | von Betriebs- punkt | bis Betriebspunkt | Gebräuchlicher Name der Kilometrierungslinie auf der die Betriebspunkte liegen |
 |---|---|---|---|
@@ -808,7 +808,7 @@ Anhang 4.2
 
 ### 22 Tätigkeiten mit Organismen
 
-- – Risikoermittlung und -bewertung nach Artikel 6 und 7 der Einschliessungsverordnung vom 9. Mai 2012[^69], insbesondere Identität und Eigenschaften der Organismen sowie Art und Umfang der Tätigkeit,
+- – Risikoermittlung und -bewertung nach Artikel 6 und 7 der Einschliessungsverordnung vom 9. Mai 2012[^70], insbesondere Identität und Eigenschaften der Organismen sowie Art und Umfang der Tätigkeit,
 - – Zweck der Verwendung in geschlossenen Systemen,
 - – Kulturvolumina,
 - * Art des angestrebten Produkts sowie der Nebenprodukte, die bei der Tätigkeit erzeugt werden oder werden können.
@@ -996,7 +996,7 @@ Anhang 4.4
 [^6]: SR 814.912
 [^7]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
 [^8]: [AS 1983 678. AS 1992 341 Art. 7]. Heute: die Durchgangsstrassenverordnung vom 18. Dez. 1991 (SR 741.272).
-[^9]: [AS 1985 620, 1989 2482, 1994 3006, 1995 4425 Anhang 1 Ziff. II 11 4866, 1997 422 Ziff. II, 1998 1796 Art. 1 Ziff. 18 und Art. 6, 1999 751 Ziff. II, 2002 419 1183. AS 2002 4212 Art. 29 Abs. 1]. Heute: die V vom 29. Nov. 2002 (SR 741.621).
+[^9]: [AS 1985 620; 1989 2482; 1994 3006; 1995 4425 Anhang 1 Ziff. II 11, 4866; 1997 422 Ziff. II; 1998 1796 Art. 1 Ziff. 18 und Art. 6; 1999 751 Ziff. II; 2002 419, 1183. AS 2002 4212 Art. 29 Abs. 1]. Heute: die V vom 29. Nov. 2002 (SR 741.621).
 [^10]: [AS 1971 1957, 1977 768, 1983 486, 1987 1454, 1990 1356]. Heute: die V vom 2. März 2010 (SR 747.224.141).
 [^11]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 749). Fassung gemäss Anhang Ziff. 2 der Rohrleitungsverordnung vom 26. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2205).
 [^12]: SR 746.11
@@ -1041,19 +1041,20 @@ Anhang 4.4
 [^51]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
 [^52]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
 [^53]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
-[^54]: Ausdruck gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^55]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
-[^56]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
-[^57]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
-[^58]: Fassung gemäss Ziff. II 8 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-[^59]: SR 510.620
-[^60]: Eingefügt durch Anhang 2 Ziff. 5 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
-[^61]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
-[^62]: Die Änderungen können unter AS 1991 748 konsultiert werden.
-[^63]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
-[^64]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
-[^65]: Eingefügt durch Ziff. I. der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
-[^66]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2016/1179, ABl. L 195 vom 20.7.2016, S. 11.
-[^67]: SR 814.610
-[^68]: SR 510.620
-[^69]: SR 814.912
+[^54]: Fassung gemäss Anhang 2 Ziff. II 104 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^55]: Ausdruck gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^56]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
+[^57]: Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^58]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
+[^59]: Fassung gemäss Ziff. II 8 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^60]: SR 510.620
+[^61]: Eingefügt durch Anhang 2 Ziff. 5 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^62]: Eingefügt durch Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^63]: Die Änderungen können unter AS 1991 748 konsultiert werden.
+[^64]: Aufgehoben durch Ziff. I der V vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1337)
+[^65]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. April 2013 (AS 2013 749).
+[^66]: Eingefügt durch Ziff. I. der V vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1337).
+[^67]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) 2016/1179, ABl. L 195 vom 20.7.2016, S. 11.
+[^68]: SR 814.610
+[^69]: SR 510.620
+[^70]: SR 814.912

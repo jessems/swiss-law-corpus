@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordinanza del 27 febbraio 1991 sulla protezione contro gli incidenti rilevanti (OPIR)"
 short: "OPIR"
 lang: "it"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20190801/it/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20190801-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione contro gli incidenti rilevanti
 
 (OPIR)
 
-del 27 febbraio 1991 (Stato 1° agosto 2019)
+del 27 febbraio 1991 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -387,7 +387,7 @@ Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle 
 | 25 | 1,3-propansultone<sup>3</sup> | 1120-71-4 | 500 |
 | 26 | Dicloruro di zolfo | 10545-99-0 | 1 000 |
 | 27 | Idrogeno | 1333-74-0 | 5 000 |
-| <sup>1</sup> Numero d’identificazione di una sostanza secondo il *Chemical Abstract System*<sup>2</sup>QS (kg) = quantitativo soglia in kg<sup>3</sup> Cancerogeni o preparati contenenti questi cancerogeni in concentrazioni superiori al 5 % in peso<sup>4</sup> Carburanti a base di etanolo con vari tenori di etanolo nella benzina |  |  |  |
+| <sup>1</sup> Numero d’identificazione di una sostanza secondo il *Chemical Abstract System*<sup>2</sup> QS (kg) = quantitativo soglia in kg<sup>3</sup> Cancerogeni o preparati contenenti questi cancerogeni in concentrazioni superiori al 5 % in peso<sup>4</sup> Carburanti a base di etanolo con vari tenori di etanolo nella benzina |  |  |  |
 
 ## 4 Criteri per determinare i quantitativi soglia
 
@@ -421,7 +421,7 @@ Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle 
 |---|---|---|---|---|
 |  | QS<sup>1</sup> = 200 kg | QS<sup>1</sup> = 2000 kg | QS<sup>1</sup> = 20 000 kg | QS<sup>1</sup> = 200 000 kg |
 | Classificazione/ <br>etichettatura<sup>2</sup> | EUH032 | EUH014, EUH029, EUH031 |  |  |
-| <sup>1</sup>QS = quantitativo soglia<sup>2</sup>Ordinanza sui prodotti chimici, RS **813.11** |  |  |  |  |
+| <sup>1</sup> QS = quantitativo soglia<sup>2</sup> Ordinanza sui prodotti chimici, RS **813.11** |  |  |  |  |
 
 ## 5 Sostanze ad alta attività (HAS)
 
@@ -1044,7 +1044,7 @@ Allegato 4.4
 [^52]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
 [^53]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
 [^54]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
-[^55]: Nuova espr. giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337). Di detta mod. é tenuto conto in tutto il presente testo.
+[^55]: Nuova espr. giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337). Di detta mod. é tenuto conto in tutto il presente testo. La mod. giusta l’all. 2 n. II 17 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568), concerne soltanto il testo tedesco (RU 2022 568).
 [^56]: Abrogati dal n. I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).
 [^57]: Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
 [^58]: Abrogato dal n. I dell’O del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1337).

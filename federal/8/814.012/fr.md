@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordonnance du 27 février 1991 sur la protection contre les accidents majeurs (Ordonnance sur les accidents majeurs, OPAM)"
 short: "OPAM"
 lang: "fr"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20190801/fr/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20190801-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection contre les accidents majeurs
 
 (Ordonnance sur les accidents majeurs, OPAM)
 
-du 27 février 1991 (Etat le 1<sup>er</sup> août 2019)
+du 27 février 1991 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -214,7 +214,7 @@ Dans un délai de trois mois après l’accident majeur, il remettra à l’auto
 
 # Section 3a Coordination avec les activités ayant des effets sur l’organisation du territoire[^44]
 
-###### Art. 11a[^45] ...[^46]
+###### Art. 11a[^45] …[^46]
 
 <sup>1</sup> Les cantons tiennent compte de la prévention des accidents majeurs dans les plans directeurs et les plans d’affectation ainsi que dans leurs autres activités ayant des effets sur l’organisation du territoire.[^47]
 
@@ -261,7 +261,7 @@ Les cantons coordonnent autant que possible pour les entreprises et les voies de
 
 # Section 5 Tâches de la Confédération
 
-###### Art. 17 Données collectées par l’OFEV[^54].
+###### Art. 17 Données collectées par l’OFEV[^54]
 
 <sup>1</sup> Sur demande de l’OFEV, les services compétents de la Confédération et des cantons lui fournissent toutes les informations qu’ils ont collectées en application de la présente ordonnance.
 
@@ -396,7 +396,7 @@ Le Département fédéral de l’environnement, des transports, de l’énergie 
 |---|---|---|---|---|
 |  | SQ<sup>1</sup> = 200 kg | SQ<sup>1</sup> = 2000 kg | SQ<sup>1</sup> = 20 000 kg | SQ<sup>1</sup> = 200 000 kg |
 | Classification/étiquetage<sup>2</sup> | H330 | H300<sup>3</sup>, H310, H331, H370 | H301<sup>3</sup>, H302<sup>3</sup>, H311, H 312, H314<sup>4</sup>, H 332, H371 |  |
-| <sup>1</sup>SQ = seuil quantitatif<sup>2</sup> Ordonnance sur les produits chimiques, RS **813.11**<sup>3</sup> S’il est attesté que la substance ou la préparation n’est pas toxique par inhalation ni par voie cutanée, on applique un seuil quantitatif de 20 000 kg pour les catégories CLP 1+2 (H300) et de 200 000 kg pour les catégories 3+4 (H301/H302).<sup>4</sup> Les substances et les préparations corrosives (H314) qui sont aussi classées et étiquetées comme «gaz sous pression» (H280/H281) et/ou gaz comburants, liquides ou solides (H270/H 271/H272) ont un seuil quantitatif de 2000 kg, à moins qu’elles n’aient un seuil quantitatif inférieur en raison d’un autre critère. |  |  |  |  |
+| <sup>1</sup> SQ = seuil quantitatif<sup>2</sup> Ordonnance sur les produits chimiques, RS **813.11**<sup>3</sup> S’il est attesté que la substance ou la préparation n’est pas toxique par inhalation ni par voie cutanée, on applique un seuil quantitatif de 20 000 kg pour les catégories CLP 1+2 (H300) et de 200 000 kg pour les catégories 3+4 (H301/H302).<sup>4</sup> Les substances et les préparations corrosives (H314) qui sont aussi classées et étiquetées comme «gaz sous pression» (H280/H281) et/ou gaz comburants, liquides ou solides (H270/H 271/H272) ont un seuil quantitatif de 2000 kg, à moins qu’elles n’aient un seuil quantitatif inférieur en raison d’un autre critère. |  |  |  |  |
 
 ### 42 Dangers physiques
 
@@ -404,7 +404,7 @@ Le Département fédéral de l’environnement, des transports, de l’énergie 
 |---|---|---|---|---|
 |  | SQ<sup>1</sup> = 200 kg | SQ<sup>1</sup> = 2000 kg | SQ<sup>1</sup> = 20 000 kg | SQ<sup>1</sup> = 50 000 kg |
 | Classification/étiquetage<sup>2</sup> |  | H200<sup>3</sup>, H201<sup>3</sup>, H202<sup>3</sup>, H203<sup>3</sup>, H240, H241 | H220, H221, H224, H225, H226, H242, H250, H251, H252, H260, H261, H270, H271, H272 | H222<sup>4</sup>, H223<sup>4</sup>, <br>H228 |
-| <sup>1</sup>SQ = seuil quantitatif<sup>2</sup> Ordonnance sur les produits chimiques, RS **813.11**<sup>3</sup> Le seuil quantitatif se rapporte à la quantité nette de substance explosive active.<sup>4</sup> Pour déterminer si un seuil quantitatif est dépassé, il faut additionner les quantités stockées d’emballages aérosols combustibles des catégories CLP correspondantes, rapportées à la masse nette. |  |  |  |  |
+| <sup>1</sup> SQ = seuil quantitatif<sup>2</sup> Ordonnance sur les produits chimiques, RS **813.11**<sup>3</sup> Le seuil quantitatif se rapporte à la quantité nette de substance explosive active.<sup>4</sup> Pour déterminer si un seuil quantitatif est dépassé, il faut additionner les quantités stockées d’emballages aérosols combustibles des catégories CLP correspondantes, rapportées à la masse nette. |  |  |  |  |
 
 ### 43 Dangers pour l’environnement
 
@@ -412,7 +412,7 @@ Le Département fédéral de l’environnement, des transports, de l’énergie 
 |---|---|---|---|---|
 |  | SQ<sup>1</sup> = 200 kg | SQ<sup>1</sup> = 2000 kg | SQ<sup>1</sup> = 20 000 kg | SQ<sup>1</sup> = 200 000 kg |
 | Classification/étiquetage<sup>2</sup> |  | H400, H410 | H411 |  |
-| <sup>1</sup>SQ = seuil quantitatif<sup>2</sup> Ordonnance sur les produits chimiques, RS **813.11** |  |  |  |  |
+| <sup>1</sup> SQ = seuil quantitatif<sup>2</sup> Ordonnance sur les produits chimiques, RS **813.11** |  |  |  |  |
 
 ### 44 Autres dangers
 
@@ -420,7 +420,7 @@ Le Département fédéral de l’environnement, des transports, de l’énergie 
 |---|---|---|---|---|
 |  | SQ<sup>1</sup> = 200 kg | SQ<sup>1</sup> = 2000 kg | SQ<sup>1</sup> = 20 000 kg | SQ<sup>1</sup> = 200 000 kg |
 | Classification/étiquetage<sup>2</sup> | EUH032 | EUH014, EUH029, EUH031 |  |  |
-| <sup>1</sup>SQ = seuil quantitatif<sup>2</sup> Ordonnance sur les produits chimiques, RS **813.11** |  |  |  |  |
+| <sup>1</sup> SQ = seuil quantitatif<sup>2</sup> Ordonnance sur les produits chimiques, RS **813.11** |  |  |  |  |
 
 ## 5 Substances de haute activité (SHA)
 
@@ -1040,7 +1040,7 @@ Annexe 4.4
 [^51]: Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1337).
 [^52]: Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1337).
 [^53]: Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1337).
-[^54]: Nouvelle expression selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1337). Il a été tenu compte de cette mod. dans tout le texte.
+[^54]: Nouvelle expression selon le ch. I de l’O du 29 avr. 2015 (RO 2015 1337). Il a été tenu compte de cette mod. dans tout le texte. La mod. de l’annexe 2 ch. II 104 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023, ne concerne que le texte allemand (RO 2022 568).
 [^55]: Abrogés par le ch. I de l’O du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1337).
 [^56]: Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1337).
 [^57]: Abrogé par le ch. I de l’O du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1337).

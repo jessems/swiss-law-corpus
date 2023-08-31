@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Ordinance of 27 February 1991 on Protection against Major Accidents (Major Accidents Ordinance, MAO)"
 short: "MAO"
 lang: "en"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20190801/en/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20190801-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Protection against Major Accidents
 
 (Major Accidents Ordinance, MAO)
 
-of 27 February 1991 (Status as of 1 August 2019)
+of 27 February 1991 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -101,7 +101,7 @@ The person responsible for an establishment must submit a summary report to the 
 
 - a. a concise description of the establishment, together with a general plan and information on the surrounding area;
 - b.[^29] a list of the maximum quantities of the substances, preparations or special wastes present in the establishment which exceed the threshold quantities specified in Annex 1.1, together with the applicable threshold quantities;
-- c.[^30] the risk report specified in Article 8 of the Containment Ordinance of 9 May 2012[^31];
+- c.[^30] the risk report specified in Articles 6 and 7 of the Containment Ordinance of 9 May 2012[^31];
 - d. documents drawn up in the preparation of any property and corporate liability insurance policies;
 - e. details of safety measures;
 - f. an estimate of the extent of possible harm to the public or damage to the environment resulting from major accidents.
@@ -124,7 +124,7 @@ The person responsible for a pipeline installation shall submit a summary report
 - c. details of safety measures;
 - d. an estimate of the likelihood of a major accident causing serious harm to the public or damage to the environment.[^32]
 
-<sup>4</sup> …[^33]
+<sup>4</sup> ...[^33]
 
 <sup>5</sup> The enforcement authority shall exempt the person responsible for a through road from the duty to submit a summary report if, based on the information available, it is able, without a summary report, to assess as valid the assumption that the likelihood of major accidents causing serious harm is sufficiently low.[^34]
 
@@ -266,15 +266,15 @@ As far as possible, the cantons shall coordinate the inspections of establishmen
 
 ###### Art. 17 Data collection by the FOEN[^54]
 
-<sup>1</sup> The competent federal and cantonal authorities shall forward to the FOEN on request any information collected in accordance with this Ordinance.
+<sup>1</sup> The competent federal and cantonal authorities shall forward to the FOEN[^55] on request any information collected in accordance with this Ordinance.
 
 <sup>2</sup> The FOEN shall ensure that the data is processed and made available to the competent authorities, insofar as this is necessary for the implementation of this Ordinance.
 
 <sup>3</sup> The above is subject to legal requirements concerning secrecy.
 
-###### Art. 18 and 19[^55]
+###### Art. 18 and 19[^56]
 
-###### Art. 20[^56] Information
+###### Art. 20[^57] Information
 
 <sup>1</sup>
 
@@ -285,7 +285,7 @@ The competent federal authorities shall inform the public of:
 
 <sup>2</sup> In the event of major accidents which could have significant effects beyond national borders, the competent federal authorities shall inform the relevant Swiss missions abroad and the foreign authorities concerned.
 
-###### Art. 21[^57]
+###### Art. 21[^58]
 
 ###### Art. 22 Guidelines
 
@@ -293,15 +293,15 @@ The FOEN shall, as required, publish guidelines which explain the essential prov
 
 # Section 6 Final Provisions
 
-###### Art. 23[^58] Enforcement
+###### Art. 23[^59] Enforcement
 
 <sup>1</sup> The cantons shall enforce this Ordinance unless responsibility for enforcement is assigned to the Confederation.
 
 <sup>2</sup> When applying other federal acts or international agreements or resolutions relating to matters regulated by this Ordinance, federal authorities shall also be responsible for enforcing this Ordinance. Participation of the FOEN and the cantons is governed by Article 41 paragraphs 2 and 4 EPA; these provisions are subject to legal requirements concerning secrecy.
 
-<sup>3</sup> The FOEN shall specify the minimal geodata models and presentation models for official geodata in accordance with this Ordinance for which it is designated as the competent federal authority in Annex 1 of the Ordinance of 21 May 2008[^59] on Geoinformation.[^60]
+<sup>3</sup> The FOEN shall specify the minimal geodata models and presentation models for official geodata in accordance with this Ordinance for which it is designated as the competent federal authority in Annex 1 of the Ordinance of 21 May 2008[^60] on Geoinformation.[^61]
 
-###### Art. 23a[^61] Amendment of Annexes
+###### Art. 23a[^62] Amendment of Annexes
 
 <sup>1</sup> DETEC may, having consulted the persons concerned and insofar as is required by the state of the art in safety technology, the hazard potential and the volume of hazardous goods, amend Annexes 1.1 No 3 and 1.2*a* of this Ordinance.
 
@@ -309,17 +309,17 @@ The FOEN shall, as required, publish guidelines which explain the essential prov
 
 ###### Art. 24 Amendment of existing legislation
 
-…[^62]
+…[^63]
 
-###### Art. 25[^63]
+###### Art. 25[^64]
 
-###### Art. 25a[^64] Transitional provisions relating to the amendment of 13 February 2013
+###### Art. 25a[^65] Transitional provisions relating to the amendment of 13 February 2013
 
 <sup>1</sup> The person responsible for a pipeline installation shall submit the summary report (Art. 5 para. 3) to the enforcement authority no later than 5 years after this amendment to the Ordinance comes into force.
 
 <sup>2</sup> The enforcement authority shall waive the requirement to provide information in accordance with paragraph 1 in cases where it already has the necessary information.
 
-###### Art. 25b[^65] Transitional provisions relating to the amendment of 29 April 2015
+###### Art. 25b[^66] Transitional provisions relating to the amendment of 29 April 2015
 
 Persons responsible for establishments that fall within the scope of this Ordinance for the first time following the amendment of 29 April 2015 must submit the summary report to the enforcement authority at the latest three years after the said amendment to the Ordinance comes into force.
 
@@ -345,13 +345,13 @@ Annex 1.1
 
 <sup>1</sup> For substances or preparations listed in the table under number 3, the threshold quantities specified therein apply.
 
-<sup>2</sup> For other substances or preparations, the person responsible shall determine the threshold quantity using the criteria specified in number 4 in accordance with Annex I of Regulation (EC) No 1272/2008[^66] and the criteria specified in number 5 for highly active substances and preparations. The lowest threshold quantity determined in this way is decisive.
+<sup>2</sup> For other substances or preparations, the person responsible shall determine the threshold quantity using the criteria specified in number 4 in accordance with Annex I of Regulation (EC) No 1272/2008[^67] and the criteria specified in number 5 for highly active substances and preparations. The lowest threshold quantity determined in this way is decisive.
 
 <sup>3</sup> The person responsible need not determine the threshold quantity for a criterion or area if he can argue convincingly that the costs of acquiring the data would be disproportionate.
 
 ### 22 Special wastes
 
-The Federal Department of the Environment, Transport, Energy and Communications (DETEC) shall specify the threshold quantities for special wastes designated as such in the waste list issued in accordance with Article 2 of the Ordinance of 22 June 2005[^67] on Movements of Waste. In doing so, it shall take account of their:
+The Federal Department of the Environment, Transport, Energy and Communications (DETEC) shall specify the threshold quantities for special wastes designated as such in the waste list issued in accordance with Article 2 of the Ordinance of 22 June 2005[^68] on Movements of Waste. In doing so, it shall take account of their:
 
 - a. health risks;
 - b. physical risks;
@@ -399,7 +399,7 @@ The Federal Department of the Environment, Transport, Energy and Communications 
 |---|---|---|---|---|
 |  | TQ<sup>1</sup> = 200 kg | TQ<sup>1</sup> = 2000 kg | TQ<sup>1</sup> = 20 000 kg | TQ<sup>1</sup> = 200 000 kg |
 | Classification/labelling<sup>2</sup> | H330 | H300<sup>3</sup>, H310, H331, H370 | H301<sup>3</sup>, H302<sup>3</sup>, H311, H 312, H314<sup>4</sup>, H 332, H371 |  |
-| <sup>1</sup>TQ (kg) = Threshold quantity in kg<sup>2</sup> Chemicals Ordinance, SR **813.11**<sup>3</sup> If the substance or preparation is verifiably not toxic through inhalation nor dermally, for CLP categories 1+2 (H300), a threshold quantity of 20 000 kg applies and for CLP categories 3+4 (H301/H302), a threshold quantity of 200 000 kg applies.<sup>4</sup> Corrosive substances and preparations (H314) that are also categorised and labelled as «gases under pressure» (H280/ H281) and/or as oxidising gases, liquids or solids (H270/H 271/H272) have a threshold quantity of 2000 kg, unless they have a lower threshold quantity due to other criteria. |  |  |  |  |
+| <sup>1</sup> TQ (kg) = Threshold quantity in kg<sup>2</sup> Chemicals Ordinance, SR **813.11**<sup>3</sup> If the substance or preparation is verifiably not toxic through inhalation nor dermally, for CLP categories 1+2 (H300), a threshold quantity of 20 000 kg applies and for CLP categories 3+4 (H301/H302), a threshold quantity of 200 000 kg applies.<sup>4</sup> Corrosive substances and preparations (H314) that are also categorised and labelled as «gases under pressure» (H280/ H281) and/or as oxidising gases, liquids or solids (H270/H 271/H272) have a threshold quantity of 2000 kg, unless they have a lower threshold quantity due to other criteria. |  |  |  |  |
 
 ### 42 Physical risks
 
@@ -407,7 +407,7 @@ The Federal Department of the Environment, Transport, Energy and Communications 
 |---|---|---|---|---|
 |  | TQ<sup>1</sup> = 200 kg | TQ<sup>1</sup> = 2000 kg | TQ<sup>1</sup> = 20 000 kg | TQ<sup>1</sup> = 50 000 kg |
 | Classification/labelling<sup>2</sup> |  | H200<sup>3</sup>, H201<sup>3</sup>, H202<sup>3</sup>, H203<sup>3</sup>, H240, H241 | H220, H221, H224, H225, H226, H242, H250, H251, H252, H260, H261, H270, H271, H272 | H222<sup>4</sup>, H223<sup>4</sup>, H228 |
-| <sup>1</sup>TQ (kg) = Threshold quantity in kg<sup>2</sup> Chemicals Ordinance, SR **813.11**<sup>3</sup> The threshold quantity relates to the net quantity of the active explosive substance.<sup>4</sup> To determine whether a threshold quantity has been exceeded, the stored quantities of flammable aerosol dispensers in the relevant CLP categories must be added together on the basis of their net mass. |  |  |  |  |
+| <sup>1</sup> TQ (kg) = Threshold quantity in kg<sup>2</sup> Chemicals Ordinance, SR **813.11**<sup>3</sup> The threshold quantity relates to the net quantity of the active explosive substance.<sup>4</sup> To determine whether a threshold quantity has been exceeded, the stored quantities of flammable aerosol dispensers in the relevant CLP categories must be added together on the basis of their net mass. |  |  |  |  |
 
 ### 43 Environmental risks
 
@@ -415,7 +415,7 @@ The Federal Department of the Environment, Transport, Energy and Communications 
 |---|---|---|---|---|
 |  | TQ<sup>1</sup> = 200 kg | TQ<sup>1</sup> = 2000 kg | TQ<sup>1</sup> = 20 000 kg | TQ<sup>1</sup> = 200 000 kg |
 | Classification/labelling<sup>2</sup> |  | H400, H410 | H411 |  |
-| <sup>1</sup>TQ (kg) = Threshold quantity in kg<sup>2</sup> Chemicals Ordinance, SR **813.11** |  |  |  |  |
+| <sup>1</sup> TQ (kg) = Threshold quantity in kg<sup>2</sup> Chemicals Ordinance, SR **813.11** |  |  |  |  |
 
 ### 44 Other risks
 
@@ -423,7 +423,7 @@ The Federal Department of the Environment, Transport, Energy and Communications 
 |---|---|---|---|---|
 |  | TQ<sup>1</sup> = 200 kg | TQ<sup>1</sup> = 2000 kg | TQ<sup>1</sup> = 20 000 kg | TQ<sup>1</sup> = 200 000 kg |
 | Classification/labelling<sup>2</sup> | EUH032 | EUH014, EUH029, EUH031 |  |  |
-| <sup>1</sup>TQ (kg) = Threshold quantity in kg<sup>2</sup> Chemicals Ordinance, SR **813.11** |  |  |  |  |
+| <sup>1</sup> TQ (kg) = Threshold quantity in kg<sup>2</sup> Chemicals Ordinance, SR **813.11** |  |  |  |  |
 
 ## 5 Highly active substances (HAS)
 
@@ -437,8 +437,6 @@ The Federal Department of the Environment, Transport, Energy and Communications 
 
 Annex 1.2
 
-(Art. 1 and 5)
-
 Annex 1.2a
 
 (Art. 1)
@@ -447,7 +445,7 @@ Annex 1.2a
 
 ## 1 Track sections
 
-The Major Accidents Ordinance applies to the track sections between the following operating points (with the exception of sections on foreign territory). The operating points are based on official geodata identifier 98.1 under the Ordinance of 21 May 2008[^68] on Geoinformation (GeoIO).
+The Major Accidents Ordinance applies to the track sections between the following operating points (with the exception of sections on foreign territory). The operating points are based on official geodata identifier 98.1 under the Ordinance of 21 May 2008[^69] on Geoinformation (GeoIO).
 
 | Kilometre line | From operating point | To operating point | Usual name of the kilometre line on which the operating points lie |
 |---|---|---|---|
@@ -812,7 +810,7 @@ Annex 4.2
 
 ### 22 Activities involving organisms
 
-- – Risk assessment in accordance with Article 8 of the Containment Ordinance of 9 May 2012[^69]; in particular, the identity and characteristics of the organisms and the nature and scale of the activity,
+- – Risk assessment in accordance with Article 8 of the Containment Ordinance of 9 May 2012[^70]; in particular, the identity and characteristics of the organisms and the nature and scale of the activity,
 - – the purpose of the contained use,
 - – the culture volumes,
 - * the nature of the intended product and of any by-products which are or may be produced in the course of the activity.
@@ -1000,8 +998,8 @@ Annex 4.4
 [^6]: SR 814.912
 [^7]: Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
 [^8]: [AS 1983 678. AS 1992 341 Art. 7]. Now: Transit Roads Ordinance of 18 Dec. 1991 (SR 741.272).
-[^9]: [AS 1985 620, 1989 2482, 1994 3006, 1995 4425 Annex 1 No II 11 4866,1997 422 No II, 1998 1796 Art. 1 No 18 and Art. 6, 1999 751 No II, 2002 419 1183. AS 2002 4212 Art. 29 para. 1]. Now: the O of 29 Nov. 2002 (SR 741.621).
-[^10]: [AS 1971 1957, 1977 768, 1983 486, 1987 1454, 1990 1356]. Now: O of 3 March 2010 (SR 747.224.141).
+[^9]: [AS 1985 620; 1989 2482; 1994 3006; 1995 4425 Annex 1 No II 11, 4866;1997 422 No II; 1998 1796 Art. 1 No 18 and Art. 6; 1999 751 No II; 2002 419, 1183. AS 2002 4212 Art. 29 para. 1]. Now: the O of 29 Nov. 2002 (SR 741.621).
+[^10]: [AS 1971 1957, 1977 768, 1983 486, 1987 1454, 1990 1356]. Now: O of 2 March 2010 (SR 747.224.141).
 [^11]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 749). Amended by Annex No 2 of the Pipelines Ordinance of 26 June 2019, in force since 1 Aug. 2019 (AS 2019 2205).
 [^12]: SR 746.11
 [^13]: Inserted by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
@@ -1024,7 +1022,7 @@ Annex 4.4
 [^30]: Amended by Annex 5 No 7 of the Containment O of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
 [^31]: SR 814.912
 [^32]: Amended by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
-[^33]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 749). Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015 (AS 2015 1337)
+[^33]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 749). Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015 (AS 2015 1337).
 [^34]: Inserted by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
 [^35]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
 [^36]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
@@ -1045,19 +1043,20 @@ Annex 4.4
 [^51]: Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
 [^52]: Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
 [^53]: Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
-[^54]: Expression in accordance with No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337). This amendment has been made throughout the text.
-[^55]: Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015 (AS 2015 1337)
-[^56]: Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
-[^57]: Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015 (AS 2015 1337)
-[^58]: Amended by No II 8 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, with effect from 1 March 2000 (AS 2000 703).
-[^59]: SR 510.620
-[^60]: Inserted by Annex 2 No 5 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
-[^61]: Inserted by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
-[^62]: The amendments may be consulted under AS 1991 748.
-[^63]: Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015 (AS 2015 1337)
-[^64]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
-[^65]: Inserted by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
-[^66]: Regulation (EC) No 1272/2008 of 16 Dec. 2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006, OJ L 353 of 31.12.2008, S. 1; last amended by Regulation (EU) No 2016/1179, OJ. L 195 of 20.7.2016, p. 11.
-[^67]: SR 814.610
-[^68]: SR 510.620
-[^69]: SR 814.912
+[^54]: Amended by Annex 2 No II 104 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^55]: Expr. in accordance with No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337). This amendment has been made throughout the text.
+[^56]: Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015 (AS 2015 1337)
+[^57]: Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+[^58]: Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015 (AS 2015 1337)
+[^59]: Amended by No II 8 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures, with effect from 1 March 2000 (AS 2000 703).
+[^60]: SR 510.620
+[^61]: Inserted by Annex 2 No 5 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
+[^62]: Inserted by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+[^63]: The amendments may be consulted under AS 1991 748.
+[^64]: Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015 (AS 2015 1337).
+[^65]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+[^66]: Inserted by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+[^67]: Regulation (EC) No 1272/2008 of 16 Dec. 2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006, OJ L 353 of 31.12.2008, S. 1; last amended by Regulation (EU) No 2016/1179, OJ. L 195 of 20.7.2016, p. 11.
+[^68]: SR 814.610
+[^69]: SR 510.620
+[^70]: SR 814.912
