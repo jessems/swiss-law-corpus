@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/638"
 title: "Verordnung vom 17. Oktober 2012 über die elektronische Kriegführung und die Funkaufklärung (VEKF)"
 short: "VEKF"
 lang: "de"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/638/20170901/de/xml/fedlex-data-admin-ch-eli-cc-2012-638-20170901-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/638/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2012-638-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die elektronische Kriegführung und <br>die Funkaufklärung
 
 (VEKF)
 
-vom 17. Oktober 2012 (Stand am 1. September 2017)
+vom 17. Oktober 2012 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -78,13 +78,13 @@ Die Informationen nach Absatz 2 dienen:
 
 <sup>4</sup> Es darf Daten, die aufgrund eines Funkaufklärungsauftrags erfasst worden sind, auch zur Erfüllung eines anderen Funkaufklärungsauftrags des gleichen Auftraggebers verwenden.
 
-<sup>5</sup> Die Anmeldung von Datensammlungen, das Auskunfts- und Einsichtsrecht sowie die Archivierung richten sich nach den für den jeweiligen Auftraggeber geltenden rechtlichen Bestimmungen.
+<sup>5</sup> Die Meldung der Verzeichnisse der Bearbeitungstätigkeiten, das Auskunfts- und Einsichtsrecht sowie die Archivierung richten sich nach den für den jeweiligen Auftraggeber geltenden rechtlichen Bestimmungen.[^8]
 
 ###### Art. 5 Daten über Personen und Vorgänge im Inland
 
 <sup>1</sup> Daten über Personen und Vorgänge im Inland, die als solche erkannt worden sind, werden vom ZEO umgehend vernichtet.
 
-<sup>2</sup> Vorbehalten bleiben Daten nach Artikel 38 Absätze 4 Buchstabe b und 5 NDG.[^8]
+<sup>2</sup> Vorbehalten bleiben Daten nach Artikel 38 Absätze 4 Buchstabe b und 5 NDG.[^9]
 
 ###### Art. 6 Kontakte zu ausländischen Fachstellen
 
@@ -92,13 +92,13 @@ Nachrichtendienstliche Kontakte des ZEO zu ausländischen Fachstellen erfolgen �
 
 ###### Art. 7 Sicherheit
 
-<sup>1</sup> Die Resultate der Funkaufklärungsaufträge werden nach der Informationsschutzverordnung vom 4. Juli 2007[^9] klassifiziert.
+<sup>1</sup> Die Resultate der Funkaufklärungsaufträge werden nach der Informationsschutzverordnung vom 4. Juli 2007[^10] klassifiziert.
 
 <sup>2</sup> Die betroffenen Stellen gewährleisten in ihrem Verantwortungsbereich einen angemessenen Personen-, Informations- und Objektschutz.
 
 # 2. Abschnitt: …
 
-###### Art. 8-11[^10]
+###### Art. 8–11[^11]
 
 # 3. Abschnitt: Elektronische Kriegführung der Armee
 
@@ -122,19 +122,19 @@ Nachrichtendienstliche Kontakte des ZEO zu ausländischen Fachstellen erfolgen �
 
 <sup>3</sup> Das ZEO kann die notwendigen technischen Mittel beschaffen sowie Machbarkeitsstudien, Messungen und Versuche durchführen.
 
-<sup>4</sup> Die Leistungen des ZEO werden nach den Bestimmungen der Gebührenverordnung VBS vom 8. November 2006[^11] vergütet.
+<sup>4</sup> Die Leistungen des ZEO werden nach den Bestimmungen der Gebührenverordnung VBS vom 8. November 2006[^12] vergütet.
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 14 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 15. Oktober 2003[^12] über die elektronische Kriegführung wird aufgehoben.
+Die Verordnung vom 15. Oktober 2003[^13] über die elektronische Kriegführung wird aufgehoben.
 
 ###### Art. 15 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^13]
+…[^14]
 
 ###### Art. 16 Inkrafttreten
 
@@ -147,9 +147,10 @@ Diese Verordnung tritt am 1. November 2012 in Kraft.
 [^5]: Fassung gemäss Anhang 4 Ziff. II 9 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 [^6]: Fassung gemäss Anhang 4 Ziff. II 9 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
 [^7]: Eingefügt durch Anhang 4 Ziff. II 9 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^8]: Fassung gemäss Anhang 4 Ziff. II 9 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^9]: SR 510.411
-[^10]: Aufgehoben durch Anhang Ziff. 5 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, mit Wirkung seit. 1. Sept. 2017 (AS 2017 4231).
-[^11]: SR 172.045.103
-[^12]: [AS 2003 3971, 2006 3719, 2007 4309, 2008 3217, 2009 6937 Anhang 4 Ziff. II 19]
-[^13]: Die Änderungen können unter AS 2012 5527 konsultiert werden.
+[^8]: Fassung gemäss Anhang 2 Ziff. II 60 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^9]: Fassung gemäss Anhang 4 Ziff. II 9 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+[^10]: SR 510.411
+[^11]: Aufgehoben durch Anhang Ziff. 5 der V vom 16. Aug. 2017 über die Aufsicht über die nachrichtendienstlichen Tätigkeiten, mit Wirkung seit. 1. Sept. 2017 (AS 2017 4231).
+[^12]: SR 172.045.103
+[^13]: [AS 2003 3971; 2006 3719; 2007 4309; 2008 3217; 2009 6937 Anhang 4 Ziff. II 19]
+[^14]: Die Änderungen können unter AS 2012 5527 konsultiert werden.
