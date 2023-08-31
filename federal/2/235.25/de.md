@@ -4,8 +4,8 @@ sr: "235.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/650"
 title: "Verordnung vom 17. Oktober 2018 über das Datenbearbeitungssystem «e-vent» des Konferenzdienstes EDA (Verordnung «e-vent»)"
 lang: "de"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/650/20181201/de/xml/fedlex-data-admin-ch-eli-cc-2018-650-20181201-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/650/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-650-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung<br>über das Datenbearbeitungssystem «e-vent» <br>des Konferenzdien
 
 (Verordnung «e-vent»)
 
-vom 17. Oktober 2018 (Stand am 1. Dezember 2018)
+vom 17. Oktober 2018 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 57*h* Absatz 3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1],
+gestützt auf Artikel 57*h*<sup>ter</sup> des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] (RVOG),[^2]
 
 verordnet:
 
@@ -105,7 +105,7 @@ Der Konferenzdienst EDA erlässt ein Bearbeitungsreglement. Dieses enthält die 
 
 <sup>1</sup> Die Zugriffe auf das System und die Bearbeitungen werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden ein Jahr aufbewahrt.
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^3]
 
 # 5. Abschnitt: Inkrafttreten
 
@@ -164,3 +164,5 @@ Anhang
 - 43. Teilnahme an früheren Konferenzen
 
 [^1]: SR 172.010
+[^2]: Fassung gemäss Anhang 2 Ziff. II 33 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^3]: Fassung gemäss Anhang 2 Ziff. II 33 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
