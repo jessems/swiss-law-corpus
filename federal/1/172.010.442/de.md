@@ -5,20 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/160"
 title: "Verordnung vom 22. Februar 2012 über die Bearbeitung von Personendaten und Daten juristischer Personen bei der Nutzung der elektronischen Infrastruktur des Bundes (VBNIB)"
 short: "VBNIB"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/160/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2012-160-20210101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/160/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2012-160-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
 172.010.442
 
-Verordnung<br>über die Bearbeitung von Personendaten,<br>die bei der Nutzung der elektronischen Infrastruktur <br>des Bundes anfallen
+Verordnung<br>über die Bearbeitung von Personendaten und Daten <br>juristischer Personen bei der Nutzung der elektronischen <br>Infrastruktur des Bundes
 
-vom 22. Februar 2012 (Stand am 1. Januar 2021)
+(VBNIB)[^1]
+
+vom 22. Februar 2012 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 57*q* Absatz 1 des Regierungs- und <br>Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] (RVOG),
+gestützt auf Artikel 57*q* Absatz 1 des Regierungs- und <br>Verwaltungsorganisationsgesetzes vom 21. März 1997[^2] (RVOG),
 
 verordnet:
 
@@ -28,8 +30,8 @@ verordnet:
 
 In dieser Verordnung bedeuten:
 
-- a. *bewirtschaftete Daten:*Personendaten, die bei der Nutzung der elektronischen Infrastruktur des Bundes aufgezeichnet und regelmässig genutzt, ausgewertet oder bewusst gelöscht werden;
-- b. *nicht bewirtschaftete Daten:*Personendaten die bei der Nutzung der elektronischen Infrastruktur des Bundes aufgezeichnet, aber nicht oder nicht regelmässig genutzt, ausgewertet oder bewusst gelöscht werden;
+- a.[^3] *bewirtschaftete Daten:* Personendaten und Daten juristischer Personen, die bei der Nutzung der elektronischen Infrastruktur des Bundes aufgezeichnet und regelmässig genutzt, ausgewertet oder bewusst gelöscht werden;
+- b.[^4] *nicht bewirtschaftete Daten:* Personendaten und Daten juristischer Personen, die bei der Nutzung der elektronischen Infrastruktur des Bundes aufgezeichnet, aber nicht oder nicht regelmässig genutzt, ausgewertet oder bewusst gelöscht werden;
 - c. *Betreiberin:*die mit dem technischen Betrieb der elektronischen Infrastruktur des Bundes beauftragte Stelle.
 
 # 2. Abschnitt: Zugriffsberechtigung, Aufbewahrung und Vernichtung
@@ -45,9 +47,9 @@ Auf bewirtschaftete Daten dürfen nur zugreifen:
 
 <sup>2</sup> Auf nicht bewirtschaftete Daten darf nur das Bundesorgan zugreifen, das die Geräte, auf denen diese Daten aufgezeichnet werden, selbst nutzt.
 
-###### Art. 3[^2] Sichere Aufbewahrung
+###### Art. 3[^5] Sichere Aufbewahrung
 
-Die Daten sind gemäss den Bestimmungen der Cyberrisikenverordnung vom 27. Mai 2020[^3] sicher aufzubewahren.
+Die Daten sind gemäss den Bestimmungen der Cyberrisikenverordnung vom 27. Mai 2020[^6] sicher aufzubewahren.
 
 ###### Art. 4 Aufbewahrungsdauer und Vernichtung bewirtschafteter Daten
 
@@ -105,7 +107,7 @@ Verantwortlich für die sichere Aufbewahrung und die rechtzeitige Vernichtung de
 
 <sup>2</sup> Stimmt die betroffene Person einer solchen Auswertung nicht zu, so muss die Leitung des Bundesorgans die Auswertung bewilligen.
 
-<sup>3</sup> Verfügt das auftraggebende Bundesorgan über einen Datenschutzberater oder eine Datenschutzberaterin, so ist dieser Person eine Kopie des Auftrags zuzustellen.
+<sup>3</sup> Dem Datenschutzberater oder der Datenschutzberaterin des auftraggebenden Bundesorgans ist eine Kopie des Auftrags zuzustellen.[^7]
 
 ###### Art. 11 Durchführung dernamentlichen personenbezogenenAuswertungen wegen Missbrauchs oder Missbrauchsverdachts (Art. 57o Abs. 1 Bst. a RVOG)
 
@@ -143,9 +145,9 @@ Das Bundesorgan kann bewirtschaftete Daten namentlich personenbezogen auswerten 
 - b. zur Erfassung und Fakturierung erbrachter Leistungen der technischen Leistungserbringer; oder
 - c. zur Kontrolle der individuellen Arbeitszeiten der für das Bundesorgan arbeitenden Nutzerinnen und Nutzer.
 
-###### Art. 14 Kein Anspruch der Nutzerinnen und Nutzer auf Auswertung
+###### Art. 14[^8] Kein Anspruch der Nutzerinnen und Nutzer auf Auswertung
 
-Die Nutzerinnen und Nutzer der elektronischen Infrastruktur des Bundes haben keinen Anspruch auf Auswertung ihrer Personendaten gemäss dieser Verordnung.
+Die Nutzerinnen und Nutzer der elektronischen Infrastruktur des Bundes haben keinen Anspruch auf Auswertung ihrer Daten gemäss dieser Verordnung.
 
 # 4. Abschnitt: Auswertungsergebnis
 
@@ -165,6 +167,11 @@ Die mit der Auswertung beauftragte Stelle bewahrt das Ergebnis gemäss den Weisu
 
 Diese Verordnung tritt am 1. April 2012 in Kraft.
 
-[^1]: SR 172.010
-[^2]: Fassung gemäss Anhang Ziff. 7 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^3]: SR 120.73
+[^1]: Fassung gemäss Anhang 2 Ziff. II 16 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^2]: SR 172.010
+[^3]: Fassung gemäss Anhang 2 Ziff. II 16 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^4]: Fassung gemäss Anhang 2 Ziff. II 16 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^5]: Fassung gemäss Anhang Ziff. 7 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^6]: SR 120.73
+[^7]: Fassung gemäss Anhang 2 Ziff. II 16 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^8]: Fassung gemäss Anhang 2 Ziff. II 16 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
