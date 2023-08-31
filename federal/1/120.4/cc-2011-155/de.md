@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Verordnung vom 4. März 2011 über die Personensicherheitsprüfungen (PSPV)"
 short: "PSPV"
 lang: "de"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2011-155-20230401-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2011-155-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Personensicherheitsprüfungen
 
 (PSPV)
 
-vom 4. März 2011 (Stand am 1. April 2023)
+vom 4. März 2011 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -194,7 +194,7 @@ Die erweiterte Personensicherheitsprüfung mit Befragung wird von der Fachstelle
 - b. regelmässig Zugang zu Geheimnissen der inneren oder der äusseren Sicherheit oder zu Informationen haben, deren Aufdeckung die Erfüllung wesentlicher Aufgaben des Bundes gefährden könnte;
 - c. der Fachstelle PSP BK angehören;
 - d. die Funktion der Vizekanzlerin oder des Vizekanzlers innehaben;
-- e. die Funktion der oder des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten innehaben.
+- e.[^20] …
 
 <sup>2</sup>
 
@@ -203,11 +203,11 @@ Die erweiterte Personensicherheitsprüfung mit Befragung wird von der Fachstelle
 - a.
   vom Bundesrat ernannt werden; ausgenommen sind:
   - 1. die Vizekanzlerin und der Vizekanzler,
-  - 2. die oder der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte,
+  - 2.[^21] …
   - 3. die Mitglieder der ausserparlamentarischen Kommissionen; treffen auf die Mitglieder ausserparlamentarischer Kommissionen jedoch die Kriterien nach Absatz 1 Buchstabe a oder b zu, so wird die erweiterte Sicherheitsprüfung mit Befragung dennoch von der Fachstelle PSP BK durchgeführt,
-  - 4.[^20] die Präsidentinnen und Präsidenten, Richterinnen und Richter sowie Ersatzrichterinnen und Ersatzrichter der Militär- und Militärappellationsgerichte,
-  - 5.[^21] die oder der Delegierte für digitale Transformation und IKT-Lenkung;
-- a<sup>bis</sup>.[^22] gemäss Artikel 2 Absatz 1<sup>bis</sup> Bundespersonalverordnung vom 3. Juli 2001[^23] angestellt werden;
+  - 4.[^22] die Präsidentinnen und Präsidenten, Richterinnen und Richter sowie Ersatzrichterinnen und Ersatzrichter der Militär- und Militärappellationsgerichte,
+  - 5.[^23] die oder der Delegierte für digitale Transformation und IKT-Lenkung;
+- a<sup>bis</sup>.[^24] gemäss Artikel 2 Absatz 1<sup>bis</sup> Bundespersonalverordnung vom 3. Juli 2001[^25] angestellt werden;
 - b. der Informations- und Objektsicherheit des VBS angehören;
 - c. der Fachstelle PSP VBS angehören.
 
@@ -233,7 +233,7 @@ Für die Einleitung der Personensicherheitsprüfung sind die folgenden Stellen z
 
 - a. für Bedienstete des Bundes: die mit der Vorbereitung der Anstellung betraute oder die für die Aufgabenübertragung zuständige Stelle;
 - b. für Angehörige der Armee und Stellungspflichtige: der Führungsstab der Armee (FST A) innerhalb der Gruppe Verteidigung des VBS; Antrag auf Einleitung der Personensicherheitsprüfung können beim FST A auch folgende Personen stellen: die Kommandanten grosser Verbände, der Kommandostäbe, der Truppenkörper, der Kompetenzzentren, der Gefässe Ausbildung und Support, der Fortbildungsdienste der Truppe oder der Grundausbildungsdienste sowie die Kommandanten oder Chefs des Hauptquartiers und der Stäbe Bundesrat;
-- b<sup>bis</sup>.[^24] für Angehörige des Zivilschutzes: die für den Zivilschutz zuständige Stelle des Kantons;
+- b<sup>bis</sup>.[^26] für Angehörige des Zivilschutzes: die für den Zivilschutz zuständige Stelle des Kantons;
 - c. für an klassifizierten Projekten ab Stufe VERTRAULICH beteiligte Dritte: die Stelle, die den Auftrag erteilt, sowie Unternehmen mit gültiger Betriebssicherheitserklärung im Rahmen des Geheimschutzverfahrens;
 - d. für Angestellte der Kantone: die vom Kanton bezeichnete Stelle.
 
@@ -277,7 +277,7 @@ Die Personensicherheitsprüfung wird wiederholt nach:
 
 - a. acht Jahren bei Personen nach Artikel 10 Absatz 2 Buchstaben a–e;
 - b. sechs Jahren bei Personen nach Artikel 11 Absatz 2 Buchstaben a–f;
-- c. fünf Jahren bei Personen nach Artikel 12 Absatz 1 Buchstaben a–e und Absatz 2 Buchstaben a–c.[^25]
+- c. fünf Jahren bei Personen nach Artikel 12 Absatz 1 Buchstaben a–e und Absatz 2 Buchstaben a–c.[^27]
 
 <sup>2</sup> Hat die ersuchende Stelle Grund anzunehmen, dass seit der letzten Prüfung neue Risiken entstanden sind oder hat sie Kenntnis von einem Strafverfahren gegen die betroffene Person, so kann sie bei der zuständigen Prüfbehörde vor Ablauf von fünf Jahren eine Wiederholung der Personensicherheitsprüfung einleiten. In diesem Fall ist die Wiederholung schriftlich zu begründen.
 
@@ -293,11 +293,11 @@ Die Personensicherheitsprüfung wird wiederholt nach:
 
 <sup>1</sup>
 
-Die Fachstelle PSP VBS hat zur Erfüllung ihrer Aufgaben über ein Abrufverfahren direkten Zugriff auf die nachfolgend genannten Register und Datenbanken im Umfang der entsprechenden Gesetze und Registerverordnungen:[^26]
+Die Fachstelle PSP VBS hat zur Erfüllung ihrer Aufgaben über ein Abrufverfahren direkten Zugriff auf die nachfolgend genannten Register und Datenbanken im Umfang der entsprechenden Gesetze und Registerverordnungen:[^28]
 
-- a.[^27] das Strafregister-Informationssystems VOSTRA nach dem Strafregistergesetz vom 17. Juni 2016[^28];
-- b. den nationalen Polizeiindex nach der Polizeiindex-Verordnung vom 15. Oktober 2008[^29];
-- c. das Informationssystem Innere Sicherheit (ISIS) nach der Verordnung vom 4. Dezember 2009[^30] über die Informationssysteme des Nachrichtendienstes des Bundes.
+- a.[^29] das Strafregister-Informationssystems VOSTRA nach dem Strafregistergesetz vom 17. Juni 2016[^30];
+- b. den nationalen Polizeiindex nach der Polizeiindex-Verordnung vom 15. Oktober 2008[^31];
+- c. das Informationssystem Innere Sicherheit (ISIS) nach der Verordnung vom 4. Dezember 2009[^32] über die Informationssysteme des Nachrichtendienstes des Bundes.
 
 <sup>2</sup> Weitere Daten, für die sie kein direktes Zugriffsrecht hat, kann die Fachstelle PSP VBS über die Sicherheitsorgane des Bundes oder bei den entsprechenden kantonalen Behörden anfordern.
 
@@ -322,7 +322,7 @@ Hat die Prüfbehörde einen begründeten Sicherheitsvorbehalt und ist die Sache 
 
 <sup>1</sup> Beabsichtigt die Prüfbehörde, die Verfügung nach Artikel 22 Absatz 1 Buchstabe a nicht zu erlassen, so gibt sie der betroffenen Person Gelegenheit, zum Ergebnis der Abklärungen schriftlich Stellung zu nehmen.
 
-<sup>2</sup> Die betroffene Person kann die Prüfungsunterlagen jederzeit einsehen; vorbehalten bleiben Artikel 9 des Bundesgesetzes vom 19. Juni 1992[^31] über den Datenschutz sowie die Artikel 27 und 28 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^32].
+<sup>2</sup> Die betroffene Person kann die Prüfungsunterlagen jederzeit einsehen; vorbehalten bleiben Artikel 26 des Datenschutzgesetzeses vom 25. September 2020[^33] sowie die Artikel 27 und 28 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^34].[^35]
 
 ###### Art. 22 Verfügung
 
@@ -351,7 +351,7 @@ Die Prüfbehörde erlässt eine der folgenden Verfügungen:
 
 <sup>4</sup> Die zuständigen militärischen Behörden stellen bei Angehörigen der Armee sicher, dass die Sicherheitserklärung mit Prüfstufe im Personalinformationssystem der Armee eingetragen wird.
 
-<sup>5</sup> Die für den Zivilschutz zuständigen Stellen der Kantone stellen bei Angehörigen des Zivilschutzes sicher, dass die Sicherheitserklärung mit Prüfstufe im kantonalen Kontrollsystem eingetragen wird.[^33]
+<sup>5</sup> Die für den Zivilschutz zuständigen Stellen der Kantone stellen bei Angehörigen des Zivilschutzes sicher, dass die Sicherheitserklärung mit Prüfstufe im kantonalen Kontrollsystem eingetragen wird.[^36]
 
 # 3. Kapitel: Aufgaben der entscheidenden Instanz
 
@@ -368,7 +368,7 @@ Bei den Personensicherheitsprüfungen nach Artikel 19 Absatz 1 Buchstabe d BWIS 
 
 ###### Art. 25 Informationspflichten
 
-<sup>1</sup> Die entscheidende Instanz informiert die betroffene Person über ihren Entscheid. Dritte werden von der Arbeitgeberin oder vom Arbeitgeber über den Entscheid informiert. Erlässt die Prüfbehörde eine Sicherheitserklärung und überträgt die entscheidende Instanz die Funktion oder Tätigkeit, so kann die Information an die betroffene Person bei Angehörigen der Armee, Angehörigen des Zivilschutzes und Dritten sowie bei Wiederholungen der Personensicherheitsprüfung unterbleiben.[^34]
+<sup>1</sup> Die entscheidende Instanz informiert die betroffene Person über ihren Entscheid. Dritte werden von der Arbeitgeberin oder vom Arbeitgeber über den Entscheid informiert. Erlässt die Prüfbehörde eine Sicherheitserklärung und überträgt die entscheidende Instanz die Funktion oder Tätigkeit, so kann die Information an die betroffene Person bei Angehörigen der Armee, Angehörigen des Zivilschutzes und Dritten sowie bei Wiederholungen der Personensicherheitsprüfung unterbleiben.[^37]
 
 <sup>2</sup> Hat die Prüfbehörde eine Verfügung nach Artikel 22 Absatz 1 Buchstaben b–d erlassen, so informiert die entscheidende Instanz die Prüfbehörde schriftlich über ihren Entscheid.
 
@@ -391,7 +391,7 @@ Die betroffene Person kann von der Prüfbehörde jederzeit verlangen, dass sie:
 - a. die Vernichtung oder Berichtigung vornimmt;
 - b. einen Bestreitungsvermerk anbringt.
 
-###### Art. 28[^35] Verwendung
+###### Art. 28[^38] Verwendung
 
 Die Prüfungsunterlagen dürfen ausschliesslich zur Personensicherheitsprüfung verwendet werden; ausgenommen ist die Verwendung in einem Strafverfahren des Bundes gegen die betroffene Person oder zur Wahrung der inneren oder äusseren Sicherheit der Schweiz.
 
@@ -413,7 +413,7 @@ Das VBS beantragt dem Bundesrat mindestens alle fünf Jahre die Aktualisierung d
 
 ###### Art. 31 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 19. Dezember 2001[^36] über die Personensicherheitsprüfungen wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 19. Dezember 2001[^39] über die Personensicherheitsprüfungen wird aufgehoben.
 
 <sup>2</sup> Die Änderung bisherigen Rechts wird im Anhang 3 geregelt.
 
@@ -483,7 +483,7 @@ Risikomanager/innen der Departemente und der Bundeskanzlei
 
 | Verwaltungseinheiten | Funktionen |
 |---|---|
-|  | Vizekanzler/in Eidgenössische/r Datenschutz- und Öffentlichkeitsbeauftragte/r Delegierte/Delegierter für digitale Transformation und IKT-Lenkung Leiter/in Direktionsstab Leiter/in interne Dienste und Stv. Sicherheitsverantwortliche Informatiker/innen Mitarbeiter/innen mit Zugang zu Informationen und Material ab Klassifizierungsstufe VERTRAULICH oder zu militärischen Anlagen ab Schutzzone 2 Mitarbeiter/innen der Fachstelle PSP BK |
+|  | Vizekanzler/in Sämtliche Funktionen innerhalb des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten, ausgenommen dessen Leiterin oder Leiter Delegierte/Delegierter für digitale Transformation und IKT-Lenkung Leiter/in Direktionsstab Leiter/in interne Dienste und Stv. Sicherheitsverantwortliche Informatiker/innen Mitarbeiter/innen mit Zugang zu Informationen und Material ab Klassifizierungsstufe VERTRAULICH oder zu militärischen Anlagen ab Schutzzone 2 Mitarbeiter/innen der Fachstelle PSP BK |
 
 ### 2.2 Eidgenössisches Departement für auswärtige Angelegenheiten
 
@@ -516,7 +516,7 @@ Risikomanager/innen der Departemente und der Bundeskanzlei
 | Bundesamt für Justiz |  |
 | Generell | Vizedirektorinnen/Vizedirektoren Informationschef/in Adjunktinnen/Adjunkte Direktion Übersetzer/innen |
 | Direktionsbereich Internationale Rechtshilfe | Chef/in Direktionsbereich und Stv. Chef/in Fachbereiche und Stv. Wissenschaftliche Mitarbeiter/innen (Juristinnen/Juristen) Fachangestellte |
-| Staatssekretariat für Migration[^37] |  |
+| Staatssekretariat für Migration[^40] |  |
 | Generell | Leiter/innen der Direktionsbereiche und Stv. Chef/in Stab der Amtsleitung und Stv. Chef/in Information und Kommunikation und Stv. Abteilungschefinnen/Abteilungschefs und Stv. Mitarbeiter/innen mit Zugang zu Informationen und Material ab Klassifizierungsstufe VERTRAULICH oder zu militärischen Anlagen ab Schutzzone 2 Adjunktinnen/Adjunkte der Direktionsbereichsleiter/innen Assistentinnen/Assistenten der Direktionsmitglieder Adjunktinnen/Adjunkte der Abteilungschefinnen/Abteilungschefs Assistentinnen/Assistenten der Abteilungschefinnen/Abteilungschefs Migrationsattachés |
 | Sprachdienste | sämtliche |
 | Dienst Personal | sämtliche |
@@ -583,7 +583,7 @@ Risikomanager/innen der Departemente und der Bundeskanzlei
 | Eidgenössisches Personalamt | Leiter/in Grundlagen und Systeme Leiter/in Vergütungsmanagement und Stv. Experte/Expertin Vergütungsmanagement Leiter/in und Mitarbeiter/innen Rechtsdienst Stv. Leiter Personalwirtschaft und Controlling Leiter/in Stab und Kommunikation und Stv. Direktionsassistent/in Leiter/in Servicecenter Leiter/in Post und Registratur |
 | Eidgenössische Finanzverwaltung | sämtliche, ausgenommen Mitarbeiter/innen der Zentralen Ausgleichstelle |
 | Eidgenössische Steuerverwaltung | Hauptabteilungschef/in und Stv. Abteilungschef/in Leiter/in Steuerpolitik und Stv. Leiter/in und Mitarbeiter/innen Direktionsstab mit Zugang zu vertraulichen Bundesratsgeschäften Mitarbeiter/innen Abteilung für Internationales (ausgenommen Sekretariat) Leiter/in Stabstelle Gesetzgebung und Stv. Leiter/in Personal und Organisation Leiter/in Finanzen und Ausgaben Leiter/in und Mitarbeiter/innen Finanzinspektorat Leiter/in und Mitarbeiter/innen Leistungsbezug Informatik Leiter/in Wehrpflichtersatzabgabe und Stv. |
-| Bundesamt für Zoll und <br>Grenzsicherheit[^38] | ziviles Personal für internationale Einsätze Koordinatoren Learning Management System Aussteller/innen von elektronischen Zertifikaten Leiter/in Beschaffung, Einkauf I und Einkauf IV Mitarbeiter/innen Sektion Zentralstelle Zollfahndung Mitarbeiter/innen Sektion Fahrzeuge und Strassenverkehrsabgaben Mitarbeiter/innen Zollfahndung Mitarbeiter/innen MOBE-Teams mit Zugriff auf Ripol Mitarbeiter/innen Flughafenzollämter mit Zugriff auf Ripol Mitarbeiter/innen mit Zugriff auf klassifizierte Systeme |
+| Bundesamt für Zoll und <br>Grenzsicherheit[^41] | ziviles Personal für internationale Einsätze Koordinatoren Learning Management System Aussteller/innen von elektronischen Zertifikaten Leiter/in Beschaffung, Einkauf I und Einkauf IV Mitarbeiter/innen Sektion Zentralstelle Zollfahndung Mitarbeiter/innen Sektion Fahrzeuge und Strassenverkehrsabgaben Mitarbeiter/innen Zollfahndung Mitarbeiter/innen MOBE-Teams mit Zugriff auf Ripol Mitarbeiter/innen Flughafenzollämter mit Zugriff auf Ripol Mitarbeiter/innen mit Zugriff auf klassifizierte Systeme |
 | Grenzwachtkorps | sämtliche |
 | Bundesamt für Informatik<br>und Telekommunikation | sämtliche |
 | Bundesamt für Bauten und Logistik | sämtliche |
@@ -595,7 +595,7 @@ Risikomanager/innen der Departemente und der Bundeskanzlei
 
 | Verwaltungseinheiten | Funktionen |
 |---|---|
-| GS-WBF | Leiter/in Dienst Recht und Sicherheit …[^39] Verantwortliche/r für Dossier Bundesratsgeschäfte Leiter/in Kanzlei Systemadministrator/in Information Service Center ISCeco |
+| GS-WBF | Leiter/in Dienst Recht und Sicherheit …[^42] Verantwortliche/r für Dossier Bundesratsgeschäfte Leiter/in Kanzlei Systemadministrator/in Information Service Center ISCeco |
 | Staatssekretariat <br>für Wirtschaft | Leiter/in Direktion Arbeit Leiter/in Direktion für Aussenwirtschaft Leiter/in Bilaterale Wirtschaftsbeziehungen Leiter/in Strategie und Koordination Bilaterale Wirtschaftsbeziehungen Leiter/in Ressort Exportkontrollpolitik Leiter/in Ressort Sanktionen Leiter/in Ressort Exportkontrollen/Industrieprodukte Leiter/in Ressort Exportkontrollen/Kriegsmaterial Leiter/in Ressort Amerika Leiter/in Ressort Mittlerer Osten und Afrika Leiter/in Ressort Asien/Ozeanien Leiter/in Ressort Europa/Zentralasien |
 | Bundesamt für wirtschaftliche Landesversorgung | sämtliche |
 | ETH-Bereich | Präsident/in des ETH-Rates |
@@ -622,7 +622,7 @@ Risikomanager/innen der Departemente und der Bundeskanzlei
 | **Eidgenössisches** **Rohrleitungs****inspektorat** | sämtliche |
 | **Eidgenössisches** **Nuklear****sicherheitsinspektorat** | sämtliche |
 
-## 3. Funktionen innerhalb der Parlamentsdienste[^40]
+## 3. Funktionen innerhalb der Parlamentsdienste[^43]
 
 | Verwaltungseinheiten | Funktionen |
 |---|---|
@@ -644,15 +644,15 @@ Risikomanager/innen der Departemente und der Bundeskanzlei
 | Projekt und Integrationsmanagement | sämtliche |
 | Lernende | sämtliche |
 
-## 4. Funktionen innerhalb des Bundesstrafgerichts[^41]
+## 4. Funktionen innerhalb des Bundesstrafgerichts[^44]
 
 Sämtliche, ausgenommen Richter/innen
 
 ## 4a. Funktionen innerhalb des Bundesverwaltungsgerichts
 
-Mitarbeiter/innen, die am Genehmigungsverfahren nach Artikel 36*b* des Verwaltungsgerichtsgesetzes vom 17. Juni 2005<sup>[^42]</sup> mitwirken oder die den Betrieb und die Wartung der klassifizierten Informatikmittel sicherstellen.<sup>[^43]</sup>
+Mitarbeiter/innen, die am Genehmigungsverfahren nach Artikel 36*b* des Verwaltungsgerichtsgesetzes vom 17. Juni 2005<sup>[^45]</sup> mitwirken oder die den Betrieb und die Wartung der klassifizierten Informatikmittel sicherstellen.<sup>[^46]</sup>
 
-## 5. Funktionen innerhalb der Bundesanwaltschaft[^44]
+## 5. Funktionen innerhalb der Bundesanwaltschaft[^47]
 
 Sämtliche, ausgenommen Bundesanwältin/Bundesanwalt und stellvertretende Bundesanwältin/stellvertretender Bundesanwalt
 
@@ -741,7 +741,7 @@ Anhang 2
 
 ## 11. Militärjustiz (MJ)
 
-| Formationen | Funktionen<sup>[^45]</sup> |
+| Formationen | Funktionen<sup>[^48]</sup> |
 |---|---|
 | [tab]Stab OA | sämtliche |
 | [tab]MKG | sämtliche |
@@ -778,7 +778,7 @@ Anhang 3
 
 # Änderung bisherigen Rechts
 
-…[^46]
+…[^49]
 
 [^1]: SR 120
 [^2]: SR 510.10
@@ -799,30 +799,33 @@ Anhang 3
 [^17]: SR 361.4
 [^18]: Fassung gemäss Ziff. I der V vom 9. März 2012, in Kraft seit 1. April 2012 (AS 2012 1153).
 [^19]: Fassung gemäss Ziff. I der V vom 9. März 2012, in Kraft seit 1. April 2012 (AS 2012 1153).
-[^20]: Eingefügt durch Ziff. I der V vom 9. März 2012, in Kraft seit 1. April 2012 (AS 2012 1153).
-[^21]: Eingefügt durch Anhang Ziff. 1 der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
-[^22]: Eingefügt durch Ziff. II der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4567).
-[^23]: SR 172.220.111.3
-[^24]: Eingefügt durch Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5903).
-[^25]: Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 16. Juli 2012 (AS 2012 3765).
-[^26]: Fassung gemäss Anhang 10 Ziff. II 1 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
-[^27]: Fassung gemäss Anhang 10 Ziff. II 1 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
-[^28]: SR 330
-[^29]: SR 361.4
-[^30]: [AS 2009 7041; 2011 6081; 2013 4359. AS 2014 3231 Art. 45]. Siehe heute: die V vom 8. Okt. 2014 über die Informationssysteme des Nachrichtendienstes des Bundes (SR 121.2).
-[^31]: SR 235.1
-[^32]: SR 172.021
-[^33]: Eingefügt durch Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5903).
-[^34]: Fassung gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5903).
-[^35]: Fassung gemäss Anhang 4 Ziff. II 1 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^36]: [AS 2002 377; 2005 4571; 2006 4177 Art. 13, 4705 Ziff. II 1; 2008 4943 Ziff. I 3, 5747 Anhang Ziff. 2; 2009 6937 Anhang 4 Ziff. II 2]
-[^37]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikatonsverordnung vom 17. Nov. 2014 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
-[^38]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^39]: Die Vollzugsstelle für den Zivildienst existiert nicht mehr. Die Streichung wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 vorgenommen.
-[^40]: Liste gemäss Meldung der Parlamentsdienste.
-[^41]: Liste gemäss Meldung des Bundesstrafgerichts.
-[^42]: SR 173.32
-[^43]: Liste gemäss Meldung des Bundesverwaltungsgerichts.
-[^44]: Liste gemäss Meldung der Bundesanwaltschaft.
-[^45]: Truppenrichter/in ist keine Funktion der Militärjustiz.
-[^46]: Die Änderungen können unter AS 2011 1031 konsultiert werden.
+[^20]: Aufgehoben durch Anhang 2 Ziff. II 1 der Datenschutzverordnung vom 31. Aug. 2022, mit Wirkung seit 1. Sept. 2023 (AS 2022 568).
+[^21]: Aufgehoben durch Anhang 2 Ziff. II 1 der Datenschutzverordnung vom 31. Aug. 2022, mit Wirkung seit 1. Sept. 2023 (AS 2022 568).
+[^22]: Eingefügt durch Ziff. I der V vom 9. März 2012, in Kraft seit 1. April 2012 (AS 2012 1153).
+[^23]: Eingefügt durch Anhang Ziff. 1 der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5893).
+[^24]: Eingefügt durch Ziff. II der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4567).
+[^25]: SR 172.220.111.3
+[^26]: Eingefügt durch Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5903).
+[^27]: Fassung gemäss Ziff. I der V vom 15. Juni 2012, in Kraft seit 16. Juli 2012 (AS 2012 3765).
+[^28]: Fassung gemäss Anhang 10 Ziff. II 1 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^29]: Fassung gemäss Anhang 10 Ziff. II 1 der Strafregisterverordnung vom 19. Okt. 2022, in Kraft seit 23. Jan. 2023 (AS 2022 698).
+[^30]: SR 330
+[^31]: SR 361.4
+[^32]: [AS 2009 7041; 2011 6081; 2013 4359. AS 2014 3231 Art. 45]. Siehe heute: die V vom 8. Okt. 2014 über die Informationssysteme des Nachrichtendienstes des Bundes (SR 121.2).
+[^33]: SR 235.1
+[^34]: SR 172.021
+[^35]: Fassung gemäss Anhang 2 Ziff. II 1 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^36]: Eingefügt durch Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5903).
+[^37]: Fassung gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5903).
+[^38]: Fassung gemäss Anhang 4 Ziff. II 1 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+[^39]: [AS 2002 377; 2005 4571; 2006 4177 Art. 13, 4705 Ziff. II 1; 2008 4943 Ziff. I 3, 5747 Anhang Ziff. 2; 2009 6937 Anhang 4 Ziff. II 2]
+[^40]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikatonsverordnung vom 17. Nov. 2014 (AS 2004 4937) auf den 1. Jan. 2015 angepasst.
+[^41]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^42]: Die Vollzugsstelle für den Zivildienst existiert nicht mehr. Die Streichung wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 vorgenommen.
+[^43]: Liste gemäss Meldung der Parlamentsdienste.
+[^44]: Liste gemäss Meldung des Bundesstrafgerichts.
+[^45]: SR 173.32
+[^46]: Liste gemäss Meldung des Bundesverwaltungsgerichts.
+[^47]: Liste gemäss Meldung der Bundesanwaltschaft.
+[^48]: Truppenrichter/in ist keine Funktion der Militärjustiz.
+[^49]: Die Änderungen können unter AS 2011 1031 konsultiert werden.
