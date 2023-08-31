@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/231645/fr"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/232876/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.04.2023 jusqu'au 31.08.2023 (Actuelle)
-Document généré le : 22.08.2023
+Entrée en vigueur dès le 01.09.2023 (Actuelle)
+Document généré le : 15.11.2023
 
 LOI
 sur le Grand Conseil
@@ -923,6 +923,56 @@ peuvent mandater des experts.
 
 6 Les moyens des commissions de surveillance sont réservés.
 
+Art. 39a
+
+Séances de commissions 22
+
+1 Les commissions siègent en principe dans le Parlement vaudois et leurs membres doivent y être
+
+présents physiquement. Elles peuvent tenir séance à distance aux conditions fixées aux alinéa 4 et
+suivants du présent article.
+2 Les séances de commission ne sont pas publiques. La confidentialité des débats doit pouvoir être
+
+garantie. Le Secrétariat général du Grand Conseil est habilité à les enregistrer afin d'en établir les notes
+de séances, les articles 179bis et 179ter du code pénal s'appliquant aux autres situations. Les articles
+84, alinéas 1 et 2, et 88 à 90 de la présente loi s'appliquent par analogie.
+3 Les membres des commissions thématiques et des commissions ad hoc peuvent se faire remplacer
+
+par un autre membre de leur groupe politique.
+
+4 Si des circonstances extraordinaires l'exigent, toute séance de commission peut se tenir à distance.
+
+Le Bureau du Grand Conseil statue en la matière, après avoir consulté les groupes politiques.
+
+5 Sur proposition de leur présidence, les commissions peuvent décider qu'une ou plusieurs de leurs
+
+séances se dérouleront à distance, aux conditions suivantes:
+a.
+
+l'accord de la majorité des deux tiers des membres de la commission;
+
+b.
+
+l'accord des auteurs des objets portés à l'ordre du jour;
+
+c.
+
+les objets portés à l'ordre du jour se prêtent à un examen à distance, à l'exclusion notamment des
+projets de loi ou de décret;
+
+d.
+
+la commission ne procède pas à l'audition de personnes externes à l'Etat.
+
+6 La tenue de séances de commission à distance se fait par visioconférence. La solution de
+
+visioconférence utilisée doit garantir la sécurité et la confidentialité des travaux. Mise à disposition par
+le département en charge du numérique, elle doit être validée au préalable par le Bureau du Grand
+Conseil.
+7 Le secrétariat général du Grand Conseil met à disposition des membres qui le souhaitent une salle
+
+équipée des moyens nécessaires pour participer à une séance de commission à distance.
+
 Art. 40
 
 Vote du président
@@ -936,6 +986,13 @@ Art. 41
 Vacance et remplacement
 
 1 Lorsqu'un siège devient vacant, il reste acquis au groupe auquel appartenait le député à remplacer.
+
+22
+
+Modifié par la loi du 09.05.2023 entrée en vigueur le 01.09.2023
+
+14
+
 2 Le règlement [D] fixe les conditions de remplacement au sein des commissions.
 
 [D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil
@@ -986,12 +1043,12 @@ du Bureau ; toutefois, les conclusions du rapport doivent toujours être écrite
 3 Un ou des membres de la commission peuvent rédiger un ou des rapports de minorité. Les rapports
 
 de minorité sont soumis à la même procédure que les rapports de majorité, prévue à l'alinéa ci-dessus.
-14
-
 4 Si l'objet est retiré avant d'être mis à l'ordre du jour d'une séance de plénum, le président de la
 
 commission doit en informer par écrit le Bureau du Grand Conseil et établir une communication à
 l'attention des députés. Le règlement définit les modalités.
+
+15
 
 Section II
 
@@ -1056,14 +1113,6 @@ b) Commission de gestion 7
 
 gestion.
 
-13
-7
-
-Modifié par la loi du 24.03.2015 entrée en vigueur le 01.07.2017
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-15
-
 Art. 49b
 
 c) Commission des finances 7
@@ -1071,6 +1120,14 @@ c) Commission des finances 7
 1 Le chef du département en charge des finances assiste aux séances de la Commission des finances
 
 sur les objets relevant de la compétence de cette dernière en vertu de la loi sur les finances[I].
+
+13
+7
+
+Modifié par la loi du 24.03.2015 entrée en vigueur le 01.07.2017
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+16
 
 2 A leur demande, les membres du Conseil d'Etat peuvent être présents lors de la discussion du budget,
 
@@ -1129,14 +1186,6 @@ mandater des experts, l'accord du Bureau étant requis dans ce cas ;
 demander des renseignements à des tiers la législation sur la procédure civile relative au refus de
 témoigner est applicable par analogie.
 
-7
-10
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-Modifié par la loi du 12.03.2013 entrée en vigueur le 01.01.2014
-
-16
-
 6 Lorsque l'obtention d'informations visées par l'article 10, alinéa 2 de la présente loi est indispensable
 
 à l'exercice de leurs missions, les commissions de gestion et de finances désignent des délégations
@@ -1146,6 +1195,14 @@ communication en fonction de la nature des informations requises.
 7 Le Contrôle cantonal des finances et la Cour des comptes transmettent leurs rapports de contrôle aux
 
 commissions en matière de gestion et de finances.
+
+7
+10
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+Modifié par la loi du 12.03.2013 entrée en vigueur le 01.01.2014
+
+17
 
 [J] Loi du 12.03.2013 sur le Contrôle cantonal des finances (BLV 614.11)
 [K] Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
@@ -1203,12 +1260,11 @@ lors des séances des groupes politiques.
 
 spécifiques chaque fois que le Grand Conseil leur confie des mandats particuliers dans le cadre de leur
 mission.
-
-17
-
 3 Elles peuvent établir de tels rapports de leur propre initiative dans le cadre de leur mission, après en
 
 avoir informé le Conseil d'Etat.
+
+18
 
 Sous-section II
 Art. 54
@@ -1278,20 +1334,20 @@ Compétence
 1 La Commission des finances exerce ses compétences propres conformément à la loi sur les finances
 [I] . Notamment, elle :
 
+-
+
 6
 10
-
-Modifié par la loi du 08.03.2011 entrée en vigueur le 01.06.2011
-Modifié par la loi du 12.03.2013 entrée en vigueur le 01.01.2014
-
-18
-
--
 
 préavise sur le budget, la planification financière, le rapport sur l'endettement, les crédits
 supplémentaires, les comptes de l'Etat, les plafonds d'emprunts, la loi annuelle d'impôt et, le cas
 échéant, sur les propositions de mesures d'assainissement, conformément à l'article 165 de la
 Constitution cantonale [A] ;
+
+Modifié par la loi du 08.03.2011 entrée en vigueur le 01.06.2011
+Modifié par la loi du 12.03.2013 entrée en vigueur le 01.01.2014
+
+19
 
 -
 
@@ -1349,6 +1405,9 @@ Art. 58a
 ... 6, 20
 
 1 ...
+2 ...
+3 ...
+4 ...
 
 Modifié par la loi du 05.05.2009 entrée en vigueur le 01.05.2009
 Modifié par la loi du 24.09.2013 entrée en vigueur le 01.01.2014
@@ -1359,11 +1418,8 @@ Modifié par la loi du 08.03.2011 entrée en vigueur le 01.06.2011
 
 12
 
-19
+20
 
-2 ...
-3 ...
-4 ...
 5 ...
 
 Section III
@@ -1420,14 +1476,6 @@ d'exercer pour le Grand Conseil la haute surveillance sur le Tribunal cantonal e
 d'une part, et sur le Conseil de la magistrature, d'autre part, conformément à la loi sur le Conseil de la
 magistrature ;
 
-9
-20
-
-Modifié par la loi du 29.05.2012 entrée en vigueur le 01.07.2012
-Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-
-20
-
 c.
 
 de traiter toutes les pétitions relatives aux autorités judiciaires qui lui sont transmises par la
@@ -1436,6 +1484,14 @@ Commission des pétitions ;
 d.
 
 de préaviser sur tous les objets qui lui sont attribués par le Bureau.
+
+9
+20
+
+Modifié par la loi du 29.05.2012 entrée en vigueur le 01.07.2012
+Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
+
+21
 
 Art. 59b
 
@@ -1495,19 +1551,19 @@ extérieures.
 
 dans un délai fixé par le Conseil d'Etat.
 
+3 En cas d'urgence, le Conseil d'Etat peut consulter le président et le vice-président de la commission
+
+thématique en charge des affaires extérieures, qui exercent les compétences prévues à l'alinéa 2 du
+présent article. Ces derniers informent immédiatement la commission.
+4 Le Conseil d'Etat informe la commission de la suite donnée à ses prises de position.
+
 20
 5
 
 Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
 Modifié par la loi du 21.09.2010 entrée en vigueur le 01.12.2010
 
-21
-
-3 En cas d'urgence, le Conseil d'Etat peut consulter le président et le vice-président de la commission
-
-thématique en charge des affaires extérieures, qui exercent les compétences prévues à l'alinéa 2 du
-présent article. Ces derniers informent immédiatement la commission.
-4 Le Conseil d'Etat informe la commission de la suite donnée à ses prises de position.
+22
 
 5 La Convention relative à la participation des Parlements cantonaux dans le cadre de l'élaboration, de
 
@@ -1566,6 +1622,10 @@ est accompagnée par un ou plusieurs experts.
 
 2 Les experts sont tenus au secret de fonction.
 3 Les experts sont indemnisés sur les mêmes bases que les députés.
+4…
+5 Avant d'adresser au Conseil d'Etat pour déterminations le rapport établi en application de l'article 63j
+
+de la présente loi, la commission réunit les experts pour discuter de son projet.
 
 8
 14
@@ -1573,12 +1633,7 @@ est accompagnée par un ou plusieurs experts.
 Modifié par la loi du 07.02.2012 entrée en vigueur le 01.07.2012
 Modifié par la loi du 02.02.2016 entrée en vigueur le 01.07.2016
 
-22
-
-4…
-5 Avant d'adresser au Conseil d'Etat pour déterminations le rapport établi en application de l'article 63j
-
-de la présente loi, la commission réunit les experts pour discuter de son projet.
+23
 
 Art. 63c
 
@@ -1631,12 +1686,6 @@ recommandation ou observation qu'elle estime justifiée à l'autorité compéten
 
 commission de gestion du Grand Conseil, elle adresse des observations à cette dernière.
 
-8
-
-Modifié par la loi du 07.02.2012 entrée en vigueur le 01.07.2012
-
-23
-
 Art. 63f
 
 Visites régulières 8
@@ -1645,6 +1694,13 @@ Visites régulières 8
 
 établissements sis à l'intérieur et hors du canton où se trouvent des personnes ayant fait l'objet d'une
 décision visée à l'article 63d, alinéa 1 de la présente loi. Elle établit un programme de visites.
+
+8
+
+Modifié par la loi du 07.02.2012 entrée en vigueur le 01.07.2012
+
+24
+
 2 La Direction du lieu de détention informe, au moins 5 jours à l'avance, les personnes privées de liberté
 
 de la visite de la commission en affichant dans l'établissement un avis de visite qui indique la date
@@ -1699,14 +1755,6 @@ La commission transmet à l'autorité compétente les demandes qui ne sont pas d
 
 respecte les règles relatives à la protection des données et à la confidentialité.
 
-8
-14
-
-Modifié par la loi du 07.02.2012 entrée en vigueur le 01.07.2012
-Modifié par la loi du 02.02.2016 entrée en vigueur le 01.07.2016
-
-24
-
 Art. 63i
 
 Confidentialité 8
@@ -1715,6 +1763,15 @@ Confidentialité 8
 
 procédures pénales, aux dossiers personnels des détenus et aux dispositifs de sécurité des lieux de
 détention dont ils ont connaissance.
+
+8
+14
+
+Modifié par la loi du 07.02.2012 entrée en vigueur le 01.07.2012
+Modifié par la loi du 02.02.2016 entrée en vigueur le 01.07.2016
+
+25
+
 2 Les documents de travail de même que tous documents ou renseignements qui leur sont soumis
 
 dans le cadre de leur mandat sont confidentiels et ne peuvent être communiqués, ni leur contenu
@@ -1768,16 +1825,6 @@ Dissolution 7
 
 définitivement sur l'objet dont elles étaient saisies.
 
-8
-14
-7
-
-Modifié par la loi du 07.02.2012 entrée en vigueur le 01.07.2012
-Modifié par la loi du 02.02.2016 entrée en vigueur le 01.07.2016
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-25
-
 Section VI
 Art. 66
 
@@ -1791,7 +1838,17 @@ commission de rédaction qui en revoit uniquement l'ordonnance et la forme.
 
 a.
 
+8
+14
+7
+
 du rapporteur de majorité ;
+
+Modifié par la loi du 07.02.2012 entrée en vigueur le 01.07.2012
+Modifié par la loi du 02.02.2016 entrée en vigueur le 01.07.2016
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+26
 
 b.
 
@@ -1851,13 +1908,6 @@ Autres commissions ou procédures
 1 Dès l'institution de la commission d'enquête, les autres commissions parlementaires cessent de
 
 s'occuper des faits et responsabilités que la commission est chargée d'établir.
-3
-13
-
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 24.03.2015 entrée en vigueur le 01.07.2017
-
-26
 
 2 En revanche, l'institution d'une commission d'enquête n'empêche pas le déroulement des autres
 
@@ -1870,6 +1920,16 @@ Procédure 1
 1 La commission d'enquête détermine, conformément à son mandat, à la présente loi et à la loi sur les
 
 finances [I] , les mesures touchant à la procédure et au personnel, nécessitées par ses recherches.
+
+3
+13
+1
+
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+Modifié par la loi du 24.03.2015 entrée en vigueur le 01.07.2017
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+
+27
 
 2 Les dispositions de la loi sur la procédure administrative [N] relatives à la récusation, aux mesures
 
@@ -1925,15 +1985,6 @@ Art. 73
 Obligation de témoigner et de produire
 
 1 Chacun est tenu de témoigner et de produire les documents requis.
-
-1
-3
-
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-
-27
-
 2 Les conseillers d'Etat et les collaborateurs et collaboratrices de l'administration cantonale sont tenus
 
 de donner à la commission d'enquête tous renseignements sur les constatations se rapportant à leurs
@@ -1949,6 +2000,15 @@ Art. 74
 Dispense de témoigner 4
 
 1 Le droit de refuser de témoigner est régi par le Code de procédure civile suisse [O] .
+
+3
+4
+
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+
+28
+
 2 Le président et le vice-président de la commission peuvent ensemble au surplus dispenser toute
 
 personne sur demande ou avec le consentement de celle-ci, de témoigner, notamment sur un fait
@@ -1993,14 +2053,6 @@ participer aux auditions prévues par l'article 72, de poser des questions compl
 consulter les dossiers, expertises et rapports produits, de même que les procès-verbaux de la
 commission d'enquête les concernant.
 
-4
-7
-
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-28
-
 2 La commission peut leur refuser d'assister à des auditions et de consulter des documents si l'intérêt
 
 de l'enquête en cours l'exige. Dans ce cas, l'on ne pourra se fonder sur ces moyens de preuve que si les
@@ -2018,6 +2070,11 @@ Anciens magistrats, collaborateurs et collaboratrices de l'Etat et judicaires
 1 Les articles 72, lettre a), 73, alinéa 2, 76, alinéa 1 et 77, alinéa 1 s'appliquent également aux anciens
 
 magistrats, collaborateurs et collaboratrices de l'Etat et collaborateurs et collaboratrices judiciaires.
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+29
 
 Art. 79
 
@@ -2069,12 +2126,6 @@ Convocation, liste des matières 7
 1 Le Bureau convoque le Grand Conseil par voie officielle.
 2 La liste de répartition des matières par commission fait l'objet d'une publication.
 
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-29
-
 Art. 83
 
 Jours de séance
@@ -2095,6 +2146,11 @@ Ordre du jour
 
 intervention personnelle ; le président choisit le moment de la journée pour lequel la parole est donnée
 au député. Son intervention, d'une durée maximale de trois minutes, ne donne pas lieu à un débat.
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+30
 
 Art. 85
 
@@ -2142,12 +2198,6 @@ Quorum
 
 majorité absolue des membres du Grand Conseil.
 
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-30
-
 Art. 90
 
 Mode de discussion
@@ -2165,6 +2215,12 @@ brièvement répliquer à une attaque personnelle.
 4 Par voie règlementaire, d'autres dispositions générales peuvent être prévues dans la stricte mesure
 
 nécessaire au bon déroulement et à l'efficacité des travaux de l'assemblée.
+
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+31
 
 Art. 91
 
@@ -2211,12 +2267,6 @@ commission chargée d'en faire l'examen et de donner son préavis au Grand Conse
 
 tenante.
 
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-31
-
 Art. 94
 
 Entrée en matière
@@ -2233,6 +2283,12 @@ Premier débat
 du projet de loi ou de décret.
 
 2 Le Grand Conseil peut aussi décider de discuter le projet par chapitre, voire dans son ensemble.
+
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+32
 
 Art. 96
 
@@ -2284,12 +2340,6 @@ Deuxième débat 7
 
 majorité des trois quarts présents.
 
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-32
-
 3 Il est voté séparément sur chaque article du projet adopté en premier débat et sur les nouvelles
 
 propositions.
@@ -2303,6 +2353,12 @@ Troisième débat 7
 1 Un troisième débat, qui ne peut avoir lieu dans la même séance sauf décision contraire prise à une
 
 majorité des trois quarts présents, est nécessaire lorsque des amendements ou des sousamendements ont été présentés et admis en second débat.
+
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+33
 
 2 Dans ce cas, le vote porte exclusivement sur eux en opposition aux décisions correspondantes du
 
@@ -2363,12 +2419,6 @@ Décision sur la grâce
 
 sans discussion, au scrutin secret, sur la proposition de la commission.
 
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-33
-
 2 S'il y a des propositions divergentes sur l'étendue de la grâce, il est d'abord voté sur le principe de la
 
 grâce.
@@ -2383,6 +2433,8 @@ d'Etat, le cas est renvoyé à la commission pour qu'elle présente, à bref dé
 grâce, après avoir entendu à nouveau le chef du département concerné ou son représentant. Le Grand
 Conseil se prononce alors définitivement sur ce décret, sans discussion.
 5 La décision du Grand Conseil est transmise sans délai au Conseil d'Etat pour exécution.
+
+34
 
 Art. 105
 
@@ -2434,12 +2486,6 @@ prise en considération de la pétition.
 
 Grand Conseil en proposant soit de prendre la pétition en considération, totale ou partielle, avec renvoi
 éventuel à une commission de surveillance ou thématique, soit de la classer purement ou simplement.
-16
-
-Modifié par la loi du 07.02.2017 entrée en vigueur le 01.07.2017
-
-34
-
 4 Si l'objet d'une pétition est d'une autre nature ou concerne notamment la gestion d'une autorité,
 
 cantonale ou communale, ou l'administration de la justice, la commission rapporte au Grand Conseil en
@@ -2457,6 +2503,13 @@ principe dans les quatre semaines qui suivent l'envoi du rapport aux députés.
 2 Au plus tard deux semaines après le vote du Grand Conseil, le président communique aux
 
 pétitionnaires le résultat du vote, ainsi que le rapport de la commission chargée des pétitions.
+
+16
+
+Modifié par la loi du 07.02.2017 entrée en vigueur le 01.07.2017
+
+35
+
 3 Si une pétition est prise en considération par le Grand Conseil, la suite qui lui est donnée par l'autorité
 
 ou l'organe concerné est portée à la connaissance du Grand Conseil dans un délai de trois mois après
@@ -2520,8 +2573,6 @@ Contrôle par le Bureau
 
 les renvoie à leurs auteurs.
 
-35
-
 2 Si après discussion avec l'auteur une divergence subsiste, le Grand Conseil statue souverainement.
 
 Art. 111
@@ -2540,6 +2591,7 @@ l'auteur de l'intervention, fixe un nouveau délai au Conseil d'Etat pour le dé
 
 ont été renvoyés et auxquels il n'a pas été donné suite alors que le délai pour répondre ou rapporter est
 échu.
+36
 
 Section II
 
@@ -2585,13 +2637,6 @@ Réponse du Conseil d'Etat 7
 
 1 Le Conseil d'Etat répond par écrit, dans les quatre semaines suivant la réception de la question.
 2 Le Conseil d'Etat peut charger un département de répondre à la question.
-
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-36
-
 3 La réponse, précédée du texte intégral de la question, est envoyée aux députés ; elle ne donne pas lieu
 
 à discussion.
@@ -2611,6 +2656,13 @@ Art. 116
 Forme de l'interpellation
 
 1 L'interpellation est motivée. Son dépôt est annoncé.
+
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+37
+
 2 Portée à l'ordre du jour, l'interpellation n'est développée que sur demande expresse de son auteur. Si
 
 celui-ci fait cette demande, le développement consiste alors en une brève présentation des éléments
@@ -2654,12 +2706,6 @@ Forme et effet 7
 
 traitement du postulat.
 
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-37
-
 3 Il n'a pas d'effet contraignant, si ce n'est l'obligation pour le Conseil d'Etat d'analyser une situation et
 
 de rédiger un rapport.
@@ -2679,6 +2725,13 @@ Objet 7
 
 commission parlementaire de présenter un projet de loi ou de décret. Elle est motivée et expose le sens
 de la législation souhaitée.
+
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+38
+
 2…
 3…
 4…
@@ -2719,12 +2772,6 @@ de la motion.
 
 est communiquée à tous les députés.
 
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-38
-
 Art. 122
 
 Commission 7
@@ -2751,6 +2798,12 @@ c.
 
 doit, si elle conclut à la prise en considération, également indiquer si elle préavise en faveur d'un renvoi
 au Conseil d'Etat ou à titre exceptionnel à une commission, conformément à l'article 126a.
+
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+39
 
 Art. 123
 
@@ -2799,12 +2852,6 @@ fixer un délai particulier pour la réponse.
 
 à titre exceptionnel à une commission, si l'auteur a requis expressément cette dernière possibilité.
 
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-39
-
 Art. 126
 
 Effet d'une motion renvoyée au Conseil d'Etat 7
@@ -2830,6 +2877,13 @@ met en oeuvre cette dernière.
 dernier un rapport et un projet de loi ou de décret. Elle dispose à cet effet des appuis techniques
 nécessaires qui peuvent lui être fournis, notamment par l'administration, sous réserve, dans ce cas,
 d'un refus motivé du Conseil d'Etat. Elle requiert les avis extérieurs qui lui paraissent nécessaires.
+
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+40
+
 3 La commission peut consulter les milieux intéressés sur son projet de loi ou de décret. Elle consulte
 
 d'office le Conseil d'Etat. Celui-ci remet son avis dans le délai fixé par la commission, qui est de deux
@@ -2867,12 +2921,6 @@ traitement de l'initiative.
 2 L'initiative ne peut être transformée en postulat.
 3 En cas de prise en considération, le Grand Conseil ne peut renvoyer l'initiative à une commission.
 
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-40
-
 Art. 129
 
 …7
@@ -2906,6 +2954,13 @@ Conseil.
 de l'innovation envisagée. S'il l'admet, il choisit ensuite entre le texte de l'initiative et celui du contreprojet. Son choix vaut entrée en matière sur le projet retenu. Si ce choix porte sur le contre-projet et que
 le Conseil d'Etat retire celui-ci par la suite ou que celui-ci est, en vote final, refusé par le Grand Conseil, il
 est alors procédé à un vote d'entrée en matière sur le texte de l'initiative.
+
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+41
+
 5 L'auteur de l'initiative peut toujours la retirer jusqu'à son acceptation définitive. Un autre député, une
 
 commission ou un groupe peut déclarer la reprendre, auquel cas la procédure se poursuit.
@@ -2936,12 +2991,6 @@ Droit de référendum fédéral
 vingt députés au moins. Elle peut être déposée en tout temps auprès du Bureau. Elle est transmise
 immédiatement au Conseil d'Etat, qui établit ensuite un projet de décret dans le délai fixé par le Bureau.
 2 L'article 134 est applicable pour le surplus.
-
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-41
 
 Section VIII
 Art. 136
@@ -2977,6 +3026,12 @@ de la discussion de la gestion, du budget et des comptes de leur département.
 
 91 de la présente loi.
 
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+42
+
 4 Il a le droit de retirer jusqu'au vote définitif un projet ou un contre-projet présenté par lui. Il a aussi le
 
 droit de proposer des amendements et sous-amendements en séance plénière.
@@ -3005,14 +3060,9 @@ Documents émanant du Conseil d'Etat
 
 -
 
-7
-
 ses projets de lois et de décrets ainsi que ses rapports ou tout autre document analogue quatre
 semaines au moins avant la première séance de la commission, au cours de laquelle ils seront
 examinés ;
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-42
 
 -
 
@@ -3054,6 +3104,9 @@ Art. 142
 Médias
 
 1 Des places particulières sont réservées aux médias accrédités.
+
+43
+
 2 Le Bureau est seul habilité à autoriser des journalistes à pénétrer dans la salle même des débats.
 
 L'autorisation peut être retirée momentanément par le président en cas d'abus, sous réserve du recours
@@ -3077,14 +3130,6 @@ magistrature, il y a d'office huis clos.
 2 Dans cette éventualité, toute personne qui n'occupe pas une fonction officielle dans la salle doit se
 
 retirer. Les places réservées au public et aux médias sont évacuées.
-
-3
-20
-
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-
-43
 
 3 Les personnes présentes sont tenues au secret des délibérations ; aucune prise de vue ou de son
 
@@ -3123,6 +3168,14 @@ donner une information générale intermédiaire. Le contenu des débats ne peut
 l'expression des positions de la majorité et de la minorité dans leurs rapports respectifs et le débat en
 plénum étant réservés.
 
+3
+20
+
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
+
+44
+
 Art. 147
 
 Séances de commissions
@@ -3157,8 +3210,6 @@ pour en modifier éventuellement le style, à l'exclusion du fond.
 2 Il est tenu de reproduire exactement dans le Bulletin les idées émises dans les discours ; il ne doit ni
 
 les modifier ni les interpréter, même sur demande de l'intéressé.
-
-44
 
 Art. 150
 
@@ -3211,6 +3262,8 @@ Procès-verbal
 
 officiel, après avoir été signé par le président et le secrétaire général.
 
+45
+
 Art. 152
 
 Enregistrement et classement des actes législatifs
@@ -3245,12 +3298,6 @@ Juges cantonaux 20
 pour cinq ans les juges et les juges suppléants au Tribunal cantonal, sur préavis du Conseil de la
 magistrature et de la Commission de présentation.
 
-20
-
-Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-
-45
-
 2 Le préavis du Conseil de la magistrature est également requis en cas de réélection d'un juge ou d'un
 
 juge suppléant au Tribunal cantonal. Dans ce cas, la Commission de présentation n'émet un préavis
@@ -3279,6 +3326,15 @@ consultation du Tribunal cantonal, s'il doit être repourvu. Si tel est le cas, 
 Conseil en vue d'une élection complémentaire et le transmet à la Commission de présentation,
 conformément à la loi sur le Conseil de la magistrature. Dans le cas contraire, il renonce à repourvoir le
 poste et en informe le Grand Conseil.
+
+Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+15 Modifié par la loi du 17.01.2017 entrée en vigueur le 01.05.2017
+20
+7
+
+46
+
 2 Lorsque l'élection complémentaire ne porte que sur un seul siège, l'élection a lieu au scrutin individuel,
 
 dans les autres cas au scrutin de liste.
@@ -3305,15 +3361,6 @@ décide.
 6 Exceptionnellement, lorsqu'il n'y a pas de compétition et en cas d'assentiment unanime de
 
 l'assemblée, l'élection peut avoir lieu à mains levées.
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-Modifié par la loi du 17.01.2017 entrée en vigueur le 01.05.2017
-20 Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-7
-
-15
-
-46
 
 Art. 156
 
@@ -3351,6 +3398,16 @@ sur le Ministère public.
 
 l'élection du Procureur général et des Procureurs généraux adjoints.
 
+7
+20
+3
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+
+47
+
 Section II
 Art. 157
 
@@ -3367,16 +3424,6 @@ Cour des comptes.
 3…
 4…
 5…
-
-7
-20
-3
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-
-47
 
 Art. 158
 
@@ -3423,6 +3470,15 @@ b.
 
 ...
 
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+13 Modifié par la loi du 24.03.2015 entrée en vigueur le 01.07.2017
+20 Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
+7
+3
+
+48
+
 5 Le choix des experts indépendants repose sur leurs qualifications, qui doivent être propres à assurer
 
 que les membres de la Cour des comptes remplissent les conditions posées par la loi.
@@ -3446,15 +3502,6 @@ a) à une élection
 d'informations, aux fins de vérifier si les conditions posées par la présente loi, la loi sur le Conseil de la
 magistrature ou la loi sur la Cour des comptes sont remplies.
 
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-13 Modifié par la loi du 24.03.2015 entrée en vigueur le 01.07.2017
-20 Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
-7
-3
-
-48
-
 Art. 162
 
 b) à une réélection 20
@@ -3475,14 +3522,6 @@ Bureau, une semaine au plus tard avant la date de l'élection.
 
 des procureurs généraux adjoints, elle joint à son préavis celui élaboré par le Conseil de la
 magistrature.
-
-Art. 167a
-
-Disposition transitoire de la loi du 24 mai 2022 20
-
-1 L'article 160a est applicable à la 1re élection du Conseil de la magistrature, conformément aux
-
-articles 58 et 59 de la loi sur le Conseil de la magistrature.
 
 Art. 164
 
@@ -3512,6 +3551,12 @@ fonctionnement et qui est publié.
 
 (BLV 171.01.1)
 
+20
+
+Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
+
+49
+
 Art. 166
 
 Généralisation des commissions thématiques
@@ -3523,16 +3568,22 @@ généralisation des commissions thématiques prévues dans la présente loi.
 Art. 167
 1 La loi du 3 février 1998 sur le Grand Conseil est abrogée.
 
-20
+Art. 167a
 
-Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
+Disposition transitoire de la loi du 24 mai 2022 20
 
-49
+1 L'article 160a est applicable à la 1re élection du Conseil de la magistrature, conformément aux
+
+articles 58 et 59 de la loi sur le Conseil de la magistrature.
 
 Art. 168
 1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
 
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
+
+20
+
+Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
 
 50
