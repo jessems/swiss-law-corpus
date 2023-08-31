@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "131.21"
 title: "Verordnung über das Staatsarchiv"
 lang: "de"
-version: "2005-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/131.21/versions/590/show_as_json"
+version: "2023-09-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/131.21/versions/1826/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13050"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Staatsarchiv
 
-vom 18.10.1996 (Stand 01.07.2005)
+vom 18.10.1996 (Stand 01.09.2023)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -108,7 +108,7 @@ beschliesst:
 
 ###### Art. 10 Beschränkungen der Einsichtnahme
 
-<sup>1</sup> Archivgut, das nach Personennamen erschlossen ist und besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthält, unterliegt einer Schutzfrist von 50 Jahren, ausser wenn die betroffene Person einer Einsichtnahme zugestimmt hat.
+<sup>1</sup> Archivgut, das nach Personennamen erschlossen ist und besonders schützenswerte Personendaten enthält, unterliegt einer Schutzfrist von 50 Jahren, ausser wenn die betroffene Person einer Einsichtnahme zugestimmt hat. \*
 
 <sup>2</sup> Besteht bei bestimmten Kategorien von Archivgut oder im Einzelfall ein überwiegendes schützenswertes öffentliches oder privates Interesse gegen die Einsichtnahme von Dritten, so kann der Regierungsrat, bzw. bei Gerichtsakten das Obergericht, auf Antrag der abliefernden Stelle oder des Staatsarchivs eine Einsichtnahme nach Ablauf der Schutzfrist zeitlich befristet beschränken oder untersagen.
 
@@ -160,7 +160,8 @@ Ursprüngliche Fundstelle: OGS 1997, 33
 
 geändert durch
 
-- das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli 2005 (OGS 2005, 29)
+- das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli 2005 (OGS 2005, 29),
+- Nachtrag zum Gesetz über den Datenschutz vom 30. Juni 2023 (OGS 2023, 21), Botschaft und Vorlage des Regierungsrats vom 27. März 2023, Kantonsratssitzungen vom 25. Mai und 30. Juni 2023 (22.23.01), in Kraft seit 1. September 2023 (OGS 2023, 26)
 
 OGS 1997, 33
 
@@ -170,12 +171,14 @@ OGS 1997, 33
 |---|---|---|---|---|
 | 18.10.1996 | 01.01.1997 | Erlass | Erstfassung | OGS 1997, 33 |
 | 21.04.2005 | 01.07.2005 | Art. 15 | aufgehoben | OGS 2005, 29 |
+| 30.06.2023 | 01.09.2023 | Art. 10 Abs. 1 | geändert | OGS 2023, 21 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.10.1996 | 01.01.1997 | Erstfassung | OGS 1997, 33 |
+| Art. 10 Abs. 1 | 30.06.2023 | 01.09.2023 | geändert | OGS 2023, 21 |
 | Art. 15 | 21.04.2005 | 01.07.2005 | aufgehoben | OGS 2005, 29 |
 
 [^1]: GDB 101.0
