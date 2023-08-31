@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/734"
 title: "Ordinanza del 10 novembre 2021 sul sistema di ingressi/uscite (OEES)"
 short: "OEES"
 lang: "it"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20220501/it/xml/fedlex-data-admin-ch-eli-cc-2021-734-20220501-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2021-734-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sul sistema di ingressi/uscite
 
 (OEES)
 
-del 10 novembre 2021 (Stato 1° maggio 2022)
+del 10 novembre 2021 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -207,26 +207,26 @@ La SEM rettifica, integra o cancella, su richiesta, dati di cittadini di Stati t
 
 ###### Art. 18 Diritto degli interessati ad accedere ai dati che li riguardano
 
-<sup>1</sup> Il diritto di accesso è retto dalla legge federale del 19 giugno 1992[^9] sulla protezione dei dati.
+<sup>1</sup> Il diritto di accesso è retto dalla legge federale del 25 settembre 2020[^9] sulla protezione dei dati.[^10]
 
 <sup>2</sup> La SEM tratta le richieste di accesso.
 
 ###### Art. 19 Diritto degli interessati a far rettificare, integrare o cancellare i dati che li riguardano (art. 103f lett. d LStrI)
 
-<sup>1</sup> La procedura per esercitare il diritto a far rettificare, integrare o cancellare i dati nell’EES è retta dall’articolo 52 del regolamento (UE) 2017/2226[^10].
+<sup>1</sup> La procedura per esercitare il diritto a far rettificare, integrare o cancellare i dati nell’EES è retta dall’articolo 52 del regolamento (UE) 2017/2226[^11].
 
 <sup>2</sup> La SEM tratta le richieste di rettifica, integrazione o cancellazione dei dati.
 
 ###### Art. 20 Sicurezza dei dati (art. 103f lett. e LStrI)
 
-<sup>1</sup> La sicurezza dei dati per i servizi autorizzati all’accesso è retta dall’articolo 43 del regolamento (UE) 2017/2226[^11]. Questi servizi adottano le misure necessarie a garantire la sicurezza dei dati.
+<sup>1</sup> La sicurezza dei dati per i servizi autorizzati all’accesso è retta dall’articolo 43 del regolamento (UE) 2017/2226[^12]. Questi servizi adottano le misure necessarie a garantire la sicurezza dei dati.
 
 <sup>2</sup>
 
 La sicurezza dei dati per le autorità federali è inoltre retta:
 
-- a. dall’ordinanza del 14 giugno 1993[^12] relativa alla legge federale sulla protezione dei dati;
-- b. dell’ordinanza del 27 maggio 2020[^13] sui ciber-rischi.
+- a.[^13] dall’ordinanza del 31 agosto 2022[^14] sulla protezione dei dati;
+- b. dell’ordinanza del 27 maggio 2020[^15] sui ciber-rischi.
 
 ###### Art. 21 Statistiche
 
@@ -238,7 +238,7 @@ La sicurezza dei dati per le autorità federali è inoltre retta:
 
 ###### Art. 22 Responsabilità del trattamento dei dati (art. 103f lett. g LStrI)
 
-La SEM è l’autorità nazionale secondo l’articolo 39 paragrafo 1 del regolamento (UE) 2017/2226[^14]. È incaricata di eseguire i compiti fissati in tale paragrafo.
+La SEM è l’autorità nazionale secondo l’articolo 39 paragrafo 1 del regolamento (UE) 2017/2226[^16]. È incaricata di eseguire i compiti fissati in tale paragrafo.
 
 ###### Art. 23 Vigilanza sul trattamento dei dati (art. 103f lett. f LStrI)
 
@@ -246,7 +246,7 @@ La SEM è l’autorità nazionale secondo l’articolo 39 paragrafo 1 del regola
 
 <sup>2</sup> Nell’esercizio delle proprie funzioni, l’IFPDT coopera con il Garante europeo della protezione dei dati; per quest’ultimo funge da referente nazionale.
 
-<sup>3</sup> L’IFPDT è l’autorità di controllo nazionale secondo l’articolo 55 paragrafo 2 (UE) 2017/2226[^15]. È incaricato di eseguire i compiti fissati in tale paragrafo.
+<sup>3</sup> L’IFPDT è l’autorità di controllo nazionale secondo l’articolo 55 paragrafo 2 (UE) 2017/2226[^17]. È incaricato di eseguire i compiti fissati in tale paragrafo.
 
 # Sezione 7: Entrata in vigore
 
@@ -262,12 +262,12 @@ Allegato 1
 
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-- a. Accordo del 26 ottobre 2004[^16] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-- b. Accordo del 26 ottobre 2004[^17] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. Convenzione del 22 settembre 2011[^18] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
-- d. Accordo del 17 dicembre 2004[^19] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- e. Accordo del 28 aprile 2005[^20] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- f. Protocollo del 28 febbraio 2008[^21] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. Accordo del 26 ottobre 2004[^18] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. Accordo del 26 ottobre 2004[^19] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Convenzione del 22 settembre 2011[^20] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
+- d. Accordo del 17 dicembre 2004[^21] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. Accordo del 28 aprile 2005[^22] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. Protocollo del 28 febbraio 2008[^23] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 Allegato 2
 
@@ -323,7 +323,7 @@ Servizi autorizzati all’accesso:
 | Data e ora d’ingresso | A | B | A | A | B | B | B | B | B | B |
 | Valico di frontiera utilizzato per l’ingresso | A | B | A | A | B | B | B | B | B | B |
 | Autorità che ha autorizzato l’ingresso | A | B | A | A | B | B | B | B | B | B |
-| Familiare di un cittadino di uno Stato terzo secondo l’art. 2 par. 3 lett. b del regolamento (UE) 2017/2226[^22] (sì/no) | A | A | A | A | A | A | A | A | A | A |
+| Familiare di un cittadino di uno Stato terzo secondo l’art. 2 par. 3 lett. b del regolamento (UE) 2017/2226[^24] (sì/no) | A | A | A | A | A | A | A | A | A | A |
 | Numero della vignetta di visto | A | A | A | A | A | A | A | A | A | A |
 | Codice dello Stato che ha rilasciato la vignetta di visto | A | A | A | A | A | A | A | A | A | A |
 | Validità del visto: data d’inizio della validità e data di scadenza | A | A | A | A | A | A | A | A | A | A |
@@ -372,16 +372,18 @@ Servizi autorizzati all’accesso:
 [^7]: RS 312.0
 [^8]: RS 361.3
 [^9]: RS 235.1
-[^10]: Cfr. nota a piè di pagina relativa all’art. 1 lett. a.
+[^10]: Nuovo testo giusta l’all. 2 n. II 5 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^11]: Cfr. nota a piè di pagina relativa all’art. 1 lett. a.
-[^12]: RS 235.11
-[^13]: RS 120.73
-[^14]: Cfr. nota a piè di pagina relativa all’art. 1 lett. a.
-[^15]: Cfr. nota a piè di pagina relativa all’art. 1 lett. a.
-[^16]: RS 0.362.31
-[^17]: RS 0.362.1
-[^18]: RS 0.362.11
-[^19]: RS 0.362.32
-[^20]: RS 0.362.33
-[^21]: RS 0.362.311
-[^22]: Cfr. nota a piè di pagina relativa all’art. 1 lett. a.
+[^12]: Cfr. nota a piè di pagina relativa all’art. 1 lett. a.
+[^13]: Nuovo testo giusta l’all. 2 n. II 5 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^14]: RS 235.11
+[^15]: RS 120.73
+[^16]: Cfr. nota a piè di pagina relativa all’art. 1 lett. a.
+[^17]: Cfr. nota a piè di pagina relativa all’art. 1 lett. a.
+[^18]: RS 0.362.31
+[^19]: RS 0.362.1
+[^20]: RS 0.362.11
+[^21]: RS 0.362.32
+[^22]: RS 0.362.33
+[^23]: RS 0.362.311
+[^24]: Cfr. nota a piè di pagina relativa all’art. 1 lett. a.
