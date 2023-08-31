@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Bundesgesetz vom 4. Oktober 1991 über die Eidgenössischen Technischen Hochschulen (ETH-Gesetz)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20230901-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über die Eidgenössischen Technischen Hochschulen
 
 (ETH-Gesetz)
 
-vom 4. Oktober 1991 (Stand am 1. Januar 2022)
+vom 4. Oktober 1991 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -92,7 +92,7 @@ Die ETH und die Forschungsanstalten können im Rahmen der strategischen Ziele de
 
 <sup>3</sup> An den ETH besteht Lehr-, Lern- und Forschungsfreiheit.
 
-<sup>4</sup> ...[^13]
+<sup>4</sup> …[^13]
 
 ###### Art. 6 Allgemeine Ziele
 
@@ -196,7 +196,7 @@ Angehörige der Hochschulen sind:
 
 <sup>1</sup> Die Schulleitung stellt Assistenten für eine zeitlich begrenzte Tätigkeit in Lehre und Forschung an. Die Assistenten haben Gelegenheit, sich durch Forschung oder den Besuch von Lehrveranstaltungen weiterzubilden.
 
-<sup>2</sup> und <sup>3</sup> ...[^27]
+<sup>2</sup> und <sup>3</sup> …[^27]
 
 ###### Art. 16[^28] Zulassung
 
@@ -297,7 +297,7 @@ In den wissenschaftlichen Veröffentlichungen müssen alle Personen aufgeführt 
 Die ETH verleihen:
 
 - a. Diplome;
-- [tab] a<sup>bis</sup>.[^45] Bachelor- und Mastertitel;
+- a<sup>bis</sup>.[^45] Bachelor- und Mastertitel;
 - b. Doktorate;
 - c. die *Venia legendi*.
 
@@ -418,7 +418,7 @@ Der ETH-Rat:
 - c. erlässt Vorschriften über das Controlling und führt das strategische Controlling durch;
 - d. genehmigt die Entwicklungspläne des ETH-Bereichs und überwacht ihre Verwirklichung;
 - e.[^56] nimmt die in seine Zuständigkeit fallenden Anstellungen und Wahlen vor;
-- f.[^57] ...
+- f.[^57] …
 - g.[^58] ist für die Sicherstellung der Koordination und der Planung nach dem Hochschulförderungs- und -koordinationsgesetz vom 30. September 2011[^59] verantwortlich;
 - h. gibt sich eine Geschäftsordnung;
 - i. erfüllt die weiteren Aufgaben, die ihm durch dieses Gesetz übertragen werden.[^60]
@@ -468,7 +468,7 @@ Der ETH-Rat verfügt über einen Stab.
 
 <sup>2</sup> Der ETH-Rat legt die Organisation der ETH in ihren Grundzügen fest.[^66]
 
-<sup>3</sup> ...[^67]
+<sup>3</sup> …[^67]
 
 ###### Art. 28[^68] Schulleitung
 
@@ -679,7 +679,7 @@ Der ETH-Rat, die ETH und die Forschungsanstalten betreiben im Rahmen der Vorgabe
 
 ###### Art. 36a[^99] Personalinformationssysteme
 
-<sup>1</sup> Der ETH-Rat, die ETH und die Forschungsanstalten betreiben je ein oder mehrere Personalinformationssysteme; darin können auch besonders schützenswerte Personendaten und Persönlichkeitsprofile bearbeitet werden. Für die Personalinformationssysteme gilt Artikel 27 BPG[^100], für privatrechtliche Arbeitsverhältnisse gilt er sinngemäss.
+<sup>1</sup> Der ETH-Rat, die ETH und die Forschungsanstalten betreiben je ein Personalinformationssystem, in dem auch besonders schützenswerte Personendaten bearbeitet werden können.[^100] Für die Personalinformationssysteme gilt Artikel 27 BPG[^101], für privatrechtliche Arbeitsverhältnisse gilt er sinngemäss.
 
 <sup>2</sup> Der ETH-Rat kann die Bearbeitung der Daten seines Personals einer ETH oder einer Forschungsanstalt übertragen.
 
@@ -689,7 +689,7 @@ Der ETH-Rat, die ETH und die Forschungsanstalten betreiben im Rahmen der Vorgabe
 
 ###### Art. 36b Studienadministrationssysteme
 
-<sup>1</sup> Jede ETH betreibt für die Verwaltung der Daten der Studienanwärter, Studierenden, Doktoranden und Hörer ein Informationssystem, in welchem auch besonders schützenswerte Personendaten und Persönlichkeitsprofile bearbeitet werden können.
+<sup>1</sup> Jede ETH betreibt für die Verwaltung der Daten der Studienanwärter, Studierenden, Doktoranden und Hörer ein Informationssystem, in dem auch besonders schützenswerte Personendaten bearbeitet werden können.[^102]
 
 <sup>2</sup>
 
@@ -705,7 +705,7 @@ Die Informationssysteme dienen:
 
 <sup>4</sup> Die Daten können ausschliesslich elektronisch verwaltet werden. In diesem Fall werden Dokumente in Papierform nach deren Eingabe in das Informationssystem zurückgegeben oder vernichtet.
 
-<sup>5</sup> Die in den Informationssystemen enthaltenen Daten können, soweit es zur Erfüllung der unter Absatz 2 genannten Aufgaben notwendig ist, durch ein Abrufverfahren bekannt gegeben werden. Die Bekanntgabe besonders schützenswerter Daten und von Persönlichkeitsprofilen durch ein Abrufverfahren ist nur an die für die Studienadministration zuständigen Stellen innerhalb jeder ETH gestattet.
+<sup>5</sup> Die in den Informationssystemen enthaltenen Daten können, soweit es zur Erfüllung der unter Absatz 2 genannten Aufgaben notwendig ist, durch ein Abrufverfahren bekannt gegeben werden. Die Bekanntgabe besonders schützenswerter Personendaten durch ein Abrufverfahren ist nur an die für die Studienadministration zuständigen Stellen innerhalb jeder ETH gestattet.[^103]
 
 <sup>6</sup>
 
@@ -718,13 +718,13 @@ Die ETH erlassen Ausführungsbestimmungen über:
 - e. die Zugriffsberechtigungen innerhalb der ETH;
 - f. die Bekanntgabe von nicht besonders schützenswerten Daten aus den Informationssystemen an Organisationen und Personen ausserhalb der ETH im Abrufverfahren.
 
-## 2. Abschnitt:[^101] Umgang mit Personendaten in Forschungsprojekten
+## 2. Abschnitt:[^104] Umgang mit Personendaten in Forschungsprojekten
 
-###### Art. 36c Bearbeitung der Daten
+###### Art. 36c[^105] Bearbeitung der Daten
 
-<sup>1</sup> Die ETH und die Forschungsanstalten können im Rahmen von Forschungsprojekten Personendaten, einschliesslich besonders schützenswerter Personendaten sowie Persönlichkeitsprofile, bearbeiten, soweit dies für das entsprechende Forschungsprojekt erforderlich ist.
+<sup>1</sup> Die ETH und die Forschungsanstalten können im Rahmen von Forschungsprojekten Personendaten, einschliesslich besonders schützenswerter Personendaten, bearbeiten, soweit dies für das entsprechende Projekt erforderlich ist.
 
-<sup>2</sup> Sie stellen sicher, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^102] über den Datenschutz eingehalten werden.
+<sup>2</sup> Sie stellen sicher, dass dabei die Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^106] eingehalten werden.
 
 ###### Art. 36d Anonymisierung, Aufbewahrung und Vernichtung der Daten
 
@@ -732,7 +732,7 @@ Die ETH erlassen Ausführungsbestimmungen über:
 
 <sup>2</sup> Ist eine Anonymisierung aufgrund von Sinn und Zweck des Forschungsprojekts nicht möglich, so dürfen personenbezogene Forschungsdaten während höchstens 20 Jahren sicher aufbewahrt werden.
 
-<sup>3</sup> Nach Ablauf der Aufbewahrungsfrist sind die Daten zu vernichten; die Bestimmungen des Archivierungsgesetzes vom 26. Juni 1998[^103] bleiben vorbehalten.
+<sup>3</sup> Nach Ablauf der Aufbewahrungsfrist sind die Daten zu vernichten; die Bestimmungen des Archivierungsgesetzes vom 26. Juni 1998[^107] bleiben vorbehalten.
 
 ###### Art. 36e Informationspflicht
 
@@ -740,15 +740,15 @@ Die ETH erlassen Ausführungsbestimmungen über:
 
 <sup>2</sup> Die Informationspflicht gilt auch dann, wenn die Personendaten bei Dritten beschafft werden. In diesem Fall sorgen die ETH und die Forschungsanstalten dafür, dass die Dritten die Informationspflicht wahrnehmen. Kann dies nicht gewährleistet werden, so informieren die ETH und die Forschungsanstalten die betroffenen Personen umgehend selber.
 
-## 3. Abschnitt:[^104] Umgang mit Personendaten in der Lehre
+## 3. Abschnitt:[^108] Umgang mit Personendaten in der Lehre
 
 ###### Art. 36f
 
 <sup>1</sup> Für die Entwicklung, den Einsatz und die Auswertung von Lehrmethoden, die Informationstechnologien verwenden, können die ETH und die Forschungsanstalten Personendaten bearbeiten, einschliesslich besonders schützenswerter Personendaten.
 
-<sup>2</sup> Sie stellen sicher, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^105] über den Datenschutz eingehalten werden.
+<sup>2</sup> Sie stellen sicher, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^109] über den Datenschutz eingehalten werden.
 
-# 6b. Kapitel:[^106] Sicherheit
+# 6b. Kapitel:[^110] Sicherheit
 
 ## 1. Abschnitt: Sicherheitsdienste
 
@@ -770,7 +770,7 @@ Die ETH erlassen Ausführungsbestimmungen über:
 
 <sup>4</sup> Die Sicherheitsdienste leiten den zuständigen Polizeibehörden von Bund und Kantonen alle Angaben weiter, die im Zusammenhang mit strafbaren Handlungen stehen.
 
-<sup>5</sup> Vorbehalten bleiben Bestimmungen betreffend die Betriebswachen gemäss Kernenergiegesetzgebung für die ETH und die Forschungsanstalten, die über eine Bewilligung nach dem Kernenergiegesetz vom 21. März 2003[^107] verfügen.
+<sup>5</sup> Vorbehalten bleiben Bestimmungen betreffend die Betriebswachen gemäss Kernenergiegesetzgebung für die ETH und die Forschungsanstalten, die über eine Bewilligung nach dem Kernenergiegesetz vom 21. März 2003[^111] verfügen.
 
 ## 2. Abschnitt: Videoüberwachung
 
@@ -784,25 +784,25 @@ Die ETH erlassen Ausführungsbestimmungen über:
 
 <sup>4</sup> Die ETH und die Forschungsanstalten bewahren gesicherte Aufzeichnungen diebstahlsicher und vor Missbrauch geschützt auf. Sie vernichten sie spätestens nach 100 Tagen, ausser sie dienen als Beweismittel in einem hängigen gerichtlichen Verfahren oder Disziplinarverfahren. Die Aufzeichnungen können in anonymisierter Form für Zwecke der Schulung oder Unfallverhütung weiterverwendet werden.
 
-<sup>5</sup> Vorbehalten bleiben Bestimmungen betreffend die Sicherheitsvorkehren gemäss Kernenergiegesetzgebung für die ETH und die Forschungsanstalten, die über eine Bewilligung nach dem Kernenergiegesetz vom 21. März 2003[^108] verfügen.
+<sup>5</sup> Vorbehalten bleiben Bestimmungen betreffend die Sicherheitsvorkehren gemäss Kernenergiegesetzgebung für die ETH und die Forschungsanstalten, die über eine Bewilligung nach dem Kernenergiegesetz vom 21. März 2003[^112] verfügen.
 
-# 7. Kapitel: Rechtsschutz, Disziplinarrecht und Strafbestimmungen[^109]
+# 7. Kapitel: Rechtsschutz, Disziplinarrecht und Strafbestimmungen[^113]
 
-###### Art. 37[^110] Rechtsschutz
+###### Art. 37[^114] Rechtsschutz
 
 <sup>1</sup> Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege, soweit dieses Gesetz nichts anderes bestimmt.
 
 <sup>2</sup> Der ETH-Rat, die ETH und die Forschungsanstalten sind berechtigt, gegen Beschwerdeentscheide Beschwerde zu führen, wenn sie in der gleichen Sache als erste Instanz verfügt haben. Die Hochschulversammlungen sind zur Beschwerde gegen Verfügungen über Gegenstände der Mitwirkung berechtigt.
 
-<sup>2bis</sup> Den ETH und den Forschungsanstalten steht kein Beschwerderecht zu gegen Entscheide des ETH-Rates nach den Artikeln 25 Absatz 1 Buchstabe e und 33*a* Absatz 3.[^111]
+<sup>2bis</sup> Den ETH und den Forschungsanstalten steht kein Beschwerderecht zu gegen Entscheide des ETH-Rates nach den Artikeln 25 Absatz 1 Buchstabe e und 33*a* Absatz 3.[^115]
 
-<sup>3</sup> Gegen Verfügungen der ETH und der Forschungsanstalten kann bei der ETH-Beschwerdekommission Beschwerde geführt werden. Ausgenommen sind Verfügungen, die sich auf das Verantwortlichkeitsgesetz vom 14. März 1958[^112] stützen.[^113]
+<sup>3</sup> Gegen Verfügungen der ETH und der Forschungsanstalten kann bei der ETH-Beschwerdekommission Beschwerde geführt werden. Ausgenommen sind Verfügungen, die sich auf das Verantwortlichkeitsgesetz vom 14. März 1958[^116] stützen.[^117]
 
 <sup>4</sup> Mit der Beschwerde gegen Verfügungen über das Ergebnis von Prüfungen und Promotionen kann die Unangemessenheit nicht gerügt werden.
 
-###### Art. 37a[^114] ETH-Beschwerdekommission
+###### Art. 37a[^118] ETH-Beschwerdekommission
 
-<sup>1</sup> Der Bundesrat wählt die sieben Mitglieder der ETH-Beschwerdekommission.[^115] Mindestens vier Mitglieder müssen dem ETH-Bereich angehören.
+<sup>1</sup> Der Bundesrat wählt die sieben Mitglieder der ETH-Beschwerdekommission.[^119] Mindestens vier Mitglieder müssen dem ETH-Bereich angehören.
 
 <sup>2</sup> Die Amtsdauer beträgt jeweils vier Jahre, wobei Wiederwahl möglich ist.
 
@@ -810,9 +810,9 @@ Die ETH erlassen Ausführungsbestimmungen über:
 
 <sup>4</sup> Die Kommission ist dem ETH-Rat administrativ zugewiesen. Sie verfügt über ein eigenes Sekretariat.
 
-<sup>5</sup> Der Bundesrat erlässt die Geschäftsordnung.[^116] Er regelt darin namentlich die Zuständigkeit des Präsidenten in dringlichen Fällen und in Fällen von untergeordneter Bedeutung sowie die Bildung von Kammern mit selbstständiger Entscheidungsbefugnis.
+<sup>5</sup> Der Bundesrat erlässt die Geschäftsordnung.[^120] Er regelt darin namentlich die Zuständigkeit des Präsidenten in dringlichen Fällen und in Fällen von untergeordneter Bedeutung sowie die Bildung von Kammern mit selbstständiger Entscheidungsbefugnis.
 
-###### Art. 37b[^117] Disziplinarrecht
+###### Art. 37b[^121] Disziplinarrecht
 
 <sup>1</sup> Die ETH und die Forschungsanstalten können gegenüber Studierenden, Hörern und Doktoranden Disziplinarmassnahmen aussprechen.
 
@@ -834,7 +834,7 @@ Für schwerwiegende oder wiederholte Disziplinarverstösse können folgende Disz
 
 <sup>1</sup>
 
-Mit Busse wird bestraft, wer:[^118]
+Mit Busse wird bestraft, wer:[^122]
 
 - a. sich als Dozent einer ETH ausgibt, ohne dass er dazu ernannt worden ist;
 - b. einen ETH-Titel führt, ohne dass er ihm verliehen worden ist;
@@ -842,11 +842,11 @@ Mit Busse wird bestraft, wer:[^118]
 
 <sup>2</sup> Die Strafverfolgung ist Sache der Kantone.
 
-# 8. Kapitel:[^119] Schlussbestimmungen
+# 8. Kapitel:[^123] Schlussbestimmungen
 
-## 1. Abschnitt: Oberaufsicht, Ausführungsbestimmungen[^120]
+## 1. Abschnitt: Oberaufsicht, Ausführungsbestimmungen[^124]
 
-###### Art. 39 ...[^121]
+###### Art. 39 …[^125]
 
 <sup>1</sup> Der Bundesrat übt die Oberaufsicht über die ETH und die Forschungsanstalten aus.
 
@@ -856,23 +856,23 @@ Mit Busse wird bestraft, wer:[^118]
 
 <sup>4</sup> Er hört vor Erlass der Ausführungsvorschriften und vor dem Abschluss völkerrechtlicher Verträge den ETH-Rat an. Vor dem Erlass dienstrechtlicher Vorschriften sind die Personalverbände anzuhören.
 
-## 2. Abschnitt: Änderung bisherigen Rechts[^122]
+## 2. Abschnitt: Änderung bisherigen Rechts[^126]
 
-###### Art. 40 Aufhebung und Änderung bisherigen Rechts[^123]
+###### Art. 40 Aufhebung und Änderung bisherigen Rechts[^127]
 
 <sup>1</sup>
 
 Es werden aufgehoben:
 
-- 1. Das Bundesgesetz vom 7. Februar 1854[^124] betreffend die Errichtung einer eidgenössischen polytechnischen Schule.
-- 2. Das Bundesgesetz vom 11. Dezember 1964[^125] über die Zuständigkeit zur Festsetzung der Leistungen des Bundes an ehemalige Professoren der Eidgenössischen Technischen Hochschulen und an ihre Hinterbliebenen.
-- 3. Die Bundesbeschlüsse vom 24. Juni 1970[^126], vom 20. Juni 1975[^127], vom 21. März 1980[^128] und vom 26. Juni 1985[^129] über die Eidgenössischen Technischen Hochschulen (Übergangsregelung).
+- 1. Das Bundesgesetz vom 7. Februar 1854[^128] betreffend die Errichtung einer eidgenössischen polytechnischen Schule.
+- 2. Das Bundesgesetz vom 11. Dezember 1964[^129] über die Zuständigkeit zur Festsetzung der Leistungen des Bundes an ehemalige Professoren der Eidgenössischen Technischen Hochschulen und an ihre Hinterbliebenen.
+- 3. Die Bundesbeschlüsse vom 24. Juni 1970[^130], vom 20. Juni 1975[^131], vom 21. März 1980[^132] und vom 26. Juni 1985[^133] über die Eidgenössischen Technischen Hochschulen (Übergangsregelung).
 
 <sup>2</sup> Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^130]
+…[^134]
 
-## 3. Abschnitt:[^131] Übergangsbestimmungen zur Änderung vom 21. März 2003
+## 3. Abschnitt:[^135] Übergangsbestimmungen zur Änderung vom 21. März 2003
 
 ###### Art.40a Überführung in das neue Arbeitsverhältnis
 
@@ -900,13 +900,13 @@ Der Bundesrat bezeichnet auf dem Verordnungsweg den Zeitpunkt, an dem die Mobili
 
 <sup>3</sup> Mit dem Inkrafttreten der Geschäftsordnung gehen die beim ETH-Rat hängigen Beschwerden in die Zuständigkeit der ETH-Beschwerdekommission über.
 
-## 3a. Abschnitt:[^132] Übergangsbestimmungen zur Änderung vom 5. Oktober 2007
+## 3a. Abschnitt:[^136] Übergangsbestimmungen zur Änderung vom 5. Oktober 2007
 
 ###### Art. 40e
 
-Artikel 17*a* gilt für alle externen Lehraufträge, die ab Inkrafttreten der Änderung dieses Gesetzes vom 5. Oktober 2007[^133] erteilt werden. Alle im Zeitpunkt des Inkrafttretens bestehenden externen Lehrauftragsverhältnisse müssen spätestens für das darauf folgende Semester angepasst werden.
+Artikel 17*a* gilt für alle externen Lehraufträge, die ab Inkrafttreten der Änderung dieses Gesetzes vom 5. Oktober 2007[^137] erteilt werden. Alle im Zeitpunkt des Inkrafttretens bestehenden externen Lehrauftragsverhältnisse müssen spätestens für das darauf folgende Semester angepasst werden.
 
-## 3b. Abschnitt:[^134] Übergangsbestimmungen für das Jahr 2012
+## 3b. Abschnitt:[^138] Übergangsbestimmungen für das Jahr 2012
 
 ###### Art. 40f Zahlungsrahmen nach Artikel 34b
 
@@ -926,21 +926,21 @@ Artikel 17*a* gilt für alle externen Lehraufträge, die ab Inkrafttreten der Ä
 
 Der Bundesrat wählt in Abweichung von Artikel 24 Absatz 1 die Mitglieder des ETH-Rates auf den 1. Januar 2012 für eine fünfjährige Periode.
 
-## 3c. Abschnitt:[^135] Übergangsbestimmung zur Änderung vom 14. Dezember 2012
+## 3c. Abschnitt:[^139] Übergangsbestimmung zur Änderung vom 14. Dezember 2012
 
 ###### Art. 40i
 
 Laufende Amtsperioden der übrigen Mitglieder der Schulleitungen (Art. 28 Abs. 4) enden mit der Ausstellung des neuen Arbeitsvertrages, spätestens aber ein Jahr nach Inkrafttreten des geänderten Artikels 28.
 
-## 4. Abschnitt: Referendum und Inkrafttreten[^136]
+## 4. Abschnitt: Referendum und Inkrafttreten[^140]
 
-###### Art. 41 ...[^137]
+###### Art. 41 …[^141]
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 1993[^138]
+Datum des Inkrafttretens: 1. Februar 1993[^142]
 
 [^1]: SR 101
 [^2]: BBl 1988 I 741
@@ -1041,42 +1041,46 @@ Datum des Inkrafttretens: 1. Februar 1993[^138]
 [^97]: Eingefügt durch Anhang Ziff. 2 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
 [^98]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Mai 2017 (AS 2017 151; BBl 2016 3089).
 [^99]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
-[^100]: SR 172.220.1
-[^101]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Mai 2017 (AS 2017 151; BBl 2016 3089).
-[^102]: SR 235.1
-[^103]: SR 152.1
-[^104]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
-[^105]: SR 235.1
-[^106]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
-[^107]: SR 732.1
-[^108]: SR 732.1
-[^109]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4265; BBl 2002 3465). Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
-[^110]: Fassung gemäss Anhang Ziff. 36 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^111]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
-[^112]: SR 170.32
-[^113]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009, in Kraft seit 1. März 2010 (AS 2010 651; BBl 2009 469).
-[^114]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
-[^115]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
-[^116]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
-[^117]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
-[^118]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^119]: Ursprünglich 6. Kap.
-[^120]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
-[^121]: Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
-[^122]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
-[^123]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
-[^124]: [BS 4 103; AS 1959 535; 1970 1089 Art. 17; 1979 114 Art. 70]
-[^125]: [AS 1965 417]
-[^126]: [AS 1970 1089; 1975 1759; 1980 886; 1991 2276]
-[^127]: [AS 1975 1759]
-[^128]: [AS 1980 886]
-[^129]: [AS 1985 1452]
-[^130]: Die Änderungen können unter AS 2003 4265 konsultiert werden.
-[^131]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
-[^132]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Aug. 2008 (AS 2008 431; BBl 2007 1223).
-[^133]: AS 2008 431
-[^134]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 15. Nov. 2011 (AS 2011 4789; BBl 2011 757).
-[^135]: Eingefügt durch Anhang Ziff. 2 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^136]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
-[^137]: Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
-[^138]: BRB vom 13. Jan. 1993
+[^100]: Fassung gemäss Anhang 1 Ziff. II 32 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^101]: SR 172.220.1
+[^102]: Fassung gemäss Anhang 1 Ziff. II 32 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^103]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 32 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^104]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2016, in Kraft seit 1. Mai 2017 (AS 2017 151; BBl 2016 3089).
+[^105]: Fassung gemäss Anhang 1 Ziff. II 32 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^106]: SR 235.1
+[^107]: SR 152.1
+[^108]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
+[^109]: SR 235.1
+[^110]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
+[^111]: SR 732.1
+[^112]: SR 732.1
+[^113]: Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4265; BBl 2002 3465). Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
+[^114]: Fassung gemäss Anhang Ziff. 36 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^115]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
+[^116]: SR 170.32
+[^117]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009, in Kraft seit 1. März 2010 (AS 2010 651; BBl 2009 469).
+[^118]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^119]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
+[^120]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
+[^121]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. Nov. 2021 (AS 2021 603; BBl 2020 715).
+[^122]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^123]: Ursprünglich 6. Kap.
+[^124]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^125]: Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^126]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^127]: Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^128]: [BS 4 103; AS 1959 535; 1970 1089 Art. 17; 1979 114 Art. 70]
+[^129]: [AS 1965 417]
+[^130]: [AS 1970 1089; 1975 1759; 1980 886; 1991 2276]
+[^131]: [AS 1975 1759]
+[^132]: [AS 1980 886]
+[^133]: [AS 1985 1452]
+[^134]: Die Änderungen können unter AS 2003 4265 konsultiert werden.
+[^135]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^136]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Aug. 2008 (AS 2008 431; BBl 2007 1223).
+[^137]: AS 2008 431
+[^138]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 15. Nov. 2011 (AS 2011 4789; BBl 2011 757).
+[^139]: Eingefügt durch Anhang Ziff. 2 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^140]: Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^141]: Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+[^142]: BRB vom 13. Jan. 1993
