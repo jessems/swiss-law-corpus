@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/815"
 title: "Ordonnance du 7 novembre 2012 sur la protection extraprocédurale des témoins (OTém)"
 short: "OTém"
 lang: "fr"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/815/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2012-815-20220601-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/815/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-815-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection extraprocédurale des témoins
 
 (OTém)
 
-du 7 novembre 2012 (Etat le 1<sup>er</sup> juin 2022)
+du 7 novembre 2012 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -191,7 +191,7 @@ Lors de toute communication de données, le Service de protection des témoins i
 
 <sup>1</sup> Tout traitement de données dans ZEUSS est journalisé.
 
-<sup>2</sup> Les procès-verbaux sont conservés pendant un an.
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^11]
 
 <sup>3</sup> Ils ne peuvent être consultés que par les organes responsables du respect des prescriptions en matière de protection des données.
 
@@ -209,9 +209,9 @@ Lors de toute communication de données, le Service de protection des témoins i
 
 La sécurité des données est garantie par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^11];
-- b.[^12] l’ordonnance du 27 mai 2020 sur les cyberrisques[^13];
-- c.[^14] …
+- a.[^12] l’ordonnance du 31 août 2022 sur la protection des données[^13];
+- b.[^14] l’ordonnance du 27 mai 2020 sur les cyberrisques[^15];
+- c.[^16] …
 
 <sup>2</sup> Le Service de protection des témoins prend les autres mesures nécessaires du point de vue organisationnel et technique pour empêcher les tiers non autorisés d’accéder aux données.
 
@@ -233,9 +233,9 @@ La sécurité des données est garantie par:
 
 <sup>3</sup> Il informe, après entente avec elle, l’autorité qui a transmis la demande des frais attendus liés aux cas de protection des témoins.
 
-###### Art. 18[^15]
+###### Art. 18[^17]
 
-###### Art. 19[^16] Frais d’exploitation du Service de protection des témoins
+###### Art. 19[^18] Frais d’exploitation du Service de protection des témoins
 
 <sup>1</sup> Le Département fédéral de justice et police fixe avec les cantons la répartition des frais d’exploitation du Service de protection des témoins.
 
@@ -252,7 +252,7 @@ Les frais d’exploitation du Service de protection des témoins comprennent:
 - e. les autres frais d’exploitation;
 - f. l’amortissement de nouvelles acquisitions et d’acquisitions de remplacement.
 
-###### Art. 20[^17] Prestations de conseil et de soutien de grande ampleur
+###### Art. 20[^19] Prestations de conseil et de soutien de grande ampleur
 
 <sup>1</sup> On entend par prestations de conseil et de soutien de grande ampleur au sens de l’art. 35, al. 1, Ltém les prestations fournies conformément à l’art. 23, al. 1, let. e, Ltém, dont l’ampleur, la durée, la nature ou la complexité dépassent largement le niveau habituel des prestations fournies aux autorités cantonales dans le cadre de l’entraide administrative générale de police.
 
@@ -263,17 +263,17 @@ Il peut notamment s’agir des prestations suivantes:
 - a. l’engagement de collaborateurs du Service de protection des témoins chargés du conseil et du soutien à l’autorité requérante;
 - b. les prestations de tiers, comme la location de véhicules ou l’hébergement.
 
-###### Art. 21[^18] Indemnisation des prestations de conseil et de soutien de grande ampleur
+###### Art. 21[^20] Indemnisation des prestations de conseil et de soutien de grande ampleur
 
 <sup>1</sup> Les dépenses que le Service de protection des témoins engage en vertu de l’art. 20, al. 2, let. a, sont indemnisées à un taux de 150 francs par personne et par heure, mais pour un montant maximum de 1000 francs par personne et par jour.
 
 <sup>2</sup> S’agissant des prestations de tiers, c’est le montant facturé par ces derniers qui est indemnisé.
 
-###### Art. 22[^19] Prestations de conseil et de soutien de grande ampleur fournies préalablement à des programmes de protection des témoins
+###### Art. 22[^21] Prestations de conseil et de soutien de grande ampleur fournies préalablement à des programmes de protection des témoins
 
 Si une personne à protéger fait l’objet d’un programme de protection des témoins, les prestations de conseil et de soutien de grande ampleur fournies au préalable par le Service de protection des témoins ne sont pas facturées. Sont réservées les prestations de tiers visées à l’art. 20, al. 2, let. b.
 
-###### Art. 23[^20] Imputation des prestations indemnisées
+###### Art. 23[^22] Imputation des prestations indemnisées
 
 Les prestations de conseil et de soutien indemnisées par les cantons sont déduites des frais d’exploitation dus par les cantons concernés.
 
@@ -284,7 +284,7 @@ Les prestations de conseil et de soutien indemnisées par les cantons sont dédu
 L’Office fédéral de la police adresse directement la facture:
 
 - a. des frais engendrés par le programme de protection des témoins (art. 34, al. 1, LTém): à l’autorité qui a transmis la demande;
-- b.[^21] des frais d’exploitation dus (art. 34, al. 3, Ltém): aux autorités cantonales compétentes;
+- b.[^23] des frais d’exploitation dus (art. 34, al. 3, Ltém): aux autorités cantonales compétentes;
 - c. des prestations de conseil et de soutien de grande ampleur (art. 35, al. 1, LTém): à l’autorité requérante.
 
 <sup>2</sup>
@@ -292,7 +292,7 @@ L’Office fédéral de la police adresse directement la facture:
 Le Service de protection des témoins joint en annexe aux factures:
 
 - a. une liste des frais liés au cas;
-- b.[^22] un décompte des frais d’exploitation dus;
+- b.[^24] un décompte des frais d’exploitation dus;
 - c. une liste des prestations prévues à l’art. 20, al. 2, en indiquant la durée de l’intervention et le nombre de personnes auxquelles il a été fait recours.
 
 <sup>3</sup> La facturation aux autorités concernées a lieu pendant l’année civile au cours de laquelle les frais ont été occasionnés ou les prestations fournies.
@@ -313,7 +313,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^23]
+…[^25]
 
 [^1]: RS 312.2
 [^2]: Nouvelle teneur selon le ch. I 7 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
@@ -325,16 +325,18 @@ Annexe
 [^8]: Introduit par le ch. I 7 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
 [^9]: RS 312.0
 [^10]: RS 510.411
-[^11]: RS 235.11
-[^12]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^13]: RS 120.73
-[^14]: Abrogée par l’annexe ch. 14 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
-[^15]: Abrogé par le ch. I 7 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, avec effet au 1erer juin 2022 (RO 2022 301).
-[^16]: Nouvelle teneur selon le ch. I 7 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
-[^17]: Nouvelle teneur selon le ch. I 7 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^11]: Nouvelle teneur selon l’annexe 2 ch. II 36 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^12]: Nouvelle teneur selon l’annexe 2 ch. II 36 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^13]: RS 235.11
+[^14]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^15]: RS 120.73
+[^16]: Abrogée par l’annexe ch. 14 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^17]: Abrogé par le ch. I 7 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, avec effet au 1erer juin 2022 (RO 2022 301).
 [^18]: Nouvelle teneur selon le ch. I 7 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
 [^19]: Nouvelle teneur selon le ch. I 7 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
 [^20]: Nouvelle teneur selon le ch. I 7 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
 [^21]: Nouvelle teneur selon le ch. I 7 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
 [^22]: Nouvelle teneur selon le ch. I 7 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
-[^23]: Les mod. peuvent être consultées au RO 2012 6731.
+[^23]: Nouvelle teneur selon le ch. I 7 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^24]: Nouvelle teneur selon le ch. I 7 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^25]: Les mod. peuvent être consultées au RO 2012 6731.
