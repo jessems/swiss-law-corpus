@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Verordnung vom 29. November 2013 zum Bundesgesetz über die Förderung der Forschung und der Innovation (Forschungs- und Innovationsförderungsverordnung, V-FIFG)"
 short: "V-FIFG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2013-814-20230101-de-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2013-814-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Bundesgesetz über die Förderung der Forschung <br>und der In
 
 (Forschungs- und Innovationsförderungsverordnung, V-FIFG)
 
-vom 29. November 2013 (Stand am 1. Januar 2023)
+vom 29. November 2013 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -519,7 +519,7 @@ Die arbeitgebende Institution hat Zugriff ausschliesslich auf Daten über Forsch
 - b. die Beitragsverwaltung;
 - c. die Evaluation der Verwendung von Drittmitteln.
 
-<sup>3</sup> Über das Abrufverfahren sind keine besonders schützenswerten Personendaten oder Persönlichkeitsprofile im Sinne von Artikel 3 Buchstabe c beziehungsweise d des Bundesgesetzes vom 19. Juni 1992[^38] über den Datenschutz zugänglich.
+<sup>3</sup> Über das Abrufverfahren sind keine besonders schützenswerten Personendaten im Sinne von Artikel 5 Buchstabe c des Datenschutzgesetzes vom 25. September 2020[^38] zugänglich.[^39]
 
 # 6. Kapitel: Internationale Zusammenarbeit
 
@@ -529,9 +529,9 @@ Die arbeitgebende Institution hat Zugriff ausschliesslich auf Daten über Forsch
 
 ###### Art. 42 Verträge und Absichtserklärungen
 
-<sup>1</sup> Das WBF ist befugt, im Rahmen der internationalen Zusammenarbeit im Bereich von Forschung und Innovation völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^39] abzuschliessen. Vorbehalten bleiben spezialrechtliche Bestimmungen.
+<sup>1</sup> Das WBF ist befugt, im Rahmen der internationalen Zusammenarbeit im Bereich von Forschung und Innovation völkerrechtliche Verträge von beschränkter Tragweite im Sinne von Artikel 7*a* Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^40] abzuschliessen. Vorbehalten bleiben spezialrechtliche Bestimmungen.
 
-<sup>2</sup> Das WBF ist im Rahmen seiner Kompetenz nach Absatz 1 befugt, Absichtserklärungen zur Förderung der internationalen Zusammenarbeit im Bereich von Forschung und Innovation abzuschliessen.[^40]
+<sup>2</sup> Das WBF ist im Rahmen seiner Kompetenz nach Absatz 1 befugt, Absichtserklärungen zur Förderung der internationalen Zusammenarbeit im Bereich von Forschung und Innovation abzuschliessen.[^41]
 
 <sup>3</sup> Es kann die Kompetenzen nach den Absätzen 1 und 2 dem SBFI übertragen.
 
@@ -541,7 +541,7 @@ Die arbeitgebende Institution hat Zugriff ausschliesslich auf Daten über Forsch
 
 <sup>2</sup> Es lädt weitere Bundesstellen und die Forschungsorgane, die aufgrund ihres Tätigkeitsgebiets am Einsitz in Delegationen mitinteressiert sein könnten, ein, Vorschläge für Delegationsmitglieder sowie Expertinnen und Experten zu unterbreiten.
 
-###### Art. 44[^41]
+###### Art. 44[^42]
 
 ## 2. Abschnitt: Beiträge zur Förderung schweizerischer Mitarbeit an Vorhaben internationaler Organisationen und Programme; Information und Beratung
 
@@ -557,7 +557,7 @@ Die Beiträge ermöglichen es interessierten schweizerischen Stellen, im Rahmen 
 - b. sich in Vorhaben zu integrieren, die für die zukünftige schweizerische Forschungs- und Innovationspolitik, für den Wissenschaftsstandort Schweiz <br> oder für die Präsenz der Schweizer Wissenschaft im Ausland von grosser Bedeutung sind;
 - c. die Infrastruktur internationaler wissenschaftlicher Organisationen zu nutzen.
 
-<sup>2</sup> Vorbehalten bleiben völkerrechtliche Verträge sowie spezialrechtliche Bestimmungen, namentlich für die Teilnahme an den Forschungsrahmenprogrammen der Europäischen Union und die nationalen Aktivitäten im Bereich der Raumfahrt.[^42]
+<sup>2</sup> Vorbehalten bleiben völkerrechtliche Verträge sowie spezialrechtliche Bestimmungen, namentlich für die Teilnahme an den Forschungsrahmenprogrammen der Europäischen Union und die nationalen Aktivitäten im Bereich der Raumfahrt.[^43]
 
 ###### Art. 46 Beitragsvoraussetzungen und -bemessungen
 
@@ -567,7 +567,7 @@ Beiträge können den Institutionen und Organisationen gewährt werden, wenn:
 
 - a. das Vorhaben von gesamtschweizerischem Interesse ist;
 - b. die Beteiligung der Schweiz ohne Finanzhilfen des Bundes nicht möglich ist;
-- c. das Vorhaben von einer Institution oder Organisation getragen wird, die Gewähr bietet, dass die Beiträge effizient eingesetzt und der administrative Aufwand gering gehalten wird.[^43]
+- c. das Vorhaben von einer Institution oder Organisation getragen wird, die Gewähr bietet, dass die Beiträge effizient eingesetzt und der administrative Aufwand gering gehalten wird.[^44]
 
 <sup>2</sup> Beiträge werden jeweils für höchstens fünf Jahre gewährt. Eine oder mehrere Verlängerungen der Unterstützung um jeweils höchstens fünf Jahre sind möglich. Vor jeder Verlängerung wird die Berechtigung überprüft.
 
@@ -586,7 +586,7 @@ Die Gesuche um Beiträge sind beim SBFI einzureichen. Sie müssen folgende Angab
 
 Das SBFI konsultiert andere Ämter oder Forschungsorgane, die durch das Vorhaben betroffen sein oder ein Interesse haben können.
 
-###### Art. 49[^44] Entscheid
+###### Art. 49[^45] Entscheid
 
 <sup>1</sup> Über Beiträge bis 3 Million Franken entscheidet das SBFI.
 
@@ -596,7 +596,7 @@ Das SBFI konsultiert andere Ämter oder Forschungsorgane, die durch das Vorhaben
 
 <sup>4</sup> Die Beiträge können durch Verfügungen oder im Rahmen von Verträgen gewährt werden.
 
-###### Art. 50[^45] Information und Beratung
+###### Art. 50[^46] Information und Beratung
 
 <sup>1</sup> Das SBFI kann Forschungsorgane, Organisationen und Unternehmen mit Sitz in der Schweiz über die vom Bund unterstützten Aktivitäten bezüglich internationaler Programme und Projekte informieren und sie bei der Erarbeitung und Einreichung von Gesuchen beraten.
 
@@ -612,7 +612,7 @@ Das SBFI konsultiert andere Ämter oder Forschungsorgane, die durch das Vorhaben
 
 ###### Art. 51 Grundsätze
 
-<sup>1</sup> Es können Beiträge an Hochschulforschungsstätten ausgerichtet werden für die Zusammenarbeit und den Austausch mit den im Rahmen der internationalen Forschungs- und Innovationspolitik der Schweiz bestimmten Ländern und Regionen.[^46]
+<sup>1</sup> Es können Beiträge an Hochschulforschungsstätten ausgerichtet werden für die Zusammenarbeit und den Austausch mit den im Rahmen der internationalen Forschungs- und Innovationspolitik der Schweiz bestimmten Ländern und Regionen.[^47]
 
 <sup>2</sup> Die Zusammenarbeit zwischen schweizerischen und ausländischen Hochschulforschungsstätten wird umgesetzt über gemeinsame Forschungsprogramme, die gemeinsame Nutzung von Laboratorien, die Verleihung von gemeinsamen Hochschulabschlüssen, die Finanzierung von Stipendien für den Austausch von Studierenden und Forschenden sowie durch punktuelle Projekte und Pilot-Aktivitäten.
 
@@ -620,7 +620,7 @@ Das SBFI konsultiert andere Ämter oder Forschungsorgane, die durch das Vorhaben
 
 <sup>4</sup> Rechtfertigen es das wissenschaftspolitische Interesse für die Schweiz und die wissenschaftliche Exzellenz eines Projekts, so kann vom Grundsatz der Reziprozität abgesehen werden, sofern die Träger der Projekte oder die Forschungsförderungsinstitutionen angemessene Mittel zur Verfügung stellen.
 
-###### Art. 52[^47] Verfahren für gemeinsame Projektausschreibungen
+###### Art. 52[^48] Verfahren für gemeinsame Projektausschreibungen
 
 <sup>1</sup> Das SBFI setzt für die im Rahmen der internationalen Forschungs- und Innovationspolitik der Schweiz bestimmten Länder oder Regionen einen nationalen Steuerungsausschuss ein. Dieser bestimmt die Ausrichtung des Zusammenarbeitsprogramms aus nationaler Sicht.
 
@@ -634,7 +634,7 @@ Das SBFI konsultiert andere Ämter oder Forschungsorgane, die durch das Vorhaben
 
 ###### Art. 53 Festsetzung der Beiträge, Leistungsaufträge
 
-<sup>1</sup> Das WBF legt im Rahmen der bewilligten Kredite für jedes Zusammenarbeitsprogramm den Höchstbetrag für die Durchführung des Programms fest, der für die jeweilige Beitragsperiode zugesprochen werden kann.[^48]
+<sup>1</sup> Das WBF legt im Rahmen der bewilligten Kredite für jedes Zusammenarbeitsprogramm den Höchstbetrag für die Durchführung des Programms fest, der für die jeweilige Beitragsperiode zugesprochen werden kann.[^49]
 
 <sup>2</sup> Das SBFI schliesst mit jedem Leading House einen Leistungsvertrag ab, der die Ziele der bilateralen Zusammenarbeit, die vom Leading House zu erbringenden Leistungen und die Vorgaben zur Berichterstattung (Reporting und Controlling) festlegt. Das SBFI kann dem Leading House im Leistungsvertrag eine Entscheidungskompetenz für die Auswahl einzelner Projekte und Pilot-Aktivitäten übertragen.
 
@@ -656,11 +656,11 @@ Das SBFI erarbeitet periodisch oder nach Bedarf zuhanden des Bundesrates einen B
 - b. die Entwicklungen im europäischen und im aussereuropäischen Forschungs- und Innovationsraum;
 - c. die Massnahmen nach Artikel 29 FIFG, die im Rahmen der internationalen Zusammenarbeit im Bereich von Forschung und Innovation getroffen wurden.
 
-<sup>2</sup> Es koordiniert sich dabei mit den für die Aussenpolitik zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten sowie mit weiteren interessierten Bundesstellen und konsultiert den SNF und die Innosuisse namentlich hinsichtlich der an sie delegierten Aufgaben nach Artikel 30 FIFG und Artikel 3 Absatz 3 SAFIG.[^49]
+<sup>2</sup> Es koordiniert sich dabei mit den für die Aussenpolitik zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten sowie mit weiteren interessierten Bundesstellen und konsultiert den SNF und die Innosuisse namentlich hinsichtlich der an sie delegierten Aufgaben nach Artikel 30 FIFG und Artikel 3 Absatz 3 SAFIG.[^50]
 
 <sup>3</sup> Der Bundesrat nimmt vom Bericht nach Absatz 1 Kenntnis und beschliesst die notwendigen Koordinationsmassnahmen.
 
-###### Art. 55[^50] Forschungsinfrastrukturen
+###### Art. 55[^51] Forschungsinfrastrukturen
 
 <sup>1</sup>
 
@@ -673,7 +673,7 @@ Das SBFI erarbeitet zuhanden des WBF periodisch oder nach Bedarf einen Bericht z
 
 <sup>2</sup> Es konsultiert dabei die betroffenen Forschungsorgane und Bundesstellen sowie bei Bedarf den SWR, und stellt die notwendige wissenschaftliche Expertise sicher.
 
-<sup>3</sup> Es stellt im Weiteren sicher, dass in Fällen, wo sich ein direkter Zusammenhang mit den besonders kostenintensiven Bereichen nach dem Hochschulförderungs- und –koordinationsgesetz vom 30. September 2011[^51] (HFKG) ergibt, eine sachliche Abstimmung zwischen forschungs- und innovationspolitischer Planung nach FIFG und hochschulpolitischer Koordination nach HFKG erfolgt.
+<sup>3</sup> Es stellt im Weiteren sicher, dass in Fällen, wo sich ein direkter Zusammenhang mit den besonders kostenintensiven Bereichen nach dem Hochschulförderungs- und –koordinationsgesetz vom 30. September 2011[^52] (HFKG) ergibt, eine sachliche Abstimmung zwischen forschungs- und innovationspolitischer Planung nach FIFG und hochschulpolitischer Koordination nach HFKG erfolgt.
 
 <sup>4</sup> Das WBF nimmt vom Bericht Kenntnis.
 
@@ -723,7 +723,7 @@ Mit ihren Mehrjahresprogrammen geben die Forschungsorgane Auskunft über die bea
 
 <sup>2</sup> Der Förderplan zeigt, wie die Mittel im kommenden Jahr verwendet werden sollen. Die Darstellung erfolgt in Franken und Anteilen am Gesamtaufwand; zum Vergleich werden die entsprechenden Zahlen der beiden Vorjahre angeführt. Die geplante Förderung ist zu begründen.
 
-<sup>3</sup> Der jährliche Förderplan wird durch das SBFI genehmigt.[^52]
+<sup>3</sup> Der jährliche Förderplan wird durch das SBFI genehmigt.[^53]
 
 ## 3. Abschnitt: Nachhaltige Entwicklung
 
@@ -733,7 +733,7 @@ Mit ihren Mehrjahresprogrammen geben die Forschungsorgane Auskunft über die bea
 
 <sup>1</sup> Die Förderorgane verlangen im Rahmen der Gesuchsverfahren Angaben über den Beitrag der Projekte zur nachhaltigen Entwicklung.
 
-<sup>2</sup> Die Forschungsförderungsinstitutionen und die Bundesverwaltung geben im Rahmen ihrer Berichterstattung nach Artikel 52 FIFG sowie die Innosuisse in ihrem Geschäftsbericht nach Artikel 7 Absatz 1 Buchstabe o SAFIG Auskunft darüber, wie sie bei der Erfüllung ihrer Fördertätigkeit die Bundesziele für eine nachhaltige Entwicklung von Gesellschaft, Wirtschaft und Umwelt berücksichtigt haben.[^53]
+<sup>2</sup> Die Forschungsförderungsinstitutionen und die Bundesverwaltung geben im Rahmen ihrer Berichterstattung nach Artikel 52 FIFG sowie die Innosuisse in ihrem Geschäftsbericht nach Artikel 7 Absatz 1 Buchstabe o SAFIG Auskunft darüber, wie sie bei der Erfüllung ihrer Fördertätigkeit die Bundesziele für eine nachhaltige Entwicklung von Gesellschaft, Wirtschaft und Umwelt berücksichtigt haben.[^54]
 
 # 8. Kapitel: Schweizerischer Wissenschaftsrat
 
@@ -741,7 +741,7 @@ Mit ihren Mehrjahresprogrammen geben die Forschungsorgane Auskunft über die bea
 
 ###### Art. 61
 
-<sup>1</sup> Der Schweizerische Wissenschaftsrat (SWR)[^54] ist eine ständige Verwaltungskommission nach Artikel 8*a* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^55]. Er ist administrativ dem WBF zugeordnet.
+<sup>1</sup> Der Schweizerische Wissenschaftsrat (SWR)[^55] ist eine ständige Verwaltungskommission nach Artikel 8*a* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^56]. Er ist administrativ dem WBF zugeordnet.
 
 <sup>2</sup> Er führt eine eigene Geschäftsstelle.
 
@@ -751,25 +751,25 @@ Mit ihren Mehrjahresprogrammen geben die Forschungsorgane Auskunft über die bea
 
 ###### Art. 62 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Forschungs- und Innovationsförderungsverordnung vom 10. Juni 1985[^56] wird aufgehoben.
+<sup>1</sup> Die Forschungs- und Innovationsförderungsverordnung vom 10. Juni 1985[^57] wird aufgehoben.
 
 <sup>2</sup> Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^57]
+…[^58]
 
 ###### Art. 63 Übergangsbestimmungen
 
-<sup>1</sup> Für die Gewährung der Overheadbeiträge der Innosuisse sowie für die Einzelheiten der Beitragsbemessung gilt bis zum Inkrafttreten der Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel des HFKG[^58], längstens jedoch bis zum 31. Dezember 2016, Artikel 10*s* Absätze 6 und 7 mit Anhang sowie die dazugehörige Übergangsbestimmung vom 24. November 2010[^59] der Forschungs- und Innovationsförderungsverordnung vom 10. Juni 1985.
+<sup>1</sup> Für die Gewährung der Overheadbeiträge der Innosuisse sowie für die Einzelheiten der Beitragsbemessung gilt bis zum Inkrafttreten der Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel des HFKG[^59], längstens jedoch bis zum 31. Dezember 2016, Artikel 10*s* Absätze 6 und 7 mit Anhang sowie die dazugehörige Übergangsbestimmung vom 24. November 2010[^60] der Forschungs- und Innovationsförderungsverordnung vom 10. Juni 1985.
 
 <sup>2</sup> Bis zum Inkrafttreten der Kapitel 1–5 des HFKG hat Artikel 52 Absatz 2, zweiter Satz folgenden Wortlaut:
 
-…[^60]
+…[^61]
 
 ###### Art. 64 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt, unter Vorbehalt der Absätze 2 und 3, am 1. Januar 2014 in Kraft.
 
-<sup>2</sup> Artikel 55 Absatz 3 tritt gleichzeitig mit den Kapiteln 1–5 des HFKG[^61] in Kraft.
+<sup>2</sup> Artikel 55 Absatz 3 tritt gleichzeitig mit den Kapiteln 1–5 des HFKG[^62] in Kraft.
 
 <sup>3</sup> Die Artikel 37 und 38 treten gleichzeitig mit den Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel HFKG, spätestens jedoch am 1. Januar 2017 in Kraft.
 
@@ -811,26 +811,27 @@ Mit ihren Mehrjahresprogrammen geben die Forschungsorgane Auskunft über die bea
 [^36]: SR 220
 [^37]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1843).
 [^38]: SR 235.1
-[^39]: SR 172.010
-[^40]: Fassung gemäss Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 699).
-[^41]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6607).
-[^42]: Fassung gemäss Art. 20 der V vom 17. Dez. 2021 über die Förderung von nationalen Aktivitäten im Bereich der Raumfahrt, in Kraft seit 1. Febr. 2022 (AS 2021 929).
-[^43]: Fassung gemäss Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 699).
+[^39]: Fassung gemäss Anhang 2 Ziff. II 50 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^40]: SR 172.010
+[^41]: Fassung gemäss Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 699).
+[^42]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6607).
+[^43]: Fassung gemäss Art. 20 der V vom 17. Dez. 2021 über die Förderung von nationalen Aktivitäten im Bereich der Raumfahrt, in Kraft seit 1. Febr. 2022 (AS 2021 929).
 [^44]: Fassung gemäss Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 699).
 [^45]: Fassung gemäss Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 699).
 [^46]: Fassung gemäss Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 699).
 [^47]: Fassung gemäss Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 699).
 [^48]: Fassung gemäss Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 699).
-[^49]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
-[^50]: Fassung gemäss Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 699).
-[^51]: SR 414.20
-[^52]: Eingefügt durch Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 699).
-[^53]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
-[^54]: Ausdruck gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^55]: SR 172.010.1
-[^56]: [AS 1985 775; 1996 1807, 2000 187 Art. 21 Ziff. 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 Anhang Ziff. 8; 2010 5461; 2012 3631 Ziff. I 8; 2013 2641]
-[^57]: Die Änderungen können unter AS 2013 4593 konsultiert werden.
-[^58]: SR 414.20
-[^59]: AS 2010 5461
-[^60]: Eingefügt in der genannten Bestimmung bis 31. Dez. 2014
-[^61]: SR 414.20
+[^49]: Fassung gemäss Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 699).
+[^50]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^51]: Fassung gemäss Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 699).
+[^52]: SR 414.20
+[^53]: Eingefügt durch Ziff. I der V vom 26. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 699).
+[^54]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^55]: Ausdruck gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^56]: SR 172.010.1
+[^57]: [AS 1985 775; 1996 1807, 2000 187 Art. 21 Ziff. 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 Anhang Ziff. 8; 2010 5461; 2012 3631 Ziff. I 8; 2013 2641]
+[^58]: Die Änderungen können unter AS 2013 4593 konsultiert werden.
+[^59]: SR 414.20
+[^60]: AS 2010 5461
+[^61]: Eingefügt in der genannten Bestimmung bis 31. Dez. 2014
+[^62]: SR 414.20

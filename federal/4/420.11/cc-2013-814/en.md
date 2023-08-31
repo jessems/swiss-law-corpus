@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Ordinance of 29 November 2013 the Federal Act on the Promotion of Research and Innovation (Research and Innovation Promotion Ordinance, RIPO)"
 short: "RIPO"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2013-814-20230101-en-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2013-814-20230901-en-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,11 +14,11 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-<br>Ordinance<br>to the Federal Act on the Promotion <br>of Research and Innovation
+Ordinance<br>to the Federal Act on the Promotion <br>of Research and Innovation
 
 (Research and Innovation Promotion Ordinance, RIPO)
 
-of 29 November 2013 (Status as of 1 January 2023)
+of 29 November 2013 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -34,17 +34,17 @@ ordains:
 
 ###### Art. 1[^5] Principles
 
-<sup>1</sup> Special programmes and topic-specific funding programmes must serve Swiss national interests.
+<sup>1</sup> Special programmes and topic-specific funding and support programmes must serve Swiss national interests.
 
 <sup>2</sup>
 
-The implementation of special programmes and topic-specific programmes can be carried out:
+The implementation of special programmes and topic-specific funding and support programmes may be carried out:
 
 - a.
-  through the funding schemes of the following funding agencies (funding agencies):
+  through the funding instruments of the following funding bodies:
   - 1. the research funding institutions under Article 4 letter a RIPA,
   - 2. the Swiss Innovation Agency (Innosuisse);
-- b. through special measures; these must be taken in order to meet the funding responsibilities of the funding agencies.
+- b. through special measures; these must be taken in order to meet the funding responsibilities of the funding bodies.
 
 <sup>3</sup> Special programme and topic-specific funding programmes are temporary.
 
@@ -127,7 +127,7 @@ During the selection process, it will be considered whether:
 
 <sup>4</sup> It shall produce a final report for the attention of the Federal Council in which it presents the extent to which the goals of the NRP were achieved.
 
-<sup>5</sup> After consultation with the SNSF, SERI shall decide whether a completed NRP or NRP instrument shall be subject to an effectiveness check. After consultation with the SNSF, it shall decide on the modalities of this check and award the relevant mandates.
+<sup>5</sup> After consultation with the SNSF, SERI shall decide whether a completed NRP or the NRP instrument itself needs to be checked for effectiveness. After consultation with the SNSF, it shall decide on the modalities of this check and award the relevant mandates.
 
 ###### Art. 9 Implementation provisions
 
@@ -228,7 +228,7 @@ SERI is responsible for the assessment of research and higher education policy. 
 
 <sup>2</sup> It shall produce a final report for each completed NCCR. This shall include the closing financial statement and a report on the scientific and structural outcomes. This report shall include a final evaluation with regard to the main aims of the NCCR. This shall be based on the corresponding final reports compiled by the NCCR management and the evaluation of the international review panel.
 
-<sup>3</sup> After consultation with the SNSF, SERI shall decide whether it shall require that a completed NCCR or a completed NCCR series or NCCR instrument shall be subject to a thorough evaluation of effectiveness with regard to the attainment of goals. Following consultation with the SNSF, it shall decide on the modalities of the subsequent examination, and confer the associated jobs.
+<sup>3</sup> After consultation with the SNSF, SERI shall decide whether it shall require that a completed NCCR or a completed NCCR series or the NCCR instrument itself needs to be thoroughly checked for effectiveness in terms of achieving established objectives. Following consultation with the SNSF, it shall decide on the modalities of the subsequent examination, and confer the associated jobs.
 
 ###### Art. 18 Termination of NCCRs
 
@@ -326,7 +326,7 @@ The following further conditions apply for the granting of funding to centres of
 
 ###### Art. 25 Quality assurance and utilisation of the results of federal government research
 
-<sup>1</sup> The interdepartmental coordination committee for research shall take account of the funding agency’s principles of quality assurance when adopting its directives.
+<sup>1</sup> The interdepartmental coordination committee for research shall take account of the funding bodies’ principles of quality assurance when adopting its directives.
 
 <sup>2</sup> The federal departments shall rule on the rights to the results of research and the use thereof in the contracts or decrees on federal government research.
 
@@ -444,7 +444,7 @@ Innosuisse shall calculate funding for overheads on the basis of project contrib
 
 <sup>2</sup> It shall indicate the amount of funding to be paid when approving projects.
 
-<sup>3</sup> Funding for overheads shall be included in the funding contributions paid for direct research costs..
+<sup>3</sup> Funding for overheads shall be included in the funding contributions paid for direct research costs.
 
 ###### Art. 38[^34] Contribution regulation
 
@@ -468,11 +468,11 @@ Innosuisse shall specify the terms of payment of funding for overheads in its co
 
 ###### Art. 40 Measures for the promotion of the utilisation of research findings
 
-<sup>1</sup> The funding agencies shall decide in individual cases whether they wish to make the granting of federal funding contingent on requirements regarding the use of research findings under Article 27 paragraphs 1 and 2 RIPA.
+<sup>1</sup> The funding bodies shall decide in individual cases whether they wish to make the granting of federal funding contingent on requirements regarding the use of research findings under Article 27 paragraphs 1 and 2 RIPA.
 
 <sup>2</sup>
 
-Should the funding agencies decide to follow paragraph 1, the following rules shall apply:
+Should the funding bodies decide to follow paragraph 1, the following rules shall apply:
 
 - a. Researchers who, in the course of their federally-funded duties, make discoveries that are relevant to intellectual property law must inform the employer higher education research centre.
 - b. Researchers and their employer higher education research centre shall take measures to protect the intellectual property rights on findings and not to compromise them through premature publication or in any other way
@@ -480,7 +480,7 @@ Should the funding agencies decide to follow paragraph 1, the following rules sh
 - d. After receiving information from the researchers, should the employer higher education research centre take no measures for the application of intellectual property rights to research findings within the agreed timeframe, the researchers may request the reassignment of the intellectual property rights.
 - e. Should research results relevant to intellectual property rights be obtained by a higher education research centre in the exercise of its duties, whether they are federally-funded or funded by a third party, the higher education research centre shall contribute at least the same proportion as that covered by federal funding to the overall costs of the research project concerned out of the income from the utilisation of the intellectual property rights. Article 41 is reserved.
 
-<sup>3</sup> Should an employer higher education research centre or non-commercial research centre outside the higher education sector not comply with the measures for the promotion of the utilisation of research findings on which its funding is contingent, the funding agency can cut short the promised contributions or demand the repayment of contributions already made.
+<sup>3</sup> Should an employer higher education research centre or non-commercial research centre outside the higher education sector not comply with the measures for the promotion of the utilisation of research findings on which its funding is contingent, the funding bodies may reduce the promised contributions or demand the repayment of contributions already made.
 
 ###### Art. 41 Regulation of intellectual property rights and rights of use in innovation projects
 
@@ -523,7 +523,7 @@ Employer institutions shall only have access to data concerning research project
 - b. managing funding contributions;
 - c. evaluating the use of third-party funds.
 
-<sup>3</sup> No sensitive personal data or personality profiles within the meaning of Article 3 let. c or d of the Federal Act of 19 June 1992[^38] on Data Protection shall be accessible through the call procedure.
+<sup>3</sup> No sensitive personal data within the meaning of Article 5 letter c of the Data Protection Act of 25 September 2020[^38] shall be accessible through the call procedure.[^39]
 
 # Chapter 6 International Cooperation
 
@@ -533,9 +533,9 @@ Employer institutions shall only have access to data concerning research project
 
 ###### Art. 42 Treaties and declarations of intent
 
-<sup>1</sup> In the context of international cooperation in the field of research and innovation, the EAER is authorised to conclude international treaties of limited scope under Article 7*a* paragraph 2 of the Government and Administration Organisation Act of 21 March 1997[^39]. Special legislative provisions are reserved.
+<sup>1</sup> In the context of international cooperation in the field of research and innovation, the EAER is authorised to conclude international treaties of limited scope under Article 7*a* paragraph 2 of the Government and Administration Organisation Act of 21 March 1997[^40]. Special legislative provisions are reserved.
 
-<sup>2</sup> In the context of its competencies under paragraph 1, the EAER may conclude declarations of intent on the promotion of international cooperation in the field of research and innovation.[^40]
+<sup>2</sup> In the context of its competencies under paragraph 1, the EAER may conclude declarations of intent on the promotion of international cooperation in the field of research and innovation.[^41]
 
 <sup>3</sup> It may transfer its competencies under paragraphs 1 and 2 to SERI.
 
@@ -545,7 +545,7 @@ Employer institutions shall only have access to data concerning research project
 
 <sup>2</sup> It shall invite other federal departments and research bodies that might be interested in joining delegations because of their field of activity to make suggestions for delegation members and experts.
 
-###### Art. 44[^41]
+###### Art. 44[^42]
 
 ## Section 2 Contributions to Funding for Swiss Participation in Projects of International Organisations and Projects; Information and Advice
 
@@ -561,7 +561,7 @@ This funding shall make it possible for interested Swiss parties, in the context
 - b. participate in projects that are of great importance for future Swiss research and innovation policy, for science in Switzerland or for the presence of Swiss science abroad;
 - c. use the infrastructure of international scientific organisations.
 
-<sup>2</sup> International treaties and special legislative provisions are reserved, particularly with regards participation in the European Union’s Framework Research Programmes and national activities in the space sector.[^42]
+<sup>2</sup> International treaties and special legislative provisions are reserved, particularly with regards participation in the European Union’s Framework Research Programmes and national activities in the space sector.[^43]
 
 ###### Art. 46 Conditions and calculation of funding
 
@@ -571,7 +571,7 @@ Funding may be granted to institutions and organisations if:
 
 - a. the project serves Swiss national interests;
 - b. Switzerland’s participation is not possible without federal funding;
-- c. the project is run by an institution or organisation that guarantees that the funding will be used efficiently and that the administrative burden will be kept to a minimum.[^43]
+- c. the project is run by an institution or organisation that guarantees that the funding will be used efficiently and that the administrative burden will be kept to a minimum.[^44]
 
 <sup>2</sup> Funding shall be granted for a maximum of five years. One or more extensions of maximum five years are possible. Prior to each extension, entitlement shall be checked.
 
@@ -590,7 +590,7 @@ Requests for funding shall be addressed to SERI. They must include the following
 
 SERI shall consult other departments or research bodies that may be affected by, of interested in, the project.
 
-###### Art. 49[^44] Decision
+###### Art. 49[^45] Decision
 
 <sup>1</sup> SERI makes decisions on funding up to CHF 3 million.
 
@@ -600,7 +600,7 @@ SERI shall consult other departments or research bodies that may be affected by,
 
 <sup>4</sup> Funding may be guaranteed in a ruling or as part of a treaty.
 
-###### Art. 50[^45] Information and advice
+###### Art. 50[^46] Information and advice
 
 <sup>1</sup> SERI may inform research bodies, organisations and businesses based in Switzerland on activities supported by the Confederation relating to international programmes and projects and advise them on the development and submission of applications.
 
@@ -616,7 +616,7 @@ SERI shall consult other departments or research bodies that may be affected by,
 
 ###### Art. 51 Principles
 
-<sup>1</sup> Funding may be granted to higher education research centres for cooperation and exchange with countries and metropoles selected in the context of Switzerland’s international research and innovation policy.[^46]
+<sup>1</sup> Funding may be granted to higher education research centres for cooperation and exchange with countries and metropoles selected in the context of Switzerland’s international research and innovation policy.[^47]
 
 <sup>2</sup> Cooperation between Swiss and foreign higher education research centres shall be implemented through shared research programmes, the shared use of laboratories, the granting of joint degrees from a tertiary-level type A institutions, the funding of grants for student and researcher grants, and individual projects and pilot activities.
 
@@ -624,7 +624,7 @@ SERI shall consult other departments or research bodies that may be affected by,
 
 <sup>4</sup> The justification of interest for Switzerland from the point of view of scientific policy and the scientific excellence of a project, shall form the basis of reciprocity, provided that those responsible for the project or the research funding institutions have sufficient resources available.
 
-###### Art. 52[^47] Calls for joint projects
+###### Art. 52[^48] Calls for joint projects
 
 <sup>1</sup> As part of its international research and innovation policy, SERI shall establish a national steering committee responsible for a specified country or metropole. Each committee shall decide on the national focus of the cooperation programme for the country or metropole in question.
 
@@ -634,11 +634,11 @@ SERI shall consult other departments or research bodies that may be affected by,
 
 <sup>4</sup> The bilateral agreements with the partner countries regulate the establishment of joint working groups and their tasks. In particular, the working groups make decisions on the approval or rejection of project proposals submitted in the context of the programme.
 
-<sup>5</sup> The EAER shall regulate the details of of representation on the national steering committee and its functioning in an ordinance.
+<sup>5</sup> The EAER shall regulate the details of representation on the national steering committee and its functioning in an ordinance.
 
 ###### Art. 53 Determining funding, mandates
 
-<sup>1</sup> In the context of the credits granted for each cooperation programme, the EAER shall define the maximum amount that can be granted for the given funding period.[^48]
+<sup>1</sup> In the context of the credits granted for each cooperation programme, the EAER shall define the maximum amount that can be granted for the given funding period.[^49]
 
 <sup>2</sup> SERI shall conclude a contract of mandate with each Leading House which defines the aims of the bilateral cooperation, the services to be provided by the Leading House and the guidelines on reporting and controlling. In the contract of mandate, SERI may transfer decision-making powers to the Leading House for the selection of individual projects and pilot activities.
 
@@ -660,11 +660,11 @@ SERI shall produce, periodically or as necessary, a report for the Federal Counc
 - b. developments in European and non-European research and innovation;
 - c. the measures under Article 29 RIPA that are relevant to international cooperation on research and innovation.
 
-<sup>2</sup> When so doing, it shall coordinate with the departments of the Federal Department of Foreign Affairs responsible for foreign policy, as well as with other interested federal departments, and consult the SNSF and Innosuisse with regard to the tasks delegated to them under Articles 24 paragraphs 4 and 30 RIPA and Article 3 paragraph 3 SIAA.[^49]
+<sup>2</sup> When so doing, it shall coordinate with the departments of the Federal Department of Foreign Affairs responsible for foreign policy, as well as with other interested federal departments, and consult the SNSF and Innosuisse with regard to the tasks delegated to them under Articles 24 paragraphs 4 and 30 RIPA and Article 3 paragraph 3 SIAA.[^50]
 
 <sup>3</sup> The Federal Council shall acknowledge the report under paragraph 1 and coordinate as necessary.
 
-###### Art. 55[^50] Research infrastructures
+###### Art. 55[^51] Research infrastructures
 
 <sup>1</sup>
 
@@ -677,7 +677,7 @@ SERI shall produce, periodically or as necessary, a report for the EAER on the s
 
 <sup>2</sup> When so doing it shall consult the research bodies and federal offices affected and, as necessary, the SSIC, and ensure the necessary scientific expertise.
 
-<sup>3</sup> It shall further ensure that in cases that involve a direct connection with particularly costly areas under the Higher Education Act of 30 September 2011[^51] (HEdA), an objective alignment is made between the research and innovation planning under RIPA and the coordination of the higher education sector under HEdA.
+<sup>3</sup> It shall further ensure that in cases that involve a direct connection with particularly costly areas under the Higher Education Act of 30 September 2011[^52] (HEdA), an objective alignment is made between the research and innovation planning under RIPA and the coordination of the higher education sector under HEdA.
 
 <sup>4</sup> The EAER shall acknowledge the report.
 
@@ -719,7 +719,7 @@ In their multi-year programmes, the research bodies provide information on their
 - c. how they will coordinate their activities internally and with the other research bodies;
 - d. which personal and financial impacts can be expected.
 
-<sup>2</sup> SERI shall give the research bodies a deadline within which they must submit their multi-year programme.
+<sup>2</sup> SERI shall give the funding bodies a deadline within which they must submit their multi-year programme.
 
 ###### Art. 59 Annual funding plans of the research funding institutions (Art. 48 RIPA)
 
@@ -727,7 +727,7 @@ In their multi-year programmes, the research bodies provide information on their
 
 <sup>2</sup> The funding plan shall show how resources should be used in the coming year. The presentation shall be done in CHF and as a share of total outlay; for comparison, the relevant figures from the previous two years shall be cited. Planned funding shall be justified.
 
-<sup>3</sup> SERI is responsible for approving the annual funding plan.[^52]
+<sup>3</sup> SERI is responsible for approving the annual funding plan.[^53]
 
 ## Section 3 Sustainable Development
 
@@ -735,9 +735,9 @@ In their multi-year programmes, the research bodies provide information on their
 
 ###### Art. 60
 
-<sup>1</sup> When submitting grant applications, the research bodies shall provide information on the project’s contribution to sustainable development.
+<sup>1</sup> As part of the application process, the funding bodies shall request information on the project’s contribution to sustainable development.
 
-<sup>2</sup> In their reports under Article 52 RIPA, the research funding institutions and the Federal Administration, as well as Innosuisse in its activity reports under Article 7 paragraph 1 letter o SIAA, shall explain how they have taken account of the sustainable development of society, the economy and the environment when carrying out their promotion activities in pursuit of federal objectives.[^53]
+<sup>2</sup> In their reports under Article 52 RIPA, the research funding institutions and the Federal Administration, as well as Innosuisse in its activity reports under Article 7 paragraph 1 letter o SIAA, shall explain how they have taken account of the sustainable development of society, the economy and the environment when carrying out their promotion activities in pursuit of federal objectives.[^54]
 
 # Chapter 8 Swiss Science Council
 
@@ -745,7 +745,7 @@ In their multi-year programmes, the research bodies provide information on their
 
 ###### Art. 61
 
-<sup>1</sup> The Swiss Science Council (SSC)[^54] is a permanent advisory committee under Article 8*a* paragraph 2 Government and Administration Organisation Ordinance of 25 November 1998[^55]. Administratively, it is assigned to the EAER.
+<sup>1</sup> The Swiss Science Council (SSC)[^55] is a permanent advisory committee under Article 8*a* paragraph 2 Government and Administration Organisation Ordinance of 25 November 1998[^56]. Administratively, it is assigned to the EAER.
 
 <sup>2</sup> It runs its own administrative office.
 
@@ -755,25 +755,25 @@ In their multi-year programmes, the research bodies provide information on their
 
 ###### Art. 62 Enforcing and amending other decrees
 
-<sup>1</sup> The Research and Innovation Promotion Ordinance of 10 June 1985[^56] is repealed.
+<sup>1</sup> The Research and Innovation Promotion Ordinance of 10 June 1985[^57] is repealed.
 
 <sup>2</sup> The following ordinances are amended as follows:
 
-...[^57]
+...[^58]
 
 ###### Art. 63 Transitional provisions
 
-<sup>1</sup> For the granting of funding for overheads by Innosuisse and for the details of the calculation of funding contributions, the Ordinance of 10 June 1985 on the Promotion of Research and Innovation, and Article 10*s* paragraphs 6 and 7 with annex and the corresponding transitional provisions of 24 November 2010[^58], <sup>shall apply until the entry into force of the</sup>provisions on funding and federal funding contributions under Chapters 7 and 8 HEdA[^59], but no later than 31 December 2016.
+<sup>1</sup> For the granting of funding for overheads by Innosuisse and for the details of the calculation of funding contributions, the Ordinance of 10 June 1985 on the Promotion of Research and Innovation, and Article 10*s* paragraphs 6 and 7 with annex and the corresponding transitional provisions of 24 November 2010[^59], <sup>shall apply until the entry into force of the</sup>provisions on funding and federal funding contributions under Chapters 7 and 8 HEdA[^60], but no later than 31 December 2016.
 
 <sup>2</sup> Until the entry into force of Chapters 1–5 HEdA, Article 52 paragraph 2, second sentence has the following wording:
 
-...[^60]
+...[^61]
 
 ###### Art. 64 Commencement
 
 <sup>1</sup> This Ordinance enters into force, subject to paragraphs 2 and 3, on 1 January 2014.
 
-<sup>2</sup> Article 55 paragraph 3 shall enter into force at the same time as Chapters 1–5 HEdA[^61].
+<sup>2</sup> Article 55 paragraph 3 shall enter into force at the same time as Chapters 1–5 HEdA[^62].
 
 <sup>3</sup> Articles 37 and 38 shall enter into force at the same time as the provisions on funding and federal funding contributions under Chapters 7 and 8 HEdA, but not later than 1 January 2017.
 
@@ -815,26 +815,27 @@ In their multi-year programmes, the research bodies provide information on their
 [^36]: SR 220
 [^37]: Inserted by No I of the O of 3 June 2016, in force since 1 July 2016 (AS 2016 1843).
 [^38]: SR 235.1
-[^39]: SR 172.010
-[^40]: Amended by No I of the O of 26 Oct. 2022, in force since 1 Jan. 2023 (AS 2022 699).
-[^41]: Repealed by No I of the O of 15 Nov. 2017, with effect from 1 Jan. 2018 (AS 2017 6607).
-[^42]: Amended by Art. 20 of the O of 17 Dec. 2021 on the Promotion of National Activities in the Space Sector, in force since 1 Feb. 2022 (AS 2021 929).
-[^43]: Amended by No I of the O of 26 Oct. 2022, in force since 1 Jan. 2023 (AS 2022 699).
+[^39]: Amended by Annex 2 No II 50 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^40]: SR 172.010
+[^41]: Amended by No I of the O of 26 Oct. 2022, in force since 1 Jan. 2023 (AS 2022 699).
+[^42]: Repealed by No I of the O of 15 Nov. 2017, with effect from 1 Jan. 2018 (AS 2017 6607).
+[^43]: Amended by Art. 20 of the O of 17 Dec. 2021 on the Promotion of National Activities in the Space Sector, in force since 1 Feb. 2022 (AS 2021 929).
 [^44]: Amended by No I of the O of 26 Oct. 2022, in force since 1 Jan. 2023 (AS 2022 699).
 [^45]: Amended by No I of the O of 26 Oct. 2022, in force since 1 Jan. 2023 (AS 2022 699).
 [^46]: Amended by No I of the O of 26 Oct. 2022, in force since 1 Jan. 2023 (AS 2022 699).
 [^47]: Amended by No I of the O of 26 Oct. 2022, in force since 1 Jan. 2023 (AS 2022 699).
 [^48]: Amended by No I of the O of 26 Oct. 2022, in force since 1 Jan. 2023 (AS 2022 699).
-[^49]: Amended by No I of the O of 15 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6607).
-[^50]: Amended by No I of the O of 26 Oct. 2022, in force since 1 Jan. 2023 (AS 2022 699).
-[^51]: SR 414.20
-[^52]: Inserted by No I of the O of 26 Oct. 2022, in force since 1 Jan. 2023 (AS 2022 699).
-[^53]: Amended by No I of the O of 15 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6607).
-[^54]: Name in accordance with No I of the O of 15 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6607). This amendment has been made throughout the text.
-[^55]: SR 172.010.1
-[^56]: [AS 1985 775; 1996 1807; 2000 187 Art. 21 No 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 Annex No 8; 2010 5461; 2012 3631 No I 8; 2013 2641]
-[^57]: The amendments can be consulted under AS 2013 4593.
-[^58]: AS 2010 5461
-[^59]: SR 414.20
-[^60]: Included in the provision mentioned until 31 Dec. 2014.
-[^61]: SR 414.20
+[^49]: Amended by No I of the O of 26 Oct. 2022, in force since 1 Jan. 2023 (AS 2022 699).
+[^50]: Amended by No I of the O of 15 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6607).
+[^51]: Amended by No I of the O of 26 Oct. 2022, in force since 1 Jan. 2023 (AS 2022 699).
+[^52]: SR 414.20
+[^53]: Inserted by No I of the O of 26 Oct. 2022, in force since 1 Jan. 2023 (AS 2022 699).
+[^54]: Amended by No I of the O of 15 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6607).
+[^55]: Name in accordance with No I of the O of 15 Nov. 2017, in force since 1 Jan. 2018 (AS 2017 6607). This amendment has been made throughout the text.
+[^56]: SR 172.010.1
+[^57]: [AS 1985 775; 1996 1807; 2000 187 Art. 21 No 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 Annex No 8; 2010 5461; 2012 3631 No I 8; 2013 2641]
+[^58]: The amendments can be consulted under AS 2013 4593.
+[^59]: AS 2010 5461
+[^60]: SR 414.20
+[^61]: Included in the provision mentioned until 31 Dec. 2014.
+[^62]: SR 414.20
