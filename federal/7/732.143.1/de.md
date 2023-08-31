@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/377"
 title: "Verordnung vom 9. Juni 2006 über die Anforderungen an das Personal von Kernanlagen (VAPK)"
 short: "VAPK"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2006-377-20230101-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2006-377-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Anforderungen an das Personal von Kernanlagen
 
 (VAPK)
 
-vom 9. Juni 2006 (Stand am 1. Januar 2023)
+vom 9. Juni 2006 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -579,7 +579,7 @@ Der Bewilligungsinhaber hat dem ENSI zu melden:
 
 <sup>1</sup>
 
-Das ENSI kann Personendaten von Personal, das für die nukleare Sicherheit von Bedeutung ist, insbesondere auch besonders schützenswerte Daten oder Persönlichkeitsprofile nach Artikel 3 Buchstaben c und d des Bundesgesetzes vom 19. Juni 1992[^52] über den Datenschutz bearbeiten, soweit es diese zur Erfüllung seiner Aufgaben nach dieser Verordnung benötigt, um zu prüfen, ob:[^53]
+Das ENSI kann Personendaten von Personal, das für die nukleare Sicherheit von Bedeutung ist, insbesondere auch besonders schützenswerte Daten nach Artikel 5 Buchstabe c des Datenschutzgesetzes vom 25. September 2020[^52] bearbeiten, soweit es diese zur Erfüllung seiner Aufgaben nach dieser Verordnung benötigt, um zu prüfen, ob:[^53]
 
 - a. die Anforderungen an das nicht zulassungspflichtige Personal erfüllt sind;
 - b. die Voraussetzungen für die Zulassung und Requalifikation des zulassungspflichtigen Personals erfüllt sind.
@@ -669,4 +669,4 @@ Diese Verordnung tritt am 1. Juli 2006 in Kraft.
 [^50]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 [^51]: SR 732.143.3
 [^52]: SR 235.1
-[^53]: Fassung gemäss Anhang Ziff. 14 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^53]: Fassung gemäss Anhang 2 Ziff. II 75 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
