@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Legge federale del 19 dicembre 1958 sulla circolazione stradale (LCStr)"
 short: "LCStr"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20230701-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20230901-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sulla circolazione stradale
 
 (LCStr)
 
-del 19 dicembre 1958 (Stato 1° luglio 2023)
+del 19 dicembre 1958 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1382,7 +1382,7 @@ Il Consiglio federale può, nei casi previsti dal capoverso 2 lettera a:
 
 <sup>2</sup> L’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia sono sottoposti alla sorveglianza dell’USTRA[^177].
 
-<sup>3</sup> Le persone che assumono mansioni dell’Ufficio nazionale di assicurazione e del Fondo nazionale di garanzia o che ne sorvegliano l’esecuzione sono tenute al segreto nei confronti di terzi. Nell’adempimento dei compiti loro affidati sono autorizzate a trattare o a fare trattare i dati personali necessari, compresi i dati degni di particolare protezione e i profili della personalità.
+<sup>3</sup> Le persone che assumono mansioni dell’Ufficio nazionale di assicurazione e del Fondo nazionale di garanzia o che ne sorvegliano l’esecuzione sono tenute al segreto nei confronti di terzi. Nell’adempimento dei compiti loro affidati sono autorizzate a trattare o a fare trattare i dati personali necessari, compresi quelli degni di particolare protezione.[^178]
 
 <sup>4</sup>
 
@@ -1402,19 +1402,19 @@ Il Consiglio federale emana disposizioni sui compiti e sulle competenze dell’U
 
 ###### Art. 77
 
-<sup>1</sup> Se i Cantoni rilasciano licenze di circolazione e targhe di controllo per veicoli a motore senza che sia stata stipulata l’assicurazione prescritta, essi sono civilmente responsabili, nei limiti dei minimi d’assicurazione previsti nella presente legge, dei danni per i quali sono tenuti i detentori di veicoli a motore.[^178] I Cantoni sono civilmente responsabili, nella stessa misura, se omettono di revocare la licenza di circolazione e di ritirare le targhe di controllo entro 60 giorni dalla notificazione fatta dall’assicuratore conformemente all’articolo 68 oppure dopo che il detentore abbia informato di aver ritirato definitivamente il veicolo dalla circolazione.[^179]
+<sup>1</sup> Se i Cantoni rilasciano licenze di circolazione e targhe di controllo per veicoli a motore senza che sia stata stipulata l’assicurazione prescritta, essi sono civilmente responsabili, nei limiti dei minimi d’assicurazione previsti nella presente legge, dei danni per i quali sono tenuti i detentori di veicoli a motore.[^179] I Cantoni sono civilmente responsabili, nella stessa misura, se omettono di revocare la licenza di circolazione e di ritirare le targhe di controllo entro 60 giorni dalla notificazione fatta dall’assicuratore conformemente all’articolo 68 oppure dopo che il detentore abbia informato di aver ritirato definitivamente il veicolo dalla circolazione.[^180]
 
 <sup>2</sup> Il Cantone o il suo assicuratore ha diritto di regresso verso il detentore che non poteva, in buona fede, ritenere di essere coperto dall’assicurazione prescritta.
 
-<sup>3</sup> Le presenti disposizioni sono applicabili per analogia al rilascio di licenze di circolazione e di targhe di controllo da parte della Confederazione.[^180]
+<sup>3</sup> Le presenti disposizioni sono applicabili per analogia al rilascio di licenze di circolazione e di targhe di controllo da parte della Confederazione.[^181]
 
-###### Art. 78[^181]
+###### Art. 78[^182]
 
-###### Art. 79[^182]
+###### Art. 79[^183]
 
 ### Centro d’informazione
 
-###### Art. 79a[^183]
+###### Art. 79a[^184]
 
 <sup>1</sup> Il centro d’informazione fornisce alle parti lese e alle assicurazioni sociali le informazioni necessarie per far valere le loro pretese d’indennizzo.
 
@@ -1424,7 +1424,7 @@ Il Consiglio federale emana disposizioni sui compiti e sulle competenze dell’U
 
 ### Mandatari per la liquidazione dei sinistri
 
-###### Art. 79b[^184]
+###### Art. 79b[^185]
 
 <sup>1</sup> Gli istituti d’assicurazione ammessi in Svizzera ad esercitare un’assicurazione di responsabilità civile per i veicoli a motore devono designare un mandatario per la liquidazione dei sinistri in ogni Paese appartenente allo Spazio economico europeo. Ne comunicano il nome e l’indirizzo ai centri d’informazione di questi Paesi e al centro d’informazione di cui all’articolo 79*a*.
 
@@ -1444,7 +1444,7 @@ Essi devono:
 
 ### Liquidazione dei sinistri
 
-###### Art. 79c[^185]
+###### Art. 79c[^186]
 
 <sup>1</sup>
 
@@ -1459,7 +1459,7 @@ Gli istituti d’assicurazione ammessi in Svizzera ad esercitare un’assicurazi
 
 ### Organismo d’indennizzo
 
-###### Art. 79d[^186]
+###### Art. 79d[^187]
 
 <sup>1</sup>
 
@@ -1478,47 +1478,47 @@ Non sussiste nessuna pretesa nei confronti dell’organismo d’indennizzo se la
 
 ### Reciprocità
 
-###### Art. 79e[^187]
+###### Art. 79e[^188]
 
 <sup>1</sup> Gli articoli 79*a*–79*d* sono applicabili a un altro Paese soltanto se esso accorda alla Svizzera la reciprocità.
 
-<sup>2</sup> La FINMA pubblica l’elenco degli Stati che accordano la reciprocità.[^188]
+<sup>2</sup> La FINMA pubblica l’elenco degli Stati che accordano la reciprocità.[^189]
 
 ## Capo quarto: Rapporti con altre assicurazioni
 
 ### Assicurazione obbligatoria contro gli infortuni
 
-###### Art. 80[^189]
+###### Art. 80[^190]
 
-La parte lesa, assicurata conformemente alle legge del 20 marzo 1981[^190] sull’assicurazione contro gli infortuni, conserva i diritti che le spettano in virtù della presente legge.
+La parte lesa, assicurata conformemente alle legge del 20 marzo 1981[^191] sull’assicurazione contro gli infortuni, conserva i diritti che le spettano in virtù della presente legge.
 
 ### Assicurazione militare
 
-###### Art. 81[^191]
+###### Art. 81[^192]
 
-Se una persona assoggettata all’assicurazione militare è uccisa o ferita da un veicolo militare, la Confederazione risarcisce i danni esclusivamente secondo la legge federale del 19 giugno 1992[^192] su l’assicurazione militare.
+Se una persona assoggettata all’assicurazione militare è uccisa o ferita da un veicolo militare, la Confederazione risarcisce i danni esclusivamente secondo la legge federale del 19 giugno 1992[^193] su l’assicurazione militare.
 
 ## Capo quinto: Disposizioni comuni
 
 ### Assicuratore
 
-###### Art. 82[^193]
+###### Art. 82[^194]
 
 Le assicurazioni prescritte nella presente legge devono essere stipulate con un istituto d’assicurazione ammesso a esercitare in Svizzera. È fatto salvo il riconoscimento di assicurazioni stipulate all’estero per veicoli esteri.
 
 ### Prescrizione
 
-###### Art. 83[^194]
+###### Art. 83[^195]
 
-<sup>1</sup> L’azione di risarcimento o di riparazione derivante da infortuni cagionati da veicoli a motore, velocipedi o mezzi simili a veicoli si prescrive secondo le disposizioni del Codice delle obbligazioni[^195] concernenti gli atti illeciti.
+<sup>1</sup> L’azione di risarcimento o di riparazione derivante da infortuni cagionati da veicoli a motore, velocipedi o mezzi simili a veicoli si prescrive secondo le disposizioni del Codice delle obbligazioni[^196] concernenti gli atti illeciti.
 
 <sup>2</sup> Il diritto di regresso fra le persone civilmente responsabili di un infortunio cagionato da veicoli a motore, velocipedi o mezzi simili a veicoli, come anche gli altri diritti di regresso previsti nella presente legge, si prescrivono in tre anni dal giorno in cui la prestazione è stata effettuata integralmente e il responsabile è noto.
 
-###### Art. 84[^196]
+###### Art. 84[^197]
 
-###### Art. 85[^197]
+###### Art. 85[^198]
 
-###### Art. 86[^198]
+###### Art. 86[^199]
 
 ### Convenzione
 
@@ -1538,13 +1538,13 @@ Se le prestazioni dell’assicurazione non soddisfano integralmente una parte le
 
 ###### Art. 89
 
-<sup>1</sup> Il Consiglio federale può esentare totalmente o parzialmente dall’ap-plicazione delle disposizioni del presente titolo i veicoli a motore con potenza o velocità minime e quelli che sono usati raramente sulle strade pubbliche e, se necessario, emanare prescrizioni complementari applicabili a tali veicoli.[^199]
+<sup>1</sup> Il Consiglio federale può esentare totalmente o parzialmente dall’ap-plicazione delle disposizioni del presente titolo i veicoli a motore con potenza o velocità minime e quelli che sono usati raramente sulle strade pubbliche e, se necessario, emanare prescrizioni complementari applicabili a tali veicoli.[^200]
 
 <sup>2</sup> Esso emana le necessarie prescrizioni concernenti l’assicurazione per i veicoli provvisti di targhe professionali o trasferibili e in casi simili.
 
-<sup>3</sup> Contro le decisioni delle autorità cantonali sull’assoggettamento di un veicolo, di un’impresa o di una manifestazione sportiva alle disposizioni della presente legge concernenti la responsabilità civile e l’obbligo d’assicurazione è ammissibile il ricorso secondo le disposizioni generali sull’amministrazione della giustizia federale.[^200]
+<sup>3</sup> Contro le decisioni delle autorità cantonali sull’assoggettamento di un veicolo, di un’impresa o di una manifestazione sportiva alle disposizioni della presente legge concernenti la responsabilità civile e l’obbligo d’assicurazione è ammissibile il ricorso secondo le disposizioni generali sull’amministrazione della giustizia federale.[^201]
 
-# Titolo quarto a:[^201] Sistemi d’informazione
+# Titolo quarto a:[^202] Sistemi d’informazione
 
 ## Capo primo: Sistema d’informazione sull’ammissione alla circolazione
 
@@ -1556,7 +1556,7 @@ Se le prestazioni dell’assicurazione non soddisfano integralmente una parte le
 
 <sup>2</sup> I Cantoni forniscono all’USTRA i dati concernenti l’ammissione alla circolazione.
 
-<sup>3</sup> Il controllo sui dati memorizzati nel SIAC spetta all’USTRA. ...[^202]
+<sup>3</sup> Il controllo sui dati memorizzati nel SIAC spetta all’USTRA. ...[^203]
 
 <sup>4</sup> L’USTRA definisce le interfacce tecniche e le procedure per l’allineamento dei dati.
 
@@ -1573,7 +1573,7 @@ Il SIAC serve all’adempimento dei seguenti compiti:
   - 3. carte per l’odocronografo;
 - b. esecuzione di procedimenti amministrativi e penali contro conducenti di veicoli nell’ambito della circolazione stradale;
 - c. omologazione, esame e ammissione alla circolazione dei veicoli;
-- d. controllo dell’assicurazione, dello sdoganamento e dell’imposizione dei veicoli ammessi alla circolazione secondo la legge federale del 21 giugno 1996[^203] sull’imposizione degli autoveicoli;
+- d. controllo dell’assicurazione, dello sdoganamento e dell’imposizione dei veicoli ammessi alla circolazione secondo la legge federale del 21 giugno 1996[^204] sull’imposizione degli autoveicoli;
 - e. identificazione dei detentori di veicoli e ricerca di veicoli;
 - f. tutela delle vittime di incidenti della circolazione;
 - g. razionamento del carburante e requisizione e locazione di veicoli a favore dell’esercito, della protezione civile e dell’approvvigionamento economico del Paese;
@@ -1582,7 +1582,7 @@ Il SIAC serve all’adempimento dei seguenti compiti:
 - j. riscossione delle imposte cantonali sugli autoveicoli, delle tasse sul traffico pesante e di altre imposte;
 - k. sostegno alle autorità nazionali e straniere nell’esecuzione delle disposizioni sulla durata del lavoro e del riposo dei conducenti professionali di veicoli a motore;
 - l. rilascio dell’autorizzazione di accesso alle professioni di trasportatore di viaggiatori e di merci su strada e relativo controllo;
-- m.[^204] esecuzione della riduzione delle emissioni di CO<sub>2</sub> delle automobili, degli autofurgoni e dei trattori a sella leggeri.
+- m.[^205] esecuzione della riduzione delle emissioni di CO<sub>2</sub> delle automobili, degli autofurgoni e dei trattori a sella leggeri.
 
 ### Contenuto
 
@@ -1629,12 +1629,12 @@ Le seguenti autorità trattano i dati del SIAC:
 I servizi qui appresso possono accedere mediante procedura di richiamo ai seguenti dati:
 
 - a. le autorità di polizia, per quanto attiene ai dati di cui necessitano per il controllo dell’autorizzazione a condurre e dell’ammissione alla circolazione, per l’identificazione del detentore e del suo assicuratore e per la ricerca di veicoli;
-- b. le autorità doganali, per quanto attiene ai dati di cui necessitano per il controllo dell’autorizzazione a condurre e dell’ammissione alla circolazione, per il controllo dello sdoganamento e dell’imposizione secondo la legge federale del 21 giugno 1996[^205] sull’imposizione degli autoveicoli e per la ricerca di veicoli;
+- b. le autorità doganali, per quanto attiene ai dati di cui necessitano per il controllo dell’autorizzazione a condurre e dell’ammissione alla circolazione, per il controllo dello sdoganamento e dell’imposizione secondo la legge federale del 21 giugno 1996[^206] sull’imposizione degli autoveicoli e per la ricerca di veicoli;
 - c. le autorità incaricate del perseguimento penale e le autorità giudiziarie, nell’ambito di procedimenti relativi a infrazioni alla legislazione sulla circolazione stradale, per quanto attiene ai dati relativi alle autorizzazioni a condurre e ai provvedimenti amministrativi;
 - d. le autorità federali e cantonali competenti per gli esami dei veicoli e i servizi incaricati dell’esecuzione degli esami ufficiali dei veicoli, per quanto attiene ai dati relativi all’immatricolazione e ai tipi di veicoli;
 - e. l’Ufficio federale di statistica, per quanto attiene ai dati relativi ai veicoli;
 - f. l’Ufficio federale dei trasporti, nell’ambito del rilascio di autorizzazioni a esercitare le professioni di trasportatore su strada, per quanto attiene ai dati relativi all’immatricolazione dei veicoli e ai provvedimenti amministrativi;
-- g.[^206] l’Ufficio federale dell’energia, per l’esecuzione della riduzione delle emissioni di CO<sub>2</sub> delle automobili, degli autofurgoni e dei trattori a sella leggeri, per quanto attiene ai dati relativi ai veicoli a motore
+- g.[^207] l’Ufficio federale dell’energia, per l’esecuzione della riduzione delle emissioni di CO<sub>2</sub> delle automobili, degli autofurgoni e dei trattori a sella leggeri, per quanto attiene ai dati relativi ai veicoli a motore
 - h. l’Ufficio nazionale di assicurazione e il Fondo nazionale di garanzia, per quanto attiene ai dati necessari per l’adempimento dei loro compiti pubblici (art. 74 e 76);
 - i. le autorità straniere competenti per il rilascio di carte del conducente, per quanto attiene ai dati relativi a tali carte;
 - j. gli organi stranieri incaricati del controllo della durata del lavoro e del riposo dei conducenti professionali di veicoli a motore, per quanto attiene allo stato delle carte del conducente.
@@ -1788,7 +1788,7 @@ Gestisce, in collaborazione con i Cantoni, un sistema d’informazione sui contr
 - a. un sistema per la rilevazione dei controlli della circolazione stradale (sistema di rilevazione);
 - b. un sistema per la valutazione dei controlli della circolazione stradale (sistema di valutazione).
 
-<sup>3</sup> I Cantoni immettono nel sistema di rilevazione i dati raccolti nell’ambito dei controlli della circolazione stradale.[^207]
+<sup>3</sup> I Cantoni immettono nel sistema di rilevazione i dati raccolti nell’ambito dei controlli della circolazione stradale.[^208]
 
 <sup>4</sup> Il Consiglio federale può obbligare altri servizi a immettere i dati relativi ai controlli della circolazione stradale, se questo favorisce l’adempimento dei compiti di cui all’articolo 89*p*.
 
@@ -1801,9 +1801,10 @@ Il sistema d’informazione serve all’adempimento dei seguenti compiti:
 - a. per mezzo del sistema di rilevazione: fornire assistenza alle autorità competenti nell’ambito dell’esecuzione di procedimenti amministrativi e penali contro conducenti di veicoli;
 - b.
   per mezzo del sistema di valutazione:
-  - 1. stilare le relazioni in virtù dell’accordo del 21 giugno 1999[^208] fra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia,
-  - 2. gestire e analizzare i dati relativi ai controlli della circolazione stradale,
-  - 3. elaborare le basi per la politica della sicurezza stradale.
+  - 1. stilare le relazioni in virtù dell’accordo del 21 giugno 1999[^209] fra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia,
+
+- 2. gestire e analizzare i dati relativi ai controlli della circolazione stradale,
+- 3. elaborare le basi per la politica della sicurezza stradale.
 
 ### Contenuto
 
@@ -1863,7 +1864,7 @@ Il Consiglio federale disciplina:
 
 ## Infrazione alle norme della circolazione
 
-###### Art. 90[^209]
+###### Art. 90[^210]
 
 <sup>1</sup> È punito con la multa chiunque contravviene alle norme della circolazione contenute nella presente legge o nelle prescrizioni d’esecuzione del Consiglio federale.
 
@@ -1880,11 +1881,11 @@ Il capoverso 3 è in ogni caso applicabile se la velocità massima consentita è
 - c. di almeno 60 km/h dove la velocità massima consentita è di 80 km/h;
 - d. di almeno 80 km/h dove la velocità massima consentita è più di 80 km/h.
 
-<sup>5</sup> L’articolo 237 numero 2 del Codice penale[^210] non è applicabile in questi casi.
+<sup>5</sup> L’articolo 237 numero 2 del Codice penale[^211] non è applicabile in questi casi.
 
 ## Confisca e realizzazione di veicoli a motore
 
-###### Art. 90a[^211]
+###### Art. 90a[^212]
 
 <sup>1</sup>
 
@@ -1897,7 +1898,7 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 ## Guida in stato di inattitudine e violazione del divieto di guidare sotto l’influsso dell’alcol
 
-###### Art. 91[^212]
+###### Art. 91[^213]
 
 <sup>1</sup>
 
@@ -1911,12 +1912,12 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 È punito con una pena detentiva sino a tre anni o una pena pecuniaria chiunque:
 
-- a. conduce un veicolo a motore in stato di ebrietà con una concentrazione qualificata di alcol nell’alito o nel sangue[^213];
+- a. conduce un veicolo a motore in stato di ebrietà con una concentrazione qualificata di alcol nell’alito o nel sangue[^214];
 - b. conduce un veicolo a motore in stato di inattitudine alla guida per altri motivi.
 
 ## Elusione di provvedimenti per accertare l’inattitudine alla guida
 
-###### Art. 91a[^214]
+###### Art. 91a[^215]
 
 <sup>1</sup> È punito con una pena detentiva sino a tre anni o con una pena pecuniaria il conducente di un veicolo a motore che intenzionalmente si oppone o si sottrae a una prova del sangue, a un’analisi dell’alito o a un altro esame preliminare disciplinato dal Consiglio federale, che è stato ordinato o che si doveva supporre lo sarebbe stato, o a una visita di controllo medico completiva, oppure elude lo scopo di tali provvedimenti.
 
@@ -1924,7 +1925,7 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 ## Inosservanza dei doveri in caso d’incidente
 
-###### Art. 92[^215]
+###### Art. 92[^216]
 
 <sup>1</sup> È punito con la multa chiunque, in caso d’incidente, non osserva i doveri impostigli dalla presente legge.
 
@@ -1932,7 +1933,7 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 ## Stato difettoso dei veicoli
 
-###### Art. 93[^216]
+###### Art. 93[^217]
 
 <sup>1</sup> È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, intenzionalmente, compromette la sicurezza di un veicolo, in modo che ne risulti un pericolo d’incidente. Se l’autore ha agito per negligenza, è punito con la multa.
 
@@ -1945,7 +1946,7 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 ## Furto d’uso di un veicolo
 
-###### Art. 94[^217]
+###### Art. 94[^218]
 
 <sup>1</sup>
 
@@ -1960,11 +1961,11 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 <sup>4</sup> È punito con la multa chiunque utilizza un velocipede senza averne diritto. Se l’autore è un congiunto o un membro della comunione domestica del possessore, il perseguimento penale è promosso solo a querela di parte.
 
-<sup>5</sup> L’articolo 141 del Codice penale[^218] non è applicabile in questi casi.
+<sup>5</sup> L’articolo 141 del Codice penale[^219] non è applicabile in questi casi.
 
 ## Guida senza autorizzazione
 
-###### Art. 95[^219]
+###### Art. 95[^220]
 
 <sup>1</sup>
 
@@ -1995,7 +1996,7 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 ## Guida senza licenza di circolazione, senza autorizzazione o senza assicurazione per la responsabilità civile
 
-###### Art. 96[^220]
+###### Art. 96[^221]
 
 <sup>1</sup>
 
@@ -2005,19 +2006,19 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 - b. senza permesso, effettua viaggi subordinati dalla presente legge a un permesso speciale;
 - c. non osserva le limitazioni o le altre condizioni, in particolare circa il peso totale ammesso del veicolo, cui la licenza di circolazione o l’autorizzazione è subordinata in virtù della presente legge o nel singolo caso.
 
-<sup>2</sup> È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque conduce un veicolo a motore sebbene sappia o dovrebbe sapere, prestando tutta l’attenzione richiesta dalle circostanze, che non sussiste la prescritta assicurazione per la responsabilità civile. Nei casi di lieve gravità, il colpevole è punito con una pena pecuniaria.[^221]
+<sup>2</sup> È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque conduce un veicolo a motore sebbene sappia o dovrebbe sapere, prestando tutta l’attenzione richiesta dalle circostanze, che non sussiste la prescritta assicurazione per la responsabilità civile. Nei casi di lieve gravità, il colpevole è punito con una pena pecuniaria.[^222]
 
 <sup>3</sup> Le stesse pene sono comminate al detentore o alla persona che dispone del veicolo in sua vece, se è a conoscenza dell’infrazione o dovrebbe esserne a conoscenza, prestando tutta l’attenzione richiesta dalle circostanze.
 
 ## Abuso della licenza e delle targhe
 
-###### Art. 97[^222]
+###### Art. 97[^223]
 
 <sup>1</sup>
 
 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque:
 
-- a.[^223] usa licenze o targhe di controllo che non sono state rilasciate per lui né per il suo veicolo;
+- a.[^224] usa licenze o targhe di controllo che non sono state rilasciate per lui né per il suo veicolo;
 - b. nonostante un avvertimento dell’autorità, non restituisce le licenze o le targhe di controllo che non sono più valide o che sono state revocate;
 - c. cede a terzi l’uso di licenze o di targhe di controllo che non sono state rilasciate per essi né per i loro veicoli;
 - d. dando informazioni non esatte, dissimulando fatti importanti o presentando certificati falsi, ottiene fraudolentemente una licenza o un permesso;
@@ -2025,11 +2026,11 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 - f. usa targhe di controllo alterate o contraffatte;
 - g. intenzionalmente, si appropria illecitamente di targhe di controllo allo scopo di usarle egli stesso o di cederne l’uso a terzi.
 
-<sup>2</sup> Le disposizioni speciali del Codice penale[^224] non sono applicabili a questi casi.
+<sup>2</sup> Le disposizioni speciali del Codice penale[^225] non sono applicabili a questi casi.
 
 ## Segnali e demarcazioni
 
-###### Art. 98[^225]
+###### Art. 98[^226]
 
 È punito con la multa, chiunque:
 
@@ -2040,14 +2041,14 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 ## Segnalazione di controlli della circolazione
 
-###### Art. 98a[^226]
+###### Art. 98a[^227]
 
 <sup>1</sup>
 
 È punito con la multa, chiunque:
 
 - a. importa, pubblicizza, cede, vende nonché consegna o mette a disposizione in qualsiasi altro modo, monta o trasporta a bordo di veicoli, fissa su questi ultimi o usa in qualsiasi altro modo apparecchi o dispositivi volti a ostacolare, perturbare o vanificare i controlli ufficiali della circolazione stradale;
-- b. aiuta l’autore a compiere uno degli atti di cui alla lettera a (art. 25 del Codice penale[^227]).
+- b. aiuta l’autore a compiere uno degli atti di cui alla lettera a (art. 25 del Codice penale[^228]).
 
 <sup>2</sup> Gli organi di controllo sequestrano tali apparecchi o dispositivi. Il Tribunale ne ordina la confisca e la distruzione.
 
@@ -2063,7 +2064,7 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 ## Altre infrazioni
 
-###### Art. 99[^228]
+###### Art. 99[^229]
 
 1<sup>1</sup> È punito con la multa, chiunque:
 
@@ -2074,7 +2075,7 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 - e. usa illecitamente distintivi della polizia stradale;
 - f. usa illecitamente un altoparlante su un veicolo a motore;
 - g. organizza illecitamente manifestazioni sportive con veicoli a motore o velocipedi, effettua corse di prova, oppure non adotta le misure di sicurezza prescritte per le manifestazioni autorizzate di questo tipo;
-- h. a j. ...[^229]
+- h. a j. ...[^230]
 
 <sup>2</sup> È punito con una multa sino a 100 franchi il detentore che, dopo aver rilevato da un altro detentore un veicolo a motore o un rimorchio di un veicolo a motore, oppure dopo averne trasferito il luogo di stanza in un altro Cantone, non richiede tempestivamente una nuova licenza di circolazione.
 
@@ -2082,13 +2083,13 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 ###### Art. 100
 
-<sup>1.</sup> Salvo disposizione espressa e contraria della presente legge, anche la negligenza è punibile. Nei casi particolarmente lievi, il prevenuto è esentato da qualsiasi pena.[^230]
+<sup>1.</sup> Salvo disposizione espressa e contraria della presente legge, anche la negligenza è punibile. Nei casi particolarmente lievi, il prevenuto è esentato da qualsiasi pena.[^231]
 
-<sup>2.</sup> La stessa pena del conducente è comminata al datore di lavoro o al superiore che induce il conducente di un veicolo a motore a commettere un reato secondo la presente legge oppure che non lo impedisce secondo le sue possibilità.[^231] Se per l’atto commesso è comminato solo la multa, il giudice può attenuare la pena del conducente o esentare questo da ogni pena, qualora sia giustificato dalle circostanze.
+<sup>2.</sup> La stessa pena del conducente è comminata al datore di lavoro o al superiore che induce il conducente di un veicolo a motore a commettere un reato secondo la presente legge oppure che non lo impedisce secondo le sue possibilità.[^232] Se per l’atto commesso è comminato solo la multa, il giudice può attenuare la pena del conducente o esentare questo da ogni pena, qualora sia giustificato dalle circostanze.
 
 <sup>3.</sup> La persona che accompagna un allievo conducente è responsabile dei reati commessi durante gli esercizi di guida, se contravviene agli obblighi che le incombono in virtù della sua funzione. L’allievo conducente è responsabile delle infrazioni che avrebbe dovuto evitare secondo il suo grado di istruzione.
 
-<sup>4.</sup> Se durante un viaggio ufficiale urgente o necessario dal punto di vista tattico il conducente di un veicolo del servizio antincendio, del servizio sanitario, della polizia o delle dogane viola le norme o le misure speciali concernenti la circolazione, egli non è punibile se ha usato la prudenza imposta dalle circostanze. Nei viaggi ufficiali urgenti il conducente non è punibile solamente se ha usato anche gli speciali segnalatori prescritti; eccezionalmente, l’uso dei segnalatori non è necessario se ciò compromette l’adempimento del compito legale. Se il conducente non ha usato la prudenza imposta dalle circostanze oppure se durante un viaggio ufficiale urgente non ha usato gli speciali segnalatori prescritti, la pena può essere attenuata.[^232]
+<sup>4.</sup> Se durante un viaggio ufficiale urgente o necessario dal punto di vista tattico il conducente di un veicolo del servizio antincendio, del servizio sanitario, della polizia o delle dogane viola le norme o le misure speciali concernenti la circolazione, egli non è punibile se ha usato la prudenza imposta dalle circostanze. Nei viaggi ufficiali urgenti il conducente non è punibile solamente se ha usato anche gli speciali segnalatori prescritti; eccezionalmente, l’uso dei segnalatori non è necessario se ciò compromette l’adempimento del compito legale. Se il conducente non ha usato la prudenza imposta dalle circostanze oppure se durante un viaggio ufficiale urgente non ha usato gli speciali segnalatori prescritti, la pena può essere attenuata.[^233]
 
 ## Infrazioni commesse all’estero
 
@@ -2100,9 +2101,9 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 ## Rapporti con altre leggi penali
 
-###### Art. 102[^233]
+###### Art. 102[^234]
 
-<sup>1.</sup> Sono applicabili le disposizioni generali del Codice penale svizzero[^234] salvo disposizione contraria della presente legge.
+<sup>1.</sup> Sono applicabili le disposizioni generali del Codice penale svizzero[^235] salvo disposizione contraria della presente legge.
 
 <sup>2.</sup> Sono riservate le disposizioni speciali del Codice penale svizzero e la legislazione sulla polizia ferroviaria.
 
@@ -2120,15 +2121,15 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 ## Avvisi
 
-###### Art. 104[^235]
+###### Art. 104[^236]
 
 <sup>1</sup> La polizia e le autorità penali comunicano alle competenti autorità qualsiasi infrazione che può giustificare un provvedimento previsto nella presente legge.
 
 <sup>2</sup> La polizia e le autorità penali comunicano all’Ufficio federale dei trasporti ogni infrazione grave o ripetuta commessa da un’impresa di trasporto stradale attiva nel trasporto di viaggiatori o merci oppure dai suoi collaboratori contro la presente legge o contro le prescrizioni d’esecuzione del Consiglio federale.
 
-###### Art. 104a e 104b [^236]
+###### Art. 104a e 104b [^237]
 
-###### Art. 104c e 104d [^237]
+###### Art. 104c e 104d [^238]
 
 ## Imposte e tasse
 
@@ -2136,9 +2137,9 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 <sup>1</sup> È riservato il diritto dei Cantoni di istituire l’imposta sui veicoli e di riscuotere tasse. Le tasse cantonali di transito sono tuttavia vietate.
 
-<sup>2</sup> I veicoli il cui luogo di stanza è trasferito in un altro Cantone possono essere tassati dal nuovo Cantone di stanza a partire dal giorno in cui il veicolo è provvisto o avrebbe dovuto essere provvisto della licenza di circolazione e delle targhe del nuovo Cantone di stanza. Il Cantone di precedente stanza rimborsa le imposte che ha riscosso dopo detto giorno.[^238]
+<sup>2</sup> I veicoli il cui luogo di stanza è trasferito in un altro Cantone possono essere tassati dal nuovo Cantone di stanza a partire dal giorno in cui il veicolo è provvisto o avrebbe dovuto essere provvisto della licenza di circolazione e delle targhe del nuovo Cantone di stanza. Il Cantone di precedente stanza rimborsa le imposte che ha riscosso dopo detto giorno.[^239]
 
-<sup>3</sup> ... [^239]
+<sup>3</sup> ... [^240]
 
 <sup>4</sup> I Cantoni possono riscuotere imposte sui veicoli a motore della Confederazione per l’uso fuori servizio. I velocipedi della Confederazione sono esenti da qualsiasi imposta e tassa.
 
@@ -2150,29 +2151,29 @@ Il giudice può ordinare la confisca di un veicolo a motore se:
 
 ###### Art. 106
 
-<sup>1</sup> Il Consiglio federale emana le necessarie prescrizioni esecutive della presente legge e designa le autorità federali competenti per eseguirla. Può autorizzare l’USTRA a disciplinare i particolari.[^240]
+<sup>1</sup> Il Consiglio federale emana le necessarie prescrizioni esecutive della presente legge e designa le autorità federali competenti per eseguirla. Può autorizzare l’USTRA a disciplinare i particolari.[^241]
 
 <sup>2</sup> Per il rimanente, i Cantoni sono incaricati di eseguire la presente legge. Essi prendono le misure necessarie a tale scopo e designano le autorità cantonali competenti.
 
 <sup>3</sup> I Cantoni rimangono competenti a emanare prescrizioni completive sulla circolazione stradale, in quanto non concernano i veicoli a motore, i velocipedi e i veicoli ferrotranviari.
 
-<sup>4</sup> Il Consiglio federale può sottoporre a periti o a commissioni speciali problemi concernenti l’esecuzione della presente legge. ...[^241]
+<sup>4</sup> Il Consiglio federale può sottoporre a periti o a commissioni speciali problemi concernenti l’esecuzione della presente legge. ...[^242]
 
 <sup>5</sup> Il Consiglio federale è autorizzato a prendere provvisoriamente, finche la materia sia disciplinata per legge, tutte le misure imposte dai progressi tecnici nel settore della circolazione stradale e dall’esecuzione di convenzioni internazionali.
 
 <sup>6</sup> Per le persone che godono di privilegi e immunità diplomatici, il Consiglio federale può disciplinare diversamente la competenza delle autorità e prevedere le altre eccezioni alla presente legge derivanti dagli usi internazionali.
 
-<sup>7</sup> ...[^242]
+<sup>7</sup> ...[^243]
 
-<sup>8</sup> Il Consiglio federale può vietare, contingentare, sottomettere ad autorizzazione o ad altre restrizioni i viaggi di veicoli stranieri, se uno Stato estero ordina tali provvedimenti nei confronti dei veicoli svizzeri e dei loro conducenti, oppure applica loro prescrizioni di circolazione più severe rispetto a quelle applicate ai propri veicoli e loro conducenti.[^243]
+<sup>8</sup> Il Consiglio federale può vietare, contingentare, sottomettere ad autorizzazione o ad altre restrizioni i viaggi di veicoli stranieri, se uno Stato estero ordina tali provvedimenti nei confronti dei veicoli svizzeri e dei loro conducenti, oppure applica loro prescrizioni di circolazione più severe rispetto a quelle applicate ai propri veicoli e loro conducenti.[^244]
 
-<sup>9</sup> ...[^244]
+<sup>9</sup> ...[^245]
 
-<sup>10</sup> Il Consiglio federale può sottoporre ad autorizzazione determinati lavori ai veicoli, nella misura in cui lo esigano la sicurezza della circolazione o la protezione dell’ambiente. Esso fissa le esigenze poste al rilascio dell’autorizzazione e disciplina la sorveglianza.[^245]
+<sup>10</sup> Il Consiglio federale può sottoporre ad autorizzazione determinati lavori ai veicoli, nella misura in cui lo esigano la sicurezza della circolazione o la protezione dell’ambiente. Esso fissa le esigenze poste al rilascio dell’autorizzazione e disciplina la sorveglianza.[^246]
 
 ## Trattati internazionali
 
-###### Art. 106a[^246]
+###### Art. 106a[^247]
 
 <sup>1</sup>
 
@@ -2181,7 +2182,7 @@ Il Consiglio federale può concludere con gli Stati esteri trattati concernenti 
 - a. rinunciare allo scambio delle licenze di condurre in caso di cambiamento di domicilio oltre i confini nazionali;
 - b. prevedere permessi per i viaggi di veicoli svizzeri o esteri con pesi superiori a quelli stabiliti nell’articolo 9 della presente legge; esso rilascia i permessi soltanto in via eccezionale e nella misura in cui lo consentano gli interessi della sicurezza della circolazione e della protezione dell’ambiente.
 
-<sup>2</sup> Il Consiglio federale può concludere trattati internazionali concernenti la costruzione e l’equipaggiamento dei veicoli, l’equipaggiamento degli utenti dei veicoli e il riconoscimento reciproco delle relative perizie. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni può aderire agli emendamenti dei regolamenti tecnici relativi a questi trattati ove non sia necessario adattare il diritto svizzero. Può anche riprendere le modifiche degli allegati dell’Accordo del 30 settembre 1957[^247] relativo al trasporto internazionale su strada delle merci pericolose.
+<sup>2</sup> Il Consiglio federale può concludere trattati internazionali concernenti la costruzione e l’equipaggiamento dei veicoli, l’equipaggiamento degli utenti dei veicoli e il riconoscimento reciproco delle relative perizie. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni può aderire agli emendamenti dei regolamenti tecnici relativi a questi trattati ove non sia necessario adattare il diritto svizzero. Può anche riprendere le modifiche degli allegati dell’Accordo del 30 settembre 1957[^248] relativo al trasporto internazionale su strada delle merci pericolose.
 
 <sup>3</sup> Il Consiglio federale può stipulare con Stati esteri trattati concernenti lo scambio reciproco di dati relativi a detentori di veicoli, autorizzazioni a condurre e veicoli a motore, nonché l’esecuzione di pene pecuniarie o di multe in caso di infrazioni alle prescrizioni sulla circolazione stradale. I trattati possono prevedere che le pene pecuniarie o le multe non eseguibili siano trasformate in pene detentive.
 
@@ -2195,23 +2196,23 @@ Il Consiglio federale può concludere con gli Stati esteri trattati concernenti 
 
 <sup>2</sup> Esso emana le disposizioni transitorie necessarie, in particolare per adeguare alla presente legge i contratti di assicurazione per la responsabilità civile esistenti.
 
-<sup>3</sup> Sono abrogate tutte le disposizioni contrarie alla presente legge, in particolare la legge federale del 15 marzo 1932[^248] sulla circolazione degli autoveicoli e dei velocipedi.
+<sup>3</sup> Sono abrogate tutte le disposizioni contrarie alla presente legge, in particolare la legge federale del 15 marzo 1932[^249] sulla circolazione degli autoveicoli e dei velocipedi.
 
 ## Disposizione transitoria della modifica del 29 settembre 2017
 
-###### Art. 108[^249]
+###### Art. 108[^250]
 
 Per i titolari di una licenza di condurre che si sono sottoposti a una visita di controllo di un medico di fiducia secondo l’articolo 15*d* capoverso 2 del diritto anteriore l’innalzamento del limite di età a 75 anni compiuti non comporta una riduzione dell’intervallo di due anni fra le visite.
 
-Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^250] <br>art. 58 a 75, 77 a 89, 96, 97, 99 n. 4: 1° gennaio 1960[^251] <br>art. 8, 9, 93, 100, 101, 103: 1° novembre 1960[^252] <br>art. 10 cpv. 1, 2, 4, art. 95, 99 n. 3: 1° dicembre 1960[^253] <br>le rimanenti disposizioni, salvo l’art. 12: 1° gennaio 1963[^254] <br>art. 12: 1° marzo 1967[^255]
+Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^251] <br>art. 58 a 75, 77 a 89, 96, 97, 99 n. 4: 1° gennaio 1960[^252] <br>art. 8, 9, 93, 100, 101, 103: 1° novembre 1960[^253] <br>art. 10 cpv. 1, 2, 4, art. 95, 99 n. 3: 1° dicembre 1960[^254] <br>le rimanenti disposizioni, salvo l’art. 12: 1° gennaio 1963[^255] <br>art. 12: 1° marzo 1967[^256]
 
-# Disposizione finale della modifica del 23 giugno 1995[^256]
+# Disposizione finale della modifica del 23 giugno 1995[^257]
 
 <sup>1</sup> L’articolo 63 capoverso 3 lettera a modificato è applicabile a tutti i sinistri che si verificano dopo l’entrata in vigore della presente modificazione. Sono inefficaci le disposizioni del contratto d’assicurazione aventi tenore diverso.
 
 <sup>2</sup> I contratti di assicurazione devono essere adeguati all’articolo 63 capoverso 3 lettera a modificato, entro la fine dell’anno di assicurazione.
 
-# Disposizioni finali della modifica del 14 dicembre 2001[^257]
+# Disposizioni finali della modifica del 14 dicembre 2001[^258]
 
 <sup>1</sup> Le disposizioni della presente modifica si applicano al conducente che dopo l’entrata in vigore della stessa commette un’infrazione lieve, mediograve o grave delle prescrizioni sulla circolazione stradale.
 
@@ -2219,7 +2220,7 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 
 <sup>3</sup> Le disposizioni degli articoli 16*b* capoverso 2 lettera f e 16*c* capoverso 2 lettera e si applicano anche alle revoche di licenze di condurre secondo il previgente articolo 16 capoverso 3 lettera e.
 
-# Versione originaria dell’art. 25 cpv. 3 lett. e[^258]
+# Versione originaria dell’art. 25 cpv. 3 lett. e[^259]
 
 <sup>3</sup> Il Consiglio federale, consultati i Cantoni, emana prescrizioni circa:
 
@@ -2235,18 +2236,18 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^8]: Nuovo testo giusta l’art. 6 n. 2 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2000 2864; FF 1999 5092).
 [^9]: Nuovo testo giusta l’art. 63 della LF dell’8 mar. 1960 su le strade nazionali, in vigore dal 21 giu. 1960 (RU 1960 555; FF 1959 II 649).
 [^10]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^11]: Introdotto dal n. I della LF del 14 dic. 2001 (RU 2002 2767; FF 1999 3837). Nuovo testo giusta il n. 73 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
+[^11]: Introdotto dal n. I della LF del 14 dic. 2001 (RU 2002 2767; FF 1999 3837). Nuovo testo giusta l’all. n. 73 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
 [^12]: Nuovo testo giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71; FF 1986 III 185).
 [^13]: Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° feb. 2005 (RU 2002 2767, 2004 5053 art. 1 cpv. 1; FF 1999 3837).
-[^14]: Per. abrogato dal n. 73 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
-[^15]: Nuovo testo giusta il n. 4 dell’all. alla L del 13 dic. 2002 sui disabili, in vigore dal 1° gen. 2004 (RU 2003 4487; FF 2001 1477).
-[^16]: Nuovo testo del per. giusta il n. 73 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
-[^17]: Per. introdotto dal n. I della LF del 6 ott. 1989 (RU 1991 71; FF 1986 III 185). Abrogato dal n. 73 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
+[^14]: Per. abrogato dall’all. n. 73 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
+[^15]: Nuovo testo giusta l’all. n. 4 della L del 13 dic. 2002 sui disabili, in vigore dal 1° gen. 2004 (RU 2003 4487; FF 2001 1477).
+[^16]: Nuovo testo del per. giusta l’all. n. 73 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
+[^17]: Per. introdotto dal n. I della LF del 6 ott. 1989 (RU 1991 71; FF 1986 III 185). Abrogato dall’all. n. 73 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
 [^18]: Nuovo testo giusta il n. I della LF del 23 mar. 1984, in vigore dal 1° ago. 1984 (RU 1984 808; FF 1982 II 835, 1983 I 717).
 [^19]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 [^20]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013, i cpv. 1, 3 e 4 entrano in vigore il 1° lug. 2013 (RU 2012 6291; FF 2010 7455).
 [^21]: Correzione della CdR dell’AF del 27 mag. 2014, pubblicata l’11 giu. 2014 (RU 2014 1387). Concerne soltanto il testo francese.
-[^22]: Per. introdotto dal n. 4 dell’all. alla L del 13 dic. 2002 sui disabili, in vigore dal 1° gen. 2004 (RU 2003 4487; FF 2001 1477).
+[^22]: Per. introdotto dall’all. n. 4 della L del 13 dic. 2002 sui disabili, in vigore dal 1° gen. 2004 (RU 2003 4487; FF 2001 1477).
 [^23]: Nuovo testo giusta il n. I 1 della LF dell’8 ott. 1999 concernente l’Acc. fra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia, in vigore dal 1° gen. 2001 (RU 2000 2877; FF 1999 5092).
 [^24]: Nuovo testo giusta l’art. 7 della LF del 13 dic. 2013 sul corridoio di quattro metri, in vigore dal 1° giu. 2014 (RU 2014 1111; FF 2013 3185).
 [^25]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
@@ -2277,7 +2278,7 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^50]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
 [^51]: [RU 1972 734, 1996 1075, 2006 3545 art. 44 n. 4, 2012 6291 n. II, 2013 4669. RU 2017 6559 all. n. I]. Vedi ora: la legge del 18 marzo 2016 sulle multe disciplinari (RS 314.1).
 [^52]: Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2005 (RU 2002 2767, 2004 2849; FF 1999 3837).
-[^53]: Nuovo del per. testo giusta il n. 4 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^53]: Nuovo del per. testo giusta l’all. n. 4 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^54]: Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2005 (RU 2002 2767, 2004 2849; FF 1999 3837).
 [^55]: Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003 (RU 2002 2767; FF 1999 3837).
 [^56]: RS 641.81
@@ -2308,7 +2309,7 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^81]: Nuovo testo giusta il n. I della LF del 19 dic. 1997, in vigore dal 15 mag. 1998 (RU 1998 1438; FF 1997 IV 982).
 [^82]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
 [^83]: Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003, seconda parte del per. 3 in vigore il 1° feb. 2005 (RU 2002 2767, 2004 5053 art. 1 cpv. 1; FF 1999 3837).
-[^84]: Nuovo testo giusta il n. 73 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
+[^84]: Nuovo testo giusta l’all. n. 73 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
 [^85]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 [^86]: Nuovo testo giusta il n. II 12 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 [^87]: Abrogata dal n. I della LF del 1° ott. 2010, con effetto dal 1° gen. 2012 (RU 2011 4925; FF 2010 3633 3645).
@@ -2316,10 +2317,10 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^89]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° lug. 2016 (RU 2012 6291, 2015 2581; FF 2010 7455).
 [^90]: Introdotto dal n. I della LF del 6 ott. 1989 (RU 1991 71; FF 1986 III 185). Abrogato dal n. I della LF del 14 dic. 2001, con effetto dal 1° dic. 2005 (RU 2002 2767, 2004 5053 art. 1 cpv. 2; FF 1999 3837).
 [^91]: Abrogato dal n. I 23 della LF del 9 ott. 1992 concernente la riduzione di aiuti finanziari e di indennità, con effetto dal 1° gen. 1993 (RU 1993 325).
-[^92]: Nuovo testo giusta il n. 14 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^92]: Nuovo testo giusta l’all. n. 14 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
 [^93]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
-[^94]: Nuovo testo giusta il n. II 2 dell’all. alla L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
-[^95]: Introdotto dal n. II 2 dell’all. alla L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+[^94]: Nuovo testo giusta l’all. n. II 2 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+[^95]: Introdotto dall’all. n. II 2 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
 [^96]: Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2005 (RU 2002 2767, 2004 2849; FF 1999 3837).
 [^97]: RS 745.1
 [^98]: RS 744.10
@@ -2347,7 +2348,7 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^120]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° ott. 2016 (RU 2012 6291, 2015 2583; FF 2010 7455).
 [^121]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° ott. 2016 (RU 2012 6291, 2015 2583; FF 2010 7455).
 [^122]: Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° ott. 2016 (RU 2012 6291, 2015 2583; FF 2010 7455).
-[^123]: Abrogato dal n. II 21 dell’all. 1 del codice di diritto processuale penale svizzero del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^123]: Abrogato dall’all. 1 n. II 21 del codice di diritto processuale penale svizzero del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^124]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° ott. 2016 (RU 2012 6291, 2015 2583; FF 2010 7455).
 [^125]: Introdotto dal n. II 12 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° ott. 2016 (RU 2012 6291, 2015 2583; FF 2010 7455).
 [^126]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
@@ -2367,14 +2368,14 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^140]: Abrogato dal n. I della LF del 20 mar. 1975, con effetto dal 1° ago. 1975 (RU 1975 1257 1857 n. III; FF 1973 II 1053).
 [^141]: RS 220
 [^142]: Nuovo testo giusta l’art. 54 n. 2 della LF del 4 ott. 1985 sul trasporto pubblico, in vigore dal 1° gen. 1987 (RU 1986 1974).
-[^143]: [RU 1986 1974, 1994 2290 n. V, 1995 3517 n. I 10 4093 all. n. 13, 1998 2856. RU 2009 5597 n. III]. Vedi ora la L del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
+[^143]: [RU 1986 1974; 1994 2290 n. V; 1995 3517 n. I 10, 4093 all. n. 13; 1998 2856. RU 2009 5597 n. III]. Vedi ora la L del 20 mar. 2009 sul trasporto di viaggiatori (RS 745.1).
 [^144]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 [^145]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 [^146]: Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
 [^147]: RS 220
 [^148]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1995 5462; FF 1995 I 29).
 [^149]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1995 5462; FF 1995 I 29). Vedi anche le disp. fin. della mod. del 23 giu. 1995 alla fine del presente testo.
-[^150]: Nuovo testo giusta il n. 26 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^150]: Nuovo testo giusta l’all. n. 26 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 [^151]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° gen. 1976 (RU 1975 1257 1857 n. III; FF 1973 II 1053).
 [^152]: RS 221.229.1
 [^153]: Secondo e terzo per. introdotti dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2015 (RU 2012 6291, 2013 4669; FF 2010 7455).
@@ -2398,88 +2399,89 @@ Data dell’entrata in vigore: <br>art. 10 cpv. 3, 104 a 107: 1° ottobre 1959[^
 [^171]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° gen. 2012 (RU 2011 4925; FF 2010 3633 3645).
 [^172]: Introdotto dal n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981 (RU 1980 1509; FF 1980 I 469). Vedi anche l’art. 108, qui di seguito.
 [^173]: Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° feb. 2003 (RU 2003 222).
-[^174]: Nuovo testo giusta il n. 10 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^174]: Nuovo testo giusta l’all. n. 10 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 [^175]: Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996 (RU 1995 5462; FF 1995 I 29).
 [^176]: Introdotto dal n. I della LF del 4 ott. 2002, in vigore dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
 [^177]: Nuova espr. giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455). Di detta mod. è tenuto conto in tutto il presente testo.
-[^178]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° gen. 2012 (RU 2011 4925; FF 2010 3633 3645).
-[^179]: Nuovo testo del per. 2 giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71; FF 1986 III 185).
-[^180]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° gen. 2012 (RU 2011 4925; FF 2010 3633 3645).
-[^181]: Abrogato dal n. 7 dell’all. alla LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, con effetto dal 1° gen. 1984 (RU 1982 1676; FF 1976 III 155).
-[^182]: Abrogato n. I della LF del 4 ott. 2002, con effetto dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
-[^183]: Introdotto dal n. I della LF del 4 ott. 2002, in vigore dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
+[^178]: Nuovo testo del per giusta l’all. 1 n. II 60 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^179]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° gen. 2012 (RU 2011 4925; FF 2010 3633 3645).
+[^180]: Nuovo testo del per. 2 giusta il n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71; FF 1986 III 185).
+[^181]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° gen. 2012 (RU 2011 4925; FF 2010 3633 3645).
+[^182]: Abrogato dall’all. n. 7 della LF del 20 mar. 1981 sull’assicurazione contro gli infortuni, con effetto dal 1° gen. 1984 (RU 1982 1676; FF 1976 III 155).
+[^183]: Abrogato n. I della LF del 4 ott. 2002, con effetto dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
 [^184]: Introdotto dal n. I della LF del 4 ott. 2002, in vigore dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
 [^185]: Introdotto dal n. I della LF del 4 ott. 2002, in vigore dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
 [^186]: Introdotto dal n. I della LF del 4 ott. 2002, in vigore dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
 [^187]: Introdotto dal n. I della LF del 4 ott. 2002, in vigore dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
-[^188]: Nuovo testo giusta il n. 10 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
-[^189]: Nuovo testo giusta il n. 4 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178, II 766, 1994 V 897, 1999 3896).
-[^190]: RS 832.20
-[^191]: Nuovo testo giusta il n. 4 dell’all. alla LF del 19 giu. 1992 sull’assicurazione militare, in vigore dal 1° gen. 1994 (RU 1993 3043; FF 1990 III 185).
-[^192]: RS 833.1
-[^193]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1993 3330, 1994 815; FF 1993 I 609).
-[^194]: Nuovo testo giusta il n. 12 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^195]: RS 220
-[^196]: Abrogato dal n. 17 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
-[^197]: Abrogato dal n. I lett. d dell’all. alla LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
-[^198]: Abrogato dal n. II 21 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^199]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^200]: Nuovo testo giusta il n. 73 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
-[^201]: Introdotto dal n. I della LF del 15 giu. 2012, Capo secondo in vigore dal 1° gen. 2013, Capo terzo in vigore dal 1° gen. 2014, Capo primo in vigore dal 1° gen. 2019 (RU 2012 6291, 2013 4669, 2018 4985; FF 2010 7455).
-[^202]: Per. non ancora in vigore.
-[^203]: RS 641.51
-[^204]: Nuovo testo giusta il n. II 10 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2019 (RU 2017 6839; FF 2013 6489).
-[^205]: RS 641.51
-[^206]: Nuovo testo giusta il n. II 10 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2019 (RU 2017 6839; FF 2013 6489).
-[^207]: La correzione della CdR dell’AF del 6 mag. 2015 concerne solo il testo francese (RU 2015 1387).
-[^208]: RS 0.740.72
-[^209]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^210]: RS 311.0
-[^211]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^212]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2014 (RU 2012 6291, 2013 4669; FF 2010 7455).
-[^213]: La disp. riguardante la concentrazione di alcol nell’alito si applica dall’entrata in vigore dell’art. 55 cpv. 3, 3bis, 6 e 6bis secondo il n. I della LF del 15 giu. 2012 e l’O dell’AF del 15 giu. 2012 concernente i valori limite di alcolemia nella circolazione stradale.
-[^214]: Introdotto dal n. I della LF del 14 dic. 2001 (RU 2002 2767, 2004 2849; FF 1999 3837). Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^215]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
+[^188]: Introdotto dal n. I della LF del 4 ott. 2002, in vigore dal 1° feb. 2003 (RU 2003 222; FF 2002 4093).
+[^189]: Nuovo testo giusta l’all. n. 10 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^190]: Nuovo testo giusta l’all. n. 4 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178, II 766, 1994 V 897, 1999 3896).
+[^191]: RS 832.20
+[^192]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 1992 sull’assicurazione militare, in vigore dal 1° gen. 1994 (RU 1993 3043; FF 1990 III 185).
+[^193]: RS 833.1
+[^194]: Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1993 3330, 1994 815; FF 1993 I 609).
+[^195]: Nuovo testo giusta l’all. n. 12 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^196]: RS 220
+[^197]: Abrogato dall’all. n. 17 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2001 (RU 2000 2355; FF 1999 2427).
+[^198]: Abrogato dall’all. n. I lett. d della LF del 18 dic. 1987 sul diritto privato internazionale, con effetto dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
+[^199]: Abrogato dall’all. 1 n. II 21 del codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^200]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
+[^201]: Nuovo testo giusta l’all. n. 73 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 1069 2197; FF 2001 3764).
+[^202]: Introdotto dal n. I della LF del 15 giu. 2012, Capo secondo in vigore dal 1° gen. 2013, Capo terzo in vigore dal 1° gen. 2014, Capo primo in vigore dal 1° gen. 2019 (RU 2012 6291, 2013 4669, 2018 4985; FF 2010 7455).
+[^203]: Per. non ancora in vigore.
+[^204]: RS 641.51
+[^205]: Nuovo testo giusta l’all. n. II 10 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2019 (RU 2017 6839; FF 2013 6489).
+[^206]: RS 641.51
+[^207]: Nuovo testo giusta l’all. n. II 10 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2019 (RU 2017 6839; FF 2013 6489).
+[^208]: La correzione della CdR dell’AF del 6 mag. 2015 concerne solo il testo francese (RU 2015 1387).
+[^209]: RS 0.740.72
+[^210]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
+[^211]: RS 311.0
+[^212]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
+[^213]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2014 (RU 2012 6291, 2013 4669; FF 2010 7455).
+[^214]: La disp. riguardante la concentrazione di alcol nell’alito si applica dall’entrata in vigore dell’art. 55 cpv. 3, 3bis, 6 e 6bis secondo il n. I della LF del 15 giu. 2012 e l’O dell’AF del 15 giu. 2012 concernente i valori limite di alcolemia nella circolazione stradale.
+[^215]: Introdotto dal n. I della LF del 14 dic. 2001 (RU 2002 2767, 2004 2849; FF 1999 3837). Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
 [^216]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
 [^217]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^218]: RS 311.0
-[^219]: Nuovo testo giusta il n. I della LF del 17 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 3267; FF 2010 3453 3463).
-[^220]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^221]: Nuovo testo giusta il n. I 22 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^222]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° gen. 2012 (RU 2011 4925; FF 2010 3633 3645).
-[^223]: Correzione dalla Commissione di redazione dell’AF del 10 dic. 2013, pubblicata il 27 dic. 2013 (RU 2013 5577).
-[^224]: RS 311.0
-[^225]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^226]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^227]: RS 311.0
-[^228]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2019 (RU 2012 6291, 2018 4985; FF 2010 7455).
-[^229]: Non ancora in vigore.
-[^230]: Nuovo testo del per. giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2005 (RU 2002 2767, 2004 2849; FF 1999 3837).
-[^231]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
-[^232]: Nuovo testo giusta il n. 4 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^233]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
-[^234]: RS 311.0
-[^235]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^236]: Introdotti dal n. I della LF del 18 giu. 1999 (RU 2000 2795; FF 1997 IV 1029). Abrogati dal n. I della LF del 15 giu. 2012, con effetto dal 1° gen. 2019 (RU 2012 6291, 2018 4985; FF 2010 7455).
-[^237]: Introdotti dal n. I della LF del 14 dic. 2001 (RU 2002 2767; FF 1999 3837). Abrogati dal n. I della LF del 15 giu. 2012, con effetto dal 1° gen. 2019 (RU 2012 6291, 2018 4985; FF 2010 7455).
-[^238]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^239]: Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° gen. 2012 (RU 2011 4925; FF 2010 3633 3645).
-[^240]: Nuovo testo del per. giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003 (RU 2002 2767; FF 1999 3837).
-[^241]: Secondo e terzo per. abrogati dal n. I della LF del 14 dic. 2001, con effetto dal 1° apr. 2003 (RU 2002 2767; FF 1999 3837).
-[^242]: Abrogato dal n. I della LF del 15 giu. 2012, con effetto dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^243]: Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
-[^244]: Introdotto dal n. I della LF del 6 ott. 1989 (RU 1991 71; FF 1986 III 185). Abrogato dal n. I della LF del 15 giu. 2012, con effetto dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^245]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1993 3330, 1994 815; FF 1993 I 609).
-[^246]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
-[^247]: RS 0.741.621
-[^248]: [CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1960 1205 art. 28 cpv. 1 n. 1, 1365 art. 4 cpv. 6, 1962 art. 99 cpv. 3]
-[^249]: Introdotto dal n. I della LF del 20 giu. 1980 (RU 1980 1509; FF 1980 I 469). Nuovo testo giusta il n. I della LF del 29 set. 2017, in vigore dal 1° gen. 2019 (RU 2018 2807; FF 2017 3163 3311).
-[^250]: N. 4 del DCF del 25 ago. 1959 (RU 1959 725).
-[^251]: Art. 61 cpv. 1 dell’O del 20 nov. 1959 (RS 741.31). Vedi nondimeno gli art. 71 cpv. 1 e 73 cpv. 1 di questa O.
-[^252]: Art. 29 cpv. 1 lett. a, art. 30 del DCF del 21 ott. 1960 (RU 1960 1205).
-[^253]: Art. 4 cpv. 1 del DCF dell’8 nov. 1960 (RU 1960 1365).
-[^254]: Art. 99 cpv. 2 dell’O del 13 nov. 1962 (RS 741.11).
-[^255]: Art. 14 cpv. 1 del DCF del 22 nov. 1966 (RU 1966 1531).
-[^256]: RU 1995 5462; FF 1995 I 29
-[^257]: RU 2002 2767, 2004 2849 5053; FF 1999 3837
-[^258]: Resta applicabile fino all’entrata in vigore dell’art. 16e della cifra I della mod. del 15 giu. 2012 (RU 2016 2307).
+[^218]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
+[^219]: RS 311.0
+[^220]: Nuovo testo giusta il n. I della LF del 17 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 3267; FF 2010 3453 3463).
+[^221]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
+[^222]: Nuovo testo giusta il n. I 22 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^223]: Nuovo testo giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° gen. 2012 (RU 2011 4925; FF 2010 3633 3645).
+[^224]: Correzione dalla Commissione di redazione dell’AF del 10 dic. 2013, pubblicata il 27 dic. 2013 (RU 2013 5577).
+[^225]: RS 311.0
+[^226]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
+[^227]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
+[^228]: RS 311.0
+[^229]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2019 (RU 2012 6291, 2018 4985; FF 2010 7455).
+[^230]: Non ancora in vigore.
+[^231]: Nuovo testo del per. giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° gen. 2005 (RU 2002 2767, 2004 2849; FF 1999 3837).
+[^232]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
+[^233]: Nuovo testo giusta l’all. n. 4 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^234]: Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
+[^235]: RS 311.0
+[^236]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
+[^237]: Introdotti dal n. I della LF del 18 giu. 1999 (RU 2000 2795; FF 1997 IV 1029). Abrogati dal n. I della LF del 15 giu. 2012, con effetto dal 1° gen. 2019 (RU 2012 6291, 2018 4985; FF 2010 7455).
+[^238]: Introdotti dal n. I della LF del 14 dic. 2001 (RU 2002 2767; FF 1999 3837). Abrogati dal n. I della LF del 15 giu. 2012, con effetto dal 1° gen. 2019 (RU 2012 6291, 2018 4985; FF 2010 7455).
+[^239]: Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
+[^240]: Abrogato dal n. I della LF del 1° ott. 2010, con effetto dal 1° gen. 2012 (RU 2011 4925; FF 2010 3633 3645).
+[^241]: Nuovo testo del per. giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003 (RU 2002 2767; FF 1999 3837).
+[^242]: Secondo e terzo per. abrogati dal n. I della LF del 14 dic. 2001, con effetto dal 1° apr. 2003 (RU 2002 2767; FF 1999 3837).
+[^243]: Abrogato dal n. I della LF del 15 giu. 2012, con effetto dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
+[^244]: Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257 1268 art. 1; FF 1973 II 1053).
+[^245]: Introdotto dal n. I della LF del 6 ott. 1989 (RU 1991 71; FF 1986 III 185). Abrogato dal n. I della LF del 15 giu. 2012, con effetto dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
+[^246]: Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1993 3330, 1994 815; FF 1993 I 609).
+[^247]: Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6291; FF 2010 7455).
+[^248]: RS 0.741.621
+[^249]: [CS 7 535, 555; RU 1948 478; 1949 II 1525 art. 4; 1960 1205 art. 28 cpv. 1 n. 1, 1365 art. 4 cpv. 6; 1962 art. 99 cpv. 3]
+[^250]: Introdotto dal n. I della LF del 20 giu. 1980 (RU 1980 1509; FF 1980 I 469). Nuovo testo giusta il n. I della LF del 29 set. 2017, in vigore dal 1° gen. 2019 (RU 2018 2807; FF 2017 3163 3311).
+[^251]: N. 4 del DCF del 25 ago. 1959 (RU 1959 725).
+[^252]: Art. 61 cpv. 1 dell’O del 20 nov. 1959 (RS 741.31). Vedi nondimeno gli art. 71 cpv. 1 e 73 cpv. 1 di questa O.
+[^253]: Art. 29 cpv. 1 lett. a, art. 30 del DCF del 21 ott. 1960 (RU 1960 1205).
+[^254]: Art. 4 cpv. 1 del DCF dell’8 nov. 1960 (RU 1960 1365).
+[^255]: Art. 99 cpv. 2 dell’O del 13 nov. 1962 (RS 741.11).
+[^256]: Art. 14 cpv. 1 del DCF del 22 nov. 1966 (RU 1966 1531).
+[^257]: RU 1995 5462; FF 1995 I 29
+[^258]: RU 2002 2767, 2004 2849 5053; FF 1999 3837
+[^259]: Resta applicabile fino all’entrata in vigore dell’art. 16e della cifra I della mod. del 15 giu. 2012 (RU 2016 2307).
