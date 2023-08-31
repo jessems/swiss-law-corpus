@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Loi du 21 juin 1996 sur l'imposition des huiles minérales (Limpmin)"
 short: "Limpmin"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20230701-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20230901-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’imposition des huiles minérales
 
 (Limpmin)
 
-du 21 juin 1996 (État le 1<sup>er</sup> juillet 2023)
+du 21 juin 1996 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -350,6 +350,8 @@ Lors de la déclaration fiscale de mélanges de carburants obtenus à partir de 
 
 <sup>2</sup> Dans les autres cas, l’autorité fiscale fixe le montant de l’impôt.
 
+<sup>2bis</sup> La fixation du montant de l’impôt peut intervenir sous la forme d’une décision individuelle automatisée selon l’art. 21 de la loi fédérale du 25 septembre 2020 sur la protection des données[^28].[^29]
+
 <sup>3</sup> La déclaration fiscale lie son auteur et sert de base à la fixation du montant de l’impôt. Le résultat d’un contrôle officiel est réservé.
 
 ###### Art. 22 Exigibilité de l’impôt
@@ -369,7 +371,7 @@ La Direction générale des douanes peut exiger des sûretés:
 - a. si la personne assujettie à l’impôt est en retard dans le paiement de l’impôt, ou
 - b. si le recouvrement de l’impôt paraît compromis pour d’autres motifs.
 
-<sup>2</sup> La décision de réquisition de sûretés est immédiatement exécutoire. Elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^28]; l’opposition à l’ordonnance de séquestre est exclue.
+<sup>2</sup> La décision de réquisition de sûretés est immédiatement exécutoire. Elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^30]; l’opposition à l’ordonnance de séquestre est exclue.
 
 ###### Art. 24 Perception subséquente et demande de restitution de l’impôt
 
@@ -475,7 +477,7 @@ Les sûretés cessent de déployer leurs effets:
 
 <sup>1</sup> Les décisions rendues en première instance par la Direction générale des douanes peuvent faire l’objet d’une réclamation dans un délai de 30 jours. Font exception les décisions de réquisition de sûretés.
 
-<sup>2</sup> Les dispositions de la procédure de recours (art. 51 ss de la LF du 20 déc. 1968 sur la procédure administrative[^29]) sont applicables par analogie à la procédure de réclamation.
+<sup>2</sup> Les dispositions de la procédure de recours (art. 51 ss de la LF du 20 déc. 1968 sur la procédure administrative[^31]) sont applicables par analogie à la procédure de réclamation.
 
 ###### Art. 35 Recours auprès des directions d’arrondissement et de la Direction générale des douanes
 
@@ -484,15 +486,15 @@ Les sûretés cessent de déployer leurs effets:
 Les décisions rendues par les bureaux de douane peuvent faire l’objet d’un recours:
 
 - a. dans un délai de 60 jours, auprès de la direction d’arrondissement, lorsqu’elles ont trait à la taxation définitive à l’importation ou à l’exportation;
-- b. dans un délai de 30 jours, auprès de la Direction générale des douanes, dans les autres cas.[^30]
+- b. dans un délai de 30 jours, auprès de la Direction générale des douanes, dans les autres cas.[^32]
 
-<sup>2</sup> Les décisions rendues en première instance par les directions d’arrondissement peuvent faire l’objet d’un recours, dans un délai de 30 jours, devant la Direction générale des douanes.[^31]
+<sup>2</sup> Les décisions rendues en première instance par les directions d’arrondissement peuvent faire l’objet d’un recours, dans un délai de 30 jours, devant la Direction générale des douanes.[^33]
 
-###### Art. 36[^32]
+###### Art. 36[^34]
 
 ###### Art. 37 Recours contre des décisions de réquisition de sûretés
 
-<sup>1</sup> …[^33]
+<sup>1</sup> …[^35]
 
 <sup>2</sup> Les recours contre des décisions de réquisition de sûretés n’ont pas d’effet suspensif.
 
@@ -502,18 +504,18 @@ Les décisions rendues par les bureaux de douane peuvent faire l’objet d’un 
 
 <sup>1</sup> Quiconque aura intentionnellement ou par négligence soustrait l’impôt, l’aura mis en péril, se sera procuré ou aura procuré à un tiers, ou aura tenté de le faire, un avantage fiscal illicite, sera puni d’une amende pouvant aller jusqu’au quintuple de
 
-l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^34] est réservée.
+l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^36] est réservée.
 
 <sup>2</sup>
 
-En cas de circonstances aggravantes, le maximum de l’amende est augmenté de moitié. En outre, une peine privative de liberté de trois ans au plus peut être prononcée.[^35] Sont réputés circonstances aggravantes:
+En cas de circonstances aggravantes, le maximum de l’amende est augmenté de moitié. En outre, une peine privative de liberté de trois ans au plus peut être prononcée.[^37] Sont réputés circonstances aggravantes:
 
 - a. le fait d’embaucher plusieurs personnes pour commettre une infraction;
 - b. le fait de commettre des infractions par métier ou par habitude.
 
 <sup>3</sup> Si le montant de l’impôt soustrait ou mis en péril ne peut être déterminé exactement, il sera évalué par l’autorité fiscale.
 
-<sup>4</sup> Si l’acte punissable constitue à la fois une mise en péril ou une soustraction de l’impôt et une infraction à d’autres lois ou ordonnances fédérales relatives à des redevances que l’OFDF est chargé de poursuivre, la peine applicable sera celle de l’infraction la plus grave; cette peine peut être augmentée de manière appropriée.[^36]
+<sup>4</sup> Si l’acte punissable constitue à la fois une mise en péril ou une soustraction de l’impôt et une infraction à d’autres lois ou ordonnances fédérales relatives à des redevances que l’OFDF est chargé de poursuivre, la peine applicable sera celle de l’infraction la plus grave; cette peine peut être augmentée de manière appropriée.[^38]
 
 ###### Art. 39 Recel de l’impôt
 
@@ -523,17 +525,17 @@ Quiconque acquiert, reçoit en don, prend en gage ou sous sa garde d’une quelc
 
 Quiconque aura omis, intentionnellement ou par négligence, de tenir la comptabilité prescrite à l’art. 31 ou ne l’aura tenue qu’imparfaitement, ou aura omis totalement ou partiellement de faire périodiquement rapport à l’autorité fiscale, sera puni de l’amende jusqu’à 10 000 francs.
 
-###### Art. 41[^37] Inobservation de prescriptions d’ordre
+###### Art. 41[^39] Inobservation de prescriptions d’ordre
 
 Quiconque enfreint, intentionnellement ou par négligence grave, une disposition de la présente loi, une disposition d’exécution, une instruction édictée en vertu de telles dispositions ou une décision individuelle faisant référence à la sanction prévue par le présent article, et puni d’une amende de 5000 francs au plus.
 
-###### Art. 42 Relation avec la loi fédérale sur le droit pénal administratif[^38]
+###### Art. 42 Relation avec la loi fédérale sur le droit pénal administratif[^40]
 
 <sup>1</sup> Les infractions sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif.
 
-<sup>2</sup> L’autorité compétente pour poursuivre et juger est l’OFDF.[^39]
+<sup>2</sup> L’autorité compétente pour poursuivre et juger est l’OFDF.[^41]
 
-###### Art. 43[^40]
+###### Art. 43[^42]
 
 # Section 10 Dispositions transitoires
 
@@ -571,7 +573,7 @@ Les demandes de remboursement pour des marchandises pouvant être admises à un 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1997[^41]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1997[^43]
 
 Annexe 1
 
@@ -778,7 +780,7 @@ Annexe 1a
 
 # Tarif de l’impôt sur le gaz naturel et le gaz liquide destinés <br>à être utilisés comme carburant
 
-| N° de <br>tarif<sup>[^42]</sup> | Désignation de la marchandise | Charge fiscale<sup>[^43]</sup> (art. 12) | Allégement fiscal (art. 12*a*) | Charge fiscale (art. 12*a*) | Impôt sur les huiles minérales | Surtaxe sur les huiles minérales |
+| N° de <br>tarif<sup>[^44]</sup> | Désignation de la marchandise | Charge fiscale<sup>[^45]</sup> (art. 12) | Allégement fiscal (art. 12*a*) | Charge fiscale (art. 12*a*) | Impôt sur les huiles minérales | Surtaxe sur les huiles minérales |
 |---|---|---|---|---|---|---|
 |  |  | fr. | fr. | fr. | fr. | fr. |
 |  |  | par 1000 kg | par 1000 kg | par 1000 kg | par 1000 kg | par 1000 kg |
@@ -812,7 +814,7 @@ Annexe 2
 
 # Modification du droit en vigueur
 
-…[^44]
+…[^46]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
@@ -841,20 +843,22 @@ Annexe 2
 [^25]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2693; FF 2006 2383 2403).
 [^26]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
 [^27]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023 (RO 2020 1269; FF 2019 5451 5575).
-[^28]: RS 281.1
-[^29]: RS 172.021
-[^30]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^31]: Nouvelle teneur selon l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
-[^32]: Abrogé par l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
-[^33]: Abrogé par l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
-[^34]: RS 313.0
-[^35]: Nouvelle teneur de la phrase selon le ch. I 8 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
-[^36]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^37]: Nouvelle teneur selon le ch. I de la L du 23 mars 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 579 581; FF 2006 4057).
-[^38]: RS 313.0
-[^39]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^40]: Abrogé par l’annexe ch. 9 de la L du 18 mars 2005 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1411; FF 2004 517).
-[^41]: ACF du 20 nov. 1996.
-[^42]: RS 632.10, annexe; conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général et ses mod. ne sont pas publiés au RO. Le tarif général est disponible sous www.ezv.admin.ch. Les mod. sont également insérées dans le tarif des douanes, qui peut être consulté sous www.tares.ch.
-[^43]: Impôt sur les huiles minérales et surtaxe sur les huiles minérales.
-[^44]: Les mod. peuvent être consultées au RO 1996 3371.
+[^28]: RS 235.1
+[^29]: Introduit par l’annexe 1 ch. II 52 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^30]: RS 281.1
+[^31]: RS 172.021
+[^32]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^33]: Nouvelle teneur selon l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
+[^34]: Abrogé par l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
+[^35]: Abrogé par l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
+[^36]: RS 313.0
+[^37]: Nouvelle teneur de la phrase selon le ch. I 8 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^38]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^39]: Nouvelle teneur selon le ch. I de la L du 23 mars 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 579 581; FF 2006 4057).
+[^40]: RS 313.0
+[^41]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^42]: Abrogé par l’annexe ch. 9 de la L du 18 mars 2005 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1411; FF 2004 517).
+[^43]: ACF du 20 nov. 1996.
+[^44]: RS 632.10, annexe; conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général et ses mod. ne sont pas publiés au RO. Le tarif général est disponible sous www.ezv.admin.ch. Les mod. sont également insérées dans le tarif des douanes, qui peut être consulté sous www.tares.ch.
+[^45]: Impôt sur les huiles minérales et surtaxe sur les huiles minérales.
+[^46]: Les mod. peuvent être consultées au RO 1996 3371.
