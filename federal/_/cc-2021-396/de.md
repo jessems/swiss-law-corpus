@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/396"
 title: "Verordnung vom 18. Juni 2021 über die konsularischen Informationssysteme des Eidgenössischen Departements für auswärtige Angelegenheiten"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-396-20220101-de-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2021-396-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,11 +12,11 @@ format: "akn"
 
 Verordnung<br>über die konsularischen Informationssysteme des Eidgenössischen Departements für auswärtige Angelegenheiten
 
-vom 18. Juni 2021 (Stand am 1. Januar 2022)
+vom 18. Juni 2021 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 6 des Bundesgesetzes vom 24. März 2000[^1]<br>über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten<br>und auf Artikel 57*h* Absatz 3 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2],
+gestützt auf Artikel 6 des Bundesgesetzes vom 24. März 2000[^1] über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten <br>und auf Artikel 57*h*<sup>ter</sup> des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2],[^3]
 
 verordnet:
 
@@ -37,7 +37,7 @@ Die KD trägt die Verantwortung für die Informationssysteme.
 Das EDAssist+ dient zur:
 
 - a. Bearbeitung von Anliegen aus der Bevölkerung;
-- b. Bearbeitung konsularischer Schutzfälle nach den Artikeln 39–49 des Auslandschweizergesetzes vom 26. September 2014[^3] (ASG);
+- b. Bearbeitung konsularischer Schutzfälle nach den Artikeln 39–49 des Auslandschweizergesetzes vom 26. September 2014[^4] (ASG);
 - c. Bearbeitung weiterer konsularischer Dienstleistungen nach den Artikeln 50–52 ASG;
 - d. Bearbeitung von Suchmeldungen vermisster Personen;
 - e. Einleitung von Massnahmen im Krisen- und Katastrophenfall;
@@ -197,7 +197,7 @@ Die KD erlässt für beide Informationssysteme ein Bearbeitungsreglement. Dieses
 
 <sup>1</sup> Die Zugriffe auf die Informationssysteme und die Bearbeitungen werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden ein Jahr aufbewahrt.
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^5]
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -205,8 +205,8 @@ Die KD erlässt für beide Informationssysteme ein Bearbeitungsreglement. Dieses
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. SAS-EDA-Verordnung vom 5. November 2014[^4];
-- 2. Verordnung vom 9. Dezember 2011[^5] über das Informationssystem EDAssist+.
+- 1. SAS-EDA-Verordnung vom 5. November 2014[^6];
+- 2. Verordnung vom 9. Dezember 2011[^7] über das Informationssystem EDAssist+.
 
 ###### Art. 27 Inkrafttreten
 
@@ -345,8 +345,8 @@ Anhang 3
 - 7. Geschlecht
 - 8. Anrede
 - 9. Nationalitäten
-- 10. Angaben zu Mitreisenden: Anrede, Name, Vorname, Geburtsdatum, Nationalitäten, Wohnort, Land, E‑Mail, Telefonnummern
-- 11. Notfalladresse: Anrede, Name, Vorname, Wohnort, Land, E‑Mail, Telefonnummern
+- 10. Angaben zu Mitreisenden: Anrede, Name, Vorname, Geburtsdatum, Nationalitäten, Wohnort, Land, E-Mail, Telefonnummern
+- 11. Notfalladresse: Anrede, Name, Vorname, Wohnort, Land, E-Mail, Telefonnummern
 - 12. Angaben zu Reiseroute/-ort: Längen-/Breitengrad, Stadt, Adresse, Ländercode, Regionalcode
 - 13. Zusatzinformation zum Reiseort
 - 14. Angaben zur Dauer der Reisen / der Aufenthalte
@@ -354,6 +354,8 @@ Anhang 3
 
 [^1]: SR 235.2
 [^2]: SR 172.010
-[^3]: SR 195.1
-[^4]: [AS 2014 3895; 2021 132 Anhang Ziff. 33]
-[^5]: [AS 2012 337; 2016 2933 Art. 17 Ziff. 1; 2021 132 Anhang Ziff. 13]
+[^3]: Fassung gemäss Anhang 2 Ziff. II 124 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^4]: SR 195.1
+[^5]: Fassung gemäss Anhang 2 Ziff. II 124 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^6]: [AS 2014 3895; 2021 132 Anhang Ziff. 33]
+[^7]: [AS 2012 337; 2016 2933 Art. 17 Ziff. 1; 2021 132 Anhang Ziff. 13]

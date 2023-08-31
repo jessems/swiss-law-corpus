@@ -3,20 +3,20 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/396"
 title: "Ordinanza del 18 giugno 2021 sui sistemi d’informazione consolare del Dipartimento federale degli affari esteri"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-396-20220101-it-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2021-396-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
 852.12
 
-Ordinanza<br>sui sistemi d’informazione consolare del Dipartimento federale degli affari esteri
+Ordinanza<br>sui sistemi d’informazione consolare<br>del Dipartimento federale degli affari esteri
 
-del 18 giugno 2021 (Stato 1° gennaio 2022)
+del 18 giugno 2021 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 6 della legge federale del 24 marzo 2000[^1] sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri;<br>visto l’articolo 57*h* capoverso 3 della legge del 21 marzo 1997[^2] <br>sull’organizzazione del Governo e dell’Amministrazione,
+visti l’articolo 6 della legge federale del 24 marzo 2000[^1] sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri;<br>visto l’articolo 57*h*<sup>ter</sup> della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione,[^3]
 
 ordina:
 
@@ -37,7 +37,7 @@ La DC è responsabile dei sistemi d’informazione.
 EDAssist+ serve per:
 
 - a. trattare le richieste della popolazione;
-- b. trattare i casi di protezione consolare secondo gli articoli 39–49 della legge del 26 settembre 2014[^3] sugli Svizzeri all’estero (LSEst);
+- b. trattare i casi di protezione consolare secondo gli articoli 39–49 della legge del 26 settembre 2014[^4] sugli Svizzeri all’estero (LSEst);
 - c. fornire altri servizi consolari secondo gli articoli 50–52 LSEst;
 - d. trattare avvisi di ricerca di persone scomparse;
 - e. avviare misure in caso di crisi o di catastrofe;
@@ -197,7 +197,7 @@ La DC emana un regolamento per ciascuno dei due sistemi d’informazione. Il reg
 
 <sup>1</sup> Gli accessi ai sistemi d’informazione e il trattamento dei dati sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per un anno.
+<sup>2</sup> I verbali sono conservati per per un anno, separatamente dal sistema in cui sono trattati i dati personali.[^5]
 
 # Sezione 6: Disposizioni finali
 
@@ -205,8 +205,8 @@ La DC emana un regolamento per ciascuno dei due sistemi d’informazione. Il reg
 
 Sono abrogati:
 
-- 1. l’ordinanza SAS-DFAE del 5 novembre 2014[^4];
-- 2. l’ordinanza del 9 dicembre 2011[^5] sul sistema d’informazione EDAssist+.
+- 1. l’ordinanza SAS-DFAE del 5 novembre 2014[^6];
+- 2. l’ordinanza del 9 dicembre 2011[^7] sul sistema d’informazione EDAssist+.
 
 ###### Art. 27 Entrata in vigore
 
@@ -345,8 +345,8 @@ Allegato 3
 - 7. Sesso
 - 8. Appellativo
 - 9. Nazionalità
-- 10. Dati sui compagni di viaggio: appellativo, cognomi, nomi, data di nascita, nazionalità, luogo di domicilio, Paese, e‑mail, numeri di telefono
-- 11. Indirizzo di emergenza: appellativo, cognomi, nomi, luogo di domicilio, Paese, e‑mail, numeri di telefono
+- 10. Dati sui compagni di viaggio: appellativo, cognomi, nomi, data di nascita, nazionalità, luogo di domicilio, Paese, e-mail, numeri di telefono
+- 11. Indirizzo di emergenza: appellativo, cognomi, nomi, luogo di domicilio, Paese, e-mail, numeri di telefono
 - 12. Dettagli relativi all’itinerario/destinazione: longitudine/latitudine, città, indirizzo, codice Paese, codice regionale
 - 13. Informazioni aggiuntive sulla destinazione
 - 14. Informazioni sulla durata del viaggio/del soggiorno
@@ -354,6 +354,8 @@ Allegato 3
 
 [^1]: RS 235.2
 [^2]: RS 172.010
-[^3]: RS 195.1
-[^4]: [RU 2014 3895; 2021 132 all. n. 33]
-[^5]: [RU 2012 337; 2016 2933 art. 17 n. 1; 2021 132 all. n. 13]
+[^3]: Nuovo testo giusta l’all. 2 cifra II n. 124 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^4]: RS 195.1
+[^5]: Nuovo testo giusta l’all. 2 cifra II n. 124 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^6]: [RU 2014 3895; 2021 132 all. n. 33]
+[^7]: [RU 2012 337; 2016 2933 art. 17 n. 1; 2021 132 all. n. 13]
