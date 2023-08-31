@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/26"
 title: "Ordinanza del 17 dicembre 2014 concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti (OIET)"
 short: "OIET"
 lang: "it"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20150201/it/xml/fedlex-data-admin-ch-eli-cc-2015-26-20150201-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-26-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le inchieste sulla sicurezza <br>in caso di eventi impr
 
 (OIET)
 
-del 17 dicembre 2014 (Stato 1° febbraio 2015)
+del 17 dicembre 2014 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -210,11 +210,11 @@ Gli eventi imprevisti nell’aviazione civile sono notificati immediatamente al 
 
 L’Ufficio svizzero della navigazione marittima, il comandante della nave, le società di armatori svizzere e le società di classificazione riconosciute dalla Svizzera notificano immediatamente al servizio notifiche gli eventi imprevisti di cui all’articolo 3 lettera c.
 
-###### Art. 19 Notifica alle autorità estere
+###### Art. 19[^16] Notifica alle autorità estere
 
 <sup>1</sup> Se un’impresa estera è coinvolta in un evento imprevisto avvenuto sul territorio svizzero, il SISI lo notifica alle autorità competenti dello Stato in cui ha sede l’impresa.
 
-<sup>2</sup> La notifica non può contenere dati personali degni di particolare protezione secondo l’articolo 3 della legge federale del 19 giugno 1992[^16] sulla protezione dei dati.
+<sup>2</sup> La notifica non può contenere dati personali degni di particolare protezione secondo l’articolo 5 lettera c della legge federale del 25 settembre 2020[^17] sulla protezione dei dati.
 
 # Sezione 4: Procedura d’inchiesta
 
@@ -320,7 +320,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 ###### Art. 31 Citazione
 
-<sup>1</sup> L’ufficio d’inchiesta può citare persone in grado di fornire informazioni utili. La forma e il contenuto della citazione si basano sull’articolo 201 del Codice di procedura penale (CPP)[^17].
+<sup>1</sup> L’ufficio d’inchiesta può citare persone in grado di fornire informazioni utili. La forma e il contenuto della citazione si basano sull’articolo 201 del Codice di procedura penale (CPP)[^18].
 
 <sup>2</sup> La citazione è notificata almeno tre giorni prima del termine stabilito. Nel determinare il giorno e l’ora della comparizione si tiene adeguatamente conto delle disponibilità delle persone da citare.
 
@@ -334,7 +334,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>3</sup> Il consenso dell’avente diritto non è necessario se vi è motivo di presumere che informazioni importanti atte a chiarire l’evento imprevisto siano celate all’ufficio d’inchiesta.
 
-<sup>4</sup> Alle perquisizioni si applicano gli articoli 245–247 nonché 248 capoversi 1, 2 e 4 CPP[^18].
+<sup>4</sup> Alle perquisizioni si applicano gli articoli 245–247 nonché 248 capoversi 1, 2 e 4 CPP[^19].
 
 <sup>5</sup> Il Tribunale amministrativo federale decide entro un mese in merito a una domanda di dissigillamento dell’ufficio d’inchiesta. La decisione è definitiva.
 
@@ -342,7 +342,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>1</sup> L’ufficio d’inchiesta può sequestrare oggetti relativi a un incidente, loro parti e altri oggetti utili all’inchiesta.
 
-<sup>2</sup> All’esecuzione dei sequestri si applicano gli articoli 264 capoversi 1 e 3, 265 capoversi 1, 2 e 4, 266 capoversi 1 e 2 nonché 267 capoversi 5 e 6 CPP[^19].
+<sup>2</sup> All’esecuzione dei sequestri si applicano gli articoli 264 capoversi 1 e 3, 265 capoversi 1, 2 e 4, 266 capoversi 1 e 2 nonché 267 capoversi 5 e 6 CPP[^20].
 
 ###### Art. 34 Esami medici
 
@@ -350,7 +350,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>2</sup> Interventi nell’integrità fisica possono essere ordinati soltanto se non arrecano dolori particolari e non compromettono la salute.
 
-<sup>3</sup> All’esecuzione degli esami medici si applica l’articolo 252 CPP[^20].
+<sup>3</sup> All’esecuzione degli esami medici si applica l’articolo 252 CPP[^21].
 
 ###### Art. 35 Autopsie
 
@@ -364,7 +364,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>1</sup> L’ufficio d’inchiesta può chiedere perizie.
 
-<sup>2</sup> Si applicano gli articoli 182, 183 capoverso 1, 184 ad eccezione dei capoversi 2 lettera f e 7, 185 ad eccezione dell’accompagnamento coattivo di cui al capoverso 4, 187, 189 e 190 CPP[^21].
+<sup>2</sup> Si applicano gli articoli 182, 183 capoverso 1, 184 ad eccezione dei capoversi 2 lettera f e 7, 185 ad eccezione dell’accompagnamento coattivo di cui al capoverso 4, 187, 189 e 190 CPP[^22].
 
 ###### Art. 37 Navigazione marittima: provvedimenti coercitivi
 
@@ -575,9 +575,9 @@ Il SISI può elaborare e pubblicare informazioni generali utili per la prevenzio
 
 Sono abrogate:
 
-- 1. l’ordinanza del 23 marzo 2011[^22] sull’organizzazione del SISI;
-- 2. l’ordinanza del 28 giugno 2000[^23] concernente le inchieste sugli infortuni;
-- 3. l’ordinanza del 23 novembre 1994[^24] concernente le inchieste sugli infortuni aeronautici e incidenti gravi.
+- 1. l’ordinanza del 23 marzo 2011[^23] sull’organizzazione del SISI;
+- 2. l’ordinanza del 28 giugno 2000[^24] concernente le inchieste sugli infortuni;
+- 3. l’ordinanza del 23 novembre 1994[^25] concernente le inchieste sugli infortuni aeronautici e incidenti gravi.
 
 ###### Art. 60 Modifica di altri atti normativi
 
@@ -595,7 +595,7 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^25]
+...[^26]
 
 [^1]: RS 742.101
 [^2]: RS 742.141.5
@@ -612,13 +612,14 @@ Le ordinanze qui appresso sono modificate come segue:
 [^13]: RS 0.742.403.12
 [^14]: RS 172.010
 [^15]: RS 311.0
-[^16]: RS 235.1
-[^17]: RS 312.0
+[^16]: Nuovo testo giusta l’all. 2 n. II 81 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^17]: RS 235.1
 [^18]: RS 312.0
 [^19]: RS 312.0
 [^20]: RS 312.0
 [^21]: RS 312.0
-[^22]: [RU 2011 4589 4573 art. 2 lett. a]
-[^23]: [RU 2000 2103 2845, 2006 4705 n. II 68, 2011 4573 art. 2 lett. b 4575]
-[^24]: [RU 1994 3037, 1995 1452, 1999 2495, 2011 4573 art. 2 lett. c 4579]
-[^25]: Le mod. possono essere consultate alla RU 2015 215.
+[^22]: RS 312.0
+[^23]: [RU 2011 4589 4573 art. 2 lett. a]
+[^24]: [RU 2000 2103 2845, 2006 4705 n. II 68, 2011 4573 art. 2 lett. b 4575]
+[^25]: [RU 1994 3037, 1995 1452, 1999 2495, 2011 4573 art. 2 lett. c 4579]
+[^26]: Le mod. possono essere consultate alla RU 2015 215.

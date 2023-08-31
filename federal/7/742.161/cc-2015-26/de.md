@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/26"
 title: "Verordnung vom 17. Dezember 2014 über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen (VSZV)"
 short: "VSZV"
 lang: "de"
-version: "2015-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20150201/de/xml/fedlex-data-admin-ch-eli-cc-2015-26-20150201-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-26-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Sicherheitsuntersuchung von Zwischenfällen <br>im Verke
 
 (VSZV)
 
-vom 17. Dezember 2014 (Stand am 1. Februar 2015)
+vom 17. Dezember 2014 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -212,11 +212,11 @@ Zwischenfälle in der Zivilluftfahrt sind der Meldestelle unverzüglich durch fo
 
 Das Schweizerische Seeschifffahrtsamt, die Schiffsführung, die schweizerischen Seereedereien sowie die von der Schweiz anerkannten Klassifikationsgesellschaften melden Zwischenfälle nach Artikel 3 Buchstabe c unverzüglich der Meldestelle.
 
-###### Art. 19 Meldung an ausländische Behörden
+###### Art. 19[^16] Meldung an ausländische Behörden
 
 <sup>1</sup> Die SUST meldet Zwischenfälle auf schweizerischem Hoheitsgebiet, an denen ausländische Unternehmen beteiligt sind, den zuständigen Behörden in den Sitzstaaten dieser Unternehmen.
 
-<sup>2</sup> Die Meldung darf keine besonders schützenswerten Personendaten nach Artikel 3 des Bundesgesetzes vom 19. Juni 1992[^16] über den Datenschutz enthalten.
+<sup>2</sup> Die Meldung darf keine besonders schützenswerten Personendaten nach Artikel 5 Buchstabe c des Datenschutzgesetzes vom 25. September 2020[^17] enthalten.
 
 # 4. Abschnitt: Untersuchungsverfahren
 
@@ -322,7 +322,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 ###### Art. 31 Vorladung
 
-<sup>1</sup> Der Untersuchungsdienst kann Personen vorladen, die sachdienliche Auskünfte geben können. Form und Inhalt der Vorladung richten sich nach Artikel 201 der Strafprozessordnung[^17] (StPO).
+<sup>1</sup> Der Untersuchungsdienst kann Personen vorladen, die sachdienliche Auskünfte geben können. Form und Inhalt der Vorladung richten sich nach Artikel 201 der Strafprozessordnung[^18] (StPO).
 
 <sup>2</sup> Die Vorladung wird mindestens drei Tage vor dem festgelegten Termin zugestellt. Bei der Festlegung des Zeitpunkts wird auf die Abkömmlichkeit der vorzuladenden Personen angemessen Rücksicht genommen.
 
@@ -336,7 +336,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>3</sup> Die Einwilligung der berechtigten Person ist nicht notwendig, wenn Anlass zur Vermutung besteht, dass dem Untersuchungsdienst wesentliche Informationen zur Aufklärung von Zwischenfällen vorenthalten werden.
 
-<sup>4</sup> Für die Durchsuchungen gelten die Artikel 245–247 sowie 248 Absätze 1, 2 und 4 StPO[^18].
+<sup>4</sup> Für die Durchsuchungen gelten die Artikel 245–247 sowie 248 Absätze 1, 2 und 4 StPO[^19].
 
 <sup>5</sup> Über ein Entsiegelungsgesuch des Untersuchungsdienstes entscheidet das Bundesverwaltungsgericht innerhalb eines Monats. Der Entscheid ist endgültig.
 
@@ -344,7 +344,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>1</sup> Der Untersuchungsdienst kann Unfallgegenstände, deren Bestandteile und weitere sachdienliche Gegenstände beschlagnahmen.
 
-<sup>2</sup> Für die Durchführung der Beschlagnahmungen gelten die Artikel 264 Absätze 1 und 3, 265 Absätze 1, 2 und 4, 266 Absätze 1 und 2 sowie 267 Absätze 5 und 6 StPO[^19].
+<sup>2</sup> Für die Durchführung der Beschlagnahmungen gelten die Artikel 264 Absätze 1 und 3, 265 Absätze 1, 2 und 4, 266 Absätze 1 und 2 sowie 267 Absätze 5 und 6 StPO[^20].
 
 ###### Art. 34 Medizinische Untersuchungen
 
@@ -352,7 +352,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>2</sup> Eingriffe in die körperliche Integrität können angeordnet werden, wenn sie weder besondere Schmerzen bereiten noch die Gesundheit gefährden.
 
-<sup>3</sup> Für die Durchführung der Untersuchungen gilt Artikel 252 StPO[^20].
+<sup>3</sup> Für die Durchführung der Untersuchungen gilt Artikel 252 StPO[^21].
 
 ###### Art. 35 Autopsien
 
@@ -366,7 +366,7 @@ Die Strafverfolgungsbehörden und die Verantwortlichen der beteiligten Unternehm
 
 <sup>1</sup> Der Untersuchungsdienst kann Gutachten einholen.
 
-<sup>2</sup> Es gelten die Artikel 182, 183 Absatz 1, 184 mit Ausnahme von Absätzen 2 Buchstabe f und 7, 185 mit Ausnahme der polizeilichen Vorführung in Absatz 4, 187, 189 und 190 StPO[^21].
+<sup>2</sup> Es gelten die Artikel 182, 183 Absatz 1, 184 mit Ausnahme von Absätzen 2 Buchstabe f und 7, 185 mit Ausnahme der polizeilichen Vorführung in Absatz 4, 187, 189 und 190 StPO[^22].
 
 ###### Art. 37 Seeschifffahrt: Zwangsmassnahmen
 
@@ -550,8 +550,8 @@ Sie stellt ihre Berichte und Zusammenfassungen in den jeweiligen Bereichen von A
 
 Sie liefert die Informationen über Zwischenfälle:
 
-- a. im Bereich der Zivilluftfahrt an die Internationale Zivilluftfahrt-Organisation (*International Civil Aviation Organization*, ICAO), die Europäische Zivilluftfahrt-Konferenz (*European Civil Aviation Conference*, ECAC) und die Europäische Agentur für Flugsicherheit (*European Aviation Safety Age**n**cy*, EASA);
-- b. im Bereich der Seeschifffahrt an die Internationale Seeschifffahrts-Organisation (*International Maritime O**r**ganization*, IMO).
+- a. im Bereich der Zivilluftfahrt an die Internationale Zivilluftfahrt-Organisation (*International Civil Aviation Organization*, ICAO), die Europäische Zivilluftfahrt-Konferenz (*European Civil Aviation Conference*, ECAC) und die Europäische Agentur für Flugsicherheit (*European Aviation Safety Agency*, EASA);
+- b. im Bereich der Seeschifffahrt an die Internationale Seeschifffahrts-Organisation (*International Maritime Organization*, IMO).
 
 ###### Art. 56 Informationen zur Unfallverhütung
 
@@ -577,9 +577,9 @@ Die SUST kann allgemeine sachdienliche Informationen zur Unfallverhütung erstel
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Organisationsverordnung SUST vom 23. März 2011[^22];
-- 2. Unfalluntersuchungsverordnung vom 28. Juni 2000[^23];
-- 3. Verordnung vom 23. November 1994[^24] über die Untersuchung von Flugunfällen und schweren Vorfällen.
+- 1. Organisationsverordnung SUST vom 23. März 2011[^23];
+- 2. Unfalluntersuchungsverordnung vom 28. Juni 2000[^24];
+- 3. Verordnung vom 23. November 1994[^25] über die Untersuchung von Flugunfällen und schweren Vorfällen.
 
 ###### Art. 60 Änderung anderer Erlasse
 
@@ -597,7 +597,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^25]
+…[^26]
 
 [^1]: SR 742.101
 [^2]: SR 742.141.5
@@ -614,13 +614,14 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^13]: SR 0.742.403.12
 [^14]: SR 172.010
 [^15]: SR 311.0
-[^16]: SR 235.1
-[^17]: SR 312.0
+[^16]: Fassung gemäss Anhang 2 Ziff. II 81 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^17]: SR 235.1
 [^18]: SR 312.0
 [^19]: SR 312.0
 [^20]: SR 312.0
 [^21]: SR 312.0
-[^22]: [AS 2011 4589, 2011 4573 Art. 2 Bst. a]
-[^23]: [AS 2000 2103, 2006 4705 Ziff. II 68, 2011 4573 Art. 2 Bst. b 4575]
-[^24]: [AS 1994 3037, 1999 2495, 2011 4573 Art. 2 Bst. c 4579]
-[^25]: Die Änderungen können unter AS 2015 215 konsultiert werden.
+[^22]: SR 312.0
+[^23]: [AS 2011 4589; 2011 4573 Art. 2 Bst. a]
+[^24]: [AS 2000 2103; 2006 4705 Ziff. II 68; 2011 4573 Art. 2 Bst. b, 4575]
+[^25]: [AS 1994 3037; 1999 2495; 2011 4573 Art. 2 Bst. c, 4579]
+[^26]: Die Änderungen können unter AS 2015 215 konsultiert werden.
