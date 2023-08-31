@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/786"
 title: "Ordinance of 14 November 2018 on Licensing in the Medicinal Products Sector (Medicinal Products Licensing Ordinance, MPLO)"
 short: "MPLO"
 lang: "en"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20230123/en/xml/fedlex-data-admin-ch-eli-cc-2018-786-20230123-en-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2018-786-20230901-en-xml-9.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Licensing in the Medicinal Products Sector
 
 (Medicinal Products Licensing Ordinance, MPLO)
 
-of 14 November 2018 (Status as of 23 January 2023)
+of 14 November 2018 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -811,7 +811,7 @@ They notify each other about:
 The organs responsible for enforcement are authorised to process the personal data that they require for performing all the tasks assigned to them by this Ordinance. These data include:
 
 - a. health data recorded in connection with the official market surveillance of blood and blood products (Art. 39, 58 and 59 TPA);
-- b. data on administrative and criminal proceedings and sanctions that are relevant to the assessment of licence applications, specifically in assessing whether a responsible person is appropriate for this task.
+- b.[^19] data on administrative and criminal proceedings or sanctions that are relevant to the assessment of licence applications, specifically in assessing whether a responsible person is appropriate for this task.
 
 ###### Art. 67 Operating information systems
 
@@ -825,7 +825,7 @@ The organs responsible for enforcement are authorised to process the personal da
 
 <sup>1</sup> Employees of Swissmedic have online access to the information systems to the extent necessary for them to perform their tasks.
 
-<sup>2</sup> Access to the information systems may be logged. Such logs are kept for no longer than two years.
+<sup>2</sup> Access to the information systems shall be logged. Such logs shall be kept for no longer than two years and separate from the system in which the personal data is processed.[^20]
 
 ###### Art. 69 Archiving and deletion of data
 
@@ -869,12 +869,12 @@ Annex 1
 
 - 1.
   The following guidelines apply as rules of Good Manufacturing Practice (GMP):
-  - a. Commission Directive 2003/94/EC of 8 October 2003[^19] laying down the principles and guidelines of Good Manufacturing Practice in respect of medicinal products for human use and investigational medicinal products for human use;
-  - b. Commission Directive 91/412/EEC of 23 July 1991[^20] laying down the principles and guidelines of Good Manufacturing Practice for veterinary medicinal products;
-  - c. Guide to Good Manufacturing Practice for medicinal products for human use and medicinal products for veterinary use of the European Commission (EudraLex, Volume 4)[^21];
-  - d. Principles and Guidelines for Good Manufacturing Practice in accordance with the Convention for the mutual recognition of inspections in respect of the manufacture of pharmaceutical products of 8 October 1970[^22].
-- 2. *Special provisions for medicated feedingstuffs:* Council Directive 90/167/EEC of 26 March 1990[^23] laying down the conditions governing the preparation, placing on the market and use of medicated feedingstuffs in the Community.
-- 3. *Special provisions for blood and blood products:* The Guidelines for Good Practice described in the annex to Recommendation R (95) 15 of the Council of Europe of 12 October 1995[^24] on the preparation, use and quality assurance of blood components.
+  - a. Commission Directive 2003/94/EC of 8 October 2003[^21] laying down the principles and guidelines of Good Manufacturing Practice in respect of medicinal products for human use and investigational medicinal products for human use;
+  - b. Commission Directive 91/412/EEC of 23 July 1991[^22] laying down the principles and guidelines of Good Manufacturing Practice for veterinary medicinal products;
+  - c. Guide to Good Manufacturing Practice for medicinal products for human use and medicinal products for veterinary use of the European Commission (EudraLex, Volume 4)[^23];
+  - d. Principles and Guidelines for Good Manufacturing Practice in accordance with the Convention for the mutual recognition of inspections in respect of the manufacture of pharmaceutical products of 8 October 1970[^24].
+- 2. *Special provisions for medicated feedingstuffs:* Council Directive 90/167/EEC of 26 March 1990[^25] laying down the conditions governing the preparation, placing on the market and use of medicated feedingstuffs in the Community.
+- 3. *Special provisions for blood and blood products:* The Guidelines for Good Practice described in the annex to Recommendation R (95) 15 of the Council of Europe of 12 October 1995[^26] on the preparation, use and quality assurance of blood components.
 
 Annex 2
 
@@ -882,7 +882,7 @@ Annex 2
 
 # Rules of Good Manufacturing Practice for medicinal products in small quantities
 
-The provisions of Chapters 20.1 and 20.2 of the Pharmacopoea Helvetica[^25] (Ph. Helv.) apply as rules of Good Manufacturing Practice for small quantities of medicinal products.
+The provisions of Chapters 20.1 and 20.2 of the Pharmacopoea Helvetica[^27] (Ph. Helv.) apply as rules of Good Manufacturing Practice for small quantities of medicinal products.
 
 Annex 3
 
@@ -963,13 +963,13 @@ Annex 4
 
 The following guidelines apply as rules of Good Distribution Practice (GDP):
 
-- a. European Commission Guidelines of 5 November 2013[^26] on Good Distribution Practice of medicinal products for human use;
-- b. Implementing Regulation (EU) 2021/1248<sup>[^27]</sup>;
+- a. European Commission Guidelines of 5 November 2013[^28] on Good Distribution Practice of medicinal products for human use;
+- b. Implementing Regulation (EU) 2021/1248<sup>[^29]</sup>;
 - c.
   Special provisions for active pharmaceutical ingredients:
-  - 1. European Commission Guidelines of 19 March 2015[^28] on principles of Good Distribution Practice of active substances for medicinal products for human use,
-  - 2. Implementing Regulation (EU) 2021/1280[^29];
-- c. *Special provisions for medicated feedingstuffs:* by analogy with Regulation (EU) 2019/4[^30].
+  - 1. European Commission Guidelines of 19 March 2015[^30] on principles of Good Distribution Practice of active substances for medicinal products for human use,
+  - 2. Implementing Regulation (EU) 2021/1280[^31];
+- c. *Special provisions for medicated feedingstuffs:* by analogy with Regulation (EU) 2019/4[^32].
 
 Annex 5
 
@@ -979,7 +979,7 @@ Annex 5
 
 ## 1 Evaluation of donor suitability
 
-Recommendation R (95) of the Council of Europe of 12 October 1995[^31] (incl. Appendices) on the Preparation, Use and Quality Assurance of Blood Components.
+Recommendation R (95) of the Council of Europe of 12 October 1995[^33] (incl. Appendices) on the Preparation, Use and Quality Assurance of Blood Components.
 
 ## 2 Test procedure requirements
 
@@ -1058,13 +1058,13 @@ Annex 8
 
 I
 
-The Medicinal Products Licensing Ordinance of 17 October 2001[^32] is repealed.
+The Medicinal Products Licensing Ordinance of 17 October 2001[^34] is repealed.
 
 II
 
 The ordinances listed below are amended as follows:
 
-... [^33]
+... [^35]
 
 [^1]: SR 812.21
 [^2]: SR 810.211
@@ -1084,18 +1084,20 @@ The ordinances listed below are amended as follows:
 [^16]: Amended by No III 2 of the O of 3 June 2022, in force since 1 July 2022 (AS 2022 349).
 [^17]: Council Regulation (EC) No 1236/2005 of 27 June 2005 concerning trade in certain goods which could be used for capital punishment, torture or other cruel, inhuman or degrading treatment or punishment; OJ L 200 of 30.07.2005 p. 1.
 [^18]: SR 810.305
-[^19]: OJ L 262 of 14.10.2003, p. 22.
-[^20]: OJ L 228 of 17.8.1991, p. 70.
-[^21]: The text of the guidelines can be obtained from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch or downloaded from: https://ec.europa.eu/health/documents/eudralex/vol-4_en.
-[^22]: SR 0.812.101 The text of these principles and guidelines can be obtained from the PIC/S-Secretariat, case postale 5695, CH-1211 Geneva 11, or downloaded from www.picscheme.org.
-[^23]: OJ L 92 of 7.4.1990, p. 42.
-[^24]: The text of this recommendation can be obtained from the Council of Europe, F-67075 Strasbourg (www.coe.int) or downloaded from www.edqm.eu/en/blood-transfusion-guide.
-[^25]: The Pharmacopoea Helvetica is published by Swissmedic and can be obtained from FOBL, Distribution of Federal Publications, 3003 Bern, www.bundespublikationen.admin.ch, at the conditions shown in FeeO-FedPubs (SR 172.041.11).
-[^26]: Communication of the European Commission, OJ C 343 of 23.11.2013, p. 1.
-[^27]: Commission Implementing Regulation (EU) 2021/1248 of 29 July 2021 as regards measures on good distribution practice for veterinary medicinal products in accordance with Regulation (EU) 2019/6 of the European Parliament and of the Council; Amended by OJ L 272 of 30.7.2021, p. 46.
-[^28]: Communication of the European Commission, OJ C 95 of 21.3.2015, p. 1.
-[^29]: Commission Implementing Regulation (EU) 2021/1280 of 2 August 2021 as regards measures on good distribution practice for active substances used as starting materials in veterinary medicinal products in accordance with Regulation (EU) 2019/6 of the European Parliament and of the Council; last amended by OJ L 279 of 3.8.2021, p. 1.
-[^30]: Regulation (EU) 2019/4 of the European Parliament and of the Council of 11 December 2018 on the manufacture, placing on the market and use of medicated feed, amending Regulation (EC) No 183/2005 of the European Parliament and of the Council and repealing Council Directive 90/167/EEC; last amended by OJ L 4 of 7.1.2019, p. 1.
-[^31]: The text of this recommendation can be obtained from the Council of Europe, F-67075 Strasbourg (www.coe.int) or downloaded from www.edqm.eu/en/blood-transfusion-guide.
-[^32]: [AS 2001 3399; 2004 4037 No I 2; 2006 2945; 2007 1469 Annex 4 No 40, 1847 Annex 3 No 2, 1961 Annex 7 No 1, 5651 No II 2; 2010 4031; 2015 1497 Art. 27 No 2, 1901 No II; 2016 1171 No I 3; 2017 2785, 5935 Annex No 2; 2018 3577 Annex 6 No II 3]
-[^33]: The amendments can be consulted under AS 2018 5029.
+[^19]: Amended by Annex 2 No II 98 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^20]: Amended by Annex 2 No II 98 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^21]: OJ L 262 of 14.10.2003, p. 22.
+[^22]: OJ L 228 of 17.8.1991, p. 70.
+[^23]: The text of the guidelines can be obtained from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch or downloaded from: https://ec.europa.eu/health/documents/eudralex/vol-4_en.
+[^24]: SR 0.812.101 The text of these principles and guidelines can be obtained from the PIC/S-Secretariat, case postale 5695, CH-1211 Geneva 11, or downloaded from www.picscheme.org.
+[^25]: OJ L 92 of 7.4.1990, p. 42.
+[^26]: The text of this recommendation can be obtained from the Council of Europe, F-67075 Strasbourg (www.coe.int) or downloaded from www.edqm.eu/en/blood-guide
+[^27]: The Pharmacopoea Helvetica is published by Swissmedic and can be obtained from FOBL, Distribution of Federal Publications, 3003 Bern, www.bundespublikationen.admin.ch, at the conditions shown in FeeO-FedPubs (SR 172.041.11).
+[^28]: Communication of the European Commission, OJ C 343 of 23.11.2013, p. 1.
+[^29]: Commission Implementing Regulation (EU) 2021/1248 of 29 July 2021 as regards measures on good distribution practice for veterinary medicinal products in accordance with Regulation (EU) 2019/6 of the European Parliament and of the Council; Amended by OJ L 272 of 30.7.2021, p. 46.
+[^30]: Communication of the European Commission, OJ C 95 of 21.3.2015, p. 1.
+[^31]: Commission Implementing Regulation (EU) 2021/1280 of 2 August 2021 as regards measures on good distribution practice for active substances used as starting materials in veterinary medicinal products in accordance with Regulation (EU) 2019/6 of the European Parliament and of the Council; last amended by OJ L 279 of 3.8.2021, p. 1.
+[^32]: Regulation (EU) 2019/4 of the European Parliament and of the Council of 11 December 2018 on the manufacture, placing on the market and use of medicated feed, amending Regulation (EC) No 183/2005 of the European Parliament and of the Council and repealing Council Directive 90/167/EEC; last amended by OJ L 4 of 7.1.2019, p. 1.
+[^33]: The text of this recommendation can be obtained from the Council of Europe, F-67075 Strasbourg (www.coe.int) or downloaded from ww.edqm.eu/en/blood-guide
+[^34]: [AS 2001 3399; 2004 4037 No I 2; 2006 2945; 2007 1469 Annex 4 No 40, 1847 Annex 3 No 2, 1961 Annex 7 No 1, 5651 No II 2; 2010 4031; 2015 1497 Art. 27 No 2, 1901 No II; 2016 1171 No I 3; 2017 2785, 5935 Annex No 2; 2018 3577 Annex 6 No II 3]
+[^35]: The amendments can be consulted under AS 2018 5029.
