@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/72"
 title: "Verordnung vom 6. September 2006 über Massnahmen zur Bekämpfung der Schwarzarbeit (Verordnung gegen die Schwarzarbeit, VOSA)"
 short: "VOSA"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/72/20080101/de/xml/fedlex-data-admin-ch-eli-cc-2007-72-20080101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/72/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2007-72-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung der Schwarzarbeit
 
 (Verordnung gegen die Schwarzarbeit, VOSA)
 
-vom 6. September 2006(Stand am 1. Januar 2008)
+vom 6. September 2006 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -103,15 +103,21 @@ Der Bund belastet seinen Kostenanteil den nachstehenden Institutionen wie folgt:
 - c. der Schweizerischen Unfallversicherungsanstalt: einen Achtel der vom Bund zu tragenden Kosten;
 - d. der Ersatzkasse nach Artikel 72 des Bundesgesetzes vom 20. März 1981[^10] über die Unfallversicherung: einen Achtel der vom Bund zu tragenden Kosten.
 
-###### Art. 9 Datenschutz (Art. 17 BGSA)
+###### Art. 9 Schutz von Personendaten[^11] (Art. 17 BGSA)
 
-<sup>1</sup> Das kantonale Kontrollorgan nach Artikel 17 Absatz 1 BGSA und die kantonalen Behörden nach Artikel 17 Absatz 2 BGSA sind befugt, die dort aufgeführten Daten einzusehen und einzugeben, zu verändern oder zu vernichten.
+<sup>1</sup> Das kantonale Kontrollorgan nach Artikel 17 Absatz 1 BGSA und die kantonalen Behörden nach Artikel 17 Absatz 2 BGSA sind befugt, die dort aufgeführten Personendaten einzusehen und einzugeben, zu verändern oder zu vernichten.[^12]
 
 <sup>2</sup> Sie sind für die Sicherheit der von ihnen bearbeiteten Personendaten verantwortlich. Sie treffen in ihrem Bereich die angemessenen technischen und organisatorischen Massnahmen zum Schutz der Personendaten gegen unbefugtes Bearbeiten.
 
 <sup>3</sup> Die Personendaten müssen fünf Jahre nach ihrer Erhebung oder, sofern zu diesem Zeitpunkt noch eine Sanktion gegen den betreffenden Arbeitgeber wirksam ist, mit Ablauf der Sanktion vernichtet werden. Vorbehalten bleiben längere Aufbewahrungsfristen anderer Gesetzgebungen.
 
 <sup>4</sup> Dritte, an die Kontrolltätigkeiten delegiert worden sind, unterstehen denselben datenschutzrechtlichen Bestimmungen wie die kantonalen Kontrollorgane und die kantonalen Behörden.
+
+###### Art. 9a[^13] Schutz von Daten juristischer Personen (Art. 17a BGSA)
+
+<sup>1</sup> Das kantonale Kontrollorgan und die kantonalen Behörden sind befugt, die in Artikel 17*a*Absätze 1 und 2 BGSA aufgeführten Daten juristischer Personen einzusehen und einzugeben, zu verändern oder zu vernichten.
+
+<sup>2</sup> Artikel 9 Absätze 2–4 gilt sinngemäss für die Daten juristischer Personen.
 
 ###### Art. 10 Änderung bisherigen Rechts
 
@@ -129,7 +135,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^11]
+…[^14]
 
 [^1]: SR 642.11
 [^2]: SR 642.14
@@ -141,4 +147,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^8]: SR 831.10
 [^9]: SR 837.0
 [^10]: SR 832.20
-[^11]: Die Änderungen können unter AS 2007 373 konsultiert werden
+[^11]: Fassung gemäss Anhang 2 Ziff. II 112 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^12]: Fassung gemäss Anhang 2 Ziff. II 112 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^13]: Eingefügt durch Anhang 2 Ziff. II 112 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^14]: Die Änderungen können unter AS 2007 373 konsultiert werden

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/72"
 title: "Ordinanza del 6 settembre 2006 concernente i provvedimenti in materia di lotta contro il lavoro nero (Ordinanza contro il lavoro nero, OLN)"
 short: "OLN"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/72/20080101/it/xml/fedlex-data-admin-ch-eli-cc-2007-72-20080101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/72/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2007-72-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i provvedimenti in materia di lotta<br>contro il lavoro
 
 (Ordinanza contro il lavoro nero, OLN)
 
-del 6 settembre 2006 (Stato 1° gennaio 2008)
+del 6 settembre 2006 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -103,15 +103,21 @@ La Confederazione addebita alle istituzioni enumerate qui di seguito la parte de
 - c. all’Istituto nazionale svizzero di assicurazione contro gli infortuni un ottavo delle spese a carico della Confederazione;
 - d. alla cassa suppletiva ai sensi dell’articolo 72 della legge federale del 20 marzo 1981[^10] sull’assicurazione contro gli infortuni un ottavo delle spese a carico della Confederazione.
 
-###### Art. 9 Protezione dei dati (art. 17 LLN)
+###### Art. 9 Protezione dei dati personali (art. 17 LLN)[^11]
 
-<sup>1</sup> L’organo cantonale di controllo di cui all’articolo 17 capoverso 1 LLN e le autorità cantonali di cui all’articolo 17 capoverso 2 LLN sono autorizzati a consultare, registrare, modificare e distruggere i dati menzionati in tali disposizioni.
+<sup>1</sup> L’organo cantonale di controllo di cui all’articolo 17 capoverso 1 LLN e le autorità cantonali di cui all’articolo 17 capoverso 2 LLN sono autorizzati a consultare, registrare, modificare e distruggere i dati personali menzionati in tali disposizioni.[^12]
 
 <sup>2</sup> Essi sono responsabili della sicurezza dei dati personali che hanno elaborato. Nei rispettivi campi, adottano le misure tecniche e organizzative appropriate per proteggere i dati personali da qualsiasi trattamento non autorizzato.
 
 <sup>3</sup> I dati personali devono essere distrutti cinque anni dopo essere stati raccolti oppure allo scadere della sanzione se al termine dei cinque anni è ancora valida una sanzione nei confronti del datore di lavoro interessato. Sono fatti salvi termini di conservazione dei dati più lunghi previsti da altre legislazioni.
 
 <sup>4</sup> I terzi a cui sono state delegate attività di controllo sottostanno alle stesse disposizioni in materia di protezione dei dati applicabili agli organi cantonali di controllo e alle autorità cantonali.
+
+###### Art. 9a[^13] Protezione dei dati di persone giuridiche (art. 17a LLN)
+
+<sup>1</sup> L’organo cantonale di controllo e le autorità cantonali di cui all’articolo 17*a* capoversi 1 e 2 LLN sono autorizzati a consultare, registrare, modificare e distruggere i dati di persone giuridiche menzionati in tali disposizioni.
+
+<sup>2</sup> L’articolo 9 capoversi 2–4 si applica per analogia ai dati delle persone giuridiche.
 
 ###### Art. 10 Modifica del diritto vigente
 
@@ -127,7 +133,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-..[^11]
+...[^14]
 
 [^1]: RS 642.11
 [^2]: RS 642.14
@@ -139,4 +145,7 @@ Allegato
 [^8]: RS 831.10
 [^9]: RS 837.0
 [^10]: RS 832.20
-[^11]: Le mod. possono essere consultate alla RU 2007 373
+[^11]: Nuovo testo giusta l’all. 2 n. II 112 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^12]: Nuovo testo giusta l’all. 2 n. II 112 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^13]: Introdotto dall’all. 2 n. II 112 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^14]: Le mod. possono essere consultate alla RU 2007 373
