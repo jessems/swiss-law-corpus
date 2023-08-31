@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordinanza del 16 marzo 2007 concernente il trapianto di organi, tessuti e cellule umani (Ordinanza sui trapianti)"
 lang: "it"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2007-280-20230801-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2007-280-20230901-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>concernente il trapianto di organi, tessuti e cellule umani
 
 (Ordinanza sui trapianti)
 
-del 16 marzo 2007 (Stato 1° agosto 2023)
+del 16 marzo 2007 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -702,13 +702,13 @@ La persona competente del coordinamento locale deve assicurare l’avvio e il co
 
 <sup>2</sup> Possono trasmettere dati non confidenziali ad autorità e istituzioni esteri nonché a organizzazioni internazionali.
 
-<sup>3</sup> Tutti i trattamenti di dati nonché i diritti delle persone i cui dati sono trattati, sono retti dalla legge federale del 19 giugno 1992[^63] sulla protezione dei dati.
+<sup>3</sup> Tutti i trattamenti di dati nonché i diritti delle persone i cui dati sono trattati sono retti dalla legge federale del 25 settembre 2020[^63] sulla protezione dei dati.[^64]
 
 ###### Art. 49 Sicurezza dei dati
 
-I servizi incaricati dell’esecuzione prendono le misure organizzative e tecniche necessarie secondo le disposizioni in materia di protezione dei dati affinché i dati personali trattati siano protetti dalla perdita e da qualsiasi trattamento o consultazione non autorizzati o da sottrazione da parte di terzi. Essi emanano segnatamente i necessari regolamenti per il trattamento dei dati secondo l’ordinanza del 14 giugno 1993[^64] relativa alla legge federale sulla protezione dei dati.
+I servizi incaricati dell’esecuzione prendono le misure organizzative e tecniche necessarie secondo le disposizioni in materia di protezione dei dati affinché i dati personali trattati siano protetti dalla perdita e da qualsiasi trattamento o consultazione non autorizzati o da sottrazione da parte di terzi. Essi emanano segnatamente i regolamenti necessari per il trattamento dei dati secondo l’ordinanza del 31 agosto 2022[^65] sulla protezione dei dati.[^66]
 
-## Sezione 2a:[^65] Delega di compiti all’Istituto svizzero per gli agenti terapeutici
+## Sezione 2a:[^67] Delega di compiti all’Istituto svizzero per gli agenti terapeutici
 
 ###### Art. 49a
 
@@ -716,9 +716,9 @@ I servizi incaricati dell’esecuzione prendono le misure organizzative e tecnic
 
 <sup>2</sup> La vigilanza include il controllo e l’adozione di provvedimenti ai sensi degli articoli 63 e 65 della legge sui trapianti.
 
-<sup>3</sup> Per l’attività di vigilanza, l’Istituto svizzero per gli agenti terapeutici riscuote emolumenti ai sensi dell’ordinanza del 2 dicembre 2011[^66] sugli emolumenti per gli agenti terapeutici.
+<sup>3</sup> Per l’attività di vigilanza, l’Istituto svizzero per gli agenti terapeutici riscuote emolumenti ai sensi dell’ordinanza del 2 dicembre 2011[^68] sugli emolumenti per gli agenti terapeutici.
 
-## Sezione 2b:[^67] Registro del servizio dei controlli postdonazione dei donatori viventi
+## Sezione 2b:[^69] Registro del servizio dei controlli postdonazione dei donatori viventi
 
 ###### Art. 49b Scopo e contenuto del registro
 
@@ -735,7 +735,7 @@ Contiene dati sui donatori viventi che:
 
 ###### Art. 49c Compiti del servizio dei controlli postdonazione
 
-<sup>1</sup> Il servizio dei controlli postdonazione, in qualità di detentore della raccolta di dati, è responsabile del registro. Risponde della sicurezza del registro e della legittimità del trattamento dei dati personali.
+<sup>1</sup> Il servizio dei controlli postdonazione, in qualità di detentore della raccolta di dati, è titolare del registro.[^70] Risponde della sicurezza del registro e della legittimità del trattamento dei dati personali.
 
 <sup>2</sup>
 
@@ -755,7 +755,7 @@ Per adempiere i loro compiti, i servizi qui appresso inseriscono online nel regi
 - a. i centri di trapianto: i dati di cui all’allegato 2 numeri 1.1, 2 e 3 lettere a e b;
 - b. il servizio dei controlli postdonazione: i dati sull’attività professionale attuale e l’autovalutazione dell’efficienza psicofisica prima del prelievo nonché i dati che il servizio genera nel quadro del controllo postoperatorio dello stato di salute dei donatori.
 
-<sup>2</sup> Il servizio dei controlli postdonazione inserisce nel registro i dati sulla donazione di cellule staminali del sangue da parte di persone viventi.
+<sup>2</sup> Il servizio dei controlli postdonazione inserisce nel registro i dati sulla donazione di cellule staminali del sangue da parte di persone viventi.<sup><br></sup>
 
 <sup>3</sup>
 
@@ -765,7 +765,7 @@ In aggiunta:
 - b.
   i centri di prelievo possono:
   - 1. inserire nel registro i dati di cui all’allegato 2 numero 1.2 lettere a–f, h e j e numero 2.2 lettere a e c,
-  - 2. integrare con i dati del controllo medico i dati registrati dai donatori di cellule staminali del sangue per il controllo postoperatorio del proprio stato di salute.[^68]
+  - 2. integrare con i dati del controllo medico i dati registrati dai donatori di cellule staminali del sangue per il controllo postoperatorio del proprio stato di salute.[^71]
 
 ###### Art. 49e Consultazione dei dati
 
@@ -793,7 +793,7 @@ Per adempiere i loro compiti, i servizi qui appresso possono consultare online n
   i centri di prelievo:
   - 1. i dati di donatori da loro inseriti nel registro,
   - 2. i dati registrati dai donatori di cellule staminali del sangue per il controllo postoperatorio del proprio stato di salute;
-- b. il servizio dei controlli postdonazione: tutti i dati.[^69]
+- b. il servizio dei controlli postdonazione: tutti i dati.[^72]
 
 ###### Art. 49f Persone autorizzate all’accesso
 
@@ -825,7 +825,7 @@ Hanno accesso online ai dati contenuti nel registro relativi alla donazione di c
   presso i centri di prelievo:
   - 1. le persone responsabili del coordinamento a livello locale,
   - 2. i medici responsabili del prelievo di cellule staminali del sangue e dei controlli postdonazione,
-  - 3. le persone responsabili della notifica di dati sulla donazione di cellule staminali del sangue da parte di persone viventi.[^70]
+  - 3. le persone responsabili della notifica di dati sulla donazione di cellule staminali del sangue da parte di persone viventi.[^73]
 
 ###### Art. 49g Comunicazione dei dati
 
@@ -835,13 +835,13 @@ Se, dopo una donazione da parte di persona vivente, i risultati degli esami indi
 
 <sup>1</sup> Le domande di accesso ai dati personali e di rettifica devono essere indirizzate al servizio dei controlli postdonazione.
 
-<sup>2</sup> L’articolo 34*m* dell’ordinanza del 16 marzo 2007[^71] sull’attribuzione di organi si applica per analogia al trattamento dei dati per scopi di ricerca.
+<sup>2</sup> L’articolo 34*m* dell’ordinanza del 16 marzo 2007[^74] sull’attribuzione di organi si applica per analogia al trattamento dei dati per scopi di ricerca.
 
 ## Sezione 3: Registro delle cellule staminali
 
 ###### Art. 50 Tenuta del registro
 
-<sup>1</sup> Trasfusione CRS Svizzera SpA (Trasfusione CRS)[^72] è incaricata della tenuta del registro delle cellule staminali secondo l’articolo 62 della legge sui trapianti.
+<sup>1</sup> Trasfusione CRS Svizzera SpA (Trasfusione CRS)[^75] è incaricata della tenuta del registro delle cellule staminali secondo l’articolo 62 della legge sui trapianti.
 
 <sup>2</sup> L’UFSP conclude un pertinente accordo con Trasfusione CRS disciplinante segnatamente anche l’indennizzo finanziario dei compiti attribuiti da parte della Confederazione.
 
@@ -849,9 +849,9 @@ Se, dopo una donazione da parte di persona vivente, i risultati degli esami indi
 
 <sup>1</sup> Trasfusione CRS elabora tutte le richieste dall’interno e dall’estero, destinate alla ricerca di cellule staminali del sangue compatibili con i tessuti di un paziente.
 
-<sup>2</sup> Coordina il prelievo, la tipizzazione dei tessuti e il trapianto di cellule staminali del sangue.[^73]
+<sup>2</sup> Coordina il prelievo, la tipizzazione dei tessuti e il trapianto di cellule staminali del sangue.[^76]
 
-<sup>3</sup> Adempie i suoi compiti secondo lo stato della scienza e della tecnica.[^74]
+<sup>3</sup> Adempie i suoi compiti secondo lo stato della scienza e della tecnica.[^77]
 
 ###### Art. 52 Obbligo di notifica
 
@@ -869,7 +869,7 @@ La notifica ha luogo in forma pseudonimizzata e include segnatamente:
 
 # Capitolo 9: Disposizioni finali
 
-###### Art. 53[^75] Adeguamento degli allegati
+###### Art. 53[^78] Adeguamento degli allegati
 
 <sup>1</sup> Il Dipartimento federale dell’interno può adeguare gli allegati 3 e 6, tenendo conto degli sviluppi internazionali, dei progressi tecnici, dell’evoluzione dei costi e del rincaro.
 
@@ -877,17 +877,17 @@ La notifica ha luogo in forma pseudonimizzata e include segnatamente:
 
 ###### Art. 54 Diritto previgente: abrogazione
 
-L’ordinanza del 26 giugno 1996[^76] concernente il controllo degli espianti è abrogata.
+L’ordinanza del 26 giugno 1996[^79] concernente il controllo degli espianti è abrogata.
 
 ###### Art. 55 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato 7.
 
-###### Art. 56[^77] Disposizioni transitorie della modifica del 18 ottobre 2017
+###### Art. 56[^80] Disposizioni transitorie della modifica del 18 ottobre 2017
 
 <sup>1</sup> Il servizio dei controlli postdonazione notifica all’istituzione comune al più tardi entro il 14 febbraio 2018 le donazioni da parte di persone viventi avvenute prima dell’entrata in vigore della modifica del 18 ottobre 2017. Esso allega alla notifica delle donazioni di organi da parte di persone viventi i dati di cui all’articolo 15*c*.
 
-<sup>2</sup> L’istituzione comune calcola per ogni donazione di organi da parte di persone viventi avvenuta prima del 1° gennaio 2012 la differenza rispetto all’importo forfettario di cui all’articolo 12*a* capoverso 1 in considerazione della speranza di vita residua attesa del donatore e delle spese annuali dei controlli postdonazione, e ne esige il pagamento. La speranza di vita residua attesa è calcolata mediante le tavole di mortalità trasversali per la Svizzera (1900–2150) dell’Ufficio federale di statistica[^78].
+<sup>2</sup> L’istituzione comune calcola per ogni donazione di organi da parte di persone viventi avvenuta prima del 1° gennaio 2012 la differenza rispetto all’importo forfettario di cui all’articolo 12*a* capoverso 1 in considerazione della speranza di vita residua attesa del donatore e delle spese annuali dei controlli postdonazione, e ne esige il pagamento. La speranza di vita residua attesa è calcolata mediante le tavole di mortalità trasversali per la Svizzera (1900–2150) dell’Ufficio federale di statistica[^81].
 
 <sup>3</sup> Le istituzioni che hanno garantito il controllo postoperatorio dello stato di salute dei donatori di organi o di cellule staminali del sangue prima dell’entrata in vigore della modifica del 18 ottobre 2017 versano al fondo per i controlli postdonazione al più tardi entro il 14 febbraio 2018 i mezzi finanziari ricevuti dagli assicuratori a tale scopo.
 
@@ -906,7 +906,7 @@ Esse presentano nel contempo al fondo per i controlli postdonazione un conteggio
 
 <sup>7</sup> L’istituzione comune versa al servizio dei controlli postdonazione i pagamenti di cui al capoverso 6 destinati alla copertura delle spese amministrative di tenuta del registro per l’anno in questione, effettuati dagli assicuratori.
 
-###### Art. 56a[^79]
+###### Art. 56a[^82]
 
 ###### Art. 57 Entrata in vigore
 
@@ -918,7 +918,7 @@ Allegato 1
 
 # Direttive
 
-Numero II. 3. nonché numero III. C–H delle Direttive medico-etiche dell’Accademia svizzera delle scienze mediche concernenti l’accertamento della morte nel contesto del trapianto di organi e della preparazione all’espianto, nella versione del 16 maggio 2017[^80].
+Numero II. 3. nonché numero III. C–H delle Direttive medico-etiche dell’Accademia svizzera delle scienze mediche concernenti l’accertamento della morte nel contesto del trapianto di organi e della preparazione all’espianto, nella versione del 16 maggio 2017[^83].
 
 Allegato 2
 
@@ -986,7 +986,7 @@ All’istituzione comune devono essere notificati i seguenti dati concernenti gl
 
 - a. se la competenza è dell’assicurazione malattie: il nome dell’assicuratore-malattie, il numero della tessera europea di assicurazione malattia o il numero della tessera d’assicurato del ricevente per l’assicurazione obbligatoria delle cure medico-sanitarie;
 - b. se la competenza è dell’assicurazione contro gli infortuni: il nome dell’assicuratore-infortuni, il numero del danno e il datore di lavoro;
-- c. se la competenza è dell’assicurazione per l’invalidità: il competente ufficio AI ai sensi dell’articolo 40 dell’ordinanza del 17 gennaio 1961[^81] sull’assicurazione per l’invalidità e il numero AVS.
+- c. se la competenza è dell’assicurazione per l’invalidità: il competente ufficio AI ai sensi dell’articolo 40 dell’ordinanza del 17 gennaio 1961[^84] sull’assicurazione per l’invalidità e il numero AVS.
 
 Allegato 3
 
@@ -1143,7 +1143,7 @@ Allegato 7
 
 # Modifica del diritto vigente
 
-…[^82]
+…[^85]
 
 [^1]: RS 810.21
 [^2]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
@@ -1208,22 +1208,25 @@ Allegato 7
 [^61]: Abrogato dall’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
 [^62]: Abrogato dall’all. 6 n. 1 dell’O del 20 set. 2013 sulle sperimentazioni cliniche, con effetto dal 1° gen. 2014 (RU 2013 3407).
 [^63]: RS 235.1
-[^64]: RS 235.11
-[^65]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^66]: RS 812.214.5
+[^64]: Nuovo testo giusta l’all. 2 n. II 92 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^65]: RS 235.11
+[^66]: Nuovo testo del per. giusta l’all. 2 n. II 92 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^67]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^68]: Introdotto dall’all. 6 n. II 3 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
-[^69]: Nuovo testo giusta l’all. 6 n. II 3 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
-[^70]: Nuovo testo giusta l’all. 6 n. II 3 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
-[^71]: RS 810.212.4
-[^72]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^73]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^74]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^75]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^76]: [RU 1996 2309; 1999 1403; 2001 1508, 3294 n. II 10; 2002 82]
+[^68]: RS 812.214.5
+[^69]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^70]: Nuovo testo giusta l’all. 2 n. II 92 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^71]: Introdotto dall’all. 6 n. II 3 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
+[^72]: Nuovo testo giusta l’all. 6 n. II 3 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
+[^73]: Nuovo testo giusta l’all. 6 n. II 3 dell’O del 23 set. 2022 concernente gli esami genetici sull’essere umano, in vigore dal 1° dic. 2022 (RU 2022 585).
+[^74]: RS 810.212.4
+[^75]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^76]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
 [^77]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
-[^78]: Le tavole di mortalità trasversali per la Svizzera (1900–2150) suddivise per anno, sesso ed età sono consultabili in tedesco e francese all’indirizzo www.ust.admin.ch ˃ Trovare statistiche > Cataloghi e banche dati > Dati > Tema: Nascite e decessi 01.04.
-[^79]: Introdotto dal n. I dell’O del 10 set. 2008 (RU 2008 4461). Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 15 nov. 2017 (RU 2017 5631).
-[^80]: Il testo delle Direttive può essere consultato gratuitamente presso l’UFSP, Divisione biomedicina, 3003 Berna. Può inoltre essere ottenuto presso l’Accademia svizzera delle scienze mediche, Laupenstrasse 7, 3001 Berna o all’indirizzo www.samw.ch > Pubblicazioni > Direttive.
-[^81]: RS 831.201
-[^82]: Le mod. possono essere consultate alla RU 2007 1961.
+[^78]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^79]: [RU 1996 2309; 1999 1403; 2001 1508, 3294 n. II 10; 2002 82]
+[^80]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5631).
+[^81]: Le tavole di mortalità trasversali per la Svizzera (1900–2150) suddivise per anno, sesso ed età sono consultabili in tedesco e francese all’indirizzo www.ust.admin.ch ˃ Trovare statistiche > Cataloghi e banche dati > Dati > Tema: Nascite e decessi 01.04.
+[^82]: Introdotto dal n. I dell’O del 10 set. 2008 (RU 2008 4461). Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 15 nov. 2017 (RU 2017 5631).
+[^83]: Il testo delle Direttive può essere consultato gratuitamente presso l’UFSP, Divisione biomedicina, 3003 Berna. Può inoltre essere ottenuto presso l’Accademia svizzera delle scienze mediche, Laupenstrasse 7, 3001 Berna o all’indirizzo www.samw.ch > Pubblicazioni > Direttive.
+[^84]: RS 831.201
+[^85]: Le mod. possono essere consultate alla RU 2007 1961.
