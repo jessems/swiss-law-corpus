@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/291"
 title: "Verordnung vom 4. Mai 2022 über In-vitro-Diagnostika (IvDV)"
 short: "IvDV"
 lang: "de"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20220526/de/xml/fedlex-data-admin-ch-eli-cc-2022-291-20220526-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2022-291-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über In-vitro-Diagnostika
 
 (IvDV)
 
-vom 4. Mai 2022 (Stand am 26. Mai 2022)
+vom 4. Mai 2022 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1041,7 +1041,7 @@ Die nachstehenden Ausdrücke der EU-IVDR[^76] und der vorliegenden Verordnung en
 
 | EU | Schweiz |
 |---|---|
-| *a. Deutsche Ausdrücke* |  |
+| a. Deutsche Ausdrücke |  |
 | Union | Schweiz |
 | Mitgliedstaat | Schweiz |
 | Drittstaat / Drittland | anderer Staat |
@@ -1055,7 +1055,7 @@ Die nachstehenden Ausdrücke der EU-IVDR[^76] und der vorliegenden Verordnung en
 | Behörde | Nach schweizerischem Recht zuständige Behörde |
 | Angehörige der Gesundheitsberufe | Gesundheitsfachpersonen |
 | Aussetzung | Suspendierung |
-| *b. Französische Ausdrücke* |  |
+| b. Französische Ausdrücke |  |
 | Union | Suisse |
 | État membre | Suisse |
 | État tiers / pays tiers | autre État |
@@ -1072,7 +1072,7 @@ Die nachstehenden Ausdrücke der EU-IVDR[^76] und der vorliegenden Verordnung en
 | autorités | autorités compétentes en vertu du droit suisse |
 | retrait des certificats | révocation des certificats |
 | retrait de la désignation | révocation de la désignation |
-| *c. Italienische Ausdrücke* |  |
+| c. Italienische Ausdrücke |  |
 | Unione | Svizzera |
 | Stato Membro | Svizzera |
 | paese terzo | altro Stato |
@@ -1118,7 +1118,7 @@ Wird in dieser Verordnung auf Bestimmungen der EU-IVDR verwiesen, die ihrerseits
 | 4. Richtlinie 2014/30/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit, ABl. L 96 vom 29.3.2014, S. 79 | Verordnung vom 25. November 2015[^79] über die elektromagnetische Verträglichkeit |
 | 5. Richtlinie 2006/42/EG des Europäischen Parlaments und des Rates vom 17. Mai 2006 über Maschinen und zur Änderung der Richtlinie 95/16/EG, ABl. L 157 vom 9.6.2006, S. 24 | Maschinenverordnung vom 2. April 2008[^80] |
 | 6. Verordnung (EU) Nr. 1025/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur europäischen Normung, zur Änderung der Richtlinien 89/686/EWG und 93/15/EWG des Rates sowie der Richtlinien 94/9/EG, 94/25/EG, 95/16/EG, 97/23/EG, 98/34/EG, 2004/22/EG, 2007/23/EG, 2009/23/EG und 2009/105/EG des Europäischen Parlaments und des Rates und zur Aufhebung des Beschlusses 87/95/EWG des Rates und des Beschlusses Nr. 1673/2006/EG des Europäischen Parlaments und des Rates, ABl. L 316 vom 14.11.2012, S. 12 | Heilmittelgesetz vom 15. Dezember 2000 und Bundesgesetz vom 6. Oktober 1995[^81] über die technischen Handelshemmnisse |
-| 7. Verordnung (EG) Nr. 45/2001 des Europäischen Parlaments und des Rates vom 18. Dezember 2000 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe und Einrichtungen der Gemeinschaft und zum freien Datenverkehr, ABl. L 8 vom 12.1.2001, S. 1 | Bundesgesetz vom 19. Juni 1992[^82] über den Datenschutz |
+| 7. Verordnung (EG) Nr. 45/2001 des Europäischen Parlaments und des Rates vom 18. Dezember 2000 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe und Einrichtungen der Gemeinschaft und zum freien Datenverkehr, ABl. L 8 vom 12.1.2001, S. 1 | Datenschutzgesetz <br>vom 25. September 2020[^82] |
 | 8. Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. L 218 vom 13.8.2008, S. 30 | Bundesgesetz vom 6. Oktober 1995 über die technischen Handelshemmnisse und Bundesgesetz vom 12. Juni 2009[^83] über die Produktesicherheit |
 | 9. Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1 | Chemikaliengesetz vom 15. Dezember 2000[^84] |
 | 10. Richtlinie 80/181/EWG des Rates vom 20. Dezember 1979 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Einheiten im Messwesen und zur Aufhebung der Richtlinie 71/354/EWG, ABl. L 39 vom 15.2.1980, S. 40 | Messgesetz vom 17. Juni 2011[^85] |
