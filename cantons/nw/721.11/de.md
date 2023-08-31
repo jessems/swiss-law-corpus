@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "721.11"
 title: "Vollzugsverordnung zum kantonalen Umweltschutzgesetz"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/229451/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231895/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12351"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 zum kantonalen Umweltschutzgesetz *
 (Kantonale Umweltschutzverordnung, kUSV)
-vom 12. Juli 2005 (Stand 1. November 2020)
+vom 12. Juli 2005 (Stand 1. September 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 59
@@ -43,10 +43,9 @@ und den Gemeinden.
 
 § 3
 
-Amt für Umwelt
+Amt für Umwelt und Energie *
 
-Das Amt für Umwelt ist die kantonale Umweltschutzfachstelle im Sinne
-des Bundesrechts.
+Das Amt für Umwelt und Energie ist die kantonale Umweltschutzfachstelle im Sinne des Bundesrechts. *
 1
 
 Es kontrolliert die Umweltschutzvorkehren von Kanton, Gemeinden,
@@ -62,9 +61,9 @@ NG 721.1
 1
 
 721.11
-Das Amt für Umwelt ist unter Vorbehalt besonderer Vorschriften zuständig für die Beratung und die fachtechnische Unterstützung der mit
-dem Vollzug der Umweltschutzgesetzgebung beauftragten Behörden
-und Privaten sowie die Information der Öffentlichkeit im kantonalen Zuständigkeitsbereich.
+Das Amt für Umwelt und Energie ist unter Vorbehalt besonderer Vorschriften zuständig für die Beratung und die fachtechnische Unterstützung der mit dem Vollzug der Umweltschutzgesetzgebung beauftragten
+Behörden und Privaten sowie die Information der Öffentlichkeit im
+kantonalen Zuständigkeitsbereich. *
 3
 
 2 Allgemeine Massnahmen
@@ -73,8 +72,9 @@ und Privaten sowie die Information der Öffentlichkeit im kantonalen Zuständigk
 Umweltbeobachtung
 
 Im Rahmen der Umweltbeobachtung bedient sich das Amt für Umwelt
-der wissenschaftlich anerkannten Methoden und hält die Ergebnisse in
-Katastern, Inventaren, Kartenwerken oder Berichten fest.
+und Energie der wissenschaftlich anerkannten Methoden und hält die
+Ergebnisse in Katastern, Inventaren, Kartenwerken oder Berichten
+fest. *
 1
 
 Alle Umweltdaten sind öffentlich, sofern nicht überwiegende Interessen
@@ -92,12 +92,11 @@ Die Landwirtschafts- und Umweltdirektion ordnet die erforderlichen zusätzlichen
 
 § 6
 
-Amt für Umwelt
+Amt für Umwelt und Energie *
 
-Das Amt für Umwelt nimmt die Aufgaben im Zusammenhang mit dem
-Katastrophenschutz im Sinne von Art. 10 des Bundesgesetzes über den
-Umweltschutz (Umweltschutzgesetz, USG)3) und mit dem Vollzug der
-Störfallverordnung4) wahr, soweit sie nicht einer anderen Instanz übertragen sind.
+Das Amt für Umwelt und Energie nimmt die Aufgaben im Zusammenhang mit dem Katastrophenschutz im Sinne von Art. 10 des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) 3) und
+mit dem Vollzug der Störfallverordnung 4) wahr, soweit sie nicht einer
+anderen Instanz übertragen sind. *
 1
 
 Es ist die zuständige Instanz im Sinne von Art. 10 des kantonalen Umweltschutzgesetzes5) und führt einen Kataster über Gefahrenpotentiale
@@ -128,9 +127,9 @@ Sie ist insbesondere zuständig für:
 1.
 die unverzügliche Weiterleitung der Meldung von Störfällen an die
 Alarmstelle des Bundes;
-2.
-das Aufgebot der kantonalen Wehrdienste nach den Alarmplänen
-auf Begehren der Orts- oder Betriebsfeuerwehr, des Feuerwehrinspektorates, der Kantonspolizei oder des Amtes für Umwelt;
+2. * das Aufgebot der kantonalen Wehrdienste nach den Alarmplänen
+auf Begehren der Orts- oder Betriebsfeuerwehr, des Feuerwehrinspektorates, der Kantonspolizei oder des Amtes für Umwelt und
+Energie;
 3.
 die unverzügliche Benachrichtigung der zuständigen Stellen;
 4.
@@ -144,7 +143,7 @@ Verhaltensanweisungen.
 Feuerwehrinspektorat
 
 Das Feuerwehrinspektorat sorgt in Zusammenarbeit mit dem Amt für
-Umwelt für die Ausbildung und die Ausrüstung der Wehrdienste.
+Umwelt und Energie für die Ausbildung und die Ausrüstung der Wehrdienste. *
 1
 
 Es ernennt Fachberaterinnen und Fachberater, deren Aufgaben und
@@ -170,7 +169,8 @@ kantonaler Amtsstellen durch diese selbst.
 
 Begutachtung
 
-Das Amt für Umwelt begutachtet den Bau und die Umnutzung von Anlagen und Betrieben im Sinne von Art. 13 des kantonalen Umweltschutzgesetzes7).
+Das Amt für Umwelt und Energie begutachtet den Bau und die Umnutzung von Anlagen und Betrieben im Sinne von Art. 13 des kantonalen
+Umweltschutzgesetzes7). *
 1
 
 6)
@@ -187,7 +187,7 @@ NG 721.1
 
 Planung
 
-Das Amt für Umwelt:
+Das Amt für Umwelt und Energie: *
 1.
 erhebt die Daten über die wichtigsten Abfallströme;
 2.
@@ -212,8 +212,8 @@ wesentlichen Abfallanlagen im Sinne von Art. 19 des kantonalen
 Umweltschutzgesetzes9).
 1
 
-Das Amt für Umwelt erteilt die Bewilligung für die Errichtung der übrigen Abfallanlagen und die Lagerung von Altwaren im Sinne von Art. 19
-und 20 des kantonalen Umweltschutzgesetzes.
+Das Amt für Umwelt und Energie erteilt die Bewilligung für die Errichtung der übrigen Abfallanlagen und die Lagerung von Altwaren im Sinne
+von Art. 19 und 20 des kantonalen Umweltschutzgesetzes. *
 2
 
 § 13
@@ -251,17 +251,15 @@ SR 814.621
 
 Elektrische und elektronische Geräte
 
-Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über
-die Rückgabe, die Rücknahme und die Entsorgung elektrischer und
-elektronischer Geräte (VREG)12).
+Das Amt für Umwelt und Energie vollzieht die Bestimmungen der Verordnung über die Rückgabe, die Rücknahme und die Entsorgung elektrischer und elektronischer Geräte (VREG)12). *
 1
 
 § 16 *
 
 Sonderabfälle
 
-Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über
-den Verkehr mit Abfällen (VeVA)13), soweit der Vollzug nicht einer anderen Instanz übertragen ist.
+Das Amt für Umwelt und Energie vollzieht die Bestimmungen der Verordnung über den Verkehr mit Abfällen (VeVA) 13), soweit der Vollzug
+nicht einer anderen Instanz übertragen ist. *
 1
 
 § 17
@@ -269,7 +267,7 @@ den Verkehr mit Abfällen (VeVA)13), soweit der Vollzug nicht einer anderen Inst
 Belastete Standorte
 1. Regierungsrat
 
-Der Regierungsrat entscheidet über Kostenbeiträge an die Sanierungskosten. Das Gesuch ist beim Amt für Umwelt einzureichen.
+Der Regierungsrat entscheidet über Kostenbeiträge an die Sanierungskosten. Das Gesuch ist beim Amt für Umwelt und Energie einzureichen. *
 1
 
 Die anrechenbaren Sanierungskosten werden nach dem Bundesrecht
@@ -293,10 +291,9 @@ verfügt die Kostenverteilung und Nutzungseinschränkungen.
 
 § 19
 
-3. Amt für Umwelt
+3. Amt für Umwelt und Energie *
 
-Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über
-die Sanierung von belasteten Standorten (Altlasten-Verordnung; AltlV)14), soweit der Vollzug nicht einer anderen Instanz übertragen ist.
+Das Amt für Umwelt und Energie vollzieht die Bestimmungen der Verordnung über die Sanierung von belasteten Standorten (Altlasten-Verordnung; AltlV)14), soweit der Vollzug nicht einer anderen Instanz übertragen ist. *
 1
 
 Es ist insbesondere zuständig für:
@@ -396,9 +393,9 @@ dämmen (Art. 10 und 15 LSV).
 
 § 24
 
-Amt für Umwelt
+Amt für Umwelt und Energie *
 
-Das Amt für Umwelt:
+Das Amt für Umwelt und Energie: *
 1.
 bewilligt Ausnahmen bei der Erschliessung kleiner Teile von Bauzonen (Art. 30 LSV19));
 2.
@@ -434,10 +431,10 @@ SR 814.49
 721.11
 § 26
 
-Amt für Umwelt
+Amt für Umwelt und Energie *
 
-Das Amt für Umwelt bewilligt den Betrieb von starken Lichtquellen im
-Sinne von Art. 32 des kantonalen Umweltschutzgesetzes 21).
+Das Amt für Umwelt und Energie bewilligt den Betrieb von starken
+Lichtquellen im Sinne von Art. 32 des kantonalen Umweltschutzgesetzes21). *
 1
 
 8 Luftreinhaltung
@@ -464,10 +461,10 @@ verlangt messtechnische Überwachungen (Art. 29 LRV).
 
 § 28
 
-Amt für Umwelt
+Amt für Umwelt und Energie *
 
-Das Amt für Umwelt vollzieht die Bestimmungen der Luftreinhalte-Verordnung24), soweit der Vollzug nicht einer anderen Instanz übertragen
-ist.
+Das Amt für Umwelt und Energie vollzieht die Bestimmungen der
+Luftreinhalte-Verordnung24), soweit der Vollzug nicht einer anderen Instanz übertragen ist. *
 1
 
 Es ist insbesondere zuständig für:
@@ -542,16 +539,11 @@ USG27).
 
 § 33
 
-Amt für Umwelt
+Amt für Umwelt und Energie *
 
-Das Amt für Umwelt vollzieht die Aufgaben im Zusammenhang mit
-dem Bodenschutz gemäss Art. 33 USG 28) und nach kantonalem Recht,
-soweit der Vollzug nicht einer anderen Instanz übertragen ist.
+Das Amt für Umwelt und Energie vollzieht die Aufgaben im Zusammenhang mit dem Bodenschutz gemäss Art. 33 USG 28) und nach kantonalem Recht, soweit der Vollzug nicht einer anderen Instanz übertragen
+ist. *
 1
-
-Es begutachtet insbesondere Terrainveränderungen ausserhalb der
-Bauzonen.
-2
 
 NG 721.1
 SR 814.01
@@ -565,13 +557,17 @@ SR 814.01
 9
 
 721.11
+Es begutachtet insbesondere Terrainveränderungen ausserhalb der
+Bauzonen.
+2
+
 10 Umweltverträglichkeit
 § 34
 
-Amt für Umwelt
+Amt für Umwelt und Energie *
 
-Das Amt für Umwelt vollzieht die Aufgaben nach der Verordnung über
-die Umweltverträglichkeitsprüfung (UVPV)29), soweit der Vollzug nicht einer anderen Instanz übertragen ist.
+Das Amt für Umwelt und Energie vollzieht die Aufgaben nach der Verordnung über die Umweltverträglichkeitsprüfung (UVPV) 29), soweit der
+Vollzug nicht einer anderen Instanz übertragen ist. *
 1
 
 § 35 *
@@ -637,11 +633,9 @@ Stufe das Verfahren nach dem Anhang massgeblich.
 12 Lenkungsabgaben
 § 40
 
-Amt für Umwelt
+Amt für Umwelt und Energie *
 
-Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über
-die Lenkungsabgabe auf flüchtigen organischen Verbindungen
-(VOCV)32).
+Das Amt für Umwelt und Energie vollzieht die Bestimmungen der Verordnung über die Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOCV)32). *
 1
 
 13 Gen- und Biotechnologie
@@ -1288,19 +1282,23 @@ Beschluss Inkrafttreten Element
 
 Änderung
 
+Fundstelle
+
 12.07.2005 01.09.2005
 
 Erlass
 
-Erstfassung A 2005, 1142
+Erstfassung
 
-Fundstelle
+A 2005, 1142
 
 16.12.2008 01.01.2009
 
 § 16
 
-totalrevidiert A 2008, 2633
+totalrevidiert
+
+A 2008, 2633
 
 16.12.2008 01.01.2009
 
@@ -1308,29 +1306,39 @@ totalrevidiert A 2008, 2633
 
 geändert
 
+A 2008, 2633
+
 16.12.2008 01.01.2009
 
 § 21
 
-aufgehoben A 2008, 2633
+aufgehoben
+
+A 2008, 2633
 
 16.12.2008 01.01.2009
 
 § 22
 
-totalrevidiert A 2008, 2633
+totalrevidiert
+
+A 2008, 2633
 
 16.12.2008 01.01.2009
 
 § 24 Abs. 1, 5.
 
-aufgehoben A 2008, 2633
+aufgehoben
+
+A 2008, 2633
 
 16.12.2008 01.01.2009
 
 § 25
 
-totalrevidiert A 2008, 2633
+totalrevidiert
+
+A 2008, 2633
 
 16.12.2008 01.01.2009
 
@@ -1338,41 +1346,55 @@ totalrevidiert A 2008, 2633
 
 geändert
 
+A 2008, 2633
+
 16.12.2008 01.01.2009
 
 § 35
 
-totalrevidiert A 2008, 2633
+totalrevidiert
+
+A 2008, 2633
 
 16.12.2008 01.01.2009
 
 Titel 11
 
-aufgehoben A 2008, 2633
+aufgehoben
+
+A 2008, 2633
 
 16.12.2008 01.01.2009
 
 § 37
 
-aufgehoben A 2008, 2633
+aufgehoben
+
+A 2008, 2633
 
 16.12.2008 01.01.2009
 
 § 38
 
-aufgehoben A 2008, 2633
+aufgehoben
+
+A 2008, 2633
 
 16.12.2008 01.01.2009
 
 § 39
 
-aufgehoben A 2008, 2633
+aufgehoben
+
+A 2008, 2633
 
 16.12.2008 01.01.2009
 
 § 41
 
-totalrevidiert A 2008, 2633
+totalrevidiert
+
+A 2008, 2633
 
 05.07.2011 01.08.2011
 
@@ -1380,11 +1402,15 @@ Erlasstitel
 
 geändert
 
+A 2011, 980
+
 05.07.2011 01.08.2011
 
 § 36
 
-totalrevidiert A 2011, 980
+totalrevidiert
+
+A 2011, 980
 
 05.07.2011 01.08.2011
 
@@ -1404,80 +1430,72 @@ A 2011, 982
 
 25.11.2014 01.01.2015
 
-§ A1-1 Abs. 1, Tabelle, "11.4" / "Massgebliches Verfahren"
-
-geändert
-
-A 2014, 2144
-
-25.11.2014 01.01.2015
-
-§ A1-1 Abs. 1, Tabelle, "21.2" / "Massgebliches Verfahren"
-
-geändert
-
-A 2014, 2144
-
-25.11.2014 01.01.2015
-
-§ A1-1 Abs. 1, Tabelle, "21.3" / "Massgebliches Verfahren"
-
-geändert
-
-A 2014, 2144
-
-25.11.2014 01.01.2015
-
-§ A1-1 Abs. 1, Tabelle, "21.4" / "Massgebliches Verfahren"
-
-geändert
-
-A 2014, 2144
-
-25.11.2014 01.01.2015
-
-§ A1-1 Abs. 1, Tabelle, "22.3" / "Massgebliches Verfahren"
-
-geändert
-
-A 2014, 2144
-
-25.11.2014 01.01.2015
-
-§ A1-1 Abs. 1, Tabelle, "40.9" / "Massgebliches Verfahren"
-
-geändert
-
-A 2014, 2144
-
-25.11.2014 01.01.2015
-
-§ A1-1 Abs. 1, Tabelle, "60.2" / "Massgebliches Verfahren"
-
-geändert
-
-A 2014, 2144
-
-25.11.2014 01.01.2015
-
-§ A1-1 Abs. 1, Tabelle, "70.1" / "Massgebliches Verfahren"
-
-geändert
-
-A 2014, 2144
-
-25.11.2014 01.01.2015
-
-§ A1-1 Abs. 1, Tabelle, "80.1a" / "Massgebli- geändert
+§ A1-1 Abs. 1, Tabelle, "11.4" / "Massgebli- geändert
 ches Verfahren"
 
 A 2014, 2144
 
 25.11.2014 01.01.2015
 
-§ A1-1 Abs. 1, Tabelle, "80.5" / "Massgebliches Verfahren"
+§ A1-1 Abs. 1, Tabelle, "21.2" / "Massgebli- geändert
+ches Verfahren"
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "21.3" / "Massgebli- geändert
+ches Verfahren"
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "21.4" / "Massgebli- geändert
+ches Verfahren"
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "22.3" / "Massgebli- geändert
+ches Verfahren"
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "40.9" / "Massgebli- geändert
+ches Verfahren"
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "60.2" / "Massgebli- geändert
+ches Verfahren"
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "70.1" / "Massgebli- geändert
+ches Verfahren"
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "80.1a" / "Massgebliches Verfahren"
 
 geändert
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "80.5" / "Massgebli- geändert
+ches Verfahren"
 
 A 2014, 2144
 
@@ -1485,15 +1503,9 @@ A 2014, 2144
 
 § 28 Abs. 2, 4.
 
-geändert
-
 A 2018, 640
 
-A 2008, 2633
-
-A 2008, 2633
-
-A 2011, 980
+geändert
 
 21
 
@@ -1506,17 +1518,15 @@ Fundstelle
 
 13.10.2020 01.11.2020
 
-§ A1-1 Abs. 1, Tabelle, "13.2" / "Massgebliches Verfahren"
-
-geändert
+§ A1-1 Abs. 1, Tabelle, "13.2" / "Massgebli- geändert
+ches Verfahren"
 
 A 2020, 2031
 
 13.10.2020 01.11.2020
 
-§ A1-1 Abs. 1, Tabelle, "21.3" / "Massgebliches Verfahren"
-
-geändert
+§ A1-1 Abs. 1, Tabelle, "21.3" / "Massgebli- geändert
+ches Verfahren"
 
 A 2020, 2031
 
@@ -1530,25 +1540,22 @@ A 2020, 2031
 
 13.10.2020 01.11.2020
 
-§ A1-1 Abs. 1, Tabelle, "21.4" / "Massgebliches Verfahren"
-
-geändert
-
-A 2020, 2031
-
-13.10.2020 01.11.2020
-
-§ A1-1 Abs. 1, Tabelle, "30.1" / "Massgebliches Verfahren"
-
-geändert
+§ A1-1 Abs. 1, Tabelle, "21.4" / "Massgebli- geändert
+ches Verfahren"
 
 A 2020, 2031
 
 13.10.2020 01.11.2020
 
-§ A1-1 Abs. 1, Tabelle, "30.4" / "Massgebliches Verfahren"
+§ A1-1 Abs. 1, Tabelle, "30.1" / "Massgebli- geändert
+ches Verfahren"
 
-geändert
+A 2020, 2031
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "30.4" / "Massgebli- geändert
+ches Verfahren"
 
 A 2020, 2031
 
@@ -1562,9 +1569,8 @@ A 2020, 2031
 
 13.10.2020 01.11.2020
 
-§ A1-1 Abs. 1, Tabelle, "40.4" / "Massgebliches Verfahren"
-
-geändert
+§ A1-1 Abs. 1, Tabelle, "40.4" / "Massgebli- geändert
+ches Verfahren"
 
 A 2020, 2031
 
@@ -1578,9 +1584,8 @@ A 2020, 2031
 
 13.10.2020 01.11.2020
 
-§ A1-1 Abs. 1, Tabelle, "40.5" / "Massgebliches Verfahren"
-
-geändert
+§ A1-1 Abs. 1, Tabelle, "40.5" / "Massgebli- geändert
+ches Verfahren"
 
 A 2020, 2031
 
@@ -1588,13 +1593,17 @@ A 2020, 2031
 
 § A1-1 Abs. 1, Tabelle, "40.6"
 
-aufgehoben A 2020, 2031
+aufgehoben
+
+A 2020, 2031
 
 13.10.2020 01.11.2020
 
 § A1-1 Abs. 1, Tabelle, "80.8"
 
-aufgehoben A 2020, 2031
+aufgehoben
+
+A 2020, 2031
 
 13.10.2020 01.11.2020
 
@@ -1602,9 +1611,220 @@ aufgehoben A 2020, 2031
 
 eingefügt
 
+A 2020, 2031
+
+16.05.2023 01.09.2023
+
+§3
+
+Titel geändert 2023-018
+
+16.05.2023 01.09.2023
+
+§ 3 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023 01.09.2023
+
+§ 3 Abs. 3
+
+geändert
+
+2023-018
+
+16.05.2023 01.09.2023
+
+§ 4 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023 01.09.2023
+
+§6
+
+Titel geändert 2023-018
+
+16.05.2023 01.09.2023
+
+§ 6 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023 01.09.2023
+
+§ 7 Abs. 2, 2.
+
+geändert
+
+2023-018
+
+16.05.2023 01.09.2023
+
+§ 8 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023 01.09.2023
+
+§ 10 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023 01.09.2023
+
+§ 11 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023 01.09.2023
+
+§ 12 Abs. 2
+
+geändert
+
+2023-018
+
+16.05.2023 01.09.2023
+
+§ 15 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023 01.09.2023
+
+§ 16 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023 01.09.2023
+
+§ 17 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023 01.09.2023
+
+§ 19
+
+Titel geändert 2023-018
+
+16.05.2023 01.09.2023
+
+§ 19 Abs. 1
+
+geändert
+
+16.05.2023 01.09.2023
+
+§ 24
+
+Titel geändert 2023-018
+
+16.05.2023 01.09.2023
+
+§ 24 Abs. 1
+
+geändert
+
+16.05.2023 01.09.2023
+
+§ 26
+
+Titel geändert 2023-018
+
 22
 
-A 2020, 2031
+2023-018
+2023-018
+
+721.11
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+16.05.2023 01.09.2023
+
+§ 26 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023 01.09.2023
+
+§ 28
+
+Titel geändert 2023-018
+
+16.05.2023 01.09.2023
+
+§ 28 Abs. 1
+
+geändert
+
+16.05.2023 01.09.2023
+
+§ 33
+
+Titel geändert 2023-018
+
+16.05.2023 01.09.2023
+
+§ 33 Abs. 1
+
+geändert
+
+16.05.2023 01.09.2023
+
+§ 34
+
+Titel geändert 2023-018
+
+16.05.2023 01.09.2023
+
+§ 34 Abs. 1
+
+geändert
+
+16.05.2023 01.09.2023
+
+§ 40
+
+Titel geändert 2023-018
+
+16.05.2023 01.09.2023
+
+§ 40 Abs. 1
+
+geändert
+
+2023-018
+2023-018
+2023-018
+2023-018
+
+23
 
 721.11
 Änderungstabelle - Nach Artikel
@@ -1612,13 +1832,15 @@ Element
 
 Beschluss Inkrafttreten Änderung
 
+Fundstelle
+
 Erlass
 
 12.07.2005 01.09.2005
 
-Erstfassung A 2005, 1142
+Erstfassung
 
-Fundstelle
+A 2005, 1142
 
 Erlasstitel
 
@@ -1626,11 +1848,137 @@ Erlasstitel
 
 geändert
 
+A 2011, 980
+
+§3
+
+16.05.2023 01.09.2023
+
+Titel geändert 2023-018
+
+§ 3 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
+
+§ 3 Abs. 3
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
+
+§ 4 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
+
+§6
+
+16.05.2023 01.09.2023
+
+Titel geändert 2023-018
+
+§ 6 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
+
+§ 7 Abs. 2, 2.
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
+
+§ 8 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
+
+§ 10 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
+
+§ 11 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
+
+§ 12 Abs. 2
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
+
+§ 15 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
+
 § 16
 
 16.12.2008 01.01.2009
 
-totalrevidiert A 2008, 2633
+totalrevidiert
+
+A 2008, 2633
+
+§ 16 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
+
+§ 17 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
+
+§ 19
+
+16.05.2023 01.09.2023
+
+Titel geändert 2023-018
+
+§ 19 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
 
 § 20 Abs. 1, 1.
 
@@ -1638,29 +1986,79 @@ totalrevidiert A 2008, 2633
 
 geändert
 
+A 2008, 2633
+
 § 21
 
 16.12.2008 01.01.2009
 
-aufgehoben A 2008, 2633
+aufgehoben
+
+A 2008, 2633
 
 § 22
 
 16.12.2008 01.01.2009
 
-totalrevidiert A 2008, 2633
+totalrevidiert
+
+A 2008, 2633
+
+§ 24
+
+16.05.2023 01.09.2023
+
+Titel geändert 2023-018
+
+§ 24 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
 
 § 24 Abs. 1, 5.
 
 16.12.2008 01.01.2009
 
-aufgehoben A 2008, 2633
+aufgehoben
+
+A 2008, 2633
 
 § 25
 
 16.12.2008 01.01.2009
 
-totalrevidiert A 2008, 2633
+totalrevidiert
+
+A 2008, 2633
+
+§ 26
+
+16.05.2023 01.09.2023
+
+Titel geändert 2023-018
+
+§ 26 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+§ 28
+
+16.05.2023 01.09.2023
+
+Titel geändert 2023-018
+
+§ 28 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
 
 § 28 Abs. 2, 2.
 
@@ -1678,17 +2076,60 @@ geändert
 
 A 2018, 640
 
+§ 33
+
+16.05.2023 01.09.2023
+
+Titel geändert 2023-018
+
+§ 33 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+§ 34
+
+16.05.2023 01.09.2023
+
+Titel geändert 2023-018
+
+24
+
+2023-018
+
+2023-018
+
+721.11
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ 34 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
+
 § 35
 
 16.12.2008 01.01.2009
 
-totalrevidiert A 2008, 2633
+totalrevidiert
+
+A 2008, 2633
 
 § 36
 
 05.07.2011 01.08.2011
 
-totalrevidiert A 2011, 980
+totalrevidiert
+
+A 2011, 980
 
 § 36a
 
@@ -1696,35 +2137,61 @@ totalrevidiert A 2011, 980
 
 eingefügt
 
+A 2011, 980
+
 Titel 11
 
 16.12.2008 01.01.2009
 
-aufgehoben A 2008, 2633
+aufgehoben
+
+A 2008, 2633
 
 § 37
 
 16.12.2008 01.01.2009
 
-aufgehoben A 2008, 2633
+aufgehoben
+
+A 2008, 2633
 
 § 38
 
 16.12.2008 01.01.2009
 
-aufgehoben A 2008, 2633
+aufgehoben
+
+A 2008, 2633
 
 § 39
 
 16.12.2008 01.01.2009
 
-aufgehoben A 2008, 2633
+aufgehoben
+
+A 2008, 2633
+
+§ 40
+
+16.05.2023 01.09.2023
+
+Titel geändert 2023-018
+
+§ 40 Abs. 1
+
+16.05.2023 01.09.2023
+
+geändert
+
+2023-018
 
 § 41
 
 16.12.2008 01.01.2009
 
-totalrevidiert A 2008, 2633
+totalrevidiert
+
+A 2008, 2633
 
 Titel A1
 
@@ -1734,41 +2201,36 @@ geändert
 
 A 2011, 982
 
-§ A1-1 Abs. 1, Tabelle, "11.4" / "Massgebliches Verfahren"
-
-25.11.2014 01.01.2015
+§ A1-1 Abs. 1, Tabelle, "11.4" / "Massgebli- 25.11.2014 01.01.2015
+ches Verfahren"
 
 geändert
 
 A 2014, 2144
 
-§ A1-1 Abs. 1, Tabelle, "13.2" / "Massgebliches Verfahren"
-
-13.10.2020 01.11.2020
+§ A1-1 Abs. 1, Tabelle, "13.2" / "Massgebli- 13.10.2020 01.11.2020
+ches Verfahren"
 
 geändert
 
 A 2020, 2031
 
-§ A1-1 Abs. 1, Tabelle, "21.2" / "Massgebliches Verfahren"
-
-25.11.2014 01.01.2015
-
-geändert
-
-A 2014, 2144
-
-§ A1-1 Abs. 1, Tabelle, "21.3" / "Massgebliches Verfahren"
-
-25.11.2014 01.01.2015
+§ A1-1 Abs. 1, Tabelle, "21.2" / "Massgebli- 25.11.2014 01.01.2015
+ches Verfahren"
 
 geändert
 
 A 2014, 2144
 
-§ A1-1 Abs. 1, Tabelle, "21.3" / "Massgebliches Verfahren"
+§ A1-1 Abs. 1, Tabelle, "21.3" / "Massgebli- 25.11.2014 01.01.2015
+ches Verfahren"
 
-13.10.2020 01.11.2020
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "21.3" / "Massgebli- 13.10.2020 01.11.2020
+ches Verfahren"
 
 geändert
 
@@ -1782,55 +2244,36 @@ geändert
 
 A 2020, 2031
 
-§ A1-1 Abs. 1, Tabelle, "21.4" / "Massgebliches Verfahren"
-
-25.11.2014 01.01.2015
-
-geändert
-
-A 2014, 2144
-
-§ A1-1 Abs. 1, Tabelle, "21.4" / "Massgebliches Verfahren"
-
-13.10.2020 01.11.2020
-
-geändert
-
-A 2020, 2031
-
-§ A1-1 Abs. 1, Tabelle, "22.3" / "Massgebliches Verfahren"
-
-25.11.2014 01.01.2015
+§ A1-1 Abs. 1, Tabelle, "21.4" / "Massgebli- 25.11.2014 01.01.2015
+ches Verfahren"
 
 geändert
 
 A 2014, 2144
 
-§ A1-1 Abs. 1, Tabelle, "30.1" / "Massgebliches Verfahren"
-
-13.10.2020 01.11.2020
+§ A1-1 Abs. 1, Tabelle, "21.4" / "Massgebli- 13.10.2020 01.11.2020
+ches Verfahren"
 
 geändert
 
 A 2020, 2031
 
-A 2011, 980
-A 2008, 2633
+§ A1-1 Abs. 1, Tabelle, "22.3" / "Massgebli- 25.11.2014 01.01.2015
+ches Verfahren"
 
-A 2011, 980
+geändert
 
-23
+A 2014, 2144
 
-721.11
-Element
+§ A1-1 Abs. 1, Tabelle, "30.1" / "Massgebli- 13.10.2020 01.11.2020
+ches Verfahren"
 
-Beschluss Inkrafttreten Änderung
+geändert
 
-Fundstelle
+A 2020, 2031
 
-§ A1-1 Abs. 1, Tabelle, "30.4" / "Massgebliches Verfahren"
-
-13.10.2020 01.11.2020
+§ A1-1 Abs. 1, Tabelle, "30.4" / "Massgebli- 13.10.2020 01.11.2020
+ches Verfahren"
 
 geändert
 
@@ -1844,9 +2287,8 @@ geändert
 
 A 2020, 2031
 
-§ A1-1 Abs. 1, Tabelle, "40.4" / "Massgebliches Verfahren"
-
-13.10.2020 01.11.2020
+§ A1-1 Abs. 1, Tabelle, "40.4" / "Massgebli- 13.10.2020 01.11.2020
+ches Verfahren"
 
 geändert
 
@@ -1860,9 +2302,8 @@ geändert
 
 A 2020, 2031
 
-§ A1-1 Abs. 1, Tabelle, "40.5" / "Massgebliches Verfahren"
-
-13.10.2020 01.11.2020
+§ A1-1 Abs. 1, Tabelle, "40.5" / "Massgebli- 13.10.2020 01.11.2020
+ches Verfahren"
 
 geändert
 
@@ -1870,44 +2311,52 @@ A 2020, 2031
 
 § A1-1 Abs. 1, Tabelle, "40.6"
 
+aufgehoben
+
+A 2020, 2031
+
 13.10.2020 01.11.2020
 
-aufgehoben A 2020, 2031
+25
 
-§ A1-1 Abs. 1, Tabelle, "40.9" / "Massgebliches Verfahren"
+721.11
+Element
 
-25.11.2014 01.01.2015
+Beschluss Inkrafttreten Änderung
 
-geändert
+Fundstelle
 
-A 2014, 2144
-
-§ A1-1 Abs. 1, Tabelle, "60.2" / "Massgebliches Verfahren"
-
-25.11.2014 01.01.2015
-
-geändert
-
-A 2014, 2144
-
-§ A1-1 Abs. 1, Tabelle, "70.1" / "Massgebliches Verfahren"
-
-25.11.2014 01.01.2015
-
-geändert
-
-A 2014, 2144
-
-§ A1-1 Abs. 1, Tabelle, "80.1a" / "Massgebli- 25.11.2014 01.01.2015
+§ A1-1 Abs. 1, Tabelle, "40.9" / "Massgebli- 25.11.2014 01.01.2015
 ches Verfahren"
 
 geändert
 
 A 2014, 2144
 
-§ A1-1 Abs. 1, Tabelle, "80.5" / "Massgebliches Verfahren"
+§ A1-1 Abs. 1, Tabelle, "60.2" / "Massgebli- 25.11.2014 01.01.2015
+ches Verfahren"
+
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "70.1" / "Massgebli- 25.11.2014 01.01.2015
+ches Verfahren"
+
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "80.1a" / "Massgebliches Verfahren"
 
 25.11.2014 01.01.2015
+
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "80.5" / "Massgebli- 25.11.2014 01.01.2015
+ches Verfahren"
 
 geändert
 
@@ -1917,7 +2366,9 @@ A 2014, 2144
 
 13.10.2020 01.11.2020
 
-aufgehoben A 2020, 2031
+aufgehoben
+
+A 2020, 2031
 
 § A1-1 Abs. 1, Tabelle, "80.9"
 
@@ -1925,6 +2376,6 @@ aufgehoben A 2020, 2031
 
 eingefügt
 
-24
-
 A 2020, 2031
+
+26
