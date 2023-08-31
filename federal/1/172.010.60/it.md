@@ -4,8 +4,8 @@ sr: "172.010.60"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/385"
 title: "Ordinanza del 20 giugno 2018 concernente il trattamento dei dati nel sistema di gestione dei mandati del Servizio linguistico DFAE"
 lang: "it"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/385/20180801/it/xml/fedlex-data-admin-ch-eli-cc-2018-385-20180801-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/385/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-385-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordinanza<br>concernente il trattamento dei dati nel sistema di gestione dei mandati del Servizio linguistico DFAE
 
-del 20 giugno 2018 (Stato 1° agosto 2018)
+del 20 giugno 2018 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 57*h* capoverso 3 della legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione,
+visto l’articolo 57*h*<sup>ter</sup> della legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione (LOGA),[^2]
 
 ordina:
 
@@ -63,7 +63,7 @@ Il sistema contiene i dati delle persone seguenti:
 
 ###### Art. 6 Provenienza dei dati e diritti di trattamento
 
-<sup>1</sup> Per i clienti e i collaboratori del Servizio linguistico DFAE, l’indirizzo di posta elettronica e i dati concernenti l’unità organizzativa provengono dall’archivio centralizzato delle identità gestito dall’Ufficio federale dell’informatica e della telecomunicazione conformemente all’articolo 13 capoversi 1 e 4 dell’ordinanza del 19 ottobre 2016[^2] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione. Tali dati non possono essere modificati. I dati concernenti l’impiego dei collaboratori del Servizio linguistico DFAE sono registrati dal Servizio linguistico DFAE.
+<sup>1</sup> Per i clienti e i collaboratori del Servizio linguistico DFAE, l’indirizzo di posta elettronica e i dati concernenti l’unità organizzativa provengono dall’archivio centralizzato delle identità gestito dall’Ufficio federale dell’informatica e della telecomunicazione conformemente all’articolo 13 capoversi 1 e 4 dell’ordinanza del 19 ottobre 2016[^3] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione. Tali dati non possono essere modificati. I dati concernenti l’impiego dei collaboratori del Servizio linguistico DFAE sono registrati dal Servizio linguistico DFAE.
 
 <sup>2</sup> Per i traduttori esterni la registrazione dell’indirizzo di posta elettronica e dei dati concernenti l’impiego è effettuata dal Servizio linguistico DFAE.
 
@@ -126,7 +126,7 @@ Il Servizio linguistico DFAE emana un regolamento sul trattamento dei dati. Tale
 
 <sup>1</sup> Gli accessi al sistema e il trattamento dei dati sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati al massimo per un anno.
+<sup>2</sup> I verbali sono conservati al massimo per un anno separatamente dal sistema in cui sono trattati i dati personali.[^4]
 
 # Sezione 5: Entrata in vigore
 
@@ -241,4 +241,6 @@ Abbreviazioni e legenda
 | Dati concernenti l’impiego (durata e tipo) | – | A | – | – |
 
 [^1]: RS 172.010
-[^2]: RS 172.010.59
+[^2]: Nuovo testo giusta l’all. 2 n. II 19 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^3]: RS 172.010.59
+[^4]: Nuovo testo giusta l’all. 2 n. II 19 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
