@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE)"
 short: "OREE"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20220401-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20230901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le Registre des entreprises et des établissements
 
 (OREE[^1])
 
-du 30 juin 1993 (Etat le 1<sup>er</sup> avril 2022)
+du 30 juin 1993 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -74,7 +74,7 @@ Le REE contient les données suivantes:
 - j. le capital social des sociétés anonymes;
 - k.[^11] pour les entreprises soumises à la loi du 29 avril 1998 sur l’agriculture[^12], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^13], à la loi du 16 décembre 2005 sur la protection des animaux[^14] ou à la loi du 9 octobre 1992 sur les denrées alimentaires[^15]: le nom et l’adresse de l’entreprise, le nom et l’adresse de l’exploitant ou de l’éleveur, ainsi que le nom, la profession et l’année de naissance de la personne responsable;
 - k<sup>bis</sup>.[^16] pour les exploitations agricoles: en plus des données mentionnées à la let. k, la structure de l’exploitation;
-- l.[^17] ...
+- l.[^17] …
 - m. un numéro d’enregistrement non significatif (numéro ENTID) de l’unité entreprise;
 - n. un numéro d’enregistrement de référence non significatif (numéro REF‑ENT);
 - o. les codes du statut d’activité;
@@ -151,7 +151,7 @@ L’OFS accède aux sources de données visées à l’art. 4 via une interface 
 
 <sup>1</sup> L’OFS[^44] reprend les données, les enregistre dans le REE et les modifie, après avoir effectué préalablement les vérifications nécessaires.[^45]
 
-<sup>2</sup> ...[^46]
+<sup>2</sup> …[^46]
 
 ###### Art. 7[^47] Archivage
 
@@ -181,23 +181,23 @@ L’OFS accède aux sources de données visées à l’art. 4 via une interface 
 
 <sup>3</sup> Le format, la confidentialité, la sécurité et la transmission des données que l’OFS communique à Eurostat sont régis par les art. 11, al. 3, 12 et 13 du règlement (CE) n<sup>o</sup> 177/2008 et par les règlements (CE) n<sup>o</sup> 192/2009[^51] et (UE) n<sup>o</sup> 1097/2010[^52].
 
-<sup>4</sup> et <sup>5</sup> ...[^53]
+<sup>4</sup> et <sup>5</sup> …[^53]
 
 ###### Art. 9a[^54] Communication de données de référence des entreprises à des fins administratives
 
 <sup>1</sup> L’OFS peut communiquer des données de référence des entreprises à toutes les unités administratives de la Confédération, des cantons et des communes ainsi qu’à des particuliers, pour autant que ces données leur soient indispensables dans l’accomplissement de leurs tâches légales.
 
-<sup>2</sup> Le traitement des données est régi par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données<sup>[^55]</sup>.
+<sup>2</sup> Le traitement des données est régi par les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^55].[^56]
 
-###### Art. 10[^56] Communication à d’autres fins
+###### Art. 10[^57] Communication à d’autres fins
 
 <sup>1</sup> L’OFS peut communiquer en général les numéros d’enregistrement, l’activité économique et la structure de l’entreprise si les entreprises concernées ne s’y opposent pas expressément.
 
 <sup>2</sup> L’OFS communique les données sur demande et via une interface.
 
-<sup>3</sup> Le traitement des données est régi par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données<sup>[^57]</sup>.
+<sup>3</sup> Le traitement des données est régi par les dispositions de la LPD[^58].[^59]
 
-###### Art. 11[^58] Services ayant accès au REE
+###### Art. 11[^60] Services ayant accès au REE
 
 <sup>1</sup> Les offices cantonaux et communaux de statistique ont accès au système d’information du REE à des fins statistiques via une interface.
 
@@ -205,7 +205,7 @@ L’OFS accède aux sources de données visées à l’art. 4 via une interface 
 
 <sup>3</sup> L’OFS tient une liste des services autorisés à accéder au système d’information du REE.
 
-###### Art. 12[^59] Publication des données
+###### Art. 12[^61] Publication des données
 
 Les données contenues dans le REE qui permettent de déduire des faits relatifs à une entreprise ou à un établissement ne doivent en aucun cas faire l’objet d’une publication, à l’exception du code de l’activité économique.
 
@@ -215,22 +215,26 @@ Les données contenues dans le REE qui permettent de déduire des faits relatifs
 
 <sup>2</sup> La communication de données du REE à des services de la Confédération et à des services cantonaux ou communaux de statistique, ainsi qu’à d’autres services exécutant des tâches de la Confédération, est gratuite.
 
-<sup>3</sup> Le calcul des émoluments se fonde sur les dispositions de l’ordonnance du 30 juin 1993 sur les émoluments pour les prestations de services statistiques des unités administratives fédérales[^60].
+<sup>3</sup> Le calcul des émoluments se fonde sur les dispositions de l’ordonnance du 30 juin 1993 sur les émoluments pour les prestations de services statistiques des unités administratives fédérales[^62].
 
 # Section 4 Protection et sécurité des données, dispositions pénales
 
 ###### Art. 14 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes concernées, en particulier le droit d’accès aux données, de rectification et de destruction de celles-ci, sont réglés par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^61].
+<sup>1</sup> Les droits des personnes concernées, en particulier le droit d’accès aux données, de rectification et de destruction de celles-ci, sont réglés par les dispositions de la LPD[^63].[^64]
 
 <sup>2</sup> Les données inexactes doivent être rectifiées.
 
-###### Art. 15[^62] Sécurité des données
+###### Art. 15[^65] Sécurité des données
+
+<sup>1</sup>
 
 La sécurité des données est régie par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^63];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^64].
+- a.[^66] l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^67];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^68].
+
+<sup>2</sup> L’OPDo s’applique par analogie à la sécurité des données des personnes morales.[^69]
 
 ###### Art. 16 Dispositions pénales
 
@@ -240,7 +244,7 @@ Les dispositions de la loi concernant la violation de l’obligation de renseign
 
 ###### Art. 17 Abrogation du droit en vigueur
 
-L’ordonnance du 12 décembre 1988 sur la tenue d’un registre des entreprises et établissements[^65] est abrogée.
+L’ordonnance du 12 décembre 1988 sur la tenue d’un registre des entreprises et établissements[^70] est abrogée.
 
 ###### Art. 18 Entrée en vigueur
 
@@ -303,13 +307,18 @@ Annexe
 [^53]: Abrogés par le ch. I de l’O du 4 mars 2022, avec effet au 1er avr. 2022 (RO 2022 176).
 [^54]: Introduit par le ch. I de l’O du 4 mars 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 176).
 [^55]: RS 235.1
-[^56]: Nouvelle teneur selon le ch. I de l’O du 4 mars 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 176).
-[^57]: RS 235.1
-[^58]: Nouvelle teneur selon le ch. I de l’O du 4 mars 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 176).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000 (RO 2000 1735).
-[^60]: [RO 1993 2243; 1995 153 annexe 1 ch. 3; 2000 667 1555 art. 18. RO 2003 2197 art. 23]. Voir actuellement l’O du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération (RS 431.09).
-[^61]: RS 235.1
-[^62]: Nouvelle teneur selon l’annexe ch. 26 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^63]: RS 235.11
-[^64]: RS 120.73
-[^65]: [RO 1988 2187; 1990 521]
+[^56]: Nouvelle teneur selon l’annexe 2 ch. II 56 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 4 mars 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 176).
+[^58]: RS 235.1
+[^59]: Nouvelle teneur selon l’annexe 2 ch. II 56 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 4 mars 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 176).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000 (RO 2000 1735).
+[^62]: [RO 1993 2243; 1995 153 annexe 1 ch. 3; 2000 667 1555 art. 18. RO 2003 2197 art. 23]. Voir actuellement l’O du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération (RS 431.09).
+[^63]: RS 235.1
+[^64]: Nouvelle teneur selon l’annexe 2 ch. II 56 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^65]: Nouvelle teneur selon l’annexe ch. 26 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^66]: Nouvelle teneur selon l’annexe 2 ch. II 56 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^67]: RS 235.11
+[^68]: RS 120.73
+[^69]: Introduit par l’annexe 2 ch. II 56 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^70]: [RO 1988 2187; 1990 521]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS)"
 short: "ORIS"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20220401/it/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20220401-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sul Registro delle imprese e degli stabilimenti
 
-(ORIS)**[^1]**
+(ORIS)[^1]
 
-del 30 giugno 1993 (Stato 1° aprile 2022) (Stato 1° aprile 2022)
+del 30 giugno 1993 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -187,17 +187,17 @@ L’accesso dell’UST alle fonti dei dati di cui all’articolo 4 avviene attra
 
 <sup>1</sup> I dati di base delle imprese possono essere resi noti a tutte le unità amministrative della Confederazione, dei Cantoni e dei Comuni nonché a privati, sempre che i dati siano necessari per l’adempimento dei rispettivi compiti legali.
 
-<sup>2</sup> L’elaborazione dei dati è disciplinata dalle disposizioni della legge federale del 19 giugno 1992<sup>[^64]</sup> sulla protezione dei dati.
+<sup>2</sup> L’elaborazione dei dati è disciplinata dalle disposizioni della legge federale del 25 settembre 2020<sup>[^64]</sup> sulla protezione dei dati (LPD).[^65]
 
-###### Art. 10[^65] Comunicazione dei dati ad altri scopi
+###### Art. 10[^66] Comunicazione dei dati ad altri scopi
 
 <sup>1</sup> L’UST può rendere noti in generale i numeri d’identificazione, il genere dell’attività economica nonché la struttura dell’impresa, a meno che gli interessati lo vietino espressamente.
 
 <sup>2</sup> I dati sono resi noti su richiesta, attraverso un’interfaccia.
 
-<sup>3</sup> L’elaborazione dei dati è disciplinata dalle disposizioni della legge federale del 19 giugno 1992<sup>[^66]</sup> sulla protezione dei dati.
+<sup>3</sup> L’elaborazione dei dati è disciplinata dalle disposizioni della LPD<sup>[^67]</sup>.[^68]
 
-###### Art. 11[^67] Servizi autorizzati ad accedere ai dati
+###### Art. 11[^69] Servizi autorizzati ad accedere ai dati
 
 <sup>1</sup> I servizi statistici cantonali e comunali, per scopi statistici, sono collegati al sistema attraverso un’interfaccia.
 
@@ -205,7 +205,7 @@ L’accesso dell’UST alle fonti dei dati di cui all’articolo 4 avviene attra
 
 <sup>3</sup> L’UST tiene un elenco dei servizi aventi diritto d’accesso.
 
-###### Art. 12[^68] Pubblicazione dei dati
+###### Art. 12[^70] Pubblicazione dei dati
 
 I dati del RIS che consentono di trarre conclusioni sulla situazione di determinate imprese o stabilimenti non possono essere pubblicati, ad eccezione del codice dell’attività economica.
 
@@ -215,22 +215,26 @@ I dati del RIS che consentono di trarre conclusioni sulla situazione di determin
 
 <sup>2</sup> La comunicazione di dati contenuti nel RIS ai servizi della Confederazione e ai servizi statistici dei Cantoni e dei Comuni, nonché agli altri servizi che svolgono compiti della Confederazione è gratuita.
 
-<sup>3</sup> Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 1993[^69] sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+<sup>3</sup> Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 1993[^71] sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 # Sezione 4: Protezione e sicurezza dei dati, disposizioni penali
 
 ###### Art. 14 Diritti delle persone interessate
 
-<sup>1</sup> I diritti delle persone interessate, in particolare il diritto di informazione, di rettificazione e di cancellazione, sono disciplinati dalle disposizioni della legge federale del 19 giugno 1992[^70] sulla protezione dei dati.
+<sup>1</sup> I diritti degli interessati, segnatamente il diritto di accesso, rettifica e distruzione, sono retti dalle disposizioni della LPD[^72].[^73]
 
 <sup>2</sup> I dati inesatti devono essere rettificati.
 
-###### Art. 15[^71] Sicurezza dei dati
+###### Art. 15[^74] Sicurezza dei dati
 
-La sicurezza dei dati è garantita:
+<sup>1</sup>
 
-- a. dall’ordinanza del 14 giugno 1993[^72] relativa alla legge sulla protezione dei dati;
-- b. dall’ordinanza del 27 maggio 2020[^73] sui ciber-rischi.
+La sicurezza dei dati è disciplinata:[^75]
+
+- a.[^76] dall’ordinanza del 31 agosto 2022<sup>[^77]</sup> sulla protezione dei dati (OPDa);
+- b. dall’ordinanza del 27 maggio 2020[^78] sui ciber-rischi.
+
+<sup>2</sup> La sicurezza dei dati di persone giuridiche è disciplinata per analogia dall’OPDa.[^79]
 
 ###### Art. 16 Disposizioni penali
 
@@ -240,7 +244,7 @@ La violazione dell’obbligo d’informare, della protezione dei dati e il perse
 
 ###### Art. 17 Abrogazione del diritto vigente
 
-L’ordinanza del 12 dicembre 1988[^74] sulla tenuta di un registro delle imprese e degli stabilimenti è abrogata.
+L’ordinanza del 12 dicembre 1988[^80] sulla tenuta di un registro delle imprese e degli stabilimenti è abrogata.
 
 ###### Art. 18 Entrata in vigore
 
@@ -312,13 +316,19 @@ Allegato
 [^62]: Abrogati dal n. I dell’O del 4 mar. 2022, con effetto dal 1° apr. 2022 (RU 2022 176).
 [^63]: Introdotto dal n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
 [^64]: RS 235.1
-[^65]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^66]: RS 235.1
-[^67]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
-[^68]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^69]: [RU 1993 2243; 1995 153 all. 1 n. 3; 2000 667, 1555 art. 18. RU 2003 2197 art. 23]. Ora: O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione (RS 431.09).
-[^70]: RS 235.1
-[^71]: Nuovo testo giusta l’all. n. 26 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^72]: RS 235.11
-[^73]: RS 120.73
-[^74]: [RU 1988 2187, 1990 521]
+[^65]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^66]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^67]: RS 235.1
+[^68]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^69]: Nuovo testo giusta il n. I dell’O del 4 mar. 2022, in vigore dal 1° apr. 2022 (RU 2022 176).
+[^70]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
+[^71]: [RU 1993 2243; 1995 153 all. 1 n. 3; 2000 667, 1555 art. 18. RU 2003 2197 art. 23]. Ora: O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione (RS 431.09).
+[^72]: RS 235.1
+[^73]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^74]: Nuovo testo giusta l’all. n. 26 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^75]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^76]: Nuovo testo giusta l’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^77]: RS 235.11
+[^78]: RS 120.73
+[^79]: Introdotto dall’all. 2 n. II 56 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^80]: [RU 1988 2187, 1990 521]
