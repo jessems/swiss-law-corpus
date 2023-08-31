@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/595_595_595"
 title: "Ordonnance du 18 décembre 1995 sur le service de la navigation aérienne (OSNA)"
 short: "OSNA"
 lang: "fr"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20220501/fr/xml/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20220501-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>sur le service de la navigation aérienne
 
-(OSNA)**[^1]**
+(OSNA)[^1]
 
-du 18 décembre 1995 (Etat le 1<sup>er</sup> mai 2022)
+du 18 décembre 1995 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -522,9 +522,9 @@ L’OFAC établit chaque année le compte de la navigation aérienne suisse. Ce 
 
 ###### Art. 40a Compétence et domaine d’utilisation
 
-<sup>1</sup> Les prestataires de services du contrôle de la circulation aérienne destinés au trafic civil enregistrent à l’aide d’un système adéquat (Ambient Voice Recording Équipment; AVRE) les communications en arrière-plan et les bruits de fond dans les organismes du contrôle de la circulation aérienne aux fins des enquêtes sur les accidents d’aviation et incidents graves au sens des art. 3 et 4 de l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports[^67].[^68]
+<sup>1</sup> Le prestataire de services du contrôle de la circulation aérienne destinés au trafic civil enregistre à l’aide d’un système adéquat (*Ambient Voice Recording Equipment*; AVRE) les communications en arrière-plan et les bruits de fond dans les organismes du contrôle de la circulation aérienne aux fins des enquêtes sur les accidents d’aviation et incidents graves au sens des art. 3 et 4 de l’ordonnance du 17 décembre 2014 sur les enquêtes de sécurité en cas d’incident dans le domaine des transports[^67].[^68]
 
-<sup>2</sup> Il gère le fichier de données constitué au moyen de l’AVRE et est l’organe responsable pour la protection des données.
+<sup>2</sup> Il gère la banque de données constituée au moyen de l’AVRE et est l’organe responsable pour la protection des données.[^69]
 
 <sup>3</sup> Il n’est autorisé à utiliser l’AVRE qu’aux postes de travail de personnes fournissant des services de contrôle de la circulation aérienne (contrôleurs de la circulation aérienne concernés).
 
@@ -618,31 +618,31 @@ Est puni aux termes de l’art. 91, al. 1, let. i, LA quiconque:
 - c. accède sans y être autorisé à des enregistrements ou utilise ou transmet à des tiers sans y être autorisé des enregistrements, informations ou données secondaires ou enfreint le devoir de traiter ces derniers de manière confidentielle;
 - d. n’observe pas les prescriptions relatives aux mesures de protection techniques ou organisationnelles.
 
-# Chapitre 5[^69] Dispositions transitoires
+# Chapitre 5[^70] Dispositions transitoires
 
 ###### Art. 41
 
-<sup>1</sup> Les aérodromes de la catégorie II pour lesquels Skyguide ou une société agissant sous sa responsabilité fournit des services de contrôle d’approche et de départ forment une zone tarifaire commune jusqu’au 31 décembre 2016. Par dérogation à l’art. 27, Skyguide est responsable du financement des services de contrôle d’approche et de départ au sein de cette zone tarifaire. Par dérogation à l’art. 30, les montants attribués à cette zone tarifaire en application de l’art. 29 sont versés à titre d’indemnisation à Skyguide jusqu’au 31 décembre 2016. L’OFAC passe à cet effet un accord d’indemnisation avec Skyguide.[^70]
+<sup>1</sup> Les aérodromes de la catégorie II pour lesquels Skyguide ou une société agissant sous sa responsabilité fournit des services de contrôle d’approche et de départ forment une zone tarifaire commune jusqu’au 31 décembre 2016. Par dérogation à l’art. 27, Skyguide est responsable du financement des services de contrôle d’approche et de départ au sein de cette zone tarifaire. Par dérogation à l’art. 30, les montants attribués à cette zone tarifaire en application de l’art. 29 sont versés à titre d’indemnisation à Skyguide jusqu’au 31 décembre 2016. L’OFAC passe à cet effet un accord d’indemnisation avec Skyguide.[^71]
 
 <sup>2</sup> Par dérogation à l’art. 11 et sur demande de Skyguide, le DETEC peut admettre des subventions croisées entre la catégorie d’aérodromes I et la zone tarifaire commune mentionnée à l’al. 1 jusqu’au 31 décembre 2015. Les usagers des aéroports nationaux ou leurs représentants doivent être consultés avant le dépôt de la demande.
 
-<sup>3</sup> Sur les aérodromes de la catégorie I, Skyguide peut établir les redevances d’approche et de départ pour les aéronefs d’une masse maximale au décollage n’excédant pas 30 tonnes jusqu’au 31 décembre 2025, par dérogation aux dispositions de l’annexe V du règlement d’exécution (UE) n<sup>o</sup> 391/2013.[^71]
+<sup>3</sup> Sur les aérodromes de la catégorie I, Skyguide peut établir les redevances d’approche et de départ pour les aéronefs d’une masse maximale au décollage n’excédant pas 30 tonnes jusqu’au 31 décembre 2025, par dérogation aux dispositions de l’annexe V du règlement d’exécution (UE) n<sup>o</sup> 391/2013.[^72]
 
-<sup>4</sup> L’OFAC établit le compte de la navigation aérienne suisse (art. 40) la première fois pour l’exercice 2017.[^72]
+<sup>4</sup> L’OFAC établit le compte de la navigation aérienne suisse (art. 40) la première fois pour l’exercice 2017.[^73]
 
 ###### Art. 42 Abrogation du droit en vigueur
 
 Sont abrogées:
 
-- a. l’ordonnance du 18 mai 1988 concernant le service de la sécurité aérienne[^73];
-- b. l’ordonnance du 10 septembre 1986 relative à la perception de la redevance fédérale de sécurité aérienne[^74];
-- c. l’ordonnance du 23 août 1989 concernant la création de zones réglementées autour de certains aérodromes militaires[^75].
+- a. l’ordonnance du 18 mai 1988 concernant le service de la sécurité aérienne[^74];
+- b. l’ordonnance du 10 septembre 1986 relative à la perception de la redevance fédérale de sécurité aérienne[^75];
+- c. l’ordonnance du 23 août 1989 concernant la création de zones réglementées autour de certains aérodromes militaires[^76].
 
 ###### Art. 43 Entrée en vigueur
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1996.
 
-<sup>2</sup> …[^76]
+<sup>2</sup> …[^77]
 
 Annexe 1
 
@@ -661,7 +661,7 @@ Les tâches de la navigation aérienne incombant à Skyguide comprennent:
     - – gestion des espaces aériens, zones et régions visés à l’art. 1, let. b, de la présente ordonnance,
     - – gestion des routes ATS,
     - – coordination des demandes spéciales d’espace aérien dans les espaces aériens de classe C et D,
-    - – coordination des vols qui requièrent une autorisation des services de la circulation aérienne aux termes de l’ordonnance du DETEC du 24 novembre 1994 sur les aéronefs de catégories spéciales[^77],
+    - – coordination des vols qui requièrent une autorisation des services de la circulation aérienne aux termes de l’ordonnance du DETEC du 24 novembre 1994 sur les aéronefs de catégories spéciales[^78],
     - – coordination des tirs de l’armée et de la sécurité de navigation aérienne (Coordination des tirs et de la sécurité de navigation aérienne [COTSENA]);
   - 1.1.3 fourniture des données dynamiques relatives à l’espace aérien destinées à l’intégration des aéronefs sans occupants dans l’espace aérien.
 - 1.2 Gestion des courants et de la capacité de trafic aérien.
@@ -730,8 +730,8 @@ Les tâches de la navigation aérienne incombant à Skyguide comprennent:
 - *7.* *Services spéciaux de sauvegarde de la souveraineté sur l’espace aérien conformément au mandat des Forces aériennes ou de l’OFAC, en particulier*
 - 7.1
   refus de délivrer l’autorisation aux aéronefs étrangers dans le territoire de la Suisse ou de la Principauté du Liechtenstein:
-  - – aux aéronefs d’État sans autorisation de survol ou d’atterrissage en cours de validité (diplomatic clearance) telle que celle visée à l’art. 4 de l’ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien[^78],
-  - – aux aéronefs d’entreprises de transport aérien, dont l’exploitation est interdite ou limitée en vertu du règlement (UE) n<sup>o</sup> 2111/2005[^79];
+  - – aux aéronefs d’État sans autorisation de survol ou d’atterrissage en cours de validité (diplomatic clearance) telle que celle visée à l’art. 4 de l’ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien[^79],
+  - – aux aéronefs d’entreprises de transport aérien, dont l’exploitation est interdite ou limitée en vertu du règlement (UE) n<sup>o</sup> 2111/2005[^80];
 - 7.2 coordination avec l’OFAC et avec les Forces aériennes en matière de survol ou d’atterrissage d’aéronefs d’État dans le territoire de la Suisse ou de la Principauté du Liechtenstein;
 - 7.3 annonces à l’OFAC et aux Forces aériennes des cas où des mesures de police aérienne paraissent indiquées en vertu de l’art. 7 de l’ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l’espace aérien;
 - 7.4 compte rendu à l’OFAC et aux Forces aériennes des vols d’État effectués et des irrégularités constatées.
@@ -835,15 +835,16 @@ Annexe 3
 [^65]: Nouvelle teneur de la phrase selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
 [^66]: Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1919).
 [^67]: RS 742.161
-[^68]: Nouvelle teneur selon le ch. I de l’O du 17 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3869).
-[^69]: Anciennement chap. 4. Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3503).
-[^70]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
+[^68]: Nouvelle teneur selon l’annexe 2 ch. II 84 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^69]: Nouvelle teneur selon l’annexe 2 ch. II 84 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^70]: Anciennement chap. 4. Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3503).
 [^71]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
 [^72]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
-[^73]: [RO 1988 940, 1992 2399]
-[^74]: [RO 1986 1683]
-[^75]: [RO 1989 1761]
-[^76]: Abrogé par le ch. I de l’O du 17 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 3869).
-[^77]: RS 748.941
-[^78]: RS 748.111.1
-[^79]: Règlement (CE) no 2111/2005 du Parlement européen et du Conseil du 14 décembre 2005 concernant l’établissement d’une liste communautaire des transporteurs aériens qui font l’objet d’une interdiction d’exploitation dans la Communauté et l’information des passagers du transport aérien sur l’identité du transporteur aérien effectif, et abrogeant l’art. 9 de la directive 2004/36/CE.
+[^73]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2016, en vigueur depuis le 1er fév. 2016 (RO 2016 313).
+[^74]: [RO 1988 940; 1992 2399]
+[^75]: [RO 1986 1683]
+[^76]: [RO 1989 1761]
+[^77]: Abrogé par le ch. I de l’O du 17 oct. 2018, avec effet au 1er janv. 2019 (RO 2018 3869).
+[^78]: RS 748.941
+[^79]: RS 748.111.1
+[^80]: Règlement (CE) no 2111/2005 du Parlement européen et du Conseil du 14 décembre 2005 concernant l’établissement d’une liste communautaire des transporteurs aériens qui font l’objet d’une interdiction d’exploitation dans la Communauté et l’information des passagers du transport aérien sur l’identité du transporteur aérien effectif, et abrogeant l’art. 9 de la directive 2004/36/CE.
