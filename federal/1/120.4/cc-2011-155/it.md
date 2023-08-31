@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Ordinanza del 4 marzo 2011 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2011-155-20230401-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2011-155-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sui controlli di sicurezza relativi alle persone
 
 (OCSP)
 
-del 4 marzo 2011 (Stato 1° aprile 2023)
+del 4 marzo 2011 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -194,7 +194,7 @@ Il servizio specializzato CSP DDPS sottopone a un controllo di sicurezza ampliat
 - b. hanno regolarmente accesso a segreti concernenti la sicurezza interna o esterna oppure a informazioni che, se svelate, potrebbero compromettere l’adempimento di compiti importanti della Confederazione;
 - c. appartengono al servizio specializzato CSP CaF;
 - d. esercitano la funzione di vicecancelliere della Confederazione;
-- e. esercitano la funzione di incaricato federale della protezione dei dati e della trasparenza.
+- e.[^20] ...
 
 <sup>2</sup>
 
@@ -203,11 +203,11 @@ Il servizio specializzato CSP CaF sottopone a un controllo di sicurezza ampliato
 - a.
   sono nominate dal Consiglio federale, eccettuati:
   - 1. i vicecancellieri della Confederazione,
-  - 2. l’incaricato federale della protezione dei dati e della trasparenza,
-  - 3.[^20] i membri delle commissioni extraparlamentari; se tuttavia i membri delle commissioni extraparlamentari soddisfano i criteri di cui al capoverso 1 lettere a o b, il controllo di sicurezza ampliato con audizione viene eseguito dal servizio specializzato CSP CaF,
-  - 4.[^21] i presidenti, i giudici e i giudici supplenti dei tribunali militari e dei tribunali militari d’appello,
-  - 5.[^22] il delegato alla trasformazione digitale e alla governance delle TIC;
-- a<sup>bis</sup>.[^23] sono nominate secondo l’articolo 2 capoverso 1<sup>bis</sup> dell’ordinanza del 3 luglio 2001[^24] sul personale federale;
+  - 2.[^21] ...
+  - 3.[^22] i membri delle commissioni extraparlamentari; se tuttavia i membri delle commissioni extraparlamentari soddisfano i criteri di cui al capoverso 1 lettere a o b, il controllo di sicurezza ampliato con audizione viene eseguito dal servizio specializzato CSP CaF,
+  - 4.[^23] i presidenti, i giudici e i giudici supplenti dei tribunali militari e dei tribunali militari d’appello,
+  - 5.[^24] il delegato alla trasformazione digitale e alla governance delle TIC;
+- a<sup>bis</sup>.[^25] sono nominate secondo l’articolo 2 capoverso 1<sup>bis</sup> dell’ordinanza del 3 luglio 2001[^26] sul personale federale;
 - b. appartengono alla Protezione delle informazioni e delle opere del DDPS;
 - c. appartengono al servizio specializzato CSP DDPS.
 
@@ -233,7 +233,7 @@ L’autorità competente per l’avvio di un controllo di sicurezza relativo all
 
 - a. per gli agenti della Confederazione: l’autorità competente per la preparazione dell’assunzione o per l’attribuzione dei compiti;
 - b. per le persone soggette all’obbligo di leva e i militari: lo Stato maggiore di condotta dell’esercito (SMCOEs) in seno all’Aggruppamento Difesa del DDPS; possono richiedere allo SMCOEs l’avvio del controllo di sicurezza anche le seguenti persone: i comandanti di Grandi Unità, degli stati maggiori di comando, dei corpi di truppa, dei centri di competenza, dei settori «Istruzione e supporto», dei servizi di perfezionamento della truppa o dei servizi d’istruzione di base nonché i comandanti o i capi del quartiere generale dell’esercito e degli stati maggiori del Consiglio federale;
-- b<sup>bis</sup>.[^25] per i militi della protezione civile: l’ufficio cantonale responsabile della protezione civile;
+- b<sup>bis</sup>.[^27] per i militi della protezione civile: l’ufficio cantonale responsabile della protezione civile;
 - c. per i terzi che partecipano a progetti classificati a partire dal livello di classificazione CONFIDENZIALE: l’autorità che conferisce il mandato e le imprese titolari di un valido attestato di sicurezza nel quadro della procedura di tutela del segreto;
 - d. per gli impiegati dei Cantoni: l’autorità designata dal Cantone.
 
@@ -277,7 +277,7 @@ Il controllo di sicurezza relativo alle persone è ripetuto dopo:
 
 - a. otto anni nel caso delle persone di cui all’articolo 10 capoverso 2 lettere a–e;
 - b. sei anni nel caso delle persone di cui all’articolo 11 capoverso 2 lettere a–f;
-- c. cinque anni nel caso delle persone di cui all’articolo 12 capoverso 1 lettere a–e e capoverso 2 lettere a–c.[^26]
+- c. cinque anni nel caso delle persone di cui all’articolo 12 capoverso 1 lettere a–e e capoverso 2 lettere a–c.[^28]
 
 <sup>2</sup> Se l’autorità richiedente ha motivo di ritenere che dall’ultimo controllo sono emersi nuovi rischi o è a conoscenza di un procedimento penale contro la persona interessata, essa può avviare presso l’autorità di controllo competente, prima che siano trascorsi cinque anni, una ripetizione del controllo di sicurezza. In tal caso la ripetizione deve essere motivata per scritto.
 
@@ -293,11 +293,11 @@ Il controllo di sicurezza relativo alle persone è ripetuto dopo:
 
 <sup>1</sup>
 
-Per l’adempimento dei suoi compiti, il servizio specializzato CSP DDPS ha direttamente accesso mediante una procedura di richiamo, nella misura stabilita dalle pertinenti leggi e ordinanze concernenti i registri, ai registri e alle banche dati seguenti:[^27]
+Per l’adempimento dei suoi compiti, il servizio specializzato CSP DDPS ha direttamente accesso mediante una procedura di richiamo, nella misura stabilita dalle pertinenti leggi e ordinanze concernenti i registri, ai registri e alle banche dati seguenti:[^29]
 
-- a.[^28] casellario giudiziale informatizzato VOSTRA secondo la legge del 17 giugno 2016[^29] sul casellario giudiziale;
-- b. registro nazionale di polizia secondo l’ordinanza del 15 ottobre 2008[^30] sul Registro nazionale di polizia;
-- c. Sistema d’informazione Sicurezza interna (ISIS) secondo l’ordinanza del 4 dicembre 2009[^31] sui sistemi d’informazione del Servizio delle attività informative della Confederazione.
+- a.[^30] casellario giudiziale informatizzato VOSTRA secondo la legge del 17 giugno 2016[^31] sul casellario giudiziale;
+- b. registro nazionale di polizia secondo l’ordinanza del 15 ottobre 2008[^32] sul Registro nazionale di polizia;
+- c. Sistema d’informazione Sicurezza interna (ISIS) secondo l’ordinanza del 4 dicembre 2009[^33] sui sistemi d’informazione del Servizio delle attività informative della Confederazione.
 
 <sup>2</sup> Il servizio specializzato CSP DDPS può richiedere, per il tramite degli organi di sicurezza della Confederazione oppure alle pertinenti autorità cantonali, altri dati ai quali non ha il diritto di accedere direttamente.
 
@@ -322,7 +322,7 @@ Se l’autorità di controllo avanza una riserva giustificata in materia di sicu
 
 <sup>1</sup> Se considera la possibilità di non emanare una decisione secondo l’articolo 22 capoverso 1 lettera a, l’autorità di controllo offre alla persona interessata l’opportunità di pronunciarsi per scritto sull’esito degli accertamenti.
 
-<sup>2</sup> La persona interessata può visionare in qualsiasi momento il fascicolo relativo al controllo; sono fatti salvi l’articolo 9 della legge federale del 19 giugno 1992[^32] sulla protezione dei dati nonché gli articoli 27 e 28 della legge federale del 20 dicembre 1968[^33] sulla procedura amministrativa.
+<sup>2</sup> La persona interessata può visionare in qualsiasi momento il fascicolo relativo al controllo; sono fatti salvi l’articolo 26 della legge federale del 25 settembre 2020[^34] sulla protezione dei dati nonché gli articoli 27 e 28 della legge federale del 20 dicembre 1968[^35] sulla procedura amministrativa.[^36]
 
 ###### Art. 22 Decisione
 
@@ -351,7 +351,7 @@ L’autorità di controllo emana una delle decisioni seguenti:
 
 <sup>4</sup> Le autorità militari competenti garantiscono l’iscrizione della dichiarazione di sicurezza dei militari e del relativo livello di controllo nel Sistema di gestione del personale dell’esercito.
 
-<sup>5</sup> Gli uffici cantonali responsabili della protezione civile garantiscono l’iscrizione della dichiarazione di sicurezza dei militi della protezione civile e del relativo livello di controllo nel sistema cantonale di controllo.[^34]
+<sup>5</sup> Gli uffici cantonali responsabili della protezione civile garantiscono l’iscrizione della dichiarazione di sicurezza dei militi della protezione civile e del relativo livello di controllo nel sistema cantonale di controllo.[^37]
 
 # Capitolo 3: Compiti dell’autorità decisionale
 
@@ -368,7 +368,7 @@ Nel caso di controlli di sicurezza relativi alle persone secondo l’articolo 19
 
 ###### Art. 25 Obblighi d’informazione
 
-<sup>1</sup> L’autorità decisionale informa la persona interessata in merito alla propria decisione. I terzi sono informati in merito alla decisione dal rispettivo datore di lavoro. Se l’autorità di controllo emana una dichiarazione di sicurezza e l’autorità decisionale assegna la funzione o l’attività, nel caso di militari, militi della protezione civile e terzi nonché in caso di ripetizioni del controllo di sicurezza l’informazione alla persona interessata può essere omessa.[^35]
+<sup>1</sup> L’autorità decisionale informa la persona interessata in merito alla propria decisione. I terzi sono informati in merito alla decisione dal rispettivo datore di lavoro. Se l’autorità di controllo emana una dichiarazione di sicurezza e l’autorità decisionale assegna la funzione o l’attività, nel caso di militari, militi della protezione civile e terzi nonché in caso di ripetizioni del controllo di sicurezza l’informazione alla persona interessata può essere omessa.[^38]
 
 <sup>2</sup> Se l’autorità di controllo ha emanato una decisione secondo l’articolo 22 capoverso 1 lettere b–d, l’autorità decisionale informa per scritto detta autorità in merito alla sua decisione.
 
@@ -391,7 +391,7 @@ La persona interessata può chiedere in qualsiasi momento all’autorità di con
 - a. alla distruzione o alla rettificazione;
 - b. all’apposizione di una menzione di contestazione.
 
-###### Art. 28[^36] Utilizzazione
+###### Art. 28[^39] Utilizzazione
 
 È consentito utilizzare il fascicolo relativo al controllo di sicurezza esclusivamente per il controllo di sicurezza relativo alle persone; è fatta salva l’utilizzazione nell’ambito di un procedimento penale federale contro la persona interessata o per la salvaguardia della sicurezza interna o esterna della Svizzera.
 
@@ -413,7 +413,7 @@ Il DDPS propone al Consiglio federale l’aggiornamento degli allegati 1 e 2 alm
 
 ###### Art. 31 Diritto previgente: abrogazione e modifica
 
-<sup>1</sup> L’ordinanza del 19 dicembre 2001[^37] sui controlli di sicurezza relativi alle persone è abrogata.
+<sup>1</sup> L’ordinanza del 19 dicembre 2001[^40] sui controlli di sicurezza relativi alle persone è abrogata.
 
 <sup>2</sup> La modifica del diritto vigente è disciplinata nell’allegato 3.
 
@@ -483,7 +483,7 @@ Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 
 | Unità amministrative | Funzioni |
 |---|---|
-|  | Vicecancelliere Incaricato federale della protezione dei dati e della trasparenza Delegato alla trasformazione digitale e alla governance delle TIC Capo Stato maggiore di direzione Capo Servizi interni e supplente Responsabili della sicurezza Informatici Collaboratori che hanno accesso a informazioni e materiale a partire dal livello di classificazione CONFIDENZIALE oppure alle zone protette 2 o alle zone protette di livello superiore di impianti militari Collaboratori del servizio specializzato CSP CaF |
+|  | Vicecancelliere Tutte le funzioni in seno all’Incaricato federale della protezione dei dati e della trasparenza, eccetto il suo direttore Capo Stato maggiore di direzione Capo Servizi interni e supplente Responsabili della sicurezza Informatici Collaboratori che hanno accesso a informazioni e materiale a partire dal livello di classificazione CONFIDENZIALE oppure alle zone protette 2 o alle zone protette di livello superiore di impianti militari Collaboratori del servizio specializzato CSP CaF |
 
 ### 2.2 Dipartimento federale degli affari esteri
 
@@ -515,7 +515,7 @@ Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 | Ufficio federale di giustizia |  |
 | In generale | Vicedirettori Capo dell’informazione Aggiunti di direzione Traduttori |
 | Ambito direzionale Assistenza giudiziaria internazionale | Responsabile dell’ambito direzionale e vice Capisettore e vice Collaboratori scientifici (giuristi) Impiegati specialisti |
-| Segreteria di Stato della migrazione[^38] |  |
+| Segreteria di Stato della migrazione[^41] |  |
 | In generale | Capi degli ambiti direzionali e sostCapo dello Stato maggiore della direzione e sost Capo Informazione e comunicazione e sost Capidivisione e sost |
 |  | Collaboratori che hanno accesso a informazioni e materiale a partire dal livello di classificazione CONFIDENZIALE oppure alle zone protette 2 o alle zone protette di livello superiore di impianti militari Aggiunti dei capi degli ambiti direzionali Assistenti dei membri della direzione Aggiunti dei capidivisione Assistenti dei capidivisione Addetti per la migrazione |
 | Servizi linguistici | Tutte |
@@ -583,7 +583,7 @@ Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 | Ufficio federale del personale | Capo Basi e sistemi Capo e sost. Gestione delle indennità Esperto Gestione delle indennità Capo e collaboratori Servizio giuridico Sost. capo Gestione del personale e controlling Capo e sost. Stato maggiore e comunicazione Assistente della direzione Capo Centro servizi Capo Posta e registrazione |
 | Amministrazione federale delle finanze | Tutte, eccettuati i collaboratori dell’Ufficio centrale di compensazione |
 | Amministrazione federale delle contribuzioni | Capodivisione principale e sost. Capodivisione Capo e sost. Politica fiscale Capo e collaboratori Stato maggiore di direzione che hanno accesso ad affari confidenziali del Consiglio federale Collaboratori Divisione degli affari internazionali (esclusa la segreteria) Capo e sost. Stato maggiore Legislazione Capo Personale e organizzazione Capo Finanze e uscite Capo e collaboratori Ispettorato delle finanze Capo e collaboratori Acquisto di prestazioni informatica Capo e sost. Tassa d’esenzione dall’obbligo militare |
-| Ufficio federale della dogana e della sicurezza dei confini[^39] | Personale civile per impieghi internazionali Coordinatori Learning Management System Personale addetto al rilascio di certificati elettronici Capo Acquisti I e Acquisti IV Collaboratori Ufficio centrale antifrode doganale Collaboratori sezione Veicoli e tasse sul traffico stradale Collaboratori Sezione antifrode doganale Collaboratori team MOBE con accesso a RIPOL Collaboratori uffici doganali aeroportuali con accesso a RIPOL Collaboratori con accesso a sistemi classificati |
+| Ufficio federale della dogana e della sicurezza dei confini[^42] | Personale civile per impieghi internazionali Coordinatori Learning Management System Personale addetto al rilascio di certificati elettronici Capo Acquisti I e Acquisti IV Collaboratori Ufficio centrale antifrode doganale Collaboratori sezione Veicoli e tasse sul traffico stradale Collaboratori Sezione antifrode doganale Collaboratori team MOBE con accesso a RIPOL Collaboratori uffici doganali aeroportuali con accesso a RIPOL Collaboratori con accesso a sistemi classificati |
 | Corpo delle guardie di confine | Tutte |
 | Ufficio federale dell’informatica e della telecomunicazione | Tutte |
 | Ufficio federale delle costruzioni e della logistica | Tutte |
@@ -594,7 +594,7 @@ Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 
 | Unità amministrative | Funzioni |
 |---|---|
-| SG-DEFR | Capo del servizio diritto e sicurezza …[^40] Responsabile dossier affari del Consiglio federale Capo della cancelleria Amministratore di sistema Information Service Center ISCeco |
+| SG-DEFR | Capo del servizio diritto e sicurezza …[^43] Responsabile dossier affari del Consiglio federale Capo della cancelleria Amministratore di sistema Information Service Center ISCeco |
 | Segreteria di Stato dell’economia | Capo Direzione del lavoro Capo Direzione economia esterna Capo Relazioni economiche bilaterali |
 |  | Capo Strategia e coordinazione – Relazioni economiche bilaterali |
 |  | Caposettore Politica dei controlli all’esportazione Caposettore Sanzioni |
@@ -626,7 +626,7 @@ Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 | Ispettorato federale degli oleo- e gasdotti | Tutte |
 | Ispettorato federale della sicurezza nucleare | Tutte |
 
-## 3. Funzioni in seno ai Servizi del Parlamento<sup>[^41]</sup>
+## 3. Funzioni in seno ai Servizi del Parlamento<sup>[^44]</sup>
 
 | Unità amministrative | Funzioni |
 |---|---|
@@ -648,15 +648,15 @@ Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 | Integrazione informatica e progetti | Tutte |
 | Apprendisti | Tutte |
 
-## 4. Funzioni in seno al Tribunale penale federale<sup>[^42]</sup>
+## 4. Funzioni in seno al Tribunale penale federale<sup>[^45]</sup>
 
 Tutte, eccettuati i giudici
 
 ## 4a. Funzioni in seno al Tribunale amministrativo federale
 
-Collaboratori che concorrono alla procedura di autorizzazione secondo l’articolo 36*b* della legge del 17 giugno 2005<sup>[^43]</sup> sul Tribunale amministrativo federale o assicurano il funzionamento e la manutenzione di mezzi informatici classificati<sup>[^44]</sup>.
+Collaboratori che concorrono alla procedura di autorizzazione secondo l’articolo 36*b* della legge del 17 giugno 2005<sup>[^46]</sup> sul Tribunale amministrativo federale o assicurano il funzionamento e la manutenzione di mezzi informatici classificati<sup>[^47]</sup>.
 
-## 5. Funzioni in seno al Ministero pubblico della Confederazione[^45]
+## 5. Funzioni in seno al Ministero pubblico della Confederazione[^48]
 
 Tutte, eccettuato il procuratore generale della Confederazione e il sostituto procuratore generale della Confederazione
 
@@ -745,7 +745,7 @@ Allegato 2
 
 ## 11. Giustizia militare (GM)
 
-| Formazioni | Funzioni<sup>[^46]</sup> |
+| Formazioni | Funzioni<sup>[^49]</sup> |
 |---|---|
 | SM UUC | Tutte |
 | TMC | Tutte |
@@ -782,7 +782,7 @@ Allegato 3
 
 # Modifica del diritto vigente
 
-…[^47]
+…[^50]
 
 [^1]: RS 120
 [^2]: RS 510.10
@@ -803,31 +803,34 @@ Allegato 3
 [^17]: RS 361.4
 [^18]: Nuovo testo giusta il n. I dell’O del 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
 [^19]: Nuovo testo giusta il n. I dell’O del 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
-[^20]: RU 2012 397
-[^21]: Introdotto dal n. I dell’O del 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
-[^22]: Introdotto dall’all. n. 1 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
-[^23]: Introdotta dal n. II dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4567).
-[^24]: RS 172.220.111.3
-[^25]: Introdotta dal n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-[^26]: Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3765).
-[^27]: Nuovo testo giusta l’all. 10 n. II 1 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
-[^28]: Nuovo testo giusta l’all. 10 n. II 1 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
-[^29]: RS 330
-[^30]: RS 361.4
-[^31]: [RU 2009 7041, 2011 6081, 2013 4359. RU 2014 3231 art. 45]. Vedi ora l’O del del 16 ago. 2017 sui sistemi d’informazione e di memorizzazione del Servizio delle attività informative della Confederazione (RS 121.2).
-[^32]: RS 235.1
-[^33]: RS 172.021
-[^34]: Introdotto dal n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-[^35]: Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
-[^36]: Nuovo testo giusta l’all. 4 n. II 1 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^37]: [RU 2002 377, 2005 4571, 2006 4177 art. 13 4705 n. II 1, 2008 4943 n. I 3 5747 all. n. 2, 2009 6937 all. 4 n. II 2]
-[^38]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
-[^39]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 598).
-[^40]: L’Organo d’esecuzione del servizio civile è stato soppresso in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019.
-[^41]: Elenco secondo comunicazione dei Servizi del Parlamento.
-[^42]: Elenco secondo comunicazione del Tribunale penale federale.
-[^43]: RS 173.32
-[^44]: Elenco secondo comunicazione del Tribunale amministrativo federale.
-[^45]: Elenco secondo comunicazione del Ministero pubblico della Confederazione.
-[^46]: «Giudice della truppa» non è una funzione della giustizia militare.
-[^47]: Le mod. possono essere consultate alla RU 2011 1031.
+[^20]: Abrogata dall’all. 2 n. II 1 dell’O del 31 ago. 2022 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 568).
+[^21]: Abrogato dall’all. 2 n. II 1 dell’O del 31 ago. 2022 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 568).
+[^22]: RU 2012 397
+[^23]: Introdotto dal n. I dell’O del 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
+[^24]: Introdotto dall’all. n. 1 dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5893).
+[^25]: Introdotta dal n. II dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4567).
+[^26]: RS 172.220.111.3
+[^27]: Introdotta dal n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+[^28]: Nuovo testo giusta il n. I dell’O del 15 giu. 2012, in vigore dal 16 lug. 2012 (RU 2012 3765).
+[^29]: Nuovo testo giusta l’all. 10 n. II 1 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^30]: Nuovo testo giusta l’all. 10 n. II 1 dell’O del 19 ott. 2022 sul casellario giudiziale, in vigore dal 23 gen. 2023 (RU 2022 698).
+[^31]: RS 330
+[^32]: RS 361.4
+[^33]: [RU 2009 7041, 2011 6081, 2013 4359. RU 2014 3231 art. 45]. Vedi ora l’O del del 16 ago. 2017 sui sistemi d’informazione e di memorizzazione del Servizio delle attività informative della Confederazione (RS 121.2).
+[^34]: RS 235.1
+[^35]: RS 172.021
+[^36]: Nuovo testo giusta l’all. 2 n. II 1 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^37]: Introdotto dal n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+[^38]: Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+[^39]: Nuovo testo giusta l’all. 4 n. II 1 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^40]: [RU 2002 377, 2005 4571, 2006 4177 art. 13 4705 n. II 1, 2008 4943 n. I 3 5747 all. n. 2, 2009 6937 all. 4 n. II 2]
+[^41]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
+[^42]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 598).
+[^43]: L’Organo d’esecuzione del servizio civile è stato soppresso in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019.
+[^44]: Elenco secondo comunicazione dei Servizi del Parlamento.
+[^45]: Elenco secondo comunicazione del Tribunale penale federale.
+[^46]: RS 173.32
+[^47]: Elenco secondo comunicazione del Tribunale amministrativo federale.
+[^48]: Elenco secondo comunicazione del Ministero pubblico della Confederazione.
+[^49]: «Giudice della truppa» non è una funzione della giustizia militare.
+[^50]: Le mod. possono essere consultate alla RU 2011 1031.
