@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/615"
 title: "Legge federale del 12 giugno 2009 concernente l'imposta sul valore aggiunto (Legge sull'IVA, LIVA)"
 short: "LIVA"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2009-615-20230101-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2009-615-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente l’imposta sul valore aggiunto
 
 (Legge sull’IVA, LIVA)
 
-del 12 giugno 2009 (Stato 1° gennaio 2023)
+del 12 giugno 2009 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1141,13 +1141,24 @@ L’obbligo del segreto non è dato:
 
 ###### Art. 76[^146] Trattamento dei dati
 
-<sup>1</sup> Per l’adempimento dei suoi compiti legali, l’AFC è autorizzata a trattare dati personali e profili della personalità degni di particolare protezione, compresi i dati concernenti sanzioni e procedimenti amministrativi e penali.
+<sup>1</sup> Per l’adempimento dei suoi compiti legali, l’AFC è autorizzata a trattare dati personali degni di particolare protezione, compresi i dati concernenti sanzioni e procedimenti amministrativi e penali.[^147]
 
-<sup>2</sup> ... [^147]
+<sup>2</sup> ... [^148]
 
-###### Art. 76a[^148] Sistema d’informazione
+<sup>3</sup>
 
-<sup>1</sup> L’AFC gestisce un sistema d’informazione per trattare dati personali e dati degni di particolare protezione concernenti sanzioni e procedimenti amministrativi e penali nonché i profili della personalità.
+Per l’adempimento dei compiti legali indicati qui appresso, l’AFC è inoltre autorizzata a effettuare profilazioni, incluse quelle a rischio elevato, ai sensi della legge federale del 25 settembre 2020[^149] sulla protezione dei dati:
+
+- a. eseguire verifiche e controlli;
+- b. accertare l’assoggettamento fiscale;
+- c. riscuotere l’imposta sul valore aggiunto;
+- d. prevenire e perseguire reati;
+- e. eseguire analisi ed elaborare profili di rischio;
+- f. tenere statistiche.[^150]
+
+###### Art. 76a[^151] Sistema d’informazione
+
+<sup>1</sup> L’AFC gestisce un sistema d’informazione per trattare dati personali e dati personali degni di particolare protezione concernenti sanzioni e procedimenti amministrativi e penali.[^152]
 
 <sup>2</sup>
 
@@ -1175,25 +1186,27 @@ Il sistema d’informazione può contenere i seguenti dati personali, compresi q
 - d. dati sulla situazione tributaria;
 - e. dati su debiti e cessioni di crediti;
 - f. dati su procedure di esecuzione, fallimento e sequestro;
-- g. profili della personalità secondo l’articolo 3 lettera d della legge federale del 19 giugno 1992[^149] sulla protezione dei dati;
+- g.[^153] ...
 - h. dati sull’osservanza degli obblighi fiscali;
 - i. dati sul sospetto di infrazioni;
 - j. dati su reati, oggetti sequestrati e mezzi di prova;
 - k. dati su procedimenti amministrativi e penali nonché su procedure di assistenza amministrativa e giudiziaria.
 
-###### Art. 76b[^150] Comunicazione dei dati
+<sup>4</sup> Per l’adempimento dei suoi compiti di vigilanza l’Incaricato federale della protezione dei dati e della trasparenza ha accesso al sistema d’informazione dell’AFC.[^154]
 
-<sup>1</sup> In virtù dell’articolo 10 della legge del 28 giugno 1967[^151] sul Controllo delle finanze, per l’adempimento dei suoi compiti legali il Controllo federale delle finanze ha accesso al sistema d’informazione dell’AFC.
+###### Art. 76b[^155] Comunicazione dei dati
 
-<sup>2</sup> L’AFC può comunicare o rendere accessibili i dati di cui all’articolo 76*a* capoverso 3 mediante procedura di richiamo al personale dell’UDSC incaricato della determinazione e riscossione dell’imposta sul valore aggiunto e dell’esecuzione di procedimenti amministrativi e penali, sempre che questo sia necessario all’esecuzione dei suoi compiti.
+<sup>1</sup> In virtù dell’articolo 10 della legge del 28 giugno 1967[^156] sul Controllo delle finanze, per l’adempimento dei suoi compiti legali il Controllo federale delle finanze ha accesso al sistema d’informazione dell’AFC.
 
-###### Art. 76c[^152] Conservazione dei dati e dei documenti
+<sup>2</sup> L’AFC può comunicare o rendere accessibili mediante procedura di richiamo i dati personali tratti da una profilazione o da una profilazione a rischio elevato secondo l’articolo 76 capoverso 3 come pure i dati di cui all’articolo 76*a* capoverso 3 al personale dell’UDSC incaricato della determinazione e riscossione dell’imposta sul valore aggiunto e dell’esecuzione di procedimenti amministrativi e penali, sempre che questo sia necessario all’esecuzione dei compiti di tale personale.[^157]
+
+###### Art. 76c[^158] Conservazione dei dati e dei documenti
 
 <sup>1</sup> I dati e i documenti utilizzati e trattati in applicazione della presente legge devono essere conservati con cura e sistematicamente, nonché protetti da eventuali effetti nocivi.
 
 <sup>2</sup> I documenti conservati in base alla presente disposizione sono equiparati agli originali.
 
-###### Art. 76d[^153] Disposizioni d’esecuzione
+###### Art. 76d[^159] Disposizioni d’esecuzione
 
 Il Consiglio federale emana disposizioni d’esecuzione concernenti:
 
@@ -1204,7 +1217,7 @@ Il Consiglio federale emana disposizioni d’esecuzione concernenti:
 - e. la durata di conservazione dei dati; e
 - f. l’archiviazione e la distruzione dei dati.
 
-### Sezione 3: Garanzia della corretta riscossione delle imposte[^154]
+### Sezione 3: Garanzia della corretta riscossione delle imposte[^160]
 
 ###### Art. 77 Verifica
 
@@ -1218,7 +1231,7 @@ L’AFC verifica se è adempiuto l’obbligo di annunciarsi come contribuente, d
 
 <sup>3</sup> Il controllo deve essere annunciato per scritto. In casi fondati l’AFC può eccezionalmente prescindere dall’annuncio del controllo.
 
-<sup>4</sup> Il contribuente può, con domanda motivata, chiedere l’esecuzione di un controllo.[^155] Il controllo deve essere effettuato entro due anni.
+<sup>4</sup> Il contribuente può, con domanda motivata, chiedere l’esecuzione di un controllo.[^161] Il controllo deve essere effettuato entro due anni.
 
 <sup>5</sup> Il controllo deve essere concluso entro 360 giorni dal suo annuncio con un avviso di tassazione; quest’ultimo indica l’ammontare del credito fiscale del periodo controllato.
 
@@ -1228,11 +1241,11 @@ Gli accertamenti concernenti terzi, fatti in occasione di un controllo secondo i
 
 - a. la Banca nazionale svizzera;
 - b. una centrale d’emissione di obbligazioni fondiarie;
-- c. una banca o una cassa di risparmio ai sensi della legge dell’8 novembre 1934[^156] sulle banche;
-- d. un istituto finanziario ai sensi della legge del 15 giugno 2018[^157] sugli istituti finanziari;
-- e. un’infrastruttura del mercato finanziario ai sensi della legge del 19 giugno 2015[^158] sull’infrastruttura finanziaria.[^159]
+- c. una banca o una cassa di risparmio ai sensi della legge dell’8 novembre 1934[^162] sulle banche;
+- d. un istituto finanziario ai sensi della legge del 15 giugno 2018[^163] sugli istituti finanziari;
+- e. un’infrastruttura del mercato finanziario ai sensi della legge del 19 giugno 2015[^164] sull’infrastruttura finanziaria.[^165]
 
-<sup>7</sup> Il segreto professionale previsto dalla legge sulle banche, dalla legge sugli istituti finanziari e dalla legge sull’infrastruttura finanziaria deve essere tutelato.[^160]
+<sup>7</sup> Il segreto professionale previsto dalla legge sulle banche, dalla legge sugli istituti finanziari e dalla legge sull’infrastruttura finanziaria deve essere tutelato.[^166]
 
 ###### Art. 79 Tassazione d’ufficio
 
@@ -1248,7 +1261,7 @@ Se la registrazione esatta di singoli fatti essenziali al calcolo dell’imposta
 
 ###### Art. 81 Principi
 
-<sup>1</sup> Le disposizioni della PA[^161] sono applicabili. L’articolo 2 capoverso 1 PA non si applica alla procedura in materia di imposta sul valore aggiunto.
+<sup>1</sup> Le disposizioni della PA[^167] sono applicabili. L’articolo 2 capoverso 1 PA non si applica alla procedura in materia di imposta sul valore aggiunto.
 
 <sup>2</sup> Le autorità accertano d’ufficio i fatti giuridicamente rilevanti.
 
@@ -1277,7 +1290,7 @@ D’ufficio o su richiesta del contribuente, l’AFC prende tutte le decisioni n
 
 <sup>3</sup> Se il reclamo non soddisfa questi requisiti o se le conclusioni o i motivi non sono sufficientemente chiari, l’AFC assegna al reclamante un breve termine suppletivo per rimediarvi. Essa gli assegna questo termine suppletivo con la comminatoria che, decorrendo infruttuoso, essa deciderà in base agli atti o, qualora manchino le conclusioni, i motivi, la firma oppure la procura, non entrerà nel merito del reclamo.
 
-<sup>4</sup> Se il reclamo è presentato contro una decisione già esaustivamente motivata dell’AFC, quest’ultima, su richiesta o con il consenso del reclamante, lo trasmette come ricorso al Tribunale amministrativo federale.[^162]
+<sup>4</sup> Se il reclamo è presentato contro una decisione già esaustivamente motivata dell’AFC, quest’ultima, su richiesta o con il consenso del reclamante, lo trasmette come ricorso al Tribunale amministrativo federale.[^168]
 
 <sup>5</sup> La procedura di reclamo è continuata anche in caso di ritiro del reclamo, se vi sono indizi che fanno supporre che la decisione impugnata non sia conforme alle disposizioni di legge determinanti.
 
@@ -1289,7 +1302,7 @@ D’ufficio o su richiesta del contribuente, l’AFC prende tutte le decisioni n
 
 ###### Art. 85 Revisione, interpretazione e rettifica
 
-Gli articoli 66–69 PA[^163] si applicano alla revisione, all’interpretazione e alla rettifica di avvisi di tassazione, decisioni e decisioni su reclamo dell’AFC.
+Gli articoli 66–69 PA[^169] si applicano alla revisione, all’interpretazione e alla rettifica di avvisi di tassazione, decisioni e decisioni su reclamo dell’AFC.
 
 ## Capitolo 6: Riscossione
 
@@ -1305,9 +1318,9 @@ Gli articoli 66–69 PA[^163] si applicano alla revisione, all’interpretazione
 
 <sup>5</sup> Se l’AFC ha determinato secondo il suo apprezzamento l’ammontare d’imposta provvisoriamente dovuto per il quale è stata promossa l’esecuzione, la decisione sul reclamo è impugnabile con ricorso al Tribunale amministrativo federale. Il ricorso non ha effetto sospensivo, salvo che il Tribunale lo disponga su domanda motivata. Il Tribunale amministrativo federale decide definitivamente.
 
-<sup>6</sup> L’articolo 85*a* della legge federale dell’11 aprile 1889[^164] sulla esecuzione e sul fallimento (LEF) non è applicabile.
+<sup>6</sup> L’articolo 85*a* della legge federale dell’11 aprile 1889[^170] sulla esecuzione e sul fallimento (LEF) non è applicabile.
 
-<sup>7</sup> La riscossione di un ammontare d’imposta secondo il capoverso 2 lascia impregiudicata la determinazione del credito fiscale definitivo secondo gli articoli 72, 78 e 82. Se la determinazione del credito fiscale non ha luogo a causa di inattività del contribuente, in particolare perché non corregge le lacune ai sensi dell’articolo 72 né chiede una decisione ai sensi dell’articolo 82, con la scadenza del termine di prescrizione del diritto di tassazione si considerano credito fiscale anche gli importi dell’imposta determinati dall’AFC secondo il capoverso 2.[^165]
+<sup>7</sup> La riscossione di un ammontare d’imposta secondo il capoverso 2 lascia impregiudicata la determinazione del credito fiscale definitivo secondo gli articoli 72, 78 e 82. Se la determinazione del credito fiscale non ha luogo a causa di inattività del contribuente, in particolare perché non corregge le lacune ai sensi dell’articolo 72 né chiede una decisione ai sensi dell’articolo 82, con la scadenza del termine di prescrizione del diritto di tassazione si considerano credito fiscale anche gli importi dell’imposta determinati dall’AFC secondo il capoverso 2.[^171]
 
 <sup>8</sup> Invece di pagare l’imposta, il contribuente può prestare garanzie secondo l’articolo 93 capoverso 7.
 
@@ -1331,7 +1344,7 @@ Sono fatti salvi:
 - b. l’impiego dell’eccedenza a garanzia dell’imposta secondo l’articolo 94 capoverso 1;
 - c. l’impiego dell’eccedenza per la compensazione di crediti tra servizi federali.
 
-<sup>3</sup> Il contribuente può chiedere la restituzione di imposte pagate ma non dovute, purché il credito fiscale non sia passato in giudicato.[^166]
+<sup>3</sup> Il contribuente può chiedere la restituzione di imposte pagate ma non dovute, purché il credito fiscale non sia passato in giudicato.[^172]
 
 <sup>4</sup> Se il versamento dell’eccedenza secondo il capoverso 1 o la restituzione secondo il capoverso 3 sono effettuati oltre il 60° giorno dalla ricezione del rendiconto o della richiesta scritta di restituzione presso l’AFC, è corrisposto un interesse rimuneratorio a contare dal 61° giorno sino a quello del versamento o della restituzione.
 
@@ -1339,13 +1352,13 @@ Sono fatti salvi:
 
 <sup>1</sup> Se l’imposta, gli interessi, le spese e le multe non sono pagati, l’AFC promuove l’esecuzione e prende tutti i provvedimenti opportuni previsti dal diritto civile e dal diritto dell’esecuzione forzata.
 
-<sup>2</sup> Se il credito fiscale non è ancora passato in giudicato ed è contestato, l’AFC emana una decisione. La collocazione definitiva non si opera finché non esista una decisione passata in giudicato.[^167]
+<sup>2</sup> Se il credito fiscale non è ancora passato in giudicato ed è contestato, l’AFC emana una decisione. La collocazione definitiva non si opera finché non esista una decisione passata in giudicato.[^173]
 
 <sup>3</sup> L’opposizione del contribuente comporta l’apertura della procedura di rigetto. L’AFC è competente per l’eliminazione dell’opposizione.
 
-<sup>4</sup> …[^168]
+<sup>4</sup> …[^174]
 
-<sup>5</sup> L’AFC deve indicare i crediti fiscali negli inventari pubblici o insinuarli in caso di diffida pubblica ai creditori.[^169]
+<sup>5</sup> L’AFC deve indicare i crediti fiscali negli inventari pubblici o insinuarli in caso di diffida pubblica ai creditori.[^175]
 
 <sup>6</sup> Gli importi d’imposta conseguiti nell’ambito di una procedura d’esecuzione forzata costituiscono spese di realizzazione.
 
@@ -1373,15 +1386,15 @@ Sono fatti salvi:
 
 <sup>5</sup> Il diritto di esigere il pagamento si prescrive in ogni caso in dieci anni dalla fine dell’anno in cui la pretesa è passata in giudicato.
 
-<sup>6</sup> Se per un credito fiscale è rilasciato un attestato di carenza di beni, la prescrizione del diritto di esigere il pagamento è retta dalle disposizioni della LEF[^170].
+<sup>6</sup> Se per un credito fiscale è rilasciato un attestato di carenza di beni, la prescrizione del diritto di esigere il pagamento è retta dalle disposizioni della LEF[^176].
 
 ###### Art. 92 Condono dell’imposta
 
 <sup>1</sup>
 
-L’AFC può condonare in tutto o in parte un’imposta accertata e passata in giudicato se:[^171]
+L’AFC può condonare in tutto o in parte un’imposta accertata e passata in giudicato se:[^177]
 
-- a.[^172] il contribuente non ha fatturato e incassato l’imposta per un motivo scusabile, un trasferimento successivo della stessa non è possibile o ragionevolmente esigibile e il pagamento dell’imposta risulterebbe estremamente gravoso per lui;
+- a.[^178] il contribuente non ha fatturato e incassato l’imposta per un motivo scusabile, un trasferimento successivo della stessa non è possibile o ragionevolmente esigibile e il pagamento dell’imposta risulterebbe estremamente gravoso per lui;
 - b. il contribuente deve l’imposta unicamente perché non ha rispettato prescrizioni formali o ha commesso errori per motivi di organizzazione e risulta o egli dimostra che la Confederazione non ha subito una perdita d’imposta; o
 - c. il contribuente non ha potuto adempiere i suoi obblighi per un motivo scusabile, ma può successivamente dimostrare o rendere verosimile che la tassazione d’ufficio dell’AFC era troppo elevata; in tal caso il condono può essere accordato soltanto sino a concorrenza dell’importo tassato in eccesso.
 
@@ -1393,7 +1406,7 @@ L’AFC può condonare in tutto o in parte un’imposta accertata e passata in g
 
 <sup>5</sup> La procedura di condono dell’imposta è gratuita. Le spese possono tuttavia essere addossate in tutto o in parte al richiedente se ha presentato una domanda manifestamente infondata.
 
-<sup>6</sup> …[^173]
+<sup>6</sup> …[^179]
 
 ## Capitolo 7: Garanzia dell’imposta
 
@@ -1401,7 +1414,7 @@ L’AFC può condonare in tutto o in parte un’imposta accertata e passata in g
 
 <sup>1</sup>
 
-L’AFC può esigere garanzie per le imposte, gli interessi e le spese, anche se non sono passati in giudicato, né scaduti, se:[^174]
+L’AFC può esigere garanzie per le imposte, gli interessi e le spese, anche se non sono passati in giudicato, né scaduti, se:[^180]
 
 - a. l’esazione tempestiva sembra in pericolo;
 - b. il debitore prende disposizioni per abbandonare il suo domicilio, la sua sede sociale o il suo stabilimento d’impresa in Svizzera o per farsi cancellare dal registro svizzero di commercio;
@@ -1411,7 +1424,7 @@ L’AFC può esigere garanzie per le imposte, gli interessi e le spese, anche se
 
 <sup>2</sup> Se il contribuente rinuncia all’esenzione dall’assoggettamento (art. 11) o opta per l’imposizione di prestazioni escluse dall’imposta (art. 22), l’AFC può esigere che presti garanzie conformemente al capoverso 7.
 
-<sup>3</sup> La richiesta di garanzie deve indicare la causa giuridica delle stesse, l’importo da garantire e l’ufficio incaricato di riceverle; essa vale come decreto di sequestro ai sensi dell’articolo 274 LEF[^175]. Contro la richiesta di garanzie non è ammesso reclamo.
+<sup>3</sup> La richiesta di garanzie deve indicare la causa giuridica delle stesse, l’importo da garantire e l’ufficio incaricato di riceverle; essa vale come decreto di sequestro ai sensi dell’articolo 274 LEF[^181]. Contro la richiesta di garanzie non è ammesso reclamo.
 
 <sup>4</sup> La richiesta di garanzie è impugnabile con ricorso al Tribunale amministrativo federale.
 
@@ -1473,7 +1486,7 @@ b. non fornendo i dati richiesti o fornendo dati inveritieri o incompleti, inten
 
 ###### Art. 97 Commisurazione della pena e sottrazione d’imposta qualificata
 
-<sup>1</sup> La multa è commisurata conformemente all’articolo 106 capoverso 3 del Codice penale (CP)[^176]; l’articolo 34 CP può essere considerato per analogia. Se il profitto fiscale ottenuto è superiore all’importo massimo della pena comminata e l’infrazione è intenzionale, la multa può essere aumentata sino al doppio del profitto fiscale.
+<sup>1</sup> La multa è commisurata conformemente all’articolo 106 capoverso 3 del Codice penale (CP)[^182]; l’articolo 34 CP può essere considerato per analogia. Se il profitto fiscale ottenuto è superiore all’importo massimo della pena comminata e l’infrazione è intenzionale, la multa può essere aumentata sino al doppio del profitto fiscale.
 
 <sup>2</sup>
 
@@ -1503,11 +1516,11 @@ Chiunque acquista, accetta in dono, in pegno o altrimenti in custodia, occulta, 
 
 ###### Art. 100 Infrazioni commesse nell’azienda
 
-Se la multa applicabile non supera i 100 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 DPA[^177] esigerebbe provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
+Se la multa applicabile non supera i 100 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 DPA[^183] esigerebbe provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
 
 ###### Art. 101 Concorso di infrazioni
 
-<sup>1</sup> Gli articoli 7, 9, 11, 12 capoverso 4 e 13 DPA[^178] non sono applicabili.
+<sup>1</sup> Gli articoli 7, 9, 11, 12 capoverso 4 e 13 DPA[^184] non sono applicabili.
 
 <sup>2</sup> Una condanna secondo l’articolo 98 lettera a della presente legge non esclude una condanna secondo gli articoli 96 e 97.
 
@@ -1523,24 +1536,24 @@ Se la multa applicabile non supera i 100 000 franchi e se la determinazione dell
 
 Se il contribuente denuncia spontaneamente un’infrazione alla presente legge prima che sia nota all’autorità competente, si prescinde dall’aprire un procedimento penale nei suoi confronti, a condizione che:
 
-- a.[^179] aiuti l’autorità, per quanto si possa ragionevolmente pretendere da lui, a determinare l’ammontare dell’imposta dovuta o da restituire; e
+- a.[^185] aiuti l’autorità, per quanto si possa ragionevolmente pretendere da lui, a determinare l’ammontare dell’imposta dovuta o da restituire; e
 - b. si adoperi seriamente per pagare l’imposta dovuta o da restituire.
 
 <sup>2</sup> Se un non contribuente denuncia spontaneamente un’infrazione alla presente legge da lui commessa o cui ha partecipato, si prescinde dall’aprire un procedimento penale nei suoi confronti.
 
-<sup>3</sup> L’autodenuncia di una persona giuridica dev’essere presentata dai suoi organi o rappresentanti. La loro responsabilità solidale secondo l’articolo 12 capoverso 3 DPA[^180] decade e non si procede penalmente nei loro confronti.
+<sup>3</sup> L’autodenuncia di una persona giuridica dev’essere presentata dai suoi organi o rappresentanti. La loro responsabilità solidale secondo l’articolo 12 capoverso 3 DPA[^186] decade e non si procede penalmente nei loro confronti.
 
 <sup>4</sup> Una correzione del rendiconto secondo l’articolo 72 capoverso 2 è considerata autodenuncia.
 
 ###### Art. 103 Azione penale
 
-<sup>1</sup> La DPA[^181], eccettuati gli articoli 63 capoversi 1 e 2, 69 capoverso 2, 73 capoverso 1, ultimo periodo, nonché 77 capoverso 4, è applicabile all’azione penale.
+<sup>1</sup> La DPA[^187], eccettuati gli articoli 63 capoversi 1 e 2, 69 capoverso 2, 73 capoverso 1, ultimo periodo, nonché 77 capoverso 4, è applicabile all’azione penale.
 
 <sup>2</sup> L’azione penale per le infrazioni in materia di imposta sulle prestazioni eseguite sul territorio svizzero e di imposta sull’acquisto spetta all’AFC, quella in materia di imposta sull’importazione all’UDSC.
 
 <sup>3</sup> Nelle cause penali strettamente connesse sotto il profilo materiale che sono di competenza sia dell’AFC sia dell’UDSC, l’AFC può, d’intesa con l’UDSC, decidere di riunire i procedimenti presso una delle due autorità.
 
-<sup>4</sup> Si può prescindere dal procedimento penale se la colpa e le conseguenze del fatto sono di lieve entità (art. 52 CP[^182]). In tal caso è emanato un decreto di non luogo a procedere o di abbandono.
+<sup>4</sup> Si può prescindere dal procedimento penale se la colpa e le conseguenze del fatto sono di lieve entità (art. 52 CP[^188]). In tal caso è emanato un decreto di non luogo a procedere o di abbandono.
 
 <sup>5</sup> Se l’autorità competente deve istruire o giudicare anche altre cause concernenti reati ai quali è applicabile la DPA, il capoverso 1 si applica a tutti i reati.
 
@@ -1561,13 +1574,13 @@ Se il contribuente denuncia spontaneamente un’infrazione alla presente legge p
 Il diritto di avviare un procedimento penale si prescrive:
 
 - a. in caso di violazione di obblighi procedurali, al momento del passaggio in giudicato del credito fiscale connesso con tale violazione;
-- b.[^183]
+- b.[^189]
   nell’ambito dell’imposta sulle prestazioni eseguite sul territorio svizzero e dell’imposta sull’acquisto:
   - 1. per le contravvenzioni secondo l’articolo 96 capoversi 1–3, in sei mesi dal passaggio in giudicato del corrispondente credito fiscale,
   - 2. in caso di sottrazione d’imposta secondo l’articolo 96 capoverso 4, in due anni dal passaggio in giudicato del corrispondente credito fiscale,
-  - 3. per i delitti secondo l’articolo 97 capoverso 2 e per i delitti secondo gli articoli 14–17 DPA[^184], in sette anni dalla fine del periodo fiscale interessato;
-- c.[^185] nell’ambito dell’imposta sull’importazione: per tutti i delitti e le contravvenzioni secondo gli articoli 96, 97 capoverso 2 e 99 nonché per i delitti secondo gli articoli 14−17 DPA, in sette anni;
-- d. ed e.[^186] …
+  - 3. per i delitti secondo l’articolo 97 capoverso 2 e per i delitti secondo gli articoli 14–17 DPA[^190], in sette anni dalla fine del periodo fiscale interessato;
+- c.[^191] nell’ambito dell’imposta sull’importazione: per tutti i delitti e le contravvenzioni secondo gli articoli 96, 97 capoverso 2 e 99 nonché per i delitti secondo gli articoli 14−17 DPA, in sette anni;
+- d. ed e.[^192] …
 
 <sup>2</sup> L’azione penale non si prescrive più se prima della scadenza del termine di prescrizione è pronunciata una decisione penale o una sentenza di primo grado.
 
@@ -1582,7 +1595,7 @@ La prescrizione dell’obbligo di pagamento o restituzione secondo l’articolo 
 
 ###### Art. 106 Riscossione e prescrizione delle multe e delle spese
 
-<sup>1</sup> Le multe e le spese stabilite nel procedimento penale fiscale sono riscosse secondo la procedura di cui agli articoli 86–90. L’articolo 36 CP[^187] è applicabile.
+<sup>1</sup> Le multe e le spese stabilite nel procedimento penale fiscale sono riscosse secondo la procedura di cui agli articoli 86–90. L’articolo 36 CP[^193] è applicabile.
 
 <sup>2</sup> La prescrizione del diritto di riscossione è retta dall’articolo 91.
 
@@ -1596,11 +1609,11 @@ La prescrizione dell’obbligo di pagamento o restituzione secondo l’articolo 
 
 Il Consiglio federale:
 
-- a. disciplina lo sgravio dall’IVA per i beneficiari di esenzioni fiscali di cui all’articolo 2 della legge del 22 giugno 2007[^188] sullo Stato ospite;
+- a. disciplina lo sgravio dall’IVA per i beneficiari di esenzioni fiscali di cui all’articolo 2 della legge del 22 giugno 2007[^194] sullo Stato ospite;
 - b. disciplina a quali condizioni l’imposta gravante prestazioni eseguite sul territorio svizzero a destinatari con domicilio o sede all’estero o gravante le loro importazioni può essere rimborsata, purché la reciprocità da parte del loro Paese di domicilio o di sede sia garantita; al riguardo devono valere di principio le stesse esigenze valide per i contribuenti sul territorio svizzero in materia di deduzione dell’imposta precedente;
-- c.[^189] disciplina il trattamento in materia di IVA delle prestazioni rese a persone che appartengono al personale e sono allo stesso tempo persone strettamente vincolate; a tale scopo tiene conto del trattamento di queste prestazioni nel quadro dell’imposta federale diretta e può prevedere eccezioni all’articolo 24 capoverso 2.
+- c.[^195] disciplina il trattamento in materia di IVA delle prestazioni rese a persone che appartengono al personale e sono allo stesso tempo persone strettamente vincolate; a tale scopo tiene conto del trattamento di queste prestazioni nel quadro dell’imposta federale diretta e può prevedere eccezioni all’articolo 24 capoverso 2.
 
-<sup>2</sup> Il Consiglio federale può emanare, in deroga alla presente legge, disposizioni concernenti l’imposizione delle operazioni con monete d’oro e con oro fino nonché l’imposizione della loro importazione.[^190]
+<sup>2</sup> Il Consiglio federale può emanare, in deroga alla presente legge, disposizioni concernenti l’imposizione delle operazioni con monete d’oro e con oro fino nonché l’imposizione della loro importazione.[^196]
 
 <sup>3</sup> Il Consiglio federale emana le prescrizioni di esecuzione.
 
@@ -1614,7 +1627,7 @@ Il DFF:
 
 ###### Art. 109 Organo consultivo
 
-<sup>1</sup> Il Consiglio federale può istituire un organo consultivo composto di rappresentanti dei contribuenti, dei Cantoni, degli ambienti scientifici, degli operatori fiscali e dei consumatori.[^191]
+<sup>1</sup> Il Consiglio federale può istituire un organo consultivo composto di rappresentanti dei contribuenti, dei Cantoni, degli ambienti scientifici, degli operatori fiscali e dei consumatori.[^197]
 
 <sup>2</sup> L’organo consultivo esamina le conseguenze degli adeguamenti della presente legge, delle sue disposizioni di esecuzione e delle prassi per i contribuenti e l’economia.
 
@@ -1624,11 +1637,11 @@ Il DFF:
 
 ###### Art. 110 Diritto previgente: abrogazione
 
-La legge del 2 settembre 1999[^192] sull’IVA è abrogata.
+La legge del 2 settembre 1999[^198] sull’IVA è abrogata.
 
 ###### Art. 111 Modifica del diritto vigente
 
-...[^193]
+...[^199]
 
 ## Capitolo 3: Disposizioni transitorie
 
@@ -1656,11 +1669,11 @@ La legge del 2 settembre 1999[^192] sull’IVA è abrogata.
 
 ###### Art. 115 Modifica delle aliquote d’imposta
 
-<sup>1</sup> Gli articoli 112 e 113 sono applicabili per analogia alla modifica delle aliquote d’imposta. Il Consiglio federale adegua di conseguenza gli importi massimi stabiliti nell’articolo 37 capoverso 1.[^194]
+<sup>1</sup> Gli articoli 112 e 113 sono applicabili per analogia alla modifica delle aliquote d’imposta. Il Consiglio federale adegua di conseguenza gli importi massimi stabiliti nell’articolo 37 capoverso 1.[^200]
 
 <sup>2</sup> Per il calcolo degli importi dell’imposta secondo le aliquote previgenti, ai contribuenti sono accordati termini sufficientemente lunghi a seconda del genere dei contratti di fornitura di beni e di prestazione di servizi.
 
-###### Art. 115a[^195] Disposizione transitoria della modifica del 30 settembre 2016
+###### Art. 115a[^201] Disposizione transitoria della modifica del 30 settembre 2016
 
 Su pezzi da collezione quali oggetti d’arte, antichità e simili per i quali al momento dell’entrata in vigore della modifica del 30 settembre 2016 è già stata dedotta l’imposta precedente, la deduzione dell’imposta precedente non deve essere annullata, purché la vendita dei beni in questione sia effettuata sul territorio svizzero e sia versata l’imposta sul valore aggiunto sul prezzo di vendita totale.
 
@@ -1668,13 +1681,13 @@ Su pezzi da collezione quali oggetti d’arte, antichità e simili per i quali a
 
 ###### Art. 116
 
-<sup>1</sup> La presente legge sottostà a referendum facoltativo.[^196]
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.[^202]
 
-<sup>2</sup> Fatto salvo il capoverso 3, essa entra in vigore il 1° gennaio 2010. Il Consiglio federale determina l’entrata in vigore degli articoli 34 capoverso 3 e 78 capoverso 4.[^197]
+<sup>2</sup> Fatto salvo il capoverso 3, essa entra in vigore il 1° gennaio 2010. Il Consiglio federale determina l’entrata in vigore degli articoli 34 capoverso 3 e 78 capoverso 4.[^203]
 
 <sup>3</sup> In caso di referendum e di accettazione della presente legge in votazione popolare, il Consiglio federale ne determina l’entrata in vigore.
 
-# Disposizione transitoria della modifica del 19 marzo 2010[^198]
+# Disposizione transitoria della modifica del 19 marzo 2010[^204]
 
 [^1]: RS 101
 [^2]: FF 2008 6033
@@ -1822,55 +1835,61 @@ Su pezzi da collezione quali oggetti d’arte, antichità e simili per i quali a
 [^144]: RS 631.0
 [^145]: Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
 [^146]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^147]: Abrogato dall’all. n. 18 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^148]: Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^147]: Nuovo testo giusta l’all. 1 n. II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^148]: Abrogato dall’all. n. 18 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
 [^149]: RS 235.1
-[^150]: Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^151]: RS 614.0
-[^152]: Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^153]: Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^154]: Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^155]: RU 2009 7129
-[^156]: RS 952.0
-[^157]: RS 954.1
-[^158]: RS 958.1
-[^159]: Nuovo testo giusta l’all. n. II 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^160]: Introdotto dall’all. n. II 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^161]: RS 172.021
-[^162]: RU 2009 7129
-[^163]: RS 172.021
-[^164]: RS 281.1
-[^165]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^166]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^167]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^168]: Abrogato dal n. I della L del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^169]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^150]: Introdotto dall’all. 1 n. II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^151]: Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^152]: Nuovo testo giusta l’all. 1 n. II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^153]: Abrogata dall’all. 1 n. II 49 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^154]: Introdotto dall’all. 1 n. II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^155]: Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^156]: RS 614.0
+[^157]: Nuovo testo giusta l’all. 1 n. II 49 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^158]: Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^159]: Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^160]: Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^161]: RU 2009 7129
+[^162]: RS 952.0
+[^163]: RS 954.1
+[^164]: RS 958.1
+[^165]: Nuovo testo giusta l’all. n. II 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^166]: Introdotto dall’all. n. II 8 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^167]: RS 172.021
+[^168]: RU 2009 7129
+[^169]: RS 172.021
 [^170]: RS 281.1
 [^171]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^172]: RU 2009 7129
-[^173]: Abrogato dal n. I della L del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^174]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^175]: RS 281.1
-[^176]: RS 311.0
-[^177]: RS 313.0
-[^178]: RS 313.0
-[^179]: RU 2009 7129
-[^180]: RS 313.0
-[^181]: RS 313.0
+[^172]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^173]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^174]: Abrogato dal n. I della L del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^175]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^176]: RS 281.1
+[^177]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^178]: RU 2009 7129
+[^179]: Abrogato dal n. I della L del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^180]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^181]: RS 281.1
 [^182]: RS 311.0
-[^183]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^183]: RS 313.0
 [^184]: RS 313.0
-[^185]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^186]: Abrogate dal n. I della L del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^187]: RS 311.0
-[^188]: RS 192.12
-[^189]: Introdotta dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^190]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^185]: RU 2009 7129
+[^186]: RS 313.0
+[^187]: RS 313.0
+[^188]: RS 311.0
+[^189]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^190]: RS 313.0
 [^191]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^192]: [RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2, 2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637 all. n. II 5]
-[^193]: Le mod. possono essere consultate alla RU 2009 5203.
-[^194]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^195]: Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575 5059; FF 2015 2161).
-[^196]: Il termine di referendum per la presente L è scaduto inutilizzato il 1° ott. 2009 (FF 2009 3789).
-[^197]: L’art. 78 cpv. 4 è in vigore dal 1° gen. 2012 (RU 2011 4737).
-[^198]: RU 2011 1167; FF 2008 6761. Priva d’oggetto giusta l’art. 21 cpv. 2 n. 28 lett. c qui avanti, con effetto dal 1° gen. 2018.
+[^192]: Abrogate dal n. I della L del 30 set. 2016, con effetto dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^193]: RS 311.0
+[^194]: RS 192.12
+[^195]: Introdotta dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^196]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^197]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^198]: [RU 2000 1300, 1134; 2001 3086; 2002 1480; 2004 4719 all. n. II 5; 2005 4545 all. n. 2; 2006 2197 all. n. 52, 2673, 3243, 5379 all. n. II 5; 2007 1411 all. n. 7, 3425 all. n. 1, 6637 all. n. II 5]
+[^199]: Le mod. possono essere consultate alla RU 2009 5203.
+[^200]: Nuovo testo giusta il n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^201]: Introdotto dal n. I della L del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575 5059; FF 2015 2161).
+[^202]: Il termine di referendum per la presente L è scaduto inutilizzato il 1° ott. 2009 (FF 2009 3789).
+[^203]: L’art. 78 cpv. 4 è in vigore dal 1° gen. 2012 (RU 2011 4737).
+[^204]: RU 2011 1167; FF 2008 6761. Priva d’oggetto giusta l’art. 21 cpv. 2 n. 28 lett. c qui avanti, con effetto dal 1° gen. 2018.
