@@ -4,8 +4,8 @@ sr: "150.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/733"
 title: "Verordnung vom 2. November 2016 zum Bundesgesetz zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/733/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2016-733-20170101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/733/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2016-733-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>zum Bundesgesetz zum Internationalen <br>Übereinkommen zum Schutz aller Personen <br>vor dem Verschwindenlassen
 
-vom 2. November 2016 (Stand am 1. Januar 2017)
+vom 2. November 2016 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -99,7 +99,7 @@ Die innerhalb von fedpol für die Führung der Koordinationsstelle des Bundes ve
 
 <sup>1</sup> Die Daten im Geschäfts- und Aktenverwaltungssystem werden 20 Jahre nach der ersten Erfassung vernichtet.
 
-<sup>2</sup> Die Archivierung der Daten richtet sich nach Artikel 21 des Bundesgesetzes vom 19. Juni 1992[^3] über den Datenschutz und nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^4].
+<sup>2</sup> Die Archivierung der Daten richtet sich nach Artikel 38 des Datenschutzgesetzes vom 25. September 2020[^3] und nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^4].[^5]
 
 # 3. Abschnitt: Schlussbestimmung
 
@@ -111,3 +111,4 @@ Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 [^2]: SR 312.0
 [^3]: SR 235.1
 [^4]: SR 152.1
+[^5]: Fassung gemäss Anhang 2 Ziff. II 11 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
