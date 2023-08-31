@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/533"
 title: "Loi fédérale du 16 décembre 2005 sur l'agrément et la surveillance des réviseurs (Loi sur la surveillance de la révision, LSR)"
 short: "LSR"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-533-20200101-fr-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-533-20230901-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’agrément et la surveillance des réviseurs
 
 (Loi sur la surveillance de la révision, LSR)
 
-du 16 décembre 2005 (Etat le 1<sup>er</sup> janvier 2020)
+du 16 décembre 2005 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -250,28 +250,32 @@ Les personnes et les entreprises ci-après fournissent à l’autorité de surve
 
 <sup>2</sup> Les personnes et les entreprises visées à l’al. 1, let. a et b, communiquent, immédiatement et par écrit, à l’autorité de surveillance tout événement important pour l’agrément ou pour la surveillance.
 
+###### Art. 15b[^33] Traitement de données personnelles et de données concernant des personnes morales
+
+Pour accomplir leurs tâches légales, l’autorité de surveillance peut traiter des données personnelles et des données concernant des personnes morales, y compris des données sensibles au sens de la loi fédérale du 25 septembre 2020 sur la protection des données[^34] et des données sensibles concernant des personnes morales au sens de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^35].
+
 ###### Art. 16 Contrôle des entreprises de révision soumises à la surveillance de l’État
 
-<sup>1</sup> Tous les trois ans au moins, l’autorité de surveillance procède à un contrôle approfondi des entreprises de révision soumises à la surveillance de l’État.[^33]
+<sup>1</sup> Tous les trois ans au moins, l’autorité de surveillance procède à un contrôle approfondi des entreprises de révision soumises à la surveillance de l’État.[^36]
 
-<sup>1bis</sup> ...[^34]
+<sup>1bis</sup> ...[^37]
 
-<sup>1ter</sup> Lorsque l’autorité de surveillance soupçonne une entreprise de violer ses obligations légales, elle procède aux vérifications nécessaires sans tenir compte du cycle de contrôle prévu à l’al. 1.[^35]
+<sup>1ter</sup> Lorsque l’autorité de surveillance soupçonne une entreprise de violer ses obligations légales, elle procède aux vérifications nécessaires sans tenir compte du cycle de contrôle prévu à l’al. 1.[^38]
 
 <sup>2</sup>
 
 Elle contrôle:
 
 - a. l’exactitude des données contenues dans les documents joints à la demande d’agrément;
-- b.[^36] le respect par l’entreprise de ses obligations légales et des normes de révision et d’assurance-qualité qu’elle a reconnues ainsi que la conformité de ses prestations à l’éthique professionnelle, la déontologie et, le cas échéant, au règlement de cotation;
+- b.[^39] le respect par l’entreprise de ses obligations légales et des normes de révision et d’assurance-qualité qu’elle a reconnues ainsi que la conformité de ses prestations à l’éthique professionnelle, la déontologie et, le cas échéant, au règlement de cotation;
 - c. la qualité des prestations fournies en matière de révision par échantillonnage;
 - d. le respect par l’entreprise des directives qu’elle lui a données et leur application.
 
 <sup>3</sup> Elle établit à l’intention de l’organe supérieur de direction ou d’administration de l’entreprise de révision un rapport écrit sur le résultat de son contrôle.
 
-<sup>4</sup> Si elle constate que l’entreprise soumise à la surveillance de l’État a enfreint ses obligations légales, elle lui adresse un avertissement écrit, lui donne des directives pour régulariser sa situation et lui impartit à cet effet un délai de douze mois au plus.[^37] Pour de justes motifs, elle peut lui accorder une prolongation adéquate.
+<sup>4</sup> Si elle constate que l’entreprise soumise à la surveillance de l’État a enfreint ses obligations légales, elle lui adresse un avertissement écrit, lui donne des directives pour régulariser sa situation et lui impartit à cet effet un délai de douze mois au plus.[^40] Pour de justes motifs, elle peut lui accorder une prolongation adéquate.
 
-###### Art. 16a[^38] Normes de révision et d’assurance-qualité
+###### Art. 16a[^41] Normes de révision et d’assurance-qualité
 
 <sup>1</sup> Les entreprises de révision soumises à la surveillance de l’État se conforment aux normes de révision et d’assurance-qualité lorsqu’elles fournissent des prestations en matière de révision au sens de l’art. 2, let. a, ch. 1.
 
@@ -279,13 +283,13 @@ Elle contrôle:
 
 ###### Art. 17 Retrait de l’agrément
 
-<sup>1</sup> Lorsqu’une personne physique agréée ou une entreprise de révision agréée ne remplit plus les conditions d’agrément visées aux art. 4 à 6 ou 9a, l’autorité de surveillance peut lui retirer l’agrément pour une durée déterminée ou indéterminée. Lorsque la personne concernée est en mesure de régulariser sa situation, l’autorité de surveillance lui adresse préalablement une commination de retrait. Elle lui adresse un avertissement écrit si le retrait de l’agrément est disproportionné.[^39]
+<sup>1</sup> Lorsqu’une personne physique agréée ou une entreprise de révision agréée ne remplit plus les conditions d’agrément visées aux art. 4 à 6 ou 9a, l’autorité de surveillance peut lui retirer l’agrément pour une durée déterminée ou indéterminée. Lorsque la personne concernée est en mesure de régulariser sa situation, l’autorité de surveillance lui adresse préalablement une commination de retrait. Elle lui adresse un avertissement écrit si le retrait de l’agrément est disproportionné.[^42]
 
 <sup>2</sup> Lorsqu’une entreprise soumise à la surveillance de l’État ne remplit plus les conditions d’agrément ou enfreint à plusieurs reprises ou de manière grave les obligations légales, l’autorité de surveillance peut lui retirer l’agrément pour une durée déterminée ou indéterminée. Au préalable, elle lui adresse une commination de retrait, sauf si l’entreprise a gravement enfreint la loi.
 
 <sup>3</sup> L’autorité de surveillance informe les sociétés concernées et la bourse du retrait de l’agrément.
 
-<sup>4</sup> Lorsque le retrait est prononcé pour une durée déterminée, la personne physique ou l’entreprise de révision concernée continue d’être soumise à l’obligation de renseigner et de communiquer selon l’art. 15*a* durant toute la durée du retrait.[^40]
+<sup>4</sup> Lorsque le retrait est prononcé pour une durée déterminée, la personne physique ou l’entreprise de révision concernée continue d’être soumise à l’obligation de renseigner et de communiquer selon l’art. 15*a* durant toute la durée du retrait.[^43]
 
 ###### Art. 18 Mesures visant les personnes physiques travaillant pour le compte d’une entreprise de révision soumise à la surveillance de l’État
 
@@ -315,9 +319,9 @@ Lorsqu’une personne physique travaillant pour le compte d’une entreprise de 
 
 # Section 6 Assistance administrative et entraide judiciaire
 
-###### Art. 22 Autorités de surveillance suisses[^41]
+###### Art. 22 Autorités de surveillance suisses[^44]
 
-<sup>1</sup> L’autorité de surveillance et les autres autorités de surveillance suisses se communiquent toutes les informations et tous les documents nécessaires à la mise en œuvre de la législation applicable.[^42] Elles coordonnent leurs activités de surveillance afin d’éviter un double contrôle.
+<sup>1</sup> L’autorité de surveillance et les autres autorités de surveillance suisses se communiquent toutes les informations et tous les documents nécessaires à la mise en œuvre de la législation applicable.[^45] Elles coordonnent leurs activités de surveillance afin d’éviter un double contrôle.
 
 <sup>2</sup> Elles s’informent réciproquement des procédures pendantes et des décisions qui peuvent être importantes pour l’exercice de leurs activités de surveillance respectives.
 
@@ -341,18 +345,18 @@ Lorsqu’une personne physique travaillant pour le compte d’une entreprise de 
 
 Les autorités de poursuite pénale informent l’autorité de surveillance de toutes les procédures qui ont un rapport avec une prestation en matière de révision fournie par une entreprise de révision soumise à la surveillance de l’État; elles lui communiquent les jugements et les ordonnances de classement. Elles doivent en particulier lui signaler les procédures concernant les infractions aux dispositions suivantes:
 
-- a. art. 146, 152, 153, 161, 166, 251, 253 à 255 et 321 du code pénal[^43];
-- b. art. 47 de la loi du 8 novembre 1934 sur les banques[^44];
-- c.[^45] art. 69 de la loi fédérale du 15 juin 2018 sur les établissements financiers[^46];
-- d.[^47] art. 147 de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^48].
+- a. art. 146, 152, 153, 161, 166, 251, 253 à 255 et 321 du code pénal[^46];
+- b. art. 47 de la loi du 8 novembre 1934 sur les banques[^47];
+- c.[^48] art. 69 de la loi fédérale du 15 juin 2018 sur les établissements financiers[^49];
+- d.[^50] art. 147 de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^51].
 
 ###### Art. 25 Tribunaux civils
 
-Les tribunaux civils cantonaux et le Tribunal fédéral informent l’autorité de surveillance de toutes les procédures ayant trait à la responsabilité dans la révision (art. 755 CO[^49]) en relation avec une prestation fournie par une entreprise de révision sous surveillance de l’État; ils lui communiquent les jugements et les autres prononcés clôturant de telles procédures.
+Les tribunaux civils cantonaux et le Tribunal fédéral informent l’autorité de surveillance de toutes les procédures ayant trait à la responsabilité dans la révision (art. 755 CO[^52]) en relation avec une prestation fournie par une entreprise de révision sous surveillance de l’État; ils lui communiquent les jugements et les autres prononcés clôturant de telles procédures.
 
-###### Art. 25a[^50] Organismes d’autorégulation
+###### Art. 25a[^53] Organismes d’autorégulation
 
-Les organismes d’autorégulation au sens de la loi du 10 octobre 1997 sur le blanchiment d’argent[^51] communiquent à l’autorité de surveillance tout fait et tout document et information en relation avec une société d’audit ou un auditeur responsable dont l’autorité a besoin pour accomplir ses tâches.
+Les organismes d’autorégulation au sens de la loi du 10 octobre 1997 sur le blanchiment d’argent[^54] communiquent à l’autorité de surveillance tout fait et tout document et information en relation avec une société d’audit ou un auditeur responsable dont l’autorité a besoin pour accomplir ses tâches.
 
 ###### Art. 26 Collaboration avec des autorités étrangères de surveillance des activités de révision
 
@@ -360,10 +364,10 @@ Les organismes d’autorégulation au sens de la loi du 10 octobre 1997 sur le b
 
 <sup>2</sup>
 
-L’autorité de surveillance ne peut communiquer aux autorités étrangères des renseignements et des documents non accessibles au public que si ces autorités:[^52]
+L’autorité de surveillance ne peut communiquer aux autorités étrangères des renseignements et des documents non accessibles au public que si ces autorités:[^55]
 
 - a. utilisent ces informations exclusivement à des fins de surveillance directe de personnes et d’entreprises fournissant des prestations en matière de révision;
-- b.[^53] sont liées par le secret de fonction ou par le secret professionnel; les dispositions applicables à la publicité des procédures et à l’information du public sur de telles procédures sont réservées;
+- b.[^56] sont liées par le secret de fonction ou par le secret professionnel; les dispositions applicables à la publicité des procédures et à l’information du public sur de telles procédures sont réservées;
 - c. ne transmettent ces informations à d’autres autorités et organismes qui ont des fonctions de surveillance dictées par l’intérêt public et sont liées par le secret de fonction ou le secret professionnel qu’avec l’autorisation préalable de l’autorité de surveillance ou une autorisation prévue dans une convention internationale.
 
 <sup>3</sup> L’autorité de surveillance refuse d’accéder aux requêtes d’autorités étrangères, lorsque les informations sont supposées être transmises à des autorités de poursuite pénale ou à d’autres autorités et organismes habilités à infliger des sanctions administratives dans le cadre d’affaires pour lesquelles l’entraide judiciaire en matière pénale est exclue en raison de la nature de l’infraction. L’autorité de surveillance statue sur les requêtes de concert avec l’Office fédéral de la justice.
@@ -374,13 +378,13 @@ L’autorité de surveillance ne peut communiquer aux autorités étrangères de
 
 <sup>1</sup> L’autorité de surveillance peut demander à des autorités étrangères qu’elles procèdent à des contrôles sur leur territoire. Elle peut elle-même procéder à des contrôles à l’étranger si elle y est expressément autorisée par une convention internationale ou si l’autorité étrangère lui a préalablement donné son accord.
 
-<sup>2</sup> À la demande d’autorités étrangères, l’autorité de surveillance peut procéder pour leur compte à des contrôles sur le territoire suisse, à condition que l’État requérant accorde la réciprocité. L’art. 26, al. 2 et 3, est applicable par analogie.[^54]
+<sup>2</sup> À la demande d’autorités étrangères, l’autorité de surveillance peut procéder pour leur compte à des contrôles sur le territoire suisse, à condition que l’État requérant accorde la réciprocité. L’art. 26, al. 2 et 3, est applicable par analogie.[^57]
 
 <sup>3</sup> En tant qu’elles y sont expressément autorisées par une convention internationale ou moyennant l’accord préalable de l’autorité de surveillance, les autorités étrangères peuvent procéder elles-mêmes à des contrôles sur le territoire suisse, à condition que l’État requérant accorde la réciprocité. L’art. 26, al. 2 et 3, est applicable par analogie.
 
 <sup>4</sup> L’autorité de surveillance peut accompagner les représentants des autorités étrangères lors des contrôles qu’ils opèrent sur le territoire suisse. La personne ou l’entreprise concernée peut exiger la présence de l’autorité de surveillance.
 
-<sup>4bis</sup> Lorsque l’autorité de surveillance procède à des contrôles pour le compte d’autorités étrangères (al. 2) ou qu’elle accompagne des autorités étrangères lors des contrôles que celles-ci opèrent sur le territoire suisse (al. 4), elle dispose des mêmes compétences à l’encontre de l’entreprise de révision concernée et des entreprises révisées concernées qu’à l’encontre des entreprises de révision soumises à la surveillance de l’État et des entreprises révisées par celles-ci.[^55]
+<sup>4bis</sup> Lorsque l’autorité de surveillance procède à des contrôles pour le compte d’autorités étrangères (al. 2) ou qu’elle accompagne des autorités étrangères lors des contrôles que celles-ci opèrent sur le territoire suisse (al. 4), elle dispose des mêmes compétences à l’encontre de l’entreprise de révision concernée et des entreprises révisées concernées qu’à l’encontre des entreprises de révision soumises à la surveillance de l’État et des entreprises révisées par celles-ci.[^58]
 
 <sup>5</sup> Dans les limites des al. 2 et 3, le Conseil fédéral est habilité à régler la collaboration avec les autorités étrangères dans des conventions internationales.
 
@@ -390,24 +394,24 @@ L’autorité de surveillance ne peut communiquer aux autorités étrangères de
 
 <sup>1</sup> La surveillance au sens de la présente loi incombe à l’Autorité fédérale de surveillance en matière de révision (autorité de surveillance).
 
-<sup>2</sup> L’autorité de surveillance est un établissement doté d’une personnalité juridique propre. Elle exerce la surveillance en toute indépendance (art. 38).[^56]
+<sup>2</sup> L’autorité de surveillance est un établissement doté d’une personnalité juridique propre. Elle exerce la surveillance en toute indépendance (art. 38).[^59]
 
 <sup>3</sup> Elle est indépendante dans son organisation et dans la conduite de son exploitation et tient ses propres comptes.
 
-<sup>4</sup> L’autorité de surveillance est gérée selon les principes de l’économie d’entreprise.[^57]
+<sup>4</sup> L’autorité de surveillance est gérée selon les principes de l’économie d’entreprise.[^60]
 
-<sup>5</sup> Elle a qualité pour recourir devant le Tribunal fédéral dans le cadre de la présente loi.[^58]
+<sup>5</sup> Elle a qualité pour recourir devant le Tribunal fédéral dans le cadre de la présente loi.[^61]
 
 ###### Art. 29 Organes
 
 Les organes de l’autorité de surveillance sont:
 
 - a. le conseil d’administration;
-- b.[^59] la direction;
+- b.[^62] la direction;
 
 c. l’organe de révision.
 
-###### Art. 30[^60] Conseil d’administration
+###### Art. 30[^63] Conseil d’administration
 
 <sup>1</sup> Le conseil d’administration est l’organe suprême. Il est composé au plus de cinq membres qualifiés et indépendants de la branche de la révision.
 
@@ -419,9 +423,9 @@ c. l’organe de révision.
 
 <sup>5</sup> Le Conseil fédéral peut révoquer un ou plusieurs membres du conseil d’administration pour de justes motifs.
 
-<sup>6</sup> Il fixe les indemnités des membres du conseil d’administration. L’art. 6*a*, al. 1 à 4, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^61] s’applique aux honoraires des membres du conseil d’administration et aux autres clauses convenues avec ces personnes.
+<sup>6</sup> Il fixe les indemnités des membres du conseil d’administration. L’art. 6*a*, al. 1 à 4, de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)[^64] s’applique aux honoraires des membres du conseil d’administration et aux autres clauses convenues avec ces personnes.
 
-###### Art. 30a[^62] Attributions du conseil d’administration
+###### Art. 30a[^65] Attributions du conseil d’administration
 
 Le conseil d’administration a les attributions suivantes:
 
@@ -439,7 +443,7 @@ Le conseil d’administration a les attributions suivantes:
 - l. il approuve le budget;
 - m. il établit et adopte chaque année un rapport de gestion et en soumet la version définitive à l’approbation du Conseil fédéral; il lui propose simultanément de donner décharge au conseil d’administration et publie le rapport de gestion après son approbation par le Conseil fédéral.
 
-###### Art. 31[^63] Direction
+###### Art. 31[^66] Direction
 
 <sup>1</sup> La direction est l’organe exécutif. Elle a à sa tête un directeur.
 
@@ -456,7 +460,7 @@ La direction a notamment les attributions suivantes:
 - g. elle est habilitée à siéger au sein d’organisations et d’instances internationales qui traitent des affaires relatives à la surveillance de la révision;
 - h. elle accomplit toutes les tâches que la présente loi ne confie pas à un autre organe.
 
-###### Art. 32[^64] Organe de révision
+###### Art. 32[^67] Organe de révision
 
 <sup>1</sup> Le Contrôle fédéral des finances est l’organe de révision externe.
 
@@ -466,17 +470,17 @@ La direction a notamment les attributions suivantes:
 
 <sup>1</sup> L’autorité de surveillance engage son personnel sur la base de rapports de droit privé.
 
-<sup>2</sup> ...[^65]
+<sup>2</sup> ...[^68]
 
-<sup>3</sup> L’art. 6*a*, al. 1 à 4, LPers[^66] s’applique par analogie au salaire du directeur ainsi qu’à celui des membres du cadre dirigeant et du reste du personnel ayant un traitement comparable ainsi qu’aux autres clauses convenues avec ces personnes.[^67]
+<sup>3</sup> L’art. 6*a*, al. 1 à 4, LPers[^69] s’applique par analogie au salaire du directeur ainsi qu’à celui des membres du cadre dirigeant et du reste du personnel ayant un traitement comparable ainsi qu’aux autres clauses convenues avec ces personnes.[^70]
 
-###### Art. 33a[^68] Caisse de pension
+###### Art. 33a[^71] Caisse de pension
 
-<sup>1</sup> Les membres de la direction et le personnel sont assurés auprès de PUBLICA conformément aux art. 32*a* à 32*m*LPers[^69].
+<sup>1</sup> Les membres de la direction et le personnel sont assurés auprès de PUBLICA conformément aux art. 32*a* à 32*m*LPers[^72].
 
 <sup>2</sup> L’autorité de surveillance est employeur au sens de l’art. 32*b*, al. 2, LPers.
 
-###### Art. 34[^70] Secret de fonction
+###### Art. 34[^73] Secret de fonction
 
 <sup>1</sup> Le personnel et les membres des organes de l’autorité de surveillance sont tenus de garder le secret sur les affaires du service.
 
@@ -484,11 +488,11 @@ La direction a notamment les attributions suivantes:
 
 <sup>3</sup> Les employés et les membres d’un organe de l’autorité de surveillance ne peuvent s’exprimer dans le cadre d’une audition ou d’une procédure judiciaire en tant que partie, témoin ou expert sur des faits liés à leur fonction et constatés dans l’accomplissement de leurs tâches que s’il y ont été autorisés par l’autorité de surveillance.
 
-###### Art. 34a[^71] Obligation de dénoncer, droit de dénoncer et protection
+###### Art. 34a[^74] Obligation de dénoncer, droit de dénoncer et protection
 
 <sup>1</sup> Les employés sont tenus de dénoncer à leurs supérieurs, au conseil d’administration, au Contrôle fédéral des finances ou aux autorités de poursuite pénale tous les crimes et délits poursuivis d’office en rapport avec des faits internes au service dont ils ont eu connaissance ou qui leur ont été signalés dans l’exercice de leurs fonctions.
 
-<sup>2</sup> Les personnes qui ont le droit de refuser de déposer ou de témoigner au sens des art. 113, al. 1, 168 et 169 du code de procédure pénale[^72] ne sont pas soumises à l’obligation de dénoncer et de témoigner.
+<sup>2</sup> Les personnes qui ont le droit de refuser de déposer ou de témoigner au sens des art. 113, al. 1, 168 et 169 du code de procédure pénale[^75] ne sont pas soumises à l’obligation de dénoncer et de témoigner.
 
 <sup>3</sup> Les employés ont le droit de signaler à leurs supérieurs, au conseil d’administration ou au Contrôle fédéral des finances les autres irrégularités dont ils ont eu connaissance ou qui leur ont été signalées dans l’exercice de leurs fonctions.
 
@@ -496,7 +500,7 @@ La direction a notamment les attributions suivantes:
 
 <sup>5</sup> L’obligation de dénoncer des faits externes au service est régie par l’art. 24, al. 3.
 
-###### Art. 34b[^73] Rapport de gestion
+###### Art. 34b[^76] Rapport de gestion
 
 <sup>1</sup> Le rapport de gestion comprend le rapport d’activité au sens de l’art. 19, al. 1, les comptes annuels et le rapport de l’organe de révision.
 
@@ -506,7 +510,7 @@ La direction a notamment les attributions suivantes:
 
 <sup>1</sup> Le budget et les comptes annuels de l’autorité de surveillance sont séparés du budget et des comptes de la Confédération.
 
-<sup>2</sup> Les dispositions du CO[^74] régissant la comptabilité commerciale et la présentation des comptes s’appliquent par analogie à l’établissement des comptes.[^75]
+<sup>2</sup> Les dispositions du CO[^77] régissant la comptabilité commerciale et la présentation des comptes s’appliquent par analogie à l’établissement des comptes.[^78]
 
 <sup>3</sup> L’autorité de surveillance constitue les réserves qui sont nécessaires à l’exercice de son activité de surveillance; leur montant ne peut pas dépasser un budget annuel.
 
@@ -516,9 +520,9 @@ La direction a notamment les attributions suivantes:
 
 <sup>2</sup> La Confédération accorde des prêts à l’autorité de surveillance au taux d’intérêt du marché pour financer sa mise en place et garantir sa capacité de paiement.
 
-###### Art. 36a[^76] Responsabilité
+###### Art. 36a[^79] Responsabilité
 
-<sup>1</sup> La responsabilité de l’autorité de surveillance, de ses organes, de son personnel et des tiers aux services desquels elle recourt est régie par la loi du 14 mars 1958 sur la responsabilité[^77], sous réserve de l’al. 2.
+<sup>1</sup> La responsabilité de l’autorité de surveillance, de ses organes, de son personnel et des tiers aux services desquels elle recourt est régie par la loi du 14 mars 1958 sur la responsabilité[^80], sous réserve de l’al. 2.
 
 <sup>2</sup>
 
@@ -527,13 +531,13 @@ La responsabilité de l’autorité de surveillance n’est engagée qu’aux co
 - a. l’autorité de surveillance a violé des devoirs essentiels de fonction;
 - b. le dommage n’a pas été causé par le réviseur, l’expert-réviseur ou l’entreprise de révision qui ont violé leurs obligations.
 
-<sup>2bis</sup> La responsabilité des sociétés d’audit désignées en vertu de l’art. 24, al. 1, let. a, LFINMA[^78] est régie par le droit de la société anonyme (art. 752 à 760 CO[^79]).[^80]
+<sup>2bis</sup> La responsabilité des sociétés d’audit désignées en vertu de l’art. 24, al. 1, let. a, LFINMA[^81] est régie par le droit de la société anonyme (art. 752 à 760 CO[^82]).[^83]
 
 ###### Art. 37 Exemption fiscale
 
 L’autorité de surveillance est exemptée de tout impôt fédéral, cantonal ou communal.
 
-###### Art. 38[^81] Indépendance matérielle et surveillance
+###### Art. 38[^84] Indépendance matérielle et surveillance
 
 <sup>1</sup> L’autorité de surveillance est indépendante dans l’accomplissement de ses tâches.
 
@@ -559,35 +563,35 @@ Elle est soumise à la surveillance administrative du Conseil fédéral. Cette s
 
 Est puni d’une amende de 100 000 francs au plus quiconque:
 
-- a. contrevient aux règles concernant l’indépendance au sens de l’art. 11 de la présente loi et de l’art. 728 CO[^82];
-- b.[^83] contrevient à l’obligation de communiquer selon l’art. 15*a*, al. 2;
+- a. contrevient aux règles concernant l’indépendance au sens de l’art. 11 de la présente loi et de l’art. 728 CO[^85];
+- b.[^86] contrevient à l’obligation de communiquer selon l’art. 15*a*, al. 2;
 - c. contrevient à l’obligation de communiquer selon l’art. 15, al. 3;
 - d. contrevient à une disposition d’exécution de la présente loi, en tant que cette contravention a été déclarée punissable par le Conseil fédéral;
 - e. contrevient à une décision ou une mesure qui a été prise par l’autorité de surveillance et a été signifiée sous la menace de la peine prévue au présent article.
 
 <sup>2</sup> Si l’auteur agit par négligence, l’amende est de 50 000 francs au plus.
 
-<sup>3</sup> L’autorité de surveillance poursuit et juge ces contraventions conformément aux dispositions de la loi fédérale sur le droit pénal administratif du 22 mars 1974[^84].
+<sup>3</sup> L’autorité de surveillance poursuit et juge ces contraventions conformément aux dispositions de la loi fédérale sur le droit pénal administratif du 22 mars 1974[^87].
 
 <sup>4</sup> La poursuite des contraventions à la présente loi se prescrit par sept ans.
 
-###### Art. 39a[^85] Infractions commises dans une entreprise
+###### Art. 39a[^88] Infractions commises dans une entreprise
 
 Il est possible de renoncer à poursuivre les personnes punissables selon l’art. 39 et de condamner à leur place l’entreprise au paiement de l’amende aux conditions suivantes:
 
-- a. l’enquête rendrait nécessaire à l’égard des personnes punissables selon l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^86] des mesures d’instruction hors de proportion par rapport à la peine encourue, et
+- a. l’enquête rendrait nécessaire à l’égard des personnes punissables selon l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^89] des mesures d’instruction hors de proportion par rapport à la peine encourue, et
 - b. l’amende entrant en ligne de compte pour les infractions aux dispositions de la présente loi ne dépasse pas 20 000 francs.
 
 ###### Art. 40 Délits
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:[^87]
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:[^90]
 
 - a. fournit une prestation en matière de révision sans l’agrément requis ou en dépit de l’interdiction d’exercer son activité;
-- a<sup>bis</sup>.[^88] cite faussement ou passe sous silence des faits importants dans le rapport de révision, le rapport d’audit ou l’attestation d’audit;
-- b.[^89] ne permet pas à l’autorité de surveillance d’accéder à ses locaux (art. 13, al. 2), ne lui transmet pas les informations ou les documents exigés (art. 15*a*, al. 1) ou lui fournit des informations fausses ou incomplètes;
-- c. en tant qu’entreprise de révision soumise à la surveillance de l’État contrevient aux obligations de documentation et de conservation des pièces au sens de l’art. 730*c* CO[^90];
+- a<sup>bis</sup>.[^91] cite faussement ou passe sous silence des faits importants dans le rapport de révision, le rapport d’audit ou l’attestation d’audit;
+- b.[^92] ne permet pas à l’autorité de surveillance d’accéder à ses locaux (art. 13, al. 2), ne lui transmet pas les informations ou les documents exigés (art. 15*a*, al. 1) ou lui fournit des informations fausses ou incomplètes;
+- c. en tant qu’entreprise de révision soumise à la surveillance de l’État contrevient aux obligations de documentation et de conservation des pièces au sens de l’art. 730*c* CO[^93];
 - d. travaillant comme tiers pour le compte de l’autorité de surveillance ou après la fin de cette activité (art. 20), divulgue un secret qui lui a été confié ou dont il a eu connaissance en cette qualité; les dispositions fédérales et cantonales régissant l’obligation de témoigner et l’obligation de fournir des renseignements à une autorité sont réservées.
 
 <sup>2</sup> Si l’auteur agit par négligence, l’amende est de 100 000 francs au plus.
@@ -612,19 +616,19 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>3</sup> Les personnes physiques et les entreprises de révision qui, dans les quatre mois qui suivent l’entrée en vigueur de la présente loi, ont présenté à l’autorité de surveillance une requête d’agrément en qualité de réviseur, d’expert-réviseur ou d’entreprise de révision soumise à la surveillance de l’État peuvent fournir les prestations en matière de révision prévues à l’art. 2, let. a, jusqu’à la décision relative à l’agrément. L’autorité de surveillance confirme par écrit au requérant le dépôt de la demande dans le délai prévu. Elle informe la bourse du dépôt de demandes d’agrément en qualité d’entreprise de révision soumise à la surveillance de l’État.
 
-<sup>4</sup> Est reconnue comme pratique professionnelle au sens de l’art. 4, celle qui aura été acquise durant une période maximale de deux ans à compter de l’entrée en vigueur de la présente loi sous la supervision de personnes qui satisfont aux exigences posées dans l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés[^91].
+<sup>4</sup> Est reconnue comme pratique professionnelle au sens de l’art. 4, celle qui aura été acquise durant une période maximale de deux ans à compter de l’entrée en vigueur de la présente loi sous la supervision de personnes qui satisfont aux exigences posées dans l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés[^94].
 
 <sup>5</sup> Est reconnue comme pratique professionnelle au sens de l’art. 5 celle qui aura été acquise durant une période maximale de deux ans à compter de l’entrée en vigueur de la présente loi sous la supervision de personnes qui satisfont aux exigences de formation prévues à l’art. 4, al. 2.
 
 <sup>6</sup> L’autorité de surveillance peut, pour les cas de rigueur, reconnaître une pratique professionnelle qui ne remplit pas les conditions prévues par la loi lorsqu’il est établit que les prestations en matière de révision peuvent être fournies de manière irréprochable sur la base d’une expérience pratique de plusieurs années.
 
-###### Art. 43a[^92] Dispositions transitoires de la modification du 20 juin 2014
+###### Art. 43a[^95] Dispositions transitoires de la modification du 20 juin 2014
 
 <sup>1</sup> Les prestations en matière de révision dont la fourniture est subordonnée, selon le nouveau droit, à un agrément de l’Autorité fédérale de surveillance en matière de révision peuvent encore être effectuées avec l’agrément octroyé par la FINMA sous l’ancien droit jusqu’à un an après l’entrée en vigueur de la modification du 20 juin 2014.
 
-<sup>2</sup> L’autorité de surveillance reprend toutes les procédures ouvertes par la FINMA contre des sociétés d’audit fournissant des prestations d’audit au sens des lois sur les marchés financiers (art. 1, al. 1, LFINMA[^93]) et contre des auditeurs responsables ouvertes avant l’entrée en vigueur de la modification du 20 juin 2014 et non encore entrées en force.
+<sup>2</sup> L’autorité de surveillance reprend toutes les procédures ouvertes par la FINMA contre des sociétés d’audit fournissant des prestations d’audit au sens des lois sur les marchés financiers (art. 1, al. 1, LFINMA[^96]) et contre des auditeurs responsables ouvertes avant l’entrée en vigueur de la modification du 20 juin 2014 et non encore entrées en force.
 
-###### Art. 43b[^94] Dispositions transitoires relatives à la modification du 30 septembre 2016
+###### Art. 43b[^97] Dispositions transitoires relatives à la modification du 30 septembre 2016
 
 Les entreprises de révision qui fournissent des prestations en matière de révision à des sociétés visées à l’art. 8, al. 1, let. b, dont les emprunts par obligations sont cotés en bourse en Suisse au moment de l’entrée en vigueur de la modification du 30 septembre 2016 doivent satisfaire aux exigences suivantes:
 
@@ -633,7 +637,7 @@ Les entreprises de révision qui fournissent des prestations en matière de rév
 
 ###### Art. 44 Disposition transitoire relative aux voies de droit
 
-Les dispositions générales de la procédure fédérale sont applicables. Par ailleurs, jusqu’à l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^95], les voies de droit sont réglées comme suit: la commission de recours du DFE statue sur les recours contre les décisions de l’autorité de surveillance.
+Les dispositions générales de la procédure fédérale sont applicables. Par ailleurs, jusqu’à l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^98], les voies de droit sont réglées comme suit: la commission de recours du DFE statue sur les recours contre les décisions de l’autorité de surveillance.
 
 ###### Art. 45 Référendum et entrée en vigueur
 
@@ -641,15 +645,15 @@ Les dispositions générales de la procédure fédérale sont applicables. Par a
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur[^96]: 1<sup>er</sup> septembre 2007
+Date de l’entrée en vigueur[^99]: 1<sup>er</sup> septembre 2007
 
 Art. 28, 29, 30, al. 1, 2, 3, let. a à c et e et al. 4, 31, 32, 33, al. 1 et 3, 34, 35, al. 1 et 2, 36, 37 et 38, al. 1: 1<sup>er</sup> novembre 2006
 
-Art. 8, al. 1, let. a, et 2: 1<sup>er</sup> octobre 2015[^97]
+Art. 8, al. 1, let. a, et 2: 1<sup>er</sup> octobre 2015[^100]
 
-Art. 8, al. 1, let. b, et 3: 1<sup>er</sup> octobre 2017[^98]
+Art. 8, al. 1, let. b, et 3: 1<sup>er</sup> octobre 2017[^101]
 
-Art. 8, al. 1, let. c et d: n’entrent pas en vigueur[^99]
+Art. 8, al. 1, let. c et d: n’entrent pas en vigueur[^102]
 
 Annexe
 
@@ -657,7 +661,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-...[^100]
+...[^103]
 
 [^1]: RS 101
 [^2]: FF 2004 3745
@@ -691,71 +695,74 @@ Annexe
 [^30]: RS 956.1
 [^31]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 [^32]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^33]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^34]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit) (RO 2014 4073; FF 2013 6147). Abrogé par l’annexe ch. II 3 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631;FF 2015 8101).
-[^35]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit) (RO 2014 4073; FF 2013 6147). Nouvelle teneur selon l’annexe ch. II 3 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631;FF 2015 8101).
+[^33]: Introduit par l’annexe 1 ch. II 21 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^34]: RS 235.1
+[^35]: RS 172.010
 [^36]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^37]: RO 2008 757
-[^38]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^37]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit) (RO 2014 4073; FF 2013 6147). Abrogé par l’annexe ch. II 3 de la LF du 15 juin 2018 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2018 5247, 2019 4631;FF 2015 8101).
+[^38]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit) (RO 2014 4073; FF 2013 6147). Nouvelle teneur selon l’annexe ch. II 3 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631;FF 2015 8101).
 [^39]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^40]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^41]: Nouvelle teneur selon l’annexe ch. 1 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^42]: Nouvelle teneur selon l’annexe ch. 1 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^43]: RS 311.0
-[^44]: RS 952.0
-[^45]: Nouvelle teneur selon l’annexe ch. II 3 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^46]: RS 954.1
-[^47]: Introduite par l’annexe ch. 2 de la LF du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-[^48]: RS 958.1
-[^49]: RS 220
-[^50]: Introduit par l’annexe ch. II 3 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^51]: RS 955.0
-[^52]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^53]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^54]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^55]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^40]: RO 2008 757
+[^41]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^42]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^43]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^44]: Nouvelle teneur selon l’annexe ch. 1 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^45]: Nouvelle teneur selon l’annexe ch. 1 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^46]: RS 311.0
+[^47]: RS 952.0
+[^48]: Nouvelle teneur selon l’annexe ch. II 3 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^49]: RS 954.1
+[^50]: Introduite par l’annexe ch. 2 de la LF du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^51]: RS 958.1
+[^52]: RS 220
+[^53]: Introduit par l’annexe ch. II 3 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^54]: RS 955.0
+[^55]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 [^56]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^57]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^57]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 [^58]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 [^59]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^60]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^61]: RS 172.220.1
-[^62]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^60]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^61]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^62]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 [^63]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^64]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^65]: Abrogé par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^66]: RS 172.220.1
+[^64]: RS 172.220.1
+[^65]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^66]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 [^67]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^68]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^68]: Abrogé par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), avec effet au 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 [^69]: RS 172.220.1
 [^70]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 [^71]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^72]: RS 312.0
-[^73]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^74]: RS 220
-[^75]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^76]: Introduit par l’annexe ch. 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-[^77]: RS 170.32
-[^78]: RS 956.1
-[^79]: RS 220
-[^80]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^81]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^72]: RS 172.220.1
+[^73]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^74]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^75]: RS 312.0
+[^76]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^77]: RS 220
+[^78]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^79]: Introduit par l’annexe ch. 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+[^80]: RS 170.32
+[^81]: RS 956.1
 [^82]: RS 220
-[^83]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^84]: RS 313.0
-[^85]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^86]: RS 313.0
-[^87]: Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^88]: Introduite par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^89]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^90]: RS 220
-[^91]: [RO 1992 1210]
-[^92]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-[^93]: RS 956.1
-[^94]: Introduit par le ch. I de la LF du 30 sept. 2016 (Champ d’application extraterritorial de la surveillance en matière de révision), en vigueur depuis le 1er oct. 2017 (RO 2017 4859; FF 2015 5237).
-[^95]: RS 173.32, en vigueur depuis le 1er janv. 2007
-[^96]: O du 22 août 2007 (RO 2007 3969)
-[^97]: O du 1er juil. 2015 (RO 2015 2437)
-[^98]: LF du 30 sept. 2016 (RO 2017 4859; FF 2015 5237)
-[^99]: LF du 30 sept. 2016 (RO 2017 4859; FF 2015 5237)
-[^100]: Les mod. peuvent être consultées au RO 2007 3971.
+[^83]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^84]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^85]: RS 220
+[^86]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^87]: RS 313.0
+[^88]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^89]: RS 313.0
+[^90]: Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^91]: Introduite par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^92]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^93]: RS 220
+[^94]: [RO 1992 1210]
+[^95]: Introduit par le ch. I de la LF du 20 juin 2014 (Concentration de la surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+[^96]: RS 956.1
+[^97]: Introduit par le ch. I de la LF du 30 sept. 2016 (Champ d’application extraterritorial de la surveillance en matière de révision), en vigueur depuis le 1er oct. 2017 (RO 2017 4859; FF 2015 5237).
+[^98]: RS 173.32, en vigueur depuis le 1er janv. 2007
+[^99]: O du 22 août 2007 (RO 2007 3969)
+[^100]: O du 1er juil. 2015 (RO 2015 2437)
+[^101]: LF du 30 sept. 2016 (RO 2017 4859; FF 2015 5237)
+[^102]: LF du 30 sept. 2016 (RO 2017 4859; FF 2015 5237)
+[^103]: Les mod. peuvent être consultées au RO 2007 3971.
