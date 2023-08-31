@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Federal Act of 15 December 2000 on Medicinal Products and Medical Devices (Therapeutic Products Act, TPA)"
 short: "TPA"
 lang: "en"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230701-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Medicinal Products and Medical Devices
 
 (Therapeutic Products Act, TPA)
 
-of 15 December 2000 (Status as of 1 July 2023)
+of 15 December 2000 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -1150,7 +1150,7 @@ The Federal Council shall issue implementing provisions on:
 
 ###### Art. 62b[^148] Cooperation with the private sector
 
-<sup>1</sup> The Agency and the Federal Office for Customs and Border Security (FOCBS), after weighing up the interests, are entitled on a case-by-case basis to disclose confidential data collected in accordance with this Act to the holder of an operating licence or of a marketing authorisation for medicinal products or to any person who places a medical device on the market, including sensitive personal data in accordance with Article 3 letter c number 4 of the Federal Act of 19 June 1992[^149] on Data Protection, provided this measure is regarded as necessary in order to uncover or combat suspected illegal trading in therapeutic products.[^150]
+<sup>1</sup> The Agency and the Federal Office for Customs and Border Security (FOCBS), after weighing up the interests, are entitled on a case-by-case basis to disclose confidential data collected in accordance with this Act to the holder of an operating licence or of a marketing authorisation for medicinal products or to any person who places a medical device on the market, including sensitive personal data in accordance with Article 5 letter c number 5 of the Data Protection Act of 25 September 2020[^149], provided this measure is regarded as necessary in order to uncover or combat suspected illegal trading in therapeutic products.[^150]
 
 <sup>2</sup> Personal data relating to patients may not be disclosed.
 
@@ -2077,12 +2077,12 @@ The following enactments are amended as follows:
 [^142]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^143]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^144]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^145]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^145]: Amended by Annex 1 No II 74 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^146]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^147]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^148]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
 [^149]: SR 235.1
-[^150]: Amended by No I 30 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^150]: Amended by Annex 1 No II 74 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^151]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^152]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^153]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
