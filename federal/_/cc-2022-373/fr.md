@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/373"
 title: "Loi fédérale du 17 décembre 2021 sur le transport souterrain de marchandises (LTSM)"
 short: "LTSM"
 lang: "fr"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/373/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-2022-373-20220801-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/373/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2022-373-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale <br>sur le transport souterrain de marchandises
 
 (LTSM)
 
-du 17 décembre 2021 (Etat le 1<sup>er</sup> août 2022)
+du 17 décembre 2021 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -331,11 +331,11 @@ Après avoir procédé à un examen de proportionnalité, l’OFT peut publier d
 
 <sup>4</sup> Le Conseil fédéral règle les modalités, notamment la forme de la publication.
 
-###### Art. 36 Traitement des données par les entreprises
+###### Art. 36[^19] Traitement des données par les entreprises
 
-<sup>1</sup> Pour leurs activités, les entreprises sont soumises aux art. 12 à 15 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^19].
+<sup>1</sup> Pour leurs activités, les entreprises sont soumises aux art. 30 à 32 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^20].
 
-<sup>2</sup> La surveillance est régie par les art. 29 LPD.
+<sup>2</sup> La surveillance est régie par les art. 49 à 53 LPD.
 
 # Section 6 Frais de mise à disposition des services d’intervention
 
@@ -357,7 +357,7 @@ Après avoir procédé à un examen de proportionnalité, l’OFT peut publier d
 
 <sup>1</sup>
 
-Est puni d’une amende quiconque, intentionnellement ou par négligence, contrevient à l’obligation de collaborer prévue à l’art. 32, al. 2:
+Est puni d’une amende quiconque, intentionnellement ou par négligence, contrevient à l’obligation de collaborer prévue à l’art. 33, al. 2:
 
 - a. en fournissant à l’OFT des renseignements inexacts ou incomplets;
 - b. en refusant de fournir à l’OFT tous les documents requis;
@@ -379,13 +379,7 @@ Les cantons poursuivent et jugent les infractions à la présente loi.
 
 ###### Art. 42 Coordination
 
-À l’entrée en vigueur de la loi fédérale du 25 septembre 2020 sur la protection des données[^20], l’art. 36 a la teneur suivante:
-
-###### Art. 36 Traitement des données par les entreprises
-
-<sup>1</sup> Pour leurs activités, les entreprises sont soumises aux art. 30 à 32 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^21].
-
-<sup>2</sup> La surveillance est régie par les art. 49 à 53 LPD.
+…[^21]
 
 ###### Art. 43 Référendum et entrée en vigueur
 
@@ -413,7 +407,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> août 2022[^22]
 [^16]: RS 814.01
 [^17]: RS 711
 [^18]: RS 742.101
-[^19]: RS 235.1
-[^20]: RS 235.1; FF 2020 7397
-[^21]: RS 235.1; FF 2020 7397
+[^19]: Teneur selon l’art. 42 ci-après, en vigueur depuis le 1er sept. 2023 (RO 2022 491).
+[^20]: RS 235.1
+[^21]: La disp. de coordination peut être consultée au RO 2022 373.
 [^22]: ACF du 22 juin 2022.
