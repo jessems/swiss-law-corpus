@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordinanza del 30 giugno 1993 sull'esecuzione di rilevazioni statistiche federali (Ordinanza sulle rilevazioni statistiche)"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20230123/it/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20230123-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20230901-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sull’esecuzione di rilevazioni statistiche federali
 
 (Ordinanza sulle rilevazioni statistiche)[^1]
 
-del 30 giugno 1993 (Stato 23 gennaio 2023)
+del 30 giugno 1993 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -65,13 +65,13 @@ Con l’accordo degli organi di rilevazione e conformemente alle loro direttive,
 
 <sup>2</sup>
 
-Diritti e doveri di questi istituti e organizzazioni sono disciplinati in contratti speciali. Riguardo all’utilizzazione di dati con riferimento alle persone, gli organi di rilevazione impegnano gli istituti e le organizzazioni segnatamente a:
+Diritti e doveri di questi istituti e organizzazioni sono disciplinati in contratti speciali. Riguardo all’utilizzazione di dati personali e di dati di persone giuridiche, gli organi di rilevazione impegnano gli istituti e le organizzazioni segnatamente a:[^12]
 
 - a. utilizzare i dati loro comunicati o da essi rilevati nel quadro del loro incarico unicamente per l’esecuzione dell’incarico stesso;
 - b. non abbinare la rilevazione eseguita per conto dell’organo di rilevazione ad altre rilevazioni;
 - c. al termine dell’incarico, restituire agli organi di rilevazione tutti i dati e cancellare i dati memorizzati elettronicamente.
 
-<sup>3</sup> Gli organi di rilevazione si accertano che le organizzazioni e gli istituti di sondaggio privati abbiano preso le necessarie misure tecniche e organizzative per l’elaborazione di questi dati conformemente all’ordinanza del 14 giugno 1993[^12] sulla protezione dei dati riguardo al trattamento dei dati affidato a terzi.
+<sup>3</sup> Gli organi di rilevazione si accertano che le organizzazioni e gli istituti di sondaggio privati abbiano preso le necessarie misure tecniche e organizzative per l’elaborazione di questi dati conformemente all’ordinanza del 31 agosto 2022<sup>[^13]</sup> sulla protezione dei dati (OPDa). Le disposizioni dell’OPDa si applicano per analogia ai dati delle persone giuridiche.[^14]
 
 ###### Art. 6 Partecipazione delle persone interrogate
 
@@ -95,9 +95,9 @@ Diritti e doveri di questi istituti e organizzazioni sono disciplinati in contra
 
 <sup>1</sup> I dati delle rilevazioni possono essere utilizzati solo per scopi statistici. Le eccezioni sono indicate nell’allegato.
 
-<sup>2</sup> I dati che, secondo l’ordinanza del 30 giugno 1993[^13] sul registro delle imprese e degli stabilimenti, sono necessari per l’aggiornamento di tale registro possono essere desunti dalle rilevazioni presso le imprese e gli stabilimenti, purché essi ne siano precedentemente informati.
+<sup>2</sup> I dati che, secondo l’ordinanza del 30 giugno 1993[^15] sul registro delle imprese e degli stabilimenti, sono necessari per l’aggiornamento di tale registro possono essere desunti dalle rilevazioni presso le imprese e gli stabilimenti, purché essi ne siano precedentemente informati.
 
-###### Art. 8a[^14] Trattamento di dati individuali
+###### Art. 8a[^16] Trattamento di dati individuali
 
 <sup>1</sup> L’UST può utilizzare le necessarie caratteristiche personali identificative per completare, controllare e appurare i dati individuali rilevati.
 
@@ -119,11 +119,11 @@ Gli organi di rilevazione possono mettere a disposizione di servizi privati e pu
 
 <sup>1bis</sup>
 
-Per la comunicazione di dati individuali nel quadro dell’Accordo del 26 ottobre 2004[^15] tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel settore statistico sono applicabili:
+Per la comunicazione di dati individuali nel quadro dell’Accordo del 26 ottobre 2004[^17] tra la Confederazione Svizzera e la Comunità europea sulla cooperazione nel settore statistico sono applicabili:
 
-- a. le disposizioni del regolamento (CE) n. 223/2009[^16];
-- b. le disposizioni del regolamento (CE) n. 831/2002[^17]; e
-- c. la decisione 2004/452/CE[^18].[^19]
+- a. le disposizioni del regolamento (CE) n. 223/2009[^18];
+- b. le disposizioni del regolamento (CE) n. 831/2002[^19]; e
+- c. la decisione 2004/452/CE[^20].[^21]
 
 <sup>2</sup> Agli organi di rilevazione è consentito trasmettere ai servizi statistici della Confederazione, dei Cantoni e dei Comuni caratteristiche delle rilevazioni come dati individuali per lavori statistici, purché sia garantita la protezione dei dati e siano stati presi i necessari accordi contrattuali.
 
@@ -133,9 +133,9 @@ Per la comunicazione di dati individuali nel quadro dell’Accordo del 26 ottobr
 
 <sup>2</sup> Le eccezioni sono indicate nell’allegato.
 
-###### Art. 11 Distruzione delle designazioni di persone e del materiale di rilevazione[^20]
+###### Art. 11 Distruzione delle designazioni di persone e del materiale di rilevazione[^22]
 
-<sup>1</sup> Gli organi di rilevazione distruggono le designazioni di persone e il materiale di rilevazione quando non sono più necessari per la registrazione, il completamento, il controllo e l’appurazione dei dati nonché per l’elaborazione di lunghe serie temporali.[^21]
+<sup>1</sup> Gli organi di rilevazione distruggono le designazioni di persone e il materiale di rilevazione quando non sono più necessari per la registrazione, il completamento, il controllo e l’appurazione dei dati nonché per l’elaborazione di lunghe serie temporali.[^23]
 
 <sup>2</sup> Le eccezioni sono indicate nell’allegato.
 
@@ -145,7 +145,7 @@ Per la comunicazione di dati individuali nel quadro dell’Accordo del 26 ottobr
 
 <sup>2</sup> I Cantoni e i Comuni assumono i maggiori costi derivanti dalle rilevazioni supplementari secondo l’articolo 4. Le deroghe a tale disposizione sono indicate nell’allegato.
 
-###### Art. 13[^22] Tasse postali per i censimenti federali
+###### Art. 13[^24] Tasse postali per i censimenti federali
 
 <sup>1</sup>
 
@@ -156,9 +156,9 @@ L’UST paga le tasse postali per i seguenti invii concernenti i censimenti fede
 
 <sup>2</sup> I Cantoni e i Comuni possono fatturare all’UST le spese postali sostenute per i censimenti federali.
 
-# Sezione 2:[^23] Registro di campionamento
+# Sezione 2:[^25] Registro di campionamento
 
-###### Art. 13a[^24] Registro di campionamento
+###### Art. 13a[^26] Registro di campionamento
 
 <sup>1</sup> Per l’esecuzione di rilevazioni campionarie, l’UST tiene un registro di campionamento.
 
@@ -170,11 +170,11 @@ Il registro di campionamento contiene:
 - b. i dati dell’elenco di indirizzi di cui all’articolo 16 capoverso 3 LArRa;
 - c. i dati sui clienti della telefonia fissa in Svizzera.
 
-###### Art. 13b[^25] Regolamento per il trattamento dei dati
+###### Art. 13b[^27] Regolamento per il trattamento dei dati
 
 L’UST emana un regolamento concernente il trattamento interno dei dati del registro di campionamento.
 
-###### Art. 13c[^26] Trasmissione di campioni a terzi
+###### Art. 13c[^28] Trasmissione di campioni a terzi
 
 <sup>1</sup> Il contenuto del registro di campionamento non può essere trasmesso integralmente a terzi.
 
@@ -184,7 +184,7 @@ I dati su persone o su economie domestiche estratti dal registro di campionament
 
 - a. le rilevazioni incluse nel programma pluriennale della statistica federale;
 - b. le rilevazioni ordinate singolarmente dal Consiglio federale;
-- c. i progetti di ricerca realizzati da unità amministrative dell’Amministrazione federale centrale di cui all’allegato dell’ordinanza del 25 novembre 1998[^27] sull’organizzazione del Governo e dell’Amministrazione nonché da centri di ricerca federali e considerati d’importanza nazionale ai sensi dell’articolo 3 capoverso 2 lettera c LStat;
+- c. i progetti di ricerca realizzati da unità amministrative dell’Amministrazione federale centrale di cui all’allegato dell’ordinanza del 25 novembre 1998[^29] sull’organizzazione del Governo e dell’Amministrazione nonché da centri di ricerca federali e considerati d’importanza nazionale ai sensi dell’articolo 3 capoverso 2 lettera c LStat;
 - d. i progetti di ricerca regolari finanziati dal Fondo nazionale svizzero e considerati progetti di ricerca d’importanza nazionale ai sensi dell’articolo 3 capoverso 2 lettera c LStat;
 - e. i progetti di ricerca internazionali cofinanziati dal Fondo nazionale svizzero.
 
@@ -195,7 +195,7 @@ I numeri di telefono di persone non iscritte in un elenco telefonico pubblico po
 - a. incluse nel programma pluriennale della statistica federale; o
 - b. ordinate singolarmente dal Consiglio federale.
 
-###### Art. 13d[^28] Dati sui clienti della telefonia fissa
+###### Art. 13d[^30] Dati sui clienti della telefonia fissa
 
 I dati sui clienti della telefonia fissa in Svizzera (dati sui clienti) sono i seguenti:
 
@@ -204,7 +204,7 @@ I dati sui clienti della telefonia fissa in Svizzera (dati sui clienti) sono i s
 - c. numero di chiamata;
 - d. lingua per la corrispondenza, se del caso.
 
-###### Art. 13e[^29] Invio dei dati sui clienti
+###### Art. 13e[^31] Invio dei dati sui clienti
 
 <sup>1</sup> Il concessionario del servizio universale invia all’UST i dati sui clienti del servizio di localizzazione delle chiamate d’emergenza in forma invariata.
 
@@ -214,7 +214,7 @@ I dati sui clienti della telefonia fissa in Svizzera (dati sui clienti) sono i s
 
 <sup>4</sup> L’UST notifica le lacune rilevate al fornitore corrispondente. Questi gli invia direttamente i dati corretti entro cinque giorni lavorativi.
 
-###### Art. 13f[^30] Scadenze e forma degli invii
+###### Art. 13f[^32] Scadenze e forma degli invii
 
 <sup>1</sup> I dati sui clienti sono inviati all’UST quattro volte all’anno, entro cinque giorni lavorativi dopo l’ultimo sabato dei mesi di marzo, giugno, settembre e dicembre.
 
@@ -222,13 +222,13 @@ I dati sui clienti della telefonia fissa in Svizzera (dati sui clienti) sono i s
 
 <sup>3</sup> In caso di modifica del formato dei dati inviati al concessionario del servizio universale, i fornitori ne informano senza indugio l’UST.
 
-###### Art. 13g[^31] Indennizzo per gli invii di dati
+###### Art. 13g[^33] Indennizzo per gli invii di dati
 
 <sup>1</sup> L’UST indennizza il concessionario del servizio universale per le spese effettive degli invii di dati, tuttavia con un importo non superiore a 8000 franchi all’anno.
 
 <sup>2</sup> L’UST indennizza i fornitori per le spese effettive degli invii della lingua per la corrispondenza, tuttavia con un importo non superiore a 2000 franchi all’anno.
 
-# Sezione 2a:[^32] Collegamenti di dati
+# Sezione 2a:[^34] Collegamenti di dati
 
 ###### Art. 13h Definizione
 
@@ -268,7 +268,7 @@ I servizi statistici dei Cantoni e dei Comuni possono collegare dati statistici 
 
 <sup>1</sup> L’UST effettua collegamenti su mandato di terzi per scopi impersonali, come la ricerca, la pianificazione e la statistica previa sottoscrizione di un contratto di protezione dei dati nei limiti delle sue possibilità tecniche, organizzative e di personale. L’Ufficio sostiene in particolare i progetti di collegamento della Confederazione e dei Cantoni.
 
-<sup>2</sup> L’indennità è disciplinata nell’ordinanza del 25 giugno 2003[^33] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+<sup>2</sup> L’indennità è disciplinata nell’ordinanza del 25 giugno 2003[^35] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 <sup>3</sup> Nell’interesse dell’efficienza dei costi e del lavoro, l’UST può coinvolgere il committente per determinati compiti nel processo di collegamento. Tali compiti sono chiaramente definiti nel contratto di protezione dei dati.
 
@@ -278,7 +278,7 @@ Qualora la legge preveda la trasmissione di dati a servizi di ricerca e statisti
 
 ###### Art. 13m Distruzione dei dati collegati
 
-<sup>1</sup> Se contengono dati degni di particolare protezione o profili della personalità, al termine dei lavori di elaborazione statistica i dati collegati devono essere distrutti.
+<sup>1</sup> Se contengono dati degni di particolare protezione o dal collegamento risultano le caratteristiche essenziali di una persona fisica o giuridica, al termine dei lavori di elaborazione statistica i dati collegati devono essere distrutti.[^36]
 
 <sup>2</sup> Gli altri dati collegati possono essere riutilizzati per lavori statistici.
 
@@ -286,9 +286,9 @@ Qualora la legge preveda la trasmissione di dati a servizi di ricerca e statisti
 
 Le statistiche per le quali si effettuano sistematicamente collegamenti di dati sono identificate in quanto tali nell’allegato.
 
-# Sezione 3: Disposizioni finali[^34]
+# Sezione 3: Disposizioni finali[^37]
 
-###### Art. 14[^35] Esecuzione
+###### Art. 14[^38] Esecuzione
 
 Il Dipartimento federale dell’interno disciplina i dettagli relativi ai collegamenti di dati, in particolare la sicurezza dei dati, la protezione dei dati, i requisiti posti ai servizi statistici cantonali e comunali, l’organizzazione e lo svolgimento dei collegamenti nonché le condizioni e l’organizzazione del coinvolgimento di terzi nel processo di collegamento.
 
@@ -419,7 +419,7 @@ Allegato
 | Data della rilevazione: | – |
 | Periodicità: | Permanente |
 | Partecipanti all’esecuzione: | Ufficio federale dello stato civile e altri servizi federali, autorità cantonali di vigilanza in materia di stato civile |
-| Disposizioni speciali: | 1. La notifica delle cause di morte avviene in forma elettronica o cartacea da parte del medico direttamente all’UST.2. Nel caso in cui il decesso è legato ad una malattia trasmissibile sottoposta all’obbligo di notifica conformemente all’ordinanza del 29 aprile 2015 sulle epidemie (RS *818.101.1*), in deroga all’articolo 8 l’UST trasmette all’Ufficio federale della sanità pubblica (UFSP) i dati ad esso necessari per l’esecuzione dei propri compiti. L’UFSP non è autorizzato a comunicare ad altri i dati personali. Esso li distrugge al termine della loro utilizzazione.[tab]2<sup>bis</sup>.Nel caso in cui il decesso è legato a una malattia tumorale, in deroga all’articolo 8 l’UST trasmette al registro cantonale dei tumori competente o al registro dei tumori pediatrici i dati necessari per l’esecuzione dei compiti di cui agli articoli 9 capoverso 3 e 11 della legge federale del 18 marzo 2016[^36] sulla registrazione delle malattie tumorali.3. Dopo il loro trattamento, in deroga all’articolo 11, i documenti di rilevazione possono essere conservati per essere utilizzati dalla ricerca medica.4. L’UST può trasmettere al medico competente, su espressa domanda degli interessati, le richieste di complementi d’informazione presentate da servizi statistici, ricercatori o centri di ricerca.5. I dati possono essere conservati per oltre 30 anni in forma pseudonimizzata. |
+| Disposizioni speciali: | 1. La notifica delle cause di morte avviene in forma elettronica o cartacea da parte del medico direttamente all’UST.2. Nel caso in cui il decesso è legato ad una malattia trasmissibile sottoposta all’obbligo di notifica conformemente all’ordinanza del 29 aprile 2015 sulle epidemie (RS *818.101.1*), in deroga all’articolo 8 l’UST trasmette all’Ufficio federale della sanità pubblica (UFSP) i dati ad esso necessari per l’esecuzione dei propri compiti. L’UFSP non è autorizzato a comunicare ad altri i dati personali. Esso li distrugge al termine della loro utilizzazione.[tab]2<sup>bis</sup>.Nel caso in cui il decesso è legato a una malattia tumorale, in deroga all’articolo 8 l’UST trasmette al registro cantonale dei tumori competente o al registro dei tumori pediatrici i dati necessari per l’esecuzione dei compiti di cui agli articoli 9 capoverso 3 e 11 della legge federale del 18 marzo 2016[^39] sulla registrazione delle malattie tumorali.3. Dopo il loro trattamento, in deroga all’articolo 11, i documenti di rilevazione possono essere conservati per essere utilizzati dalla ricerca medica.4. L’UST può trasmettere al medico competente, su espressa domanda degli interessati, le richieste di complementi d’informazione presentate da servizi statistici, ricercatori o centri di ricerca.5. I dati possono essere conservati per oltre 30 anni in forma pseudonimizzata. |
 
 ## 11. Abrogata
 
@@ -554,14 +554,14 @@ Allegato
 | Data della rilevazione: | – |
 | Periodicità: | Trimestrale: per la rilevazione sulle nuove imprese, per l’aggiornamento del genere di attività economica, per tutte le imprese con più di dieci stabilimenti e più di 100 addetti annuale: per le altre imprese con più stabilimenti; secondo il bisogno: per le altre rilevazioni |
 | Partecipanti all’esecuzione: | Servizi della Confederazione e dei Cantoni, Comuni e associazioni |
-| <br>Disposizioni speciali: | In deroga all’articolo 9, i numeri d’identificazione assegnati nel RIS alle imprese e agli stabilimenti nonché le attività economiche attribuite dall’UST (codice NOGA) e l’indicazione se si tratta della sede principale di un’impresa o di una sua filiale possono essere comunicati a terzi, salvo che le imprese lo vietino espressamente. Conformemente all’articolo 10 capoverso 2 possono essere pubblicati dati sulle imprese, sulle aziende, sul numero di addetti e sugli equivalenti a tempo pieno ripartiti per Comuni, aggregazioni territoriali, attività economiche, classi di grandezza delle aziende e forma giuridica. |
+| Disposizioni speciali: | In deroga all’articolo 9, i numeri d’identificazione assegnati nel RIS alle imprese e agli stabilimenti nonché le attività economiche attribuite dall’UST (codice NOGA) e l’indicazione se si tratta della sede principale di un’impresa o di una sua filiale possono essere comunicati a terzi, salvo che le imprese lo vietino espressamente. Conformemente all’articolo 10 capoverso 2 possono essere pubblicati dati sulle imprese, sulle aziende, sul numero di addetti e sugli equivalenti a tempo pieno ripartiti per Comuni, aggregazioni territoriali, attività economiche, classi di grandezza delle aziende e forma giuridica. |
 
 ## 23. Statistica strutturale e demografica delle imprese (STATENT)
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Caratteristiche strutturali delle imprese e degli stabilimenti (addetti, attività economica, ubicazione, partecipazioni finanziarie dall’estero/all’estero, forma giuridica, importazioni/esportazioni), caratteristiche demografiche delle imprese (creazione d’imprese, tassi di sopravvivenza delle nuove imprese, popolazione d’imprese attive, imprese a forte crescita, cessazioni di attività, indicatori di crescita economica) |
-| Tipo e metodo di rilevazione: | Rilevazione totale; rilevazione basata sui registri; collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Registro federale degli edifici e delle abitazioni (REA), dati amministrativi (casse di compensazione AVS, Amministrazione federale delle contribuzioni, Ufficio federale della dogana e della sicurezza dei confini[^37], rilevazione per l’aggiornamento del RIS, rilevazione delle strutture agricole, statistica dell’impiego, statistica forestale (rilevazione totale, SFt) |
+| Tipo e metodo di rilevazione: | Rilevazione totale; rilevazione basata sui registri; collegamento di dati provenienti dalle seguenti fonti: Registro delle imprese e degli stabilimenti (RIS), Registro federale degli edifici e delle abitazioni (REA), dati amministrativi (casse di compensazione AVS, Amministrazione federale delle contribuzioni, Ufficio federale della dogana e della sicurezza dei confini[^40], rilevazione per l’aggiornamento del RIS, rilevazione delle strutture agricole, statistica dell’impiego, statistica forestale (rilevazione totale, SFt) |
 | Fonte dei dati: | Registro delle imprese e degli stabilimenti, Registro federale degli edifici e delle abitazioni, casse di compensazione AVS, Amministrazione federale delle contribuzioni, Ufficio federale della dogana e della sicurezza dei confini |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
@@ -779,7 +779,7 @@ Allegato
 | Fonte dei dati: | Committenti, architetti, servizi e imprese |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
-| Periodicità: | Trimestrale conformemente all’articolo 10 capoverso 1 dell’ordinanza del 9 giugno 2017[^38] sul Registro federale degli edifici e delle abitazioni; annuale per i servizi di rilevazione selezionati |
+| Periodicità: | Trimestrale conformemente all’articolo 10 capoverso 1 dell’ordinanza del 9 giugno 2017[^41] sul Registro federale degli edifici e delle abitazioni; annuale per i servizi di rilevazione selezionati |
 | Partecipanti all’esecuzione: | Servizi comunali e cantonali delle costruzioni e uffici della Confederazione, dei Cantoni e dei Comuni che gestiscono registri (nel quadro dell’aggiornamento del REA) |
 | Disposizioni speciali: | Contiene anche informazioni secondo l’articolo 45 capoverso 2 dell’ordinanza del 28 giugno 2000 sulla pianificazione del territorio, OPT (RS *700.1*) |
 
@@ -792,7 +792,7 @@ Allegato
 | Fonte dei dati: | Committenti, architetti |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
-| Periodicità: | Trimestrale conformemente all’articolo 10 capoverso 1 dell’ordinanza del 9 giugno 2017[^39] sul Registro federale degli edifici e delle abitazioni |
+| Periodicità: | Trimestrale conformemente all’articolo 10 capoverso 1 dell’ordinanza del 9 giugno 2017[^42] sul Registro federale degli edifici e delle abitazioni |
 | Partecipanti all’esecuzione: | Servizi comunali e cantonali delle costruzioni e uffici della Confederazione, dei Cantoni e dei Comuni che gestiscono registri (nel quadro dell’aggiornamento del REA). |
 | Disposizioni speciali: | – |
 
@@ -1129,7 +1129,7 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Allievi, studenti, classi, contratti di apprendistato (solo professioni disciplinate dalla legge federale del 13 dicembre 2002 sulla formazione professionale, LFPr; RS *412.10*), caratteristiche scolastiche e socio demografiche; numero AVS |
-| Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione di dati amministrativi dei Cantoni e degli istituti di formazione; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) e rilevazioni nel campo della formazione (persone in formazione, titoli di studio, studenti delle scuole universitarie in Svizzera SIUS, borse e prestiti di studio) |
+| Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione di dati amministrativi dei Cantoni e degli istituti di formazione; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) e rilevazioni nel campo della formazione (persone in formazione, titoli di studio, banca dati svizzera degli studenti delle scuole universitarie SIUS, borse e prestiti di studio) |
 | Fonte dei dati: | Cantoni, istituti di formazione, associazioni |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
@@ -1142,7 +1142,7 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Diplomi del grado secondario II (maturità liceali e professionali, maturità specializzate, diplomi di formazione professionale di base, diplomi di una scuola media di commercio o di una scuola specializzata), diplomi di formazione professionale superiore (diplomi di scuole professionali superiori, esami di professione, esami professionali superiori, diplomi simili senza riconoscimento federale), caratteristiche sociodemografiche dei diplomati e dei candidati nonché indicazioni sui contributi federali per corsi di preparazione agli esami federali; numero AVS |
-| Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione di dati amministrativi dei Cantoni e degli istituti di formazione, nonché della Confederazione; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) e rilevazioni nel campo della formazione (persone in formazione, titoli di studio, studenti delle scuole universitarie in Svizzera SIUS) |
+| Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione di dati amministrativi dei Cantoni e degli istituti di formazione, nonché della Confederazione; collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) e rilevazioni nel campo della formazione (persone in formazione, titoli di studio, banca dati svizzera degli studenti delle scuole universitarie SIUS) |
 | Fonte dei dati: | Cantoni, istituti di formazione, associazioni, Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) per la Commissione svizzera di maturità (CSM), per la Commissione federale di maturità professionale (CFMP), per gli esami federali (esami di professione ed esami professionali superiori) nonché per il sistema d’informazione per i contributi alle persone che hanno seguito i corsi di preparazione e per i relativi fornitori |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
@@ -1155,7 +1155,7 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Personale insegnante, compresa la direzione degli istituti e il personale specializzato in pedagogia speciale (caratteristiche demografiche, statuto, formazione) e le loro prestazioni d’insegnamento (senza le scuole universitarie); numero AVS |
-| Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione dei dati amministrativi dei Cantoni e degli istituti di formazione: collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) e rilevazioni nel campo della formazione (personale insegnante, studenti delle scuole universitarie in Svizzera SIUS e personale delle scuole universitarie in Svizzera) |
+| Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione dei dati amministrativi dei Cantoni e degli istituti di formazione: collegamento di dati provenienti dalle seguenti fonti: statistica della popolazione e delle economie domestiche (STATPOP), Registro delle imprese e degli stabilimenti (RIS) e rilevazioni nel campo della formazione (personale insegnante, banca dati svizzera degli studenti delle scuole universitarie SIUS e banca dati svizzera del personale delle scuole universitarie) |
 | Fonte dei dati: | Cantoni, istituti di formazione |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
@@ -1163,12 +1163,12 @@ Allegato
 | Partecipanti all’esecuzione: | Cantoni, istituti di formazione |
 | Disposizioni speciali: | I Cantoni provvedono all’esecuzione della rilevazione nel loro territorio. |
 
-## 72. Schedario degli studenti del SIUS (Sistema d’informazione universitaria svizzera)
+## 72. Schedario degli studenti del SIUS <br>(Sistema d’informazione universitaria svizzera)
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Corso di studio, indirizzo ed esami (ca. 20 variabili) di tutte le persone immatricolate nelle scuole universitarie svizzere nonché esami a conclusione di studi universitari sostenuti davanti a un’istanza extrauniversitaria; numero AVS |
-| Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione dei dati amministrativi delle scuole universitarie e delle istanze di esame; collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP) e rilevazioni nel campo della formazione (persone in formazione, titoli di studio, studenti delle scuole universitarie in Svizzera SIUS) |
+| Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione dei dati amministrativi delle scuole universitarie e delle istanze di esame; collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP) e rilevazioni nel campo della formazione (persone in formazione, titoli di studio, banca dati svizzera degli studenti delle scuole universitarie SIUS) |
 | Fonte dei dati: | Scuole universitarie svizzere, organismi d’esame universitari ed extrauniversitari, Ufficio federale della sanità pubblica (UFSP) |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
@@ -1181,7 +1181,7 @@ Allegato
 | <br>Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Studio, ricerca di un lavoro al termine degli studi, svolgimento dell’attività lavorativa sotto il profilo particolare della situazione professionale un anno e cinque anni dopo il conseguimento del diploma, perfezionamento e iter professionale; numero AVS |
-| Tipo e metodo di rilevazione: | Rilevazione totale, panel, collegamento con i dati degli studenti delle scuole universitarie in Svizzera SIUS |
+| Tipo e metodo di rilevazione: | Rilevazione totale, panel, collegamento con i dati della banca dati svizzera degli studenti delle scuole universitarie SIUS |
 | Fonte dei dati: | Diplomati delle scuole universitarie svizzere |
 | Obbligo d’informare: | Informazione facoltativa |
 | Data della rilevazione: | Prima inchiesta: nell’anno successivo al conseguimento del diploma. Seconda inchiesta: cinque anni dopo il conseguimento del diploma |
@@ -1194,7 +1194,7 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Studi attuali, monte ore, attività professionale, situazione finanziaria, situazione abitativa, mobilità, salute, dati sociodemografici; numero AVS |
-| Tipo e metodo di rilevazione: | Campione rappresentativo di studenti, collegamento con i dati degli studenti delle scuole universitarie in Svizzera SIUS |
+| Tipo e metodo di rilevazione: | Campione rappresentativo di studenti, collegamento con i dati della banca dati svizzera degli studenti delle scuole universitarie SIUS |
 | Fonte dei dati: | Studenti delle scuole universitarie |
 | Obbligo d’informare: | Informazione facoltativa |
 | Data della rilevazione: | – |
@@ -1215,12 +1215,12 @@ Allegato
 | Partecipanti all’esecuzione: | Cantoni, Conferenza intercantonale sulle borse di studio (CIBS), Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI) |
 | Disposizioni speciali: | I Cantoni provvedono all’esecuzione della rilevazione nel loro territorio. |
 
-## 76. Personale delle scuole universitarie in Svizzera
+## 76. Banca dati svizzera del personale delle scuole universitarie
 
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Personale delle scuole universitarie (caratteristiche demografiche, statuto, formazione) e loro prestazioni (insegnamento, ricerca, ecc.); numero AVS |
-| Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione dei dati amministrativi delle scuole universitarie; collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP) e rilevazioni nel campo della formazione (personale degli istituti scolastici, studenti delle scuole universitarie in Svizzera SIUS e personale delle scuole universitarie in Svizzera) |
+| Tipo e metodo di rilevazione: | Rilevazione totale, rilevazione dei dati amministrativi delle scuole universitarie; collegamento di dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP) e rilevazioni nel campo della formazione (personale degli istituti scolastici, banca dati svizzera degli studenti delle scuole universitarie SIUS e banca dati svizzera del personale delle scuole universitarie) |
 | Fonte dei dati: | Scuole universitarie svizzere |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | – |
@@ -2483,7 +2483,7 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Fusione dei dati personali pseudonimizzati nel campo della formazione con i dati sulle persone e sulle economie domestiche provenienti dal censimento della popolazione basato sui registri nonché dal registro delle assicurazioni sociali, per rilevare i percorsi all’interno del sistema di formazione e tra quest’ultimo e il mercato del lavoro |
-| Tipo e metodo di rilevazione: | Elaborazione secondaria; collegamento di dati provenienti dalle seguenti fonti: persone in formazione, titoli di studio, studenti delle scuole universitarie in Svizzera SIUS, borse di studio e prestiti, personale degli istituti scolastici, personale delle scuole universitarie in Svizzera, statistica della popolazione e delle economie domestiche (STATPOP), statistica del movimento naturale della popolazione,rilevazione strutturale, registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC] e Segreteria di Stato dell’economia [SECO]), statistica strutturale delle imprese (STATENT) |
+| Tipo e metodo di rilevazione: | Elaborazione secondaria; collegamento di dati provenienti dalle seguenti fonti: persone in formazione, titoli di studio, banca dati svizzera degli studenti delle scuole universitarie SIUS, borse di studio e prestiti, personale degli istituti scolastici, banca dati svizzera del personale delle scuole universitarie, statistica della popolazione e delle economie domestiche (STATPOP), statistica del movimento naturale della popolazione,rilevazione strutturale, registri delle assicurazioni sociali (Ufficio centrale di compensazione [UCC] e Segreteria di Stato dell’economia [SECO]), statistica strutturale delle imprese (STATENT) |
 | Fonte dei dati: | UCC, SECO |
 | Obbligo d’informare: | – |
 | Data della rilevazione: | – |
@@ -2512,7 +2512,7 @@ Allegato
 |---|---|
 | Oggetto della rilevazione: | Dati sull’incidenza e sulla prevalenza delle malattie tumorali |
 | Tipo e metodo di rilevazione: | Rilevazione totale delle malattie tumorali tramite i registri cantonali dei tumori e il registro dei tumori pediatrici |
-| Fonte dei dati: | Persone e istituzioni soggette all’obbligo di notifica secondo l’articolo 3 della legge federale del 18 marzo 2016[^40] sulla registrazione delle malattie tumorali |
+| Fonte dei dati: | Persone e istituzioni soggette all’obbligo di notifica secondo l’articolo 3 della legge federale del 18 marzo 2016[^43] sulla registrazione delle malattie tumorali |
 | Obbligo d’informare: | Informazione obbligatoria |
 | Data della rilevazione: | Dal 2020 |
 | Periodicità: | Permanente |
@@ -2682,7 +2682,7 @@ Allegato
 | Organo di rilevazione: | Ufficio federale di statistica |
 |---|---|
 | Oggetto della rilevazione: | Formazione, soddisfazione per la formazione, finanziamento della formazione, ricerca di un impiego al termine della formazione, iter professionale considerando in particolare la situazione a uno e a cinque anni dal termine della formazione / dal conseguimento del diploma, formazione continua e andamento della carriera professionale nel corso degli anni, dati sociodemografici, numero AVS |
-| Tipo e metodo di rilevazione: | Rilevazione totale, panel, collegamento con i dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Registro delle aziende e degli stabilimenti (RIS) e varie rilevazioni nell’ambito della formazione (persone in formazione, diplomate, file SIUS degli studenti delle scuole universitarie in Svizzera, borse e prestiti), registro delle assicurazioni sociali (Ufficio centrale di compensazione [UCC]) |
+| Tipo e metodo di rilevazione: | Rilevazione totale, panel, collegamento con i dati provenienti dalle seguenti fonti: Statistica della popolazione e delle economie domestiche (STATPOP), Registro delle aziende e degli stabilimenti (RIS) e varie rilevazioni nell’ambito della formazione (persone in formazione, diplomate, banca dati svizzera degli studenti delle scuole universitarie SIUS, borse e prestiti), registro delle assicurazioni sociali (Ufficio centrale di compensazione [UCC]) |
 | Fonte dei dati: | Persone candidate agli esami federali e delle scuole specializzate superiori (SSS) e persone diplomate |
 | Obbligo d’informare: | Informazione facoltativa |
 | Data della rilevazione: | Prima rilevazione: un anno dopo il termine della formazione Seconda rilevazione: cinque anni dopo il termine della formazione |
@@ -2985,7 +2985,7 @@ Entrata in vigore
 - 73. Rilevazione tra le persone diplomate delle scuole universitarie
 - 74. Indagine sulla situazione socio-economica degli studenti
 - 75. Borse e prestiti di studio
-- 76. Personale delle scuole universitarie in Svizzera
+- 76. Banca dati svizzera del personale delle scuole universitarie
 - 77. Statistica delle finanze delle scuole universitarie
 - 78. Rilevazione sulla ricerca e lo sviluppo nell’Amministrazione federale
 - 79. Rilevazione sulla ricerca e lo sviluppo nelle imprese private
@@ -3135,32 +3135,35 @@ Entrata in vigore
 [^9]: Introdotto dal n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
 [^10]: RS 0.431.026.81
 [^11]: Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
-[^12]: RS 235.11
-[^13]: RS 431.903
-[^14]: Introdotto dal n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
-[^15]: RS 0.431.026.81
-[^16]: Regolamento (CE) n. 223/2009 del Parlamento europeo e del Consiglio, dell’11 marzo 2009, relativo alle statistiche europee e che abroga il regolamento (CE, Euratom) n. 1101/2008 del Parlamento europeo e del Consiglio, relativo alla trasmissione all’Istituto statistico delle Comunità europee di dati statistici protetti dal segreto, il regolamento (CE) n. 322/97 del Consiglio, relativo alle statistiche comunitarie, e la decisione 89/382/CEE, Euratom del Consiglio, che istituisce un comitato del programma statistico delle Comunità europee, versione secondo GU L 87 del 31.3.2009, pag. 164.
-[^17]: Regolamento (CE) n. 831/2002 della Commissione, del 17 maggio 2002 , recante attuazione del regolamento (CE) n. 322/97 del Consiglio relativo alle statistiche comunitarie, per quanto riguarda l’accesso ai dati riservati ai fini scientifici, GU L 133 del 18.5.2002, pag. 7; modificato da: – regolamento (CE) n. 1104/2006, GU L 197 del 19.7.2006, pag. 3; – regolamento (CE) n. 606/2008, GU L 166 del 27.6.2008, pag. 16.
-[^18]: Decisione 2004/452/CE della Commissione, del 29 aprile 2004, relativa alla compilazione di un elenco degli enti i cui ricercatori possono avere accesso ai dati riservati per fini scientifici. GU L 156 del 30.4.2004, pag. 1, modificata dalla decisione 2008/876/CE della Commissione, del 6 novembre 2008, GU L 310 del 21.11.2008, pag. 28.
-[^19]: Introdotto dal n. I dell’O del 27 giu. 2007 (RU 2007 3371). Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
-[^20]: Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
-[^21]: Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
-[^22]: Nuovo testo giusta il n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 2067).
-[^23]: Introdotta dal n. I dell’O del 16 gen. 2008, in vigore dal 10 feb. 2008 (RU 2008 315).
-[^24]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
-[^25]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
+[^12]: Nuovo testo giusta l’all. 2 n. II 52 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^13]: RS 235.11
+[^14]: Nuovo testo giusta l’all. 2 n. II 52 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^15]: RS 431.903
+[^16]: Introdotto dal n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
+[^17]: RS 0.431.026.81
+[^18]: Regolamento (CE) n. 223/2009 del Parlamento europeo e del Consiglio, dell’11 marzo 2009, relativo alle statistiche europee e che abroga il regolamento (CE, Euratom) n. 1101/2008 del Parlamento europeo e del Consiglio, relativo alla trasmissione all’Istituto statistico delle Comunità europee di dati statistici protetti dal segreto, il regolamento (CE) n. 322/97 del Consiglio, relativo alle statistiche comunitarie, e la decisione 89/382/CEE, Euratom del Consiglio, che istituisce un comitato del programma statistico delle Comunità europee, versione secondo GU L 87 del 31.3.2009, pag. 164.
+[^19]: Regolamento (CE) n. 831/2002 della Commissione, del 17 maggio 2002 , recante attuazione del regolamento (CE) n. 322/97 del Consiglio relativo alle statistiche comunitarie, per quanto riguarda l’accesso ai dati riservati ai fini scientifici, GU L 133 del 18.5.2002, pag. 7; modificato da: – regolamento (CE) n. 1104/2006, GU L 197 del 19.7.2006, pag. 3; – regolamento (CE) n. 606/2008, GU L 166 del 27.6.2008, pag. 16.
+[^20]: Decisione 2004/452/CE della Commissione, del 29 aprile 2004, relativa alla compilazione di un elenco degli enti i cui ricercatori possono avere accesso ai dati riservati per fini scientifici. GU L 156 del 30.4.2004, pag. 1, modificata dalla decisione 2008/876/CE della Commissione, del 6 novembre 2008, GU L 310 del 21.11.2008, pag. 28.
+[^21]: Introdotto dal n. I dell’O del 27 giu. 2007 (RU 2007 3371). Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
+[^22]: Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
+[^23]: Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
+[^24]: Nuovo testo giusta il n. I dell’O del 14 giu. 2002, in vigore dal 1° ago. 2002 (RU 2002 2067).
+[^25]: Introdotta dal n. I dell’O del 16 gen. 2008, in vigore dal 10 feb. 2008 (RU 2008 315).
 [^26]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
-[^27]: RS 172.010.1
+[^27]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
 [^28]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
-[^29]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
+[^29]: RS 172.010.1
 [^30]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
-[^31]: Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
-[^32]: Introdotta dal n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
-[^33]: RS 431.09
-[^34]: Introdotto dal n. I dell’O del 16 gen. 2008, in vigore dal 10 feb. 2008 (RU 2008 315).
-[^35]: Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
-[^36]: RS 818.33
-[^37]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^38]: RS 431.841
-[^39]: RS 431.841
-[^40]: RS 818.33
+[^31]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
+[^32]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
+[^33]: Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3875).
+[^34]: Introdotta dal n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
+[^35]: RS 431.09
+[^36]: Nuovo testo giusta l’all. 2 n. II 52 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^37]: Introdotto dal n. I dell’O del 16 gen. 2008, in vigore dal 10 feb. 2008 (RU 2008 315).
+[^38]: Nuovo testo giusta il n. I dell’O del 18 dic. 2013, in vigore dal 15 gen. 2014 (RU 2013 5399).
+[^39]: RS 818.33
+[^40]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^41]: RS 431.841
+[^42]: RS 431.841
+[^43]: RS 818.33

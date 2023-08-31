@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung)"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20230123/de/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20230123-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20230901-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Durchführung von statistischen <br>Erhebungen des Bund
 
 (Statistikerhebungsverordnung)[^1]
 
-vom 30. Juni 1993 (Stand am 23. Januar 2023)
+vom 30. Juni 1993 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -65,13 +65,13 @@ Interessierte Amtsstellen von Kantonen und Gemeinden können mit dem Einverstän
 
 <sup>2</sup>
 
-Rechte und Pflichten dieser Institute und Organisationen werden in besonderen Verträgen geregelt. Bezüglich der Verwendung von personenbezogenen Daten verpflichten die Erhebungsorgane die Institute und Organisationen insbesondere:
+Rechte und Pflichten dieser Institute und Organisationen werden in besonderen Verträgen geregelt. Bezüglich der Verwendung von Personendaten sowie von Daten juristischer Personen verpflichten die Erhebungsorgane die Institute und Organisationen insbesondere:[^11]
 
 - a. die Daten, die ihnen mitgeteilt oder die von ihnen im Rahmen ihres Auftrages erhoben werden, einzig zur Ausführung des Auftrages zu verwenden;
 - b. die für das Erhebungsorgan durchgeführte Erhebung nicht mit anderen Erhebungen zu verbinden;
 - c. den Erhebungsorganen nach Beendigung des Auftrages alle Daten zurückzugeben und elektronisch gespeicherte Daten zu löschen.
 
-<sup>3</sup> Die Erhebungsorgane vergewissern sich, dass die privaten Befragungsinstitute und Organisationen die erforderlichen technischen und organisatorischen Massnahmen zur Bearbeitung dieser Daten gemäss der Datenschutzverordnung vom 14. Juni 1993[^11] über die Datenbearbeitung im Auftrag getroffen haben.
+<sup>3</sup> Die Erhebungsorgane vergewissern sich, dass die privaten Befragungsinstitute und Organisationen die erforderlichen technischen und organisatorischen Massnahmen zur Bearbeitung dieser Daten gemäss der Datenschutzverordnung vom 31. August 2022[^12] (DSV) getroffen haben. Für Daten juristischer Personen gelten die Bestimmungen der DSV sinngemäss.[^13]
 
 ###### Art. 6 Mitwirkung der Befragten
 
@@ -95,9 +95,9 @@ Rechte und Pflichten dieser Institute und Organisationen werden in besonderen Ve
 
 <sup>1</sup> Die Angaben aus den Erhebungen dürfen nur für statistische Zwecke verwendet werden. Die Ausnahmen sind im Anhang aufgeführt.
 
-<sup>2</sup> Angaben, die nach der Verordnung vom 30. Juni 1993[^12] über das Betriebs- und Unternehmensregister zur Nachführung dieses Registers notwendig sind, können Erhebungen bei Betrieben und Unternehmen entnommen werden, sofern diese vorgängig orientiert werden.
+<sup>2</sup> Angaben, die nach der Verordnung vom 30. Juni 1993[^14] über das Betriebs- und Unternehmensregister zur Nachführung dieses Registers notwendig sind, können Erhebungen bei Betrieben und Unternehmen entnommen werden, sofern diese vorgängig orientiert werden.
 
-###### Art. 8a[^13] Bearbeitung von Einzeldaten
+###### Art. 8a[^15] Bearbeitung von Einzeldaten
 
 <sup>1</sup> Das BFS kann für die Vervollständigung, Kontrolle und Aufbereitung erhobener Einzeldaten die erforderlichen personenidentifizierenden Merkmale verwenden.
 
@@ -119,11 +119,11 @@ Die Erhebungsorgane können die Einzeldaten aus den Erhebungen privaten oder öf
 
 <sup>1bis</sup>
 
-Für die Bekanntgabe von Einzeldaten im Rahmen des Abkommens vom 26. Oktober 2004[^14] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik anwendbar sind:
+Für die Bekanntgabe von Einzeldaten im Rahmen des Abkommens vom 26. Oktober 2004[^16] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik anwendbar sind:
 
-- a. die Bestimmungen der Verordnung (EG) Nr. 223/2009[^15];
-- b. die Bestimmungen der Verordnung (EG) Nr. 831/2002[^16]; und
-- c. die Entscheidung 2004/452/EG[^17].[^18]
+- a. die Bestimmungen der Verordnung (EG) Nr. 223/2009[^17];
+- b. die Bestimmungen der Verordnung (EG) Nr. 831/2002[^18]; und
+- c. die Entscheidung 2004/452/EG[^19].[^20]
 
 <sup>2</sup> Die Erhebungsorgane dürfen Erhebungsmerkmale als Einzeldaten an Statistikstellen des Bundes, der Kantone und Gemeinden für statistische Arbeiten weitergeben, sofern der Datenschutz gewährleistet ist und die notwendigen vertraglichen Abmachungen getroffen wurden.
 
@@ -133,9 +133,9 @@ Für die Bekanntgabe von Einzeldaten im Rahmen des Abkommens vom 26. Oktober 200
 
 <sup>2</sup> Die Ausnahmen sind im Anhang aufgeführt.
 
-###### Art. 11 Vernichtung der Personenbezeichnungen und der Erhebungspapiere[^19]
+###### Art. 11 Vernichtung der Personenbezeichnungen und der Erhebungspapiere[^21]
 
-<sup>1</sup> Die Erhebungsorgane vernichten die Personenbezeichnungen und die Erhebungspapiere, sobald sie für die Erfassung, Vervollständigung, Kontrolle und Aufbereitung der Daten sowie zur Erstellung von langen Zeitreihen nicht mehr benötigt werden.[^20]
+<sup>1</sup> Die Erhebungsorgane vernichten die Personenbezeichnungen und die Erhebungspapiere, sobald sie für die Erfassung, Vervollständigung, Kontrolle und Aufbereitung der Daten sowie zur Erstellung von langen Zeitreihen nicht mehr benötigt werden.[^22]
 
 <sup>2</sup> Die Ausnahmen sind im Anhang aufgeführt.
 
@@ -145,7 +145,7 @@ Für die Bekanntgabe von Einzeldaten im Rahmen des Abkommens vom 26. Oktober 200
 
 <sup>2</sup> Die Kantone und Gemeinden tragen die Mehrkosten, die durch Zusatzerhebungen nach Artikel 4 entstehen. Davon abweichende Regelungen sind im Anhang aufgeführt.
 
-###### Art. 13[^21] Posttaxen für eidgenössische Zählungen
+###### Art. 13[^23] Posttaxen für eidgenössische Zählungen
 
 <sup>1</sup>
 
@@ -156,9 +156,9 @@ Das BFS übernimmt die Posttaxen für folgende Sendungen im Zusammenhang mit eid
 
 <sup>2</sup> Die Kantone und Gemeinden können ihre Postauslagen für eidgenössische Zählungen dem BFS in Rechnung stellen.
 
-# 2. Abschnitt:[^22] Stichprobenregister
+# 2. Abschnitt:[^24] Stichprobenregister
 
-###### Art. 13a[^23] Stichprobenregister
+###### Art. 13a[^25] Stichprobenregister
 
 <sup>1</sup> Für die Durchführung von Stichprobenerhebungen führt das BFS ein Stichprobenregister.
 
@@ -170,11 +170,11 @@ Das Stichprobenregister enthält:
 - b. die Daten des Adressverzeichnisses nach Artikel 16 Absatz 3 RHG;
 - c. die Kundendaten der Festnetztelefonie in der Schweiz.
 
-###### Art. 13b[^24] Bearbeitungsreglement
+###### Art. 13b[^26] Bearbeitungsreglement
 
 Das BFS erlässt ein Reglement über die interne Bearbeitung von Daten des Stichprobenregisters.
 
-###### Art. 13c[^25] Weitergabe von Stichproben
+###### Art. 13c[^27] Weitergabe von Stichproben
 
 <sup>1</sup> Der Inhalt des Stichprobenregisters darf nicht gesamthaft Dritten weitergegeben werden.
 
@@ -184,7 +184,7 @@ Aus dem Stichprobenregister dürfen die für die Befragung notwendigen Daten von
 
 - a. Erhebungen, die Teil des statistischen Mehrjahresprogramms des Bundes sind;
 - b. Erhebungen, die der Bundesrat im Einzelfall anordnet;
-- c. Forschungsvorhaben, die von Verwaltungseinheiten der zentralen Bundesverwaltung nach dem Anhang der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^26] sowie von eidgenössischen Forschungsstellen durchgeführt werden und die von nationaler Bedeutung nach Artikel 3 Absatz 2 Buchstabe c BStatG sind;
+- c. Forschungsvorhaben, die von Verwaltungseinheiten der zentralen Bundesverwaltung nach dem Anhang der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^28] sowie von eidgenössischen Forschungsstellen durchgeführt werden und die von nationaler Bedeutung nach Artikel 3 Absatz 2 Buchstabe c BStatG sind;
 - d. regelmässige Forschungsvorhaben, die vom Schweizerischen Nationalfonds finanziert und als Forschungsvorhaben von nationaler Bedeutung nach Artikel 3 Absatz 2 Buchstabe c BStatG beurteilt werden;
 - e. internationale Forschungsvorhaben, die vom Schweizerischen Nationalfonds mitfinanziert werden.
 
@@ -195,7 +195,7 @@ Telefonnummern von Personen, die nicht in einem öffentlichen Telefonverzeichnis
 - a. Teil des statistischen Mehrjahresprogramms des Bundes sind; oder
 - b. im Einzelfall vom Bundesrat angeordnet werden.
 
-###### Art. 13d[^27] Kundendaten der Festnetztelefonie
+###### Art. 13d[^29] Kundendaten der Festnetztelefonie
 
 Kundendaten der Festnetztelefonie in der Schweiz (Kundendaten) sind:
 
@@ -204,7 +204,7 @@ Kundendaten der Festnetztelefonie in der Schweiz (Kundendaten) sind:
 - c. Rufnummer;
 - d. gegebenenfalls Korrespondenzsprache.
 
-###### Art. 13e[^28] Lieferung der Kundendaten
+###### Art. 13e[^30] Lieferung der Kundendaten
 
 <sup>1</sup> Die Grundversorgungskonzessionärin liefert dem BFS die Kundendaten des Dienstes zur Standortidentifikation bei Notrufen in unveränderter Form.
 
@@ -214,7 +214,7 @@ Kundendaten der Festnetztelefonie in der Schweiz (Kundendaten) sind:
 
 <sup>4</sup> Es meldet festgestellte Mängel der betreffenden Anbieterin. Diese liefert ihm direkt die korrekten Daten innert fünf Werktagen.
 
-###### Art. 13f[^29] Termine und Form der Lieferungen
+###### Art. 13f[^31] Termine und Form der Lieferungen
 
 <sup>1</sup> Die Kundendaten sind dem BFS vierteljährlich innert fünf Werktagen nach dem letzten Samstag der Monate März, Juni, September und Dezember zu liefern.
 
@@ -222,13 +222,13 @@ Kundendaten der Festnetztelefonie in der Schweiz (Kundendaten) sind:
 
 <sup>3</sup> Ändern die Datenformate der Lieferungen an die Grundversorgungskonzessionärin, so informieren die Anbieterinnen unverzüglich das BFS.
 
-###### Art. 13g[^30] Entschädigung für Datenlieferungen
+###### Art. 13g[^32] Entschädigung für Datenlieferungen
 
 <sup>1</sup> Das BFS entschädigt die Grundversorgungskonzessionärin für die tatsächlichen Kosten der Datenlieferungen, höchstens jedoch mit 8000 Franken pro Jahr.
 
 <sup>2</sup> Es entschädigt eine Anbieterin für die tatsächlichen Kosten der Lieferungen der Korrespondenzsprache, höchstens jedoch mit 2000 Franken pro Jahr.
 
-# 2a. Abschnitt:[^31] Datenverknüpfungen
+# 2a. Abschnitt:[^33] Datenverknüpfungen
 
 ###### Art. 13h Begriff
 
@@ -268,7 +268,7 @@ Die Statistikstellen der Kantone und Gemeinden dürfen zur Erfüllung ihrer stat
 
 <sup>1</sup> Verknüpfungen im Auftrag Dritter für nicht personenbezogene Zwecke wie Forschung, Planung und Statistik führt das BFS im Rahmen eines Datenschutzvertrags nach Massgabe seiner technischen, organisatorischen und personellen Möglichkeiten durch. Es unterstützt insbesondere Verknüpfungsprojekte von Bund und Kantonen.
 
-<sup>2</sup> Die Entschädigung richtet sich nach der Verordnung vom 25. Juni 2003[^32] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+<sup>2</sup> Die Entschädigung richtet sich nach der Verordnung vom 25. Juni 2003[^34] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 
 <sup>3</sup> Im Interesse der Kosten- und Arbeitseffizienz kann das BFS den Auftraggeber für bestimmte Aufgaben in den Verknüpfungsprozess einbeziehen. Diese Aufgaben werden im Datenschutzvertrag klar umschrieben.
 
@@ -278,7 +278,7 @@ Soweit das Gesetz für nicht personenbezogene Zwecke wie Forschung, Planung und 
 
 ###### Art. 13m Vernichtung verknüpfter Daten
 
-<sup>1</sup> Verknüpfte Daten sind nach Abschluss der statistischen Auswertungsarbeiten zu vernichten, wenn sie besonders schützenswerte Daten oder Persönlichkeitsprofile enthalten.
+<sup>1</sup> Verknüpfte Daten sind nach Abschluss der statistischen Auswertungsarbeiten zu vernichten, wenn sie besonders schützenswerte Daten enthalten oder wenn sich aus der Verknüpfung die wesentlichen Merkmale einer natürlichen oder juristischen Person ergeben.[^35]
 
 <sup>2</sup> Die übrigen verknüpften Daten dürfen für statistische Arbeiten weiterverwendet werden.
 
@@ -286,9 +286,9 @@ Soweit das Gesetz für nicht personenbezogene Zwecke wie Forschung, Planung und 
 
 Statistiken, für die systematisch Datenverknüpfungen durchgeführt werden, sind im Anhang als solche gekennzeichnet.
 
-# 3. Abschnitt: Schlussbestimmungen[^33]
+# 3. Abschnitt: Schlussbestimmungen[^36]
 
-###### Art. 14[^34] Vollzug
+###### Art. 14[^37] Vollzug
 
 Das Eidgenössische Departement des Innern regelt die Einzelheiten der Datenverknüpfungen, insbesondere die Datensicherheit, den Datenschutz, die Anforderungen an die Statistikstellen der Kantone und Gemeinden, die Organisation und den Ablauf der Verknüpfungen sowie die Voraussetzungen und die Organisation des Einbezugs Dritter in den Verknüpfungsprozess.
 
@@ -420,7 +420,7 @@ Anhang
 | Zeitpunkt der Durchführung: | – |
 | Periodizität: | Laufend |
 | Mitwirkende bei der Durchführung: | Eidgenössisches Amt für das Zivilstandswesen und andere Bundesstellen, kantonale Aufsichtsbehörden im Zivilstandswesen |
-| Besondere Bestimmungen: | 1. Die Meldung der Todesursachen erfolgt elektronisch oder auf dem Papierweg vom Arzt/von der Ärztin direkt an das BFS.2. Stehen Todesfälle im Zusammenhang mit einer übertragbaren Krankheit, die gemäss Verordnung vom 29. April 2015 (EpV; SR *818.101.1*) über die Bekämpfung übertragbarer Krankheiten des Menschen der Meldepflicht unterstellt ist, so gibt das BFS in Abweichung von Artikel 8 dem Bundesamt für Gesundheit (BAG) die zur Erfüllung seiner Aufgaben notwendigen Angaben weiter. Das BAG darf die Personendaten nicht an Dritte weitergeben. Es vernichtet sie nach Abschluss der Abklärungen.[tab]2<sup>bis</sup>. Stehen Todesfälle im Zusam-menhang mit einer Krebser-krankung, so gibt das BFS in Abweichung zu Artikel 8 dem zuständigen kantonalen Krebs-register oder dem Kinderkrebs-register die notwendigen Daten zur Erfüllung der Aufgaben nach Artikel 9 Absatz 3 und 11 des Krebsregistrierungsgesetzes vom 18. März 2016[^35] weiter.3. Für die medizinische Forschung dürfen die Erhebungspapiere in Abweichung von Artikel 11 auch nach Abschluss der Verarbeitung aufbewahrt werden.4. Rückfragen von Statistikstellen, Forschenden oder Forschungsstellen kann das Bundesamt auf deren Begehren an den zuständigen Arzt/die zuständige Ärztin weiterleiten.5. Die Daten dürfen länger als 30 Jahre in pseudonymisierter Form aufbewahrt werden. |
+| Besondere Bestimmungen: | 1. Die Meldung der Todesursachen erfolgt elektronisch oder auf dem Papierweg vom Arzt/von der Ärztin direkt an das BFS.2. Stehen Todesfälle im Zusammenhang mit einer übertragbaren Krankheit, die gemäss Verordnung vom 29. April 2015 (EpV; SR *818.101.1*) über die Bekämpfung übertragbarer Krankheiten des Menschen der Meldepflicht unterstellt ist, so gibt das BFS in Abweichung von Artikel 8 dem Bundesamt für Gesundheit (BAG) die zur Erfüllung seiner Aufgaben notwendigen Angaben weiter. Das BAG darf die Personendaten nicht an Dritte weitergeben. Es vernichtet sie nach Abschluss der Abklärungen.[tab]2<sup>bis</sup>. Stehen Todesfälle im Zusam-menhang mit einer Krebser-krankung, so gibt das BFS in Abweichung zu Artikel 8 dem zuständigen kantonalen Krebs-register oder dem Kinderkrebs-register die notwendigen Daten zur Erfüllung der Aufgaben nach Artikel 9 Absatz 3 und 11 des Krebsregistrierungsgesetzes vom 18. März 2016[^38] weiter.3. Für die medizinische Forschung dürfen die Erhebungspapiere in Abweichung von Artikel 11 auch nach Abschluss der Verarbeitung aufbewahrt werden.4. Rückfragen von Statistikstellen, Forschenden oder Forschungsstellen kann das Bundesamt auf deren Begehren an den zuständigen Arzt/die zuständige Ärztin weiterleiten.5. Die Daten dürfen länger als 30 Jahre in pseudonymisierter Form aufbewahrt werden. |
 
 ## 11. Aufgehoben
 
@@ -562,7 +562,7 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Strukturmerkmale von Unternehmen und Arbeitsstätten (Beschäftigte, Art der wirtschaftlichen Aktivität, Standort, Auslandverflechtung, Rechtsform, Import / Export), demografische Merkmale der Unternehmen (Unternehmensgründungen, Überlebensraten neugegründeter Unternehmen, Bestand aktiver Unternehmen, wachstumsstarke Unternehmen, Aufgabe der Wirtschaftstätigkeit, Indikatoren für das Wirtschaftswachstum) |
-| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Registererhebung; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister, Eidgenössisches Gebäude- und Wohnungsregister, administrativen Daten (AHV-Ausgleichskassen, Eidgenössische Steuerverwaltung, Bundesamt für Zoll und Grenzsicherheit[^36]) Aktualisierungserhebungen des BUR, landwirtschaftliche Strukturerhebung, Beschäftigungsstatistik, Schweizerische Forststatistik (Vollerhebung, FSv) |
+| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Registererhebung; Verknüpfung von Daten aus folgenden Quellen: Betriebs- und Unternehmensregister, Eidgenössisches Gebäude- und Wohnungsregister, administrativen Daten (AHV-Ausgleichskassen, Eidgenössische Steuerverwaltung, Bundesamt für Zoll und Grenzsicherheit[^39]) Aktualisierungserhebungen des BUR, landwirtschaftliche Strukturerhebung, Beschäftigungsstatistik, Schweizerische Forststatistik (Vollerhebung, FSv) |
 | Befragte: | Betriebs- und Unternehmensregister, Eidgenössisches Gebäude- und Wohnungsregister, AHV-Ausgleichskassen, Eidgenössische Steuerverwaltung, Bundesamt für Zoll und Grenzsicherheit. |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
@@ -780,7 +780,7 @@ Anhang
 | Befragte: | Bauherren, Architekten, Amtsstellen und Unternehmen |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
-| Periodizität: | Vierteljährlich in Übereinstimmung mit Artikel 10 Absatz 1 der Verordnung vom 9. Juni 2017[^37] über das eidgenössische Gebäude- und Wohnungsregister; jährlich für ausgewählte Erhebungsstellen |
+| Periodizität: | Vierteljährlich in Übereinstimmung mit Artikel 10 Absatz 1 der Verordnung vom 9. Juni 2017[^40] über das eidgenössische Gebäude- und Wohnungsregister; jährlich für ausgewählte Erhebungsstellen |
 | Mitwirkende bei der Durchführung: | Kantonale und kommunale Bauverwaltungen und registerführende Stellen von Bund, Kantonen und Gemeinden (im Rahmen der Nachführung des GWR) |
 | Besondere Bestimmungen: | Enthält auch Auskünfte gemäss Artikel 45 Absatz 2 der Raumplanungsverordnung vom <br>28. Juni 2000 (SR*700.1*). |
 
@@ -793,7 +793,7 @@ Anhang
 | Befragte: | Bauherren, Architekten |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
-| Periodizität: | Vierteljährlich in Übereinstimmung mit Artikel 10 Absatz 1 der Verordnung vom 9. Juni 2017[^38] über das eidgenössische Gebäude- und Wohnungsregister |
+| Periodizität: | Vierteljährlich in Übereinstimmung mit Artikel 10 Absatz 1 der Verordnung vom 9. Juni 2017[^41] über das eidgenössische Gebäude- und Wohnungsregister |
 | Mitwirkende bei der Durchführung: | Kantonale und kommunale Bauverwaltungen und registerführende Stellen von Bund, Kantonen und Gemeinden (im Rahmen der Nachführung des GWR) |
 | Besondere Bestimmungen: | – |
 
@@ -1131,7 +1131,7 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Schüler/innen, Studierende, Klassen, Lehrverträge (nur Berufe nach dem Berufsbildungsgesetz vom 13. Dez. 2002, SR *412.10*), schulische, soziodemografische Merkmale; AHV-Nummer |
-| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Kantone und Bildungsinstitutionen; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) und Erhebungen im Bildungsbereich (Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Studierendendatei SHIS, Stipendien und Darlehen) |
+| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Kantone und Bildungsinstitutionen; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) und Erhebungen im Bildungsbereich (Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Datenbank der Studierenden SHIS, Stipendien und Darlehen) |
 | Befragte: | Kantone, Bildungsinstitutionen, Verbände |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
@@ -1144,7 +1144,7 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Abschlüsse auf der Sekundarstufe II (gymnasiale Maturitäten, Berufsmaturitäten, Fachmaturitäten, Abschlüsse der beruflichen Grundbildung, Abschlüsse an Handels- und Fachmittelschulen) sowie Abschlüsse der höheren Berufsbildung (Abschlüsse an höheren Fachschulen, höhere Fach- und Berufsprüfungen, vergleichbare Abschlüsse ohne eidgenössische Anerkennung), soziodemografische Merkmale der Kandidierenden und Diplomierten sowie Angaben zu den Bundesbeiträgen an Kurse zur Vorbereitung auf die eidgenössischen Prüfungen; AHV-Nummer |
-| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Kantone und Bildungsinstitutionen sowie des Bundes; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) und Erhebungen im Bildungsbereich (Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Studierendendatei SHIS) |
+| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Kantone und Bildungsinstitutionen sowie des Bundes; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) und Erhebungen im Bildungsbereich (Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Datenbank der Studierenden SHIS) |
 | Befragte: | Kantone, Bildungsinstitutionen, Verbände, Staatssekretariat für Bildung, Forschung und Innovation (SBFI) für die Schweizerische Maturitätskommission (SMK), für die Eidgenössische Berufsmaturitätskommission (EBMK), für die eidgenössischen Prüfungen (Berufs- und höhere Fachprüfungen) und für das Informationssystem für Beiträge an Absolventinnen und Absolventen sowie für Anbieter von vorbereitenden Kursen |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
@@ -1157,7 +1157,7 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Lehrkräfte, einschliesslich Schulleitung und sonderpädagogisches Personal (demografische Merkmale, Status, Ausbildung), und ihre Unterrichtsleistung (ohne Hochschulen); AHV-Nummer |
-| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Kantone und Bildungsinstitutionen: Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) und Erhebungen im Bildungsbereich (Schulpersonal, Schweizerische Studierendendatei SHIS und schweizerische Hochschulpersonaldatei) |
+| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Kantone und Bildungsinstitutionen: Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR) und Erhebungen im Bildungsbereich (Schulpersonal, Schweizerische Datenbank der Studierenden SHIS und Schweizerische Datenbank des Hochschulpersonals) |
 | Befragte: | Kantone, Bildungsinstitutionen |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
@@ -1165,25 +1165,25 @@ Anhang
 | Mitwirkende bei der Durchführung: | Kantone, Bildungsinstitutionen |
 | Besondere Bestimmungen: | Die Kantone sorgen für die Durchführung der Erhebung in ihrem Gebiet. |
 
-## 72. Schweizerische Studierendendatei SHIS <br>(Schweizerisches Hochschulinformationssystem)
+## 72. Schweizerische Datenbank der Studierenden SHIS<br>(Schweizerisches Hochschulinformationssystem)
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Studienverlauf und ‑richtung sowie Prüfungen (ca. 20 Variablen) aller an schweizerischen Hochschulen immatrikulierten Personen und Prüfungen im Anschluss an Hochschulstudien vor einer extrauniversitären Instanz; AHV-Nummer |
-| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Hochschulen sowie der Prüfungsinstanzen; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP) und Erhebungen im Bildungsbereich (Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Studierendendatei SHIS) |
+| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Hochschulen sowie der Prüfungsinstanzen; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP) und Erhebungen im Bildungsbereich (Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Datenbank der Studierenden SHIS) |
 | Befragte: | Schweizerische Hochschulen, universitäre und extrauniversitäre Prüfungsorgane, Bundesamt für Gesundheit (BAG) |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
 | Periodizität: | Semesterweise für die Studierenden, jährlich für die Prüfungen |
 | Mitwirkende bei der Durchführung: | Rektorenkonferenz der schweizerischen Hochschulen (swissuniversities), Schweizerische Konferenz der kantonalen Erziehungsdirektoren (EDK), Staatssekretariat für Bildung, Forschung und Innovation (SBFI) |
-| Besondere Bestimmungen: | Mit Zustimmung der Betroffenen können gewisse Informationen zu bestimmten administrativen Zwecken verwendet werden. Gestützt auf Artikel 10 Absatz 3<sup>ter</sup> BStatG können die Kantone und die Hochschulen der schweizerischen Studierendendatei für jede immatrikulierte Person und das betreffende Semester folgende Informationen entnehmen: Matrikelnummer; AHV-Nummer; Hochschule; Studiensemester; Studienkategorie, Studienstufe und Studiengang; Datum und Stufe der letzten bestandenen Prüfung sowie Studiengang, in dem sie abgelegt wurde; Angabe, ob es sich um den ersten oder den zweiten Bildungsweg handelt; Gesamtzahl in der Schweiz im gewählten Studiengang absolvierter Semester; Wohnort zum Zeitpunkt des Erwerbs des Studienberechtigungsausweises; Art, Ausstellungsort und Jahr des Erwerbs des Studienberechtigungsausweises; Geburtsjahr, Staatsangehörigkeit und Geschlecht der studierenden Person, Vollzeitäquivalente der Studierenden. Die Resultate werden pro Hochschule veröffentlicht. Die Daten dürfen länger als 30 Jahre in pseudonymisierter Form aufbewahrt werden. |
+| Besondere Bestimmungen: | Mit Zustimmung der Betroffenen können gewisse Informationen zu bestimmten administrativen Zwecken verwendet werden. Gestützt auf Artikel 10 Absatz 3<sup>ter</sup> BStatG können die Kantone und die Hochschulen der Schweizerischen Datenbank der Studierenden SHIS für jede immatrikulierte Person und das betreffende Semester folgende Informationen entnehmen: Matrikelnummer; AHV-Nummer; Hochschule; Studiensemester; Studienkategorie, Studienstufe und Studiengang; Datum und Stufe der letzten bestandenen Prüfung sowie Studiengang, in dem sie abgelegt wurde; Angabe, ob es sich um den ersten oder den zweiten Bildungsweg handelt; Gesamtzahl in der Schweiz im gewählten Studiengang absolvierter Semester; Wohnort zum Zeitpunkt des Erwerbs des Studienberechtigungsausweises; Art, Ausstellungsort und Jahr des Erwerbs des Studienberechtigungsausweises; Geburtsjahr, Staatsangehörigkeit und Geschlecht der studierenden Person, Vollzeitäquivalente der Studierenden. Die Resultate werden pro Hochschule veröffentlicht. Die Daten dürfen länger als 30 Jahre in pseudonymisierter Form aufbewahrt werden. |
 
 ## 73. Erhebung bei den Hochschulabsolventinnen und Hochschulabsolventen
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Studium, Erwerbssuche nach Studienabschluss, weiterer Erwerbsverlauf unter besonderer Berücksichtigung der Erwerbssituation ein Jahr und fünf Jahre nach Abschluss, Weiterbildung und berufsbiografischer Werdegang; AHV-Nummer |
-| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Panel, Verknüpfung mit Daten der Schweizerischen Studierendendatei SHIS |
+| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Panel, Verknüpfung mit Daten der Schweizerischen Datenbank der Studierenden SHIS |
 | Befragte: | Absolventinnen und Absolventen der schweizerischen Hochschulen |
 | Auskunftspflicht: | Freiwillig |
 | Zeitpunkt der Durchführung: | Erstbefragung: im Jahr nach dem Studienabschluss Zweitbefragung: fünf Jahre nach dem Studienabschluss |
@@ -1196,7 +1196,7 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Studium, Zeitbudget,, Erwerbstätigkeit, finanzielle Situation, Wohnsituation, Mobilität, Gesundheit, soziodemografische Merkmale; AHV-Nummer |
-| Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe von Studierenden, Verknüpfung mit Daten der Schweizerischen Studierendendatei SHIS |
+| Art der Erhebung und Erhebungsmethode: | Repräsentative Stichprobe von Studierenden, Verknüpfung mit Daten der Schweizerischen Datenbank der Studierenden SHIS |
 | Befragte: | Studierende der Hochschulen |
 | Auskunftspflicht: | Freiwillig |
 | Zeitpunkt der Durchführung: | – |
@@ -1217,12 +1217,12 @@ Anhang
 | Mitwirkende bei der Durchführung: | Kantone, Interkantonale Stipendienkonferenz (IKSK ), Staatssekretariat für Bildung, Forschung und Innovation (SBFI) |
 | Besondere Bestimmungen: | Die Kantone sorgen für die Durchführung der Erhebung in ihrem Gebiet. |
 
-## 76. Schweizerische Hochschulpersonaldatei
+## 76. Schweizerische Datenbank des Hochschulpersonals
 
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Hochschulpersonal (demografische Merkmale, Status, Ausbildung) und seine Leistungen (Lehre, Forschung usw.); AHV-Nummer |
-| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Hochschulen; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP) und Erhebungen im Bildungsbereich (Schulpersonal, Schweizerische Studierendendatei SHIS und Schweizerische Hochschulpersonaldatei) |
+| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Erhebung von Administrativdaten der Hochschulen; Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP) und Erhebungen im Bildungsbereich (Schulpersonal, Schweizerische Datenbank der Studierenden SHIS und Schweizerische Datenbank des Hochschulpersonals) |
 | Befragte: | Schweizerische Hochschulen |
 | Auskunftspflicht: | Obligatorisch |
 | Zeitpunkt der Durchführung: | – |
@@ -2485,7 +2485,7 @@ Anhang
 | Erhebungsorgan | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Zusammenführen der pseudonymisierten Personendaten im Bildungsbereich mit Personen- und Haushaltsdaten aus der registerbasierten Volkszählung sowie aus dem Sozialversicherungsregister, um die Verläufe innerhalb des Bildungssystems und zwischen Bildungssystem und Arbeitsmarkt zu messen |
-| Art der Erhebung und Erhebungsmethode: | Sekundärauswertung; Verknüpfung von Daten aus folgenden Quellen: Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Studierendendatei SHIS, Stipendien und Darlehen, Schulpersonal, Schweizerische Hochschulpersonaldatei, Statistik der Bevölkerung und der Haushalte (STATPOP), Statistik der natürlichen Bevölkerungsbewegung, Strukturerhebung, Register der Sozialversicherungen (Zentrale Ausgleichsstelle [ZAS] und Staatssekretariat für Wirtschaft [SECO]), Statistik der Unternehmensstruktur (STATENT) |
+| Art der Erhebung und Erhebungsmethode: | Sekundärauswertung; Verknüpfung von Daten aus folgenden Quellen: Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Datenbank der Studierenden SHIS, Stipendien und Darlehen, Schulpersonal, Schweizerische Datenbank des Hochschulpersonals, Statistik der Bevölkerung und der Haushalte (STATPOP), Statistik der natürlichen Bevölkerungsbewegung, Strukturerhebung, Register der Sozialversicherungen (Zentrale Ausgleichsstelle [ZAS] und Staatssekretariat für Wirtschaft [SECO]), Statistik der Unternehmensstruktur (STATENT) |
 | Befragte: | ZAS, SECO |
 | Auskunftspflicht: | – |
 | Zeitpunkt der Durchführung: | – |
@@ -2514,7 +2514,7 @@ Anhang
 |---|---|
 | Erhebungsgegenstand: | Daten zur Inzidenz und Prävalenz der Krebserkrankungen |
 | Art der Erhebung und Erhebungsmethode: | Vollerhebung der Krebserkrankungen durch die kantonalen Krebsregister und das Kinderkrebsregister |
-| Befragte: | Meldepflichtige Personen und Insti-tutionen nach Artikel 3 des Krebsre-gistrierungsgesetzes vom 18. März 2016[^39]. |
+| Befragte: | Meldepflichtige Personen und Insti-tutionen nach Artikel 3 des Krebsre-gistrierungsgesetzes vom 18. März 2016[^42]. |
 | Auskunftspflicht: | obligatorisch |
 | Zeitpunkt der Durchführung: | Ab 2020 |
 | Periodizität: | Laufend |
@@ -2684,7 +2684,7 @@ Anhang
 | Erhebungsorgan: | Bundesamt für Statistik |
 |---|---|
 | Erhebungsgegenstand: | Ausbildung, Ausbildungszufriedenheit, Finanzierung der Ausbildung, Erwerbssuche nach der Ausbildung, weiterer Erwerbsverlauf unter besonderer Berücksichtigung der Erwerbssituation ein Jahr und fünf Jahre nach Abschluss der Ausbildung / Prüfung, Weiterbildung und berufsbiografischer Werdegang, soziodemographische Angaben; AHV-Nummer |
-| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Panel, Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR), Erhebungen im Bildungsbereich (Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Studierendendatei SHIS, Stipendien und Darlehen), Register der Sozialversicherungen (Zentrale Ausgleichsstelle [ZAS]) |
+| Art der Erhebung und Erhebungsmethode: | Vollerhebung, Panel, Verknüpfung von Daten aus folgenden Quellen: Statistik der Bevölkerung und der Haushalte (STATPOP), Betriebs- und Unternehmensregister (BUR), Erhebungen im Bildungsbereich (Personen in Ausbildung, Bildungsabschlüsse, Schweizerische Datenbank der Studierenden SHIS, Stipendien und Darlehen), Register der Sozialversicherungen (Zentrale Ausgleichsstelle [ZAS]) |
 | Befragte: | Kandidaten/Kandidatinnen und Absolventen/Absolventinnen der eidgenössischen Prüfungen und der höheren Fachschulen |
 | Auskunftspflicht: | Freiwillig |
 | Zeitpunkt der Durchführung: | Erstbefragung: ein Jahr nach Ausbildungsabschluss Zweitbefragung: fünf Jahre nach Ausbildungsabschluss |
@@ -2983,11 +2983,11 @@ Inkrafttreten Art. 15
 - 69. Personen in Ausbildung
 - 70. Bildungsabschlüsse
 - 71. Schulpersonal
-- 72. Schweizerische Studierendendatei SHIS (Schweizerisches Hochschulinformationssystem)
+- 72. Schweizerische Datenbank der Studierenden SHIS (Schweizerisches Hochschulinformationssystem)
 - 73. Erhebung bei den Hochschulabsolventinnen und Hochschulabsolventen
 - 74. Soziale und wirtschaftliche Lage der Studierenden
 - 75. Stipendien und Darlehen
-- 76. Schweizerische Hochschulpersonaldatei
+- 76. Schweizerische Datenbank des Hochschulpersonals
 - 77. Statistik der Hochschulfinanzen
 - 78. Forschung und Entwicklung in der Bundesverwaltung
 - 79. Forschung und Entwicklung in den Privatunternehmen
@@ -3136,32 +3136,35 @@ Inkrafttreten Art. 15
 [^8]: Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
 [^9]: Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
 [^10]: SR 0.431.026.81
-[^11]: SR 235.11
-[^12]: SR 431.903
-[^13]: Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
-[^14]: SR 0.431.026.81
-[^15]: Verordnung (EG) Nr. 223/2009 des Europäischen Parlaments und des Rates vom 11. März 2009 über europäische Statistiken und zur Aufhebung der Verordnung (EG, Euratom) Nr. 1101/2008 des Europäischen Parlaments und des Rates über die Übermittlung von unter die Geheimhaltungspflicht fallenden Informationen an das Statistische Amt der Europäischen Gemeinschaften, der Verordnung (EG) Nr. 322/97 des Rates über die Gemeinschaftsstatistiken und des Beschlusses 89/382/EWG, Euratom des Rates zur Einsetzung eines Ausschusses für das Statistische Programm der Europäischen Gemeinschaften, Fassung gemäss ABl. L 87 vom 31.3.2009, S. 164.
-[^16]: Verordnung (EG) Nr. 831/2002 der Kommission vom 17. Mai 2002 zur Durchführung der Verordnung (EG) Nr. 322/97 des Rates über die Gemeinschaftsstatistiken – Regelung des Zugangs zu vertraulichen Daten für wissenschaftliche Zwecke, ABl. L 133 vom 18.5.2002, S. 7; geändert durch: – Verordnung (EG) Nr. 1104/2006, ABl. L 197 vom 19.7.2006, S. 3; – Verordnung (EG) Nr. 606/2008, ABl. L 166 vom 27.6.2008, S. 16.
-[^17]: Entscheidung 2004/452/EG der Kommission vom 29. April 2004 zur Aufstellung einer Liste von Einrichtungen, deren Mitarbeiter für wissenschaftliche Zwecke Zugang zu vertraulichen Daten erhalten können, ABl. L 156 vom 30.4.2004, S. 1; geändert durch Entscheidung 2008/876/EG der Kommission vom 6. Nov. 2008, ABl. L 310 vom 21.11.2008, S. 28.
-[^18]: Eingefügt durch Ziff. I der V vom 27. Juni 2007 (AS 2007 3371). Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
-[^19]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
-[^20]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
-[^21]: Fassung gemäss Ziff. I der V vom 14. Juni 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2067).
-[^22]: Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 10. Febr. 2008 (AS 2008 315).
-[^23]: Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3875).
-[^24]: Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3875).
+[^11]: Fassung gemäss Anhang 2 Ziff. II 52 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^12]: SR 235.11
+[^13]: Fassung gemäss Anhang 2 Ziff. II 52 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^14]: SR 431.903
+[^15]: Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
+[^16]: SR 0.431.026.81
+[^17]: Verordnung (EG) Nr. 223/2009 des Europäischen Parlaments und des Rates vom 11. März 2009 über europäische Statistiken und zur Aufhebung der Verordnung (EG, Euratom) Nr. 1101/2008 des Europäischen Parlaments und des Rates über die Übermittlung von unter die Geheimhaltungspflicht fallenden Informationen an das Statistische Amt der Europäischen Gemeinschaften, der Verordnung (EG) Nr. 322/97 des Rates über die Gemeinschaftsstatistiken und des Beschlusses 89/382/EWG, Euratom des Rates zur Einsetzung eines Ausschusses für das Statistische Programm der Europäischen Gemeinschaften, Fassung gemäss ABl. L 87 vom 31.3.2009, S. 164.
+[^18]: Verordnung (EG) Nr. 831/2002 der Kommission vom 17. Mai 2002 zur Durchführung der Verordnung (EG) Nr. 322/97 des Rates über die Gemeinschaftsstatistiken – Regelung des Zugangs zu vertraulichen Daten für wissenschaftliche Zwecke, ABl. L 133 vom 18.5.2002, S. 7; geändert durch: – Verordnung (EG) Nr. 1104/2006, ABl. L 197 vom 19.7.2006, S. 3; – Verordnung (EG) Nr. 606/2008, ABl. L 166 vom 27.6.2008, S. 16.
+[^19]: Entscheidung 2004/452/EG der Kommission vom 29. April 2004 zur Aufstellung einer Liste von Einrichtungen, deren Mitarbeiter für wissenschaftliche Zwecke Zugang zu vertraulichen Daten erhalten können, ABl. L 156 vom 30.4.2004, S. 1; geändert durch Entscheidung 2008/876/EG der Kommission vom 6. Nov. 2008, ABl. L 310 vom 21.11.2008, S. 28.
+[^20]: Eingefügt durch Ziff. I der V vom 27. Juni 2007 (AS 2007 3371). Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
+[^21]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
+[^22]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
+[^23]: Fassung gemäss Ziff. I der V vom 14. Juni 2002, in Kraft seit 1. Aug. 2002 (AS 2002 2067).
+[^24]: Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 10. Febr. 2008 (AS 2008 315).
 [^25]: Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3875).
-[^26]: SR 172.010.1
+[^26]: Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3875).
 [^27]: Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3875).
-[^28]: Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3875).
+[^28]: SR 172.010.1
 [^29]: Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3875).
-[^30]: Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3875).
-[^31]: Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
-[^32]: SR 431.09
-[^33]: Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 10. Febr. 2008 (AS 2008 315).
-[^34]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
-[^35]: SR 818.33
-[^36]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^37]: SR 431.841
-[^38]: SR 431.841
-[^39]: SR 818.33
+[^30]: Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3875).
+[^31]: Fassung gemäss Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3875).
+[^32]: Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 1. Okt. 2010 (AS 2010 3875).
+[^33]: Eingefügt durch Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
+[^34]: SR 431.09
+[^35]: Fassung gemäss Anhang 2 Ziff. II 52 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^36]: Eingefügt durch Ziff. I der V vom 16. Jan. 2008, in Kraft seit 10. Febr. 2008 (AS 2008 315).
+[^37]: Fassung gemäss Ziff. I der V vom 18. Dez. 2013, in Kraft seit 15. Jan. 2014 (AS 2013 5399).
+[^38]: SR 818.33
+[^39]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^40]: SR 431.841
+[^41]: SR 431.841
+[^42]: SR 818.33
