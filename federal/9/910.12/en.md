@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordinance of 28 May 1997 on the Protection of Designations of Origin and Geographical Indications for Agricultural Products and Processed Agricultural Products (PDO/PGI Ordinance)"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20220101-en-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20230901-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-Ordinance<br>on the Protection of Designations of Origin and Geographical Indications for Agricultural Products, Processed Agricultural Products, Forestry Products and Processed Forestry Products**[^1]**
+Ordinance<br>on the Protection of Designations of Origin and Geographical Indications for Agricultural Products, Processed Agricultural Products, Forestry Products and Processed Forestry Products[^1]
 
 (PDO/PGI Ordinance)
 
-of 28 May 1997 (Status as of 1 January 2022)
+of 28 May 1997 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -362,15 +362,15 @@ FOAG shall grant authorisation in response to a request, provided the certificat
   - 1. establishing a risk-based strategy for controlling the company,
   - 2. exchanging information with other certification bodies or third parties acting on their behalf and with the enforcement authorities,
   - 3. complying with the directives issued by FOAG on the basis of Article 21*a* paragraph 5 in the event of irregularities,
-  - 4. complying with the provisions of the Federal Act of 19 June 1992[^60] on Data Protection.
+  - 4.[^60] complying with the provisions of the Data Protection Act of 25 September 2020[^61].
 
 <sup>3</sup> The certification bodies must also meet the requirements stipulated by the Federal Department of Economic Affairs, Education and Research on the basis of Article 18 paragraph 2.
 
 - [tab] <sup>4</sup> FOAG may suspend or withdraw authorisation if the certification body fails to meet the requirements and conditions. It shall inform the Swiss Accreditation Service about the decision without delay.
 
-###### Art. 19a[^61] Foreign certification bodies
+###### Art. 19a[^62] Foreign certification bodies
 
-<sup>1</sup> Following consultation with the Swiss Accreditation Service, FOAG shall recognise foreign certification bodies as practising in Switzerland if the latter are able to show that they hold qualifications equivalent to those required in Switzerland.[^62]
+<sup>1</sup> Following consultation with the Swiss Accreditation Service, FOAG shall recognise foreign certification bodies as practising in Switzerland if the latter are able to show that they hold qualifications equivalent to those required in Switzerland.[^63]
 
 <sup>2</sup>
 
@@ -382,7 +382,7 @@ The foreign certification bodies must in particular:
 
 <sup>3</sup> The request for recognition must demonstrate that the requirements set out in paragraphs 1 and 2 are met.
 
-<sup>4</sup> Article 18 (3) of the Federal Act of 6 October 1995[^63] on Technical Barriers to Trade is reserved.
+<sup>4</sup> Article 18 (3) of the Federal Act of 6 October 1995[^64] on Technical Barriers to Trade is reserved.
 
 <sup>5</sup>
 
@@ -396,11 +396,11 @@ FOAG may make recognition subject to a time limit and conditions. In particular,
 
 <sup>6</sup> It may revoke recognition if the requirements, obligations and conditions are not met.
 
-###### Art. 20[^64] Notification of irregularities
+###### Art. 20[^65] Notification of irregularities
 
 The certification bodies shall notify FOAG, the cantonal chemist and the groups of any irregularities they find when carrying out control procedures.
 
-###### Art. 21[^65] Implementation by FOAG
+###### Art. 21[^66] Implementation by FOAG
 
 <sup>1</sup> FOAG shall implement this Ordinance in accordance with the legislation on agriculture, unless foodstuffs are concerned.
 
@@ -414,7 +414,7 @@ It is further required:
 
 <sup>3</sup> It may consult specialists.
 
-###### Art. 21a[^66] Monitoring the certification bodies
+###### Art. 21a[^67] Monitoring the certification bodies
 
 <sup>1</sup>
 
@@ -427,11 +427,11 @@ FOAG’s monitoring activities include in particular:
 
 <sup>3</sup> FOAG shall ensure as part of its monitoring activities that the requirements of Articles 19 and 19*a* paragraph 2 are met.
 
-<sup>4</sup> ...[^67]
+<sup>4</sup> ...[^68]
 
 <sup>5</sup> It may issue directives to the certification bodies. The directives shall also include a catalogue on the harmonisation of procedures of certification bodies in the event of irregularities.
 
-###### Art. 21b[^68] Annual inspection of the certification bodies
+###### Art. 21b[^69] Annual inspection of the certification bodies
 
 <sup>1</sup> FOAG shall conduct an annual inspection of certification bodies accredited in Switzerland under Articles 19 and 19*a* unless this is guaranteed as part of accreditation.
 
@@ -442,9 +442,9 @@ In doing so, FOAG shall verify in particular whether the certification body has 
 - a. devising a risk-based strategy for the control of businesses;
 - b. exchanging information with other certification bodies or their third party agents and with the authorities entrusted with enforcement;
 - c. applying and following up the measures taken under Article 21*a* paragraph 5 in the event of irregularities or infringements;
-- d. complying with the provisions of the Federal Act of 19 June 1992[^69] on Data Protection.
+- d.[^70] complying with the provisions of the Data Protection Act of 25 September 2020[^71].
 
-###### Art. 21c[^70] Enforcement by the cantons
+###### Art. 21c[^72] Enforcement by the cantons
 
 <sup>1</sup> The cantonal food inspection agencies shall enforce Section 3 in accordance with the legislation on foodstuffs, subject to Article 21.
 
@@ -452,9 +452,9 @@ In doing so, FOAG shall verify in particular whether the certification body has 
 
 # Section 5 Final Provisions
 
-###### Art. 22[^71]
+###### Art. 22[^73]
 
-###### Art. 23[^72] Transitional provisions relating to the amendment of 14 November 2007
+###### Art. 23[^74] Transitional provisions relating to the amendment of 14 November 2007
 
 <sup>1</sup> Applications for registration which were pending when the amendment of 14 November 2007 comes into force shall be processed in accordance with the new legislation.
 
@@ -462,7 +462,7 @@ In doing so, FOAG shall verify in particular whether the certification body has 
 
 <sup>3</sup> The previous Article 17*a* applies to all registered names for which the transitional period has not yet expired.
 
-###### Art. 23a[^73] Transitional provisions to the Amendment of 11 November 2020
+###### Art. 23a[^75] Transitional provisions to the Amendment of 11 November 2020
 
 <sup>1</sup> Article 5 paragraph 3 does not apply to names registered before the Amendment of 11 November 2020 comes into force.
 
@@ -470,17 +470,17 @@ In doing so, FOAG shall verify in particular whether the certification body has 
 
 <sup>3</sup> Swiss certification bodies that are accredited under Article 19 paragraph 2 letter a and were already carrying out activities pursuant to this Ordinance before the Amendment of 11 November 2020 came into force are deemed to be authorised certification bodies under Article 19 paragraph 1.
 
-###### Art. 23b[^74] Transitional provision to the Amendment of 3 November 2021
+###### Art. 23b[^76] Transitional provision to the Amendment of 3 November 2021
 
 Products with a registered name may be labelled according to the previous law (Art. 18 para. 1<sup>bis</sup>) until the stocks of labels or packaging are used up.
 
 ###### Art. 24 Amendment of current legislation
 
-...[^75]
+...[^77]
 
-###### Art. 25[^76]
+###### Art. 25[^78]
 
-###### Art. 26[^77] Commencement
+###### Art. 26[^79] Commencement
 
 This Ordinance comes into force on 1 July 1997.
 
@@ -545,21 +545,23 @@ Annex
 [^57]: Inserted by No I 10 of the O of 7 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 303).
 [^58]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
 [^59]: SR 946.512
-[^60]: SR 235.1
-[^61]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^62]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
-[^63]: SR 946.51
-[^64]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
-[^65]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^66]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^67]: Repealed by No I of the O of 11 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 5445).
-[^68]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^69]: SR 235.1
-[^70]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
-[^71]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
-[^72]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
-[^73]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
-[^74]: Inserted by No I of the O of 3 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 681).
-[^75]: The amendment may be consulted under AS 1997 1198.
-[^76]: Repealed by No I of the O of 12 Jan. 2000, with effect from 1 Jan. 2000 (AS 2000 379).
-[^77]: Amended by No III para. 2 No 2 of the O of 27 March 2002, in force since 1 May 2002 (AS 2002 573).
+[^60]: Amended by Annex 2 No II 125 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^61]: SR 235.1
+[^62]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^63]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^64]: SR 946.51
+[^65]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3903).
+[^66]: Amended by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^67]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^68]: Repealed by No I of the O of 11 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 5445).
+[^69]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^70]: Amended by Annex 2 No II 125 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^71]: SR 235.1
+[^72]: Inserted by No I of the O of 16 Sept. 2016, in force since 1 Jan. 2017 (AS 2016 3281).
+[^73]: Repealed by Annex No 1 of the O of 14 Dec. 2018, with effect from 1 Feb. 2019 (AS 2019 155).
+[^74]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6109).
+[^75]: Inserted by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5445).
+[^76]: Inserted by No I of the O of 3 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 681).
+[^77]: The amendment may be consulted under AS 1997 1198.
+[^78]: Repealed by No I of the O of 12 Jan. 2000, with effect from 1 Jan. 2000 (AS 2000 379).
+[^79]: Amended by No III para. 2 No 2 of the O of 27 March 2002, in force since 1 May 2002 (AS 2002 573).

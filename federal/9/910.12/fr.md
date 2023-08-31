@@ -4,18 +4,18 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordonnance du 28 mai 1997 concernant la protection des appellations d'origine et des indications géographiques des produits agricoles, des produits agricoles transformés, des produits sylvicoles et des produits sylvicoles transformés (Ordonnance sur les AOP et les IGP)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20220101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20230901-fr-xml-5.xml"
 format: "akn"
 ---
 
 910.12
 
-Ordonnance<br>concernant la protection des appellations d’origine et des indications géographiques des produits agricoles, des produits agricoles transformés, des produits sylvicoles et des produits sylvicoles transformés**[^1]**
+Ordonnance<br>concernant la protection des appellations d’origine et des indications géographiques des produits agricoles, des produits agricoles transformés, des produits sylvicoles et des produits sylvicoles transformés[^1]
 
 (Ordonnance sur les AOP et les IGP)
 
-du 28 mai 1997 (Etat le 1<sup>er</sup> janvier 2022)
+du 28 mai 1997 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -39,7 +39,7 @@ arrête:
 
 On entend par:
 
-- a. *produit**s sylvicoles*: le bois rond;
+- a. *produits sylvicoles*: le bois rond;
 - b. *produits sylvicoles transformés*: les produits bruts ou rabotés issus du sciage.
 
 ###### Art. 2[^11] Appellation d’origine
@@ -357,15 +357,15 @@ L’OFAG octroie l’autorisation sur demande, si les organismes de certificatio
   - 1. mise sur pied d’une stratégie fondée sur l’évaluation des risques pour le contrôle des entreprises,
   - 2. échange d’informations avec d’autres organismes de certification ou des tiers mandatés par ces derniers et avec les autorités d’exécution,
   - 3. observation des directives édictées par l’OFAG en vertu de l’art. 21*a*, al. 5, en cas d’irrégularités,
-  - 4. respect des dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^58].
+  - 4.[^58] respect des dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^59].
 
 <sup>3</sup> Les organismes de certification doivent en outre satisfaire aux exigences fixées par le Département fédéral de l’économie, de la formation et de la recherche en vertu de l’art. 18, al. 2.
 
 <sup>4</sup> L’OFAG peut suspendre ou retirer l’autorisation d’un organisme de certification si celui-ci ne satisfait pas aux exigences et charges. Il informe immédiatement le Service d’accréditation Suisse de sa décision.
 
-###### Art. 19a[^59] Organismes de certification étrangers
+###### Art. 19a[^60] Organismes de certification étrangers
 
-<sup>1</sup> Après avoir consulté le Service d’accréditation Suisse, l’OFAG reconnaît les organismes de certification étrangers qui veulent exercer des activités sur le territoire suisse, si ces organismes prouvent qu’ils ont une qualification équivalente à celle exigée en Suisse.[^60]
+<sup>1</sup> Après avoir consulté le Service d’accréditation Suisse, l’OFAG reconnaît les organismes de certification étrangers qui veulent exercer des activités sur le territoire suisse, si ces organismes prouvent qu’ils ont une qualification équivalente à celle exigée en Suisse.[^61]
 
 <sup>2</sup>
 
@@ -377,7 +377,7 @@ Les organismes de certification étrangers doivent notamment:
 
 <sup>3</sup> Lors du dépôt d’une demande de reconnaissance, ils doivent attester que les exigences des al. 1 et 2 sont remplies.
 
-<sup>4</sup> L’art. 18, al. 3, de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^61] est réservé.
+<sup>4</sup> L’art. 18, al. 3, de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^62] est réservé.
 
 <sup>5</sup>
 
@@ -391,11 +391,11 @@ L’OFAG peut accorder la reconnaissance pour une durée limitée et la subordon
 
 <sup>6</sup> Il peut annuler la reconnaissance si les exigences, les obligations et les charges ne sont pas remplies.
 
-###### Art. 20[^62] Dénonciation des irrégularités
+###### Art. 20[^63] Dénonciation des irrégularités
 
 Les organismes de certification signalent à l’OFAG, aux chimistes cantonaux compétents et aux groupements les irrégularités constatées lors des contrôles.
 
-###### Art. 21[^63] Exécution par l’OFAG
+###### Art. 21[^64] Exécution par l’OFAG
 
 <sup>1</sup> L’OFAG exécute la présente ordonnance conformément à la législation sur l’agriculture lorsqu’il ne s’agit pas de denrées alimentaires.
 
@@ -409,7 +409,7 @@ Il est en outre chargé:
 
 <sup>3</sup> Il peut faire appel à des experts.
 
-###### Art. 21a[^64] Surveillance des organismes de certification
+###### Art. 21a[^65] Surveillance des organismes de certification
 
 <sup>1</sup>
 
@@ -422,11 +422,11 @@ L’activité de surveillance de l’OFAG comprend notamment:
 
 <sup>3</sup> Dans le cadre de son activité de surveillance, il veille à ce que les exigences des art. 19 et 19*a*, al. 2, soient respectées.
 
-<sup>4</sup> ...[^65]
+<sup>4</sup> ...[^66]
 
 <sup>5</sup> Il peut édicter des instructions à l’intention des organismes de certification. Les instructions comprennent également un catalogue destiné à l’harmonisation des procédures des organismes de certification en cas d’irrégularités.
 
-###### Art. 21b[^66] Inspection annuelle des organismes de certification
+###### Art. 21b[^67] Inspection annuelle des organismes de certification
 
 <sup>1</sup> L’OFAG procède à une inspection annuelle auprès des organismes de certification autorisés en Suisse conformément aux art. 19 et 19*a*, dans la mesure où cela n’est pas garanti dans le cadre de l’accréditation.
 
@@ -437,9 +437,9 @@ L’activité de surveillance de l’OFAG comprend notamment:
 - a. mise sur pied d’une stratégie basée sur les risques pour le contrôle des entreprises;
 - b. échange d’informations avec d’autres organismes de certification ou des tiers mandatés par ces derniers et avec les autorités chargées des tâches d’exécution;
 - c. application et suivi des mesures prises en vertu de l’art. 21*a*, al. 5, dans le cas d’irrégularités ou d’infractions;
-- d. respect des dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^67].
+- d.[^68] respect des dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^69].
 
-###### Art. 21c[^68] Exécution par les cantons
+###### Art. 21c[^70] Exécution par les cantons
 
 <sup>1</sup> Les organes cantonaux de contrôle des denrées alimentaires exécutent la section 3 conformément à la législation sur les denrées alimentaires, sous réserve de l’art. 21.
 
@@ -447,9 +447,9 @@ L’activité de surveillance de l’OFAG comprend notamment:
 
 # Section 5 Dispositions finales
 
-###### Art. 22[^69]
+###### Art. 22[^71]
 
-###### Art. 23[^70] Dispositions transitoires de la modification du 14 novembre 2007
+###### Art. 23[^72] Dispositions transitoires de la modification du 14 novembre 2007
 
 <sup>1</sup> Les demandes d’enregistrement pendantes au moment de l’entrée en vigueur de la modification du 14 novembre 2007 sont examinées selon le nouveau droit.
 
@@ -457,7 +457,7 @@ L’activité de surveillance de l’OFAG comprend notamment:
 
 <sup>3</sup> L’ancien art. 17*a* est applicable à toutes les dénominations enregistrées, pour lesquelles le délai transitoire n’est pas échu.
 
-###### Art. 23a[^71] Dispositions transitoires relatives à la modification du 11 novembre 2020
+###### Art. 23a[^73] Dispositions transitoires relatives à la modification du 11 novembre 2020
 
 <sup>1</sup> L’art. 5, al. 3, n’est pas applicable aux dénominations déjà enregistrées, avant l’entrée en vigueur de la modification du 11 novembre 2020.
 
@@ -465,19 +465,19 @@ L’activité de surveillance de l’OFAG comprend notamment:
 
 <sup>3</sup> Les organismes suisses de certification qui sont accrédités conformément à l’art. 19, al. 2, let. a, et qui exerçaient déjà, avant l’entrée en vigueur de la modification du 11 novembre 2020, des activités dans le cadre de la présente ordonnance sont considérés comme des organismes de certification autorisés conformément à l’art. 19, al. 1.
 
-###### Art. 23b[^72] Disposition transitoire relative à la modification du 3 novembre 2021
+###### Art. 23b[^74] Disposition transitoire relative à la modification du 3 novembre 2021
 
 Les produits des dénominations enregistrées peuvent être étiquetés selon l’ancien droit (art. 18, al. 1<sup>bis</sup>) jusqu’à épuisement des stocks d’étiquettes ou d’emballages.
 
 ###### Art. 24 Modification du droit en vigueur
 
-…[^73]
+…[^75]
 
-###### Art. 25[^74]
+###### Art. 25[^76]
 
-###### Art. 26[^75] Entrée en vigueur
+###### Art. 26[^77] Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1997
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1997.
 
 Annexe
 
@@ -538,21 +538,23 @@ Annexe
 [^55]: Introduit par le ch. I 10 de l’O du 10 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 303).
 [^56]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
 [^57]: RS 946.512
-[^58]: RS 235.1
-[^59]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
-[^61]: RS 946.51
-[^62]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^64]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^65]: Abrogé par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5445).
-[^66]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^67]: RS 235.1
-[^68]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
-[^69]: Abrogé par l’annexe ch. 5 de l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
-[^70]: Abrogé par le ch. III al. 2 ch. 2 de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
-[^71]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
-[^72]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 681).
-[^73]: La mod. peut être consultée au RO 1997 1198.
-[^74]: Abrogé par le ch. I de l’O du 12 janv. 2000, avec effet au 1er janv. 2000 (RO 2000 379).
-[^75]: Nouvelle teneur selon le ch. III al. 2 ch. 2 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002 (RO 2002 573).
+[^58]: Nouvelle teneur selon l’annexe 2 ch. II 125 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^59]: RS 235.1
+[^60]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
+[^62]: RS 946.51
+[^63]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
+[^65]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
+[^66]: Abrogé par le ch. I de l’O du 11 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5445).
+[^67]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
+[^68]: Nouvelle teneur selon l’annexe 2 ch. II 125 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^69]: RS 235.1
+[^70]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 3281).
+[^71]: Abrogé par l’annexe ch. 5 de l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
+[^72]: Abrogé par le ch. III al. 2 ch. 2 de l’O du 27 mars 2002 (RO 2002 573). Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6109).
+[^73]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5445).
+[^74]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 681).
+[^75]: La mod. peut être consultée au RO 1997 1198.
+[^76]: Abrogé par le ch. I de l’O du 12 janv. 2000, avec effet au 1er janv. 2000 (RO 2000 379).
+[^77]: Nouvelle teneur selon le ch. III al. 2 ch. 2 de l’O du 27 mars 2002, en vigueur depuis le 1er mai 2002 (RO 2002 573).
