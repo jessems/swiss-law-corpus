@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/734"
 title: "Verordnung vom 10. November 2021 über das Einreise- und Ausreisesystem (EESV)"
 short: "EESV"
 lang: "de"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20220501/de/xml/fedlex-data-admin-ch-eli-cc-2021-734-20220501-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2021-734-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Einreise- und Ausreisesystem
 
 (EESV)
 
-vom 10. November 2021 (Stand am 1. Mai 2022)
+vom 10. November 2021 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -207,26 +207,26 @@ Das SEM berichtigt, ergänzt oder löscht auf Gesuch hin Daten von Drittstaatsan
 
 ###### Art. 18 Recht der betroffenen Personen auf Auskunft über die Daten
 
-<sup>1</sup> Das Auskunftsrecht richtet sich nach dem Bundesgesetz vom 19. Juni 1992[^9] über den Datenschutz.
+<sup>1</sup> Das Auskunftsrecht richtet sich nach dem Datenschutzgesetz vom 25. September 2020[^9].[^10]
 
 <sup>2</sup> Das SEM bearbeitet die Auskunftsgesuche.
 
 ###### Art. 19 Recht der betroffenen Personen auf Berichtigung, Ergänzung oder Löschung der Daten (Art. 103f Bst. d AIG)
 
-<sup>1</sup> Das Verfahren zur Ausübung des Rechts auf Berichtigung, Ergänzung oder Löschung der Daten im EES richtet sich nach Artikel 52 der Verordnung (EU) 2017/2226[^10].
+<sup>1</sup> Das Verfahren zur Ausübung des Rechts auf Berichtigung, Ergänzung oder Löschung der Daten im EES richtet sich nach Artikel 52 der Verordnung (EU) 2017/2226[^11].
 
 <sup>2</sup> Das SEM bearbeitet die Gesuche zur Berichtigung, Ergänzung oder Löschung der Daten.
 
 ###### Art. 20 Datensicherheit (Art. 103f Bst. e AIG)
 
-<sup>1</sup> Für die zugangsberechtigten Stellen richtet sich die Datensicherheit nach Artikel 43 der Verordnung (EU) 2017/2226[^11]. Sie treffen die erforderlichen Massnahmen zur Gewährleistung der Datensicherheit.
+<sup>1</sup> Für die zugangsberechtigten Stellen richtet sich die Datensicherheit nach Artikel 43 der Verordnung (EU) 2017/2226[^12]. Sie treffen die erforderlichen Massnahmen zur Gewährleistung der Datensicherheit.
 
 <sup>2</sup>
 
 Die Datensicherheit für die Bundesbehörden richtet sich zudem nach:
 
-- a. der Verordnung vom 14. Juni 1993[^12] zum Bundesgesetz über den Datenschutz;
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^13].
+- a.[^13] der Datenschutzverordnung vom 31. August 2022[^14];
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^15].
 
 ###### Art. 21 Statistiken
 
@@ -238,7 +238,7 @@ Die Datensicherheit für die Bundesbehörden richtet sich zudem nach:
 
 ###### Art. 22 Verantwortung für die Datenbearbeitung (Art. 103f Bst. g AIG)
 
-Das SEM ist die nationale Behörde nach Artikel 39 Absatz 1 der Verordnung (EU) 2017/2226[^14]. Es ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
+Das SEM ist die nationale Behörde nach Artikel 39 Absatz 1 der Verordnung (EU) 2017/2226[^16]. Es ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
 
 ###### Art. 23 Aufsicht über die Datenbearbeitung (Art. 103f Bst. f AIG)
 
@@ -246,7 +246,7 @@ Das SEM ist die nationale Behörde nach Artikel 39 Absatz 1 der Verordnung (EU) 
 
 <sup>2</sup> Der EDÖB arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen Datenschutzbeauftragten zusammen; für diesen ist er die nationale Ansprechstelle.
 
-<sup>3</sup> Er ist die nationale Aufsichtsbehörde nach Artikel 55 Absatz 2 der Verordnung (EU) 2017/2226[^15]. Er ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
+<sup>3</sup> Er ist die nationale Aufsichtsbehörde nach Artikel 55 Absatz 2 der Verordnung (EU) 2017/2226[^17]. Er ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
 
 # 7. Abschnitt: Inkrafttreten
 
@@ -262,12 +262,12 @@ Anhang 1
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^16] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. Abkommen vom 26. Oktober 2004[^17] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011[^18] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004[^19] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005[^20] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008[^21] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004[^18] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004[^19] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011[^20] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004[^21] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005[^22] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008[^23] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 Anhang 2
 
@@ -325,7 +325,7 @@ Zugangsberechtigte Stellen:
 | Datum und Uhrzeit der Einreise | A | B | A | A | B | B | B | B | B | B |
 | Grenzübergangsstelle der Einreise | A | B | A | A | B | B | B | B | B | B |
 | Zuständige Behörde | A | B | A | A | B | B | B | B | B | B |
-| Familienangehörige oder Familienangehöriger einer Drittstaatsangehörigen oder eines Drittstaatsangehörigen nach Art. 2 Abs. 3 Bst. b der Verordnung (EU) 2017/2226[^22] (ja/nein) | A | A | A | A | A | A | A | A | A | A |
+| Familienangehörige oder Familienangehöriger einer Drittstaatsangehörigen oder eines Drittstaatsangehörigen nach Art. 2 Abs. 3 Bst. b der Verordnung (EU) 2017/2226[^24] (ja/nein) | A | A | A | A | A | A | A | A | A | A |
 | Nummer der Visumvignette | A | A | A | A | A | A | A | A | A | A |
 | Code des ausstellenden Staates der Visumvignette | A | A | A | A | A | A | A | A | A | A |
 | Gültigkeitsdauer des Visums: Datum des Gültigkeitsbeginns und Ablaufdatum | A | A | A | A | A | A | A | A | A | A |
@@ -374,16 +374,18 @@ Zugangsberechtigte Stellen:
 [^7]: SR 312.0
 [^8]: SR 361.3
 [^9]: SR 235.1
-[^10]: Siehe Fussnote zu Art. 1 Bst. a.
+[^10]: Fassung gemäss Anhang 2 Ziff. II 5 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^11]: Siehe Fussnote zu Art. 1 Bst. a.
-[^12]: SR 235.11
-[^13]: SR 120.73
-[^14]: Siehe Fussnote zu Art. 1 Bst. a.
-[^15]: Siehe Fussnote zu Art. 1 Bst. a.
-[^16]: SR 0.362.31
-[^17]: SR 0.362.1
-[^18]: SR 0.362.11
-[^19]: SR 0.362.32
-[^20]: SR 0.362.33
-[^21]: SR 0.362.311
-[^22]: Siehe Fussnote zu Art. 1 Bst. a.
+[^12]: Siehe Fussnote zu Art. 1 Bst. a.
+[^13]: Fassung gemäss Anhang 2 Ziff. II 5 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^14]: SR 235.11
+[^15]: SR 120.73
+[^16]: Siehe Fussnote zu Art. 1 Bst. a.
+[^17]: Siehe Fussnote zu Art. 1 Bst. a.
+[^18]: SR 0.362.31
+[^19]: SR 0.362.1
+[^20]: SR 0.362.11
+[^21]: SR 0.362.32
+[^22]: SR 0.362.33
+[^23]: SR 0.362.311
+[^24]: Siehe Fussnote zu Art. 1 Bst. a.
