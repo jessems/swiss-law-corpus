@@ -4,16 +4,16 @@ sr: "172.213.80"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/73"
 title: "Ordonnance du 25 novembre 1998 concernant l'Etat-major Prise d'otage et chantage"
 lang: "fr"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/73/19990101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-73-19990101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/73/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1999-73-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
 172.213.80
 
-Ordonnance<br>concernant l’Etat-major «Prise d’otage et chantage»
+Ordonnance<br>concernant l’État-major «Prise d’otage et chantage»
 
-du 25 novembre 1998 (Etat le 9 février 1999)
+du 25 novembre 1998 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -25,16 +25,16 @@ arrête:
 
 ###### Art. 1 Objet
 
-La présente ordonnance règle les tâches, les compétences, l’organisation et l’engagement de l’Etat-major «Prise d’otage et chantage» (EMPOC).
+La présente ordonnance règle les tâches, les compétences, l’organisation et l’engagement de l’État-major «Prise d’otage et chantage» (EMPOC).
 
 ###### Art. 2 Engagement
 
-<sup>1</sup> L’EMPOC est mis en oeuvre pour gérer une situation de crise, caractérisée par des menées de chantage,
+<sup>1</sup> L’EMPOC est mis en œuvre pour gérer une situation de crise, caractérisée par des menées de chantage,
 
 - a. qui est générée notamment par la commission ou la préparation d’infractions ressortissant à la juridiction fédérale, et
-- b. qui place les autorités de la Confédération ou d’un Etat étranger dans une situation les obligeant à agir.
+- b. qui place les autorités de la Confédération ou d’un État étranger dans une situation les obligeant à agir.
 
-<sup>2</sup> Il peut également être mis en oeuvre, après entente avec le canton concerné, lorsque d’autres infractions lèsent des intérêts prépondérants de la Confédération.
+<sup>2</sup> Il peut également être mis en œuvre, après entente avec le canton concerné, lorsque d’autres infractions lèsent des intérêts prépondérants de la Confédération.
 
 ###### Art. 3 Collaboration
 
@@ -58,7 +58,7 @@ La présente ordonnance règle les tâches, les compétences, l’organisation e
 
 <sup>3</sup>
 
-Une fois mis en oeuvre, l’EMPOC est notamment chargé:
+Une fois mis en œuvre, l’EMPOC est notamment chargé:
 
 - a. de prendre les mesures d’urgence qui s’imposent;
 - b. d’assurer la liaison avec les états-majors de la Confédération, des cantons et de l’étranger;
@@ -124,7 +124,7 @@ L’unité permanente est opérationnelle en tout temps. Centrale de l’EMPOC, 
 
 <sup>3</sup> L’unité permanente assume l’ensemble des tâches de l’EMPOC, énumérées à l’art. 5, al. 1 et 3, jusqu’à la convocation de l’état-major d’engagement.
 
-###### Art. 10 Etat-major d’engagement
+###### Art. 10 État-major d’engagement
 
 <sup>1</sup> Une fois convoquée, l’état-major d’engagement reprend aussi rapidement que possible l’ensemble des tâches attribuées à l’EMPOC en vertu de l’art. 5, al. 1 et 3.
 
@@ -142,7 +142,7 @@ Sont représentés dans l’état-major d’engagement les organes ci-dessous:
 
 ###### Art. 11 Moyens
 
-<sup>1</sup> L’EMPOC dispose de locaux et d’équipements particuliers lorsqu’il est mis en oeuvre.
+<sup>1</sup> L’EMPOC dispose de locaux et d’équipements particuliers lorsqu’il est mis en œuvre.
 
 <sup>2</sup> Le DFJP est responsable de l’entretien de ces locaux et équipements et veille à obtenir les autres moyens nécessaires à l’accomplissement des tâches de l’EMPOC auprès des organes compétents de la Confédération et des cantons ou auprès de tiers.
 
@@ -158,11 +158,11 @@ Sont représentés dans l’état-major d’engagement les organes ci-dessous:
 
 Tous les services des organisations d’alarme de la Confédération et des cantons sont tenus de signaler immédiatement à l’unité permanente les événements susceptibles de conduire à l’engagement de l’EMPOC.
 
-###### Art. 14 Fichier
+###### Art. 14 Banque de données[^5]
 
-<sup>1</sup> Les nom, prénom, adresse, numéro de téléphone, profession, connaissances spécifiques et fonction au sein de l’état-major des membres de l’EMPOC et des tierces personnes susceptibles d’êtres mobilisées sont rassemblées dans un fichier. Ces données servent à effectuer les prises de contact nécessaires en vue d’un engagement de l’EMPOC et à procéder au versement des indemnités.
+<sup>1</sup> Les nom, prénom, adresse, numéro de téléphone, profession, connaissances spécifiques et fonction au sein de l’état-major des membres de l’EMPOC et des tierces personnes susceptibles d’être mobilisées sont rassemblées dans une banque de données. Ces données servent à effectuer les prises de contact nécessaires en vue d’un engagement de l’EMPOC et à procéder au versement des indemnités.[^6]
 
-<sup>2</sup> Le DFJP a qualité de maître du fichier et, à ce titre, en est responsable. Seuls des membres du DFJP ou de l’EMPOC sont habilités à en traiter les données
+<sup>2</sup> Le DFJP est responsable de la banque de données.[^7] Seuls des membres du DFJP ou de l’EMPOC sont habilités à en traiter les données
 
 <sup>3</sup> Les données peuvent être communiquées aux états-majors de la Confédération et des cantons dans la mesure où elles sont nécessaires au règlement de la crise.
 
@@ -172,7 +172,7 @@ Tous les services des organisations d’alarme de la Confédération et des cant
 
 L’EMPOC est responsable de la formation de ses membres.
 
-###### Art. 16 Etat d’alerte
+###### Art. 16 État d’alerte
 
 L’EMPOC assure un dispositif permanent de mise en alerte de ses membres.
 
@@ -192,3 +192,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1999.
 [^2]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^3]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^4]: RS 120
+[^5]: Nouvelle teneur selon l’annexe 2 ch. II 24 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 24 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^7]: Nouvelle teneur selon l’annexe 2 ch. II 24 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
