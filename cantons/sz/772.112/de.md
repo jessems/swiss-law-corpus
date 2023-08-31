@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "772.112"
 title: "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/85134/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/245254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17264"
 format: "pdf-layout"
 ---
@@ -107,9 +107,13 @@ Der Fang von Fischnährtieren erfordert eine Bewilligung der kantonalen Behörde
 
 <sup>4</sup> Köderfische dürfen nur tagsüber für den Eigengebrauch gefangen werden. Der Handel mit Köderfischen ist verboten.
 
-###### § 13 Hilfsgeräte
+###### § 13[^3] Hilfsgeräte
 
 Als Hilfsgerät zur Anlandung von gehakten oder im Netz verfangener Fische darf nur der Feumer (Unterfangnetz) verwendet werden.
+
+<sup>2</sup> Das Mitführen oder Verwenden von Echolotgebern mit Live-Sonar-Technologie, die geeignet sind, Bewegungen der Fische in Echtzeit darzustellen, ist verboten.
+
+<sup>3</sup> Die kantonalen Fischereifachstellen können Ausnahmen vom Mitführ- und/oder Verwendungsverbot, insbesondere für wissenschaftliche Untersuchungen, zulassen.
 
 ### b) Fanggeräte und Fangmethoden
 
@@ -119,7 +123,7 @@ Als Hilfsgerät zur Anlandung von gehakten oder im Netz verfangener Fische darf 
 
 <sup>2</sup> Erlaubt ist nur eine Angelrute mit einem einfachen Angelhaken ohne Widerhaken mit natürlichem Köder. Köderfische dürfen nicht verwendet werden.
 
-###### § 15[^3] Fanggeräte
+###### § 15[^4] Fanggeräte
 
 <sup>1</sup> Für die Sportfischerei sind ausschliesslich die nachstehend erwähnten Fanggeräte und Fangmethoden erlaubt:
 
@@ -130,7 +134,7 @@ Als Hilfsgerät zur Anlandung von gehakten oder im Netz verfangener Fische darf 
 
 <sup>2</sup> Bei der Schleppfischerei ist das Boot mit einem weissen Ball zu kennzeichnen.
 
-<sup>3</sup> Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen und Angler, welche über einen Sachkundenachweis nach § 2 dieser Ausführungsbestimmungen verfügen, zugelassen
+<sup>3</sup> Das Verwenden von Angeln mit Widerhaken ist für Anglerinnen und Angler, welche über einen Sachkundenachweis nach § 2 dieser Ausführungsbestimmungen verfügen, zugelassen.
 
 ###### § 16 Beaufsichtigung
 
@@ -138,7 +142,7 @@ Die Sportfischergerätschaften sind dauernd zu beaufsichtigen.
 
 ###### § 17 Gerätschaften der Berufsfischer
 
-Die Gerätschaften für die Berufsfischerei werden gestützt auf die Resultate der fischereibiologischen Bestandeüberwachung festgelegt und im Anhang umschrieben.
+Die Gerätschaften für die Berufsfischerei werden gestützt auf die Resultate der fischereibiologischen Bestandesüberwachung festgelegt und im Anhang umschrieben.
 
 # III. Schutzvorschriften
 
@@ -153,11 +157,8 @@ Die Schonzeiten für Fische und Krebse werden wie folgt festgelegt:
 | b) Rötel (Seesaibling) | 1. Oktober bis 25. Dezember |
 | c) Albeli | 1. Oktober bis 25. Dezember |
 | d) Balchen/Felchen | 15. Oktober bis 25. Dezember |
-
-- e) Edelfisch (sommerlaichender Felchen) 1. Januar bis 31. Dezember
-
+| e) Edelfisch (sommerlaichender Felchen) | 1. Januar bis 31. Dezember |
 | f) Äsche | 15. Februar bis 30. April |
-|---|---|
 | g) Hecht | 15. März bis 30. April |
 | h) Zander | 15. April bis 31. Mai |
 | i) Nase | 1. Januar bis 31. Dezember |
@@ -259,11 +260,11 @@ Zusätzlich zu den Strafbestimmungen und der Strafverfolgung im Sinne der §§ 1
 
 ###### § 30 Genehmigung, Veröffentlichung, Aufhebung bisheriger Bestimmungen
 
-<sup>1</sup> Diese Ausführungsbestimmungen treten nach Genehmigung der Vorschriften über Bewirtschaftung, Schonbestimmungen, sowie fremder Arten und Rassen durch die zuständige Bundesbehörde, durch Beschluss der Fischereikommission auf den 1. Januar 2009[^4] in Kraft.
+<sup>1</sup> Diese Ausführungsbestimmungen treten nach Genehmigung der Vorschriften über Bewirtschaftung, Schonbestimmungen, sowie fremder Arten und Rassen durch die zuständige Bundesbehörde, durch Beschluss der Fischereikommission auf den 1. Januar 2009[^5] in Kraft.
 
 <sup>2</sup> Sie sind durch die Kantone zu veröffentlichen.
 
-<sup>3</sup> Mit der Annahme werden sämtliche den Ausführungsbestimmungen widersprechenden Beschlüsse der Fischereikommission[^5] aufgehoben.
+<sup>3</sup> Mit der Annahme werden sämtliche den Ausführungsbestimmungen widersprechenden Beschlüsse der Fischereikommission[^6] aufgehoben.
 
 # Anhang über die Gerätschaften für die Berufsfischerei im Vierwaldstättersee
 
@@ -273,9 +274,9 @@ Die Fischereikommission,
 
 in Anwendung von § 17 der Ausführungsbestimmungen zur Interkantonalen Vereinbarung über die Fischerei im Vierwaldstättersee,
 
-erlässt folgenden Anhang zu den Ausführungsbestimmungen über die Fischerei im Vierwaldstättersee:
+## erlässt folgenden Anhang zu den Ausführungsbestimmungen über die Fischerei im Vierwaldstättersee:
 
-###### § 1[^6] Albelifischerei
+###### § 1[^7] Albelifischerei
 
 <sup>1</sup> Das Albelischweb- und Albelibodennetz ist wie folgt zugelassen:
 
@@ -297,9 +298,9 @@ Pro Patent dürfen maximal je 16 Netze verwendet werden.
 
 <sup>3</sup> Im Alpnachersee sind keine Albelinetze zugelassen.
 
-###### § 2[^7] Balchen-/Felchenfischerei
+###### § 2[^8] Balchen-/Felchenfischerei
 
-<sup>1</sup> Das hohe Balchen-/Felchenschwebnetz ist wie folgt zugelassen:
+<sup>1</sup> Das Balchen-/Felchenschwebnetz ist wie folgt zugelassen:
 
 | Höchstlänge | 120 m |
 |---|---|
@@ -359,7 +360,7 @@ Pro Patent dürfen maximal 8 Netze verwendet werden.
 
 ###### § 6 Reusenfischerei
 
-<sup>1</sup> Die Reusen haben folgende Maschen- bzw. Oeffnungsweite aufzuweisen:
+<sup>1</sup> Die Reusen haben folgende Maschen- bzw. Öffnungsweite aufzuweisen:
 
 | Aalreuse | 20 mm |
 |---|---|
@@ -377,10 +378,11 @@ Pro Patent dürfen maximal 8 Netze verwendet werden.
 
 Dieser Anhang ist ein integrierender Bestandteil der Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee vom 4. Juni 2008.
 
-[^1]: GS 22-37 mit Änderungen vom 25. April 2017 (GS 25-4).
+[^1]: GS 22-37 mit Änderungen vom 25. April 2017 (GS 25-4) und vom 26. Juni 2023 (GS 27-12).
 [^2]: SRSZ 772.111.1.
-[^3]: Abs. 1 geändert und Abs. 3 neu eingefügt durch Nachtrag vom 22. Juni 2015.
-[^4]: Abl 2008 2392; Änderungen vom 25. April 2017 am 1. Juni 2017 (Abl 2017 1570) in Kraft getreten.
-[^5]: GS 19-5.
-[^6]: Abs. 1 und 2 in der Fassung vom 25. April 2017.
-[^7]: Abs. 1 aufgehoben und Abs. 2 in der Fassung vom 25. April 2017, bisherige Abs. 2 und 3 werden zu Abs. 1 und 2.
+[^3]: Abs. 2 und 3 neu eingefügt am 26. Juni 2023.
+[^4]: Abs. 1 geändert und Abs. 3 neu eingefügt durch Nachtrag vom 22. Juni 2015.
+[^5]: Abl 2008 2392; Änderungen vom 25. April 2017 am 1. Juni 2017 (Abl 2017 1570) und vom 26. Juni 2023 am 1. September 2023 (Abl 2023 1587) in Kraft getreten.
+[^6]: GS 19-5.
+[^7]: Abs. 1 und 2 in der Fassung vom 25. April 2017.
+[^8]: Abs. 1 aufgehoben und Abs. 2 in der Fassung vom 25. April 2017, bisherige Abs. 2 und 3 werden zu Abs. 1 und 2.
