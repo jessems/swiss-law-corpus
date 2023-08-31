@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordonnance du 12 avril 2006 sur le système d'information central sur la migration (Ordonnance SYMIC)"
 lang: "fr"
-version: "2023-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20230615/fr/xml/fedlex-data-admin-ch-eli-cc-2006-303-20230615-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2006-303-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système d’information central sur la migration
 
 (Ordonnance SYMIC)
 
-du 12 avril 2006 (État le 15 juin 2023)
+du 12 avril 2006 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -290,18 +290,18 @@ Le DFJP règle la procédure relative à l’octroi des droits d’accès au SYM
 
 <sup>1</sup>
 
-Le SEM peut, dans un cas particulier ou périodiquement, communiquer, sous forme de fichiers électroniques ou de listes, les données personnelles traitées dans le SYMIC aux autorités ou aux organisations ci-après pour qu’elles puissent accomplir leurs tâches légales:
+Le SEM peut, dans un cas particulier ou périodiquement, communiquer, sous forme de banques de données ou de listes, les données personnelles traitées dans le SYMIC aux autorités ou aux organisations ci-après pour qu’elles puissent accomplir leurs tâches légales:[^120]
 
 - a. les autorités visées aux art. 9 et 10;
 - b. les tiers mandatés visés à l’art. 11 LDEA;
-- c. l’Organisation suisse d’aide aux réfugiés, pour qu’elle puisse coordonner les tâches confiées en vertu de la LAsi[^120] aux œuvres d’entraide autorisées;
+- c. l’Organisation suisse d’aide aux réfugiés, pour qu’elle puisse coordonner les tâches confiées en vertu de la LAsi[^121] aux œuvres d’entraide autorisées;
 - d. la Caisse suisse de compensation et les caisses cantonales de compensation, pour qu’elles puissent accomplir leurs tâches en matière de financement et d’éventuel remboursement des cotisations AVS minimales pour les requérants d’asile n’exerçant pas d’activité lucrative.
 
 <sup>2</sup> Ne sont communiquées aux autorités et services visés à l’al. 1, let. c et d que les données personnelles mentionnées à l’annexe 2.
 
-<sup>3</sup> Les livraisons de données effectuées en application de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^121] et de l’ordonnance du 21 novembre 2007 sur l’harmonisation de registres[^122] se font via sedex ou au moyen de supports électroniques de données.[^123]
+<sup>3</sup> Les livraisons de données effectuées en application de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^122] et de l’ordonnance du 21 novembre 2007 sur l’harmonisation de registres[^123] se font via sedex ou au moyen de supports électroniques de données.[^124]
 
-<sup>4</sup> Les données visées à l’art. 5, al. 2, let. a, sont communiquées de manière continue sous forme de fichiers électroniques au registre IDE de l’OFS.[^124]
+<sup>4</sup> Les données visées à l’art. 5, al. 2, let. a, sont communiquées de manière continue sous forme de banques de données au registre IDE de l’OFS.[^125]
 
 ###### Art. 14 À des fins de planification, d’étude scientifique et de statistiques
 
@@ -313,14 +313,7 @@ Le SEM peut communiquer des données rendues anonymes:
 - b. aux hautes écoles suisses et à leurs instituts, à des fins scientifiques;
 - c. à des organisations privées, à des fins scientifiques et de planification.
 
-<sup>2</sup>
-
-Exceptionnellement, des données personnelles peuvent être communiquées à ces services. Dans de tels cas, afin de garantir la protection de la personnalité, le SEM émet des restrictions et détermine en particulier:
-
-- a. la manière d’utiliser les données;
-- b. le choix des personnes habilitées à les consulter;
-- c. la manière de protéger les données;
-- d. l’obligation de les restituer ou de les détruire après usage.
+<sup>2</sup> …[^126]
 
 ###### Art. 15 Aux autorités étrangères et aux privés (art. 14 et 15 LDEA)
 
@@ -328,7 +321,7 @@ Exceptionnellement, des données personnelles peuvent être communiquées à ces
 
 <sup>2</sup> Il peut uniquement communiquer l’adresse et, en ce qui concerne les personnes relevant du domaine des étrangers, le genre d’autorisation de séjour des personnes, à des autorités étrangères, à des particuliers et à des organisations privées, lorsque le requérant rend vraisemblable que l’étranger concerné a refusé le renseignement dans le but de se soustraire à des prétentions fondées en droit ou d’empêcher la sauvegarde d’autres intérêts dignes de protection. Le SEM invite la personne concernée à se prononcer au préalable, dans la mesure où cela est possible et raisonnablement admissible.
 
-###### Art. 15a[^125]
+###### Art. 15a[^127]
 
 # Section 6 Protection des données et sécurité informatique
 
@@ -344,12 +337,12 @@ Exceptionnellement, des données personnelles peuvent être communiquées à ces
 
 La sécurité des données est régie par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^126];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^127].[^128]
+- a.[^128] l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^129];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^130].[^131]
 
-<sup>2</sup> Le SEM, les autorités visées aux art. 9 et 10, l’Office fédéral de la statistique, l’Organisation suisse d’aide aux réfugiés, les tiers mandatés pour la gestion des comptes de sûreté en vertu de la LAsi[^129], la Caisse suisse de compensation et les caisses cantonales de compensation prennent, chacun dans leur secteur, les mesures organisationnelles et techniques propres à assurer la sécurité des données.
+<sup>2</sup> Le SEM, les autorités visées aux art. 9 et 10, l’Office fédéral de la statistique, l’Organisation suisse d’aide aux réfugiés, les tiers mandatés pour la gestion des comptes de sûreté en vertu de la LAsi[^132], la Caisse suisse de compensation et les caisses cantonales de compensation prennent, chacun dans leur secteur, les mesures organisationnelles et techniques propres à assurer la sécurité des données.
 
-###### Art. 18 Archivage, destruction[^130] et restriction de l’accès (art. 17, let. c et d, LDEA)
+###### Art. 18 Archivage, destruction[^133] et restriction de l’accès (art. 17, let. c et d, LDEA)
 
 <sup>1</sup> Les données qui ne sont plus utilisées sont proposées aux Archives fédérales. Les données que les Archives fédérales jugent sans valeur archivistique sont détruites.
 
@@ -361,17 +354,17 @@ La sécurité des données est régie par:
 - b. dans la mesure où le séjour de l’enfant placé ou placé en vue d’adoption n’est pas régularisé, les données de la décision d’entrée les concernant sont détruites après 26 mois;
 - c. cinq ans après le décès;
 - d. quinze ans après la fin du séjour en Suisse;
-- e.[^131] les données sur l’engagement visées aux art. 19, al. 4, let. b, et 34 de l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative (OASA)[^132] sont détruites après dix ans;
-- f.[^133] les déclarations d’engagement sont détruites après cinq ans;
-- g.[^134] les données biométriques propres au titre de séjour sont effacées lors de chaque nouvelle saisie des données biométriques ou, au plus tard, cinq ans après la saisie de ces données.
+- e.[^134] les données sur l’engagement visées aux art. 19, al. 4, let. b, et 34 de l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative (OASA)[^135] sont détruites après dix ans;
+- f.[^136] les déclarations d’engagement sont détruites après cinq ans;
+- g.[^137] les données biométriques propres au titre de séjour sont effacées lors de chaque nouvelle saisie des données biométriques ou, au plus tard, cinq ans après la saisie de ces données.
 
 <sup>5</sup> Si une mesure d’éloignement figure dans un cas visé à l’al. 4, let. d, les données personnelles sont détruites au plus tôt cinq ans après l’échéance de ladite mesure.
 
 ###### Art. 19 Droits des personnes concernées (art. 6 LDEA)
 
-<sup>1</sup> Les droits des personnes concernées, notamment le droit d’accès, le droit d’être informé sur la collecte de données personnelles et le droit de rectifier et de supprimer les données, sont régis par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^135], et de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^136] et par les art. 111e à 111g LEI[^137].[^138]
+<sup>1</sup> Les droits des personnes concernées, notamment le droit d’accès, le droit d’être informé sur la collecte de données personnelles et le droit de rectifier et de détruire les données, sont régis par les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^138], et de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^139] et par les art. 111*e* à 111*g* LEI[^140].[^141]
 
-<sup>2</sup> Si une personne concernée veut faire valoir des droits, elle doit justifier de son identité et présenter une demande écrite au SEM.
+<sup>2</sup> Si une personne concernée veut faire valoir des droits, elle doit présenter une demande au SEM dans la forme prévue à l’art. 16 OPDo[^142].[^143]
 
 <sup>3</sup> Les données inexactes doivent être corrigées d’office.
 
@@ -381,7 +374,7 @@ La sécurité des données est régie par:
 
 <sup>1</sup> En collaboration avec l’Office fédéral de la statistique, le SEM établit dans le cadre de l’accomplissement de ses tâches légales des statistiques périodiques sur la base des données enregistrées dans le SYMIC. Les statistiques ne peuvent en aucun cas servir à reconstituer des données personnelles par recoupement.
 
-<sup>2</sup> Il communique aux autorités de la Confédération, des cantons et des communes les statistiques dont elles ont besoin pour accomplir les tâches prescrites par la LEI[^139], la LAsi[^140], la LN[^141], l’accord sur la libre circulation des personnes avec la CE[^142] et la Convention instituant l’AELE[^143] ainsi que les accords d’association à Schengen[^144] et les accords d’association à Dublin[^145].[^146]
+<sup>2</sup> Il communique aux autorités de la Confédération, des cantons et des communes les statistiques dont elles ont besoin pour accomplir les tâches prescrites par la LEI[^144], la LAsi[^145], la LN[^146], l’accord sur la libre circulation des personnes avec la CE[^147] et la Convention instituant l’AELE[^148] ainsi que les accords d’association à Schengen[^149] et les accords d’association à Dublin[^150].[^151]
 
 <sup>3</sup> Il publie les statistiques les plus importantes.
 
@@ -389,10 +382,10 @@ La sécurité des données est régie par:
 
 <sup>5</sup>
 
-Il collabore à l’établissement de la statistique fédérale annuelle de l’effectif de la population, de la migration et de l’activité lucrative. Pour permettre à l’Office fédéral de la statistique d’accomplir ses tâches conformément à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^147], il lui fournit:
+Il collabore à l’établissement de la statistique fédérale annuelle de l’effectif de la population, de la migration et de l’activité lucrative. Pour permettre à l’Office fédéral de la statistique d’accomplir ses tâches conformément à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^152], il lui fournit:
 
 - a. à intervalles réguliers, les données relatives à l’effectif des étrangers enregistrés dans le SYMIC et à son évolution;
-- b. les données relatives aux requérants d’asile, aux personnes admises à titre provisoire et aux réfugiés, qui sont nécessaires à l’établissement de la statistique de l’aide sociale.[^148]
+- b. les données relatives aux requérants d’asile, aux personnes admises à titre provisoire et aux réfugiés, qui sont nécessaires à l’établissement de la statistique de l’aide sociale.[^153]
 
 <sup>6</sup> Il peut autoriser les services ayant un accès en ligne au SYMIC d’établir des statistiques sur la base des données qu’ils ont eux-mêmes enregistrées.
 
@@ -406,7 +399,7 @@ Il collabore à l’établissement de la statistique fédérale annuelle de l’
 
 ###### Art. 22
 
-<sup>1</sup> Le SEM perçoit une taxe de 40 francs pour une demande d’adresse présentée par un particulier ou par une organisation privée au sens de l’art. 15, al. 2.[^149]
+<sup>1</sup> Le SEM perçoit une taxe de 40 francs pour une demande d’adresse présentée par un particulier ou par une organisation privée au sens de l’art. 15, al. 2.[^154]
 
 <sup>2</sup>
 
@@ -417,23 +410,23 @@ Il perçoit une taxe couvrant ses frais:
 
 <sup>3</sup> Si une personne provoque la saisie de données incorrecte, les frais de rectification peuvent lui être facturés.
 
-<sup>4</sup> Pour le reste, les dispositions générales du Tarif des émoluments LEI du 24 octobre 2007[^150] sont applicables.[^151]
+<sup>4</sup> Pour le reste, les dispositions générales du Tarif des émoluments LEI du 24 octobre 2007[^155] sont applicables.[^156]
 
 # Section 9 Dispositions finales
 
 ###### Art. 23 Abrogation du droit en vigueur
 
-L’ordonnance du 23 novembre 1994 sur le Registre central des étrangers[^152] est abrogée.
+L’ordonnance du 23 novembre 1994 sur le Registre central des étrangers[^157] est abrogée.
 
 ###### Art. 24 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée à l’annexe 3.
 
-###### Art. 25[^153]
+###### Art. 25[^158]
 
-###### Art. 25a[^154] Dispositions transitoires relatives à la modification du 21 novembre 2007
+###### Art. 25a[^159] Dispositions transitoires relatives à la modification du 21 novembre 2007
 
-<sup>1</sup> La modification du 21 novembre 2007 entre en vigueur en même temps que les art. 6, let. a, et 13, al. 1, et que les ch. 1 à 3 de l’annexe de la loi du 23 juin 2006 sur l’harmonisation de registres[^155].
+<sup>1</sup> La modification du 21 novembre 2007 entre en vigueur en même temps que les art. 6, let. a, et 13, al. 1, et que les ch. 1 à 3 de l’annexe de la loi du 23 juin 2006 sur l’harmonisation de registres[^160].
 
 <sup>2</sup>
 
@@ -442,7 +435,7 @@ Le numéro AVS des personnes déjà enregistrées dans SYMIC au moment de la pre
 - a. s’il s’agit de personnes de nationalité étrangère titulaires d’une autorisation de séjour valable de plus de quatre mois,
 - b. s’il s’agit de personnes relevant du domaine de l’asile dont le dossier n’est pas encore fini d’être traité.
 
-<sup>3</sup> La procédure de première mise à jour complète et de communication du numéro AVS à SYMIC est réglée par les art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^156].
+<sup>3</sup> La procédure de première mise à jour complète et de communication du numéro AVS à SYMIC est réglée par les art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^161].
 
 ###### Art. 26 Entrée en vigueur
 
@@ -482,7 +475,7 @@ Unités organisationnelles
 - CdC Centrale de compensation
 - CDF Contrôle fédéral des finances
 - CdH Autorités cantonales et communales de contrôle des habitants
-- COM Commissions tripartites selon l’art. 7, al. 1, let. b, de la loi du 8 octobre 1999 sur les travailleurs détachés[^157]
+- COM Commissions tripartites selon l’art. 7, al. 1, let. b, de la loi du 8 octobre 1999 sur les travailleurs détachés[^162]
 - CP Autorités cantonales et communales de police
 - DFAE Département fédéral des affaires étrangères, Secrétariat d’État, Direction politique et Direction consulaire
 - EC Autorités cantonales et communales de l’état civil
@@ -547,7 +540,7 @@ Unités organisationnelles
 | Date d’annulation | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Classe d’archivage | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2. Informations sur le document |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Catégorie (LEI[^158], LAsi[^159], LN[^160]) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Catégorie (LEI[^163], LAsi[^164], LN[^165]) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Désignation | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date du document | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Collaborateur compétent | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -686,7 +679,7 @@ Unités organisationnelles
 | Lieu et adresse <br>de détachement | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  | A | A |  | A | A | A |  | A |  |
 | État de la procédure d’annonce selon l’accord sur la libre circulation | B | A |  |  |  | B | B | A | A |  | A | A | A | A | A |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
 | Jours de prestation <br>de service déjà accomplis | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |  |  |
-| Décision négative concernant l’activité lucrative indépendante conformément à l’OLCP[^161] | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
+| Décision négative concernant l’activité lucrative indépendante conformément à l’OLCP[^166] | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
 | Salaire | B | B |  |  |  | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A |  |  |  | A |  |
 | i. Données sur l’entreprise |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Numéro SYMIC | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  | A | A |  |  | A |  | A |  |  | A | A |  | A | A |  |  |  |  |
@@ -943,7 +936,7 @@ Annexe 3
 
 # Modification du droit en vigueur
 
-...[^162]
+...[^167]
 
 Annexe 4
 
@@ -955,21 +948,21 @@ Annexe 4
 
 Les accords d’association à Schengen comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^163];
-- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^164];
-- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^165];
-- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^166];
-- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^167];
-- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^168].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^168];
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^169];
+- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^170];
+- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^171];
+- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^172];
+- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^173].
 
 ## 2. Accords d’association à Dublin
 
 Les accords d’association à Dublin comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse[^169];
-- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^170];
-- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^171];
-- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^172].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse[^174];
+- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^175];
+- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^176];
+- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^177].
 
 [^1]: RS 142.51
 [^2]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
@@ -1090,56 +1083,61 @@ Les accords d’association à Dublin comprennent les accords suivants:
 [^117]: Introduite par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
 [^118]: RS 311.0
 [^119]: Introduite par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
-[^120]: RS 142.31
-[^121]: RS 431.012.1
-[^122]: RS 431.021
-[^123]: Introduit par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
-[^124]: Introduit par l’annexe ch. 1 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
-[^125]: Introduit par l’annexe ch. 2 de l’O du 17 déc. 2010 (RO 2011 99). Abrogé par le ch. I de l’O du 19 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 933).
-[^126]: RS 235.11
-[^127]: RS 120.73
-[^128]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^129]: RS 142.31
-[^130]: Nouvelle expression selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 933). Il a été tenu compte de cette mod. dans tout l’acte.
-[^131]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
-[^132]: RS 142.201
-[^133]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
-[^134]: Introduite par l’annexe ch. 2 de l’O du 17 déc. 2010, en vigueur depuis le 24 janv. 2011 (RO 2011 99).
-[^135]: RS 235.1
-[^136]: RS 172.021
-[^137]: RS 142.20
-[^138]: Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
-[^139]: RS 142.20
-[^140]: RS 142.31
-[^141]: RS 141.0
-[^142]: RS 0.142.112.681
-[^143]: RS 0.632.31
-[^144]: Ces Ac. sont mentionnés à l’annexe 4, ch. 1.
-[^145]: Ces Ac. sont mentionnés à l’annexe 4, ch. 2.
-[^146]: Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
-[^147]: RS 431.012.1
-[^148]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
-[^149]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
-[^150]: RS 142.209
-[^151]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
-[^152]: [RO 1994 2859; 1996 194; 1999 1240; 2001 3184; 2002 1741 art. 35 ch. 3; 2003 1380 art. 18 ch. 1; 2004 1569 ch. II 3, 4813 annexe ch. 4; 2005 1321]
-[^153]: Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er mars 2022 (RO 2022 73).
-[^154]: Introduit par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
-[^155]: RS 431.02
-[^156]: RS 831.101
-[^157]: RS 823.20
-[^158]: RS 142.20
-[^159]: RS 142.31
-[^160]: RS 141.0
-[^161]: Ordonnance du 22 mai 2002 sur la libre circulation des personnes (RS 142.203).
-[^162]: Les mod. peuvent être consultées au RO 2006 1945.
-[^163]: RS 0.362.31
-[^164]: RS 0.362.1
-[^165]: RS 0.362.11
-[^166]: RS 0.362.32
-[^167]: RS 0.362.33
-[^168]: RS 0.362.311
-[^169]: RS 0.142.392.68
-[^170]: RS 0.362.32
-[^171]: RS 0.142.393.141
-[^172]: RS 0.142.395.141
+[^120]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^121]: RS 142.31
+[^122]: RS 431.012.1
+[^123]: RS 431.021
+[^124]: Introduit par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
+[^125]: Introduit par l’annexe ch. 1 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises (RO 2011 533). Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^126]: Abrogé par l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 568).
+[^127]: Introduit par l’annexe ch. 2 de l’O du 17 déc. 2010 (RO 2011 99). Abrogé par le ch. I de l’O du 19 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 933).
+[^128]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^129]: RS 235.11
+[^130]: RS 120.73
+[^131]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^132]: RS 142.31
+[^133]: Nouvelle expression selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 933). Il a été tenu compte de cette mod. dans tout l’acte.
+[^134]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
+[^135]: RS 142.201
+[^136]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
+[^137]: Introduite par l’annexe ch. 2 de l’O du 17 déc. 2010, en vigueur depuis le 24 janv. 2011 (RO 2011 99).
+[^138]: RS 235.1
+[^139]: RS 172.021
+[^140]: RS 142.20
+[^141]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^142]: RS 235.11
+[^143]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^144]: RS 142.20
+[^145]: RS 142.31
+[^146]: RS 141.0
+[^147]: RS 0.142.112.681
+[^148]: RS 0.632.31
+[^149]: Ces Ac. sont mentionnés à l’annexe 4, ch. 1.
+[^150]: Ces Ac. sont mentionnés à l’annexe 4, ch. 2.
+[^151]: Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
+[^152]: RS 431.012.1
+[^153]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
+[^154]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
+[^155]: RS 142.209
+[^156]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
+[^157]: [RO 1994 2859; 1996 194; 1999 1240; 2001 3184; 2002 1741 art. 35 ch. 3; 2003 1380 art. 18 ch. 1; 2004 1569 ch. II 3, 4813 annexe ch. 4; 2005 1321]
+[^158]: Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er mars 2022 (RO 2022 73).
+[^159]: Introduit par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
+[^160]: RS 431.02
+[^161]: RS 831.101
+[^162]: RS 823.20
+[^163]: RS 142.20
+[^164]: RS 142.31
+[^165]: RS 141.0
+[^166]: Ordonnance du 22 mai 2002 sur la libre circulation des personnes (RS 142.203).
+[^167]: Les mod. peuvent être consultées au RO 2006 1945.
+[^168]: RS 0.362.31
+[^169]: RS 0.362.1
+[^170]: RS 0.362.11
+[^171]: RS 0.362.32
+[^172]: RS 0.362.33
+[^173]: RS 0.362.311
+[^174]: RS 0.142.392.68
+[^175]: RS 0.362.32
+[^176]: RS 0.142.393.141
+[^177]: RS 0.142.395.141
