@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Ordonnance du 5 avril 2006 sur les finances de la Confédération (OFC)"
 short: "OFC"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-228-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2006-228-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les finances de la Confédération
 
 (OFC)
 
-du 5 avril 2006 (Etat le 1<sup>er</sup> janvier 2022)
+du 5 avril 2006 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -37,26 +37,27 @@ arrête:
 - c. aux commissions d’arbitrage et de recours;
 - d. au Ministère public de la Confédération;
 - e. à l’Autorité de surveillance du Ministère public de la Confédération;
-- f. au Conseil fédéral.[^3]
+- f. au Conseil fédéral;
+- g.[^3] au Préposé fédéral à la protection des données et à la transparence (PFPDT).[^4]
 
-<sup>2</sup> Le statut spécial de l’Assemblée fédérale, des tribunaux fédéraux, du Contrôle fédéral des finances (Contrôle des finances), du Ministère public de la Confédération et de l’Autorité de surveillance du Ministère public de la Confédération, au sens de l’art. 142, al. 2 et 3, de la loi du 13 décembre 2002 sur le Parlement (LParl)[^4], est réservé.[^5]
+<sup>2</sup> Le statut spécial de l’Assemblée fédérale, des tribunaux fédéraux, du Contrôle fédéral des finances (Contrôle des finances), du Ministère public de la Confédération, de l’Autorité de surveillance du Ministère public de la Confédération et du PFPDT, au sens de l’art. 142, al. 2 et 3, de la loi du 13 décembre 2002 sur le Parlement (LParl)[^5], est réservé.[^6]
 
 ###### Art. 2 Comptes spéciaux (art. 5, let. b, LFC)
 
 Des comptes spéciaux sont tenus pour:
 
-- a.[^6] ...
-- b.[^7] ...
-- c.[^8] le fonds d’infrastructure ferroviaire;
-- d.[^9] le fonds pour les routes nationales et pour le trafic d’agglomération.
+- a.[^7] …
+- b.[^8] …
+- c.[^9] le fonds d’infrastructure ferroviaire;
+- d.[^10] le fonds pour les routes nationales et pour le trafic d’agglomération.
 
-###### Art. 3[^10]
+###### Art. 3[^11]
 
 # Chapitre 2 Gestion des finances de la Confédération
 
 ## Section 1 Planification financière et plafonds des dépenses
 
-###### Art. 4[^11] Objet et buts de la planification financière (art. 19 LFC)
+###### Art. 4[^12] Objet et buts de la planification financière (art. 19 LFC)
 
 <sup>1</sup> Au moyen de la planification financière, le Conseil fédéral gère les besoins financiers à moyen terme ainsi que les charges. La planification tient compte de l’évolution de la conjoncture économique et indique comment les besoins financiers pourront être couverts par les revenus présumés.
 
@@ -80,7 +81,7 @@ Elle tient compte en particulier des conséquences financières présumées:
 
 <sup>4</sup> Les projets soumis à consultation ne sont pris en compte dans la planification financière que si leur portée financière peut être évaluée.
 
-###### Art. 5[^12] Plan financier de la législature (art. 19 LFC)
+###### Art. 5[^13] Plan financier de la législature (art. 19 LFC)
 
 <sup>1</sup>
 
@@ -100,11 +101,11 @@ La présentation de l’évolution financière au cours de la législature compr
 
 <sup>3</sup> Les scénarios de développement présentés pour certains domaines couvrent également les années suivant la législature et sont établis sur la base de l’évolution à long terme des finances des trois niveaux institutionnels et des assurances sociales.
 
-<sup>4</sup> La Chancellerie fédérale et l’Administration fédérale des finances (Administration des finances) assurent conjointement la coordination par objet et par échéance du programme de la législature et du plan financier de la législature (art. 146, al. 4, LParl[^13]).
+<sup>4</sup> La Chancellerie fédérale et l’Administration fédérale des finances (Administration des finances) assurent conjointement la coordination par objet et par échéance du programme de la législature et du plan financier de la législature (art. 146, al. 4, LParl[^14]).
 
 <sup>5</sup> En règle générale, le Conseil fédéral soumet à l’Assemblée fédérale les arrêtés financiers pluriannuels et périodiques de grande portée au plus tard six mois après l’adoption du message sur le programme de la législature.
 
-###### Art. 6[^14] Plan intégré des tâches et des finances (art. 19 LFC)
+###### Art. 6[^15] Plan intégré des tâches et des finances (art. 19 LFC)
 
 <sup>1</sup>
 
@@ -116,7 +117,7 @@ Dans le plan intégré des tâches et des finances (PITF) annuel, sont applicabl
 
 <sup>2</sup> Le Conseil fédéral édicte des directives relatives aux art. 4 à 6.
 
-###### Art. 7et 8[^15]
+###### Art. 7et 8[^16]
 
 ###### Art. 9 Plafond des dépenses (art. 20 LFC)
 
@@ -126,7 +127,7 @@ Dans le plan intégré des tâches et des finances (PITF) annuel, sont applicabl
 
 ## Section 2 Crédits d’engagement
 
-###### Art. 10[^16] Définitions (art. 21 ss et 63, al. 2, let. d, LFC)
+###### Art. 10[^17] Définitions (art. 21 ss et 63, al. 2, let. d, LFC)
 
 <sup>1</sup> Le *crédit d’engagement* autorise à engager, pour un projet unique ou un groupe de projets similaires, des dépenses jusqu’à concurrence du plafond autorisé.
 
@@ -142,8 +143,8 @@ Il n’est pas requis de crédit d’engagement:
 
 - a.
   lorsque dans le cas d’espèce les coûts totaux sont inférieurs à dix millions de francs:
-  - 1.[^17] pour la conclusion de contrats de location d’immeubles de longue durée,
-  - 1<sup>bis</sup>.[^18] pour la conclusion de contrats de droit de superficie,
+  - 1.[^18] pour la conclusion de contrats de location d’immeubles de longue durée,
+  - 1<sup>bis</sup>.[^19] pour la conclusion de contrats de droit de superficie,
   - 2. pour l’acquisition de biens d’équipement excepté dans la branche de la construction et de l’immobilier,
   - 3. pour l’acquisition de prestations de service;
 - b. pour l’engagement d’employés.
@@ -160,11 +161,11 @@ Les demandes de crédit des unités administratives doivent satisfaire aux exige
 
 <sup>1</sup> Les crédits d’engagement sont autorisés soit en vertu d’un message à l’appui d’un arrêté fédéral spécial, soit dans le cadre du budget ou de ses suppléments.
 
-<sup>2</sup> Les demandes de crédits d’engagement pour des biens-fonds ou des constructions se fondent sur l’ordonnance de l’Assemblée fédérale du 18 juin 2004 concernant la soumission des demandes de crédits d’engagement destinés à l’acquisition de biens-fonds ou à des constructions[^19].
+<sup>2</sup> Les demandes de crédits d’engagement pour des biens-fonds ou des constructions se fondent sur l’ordonnance de l’Assemblée fédérale du 18 juin 2004 concernant la soumission des demandes de crédits d’engagement destinés à l’acquisition de biens-fonds ou à des constructions[^20].
 
 <sup>3</sup> En l’absence de dispositions découlant d’actes spéciaux, l’Administration des finances décide, après avoir entendu l’unité administrative et le département concernés, sous quelle forme le crédit d’engagement doit être demandé.
 
-###### Art. 14[^20] Ouverture de crédits (art. 24 LFC)
+###### Art. 14[^21] Ouverture de crédits (art. 24 LFC)
 
 À moins que l’acte portant ouverture du crédit ne déclare expressément le Conseil fédéral compétent, les départements décident des montants à débloquer sur les crédits d’engagement selon l’art. 24 LFC. Les départements peuvent déléguer cette compétence aux services qui leur sont subordonnés.
 
@@ -172,11 +173,11 @@ Les demandes de crédit des unités administratives doivent satisfaire aux exige
 
 <sup>1</sup>
 
-Lorsqu’elle contrôle l’utilisation d’un crédit d’engagement, l’unité administrative établit:[^21]
+Lorsqu’elle contrôle l’utilisation d’un crédit d’engagement, l’unité administrative établit:[^22]
 
 - a. le solde du crédit;
 - b. l’état des dépenses engagées, mais non encore liquidées, et leurs échéances probables;
-- c.[^22] les charges et les dépenses d’investissement occasionnées;
+- c.[^23] les charges et les dépenses d’investissement occasionnées;
 - d. les crédits requis pour l’achèvement du projet.
 
 <sup>2</sup> Au terme du projet, l’unité administrative liquide le crédit et en rend compte dans le Compte d’État.
@@ -189,7 +190,7 @@ Lorsqu’elle contrôle l’utilisation d’un crédit d’engagement, l’unit�
 
 <sup>2</sup> Ils sont en règle générale autorisés selon la même procédure que le crédit d’engagement initial.
 
-###### Art. 17[^23]
+###### Art. 17[^24]
 
 ## Section 3 Budget et suppléments
 
@@ -204,7 +205,7 @@ Les objectifs annuels doivent au minimum:
 - a. garantir que les exigences du frein à l’endettement pourront être respectées (art. 13 à 18 LFC);
 - b. tenir compte des objectifs budgétaires de l’Assemblée fédérale.
 
-<sup>3</sup> L’Administration des finances édicte, conjointement avec l’Office fédéral du personnel (OFPER) et le secteur Transformation numérique et gouvernance de l’informatique de la Chancellerie fédérale (secteur TNI de la ChF), des instructions techniques relatives à la procédure applicable aux demandes budgétaires.[^24]
+<sup>3</sup> L’Administration des finances édicte, conjointement avec l’Office fédéral du personnel (OFPER) et le secteur Transformation numérique et gouvernance de l’informatique de la Chancellerie fédérale (secteur TNI de la ChF), des instructions techniques relatives à la procédure applicable aux demandes budgétaires.[^25]
 
 ###### Art. 19 Principes (art. 31 et 57, al. 4, LFC)
 
@@ -215,29 +216,29 @@ Le budget et ses suppléments sont établis selon les principes suivants:
 - a. le*produit brut:* les charges sont inscrites au budget séparément des revenus et les dépenses d’investissement séparément des recettes d’investissement, sans aucune compensation, chacun d’entre eux y figurant pour son montant intégral. L’Administration des finances peut, en accord avec le Contrôle des finances, accorder des dérogations dans les cas d’espèce;
 - b. l’*universalité:* l’ensemble des charges, des revenus, des dépenses d’investissement et des recettes d’investissement prévus sont portés au budget. Ils ne peuvent être comptabilisés directement sur des provisions ou des financements spéciaux;
 - c. l’*annualité:* l’exercice budgétaire coïncide avec l’année civile. Les crédits inutilisés expirent à la fin de l’exercice budgétaire;
-- d.[^25] la *spécialité:* les crédits ouverts ne peuvent être affectés qu’aux dépenses pour lesquelles ils ont été autorisés (art. 57, al. 2 LFC).
+- d.[^26] la *spécialité:* les crédits ouverts ne peuvent être affectés qu’aux dépenses pour lesquelles ils ont été autorisés (art. 57, al. 2 LFC).
 
 <sup>2</sup> Si plusieurs unités administratives participent au financement d’un projet, il importe de désigner une unité responsable. Celle-ci est chargée de présenter le budget global.
 
-<sup>3</sup> L’Administration des finances décide de la structure des crédits dans le projet de message après avoir consulté le département responsable.[^26]
+<sup>3</sup> L’Administration des finances décide de la structure des crédits dans le projet de message après avoir consulté le département responsable.[^27]
 
-<sup>4</sup> Les principes régissant l’établissement des comptes (art. 54) s’appliquent par analogie.[^27]
+<sup>4</sup> Les principes régissant l’établissement des comptes (art. 54) s’appliquent par analogie.[^28]
 
 ###### Art. 20 Définitions (art. 30, 33, 35 et 36 LFC)
 
-<sup>1</sup> Le*crédit budgétaire*autorise l’unité administrative, aux fins indiquées et dans les limites du montant autorisé, à effectuer, durant l’exercice budgétaire, des dépenses courantes et à inscrire au débit des charges sans incidences financières.[^28]
+<sup>1</sup> Le*crédit budgétaire*autorise l’unité administrative, aux fins indiquées et dans les limites du montant autorisé, à effectuer, durant l’exercice budgétaire, des dépenses courantes et à inscrire au débit des charges sans incidences financières.[^29]
 
 <sup>2</sup> Le *crédit supplémentaire* est un crédit budgétaire autorisé ultérieurement au vote du budget.
 
-<sup>3</sup> Le *crédit de programme* est un crédit budgétaire dont l’affectation n’est définie qu’en termes généraux; il est notamment destiné à assurer l’exécution d’engagements nombreux, à financer l’acquisition de matériel par les services centraux d’achat ou à faciliter la gestion des crédits.[^29]
+<sup>3</sup> Le *crédit de programme* est un crédit budgétaire dont l’affectation n’est définie qu’en termes généraux; il est notamment destiné à assurer l’exécution d’engagements nombreux, à financer l’acquisition de matériel par les services centraux d’achat ou à faciliter la gestion des crédits.[^30]
 
-<sup>4</sup> La *cession de crédit* est l’attribution à certaines unités administratives, par le Conseil fédéral ou un service désigné par lui, de crédits partiels à faire valoir sur un crédit de programme.[^30]
+<sup>4</sup> La *cession de crédit* est l’attribution à certaines unités administratives, par le Conseil fédéral ou un service désigné par lui, de crédits partiels à faire valoir sur un crédit de programme.[^31]
 
 <sup>5</sup> Le *transfert de crédit* correspond à l’autorisation, donnée expressément au Conseil fédéral par le biais des décisions concernant le budget et ses suppléments, d’augmenter un crédit budgétaire aux dépens d’un autre.
 
 <sup>6</sup> Le *dépassement de crédit* est l’utilisation d’un crédit budgétaire ou d’un crédit supplémentaire au-delà du montant autorisé par l’Assemblée fédérale.
 
-<sup>7</sup> Le *report de crédit* permet au Conseil fédéral de reporter à l’année suivante des crédits budgétaires ouverts par l’Assemblée fédérale qui n’ont pas été entièrement utilisés.[^31]
+<sup>7</sup> Le *report de crédit* permet au Conseil fédéral de reporter à l’année suivante des crédits budgétaires ouverts par l’Assemblée fédérale qui n’ont pas été entièrement utilisés.[^32]
 
 ###### Art. 21 Évaluation et justification des demandes budgétaires (art. 32 LFC)
 
@@ -250,11 +251,11 @@ Les demandes des unités administratives doivent satisfaire aux exigences suivan
 - c. elles doivent indiquer les bases de calcul et les causes d’incertitude;
 - d. elles doivent consigner l’ensemble des charges et des dépenses d’investissement attendues lorsque des projets s’étendent au-delà de l’exercice budgétaire.
 
-<sup>2</sup> Les demandes relatives aux enveloppes budgétaires et aux crédits ponctuels contiennent les informations prévues par les art. 27*b* et 27*d*.[^32]
+<sup>2</sup> Les demandes relatives aux enveloppes budgétaires et aux crédits ponctuels contiennent les informations prévues par les art. 27*b* et 27*d*.[^33]
 
 ###### Art. 22 Examen des demandes budgétaires (art. 32 et 58 LFC)
 
-<sup>1</sup> L’Administration des finances, le secteur TNI de la ChF et l’OFPER vérifient si les demandes budgétaires des unités administratives sont conformes aux principes mentionnés à l’art. 12, al. 4, LFC, ainsi qu’aux directives et exigences au sens des art. 18 et 21.[^33]
+<sup>1</sup> L’Administration des finances, le secteur TNI de la ChF et l’OFPER vérifient si les demandes budgétaires des unités administratives sont conformes aux principes mentionnés à l’art. 12, al. 4, LFC, ainsi qu’aux directives et exigences au sens des art. 18 et 21.[^34]
 
 <sup>2</sup> Ils s’emploient à éliminer les divergences autant que possible directement avec les unités administratives, en tenant compte de l’avis des départements. Si des divergences subsistent, le Conseil fédéral statue à leur endroit.
 
@@ -268,27 +269,27 @@ Les demandes des unités administratives doivent satisfaire aux exigences suivan
 
 <sup>1</sup> Le Conseil fédéral soumet les demandes de crédits supplémentaires à l’Assemblée fédérale lors de la session d’été (premier supplément) ou de la session d’hiver (second supplément).
 
-<sup>2</sup> Avec l’assentiment préalable de la Délégation des finances, le Conseil fédéral autorise les charges et les dépenses d’investissement urgentes sous la forme de crédits provisoires, sous réserve de l’art. 36, al. 1, LFC.[^34]
+<sup>2</sup> Avec l’assentiment préalable de la Délégation des finances, le Conseil fédéral autorise les charges et les dépenses d’investissement urgentes sous la forme de crédits provisoires, sous réserve de l’art. 36, al. 1, LFC.[^35]
 
-###### Art. 25[^35] Urgence (art. 34 LFC)
+###### Art. 25[^36] Urgence (art. 34 LFC)
 
 Un crédit provisoire n’est ouvert que si la décision concernant des charges ou des dépenses d’investissement ne peut être ajournée jusqu’à l’approbation d’un crédit supplémentaire.
 
-###### Art. 26 Report de crédits (art. 37 LFC)[^36]
+###### Art. 26 Report de crédits (art. 37 LFC)[^37]
 
 <sup>1</sup> Les reports de crédits sont en règle générale décidés par le Conseil fédéral lors de l’adoption des messages sur les deux suppléments budgétaires.
 
-<sup>2</sup> Le Conseil fédéral reprend telles quelles les demandes de l’Assemblée fédérale, des tribunaux fédéraux, du Contrôle des finances, du Ministère public de la Confédération et de l’Autorité de surveillance du Ministère public de la Confédération portant sur le report de crédits approuvés avec leurs budgets.[^37]
+<sup>2</sup> Le Conseil fédéral reprend telles quelles les demandes de l’Assemblée fédérale, des tribunaux fédéraux, du Contrôle des finances, du Ministère public de la Confédération, de l’Autorité de surveillance du Ministère public de la Confédération et du PFPDT portant sur le report de crédits approuvés avec leurs budgets.[^38]
 
 <sup>3</sup> Si la rallonge nécessaire est supérieure à l’éventuel solde non utilisé de l’exercice précédent, il y a lieu de solliciter un crédit supplémentaire pour la totalité du montant.
 
 <sup>4</sup> Le solde non utilisé reporté peut être affecté l’année suivante uniquement au projet auquel il était destiné.
 
-###### Art. 27 Procédure applicable aux crédits supplémentaires, aux reports de crédits et aux dépassements de crédits (art. 33 à 37 LFC)[^38]
+###### Art. 27 Procédure applicable aux crédits supplémentaires, aux reports de crédits et aux dépassements de crédits (art. 33 à 37 LFC)[^39]
 
 <sup>1</sup> Lorsqu’un crédit budgétaire ne suffit pas à financer une charge ou une dépense d’investissement inéluctable, l’unité administrative sollicite sans tarder un crédit supplémentaire, un report de crédit ou un dépassement de crédit.
 
-<sup>1bis</sup> Si la rallonge nécessaire est supérieure au dépassement de crédit autorisé selon l’art. 36, al. 2, LFC, il y a lieu de solliciter un crédit supplémentaire pour la totalité du montant.[^39]
+<sup>1bis</sup> Si la rallonge nécessaire est supérieure au dépassement de crédit autorisé selon l’art. 36, al. 2, LFC, il y a lieu de solliciter un crédit supplémentaire pour la totalité du montant.[^40]
 
 <sup>2</sup>
 
@@ -298,13 +299,13 @@ Le crédit est dûment justifié dans la demande, laquelle expose en outre les p
 - b. tout retard entraînerait de graves inconvénients;
 - c. le paiement ne saurait être ajourné jusqu’au prochain budget.
 
-<sup>3</sup> En cas de demande de crédit provisoire, l’urgence doit être dûment attestée.[^40]
+<sup>3</sup> En cas de demande de crédit provisoire, l’urgence doit être dûment attestée.[^41]
 
-<sup>4</sup> Lors de la clôture des comptes, les unités administratives doivent justifier les dépassements de crédits fondés sur l’art. 36 LFC.[^41]
+<sup>4</sup> Lors de la clôture des comptes, les unités administratives doivent justifier les dépassements de crédits fondés sur l’art. 36 LFC.[^42]
 
 <sup>5</sup> Les demandes sont adressées à l’Administration des finances.
 
-## Section 4[^42] Charges et investissements de l’administration
+## Section 4[^43] Charges et investissements de l’administration
 
 ###### Art. 27a Enveloppes budgétaires (art. 30a, al. 2 et 3 LFC)
 
@@ -389,7 +390,7 @@ Sont indiqués en particulier pour chaque groupe de prestations:
 
 <sup>2</sup> Les réserves générales peuvent être utilisées pour financer les projets et les mesures qui doivent être particulièrement encouragés en vertu du budget, du plan financier et de la convention de prestations ou qui font parties des tâches entrant dans le cadre du mandat de base de l’office concerné.
 
-###### Art. 27i[^43] Directives complémentaires (art. 30a et 32a LFC)
+###### Art. 27i[^44] Directives complémentaires (art. 30a et 32a LFC)
 
 L’Administration des finances édicte des directives complémentaires concernant les art. 27*a* à 27*h*. Elle édicte les directives concernant les art. 27*d* et 27*e* en accord avec l’OFPER et le secteur TNI de la ChF.
 
@@ -414,15 +415,15 @@ Les principes suivants régissent la tenue des comptes:
 La comptabilisation doit avoir lieu:
 
 - a. pour les livraisons de marchandises et les prestations de service: pendant la période comptable où la marchandise est livrée ou la prestation fournie;
-- b.[^44] …
-- c.[^45] pour les impôts: pendant la période comptable où naît l’obligation;
+- b.[^45] …
+- c.[^46] pour les impôts: pendant la période comptable où naît l’obligation;
 - d. pour les subventions: pendant la période comptable où naît l’obligation de verser la subvention.
 
 ###### Art. 30 Remboursements (art. 38 LFC)
 
 Le remboursement de charges ou de dépenses d’investissement remontant aux exercices antérieurs est comptabilisé par les unités administratives comme revenu ou comme recette d’investissement. L’Administration des finances peut, dans des cas justifiés, autoriser la compensation dans le crédit correspondant.
 
-###### Art. 31[^46] Conservation des livres et des pièces comptables (art. 38 LFC)
+###### Art. 31[^47] Conservation des livres et des pièces comptables (art. 38 LFC)
 
 <sup>1</sup> Les unités administratives conservent les livres et les pièces comptables pendant dix ans. Ce délai court à compter de la fin de l’exercice. Les obligations de conservation prévues dans des lois spéciales sont réservées.
 
@@ -446,7 +447,7 @@ La structure du plan comptable de la Confédération (plan comptable général) 
 
 <sup>1</sup> Les unités administratives tiennent un inventaire comptable et un inventaire matériel et les tiennent à jour.
 
-<sup>2</sup> L’inventaire comptable indique les immobilisations et les stocks inscrits à l’actif, tandis que l’inventaire matériel contient les immobilisations et les stocks non inscrits à l’actif.[^47]
+<sup>2</sup> L’inventaire comptable indique les immobilisations et les stocks inscrits à l’actif, tandis que l’inventaire matériel contient les immobilisations et les stocks non inscrits à l’actif.[^48]
 
 <sup>3</sup> Un inventaire matériel est en règle générale tenu pour les collections et les objets d’art.
 
@@ -464,9 +465,9 @@ L’inventaire matériel et l’inventaire comptable des biens immobiliers indiq
 
 <sup>2</sup> L’Administration des finances édicte les directives nécessaires en accord avec le Contrôle des finances et après consultation des départements.
 
-<sup>3</sup> Les directeurs des unités administratives sont responsables de l’introduction, de l’utilisation et du pilotage d’un système de contrôle interne approprié dans leur domaine de compétence.[^48]
+<sup>3</sup> Les directeurs des unités administratives sont responsables de l’introduction, de l’utilisation et du pilotage d’un système de contrôle interne approprié dans leur domaine de compétence.[^49]
 
-###### Art. 37[^49] Signature (art. 39 LFC)
+###### Art. 37[^50] Signature (art. 39 LFC)
 
 <sup>1</sup> L’approbation de pièces comptables et l’autorisation de paiements requièrent deux signatures. L’Administration fédérale des finances (AFF) peut, en accord avec le Contrôle des finances, autoriser des dérogations.
 
@@ -484,9 +485,9 @@ L’approbation et l’autorisation données par voie électronique sont assimil
 
 <sup>5</sup> Les directeurs des unités administratives sont responsables de l’application des règles prévues dans le présent article et dans les directives de AFF. Cette application doit correspondre à l’attribution des tâches et des compétences de l’unité administrative.
 
-###### Art. 37a et 37b[^50]
+###### Art. 37a et 37b[^51]
 
-###### Art. 38[^51]
+###### Art. 38[^52]
 
 ###### Art. 39 Signature et confirmation des comptes annuels (art. 39 LFC)
 
@@ -519,11 +520,11 @@ L’Administration des finances peut autoriser une imputation des prestations av
 - c. ont un caractère commercial.
 - [tab] <sup>2</sup> Elle fixe dans un catalogue les prestations pouvant être imputées.
 
-<sup>3</sup> La prestation est calculée selon la méthode des coûts complets. Si elle est fournie à des tiers contre rémunération, le même prix s’applique lors de l’imputation interne des prestations. Les coûts liés à l’utilisation des bâtiments sont calculés en règle générale aux conditions du marché.[^52]
+<sup>3</sup> La prestation est calculée selon la méthode des coûts complets. Si elle est fournie à des tiers contre rémunération, le même prix s’applique lors de l’imputation interne des prestations. Les coûts liés à l’utilisation des bâtiments sont calculés en règle générale aux conditions du marché.[^53]
 
-<sup>4</sup> L’AFF peut accorder des dérogations au calcul fondé sur les coûts complets durant le lancement de la prestation, si l’unité administrative fournissant la prestation démontre que celle-ci permettra de réaliser des économies de gamme ou d’échelle. L’AFF règle les détails dans des directives.[^53]
+<sup>4</sup> L’AFF peut accorder des dérogations au calcul fondé sur les coûts complets durant le lancement de la prestation, si l’unité administrative fournissant la prestation démontre que celle-ci permettra de réaliser des économies de gamme ou d’échelle. L’AFF règle les détails dans des directives.[^54]
 
-## Section 5[^54] Traitement des données personnelles
+## Section 5[^55] Traitement des données personnelles
 
 ###### Art. 42 Autorisation et objectif
 
@@ -531,7 +532,7 @@ L’Administration des finances peut autoriser une imputation des prestations av
 
 <sup>2</sup>
 
-Le traitement des données personnelles sert à exécuter les tâches assignées par la présente ordonnance, par l’ordonnance du 24 octobre 2012 sur l’organisation des marchés publics de l’administration fédérale[^55] et par l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération[^56], en particulier:
+Le traitement des données personnelles sert à exécuter les tâches assignées par la présente ordonnance, par l’ordonnance du 24 octobre 2012 sur l’organisation des marchés publics de l’administration fédérale[^56] et par l’ordonnance du 5 décembre 2008 concernant la gestion de l’immobilier et la logistique de la Confédération[^57], en particulier:
 
 - a. l’établissement du compte d’État et la gestion des finances de la Confédération;
 - b. la tenue de la comptabilité et l’exécution des opérations de paiement et de l’encaissement;
@@ -555,7 +556,7 @@ Si l’accomplissement des tâches l’exige, il est possible de traiter les don
 - g. les informations sur la diffusion de publications fédérales et d’imprimés;
 - h. les informations sur le conditionnement et l’édition de données de la Confédération.
 
-<sup>2</sup> Les données personnelles des employés de l’administration fédérale mentionnées à l’al. 1 peuvent être extraites du système d’information pour la gestion des données du personnel.[^57]
+<sup>2</sup> Les données personnelles des employés de l’administration fédérale mentionnées à l’al. 1 peuvent être extraites du système d’information pour la gestion des données du personnel.[^58]
 
 ###### Art. 44 Unités administratives chargées du traitement des données
 
@@ -584,7 +585,7 @@ Toutes les unités administratives de la Confédération:
 
 <sup>1</sup> La communication des données personnelles prévue à l’art. 43 a lieu dans la mesure où celle-ci est requise pour l’exécution des opérations de paiement et de l’encaissement prévue par la présente ordonnance.
 
-<sup>2</sup> Au demeurant, la communication des données des employés de l’administration fédérale à d’autres systèmes d’information est soumise aux conditions énumérées à l’art. 34 de l’ordonnance du 22 novembre 2017 concernant la protection des données personnelles du personnel de la Confédération[^58].[^59]
+<sup>2</sup> Au demeurant, la communication des données des employés de l’administration fédérale à d’autres systèmes d’information est soumise aux conditions énumérées à l’art. 34 de l’ordonnance du 22 novembre 2017 concernant la protection des données personnelles du personnel de la Confédération[^59].[^60]
 
 ###### Art. 48
 
@@ -603,7 +604,7 @@ Les sûretés sont fournies sous forme:
 - a. de dépôts en espèces;
 - b. de cautionnements solidaires;
 - c. de garanties bancaires;
-- d.[^60] de cédules hypothécaires et d’hypothèques;
+- d.[^61] de cédules hypothécaires et d’hypothèques;
 - e. de polices d’assurance sur la vie ayant une valeur de rachat;
 - f. d’obligations cotées, libellées en francs, de débiteurs suisses, ou d’obligations de caisse émises par des banques suisses.
 
@@ -624,7 +625,7 @@ L’Administration des finances édicte des directives sur:
 - a. la conclusion de contrats d’assurance dans des cas particuliers;
 - b. la prise en charge contractuelle de la responsabilité civile pour les dommages à des tiers;
 - c. l’indemnisation volontaire pour des dommages matériels que des agents fédéraux subissent dans le cadre de l’exercice de leurs fonctions;
-- d.[^61] le règlement financier de dommages corporels, matériels et pécuniaires.
+- d.[^62] le règlement financier de dommages corporels, matériels et pécuniaires.
 
 <sup>4</sup> Elle coordonne l’établissement des rapports destinés au Conseil fédéral.
 
@@ -640,39 +641,39 @@ L’Administration des finances édicte des directives sur:
 
 <sup>2</sup> L’Administration des finances règle les détails dans des directives.
 
-###### Art. 52a[^62]
+###### Art. 52a[^63]
 
 # Chapitre 4 Établissement des comptes
 
 ## Section 1 Normes et principes
 
-###### Art. 53[^63] Normes (art. 10 et 48 LFC)
+###### Art. 53[^64] Normes (art. 10 et 48 LFC)
 
-<sup>1</sup> L’établissement des comptes est régi par les normes comptables internationales pour le secteur public (*International Public Sector Accounting Standards*, IPSAS)[^64].
+<sup>1</sup> L’établissement des comptes est régi par les normes comptables internationales pour le secteur public (*International Public Sector Accounting Standards*, IPSAS)[^65].
 
 <sup>2</sup> Les principales dérogations aux IPSAS sont réglées dans l’annexe 2 et motivées dans l’annexe des comptes annuels.
 
-###### Art. 54[^65]
+###### Art. 54[^66]
 
 ## Section 2 …
 
-###### Art. 55 à 60[^66]
+###### Art. 55 à 60[^67]
 
 ## Section 3 Modes de financement spéciaux
 
-###### Art. 61[^67] Fonds spéciaux (art. 52 LFC)
+###### Art. 61[^68] Fonds spéciaux (art. 52 LFC)
 
 <sup>1</sup> Les fonds spéciaux sont inscrits au bilan sous le capital propre lorsque l’unité administrative compétente peut exercer une influence sur les modalités ou le moment d’utilisation des moyens financiers.
 
 <sup>2</sup> Dans les autres cas, ils sont inscrits au bilan sous les capitaux de tiers.
 
-###### Art. 62[^68] Financements spéciaux (art. 53 LFC)
+###### Art. 62[^69] Financements spéciaux (art. 53 LFC)
 
 <sup>1</sup> Les financements spéciaux sont inscrits au bilan sous le capital propre lorsque l’unité administrative compétente peut exercer une influence sur les modalités ou le moment d’utilisation des moyens financiers.
 
 <sup>2</sup> Dans les autres cas, ils sont inscrits au bilan sous les capitaux de tiers.
 
-###### Art. 63[^69]
+###### Art. 63[^70]
 
 ###### Art. 64 Libéralités
 
@@ -690,11 +691,11 @@ S’agissant des libéralités qui ne ressortissent pas au Département des fina
 
 ## Section 4 …
 
-###### Art. 64a[^70]
+###### Art. 64a[^71]
 
-###### Art. 64a<sup>bis</sup>[^71]
+###### Art. 64a<sup>bis</sup>[^72]
 
-###### Art. 64b à 64d[^72]
+###### Art. 64b à 64d[^73]
 
 # Chapitre 5 Tâches et compétences de l’administration fédérale
 
@@ -704,11 +705,11 @@ S’agissant des libéralités qui ne ressortissent pas au Département des fina
 
 <sup>1</sup> L’Administration des finances assure la totalité des opérations de paiement de la Confédération. Elle peut accorder des dérogations.
 
-<sup>2</sup> …[^73]
+<sup>2</sup> …[^74]
 
 <sup>3</sup> Les unités administratives sont tenues de s’acquitter dans les délais de leurs obligations de paiement.
 
-###### Art. 65a[^74]
+###### Art. 65a[^75]
 
 ###### Art. 66 Tenue de caisses (art. 57 et 59, al. 1, LFC)
 
@@ -722,7 +723,7 @@ S’agissant des libéralités qui ne ressortissent pas au Département des fina
 
 ###### Art. 67 Délais de paiement et mises en demeure (art. 57 LFC)
 
-Les délais de paiement et les mises en demeure sont régis par l’art. 12, al. 2 à 4, de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^75].
+Les délais de paiement et les mises en demeure sont régis par l’art. 12, al. 2 à 4, de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^76].
 
 ###### Art. 68 Office central d’encaissement (art. 59 LFC)
 
@@ -748,7 +749,7 @@ Les délais de paiement et les mises en demeure sont régis par l’art. 12, al.
 
 <sup>2</sup> Elle fixe les taux d’intérêt applicables aux fonds spéciaux et aux autres avoirs placés auprès de la Confédération, à moins qu’ils ne soient fixés par voie législative, réglementaire ou contractuelle. Elle tient compte, ce faisant, de l’état du marché ainsi que de la nature et de la durée des avoirs.
 
-###### Art. 70a[^76] Risques de change (art. 60 LFC)
+###### Art. 70a[^77] Risques de change (art. 60 LFC)
 
 <sup>1</sup>
 
@@ -772,7 +773,7 @@ En règle générale, lorsqu’en raison d’un crédit d’engagement, des paie
 
 <sup>3</sup> Les titres doivent être encaissés dans les vingt ans, les coupons d’intérêts dans les dix ans, qui suivent l’échéance.
 
-###### Art. 72[^77] Activité commerciale de la Caisse d’épargne du personnel fédéral (art. 60a, al. 1, LFC)
+###### Art. 72[^78] Activité commerciale de la Caisse d’épargne du personnel fédéral (art. 60a, al. 1, LFC)
 
 <sup>1</sup>
 
@@ -784,7 +785,7 @@ Le Département des finances règle dans une ordonnance les principes applicable
 
 <sup>2</sup> L’Administration des finances fixe les conditions générales.
 
-###### Art. 72a[^78] Personnes autorisées à détenir un compte (art. 60a, al. 3, LFC)
+###### Art. 72a[^79] Personnes autorisées à détenir un compte (art. 60a, al. 3, LFC)
 
 <sup>1</sup>
 
@@ -792,7 +793,7 @@ La CEPF peut gérer des comptes pour:
 
 - a. les employés de l’administration fédérale, des Services du Parlement et des tribunaux fédéraux;
 - b. les employés du Ministère public de la Confédération et du secrétariat de l’Autorité de surveillance du Ministère public de la Confédération;
-- c. les magistrats de la Confédération au sens de la loi fédérale du 6 octobre 1989 concernant les traitements et la prévoyance professionnelle des magistrats[^79];
+- c. les magistrats de la Confédération au sens de la loi fédérale du 6 octobre 1989 concernant les traitements et la prévoyance professionnelle des magistrats[^80];
 - d. d’autres personnes proches de la Confédération;
 - e. les personnes qui perçoivent une rente ou une retraite de PUBLICA sur la base de l’une des relations avec la Confédération mentionnées aux let. a à d;
 - f. les personnes qui exercent une fonction de décideur au sein d’une autorité de surveillance fédérale dans le domaine des marchés financiers;
@@ -806,7 +807,7 @@ La CEPF ne gère pas de compte pour:
 - c. les personnes recrutées et employées à l’étranger;
 - d. les personnes en congé à long terme;
 - e. les personnes engagées pour une durée déterminée;
-- f.[^80] les personnes domiciliées à l’étranger.
+- f.[^81] les personnes domiciliées à l’étranger.
 
 <sup>2bis</sup>
 
@@ -814,11 +815,11 @@ Les personnes visées à l’al. 2, let. d et f, restent autorisées à entreten
 
 - a. sont affectées à l’étranger par la Confédération;
 - b. sont en congé pour un engagement dans une organisation internationale, ou
-- c. sont en congé pour accompagner à l’étranger une personne visée à la let. a ou b.[^81]
+- c. sont en congé pour accompagner à l’étranger une personne visée à la let. a ou b.[^82]
 
 <sup>3</sup> Le département des finances précise le cercle des personnes pour lesquelles la CEPF peut gérer des comptes.
 
-###### Art. 72b[^82] Résiliation de la relation de compte (art. 60b LFC)
+###### Art. 72b[^83] Résiliation de la relation de compte (art. 60b LFC)
 
 <sup>1</sup> La CEPF résilie la relation de compte en particulier si une personne n’est plus autorisée à détenir un compte à la CEPF.
 
@@ -826,11 +827,11 @@ Les personnes visées à l’al. 2, let. d et f, restent autorisées à entreten
 
 <sup>3</sup> Si la relation de compte ne peut pas être résiliée, la CEPF applique l’art. 60*b,* al. 4, LFC.
 
-###### Art. 72c[^83] Organe de révision de la CEPF
+###### Art. 72c[^84] Organe de révision de la CEPF
 
 Le Contrôle fédéral des finances est l’organe de révision externe.
 
-###### Art. 72d[^84] Protection des données à la CEPF (art. 60c, al. 6, LFC)
+###### Art. 72d[^85] Protection des données à la CEPF (art. 60c, al. 6, LFC)
 
 <sup>1</sup>
 
@@ -871,33 +872,33 @@ La CEPF traite, sur papier et dans un système d’information, les données sui
 Elle édicte des directives, notamment:
 
 - a. sur la procédure applicable aux demandes budgétaires (art. 18, al. 3);
-- a<sup>bis</sup>.[^85] sur le pilotage et les rapports des domaines propres des unités administratives (art. 27*i*);
-- a<sup>ter</sup>.[^86] sur la conservation des livres et des pièces comptables (art. 31);
+- a<sup>bis</sup>.[^86] sur le pilotage et les rapports des domaines propres des unités administratives (art. 27*i*);
+- a<sup>ter</sup>.[^87] sur la conservation des livres et des pièces comptables (art. 31);
 - b. sur l’aménagement de la gestion financière et de la comptabilité des unités administratives (art. 32, al. 2);
 - c. sur le plan comptable (art. 33);
 - d. sur la tenue des inventaires et les exceptions à l’obligation de tenir un inventaire (art. 34);
 - e. sur le système de contrôle interne (art. 36, al. 2);
-- f.[^87] sur la signature (art. 37);
+- f.[^88] sur la signature (art. 37);
 - g. sur les paiements entre les unités administratives (art. 41);
-- h.[^88] ...
+- h.[^89] …
 - i. sur les exigences formelles en matière de fourniture et d’administration des sûretés (art. 49);
 - j. sur la prise en charge des risques et le règlement des sinistres (art. 50, al. 3);
-- k.[^89] sur la conclusion de contrats de *leasing* (art. 52, al. 2);
-- l.[^90] sur l’établissement du bilan et l’évaluation, la présentation et le compte consolidé (art. 53);
-- m. à o.[^91] …
-- [tab] o<sup>bis</sup>.[^92]…
+- k.[^90] sur la conclusion de contrats de *leasing* (art. 52, al. 2);
+- l.[^91] sur l’établissement du bilan et l’évaluation, la présentation et le compte consolidé (art. 53);
+- m. à o.[^92] …
+- [tab] o<sup>bis</sup>.[^93]…
 - p. sur l’encaissement et l’exécution forcée (art. 67 à 69);
-- q.[^93] sur l’assurance contre les risques de change (art. 70*a*).
+- q.[^94] sur l’assurance contre les risques de change (art. 70*a*).
 
 ###### Art. 76 Abrogation du droit en vigueur
 
-L’ordonnance du 11 juin 1990 sur les finances de la Confédération[^94] est abrogée.
+L’ordonnance du 11 juin 1990 sur les finances de la Confédération[^95] est abrogée.
 
 ###### Art. 77 Modification du droit en vigueur
 
-...[^95]
+…[^96]
 
-###### Art. 78[^96] Disposition transitoire relative à la modification du 22 novembre 2017
+###### Art. 78[^97] Disposition transitoire relative à la modification du 22 novembre 2017
 
 La CEPF résilie les relations de compte des détenteurs non domiciliés en Suisse (art. 72*a*, al. 2, let. f) dans les douze mois qui suivent l’entrée en vigueur de la présente modification. Si elle ne peut résilier une relation de compte, elle ne fournit plus aucune prestation au plus tard un an après l’entrée en vigueur de la présente modification. Elle peut convertir le compte en compte non rémunéré.
 
@@ -940,97 +941,98 @@ Annexe 3
 
 [^1]: RS 611.0
 [^2]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^3]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^4]: RS 171.10
-[^5]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1387).
-[^6]: Abrogée par l’art. 39 ch. 2 de l’O du 5 déc. 2014 sur les finances et la comptabilité du domaine des EPF, avec effet au 1er janv. 2015 (RO 2014 4579).
-[^7]: Abrogée par l’annexe 2 ch. II 6 de l’O du 15 sept. 2017 sur l’alcool, avec effet au 1er janv. 2018 (RO 2017 5161).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^9]: Introduite par le ch. I de l’O du 5 déc. 2008 (RO 2008 6455). Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6747).
-[^10]: Abrogé par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2015 4019).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^3]: Introduite par l’annexe 2 ch. II 68 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^5]: RS 171.10
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 68 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^7]: Abrogée par l’art. 39 ch. 2 de l’O du 5 déc. 2014 sur les finances et la comptabilité du domaine des EPF, avec effet au 1er janv. 2015 (RO 2014 4579).
+[^8]: Abrogée par l’annexe 2 ch. II 6 de l’O du 15 sept. 2017 sur l’alcool, avec effet au 1er janv. 2018 (RO 2017 5161).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^10]: Introduite par le ch. I de l’O du 5 déc. 2008 (RO 2008 6455). Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6747).
+[^11]: Abrogé par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2015 4019).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^13]: RS 171.10
-[^14]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^15]: Abrogés par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2015 4019).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^14]: RS 171.10
+[^15]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^16]: Abrogés par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2015 4019).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^18]: Introduit par le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^19]: RS 611.051
-[^20]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6747).
-[^23]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er mai 2011 (RO 2011 1387).
-[^24]: Nouvelle teneur selon l’annexe ch. 16 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^19]: Introduit par le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^20]: RS 611.051
+[^21]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6747).
+[^24]: Abrogé par le ch. I de l’O du 11 mars 2011, avec effet au 1er mai 2011 (RO 2011 1387).
+[^25]: Nouvelle teneur selon l’annexe ch. 16 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^27]: Introduit par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^28]: Introduit par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
 [^30]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^31]: Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6455).
-[^32]: Introduit par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^33]: Nouvelle teneur selon l’annexe ch. 16 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1387).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1387).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^39]: Introduit par le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1387).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^42]: Introduite par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^43]: Nouvelle teneur selon l’annexe ch. 16 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^44]: Abrogée par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^32]: Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6455).
+[^33]: Introduit par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^34]: Nouvelle teneur selon l’annexe ch. 16 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1387).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^38]: Nouvelle teneur selon l’annexe 2 ch. II 68 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^40]: Introduit par le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1387).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^43]: Introduite par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^44]: Nouvelle teneur selon l’annexe ch. 16 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^45]: Abrogée par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6455).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6455).
 [^49]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^50]: Introduits par le ch. I de l’O du 5 déc. 2008 (RO 2008 6455). Abrogés par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
-[^51]: Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^53]: Introduit par le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^55]: RS 172.056.15
-[^56]: RS 172.010.21
-[^57]: Nouvelle teneur selon l’annexe 8 ch. II 5 de l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2018 (RO 2017 7271).
-[^58]: RS 172.220.111.4
-[^59]: Nouvelle teneur selon l’annexe 8 ch. II 5 de l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2018 (RO 2017 7271).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6455).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^62]: Introduit par le ch. I de l’O du 5 déc. 2008 (RO 2008 6455). Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^64]: www.ifac.org/public-sector
-[^65]: Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
-[^66]: Abrogés par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^51]: Introduits par le ch. I de l’O du 5 déc. 2008 (RO 2008 6455). Abrogés par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
+[^52]: Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^54]: Introduit par le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^56]: RS 172.056.15
+[^57]: RS 172.010.21
+[^58]: Nouvelle teneur selon l’annexe 8 ch. II 5 de l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2018 (RO 2017 7271).
+[^59]: RS 172.220.111.4
+[^60]: Nouvelle teneur selon l’annexe 8 ch. II 5 de l’O du 22 nov. 2017 concernant la protection des données personnelles du personnel de la Confédération, en vigueur depuis le 1er janv. 2018 (RO 2017 7271).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6455).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^63]: Introduit par le ch. I de l’O du 5 déc. 2008 (RO 2008 6455). Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^65]: www.ifac.org/public-sector
+[^66]: Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
+[^67]: Abrogés par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
 [^68]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^69]: Abrogé par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2015 4019).
-[^70]: Introduit par le ch. I de l’O du 5 déc. 2008 (RO 2008 6455). Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
-[^71]: Introduit par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale) (RO 2015 4019). Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
-[^72]: Introduits par le ch. I de l’O du 5 déc. 2008 (RO 2008 6455). Abrogés par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
-[^73]: Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
-[^74]: Introduit par le ch. I de l’O du 21 mars 2012 (RO 2012 1599). Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
-[^75]: RS 172.041.1
-[^76]: Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6455).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^78]: Introduit par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^79]: RS 172.121
-[^80]: Introduite par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6747).
-[^81]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6747).
-[^82]: Introduit par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^70]: Abrogé par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2015 4019).
+[^71]: Introduit par le ch. I de l’O du 5 déc. 2008 (RO 2008 6455). Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
+[^72]: Introduit par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale) (RO 2015 4019). Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
+[^73]: Introduits par le ch. I de l’O du 5 déc. 2008 (RO 2008 6455). Abrogés par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
+[^74]: Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
+[^75]: Introduit par le ch. I de l’O du 21 mars 2012 (RO 2012 1599). Abrogé par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
+[^76]: RS 172.041.1
+[^77]: Introduit par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6455).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^79]: Introduit par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^80]: RS 172.121
+[^81]: Introduite par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6747).
+[^82]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6747).
 [^83]: Introduit par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
 [^84]: Introduit par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^85]: Introduite par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
-[^86]: Introduite par le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^87]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^88]: Abrogée par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2015 4019).
-[^89]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^85]: Introduit par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^86]: Introduite par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), en vigueur depuis le 1er janv. 2016 (RO 2015 4019).
+[^87]: Introduite par le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^88]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^89]: Abrogée par le ch. I de l’O du 14 oct. 2015 (Optimisation du nouveau modèle comptable de la Confédération et nouveau modèle de gestion de l’administration fédérale), avec effet au 1er janv. 2016 (RO 2015 4019).
 [^90]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
-[^91]: Abrogées par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
-[^92]: Introduite par le ch. I de l’O du 5 déc. 2008 (RO 2008 6455). Abrogée par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
-[^93]: Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6455).
-[^94]: [RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167 annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15]
-[^95]: La mod. peut être consultée au RO 2006 1295.
-[^96]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6747).
+[^91]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 807).
+[^92]: Abrogées par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
+[^93]: Introduite par le ch. I de l’O du 5 déc. 2008 (RO 2008 6455). Abrogée par le ch. I de l’O du 10 nov. 2021, avec effet au 1er janv. 2022 (RO 2021 807).
+[^94]: Introduite par le ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6455).
+[^95]: [RO 1990 996; 1993 820 annexe ch. 4; 1995 3204; 1996 2243 ch. I 42, 3043; 1999 1167 annexe ch. 5; 2000 198 art. 32 ch. 1; 2001 267 art. 33 ch. 2; 2003 537; 2004 4471 art. 15]
+[^96]: La mod. peut être consultée au RO 2006 1295.
+[^97]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6747).
