@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/585"
 title: "Loi du 17 décembre 2010 sur la poste (LPO)"
 short: "LPO"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20121001/fr/xml/fedlex-data-admin-ch-eli-cc-2012-585-20121001-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-585-20230901-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur la poste
 
 (LPO)
 
-du 17 décembre 2010 (Etat le 1<sup>er</sup> octobre 2012)
+du 17 décembre 2010 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -334,25 +334,25 @@ Si elle constate une infraction, elle peut:
 
 ###### Art. 26 Assistance administrative
 
-<sup>1</sup> La PostCom et les autres autorités chargées de l’exécution de la présente loi transmettent aux autres autorités de la Confédération et des cantons les données dont elles ont besoin pour accomplir les tâches qui leur incombent de par la loi. Cela concerne aussi les données sensibles et les profils de la personnalité acquis au cours de procédures administratives ou de procédures pénales administratives.
+<sup>1</sup> La PostCom et les autres autorités chargées de l’exécution de la présente loi transmettent aux autres autorités de la Confédération et des cantons les données dont celles-ci ont besoin pour accomplir les tâches qui leur incombent de par la loi, y compris les données sensibles acquises au cours de procédures administratives ou de procédures pénales administratives.[^8]
 
 <sup>2</sup>
 
-Sous réserve d’accords internationaux comportant des dispositions contraires, la PostCom ne peut transmettre de données à des autorités étrangères chargées de la surveillance dans le domaine postal, y compris des données sensibles et des profils de la personnalité acquis au cours de procédures administratives ou de procédures pénales administratives, qu’aux conditions suivantes:
+Sous réserve d’accords internationaux comportant des dispositions contraires, la PostCom ne peut transmettre des données à des autorités étrangères chargées de la surveillance dans le domaine postal, y compris des données sensibles acquises au cours de procédures administratives ou de procédures pénales administratives, qu’aux conditions suivantes:[^9]
 
 - a. les autorités concernées n’utilisent les données transmises qu’à des fins de surveillance des prestataires de services postaux ou d’observation du marché;
 - b. les autorités concernées sont liées par le secret de fonction ou le secret professionnel;
 - c. la PostCom a consenti préalablement à ce que les données soient transmises à d’autres autorités ou organes chargés de tâches de surveillance d’intérêt public, sauf s’il existe une autorisation générale prévue par un traité international.
 
-<sup>3</sup> Les services fédéraux et cantonaux sont tenus de participer aux investigations de la PostCom et de mettre à sa disposition les documents requis. Les données sensibles et les profils de la personnalité acquis au cours de procédures administratives ou de procédures pénales administratives en font partie.
+<sup>3</sup> Les services fédéraux et cantonaux sont tenus de participer aux investigations de la PostCom et de mettre à sa disposition les documents requis. Les données sensibles acquises au cours de procédures administratives ou de procédures pénales administratives en font partie.[^10]
 
 ###### Art. 27 Secret professionnel et secret d’affaires
 
 La PostCom est tenue au secret professionnel et au secret d’affaires.
 
-###### Art. 28 Traitement des données personnelles
+###### Art. 28[^11] Traitement de données personnelles
 
-En vue de l’accomplissement de leurs tâches légales, la PostCom et l’organe de conciliation peuvent traiter des profils de la personnalité et des données personnelles, y compris des données sensibles concernant des poursuites ou des sanctions pénales.
+En vue de l’accomplissement de leurs tâches légales, la PostCom et l’organe de conciliation peuvent traiter des données personnelles, y compris des données sensibles concernant des poursuites ou des sanctions pénales.
 
 ## Section 5 Organe de conciliation
 
@@ -391,7 +391,7 @@ Est puni d’une amende de 100 000 francs au plus quiconque:
 
 <sup>3</sup> Le Conseil fédéral peut prévoir des peines pouvant atteindre 10 000 francs pour les infractions aux dispositions d’exécution.
 
-<sup>4</sup> Les contraventions sont poursuivies et jugées par la PostCom conformément aux dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^8].
+<sup>4</sup> Les contraventions sont poursuivies et jugées par la PostCom conformément aux dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^12].
 
 # Chapitre 3 Services de paiement relevant du service universel
 
@@ -438,7 +438,7 @@ Il peut déléguer la compétence de conclure des accords portant sur des questi
 
 ###### Art. 37 Concessions fondées sur l’ancien droit
 
-<sup>1</sup> Les concessions que le Conseil fédéral a octroyées en vertu de l’art. 5 de la loi fédérale du 30 avril 1997 sur la poste[^9] restent valables jusqu’à leur échéance.
+<sup>1</sup> Les concessions que le Conseil fédéral a octroyées en vertu de l’art. 5 de la loi fédérale du 30 avril 1997 sur la poste[^13] restent valables jusqu’à leur échéance.
 
 <sup>2</sup> Les dispositions de la présente loi s’appliquent aux concessions fondées sur l’ancien droit, pour autant qu’elles ne soient pas en contradiction avec ces dernières.
 
@@ -460,7 +460,7 @@ La disposition de coordination figure dans l’annexe, au ch. II, ch. 5.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2012[^10]<br>L’art. 16, al. 7, entre en vigueur rétroactivement le 1<sup>er</sup> janvier 2012.
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2012[^14]<br>L’art. 16, al. 7, entre en vigueur rétroactivement le 1<sup>er</sup> janvier 2012.
 
 Annexe
 
@@ -470,13 +470,13 @@ Annexe
 
 I
 
-La loi fédérale du 30 avril 1997 sur la poste[^11] est abrogée.
+La loi fédérale du 30 avril 1997 sur la poste[^15] est abrogée.
 
 II
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-...[^12]
+...[^16]
 
 [^1]: RS 101
 [^2]: FF 2009 4649
@@ -485,8 +485,12 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^5]: RS 942.20
 [^6]: Al. en vigueur depuis le 1er janv. 2012.
 [^7]: RS 172.021
-[^8]: RS 313.0
-[^9]: [RO 1997 2452, 2003 4297]
-[^10]: ACF du 29 août 2012
-[^11]: [RO 1997 2452, 2000 2355 annexe ch. 23, 2003 4297, 2006 2197 annexe ch. 85, 2007 5645]
-[^12]: Les mod. peuvent être consultées au RO 2012 4993.
+[^8]: Nouvelle teneur selon l’annexe 1 ch. II 67 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^9]: Nouvelle teneur selon l’annexe 1 ch. II 67 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^10]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 67 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^11]: Nouvelle teneur selon l’annexe 1 ch. II 67 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^12]: RS 313.0
+[^13]: [RO 1997 2452, 2003 4297]
+[^14]: ACF du 29 août 2012
+[^15]: [RO 1997 2452, 2000 2355 annexe ch. 23, 2003 4297, 2006 2197 annexe ch. 85, 2007 5645]
+[^16]: Les mod. peuvent être consultées au RO 2012 4993.
