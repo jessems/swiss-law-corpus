@@ -4,8 +4,8 @@ sr: "360.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/29"
 title: "Verordnung vom 30. November 2001 über die Wahrnehmung kriminalpolizeilicher Aufgaben im Bundesamt für Polizei"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2002-29-20220601-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/29/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2002-29-20230901-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die Wahrnehmung kriminalpolizeilicher <br>Aufgaben im Bundesamt für Polizei
 
-vom 30. November 2001 (Stand am 1. Juni 2022)
+vom 30. November 2001 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -137,15 +137,15 @@ Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigte
 
 - a. den anderen Stellen von fedpol;
 - b. den Behörden, die für den Telefon-, Telegraphen- und Postverkehr zuständig sind, zur Anordnung und zum Vollzug der amtlichen Überwachung;
-- c. den Behörden anderer Länder, welche Strafverfolgungs- und Polizeifunktionen wahrnehmen, sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
-- d. den Internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen (namentlich EUROPOL und INTERPOL), sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
+- c.[^24] den Behörden anderer Länder, welche Strafverfolgungs- und Polizeifunktionen wahrnehmen: nach Massgabe von Artikel 13 Absatz 2 ZentG;
+- d.[^25] den Internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen (namentlich EUROPOL und INTERPOL): nach Massgabe von Artikel 13 Absatz 2 ZentG;
 - e. den Finanzbehörden des Bundes und der Kantone;
 - f. der Eidgenössischen Finanzverwaltung;
-- g. der Eidgenössischen Finanzmarktaufsicht[^24];
+- g. der Eidgenössischen Finanzmarktaufsicht[^26];
 - h. der Eidgenössischen Spielbankenkommission;
-- i. der Eidgenössischen Finanzmarktaufsicht[^25];
+- i. der Eidgenössischen Finanzmarktaufsicht[^27];
 - j. dem Staatssekretariat für Wirtschaft;
-- k. Bundesbehörden, die mit Personensicherheitsüberprüfungen und mit Schutzmassnahmen im Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS[^26] betraut sind;
+- k. Bundesbehörden, die mit Personensicherheitsüberprüfungen und mit Schutzmassnahmen im Sinne von Artikel 2 Absatz 4 Buchstaben c und d BWIS[^28] betraut sind;
 - l. dem Bundesamt für Zivilluftfahrt;
 - m. den Behörden, welche zuständig sind für den Erwerb von Grundstücken durch Personen im Ausland;
 - n. nichtstaatlichen Organisationen, namentlich solchen, die sich für die Bekämpfung der kommerziellen sexuellen Ausbeutung einsetzen, soweit es um die Verhinderung und Aufdeckung spezieller Kriminalitätsformen geht;
@@ -153,24 +153,22 @@ Die Bundeskriminalpolizei kann, soweit dies zur Erlangung der von ihr benötigte
 
 <sup>2</sup>
 
-Darüber hinaus kann die Bundeskriminalpolizei Personendaten folgenden Behörden unaufgefordert weitergeben, damit diese ihre gesetzlichen Aufgaben wahrnehmen können:[^27]
+Darüber hinaus kann die Bundeskriminalpolizei Personendaten folgenden Behörden unaufgefordert weitergeben, damit diese ihre gesetzlichen Aufgaben wahrnehmen können:[^29]
 
 - a. den anderen Stellen von fedpol;
-- b. den Behörden anderer Länder, welche Strafverfolgungsfunktionen wahrnehmen, für deren gerichtspolizeilichen Ermittlungen, sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
-- c. den internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen, namentlich EUROPOL und INTERPOL, für die Bearbeitung konkreter Fälle, sofern die Voraussetzungen nach Artikel 13 Absatz 2 ZentG erfüllt sind;
+- b.[^30] den Behörden anderer Länder, welche Strafverfolgungsfunktionen wahrnehmen, für deren gerichtspolizeilichen Ermittlungen: nach Massgabe von Artikel 13 Absatz 2 ZentG;
+- c.[^31] den internationalen Organisationen, welche Strafverfolgungs- und Polizeiaufgaben wahrnehmen, namentlich EUROPOL und INTERPOL, für die Bearbeitung konkreter Fälle: nach Massgabe von Artikel 13 Absatz 2 ZentG;
 - d. den Finanzbehörden des Bundes und der Kantone für deren gerichtspolizeilichen Ermittlungen im Fiskalbereich;
 - e. der Eidgenössischen Finanzverwaltung für deren verwaltungsstrafrechtlichen Verfahren;
-
-f.[^28] der Eidgenössischen Finanzmarktaufsicht zur Unterstützung von deren Aufsichtstätigkeit im Rahmen der Finanzmarktgesetze gemäss Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^29], soweit es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt werden oder ein solches in Gang setzen können;
-
+- f.[^32] der Eidgenössischen Finanzmarktaufsicht zur Unterstützung von deren Aufsichtstätigkeit im Rahmen der Finanzmarktgesetze gemäss Artikel 1 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^33], soweit es sich um gesicherte Informationen handelt, die für ein Verfahren benötigt werden oder ein solches in Gang setzen können;
 - g. der Eidgenössischen Spielbankenkommission zur Unterstützung ihrer Aufsichtstätigkeit im Rahmen der Glücksspielgesetzgebung;
-- h.[^30] …
-- i.[^31] den mit Personensicherheitsüberprüfungen und Schutzmassnahmen im Sinne von Artikel 2 Absatz 2 Buchstaben a und b BWIS[^32] betrauten Bundesbehörden für deren Abklärungen, soweit es sich um gesicherte Informationen handelt;
-- j.[^33] der zuständigen kantonalen Polizeistelle für Zuverlässigkeitsprüfungen nach den Artikeln 108*b*–108*e*des Luftfahrtgesetzes vom 21. Dezember 1948[^34] zur Abklärung des Sicherheitsrisikos, soweit es sich um gesicherte Informationen handelt.
+- h.[^34] …
+- i.[^35] den mit Personensicherheitsüberprüfungen und Schutzmassnahmen im Sinne von Artikel 2 Absatz 2 Buchstaben a und b BWIS[^36] betrauten Bundesbehörden für deren Abklärungen, soweit es sich um gesicherte Informationen handelt;
+- j.[^37] der zuständigen kantonalen Polizeistelle für Zuverlässigkeitsprüfungen nach den Artikeln 108*b*–108*e*des Luftfahrtgesetzes vom 21. Dezember 1948[^38] zur Abklärung des Sicherheitsrisikos, soweit es sich um gesicherte Informationen handelt.
 
-<sup>3</sup> Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten[^35] auf Verlangen alle Personendaten bekannt gegeben.
+<sup>3</sup> Zur Erfüllung ihrer Kontrollfunktionen werden den Aufsichtsbehörden des Bundes und der Kantone sowie dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten[^39] auf Verlangen alle Personendaten bekannt gegeben.
 
-<sup>4</sup> Sämtliche von der Bundeskriminalpolizei nicht mehr ständig benötigten Unterlagen werden gemäss Bundesgesetz vom 26. Juni 1998[^36] über die Archivierung dem Bundesarchiv zur Übernahme angeboten.
+<sup>4</sup> Sämtliche von der Bundeskriminalpolizei nicht mehr ständig benötigten Unterlagen werden gemäss Bundesgesetz vom 26. Juni 1998[^40] über die Archivierung dem Bundesarchiv zur Übernahme angeboten.
 
 ###### Art. 7 Beschränkungen der Datenweitergabe
 
@@ -184,7 +182,7 @@ f.[^28] der Eidgenössischen Finanzmarktaufsicht zur Unterstützung von deren Au
 
 ###### Art. 8 Polizeiverbindungsleute
 
-<sup>1</sup> Die Polizeiverbindungsleute werden im Empfangsstaat als diplomatische Attachés der Schweizer Botschaft angemeldet. Fachlich werden sie durch die Hauptabteilung Internationale Polizeikooperation geführt.[^37]
+<sup>1</sup> Die Polizeiverbindungsleute werden im Empfangsstaat als diplomatische Attachés der Schweizer Botschaft angemeldet. Fachlich werden sie durch die Hauptabteilung Internationale Polizeikooperation geführt.[^41]
 
 <sup>2</sup>
 
@@ -199,9 +197,9 @@ Sie haben insbesondere folgende Aufgaben:
 
 <sup>3</sup> Zur Erfüllung ihrer Aufgaben arbeiten sie im Rahmen von Artikel 13 Absatz 2 ZentG und Artikel 6 Absatz 2 Buchstaben a und b dieser Verordnung mit ausländischen Behörden zusammen. Für die Zusammenarbeit mit inländischen Behörden gelten die Artikel 4–7.
 
-<sup>3bis</sup> …[^38]
+<sup>3bis</sup> …[^42]
 
-<sup>4</sup> Das Eidgenössische Justiz- und Polizeidepartement ist zuständig für den Abschluss von Vereinbarungen mit dem Ausland über die Stationierung von Polizeiverbindungsleuten.[^39]
+<sup>4</sup> Das Eidgenössische Justiz- und Polizeidepartement ist zuständig für den Abschluss von Vereinbarungen mit dem Ausland über die Stationierung von Polizeiverbindungsleuten.[^43]
 
 ###### Art. 9 Meldepflicht im Bereich des organisierten Verbrechens
 
@@ -220,11 +218,11 @@ Zu melden sind die Eröffnung und Einstellung von Ermittlungsverfahren sowie kri
 
 ###### Art. 10 Meldepflicht im Bereich des unerlaubten Betäubungsmittelverkehrs
 
-<sup>1</sup> Meldepflichtig nach Artikel 10 ZentG sind die Strafverfolgungsbehörden, insbesondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden sowie die Organe der gerichtlichen Polizei der Kantone, die mit der Verfolgung von Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 1951[^40] befasst sind.
+<sup>1</sup> Meldepflichtig nach Artikel 10 ZentG sind die Strafverfolgungsbehörden, insbesondere die Staatsanwaltschaften, Untersuchungsrichter, Rechtshilfebehörden sowie die Organe der gerichtlichen Polizei der Kantone, die mit der Verfolgung von Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 1951[^44] befasst sind.
 
 <sup>2</sup> Zu melden sind nach Artikel 10 ZentG alle wegen Widerhandlungen gegen das Betäubungsmittelgesetz vom 3. Oktober 1951 eingeleiteten Ermittlungsverfahren und die damit verbundenen technischen Überwachungsmassnahmen. Besteht die Widerhandlung ausschliesslich im Konsum oder Handel mit geringfügigen Mengen von Betäubungsmitteln, so kann sich die meldende Stelle unter Hinweis auf diesen Umstand auf Kurzangaben beschränken.
 
-###### Art. 10a[^41] Finanzhilfe an das Schweizerische Polizeiinstitut
+###### Art. 10a[^45] Finanzhilfe an das Schweizerische Polizeiinstitut
 
 <sup>1</sup> Als Leistungen, für die der Bund dem Schweizerischen Polizeiinstitut (SPI) Finanzhilfen gewährt, gelten namentlich Aus- und Weiterbildungskurse zur inneren Sicherheit, die für Mitarbeiterinnen und Mitarbeiter des Bundes oder kantonaler Sicherheitsorgane durchgeführt werden. Die Finanzhilfe wird aufgrund des Jahresprogramms des SPI pauschal festgelegt.
 
@@ -232,9 +230,9 @@ Zu melden sind die Eröffnung und Einstellung von Ermittlungsverfahren sowie kri
 
 ###### Art. 11 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. November 1997[^42] über kriminalpolizeiliche Zentralstellen im Bundesamt für Polizeiwesen wird aufgehoben.
+Die Verordnung vom 19. November 1997[^46] über kriminalpolizeiliche Zentralstellen im Bundesamt für Polizeiwesen wird aufgehoben.
 
-###### Art. 12[^43] Inkrafttreten
+###### Art. 12[^47] Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
@@ -261,23 +259,27 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 [^21]: Eingefügt durch Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
 [^22]: Eingefügt durch Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
 [^23]: SR 120
-[^24]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^25]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^26]: SR 120
-[^27]: Fassung gemäss Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^28]: Fassung gemäss Anhang 1 Ziff. 4 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
-[^29]: SR 956.1
-[^30]: Aufgehoben durch Anhang 1 Ziff. 4 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
-[^31]: Fassung gemäss Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^32]: SR 120
-[^33]: Eingefügt durch Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^34]: SR 748.0
-[^35]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
-[^36]: SR 152.1
-[^37]: Fassung gemäss Ziff. I 2 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
-[^38]: Eingefügt durch Ziff. I 2 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung (AS 2016 4525). Aufgehoben durch Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
-[^39]: Fassung gemäss Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
-[^40]: SR 812.121
-[^41]: Eingefügt durch Anhang 4 Ziff. II 5 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
-[^42]: [AS 1998 34; 2000 766 Art. 125 Ziff. 1]
-[^43]: Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^24]: Fassung gemäss Anhang 2 Ziff. II 40 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^25]: Fassung gemäss Anhang 2 Ziff. II 40 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^26]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^27]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^28]: SR 120
+[^29]: Fassung gemäss Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^30]: Fassung gemäss Anhang 2 Ziff. II 40 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^31]: Fassung gemäss Anhang 2 Ziff. II 40 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^32]: Fassung gemäss Anhang 1 Ziff. 4 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5413).
+[^33]: SR 956.1
+[^34]: Aufgehoben durch Anhang 1 Ziff. 4 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 5413).
+[^35]: Fassung gemäss Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^36]: SR 120
+[^37]: Eingefügt durch Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^38]: SR 748.0
+[^39]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst.
+[^40]: SR 152.1
+[^41]: Fassung gemäss Ziff. I 2 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+[^42]: Eingefügt durch Ziff. I 2 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung (AS 2016 4525). Aufgehoben durch Ziff. I 8 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, mit Wirkung seit 1. Juni 2022 (AS 2022 301).
+[^43]: Fassung gemäss Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+[^44]: SR 812.121
+[^45]: Eingefügt durch Anhang 4 Ziff. II 5 der Nachrichtendienstverordnung vom 16. Aug. 2017, in Kraft seit 1. Sept. 2017 (AS 2017 4151).
+[^46]: [AS 1998 34; 2000 766 Art. 125 Ziff. 1]
+[^47]: Fassung gemäss Ziff. I 12 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
