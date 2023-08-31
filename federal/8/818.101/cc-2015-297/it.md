@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Legge federale del 28 settembre 2012 sulla lotta contro le malattie trasmissibili dell'essere umano (Legge sulle epidemie, LEp)"
 short: "LEp"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-297-20230101-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-297-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla lotta contro le malattie trasmissibili<br>dell’essere 
 
 (Legge sulle epidemie, LEp)
 
-del 28 settembre 2012 (Stato 1° gennaio 2023)
+del 28 settembre 2012 (Stato 1° settembre 2023)
 
 *L’Assemblea federale della Confederazione Svizzera,*
 
@@ -645,9 +645,9 @@ Il sistema d’informazione serve a:
 
 <sup>8</sup> Il Consiglio federale stabilisce le condizioni per la conservazione e la cancellazione dei dati e disciplina i diritti d’accesso.
 
-<sup>9</sup> Il diritto di ottenere informazioni relative ai dati che figurano nel sistema d’informazione e il diritto di farli rettificare sono retti dagli articoli 5 e 8 della legge federale del 19 giugno 1992[^9] sulla protezione dei dati. Le domande di accesso ai dati personali e di rettifica devono essere indirizzate all’UFSP.
+<sup>9</sup> Il diritto di ottenere informazioni relative ai dati che figurano nel sistema d’informazione e il diritto di farli rettificare sono retti dagli articoli 25 e 41 della legge federale del 25 settembre 2020[^9] sulla protezione dei dati (LPD).[^10] Le domande di accesso ai dati personali e di rettifica devono essere indirizzate all’UFSP.
 
-###### Art. 60a[^10] Sistemi di tracciamento di prossimità e di presenza per il coronavirus SARS‑CoV‑2
+###### Art. 60a[^11] Sistemi di tracciamento di prossimità e di presenza per il coronavirus SARS‑CoV‑2
 
 <sup>1</sup>
 
@@ -684,7 +684,12 @@ L’Ufficio federale di statistica mette ogni anno a disposizione dell’UFSP, p
 
 ###### Art. 62 Comunicazione di dati personali ad autorità estere
 
-<sup>1</sup> Ai fini dell’esecuzione della presente legge, l’UFSP e le autorità cantonali competenti possono comunicare alle autorità estere incaricate di compiti corrispondenti, nonché a organizzazioni sopranazionali e internazionali, dati personali, inclusi dati concernenti la salute, se lo Stato interessato, e in particolare la sua legislazione, o l’organizzazione sopranazionale o internazionale garantiscono un’adeguata protezione della personalità della persona interessata.
+<sup>1</sup>
+
+Ai fini dell’esecuzione della presente legge, l’UFSP e le autorità cantonali competenti possono comunicare alle autorità estere incaricate di compiti corrispondenti, nonché a organizzazioni sopranazionali e internazionali, dati personali, inclusi dati concernenti la salute, se:
+
+- a. la legislazione dello Stato in questione oppure l’organizzazione sopranazionale o internazionale garantisce una protezione adeguata dei dati conformemente all’articolo 16 capoverso 1 LPD[^12]; o
+- b. i dati personali sono comunicati con le garanzie specifiche di cui all’articolo 16 capoverso 2 lettera c LPD.[^13]
 
 <sup>2</sup>
 
@@ -699,14 +704,14 @@ Possono essere comunicati in particolare i dati seguenti:
 
 <sup>3</sup>
 
-In assenza di una legislazione che assicuri un’adeguata protezione, i dati possono essere comunicati soltanto se:
+In deroga al capoverso 1, i dati personali possono essere comunicati all’estero se:[^14]
 
-- a. garanzie sufficienti, in particolare contrattuali, assicurano un’adeguata protezione all’estero;
+- a.[^15] *...*
 - b. la persona interessata ha dato il suo consenso nel caso specifico;
 - c. nel caso specifico, la comunicazione è indispensabile per tutelare la salute pubblica; o
-- d. nel caso specifico, la comunicazione è indispensabile per proteggere la vita o l’incolumità fisica della persona interessata.
+- d.[^16] nel caso specifico, la comunicazione è indispensabile per proteggere la vita o l’integrità fisica della persona interessata e non è possibile ottenere il suo consenso entro un termine ragionevole.
 
-###### Art. 62a[^11] Collegamento dei sistemi di tracciamento di prossimità e di presenza a sistemi esteri
+###### Art. 62a[^17] Collegamento dei sistemi di tracciamento di prossimità e di presenza a sistemi esteri
 
 I sistemi di cui all’articolo 60*a* possono essere collegati a sistemi esteri corrispondenti se i rispettivi Stati garantiscono una protezione adeguata della personalità mediante:
 
@@ -731,7 +736,7 @@ L’autorità che ha ordinato un provvedimento secondo gli articoli 33–38 nonc
 
 ###### Art. 65 Riparazione morale
 
-<sup>1</sup> Chi subisce un danno in seguito a una vaccinazione ordinata o raccomandata dalle autorità ha diritto a una riparazione morale se la gravità della lesione lo giustifica; gli articoli 47 e 49 del Codice delle obbligazioni[^12] si applicano per analogia.
+<sup>1</sup> Chi subisce un danno in seguito a una vaccinazione ordinata o raccomandata dalle autorità ha diritto a una riparazione morale se la gravità della lesione lo giustifica; gli articoli 47 e 49 del Codice delle obbligazioni[^18] si applicano per analogia.
 
 <sup>2</sup> La riparazione morale è calcolata in base alla gravità della lesione.
 
@@ -799,9 +804,9 @@ Il proprietario di un mezzo di trasporto, di un impianto o di merci assume le sp
 
 In caso di distribuzione di agenti terapeutici, l’assunzione delle spese si conforma alle condizioni previste:
 
-- a. nella legge federale del 18 marzo 1994[^13] sull’assicurazione malattie;
-- b. nella legge federale del 20 marzo 1981[^14] sull’assicurazione contro gli infortuni;
-- c. nella legge federale del 19 giugno 1992[^15] sull’assicurazione militare.
+- a. nella legge federale del 18 marzo 1994[^19] sull’assicurazione malattie;
+- b. nella legge federale del 20 marzo 1981[^20] sull’assicurazione contro gli infortuni;
+- c. nella legge federale del 19 giugno 1992[^21] sull’assicurazione militare.
 
 <sup>3</sup> Se non sono assunte, in tutto o in parte, secondo il capoverso 2, le spese sono a carico della Confederazione.
 
@@ -867,11 +872,11 @@ Il Consiglio federale può concludere accordi internazionali concernenti:
 - c. l’informazione immediata nel caso in cui vi sia un pericolo imminente che malattie trasmissibili si propaghino oltre i confini nazionali;
 - d. l’armonizzazione dei provvedimenti atti ad individuare, sorvegliare, prevenire le malattie trasmissibili e a lottare contro di esse;
 - e. il trasporto transfrontaliero di cadaveri;
-- f.[^16] il collegamento del sistema di tracciamento di prossimità e del sistema di tracciamento di presenza di cui all’articolo 60*a* a sistemi esteri corrispondenti.
+- f.[^22] il collegamento del sistema di tracciamento di prossimità e del sistema di tracciamento di presenza di cui all’articolo 60*a* a sistemi esteri corrispondenti.
 
 <sup>2</sup> I servizi federali competenti collaborano con autorità e istituzioni estere, nonché con organizzazioni internazionali.
 
-<sup>3</sup> L’UFSP assume i compiti del Centro nazionale previsto dal Regolamento sanitario internazionale (2005) del 23 maggio 2005[^17]. In particolare comunica all’OMS gli eventi che possono costituire una situazione d’emergenza sanitaria di portata internazionale.
+<sup>3</sup> L’UFSP assume i compiti del Centro nazionale previsto dal Regolamento sanitario internazionale (2005) del 23 maggio 2005[^23]. In particolare comunica all’OMS gli eventi che possono costituire una situazione d’emergenza sanitaria di portata internazionale.
 
 ###### Art. 81 Valutazione
 
@@ -883,7 +888,7 @@ Il Consiglio federale esamina periodicamente l’efficacia, l’adeguatezza e l�
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a tre anni o una pena pecuniaria, sempreché non si tratti di un reato più grave secondo il Codice penale[^18], chiunque intenzionalmente:
+È punito con una pena detentiva sino a tre anni o una pena pecuniaria, sempreché non si tratti di un reato più grave secondo il Codice penale[^24], chiunque intenzionalmente:
 
 - a. non ha preso le necessarie misure di confinamento in caso di utilizzazione di agenti patogeni pericolosi in sistemi chiusi (art. 26);
 - b. senza autorizzazione immette nell’ambiente a titolo sperimentale o mette in commercio agenti patogeni (art. 27);
@@ -911,7 +916,7 @@ Il Consiglio federale esamina periodicamente l’efficacia, l’adeguatezza e l�
 - k. viola le disposizioni sull’entrata o l’uscita dalla Svizzera (art. 41);
 - l. viola l’obbligo di collaborare (art. 43, 47 cpv. 2 e 48 cpv. 2);
 - m. viola le disposizioni sul trasporto, l’importazione, l’esportazione e il transito di merci (art. 45);
-- n.[^19] rifiuta a una persona, perché questa non partecipa al sistema di tracciamento di prossimità o al sistema di tracciamento di presenza (art. 60*a* cpv. 3), un servizio da lui offerto e destinato al pubblico.
+- n.[^25] rifiuta a una persona, perché questa non partecipa al sistema di tracciamento di prossimità o al sistema di tracciamento di presenza (art. 60*a* cpv. 3), un servizio da lui offerto e destinato al pubblico.
 
 <sup>2</sup> Se ha agito per negligenza, per i reati di cui al capoverso 1 l’autore è punito con la multa fino a 5000 franchi.
 
@@ -919,7 +924,7 @@ Il Consiglio federale esamina periodicamente l’efficacia, l’adeguatezza e l�
 
 <sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
 
-<sup>2</sup> Gli articoli 6 e 7 (Infrazioni commesse nell’azienda), nonché 15 (Falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^20] sul diritto penale amministrativo si applicano anche alle autorità cantonali.
+<sup>2</sup> Gli articoli 6 e 7 (Infrazioni commesse nell’azienda), nonché 15 (Falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^26] sul diritto penale amministrativo si applicano anche alle autorità cantonali.
 
 # Capitolo 12: Disposizioni finali
 
@@ -927,18 +932,18 @@ Il Consiglio federale esamina periodicamente l’efficacia, l’adeguatezza e l�
 
 Le seguenti leggi federali sono abrogate:
 
-- 1. legge federale del 18 dicembre 1970[^21] per la lotta contro le malattie trasmissibili dell’uomo;
-- 2. legge federale del 13 giugno 1928[^22] per la lotta contro la tubercolosi.
+- 1. legge federale del 18 dicembre 1970[^27] per la lotta contro le malattie trasmissibili dell’uomo;
+- 2. legge federale del 13 giugno 1928[^28] per la lotta contro la tubercolosi.
 
 ###### Art. 86 Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^23]
+…[^29]
 
 ###### Art. 87 Disposizioni transitorie
 
-<sup>1</sup> Le autorizzazioni di cui agli articoli 5 capoverso 1<sup>bis</sup>, 29*a* capoverso 1 e 29*c* capoverso 2 della legge del 18 dicembre 1970[^24] sulle epidemie restano valide sino alla loro scadenza, ma al massimo fino a cinque anni dopo l’entrata in vigore della presente legge.
+<sup>1</sup> Le autorizzazioni di cui agli articoli 5 capoverso 1<sup>bis</sup>, 29*a* capoverso 1 e 29*c* capoverso 2 della legge del 18 dicembre 1970[^30] sulle epidemie restano valide sino alla loro scadenza, ma al massimo fino a cinque anni dopo l’entrata in vigore della presente legge.
 
 <sup>2</sup> I riconoscimenti di cui all’articolo 5 capoverso 1 della legge del 18 dicembre 1970 sulle epidemie restano validi fino allo loro scadenza, ma al massimo fino a cinque anni dopo l’entrata in vigore della presente legge.
 
@@ -950,7 +955,7 @@ Le leggi federali qui appresso sono modificate come segue:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2016[^25]
+Data dell’entrata in vigore: 1° gennaio 2016[^31]
 
 [^1]: RS 101
 [^2]: FF 2011 283
@@ -961,19 +966,25 @@ Data dell’entrata in vigore: 1° gennaio 2016[^25]
 [^7]: RS 0.818.103
 [^8]: RS 531
 [^9]: RS 235.1
-[^10]: Introdotto dal n. I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
+[^10]: Nuovo testo giusta l’all. 1 n. II 75 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^11]: Introdotto dal n. I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
-[^12]: RS 220
-[^13]: RS 832.10
-[^14]: RS 832.20
-[^15]: RS 833.1
-[^16]: Introdotta dal n. I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
-[^17]: RS 0.818.103
-[^18]: RS 311.0
-[^19]: Introdotta dal n. I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
-[^20]: RS 313.0
-[^21]: [RU 1974 1071, 1985 1992 n. I 2, 1991 362 n. II 405, 1997 1155 all. n. 5, 2000 1891 n. III 2, 2001 2790 all. n. 6, 2003 4803 all. n. 7, 2004 4763 all. n. II 3, 2005 2293, 2006 2197 all. n. 95 4137, 2008 3437 n. II 34, 2012 7281]
-[^22]: [CS 4 367; RU 1964 981 n. IV lett. a, 1974 1071 art. 37, 1985 1992 n. I 3, 1991 362 n. II 406, 2006 2197 all. n. 96]
-[^23]: Le mod. possono essere consultate alla RU 2015 1435.
-[^24]: RU 1997 1155, 2001 2790
-[^25]: DCF del 29 apr. 2015.
+[^12]: RS 235.1
+[^13]: Nuovo testo giusta l’all. 1 n. II 75 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^14]: Nuovo testo giusta l’all. 1 n. II 75 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^15]: Abrogata dall’all. 1 n. II 75 della LF del 25 set. 2020 sulla protezione dei dati, con effetto dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^16]: Nuovo testo giusta l’all. 1 n. II 75 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^17]: Introdotto dal n. I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
+[^18]: RS 220
+[^19]: RS 832.10
+[^20]: RS 832.20
+[^21]: RS 833.1
+[^22]: Introdotta dal n. I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
+[^23]: RS 0.818.103
+[^24]: RS 311.0
+[^25]: Introdotta dal n. I della LF del 19 giu. 2020 (RU 2020 2191, 2727; 2021 878 n. III 3; FF 2020 4027; 2021 2515). Nuovo testo giusta l’all. n. 2 della L del 16 dic. 2022, in vigore dal 1° gen. 2023 al 30 giu. 2024 (RU 2022 817; FF 2022 1549).
+[^26]: RS 313.0
+[^27]: [RU 1974 1071, 1985 1992 n. I 2, 1991 362 n. II 405, 1997 1155 all. n. 5, 2000 1891 n. III 2, 2001 2790 all. n. 6, 2003 4803 all. n. 7, 2004 4763 all. n. II 3, 2005 2293, 2006 2197 all. n. 95 4137, 2008 3437 n. II 34, 2012 7281]
+[^28]: [CS 4 367; RU 1964 981 n. IV lett. a, 1974 1071 art. 37, 1985 1992 n. I 3, 1991 362 n. II 406, 2006 2197 all. n. 96]
+[^29]: Le mod. possono essere consultate alla RU 2015 1435.
+[^30]: RU 1997 1155, 2001 2790
+[^31]: DCF del 29 apr. 2015.
