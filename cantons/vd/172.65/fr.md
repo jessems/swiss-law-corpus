@@ -3,1238 +3,603 @@ jurisdiction: "VD"
 number: "172.65"
 title: "LOI sur la protection des données personnelles"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/231642/fr"
+version: "2023-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.65?id=cf9df545-13f7-4106-a95b-9b3ab8fa8b01"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21923"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2023 jusqu'au 31.08.2023 (Actuelle)
-Document généré le : 22.08.2023
-
 LOI
+
 sur la protection des données personnelles
+
 (LPrD)
 
-172.65
-
 du 11 septembre 2007
+
 LE GRAND CONSEIL DU CANTON DE VAUD
-vu l'article 15 de la Constitution cantonale du 14 avril 2003 [A]
+
+vu l'article 15 de la Constitution cantonale du 14 avril 2003[^1]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
-[A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 
-Chapitre I
-Art. 1
+# Chapitre I But, champ d'application et définitions
 
-But, champ d'application et définitions
-But
+###### Art. 1 But
 
-1 La présente loi vise à protéger les personnes contre l'utilisation abusive des données personnelles les
+<sup>1</sup> La présente loi vise à protéger les personnes contre l'utilisation abusive des données personnelles les concernant.
 
-concernant.
+###### Art. 2 Terminologie
 
-Art. 2
+<sup>1</sup> La désignation des fonctions s'applique indifféremment aux femmes et aux hommes.
 
-Terminologie
+###### Art. 3 Champ d'application[^2]
 
-1 La désignation des fonctions s'applique indifféremment aux femmes et aux hommes.
+<sup>1</sup> La présente loi s'applique à tout traitement de données des personnes physiques ou morales.
 
-Art. 3
+<sup>2</sup> Sont soumis à la présente loi les entités suivantes :
 
-Champ d'application 4, 5
+- a. le Grand Conseil ;
+- b. le Conseil d'Etat et son administration ;
+- c. l'Ordre judiciaire et son administration ;
+- cbis. la Cour des comptes ;
+- d. les communes, ainsi que les ententes, associations, fédérations, fractions et agglomérations de communes ;
+- e. les personnes physiques et morales auxquelles le canton ou une commune confie des tâches publiques, dans l'exécution desdites tâches.
+- f. le Ministère public ;
+- g. le Conseil de la magistrature.
 
-1 La présente loi s'applique à tout traitement de données des personnes physiques ou morales.
-2 Sont soumis à la présente loi les entités suivantes :
+<sup>3</sup> La présente loi ne s'applique pas :
 
-a.
+- a. aux délibérations du Grand Conseil et des conseils généraux et communaux ;
+- b. aux procédures civiles, pénales ou administratives ;
+- c. aux données personnelles traitées en application de la loi fédérale sur le renseignement.
 
-le Grand Conseil ;
+###### Art. 4 Définitions
 
-b.
+<sup>1</sup> On entend par :
 
-le Conseil d'Etat et son administration ;
+- 1. Donnée personnelle, toute information qui se rapporte à une personne identifiée ou identifiable ;
+- 2. Donnée sensible, toute donnée personnelle se rapportant :
+  - aux opinions ou activités religieuses, philosophiques, politiques ou syndicales, ainsi qu'à une origine ethnique ;
+  - à la sphère intime de la personne, en particulier à son état psychique, mental ou physique ;
+  - aux mesures et aides individuelles découlant des législations sociales ;
+  - aux poursuites ou sanctions pénales et administratives.
+- 3. Profil de la personnalité, assemblage de données qui permet d'apprécier les caractéristiques essentielles de la personnalité d'une personne physique ;
+- 4. Personne concernée, toute personne physique ou morale au sujet de laquelle les données sont traitées ;
+- 5. Traitement de données personnelles, toute opération ou ensemble d'opérations effectuées ou non à l'aide de procédés automatisés et appliquées à des données personnelles, notamment la collecte, l'enregistrement, l'organisation, la conservation, l'adaptation ou la modification, l'extraction, la consultation, l'utilisation, la communication, la diffusion ou toute autre forme de mise à disposition, le rapprochement ou l'interconnexion, ainsi que le verrouillage, l'effacement ou la destruction ;
+- 6. Communication, fait de rendre des données accessibles, notamment de les transmettre, les publier, autoriser leur consultation ou fournir des renseignements ;
+- 7. Fichier, tout ensemble structuré de données personnelles accessibles selon des critères déterminés, que cet ensemble soit centralisé, décentralisé ou réparti de manière fonctionnelle ou géographique ;
+- 8. Responsable du traitement, personne physique ou morale, l'autorité publique, le service ou tout autre organisme qui, seul ou conjointement avec d'autres, détermine le contenu, ainsi que les finalités du fichier ;
+- 9. Sous-traitant, personne physique ou morale, autorité publique ou tout autre organisme qui traite des données personnelles pour le compte du responsable du traitement ;
+- 10. Procédure d'appel, mode de communication automatisé des données par lequel les destinataires décident eux-mêmes de la communication des données, moyennant une autorisation du responsable du traitement ;
+- 11. Destinataire, personne physique ou morale, de droit privé ou de droit public, qui reçoit communication de données, qu'il s'agisse ou non d'un tiers. Les autorités qui sont susceptibles de recevoir communication de données dans le cadre d'une mission d'enquête particulière ne sont toutefois pas considérées comme des destinataires ;
+- 12. Entités, entités décrites à l'article 3, alinéa 2 de la présente loi ;
+- 13. Loi au sens formel, lois au sens formel adoptées par le Grand Conseil ou, sur le plan communal, règlements adoptés par les conseils généraux et communaux ;
+- 14. Vidéosurveillance dissuasive, vidéosurveillance à laquelle on recourt pour éviter la perpétration d'infractions sur un certain lieu.
 
-c.
+# Chapitre II Dispositions générales
 
-l'Ordre judiciaire et son administration ;
+## Section I Principes
 
-cbis. la Cour des comptes ;
-d.
+###### Art. 5 Légalité
 
-4
-5
+<sup>1</sup> Les données personnelles ne peuvent être traitées que si :
 
-les communes, ainsi que les ententes, associations, fédérations, fractions et agglomérations de
-communes ;
+- a. une base légale l'autorise ou
+- b. leur traitement sert à l'accomplissement d'une tâche publique.
 
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-Modifié par la loi du 24.05.2022 entrée en vigueur le 01.01.2023
+<sup>2</sup> Les données sensibles ne peuvent être traitées que si :
 
-1
+- a. une loi au sens formel le prévoit expressément,
+- b. l'accomplissement d'une tâche clairement définie dans une loi au sens formel l'exige absolument, ou
+- c. la personne concernée y a consenti ou a rendu ses données accessibles à tout un chacun.
 
-e.
+###### Art. 6 Finalité
 
-les personnes physiques et morales auxquelles le canton ou une commune confie des tâches
-publiques, dans l'exécution desdites tâches.
+<sup>1</sup> Les données ne doivent être traitées que dans le but indiqué lors de leur collecte, tel qu'il ressort de la loi ou de l'accomplissement de la tâche publique concernée.
 
-f.
+###### Art. 7 Proportionnalité
 
-le Ministère public ;
+<sup>1</sup> Le traitement des données personnelles doit être conforme au principe de la proportionnalité.
 
-g.
+###### Art. 8 Transparence
 
-le Conseil de la magistrature.
+<sup>1</sup> La collecte des données personnelles doit être reconnaissable pour la personne concernée.
 
-3 La présente loi ne s'applique pas :
+###### Art. 9 Exactitude
 
-a.
+<sup>1</sup> Les entités soumises à la présente loi s'assurent que les données personnelles traitées sont exactes.
 
-aux délibérations du Grand Conseil et des conseils généraux et communaux ;
+###### Art. 10 Sécurité
 
-b.
+<sup>1</sup> Le responsable du traitement prend les mesures appropriées pour garantir la sécurité des fichiers et des données personnelles, soit notamment contre leur perte, leur destruction, ainsi que tout traitement illicite.
 
-aux procédures civiles, pénales ou administratives ;
+###### Art. 11 Conservation
 
-c.
+<sup>1</sup> Les données personnelles doivent être détruites ou rendues anonymes dès qu'elles ne sont plus nécessaires à la réalisation de la tâche pour laquelle elles ont été collectées.
 
-aux données personnelles traitées en application de la loi fédérale sur le renseignement et de
-l'article 2, alinéa 1 de la loi sur les dossiers de police judiciaire[B].
-[B] Loi du 01.12.1980 sur les dossiers de police judiciaire (BLV 133.17)
+<sup>2</sup> Demeurent réservées les dispositions légales spécifiques à la conservation des données, en particulier à leur archivage, ou effectuées à des fins historiques, statistiques ou scientifiques.
 
-Art. 4
+###### Art. 12 Consentement
 
-Définitions
+<sup>1</sup> Lorsque le traitement de données personnelles requiert le consentement de la personne concernée, cette dernière ne consent valablement que si elle exprime sa volonté librement et après avoir été dûment informée. Lorsqu'il s'agit de données sensibles et de profil de la personnalité, son consentement doit être au surplus explicite.
 
-1 On entend par :
+## Section II Traitement des données personnelles
 
-1.
+###### Art. 13 Devoir d'informer
 
-Donnée personnelle, toute information qui se rapporte à une personne identifiée ou identifiable ;
+<sup>1</sup> Le responsable du traitement informe la personne concernée de toute collecte des données personnelles la concernant.
 
-2.
+<sup>2</sup> Les informations fournies à la personne concernée sont les suivantes :
 
-Donnée sensible, toute donnée personnelle se rapportant :
--
+- a. l'identité du responsable du traitement ;
+- b. la finalité du traitement pour lequel les données sont collectées ;
+- c. au cas où la communication des données est envisagée, les catégories des destinataires des données ;
+- d. le droit d'accéder aux données ;
+- e. la possibilité de refuser de fournir les données requises et les conséquences d'un tel refus.
 
-aux opinions ou activités religieuses, philosophiques, politiques ou syndicales, ainsi qu'à une
-origine ethnique ;
+<sup>3</sup> Si les données ne sont pas collectées auprès de la personne concernée, le responsable du traitement doit fournir par écrit à cette dernière les informations énumérées à l'alinéa précédent, au plus tard lors de l'enregistrement des données, à moins que cela ne s'avère impossible, ne nécessite des efforts disproportionnés ou que l'enregistrement ou la communication ne soient expressément prévus par la loi.
 
--
+###### Art. 14 Restriction du devoir d'information
 
-à la sphère intime de la personne, en particulier à son état psychique, mental ou physique ;
+<sup>1</sup> Le responsable du traitement peut différer, restreindre, voire refuser l'information, dans la mesure où :
 
--
+- a. la loi le prévoit expressément ;
+- b. un intérêt public ou privé prépondérant l'exige ;
+- c. l'information ou la communication du renseignement risque de compromettre une instruction pénale ou une autre procédure d'instruction, ou
+- d. l'information requise ne peut objectivement être fournie.
 
-aux mesures et aides individuelles découlant des législations sociales ;
+<sup>2</sup> Dès que le motif justifiant la restriction du devoir d'information disparaît, le responsable du traitement doit fournir l'information, à moins que cela ne soit impossible ou ne nécessite des efforts disproportionnés.
 
--
+###### Art. 15 Communication
 
-aux poursuites ou sanctions pénales et administratives.
+<sup>1</sup> Les données personnelles peuvent être communiquées par les entités soumises à la présente loi lorsque :
 
-3.
+- a. une disposition légale au sens de l'article 5 le prévoit ;
+- b. le requérant établit qu'il en a besoin pour accomplir ses tâches légales ;
+- c. le requérant privé justifie d'un intérêt prépondérant à la communication primant celui de la personne concernée à ce que les données ne soient pas communiquées ;
+- d. la personne concernée a expressément donné son consentement ou les circonstances permettent de présumer ledit consentement ;
+- e. la personne concernée a rendu les données personnelles accessibles à tout un chacun et ne s'est pas formellement opposée à leur communication ; ou
+- f. le requérant rend vraisemblable que la personne concernée ne refuse son accord que dans le but de l'empêcher de se prévaloir de prétentions juridiques ou de faire valoir d'autres intérêts légitimes ; dans ce cas, la personne concernée est invitée, dans la mesure du possible, à se prononcer, préalablement à la communication des données.
 
-Profil de la personnalité, assemblage de données qui permet d'apprécier les caractéristiques
-essentielles de la personnalité d'une personne physique ;
+<sup>2</sup> L'alinéa 1 est également applicable aux informations transmises sur demande en vertu de la loi sur l'information[^3].
 
-4.
+<sup>3</sup> Les autorités peuvent communiquer spontanément des données personnelles dans le cadre de l'information au public, en vertu de la loi sur l'information[^3] , à condition que la communication réponde à un intérêt public ou privé prévalant sur celui de la personne concernée.
 
-Personne concernée, toute personne physique ou morale au sujet de laquelle les données sont
-traitées ;
+###### Art. 16 Procédure d'appel[^4]
 
-5.
+<sup>1</sup> Les données peuvent être rendues accessibles au moyen d'une procédure d'appel entre les entités soumise à la loi aux conditions de l'article 15. Les données sensibles ou les profils de la personnalité ne peuvent être rendus accessibles au moyen d'une procédure d'appel que si une loi au sens formel ou un règlement le prévoit.
 
-Traitement de données personnelles, toute opération ou ensemble d'opérations effectuées ou non à
-l'aide de procédés automatisés et appliquées à des données personnelles, notamment la collecte,
-l'enregistrement, l'organisation, la conservation, l'adaptation ou la modification, l'extraction, la
-consultation, l'utilisation, la communication, la diffusion ou toute autre forme de mise à disposition,
-le rapprochement ou l'interconnexion, ainsi que le verrouillage, l'effacement ou la destruction ;
+<sup>2</sup> Les données ne peuvent être rendues accessibles à des personnes privées au moyen d'une procédure d'appel que si une loi au sens formel ou un règlement le prévoit. Les données sensibles ou les profils de la personnalité ne peuvent être rendus accessibles que si une loi au sens formel le prévoit expressément.
 
-6.
+###### Art. 17 Communication transfrontière de données
 
-Communication, fait de rendre des données accessibles, notamment de les transmettre, les publier,
-autoriser leur consultation ou fournir des renseignements ;
+<sup>1</sup> La communication vers un pays tiers de données personnelles faisant l'objet d'un traitement, ou destinées à faire l'objet d'un traitement, ne peut avoir lieu que si le pays tiers en question assure un niveau de protection adéquat.
 
-7.
+<sup>2</sup> L'alinéa précédent n'est pas applicable :
 
-Fichier, tout ensemble structuré de données personnelles accessibles selon des critères déterminés,
-que cet ensemble soit centralisé, décentralisé ou réparti de manière fonctionnelle ou géographique ;
+- a. si la personne concernée a donné son consentement, qui doit dans tous les cas être explicite ;
+- b. si la communication de données est nécessaire à l'exécution d'un contrat entre la personne concernée et le responsable du traitement ou à l'exécution de mesures pré-contractuelles prises à la demande de la personne concernée ;
+- c. si la communication est nécessaire à la conclusion ou à l'exécution d'un contrat conclu ou à conclure, dans l'intérêt de la personne concernée, entre le responsable du traitement et un tiers ;
+- d. si la communication est, en l'espèce, indispensable soit à la sauvegarde d'un intérêt public, soit à la constatation, l'exercice ou la défense d'un droit en justice ;
+- e. si la communication est, en l'espèce nécessaire pour protéger la vie ou l'intégrité corporelle de la personne concernée ;
+- f. si la communication intervient d'un registre public qui, en vertu de dispositions légales ou réglementaires, est destiné à l'information du public ou de toute personne justifiant d'un intérêt légitime, dans la mesure où les conditions légales pour la consultation sont remplies dans le cas particulier ;
+- g. si des garanties suffisantes, notamment contractuelles, permettent d'assurer un niveau de protection adéquat à l'étranger.
 
-2
+###### Art. 18 Traitement des données par un tiers
 
-8.
+<sup>1</sup> Le traitement de données peut être confié à un tiers aux conditions cumulatives suivantes :
 
-Responsable du traitement, personne physique ou morale, l'autorité publique, le service ou tout autre
-organisme qui, seul ou conjointement avec d'autres, détermine le contenu, ainsi que les finalités du
-fichier ;
+- a. le traitement par un tiers est prévu par la loi ou par un contrat ;
+- b. le responsable du traitement est légitimé à traiter lui-même les données concernées ;
+- c. aucune obligation légale ou contractuelle de garder le secret ne l'interdit.
 
-9.
+<sup>2</sup> Le tiers est responsable de la sécurité des données qu'il traite.
 
-Sous-traitant, personne physique ou morale, autorité publique ou tout autre organisme qui traite des
-données personnelles pour le compte du responsable du traitement ;
+# Chapitre III Fichiers
 
-10.
+###### Art. 19 Registre des fichiers
 
-Procédure d'appel, mode de communication automatisé des données par lequel les destinataires
-décident eux-mêmes de la communication des données, moyennant une autorisation du responsable
-du traitement ;
+<sup>1</sup> Le Préposé cantonal à la protection des données et à l'information (ci-après : le Préposé) tient un registre des fichiers, qui est public et accessible en ligne.
 
-11.
+<sup>2</sup> Le Conseil d'Etat édicte les règles applicables à la tenue du registre[^5] .
 
-Destinataire, personne physique ou morale, de droit privé ou de droit public, qui reçoit
-communication de données, qu'il s'agisse ou non d'un tiers. Les autorités qui sont susceptibles de
-recevoir communication de données dans le cadre d'une mission d'enquête particulière ne sont
-toutefois pas considérées comme des destinataires ;
+###### Art. 20 Annonce
 
-12.
+<sup>1</sup> Les entités soumises à la présente loi sont tenues d'informer sans délai le Préposé lors de tout projet visant à constituer un nouveau fichier contenant des données personnelles.
 
-Entités, entités décrites à l'article 3, alinéa 2 de la présente loi ;
+<sup>2</sup> Le Conseil d'Etat fixe les renseignements à fournir lors de l'annonce de fichier.
 
-13.
+###### Art. 21 Mise en service
 
-Loi au sens formel, lois au sens formel adoptées par le Grand Conseil ou, sur le plan communal,
-règlements adoptés par les conseils généraux et communaux ;
+<sup>1</sup> Les fichiers peuvent être opérationnels dès que le Préposé a été informé de leur constitution.
 
-14.
+###### Art. 21a Exceptions[^6]
 
-Vidéosurveillance dissuasive, vidéosurveillance à laquelle on recourt pour éviter la perpétration
-d'infractions sur un certain lieu.
+<sup>1</sup> N'ont pas à être déclarés, s'ils ne contiennent pas de données sensibles ou ne constituent pas un profil de la personnalité :
 
-Chapitre II
+- a. les fichiers renfermant uniquement des informations accessibles au public ;
+- b. les fichiers d'enregistrement de la correspondance ;
+- c. les fichiers d'adresses ;
+- d. les fichiers éphémères dont la durée de vie n'excède pas un an.
 
-Dispositions générales
+# Chapitre IV Vidéosurveillance
 
-Section I
+## Section I Dispositions générales et procédure d'autorisation[^7]
 
-Principes
+###### Art. 22 Principes[^8]
 
-Art. 5
+<sup>1</sup> Les entités citées à l'article 3, alinéa 2 peuvent installer un système de vidéosurveillance dissuasive, avec ou sans système d'enregistrement, sur le domaine public ou leur patrimoine affecté à la réalisation d'une tâche publique, moyennant le respect des principes et prescriptions de la présente loi.
 
-Légalité
+<sup>1bis</sup> Les buts d'un système de vidéosurveillance dissuasive sont de garantir la sécurité des personnes et des biens, d'éviter la perpétration d'infractions sur un certain lieu et de contribuer à la poursuite et à la répression d'infractions.
 
-1 Les données personnelles ne peuvent être traitées que si :
+<sup>2</sup> …
 
-a.
+<sup>3</sup> …
 
-une base légale l'autorise ou
+<sup>4</sup> L'installation du système de vidéosurveillance doit constituer le moyen le plus adéquat pour atteindre le but poursuivi. Toutes les mesures doivent être prises pour limiter les atteintes aux personnes concernées.
 
-b.
+<sup>5</sup> …
 
-leur traitement sert à l'accomplissement d'une tâche publique.
+<sup>6</sup> …
 
-2 Les données sensibles ne peuvent être traitées que si :
+<sup>7</sup> Le Conseil d'Etat précise les conditions précitées.
 
-a.
+###### Art. 22a Autorisation[^9]
 
-une loi au sens formel le prévoit expressément,
+<sup>1</sup> Préalablement à son exploitation, l'installation de vidéosurveillance doit faire l'objet d'une demande d'autorisation du responsable du traitement. Il en va de même pour toute modification ultérieure du système.
 
-b.
+<sup>2</sup> L'autorité compétente peut demander l'avis du Préposé avant de statuer. Le Préposé reçoit une copie de la décision.
 
-l'accomplissement d'une tâche clairement définie dans une loi au sens formel l'exige absolument, ou
+<sup>3</sup> Si un système ne remplit plus les conditions légales, l'autorisation est retirée.
 
-c.
+<sup>4</sup> Le Préposé publie une liste des installations de vidéosurveillance dissuasive qui ont été autorisées.
 
-la personne concernée y a consenti ou a rendu ses données accessibles à tout un chacun.
+<sup>5</sup> Le Conseil d'Etat précise dans un règlement la procédure d'autorisation.
 
-Art. 6
+###### Art. 22b Autorités compétentes[^10]
 
-Finalité
+<sup>1</sup> Lorsque la demande émane d'une entité cantonale, l'autorité compétente est le chef du département dont dépend l'entité concernée.
 
-1 Les données ne doivent être traitées que dans le but indiqué lors de leur collecte, tel qu'il ressort de la
+<sup>2</sup> Lorsque la demande émane d'une entité communale, l'autorité compétente est le préfet du district.
 
-loi ou de l'accomplissement de la tâche publique concernée.
+<sup>3</sup> Lorsque la demande émane d'un établissement de droit public cantonal ou d'une personne morale à laquelle le canton a confié des tâches publiques, l'autorité compétente est l'organe suprême de l'établissement.
 
-Art. 7
+###### Art. 22c Recours[^11]
 
-Proportionnalité
+<sup>1</sup> Le Préposé a la qualité pour recourir contre une décision d'autorisation auprès du Tribunal cantonal.
 
-1 Le traitement des données personnelles doit être conforme au principe de la proportionnalité.
+<sup>2</sup> Le responsable du traitement a la qualité pour recourir contre une décision de refus d'autorisation auprès du Tribunal cantonal.
 
-3
+###### Art. 23 Indications
 
-Art. 8
+<sup>1</sup> Le responsable du traitement doit indiquer de manière visible l'existence du système de vidéosurveillance aux abords directs de ce dernier.
 
-Transparence
+<sup>2</sup> Cette information inclut les coordonnées du responsable du traitement et mentionne le droit d'accès aux images concernées.
 
-1 La collecte des données personnelles doit être reconnaissable pour la personne concernée.
+###### Art. 23a Durée de conservation des images[^12]
 
-Art. 9
+<sup>1</sup> A moins qu'une autorité n'ordonne leur conservation dans le cadre d'une procédure pénale, les images enregistrées doivent être détruites automatiquement après un délai de sept jours, ou en cas d'atteinte aux personnes ou aux biens, après cent jours au maximum.
 
-Exactitude
+###### Art. 23b Délégation[^13]
 
-1 Les entités soumises à la présente loi s'assurent que les données personnelles traitées sont exactes.
+<sup>1</sup> L'exploitation d'une installation de vidéosurveillance peut être déléguée à un tiers aux conditions de l'article 18.
 
-Art. 10
+<sup>2</sup> La délégation fait l'objet d'une décision d'autorisation en application de la procédure prévue aux articles 22a et 22b.
 
-Sécurité
+<sup>3</sup> Le responsable du traitement procède à des contrôles réguliers afin de s'assurer que les conditions légales sont respectées.
 
-1 Le responsable du traitement prend les mesures appropriées pour garantir la sécurité des fichiers et
+###### Art. 23c Autorisation cadre[^14]
 
-des données personnelles, soit notamment contre leur perte, leur destruction, ainsi que tout traitement
-illicite.
+<sup>1</sup> Si les besoins spécifiques d'une entité mentionnée à l'article 3, alinéa 2, lettres a à c<sup>bis</sup>le justifient, l'autorité compétente peut délivrer une autorisation de principe, dite autorisation cadre, permettant à l'entité bénéficiaire d'installer et d'exploiter, aux conditions définies par l'autorisation cadre, plusieurs installations de vidéosurveillance.
 
-Art. 11
+<sup>2</sup> Pour toute installation d'un système de vidéosurveillance, l'entité cantonale au bénéfice d'une autorisation cadre en informe l'autorité compétente et le Préposé.
 
-Conservation
+<sup>3</sup> Le Conseil d'Etat précise dans un règlement les conditions d'octroi d'une autorisation cadre.
 
-1 Les données personnelles doivent être détruites ou rendues anonymes dès qu'elles ne sont plus
+###### Art. 23d Sécurité des données[^15]
 
-nécessaires à la réalisation de la tâche pour laquelle elles ont été collectées.
+<sup>1</sup> Le responsable du traitement prend les mesures de sécurité appropriées afin de protéger les données enregistrées ou en transfert sur les réseaux informatiques et d'éviter tout traitement illicite de celles-ci. Il limite notamment l'accès aux données et aux locaux qui les contiennent.
 
-2 Demeurent réservées les dispositions légales spécifiques à la conservation des données, en
+<sup>2</sup> Il doit installer et maintenir un système de journalisation automatique permettant de contrôler les accès aux images.
 
-particulier à leur archivage, ou effectuées à des fins historiques, statistiques ou scientifiques.
+###### Art. 23e Traitement des données[^16]
 
-Art. 12
+<sup>1</sup> L'accès aux images est limité aux personnes désignées par le responsable de traitement, ainsi qu'à celles qui peuvent se prévaloir d'un droit d'accès à leurs propres données, au sens du chapitre VI.
 
-Consentement
+<sup>2</sup> Le responsable de traitement définit la procédure à suivre pour les opérations techniques de gestion des systèmes et des données informatiques liées à la vidéosurveillance.
 
-1 Lorsque le traitement de données personnelles requiert le consentement de la personne concernée,
+<sup>3</sup> En vue d'obtenir des moyens de preuve, les images enregistrées peuvent être analysées en cas de dénonciation pénale, de plainte pénale ou d'indices concrets de la commission d'un acte pénalement punissable.
 
-cette dernière ne consent valablement que si elle exprime sa volonté librement et après avoir été
-dûment informée. Lorsqu'il s'agit de données sensibles et de profil de la personnalité, son
-consentement doit être au surplus explicite.
+<sup>4</sup> Le responsable du traitement ne peut transmettre les images enregistrées qu'aux autorités chargées de poursuivre l'infraction pénale.
 
-Section II
-Art. 13
+## Section II Dispositions spéciales[^17]
 
-Traitement des données personnelles
-Devoir d'informer
+###### Art. 23f Communes[^18]
 
-1 Le responsable du traitement informe la personne concernée de toute collecte des données
+<sup>1</sup> Outre le respect des conditions posées à la section précédente, l'installation d'un système de vidéosurveillance sur le domaine public et le patrimoine affecté à la réalisation d'une tâche publique communale ou intercommunale nécessite l'adoption d'un règlement communal ou intercommunal.
 
-personnelles la concernant.
+<sup>2</sup> Les images enregistrées par le système de vidéosurveillance ne peuvent être utilisées que selon les modalités, aux conditions et aux fins fixées dans le règlement qui l'institue.
 
-2 Les informations fournies à la personne concernée sont les suivantes :
+<sup>3</sup> Ce règlement ne peut déroger aux conditions minimales fixées par la loi.
 
-a.
+###### Art. 23g Etablissements scolaires[^19]
 
-l'identité du responsable du traitement ;
+<sup>1</sup> L'installation d'un système de vidéosurveillance dans ou aux abords immédiats d'un établissement scolaire communal ou intercommunal nécessite, outre l'autorisation prévue à l'article 22a, l'approbation du département chargé de la formation.
 
-b.
+###### Art. 23h Etablissements pénitentiaires[^20]
 
-la finalité du traitement pour lequel les données sont collectées ;
+<sup>1</sup> Les établissements pénitentiaires peuvent installer un système de vidéosurveillance de sécurité.
 
-c.
+<sup>2</sup> Le Conseil d'Etat fixe les conditions à respecter quant à l'exploitation d'un système de vidéosurveillance de sécurité.
 
-au cas où la communication des données est envisagée, les catégories des destinataires des
-données ;
+<sup>3</sup> Au surplus, les dispositions du présent chapitre ne s'appliquent pas à la vidéosurveillance dans les établissements pénitentiaires.
 
-d.
+# Chapitre V Statistiques, planification et recherche
 
-le droit d'accéder aux données ;
+###### Art. 24
 
-e.
+<sup>1</sup> Les entités soumises à la présente loi sont en droit de traiter des données personnelles et de les communiquer à des fins de recherche, de la planification ou de la statistique, aux conditions suivantes :
 
-la possibilité de refuser de fournir les données requises et les conséquences d'un tel refus.
+- a. elles sont rendues anonymes dès que le but de leur traitement le permet ;
+- b. le destinataire ne communique les données à des tiers qu'avec le consentement de l'entité qui les lui a transmises ;
+- c. les résultats du traitement sont publiés sous une forme ne permettant pas d'identifier les personnes concernées.
 
-4
+<sup>2</sup> Les articles 5, 6, 15 de la présente loi ne sont pas applicables.
 
-3 Si les données ne sont pas collectées auprès de la personne concernée, le responsable du traitement
+<sup>3</sup> La loi sur la statistique cantonale[^21] est pour le surplus applicable.
 
-doit fournir par écrit à cette dernière les informations énumérées à l'alinéa précédent, au plus tard lors
-de l'enregistrement des données, à moins que cela ne s'avère impossible, ne nécessite des efforts
-disproportionnés ou que l'enregistrement ou la communication ne soient expressément prévus par la
-loi.
+# Chapitre VI Droits de la personne concernée
 
-Art. 14
+###### Art. 25 Droit d'accès à ses propres données[^22]
 
-Restriction du devoir d'information
+<sup>1</sup> Toute personne a, en tout temps, libre accès aux données la concernant.
 
-1 Le responsable du traitement peut différer, restreindre, voire refuser l'information, dans la mesure où :
+<sup>2</sup> Elle peut également requérir du responsable du traitement la confirmation qu'aucune donnée la concernant n'a été collectée.
 
-a.
+<sup>3</sup> La personne qui fait valoir son droit doit justifier de son identité.
 
-la loi le prévoit expressément ;
+<sup>4</sup> Nul ne peut renoncer par avance au droit d'accès.
 
-b.
+###### Art. 26 Modalités
 
-un intérêt public ou privé prépondérant l'exige ;
+<sup>1</sup> La demande portant sur la communication de données personnelles n'est soumise à aucune exigence de forme. Elle doit toutefois contenir les indications suffisantes pour permettre d'identifier la donnée concernée.
 
-c.
+<sup>2</sup> La communication de données a lieu sur place ou se fait par écrit, sauf disposition contraire.
 
-l'information ou la communication du renseignement risque de compromettre une instruction pénale
-ou une autre procédure d'instruction, ou
+<sup>3</sup> Avec l'accord du requérant, la communication peut également se faire par oral.
 
-d.
+<sup>4</sup> La communication des données est, en règle générale, gratuite.
 
-l'information requise ne peut objectivement être fournie.
+<sup>5</sup> Le responsable du traitement qui répond à la demande peut percevoir un émolument :
 
-2 Dès que le motif justifiant la restriction du devoir d'information disparaît, le responsable du traitement
+- a. lorsque la communication requiert un travail important ;
+- b. en cas de demandes répétitives ;
+- c. lorsqu'une copie est demandée.
 
-doit fournir l'information, à moins que cela ne soit impossible ou ne nécessite des efforts
-disproportionnés.
+<sup>6</sup> Le Conseil d'Etat fixe le tarif des émoluments.
 
-Art. 15
+###### Art. 26a Délais[^23]
 
-Communication
+<sup>1</sup> Le responsable de traitement répond dans les trente jours à compter de la date de réception de la demande par l'entité concernée.
 
-1 Les données personnelles peuvent être communiquées par les entités soumises à la présente loi
+###### Art. 27 Restrictions
 
-lorsque :
-a.
+<sup>1</sup> Le responsable du traitement peut restreindre la consultation, voire refuser celle-ci, si :
 
-une disposition légale au sens de l'article 5 le prévoit ;
+- a. la loi le prévoit expressément ;
+- b. un intérêt public ou privé prépondérant l'exige ;
+- c. elle est impossible ou nécessite des efforts disproportionnés.
 
-b.
+<sup>2</sup> Le droit d'accès aux données médicales est régi par la loi sur la santé publique[^24] .
 
-le requérant établit qu'il en a besoin pour accomplir ses tâches légales ;
+<sup>3</sup> Dès que le motif justifiant la restriction du devoir d'accès disparaît, le responsable du traitement doit fournir l'information.
 
-c.
+###### Art. 28 Droit d'opposition
 
-le requérant privé justifie d'un intérêt prépondérant à la communication primant celui de la personne
-concernée à ce que les données ne soient pas communiquées ;
+<sup>1</sup> Toute personne a le droit de s'opposer à ce que les données personnelles la concernant soient communiquées, si elle rend vraisemblable un intérêt digne de protection.
 
-d.
+<sup>2</sup> Le responsable du traitement rejette ou lève l'opposition :
 
-la personne concernée a expressément donné son consentement ou les circonstances permettent
-de présumer ledit consentement ;
+- a. si la communication est expressément prévue par une disposition légale ;
+- b. si la communication est indispensable à l'accomplissement des tâches publiques du destinataire des données et prime les intérêts de la personne concernée.
 
-e.
+###### Art. 29 Autres droits
 
-la personne concernée a rendu les données personnelles accessibles à tout un chacun et ne s'est
-pas formellement opposée à leur communication ; ou
+<sup>1</sup> Les personnes qui ont un intérêt digne de protection peuvent exiger du responsable du traitement qu'il :
 
-f.
+- a. s'abstienne de procéder à un traitement illicite de données ;
+- b. supprime les effets d'un traitement illicite de données ;
+- c. constate le caractère illicite d'un traitement de données ;
+- d. répare les conséquences d'un traitement illicite de données.
 
-le requérant rend vraisemblable que la personne concernée ne refuse son accord que dans le but de
-l'empêcher de se prévaloir de prétentions juridiques ou de faire valoir d'autres intérêts légitimes ;
-dans ce cas, la personne concernée est invitée, dans la mesure du possible, à se prononcer,
-préalablement à la communication des données.
+<sup>2</sup> Le cas échéant, elles peuvent demander au responsable du traitement de :
 
-2 L'alinéa 1 est également applicable aux informations transmises sur demande en vertu de la loi sur
+- a. rectifier, détruire les données ou les rendre anonymes ;
+- b. publier ou communiquer à des tiers la décision ou la rectification.
 
-l'information[C].
+<sup>3</sup> Si ni l'exactitude, ni l'inexactitude d'une donnée ne peut être établie, le responsable du traitement ajoute à la donnée la mention de son caractère litigieux.
 
-3 Les autorités peuvent communiquer spontanément des données personnelles dans le cadre de
+# Chapitre VII Procédure
 
-l'information au public, en vertu de la loi sur l'information [C] , à condition que la communication réponde
-à un intérêt public ou privé prévalant sur celui de la personne concernée.
-[C] Loi du 24.09.2002 sur l'information (BLV 170.21)
+###### Art. 30 Décision du responsable du traitement
 
-5
+<sup>1</sup> Pour toute demande fondée sur la présente loi, notamment sur les articles 25 à 29, le responsable du traitement rend une décision comprenant les motifs l'ayant conduit à ne pas y donner suite.
 
-Art. 16
+<sup>2</sup> Le responsable du traitement adresse une copie de sa décision au Préposé.
 
-Procédure d'appel 4
+###### Art. 31 Recours[^25] – a) En général
 
-1 Les données peuvent être rendues accessibles au moyen d'une procédure d'appel entre les entités
+<sup>1</sup> L'intéressé peut recourir au Préposé, ou directement au Tribunal cantonal.
 
-soumise à la loi aux conditions de l'article 15. Les données sensibles ou les profils de la personnalité
-ne peuvent être rendus accessibles au moyen d'une procédure d'appel que si une loi au sens formel ou
-un règlement le prévoit.
-2 Les données ne peuvent être rendues accessibles à des personnes privées au moyen d'une procédure
+<sup>2</sup> Au surplus, la loi sur la procédure administrative[^26] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
-d'appel que si une loi au sens formel ou un règlement le prévoit. Les données sensibles ou les profils de
-la personnalité ne peuvent être rendus accessibles que si une loi au sens formel le prévoit
-expressément.
+###### Art. 32 b) Recours au Préposé et conciliation[^27]
 
-Art. 17
+<sup>1</sup> Dès qu'il est saisi du recours, le Préposé le notifie au responsable du traitement.
 
-Communication transfrontière de données
+<sup>2</sup> Le Préposé tente la conciliation afin d'amener les parties à un accord. Il dispose à cet effet des moyens décrits à l'article 38 de la présente loi.
 
-1 La communication vers un pays tiers de données personnelles faisant l'objet d'un traitement, ou
+<sup>3</sup> Si la conciliation aboutit, l'affaire est classée.
 
-destinées à faire l'objet d'un traitement, ne peut avoir lieu que si le pays tiers en question assure un
-niveau de protection adéquat.
-2 L'alinéa précédent n'est pas applicable :
+<sup>4</sup> En cas d'échec de la conciliation, le Préposé rend une décision qu'il notifie au responsable du traitement et à l'intéressé.
 
-a.
+<sup>5</sup> Le responsable du traitement et l'intéressé peuvent recourir au Tribunal cantonal dans un délai de 30 jours dès la notification.
 
-si la personne concernée a donné son consentement, qui doit dans tous les cas être explicite ;
+###### Art. 33 Gratuité[^28]
 
-b.
+<sup>1</sup> La procédure est gratuite.
 
-si la communication de données est nécessaire à l'exécution d'un contrat entre la personne
-concernée et le responsable du traitement ou à l'exécution de mesures pré-contractuelles prises à la
-demande de la personne concernée ;
+<sup>2</sup> Un émolument peut être perçu en cas de demande abusive.
 
-c.
+<sup>3</sup> …
 
-si la communication est nécessaire à la conclusion ou à l'exécution d'un contrat conclu ou à
-conclure, dans l'intérêt de la personne concernée, entre le responsable du traitement et un tiers ;
+# Chapitre VIII Préposé cantonal à la protection des données et à l'information
 
-d.
+###### Art. 34 Désignation
 
-si la communication est, en l'espèce, indispensable soit à la sauvegarde d'un intérêt public, soit à la
-constatation, l'exercice ou la défense d'un droit en justice ;
+<sup>1</sup> Le Préposé est désigné par le Conseil d'Etat, pour une période de 6 ans.
 
-e.
+<sup>2</sup> Son mandat est renouvelable.
 
-si la communication est, en l'espèce nécessaire pour protéger la vie ou l'intégrité corporelle de la
-personne concernée ;
+###### Art. 35 Statut et rattachement[^29]
 
-f.
+<sup>1</sup> Le Préposé exerce son activité de manière indépendante.
 
-si la communication intervient d'un registre public qui, en vertu de dispositions légales ou
-réglementaires, est destiné à l'information du public ou de toute personne justifiant d'un intérêt
-légitime, dans la mesure où les conditions légales pour la consultation sont remplies dans le cas
-particulier ;
+<sup>2</sup> Le Conseil d'Etat décide de son rattachement administratif.
 
-g.
+<sup>3</sup> Le Préposé est tenu au secret de fonction.
 
-si des garanties suffisantes, notamment contractuelles, permettent d'assurer un niveau de
-protection adéquat à l'étranger.
+###### Art. 36 Tâches[^30] – 1. Surveillance
 
-Art. 18
+<sup>1</sup> Le Préposé surveille l'application des prescriptions relatives à la protection des données.
 
-Traitement des données par un tiers
+<sup>2</sup> A cette fin, il dispose des moyens prévus à l'article 38 de la présente loi.
 
-1 Le traitement de données peut être confié à un tiers aux conditions cumulatives suivantes :
+<sup>3</sup> S'il estime que les prescriptions sur la protection des données ont été violées, le Préposé transmet une recommandation à l'entité concernée, en vue de modifier ou cesser le traitement concerné.
 
-4
+<sup>4</sup> L'entité concernée prend position par écrit. Si la recommandation du Préposé n'est pas suivie, ce dernier peut porter l'affaire devant le département ou l'entité concernée, pour décision.
 
-a.
+<sup>5</sup> Le Préposé peut recourir contre la décision rendue conformément à l'alinéa précédent, ainsi que contre la décision rendue par l'autorité compétente (article 30). La loi sur la procédure administrative[^26] est applicable.
 
-le traitement par un tiers est prévu par la loi ou par un contrat ;
+<sup>6</sup> Les rapports d'audit établis par le Préposé en application des dispositions qui précèdent sont communiqués au Président du Conseil d'Etat et au Président de la Commission de gestion du Grand Conseil.
 
-b.
+###### Art. 37 2. Autres tâches[^31]
 
-le responsable du traitement est légitimé à traiter lui-même les données concernées ;
+<sup>1</sup> Outre la surveillance mentionnée ci-dessus, le Préposé :
 
-c.
+- a. promeut la protection des données dans le canton ;
+- b. informe les responsables de traitement sur les exigences posées en matière de protection des données ;
+- c. renseigne les personnes concernées sur les droits découlant de la présente loi ;
+- d. est consulté lors de l'élaboration de loi, règlement, directive ou autre norme impliquant le traitement de données personnelles ;
+- e. intervient, sur demande des responsables de traitement ou des personnes concernées, afin de résoudre des questions soumises à la présente loi, le recours prévu aux articles 30 à 33 de la présente loi étant réservé ;
+- f. peut être consulté sur les projets relatifs à l'installation de systèmes de vidéosurveillance et dispose en cette matière d'un droit de recours, conformément aux articles 22 et suivants de la présente loi ;
+- g. tient à jour le Registre des fichiers institué à l'article 19 de la présente loi ;
+- h. collabore avec les autres autorités compétentes en matière de protection des données des autres cantons, de la Confédération ou de l'étranger.
 
-aucune obligation légale ou contractuelle de garder le secret ne l'interdit.
+<sup>2</sup> En outre, le Préposé connaît des recours prévus à l'article 31 de la présente loi.
 
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
+###### Art. 38 Moyens
 
-6
+<sup>1</sup> Dans le cadre de ses tâches, le Préposé peut :
 
-2 Le tiers est responsable de la sécurité des données qu'il traite.
+- a. accéder aux données faisant l'objet d'un traitement et recueillir toutes les informations nécessaires à l'accomplissement de ses tâches ;
+- b. rendre un préavis préalablement à la mise en œuvre d'un fichier ;
+- c. demander au responsable du traitement de restreindre ou cesser immédiatement, de manière temporaire ou définitive, le traitement de données personnelles, si des intérêts dignes de protection de la personne concernée le requièrent.
 
-Chapitre III
-Art. 19
+###### Art. 39 Obligation de renseigner
 
-Fichiers
+<sup>1</sup> Le responsable du traitement est tenu d'assister le Préposé dans l'accomplissement de ses tâches. A cet effet, il lui fournit les informations ou pièces nécessaires et le laisse accéder à ses locaux.
 
-Registre des fichiers
+<sup>2</sup> Le secret de fonction ne peut être opposé au Préposé.
 
-1 Le Préposé cantonal à la protection des données et à l'information (ci-après : le Préposé) tient un
+<sup>3</sup> Les tiers sont également tenus de fournir les renseignements requis par le Préposé.
 
-registre des fichiers, qui est public et accessible en ligne.
+###### Art. 40 Rapport[^32]
 
-2 Le Conseil d'Etat édicte les règles applicables à la tenue du registre [D] .
+<sup>1</sup> Le Préposé établit chaque année un rapport d'activité.
 
-[D] Règlement du 29.10.2008 d'application de la loi du 11.09.2007 sur la protection des données
+<sup>2</sup> Ce rapport est public. Il renseigne notamment sur les recommandations prévues à l'article 36, alinéa 3 adressées dans l'année et, le cas échéant, sur les démarches entreprises par le Préposé en application de l'article 36, alinéas 4 et 5.
 
-personnelles ( BLV 172.65.1)
+<sup>3</sup> Le Préposé peut établir, en tout temps, un rapport spécial, d'office ou sur demande du Grand Conseil ou du Conseil d'Etat.
 
-Art. 20
+# Chapitre IX Dispositions finales[^33]
 
-Annonce
+###### Art. 41 Violation du devoir de discrétion[^34]
 
-1 Les entités soumises à la présente loi sont tenues d'informer sans délai le Préposé lors de tout projet
+<sup>1</sup> Toute personne ayant révélé intentionnellement, d'une manière illicite, des données personnelles ou sensibles qui ont été portées à sa connaissance dans l'exercice de sa fonction, sera punie d'une amende.
 
-visant à constituer un nouveau fichier contenant des données personnelles.
+<sup>2</sup> Est passible de la même peine la personne ayant révélé intentionnellement, d'une manière illicite, des données personnelles ou sensibles portées à sa connaissance dans le cadre des activités qu'elle exerce pour le compte de personnes soumises à l'obligation de garder le secret.
 
-2 Le Conseil d'Etat fixe les renseignements à fournir lors de l'annonce de fichier.
+<sup>3</sup> L'obligation de discrétion persiste au-delà de la fin des rapports de travail.
 
-Art. 21
+<sup>3bis</sup> Celui qui met en place une installation de vidéosurveillance sans en avoir au préalable demandé l'autorisation ou qui exploite une installation de vidéosurveillance sans en respecter les conditions légales sera puni de l'amende.
 
-Mise en service
+<sup>4</sup> Le droit pénal fédéral est réservé.
 
-1 Les fichiers peuvent être opérationnels dès que le Préposé a été informé de leur constitution.
+# Chapitre X Dispositions transitoires et finales
 
-Art. 21a
+###### Art. 42 Application de la loi[^35]
 
-Exceptions 4
+<sup>1</sup> Tout traitement des données doit se conformer à la présente loi, notamment en matière de légalité, dans les cinq ans suivant son entrée en vigueur.
 
-1 N'ont pas à être déclarés, s'ils ne contiennent pas de données sensibles ou ne constituent pas un
+<sup>2</sup> …
 
-profil de la personnalité :
-a.
+<sup>3</sup> Tout système de vidéosurveillance dissuasive installé par les entités cantonales, les établissements de droit public, et les personnes morales auxquelles le canton a confié des tâches publiques, doit se conformer aux dispositions du chapitre IV de la présente loi dans un délai d'un an suivant l'entrée en vigueur de la loi du 5 juin 2018 modifiant la loi du 11 septembre 2007 sur la protection des données personnelles ; toutefois, les règles relatives à la durée de conservation des images sont immédiatement applicables.
 
-les fichiers renfermant uniquement des informations accessibles au public ;
+<sup>4</sup> Toute modification d'un système de vidéosurveillance communal, autorisé avant l'entrée en vigueur de la loi du 5 juin 2018 modifiant la loi du 11 septembre 2007 sur la protection des données personnelles, est soumise à la procédure d'autorisation prévue au chapitre IV de la présente loi.
 
-b.
+###### Art. 43 …[^36]
 
-les fichiers d'enregistrement de la correspondance ;
+###### Art. 43a Dispositions transitoires de la loi du 05.06.2018[^37]
 
-c.
+<sup>1</sup> Les demandes d'autorisations déposées avant l'entrée en vigueur de la loi du 5 juin 2018 modifiant la présente loi, et pour lesquelles une décision d'autorisation n'a pas encore été rendue, sont soumises à la procédure des articles 22 et suivants de la loi du 11 septembre 2007 sur la protection des données personnelles.
 
-les fichiers d'adresses ;
+###### Art. 44
 
-d.
+<sup>1</sup> La loi du 25 mai 1981 sur les fichiers informatiques et la protection des données personnelles est abrogée.
 
-les fichiers éphémères dont la durée de vie n'excède pas un an.
+###### Art. 45
 
-Chapitre IV
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-Vidéosurveillance
-
-Section I
-
-Dispositions générales et procédure d'autorisation 4
-
-Art. 22
-
-Principes 4
-
-1 Les entités citées à l'article 3, alinéa 2 peuvent installer un système de vidéosurveillance dissuasive,
-
-avec ou sans système d'enregistrement, sur le domaine public ou leur patrimoine affecté à la
-réalisation d'une tâche publique, moyennant le respect des principes et prescriptions de la présente loi.
-
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-7
-
-1bis Les buts d'un système de vidéosurveillance dissuasive sont de garantir la sécurité des personnes et
-
-des biens, d'éviter la perpétration d'infractions sur un certain lieu et de contribuer à la poursuite et à la
-répression d'infractions.
-2…
-3…
-
-4 L'installation du système de vidéosurveillance doit constituer le moyen le plus adéquat pour atteindre
-
-le but poursuivi. Toutes les mesures doivent être prises pour limiter les atteintes aux personnes
-concernées.
-5…
-6…
-7 Le Conseil d'Etat précise les conditions précitées.
-
-Art. 22a
-
-Autorisation 4
-
-1 Préalablement à son exploitation, l'installation de vidéosurveillance doit faire l'objet d'une demande
-
-d'autorisation du responsable du traitement. Il en va de même pour toute modification ultérieure du
-système.
-
-2 L'autorité compétente peut demander l'avis du Préposé avant de statuer. Le Préposé reçoit une copie
-
-de la décision.
-
-3 Si un système ne remplit plus les conditions légales, l'autorisation est retirée.
-4 Le Préposé publie une liste des installations de vidéosurveillance dissuasive qui ont été autorisées.
-5 Le Conseil d'Etat précise dans un règlement la procédure d'autorisation.
-
-Art. 22b
-
-Autorités compétentes 4
-
-1 Lorsque la demande émane d'une entité cantonale, l'autorité compétente est le chef du département
-
-dont dépend l'entité concernée.
-
-2 Lorsque la demande émane d'une entité communale, l'autorité compétente est le préfet du district.
-3 Lorsque la demande émane d'un établissement de droit public cantonal ou d'une personne morale à
-
-laquelle le canton a confié des tâches publiques, l'autorité compétente est l'organe suprême de
-l'établissement.
-
-Art. 22c
-
-Recours 4
-
-1 Le Préposé a la qualité pour recourir contre une décision d'autorisation auprès du Tribunal cantonal.
-2 Le responsable du traitement a la qualité pour recourir contre une décision de refus d'autorisation
-
-auprès du Tribunal cantonal.
-
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-8
-
-Art. 23
-
-Indications
-
-1 Le responsable du traitement doit indiquer de manière visible l'existence du système de
-
-vidéosurveillance aux abords directs de ce dernier.
-
-2 Cette information inclut les coordonnées du responsable du traitement et mentionne le droit d'accès
-
-aux images concernées.
-
-Art. 23a
-
-Durée de conservation des images 4
-
-1 A moins qu'une autorité n'ordonne leur conservation dans le cadre d'une procédure pénale, les images
-
-enregistrées doivent être détruites automatiquement après un délai de sept jours, ou en cas d'atteinte
-aux personnes ou aux biens, après cent jours au maximum.
-
-Art. 23b
-
-Délégation 4
-
-1 L'exploitation d'une installation de vidéosurveillance peut être déléguée à un tiers aux conditions de
-
-l'article 18.
-
-2 La délégation fait l'objet d'une décision d'autorisation en application de la procédure prévue aux
-
-articles 22a et 22b.
-
-3 Le responsable du traitement procède à des contrôles réguliers afin de s'assurer que les conditions
-
-légales sont respectées.
-
-Art. 23c
-
-Autorisation cadre 4
-
-1 Si les besoins spécifiques d'une entité mentionnée à l'article 3, alinéa 2, lettres a à cbisle justifient,
-
-l'autorité compétente peut délivrer une autorisation de principe, dite autorisation cadre, permettant à
-l'entité bénéficiaire d'installer et d'exploiter, aux conditions définies par l'autorisation cadre, plusieurs
-installations de vidéosurveillance.
-2 Pour toute installation d'un système de vidéosurveillance, l'entité cantonale au bénéfice d'une
-
-autorisation cadre en informe l'autorité compétente et le Préposé.
-
-3 Le Conseil d'Etat précise dans un règlement les conditions d'octroi d'une autorisation cadre.
-
-Art. 23d
-
-Sécurité des données 4
-
-1 Le responsable du traitement prend les mesures de sécurité appropriées afin de protéger les données
-
-enregistrées ou en transfert sur les réseaux informatiques et d'éviter tout traitement illicite de celles-ci.
-Il limite notamment l'accès aux données et aux locaux qui les contiennent.
-2 Il doit installer et maintenir un système de journalisation automatique permettant de contrôler les
-
-accès aux images.
-
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-9
-
-Art. 23e
-
-Traitement des données 4
-
-1 L'accès aux images est limité aux personnes désignées par le responsable de traitement, ainsi qu'à
-
-celles qui peuvent se prévaloir d'un droit d'accès à leurs propres données, au sens du chapitre VI.
-
-2 Le responsable de traitement définit la procédure à suivre pour les opérations techniques de gestion
-
-des systèmes et des données informatiques liées à la vidéosurveillance.
-
-3 En vue d'obtenir des moyens de preuve, les images enregistrées peuvent être analysées en cas de
-
-dénonciation pénale, de plainte pénale ou d'indices concrets de la commission d'un acte pénalement
-punissable.
-4 Le responsable du traitement ne peut transmettre les images enregistrées qu'aux autorités chargées
-
-de poursuivre l'infraction pénale.
-
-Section II
-Art. 23f
-
-Dispositions spéciales 4
-Communes 4
-
-1 Outre le respect des conditions posées à la section précédente, l'installation d'un système de
-
-vidéosurveillance sur le domaine public et le patrimoine affecté à la réalisation d'une tâche publique
-communale ou intercommunale nécessite l'adoption d'un règlement communal ou intercommunal.
-2 Les images enregistrées par le système de vidéosurveillance ne peuvent être utilisées que selon les
-
-modalités, aux conditions et aux fins fixées dans le règlement qui l'institue.
-3 Ce règlement ne peut déroger aux conditions minimales fixées par la loi.
-
-Art. 23g
-
-Etablissements scolaires 4
-
-1 L'installation d'un système de vidéosurveillance dans ou aux abords immédiats d'un établissement
-
-scolaire communal ou intercommunal nécessite, outre l'autorisation prévue à l'article 22a, l'approbation
-du département chargé de la formation.
-
-Art. 23h
-
-Etablissements pénitentiaires 4
-
-1 Les établissements pénitentiaires peuvent installer un système de vidéosurveillance de sécurité.
-2 Le Conseil d'Etat fixe les conditions à respecter quant à l'exploitation d'un système de
-
-vidéosurveillance de sécurité.
-
-3 Au surplus, les dispositions du présent chapitre ne s'appliquent pas à la vidéosurveillance dans les
-
-établissements pénitentiaires.
-
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-10
-
-Chapitre V
-
-Statistiques, planification et recherche
-
-Art. 24
-1 Les entités soumises à la présente loi sont en droit de traiter des données personnelles et de les
-
-communiquer à des fins de recherche, de la planification ou de la statistique, aux conditions suivantes :
-a.
-
-elles sont rendues anonymes dès que le but de leur traitement le permet ;
-
-b.
-
-le destinataire ne communique les données à des tiers qu'avec le consentement de l'entité qui les lui
-a transmises ;
-
-c.
-
-les résultats du traitement sont publiés sous une forme ne permettant pas d'identifier les personnes
-concernées.
-
-2 Les articles 5, 6, 15 de la présente loi ne sont pas applicables.
-3 La loi sur la statistique cantonale [E] est pour le surplus applicable.
-
-[E] Loi du 15.09.1999 sur la statistique cantonale (BLV 431.01)
-
-Chapitre VI
-Art. 25
-
-Droits de la personne concernée
-
-Droit d'accès à ses propres données 4
-
-1 Toute personne a, en tout temps, libre accès aux données la concernant.
-2 Elle peut également requérir du responsable du traitement la confirmation qu'aucune donnée la
-
-concernant n'a été collectée.
-
-3 La personne qui fait valoir son droit doit justifier de son identité.
-4 Nul ne peut renoncer par avance au droit d'accès.
-
-Art. 26
-
-Modalités
-
-1 La demande portant sur la communication de données personnelles n'est soumise à aucune exigence
-
-de forme. Elle doit toutefois contenir les indications suffisantes pour permettre d'identifier la donnée
-concernée.
-2 La communication de données a lieu sur place ou se fait par écrit, sauf disposition contraire.
-3 Avec l'accord du requérant, la communication peut également se faire par oral.
-4 La communication des données est, en règle générale, gratuite.
-5 Le responsable du traitement qui répond à la demande peut percevoir un émolument :
-
-4
-
-a.
-
-lorsque la communication requiert un travail important ;
-
-b.
-
-en cas de demandes répétitives ;
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-11
-
-c.
-
-lorsqu'une copie est demandée.
-
-6 Le Conseil d'Etat fixe le tarif des émoluments.
-
-Art. 26a
-
-Délais 4
-
-1 Le responsable de traitement répond dans les trente jours à compter de la date de réception de la
-
-demande par l'entité concernée.
-
-Art. 27
-
-Restrictions
-
-1 Le responsable du traitement peut restreindre la consultation, voire refuser celle-ci, si :
-
-a.
-
-la loi le prévoit expressément ;
-
-b.
-
-un intérêt public ou privé prépondérant l'exige ;
-
-c.
-
-elle est impossible ou nécessite des efforts disproportionnés.
-
-2 Le droit d'accès aux données médicales est régi par la loi sur la santé publique [F] .
-3 Dès que le motif justifiant la restriction du devoir d'accès disparaît, le responsable du traitement doit
-
-fournir l'information.
-
-[F] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
-Art. 28
-
-Droit d'opposition
-
-1 Toute personne a le droit de s'opposer à ce que les données personnelles la concernant soient
-
-communiquées, si elle rend vraisemblable un intérêt digne de protection.
-2 Le responsable du traitement rejette ou lève l'opposition :
-
-a.
-
-si la communication est expressément prévue par une disposition légale ;
-
-b.
-
-si la communication est indispensable à l'accomplissement des tâches publiques du destinataire
-des données et prime les intérêts de la personne concernée.
-
-Art. 29
-
-Autres droits
-
-1 Les personnes qui ont un intérêt digne de protection peuvent exiger du responsable du traitement
-
-qu'il :
-a.
-
-s'abstienne de procéder à un traitement illicite de données ;
-
-b.
-
-supprime les effets d'un traitement illicite de données ;
-
-c.
-
-constate le caractère illicite d'un traitement de données ;
-
-d.
-
-répare les conséquences d'un traitement illicite de données.
-
-2 Le cas échéant, elles peuvent demander au responsable du traitement de :
-
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-12
-
-a.
-
-rectifier, détruire les données ou les rendre anonymes ;
-
-b.
-
-publier ou communiquer à des tiers la décision ou la rectification.
-
-3 Si ni l'exactitude, ni l'inexactitude d'une donnée ne peut être établie, le responsable du traitement
-
-ajoute à la donnée la mention de son caractère litigieux.
-
-Chapitre VII
-Art. 30
-
-Procédure
-
-Décision du responsable du traitement
-
-1 Pour toute demande fondée sur la présente loi, notamment sur les articles 25 à 29, le responsable du
-
-traitement rend une décision comprenant les motifs l'ayant conduit à ne pas y donner suite.
-2 Le responsable du traitement adresse une copie de sa décision au Préposé.
-
-Art. 31
-
-Recours 3
-
-a) En général
-
-1 L'intéressé peut recourir au Préposé, ou directement au Tribunal cantonal.
-2 Au surplus, la loi sur la procédure administrative [G] est applicable aux décisions rendues en vertu de la
-
-présente loi, ainsi qu'aux recours contre dites décisions.
-
-[G] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Art. 32
-
-b) Recours au Préposé et conciliation 1, 2, 4
-
-1 Dès qu'il est saisi du recours, le Préposé le notifie au responsable du traitement.
-2 Le Préposé tente la conciliation afin d'amener les parties à un accord. Il dispose à cet effet des
-
-moyens décrits à l'article 38 de la présente loi.
-
-3 Si la conciliation aboutit, l'affaire est classée.
-4 En cas d'échec de la conciliation, le Préposé rend une décision qu'il notifie au responsable du
-
-traitement et à l'intéressé.
-
-5 Le responsable du traitement et l'intéressé peuvent recourir au Tribunal cantonal dans un délai
-
-de 30 jours dès la notification.
-
-Art. 33
-
-Gratuité 3
-
-1 La procédure est gratuite.
-2 Un émolument peut être perçu en cas de demande abusive.
-3…
-
-3
-1
-2
-4
-
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-Modifié par le décret du 06.05.2008 entré en vigueur le 01.01.2009
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-13
-
-Chapitre VIII
-Art. 34
-
-Préposé cantonal à la protection des données et à
-l'information
-
-Désignation
-
-1 Le Préposé est désigné par le Conseil d'Etat, pour une période de 6 ans.
-2 Son mandat est renouvelable.
-
-Art. 35
-
-Statut et rattachement 4
-
-1 Le Préposé exerce son activité de manière indépendante.
-2 Le Conseil d'Etat décide de son rattachement administratif.
-3 Le Préposé est tenu au secret de fonction.
-
-Art. 36
-
-Tâches 4
-
-1. Surveillance
-
-1 Le Préposé surveille l'application des prescriptions relatives à la protection des données.
-2 A cette fin, il dispose des moyens prévus à l'article 38 de la présente loi.
-3 S'il estime que les prescriptions sur la protection des données ont été violées, le Préposé transmet
-
-une recommandation à l'entité concernée, en vue de modifier ou cesser le traitement concerné.
-
-4 L'entité concernée prend position par écrit. Si la recommandation du Préposé n'est pas suivie, ce
-
-dernier peut porter l'affaire devant le département ou l'entité concernée, pour décision.
-
-5 Le Préposé peut recourir contre la décision rendue conformément à l'alinéa précédent, ainsi que
-
-contre la décision rendue par l'autorité compétente (article 30). La loi sur la procédure administrative[G]
-est applicable.
-6 Les rapports d'audit établis par le Préposé en application des dispositions qui précèdent sont
-
-communiqués au Président du Conseil d'Etat et au Président de la Commission de gestion du Grand
-Conseil.
-[G] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Art. 37
-
-2. Autres tâches 4
-
-1 Outre la surveillance mentionnée ci-dessus, le Préposé :
-
-4
-
-a.
-
-promeut la protection des données dans le canton ;
-
-b.
-
-informe les responsables de traitement sur les exigences posées en matière de protection des
-données ;
-
-c.
-
-renseigne les personnes concernées sur les droits découlant de la présente loi ;
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-14
-
-d.
-
-est consulté lors de l'élaboration de loi, règlement, directive ou autre norme impliquant le traitement
-de données personnelles ;
-
-e.
-
-intervient, sur demande des responsables de traitement ou des personnes concernées, afin de
-résoudre des questions soumises à la présente loi, le recours prévu aux articles 30 à 33 de la
-présente loi étant réservé ;
-
-f.
-
-peut être consulté sur les projets relatifs à l'installation de systèmes de vidéosurveillance et dispose
-en cette matière d'un droit de recours, conformément aux articles 22 et suivants de la présente loi ;
-
-g.
-
-tient à jour le Registre des fichiers institué à l'article 19 de la présente loi ;
-
-h.
-
-collabore avec les autres autorités compétentes en matière de protection des données des autres
-cantons, de la Confédération ou de l'étranger.
-
-2 En outre, le Préposé connaît des recours prévus à l'article 31 de la présente loi.
-
-Art. 38
-
-Moyens
-
-1 Dans le cadre de ses tâches, le Préposé peut :
-
-a.
-
-accéder aux données faisant l'objet d'un traitement et recueillir toutes les informations nécessaires à
-l'accomplissement de ses tâches ;
-
-b.
-
-rendre un préavis préalablement à la mise en œuvre d'un fichier ;
-
-c.
-
-demander au responsable du traitement de restreindre ou cesser immédiatement, de manière
-temporaire ou définitive, le traitement de données personnelles, si des intérêts dignes de protection
-de la personne concernée le requièrent.
-
-Art. 39
-
-Obligation de renseigner
-
-1 Le responsable du traitement est tenu d'assister le Préposé dans l'accomplissement de ses tâches. A
-
-cet effet, il lui fournit les informations ou pièces nécessaires et le laisse accéder à ses locaux.
-2 Le secret de fonction ne peut être opposé au Préposé.
-3 Les tiers sont également tenus de fournir les renseignements requis par le Préposé.
-
-Art. 40
-
-Rapport 4
-
-1 Le Préposé établit chaque année un rapport d'activité.
-2 Ce rapport est public. Il renseigne notamment sur les recommandations prévues à l'article 36,
-
-alinéa 3 adressées dans l'année et, le cas échéant, sur les démarches entreprises par le Préposé en
-application de l'article 36, alinéas 4 et 5.
-3 Le Préposé peut établir, en tout temps, un rapport spécial, d'office ou sur demande du Grand Conseil
-
-ou du Conseil d'Etat.
-
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-15
-
-Chapitre IX
-Art. 41
-
-Dispositions finales 4
-
-Violation du devoir de discrétion 4
-
-1 Toute personne ayant révélé intentionnellement, d'une manière illicite, des données personnelles ou
-
-sensibles qui ont été portées à sa connaissance dans l'exercice de sa fonction, sera punie d'une
-amende.
-
-2 Est passible de la même peine la personne ayant révélé intentionnellement, d'une manière illicite, des
-
-données personnelles ou sensibles portées à sa connaissance dans le cadre des activités qu'elle
-exerce pour le compte de personnes soumises à l'obligation de garder le secret.
-3 L'obligation de discrétion persiste au-delà de la fin des rapports de travail.
-
-3bis Celui qui met en place une installation de vidéosurveillance sans en avoir au préalable demandé
-
-l'autorisation ou qui exploite une installation de vidéosurveillance sans en respecter les conditions
-légales sera puni de l'amende.
-4 Le droit pénal fédéral est réservé.
-
-Chapitre X
-Art. 42
-
-Dispositions transitoires et finales
-
-Application de la loi 4
-
-1 Tout traitement des données doit se conformer à la présente loi, notamment en matière de légalité,
-
-dans les cinq ans suivant son entrée en vigueur.
-2…
-
-3 Tout système de vidéosurveillance dissuasive installé par les entités cantonales, les établissements
-
-de droit public, et les personnes morales auxquelles le canton a confié des tâches publiques, doit se
-conformer aux dispositions du chapitre IV de la présente loi dans un délai d'un an suivant l'entrée en
-vigueur de la loi du 5 juin 2018 modifiant la loi du 11 septembre 2007 sur la protection des données
-personnelles ; toutefois, les règles relatives à la durée de conservation des images sont
-immédiatement applicables.
-
-4 Toute modification d'un système de vidéosurveillance communal, autorisé avant l'entrée en vigueur
-
-de la loi du 5 juin 2018 modifiant la loi du 11 septembre 2007 sur la protection des données
-personnelles, est soumise à la procédure d'autorisation prévue au chapitre IV de la présente loi.
-
-Art. 43
-
-…4
-
-Art. 43a
-
-Dispositions transitoires de la loi du 05.06.2018[H]
-
-1 Les demandes d'autorisations déposées avant l'entrée en vigueur de la loi du 5 juin 2018 modifiant la
-
-présente loi, et pour lesquelles une décision d'autorisation n'a pas encore été rendue, sont soumises à
-la procédure des articles 22 et suivants de la loi du 11 septembre 2007 sur la protection des données
-personnelles.
-
-4
-
-Modifié par la loi du 05.06.2018 entrée en vigueur le 01.10.2018
-
-16
-
-[H] Correspond à l'article 2 de la loi modifiante du 05.06.2018
-
-Art. 44
-1 La loi du 25 mai 1981 sur les fichiers informatiques et la protection des données personnelles est
-
-abrogée.
-
-Art. 45
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
-en vigueur.
-
-17
+[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^2]: Historique: Modif. 4 du 05.06.2018 (Introduction Al. 2cbis, 3c; entrée en vigueur au 01.10.2018) / Modif. 5 du 24.05.2022 (Introduction Al. 2, f-g; entrée en vigueur au 01.01.2023) / Modif. 6 du 02.05.2023 (Modification Al. 3, c; entrée en vigueur au 01.09.2023)
+[^3]: Loi du 24.09.2002 sur l'information (BLV 170.21)
+[^4]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 1; entrée en vigueur au 01.10.2018)
+[^5]: Règlement du 29.10.2008 d'application de la loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65.1)
+[^6]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 21a; entrée en vigueur au 01.10.2018)
+[^7]: Historique: Modif. 4 du 05.06.2018 (Introduction ; entrée en vigueur au 01.10.2018)
+[^8]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 1; entrée en vigueur au 01.10.2018; Introduction Al. 1bis; entrée en vigueur au 01.10.2018; Abrogation Al. 2,3,5,6; entrée en vigueur au 01.10.2018)
+[^9]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 22a; entrée en vigueur au 01.10.2018)
+[^10]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 22b; entrée en vigueur au 01.10.2018)
+[^11]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 22c; entrée en vigueur au 01.10.2018)
+[^12]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23a; entrée en vigueur au 01.10.2018)
+[^13]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23b; entrée en vigueur au 01.10.2018)
+[^14]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23c; entrée en vigueur au 01.10.2018)
+[^15]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23d; entrée en vigueur au 01.10.2018)
+[^16]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23e; entrée en vigueur au 01.10.2018)
+[^17]: Historique: Modif. 4 du 05.06.2018 (Introduction ; entrée en vigueur au 01.10.2018)
+[^18]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23f; entrée en vigueur au 01.10.2018)
+[^19]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23g; entrée en vigueur au 01.10.2018)
+[^20]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 23h; entrée en vigueur au 01.10.2018)
+[^21]: Loi du 15.09.1999 sur la statistique cantonale (BLV 431.01)
+[^22]: Historique: Modif. 4 du 05.06.2018 (Modification Al. t; entrée en vigueur au 01.10.2018)
+[^23]: Historique: Modif. 4 du 05.06.2018 (Introduction Art. 26a; entrée en vigueur au 01.10.2018)
+[^24]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^25]: Historique: Modif. 3 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Introduction Al. 2; entrée en vigueur au 01.01.2009)
+[^26]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^27]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 5; entrée en vigueur au 01.01.2008) / Modif. 2 du 06.05.2008 (Modification Al. 5; entrée en vigueur au 01.01.2009) / Modif. 4 du 05.06.2018 (Modification Al. 5; entrée en vigueur au 01.10.2018)
+[^28]: Historique: Modif. 3 du 28.10.2008 (Abrogation Al. 3; entrée en vigueur au 01.01.2009)
+[^29]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 2; entrée en vigueur au 01.10.2018)
+[^30]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 4,5; entrée en vigueur au 01.10.2018; Introduction Al. 6; entrée en vigueur au 01.10.2018)
+[^31]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 1 f; entrée en vigueur au 01.10.2018)
+[^32]: Historique: Modif. 4 du 05.06.2018 (Modification Al. 2; entrée en vigueur au 01.10.2018)
+[^33]: Historique: Modif. 4 du 05.06.2018 (Modification ; entrée en vigueur au 01.10.2018)
+[^34]: Historique: Modif. 4 du 05.06.2018 (Introduction Al. 3bis; entrée en vigueur au 01.10.2018)
+[^35]: Historique: Modif. 4 du 05.06.2018 (Modification Al. t,1; entrée en vigueur au 01.10.2018; Abrogation Al. 2; entrée en vigueur au 01.10.2018; Introduction Al. 3,4; entrée en vigueur au 01.10.2018)
+[^36]: Historique: Modif. 4 du 05.06.2018 (Abrogation Art. 43; entrée en vigueur au 01.10.2018)
+[^37]: Correspond à l'article 2 de la loi modifiante du 05.06.2018
+[^38]: Loi du 01.12.1980 sur les dossiers de police judiciaire (BLV 133.17)
