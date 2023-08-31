@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/31"
 title: "Legge federale del 18 marzo 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT)"
 short: "LSCPT"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2018-31-20220601-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-31-20230901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Legge federale<br>sulla sorveglianza della corrispondenza postale<br>e del traffico delle telecomunicazioni<br>(LSCPT)
 
-del 18 marzo 2016 (Stato 1° giugno 2022)
+del 18 marzo 2016 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -58,13 +58,13 @@ La presente legge determina obblighi di collaborazione per le seguenti persone (
 
 <sup>3</sup> Le autorità di concessione e le autorità di vigilanza competenti in materia di servizi postali e di servizi di telecomunicazione, le autorità di perseguimento penale e il Servizio collaborano all’esecuzione dei compiti di quest’ultimo.
 
-###### Art. 4 Trattamento di dati personali
+###### Art. 4[^11] Trattamento di dati personali
 
-Il Servizio, le autorità abilitate a disporre la sorveglianza, le autorità d’approvazione, i fornitori di servizi postali e i fornitori di servizi di telecomunicazione possono trattare i dati personali, compresi i dati personali degni di particolare protezione e i profili della personalità, di cui necessitano per disporre, approvare e attuare la sorveglianza.
+Il Servizio, le autorità abilitate a disporre la sorveglianza, le autorità d’approvazione, i fornitori di servizi postali e i fornitori di servizi di telecomunicazione possono trattare i dati personali, compresi i dati personali degni di particolare protezione, di cui necessitano per disporre, approvare e attuare la sorveglianza.
 
 ###### Art. 5 Organo consultivo
 
-<sup>1</sup> Il DFGP può istituire un organo consultivo composto di rappresentanti del DFGP, del Servizio, dei Cantoni, delle autorità di perseguimento penale, del Servizio delle attività informative della Confederazione (SIC), dei fornitori di servizi postali e dei fornitori di servizi di telecomunicazione.[^11]
+<sup>1</sup> Il DFGP può istituire un organo consultivo composto di rappresentanti del DFGP, del Servizio, dei Cantoni, delle autorità di perseguimento penale, del Servizio delle attività informative della Confederazione (SIC), dei fornitori di servizi postali e dei fornitori di servizi di telecomunicazione.[^12]
 
 <sup>2</sup> L’organo consultivo consente lo scambio di esperienze e opinioni tra i rappresentanti di cui al capoverso 1. Esso valuta revisioni della presente legge e delle disposizioni d’esecuzione e modifiche della prassi delle autorità per favorire l’attuazione ineccepibile delle sorveglianze e lo sviluppo continuo in questo settore. Esprime un proprio parere sui progetti di revisione e può di sua iniziativa formulare raccomandazioni.
 
@@ -83,7 +83,7 @@ Il sistema di trattamento serve a:
 - a. ricevere i dati raccolti mediante la sorveglianza del traffico delle telecomunicazioni e metterli a disposizione delle autorità legittimate ad accedervi;
 - b. mantenere per lungo tempo la leggibilità e la sicurezza dei dati raccolti mediante la sorveglianza del traffico delle telecomunicazioni;
 - c. mettere a disposizione informazioni sull’accesso ai servizi di telecomunicazione;
-- d.[^12] offrire funzioni per il trattamento dei dati memorizzati nel sistema, comprese funzioni di analisi come la visualizzazione, l’avviso di eventi particolari o il riconoscimento del parlante;
+- d.[^13] offrire funzioni per il trattamento dei dati memorizzati nel sistema, comprese funzioni di analisi come la visualizzazione, l’avviso di eventi particolari o il riconoscimento del parlante;
 - e. sostenere lo svolgimento e il controllo delle pratiche.
 
 ###### Art. 8 Contenuto del sistema di trattamento
@@ -93,8 +93,8 @@ Il sistema di trattamento contiene:
 - a. il contenuto del traffico delle telecomunicazioni della persona sorvegliata;
 - b. i dati che indicano con quali persone la persona sorvegliata è o è stata in contatto, nonché il momento, la durata, l’origine e le caratteristiche tecniche delle relative telecomunicazioni (metadati delle telecomunicazioni);
 - c. indicazioni sui servizi di telecomunicazione;
-- d.[^13] i dati, in particolare i dati personali, necessari per lo svolgimento e il controllo delle pratiche nonché per le funzioni di trattamento;
-- e. [^14] i risultati ottenuti dal trattamento dei dati raccolti mediante la sorveglianza del traffico delle telecomunicazioni ai sensi della presente legge, comprese le analisi come la visualizzazione, l’avviso di eventi particolari o il riconoscimento del parlante.
+- d.[^14] i dati, in particolare i dati personali, necessari per lo svolgimento e il controllo delle pratiche nonché per le funzioni di trattamento;
+- e. [^15] i risultati ottenuti dal trattamento dei dati raccolti mediante la sorveglianza del traffico delle telecomunicazioni ai sensi della presente legge, comprese le analisi come la visualizzazione, l’avviso di eventi particolari o il riconoscimento del parlante.
 
 ###### Art. 9 Accesso al sistema di trattamento
 
@@ -118,10 +118,10 @@ All’autorità che ne fa richiesta, i dati raccolti durante la sorveglianza son
 Per quanto concerne i dati raccolti nell’ambito di un procedimento penale o per l’esecuzione di una domanda di assistenza giudiziaria:
 
 - a. il diritto di consultare gli atti e il diritto di essere informati sui dati nell’ambito di un procedimento pendente sono retti dal diritto di procedura applicabile;
-- b. il diritto d’accesso ai dati dopo la chiusura del procedimento è retto dalla legge federale del 19 giugno 1992[^15] sulla protezione dei dati (LPD) se l’autorità incaricata della domanda di assistenza giudiziaria è un’autorità federale o dal diritto cantonale se è un’autorità cantonale.
-- [tab] <sup>2</sup> Il diritto d’accesso ai dati raccolti nell’ambito della ricerca di persone scomparse o di condannati è retto dalla LPD se l’autorità incaricata della ricerca è un’autorità federale o dal diritto cantonale se è un’autorità cantonale. L’articolo 279 CPP[^16] è applicabile per analogia.
-- [tab] <sup>2bis</sup> Il diritto d’accesso ai dati raccolti nell’ambito dell’esecuzione della LAIn[^17] è retto dalla LAIn.[^18]
-- [tab] <sup>2ter</sup> Il diritto d’accesso ai dati raccolti nell’ambito di localizzazioni tramite telefonia mobile ai sensi dell’articolo 23*q* capoverso 3 LMSI[^19] è retto dalla LPD se l’autorità incaricata della sorveglianza è un’autorità federale o dal diritto cantonale se è un’autorità cantonale.[^20]
+- b.[^16] il diritto d’accesso ai dati dopo la chiusura del procedimento è retto dalla legge federale del 25 settembre 2020[^17] sulla protezione dei dati (LPD) se l’autorità incaricata della domanda di assistenza giudiziaria è un’autorità federale o dal diritto cantonale se è un’autorità cantonale.
+- [tab] <sup>2</sup> Il diritto d’accesso ai dati raccolti nell’ambito della ricerca di persone scomparse o di condannati è retto dalla LPD se l’autorità incaricata della ricerca è un’autorità federale o dal diritto cantonale se è un’autorità cantonale. L’articolo 279 CPP[^18] è applicabile per analogia.
+- [tab] <sup>2bis</sup> Il diritto d’accesso ai dati raccolti nell’ambito dell’esecuzione della LAIn[^19] è retto dalla LAIn.[^20]
+- [tab] <sup>2ter</sup> Il diritto d’accesso ai dati raccolti nell’ambito di localizzazioni tramite telefonia mobile ai sensi dell’articolo 23*q* capoverso 3 LMSI[^21] è retto dalla LPD se l’autorità incaricata della sorveglianza è un’autorità federale o dal diritto cantonale se è un’autorità cantonale.[^22]
 
 <sup>3</sup> La persona interessata dalla sorveglianza può far valere i suoi diritti presso l’autorità investita del procedimento o, se nessuna autorità ne è più investita, presso l’ultima che ne è stata investita. Il Servizio non è competente per accordare l’accesso ai dati.
 
@@ -137,11 +137,11 @@ Per quanto concerne i dati raccolti nell’ambito di un procedimento penale o pe
 
 <sup>4</sup> La durata della conservazione nel sistema di trattamento dei dati raccolti durante la ricerca di una persona condannata a una pena detentiva è retta dal diritto processuale penale applicabile. I dati raccolti durante la ricerca di una persona nei cui confronti è stata ordinata una misura privativa della libertà sono conservati nel sistema di trattamento finché necessario per lo scopo perseguito, ma al massimo per 30 anni dalla fine della sorveglianza.
 
-<sup>4bis</sup> I dati raccolti nell’ambito dell’esecuzione della LAIn[^21] sono conservati nel sistema di trattamento finché necessario per lo scopo perseguito, ma al massimo per 30 anni dalla fine della sorveglianza.[^22]
+<sup>4bis</sup> I dati raccolti nell’ambito dell’esecuzione della LAIn[^23] sono conservati nel sistema di trattamento finché necessario per lo scopo perseguito, ma al massimo per 30 anni dalla fine della sorveglianza.[^24]
 
-<sup>4ter</sup> I dati raccolti nell’ambito di localizzazioni tramite telefonia mobile ai sensi dell’articolo 23*q* capoverso 3 LMSI[^23] sono conservati nel sistema di trattamento al massimo per 100 giorni dalla fine della sorveglianza. Se sussiste un motivo concreto per ritenere che tali dati possano servire in un procedimento penale, il termine di conservazione è retto dalle disposizioni del diritto di procedura penale applicabile.[^24]
+<sup>4ter</sup> I dati raccolti nell’ambito di localizzazioni tramite telefonia mobile ai sensi dell’articolo 23*q* capoverso 3 LMSI[^25] sono conservati nel sistema di trattamento al massimo per 100 giorni dalla fine della sorveglianza. Se sussiste un motivo concreto per ritenere che tali dati possano servire in un procedimento penale, il termine di conservazione è retto dalle disposizioni del diritto di procedura penale applicabile.[^26]
 
-<sup>5</sup> L’autorità investita del procedimento o, se nessuna autorità ne è più investita, l’ultima che ne è stata investita è responsabile del rispetto dei termini stabiliti nei capoversi 1–4<sup>ter</sup>.[^25] Prima della scadenza del termine di conservazione dei dati informa il Servizio su come procedere con i dati da eliminare dal sistema di trattamento conformemente al diritto applicabile. Trascorsi 30 anni dalla fine della sorveglianza, il Servizio si informa presso l’autorità menzionata su come procedere con i dati ancora presenti nel sistema.
+<sup>5</sup> L’autorità investita del procedimento o, se nessuna autorità ne è più investita, l’ultima che ne è stata investita è responsabile del rispetto dei termini stabiliti nei capoversi 1–4<sup>ter</sup>.[^27] Prima della scadenza del termine di conservazione dei dati informa il Servizio su come procedere con i dati da eliminare dal sistema di trattamento conformemente al diritto applicabile. Trascorsi 30 anni dalla fine della sorveglianza, il Servizio si informa presso l’autorità menzionata su come procedere con i dati ancora presenti nel sistema.
 
 <sup>6</sup> Il Consiglio federale precisa le modalità del rispetto dei termini e stabilisce le modalità dell’informazione secondo il capoverso 5.
 
@@ -153,26 +153,26 @@ Per quanto concerne i dati raccolti nell’ambito di un procedimento penale o pe
 
 <sup>3</sup> Le persone obbligate a collaborare sono responsabili della sicurezza dei dati fino al punto della loro consegna al Servizio. Si conformano alle istruzioni del Servizio concernenti la sicurezza dei dati.
 
-###### Art. 13 Responsabilità
+###### Art. 13[^28] Responsabilità
 
-Le autorità che hanno accesso al sistema di trattamento conformemente all’articolo 9 sono considerate detentrici della collezione dei dati raccolti durante le sorveglianze di loro competenza.
+Le autorità che hanno accesso al sistema di trattamento conformemente all’articolo 9 sono considerate titolari del trattamento per quanto concerne i dati raccolti durante le sorveglianze di loro competenza.
 
 ###### Art. 14 Interfaccia con la rete dei sistemi d’informazione di polizia dell’Ufficio federale di polizia
 
 <sup>1</sup>
 
-Una copia dei dati contenuti nel sistema di trattamento può essere trasferita mediante procedura di richiamo nei sistemi d’informazione di cui agli articoli 10, 12 e 13 della legge federale del 13 giugno 2008[^26] sui sistemi d’informazione di polizia della Confederazione (LSIP), sempre che:
+Una copia dei dati contenuti nel sistema di trattamento può essere trasferita mediante procedura di richiamo nei sistemi d’informazione di cui agli articoli 10, 12 e 13 della legge federale del 13 giugno 2008[^29] sui sistemi d’informazione di polizia della Confederazione (LSIP), sempre che:
 
 - a. il diritto applicabile consenta il trattamento dei dati in tali sistemi d’informazione; e
 - b. sia garantito che soltanto le persone incaricate del procedimento in questione abbiano accesso ai dati.
 
 <sup>2</sup> Il trasferimento può essere eseguito soltanto da una persona che ha diritto di accedere al sistema di trattamento in virtù della presente legge e di accedere al sistema d’informazione in questione in virtù della LSIP.
 
-###### Art. 14a[^27] Interfaccia con i sistemi d’informazione del SIC
+###### Art. 14a[^30] Interfaccia con i sistemi d’informazione del SIC
 
 <sup>1</sup>
 
-Una copia dei dati contenuti nel sistema di trattamento può essere trasferita mediante procedura di richiamo nei sistemi d’informazione di cui all’articolo 58 LAIn[^28], sempre che:
+Una copia dei dati contenuti nel sistema di trattamento può essere trasferita mediante procedura di richiamo nei sistemi d’informazione di cui all’articolo 58 LAIn[^31], sempre che:
 
 - a. il diritto applicabile consenta il trattamento dei dati in tali sistemi d’informazione; e
 - b. sia garantito che soltanto le persone incaricate del procedimento in questione abbiano accesso ai dati.
@@ -190,9 +190,9 @@ Il Servizio fornisce informazioni sui dati di cui agli articoli 21 e 22 esclusiv
 - a. alle autorità federali e cantonali che possono disporre o approvare una sorveglianza del traffico delle telecomunicazioni o alle autorità da esse designate, al fine di determinare i servizi e le persone da sorvegliare e le persone che comunicano con loro;
 - b. all’Ufficio federale di polizia e alle autorità di polizia cantonali e comunali, al fine di adempiere compiti di polizia;
 - c. alle competenti autorità federali e cantonali, al fine di concludere cause di diritto penale amministrativo;
-- d.[^29] al SIC, al fine di eseguire i compiti secondo la LAIn[^30].
+- d.[^32] al SIC, al fine di eseguire i compiti secondo la LAIn[^33].
 
-<sup>2</sup> Il Servizio fornisce informazioni sui dati di cui all’articolo 21 inoltre all’autorità federale competente secondo gli articoli 10 capoverso 3 e 23 della legge federale del 19 dicembre 1986[^31] contro la concorrenza sleale (LCSl), su sua richiesta, al fine di sporgere querela per un atto di concorrenza sleale secondo l’articolo 3 capoverso 1 lettera u LCSl.[^32]
+<sup>2</sup> Il Servizio fornisce informazioni sui dati di cui all’articolo 21 inoltre all’autorità federale competente secondo gli articoli 10 capoverso 3 e 23 della legge federale del 19 dicembre 1986[^34] contro la concorrenza sleale (LCSl), su sua richiesta, al fine di sporgere querela per un atto di concorrenza sleale secondo l’articolo 3 capoverso 1 lettera u LCSl.[^35]
 
 ###### Art. 16 Compiti generali nell’ambito della sorveglianza
 
@@ -201,7 +201,7 @@ Nell’ambito della sorveglianza della corrispondenza postale e del traffico del
 - a.
   prima di trasmettere invii o informazioni all’autorità che ha disposto la sorveglianza, contatta senza indugio tale autorità e l’autorità d’approvazione se ritiene che l’ordine di sorveglianza:
   - 1. non riguarda un reato che può essere oggetto di una sorveglianza secondo il diritto applicabile, sempreché la sorveglianza sia stata disposta nell’ambito di un procedimento penale,
-  - 2.[^33] non è stato emanato dall’autorità competente o non ha ricevuto l’autorizzazione e il nullaosta conformemente agli articoli 29–31 LAIn[^34], o
+  - 2.[^36] non è stato emanato dall’autorità competente o non ha ricevuto l’autorizzazione e il nullaosta conformemente agli articoli 29–31 LAIn[^37], o
   - 3. non è completo o non è chiaro;
 - b. contatta senza indugio l’autorità che ha disposto la sorveglianza e l’autorità d’approvazione se ritiene che la sorveglianza è inadeguata sotto il profilo tecnico, non fa parte dei tipi di sorveglianza previsti dalla legge e dalle disposizioni d’esecuzione o è inattuabile sotto il profilo tecnico;
 - c. fornisce all’autorità competente le informazioni necessarie per disporre la sorveglianza; se necessario chiede alle persone obbligate a collaborare di fornirgli tali informazioni;
@@ -264,18 +264,18 @@ I fornitori di servizi postali forniscono al Servizio, su sua richiesta, le info
 I fornitori di servizi di telecomunicazione trasmettono al Servizio le indicazioni seguenti su determinati servizi di telecomunicazione:
 
 - a. il cognome, il nome, la data di nascita, l’indirizzo e, se nota, la professione dell’utente;
-- b.[^35] gli elementi di indirizzo ai sensi dell’articolo 3 lettera f della legge del 30 aprile 1997[^36] sulle telecomunicazioni (LTC);
+- b.[^38] gli elementi di indirizzo ai sensi dell’articolo 3 lettera f della legge del 30 aprile 1997[^39] sulle telecomunicazioni (LTC);
 - c. i tipi di servizi;
 - d. altri dati, stabiliti dal Consiglio federale, sui servizi di telecomunicazione, di natura amministrativa o tecnica o che permettono l’identificazione delle persone;
 - e. se il cliente non ha sottoscritto un abbonamento, pure il luogo in cui gli è stato consegnato il mezzo che consente l’accesso al servizio di telecomunicazione, nonché il nome e cognome della persona che glielo ha consegnato.
 
 <sup>2</sup> I fornitori di servizi di telecomunicazione assicurano che tali indicazioni siano rilevate all’inizio della relazione commerciale e che possano essere trasmesse finché la relazione dura, nonché durante sei mesi dopo il suo termine. Il Consiglio federale stabilisce che i fornitori di servizi di telecomunicazione devono conservare e trasmettere determinati dati ai fini dell’identificazione soltanto durante sei mesi.
 
-###### Art. 22 Informazioni per identificare gli autori di reati commessi via Internet e per identificare le persone in caso di minacce alla sicurezza interna o esterna[^37]
+###### Art. 22 Informazioni per identificare gli autori di reati commessi via Internet e per identificare le persone in caso di minacce alla sicurezza interna o esterna[^40]
 
 <sup>1</sup> Se sussiste il sospetto che un reato è stato commesso via Internet, i fornitori di servizi di telecomunicazione trasmettono al Servizio tutte le indicazioni che consentono di identificarne l’autore.
 
-<sup>1bis</sup> Se sussistono indizi sufficienti indicanti che la sicurezza interna o esterna è o è stata minacciata via Internet, i fornitori di servizi di telecomunicazione trasmettono al Servizio tutte le indicazioni che consentono di identificare l’autore o la provenienza della minaccia.[^38]
+<sup>1bis</sup> Se sussistono indizi sufficienti indicanti che la sicurezza interna o esterna è o è stata minacciata via Internet, i fornitori di servizi di telecomunicazione trasmettono al Servizio tutte le indicazioni che consentono di identificare l’autore o la provenienza della minaccia.[^41]
 
 <sup>2</sup> Il Consiglio federale stabilisce le indicazioni che i fornitori di servizi di telecomunicazione devono conservare e trasmettere ai fini dell’identificazione durante l’intera durata della relazione commerciale e durante sei mesi dopo il suo termine. Stabilisce che i fornitori di servizi di telecomunicazione devono conservare e trasmettere determinati dati ai fini dell’identificazione soltanto durante sei mesi. I fornitori di servizi di telecomunicazione trasmettono al Servizio anche le indicazioni ulteriori di cui dispongono.
 
@@ -289,7 +289,7 @@ I fornitori di servizi di telecomunicazione trasmettono al Servizio le indicazio
 
 <sup>2</sup> Stabilisce la forma e le modalità di conservazione delle domande di informazioni.
 
-<sup>3</sup> Può prevedere che le autorità di cui all’articolo 15 abbiano accesso in ogni momento mediante procedura di richiamo ai dati di cui agli articoli 21 e 22.[^39]
+<sup>3</sup> Può prevedere che le autorità di cui all’articolo 15 abbiano accesso in ogni momento mediante procedura di richiamo ai dati di cui agli articoli 21 e 22.[^42]
 
 ###### Art. 24 Informazioni precedenti un ordine di sorveglianza
 
@@ -421,7 +421,7 @@ Una persona è considerata scomparsa se:
 - a. il suo luogo di soggiorno non è noto o è eccessivamente difficile da stabilire; e
 - b. indizi fondati fanno ritenere che la sua salute o la sua vita sono in grave pericolo.
 
-<sup>3</sup> L’autorità competente può impiegare apparecchi tecnici secondo l’articolo 269<sup>bis</sup> CPP[^40] se le misure di sorveglianza del traffico delle telecomunicazioni ai sensi dell’articolo 269 CPP già attuate non hanno dato esito positivo oppure se altrimenti la ricerca risulterebbe vana o eccessivamente difficile. Tiene una statistica delle sorveglianze secondo l’articolo 269<sup>bis</sup> CPP.
+<sup>3</sup> L’autorità competente può impiegare apparecchi tecnici secondo l’articolo 269<sup>bis</sup> CPP[^43] se le misure di sorveglianza del traffico delle telecomunicazioni ai sensi dell’articolo 269 CPP già attuate non hanno dato esito positivo oppure se altrimenti la ricerca risulterebbe vana o eccessivamente difficile. Tiene una statistica delle sorveglianze secondo l’articolo 269<sup>bis</sup> CPP.
 
 <sup>4</sup> L’autorità competente può anche consultare dati relativi a terzi, sempre che le circostanze lo facciano ritenere necessario per ritrovare la persona scomparsa.
 
@@ -429,19 +429,19 @@ Una persona è considerata scomparsa se:
 
 <sup>1</sup> Al di fuori di un procedimento penale, l’autorità competente può disporre la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni per ritrovare una persona condannata a una pena detentiva o nei cui confronti è stata ordinata una misura privativa della libertà, con sentenza passata in giudicato ed esecutiva, se le misure di ricerca già attuate non hanno dato esito positivo oppure se altrimenti la ricerca risulterebbe vana o eccessivamente difficile.
 
-<sup>2</sup> L’autorità competente può impiegare apparecchi tecnici secondo l’articolo 269<sup>bis</sup> CPP[^41] e programmi informatici secondo l’articolo 269<sup>ter</sup> CPP se le misure di sorveglianza del traffico delle telecomunicazioni ai sensi dell’articolo 269 CPP già attuate non hanno dato esito positivo oppure se altrimenti la ricerca risulterebbe vana o eccessivamente difficile. Tiene una statistica delle sorveglianze secondo gli articoli 269<sup>bis</sup> e 269<sup>ter</sup> CPP.
+<sup>2</sup> L’autorità competente può impiegare apparecchi tecnici secondo l’articolo 269<sup>bis</sup> CPP[^44] e programmi informatici secondo l’articolo 269<sup>ter</sup> CPP se le misure di sorveglianza del traffico delle telecomunicazioni ai sensi dell’articolo 269 CPP già attuate non hanno dato esito positivo oppure se altrimenti la ricerca risulterebbe vana o eccessivamente difficile. Tiene una statistica delle sorveglianze secondo gli articoli 269<sup>bis</sup> e 269<sup>ter</sup> CPP.
 
 <sup>3</sup> L’autorità competente può anche consultare dati relativi a terzi, sempre che le condizioni di cui all’articolo 270 CPP siano adempiute per analogia.
 
 ###### Art. 37 Procedura
 
-<sup>1</sup> La procedura è retta per analogia dagli articoli 271, 272 e 274–279 CPP[^42].
+<sup>1</sup> La procedura è retta per analogia dagli articoli 271, 272 e 274–279 CPP[^45].
 
 <sup>2</sup> In deroga all’articolo 279 CPP, le persone sorvegliate nell’ambito di una ricerca d’emergenza sono informate non appena possibile.
 
 <sup>3</sup> La Confederazione e i Cantoni designano l’autorità che dispone la sorveglianza, l’autorità d’approvazione e l’autorità di ricorso. L’ordine di sorveglianza sottostà all’approvazione di un’autorità giudiziaria.
 
-# Sezione 9:[^43] Spese
+# Sezione 9:[^46] Spese
 
 ###### Art. 38 Principi
 
@@ -489,7 +489,7 @@ Sempre che non abbia commesso un reato più grave secondo un’altra legge, è p
 
 ###### Art. 40 Giurisdizione
 
-<sup>1</sup> I reati di cui all’articolo 39 sono perseguiti e giudicati conformemente alla legge federale del 22 marzo 1974[^44] sul diritto penale amministrativo.
+<sup>1</sup> I reati di cui all’articolo 39 sono perseguiti e giudicati conformemente alla legge federale del 22 marzo 1974[^47] sul diritto penale amministrativo.
 
 <sup>2</sup> Il Servizio è l’autorità competente per il perseguimento e il giudizio.
 
@@ -499,7 +499,7 @@ Sempre che non abbia commesso un reato più grave secondo un’altra legge, è p
 
 <sup>1</sup> Il Servizio vigila sul rispetto della legislazione in materia di sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni.
 
-<sup>2</sup> Se accerta una violazione del diritto, può applicare per analogia ai fornitori di servizi di telecomunicazione le misure previste nell’articolo 58 capoverso 2 lettera a LTC[^45]. Può ordinare provvedimenti cautelari.
+<sup>2</sup> Se accerta una violazione del diritto, può applicare per analogia ai fornitori di servizi di telecomunicazione le misure previste nell’articolo 58 capoverso 2 lettera a LTC[^48]. Può ordinare provvedimenti cautelari.
 
 ###### Art. 42 Tutela giurisdizionale
 
@@ -531,9 +531,9 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 46 Coordinamento con la legge federale del 25 settembre 2015 sulle attività informative
 
-Indipendentemente dal fatto che entri prima in vigore la presente legge o la legge federale del 25 settembre 2015*[^46]* sulle attività informative, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi le disposizioni qui appresso avranno il tenore seguente:
+Indipendentemente dal fatto che entri prima in vigore la presente legge o la legge federale del 25 settembre 2015[^49] sulle attività informative, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi le disposizioni qui appresso avranno il tenore seguente:
 
-...[^47]
+...[^50]
 
 ###### Art. 47 Referendum ed entrata in vigore
 
@@ -541,7 +541,7 @@ Indipendentemente dal fatto che entri prima in vigore la presente legge o la leg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° marzo 2018[^48]
+Data dell’entrata in vigore: 1° marzo 2018[^51]
 
 Allegato
 
@@ -551,13 +551,13 @@ Allegato
 
 I
 
-La legge federale del 6 ottobre 2000[^49] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni è abrogata.
+La legge federale del 6 ottobre 2000[^52] sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-... [^50]
+... [^53]
 
 [^1]: RS 101
 [^2]: FF 2013 2283
@@ -569,43 +569,46 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^8]: RS 783.0
 [^9]: RS 784.10
 [^10]: RS 312.0
-[^11]: Vedi art. 46 n. 1.
-[^12]: Nuovo testo giusta il n. I della LF del 1° ott. 2021 (Adeguamento delle basi legali per l’utilizzazione dei dati del sistema di trattamento del Servizio SCPT), in vogore dal 1° mag. 2022 (RU 2022 190; FF 2020 6109).
+[^11]: Nuovo testo giusta l’all. 1 n. II 66 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^12]: Vedi art. 46 n. 1.
 [^13]: Nuovo testo giusta il n. I della LF del 1° ott. 2021 (Adeguamento delle basi legali per l’utilizzazione dei dati del sistema di trattamento del Servizio SCPT), in vogore dal 1° mag. 2022 (RU 2022 190; FF 2020 6109).
-[^14]: Introdotta dal n. I della LF del 1° ott. 2021 (Adeguamento delle basi legali per l’utilizzazione dei dati del sistema di trattamento del Servizio SCPT), in vogore dal 1° mag. 2022 (RU 2022 190; FF 2020 6109).
-[^15]: RS 235.1
-[^16]: RS 312.0
-[^17]: RS 121
-[^18]: Vedi art. 46 n. 1.
-[^19]: RS 120
-[^20]: Introdotto dal n. I 13 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^21]: RS 121
-[^22]: Vedi art. 46 n. 1.
-[^23]: RS 120
-[^24]: Introdotto dal n. I 13 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^25]: Nuovo testo giusta il n. I 13 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
-[^26]: RS 361
-[^27]: Vedi art. 46 n. 1.
-[^28]: RS 121
-[^29]: Vedi art. 46 n. 1.
-[^30]: RS 121
-[^31]: RS 241
+[^14]: Nuovo testo giusta il n. I della LF del 1° ott. 2021 (Adeguamento delle basi legali per l’utilizzazione dei dati del sistema di trattamento del Servizio SCPT), in vogore dal 1° mag. 2022 (RU 2022 190; FF 2020 6109).
+[^15]: Introdotta dal n. I della LF del 1° ott. 2021 (Adeguamento delle basi legali per l’utilizzazione dei dati del sistema di trattamento del Servizio SCPT), in vogore dal 1° mag. 2022 (RU 2022 190; FF 2020 6109).
+[^16]: Nuovo testo giusta l’all. 1 n. II 66 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^17]: RS 235.1
+[^18]: RS 312.0
+[^19]: RS 121
+[^20]: Vedi art. 46 n. 1.
+[^21]: RS 120
+[^22]: Introdotto dal n. I 13 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^23]: RS 121
+[^24]: Vedi art. 46 n. 1.
+[^25]: RS 120
+[^26]: Introdotto dal n. I 13 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^27]: Nuovo testo giusta il n. I 13 della LF del 25 set. 2020 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2021 565; 2022 300; FF 2019 3935).
+[^28]: Nuovo testo giusta l’all. 1 n. II 66 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^29]: RS 361
+[^30]: Vedi art. 46 n. 1.
+[^31]: RS 121
 [^32]: Vedi art. 46 n. 1.
-[^33]: Vedi art. 46 n. 1.
-[^34]: RS 121
-[^35]: Nuovo testo giusta l’all. n. 4 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^36]: RS 784.10
-[^37]: Vedi art. 46 n. 1.
-[^38]: Vedi art. 46 n. 1.
-[^39]: Nuovo testo giusta il n. I 9 della LF del 19 mar. 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
-[^40]: RS 312.0
-[^41]: RS 312.0
-[^42]: RS 312.0
-[^43]: Nuovo testo giusta il n. I 9 della LF del 19 mar. 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
-[^44]: RS 313.0
-[^45]: RS 784.10
-[^46]: RS 121
-[^47]: Le mod. possono essere consultate alla RU 2018 117.
-[^48]: DCF del 15 nov. 2017.
-[^49]: [RU 2001 3096; 2003 3043 n. I 2; 2004 3693; 2007 921 all. n. 3; 2010 1881 all. 1 n. II 26, 3267 all. n. II 14; 2017 4095 all. n. II 12]
+[^33]: RS 121
+[^34]: RS 241
+[^35]: Vedi art. 46 n. 1.
+[^36]: Vedi art. 46 n. 1.
+[^37]: RS 121
+[^38]: Nuovo testo giusta l’all. n. 4 della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^39]: RS 784.10
+[^40]: Vedi art. 46 n. 1.
+[^41]: Vedi art. 46 n. 1.
+[^42]: Nuovo testo giusta il n. I 9 della LF del 19 mar. 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
+[^43]: RS 312.0
+[^44]: RS 312.0
+[^45]: RS 312.0
+[^46]: Nuovo testo giusta il n. I 9 della LF del 19 mar. 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
+[^47]: RS 313.0
+[^48]: RS 784.10
+[^49]: RS 121
 [^50]: Le mod. possono essere consultate alla RU 2018 117.
+[^51]: DCF del 15 nov. 2017.
+[^52]: [RU 2001 3096; 2003 3043 n. I 2; 2004 3693; 2007 921 all. n. 3; 2010 1881 all. 1 n. II 26, 3267 all. n. II 14; 2017 4095 all. n. II 12]
+[^53]: Le mod. possono essere consultate alla RU 2018 117.
