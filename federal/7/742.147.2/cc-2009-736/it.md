@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/736"
 title: "Ordinanza del 4 novembre 2009 sulla videosorveglianza nei trasporti pubblici (Ordinanza sulla videosorveglianza TP, OVsor-TP)"
 short: "OVsor-TP"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/736/20100101/it/xml/fedlex-data-admin-ch-eli-cc-2009-736-20100101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/736/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2009-736-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla videosorveglianza nei trasporti pubblici
 
 (Ordinanza sulla videosorveglianza TP, OVsor-TP)
 
-del 4 novembre 2009 (Stato 1° gennaio 2010)
+del 4 novembre 2009 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -72,11 +72,11 @@ Le registrazioni possono essere comunicate soltanto alle autorità seguenti:
 
 <sup>1</sup> Le imprese prendono le misure necessarie per impedire l’accesso ai dati personali a terzi non autorizzati. Esse disciplinano il diritto d’accesso ai dati.
 
-<sup>2</sup> Per il resto si applicano le disposizioni della legge federale del 19 giugno 1992[^4] sulla protezione dei dati, in particolare gli articoli 16–25<sup>bis</sup>.
+<sup>2</sup> Per il resto si applicano le disposizioni della legge federale del 25 settembre 20202[^4] sulla protezione dei dati, in particolare gli articoli 33–42.[^5]
 
 ###### Art. 7 Diritto previgente: abrogazione
 
-L’ordinanza del 5 dicembre 2003[^5] sulla videosorveglianza FFS è abrogata.
+L’ordinanza del 5 dicembre 2003[^6] sulla videosorveglianza FFS è abrogata.
 
 ###### Art. 8 Entrata in vigore
 
@@ -86,4 +86,5 @@ La presente ordinanza entra in vigore il 1° gennaio 2010.
 [^2]: RS 745.1
 [^3]: RS 311.0
 [^4]: RS 235.1
-[^5]: [RU 2003 4751]
+[^5]: Nuovo testo giusta l’all. 2 n. II 80 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^6]: [RU 2003 4751]
