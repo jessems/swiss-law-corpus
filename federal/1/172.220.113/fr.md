@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/279"
 title: "Ordonnance du Conseil des EPF du 15 mars 2001 sur le personnel du domaine des écoles polytechniques fédérales (Ordonnance sur le personnel du domaine des EPF, OPers-EPF)"
 short: "OPers-EPF"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-279-20220101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2001-279-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance du Conseil des EPF<br>sur le personnel du domaine des écoles polytechniques fédérales
 
-(Ordonnance sur le personnel du domaine des EPF, OPers-EPF)**[^1]**
+(Ordonnance sur le personnel du domaine des EPF, OPers-EPF)[^1]
 
-du 15 mars 2001 (Etat le 1<sup>er</sup> janvier 2022)
+du 15 mars 2001 (État le 1<sup>er</sup> septembre 2023)
 
 adoptée par le Conseil fédéral le 25 avril 2001
 
@@ -1000,80 +1000,21 @@ Lorsque le manquement aux obligations professionnelles constitue en même temps 
 
 # Chapitre 6 Dispositions finales
 
-## Section 1 Protection des données relatives aux personnes et à leur santé
+## Section 1 …
 
-(art. 27 et 28, al. 3 et 4, LPers)
-
-###### Art. 59 Compétences
-
-<sup>1</sup> Les deux EPF et les instituts de recherche veillent au respect des dispositions prévues par la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^140] et l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)[^141].
-
-<sup>2</sup>
-
-Ils déterminent pour leur domaine les services compétents pour le traitement:
-
-- a. des dossiers généraux du personnel;
-- b. des profils de la personnalité (art. 3, let. d, LPD);
-- c. des données concernant des mesures sociales;
-- d. des données concernant des mesures relatives aux poursuites;
-- e. des données concernant des mesures pénales;
-- f. des données relatives à des mesures administratives.
-
-<sup>3</sup> Avant l’introduction ou la modification d’un système ou d’un fichier, les employés ou les associations du personnel qui les représentent sont consultés.
-
-<sup>4</sup> Les deux EPF et les instituts de recherche sont tenus de déclarer tous leurs fichiers, avant qu’ils soient rendus publics, au Préposé fédéral à la protection des données et à la transparence[^142] pour enregistrement (art. 11 LPD, art. 3 OLPD).
-
-###### Art. 60 Principes de traitement
-
-<sup>1</sup> Conformément à l’art. 59, al. 2, let. c à f, seules les données indispensables au bon fonctionnement de l’établissement peuvent être traitées.
-
-<sup>2</sup> Des profils de la personnalité ne peuvent être traités que si le développement du personnel l’exige et si les personnes concernées y ont consenti par écrit.
-
-<sup>3</sup> Outre les données définies à l’art. 59, al. 2, let. b à f, des données personnelles sensibles peuvent être traitées exceptionnellement si le développement du personnel l’exige et si les personnes concernées y ont consenti par écrit.
-
-<sup>4</sup> Les données sont accessibles uniquement au service compétent selon l’art. 59, al. 2. Les fichiers manuels doivent être conservés sous clé.
-
-<sup>5</sup>
-
-Les délais suivants sont applicables pour la conservation des données:
-
-- a. pour les dossiers généraux du personnel: dix ans après la fin des rapports de travail;
-- b. pour les dossiers du personnel auxiliaire: deux ans après la fin des rapports de travail;
-- c. pour les données portant sur des mesures sociales, administratives ou pénales, ainsi que des mesures relatives aux poursuites: cinq ans après la mise en œuvre des mesures;
-- d. pour les profils de la personnalité: cinq ans après le relevé des données, à moins que la personne concernée ait consenti par écrit à une durée de conservation plus longue.
-
-<sup>6</sup> Après expiration du délai de conservation, les art. 21 et 22 LPD[^143] doivent être appliqués. Dans certains cas particuliers, le Conseil des EPF peut, à la demande du service compétent, proroger les délais prévus à l’al. 5.
-
-<sup>7</sup>
-
-Les deux EPF et les instituts de recherche règlent les cas particuliers pour leur personnel. Ils fixent les mesures de sécurité applicables aux fichiers électroniques. À l’exception des données personnelles sensibles selon l’art. 3, let. c, LPD, et des profils de la personnalité selon l’art. 3, let. d, LPD, l’accès aux données par procédure d’appel peut être envisagé pour:
-
-- a. la Centrale de compensation de l’assurance-vieillesse et survivants: données nécessaires à la mise à jour des comptes individuels du personnel;
-- b.[^144] …
-- c. la Caisse de pensions: données nécessaires à la mise à jour des comptes individuels du personnel;
-- d. la Poste Suisse: données nécessaires au versement des salaires du personnel.
-
-###### Art. 61 Données relatives à la santé
-
-<sup>1</sup> Le dossier médical renferme le questionnaire d’engagement, les rapports et certificats médicaux, ainsi que les appréciations du service médical qui sont nécessaires à l’appréciation de l’aptitude de l’employé lors de l’engagement, puis dans la suite des rapports de travail. Le dossier médical est conservé auprès du service médical conformément à l’art. 47.
-
-<sup>2</sup> Le dossier médical est constitué manuellement. Certaines données, telles que le nom de l’employé et le diagnostic, peuvent être traitées de manière automatisée à des fins de facturation ou d’établissement des statistiques.
-
-<sup>3</sup> Le système automatisé de traitement des données médicales doit rester un système fermé; il ne doit être relié à aucun autre système électronique de traitement des données.
-
-<sup>4</sup> Seule l’appréciation du service médical est communiquée au service du personnel. Le contenu du dossier médical n’est communiqué au service du personnel ou à des tiers que si l’employé a donné préalablement son consentement. Si l’employé ne donne pas son consentement, l’autorisation de communiquer des données relatives à sa santé relève du Conseil des EPF.
+###### Art. 59 à 61[^140]
 
 ## Section 2 Recours
 
-###### Art. 62[^145] Organe interne de recours et procédure (art. 37, al. 3, de la loi sur les EPF)[^146]
+###### Art. 62[^141] Organe interne de recours et procédure (art. 37, al. 3, de la loi sur les EPF)[^142]
 
 <sup>1</sup> L’organe interne de recours contre les décisions de première instance rendues par les EPF et les établissements de recherche est la Commission de recours interne des EPF.
 
-<sup>2</sup> Les décisions du Conseil des EPF et de la Commission de recours interne des EPF peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral. [^147]
+<sup>2</sup> Les décisions du Conseil des EPF et de la Commission de recours interne des EPF peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral. [^143]
 
 ###### Art. 63 Prescription (art. 34 LPers)
 
-Les délais de prescription pour des prétentions qui découlent des rapports de travail se fondent sur les art. 127 et 128 du code des obligations[^148].
+Les délais de prescription pour des prétentions qui découlent des rapports de travail se fondent sur les art. 127 et 128 du code des obligations[^144].
 
 ## Section 3 Modification et abrogation du droit en vigueur
 
@@ -1081,21 +1022,21 @@ Les délais de prescription pour des prétentions qui découlent des rapports de
 
 Sont abrogés:
 
-- 1. l’ordonnance du 25 février 1987 sur des rapports de service spéciaux dans les écoles polytechniques fédérales et leurs établissements annexes[^149];
-- 2. l’ordonnance du 23 janvier 1991 sur les assistants des EPF[^150];
-- 3. le règlement du 14 novembre 1969 concernant l’engagement d’assistants aux écoles polytechniques fédérales[^151];
-- 4. l’ordonnance du 31 mars 1993 sur la nomination des agents du domaine des EPF[^152];
-- 5.[^153] l’ordonnance du 19 septembre 2002 relative à l’assurance des employés du domaine des EPF dans la Caisse fédérale de pensions PUBLICA[^154].
+- 1. l’ordonnance du 25 février 1987 sur des rapports de service spéciaux dans les écoles polytechniques fédérales et leurs établissements annexes[^145];
+- 2. l’ordonnance du 23 janvier 1991 sur les assistants des EPF[^146];
+- 3. le règlement du 14 novembre 1969 concernant l’engagement d’assistants aux écoles polytechniques fédérales[^147];
+- 4. l’ordonnance du 31 mars 1993 sur la nomination des agents du domaine des EPF[^148];
+- 5.[^149] l’ordonnance du 19 septembre 2002 relative à l’assurance des employés du domaine des EPF dans la Caisse fédérale de pensions PUBLICA[^150].
 
 ###### Art. 65 Modification du droit en vigueur
 
-…[^155]
+…[^151]
 
-###### Art. 65a[^156] Disposition transitoire concernant la modification du 5 mars 2020
+###### Art. 65a[^152] Disposition transitoire concernant la modification du 5 mars 2020
 
 Les droits relatifs au maintien du salaire en cas de maladie ou d’accident qui ont été constitués avant l’entrée en vigueur de la modification du 5 mars 2020 sont soumis à l’ancien droit.
 
-###### Art. 65b[^157] Dispositions transitoires concernant la modification du 22 septembre 2021
+###### Art. 65b[^153] Dispositions transitoires concernant la modification du 22 septembre 2021
 
 Les collaborateurs qui auront 59 ans révolus avant le 1<sup>er</sup> janvier 2022 et prendront une retraite anticipée d’ici au 1<sup>er</sup> janvier 2025 au plus tard peuvent faire valoir leur droit à une rente transitoire selon l’ancien droit.
 
@@ -1109,9 +1050,7 @@ Annexe 1
 
 (art. 25, al. 1)
 
-# Grille des fonctions EPF
-
-[Bild]
+# [Bild]Grille des fonctions EPF
 
 [Bild]
 
@@ -1244,7 +1183,7 @@ Les salaires minimaux correspondent aux montants annuels bruts suivants:
 | 1. Doctorants <br>(en tenant compte du temps octroyé pour la thèse de doctorat et indépendamment du taux d’occupation; si le salaire est financé par différentes sources, c’est le montant total qui doit atteindre le salaire minimal) | 47 040 francs |
 |---|---|
 | 2. Postdoctorants (à temps plein) | 80 000 francs |
-| 3. Autres collaborateurs[^158] (à temps plein)[tab]a. sans doctorat[tab]b. avec doctorat | [tab][tab]40 000 francs[tab]68 630 francs |
+| 3. Autres collaborateurs[^154] (à temps plein)[tab]a. sans doctorat[tab]b. avec doctorat | [tab]40 000 francs[tab]68 630 francs |
 
 Annexe 4
 
@@ -1400,22 +1339,18 @@ Annexe 5
 [^137]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
 [^138]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 [^139]: Introduit par le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
-[^140]: RS 235.1
-[^141]: RS 235.11
-[^142]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^143]: RS 235.1
-[^144]: Abrogée par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, avec effet au 1er janv. 2009 (RO 2009 809).
-[^145]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
-[^146]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^147]: Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-[^148]: RS 220
-[^149]: [RO 1987 812]
-[^150]: [RO 1991 806]
-[^151]: Non publié au RO.
-[^152]: [RO 1994 2262]
-[^153]: Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2293).
-[^154]: [RO 2002 4153, 2005 11 4795, 2007 463 art. 6 ch. 3]
-[^155]: Les mod. peuvent être consultées au RO 2001 1789.
-[^156]: Introduit par le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005 (RO 2005 4795). Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
-[^157]: Introduit par le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
-[^158]: La catégorie «Autres collaborateurs» comprend: les collaborateurs diplômés qui ne souhaitent pas faire de doctorat; les collaborateurs ayant obtenu leur doctorat qui ne remplissent pas les conditions de la catégorie «postdoctorants» en raison de la durée d’engagement et des créneaux temporels; les collaborateurs techniques et le personnel auxiliaire.
+[^140]: Abrogés par l’art. 49 ch. 1 de l’O du 8 déc. 2022 sur la protection des données personnelles dans le domaine des EPF, approuvée par le CF le 22 fév. 2023, avec effet au 1er sept. 2023 (RO 2023 124).
+[^141]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 24 mars 2004, approuvée par le CF le 23 juin 2004, en vigueur depuis le 1er juil. 2004 (RO 2004 3301).
+[^142]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^143]: Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+[^144]: RS 220
+[^145]: [RO 1987 812]
+[^146]: [RO 1991 806]
+[^147]: Non publié au RO.
+[^148]: [RO 1994 2262]
+[^149]: Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le 14 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2293).
+[^150]: [RO 2002 4153, 2005 11 4795, 2007 463 art. 6 ch. 3]
+[^151]: Les mod. peuvent être consultées au RO 2001 1789.
+[^152]: Introduit par le ch. I de l’O du Conseil des EPF du 29 juin 2005, adoptée par le CF le 23 sept. 2005 (RO 2005 4795). Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 5 mars 2020, approuvée par le CF le 19 août 2020, en vigueur depuis le 1er oct. 2020 (RO 2020 3653).
+[^153]: Introduit par le ch. I de l’O du Conseil des EPF du 22 sept. 2021, approuvée par le CF le 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 845).
+[^154]: La catégorie «Autres collaborateurs» comprend: les collaborateurs diplômés qui ne souhaitent pas faire de doctorat; les collaborateurs ayant obtenu leur doctorat qui ne remplissent pas les conditions de la catégorie «postdoctorants» en raison de la durée d’engagement et des créneaux temporels; les collaborateurs techniques et le personnel auxiliaire.
