@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/385"
 title: "Legge federale del 6 ottobre 2006 sull'imposizione della birra (Legge sull'imposizione della birra, LIB)"
 short: "LIB"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/385/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-385-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/385/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2007-385-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’imposizione della birra
 
 (Legge sull’imposizione della birra, LIB)
 
-del 6 ottobre 2006 (Stato 1° gennaio 2022)
+del 6 ottobre 2006 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -196,7 +196,7 @@ L’imposta per la birra fabbricata sul territorio doganale è dovuta per ciascu
 
 <sup>2</sup> La dichiarazione fiscale è vincolante per il fabbricante e serve da base per stabilire l’ammontare dell’imposta. Rimane salvo il risultato di un controllo ufficiale.
 
-<sup>3</sup> Se contesta la dichiarazione fiscale, l’UDSC stabilisce l’ammontare dell’imposta mediante decisione formale.
+<sup>3</sup> Se contesta la dichiarazione fiscale, l’UDSC stabilisce l’ammontare dell’imposta mediante decisione formale. L’importo dell’imposta può essere stabilito sotto forma di decisione individuale automatizzata ai sensi dell’articolo 21 della legge federale del 25 settembre 2020[^8] sulla protezione dei dati.[^9]
 
 ###### Art. 18 Versamento dell’imposta
 
@@ -336,7 +336,7 @@ L’articolo 25 è applicabile per analogia.
 
 <sup>1</sup> Contro le decisioni di prima istanza della Direzione generale delle dogane può essere fatta opposizione alla Direzione medesima entro 30 giorni dalla notificazione. Ne sono escluse le decisioni concernenti la prestazione di garanzie.
 
-<sup>2</sup> Alla procedura d’opposizione si applica la legge federale del 20 dicembre 1968[^8] sulla procedura amministrativa.
+<sup>2</sup> Alla procedura d’opposizione si applica la legge federale del 20 dicembre 1968[^10] sulla procedura amministrativa.
 
 ###### Art. 33 Ricorsi
 
@@ -369,14 +369,14 @@ Sono considerate infrazioni fiscali:
 
 <sup>2</sup>
 
-In caso di circostanze aggravanti, il massimo della multa comminata è aumentato della metà. Inoltre può essere inflitta una pena detentiva[^9] fino a un anno. Sono circostanze aggravanti:
+In caso di circostanze aggravanti, il massimo della multa comminata è aumentato della metà. Inoltre può essere inflitta una pena detentiva[^11] fino a un anno. Sono circostanze aggravanti:
 
 - a. il fatto di reclutare una o più persone per commettere un’infrazione;
 - b. il fatto di commettere infrazioni per mestiere o abitualmente.
 
 <sup>3</sup> Se non può essere accertato esattamente, l’ammontare dell’imposta sottratta o messa in pericolo è stimato dall’UDSC.
 
-<sup>4</sup> Rimangono salvi gli articoli 14–16 della legge federale del 22 marzo 1974[^10] sul diritto penale amministrativo (DPA).
+<sup>4</sup> Rimangono salvi gli articoli 14–16 della legge federale del 22 marzo 1974[^12] sul diritto penale amministrativo (DPA).
 
 ###### Art. 36 Ricettazione fiscale
 
@@ -394,7 +394,7 @@ Chiunque, lasciato in possesso della birra sequestrata dall’UDSC a titolo di p
 
 ###### Art. 39 Infrazioni commesse nell’azienda
 
-Se la multa applicabile non supera i 100 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 DPA[^11] esige provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere dal procedere contro dette persone e, in loro vece, condannare l’azienda al pagamento della multa (art. 7 DPA).
+Se la multa applicabile non supera i 100 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 DPA[^13] esige provvedimenti d’inchiesta sproporzionati all’entità della pena, l’autorità può prescindere dal procedere contro dette persone e, in loro vece, condannare l’azienda al pagamento della multa (art. 7 DPA).
 
 ###### Art. 40 Concorso di infrazioni
 
@@ -406,7 +406,7 @@ Chiunque, intenzionalmente o per negligenza grave, contravviene a una disposizio
 
 ###### Art. 42 Perseguimento penale e prescrizione dell’azione penale
 
-<sup>1</sup> Le infrazioni sono perseguite e giudicate conformemente al DPA[^12].
+<sup>1</sup> Le infrazioni sono perseguite e giudicate conformemente al DPA[^14].
 
 <sup>2</sup> L’UDSC è l’autorità competente per il perseguimento e il giudizio.
 
@@ -422,7 +422,7 @@ Chiunque, intenzionalmente o per negligenza grave, contravviene a una disposizio
 
 ###### Art. 44 Modifica del diritto vigente
 
-...[^13]
+...[^15]
 
 ###### Art. 45 Disposizioni transitorie
 
@@ -440,19 +440,21 @@ Chiunque, intenzionalmente o per negligenza grave, contravviene a una disposizio
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 2007[^14]
+Data dell’entrata in vigore: 1° luglio 2007[^16]
 
 [^1]: RS 101
 [^2]: FF 2005 5045
 [^3]: RS 632.10, All. La tariffa generale e i suoi all. non sono pubblicati nella RU in virtù dell’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni (RS 170.512). Il testo può essere consultato sul sito Internet http://www.ezv.admin.ch. Le mod. sono pure inserite nella tariffa doganale che può essere consultata sul sito Internet www.tares.ch.
 [^4]: RS 631.0
 [^5]: Nuovo testo giusta il n. I 20 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^6]: [CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644,1974 1857 all. n. 7,1980 1793 n. I 1,1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997 2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora l’art. 8 della L del 18 mar. 2005 sulle dogane (RS 631.0).
+[^6]: [CS 6 475; RU 1956 639;1959 1400 art. 11 n. III; 1973 64;1974 1857 all. n. 7;1980 1793 n. I 1;1992 1670 n. III; 1994 1634 n. I 3; 1995 1816; 1996 3371 all. 2 n. 2; 1997 2465 all. n. 13; 2000 1300 art. 92, 1891 n. VI 6; 2002 248 n. I 1 art. 41; 2004 4763 all. n. II 1; 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora l’art. 8 della L del 18 mar. 2005 sulle dogane (RS 631.0).
 [^7]: Nuova espr. giusta il n. I 20 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. é tenuto conto in tutto il presente testo.
-[^8]: RS 172.021
-[^9]: Nuova denominazione secondo la mod. del Codice penale del 13 dic. 2002 (RS 311.0; RU 2006 3459).
-[^10]: RS 313.0
-[^11]: RS 313.0
+[^8]: RS 235.1
+[^9]: Per. introdotto dall’all. 1 n. II 51 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^10]: RS 172.021
+[^11]: Nuova denominazione secondo la mod. del Codice penale del 13 dic. 2002 (RS 311.0; RU 2006 3459).
 [^12]: RS 313.0
-[^13]: La mod. può essere consultata alla RU 2007 2895.
-[^14]: DCF del 15 giu. 2007.
+[^13]: RS 313.0
+[^14]: RS 313.0
+[^15]: La mod. può essere consultata alla RU 2007 2895.
+[^16]: DCF del 15 giu. 2007.
