@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Loi du 7 octobre 2005 sur les finances de la Confédération (Loi sur les finances, LFC)"
 short: "LFC"
 lang: "fr"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2006-227-20230201-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2006-227-20230901-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur les finances de la Confédération
 
 (Loi sur les finances, LFC)
 
-du 7 octobre 2005 (État le 1<sup>er</sup> février 2023)
+du 7 octobre 2005 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -626,7 +626,7 @@ Une unité administrative bénéficiant d’une autorisation peut fournir des pr
 
 # Chapitre 5 Établissement des comptes
 
-# Section 1[^54] Comptes annuels de la Confédération
+## Section 1[^54] Comptes annuels de la Confédération
 
 ###### Art. 47 But et principes
 
@@ -797,7 +797,7 @@ La CEPF peut résilier la relation de compte en particulier:
 
 <sup>1</sup>
 
-La CEPF traite, sur papier et dans un système d’information, les données concernant ses clients, y compris les données personnelles sensibles et les profils de la personnalité, dont elle a besoin pour s’acquitter de ses tâches, notamment pour:
+La CEPF traite, sur papier et dans un système d’information, les données concernant ses clients, y compris les données sensibles, dont elle a besoin pour s’acquitter de ses tâches, notamment pour:[^67]
 
 - a. gérer les comptes;
 - b. effectuer des opérations de paiement;
@@ -805,9 +805,9 @@ La CEPF traite, sur papier et dans un système d’information, les données con
 
 <sup>2</sup> Les employés de la CEPF et les tiers chargés de l’exploitation technique, de l’exécution des opérations de paiement et de la saisie des données ont accès au système d’information pour autant que l’exécution de leurs tâches l’exige.
 
-<sup>3</sup> Les employés de la CEPF peuvent, pour l’exécution de leurs tâches, transmettre des données personnelles, y compris des données personnelles sensibles et des profils de la personnalité, à leurs supérieurs directs, même si ces derniers ne sont pas des employés de la CEPF.
+<sup>3</sup> Les employés de la CEPF peuvent, pour l’exécution de leurs tâches, transmettre des données personnelles, y compris des données sensibles, à leurs supérieurs directs, même si ces derniers ne sont pas des employés de la CEPF.[^68]
 
-<sup>4</sup> La CEPF échange régulièrement avec l’Office fédéral du personnel, d’autres employeurs des clients et PUBLICA des données personnelles afin, d’une part, de déterminer si la personne concernée a le droit de détenir un compte et, d’autre part, de remplir les obligations qui lui incombent en vertu de la loi du 10 octobre 1997 sur le blanchiment d’argent[^67]. L’échange de données est réciproque.
+<sup>4</sup> La CEPF échange régulièrement avec l’Office fédéral du personnel, d’autres employeurs des clients et PUBLICA des données personnelles afin, d’une part, de déterminer si la personne concernée a le droit de détenir un compte et, d’autre part, de remplir les obligations qui lui incombent en vertu de la loi du 10 octobre 1997 sur le blanchiment d’argent[^69]. L’échange de données est réciproque.
 
 <sup>5</sup> La CEPF est responsable de la protection des données et de la sécurité du système d’information.
 
@@ -847,25 +847,25 @@ Il détermine notamment:
 - c. les méthodes et les taux d’amortissement;
 - d. les sous-catégories des crédits budgétaires et des crédits d’engagement.
 
-###### Art. 63a[^68] Évaluation du nouveau modèle de gestion de l’administration fédérale
+###### Art. 63a[^70] Évaluation du nouveau modèle de gestion de l’administration fédérale
 
 Le Conseil fédéral présente à l’Assemblée fédérale, au plus tard six ans après l’entrée en vigueur de la modification du 26 septembre 2014, un rapport d’évaluation relatif à la mise en œuvre et à l’efficacité du nouveau modèle de gestion de l’administration fédérale.
 
 ###### Art. 64 Abrogation du droit en vigueur
 
-La loi fédérale du 6 octobre 1989 sur les finances de la Confédération[^69] est abrogée.
+La loi fédérale du 6 octobre 1989 sur les finances de la Confédération[^71] est abrogée.
 
 ###### Art. 65 Modification du droit en vigueur
 
-…[^70]
+…[^72]
 
-###### Art. 66[^71] Dispositions transitoires de la modification du 20 mars 2009
+###### Art. 66[^73] Dispositions transitoires de la modification du 20 mars 2009
 
 <sup>1</sup> À l’entrée en vigueur de la présente modification, le solde du compte de compensation au sens de l’art. 16, al. 2, diminue de 1 milliard de francs.
 
 <sup>2</sup> L’art. 17*a* s’applique à toutes les recettes et dépenses extraordinaires de l’exercice en cours à l’entrée en vigueur de la présente modification.
 
-###### Art. 66a[^72] Dispositions transitoires de la modification du 26 septembre 2014
+###### Art. 66a[^74] Dispositions transitoires de la modification du 26 septembre 2014
 
 <sup>1</sup>
 
@@ -876,12 +876,12 @@ L’ancien droit reste applicable:
 
 <sup>2</sup>
 
-Pour les unités administratives gérées par mandat de prestations et enveloppe budgétaire selon l’art. 44 de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^73], le Conseil fédéral proroge jusqu’à l’entrée en vigueur de la présente modification les mandats de prestations arrivant à échéance à la fin de l’année 2015. Au moment de cette prorogation, il peut:
+Pour les unités administratives gérées par mandat de prestations et enveloppe budgétaire selon l’art. 44 de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^75], le Conseil fédéral proroge jusqu’à l’entrée en vigueur de la présente modification les mandats de prestations arrivant à échéance à la fin de l’année 2015. Au moment de cette prorogation, il peut:
 
 - a. adapter les mandats de prestations en fonction des nouvelles conditions;
 - b. renoncer à la consultation des commissions parlementaires compétentes prévue à l’art. 44, al. 3, LOGA.
 
-###### Art. 66b[^74] Disposition transitoire de la modification du 19 juin 2015
+###### Art. 66b[^76] Disposition transitoire de la modification du 19 juin 2015
 
 <sup>1</sup>
 
@@ -892,13 +892,13 @@ Le droit en vigueur reste applicable:
 
 <sup>2</sup> À la clôture du compte d’État 2016, l’Assemblée fédérale corrige le solde du compte de compensation au sens de l’art. 16, al. 2, en en déduisant la différence cumulée entre 2007 et 2016 par rapport à une comptabilisation par exercice des agios et disagios réalisés sur les emprunts de la Confédération.
 
-###### Art. 66c[^75] Dispositions transitoires de la modification du 19 mars 2021
+###### Art. 66c[^77] Dispositions transitoires de la modification du 19 mars 2021
 
 <sup>1</sup> L’Assemblée fédérale corrige le solde du compte de compensation au sens de l’art. 16, al. 2, à la clôture du premier compte d’État qui suit l’entrée en vigueur de la modification du 19 mars 2021. L’ampleur de la correction correspond à la différence entre le montant des comptabilisations déjà effectuées et le montant qui aurait été atteint si le nouveau droit avait été appliqué à partir de 2007.
 
 <sup>2</sup> L’Assemblée fédérale corrige le solde du compte d’amortissement au sens de l’art. 17*a*, al. 1, à la clôture du premier compte d’État qui suit l’entrée en vigueur de la présente modification. L’ampleur de la correction correspond à la différence entre le montant des comptabilisations déjà effectuées et le montant qui aurait été atteint si le nouveau droit avait été appliqué à partir de 2010.
 
-###### Art. 66d[^76] Disposition transitoire relative à la modification du 30 septembre 2022
+###### Art. 66d[^78] Disposition transitoire relative à la modification du 30 septembre 2022
 
 L’art. 17*e*, al. 1, s’applique pour la première fois lors de la clôture du compte 2022.
 
@@ -908,11 +908,11 @@ L’art. 17*e*, al. 1, s’applique pour la première fois lors de la clôture d
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> mai 2006[^77]
+Date de l’entrée en vigueur: 1<sup>er</sup> mai 2006[^79]
 
-Art. 55: 1<sup>er</sup> janvier 2009[^78]
+Art. 55: 1<sup>er</sup> janvier 2009[^80]
 
-Art. 41: 1<sup>er</sup> janvier 2011[^79]
+Art. 41: 1<sup>er</sup> janvier 2011[^81]
 
 [^1]: RS 101
 [^2]: FF 2005 5
@@ -980,16 +980,18 @@ Art. 41: 1<sup>er</sup> janvier 2011[^79]
 [^64]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
 [^65]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
 [^66]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^67]: RS 955.0
-[^68]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^69]: [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7, 2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633 ch. I 6 1985 annexe ch. II 3 2143]
-[^70]: Les modifications peuvent être consultées au RO 2006 1275.
-[^71]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
-[^72]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
-[^73]: RS 172.010
-[^74]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
-[^75]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
-[^76]: Introduit par le ch. I de la LF du 30 sept. 2022 (Réduction de l’endettement lié au coronavirus), en vigueur depuis le 1er fév. 2023 (RO 2023 29; FF 2022 943).
-[^77]: ACF du 5 avr. 2006
-[^78]: O du 5 déc. 2008 (RO 2008 6453)
-[^79]: O du 13 oct. 2010 (RO 2010 5011)
+[^67]: Nouvelle teneur selon l’annexe 1 ch. II 46 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^68]: Nouvelle teneur selon l’annexe 1 ch. II 46 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^69]: RS 955.0
+[^70]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^71]: [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7, 2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633 ch. I 6 1985 annexe ch. II 3 2143]
+[^72]: Les modifications peuvent être consultées au RO 2006 1275.
+[^73]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5941; FF 2008 7693).
+[^74]: Introduit par le ch. I de la LF du 26 sept. 2014 (Nouveau modèle de gestion de l’administration), en vigueur depuis le 1er janv. 2016 (RO 2015 1583; FF 2014 741).
+[^75]: RS 172.010
+[^76]: Introduit par le ch. I de la LF du 19 juin 2015 (Optimisation du nouveau modèle comptable de la Confédération), en vigueur depuis le 1er janv. 2016 (RO 2015 4009;FF 2014 9127).
+[^77]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 662; FF 2020 339).
+[^78]: Introduit par le ch. I de la LF du 30 sept. 2022 (Réduction de l’endettement lié au coronavirus), en vigueur depuis le 1er fév. 2023 (RO 2023 29; FF 2022 943).
+[^79]: ACF du 5 avr. 2006
+[^80]: O du 5 déc. 2008 (RO 2008 6453)
+[^81]: O du 13 oct. 2010 (RO 2010 5011)

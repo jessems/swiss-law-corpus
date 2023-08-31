@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/227"
 title: "Legge federale del 7 ottobre 2005 sulle finanze della Confederazione (LFC)"
 short: "LFC"
 lang: "it"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2006-227-20230201-it-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/227/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2006-227-20230901-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle finanze della Confederazione
 
 (LFC)
 
-del 7 ottobre 2005 (Stato 1° febbraio 2023)
+del 7 ottobre 2005 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -797,7 +797,7 @@ La CRPF può sciogliere la relazione di conto in particolare se:
 
 <sup>1</sup>
 
-La CRPF tratta in forma cartacea e in un sistema d’informazione i dati dei suoi clienti, compresi i dati personali degni di particolare protezione e i profili della personalità, di cui ha bisogno per adempiere i propri compiti, in particolare per:
+La CRPF tratta in forma cartacea e in un sistema d’informazione i dati dei suoi clienti, compresi i dati personali degni di particolare protezione, di cui necessita per adempiere i propri compiti, in particolare per:[^67]
 
 - a. gestire i conti;
 - b. eseguire il traffico dei pagamenti; e
@@ -805,9 +805,9 @@ La CRPF tratta in forma cartacea e in un sistema d’informazione i dati dei suo
 
 <sup>2</sup> Gli impiegati della CRPF e i terzi incaricati della gestione tecnica, dell’esecuzione del traffico dei pagamenti e della rilevazione dei dati hanno accesso al sistema d’informazione, per quanto sia necessario per l’adempimento dei loro compiti.
 
-<sup>3</sup> Per l’adempimento dei propri compiti, gli impiegati della CRPF possono trasmettere dati personali, compresi dati personali degni di particolare protezione e profili della personalità, ai propri superiori diretti, anche se questi ultimi non sono impiegati della CRPF.
+<sup>3</sup> Per l’adempimento dei loro compiti, gli impiegati della CRPF possono trasmettere dati personali, compresi dati personali degni di particolare protezione, ai loro superiori diretti, anche se questi ultimi non sono impiegati della CRPF.[^68]
 
-<sup>4</sup> Al fine di verificare il diritto a un conto e di adempiere gli obblighi secondo la legge del 10 ottobre 1997[^67] sul riciclaggio di denaro, la CRPF scambia regolarmente dati personali con l’Ufficio federale del personale, con altri datori di lavoro dei clienti e con PUBLICA. Lo scambio di dati è reciproco.
+<sup>4</sup> Al fine di verificare il diritto a un conto e di adempiere gli obblighi secondo la legge del 10 ottobre 1997[^69] sul riciclaggio di denaro, la CRPF scambia regolarmente dati personali con l’Ufficio federale del personale, con altri datori di lavoro dei clienti e con PUBLICA. Lo scambio di dati è reciproco.
 
 <sup>5</sup> La CRPF è responsabile della protezione dei dati e della sicurezza del sistema d’informazione.
 
@@ -847,25 +847,25 @@ Il Consiglio federale determina in particolare:
 - c. i metodi e i tassi d’ammortamento;
 - d. le sottocategorie dei crediti a preventivo e d’impegno.
 
-###### Art. 63a[^68] Valutazione del nuovo modello di gestione della Confederazione
+###### Art. 63a[^70] Valutazione del nuovo modello di gestione della Confederazione
 
 Il Consiglio federale presenta all’Assemblea federale, al più tardi sei anni dopo l’entrata in vigore della modifica del 26 settembre 2014, un rapporto di valutazione sull’attuazione e l’efficacia del nuovo modello di gestione della Confederazione.
 
 ###### Art. 64 Diritto previgente: abrogazione
 
-La legge del 6 ottobre 1989[^69] sulle finanze della Confederazione è abrogata.
+La legge del 6 ottobre 1989[^71] sulle finanze della Confederazione è abrogata.
 
 ###### Art. 65 Modifica del diritto vigente
 
-...[^70]
+...[^72]
 
-###### Art. 66[^71] Disposizioni transitorie della modifica del 20 marzo 2009
+###### Art. 66[^73] Disposizioni transitorie della modifica del 20 marzo 2009
 
 <sup>1</sup> Al momento dell’entrata in vigore della presente modifica, il saldo del conto di compensazione di cui all’articolo 16 capoverso 2 si riduce di un miliardo di franchi.
 
 <sup>2</sup> L’articolo 17*a* si applica a tutte le entrate e uscite straordinarie dell’esercizio annuale in corso al momento dell’entrata in vigore della presente modifica.
 
-###### Art. 66a[^72] Disposizioni transitorie della modifica del 26 settembre 2014
+###### Art. 66a[^74] Disposizioni transitorie della modifica del 26 settembre 2014
 
 <sup>1</sup>
 
@@ -876,12 +876,12 @@ Il diritto anteriore resta applicabile:
 
 <sup>2</sup>
 
-Per le unità amministrative gestite mediante mandati di prestazione e preventivo globale secondo l’articolo 44 della legge del 21 marzo 1997[^73] sull’organizzazione del Governo e dell’Amministrazione (LOGA), il Consiglio federale proroga fino all’entrata in vigore della presente modifica i mandati di prestazione che scadono alla fine del 2015. All’atto della proroga il Consiglio federale può:
+Per le unità amministrative gestite mediante mandati di prestazione e preventivo globale secondo l’articolo 44 della legge del 21 marzo 1997[^75] sull’organizzazione del Governo e dell’Amministrazione (LOGA), il Consiglio federale proroga fino all’entrata in vigore della presente modifica i mandati di prestazione che scadono alla fine del 2015. All’atto della proroga il Consiglio federale può:
 
 - a. adeguare i mandati di prestazione alle mutate condizioni;
 - b. rinunciare alla consultazione delle commissioni parlamentari competenti prevista nell’articolo 44 capoverso 3 LOGA.
 
-###### Art. 66b[^74] Disposizioni transitorie della modifica del 19 giugno 2015
+###### Art. 66b[^76] Disposizioni transitorie della modifica del 19 giugno 2015
 
 <sup>1</sup>
 
@@ -892,13 +892,13 @@ Il diritto anteriore rimane applicabile:
 
 <sup>2</sup> Con il consuntivo per il 2016 l’Assemblea federale corregge il saldo del conto di compensazione di cui all’articolo 16 capoverso 2 deducendone la differenza cumulata tra il 2007 e il 2016 rispetto a una contabilizzazione secondo la conformità temporale di aggi e disaggi su prestiti della Confederazione.
 
-###### Art. 66c[^75] Disposizioni transitorie della modifica del 19 marzo 2021
+###### Art. 66c[^77] Disposizioni transitorie della modifica del 19 marzo 2021
 
 <sup>1</sup> Nel primo consuntivo dopo l’entrata in vigore della modifica del 19 marzo 2021, l’Assemblea federale corregge il saldo del conto di compensazione di cui all’articolo 16 capoverso 2. L’entità della correzione si ottiene dalla differenza tra quanto già contabilizzato e l’importo accertato che risulterebbe se la nuova normativa fosse stata applicata dal 2007.
 
 <sup>2</sup> Nel primo consuntivo dopo l’entrata in vigore della presente modifica, l’Assemblea federale corregge il saldo del conto di ammortamento di cui all’articolo 17*a* capoverso 1. L’entità della correzione risulta dalla differenza tra quanto già contabilizzato e l’importo accertato che risulterebbe se la nuova normativa fosse stata applicata dal 2010.
 
-###### Art. 66d[^76] Disposizione transitoria della modifica del 30 settembre 2022
+###### Art. 66d[^78] Disposizione transitoria della modifica del 30 settembre 2022
 
 L’articolo 17*e* capoverso 1 è applicabile la prima volta alla chiusura dell’esercizio annuale 2022.
 
@@ -908,7 +908,7 @@ L’articolo 17*e* capoverso 1 è applicabile la prima volta alla chiusura dell�
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 2006[^77]<br>Art. 55: 1° gennaio 2009[^78] <br>Art. 41: 1° gennaio 2011[^79]
+Data dell’entrata in vigore: 1° maggio 2006[^79]<br>Art. 55: 1° gennaio 2009[^80] <br>Art. 41: 1° gennaio 2011[^81]
 
 [^1]: RS 101
 [^2]: FF 2005 5
@@ -976,16 +976,18 @@ Data dell’entrata in vigore: 1° maggio 2006[^77]<br>Art. 55: 1° gennaio 2009
 [^64]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
 [^65]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
 [^66]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^67]: RS 955.0
-[^68]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^69]: [RU 1990 985; 1995 836 n. II; 1996 3042; 1997 2022 all. n. 2, 2465 all. n. 11; 1998 1202 art. 7 n. 3, 2847 all. n. 5; 1999 3131; 2000 273 all. n. 7; 2001 707 art. 31 n. 2; 2002 2471; 2003 535, 4265, 5191; 2004 1633 n. I 6 ,1985 all. n. II 3, 2143]
-[^70]: Le mod. possono essere consultate alla RU 2006 1275
-[^71]: Nuovo testo giusta il n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
-[^72]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
-[^73]: RS 172.010
-[^74]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
-[^75]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
-[^76]: Introdotto dal n. I della LF del 30 set. 2022 (Riduzione del debito causato dall’epidemia di COVID-19), in vigore dal 1° feb. 2023 (RU 2023 29; FF 2022 943).
-[^77]: DCF del 5 apr. 2006.
-[^78]: O del 5 dic. 2008 (RU 2008 6453).
-[^79]: O del 13 ott. 2010 (RU 2010 5011).
+[^67]: Nuovo testo giusta l’all. 1 n. II 46 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^68]: Nuovo testo giusta l’all. 1 n. II 46 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^69]: RS 955.0
+[^70]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^71]: [RU 1990 985; 1995 836 n. II, 1996 3042; 1997 2022 all. n. 2, 2465 all. n. 11; 1998 1202 art. 7 n. 3, 2847 all. n. 5; 1999 3131; 2000 273 all. n. 7; 2001 707 art. 31 n. 2; 2002 2471; 2003 535, 4265, 5191; 2004 1633 n. I 6, 1985 all. n. II 3, 2143]
+[^72]: Le mod. possono essere consultate alla RU 2006 1275
+[^73]: Nuovo testo giusta il n. I della LF del 20 mar. 2009, in vigore dal 1° gen. 2010 (RU 2009 5941; FF 2008 7415).
+[^74]: Introdotto dal n. I della LF del 26 set. 2014 (Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 1583; FF 2014 711).
+[^75]: RS 172.010
+[^76]: Introdotto dal n. I della LF del 19 giu. 2015 (Ottimizzazione del Nuovo modello contabile), in vigore dal 1° gen. 2016 (RU 2015 4009; FF 2014 8061).
+[^77]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^78]: Introdotto dal n. I della LF del 30 set. 2022 (Riduzione del debito causato dall’epidemia di COVID-19), in vigore dal 1° feb. 2023 (RU 2023 29; FF 2022 943).
+[^79]: DCF del 5 apr. 2006.
+[^80]: O del 5 dic. 2008 (RU 2008 6453).
+[^81]: O del 13 ott. 2010 (RU 2010 5011).
