@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547"
 title: "Legge federale del 28 giugno 1967 sul controllo federale delle finanze (Legge sul Controllo delle finanze, LCF)"
 short: "LCF"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1967-1505_1553_1547-20210101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1505_1553_1547/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1967-1505_1553_1547-20230901-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale <br>sul controllo federale delle finanze
 
-(Legge sul Controllo delle finanze, LCF)**[^1]**
+(Legge sul Controllo delle finanze, LCF)[^1]
 
-del 28 giugno 1967 (Stato 1° gennaio 2021)
+del 28 giugno 1967 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -127,7 +127,7 @@ Fatti salvi gli ordinamenti particolari di cui all’articolo 19 e i disciplinam
 
 <sup>2</sup> Gli enti sottoposti alla vigilanza del Controllo federale delle finanze devono inoltre assisterlo nell’esecuzione dei suoi compiti.
 
-<sup>3</sup> Le unità amministrative della Confederazione accordano al Controllo federale delle finanze il diritto di richiamare dalle relative raccolte i dati, compresi i dati personali, necessari per lo svolgimento della vigilanza finanziaria. All’occorrenza il diritto d’accesso comprende pure dati personali degni di particolare protezione. Il Controllo federale delle finanze può memorizzare i dati personali richiamati solo fino al termine della procedura di revisione. Le richieste d’accesso alle diverse raccolte di dati come pure i relativi scopi devono essere iscritti in un registro.[^28]
+<sup>3</sup> Le unità amministrative della Confederazione accordano al Controllo federale delle finanze il diritto di accedere mediante procedura di richiamo ai dati necessari per lo svolgimento della vigilanza finanziaria. All’occorrenza il diritto d’accesso comprende pure dati personali degni di particolare protezione. Il Controllo federale delle finanze può memorizzare i dati personali richiamati solo fino al termine della procedura di revisione. Le richieste d’accesso ai diversi sistemi come pure i relativi scopi devono essere iscritti in un registro.[^28]
 
 ###### Art. 11[^29] Servizi di revisione interna dell’Amministrazione federale centrale
 
@@ -273,7 +273,7 @@ Data dell’entrata in vigore: 1° gennaio 1968[^56]
 [^25]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020 (Riorganizzazione nel settore dell’informatica), in vigore dal 1° gen. 2021 (RU 2020 6077).
 [^26]: Nuova espr. giusta l’all. n. 1 della LF del 16 dic. 2005 sui revisori, in vigore dal 1° set. 2007 (RU 2007 3971; FF 2004 3545). Di detta mod. è tenuto conto in tutto il presente testo.
 [^27]: Nuovo testo giusta il n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995 (RU 1995 836; FF 1994 II 645).
-[^28]: Introdotto dal n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995 (RU 1995 836; FF 1994 II 645).
+[^28]: Introdotto dal n. I della LF del 7 ott. 1994 (RU 1995 836; FF 1994 II 645). Nuovo testo giusta l’all. 1 n. II 47 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^29]: Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 4883; FF 2016 6385).
 [^30]: Nuovo testo giusta il n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995 (RU 1995 836; FF 1994 II 645).
 [^31]: Per. introdotto dal n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 4883; FF 2016 6385).
