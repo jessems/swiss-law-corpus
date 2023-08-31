@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/31"
 title: "Federal Act of 18 March 2016 on the Surveillance of Post and Telecommunications (SPTA)"
 short: "SPTA"
 lang: "en"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20220601/en/xml/fedlex-data-admin-ch-eli-cc-2018-31-20220601-en-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/31/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2018-31-20230901-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,11 +14,11 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-Federal Act<br>on the Surveillance of Post and Telecommunications
+Federal Act<br>on Post and Telecommunications Surveillance
 
-(SPTA)
+(FAPTS)
 
-of 18 March 2016 (Status as of 1 June 2022)
+of 18 March 2016 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -32,7 +32,7 @@ decrees:
 
 <sup>1</sup>
 
-This Act applies to the surveillance of post and telecommunications ordered and carried out:
+This Act applies to post and telecommunications surveillance ordered and carried out:
 
 - a. in the course of criminal proceedings;
 - b. in execution of a request for mutual legal assistance;
@@ -56,19 +56,19 @@ This Act establishes duties to cooperate for the following persons and entities 
 
 ###### Art.3 Surveillance service
 
-<sup>1</sup> The Confederation shall operate a service for the surveillance of post and telecommunications under Article 269 of the Swiss Criminal Procedure Code[^10] (CrimPC) (the Service).
+<sup>1</sup> The Confederation shall operate a service for post and telecommunications surveillance under Article 269 of the Swiss Criminal Procedure Code[^10] (CrimPC) (the Service).
 
 <sup>2</sup> The Service shall perform its tasks autonomously. It is not subject to instructions and is only administratively assigned to the Federal Department of Justice and Police (FDJP).
 
 <sup>3</sup> The licensing and supervisory authorities responsible for matters of post and telecommunications, the prosecution authorities and the Service work together in its area of responsibility.
 
-###### Art. 4 Processing personal data
+###### Art. 4[^11] Processing personal data
 
-The Service, the ordering authorities, the approving authorities and the providers of postal and telecommunications services may process the personal data, including sensitive personal data and personality profiles, that they need to order, approve and carry out surveillance.
+The Service, the ordering authorities, the approving authorities and the providers of postal and telecommunications services may process the personal data, including sensitive personal data, that they need to order, approve and carry out surveillance.
 
 ###### Art.5 Advisory body
 
-<sup>1</sup> The FDJP may set up an advisory body comprising representatives of the FDJP, the Service, the cantons, the prosecution authorities, the Federal Intelligence Service (FIS) and the providers of postal and telecommunications services.[^11]
+<sup>1</sup> The FDJP may set up an advisory body comprising representatives of the FDJP, the Service, the cantons, the prosecution authorities, the Federal Intelligence Service (FIS) and the providers of postal and telecommunications services.[^12]
 
 <sup>2</sup> The advisory body shall facilitate an exchange of experiences and opinions between the representatives referred to in paragraph 1. It shall examine revisions to this Act and the implementing provisions and changes in official practice in order to promote the proper conduct of surveillance and continuous further development in this area. It shall express its opinion on draft revisions and may make recommendations on its own initiative.
 
@@ -84,21 +84,21 @@ The Service shall operate an information system for processing the data arising 
 
 The processing system serves to:
 
-- a. receive the data collected by telecommunications surveillance and make it available to the authorised authorities;
-- b. maintain over an extended period the legibility and security of the data collected by telecommunications surveillance;
+- receive the data collected by telecommunications surveillance and make it available to the authorised authorities;
+- maintain over an extended period the legibility and security of the data collected by telecommunications surveillance;
 - c. provide information on access to telecommunications services;
-- d.[^12] offer processing functions for the data stored in the system, including analysis functions such as visualisation, alerting or speaker recognition;
+- d.[^13] offer processing functions for the data stored in the system, including analysis functions such as visualisation, alerting or speaker recognition;
 - e. support business processing and controls.
 
 ###### Art.8 Content of the processing system
 
 The processing system holds:
 
-- a. the content of communications to and from the person under surveillance;
-- b. the data that indicates with whom, when, for how long, and from where the person under surveillance is or has been communicating, as well as the technical characteristics of the communication concerned (secondary telecommunications data);
+- the content of communications to and from the person under surveillance;
+- the data that indicates with whom, when, for how long, and from where the person under surveillance is or has been communicating, as well as the technical characteristics of the communication concerned (secondary telecommunications data);
 - c. information on telecommunications services;
-- d.[^13] the data, in particular the personal data, required by the Service for business processing and control and for processing functions;
-- e.[^14] results from the processing of data that is collected during telecommunications surveillance under this Act, including analysis such as visualisation, alerting or speaker recognition.
+- d.[^14] the data, in particular the personal data, required by the Service for business processing and control and for processing functions;
+- e.[^15] results from the processing of data that is collected during telecommunications surveillance under this Act, including analysis such as visualisation, alerting or speaker recognition.
 
 ###### Art.9 Access to the processing system
 
@@ -122,13 +122,13 @@ The data collected by surveillance shall be sent by post to the authority at its
 In the case of data collected in the course of criminal proceedings or in connection with the execution of a request for mutual legal assistance:
 
 - a. the right to inspect case documents and the right to information in pending proceedings is governed by the applicable procedural law;
-- b. the right to information after the conclusion of the proceedings is governed by the Federal Act of 19 June 1992[^15] on Data Protection (FADP) if a federal authority is dealing with the request for mutual legal assistance, or by cantonal law if a cantonal authority is dealing with it.
+- b.[^16] the right to information after the conclusion of the proceedings is governed by the Data Protection Act of 25 September 2020[^17] (FADP) if a federal authority is dealing with the request for mutual legal assistance, or by cantonal law if a cantonal authority is dealing with it.
 
-<sup>2</sup> The right to information on the data collected in the search for missing persons or tracing convicted persons is governed by the FADP if a federal authority is responsible for the search or for tracing, or by cantonal law if a cantonal authority is responsible for it. Article 279 CrimPC[^16] applies *mutatis mutandis*.
+<sup>2</sup> The right to information on the data collected in the search for missing persons or tracing convicted persons is governed by the FADP if a federal authority is responsible for the search or for tracing, or by cantonal law if a cantonal authority is responsible for it. Article 279 CrimPC[^18] applies *mutatis mutandis*.
 
-<sup>2</sup> <sup>bis</sup> The right to information on the data collected in implementing the IntelSA[^17] is governed by the IntelSA.[^18]
+<sup>2</sup> <sup>bis</sup> The right to information on the data collected in implementing the IntelSA[^19] is governed by the IntelSA.[^20]
 
-<sup>2ter</sup> The right to information about data that is collected in the course of mobile phone localisation in accordance with Article 23*q* paragraph 3 ISA[^19] is governed by the FDAP where a federal authority is dealing with the surveillance, or by cantonal law where a cantonal authority is dealing with it.[^20]
+<sup>2ter</sup> The right to information about data that is collected in the course of mobile phone localisation in accordance with Article 23*q* paragraph 3 ISA[^21] is governed by the FDAP where a federal authority is dealing with the surveillance, or by cantonal law where a cantonal authority is dealing with it.[^22]
 
 <sup>3</sup> The person affected by surveillance may assert his or her rights against the authority responsible for the proceedings or, if there is no authority that is still responsible for the proceedings, against the last authority responsible. The Service is not responsible for providing the information.
 
@@ -144,11 +144,11 @@ In the case of data collected in the course of criminal proceedings or in connec
 
 <sup>4</sup> The length of time that data collected in tracing a person on whom a custodial sentence has been imposed must be retained in the processing system is governed by the applicable criminal procedural law. Data collected in tracing a person on whom a custodial measure has been imposed must be retained in the processing system for as long as necessary for the objective pursued, but no longer than 30 years after conclusion of surveillance.
 
-<sup>4bis</sup> The data collected in implementing the IntelSA[^21] shall be retained in the processing system for as long as necessary for the objective pursued, but no longer than 30 years after conclusion of surveillance.[^22]
+<sup>4bis</sup> The data collected in implementing the IntelSA[^23] shall be retained in the processing system for as long as necessary for the objective pursued, but no longer than 30 years after conclusion of surveillance.[^24]
 
-<sup>4ter</sup> The data collected in the course of mobile phone localisation in accordance with Article 23*q* paragraph 3 ISA[^23] shall be retained in the processing system after conclusion of surveillance for a maximum of 100 days. If there is a specific reason to assume that the data will be required in criminal proceedings, the retention period is governed by the applicable rules of criminal procedure.[^24]
+<sup>4ter</sup> The data collected in the course of mobile phone localisation in accordance with Article 23*q* paragraph 3 ISA[^25] shall be retained in the processing system after conclusion of surveillance for a maximum of 100 days. If there is a specific reason to assume that the data will be required in criminal proceedings, the retention period is governed by the applicable rules of criminal procedure.[^26]
 
-<sup>5</sup> The authority responsible for the proceedings or, if if there is no authority that is still responsible for the proceedings any longer, the last authority responsible is responsible for compliance with the periods laid down in paragraphs 1–4<sup>ter</sup>.[^25] It shall inform the Service before expiry of the retention period as to what is to be done with the data under the applicable law prior to its deletion from the system. Thirty years after conclusion of surveillance, the Service shall request the authority to clarify what is to be done with the data still available in the system.
+<sup>5</sup> The authority responsible for the proceedings or, if there is no authority that is still responsible for the proceedings any longer, the last authority responsible is responsible for compliance with the periods laid down in paragraphs 1–4<sup>ter</sup>.[^27] It shall inform the Service before expiry of the retention period as to what is to be done with the data under the applicable law prior to its deletion from the system. Thirty years after conclusion of surveillance, the Service shall request the authority to clarify what is to be done with the data still available in the system.
 
 <sup>6</sup> The Federal Council shall specify how compliance with the retention periods is to be guaranteed; it shall regulate the details of the information according to paragraph 5.
 
@@ -160,28 +160,28 @@ In the case of data collected in the course of criminal proceedings or in connec
 
 <sup>3</sup> When delivering the data collected by surveillance, the entities obliged to cooperate are responsible for data security up to the point at which the Service receives the data. They shall follow the instructions of the Service regarding data security.
 
-###### Art. 13 Responsibility
+###### Art. 13[^28] Responsibility
 
-The authorities with access to the processing system under Article 9 are deemed to be the controller of the data file in the case of data from surveillance measures within their area of responsibility.
+The authorities with access to the processing system under Article 9 are deemed to be the controller for data processing purposes in the case of data from surveillance measures within their area of responsibility.
 
 ###### Art. 14 Interface with the police information systems of the Federal Office of Police
 
 <sup>1</sup>
 
-The data contained in the processing system may be copied to the information systems referred to in Articles 10, 12 and 13 of the Federal Act of 13 June 2008[^26] on the Federal Police Information Systems (FPISA) using the online access, provided:
+The data contained in the processing system may be copied to the information systems referred to in Articles 10, 12 and 13 of the Federal Act of 13 June 2008[^29] on the Federal Police Information Systems (FPISA) using the online access, provided:
 
-- a. the applicable law allows data processing in these systems; and
+- the applicable law allows data processing in these systems; and
 - b. it is ensured that only those persons responsible for the relevant proceedings have access to the data.
 
 <sup>2</sup> The data may only be transmitted by a person who has access rights to the processing system pursuant to this Act and to the relevant information system pursuant to the FPISA.
 
-###### Art. 14a[^27] Interface to the FIS information system
+###### Art. 14a[^30] Interface to the FIS information system
 
 <sup>1</sup>
 
-The data contained in the processing system may be copied to the information system referred to in Article 58 IntelSA[^28] using the online access, provided:
+The data contained in the processing system may be copied to the information system referred to in Article 58 IntelSA[^31] using the online access, provided:
 
-- a. the applicable law allows data processing in this system; and
+- the applicable law allows data processing in this system; and
 - b. it is ensured that only the persons responsible for the relevant surveillance measure have access to the data.
 
 <sup>2</sup> The transmission may only be initiated by a person who has access rights to the processing system pursuant to this Act and to the relevant information system pursuant to the IntelSA.
@@ -197,18 +197,18 @@ The Service shall provide only the following authorities with information on the
 - a. the federal and cantonal authorities that have the right to order or approve telecommunications surveillance, or the authorities designated by them: for the purpose of determining the services and persons to be placed under surveillance and the persons communicating with them;
 - b. the Federal Office of Police and the cantonal and communal police authorities: for the purpose of carrying out police duties;
 - c. the competent federal and cantonal authorities: for the purpose of processing cases under administrative criminal law;
-- d.[^29] the FIS: for the purpose of fulfilling tasks under the IntelSA[^30].
+- d.[^32] the FIS: for the purpose of fulfilling tasks under the IntelSA[^33].
 
-<sup>2</sup> Furthermore, pursuant to Articles 10 paragraph 3 and 23 of the Federal Act of 19 December 1986[^31] on Unfair Competition (UCA), the Service shall also provide the competent federal authority on request with information on the data referred to in Article 21 in order that the authority may file a criminal complaint of unfair competition pursuant to Article 3 paragraph 1 letter u UCA.[^32]
+<sup>2</sup> Furthermore, pursuant to Articles 10 paragraph 3 and 23 of the Federal Act of 19 December 1986[^34] on Unfair Competition (UCA), the Service shall also provide the competent federal authority on request with information on the data referred to in Article 21 in order that the authority may file a criminal complaint of unfair competition pursuant to Article 3 paragraph 1 letter u UCA.[^35]
 
 ###### Art. 16 General tasks related to surveillance
 
-In relation to surveillance of post and telecommunications, the Service has the following general tasks:
+In relation to post and telecommunications surveillance, the Service has the following general tasks:
 
 - a.
   It shall contact the ordering authority and the approving authority immediately before post or information is passed on to the ordering authority if, in its opinion, the surveillance order:
   - 1. in the case of surveillance in the course of criminal proceedings, does not concern a criminal offence for which surveillance is permitted under the applicable law;
-  - 2.[^33] has not been issued by the competent authority or, pursuant to Articles 29–31 IntelSA[^34], has not been approved and granted permission to proceed; or
+  - 2.[^36] has not been issued by the competent authority or, pursuant to Articles 29–31 IntelSA[^37], has not been approved and granted permission to proceed; or
   - 3. is incomplete or unclear.
 - b. It shall contact the ordering authority and the approving authority immediately if, in its opinion, the surveillance is technically inappropriate, does not correspond to the surveillance types provided for by law or in the implementing provisions or is not technically feasible.
 - c. It shall provide the competent authority with the information required to order surveillance; if necessary, it shall request the entities obliged to cooperate to provide it with this information.
@@ -218,20 +218,20 @@ In relation to surveillance of post and telecommunications, the Service has the 
 - g. It shall notify the approving authority immediately of the termination of surveillance.
 - h. It shall follow the technical developments in relation to postal and telecommunications services.
 - i. It shall organise and carry out training for persons who are allowed to access the processing system.
-- j. It may, on request, advise authorities and entities obliged to cooperate on technical, legal and operational aspects of surveillance of post and telecommunications.
+- j. It may, on request, advise authorities and entities obliged to cooperate on technical, legal and operational aspects of post and telecommunications surveillance.
 - k. It shall produce statistics on surveillance.
 
 ###### Art. 17 Tasks related to telecommunications surveillance
 
 In relation to telecommunications surveillance, the Service has the following additional tasks:
 
-- a. If several providers of telecommunications services are involved in providing the telecommunications service to be placed under surveillance, the Service shall instruct the provider responsible for the administration of the telecommunications service or the provider that can conduct the surveillance with the least technical effort to carry out the surveillance. The Service shall base its instructions on the information provided by the authority that ordered the surveillance.
-- b. It shall receive the transmitted telecommunications of the person under surveillance from the providers of telecommunications services, store them and allow the ordering authority or the authority designated by the ordering authority to have access thereto.
-- c. It shall instruct the providers of telecommunications services to transmit data collected in the course of surveillance directly to the ordering authority (direct transmission) or the authority designated by the ordering authority if, for technical reasons, it is not able to receive the telecommunications, to store them or to give access to these authorities; in such an event, these authorities shall store the data themselves.
-- d. It shall receive the secondary telecommunications data of telecommunications from providers of telecommunications services, store it, and give access to the ordering authority or the authority designated by the ordering authority.
-- e. In cases where the entities obliged to cooperate are merely subject to an obligation of toleration and cooperation (Arts. 26 para. 6, 27 paras. 1 and 2, 28 and 29) or where non-standardised surveillance is to be carried out (Art. 32 para. 2), it shall take the steps required to ensure that surveillance can still be carried out.
-- f. It shall verify the ability of providers of telecommunications services to provide information and conduct surveillance (Arts. 32–34).
-- g. At the request of the ordering authority, it shall filter certain data types out of the data flow.
+- If several providers of telecommunications services are involved in providing the telecommunications service to be placed under surveillance, the Service shall instruct the provider responsible for the administration of the telecommunications service or the provider that can conduct the surveillance with the least technical effort to carry out the surveillance. The Service shall base its instructions on the information provided by the authority that ordered the surveillance.
+- It shall receive the transmitted telecommunications of the person under surveillance from the providers of telecommunications services, store them and allow the ordering authority or the authority designated by the ordering authority to have access thereto.
+- It shall instruct the providers of telecommunications services to transmit data collected in the course of surveillance directly to the ordering authority (direct transmission) or the authority designated by the ordering authority if, for technical reasons, it is not able to receive the telecommunications, to store them or to give access to these authorities; in such an event, these authorities shall store the data themselves.
+- It shall receive the secondary telecommunications data of telecommunications from providers of telecommunications services, store it, and give access to the ordering authority or the authority designated by the ordering authority.
+- In cases where the entities obliged to cooperate are merely subject to an obligation of toleration and cooperation (Arts. 26 para. 6, 27 paras 1 and 2, 28 and 29) or where non-standardised surveillance is to be carried out (Art. 32 para. 2), it shall take the steps required to ensure that surveillance can still be carried out.
+- It shall verify the ability of providers of telecommunications services to provide information and conduct surveillance (Arts. 32–34).
+- At the request of the ordering authority, it shall filter certain data types out of the data flow.
 
 ###### Art. 18 Quality control
 
@@ -247,7 +247,7 @@ In relation to telecommunications surveillance, the Service has the following ad
 
 At the request of the Service, providers of postal services must deliver to the ordering authority or to the authority designated by the ordering authority:
 
-- a. the post addressed to or mailed by the person under surveillance;
+- the post addressed to or mailed by the person under surveillance;
 - b. the data that indicates with whom, when and from where the person under surveillance is or was communicating, as well as the technical characteristics of the post concerned (secondary data of postal services).
 
 <sup>2</sup> The order may require real-time surveillance to be carried out and the handover of the retained secondary data of postal services from past communications (retroactive surveillance).
@@ -271,18 +271,18 @@ Providers of postal services must provide the Service, at its request, with the 
 Providers of telecommunications services shall supply the Service with the following information on specified telecommunications services:
 
 - a. the surname, first name, date of birth, address and, if known, the occupation of the subscriber;
-- b.[^35] the addressing resources under Article 3 letter f of the Telecommunications Act of 30 April 1997[^36] (TCA);
+- b.[^38] the addressing resources under Article 3 letter f of the Telecommunications Act of 30 April 1997[^39] (TCA);
 - c. the types of services;
 - d. other data on telecommunications services specified by the Federal Council; such data may be administrative or technical in nature or permit the identification of persons;
 - e. in addition in the case of customer relationships for pre-paid or free services: the place of supply and the surname and first name of the person who supplied the means of access to the telecommunications service.
 
 <sup>2</sup> They must ensure that this information is recorded when the customer relationship is established and can be supplied during the customer relationship and for 6 months after its termination. The Federal Council shall specify that the providers of telecommunications services must retain and be able to supply certain of these data for the purpose of identification for only 6 months.
 
-###### Art. 22 Information to identify perpetrators of criminal offences via the internet and to identify persons in the case of threats to internal or external security[^37]
+###### Art. 22 Information to identify perpetrators of criminal offences via the internet and to identify persons in the case of threats to internal or external security[^40]
 
 <sup>1</sup> If it is suspected that a criminal offence has been committed via the internet, providers of telecommunications services are required to provide the Service with all the information necessary to identify the perpetrator.
 
-<sup>1bis</sup> If sufficient evidence exists that a threat to internal or external security is being or has been made via the internet, providers of telecommunications services are required to provide the Service with all the information required to identify the author of the threat or the origin of the threat.[^38]
+<sup>1bis</sup> If sufficient evidence exists that a threat to internal or external security is being or has been made via the internet, providers of telecommunications services are required to provide the Service with all the information required to identify the author of the threat or the origin of the threat.[^41]
 
 <sup>2</sup> The Federal Council shall determine which information the providers of telecommunications services must retain and be able to supply for the purpose of identification during the customer relationship and for 6 months after its termination. It shall specify certain of these data that providers of telecommunications services must retain and be able to supply for the purpose of identification for only 6 months. Providers of telecommunications services must provide the Service with further information available to them.
 
@@ -296,7 +296,7 @@ Providers of telecommunications services shall supply the Service with the follo
 
 <sup>2</sup> It shall regulate the form and retention of information requests.
 
-<sup>3</sup> It may provide that the data referred to in Articles 21 and 22 be made accessible online at all times to the authorities referred to in Article 15.[^39]
+<sup>3</sup> It may provide that the data referred to in Articles 21 and 22 be made accessible online at all times to the authorities referred to in Article 15.[^42]
 
 ###### Art. 24 Information before ordering surveillance
 
@@ -339,7 +339,7 @@ They must also:
 
 Providers of derived communications services must tolerate surveillance carried out by the Service or by persons it designates of the data that the person under surveillance transmits or stores using derived communications services. For this purpose, they must without delay:
 
-- a. grant access to their facilities;
+- grant access to their facilities;
 - b. provide the information required for the surveillance.
 
 <sup>2</sup> On request, they must supply the secondary telecommunications data of telecommunications available to them relating to the person under surveillance.
@@ -352,7 +352,7 @@ Providers of derived communications services must tolerate surveillance carried 
 
 Operators of internal telecommunications networks must tolerate surveillance carried out by the Service or by persons it designates. For this purpose, they must without delay:
 
-- a. grant access to their facilities;
+- grant access to their facilities;
 - b. provide the information required for the surveillance.
 
 <sup>2</sup> On request, they must supply the secondary telecommunications data of telecommunications available to them relating to the person under surveillance.
@@ -363,7 +363,7 @@ Operators of internal telecommunications networks must tolerate surveillance car
 
 Persons who make their access to a public telecommunications network available to third parties must tolerate surveillance carried out by the Service or by persons it designates. For this purpose, they must without delay:
 
-- a. grant access to their facilities;
+- grant access to their facilities;
 - b. provide the information required for the surveillance.
 
 <sup>2</sup> On request, they must supply the secondary telecommunications data of telecommunications available to them relating to the person under surveillance.
@@ -372,7 +372,7 @@ Persons who make their access to a public telecommunications network available t
 
 Professional retailers of cards and similar means which permit access to a public telecommunications network must record the information referred to in Article 21 paragraph 1 and forward it to the provider of telecommunications services whose network can be accessed using the card or similar means.
 
-# Section 7 Ensuring the Ability of Providers of Telecommunications Services to provide Information and conduct Surveillance
+# Section 7 Ensuring the Ability of Providers of Telecommunications Services to Provide Information and Conduct Surveillance
 
 ###### Art. 31 Implementing provisions on types of information requests and surveillance
 
@@ -419,7 +419,7 @@ They are not required to bear the costs if they are unable to fulfil their oblig
 
 ###### Art. 35 Search for missing persons
 
-<sup>1</sup> Outside criminal proceedings, the competent authority may order surveillance of post and telecommunications in order to find a missing person.
+<sup>1</sup> Outside criminal proceedings, the competent authority may order post and telecommunications surveillance in order to find a missing person.
 
 <sup>2</sup>
 
@@ -428,27 +428,27 @@ A person is considered missing if the following conditions are met:
 - a. his or her whereabouts are unknown or disproportionately difficult to determine; and
 - b. there are serious indications that his or her health or life are in grave danger.
 
-<sup>3</sup> The competent authority may employ technical equipment in accordance with Article 269<sup>bis</sup> CrimPC[^40], provided the previous measures for telecommunications surveillance pursuant to Art. 269 CrimPC have been unsuccessful, or a search using these measures would be futile or disproportionately difficult. It shall produce statistics on surveillance in accordance with Art. 269<sup>bis</sup> CrimPC.
+<sup>3</sup> The competent authority may employ technical equipment in accordance with Article 269<sup>bis</sup> CrimPC[^43], provided the previous measures for telecommunications surveillance pursuant to Art. 269 CrimPC have been unsuccessful, or a search using these measures would be futile or disproportionately difficult. It shall produce statistics on surveillance in accordance with Art. 269<sup>bis</sup> CrimPC.
 
 <sup>4</sup> The competent authority may also inspect data on third parties where this appears necessary in the circumstances in order to find the missing person.
 
 ###### Art. 36 Search for convicted persons
 
-<sup>1</sup> Outside criminal proceedings, the competent authority may order surveillance of post and telecommunications in order to find a person on whom a legally binding and enforceable custodial sentence or custodial measure has been imposed, provided the previous search measures have been unsuccessful or if a search would be futile or would be disproportionately difficult in the absence of surveillance.
+<sup>1</sup> Outside criminal proceedings, the competent authority may order post and telecommunications surveillance in order to find a person on whom a legally binding and enforceable custodial sentence or custodial measure has been imposed, provided the previous search measures have been unsuccessful or if a search would be futile or would be disproportionately difficult in the absence of surveillance.
 
-<sup>2</sup> The competent authority may employ technical equipment in accordance with Article 269<sup>bis</sup> CrimPC[^41] and computer programs pursuant to Article 269<sup>ter</sup>CrimPC, provided the previous measures for telecommunications surveillance pursuant to Article 269 CrimPC have been unsuccessful, or the search using these measures would be futile or disproportionately difficult. It shall produce statistics on surveillance in accordance with Article 269<sup>bis</sup> and 269<sup>ter</sup> CrimPC.
+<sup>2</sup> The competent authority may employ technical equipment in accordance with Article 269<sup>bis</sup> CrimPC[^44] and computer programs pursuant to Article 269<sup>ter</sup>CrimPC, provided the previous measures for telecommunications surveillance pursuant to Article 269 CrimPC have been unsuccessful, or the search using these measures would be futile or disproportionately difficult. It shall produce statistics on surveillance in accordance with Article 269<sup>bis</sup> and 269<sup>ter</sup> CrimPC.
 
 <sup>3</sup> It may also inspect data on third parties, provided the requirements of Article 270 CrimPC are met *mutatis mutandis*.
 
 ###### Art. 37 Procedure
 
-<sup>1</sup> Articles 271, 272 and 274–279 CrimPC[^42] apply *mutatis mutandis* to the procedure.
+<sup>1</sup> Articles 271, 272 and 274–279 CrimPC[^45] apply *mutatis mutandis* to the procedure.
 
 <sup>2</sup> In the case of an emergency search, the persons under surveillance shall be informed as soon as possible in derogation from Article 279 CrimPC.
 
 <sup>3</sup> The Confederation and the cantons shall designate the ordering authority, the approving authority and the appeal body. A surveillance order requires approval by a judicial authority.
 
-# Section 9[^43] Costs
+# Section 9[^46] Costs
 
 ###### Art. 38 Principles
 
@@ -485,10 +485,10 @@ The Federal Council may provide that:
 
 Unless they have committed a more serious offence under another law, any person who wilfully:
 
-- a. fails to comply with a decision addressed to them by the Service that mentions the penalties under this Article in the time provided;
-- b. fails to comply with the obligation to retain data under Articles 19 paragraph 4 and 26 paragraph 5;
-- c. fails to comply with the obligation to record and, if necessary, pass on the required customer data (Art. 21 para. 2 and Art. 30) when establishing a customer relationship;
-- d. fails to preserve secrecy vis-à-vis third parties with regard to surveillance;
+- fails to comply with a decision addressed to them by the Service that mentions the penalties under this Article in the time provided;
+- fails to comply with the obligation to retain data under Articles 19 paragraph 4 and 26 paragraph 5;
+- fails to comply with the obligation to record and, if necessary, pass on the required customer data (Art. 21 para. 2 and Art. 30) when establishing a customer relationship;
+- fails to preserve secrecy vis-à-vis third parties with regard to surveillance;
 
 shall be liable to a fine not exceeding 100,000 francs.
 
@@ -498,7 +498,7 @@ shall be liable to a fine not exceeding 100,000 francs.
 
 ###### Art. 40 Jurisdiction
 
-<sup>1</sup> Offences under Article 39 shall be prosecuted and adjudicated in accordance with the Federal Act of 22 March 1974[^44] on Administrative Criminal Law.
+<sup>1</sup> Offences under Article 39 shall be prosecuted and adjudicated in accordance with the Federal Act of 22 March 1974[^47] on Administrative Criminal Law.
 
 <sup>2</sup> The Service is responsible for the prosecution and adjudication.
 
@@ -506,9 +506,9 @@ shall be liable to a fine not exceeding 100,000 francs.
 
 ###### Art. 41 Oversight
 
-<sup>1</sup> The Service shall oversee compliance with the legislation on surveillance of post and telecommunications.
+<sup>1</sup> The Service shall oversee compliance with the legislation on post and telecommunications surveillance.
 
-<sup>2</sup> If it identifies an infringement of the law, it may take the measures referred to in Article 58 paragraph 2 letter a TCA[^45] *mutatis mutandis* against providers of telecommunications services. It may order precautionary measures.
+<sup>2</sup> If it identifies an infringement of the law, it may take the measures referred to in Article 58 paragraph 2 letter a TCA[^48] *mutatis mutandis* against providers of telecommunications services. It may order precautionary measures.
 
 ###### Art. 42 Rights of appeal
 
@@ -540,9 +540,9 @@ The repeal and amendment of other legislation are regulated in the Annex.
 
 ###### Art. 46 Coordination with the Intelligence Service Act of <br>25 September 2015
 
-*Regardless of whether this Act or the Intelligence Service Act of 25 September 2015**[^46]**comes into effect first, the provisions below shall on the commencement of the Act that comes into force later or on commencement of both Acts at the same time be worded as follows:*
+*Regardless of whether this Act or the Intelligence Service Act of 25 September 2015**[^49]**comes into effect first, the provisions below shall on the commencement of the Act that comes into force later or on commencement of both Acts at the same time be worded as follows:*
 
-…[^47]
+…[^50]
 
 ###### Art. 47 Referendum and commencement
 
@@ -550,7 +550,7 @@ The repeal and amendment of other legislation are regulated in the Annex.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 March 2018[^48]
+Commencement date: 1 March 2018[^51]
 
 Annex
 
@@ -560,13 +560,13 @@ Annex
 
 I
 
-The Federal Act of 6 October 2000[^49] on the Surveillance of Post and Telecommunications is repealed.
+The Federal Act of 6 October 2000[^52] on Post and Telecommunications Surveillance is repealed.
 
 II
 
 The legislation below is amended as follows:
 
-…[^50]
+…[^53]
 
 [^1]: SR 101
 [^2]: BBl 2013 2683
@@ -578,43 +578,46 @@ The legislation below is amended as follows:
 [^8]: SR 783.0
 [^9]: SR 784.10
 [^10]: SR 312.0
-[^11]: See Art. 46 No 1.
-[^12]: Amended by No I of the FA of 1 Oct 2021 (Amendment of Legislation on Using Data in the PTSS Processing System), in force since 1 May 2022 (AS 2022 190; BBl 2020 6985).
+[^11]: Amended by Annex 1 No II 66 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^12]: See Art. 46 No 1.
 [^13]: Amended by No I of the FA of 1 Oct 2021 (Amendment of Legislation on Using Data in the PTSS Processing System), in force since 1 May 2022 (AS 2022 190; BBl 2020 6985).
-[^14]: Inserted by No I of the FA of 1 Oct 2021 (Amendment of Legislation on Using Data in the PTSS Processing System), in force since 1 May 2022 (AS 2022 190; BBl 2020 6985).
-[^15]: SR 235.1
-[^16]: SR 312.0
-[^17]: SR 121
-[^18]: See Art. 46 No 1.
-[^19]: SR 120
-[^20]: Inserted by No I 13 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^21]: SR 121
-[^22]: See Art. 46 No 1.
-[^23]: SR 120
-[^24]: Inserted by No I 13 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^25]: Amended by No I 13 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^26]: SR 361
-[^27]: See Art. 46 No 1.
-[^28]: SR 121
-[^29]: See Art. 46 No 1.
-[^30]: SR 121
-[^31]: SR 241
+[^14]: Amended by No I of the FA of 1 Oct 2021 (Amendment of Legislation on Using Data in the PTSS Processing System), in force since 1 May 2022 (AS 2022 190; BBl 2020 6985).
+[^15]: Inserted by No I of the FA of 1 Oct 2021 (Amendment of Legislation on Using Data in the PTSS Processing System), in force since 1 May 2022 (AS 2022 190; BBl 2020 6985).
+[^16]: Amended by Annex 1 No II 66 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^17]: SR 235.1
+[^18]: SR 312.0
+[^19]: SR 121
+[^20]: See Art. 46 No 1.
+[^21]: SR 120
+[^22]: Inserted by No I 13 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^23]: SR 121
+[^24]: See Art. 46 No 1.
+[^25]: SR 120
+[^26]: Inserted by No I 13 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^27]: Amended by No I 13 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^28]: Amended by Annex 1 No II 66 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^29]: SR 361
+[^30]: See Art. 46 No 1.
+[^31]: SR 121
 [^32]: See Art. 46 No 1.
-[^33]: See Art. 46 No 1.
-[^34]: SR 121
-[^35]: Amended by Annex No 4 of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^36]: SR 784.10
-[^37]: See Art. 46 No 1.
-[^38]: See Art. 46 No 1.
-[^39]: Amended by No I 9 of the FA of 19 March 2021 on Administrative Facilitations and a Relief of the Federal Budget, in force since 1 Jan. 2022 (AS 2021 654; BBl 2020 6985).
-[^40]: SR 312.0
-[^41]: SR 312.0
-[^42]: SR 312.0
-[^43]: Amended by No I 9 of the FA of 19 March 2021 on Administrative Facilitations and a Relief of the Federal Budget, in force since 1 Jan. 2022 (AS 2021 654; BBl 2020 6985).
-[^44]: SR 313.0
-[^45]: SR 784.10
-[^46]: SR 121
-[^47]: The provisions may be consulted under AS 2018 117.
-[^48]: FCD of 15 Nov. 2017.
-[^49]: [AS 2001 3096; 2003 3043 No I 2; 2004 3693; 2007 921 Annex No 3; 2010 1881 Annex 1 No II 26, 3267 Annex No II 14; 2017 4095 Annex No II 12]
-[^50]: The amendments may be consulted under AS 2018 117.
+[^33]: SR 121
+[^34]: SR 241
+[^35]: See Art. 46 No 1.
+[^36]: See Art. 46 No 1.
+[^37]: SR 121
+[^38]: Amended by Annex No 4 of the FA of 22 March 2019, in force since 1 Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^39]: SR 784.10
+[^40]: See Art. 46 No 1.
+[^41]: See Art. 46 No 1.
+[^42]: Amended by No I 9 of the FA of 19 March 2021 on Administrative Facilitations and a Relief of the Federal Budget, in force since 1 Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^43]: SR 312.0
+[^44]: SR 312.0
+[^45]: SR 312.0
+[^46]: Amended by No I 9 of the FA of 19 March 2021 on Administrative Facilitations and a Relief of the Federal Budget, in force since 1 Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^47]: SR 313.0
+[^48]: SR 784.10
+[^49]: SR 121
+[^50]: The provisions may be consulted under AS 2018 117.
+[^51]: FCD of 15 Nov. 2017.
+[^52]: [AS 2001 3096; 2003 3043 No I 2; 2004 3693; 2007 921 Annex No 3; 2010 1881 Annex 1 No II 26, 3267 Annex No II 14; 2017 4095 Annex No II 12]
+[^53]: The amendments may be consulted under AS 2018 117..
