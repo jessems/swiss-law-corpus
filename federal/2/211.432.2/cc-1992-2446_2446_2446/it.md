@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446"
 title: "Ordinanza del 18 novembre 1992 concernente la misurazione ufficiale (OMU)"
 short: "OMU"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20230101-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20230901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente la misurazione ufficiale
 
 (OMU)
 
-del 18 novembre 1992 (Stato 1° gennaio 2023)
+del 18 novembre 1992 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -377,7 +377,7 @@ In occasione del disciplinamento contrattuale giusta l’articolo 14 capoverso 3
 
 <sup>4</sup> Essa assicura inoltre il coordinamento tra la misurazione ufficiale e altri progetti federali di misurazione, consiglia gli uffici federali nell’ambito della raccolta dei dati della misurazione ufficiale e rappresenta gli interessi della Confederazione nei confronti dei Cantoni e di terzi.[^62]
 
-<sup>5</sup> In collaborazione con i servizi cantonali di vigilanza sulle misurazioni, essa è autorizzata, nell’adempimento del suo compito, a tenere un registro dei dati concernente i differenti lavori di misurazione e i relativi assuntori responsabili.[^63]
+<sup>5</sup> In collaborazione con i servizi cantonali di vigilanza sulle misurazioni, essa è autorizzata, nell’adempimento del suo compito, a trattare dati concernenti i differenti lavori di misurazione e i relativi assuntori responsabili.[^63]
 
 <sup>6</sup>
 
@@ -621,10 +621,10 @@ Ai fini della commisurazione dei contributi federali al finanziamento dei proget
 [^7]: RS 510.620
 [^8]: Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2745).
 [^9]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^10]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
-[^11]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
+[^10]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
+[^11]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^12]: Introdotta dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^13]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
+[^13]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^14]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^15]: Introdotta dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^16]: Introdotta dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
@@ -634,19 +634,19 @@ Ai fini della commisurazione dei contributi federali al finanziamento dei proget
 [^20]: Nuova espr. giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
 [^21]: RS 510.620
 [^22]: Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 507). Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2745).
-[^23]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
+[^23]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^24]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^25]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^26]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^27]: Abrogati dal n. I dell’O del 7 mar. 2003, con effetto dal 1° apr. 2003 (RU 2003 507).
-[^28]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
+[^28]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^29]: Nuova espressione giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745). Di detta modifica è stato tenuto conto in tutto il presente testo.
-[^30]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
+[^30]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^31]: RS 912.1
 [^32]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^33]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^34]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
-[^35]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
+[^34]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
+[^35]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^36]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
 [^37]: Nuova espressione giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745). Di detta modifica è stato tenuto conto in tutto il presente testo.
 [^38]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
@@ -655,11 +655,11 @@ Ai fini della commisurazione dei contributi federali al finanziamento dei proget
 [^41]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^42]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^43]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^44]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
-[^45]: Introdotto dal n. I dell’O del 28 gen. 1998 (RU 1998 270). Nuovo testo giusta il n. I dell’O del 7 mar. 2003 (RU 2003 507).
+[^44]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
+[^45]: Introdotto dal n. I dell’O del 28 gen. 1998 (RU 1998 270). Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^46]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^47]: RS 173.110
-[^48]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
+[^48]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^49]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^50]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^51]: Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 507). Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2745).
@@ -669,12 +669,12 @@ Ai fini della commisurazione dei contributi federali al finanziamento dei proget
 [^55]: RS 510.625
 [^56]: RS 211.432.11
 [^57]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^58]: Abrogato dal n. I dell’O del 7 mar. 2003, con effetto dal 1° apr. 2003 (RU 2003 507).
+[^58]: Abrogato dal n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^59]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^60]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^61]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^62]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
-[^63]: Introdotto dal n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
+[^62]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
+[^63]: Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 507). Nuovo testo giusta l’all. 2 n. II 28 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^64]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^65]: Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2745).
 [^66]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
@@ -685,7 +685,7 @@ Ai fini della commisurazione dei contributi federali al finanziamento dei proget
 [^71]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^72]: RS 742.101
 [^73]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
-[^74]: Nuovo testo del per. giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
+[^74]: Nuovo testo del per. giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^75]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
 [^76]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
 [^77]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
@@ -696,9 +696,9 @@ Ai fini della commisurazione dei contributi federali al finanziamento dei proget
 [^82]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
 [^83]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
 [^84]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
-[^85]: Originario art. 48bis. Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 507). Abrogato dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 764).
+[^85]: Originario art. 48bis. Introdotto dal n. I dell’O del 7 mar. 2003 (RU 2003 507). Abrogato dal n. I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 764).
 [^86]: Originaria Sez. 2.
-[^87]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
+[^87]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^88]: [CS 2 552]
 [^89]: [CS 2 576, 1991 370 all. n.2]
 [^90]: [CS 2 645]
@@ -706,7 +706,7 @@ Ai fini della commisurazione dei contributi federali al finanziamento dei proget
 [^92]: Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).
 [^93]: [CS 2 576; RU 1980 106]
 [^94]: [RU 1971 704, 1991 370 all. n. 2]
-[^95]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
+[^95]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^96]: [RU 1992 2461, 1994 1612. RU 2007 5819 art. 7]. Vedi ora O dell’AF del 6 ott. 2006 sul finanziamento della misurazione ufficiale (RS 211.432.27).
-[^97]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, in vigore dal 1° apr. 2003 (RU 2003 507).
+[^97]: Nuovo testo giusta il n. I dell’O del 7 mar. 2003, vigore il 1° apr. 2003 (RU 2003 507).
 [^98]: Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2745).

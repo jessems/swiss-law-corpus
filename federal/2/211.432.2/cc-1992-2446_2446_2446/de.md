@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446"
 title: "Verordnung vom 18. November 1992 über die amtliche Vermessung (VAV)"
 short: "VAV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20230101-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2446_2446_2446/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1992-2446_2446_2446-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die amtliche Vermessung
 
 (VAV)
 
-vom 18. November 1992 (Stand am 1. Januar 2023)
+vom 18. November 1992 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -375,7 +375,7 @@ Bei der vertraglichen Regelung nach Artikel 14 Absatz 3 GeoIG werden für die Da
 
 <sup>4</sup> Sie stellt ferner die Koordination zwischen der amtlichen Vermessung und anderen Vermessungsvorhaben des Bundes sicher, berät die Bundesstellen bei der Beschaffung der Daten der amtlichen Vermessung und vertritt dabei die Interessen des Bundes gegenüber den Kantonen und Dritten.[^62]
 
-<sup>5</sup> In Zusammenarbeit mit den kantonalen Vermessungsaufsichten ist sie im Rahmen ihrer Aufgabe berechtigt, eine Datensammlung über die einzelnen Vermessungsarbeiten und die dafür verantwortlichen Unternehmer und Unternehmerinnen zu führen.[^63]
+<sup>5</sup> In Zusammenarbeit mit den kantonalen Vermessungsaufsichten ist sie im Rahmen ihrer Aufgabe berechtigt, Daten über die einzelnen Vermessungsarbeiten und die dafür verantwortlichen Unternehmer und Unternehmerinnen zu bearbeiten.[^63]
 
 <sup>6</sup>
 
@@ -672,7 +672,7 @@ Für die Bemessung des Bundesbeitrags an die Finanzierung von Vorhaben der Kanto
 [^60]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
 [^61]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
 [^62]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^63]: Eingefügt durch Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
+[^63]: Eingefügt durch Ziff. I der V vom 7. März 2003 (AS 2003 507). Fassung gemäss Anhang 2 Ziff. II 28 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^64]: Eingefügt durch Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
 [^65]: Aufgehoben durch Ziff. I der V vom 21. Mai 2008, mit Wirkung seit 1. Juli 2008 (AS 2008 2745).
 [^66]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
@@ -706,6 +706,6 @@ Für die Bemessung des Bundesbeitrags an die Finanzierung von Vorhaben der Kanto
 [^94]: [BS 2 592; AS 1980 106]
 [^95]: [AS 1971 704; 1991 370 Anhang Ziff. 2]
 [^96]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
-[^97]: [AS 1992 2461, 1994 1612. AS 2007 5819 Art. 6]. Siehe heute: die V der BVers vom 6. Okt. 2006 über die Finanzierung der amtlichen Vermessung (SR 211.432.27).
+[^97]: [AS 1992 2461; 1994 1612. AS 2007 5819 Art. 6]. Siehe heute: die V der BVers vom 6. Okt. 2006 über die Finanzierung der amtlichen Vermessung (SR 211.432.27).
 [^98]: Fassung gemäss Ziff. I der V vom 7. März 2003, in Kraft seit 1. April 2003 (AS 2003 507).
 [^99]: Fassung gemäss Ziff. I der V vom 21. Mai 2008, in Kraft seit 1. Juli 2008 (AS 2008 2745).
