@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Verordnung vom 6. Oktober 1997 über die Adressierungselemente im Fernmeldebereich (AEFV)"
 short: "AEFV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20210101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20230901-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Adressierungselemente <br>im Fernmeldebereich
 
 (AEFV)
 
-vom 6. Oktober 1997 (Stand am 1. Januar 2021)
+vom 6. Oktober 1997 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -81,7 +81,7 @@ Das BAKOM kann zur Überprüfung von Name, Adresse und rechtlicher Existenz der 
 Es kann die Zuteilung eines Adressierungselementes verweigern, wenn:
 
 - a.[^14] der Verdacht besteht, dass die Gesuchstellerin oder der Gesuchsteller mit Hilfe des Adressierungselementes eine Verletzung von Bundesrecht begehen wird;
-- [tab] a<sup>bis</sup><sup>[^15]</sup>. der Verdacht besteht, dass die Gesuchstellerin oder der Gesuchsteller dieses Adressierungselement beantragt, um die Zuteilung an andere Interessierte zu verhindern;
+- a<sup>bis</sup><sup>[^15]</sup>. der Verdacht besteht, dass die Gesuchstellerin oder der Gesuchsteller dieses Adressierungselement beantragt, um die Zuteilung an andere Interessierte zu verhindern;
 - b. wichtige technische Gründe oder die Einhaltung internationaler Normen es erfordern;
 - c. es nicht hauptsächlich für die Verwendung in der Schweiz vorgesehen ist;
 - d. die Verwaltungsgebühren nicht bezahlt werden;
@@ -128,7 +128,7 @@ Können auf ein Adressierungselement untergeordnete Elemente, zum Beispiel ein N
 
 <sup>1</sup> Das BAKOM macht Informationen über die von ihm zugeteilten Adressierungselemente und deren Nutzungszweck, über den Namen und die Adresse ihrer Inhaberinnen und Inhaber sowie, falls ihr Sitz im Ausland ist, über ihre Korrespondenzadresse in der Schweiz der Öffentlichkeit zugänglich. Es kann diese Informationen durch Abrufverfahren zugänglich machen.[^21]
 
-<sup>2</sup> ...[^22]
+<sup>2</sup> …[^22]
 
 ###### Art. 10 Verfügungen des BAKOM
 
@@ -144,7 +144,7 @@ Das BAKOM kann die Zuteilung von Adressierungselementen widerrufen, wenn:
 - b.[^23] die Inhaberin oder der Inhaber der Adressierungselemente das anwendbare Recht, insbesondere die Bestimmungen dieser Verordnung, die Vorschriften des BAKOM oder die Bestimmungen der Zuteilungsverfügung, missachtet;
 - b<sup>bis</sup>.[^24] eine andere Behörde gestützt auf ihre Zuständigkeit eine Verletzung von Bundesrecht feststellt, die mit Hilfe des Adressierungselementes begangen wurde;
 - b<sup>ter</sup>.[^25] der Verdacht besteht, dass die Inhaberin oder der Inhaber mit Hilfe des Adressierungselementes eine Verletzung von Bundesrecht begeht;
-- [tab] b<sup>quater</sup>.[^26] sich die Inhaberin oder der Inhaber die Adressierungselemente zuteilen liess, um die Zuteilung an andere Interessierte zu verhindern;
+- b<sup>quater</sup>.[^26] sich die Inhaberin oder der Inhaber die Adressierungselemente zuteilen liess, um die Zuteilung an andere Interessierte zu verhindern;
 - c.[^27] die Inhaberin oder der Inhaber alle oder einen Teil der ihr oder ihm zugeteilten Adressierungselemente nicht mehr oder nicht hauptsächlich in der Schweiz verwendet;
 - d.[^28] die Inhaberin oder der Inhaber die fälligen Verwaltungsgebühren nicht bezahlt;
 - d<sup>bis</sup>.[^29] sich die Inhaberin oder der Inhaber in Konkurs, in Liquidation oder im Nachlassverfahren befindet;
@@ -272,7 +272,7 @@ Die Beauftragte oder im Konkursfall die Konkursmasse muss mit der neuen Beauftra
 
 <sup>1</sup> Die Beauftragten dürfen die Personendaten ihrer Kundinnen und Kunden bearbeiten, soweit und solange dies notwendig ist für die übertragene Verwaltung der Adressierungselemente, für die Ausübung ihrer Aufgaben und die Erfüllung ihrer Verpflichtungen, die in der vorliegenden Verordnung und deren Ausführungsbestimmungen festgelegt sind, sowie für den Erhalt des für die entsprechenden Leistungen geschuldeten Entgelts.
 
-<sup>2</sup> Im Übrigen richten sich die Informationsbearbeitung durch die Beauftragten und ihre Beaufsichtigung nach den für die Bundesorgane geltenden Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^42] über den Datenschutz.
+<sup>2</sup> Im Übrigen richten sich die Informationsbearbeitung durch die Beauftragten und ihre Beaufsichtigung nach den für die Bundesorgane geltenden Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^42].[^43]
 
 ###### Art. 13m Technische und administrative Vorschriften
 
@@ -280,27 +280,27 @@ Die Beauftragte oder im Konkursfall die Konkursmasse muss mit der neuen Beauftra
 
 <sup>2</sup> Es legt die Nummerierungspläne fest und erlässt die von den Beauftragten vorgeschlagenen Vorschriften über die Verwaltung der Adressierungselemente. Es veröffentlicht sie.
 
-## 2. Abschnitt: ...
+## 2. Abschnitt: …
 
-###### Art. 14–14c[^43]
+###### Art. 14–14c[^44]
 
-###### Art. 14c<sup>bis</sup>[^44]
+###### Art. 14c<sup>bis</sup> [^45]
 
-###### Art. 14c<sup>ter</sup>[^45]
+###### Art. 14c<sup>ter</sup> [^46]
 
-###### Art. 14c<sup>quater</sup>[^46]
+###### Art. 14c<sup>quater</sup> [^47]
 
-###### Art. 14d–14f[^47]
+###### Art. 14d–14f[^48]
 
-###### Art. 14f<sup>bis</sup>[^48]
+###### Art. 14f<sup>bis</sup> [^49]
 
-###### Art. 14g–14i [^49]
+###### Art. 14g–14i [^50]
 
 ###### Art. 15
 
 Aufgehoben
 
-## 3. Abschnitt:[^50] Kurznummern für SMS- und MMS-Dienste
+## 3. Abschnitt:[^51] Kurznummern für SMS- und MMS-Dienste
 
 ###### Art. 15a Geltungsbereich
 
@@ -310,9 +310,9 @@ Aufgehoben
 
 ###### Art. 15b Format
 
-Die Kurznummern für SMS- und MMS-Dienste bestehen aus drei bis fünf Ziffern, wobei die erste Ziffer eine solche von 1 bis 9 sein muss.
+<sup>1</sup> Die Kurznummern für SMS- und MMS-Dienste bestehen aus drei bis fünf Ziffern, wobei die erste Ziffer eine solche von 1 bis 9 sein muss.
 
-<sup>2</sup> Entsprechen sie Kurznummern gemäss Artikel 31*b*, können sie deren Format annehmen und aus mehr als fünf Ziffern bestehen.[^51]
+<sup>2</sup> Entsprechen sie Kurznummern gemäss Artikel 31*b*, können sie deren Format annehmen und aus mehr als fünf Ziffern bestehen.[^52]
 
 ###### Art. 15c Übertragung
 
@@ -322,7 +322,7 @@ Die Kurznummern für SMS- und MMS-Dienste bestehen aus drei bis fünf Ziffern, w
 
 <sup>3</sup> Das BAKOM publiziert die Liste der Anbieterinnen, denen eine Bewilligung erteilt wurde.
 
-###### Art. 15d[^52] Pflichten
+###### Art. 15d[^53] Pflichten
 
 <sup>1</sup>
 
@@ -332,11 +332,11 @@ Inhaberinnen einer Bewilligung zur Verwaltung und Zuteilung von Kurznummern für
 - b. Sammlung und Aktualisierung der Daten über die Inhaberinnen und Inhaber der von ihnen zugeteilten Kurznummern für SMS- und MMS-Dienste;
 - c. Sicherstellung einer effizienten Verwaltung der Kurznummern für SMS- und MMS-Dienste, namentlich durch die Einrichtung eines Systems für die Wiederverwendung von nicht oder nicht mehr verwendeten Nummern.
 
-<sup>2</sup> Sie definieren die Kurznummernbereiche, die ausschliesslich der Bereitstellung von Diensten mit erotischen oder pornografischen Inhalten vorbehalten sind, und stellen sicher, dass diese Dienste nur über Nummern dieser Bereiche angeboten werden.[^53]
+<sup>2</sup> Sie definieren die Kurznummernbereiche, die ausschliesslich der Bereitstellung von Diensten mit erotischen oder pornografischen Inhalten vorbehalten sind, und stellen sicher, dass diese Dienste nur über Nummern dieser Bereiche angeboten werden.[^54]
 
-<sup>3</sup> ...[^54]
+<sup>3</sup> …[^55]
 
-###### Art. 15e[^55] Zuteilung
+###### Art. 15e[^56] Zuteilung
 
 <sup>1</sup> Das BAKOM kann die Zuteilung von bestimmten Kurznummernbereichen vorbehalten oder ihre Verwendung nur unter bestimmten Voraussetzungen bewilligen.
 
@@ -344,7 +344,7 @@ Inhaberinnen einer Bewilligung zur Verwaltung und Zuteilung von Kurznummern für
 
 <sup>3</sup> Sie koordinieren die Zuteilung untereinander so, dass den Gesuchstellerinnen von allen Anbieterinnen die gleiche Nummer zugeteilt werden kann.
 
-###### Art. 15f [^56] Öffentlich zugängliche Angaben
+###### Art. 15f [^57] Öffentlich zugängliche Angaben
 
 <sup>1</sup>
 
@@ -358,7 +358,7 @@ Die Inhaberinnen einer Bewilligung müssen mindestens die folgenden Daten im Sin
 
 <sup>2</sup> Diese Daten müssen durch Abrufverfahren zugänglich sein.
 
-# 2. Kapitel: Adressierungselemente des Nummerierungsplans E.164[^57]
+# 2. Kapitel: Adressierungselemente des Nummerierungsplans E.164[^58]
 
 ## 1. Abschnitt: Kennzahlen
 
@@ -373,27 +373,27 @@ Die Kennzahlen werden grundsätzlich aus zwei Ziffern gebildet, denen die Verkeh
 Das BAKOM kann den Anbieterinnen von Fernmeldediensten Kennzahlen zuteilen für:
 
 - a. den Übergang von einem Fernmeldenetz auf ein anderes;
-- b.[^58] den Zugang zu Sonderdiensten;
+- b.[^59] den Zugang zu Sonderdiensten;
 - c. die Sicherstellung des internen Netzbetriebs durch die Dienstanbieterin;
-- d.[^59] Verbindungssteuerungsadressen (routing numbers).
+- d.[^60] Verbindungssteuerungsadressen (routing numbers).
 
-<sup>2</sup> Die Kennzahlen werden nur zugeteilt, wenn keine anderen Lösungen zur Erreichung der in Absatz 1 erwähnten Ziele vorhanden sind oder wenn diese Lösungen für die Anbieterin von Fernmeldediensten oder ihre Kundinnen und Kunden unzumutbare Konsequenzen hätten.[^60]
+<sup>2</sup> Die Kennzahlen werden nur zugeteilt, wenn keine anderen Lösungen zur Erreichung der in Absatz 1 erwähnten Ziele vorhanden sind oder wenn diese Lösungen für die Anbieterin von Fernmeldediensten oder ihre Kundinnen und Kunden unzumutbare Konsequenzen hätten.[^61]
 
 ###### Art. 18 Verwendung von Kennzahlen ohne formelle Zuteilung
 
-<sup>1</sup> Das BAKOM bestimmt die Kennzahlen, welche die Anbieterinnen von Fernmeldediensten ohne formelle Zuteilung verwenden können oder müssen.[^61]
+<sup>1</sup> Das BAKOM bestimmt die Kennzahlen, welche die Anbieterinnen von Fernmeldediensten ohne formelle Zuteilung verwenden können oder müssen.[^62]
 
-<sup>2</sup> ...[^62]
+<sup>2</sup> …[^63]
 
-<sup>3</sup> Das BAKOM erlässt die notwendigen technischen und administrativen Vorschriften.[^63]
+<sup>3</sup> Das BAKOM erlässt die notwendigen technischen und administrativen Vorschriften.[^64]
 
-## 2. Abschnitt: Zuteilung von Nummern[^64] in Blöcken[^65]
+## 2. Abschnitt: Zuteilung von Nummern[^65] in Blöcken[^66]
 
 ###### Art. 19 Nummernblöcke
 
-<sup>1</sup> Nummern für Kundinnen und Kunden werden in Blöcken von 10 000 einzelnen aufeinander folgenden Nummern zugeteilt.[^66]
+<sup>1</sup> Nummern für Kundinnen und Kunden werden in Blöcken von 10 000 einzelnen aufeinander folgenden Nummern zugeteilt.[^67]
 
-<sup>2</sup> ...[^67]
+<sup>2</sup> …[^68]
 
 ###### Art. 20 Primärzuteilung
 
@@ -403,7 +403,7 @@ Das BAKOM kann den Anbieterinnen von Fernmeldediensten Kennzahlen zuteilen für:
 
 Es kann einen oder mehrere zusätzliche Nummernblöcke derselben Kategorie zuteilen, wenn:
 
-- a. die Anbieterin von Fernmeldediensten nachweist, dass sie durchschnittlich 50 Prozent oder mehr der von ihr verwalteten Nummern ihren Kundinnen und Kunden[^68] zugeteilt hat; oder
+- a. die Anbieterin von Fernmeldediensten nachweist, dass sie durchschnittlich 50 Prozent oder mehr der von ihr verwalteten Nummern ihren Kundinnen und Kunden[^69] zugeteilt hat; oder
 - b. wichtige technische oder wirtschaftliche Gründe dies rechtfertigen.
 
 <sup>3</sup> Das BAKOM legt die Bedingungen der Zuteilung fest.
@@ -429,25 +429,25 @@ Die Inhaberin von Nummernblöcken macht dem BAKOM auf Ende jedes Kalenderjahres 
 - c. Anzahl Nummern, die portiert wurden;
 - d. Anzahl Nummern, die frei sind.
 
-<sup>1bis</sup> Das BAKOM kann weitere Informationen zu den in Absatz 1 erwähnten Angaben verlangen.[^69]
+<sup>1bis</sup> Das BAKOM kann weitere Informationen zu den in Absatz 1 erwähnten Angaben verlangen.[^70]
 
 <sup>2</sup> Diese Informationen müssen auf den 20. November jedes Jahres oder auf den letzten Arbeitstag vor diesem Datum hin ermittelt werden.
 
 ###### Art. 23 Untergeordnete Zuteilungen
 
-<sup>1</sup> Jede Inhaberin eines Nummernblocks kann Nummern daraus ihrerseits an registrierte Anbieterinnen nach Artikel 4 FMG zum Erbringen von Fernmeldediensten weiter zuteilen.[^70]
+<sup>1</sup> Jede Inhaberin eines Nummernblocks kann Nummern daraus ihrerseits an registrierte Anbieterinnen nach Artikel 4 FMG zum Erbringen von Fernmeldediensten weiter zuteilen.[^71]
 
 <sup>2</sup>
 
 Sie muss dafür sorgen, dass die Empfängerinnen der Nummern:
 
 - a. die ihr auferlegten Bedingungen einhalten, wenn sie ihrerseits die Nummern weiter zuteilen;
-- b.[^71] Nummern nicht ohne ihre Einwilligung weiteren Anbieterinnen zuteilen;
+- b.[^72] Nummern nicht ohne ihre Einwilligung weiteren Anbieterinnen zuteilen;
 - c. ihr die in Artikel 22 verlangten Informationen liefern.
 
-<sup>3</sup> ...[^72]
+<sup>3</sup> …[^73]
 
-###### Art. 23a[^73] Nummernblöcke mit portierten Nummern
+###### Art. 23a[^74] Nummernblöcke mit portierten Nummern
 
 <sup>1</sup>
 
@@ -458,19 +458,19 @@ Eine Anbieterin kann auf einen Nummernblock, aus dem Nummern portiert sind, nur 
 
 <sup>2</sup> Erlischt aufgrund eines Widerrufs oder eines Verzichts nach Absatz 1 Buchstabe b die Nutzungsberechtigung an einem Nummernblock, aus dem Nummern portiert sind, so kann das BAKOM diesen sofort wieder einer Anbieterin seiner Wahl zuteilen. Dies kann ohne deren Zustimmung erfolgen. Zuteilungskriterium ist insbesondere die Anzahl der aus diesem Nummernblock zu den einzelnen Anbieterinnen portierten Nummern.
 
-<sup>3</sup> ...[^74]
+<sup>3</sup> …[^75]
 
-###### Art. 23b[^75] Nutzungsüberwachung
+###### Art. 23b[^76] Nutzungsüberwachung
 
 <sup>1</sup> Teilt die Inhaberin eines Nummernblocks zur Erbringung von mobilen Fernmeldediensten Nummern daraus für Prepaid-Anwendungen zu, so muss sie überwachen, ob diese Nummern genutzt werden.
 
 <sup>2</sup> Werden innerhalb von 24 Monaten keine Verbindungen von und zu einer solchen Nummer hergestellt, so muss sie die Nummer ausser Betrieb nehmen und spätestens zwölf Monate nach der Ausserbetriebnahme für die Zuteilung an neue Kundinnen und Kunden bereitstellen.
 
-###### Art. 23c[^76] Massnahmen des SECO bei UWG-Verletzung
+###### Art. 23c[^77] Massnahmen des SECO bei UWG-Verletzung
 
 <sup>1</sup>
 
-Hat das Staatssekretariat für Wirtschaft (SECO) den begründeten Verdacht, dass mit Hilfe einer Nummer aus einem Nummernblock wiederholt gegen Artikel 3 des Bundesgesetzes vom 19. Dezember 1986[^77] gegen den unlauteren Wettbewerb verstossen wurde, so kann es die Anbieterin, der das BAKOM den Nummernblock zugeteilt hat, oder die Anbieterin, zu der die Nummer portiert wurde, anweisen:
+Hat das Staatssekretariat für Wirtschaft (SECO) den begründeten Verdacht, dass mit Hilfe einer Nummer aus einem Nummernblock wiederholt gegen Artikel 3 des Bundesgesetzes vom 19. Dezember 1986[^78] gegen den unlauteren Wettbewerb verstossen wurde, so kann es die Anbieterin, der das BAKOM den Nummernblock zugeteilt hat, oder die Anbieterin, zu der die Nummer portiert wurde, anweisen:
 
 - a. eingehende Verbindungen auf die Nummer umgehend zu sperren;
 - b.
@@ -486,67 +486,67 @@ Hat das Staatssekretariat für Wirtschaft (SECO) den begründeten Verdacht, dass
 
 Das BAKOM kann die Zuteilung von Nummernblöcken widerrufen, wenn über einen Zeitraum von zwei aufeinander folgenden Kalenderjahren weniger als 5 Prozent der zugeteilten Nummern von der Kundschaft der Fernmeldedienstanbieterin verwendet worden sind.
 
-## 2a. Abschnitt: Verwendung von Nummern ohne formelle Zuteilung[^78]
+## 2a. Abschnitt: Verwendung von Nummern ohne formelle Zuteilung[^79]
 
-###### Art. 24a[^79] ...[^80]
+###### Art. 24a[^80] …[^81]
 
 <sup>1</sup> Das BAKOM bestimmt die Nummern, die ohne formelle Zuteilung genutzt werden können oder müssen, und erlässt dazu die technischen und administrativen Vorschriften.
 
-<sup>2</sup> ...[^81]
+<sup>2</sup> …[^82]
 
-## 2b. Abschnitt: Zuteilung von Einzelnummern[^82]
+## 2b. Abschnitt: Zuteilung von Einzelnummern[^83]
 
-###### Art. 24b[^83] Allgemeine Bestimmungen
+###### Art. 24b[^84] Allgemeine Bestimmungen
 
-<sup>1</sup> ...[^84]
+<sup>1</sup> …[^85]
 
 <sup>2</sup> Das BAKOM bestimmt die Nummernbereiche, aus denen Nummern einzeln zugeteilt werden, und legt die Nutzung fest.
 
-<sup>3</sup> Es führt eine Liste der einzeln zugeteilten Nummern. Im Weiteren müssen die Anbieterinnen von Fernmeldediensten über die Informationen verfügen, bei welcher Anbieterin eine zugeteilte Nummer in Betrieb steht und welche Modalitäten für die zugehörigen Verbindungen zu beachten sind.[^85]
+<sup>3</sup> Es führt eine Liste der einzeln zugeteilten Nummern. Im Weiteren müssen die Anbieterinnen von Fernmeldediensten über die Informationen verfügen, bei welcher Anbieterin eine zugeteilte Nummer in Betrieb steht und welche Modalitäten für die zugehörigen Verbindungen zu beachten sind.[^86]
 
-<sup>4</sup> Das BAKOM erlässt die notwendigen technischen und administrativen Vorschriften.[^86]
+<sup>4</sup> Das BAKOM erlässt die notwendigen technischen und administrativen Vorschriften.[^87]
 
-###### Art. 24c[^87] Zuteilung
+###### Art. 24c[^88] Zuteilung
 
 <sup>1</sup> Das BAKOM teilt juristischen und natürlichen Personen eine oder mehrere Nummern zu, wenn sie diese für den dafür festgelegten Dienst nutzen wollen. Die Zuteilungsgesuche werden in der Reihenfolge ihres Eingangs behandelt.
 
-<sup>2</sup> ...[^88]
+<sup>2</sup> …[^89]
 
-<sup>2bis</sup> Die Inhaberin oder der Inhaber einer zugeteilten Einzelnummer hat sicherzustellen, dass bei Betrieb, Nutzung oder Bekanntgabe der Nummer durch Dritte das anwendbare Recht, insbesondere die Bestimmungen dieser Verordnung, die Vorschriften des BAKOM und die Bestimmungen der Zuteilungsverfügung, eingehalten wird.[^89]
+<sup>2bis</sup> Die Inhaberin oder der Inhaber einer zugeteilten Einzelnummer hat sicherzustellen, dass bei Betrieb, Nutzung oder Bekanntgabe der Nummer durch Dritte das anwendbare Recht, insbesondere die Bestimmungen dieser Verordnung, die Vorschriften des BAKOM und die Bestimmungen der Zuteilungsverfügung, eingehalten wird.[^90]
 
-<sup>3</sup> Die Inhaberin oder der Inhaber einer zugeteilten Einzelnummer muss dem BAKOM auf Anfrage bekannt geben, welche Dienstleistungen zu einem gegebenen Zeitpunkt erbracht wurden.[^90]
+<sup>3</sup> Die Inhaberin oder der Inhaber einer zugeteilten Einzelnummer muss dem BAKOM auf Anfrage bekannt geben, welche Dienstleistungen zu einem gegebenen Zeitpunkt erbracht wurden.[^91]
 
-###### Art. 24d[^91] Alphanumerische Bezeichnung
+###### Art. 24d[^92] Alphanumerische Bezeichnung
 
-<sup>1</sup> Gesuchstellerinnen und Gesuchsteller können für die letzten sechs Ziffern einer beantragten Nummer eine alphanumerische Bezeichnung gemäss ITU-T Empfehlung E.161[^92] melden. Sie müssen selber sicherstellen, dass sie die alphanumerische Bezeichnung einer Nummer nutzen dürfen. Das BAKOM überprüft nicht, ob sie berechtigt sind, die alphanumerische Bezeichnung einer Nummer zu verwenden. Die Behandlung von Verletzungen privater Rechte Dritter an einer alphanumerischen Bezeichnung einer Nummer richtet sich nach den zivilrechtlichen Bestimmungen.
+<sup>1</sup> Gesuchstellerinnen und Gesuchsteller können für die letzten sechs Ziffern einer beantragten Nummer eine alphanumerische Bezeichnung gemäss ITU-T Empfehlung E.161[^93] melden. Sie müssen selber sicherstellen, dass sie die alphanumerische Bezeichnung einer Nummer nutzen dürfen. Das BAKOM überprüft nicht, ob sie berechtigt sind, die alphanumerische Bezeichnung einer Nummer zu verwenden. Die Behandlung von Verletzungen privater Rechte Dritter an einer alphanumerischen Bezeichnung einer Nummer richtet sich nach den zivilrechtlichen Bestimmungen.
 
 <sup>2</sup> Die Inhaberin oder der Inhaber der Nummer darf für die letzten sechs Ziffern nur die bei deren Zuteilung gemeldete alphanumerische Bezeichnung nutzen. Für die Bekanntgabe der Nummer kann sie oder er diese Bezeichnung am Ende mit weiteren alphanumerischen Zeichen ergänzen. Die Fernmeldedienstanbieterinnen sind verpflichtet, die ergänzten Zeichen beim Verbindungsaufbau zu ignorieren.
 
-###### Art. 24e[^93] Nutzungsbedingungen
+###### Art. 24e[^94] Nutzungsbedingungen
 
-<sup>1</sup> Mit Programmen des Typs Web-Dialer oder PC-Dialer oder mit ähnlichen Programmen dürfen keine Verbindungen zu 090x-Nummern hergestellt werden, um Waren und Dienstleistungen in Rechnung zu stellen.[^94]
+<sup>1</sup> Mit Programmen des Typs Web-Dialer oder PC-Dialer oder mit ähnlichen Programmen dürfen keine Verbindungen zu 090x-Nummern hergestellt werden, um Waren und Dienstleistungen in Rechnung zu stellen.[^95]
 
-<sup>2</sup> ...[^95]
+<sup>2</sup> …[^96]
 
-<sup>2bis</sup> ...[^96]
+<sup>2bis</sup> …[^97]
 
 <sup>3</sup> Das BAKOM legt die weiteren Bedingungen für die Nutzung der einzeln zugeteilten Nummern fest und erlässt gegebenenfalls die notwendigen technischen und administrativen Vorschriften.
 
-###### Art. 24f[^97] In- und Ausserbetriebnahme
+###### Art. 24f[^98] In- und Ausserbetriebnahme
 
 <sup>1</sup> Die Fernmeldedienstanbieterin, bei der eine einzeln zugeteilte Nummer in Betrieb genommen wird, muss dem BAKOM das Datum der Inbetriebnahme melden. Wird eine einzeln zugeteilte Nummer nicht spätestens 180 Tage nach der Zuteilung in Betrieb genommen, so gilt dies als Verzicht auf die Zuteilung und die Nummer kann vom BAKOM sofort neu zugeteilt werden. Auf begründetes Gesuch hin kann das BAKOM diese Frist verlängern.
 
 <sup>2</sup> Die Fernmeldedienstanbieterin, bei der eine einzeln zugeteilte Nummer ausser Betrieb genommen wird, muss dem BAKOM das Datum der Ausserbetriebnahme melden. Wird eine einzeln zugeteilte Nummer nicht innerhalb von 30 Tagen nach der Ausserbetriebnahme wieder in Betrieb genommen, so gilt dies als Verzicht auf die Zuteilung und die Nummer kann vom BAKOM neu zugeteilt werden. Diese Bestimmung ist nicht anwendbar auf Ausserbetriebnahmen nach Artikel 11 Absatz 2.
 
-###### Art. 24g[^98]
+###### Art. 24g[^99]
 
-###### Art. 24h[^99] Sperrung durch die Fernmeldedienstanbieterinnen
+###### Art. 24h[^100] Sperrung durch die Fernmeldedienstanbieterinnen
 
 <sup>1</sup> Fernmeldedienstanbieterinnen können den Zugang zu einzeln zugeteilten Nummern bei begründetem Verdacht, dass die Inhaberin oder der Inhaber diese in rechtswidriger Weise oder zu einem rechtswidrigen Zweck missbraucht, bei zeitlicher Dringlichkeit zur Abwehr eines drohenden, nicht leicht wiedergutzumachenden Nachteils bis zum Ablauf von vier Werktagen sperren. Sie informieren unverzüglich das BAKOM und begründen dabei die vorgenommene Sperrung. Das BAKOM erlässt die notwendigen technischen und administrativen Vorschriften.
 
 <sup>2</sup> Die Fernmeldedienstanbieterinnen können auch den Zugang zu internationalen Nummern, die automatisch mittels PC- oder Web-Dialer gewählt werden, sperren. Sie müssen mindestens alle 30 Tage überprüfen, ob die Sperrung noch gerechtfertigt ist.
 
-###### Art. 24i[^100] Neuzuteilung
+###### Art. 24i[^101] Neuzuteilung
 
 Einzeln zugeteilte Nummern können mit Zustimmung der gegenwärtigen Inhaberinnen und Inhaber sofort anderen Inhaberinnen und Inhabern neu zugeteilt werden.
 
@@ -554,25 +554,25 @@ Einzeln zugeteilte Nummern können mit Zustimmung der gegenwärtigen Inhaberinne
 
 ###### Art. 25 Zuteilungsbedingungen
 
-<sup>1</sup> Das BAKOM kann für einen der in den Artikeln 28–32 aufgeführten Dienste eine Kurznummer zuteilen, wenn der entsprechende Dienst jederzeit in der gesamten Schweiz und in den drei Amtssprachen zur Verfügung steht.[^101]
+<sup>1</sup> Das BAKOM kann für einen der in den Artikeln 28–32 aufgeführten Dienste eine Kurznummer zuteilen, wenn der entsprechende Dienst jederzeit in der gesamten Schweiz und in den drei Amtssprachen zur Verfügung steht.[^102]
 
 <sup>2</sup> Wollen mehrere Dienstanbieterinnen einen ähnlichen Dienst anbieten, müssen sie die gleiche Kurznummer gemeinsam nutzen.
 
 <sup>3</sup> Das BAKOM kann Ausnahmen gewähren, wenn die Bedingung der jederzeitigen, landesweiten Verfügbarkeit oder die Verwendung der gleichen Kurznummer eine unverhältnismässige Härte darstellen würde.
 
-<sup>4</sup> Es kann für die Inbetriebnahme der Kurznummer eine Frist vorsehen. Diese Frist wird in der Zuteilungsverfügung festgelegt.[^102]
+<sup>4</sup> Es kann für die Inbetriebnahme der Kurznummer eine Frist vorsehen. Diese Frist wird in der Zuteilungsverfügung festgelegt.[^103]
 
 ###### Art. 26 Format und technische Anforderungen
 
 Die Kurznummern bestehen grundsätzlich aus drei Ziffern, von denen die erste eine 1 ist (Format=1xx). Das BAKOM kann sie um eine oder zwei Zusatzziffern erweitern.
 
-###### Art. 27[^103] Kommunikationsfähigkeit und Bereitstellung für die Kundinnen und Kunden
+###### Art. 27[^104] Kommunikationsfähigkeit und Bereitstellung für die Kundinnen und Kunden
 
 <sup>1</sup> Die Fernmeldedienstanbieterin, mit deren Unterstützung die Inhaberin der Kurznummer ihren Dienst anbietet, muss den übrigen Fernmeldedienstanbieterinnen die Inbetriebnahme neuer Kurznummern mindestens 60 Tage im Voraus mitteilen.
 
 <sup>2</sup> Die übrigen Fernmeldedienstanbieterinnen müssen ihren Kundinnen und Kunden den Zugang zu den Kurznummern spätestens auf den mitgeteilten Zeitpunkt der Inbetriebnahme bereitstellen.
 
-###### Art. 28[^104] Notrufdienste
+###### Art. 28[^105] Notrufdienste
 
 <sup>1</sup>
 
@@ -588,37 +588,37 @@ Für die folgenden Notrufdienste stehen Kurznummern zur Verfügung:
 
 <sup>2</sup> Die Notrufdienste sind von Organisationen zu betreiben, die von den zuständigen Behörden anerkannt sind.
 
-###### Art. 29[^105] Luftrettungsdienste
+###### Art. 29[^106] Luftrettungsdienste
 
 Das BAKOM kann der Gesuchstellerin eine Kurznummer zuteilen, wenn diese Dienstleistungen von allgemeinem Nutzen im Bereich Luftrettungsdienste anbieten will, die das unverzügliche Eingreifen von Fachleuten vor Ort erfordern.
 
 ###### Art. 30 Sicherheits-Informationsdienste
 
-<sup>1</sup> Das BAKOM kann der Gesuchstellerin eine Kurznummer zuteilen, wenn diese Informationsdienste für die öffentliche Sicherheit anbieten will, die die Anrufenden bei konkreten Gefahrensituationen informieren oder beraten.[^106]
+<sup>1</sup> Das BAKOM kann der Gesuchstellerin eine Kurznummer zuteilen, wenn diese Informationsdienste für die öffentliche Sicherheit anbieten will, die die Anrufenden bei konkreten Gefahrensituationen informieren oder beraten.[^107]
 
 <sup>2</sup> Die Gesuchstellerin muss bei der Eingabe ihres Gesuchs glaubwürdig darlegen, dass ihr Dienst pro Jahr mindestens 1 Million Male angerufen wird.
 
-<sup>3</sup> Wird die erforderliche Anzahl Anrufe während zweier aufeinander folgender Kalenderjahre nicht erreicht, so kann die Kurznummer widerrufen werden.[^107]
+<sup>3</sup> Wird die erforderliche Anzahl Anrufe während zweier aufeinander folgender Kalenderjahre nicht erreicht, so kann die Kurznummer widerrufen werden.[^108]
 
-<sup>4</sup> ...[^108]
+<sup>4</sup> …[^109]
 
-###### Art. 31[^109]
+###### Art. 31[^110]
 
-###### Art. 31a [^110] Auskunftsdienste über die Verzeichnisse
+###### Art. 31a [^111] Auskunftsdienste über die Verzeichnisse
 
-<sup>1</sup> Das BAKOM kann der Gesuchstellerin eine Kurznummer zuteilen, wenn diese Auskunftsdienste über die schweizerischen Kundenverzeichnisse des öffentlichen Telefondienstes anbieten will.[^111]
+<sup>1</sup> Das BAKOM kann der Gesuchstellerin eine Kurznummer zuteilen, wenn diese Auskunftsdienste über die schweizerischen Kundenverzeichnisse des öffentlichen Telefondienstes anbieten will.[^112]
 
-<sup>1bis</sup> Die zugeteilte Nummer kann für die Bereitstellung von auf Auskunftsdiensten aufbauenden Mehrwertdiensten (verbundene Dienste) genutzt werden. Das BAKOM legt die genehmigten verbundenen Dienste fest.[^112]
+<sup>1bis</sup> Die zugeteilte Nummer kann für die Bereitstellung von auf Auskunftsdiensten aufbauenden Mehrwertdiensten (verbundene Dienste) genutzt werden. Das BAKOM legt die genehmigten verbundenen Dienste fest.[^113]
 
-<sup>2</sup> Die Gesuchstellerin muss bei der Eingabe ihres Gesuchs glaubwürdig darlegen, dass ihr Dienst pro Jahr eine Anzahl Anrufe verzeichnet, die mindestens 1 % der Gesamtzahl jährlicher Anrufe auf die zur Erbringung von Verzeichnisauskunftsdiensten zugeteilten Kurznummern entspricht.[^113]
+<sup>2</sup> Die Gesuchstellerin muss bei der Eingabe ihres Gesuchs glaubwürdig darlegen, dass ihr Dienst pro Jahr eine Anzahl Anrufe verzeichnet, die mindestens 1 % der Gesamtzahl jährlicher Anrufe auf die zur Erbringung von Verzeichnisauskunftsdiensten zugeteilten Kurznummern entspricht.[^114]
 
-<sup>3</sup> Wird die erforderliche Anzahl Anrufe während zweier aufeinander folgender Kalenderjahre nicht erreicht, so kann die Kurznummer widerrufen werden.[^114]
+<sup>3</sup> Wird die erforderliche Anzahl Anrufe während zweier aufeinander folgender Kalenderjahre nicht erreicht, so kann die Kurznummer widerrufen werden.[^115]
 
-<sup>3bis</sup> ...[^115]
+<sup>3bis</sup> …[^116]
 
 <sup>4</sup> Das BAKOM erlässt die notwendigen administrativen und technischen Vorschriften.
 
-###### Art. 31b [^116] Kurznummern für europäisch harmonisierte Dienste
+###### Art. 31b [^117] Kurznummern für europäisch harmonisierte Dienste
 
 <sup>1</sup> Das BAKOM kann auf Gesuch eine Kurznummer zuteilen, wenn die Gesuchstellerin einen Dienst mit einer von der CEPT anerkannten europäisch harmonisierten Kurznummer anbieten will.
 
@@ -626,29 +626,29 @@ Das BAKOM kann der Gesuchstellerin eine Kurznummer zuteilen, wenn diese Dienstle
 
 <sup>3</sup> Kurznummern für europäisch harmonisierte Dienste können in Bezug auf die Anzahl Ziffern vom Format nach Artikel 26 abweichen.
 
-<sup>3bis</sup> Verbindungen zu Kurznummern für europäisch harmonisierte Dienste von sozialem Wert müssen für die Anrufenden kostenlos sein.[^117]
+<sup>3bis</sup> Verbindungen zu Kurznummern für europäisch harmonisierte Dienste von sozialem Wert müssen für die Anrufenden kostenlos sein.[^118]
 
 <sup>4</sup> Das BAKOM kann für Kurznummern für europäisch harmonisierte Dienste Nutzungsbedingungen erlassen.
 
-###### Art. 32[^118] Verzeichnis und Vermittlungsdienst für Sehbehinderte <br>und Personen mit eingeschränkter Mobilität
+###### Art. 32[^119] Verzeichnis und Vermittlungsdienst für Sehbehinderte <br>und Personen mit eingeschränkter Mobilität
 
-Der Zugang zum Verzeichnis und zum Vermittlungsdienst für Sehbehinderte und Personen mit eingeschränkter Mobilität im Sinne von Artikel 15 Absatz 1 Buchstabe f der Verordnung vom 9. März 2007[^119] über Fernmeldedienste muss über Kurznummern sichergestellt sein.
+Der Zugang zum Verzeichnis und zum Vermittlungsdienst für Sehbehinderte und Personen mit eingeschränkter Mobilität im Sinne von Artikel 15 Absatz 1 Buchstabe f der Verordnung vom 9. März 2007[^120] über Fernmeldedienste muss über Kurznummern sichergestellt sein.
 
-###### Art. 33[^120] Freie Wahl der Anbieterin für nationale <br>und internationale Verbindungen
+###### Art. 33[^121] Freie Wahl der Anbieterin für nationale <br>und internationale Verbindungen
 
 Das BAKOM kann einer Anbieterin von Fernmeldediensten auf Gesuch Kurznummern für die freie Wahl der Anbieterin für nationale und internationale Verbindungen zuteilen.
 
 ###### Art. 34 Informationspflicht
 
-<sup>1</sup> Die Inhaberinnen von Kurznummern müssen dem BAKOM auf Ende jedes Kalenderjahrs die Anzahl Anrufe pro Jahr bekannt geben. Ausgenommen sind die Inhaberinnen von Kurznummern für die freie Wahl der Dienstanbieterin nach Artikel 33.[^121]
+<sup>1</sup> Die Inhaberinnen von Kurznummern müssen dem BAKOM auf Ende jedes Kalenderjahrs die Anzahl Anrufe pro Jahr bekannt geben. Ausgenommen sind die Inhaberinnen von Kurznummern für die freie Wahl der Dienstanbieterin nach Artikel 33.[^122]
 
 <sup>2</sup> Das BAKOM kann von der Anbieterin von Fernmeldediensten, mit deren Unterstützung die Inhaberin der Kurznummer ihren Dienst betreibt, verlangen, die Anzahl Anrufe pro Jahr zu bescheinigen.
 
-# 3. Kapitel: Adressierungselemente des Nummerierungsplans X.121[^122] (DNIC)
+# 3. Kapitel: Adressierungselemente des Nummerierungsplans X.121[^123] (DNIC)
 
 ###### Art. 35 Zuteilung
 
-<sup>1</sup> Auf Gesuch[^123] teilt das BAKOM der Gesuchstellerin einen Zehntel-DNIC zu, wenn diese einen nationalen oder regionalen paketvermittelten Datenübertragungsdienst anbietet und dieser Dienst nach der ITU-T-Empfehlung X.75<sup>3</sup> mit den entsprechenden internationalen Diensten verbunden ist.
+<sup>1</sup> Auf Gesuch[^124] teilt das BAKOM der Gesuchstellerin einen Zehntel-DNIC zu, wenn diese einen nationalen oder regionalen paketvermittelten Datenübertragungsdienst anbietet und dieser Dienst nach der ITU-T-Empfehlung X.75<sup>3</sup> mit den entsprechenden internationalen Diensten verbunden ist.
 
 <sup>2</sup>
 
@@ -663,13 +663,13 @@ Das Gesuch muss die folgenden Angaben enthalten:
 
 <sup>4</sup> Das BAKOM kann einen DNIC effektiv zwischen mehreren Inhaberinnen aufteilen, sobald 75 Prozent der für die Schweiz zugeteilten DNIC belegt sind.
 
-<sup>5</sup> Es bearbeitet die Gesuche für die Zuteilung eines Zehntel-DNIC in der Reihenfolge ihres Eingangs und solange für die Schweiz zugeteilte DNIC vorhanden sind.[^124]
+<sup>5</sup> Es bearbeitet die Gesuche für die Zuteilung eines Zehntel-DNIC in der Reihenfolge ihres Eingangs und solange für die Schweiz zugeteilte DNIC vorhanden sind.[^125]
 
 ###### Art. 36 Neuzuteilung
 
 Jeder zugeteilte DNIC oder zugeteilte Zehntel-DNIC kann durch das BAKOM unter Zustimmung der gegenwärtigen Inhaberin sofort einer andern Inhaberin zugeteilt werden.
 
-# 4. Kapitel: Weitere Adressierungselemente[^125]
+# 4. Kapitel: Weitere Adressierungselemente[^126]
 
 ###### Art. 37 Zuteilung eines ADMD-Namens
 
@@ -683,13 +683,13 @@ Jeder zugeteilte DNIC oder zugeteilte Zehntel-DNIC kann durch das BAKOM unter Zu
 
 ###### Art. 38 Zuteilung eines PRMD-Namens
 
-<sup>1</sup> Das BAKOM teilt der Gesuchstellerin den beantragten PRMD-Namen zu, sofern dieser Name in der Schweiz noch nicht zugeteilt wurde.[^126]
+<sup>1</sup> Das BAKOM teilt der Gesuchstellerin den beantragten PRMD-Namen zu, sofern dieser Name in der Schweiz noch nicht zugeteilt wurde.[^127]
 
 <sup>2</sup> Es überprüft nicht, ob die Gesuchstellerin berechtigt ist, den beantragten Namen zu verwenden.
 
 ###### Art. 39 Zuteilung eines RDN-Namens
 
-<sup>1</sup> Das BAKOM teilt der Gesuchstellerin den beantragten RDN-Namen zu, sofern dieser Name in der Schweiz noch nicht zugeteilt wurde.[^127]
+<sup>1</sup> Das BAKOM teilt der Gesuchstellerin den beantragten RDN-Namen zu, sofern dieser Name in der Schweiz noch nicht zugeteilt wurde.[^128]
 
 <sup>2</sup> Es überprüft nicht, ob die Gesuchstellerin berechtigt ist, den beantragten Namen zu verwenden.
 
@@ -700,15 +700,15 @@ Jeder zugeteilte DNIC oder zugeteilte Zehntel-DNIC kann durch das BAKOM unter Zu
 Wenn sie ein First level DSA betreiben möchte, ist sie verpflichtet:
 
 - a. die Verbindung zwischen dem First level-DSA in der Schweiz und jenen der andern Länder sicherzustellen;
-- b.[^128] die ihr zu diesem Zweck von den Betreiberinnen von First level DSA oder Second level DSA übergebenen Abfrage- und Antwortmeldungen unverändert zu übertragen;
+- b.[^129] die ihr zu diesem Zweck von den Betreiberinnen von First level DSA oder Second level DSA übergebenen Abfrage- und Antwortmeldungen unverändert zu übertragen;
 - c. ihr System 24 Stunden am Tag zu betreiben;
 - d. dies so zu tun, dass auf die zu den aktualisierten Adressen der Betreiberinnen von Second level DSA gehörenden Daten jederzeit im «Online»-Modus zugegriffen werden kann.
 
 ###### Art. 40 Zuteilung von NSAP-Adressen
 
-<sup>1</sup> Das BAKOM kann einer Gesuchstellerin eine NSAP-Adresse nach dem Format ISO-DCC oder ISO-ICD zuteilen, wie sie in der ITU-T-Empfehlung X.213[^129] ISO/IEC-Norm 8348[^130] definiert ist.
+<sup>1</sup> Das BAKOM kann einer Gesuchstellerin eine NSAP-Adresse nach dem Format ISO-DCC oder ISO-ICD zuteilen, wie sie in der ITU-T-Empfehlung X.213[^130] ISO/IEC-Norm 8348[^131] definiert ist.
 
-<sup>2</sup> Grundlage für die Zuteilung von ISO-DCC NSAP-Adressen bildet die Schweizer Norm SN 074 020[^131].
+<sup>2</sup> Grundlage für die Zuteilung von ISO-DCC NSAP-Adressen bildet die Schweizer Norm SN 074 020[^132].
 
 <sup>3</sup> Grundlagen für die Zuteilung von ISO-ICD NSAP-Adressen bilden die technischen und administrativen Vorschriften des BAKOM.
 
@@ -718,11 +718,11 @@ Wenn sie ein First level DSA betreiben möchte, ist sie verpflichtet:
 
 <sup>2</sup> Sie ist dafür verantwortlich, dass die in ihrem Adressbereich zugeteilten NSAP-Adressen eindeutig sind.
 
-<sup>3</sup> Sie kann nur mit Systemen kommunizieren, deren NSAP-Adressen vorschriftsmässig innerhalb der Hierarchie von NSAP-Adressen zugeteilt wurden, die in der ITU-T-Empfehlung X.213[^132] ISO/IEC-Norm 8348[^133], Anhang A, erwähnt ist.[^134]
+<sup>3</sup> Sie kann nur mit Systemen kommunizieren, deren NSAP-Adressen vorschriftsmässig innerhalb der Hierarchie von NSAP-Adressen zugeteilt wurden, die in der ITU-T-Empfehlung X.213[^133] ISO/IEC-Norm 8348[^134], Anhang A, erwähnt ist.[^135]
 
 ###### Art. 42 Zuteilung eines ICD
 
-<sup>1</sup> Wer einen ICD-Code nach der ISO/IEC-Norm 6523[^135] benutzen will, muss diesen beim BAKOM beantragen.[^136]
+<sup>1</sup> Wer einen ICD-Code nach der ISO/IEC-Norm 6523[^136] benutzen will, muss diesen beim BAKOM beantragen.[^137]
 
 <sup>2</sup> Erfüllt das Gesuch die erforderlichen Bedingungen, leitet es das BAKOM an die für die Zuteilung zuständige internationale Stelle weiter.
 
@@ -733,74 +733,74 @@ Wenn sie ein First level DSA betreiben möchte, ist sie verpflichtet:
 Das BAKOM teilt der Gesuchstellerin einen Objektbezeichner zu, der von den der Schweiz zugeteilten Knoten abhängt, wenn:
 
 - a. dieser nach den internationalen Normen benutzt wird;
-- b. der Gesuchstellerin nicht bereits ein anderer Schweizer Objektbezeichner des gleichen Typs zugeteilt worden ist.[^137]
+- b. der Gesuchstellerin nicht bereits ein anderer Schweizer Objektbezeichner des gleichen Typs zugeteilt worden ist.[^138]
 
-<sup>2</sup> Es definiert die Struktur der Objektbezeichner, die von den der Schweiz zugeteilten Knoten abhängen.[^138]
+<sup>2</sup> Es definiert die Struktur der Objektbezeichner, die von den der Schweiz zugeteilten Knoten abhängen.[^139]
 
-<sup>3</sup> Die Grundlagen betreffend die Zuteilung von Objektbezeichnern bilden die ITU-T-Empfehlung X.680[^139] ISO/IEC-Norm 8824[^140] und die Vorschriften des BAKOM.[^141]
+<sup>3</sup> Die Grundlagen betreffend die Zuteilung von Objektbezeichnern bilden die ITU-T-Empfehlung X.680[^140] ISO/IEC-Norm 8824[^141] und die Vorschriften des BAKOM.[^142]
 
 ###### Art. 44 Zuteilung einer IIN
 
-<sup>1</sup> Wer einen IIN-Code nach der ITU-T-Empfehlung E.118[^142] benutzen will, muss diesen beim BAKOM beantragen.[^143]
+<sup>1</sup> Wer einen IIN-Code nach der ITU-T-Empfehlung E.118[^143] benutzen will, muss diesen beim BAKOM beantragen.[^144]
 
 <sup>2</sup> Erfüllt das Gesuch die erforderlichen Bedingungen, so leitet es das BAKOM an die für die Zuteilung zuständige internationale Stelle weiter.
 
-###### Art. 45[^144] Zuteilung eines ISPC
+###### Art. 45[^145] Zuteilung eines ISPC
 
 <sup>1</sup> Auf Gesuch teilt das BAKOM einer Anbieterin eines internationalen öffentlichen Fernmeldedienstes, der seinerseits mit andern gleichwertigen internationalen Diensten verbunden ist, einen ISPC zu.
 
-<sup>1bis</sup> Es kann der Betreiberin eines privaten GSM-R-Funknetzes einen ISPC zuteilen, wenn diese keinen internationalen öffentlichen Fernmeldedienst anbietet.[^145]
+<sup>1bis</sup> Es kann der Betreiberin eines privaten GSM-R-Funknetzes einen ISPC zuteilen, wenn diese keinen internationalen öffentlichen Fernmeldedienst anbietet.[^146]
 
 <sup>2</sup> Es bearbeitet die Gesuche für die Zuteilung eines ISPC in der Reihenfolge ihres Eingangs und solange für die Schweiz zugeteilte ISPC vorhanden sind.
 
-<sup>3</sup> Die Zuteilung erfolgt nach der ITU-T-Empfehlung Q.708[^146].
+<sup>3</sup> Die Zuteilung erfolgt nach der ITU-T-Empfehlung Q.708[^147].
 
 ###### Art. 46 Zuteilung eines NSPC
 
 <sup>1</sup> Das BAKOM verwaltet und teilt die nationalen Signalisierungspunkt-Codes des Zwischennetzes (NI=11) zu.
 
-<sup>2</sup> Die Betreiberin einer Fernmeldeanlage verwaltet die Signalisierungspunkt-Codes ihres eigenen Netzes (NI=10) nach der ITU-T-Empfehlung Q.705[^147].
+<sup>2</sup> Die Betreiberin einer Fernmeldeanlage verwaltet die Signalisierungspunkt-Codes ihres eigenen Netzes (NI=10) nach der ITU-T-Empfehlung Q.705[^148].
 
-###### Art. 47[^148] Zuteilung eines MNC
+###### Art. 47[^149] Zuteilung eines MNC
 
 <sup>1</sup>
 
-Auf Gesuch teilt das BAKOM einer Anbieterin von Fernmeldediensten einen Mobile Network Code (MNC) nach der ITU-T-Empfehlung E.212[^149] zu, sofern die Anbieterin:
+Auf Gesuch teilt das BAKOM einer Anbieterin von Fernmeldediensten einen Mobile Network Code (MNC) nach der ITU-T-Empfehlung E.212[^150] zu, sofern die Anbieterin:
 
 - a. über eine Funkkonzession für GSM, UMTS, LTE oder eine vergleichbare Mobilfunktechnik verfügt; oder
-- b. mit einer Inhaberin einer Funkkonzession nach Buchstabe a eine Vereinbarung über die Nutzung von deren schweizerischem Mobilfunknetz (nationales Roaming) abgeschlossen hat.[^150]
+- b. mit einer Inhaberin einer Funkkonzession nach Buchstabe a eine Vereinbarung über die Nutzung von deren schweizerischem Mobilfunknetz (nationales Roaming) abgeschlossen hat.[^151]
 
-<sup>1bis</sup> Das BAKOM kann der Betreiberin eines Fernmeldenetzes einen MNC zuteilen, wenn dies bei der Zusammenschaltung mit in- oder ausländischen Anbieterinnen für die Identifikation des Netzes nötig ist.[^151]
+<sup>1bis</sup> Das BAKOM kann der Betreiberin eines Fernmeldenetzes einen MNC zuteilen, wenn dies bei der Zusammenschaltung mit in- oder ausländischen Anbieterinnen für die Identifikation des Netzes nötig ist.[^152]
 
-<sup>2</sup> Es kann einer Betreiberin eines privaten Funknetzes GSM-R einen MNC zuteilen, wenn diese keine Fernmeldedienste anbietet.[^152]
+<sup>2</sup> Es kann einer Betreiberin eines privaten Funknetzes GSM-R einen MNC zuteilen, wenn diese keine Fernmeldedienste anbietet.[^153]
 
-<sup>2bis</sup> Es kann einem Organ nach Artikel 47 Absatz 1 FMG zur Erfüllung seiner Aufgaben im Rahmen der Sicherheitskommunikation einen MNC zuteilen; werden für diese Aufgaben mehrere Teilnetze aufgebaut, so ist der MNC für diese gemeinsam zu nutzen.[^153]
+<sup>2bis</sup> Es kann einem Organ nach Artikel 47 Absatz 1 FMG zur Erfüllung seiner Aufgaben im Rahmen der Sicherheitskommunikation einen MNC zuteilen; werden für diese Aufgaben mehrere Teilnetze aufgebaut, so ist der MNC für diese gemeinsam zu nutzen.[^154]
 
-<sup>3</sup> Es bearbeitet die Gesuche um Zuteilung eines MNC in der Reihenfolge ihres Eingangs und solange für die Schweiz zugeteilte MNC vorhanden sind.[^154]
+<sup>3</sup> Es bearbeitet die Gesuche um Zuteilung eines MNC in der Reihenfolge ihres Eingangs und solange für die Schweiz zugeteilte MNC vorhanden sind.[^155]
 
-###### Art. 47a[^155]
+###### Art. 47a[^156]
 
-###### Art. 47b[^156] Zuteilung eines T-MNC für die PMR/PAMR-Funknetze
+###### Art. 47b[^157] Zuteilung eines T-MNC für die PMR/PAMR-Funknetze
 
-<sup>1</sup> Auf Gesuch teilt das BAKOM einer Anbieterin von Fernmeldediensten einen Tetra Mobile Network Code nach der ETS-Norm 300 392-1 des ETSI[^157] zu.
+<sup>1</sup> Auf Gesuch teilt das BAKOM einer Anbieterin von Fernmeldediensten einen Tetra Mobile Network Code nach der ETS-Norm 300 392-1 des ETSI[^158] zu.
 
 <sup>2</sup> Es bearbeitet die Gesuche für die Zuteilung eines T-MNC in der Reihenfolge ihres Eingangs und solange für die Schweiz zugeteilte T-MNC vorhanden sind.
 
-###### Art. 47c[^158] Zuteilung von Rufzeichen für die Übertragung von Daten auf den Frequenzen des Jedermannsfunks
+###### Art. 47c[^159] Zuteilung von Rufzeichen für die Übertragung von Daten auf den Frequenzen des Jedermannsfunks
 
-Auf Gesuch teilt das BAKOM ein Rufzeichen nach Anhang 42 des Radioreglements vom 17. November 1995[^159] für die Übertragung von Daten auf den Frequenzen des Jedermannsfunks zu, wie es das Datenfunk-Protokoll (*Packet Radio*) verlangt.
+Auf Gesuch teilt das BAKOM ein Rufzeichen nach Anhang 42 des Radioreglements vom 17. November 1995[^160] für die Übertragung von Daten auf den Frequenzen des Jedermannsfunks zu, wie es das Datenfunk-Protokoll (*Packet Radio*) verlangt.
 
-###### Art. 47d[^160] Zuteilung von Rufzeichen und Kennungen für den Hochsee- und Rheinfunk
+###### Art. 47d[^161] Zuteilung von Rufzeichen und Kennungen für den Hochsee- und Rheinfunk
 
-Auf Gesuch teilt das BAKOM ein Rufzeichen und Kennungen für die Benutzung von Funkanlagen nach Artikel 36 Absätze 1 und 2 der Verordnung vom 18. November 2020[^161] über die Nutzung des Funkfrequenzspektrums (VNF) auf Hochsee- und Rheinschiffen zu.
+Auf Gesuch teilt das BAKOM ein Rufzeichen und Kennungen für die Benutzung von Funkanlagen nach Artikel 36 Absätze 1 und 2 der Verordnung vom 18. November 2020[^162] über die Nutzung des Funkfrequenzspektrums (VNF) auf Hochsee- und Rheinschiffen zu.
 
-###### Art. 47e[^162] Zuteilung von Rufzeichen für den Flugfunk
+###### Art. 47e[^163] Zuteilung von Rufzeichen für den Flugfunk
 
-Auf Gesuch teilt das BAKOM ein Rufzeichen für die Benutzung von Funkanlagen nach Artikel 36 Absatz 3 VNF[^163] zur Teilnahme am Flugfunk zu.
+Auf Gesuch teilt das BAKOM ein Rufzeichen für die Benutzung von Funkanlagen nach Artikel 36 Absatz 3 VNF[^164] zur Teilnahme am Flugfunk zu.
 
-###### Art. 47f[^164] Zuteilung von Rufzeichen für den Amateurfunk
+###### Art. 47f[^165] Zuteilung von Rufzeichen für den Amateurfunk
 
-<sup>1</sup> Auf Gesuch teilt das BAKOM natürlichen Personen und Amateurfunkvereinen ein Rufzeichen nach Artikel 19 und Anhang 42 des Radioreglements vom 17. November 1995[^165] und Artikel 44 VNF[^166] zur Teilnahme am Amateurfunkdienst zu.
+<sup>1</sup> Auf Gesuch teilt das BAKOM natürlichen Personen und Amateurfunkvereinen ein Rufzeichen nach Artikel 19 und Anhang 42 des Radioreglements vom 17. November 1995[^166] und Artikel 44 VNF[^167] zur Teilnahme am Amateurfunkdienst zu.
 
 <sup>2</sup>
 
@@ -815,11 +815,11 @@ Natürliche Personen, die beim BAKOM ein Amateurfunkrufzeichen beantragen, müss
 
 ###### Art. 48 Zuteilung eines Hersteller-Codes
 
-Auf Gesuch teilt das BAKOM einen Hersteller-Code nach der ITU-T-Empfehlung T.35[^167] zu.
+Auf Gesuch teilt das BAKOM einen Hersteller-Code nach der ITU-T-Empfehlung T.35[^168] zu.
 
-###### Art. 49[^168] Zuteilung eines Unternehmer-Codes
+###### Art. 49[^169] Zuteilung eines Unternehmer-Codes
 
-<sup>1</sup> Wer einen Unternehmer-Code nach der ITU-T Empfehlung M.1400[^169] benutzen will, muss diesen beim BAKOM beantragen.
+<sup>1</sup> Wer einen Unternehmer-Code nach der ITU-T Empfehlung M.1400[^170] benutzen will, muss diesen beim BAKOM beantragen.
 
 <sup>2</sup> Erfüllt das Gesuch die erforderlichen Bedingungen, leitet es das BAKOM an die für die Zuteilung zuständige internationale Stelle weiter.
 
@@ -843,25 +843,25 @@ Jedes zugeteilte Adressierungselement kann vom BAKOM unter Zustimmung der bisher
 
 <sup>2</sup> Es kann internationale Vereinbarungen technischen und administrativen Inhalts, die in den Anwendungsbereich dieser Verordnung fallen, abschliessen.
 
-<sup>3</sup> ...[^170]
+<sup>3</sup> …[^171]
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
-###### Art. 53[^171]
+###### Art. 53[^172]
 
-###### Art. 54[^172] Kurznummern
+###### Art. 54[^173] Kurznummern
 
 <sup>1</sup> Die Nummern 1600, 161, 162 und 164 können so lange in Betrieb bleiben, bis die Inhaberinnen auf den Betrieb verzichten, längstens jedoch bis zum 31. Dezember 2022. Sie dürfen nur entsprechend der Zuteilungsverfügung verwendet werden. Wird innerhalb eines Kalenderjahres die Zahl von 500 000 Anrufen nicht erreicht, so kann die betreffende Nummer widerrufen werden. Die Nummern dürfen weder übernommen noch auf andere Inhaberinnen übertragen werden.
 
-<sup>2</sup> Pannendienste, die Inhaberinnen der Nummer 140 sind, müssen den Betrieb dieser Nummer bis zum 31. Dezember 2025 einstellen. Sie informieren die Anrufenden über die beabsichtigte Ausserbetriebnahme, dürfen ihnen aber keine Ersatznummer bekanntgeben.[^173]
+<sup>2</sup> Pannendienste, die Inhaberinnen der Nummer 140 sind, müssen den Betrieb dieser Nummer bis zum 31. Dezember 2025 einstellen. Sie informieren die Anrufenden über die beabsichtigte Ausserbetriebnahme, dürfen ihnen aber keine Ersatznummer bekanntgeben.[^174]
 
-###### Art. 54a[^174]
+###### Art. 54a[^175]
 
-###### Art. 55 und 56 [^175]
+###### Art. 55 und 56[^176]
 
-###### Art. 56a [^176]
+###### Art. 56a [^177]
 
-###### Art. 56b und 56c [^177]
+###### Art. 56b und 56c [^178]
 
 ## 3. Abschnitt: Inkrafttreten
 
@@ -892,11 +892,11 @@ DSA (Directory System Agent)
 - – First level DSA: Verzeichnis-System, das den Eintritt in das globale Verzeichnis nach ITU-T-Empfehlung X.500<sup>a</sup> und ISO/IEC-Norm 9594<sup>b</sup> ermöglicht.
 - – Second level DSA:Verzeichnis-Systeme, die dem First level DSA hierarchisch untergeordnet sind.
 
-ETSI (European Telecommunications Standard Institute): Europäisches Institut für Telekommunikationsnormen.
+ETSI (European Telecommunications Standards Institute): Europäisches Institut für Telekommunikationsnormen.
 
 GSM-R (Global System for Mobile Communication Railway): Auf der GSM-Norm basierendes privates Mobilfunksystem für Eisenbahnunternehmen.
 
-Herstellercode (code de prestataire, ...): Code, der von den Kontrollverfahren der Telefax-Geräte der Gruppe 3 (keine normalisierten Mittel) verwendet wird und dessen Struktur in der ITU-T-Empfehlung T.35<sup>a</sup>spezifiziert ist.
+Herstellercode (code de prestataire, …): Code, der von den Kontrollverfahren der Telefax-Geräte der Gruppe 3 (keine normalisierten Mittel) verwendet wird und dessen Struktur in der ITU-T-Empfehlung T.35<sup>a</sup>spezifiziert ist.
 
 ICD (International Code Designator): Bezeichnung des Formats einer NSAP-Adresse für multinationale OSI-Netzwerke.
 
@@ -922,7 +922,7 @@ NSAP (Network Service Access Point). NSAP-Adresse: Information, die der Identifi
 
 NSPC (National Signalling Point Code): Code für den nationalen Signalisierungspunkt.
 
-Objektbezeichner (identificateur d’objet, ...): Numerischer Wert, der die genaue Identifikation eines Informationselements im Rahmen eines Kommunikationsprozesses erlaubt.
+Objektbezeichner (identificateur d’objet, …): Numerischer Wert, der die genaue Identifikation eines Informationselements im Rahmen eines Kommunikationsprozesses erlaubt.
 
 OSI (Open Systems Interconnection): Gesamtheit von Normen und Modell für die Interkonnektion von offenen Systemen.
 
@@ -938,7 +938,7 @@ SMS (Short Message Service): Dienst, der den Nutzerinnen und Nutzern erlaubt, im
 
 T-MNC (Tetra Mobile Network Code): Identifikationscode für ein PMR/PAMR-Funknetz nach der ETS-Norm 300 392-1 des ETSI.
 
-Zwischennetz (réseau intermédiaire, ...): Netz für die Entkopplung von Signalisierungsnetzen SS7 (Signalling System Number 7) nach den ITU-T-Empfehlungen der Reihe Q.700<sup>a</sup>.
+Zwischennetz (réseau intermédiaire, …): Netz für die Entkopplung von Signalisierungsnetzen SS7 (Signalling System Number 7) nach den ITU-T-Empfehlungen der Reihe Q.700<sup>a</sup>.
 
 - <sup>a</sup> Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden.
 - <sup>b</sup> Diese Norm kann beim Zentralsekretariat der internationalen Normierungsorganisation, 1, rue Varembé, 1211 Genève bezogen werden
@@ -985,138 +985,139 @@ Zwischennetz (réseau intermédiaire, ...): Netz für die Entkopplung von Signal
 [^40]: Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
 [^41]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
 [^42]: SR 235.1
-[^43]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
-[^44]: Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
-[^45]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009 (AS 2009 5845). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
-[^46]: Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
-[^47]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
-[^48]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009 (AS 2009 5845). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
-[^49]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
-[^50]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
-[^51]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
-[^52]: In Kraft seit 1. Okt. 2005.
-[^53]: Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
-[^54]: Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
-[^55]: In Kraft seit 1. Okt. 2005.
+[^43]: Fassung gemäss Anhang 2 Ziff. II 88 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^44]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
+[^45]: Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
+[^46]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009 (AS 2009 5845). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
+[^47]: Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
+[^48]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
+[^49]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009 (AS 2009 5845). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
+[^50]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
+[^51]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
+[^52]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
+[^53]: In Kraft seit 1. Okt. 2005.
+[^54]: Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
+[^55]: Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
 [^56]: In Kraft seit 1. Okt. 2005.
-[^57]: Empfehlung der ITU-T. Sie kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
-[^58]: Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
-[^59]: Eingefügt durch Ziff. I der V vom 5. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1093).
-[^60]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^61]: Fassung gemäss Ziff. I der V vom 31. Okt. 2001, in Kraft seit 15. Nov. 2001 (AS 2001 2726).
-[^62]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
-[^63]: Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
-[^64]: Ausdruck gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243). Die Änd. wurde im ganzen Text vorgenommen.
-[^65]: Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
-[^66]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^67]: Aufgehoben durch Ziff. I der V vom 22. Juni 2005, mit Wirkung seit 1. Aug. 2005 (AS 2005 3385).
-[^68]: Ausdruck gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243). Die Änd. wurde im ganzen Text vorgenommen.
-[^69]: Eingefügt durch Ziff. I der V vom 5. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1093).
-[^70]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^57]: In Kraft seit 1. Okt. 2005.
+[^58]: Empfehlung der ITU-T. Sie kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
+[^59]: Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
+[^60]: Eingefügt durch Ziff. I der V vom 5. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1093).
+[^61]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^62]: Fassung gemäss Ziff. I der V vom 31. Okt. 2001, in Kraft seit 15. Nov. 2001 (AS 2001 2726).
+[^63]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
+[^64]: Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
+[^65]: Ausdruck gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243). Die Änd. wurde im ganzen Text vorgenommen.
+[^66]: Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
+[^67]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^68]: Aufgehoben durch Ziff. I der V vom 22. Juni 2005, mit Wirkung seit 1. Aug. 2005 (AS 2005 3385).
+[^69]: Ausdruck gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243). Die Änd. wurde im ganzen Text vorgenommen.
+[^70]: Eingefügt durch Ziff. I der V vom 5. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1093).
 [^71]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^72]: Eingefügt durch Ziff. I der V vom 19. Febr. 2003 (AS 2003 397). Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
-[^73]: Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4173).
-[^74]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
-[^75]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^72]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^73]: Eingefügt durch Ziff. I der V vom 19. Febr. 2003 (AS 2003 397). Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
+[^74]: Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4173).
+[^75]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
 [^76]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^77]: SR 241
-[^78]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
-[^79]: Eingefügt durch Ziff. I der V vom 5. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1093).
-[^80]: Aufgehoben durch Ziff. I der V vom 19. Jan. 2005, mit Wirkung seit 1. Febr. 2005 (AS 2005 691).
-[^81]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
-[^82]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
-[^83]: Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1093). Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
-[^84]: Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
-[^85]: Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
-[^86]: Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
-[^87]: Eingefügt durch Ziff. I der V vom 31. Okt. 2001 (AS 2001 2726). Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
-[^88]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
-[^89]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
-[^90]: Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
-[^91]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
-[^92]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève, bezogen werden; siehe auch: siehe auch: www.itu.int/rec/T-REC-E/en
-[^93]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
-[^94]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3385).
-[^95]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
-[^96]: Eingefügt durch Ziff. I der V vom 5. Nov. 2014 (AS 2014 4173). Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
-[^97]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691). Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^98]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
-[^99]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
+[^77]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^78]: SR 241
+[^79]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
+[^80]: Eingefügt durch Ziff. I der V vom 5. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1093).
+[^81]: Aufgehoben durch Ziff. I der V vom 19. Jan. 2005, mit Wirkung seit 1. Febr. 2005 (AS 2005 691).
+[^82]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
+[^83]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
+[^84]: Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1093). Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
+[^85]: Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
+[^86]: Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
+[^87]: Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
+[^88]: Eingefügt durch Ziff. I der V vom 31. Okt. 2001 (AS 2001 2726). Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
+[^89]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
+[^90]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
+[^91]: Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
+[^92]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
+[^93]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève, bezogen werden; siehe auch: siehe auch: www.itu.int/rec/T-REC-E/en
+[^94]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
+[^95]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3385).
+[^96]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
+[^97]: Eingefügt durch Ziff. I der V vom 5. Nov. 2014 (AS 2014 4173). Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
+[^98]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691). Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^99]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
 [^100]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
-[^101]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
-[^102]: Eingefügt durch Ziff. I der V vom 19. Febr. 2003, in Kraft seit 1. Febr. 2003 (AS 2003 397).
-[^103]: Fassung gemäss Ziff. I der V vom 19. Febr. 2003, in Kraft seit 1. März 2003 (AS 2003 397).
-[^104]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^101]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
+[^102]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
+[^103]: Eingefügt durch Ziff. I der V vom 19. Febr. 2003, in Kraft seit 1. Febr. 2003 (AS 2003 397).
+[^104]: Fassung gemäss Ziff. I der V vom 19. Febr. 2003, in Kraft seit 1. März 2003 (AS 2003 397).
 [^105]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^106]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
-[^107]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4173).
-[^108]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
-[^109]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4775).
-[^110]: Eingefügt durch Ziff. I der V vom 31. Okt. 2001, in Kraft seit 15. Nov. 2001 (AS 2001 2726).
-[^111]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^112]: Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
-[^113]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
-[^114]: Fassung gemäss Ziff. I der V vom 19. Febr. 2003, in Kraft seit 1. März 2003 (AS 2003 397).
-[^115]: Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
-[^116]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
-[^117]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
-[^118]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^119]: SR 784.101.1
-[^120]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^106]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^107]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
+[^108]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4173).
+[^109]: Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
+[^110]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4775).
+[^111]: Eingefügt durch Ziff. I der V vom 31. Okt. 2001, in Kraft seit 15. Nov. 2001 (AS 2001 2726).
+[^112]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^113]: Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 1039).
+[^114]: Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
+[^115]: Fassung gemäss Ziff. I der V vom 19. Febr. 2003, in Kraft seit 1. März 2003 (AS 2003 397).
+[^116]: Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039). Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
+[^117]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
+[^118]: Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
+[^119]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^120]: SR 784.101.1
 [^121]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^122]: Empfehlung der ITU-T. Sie kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
-[^123]: Ausdruck gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243). Die Änd. wurde im ganzen Text vorgenommen.
-[^124]: Fassung gemäss Ziff. I der V vom 5. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1093).
-[^125]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^122]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^123]: Empfehlung der ITU-T. Sie kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
+[^124]: Ausdruck gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243). Die Änd. wurde im ganzen Text vorgenommen.
+[^125]: Fassung gemäss Ziff. I der V vom 5. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1093).
 [^126]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
 [^127]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
 [^128]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^129]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
-[^130]: Diese Norm kann beim Zentralsekretariat der internationalen Normierungsorganisation, 1, rue de Varembé, 1211 Genève 20, bezogen werden.
-[^131]: Der Text dieser Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^132]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden.
-[^133]: Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation, 1, rue de Varembé, 1211 Genève 20, bezogen werden.
-[^134]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 378).
-[^135]: Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation, 1, rue de Varembé, 1211 Genève 20, bezogen werden.
-[^136]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 378).
-[^137]: Fassung gemäss Ziff. I der V vom 31. Okt. 2001, in Kraft seit 15. Nov. 2001 (AS 2001 2726).
+[^129]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^130]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
+[^131]: Diese Norm kann beim Zentralsekretariat der internationalen Normierungsorganisation, 1, rue de Varembé, 1211 Genève 20, bezogen werden.
+[^132]: Der Text dieser Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^133]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden.
+[^134]: Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation, 1, rue de Varembé, 1211 Genève 20, bezogen werden.
+[^135]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 378).
+[^136]: Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation, 1, rue de Varembé, 1211 Genève 20, bezogen werden.
+[^137]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 378).
 [^138]: Fassung gemäss Ziff. I der V vom 31. Okt. 2001, in Kraft seit 15. Nov. 2001 (AS 2001 2726).
-[^139]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
-[^140]: Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation, 1, rue de Varembé, 1211 Genève 20, bezogen werden.
-[^141]: Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
-[^142]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
-[^143]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 378).
+[^139]: Fassung gemäss Ziff. I der V vom 31. Okt. 2001, in Kraft seit 15. Nov. 2001 (AS 2001 2726).
+[^140]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
+[^141]: Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation, 1, rue de Varembé, 1211 Genève 20, bezogen werden.
+[^142]: Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
+[^143]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
 [^144]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 378).
-[^145]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
-[^146]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
+[^145]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 378).
+[^146]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005 (AS 2005 691).
 [^147]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
-[^148]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 378).
-[^149]: Diese Empfehlung kann im Internet bei der Internationalen Fernmeldeunion gratis abgerufen werden unter www.itu.int oder bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20 gratis bezogen werden.
-[^150]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4173).
-[^151]: Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4173).
-[^152]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4775).
-[^153]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^154]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4775).
-[^155]: Eingefügt durch Ziff. I der V vom 14. Dez. 1998 (AS 1999 378). Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
-[^156]: Eingefügt durch Ziff. I der V vom 31. Okt. 2001, in Kraft seit 15. Nov. 2001 (AS 2001 2726).
-[^157]: Diese Norm kann beim Europäischen Institut für Telekommunikationsnormen, 650, route des Lucioles, 06921 Sophia Antipolis, Frankreich, bezogen werden.
-[^158]: Eingefügt durch Ziff. 1 der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6581).
-[^159]: SR 0.784.403.1
-[^160]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^161]: SR 784.102.1
-[^162]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^163]: SR 784.102.1
-[^164]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^165]: SR 0.784.403.1
-[^166]: SR 784.102.1
-[^167]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
-[^168]: Fassung gemäss Ziff. I der V vom 5. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1093).
-[^169]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
-[^170]: Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
-[^171]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
-[^172]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4051).
-[^173]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
-[^174]: Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1093). Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
-[^175]: Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
-[^176]: Eingefügt durch Ziff. I der V vom 19. Dez. 2001 (AS 2002 273). Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
-[^177]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691). Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
+[^148]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
+[^149]: Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 378).
+[^150]: Diese Empfehlung kann im Internet bei der Internationalen Fernmeldeunion gratis abgerufen werden unter www.itu.int oder bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20 gratis bezogen werden.
+[^151]: Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4173).
+[^152]: Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4173).
+[^153]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4775).
+[^154]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^155]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4775).
+[^156]: Eingefügt durch Ziff. I der V vom 14. Dez. 1998 (AS 1999 378). Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
+[^157]: Eingefügt durch Ziff. I der V vom 31. Okt. 2001, in Kraft seit 15. Nov. 2001 (AS 2001 2726).
+[^158]: Diese Norm kann beim Europäischen Institut für Telekommunikationsnormen, 650, route des Lucioles, 06921 Sophia Antipolis, Frankreich, bezogen werden.
+[^159]: Eingefügt durch Ziff. 1 der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6581).
+[^160]: SR 0.784.403.1
+[^161]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^162]: SR 784.102.1
+[^163]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^164]: SR 784.102.1
+[^165]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^166]: SR 0.784.403.1
+[^167]: SR 784.102.1
+[^168]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
+[^169]: Fassung gemäss Ziff. I der V vom 5. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1093).
+[^170]: Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations, 1211 Genève, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
+[^171]: Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
+[^172]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6243).
+[^173]: Fassung gemäss Ziff. I der V vom 7. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4051).
+[^174]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6243).
+[^175]: Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1093). Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
+[^176]: Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
+[^177]: Eingefügt durch Ziff. I der V vom 19. Dez. 2001 (AS 2002 273). Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
+[^178]: Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691). Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
