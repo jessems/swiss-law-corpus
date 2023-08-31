@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/347"
 title: "Loi fédérale du 12 juin 2009 sur la sécurité des produits (LSPro)"
 short: "LSPro"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/347/20100701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-347-20100701-fr-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/347/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2010-347-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
 930.11
 
-Loi fédérale*<br>*sur la sécurité des produits<sup>[^1]∗</sup>
+Loi fédérale*<br>*sur la sécurité des produits[^1]*
 
 (LSPro)
 
-du 12 juin 2009 (État le 1<sup>er</sup> juillet 2010)
+du 12 juin 2009 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -106,7 +106,7 @@ Les obligations prévues dans la présente section incombent:
 
 <sup>2</sup> Il tient compte à cet effet du droit international pertinent.
 
-###### Art. 5 Conformité aux exigences essentielles en matière de santé et de sécurité
+###### Art. 5 Conformité aux exigences essentielles en matière de santé <br>et de sécurité
 
 <sup>1</sup> Quiconque met un produit sur le marché doit être en mesure d’apporter la preuve qu’il est conforme aux exigences essentielles en matière de santé et de sécurité. La preuve de la conformité est régie par les art. 17 et 18 de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^4].
 
@@ -201,7 +201,7 @@ Les organes d’exécution sont tenus au secret dans la mesure où les informati
 
 ###### Art. 13 Protection des données et assistance administrative
 
-<sup>1</sup> Les organes d’exécution sont habilités à traiter des données personnelles, y compris les informations concernant les poursuites et les sanctions administratives et pénales. Ils sont soumis aux dispositions relatives à la collecte de données personnelles selon l’art. 18 de la loi fédérale du 19 juin 1992 sur la protection des données[^6].
+<sup>1</sup> Les organes d’exécution sont habilités à traiter des données personnelles, y compris les informations concernant les poursuites et les sanctions administratives et pénales.[^6]
 
 <sup>2</sup> Les organes d’exécution peuvent conserver ces données sous forme électronique et les échanger lorsqu’une exécution uniforme de la présente loi l’exige.
 
@@ -261,7 +261,7 @@ La poursuite pénale incombe aux cantons.
 
 <sup>2</sup> Les lois mentionnées ci-après sont modifiées comme suit:
 
-…<sup>[^12]</sup>
+... <sup>[^12]</sup>
 
 ###### Art. 21 Dispositions transitoires
 
@@ -275,14 +275,14 @@ La poursuite pénale incombe aux cantons.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2010[^13]
+Date de l'entrée en vigueur: 1<sup>er</sup> juillet 2010[^13]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2008 6771
 [^4]: RS 946.51
 [^5]: RS 172.021
-[^6]: RS 235.1
+[^6]: Nouvelle teneur selon l’annexe 1 ch. II 88 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^7]: RS 946.51
 [^8]: RS 946.51
 [^9]: RS 313.0
