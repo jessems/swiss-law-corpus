@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/71"
 title: "Legge federale del 17 giugno 2005 concernente i provvedimenti in materia di lotta contro il lavoro nero (Legge contro il lavoro nero, LLN)"
 short: "LLN"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/71/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2007-71-20200101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/71/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2007-71-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente i provvedimenti in materia di lotta <br>contro il 
 
 (Legge contro il lavoro nero, LLN)
 
-del 17 giugno 2005 (Stato 1° gennaio 2020)
+del 17 giugno 2005 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -210,18 +210,18 @@ Nell’ambito di un procedimento d’espulsione o di allontanamento, le autorit�
 
 <sup>3</sup> La Confederazione può porre a carico del fondo di compensazione dell’AVS, del fondo dell’assicurazione contro la disoccupazione, dell’Istituto nazionale svizzero di assicurazione contro gli infortuni e della cassa suppletiva secondo la legge del 20 marzo 1981[^28] sull’assicurazione contro gli infortuni una parte delle spese che deve assumere. Il Consiglio federale disciplina l’importo di tale onere. Il relativo contributo del fondo di compensazione dell’AVS è finanziato mediante supplementi prelevati in virtù dell’articolo 14<sup>bis</sup> della legge federale del 20 dicembre 1946[^29] sull’assicurazione per la vecchiaia e per i superstiti.
 
-# Sezione 11: Protezione dei dati e disposizioni penali
+# Sezione 11: Trattamento di dati e disposizioni penali[^30]
 
-###### Art. 17 Protezione dei dati
+###### Art. 17 Trattamento di dati personali[^31]
 
 <sup>1</sup>
 
-L’organo cantonale di controllo è autorizzato a elaborare dati su persone fisiche e giuridiche:
+L’organo cantonale di controllo è autorizzato a trattare dati personali:[^32]
 
 - a. contenuti nei verbali dei controlli in cui sono stati scoperti uno o più casi di inosservanza dell’obbligo di annuncio e di autorizzazione secondo l’articolo 6;
 - b. desunti da comunicazioni pervenutegli dalle autorità competenti per l’oggetto del controllo.
 
-<sup>2</sup> Le autorità cantonali competenti per le sanzioni di cui all’articolo 13 sono autorizzate a elaborare dati concernenti persone fisiche e giuridiche cui è stata inflitta una sanzione amministrativa o penale.
+<sup>2</sup> Le autorità cantonali competenti per le sanzioni di cui all’articolo 13 sono autorizzate a trattare dati concernenti persone fisiche cui è stata inflitta una sanzione amministrativa o penale.[^33]
 
 <sup>3</sup>
 
@@ -232,7 +232,18 @@ Il Consiglio federale emana le disposizioni d’esecuzione. Disciplina in partic
 - c. la durata di conservazione dei dati;
 - d. l’anonimizzazione e la distruzione dei dati personali alla scadenza della durata di conservazione.
 
-<sup>4</sup> Le disposizioni della legge federale del 19 giugno 1992[^30] sulla protezione dei dati concernenti l’esattezza dei dati e il diritto d’accesso sono applicabili.
+<sup>4</sup> Le disposizioni della legge federale del 25 settembre 2020[^34] sulla protezione dei dati concernenti l’esattezza dei dati e il diritto d’accesso sono applicabili.[^35]
+
+###### Art. 17a[^36] Trattamento di dati concernenti persone giuridiche
+
+<sup>1</sup>
+
+L’organo cantonale di controllo è autorizzato a trattare i dati concernenti persone giuridiche:
+
+- a. contenuti nei verbali dei controlli in cui sono stati scoperti uno o più casi di inosservanza dell’obbligo di annuncio e di autorizzazione secondo l’articolo 6;
+- b. desunti da comunicazioni pervenutegli dalle autorità competenti per l’oggetto del controllo.
+
+<sup>2</sup> Le autorità cantonali competenti per le sanzioni di cui all’articolo 13 sono autorizzate a trattare dati concernenti persone giuridiche cui è stata inflitta una sanzione amministrativa o penale.
 
 ###### Art. 18 Contravvenzioni
 
@@ -240,7 +251,7 @@ Chiunque, intenzionalmente, ostacola o vanifica un controllo secondo gli articol
 
 ###### Art. 19 Reati contro i doveri d’ufficio
 
-Agli organi cantonali di controllo si applicano le disposizioni degli articoli 312 segg. del Codice penale[^31] concernenti i reati contro i doveri d’ufficio.
+Agli organi cantonali di controllo si applicano le disposizioni degli articoli 312 segg. del Codice penale[^37] concernenti i reati contro i doveri d’ufficio.
 
 # Sezione 12: Valutazione
 
@@ -248,7 +259,7 @@ Agli organi cantonali di controllo si applicano le disposizioni degli articoli 3
 
 <sup>1</sup> Il Consiglio federale provvede a valutare l’efficacia dei provvedimenti adottati in virtù della presente legge.
 
-<sup>2</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca[^32] presenta un rapporto al Consiglio federale al termine della valutazione, ma al più tardi cinque anni dopo l’entrata in vigore della presente legge, e gli sottopone proposte per il seguito.
+<sup>2</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca[^38] presenta un rapporto al Consiglio federale al termine della valutazione, ma al più tardi cinque anni dopo l’entrata in vigore della presente legge, e gli sottopone proposte per il seguito.
 
 # Sezione 13: Disposizioni finali
 
@@ -262,7 +273,7 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2008[^33]
+Data dell’entrata in vigore: 1° gennaio 2008[^39]
 
 Allegato
 
@@ -270,7 +281,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^34]
+...[^40]
 
 [^1]: RS 101
 [^2]: FF 2002 3243
@@ -287,7 +298,7 @@ Allegato
 [^13]: Introdotto dal n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5521; FF 2016 125).
 [^14]: Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5521; FF 2016 125).
 [^15]: Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5521; FF 2016 125).
-[^16]: Introdotta dal n. 7 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
+[^16]: Introdotta dall’all. n. 7 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129 5148; FF 2005 3989).
 [^17]: RS 641.20
 [^18]: RS 823.20
 [^19]: RS 822.11
@@ -297,12 +308,18 @@ Allegato
 [^23]: Introdotto dal n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5521; FF 2016 125).
 [^24]: RS 220
 [^25]: RS 272
-[^26]: Nuovo testo giusta il n. 19 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^26]: Nuovo testo giusta l’all. n. 19 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^27]: Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5521; FF 2016 125).
 [^28]: RS 832.20
 [^29]: RS 831.10
-[^30]: RS 235.1
-[^31]: RS 311.0
-[^32]: Nuova espr. giusta il n. I 19 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
-[^33]: DCF del 6 set. 2006.
-[^34]: Le mod. possono essere consultate alla RU 2007 359.
+[^30]: Nuovo testo giusta l’all. 1 n. II 78 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^31]: Nuovo testo giusta l’all. 1 n. II 78 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^32]: Nuovo testo giusta l’all. 1 n. II 78 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^33]: Nuovo testo giusta l’all. 1 n. II 78 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^34]: RS 235.1
+[^35]: Nuovo testo giusta l’all. 1 n. II 78 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^36]: Introdotto dall’all. 1 n. II 78 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^37]: RS 311.0
+[^38]: Nuova espr. giusta il n. I 19 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
+[^39]: DCF del 6 set. 2006.
+[^40]: Le mod. possono essere consultate alla RU 2007 359.
