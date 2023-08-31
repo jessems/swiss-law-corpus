@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20221201/de/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20221201-de-xml-9.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20230901-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>gegen den unlauteren Wettbewerb
 
 (UWG)
 
-vom 19. Dezember 1986 (Stand am 1. Dezember 2022)
+vom 19. Dezember 1986 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -265,19 +265,19 @@ Die für den Vollzug dieses Gesetzes zuständigen Bundesbehörden können im Rah
 - c. die finanzielle Abwicklung des Geschäfts;
 - d. die Sperrung von Postfächern.
 
-<sup>2</sup> Sie können die Daten bekannt geben, wenn die Datenempfänger zusichern, dass sie Gegenrecht halten und die Daten nur zur Bekämpfung unlauteren Geschäftsgebarens bearbeiten. Artikel 6 des Bundesgesetzes vom 19. Juni 1992[^46] über den Datenschutz bleibt vorbehalten.
+<sup>2</sup> Sie können die Daten bekannt geben, wenn die Datenempfänger zusichern, dass sie Gegenrecht halten und die Daten nur zur Bekämpfung unlauteren Geschäftsgebarens bearbeiten. Im Übrigen sind die Artikel 16 und 17 des Datenschutzgesetzes vom 25. September 2020[^46] anwendbar.[^47]
 
 <sup>3</sup> Handelt es sich beim Datenempfänger um eine internationale Organisation oder ein internationales Gremium, so können sie die Daten auch ohne Gegenrecht bekannt geben.
 
 # 4. Kapitel: Strafbestimmungen
 
-###### Art. 23[^47] Unlauterer Wettbewerb
+###### Art. 23[^48] Unlauterer Wettbewerb
 
-<sup>1</sup> Wer vorsätzlich unlauteren Wettbewerb nach Artikel 3, 4, 5 oder 6 begeht, wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^48]
+<sup>1</sup> Wer vorsätzlich unlauteren Wettbewerb nach Artikel 3, 4, 5 oder 6 begeht, wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^49]
 
 <sup>2</sup> Strafantrag stellen kann, wer nach den Artikeln 9 und 10 zur Zivilklage berechtigt ist.
 
-<sup>3</sup> Der Bund hat im Verfahren die Rechte eines Privatklägers.[^49]
+<sup>3</sup> Der Bund hat im Verfahren die Rechte eines Privatklägers.[^50]
 
 ###### Art. 24 Verletzung der Pflicht zur Preisbekanntgabe an Konsumenten
 
@@ -285,23 +285,23 @@ Die für den Vollzug dieses Gesetzes zuständigen Bundesbehörden können im Rah
 
 Wer vorsätzlich:
 
-- a.[^50] die Pflicht zur Preisbekanntgabe (Art. 16) oder zur Grundpreisbekanntgabe (Art. 16*a*) verletzt;
+- a.[^51] die Pflicht zur Preisbekanntgabe (Art. 16) oder zur Grundpreisbekanntgabe (Art. 16*a*) verletzt;
 - b. den Vorschriften über die Preisbekanntgabe in der Werbung (Art. 17) zuwiderhandelt;
 - c. in irreführender Weise Preise bekannt gibt (Art. 18);
 - d. die Auskunftspflicht im Zusammenhang mit der Preisbekanntgabe (Art. 19) verletzt;
-- e.[^51] den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe oder die Grundpreisbekanntgabe (Art. 16, 16*a* und 20) zuwiderhandelt,
+- e.[^52] den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe oder die Grundpreisbekanntgabe (Art. 16, 16*a* und 20) zuwiderhandelt,
 
-wird mit Busse bis zu 20 000 Franken bestraft.[^52]
+wird mit Busse bis zu 20 000 Franken bestraft.[^53]
 
 <sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
-###### Art. 25[^53]
+###### Art. 25[^54]
 
 ###### Art. 26 Widerhandlungen in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^54] anwendbar.
+Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^55] anwendbar.
 
-###### Art. 26a[^55] Widerruf und Sperrung von Domain-Namen und Telefonnummern
+###### Art. 26a[^56] Widerruf und Sperrung von Domain-Namen und Telefonnummern
 
 <sup>1</sup>
 
@@ -316,13 +316,13 @@ Wenn für eine strafbare Handlung nach Artikel 23 in Verbindung mit Artikel 3 od
 
 <sup>1</sup> Die Strafverfolgung ist Sache der Kantone.
 
-<sup>2</sup> Die kantonalen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausführung der Bundesanwaltschaft und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung[^56] mit.[^57]
+<sup>2</sup> Die kantonalen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausführung der Bundesanwaltschaft und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung[^57] mit.[^58]
 
 # 5. Kapitel: Schlussbestimmungen
 
 ###### Art. 28 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 30. September 1943[^58] über den unlauteren Wettbewerb wird aufgehoben.
+Das Bundesgesetz vom 30. September 1943[^59] über den unlauteren Wettbewerb wird aufgehoben.
 
 ###### Art. 29 Referendum und Inkrafttreten
 
@@ -330,7 +330,7 @@ Das Bundesgesetz vom 30. September 1943[^58] über den unlauteren Wettbewerb wir
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 1988[^59]
+Datum des Inkrafttretens: 1. März 1988[^60]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
@@ -378,16 +378,17 @@ Datum des Inkrafttretens: 1. März 1988[^59]
 [^44]: Fassung gemäss Anhang 1 Ziff. II 7 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^45]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
 [^46]: SR 235.1
-[^47]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
-[^48]: Fassung gemäss Ziff. II 1 des BG vom 25. Sept. 2015 (Korruptionsstrafrecht), in Kraft seit 1. Juli 2016 (AS 2016 1287; BBl 2014 3591).
-[^49]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
-[^50]: Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013).
+[^47]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 23 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^48]: Fassung gemäss Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption, in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
+[^49]: Fassung gemäss Ziff. II 1 des BG vom 25. Sept. 2015 (Korruptionsstrafrecht), in Kraft seit 1. Juli 2016 (AS 2016 1287; BBl 2014 3591).
+[^50]: Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
 [^51]: Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013).
-[^52]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 II 1979).
-[^53]: Aufgehoben durch Ziff. I des BG vom 24. März 1995, mit Wirkung seit 1. Nov. 1995 (AS 1995 4086; BBl 1994 III 442).
-[^54]: SR 313.0
-[^55]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^56]: Ausdruck gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
-[^57]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
-[^58]: [BS 2 951; AS 1962 1047 Art. 2; 1978 2057]
-[^59]: BRB vom 14. Dez. 1987
+[^52]: Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013 (AS 2012 6235; BBl 2010 8013).
+[^53]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 II 1979).
+[^54]: Aufgehoben durch Ziff. I des BG vom 24. März 1995, mit Wirkung seit 1. Nov. 1995 (AS 1995 4086; BBl 1994 III 442).
+[^55]: SR 313.0
+[^56]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^57]: Ausdruck gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
+[^58]: Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012 (AS 2011 4909; BBl 2009 6151).
+[^59]: [BS 2 951; AS 1962 1047 Art. 2; 1978 2057]
+[^60]: BRB vom 14. Dez. 1987
