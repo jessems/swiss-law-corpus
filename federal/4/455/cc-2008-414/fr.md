@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)"
 short: "LPA"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-414-20220101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-414-20230901-fr-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection des animaux
 
 (LPA)
 
-du 16 décembre 2005 (Etat le 1<sup>er</sup> janvier 2022)
+du 16 décembre 2005 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -242,7 +242,7 @@ Le système d’information contient les données personnelles suivantes:
 
 <sup>1</sup>
 
-Les personnes suivantes peuvent traiter des données personnelles, y compris des données sensibles et des profils de la personnalité, et accéder à ces données en ligne, pour autant que cela soit nécessaire à l’accomplissement de leurs tâches légales:
+Les personnes suivantes peuvent traiter des données personnelles, y compris des données sensibles, et accéder à ces données en ligne, pour autant que cela soit nécessaire à l’accomplissement de leurs tâches légales:[^28]
 
 - a. les collaborateurs de l’OSAV qui assument des tâches dans le cadre de la haute surveillance;
 - b. les collaborateurs des autorités cantonales chargées d’établir les autorisations, dans leur domaine de compétence;
@@ -300,9 +300,9 @@ L’autorité compétente peut interdire pour une durée déterminée ou indéte
 
 <sup>2</sup> L’interdiction prononcée par un canton en vertu de l’al. 1 est applicable sur tout le territoire suisse.
 
-<sup>3</sup> L’OSAV tient un registre des interdictions qui ont été prononcées. Ce registre peut être consulté par les services cantonaux spécialisés visés à l’art. 33 pour l’accomplissement de leurs tâches légales.[^28]
+<sup>3</sup> L’OSAV tient un registre des interdictions qui ont été prononcées. Ce registre peut être consulté par les services cantonaux spécialisés visés à l’art. 33 pour l’accomplissement de leurs tâches légales.[^29]
 
-<sup>4</sup> Le Conseil fédéral peut conclure des traités internationaux d’échange d’informations sur les interdictions prononcées. Il peut prévoir que les interdictions prononcées à l’étranger sont applicables sur le territoire suisse.[^29]
+<sup>4</sup> Le Conseil fédéral peut conclure des traités internationaux d’échange d’informations sur les interdictions prononcées. Il peut prévoir que les interdictions prononcées à l’étranger sont applicables sur le territoire suisse.[^30]
 
 ###### Art. 24 Intervention de l’autorité
 
@@ -310,11 +310,11 @@ L’autorité compétente peut interdire pour une durée déterminée ou indéte
 
 <sup>2</sup> Le produit de la vente de l’animal revient à son détenteur, après déduction des frais de procédure.
 
-<sup>3</sup> Les autorités chargées de l’exécution dénoncent toutes les infractions à la présente loi qu’elles ont constatées.[^30]
+<sup>3</sup> Les autorités chargées de l’exécution dénoncent toutes les infractions à la présente loi qu’elles ont constatées.[^31]
 
-<sup>4</sup> Dans les cas de peu de gravité, elles peuvent renoncer à dénoncer l’infraction.[^31]
+<sup>4</sup> Dans les cas de peu de gravité, elles peuvent renoncer à dénoncer l’infraction.[^32]
 
-###### Art. 25[^32] Droit de recours des autorités
+###### Art. 25[^33] Droit de recours des autorités
 
 <sup>1</sup> L’OSAV a qualité pour recourir contre les décisions des autorités cantonales relatives à l’expérimentation animale en utilisant les voies de recours du droit cantonal et du droit fédéral.
 
@@ -326,7 +326,7 @@ L’autorité compétente peut interdire pour une durée déterminée ou indéte
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^33]
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^34]
 
 - a. maltraite un animal, le néglige ou le surmène inutilement ou porte atteinte à sa dignité d’une autre manière;
 - b. met à mort des animaux de façon cruelle ou par malice;
@@ -334,11 +334,11 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 - d. cause à un animal, lors d’expériences, des douleurs, des maux ou des dommages ou le met dans un état d’anxiété alors que le but visé aurait pu être atteint d’une autre manière;
 - e. abandonne ou relâche un animal domestique ou un animal détenu dans une exploitation, dans l’intention de s’en défaire.
 
-<sup>2</sup> Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-amende au plus.[^34]
+<sup>2</sup> Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-amende au plus.[^35]
 
-###### Art. 27[^35] Infractions en matière de circulation d’animaux et de produits d’origine animale
+###### Art. 27[^36] Infractions en matière de circulation d’animaux et de produits d’origine animale
 
-<sup>1</sup> ...[^36]
+<sup>1</sup> ...[^37]
 
 <sup>2</sup> Quiconque, intentionnellement, contrevient à l’art. 14 soumettant à certaines conditions, limitant ou interdisant la circulation d’animaux ou de produits d’origine animale est puni d’une amende de 20 000 francs au plus. La tentative, la complicité et l’instigation sont punissables. Si l’auteur agit par négligence, il est puni de l’amende.
 
@@ -346,7 +346,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 <sup>1</sup>
 
-Sous réserve de l’art. 26, est puni d’une amende de 20 000 francs au plus quiconque, intentionnellement:[^37]
+Sous réserve de l’art. 26, est puni d’une amende de 20 000 francs au plus quiconque, intentionnellement:[^38]
 
 - a. contrevient aux dispositions concernant la détention d’animaux;
 - b. contrevient aux dispositions concernant l’élevage ou la production d’animaux;
@@ -355,12 +355,12 @@ Sous réserve de l’art. 26, est puni d’une amende de 20 000 francs au plus q
 - e. contrevient aux dispositions concernant les interventions ou les expériences sur les animaux;
 - f. contrevient aux dispositions concernant l’abattage;
 - g. se livre sur des animaux à d’autres pratiques interdites par la présente loi ou par son ordonnance;
-- h.[^38] contrevient aux dispositions concernant le commerce d’animaux à titre professionnel;
-- i.[^39] contrevient aux dispositions concernant l’utilisation d’animaux vivants à des fins publicitaires.
+- h.[^39] contrevient aux dispositions concernant le commerce d’animaux à titre professionnel;
+- i.[^40] contrevient aux dispositions concernant l’utilisation d’animaux vivants à des fins publicitaires.
 
-<sup>2</sup> La tentative, la complicité et l’instigation sont punissables. Si l’auteur agit par négligence, il est puni de l’amende.[^40]
+<sup>2</sup> La tentative, la complicité et l’instigation sont punissables. Si l’auteur agit par négligence, il est puni de l’amende.[^41]
 
-<sup>3</sup> Est puni d’une amende quiconque, intentionnellement ou par négligence, contrevient à une disposition d’exécution dont la violation a été déclarée punissable ou à une décision qui lui a été signifiée sous la menace de la peine prévue au présent article.[^41]
+<sup>3</sup> Est puni d’une amende quiconque, intentionnellement ou par négligence, contrevient à une disposition d’exécution dont la violation a été déclarée punissable ou à une décision qui lui a été signifiée sous la menace de la peine prévue au présent article.[^42]
 
 ###### Art. 29 Prescription
 
@@ -368,17 +368,17 @@ Pour les contraventions, l’action pénale se prescrit par cinq ans, la peine p
 
 ###### Art. 30 Personnes morales et sociétés commerciales
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^42] est applicable.
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^43] est applicable.
 
-###### Art. 31[^43] Poursuite pénale
+###### Art. 31[^44] Poursuite pénale
 
 <sup>1</sup> La poursuite et le jugement des infractions sont du ressort des cantons.
 
-<sup>2</sup> L’OSAV poursuit et juge les infractions visées à l’art. 27, al. 2, qui sont constatées lors de l’importation, du transit ou de l’exportation d’animaux ou de produits d’origine animale aux postes d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^44] ou à la loi du 12 juin 2009 sur la TVA[^45], l’Office fédéral de la douane et de la sécurité des frontières (OFDF) poursuit et juge les infractions.[^46]
+<sup>2</sup> L’OSAV poursuit et juge les infractions visées à l’art. 27, al. 2, qui sont constatées lors de l’importation, du transit ou de l’exportation d’animaux ou de produits d’origine animale aux postes d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^45] ou à la loi du 12 juin 2009 sur la TVA[^46], l’Office fédéral de la douane et de la sécurité des frontières (OFDF) poursuit et juge les infractions.[^47]
 
-<sup>3</sup> En cas d’importation, de transit ou d’exportation d’animaux ou de produits d’origine animale en dehors des postes d’inspection frontaliers agréés, l’OFDF poursuit et juge les infractions s’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la TVA.[^47]
+<sup>3</sup> En cas d’importation, de transit ou d’exportation d’animaux ou de produits d’origine animale en dehors des postes d’inspection frontaliers agréés, l’OFDF poursuit et juge les infractions s’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la TVA.[^48]
 
-<sup>4</sup> Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la loi fédérale du 16 mars 2012 sur les espèces protégées[^48], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^49], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^50], à la loi du 20 juin 1986 sur la chasse[^51] ou à la loi fédérale du 21 juin 1991 sur la pêche[^52] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^53]
+<sup>4</sup> Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la loi fédérale du 16 mars 2012 sur les espèces protégées[^49], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^50], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^51], à la loi du 20 juin 1986 sur la chasse[^52] ou à la loi fédérale du 21 juin 1991 sur la pêche[^53] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^54]
 
 # Chapitre 6 Dispositions finales
 
@@ -386,17 +386,17 @@ L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administrati
 
 ###### Art. 32 Exécution par la Confédération et les cantons
 
-<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il peut autoriser l’OSAV à édicter des dispositions de caractère technique.[^54]
+<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il peut autoriser l’OSAV à édicter des dispositions de caractère technique.[^55]
 
 <sup>2</sup> Si la loi n’en dispose pas autrement, l’exécution incombe aux cantons. Ces derniers peuvent régionaliser l’exécution.
 
-<sup>2bis</sup> Le Conseil fédéral peut obliger les cantons à informer la Confédération des mesures d’exécution qu’ils ont prises et des résultats des examens et des contrôles qu’ils ont effectués.[^55]
+<sup>2bis</sup> Le Conseil fédéral peut obliger les cantons à informer la Confédération des mesures d’exécution qu’ils ont prises et des résultats des examens et des contrôles qu’ils ont effectués.[^56]
 
 <sup>3</sup> Le Conseil fédéral détermine dans quelle mesure les lieux servant à la détention d’animaux doivent être contrôlés et comment l’exécution des expériences sur les animaux doit être surveillée. Le contrôle des lieux servant à la détention des animaux et le relevé des données sur l’exploitation doivent être coordonnés avec ceux qu’exige la législation sur l’agriculture, les épizooties et les denrées alimentaires.
 
-<sup>4</sup> Le Conseil fédéral réglemente la formation et la formation continue des personnes qui exercent des fonctions dans le cadre de l’exécution de la présente loi.[^56]
+<sup>4</sup> Le Conseil fédéral réglemente la formation et la formation continue des personnes qui exercent des fonctions dans le cadre de l’exécution de la présente loi.[^57]
 
-<sup>5</sup> L’exécution de la procédure d’autorisation visée à l’art. 7, al. 2, la surveillance de l’importation, du transit et de l’exportation d’animaux et de produits d’origine animale aux postes d’inspection frontaliers agréés et la surveillance de la circulation des animaux et des plantes d’espèces protégées en vertu de la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction[^57] incombent à la Confédération.[^58]
+<sup>5</sup> L’exécution de la procédure d’autorisation visée à l’art. 7, al. 2, et la surveillance de l’importation, du transit et de l’exportation d’animaux et de produits d’origine animale aux postes d’inspection frontaliers agréés sont du ressort de la Confédération.[^58]
 
 ###### Art. 32a[^59] Collaboration internationale
 
@@ -529,44 +529,44 @@ Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2008[^71]
 [^17]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^18]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^19]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^20]: Nouvelle teneur selon le ch. 2 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
+[^20]: Nouvelle teneur selon l’annexe 1 ch. 2 de la LF du 16 mars 2012 sur les espèces protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
 [^21]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^22]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^23]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^24]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2012 6279, 2013 3707; FF 2011 6505).
 [^25]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^26]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^27]: Nouvelle teneur selon le ch. 20 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
-[^28]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^29]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^30]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^31]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^32]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^27]: Nouvelle teneur selon l’annexe ch. 20 de la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689;FF2013 3265).
+[^28]: Nouvelle teneur selon l’annexe 1 ch. II 39 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^29]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^30]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^31]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^32]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^33]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^34]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^35]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^36]: Voir aussi l’art. 45a.
-[^37]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^38]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^36]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^37]: Voir aussi l’art. 45a.
+[^38]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^39]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^40]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^40]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^41]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^42]: RS 313.0
-[^43]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a.
-[^44]: RS 631.0
-[^45]: RS 641.20
-[^46]: Nouvelle teneur selon le ch. I 11 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^42]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^43]: RS 313.0
+[^44]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a.
+[^45]: RS 631.0
+[^46]: RS 641.20
 [^47]: Nouvelle teneur selon le ch. I 11 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^48]: RS 453
-[^49]: RS 817.0
-[^50]: RS 916.40
-[^51]: RS 922.0
-[^52]: RS 923.0
-[^53]: Nouvelle teneur selon le ch. I 2 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
-[^54]: Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^55]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^56]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-[^57]: RS 0.453
+[^48]: Nouvelle teneur selon le ch. I 11 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^49]: RS 453
+[^50]: RS 817.0
+[^51]: RS 916.40
+[^52]: RS 922.0
+[^53]: RS 923.0
+[^54]: Nouvelle teneur selon l’annexe ch. I 2 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
+[^55]: Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^56]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+[^57]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^58]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a.
 [^59]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 [^60]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
