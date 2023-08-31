@@ -4,8 +4,8 @@ sr: "172.213.80"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/73"
 title: "Verordnung vom 25. November 1998 über den Sonderstab Geiselnahme und Erpressung"
 lang: "de"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/73/19990101/de/xml/fedlex-data-admin-ch-eli-cc-1999-73-19990101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/73/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1999-73-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über den Sonderstab Geiselnahme und Erpressung
 
-vom 25. November 1998 (Stand am 9. Februar 1999)
+vom 25. November 1998 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -160,11 +160,11 @@ Im Einsatzstab sind folgende Stellen vertreten:
 
 Sämtliche Stellen der Alarmorganisationen des Bundes und der Kantone sind verpflichtet, unverzüglich die Meldungen zu Ereignissen, die einen Einsatz des SOGE auslösen könnten, an die ständige Einheit weiterzuleiten.
 
-###### Art. 14 Datensammlung
+###### Art. 14 Datenbank[^5]
 
-<sup>1</sup> Für die Kontaktaufnahme im Zusammenhang mit Einsätzen des SOGE und die Entschädigungszahlungen werden von den Angehörigen des SOGE sowie von beizuziehenden Personen Name, Vorname, Adresse, Telefonnummer, Beruf, Spezialkenntnisse und Funktion im SOGE in einer Datensammlung aufgenommen.
+<sup>1</sup> Für die Kontaktaufnahme im Zusammenhang mit Einsätzen des SOGE und die Entschädigungszahlungen werden von den Angehörigen des SOGE sowie von beizuziehenden Personen Name, Vorname, Adresse, Telefonnummer, Beruf, Spezialkenntnisse und Funktion im SOGE in einer Datenbank aufgenommen.[^6]
 
-<sup>2</sup> Das EJPD ist als Dateninhaber für die Datensammlung verantwortlich. Die Bearbeitung der Daten erfolgt ausschliesslich durch Angehörige des EJPD oder des SOGE.
+<sup>2</sup> Das EJPD ist für die Datenbank verantwortlich.[^7] Die Bearbeitung der Daten erfolgt ausschliesslich durch Angehörige des EJPD oder des SOGE.
 
 <sup>3</sup> Die Daten dürfen den Stäben des Bundes und der Kantone bekannt gegeben werden, soweit dies für Zwecke der Krisenbewältigung notwendig ist.
 
@@ -194,3 +194,6 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 [^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^4]: SR 120
+[^5]: Fassung gemäss Anhang 2 Ziff. II 24 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^6]: Fassung gemäss Anhang 2 Ziff. II 24 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^7]: Fassung gemäss Anhang 2 Ziff. II 24 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).

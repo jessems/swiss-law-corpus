@@ -4,8 +4,8 @@ sr: "172.213.80"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/73"
 title: "Ordinanza del 25 novembre 1998 concernente lo Stato maggiore Presa d'ostaggi e ricatto"
 lang: "it"
-version: "1999-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/73/19990101/it/xml/fedlex-data-admin-ch-eli-cc-1999-73-19990101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/73/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1999-73-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente lo Stato maggiore Presa d’ostaggi e ricatto
 
-del 25 novembre 1998 (Stato 9 febbraio 1999)
+del 25 novembre 1998 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -164,7 +164,7 @@ Tutti i servizi delle organizzazioni d’allarme della Confederazione e dei Cant
 
 <sup>1</sup> Per assicurare i contatti in rapporto con gli interventi dello SMOR e il versamento delle indennità, il cognome, il nome, l’indirizzo, il numero di telefono, la professione, le conoscenze specifiche e la funzione in seno allo stato maggiore dei membri dello SMOR e di terze persone che possono essere mobilitate figurano in una banca dati.
 
-<sup>2</sup> Il DFGP è responsabile della banca dati in quanto detentore dei dati. Solo membri del DFGP o dello SMOR sono abilitati a trattare i dati.
+<sup>2</sup> Il DFGP è titolare della banca dati.[^5] Solo membri del DFGP o dello SMOR sono abilitati a trattare i dati.
 
 <sup>3</sup> I dati possono essere comunicati agli stati maggiori della Confederazione e dei Cantoni, sempreché sia necessario per superare la crisi.
 
@@ -194,3 +194,4 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 [^2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta modifica è stato tenuto conto in tutto il presente testo.
 [^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta modifica è stato tenuto conto in tutto il presente testo.
 [^4]: RS 120
+[^5]: Nuovo testo giusta l’all. 2 n. II 24 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
