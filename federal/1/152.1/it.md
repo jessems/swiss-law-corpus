@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/354"
 title: "Legge federale del 26 giugno 1998 sull'archiviazione (Legge sull'archiviazione, LAr)"
 short: "LAr"
 lang: "it"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20130501/it/xml/fedlex-data-admin-ch-eli-cc-1999-354-20130501-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/354/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1999-354-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’archiviazione
 
 (Legge sull’archiviazione, LAr)
 
-del 26 giugno 1998 (Stato 1° maggio 2013) (Stato 1° maggio 2013)
+del 26 giugno 1998 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -119,7 +119,7 @@ Il termine di protezione decorre di regola dalla data dell’ultimo documento di
 
 ###### Art. 11 Proroga del termine di protezione per i dati personali
 
-<sup>1</sup> Gli archivi classificati in base a nomi di persona e contenenti dati personali degni di particolare protezione o profili della personalità sono soggetti ad un termine di protezione di 50 anni, salvo che la persona interessata ne abbia autorizzato la consultazione.
+<sup>1</sup> Gli archivi classificati in base a nomi di persona e contenenti dati personali degni di particolare protezione sono soggetti a un termine di protezione di 50 anni, salvo che la persona interessata ne abbia autorizzato la consultazione.[^7]
 
 <sup>2</sup> Il termine di protezione prorogato si estingue tre anni dopo la morte della persona interessata. È fatto salvo l’articolo 12.
 
@@ -163,9 +163,9 @@ Nel caso di dati personali i servizi mittenti possono, durante il termine di pro
 
 <sup>4</sup> Gli archivi non possono più essere modificati.
 
-###### Art. 15 Informazioni destinate alle persone interessate; contestazione
+###### Art. 15 Informazioni e contestazione[^8]
 
-<sup>1</sup> La comunicazione di informazioni e la concessione della consultazione alle persone interessate sono disciplinate dalle disposizioni della legge federale del 19 giugno 1992[^7] sulla protezione dei dati. I servizi mittenti decidono in merito al rifiuto di fornire informazioni.
+<sup>1</sup> La fornitura di informazioni e la concessione della consultazione alle persone interessate sono rette dalle disposizioni della legge federale del 25 settembre 2020[^9] sulla protezione dei dati. I servizi mittenti decidono in merito al rifiuto dell’informazione o della consultazione.[^10]
 
 <sup>2</sup> L’Archivio federale può inoltre differire o limitare la comunicazione di informazioni qualora essa sia incompatibile con una gestione amministrativa razionale.
 
@@ -221,7 +221,7 @@ Un esemplare giustificativo di tutti i lavori e di tutte le pubblicazioni che si
 
 ###### Art. 23
 
-Chiunque rende note informazioni provenienti da archivi soggetti al termine di protezione o in altro modo espressamente sottratti alla pubblicazione è punito con una multa, sempre che non si sia in presenza di una fattispecie penale più grave.[^8]
+Chiunque rende note informazioni provenienti da archivi soggetti al termine di protezione o in altro modo espressamente sottratti alla pubblicazione è punito con una multa, sempre che non si sia in presenza di una fattispecie penale più grave.[^11]
 
 # Sezione 6: Disposizioni finali
 
@@ -233,11 +233,11 @@ Chiunque rende note informazioni provenienti da archivi soggetti al termine di p
 
 ###### Art. 25 Modifica del diritto vigente
 
-…[^9]
+…[^12]
 
 ###### Art. 26 Disposizione transitoria
 
-<sup>1</sup> Le disposizioni della presente legge sostituiscono quelle del decreto federale del 9 ottobre 1992[^10] concernente la consultazione dei documenti del Ministero pubblico della Confederazione, una volta scaduta la durata di validità di detto decreto.
+<sup>1</sup> Le disposizioni della presente legge sostituiscono quelle del decreto federale del 9 ottobre 1992[^13] concernente la consultazione dei documenti del Ministero pubblico della Confederazione, una volta scaduta la durata di validità di detto decreto.
 
 <sup>2</sup> I documenti di cui nel citato decreto non possono essere consultati dall’amministrazione per 50 anni a decorrere dalla data dell’ultimo documento di una pratica o di un fascicolo.
 
@@ -247,7 +247,7 @@ Chiunque rende note informazioni provenienti da archivi soggetti al termine di p
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 1999[^11]
+Data dell’entrata in vigore: 1° ottobre 1999[^14]
 
 [^1]: [CS 1 3]. A questa disp. corrisponde ora l’art. 173 cpv. 2 della Costituzione federale del 18 aprile 1999 (RS 101).
 [^2]: FF 1997 II 753
@@ -255,8 +255,11 @@ Data dell’entrata in vigore: 1° ottobre 1999[^11]
 [^4]: Nuovo testo giusta il n. I 1 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
 [^5]: Nuovo testo giusta il n. II 3 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^6]: Nuovo testo giusta il n. I 1 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
-[^7]: RS 235.1
-[^8]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^9]: La mod. può essere consultata alla RU 1999 2243.
-[^10]: [RU 1993 375, 1995 4093 all. n. 3. RU 2001 189 art. 1]
-[^11]: DF dell’8 set. 1999.
+[^7]: Nuovo testo giusta l’all. 1 n. II 9 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^8]: Nuovo testo giusta l’all. 1 n. II 9 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^9]: RS 235.1
+[^10]: Nuovo testo giusta l’all. 1 n. II 9 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^11]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^12]: La mod. può essere consultata alla RU 1999 2243.
+[^13]: [RU 1993 375, 1995 4093 all. n. 3. RU 2001 189 art. 1]
+[^14]: DF dell’8 set. 1999.
