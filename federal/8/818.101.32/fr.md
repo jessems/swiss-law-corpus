@@ -4,8 +4,8 @@ sr: "818.101.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/299"
 title: "Ordonnance du 29 avril 2015 sur les laboratoires de microbiologie"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2015-299-20221201-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-299-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur les laboratoires de microbiologie
 
-du 29 avril 2015 (État le 1<sup>er</sup> décembre 2022)
+du 29 avril 2015 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -80,7 +80,7 @@ Le chef d’un laboratoire effectuant des analyses visant à exclure des maladie
 Le chef d’un laboratoire effectuant des analyses d’échantillons prélevés dans l’environnement doit pouvoir justifier d’un des titres ou diplômes suivants:
 
 - a. un titre de la FAMH de spécialiste FAMH en médecine de laboratoire adéquat pour chacune des analyses;
-- b. un diplôme en chimie, en biochimie, en biologie ou en microbiologie délivré par une haute école universitaire accréditée au sens de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)[^5] ou par une haute école universitaire étrangère reconnue ou accréditée par l’Etat ainsi qu’une preuve qu’il dispose des compétences professionnelles nécessaires à la réalisation et à l’interprétation des analyses effectuées; pour les diplômés en chimie, biochimie ou biologie, deux ans d’expérience professionnelle en analyses de microbiologie sont en outre exigés;
+- b. un diplôme en chimie, en biochimie, en biologie ou en microbiologie délivré par une haute école universitaire accréditée au sens de la loi du 30 septembre 2011 sur l’encouragement et la coordination des hautes écoles (LEHE)[^5] ou par une haute école universitaire étrangère reconnue ou accréditée par l’État ainsi qu’une preuve qu’il dispose des compétences professionnelles nécessaires à la réalisation et à l’interprétation des analyses effectuées; pour les diplômés en chimie, biochimie ou biologie, deux ans d’expérience professionnelle en analyses de microbiologie sont en outre exigés;
 - c. un diplôme universitaire en médecine humaine, en médecine dentaire, en médecine vétérinaire ou en pharmacie, conforme à la LPMéd[^6], et deux ans d’expérience professionnelle en analyses de microbiologie ainsi qu’une preuve qu’il dispose des compétences professionnelles nécessaires à la réalisation et à l’interprétation des analyses effectuées; ou
 - d. des qualifications équivalentes.
 
@@ -95,8 +95,8 @@ Au moins la moitié du personnel d’un laboratoire effectuant des analyses doit
   - 1. un diplôme fédéral de technicien en analyses biomédicales,
   - 2. un certificat fédéral de capacité de laborantin orientation biologie et au moins deux ans d’expérience professionnelle en analyses de microbiologie,
   - 3. un diplôme étranger reconnu comme équivalent en vertu de l’art. 68 LFPr;
-- b. un diplôme en chimie, en biochimie, en microbiologie ou en biologie délivré par une haute école universitaire accréditée selon la LEHE[^8] ou par une haute école étrangère reconnue ou accréditée par l’Etat;
-- c. un diplôme en chimie, en biochimie, en microbiologie ou en biologie délivré par une haute école spécialisée accréditée selon la LEHE ou par une haute école spécialisée étrangère reconnue ou accréditée par l’Etat; ou
+- b. un diplôme en chimie, en biochimie, en microbiologie ou en biologie délivré par une haute école universitaire accréditée selon la LEHE[^8] ou par une haute école étrangère reconnue ou accréditée par l’État;
+- c. un diplôme en chimie, en biochimie, en microbiologie ou en biologie délivré par une haute école spécialisée accréditée selon la LEHE ou par une haute école spécialisée étrangère reconnue ou accréditée par l’État; ou
 - d. un diplôme universitaire en médecine humaine, en médecine dentaire, en médecine vétérinaire ou en pharmacie, conforme à la LPMéd[^9].
 
 <sup>2</sup> Au moins la moitié du personnel d’un laboratoire effectuant des analyses doit justifier d’une expérience professionnelle d’une année au moins dans le domaine des analyses de microbiologie.
@@ -231,15 +231,15 @@ Cette liste contient les indications suivantes:
 
 ###### Art. 23 Information des autorités
 
-<sup>1</sup> L’Institut suisse des produits thérapeutiques informe l’OFSP et l’autorité cantonale compétente de l’octroi, du renouvellement, du retrait et de la suspension des autorisations. Il met à la disposition de l’OFSP un fichier contenant les adresses des laboratoires autorisés.
+<sup>1</sup> L’Institut suisse des produits thérapeutiques informe l’OFSP et l’autorité cantonale compétente de l’octroi, du renouvellement, du retrait et de la suspension des autorisations. Il met à la disposition de l’OFSP un dossier contenant les adresses des laboratoires autorisés.[^14]
 
 <sup>2</sup> L’OFSP informe l’Institut suisse des produits thérapeutiques de ses activités, pour autant qu’elles soient pertinentes pour l’octroi d’autorisations et pour le contrôle des laboratoires.
 
-# Section 7 Emoluments
+# Section 7 Émoluments
 
 ###### Art. 24
 
-Les émoluments sont calculés selon l’ordonnance du 2 décembre 2011 sur les émoluments des produits thérapeutiques[^14].
+Les émoluments sont calculés selon l’ordonnance du 2 décembre 2011 sur les émoluments des produits thérapeutiques[^15].
 
 # Section 8 Modification des annexes
 
@@ -253,19 +253,19 @@ Les émoluments sont calculés selon l’ordonnance du 2 décembre 2011 sur les 
 
 ###### Art. 26 Abrogation d’un autre acte
 
-L’ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie[^15] est abrogée.
+L’ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie[^16] est abrogée.
 
 ###### Art. 27 Modification d’autres actes
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^16]
+…[^17]
 
 ###### Art. 28 Dispositions transitoires
 
 <sup>1</sup> Les autorisations octroyées selon l’ancien droit restent valables jusqu’à l’échéance de leur validité.
 
-<sup>2</sup> Les reconnaissances visées à l’art. 5, al. 1, de la loi du 18 décembre 1970 sur les épidémies[^17] restent valables jusqu’à l’échéance de leur validité ou, au plus tard, cinq ans après l’entrée en vigueur de la présente ordonnance.
+<sup>2</sup> Les reconnaissances visées à l’art. 5, al. 1, de la loi du 18 décembre 1970 sur les épidémies[^18] restent valables jusqu’à l’échéance de leur validité ou, au plus tard, cinq ans après l’entrée en vigueur de la présente ordonnance.
 
 <sup>3</sup> L’Institut suisse des produits thérapeutiques convertit les autorisations et les reconnaissances délivrées selon l’ancien droit en autorisations selon la présente ordonnance aussitôt qu’une modification lui est annoncée.
 
@@ -286,7 +286,7 @@ Annexe 1
 ## 1 Introduction
 
 - 1.1 Les bonnes pratiques de laboratoires de microbiologie permettent aux laboratoires de travailler selon des règles de base comparables et des normes mesurables.
-- 1.2 Les bonnes pratiques de laboratoires de microbiologie se fondent sur les normes européennes SN EN ISO/CEI 17025, 2005, «Exigences générales concernant la compétence des laboratoires d’étalonnage et d’essais» et SN EN ISO/CEI 15189, 2012, «Laboratoires d’analyses de biologie médicale – Exigences particulières concernant la qualité et la compétence»[^18].
+- 1.2 Les bonnes pratiques de laboratoires de microbiologie se fondent sur les normes européennes SN EN ISO/CEI 17025, 2005, «Exigences générales concernant la compétence des laboratoires d’étalonnage et d’essais» et SN EN ISO/CEI 15189, 2012, «Laboratoires d’analyses de biologie médicale – Exigences particulières concernant la qualité et la compétence»[^19].
 
 ## 2 Direction
 
@@ -333,7 +333,7 @@ Le chef de laboratoire est censé pouvoir fournir en tout temps la preuve qu’i
 - 3.4.1 Le chef de laboratoire doit vérifier régulièrement les compétences du personnel. Il lui propose la formation continue nécessaire à l’accomplissement de ses tâches.
 - 3.4.2 Le chef de laboratoire est responsable de la formation continue du personnel et de son attestation par écrit.
 
-## 4 Equipement et matériaux
+## 4 Équipement et matériaux
 
 ### 4.1 Locaux
 
@@ -419,7 +419,7 @@ Les résultats sont communiqués au prescripteur par écrit, avec les données s
 
 ### 5.8 Matériel
 
-- 5.8.1 Seuls peuvent être utilisés des trousses d’analyse, des appareils et des réactifs conformes à l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux (ODim)[^19]. Cela comprend aussi les produits fabriqués dans le laboratoire.
+- 5.8.1 Seuls peuvent être utilisés des trousses d’analyse, des appareils et des réactifs conformes à l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux (ODim)[^20]. Cela comprend aussi les produits fabriqués dans le laboratoire.
 - 5.8.2 La qualité des réactifs et du matériel consommable doit être garantie.
 - 5.8.3 Les réactifs, les milieux de culture, les matériels de contrôle de qualité, les calibrateurs et le matériel consommable doivent être étiquetés avec les indications indispensables, la date de réception et la date de péremption, et conservés correctement. Un protocole de ces indications doit être tenu pour chaque système d’analyse.
 - 5.8.4 Les règles indiquées ci-après s’appliquent au contrôle des milieux de culture, réactifs, colorants et solutions, matériels auxiliaires et sérums diagnostiques, ainsi qu’au contrôle de l’efficacité des antibiotiques:
@@ -551,12 +551,12 @@ Annexe 2
 
 # Systèmes de gestion de la qualité dans les laboratoires
 
-1. Lorsqu’ils élaborent les systèmes de gestion de la qualité, les laboratoires qui effectuent des analyses diagnostiques ou épidémiologiques et des analyses visant à exclure des maladies transmissibles doivent satisfaire aux exigences des normes suivantes[^20]:
+1. Lorsqu’ils élaborent les systèmes de gestion de la qualité, les laboratoires qui effectuent des analyses diagnostiques ou épidémiologiques et des analyses visant à exclure des maladies transmissibles doivent satisfaire aux exigences des normes suivantes[^21]:
 
 - a. SN EN ISO/CEI 17025:2018 (Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais);
 - b. SN EN ISO 15189:2012 (Laboratoires d’analyses de biologie médicale – Exigences concernant la qualité et la compétence).
 
-2. Lorsqu’ils élaborent les systèmes de gestion de la qualité, les laboratoires qui effectuent des analyses d’échantillons prélevés dans l’environnement doivent satisfaire aux exigences de la norme suivante[^21]:
+2. Lorsqu’ils élaborent les systèmes de gestion de la qualité, les laboratoires qui effectuent des analyses d’échantillons prélevés dans l’environnement doivent satisfaire aux exigences de la norme suivante[^22]:
 
 - SN EN ISO/CEI 17025:2018 (Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais).
 
@@ -573,11 +573,12 @@ Annexe 2
 [^11]: RS 946.512
 [^12]: Introduite par l’annexe ch. 1 de l’O du 16 fév. 2022, en vigueur depuis le 17 fév. 2022 (RO 2022 96).
 [^13]: Erratum du 9 juin 2015 (RO 2015 1689).
-[^14]: RS 812.214.5
-[^15]: [RO 1996 2324, 2001 3294 ch. II 11, 2003 4835, 2004 4037 ch. II al. 1]
-[^16]: Les mod. peuvent être consultées au RO 2015 1497.
-[^17]: RO 1974 1071
-[^18]: Ces normes peuvent être consultées auprès de l’Institut suisse des produits thérapeutiques (Swissmedic), Hallerstrasse 7, 300 Berne 9 ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^19]: RS 812.213
-[^20]: Ces normes peuvent être consultées gratuitement auprès de l’un des quatre sites de l’Association suisse de normalisation (SNV). Elles peuvent aussi être obtenues contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^14]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 109 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^15]: RS 812.214.5
+[^16]: [RO 1996 2324; 2001 3294 ch. II 11; 2003 4835; 2004 4037 ch. II al. 1]
+[^17]: Les mod. peuvent être consultées au RO 2015 1497.
+[^18]: RO 1974 1071
+[^19]: Ces normes peuvent être consultées auprès de l’Institut suisse des produits thérapeutiques (Swissmedic), Hallerstrasse 7, 300 Berne 9 ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^20]: RS 812.213
 [^21]: Ces normes peuvent être consultées gratuitement auprès de l’un des quatre sites de l’Association suisse de normalisation (SNV). Elles peuvent aussi être obtenues contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^22]: Ces normes peuvent être consultées gratuitement auprès de l’un des quatre sites de l’Association suisse de normalisation (SNV). Elles peuvent aussi être obtenues contre paiement auprès de la SNV, Sulzerallee 70, 8404 Winterthour; www.snv.ch.
