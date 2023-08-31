@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/404"
 title: "Federal Act of 20 June 2014 on Swiss Citizenship (Swiss Citizenship Act, SCA)"
 short: "SCA"
 lang: "en"
-version: "2019-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20190709/en/xml/fedlex-data-admin-ch-eli-cc-2016-404-20190709-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/404/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2016-404-20230901-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Swiss Citizenship
 
 (Swiss Citizenship Act, SCA)
 
-of 20 June 2014 (Status as of 9 July 2019)
+of 20 June 2014 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -437,9 +437,9 @@ The SEM may, with consent of the authority in the canton of origin, revoke the S
 
 # Title 4 Processing of Personal Data and Administrative Assistance
 
-###### Art. 44 Data processing
+###### Art. 44[^6] Data processing
 
-In order to fulfil its duties under this Act, the SEM may process personal data, including personality profiles and particularly sensitive data on religious beliefs, political activities, health, social assistance measures and administrative or criminal proceedings and penalties. It shall maintain an electronic information system for this purpose in accordance with the Federal Act of 20 June 2003[^6] on the Information System for Foreign Nationals and Asylum Matters.
+In order to fulfil its duties under this Act, the SEM may process personal data, including data that permits an assessment of whether the applicant meets the personal requirements, and particularly sensitive data on religious beliefs, political activities, health, social assistance measures and administrative or criminal proceedings and penalties. It shall maintain an electronic information system for this purpose in accordance with the Federal Act of 20 June 2003[^7] on the Information System for Foreign Nationals and Asylum Matters.
 
 ###### Art. 45 Administrative assistance
 
@@ -499,9 +499,9 @@ The repeal and amendment of other legislation are regulated in the Annex.
 
 <sup>5</sup> The requirements of Article 20 apply *mutatis mutandis*.
 
-###### Art. 51a[^7] Transitional provision to the Amendment of 30 September 2016
+###### Art. 51a[^8] Transitional provision to the Amendment of 30 September 2016
 
-Third generation immigrants who are over the age of 25 but have not yet reached the age of 35 when the Amendment of 30 September 2016 to this Act comes into force and who meet the requirements of Article 24*a* paragraph 1 may apply for simplified naturalisation within five years of the said Amendment coming into force.[^8]
+Third generation immigrants who are over the age of 25 but have not yet reached the age of 35 when the Amendment of 30 September 2016 to this Act comes into force and who meet the requirements of Article 24*a* paragraph 1 may apply for simplified naturalisation within five years of the said Amendment coming into force.[^9]
 
 ## Chapter 3 Referendum and Commencement
 
@@ -511,7 +511,7 @@ Third generation immigrants who are over the age of 25 but have not yet reached 
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2018[^9]
+Commencement date: 1 January 2018[^10]
 
 Annex
 
@@ -521,22 +521,23 @@ Annex
 
 I
 
-The Federal Act on Citizenship of 29 September 1952[^10] is repealed.
+The Federal Act on Citizenship of 29 September 1952[^11] is repealed.
 
 II
 
 The following federal acts are amended as follows:
 
-...[^11]
+...[^12]
 
 [^1]: SR 101
 [^2]: BBl 2011 2825
 [^3]: Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10).
 [^4]: Inserted by No I of the FA of 30 Sept. 2016 (Simplified Naturalisation for Third Generation Immigrants), in force since 15 Feb. 2018 (AS 2018 531; BBl 2015 769 1327).
 [^5]: SR 210
-[^6]: SR 142.51
-[^7]: Inserted by No I of the FA of 30 Sept. 2016 (Simplified Naturalisation for Third Generation Immigrants), in force since 15 Feb. 2018 (AS 2018 531; BBl 2015 769 1327).
-[^8]: The correction of the Federal Assembly Drafting Committee of 21 June 2019 published 9 of July 2019 relates to the French and Italian texts only (AS 2019 2103).
-[^9]: FCD of 17 June 2016.
-[^10]: [AS 1952 1087, 1972 2819 No II 2, 1977 237 No II 2, 1985 420, 1991 1034, 2000 1891 No IV 1, 2003 187 Annex No II 1, 2005 5233 5685 Annex No 1, 2006 2197 Annex No 2, 2008 3437 No II 2 5911, 2011 347 725 Annex No 1, 2012 2569 No II 1]
-[^11]: The amendments may be consulted under AS 2016 2561.
+[^6]: Amended by Annex 1 No II 3 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^7]: SR 142.51
+[^8]: Inserted by No I of the FA of 30 Sept. 2016 (Simplified Naturalisation for Third Generation Immigrants), in force since 15 Feb. 2018 (AS 2018 531; BBl 2015 769 1327).
+[^9]: The correction of the Federal Assembly Drafting Committee of 21 June 2019 published 9 of July 2019 relates to the French and Italian texts only (AS 2019 2103).
+[^10]: FCD of 17 June 2016.
+[^11]: [AS 1952 1087; 1972 2819 No II 2; 1977 237 No II 2; 1985 420; 1991 1034; 2000 1891 No IV 1; 2003 187 Annex No II 1; 2005 5233, 5685 Annex No 1; 2006 2197 Annex No 2; 2008 3437 No II 2, 5911; 2011 347, 725 Annex No 1; 2012 2569 No II 1]
+[^12]: The amendments may be consulted under AS 2016 2561.
