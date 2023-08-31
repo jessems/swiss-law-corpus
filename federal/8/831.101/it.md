@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Ordinanza del 31 ottobre 1947 sull'assicurazione per la vecchiaia e per i superstiti (OAVS)"
 short: "OAVS"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20230101/it/xml/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20230101-it-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20230901/it/xml/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20230901-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione per la vecchiaia e per i superstiti
 
 (OAVS)[^1]
 
-del 31 ottobre 1947 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
+del 31 ottobre 1947 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -604,7 +604,7 @@ I contributi devono essere versati in ogni caso:
 
 <sup>1</sup> Alle persone che potevano ritenere in buona fede di non dovere i contributi loro reclamati può essere condonato tutto il debito o parte di esso, quando il pagamento dei contributi costituisca per esse un onere troppo grave avuto riguardo alle loro condizioni economiche.
 
-<sup>2</sup> Il condono è accordato dalla cassa di compensazione a domanda scritta della persona tenuta a pagare i contributi arretrati. La domanda dev’essere motivata e presentata alla cassa di compensazione entro 20 giorni dalla notificazione dell’ordine di pagamento. È riservato il capoverso 3.
+<sup>2</sup> Il condono è accordato dalla cassa di compensazione a domanda scritta della persona tenuta a pagare i contributi arretrati. La domanda dev’essere motivata e presentata alla cassa di compensazione entro 30 giorni dalla notificazione dell’ordine di pagamento. È riservato il capoverso 3.
 
 <sup>3</sup> Se le condizioni indicate nel capoverso 1 sono adempite in modo evidente, la cassa di compensazione può accordare il condono anche di moto proprio.
 
@@ -1881,59 +1881,59 @@ Nel sistema d’informazione nell’ambito dell’assoggettamento assicurativo s
 
 ###### Art. 144[^437] Controllo dei conti e dei pagamenti
 
-La cassa di compensazione comunica a ogni persona tenuta a pagare i contributi e a regolare i conti con essa il relativo numero d’identificazione delle imprese o numero amministrativo, oppure le attribuisce un numero di conteggio. La cassa di compensazione tiene un registro di queste persone.
+La cassa di compensazione comunica a ogni persona tenuta a pagare i contributi e a regolare i conti con essa il relativo numero d’identificazione delle imprese o numero amministrativo, oppure le attribuisce un numero di conteggio. La cassa di compensazione tiene un registro di queste persone.[^438]
 
 ### II. ...
 
-###### Art. 145 e 146[^438]
+###### Art. 145 e 146[^439]
 
 ### III. Movimento di fondi delle casse di compensazione
 
 ###### Art. 147 Regola
 
-<sup>1</sup> Il traffico dei pagamenti delle casse di compensazione deve essere fatto, per quanto possibile, mediante girata su un conto postale o bancario.[^439]
+<sup>1</sup> Il traffico dei pagamenti delle casse di compensazione deve essere fatto, per quanto possibile, mediante girata su un conto postale o bancario.[^440]
 
 <sup>2</sup> Le casse di compensazione possono disporre di denaro liquido soltanto nella misura necessaria per coprire le spese minute.
 
-###### Art. 148[^440] Consegna degli importi disponibili
+###### Art. 148[^441] Consegna degli importi disponibili
 
 Le casse di compensazione versano ogni giorno all’UCC, in importi arrotondati, i contributi sociali riscossi in virtù del diritto federale. L’Ufficio federale emana le istruzioni sulle modalità del movimento di fondi, d’intesa con l’UCC.
 
-###### Art. 148<sup>bis</sup>[^441] Registro sul movimento di fondi
+###### Art. 148<sup>bis</sup>[^442] Registro sul movimento di fondi
 
 Le casse di compensazione tengono un registro sulla determinazione delle loro disponibilità e sugli importi versati all’UCC.
 
-###### Art. 149[^442] Fabbisogno in denaro
+###### Art. 149[^443] Fabbisogno in denaro
 
 <sup>1</sup> L’UCC mette a disposizione delle casse di compensazione, in tempo utile, mediante un importo arrotondato, le somme necessarie al pagamento principale delle rendite.
 
 <sup>2</sup> Le casse di compensazione che necessitano di somme supplementari per il pagamento di altre prestazioni fondate sul diritto federale, devono inoltrare richiesta all’UCC.
 
-###### Art. 149<sup>bis</sup>[^443] Mutui
+###### Art. 149<sup>bis</sup>[^444] Mutui
 
 Se si avverano circostanze particolari, alle casse di compensazione possono essere concessi per la momentanea copertura delle spese di amministrazione mutui prelevati dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti. Le relative domande devono essere indirizzate all’Ufficio federale. Detto Ufficio può subordinare il suo consenso a determinate condizioni ed esigere garanzie.
 
 ### IV. Contabilità delle casse di compensazione
 
-###### Art. 150[^444] Norma
+###### Art. 150[^445] Norma
 
 La contabilità delle casse di compensazione riguardante l’assicurazione per la vecchiaia e per i superstiti deve indicare tutti i movimenti relativi ai regolamenti dei conti e dei pagamenti nonché quelli del conto d’esercizio e, in ogni momento, lo stato dei crediti e dei debiti della cassa di compensazione. Per i contributi e le prestazioni non sono necessari né ratei o risconti né accantonamenti.
 
-###### Art. 151[^445]
+###### Art. 151[^446]
 
-###### Art. 152[^446] Conti correnti
+###### Art. 152[^447] Conti correnti
 
 <sup>1</sup> Le casse di compensazione tengono un conto contributi per ogni persona obbligata a pagare i contributi e che regola i conti con esse.
 
 <sup>2</sup> Il conto contributi deve indicare se la persona tenuta a pagare i contributi ha adempito l’obbligo di regolare i conti e i pagamenti nonché quali sono i suoi crediti o debiti verso la cassa.
 
-###### Art. 153[^447]
+###### Art. 153[^448]
 
-###### Art. 154[^448] Piano contabile e prescrizioni sulla tenuta dei conti
+###### Art. 154[^449] Piano contabile e prescrizioni sulla tenuta dei conti
 
 L’Ufficio federale fissa, d’intesa con l’UCC, il piano dei conti per la contabilità delle casse di compensazione ed emana le necessarie istruzioni sulla tenuta dei conti.
 
-###### Art. 155[^449] Bilancio e conto d’esercizio
+###### Art. 155[^450] Bilancio e conto d’esercizio
 
 Le casse di compensazione devono presentare all’UCC, entro il 20 del mese successivo, un bilancio mensile con il conto d’esercizio e, entro il 20 febbraio dell’anno seguente, un bilancio e un conto d’esercizio annui comprendenti i bilanci e i conti d’esercizio mensili per i mesi da gennaio a dicembre.
 
@@ -1947,24 +1947,24 @@ Le casse di compensazione devono presentare all’UCC, entro il 20 del mese succ
 
 ## K. Copertura delle spese di amministrazione
 
-###### Art. 157[^450] Aliquote massime dei contributi alle spese di amministrazione
+###### Art. 157[^451] Aliquote massime dei contributi alle spese di amministrazione
 
 Il DFI fissa, per tutte le casse di compensazione, su proposta della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità, le aliquote massime dei contributi alle spese di amministrazione dovuti dai datori di lavoro, dalle persone che esercitano un’attività lucrativa indipendente, dai lavoratori i cui datori di lavoro non sono tenuti a pagare i contributi e dalle persone che non esercitano un’attività lucrativa.
 
-###### Art. 158[^451] Sussidi del Fondo di compensazione per le spese di amministrazione delle casse di compensazione
+###### Art. 158[^452] Sussidi del Fondo di compensazione per le spese di amministrazione delle casse di compensazione
 
 <sup>1</sup> Alle casse di compensazione sono accordati sussidi per le spese di amministrazione prelevati dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti.
 
 <sup>2</sup> Su proposta della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità, il DFI stabilisce le condizioni del diritto ai sussidi e le modalità di calcolo dei medesimi.
 
-###### Art. 158<sup>bis</sup>[^452] Sussidi del Fondo di compensazione per i calcoli anticipati della rendita di vecchiaia, per l’incasso e per le procedure di risarcimento del danno
+###### Art. 158<sup>bis</sup>[^453] Sussidi del Fondo di compensazione per i calcoli anticipati della rendita di vecchiaia, per l’incasso e per le procedure di risarcimento del danno
 
 <sup>1</sup>
 
 Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti rimborsa alle casse di compensazione:
 
 - a. 110 franchi per ogni calcolo anticipato della rendita di vecchiaia secondo l’articolo 58;
-- b. 80 franchi per ogni domanda di continuazione ai sensi dell’articolo 88 LEF[^453];
+- b. 80 franchi per ogni domanda di continuazione ai sensi dell’articolo 88 LEF[^454];
 - c. 700 franchi per ogni richiesta di risarcimento del danno secondo l’articolo 52 capoverso 1 LAVS fatta valere nei confronti di uno o più datori di lavoro tenuti al risarcimento; l’indennità non è versata per i casi risolti mediante transazione.
 
 <sup>2</sup> L’Ufficio federale delle assicurazioni sociali è incaricato dell’esecuzione e del controllo.
@@ -1973,7 +1973,7 @@ Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i supersti
 
 ### I. Revisione delle casse
 
-###### Art. 159[^454] Regola
+###### Art. 159[^455] Regola
 
 Conformemente all’articolo 68 capoverso 1 LAVS, le casse di compensazione devono essere controllate due volte l’anno mediante revisioni. La prima revisione dev’essere fatta nel corso dell’anno di esercizio, la seconda dopo la chiusura dell’anno di esercizio.
 
@@ -1989,29 +1989,29 @@ Conformemente all’articolo 68 capoverso 1 LAVS, le casse di compensazione devo
 
 <sup>2</sup> Le agenzie che non sono della categoria indicata nel capoverso 1, ma che non adempiono soltanto i compiti enumerati nell’articolo 116 capoverso 1, devono essere controllate sul posto almeno una volta l’anno. L’estensione della revisione va adeguata ai compiti affidati alle singole agenzie.
 
-<sup>3</sup> Le agenzie che adempiono unicamente i compiti enumerati nell’articolo 116 capoverso 1 devono essere controllate almeno una volta ogni tre anni.[^455]
+<sup>3</sup> Le agenzie che adempiono unicamente i compiti enumerati nell’articolo 116 capoverso 1 devono essere controllate almeno una volta ogni tre anni.[^456]
 
 <sup>4</sup> Previa approvazione dell’Ufficio federale, le casse di compensazione decidono se i capoversi 1 a 3 sono applicabili alle singole agenzie.
 
 ### II. Controllo dei datori di lavoro
 
-###### Art. 162[^456] Norma
+###### Art. 162[^457] Norma
 
-<sup>1</sup> Il controllo periodico dei datori di lavoro di cui all’articolo 68 capoverso 2 primo periodo LAVS è effettuato in linea di massima sul posto. L’ufficio di revisione può rinunciare al controllo sul posto, se ha accesso ai dati e ai documenti necessari per via elettronica.[^457]
+<sup>1</sup> Il controllo periodico dei datori di lavoro di cui all’articolo 68 capoverso 2 primo periodo LAVS è effettuato in linea di massima sul posto. L’ufficio di revisione può rinunciare al controllo sul posto, se ha accesso ai dati e ai documenti necessari per via elettronica.[^458]
 
 <sup>2</sup> Se un datore di lavoro passa da una cassa a un’altra, la prima cassa deve vigilare che egli sia controllato per il periodo anteriore al cambiamento di cassa.
 
-<sup>3</sup> Il gerente della cassa ha la responsabilità di ordinare i controlli e di stabilire i periodi di controllo.[^458] A tal fine tiene conto in particolare del risultato dell’ultimo controllo e della valutazione costante dei rischi relativa al datore di lavoro in questione. Il controllo deve essere annunciato in tempo utile al datore di lavoro.[^459]
+<sup>3</sup> Il gerente della cassa ha la responsabilità di ordinare i controlli e di stabilire i periodi di controllo.[^459] A tal fine tiene conto in particolare del risultato dell’ultimo controllo e della valutazione costante dei rischi relativa al datore di lavoro in questione. Il controllo deve essere annunciato in tempo utile al datore di lavoro.[^460]
 
-<sup>4</sup> L’Ufficio federale impartisce alle casse di compensazione istruzioni sulle modalità dei controlli.[^460]
+<sup>4</sup> L’Ufficio federale impartisce alle casse di compensazione istruzioni sulle modalità dei controlli.[^461]
 
-###### Art. 163[^461] Estensione
+###### Art. 163[^462] Estensione
 
 <sup>1</sup> L’Ufficio di revisione deve verificare se il datore di lavoro adempie correttamente i compiti che gli spettano. Il controllo deve estendersi a tutti i documenti che sono necessari per tale verificazione.
 
-<sup>2</sup> Il controllo verte sul periodo di contribuzione non ancora caduto in prescrizione. Esso è effettuato in una misura tale da garantire una verificazione efficace e da permettere l’accertamento di eventuali lacune.[^462]
+<sup>2</sup> Il controllo verte sul periodo di contribuzione non ancora caduto in prescrizione. Esso è effettuato in una misura tale da garantire una verificazione efficace e da permettere l’accertamento di eventuali lacune.[^463]
 
-<sup>3</sup> I verificatori devono limitarsi al controllo. Essi non possono emanare decisioni né impartire ordini. Possono assumere anche funzioni consultive.[^463]
+<sup>3</sup> I verificatori devono limitarsi al controllo. Essi non possono emanare decisioni né impartire ordini. Possono assumere anche funzioni consultive.[^464]
 
 ### III. Uffici di revisione e di controllo
 
@@ -2027,16 +2027,16 @@ Conformemente all’articolo 68 capoverso 1 LAVS, le casse di compensazione devo
 
 Il riconoscimento di uffici di revisione e di controllo è subordinato alle condizioni seguenti:
 
-- a.[^464] le persone che si occupano della revisione delle casse e dei controlli dei datori di lavoro devono conoscere a fondo la tecnica della revisione, la contabilità, le prescrizioni della LPGA e della LAVS e le loro disposizioni d’esecuzione nonché le istruzioni dell’Ufficio federale;
-- b.[^465] le persone che devono eseguire le revisioni e i controlli devono dedicare la loro attività in modo principale a lavori di revisione e, se sono salariate, essere legate da un contratto di lavoro all’ufficio di revisione o, nei casi indicati nell’articolo 164 capoverso 2, alla cassa di compensazione;
-- c.[^466] la revisione è diretta da persone fisiche abilitate a esercitare la funzione di perito revisore conformemente alla legge del 16 dicembre 2005[^467] sui revisori (LSR). Queste persone possono svolgere il mandato per sette esercizi annuali al massimo e rinnovarlo solo dopo un’interruzione di tre anni d’esercizio.
+- a.[^465] le persone che si occupano della revisione delle casse e dei controlli dei datori di lavoro devono conoscere a fondo la tecnica della revisione, la contabilità, le prescrizioni della LPGA e della LAVS e le loro disposizioni d’esecuzione nonché le istruzioni dell’Ufficio federale;
+- b.[^466] le persone che devono eseguire le revisioni e i controlli devono dedicare la loro attività in modo principale a lavori di revisione e, se sono salariate, essere legate da un contratto di lavoro all’ufficio di revisione o, nei casi indicati nell’articolo 164 capoverso 2, alla cassa di compensazione;
+- c.[^467] la revisione è diretta da persone fisiche abilitate a esercitare la funzione di perito revisore conformemente alla legge del 16 dicembre 2005[^468] sui revisori (LSR). Queste persone possono svolgere il mandato per sette esercizi annuali al massimo e rinnovarlo solo dopo un’interruzione di tre anni d’esercizio.
 
 <sup>2</sup>
 
 Gli uffici di revisione esterni, per quanto non si tratti di servizi di controllo cantonali, devono adempire inoltre le condizioni seguenti:
 
-- a.[^468] sono imprese di revisione abilitate a esercitare la funzione di perito revisore conformemente alla LSR;
-- b.[^469] per la revisione delle casse, devono provare di essere stati incaricati della revisione di almeno tre casse di compensazione o agenzie ai sensi dell’articolo 161 capoverso 1 e, per i controlli dei datori di lavoro, del controllo di almeno dieci datori di lavoro l’anno; l’Ufficio federale può autorizzare eccezioni, a condizione che l’ufficio di revisione provi altrimenti la qualità del suo lavoro;
+- a.[^469] sono imprese di revisione abilitate a esercitare la funzione di perito revisore conformemente alla LSR;
+- b.[^470] per la revisione delle casse, devono provare di essere stati incaricati della revisione di almeno tre casse di compensazione o agenzie ai sensi dell’articolo 161 capoverso 1 e, per i controlli dei datori di lavoro, del controllo di almeno dieci datori di lavoro l’anno; l’Ufficio federale può autorizzare eccezioni, a condizione che l’ufficio di revisione provi altrimenti la qualità del suo lavoro;
 - c. essi devono impegnarsi ad annunciare all’Ufficio federale le attività esercitate oltre alla revisione e ai controlli e, volta per volta, gli eventuali cambiamenti;
 - d. essi devono impegnarsi a mettere tutti i documenti a disposizione dell’Ufficio federale e a fornire a questo tutte le informazioni necessarie per il controllo dell’adempimento delle condizioni del riconoscimento.
 
@@ -2077,7 +2077,7 @@ Quando essi hanno ragioni di dubitare che esista questa indipendenza, gli uffici
 
 <sup>3</sup> I rapporti di revisione e di controllo devono essere firmati dal revisore e, per gli uffici di revisione esterni, dalle persone rappresentanti l’ufficio di revisione o di controllo.
 
-<sup>4</sup> I rapporti di revisione devono essere trasmessi in due copie all’Ufficio federale entro un termine da fissarsi da quest’ultimo. Altri duplicati devono essere inviati direttamente alla cassa di compensazione e alle loro associazioni fondatrici. I rapporti di controllo devono essere inviati alle casse di compensazione.[^470]
+<sup>4</sup> I rapporti di revisione devono essere trasmessi in due copie all’Ufficio federale entro un termine da fissarsi da quest’ultimo. Altri duplicati devono essere inviati direttamente alla cassa di compensazione e alle loro associazioni fondatrici. I rapporti di controllo devono essere inviati alle casse di compensazione.[^471]
 
 ###### Art. 170 Tariffa
 
@@ -2085,9 +2085,9 @@ Quando essi hanno ragioni di dubitare che esista questa indipendenza, gli uffici
 
 <sup>2</sup> Le spese di revisione delle casse e di controllo dei datori di lavoro sono considerate come spese di amministrazione delle casse di compensazione.
 
-<sup>3</sup> Laddove, con un comportamento contrario ai suoi obblighi, il datore di lavoro complica l’esecuzione di un controllo, segnatamente allorché non iscrive i salari e altre indicazioni richieste ai sensi dell’articolo 143 capoverso 2 OAVS, o procede a dette iscrizioni soltanto in modo incompleto, o se tenta di sottrarsi al controllo, la cassa di compensazione può addossargli le spese supplementari cui essa va incontro.[^471]
+<sup>3</sup> Laddove, con un comportamento contrario ai suoi obblighi, il datore di lavoro complica l’esecuzione di un controllo, segnatamente allorché non iscrive i salari e altre indicazioni richieste ai sensi dell’articolo 143 capoverso 2 OAVS, o procede a dette iscrizioni soltanto in modo incompleto, o se tenta di sottrarsi al controllo, la cassa di compensazione può addossargli le spese supplementari cui essa va incontro.[^472]
 
-### IV. Revisioni complementari e controlli[^472]
+### IV. Revisioni complementari e controlli[^473]
 
 ###### Art. 171
 
@@ -2097,7 +2097,7 @@ Quando essi hanno ragioni di dubitare che esista questa indipendenza, gli uffici
 
 ## M. ...
 
-###### Art. 172 e 173[^473]
+###### Art. 172 e 173[^474]
 
 ## N. Ufficio centrale di compensazione
 
@@ -2105,24 +2105,24 @@ Quando essi hanno ragioni di dubitare che esista questa indipendenza, gli uffici
 
 <sup>1</sup>
 
-All’UCC incombono, oltre a quelli indicati nell’articolo 71 LAVS e negli articoli 133<sup>bis</sup>, 134<sup>ter</sup>–134<sup>quinquies</sup>, 149, 154 e 171 della presente ordinanza, i compiti seguenti:[^474]
+All’UCC incombono, oltre a quelli indicati nell’articolo 71 LAVS e negli articoli 133<sup>bis</sup>, 134<sup>ter</sup>–134<sup>quinquies</sup>, 149, 154 e 171 della presente ordinanza, i compiti seguenti:[^475]
 
-- a.[^475] ...
-- b.[^476] ...
-- c.[^477] riunire i conti individuali di un assicurato al verificarsi dell’evento assicurato;
-- d.[^478] trarre dagli annunci fatti[^479] in conformità dell’articolo 140 capoverso 2 e dal registro delle prestazioni correnti le informazioni necessarie richieste dall’Ufficio federale;
-- e.[^480] ricevere in consegna gli avvisi di morte inviati dagli uffici dello stato civile e inoltrarli alla cassa di compensazione, se gli avvisi riguardano i beneficiari di prestazioni che sono iscritti nel registro centrale;
-- f.[^481] gestire un registro centrale di tutti i beneficiari di prestazioni complementari che non riscuotono una rendita AVS o AI;
-- g.[^482] confrontare i dati secondo l’articolo 93 LAVS;
-- h.[^483] gestire il servizio di pseudonimizzazione di cui all’articolo 31 capoverso 1 lettera c della legge federale del 18 marzo 2016[^484] sulla registrazione delle malattie tumorali.
+- a.[^476] ...
+- b.[^477] ...
+- c.[^478] riunire i conti individuali di un assicurato al verificarsi dell’evento assicurato;
+- d.[^479] trarre dagli annunci fatti[^480] in conformità dell’articolo 140 capoverso 2 e dal registro delle prestazioni correnti le informazioni necessarie richieste dall’Ufficio federale;
+- e.[^481] ricevere in consegna gli avvisi di morte inviati dagli uffici dello stato civile e inoltrarli alla cassa di compensazione, se gli avvisi riguardano i beneficiari di prestazioni che sono iscritti nel registro centrale;
+- f.[^482] gestire un registro centrale di tutti i beneficiari di prestazioni complementari che non riscuotono una rendita AVS o AI;
+- g.[^483] confrontare i dati secondo l’articolo 93 LAVS;
+- h.[^484] gestire il servizio di pseudonimizzazione di cui all’articolo 31 capoverso 1 lettera c della legge federale del 18 marzo 2016[^485] sulla registrazione delle malattie tumorali.
 
-<sup>1bis</sup> L’UCC confronta i dati dell’assicurazione contro la disoccupazione forniti dalla Segreteria di Stato dell’economia (SECO) entro il 31 marzo dell’anno successivo al periodo di conteggio con quelli forniti dalle casse di compensazione. Nell’anno successivo al periodo di conteggio, trasmette ogni mese alla SECO i dati risultanti dal confronto, la prima volta entro il 15 aprile e l’ultima volta entro il 15 novembre.[^485]
+<sup>1bis</sup> L’UCC confronta i dati dell’assicurazione contro la disoccupazione forniti dalla Segreteria di Stato dell’economia (SECO) entro il 31 marzo dell’anno successivo al periodo di conteggio con quelli forniti dalle casse di compensazione. Nell’anno successivo al periodo di conteggio, trasmette ogni mese alla SECO i dati risultanti dal confronto, la prima volta entro il 15 aprile e l’ultima volta entro il 15 novembre.[^486]
 
-<sup>2</sup> ...[^486]
+<sup>2</sup> ...[^487]
 
 <sup>3</sup> L’UCC stende ogni anno un rapporto particolareggiato sull’adempimento dei compiti che a esso incombono in virtù del primo capoverso e lo trasmette all’Ufficio federale.
 
-###### Art. 175[^487] Organizzazione
+###### Art. 175[^488] Organizzazione
 
 L’UCC è sottoposto al DFF. Questo ne disciplina l’organizzazione interna.
 
@@ -2130,29 +2130,29 @@ L’UCC è sottoposto al DFF. Questo ne disciplina l’organizzazione interna.
 
 ###### Art. 176 DFI e Ufficio federale
 
-<sup>1</sup> Il DFI è incaricato di eseguire i compiti che in conformità dell’articolo 76 LPGA e dell’articolo 72 LAVS incombono al Consiglio federale.[^488] Esso può affidare determinati compiti all’Ufficio federale, perché li disbrighi direttamente.
+<sup>1</sup> Il DFI è incaricato di eseguire i compiti che in conformità dell’articolo 76 LPGA e dell’articolo 72 LAVS incombono al Consiglio federale.[^489] Esso può affidare determinati compiti all’Ufficio federale, perché li disbrighi direttamente.
 
-<sup>2</sup> L’Ufficio federale può, in generale e nei casi particolari, impartire ai servizi incaricati dell’applicazione dell’assicurazione istruzioni che ne garantiscano l’uniformità.[^489]
+<sup>2</sup> L’Ufficio federale può, in generale e nei casi particolari, impartire ai servizi incaricati dell’applicazione dell’assicurazione istruzioni che ne garantiscano l’uniformità.[^490]
 
-<sup>3</sup> ...[^490]
+<sup>3</sup> ...[^491]
 
-<sup>4</sup> L’Ufficio federale disciplina la collaborazione tra le casse di compensazione e l’UCC e provvede all’impiego razionale delle installazioni tecniche. Le prescrizioni concernenti l’organizzazione e l’attività dell’UCC sono emanate d’intesa con l’Amministrazione federale delle finanze.[^491]
+<sup>4</sup> L’Ufficio federale disciplina la collaborazione tra le casse di compensazione e l’UCC e provvede all’impiego razionale delle installazioni tecniche. Le prescrizioni concernenti l’organizzazione e l’attività dell’UCC sono emanate d’intesa con l’Amministrazione federale delle finanze.[^492]
 
-<sup>5</sup> ...[^492]
+<sup>5</sup> ...[^493]
 
 ###### Art. 177 Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-<sup>1</sup> I membri della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità[^493] sono nominati per un periodo di quattro anni.
+<sup>1</sup> I membri della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità[^494] sono nominati per un periodo di quattro anni.
 
 <sup>2</sup> La Commissione stabilisce il suo regolamento.
 
 <sup>3</sup> L’Ufficio federale assume l’ufficio di segretariato della Commissione.
 
-###### Art. 178[^494] Rapporti di gestione delle casse di compensazione
+###### Art. 178[^495] Rapporti di gestione delle casse di compensazione
 
-Le casse di compensazione devono presentare ogni anno all’Ufficio federale, in conformità delle istruzioni da esso impartite, un rapporto di gestione. ...[^495]
+Le casse di compensazione devono presentare ogni anno all’Ufficio federale, in conformità delle istruzioni da esso impartite, un rapporto di gestione. ...[^496]
 
-###### Art. 179[^496] Eliminazione dei difetti
+###### Art. 179[^497] Eliminazione dei difetti
 
 Le casse di compensazione devono eliminare i difetti rilevati entro un termine adeguato. Se una cassa di compensazione non ottempera a tale dovere, l’Ufficio federale le assegna un termine supplementare.
 
@@ -2168,43 +2168,43 @@ Le casse di compensazione devono eliminare i difetti rilevati entro un termine a
 
 # Capo quinto: ...
 
-###### Art. 181 a 199[^497]
+###### Art. 181 a 199[^498]
 
 # Capo sesto: Contenzioso
 
-###### Art. 200[^498] Competenze particolari
+###### Art. 200[^499] Competenze particolari
 
 Se un ricorrente assicurato obbligatoriamente è domiciliato all’estero, l’autorità competente a giudicare il ricorso è il tribunale delle assicurazioni del Cantone in cui ha sede il datore di lavoro dell’assicurato.
 
-###### Art. 200<sup>bis</sup> [^499]
+###### Art. 200<sup>bis</sup> [^500]
 
-###### Art. 201[^500] Competenze delle autorità in materia di ricorso
+###### Art. 201[^501] Competenze delle autorità in materia di ricorso
 
-<sup>1</sup> L’Ufficio federale, le casse di compensazione e gli uffici AI interessati sono autorizzati a impugnare le decisioni dei tribunali cantonali delle assicurazioni al Tribunale federale. L’Ufficio federale e la Cassa svizzera di compensazione sono anche autorizzati a impugnare le decisioni del Tribunale amministrativo federale.[^501]
+<sup>1</sup> L’Ufficio federale, le casse di compensazione e gli uffici AI interessati sono autorizzati a impugnare le decisioni dei tribunali cantonali delle assicurazioni al Tribunale federale. L’Ufficio federale e la Cassa svizzera di compensazione sono anche autorizzati a impugnare le decisioni del Tribunale amministrativo federale.[^502]
 
 <sup>2</sup> Le decisioni sono notificate alle autorità legittimate a ricorrere mediante invio raccomandato.
 
-###### Art. 202[^502]
+###### Art. 202[^503]
 
-###### Art. 203[^503]
+###### Art. 203[^504]
 
-###### Art. 203a[^504]
+###### Art. 203a[^505]
 
-###### Art. 204[^505]
+###### Art. 204[^506]
 
 # Capo settimo: Disposizioni diverse
 
-###### Art. 205[^506] Diffida
+###### Art. 205[^507] Diffida
 
 <sup>1</sup> A chi viola le prescrizioni di ordine e di verificazione previste nella LAVS e nella presente ordinanza, la cassa di compensazione notifica una diffida scritta, con la quale gli addossa una tassa di diffida da 20 a 200 franchi.
 
 <sup>2</sup> Le tasse di diffida sono esigibili dalla data in cui sono state pronunciate e possono formare l’oggetto di una compensazione.
 
-###### Art. 206[^507] Impiego delle tasse di diffida, delle multe d’ordine, degli interessi di mora e dei supplementi
+###### Art. 206[^508] Impiego delle tasse di diffida, delle multe d’ordine, degli interessi di mora e dei supplementi
 
 Il provento delle tasse di diffida, delle multe d’ordine e un quinto degli interessi di mora e dei supplementi secondo l’articolo 14<sup>bis</sup> LAVS va a favore delle casse di compensazione e serve a coprire le spese di amministrazione.
 
-###### Art. 207[^508] Prescrizione
+###### Art. 207[^509] Prescrizione
 
 Le infrazioni alle prescrizioni d’ordine e di controllo come pure le multe d’ordine si prescrivono in un anno a contare dal giorno in cui sono state commesse, rispettivamente dal giorno in cui il provvedimento è divenuto esecutivo. La prescrizione della multa è interrotta da ogni atto diretto all’esecuzione.
 
@@ -2214,99 +2214,99 @@ I gerenti delle casse di compensazione sono obbligati a denunciare all’istanza
 
 ###### Art. 209 Obbligo di informazione
 
-<sup>1</sup> Le casse di compensazione e i datori di lavoro devono permettere agli uffici di revisione o di controllo di esaminare i loro registri e documenti e fornire a essi tutte le informazioni necessarie per l’adempimento dei loro compiti di revisione e di controllo.[^509]
+<sup>1</sup> Le casse di compensazione e i datori di lavoro devono permettere agli uffici di revisione o di controllo di esaminare i loro registri e documenti e fornire a essi tutte le informazioni necessarie per l’adempimento dei loro compiti di revisione e di controllo.[^510]
 
 <sup>2</sup> Le persone che esercitano un’attività lucrativa indipendente, le persone che non esercitano un’attività lucrativa e i salariati i cui datori di lavoro non sono obbligati a pagare i contributi sono tenuti a fornire alle casse di compensazione informazioni conformi alla verità per quanto ciò sia necessario per l’applicazione dell’assicurazione per la vecchiaia e per i superstiti.
 
-<sup>3</sup> Le casse di compensazione, i datori di lavoro, tutte le altre persone e gli uffici incaricati dell’esecuzione della LAVS e del controllo della stessa, nonché gli assicurati, sono obbligati a fornire all’Ufficio federale tutte le informazioni, e a inviare allo stesso, in visione, tutti gli atti necessari per l’esercizio della vigilanza.[^510]
+<sup>3</sup> Le casse di compensazione, i datori di lavoro, tutte le altre persone e gli uffici incaricati dell’esecuzione della LAVS e del controllo della stessa, nonché gli assicurati, sono obbligati a fornire all’Ufficio federale tutte le informazioni, e a inviare allo stesso, in visione, tutti gli atti necessari per l’esercizio della vigilanza.[^511]
 
-###### Art. 209<sup>bis</sup>[^511] Vertenze concernenti la comunicazione di dati
+###### Art. 209<sup>bis</sup>[^512] Vertenze concernenti la comunicazione di dati
 
 L’Ufficio federale statuisce in materia di vertenze concernenti la comunicazione dei dati conformemente all’articolo 50*a* LAVS mediante decisione.
 
-###### Art. 209<sup>ter</sup>[^512] Spese di comunicazione e di pubblicazione di dati
+###### Art. 209<sup>ter</sup>[^513] Spese di comunicazione e di pubblicazione di dati
 
-<sup>1</sup> Nei casi di cui all’articolo 50*a* capoverso 4 LAVS, è riscosso un emolumento se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli 14 e 16 dell’ordinanza del 10 settembre 1969[^513] sulle tasse e spese nella procedura amministrativa.
+<sup>1</sup> Nei casi di cui all’articolo 50*a* capoverso 4 LAVS, è riscosso un emolumento se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli 14 e 16 dell’ordinanza del 10 settembre 1969[^514] sulle tasse e spese nella procedura amministrativa.
 
 <sup>2</sup> Per le pubblicazioni di cui all’articolo 50*a* capoverso 3 LAVS è riscosso un emolumento a copertura delle spese.
 
 <sup>3</sup> L’emolumento può essere ridotto o condonato in caso di indigenza dell’assoggettato o per altri gravi motivi.
 
-###### Art. 210[^514] Moduli
+###### Art. 210[^515] Moduli
 
 <sup>1</sup> L’Ufficio federale ordina l’uso di determinati moduli ufficiali e provvede alla loro edizione. Esso può prescrivere l’uso di altri moduli uniformi.
 
-<sup>2</sup> ...[^515]
+<sup>2</sup> ...[^516]
 
-###### Art. 211[^516] Affrancatura in blocco
+###### Art. 211[^517] Affrancatura in blocco
 
 <sup>1</sup> L’affrancatura in blocco comprende le tasse ed i diritti per gli invii postali e versamenti interni delle casse di compensazione e dell’UCC. Essa può essere estesa anche ad altri organi, come pure agli invii postali e versamenti delle casse di compensazione concernenti i compiti che sono loro conferiti secondo l’articolo 63 capoverso 4 LAVS.
 
-<sup>2</sup> L’ufficio federale, d’intesa con l’unità aziendale Postfinance della Posta Svizzera, prescrive i particolari d’applicazione.[^517]
+<sup>2</sup> L’ufficio federale, d’intesa con l’unità aziendale Postfinance della Posta Svizzera, prescrive i particolari d’applicazione.[^518]
 
-<sup>3</sup> Gli abusi sono puniti, come l’elusione della tassa, in conformità dell’articolo 62 della legge federale del 2 ottobre 1924[^518] sul servizio delle poste.
+<sup>3</sup> Gli abusi sono puniti, come l’elusione della tassa, in conformità dell’articolo 62 della legge federale del 2 ottobre 1924[^519] sul servizio delle poste.
 
-###### Art. 211<sup>bis</sup>[^519] Impiego di mezzi del Fondo di compensazione AVS per l’informazione degli assicurati
+###### Art. 211<sup>bis</sup>[^520] Impiego di mezzi del Fondo di compensazione AVS per l’informazione degli assicurati
 
 <sup>1</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti contribuisce finanziariamente alla realizzazione di campagne informative d’importanza nazionale. L’Ufficio federale provvede all’ideazione e al coordinamento di tali campagne. A tal fine, può farsi assistere da organizzazioni esterne.
 
 <sup>2</sup> L’ammontare dei contributi devoluti a favore delle campagne informative dipende dalla natura e dall’importanza del progetto in questione.
 
-<sup>3</sup> Il DFI approva l’importo da devolvere alle campagne informative. Il consiglio di amministrazione di compenswiss (Fondi di compensazione AVS/AI/IPG) è previamente consultato.[^520]
+<sup>3</sup> Il DFI approva l’importo da devolvere alle campagne informative. Il consiglio di amministrazione di compenswiss (Fondi di compensazione AVS/AI/IPG) è previamente consultato.[^521]
 
-###### Art. 211<sup>ter</sup>[^521] Esecuzione della procedura di conteggio semplificata
+###### Art. 211<sup>ter</sup>[^522] Esecuzione della procedura di conteggio semplificata
 
-<sup>1</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti accorda alle casse di compensazione contributi per le spese iniziali legate all’introduzione della procedura di conteggio semplificata secondo gli articoli 2 e 3 LLN[^522]. L’Ufficio federale provvede all’ideazione e al coordinamento.
+<sup>1</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti accorda alle casse di compensazione contributi per le spese iniziali legate all’introduzione della procedura di conteggio semplificata secondo gli articoli 2 e 3 LLN[^523]. L’Ufficio federale provvede all’ideazione e al coordinamento.
 
 <sup>2</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti accorda alle casse di compensazione sussidi forfetari alle spese di amministrazione per l’esecuzione della procedura di conteggio semplificata secondo gli articoli 2 e 3 LLN. Per i datori di lavoro che applicano la procedura di conteggio semplificata, il sussidio forfetario copre le spese di amministrazione che, nonostante una gestione razionale, non possono essere finanziate dai contributi alle spese di amministrazione. L’Ufficio federale provvede all’ideazione e al coordinamento dei sussidi.
 
-<sup>3</sup> In caso di aumento dei sussidi forfetari di cui al capoverso 2, l’importo da devolvere sottostà all’approvazione del DFI.[^523]
+<sup>3</sup> In caso di aumento dei sussidi forfetari di cui al capoverso 2, l’importo da devolvere sottostà all’approvazione del DFI.[^524]
 
-###### Art. 211<sup>quater</sup>[^524] Indennità per spese di esecuzione irrecuperabili
+###### Art. 211<sup>quater</sup>[^525] Indennità per spese di esecuzione irrecuperabili
 
-<sup>1</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti rimborsa alle casse di compensazione le spese di esecuzione anticipate conformemente all’articolo 68 LEF[^525] se il debitore non le paga ed è stato rilasciato un attestato di carenza di beni.
+<sup>1</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti rimborsa alle casse di compensazione le spese di esecuzione anticipate conformemente all’articolo 68 LEF[^526] se il debitore non le paga ed è stato rilasciato un attestato di carenza di beni.
 
 <sup>2</sup> L’Ufficio federale delle assicurazioni sociali è incaricato dell’esecuzione e del controllo.
 
-###### Art. 212[^526] Controllo periodico
+###### Art. 212[^527] Controllo periodico
 
-<sup>1</sup> L’Ufficio federale esamina periodicamente le basi tecniche dell’assicurazione. Le direttive applicabili a tale scopo soggiacciono all’approvazione di una sottocommissione della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità.[^527]
+<sup>1</sup> L’Ufficio federale esamina periodicamente le basi tecniche dell’assicurazione. Le direttive applicabili a tale scopo soggiacciono all’approvazione di una sottocommissione della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità.[^528]
 
 <sup>2</sup> Gli elementi di calcolo sono desunti, in primo luogo, dai dati statistici di cui dispone l’UCC; detti dati saranno elaborati per ordine e secondo le istruzioni dell’Ufficio federale. L’elaborazione può aver luogo secondo il metodo delle indagini saltuarie, eseguite su un quantitativo adeguato di materiale statistico.
 
-###### Art. 212<sup>bis</sup>[^528] Rapporto dell’Ufficio federale
+###### Art. 212<sup>bis</sup>[^529] Rapporto dell’Ufficio federale
 
 L’Ufficio federale stenderà un rapporto su ogni anno di esercizio dell’assicurazione per la vecchiaia e per i superstiti. Questo rapporto sarà pubblicato dopo esser stato approvato dal Consiglio federale.
 
-###### Art. 213[^529]
+###### Art. 213[^530]
 
-###### Art. 214[^530] Indicazione dei fondi nel bilancio dello Stato
+###### Art. 214[^531] Indicazione dei fondi nel bilancio dello Stato
 
 <sup>1</sup> La riserva della Confederazione per l’assicurazione per la vecchiaia, i superstiti e l’invalidità giusta l’articolo 111 LAVS deve figurare nel bilancio dello Stato.
 
 <sup>2</sup> Il fondo è amministrato dal DFF.
 
-# Capo ottavo: Sussidi di costruzione alle case e ad altre istituzioni per le persone anziane[^531]
+# Capo ottavo: Sussidi di costruzione alle case e ad altre istituzioni per le persone anziane[^532]
 
-###### Art. 215 a 219[^532]
+###### Art. 215 a 219[^533]
 
-###### Art. 220[^533]
+###### Art. 220[^534]
 
-###### Art. 221[^534] Restituzione dei sussidi
+###### Art. 221[^535] Restituzione dei sussidi
 
-<sup>1</sup> I sussidi devono essere restituiti integralmente, quando le costruzioni per cui essi furono erogati sono alienate dallo scopo a cui erano destinate, o sono trasferite a un soggetto giuridico che non è di utilità pubblica, prima che siano trascorsi 25 anni dal pagamento finale[^535].
+<sup>1</sup> I sussidi devono essere restituiti integralmente, quando le costruzioni per cui essi furono erogati sono alienate dallo scopo a cui erano destinate, o sono trasferite a un soggetto giuridico che non è di utilità pubblica, prima che siano trascorsi 25 anni dal pagamento finale[^536].
 
 <sup>2</sup> La restituzione deve essere richiesta dall’Ufficio federale entro cinque anni dall’alienazione.
 
-<sup>3</sup> Per l’importo da restituire, a favore della Confederazione, esiste un diritto legale di pegno senza iscrizione nel registro fondiario e posto[^536] dopo le ipoteche legali esistenti.
+<sup>3</sup> Per l’importo da restituire, a favore della Confederazione, esiste un diritto legale di pegno senza iscrizione nel registro fondiario e posto[^537] dopo le ipoteche legali esistenti.
 
-# Capo nono:[^537] Aiuti finanziari per la promozione dell’assistenza alle persone anziane[^538]
+# Capo nono:[^538] Aiuti finanziari per la promozione dell’assistenza alle persone anziane[^539]
 
-###### Art. 222[^539] Beneficiari
+###### Art. 222[^540] Beneficiari
 
 <sup>1</sup>
 
-Hanno diritto agli aiuti finanziari secondo l’articolo 3 capoverso 1 della legge del 5 ottobre 1990[^540] sui sussidi le organizzazioni private di utilità pubblica attive a livello nazionale che:[^541]
+Hanno diritto agli aiuti finanziari secondo l’articolo 3 capoverso 1 della legge del 5 ottobre 1990[^541] sui sussidi le organizzazioni private di utilità pubblica attive a livello nazionale che:[^542]
 
 - a. si dedicano essenzialmente all’aiuto alla vecchiaia;
 - b. organizzano corsi di perfezionamento per il personale ausiliario operante nell’ambito dell’aiuto alla vecchiaia;
@@ -2314,9 +2314,9 @@ Hanno diritto agli aiuti finanziari secondo l’articolo 3 capoverso 1 della leg
 
 <sup>2</sup> L’Ufficio federale stipula con le organizzazioni ai sensi del capoverso 1 contratti di prestazioni della durata massima di quattro anni in cui sono definiti gli obiettivi da raggiungere e le prestazioni computabili.
 
-<sup>3</sup> L’assicurazione partecipa agli aiuti finanziari versati dall’assicurazione per l’invalidità alle organizzazioni private d’aiuto agli invalidi secondo gli articoli 108–110 OAI[^542], se queste organizzazioni forniscono in misura rilevante prestazioni in favore delle persone che hanno subito un danno alla salute dopo aver raggiunto l’età di pensionamento. L’ammontare della partecipazione dell’assicurazione è stabilito in funzione delle prestazioni effettivamente fornite a questa categoria di persone.[^543]
+<sup>3</sup> L’assicurazione partecipa agli aiuti finanziari versati dall’assicurazione per l’invalidità alle organizzazioni private d’aiuto agli invalidi secondo gli articoli 108–110 OAI[^543], se queste organizzazioni forniscono in misura rilevante prestazioni in favore delle persone che hanno subito un danno alla salute dopo aver raggiunto l’età di pensionamento. L’ammontare della partecipazione dell’assicurazione è stabilito in funzione delle prestazioni effettivamente fornite a questa categoria di persone.[^544]
 
-###### Art. 223[^544] Versamento degli aiuti finanziari
+###### Art. 223[^545] Versamento degli aiuti finanziari
 
 <sup>1</sup> Gli aiuti finanziari per i compiti di cui all’articolo 101<sup>bis</sup> capoverso 1 lettere a e b LAVS sono versati in funzione del numero di prestazioni fornite. Per le prestazioni fornite a domicilio o in relazione con il domicilio possono essere versati aiuti finanziari soltanto se le prestazioni sono fornite da volontari.
 
@@ -2326,13 +2326,13 @@ Hanno diritto agli aiuti finanziari secondo l’articolo 3 capoverso 1 della leg
 
 <sup>4</sup> L’Ufficio federale stabilisce le basi di calcolo nei contratti di prestazioni e può subordinare il versamento degli aiuti finanziari a condizioni ed obblighi.
 
-###### Art. 224[^545] Ammontare degli aiuti finanziari
+###### Art. 224[^546] Ammontare degli aiuti finanziari
 
 <sup>1</sup> Gli aiuti finanziari sono versati soltanto per prestazioni appropriate, conformi ai bisogni, efficaci ed economiche. L’ammontare degli aiuti finanziari è fissato in funzione del volume e della portata del campo d’attività dell’organizzazione. Si tiene conto della sua capacità economica e degli oneri che può ragionevolmente sostenere, nonché delle prestazioni finanziarie di terzi.
 
 <sup>2</sup> Sono computati soltanto i costi effettivi. Di regola, gli aiuti finanziari coprono al massimo il 50 per cento dei costi effettivi. Questo limite può essere aumentato fino all’80 per cento in casi eccezionali, se un’organizzazione, in considerazione della sua struttura e dei suoi scopi, ha possibilità di finanziamento limitate e la Confederazione ha un interesse particolare allo svolgimento di un compito.
 
-###### Art. 224<sup>bis</sup>[^546] Importo massimo per il versamento degli aiuti finanziari
+###### Art. 224<sup>bis</sup>[^547] Importo massimo per il versamento degli aiuti finanziari
 
 <sup>1</sup> Il Consiglio federale fissa ogni quattro anni, tenendo conto del rincaro, l’importo massimo annuo per il versamento degli aiuti finanziari alle organizzazioni per l’assistenza alle persone anziane e la partecipazione finanziaria dell’assicurazione alle prestazioni dell’aiuto privato agli invalidi secondo l’articolo 222 capoverso 3.
 
@@ -2340,7 +2340,7 @@ Hanno diritto agli aiuti finanziari secondo l’articolo 3 capoverso 1 della leg
 
 <sup>3</sup> I mandati esterni conferiti per verificare l’appropriatezza, l’economicità e l’efficacia degli aiuti finanziari e per determinare il bisogno sono a carico dell’assicurazione. Sull’arco di quattro anni, i costi non possono superare lo 0,3 per cento del volume complessivo annuo degli aiuti finanziari versati.
 
-###### Art. 224<sup>ter</sup>[^547] Ordine di priorità
+###### Art. 224<sup>ter</sup>[^548] Ordine di priorità
 
 <sup>1</sup>
 
@@ -2355,7 +2355,7 @@ Se i finanziamenti richiesti superano l’importo dei mezzi disponibili, questi 
 
 <sup>2</sup> L’Ufficio federale disciplina i dettagli.
 
-###### Art. 225[^548] Procedura
+###### Art. 225[^549] Procedura
 
 <sup>1</sup> Le organizzazioni che richiedono aiuti finanziari dovranno fornire indicazioni sull’organizzazione, sul programma di attività e sulla situazione finanziaria.
 
@@ -2367,9 +2367,9 @@ Se i finanziamenti richiesti superano l’importo dei mezzi disponibili, questi 
 
 <sup>5</sup> L’organizzazione è tenuta ad informare in qualsiasi momento l’Ufficio federale circa l’impiego degli aiuti finanziari e a garantire agli organi di controllo l’accesso alla contabilità analitica.
 
-# Capo decimo: Disposizioni finali[^549]
+# Capo decimo: Disposizioni finali[^550]
 
-###### Art. 226[^550] Entrata in vigore ed esecuzione
+###### Art. 226[^551] Entrata in vigore ed esecuzione
 
 <sup>1</sup> Con riserva del secondo capoverso, la presente ordinanza entra in vigore il 1° gennaio 1948.
 
@@ -2377,13 +2377,13 @@ Se i finanziamenti richiesti superano l’importo dei mezzi disponibili, questi 
 
 <sup>3</sup> Il DFI è incaricato di eseguire la presente ordinanza. Esso può emanare prescrizioni complementari o delegare tale competenza all’Ufficio federale.
 
-# Disposizione finale della modifica del 17 giugno 1985[^551]
+# Disposizione finale della modifica del 17 giugno 1985[^552]
 
-# Disposizioni finali della modifica del 13 settembre 1995[^552]
+# Disposizioni finali della modifica del 13 settembre 1995[^553]
 
-# Disposizioni finali della modifica del 29 novembre 1995[^553]
+# Disposizioni finali della modifica del 29 novembre 1995[^554]
 
-a. ...[^554]
+a. ...[^555]
 
 b. Conversione delle rendite in corso
 
@@ -2412,47 +2412,47 @@ d. Versamento della rendita da parte del datore di lavoro
 
 <sup>4</sup> I datori di lavoro che versano le rendite ai loro salariati sono autorizzati a trasmettere loro, con lo stesso versamento, senza spese di porto, altre prestazioni periodiche d’assicurazione o di previdenza versate da loro stessi o da un’istituzione d’assicurazione o di previdenza indipendente in rapporto con la loro impresa.
 
-<sup>5</sup> I datori di lavoro hanno il diritto di versare le rendite a un terzo o a un’autorità soltanto se la cassa di compensazione lo ha deciso.[^555]
+<sup>5</sup> I datori di lavoro hanno il diritto di versare le rendite a un terzo o a un’autorità soltanto se la cassa di compensazione lo ha deciso.[^556]
 
 <sup>6</sup> I datori di lavoro possono esigere dalla cassa di compensazione che essa metta mensilmente a loro disposizione, sotto forma di un anticipo senza interessi, i fondi necessari al versamento delle rendite e degli assegni per grandi invalidi.
 
-# Disposizioni finali della modifica del 16 settembre 1996[^556]
+# Disposizioni finali della modifica del 16 settembre 1996[^557]
 
-# Disposizioni finali della modifica del 27 aprile 1998[^557]
+# Disposizioni finali della modifica del 27 aprile 1998[^558]
 
 <sup>1</sup> I contratti di prestazioni ai sensi dell’articolo 224 capoverso 1 devono essere stipulati al più tardi entro la fine del 1999 con organizzazioni aventi già diritto al sussidio al momento dell’entrata in vigore della presente modifica.
 
 <sup>2</sup> Fino all’entrata in vigore dei contratti di prestazioni, al più tardi però entro la fine del 1999, le organizzazioni previste all’articolo 222 capoverso 1 lettera a ricevono sussidi secondo il diritto vigente.
 
-# Disposizione derogatoria per gli anni di contribuzione 2000 e 2001[^558]
+# Disposizione derogatoria per gli anni di contribuzione 2000 e 2001[^559]
 
-# Disposizioni finali della modifica del 1° marzo 2000[^559]
+# Disposizioni finali della modifica del 1° marzo 2000[^560]
 
-# Disposizione finale della modifica del 17 ottobre 2007[^560]
+# Disposizione finale della modifica del 17 ottobre 2007[^561]
 
 <sup>1</sup> Gli articoli 8<sup>bis</sup> e 8<sup>ter</sup> sono applicabili alle prestazioni sociali versate a partire dall’entrata in vigore della presente modifica sulle quali non sono ancora stati riscossi contributi a tale data.
 
 <sup>2</sup> Per la determinazione del reddito di un’attività lucrativa indipendente nell’anno di entrata in vigore della modifica dell’articolo 18 capoverso 1<sup>bis</sup>, possono essere dedotte soltanto le perdite commerciali subite e allibrate in quell’anno e nell’anno immediatamente precedente.
 
-# Disposizioni finali della modifica del 7 novembre 2007[^561]
+# Disposizioni finali della modifica del 7 novembre 2007[^562]
 
 <sup>1</sup> Gli organi incaricati dell’esecuzione, del controllo o della vigilanza nell’ambito delle seguenti assicurazioni sociali utilizzano il numero AVS secondo il diritto anteriore fino al 30 giugno 2008:
 
 - a. l’AVS secondo la LAVS;
-- b. l’assicurazione per l’invalidità secondo la LAI<sup>[^562]</sup>;
-- c. le prestazioni complementari secondo la legge federale del 19 marzo 1965<sup>[^563]</sup> sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità;
-- d. l’ordinamento delle indennità di perdita di guadagno secondo la legge del 25 settembre 1952<sup>[^564]</sup> sulle indennità di perdita di guadagno;
-- e. gli assegni familiari nell’agricoltura secondo la LAF<sup>[^565]</sup>.
+- b. l’assicurazione per l’invalidità secondo la LAI<sup>[^563]</sup>;
+- c. le prestazioni complementari secondo la legge federale del 19 marzo 1965<sup>[^564]</sup> sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità;
+- d. l’ordinamento delle indennità di perdita di guadagno secondo la legge del 25 settembre 1952<sup>[^565]</sup> sulle indennità di perdita di guadagno;
+- e. gli assegni familiari nell’agricoltura secondo la LAF<sup>[^566]</sup>.
 
-<sup>2</sup> Gli organi incaricati dell’esecuzione, del controllo o della vigilanza nell’ambito dell’assicurazione contro la disoccupazione secondo la legge del 25 giugno 1982[^566] sull’assicurazione contro la disoccupazione possono utilizzare il numero AVS conformemente al diritto anteriore al massimo fino al 31 dicembre 2008.
+<sup>2</sup> Gli organi incaricati dell’esecuzione, del controllo o della vigilanza nell’ambito dell’assicurazione contro la disoccupazione secondo la legge del 25 giugno 1982[^567] sull’assicurazione contro la disoccupazione possono utilizzare il numero AVS conformemente al diritto anteriore al massimo fino al 31 dicembre 2008.
 
 <sup>3</sup> Fino al 31 dicembre 2008, l’UCC assegna, oltre al numero AVS secondo il nuovo diritto, anche il numero AVS secondo il diritto anteriore.
 
-# Disposizione finale della modifica del 7 novembre 2007[^567]
+# Disposizione finale della modifica del 7 novembre 2007[^568]
 
 La presente modifica degli articoli 222–225 è applicabile soltanto a formazioni e perfezionamenti iniziati successivamente alla sua entrata in vigore.
 
-# Disposizioni finali della modifica del 24 settembre 2010[^568]
+# Disposizioni finali della modifica del 24 settembre 2010[^569]
 
 <sup>1</sup> Le disposizioni concernenti le indennità per le comunicazioni fiscali giusta gli articoli 27 capoverso 4 e 29 capoverso 7 si applicano alle comunicazioni fiscali trasmesse a partire dall’entrata in vigore della presente modifica.
 
@@ -2463,9 +2463,9 @@ La presente modifica degli articoli 222–225 è applicabile soltanto a formazio
 - c. per le comunicazioni trasmesse nel 2013: 5 franchi;
 - d. per le comunicazioni trasmesse a partire dal 2014: 3 franchi.
 
-# Disposizione finale della modifica del 21 settembre 2012[^569]
+# Disposizione finale della modifica del 21 settembre 2012[^570]
 
-Per quanto concerne gli obblighi di attestazione di cui all’articolo 143 capoverso 3, è applicabile per analogia l’articolo 18 (Disposizioni transitorie) dell’ordinanza del 27 giugno 2012[^570] sulle partecipazioni di collaboratore.
+Per quanto concerne gli obblighi di attestazione di cui all’articolo 143 capoverso 3, è applicabile per analogia l’articolo 18 (Disposizioni transitorie) dell’ordinanza del 27 giugno 2012[^571] sulle partecipazioni di collaboratore.
 
 [^1]: Nuovo tit. giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338). Secondo la medesima disp. i tit. marg. sono stati accentrati.
 [^2]: RS 830.1
@@ -2904,136 +2904,137 @@ Per quanto concerne gli obblighi di attestazione di cui all’articolo 143 capov
 [^435]: RS 642.115.325.1
 [^436]: Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
 [^437]: Nuovo testo giusta l’all. n. 8 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^438]: Abrogati dal n. I dell’O del 16 set. 1998, con effetto dal 1° gen. 1999 (RU 1998 2579).
-[^439]: Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^440]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5631).
-[^441]: Introdotto dal n. I dell’O dell’11 ago. 1976 (RU 1976 1720). Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
-[^442]: Nuovo testo giusta il n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977 (RU 1976 1720).
-[^443]: Introdotto dal n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^444]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
-[^445]: Abrogato dal n. I dell’O dell’11 ago. 1976, con effetto dal 1° gen. 1977 (RU 1976 1720).
-[^446]: Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4376).
-[^447]: Abrogato dal n. I dell’O del 13 set. 1995, con effetto dal 1° gen. 1996 (RU 1995 4376).
-[^448]: Nuovo testo giusta il n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977 (RU 1976 1720).
-[^449]: Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4376).
-[^450]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
-[^451]: Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
-[^452]: Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
-[^453]: RS 281.1
-[^454]: Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
-[^455]: Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2110).
-[^456]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
-[^457]: Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4605).
+[^438]: La mod. giusta l’all. 2 n. II 117 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023, concerne soltanto il testo francese (RU 2022 568).
+[^439]: Abrogati dal n. I dell’O del 16 set. 1998, con effetto dal 1° gen. 1999 (RU 1998 2579).
+[^440]: Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^441]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5631).
+[^442]: Introdotto dal n. I dell’O dell’11 ago. 1976 (RU 1976 1720). Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+[^443]: Nuovo testo giusta il n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977 (RU 1976 1720).
+[^444]: Introdotto dal n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^445]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^446]: Abrogato dal n. I dell’O dell’11 ago. 1976, con effetto dal 1° gen. 1977 (RU 1976 1720).
+[^447]: Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4376).
+[^448]: Abrogato dal n. I dell’O del 13 set. 1995, con effetto dal 1° gen. 1996 (RU 1995 4376).
+[^449]: Nuovo testo giusta il n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977 (RU 1976 1720).
+[^450]: Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4376).
+[^451]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^452]: Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+[^453]: Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+[^454]: RS 281.1
+[^455]: Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+[^456]: Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2110).
+[^457]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
 [^458]: Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4605).
-[^459]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-[^460]: Introdotto dal n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-[^461]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
-[^462]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^459]: Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4605).
+[^460]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^461]: Introdotto dal n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^462]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
 [^463]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-[^464]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^465]: Nuovo testo giusta il n. I dell’O del 31 ago. 1992, in vigore dal 1° gen. 1993 (RU 1992 1830).
-[^466]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
-[^467]: RS 221.302
-[^468]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^464]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^465]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^466]: Nuovo testo giusta il n. I dell’O del 31 ago. 1992, in vigore dal 1° gen. 1993 (RU 1992 1830).
+[^467]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^468]: RS 221.302
 [^469]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
-[^470]: Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
-[^471]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^472]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^473]: Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^474]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^475]: Abrogata dal n. I dell’O del 17 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 800).
-[^476]: Abrogata dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2905).
-[^477]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^470]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^471]: Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+[^472]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^473]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^474]: Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^475]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^476]: Abrogata dal n. I dell’O del 17 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 800).
+[^477]: Abrogata dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2905).
 [^478]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
-[^479]: Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
-[^480]: Introdotta dal n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
-[^481]: Introdotta dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^482]: Introdotta dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
-[^483]: Introdotta dall’all. 2 n. 2 dell’O dell’11 apr. 2018 sulla registrazione delle malattie tumorali, in vigore dal 1° giu. 2018 (RU 2018 2019).
-[^484]: RS 818.33
-[^485]: Introdotto dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
-[^486]: Abrogato dal n. I dell’O del 26 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 4057).
-[^487]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
-[^488]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^489]: Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 445).
-[^490]: Abrogato dal n. I dell’O del 21 gen. 1987, con effetto dal 1° lug. 1987 (RU 1987 445).
-[^491]: Introdotto dal n. I del DCF del 3 apr. 1964, (RU 1964 324). Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 445).
-[^492]: Introdotto dall’all. n. 20 dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere deferite al TF e al TFA (RU 1993 901). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^493]: Nuova denominazione giusta il n. II lett. a del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
-[^494]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^495]: Per. abrogato dal n. I del DCF del 15 gen. 1971, con effetto dal 1° gen. 1954 (RU 1971 29).
-[^496]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
-[^497]: Abrogati dall’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1985 (RU 1984 543).
-[^498]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^499]: Introdotto dal n. I del DCF del 20 apr. 1951 (RU 1951 392). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^500]: Nuovo testo giusta il n. II 91 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^501]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 603).
-[^502]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^503]: Abrogato dal n. II 91 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^504]: Introdotto dal n. I dell’O del 17 set. 1997 (RU 1997 2219). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^505]: Abrogato dall’all. n. 15 dell’O del 30 gen. 1991 sull’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 370).
-[^506]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^507]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
-[^508]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^509]: Nuovo testo giusta l’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1984 543).
+[^479]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^480]: Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
+[^481]: Introdotta dal n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
+[^482]: Introdotta dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^483]: Introdotta dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
+[^484]: Introdotta dall’all. 2 n. 2 dell’O dell’11 apr. 2018 sulla registrazione delle malattie tumorali, in vigore dal 1° giu. 2018 (RU 2018 2019).
+[^485]: RS 818.33
+[^486]: Introdotto dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
+[^487]: Abrogato dal n. I dell’O del 26 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 4057).
+[^488]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^489]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^490]: Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 445).
+[^491]: Abrogato dal n. I dell’O del 21 gen. 1987, con effetto dal 1° lug. 1987 (RU 1987 445).
+[^492]: Introdotto dal n. I del DCF del 3 apr. 1964, (RU 1964 324). Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 445).
+[^493]: Introdotto dall’all. n. 20 dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere deferite al TF e al TFA (RU 1993 901). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^494]: Nuova denominazione giusta il n. II lett. a del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^495]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^496]: Per. abrogato dal n. I del DCF del 15 gen. 1971, con effetto dal 1° gen. 1954 (RU 1971 29).
+[^497]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
+[^498]: Abrogati dall’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1985 (RU 1984 543).
+[^499]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^500]: Introdotto dal n. I del DCF del 20 apr. 1951 (RU 1951 392). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^501]: Nuovo testo giusta il n. II 91 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^502]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 603).
+[^503]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^504]: Abrogato dal n. II 91 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^505]: Introdotto dal n. I dell’O del 17 set. 1997 (RU 1997 2219). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^506]: Abrogato dall’all. n. 15 dell’O del 30 gen. 1991 sull’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 370).
+[^507]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^508]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^509]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
 [^510]: Nuovo testo giusta l’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1984 543).
-[^511]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 445). Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001(RU 2000 2905).
-[^512]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2905).
-[^513]: RS 172.041.0
-[^514]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
-[^515]: Abrogato dal n. I dell’O dell’11 ago. 1976, con effetto dal 1° gen. 1977 (RU 1976 1720).
-[^516]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
-[^517]: Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^518]: [CS 7 698; RU 1949 851 art. 1, 1967 1527 n. I, II, 1969 1139 n. II, 1972 2500, 1974 1857 all. n. 17, 1975 2027, 1977 2117, 1979 1170 n. VI, 1986 1974 art. 54 n. 4, 1993 901 all. n. 17 3128 art. 22, 1995 5489. RU 1997 2452app. n. 1]. Vedi ora la LF del 17 dic. 2010 sulle poste (RS 783.0).
-[^519]: Introdotto dal n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
-[^520]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5077).
-[^521]: Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
-[^522]: RS 822.41
-[^523]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
-[^524]: Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
-[^525]: RS 281.1
-[^526]: Nuovo testo giusta il n. I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964 (RU 1964 324).
-[^527]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
-[^528]: Introdotto dal n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^529]: Abrogato dal n. I dell’O del 30 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 5077).
-[^530]: Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
-[^531]: Nuovo testo giusta il n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
-[^532]: Abrogati dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4361).
-[^533]: Introdotto dal n. 1 dell’O del 18 ott. 1974 (RU 1974 1594). Abrogato dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4361).
-[^534]: Introdotto dal n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
-[^535]: RU 1975 900
-[^536]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disp. di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato).
-[^537]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^538]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^539]: Nuovo testo giusta il n. I 16 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
-[^540]: RS 616.1
-[^541]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^542]: RS 831.201
-[^543]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^511]: Nuovo testo giusta l’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1984 543).
+[^512]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 445). Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001(RU 2000 2905).
+[^513]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2905).
+[^514]: RS 172.041.0
+[^515]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^516]: Abrogato dal n. I dell’O dell’11 ago. 1976, con effetto dal 1° gen. 1977 (RU 1976 1720).
+[^517]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^518]: Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^519]: [CS 7 698; RU 1949 851 art. 1, 1967 1527 n. I, II, 1969 1139 n. II, 1972 2500, 1974 1857 all. n. 17, 1975 2027, 1977 2117, 1979 1170 n. VI, 1986 1974 art. 54 n. 4, 1993 901 all. n. 17 3128 art. 22, 1995 5489. RU 1997 2452app. n. 1]. Vedi ora la LF del 17 dic. 2010 sulle poste (RS 783.0).
+[^520]: Introdotto dal n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
+[^521]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 5077).
+[^522]: Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^523]: RS 822.41
+[^524]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^525]: Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+[^526]: RS 281.1
+[^527]: Nuovo testo giusta il n. I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964 (RU 1964 324).
+[^528]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^529]: Introdotto dal n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^530]: Abrogato dal n. I dell’O del 30 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 5077).
+[^531]: Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
+[^532]: Nuovo testo giusta il n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
+[^533]: Abrogati dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4361).
+[^534]: Introdotto dal n. 1 dell’O del 18 ott. 1974 (RU 1974 1594). Abrogato dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4361).
+[^535]: Introdotto dal n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
+[^536]: RU 1975 900
+[^537]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disp. di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato).
+[^538]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^539]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^540]: Nuovo testo giusta il n. I 16 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
+[^541]: RS 616.1
+[^542]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^543]: RS 831.201
 [^544]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^545]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^546]: Introdotto dall’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^546]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^547]: Introdotto dall’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^548]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^549]: Nuovo testo giusta il n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594). Originario Capo nono.
-[^550]: Originario art. 222.
-[^551]: RU 1985 913. Abrogata dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^552]: RU 1995 4376. Abrogate dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^553]: RU 1996 668
-[^554]: Abrogata dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^555]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^556]: RU 1996 2758. Abrogate dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^557]: RU 1998 1499
-[^558]: RU 1999 3044. Abrogate dall’all. n. II 5 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
-[^559]: RU 2000 1441. Abrogate dall’all. n. II 5 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
-[^560]: RU 2007 5125
-[^561]: RU 2007 5271
-[^562]: RS 831.20
-[^563]: [RU 1965 535; 1969 120; 1971 32; 1972 2537 n. III; 1974 1589; 1978 391 n. II 2; 1985 2017; 1986 699; 1996 2466 all. n. 4; 1997 2952; 2000 2687; 2002 685 n. I 5, 701 n. I 6, 3371 all. n. 9, 3453; 2003 3837 all. n. 4; 2006 979 art. 2 n. 8; 2007 5259 n. IV. RU 2007 6055 art. 35].
-[^564]: RS 834.1
-[^565]: RS 836.1
-[^566]: RS 837.0
-[^567]: RU 2007 5823
-[^568]: RU 2010 4573
-[^569]: RU 2012 6329
-[^570]: RS 642.115.325.1
+[^548]: Introdotto dall’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^549]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^550]: Nuovo testo giusta il n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594). Originario Capo nono.
+[^551]: Originario art. 222.
+[^552]: RU 1985 913. Abrogata dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^553]: RU 1995 4376. Abrogate dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^554]: RU 1996 668
+[^555]: Abrogata dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^556]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^557]: RU 1996 2758. Abrogate dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^558]: RU 1998 1499
+[^559]: RU 1999 3044. Abrogate dall’all. n. II 5 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
+[^560]: RU 2000 1441. Abrogate dall’all. n. II 5 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
+[^561]: RU 2007 5125
+[^562]: RU 2007 5271
+[^563]: RS 831.20
+[^564]: [RU 1965 535; 1969 120; 1971 32; 1972 2537 n. III; 1974 1589; 1978 391 n. II 2; 1985 2017; 1986 699; 1996 2466 all. n. 4; 1997 2952; 2000 2687; 2002 685 n. I 5, 701 n. I 6, 3371 all. n. 9, 3453; 2003 3837 all. n. 4; 2006 979 art. 2 n. 8; 2007 5259 n. IV. RU 2007 6055 art. 35].
+[^565]: RS 834.1
+[^566]: RS 836.1
+[^567]: RS 837.0
+[^568]: RU 2007 5823
+[^569]: RU 2010 4573
+[^570]: RU 2012 6329
+[^571]: RS 642.115.325.1
