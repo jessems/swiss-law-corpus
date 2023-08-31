@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "831.11"
 title: "Vollzugsverordnung zum kantonalen Waldgesetz"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/229516/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32105"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 zum kantonalen Waldgesetz *
 (Kantonale Waldverordnung, kWaV)
-vom 25. Mai 1999 (Stand 1. Juli 2022)
+vom 25. Mai 1999 (Stand 1. September 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 17,
@@ -138,10 +138,11 @@ ist.
 
 § 4
 
-2. durch das Oberforstamt
+2. durch das Amt für Wald und Naturgefahren *
 
-Das Oberforstamt kann aus wichtigen Gründen im Einzelfall sowie für
-bewilligte Veranstaltungen Ausnahmebewilligungen erteilen.
+Das Amt für Wald und Naturgefahren kann aus wichtigen Gründen im
+Einzelfall sowie für bewilligte Veranstaltungen Ausnahmebewilligungen
+erteilen. *
 1
 
 § 5
@@ -158,7 +159,7 @@ Abs. 2 Ziffer 3–5.
 2
 
 Die Ausweise werden von der jeweiligen Strasseneigentümerschaft
-oder dem Oberforstamt abgegeben.
+oder dem Amt für Wald und Naturgefahren abgegeben. *
 3
 
 Der Ausweis enthält folgende Angaben:
@@ -167,13 +168,15 @@ Name, Vorname und Adresse der berechtigten Person sowie die
 Nummer des Fahrzeuges;
 2.
 den Strassenabschnitt, der befahren werden darf;
-3.
-die Dauer der Berechtigung.
 4
 
 3
 
 831.11
+3.
+
+die Dauer der Berechtigung.
+
 1.3 Sportpfade
 § 6
 
@@ -186,8 +189,7 @@ Die Bewilligung ist zeitlich zu befristen und mit der Auflage zu verbinden, nach
 Waldes wiederherzustellen.
 2
 
-Das Oberforstamt kann mit der Bewilligung die Hinterlegung einer
-Kaution zur Deckung der Kosten für die Wiederherstellung des ursprünglichen Zustandes verfügen.
+Das Amt für Wald und Naturgefahren kann mit der Bewilligung die Hinterlegung einer Kaution zur Deckung der Kosten für die Wiederherstellung des ursprünglichen Zustandes verfügen. *
 3
 
 § 7
@@ -251,7 +253,8 @@ Fachkommission Naturgefahren
 1. Zusammensetzung
 
 Die Fachkommission Naturgefahren setzt sich zusammen aus je einer
-Vertretung des Amtes für Wald und Energie, des Amtes für Naturgefahren, des Amtes für Raumentwicklung und der Nidwaldner Sachversicherung. *
+Vertretung des Amtes für Wald und Naturgefahren, des Amtes für
+Raumentwicklung und der Nidwaldner Sachversicherung. *
 1
 
 Der Regierungsrat wählt die Mitglieder der kantonalen Ämter. Die Nidwaldner Sachversicherung bezeichnet ihre Vertretung.
@@ -351,16 +354,17 @@ einen generellen Massnahmenkatalog;
 Hinweise zur Raumplanung.
 Verfahren
 
-Das Oberforstamt erarbeitet unter Beizug der betroffenen kantonalen
-Fachstellen einen Planentwurf. Es kann weitere interessierte Kreise zur
-Mitarbeit einladen.
+Das Amt für Wald und Naturgefahren erarbeitet unter Beizug der
+betroffenen kantonalen Fachstellen einen Planentwurf. Es kann weitere
+interessierte Kreise zur Mitarbeit einladen. *
 1
 
-Der Planentwurf ist in den Gemeinden und beim Oberforstamt während 60 Tagen öffentlich aufzulegen. Die Auflage ist vorgängig unter
-Hinweis auf Abs. 3 im Amtsblatt zu veröffentlichen.
+Der Planentwurf ist in den Gemeinden und beim Amt für Wald und Naturgefahren während 60 Tagen öffentlich aufzulegen. Die Auflage ist
+vorgängig unter Hinweis auf Abs. 3 im Amtsblatt zu veröffentlichen. *
 2
 
-Während der Auflagefrist können alle, insbesondere die Waldeigentümerinnen und Waldeigentümer sowie die Gemeinden beim Oberforstamt Stellung nehmen und Vorschläge einreichen.
+Während der Auflagefrist können alle, insbesondere die Waldeigentümerinnen und Waldeigentümer sowie die Gemeinden beim Amt für
+Wald und Naturgefahren Stellung nehmen und Vorschläge einreichen. *
 3
 
 Die zuständige Direktion unterbreitet den bereinigten Entwurf dem Regierungsrat zur Beschlussfassung.
@@ -457,8 +461,9 @@ Bei wesentlichen Änderungen der Verhältnisse ist eine vorzeitige Anpassung vor
 
 Bewilligung für Holzschläge
 
-Die Gesuche für die Bewilligung von Holzschlägen sind beim Oberforstamt unter Angabe der zu schlagenden Menge und des betroffenen
-Waldgebietes einzureichen.
+Die Gesuche für die Bewilligung von Holzschlägen sind beim Amt für
+Wald und Naturgefahren unter Angabe der zu schlagenden Menge und
+des betroffenen Waldgebietes einzureichen. *
 1
 
 Die Revierförsterin oder der Revierförster zeichnet im betroffenen
@@ -649,6 +654,96 @@ geändert
 
 2022-023
 
+16.05.2023
+
+01.09.2023
+
+§4
+
+Titel geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 4 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 5 Abs. 3
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 6 Abs. 3
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 10 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 14 Abs. 1
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 14 Abs. 2
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 14 Abs. 3
+
+geändert
+
+2023-018
+
+16.05.2023
+
+01.09.2023
+
+§ 20 Abs. 1
+
+geändert
+
+2023-018
+
 10
 
 831.11
@@ -692,6 +787,46 @@ A 2014, 2144
 geändert
 
 A 2014, 2144
+
+§4
+
+16.05.2023
+
+01.09.2023
+
+Titel geändert
+
+2023-018
+
+§ 4 Abs. 1
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
+§ 5 Abs. 3
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
+§ 6 Abs. 3
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
 
 § 8 Abs. 1
 
@@ -743,6 +878,16 @@ geändert
 
 2022-023
 
+§ 10 Abs. 1
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
 § 11 Abs. 2, 3.
 
 13.10.2020
@@ -782,6 +927,46 @@ A 2020, 2031
 geändert
 
 A 2020, 2031
+
+§ 14 Abs. 1
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
+§ 14 Abs. 2
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
+§ 14 Abs. 3
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
+
+§ 20 Abs. 1
+
+16.05.2023
+
+01.09.2023
+
+geändert
+
+2023-018
 
 § 21
 
