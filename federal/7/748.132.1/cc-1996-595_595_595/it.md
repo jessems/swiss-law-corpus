@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/595_595_595"
 title: "Ordinanza del 18 dicembre 1995 concernente il servizio della sicurezza aerea (OSA)"
 short: "OSA"
 lang: "it"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20220501/it/xml/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20220501-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il servizio della sicurezza aerea
 
 (OSA)
 
-del 18 dicembre 1995 (Stato 1° maggio 2022) (Stato 1° maggio 2022)
+del 18 dicembre 1995 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -526,7 +526,7 @@ L’UFAC allestisce ogni anno il conto della sicurezza aerea svizzera. Quest’u
 
 <sup>1</sup> Il fornitore dei servizi di controllo del traffico aereo civile registra, mediante un sistema idoneo (Ambient Voice Recording Equipment; AVRE), conversazioni e rumori di fondo presso gli organi di controllo del traffico aereo ai fini delle inchieste sugli incidenti e inconvenienti dell’aviazione civile secondo gli articoli 3 e 4 dell’ordinanza del 17 dicembre 2014[^66] concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.[^67]
 
-<sup>2</sup> Esso gestisce la collezione di dati allestita con l’AVRE ed è il servizio responsabile della protezione dei dati.
+<sup>2</sup> Esso gestisce la banca dati allestita con l’AVRE ed è il servizio responsabile della protezione dei dati.[^68]
 
 <sup>3</sup> Esso può impiegare l’AVRE unicamente nei posti di lavoro di persone che forniscono i servizi di controllo del traffico aereo (controllori del traffico aereo interessati).
 
@@ -620,31 +620,31 @@ Ai sensi dell’articolo 91 capoverso 1 lettera i LNA, è punito chiunque:
 - c. accede a registrazioni senza esserne autorizzato, utilizza o trasmette registrazioni, informazioni o dati marginali, oppure viola l’obbligo di trattare questi ultimi in modo confidenziale;
 - d. non rispetta le prescrizioni sui provvedimenti di protezione tecnici e organizzativi.
 
-# Capitolo 5:[^68] Disposizioni transitorie
+# Capitolo 5:[^69] Disposizioni transitorie
 
 ###### Art. 41
 
-<sup>1</sup> Tutti gli aerodromi della categoria II ai quali Skyguide, o una società che opera sotto la sua responsabilità, garantisce i servizi per la sicurezza di avvicinamento e di decollo costituiscono fino al 31 dicembre 2016 una zona di tariffazione unitaria. In deroga all’articolo 27 Skyguide è responsabile del finanziamento dei servizi per la sicurezza di avvicinamento e di decollo in questa zona di tariffazione. In deroga all’articolo 30 gli aiuti finanziari concessi a questa zona di tariffazione conformemente all’articolo 29 sono versati fino al 31 dicembre 2016 a titolo d’indennizzo a Skyguide. L’UFAC conclude a questo scopo un accordo d’indennizzo con Skyguide.[^69]
+<sup>1</sup> Tutti gli aerodromi della categoria II ai quali Skyguide, o una società che opera sotto la sua responsabilità, garantisce i servizi per la sicurezza di avvicinamento e di decollo costituiscono fino al 31 dicembre 2016 una zona di tariffazione unitaria. In deroga all’articolo 27 Skyguide è responsabile del finanziamento dei servizi per la sicurezza di avvicinamento e di decollo in questa zona di tariffazione. In deroga all’articolo 30 gli aiuti finanziari concessi a questa zona di tariffazione conformemente all’articolo 29 sono versati fino al 31 dicembre 2016 a titolo d’indennizzo a Skyguide. L’UFAC conclude a questo scopo un accordo d’indennizzo con Skyguide.[^70]
 
 <sup>2</sup> In deroga all’articolo 11 l’UFAC può autorizzare su richiesta di Skyguide fino al 31 dicembre 2015 sovvenzioni incrociate tra la categoria di aerodromi I e la zona di tariffazione comune secondo il capoverso 1. Gli utenti degli aeroporti nazionali o i loro rappresentanti devono essere consultati prima della presentazione della domanda.
 
-<sup>3</sup> Fino al 31 dicembre 2025 Skyguide può fissare, in deroga all’allegato V del regolamento di esecuzione (UE) n. 391/213, le tasse per la sicurezza di avvicinamento e di decollo della categoria I per gli aeromobili fino a un peso massimo al decollo di 30 tonnellate.[^70]
+<sup>3</sup> Fino al 31 dicembre 2025 Skyguide può fissare, in deroga all’allegato V del regolamento di esecuzione (UE) n. 391/213, le tasse per la sicurezza di avvicinamento e di decollo della categoria I per gli aeromobili fino a un peso massimo al decollo di 30 tonnellate.[^71]
 
-<sup>4</sup> L’UFAC allestisce per la prima volta il conto della sicurezza aerea svizzera (art. 40) per l’esercizio 2017.[^71]
+<sup>4</sup> L’UFAC allestisce per la prima volta il conto della sicurezza aerea svizzera (art. 40) per l’esercizio 2017.[^72]
 
 ###### Art. 42 Diritto previgente: abrogazione
 
 Sono abrogate:
 
-- a. l’ordinanza del 18 maggio 1988[^72] concernente il servizio della sicurezza aerea;
-- b. l’ordinanza del 10 settembre 1986[^73] istitutiva della tassa federale di sicurezza aerea;
-- c. l’ordinanza del 23 agosto 1989[^74] concernente la creazione di zone regolamentate intorno ad aerodromi militari.
+- a. l’ordinanza del 18 maggio 1988[^73] concernente il servizio della sicurezza aerea;
+- b. l’ordinanza del 10 settembre 1986[^74] istitutiva della tassa federale di sicurezza aerea;
+- c. l’ordinanza del 23 agosto 1989[^75] concernente la creazione di zone regolamentate intorno ad aerodromi militari.
 
 ###### Art. 43 Entrata in vigore
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1996.
 
-<sup>2</sup> ...[^75]
+<sup>2</sup> ...[^76]
 
 Allegato 1
 
@@ -662,7 +662,7 @@ I compiti della sicurezza aerea di Skyguide comprendono:
     - – l’amministrazione di tutti gli spazi aerei, zone e regioni secondo l’articolo 1 lettera b della presente ordinanza,
     - – l’amministrazione delle rotte ATS,
     - – il coordinamento di esigenze particolari negli spazi aerei delle classi C e D,
-    - – il coordinamento di voli che necessitano di un’autorizzazione del servizio della navigazione aerea conformemente all’ordinanza del DATEC del 24 novembre 1994[^76] sulle categorie speciali di aeromobili,
+    - – il coordinamento di voli che necessitano di un’autorizzazione del servizio della navigazione aerea conformemente all’ordinanza del DATEC del 24 novembre 1994[^77] sulle categorie speciali di aeromobili,
     - – il coordinamento tra i tiri dell’esercito e la sicurezza aerea (Koordination Schiessen Flugsicherung, KOSIF).
   - 1.1.3 Messa a disposizione dei dati dinamici sullo spazio aereo ai fini dell’integrazione degli aeromobili civili senza occupanti nello spazio aereo.
 - 1.2 Gestione dei flussi e delle capacità del traffico aereo
@@ -723,8 +723,8 @@ I compiti della sicurezza aerea di Skyguide comprendono:
 - *7.* *Servizi speciali per la salvaguardia della sovranità sullo spazio aereo conformemente al relativo mandato delle Forze aeree o dell’UFAC, in particolare*
 - 7.1
   rifiuto dell’autorizzazione per aeromobili esteri nel territorio svizzero o del Principato del Liechtenstein:
-  - – per aeromobili di Stato sprovvisti di autorizzazione di sorvolo o di atterraggio valida conformemente all’articolo 4 dell’ordinanza del 23 maggio 2005[^77] concernente la salvaguardia della sovranità sullo spazio aereo (diplomatic clearance);
-  - – per aeromobili di imprese di trasporti aerei il cui esercizio è stato vietato o limitato conformemente al regolamento (CE) n. 2111/2005[^78];
+  - – per aeromobili di Stato sprovvisti di autorizzazione di sorvolo o di atterraggio valida conformemente all’articolo 4 dell’ordinanza del 23 maggio 2005[^78] concernente la salvaguardia della sovranità sullo spazio aereo (diplomatic clearance);
+  - – per aeromobili di imprese di trasporti aerei il cui esercizio è stato vietato o limitato conformemente al regolamento (CE) n. 2111/2005[^79];
 - 7.2 coordinamento con l’UFAC e le Forze aeree per il sorvolo o l’atterraggio di aeromobili di Stato nel territorio svizzero o del Principato del Liechtenstein;
 - 7.3 notifiche all’UFAC e alle Forze aeree nei casi in cui risultano opportune misure di polizia aerea conformemente all’articolo 7 dell’ordinanza del 23 marzo 2005 concernente la salvaguardia della sovranità sullo spazio aereo;
 - 7.4 rapporti all’UFAC e alle Forze aeree sui voli di Stato effettuati e su irregolarità.
@@ -761,7 +761,7 @@ I seguenti aerodromi rientrano nella categoria II conformemente all’articolo 2
 
 Allegato 3
 
-[^1]: RS 748.0
+[^1]: RU 1996 595 RS 748.0
 [^2]: RS 725.116.2
 [^3]: RS 0.748.0
 [^4]: RS 0.748.112.12
@@ -828,14 +828,15 @@ Allegato 3
 [^65]: Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1919).
 [^66]: RS 742.161
 [^67]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3869).
-[^68]: Originario Cap. 4. Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
-[^69]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
+[^68]: Nuovo testo giusta l’all. 2 n. II 84 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^69]: Originario Cap. 4. Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° ago. 2011 (RU 2011 3503).
 [^70]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
 [^71]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
-[^72]: [RU 1988 940, 1992 2399]
-[^73]: [RU 1986 1683]
-[^74]: [RU 1989 1761]
-[^75]: Abrogato dal n. I dell’O del 17 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 3869).
-[^76]: RS 748.941
-[^77]: RS 748.111.1
-[^78]: Regolamento del Parlamento europeo e del Consiglio, del 14 dicembre 2005, relativo all’istituzione di un elenco comunitario di vettori aerei soggetti a un divieto operativo all’interno della Comunità e alle informazioni da fornire ai passeggeri del trasporto aereo sull’identità del vettore aereo effettivo che abroga l’articolo 9 della direttiva 2004/36/CE.
+[^72]: Nuovo testo giusta il n. I dell’O del 13 gen. 2016, in vigore dal 1° feb. 2016 (RU 2016 313).
+[^73]: [RU 1988 940, 1992 2399]
+[^74]: [RU 1986 1683]
+[^75]: [RU 1989 1761]
+[^76]: Abrogato dal n. I dell’O del 17 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 3869).
+[^77]: RS 748.941
+[^78]: RS 748.111.1
+[^79]: Regolamento del Parlamento europeo e del Consiglio, del 14 dicembre 2005, relativo all’istituzione di un elenco comunitario di vettori aerei soggetti a un divieto operativo all’interno della Comunità e alle informazioni da fornire ai passeggeri del trasporto aereo sull’identità del vettore aereo effettivo che abroga l’articolo 9 della direttiva 2004/36/CE.
