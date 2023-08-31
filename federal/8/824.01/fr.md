@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685"
 title: "Ordonnance du 11 septembre 1996 sur le service civil (OSCi)"
 short: "OSCi"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20230101-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20230901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le service civil
 
 (OSCi[^1])
 
-du 11 septembre 1996 (État le 1<sup>er</sup> janvier 2023)
+du 11 septembre 1996 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1644,13 +1644,13 @@ Quiconque fait valoir un dommage au sens des dispositions de la LSC sur la respo
 
 <sup>2</sup> Il peut signer ses décisions par des moyens mécaniques.
 
-###### Art. 110[^309] Fichier du CIVI destiné à l’évaluation des journées d’introduction, des cours de formation et des périodes d’affectation (art. 32, 36, al. 3, et 45, let. c, LSC)
+###### Art. 110[^309] Banque de données du CIVI destinée à l’évaluation des journées d’introduction, des cours de formation et des périodes d’affectation (art. 32, 36, al. 3, et 45, let. c, LSC)[^310]
 
-<sup>1</sup> Le CIVI un fichier destiné à l’évaluation des journées d’introduction, des cours de formation et des périodes d’affectation.
+<sup>1</sup> Le CIVI une banque de données destinée à l’évaluation des journées d’introduction, des cours de formation et des périodes d’affectation.[^311]
 
 <sup>2</sup>
 
-Ce fichier contient des données, collectées au moyen d’un questionnaire élaboré pour ces journées, cours ou périodes, relatives aux personnes et institutions suivantes:
+Cette banque de données contient des données, collectées au moyen d’un questionnaire élaboré pour ces journées, cours ou périodes, relatives aux personnes et institutions suivantes:[^312]
 
 - a. les personnes demandant à être admises au service civil et les personnes astreintes au service civil;
 - b. les établissements d’affectation reconnus;
@@ -1675,7 +1675,7 @@ Les questionnaires remplis par les personnes astreintes au service civil après 
 
 <sup>5</sup> Les questionnaires remplis par les enseignants après les cours de formation contiennent leurs noms et prénoms.
 
-###### Art. 110a[^310] Banque de données du CIVI pour la gestion des partenariats (art. 15a et 79 LSC)
+###### Art. 110a[^313] Banque de données du CIVI pour la gestion des partenariats (art. 15a et 79 LSC)
 
 <sup>1</sup>
 
@@ -1715,40 +1715,40 @@ Les données personnelles suivantes y sont saisies:
 Le DEFR peut, sans que la présente ordonnance soit modifiée au préalable, donner la compétence au CIVI de tester dans l’exécution du service civil les modifications suivantes:
 
 - a. extension du champ d’application des périodes d’affectation à l’essai (art. 33);
-- b.[^311] prolongation ou réduction de la durée minimale des périodes d’affectation (art. 37 et 38);
-- c.[^312] élargissement des possibilités d’accomplir des périodes d’affectation de moins de 26 jours (art. 38);
-- d.[^313] possibilité de partager différemment l’affectation longue (art. 37);
-- e.[^314] extension du catalogue des motifs de congé et de la durée du congé (art. 71);
-- f.[^315] expérimentation d’autres possibilités de gérer le contrôle des données prévues par l’art. 75.
-- g.[^316] …
+- b.[^314] prolongation ou réduction de la durée minimale des périodes d’affectation (art. 37 et 38);
+- c.[^315] élargissement des possibilités d’accomplir des périodes d’affectation de moins de 26 jours (art. 38);
+- d.[^316] possibilité de partager différemment l’affectation longue (art. 37);
+- e.[^317] extension du catalogue des motifs de congé et de la durée du congé (art. 71);
+- f.[^318] expérimentation d’autres possibilités de gérer le contrôle des données prévues par l’art. 75.
+- g.[^319] …
 
 <sup>2</sup> Il limite la durée de validité des essais.
 
-###### Art. 111a[^317]
+###### Art. 111a[^320]
 
-###### Art. 111b[^318] Émoluments pour les convocations d’office (art. 46a LOGA)
+###### Art. 111b[^321] Émoluments pour les convocations d’office (art. 46a LOGA)
 
 <sup>1</sup> Le CIVI perçoit des émoluments pour l’établissement d’une convocation d’office (art. 31*a*, al. 4).
 
-<sup>2</sup> Les émoluments sont calculés en fonction du temps consacré, mais n’excèdent pas 540 francs. Le tarif horaire est de 90 francs.[^319]
+<sup>2</sup> Les émoluments sont calculés en fonction du temps consacré, mais n’excèdent pas 540 francs. Le tarif horaire est de 90 francs.[^322]
 
-###### Art. 111c[^320] Applicabilité de l’ordonnance générale sur les émoluments (art. 46a LOGA)
+###### Art. 111c[^323] Applicabilité de l’ordonnance générale sur les émoluments (art. 46a LOGA)
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments[^321] s’applique, sauf disposition particulière de la présente ordonnance.
+L’ordonnance générale du 8 septembre 2004 sur les émoluments[^324] s’applique, sauf disposition particulière de la présente ordonnance.
 
 # Chapitre 13 Dispositions transitoires
 
-###### Art. 112 et 113[^322]
+###### Art. 112 et 113[^325]
 
-###### Art. 114[^323] Dispositions transitoires relatives à la modification du 15 octobre 2008
+###### Art. 114[^326] Dispositions transitoires relatives à la modification du 15 octobre 2008
 
-<sup>1</sup> Quiconque a atteint l’âge de 26 ans avant le 1<sup>er</sup> janvier 2009 et dont l’admission au service civil est entrée en force effectue jusqu’à la fin de l’année 2010 au moins un nombre de jours de service civil tel qu’il ne lui reste, au cours des années suivantes, en moyenne que 26 jours de service au plus à accomplir par année jusqu’à la limite d’âge ordinaire fixée à l’art. 11 LSC.[^324]
+<sup>1</sup> Quiconque a atteint l’âge de 26 ans avant le 1<sup>er</sup> janvier 2009 et dont l’admission au service civil est entrée en force effectue jusqu’à la fin de l’année 2010 au moins un nombre de jours de service civil tel qu’il ne lui reste, au cours des années suivantes, en moyenne que 26 jours de service au plus à accomplir par année jusqu’à la limite d’âge ordinaire fixée à l’art. 11 LSC.[^327]
 
 <sup>2</sup> Les convocations et les plans d’affectation arrêtés avant le 1<sup>er</sup> janvier 2009 ne perdent pas de leur validité. Lorsqu’un plan d’affectation ne peut être exécuté, la personne astreinte dépose une demande de report de service. Le plan d’affectation est valable tant que le report de service n’a pas été accordé.
 
 <sup>3</sup> La reconnaissance d’établissements d’affectation œuvrant dans le domaine de l’agriculture reste valable jusqu’à l’échéance de la durée de validité de la décision de reconnaissance, des contingents accordés ou du cahier des charges.
 
-###### Art. 115[^325] Dispositions transitoires relatives à la modification du 6 mars 2009
+###### Art. 115[^328] Dispositions transitoires relatives à la modification du 6 mars 2009
 
 <sup>1</sup>
 
@@ -1759,9 +1759,9 @@ Les établissements d’affectation reconnus avant le 1<sup>er</sup> avril 2009 
 
 <sup>2</sup> Si, dans la décision de reconnaissance d’un établissement d’affectation, la catégorie selon l’annexe 2*a*doit être adaptée, cet établissement d’affectation continuera de verser la contribution déterminée en fonction de la catégorie fixée jusque-là tant que la modification ne sera pas entrée en force.
 
-###### Art. 116[^326]
+###### Art. 116[^329]
 
-###### Art. 117[^327] Dispositions transitoires relatives à la modification du 3 juin 2016
+###### Art. 117[^330] Dispositions transitoires relatives à la modification du 3 juin 2016
 
 <sup>1</sup> Les conventions d’affectation conclues et les convocations arrêtées avant l’entrée en vigueur de la modification du 3 juin 2016 restent applicables.
 
@@ -1779,7 +1779,7 @@ Les établissements d’affectation reconnus avant le 1<sup>er</sup> avril 2009 
 
 <sup>8</sup> Si la catégorie dont relève un établissement d’affectation en vertu de l’annexe 2*a* doit être modifiée dans la décision de reconnaissance, l’établissement s’acquitte de la contribution fixée sur le base de l’ancienne catégorie jusqu’à l’entrée en force de la modification. Les tarifs fixés à l’annexe 2*a* de l’ancien droit sont applicables aux affectations faisant l’objet d’une convention conclue avant l’entrée en vigueur de la modification du 3 juin 2016.
 
-###### Art. 118[^328] Dispositions transitoires de la modification du 22 novembre 2017
+###### Art. 118[^331] Dispositions transitoires de la modification du 22 novembre 2017
 
 Les personnes admises au service civil avant l’entrée en vigueur de la modification du 22 novembre 2017 sont soumises aux règles ci-après régissant la succession des affectations:
 
@@ -1790,19 +1790,19 @@ Les personnes admises au service civil avant l’entrée en vigueur de la modifi
 - e. la personne astreinte âgée de 26 ans révolus effectue, dans l’année qui suit son retour d’un congé à l’étranger ou la fin de son exemption du service, au moins un nombre de jours de service civil tel qu’il ne lui reste, au cours des années suivantes, en moyenne que 26 jours de service au plus à accomplir jusqu’à ce qu’elle atteigne la limite d’âge ordinaire fixée à l’art. 11 LSC dans sa version antérieure au 1<sup>er</sup> janvier 2018;
 - f. la personne astreinte peut anticiper d’une année l’obligation annuelle d’accomplir des affectations définie à la let. a ou rattraper l’affectation manquée dans un délai d’un an si elle a passé une convention d’affectation d’une durée appropriée avec un établissement idoine; il n’est pas possible de rattraper une affectation durant l’année de libération du service civil.
 
-###### Art. 118a[^329] Dispositions transitoires relatives à la modification du 20 juin 2018
+###### Art. 118a[^332] Dispositions transitoires relatives à la modification du 20 juin 2018
 
 <sup>1</sup> Si la catégorie dont relève un établissement d’affectation en vertu de l’annexe 2*a* doit être fixée à nouveau en raison de la modification du 20 juin 2018, l’établissement s’acquitte de la contribution fixée sur la base de l’ancienne catégorie jusqu’à l’entrée en force de la décision de reconnaissance modifiée.
 
 <sup>2</sup> Les tarifs fixés à l’annexe 2*a* de l’ancien droit sont applicables aux affectations faisant l’objet d’une convention conclue avant l’entrée en vigueur de la modification.
 
-###### Art. 118<sup>bis</sup>[^330]
+###### Art. 118<sup>bis</sup>[^333]
 
-###### Art. 118<sup>ter</sup>[^331]
+###### Art. 118<sup>ter</sup>[^334]
 
-###### Art. 118<sup>quater</sup>[^332]
+###### Art. 118<sup>quater</sup>[^335]
 
-###### Art. 118<sup>quinquies</sup><sup>[^333]</sup>
+###### Art. 118<sup>quinquies</sup><sup>[^336]</sup>
 
 # Chapitre 14 Entrée en vigueur (art. 84 LSC)
 
@@ -1857,7 +1857,7 @@ Pour les établissements comptant plus de 60 postes à plein temps, l’effectif
 |---|---|---|
 |  | 1 |  |
 
-| b. Exploitations de pâturages communautaires et d’estivage | Nombre de pâquiers normaux (art. 39, al. 2, OPD[^334]) | Effectif maximal des personnes en service |
+| b. Exploitations de pâturages communautaires et d’estivage | Nombre de pâquiers normaux (art. 39, al. 2, OPD[^337]) | Effectif maximal des personnes en service |
 |---|---|---|
 |  |  | maximum |
 |  | 0– 9 | 0 |
@@ -1952,11 +1952,11 @@ Annexe 3
 
 # Abrogation et modification du droit en vigueur
 
-## 1. L’ordonnance du 1<sup>er</sup> juillet 1992 sur l’astreinte au travail pour les objecteurs de conscience (OAST)[^335] est abrogée.
+## 1. L’ordonnance du 1<sup>er</sup> juillet 1992 sur l’astreinte au travail pour les objecteurs de conscience (OAST)[^338] est abrogée.
 
 ## 2. à 9. Les ordonnances ci-dessous sont modifiées comme il suit:
 
-…[^336]
+…[^339]
 
 [^1]: RO 1996 2974
 [^2]: RS 824.0
@@ -2267,30 +2267,33 @@ Annexe 3
 [^307]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 [^308]: Abrogée par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
 [^309]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
-[^310]: Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
-[^311]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^312]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^313]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^310]: Nouvelle teneur selon l’annexe 2 ch. II 114 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^311]: Nouvelle teneur selon l’annexe 2 ch. II 114 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^312]: Nouvelle teneur selon l’annexe 2 ch. II 114 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^313]: Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
 [^314]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^315]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^316]: Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
-[^317]: Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2000 3083). Abrogé par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
-[^318]: Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2687).
-[^319]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
-[^320]: Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2687).
-[^321]: RS 172.041.1
-[^322]: Abrogés par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
-[^323]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
-[^324]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^325]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
-[^326]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^316]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^317]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^318]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^319]: Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
+[^320]: Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2000 3083). Abrogé par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
+[^321]: Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2687).
+[^322]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
+[^323]: Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2687).
+[^324]: RS 172.041.1
+[^325]: Abrogés par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^326]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
 [^327]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^328]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^329]: Introduit par le ch. I de l’O du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2563).
-[^330]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. IV 41 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^331]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
-[^332]: Introduit par le ch. I de l’O du 27 juin 2007 (RO 2007 3461). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
-[^333]: Introduit par le ch. I de l’O du 15 oct. 2008 (RO 2008 4877). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
-[^334]: RS 910.13
-[^335]: [RO 1992 1516, 1994 3094, 1996 1477]
-[^336]: Les mod. peuvent être consultées au RO 1996 2685.
+[^328]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
+[^329]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^330]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^331]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^332]: Introduit par le ch. I de l’O du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2563).
+[^333]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. IV 41 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^334]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
+[^335]: Introduit par le ch. I de l’O du 27 juin 2007 (RO 2007 3461). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
+[^336]: Introduit par le ch. I de l’O du 15 oct. 2008 (RO 2008 4877). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
+[^337]: RS 910.13
+[^338]: [RO 1992 1516, 1994 3094, 1996 1477]
+[^339]: Les mod. peuvent être consultées au RO 1996 2685.
