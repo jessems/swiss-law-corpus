@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/270"
 title: "Verordnung vom 4. Mai 2016 über Gebühren für Verfügungen und Dienstleistungen des Bundesamtes für Polizei (Gebührenverordnung fedpol, GebV-fedpol)"
 short: "GebV-fedpol"
 lang: "de"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/270/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2016-270-20221001-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/270/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2016-270-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Gebühren für Verfügungen und Dienstleistungen des Bundes
 
 (Gebührenverordnung fedpol, GebV-fedpol)
 
-vom 4. Mai 2016 (Stand am 1. Oktober 2022)
+vom 4. Mai 2016 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -33,31 +33,31 @@ Das Bundesamt für Polizei (fedpol) erhebt Gebühren für folgende Verfügungen 
 - a. Verfügungen gestützt auf die Artikel 13*e* und Artikel 24*c* des Bundesgesetzes vom 21. März 1997[^2] über Massnahmen zur Wahrung der inneren Sicherheit;
 - b. Verfügungen über eine vorübergehende Aufhebung eines Einreiseverbots oder einer Ausweisung gestützt auf die Artikel 67 Absatz 5 und 68 Absatz 3 des Ausländer- und Integrationsgesetzes[^3] vom 16. Dezember 2005[^4];
 - c. Dienstleistungen gestützt auf Artikel 2 Buchstabe b des Bundesgesetzes vom 7. Oktober 1994[^5] über die kriminalpolizeilichen Zentralstellen des Bundes und gemeinsame Zentren für Polizei und Zollzusammenarbeit mit anderen Staaten;
-- d. Verfügungen und Dienstleistungen gestützt auf Artikel 2 Absatz 1 der Verordnung vom 14. Juni 1993[^6] zum Bundesgesetz über den Datenschutz;
-- e.[^7] Sicherheitsbescheinigungen, die von Schweizer Staatsangehörigen für die von ausländischen Behörden verlangten Personensicherheitskontrollen beantragt werden und dem Zweck der erleichterten Einreise in deren Hoheitsgebiet dienen;
-- f.[^8] Zurverfügungstellen von besonderen technischen Geräten sowie von besonderen Informatikprogrammen für die Überwachung des Fernmeldeverkehrs durch die kantonalen Behörden gestützt auf Artikel 10 Absatz 9 der Organisationsverordnung vom 17. November 1999[^9] für das Eidgenössische Justiz- und Polizeidepartement, sofern fedpol daraus ausserordentliche Kosten entstehen.
+- d.[^6] Verfügungen und Dienstleistungen gestützt auf Artikel 19 Absatz 1 der Datenschutzverordnung vom 31. August 2022[^7];
+- e.[^8] Sicherheitsbescheinigungen, die von Schweizer Staatsangehörigen für die von ausländischen Behörden verlangten Personensicherheitskontrollen beantragt werden und dem Zweck der erleichterten Einreise in deren Hoheitsgebiet dienen;
+- f.[^9] Zurverfügungstellen von besonderen technischen Geräten sowie von besonderen Informatikprogrammen für die Überwachung des Fernmeldeverkehrs durch die kantonalen Behörden gestützt auf Artikel 10 Absatz 9 der Organisationsverordnung vom 17. November 1999[^10] für das Eidgenössische Justiz- und Polizeidepartement, sofern fedpol daraus ausserordentliche Kosten entstehen.
 
 <sup>2</sup>
 
 Diese Verordnung gilt nicht für Verfügungen und Dienstleistungen, die fedpol gestützt auf die folgenden Erlasse erlässt oder erbringt:
 
-- a. Öffentlichkeitsgesetz vom 17. Dezember 2004[^10];
-- b. Bundesgesetz vom 23. Dezember 2011[^11] über den ausserprozessualen Zeugenschutz;
-- c. Ausweisverordnung vom 20. September 2002[^12];
-- d. Waffenverordnung vom 2. Juli 2008[^13];
-- e. Sprengstoffverordnung vom 27. November 2000[^14].
+- a. Öffentlichkeitsgesetz vom 17. Dezember 2004[^11];
+- b. Bundesgesetz vom 23. Dezember 2011[^12] über den ausserprozessualen Zeugenschutz;
+- c. Ausweisverordnung vom 20. September 2002[^13];
+- d. Waffenverordnung vom 2. Juli 2008[^14];
+- e. Sprengstoffverordnung vom 27. November 2000[^15].
 
 ###### Art. 2 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^15].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^16].
 
-###### Art. 3 Gebührenbemessung im Allgemeinen[^16]
+###### Art. 3 Gebührenbemessung im Allgemeinen[^17]
 
-<sup>1</sup> Die Gebühren werden unter Vorbehalt von Artikel 3*a* nach Zeitaufwand festgelegt.[^17]
+<sup>1</sup> Die Gebühren werden unter Vorbehalt von Artikel 3*a* nach Zeitaufwand festgelegt.[^18]
 
 <sup>2</sup> Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis 100–250 Franken.
 
-###### Art. 3a[^18] Gebühren für die Nutzung von besonderen Informatikprogrammen
+###### Art. 3a[^19] Gebühren für die Nutzung von besonderen Informatikprogrammen
 
 <sup>1</sup> Für die Nutzung eines besonderen Informatikprogramms zur Überwachung des Fernmeldeverkehrs wird eine Pauschalgebühr pro Woche und Zielgerät erhoben.
 
@@ -85,7 +85,7 @@ Für Dienstleistungen von aussergewöhnlichem Umfang, besonderer Schwierigkeit o
 
 <sup>1</sup> Fedpol kann die Gebühren im Voraus, per Nachnahme oder per Rechnung einfordern.
 
-<sup>2</sup> Im Ausland sind die Gebühren im Voraus in der entsprechenden Landeswährung zu bezahlen. Ist die Landeswährung nicht in Schweizerfranken konvertierbar, so gilt Artikel 7 Absatz 2 der Gebührenverordnung EDA vom 7. Oktober 2015[^19].
+<sup>2</sup> Im Ausland sind die Gebühren im Voraus in der entsprechenden Landeswährung zu bezahlen. Ist die Landeswährung nicht in Schweizerfranken konvertierbar, so gilt Artikel 7 Absatz 2 der Gebührenverordnung EDA vom 7. Oktober 2015[^20].
 
 ###### Art. 6 Inkrafttreten
 
@@ -96,17 +96,18 @@ Diese Verordnung tritt am 1. Juni 2016 in Kraft.
 [^3]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
 [^4]: SR 142.20
 [^5]: SR 360
-[^6]: SR 235.11
-[^7]: Eingefügt durch Ziff. I der V vom 11. Jan. 2017, in Kraft seit 1. Febr. 2017 (AS 2017 245).
-[^8]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 981).
-[^9]: SR 172.213.1
-[^10]: SR 152.3
-[^11]: SR 312.2
-[^12]: SR 143.11
-[^13]: SR 514.541
-[^14]: SR 941.411
-[^15]: SR 172.041.1
-[^16]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 981).
+[^6]: Fassung gemäss Anhang 2 Ziff. II 20 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^7]: SR 235.11
+[^8]: Eingefügt durch Ziff. I der V vom 11. Jan. 2017, in Kraft seit 1. Febr. 2017 (AS 2017 245).
+[^9]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 981).
+[^10]: SR 172.213.1
+[^11]: SR 152.3
+[^12]: SR 312.2
+[^13]: SR 143.11
+[^14]: SR 514.541
+[^15]: SR 941.411
+[^16]: SR 172.041.1
 [^17]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 981).
-[^18]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019 (AS 2019 981). Fassung gemäss Ziff. I der V vom 17. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 472).
-[^19]: SR 191.11
+[^18]: Fassung gemäss Ziff. I der V vom 27. Febr. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 981).
+[^19]: Eingefügt durch Ziff. I der V vom 27. Febr. 2019 (AS 2019 981). Fassung gemäss Ziff. I der V vom 17. Aug. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 472).
+[^20]: SR 191.11
