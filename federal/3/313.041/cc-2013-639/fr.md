@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/639"
 title: "Ordonnance du 20 septembre 2013 relative au système d’information en matière pénale de l’Office fédéral de la douane et de la sécurité des frontières (OSIP-OFDF)"
 short: "OSIP-OFDF"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-639-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-639-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>relative au système d’information en matière pénale de l’Office fédéral de la douane et de la sécurité des frontières
 
-(OSIP-OFDF)**[^1]**
+(OSIP-OFDF)[^1]
 
-du 20 septembre 2013 (Etat le 1<sup>er</sup> janvier 2022)
+du 20 septembre 2013 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -42,9 +42,9 @@ La présente ordonnance régit pour le système d’information en matière pén
 
 <sup>2</sup> Sur mandat de l’OFDF, l’Office fédéral de l’informatique et des télécommunications (OFIT) est responsable de la mise en œuvre technique et de l’exploitation.
 
-###### Art. 3 Règlement de traitement
+###### Art. 3[^5] Règlement de traitement
 
-L’OFDF établit un règlement de traitement au sens de l’art. 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^5].
+L’OFDF établit un règlement de traitement au sens de l’art. 6 de l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^6].
 
 # Section 2 But et contenu du système d’information
 
@@ -82,13 +82,13 @@ Le système d’information contient des données concernant:
 
 <sup>1</sup> Les données enregistrées dans le système d’information ne peuvent être consultées et traitées que dans le cadre défini (art. 4).
 
-<sup>2</sup> Le système d’information est utilisé exclusivement par l’OFDF. Les agents de liaison de l’Office fédéral de la police (fedpol) ont accès au système d’information lorsqu’ils accomplissent à l’étranger des tâches relevant de la compétence des agents de liaison de l’OFDF et peuvent traiter les données s’y trouvant, pour autant que cela soit nécessaire à l’exécution des tâches visées à l’art. 4, let. a et b.[^6]
+<sup>2</sup> Le système d’information est utilisé exclusivement par l’OFDF. Les agents de liaison de l’Office fédéral de la police (fedpol) ont accès au système d’information lorsqu’ils accomplissent à l’étranger des tâches relevant de la compétence des agents de liaison de l’OFDF et peuvent traiter les données s’y trouvant, pour autant que cela soit nécessaire à l’exécution des tâches visées à l’art. 4, let. a et b.[^7]
 
 <sup>3</sup> Aucune mise en réseau avec des systèmes d’information en dehors de l’OFDF n’est admise.
 
 ###### Art. 7 Traitement des données dans un système d’analyse externe
 
-<sup>1</sup> Les données du système d’information peuvent, à des fins d’analyse, être transférées et traitées dans un système externe. Un tel mandat ne peut être exécuté que par des spécialistes dûment autorisés de la division principale Antifraude douanière, du commandement du Corps des gardes-frontière ou de la section Analyse des risques.[^7]
+<sup>1</sup> Les données du système d’information peuvent, à des fins d’analyse, être transférées et traitées dans un système externe. Un tel mandat ne peut être exécuté que par des spécialistes dûment autorisés de la division principale Antifraude douanière, du commandement du Corps des gardes-frontière ou de la section Analyse des risques.[^8]
 
 <sup>2</sup> Les transferts de données qui dépassent la simple visualisation nécessitent l’accord du conseiller à la protection des données de l’OFDF.
 
@@ -98,7 +98,7 @@ Le système d’information contient des données concernant:
 
 ###### Art. 8 Échange de données avec d’autres systèmes d’information
 
-L’échange automatisé de données avec les systèmes d’information Finances et comptabilité visés à l’annexe A 2 de l’ordonnance du 4 avril 2007 sur le traitement des données personnelles dans l’Administration fédérale des douanes[^8] est admis.
+L’échange automatisé de données avec les systèmes d’information Finances et comptabilité visés à l’annexe A 2 de l’ordonnance du 4 avril 2007 sur le traitement des données personnelles dans l’Administration fédérale des douanes[^9] est admis.
 
 ###### Art. 9 Statistique
 
@@ -122,7 +122,7 @@ Les bureaux de douane peuvent au plus consulter les données:
 - b. durant deux ans à compter de la clôture de la procédure si la procédure pénale a pris fin par la condamnation à une amende de 500 francs au plus;
 - c. durant cinq ans à compter de la clôture de la procédure si la procédure pénale a pris fin par la condamnation à une amende de plus de 500 francs ou à une peine privative de liberté.
 
-###### Art. 11[^9] Sections antifraude douanière et division Affaires pénales de l’OFDF
+###### Art. 11[^10] Sections antifraude douanière et division Affaires pénales de l’OFDF
 
 La division principale Antifraude douanière peut consulter et traiter toutes les données.
 
@@ -143,17 +143,17 @@ Les collaborateurs de l’OFIT chargés des travaux de maintenance peuvent trait
 
 <sup>1</sup> Les autres services de l’OFDF peuvent, sur la base de l’identité (nom, assorti ou non du prénom ou de la date de naissance) ou de la plaque de contrôle, consulter les données visées à l’art. 5, let. a, b, d à g et m, pour autant que cela soit nécessaire à l’exécution de leurs tâches dans le cadre défini à l’art. 4, let. a et b.
 
-<sup>2</sup> L’al. 1 s’applique également aux agents de liaison de fedpol lorsqu’ils accomplissent à l’étranger des tâches relevant de la compétence des agents de liaison de l’OFDF.[^10]
+<sup>2</sup> L’al. 1 s’applique également aux agents de liaison de fedpol lorsqu’ils accomplissent à l’étranger des tâches relevant de la compétence des agents de liaison de l’OFDF.[^11]
 
 # Section 5 Protection et sécurité des données
 
 ###### Art. 14 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes concernées, notamment leur droit à la consultation, à la rectification et à la suppression de données sont régis, pour les procédures pénales qui ne sont pas pendantes, par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^11] et par la DPA.
+<sup>1</sup> Les droits des personnes concernées, notamment leur droit à la consultation, à la rectification et à la destruction de données sont régis, pour les procédures pénales qui ne sont pas pendantes, par les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^12] et par la DPA.[^13]
 
-<sup>2</sup> Pour les procédures pénales pendantes, ces droits sont régis par l’art. 36 DPA sur la consultation des pièces.
+<sup>2</sup> Pour les procédures pénales pendantes, ces droits sont régis par les art. 18*d* et 36 DPA.[^14]
 
-<sup>3</sup> Pour les demandes d’assistance administrative, ces droits sont régis par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^12], pour les demandes d’entraide judiciaire par celles de la loi du 20 mars 1981 sur l’entraide pénale internationale.
+<sup>3</sup> Pour les demandes d’assistance administrative, ces droits sont régis par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^15], pour les demandes d’entraide judiciaire par celles de la loi du 20 mars 1981 sur l’entraide pénale internationale.
 
 ###### Art. 15 Rectification des données
 
@@ -179,7 +179,7 @@ Les données peuvent être conservées:
 
 ###### Art. 17 Archivage et destruction des données
 
-<sup>1</sup> La remise de données du système d’information aux Archives fédérales est régie par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^13].
+<sup>1</sup> La remise de données du système d’information aux Archives fédérales est régie par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^16].
 
 <sup>2</sup> Après la remise aux Archives fédérales, les données sont détruites. Les données qui ne sont pas remises aux Archives fédérales sont détruites à l’expiration du délai de conservation.
 
@@ -187,7 +187,7 @@ Les données peuvent être conservées:
 
 ###### Art. 18 Sécurité des données
 
-<sup>1</sup> La garantie de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^14] et par les dispositions de l’ordonnance du 27 mai 2020 sur les cyberrisques[^15].[^16]
+<sup>1</sup> La garantie de la sécurité des données est régie par les art. 1 à 4 et 6 de l’OPDo[^17] et par les dispositions de l’ordonnance du 27 mai 2020 sur les cyberrisques[^18].[^19]
 
 <sup>2</sup> Les données, programmes et documentations correspondantes doivent être protégés contre tout traitement non autorisé et contre la destruction et la soustraction. Ils doivent pouvoir être reconstitués.
 
@@ -201,7 +201,7 @@ Les données peuvent être conservées:
 
 ###### Art. 19 Abrogation d’un autre acte
 
-L’ordonnance du 6 mars 2000 relative au système d’information de l’Administration fédérale des douanes en matière d’affaires pénales[^17] est abrogée.
+L’ordonnance du 6 mars 2000 relative au système d’information de l’Administration fédérale des douanes en matière d’affaires pénales[^20] est abrogée.
 
 ###### Art. 20 Dispositions transitoires
 
@@ -219,16 +219,19 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> novembre 2013.
 [^2]: RS 631.0
 [^3]: RS 313.0
 [^4]: RS 351.1
-[^5]: RS 235.11
-[^6]: Nouvelle teneur selon le ch. I 1 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de fedpol d’une part, par des agents de liaison de l’AFD d’autre part, en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
-[^7]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4671).
-[^8]: [RO 2007 1715, 2008 583 ch. III 2, 2009 709 art. 10 5577 art. 44 ch. 1 6233 ch. III, 2012 3477 annexe ch. 3, 2013 3111 annexe ch. II 2 3835, 2015 4917 annexe ch. 1, 2016 2667 annexe ch. 2 4525 ch. I 4. RO 2017 4891 art. 15]. Voir actuellement l’O du 23 août 2017 sur le traitement des données dans l’OFDF (RS 631.061).
-[^9]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4671).
-[^10]: Introduit par le ch. I 1 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de fedpol d’une part, par des agents de liaison de l’AFD d’autre part, en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
-[^11]: RS 235.1
-[^12]: RS 172.021
-[^13]: RS 152.1
-[^14]: RS 235.11
-[^15]: RS 120.73
-[^16]: Nouvelle teneur selon l’annexe ch. 10 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^17]: [RO 2000 1127, 2004 4559, 2007 1469 annexe 4 ch. 5]
+[^5]: Nouvelle teneur selon l’annexe 2 ch. II 37 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^6]: RS 235.11
+[^7]: Nouvelle teneur selon le ch. I 1 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de fedpol d’une part, par des agents de liaison de l’AFD d’autre part, en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
+[^8]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4671).
+[^9]: [RO 2007 1715, 2008 583 ch. III 2, 2009 709 art. 10 5577 art. 44 ch. 1 6233 ch. III, 2012 3477 annexe ch. 3, 2013 3111 annexe ch. II 2 3835, 2015 4917 annexe ch. 1, 2016 2667 annexe ch. 2 4525 ch. I 4. RO 2017 4891 art. 15]. Voir actuellement l’O du 23 août 2017 sur le traitement des données dans l’OFDF (RS 631.061).
+[^10]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4671).
+[^11]: Introduit par le ch. I 1 de l’O du 23 nov. 2016 concernant l’exécution mutuelle de tâches par des agents de liaison de fedpol d’une part, par des agents de liaison de l’AFD d’autre part, en vigueur depuis le 1er janv. 2017 (RO 2016 4525).
+[^12]: RS 235.1
+[^13]: Nouvelle teneur selon l’annexe 2 ch. II 37 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^14]: Nouvelle teneur selon l’annexe 2 ch. II 37 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^15]: RS 172.021
+[^16]: RS 152.1
+[^17]: RS 235.11
+[^18]: RS 120.73
+[^19]: Nouvelle teneur selon l’annexe 2 ch. II 37 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^20]: [RO 2000 1127, 2004 4559, 2007 1469 annexe 4 ch. 5]

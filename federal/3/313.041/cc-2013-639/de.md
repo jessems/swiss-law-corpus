@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/639"
 title: "Verordnung vom 20. September 2013 über das Informationssystem für Strafsachen des Bundesamts für Zoll und Grenzsicherheit (IStrV-BAZG)"
 short: "IStrV-BAZG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2013-639-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/639/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2013-639-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung<br>über das Informationssystem für Strafsachen des <br>Bundesamts für Zoll und Grenzsicherheit
 
-(IStrV-BAZG)**[^1]**
+(IStrV-BAZG)[^1]
 
-vom 20. September 2013 (Stand am 1. Januar 2022)
+vom 20. September 2013 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -42,9 +42,9 @@ Diese Verordnung regelt das Informationssystem für Strafsachen des Bundesamts f
 
 <sup>2</sup> Für die technische Umsetzung und den Betrieb ist im Auftrag des BAZG das Bundesamt für Informatik und Telekommunikation (BIT) verantwortlich.
 
-###### Art. 3 Bearbeitungsreglement
+###### Art. 3[^5] Bearbeitungsreglement
 
-Das BAZG erstellt ein Bearbeitungsreglement nach Artikel 21 der Verordnung vom 14. Juni 1993[^5] zum Bundesgesetz über den Datenschutz (VDSG).
+Das BAZG erstellt ein Bearbeitungsreglement nach Artikel 6 der Datenschutzverordnung vom 31. August 2022[^6] (DSV).
 
 # 2. Abschnitt: Zweck und Inhalt des Informationssystems
 
@@ -82,13 +82,13 @@ Das Informationssystem enthält Angaben über:
 
 <sup>1</sup> Die im Informationssystem gespeicherten Daten dürfen nur im Rahmen des Zwecks (Art. 4) abgefragt und bearbeitet werden.
 
-<sup>2</sup> Das Informationssystem wird ausschliesslich durch das BAZG benutzt. Die Polizeiverbindungsleute des Bundesamtes für Polizei (fedpol) haben, wenn sie im Ausland Aufgaben von Verbindungsleuten des BAZG wahrnehmen, Zugriff auf das Informationssystem und dürfen die entsprechenden Daten bearbeiten, soweit dies für die Erfüllung der Aufgaben nach Artikel 4 Buchstaben a und b erforderlich ist.[^6]
+<sup>2</sup> Das Informationssystem wird ausschliesslich durch das BAZG benutzt. Die Polizeiverbindungsleute des Bundesamtes für Polizei (fedpol) haben, wenn sie im Ausland Aufgaben von Verbindungsleuten des BAZG wahrnehmen, Zugriff auf das Informationssystem und dürfen die entsprechenden Daten bearbeiten, soweit dies für die Erfüllung der Aufgaben nach Artikel 4 Buchstaben a und b erforderlich ist.[^7]
 
 <sup>3</sup> Eine Vernetzung mit Informationssystemen ausserhalb des BAZG ist nicht zulässig.
 
 ###### Art. 7 Datenbearbeitung in einem externen Analysesystem
 
-<sup>1</sup> Daten aus dem Informationssystem dürfen in ein externes Analysesystem übergeführt und dort zur Durchführung eines Analyseauftrags bearbeitet werden. Ein solcher Auftrag darf nur von dafür eigens ermächtigten Spezialistinnen und Spezialisten der Hauptabteilung Zollfahndung, des Kommandos Grenzwachtkorps oder der Sektion Risikoanalyse ausgeführt werden.[^7]
+<sup>1</sup> Daten aus dem Informationssystem dürfen in ein externes Analysesystem übergeführt und dort zur Durchführung eines Analyseauftrags bearbeitet werden. Ein solcher Auftrag darf nur von dafür eigens ermächtigten Spezialistinnen und Spezialisten der Hauptabteilung Zollfahndung, des Kommandos Grenzwachtkorps oder der Sektion Risikoanalyse ausgeführt werden.[^8]
 
 <sup>2</sup> Für Datenüberführungen, die über den blossen Zweck der Visualisierung hinausgehen, ist die Zustimmung der Datenschutzberaterin oder des Datenschutzberaters des BAZG einzuholen.
 
@@ -98,7 +98,7 @@ Das Informationssystem enthält Angaben über:
 
 ###### Art. 8 Datenaustausch mit anderen Informationssystemen
 
-Der automatisierte Austausch von Daten mit den Informationssystemen Finanzen und Rechnungswesen nach Anhang A 2 der Datenbearbeitungsverordnung für die Eidgenössische Zollverwaltung vom 4. April 2007[^8] ist zulässig.
+Der automatisierte Austausch von Daten mit den Informationssystemen Finanzen und Rechnungswesen nach Anhang A 2 der Datenbearbeitungsverordnung für die Eidgenössische Zollverwaltung vom 4. April 2007[^9] ist zulässig.
 
 ###### Art. 9 Statistik
 
@@ -122,7 +122,7 @@ Abfragen durch Zollstellen sind längstens möglich:
 - b. bei Strafverfahren mit einer Verurteilung zu einer Busse von bis zu 500 Franken: bis zwei Jahre nach Verfahrensabschluss;
 - c. bei Strafverfahren mit einer Verurteilung zu einer Busse von mehr als 500 Franken oder zu einer Freiheitsstrafe: bis fünf Jahre nach Verfahrensabschluss.
 
-###### Art. 11[^9] Hauptabteilung Zollfahndung
+###### Art. 11[^10] Hauptabteilung Zollfahndung
 
 Die Hauptabteilung Zollfahndung darf alle Daten abfragen und bearbeiten.
 
@@ -143,17 +143,17 @@ Die mit Wartungsaufgaben betrauten Personen des BIT dürfen Daten im Information
 
 <sup>1</sup> Die übrigen Dienste des BAZG dürfen die Daten nach Artikel 5 Buchstaben a, b, d–g und m anhand der Personalien (Name, Name und Vorname, Name und Geburtsdatum, oder Name und Vorname und Geburtsdatum) oder anhand des Kontrollschilds abfragen, soweit dies zur Erfüllung ihrer Aufgaben im Rahmen von Artikel 4 Buchstaben a und b erforderlich ist.
 
-<sup>2</sup> Absatz 1 gilt auch für die Polizeiverbindungsleute von fedpol, wenn sie im Ausland Aufgaben von Verbindungsleuten des BAZG wahrnehmen.[^10]
+<sup>2</sup> Absatz 1 gilt auch für die Polizeiverbindungsleute von fedpol, wenn sie im Ausland Aufgaben von Verbindungsleuten des BAZG wahrnehmen.[^11]
 
 # 5. Abschnitt: Datenschutz und Datensicherheit
 
 ###### Art. 14 Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der betroffenen Personen, insbesondere das Recht auf Auskunft, auf Berichtigung und auf Vernichtung der Daten, richten sich bei nicht hängigen Strafverfahren nach dem Bundesgesetz vom 19. Juni 1992[^11] über den Datenschutz und nach dem VStrR.
+<sup>1</sup> Die Rechte der betroffenen Personen, insbesondere das Recht auf Auskunft, auf Berichtigung und auf Vernichtung der Daten, richten sich bei nicht hängigen Strafverfahren nach dem Datenschutzgesetz vom 25. September 2020[^12] und nach dem VStrR.[^13]
 
-<sup>2</sup> Bei hängigen Strafverfahren richten sich diese Rechte nach Artikel 36 VStrR betreffend das Akteneinsichtsrecht.
+<sup>2</sup> Bei hängigen Strafverfahren richten sich diese Rechte nach den Artikeln 18*d* und 36 VStrR.[^14]
 
-<sup>3</sup> Bei Amtshilfeersuchen richten sich diese Rechte nach den Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^12], bei Rechtshilfeersuchen nach denjenigen des Rechtshilfegesetzes vom 20. März 1981.
+<sup>3</sup> Bei Amtshilfeersuchen richten sich diese Rechte nach den Bestimmungen des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^15], bei Rechtshilfeersuchen nach denjenigen des Rechtshilfegesetzes vom 20. März 1981.
 
 ###### Art. 15 Berichtigung der Daten
 
@@ -179,7 +179,7 @@ Die Daten werden für die folgenden Dauern aufbewahrt:
 
 ###### Art. 17 Archivierung und Vernichtung der Daten
 
-<sup>1</sup> Die Ablieferung von Daten aus dem Informationssystem ans Bundesarchiv richtet sich nach den Bestimmungen des Archivierungsgesetzes vom 26. Juni 1998[^13].
+<sup>1</sup> Die Ablieferung von Daten aus dem Informationssystem ans Bundesarchiv richtet sich nach den Bestimmungen des Archivierungsgesetzes vom 26. Juni 1998[^16].
 
 <sup>2</sup> Die Daten werden nach Ablieferung ans Bundesarchiv vernichtet. Daten, die nicht ans Bundesarchiv übergeben werden, werden nach Ablauf der Aufbewahrungsfrist vernichtet.
 
@@ -187,7 +187,7 @@ Die Daten werden für die folgenden Dauern aufbewahrt:
 
 ###### Art. 18 Datensicherheit
 
-<sup>1</sup> Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 VDSG[^14] und die Bestimmungen der Cyberrisikenverordnung vom 27. Mai 2020[^15].[^16]
+<sup>1</sup> Für die Gewährleistung der Datensicherheit gelten die Artikel 1–4 und 6 DSV[^17] und die Bestimmungen der Cyberrisikenverordnung vom 27. Mai 2020[^18].[^19]
 
 <sup>2</sup> Die Daten, Programme und dazugehörige Dokumentationen sind gegen unbefugtes Bearbeiten sowie gegen Zerstörung und Entwendung zu schützen. Sie müssen wieder hergestellt werden können.
 
@@ -201,7 +201,7 @@ Die Daten werden für die folgenden Dauern aufbewahrt:
 
 ###### Art. 19 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 6. März 2000[^17] über das Informationssystem der Eidgenössischen Zollverwaltung für Strafsachen wird aufgehoben.
+Die Verordnung vom 6. März 2000[^20] über das Informationssystem der Eidgenössischen Zollverwaltung für Strafsachen wird aufgehoben.
 
 ###### Art. 20 Übergangsbestimmung
 
@@ -219,16 +219,19 @@ Diese Verordnung tritt am 1. November 2013 in Kraft.
 [^2]: SR 631.0
 [^3]: SR 313.0
 [^4]: SR 351.1
-[^5]: SR 235.11
-[^6]: Fassung gemäss Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
-[^7]: Fassung gemäss Anhang Ziff. 1 der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4671).
-[^8]: [AS 2007 1715; 2008 583 Ziff. III 2; 2009 709 Art. 10, 5577 Art. 44 Ziff. 1, 6233 Ziff. III; 2012 3477 Anhang Ziff. 3; 2013 3111 Anhang Ziff. II 2, 3835; 2015 4917 Anhang Ziff. 1; 2016 2667 Anhang Ziff. 2, 4525 Ziff. I 4. AS 2017 4891 Art. 15]. Siehe heute: die Datenverarbeitungsverordnung BAZG vom 23. Aug. 2017 (SR 631.061).
-[^9]: Fassung gemäss Anhang Ziff. 1 der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4671).
-[^10]: Eingefügt durch Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
-[^11]: SR 235.1
-[^12]: SR 172.021
-[^13]: SR 152.1
-[^14]: SR 235.11
-[^15]: SR 120.73
-[^16]: Fassung gemäss Anhang Ziff. 10 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^17]: [AS 2000 1127; 2004 4559; 2007 1469 Anhang 4 Ziff. 5]
+[^5]: Fassung gemäss Anhang 2 Ziff. II 37 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^6]: SR 235.11
+[^7]: Fassung gemäss Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+[^8]: Fassung gemäss Anhang Ziff. 1 der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4671).
+[^9]: [AS 2007 1715; 2008 583 Ziff. III 2; 2009 709 Art. 10, 5577 Art. 44 Ziff. 1, 6233 Ziff. III; 2012 3477 Anhang Ziff. 3; 2013 3111 Anhang Ziff. II 2, 3835; 2015 4917 Anhang Ziff. 1; 2016 2667 Anhang Ziff. 2, 4525 Ziff. I 4. AS 2017 4891 Art. 15]. Siehe heute: die Datenverarbeitungsverordnung BAZG vom 23. Aug. 2017 (SR 631.061).
+[^10]: Fassung gemäss Anhang Ziff. 1 der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4671).
+[^11]: Eingefügt durch Ziff. I 1 der V vom 23. Nov. 2016 über die gegenseitige Wahrnehmung von Aufgaben durch Polizeiverbindungsleute und Verbindungsleute der Eidgenössischen Zollverwaltung, in Kraft seit 1. Jan. 2017 (AS 2016 4525).
+[^12]: SR 235.1
+[^13]: Fassung gemäss Anhang 2 Ziff. II 37 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^14]: Fassung gemäss Anhang 2 Ziff. II 37 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^15]: SR 172.021
+[^16]: SR 152.1
+[^17]: SR 235.11
+[^18]: SR 120.73
+[^19]: Fassung gemäss Anhang 2 Ziff. II 37 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^20]: [AS 2000 1127; 2004 4559; 2007 1469 Anhang 4 Ziff. 5]
