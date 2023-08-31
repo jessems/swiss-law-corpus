@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/378"
 title: "Verordnung vom 9. Juni 2006 über die Betriebswachen von Kernanlagen (VBWK)"
 short: "VBWK"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/378/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2006-378-20230101-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/378/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2006-378-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Betriebswachen von Kernanlagen
 
 (VBWK)
 
-vom 9. Juni 2006 (Stand am 1. Januar 2023)
+vom 9. Juni 2006 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -242,7 +242,7 @@ Der Betriebswächter oder die Betriebswächterin muss über folgende Qualifikati
 
 ###### Art. 18
 
-<sup>1</sup> Das ENSI kann Personendaten, insbesondere auch besonders schützenswerte Daten oder Persönlichkeitsprofile nach Artikel 3 Buchstaben c und d des Bundesgesetzes vom 19. Juni 1992[^14] über den Datenschutz, von Angehörigen der Betriebswachen bearbeiten, soweit es diese zur Erfüllung seiner Aufgaben nach dieser Verordnung benötigt, um zu prüfen, ob die Anforderungen an die Angehörigen der Betriebswachen erfüllt sind.[^15]
+<sup>1</sup> Das ENSI kann Personendaten, insbesondere auch besonders schützenswerte Daten nach Artikel 5 Buchstaben c des Datenschutzgesetzes vom 25. September 2020[^14], von Angehörigen der Betriebswachen bearbeiten, soweit es diese zur Erfüllung seiner Aufgaben nach dieser Verordnung benötigt, um zu prüfen, ob die Anforderungen an die Angehörigen der Betriebswachen erfüllt sind.[^15]
 
 <sup>2</sup>
 
@@ -326,4 +326,4 @@ Die Betriebswachen können mit folgenden Ordnungsdienstmittel ausgerüstet werde
 [^12]: Fassung gemäss Ziff. I der V vom vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 806).
 [^13]: SR 732.143.1
 [^14]: SR 235.1
-[^15]: Fassung gemäss Anhang Ziff. 15 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+[^15]: Fassung gemäss Anhang 2 Ziff. II 76 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
