@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/574"
 title: "Ordonnance du 15 septembre 2017 sur les systèmes d'information dans le domaine de la formation professionnelle et des hautes écoles (OSFPrHE)"
 short: "OSFPrHE"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-574-20210401-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-574-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les systèmes d’information dans le domaine de la formation 
 
 (OSFPrHE)
 
-du 15 septembre 2017 (Etat le 1<sup>er</sup> avril 2021)
+du 15 septembre 2017 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -290,9 +290,9 @@ Les données suivantes concernant les requérants peuvent être transmises aux o
 
 # Section 6 Dispositions communes
 
-###### Art. 20 Droits des personnes concernées
+###### Art. 20[^17] Droits des personnes concernées
 
-Les droits des personnes concernées, notamment le droit d’accès et le droit à la rectification ou à la destruction de données, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^17] et ses dispositions d’exécution.
+Les droits des personnes concernées, notamment le droit d’accès et le droit à la rectification ou à la destruction de données, sont régis par la loi fédérale du 25 septembre 2020 sur la protection des données[^18] et ses dispositions d’exécution.
 
 ###### Art. 21 Sécurité des données
 
@@ -300,8 +300,8 @@ Les droits des personnes concernées, notamment le droit d’accès et le droit 
 
 La sécurité des données et la sécurité informatique sont régies par:
 
-- a. la loi fédérale du 19 juin 1992 sur la protection des données[^18] et ses dispositions d’exécution;
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^19].[^20]
+- a.[^19] la loi fédérale du 25 septembre 2020 sur la protection des données[^20] et ses dispositions d’exécution;
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^21].[^22]
 
 <sup>2</sup> Le SEFRI édicte un concept de rôles et d’accès dans lequel il définit son organisation interne, les procédures de traitement des données et de contrôle, et les mesures de sécurité.
 
@@ -333,7 +333,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^14]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3225).
 [^15]: RS 412.101
 [^16]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3225).
-[^17]: RS 235.1
+[^17]: Nouvelle teneur selon l’annexe 2 ch. II 49 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^18]: RS 235.1
-[^19]: RS 120.73
-[^20]: Nouvelle teneur selon l’annexe ch. 24 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^19]: Nouvelle teneur selon l’annexe 2 ch. II 49 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^20]: RS 235.1
+[^21]: RS 120.73
+[^22]: Nouvelle teneur selon l’annexe ch. 24 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
