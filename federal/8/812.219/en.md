@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/291"
 title: "Ordinance of 26 May 2022 on In Vitro Diagnostic Medical Devices (IvDO)"
 short: "IvDO"
 lang: "en"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20220526/en/xml/fedlex-data-admin-ch-eli-cc-2022-291-20220526-en-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2022-291-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on In Vitro Diagnostic Medical Devices
 
 (IvDO)
 
-of 4 May 2022 (Status as of 26 May 2022)
+of 4 May 2022 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -943,7 +943,7 @@ The amendment of other legislation is regulated in Annex 5.
 
 Certificates issued under the old legislation retain their validity until the expiry date stated therein, but no longer than 26 May 2025.
 
-**Art. 82**Placing on the market of devices that comply with the old legislation
+###### Art. 82 Placing on the market of devices that comply with the old legislation
 
 <sup>1</sup>
 
@@ -969,7 +969,7 @@ Devices legally placed on the market prior to 26 May 2022 in accordance with par
 - b. devices specified in paragraph 1 letter b point 2: until 26 May 2027;
 - c. devices specified in paragraph 1 letter b points 3 and 4: until 26 May 2028.
 
-**Art. 83**Requirements for devices manufactured and used in healthcare institutions
+###### Art. 83 Requirements for devices manufactured and used in healthcare institutions
 
 The requirements set out in Article 9 for devices manufactured and used in healthcare institutions shall apply from the following dates:
 
@@ -985,11 +985,9 @@ Exemptions issued by Swissmedic under Article 9 paragraph 4 and Article 17 parag
 
 The UDI must be affixed in accordance with Article 16 paragraph 2:
 
-a. for class D devices: from 26 May 2023;
-
-b. for class B and C devices: from 26 May 2025;
-
-c. for class A devices: from 26 May 2027;
+- a. for class D devices: from 26 May 2023;
+- b. for class B and C devices: from 26 May 2025;
+- c. for class A devices: from 26 May 2027;
 
 ###### Art. 86 Designation of an authorised representative
 
@@ -1047,7 +1045,7 @@ The terms listed below and used in EU-IVDR[^76] and this Ordinance are equivalen
 
 | EU | Switzerland |
 |---|---|
-| *a. English terms* |  |
+| a. English terms |  |
 | Union | Switzerland |
 | Member State | Switzerland |
 | Third country | Other state |
@@ -1056,10 +1054,10 @@ The terms listed below and used in EU-IVDR[^76] and this Ordinance are equivalen
 | Harmonised standard | Designated standard |
 | State of the art | Scientific and technological standards |
 | EU declaration of conformity | Declaration of conformity |
-| Official Journal of the European Union | Federal Gazette (*Bundesblatt*) |
+| Official Journal of the European Union | Federal Gazette (Bundesblatt) |
 | Established outside / within the Union | Domiciled in / outside Switzerland |
 | Authority | Competent authority under Swiss law |
-| *a. Deutsche Ausdrücke* |  |
+| a. Deutsche Ausdrücke |  |
 | Union | Schweiz |
 | Mitgliedstaat | Schweiz |
 | Drittstaat / Drittland | anderer Staat |
@@ -1073,7 +1071,7 @@ The terms listed below and used in EU-IVDR[^76] and this Ordinance are equivalen
 | Behörde | Nach schweizerischem Recht zuständige Behörde |
 | Angehörige der Gesundheitsberufe | Gesundheitsfachpersonen |
 | Aussetzung | Suspendierung |
-| *b. French terms* |  |
+| b. French terms |  |
 | Union | Suisse |
 | État membre | Suisse |
 | État tiers / pays tiers | autre État |
@@ -1090,7 +1088,7 @@ The terms listed below and used in EU-IVDR[^76] and this Ordinance are equivalen
 | autorités | autorités compétentes en vertu du droit suisse |
 | retrait des certificats | révocation des certificats |
 | retrait de la désignation | révocation de la désignation |
-| *c. Italian terms* |  |
+| c. Italian terms |  |
 | Unione | Svizzera |
 | Stato Membro | Svizzera |
 | paese terzo | altro Stato |
@@ -1136,7 +1134,7 @@ Where this Ordinance makes reference to provisions of EU-IVDR that in turn make 
 | 4. Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility, OJ L 96 of 29.3.2001, p. 79 | [tab]Ordinance of 25 November 2015[^79] on Electromagnetic Compatibility |
 | 5. Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery, and amending Directive 95/16/EC, OJ L 157 of 09.06.2006, p. 24 | [tab]Machine Ordinance of 2 April 2008[^80] |
 | 6. Regulation (EU) No 1025/2012 of the European Parliament and of the Council of 25 October 2012 on European standardisation, amending Council Directives 89/686/EEC and 93/15/EEC and Directives 94/9/EC, 94/25/EC, 95/16/EC, 97/23/EC, 98/34/EC, 2004/22/EC, 2007/23/EC, 2009/23/EC and 2009/105/EC of the European Parliament and of the Council and repealing Council Decision 87/95/EEC and Decision No 1673/2006/EC of the European Parliament and of the Council, OJ L 316 of 14.11.2021, p. 12 | [tab]Therapeutic Products Act of <br>15 December 2000 and Federal Act of 6 October 1995[^81] on Technical Barriers to Trade |
-| 7. Regulation (EC) No 45/2001 of the European Parliament and of the Council of 18 December 2000 on the protection of individuals with regard to the processing of personal data by the Community institutions and bodies and on the free movement of such data, OJ L 8 of 12.1.2001, p. 1 | [tab]Federal Act of 19 June 1992[^82] on Data Protection |
+| 7. Regulation (EC) No 45/2001 of the European Parliament and of the Council of 18 December 2000 on the protection of individuals with regard to the processing of personal data by the Community institutions and bodies and on the free movement of such data, OJ L 8 of 12.1.2001, p. 1 | [tab]Data Protection Act of 25 September 2023[^82] |
 | 8. Regulation (EC) No. 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93, OJ L 218 of 13.8.2008, p. 30 | [tab]Federal Act of 6 October 1995 on Technical Barriers to Trade and Product Safety Act of 12 June 2009[^83] |
 | 9. Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1 | [tab]Chemicals Act of 15 December 2000[^84] |
 | 10. Council Directive 80/181/EEC of 20 December 1979 on the approximation of the laws of the Member States relating to units of measurement and on the repeal of Directive 71/354/EEC, OJ L 39 of 15.2.1980, p. 40 | [tab]Metrology Act of 17 June 2011[^85] |

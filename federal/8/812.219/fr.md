@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/291"
 title: "Ordonnance du 4 mai 2022 sur les dispositifs médicaux de diagnostic in vitro (ODiv)"
 short: "ODiv"
 lang: "fr"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20220526/fr/xml/fedlex-data-admin-ch-eli-cc-2022-291-20220526-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2022-291-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les dispositifs médicaux de diagnostic in vitro
 
 (ODiv)
 
-du 4 mai 2022 (Etat le 26 mai 2022)
+du 4 mai 2022 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -232,7 +232,7 @@ L’information relative au dispositif peut être rédigée dans moins de trois 
 
 <sup>4</sup> Les obligations et modalités découlant de l’identification et de l’enregistrement des dispositifs sont régies par les art. 24 et 26 et par l’annexe VI RDIV-UE, compte tenu des amendements apportés à ladite annexe par la Commission européenne au moyen de ses actes délégués[^24].
 
-<sup>5</sup> ...[^25]
+<sup>5</sup> …[^25]
 
 # Chapitre 3 Évaluation de la conformité, certificat et déclaration
 
@@ -1013,7 +1013,7 @@ Les opérateurs économiques qui ont mis sur le marché des dispositifs avant le
 
 <sup>1</sup> Les obligations de déclaration pour les fabricants sis en Suisse visées à l’art. 6, al. 2 et 4, ODim[^73] dans sa version du 26 novembre 2017[^74] restent applicables jusqu’à l’entrée en vigueur de l’art. 16, al. 5.
 
-<sup>2</sup> ...[^75]
+<sup>2</sup> …[^75]
 
 <sup>3</sup>
 
@@ -1039,7 +1039,7 @@ Les expressions suivantes utilisées dans le RDIV-UE[^76] ont les équivalents c
 
 | Union européenne | Suisse |
 |---|---|
-| *a. Expressions en allemand* |  |
+| a. Expressions en allemand |  |
 | Union | Schweiz |
 | Mitgliedstaat | Schweiz |
 | Drittstaat / Drittland | anderer Staat |
@@ -1053,7 +1053,7 @@ Les expressions suivantes utilisées dans le RDIV-UE[^76] ont les équivalents c
 | Behörde | Nach schweizerischem Recht zuständige Behörde |
 | Angehörige der Gesundheitsberufe | Gesundheitsfachpersonen |
 | Aussetzung | Suspendierung |
-| *b. Expressions en français* |  |
+| b. Expressions en français |  |
 | Union | Suisse |
 | État membre | Suisse |
 | État tiers / pays tiers | autre État |
@@ -1070,7 +1070,7 @@ Les expressions suivantes utilisées dans le RDIV-UE[^76] ont les équivalents c
 | autorités | autorités compétentes en vertu du droit suisse |
 | retrait des certificats | révocation des certificats |
 | retrait de la désignation | révocation de la désignation |
-| *c. Expressions en italien* |  |
+| c. Expressions en italien |  |
 | Unione | Svizzera |
 | Stato Membro | Svizzera |
 | paese terzo | altro Stato |
@@ -1116,7 +1116,7 @@ Dans la présente ordonnance, lorsqu’il est fait référence à des dispositio
 | 4. Directive 2014/30/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des États membres concernant la compatibilité électromagnétique, JO L 96 du 29.3.2014, p.79 | Ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique[^79] |
 | 5. Directive 2006/42/CE du Parlement européen et du Conseil du 17 mai 2006 relative aux machines et modifiant la directive 95/16/CE, JO L 157 du 9.6.2006, p. 24 | Ordonnance du 2 avril 2008 sur la sécurité des machines[^80] |
 | 6. Règlement (UE) n<sup>o</sup> 1025/2012 du Parlement européen et du Conseil du 25 octobre 2012 relatif à la normalisation européenne, modifiant les directives 89/686/CEE et 93/15/CEE du Conseil ainsi que les directives 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE et 2009/105/CE du Parlement européen et du Conseil et abrogeant la décision 87/95/CEE du Conseil et la décision n<sup>o</sup> 1673/2006/CE du Parlement européen et du Conseil, JO L 316 du 14.11.2012, p. 12 | Loi du 15 décembre 2000 sur les produits thérapeutiques et loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^81] |
-| 7. Règlement (CE) n<sup>o</sup> 45/2001 du Parlement européen et du Conseil du 18 décembre 2000 relatif à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les institutions et organes communautaires et à la libre circulation de ces données, JO L 8 du 12.1.2001, p. 1 | Loi fédérale du 19 juin 1992 sur la protection des données[^82] |
+| 7. Règlement (CE) n<sup>o</sup> 45/2001 du Parlement européen et du Conseil du 18 décembre 2000 relatif à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les institutions et organes communautaires et à la libre circulation de ces données, JO L 8 du 12.1.2001, p. 1 | Loi fédérale du 25 septembre 2020 sur la protection des données[^82] |
 | 8. Règlement (CE) n<sup>o</sup> 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) n<sup>o</sup> 339/93 du Conseil, JO L 218 du 13.8.2008, p. 30 | Loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce et loi fédérale du 12 juin 2009 sur la sécurité des produits[^83] |
 | 9. Règlement (CE) n<sup>o</sup> 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) n<sup>o</sup> 793/93 du Conseil et le règlement (CE) n<sup>o</sup> 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1 | Loi du 15 décembre 2000 sur les produits chimiques[^84] |
 | 10. Directive 80/181/CEE du Conseil, du 20 décembre 1979, concernant le rapprochement des législations des États membres relatives aux unités de mesure et abrogeant la directive 71/354/CEE, JO L 39 du 15.2.1980, p. 40 | Loi fédérale du 17 juin 2011 sur la métrologie[^85] |
@@ -1165,7 +1165,7 @@ Annexe 5
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^90]
+…[^90]
 
 [^1]: RS 812.21
 [^2]: RS 734.0
