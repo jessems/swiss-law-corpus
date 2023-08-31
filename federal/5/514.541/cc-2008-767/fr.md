@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Ordonnance du 2 juillet 2008 sur les armes, les accessoires d'armes et les munitions (Ordonnance sur les armes, OArm)"
 short: "OArm"
 lang: "fr"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-767-20230401-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-767-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les armes, les accessoires d’armes et les munitions
 
 (Ordonnance sur les armes, OArm)
 
-du 2 juillet 2008 (État le 1<sup>er</sup> avril 2023)
+du 2 juillet 2008 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1005,8 +1005,6 @@ Les émoluments jusqu’à concurrence de 1000 francs peuvent être perçus d’
 
 ###### Art. 58[^120] Tâches (art. 31c LArm)
 
-<sup>1</sup>
-
 L’OCA est notamment chargé:
 
 - a. de contrôler l’authenticité des attestations étrangères et de délivrer les attestations officielles (art. 6*b*, al. 2, et art. 9*a*, al. 2, LArm);
@@ -1016,22 +1014,22 @@ L’OCA est notamment chargé:
 - e. de conseiller les autorités d’exécution (art. 31*c*, al. 2, let. a, LArm), l’administration et les citoyens;
 - f. de délivrer des autorisations générales aux compagnies aériennes étrangères (art. 31*c*, al. 2, let. f, LArm);
 - g. de traiter, en qualité d’interlocuteur pour les questions d’ordre technique et opérationnel, les demandes de traçage émises par des autorités suisses ou étrangères (art. 31*c*, al. 2, let. b<sup>bis</sup>, LArm);
-- h.
-  de gérer les fichiers suivants:
-  - 1. les fichiers visés à l’art. 32*a*, al. 1, LArm,
-  - 2. le fichier DANTRAG (art. 59*a*);
+- h.[^121]
+  de gérer les banques de données suivantes:
+  - 1. les banques de données visées à l’art. 32*a*, al. 1, LArm,
+  - 2. la banque de données DANTRAG (art. 59*a*);
 - i. d’attribuer les numéros de marquage aux titulaires d’une patente de commerce d’armes (art. 28*a*);
 - j. de coordonner les activités des autorités cantonales d’exécution et, notamment, de recueillir des informations sur la pratique des autorités cantonales en matière d’autorisation;
 - k. d’édicter des directives et d’élaborer des documents en vue des examens pour la patente de commerce d’armes et pour le permis de port d’armes;
-- l.[^121] de mettre à la disposition des autorités cantonales compétentes, sous forme électronique, les formulaires prévus par la loi.
+- l.[^122] de mettre à la disposition des autorités cantonales compétentes, sous forme électronique, les formulaires prévus par la loi.
 
 # Chapitre 10 Traitement et protection des données
 
-###### Art. 59[^122] Contenu du DARUE
+###### Art. 59[^123] Contenu du DARUE
 
 <sup>1</sup>
 
-Le fichier DARUE contient les données suivantes à propos des titulaires de patentes de commerce d’armes qui pratiquent le commerce d’armes à feu, d’éléments essentiels d’armes à feu et d’accessoires d’armes à feu:
+La banque de données DARUE contient les données suivantes à propos des titulaires de patentes de commerce d’armes qui pratiquent le commerce d’armes à feu, d’éléments essentiels d’armes à feu et d’accessoires d’armes à feu:[^124]
 
 - a. leurs nom, prénom, nom de naissance, date de naissance, adresse et nationalité;
 - b. leur numéro de marquage;
@@ -1040,21 +1038,21 @@ Le fichier DARUE contient les données suivantes à propos des titulaires de pat
 
 <sup>2</sup> Les titulaires de patentes de commerce d’armes qui pratiquent le commerce d’armes à feu, d’éléments essentiels d’armes à feu et d’accessoires d’armes à feu doivent communiquer à l’OCA les données énumérées à l’al. 1, let. a et d.
 
-###### Art. 59a[^123] Contenu du DANTRAG
+###### Art. 59a[^125] Contenu du DANTRAG
 
-Le fichier DANTRAG contient:
+La banque de données DANTRAG contient:[^126]
 
 - a. les données concernant la délivrance et le renouvellement d’autorisations conformément à l’art. 58, let. d;
 - b. les documents que l’OCA, les autorités douanières et les autorités cantonales de police échangent électroniquement;
 - c. les données en relation avec la coordination des activités des autorités cantonales d’exécution.
 
-###### Art. 60[^124] Coordonnées et autres données contenues dans les fichiers (art. 32b LArm)
+###### Art. 60[^127] Coordonnées et autres données contenues dans les banques de données[^128] (art. 32b LArm)
 
 <sup>1</sup>
 
 Doivent figurer comme coordonnées:
 
-- a.[^125] dans le DEWA, le DEWS, le DEBBWA et l’ASWA ainsi que dans les systèmes d’information électroniques relatif à l’acquisition et à la possession d’armes à feu et dans le système d’information harmonisé commun relatif à l’acquisition et à la possession d’armes à feu: le nom, le prénom, le nom de naissance, la date de naissance, l’adresse et la nationalité;
+- a.[^129] dans le DEWA, le DEWS, le DEBBWA et l’ASWA ainsi que dans les systèmes d’information électroniques relatif à l’acquisition et à la possession d’armes à feu et dans le système d’information harmonisé commun relatif à l’acquisition et à la possession d’armes à feu: le nom, le prénom, le nom de naissance, la date de naissance, l’adresse et la nationalité;
 - b. dans le DAWA: le nom, le prénom, le nom de naissance, la date de naissance et l’adresse.
 
 <sup>2</sup>
@@ -1064,7 +1062,7 @@ Outre les données requises par l’art. 32*b*, al. 2, LArm, doivent aussi figur
 - a. dans le DEBBWA: des données sur le fabricant et le calibre;
 - b. dans le DAWA: des données sur le fabricant et le calibre, ainsi que la date de la reprise de l’arme à feu par le service compétent de l’administration militaire.
 
-###### Art. 61[^126] Droits d’accès (art. 32c LArm)
+###### Art. 61[^130] Droits d’accès (art. 32c LArm)
 
 <sup>1</sup>
 
@@ -1074,7 +1072,7 @@ Aux fins d’exécution de la législation sur les armes, les autorités suivant
 - b. les autorités cantonales de police;
 - c. les autorités douanières.
 
-<sup>1a</sup> fedpol peut consulter en ligne les données du DEBBWA et du DAWA pour traiter les demandes d’autorisation d’acquisition et d’autorisation exceptionnelle relatives à des précurseurs de substances explosibles, vérifier ces autorisations et traiter les signalements d’événements suspects en vertu de la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles[^127].[^128]
+<sup>1a</sup> fedpol peut consulter en ligne les données du DEBBWA et du DAWA pour traiter les demandes d’autorisation d’acquisition et d’autorisation exceptionnelle relatives à des précurseurs de substances explosibles, vérifier ces autorisations et traiter les signalements d’événements suspects en vertu de la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles[^131].[^132]
 
 <sup>2</sup>
 
@@ -1087,76 +1085,64 @@ En outre, les autorités suivantes peuvent consulter en ligne les données du DE
 - e. la Division de la protection des informations et des objets;
 - f. les commandements cantonaux d’arrondissement.
 
-<sup>3</sup> Aux fins d’exécution de leurs tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^129], du code de procédure pénale[^130] et de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^131], la Police judiciaire fédérale et la Coopération policière internationale de fedpol peuvent consulter en ligne les données du DEWA, du DEBBWA, du DAWA, du DANTRAG et du système d’information harmonisé commun relatif à l’acquisition et à la possession d’armes à feu.
+<sup>3</sup> Aux fins d’exécution de leurs tâches en vertu de la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^133], du code de procédure pénale[^134] et de la loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins[^135], la Police judiciaire fédérale et la Coopération policière internationale de fedpol peuvent consulter en ligne les données du DEWA, du DEBBWA, du DAWA, du DANTRAG et du système d’information harmonisé commun relatif à l’acquisition et à la possession d’armes à feu.
 
 <sup>4</sup> Aux fins d’exécution de leurs tâches en vertu du code de procédure pénale, les autorités cantonales de poursuite pénale peuvent être autorisées à consulter en ligne les données du DEWA, du DEBBWA, du DAWA, du DANTRAG et du système d’information harmonisé commun relatif à l’acquisition et à la possession d’armes à feu.
 
 <sup>5</sup> Seul l’OCA est autorisé à accéder aux données du DEWS.
 
-<sup>5bis</sup> Les autorités qui ont la compétence de délivrer des autorisations en vertu de la LArm peuvent, jusqu’à 10 ans après la destruction de l’arme, accéder aux données du système d’information électronique relatif à l’acquisition et à la possession d’armes à feu et à celles du système d’information harmonisé commun relatif à l’acquisition et à la possession d’armes à feu. Les autorités qui agissent dans le domaine de la prévention des infractions et de la poursuite des infractions peuvent accéder à ces données jusqu’à leur effacement.[^132]
+<sup>5bis</sup> Les autorités qui ont la compétence de délivrer des autorisations en vertu de la LArm peuvent, jusqu’à 10 ans après la destruction de l’arme, accéder aux données du système d’information électronique relatif à l’acquisition et à la possession d’armes à feu et à celles du système d’information harmonisé commun relatif à l’acquisition et à la possession d’armes à feu. Les autorités qui agissent dans le domaine de la prévention des infractions et de la poursuite des infractions peuvent accéder à ces données jusqu’à leur effacement.[^136]
 
 <sup>6</sup> Les droits d’accès sont réglés à l’annexe 3.
 
-###### Art. 62[^133] Utilisation du système de gestion des données d'identification de la Confédération (art. 32c, al. 7, LArm)
+###### Art. 62[^137] Utilisation du système de gestion des données d'identification de la Confédération (art. 32c, al. 7, LArm)
 
 <sup>1</sup> Aux fins de contrôle de l'accès au système d'information harmonisé commun relatif à l'acquisition et à la possession d'armes à feu, il est possible d'utiliser le système de gestion des données d'identification de la Confédération. Celui-ci permet de contrôler l'identité des utilisateurs et de communiquer le nom d'utilisateur, l'adresse électronique et les identificateurs locaux.
 
-<sup>2</sup> Aux fins de gestion fine de l’accès, la Chancellerie fédérale peut, à titre régulier et pour chaque utilisateur, communiquer au système d’information harmonisé commun relatif à l’acquisition et à la possession d’armes à feu les données relatives au nom, le sigle, les identificateurs locaux, l’adresse électronique, les coordonnées ainsi que les données concernant les rapports de travail, fonctions et rôles de chaque utilisateur qu’elle a tirées du système de gestion des données d’identification de la Confédération.[^134]
+<sup>2</sup> Aux fins de gestion fine de l’accès, la Chancellerie fédérale peut, à titre régulier et pour chaque utilisateur, communiquer au système d’information harmonisé commun relatif à l’acquisition et à la possession d’armes à feu les données relatives au nom, le sigle, les identificateurs locaux, l’adresse électronique, les coordonnées ainsi que les données concernant les rapports de travail, fonctions et rôles de chaque utilisateur qu’elle a tirées du système de gestion des données d’identification de la Confédération.[^138]
 
-###### Art. 63[^135]
+###### Art. 63[^139]
 
-###### Art. 64 Communication des données à un État qui n’est lié par aucun des accords d’association à Schengen[^136] (art. 32e LArm)
+###### Art. 64[^140] Communication des données à un État qui n’est lié par aucun des accords d’association à Schengen (art. 32e LArm)
 
-Il y a protection adéquate de la personne concernée au sens de l’art. 32*e* LArm, quand des garanties suffisantes, résultant notamment de clauses contractuelles et portant sur les données transmises et leur traitement, sont fournies sur les points suivants:
+Il y a protection appropriée de la personne concernée au sens de l’art. 32*e*, al. 3, LArm, lorsque des garanties appropriée respectent les exigences des art. 9 à 12 de l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^141].
 
-- a. les principes de licéité, de bonne foi et d’exactitude sont respectés;
-- b. la finalité de la communication des données est clairement établie;
-- c. les données ne sont traitées que pour la finalité de la communication des données;
-- d. les autorités habilitées à traiter les données transmises sont clairement désignées;
-- e. la transmission des données à un autre État n’assurant pas un niveau de protection adéquat est interdite;
-- f. la conservation et l’effacement des données sont clairement réglées;
-- g. la personne concernée a le droit de faire rectifier des données inexactes;
-- h. la personne concernée est informée du traitement de ses données personnelles et des conditions dans lesquelles il s’inscrit;
-- i. la personne concernée bénéficie d’un droit d’accès à ses données personnelles;
-- j. la sécurité des données est garantie;
-- k. la personne concernée a le droit de saisir en justice une autorité indépendante si elle estime que ses données personnelles ont été traitées de manière illicite.
+###### Art. 65[^142] Droits des personnes concernées
 
-###### Art. 65 Droits des personnes concernées
+Les droits des personnes concernées sont régis par les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^143].
 
-Les droits des personnes concernées sont régis par les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^137].
+###### Art. 66[^144] Durée de conservation des données (art. 32c, al. 8, LArm)[^145]
 
-###### Art. 66[^138] Durée de conservation des données (art. 32c, al. 8, LArm)[^139]
+<sup>1</sup> Les données du DEWA, du DEWS, du DEBBWA, du DAWA, de l’ASWA, du DARUE et du DANTRAG sont conservées pendant 50 ans.[^146]
 
-<sup>1</sup> Les données du DEWA, du DEWS, du DEBBWA, du DAWA, de l’ASWA, du DARUE et du DANTRAG sont conservées pendant 50 ans.[^140]
+<sup>2</sup> Les données du système d’information électronique relatif à l’acquisition et à la possession d’armes à feu et celles du système d’information harmonisé commun relatif à l’acquisition et à la possession d’armes à feu sont conservées pendant 30 ans après la destruction de l’arme. L’effacement des données dans le système d’information électronique d’un canton entraîne celui des données dans le système d’information harmonisé commun relatif à l’acquisition et à la possession d’armes à feu.[^147]
 
-<sup>2</sup> Les données du système d’information électronique relatif à l’acquisition et à la possession d’armes à feu et celles du système d’information harmonisé commun relatif à l’acquisition et à la possession d’armes à feu sont conservées pendant 30 ans après la destruction de l’arme. L’effacement des données dans le système d’information électronique d’un canton entraîne celui des données dans le système d’information harmonisé commun relatif à l’acquisition et à la possession d’armes à feu.[^141]
+###### Art. 66a[^148] Journalisation
 
-###### Art. 66a[^142] Journalisation
+Le traitement de données dans les banques de données visées à l’art. 32*a*, al. 1, LArm et dans la banque de données visée à l’art. 59*a* de la présente ordonnance est journalisé. Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.
 
-Le traitement de données dans les fichiers visés à l’art. 32*a*, al. 1, LArm et dans le fichier visé à l’art. 59*a* de la présente ordonnance est journalisé. Les procès-verbaux sont conservés pendant un an.
+###### Art. 66b[^149] Archivage
 
-###### Art. 66b[^143] Archivage
+Les données personnelles issues de la banque de données visée à l’art. 59*a* sont proposées aux Archives fédérales suisses conformément à l’art. 38 LPD[^150] et à l’art. 6 de la loi fédérale du 26 juin 1998 sur l’archivage[^151].
 
-Les données personnelles issues du fichier électronique visé à l’art. 59*a* sont proposées aux Archives fédérales suisses conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données[^144] et à l’art. 6 de la loi fédérale du 26 juin 1998 sur l’archivage[^145].
-
-###### Art. 66c[^146] Sécurité des données
+###### Art. 66c[^152] Sécurité des données
 
 <sup>1</sup>
 
 La sécurité des données est garantie conformément à:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^147];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^148].[^149]
+- a.[^153] l’OPDo[^154];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^155].[^156]
 
 <sup>2</sup> L’OCA prend les mesures nécessaires du point de vue organisationnel pour empêcher les accès non autorisés aux données.
 
-###### Art. 66d[^150] Règlement de traitement
+###### Art. 66d[^157] Règlement de traitement
 
-Fedpol édicte un règlement relatif au traitement des données dans les fichiers visés à l’art. 32*a*, al. 1, LArm et dans le fichier visé à l’art. 59*a* de la présente ordonnance.
+Fedpol édicte un règlement relatif au traitement des données dans les banques de données visées à l’art. 32*a*, al. 1, LArm et dans la banque de données visée à l’art. 59*a* de la présente ordonnance.
 
 # Chapitre 11 Dispositions finales
 
-###### Art. 67 Exécution par l’Office fédéral de la douane et de la sécurité des frontières[^151] (art. 40, al. 4, LArm)
+###### Art. 67 Exécution par l’Office fédéral de la douane et de la sécurité des frontières[^158] (art. 40, al. 4, LArm)
 
 <sup>1</sup> Le placement sous régime douanier est régi par les dispositions de la législation douanière.
 
@@ -1166,7 +1152,7 @@ Fedpol édicte un règlement relatif au traitement des données dans les fichier
 
 <sup>4</sup> Si l’intervention de la police cantonale n’est pas possible ou n’est pas opportune, l’OFDF, après avoir informé la police des faits, établit le procès-verbal de constat et le remet, avec les objets mis sous séquestre, aux autorités d’instruction compétentes en vue de l’ouverture d’une procédure pénale.
 
-###### Art. 68[^152] Communications des autorités cantonales à l’OCA (art. 30a, 31, al. 4, et 32k LArm)[^153]
+###### Art. 68[^159] Communications des autorités cantonales à l’OCA (art. 30a, 31, al. 4, et 32k LArm)[^160]
 
 <sup>1</sup> Les dispositions d’exécution cantonales doivent être communiquées à l’OCA.
 
@@ -1174,28 +1160,28 @@ Fedpol édicte un règlement relatif au traitement des données dans les fichier
 
 L’autorité compétente du canton de domicile communique à l’OCA, dans le cadre de la procédure automatisée, les données suivantes sur les personnes dont l’autorisation a été refusée ou révoquée, ou dont l’arme a été confisquée:
 
-- a.[^154] le nom, le prénom, le nom de naissance, la date de naissance, l’adresse, la nationalité et le numéro AVS ainsi que, en cas de refus ou de révocation de l’autorisation ou en cas de confiscation de l’arme, les circonstances qui ont justifié cette décision;
+- a.[^161] le nom, le prénom, le nom de naissance, la date de naissance, l’adresse, la nationalité et le numéro AVS ainsi que, en cas de refus ou de révocation de l’autorisation ou en cas de confiscation de l’arme, les circonstances qui ont justifié cette décision;
 - b. le type, le fabricant, la désignation, le calibre et le numéro de l’arme ainsi que la date de l’acquisition;
-- c. la date de la saisie dans le fichier.[^155]
+- c.[^162] la date de la saisie dans la banque de données.[^163]
 
 <sup>3</sup>
 
 Elle transmet en outre à l’OCA, dans le cadre de la procédure automatisée, les informations visées à l’al. 2, let. a à c, dont elle dispose sur les personnes:
 
 - a. non titulaires d’un permis d’établissement qui ont acquis en Suisse une arme, un élément essentiel d’arme ou un composant d’arme spécialement conçu;
-- b. domiciliées dans un autre État Schengen qui ont acquis en Suisse une arme à feu, un élément essentiel d’arme ou un composant d’arme spécialement conçu.[^156]
+- b. domiciliées dans un autre État Schengen qui ont acquis en Suisse une arme à feu, un élément essentiel d’arme ou un composant d’arme spécialement conçu.[^164]
 
-<sup>4</sup> La délivrance et la révocation de patentes de commerce d’armes doivent être immédiatement communiquées à l’OCA dans le cadre de la procédure automatisée. Celui-ci informe le Secrétariat d’État à l’économie.[^157]
+<sup>4</sup> La délivrance et la révocation de patentes de commerce d’armes doivent être immédiatement communiquées à l’OCA dans le cadre de la procédure automatisée. Celui-ci informe le Secrétariat d’État à l’économie.[^165]
 
 ###### Art. 69 Communications de l’administration militaire à l’OCA (art. 32j, al. 2, LArm)
 
-La Base logistique de l’armée communique à l’OCA, dans le cadre de la procédure automatisée, les données suivantes sur les personnes qui se sont vu remettre en propriété à leur sortie de l’armée une arme, un élément essentiel d’arme ou un composant d’arme spécialement conçu, ou qui se sont vu reprendre ou retirer leur arme personnelle ou l’arme qui leur a été remise en prêt ou à qui aucune arme n’a été remise:[^158]
+La Base logistique de l’armée communique à l’OCA, dans le cadre de la procédure automatisée, les données suivantes sur les personnes qui se sont vu remettre en propriété à leur sortie de l’armée une arme, un élément essentiel d’arme ou un composant d’arme spécialement conçu, ou qui se sont vu reprendre ou retirer leur arme personnelle ou l’arme qui leur a été remise en prêt ou à qui aucune arme n’a été remise:[^166]
 
-- a.[^159] le nom, le prénom, le nom de naissance, la date de naissance, l’adresse et le numéro AVS de la personne ainsi que, en cas de reprise, de retrait ou de non-remise de l’arme, les circonstances qui ont justifié cette décision;
+- a.[^167] le nom, le prénom, le nom de naissance, la date de naissance, l’adresse et le numéro AVS de la personne ainsi que, en cas de reprise, de retrait ou de non-remise de l’arme, les circonstances qui ont justifié cette décision;
 - b. le type, le fabricant, la désignation, le calibre et le numéro de l’arme, ainsi que la date de l’aliénation;
-- c. la date de la saisie des données dans le fichier.
+- c.[^168] la date de la saisie des données dans la banque de données.
 
-###### Art. 70[^160] Communications de l’OCA (art. 32c, al. 4 et 5, LArm)
+###### Art. 70[^169] Communications de l’OCA (art. 32c, al. 4 et 5, LArm)
 
 <sup>1</sup>
 
@@ -1203,7 +1189,7 @@ Dans le cadre de la procédure automatisée, l’OCA communique à la Base logis
 
 - a. le nom, le prénom, le nom de naissance, la date de naissance, l’adresse et le numéro AVS ainsi que, en cas de refus ou de retrait de l’autorisation ou en cas de mise sous séquestre de l’arme, les circonstances qui ont justifié cette décision;
 - b. le type, le fabricant, la désignation, le calibre et le numéro de l’arme ainsi que la date de l’aliénation;
-- c. la date de la saisie dans le fichier.
+- c.[^170] la date de la saisie dans la banque de données.
 
 <sup>2</sup>
 
@@ -1211,15 +1197,15 @@ Dans le cadre de la procédure automatisée, il communique à l’autorité comp
 
 - a. le nom, le prénom, le nom de naissance, la date de naissance, l’adresse et le numéro AVS ainsi que, en cas de reprise, de retrait ou de non-remise de l’arme, les circonstances qui ont justifié cette décision;
 - b. le type, le fabricant, la désignation, le calibre et le numéro de l’arme, ainsi que la date de l’aliénation;
-- c. la date de la saisie dans le fichier.
+- c.[^171] la date de la saisie dans la banque de données.
 
-###### Art. 71[^161] Annonce de la possession légitime d’armes à feu et confirmation (art. 42b, al. 1, LArm)
+###### Art. 71[^172] Annonce de la possession légitime d’armes à feu et confirmation (art. 42b, al. 1, LArm)
 
 <sup>1</sup> L’annonce visée à l’art. 42*b* LArm à l’autorité cantonale compétente peut être effectuée au moyen du formulaire prévu à cet effet. Les cantons doivent par ailleurs rendre possible une inscription électronique.
 
 <sup>2</sup> L’autorité cantonale compétente confirme la possession d’armes ayant été annoncées en vertu de l’art. 42*b*, al. 1, LArm ou auxquelles s’applique l’exception visée à l’art. 42*b*, al. 2, LArm. Elle définit si les confirmations sont fournies d’office ou sur demande.
 
-###### Art. 71a[^162] Disposition transitoire relative à la modification du 14 juin 2019
+###### Art. 71a[^173] Disposition transitoire relative à la modification du 14 juin 2019
 
 <sup>1</sup> Les permis d’acquisition délivrés avant l’entrée en vigueur de la modification du 14 juin 2019 permettent toujours d’acquérir des armes à feu automatiques d’ordonnance transformées en armes à feu semi-automatiques et des armes à feu visées à l’art. 5, al. 1, let. c et d, LArm. Ils ne peuvent toutefois plus être prolongés pour ces armes.
 
@@ -1233,7 +1219,7 @@ Les cantons fixent la manière dont se déroule la déclaration électronique vi
 
 - a. annonces visées aux art. 9*c*, 11, al. 3, et 17, al. 7, LArm et 9*e* de la présente ordonnance, dans un délai de 20 jours au lieu des 30 jours prévus;
 - b. annonces concernant l’introduction sur le territoire suisse d’armes à feu et d’éléments essentiels d’armes à feu: ces annonces doivent contenir les indications visées à l’art. 30*a*, al. 2, et être adressées par courrier électronique dans un délai de 20 jours à l’autorité compétente du canton de domicile du titulaire de la patente de commerce d’armes;
-- c. annonces concernant le remplacement d’éléments d’armes visés aux art. 9*d* et 20, al. 2: ces annonces doivent contenir les indications visées à l’art. 30*a*, al. 2, et être adressées par courrier électronique dans un délai de 20 jours à l’autorité compétente du canton de domicile de l’acquéreur.[^163]
+- c. annonces concernant le remplacement d’éléments d’armes visés aux art. 9*d* et 20, al. 2: ces annonces doivent contenir les indications visées à l’art. 30*a*, al. 2, et être adressées par courrier électronique dans un délai de 20 jours à l’autorité compétente du canton de domicile de l’acquéreur.[^174]
 
 ###### Art. 72 Abrogation et modification du droit en vigueur
 
@@ -1403,14 +1389,14 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 21 septembre 1998 sur les armes[^164];
-- 2. l’ordonnance du DFJP du 1<sup>er</sup> février 2002 sur les munitions soumises à interdiction[^165].
+- 1. l’ordonnance du 21 septembre 1998 sur les armes[^175];
+- 2. l’ordonnance du DFJP du 1<sup>er</sup> février 2002 sur les munitions soumises à interdiction[^176].
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^166]
+…[^177]
 
 [^1]: RS 514.54
 [^2]: RS 510.10
@@ -1532,49 +1518,60 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^118]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
 [^119]: RS 172.041.1
 [^120]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^121]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
-[^122]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^123]: Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^124]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^125]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
-[^126]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
-[^127]: RS 941.42
-[^128]: Introduit par l’annexe 2 ch. 9 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
-[^129]: RS 360
-[^130]: RS 312.0
-[^131]: RS 312.2
-[^132]: Introduit par le ch. I de l’O du 14 juin 2019, en vigueur depuis le 14 déc. 2019 (RO 2019 2377).
-[^133]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
-[^134]: Nouvelle teneur selon l’annexe ch. 13 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^135]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 28 juil. 2010 (RO 2010 2827).
-[^136]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^137]: RS 235.1
-[^138]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010 (RO 2010 2827).
-[^139]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
-[^140]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^141]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2019, en vigueur depuis le 14 déc. 2019 (RO 2019 2377).
-[^142]: Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^143]: Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^144]: RS 235.1
-[^145]: RS 152.1
-[^146]: Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^147]: RS 235.11
-[^148]: RS 120.73
-[^149]: Nouvelle teneur selon l’annexe ch. 11 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^150]: Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^151]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^152]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
-[^153]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
-[^154]: Nouvelle teneur selon l’annexe ch. II 21 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^155]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
-[^156]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
-[^157]: Anciennement al. 3.
-[^158]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
-[^159]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^121]: Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^122]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^123]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^124]: Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^125]: Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^126]: Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^127]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^128]: Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^129]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^130]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^131]: RS 941.42
+[^132]: Introduit par l’annexe 2 ch. 9 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^133]: RS 360
+[^134]: RS 312.0
+[^135]: RS 312.2
+[^136]: Introduit par le ch. I de l’O du 14 juin 2019, en vigueur depuis le 14 déc. 2019 (RO 2019 2377).
+[^137]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^138]: Nouvelle teneur selon l’annexe ch. 13 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^139]: Abrogé par le ch. I de l’O du 4 juin 2010, avec effet au 28 juil. 2010 (RO 2010 2827).
+[^140]: Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^141]: RS 235.11
+[^142]: Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^143]: RS 235.1
+[^144]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 28 juil. 2010 (RO 2010 2827).
+[^145]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^146]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^147]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2019, en vigueur depuis le 14 déc. 2019 (RO 2019 2377).
+[^148]: Introduit par le ch. I de l’O du 21 nov. 2012 (RO 2012 6781). Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^149]: Introduit par le ch. I de l’O du 21 nov. 2012 (RO 2012 6781). Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^150]: RS 235.1
+[^151]: RS 152.1
+[^152]: Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
+[^153]: Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^154]: RS 235.11
+[^155]: RS 120.73
+[^156]: Nouvelle teneur selon l’annexe ch. 11 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^157]: Introduit par le ch. I de l’O du 21 nov. 2012 (RO 2012 6781). Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^158]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^159]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6781).
 [^160]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
-[^161]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2019, en vigueur depuis le 15 août 2019 (RO 2019 2377).
-[^162]: Introduit par le ch. I de l’O du 14 juin 2019, en vigueur depuis le 15 août 2019 (RO 2019 2377).
-[^163]: En vigueur depuis le 14 déc. 2019 (RO 2019 2377).
-[^164]: [RO 1998 2549; 2001 1009; 2002 319 2671; 2003 5143; 2005 2695 ch. II 4; 2007 1469 annexe 4 ch. 11]
-[^165]: [RO 2002 258]
-[^166]: Les mod. peuvent être consultées au RO 2008 5525.
+[^161]: Nouvelle teneur selon l’annexe ch. II 21 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^162]: Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^163]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^164]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^165]: Anciennement al. 3.
+[^166]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^167]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^168]: Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^169]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 2117).
+[^170]: Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^171]: Nouvelle teneur selon l’annexe 2 ch. II 65 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^172]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2019, en vigueur depuis le 15 août 2019 (RO 2019 2377).
+[^173]: Introduit par le ch. I de l’O du 14 juin 2019, en vigueur depuis le 15 août 2019 (RO 2019 2377).
+[^174]: En vigueur depuis le 14 déc. 2019 (RO 2019 2377).
+[^175]: [RO 1998 2549; 2001 1009; 2002 319 2671; 2003 5143; 2005 2695 ch. II 4; 2007 1469 annexe 4 ch. 11]
+[^176]: [RO 2002 258]
+[^177]: Les mod. peuvent être consultées au RO 2008 5525.
