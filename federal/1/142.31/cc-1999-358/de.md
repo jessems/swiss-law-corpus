@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Asylgesetz vom 26. Juni 1998 (AsylG)"
 short: "AsylG"
 lang: "de"
-version: "2022-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20221122/de/xml/fedlex-data-admin-ch-eli-cc-1999-358-20221122-de-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1999-358-20230901-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylgesetz
 
 (AsylG)
 
-vom 26. Juni 1998 (Stand am 22. November 2022)
+vom 26. Juni 1998 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1243,15 +1243,15 @@ Das vereinfachte Plangenehmigungsverfahren wird angewendet bei:
 
 ###### Art. 96[^282] Bearbeiten von Personendaten
 
-<sup>1</sup> Das SEM, die Beschwerdebehörden sowie die mit Aufgaben nach diesem Gesetz beauftragten privaten Organisationen können Personendaten, insbesondere auch besonders schützenswerte Daten oder Persönlichkeitsprofile nach Artikel 3 Buchstaben c und d des Bundesgesetzes vom 19. Juni 1992[^283] über den Datenschutz (DSG) einer asylsuchenden oder schutzbedürftigen Person und ihrer Angehörigen bearbeiten oder bearbeiten lassen, soweit sie diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+<sup>1</sup> Das SEM, die Beschwerdebehörden sowie die mit Aufgaben nach diesem Gesetz beauftragten privaten Organisationen können Personendaten von asylsuchenden oder schutzbedürftigen Personen und ihren Angehörigen, einschliesslich besonders schützenswerter Personendaten nach Artikel 5 Buchstabe c des Datenschutzgesetzes vom 25. September 2020[^283] (DSG), bearbeiten oder bearbeiten lassen, soweit sie diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.[^284]
 
-<sup>2</sup> Die zur Bekämpfung der Schwarzarbeit erforderlichen Daten dürfen von den Behörden nach Absatz 1 gemäss den Artikeln 11 und 12 des Bundesgesetzes vom 17. Juni 2005[^284] gegen die Schwarzarbeit bekannt gegeben werden.[^285]
+<sup>2</sup> Die zur Bekämpfung der Schwarzarbeit erforderlichen Daten dürfen von den Behörden nach Absatz 1 gemäss den Artikeln 11 und 12 des Bundesgesetzes vom 17. Juni 2005[^285] gegen die Schwarzarbeit bekannt gegeben werden.[^286]
 
 ###### Art. 97 Bekanntgabe von Personendaten an den Heimat- oder Herkunftsstaat
 
-<sup>1</sup> Personendaten von Asylsuchenden, anerkannten Flüchtlingen und Schutzbedürftigen dürfen dem Heimat- oder Herkunftsstaat nicht bekannt gegeben werden, wenn dadurch die betroffene Person oder ihre Angehörigen gefährdet würden. Über ein Asylgesuch dürfen keine Angaben gemacht werden.[^286]
+<sup>1</sup> Personendaten von Asylsuchenden, anerkannten Flüchtlingen und Schutzbedürftigen dürfen dem Heimat- oder Herkunftsstaat nicht bekannt gegeben werden, wenn dadurch die betroffene Person oder ihre Angehörigen gefährdet würden. Über ein Asylgesuch dürfen keine Angaben gemacht werden.[^287]
 
-<sup>2</sup> Die für die Organisation der Ausreise zuständige Behörde kann zwecks Beschaffung der für den Vollzug der Wegweisungsverfügung notwendigen Reisepapiere mit dem Heimat- oder Herkunftsstaat Kontakt aufnehmen, wenn in erster Instanz das Vorliegen der Flüchtlingseigenschaft verneint wurde.[^287]
+<sup>2</sup> Die für die Organisation der Ausreise zuständige Behörde kann zwecks Beschaffung der für den Vollzug der Wegweisungsverfügung notwendigen Reisepapiere mit dem Heimat- oder Herkunftsstaat Kontakt aufnehmen, wenn in erster Instanz das Vorliegen der Flüchtlingseigenschaft verneint wurde.[^288]
 
 <sup>3</sup>
 
@@ -1263,11 +1263,11 @@ Für den Vollzug einer Wegweisung in den Heimat- oder Herkunftsstaat kann die f�
 - d. weitere Daten aus Dokumenten, die zur Identifikation einer Person dienlich sind;
 - e. Angaben über den Gesundheitszustand, soweit dies im Interesse der betroffenen Person liegt;
 - f. die für die Sicherstellung der Einreise in den Zielstaat sowie für die Sicherheit der Begleitpersonen erforderlichen Daten;
-- g. Angaben über strafrechtliche Verfahren, soweit dies im konkreten Fall zur Abwicklung der Rückübernahme und zur Wahrung der öffentlichen Sicherheit und Ordnung im Heimatstaat erforderlich ist und dadurch die betroffene Person nicht gefährdet wird; Artikel 2 des Rechtshilfegesetzes vom 20. März 1981[^288] gilt sinngemäss.[^289]
+- g. Angaben über strafrechtliche Verfahren, soweit dies im konkreten Fall zur Abwicklung der Rückübernahme und zur Wahrung der öffentlichen Sicherheit und Ordnung im Heimatstaat erforderlich ist und dadurch die betroffene Person nicht gefährdet wird; Artikel 2 des Rechtshilfegesetzes vom 20. März 1981[^289] gilt sinngemäss.[^290]
 
 ###### Art. 98 Bekanntgabe von Personendaten an Drittstaaten und internationale Organisationen
 
-<sup>1</sup> Das SEM und die Beschwerdebehörden dürfen zum Vollzug dieses Gesetzes den mit entsprechenden Aufgaben betrauten ausländischen Behörden und internationalen Organisationen Personendaten bekannt geben, wenn der betreffende Staat oder die internationale Organisation für einen gleichwertigen Schutz der übermittelten Daten Gewähr bietet.
+<sup>1</sup> Das SEM und die Beschwerdebehörden dürfen zum Vollzug dieses Gesetzes den mit entsprechenden Aufgaben betrauten ausländischen Behörden und internationalen Organisationen Personendaten bekannt geben, sofern die Voraussetzungen nach Artikel 16 DSG[^291] erfüllt sind.[^292]
 
 <sup>2</sup>
 
@@ -1281,29 +1281,29 @@ Folgende Personendaten dürfen bekannt gegeben werden:
 - f. die für die Sicherstellung der Einreise in den Zielstaat sowie für die Sicherheit der Begleitpersonen erforderlichen Daten;
 - g. Angaben über Aufenthaltsorte und Reisewege;
 - h. Angaben über Anwesenheitsbewilligungen und erteilte Visa;
-- i. Angaben über ein Asylgesuch (Ort und Datum der Einreichung, Stand des Verfahrens, summarische Angaben über den Inhalt eines getroffenen Entscheides).[^290]
+- i. Angaben über ein Asylgesuch (Ort und Datum der Einreichung, Stand des Verfahrens, summarische Angaben über den Inhalt eines getroffenen Entscheides).[^293]
 
-###### Art. 98a[^291] Zusammenarbeit mit den Strafverfolgungsbehörden
+###### Art. 98a[^294] Zusammenarbeit mit den Strafverfolgungsbehörden
 
 Das SEM oder das Bundesverwaltungsgericht übermittelt den zuständigen Strafverfolgungsbehörden Informationen und Beweismittel über Asylsuchende, bei denen ernsthafte Gründe für den Verdacht bestehen, dass sie ein Verbrechen gegen das Völkerrecht, insbesondere ein Verbrechen gegen den Frieden, ein Kriegsverbrechen, ein Verbrechen gegen die Menschlichkeit, Völkermord oder Folterhandlungen begangen haben.
 
-###### Art. 98b[^292] Biometrische Daten
+###### Art. 98b[^295] Biometrische Daten
 
 <sup>1</sup> Zur Feststellung der Identität von Asylsuchenden und Schutzbedürftigen können die zuständigen Behörden biometrische Daten bearbeiten.
 
-<sup>1bis</sup> Das SEM kann Dritte mit der Bearbeitung von biometrischen Daten beauftragen. Es kontrolliert, ob die beauftragten Dritten die Vorschriften über den Datenschutz und die Informatiksicherheit einhalten.[^293]
+<sup>1bis</sup> Das SEM kann Dritte mit der Bearbeitung von biometrischen Daten beauftragen. Es kontrolliert, ob die beauftragten Dritten die Vorschriften über den Datenschutz und die Informatiksicherheit einhalten.[^296]
 
 <sup>2</sup> Der Bundesrat legt fest, welche biometrischen Daten erhoben werden, und regelt den Zugriff.
 
 ###### Art. 99 Abnahme und Auswertung von Fingerabdrücken
 
-<sup>1</sup> Von Asylsuchenden und Schutzbedürftigen werden die Abdrücke aller Finger abgenommen und Fotografien erstellt. Der Bundesrat kann Ausnahmen für Minderjährige unter 14 Jahren vorsehen.[^294]
+<sup>1</sup> Von Asylsuchenden und Schutzbedürftigen werden die Abdrücke aller Finger abgenommen und Fotografien erstellt. Der Bundesrat kann Ausnahmen für Minderjährige unter 14 Jahren vorsehen.[^297]
 
-<sup>2</sup> Die Fingerabdrücke und Fotografien werden ohne zugehörige Personalien in einer vom Bundesamt für Polizei und vom SEM geführten Datenbank gespeichert.[^295]
+<sup>2</sup> Die Fingerabdrücke und Fotografien werden ohne zugehörige Personalien in einer vom Bundesamt für Polizei und vom SEM geführten Datenbank gespeichert.[^298]
 
-<sup>3</sup> Neu abgenommene Fingerabdrücke werden mit den vom Bundesamt für Polizei geführten Fingerabdrucksammlungen verglichen.[^296]
+<sup>3</sup> Neu abgenommene Fingerabdrücke werden mit den vom Bundesamt für Polizei geführten Fingerabdrucksammlungen verglichen.[^299]
 
-<sup>4</sup> Stellt das Bundesamt für Polizei Übereinstimmung mit einem schon vorhandenen Fingerabdruck fest, so gibt es diesen Umstand dem SEM sowie den betroffenen kantonalen Polizeibehörden und dem Grenzwachtkorps zusammen mit den Personalien der betroffenen Person (Name, Vorname, Aliasnamen, Geburtsdatum, Geschlecht, Referenznummer, Personennummer, Staatsangehörigkeit, Prozesskontrollnummer und Zuteilungskanton) bekannt. Von polizeilichen Erfassungen werden zudem Datum, Ort und Grund der Fingerabdruckabnahme in Codeform mitgeteilt.[^297]
+<sup>4</sup> Stellt das Bundesamt für Polizei Übereinstimmung mit einem schon vorhandenen Fingerabdruck fest, so gibt es diesen Umstand dem SEM sowie den betroffenen kantonalen Polizeibehörden und dem Grenzwachtkorps zusammen mit den Personalien der betroffenen Person (Name, Vorname, Aliasnamen, Geburtsdatum, Geschlecht, Referenznummer, Personennummer, Staatsangehörigkeit, Prozesskontrollnummer und Zuteilungskanton) bekannt. Von polizeilichen Erfassungen werden zudem Datum, Ort und Grund der Fingerabdruckabnahme in Codeform mitgeteilt.[^300]
 
 <sup>5</sup>
 
@@ -1315,7 +1315,7 @@ Das SEM verwendet diese Angaben, um:
 - d. zu prüfen, ob Daten vorliegen, welche die Asylwürdigkeit der betroffenen Person in Frage stellen;
 - e. die Amtshilfe an polizeiliche Behörden zu erleichtern.
 
-<sup>6</sup> Die nach Absatz 4 übermittelten Personendaten dürfen nicht ohne die Zustimmung des Inhabers der Datensammlung ins Ausland bekannt gegeben werden. Artikel 6 Absatz 1 DSG[^298] gilt sinngemäss.
+<sup>6</sup> Personendaten, die nach Absatz 4 bekannt gegeben wurden, dürfen nur mit der Zustimmung des für die Datenbearbeitung Verantwortlichen ins Ausland bekannt gegeben werden. Artikel 16 Absatz 1 DSG[^301] gilt sinngemäss.[^302]
 
 <sup>7</sup>
 
@@ -1323,9 +1323,9 @@ Die Daten werden gelöscht:
 
 - a. wenn Asyl gewährt wird;
 - b. spätestens zehn Jahre nach rechtskräftiger Ablehnung, Rückzug oder Abschreibung des Asylgesuchs oder nach einem Nichteintretensentscheid;
-- c.[^299] bei Schutzbedürftigen spätestens zehn Jahre nach Aufhebung des vorübergehenden Schutzes.
+- c.[^303] bei Schutzbedürftigen spätestens zehn Jahre nach Aufhebung des vorübergehenden Schutzes.
 
-## 1a. Abschnitt:[^300] Informationssystem der Zentren des Bundes und der Unterkünfte an den Flughäfen[^301]
+## 1a. Abschnitt:[^304] Informationssystem der Zentren des Bundes und der Unterkünfte an den Flughäfen[^305]
 
 ###### Art. 99a Grundsätze
 
@@ -1335,7 +1335,7 @@ Die Daten werden gelöscht:
 
 MIDES dient:
 
-- a. der Bearbeitung von Personendaten von Asylsuchenden und Schutzbedürftigen, einschliesslich der besonders schützenswerten Personendaten und der Persönlichkeitsprofile nach Artikel 3 Buchstaben c und d DSG[^302]; und
+- a.[^306] der Bearbeitung von Personendaten von Asylsuchenden und Schutzbedürftigen, einschliesslich besonders schützenswerter Personendaten nach Artikel 5 Buchstabe c DSG[^307]; und
 - b. der Geschäftskontrolle, der Durchführung des Asylverfahrens sowie der Planung und Organisation der Unterbringung.
 
 <sup>3</sup>
@@ -1343,13 +1343,13 @@ MIDES dient:
 MIDES enthält folgende Personendaten:
 
 - a. Daten zur Identität der registrierten Personen, nämlich Name, Vorname, Geschlecht, Geburtsdatum und -ort, Nationalität, Ethnie, Religion, Zivilstand, Adresse und Namen der Eltern;
-- b.[^303] Protokolle der in den Zentren des Bundes und an den Flughäfen durchgeführten summarischen Befragungen nach den Artikeln 22 Absatz 1 und 26 Absatz 3;
+- b.[^308] Protokolle der in den Zentren des Bundes und an den Flughäfen durchgeführten summarischen Befragungen nach den Artikeln 22 Absatz 1 und 26 Absatz 3;
 - c. biometrische Daten;
 - d. Angaben über die Unterbringung;
 - e. den Stand des Verfahrens;
-- f.[^304] den Vermerk «Medizinalfall», um die Asylsuchenden auf die Kantone zu verteilen.
+- f.[^309] den Vermerk «Medizinalfall», um die Asylsuchenden auf die Kantone zu verteilen.
 
-<sup>4</sup> Die Personendaten nach Absatz 3 Buchstaben a, c, e und f werden ins ZEMIS übernommen.[^305]
+<sup>4</sup> Die Personendaten nach Absatz 3 Buchstaben a, c, e und f werden ins ZEMIS übernommen.[^310]
 
 <sup>5</sup> Die Asylsuchenden und die Schutzbedürftigen sind insbesondere über den Zweck der Datenbearbeitung und die Kategorien der Datenempfänger zu informieren.
 
@@ -1360,7 +1360,7 @@ Zugriff auf MIDES haben, soweit dies zur Erfüllung ihrer Aufgaben erforderlich 
 - a. die Mitarbeitenden des SEM;
 - b. die Behörden nach Artikel 22 Absatz 1;
 - c. beauftragte Dritte nach Artikel 99*c*;
-- d.[^306] die Mitarbeiterinnen und Mitarbeiter der kantonalen oder kommunalen Zentren nach Artikel 24*d*, die für die Unterbringung und Betreuung der Asylsuchenden zuständig sind.
+- d.[^311] die Mitarbeiterinnen und Mitarbeiter der kantonalen oder kommunalen Zentren nach Artikel 24*d*, die für die Unterbringung und Betreuung der Asylsuchenden zuständig sind.
 
 ###### Art. 99c Beauftragte Dritte
 
@@ -1383,37 +1383,37 @@ Der Bundesrat regelt:
 - e. die Dauer der Datenaufbewahrung;
 - f. die Archivierung und die Vernichtung der Daten nach Ablauf der Aufbewahrungsfrist.
 
-## 1b. Abschnitt: Andere Informationssysteme[^307]
+## 1b. Abschnitt: Andere Informationssysteme[^312]
 
-###### Art. 100[^308] Informationssystem der Beschwerdebehörden[^309]
+###### Art. 100[^313] Informationssystem der Beschwerdebehörden[^314]
 
 <sup>1</sup> Die Beschwerdebehörden führen ein Informationssystem zur Registrierung der bei ihnen eingereichten Beschwerden, zur Führung einer Geschäftskontrolle und zum Erstellen von Statistiken.
 
-<sup>2</sup> Diese Informationssysteme können besonders schützenswerte Personendaten und Persönlichkeitsprofile enthalten, soweit dies zur Erfüllung der gesetzlichen Aufgabe notwendig ist.
+<sup>2</sup> Das Informationssystem kann besonders schützenswerte Personendaten enthalten, soweit dies zur Erfüllung der gesetzlichen Aufgabe notwendig ist.[^315]
 
-<sup>2bis</sup> Unrichtige Daten sind von Amtes wegen zu berichtigen. Sind die unrichtigen Daten auf eine Verletzung der Mitwirkungspflicht einer Person zurückzuführen, so können dieser die Kosten für die Berichtigung in Rechnung gestellt werden.[^310]
+<sup>2bis</sup> Unrichtige Daten sind von Amtes wegen zu berichtigen. Sind die unrichtigen Daten auf eine Verletzung der Mitwirkungspflicht einer Person zurückzuführen, so können dieser die Kosten für die Berichtigung in Rechnung gestellt werden.[^316]
 
-###### Art. 101[^311]
+###### Art. 101[^317]
 
 ###### Art. 102 Informations- und Dokumentationssystem
 
-<sup>1</sup> Das SEM betreibt in Zusammenarbeit mit dem Bundesverwaltungsgericht ein automatisiertes Informations- und Dokumentationssystem. Darin werden in verschiedenen Datenbanken sachbezogene Informationen und Dokumentationen aus dem Aufgabenbereich des SEM und des Bundesverwaltungsgerichts gespeichert. Sofern es erforderlich ist, können auch in den Texten enthaltene Personendaten, namentlich Personalien, sowie besonders schützenswerte Personendaten und Persönlichkeitsprofile gespeichert werden.[^312]
+<sup>1</sup> Das SEM betreibt in Zusammenarbeit mit dem Bundesverwaltungsgericht ein automatisiertes Informations- und Dokumentationssystem. Darin werden in verschiedenen Datenbanken sachbezogene Informationen und Dokumentationen aus dem Aufgabenbereich des SEM und des Bundesverwaltungsgerichts gespeichert. Sofern es erforderlich ist, können auch in den Texten enthaltene Personendaten, namentlich Personalien, sowie besonders schützenswerte Personendaten gespeichert werden.[^318] [^319]
 
-<sup>2</sup> Auf Datenbanken, die besonders schützenswerte Personendaten und Persönlichkeitsprofile enthalten, haben nur Mitarbeiterinnen und Mitarbeiter des SEM und des Bundesverwaltungsgerichts Zugriff.[^313]
+<sup>2</sup> Auf Datenbanken, die besonders schützenswerte Personendaten enthalten, haben nur Mitarbeiterinnen und Mitarbeiter des SEM und des Bundesverwaltungsgerichts Zugriff.[^320]
 
 <sup>3</sup> Datenbanken, die vorwiegend sachbezogene, aus öffentlichen Quellen entnommene Informationen enthalten, können auf Gesuch hin mittels Abrufverfahren externen Benutzerinnen und Benutzern zugänglich gemacht werden.
 
 <sup>4</sup> Der Bundesrat regelt die Einzelheiten, namentlich den Zugriff auf das System und den Schutz der darin erfassten Personendaten.
 
-###### Art. 102a[^314] Statistik über Sozialhilfeempfängerinnen und -empfänger
+###### Art. 102a[^321] Statistik über Sozialhilfeempfängerinnen und -empfänger
 
 Für die Steuerung der finanziellen Abgeltung an die Kantone übermittelt das Bundesamt für Statistik dem SEM periodisch anonymisierte und aggregierte Daten über die Personen des Asylbereichs, welche Leistungen der öffentlichen Sozialhilfe beziehen.
 
-## 2. Abschnitt:[^315] Datenbearbeitung im Rahmen der Dublin-Assoziierungsabkommen
+## 2. Abschnitt:[^322] Datenbearbeitung im Rahmen der Dublin-Assoziierungsabkommen
 
 ###### Art. 102a<sup>bis</sup> Eurodac
 
-<sup>1</sup> Im Rahmen der Anwendung der Dublin-Assoziierungsabkommen[^316] ist das SEM für den Verkehr mit der Zentraleinheit des Systems Eurodac zuständig.
+<sup>1</sup> Im Rahmen der Anwendung der Dublin-Assoziierungsabkommen[^323] ist das SEM für den Verkehr mit der Zentraleinheit des Systems Eurodac zuständig.
 
 <sup>2</sup>
 
@@ -1425,27 +1425,27 @@ Es übermittelt folgende Daten innerhalb von 72 Stunden nach Einreichung des Ges
 - d. das Datum der Abnahme der Fingerabdrücke;
 - e. die schweizerische Kennnummer der Fingerabdrücke;
 - f. das Datum der Übermittlung der Daten an die Zentraleinheit;
-- g. das Benutzerkennwort.[^317]
+- g. das Benutzerkennwort.[^324]
 
-<sup>2bis</sup> Lassen die Finger der betroffenen Person keine Erfassung der Fingerabdrücke zu, so müssen die Fingerabdrücke innerhalb von 48 Stunden, nachdem eine qualitativ einwandfreie Erfassung wieder möglich ist, an die Zentraleinheit übermittelt werden. Können die Fingerabdrücke wegen des Gesundheitszustands der betroffenen Person oder wegen Massnahmen der öffentlichen Gesundheit nicht abgenommen werden, so müssen diese Fingerabdrücke innerhalb von 48 Stunden nach Wegfallen des Hinderungsgrundes an die Zentraleinheit übermittelt werden.[^318]
+<sup>2bis</sup> Lassen die Finger der betroffenen Person keine Erfassung der Fingerabdrücke zu, so müssen die Fingerabdrücke innerhalb von 48 Stunden, nachdem eine qualitativ einwandfreie Erfassung wieder möglich ist, an die Zentraleinheit übermittelt werden. Können die Fingerabdrücke wegen des Gesundheitszustands der betroffenen Person oder wegen Massnahmen der öffentlichen Gesundheit nicht abgenommen werden, so müssen diese Fingerabdrücke innerhalb von 48 Stunden nach Wegfallen des Hinderungsgrundes an die Zentraleinheit übermittelt werden.[^325]
 
-<sup>2ter</sup> Wird die Datenübermittlung durch schwerwiegende technische Probleme verhindert, so wird eine Nachfrist von 48 Stunden gewährt, um die notwendigen Massnahmen zu treffen, damit das System wieder einwandfrei funktioniert.[^319]
+<sup>2ter</sup> Wird die Datenübermittlung durch schwerwiegende technische Probleme verhindert, so wird eine Nachfrist von 48 Stunden gewährt, um die notwendigen Massnahmen zu treffen, damit das System wieder einwandfrei funktioniert.[^326]
 
 <sup>2quater</sup>
 
 Das SEM übermittelt zudem die folgenden Daten an die Zentraleinheit:
 
-- a. bei Aufnahme einer Person nach der Verordnung (EU) Nr. 604/2013[^320]: den Zeitpunkt der Ankunft in der Schweiz;
+- a. bei Aufnahme einer Person nach der Verordnung (EU) Nr. 604/2013[^327]: den Zeitpunkt der Ankunft in der Schweiz;
 - b. bei Wiederaufnahme einer Person nach der Verordnung (EU) Nr. 604/2013: den Zeitpunkt der Ankunft in der Schweiz;
 - c. bei Nachweis, dass eine gesuchstellende Person, für welche die Schweiz nach der Verordnung (EU) Nr. 604/2013 für die Behandlung ihres Gesuchs zuständig ist, für mindestens drei Monate das Gebiet der Staaten, die durch eines der Dublin-Assoziierungsabkommen gebunden sind, verlassen hat: den Zeitpunkt der Ausreise;
 - d. nach erfolgreichem Vollzug der Wegweisung, den Zeitpunkt der Ausschaffung beziehungsweise der Ausreise der gesuchstellenden Person aus dem Gebiet der Staaten, die durch eines der Dublin-Assoziierungsabkommen gebunden sind;
-- e. sofern die Schweiz aufgrund der Souveränitätsklausel der Verordnung (EU) Nr. 604/2013 freiwillig der zuständige Dublin-Staat für die Behandlung eines Asylgesuchs wird: den Zeitpunkt dieser Entscheidung.[^321]
+- e. sofern die Schweiz aufgrund der Souveränitätsklausel der Verordnung (EU) Nr. 604/2013 freiwillig der zuständige Dublin-Staat für die Behandlung eines Asylgesuchs wird: den Zeitpunkt dieser Entscheidung.[^328]
 
-<sup>3</sup> Die übermittelten Daten werden in der Datenbank Eurodac gespeichert und mit den in dieser Datenbank bereits gespeicherten Daten automatisch verglichen. Das Ergebnis des Vergleichs wird dem SEM mitgeteilt.[^322]
+<sup>3</sup> Die übermittelten Daten werden in der Datenbank Eurodac gespeichert und mit den in dieser Datenbank bereits gespeicherten Daten automatisch verglichen. Das Ergebnis des Vergleichs wird dem SEM mitgeteilt.[^329]
 
 <sup>4</sup> Die Daten werden zehn Jahre nach Abnahme der Fingerabdrücke von der Zentraleinheit automatisch vernichtet. Erhält eine Person, deren Daten von der Schweiz an die Datenbank Eurodac übermittelt wurden, vor Ablauf dieser Frist die Staatsangehörigkeit eines Staates, der durch eines der Dublin-Assoziierungsabkommen gebunden ist, so ersucht das SEM, sobald es von diesem Umstand Kenntnis erhält, die Zentraleinheit um vorzeitige Vernichtung der Daten.
 
-###### Art. 102a<sup>ter</sup>[^323] Überprüfung der Fingerabdrücke in Eurodac
+###### Art. 102a<sup>ter</sup>[^330] Überprüfung der Fingerabdrücke in Eurodac
 
 <sup>1</sup> Eine Spezialistin oder ein Spezialist nimmt eine Überprüfung der Fingerabdrücke vor, wenn die Eurodac-Abfrage einen Treffer ergeben hat.
 
@@ -1457,15 +1457,15 @@ Die Bekanntgabe von Personendaten an die zuständigen Behörden von Staaten, die
 
 ###### Art. 102c Bekanntgabe von Personendaten an einen Staat, der durch keines der Dublin-Assoziierungsabkommen gebunden ist
 
-<sup>1</sup> An Drittstaaten dürfen Personendaten nur bekannt gegeben werden, sofern diese ein angemessenes Datenschutzniveau gewährleisten.
+<sup>1</sup> An Drittstaaten dürfen Personendaten nur bekannt gegeben werden, wenn sie ein angemessenes Datenschutzniveau nach Artikel 16 Absatz 1 DSG[^331] gewährleisten.[^332]
 
 <sup>2</sup>
 
-Gewährleistet ein Drittstaat kein angemessenes Datenschutzniveau, so können ihm Personendaten im Einzelfall bekannt gegeben werden, wenn:
+Gewährleistet ein Drittstaat kein angemessenes Datenschutzniveau, so können ihm Personendaten in folgenden Fällen bekannt gegeben werden:
 
-- a. die betroffene Person ohne jeden Zweifel eingewilligt hat; handelt es sich um besonders schützenswerte Personendaten oder Persönlichkeitsprofile, so muss die Einwilligung ausdrücklich sein;
-- b. die Bekanntgabe erforderlich ist, um das Leben oder die körperliche Integrität der betroffenen Person zu schützen; oder
-- c. die Bekanntgabe zur Wahrung überwiegender öffentlicher Interessen oder zur Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht erforderlich ist.
+- a. Die betroffene Person hat nach Artikel 6 Absatz 6 und gegebenenfalls Absatz 7 DSG eingewilligt.
+- b. Die Bekanntgabe ist notwendig, um das Leben oder die körperliche Unversehrtheit der betroffenen Person zu schützen, und es ist nicht möglich, innerhalb einer angemessenen Frist deren Einwilligung einzuholen.
+- c. Die Bekanntgabe ist notwendig zur Wahrung überwiegender öffentlicher Interessen oder zur Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht oder einer anderen zuständigen ausländischen Behörde.[^333]
 
 <sup>3</sup> Neben den in Absatz 2 genannten Fällen können Personendaten auch bekannt gegeben werden, wenn im Einzelfall hinreichende Garantien einen angemessenen Schutz der betroffenen Person gewährleisten.
 
@@ -1477,9 +1477,9 @@ Die aus der Datenbank Eurodac gewonnenen Daten dürfen unter keinen Umständen �
 
 - a. einen Staat, der durch keines der Dublin-Assoziierungsabkommen gebunden ist;
 - b. internationale Organisationen;
-- c. private Stellen.[^324]
+- c. private Stellen.[^334]
 
-###### Art. 102d[^325] Aufsicht über die Datenbearbeitung im Rahmen der Zusammenarbeit von Dublin
+###### Art. 102d[^335] Aufsicht über die Datenbearbeitung im Rahmen der Zusammenarbeit von Dublin
 
 <sup>1</sup> Die kantonalen Datenschutzbehörden und der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB) arbeiten im Rahmen ihrer jeweiligen Zuständigkeiten zusammen.
 
@@ -1489,9 +1489,9 @@ Die aus der Datenbank Eurodac gewonnenen Daten dürfen unter keinen Umständen �
 
 ###### Art. 102e Auskunftsrecht
 
-Das Auskunftsrecht richtet sich nach den Datenschutzbestimmungen des Bundes oder der Kantone.[^326] Die Inhaberin oder der Inhaber der Datensammlung erteilt auch Auskunft über die verfügbaren Angaben zur Herkunft der Daten.
+Das Auskunftsrecht richtet sich nach den Datenschutzbestimmungen des Bundes oder der Kantone.[^336] …[^337]
 
-## 3. Abschnitt:[^327] Videoüberwachung
+## 3. Abschnitt:[^338] Videoüberwachung
 
 ###### Art. 102e<sup>bis</sup>
 
@@ -1505,9 +1505,9 @@ Das Auskunftsrecht richtet sich nach den Datenschutzbestimmungen des Bundes oder
 
 <sup>5</sup> Der Bundesrat regelt die Modalitäten der Videoüberwachung. Er legt namentlich fest, welche Gebäude und Gebäudeteile videoüberwacht werden dürfen, und regelt die Aufbewahrung der Aufzeichnungen, ihren Schutz vor Missbrauch sowie ihre Übergabe an die Strafverfolgungsbehörden.
 
-# 8. Kapitel: Rechtsschutz, Beschwerdeverfahren, Wiedererwägung und Mehrfachgesuche[^328]
+# 8. Kapitel: Rechtsschutz, Beschwerdeverfahren, Wiedererwägung und Mehrfachgesuche[^339]
 
-## 1. Abschnitt:[^329] Rechtsschutz in den Zentren des Bundes
+## 1. Abschnitt:[^340] Rechtsschutz in den Zentren des Bundes
 
 ###### Art. 102f Grundsatz
 
@@ -1521,7 +1521,7 @@ Das Auskunftsrecht richtet sich nach den Datenschutzbestimmungen des Bundes oder
 
 <sup>2</sup> Die Beratung beinhaltet namentlich die Information der Asylsuchenden über Rechte und Pflichten im Asylverfahren.
 
-<sup>3</sup> Die Beratung beinhaltet auch die Information zum Beschwerdeverfahren nach Artikel 111 der Verordnung (EU) 2019/1896[^330].[^331]
+<sup>3</sup> Die Beratung beinhaltet auch die Information zum Beschwerdeverfahren nach Artikel 111 der Verordnung (EU) 2019/1896[^341].[^342]
 
 ###### Art. 102h Rechtsvertretung
 
@@ -1567,23 +1567,23 @@ Der Bund richtet dem Leistungserbringer durch Vereinbarung und auf Grundlage von
 - d. Wahrnehmung der Rechtsvertretung im Beschwerdeverfahren, insbesondere das Verfassen einer Beschwerdeschrift;
 - e. die Wahrnehmung der Interessen von unbegleiteten minderjährigen Asylsuchenden als Vertrauensperson in den Zentren des Bundes und am Flughafen;
 - f. bei einem Wechsel in das erweiterte Verfahren die Information der Rechtsberatungsstelle durch die zugewiesene Rechtsvertretung über den bisherigen Verfahrensstand oder die Weiterführung der zugewiesenen Rechtsvertretung bei entscheidrelevanten Verfahrensschritten nach Artikel 102*l*;
-- g.[^332] Beratung und Unterstützung bei der Einreichung einer Beschwerde nach Artikel 111 der Verordnung (EU) 2019/1896[^333].
+- g.[^343] Beratung und Unterstützung bei der Einreichung einer Beschwerde nach Artikel 111 der Verordnung (EU) 2019/1896[^344].
 
 <sup>2</sup> In der Entschädigung enthalten sind ein Beitrag an die Verwaltungs- und Personalkosten des Leistungserbringers, insbesondere für die Organisation der Beratung und der Rechtsvertretung sowie ein Beitrag an eine unabhängige Übersetzung. Die Abgeltung wird pauschal festgesetzt. Ausnahmsweise können die Beiträge nach Aufwand festgesetzt werden, insbesondere zur Abgeltung einmalig anfallender Kosten.
 
-## 1a.[^334] Abschnitt: Beratung und Rechtsvertretung im erweiterten Verfahren nach Zuweisung auf die Kantone
+## 1a.[^345] Abschnitt: Beratung und Rechtsvertretung im erweiterten Verfahren nach Zuweisung auf die Kantone
 
 ###### Art. 102l
 
 <sup>1</sup> Nach Zuweisung auf den Kanton können sich Asylsuchende bei entscheidrelevanten Schritten im erstinstanzlichen Verfahren, insbesondere wenn eine zusätzliche Anhörung zu den Asylgründen durchgeführt wird, kostenlos an eine Rechtsberatungsstelle oder an die zugewiesene Rechtsvertretung wenden.
 
-<sup>1bis</sup> Nach Zuweisung auf den Kanton können sich Asylsuchende für die Beratung und Unterstützung nach Artikel 102k Absatz 1 Buchstabe g kostenlos an eine Rechtsberatungsstelle oder an die zugewiesene Rechtsvertretung wenden, wenn diese Beratung und Unterstützung nicht bereits in einem Zentrum des Bundes erfolgt sind.[^335]
+<sup>1bis</sup> Nach Zuweisung auf den Kanton können sich Asylsuchende für die Beratung und Unterstützung nach Artikel 102k Absatz 1 Buchstabe g kostenlos an eine Rechtsberatungsstelle oder an die zugewiesene Rechtsvertretung wenden, wenn diese Beratung und Unterstützung nicht bereits in einem Zentrum des Bundes erfolgt sind.[^346]
 
-<sup>2</sup> Der Bund richtet der Rechtsberatungsstelle durch Vereinbarung und auf Grundlage von kostengünstigen Lösungen eine Entschädigung für die Tätigkeit nach den Absätzen 1 und 1<sup>bis</sup> aus.[^336] Die Abgeltung wird pauschal festgesetzt. Ausnahmsweise können die Beiträge nach Aufwand festgesetzt werden, insbesondere zur Abgeltung einmalig anfallender Kosten.
+<sup>2</sup> Der Bund richtet der Rechtsberatungsstelle durch Vereinbarung und auf Grundlage von kostengünstigen Lösungen eine Entschädigung für die Tätigkeit nach den Absätzen 1 und 1<sup>bis</sup> aus.[^347] Die Abgeltung wird pauschal festgesetzt. Ausnahmsweise können die Beiträge nach Aufwand festgesetzt werden, insbesondere zur Abgeltung einmalig anfallender Kosten.
 
 <sup>3</sup> Der Bundesrat legt die für die Zulassung als Rechtsberatungsstelle notwendigen Voraussetzungen fest und bestimmt die entscheidrelevanten Verfahrensschritte nach Absatz 1.
 
-## 1b.[^337] Abschnitt: Unentgeltliche Rechtspflege
+## 1b.[^348] Abschnitt: Unentgeltliche Rechtspflege
 
 ###### Art. 102m
 
@@ -1593,16 +1593,16 @@ Das Bundesverwaltungsgericht bestellt auf Antrag der asylsuchenden Person, die v
 
 - a. Nichteintretensentscheide, ablehnende Asyl- sowie Wegweisungsentscheide nach den Artikeln 31*a* und 44 im Rahmen des erweiterten Verfahrens;
 - b. Entscheide über den Widerruf und das Erlöschen des Asyls nach den Artikeln 63 und 64;
-- c. die Aufhebung der vorläufigen Aufnahme bei Personen aus dem Asylbereich nach Artikel 84 Absätze 2 und 3 AIG[^338];
+- c. die Aufhebung der vorläufigen Aufnahme bei Personen aus dem Asylbereich nach Artikel 84 Absätze 2 und 3 AIG[^349];
 - d. Entscheide im Rahmen der Gewährung des vorübergehenden Schutzes nach dem 4. Kapitel.
 
-<sup>2</sup> Ausgenommen sind Beschwerden nach Absatz 1, wenn sie im Rahmen von Wiedererwägungs- und Revisionsverfahren und von Mehrfachgesuchen ergehen. Für solche und für die übrigen Beschwerden mit Ausnahme von Absatz 1 gilt Artikel 65 Absatz 2 VwVG[^339].
+<sup>2</sup> Ausgenommen sind Beschwerden nach Absatz 1, wenn sie im Rahmen von Wiedererwägungs- und Revisionsverfahren und von Mehrfachgesuchen ergehen. Für solche und für die übrigen Beschwerden mit Ausnahme von Absatz 1 gilt Artikel 65 Absatz 2 VwVG[^350].
 
 <sup>3</sup> Bei Beschwerden, die gestützt auf dieses Gesetz eingereicht werden, sind auch Personen mit universitärem juristischem Hochschulabschluss zur amtlichen Verbeiständung zugelassen, die sich beruflich mit der Beratung und Vertretung von Asylsuchenden befassen.
 
 <sup>4</sup> Die Absätze 1–3 gelten auch für Personen, über deren Gesuch im beschleunigten Verfahren entschieden worden ist und die auf eine Rechtsvertretung nach Artikel 102*h* verzichten. Dasselbe gilt, wenn die zugewiesene Rechtsvertretung im beschleunigten Verfahren auf die Erhebung einer Beschwerde verzichtet (Art. 102*h* Abs. 4).
 
-## 1c. Abschnitt: Beschwerdeverfahren auf Kantonsebene[^340]
+## 1c. Abschnitt: Beschwerdeverfahren auf Kantonsebene[^351]
 
 ###### Art. 103
 
@@ -1612,13 +1612,13 @@ Das Bundesverwaltungsgericht bestellt auf Antrag der asylsuchenden Person, die v
 
 ## 2. Abschnitt: Beschwerdeverfahren auf Bundesebene
 
-###### Art. 104[^341]
+###### Art. 104[^352]
 
-###### Art. 105[^342] Beschwerde gegen Verfügungen des SEM
+###### Art. 105[^353] Beschwerde gegen Verfügungen des SEM
 
-Gegen Verfügungen des SEM kann nach Massgabe des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^343] Beschwerde geführt werden.
+Gegen Verfügungen des SEM kann nach Massgabe des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^354] Beschwerde geführt werden.
 
-###### Art. 106[^344] Beschwerdegründe
+###### Art. 106[^355] Beschwerdegründe
 
 <sup>1</sup>
 
@@ -1626,13 +1626,13 @@ Mit der Beschwerde kann gerügt werden:
 
 - a. Verletzung von Bundesrecht, einschliesslich Missbrauch und Überschreitung des Ermessens;
 - b. unrichtige und unvollständige Feststellung des rechtserheblichen Sachverhalts;
-- c.[^345] …
+- c.[^356] …
 
 <sup>2</sup> Artikel 27 Absatz 3 und Artikel 68 Absatz 2 bleiben vorbehalten.
 
 ###### Art. 107 Anfechtbare Zwischenverfügungen
 
-<sup>1</sup> Zwischenverfügungen, die in Anwendung der Artikel 10 Absätze 1–3 und 18–48 dieses Gesetzes sowie Artikel 71 AIG[^346] ergehen, können nur durch Beschwerde gegen die Endverfügung angefochten werden. Vorbehalten bleibt die Anfechtung von Verfügungen nach Artikel 27 Absatz 3.[^347]
+<sup>1</sup> Zwischenverfügungen, die in Anwendung der Artikel 10 Absätze 1–3 und 18–48 dieses Gesetzes sowie Artikel 71 AIG[^357] ergehen, können nur durch Beschwerde gegen die Endverfügung angefochten werden. Vorbehalten bleibt die Anfechtung von Verfügungen nach Artikel 27 Absatz 3.[^358]
 
 <sup>2</sup>
 
@@ -1641,9 +1641,9 @@ Selbständig anfechtbar sind ausserdem, sofern sie einen nicht wieder gutzumache
 - a. vorsorgliche Massnahmen;
 - b. Verfügungen, mit denen das Verfahren sistiert wird, ausser Verfügungen nach Artikel 69 Absatz 3.
 
-<sup>3</sup> …[^348]
+<sup>3</sup> …[^359]
 
-###### Art. 107a[^349] Verfahren für die Dublin-Fälle
+###### Art. 107a[^360] Verfahren für die Dublin-Fälle
 
 <sup>1</sup> Die Beschwerde gegen einen Nichteintretensentscheid bei einem Gesuch von einer asylsuchenden Person, die in einen Staat ausreisen kann, der aufgrund eines Staatsvertrags für die Durchführung des Asyl- und Wegweisungsverfahrens zuständig ist, hat keine aufschiebende Wirkung.
 
@@ -1651,7 +1651,7 @@ Selbständig anfechtbar sind ausserdem, sofern sie einen nicht wieder gutzumache
 
 <sup>3</sup> Das Bundesverwaltungsgericht entscheidet innerhalb von fünf Tagen nach Eingang des Antrags nach Absatz 2 darüber. Wird die aufschiebende Wirkung innerhalb von fünf Tagen nicht gewährt, kann die Wegweisung vollzogen werden.
 
-###### Art. 108[^350] Beschwerdefristen
+###### Art. 108[^361] Beschwerdefristen
 
 <sup>1</sup> Im beschleunigten Verfahren ist die Beschwerde gegen einen Entscheid nach Artikel 31*a* Absatz 4 innerhalb von sieben Arbeitstagen, gegen Zwischenverfügungen innerhalb von fünf Tagen seit Eröffnung der Verfügung einzureichen.
 
@@ -1665,13 +1665,13 @@ Selbständig anfechtbar sind ausserdem, sofern sie einen nicht wieder gutzumache
 
 <sup>6</sup> In den übrigen Fällen beträgt die Beschwerdefrist 30 Tage seit Eröffnung der Verfügung.
 
-<sup>7</sup> Per Telefax übermittelte Rechtsschriften gelten als rechtsgültig eingereicht, wenn sie innert Frist beim Bundesverwaltungsgericht eintreffen und mittels Nachreichung des unterschriebenen Originals nach den Regeln gemäss Artikel 52 Absätze 2 und 3 VwVG[^351] verbessert werden.
+<sup>7</sup> Per Telefax übermittelte Rechtsschriften gelten als rechtsgültig eingereicht, wenn sie innert Frist beim Bundesverwaltungsgericht eintreffen und mittels Nachreichung des unterschriebenen Originals nach den Regeln gemäss Artikel 52 Absätze 2 und 3 VwVG[^362] verbessert werden.
 
-###### Art. 108a[^352] Koordination mit dem Auslieferungsverfahren
+###### Art. 108a[^363] Koordination mit dem Auslieferungsverfahren
 
-Liegt gegen die asylsuchende Person ein Auslieferungsersuchen im Sinne des Rechtshilfegesetzes vom 20. März 1981[^353] vor, so ziehen die Rechtsmittelinstanzen für den Beschwerdeentscheid im Asylbereich die Akten aus dem Auslieferungsverfahren bei.
+Liegt gegen die asylsuchende Person ein Auslieferungsersuchen im Sinne des Rechtshilfegesetzes vom 20. März 1981[^364] vor, so ziehen die Rechtsmittelinstanzen für den Beschwerdeentscheid im Asylbereich die Akten aus dem Auslieferungsverfahren bei.
 
-###### Art. 109[^354] Behandlungsfristen
+###### Art. 109[^365] Behandlungsfristen
 
 <sup>1</sup> Im beschleunigten Verfahren entscheidet das Bundesverwaltungsgericht über Beschwerden gegen Entscheide nach Artikel 31*a* Absatz 4 innerhalb von 20 Tagen.
 
@@ -1685,13 +1685,13 @@ Liegt gegen die asylsuchende Person ein Auslieferungsersuchen im Sinne des Recht
 
 <sup>6</sup> In den übrigen Fällen entscheidet das Bundesverwaltungsgericht über Beschwerden innerhalb von 20 Tagen.
 
-<sup>7</sup> Es entscheidet ausserhalb der Reihe und unverzüglich, wenn die asylsuchende Person auf der Grundlage eines Ersuchens des Staates, vor welchem diese Schutz in der Schweiz sucht, in Auslieferungshaft ist. Dies gilt auch, wenn gegen die asylsuchende Person eine Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB[^355] oder Artikel 49*a*oder 49*a*<sup>bis</sup> MStG[^356] oder eine Ausweisung nach Artikel 68 AIG[^357] ausgesprochen wurde.[^358]
+<sup>7</sup> Es entscheidet ausserhalb der Reihe und unverzüglich, wenn die asylsuchende Person auf der Grundlage eines Ersuchens des Staates, vor welchem diese Schutz in der Schweiz sucht, in Auslieferungshaft ist. Dies gilt auch, wenn gegen die asylsuchende Person eine Landesverweisung nach Artikel 66*a* oder 66*a*<sup>bis</sup> StGB[^366] oder Artikel 49*a*oder 49*a*<sup>bis</sup> MStG[^367] oder eine Ausweisung nach Artikel 68 AIG[^368] ausgesprochen wurde.[^369]
 
-###### Art. 109a[^359] Informationsaustausch
+###### Art. 109a[^370] Informationsaustausch
 
 Zwischen dem EJPD und dem Bundesverwaltungsgericht findet ein regelmässiger Informationsaustausch über die Priorisierung und die administrativen Abläufe von erst- und zweitinstanzlichen Verfahren statt.
 
-###### Art. 109b[^360] Behandlungsstrategie des Bundesverwaltungsgerichts
+###### Art. 109b[^371] Behandlungsstrategie des Bundesverwaltungsgerichts
 
 Das Bundesverwaltungsgericht legt eine Behandlungsstrategie fest; es berücksichtigt dabei:
 
@@ -1700,49 +1700,49 @@ Das Bundesverwaltungsgericht legt eine Behandlungsstrategie fest; es berücksich
 
 ###### Art. 110 Verfahrensfristen
 
-<sup>1</sup> Die Nachfrist für die Verbesserung der Beschwerde beträgt sieben Tage, bei Beschwerden gegen Nichteintretensentscheide und Entscheide nach Artikel 23 Absatz 1, nach Artikel 40 in Verbindung mit Artikel 6*a* Absatz 2 Buchstabe a sowie Verfügungen nach Artikel 111*b* drei Tage.[^361]
+<sup>1</sup> Die Nachfrist für die Verbesserung der Beschwerde beträgt sieben Tage, bei Beschwerden gegen Nichteintretensentscheide und Entscheide nach Artikel 23 Absatz 1, nach Artikel 40 in Verbindung mit Artikel 6*a* Absatz 2 Buchstabe a sowie Verfügungen nach Artikel 111*b* drei Tage.[^372]
 
 <sup>2</sup> Die Frist für die Beibringung von Beweisen dauert sieben Tage, wenn der Beweis im Inland, und 30 Tage, wenn der Beweis im Ausland beschafft werden muss. Gutachten sind binnen 30 Tagen beizubringen.
 
-<sup>3</sup> Die Frist nach Absatz 2 kann verlängert werden, wenn die beschwerdeführende Person beziehungsweise ihre Vertreterin oder ihr Vertreter namentlich wegen Krankheit oder Unfall verhindert ist, innerhalb dieser Frist zu handeln.[^362]
+<sup>3</sup> Die Frist nach Absatz 2 kann verlängert werden, wenn die beschwerdeführende Person beziehungsweise ihre Vertreterin oder ihr Vertreter namentlich wegen Krankheit oder Unfall verhindert ist, innerhalb dieser Frist zu handeln.[^373]
 
-<sup>4</sup> Die Verfahrensfristen betragen längstens zwei Arbeitstage bei Verfahren betreffend die Verweigerung der Einreise in die Schweiz und die Zuweisung eines Aufenthaltsorts am Flughafen nach Artikel 22 Absätze 2–3 und 4.[^363]
+<sup>4</sup> Die Verfahrensfristen betragen längstens zwei Arbeitstage bei Verfahren betreffend die Verweigerung der Einreise in die Schweiz und die Zuweisung eines Aufenthaltsorts am Flughafen nach Artikel 22 Absätze 2–3 und 4.[^374]
 
-###### Art. 110a[^364]
+###### Art. 110a[^375]
 
-###### Art. 111[^365] Einzelrichterliche Zuständigkeit
+###### Art. 111[^376] Einzelrichterliche Zuständigkeit
 
 Die Richter entscheiden in folgenden Fällen als Einzelrichter:
 
 - a. Abschreibung von Beschwerden infolge Gegenstandslosigkeit;
 - b. Nichteintreten auf offensichtlich unzulässige Beschwerden;
 - c. Entscheid über die vorläufige Verweigerung der Einreise am Flughafen und Zuweisung eines Aufenthaltsorts am Flughafen;
-- d.[^366] …
+- d.[^377] …
 - e. mit Zustimmung eines zweiten Richters: offensichtlich begründete oder unbegründete Beschwerden.
 
-###### Art. 111a[^367] Verfahren und Entscheid
+###### Art. 111a[^378] Verfahren und Entscheid
 
-<sup>1</sup> Das Bundesverwaltungsgericht kann auf die Durchführung des Schriftenwechsels verzichten.[^368]
+<sup>1</sup> Das Bundesverwaltungsgericht kann auf die Durchführung des Schriftenwechsels verzichten.[^379]
 
 <sup>2</sup> Beschwerdeentscheide nach Artikel 111 werden nur summarisch begründet.
 
-###### Art. 111a<sup>bis</sup>[^369] Instruktionsmassnahmen und mündliche Urteilseröffnung
+###### Art. 111a<sup>bis</sup>[^380] Instruktionsmassnahmen und mündliche Urteilseröffnung
 
-<sup>1</sup> In Beschwerdeverfahren gegen Asylentscheide nach Artikel 31*a*des vorliegenden Gesetzes, die im beschleunigten oder im Dublin-Verfahren ergangen sind, kann das Bundesverwaltungsgericht in den Zentren des Bundes Instruktionsmassnahmen nach Artikel 39 Absatz 2 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^370] durchführen, wenn damit die Beschwerde rascher zur Entscheidreife geführt werden kann.
+<sup>1</sup> In Beschwerdeverfahren gegen Asylentscheide nach Artikel 31*a*des vorliegenden Gesetzes, die im beschleunigten oder im Dublin-Verfahren ergangen sind, kann das Bundesverwaltungsgericht in den Zentren des Bundes Instruktionsmassnahmen nach Artikel 39 Absatz 2 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^381] durchführen, wenn damit die Beschwerde rascher zur Entscheidreife geführt werden kann.
 
 <sup>2</sup> Das Urteil kann mündlich eröffnet werden. Die mündliche Eröffnung ist samt summarischer Begründung protokollarisch festzuhalten.
 
 <sup>3</sup> Die Parteien können innert 5 Tagen nach der mündlichen Urteilseröffnung eine vollständige Ausfertigung des Urteils verlangen. Die Vollstreckbarkeit wird damit nicht aufgeschoben.
 
-###### Art. 111a<sup>ter</sup>[^371] Parteientschädigung
+###### Art. 111a<sup>ter</sup>[^382] Parteientschädigung
 
 Im Beschwerdeverfahren gegen Asylentscheide nach Artikel 31*a*, die im beschleunigten oder im Dublin-Verfahren ergangen sind, wird keine Parteientschädigung zugesprochen. Hat die asylsuchende Person auf eine Rechtsvertretung nach Artikel 102*h* verzichtet oder hat die zugewiesene Rechtsvertretung auf die Erhebung einer Beschwerde verzichtet (Art. 102*h* Abs. 4), so gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-## 3. Abschnitt: Wiedererwägung und Mehrfachgesuche[^372]
+## 3. Abschnitt: Wiedererwägung und Mehrfachgesuche[^383]
 
-###### Art. 111b[^373] Wiedererwägung
+###### Art. 111b[^384] Wiedererwägung
 
-<sup>1</sup> Das Wiedererwägungsgesuch ist dem SEM innert 30 Tagen nach Entdeckung des Wiedererwägungsgrundes schriftlich und begründet einzureichen. Es findet keine Vorbereitungsphase statt.[^374]
+<sup>1</sup> Das Wiedererwägungsgesuch ist dem SEM innert 30 Tagen nach Entdeckung des Wiedererwägungsgrundes schriftlich und begründet einzureichen. Es findet keine Vorbereitungsphase statt.[^385]
 
 <sup>2</sup> Nichteintretensentscheide sind in der Regel innerhalb von fünf Arbeitstagen nach der Einreichung eines Wiedererwägungsgesuches zu treffen. In den übrigen Fällen sind Entscheide in der Regel innerhalb von zehn Arbeitstagen nach der Gesuchstellung zu treffen.
 
@@ -1750,13 +1750,13 @@ Im Beschwerdeverfahren gegen Asylentscheide nach Artikel 31*a*, die im beschleun
 
 <sup>4</sup> Unbegründete oder wiederholt gleich begründete Wiedererwägungsgesuche werden formlos abgeschrieben.
 
-###### Art. 111c[^375] Mehrfachgesuche
+###### Art. 111c[^386] Mehrfachgesuche
 
-<sup>1</sup> Bei Asylgesuchen, die innert fünf Jahren nach Eintritt der Rechtskraft des Asyl- und Wegweisungsentscheides eingereicht werden, hat die Eingabe schriftlich und begründet zu erfolgen. Es findet keine Vorbereitungsphase statt. Die Nichteintretensgründe nach Artikel 31*a* Absätze 1–3 finden Anwendung.[^376]
+<sup>1</sup> Bei Asylgesuchen, die innert fünf Jahren nach Eintritt der Rechtskraft des Asyl- und Wegweisungsentscheides eingereicht werden, hat die Eingabe schriftlich und begründet zu erfolgen. Es findet keine Vorbereitungsphase statt. Die Nichteintretensgründe nach Artikel 31*a* Absätze 1–3 finden Anwendung.[^387]
 
 <sup>2</sup> Unbegründete oder wiederholt gleich begründete Mehrfachgesuche werden formlos abgeschrieben.
 
-###### Art. 111d[^377] Gebühren
+###### Art. 111d[^388] Gebühren
 
 <sup>1</sup> Das SEM erhebt eine Gebühr, sofern es ein Wiedererwägungs- oder Mehrfachgesuch ablehnt oder darauf nicht eintritt. Wird ein Gesuch teilweise gutgeheissen, so wird die Gebühr ermässigt. Es werden keine Entschädigungen gewährt.
 
@@ -1771,21 +1771,21 @@ Das SEM kann von der gesuchstellenden Person einen Gebührenvorschuss in der Hö
 
 <sup>4</sup> Der Bundesrat regelt die Bemessung der Gebühr und die Höhe des Gebührenvorschusses.
 
-###### Art. 112[^378]
+###### Art. 112[^389]
 
-## 4. Abschnitt: Hinderung und Stillstand der Verjährung[^379]
+## 4. Abschnitt: Hinderung und Stillstand der Verjährung[^390]
 
-###### Art. 112a[^380]
+###### Art. 112a[^391]
 
 Während der Dauer eines Rechtsmittelverfahrens beginnt die Verjährung von finanziellen Ansprüchen des Bundes gegenüber Subventionsempfängern oder Sozialhilfeempfängerinnen und –empfängern nicht oder steht still, falls sie begonnen hat.
 
-# 8a. Kapitel: Asylverfahren im Rahmen von Testphasen[^381]
+# 8a. Kapitel: Asylverfahren im Rahmen von Testphasen[^392]
 
-###### Art. 112b[^382] …[^383]
+###### Art. 112b[^393] …[^394]
 
 <sup>1</sup> Der Bundesrat kann Testphasen zur Beurteilung neuer Verfahrensabläufe vorsehen, wenn diese aufgrund von aufwendigen, organisatorischen und technischen Massnahmen eine Testphase vor dem Erlass einer Gesetzesänderung erfordern.
 
-<sup>2</sup> Der Bundesrat regelt die Einzelheiten der Testphasen in einer Verordnung. Dabei kann er bei der Ausgestaltung des erstinstanzlichen Asylverfahrens und des Wegweisungsverfahrens und damit zusammenhängenden Finanzierungsfragen von diesem Gesetz und dem AIG[^384] abweichen.
+<sup>2</sup> Der Bundesrat regelt die Einzelheiten der Testphasen in einer Verordnung. Dabei kann er bei der Ausgestaltung des erstinstanzlichen Asylverfahrens und des Wegweisungsverfahrens und damit zusammenhängenden Finanzierungsfragen von diesem Gesetz und dem AIG[^395] abweichen.
 
 <sup>3</sup> Er kann für Testphasen die Beschwerdefrist von 30 Tagen gemäss Artikel 108 Absatz 1 auf zehn Tage verkürzen, wenn der wirksame Rechtsschutz der betroffenen Asylsuchenden durch geeignete Massnahmen gewährleistet ist.
 
@@ -1793,28 +1793,28 @@ Während der Dauer eines Rechtsmittelverfahrens beginnt die Verjährung von fina
 
 <sup>5</sup> Die Dauer der Testphasen beträgt höchstens zwei Jahre.
 
-# 9. Kapitel: Internationale Zusammenarbeit[^385]
+# 9. Kapitel: Internationale Zusammenarbeit[^396]
 
-###### Art. 113 Grundsätze[^386]
+###### Art. 113 Grundsätze[^397]
 
 Der Bund beteiligt sich an der Harmonisierung der europäischen Flüchtlingspolitik auf internationaler Ebene sowie an der Lösung von Flüchtlingsproblemen im Ausland. Er unterstützt die Tätigkeit internationaler Hilfswerke. Er arbeitet namentlich mit dem Hochkommissariat der Vereinten Nationen für die Flüchtlinge zusammen.
 
-###### Art. 114[^387] Internationale Verträge
+###### Art. 114[^398] Internationale Verträge
 
 Der Bundesrat kann zur Umsetzung eines Rahmenkredits Migration, der auf der Grundlage von Artikel 91 Absatz 7 in Verbindung mit Artikel 113 oder Artikel 93 Absatz 1 Buchstabe c und Absatz 2 bewilligt wurde, völkerrechtliche Verträge abschliessen über die Ausrichtung von Beiträgen an ausgewählte EU-Mitgliedstaaten oder an internationale Organisationen. Er konsultiert vorgängig die zuständigen Kommissionen.
 
-# 10. Kapitel: Strafbestimmungen[^388]
+# 10. Kapitel: Strafbestimmungen[^399]
 
-## 1. Abschnitt: Strafbestimmungen zum 5. Kapitel 2. Abschnitt[^389]
+## 1. Abschnitt: Strafbestimmungen zum 5. Kapitel 2. Abschnitt[^400]
 
 ###### Art. 115 Vergehen
 
-Mit Geldstrafe bis zu 180 Tagessätzen wird bestraft, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen des StGB[^390] vorliegt, wer:[^391]
+Mit Geldstrafe bis zu 180 Tagessätzen wird bestraft, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen des StGB[^401] vorliegt, wer:[^402]
 
 - a. durch unwahre oder unvollständige Angaben oder in anderer Weise aufgrund dieses Gesetzes für sich oder einen anderen einen geldwerten Vorteil erwirkt, der ihm nicht zukommt;
-- b.[^392] sich durch unwahre oder unvollständige Angaben oder in anderer Weise der Pflicht zur Leistung der Sonderabgabe nach Artikel 86 ganz oder teilweise entzieht;
-- c.[^393] …
-- d.[^394] in der Absicht, sich zu bereichern, zu einer Straftat im Sinne von Artikel 116 Buchstabe c Hilfe geleistet hat, insbesondere durch Planung oder Organisation.
+- b.[^403] sich durch unwahre oder unvollständige Angaben oder in anderer Weise der Pflicht zur Leistung der Sonderabgabe nach Artikel 86 ganz oder teilweise entzieht;
+- c.[^404] …
+- d.[^405] in der Absicht, sich zu bereichern, zu einer Straftat im Sinne von Artikel 116 Buchstabe c Hilfe geleistet hat, insbesondere durch Planung oder Organisation.
 
 ###### Art. 116 Übertretungen
 
@@ -1822,22 +1822,22 @@ Mit Busse wird bestraft, sofern nicht ein Tatbestand nach Artikel 115 vorliegt, 
 
 - a. die Auskunftspflicht verletzt, indem er wissentlich unwahre Angaben macht oder eine Auskunft verweigert;
 - b. sich einer von der zuständigen Stelle angeordneten Kontrolle widersetzt oder diese in anderer Weise verunmöglicht;
-- c.[^395] als asylsuchende Person einzig mit der Absicht, subjektive Nachfluchtgründe im Sinne von Artikel 54 zu schaffen, öffentliche politische Tätigkeiten in der Schweiz entfaltet;
-- d.[^396] zu einer Straftat im Sinne von Buchstabe c Hilfe geleistet hat, insbesondere durch Planung und Organisation.
+- c.[^406] als asylsuchende Person einzig mit der Absicht, subjektive Nachfluchtgründe im Sinne von Artikel 54 zu schaffen, öffentliche politische Tätigkeiten in der Schweiz entfaltet;
+- d.[^407] zu einer Straftat im Sinne von Buchstabe c Hilfe geleistet hat, insbesondere durch Planung und Organisation.
 
-###### Art. 116a[^397]
+###### Art. 116a[^408]
 
-###### Art. 117[^398]
+###### Art. 117[^409]
 
-## 2. Abschnitt:[^399] Strafbestimmungen zum 7. Kapitel 2. Abschnitt
+## 2. Abschnitt:[^410] Strafbestimmungen zum 7. Kapitel 2. Abschnitt
 
 ###### Art. 117a Zweckwidriges Bearbeiten von Personendaten
 
 Wer in Eurodac gespeicherte Personendaten für einen anderen Zweck bearbeitet als zur Feststellung, welcher Staat für die Prüfung des von einem Drittstaatsangehörigen in einem Staat des Geltungsbereichs der Dublin-Assoziierungsabkommen gestellten Asylgesuchs zuständig ist, wird mit Busse bestraft.
 
-## 3. Abschnitt: Strafverfolgung[^400]
+## 3. Abschnitt: Strafverfolgung[^411]
 
-###### Art. 118 …[^401]
+###### Art. 118 …[^412]
 
 Die Strafverfolgung ist Sache der Kantone.
 
@@ -1851,8 +1851,8 @@ Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die Ausführungsbesti
 
 Es werden aufgehoben:
 
-- a. das Asylgesetz vom 5. Oktober 1979[^402];
-- b. der Bundesbeschluss vom 16. Dezember 1994[^403] über Sparmassnahmen im Asyl- und Ausländerbereich.
+- a. das Asylgesetz vom 5. Oktober 1979[^413];
+- b. der Bundesbeschluss vom 16. Dezember 1994[^414] über Sparmassnahmen im Asyl- und Ausländerbereich.
 
 ###### Art. 121 Übergangsbestimmungen
 
@@ -1862,19 +1862,19 @@ Es werden aufgehoben:
 
 <sup>3</sup> Die Rekurskommission und das EJPD bleiben zuständig für die im Zeitpunkt des Inkrafttretens dieses Gesetzes bei ihnen hängigen Beschwerden. Vorbehalten bleibt Absatz 2.
 
-<sup>4</sup> Mit Inkrafttreten dieses Gesetzes werden auf die nach dem bisherigen Artikel 14*a* Absatz 5 des Bundesgesetzes vom 26. März 1931[^404] über Aufenthalt und Niederlassung der Auslänger gruppenweise vorläufig aufgenommenen Ausländerinnen und Ausländer die Bestimmungen des 4. Kapitels angewendet. Die Anwesenheitsdauer als gruppenweise vorläufig aufgenommene Person wird auf die Fristen nach Artikel 74 Absätze 2 und 3 angerechnet.
+<sup>4</sup> Mit Inkrafttreten dieses Gesetzes werden auf die nach dem bisherigen Artikel 14*a* Absatz 5 des Bundesgesetzes vom 26. März 1931[^415] über Aufenthalt und Niederlassung der Auslänger gruppenweise vorläufig aufgenommenen Ausländerinnen und Ausländer die Bestimmungen des 4. Kapitels angewendet. Die Anwesenheitsdauer als gruppenweise vorläufig aufgenommene Person wird auf die Fristen nach Artikel 74 Absätze 2 und 3 angerechnet.
 
 <sup>5</sup> Für die Ausrichtung von Fürsorgeleistungen an Flüchtlinge mit Aufenthaltsbewilligung gilt bis zwei Jahre nach Inkrafttreten dieses Gesetzes das bisherige Recht.
 
-###### Art. 122 Verhältnis zum Bundesbeschluss vom 26. Juni 1998[^405] über dringliche Massnahmen im Asyl- und Ausländerbereich
+###### Art. 122 Verhältnis zum Bundesbeschluss vom 26. Juni 1998[^416] über dringliche Massnahmen im Asyl- und Ausländerbereich
 
 Wird gegen den Bundesbeschluss vom 26. Juni 1998 über dringliche Massnahmen im Asyl- und Ausländerbereich das Referendum ergriffen und wird er in einer Volksabstimmung abgelehnt, so gelten die nachstehend aufgeführten Bestimmungen als gestrichen:
 
 - a. Artikel 8 Absatz 4 (Mitwirkungspflicht bei der Beschaffung von gültigen Reisepapieren);
 - b. Artikel 32 Absatz 2 Buchstabe a (Nichteintreten bei Nichtabgabe von Reise-papieren oder Identitätsausweisen);
 - c. Artikel 33 (Nichteintreten bei missbräuchlicher Nachreichung eines Gesuchs);
-- d. Artikel 32 Absatz 2 Buchstabe b (Nichteintreten bei Identitätstäuschung); in diesem Fall wird der Inhalt von Artikel 16 Absatz 1 Buchstabe b in der Fassung gemäss Ziffer I des Bundesbeschlusses vom 22. Juni 1990[^406] über das Asylverfahren anstelle der gestrichenen Bestimmung von Artikel 32 Absatz 2 Buchstabe b eingefügt; und
-- e. Artikel 45 Absatz 2 (Sofortiger Vollzug bei Nichteintretensentscheiden); in diesem Fall wird der Inhalt von Artikel 17*a*Absatz 2 in der Fassung gemäss Ziffer II des Bundesgesetzes vom 18. März 1994[^407] über Zwangsmassnahmen im Ausländerrecht anstelle der gestrichenen Bestimmung von Artikel 45 Absatz 2 unter Anpassung der Artikelverweise eingefügt.
+- d. Artikel 32 Absatz 2 Buchstabe b (Nichteintreten bei Identitätstäuschung); in diesem Fall wird der Inhalt von Artikel 16 Absatz 1 Buchstabe b in der Fassung gemäss Ziffer I des Bundesbeschlusses vom 22. Juni 1990[^417] über das Asylverfahren anstelle der gestrichenen Bestimmung von Artikel 32 Absatz 2 Buchstabe b eingefügt; und
+- e. Artikel 45 Absatz 2 (Sofortiger Vollzug bei Nichteintretensentscheiden); in diesem Fall wird der Inhalt von Artikel 17*a*Absatz 2 in der Fassung gemäss Ziffer II des Bundesgesetzes vom 18. März 1994[^418] über Zwangsmassnahmen im Ausländerrecht anstelle der gestrichenen Bestimmung von Artikel 45 Absatz 2 unter Anpassung der Artikelverweise eingefügt.
 
 ###### Art. 123 Referendum und Inkrafttreten
 
@@ -1882,33 +1882,33 @@ Wird gegen den Bundesbeschluss vom 26. Juni 1998 über dringliche Massnahmen im 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 1999[^408]
+Datum des Inkrafttretens: 1. Oktober 1999[^419]
 
-# Schlussbestimmungen zur Änderung vom 19. Dezember 2003<sup>[^409]</sup>
+# Schlussbestimmungen zur Änderung vom 19. Dezember 2003<sup>[^420]</sup>
 
 <sup>1</sup> Für Asylgesuche, die vor dem Inkrafttreten dieser Gesetzesänderung eingereicht werden, gilt für die Behandlungsfrist das bisherige Recht nach Artikel 37.
 
-<sup>2</sup> Für erstinstanzliche Nichteintretensentscheide nach den Artikeln 32–34, die vor Inkrafttreten dieser Gesetzesänderung erlassen werden, gilt für die Beschwerdefrist Artikel 50 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^410].
+<sup>2</sup> Für erstinstanzliche Nichteintretensentscheide nach den Artikeln 32–34, die vor Inkrafttreten dieser Gesetzesänderung erlassen werden, gilt für die Beschwerdefrist Artikel 50 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^421].
 
 <sup>3</sup> Für Beschwerden gegen Nichteintretensentscheide nach den Artikeln 32–34, die vor Inkrafttreten dieser Gesetzesänderung eingereicht werden, gilt für die Behandlungsfrist das bisherige Recht nach Artikel 109.
 
 <sup>4</sup> Die Artikel 44*a* und 88 Absatz 1<sup>bis</sup> gelten auch für Nichteintretensentscheide nach den Artikeln 32–34, die vor Inkrafttreten dieses Gesetzes rechtskräftig wurden. Die Kantone erhalten jedoch bis längstens neun Monate nach Inkrafttreten dieser Gesetzesänderung eine Unterstützung nach Artikel 88 Absatz 1, wenn das Bundesamt für Flüchtlinge bis zum Inkrafttreten dieser Gesetzesänderung die Kantone beim Vollzug der Wegweisung unterstützt hat.
 
-# Übergangsbestimmungen zur Änderung vom 16. Dezember 2005<sup>[^411]</sup>
+# Übergangsbestimmungen zur Änderung vom 16. Dezember 2005<sup>[^422]</sup>
 
 <sup>1</sup> Für die im Zeitpunkt des Inkrafttretens dieser Gesetzesänderung hängigen Verfahren gilt neues Recht.
 
-<sup>2</sup> Entsteht vor Inkrafttreten dieser Gesetzesänderung ein Schlussabrechnungsgrund nach Artikel 87 in der Fassung vom 26. Juni 1998[^412], so erfolgen die Abrechnung und die Saldierung des Kontos nach bisherigem Recht.
+<sup>2</sup> Entsteht vor Inkrafttreten dieser Gesetzesänderung ein Schlussabrechnungsgrund nach Artikel 87 in der Fassung vom 26. Juni 1998[^423], so erfolgen die Abrechnung und die Saldierung des Kontos nach bisherigem Recht.
 
 <sup>3</sup> Der Bundesrat regelt das Abrechnungsverfahren; er legt fest, in welchem Umfang und wie lange Personen, die vor Inkrafttreten dieser Gesetzesänderung erwerbstätig waren und für die im Zeitpunkt des Inkrafttretens dieser Gesetzesänderung kein Zwischen- oder Schlussabrechnungsgrund nach Absatz 2 entstanden ist, eine Sonderabgabe leisten müssen und in welchem Umfang und wie lange ihnen Vermögenswerte abgenommen werden.
 
 <sup>4</sup> Der Bund zahlt den Kantonen für Personen, deren Asyl – und Wegweisungsentscheid vor Inkrafttreten dieser Gesetzesänderung rechtskräftig geworden ist, eine einmalige Pauschale von 15 000 Franken, sofern diese Personen die Schweiz noch nicht verlassen haben.
 
-# Übergangsbestimmung zur Änderung vom 28. September 2012<sup>[^413]</sup>
+# Übergangsbestimmung zur Änderung vom 28. September 2012<sup>[^424]</sup>
 
 Für Asylgesuche, die im Ausland vor dem Inkrafttreten der Änderung vom 28. September 2012 dieses Gesetzes gestellt worden sind, gelten die Artikel 12, 19, 20, 41 Absatz 2, 52 und 68 in der bisherigen Fassung.
 
-# Übergangsbestimmungen zur Änderung vom 14. Dezember 2012<sup>[^414]</sup>
+# Übergangsbestimmungen zur Änderung vom 14. Dezember 2012<sup>[^425]</sup>
 
 <sup>1</sup> Für die im Zeitpunkt des Inkrafttretens der Änderung vom 14. Dezember 2012 dieses Gesetzes hängigen Verfahren gilt mit Ausnahme der Absätze 2–4 das neue Recht.
 
@@ -1916,11 +1916,11 @@ Für Asylgesuche, die im Ausland vor dem Inkrafttreten der Änderung vom 28. Sep
 
 <sup>3</sup> Die Flughafenbetreiber sind verantwortlich, innerhalb von zwei Jahren seit dem Inkrafttreten der Änderung vom 14. Dezember 2012 dieses Gesetzes, die Unterkünfte an den Flughäfen nach Artikel 22 Absatz 3 bereitzustellen.
 
-<sup>4</sup> Für die Asylgesuche, die vor dem Inkrafttreten der Änderung vom 14. Dezember 2012 dieses Gesetzes eingereicht worden sind, gelten die Artikel 17 und 26 des bisherigen Rechts. Artikel 26<sup>bis</sup>[^415] ist nicht auf die im Zeitpunkt des Inkrafttretens der Änderung vom 14. Dezember 2012 hängigen Asylverfahren anwendbar. Artikel 110*a* ist nicht auf die im Zeitpunkt des Inkrafttretens der Änderung vom 14. Dezember 2012 hängigen Beschwerdeverfahren anwendbar.
+<sup>4</sup> Für die Asylgesuche, die vor dem Inkrafttreten der Änderung vom 14. Dezember 2012 dieses Gesetzes eingereicht worden sind, gelten die Artikel 17 und 26 des bisherigen Rechts. Artikel 26<sup>bis</sup>[^426] ist nicht auf die im Zeitpunkt des Inkrafttretens der Änderung vom 14. Dezember 2012 hängigen Asylverfahren anwendbar. Artikel 110*a* ist nicht auf die im Zeitpunkt des Inkrafttretens der Änderung vom 14. Dezember 2012 hängigen Beschwerdeverfahren anwendbar.
 
 <sup>5</sup>Der Asylwiderruf oder die Aberkennung der Flüchtlingseigenschaft erstreckt sich nicht auf Personen, die nach Artikel 51 des bisherigen Rechts als Flüchtlinge anerkannt wurden.
 
-# Übergangsbestimmungen der Änderung vom 26. September 2014<sup>[^416]</sup>
+# Übergangsbestimmungen der Änderung vom 26. September 2014<sup>[^427]</sup>
 
 <sup>1</sup> Der Bundesrat kann nach Beendigung der Testphasen die gestützt auf Artikel 112*b* Absatz 2 getesteten Ausführungsbestimmungen weiter anwenden, wenn die getesteten Verfahrensabläufe:
 
@@ -1931,11 +1931,11 @@ Für Asylgesuche, die im Ausland vor dem Inkrafttreten der Änderung vom 28. Sep
 
 <sup>3</sup> Die weitere Anwendung der getesteten Ausführungsbestimmungen endet mit dem Inkrafttreten der Gesetzesänderung gemäss Artikel 112*b* Absatz 1, spätestens aber am 28. September 2019.
 
-# Übergangsbestimmungen zur Änderung vom 25. September 2015[^417]
+# Übergangsbestimmungen zur Änderung vom 25. September 2015[^428]
 
 <sup>1</sup> Für die im Zeitpunkt des Inkrafttretens der Änderung vom 25. September 2015 hängigen Verfahren gilt das bisherige Recht. Vorbehalten bleibt Absatz 2.
 
-<sup>2</sup> Für die im Zeitpunkt des Inkrafttretens der vorliegenden Änderung hängigen beschleunigten Verfahren und Dublin-Verfahren, die gestützt auf die Ausführungsbestimmungen zu Artikel 112*b* Absätze 2 und 3 in der Fassung gemäss Ziffer I der Änderung vom 28. September 2012[^418] des Asylgesetzes vom 26. Juni 1998 (Dringliche Änderung des Asylgesetzes) durchgeführt werden, gilt das bisher dafür anwendbare Recht.
+<sup>2</sup> Für die im Zeitpunkt des Inkrafttretens der vorliegenden Änderung hängigen beschleunigten Verfahren und Dublin-Verfahren, die gestützt auf die Ausführungsbestimmungen zu Artikel 112*b* Absätze 2 und 3 in der Fassung gemäss Ziffer I der Änderung vom 28. September 2012[^429] des Asylgesetzes vom 26. Juni 1998 (Dringliche Änderung des Asylgesetzes) durchgeführt werden, gilt das bisher dafür anwendbare Recht.
 
 <sup>3</sup> Für Asylgesuche, die nicht in den Zentren des Bundes behandelt werden können, gilt während längstens zwei Jahren das bisherige Recht. Die im Zeitpunkt des Ablaufs dieser Frist noch hängigen Verfahren unterstehen bis zu ihrem rechtskräftigen Abschluss dem bisherigen Recht.
 
@@ -1943,9 +1943,9 @@ Für Asylgesuche, die im Ausland vor dem Inkrafttreten der Änderung vom 28. Sep
 
 <sup>5</sup> Die im Zeitpunkt des Inkrafttretens der Änderung vom 25. September 2015 erstinstanzlich hängigen Bewilligungsverfahren zur Errichtung von Bauten und Anlagen, die dem Bund zur Unterbringung Asylsuchender oder zur Durchführung von Asylverfahren dienen, werden im Verfahren nach dem 6*a*. Kapitel fortgeführt.
 
-# Übergangsbestimmung zur Änderung vom 16. Dezember 2016<sup>[^419]</sup>
+# Übergangsbestimmung zur Änderung vom 16. Dezember 2016<sup>[^430]</sup>
 
-Für die im Zeitpunkt des Inkrafttretens der Änderung vom 16. Dezember 2016 hängigen Verfahren und offenen Forderungen nach den Artikeln 86 und 87 dieses Gesetzes und nach Artikel 88 AIG[^420] gilt das bisherige Recht.
+Für die im Zeitpunkt des Inkrafttretens der Änderung vom 16. Dezember 2016 hängigen Verfahren und offenen Forderungen nach den Artikeln 86 und 87 dieses Gesetzes und nach Artikel 88 AIG[^431] gilt das bisherige Recht.
 
 Anhang 1
 
@@ -1955,16 +1955,16 @@ Anhang 1
 
 Die Dublin-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^421] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
-- b. Übereinkommen vom 17. Dezember 2004[^422] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- c. Protokoll vom 28. Februar 2008[^423] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- d. Protokoll vom 28. Februar 2008[^424] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
+- a. Abkommen vom 26. Oktober 2004[^432] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
+- b. Übereinkommen vom 17. Dezember 2004[^433] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. Protokoll vom 28. Februar 2008[^434] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. Protokoll vom 28. Februar 2008[^435] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
 
 Anhang 2
 
 # Änderung bisherigen Rechts
 
-…[^425]
+…[^436]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I 1 des BG vom 1. Okt 2010 über die Koordination des Asyl- und des Auslieferungsverfahrens, in Kraft seit 1. April 2011 (AS 2011 925; BBl 2010 1467).
@@ -2249,145 +2249,156 @@ Anhang 2
 [^281]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
 [^282]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
 [^283]: SR 235.1
-[^284]: SR 822.41
-[^285]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. Juni 2005 gegen die Schwarzarbeit, in Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
-[^286]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007 (AS 2006 4745; BBl 2002 6845).
+[^284]: Fassung gemäss Anhang 1 Ziff. II 5 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^285]: SR 822.41
+[^286]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. Juni 2005 gegen die Schwarzarbeit, in Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
 [^287]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007 (AS 2006 4745; BBl 2002 6845).
-[^288]: SR 351.1
-[^289]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+[^288]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007 (AS 2006 4745; BBl 2002 6845).
+[^289]: SR 351.1
 [^290]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-[^291]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-[^292]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-[^293]: Eingefügt durch Anhang Ziff. 1 des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
-[^294]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
-[^295]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-[^296]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-[^297]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-[^298]: SR 235.1
+[^291]: SR 235.1
+[^292]: Fassung gemäss Anhang 1 Ziff. II 5 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^293]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+[^294]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+[^295]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+[^296]: Eingefügt durch Anhang Ziff. 1 des BG vom 13. Juni 2008 (Ergänzungen im Rahmen der Umsetzung der Schengen- und Dublin-Assoziierungsabkommen), in Kraft seit 12. Dez. 2008 (AS 2008 5407 5405 Art. 2 Bst. c; BBl 2007 7937).
+[^297]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
+[^298]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
 [^299]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-[^300]: Eingefügt durch Anhang des BG vom 18. Juni 2010 (Automatisierte Grenzkontrolle, Dokumentenberaterinnen und Dokumentenberater, Informationssystem MIDES), in Kraft seit 1. Jan. 2011 (AS 2010 5755; BBl 2009 8881).
-[^301]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^302]: SR 235.1
-[^303]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^304]: Eingefügt durch Anhang Ziff. 1 des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. Juni 2019 (AS 2019 1413; BBl 2018 1685).
-[^305]: Fassung gemäss Anhang Ziff. 1 des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. Juni 2019 (AS 2019 1413; BBl 2018 1685).
-[^306]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^307]: Eingefügt durch Anhang des BG vom 18. Juni 2010 (Automatisierte Grenzkontrolle, Dokumentenberaterinnen und Dokumentenberater, Informationssystem MIDES), in Kraft seit 1. Jan. 2011 (AS 2010 5755; BBl 2009 8881).
-[^308]: Fassung gemäss Art. 18 Ziff. 2 des BG vom 20. Juni 2003 über das Informationssystem für den Ausländer- und den Asylbereich, in Kraft seit 29. Mai 2006 (AS 2006 1931; BBl 2002 4693).
-[^309]: Fassung gemäss Anhang des BG vom 18. Juni 2010 (Automatisierte Grenzkontrolle, Dokumentenberaterinnen und Dokumentenberater, Informationssystem MIDES), in Kraft seit 1. Jan. 2011 (AS 2010 5755; BBl 2009 8881).
-[^310]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-[^311]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^312]: Fassung gemäss Anhang Ziff. 4 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^313]: Fassung gemäss Anhang Ziff. 4 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^314]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-[^315]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
-[^316]: Diese Abkommen sind in Anhang 1 aufgeführt.
-[^317]: Fassung gemäss Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
-[^318]: Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
-[^319]: Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
-[^320]: Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
-[^321]: Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
-[^322]: Fassung gemäss Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
-[^323]: Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
-[^324]: Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
-[^325]: Fassung gemäss Anhang 1 Ziff. 2 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 (AS 2021 365; 2023 16; BBl 2020 3465).
-[^326]: Fassung gemäss Ziff. 2 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010 (AS 2010 3387 3418; BBl 2009 6749).
-[^327]: Eingefügt durch Anhang Ziff. 1 des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
-[^328]: Ursprünglich: Vor Art. 103. Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^329]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^330]: Verordnung (EU) 2019/1896 des Europäischen Parlaments und des Rates vom 13. November 2019 über die Europäische Grenz- und Küstenwache und zur Aufhebung der Verordnungen (EU) Nr. 1052/2013 und (EU) 2016/1624, Fassung gemäss ABl. L 295 vom 14.11.2019, S. 1.
-[^331]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Sept. 2022 (AS 2022 459; BBl 2022 7105).
-[^332]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Sept. 2022 (AS 2022 459; BBl 2022 7105).
-[^333]: Siehe Fussnote zu Art. 102g Abs. 3
-[^334]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^335]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Sept. 2022 (AS 2022 459; BBl 2022 7105).
-[^336]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Sept. 2022 (AS 2022 459; BBl 2022 7105).
-[^337]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^338]: SR 142.20
-[^339]: SR 172.021
-[^340]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^341]: Aufgehoben durch Anhang Ziff. 4 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^342]: Fassung gemäss Ziff. I 3 zu Ziff. IV der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599, 2007 5573; BBl 2006 7759).
-[^343]: SR 173.32
-[^344]: Fassung gemäss Ziff. I 2 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
-[^345]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^346]: SR 142.20
-[^347]: Fassung gemäss Anhang Ziff. II 1 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
-[^348]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 2005, mit Wirkung seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-[^349]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin (AS 2008 447; BBl 2004 5965). Fassung gemäss Anhang Ziff. I 2 des BB vom 26. Sept. 2014 (Übernahme der V[EU] Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines Antrags auf internationalen Schutz zuständig ist), in Kraft seit 1. Juli 2015 (AS 2015 1841; BBl 2014 2675).
-[^350]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^351]: SR 172.021
-[^352]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003 (AS 2004 1633; BBl 2003 5615). Fassung gemäss Ziff. I 1 des BG vom 1. Okt 2010 über die Koordination des Asyl- und des Auslieferungsverfahrens, in Kraft seit 1. April 2011 (AS 2011 925; BBl 2010 1467).
-[^353]: SR 351.1
-[^354]: Fassung gemäss Ziff. I, Abs. 5 und 7 gemäss Ziff. IV 2 des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^355]: SR 311.0
-[^356]: SR 321.0
+[^300]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+[^301]: SR 235.1
+[^302]: Fassung gemäss Anhang 1 Ziff. II 5 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^303]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+[^304]: Eingefügt durch Anhang des BG vom 18. Juni 2010 (Automatisierte Grenzkontrolle, Dokumentenberaterinnen und Dokumentenberater, Informationssystem MIDES), in Kraft seit 1. Jan. 2011 (AS 2010 5755; BBl 2009 8881).
+[^305]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^306]: Fassung gemäss Anhang 1 Ziff. II 5 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^307]: SR 235.1
+[^308]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^309]: Eingefügt durch Anhang Ziff. 1 des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. Juni 2019 (AS 2019 1413; BBl 2018 1685).
+[^310]: Fassung gemäss Anhang Ziff. 1 des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. Juni 2019 (AS 2019 1413; BBl 2018 1685).
+[^311]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^312]: Eingefügt durch Anhang des BG vom 18. Juni 2010 (Automatisierte Grenzkontrolle, Dokumentenberaterinnen und Dokumentenberater, Informationssystem MIDES), in Kraft seit 1. Jan. 2011 (AS 2010 5755; BBl 2009 8881).
+[^313]: Fassung gemäss Art. 18 Ziff. 2 des BG vom 20. Juni 2003 über das Informationssystem für den Ausländer- und den Asylbereich, in Kraft seit 29. Mai 2006 (AS 2006 1931; BBl 2002 4693).
+[^314]: Fassung gemäss Anhang des BG vom 18. Juni 2010 (Automatisierte Grenzkontrolle, Dokumentenberaterinnen und Dokumentenberater, Informationssystem MIDES), in Kraft seit 1. Jan. 2011 (AS 2010 5755; BBl 2009 8881).
+[^315]: Fassung gemäss Anhang 1 Ziff. II 5 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^316]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+[^317]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^318]: Fassung des dritten Satzes gemäss Anhang 1 Ziff. II 5 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^319]: Fassung gemäss Anhang Ziff. 4 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^320]: Fassung gemäss Anhang 1 Ziff. II 5 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^321]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+[^322]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
+[^323]: Diese Abkommen sind in Anhang 1 aufgeführt.
+[^324]: Fassung gemäss Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+[^325]: Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+[^326]: Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+[^327]: Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
+[^328]: Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+[^329]: Fassung gemäss Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+[^330]: Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+[^331]: SR 235.1
+[^332]: Fassung gemäss Anhang 1 Ziff. II 5 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^333]: Fassung gemäss Anhang 1 Ziff. II 5 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^334]: Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU] Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+[^335]: Fassung gemäss Anhang 1 Ziff. 2 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 22. Nov. 2022 (AS 2021 365; 2023 16; BBl 2020 3465).
+[^336]: Fassung gemäss Ziff. 2 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^337]: Zweiter Satz aufgehoben durch Anhang 1 Ziff. II 5 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^338]: Eingefügt durch Anhang Ziff. 1 des BG vom 14. Dez. 2018 (Verfahrensregelungen und Informationssysteme), in Kraft seit 1. April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
+[^339]: Ursprünglich: Vor Art. 103. Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^340]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^341]: Verordnung (EU) 2019/1896 des Europäischen Parlaments und des Rates vom 13. November 2019 über die Europäische Grenz- und Küstenwache und zur Aufhebung der Verordnungen (EU) Nr. 1052/2013 und (EU) 2016/1624, Fassung gemäss ABl. L 295 vom 14.11.2019, S. 1.
+[^342]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Sept. 2022 (AS 2022 459; BBl 2022 7105).
+[^343]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Sept. 2022 (AS 2022 459; BBl 2022 7105).
+[^344]: Siehe Fussnote zu Art. 102g Abs. 3
+[^345]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^346]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Sept. 2022 (AS 2022 459; BBl 2022 7105).
+[^347]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Sept. 2022 (AS 2022 459; BBl 2022 7105).
+[^348]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^349]: SR 142.20
+[^350]: SR 172.021
+[^351]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^352]: Aufgehoben durch Anhang Ziff. 4 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^353]: Fassung gemäss Ziff. I 3 zu Ziff. IV der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599, 2007 5573; BBl 2006 7759).
+[^354]: SR 173.32
+[^355]: Fassung gemäss Ziff. I 2 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
+[^356]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 [^357]: SR 142.20
-[^358]: Fassung des zweiten Satzes gemäss Ziff. I 3 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^359]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^360]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^358]: Fassung gemäss Anhang Ziff. II 1 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
+[^359]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 2005, mit Wirkung seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+[^360]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin (AS 2008 447; BBl 2004 5965). Fassung gemäss Anhang Ziff. I 2 des BB vom 26. Sept. 2014 (Übernahme der V[EU] Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines Antrags auf internationalen Schutz zuständig ist), in Kraft seit 1. Juli 2015 (AS 2015 1841; BBl 2014 2675).
 [^361]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^362]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^363]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^364]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012 (AS 2013 4375; BBl 2010 4455, 2011 7325). Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^365]: Fassung gemäss Ziff. I und IV 1 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-[^366]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^367]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-[^368]: Fassung gemäss Ziff. I 3 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599, 2007 5573; BBl 2006 7759).
-[^369]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^370]: SR 173.32
-[^371]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^372]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^373]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^362]: SR 172.021
+[^363]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003 (AS 2004 1633; BBl 2003 5615). Fassung gemäss Ziff. I 1 des BG vom 1. Okt 2010 über die Koordination des Asyl- und des Auslieferungsverfahrens, in Kraft seit 1. April 2011 (AS 2011 925; BBl 2010 1467).
+[^364]: SR 351.1
+[^365]: Fassung gemäss Ziff. I, Abs. 5 und 7 gemäss Ziff. IV 2 des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^366]: SR 311.0
+[^367]: SR 321.0
+[^368]: SR 142.20
+[^369]: Fassung des zweiten Satzes gemäss Ziff. I 3 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^370]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^371]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^372]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^373]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
 [^374]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^375]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^376]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^377]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^378]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^379]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^380]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^381]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^382]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012 (Dringliche Änderungen des Asylgesetzes), in Kraft vom 29. Sept. 2012 bis zum 28. Sept. 2015 (AS 2012 5359; BBl 2010 4455, 2011 7325) und verlängert bis 28. Sept. 2019 durch Ziff. II des BG vom 26. Sept. 2014 (AS 2015 2047; BBl 2014 2087). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^383]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^384]: SR 142.20
-[^385]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^386]: Fassung gemäss Ziff. I des BG vom 20. Dez. 2019, in Kraft seit 1. Nov. 2020 (AS 2020 3989; BBl 2018 6565).
-[^387]: Fassung gemäss Ziff. I des BG vom 20. Dez. 2019, in Kraft seit 1. Nov. 2020 (AS 2020 3989; BBl 2018 6565).
-[^388]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
-[^389]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
-[^390]: SR 311.0. Ausdruck gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
-[^391]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^392]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
-[^393]: Aufgehoben durch Anhang Ziff. 1 des BG vom 16. Dez. 2016 (Integration), mit Wirkung seit 1. Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
-[^394]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^395]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^396]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^397]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005 (AS 2006 4745; BBl 2002 6845). Aufgehoben durch Anhang Ziff. 1 des BG vom 16. Dez. 2016 (Integration), mit Wirkung seit 1. Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
-[^398]: Aufgehoben durch Anhang Ziff. 1 des BG vom 16. Dez. 2016 (Integration), mit Wirkung seit 1. Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
-[^399]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
+[^375]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012 (AS 2013 4375; BBl 2010 4455, 2011 7325). Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^376]: Fassung gemäss Ziff. I und IV 1 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+[^377]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2015, mit Wirkung seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^378]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+[^379]: Fassung gemäss Ziff. I 3 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599, 2007 5573; BBl 2006 7759).
+[^380]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^381]: SR 173.32
+[^382]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^383]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^384]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^385]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^386]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^387]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015, in Kraft seit 1. März 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^388]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^389]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^390]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^391]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^392]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^393]: Eingefügt durch Ziff. I des BG vom 28. Sept. 2012 (Dringliche Änderungen des Asylgesetzes), in Kraft vom 29. Sept. 2012 bis zum 28. Sept. 2015 (AS 2012 5359; BBl 2010 4455, 2011 7325) und verlängert bis 28. Sept. 2019 durch Ziff. II des BG vom 26. Sept. 2014 (AS 2015 2047; BBl 2014 2087). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^394]: Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^395]: SR 142.20
+[^396]: Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^397]: Fassung gemäss Ziff. I des BG vom 20. Dez. 2019, in Kraft seit 1. Nov. 2020 (AS 2020 3989; BBl 2018 6565).
+[^398]: Fassung gemäss Ziff. I des BG vom 20. Dez. 2019, in Kraft seit 1. Nov. 2020 (AS 2020 3989; BBl 2018 6565).
+[^399]: Fassung gemäss Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
 [^400]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
-[^401]: Aufgehoben durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, mit Wirkung seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
-[^402]: [AS 1980 1718; 1986 2062; 1987 1674; 1990 938, 1587 Art. 3; 1994 1634 Ziff. I 8.1, 2876; 1995 146 Ziff. II, 1126 Ziff. II 1, 4356; 1997 2372, 2394; 1998 1582]
-[^403]: [AS 1994 2876]
-[^404]: [BS 1 121; AS 1949 221; 1987 1665; 1988 332; 1990 1587 Art. 3 Abs. 2; 1991 362 Ziff. II 11, 1034 Ziff. III; 1995 146; 1999 1111; 2000 1891 Ziff. IV 2; 2002 685 Ziff. I 1, 701 Ziff. I 1, 3988 Anhang Ziff. 3; 2003 4557 Anhang Ziff. II 2; 2004 1633 Ziff. I 1, 4655 Ziff. I 1; 2005 5685 Anhang Ziff. 2; 2006 979 Art. 2 Ziff. 1, 1931 Art. 18 Ziff. 1, 2197 Anhang Ziff. 3, 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom 16. Dez. 2005 (SR 142.20).
-[^405]: AS 1998 1582 Ziff. III. Aufgrund der Annahme dieses BB in der Volksabstimmung vom 13. Juni 1999 ist dieser Art. gegenstandslos.
-[^406]: AS 1990 938
-[^407]: AS 1995 146 151
-[^408]: BRB vom 11. Aug. 1999
-[^409]: AS 2004 1633; BBl 2003 5615
-[^410]: SR 172.021
-[^411]: AS 2006 4745, 2007 5573; BBl 2002 6845. Abs. 1 in Kraft seit 1. Jan. 2007 und Abs. 2–4 in Kraft seit 1. Jan. 2008.
-[^412]: AS 1999 2262
-[^413]: AS 2012 5359; BBl 2010 4455, 2011 7325
-[^414]: AS 2013 4375 5357; BBl 2010 4455, 2011 7325
-[^415]: Heute: Art. 26a
-[^416]: AS 2015 2047; BBl 2014 2087
-[^417]: AS 2016 3101; 2017 6171; 2018 2855; BBl 2014 7991
-[^418]: AS 2012 5359; 2015 2047
-[^419]: AS 2017 6521; BBl 2016 2821; 2013 2397
-[^420]: SR 142.20
-[^421]: SR 0.142.392.68
-[^422]: SR 0.362.32
-[^423]: SR 0.142.393.141
-[^424]: SR 0.142.395.141
-[^425]: Die Änderungen können unter AS 1999 2262 konsultiert werden.
+[^401]: SR 311.0. Ausdruck gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
+[^402]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^403]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+[^404]: Aufgehoben durch Anhang Ziff. 1 des BG vom 16. Dez. 2016 (Integration), mit Wirkung seit 1. Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
+[^405]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^406]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^407]: Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^408]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005 (AS 2006 4745; BBl 2002 6845). Aufgehoben durch Anhang Ziff. 1 des BG vom 16. Dez. 2016 (Integration), mit Wirkung seit 1. Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
+[^409]: Aufgehoben durch Anhang Ziff. 1 des BG vom 16. Dez. 2016 (Integration), mit Wirkung seit 1. Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
+[^410]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
+[^411]: Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
+[^412]: Aufgehoben durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin, mit Wirkung seit 12. Dez. 2008 (AS 2008 447 5405 Art. 1 Bst. a; BBl 2004 5965).
+[^413]: [AS 1980 1718; 1986 2062; 1987 1674; 1990 938, 1587 Art. 3; 1994 1634 Ziff. I 8.1, 2876; 1995 146 Ziff. II, 1126 Ziff. II 1, 4356; 1997 2372, 2394; 1998 1582]
+[^414]: [AS 1994 2876]
+[^415]: [BS 1 121; AS 1949 221; 1987 1665; 1988 332; 1990 1587 Art. 3 Abs. 2; 1991 362 Ziff. II 11, 1034 Ziff. III; 1995 146; 1999 1111; 2000 1891 Ziff. IV 2; 2002 685 Ziff. I 1, 701 Ziff. I 1, 3988 Anhang Ziff. 3; 2003 4557 Anhang Ziff. II 2; 2004 1633 Ziff. I 1, 4655 Ziff. I 1; 2005 5685 Anhang Ziff. 2; 2006 979 Art. 2 Ziff. 1, 1931 Art. 18 Ziff. 1, 2197 Anhang Ziff. 3, 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom 16. Dez. 2005 (SR 142.20).
+[^416]: AS 1998 1582 Ziff. III. Aufgrund der Annahme dieses BB in der Volksabstimmung vom 13. Juni 1999 ist dieser Art. gegenstandslos.
+[^417]: AS 1990 938
+[^418]: AS 1995 146 151
+[^419]: BRB vom 11. Aug. 1999
+[^420]: AS 2004 1633; BBl 2003 5615
+[^421]: SR 172.021
+[^422]: AS 2006 4745, 2007 5573; BBl 2002 6845. Abs. 1 in Kraft seit 1. Jan. 2007 und Abs. 2–4 in Kraft seit 1. Jan. 2008.
+[^423]: AS 1999 2262
+[^424]: AS 2012 5359; BBl 2010 4455, 2011 7325
+[^425]: AS 2013 4375 5357; BBl 2010 4455, 2011 7325
+[^426]: Heute: Art. 26a
+[^427]: AS 2015 2047; BBl 2014 2087
+[^428]: AS 2016 3101; 2017 6171; 2018 2855; BBl 2014 7991
+[^429]: AS 2012 5359; 2015 2047
+[^430]: AS 2017 6521; BBl 2016 2821; 2013 2397
+[^431]: SR 142.20
+[^432]: SR 0.142.392.68
+[^433]: SR 0.362.32
+[^434]: SR 0.142.393.141
+[^435]: SR 0.142.395.141
+[^436]: Die Änderungen können unter AS 1999 2262 konsultiert werden.
