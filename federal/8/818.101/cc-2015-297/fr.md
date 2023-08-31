@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l'homme (Loi sur les épidémies, LEp)"
 short: "LEp"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-297-20230101-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-297-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la lutte contre les maladies transmissibles<br>de l’homm
 
 (Loi sur les épidémies, LEp)
 
-du 28 septembre 2012 (État le 1<sup>er</sup> janvier 2023)
+du 28 septembre 2012 (État le 1<sup>er</sup> septembre 2023)
 
 *L’Assemblée fédérale de la Confédération suisse,*
 
@@ -133,7 +133,7 @@ L’OFSP peut ordonner aux cantons de prendre certaines mesures en prévision d�
 
 <sup>4</sup> L’OFSP et les autorités cantonales compétentes coordonnent leur activité d’information.
 
-###### Art. 10 Echange d’informations
+###### Art. 10 Échange d’informations
 
 <sup>1</sup> L’OFSP veille à ce que les cantons obtiennent les informations dont ils ont besoin pour prévenir et combattre les maladies transmissibles.
 
@@ -181,7 +181,7 @@ Doivent faire l’objet d’une déclaration les observations relatives aux mala
 
 ###### Art. 14 Observations transmises à des fins de surveillance épidémiologique ou de recherche
 
-<sup>1</sup> A des fins de surveillance épidémiologique ou de recherche, l’OFSP peut convenir avec des médecins, des laboratoires, des hôpitaux ou d’autres institutions sanitaires publiques ou privées qu’ils transmettront au service désigné par l’OFSP des observations non soumises à déclaration obligatoire.
+<sup>1</sup> À des fins de surveillance épidémiologique ou de recherche, l’OFSP peut convenir avec des médecins, des laboratoires, des hôpitaux ou d’autres institutions sanitaires publiques ou privées qu’ils transmettront au service désigné par l’OFSP des observations non soumises à déclaration obligatoire.
 
 <sup>2</sup> Les observations sont transmises après avoir été rendues anonymes.
 
@@ -644,9 +644,9 @@ Le système d’information sert les tâches suivantes:
 
 <sup>8</sup> Le Conseil fédéral fixe les conditions requises pour la conservation et l’effacement des données, et il définit les droits d’accès.
 
-<sup>9</sup> Le droit d’obtenir des renseignements sur les données figurant dans le système d’information et le droit de faire rectifier les données sont régis par les art. 5 et 8 de la loi fédérale du 19 juin 1992 sur la protection des données[^8]. Les demandes visant à obtenir un droit d’accès à des données personnelles et celles visant à faire rectifier des données inexactes doivent être adressées à l’OFSP.
+<sup>9</sup> Le droit d’obtenir des renseignements sur les données figurant dans le système d’information et le droit de faire rectifier les données sont régies par les art. 25 et 41 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^8].[^9] Les demandes visant à obtenir un droit d’accès à des données personnelles et celles visant à faire rectifier des données inexactes doivent être adressées à l’OFSP.
 
-###### Art. 60a[^9] Systèmes de traçage de proximité et de traçage de présence pour le coronavirus SARS-CoV-2
+###### Art. 60a[^10] Systèmes de traçage de proximité et de traçage de présence pour le coronavirus SARS-CoV-2
 
 <sup>1</sup>
 
@@ -683,7 +683,12 @@ L’Office fédéral de la statistique met chaque année à la disposition de l�
 
 ###### Art. 62 Communication de données personnelles à des autorités étrangères
 
-<sup>1</sup> Si cette mesure leur est nécessaire pour exécuter la présente loi, l’OFSP et les autorités cantonales compétentes peuvent communiquer des données personnelles, y compris des données concernant la santé, à des autorités étrangères ou à des organisations supranationales ou internationales qui accomplissent des tâches similaires, pour autant que l’Etat concerné, et notamment sa législation, ou ces organisations assurent aux personnes concernées un niveau adéquat de protection de la personnalité.
+<sup>1</sup>
+
+Si cette mesure leur est nécessaire pour exécuter la présente loi, l’OFSP et les autorités cantonales compétentes peuvent communiquer des données personnelles, y compris des données concernant la santé, à des autorités étrangères ou à des organisations supranationales ou internationales qui accomplissent des tâches similaires si l’une des conditions suivantes est remplie:
+
+- a. la législation de l’État concerné ou ces organisations assurent un niveau de protection adéquat des données au sens de l’art. 16, al. 1, LPD[^11];
+- b. les données personnelles sont communiquées au moyen de garanties spécifiques au sens de l’art. 16, al. 2, let. c, LPD.[^12]
 
 <sup>2</sup>
 
@@ -698,14 +703,14 @@ Ils peuvent communiquer en particulier les données suivantes:
 
 <sup>3</sup>
 
-En l’absence de législation assurant un niveau de protection adéquat, il n’est possible de communiquer des données personnelles à l’étranger que si l’une au moins des conditions suivantes est remplie:
+En dérogation à l’al. 1, il est possible de communiquer des données personnelles à l’étranger si l’une des conditions suivantes est remplie:[^13]
 
-- a. des garanties suffisantes, notamment contractuelles, permettent d’assurer un niveau de protection adéquat à l’étranger;
+- a.[^14] …
 - b. la personne concernée a donné en l’espèce son consentement;
 - c. la communication est indispensable en l’espèce à la protection de la santé publique;
-- d. la communication est nécessaire en l’espèce pour protéger la vie ou l’intégrité corporelle de la personne concernée.
+- d.[^15] la communication est nécessaire en l’espèce pour protéger la vie ou l’intégrité corporelle de la personne concernée et il n’est pas possible d’obtenir son consentement dans un délai raisonnable.
 
-###### Art. 62a[^10] Liaison des systèmes de traçage de proximité et de traçage de présence avec des systèmes étrangers
+###### Art. 62a[^16] Liaison des systèmes de traçage de proximité et de traçage de présence avec des systèmes étrangers
 
 Les systèmes visés à l’art. 60*a*peuvent être reliés à des systèmes étrangers correspondants, pour autant qu’un niveau adéquat de protection de la personnalité soit assuré dans l’État concerné par:
 
@@ -730,7 +735,7 @@ L’autorité ordonnant une mesure visée aux art. 33 à 38 ou 41, al. 3, peut i
 
 ###### Art. 65 Réparation morale
 
-<sup>1</sup> Toute personne ayant subi un préjudice à la suite d’une vaccination ordonnée ou recommandée par les autorités peut faire valoir un droit à réparation morale lorsque la gravité de l’atteinte le justifie; les art. 47 et 49 du code des obligations[^11] sont applicables par analogie.
+<sup>1</sup> Toute personne ayant subi un préjudice à la suite d’une vaccination ordonnée ou recommandée par les autorités peut faire valoir un droit à réparation morale lorsque la gravité de l’atteinte le justifie; les art. 47 et 49 du code des obligations[^17] sont applicables par analogie.
 
 <sup>2</sup> Le montant de la réparation morale est fixé en fonction de la gravité de l’atteinte.
 
@@ -798,9 +803,9 @@ Le propriétaire du moyen de transport, de l’installation ou des marchandises 
 
 La prise en charge des coûts liés à la remise des produits thérapeutiques est régie par:
 
-- a. la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^12];
-- b. la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^13];
-- c. la loi fédérale du 19 juin 1992 sur l’assurance militaire[^14].
+- a. la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^18];
+- b. la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^19];
+- c. la loi fédérale du 19 juin 1992 sur l’assurance militaire[^20].
 
 <sup>3</sup> Lorsque les coûts ne sont pas ou pas entièrement pris en charge conformément à l’al. 2, ils sont assumés par la Confédération.
 
@@ -834,7 +839,7 @@ Les cantons exécutent la présente loi dans la mesure où son exécution n’in
 
 <sup>3</sup>
 
-A cet effet, elle peut adopter les dispositions suivantes:
+À cet effet, elle peut adopter les dispositions suivantes:
 
 - a. imposer aux cantons de prendre des mesures qui permettent une exécution uniforme de la loi;
 - b. en cas de risques pour la santé publique, enjoindre aux cantons de mettre en œuvre certaines mesures d’exécution;
@@ -866,13 +871,13 @@ Le Conseil fédéral peut conclure des accords internationaux concernant:
 - c. l’information immédiate en cas de risque de propagation transfrontalière d’une maladie transmissible;
 - d. l’harmonisation des mesures visant à détecter, à surveiller, à prévenir ou à combattre les maladies transmissibles;
 - e. le transport transfrontalier de cadavres;
-- f.[^15] la liaison des systèmes de traçage de proximité et de traçage de présence visés à l’art. 60*a* avec des systèmes étrangers correspondants.
+- f.[^21] la liaison des systèmes de traçage de proximité et de traçage de présence visés à l’art. 60*a* avec des systèmes étrangers correspondants.
 
 <sup>2</sup> Les services fédéraux compétents coopèrent avec les autorités et les institutions étrangères ainsi qu’avec les organisations internationales.
 
-<sup>3</sup> L’OFSP assume les tâches du «point focal national» conformément au Règlement sanitaire international (2005) du 23 mai 2005[^16]. Il signale en particulier à l’OMS les événements susceptibles de présenter une urgence de santé publique de portée internationale.
+<sup>3</sup> L’OFSP assume les tâches du «point focal national» conformément au Règlement sanitaire international (2005) du 23 mai 2005[^22]. Il signale en particulier à l’OMS les événements susceptibles de présenter une urgence de santé publique de portée internationale.
 
-###### Art. 81 Evaluation
+###### Art. 81 Évaluation
 
 Le Conseil fédéral examine périodiquement l’efficacité, l’adéquation et l’économicité des mesures prises en vertu de la présente loi.
 
@@ -880,7 +885,7 @@ Le Conseil fédéral examine périodiquement l’efficacité, l’adéquation et
 
 ###### Art. 82 Délits
 
-<sup>1</sup> A moins qu’il n’ait commis une infraction plus grave selon le code pénal[^17], est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement,
+<sup>1</sup> À moins qu’il n’ait commis une infraction plus grave selon le code pénal[^23], est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement,
 
 - a. omet de prendre les mesures de confinement nécessaires lors de l’utilisation d’agents pathogènes dangereux en milieu confiné (art. 26);
 - b. dissémine à des fins de recherche ou met sur le marché sans autorisation des agents pathogènes (art. 27);
@@ -908,7 +913,7 @@ Est puni d’une amende quiconque, intentionnellement:
 - k. enfreint les dispositions sur l’entrée et la sortie du pays (art. 41);
 - l. enfreint l’obligation de collaborer (art. 43, 47, al. 2, et 48, al. 2);
 - m. enfreint les dispositions sur le transport ainsi que sur l’importation, l’exportation ou le transit de marchandises (art. 45);
-- n.[^18] refuse une prestation destinée à l’usage public à une personne en raison de sa non-participation au système de traçage de proximité ou au système de traçage de présence (art. 60*a*, al. 3).
+- n.[^24] refuse une prestation destinée à l’usage public à une personne en raison de sa non-participation au système de traçage de proximité ou au système de traçage de présence (art. 60*a*, al. 3).
 
 <sup>2</sup> Quiconque agit par négligence est puni d’une amende de 5000 francs au plus pour les contraventions visées à l’al. 1.
 
@@ -916,7 +921,7 @@ Est puni d’une amende quiconque, intentionnellement:
 
 <sup>1</sup> La poursuite et le jugement des infractions incombent aux cantons.
 
-<sup>2</sup> Les art. 6, 7 (infractions commises dans une entreprise) et 15 (faux dans les titres, obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^19] s’appliquent également aux autorités cantonales.
+<sup>2</sup> Les art. 6, 7 (infractions commises dans une entreprise) et 15 (faux dans les titres, obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^25] s’appliquent également aux autorités cantonales.
 
 # Chapitre 12 Dispositions finales
 
@@ -924,16 +929,16 @@ Est puni d’une amende quiconque, intentionnellement:
 
 Sont abrogées:
 
-- 1. la loi fédérale du 18 décembre 1970 sur la lutte contre les maladies transmissibles de l’homme[^20];
-- 2. la loi fédérale du 13 juin 1928 sur la lutte contre la tuberculose[^21].
+- 1. la loi fédérale du 18 décembre 1970 sur la lutte contre les maladies transmissibles de l’homme[^26];
+- 2. la loi fédérale du 13 juin 1928 sur la lutte contre la tuberculose[^27].
 
 ###### Art. 86 Modification du droit en vigueur
 
-…[^22]
+…[^28]
 
 ###### Art. 87 Dispositions transitoires
 
-<sup>1</sup> Les autorisations au sens des art. 5, al. 1<sup>bis</sup>, 29*a*, al. 1, et 29*c*, al. 2, de la loi du 18 décembre 1970 sur les épidémies[^23] restent valables jusqu’à leur date d’expiration mais pendant cinq ans au plus à compter de l’entrée en vigueur de la présente loi.
+<sup>1</sup> Les autorisations au sens des art. 5, al. 1<sup>bis</sup>, 29*a*, al. 1, et 29*c*, al. 2, de la loi du 18 décembre 1970 sur les épidémies[^29] restent valables jusqu’à leur date d’expiration mais pendant cinq ans au plus à compter de l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> Les reconnaissances au sens de l’art. 5, al. 1, de la loi du 18 décembre 1970 sur les épidémies restent valables jusqu’à leur date d’expiration mais pendant cinq ans au plus à compter de l’entrée en vigueur de la présente loi.
 
@@ -945,7 +950,7 @@ Sont abrogées:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^24]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^30]
 
 [^1]: RS 101
 [^2]: FF 2011 291
@@ -955,19 +960,25 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2016[^24]
 [^6]: RS 0.818.103
 [^7]: RS 531
 [^8]: RS 235.1
-[^9]: Introduit par le ch. I de la LF du 19 juin 2020 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2022, en vigueur du 1er janv. 2023 au 30 juin 2024 (RO 2022 817; FF 2022 1549).
+[^9]: Nouvelle teneur selon l’annexe 1 ch. II 75 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^10]: Introduit par le ch. I de la LF du 19 juin 2020 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2022, en vigueur du 1er janv. 2023 au 30 juin 2024 (RO 2022 817; FF 2022 1549).
-[^11]: RS 220
-[^12]: RS 832.10
-[^13]: RS 832.20
-[^14]: RS 833.1
-[^15]: Introduite par le ch. I de la LF du 19 juin 2020 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2022, en vigueur du 1er janv. 2023 au 30 juin 2024 (RO 2022 817; FF 2022 1549).
-[^16]: RS 0.818.103
-[^17]: RS 311.0
-[^18]: Introduite par le ch. I de la LF du 19 juin 2020 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2022, en vigueur du 1er janv. 2023 au 30 juin 2024 (RO 2022 817; FF 2022 1549).
-[^19]: RS 313.0
-[^20]: [RO 1974 1071; 1985 1992 ch. I 2; 1991 362 ch. II 405; 1997 1155 annexe ch. 5; 2000 1891 ch. III 2; 2001 2790 annexe ch. 6; 2003 4803 annexe ch. 7; 2004 4763 annexe ch. II 3; 2005 2293; 2006 2197 annexe ch. 95, 4137; 2008 3437 ch. II 34; 2012 7281].
-[^21]: [RS 4 377; RO 1964 961 ch. IV let. a; 1974 1071 art. 37; 1985 1992 ch. I 3; 1991 362 ch. II 406; 2006 2197 annexe ch. 96.]
-[^22]: Les mod. peuvent être consultées au RO 2015 1435.
-[^23]: RO 1997 1155; 2001 2790
-[^24]: ACF du 29 avr. 2015
+[^11]: RS 235.1
+[^12]: Nouvelle teneur selon l’annexe 1 ch. II 75 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^13]: Nouvelle teneur selon l’annexe 1 ch. II 75 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^14]: Abrogée par l’annexe 1 ch. II 75 de la LF du 25 sept. 2020 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^15]: Nouvelle teneur selon l’annexe 1 ch. II 75 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^16]: Introduit par le ch. I de la LF du 19 juin 2020 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2022, en vigueur du 1er janv. 2023 au 30 juin 2024 (RO 2022 817; FF 2022 1549).
+[^17]: RS 220
+[^18]: RS 832.10
+[^19]: RS 832.20
+[^20]: RS 833.1
+[^21]: Introduite par le ch. I de la LF du 19 juin 2020 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2022, en vigueur du 1er janv. 2023 au 30 juin 2024 (RO 2022 817; FF 2022 1549).
+[^22]: RS 0.818.103
+[^23]: RS 311.0
+[^24]: Introduite par le ch. I de la LF du 19 juin 2020 (RO 2020 2191, 2727; 2021 878 ch. III 3; FF 2020 4361; 2021 2515). Nouvelle teneur selon l’annexe ch. 2 de la LF du 16 déc. 2022, en vigueur du 1er janv. 2023 au 30 juin 2024 (RO 2022 817; FF 2022 1549).
+[^25]: RS 313.0
+[^26]: [RO 1974 1071; 1985 1992 ch. I 2; 1991 362 ch. II 405; 1997 1155 annexe ch. 5; 2000 1891 ch. III 2; 2001 2790 annexe ch. 6; 2003 4803 annexe ch. 7; 2004 4763 annexe ch. II 3; 2005 2293; 2006 2197 annexe ch. 95, 4137; 2008 3437 ch. II 34; 2012 7281].
+[^27]: [RS 4 377; RO 1964 961 ch. IV let. a; 1974 1071 art. 37; 1985 1992 ch. I 3; 1991 362 ch. II 406; 2006 2197 annexe ch. 96.]
+[^28]: Les mod. peuvent être consultées au RO 2015 1435.
+[^29]: RO 1997 1155; 2001 2790
+[^30]: ACF du 29 avr. 2015

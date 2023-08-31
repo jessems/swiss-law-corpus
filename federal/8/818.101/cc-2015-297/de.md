@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/297"
 title: "Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG)"
 short: "EpG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-297-20230101-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/297/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-297-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Bekämpfung übertragbarer Krankheiten <br>des Mensche
 
 (Epidemiengesetz, EpG)
 
-vom 28. September 2012 (Stand am 1. Januar 2023)
+vom 28. September 2012 (Stand am 1. September 2023)
 
 *Die Bundesversammlung der Schweizerischen Eidgenossenschaft,*
 
@@ -645,9 +645,9 @@ Das Informationssystem dient:
 
 <sup>8</sup> Der Bundesrat legt die Voraussetzungen für die Aufbewahrung und Löschung der Daten fest und regelt die Zugriffsrechte.
 
-<sup>9</sup> Das Recht, Auskünfte über die Daten im Informationssystem zu erhalten, und das Recht, die Daten berichtigen zu lassen, richten sich nach den Artikeln 5 und 8 des Bundesgesetzes vom 19. Juni 1992[^8] über den Datenschutz. Begehren um Auskunft über Personendaten und um Berichtigung sind an das BAG zur richten.
+<sup>9</sup> Das Recht, Auskünfte über die Daten im Informationssystem zu erhalten, und das Recht, die Daten berichtigen zu lassen, richten sich nach den Artikeln 25 und 41 des Datenschutzgesetzes vom 25. September 2020[^8] (DSG).[^9] Begehren um Auskunft über Personendaten und um Berichtigung sind an das BAG zur richten.
 
-###### Art. 60a[^9] Proximity- und Presence-Tracing-System für das Coronavirus Sars‑CoV‑2
+###### Art. 60a[^10] Proximity- und Presence-Tracing-System für das Coronavirus Sars‑CoV‑2
 
 <sup>1</sup>
 
@@ -684,7 +684,12 @@ Das Bundesamt für Statistik stellt dem BAG jährlich für statistische Zwecke d
 
 ###### Art. 62 Bekanntgabe von Personendaten an ausländische Behörden
 
-<sup>1</sup> Das BAG und die zuständigen kantonalen Behörden dürfen zum Vollzug dieses Gesetzes den mit entsprechenden Aufgaben betrauten ausländischen Behörden sowie supranationalen und internationalen Organisationen Personendaten, einschliesslich Daten über die Gesundheit, bekannt geben, wenn der betreffende Staat und insbesondere seine Gesetzgebung oder die supranationale oder internationale Organisation einen angemessenen Schutz der Persönlichkeit der betroffenen Person gewährleistet.
+<sup>1</sup>
+
+Das BAG und die zuständigen kantonalen Behörden dürfen zum Vollzug dieses Gesetzes den mit entsprechenden Aufgaben betrauten ausländischen Behörden sowie supranationalen und internationalen Organisationen Personendaten, einschliesslich Daten über die Gesundheit, bekannt geben, wenn:
+
+- a. die Gesetzgebung des betreffenden Staates oder die supranationale oder internationale Organisation einen angemessenen Datenschutz nach Artikel 16 Absatz 1 DSG[^11] gewährleistet; oder
+- b. die Personendaten mit spezifischen Garantien nach Artikel 16 Absatz 2 Buchstabe c DSG bekannt gegeben werden.[^12]
 
 <sup>2</sup>
 
@@ -699,14 +704,14 @@ Insbesondere dürfen folgende Daten bekannt gegeben werden:
 
 <sup>3</sup>
 
-Fehlt eine Gesetzgebung, die einen angemessenen Schutz gewährleistet, so können die Daten nur bekannt gegeben werden, wenn:
+In Abweichung von Absatz 1 können die Personendaten nur ins Ausland bekannt gegeben werden, wenn:[^13]
 
-- a. hinreichende Garantien, insbesondere durch Vertrag, einen angemessenen Schutz im Ausland gewährleisten;
+- a.[^14] ...
 - b. die betroffene Person im Einzelfall eingewilligt hat;
 - c. die Bekanntgabe im Einzelfall für die Wahrung der öffentlichen Gesundheit unerlässlich ist; oder
-- d. die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder die körperliche Integrität der betroffenen Person zu schützen.
+- d.[^15] die Bekanntgabe im Einzelfall erforderlich ist, um das Leben oder die körperliche Integrität der betroffenen Person zu schützen, und es nicht möglich ist, innerhalb einer angemessenen Frist die Einwilligung der betroffenen Person einzuholen.
 
-###### Art. 62a[^10] Verbindung des Proximity- und des Presence-Tracing-Systems mit ausländischen Systemen
+###### Art. 62a[^16] Verbindung des Proximity- und des Presence-Tracing-Systems mit ausländischen Systemen
 
 Das Proximity- und das Presence-Tracing-System nach Artikel 60*a* können mit entsprechenden ausländischen Systemen verbunden werden, wenn ein angemessener Schutz der Persönlichkeit im betreffenden Staat gewährleistet wird, durch:
 
@@ -731,7 +736,7 @@ Die anordnende Behörde kann Personen, die aufgrund behördlicher Massnahmen nac
 
 ###### Art. 65 Genugtuung
 
-<sup>1</sup> Wer durch eine behördlich angeordnete oder behördlich empfohlene Impfung geschädigt wird, hat Anspruch auf Genugtuung, wenn die Schwere der Beeinträchtigung dies rechtfertigt; die Artikel 47 und 49 des Obligationenrechts[^11] sind sinngemäss anwendbar.
+<sup>1</sup> Wer durch eine behördlich angeordnete oder behördlich empfohlene Impfung geschädigt wird, hat Anspruch auf Genugtuung, wenn die Schwere der Beeinträchtigung dies rechtfertigt; die Artikel 47 und 49 des Obligationenrechts[^17] sind sinngemäss anwendbar.
 
 <sup>2</sup> Die Genugtuung wird nach der Schwere der Beeinträchtigung bemessen.
 
@@ -799,9 +804,9 @@ Die Inhaberin oder der Inhaber eines Transportmittels, einer Anlage oder einer W
 
 Werden Heilmittel abgegeben, so richtet sich die Übernahme der Kosten nach den Voraussetzungen:
 
-- a. des Bundesgesetzes vom 18. März 1994[^12] über die Krankenversicherung;
-- b. des Bundesgesetzes vom 20. März 1981[^13] über die Unfallversicherung;
-- c. des Bundesgesetzes vom 19. Juni 1992[^14] über die Militärversicherung.
+- a. des Bundesgesetzes vom 18. März 1994[^18] über die Krankenversicherung;
+- b. des Bundesgesetzes vom 20. März 1981[^19] über die Unfallversicherung;
+- c. des Bundesgesetzes vom 19. Juni 1992[^20] über die Militärversicherung.
 
 <sup>3</sup> Werden die Kosten nicht oder nicht vollständig nach Absatz 2 übernommen, so trägt sie der Bund.
 
@@ -867,11 +872,11 @@ Der Bundesrat kann völkerrechtliche Vereinbarungen abschliessen über:
 - c. die sofortige Benachrichtigung, wenn die Gefahr droht, dass übertragbare Krankheiten die Landesgrenze überschreiten;
 - d. die Harmonisierung der Massnahmen zur Erkennung, Überwachung, Verhütung und Bekämpfung übertragbarer Krankheiten;
 - e. den Leichentransport über die Landesgrenze hinweg;
-- f.[^15] die Verbindung des Proximity‑ und des Presence‑Tracing-Systems nach Artikel 60*a* mit entsprechenden ausländischen Systemen.
+- f.[^21] die Verbindung des Proximity‑ und des Presence‑Tracing-Systems nach Artikel 60*a* mit entsprechenden ausländischen Systemen.
 
 <sup>2</sup> Die zuständigen Bundesstellen arbeiten mit ausländischen Behörden und Institutionen sowie mit internationalen Organisationen zusammen.
 
-<sup>3</sup> Das BAG übernimmt die Aufgaben der nationalen Anlaufstelle nach den Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 2005[^16]. Insbesondere meldet es der WHO Ereignisse, die zu einer gesundheitlichen Notlage von internationaler Tragweite führen können.
+<sup>3</sup> Das BAG übernimmt die Aufgaben der nationalen Anlaufstelle nach den Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 2005[^22]. Insbesondere meldet es der WHO Ereignisse, die zu einer gesundheitlichen Notlage von internationaler Tragweite führen können.
 
 ###### Art. 81 Evaluation
 
@@ -883,7 +888,7 @@ Der Bundesrat überprüft periodisch die Wirksamkeit, Zweckmässigkeit und Wirts
 
 <sup>1</sup>
 
-Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch[^17] vorliegt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:
+Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch[^23] vorliegt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich:
 
 - a. bei Tätigkeiten mit gefährlichen Krankheitserregern in geschlossenen Systemen die erforderlichen Einschliessungsmassnahmen unterlässt (Art. 26);
 - b. Krankheitserreger im Versuch ohne Bewilligung freisetzt oder in Verkehr bringt (Art. 27);
@@ -911,7 +916,7 @@ Mit Busse wird bestraft, wer vorsätzlich:
 - k. die Vorschriften über die Ein- oder Ausreise verletzt (Art. 41);
 - l. Mitwirkungspflichten verletzt (Art. 43, 47 Abs. 2 und 48 Abs. 2);
 - m. die Vorschriften über den Transport sowie die Ein-, Aus- und Durchfuhr von Waren verletzt (Art. 45);
-- n.[^18] eine von ihr oder ihm angebotene Leistung, die für die Allgemeinheit bestimmt ist, einer Person verweigert, weil diese nicht am Proximity‑ oder am Presence-Tracing-System teilnimmt (Art. 60*a* Abs. 3).
+- n.[^24] eine von ihr oder ihm angebotene Leistung, die für die Allgemeinheit bestimmt ist, einer Person verweigert, weil diese nicht am Proximity‑ oder am Presence-Tracing-System teilnimmt (Art. 60*a* Abs. 3).
 
 <sup>2</sup> Wer fahrlässig handelt, wird für Übertretungen nach Absatz 1 mit Busse bis zu 5000 Franken bestraft.
 
@@ -919,7 +924,7 @@ Mit Busse wird bestraft, wer vorsätzlich:
 
 <sup>1</sup> Die Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
 
-<sup>2</sup> Die Artikel 6, 7 (Widerhandlung in Geschäftsbetrieben) und 15 (Urkundenfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom 22. März 1974[^19] über das Verwaltungsstrafrecht gelten auch für die kantonalen Behörden.
+<sup>2</sup> Die Artikel 6, 7 (Widerhandlung in Geschäftsbetrieben) und 15 (Urkundenfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom 22. März 1974[^25] über das Verwaltungsstrafrecht gelten auch für die kantonalen Behörden.
 
 # 12. Kapitel: Schlussbestimmungen
 
@@ -927,18 +932,18 @@ Mit Busse wird bestraft, wer vorsätzlich:
 
 Folgende Bundesgesetze werden aufgehoben:
 
-- 1. Bundesgesetz vom 18. Dezember 1970[^20] über die Bekämpfung übertragbarer Krankheiten des Menschen;
-- 2. Bundesgesetz vom 13. Juni 1928[^21] betreffend Massnahmen gegen die Tuberkulose.
+- 1. Bundesgesetz vom 18. Dezember 1970[^26] über die Bekämpfung übertragbarer Krankheiten des Menschen;
+- 2. Bundesgesetz vom 13. Juni 1928[^27] betreffend Massnahmen gegen die Tuberkulose.
 
 ###### Art. 86 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^22]
+…[^28]
 
 ###### Art. 87 Übergangsbestimmungen
 
-<sup>1</sup> Bewilligungen nach den Artikeln 5 Absatz 1<sup>bis</sup>, 29*a* Absatz 1 und 29*c* Absatz 2 des Epidemiengesetzes vom 18. Dezember 1970[^23] bleiben bis zum Ablauf der Bewilligungsdauer, höchstens aber bis fünf Jahre nach Inkrafttreten dieses Gesetzes gültig.
+<sup>1</sup> Bewilligungen nach den Artikeln 5 Absatz 1<sup>bis</sup>, 29*a* Absatz 1 und 29*c* Absatz 2 des Epidemiengesetzes vom 18. Dezember 1970[^29] bleiben bis zum Ablauf der Bewilligungsdauer, höchstens aber bis fünf Jahre nach Inkrafttreten dieses Gesetzes gültig.
 
 <sup>2</sup> Anerkennungen nach Artikel 5 Absatz 1 des Epidemiengesetzes vom 18. Dezember 1970 bleiben bis zum Ablauf der Gültigkeitsdauer, höchstens aber bis fünf Jahre nach Inkrafttreten dieses Gesetzes gültig.
 
@@ -950,7 +955,7 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Januar 2016[^24]
+Inkrafttreten: 1. Januar 2016[^30]
 
 [^1]: SR 101
 [^2]: BBl 2011 311
@@ -960,19 +965,25 @@ Inkrafttreten: 1. Januar 2016[^24]
 [^6]: SR 0.818.103
 [^7]: SR 531
 [^8]: SR 235.1
-[^9]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515). Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 30. Juni 2024 (AS 2022 817; BBl 2022 1549).
+[^9]: Fassung gemäss Anhang 1 Ziff. II 75 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^10]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515). Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 30. Juni 2024 (AS 2022 817; BBl 2022 1549).
-[^11]: SR 220
-[^12]: SR 832.10
-[^13]: SR 832.20
-[^14]: SR 833.1
-[^15]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515). Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 30. Juni 2024 (AS 2022 817; BBl 2022 1549).
-[^16]: SR 0.818.103
-[^17]: SR 311.0
-[^18]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515). Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 30. Juni 2024 (AS 2022 817; BBl 2022 1549).
-[^19]: SR 313.0
-[^20]: [AS 1974 1071; 1985 1992 Ziff. I 2; 1991 362 Ziff. II 405; 1997 1155 Anhang Ziff. 5; 2000 1891 Ziff. III 2; 2001 2790 Anhang Ziff. 6; 2003 4803 Anhang Ziff. 7; 2004 4763 Anhang Ziff. II 3; 2005 2293; 2006 2197 Anhang Ziff. 95 4137; 2008 3437 Ziff. II 34; 2012 7281]
-[^21]: [BS 4 363; AS 1964 965 Ziff. IV Bst. a; 1974 1071 Art. 37; 1985 1992 Ziff. I 3; 1991 362 Ziff. II 406; 2006 2197 Anhang Ziff. 96]
-[^22]: Die Änderungen können unter AS 2015 1435 konsultiert werden.
-[^23]: AS 1997 1155; 2001 2790
-[^24]: BRB vom 29. April 2015
+[^11]: SR 235.1
+[^12]: Fassung gemäss Anhang 1 Ziff. II 75 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^13]: Fassung gemäss Anhang 1 Ziff. II 75 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^14]: Aufgehoben durch Anhang 1 Ziff. II 75 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^15]: Fassung gemäss Anhang 1 Ziff. II 75 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^16]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515). Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 30. Juni 2024 (AS 2022 817; BBl 2022 1549).
+[^17]: SR 220
+[^18]: SR 832.10
+[^19]: SR 832.20
+[^20]: SR 833.1
+[^21]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515). Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 30. Juni 2024 (AS 2022 817; BBl 2022 1549).
+[^22]: SR 0.818.103
+[^23]: SR 311.0
+[^24]: Eingefügt durch Ziff. I des BG vom 19. Juni 2020 (AS 2020 2191, 2727; 2021 878 Ziff. III 3; BBl 2020 4461; 2021 2515). Fassung gemäss Anhang Ziff. 2 des BG vom 16. Dez. 2022, in Kraft vom 1. Jan. 2023 bis zum 30. Juni 2024 (AS 2022 817; BBl 2022 1549).
+[^25]: SR 313.0
+[^26]: [AS 1974 1071; 1985 1992 Ziff. I 2; 1991 362 Ziff. II 405; 1997 1155 Anhang Ziff. 5; 2000 1891 Ziff. III 2; 2001 2790 Anhang Ziff. 6; 2003 4803 Anhang Ziff. 7; 2004 4763 Anhang Ziff. II 3; 2005 2293; 2006 2197 Anhang Ziff. 95 4137; 2008 3437 Ziff. II 34; 2012 7281]
+[^27]: [BS 4 363; AS 1964 965 Ziff. IV Bst. a; 1974 1071 Art. 37; 1985 1992 Ziff. I 3; 1991 362 Ziff. II 406; 2006 2197 Anhang Ziff. 96]
+[^28]: Die Änderungen können unter AS 2015 1435 konsultiert werden.
+[^29]: AS 1997 1155; 2001 2790
+[^30]: BRB vom 29. April 2015
