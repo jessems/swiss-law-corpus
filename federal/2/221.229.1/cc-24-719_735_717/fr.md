@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/719_735_717"
 title: "Loi fédérale du 2 avril 1908 sur le contrat d'assurance (Loi sur le contrat d'assurance, LCA)"
 short: "LCA"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-24-719_735_717-20220101-fr-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/719_735_717/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-24-719_735_717-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Loi fédérale <br>sur le contrat d’assurance
 
-(Loi sur le contrat d’assurance, LCA)**[^1]**
+(Loi sur le contrat d’assurance, LCA)[^1]
 
-du 2 avril 1908 (Etat le 1<sup>er</sup> janvier 2022)
+du 2 avril 1908 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -90,18 +90,18 @@ L’entreprise d’assurance doit, avant la conclusion du contrat d’assurance,
 - d. la durée et la fin du contrat d’assurance;
 - e. les méthodes, les principes et les bases de calcul régissant la distribution des excédents et la participation aux excédents;
 - f.[^15] les valeurs de rachat et de transformation ainsi que les sortes principales de frais liés à une assurance sur la vie susceptible de rachat en cas de rachat;
-- g. le traitement des données personnelles, y compris le but et le genre de banque de données, ainsi que sur les destinataires et la conservation des données;
-- h.[^16] le droit de révocation visé à l’art. 2*a* ainsi que la forme et le délai de la révocation;
-- i.[^17] le délai de remise de l’avis de sinistre au sens de l’art. 38, al. 1;
-- j.[^18] la validité dans le temps de la couverture d’assurance, en particulier lorsque le sinistre se produit pendant la durée du contrat mais que le dommage n’intervient qu’après la fin du contrat.
+- g.[^16] le traitement des données personnelles, y compris le but et le genre de banque de données, ainsi que sur les destinataires et la conservation des données;
+- h.[^17] le droit de révocation visé à l’art. 2*a* ainsi que la forme et le délai de la révocation;
+- i.[^18] le délai de remise de l’avis de sinistre au sens de l’art. 38, al. 1;
+- j.[^19] la validité dans le temps de la couverture d’assurance, en particulier lorsque le sinistre se produit pendant la durée du contrat mais que le dommage n’intervient qu’après la fin du contrat.
 
 <sup>2</sup> Ces renseignements sont à fournir au preneur d’assurance de sorte qu’il puisse en avoir connaissance lorsqu’il fait la proposition de contrat d’assurance ou qu’il l’accepte. Dans tous les cas, il doit être à ce moment-là en possession des conditions générales d’assurance et de l’information au sens de l’al. 1, let. g.
 
-<sup>3</sup> Si un employeur conclut une assurance collective de personnes afin de protéger ses employés, il est tenu de renseigner ces derniers, par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte, sur les principaux éléments du contrat, sur ses modifications et sur sa dissolution. L’entreprise d’assurance met à la disposition de l’employeur tous les documents nécessaires à cette fin.[^19]
+<sup>3</sup> Si un employeur conclut une assurance collective de personnes afin de protéger ses employés, il est tenu de renseigner ces derniers, par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte, sur les principaux éléments du contrat, sur ses modifications et sur sa dissolution. L’entreprise d’assurance met à la disposition de l’employeur tous les documents nécessaires à cette fin.[^20]
 
 ### Violation de l’obligation d’information
 
-###### Art. 3a[^20]
+###### Art. 3a[^21]
 
 <sup>1</sup> Si l’entreprise d’assurance a contrevenu à son obligation d’information au sens de l’art. 3, le preneur d’assurance est en droit de résilier le contrat; il doit le faire par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte. La résiliation prend effet lorsqu’elle parvient à l’entreprise d’assurance.
 
@@ -109,17 +109,17 @@ L’entreprise d’assurance doit, avant la conclusion du contrat d’assurance,
 
 ### Déclarations obligatoires
 
-#### a. Règles générales[^21]
+#### a. Règles générales[^22]
 
 ###### Art. 4
 
-<sup>1</sup> Le proposant doit déclarer à l’entreprise d’assurance, au moyen d’un questionnaire ou en réponse à toute autre question, tous les faits importants pour l’appréciation du risque qu’il connaît ou qu’il doit connaître. Les questions de l’entreprise d’assurance et la communication du proposant doivent être transmises par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte.[^22]
+<sup>1</sup> Le proposant doit déclarer à l’entreprise d’assurance, au moyen d’un questionnaire ou en réponse à toute autre question, tous les faits importants pour l’appréciation du risque qu’il connaît ou qu’il doit connaître. Les questions de l’entreprise d’assurance et la communication du proposant doivent être transmises par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte.[^23]
 
 <sup>2</sup> Sont importants tous les faits de nature à influer sur la détermination de l’entreprise d’assurance de conclure le contrat ou de le conclure aux conditions convenues.
 
-<sup>3</sup> Sont réputés importants les faits au sujet desquels l’entreprise d’assurance a posé des questions précises et non équivoques.[^23]
+<sup>3</sup> Sont réputés importants les faits au sujet desquels l’entreprise d’assurance a posé des questions précises et non équivoques.[^24]
 
-#### b. Contrat par représentant[^24]
+#### b. Contrat par représentant[^25]
 
 #### c. Assurance d’autrui
 
@@ -127,19 +127,19 @@ L’entreprise d’assurance doit, avant la conclusion du contrat d’assurance,
 
 <sup>1</sup> Devront être déclarés, si le contrat est conclu par un représentant, tous les faits importants qui sont ou doivent être connus du représenté et tous ceux qui sont ou doivent être connus du représentant.
 
-<sup>2</sup> En cas d’assurance d’autrui (art. 16), les faits importants qui sont ou doivent être connus du tiers assuré ou de son intermédiaire doivent aussi être déclarés, à moins que le contrat ne soit conclu à leur insu ou qu’il ne soit pas possible d’aviser le proposant en temps utile.[^25]
+<sup>2</sup> En cas d’assurance d’autrui (art. 16), les faits importants qui sont ou doivent être connus du tiers assuré ou de son intermédiaire doivent aussi être déclarés, à moins que le contrat ne soit conclu à leur insu ou qu’il ne soit pas possible d’aviser le proposant en temps utile.[^26]
 
 ### Réticence, ses <br>conséquences
 
 #### a. Règle générale
 
-###### Art. 6[^26]
+###### Art. 6[^27]
 
-<sup>1</sup> Si, lorsqu’il a répondu aux questions visées à l’art. 4, al. 1, celui qui avait l’obligation de le faire a omis de déclarer ou a déclaré inexactement un fait important qu’il connaissait ou qu’il devait connaître (réticence) et sur lequel il a été questionné, l’entreprise d’assurance est en droit de résilier le contrat par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte.[^27] La résiliation prend effet lorsqu’elle parvient au preneur d’assurance.
+<sup>1</sup> Si, lorsqu’il a répondu aux questions visées à l’art. 4, al. 1, celui qui avait l’obligation de le faire a omis de déclarer ou a déclaré inexactement un fait important qu’il connaissait ou qu’il devait connaître (réticence) et sur lequel il a été questionné, l’entreprise d’assurance est en droit de résilier le contrat par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte.[^28] La résiliation prend effet lorsqu’elle parvient au preneur d’assurance.
 
-<sup>2</sup> Le droit de résiliation s’éteint quatre semaines après que l’entreprise d’assurance a eu connaissance de la réticence.[^28]
+<sup>2</sup> Le droit de résiliation s’éteint quatre semaines après que l’entreprise d’assurance a eu connaissance de la réticence.[^29]
 
-<sup>3</sup> Si le contrat prend fin par résiliation en vertu de l’al. 1, l’obligation de l’entreprise d’assurance d’accorder sa prestation s’éteint également pour les sinistres déjà survenus dans la mesure où le fait qui a été l’objet de la réticence a influé sur la survenance ou l’étendue du sinistre. Dans la mesure où elle a déjà accordé une prestation pour un tel sinistre, l’entreprise d’assurance a droit à son remboursement.[^29]
+<sup>3</sup> Si le contrat prend fin par résiliation en vertu de l’al. 1, l’obligation de l’entreprise d’assurance d’accorder sa prestation s’éteint également pour les sinistres déjà survenus dans la mesure où le fait qui a été l’objet de la réticence a influé sur la survenance ou l’étendue du sinistre. Dans la mesure où elle a déjà accordé une prestation pour un tel sinistre, l’entreprise d’assurance a droit à son remboursement.[^30]
 
 <sup>4</sup> Si un contrat d’assurance sur la vie, rachetable selon la présente loi (art. 90, al. 2), est résilié, l’entreprise d’assurance doit accorder la prestation prévue en cas de rachat.
 
@@ -153,20 +153,20 @@ Lorsque le contrat est relatif à plusieurs choses ou à plusieurs personnes et 
 
 ###### Art. 8
 
-Malgré la réticence (art. 6), l’entreprise d’assurance ne pourra pas résilier le contrat:[^30]
+Malgré la réticence (art. 6), l’entreprise d’assurance ne pourra pas résilier le contrat:[^31]
 
 - 1. si le fait qui a été l’objet de la réticence a cessé d’exister avant le sinistre;
 - 2. si l’entreprise d’assurance a provoqué la réticence;
 - 3. si l’entreprise d’assurance connaissait ou devait connaître le fait qui n’a pas été déclaré;
 - 4. si l’entreprise d’assurance connaissait ou devait connaître exactement le fait qui a été inexactement déclaré;
-- 5.[^31] si l’entreprise d’assurance a renoncé au droit de résilier le contrat;
+- 5.[^32] si l’entreprise d’assurance a renoncé au droit de résilier le contrat;
 - 6. si celui qui doit faire la déclaration ne répond pas à l’une des questions posées et que, néanmoins, l’entreprise d’assurance ait conclu le contrat. Cette règle ne s’applique pas lorsque, d’après les autres communications du déclarant, la question doit être considérée comme ayant reçu une réponse dans un sens déterminé et que cette réponse apparaît comme une réticence sur un fait important que le déclarant connaissait ou devait connaître.
 
-## Section 3 Contenu et force obligatoire du contrat[^32]
+## Section 3 Contenu et force obligatoire du contrat[^33]
 
 ### Couverture provisoire
 
-###### Art. 9[^33]
+###### Art. 9[^34]
 
 <sup>1</sup> Lorsqu’une couverture provisoire a été convenue, la possibilité de déterminer les risques assurés et l’étendue de la protection d’assurance provisoire suffit à justifier l’obligation de prestation. L’obligation d’information de l’entreprise d’assurance est réduite en conséquence.
 
@@ -178,7 +178,7 @@ Malgré la réticence (art. 6), l’entreprise d’assurance ne pourra pas rési
 
 ### Assurance rétroactive
 
-###### Art. 10[^34]
+###### Art. 10[^35]
 
 <sup>1</sup> Les effets du contrat peuvent débuter à une date antérieure à celle de sa conclusion si un intérêt assurable existe.
 
@@ -188,7 +188,7 @@ Malgré la réticence (art. 6), l’entreprise d’assurance ne pourra pas rési
 
 #### a. Contenu
 
-###### Art. 11[^35]
+###### Art. 11[^36]
 
 <sup>1</sup> L’entreprise d’assurance remet au preneur d’assurance une police constatant les droits et les obligations des parties.
 
@@ -196,15 +196,15 @@ Malgré la réticence (art. 6), l’entreprise d’assurance ne pourra pas rési
 
 #### b. ...
 
-###### Art. 12[^36]
+###### Art. 12[^37]
 
 #### c. Annulation
 
 ###### Art. 13
 
-<sup>1</sup> …[^37]
+<sup>1</sup> …[^38]
 
-<sup>2</sup> Les règles du code fédéral des obligations du 14 juin 1881 relatives à l’annulation des titres au porteur[^38] s’appliquent par analogie à l’annulation des polices, avec cette modification que le délai pour produire est réduit à un an au plus.
+<sup>2</sup> Les règles du code fédéral des obligations du 14 juin 1881 relatives à l’annulation des titres au porteur[^39] s’appliquent par analogie à l’annulation des polices, avec cette modification que le délai pour produire est réduit à un an au plus.
 
 ### Sinistre causé <br>par faute
 
@@ -226,7 +226,7 @@ Lorsqu’une des personnes mentionnées à l’art. 14 de la présente loi a pro
 
 ### Objet de l’assurance
 
-###### Art. 16[^39]
+###### Art. 16[^40]
 
 <sup>1</sup> L’objet de l’assurance est un intérêt assurable du preneur d’assurance (assurance pour son propre compte) ou d’un tiers (assurance pour compte d’autrui). L’assurance peut porter sur la personne, sur des choses ou sur le reste du patrimoine du preneur d’assurance (assurance personnelle) ou d’un tiers (assurance d’autrui).
 
@@ -234,27 +234,27 @@ Lorsqu’une des personnes mentionnées à l’art. 14 de la présente loi a pro
 
 <sup>3</sup> Dans l’assurance pour compte d’autrui, l’entreprise d’assurance peut faire valoir également à l’endroit du tiers les exceptions qu’il peut opposer au preneur d’assurance.
 
-###### Art. 17 et 18[^40]
+###### Art. 17 et 18[^41]
 
-## Section 4 Prime[^41]
+## Section 4 Prime[^42]
 
-### Échéance[^42]
+### Échéance[^43]
 
 ###### Art. 19
 
 <sup>1</sup> Sauf stipulation contraire, la prime échoit pour la première période d’assurance au moment de la conclusion du contrat. Par période d’assurance il faut entendre le laps de temps d’après lequel est calculée l’unité de prime. En cas de doute, la période d’assurance est d’une année.
 
-<sup>2</sup> ... [^43]
+<sup>2</sup> ... [^44]
 
 <sup>3</sup> En cas de doute, les primes ultérieures échoient au commencement d’une nouvelle période d’assurance.
 
-### Sommation obligatoire; conséquences de la demeure[^44]
+### Sommation obligatoire; conséquences de la demeure[^45]
 
 ###### Art. 20
 
-<sup>1</sup> Si la prime n’est pas payée à l’échéance ou dans le délai de grâce accordé par le contrat, le débiteur doit être sommé par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte, à ses frais, d’en effectuer le paiement dans les quatorze jours à compter de l’envoi de la sommation, qui doit rappeler les conséquences de la demeure.[^45]
+<sup>1</sup> Si la prime n’est pas payée à l’échéance ou dans le délai de grâce accordé par le contrat, le débiteur doit être sommé par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte, à ses frais, d’en effectuer le paiement dans les quatorze jours à compter de l’envoi de la sommation, qui doit rappeler les conséquences de la demeure.[^46]
 
-<sup>2</sup> Si la prime est encaissée chez le débiteur, la sommation peut être effectuée oralement.[^46]
+<sup>2</sup> Si la prime est encaissée chez le débiteur, la sommation peut être effectuée oralement.[^47]
 
 <sup>3</sup> Si la sommation reste sans effet, l’obligation de l’entreprise d’assurance est suspendue à partir de l’expiration du délai légal.
 
@@ -262,25 +262,25 @@ Lorsqu’une des personnes mentionnées à l’art. 14 de la présente loi a pro
 
 ### Rapports de droit après la demeure
 
-###### Art. 21[^47]
+###### Art. 21[^48]
 
 <sup>1</sup> Si l’entreprise d’assurance n’a pas poursuivi le paiement de la prime en souffrance dans les deux mois après l’expiration du délai fixé par l’art. 20 de la présente loi, elle est censée s’être départie du contrat et avoir renoncé au paiement de la prime arriérée.
 
 <sup>2</sup> Si l’entreprise d’assurance a poursuivi le paiement de la prime ou l’a accepté ultérieurement, son obligation reprend effet à partir du moment où la prime arriérée a été acquittée avec les intérêts et les frais.
 
-###### Art. 22 et 23[^48]
+###### Art. 22 et 23[^49]
 
-### Divisibilité <br>de la prime[^49]
+### Divisibilité <br>de la prime[^50]
 
-###### Art. 24[^50]
+###### Art. 24[^51]
 
 <sup>1</sup> La prime n’est due que jusqu’à la fin du contrat lorsque celui-ci est résilié ou prend fin avant son échéance. L’art. 42, al. 3, est réservé.
 
 <sup>2</sup> La prime pour la période d’assurance en cours est due dans son intégralité lorsque le contrat devient nul et non avenu à la suite de la disparition du risque.
 
-###### Art. 25 à 27[^51]
+###### Art. 25 à 27[^52]
 
-## Section 5 Modification du contrat[^52]
+## Section 5 Modification du contrat[^53]
 
 ### Aggravation <br>du risque par le <br>fait du preneur d’assurance
 
@@ -288,13 +288,13 @@ Lorsqu’une des personnes mentionnées à l’art. 14 de la présente loi a pro
 
 <sup>1</sup> Si le preneur d’assurance provoque une aggravation essentielle du risque au cours de l’assurance, l’entreprise d’assurance cesse pour l’avenir d’être liée par le contrat.
 
-<sup>2</sup> L’aggravation est essentielle lorsqu’elle porte sur un fait qui est important pour l’appréciation du risque (art. 4) et dont les parties avaient déterminé l’étendue lors de la réponse aux questions visées à l’art. 4, al. 1.[^53]
+<sup>2</sup> L’aggravation est essentielle lorsqu’elle porte sur un fait qui est important pour l’appréciation du risque (art. 4) et dont les parties avaient déterminé l’étendue lors de la réponse aux questions visées à l’art. 4, al. 1.[^54]
 
 <sup>3</sup> Le contrat peut stipuler si, dans quelle mesure et dans quels délais le preneur doit donner avis de l’aggravation du risque à l’entreprise d’assurance.
 
 ### Diminution du risque
 
-###### Art. 28a[^54]
+###### Art. 28a[^55]
 
 <sup>1</sup> En cas de diminution importante du risque, le preneur d’assurance est en droit de résilier le contrat par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte avec un préavis de quatre semaines ou d’exiger une réduction de la prime.
 
@@ -343,7 +343,7 @@ Sauf disposition contraire de la présente loi, l’entreprise d’assurance ré
 
 ### Responsabilité <br>de l’entreprise d’assurance <br>pour ses agents
 
-###### Art. 34[^55]
+###### Art. 34[^56]
 
 À l’égard du preneur d’assurance, l’entreprise d’assurance répond des actes de son intermédiaire comme de ses propres actes.
 
@@ -353,11 +353,11 @@ Sauf disposition contraire de la présente loi, l’entreprise d’assurance ré
 
 Si, pendant la durée du contrat, les conditions générales d’assurance des contrats de même genre sont modifiées, le preneur d’assurance peut exiger que le contrat soit continué aux conditions nouvelles. Mais s’il est exigé des prestations plus élevées pour l’assurance aux nouvelles conditions, le preneur doit fournir à l’entreprise d’assurance le juste équivalent.
 
-## Section 6 Fin du contrat[^56]
+## Section 6 Fin du contrat[^57]
 
 ### Résiliation ordinaire
 
-###### Art. 35a[^57]
+###### Art. 35a[^58]
 
 <sup>1</sup> Le contrat peut être résilié par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte pour la fin de la troisième année ou de chacune des années suivantes, même s’il a été conclu pour une durée plus longue, moyennant un préavis de trois mois.
 
@@ -365,11 +365,11 @@ Si, pendant la durée du contrat, les conditions générales d’assurance des c
 
 <sup>3</sup> L’assurance sur la vie est exclue du droit de résiliation ordinaire.
 
-<sup>4</sup> Dans l’assurance complémentaire à l’assurance-maladie sociale (art. 2, al. 2, de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^58]), seul le preneur d’assurance peut faire usage du droit de résiliation ordinaire ou du droit de résiliation en cas de dommage (art. 42, al. 1, de la présente loi). Dans l’assurance collective d’indemnités journalières, les deux parties peuvent faire usage de ces droits.
+<sup>4</sup> Dans l’assurance complémentaire à l’assurance-maladie sociale (art. 2, al. 2, de la loi du 26 septembre 2014 sur la surveillance de l’assurance-maladie[^59]), seul le preneur d’assurance peut faire usage du droit de résiliation ordinaire ou du droit de résiliation en cas de dommage (art. 42, al. 1, de la présente loi). Dans l’assurance collective d’indemnités journalières, les deux parties peuvent faire usage de ces droits.
 
 ### Résiliation extraordinaire
 
-###### Art. 35b[^59]
+###### Art. 35b[^60]
 
 <sup>1</sup> Le contrat peut être résilié pour de justes motifs en tout temps par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte.
 
@@ -382,19 +382,19 @@ Est considéré comme juste motif:
 
 ### Cas d’assurance en suspens
 
-###### Art. 35c[^60]
+###### Art. 35c[^61]
 
 <sup>1</sup> Sont nulles, les dispositions du contrat qui donnent à une entreprise d’assurance le droit de supprimer ou de limiter unilatéralement la durée ou l’étendue de ses obligations existantes de fournir des prestations périodiques à la suite d’une maladie ou d’un accident lorsque le contrat prend fin après la survenance du sinistre.
 
 <sup>2</sup> En cas de changement d’assurance, la poursuite de l’assurance par une autre entreprise d’assurance est réservée lorsqu’il s’agit des obligations de prestations visées à l’al. 1, concernant leur durée et leur étendue.
 
-### Retrait <br>de l’agrément: <br>effets de droit privé<sup>[^61]</sup>
+### Retrait <br>de l’agrément: <br>effets de droit privé<sup>[^62]</sup>
 
 ###### Art. 36
 
-<sup>1</sup> Le preneur d’assurance est en droit de résilier le contrat en tout temps si l’entreprise d’assurance participant au contrat ne dispose pas de l’agrément requis par la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)[^62] pour l’exercice de l’activité d’assurance ou si ledit agrément lui a été retiré.[^63]
+<sup>1</sup> Le preneur d’assurance est en droit de résilier le contrat en tout temps si l’entreprise d’assurance participant au contrat ne dispose pas de l’agrément requis par la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)[^63] pour l’exercice de l’activité d’assurance ou si ledit agrément lui a été retiré.[^64]
 
-<sup>2</sup> ... [^64]
+<sup>2</sup> ... [^65]
 
 <sup>3</sup> S’il s’agit d’un contrat d’assurance sur la vie, il a droit à la réserve.
 
@@ -404,15 +404,15 @@ Est considéré comme juste motif:
 
 ###### Art. 37
 
-<sup>1</sup> En cas de faillite de l’entreprise d’assurance, le contrat prend fin quatre semaines après la publication de la faillite. L’art. 55 LSA[^65] est réservé.[^66]
+<sup>1</sup> En cas de faillite de l’entreprise d’assurance, le contrat prend fin quatre semaines après la publication de la faillite. L’art. 55 LSA[^66] est réservé.[^67]
 
-<sup>2</sup> Le preneur d’assurance peut faire valoir la réserve visée à l’art. 36, al. 3.[^67]
+<sup>2</sup> Le preneur d’assurance peut faire valoir la réserve visée à l’art. 36, al. 3.[^68]
 
 <sup>3</sup> Si, pour la période d’assurance en cours, il a une indemnité à réclamer à l’entreprise d’assurance, il peut faire valoir, à son choix, ou son droit à l’indemnité ou les droits sus-rappelés.
 
 <sup>4</sup> Demeurent en outre réservés ses droits à des dommages-intérêts.
 
-## Section 7 Survenance du sinistre[^68]
+## Section 7 Survenance du sinistre[^69]
 
 ### Déclarations obligatoires en cas <br>de sinistre
 
@@ -426,7 +426,7 @@ Est considéré comme juste motif:
 
 ### Obligation de sauvetage
 
-###### Art. 38a[^69]
+###### Art. 38a[^70]
 
 <sup>1</sup> Lors du sinistre, l’ayant droit est obligé de faire tout ce qui est possible pour limiter le dommage. S’il n’y a pas péril en la demeure, il doit requérir les instructions de l’entreprise d’assurance sur les mesures à prendre et s’y conformer.
 
@@ -434,7 +434,7 @@ Est considéré comme juste motif:
 
 ### Interdiction de changements
 
-###### Art. 38b[^70]
+###### Art. 38b[^71]
 
 <sup>1</sup> Tant que le dommage n’a pas été évalué, l’ayant droit ne doit, sans le consentement de l’entreprise d’assurance, apporter aux choses endommagées aucun changement qui pourrait rendre plus difficile ou impossible la détermination des causes du sinistre ou la détermination du dommage, à moins que ce changement ne paraisse s’imposer pour limiter le dommage ou dans l’intérêt public.
 
@@ -442,7 +442,7 @@ Est considéré comme juste motif:
 
 ### Frais occasionnés par la limitation du dommage
 
-###### Art. 38c[^71]
+###### Art. 38c[^72]
 
 <sup>1</sup> Si l’ayant droit a engagé des frais pour limiter le dommage (art. 38*a*, al. 1) sans que cela fût manifestement inopportun, l’entreprise d’assurance est tenue de les lui rembourser, même si les mesures prises l’ont été sans succès, ou si ces frais, ajoutés à l’indemnité, dépassent le montant de la somme assurée.
 
@@ -463,9 +463,9 @@ Il peut être convenu:
 
 ### Détection précoce
 
-###### Art. 39a[^72]
+###### Art. 39a[^73]
 
-<sup>1</sup> Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données peuvent être communiquées à l’office AI dans un but de détection précoce, conformément à l’art. 3*b* de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)[^73].
+<sup>1</sup> Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données peuvent être communiquées à l’office AI dans un but de détection précoce, conformément à l’art. 3*b* de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)[^74].
 
 <sup>2</sup> Seules les données nécessaires pour atteindre le but visé peuvent être communiquées. Si cette condition est remplie, l’institution d’assurance est libérée de son obligation de garder le secret.
 
@@ -473,11 +473,11 @@ Il peut être convenu:
 
 ### Collaboration interinstitutionnelle
 
-###### Art. 39b[^74]
+###### Art. 39b[^75]
 
 <sup>1</sup>
 
-Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données peuvent, dans le cadre de la collaboration interinstitutionnelle au sens de l’art. 68<sup>bis</sup> LAI[^75], être communiquées:
+Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données peuvent, dans le cadre de la collaboration interinstitutionnelle au sens de l’art. 68<sup>bis</sup> LAI[^76], être communiquées:
 
 - a. aux offices AI:
 - b. aux institutions d’assurance privées au sens de l’art. 68<sup>bis</sup>, al. 1, let. b, LAI;
@@ -503,7 +503,7 @@ Si l’ayant droit ou son représentant, dans le but d’induire l’entreprise 
 
 ### Acomptes
 
-###### Art. 41a[^76]
+###### Art. 41a[^77]
 
 <sup>1</sup> Si l’entreprise d’assurance conteste son obligation de prestation, l’ayant droit peut, à l’échéance du délai fixé à l’art. 41, al. 1, exiger des acomptes jusqu’à concurrence du montant non contesté.
 
@@ -515,13 +515,13 @@ Si l’ayant droit ou son représentant, dans le but d’induire l’entreprise 
 
 <sup>1</sup> S’il n’y a qu’un dommage partiel et si, pour ce dommage, une indemnité est réclamée, l’entreprise d’assurance et le preneur d’assurance ont le droit de se départir du contrat au plus tard lors du paiement de l’indemnité.
 
-<sup>2</sup> En cas de résiliation du contrat, la responsabilité de l’entreprise d’assurance cesse quatorze jours après la notification de la résiliation à l’autre partie.[^77]
+<sup>2</sup> En cas de résiliation du contrat, la responsabilité de l’entreprise d’assurance cesse quatorze jours après la notification de la résiliation à l’autre partie.[^78]
 
-<sup>3</sup> L’entreprise d’assurance conserve son droit à la prime pour la période d’assurance en cours si le preneur résilie le contrat durant l’année qui suit sa conclusion.[^78]
+<sup>3</sup> L’entreprise d’assurance conserve son droit à la prime pour la période d’assurance en cours si le preneur résilie le contrat durant l’année qui suit sa conclusion.[^79]
 
 <sup>4</sup> Lorsque ni l’entreprise d’assurance, ni le preneur ne se départissent du contrat, l’entreprise d’assurance, sauf convention contraire, n’est plus tenue à l’avenir que pour le reste de la somme assurée.
 
-## Section 8 Autres dispositions[^79]
+## Section 8 Autres dispositions[^80]
 
 ### Communications <br>de l’entreprise d’assurance
 
@@ -533,13 +533,13 @@ Les communications que l’entreprise d’assurance doit faire, à teneur de la 
 
 ###### Art. 44
 
-<sup>1</sup> Pour toutes les communications qui doivent lui être faites conformément au contrat ou à la présente loi, l’entreprise d’assurance est tenue d’indiquer au moins une adresse en Suisse et de la faire connaître au preneur d’assurance, ainsi qu’à tout ayant droit qui lui a notifié son droit par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte.[^80]
+<sup>1</sup> Pour toutes les communications qui doivent lui être faites conformément au contrat ou à la présente loi, l’entreprise d’assurance est tenue d’indiquer au moins une adresse en Suisse et de la faire connaître au preneur d’assurance, ainsi qu’à tout ayant droit qui lui a notifié son droit par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte.[^81]
 
 <sup>2</sup> Si l’entreprise d’assurance n’a pas satisfait à ces obligations, elle ne peut pas se prévaloir des conséquences que le contrat ou la présente loi prévoient pour le cas de défaut de déclaration ou de déclaration tardive.
 
 <sup>3</sup> Le preneur ou l’ayant droit peut faire les communications qui lui incombent, à son choix, ou bien à l’adresse indiquée, ou bien à l’entreprise d’assurance directement ou à tout agent de l’entreprise d’assurance. Les parties peuvent convenir que l’agent n’a pas qualité pour recevoir les communications à faire à l’entreprise d’assurance.
 
-### Violation du contrat[^81]
+### Violation du contrat[^82]
 
 ###### Art. 45
 
@@ -548,7 +548,7 @@ Les communications que l’entreprise d’assurance doit faire, à teneur de la 
 Lorsqu’une sanction a été stipulée pour le cas où le preneur d’assurance ou l’ayant droit violerait l’une de ses obligations, cette sanction n’est pas encourue dans les cas suivants:
 
 - a. il résulte des circonstances que la violation n’est pas imputable au preneur d’assurance ou à l’ayant droit;
-- b. le preneur d’assurance apporte la preuve que la violation n’a pas eu d’incidence sur le sinistre et sur l’étendue des prestations dues par l’entreprise d’assurance.[^82]
+- b. le preneur d’assurance apporte la preuve que la violation n’a pas eu d’incidence sur le sinistre et sur l’étendue des prestations dues par l’entreprise d’assurance.[^83]
 
 <sup>2</sup> L’insolvabilité du débiteur de la prime n’excuse pas le retard dans le paiement de celle-ci.
 
@@ -558,23 +558,23 @@ Lorsqu’une sanction a été stipulée pour le cas où le preneur d’assurance
 
 ###### Art. 46
 
-<sup>1</sup> Sous réserve de l’al. 3, les créances qui découlent du contrat d’assurance se prescrivent par cinq ans à compter de la survenance du fait duquel naît l’obligation.[^83] L’art. 41 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^84] est réservé.[^85]
+<sup>1</sup> Sous réserve de l’al. 3, les créances qui découlent du contrat d’assurance se prescrivent par cinq ans à compter de la survenance du fait duquel naît l’obligation.[^84] L’art. 41 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^85] est réservé.[^86]
 
 <sup>2</sup> Est nulle, en ce qui a trait à la prétention contre l’entreprise d’assurance, toute stipulation d’une prescription plus courte ou d’un délai de déchéance plus bref. Demeure réservée la disposition de l’art. 39, al. 2, ch. 2, de la présente loi.
 
-<sup>3</sup> Les créances qui découlent du contrat d’assurance collective d’indemnités journalières en cas de maladie se prescrivent par deux ans à compter de la survenance du fait duquel naît l’obligation.[^86]
+<sup>3</sup> Les créances qui découlent du contrat d’assurance collective d’indemnités journalières en cas de maladie se prescrivent par deux ans à compter de la survenance du fait duquel naît l’obligation.[^87]
 
 ### Faillite du preneur d’assurance
 
-###### Art. 46a[^87]
+###### Art. 46a[^88]
 
 <sup>1</sup> En cas de faillite du preneur d’assurance, le contrat demeure en vigueur et l’administration de la faillite est tenue de l’exécuter. L’art. 81 et les prescriptions de la présente loi qui concernent la fin du contrat sont réservées.
 
-<sup>2</sup> Les droits et les prestations découlant de l’assurance de biens insaisissables (art. 92 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^88]) ne tombent pas dans la masse en faillite.
+<sup>2</sup> Les droits et les prestations découlant de l’assurance de biens insaisissables (art. 92 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^89]) ne tombent pas dans la masse en faillite.
 
 ### Assurance multiple
 
-###### Art. 46b[^89]
+###### Art. 46b[^90]
 
 <sup>1</sup> Lorsque le même intérêt est assuré contre le même risque, et pour la même période, par plus d’une entreprise d’assurance, de telle manière que les sommes assurées réunies dépassent la valeur d’assurance (assurance multiple), le preneur d’assurance est tenu de le faire savoir à toutes les entreprises d’assurance, sans délai et par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte.
 
@@ -586,7 +586,7 @@ Lorsqu’une sanction a été stipulée pour le cas où le preneur d’assurance
 
 ### Responsabilité des entreprises d’assurance en cas d’assurance multiple
 
-###### Art. 46c[^90]
+###### Art. 46c[^91]
 
 <sup>1</sup> S’il y a assurance multiple, chaque entreprise d’assurance répond du dommage dans la proportion qui existe entre la somme assurée par elle et le montant total des sommes assurées.
 
@@ -600,20 +600,20 @@ Lorsqu’une sanction a été stipulée pour le cas où le preneur d’assurance
 
 Toute clause prévoyant le renouvellement tacite du contrat ne peut avoir d’effet que pour une année au plus.
 
-### Numéro AVS[^91]
+### Numéro AVS[^92]
 
-###### Art. 47a[^92]
+###### Art. 47a[^93]
 
-Les entreprises d’assurances privées soumises à la LSA[^93] ne sont habilitées à utiliser systématiquement le numéro AVS conformément à la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^94] que pour l’accomplissement de leur tâches dans le cadre de l’assurance complémentaire à l’assurance-maladie ou à l’assurance-accident, aux conditions suivantes:
+Les entreprises d’assurances privées soumises à la LSA[^94] ne sont habilitées à utiliser systématiquement le numéro AVS conformément à la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^95] que pour l’accomplissement de leur tâches dans le cadre de l’assurance complémentaire à l’assurance-maladie ou à l’assurance-accident, aux conditions suivantes:
 
-- a. pratiquent les assurances complémentaires à l’assurance-maladie sociale prévues à l’art. 12, al. 2, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^95];
-- b. sont inscrites dans le registre des entreprises d’assurances-accident, conformément à l’art. 68, al. 2, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)[^96], et proposent des assurances complémentaires à l’assurance-accidents.
+- a. pratiquent les assurances complémentaires à l’assurance-maladie sociale prévues à l’art. 12, al. 2, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^96];
+- b. sont inscrites dans le registre des entreprises d’assurances-accident, conformément à l’art. 68, al. 2, de la loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)[^97], et proposent des assurances complémentaires à l’assurance-accidents.
 
-# Chapitre 2 Dispositions spéciales[^97]
+# Chapitre 2 Dispositions spéciales[^98]
 
-## Section 1 Assurance de choses[^98]
+## Section 1 Assurance de choses[^99]
 
-###### Art. 48 et 49[^99]
+###### Art. 48 et 49[^100]
 
 ### Diminution <br>de la valeur <br>d’assurance
 
@@ -621,7 +621,7 @@ Les entreprises d’assurances privées soumises à la LSA[^93] ne sont habilit�
 
 <sup>1</sup> Si la valeur d’assurance subit une diminution essentielle pendant le cours de l’assurance, chacun des contractants peut exiger la réduction correspondante de la somme assurée.
 
-<sup>2</sup> ... [^100]
+<sup>2</sup> ... [^101]
 
 ### Surassurance
 
@@ -631,27 +631,27 @@ Lorsque la somme assurée dépasse la valeur d’assurance (surassurance), l’e
 
 ### Somme assurée; indemnité en cas de sous-assurance
 
-###### Art. 51a[^101]
+###### Art. 51a[^102]
 
 <sup>1</sup> À moins que le contrat ou la présente loi (art. 38*c*) n’en dispose autrement, l’entreprise d’assurance ne répond du dommage que jusqu’à concurrence de la somme assurée.
 
 <sup>2</sup> Si la somme assurée n’atteint pas la valeur de remplacement (sous-assurance), le dommage doit être réparé, sauf convention contraire, dans la proportion qui existe entre la somme assurée et la valeur de remplacement.
 
-###### Art. 52 et 53[^102]
+###### Art. 52 et 53[^103]
 
 ### Changement <br>de propriétaire
 
-###### Art. 54[^103]
+###### Art. 54[^104]
 
 <sup>1</sup> Si l’objet du contrat change de propriétaire, les droits et obligations découlant du contrat passent au nouveau propriétaire.
 
-<sup>2</sup> Le nouveau propriétaire peut refuser le transfert du contrat par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte dans les 30 jours suivant le changement de propriétaire.[^104]
+<sup>2</sup> Le nouveau propriétaire peut refuser le transfert du contrat par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte dans les 30 jours suivant le changement de propriétaire.[^105]
 
-<sup>3</sup> L’entreprise d’assurance peut résilier le contrat par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte dans un délai de quatorze jours après qu’elle a eu connaissance de l’identité du nouveau propriétaire.[^105] Le contrat prend fin au plus tôt 30 jours après sa résiliation.
+<sup>3</sup> L’entreprise d’assurance peut résilier le contrat par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte dans un délai de quatorze jours après qu’elle a eu connaissance de l’identité du nouveau propriétaire.[^106] Le contrat prend fin au plus tôt 30 jours après sa résiliation.
 
 <sup>4</sup> Les art. 28 à 32 s’appliquent par analogie si le changement de propriétaire provoque une aggravation du risque.
 
-###### Art. 55[^106]
+###### Art. 55[^107]
 
 ### Saisie; <br>séquestre
 
@@ -669,7 +669,7 @@ En cas de saisie ou de séquestre d’une chose assurée, l’entreprise d’ass
 
 ### Évaluation <br>du dommage
 
-###### Art. 58[^107]
+###### Art. 58[^108]
 
 <sup>1</sup> L’entreprise d’assurance, de même que l’ayant droit, peuvent exiger que le dommage soit évalué sans retard par les parties. En cas de destruction partielle de produits agricoles, notamment par la grêle, l’évaluation du dommage doit être ajournée jusqu’à la récolte, si l’une des parties le demande.
 
@@ -681,13 +681,13 @@ En cas de saisie ou de séquestre d’une chose assurée, l’entreprise d’ass
 
 <sup>5</sup> Les frais de l’évaluation du dommage incombent aux parties par parts égales.
 
-## Section 2 Assurance responsabilité civile[^108]
+## Section 2 Assurance responsabilité civile[^109]
 
 ### Assurance responsabilité civile
 
 #### a. Étendue
 
-###### Art. 59[^109]
+###### Art. 59[^110]
 
 <sup>1</sup> Lorsque le preneur d’assurance s’est assuré contre les conséquences de la responsabilité à laquelle il est soumis légalement en raison d’une exploitation industrielle, l’assurance s’étend aussi à la responsabilité des représentants du preneur d’assurance et à celle des personnes qui sont chargées de la direction ou de la surveillance de l’exploitation, ainsi qu’à celle de tous les autres travailleurs de l’exploitation.
 
@@ -701,21 +701,21 @@ En cas de saisie ou de séquestre d’une chose assurée, l’entreprise d’ass
 
 <sup>1</sup> En cas d’assurance contre les conséquences de la responsabilité légale, les tiers lésés ont, jusqu’à concurrence de l’indemnité qui leur est due, un droit de gage sur l’indemnité due au preneur d’assurance. L’entreprise d’assurance peut s’acquitter directement entre leurs mains.
 
-<sup>1bis</sup> Le tiers lésé ou son ayant cause possède un droit d’action directe envers l’entreprise d’assurance, dans le cadre d’une couverture d’assurance existante et sous réserve des objections et exceptions que l’entreprise d’assurance peut lui opposer en vertu de la loi ou du contrat.[^110]
+<sup>1bis</sup> Le tiers lésé ou son ayant cause possède un droit d’action directe envers l’entreprise d’assurance, dans le cadre d’une couverture d’assurance existante et sous réserve des objections et exceptions que l’entreprise d’assurance peut lui opposer en vertu de la loi ou du contrat.[^111]
 
 <sup>2</sup> L’entreprise d’assurance est responsable de tout acte qui porterait atteinte à ce droit des tiers.
 
-<sup>3</sup> Dans les cas relevant d’une assurance responsabilité civile obligatoire, le tiers lésé peut exiger de l’assuré responsable ou de l’autorité de surveillance compétente qu’ils lui désignent l’entreprise d’assurance. Celle-ci doit le renseigner sur le type et l’étendue de la couverture d’assurance.[^111]
+<sup>3</sup> Dans les cas relevant d’une assurance responsabilité civile obligatoire, le tiers lésé peut exiger de l’assuré responsable ou de l’autorité de surveillance compétente qu’ils lui désignent l’entreprise d’assurance. Celle-ci doit le renseigner sur le type et l’étendue de la couverture d’assurance.[^112]
 
-###### Art. 61 à 72[^112]
+###### Art. 61 à 72[^113]
 
-## Section 3 Assurance sur la vie[^113]
+## Section 3 Assurance sur la vie[^114]
 
 ### Nature juridique <br>de la police; <br>cession et <br>nantissement
 
 ###### Art. 73
 
-<sup>1</sup> Le droit qui découle d’un contrat d’assurance de sommes ne peut être constitué en gage ou cédé ni par endossement ni par simple remise de la police. Pour que la constitution du gage et la cession soient valables, il faut la forme écrite et la remise de la police, ainsi qu’un avis écrit à l’entreprise d’assurance.[^114]
+<sup>1</sup> Le droit qui découle d’un contrat d’assurance de sommes ne peut être constitué en gage ou cédé ni par endossement ni par simple remise de la police. Pour que la constitution du gage et la cession soient valables, il faut la forme écrite et la remise de la police, ainsi qu’un avis écrit à l’entreprise d’assurance.[^115]
 
 <sup>2</sup> Si la police stipule que l’entreprise d’assurance a la faculté de payer au porteur, l’entreprise d’assurance de bonne foi peut considérer tout porteur de la police comme l’ayant droit.
 
@@ -729,7 +729,7 @@ En cas de saisie ou de séquestre d’une chose assurée, l’entreprise d’ass
 
 <sup>3</sup> Il peut être convenu que les dispositions des art. 6 et 28 de la présente loi s’appliqueront aussi lorsque celui sur la tête de qui l’assurance au décès est faite a commis une réticence ou aggravé le risque.
 
-###### Art. 75[^115]
+###### Art. 75[^116]
 
 ### Clause <br>bénéficiaire
 
@@ -737,7 +737,7 @@ En cas de saisie ou de séquestre d’une chose assurée, l’entreprise d’ass
 
 ###### Art. 76
 
-<sup>1</sup> Le preneur d’assurance a le droit de désigner un tiers comme bénéficiaire sans l’assentiment de l’entreprise d’assurance.[^116]
+<sup>1</sup> Le preneur d’assurance a le droit de désigner un tiers comme bénéficiaire sans l’assentiment de l’entreprise d’assurance.[^117]
 
 <sup>2</sup> La clause bénéficiaire peut comprendre tout ou partie du droit qui découle de l’assurance.
 
@@ -745,7 +745,7 @@ En cas de saisie ou de séquestre d’une chose assurée, l’entreprise d’ass
 
 ###### Art. 77
 
-<sup>1</sup> Le preneur d’assurance, même lorsqu’un tiers est désigné comme bénéficiaire, peut disposer librement, soit entre vifs soit pour cause de mort, du droit qui découle de l’assurance.[^117]
+<sup>1</sup> Le preneur d’assurance, même lorsqu’un tiers est désigné comme bénéficiaire, peut disposer librement, soit entre vifs soit pour cause de mort, du droit qui découle de l’assurance.[^118]
 
 <sup>2</sup> Le droit de révoquer la désignation du bénéficiaire ne cesse que si le preneur a renoncé par écrit signé à la révocation dans la police même et a remis celle-ci au bénéficiaire.
 
@@ -765,15 +765,15 @@ Sauf dispositions prises à teneur de l’art. 77, al. 1, de la présente loi, l
 
 #### e. Exclusion <br>de l’exécution <br>forcée par saisie <br>ou faillite
 
-###### Art. 80[^118]
+###### Art. 80[^119]
 
 Lorsque le preneur d’assurance a désigné comme bénéficiaires son conjoint, son partenaire enregistré ou ses descendants, le droit qui découle de la désignation du bénéficiaire et celui du preneur ne sont pas soumis à l’exécution forcée au profit des créanciers du preneur, sous réserve toutefois des droits de gage existants.
 
-#### f. Droit d’intervention<sup>[^119]</sup>
+#### f. Droit d’intervention<sup>[^120]</sup>
 
 ###### Art. 81
 
-<sup>1</sup> Dès qu’un acte de défaut de biens est délivré contre le preneur d’assurance ou dès que celui-ci est en faillite, le conjoint, le partenaire enregistré ou les descendants désignés comme bénéficiaires d’une assurance sur la vie sont substitués au preneur dans le contrat, à moins qu’ils ne récusent expressément cette substitution.[^120]
+<sup>1</sup> Dès qu’un acte de défaut de biens est délivré contre le preneur d’assurance ou dès que celui-ci est en faillite, le conjoint, le partenaire enregistré ou les descendants désignés comme bénéficiaires d’une assurance sur la vie sont substitués au preneur dans le contrat, à moins qu’ils ne récusent expressément cette substitution.[^121]
 
 <sup>2</sup> Les bénéficiaires sont tenus de notifier à l’entreprise d’assurance le transfert de l’assurance en produisant une attestation de l’office des poursuites ou de l’administration de la faillite. S’il y a plusieurs bénéficiaires, ils doivent désigner un mandataire commun pour recevoir les communications qui incombent à l’entreprise d’assurance.
 
@@ -781,7 +781,7 @@ Lorsque le preneur d’assurance a désigné comme bénéficiaires son conjoint,
 
 ###### Art. 82
 
-Sont réservées, en ce qui concerne les dispositions de la présente loi sur la clause bénéficiaire, les prescriptions des art. 285 ss de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^121].
+Sont réservées, en ce qui concerne les dispositions de la présente loi sur la clause bénéficiaire, les prescriptions des art. 285 ss de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^122].
 
 #### h. Interprétation <br>de la clause <br>bénéficiaire
 
@@ -793,15 +793,15 @@ Sont réservées, en ce qui concerne les dispositions de la présente loi sur la
 
 <sup>2</sup> Par le conjoint désigné comme bénéficiaire, il faut entendre l’époux survivant.
 
-<sup>2bis</sup> Par le partenaire enregistré désigné comme bénéficiaire, il faut entendre le partenaire enregistré survivant.[^122]
+<sup>2bis</sup> Par le partenaire enregistré désigné comme bénéficiaire, il faut entendre le partenaire enregistré survivant.[^123]
 
-<sup>3</sup> Par les héritiers ou ayant cause désignés comme bénéficiaires, il faut entendre d’abord les descendants successibles et le conjoint ou le partenaire enregistré survivant, puis, s’il n’y a ni descendants successibles, ni conjoint ou partenaire enregistré survivant, les autres personnes ayant droit à la succession.[^123]
+<sup>3</sup> Par les héritiers ou ayant cause désignés comme bénéficiaires, il faut entendre d’abord les descendants successibles et le conjoint ou le partenaire enregistré survivant, puis, s’il n’y a ni descendants successibles, ni conjoint ou partenaire enregistré survivant, les autres personnes ayant droit à la succession.[^124]
 
 ##### bb. En ce qui <br>a trait aux parts
 
 ###### Art. 84
 
-<sup>1</sup> Si le droit qui découle de l’assurance échoit aux descendants successibles et au conjoint ou au partenaire enregistré survivant comme bénéficiaires, il revient pour moitié au conjoint ou au partenaire enregistré survivant et pour moitié aux descendants suivant leur droit de succession.[^124]
+<sup>1</sup> Si le droit qui découle de l’assurance échoit aux descendants successibles et au conjoint ou au partenaire enregistré survivant comme bénéficiaires, il revient pour moitié au conjoint ou au partenaire enregistré survivant et pour moitié aux descendants suivant leur droit de succession.[^125]
 
 <sup>2</sup> Lorsque d’autres héritiers sont désignés comme bénéficiaires, ils ont droit à l’assurance suivant leur droit de succession.
 
@@ -811,13 +811,13 @@ Sont réservées, en ce qui concerne les dispositions de la présente loi sur la
 
 #### i. Répudiation <br>de la succession
 
-###### Art. 85[^125]
+###### Art. 85[^126]
 
 Lorsque les bénéficiaires se trouvent être les descendants successibles, le conjoint ou le partenaire enregistré survivant, le père ou la mère, les grands-parents, les frères ou sœurs, l’assurance leur échoit, même s’ils répudient la succession.
 
 ### Réalisation <br>de l’assurance <br>par voie de <br>saisie ou <br>de faillite.
 
-###### Art. 86[^126]
+###### Art. 86[^127]
 
 <sup>1</sup> Si le droit qui découle d’un contrat d’assurance sur la vie conclu par le débiteur sur sa propre tête est soumis à la réalisation par voie de saisie ou de faillite, le conjoint, le partenaire enregistré ou les descendants peuvent, avec le consentement du débiteur, exiger que l’assurance leur soit cédée contre paiement de la valeur de rachat.
 
@@ -825,21 +825,21 @@ Lorsque les bénéficiaires se trouvent être les descendants successibles, le c
 
 <sup>3</sup> Le conjoint, le partenaire enregistré ou les descendants doivent présenter leur demande à l’office des poursuites ou à l’administration de la faillite avant la réalisation de la créance.
 
-###### Art. 87 et 88[^127]
+###### Art. 87 et 88[^128]
 
 ### Assurance sur la vie; résiliation anticipée
 
-###### Art. 89[^128]
+###### Art. 89[^129]
 
 Le preneur d’assurance peut résilier le contrat après un an par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte, quelle que soit la durée convenue.
 
-###### Art. 89a[^129]
+###### Art. 89a[^130]
 
 ### Transformation et rachat
 
 #### a. Règle générale
 
-###### Art. 90[^130]
+###### Art. 90[^131]
 
 <sup>1</sup> Si l’assurance a une valeur de transformation, le preneur d’assurance peut demander qu’elle soit transformée totalement ou partiellement en une assurance libérée du paiement des primes. Le contrat peut prévoir une valeur minimum.
 
@@ -855,15 +855,15 @@ Le preneur d’assurance peut résilier le contrat après un an par écrit ou pa
 
 <sup>2</sup> Les règles concernant la réduction et le rachat doivent faire partie des conditions générales d’assurance.
 
-<sup>3</sup> L’Autorité fédérale de surveillance des marchés financiers (FINMA) décide si les valeurs de règlement prévues sont équitables.[^131]
+<sup>3</sup> L’Autorité fédérale de surveillance des marchés financiers (FINMA) décide si les valeurs de règlement prévues sont équitables.[^132]
 
-#### c. Obligation <br>de l’entreprise d’assurance; vérification par <br>la FINMA; <br>échéance du <br>prix de rachat[^132]
+#### c. Obligation <br>de l’entreprise d’assurance; vérification par <br>la FINMA; <br>échéance du <br>prix de rachat[^133]
 
 ###### Art. 92
 
 <sup>1</sup> Si l’ayant droit le demande, l’entreprise d’assurance est tenue, dans les quatre semaines, de calculer la valeur de réduction ou de rachat de l’assurance et de la lui faire connaître. Elle doit de plus, si l’ayant droit le requiert, lui fournir les données qui sont nécessaires à des experts pour calculer la valeur de réduction ou de rachat.
 
-<sup>2</sup> À la demande de l’ayant droit, la FINMA revise gratuitement ces calculs. [^133]
+<sup>2</sup> À la demande de l’ayant droit, la FINMA revise gratuitement ces calculs. [^134]
 
 <sup>3</sup> Si l’ayant droit demande le rachat, le prix de rachat est échu trois mois après que la demande est parvenue à l’entreprise d’assurance.
 
@@ -881,15 +881,15 @@ Le preneur d’assurance peut résilier le contrat après un an par écrit ou pa
 
 Les dispositions de la présente loi concernant la réduction et le rachat des assurances sur la vie sont aussi applicables aux prestations que l’entreprise d’assurance a accordées à l’ayant droit comme participation aux bénéfices de l’entreprise sous la forme d’une augmentation des prestations d’assurance.
 
-###### Art. 94a[^134]
+###### Art. 94a[^135]
 
 ### Droit de gage de l’entreprise d’assurance; réalisation
 
-###### Art. 95[^135]
+###### Art. 95[^136]
 
 Si l’ayant droit a donné en gage à l’entreprise d’assurance le droit qui découle du contrat d’assurance sur la vie, l’entreprise d’assurance peut compenser sa créance avec la valeur de rachat de l’assurance, après avoir sans succès adressé au débiteur, par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte, une sommation de payer la dette dans les six mois à partir de la réception de la sommation, en le prévenant des conséquences de la demeure.
 
-## Section 4[^136] Assurance-accidents et assurance-maladie
+## Section 4[^137] Assurance-accidents et assurance-maladie
 
 ### Assurance collective accidents et maladie; droits du bénéficiaire
 
@@ -905,11 +905,11 @@ L’assurance collective contre les accidents ou la maladie donne au bénéficia
 
 <sup>2</sup> Il peut être convenu que des rentes seront payées dans l’intervalle et déduites de l’indemnité.
 
-## Section 5 Coordination[^137]
+## Section 5 Coordination[^138]
 
 ### Recours de l’entreprise d’assurance
 
-###### Art. 95c[^138]
+###### Art. 95c[^139]
 
 <sup>1</sup> Les prestations découlant d’un contrat d’assurance dommages ne peuvent pas être cumulées avec d’autres prestations indemnitaires.
 
@@ -925,27 +925,27 @@ L’al. 2 ne s’applique pas si le dommage est dû à une faute légère d’un
 
 ### Exclusion du recours de l’entreprise d’assurance
 
-###### Art. 96[^139]
+###### Art. 96[^140]
 
 Dans l’assurance de sommes, les droits que l’ayant droit aurait contre des tiers en raison du sinistre ne passent pas à l’entreprise d’assurance.
 
-# Chapitre 3 Dispositions impératives[^140]
+# Chapitre 3 Dispositions impératives[^141]
 
 ## Prescriptions qui ne peuvent pas être modifiées
 
-###### Art. 97[^141]
+###### Art. 97[^142]
 
 Les dispositions suivantes ne peuvent pas être modifiées par convention: art. 10, al. 2, 13, 24, 35*b*, 35*c*, 41, al. 2, 46*a*, 46*b*, al. 1 et 2, 46*c*, al. 1, 47, 51, 58, al. 4, 60, 73, 74, al. 1, et 95*c*, al. 1 et 2.
 
 ## Prescriptions qui ne peuvent pas être modifiées au détriment du preneur d’assurance ou de l’ayant droit
 
-###### Art. 98[^142]
+###### Art. 98[^143]
 
 Les dispositions suivantes ne peuvent pas être modifiées au détriment du preneur d’assurance ou de l’ayant droit par convention: art. 1 à 3*a*, 6, 9, 11, 14, al. 4, 15, 20, 21, 28, 28*a*, 29, al. 2, 30, 32, 34, 35*a*, 38*c*, al. 2, 39, al. 2, ch. 2, 2<sup>e</sup> phrase, 41*a*, 42, al. 1 à 3, 44 à 46, 54, 56, 57, 59, 76, al. 1, 77, al. 1, 89, 90 à 95*a*, 95*b*, al. 1, 95*c,* al. 3, et 96.
 
 ## Exceptions
 
-###### Art. 98a[^143]
+###### Art. 98a[^144]
 
 <sup>1</sup>
 
@@ -959,8 +959,8 @@ Les art. 97 et 98 ne s’appliquent pas:
 Par preneurs d’assurance professionnels, on entend:
 
 - a. les institutions de la prévoyance professionnelle et les autres institutions servant à la prévoyance professionnelle;
-- b. les intermédiaires financiers au sens de la loi du 8 novembre 1934 sur les banques[^144] et de la loi du 23 juin 2006 sur les placements collectifs[^145];
-- c. les entreprises d’assurance visées par la LSA[^146];
+- b. les intermédiaires financiers au sens de la loi du 8 novembre 1934 sur les banques[^145] et de la loi du 23 juin 2006 sur les placements collectifs[^146];
+- c. les entreprises d’assurance visées par la LSA[^147];
 - d. les preneurs d’assurance étrangers soumis à une surveillance prudentielle équivalente à celle des personnes mentionnées aux let. a à c;
 - e. les établissements, institutions et fondations de droit public disposant d’une gestion professionnelle des risques;
 - f. les entreprises disposant d’une gestion professionnelle des risques;
@@ -980,7 +980,7 @@ Par preneurs d’assurance professionnels, on entend:
 
 Le Conseil fédéral peut par ordonnance disposer que, dans la mesure où la nature même ou les conditions spéciales de certaines combinaisons d’assurances l’exigent, les restrictions prévues à l’art. 98 de la présente loi, relatives à la liberté des conventions, ne sont pas applicables à ces combinaisons.
 
-# Chapitre 4 Dispositions finales[^147]
+# Chapitre 4 Dispositions finales[^148]
 
 ## Rapport entre <br>la loi et le droit <br>des obligations
 
@@ -988,36 +988,36 @@ Le Conseil fédéral peut par ordonnance disposer que, dans la mesure où la nat
 
 <sup>1</sup> Le contrat d’assurance est régi par le droit des obligations pour tout ce qui n’est pas réglé par la présente loi.
 
-<sup>2</sup> Pour les preneurs d’assurance et les assurés qui, en vertu de l’art. 10 de la loi du 25 juin 1982 sur l’assurance-chômage[^148] sont réputés chômeurs, les art. 71, al. 1 et 2, et 73, LAMal [^149] sont en outre applicables par analogie.[^150]
+<sup>2</sup> Pour les preneurs d’assurance et les assurés qui, en vertu de l’art. 10 de la loi du 25 juin 1982 sur l’assurance-chômage[^149] sont réputés chômeurs, les art. 71, al. 1 et 2, et 73, LAMal [^150] sont en outre applicables par analogie.[^151]
 
 ## Rapports de <br>droit échappant <br>à la loi
 
-###### Art. 101[^151]
+###### Art. 101[^152]
 
 <sup>1</sup>
 
 La présente loi n’est pas applicable:
 
 - 1. aux contrats de réassurance;
-- 2.[^152] aux rapports de droit privé entre les entreprises d’assurance qui ne sont pas soumises à la surveillance en vertu de l’art. 2, al. 2, LSA[^153] et leurs assurés, à l’exception des rapports de droit pour l’exécution desquels les entreprises sont soumises à la surveillance des assurances.
+- 2.[^153] aux rapports de droit privé entre les entreprises d’assurance qui ne sont pas soumises à la surveillance en vertu de l’art. 2, al. 2, LSA[^154] et leurs assurés, à l’exception des rapports de droit pour l’exécution desquels les entreprises sont soumises à la surveillance des assurances.
 
-<sup>2</sup> Ces rapports de droit sont régis par le code des obligations[^154].
+<sup>2</sup> Ces rapports de droit sont régis par le code des obligations[^155].
 
-###### Art. 101a à 101c[^155]
+###### Art. 101a à 101c[^156]
 
-###### Art. 102[^156]
+###### Art. 102[^157]
 
 ## Abrogation
 
 ###### Art. 103
 
-<sup>1</sup> ... [^157]
+<sup>1</sup> ... [^158]
 
 <sup>2</sup> Sont toutefois réservées les règles de droit cantonal qui régissent l’assurance dans les établissements d’assurance organisés par les cantons.
 
 ## Disposition transitoire relative à la modification du 19 juin 2020
 
-###### Art. 103a [^158]
+###### Art. 103a [^159]
 
 Les dispositions suivantes du nouveau droit s’appliquent aux contrats qui ont été conclus avant l’entrée en vigueur de la modification du 19 juin 2020:
 
@@ -1028,9 +1028,9 @@ Les dispositions suivantes du nouveau droit s’appliquent aux contrats qui ont 
 
 ###### Art. 104
 
-Le Conseil fédéral est chargé, conformément à la loi fédérale du 17 juin 1874 concernant les votations populaires sur les lois et arrêtés fédéraux[^159], de publier la présente loi et de fixer la date de son entrée en vigueur.
+Le Conseil fédéral est chargé, conformément à la loi fédérale du 17 juin 1874 concernant les votations populaires sur les lois et arrêtés fédéraux[^160], de publier la présente loi et de fixer la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1910[^160]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1910[^161]
 
 [^1]: Tit. abrégé et abréviation introduits par le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
 [^2]: [RS 1 3]. À la disposition mentionnée correspond actuellement l’art. 122 de la Constitution du 18 avril 1999 (RS 101).
@@ -1047,148 +1047,149 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1910[^160]
 [^13]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^14]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^15]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^16]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^16]: La mod. selon l’annexe 1 ch. II 20 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023, ne concerne que les textes allemand et italien (RO 2022 491; FF 2017 6565).
 [^17]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^18]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^19]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^20]: Introduit par le ch. I de la LF du 17 déc. 2004 (RO 2005 5245; FF 2003 3353). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^21]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^19]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^20]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^21]: Introduit par le ch. I de la LF du 17 déc. 2004 (RO 2005 5245; FF 2003 3353). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^22]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^23]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^24]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^25]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^26]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
-[^27]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^26]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^27]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
 [^28]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^29]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^30]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
+[^30]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^31]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
-[^32]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^33]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^32]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
+[^33]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^34]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^35]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^36]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^37]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^38]: [RO 5 577, 11 449; RS 2 3 tit. fin. art. 60 al. 2 189 in fine, art. 18 disp. fin. et trans. tit. XXIV à XXXIII 776 art. 103 al. 1]. Actuellement «les règles du CO» (RS 220).
-[^39]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^40]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^41]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^42]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^43]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^44]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^36]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^37]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^38]: Abrogé par le ch. II 8 de l'annexe 1 au code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^39]: [RO 5 577, 11 449; RS 2 3 tit. fin. art. 60 al. 2 189 in fine, art. 18 disp. fin. et trans. tit. XXIV à XXXIII 776 art. 103 al. 1]. Actuellement «les règles du CO» (RS 220).
+[^40]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^41]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^42]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^43]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^44]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^45]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^46]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^47]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^48]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^49]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^50]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
-[^51]: Abrogés par le ch. I de la LF du 17 déc. 2004, avec effet au 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
-[^52]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^53]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^54]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^55]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
-[^56]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^48]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^49]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^50]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^51]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
+[^52]: Abrogés par le ch. I de la LF du 17 déc. 2004, avec effet au 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
+[^53]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^54]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^55]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^56]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
 [^57]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^58]: RS 832.12
-[^59]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^58]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^59]: RS 832.12
 [^60]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^61]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
-[^62]: RS 961.01
-[^63]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^64]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^65]: RS 961.01
-[^66]: Phrase introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^67]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^68]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^61]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^62]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
+[^63]: RS 961.01
+[^64]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^65]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^66]: RS 961.01
+[^67]: Phrase introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^68]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^69]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^70]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^71]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^72]: Introduite par l’annexe ch. 1 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-[^73]: RS 831.20
-[^74]: Introduite par l’annexe ch. 1 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
-[^75]: RS 831.20
-[^76]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^77]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
+[^72]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^73]: Introduite par l’annexe ch. 1 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+[^74]: RS 831.20
+[^75]: Introduite par l’annexe ch. 1 de la LF du 6 oct. 2006 (5e révision AI), en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
+[^76]: RS 831.20
+[^77]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^78]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
-[^79]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^80]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^79]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
+[^80]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^81]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^82]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^83]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^84]: RS 831.40
-[^85]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1983 797 827 art. 1 al. 1; FF 1976 I 117).
-[^86]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^87]: Introduit par l’annexe ch. 3 de la loi du 23 juin 1978 sur la surveillance des assurances (RO 1978 1836; FF 1976 II 851). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^88]: RS 281.1
-[^89]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^84]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^85]: RS 831.40
+[^86]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité, en vigueur depuis le 1er janv. 1985 (RO 1983 797 827 art. 1 al. 1; FF 1976 I 117).
+[^87]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^88]: Introduit par l’annexe ch. 3 de la loi du 23 juin 1978 sur la surveillance des assurances (RO 1978 1836; FF 1976 II 851). Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^89]: RS 281.1
 [^90]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^91]: Nouvelle expression selon l’annexe ch. 4 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955). Il a été tenu compte de cette mod. dans tout le texte.
-[^92]: Introduit par l’annexe ch. 2 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^93]: RS 961.01
-[^94]: RS 831.10
-[^95]: RS 832.10.Cet art. est actuellement abrogé. Depuis le 1er janv. 2016 voir art. 2 al. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie (RS 832.12).
-[^96]: RS 832.20
-[^97]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^98]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^99]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^100]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^101]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^102]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^103]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er juillet 2009 (RO 2009 2799; FF 2008 7009 7019).
-[^104]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^91]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^92]: Nouvelle expression selon l’annexe ch. 4 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955). Il a été tenu compte de cette mod. dans tout le texte.
+[^93]: Introduit par l’annexe ch. 2 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^94]: RS 961.01
+[^95]: RS 831.10
+[^96]: RS 832.10.Cet art. est actuellement abrogé. Depuis le 1er janv. 2016 voir art. 2 al. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie (RS 832.12).
+[^97]: RS 832.20
+[^98]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^99]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^100]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^101]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^102]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^103]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^104]: Nouvelle teneur selon le ch. I de la LF du 19 déc. 2008, en vigueur depuis le 1er juillet 2009 (RO 2009 2799; FF 2008 7009 7019).
 [^105]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^106]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^107]: Ex-art. 67
-[^108]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^109]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^110]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^106]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^107]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^108]: Ex-art. 67
+[^109]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^110]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^111]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^112]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^113]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^112]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^113]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^114]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^115]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^116]: Voir toutefois l’art. 1 de l’O du 1er mars 1966 supprimant des restrictions relatives à la liberté des conventions pour les contrats d’assurance (RS 221.229.11).
+[^115]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^116]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^117]: Voir toutefois l’art. 1 de l’O du 1er mars 1966 supprimant des restrictions relatives à la liberté des conventions pour les contrats d’assurance (RS 221.229.11).
-[^118]: Nouvelle teneur selon l’annexe ch. 13 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^118]: Voir toutefois l’art. 1 de l’O du 1er mars 1966 supprimant des restrictions relatives à la liberté des conventions pour les contrats d’assurance (RS 221.229.11).
 [^119]: Nouvelle teneur selon l’annexe ch. 13 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^120]: Nouvelle teneur selon l’annexe ch. 13 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^121]: RS 281.1
-[^122]: Introduit par l’annexe ch. 13 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^123]: Nouvelle teneur selon l’annexe ch. 13 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^121]: Nouvelle teneur selon l’annexe ch. 13 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^122]: RS 281.1
+[^123]: Introduit par l’annexe ch. 13 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^124]: Nouvelle teneur selon l’annexe ch. 13 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^125]: Nouvelle teneur selon l’annexe ch. 13 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^126]: Nouvelle teneur selon l’annexe ch. 13 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^127]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^128]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^129]: Introduit par le ch.I de la LF du 18 juin 1993 (RO 1993 3175; FF 1993 I 757). Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^130]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^131]: Nouvelle teneur selon l’annexe ch. 7 de la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^127]: Nouvelle teneur selon l’annexe ch. 13 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^128]: Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^129]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^130]: Introduit par le ch.I de la LF du 18 juin 1993 (RO 1993 3175; FF 1993 I 757). Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^131]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^132]: Nouvelle teneur selon l’annexe ch. 7 de la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 [^133]: Nouvelle teneur selon l’annexe ch. 7 de la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^134]: Introduit par le ch.I de la LF du 18 juin 1993 (RO 1993 3175; FF 1993 I 757). Abrogé par le ch. I de la LF du 17 déc. 2004, avec effet au 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
-[^135]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^136]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^137]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^134]: Nouvelle teneur selon l’annexe ch. 7 de la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^135]: Introduit par le ch.I de la LF du 18 juin 1993 (RO 1993 3175; FF 1993 I 757). Abrogé par le ch. I de la LF du 17 déc. 2004, avec effet au 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
+[^136]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^137]: Introduite par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^138]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^139]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^139]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^140]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^141]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^142]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^143]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^144]: RS 952.0
-[^145]: RS 951.31
-[^146]: RS 961.01
-[^147]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^148]: RS 837.0
-[^149]: RS 832.10
-[^150]: Introduit par l’art. 115 de la loi du 25 juin 1982 sur l’assurance-chômage (RO 1982 2184, FF 1980 III 485). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
-[^151]: Nouvelle teneur selon l’annexe ch. 3 de la loi du 23 juin 1978 sur la surveillance des assurances, en vigueur depuis le 1er janv. 1979 (RO 1978 1836; FF 1976 II 851).
-[^152]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
-[^153]: RS 961.01
-[^154]: RS 220
-[^155]: Introduits par le ch.I de la LF du 18 juin 1993 (RO 1993 3175; FF 1993 I 757). Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^156]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^143]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^144]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^145]: RS 952.0
+[^146]: RS 951.31
+[^147]: RS 961.01
+[^148]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^149]: RS 837.0
+[^150]: RS 832.10
+[^151]: Introduit par l’art. 115 de la loi du 25 juin 1982 sur l’assurance-chômage (RO 1982 2184, FF 1980 III 485). Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
+[^152]: Nouvelle teneur selon l’annexe ch. 3 de la loi du 23 juin 1978 sur la surveillance des assurances, en vigueur depuis le 1er janv. 1979 (RO 1978 1836; FF 1976 II 851).
+[^153]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5245; FF 2003 3353).
+[^154]: RS 961.01
+[^155]: RS 220
+[^156]: Introduits par le ch.I de la LF du 18 juin 1993 (RO 1993 3175; FF 1993 I 757). Abrogés par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
 [^157]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
-[^158]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; 2021 357; FF 2017 4767).
-[^159]: [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
-[^160]: ACF du 17 juillet 1908 (RO 24 771
+[^158]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1er janv. 2022 (RO 2020 4969; FF 2017 4767).
+[^159]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 4969; 2021 357; FF 2017 4767).
+[^160]: [RS 1 162; RO 1962 827 art. 11 al. 3. RO 1978 688 art. 89 let. b]
+[^161]: ACF du 17 juillet 1908 (RO 24 771
