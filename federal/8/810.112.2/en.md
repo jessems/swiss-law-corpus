@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Reproductive Medicine Ordinance of 4 December 2000 (RMO)"
 short: "RMO"
 lang: "en"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20221201/en/xml/fedlex-data-admin-ch-eli-cc-2000-555-20221201-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2000-555-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Reproductive Medicine Ordinance
 
 (RMO)
 
-of 4 December 2000 (Status as of 1 December 2022)
+of 4 December 2000 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -242,7 +242,7 @@ The registration form for sperm donor data contains the following data:
 
 <sup>8</sup> Registration with the secure service platform is deemed to be consent to the Federal Office serving documents electronically. Consent may be revoked at any time.
 
-<sup>9</sup> The principles relating to the detection and rectification of defects in forms transmitted on paper (Art. 16*a* para. 2) apply mutatis mutandis.
+<sup>9</sup> The principles relating to the detection and rectification of defects in forms transmitted on paper (Art. 16*a* para. 2) apply *mutatis mutandis*.
 
 ###### Art. 17 Storage of additional donor data
 
@@ -262,11 +262,11 @@ At the request of the treated couple, the data held in the donor data register s
 
 <sup>1</sup> The files transmitted in paper form shall be digitalised and stored in electronic form. Following digitalisation, the paper copies shall be destroyed.
 
-<sup>2</sup> The Federal Office may delegate these duties to an external agency, which undertakes in terms of a written agreement to record all the data electronically, treat it as confidential and guarantee its security. Article 10*a* of the Federal Act of 19 June 1992[^31] on Data Protection applies mutatis mutandis.
+<sup>2</sup> The Federal Office may delegate these duties to an external agency, which undertakes in terms of a written agreement to record all the data electronically, treat it as confidential and guarantee its security. Article 9 of the Data Protection Act of 25 September 2020[^31] applies *mutatis mutandis*.[^32]
 
 <sup>3</sup> The Federal Office shall confirm on request that the digitalised documents correspond to their originals in paper form
 
-###### Art. 20[^32] Archiving and destruction of the data
+###### Art. 20[^33] Archiving and destruction of the data
 
 <sup>1</sup> On expiry of the retention period of 80 years (Art. 26 of the Act), the data in the donor data register and the data under Article 15*b* paragraph 2 shall be offered to the Federal Archives for archiving.
 
@@ -278,9 +278,9 @@ At the request of the treated couple, the data held in the donor data register s
 
 <sup>1</sup> The child must submit to the Federal Office a written request for information in accordance with Article 27 paragraph 1 or 2, specifying the mother’s personal data.
 
-<sup>2</sup> The child must provide evidence of his or her identity in the form of a copy of a passport, identity card or an equivalent identity document and demonstrate that the requirements specified in Article 27 paragraph 1 or 2 of the Act are met.[^33]
+<sup>2</sup> The child must provide evidence of his or her identity in the form of a copy of a passport, identity card or an equivalent identity document and demonstrate that the requirements specified in Article 27 paragraph 1 or 2 of the Act are met.[^34]
 
-<sup>3</sup> If the child is evidently incapable of acting on his or her own behalf, the Federal Office may request him or her to enlist a representative.[^34]
+<sup>3</sup> If the child is evidently incapable of acting on his or her own behalf, the Federal Office may request him or her to enlist a representative.[^35]
 
 ###### Art. 22 Notification of the sperm donor
 
@@ -290,7 +290,7 @@ At the request of the treated couple, the data held in the donor data register s
 
 <sup>3</sup> The Federal Office shall inform the sperm donor of the fact that his personal data are to be disclosed to the child. It shall grant him an appropriate period to express his wishes concerning personal contact with the child.
 
-###### Art. 23[^35] Provision of information to the child
+###### Art. 23[^36] Provision of information to the child
 
 <sup>1</sup>
 
@@ -309,7 +309,7 @@ If the requirements of Article 27 paragraph 1 or 2 of the Act are met, the child
 
 <sup>6</sup> It shall advise the child with regard to the counselling options available.
 
-###### Art. 24[^36]
+###### Art. 24[^37]
 
 ###### Art. 25 Data protection
 
@@ -319,15 +319,15 @@ If the requirements of Article 27 paragraph 1 or 2 of the Act are met, the child
 
 ###### Art. 26 Charges
 
-The charges and expenses in the disclosure procedure shall be based on the Ordinance of 27 October 1999[^37] on Civil Status Fees.
+The charges and expenses in the disclosure procedure shall be based on the Ordinance of 27 October 1999[^38] on Civil Status Fees.
 
 # Chapter 3 Final provisions
 
 ###### Art. 27 Amendment of existing legislation
 
-...[^38]
+...[^39]
 
-###### Art. 28[^39] Transitional provisions to the Amendment of 21 June 2017
+###### Art. 28[^40] Transitional provisions to the Amendment of 21 June 2017
 
 <sup>1</sup> Licence holders under Article 8 paragraph 1 letter a of the Act who are already using reproductive techniques when the Amendment of 21 June 2017 comes into force and who wish to continue with such activities must submit an application to the supervisory authority within three years containing proof that they meet the requirements under Article 4 paragraph 1 hereof. They may continue their activities until the decision of the supervisory authority takes full effect.
 
@@ -345,7 +345,7 @@ Annex 2
 
 # Quality management system
 
-European Standard ISO/IEC 17025:2005 (General Requirements for the Competence of Testing and Calibration Laboratories) or ISO 15189:2012 (Medical Laboratories – Requirements for Quality and Competence)[^40].
+European Standard ISO/IEC 17025:2005 (General Requirements for the Competence of Testing and Calibration Laboratories) or ISO 15189:2012 (Medical Laboratories – Requirements for Quality and Competence)[^41].
 
 Annex 3
 
@@ -355,7 +355,7 @@ Annex 3
 
 Persons are qualified to use assisted reproductive techniques according to the state of the art if they hold:
 
-- a. the gynaecological endocrinology and reproductive medicine specialty under the continuing education and training programme of the Swiss Institute for Medical Education of 23 June 2022<sup>[^41]</sup> or an earlier version of this programme; or
+- a. the gynaecological endocrinology and reproductive medicine specialty under the continuing education and training programme of the Swiss Institute for Medical Education of 23 June 2022<sup>[^42]</sup> or an earlier version of this programme; or
 - b. an equivalent foreign continuing education and training qualification.
 
 [^1]: SR 810.11
@@ -389,13 +389,14 @@ Persons are qualified to use assisted reproductive techniques according to the s
 [^29]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
 [^30]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6097).
 [^31]: SR 235.1
-[^32]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012 (AS 2012 6097).
-[^33]: Amended by No I of the O of 14 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 4681).
+[^32]: Second sentence amended by Annex 2 No II 90 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^33]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2012 (AS 2012 6097).
 [^34]: Amended by No I of the O of 14 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 4681).
 [^35]: Amended by No I of the O of 14 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 4681).
-[^36]: Repealed by No I of the O of 14 Nov. 2018, with effect from 1 Jan. 2019 (AS 2018 4681).
-[^37]: SR 172.042.110
-[^38]: The amendments may be consulted under AS 2000 3068.
-[^39]: Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017 (AS 2017 3651).
-[^40]: The standards may be inspected at the Federal Office of Public Health, Schwarzenburgstrasse 157, 3003 Bern, or obtained from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^41]: Available at www.siwf.ch > Facharzttitel und Schwerpunkte > Gynäkologie und Geburtshilfe > Anhänge zum Weiterbildungsprogramm > Annex 4 / Schwerpunkt Reproduktionsmedizin und gynäkologische Endokrinologie.
+[^36]: Amended by No I of the O of 14 Nov. 2018, in force since 1 Jan. 2019 (AS 2018 4681).
+[^37]: Repealed by No I of the O of 14 Nov. 2018, with effect from 1 Jan. 2019 (AS 2018 4681).
+[^38]: SR 172.042.110
+[^39]: The amendments may be consulted under AS 2000 3068.
+[^40]: Amended by No I of the O of 21 June 2017, in force since 1 Sept. 2017 (AS 2017 3651).
+[^41]: The standards may be inspected at the Federal Office of Public Health, Schwarzenburgstrasse 157, 3003 Bern, or obtained from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^42]: .

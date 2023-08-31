@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Fortpflanzungsmedizinverordnung vom 4. Dezember 2000 (FMedV)"
 short: "FMedV"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2000-555-20221201-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2000-555-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Fortpflanzungsmedizinverordnung
 
 (FMedV)
 
-vom 4. Dezember 2000 (Stand am 1. Dezember 2022)
+vom 4. Dezember 2000 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -260,11 +260,11 @@ Auf Verlangen des behandelten Paares werden die im Spenderdatenregister enthalte
 
 <sup>1</sup> Die in Papierform übermittelten Akten werden digitalisiert und in elektronischer Form aufbewahrt. Nach der Digitalisierung wird die Papierform vernichtet.
 
-<sup>2</sup> Das Amt kann diese Aufgaben einem externen Auftragnehmer übertragen, der sich in einer schriftlichen Vereinbarung verpflichtet, sämtliche Daten elektronisch zu erfassen, vertraulich zu behandeln und deren Sicherheit zu gewährleisten. Artikel 10*a* des Bundesgesetzes vom 19. Juni 1992[^31] über den Datenschutz ist sinngemäss anwendbar.
+<sup>2</sup> Das Amt kann diese Aufgaben einem externen Auftragnehmer übertragen, der sich in einer schriftlichen Vereinbarung verpflichtet, sämtliche Daten elektronisch zu erfassen, vertraulich zu behandeln und deren Sicherheit zu gewährleisten. Artikel 9 des Datenschutzgesetzes vom 25. September 2020[^31] ist sinngemäss anwendbar.[^32]
 
 <sup>3</sup> Das Amt bestätigt auf Anfrage, dass die digitalisierten Dokumente dem Original in Papierform entsprechen.
 
-###### Art. 20[^32] Archivierung und Vernichtung der Daten
+###### Art. 20[^33] Archivierung und Vernichtung der Daten
 
 <sup>1</sup> Nach Ablauf der Aufbewahrungsfrist von 80 Jahren (Art. 26 des Gesetzes) werden die Daten des Spenderdatenregisters und die Daten nach Artikel 15*b* Absatz 2 dem Bundesarchiv zur Archivierung angeboten.
 
@@ -276,9 +276,9 @@ Auf Verlangen des behandelten Paares werden die im Spenderdatenregister enthalte
 
 <sup>1</sup> Das Kind muss das Auskunftsgesuch nach Artikel 27 Absatz 1 oder 2 des Gesetzes unter Nennung der Personalien der Mutter dem Amt schriftlich einreichen.
 
-<sup>2</sup> Es muss seine Identität mit einer Kopie des Reisepasses, der Identitätskarte oder eines gleichwertigen Ausweises belegen und die Erfüllung der Voraussetzungen nach Artikel 27 Absatz 1 oder 2 des Gesetzes nachweisen.[^33]
+<sup>2</sup> Es muss seine Identität mit einer Kopie des Reisepasses, der Identitätskarte oder eines gleichwertigen Ausweises belegen und die Erfüllung der Voraussetzungen nach Artikel 27 Absatz 1 oder 2 des Gesetzes nachweisen.[^34]
 
-<sup>3</sup> Ist das Kind offensichtlich nicht im Stande, seine Sache selber zu führen, so kann das Amt es auffordern, eine Vertreterin oder einen Vertreter beizuziehen.[^34]
+<sup>3</sup> Ist das Kind offensichtlich nicht im Stande, seine Sache selber zu führen, so kann das Amt es auffordern, eine Vertreterin oder einen Vertreter beizuziehen.[^35]
 
 ###### Art. 22 Benachrichtigung des Samenspenders
 
@@ -288,7 +288,7 @@ Auf Verlangen des behandelten Paares werden die im Spenderdatenregister enthalte
 
 <sup>3</sup> Das Amt informiert den Samenspender über den Umstand, dass seine Personalien dem Kind auf jeden Fall mitgeteilt werden. Es setzt ihm eine angemessene Frist zur Stellungnahme betreffend den persönlichen Kontakt mit dem Kind.
 
-###### Art. 23[^35] Information des Kindes
+###### Art. 23[^36] Information des Kindes
 
 <sup>1</sup>
 
@@ -307,7 +307,7 @@ Sind die Voraussetzungen nach Artikel 27 Absatz 1 oder 2 des Gesetzes erfüllt, 
 
 <sup>6</sup> Es weist das Kind auf Beratungsangebote hin.
 
-###### Art. 24[^36]
+###### Art. 24[^37]
 
 ###### Art. 25 Datenschutz
 
@@ -317,15 +317,15 @@ Sind die Voraussetzungen nach Artikel 27 Absatz 1 oder 2 des Gesetzes erfüllt, 
 
 ###### Art. 26 Gebühren
 
-Die Gebühren und Auslagen im Auskunftsverfahren richten sich nach der Verordnung vom 27. Oktober 1999[^37] über die Gebühren im Zivilstandswesen.
+Die Gebühren und Auslagen im Auskunftsverfahren richten sich nach der Verordnung vom 27. Oktober 1999[^38] über die Gebühren im Zivilstandswesen.
 
 # 3. Kapitel: Schlussbestimmungen
 
 ###### Art. 27 Änderung bisherigen Rechts
 
-…[^38]
+…[^39]
 
-###### Art. 28[^39] Übergangsbestimmungen zur Änderung vom 21. Juni 2017
+###### Art. 28[^40] Übergangsbestimmungen zur Änderung vom 21. Juni 2017
 
 <sup>1</sup> Inhaberinnen und Inhaber einer Bewilligung nach Artikel 8 Absatz 1 Buchstabe a des Gesetzes, die bei Inkrafttreten der Änderung vom 21. Juni 2017 bereits Fortpflanzungsverfahren anwenden und diese Tätigkeit weiterhin ausüben wollen, müssen der Aufsichtsbehörde innerhalb von drei Jahren ein entsprechendes Gesuch einreichen und darin nachweisen, dass die Voraussetzungen nach Artikel 4 Absatz 1 erfüllt sind. Sie dürfen ihre Tätigkeit weiterführen, bis der rechtskräftige Entscheid der Aufsichtsbehörde vorliegt.
 
@@ -343,7 +343,7 @@ Anhang 2
 
 # Qualitätsmanagementsystem
 
-Europäische Norm ISO/IEC 17025:2005 (Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien) oder ISO 15189:2012 (Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz)[^40].
+Europäische Norm ISO/IEC 17025:2005 (Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien) oder ISO 15189:2012 (Medizinische Laboratorien – Anforderungen an die Qualität und Kompetenz)[^41].
 
 Anhang 3
 
@@ -353,7 +353,7 @@ Anhang 3
 
 Die Befähigung, Fortpflanzungsverfahren nach dem Stand von Wissenschaft und Praxis durchzuführen, liegt vor bei Personen mit:
 
-- a. dem Schwerpunkt Reproduktionsmedizin und gynäkologische Endokrinologie gemäss dem Weiterbildungsprogramm des Schweizerischen Instituts für ärztliche Weiter- und Fortbildung vom 23. Juni 2022[^41] oder einer früheren Fassung dieses Programms; oder
+- a. dem Schwerpunkt Reproduktionsmedizin und gynäkologische Endokrinologie gemäss dem Weiterbildungsprogramm des Schweizerischen Instituts für ärztliche Weiter- und Fortbildung vom 23. Juni 2022[^42] oder einer früheren Fassung dieses Programms; oder
 - b. einer gleichwertigen ausländischen Weiterbildung.
 
 [^1]: SR 810.11
@@ -387,13 +387,14 @@ Die Befähigung, Fortpflanzungsverfahren nach dem Stand von Wissenschaft und Pra
 [^29]: Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6097).
 [^30]: Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6097).
 [^31]: SR 235.1
-[^32]: Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2012 (AS 2012 6097).
-[^33]: Fassung gemäss Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4681).
+[^32]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 90 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^33]: Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2012 (AS 2012 6097).
 [^34]: Fassung gemäss Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4681).
 [^35]: Fassung gemäss Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4681).
-[^36]: Aufgehoben durch Ziff. I der V vom 14. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4681).
-[^37]: SR 172.042.110
-[^38]: Die Änderung kann unter AS 2000 3068 konsultiert werden.
-[^39]: Fassung gemäss Ziff. I der V vom 21. Juni 2017, in Kraft seit 1. Sept. 2017 (AS 2017 3651).
-[^40]: Die Normen können beim Bundesamt für Gesundheit, Schwarzenburgstrasse 157, 3003 Bern, eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^41]: Abrufbar unter www.siwf.ch > Facharzttitel und Schwerpunkte > Gynäkologie und Geburtshilfe > Anhänge zum Weiterbildungsprogramm > Anhang 4 / Schwerpunkt Reproduktionsmedizin und gynäkologische Endokrinologie.
+[^36]: Fassung gemäss Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4681).
+[^37]: Aufgehoben durch Ziff. I der V vom 14. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4681).
+[^38]: SR 172.042.110
+[^39]: Die Änderung kann unter AS 2000 3068 konsultiert werden.
+[^40]: Fassung gemäss Ziff. I der V vom 21. Juni 2017, in Kraft seit 1. Sept. 2017 (AS 2017 3651).
+[^41]: Die Normen können beim Bundesamt für Gesundheit, Schwarzenburgstrasse 157, 3003 Bern, eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^42]: Abrufbar unter www.siwf.ch > Facharzttitel und Schwerpunkte > Gynäkologie und Geburtshilfe > Anhänge zum Weiterbildungsprogramm > Anhang 4 / Schwerpunkt Reproduktionsmedizin und gynäkologische Endokrinologie.
