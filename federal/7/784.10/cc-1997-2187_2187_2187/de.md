@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Fernmeldegesetz vom 30. April 1997 (FMG)"
 short: "FMG"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20210701-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Fernmeldegesetz
 
 (FMG)
 
-vom 30. April 1997 (Stand am 1. Juli 2021)
+vom 30. April 1997 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -54,8 +54,8 @@ In diesem Gesetz bedeuten:
 - c<sup>bis</sup>.[^8] *öffentlicher Telefondienst:*Fernmeldedienst zur Sprachübertragung in Echtzeit mittels eines oder mehrerer Adressierungselemente, die in einem nationalen oder internationalen Nummerierungsplan dafür vorgesehen sind;
 - c<sup>ter</sup>.[^9] *Mehrwertdienst:* Dienstleistung, die über einen Fernmeldedienst erbracht und den Kundinnen und Kunden von ihrer Anbieterin von Fernmeldediensten zusätzlich zu Fernmeldediensten in Rechnung gestellt wird;
 - d. *Fernmeldeanlagen:* Geräte, Leitungen oder Einrichtungen, die zur fernmeldetechnischen Übertragung von Informationen bestimmt sind oder benutzt werden;
-- d<sup>bis</sup>. und d<sup>ter</sup>.[^10] *...*
-- e.[^11] *Interkonnektion:* Herstellung des Zugangs durch die Verbindung der Anlagen und Dienste zweier Anbieterinnen von Fernmeldediensten, damit ein fernmeldetechnisches und logisches Zusammenwirken der verbundenen <br> Teile und Dienste sowie der Zugang zu Diensten Dritter ermöglicht wird;
+- d<sup>bis</sup>. und d<sup>ter</sup>.[^10] …
+- e.[^11] *Interkonnektion:* Herstellung des Zugangs durch die Verbindung der Anlagen und Dienste zweier Anbieterinnen von Fernmeldediensten, damit ein fernmeldetechnisches und logisches Zusammenwirken der verbundenen Teile und Dienste sowie der Zugang zu Diensten Dritter ermöglicht wird;
 - e<sup>bis</sup>.[^12] *Mietleitungen:* Bereitstellung von transparenten Übertragungskapazitäten über Punkt-zu-Punkt-Verbindungen;
 - e<sup>ter</sup>.[^13] *Kabelkanalisationen:*unterirdische Rohre, in welche die Leitungen zur fernmeldetechnischen Übertragung von Informationen eingezogen sind, einschliesslich der Zugangsschächte;
 - f.[^14] *Adressierungselement:* Abfolge von Ziffern, Buchstaben oder Zeichen oder andere Informationen zur Identifikation von Personen, Computerprozessen, Maschinen, Geräten oder Fernmeldeanlagen, die an einem fernmeldetechnischen Kommunikationsvorgang beteiligt sind;
@@ -122,7 +122,7 @@ Die Anbieterinnen von Fernmeldediensten müssen den Zugang zu Telefonie und Inte
 Marktbeherrschende Anbieterinnen von Fernmeldediensten müssen anderen Anbieterinnen auf transparente und nicht diskriminierende Weise zu kostenorientierten Preisen in folgenden Formen Zugang zu ihren Einrichtungen und Diensten gewähren:[^26]
 
 - a.[^27] den vollständig entbündelten Zugang zum Teilnehmeranschluss zur Nutzung des gesamten Frequenzspektrums der Doppelader-Metallleitung;
-- b. und c.[^28] ...
+- b. und c.[^28] …
 - d. die Interkonnektion;
 - e. Mietleitungen;
 - f. den Zugang zu den Kabelkanalisationen, sofern diese über eine ausreichende Kapazität verfügen.
@@ -236,19 +236,19 @@ Sie dürfen Informationen unterschiedlich übertragen, wenn dies erforderlich is
 
 ###### Art. 13a[^43] Datenbearbeitung
 
-<sup>1</sup> Die ComCom und das BAKOM können Personendaten, einschliesslich Daten über administrative oder strafrechtliche Verfolgungen und Sanktionen sowie Persönlichkeitsprofile, bearbeiten, sofern dies für die Erfüllung der ihnen durch die Fernmeldegesetzgebung auferlegten Aufgaben unerlässlich ist. Sie können hierzu ein Informationssystem benutzen.
+<sup>1</sup> Die Kommission und das Bundesamt können Personendaten, einschliesslich Daten über verwaltungs- oder strafrechtliche Verfolgungen und Sanktionen, bearbeiten, sofern dies zur Erfüllung der ihnen durch die Fernmeldegesetzgebung auferlegten Aufgaben unerlässlich ist.[^44] Sie können hierzu ein Informationssystem benutzen.
 
 <sup>2</sup> Sie treffen die für den Schutz und die Sicherheit der Daten bei der Bearbeitung, insbesondere bei der Übermittlung, nötigen technischen und organisatorischen Massnahmen.
 
 <sup>3</sup> Der Bundesrat kann ergänzende Bestimmungen erlassen, namentlich über die Organisation und den Betrieb des Informationssystems, über die Kategorien der zu bearbeitenden Daten, über die Zugriffs- und Bearbeitungsberechtigung, über die Aufbewahrungsdauer sowie über die Archivierung und Vernichtung der Daten.
 
-###### Art. 13b[^44] Amtshilfe
+###### Art. 13b[^45] Amtshilfe
 
-<sup>1</sup> Die ComCom und das BAKOM übermitteln anderen schweizerischen Behörden diejenigen Daten, die diese Behörden zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. Zu diesen Daten gehören auch die in Verwaltungs- oder Verwaltungsstrafverfahren beschafften besonders schützenswerten Personendaten und Persönlichkeitsprofile. Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern zugänglich gemacht.
+<sup>1</sup> Die ComCom und das BAKOM übermitteln anderen schweizerischen Behörden diejenigen Daten, die diese Behörden zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. Zu diesen Daten gehören auch die in Verwaltungs- oder Verwaltungsstrafverfahren beschafften besonders schützenswerten Personendaten.[^46] Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern zugänglich gemacht.
 
 <sup>2</sup>
 
-Unter Vorbehalt anders lautender internationaler Vereinbarungen dürfen die ComCom und das BAKOM ausländischen Aufsichtsbehörden im Fernmeldebereich Daten, einschliesslich in Verwaltungs- oder Verwaltungsstrafverfahren beschaffter besonders schützenswerter Personendaten und Persönlichkeitsprofile, nur übermitteln, sofern diese Behörden:
+Unter Vorbehalt anders lautender internationaler Vereinbarungen dürfen die Kommission und das Bundesamt ausländischen Aufsichtsbehörden im Fernmeldebereich Daten, einschliesslich in Verwaltungs- oder Verwaltungsstrafverfahren beschaffter besonders schützenswerter Personendaten, nur übermitteln, sofern diese Behörden:[^47]
 
 - a. solche Daten ausschliesslich zur Ausübung der Aufsicht über Anbieterinnen von Fernmeldediensten und zur Marktbeobachtung verwenden;
 - b. an das Amts- oder Berufsgeheimnis gebunden sind; und
@@ -256,17 +256,17 @@ Unter Vorbehalt anders lautender internationaler Vereinbarungen dürfen die ComC
 
 <sup>3</sup> Die ComCom und das BAKOM dürfen keine Daten an ausländische Strafbehörden weiterleiten, wenn die Rechtshilfe in Strafsachen ausgeschlossen ist. Die ComCom oder das BAKOM entscheidet im Einvernehmen mit dem Bundesamt für Justiz.
 
-<sup>4</sup> Schweizerische Behörden geben der ComCom und dem BAKOM kostenlos diejenigen Daten weiter, die für die Durchsetzung der Fernmeldegesetzgebung von Bedeutung sein können, einschliesslich besonders schützenswerter Personendaten und Persönlichkeitsprofile. Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern zugänglich gemacht.
+<sup>4</sup> Schweizerische Behörden geben der Kommission und dem Bundesamt kostenlos diejenigen Daten weiter, die für die Durchsetzung der Fernmeldegesetzgebung von Bedeutung sein können, einschliesslich besonders schützenswerter Personendaten.[^48] Die Daten werden einzeln, auf Listen oder auf elektronischen Datenträgern zugänglich gemacht.
 
-## 2. Abschnitt: Grundversorgungskonzession[^45]
+## 2. Abschnitt: Grundversorgungskonzession[^49]
 
-###### Art. 14[^46] Konzession
+###### Art. 14[^50] Konzession
 
 <sup>1</sup> Die ComCom stellt sicher, dass die Grundversorgung für alle Bevölkerungskreise in allen Teilen des Landes gewährleistet wird. Zu diesem Zweck erteilt sie periodisch eine oder mehrere Grundversorgungskonzessionen.
 
 <sup>2</sup> Die Konzession ist mit der Auflage verbunden, im Konzessionsgebiet alle oder bestimmte Dienste der Grundversorgung (Art. 16) allen Bevölkerungskreisen anzubieten.
 
-<sup>3</sup> Für die Erteilung der Konzession wird eine Ausschreibung durchgeführt. Das Verfahren folgt den Grundsätzen der Objektivität, der Nichtdiskriminierung und der Transparenz. Der Bundesrat regelt die Einzelheiten. Das öffentliche Beschaffungsrecht ist nicht anwendbar.[^47]
+<sup>3</sup> Für die Erteilung der Konzession wird eine Ausschreibung durchgeführt. Das Verfahren folgt den Grundsätzen der Objektivität, der Nichtdiskriminierung und der Transparenz. Der Bundesrat regelt die Einzelheiten. Das öffentliche Beschaffungsrecht ist nicht anwendbar.[^51]
 
 <sup>4</sup> Zeigt sich von vornherein, dass die Ausschreibung nicht unter Wettbewerbsbedingungen ablaufen kann, oder führt sie zu keinen geeigneten Bewerbungen, so kann die ComCom eine oder mehrere Anbieterinnen von Fernmeldediensten zur Grundversorgung heranziehen.
 
@@ -277,21 +277,21 @@ Unter Vorbehalt anders lautender internationaler Vereinbarungen dürfen die ComC
 Wer eine Grundversorgungskonzession erwerben will, muss:
 
 - a. über die notwendigen technischen Fähigkeiten verfügen;
-- b.[^48] glaubhaft darlegen, dass das Dienstleistungsangebot, insbesondere in finanzieller Hinsicht, und der Betrieb während der ganzen Konzessionsdauer <br> sichergestellt sind, und ausweisen, welche finanzielle Abgeltung nach Artikel 19 dafür beansprucht wird;
+- b.[^52] glaubhaft darlegen, dass das Dienstleistungsangebot, insbesondere in finanzieller Hinsicht, und der Betrieb während der ganzen Konzessionsdauer <br> sichergestellt sind, und ausweisen, welche finanzielle Abgeltung nach Artikel 19 dafür beansprucht wird;
 - c. dafür Gewähr bieten, dass er das anwendbare Recht, namentlich dieses Gesetz, seine Ausführungsbestimmungen sowie die Konzession einhält;
-- d.[^49] dafür Gewähr bieten, dass er die arbeitsrechtlichen Vorschriften einhält und die Arbeitsbedingungen der Branche gewährleistet.
+- d.[^53] dafür Gewähr bieten, dass er die arbeitsrechtlichen Vorschriften einhält und die Arbeitsbedingungen der Branche gewährleistet.
 
-###### Art. 16 Umfang der Grundversorgung[^50]
+###### Art. 16 Umfang der Grundversorgung[^54]
 
 <sup>1</sup>
 
-Die Konzessionärin der Grundversorgung erbringt in ihrem Konzessionsgebiet auf dem jeweils aktuellen Stand der Technik und nachfrageorientiert einen oder mehrere der folgenden Dienste:[^51]
+Die Konzessionärin der Grundversorgung erbringt in ihrem Konzessionsgebiet auf dem jeweils aktuellen Stand der Technik und nachfrageorientiert einen oder mehrere der folgenden Dienste:[^55]
 
-- a.[^52] den öffentlichen Telefondienst, nämlich die fernmeldetechnische Sprachübertragung in Echtzeit, einschliesslich der fernmeldetechnischen Übertragung von Daten mit Datenraten, wie sie über die Übertragungswege für Sprache geleitet werden können, sowie den Anschluss und die Zusatzdienste;
+- a.[^56] den öffentlichen Telefondienst, nämlich die fernmeldetechnische Sprachübertragung in Echtzeit, einschliesslich der fernmeldetechnischen Übertragung von Daten mit Datenraten, wie sie über die Übertragungswege für Sprache geleitet werden können, sowie den Anschluss und die Zusatzdienste;
 - b. den Zugang zu Notrufdiensten;
 - c. eine ausreichende Versorgung mit öffentlichen Sprechstellen;
-- d.[^53] den Zugang zu den schweizerischen Verzeichnissen der Teilnehmerinnen und Teilnehmer am öffentlichen Telefondienst; der Bundesrat kann vorsehen, dass eine Grundversorgungskonzessionärin ein Verzeichnis aller Kundinnen und Kunden von Diensten der Grundversorgung führt (Universalverzeichnis);
-- e.[^54] ....[^55]
+- d.[^57] den Zugang zu den schweizerischen Verzeichnissen der Teilnehmerinnen und Teilnehmer am öffentlichen Telefondienst; der Bundesrat kann vorsehen, dass eine Grundversorgungskonzessionärin ein Verzeichnis aller Kundinnen und Kunden von Diensten der Grundversorgung führt (Universalverzeichnis);
+- e.[^58] ….[^59]
 
 <sup>1bis</sup>
 
@@ -299,9 +299,9 @@ Die Dienste der Grundversorgung müssen so angeboten werden, dass Menschen mit B
 
 - a. die öffentlichen Sprechstellen den Bedürfnissen der sensorisch oder bewegungsbehinderten Menschen entsprechen;
 - b. für Hörbehinderte ein Dienst für die Vermittlung und Umsetzung der Mitteilungen zur Verfügung steht;
-- c. für Sehbehinderte ein Auskunftsdienst und ein Vermittlungsdienst zur Verfügung steht.[^56]
+- c. für Sehbehinderte ein Auskunftsdienst und ein Vermittlungsdienst zur Verfügung steht.[^60]
 
-<sup>2</sup> Der Bundesrat bestimmt die Einzelheiten. Er kann besondere Bestimmungen für Anschlüsse ausserhalb des Siedlungsgebietes vorsehen. Er kann diese Aufgaben dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) übertragen.[^57]
+<sup>2</sup> Der Bundesrat bestimmt die Einzelheiten. Er kann besondere Bestimmungen für Anschlüsse ausserhalb des Siedlungsgebietes vorsehen. Er kann diese Aufgaben dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) übertragen.[^61]
 
 <sup>3</sup> Der Bundesrat passt den Inhalt der Grundversorgung periodisch den gesellschaftlichen und wirtschaftlichen Bedürfnissen und dem Stand der Technik an.
 
@@ -311,9 +311,9 @@ Die Dienste der Grundversorgung müssen so angeboten werden, dass Menschen mit B
 
 <sup>2</sup> Der Bundesrat strebt distanzunabhängige Tarife an. Er legt periodisch für die Grundversorgung Preisobergrenzen fest. Diese Obergrenzen gelten einheitlich für das ganze Gebiet und richten sich nach der Entwicklung des Marktes.
 
-###### Art. 18[^58]
+###### Art. 18[^62]
 
-###### Art. 19[^59] Finanzielle Abgeltung
+###### Art. 19[^63] Finanzielle Abgeltung
 
 <sup>1</sup> Zeigt sich vor der Konzessionserteilung, dass die Kosten für die Erbringung der Grundversorgung in einem bestimmten Gebiet trotz effizienter Betriebsführung nicht gedeckt werden können, so hat die Konzessionärin Anspruch auf eine finanzielle Abgeltung.
 
@@ -321,19 +321,19 @@ Die Dienste der Grundversorgung müssen so angeboten werden, dass Menschen mit B
 
 <sup>3</sup> Der Bundesrat regelt die Einzelheiten.
 
-###### Art. 19a[^60] Übertragung und Änderung der Konzession
+###### Art. 19a[^64] Übertragung und Änderung der Konzession
 
 <sup>1</sup> Die Konzession kann nur mit der Genehmigung der ComCom ganz oder teilweise einem Dritten übertragen werden.
 
 <sup>2</sup> Für die Änderung der Konzession gilt Artikel 24*e*.
 
-###### Art. 19b[^61] Veröffentlichung durch das BAKOM
+###### Art. 19b[^65] Veröffentlichung durch das BAKOM
 
 Soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen, veröffentlicht das BAKOM den Namen und die Adresse der Konzessionärin, den Konzessionsgegenstand sowie die Rechte und Pflichten aus der Konzession.
 
-## 3. Abschnitt: Aus der Erbringung bestimmter Dienste abgeleitete Pflichten[^62]
+## 3. Abschnitt: Aus der Erbringung bestimmter Dienste abgeleitete Pflichten[^66]
 
-###### Art. 20[^63] Notrufdienst
+###### Art. 20[^67] Notrufdienst
 
 <sup>1</sup> Die Anbieterinnen des öffentlichen Telefondienstes müssen einen Dienst anbieten, der es den Benutzerinnen und Benutzern ermöglicht, bei Gefahr für Leib, Leben, Gesundheit oder Eigentum die zuständige Alarmzentrale zu erreichen (Notrufdienst).
 
@@ -341,7 +341,7 @@ Soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehe
 
 <sup>3</sup> Der Bundesrat kann die Pflicht zur Erbringung des Notrufdienstes auf weitere Fernmeldedienste ausdehnen, die öffentlich zugänglich sind und verbreitet genutzt werden.
 
-###### Art. 21[^64] Erhebung und Bereitstellung von Verzeichnisdaten
+###### Art. 21[^68] Erhebung und Bereitstellung von Verzeichnisdaten
 
 <sup>1</sup>
 
@@ -361,19 +361,19 @@ Die Anbieterinnen des öffentlichen Telefondienstes erheben und aktualisieren di
 
 <sup>6</sup> Der Bundesrat kann die Anwendung der Vorschriften dieses Artikels auf andere Fernmeldedienste ausdehnen, die öffentlich zugänglich sind und verbreitet genutzt werden.
 
-###### Art. 21a[^65] Interoperabilität
+###### Art. 21a[^69] Interoperabilität
 
-<sup>1</sup> Die Anbieterinnen des öffentlichen Telefondienstes müssen sicherstellen, dass alle Benutzerinnen und Benutzer miteinander kommunizieren können (Interoperabilität).[^66]
+<sup>1</sup> Die Anbieterinnen des öffentlichen Telefondienstes müssen sicherstellen, dass alle Benutzerinnen und Benutzer miteinander kommunizieren können (Interoperabilität).[^70]
 
-<sup>2</sup> Der Bundesrat kann die Verpflichtung nach Absatz 1 auf andere Fernmeldedienste ausdehnen, die öffentlich zugänglich sind und verbreitet genutzt werden.[^67] Er kann Schnittstellen für den Zugang zu den Diensten nach internationalen Normen vorschreiben. Das BAKOM erlässt die nötigen technischen und administrativen Vorschriften.
+<sup>2</sup> Der Bundesrat kann die Verpflichtung nach Absatz 1 auf andere Fernmeldedienste ausdehnen, die öffentlich zugänglich sind und verbreitet genutzt werden.[^71] Er kann Schnittstellen für den Zugang zu den Diensten nach internationalen Normen vorschreiben. Das BAKOM erlässt die nötigen technischen und administrativen Vorschriften.
 
-<sup>3</sup> Die zur Interoperabilität verpflichteten Anbieterinnen müssen die Interkonnektion auch anbieten, wenn sie nicht marktbeherrschend sind. Für Streitigkeiten über die Bedingungen der Interkonnektion gelten die Artikel 11*a* Absätze 1 und 3 sowie 11*b* sinngemäss.[^68] Der Bundesrat kann den zur Interoperabilität verpflichteten Anbieterinnen weitere Pflichten auferlegen.
+<sup>3</sup> Die zur Interoperabilität verpflichteten Anbieterinnen müssen die Interkonnektion auch anbieten, wenn sie nicht marktbeherrschend sind. Für Streitigkeiten über die Bedingungen der Interkonnektion gelten die Artikel 11*a* Absätze 1 und 3 sowie 11*b* sinngemäss.[^72] Der Bundesrat kann den zur Interoperabilität verpflichteten Anbieterinnen weitere Pflichten auferlegen.
 
-###### Art. 21b[^69]
+###### Art. 21b[^73]
 
 # 3. Kapitel: Funk
 
-###### Art. 22[^70] Nutzung des Funkfrequenzspektrums
+###### Art. 22[^74] Nutzung des Funkfrequenzspektrums
 
 <sup>1</sup> Das Funkfrequenzspektrum darf unter Einhaltung der Nutzungsvorschriften frei genutzt werden.
 
@@ -398,7 +398,7 @@ Einschränkungen nach Absatz 2 sieht er nur vor:
 
 <sup>5</sup> Er legt die Nutzungsvorschriften und die Voraussetzungen für die Erteilung der Fähigkeitszeugnisse fest.
 
-###### Art. 22a[^71] Funkkonzessionen für die Erbringung von Fernmeldediensten
+###### Art. 22a[^75] Funkkonzessionen für die Erbringung von Fernmeldediensten
 
 <sup>1</sup> Die ComCom erteilt die Konzessionen für die Nutzung des Funkfrequenzspektrums, das zur Erbringung von Fernmeldediensten dient.
 
@@ -414,16 +414,16 @@ Einschränkungen nach Absatz 2 sieht er nur vor:
 
 Wer eine Funkkonzession erwerben will, muss:
 
-- a.[^72] über die notwendigen technischen Fähigkeiten und, sofern für die Nutzung der entsprechenden Frequenzen vorgeschrieben (Art. 22 Abs. 2 Bst. c), über ein entsprechendes Fähigkeitszeugnis verfügen;
-- b.[^73] dafür Gewähr bieten, dass er das anwendbare Recht, namentlich dieses Gesetz, das RTVG[^74], die entsprechenden Ausführungsbestimmungen sowie die Konzession einhält.
+- a.[^76] über die notwendigen technischen Fähigkeiten und, sofern für die Nutzung der entsprechenden Frequenzen vorgeschrieben (Art. 22 Abs. 2 Bst. c), über ein entsprechendes Fähigkeitszeugnis verfügen;
+- b.[^77] dafür Gewähr bieten, dass er das anwendbare Recht, namentlich dieses Gesetz, das RTVG[^78], die entsprechenden Ausführungsbestimmungen sowie die Konzession einhält.
 
 <sup>2</sup> Soweit keine internationalen Verpflichtungen entgegenstehen, kann die Konzessionsbehörde nach ausländischem Recht organisierten Unternehmen die Konzession verweigern, wenn kein Gegenrecht gewährt wird.
 
 <sup>3</sup> Eine Funkkonzession wird nur erteilt, wenn gestützt auf den nationalen Frequenzzuweisungsplan genügend Frequenzen zur Verfügung stehen.
 
-<sup>4</sup> Die Erteilung einer Funkkonzession darf wirksamen Wettbewerb weder beseitigen noch erheblich beeinträchtigen, es sei denn, Gründe der wirtschaftlichen Effizienz rechtfertigten eine Ausnahme. Ist die Frage der Beseitigung oder der erheblichen Beeinträchtigung des wirksamen Wettbewerbs zu beurteilen, so konsultiert die Konzessionsbehörde die Wettbewerbskommission.[^75]
+<sup>4</sup> Die Erteilung einer Funkkonzession darf wirksamen Wettbewerb weder beseitigen noch erheblich beeinträchtigen, es sei denn, Gründe der wirtschaftlichen Effizienz rechtfertigten eine Ausnahme. Ist die Frage der Beseitigung oder der erheblichen Beeinträchtigung des wirksamen Wettbewerbs zu beurteilen, so konsultiert die Konzessionsbehörde die Wettbewerbskommission.[^79]
 
-###### Art. 24[^76] Verfahren zur Erteilung der Konzession
+###### Art. 24[^80] Verfahren zur Erteilung der Konzession
 
 <sup>1</sup> Der Bundesrat regelt das Verfahren zur Erteilung der Funkkonzessionen. Dieses folgt den Grundsätzen der Objektivität, der Nichtdiskriminierung und der Transparenz. Die von den Gesuchstellerinnen gemachten Angaben werden vertraulich behandelt.
 
@@ -431,7 +431,7 @@ Wer eine Funkkonzession erwerben will, muss:
 
 <sup>3</sup>
 
-Der Bundesrat kann für das erstinstanzliche Verfahren betreffend die öffentliche Ausschreibung und für das Beschwerdeverfahren insbesondere zur Beurteilung der Eingaben und zur Wahrung von Geschäftsgeheimnissen von den folgenden Bestimmungen des Bundesgesetzes vom 20. Dezember 1968[^77] über das Verwaltungsverfahren (VwVG) abweichen:
+Der Bundesrat kann für das erstinstanzliche Verfahren betreffend die öffentliche Ausschreibung und für das Beschwerdeverfahren insbesondere zur Beurteilung der Eingaben und zur Wahrung von Geschäftsgeheimnissen von den folgenden Bestimmungen des Bundesgesetzes vom 20. Dezember 1968[^81] über das Verwaltungsverfahren (VwVG) abweichen:
 
 - a. Feststellung des Sachverhalts (Art. 12 VwVG);
 - b. Mitwirkung der Parteien (Art. 13 VwVG);
@@ -441,17 +441,17 @@ Der Bundesrat kann für das erstinstanzliche Verfahren betreffend die öffentlic
 
 <sup>4</sup> Zwischenverfügungen im Verfahren betreffend die öffentliche Ausschreibung sind nicht selbstständig durch Beschwerde anfechtbar.
 
-###### Art. 24a[^78]
+###### Art. 24a[^82]
 
-###### Art. 24b[^79] Besondere Konzessionsvorschriften
+###### Art. 24b[^83] Besondere Konzessionsvorschriften
 
 Bestehen für einen bestimmten konzessionspflichtigen Sachverhalt keine Konzessionsvorschriften, so legt die Konzessionsbehörde diese im Einzelfall fest.
 
-###### Art. 24c[^80] Dauer der Konzession
+###### Art. 24c[^84] Dauer der Konzession
 
 Die Konzession wird auf bestimmte Zeit erteilt. Die Konzessionsbehörde legt die Dauer nach Art und Bedeutung der Konzession fest.
 
-###### Art. 24d[^81] Übertragung der Konzession und Zusammenarbeit zwischen Konzessionärinnen
+###### Art. 24d[^85] Übertragung der Konzession und Zusammenarbeit zwischen Konzessionärinnen
 
 <sup>1</sup> Konzessionen sind ganz oder teilweise übertragbar.
 
@@ -468,15 +468,15 @@ Die Konzession wird auf bestimmte Zeit erteilt. Die Konzessionsbehörde legt die
 
 <sup>5</sup> Nutzen Inhaberinnen von Konzessionen, die von der ComCom erteilt wurden, Bestandteile von Funknetzen gemeinsam, so müssen sie dies der ComCom vorgängig melden. Eine gemeinsame Frequenznutzung bedarf der Zustimmung nach Absatz 2.
 
-###### Art. 24e[^82] Änderung und Widerruf der Konzession
+###### Art. 24e[^86] Änderung und Widerruf der Konzession
 
 <sup>1</sup> Die Konzessionsbehörde kann die Konzession veränderten tatsächlichen oder rechtlichen Verhältnissen anpassen oder widerrufen, wenn die Änderung oder der Widerruf zur Wahrung wichtiger öffentlicher Interessen notwendig ist.
 
 <sup>2</sup> Die Konzessionärin wird angemessen entschädigt, wenn die übertragenen Rechte widerrufen oder wesentlich geschmälert werden.
 
-###### Art. 24f[^83] Auskunft durch das BAKOM
+###### Art. 24f[^87] Auskunft durch das BAKOM
 
-<sup>1</sup> Soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen, gibt das BAKOM Auskunft über Name und Adresse der Konzessionärin, den Konzessionsgegenstand, die Rechte und Pflichten aus der Konzession, die Frequenzzuteilungen sowie die Sendestandorte.[^84]
+<sup>1</sup> Soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen, gibt das BAKOM Auskunft über Name und Adresse der Konzessionärin, den Konzessionsgegenstand, die Rechte und Pflichten aus der Konzession, die Frequenzzuteilungen sowie die Sendestandorte.[^88]
 
 <sup>2</sup> Es kann diese Informationen veröffentlichen und im Abrufverfahren zugänglich machen, wenn hierfür ein öffentliches Interesse besteht.
 
@@ -484,11 +484,11 @@ Die Konzession wird auf bestimmte Zeit erteilt. Die Konzessionsbehörde legt die
 
 <sup>1</sup> Das BAKOM verwaltet das Frequenzspektrum sowie die schweizerischen Nutzungsrechte und Orbitalpositionen von Satelliten unter Beachtung der internationalen Vereinbarungen. Es ergreift die geeigneten Massnahmen zur Gewährleistung einer effizienten und störungsfreien Nutzung sowie zur Sicherung eines gleichberechtigten Zugangs zu diesen Gütern gestützt auf den nationalen Frequenzzuweisungsplan.
 
-<sup>1bis</sup> Es erlässt den nationalen Frequenzzuweisungsplan. Dabei trägt es in angemessener Weise den Frequenzbedürfnissen Rechnung, die sich aus den Aufgaben der Armee und des Zivilschutzes ergeben; es arbeitet mit der zuständigen Stelle der Armee zusammen.[^85]
+<sup>1bis</sup> Es erlässt den nationalen Frequenzzuweisungsplan. Dabei trägt es in angemessener Weise den Frequenzbedürfnissen Rechnung, die sich aus den Aufgaben der Armee und des Zivilschutzes ergeben; es arbeitet mit der zuständigen Stelle der Armee zusammen.[^89]
 
-<sup>2</sup> Der Bundesrat genehmigt den nationalen Frequenzzuweisungsplan.[^86]
+<sup>2</sup> Der Bundesrat genehmigt den nationalen Frequenzzuweisungsplan.[^90]
 
-<sup>3</sup> Er kann der Armee bei einem Truppenaufgebot für die Dauer des Einsatzes zusätzliche freie oder bereits konzessionierte Frequenzen zuteilen.[^87]
+<sup>3</sup> Er kann der Armee bei einem Truppenaufgebot für die Dauer des Einsatzes zusätzliche freie oder bereits konzessionierte Frequenzen zuteilen.[^91]
 
 ###### Art. 26 Technische Kontrolle
 
@@ -502,13 +502,13 @@ Die Konzession wird auf bestimmte Zeit erteilt. Die Konzessionsbehörde legt die
 
 <sup>5</sup> Besteht der begründete Verdacht, dass eine nach diesem Gesetz strafbare Handlung begangen wurde, so sind die zum Beweis geeigneten Aufzeichnungen der zuständigen Behörde zu übergeben. Jede andere Aufzeichnung ist unverzüglich zu vernichten.
 
-###### Art. 27[^88] Datenbearbeitung und Amtshilfe
+###### Art. 27[^92] Datenbearbeitung und Amtshilfe
 
 Die Artikel 13*a* und 13*b* über die Datenbearbeitung und die Amtshilfe sind anwendbar.
 
 # 4. Kapitel: Adressierungselemente
 
-###### Art. 28[^89] Verwaltung von Adressierungselementen
+###### Art. 28[^93] Verwaltung von Adressierungselementen
 
 <sup>1</sup> Das BAKOM verwaltet die Adressierungselemente, deren Verwaltung auf nationaler Ebene zu erfolgen hat. Es sorgt dafür, dass genügend Adressierungselemente vorhanden sind; dabei berücksichtigt es die technische Entwicklung und die internationale Harmonisierung.
 
@@ -530,7 +530,7 @@ Der Bundesrat erlässt Vorschriften über die Verwaltung von Adressierungselemen
 - d. die Unterzuteilung;
 - e. die Nummernportabilität.
 
-###### Art. 28a[^90] Übertragung der Verwaltung von Adressierungselementen an Dritte
+###### Art. 28a[^94] Übertragung der Verwaltung von Adressierungselementen an Dritte
 
 <sup>1</sup> Das BAKOM kann die Verwaltung bestimmter Adressierungselemente in besonderen Fällen Dritten übertragen.
 
@@ -540,7 +540,7 @@ Der Bundesrat erlässt Vorschriften über die Verwaltung von Adressierungselemen
 
 <sup>4</sup> Betreffend das Auswahlverfahren gilt Artikel 24 sinngemäss.
 
-###### Art. 28b[^91] Internet-Domains
+###### Art. 28b[^95] Internet-Domains
 
 Dieses Gesetz gilt für die folgenden Internet-Domains:
 
@@ -549,13 +549,13 @@ Dieses Gesetz gilt für die folgenden Internet-Domains:
 - c. die generischen Domains, für deren Verwaltung Personen mit Wohnsitz oder Sitz in der Schweiz zuständig sind;
 - d. die generischen Domains, die angesichts ihrer Bezeichnung von besonderer politischer, kultureller, geografischer oder religiöser Bedeutung für die Schweiz sind.
 
-###### Art. 28c[^92] Verwaltung der Internet-Domains: Zuständigkeit
+###### Art. 28c[^96] Verwaltung der Internet-Domains: Zuständigkeit
 
 <sup>1</sup> Das BAKOM verwaltet Internet-Domains, für deren Verwaltung der Bund zuständig ist.
 
-<sup>2</sup> Es kann gewerbliche Dienstleistungen gegenüber Dritten erbringen, soweit dies für die Verwaltung von Domain-Namen nötig ist und die Voraussetzungen nach Artikel 41*a* Absätze 2 und 3 des Finanzhaushaltsgesetzes vom 7. Oktober 2005[^93] erfüllt sind.
+<sup>2</sup> Es kann gewerbliche Dienstleistungen gegenüber Dritten erbringen, soweit dies für die Verwaltung von Domain-Namen nötig ist und die Voraussetzungen nach Artikel 41*a* Absätze 2 und 3 des Finanzhaushaltsgesetzes vom 7. Oktober 2005[^97] erfüllt sind.
 
-###### Art. 28d[^94] Verwaltung der Internet-Domains: Grundsätze
+###### Art. 28d[^98] Verwaltung der Internet-Domains: Grundsätze
 
 Die Verwaltung der Internet-Domains und der diesen untergeordneten Domain-Namen richtet sich nach den folgenden Grundsätzen:
 
@@ -563,7 +563,7 @@ Die Verwaltung der Internet-Domains und der diesen untergeordneten Domain-Namen 
 - b. Die Verwaltung erfolgt auf transparente und nicht diskriminierende Weise, wenn sie in den Zuständigkeitsbereich öffentlich-rechtlicher Körperschaften fällt.
 - c. Die Halterinnen und Halter sowie die Gesuchstellerinnen und Gesuchsteller von Domain-Namen werden vor der missbräuchlichen Nutzung ihrer Personendaten geschützt.
 
-###### Art. 28e[^95] Verwaltung der Internet-Domains: Modalitäten
+###### Art. 28e[^99] Verwaltung der Internet-Domains: Modalitäten
 
 Der Bundesrat regelt die Modalitäten der Verwaltung der Internet-Domains und der diesen untergeordneten Domain-Namen; dabei berücksichtigt er die Regeln, die auf internationaler Ebene angewendet werden. Er kann insbesondere:
 
@@ -578,44 +578,44 @@ Der Bundesrat regelt die Modalitäten der Verwaltung der Internet-Domains und de
 
 Die Inhaberinnen und Inhaber von Adressierungselementen sind verpflichtet, der zuständigen Behörde die zur Verwaltung der zugeteilten Adressierungselemente notwendigen Auskünfte zu erteilen.
 
-###### Art. 30[^96] Entschädigungsausschluss
+###### Art. 30[^100] Entschädigungsausschluss
 
 Änderungen der Nummerierungspläne oder der Vorschriften über die Verwaltung der Adressierungselemente durch die Behörden begründen keinen Anspruch auf Entschädigung.
 
-###### Art. 30a[^97] Datenbearbeitung und Amtshilfe
+###### Art. 30a[^101] Datenbearbeitung und Amtshilfe
 
 Die Artikel 13*a* und 13*b* über die Datenbearbeitung und die Amtshilfe sind anwendbar.
 
 # 5. Kapitel: Fernmeldeanlagen
 
-###### Art. 31[^98] Importieren, Anbieten, Bereitstellen auf dem Markt und Inbetriebnahme[^99]
+###### Art. 31[^102] Importieren, Anbieten, Bereitstellen auf dem Markt und Inbetriebnahme[^103]
 
-<sup>1</sup> Der Bundesrat kann technische Vorschriften über das Importieren, das Anbieten, das Bereitstellen auf dem Markt und die Inbetriebnahme von Fernmeldeanlagen festlegen, insbesondere hinsichtlich grundlegender fernmeldetechnischer Anforderungen sowie der Konformitätsbewertung, der Konformitätsbescheinigung, der Konformitätserklärung, der Kennzeichnung, der Anmeldung und der Nachweispflicht (Art. 3 des Bundesgesetzes vom 6. Oktober 1995[^100] über die technischen Handelshemmnisse).[^101]
+<sup>1</sup> Der Bundesrat kann technische Vorschriften über das Importieren, das Anbieten, das Bereitstellen auf dem Markt und die Inbetriebnahme von Fernmeldeanlagen festlegen, insbesondere hinsichtlich grundlegender fernmeldetechnischer Anforderungen sowie der Konformitätsbewertung, der Konformitätsbescheinigung, der Konformitätserklärung, der Kennzeichnung, der Anmeldung und der Nachweispflicht (Art. 3 des Bundesgesetzes vom 6. Oktober 1995[^104] über die technischen Handelshemmnisse).[^105]
 
 <sup>2</sup>
 
-Hat der Bundesrat die grundlegenden fernmeldetechnischen Anforderungen nach Absatz 1 festgelegt, so konkretisiert das BAKOM diese Anforderungen in der Regel, indem es:[^102]
+Hat der Bundesrat die grundlegenden fernmeldetechnischen Anforderungen nach Absatz 1 festgelegt, so konkretisiert das BAKOM diese Anforderungen in der Regel, indem es:[^106]
 
 - a. technische Normen bezeichnet, bei deren Einhaltung vermutet wird, dass auch die grundlegenden Anforderungen erfüllt sind; oder
-- b.[^103] technische Normen, Rechtsakte der Europäischen Union oder andere Festlegungen für verbindlich erklärt.
+- b.[^107] technische Normen, Rechtsakte der Europäischen Union oder andere Festlegungen für verbindlich erklärt.
 
 <sup>3</sup> Bei der Umsetzung von Absatz 2 berücksichtigt das BAKOM die internationalen Normen; Abweichungen bedürfen der Zustimmung des Staatssekretariats für Wirtschaft.
 
-<sup>3bis</sup> Das BAKOM kann technische Normen erarbeiten und veröffentlichen.[^104]
+<sup>3bis</sup> Das BAKOM kann technische Normen erarbeiten und veröffentlichen.[^108]
 
-<sup>4</sup> Hat der Bundesrat keine grundlegenden fernmeldetechnischen Anforderungen nach Absatz 1 festgelegt oder hat das BAKOM diese nicht nach Absatz 2 konkretisiert, so muss die Person, die eine Fernmeldeanlage anbietet, auf dem Markt bereitstellt[^105] oder in Betrieb nimmt, dafür sorgen, dass diese den anerkannten Regeln der Fernmeldetechnik entspricht. Als solche Regeln gelten in erster Linie die international harmonisierten technischen Normen. Wo solche fehlen, sind die technischen Spezifikationen des BAKOM und, soweit auch keine solchen bestehen, die nationalen Normen zu beachten.
+<sup>4</sup> Hat der Bundesrat keine grundlegenden fernmeldetechnischen Anforderungen nach Absatz 1 festgelegt oder hat das BAKOM diese nicht nach Absatz 2 konkretisiert, so muss die Person, die eine Fernmeldeanlage anbietet, auf dem Markt bereitstellt[^109] oder in Betrieb nimmt, dafür sorgen, dass diese den anerkannten Regeln der Fernmeldetechnik entspricht. Als solche Regeln gelten in erster Linie die international harmonisierten technischen Normen. Wo solche fehlen, sind die technischen Spezifikationen des BAKOM und, soweit auch keine solchen bestehen, die nationalen Normen zu beachten.
 
 <sup>5</sup> Wenn Gründe der fernmeldetechnischen Sicherheit es erfordern, kann das BAKOM vorschreiben, dass Fernmeldeanlagen nur an besonders befähigte Personen abgegeben werden dürfen. Es kann die Einzelheiten dieser Abgabe festlegen.
 
 ###### Art. 32 Erstellen und Betreiben
 
-Eine Fernmeldeanlage darf nur erstellt und betrieben werden, wenn sie zum Zeitpunkt ihres erstmaligen Bereitstellens auf dem Markt, Erstellens oder Inbetriebnehmens den dafür geltenden Vorschriften entsprach und in diesem Zustand erhalten wurde. Der Bundesrat kann Ausnahmen festlegen.[^106]
+Eine Fernmeldeanlage darf nur erstellt und betrieben werden, wenn sie zum Zeitpunkt ihres erstmaligen Bereitstellens auf dem Markt, Erstellens oder Inbetriebnehmens den dafür geltenden Vorschriften entsprach und in diesem Zustand erhalten wurde. Der Bundesrat kann Ausnahmen festlegen.[^110]
 
-###### Art. 32a[^107] Fernmeldeanlagen zur Wahrung der öffentlichen Sicherheit
+###### Art. 32a[^111] Fernmeldeanlagen zur Wahrung der öffentlichen Sicherheit
 
 Der Bundesrat regelt das Importieren, das Anbieten, das Bereitstellen auf dem Markt, die Inbetriebnahme, das Erstellen und das Betreiben von Fernmeldeanlagen, die von Behörden im Interesse der öffentlichen Sicherheit eingesetzt werden müssen.
 
-###### Art. 32b[^108] Verbot störender Anlagen und Vorrichtungen
+###### Art. 32b[^112] Verbot störender Anlagen und Vorrichtungen
 
 <sup>1</sup> Es ist verboten, Fernmeldeanlagen und andere Vorrichtungen, die dazu bestimmt sind, den Fernmeldeverkehr oder den Rundfunk zu stören oder zu verhindern, herzustellen, zu importieren, anzubieten, auf dem Markt bereitzustellen, zu besitzen, in Betrieb zu nehmen, zu erstellen oder zu betreiben.
 
@@ -623,23 +623,23 @@ Der Bundesrat regelt das Importieren, das Anbieten, das Bereitstellen auf dem Ma
 
 ###### Art. 33 Kontrolle
 
-<sup>1</sup> Um zu kontrollieren, ob die Vorschriften über das Importieren, das Anbieten, das Bereitstellen auf dem Markt, die Inbetriebnahme, das Erstellen oder das Betreiben von Fernmeldeanlagen eingehalten werden, kann das BAKOM zu den üblichen Arbeitszeiten die Räume betreten, in welchen sich die Anlagen befinden.[^109]
+<sup>1</sup> Um zu kontrollieren, ob die Vorschriften über das Importieren, das Anbieten, das Bereitstellen auf dem Markt, die Inbetriebnahme, das Erstellen oder das Betreiben von Fernmeldeanlagen eingehalten werden, kann das BAKOM zu den üblichen Arbeitszeiten die Räume betreten, in welchen sich die Anlagen befinden.[^113]
 
 <sup>2</sup> Der Bundesrat regelt das Zutrittsrecht zu Fernmeldeanlagen, die militärischen Geheimhaltungsvorschriften unterstehen.
 
-<sup>3</sup> Entspricht eine Fernmeldeanlage den Vorschriften nicht, so trifft das BAKOM die nötigen Massnahmen. Es kann insbesondere das Erstellen und das Betreiben sowie das Importieren, das Anbieten und das Bereitstellen auf dem Markt einschränken oder verbieten, die Herstellung des vorschriftsgemässen Zustandes oder den Rückruf anordnen oder die Anlage entschädigungslos beschlagnahmen.[^110]
+<sup>3</sup> Entspricht eine Fernmeldeanlage den Vorschriften nicht, so trifft das BAKOM die nötigen Massnahmen. Es kann insbesondere das Erstellen und das Betreiben sowie das Importieren, das Anbieten und das Bereitstellen auf dem Markt einschränken oder verbieten, die Herstellung des vorschriftsgemässen Zustandes oder den Rückruf anordnen oder die Anlage entschädigungslos beschlagnahmen.[^114]
 
-<sup>4</sup> Das BAKOM kann die Informationen über Massnahmen nach Absatz 3 veröffentlichen und sie im Abrufverfahren zugänglich machen, wenn hierfür ein öffentliches Interesse besteht.[^111]
+<sup>4</sup> Das BAKOM kann die Informationen über Massnahmen nach Absatz 3 veröffentlichen und sie im Abrufverfahren zugänglich machen, wenn hierfür ein öffentliches Interesse besteht.[^115]
 
-<sup>5</sup> Über laufende administrative oder strafrechtliche Verfolgungen darf es nur bei einem überwiegenden öffentlichen oder privaten Interesse Auskunft geben oder diese veröffentlichen oder im Abrufverfahren zugänglich machen.[^112]
+<sup>5</sup> Über laufende administrative oder strafrechtliche Verfolgungen darf es nur bei einem überwiegenden öffentlichen oder privaten Interesse Auskunft geben oder diese veröffentlichen oder im Abrufverfahren zugänglich machen.[^116]
 
-<sup>6</sup> Es kann sich an internationalen Datenbanken zum Informationsaustausch zwischen Marktüberwachungsbehörden beteiligen. Es darf darin nur Daten erfassen, deren Übermittlung an ausländische Behörden nach Artikel 13*b* zulässig wäre.[^113]
+<sup>6</sup> Es kann sich an internationalen Datenbanken zum Informationsaustausch zwischen Marktüberwachungsbehörden beteiligen. Es darf darin nur Daten erfassen, deren Übermittlung an ausländische Behörden nach Artikel 13*b* zulässig wäre.[^117]
 
 ###### Art. 34 Störung
 
-<sup>1</sup> Stört eine Fernmeldeanlage den Fernmeldeverkehr oder den Rundfunk, so kann das BAKOM die Betreiberin verpflichten, die Anlage auf eigene Kosten zu ändern oder den Betrieb einzustellen, auch wenn sie den Vorschriften über das Importieren, das Anbieten, das Bereitstellen auf dem Markt, die Inbetriebnahme, das Erstellen und das Betreiben entspricht.[^114]
+<sup>1</sup> Stört eine Fernmeldeanlage den Fernmeldeverkehr oder den Rundfunk, so kann das BAKOM die Betreiberin verpflichten, die Anlage auf eigene Kosten zu ändern oder den Betrieb einzustellen, auch wenn sie den Vorschriften über das Importieren, das Anbieten, das Bereitstellen auf dem Markt, die Inbetriebnahme, das Erstellen und das Betreiben entspricht.[^118]
 
-<sup>1bis</sup> Das Bundesamt kann das Anbieten und das Bereitstellen auf dem Markt von Funkanlagen einschränken oder verbieten, wenn diese Störungen von Anwendungen des Frequenzspektrums, die einen erhöhten Schutz erfordern, verursachen oder verursachen können. Dies gilt auch dann, wenn die Funkanlagen den Vorschriften über das Anbieten und das Bereitstellen auf dem Markt entsprechen.[^115]
+<sup>1bis</sup> Das Bundesamt kann das Anbieten und das Bereitstellen auf dem Markt von Funkanlagen einschränken oder verbieten, wenn diese Störungen von Anwendungen des Frequenzspektrums, die einen erhöhten Schutz erfordern, verursachen oder verursachen können. Dies gilt auch dann, wenn die Funkanlagen den Vorschriften über das Anbieten und das Bereitstellen auf dem Markt entsprechen.[^119]
 
 <sup>1ter</sup>
 
@@ -648,29 +648,29 @@ Der Bundesrat regelt, unter welchen Voraussetzungen die folgenden Behörden zu d
 - a. Polizei-, Strafverfolgungs- und Strafvollzugsbehörden: zur Gewährleistung der öffentlichen Sicherheit und der Strafrechtspflege;
 - b. Nachrichtendienst des Bundes: zur Gewährleistung des Schutzes und der Sicherheit seiner Mitarbeiterinnen und Mitarbeiter, Informationen und Einrichtungen;
 - c. Armee: zur Gewährleistung der Landesverteidigung;
-- d. die zuständigen Behörden: zur Durchführung von Notsuchen und Fahndungen nach verurteilten Personen.[^116]
+- d. die zuständigen Behörden: zur Durchführung von Notsuchen und Fahndungen nach verurteilten Personen.[^120]
 
-<sup>1quater</sup> Beeinträchtigen rechtmässige Störungen andere öffentliche Interessen oder Interessen Dritter übermässig, so wird Absatz 1 angewendet.[^117]
+<sup>1quater</sup> Beeinträchtigen rechtmässige Störungen andere öffentliche Interessen oder Interessen Dritter übermässig, so wird Absatz 1 angewendet.[^121]
 
-<sup>2</sup> Um den Ursprung von Störungen des Fernmeldeverkehrs und des Rundfunks zu bestimmen, ist dem BAKOM Zutritt zu allen Fernmeldeanlagen zu gewähren.[^118]
+<sup>2</sup> Um den Ursprung von Störungen des Fernmeldeverkehrs und des Rundfunks zu bestimmen, ist dem BAKOM Zutritt zu allen Fernmeldeanlagen zu gewähren.[^122]
 
-###### Art. 34a[^119] Datenbearbeitung und Amtshilfe
+###### Art. 34a[^123] Datenbearbeitung und Amtshilfe
 
 Die Artikel 13*a* und 13*b* über die Datenbearbeitung und die Amtshilfe sind auf die Artikel 31–34 anwendbar.
 
 ###### Art. 35 Inanspruchnahme von Grund und Boden
 
-<sup>1</sup> Die Eigentümerinnen und Eigentümer von Boden im Gemeingebrauch (wie Strassen, Fusswege, öffentliche Plätze, Flüsse, Seen sowie Ufer) sind verpflichtet, den Anbieterinnen von Fernmeldediensten die Benutzung dieses Bodens für Bau und Betrieb von Leitungen und öffentlichen Sprechstellen zu bewilligen, sofern diese Einrichtungen den Gemeingebrauch nicht beeinträchtigen.[^120]
+<sup>1</sup> Die Eigentümerinnen und Eigentümer von Boden im Gemeingebrauch (wie Strassen, Fusswege, öffentliche Plätze, Flüsse, Seen sowie Ufer) sind verpflichtet, den Anbieterinnen von Fernmeldediensten die Benutzung dieses Bodens für Bau und Betrieb von Leitungen und öffentlichen Sprechstellen zu bewilligen, sofern diese Einrichtungen den Gemeingebrauch nicht beeinträchtigen.[^124]
 
-<sup>2</sup> Anbieterinnen von Fernmeldediensten nehmen Rücksicht auf den Zweck und die Nutzung des in Anspruch genommenen Grundstücks und tragen die Kosten für die Wiederherstellung des ursprünglichen Zustandes.[^121] Sie sind verpflichtet, ihre Leitungen zu verlegen, wenn von der Grundeigentümerin oder vom Grundeigentümer eine Benützung des Grundstücks beabsichtigt ist, die sich mit der Leitungsführung nicht verträgt.
+<sup>2</sup> Anbieterinnen von Fernmeldediensten nehmen Rücksicht auf den Zweck und die Nutzung des in Anspruch genommenen Grundstücks und tragen die Kosten für die Wiederherstellung des ursprünglichen Zustandes.[^125] Sie sind verpflichtet, ihre Leitungen zu verlegen, wenn von der Grundeigentümerin oder vom Grundeigentümer eine Benützung des Grundstücks beabsichtigt ist, die sich mit der Leitungsführung nicht verträgt.
 
-<sup>3</sup> Der Bundesrat regelt die Einzelheiten, namentlich die Koordinationspflicht der Anbieterinnen sowie die Voraussetzungen für die Verlegung von Leitungen und öffentlichen Sprechstellen.[^122]
+<sup>3</sup> Der Bundesrat regelt die Einzelheiten, namentlich die Koordinationspflicht der Anbieterinnen sowie die Voraussetzungen für die Verlegung von Leitungen und öffentlichen Sprechstellen.[^126]
 
 <sup>4</sup> Die Bewilligung ist in einem einfachen und raschen Verfahren zu erteilen. Ausser kostendeckenden Gebühren darf eine Entschädigung für die Inanspruchnahme von Grund und Boden, soweit sie den Gemeingebrauch nicht beeinträchtigt, nicht verlangt werden.
 
-###### Art. 35a[^123] Weitere Anschlüsse
+###### Art. 35a[^127] Weitere Anschlüsse
 
-<sup>1</sup> Liegenschaftseigentümerinnen und -eigentümer müssen, soweit zumutbar, nebst dem Anschluss ihrer Wahl weitere Anschlüsse bis in die Wohnungen oder die Geschäftsräume dulden, wenn eine Anbieterin von Fernmeldediensten dies verlangt und die Kosten dafür übernimmt.[^124]
+<sup>1</sup> Liegenschaftseigentümerinnen und -eigentümer müssen, soweit zumutbar, nebst dem Anschluss ihrer Wahl weitere Anschlüsse bis in die Wohnungen oder die Geschäftsräume dulden, wenn eine Anbieterin von Fernmeldediensten dies verlangt und die Kosten dafür übernimmt.[^128]
 
 <sup>2</sup> Der Anschluss von Liegenschaften nach Massgabe kantonaler Erschliessungsbestimmungen bleibt vorbehalten.
 
@@ -679,11 +679,11 @@ Die Artikel 13*a* und 13*b* über die Datenbearbeitung und die Amtshilfe sind au
 Nutzungsentgelte dürfen nicht erhoben werden, wenn:
 
 - a. eine Mieterin oder ein Mieter oder eine Pächterin oder ein Pächter einen Neuanschluss von Anfang an nicht benutzen will;
-- b. der Anschluss gekündigt worden ist; die Fernmeldedienstanbieterin oder gegebenenfalls die Vermieterin oder der Vermieter sieht eine angemessene Kündigungsfrist vor.[^125]
+- b. der Anschluss gekündigt worden ist; die Fernmeldedienstanbieterin oder gegebenenfalls die Vermieterin oder der Vermieter sieht eine angemessene Kündigungsfrist vor.[^129]
 
-<sup>4</sup> Die Anbieterin von Fernmeldediensten oder die Vermieterin oder der Vermieter kann unbenutzte Anschlüsse versiegeln und die Versiegelung kontrollieren. Für die Versiegelung und die Entsiegelung dürfen keine Kosten in Rechnung gestellt werden.[^126]
+<sup>4</sup> Die Anbieterin von Fernmeldediensten oder die Vermieterin oder der Vermieter kann unbenutzte Anschlüsse versiegeln und die Versiegelung kontrollieren. Für die Versiegelung und die Entsiegelung dürfen keine Kosten in Rechnung gestellt werden.[^130]
 
-###### Art. 35b[^127] Zugang zum Gebäudeeinführungspunkt und Mitbenutzung gebäudeinterner Anlagen
+###### Art. 35b[^131] Zugang zum Gebäudeeinführungspunkt und Mitbenutzung gebäudeinterner Anlagen
 
 <sup>1</sup> Jede Anbieterin von Fernmeldediensten hat das Recht auf Zugang zum Gebäudeeinführungspunkt und auf Mitbenutzung der für die fernmeldetechnische Übertragung bestimmten gebäudeinternen Anlagen, soweit dies technisch vertretbar ist und keine anderen wichtigen Gründe für eine Verweigerung vorliegen.
 
@@ -697,23 +697,23 @@ Nutzungsentgelte dürfen nicht erhoben werden, wenn:
 
 ###### Art. 36 Enteignungs- und Mitbenutzungsrecht
 
-<sup>1</sup> Liegt die Erstellung einer Fernmeldeanlage im öffentlichen Interesse, so erteilt das UVEK[^128] das Enteignungsrecht. Das Verfahren richtet sich nach dem Enteignungsgesetz vom 20. Juni 1930[^129].
+<sup>1</sup> Liegt die Erstellung einer Fernmeldeanlage im öffentlichen Interesse, so erteilt das UVEK[^132] das Enteignungsrecht. Das Verfahren richtet sich nach dem Enteignungsgesetz vom 20. Juni 1930[^133].
 
-<sup>2</sup> Das BAKOM kann auf Antrag aus Gründen des öffentlichen Interesses, namentlich um den Anliegen der Raumplanung, des Landschafts-, Heimat-, Umwelt, Natur- und Tierschutzes oder technischen Schwierigkeiten Rechnung zu tragen, Anbieterinnen von Fernmeldediensten verpflichten, Dritten gegen angemessenes Entgelt die Mitbenutzung ihrer Fernmeldeanlagen und anderen Anlagen, wie Kabelkanäle und Sendestandorte, zu gestatten, wenn die Anlagen über ausreichende Kapazität verfügen.[^130]
+<sup>2</sup> Das BAKOM kann auf Antrag aus Gründen des öffentlichen Interesses, namentlich um den Anliegen der Raumplanung, des Landschafts-, Heimat-, Umwelt, Natur- und Tierschutzes oder technischen Schwierigkeiten Rechnung zu tragen, Anbieterinnen von Fernmeldediensten verpflichten, Dritten gegen angemessenes Entgelt die Mitbenutzung ihrer Fernmeldeanlagen und anderen Anlagen, wie Kabelkanäle und Sendestandorte, zu gestatten, wenn die Anlagen über ausreichende Kapazität verfügen.[^134]
 
-<sup>3</sup> Unter denselben Voraussetzungen kann das BAKOM Anbieterinnen von Fernmeldediensten verpflichten, Fernmeldeanlagen und andere Anlagen, wie Kabelkanäle und Sendestandorte, gemeinsam zu installieren und zu nutzen.[^131]
+<sup>3</sup> Unter denselben Voraussetzungen kann das BAKOM Anbieterinnen von Fernmeldediensten verpflichten, Fernmeldeanlagen und andere Anlagen, wie Kabelkanäle und Sendestandorte, gemeinsam zu installieren und zu nutzen.[^135]
 
-###### Art. 36a[^132] Schutz bestehender Leitungen
+###### Art. 36a[^136] Schutz bestehender Leitungen
 
 Im Eigentum der Anbieterinnen von Fernmeldediensten stehende Leitungen, die zum Zeitpunkt des Inkrafttretens der Änderung vom 22. März 2019 bestehen und sich in Kanalisationen befinden, die zum Zwecke der raumplanerischen Erschliessung erstellt wurden, dürfen nur aus wichtigen Gründen aus den Kanalisationen verwiesen werden. Den Anbieterinnen von Fernmeldediensten sind, wenn möglich, für ihre Leitungen alternative Kanalisationen anzubieten.
 
-###### Art. 37[^133] Eigentum an Leitungen
+###### Art. 37[^137] Eigentum an Leitungen
 
 <sup>1</sup> Leitungen zur fernmeldetechnischen Übertragung von Informationen und Kabelkanäle stehen im Eigentum der Anbieterinnen von Fernmeldediensten, die sie erstellt oder von Dritten erworben haben.
 
 <sup>2</sup> Grundeigentümerinnen und Grundeigentümer, die auf dem eigenen Grundstück die Leitung oder den Kabelkanal einer Anbieterin von Fernmeldediensten beschädigen, haften bei Vorsatz oder grober Fahrlässigkeit für den Schaden.
 
-###### Art. 37a[^134] Amateurfunk
+###### Art. 37a[^138] Amateurfunk
 
 <sup>1</sup> Die Behörden können für einfache Draht- und Stabantennen sowie für Antennen auf leichten Masten mit ähnlichem Erscheinungsbild wie Fahnenmasten ein vereinfachtes Bewilligungsverfahren vorsehen.
 
@@ -721,7 +721,7 @@ Im Eigentum der Anbieterinnen von Fernmeldediensten stehende Leitungen, die zum 
 
 # 6. Kapitel: Abgaben
 
-###### Art. 38[^135] Abgabe zur Finanzierung der Grundversorgung
+###### Art. 38[^139] Abgabe zur Finanzierung der Grundversorgung
 
 <sup>1</sup> Das BAKOM erhebt bei den Anbieterinnen von Fernmeldediensten eine Abgabe, deren Ertrag ausschliesslich zur Finanzierung der ungedeckten Kosten der Grundversorgung nach Artikel 16 und der Kosten für die Verwaltung des Finanzierungsmechanismus verwendet wird.
 
@@ -731,9 +731,9 @@ Im Eigentum der Anbieterinnen von Fernmeldediensten stehende Leitungen, die zum 
 
 <sup>4</sup> Er regelt die Einzelheiten der Bereitstellung der Informationen, die für die Aufteilung und Kontrolle der in Absatz 1 aufgeführten Kosten benötigt werden.
 
-###### Art. 39[^136] Konzessionsgebühren für Funkkonzessionen
+###### Art. 39[^140] Konzessionsgebühren für Funkkonzessionen
 
-<sup>1</sup> Die Konzessionsbehörde erhebt für Funkkonzessionen eine Konzessionsgebühr. Keine Konzessionsgebühr wird erhoben auf Funkkonzessionen zur Verbreitung von konzessionierten Radio- und Fernsehprogrammen nach dem RTVG[^137].[^138]
+<sup>1</sup> Die Konzessionsbehörde erhebt für Funkkonzessionen eine Konzessionsgebühr. Keine Konzessionsgebühr wird erhoben auf Funkkonzessionen zur Verbreitung von konzessionierten Radio- und Fernsehprogrammen nach dem RTVG[^141].[^142]
 
 <sup>2</sup>
 
@@ -744,9 +744,9 @@ Die Höhe der Funkkonzessionsgebühr bemisst sich nach:
 - c. der räumlichen Ausdehnung; und
 - d. der zeitlichen Nutzung.
 
-<sup>3</sup> Kann eine Frequenz neben der Verbreitung konzessionierter Radio- und Fernsehprogramme auch für die Übertragung anderer Radio- und Fernsehprogramme und Informationen genutzt werden, so wird dafür anteilsmässig eine Konzessionsgebühr erhoben.[^139]
+<sup>3</sup> Kann eine Frequenz neben der Verbreitung konzessionierter Radio- und Fernsehprogramme auch für die Übertragung anderer Radio- und Fernsehprogramme und Informationen genutzt werden, so wird dafür anteilsmässig eine Konzessionsgebühr erhoben.[^143]
 
-<sup>3bis</sup> Um die Einführung neuer Verbreitungstechnologien nach Artikel 58 RTVG zu begünstigen, oder zur Wahrung der Angebotsvielfalt in drahtlos-terrestrisch unterversorgten Gebieten, kann der Bundesrat die Konzessionsgebühr für die Verbreitung von Radio- und Fernsehprogrammen reduzieren.[^140]
+<sup>3bis</sup> Um die Einführung neuer Verbreitungstechnologien nach Artikel 58 RTVG zu begünstigen, oder zur Wahrung der Angebotsvielfalt in drahtlos-terrestrisch unterversorgten Gebieten, kann der Bundesrat die Konzessionsgebühr für die Verbreitung von Radio- und Fernsehprogrammen reduzieren.[^144]
 
 <sup>4</sup> Werden die Funkkonzessionen im Versteigerungsverfahren vergeben, so entspricht die Konzessionsgebühr dem angebotenen Betrag abzüglich der Verwaltungsgebühr für die Ausschreibung und die Erteilung der Funkkonzession. Die Konzessionsbehörde kann ein Mindestangebot festlegen.
 
@@ -756,28 +756,28 @@ Sofern keine Fernmeldedienste erbracht werden, kann der Bundesrat nach Massgabe 
 
 - a. Behörden sowie öffentlichrechtliche Körperschaften und Anstalten des Bundes, der Kantone und der Gemeinden, sofern sie das Frequenzspektrum nur für Aufgaben nutzen, die ausschliesslich ihnen zur Erfüllung übertragen wurden;
 - b. Unternehmen des öffentlichen Verkehrs;
-- c.[^141] die institutionellen Begünstigten von Vorrechten, Immunitäten und Erleichterungen nach Artikel 2 Absatz 1 Buchstaben a, b und d–l des Gaststaatgesetzes vom 22. Juni 2007[^142];
-- d.[^143] juristische Personen des Privatrechts, soweit sie öffentliche Aufgaben von Bund, Kantonen oder Gemeinden wahrnehmen.
+- c.[^145] die institutionellen Begünstigten von Vorrechten, Immunitäten und Erleichterungen nach Artikel 2 Absatz 1 Buchstaben a, b und d–l des Gaststaatgesetzes vom 22. Juni 2007[^146];
+- d.[^147] juristische Personen des Privatrechts, soweit sie öffentliche Aufgaben von Bund, Kantonen oder Gemeinden wahrnehmen.
 
-###### Art. 39a[^144] Finanzierung von begleitenden Massnahmen
+###### Art. 39a[^148] Finanzierung von begleitenden Massnahmen
 
 Der Bundesrat kann einen Teil des Erlöses aus den Konzessionsgebühren nach Artikel 39 für begleitende Massnahmen wie Forschung und Erhebungen im Zusammenhang mit funkbasierten Technologien verwenden.
 
-###### Art. 40[^145] Verwaltungsgebühren
+###### Art. 40[^149] Verwaltungsgebühren
 
 <sup>1</sup>
 
 Die zuständige Behörde erhebt kostendeckende Verwaltungsgebühren für ihre Verfügungen und Leistungen, insbesondere für:
 
-- a.[^146] die Aufsicht über die Anbieterinnen von Fernmeldediensten;
-- b.[^147] Entscheidungen über den Zugang, die Bereitstellung von Verzeichnisdaten, die Interoperabilität und die Mitbenutzung von Anlagen;
+- a.[^150] die Aufsicht über die Anbieterinnen von Fernmeldediensten;
+- b.[^151] Entscheidungen über den Zugang, die Bereitstellung von Verzeichnisdaten, die Interoperabilität und die Mitbenutzung von Anlagen;
 - c. die Schlichtung von Streitigkeiten zwischen Kundinnen oder Kunden und Anbieterinnen von Fernmelde- oder Mehrwertdiensten;
-- d.[^148] die Erteilung, Änderung und Aufhebung von Grundversorgungs- und Funkkonzessionen, die Aufsicht darüber sowie die Registrierung zur Frequenznutzung;
+- d.[^152] die Erteilung, Änderung und Aufhebung von Grundversorgungs- und Funkkonzessionen, die Aufsicht darüber sowie die Registrierung zur Frequenznutzung;
 - e. die Verwaltung und technische Kontrolle des Frequenzspektrums und der Orbitalpositionen von Satelliten;
 - f. die Verwaltung, die Zuteilung und den Widerruf von Adressierungselementen;
 - g. die Anmeldung und Kontrolle von Fernmeldeanlagen.
 
-<sup>1bis</sup> Keine Verwaltungsgebühren im Sinne von Absatz 1 Buchstaben d und e werden erhoben für Funkkonzessionen, die der Armee, dem Zivilschutz, dem Grenzwachtcorps, der Polizei, der Feuerwehr, den ausschliesslich im öffentlichen Interesse tätigen Schutz- und Rettungsdiensten sowie den zivilen Führungsstäben erteilt werden.[^149]
+<sup>1bis</sup> Keine Verwaltungsgebühren im Sinne von Absatz 1 Buchstaben d und e werden erhoben für Funkkonzessionen, die der Armee, dem Zivilschutz, dem Grenzwachtcorps, der Polizei, der Feuerwehr, den ausschliesslich im öffentlichen Interesse tätigen Schutz- und Rettungsdiensten sowie den zivilen Führungsstäben erteilt werden.[^153]
 
 <sup>2</sup> Betrifft eine Tätigkeit im Sinne von Absatz 1 Fernmeldedienste oder Funkkonzessionen, die ganz oder teilweise der Verbreitung von Radio- und Fernsehprogrammen dienen, so kann die Behörde der beschränkten wirtschaftlichen Leistungsfähigkeit des zugangsberechtigten Programmveranstalters Rechnung tragen, der durch die Gebühr mittelbar oder unmittelbar belastet wird.
 
@@ -785,7 +785,7 @@ Die zuständige Behörde erhebt kostendeckende Verwaltungsgebühren für ihre Ve
 
 <sup>4</sup> Das UVEK kann Preisobergrenzen festlegen, namentlich wenn das Preisniveau auf einem bestimmten Markt auf Missbräuche schliessen lässt.
 
-###### Art. 41[^150] Festlegung und Erhebung der Abgaben
+###### Art. 41[^154] Festlegung und Erhebung der Abgaben
 
 Der Bundesrat regelt die Abgabenerhebung; er legt die Einzelheiten der Finanzierung der Grundversorgung, die Funkkonzessionsgebühren und die Verwaltungsgebühren fest.
 
@@ -793,31 +793,31 @@ Der Bundesrat regelt die Abgabenerhebung; er legt die Einzelheiten der Finanzier
 
 Die für die Erhebung von Abgaben zuständige Behörde kann von Abgabepflichtigen eine angemessene Sicherheit verlangen.
 
-# 7. Kapitel: Fernmeldegeheimnis, Datenschutz sowie Kinder- und Jugendschutz[^151]
+# 7. Kapitel: Fernmeldegeheimnis, Datenschutz sowie Kinder- und Jugendschutz[^155]
 
 ###### Art. 43 Pflicht zur Geheimhaltung
 
 Wer mit fernmeldedienstlichen Aufgaben betraut ist oder betraut war, darf Dritten keine Angaben über den Fernmeldeverkehr von Teilnehmerinnen und Teilnehmern machen und niemandem Gelegenheit geben, solche Angaben weiterzugeben.
 
-###### Art. 44[^152]
+###### Art. 44[^156]
 
 ###### Art. 45 Auskunft
 
 <sup>1</sup> Die Kundin oder der Kunde kann von der Anbieterin von Fernmeldediensten Auskunft über die für die Rechnungsstellung verwendeten Daten verlangen, insbesondere über die Adressierungselemente, den Zeitpunkt der Verbindung und das geschuldete Entgelt.
 
-<sup>2</sup> Wer diese Daten zur Ermittlung missbräuchlich hergestellter Verbindungen oder unlauterer Massenwerbung benötigt, kann von der Anbieterin von Fernmeldediensten Auskunft über Namen und Adressen der anrufenden Anschlüsse verlangen.[^153]
+<sup>2</sup> Wer diese Daten zur Ermittlung missbräuchlich hergestellter Verbindungen oder unlauterer Massenwerbung benötigt, kann von der Anbieterin von Fernmeldediensten Auskunft über Namen und Adressen der anrufenden Anschlüsse verlangen.[^157]
 
-###### Art. 45a[^154] Unlautere Werbung[^155]
+###### Art. 45a[^158] Unlautere Werbung[^159]
 
-<sup>1</sup> Die Anbieterinnen von Fernmeldediensten bekämpfen unlautere Werbung nach Artikel 3 Absatz 1 Buchstaben o, u und v des Bundesgesetzes vom 19. Dezember 1986[^156] gegen den unlauteren Wettbewerb.[^157]
+<sup>1</sup> Die Anbieterinnen von Fernmeldediensten bekämpfen unlautere Werbung nach Artikel 3 Absatz 1 Buchstaben o, u und v des Bundesgesetzes vom 19. Dezember 1986[^160] gegen den unlauteren Wettbewerb.[^161]
 
 <sup>2</sup> Der Bundesrat kann die zur Bekämpfung geeigneten und erforderlichen Massnahmen bestimmen.
 
-###### Art. 45b[^158] Standortdaten
+###### Art. 45b[^162] Standortdaten
 
 Die Anbieterinnen von Fernmeldediensten dürfen Standortdaten von Kundinnen und Kunden nur für die Fernmeldedienste und ihre Abrechnung bearbeiten; für andere Dienste dürfen sie sie nur bearbeiten, wenn sie vorher die Einwilligung der Kundinnen und Kunden eingeholt haben, oder in anonymisierter Form.
 
-###### Art. 45c[^159] Daten auf fremden Geräten
+###### Art. 45c[^163] Daten auf fremden Geräten
 
 Das Bearbeiten von Daten auf fremden Geräten durch fernmeldetechnische Übertragung ist nur erlaubt:
 
@@ -828,17 +828,17 @@ Das Bearbeiten von Daten auf fremden Geräten durch fernmeldetechnische Übertra
 
 Der Bundesrat regelt insbesondere die Identifikation des anrufenden Anschlusses, die Anrufumleitung, die Verwendung von Daten über den Fernmeldeverkehr sowie die Sicherheit der Fernmeldedienste gegen unbefugte Abhörung und Eingriffe. Er trägt dabei dem Persönlichkeitsschutz der Teilnehmerinnen und Teilnehmer am Fernmeldeverkehr sowie den überwiegenden öffentlichen Interessen Rechnung.
 
-###### Art. 46a[^160] Kinder- und Jugendschutz
+###### Art. 46a[^164] Kinder- und Jugendschutz
 
 <sup>1</sup> Der Bundesrat kann Vorschriften zum Schutz von Kindern und Jugendlichen vor den Gefahren, die sich aus der Nutzung der Fernmeldedienste ergeben, erlassen. Insbesondere kann er die Anbieterinnen von Internetzugängen verpflichten, ihre Kundinnen und Kunden über die Möglichkeiten im Bereich des Kinder- und Jugendschutzes zu beraten.
 
-<sup>2</sup> Damit Informationen mit pornografischem Inhalt nach Artikel 197 Absätze 4 und 5 des Strafgesetzbuchs[^161] rasch und weltweit gelöscht werden, koordinieren das BAKOM, das Bundesamt für Polizei und die zuständigen Stellen in den Kantonen geeignete Massnahmen. Dazu können von Dritten betriebene Meldestellen sowie Behörden im Ausland beigezogen und unterstützt werden. Der Bundesrat regelt die Einzelheiten.
+<sup>2</sup> Damit Informationen mit pornografischem Inhalt nach Artikel 197 Absätze 4 und 5 des Strafgesetzbuchs[^165] rasch und weltweit gelöscht werden, koordinieren das BAKOM, das Bundesamt für Polizei und die zuständigen Stellen in den Kantonen geeignete Massnahmen. Dazu können von Dritten betriebene Meldestellen sowie Behörden im Ausland beigezogen und unterstützt werden. Der Bundesrat regelt die Einzelheiten.
 
 <sup>3</sup> Die Anbieterinnen von Fernmeldediensten unterdrücken die Informationen mit pornografischem Inhalt nach Artikel 197 Absätze 4 und 5 des Strafgesetzbuchs, auf die das Bundesamt für Polizei sie hinweist. Die Anbieterinnen von Fernmeldediensten melden dem Bundesamt für Polizei Verdachtsfälle über Informationen mit pornografischem Inhalt nach Artikel 197 Absätze 4 und 5 des Strafgesetzbuchs, auf die sie im Rahmen ihrer Tätigkeit zufällig gestossen sind oder auf die sie von Dritten schriftlich hingewiesen wurden.
 
 # 8. Kapitel: Wichtige Landesinteressen
 
-###### Art. 47[^162] Sicherheitskommunikation
+###### Art. 47[^166] Sicherheitskommunikation
 
 <sup>1</sup> Der Bundesrat bestimmt, welche Fernmeldedienste die Anbieterinnen von Fernmeldediensten zu erbringen haben, damit Armee, Zivilschutz, Grenzwachtkorps, Polizei, Feuerwehr, Schutz- und Rettungsdienste sowie zivile Führungsstäbe in allen Lagen ihre Aufgaben erfüllen können.
 
@@ -848,15 +848,15 @@ Der Bundesrat regelt insbesondere die Identifikation des anrufenden Anschlusses,
 
 <sup>4</sup> Er kann das notwendige Personal zum Dienst verpflichten, wenn eine ausserordentliche Lage dies erfordert.
 
-<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Militärgesetzes vom 3. Februar 1995[^163] über die Requisition und über die Verfügungsgewalt des Generals.
+<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Militärgesetzes vom 3. Februar 1995[^167] über die Requisition und über die Verfügungsgewalt des Generals.
 
 ###### Art. 48 Einschränkung des Fernmeldeverkehrs
 
-<sup>1</sup> Der Bundesrat kann die Überwachung, die Einschränkung oder die Unterbrechung des Fernmeldeverkehrs anordnen, wenn eine ausserordentliche Lage oder andere wichtige Landesinteressen es erfordern. Er regelt die Entschädigung für die Umsetzung dieser Massnahmen; dabei berücksichtigt er das Eigeninteresse der Beauftragten angemessen.[^164]
+<sup>1</sup> Der Bundesrat kann die Überwachung, die Einschränkung oder die Unterbrechung des Fernmeldeverkehrs anordnen, wenn eine ausserordentliche Lage oder andere wichtige Landesinteressen es erfordern. Er regelt die Entschädigung für die Umsetzung dieser Massnahmen; dabei berücksichtigt er das Eigeninteresse der Beauftragten angemessen.[^168]
 
 <sup>2</sup> Die Massnahmen nach Absatz 1 begründen weder einen Anspruch auf Schadenersatz noch auf Rückerstattung von Abgaben.
 
-###### Art. 48a[^165] Sicherheit
+###### Art. 48a[^169] Sicherheit
 
 <sup>1</sup> Die Anbieterinnen von Fernmeldediensten bekämpfen die unbefugte Manipulation von Fernmeldeanlagen durch fernmeldetechnische Übertragungen. Sie sind berechtigt, zum Schutz der Anlagen Verbindungen umzuleiten oder zu verhindern sowie Informationen zu unterdrücken.
 
@@ -877,37 +877,37 @@ Zum Schutz vor Gefahren, zur Vermeidung von Schäden und zur Minimierung von Ris
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer fernmeldedienstliche Aufgaben erfüllt und dabei:[^166]
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer fernmeldedienstliche Aufgaben erfüllt und dabei:[^170]
 
 - a. Informationen fälscht oder unterdrückt;
 - b. jemandem Gelegenheit gibt, Informationen zu fälschen oder zu unterdrücken.
 
-<sup>2</sup> Wer eine mit fernmeldedienstlichen Aufgaben betraute Person durch Täuschung veranlasst, Informationen zu fälschen oder zu unterdrücken, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^167]
+<sup>2</sup> Wer eine mit fernmeldedienstlichen Aufgaben betraute Person durch Täuschung veranlasst, Informationen zu fälschen oder zu unterdrücken, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^171]
 
 ###### Art. 50 Unbefugtes Verwerten von Informationen
 
-Wer mit einer Fernmeldeanlage nichtöffentliche Informationen empfängt, die nicht für sie oder ihn bestimmt sind und sie unbefugt verwendet oder Dritten bekannt gibt, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.[^168]
+Wer mit einer Fernmeldeanlage nichtöffentliche Informationen empfängt, die nicht für sie oder ihn bestimmt sind und sie unbefugt verwendet oder Dritten bekannt gibt, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.[^172]
 
-###### Art. 51[^169]
+###### Art. 51[^173]
 
 ###### Art. 52 Übertretungen
 
 <sup>1</sup>
 
-Mit Busse bis zu 100 000 Franken wird bestraft, wer:[^170]
+Mit Busse bis zu 100 000 Franken wird bestraft, wer:[^174]
 
-- a.[^171] ...
-- b.[^172]
+- a.[^175] …
+- b.[^176]
   das Frequenzspektrum benutzt:
   - 1. ohne die erforderliche Konzession,
   - 2. ohne die erforderliche vorgängige Meldung,
   - 3. ohne Inhaberin oder Inhaber des erforderlichen Fähigkeitszeugnisses zu sein, oder
   - 4. im Widerspruch zu den Nutzungsvorschriften oder zur Konzession;
-- c.[^173] Adressierungselemente, die auf nationaler Ebene verwaltet werden, in Betrieb nimmt, ohne dazu berechtigt zu sein;
-- d.[^174] Fernmeldeanlagen, die den Vorschriften nicht entsprechen, importiert, anbietet, auf dem Markt bereitstellt oder in Betrieb nimmt;
+- c.[^177] Adressierungselemente, die auf nationaler Ebene verwaltet werden, in Betrieb nimmt, ohne dazu berechtigt zu sein;
+- d.[^178] Fernmeldeanlagen, die den Vorschriften nicht entsprechen, importiert, anbietet, auf dem Markt bereitstellt oder in Betrieb nimmt;
 - e. Fernmeldeanlagen, die den Vorschriften nicht entsprechen, erstellt oder betreibt;
 - f. Fernmeldeanlagen an unbefugte Personen abgibt;
-- g.[^175] Fernmeldeanlagen oder andere Vorrichtungen, die dazu bestimmt sind, den Fernmeldeverkehr oder den Rundfunk zu stören oder zu verhindern, herstellt, importiert, anbietet, auf dem Markt bereitstellt, besitzt, in Betrieb nimmt, erstellt oder betreibt.
+- g.[^179] Fernmeldeanlagen oder andere Vorrichtungen, die dazu bestimmt sind, den Fernmeldeverkehr oder den Rundfunk zu stören oder zu verhindern, herstellt, importiert, anbietet, auf dem Markt bereitstellt, besitzt, in Betrieb nimmt, erstellt oder betreibt.
 
 <sup>2</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 50 000 Franken.
 
@@ -917,11 +917,11 @@ Wer vorsätzlich oder fahrlässig gegen eine andere Bestimmung des Fernmelderech
 
 ###### Art. 54 Andere Strafbestimmungen
 
-Die Artikel 14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^176] sind anwendbar.
+Die Artikel 14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^180] sind anwendbar.
 
 ###### Art. 55 Zuständigkeit
 
-<sup>1</sup> Die Widerhandlungen nach den Artikeln 52–54 werden vom UVEK nach den Vorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^177] verfolgt und beurteilt.
+<sup>1</sup> Die Widerhandlungen nach den Artikeln 52–54 werden vom UVEK nach den Vorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^181] verfolgt und beurteilt.
 
 <sup>2</sup> Das UVEK kann die Verfolgung und Beurteilung von Widerhandlungen sowie den Vollzug der Entscheide dem BAKOM übertragen.
 
@@ -945,19 +945,19 @@ Die Artikel 14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^176] 
 
 # 11. Kapitel: Aufsicht und Rechtsschutz
 
-###### Art. 58[^178] Aufsicht
+###### Art. 58[^182] Aufsicht
 
 <sup>1</sup> Das BAKOM wacht darüber, dass das internationale Fernmelderecht, dieses Gesetz, die Ausführungsvorschriften und die Konzessionen eingehalten werden. Es kann einzelne Aufsichtsaufgaben privatrechtlichen Organisationen übertragen und mit ihnen zusammenarbeiten.
 
 <sup>2</sup>
 
-Stellt das BAKOM eine Rechtsverletzung fest, so kann es:[^179]
+Stellt das BAKOM eine Rechtsverletzung fest, so kann es:[^183]
 
 - a. von der für die Verletzung verantwortlichen juristischen oder natürlichen Person verlangen, den Mangel zu beheben oder Massnahmen zu treffen, damit die Verletzung sich nicht wiederholt; die für die Verletzung verantwortliche Person muss dem BAKOM mitteilen, was sie unternommen hat;
 - b. von der für die Verletzung verantwortlichen juristischen oder natürlichen Person verlangen, die Einnahmen, die sie bei der Rechtsverletzung erzielt hat, an den Bund abzuliefern;
 - c. die Konzession durch Auflagen ergänzen;
 - d. die Konzession einschränken, suspendieren, widerrufen oder entziehen oder die Tätigkeit der für die Verletzung verantwortlichen juristischen oder natürlichen Person einschränken, suspendieren oder ganz verbieten;
-- e.[^180] der Inhaberin oder dem Inhaber das Fähigkeitszeugnis entziehen oder ihr <br> oder ihm Auflagen machen.
+- e.[^184] der Inhaberin oder dem Inhaber das Fähigkeitszeugnis entziehen oder ihr <br> oder ihm Auflagen machen.
 
 <sup>3</sup> Das BAKOM entzieht die Konzession, wenn wesentliche Voraussetzungen zu ihrer Erteilung nicht mehr erfüllt sind.
 
@@ -967,9 +967,9 @@ Stellt das BAKOM eine Rechtsverletzung fest, so kann es:[^179]
 
 ###### Art. 59 Auskunftspflicht
 
-<sup>1</sup> Die diesem Gesetz unterstellten Personen sind verpflichtet, der zuständigen Behörde die Auskünfte zu erteilen, die für den Vollzug und die Evaluation notwendig sind.[^181]
+<sup>1</sup> Die diesem Gesetz unterstellten Personen sind verpflichtet, der zuständigen Behörde die Auskünfte zu erteilen, die für den Vollzug und die Evaluation notwendig sind.[^185]
 
-<sup>2</sup> Sie haben dem BAKOM regelmässig die zur Erstellung einer amtlichen Fernmeldestatistik erforderlichen Angaben einzureichen.[^182]
+<sup>2</sup> Sie haben dem BAKOM regelmässig die zur Erstellung einer amtlichen Fernmeldestatistik erforderlichen Angaben einzureichen.[^186]
 
 <sup>2bis</sup>
 
@@ -978,13 +978,13 @@ Zu statistischen Zwecken gesammelte oder eingereichte Daten dürfen nur zu ander
 - a. ein Bundesgesetz dies ausdrücklich erlaubt;
 - b. die betroffene Person schriftlich zustimmt;
 - c. dies der Evaluation des Fernmelderechts dient; oder
-- d. dies als Grundlage für notwendige regulierende Entscheide dient.[^183]
+- d. dies als Grundlage für notwendige regulierende Entscheide dient.[^187]
 
-<sup>2ter</sup> Das BAKOM kann die Marktanteile veröffentlichen.[^184]
+<sup>2ter</sup> Das BAKOM kann die Marktanteile veröffentlichen.[^188]
 
 <sup>3</sup> Der Bundesrat regelt die Einzelheiten.
 
-###### Art. 60[^185] Verwaltungssanktionen
+###### Art. 60[^189] Verwaltungssanktionen
 
 <sup>1</sup> Verstösst ein Unternehmen gegen anwendbares Recht, die Konzession oder eine rechtskräftige Verfügung, so kann es mit einem Betrag von bis zu 10 Prozent des in den letzten drei Geschäftsjahren durchschnittlich in der Schweiz erzielten Umsatzes belastet werden.
 
@@ -992,7 +992,7 @@ Zu statistischen Zwecken gesammelte oder eingereichte Daten dürfen nur zu ander
 
 <sup>3</sup> Bei der Bemessung der Sanktion berücksichtigt die zuständige Behörde insbesondere die Schwere des Verstosses und die finanziellen Verhältnisse des Unternehmens.
 
-###### Art. 61[^186]
+###### Art. 61[^190]
 
 # 12. Kapitel: Schlussbestimmungen
 
@@ -1004,37 +1004,37 @@ Zu statistischen Zwecken gesammelte oder eingereichte Daten dürfen nur zu ander
 
 <sup>2</sup> Der Bundesrat kann den Erlass der notwendigen administrativen und technischen Vorschriften dem BAKOM übertragen.
 
-###### Art. 63[^187]
+###### Art. 63[^191]
 
-###### Art. 64 Internationale Zusammenarbeit und Vereinbarungen[^188]
+###### Art. 64 Internationale Zusammenarbeit und Vereinbarungen[^192]
 
 <sup>1</sup> Der Bundesrat kann internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
 
 <sup>2</sup> Für internationale Vereinbarungen technischen oder administrativen Inhalts kann er diese Befugnis dem BAKOM übertragen.
 
-<sup>3</sup> Die ComCom nimmt die in ihrem Zuständigkeitsbereich liegenden Aufgaben im internationalen Bereich wahr und vertritt die Schweiz in den entsprechenden internationalen Organisationen.[^189]
+<sup>3</sup> Die ComCom nimmt die in ihrem Zuständigkeitsbereich liegenden Aufgaben im internationalen Bereich wahr und vertritt die Schweiz in den entsprechenden internationalen Organisationen.[^193]
 
-<sup>4</sup> Das BAKOM vertritt die Interessen der Schweiz in internationalen Foren und Organisationen, namentlich auch im Bereich der Internet-Gouvernanz.[^190]
+<sup>4</sup> Das BAKOM vertritt die Interessen der Schweiz in internationalen Foren und Organisationen, namentlich auch im Bereich der Internet-Gouvernanz.[^194]
 
-<sup>5</sup> Zur Stärkung der Schweizer Interessenvertretung kann das BAKOM in seinem Aufgabenbereich Organisationen auf Gesuch hin Finanzhilfen gewähren, die nicht im Rahmen von internationalen Vereinbarungen nach den Absätzen 1 und 2 gewährt werden.[^191]
+<sup>5</sup> Zur Stärkung der Schweizer Interessenvertretung kann das BAKOM in seinem Aufgabenbereich Organisationen auf Gesuch hin Finanzhilfen gewähren, die nicht im Rahmen von internationalen Vereinbarungen nach den Absätzen 1 und 2 gewährt werden.[^195]
 
-<sup>6</sup> Die Bemessung der Finanzhilfe richtet sich nach der Bedeutung der Organisation, des Projekts oder der Massnahme für die Interessenvertretung der Schweiz sowie nach den übrigen Finanzierungsmöglichkeiten der Empfängerin oder des Empfängers. Die Finanzhilfe beträgt höchstens 66 Prozent der Gesamtkosten der geförderten Leistung.[^192]
+<sup>6</sup> Die Bemessung der Finanzhilfe richtet sich nach der Bedeutung der Organisation, des Projekts oder der Massnahme für die Interessenvertretung der Schweiz sowie nach den übrigen Finanzierungsmöglichkeiten der Empfängerin oder des Empfängers. Die Finanzhilfe beträgt höchstens 66 Prozent der Gesamtkosten der geförderten Leistung.[^196]
 
 ###### Art. 65 Aufhebung bisherigen Rechts
 
-Das Fernmeldegesetz vom 21. Juni 1991[^193] wird aufgehoben.
+Das Fernmeldegesetz vom 21. Juni 1991[^197] wird aufgehoben.
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
-###### Art. 66–68[^194]
+###### Art. 66–68[^198]
 
-###### Art. 68a[^195] Übergangsbestimmungen zur Änderung vom 24. März 2006
+###### Art. 68a[^199] Übergangsbestimmungen zur Änderung vom 24. März 2006
 
 <sup>1</sup> Die beim Inkrafttreten der Änderung vom 24. März 2006 im Rahmen einer Fernmeldedienstkonzession angebotenen Dienste gelten als gemeldet im Sinne von Artikel 4 Absatz 1. Die Funkkonzessionen, die zu den aufgehobenen Fernmeldedienstekonzessionen gehören, bleiben gültig und übernehmen die mit diesen verbundenen Auflagen und Bedingungen.
 
 <sup>2</sup> Für die Grundversorgungskonzession nach altem Recht gelten bis zum Ablauf ihrer Dauer die bisherigen Bestimmungen.
 
-###### Art. 69[^196]
+###### Art. 69[^200]
 
 ## 3. Abschnitt: Referendum und Inkrafttreten
 
@@ -1044,15 +1044,15 @@ Das Fernmeldegesetz vom 21. Juni 1991[^193] wird aufgehoben.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-<sup>3</sup> ...[^197]
+<sup>3</sup> …[^201]
 
-Datum des Inkrafttretens:[^198] <br>Art. 56, 57, 64, 67, 68 am 20. Oktober 1997 <br>alle übrigen Bestimmungen am 1. Januar 1998
+Datum des Inkrafttretens:[^202] <br>Art. 56, 57, 64, 67, 68 am 20. Oktober 1997 <br>alle übrigen Bestimmungen am 1. Januar 1998
 
 Anhang
 
 # Änderung bisherigen Rechts
 
-...[^199]
+…[^203]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
@@ -1097,159 +1097,163 @@ Anhang
 [^41]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^42]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
 [^43]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^44]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^45]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^46]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^47]: Vierter Satz eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^48]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^44]: Fassung gemäss Anhang 1 Ziff. II 68 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^45]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^46]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 68 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^47]: Fassung gemäss Anhang 1 Ziff. II 68 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^48]: Fassung gemäss Anhang 1 Ziff. II 68 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^49]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
 [^50]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^51]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^51]: Vierter Satz eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^52]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
 [^53]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^54]: Aufgehoben durch Anhang Ziff. 5 des Behindertengleichstellungsgesetzes vom 13. Dez. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 4487; BBl 2001 1715).
-[^55]: Die Liste ist nicht mehr aktuell. Siehe heute: Abs. 3 sowie Art. 15 der V vom 9. März 2007 über Fernmeldedienste (SR 784.101.1).
-[^56]: Eingefügt durch Anhang Ziff. 5 des Behindertengleichstellungsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 4487; BBl 2001 1715).
-[^57]: Fassung des dritten Satzes gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^58]: Aufgehoben durch Ziff. I des BG vom 24. März 2006, mit Wirkung seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^59]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^60]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^61]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^62]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^63]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^64]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^54]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^55]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^56]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^57]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^58]: Aufgehoben durch Anhang Ziff. 5 des Behindertengleichstellungsgesetzes vom 13. Dez. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 4487; BBl 2001 1715).
+[^59]: Die Liste ist nicht mehr aktuell. Siehe heute: Abs. 3 sowie Art. 15 der V vom 9. März 2007 über Fernmeldedienste (SR 784.101.1).
+[^60]: Eingefügt durch Anhang Ziff. 5 des Behindertengleichstellungsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 4487; BBl 2001 1715).
+[^61]: Fassung des dritten Satzes gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^62]: Aufgehoben durch Ziff. I des BG vom 24. März 2006, mit Wirkung seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^63]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^64]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^65]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^66]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^66]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
 [^67]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^68]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^69]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Aufgehoben durch Ziff. I des BG vom 22. März 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^68]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^69]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
 [^70]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^71]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^72]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^73]: Fassung gemäss Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen, in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
-[^74]: SR 784.40
-[^75]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^71]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^72]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^73]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Aufgehoben durch Ziff. I des BG vom 22. März 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^74]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^75]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^76]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^77]: SR 172.021
-[^78]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Aufgehoben durch Ziff. I des BG vom 22. März 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^79]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^80]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^81]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^82]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^77]: Fassung gemäss Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen, in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
+[^78]: SR 784.40
+[^79]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^80]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^81]: SR 172.021
+[^82]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Aufgehoben durch Ziff. I des BG vom 22. März 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^83]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^84]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^85]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^86]: Fassung gemäss Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen, in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
-[^87]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^88]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^89]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^90]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^84]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^85]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^86]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^87]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^88]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^89]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^90]: Fassung gemäss Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen, in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
 [^91]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^92]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^93]: SR 611.0
+[^92]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^93]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^94]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^95]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^96]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^97]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^98]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^99]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^100]: SR 946.51
-[^101]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^102]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^96]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^97]: SR 611.0
+[^98]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^99]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^100]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^101]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^102]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
 [^103]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^104]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^105]: Ausdruck gemäss Anhang Ziff. 4 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133). Die Änderung wurde im ganzen Text berücksichtigt.
-[^106]: Zweiter Satz eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^107]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^108]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
-[^109]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^110]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^111]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^112]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^113]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^104]: SR 946.51
+[^105]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^106]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^107]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^108]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^109]: Ausdruck gemäss Anhang Ziff. 4 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133). Die Änderung wurde im ganzen Text berücksichtigt.
+[^110]: Zweiter Satz eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^111]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^112]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
+[^113]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^114]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^115]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Anhang Ziff. 2 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
-[^116]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^117]: Eingefügt durch Anhang Ziff. II 13 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^115]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^116]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^117]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^118]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^119]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^120]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^121]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^122]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^123]: Eingefügt durch Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen, in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
-[^124]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^125]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^126]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^127]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^128]: Ausdruck gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^129]: SR 711
-[^130]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^131]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^132]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^133]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^134]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^135]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^136]: Fassung gemäss Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen, in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
-[^137]: SR 784.40
-[^138]: Fassung gemäss Anhang Ziff. 4 des BG vom vom 26. Sept. 2014, in Kraft seit 1. Dez. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
-[^139]: Fassung gemäss Anhang Ziff. 4 des BG vom vom 26. Sept. 2014, in Kraft seit 1. Dez. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
-[^140]: Eingefügt durch Anhang Ziff. 4 des BG vom vom 26. Sept. 2014, in Kraft seit 1. Dez. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
-[^141]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^142]: SR 192.12
-[^143]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^144]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^145]: Fassung gemäss Art. 106 Ziff. 2 des BG vom 24. März 2006 über Radio und Fernsehen, in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
-[^146]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^119]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Anhang Ziff. 2 des BG vom 12. Juni 2009, in Kraft seit 1. Juli 2010 (AS 2010 2617; BBl 2008 7275).
+[^120]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^121]: Eingefügt durch Anhang Ziff. II 13 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^122]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^123]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^124]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^125]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^126]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^127]: Eingefügt durch Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen, in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
+[^128]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^129]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^130]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^131]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^132]: Ausdruck gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^133]: SR 711
+[^134]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^135]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^136]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^137]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^138]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^139]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^140]: Fassung gemäss Anhang Ziff. II 2 des BG vom 24. März 2006 über Radio und Fernsehen, in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
+[^141]: SR 784.40
+[^142]: Fassung gemäss Anhang Ziff. 4 des BG vom vom 26. Sept. 2014, in Kraft seit 1. Dez. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
+[^143]: Fassung gemäss Anhang Ziff. 4 des BG vom vom 26. Sept. 2014, in Kraft seit 1. Dez. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
+[^144]: Eingefügt durch Anhang Ziff. 4 des BG vom vom 26. Sept. 2014, in Kraft seit 1. Dez. 2017 (AS 2016 2131, 2017 5929; BBl 2013 4975).
+[^145]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^146]: SR 192.12
 [^147]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^148]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^149]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^148]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^149]: Fassung gemäss Art. 106 Ziff. 2 des BG vom 24. März 2006 über Radio und Fernsehen, in Kraft seit 1. April 2007 (AS 2007 737; BBl 2003 1569).
 [^150]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^151]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^152]: Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^153]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^154]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^155]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Juli 2021 (AS 2020 6159; BBl 2017 6559).
-[^156]: SR 241
-[^157]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Juli 2021 (AS 2020 6159; BBl 2017 6559).
+[^152]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^153]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^154]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^155]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^156]: Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^157]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
 [^158]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^159]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^160]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^161]: SR 311.0
-[^162]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^163]: SR 510.10
-[^164]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^165]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^166]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^167]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^168]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^169]: Aufgehoben durch Anhang Ziff. 4 des BG vom 16. Juni 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
+[^159]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Juli 2021 (AS 2020 6159; BBl 2017 6559).
+[^160]: SR 241
+[^161]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Juli 2021 (AS 2020 6159; BBl 2017 6559).
+[^162]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^163]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^164]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^165]: SR 311.0
+[^166]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^167]: SR 510.10
+[^168]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^169]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^170]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^171]: Aufgehoben durch Ziff. I des BG vom 22. März 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^172]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^173]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^174]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^175]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
-[^176]: SR 313.0
-[^177]: SR 313.0
-[^178]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^179]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^180]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^181]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^182]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^183]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^184]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^185]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^186]: Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^187]: Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^188]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^189]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^190]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^191]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^192]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^193]: [AS 1992 581, 1993 901 Anhang Ziff. 18]
-[^194]: Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^195]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^196]: Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^197]: Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^198]: BRB vom 6. Okt. 1997
-[^199]: Die Änderungen können unter AS 1997 2187 konsultiert werden.
+[^171]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^172]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^173]: Aufgehoben durch Anhang Ziff. 4 des BG vom 16. Juni 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
+[^174]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^175]: Aufgehoben durch Ziff. I des BG vom 22. März 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^176]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^177]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^178]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^179]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
+[^180]: SR 313.0
+[^181]: SR 313.0
+[^182]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^183]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^184]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^185]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^186]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^187]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^188]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^189]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^190]: Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^191]: Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^192]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^193]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^194]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^195]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^196]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^197]: [AS 1992 581, 1993 901 Anhang Ziff. 18]
+[^198]: Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^199]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^200]: Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^201]: Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^202]: BRB vom 6. Okt. 1997
+[^203]: Die Änderungen können unter AS 1997 2187 konsultiert werden.
