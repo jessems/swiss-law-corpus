@@ -4,8 +4,8 @@ sr: "235.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Ordinanza del 17 agosto 2016 concernente il sistema d'informazione E-VERA (Ordinanza E-VERA)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente il sistema d’informazione E-VERA
 
 (Ordinanza E-VERA)
 
-del 17 agosto 2016 (Stato 1° gennaio 2022)
+del 17 agosto 2016 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -105,11 +105,11 @@ I dati di cui all’allegato 1 vengono trasmessi automaticamente e in forma cifr
 
 <sup>3</sup> Se altre autorità hanno bisogno dei dati registrati in E-VERA per l’adempimento dei loro compiti, le rappresentanze e la DC possono comunicarglieli.
 
-###### Art. 9 Distruzione dei set di dati
+###### Art. 9 Distruzione di dati[^10]
 
 <sup>1</sup>
 
-Il set di dati relativo a una persona viene distrutto dopo cinque anni dalla registrazione di una delle informazioni elencate di seguito, o al più tardi al compimento del 115° anno di età:
+I dati relativi a una persona vengono distrutti dopo cinque anni dalla registrazione di una delle informazioni elencate di seguito, o al più tardi al compimento del 115° anno di età:[^11]
 
 - a. partito;
 - b. deceduto;
@@ -153,9 +153,9 @@ E-VERA dispone di un’interfaccia elettronica con il sistema d’informazione E
 
 La sicurezza informatica è retta:
 
-- a. dall’ordinanza del 14 giugno 1993[^10] relativa alla legge federale sulla protezione dei dati;
-- b.[^11] dall’ordinanza del 27 maggio 2020[^12] sui ciber-rischi;
-- c.[^13] ...
+- a.[^12] dall’ordinanza del 31 agosto 2022<sup>[^13]</sup> sulla protezione dei dati;
+- b.[^14] dall’ordinanza del 27 maggio 2020[^15] sui ciber-rischi;
+- c.[^16] ...
 
 <sup>2</sup> La DC emana un regolamento per il trattamento dei dati. Il regolamento contiene le misure organizzative e tecniche volte a garantire la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -163,19 +163,19 @@ La sicurezza informatica è retta:
 
 <sup>1</sup> Gli accessi a E-VERA e il trattamento dei dati in E-VERA sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per un anno.
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^17]
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 16 Abrogazione di un altro atto normativo
 
-L’ordinanza VERA del 7 giugno 2004[^14] è abrogata.
+L’ordinanza VERA del 7 giugno 2004[^18] è abrogata.
 
 ###### Art. 17 Modifica di altri atti normativi
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^15]
+...[^19]
 
 ###### Art. 18 Entrata in vigore
 
@@ -261,9 +261,13 @@ Allegato 2
 [^7]: Nuova espr. giusta l’all. n. II 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
 [^8]: RS 431.012.1
 [^9]: RS 431.021
-[^10]: RS 235.11
-[^11]: Nuovo testo giusta l’all. n. 12 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^12]: RS 120.73
-[^13]: Abrogata dall’all. n. 12 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^14]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
-[^15]: Le mod. possono essere consultate alla RU 2016 2933.
+[^10]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^11]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^12]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^13]: RS 235.11
+[^14]: Nuovo testo giusta l’all. n. 12 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^15]: RS 120.73
+[^16]: Abrogata dall’all. n. 12 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^17]: Nuovo testo giusta l’all. 2 n. II 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^18]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
+[^19]: Le mod. possono essere consultate alla RU 2016 2933.
