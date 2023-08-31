@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Verordnung vom 16. Januar 1991 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsverordnung, AVV)"
 short: "AVV"
 lang: "de"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20211001/de/xml/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20211001-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Arbeitsvermittlung<br>und den Personalverleih
 
 (Arbeitsvermittlungsverordnung, AVV)
 
-vom 16. Januar 1991 (Stand am 1. Oktober 2021)
+vom 16. Januar 1991 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -263,7 +263,7 @@ Die Vermittlungsprovision zulasten von Personen, die für künstlerische und äh
 
 Beitragsberechtigt sind folgende Institutionen:
 
-- a.[^18] ...
+- a.[^18] …
 - b. der Cercle Commercial Suisse in Paris;
 - c. die Schweizerische Kommission für den Austausch von Stagiaires.
 
@@ -623,7 +623,7 @@ Die zuständigen Amtsstellen stellen sicher, dass bei Bedarf:[^48]
 
 ## 2. Abschnitt: Meldepflicht der Arbeitgeber bei Entlassungen und Betriebsschliessungen (Art. 29 AVG)[^49]
 
-###### Art. 53 ...[^50]
+###### Art. 53 …[^50]
 
 <sup>1</sup> Der Arbeitgeber ist meldepflichtig, wenn die Entlassungen oder eine Betriebsschliessung mindestens zehn Arbeitnehmer betreffen.
 
@@ -664,7 +664,7 @@ Sie müssen die folgenden Angaben übermitteln:
 - h.[^56] Name des Arbeitgebers;
 - i.[^57] bei Personalverleihern: Name des Einsatzbetriebs.
 
-<sup>3</sup> ...[^58]
+<sup>3</sup> …[^58]
 
 <sup>4</sup> Die öffentliche Arbeitsvermittlung bestätigt den Eingang der Meldungen.
 
@@ -743,15 +743,17 @@ Die Arbeitsmarktbehörden dürfen Stellensuchenden von Arbeitgebern gemeldete of
 
 <sup>3</sup> Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus anderen wichtigen Gründen ermässigt oder erlassen werden.
 
-###### Art. 58[^71] Auskunftsrecht der betroffenen Person (Art. 34a, 34b und 35 AVG)
+###### Art. 58[^71] Rechte der betroffenen Personen (Art. 34a, 34b und 35 AVG)[^72]
 
 <sup>1</sup>
 
 Stellensuchende und Arbeitgeber, die sich bei der Arbeitsmarktbehörde melden, werden orientiert über:
 
-- a. den Zweck der Informationssysteme;
-- b. die bearbeiteten Daten und über deren regelmässige Empfänger;
-- c. ihre Rechte.
+- a. die Identität und die Kontaktdaten des Verantwortlichen;
+- b. den Zweck des Informationssystems;
+- c. die bearbeiteten Daten;
+- d. gegebenenfalls die Empfängerinnen und Empfänger oder die Kategorien von Empfängerinnen und Empfängern, denen die Personendaten bekanntgegeben werden;
+- e. ihre Rechte.[^73]
 
 <sup>2</sup>
 
@@ -765,7 +767,7 @@ Eine betroffene Person kann von den Stellen, welche die Daten bearbeiten, verlan
 
 <sup>4</sup> Eine Berichtigung, Ergänzung oder Vernichtung von Daten ist auch denjenigen Stellen mitzuteilen, an welche die Daten weitergegeben werden, sowie weiteren Stellen, wenn es die betroffene Person wünscht.
 
-###### Art. 58a[^72] Datenbekanntgabe an private Arbeitsvermittler (Art. 35a Abs. 2 AVG)
+###### Art. 58a[^74] Datenbekanntgabe an private Arbeitsvermittler (Art. 35a Abs. 2 AVG)
 
 Den privaten Arbeitsvermittlern dürfen aus dem Informationssystem keine Daten im Sinne von Artikel 33*a* Absatz 2 AVG zur Verfügung gestellt werden.
 
@@ -775,7 +777,7 @@ Den privaten Arbeitsvermittlern dürfen aus dem Informationssystem keine Daten i
 
 <sup>2</sup> Die kantonalen Arbeitsämter leiten die Resultate an das SECO weiter. Dieses stellt ein einheitliches Vorgehen sicher und publiziert die Resultate.
 
-###### Art. 59a[^73] Verzeichnis der bewilligten, privaten Vermittlungs- und <br>Verleihbetriebe (Art. 35b AVG)
+###### Art. 59a[^75] Verzeichnis der bewilligten, privaten Vermittlungs- und <br>Verleihbetriebe (Art. 35b AVG)
 
 Mit Ausnahme der Daten nach Artikel 35*b* Absatz 2 AVG kann das Verzeichnis der Öffentlichkeit über Internet oder als Druckerzeugnis bekannt gegeben werden.
 
@@ -790,7 +792,7 @@ Die kantonalen Arbeitsämter berichten dem SECO:
 
 <sup>2</sup> Das SECO erlässt Richtlinien über die Berichterstattung.
 
-###### Art. 61[^74]
+###### Art. 61[^76]
 
 # 4. Kapitel: Schlussbestimmungen
 
@@ -798,11 +800,11 @@ Die kantonalen Arbeitsämter berichten dem SECO:
 
 Das SECO beaufsichtigt den Vollzug dieser Verordnung.
 
-###### Art. 63[^75] Übergangsbestimmung zur Änderung vom 8. Dezember 2017
+###### Art. 63[^77] Übergangsbestimmung zur Änderung vom 8. Dezember 2017
 
 Vom 1. Juli 2018 bis zum 31. Dezember 2019 gilt abweichend von Artikel 53*a* Absatz 1 die Stellenmeldepflicht nach Artikel 21*a* Absatz 3 AIG in denjenigen Berufsarten, in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert von 8 Prozent erreicht oder überschreitet.
 
-###### Art. 63a[^76] Übergangsbestimmung zur Änderung vom 23. Mai 2018
+###### Art. 63a[^78] Übergangsbestimmung zur Änderung vom 23. Mai 2018
 
 Die Berufsarten, in denen die gesamtschweizerische Arbeitslosenquote den Schwellenwert nach Artikel 53*a* Absatz 1 erreicht oder überschreitet, werden für die Dauer vom 1. Juli 2018 bis zum 31. Dezember 2019 in Abweichung von Artikel 53*a* Absatz 3 im zweiten Quartal 2018 festgelegt.
 
@@ -881,8 +883,10 @@ Diese Verordnung tritt am 1. Juli 1991 in Kraft.
 [^69]: SR 172.041.1
 [^70]: Fassung gemäss Anhang der V vom 26. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 339).
 [^71]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
-[^72]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
-[^73]: Eingefügt durch Ziff. I der V vom 20. Okt. 1999 (AS 1999 2711). Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
-[^74]: Aufgehoben durch Ziff. I der V vom 9. Dez. 2005, mit Wirkung seit 15. Jan. 2006 (AS 2006 5).
-[^75]: Fassung gemäss Ziff. I der V des vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
-[^76]: Eingefügt durch Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2285).
+[^72]: Fassung gemäss Anhang 2 Ziff. II 113 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^73]: Fassung gemäss Anhang 2 Ziff. II 113 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^74]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
+[^75]: Eingefügt durch Ziff. I der V vom 20. Okt. 1999 (AS 1999 2711). Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
+[^76]: Aufgehoben durch Ziff. I der V vom 9. Dez. 2005, mit Wirkung seit 15. Jan. 2006 (AS 2006 5).
+[^77]: Fassung gemäss Ziff. I der V des vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 841).
+[^78]: Eingefügt durch Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2285).

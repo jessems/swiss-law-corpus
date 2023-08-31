@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordonnance du 16 janvier 1991 sur le service de l'emploi et la location de services (Ordonnance sur le service de l'emploi, OSE)"
 short: "OSE"
 lang: "fr"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20211001-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le service de l’emploi et la location de services
 
 (Ordonnance sur le service de l’emploi, OSE)
 
-du 16 janvier 1991 (Etat le 1<sup>er</sup> octobre 2021)
+du 16 janvier 1991 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -664,7 +664,7 @@ Ils sont tenus de communiquer les indications suivantes:[^58]
 - h.[^60] nom de l’employeur;
 - i.[^61] pour les bailleurs de service, nom de l’entreprise locataire de services.
 
-<sup>3</sup> ...[^62]
+<sup>3</sup> …[^62]
 
 <sup>4</sup> Le service public de l’emploi confirme la réception de la communication des postes vacants.
 
@@ -743,15 +743,17 @@ Les autorités dont relève le marché du travail peuvent communiquer aux demand
 
 <sup>3</sup> L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou pour d’autres justes motifs.
 
-###### Art. 58[^75] Droit de la personne concernée à être renseignée (art. 34a, 34b et 35 LSE)
+###### Art. 58[^75] Droits des personnes concernées (art. 34a, 34b et 35 LSE)[^76]
 
 <sup>1</sup>
 
 Les demandeurs d’emploi et les employeurs qui s’annoncent aux autorités dont relève le marché du travail sont informés:
 
-- a. du but des systèmes d’information;
-- b. des données traitées et de leurs destinataires réguliers;
-- c. de leurs droits.
+- a. de l’identité et des coordonnées du responsable du traitement;
+- b. de la finalité du système d’information;
+- c. des données traitées;
+- d. le cas échéant, des destinataires ou des catégories de destinataires auxquelles des données sont transmises;
+- e. de leurs droits.[^77]
 
 <sup>2</sup>
 
@@ -765,7 +767,7 @@ La personne concernée peut exiger des services qui traitent les données qu’i
 
 <sup>4</sup> Toute correction, adjonction ou destruction de données doit être annoncée aux services auxquels ces données sont normalement communiquées ainsi qu’à d’autres services si la personne concernée le souhaite.
 
-###### Art. 58a[^76] Transmission des données aux placeurs privés (art. 35a, al. 2, LSE)
+###### Art. 58a[^78] Transmission des données aux placeurs privés (art. 35a, al. 2, LSE)
 
 Les placeurs privés ne peuvent accéder à aucune donnée du système d’information au sens de l’art. 33*a*, al. 2, LSE.
 
@@ -775,9 +777,9 @@ Les placeurs privés ne peuvent accéder à aucune donnée du système d’infor
 
 <sup>2</sup> Les offices du travail transmettent au SECO les résultats obtenus. Celui-ci veille à ce que cette opération se fasse selon un mode uniforme et publie les résultats.
 
-###### Art. 59a[^77] Fichier des entreprises de placement et de location de services autorisées (art. 35b LSE)
+###### Art. 59a[^79] Registre des entreprises de placement et de location de services autorisées (art. 35b LSE)
 
-À l’exception des données visées à l’art. 35*b*, al. 2, LSE, le fichier peut être rendu accessible au public sur l’Internet ou sous forme d’imprimé.
+À l’exception des données visées à l’art. 35*b*, al. 2, LSE, le registre peut être rendu accessible au public sur l’Internet ou sous forme d’imprimé.
 
 ###### Art. 60 Rapports des cantons sur le marché du travail (art. 36, al. 2, LSE)
 
@@ -790,7 +792,7 @@ Les offices cantonaux du travail font rapport au SECO:
 
 <sup>2</sup> Le SECO édicte des directives concernant la présentation de ces rapports.
 
-###### Art. 61[^78]
+###### Art. 61[^80]
 
 # Chapitre 4 Dispositions finales
 
@@ -798,11 +800,11 @@ Les offices cantonaux du travail font rapport au SECO:
 
 Le SECO surveille l’exécution de la présente ordonnance.
 
-###### Art. 63[^79] Disposition transitoire de la modification du 8 décembre 2017
+###### Art. 63[^81] Disposition transitoire de la modification du 8 décembre 2017
 
 Du 1<sup>er</sup> juillet 2018 au 31 décembre 2019, par dérogation à l’art. 53*a*, al. 1, l’obligation de communiquer les postes vacants prévue à l’art. 21*a* LEI s’applique dans les genres de profession dont les taux de chômage nationaux atteignent ou dépassent la valeur seuil de 8 %.
 
-###### Art. 63a[^80] Disposition transitoire de la modification du 23 mai 2018
+###### Art. 63a[^82] Disposition transitoire de la modification du 23 mai 2018
 
 En dérogation à l’art. 53*a*, al. 3, les genres de profession dont les taux de chômage nationaux atteignent ou dépassent la valeur seuil fixée à l’art. 53*a*, al. 1, sont déterminés, pour la période du 1<sup>er</sup> juillet 2018 au 31 décembre 2019, au cours du deuxième trimestre 2018.
 
@@ -885,8 +887,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1991.
 [^73]: RS 172.041.1
 [^74]: Nouvelle teneur selon l’annexe de l’O du 26 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 339).
 [^75]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2903).
-[^76]: Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 841).
-[^77]: Introduit par le ch. I de l’O du 20 oct. 1999 (RO 1999 2711). Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2903).
-[^78]: Abrogé par le ch. I de l’O du 9 déc. 2005, avec effet au 15 janv. 2006 (RO 2006 5).
-[^79]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 841).
-[^80]: Introduit par le ch. I de l’O du 23 mai 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2285).
+[^76]: Nouvelle teneur selon l’annexe 2 ch. II 113 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^77]: Nouvelle teneur selon l’annexe 2 ch. II 113 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^78]: Introduit par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 841).
+[^79]: Introduit par le ch. I de l’O du 20 oct. 1999 (RO 1999 2711). Nouvelle teneur selon l’annexe 2 ch. II 113 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^80]: Abrogé par le ch. I de l’O du 9 déc. 2005, avec effet au 15 janv. 2006 (RO 2006 5).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 841).
+[^82]: Introduit par le ch. I de l’O du 23 mai 2018, en vigueur depuis le 1er juil. 2018 (RO 2018 2285).
