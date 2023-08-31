@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordonnance du 16 mars 2007 sur la transplantation d'organes, de tissus et de cellules d'origine humaine (Ordonnance sur la transplantation)"
 lang: "fr"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20230801/fr/xml/fedlex-data-admin-ch-eli-cc-2007-280-20230801-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-280-20230901-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la transplantation d’organes, de tissus et de cellules d’o
 
 (Ordonnance sur la transplantation)
 
-du 16 mars 2007 (État le 1<sup>er</sup> août 2023)
+du 16 mars 2007 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -702,13 +702,13 @@ Le coordinateur local veille à ce qu’au sein de l’hôpital les procédures 
 
 <sup>2</sup> Ils peuvent transmettre les données non confidentielles à des autorités ou des institutions étrangères et à des organisations internationales.
 
-<sup>3</sup> Le traitement des données et les droits des personnes qui font l’objet d’un traitement de données sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^62].
+<sup>3</sup> Le traitement des données et les droits des personnes qui font l’objet d’un traitement de données sont régis par la loi fédérale du 25 septembre 2020 sur la protection des données[^62].[^63]
 
 ###### Art. 49 Sécurité des données
 
-Les organes chargés de l’exécution de la législation prennent les mesures techniques et organisationnelles prévues par la législation sur la protection des données pour empêcher que des données personnelles ne soient perdues, traitées ou consultées sans autorisation, ou encore volées par des tiers. Ils établissent notamment le règlement de traitement prévu par l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^63].
+Les organes chargés de l’exécution de la législation prennent les mesures techniques et organisationnelles prévues par la législation sur la protection des données pour empêcher que des données personnelles ne soient perdues, traitées ou consultées sans autorisation, ou encore volées par des tiers. Ils établissent notamment le règlement de traitement prévu par l’ordonnance du 31 août 2022 sur la protection des données[^64].[^65]
 
-## Section 2a[^64] Délégation de tâches à l’Institut suisse des produits thérapeutiques
+## Section 2a[^66] Délégation de tâches à l’Institut suisse des produits thérapeutiques
 
 ###### Art. 49a
 
@@ -716,9 +716,9 @@ Les organes chargés de l’exécution de la législation prennent les mesures t
 
 <sup>2</sup> La surveillance inclut le contrôle et la prise de mesures selon les art. 63 et 65 de la loi sur la transplantation.
 
-<sup>3</sup> L’Institut suisse des produits thérapeutiques prélève des émoluments pour son activité de surveillance conformément à l’ordonnance du 2 décembre 2011 sur les émoluments des produits thérapeutiques[^65].
+<sup>3</sup> L’Institut suisse des produits thérapeutiques prélève des émoluments pour son activité de surveillance conformément à l’ordonnance du 2 décembre 2011 sur les émoluments des produits thérapeutiques[^67].
 
-## Section 2b[^66] Registre du service chargé du suivi des donneurs vivants
+## Section 2b[^68] Registre du service chargé du suivi des donneurs vivants
 
 ###### Art. 49b But et contenu du registre
 
@@ -735,7 +735,7 @@ Il contient les données concernant les donneurs vivants:
 
 ###### Art. 49c Tâches du service chargé du suivi des donneurs vivants
 
-<sup>1</sup> En sa qualité de maître du fichier, le service chargé du suivi des donneurs vivants est responsable du registre. Il veille à la sécurité du registre et à ce que les données personnelles soient traitées en toute légalité.
+<sup>1</sup> Le service chargé du suivi des donneurs vivants est responsable du registre.[^69] Il veille à la sécurité du registre et à ce que les données personnelles soient traitées en toute légalité.
 
 <sup>2</sup>
 
@@ -765,7 +765,7 @@ En outre:
 - b.
   les centres de prélèvement peuvent:
   - 1. enregistrer les données visées à l’annexe 2, ch. 1.2, let. a à f, h et j, et ch. 2.2, let. a et c, et
-  - 2. compléter les données enregistrées par les donneurs de cellules souches hématopoïétiques pour le suivi de leur état de santé avec les données des contrôles médicaux.[^67]
+  - 2. compléter les données enregistrées par les donneurs de cellules souches hématopoïétiques pour le suivi de leur état de santé avec les données des contrôles médicaux.[^70]
 
 ###### Art. 49e Consultation des données
 
@@ -793,7 +793,7 @@ Pour accomplir les tâches qui leur incombent, les services suivants peuvent con
   les centres de prélèvement:
   - 1. les données concernant les donneurs qu’ils ont eux-mêmes enregistrées,
   - 2. les données enregistrées par les donneurs de cellules souches hématopoïétiques pour le suivi de leur état de santé;
-- b. le service chargé du suivi des donneurs vivants: toutes les données.[^68]
+- b. le service chargé du suivi des donneurs vivants: toutes les données.[^71]
 
 ###### Art. 49f Personnes bénéficiant des droits d’accès
 
@@ -825,7 +825,7 @@ Les personnes ci-après ont accès en ligne aux données relatives aux dons de c
   dans les centres de prélèvement:
   - 1. les personnes en charge de la coordination locale,
   - 2. les médecins en charge des prélèvements de cellules souches hématopoïétiques et du suivi,
-  - 3. les personnes chargées de communiquer les données relatives aux dons de cellules souches hématopoïétiques faits par des donneurs vivants.[^69]
+  - 3. les personnes chargées de communiquer les données relatives aux dons de cellules souches hématopoïétiques faits par des donneurs vivants.[^72]
 
 ###### Art. 49g Communication des données
 
@@ -835,13 +835,13 @@ Lorsque des mesures s’avèrent nécessaires au vu des résultats des examens, 
 
 <sup>1</sup> Les demandes concernant les données personnelles ou des rectifications sont adressées au service chargé du suivi des donneurs vivants.
 
-<sup>2</sup> Pour le traitement des données à des fins de recherche, l’art. 34*m* de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^70] s’applique par analogie.
+<sup>2</sup> Pour le traitement des données à des fins de recherche, l’art. 34*m* de l’ordonnance du 16 mars 2007 sur l’attribution d’organes[^73] s’applique par analogie.
 
 ## Section 3 Registre des cellules souches
 
 ###### Art. 50 Tenue du registre des cellules souches
 
-<sup>1</sup> La tenue du registre des cellules souches visé à l’art. 62 de la loi sur la transplantation est confiée à Transfusion CRS Suisse SA (Transfusion CRS)[^71].
+<sup>1</sup> La tenue du registre des cellules souches visé à l’art. 62 de la loi sur la transplantation est confiée à Transfusion CRS Suisse SA (Transfusion CRS)[^74].
 
 <sup>2</sup> À cet effet, l’OFSP conclut avec Transfusion CRS un accord qui règle notamment la rémunération, par la Confédération, des tâches déléguées.
 
@@ -849,9 +849,9 @@ Lorsque des mesures s’avèrent nécessaires au vu des résultats des examens, 
 
 <sup>1</sup> Transfusion CRS traite toutes les demandes de recherche de cellules souches hématopoïétiques histocompatibles avec un patient donné qui émanent de la Suisse ou de l’étranger.
 
-<sup>2</sup> Elle coordonne le prélèvement, le typage tissulaire et la transplantation des cellules hématopoïétiques.[^72]
+<sup>2</sup> Elle coordonne le prélèvement, le typage tissulaire et la transplantation des cellules hématopoïétiques.[^75]
 
-<sup>3</sup> Elle accomplit ses tâches conformément à l’état de la science et de la technique.[^73]
+<sup>3</sup> Elle accomplit ses tâches conformément à l’état de la science et de la technique.[^76]
 
 ###### Art. 52 Obligation de communiquer des données
 
@@ -869,7 +869,7 @@ La communication se fait sous une forme pseudonymisée et comprend notamment:
 
 # Chapitre 9 Dispositions finales
 
-###### Art. 53[^74] Mise à jour des annexes
+###### Art. 53[^77] Mise à jour des annexes
 
 <sup>1</sup> Le Département fédéral de l’intérieur peut mettre à jour les annexes 3 et 6. Ce faisant, il tient compte des développements internationaux, des progrès techniques, de l’évolution des coûts et du renchérissement.
 
@@ -877,17 +877,17 @@ La communication se fait sous une forme pseudonymisée et comprend notamment:
 
 ###### Art. 54 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1996 sur le contrôle des transplants[^75] est abrogée.
+L’ordonnance du 26 juin 1996 sur le contrôle des transplants[^78] est abrogée.
 
 ###### Art. 55 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée dans l’annexe 7.
 
-###### Art. 56[^76] Disposition transitoire relative à la modification du 18 octobre 2017
+###### Art. 56[^79] Disposition transitoire relative à la modification du 18 octobre 2017
 
 <sup>1</sup> Le service chargé du suivi des donneurs vivants déclare à l’institution commune, au plus tard le 14 février 2018, les dons antérieurs à l’entrée en vigueur de la modification du 18 octobre 2017. Pour les dons d’organe, il joint à sa déclaration les données visées à l’art. 15*c*.
 
-<sup>2</sup> L’institution commune calcule pour chaque don d’organe effectué avant le 1<sup>er</sup> janvier 2012 la différence par rapport à la somme forfaitaire visée à l’art. 12*a*, al. 1, en se basant sur la durée de vie restante prévisible pour le donneur et les coûts annuels résultant du suivi de son état de santé, et elle réclame le versement du montant en question. Elle calcule la durée de vie restante prévisible à l’aide des tables de mortalité transversales pour la Suisse (1900–2150) de l’Office fédéral de la statistique[^77].
+<sup>2</sup> L’institution commune calcule pour chaque don d’organe effectué avant le 1<sup>er</sup> janvier 2012 la différence par rapport à la somme forfaitaire visée à l’art. 12*a*, al. 1, en se basant sur la durée de vie restante prévisible pour le donneur et les coûts annuels résultant du suivi de son état de santé, et elle réclame le versement du montant en question. Elle calcule la durée de vie restante prévisible à l’aide des tables de mortalité transversales pour la Suisse (1900–2150) de l’Office fédéral de la statistique[^80].
 
 <sup>3</sup> Les institutions ayant assuré, avant l’entrée en vigueur de la modification du 18 octobre 2017, le suivi de l’état de santé des donneurs d’organes ou de cellules souches hématopoïétiques, transfèrent au fonds chargé du suivi des donneurs vivants, au plus tard le 14 février 2018, les moyens financiers qu’elles ont reçus des assureurs à cette fin.
 
@@ -906,7 +906,7 @@ Elles présentent en même temps à ce fonds un décompte indiquant les moyens f
 
 <sup>7</sup> L’institution commune verse au service chargé du suivi des donneurs vivants la somme provenant des assureurs, visée à l’al. 6, pour payer les frais administratifs du registre de l’année concernée.
 
-###### Art. 56a[^78]
+###### Art. 56a[^81]
 
 ###### Art. 57 Entrée en vigueur
 
@@ -918,7 +918,7 @@ Annexe 1
 
 # Directives
 
-Ch. II. 3. et ch. III. C.-H. des directives médico-éthiques de l’Académie Suisse des Sciences Médicales Diagnostic de la mort et préparation du prélèvement d’organes en vue de la transplantation d’organes, dans leur version du 16 mai 2017[^79].
+Ch. II. 3. et ch. III. C.-H. des directives médico-éthiques de l’Académie Suisse des Sciences Médicales Diagnostic de la mort et préparation du prélèvement d’organes en vue de la transplantation d’organes, dans leur version du 16 mai 2017[^82].
 
 Annexe 2
 
@@ -986,7 +986,7 @@ Pour ce qui est de l’assurance, les données suivantes doivent être communiqu
 
 - a. si l’assurance-maladie est compétente: le nom de l’assureur, le numéro de la carte européenne d’assurance maladie ou le numéro de la carte d’assurance du receveur pour l’assurance obligatoire des soins;
 - b. si l’assurance-accidents est compétente: le nom de l’assureur-accidents, le numéro de sinistre et le nom de l’employeur;
-- c. si l’assurance-invalidité est compétente: l’office AI compétent au sens de l’art. 40 du règlement du 17 janvier 1961 sur l’assurance-invalidité[^80] et le numéro AVS.
+- c. si l’assurance-invalidité est compétente: l’office AI compétent au sens de l’art. 40 du règlement du 17 janvier 1961 sur l’assurance-invalidité[^83] et le numéro AVS.
 
 Annexe 3
 
@@ -1147,7 +1147,7 @@ Annexe 7
 
 # Modification du droit en vigueur
 
-…[^81]
+…[^84]
 
 [^1]: RS 810.21
 [^2]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
@@ -1211,22 +1211,25 @@ Annexe 7
 [^60]: Abrogé par l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
 [^61]: Abrogé par l’annexe 6 ch. 1 de l’O du 20 sept. 2013 sur les essais cliniques, avec effet au 1er janv. 2014 (RO 2013 3407).
 [^62]: RS 235.1
-[^63]: RS 235.11
-[^64]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^65]: [RO 2012 705. RO 2018 3719 art. 15]. Voir actuellement l’O du 14 septembre 2018 de l’Institut suisse des produits thérapeutiques sur ses émoluments (RS 812.214.5).
+[^63]: Nouvelle teneur selon l’annexe 2 ch. II 92 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^64]: RS 235.11
+[^65]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 92 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^66]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^67]: Introduit par l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
-[^68]: Nouvelle teneur selon l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
-[^69]: Nouvelle teneur selon l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
-[^70]: RS 810.212.4
-[^71]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^72]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^74]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^75]: [RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
+[^67]: [RO 2012 705. RO 2018 3719 art. 15]. Voir actuellement l’O du 14 septembre 2018 de l’Institut suisse des produits thérapeutiques sur ses émoluments (RS 812.214.5).
+[^68]: Introduite par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^69]: Nouvelle teneur selon l’annexe 2 ch. II 92 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^70]: Introduit par l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
+[^71]: Nouvelle teneur selon l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
+[^72]: Nouvelle teneur selon l’annexe 6 ch. II 3 de l’O du 23 sept. 2022 sur l’analyse génétique humaine, en vigueur depuis le 1er déc. 2022 (RO 2022 585).
+[^73]: RS 810.212.4
+[^74]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^75]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
 [^76]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
-[^77]: Les tables de mortalité transversales pour la Suisse (1900–2150) selon l’année, le sexe et l’âge sont disponibles à l’adresse Internet suivante: www.bfs.admin.ch>Trouver des statistiques>Catalogues et banques de données>Données>Thème: Naissances et décès 01.04
-[^78]: Introduit par le ch. I de l’O du 10 sept. 2008 (RO 2008 4461). Abrogé par ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
-[^79]: Ce texte peut être consulté gratuitement auprès de l’OFSP, division Biomédecine, 3003 Berne. Il peut aussi être obtenu auprès de l’Académie Suisse des Sciences Médicales, Laupenstrasse 7, 3001 Berne, ou à l’adresse Internet www.samw.ch > Publications > Directives.
-[^80]: RS 831.201
-[^81]: Les mod. peuvent être consultées au RO 2007 1961.
+[^77]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^78]: [RO 1996 2309; 1999 1403; 2001 1508, 3294 ch. II 10; 2002 82]
+[^79]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 15 nov. 2017 (RO 2017 5631).
+[^80]: Les tables de mortalité transversales pour la Suisse (1900–2150) selon l’année, le sexe et l’âge sont disponibles à l’adresse Internet suivante: www.bfs.admin.ch > Trouver des statistiques > Catalogues et banques de données > Données > Thème: Naissances et décès 01.04
+[^81]: Introduit par le ch. I de l’O du 10 sept. 2008 (RO 2008 4461). Abrogé par ch. I de l’O du 18 oct. 2017, avec effet au 15 nov. 2017 (RO 2017 5631).
+[^82]: Ce texte peut être consulté gratuitement auprès de l’OFSP, division Biomédecine, 3003 Berne. Il peut aussi être obtenu auprès de l’Académie Suisse des Sciences Médicales, Laupenstrasse 7, 3001 Berne, ou à l’adresse Internet www.samw.ch > Publications > Directives.
+[^83]: RS 831.201
+[^84]: Les mod. peuvent être consultées au RO 2007 1961.
