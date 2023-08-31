@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Legge federale del 20 giugno 1986 su la caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia, LCP)"
 short: "LCP"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20230701-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>su la caccia e la protezione dei mammiferi <br>e degli uccell
 
 (Legge sulla caccia, LCP)
 
-del 20 giugno 1986 (Stato 1° luglio 2023)
+del 20 giugno 1986 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -301,27 +301,27 @@ Chi ha un’autorizzazione di caccia ne può essere privato dal giudice per uno 
 
 <sup>2</sup> L’Ufficio federale comunica ai Cantoni un elenco delle persone cui l’autorizzazione è stata ritirata; questo elenco permette ai Cantoni di assicurare il ritiro dell’autorizzazione sul loro territorio.
 
-<sup>3</sup> L’Ufficio federale può conservare tali dati in una collezione elettronica di dati. Una volta scaduto il termine per il ritiro dell’autorizzazione di caccia, cancella le registrazioni elettroniche e distrugge le relative decisioni cantonali. Può conservare queste ultime dopo averle rese anonime per scopi scientifici o statistici.
+<sup>3</sup> L’Ufficio federale può conservare tali dati personali. Una volta scaduto il termine per il ritiro dell’autorizzazione di caccia, li cancella e distrugge le relative decisioni cantonali.[^31] Può conservare queste ultime dopo averle rese anonime per scopi scientifici o statistici.
 
 ###### Art. 23 Risarcimento di danni
 
-L’affittuario, in zone con regime di riserva, e il Cantone o il Comune, nelle altre zone, hanno diritto di esigere il risarcimento del danno causato da un delitto di caccia o da una contravvenzione. Per il resto sono applicabili le disposizioni del Codice delle obbligazioni[^31].
+L’affittuario, in zone con regime di riserva, e il Cantone o il Comune, nelle altre zone, hanno diritto di esigere il risarcimento del danno causato da un delitto di caccia o da una contravvenzione. Per il resto sono applicabili le disposizioni del Codice delle obbligazioni[^32].
 
-# Capitolo 9: Esecuzione e procedura[^32]
+# Capitolo 9: Esecuzione e procedura[^33]
 
-###### Art. 24 Esecuzione da parte della Confederazione[^33]
+###### Art. 24 Esecuzione da parte della Confederazione[^34]
 
 Il Consiglio federale emana le disposizioni esecutive.
 
-###### Art. 25 Esecuzione da parte dei Cantoni[^34]
+###### Art. 25 Esecuzione da parte dei Cantoni[^35]
 
 <sup>1</sup> L’esecuzione della presente legge incombe ai Cantoni sotto la sorveglianza della Confederazione: Essi rilasciano tutte le autorizzazioni che non competono a un’autorità federale in virtù della presente legge.
 
-<sup>2</sup> Le disposizioni cantonali d’esecuzione concernenti la proroga del periodo di protezione, la restrizione della lista delle specie cacciabili (art. 5 cpv. 4), la protezione degli animali contro i disturbi (art. 7 cpv. 4), la protezione dei giovani animali, delle loro madri e degli uccelli adulti (art. 7 cpv. 5), come anche le misure di autodifesa (art. 12 cpv. 3) devono essere approvate dalla Confederazione[^35].
+<sup>2</sup> Le disposizioni cantonali d’esecuzione concernenti la proroga del periodo di protezione, la restrizione della lista delle specie cacciabili (art. 5 cpv. 4), la protezione degli animali contro i disturbi (art. 7 cpv. 4), la protezione dei giovani animali, delle loro madri e degli uccelli adulti (art. 7 cpv. 5), come anche le misure di autodifesa (art. 12 cpv. 3) devono essere approvate dalla Confederazione[^36].
 
 <sup>3</sup> Tutti gli atti normativi cantonali concernenti la caccia devono essere comunicati all’Ufficio federale prima della loro entrata in vigore.
 
-###### Art. 25a[^36]
+###### Art. 25a[^37]
 
 ###### Art. 26 Diritto di perquisizione e di sequestro
 
@@ -331,13 +331,13 @@ I Cantoni disciplinano il diritto di perquisire i locali e gli impianti e di seq
 
 ###### Art. 27 Abrogazione e modificazione di leggi federali
 
-### La legge federale del 10 giugno 1925[^37] sulla caccia e la protezione degli uccelli è abrogata.
+### La legge federale del 10 giugno 1925[^38] sulla caccia e la protezione degli uccelli è abrogata.
 
 ### e 3.
 
-...[^38]
+...[^39]
 
-###### Art. 28[^39]
+###### Art. 28[^40]
 
 ###### Art. 29 Referendum e entrata in vigore
 
@@ -345,7 +345,7 @@ I Cantoni disciplinano il diritto di perquisire i locali e gli impianti e di seq
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore 1° aprile 1988[^40]
+Data dell’entrata in vigore:[^41] 1° aprile 1988
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta l’all. n. 2 della L del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
@@ -355,7 +355,7 @@ Data dell’entrata in vigore 1° aprile 1988[^40]
 [^6]: Nuovo testo del per. giusta il n. II 31 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [^7]: Nuovo testo giusta l’all. n. II 11 della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187; FF 2001 3431).
 [^8]: Introdotto dall’all. n. II 11 della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187; FF 2001 3431).
-[^9]: Introdotto dall’all n. 9 della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^9]: Introdotto dall’all. n. 9 della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
 [^10]: Per. introdotto dall’all. n. 2 della L del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
 [^11]: Nuovo testo giusta l’all. n. 2 della L del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 3207; FF 2014 4237).
 [^12]: Nuovo testo giusta l’all. n. 43 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
@@ -375,15 +375,16 @@ Data dell’entrata in vigore 1° aprile 1988[^40]
 [^26]: RS 455
 [^27]: RS 817.0
 [^28]: RS 916.40
-[^29]: Nuovo testo giusta l’all. n. II 8 della L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
+[^29]: Nuovo testo giusta il n. II 8 dell’all. della L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
 [^30]: Nuovo testo giusta il n. VIII 1 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
-[^31]: RS 220
-[^32]: Nuovo testo giusta l’all. n. 10 della LF del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
+[^31]: Nuovo testo del primo e secondo per. giusta il 1 n. dell’all. II 87 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^32]: RS 220
 [^33]: Nuovo testo giusta l’all. n. 10 della LF del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 [^34]: Nuovo testo giusta l’all. n. 10 della LF del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
-[^35]: Espr. modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^36]: Introdotto dall’all. n. 10 della LF del 21 mar. 2003 sull’ingegneria genetica (RU 2003 4803; FF 2000 2145). Abrogato dall’all. n. 128 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^37]: [CS 9 552; RU 1954 455 n. I n. 7, 1959 953 art. 11 lett. c, 1962 852, 1971 855, 1977 1907 art. 1, 2, 1981 497 art. 1]
-[^38]: Le mod. possono essere consultate alla RU 1988 506
-[^39]: Abrogato dal n. II 50 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^40]: DCF del 29 feb. 1988.
+[^35]: Nuovo testo giusta l’all. n. 10 della LF del 21 mar. 2003 sull’ingegneria genetica, in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
+[^36]: Espr. modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^37]: Introdotto dall’all. n. 10 della LF del 21 mar. 2003 sull’ingegneria genetica (RU 2003 4803; FF 2000 2145). Abrogato dal n. 128 dell’all. della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^38]: [CS 9 552; RU 1954 455 n. I n. 7, 1959 953 art. 11 lett. c, 1962 852, 1971 855, 1977 1907 art. 1, 2, 1981 497 art. 1]
+[^39]: Le mod. possono essere consultate alla RU 1988 506
+[^40]: Abrogato dal n. II 50 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^41]: DCF del 29 feb. 1988.
