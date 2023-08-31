@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/377"
 title: "Ordonnance du 9 juin 2006 sur les qualifications du personnel des installations nucléaires (OQPN)"
 short: "OQPN"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-377-20230101-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/377/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2006-377-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les qualifications du personnel <br>des installations nucléa
 
 (OQPN)
 
-du 9 juin 2006 (État le 1<sup>er</sup> janvier 2023)
+du 9 juin 2006 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -579,7 +579,7 @@ Le titulaire de l’autorisation a l’obligation d’annoncer à l’IFSN:
 
 <sup>1</sup>
 
-L’IFSN peut traiter des données personnelles relatives au personnel dont l’activité est importante pour la sécurité nucléaire, en particulier des données sensibles et des profils de la personnalité au sens de l’art. 3, let. c et d, de la loi fédérale du 19 juin 1992 sur la protection des données[^52], dans la mesure où ces données sont nécessaires à l’accomplissement de ses tâches selon la présente ordonnance, afin d’examiner si:[^53]
+L’IFSN peut traiter des données personnelles relatives au personnel dont l’activité est importante pour la sécurité nucléaire, en particulier des données sensibles au sens de l’art. 5, let. c, de la loi fédérale du 25 septembre 2020 sur la protection des données[^52], dans la mesure où ces données sont nécessaires à l’accomplissement de ses tâches selon la présente ordonnance, afin d’examiner si:[^53]
 
 - a. les exigences auxquelles doit satisfaire le personnel non soumis à l’agrément sont remplies;
 - b. les conditions d’agrément et de requalification du personnel soumis à l’agrément sont remplies;
@@ -615,7 +615,7 @@ Les exigences relatives à la formation préalable et à l’expérience ne s’
 
 ###### Art. 42 Entrée en vigueur
 
-## La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2006.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2006.
 
 [^1]: RS 732.1
 [^2]: RS 814.50
@@ -669,4 +669,4 @@ Les exigences relatives à la formation préalable et à l’expérience ne s’
 [^50]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [^51]: RS 732.143.3
 [^52]: RS 235.1
-[^53]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 12 nov. 2008 sur l’IFSN, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+[^53]: Nouvelle teneur selon l’annexe 2 ch. II 75 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
