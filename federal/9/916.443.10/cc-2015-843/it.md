@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT)"
 short: "OITE-PT"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-843-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-843-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente l’importazione, il transito e l’esportazione <br>d
 
 (OITE-PT)
 
-del 18 novembre 2015 (Stato 1° gennaio 2022)
+del 18 novembre 2015 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -67,6 +67,7 @@ Nella presente ordinanza si intende per:
   - 1. derrate alimentari di origine animale o contenenti una parte di derrate alimentari di origine animale,
   - 2. sottoprodotti di origine animale,
   - 3.[^14] sperma, ovuli ed embrioni animali destinati alla riproduzione;
+
 - d.[^15]
   *sottoprodotti di origine animale:*
   - 1. corpi di animali e carcasse nonché le loro parti, di cui non è consentito il consumo o che sono stati esclusi dalla catena alimentare,
@@ -440,7 +441,7 @@ L’azienda di destinazione deve notificare al veterinario cantonale entro 24 or
 
 <sup>4</sup> La carne bovina può essere trasformata in preparati e prodotti a base di carne soltanto se tali prodotti sono forniti direttamente ai consumatori da parte di aziende di vendita al dettaglio. Essi devono recare la dichiarazione di cui al capoverso 1.
 
-<sup>5</sup> Le parti e le sezioni di carne bovina non utilizzate secondo i capoversi 3 e 4 devono essere eliminate come materiale della categoria 3 conformemente all’OESA[^63].
+<sup>5</sup> Le parti e le sezioni di carne bovina non utilizzate secondo i capoversi 3 e 4 devono essere eliminate come materiale della categoria 3 conformemente all’OSOAn[^63].
 
 ###### Art. 31[^64] Bestiame da macello
 
@@ -646,7 +647,7 @@ I modelli di cui al capoverso 2 possono essere messi a disposizione soltanto se:
 I seguenti sottoprodotti di origine animale possono essere esportati soltanto con un’autorizzazione dell’USAV:
 
 - a.[^75] i sottoprodotti delle categorie 1 e 2 ai sensi degli articoli 5 e 6 OSOAn[^76], eccettuati i campioni destinati alla ricerca e i campioni diagnostici nonché i campioni commerciali e gli articoli da esposizioni ai sensi degli articoli 11 e 12 del regolamento (UE) n. 142/2011[^77];
-- b. i sottoprodotti di origine animale della categoria 3 ai sensi dell’articolo 7 OESA, eccettuati i prodotti di cui all’articolo 39 capoverso 3 OESA.
+- b. i sottoprodotti di origine animale della categoria 3 ai sensi dell’articolo 7 OSOAn, eccettuati i prodotti di cui all’articolo 39 capoverso 3 OSOAn.
 
 <sup>2</sup>
 
@@ -654,7 +655,7 @@ L’USAV rilascia l’autorizzazione se:
 
 - a. all’esportazione non si oppongono motivi di polizia sanitaria;
 - b. l’azienda esportatrice garantisce il rispetto delle condizioni d’importazione del Paese di destinazione;
-- c. l’azienda esportatrice prova che, in caso di restrizioni alle importazioni da parte del Paese di destinazione, può eliminare i sottoprodotti di origine animale in Svizzera conformemente all’articolo 39 capoverso 2 OESA; e
+- c. l’azienda esportatrice prova che, in caso di restrizioni alle importazioni da parte del Paese di destinazione, può eliminare i sottoprodotti di origine animale in Svizzera conformemente all’articolo 39 capoverso 2 OSOAn; e
 - d. il Paese di destinazione ha approvato l’importazione dei sottoprodotti di origine animale delle categorie 1 e 2.
 
 <sup>3</sup> Prima di rilasciare l’autorizzazione, l’USAV sottopone la domanda di esportazione al veterinario cantonale competente per lo stabilimento di eliminazione che provvederebbe all’eliminazione secondo il capoverso 2 lettera c.
@@ -924,7 +925,7 @@ Il servizio veterinario di confine confisca:
 
 <sup>3</sup> Gli animali confiscati per motivi contemplati dalla legislazione sulle epizoozie vengono soppressi.
 
-<sup>4</sup> I prodotti animali confiscati e gli animali morti vengono eliminati dall’USAV conformemente all’OESA[^102].
+<sup>4</sup> I prodotti animali confiscati e gli animali morti vengono eliminati dall’USAV conformemente all’OSOAn[^102].
 
 ###### Art. 73 Misure immediate
 
@@ -1005,7 +1006,7 @@ Se dal confronto dei dati emerge che non c’è alcun rilascio da parte del serv
 
 ###### Art. 80 Eliminazione delle derrate alimentari provenienti dalla ristorazione di bordo
 
-<sup>1</sup> Le derrate alimentari di origine animale destinate alla ristorazione di bordo di aeromobili operanti nel traffico internazionale e che non proseguono la loro rotta all’interno dello stesso aeromobile devono essere eliminate dalle aziende di catering conformemente all’articolo 22 OESA[^110].
+<sup>1</sup> Le derrate alimentari di origine animale destinate alla ristorazione di bordo di aeromobili operanti nel traffico internazionale e che non proseguono la loro rotta all’interno dello stesso aeromobile devono essere eliminate dalle aziende di catering conformemente all’articolo 22 OSOAn[^110].
 
 <sup>2</sup> Le modalità di eliminazione impiegate dalle aziende di catering devono essere autorizzate dal Cantone.
 
@@ -1013,9 +1014,9 @@ Se dal confronto dei dati emerge che non c’è alcun rilascio da parte del serv
 
 ###### Art. 81 Misure applicabili al traffico turistico e alle lettere e ai pacchi destinati a privati
 
-<sup>1</sup> Se constatano partite non conformi alle condizioni sull’importazione e il transito di prodotti animali nel traffico turistico di cui all’articolo 13, gli uffici doganali incaricano la persona soggetta all’obbligo di dichiarazione di provvedere all’eliminazione delle partite in questione. Se la persona soggetta all’obbligo di dichiarazione è contraria all’eliminazione, l’ufficio doganale informa l’autorità cantonale competente oppure il servizio veterinario di confine presso un posto d’ispezione frontaliero autorizzato. Questi ultimi confiscano le partite e ne dispongono l’eliminazione conformemente all’OESA[^111].
+<sup>1</sup> Se constatano partite non conformi alle condizioni sull’importazione e il transito di prodotti animali nel traffico turistico di cui all’articolo 13, gli uffici doganali incaricano la persona soggetta all’obbligo di dichiarazione di provvedere all’eliminazione delle partite in questione. Se la persona soggetta all’obbligo di dichiarazione è contraria all’eliminazione, l’ufficio doganale informa l’autorità cantonale competente oppure il servizio veterinario di confine presso un posto d’ispezione frontaliero autorizzato. Questi ultimi confiscano le partite e ne dispongono l’eliminazione conformemente all’OSOAn[^111].
 
-<sup>2</sup> Se le lettere e i pacchi contenenti prodotti animali destinati a privati non sono conformi alle condizioni d’importazione di cui all’articolo 14, l’impresa di spedizione li trasmette al servizio veterinario di confine. Quest’ultimo confisca la partita e la elimina conformemente all’OESA.[^112]
+<sup>2</sup> Se le lettere e i pacchi contenenti prodotti animali destinati a privati non sono conformi alle condizioni d’importazione di cui all’articolo 14, l’impresa di spedizione li trasmette al servizio veterinario di confine. Quest’ultimo confisca la partita e la elimina conformemente all’OSOAn.[^112]
 
 ###### Art. 82[^113] Misure applicabili al traffico per via navale sul Reno e agli aeroporti privi di un posto d’ispezione frontaliero autorizzato
 
@@ -1238,25 +1239,25 @@ Il sistema informatico OITE contiene i seguenti dati in relazione all’importaz
 
 ###### Art. 102d Protezione dei dati
 
-L’USAV provvede affinché le disposizioni in materia di protezione dei dati vengano rispettate. L’USAV emana un regolamento d’esercizio per le necessarie misure organizzative e tecniche.
+L’USAV provvede affinché le disposizioni in materia di protezione dei dati vengano rispettate. L’USAV emana un regolamento sul trattamento per le necessarie misure organizzative e tecniche.[^125]
 
-###### Art. 102e Diritti delle persone interessate
+###### Art. 102e[^126] Diritti delle persone interessate
 
-<sup>1</sup> I diritti delle persone i cui dati sono trattati nel sistema informatico OITE, in particolare i diritti d’accesso, rettifica e cancellazione, sono disciplinati dalla legge federale del 19 giugno 1992[^125] sulla protezione dei dati.
+<sup>1</sup> I diritti delle persone i cui dati sono trattati nel sistema d’informazione EDAV, in particolare i diritti d’accesso, di rettifica e di distruzione dei dati, sono retti dalla legge federale del 25 settembre 2020[^127] sulla protezione dei dati.
 
-<sup>2</sup> Per far valere i suoi diritti una persona interessata deve fornire prova della sua identità e presentare una domanda scritta all’USAV.
+<sup>2</sup> Se una persona interessata intende far valere i suoi diritti, deve presentare una domanda all’USAV nella forma prevista dall’articolo 16 dell’ordinanza del 31 agosto 2022[^128] sulla protezione dei dati.
 
 ###### Art. 102f Rettifica di dati
 
 L’USAV provvede alla rettifica di dati inesatti.
 
-###### Art. 102g[^126] Sicurezza informatica
+###### Art. 102g[^129] Sicurezza informatica
 
-Le misure volte a garantire la sicurezza informatica sono disciplinate dall’ordinanza del 27 maggio 2020[^127] sui ciber-rischi.
+Le misure volte a garantire la sicurezza informatica sono disciplinate dall’ordinanza del 27 maggio 2020[^130] sui ciber-rischi.
 
 ###### Art. 102h Archiviazione e cancellazione dei dati
 
-<sup>1</sup> L’archiviazione dei dati è disciplinata dalle prescrizioni della legge del 26 giugno 1998[^128] sull’archiviazione.
+<sup>1</sup> L’archiviazione dei dati è disciplinata dalle prescrizioni della legge del 26 giugno 1998[^131] sull’archiviazione.
 
 <sup>2</sup> I dati relativi alle autorizzazioni rilasciate vengono sono cancellati dopo 20 anni dall’ultimo trattamento, i dati relativi alle domande respinte dopo cinque anni dall’ultimo trattamento.
 
@@ -1272,12 +1273,12 @@ Per il confronto elettronico dei dati relativi alle partite importate il sistema
 
 Sono a carico dell’importatore le seguenti tasse e costi relativi alle importazioni:
 
-- a. le tasse per le prestazioni e le decisioni dell’USAV secondo l’ordinanza del 30 ottobre 1985[^129] sulle tasse dell’USAV;
+- a. le tasse per le prestazioni e le decisioni dell’USAV secondo l’ordinanza del 30 ottobre 1985[^132] sulle tasse dell’USAV;
 - b. le tasse e i costi dovuti ai provvedimenti e ai controlli disposti dalla Confederazione o dai Cantoni;
-- c.[^130] i costi sostenuti per gli esami di laboratorio secondo l’articolo 64 capoversi 2 e 3;
+- c.[^133] i costi sostenuti per gli esami di laboratorio secondo l’articolo 64 capoversi 2 e 3;
 - d. i costi degli esami di laboratorio disposti nell’ambito di controlli a campione, se l’esito di tali esami è sfavorevole;
 - e. i costi relativi alla quarantena di cui all’articolo 85;
-- e<sup>bis</sup>.[^131] i costi dovuti a misure cautelative da adottare temporaneamente secondo l’articolo 5 capoverso 1 lettera e;
+- e<sup>bis</sup>.[^134] i costi dovuti a misure cautelative da adottare temporaneamente secondo l’articolo 5 capoverso 1 lettera e;
 - f. i costi dovuti a un’analisi dei rischi nel singolo caso secondo l’articolo 5 capoverso 4.
 
 <sup>2</sup> I costi degli esami di laboratorio sono fatturati direttamente dal laboratorio incaricato.
@@ -1302,9 +1303,9 @@ I Cantoni possono riscuotere tasse conformemente al diritto cantonale per presta
 
 ###### Art. 107 Decisioni e mezzi di ricorso
 
-<sup>1</sup> Le autorizzazioni e le altre decisioni dell’USAV sono disciplinate dalla legge del 20 dicembre 1968[^132] sulla procedura amministrativa. Per le opposizioni si applica inoltre l’articolo 59*b* LFE.
+<sup>1</sup> Le autorizzazioni e le altre decisioni dell’USAV sono disciplinate dalla legge del 20 dicembre 1968[^135] sulla procedura amministrativa. Per le opposizioni si applica inoltre l’articolo 59*b* LFE.
 
-<sup>2</sup> Le opposizioni e i ricorsi rientranti nel campo d’applicazione della legislazione sulle derrate alimentari sono disciplinati dagli articoli 67–71 LDerr.[^133]
+<sup>2</sup> Le opposizioni e i ricorsi rientranti nel campo d’applicazione della legislazione sulle derrate alimentari sono disciplinati dagli articoli 67–71 LDerr.[^136]
 
 <sup>3</sup> La procedura delle autorità cantonali d’esecuzione è disciplinata dal diritto procedurale del rispettivo Cantone.
 
@@ -1312,7 +1313,7 @@ I Cantoni possono riscuotere tasse conformemente al diritto cantonale per presta
 
 <sup>1</sup>
 
-Il veterinario cantonale o il chimico cantonale responsabile per la disposizione di misure notifica all’autorità competente per il perseguimento penale le infrazioni riscontrate alla legislazione sulle epizoozie, sulla protezione degli animali, sulle derrate alimentari e sull’allevamento di bestiame, in particolare quelle concernenti:[^134]
+Il veterinario cantonale o il chimico cantonale responsabile per la disposizione di misure notifica all’autorità competente per il perseguimento penale le infrazioni riscontrate alla legislazione sulle epizoozie, sulla protezione degli animali, sulle derrate alimentari e sull’allevamento di bestiame, in particolare quelle concernenti:[^137]
 
 - a. l’identità e la provenienza degli animali o dei prodotti animali;
 - b. la tutela della salute umana e animale; o
@@ -1322,13 +1323,13 @@ Il veterinario cantonale o il chimico cantonale responsabile per la disposizione
 
 ###### Art. 109 Perseguimento penale
 
-<sup>1</sup> In caso di importazione o transito illegali, l’autorità cantonale competente per il perseguimento penale o l’USAV promuove un’azione penale. Se contemporaneamente sussiste un’infrazione alla LD[^135] o alla legge del 12 giugno 2009[^136] sull’IVA, è l’UDSC a promuovere un’azione penale.
+<sup>1</sup> In caso di importazione o transito illegali, l’autorità cantonale competente per il perseguimento penale o l’USAV promuove un’azione penale. Se contemporaneamente sussiste un’infrazione alla LD[^138] o alla legge del 12 giugno 2009[^139] sull’IVA, è l’UDSC a promuovere un’azione penale.
 
 <sup>2</sup> Su richiesta dell’autorità cantonale competente per il perseguimento penale o dell’USAV, l’UDSC notifica ed esegue i decreti penali e le decisioni penali per infrazioni che sono state oggetto di un’inchiesta da parte dello stesso UDSC.
 
 <sup>3</sup> In caso di esportazione illegale, l’autorità cantonale competente per il perseguimento penale promuove un’azione penale.
 
-<sup>4</sup> È fatto salvo l’articolo 37 LDerr.[^137]
+<sup>4</sup> È fatto salvo l’articolo 37 LDerr.[^140]
 
 # Capitolo 10: Disposizioni finali
 
@@ -1379,15 +1380,15 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 18 aprile 2007[^138] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali;
-- 2. l’ordinanza del 18 aprile 2007[^139] concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi;
-- 3. l’ordinanza del 27 agosto 2008[^140] concernente l’importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi.
+- 1. l’ordinanza del 18 aprile 2007[^141] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali;
+- 2. l’ordinanza del 18 aprile 2007[^142] concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi;
+- 3. l’ordinanza del 27 agosto 2008[^143] concernente l’importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi.
 
 II
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^141]
+...[^144]
 
 [^1]: RS 455
 [^2]: RS 817.0
@@ -1513,20 +1514,23 @@ I seguenti atti normativi sono modificati come segue:
 [^122]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
 [^123]: Introdotto dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
 [^124]: Introdotta dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
-[^125]: RS 235.1
-[^126]: Nuovo testo giusta l’all. n. 35 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^127]: RS 120.73
-[^128]: RS 152.1
-[^129]: RS 916.472
-[^130]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^131]: Introdotta dal n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^132]: RS 172.021
+[^125]: Nuovo testo del per. giusta l’all. 2 n. II 130 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^126]: Nuovo testo giusta l’all. 2 n. II 130 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^127]: RS 235.1
+[^128]: RS 235.11
+[^129]: Nuovo testo giusta l’all. n. 35 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^130]: RS 120.73
+[^131]: RS 152.1
+[^132]: RS 916.472
 [^133]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^134]: Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 1661).
-[^135]: RS 631.0
-[^136]: RS 641.20
-[^137]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^138]: [RU 2007 1847; 2008 2985 all. 6 n. II 1, 4157, 5197; 2009 1567; 2011 2699 all. 8 n. II 6, 5803 all. 2 n. II 7; 2012 2855; 2013 949, 3041 n. I 15; 2014 1691 all. 3 n. II 10, 2243 all. n. 3]
-[^139]: [RU 2007 2743; 2008 4167, 4867; 2012 2861, 6407 all. 2 n. 3; 2014 4521 all. 6 n. II 3]
-[^140]: [RU 2008 4173, 4869; 2009 1569; 2011 2699 all. 8 n. II 7; 2012 2863; 2015 1827 II]
-[^141]: Le mod. possono essere consultate alla RU 2015 5201.
+[^134]: Introdotta dal n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^135]: RS 172.021
+[^136]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^137]: Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 1661).
+[^138]: RS 631.0
+[^139]: RS 641.20
+[^140]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^141]: [RU 2007 1847; 2008 2985 all. 6 n. II 1, 4157, 5197; 2009 1567; 2011 2699 all. 8 n. II 6, 5803 all. 2 n. II 7; 2012 2855; 2013 949, 3041 n. I 15; 2014 1691 all. 3 n. II 10, 2243 all. n. 3]
+[^142]: [RU 2007 2743; 2008 4167, 4867; 2012 2861, 6407 all. 2 n. 3; 2014 4521 all. 6 n. II 3]
+[^143]: [RU 2008 4173, 4869; 2009 1569; 2011 2699 all. 8 n. II 7; 2012 2863; 2015 1827 II]
+[^144]: Le mod. possono essere consultate alla RU 2015 5201.

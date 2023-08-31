@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Verordnung vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS)"
 short: "EDAV-DS"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-843-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-843-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ein-, Durch- und Ausfuhr von Tieren <br>und Tierprodukt
 
 (EDAV-DS)
 
-vom 18. November 2015 (Stand am 1. Januar 2022)
+vom 18. November 2015 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1237,25 +1237,25 @@ Das Informationssystem EDAV enthält folgende Daten im Zusammenhang mit der Einf
 
 ###### Art. 102d Datenschutz
 
-Das BLV sorgt dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. Für die dafür notwendigen organisatorischen und technischen Massnahmen erlässt es ein Betriebsreglement.
+Das BLV sorgt dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. Für die dafür notwendigen organisatorischen und technischen Massnahmen erlässt es ein Bearbeitungsreglement.[^125]
 
-###### Art. 102e Rechte der betroffenen Personen
+###### Art. 102e[^126] Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der Personen, über die im Informationssystem EDAV Daten bearbeitet werden, insbesondere das Auskunfts-, das Berichtigungs- und das Löschungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^125] über den Datenschutz.
+<sup>1</sup> Die Rechte der Personen, über die im Informationssystem EDAV Daten bearbeitet werden, insbesondere das Auskunfts-, das Berichtigungs- und das Vernichtungsrecht, richten sich nach dem Datenschutzgesetz vom 25. September 2020[^127].
 
-<sup>2</sup> Will eine betroffene Person Rechte geltend machen, so muss sie sich über ihre Identität ausweisen und ein schriftliches Gesuch beim BLV einreichen.
+<sup>2</sup> Will eine betroffene Person Rechte geltend machen, so muss sie in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^128] ein Gesuch beim BLV einreichen.
 
 ###### Art. 102f Berichtigung von Daten
 
 Das BLV sorgt für die Berichtigung unrichtiger Daten.
 
-###### Art. 102g[^126] Informatiksicherheit
+###### Art. 102g[^129] Informatiksicherheit
 
-Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Cyberrisikenverordnung vom 27. Mai 2020[^127].
+Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Cyberrisikenverordnung vom 27. Mai 2020[^130].
 
 ###### Art. 102h Archivierung und Löschung der Daten
 
-<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^128].
+<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^131].
 
 <sup>2</sup> Die Daten zu erteilten Bewilligungen werden 20 Jahre nach der letzten Bearbeitung, die Daten zu abgelehnten Gesuchen fünf Jahre nach der letzten Bearbeitung gelöscht.
 
@@ -1271,12 +1271,12 @@ Das Informationssystem EDAV kann zum elektronischen Abgleich von Daten zu Einfuh
 
 Dem Importeur werden im Zusammenhang mit der Einfuhr folgende Gebühren und Kosten in Rechnung gestellt:
 
-- a. die Gebühren für Dienstleistungen und Verfügungen des BLV nach der Gebührenverordnung BLV vom 30. Oktober 1985[^129];
+- a. die Gebühren für Dienstleistungen und Verfügungen des BLV nach der Gebührenverordnung BLV vom 30. Oktober 1985[^132];
 - b. die Gebühren und Kosten, die durch Massnahmen und Kontrollen entstehen, die vom Bund oder den Kantonen angeordnet werden;
-- c.[^130] die Kosten für Laboruntersuchungen nach Artikel 64 Absatz 3;
+- c.[^133] die Kosten für Laboruntersuchungen nach Artikel 64 Absatz 3;
 - d. die Kosten für Laboruntersuchungen, die im Rahmen von Stichprobenuntersuchungen angeordnet werden, sofern ihr Befund ungünstig ist;
 - e. die Kosten der Quarantäne nach Artikel 85;
-- e<sup>bis</sup>.[^131] die Kosten, die durch vorübergehend zu treffende Schutzmassnahmen nach Artikel 5 Absatz 1 Buchstabe e verursacht werden;
+- e<sup>bis</sup>.[^134] die Kosten, die durch vorübergehend zu treffende Schutzmassnahmen nach Artikel 5 Absatz 1 Buchstabe e verursacht werden;
 - f. die Kosten, die durch eine Risikoanalyse im Einzelfall nach Artikel 5 Absatz 4 verursacht werden.
 
 <sup>2</sup> Die Kosten für die Laboruntersuchungen werden direkt vom beauftragten Labor in Rechnung gestellt.
@@ -1301,9 +1301,9 @@ Die Kantone können für Dienstleistungen, Kontrollen und Massnahmen zum Vollzug
 
 ###### Art. 107 Verfügungen und Rechtsmittel
 
-<sup>1</sup> Für Bewilligungen und andere Verfügungen des BLV gilt das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^132]. Für Einsprachen gilt zudem Artikel 59*b* TSG.
+<sup>1</sup> Für Bewilligungen und andere Verfügungen des BLV gilt das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^135]. Für Einsprachen gilt zudem Artikel 59*b* TSG.
 
-<sup>2</sup> Einsprachen und Beschwerden im Geltungsbereich der Lebensmittelgesetzgebung richten sich nach den Artikeln 67–71 LMG.[^133]
+<sup>2</sup> Einsprachen und Beschwerden im Geltungsbereich der Lebensmittelgesetzgebung richten sich nach den Artikeln 67–71 LMG.[^136]
 
 <sup>3</sup> Das Verfahren der kantonalen Vollzugsbehörden richtet sich nach dem Verfahrensrecht des Kantons.
 
@@ -1311,7 +1311,7 @@ Die Kantone können für Dienstleistungen, Kontrollen und Massnahmen zum Vollzug
 
 <sup>1</sup>
 
-Die Kantonstierärztin, der Kantonstierarzt, die Kantonschemikerin oder der Kantonschemiker, die oder der für die Verfügung von Massnahmen zuständig ist, meldet der zuständigen Strafverfolgungsbehörde festgestellte Widerhandlungen gegen die Tierseuchen-, Tierschutz-, Lebensmittel- und Tierzuchtgesetzgebung, insbesondere betreffend:[^134]
+Die Kantonstierärztin, der Kantonstierarzt, die Kantonschemikerin oder der Kantonschemiker, die oder der für die Verfügung von Massnahmen zuständig ist, meldet der zuständigen Strafverfolgungsbehörde festgestellte Widerhandlungen gegen die Tierseuchen-, Tierschutz-, Lebensmittel- und Tierzuchtgesetzgebung, insbesondere betreffend:[^137]
 
 - a. die Identität und die Herkunft von Tieren oder Tierprodukten;
 - b. den Schutz der Gesundheit von Mensch und Tier; oder
@@ -1321,13 +1321,13 @@ Die Kantonstierärztin, der Kantonstierarzt, die Kantonschemikerin oder der Kant
 
 ###### Art. 109 Strafverfolgung
 
-<sup>1</sup> Bei der widerrechtlichen Einfuhr oder Durchfuhr leitet die zuständige kantonale Strafverfolgungsbehörde oder das BLV eine Strafverfolgung ein. Liegt gleichzeitig eine Widerhandlung gegen das ZG[^135] oder gegen das Mehrwertsteuergesetz vom 12. Juni 2009[^136] vor, so leitet das BAZG eine Strafverfolgung ein.
+<sup>1</sup> Bei der widerrechtlichen Einfuhr oder Durchfuhr leitet die zuständige kantonale Strafverfolgungsbehörde oder das BLV eine Strafverfolgung ein. Liegt gleichzeitig eine Widerhandlung gegen das ZG[^138] oder gegen das Mehrwertsteuergesetz vom 12. Juni 2009[^139] vor, so leitet das BAZG eine Strafverfolgung ein.
 
 <sup>2</sup> Das BAZG eröffnet und vollstreckt auf Ersuchen der zuständigen kantonalen Strafverfolgungsbehörden oder des BLV die Strafbescheide und -verfügungen wegen Widerhandlungen, die vom BAZG untersucht wurden.
 
 <sup>3</sup> Bei der widerrechtlichen Ausfuhr leitet die zuständige kantonale Strafverfolgungsbehörde eine Strafverfolgung ein.
 
-<sup>4</sup> Vorbehalten bleibt Artikel 37 LMG.[^137]
+<sup>4</sup> Vorbehalten bleibt Artikel 37 LMG.[^140]
 
 # 10. Kapitel: Schlussbestimmungen
 
@@ -1378,15 +1378,15 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. die Verordnung vom 18. April 2007[^138] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten;
-- 2. die Verordnung vom 18. April 2007[^139] über die Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr;
-- 3. die Verordnung vom 27. August 2008[^140] über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr.
+- 1. die Verordnung vom 18. April 2007[^141] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten;
+- 2. die Verordnung vom 18. April 2007[^142] über die Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr;
+- 3. die Verordnung vom 27. August 2008[^143] über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^141]
+…[^144]
 
 [^1]: SR 455
 [^2]: SR 817.0
@@ -1512,20 +1512,23 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^122]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 411).
 [^123]: Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1661).
 [^124]: Eingefügt durch Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1661).
-[^125]: SR 235.1
-[^126]: Fassung gemäss Anhang Ziff. 35 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^127]: SR 120.73
-[^128]: SR 152.1
-[^129]: SR 916.472
-[^130]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 411).
-[^131]: Eingefügt durch Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 411).
-[^132]: SR 172.021
+[^125]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 130 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^126]: Fassung gemäss Anhang 2 Ziff. II 130 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^127]: SR 235.1
+[^128]: SR 235.11
+[^129]: Fassung gemäss Anhang Ziff. 35 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^130]: SR 120.73
+[^131]: SR 152.1
+[^132]: SR 916.472
 [^133]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 411).
-[^134]: Fassung gemäss Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1661).
-[^135]: SR 631.0
-[^136]: SR 641.20
-[^137]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 411).
-[^138]: [AS 2007 1847; 2008 2985 Anhang 6 Ziff. II 1, 4157, 5197; 2009 1567; 2011 2699 Anhang 8 Ziff. II 6, 5803 Anhang 2 Ziff. II 7; 2012 2855; 2013 949, 3041 Ziff. I 15; 2014 1691 Anhang 3 Ziff. II 10, 2243 Anhang Ziff. 3]
-[^139]: [AS 2007 2743; 2008 4167, 4867; 2012 2861, 6407 Anhang 2 Ziff. 3; 2014 4521 Anhang 6 Ziff. II 3]
-[^140]: [AS 2008 4173, 4869; 2009 1569; 2011 2699 Anhang 8 Ziff. II 7; 2012 2863; 2015 1827 Ziff. II]
-[^141]: Die Änderungen können unter AS 2015 5201 konsultiert werden.
+[^134]: Eingefügt durch Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 411).
+[^135]: SR 172.021
+[^136]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 411).
+[^137]: Fassung gemäss Ziff. I der V vom 3. März 2017, in Kraft seit 1. April 2017 (AS 2017 1661).
+[^138]: SR 631.0
+[^139]: SR 641.20
+[^140]: Fassung gemäss Ziff. I der V vom 15. Jan. 2020, in Kraft seit 1. März 2020 (AS 2020 411).
+[^141]: [AS 2007 1847; 2008 2985 Anhang 6 Ziff. II 1, 4157, 5197; 2009 1567; 2011 2699 Anhang 8 Ziff. II 6, 5803 Anhang 2 Ziff. II 7; 2012 2855; 2013 949, 3041 Ziff. I 15; 2014 1691 Anhang 3 Ziff. II 10, 2243 Anhang Ziff. 3]
+[^142]: [AS 2007 2743; 2008 4167, 4867; 2012 2861, 6407 Anhang 2 Ziff. 3; 2014 4521 Anhang 6 Ziff. II 3]
+[^143]: [AS 2008 4173, 4869; 2009 1569; 2011 2699 Anhang 8 Ziff. II 7; 2012 2863; 2015 1827 Ziff. II]
+[^144]: Die Änderungen können unter AS 2015 5201 konsultiert werden.
