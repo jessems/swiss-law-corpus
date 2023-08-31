@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/340"
 title: "Ordonnance du 25 mai 2011 sur l'utilisation des dénominations «montagne» et «alpage» pour les produits agricoles et les denrées alimentaires qui en sont issues (Ordonnance sur les dénominations «montagne» et «alpage», ODMA)"
 short: "ODMA"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-340-20210101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2011-340-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’utilisation des dénominations «montagne» et «alpage»
 
 (Ordonnance sur les dénominations «montagne» et «alpage», ODMA)
 
-du 25 mai 2011 (Etat le 1<sup>er</sup> janvier 2021)
+du 25 mai 2011 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -95,7 +95,7 @@ Les dénominations «montagne» et «alpage» peuvent aussi être utilisées lor
 - d. pour les animaux: l’abattage et la découpe;
 - e.[^8] pour le miel: l’extraction et la transformation en miel prêt à la consommation.
 
-<sup>4</sup> et <sup>5</sup> ...[^9]
+<sup>4</sup> et <sup>5</sup> …[^9]
 
 ###### Art. 8a[^10] Utilisation de la dénomination «montagne» ou «alpage» pour des ingrédients d’origine agricole
 
@@ -142,13 +142,13 @@ Les organismes de certification doivent demander à l’Office fédéral de l’
   - 1. mise en place d’une stratégie fondée sur l’évaluation des risques pour le contrôle des entreprises,
   - 2. échange d’informations avec d’autres organismes de certification ou des tiers mandatés par ces derniers et avec les autorités chargées des tâches d’exécution,
   - 3. application et suivi des mesures en vertu de l’art. 14*a*, al. 4, en cas d’irrégularités,
-  - 4. respect des dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^17].
+  - 4.[^17] respect des dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^18].
 
 <sup>2</sup> Ils doivent en outre satisfaire aux obligations visées aux art. 12 et 12*a*.
 
 <sup>3</sup> L’OFAG peut suspendre ou retirer l’autorisation d’un organisme de certification si celui-ci ne satisfait pas aux exigences et charges. Il informe immédiatement le Service d’accréditation Suisse (SAS) de sa décision.
 
-###### Art. 12[^18] Contrôle
+###### Art. 12[^19] Contrôle
 
 <sup>1</sup>
 
@@ -172,7 +172,7 @@ Chaque organisme de certification doit s’assurer que, dans les exploitations d
 
 <sup>5</sup> L’organisme de certification signale à l’OFAG et aux autorités cantonales compétentes les infractions constatées.
 
-###### Art. 12a[^19] Rapports des organismes de certification
+###### Art. 12a[^20] Rapports des organismes de certification
 
 Les organismes de certification présentent à l’OFAG un rapport annuel contenant les informations suivantes:
 
@@ -181,16 +181,16 @@ Les organismes de certification présentent à l’OFAG un rapport annuel conten
 
 ###### Art. 13 Obligations des exploitations
 
-Les exploitations visées à l’art. 12, al. 1, doivent:[^20]
+Les exploitations visées à l’art. 12, al. 1, doivent:[^21]
 
 - a. documenter les flux de marchandises;
 - b. établir une liste des exploitations qui fournissent des produits relevant de la présente ordonnance;
 - c. prendre toutes les mesures nécessaires pour identifier les lots de marchandises et pour éviter toute confusion avec des produits qui n’ont pas été obtenus conformément à la présente ordonnance;
 - d. aux fins de contrôle, permettre à l’organisme de certification d’accéder à tous les locaux d’exploitation, mettre à sa disposition les pièces justificatives nécessaires et lui donner tout renseignement utile.
 
-# Section 4 Exécution[^21]
+# Section 4 Exécution[^22]
 
-###### Art. 14[^22] Compétences
+###### Art. 14[^23] Compétences
 
 <sup>1</sup> S’il s’agit de denrées alimentaires, les organes cantonaux de contrôle des denrées alimentaires exécutent la présente ordonnance conformément à la législation sur les denrées alimentaires.
 
@@ -208,7 +208,7 @@ Dans le cadre de l’exécution, l’OFAG a notamment les tâches suivantes:
 
 <sup>5</sup> Les cantons signalent à l’OFAG et aux organismes de certification les infractions constatées.
 
-###### Art. 14a[^23] Surveillance des organismes de certification
+###### Art. 14a[^24] Surveillance des organismes de certification
 
 <sup>1</sup>
 
@@ -223,19 +223,19 @@ L’activité de surveillance de l’OFAG comprend notamment:
 
 <sup>4</sup> Il peut édicter des instructions à l’intention des organismes de certification. Les instructions comprennent également un catalogue destiné à l’harmonisation des procédures des organismes de certification en cas d’irrégularités.
 
-###### Art. 14b[^24] Inspection annuelle des organismes de certification
+###### Art. 14b[^25] Inspection annuelle des organismes de certification
 
 L’OFAG procède à une inspection annuelle auprès des organismes de certification autorisés en Suisse conformément à l’art. 11, dans la mesure où cela n’est pas garanti dans le cadre de l’accréditation.
 
-# Section 5 Dispositions finales[^25]
+# Section 5 Dispositions finales[^26]
 
 ###### Art. 15 Abrogation du droit en vigueur
 
-L’ordonnance du 8 novembre 2006 sur les désignations «montagne» et «alpage»[^26] est abrogée.
+L’ordonnance du 8 novembre 2006 sur les désignations «montagne» et «alpage»[^27] est abrogée.
 
 ###### Art. 16 Dispositions transitoires
 
-<sup>1</sup> Les produits comprenant la dénomination «montagne» ou «alpage» peuvent être étiquetés selon l’ordonnance du 8 novembre 2006 sur les désignations «montagne» et «alpage»[^27] jusqu’au 31 décembre 2013.
+<sup>1</sup> Les produits comprenant la dénomination «montagne» ou «alpage» peuvent être étiquetés selon l’ordonnance du 8 novembre 2006 sur les désignations «montagne» et «alpage»[^28] jusqu’au 31 décembre 2013.
 
 <sup>2</sup> Les stocks de produits étiquetés selon l’al. 1, existants le 1<sup>er</sup> janvier 2014, peuvent être remis jusqu’au 31 décembre 2014.
 
@@ -245,11 +245,11 @@ L’ordonnance du 8 novembre 2006 sur les désignations «montagne» et «alpage
 
 <sup>5</sup> La dénomination «Alpes» peut être utilisée selon le droit en vigueur pour les produits visés à l’art. 3, al. 2, jusqu’au 31 décembre 2013.
 
-<sup>6</sup> Les marques comportant la dénomination «Alpes» qui ont été enregistrées de bonne foi avant le 1<sup>er</sup> janvier 2011 peuvent être utilisées pour les produits visés à l’art. 3, al. 2, qui ne satisfont pas aux exigences de la présente ordonnance.[^28]
+<sup>6</sup> Les marques comportant la dénomination «Alpes» qui ont été enregistrées de bonne foi avant le 1<sup>er</sup> janvier 2011 peuvent être utilisées pour les produits visés à l’art. 3, al. 2, qui ne satisfont pas aux exigences de la présente ordonnance.[^29]
 
 <sup>7</sup> Les marques comprenant la dénomination «Alpes» qui ont été enregistrées entre le 1<sup>er</sup> janvier 2011 et le 31 décembre 2011 peuvent être utilisées jusqu’au 31 décembre 2013 pour des produits visés à l’art. 3, al. 2, ne satisfaisant pas aux exigences de la présente ordonnance.
 
-###### Art. 16a[^29] Disposition transitoire relative à la modification du 18 octobre 2017
+###### Art. 16a[^30] Disposition transitoire relative à la modification du 18 octobre 2017
 
 Les organismes de certification et les organes de contrôle qui, avant l’entrée en vigueur de la modification du 18 octobre 2017, exerçaient déjà des activités dans le cadre de la présente ordonnance et qui sont accrédités conformément à l’art. 11, al. 1, let. a, sont considérés comme des organismes de certification autorisés conformément à l’art. 11, al. 1.
 
@@ -273,16 +273,17 @@ La présente ordonnance entre en vigueur 1<sup>er</sup> janvier 2012.
 [^14]: Introduit par le ch. I de l’O du 18 oct. 2017 (RO 2017 6089). Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5491).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089).
 [^16]: RS 946.512
-[^17]: RS 235.1
-[^18]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5491).
-[^19]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5491).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089).
+[^17]: Nouvelle teneur selon l’annexe 2 ch. II 127 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^18]: RS 235.1
+[^19]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5491).
+[^20]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5491).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089).
-[^23]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089).
 [^24]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089).
-[^25]: Anciennement avant l’art. 14.
-[^26]: [RO 2006 4833, 2008 5835]
-[^27]: [RO 2006 4833, 2008 5835]
-[^28]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089).
-[^29]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089 7645).
+[^25]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089).
+[^26]: Anciennement avant l’art. 14.
+[^27]: [RO 2006 4833; 2008 5835]
+[^28]: [RO 2006 4833; 2008 5835]
+[^29]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089).
+[^30]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6089 7645).
