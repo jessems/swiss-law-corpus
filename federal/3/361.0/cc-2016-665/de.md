@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Verordnung vom 26. Oktober 2016 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2016-665-20230101-de-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2016-665-20230901-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das automatisierte Polizeifahndungssystem
 
 (RIPOL-Verordnung)
 
-vom 26. Oktober 2016 (Stand am 1. Januar 2023)
+vom 26. Oktober 2016 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -42,14 +42,14 @@ Diese Verordnung regelt für das automatisierte Polizeifahndungssystem (RIPOL):
 
 <sup>1</sup>
 
-Das Bundesamt für Polizei (fedpol) ist Inhaber der Datenbank und trägt die Verantwortung für RIPOL. Es übernimmt dabei folgende Aufgaben:
+Das Bundesamt für Polizei (fedpol) ist das für RIPOL verantwortliche Bundesorgan. Es übernimmt dabei folgende Aufgaben:[^2]
 
 - a. Es ist verantwortlich für die rechtmässige Nutzung und Bearbeitung der Datenbank und gewährt die Informatiksicherheit.
 - b. Es koordiniert seine Tätigkeiten mit den am RIPOL beteiligten Behörden.
 - c. Es behandelt Auskunftsbegehren.
 - d. Es erteilt der Benutzerin oder dem Benutzer die notwendigen Bewilligungen für den Gebrauch des Systems.
 - e. Es überwacht die Einhaltung dieser Verordnung und die gestützt darauf erlassenen Weisungen.
-- f. Es erlässt ein Bearbeitungsreglement nach Artikel 21 der Verordnung vom 14. Juni 1993[^2] zum Bundesgesetz über den Datenschutz.
+- f.[^3] Es erlässt ein Bearbeitungsreglement nach Artikel 6 der Datenschutzverordnung vom 31. August 2022[^4] (DSV).
 
 <sup>2</sup> Die beteiligten Behörden tragen in ihrem Bereich die Verantwortung für die Datenverarbeitung im RIPOL. Sie sind insbesondere verantwortlich dafür, dass die Daten, die sie melden oder eingeben, richtig sind.
 
@@ -76,29 +76,29 @@ Im RIPOL haben die nachfolgend aufgeführten Datenfelder jeweils die folgenden I
 Folgende Behörden können fedpol Ausschreibungen für die Eingabe in das RIPOL melden:
 
 - a. die Bundesanwaltschaft für Zwecke nach Artikel 15 Absatz 1 Buchstabe a BPI;
-- b.[^3] der Direktionsbereich Internationale Rechtshilfe im Bundesamt für Justiz für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und i BPI;
-- c.[^4] das Staatssekretariat für Migration für Zwecke nach Artikel 15 Absatz 1 Buchstaben e, f und i BPI;
-- d.[^5] die Oberzolldirektion für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und i BPI;
+- b.[^5] der Direktionsbereich Internationale Rechtshilfe im Bundesamt für Justiz für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und i BPI;
+- c.[^6] das Staatssekretariat für Migration für Zwecke nach Artikel 15 Absatz 1 Buchstaben e, f und i BPI;
+- d.[^7] die Oberzolldirektion für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und i BPI;
 - e. die Militärjustizbehörden für Zwecke nach Artikel 15 Absatz 1 Buchstabe a BPI;
 - f. die Polizeibehörden der Kantone für Zwecke nach Artikel 15 Absatz 1 BPI;
-- g.[^6] die Eidgenössische Spielbankenkommission für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und i BPI;
-- h.[^7] die Zentralbehörde zur Behandlung internationaler Kindesentführungen nach dem Übereinkommen vom 25. Oktober 1980[^8] über die zivilrechtlichen Aspekte internationaler Kindesentführung im Bundesamt für Justiz, zur Erfüllung der Aufgaben nach Artikel 15 Absatz 1 Buchstaben a, c, d und l BPI;
-- i.[^9] die Strassenverkehrsämter für Zwecke nach Artikel 15 Absatz 1 Buchstaben g und h BPI;
-- j.[^10] die Straf- und Massnahmenvollzugsbehörden für Zwecke nach Artikel 15 Absatz 1 Buchstaben c, d und l BPI;
-- k.[^11] der Nachrichtendienst des Bundes (NDB) für Zwecke nach Artikel 15 Absatz 1 Buchstabe k BPI;
-- l. die Vollzugsstelle des Bundes für den Zivildienst[^12] für Zwecke nach Artikel 15 Absatz 1 Buchstabe a BPI;
-- m.[^13] …
-- n.[^14] fedpol als Verwaltungsstrafbehörde für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und g BPI.
+- g.[^8] die Eidgenössische Spielbankenkommission für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und i BPI;
+- h.[^9] die Zentralbehörde zur Behandlung internationaler Kindesentführungen nach dem Übereinkommen vom 25. Oktober 1980[^10] über die zivilrechtlichen Aspekte internationaler Kindesentführung im Bundesamt für Justiz, zur Erfüllung der Aufgaben nach Artikel 15 Absatz 1 Buchstaben a, c, d und l BPI;
+- i.[^11] die Strassenverkehrsämter für Zwecke nach Artikel 15 Absatz 1 Buchstaben g und h BPI;
+- j.[^12] die Straf- und Massnahmenvollzugsbehörden für Zwecke nach Artikel 15 Absatz 1 Buchstaben c, d und l BPI;
+- k.[^13] der Nachrichtendienst des Bundes (NDB) für Zwecke nach Artikel 15 Absatz 1 Buchstabe k BPI;
+- l. die Vollzugsstelle des Bundes für den Zivildienst[^14] für Zwecke nach Artikel 15 Absatz 1 Buchstabe a BPI;
+- m.[^15] …
+- n.[^16] fedpol als Verwaltungsstrafbehörde für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und g BPI.
 
 <sup>2</sup>
 
 Folgende am RIPOL beteiligte Behörden können Ausschreibungen im Rahmen der gesetzlichen Aufgaben auch direkt in das RIPOL eingeben:
 
 - a. fedpol zur Bekämpfung des organisierten Verbrechens, für Fernhaltemassnahmen gegenüber Ausländern, welche die innere oder äussere Sicherheit gefährden, sowie auf Ersuchen einer Behörde des Auslandes, des Bundes oder der Kantone für Zwecke nach Artikel 15 Absatz 1 BPI;
-- a<sup>bis</sup>.[^15] fedpol als Verwaltungsstrafbehörde für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und g BPI;
+- a<sup>bis</sup>.[^17] fedpol als Verwaltungsstrafbehörde für Zwecke nach Artikel 15 Absatz 1 Buchstaben a und g BPI;
 - b. die Polizeibehörden der Kantone nach Artikel 15 Absatz 1 BPI;
 - c. die Strassenverkehrsämter für Kennzeichen;
-- d.[^16] …
+- d.[^18] …
 
 ###### Art. 5 Auskunftspflicht der Zivilstandsämter
 
@@ -112,34 +112,34 @@ Die Zivilstandsämter sind verpflichtet, fedpol und den ausschreibenden Behörde
 
 Folgende Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben Daten mittels Abrufverfahren direkt abfragen:
 
-- a.[^17] die Bundesanwaltschaft, das BAZG sowie die Polizeibehörden der Kantone: nach Ausschreibungen von Personen und ungeklärten Straftaten;
-- a<sup>bis</sup>.[^18]
+- a.[^19] die Bundesanwaltschaft, das BAZG sowie die Polizeibehörden der Kantone: nach Ausschreibungen von Personen und ungeklärten Straftaten;
+- a<sup>bis</sup>.[^20]
   fedpol:
   - 1. als Verwaltungsstrafbehörde: nach Ausschreibungen von Personen und ungeklärten Straftaten,
-  - 2. zur Bearbeitung von Gesuchen um Erwerbs- und Ausnahmebewilligungen für Vorläuferstoffe, zur Überprüfung dieser Bewilligungen und zur Bearbeitung von Verdachtsmeldungen nach dem Vorläuferstoffgesetz vom 25. September 2020[^19]: nach Ausschreibungen von Personen und Ausweisen;
+  - 2. zur Bearbeitung von Gesuchen um Erwerbs- und Ausnahmebewilligungen für Vorläuferstoffe, zur Überprüfung dieser Bewilligungen und zur Bearbeitung von Verdachtsmeldungen nach dem Vorläuferstoffgesetz vom 25. September 2020[^21]: nach Ausschreibungen von Personen und Ausweisen;
 - b. die Schweizerischen Vertretungen im Ausland mit konsularischen Aufgaben: nach Ausschreibungen von Personen und Ausweisen;
 - c. das Bundesamt für Justiz, der Beschwerdedienst des Eidgenössischen Justiz- und Polizeidepartements (EJPD) und die Militärjustizbehörden: nach Ausschreibungen von Personen und Ausweisen;
 - d. das Staatssekretariat für Migration: nach Ausschreibungen von Personen und Ausweisen;
 - e. das Staatssekretariat für Wirtschaft (SECO), die kantonalen und kommunalen Arbeitsmarktbehörden sowie diejenigen kantonalen oder kommunalen Behörden, die ausländerrechtliche Aufgaben wahrnehmen, nach Ausschreibungen von Ausweisen und ausländischen Personen;
-- f.[^20] die Strassenverkehrs- und Schifffahrtsämter: nach Ausschreibungen von Fahrzeugen, Sachen und Ausweisen;
+- f.[^22] die Strassenverkehrs- und Schifffahrtsämter: nach Ausschreibungen von Fahrzeugen, Sachen und Ausweisen;
 - g. das Interpol-Generalsekretariat und die ausländischen Interpol-Stellen: nach Ausschreibungen von Fahrzeugen, Sachen und Ausweisen, mit Ausnahme der personenbezogenen Daten;
-- h. die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 1997[^21] über Massnahmen zur Wahrung der inneren Sicherheit: nach Ausschreibungen von Personen und Ausweisen;
-- i. die ausstellenden Behörden gemäss dem Ausweisgesetz vom 22. Juni 2001[^22]: nach Ausschreibungen von Personen und Ausweisen zur Abklärung allfälliger Verweigerungsgründe;
-- j.[^23] der NDB: nach Ausschreibungen von Personen, nach ungeklärten Straftaten zur Feststellung des Aufenthaltsorts von Personen und des Standorts von Fahrzeugen sowie zur verdeckten Registrierung, zur Ermittlungsanfrage oder zur gezielten Kontrolle von Personen und Fahrzeugen zur Abwehr von Bedrohungen für die öffentliche Sicherheit: nach dem Nachrichtendienstgesetz vom 25. September 2015[^24];
+- h. die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 1997[^23] über Massnahmen zur Wahrung der inneren Sicherheit: nach Ausschreibungen von Personen und Ausweisen;
+- i. die ausstellenden Behörden gemäss dem Ausweisgesetz vom 22. Juni 2001[^24]: nach Ausschreibungen von Personen und Ausweisen zur Abklärung allfälliger Verweigerungsgründe;
+- j.[^25] der NDB: nach Ausschreibungen von Personen, nach ungeklärten Straftaten zur Feststellung des Aufenthaltsorts von Personen und des Standorts von Fahrzeugen sowie zur verdeckten Registrierung, zur Ermittlungsanfrage oder zur gezielten Kontrolle von Personen und Fahrzeugen zur Abwehr von Bedrohungen für die öffentliche Sicherheit: nach dem Nachrichtendienstgesetz vom 25. September 2015[^26];
 - k. die Straf- und Massnahmenvollzugsbehörden: nach Ausschreibungen von Personen sowie ungeklärten Straftaten;
-- l. die Vollzugsstelle des Bundes für den Zivildienst[^25]: nach Ausschreibungen von Personen;
+- l. die Vollzugsstelle des Bundes für den Zivildienst[^27]: nach Ausschreibungen von Personen;
 - m. die Eidgenössische Spielbankenkommission: nach Ausschreibungen von Personen sowie ungeklärten Straftaten;
 - n die zentrale Inkassostelle der Finanzverwaltung: nach Ausschreibungen von Personen und Ausweisen zur Beurteilung der Uneinbringlichkeit von Forderungen und Verlustscheinen;
 - o. die Militärische Sicherheit (Mil Sich) bei Erfüllung kriminalpolizeilicher Tätigkeiten und Strassenverkehrskontrollen: nach Ausschreibungen von ungeklärten Straftaten;
 - p. die Konsularische Direktion nach Ausschreibungen von Personen;
 - q. Swissmedic, Abteilung Strafrecht: nach Ausschreibungen von Personen und Ausweisen;
-- r.[^26] die für den Vollzug von Landesverweisungen nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Schweizerischen Strafgesetzbuches[^27] oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^28] zuständigen Behörden: nach Ausschreibungen von Personen;
-- s.[^29] das Protokoll EDA nach Ausschreibungen von Personen;
-- t.[^30] die ständige Mission der Schweiz beim Büro der Vereinten Nationen und den anderen internationalen Organisationen in Genf nach Ausschreibungen von Personen;
-- u.[^31] die Transportpolizei: nach Ausschreibungen von Personen und ungeklärten Straftaten.
-- v.[^32] das Bundesamt für Zivilluftfahrt BAZL: nach Ausschreibungen von Fahrzeugen und Sachen;
-- w.[^33] das SECO, die Zentralstelle Waffen (fedpol) und die kantonalen Waffenbüros: nach Ausschreibungen von Sachen und Personen;
-- x.[^34] die Einbürgerungs- und Migrationsbehörden der Kantone: nach Ausschreibungen von Personen.
+- r.[^28] die für den Vollzug von Landesverweisungen nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Schweizerischen Strafgesetzbuches[^29] oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^30] zuständigen Behörden: nach Ausschreibungen von Personen;
+- s.[^31] das Protokoll EDA nach Ausschreibungen von Personen;
+- t.[^32] die ständige Mission der Schweiz beim Büro der Vereinten Nationen und den anderen internationalen Organisationen in Genf nach Ausschreibungen von Personen;
+- u.[^33] die Transportpolizei: nach Ausschreibungen von Personen und ungeklärten Straftaten.
+- v.[^34] das Bundesamt für Zivilluftfahrt BAZL: nach Ausschreibungen von Fahrzeugen und Sachen;
+- w.[^35] das SECO, die Zentralstelle Waffen (fedpol) und die kantonalen Waffenbüros: nach Ausschreibungen von Sachen und Personen;
+- x.[^36] die Einbürgerungs- und Migrationsbehörden der Kantone: nach Ausschreibungen von Personen.
 
 <sup>2</sup> Führt die Anfrage zu einem Treffer, so sind der abfragenden Behörde alle Informationen, die mit der Person oder mit der ungeklärten Straftat zusammenhängen, zu übermitteln.
 
@@ -157,18 +157,18 @@ Folgende Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben Daten mitt
 
 Die nachfolgenden Warnungen gelten für alle Ausschreibungen:
 
-- a.[^35] T für in Terrorismus-Aktivitäten involviert;
+- a.[^37] T für in Terrorismus-Aktivitäten involviert;
 - b. W für bewaffnet;
 - c. G für gewalttätig;
 - d. N für gefährlicher Stoff;
 - e. B für Betäubungsmittelhändler;
-- f.[^36] F für Fluchtgefahr oder geflohen;
+- f.[^38] F für Fluchtgefahr oder geflohen;
 - g. S für Freitodgefahr;
 - h. L für lebensgefährliche Krankheit;
 - i. A für braucht Medikamente;
 - j. R für ionisierende Strahlung (Radioaktivität);
 - k. > für Vorsicht;
-- l.[^37] X für Gefahr für die öffentliche Gesundheit.
+- l.[^39] X für Gefahr für die öffentliche Gesundheit.
 
 <sup>2</sup>
 
@@ -181,7 +181,7 @@ Die nachfolgenden Hinweise gelten für alle Ausschreibungen:
 - e. X für Verfügung nicht eröffnet;
 - f. Y für Umwandlungshaft oder Busse;
 - g. Q für Antragsdelikt;
-- h.[^38] Z für vermisste, schutzbedürftige, kranke, unter umfassender Beistandschaft stehende, süchtige, verwahrloste und weitere aufgrund ziviler Angelegenheiten gesuchte Personen;
+- h.[^40] Z für vermisste, schutzbedürftige, kranke, unter umfassender Beistandschaft stehende, süchtige, verwahrloste und weitere aufgrund ziviler Angelegenheiten gesuchte Personen;
 - i. § Information via Telefon oder Fax;
 - j. D für umgehend SIRENE anrufen.
 
@@ -203,9 +203,9 @@ Diese Daten können zwecks Erfüllung ihrer gesetzlichen Aufgaben nach Artikel 1
 
 <sup>3</sup> Fedpol, das BAZG und die Polizeibehörden der Kantone können im Einzelfall Daten aus dem RIPOL schriftlich oder mündlich den Behörden nach Artikel 6 bekanntgeben, soweit diese sie zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
-<sup>4</sup> Fedpol kann auf Anfrage Daten aus dem RIPOL schriftlich oder mündlich dem Europäischen Polizeiamt (Europol) im Rahmen der Zusammenarbeit bei der Bekämpfung der internationalen Kriminalität in den Kriminalitätsbereichen nach Artikel 3 des Abkommens vom 24. September 2004[^39] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt bekanntgeben.
+<sup>4</sup> Fedpol kann auf Anfrage Daten aus dem RIPOL schriftlich oder mündlich dem Europäischen Polizeiamt (Europol) im Rahmen der Zusammenarbeit bei der Bekämpfung der internationalen Kriminalität in den Kriminalitätsbereichen nach Artikel 3 des Abkommens vom 24. September 2004[^41] zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt bekanntgeben.
 
-<sup>5</sup> Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Auskunft intern gemäss der Informationsschutzverordnung vom 4. Juli 2007[^40] zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
+<sup>5</sup> Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Auskunft intern gemäss der Informationsschutzverordnung vom 4. Juli 2007[^42] zu behandeln ist und nicht an weitere Interessierte weitergegeben werden darf.
 
 ###### Art. 10 RIPOL-Offline
 
@@ -220,8 +220,8 @@ Diese Daten können zwecks Erfüllung ihrer gesetzlichen Aufgaben nach Artikel 1
 Aus dem RIPOL können Daten der folgenden Informationssysteme abgefragt werden:
 
 - a. Zentrales Migrationsinformationssystem (ZEMIS);
-- b.[^41] Subsystem IVZ-Fahrzeuge des Informationssystems Verkehrszulassung (IVZ-Fahrzeuge);
-- c.[^42] Subsystem IVZ-Personen des Informationssystems Verkehrszulassung (IVZ-Personen);
+- b.[^43] Subsystem IVZ-Fahrzeuge des Informationssystems Verkehrszulassung (IVZ-Fahrzeuge);
+- c.[^44] Subsystem IVZ-Personen des Informationssystems Verkehrszulassung (IVZ-Personen);
 - d. Datenbank Automated Search Facility von Interpol (ASF);
 - e. nationaler Teil des Schengener Informationssystems (N-SIS);
 - f. Informationssystem für Ausweisschriften (ISA);
@@ -234,8 +234,8 @@ Aus dem RIPOL können Daten der folgenden Informationssysteme abgefragt werden:
 Das RIPOL kann zusätzlich mit folgenden Informationssystemen elektronisch Daten austauschen:
 
 - a. ZEMIS;
-- b.[^43] IVZ-Fahrzeuge;
-- c.[^44] IVZ-Personen;
+- b.[^45] IVZ-Fahrzeuge;
+- c.[^46] IVZ-Personen;
 - d. ASF-Interpol;
 - e. N-SIS;
 - f. ISA;
@@ -243,8 +243,8 @@ Das RIPOL kann zusätzlich mit folgenden Informationssystemen elektronisch Daten
 - h. Infostar;
 - i. Informationssystem eVERA des Eidgenössischen Departements für auswärtige Angelegenheiten;
 - j. kantonale Informationssysteme der Polizei sowie der Strassen- und Schifffahrtsämter;
-- k.[^45] Informationssystem Ordipro des EDA;
-- l.[^46] automatisiertes Fingerabdruck-Identifikationssystem (AFIS).
+- k.[^47] Informationssystem Ordipro des EDA;
+- l.[^48] automatisiertes Fingerabdruck-Identifikationssystem (AFIS).
 
 ###### Art. 12 Ausschreibungen
 
@@ -254,9 +254,11 @@ Die Arten der Ausschreibungen sowie deren Prüfung und Verbreitung müssen von f
 
 ###### Art. 13 Rechte der Betroffenen
 
-<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^47] über den Datenschutz.
+<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Vernichtungsrecht, richten sich nach den Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^49].[^50]
 
-<sup>2</sup> Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch bei fedpol oder einer Polizeibehörde des Kantons einzureichen. Umfasst das Gesuch auch Auskünfte über Ausschreibungen auf der Grundlage eines ausländischen Ersuchens, hat das Gesuch eine Zustimmung zur Rücksprache mit der ausländischen Behörde zu enthalten.
+<sup>1bis</sup> Gesuche um Auskunft darüber, ob eine betroffene Person zur Festnahme zum Zweck der Auslieferung ausgeschrieben ist, richten sich nach Artikel 8*a* BPI[^51].[^52]
+
+<sup>2</sup> Will eine betroffene Person Rechte geltend machen, so muss sie in der Form nach Artikel 16 DSV[^53] ein Gesuch bei fedpol oder einer Polizeibehörde des Kantons einreichen.[^54] Umfasst das Gesuch auch Auskünfte über Ausschreibungen auf der Grundlage eines ausländischen Ersuchens, hat das Gesuch eine Zustimmung zur Rücksprache mit der ausländischen Behörde zu enthalten.
 
 <sup>3</sup> Die Behörden des Bundes und der Kantone entscheiden nach Rücksprache mit der Behörde, welche die Daten eingetragen hat oder hat eintragen lassen, und eröffnen ihren Entscheid mit einer beschwerdefähigen Verfügung. Sie informieren fedpol über ihren Entscheid.
 
@@ -268,8 +270,8 @@ Die Arten der Ausschreibungen sowie deren Prüfung und Verbreitung müssen von f
 
 Die Datensicherheit richtet sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^48] zum Bundesgesetz über den Datenschutz;
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^49].[^50]
+- a.[^55] der DSV[^56];
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^57].[^58]
 
 <sup>3</sup> Die beteiligten Behörden treffen in ihren Bereichen die gemäss den datenschutzrechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahmen.
 
@@ -277,9 +279,9 @@ Die Datensicherheit richtet sich nach:
 
 ###### Art. 15 Protokollierung
 
-<sup>1</sup> Im RIPOL werden die Benutzerinnen und Benutzer, welche die Daten erfassen oder mutieren, laufend protokolliert. Das Protokoll ist während eines Jahres aufzubewahren.
+<sup>1</sup> Im RIPOL werden die Benutzerinnen und Benutzer, welche die Daten erfassen oder mutieren, laufend protokolliert. Das Protokoll ist während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufzubewahren.[^59]
 
-<sup>2</sup> Die Abfragen betreffend Personen und Geschädigte werden laufend protokolliert und während eines Jahres aufbewahrt.
+<sup>2</sup> Die Abfragen betreffend Personen und Geschädigte werden laufend protokolliert. Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^60]
 
 ###### Art. 16 Aufbewahrungsdauer
 
@@ -293,7 +295,7 @@ Für Personenausschreibungen gelten folgende Bestimmungen:
 - b. Die Daten über Fernhalte- und Zwangsmassnahmen gegen Ausländer nach Artikel 15 Absatz 1 Buchstabe d BPI werden bis zum Ablauf der Gültigkeit, jedoch längstens bis zum 100. Altersjahr, aufbewahrt.
 - c. Die Daten über Vermisstmeldungen werden bis zum Ablauf der Gültigkeit aufbewahrt, jedoch höchstens bis zum 100. Altersjahr.
 - d. Die Daten von Kindern, bei denen ein erhöhtes Risiko gegeben ist, dass sie entführt werden könnten oder von Personen, die eine solche Entführung begehen könnten, werden höchstens ein Jahr nach Eingabe aufbewahrt.
-- e.[^51] Die Daten über erwachsene urteilsfähige, schutzbedürftige Personen werden bis zum Ablauf der Gültigkeit aufbewahrt, jedoch höchstens bis zum 100. Altersjahr.
+- e.[^61] Die Daten über erwachsene urteilsfähige, schutzbedürftige Personen werden bis zum Ablauf der Gültigkeit aufbewahrt, jedoch höchstens bis zum 100. Altersjahr.
 
 <sup>3</sup>
 
@@ -587,62 +589,72 @@ Anhang 2
 
 I
 
-Die RIPOL-Verordnung vom 15. Oktober 2008[^52] wird aufgehoben.
+Die RIPOL-Verordnung vom 15. Oktober 2008[^62] wird aufgehoben.
 
 II
 
-…[^53]
+…[^63]
 
 [^1]: SR 361
-[^2]: SR 235.11
-[^3]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^4]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^2]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^3]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^4]: SR 235.11
 [^5]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
 [^6]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
 [^7]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^8]: SR 0.211.230.02
+[^8]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
 [^9]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^10]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^10]: SR 0.211.230.02
 [^11]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^12]: Seit 1.1.2019: Bundesamt für Zivildienst.
-[^13]: Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Aufgehoben durch Ziff. I der V vom 19. Okt. 2022, mit Wirkung seit 22. Nov. 2022 (AS 2022 649).
-[^14]: Eingefügt durch Anhang 2 Ziff. 6 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
-[^15]: Eingefügt durch Anhang 2 Ziff. 6 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
-[^16]: Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Aufgehoben durch Ziff. I der V vom 19. Okt. 2022, mit Wirkung seit 22. Nov. 2022 (AS 2022 649).
-[^17]: Fassung gemäss Anhang 2 Ziff. 6 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
-[^18]: Eingefügt durch Anhang 2 Ziff. 6 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
-[^19]: SR 941.42
-[^20]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^21]: SR 120
-[^22]: SR 143.1
-[^23]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^24]: SR 121
-[^25]: Seit 1.1.2019: Bundesamt für Zivildienst.
-[^26]: Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^27]: SR 311.0
-[^28]: SR 321.0
-[^29]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
-[^30]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
-[^31]: Eingefügt durch Ziff. I 10 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^32]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649, 675).
-[^33]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649, 675).
+[^12]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^13]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^14]: Seit 1.1.2019: Bundesamt für Zivildienst.
+[^15]: Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Aufgehoben durch Ziff. I der V vom 19. Okt. 2022, mit Wirkung seit 22. Nov. 2022 (AS 2022 649).
+[^16]: Eingefügt durch Anhang 2 Ziff. 6 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
+[^17]: Eingefügt durch Anhang 2 Ziff. 6 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
+[^18]: Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Aufgehoben durch Ziff. I der V vom 19. Okt. 2022, mit Wirkung seit 22. Nov. 2022 (AS 2022 649).
+[^19]: Fassung gemäss Anhang 2 Ziff. 6 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
+[^20]: Eingefügt durch Anhang 2 Ziff. 6 der Vorläuferstoffverordnung vom 25. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 353).
+[^21]: SR 941.42
+[^22]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^23]: SR 120
+[^24]: SR 143.1
+[^25]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^26]: SR 121
+[^27]: Seit 1.1.2019: Bundesamt für Zivildienst.
+[^28]: Eingefügt durch Ziff. I 11 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^29]: SR 311.0
+[^30]: SR 321.0
+[^31]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
+[^32]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
+[^33]: Eingefügt durch Ziff. I 10 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
 [^34]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649, 675).
-[^35]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^36]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^37]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^35]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649, 675).
+[^36]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649, 675).
+[^37]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
 [^38]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^39]: SR 0.362.2
-[^40]: SR 510.411
-[^41]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-[^42]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^39]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^40]: Fassung gemäss Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^41]: SR 0.362.2
+[^42]: SR 510.411
 [^43]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
 [^44]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-[^45]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
-[^46]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^47]: SR 235.1
-[^48]: SR 235.11
-[^49]: SR 120.73
-[^50]: Fassung gemäss Anhang Ziff. 18 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^51]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^52]: [AS 2008 5013; 2009 6937 Anhang 4 Ziff. II 15; 2011 1031 Anhang 3 Ziff. 4; 2014 3789 Ziff. I 4]
-[^53]: Die Änderung kann unter AS 2016 3931 konsultiert werden.
+[^45]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^46]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^47]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
+[^48]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^49]: SR 235.1
+[^50]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^51]: SR 361
+[^52]: Eingefügt durch Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^53]: SR 235.11
+[^54]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^55]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^56]: SR 235.11
+[^57]: SR 120.73
+[^58]: Fassung gemäss Anhang Ziff. 18 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^59]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^60]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^61]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^62]: [AS 2008 5013; 2009 6937 Anhang 4 Ziff. II 15; 2011 1031 Anhang 3 Ziff. 4; 2014 3789 Ziff. I 4]
+[^63]: Die Änderung kann unter AS 2016 3931 konsultiert werden.
