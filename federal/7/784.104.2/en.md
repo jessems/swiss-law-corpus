@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/701"
 title: "Ordinance of 5 November 2014 on Internet Domains (OID)"
 short: "OID"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/701/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2014-701-20210101-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/701/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2014-701-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Internet Domains
 
 (OID)
 
-of 5 November 2014 (Status as of 1 January 2021)
+of 5 November 2014 (Status as of 1 September 2023)
 
 The Swiss Federal Council,
 
@@ -261,7 +261,7 @@ The registry may on its own initiative or must on request from a service in term
 
 <sup>3</sup> At the request of a Swiss authority intervening within its sphere of competence, the registry shall request the holder of a domain name without a valid Swiss correspondence address to indicate such an address and to disclose its identity within 30 days. The registry shall revoke the domain name if the holder does not comply within the time limit; it shall notify the requesting Swiss authority of the revocation.[^19]
 
-<sup><sup>4</sup></sup> <sup>Otherwise, Article 13</sup>*<sup>b</sup>*<sup>TCA applies by analogy to the administrative assistance gua</sup><sup>r</sup><sup>anteed by the registry.</sup>
+<sup><sup>4</sup></sup> <sup>Otherwise, Article 13</sup>*<sup>b</sup>*<sup>TCA applies by analogy to the administrative assistance guaranteed by the registry.</sup>
 
 ## Section 3 Registrars
 
@@ -283,12 +283,12 @@ The registry must conclude a registrar contract when the applicant meets the fol
 - c. it masters the hardware and software as well as the technical rules making it possible to carry out registrations and other administrative operations with the registry;
 - d. it has put in place a procedure for verifying the identification data provided by applicants for domain names;
 - e. it has the human and technical resources necessary to ensure the maintenance and updating of the administrative and technical data provided by applicants for or holders of domain names;
-- f. it has the information technology hardware and software necessary to ensure the security of the personal data provided by applicants for domain names and archives the latter in conformity with the provisions of the Federal Act of 19 June 1992[^20] on Data Protection;
+- f.[^20] it has the information technology hardware and software necessary to ensure the security of the personal data provided by applicants for domain names and archives the latter in conformity with the provisions of the Data Protection Act of 25 September 2020[^21];
 - g. it has provided the required guarantees in the event of doubtful solvency or of non-payment; the amount of these guarantees, attracting a rate of interest that applies to savings accounts, shall not exceed the anticipated risk to the registry.
 
 <sup>3</sup> The application to conclude a registrar contract is addressed to the registry. It includes all the documents, data and information that make it possible to assess compliance by the applicant with the prescribed conditions.
 
-<sup><sup>4</sup></sup> <sup>Any change in the facts on which the registrar contract is based must be commun</sup><sup>i</sup><sup>cated to the regi</sup><sup>s</sup><sup>try.</sup>
+<sup><sup>4</sup></sup> <sup>Any change in the facts on which the registrar contract is based must be communicated to the registry.</sup>
 
 <sup>5</sup> The registrar contract may not derogate from the rules prescribed by this Ordinance and its implementing provisions. In addition, the registry shall comply with the principles of non-discrimination and transparency in its contractual relations with registrars.
 
@@ -331,9 +331,9 @@ Registrars must:
 
 <sup>2</sup> They shall immediately report to the registry any technical disturbance which they detect on their systems, the registration services of the registry or the operation of the DNS.
 
-<sup>3</sup> They shall immediately forward or arrange for the forwarding of all the information on the registry to the holders or the applicants. Registrars shall notify their clients of any refusal to allocate domain names three days at the latest after the receiving the information from the registry.[^21]
+<sup>3</sup> They shall immediately forward or arrange for the forwarding of all the information on the registry to the holders or the applicants. Registrars shall notify their clients of any refusal to allocate domain names three days at the latest after the receiving the information from the registry.[^22]
 
-<sup>4</sup> They do not monitor the activities of holders in a general and continuous manner. They are not required to actively investigate facts or circumstances suggesting that illegal activities have been carried out using domain names.[^22]
+<sup>4</sup> They do not monitor the activities of holders in a general and continuous manner. They are not required to actively investigate facts or circumstances suggesting that illegal activities have been carried out using domain names.[^23]
 
 ###### Art. 22 Legal relations
 
@@ -349,7 +349,7 @@ Registrars must:
 
 <sup>2</sup> They shall report to the specialist federal services incidents concerning security of information which affect their management systems and infrastructures or the DNS. They may process and communicate personal data in connection with these incidents to the services concerned, if necessary without the knowledge of the persons concerned.
 
-<sup>3</sup> …[^23]
+<sup>3</sup> …[^24]
 
 <sup>4</sup> On request, the registrars shall transmit to the acting dispute resolution service all the personal data in their possession which is necessary for the resolution of a dispute.
 
@@ -377,9 +377,9 @@ OFCOM shall determine the information, elements and documents which may be requi
 - a. if the applicant is an individual: a copy of a national identity document or a valid passport and a current certificate of residence;
 - b. if the applicant is an association or a foundation with its headquarters in Switzerland and not entered in the commercial register: a certified copy of the articles of association or the foundation charter;
 - c. if the applicant is a legal entity or a partnership with its headquarters abroad: an attested up-to-date extract from the foreign commercial register or, when the extract does not contain sufficient information or if there is no corresponding institution in the commercial register, an official document attesting that the entity exists legally in accordance with the provisions of the applicable foreign law;
-- d. the business identification number (BIN) within the meaning of the Federal Act of 18 June 2010[^24] on the Business Identification Number.
+- d. the business identification number (BIN) within the meaning of the Federal Act of 18 June 2010[^25] on the Business Identification Number.
 
-<sup><sup>4</sup></sup> <sup>If necessary, it shall regulate the modalities for submitting registration applications. It may demand the use of set forms for registr</sup><sup>a</sup><sup>tions and amendments.</sup>
+<sup><sup>4</sup></sup> <sup>If necessary, it shall regulate the modalities for submitting registration applications. It may demand the use of set forms for registrations and amendments.</sup>
 
 ###### Art. 25 General conditions of allocation
 
@@ -387,20 +387,20 @@ OFCOM shall determine the information, elements and documents which may be requi
 
 A domain name shall be allocated when:
 
-- a.[^25] the required designation, or the corresponding ACE string, consists of 3 to 63 authorised characters; OFCOM shall determine the authorised characters and may provide for exceptions concerning the minimum number of characters when an overriding public interest justifies this; the abbreviations consisting of two characters which designate the cantons and the names of political communes and places that consist of two characters are reserved in accordance with Article 26 paragraph 1 letter b and may be allocated to the public bodies concerned;
+- a.[^26] the required designation, or the corresponding ACE string, consists of 3 to 63 authorised characters; OFCOM shall determine the authorised characters and may provide for exceptions concerning the minimum number of characters when an overriding public interest justifies this; the abbreviations consisting of two characters which designate the cantons and the names of political communes and places that consist of two characters are reserved in accordance with Article 26 paragraph 1 letter b and may be allocated to the public bodies concerned;
 - b. the requested designation is not the subject of a reservation under this Ordinance, unless the reservation was made by the person making the application;
 - c. the particular conditions of allocation for the domain concerned are met.
 
-<sup>1bis</sup> The registry shall allocate a domain name and prevent any configuration of the name servers associated with it in the zone file that enables the domain name to be activated if an authority intervening within the scope of its responsibilities notifies the registry that there are reasonable grounds to believe that the applicant will use the requested domain name for an unlawful purpose or in an unlawful manner.[^26]
+<sup>1bis</sup> The registry shall allocate a domain name and prevent any configuration of the name servers associated with it in the zone file that enables the domain name to be activated if an authority intervening within the scope of its responsibilities notifies the registry that there are reasonable grounds to believe that the applicant will use the requested domain name for an unlawful purpose or in an unlawful manner.[^27]
 
 <sup>1ter</sup>
 
 The registry may allocate a domain name and prevent any configuration of the name servers associated with it in the zone file that enables the domain name to be activated if there are reasonable grounds to believe that the applicant:
 
 - a. is providing false identification information or unlawfully using the identity of a third party; and
-- b. the requested domain name will be used for an unlawful purpose or in an unlawful manner.[^27]
+- b. the requested domain name will be used for an unlawful purpose or in an unlawful manner.[^28]
 
-<sup>1quater</sup> If the holder in the cases in paragraphs 1<sup>bis</sup> and <sup>1ter</sup> fails to disclose their correct identity within 30 days, the registry shall revoke the allocation of the domain name.[^28]
+<sup>1quater</sup> If the holder in the cases in paragraphs 1<sup>bis</sup> and <sup>1ter</sup> fails to disclose their correct identity within 30 days, the registry shall revoke the allocation of the domain name.[^29]
 
 <sup>2</sup>
 
@@ -408,8 +408,8 @@ The registry shall refuse to allocate a domain name when:
 
 - a. the chosen designation is contrary to public order, morality or the law in force;
 - b. technical reasons so require;
-- c.[^29] a Swiss authority intervening within its sphere of competence notifies it that there is reason to believe that the applicant will use the requested domain name unlawfully or for an unlawful purpose;
-- d.[^30] an applicant whose domain name has been revoked under Article 15*c* paragraph 2 or Article 16 paragraph 3 requests to be allocated the same domain name again without indicating a valid correspondence address in Switzerland.
+- c.[^30] a Swiss authority intervening within its sphere of competence notifies it that there is reason to believe that the applicant will use the requested domain name unlawfully or for an unlawful purpose;
+- d.[^31] an applicant whose domain name has been revoked under Article 15*c* paragraph 2 or Article 16 paragraph 3 requests to be allocated the same domain name again without indicating a valid correspondence address in Switzerland.
 
 <sup>3</sup> It may refuse to allocate a domain name when the applicant is in a state of bankruptcy, liquidation or in administration proceedings.
 
@@ -417,10 +417,10 @@ The registry shall refuse to allocate a domain name when:
 
 <sup>1</sup>
 
-The following designations or categories of designations are subject to reservation:[^31]
+The following designations or categories of designations are subject to reservation:[^32]
 
 - a. designations of federal institutions and units of the federal administration, names of federal councillors and of chancellors of the Confederation, designations of official buildings and other designations associated with the State which appear in the central list of designations deemed worthy of protection as domain names; this list is drawn up by the Federal Chancellery;
-- b.[^32] the names of the Swiss cantons, political communes und places in accordance with Article 3 of the Ordinance of 21 May 2008[^33] on Geographical Names, and the abbreviations consisting of two characters which designate the cantons;
+- b.[^33] the names of the Swiss cantons, political communes und places in accordance with Article 3 of the Ordinance of 21 May 2008[^34] on Geographical Names, and the abbreviations consisting of two characters which designate the cantons;
 - c. names and abbreviations of the international organisations protected by Swiss legislation;
 - d. designations which must be reserved in the generic top-level domains in accordance with the rules which apply at the international level;
 - e. designations necessary for the activity of the registry, in particular for its communication.
@@ -433,11 +433,11 @@ The following designations or categories of designations are subject to reservat
 
 <sup>2</sup> The registry allocates the right to use a domain name. The allocation takes effect on its confirmation in electronic form via the registry system to the registrar operating on behalf of the applicant concerned.
 
-<sup>3</sup> The registry shall notify the registrar acting on behalf of the applicant concerned of the refusal to allocate a domain name via the registration system in electronic form or if necessary by other means. It shall directly notify the applicant of the refusal to allocate a domain name that must be allocated by means of a naming mandate under Article 56 using an appropriate means of communication.[^34]
+<sup>3</sup> The registry shall notify the registrar acting on behalf of the applicant concerned of the refusal to allocate a domain name via the registration system in electronic form or if necessary by other means. It shall directly notify the applicant of the refusal to allocate a domain name that must be allocated by means of a naming mandate under Article 56 using an appropriate means of communication.[^35]
 
 <sup>4</sup>
 
-OFCOM shall make a decision on the refusal to allocate a domain name if, within 40 days of receiving notification of a refusal under paragraph 3, the applicant:[^35]
+OFCOM shall make a decision on the refusal to allocate a domain name if, within 40 days of receiving notification of a refusal under paragraph 3, the applicant:[^36]
 
 - a. requests such a decision; and
 - b. provides a valid correspondence address in Switzerland if they are registered or domiciled abroad.
@@ -459,7 +459,7 @@ OFCOM shall make a decision on the refusal to allocate a domain name if, within 
 The right to use a domain name automatically passes:
 
 - a. to the undertaking originating from a merger which becomes the holder of the domain names allocated to the merged undertakings;
-- b. in the event of a demerger or a transfer of assets governed by the Mergers Act of 3 October 2003[^36], to the undertaking which takes over which then becomes the holder of the domain names allocated to the transferring undertaking mentioned in the inventory;
+- b. in the event of a demerger or a transfer of assets governed by the Mergers Act of 3 October 2003[^37], to the undertaking which takes over which then becomes the holder of the domain names allocated to the transferring undertaking mentioned in the inventory;
 - c. to the heirs of the deceased holder.
 
 <sup>6</sup> It reverts to the bankruptcy assets of the bankrupt holder.
@@ -470,7 +470,7 @@ The right to use a domain name automatically passes:
 
 <sup>2</sup> It is obliged to take part in a dispute resolution procedure initiated by the holder of a right attached to a distinctive sign.
 
-###### Art. 30 Measures[^37]
+###### Art. 30 Measures[^38]
 
 <sup>1</sup>
 
@@ -505,14 +505,14 @@ A specialist appointed by a dispute resolution service, a court, an arbitration 
 - e. correct, amend, anonymise or delete any information in the RDDS database (WHOIS);
 - f. allocate a domain name to itself or to a specific person;
 - g. redirect data traffic leading to or via a domain name for analysis;
-- h.[^38] redirect data traffic leading to or via a domain name to an information page.[^39]
+- h.[^39] redirect data traffic leading to or via a domain name to an information page.[^40]
 
 <sup>4</sup>
 
 The registry may take provisional measures in accordance with paragraph 3:
 
 - a. if this is regarded as necessary in order to protect the integrity and stability of the DNS and there is an urgent need to avert imminent prejudice that cannot easily be remedied;
-- b. for a maximum of five working days when there is reason to believe that that the holder is using the domain name unlawfully or for an unlawful purpose and there is an urgent need to avert imminent prejudice that cannot easily be remedied.[^40]
+- b. for a maximum of five working days when there is reason to believe that that the holder is using the domain name unlawfully or for an unlawful purpose and there is an urgent need to avert imminent prejudice that cannot easily be remedied.[^41]
 
 ###### Art. 31 Effect of revocation
 
@@ -529,7 +529,7 @@ OFCOM takes a decision on the revocation of a domain name if, within the 30 days
 
 # Chapter 3 Delegation of the Registry Function
 
-###### Art. 32[^41] Procedure and conditions for delegation
+###### Art. 32[^42] Procedure and conditions for delegation
 
 <sup>1</sup>
 
@@ -579,7 +579,7 @@ The delegate requires OFCOM’s consent in order to delegate to third parties ac
 
 <sup>2</sup>
 
-When the delegation of tasks was the result of a tendering or invitation procedure under Article 32, the following rules apply:[^42]
+When the delegation of tasks was the result of a tendering or invitation procedure under Article 32, the following rules apply:[^43]
 
 - a. the price shall correspond to the offer;
 - b. the offer price may be adapted during the term of delegation if the delegated tasks change; the difference in price is calculated based on the changes in costs arising from the change in tasks; the delegate submits an offer to OFCOM and provides proof of the change in costs; in order to examine the offer, OFCOM may use comparison values and may ask to be provided with any useful documents.
@@ -590,7 +590,7 @@ When the delegation of tasks was the result of a tendering or invitation procedu
 
 <sup>1</sup> Delegates are obliged to provide OFCOM with all the information and documents necessary for the execution of this Ordinance and its implementing provisions.
 
-<sup>2</sup> They are obliged to transmit free of charge to OFCOM the information necessary for the compilation of official statistics. Articles 97 to 103 of the Ordinance of 9 March 2007<sup>[^43]</sup> on Telecommunications Services apply by analogy.
+<sup>2</sup> They are obliged to transmit free of charge to OFCOM the information necessary for the compilation of official statistics. Articles 97 to 103 of the Ordinance of 9 March 2007<sup>[^44]</sup> on Telecommunications Services apply by analogy.
 
 ###### Art. 40 Surveillance
 
@@ -627,7 +627,7 @@ If a delegate does not fulfil its obligations, OFCOM may:
 
 <sup>2</sup> It may terminate the delegation contract by appropriately compensating the delegate if the de facto or de jure conditions have changed and if the termination is necessary to preserve overriding public interests. The compensation does not include compensation for loss of profits. It takes into account the amount received by the delegate under paragraph 5 letter b for the assistance provided.
 
-<sup>3</sup> OFCOM shall take over the delegated function or task or entrust it directly to a new delegate.[^44]
+<sup>3</sup> OFCOM shall take over the delegated function or task or entrust it directly to a new delegate.[^45]
 
 <sup>4</sup> Holders retain their rights vis-à-vis the new registry to the domain names which have been allocated to them.
 
@@ -658,7 +658,7 @@ The «.ch» domain has the following characteristics:
 
 <sup>2</sup> The registry establishes a dispute resolution service within the meaning of Article 14.
 
-###### Art. 46[^45] Provision of data
+###### Art. 46[^46] Provision of data
 
 <sup>1</sup>
 
@@ -722,9 +722,9 @@ In the exercise of its functions, the registry has the following particular task
 
 - a. to offer a single arrangement (a single point of contact) allowing any person to bring to the attention of the registry a domain name the allocation or use of which are likely to be illegal or contrary to public order;
 - b. to monitor by random samples that the allocated domain names comply with the conditions of allocation and that their use is not manifestly illegal or contrary to public order;
-- c.[^46] to take commercial communication or sponsorship measures in order to promote the «.swiss» domain; for this purpose it may work with the authorities responsible, in particular the Swiss Federal Institute of Intellectual Property, the Swiss Federal Statistical Office and the cantonal commercial registers.
+- c.[^47] to take commercial communication or sponsorship measures in order to promote the «.swiss» domain; for this purpose it may work with the authorities responsible, in particular the Swiss Federal Institute of Intellectual Property, the Swiss Federal Statistical Office and the cantonal commercial registers.
 
-###### Art. 52[^47] Provision of data
+###### Art. 52[^48] Provision of data
 
 <sup>1</sup> The registry shall publish in the RDDS database (WHOIS) the data that are required in accordance with the rules that apply at international level.
 
@@ -772,15 +772,15 @@ A domain name is allocated when the following particular conditions are met, in 
 
 The registry may refuse the allocation of a domain name:
 
-- a.[^48] when the chosen designation may manifestly lead to confusion with a domain name already allocated or a reserved designation in accordance with Article 26;
+- a.[^49] when the chosen designation may manifestly lead to confusion with a domain name already allocated or a reserved designation in accordance with Article 26;
 - b. when it is clear, on the basis of brief examination, that the chosen designation infringes third-party trademark rights; otherwise, the merits of the rights to use the alphanumeric designations of domain names is not verified; disputes relating to trademark rights in relation to domain names are governed by civil law;
 - c. when the characteristics or values which underlie the domain oppose such allocation.
 
 <sup>3</sup> In exceptional cases, the registry may allocate domain names which do not meet the particular conditions of allocation when the interest of this allocation for the Swiss community so justifies.
 
-###### Art. 54[^49]
+###### Art. 54[^50]
 
-###### Art. 55[^50] Eligibility and staggered opening
+###### Art. 55[^51] Eligibility and staggered opening
 
 The following are eligible to allocate a domain name:
 
@@ -804,10 +804,10 @@ The registry may allocate domain names under a naming mandate:
 Any candidate for a domain which is to be allocated under a naming mandate must:
 
 - a. demonstrate that it complies with the general and particular conditions imposed on the allocation of a domain name;
-- b.[^51] demonstrate that it represents all or an important part of the community concerned with the requested designation or that its candidature benefits from the support of all or an important part of this community; guarantees of compliance with the principles of competitive neutrality, non-discrimination and transparency may be substituted for representation or support of the community if the name applied for does not refer to a specific community or the name applied for is not represented by an organised or constituted community;
+- b.[^52] demonstrate that it represents all or an important part of the community concerned with the requested designation or that its candidature benefits from the support of all or an important part of this community; guarantees of compliance with the principles of competitive neutrality, non-discrimination and transparency may be substituted for representation or support of the community if the name applied for does not refer to a specific community or the name applied for is not represented by an organised or constituted community;
 - c. indicate the possible related domain names in German, French, Italian or English which it wishes to integrate into the naming mandate;
 - d. demonstrate that the envisaged use of the domain name and the performances or services offered in connection with this name benefit the whole of the community concerned;
-- e. demonstrate the manner in which it will ensure that the requirements provided for under Title 2 of the Trademark Protection Act of 28 August 1992[^52] are complied with by all the products offered using a domain name the designation of which refers to a product, to its characteristics or to a category of products;
+- e. demonstrate the manner in which it will ensure that the requirements provided for under Title 2 of the Trademark Protection Act of 28 August 1992[^53] are complied with by all the products offered using a domain name the designation of which refers to a product, to its characteristics or to a category of products;
 - f. demonstrate the extent to which its project provides added value for the community concerned and for the Swiss community;
 - g. demonstrate that it meets the conditions prescribed by OFCOM for the quality of the domain name or of the desired project;
 - h. provide a draft of a naming mandate.
@@ -884,7 +884,7 @@ They shall comply with the following principles:
 
 ## Section 2 …
 
-###### Art. 61–64[^53]
+###### Art. 61–64[^54]
 
 ## Section 3 Commencement
 
@@ -903,7 +903,7 @@ In this Ordinance:
 - a. *DNS (Domain Name System)* means a system implementing a collective organisation and a structured management in a hierarchical manner of domain names and their resolution into an IP address (and vice versa);
 - b. *Domain or internet domain* means a sub-set of the hierarchical structure of the DNS which is the subject of joint management of the domain names which are subordinate to it;
 - c. *Domain name* means a unique communication parameter, composed of a series of alphanumeric, ideographic or other characters which make it possible to identify a domain;
-- d. *ACE-String (ASCII [American Standard Codes for Information Interchan**g**es] Compatible Encoding-String)*means a character string made up of the characters A to Z (without accents or inflected vowels) and numerical characters 0 to 9 as well as hyphens which is established by means of technical processes. A domain name is registered in the form of the ACE-String in the DNS;
+- d. *ACE-String (ASCII [American Standard Codes for Information Interchanges] Compatible Encoding-String)*means a character string made up of the characters A to Z (without accents or inflected vowels) and numerical characters 0 to 9 as well as hyphens which is established by means of technical processes. A domain name is registered in the form of the ACE-String in the DNS;
 - e. *Internet Protocol address or IP address* means a numerical communication parameter, defined in the IP protocol, which identifies an element of the internet network;
 - f. *ICANN (Internet Corporation for Assigned Names and Numbers)* is a non-profit corporation under Californian law which has in particular the task of assigning the IP address space, managing the top-level domains of the DNS and ensuring the operation of its root servers;
 - g. *ISO* is the International Organisation for Standardisation;
@@ -941,37 +941,38 @@ In this Ordinance:
 [^17]: Amended by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
 [^18]: Amended by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
 [^19]: Amended by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
-[^20]: SR 235.1
-[^21]: Amended by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
-[^22]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
-[^23]: Repealed by No I of the O of 15 Sept. 2017, with effect from 1 Nov. 2017 (AS 2017 5225).
-[^24]: SR 431.03
-[^25]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
-[^26]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
+[^20]: Amended by Annex 2 No II 89 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^21]: SR 235.1
+[^22]: Amended by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
+[^23]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
+[^24]: Repealed by No I of the O of 15 Sept. 2017, with effect from 1 Nov. 2017 (AS 2017 5225).
+[^25]: SR 431.03
+[^26]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
 [^27]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
 [^28]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
-[^29]: Inserted by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
+[^29]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
 [^30]: Inserted by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
-[^31]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
+[^31]: Inserted by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
 [^32]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
-[^33]: SR 510.625
-[^34]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
+[^33]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
+[^34]: SR 510.625
 [^35]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
-[^36]: SR 221.301
-[^37]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
-[^38]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
-[^39]: Amended by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
-[^40]: Inserted by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
-[^41]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
+[^36]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
+[^37]: SR 221.301
+[^38]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
+[^39]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
+[^40]: Amended by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
+[^41]: Inserted by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
 [^42]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
-[^43]: SR 784.101.1
-[^44]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
+[^43]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
+[^44]: SR 784.101.1
 [^45]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
 [^46]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
 [^47]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
 [^48]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
-[^49]: Repealed by No I of the O of 15 Sept. 2017, with effect from 1 Nov. 2017 (AS 2017 5225).
-[^50]: Amended by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
-[^51]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
-[^52]: SR 232.11
-[^53]: Repealed by No I of the O of 15 Sept. 2017, with effect from 1 Nov. 2017 (AS 2017 5225).
+[^49]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
+[^50]: Repealed by No I of the O of 15 Sept. 2017, with effect from 1 Nov. 2017 (AS 2017 5225).
+[^51]: Amended by No I of the O of 15 Sept. 2017, in force since 1 Nov. 2017 (AS 2017 5225).
+[^52]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6251).
+[^53]: SR 232.11
+[^54]: Repealed by No I of the O of 15 Sept. 2017, with effect from 1 Nov. 2017 (AS 2017 5225).
