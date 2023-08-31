@@ -3,17 +3,16 @@ jurisdiction: "TI"
 number: "173.450"
 title: "Regolamento concernente le indennità ai dipendenti dello Stato"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211314/it"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231922/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20143"
 format: "pdf"
 ---
 
 173.450
-
 Regolamento
 concernente le indennità ai dipendenti dello Stato
-(del 27 settembre 2011)
+del 27 settembre 2011 (stato 1° settembre 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 viste la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 (LORD)
@@ -61,6 +60,7 @@ rappresentativo), nei giorni di chiusura degli uffici, è riconosciuta la spesa 
 privato al luogo della missione.
 4Per il rimborso delle spese di viaggio, relative a trasferte con partenze e/o arrivo dal/al domicilio
 privato, indipendentemente dal mezzo di trasporto utilizzato e dal giorno della settimana, viene
+
 Ingresso modificato dal R 19.12.2018; in vigore dal 1.1.2019 - BU 2018, 473.
 Art. modificato dal R 19.12.2018; in vigore dal 1.1.2019 - BU 2018, 473.
 3 Cpv. modificato dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 287.
@@ -83,22 +83,21 @@ dall’indicatore delle distanze chilometriche fa stato il conta chilometri del 
 formulario va indicato il dettaglio degli spostamenti.
 Viaggi di servizio
 Art. 4
-Secondo i seguenti mezzi di trasporto utilizzati, ai dipendenti sono riconosciuti:
+Secondo i seguenti mezzi di trasporto utilizzati, ai dipendenti è riconosciuto il rimborso
+delle spese per:
 a) Trasporti pubblici
 1
-carte giornaliere FFS in 1a o 2a classe se richiesto dal dipendente,
+carte giornaliere FFS in 1a o 2a classe,
 2
-biglietti FFS in 1a o 2a classe se richiesto dal dipendente,
+biglietti FFS in 1a o 2a classe,
 3
-…
-4
-abbonamenti FFS personali (abbonamenti metà prezzo, abbonamenti Arcobaleno) qualora nel
+abbonamenti FFS personali (abbonamenti metà prezzo, abbonamenti Arcobaleno) se nel
 periodo di validità la spesa è compensata dai minori costi dell’acquisto di biglietti singoli,
-5
+4
 biglietti per altri mezzi di trasporto pubblici,
-6
-biglietti aerei in classe economica.6
-Tali titoli di trasporto sono da richiedere alla Sezione delle risorse umane.
+5
+biglietti aerei in classe economica.
+I biglietti aerei possono esser richiesti alla Sezione delle risorse umane.6
 b) Veicoli di servizio dello Stato
 Spese di carburante.
 c) Veicolo privato
@@ -131,7 +130,7 @@ a) per i giorni di lavoro effettivamente prestati dal personale degli Uffici del
 Aree operative fr. 6.60 al giorno;
 
 Cpv. modificato dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 287.
-Lett. modificata dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 287.
+Lett. modificata dal R 14.6.2023; in vigore dal 1.9.2023 - BU 2023, 253.
 7 Lett. modificata dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 287.
 8 Cpv. modificato dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 287.
 9 Cpv. modificato dal R 6.10.2021; in vigore dal 1.1.2022 - BU 2021, 287.
