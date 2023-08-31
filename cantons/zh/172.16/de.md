@@ -3,168 +3,153 @@ jurisdiction: "ZH"
 number: "172.16"
 title: "Rechtsetzungsverordnung"
 lang: "de"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222636/de"
+version: "2023-09-01"
+source: "https://zh.odat.ch/cc/172.16-122.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22671"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Rechtsetzungsverordnung (RSV)
+Rechtsetzungsverordnung (RSV)[^1]
 
-172.16
+(vom 29. November 2000)[^2]
 
-Rechtsetzungsverordnung (RSV)3
-(vom 29. November 2000)1
 Der Regierungsrat beschliesst:
 
-I. Allgemeine Bestimmungen
-§ 1. 1 Diese Verordnung regelt den Gesetzgebungsdienst sowie Gegenstand
-und Zweck
-das Vorverfahren der kantonalen Rechtsetzung.
-2 Der Gesetzgebungsdienst fördert die Qualität und die Einheitlichkeit der kantonalen Rechtsetzung.
-§ 2. Die Verordnung gilt für die Direktionen, die Staatskanzlei Geltungsbereich
-und die unselbstständigen kantonalen Anstalten (Verwaltungsstellen).
-§ 3. Eine Rechtsänderung ist von besonderer Tragweite, wenn sie Rechtswesentliche finanzielle, volkswirtschaftliche oder gesellschaftliche Aus- änderungen
-besonderer
-wirkungen hat oder der besonderen Koordination mit anderen Berei- von
-Tragweite
-chen der Rechtsordnung bedarf und wenn der Gesetzgeber über einen
-relativ erheblichen Gestaltungsspielraum verfügt.
-§ 4. Der Regierungsrat erlässt Richtlinien für die Rechtsetzung.
+# I. Allgemeine Bestimmungen
 
-Richtlinien
+###### § 1[^3] Gegenstand und Zweck
 
-II. Gesetzgebungsdienst und Redaktionskommission
-§ 5.3 Die Direktion der Justiz und des Innern führt den Gesetz- Organisation
-gebungsdienst.
-a. Gesetzgebungsdienst
+<sup>1</sup> Diese Verordnung regelt den Gesetzgebungsdienst, die Redaktionskommission und das Vorverfahren der kantonalen Rechtsetzung.
 
-§ 6.3 1 Die Redaktionskommission setzt sich zusammen aus der b. RedaktionsStaatsschreiberin oder dem Staatsschreiber, der stellvertretenden Staats- kommission
-schreiberin oder dem stellvertretenden Staatsschreiber und drei weiteren, vom Regierungsrat gewählten Mitgliedern.
-2 Die Staatsschreiberin oder der Staatsschreiber führt den Vorsitz.
-Sie oder er kann sich durch die stellvertretende Staatsschreiberin oder
-den stellvertretenden Staatsschreiber vertreten lassen.
+<sup>2</sup> Der Gesetzgebungsdienst und die Redaktionskommission fördern die Qualität und die Einheitlichkeit der kantonalen Rechtsetzung.
 
-1. 10. 22 - 118
+###### § 2 Geltungsbereich
 
-1
+Die Verordnung gilt für die Direktionen, die Staatskanzlei und die unselbstständigen kantonalen Anstalten (Verwaltungsstellen).
 
-172.16
+###### § 3 Rechtsänderungen von besonderer Tragweite
 
-Rechtsetzungsverordnung (RSV)
+Eine Rechtsänderung ist von besonderer Tragweite, wenn sie wesentliche finanzielle, volkswirtschaftliche oder gesellschaftliche Auswirkungen hat oder der besonderen Koordination mit anderen Bereichen der Rechtsordnung bedarf und wenn der Gesetzgeber über einen relativ erheblichen Gestaltungsspielraum verfügt.
 
-Aufgaben
+###### § 4 Richtlinien
 
-§ 7.3 1 Der Gesetzgebungsdienst berät die federführenden Verwaltungsstellen bei der Erarbeitung von neuen oder zu ändernden Erlassen. Er führt eine Liste der im Kantonsrat hängigen Verfassungs- und
-Gesetzesänderungen.
-2 Die Redaktionskommission berät den Regierungsrat in allgemeinen Fragen der Rechtsetzung.
-3 Der Gesetzgebungsdienst und die Redaktionskommission prüfen
-alle Erlassentwürfe vor der Antragstellung an den Regierungsrat in
-rechtlicher und gesetzgebungstechnischer Hinsicht, insbesondere in Bezug auf die
-a. Klarheit und Verständlichkeit,
-b. sprachliche und formale Richtigkeit,
-c. Systematik des Aufbaus,
-d. Übereinstimmung mit höherrangigem Recht,
-e. Auswirkungen auf die bestehende Rechtsordnung.
+Der Regierungsrat erlässt Richtlinien für die Rechtsetzung.
 
-Verfahren
-a. Gesetzgebungsdienst
+# II. Gesetzgebungsdienst und Redaktionskommission
 
-§ 7 a.2 1 Die für die Antragstellung zuständige Direktion übermittelt den Erlassentwurf rechtzeitig dem Gesetzgebungsdienst zur Prüfung.
-2 Der Gesetzgebungsdienst prüft den Entwurf und die zuständige
-Direktion bereinigt diesen.
-3 Der Gesetzgebungsdienst übermittelt den bereinigten Entwurf mit
-seiner Stellungnahme an die Redaktionskommission.
+###### § 5[^1] Organisation – a. Gesetzgebungsdienst
 
-b. Redaktionskommission
+Die Direktion der Justiz und des Innern führt den Gesetzgebungsdienst.
 
-§ 8.3 1 Die Redaktionskommission berät den Entwurf an einer Sitzung. Die oder der Vorsitzende kann auf eine Sitzung verzichten.
-2 An einer Sitzung wirken drei Mitglieder der Redaktionskommission mit.
-3 Eine Vertretung des Gesetzgebungsdienstes und der zuständigen
-Direktion nehmen mit beratender Stimme teil.
+###### § 6[^1] b. Redaktionskommission
 
-III. Das Rechtsetzungsverfahren2
-Rechtsänderungen von besonderer Tragweite
-1. Qualifizierung
-und Planung
+<sup>1</sup> Die Redaktionskommission setzt sich zusammen aus der Staatsschreiberin oder dem Staatsschreiber, der stellvertretenden Staatsschreiberin oder dem stellvertretenden Staatsschreiber und drei weiteren, vom Regierungsrat gewählten Mitgliedern.
 
-§ 9. 1 Die federführende Verwaltungsstelle bestimmt, ob ein Neuerlass oder eine Erlassänderung von besonderer Tragweite ist.
-2 Rechtsetzungsvorhaben von besonderer Tragweite werden als Projekte in den Konsolidierten Entwicklungs- und Finanzplan aufgenommen.
+<sup>2</sup> Die Staatsschreiberin oder der Staatsschreiber führt den Vorsitz. Sie oder er kann sich durch die stellvertretende Staatsschreiberin oder den stellvertretenden Staatsschreiber vertreten lassen.
 
-2. Konzept
+###### § 7[^1] Aufgaben
 
-§ 10. 1 Für Rechtsetzungsvorhaben von besonderer Tragweite erarbeitet die federführende Verwaltungsstelle ein Konzept.
-2
+<sup>1</sup> Der Gesetzgebungsdienst berät die federführenden Verwaltungsstellen bei der Erarbeitung von neuen oder zu ändernden Erlassen. Er führt eine Liste der im Kantonsrat hängigen Verfassungs- und Gesetzesänderungen.
 
-Rechtsetzungsverordnung (RSV)
+<sup>2</sup> Die Redaktionskommission berät den Regierungsrat in allgemeinen Fragen der Rechtsetzung.
 
-172.16
+<sup>3</sup> Der Gesetzgebungsdienst und die Redaktionskommission prüfen alle Erlassentwürfe vor der Antragstellung an den Regierungsrat in rechtlicher und gesetzgebungstechnischer Hinsicht, insbesondere in Bezug auf die
 
-2 Das Konzept beschreibt die Problemlage, deren Ursachen, die Zielsetzungen des Rechtsetzungsvorhabens und den Lösungsweg.
-3 Das Konzept enthält ferner Angaben zum zeitlichen Ablauf des
-Rechtsetzungsvorhabens.
-4 Sind verschiedene Lösungen möglich, zeigt das Konzept Varianten auf.
+- a. Klarheit und Verständlichkeit,
+- b. sprachliche und formale Richtigkeit,
+- c. Systematik des Aufbaus,
+- d. Übereinstimmung mit höherrangigem Recht,
+- e. Auswirkungen auf die bestehende Rechtsordnung.
 
-§ 11. Der Regierungsrat verabschiedet das Konzept und beauf- 3. Beschluss
-tragt die federführende Verwaltungsstelle mit der Ausarbeitung eines
-Erlassentwurfs.
-§ 12. 1 Mit der Vernehmlassung wird betroffenen Behörden, Ver- Vernehmbänden, Körperschaften und anderen Organisationen Gelegenheit gege- lassung
-1. Zweck
-ben, sich zu einem Erlassentwurf zu äussern.
-2 Eine Vernehmlassung wird insbesondere dann durchgeführt, wenn
-a. es sich um eine Rechtsänderung von besonderer Tragweite handelt,
-b. Körperschaften, Behörden, Verbände oder andere Organisationen
-in ihren Interessen wesentlich betroffen sind oder
-c. der Erlass in erheblichem Masse ausserhalb der kantonalen Verwaltung vollzogen wird.
-§ 13. 1 Der Regierungsrat eröffnet die Vernehmlassung zu Rechts- 2. Zuständigkeit
-änderungen von besonderer Tragweite. Die übrigen Vernehmlassungen und Verfahren
-werden von der zuständigen Direktion oder der Staatskanzlei eröffnet.
-2 Die Vernehmlassung wird von der zuständigen Direktion oder
-der Staatskanzlei durchgeführt. Sie kann damit eine Amtsstelle beauftragen.
-3 Das Verfahren ist in der Regel schriftlich. Bei Vorliegen besonderer Gründe kann es ganz oder teilweise konferenziell durchgeführt
-werden.
-§ 14. Die Vernehmlassungsfrist beträgt grundsätzlich drei Monate. 3. Frist
-Bei Dringlichkeit können kürzere Fristen angesetzt werden.
-§ 15. 1 Die für die Eröffnung zuständige Stelle bestimmt, wer an- 4. Vernehmlassungsgehört werden soll.
-teilnehmende
-2 Bei Rechtsänderungen von besonderer Tragweite werden in der
-Regel die Gemeinden, die im Kantonsrat vertretenen Parteien und die
-für das Sachgebiet zuständigen kantonalen Organisationen angehört.
-§ 16. 1 Die zuständige Verwaltungsstelle stellt das Vernehmlas- 5. Zusammenstellung des
-sungsergebnis zusammen.
-Ergebnisses und
-2 Das Vernehmlassungsergebnis wird in der Weisung und in den
-Zugänglichkeit
-Erwägungen des Regierungsrates zusammenfassend dargestellt.
-1. 10. 22 - 118
+###### § 7a[^4] Verfahren – a. Gesetzgebungsdienst
 
-3
+<sup>1</sup> Die für die Antragstellung zuständige Direktion übermittelt den Erlassentwurf rechtzeitig dem Gesetzgebungsdienst zur Prüfung.
 
-172.16
+<sup>2</sup> Der Gesetzgebungsdienst prüft den Entwurf und die zuständige Direktion bereinigt diesen.
 
-Rechtsetzungsverordnung (RSV)
+<sup>3</sup> Der Gesetzgebungsdienst übermittelt den bereinigten Entwurf mit seiner Stellungnahme an die Redaktionskommission.
 
-3 Die Vernehmlassungsunterlagen und die Stellungnahmen unterliegen nicht dem Amtsgeheimnis und können bei der zuständigen
-Direktion eingesehen werden.
+###### § 8[^1] b. Redaktionskommission
 
-Verwaltungsinterner
-Mitbericht
+<sup>1</sup> Die Redaktionskommission berät den Entwurf an einer Sitzung. Die oder der Vorsitzende kann auf eine Sitzung verzichten.
 
-§ 17. Mit der Eröffnung der Vernehmlassung werden in der Regel
-die Direktionen und die Staatskanzlei zu einem Mitbericht eingeladen.
+<sup>2</sup> An einer Sitzung wirken drei Mitglieder der Redaktionskommission mit.
 
-IV. Schlussbestimmung
-§ 18. Diese Verordnung tritt am 1. Januar 2001 in Kraft.
+<sup>3</sup> Eine Vertretung des Gesetzgebungsdienstes und der zuständigen Direktion nehmen mit beratender Stimme teil.
 
-Inkrafttreten
+# III. Das Rechtsetzungsverfahren[^4]
 
-1
+###### § 9 Rechtsänderungen von besonderer Tragweite – 1. Qualifizierung und Planung
 
-OS 56, 391.
-Eingefügt durch RRB vom 13. Juli 2022 (OS 77, 422; ABl 2022-07-22). In Kraft
-seit 1. November 2022.
-3 Fassung gemäss RRB vom 13. Juli 2022 (OS 77, 422; ABl 2022-07-22). In Kraft
-seit 1. November 2022.
-2
+<sup>1</sup> Die federführende Verwaltungsstelle bestimmt, ob ein Neuerlass oder eine Erlassänderung von besonderer Tragweite ist.
 
-4
+<sup>2</sup> Rechtsetzungsvorhaben von besonderer Tragweite werden als Projekte in den Konsolidierten Entwicklungs- und Finanzplan aufgenommen.
+
+###### § 10 2. Konzept
+
+<sup>1</sup> Für Rechtsetzungsvorhaben von besonderer Tragweite erarbeitet die federführende Verwaltungsstelle ein Konzept.
+
+<sup>2</sup> Das Konzept beschreibt die Problemlage, deren Ursachen, die Zielsetzungen des Rechtsetzungsvorhabens und den Lösungsweg.
+
+<sup>3</sup> Das Konzept enthält ferner Angaben zum zeitlichen Ablauf des Rechtsetzungsvorhabens.
+
+<sup>4</sup> Sind verschiedene Lösungen möglich, zeigt das Konzept Varianten auf.
+
+###### § 11 3. Beschluss
+
+Der Regierungsrat verabschiedet das Konzept und beauftragt die federführende Verwaltungsstelle mit der Ausarbeitung eines Erlassentwurfs.
+
+###### § 12[^3] Vernehmlassung – 1. Zweck
+
+<sup>1</sup> Mit der Vernehmlassung wird betroffenen Behörden, Verbänden, Körperschaften und anderen Organisationen Gelegenheit gegeben, sich zu einem Erlassentwurf zu äussern.
+
+<sup>2</sup> Eine Vernehmlassung wird insbesondere dann durchgeführt, wenn
+
+- a. es sich um eine Rechtsänderung von besonderer Tragweite handelt,
+- b. die Gemeindeautonomie betroffen ist,
+- c. Körperschaften, Behörden, Verbände oder andere Organisationen in ihren Interessen wesentlich betroffen sind oder
+- d. der Erlass in erheblichem Masse ausserhalb der kantonalen Verwaltung vollzogen wird.
+
+<sup>3</sup> Ist die Gemeindeautonomie betroffen, wird allen Gemeinden Gelegenheit gegeben, sich zu äussern.
+
+###### § 13 2. Zuständigkeit und Verfahren
+
+<sup>1</sup> Der Regierungsrat eröffnet die Vernehmlassung zu Rechtsänderungen von besonderer Tragweite. Die übrigen Vernehmlassungen werden von der zuständigen Direktion oder der Staatskanzlei eröffnet.
+
+<sup>2</sup> Die Vernehmlassung wird von der zuständigen Direktion oder der Staatskanzlei durchgeführt. Sie kann damit eine Amtsstelle beauftragen.
+
+<sup>3</sup> Das Verfahren ist in der Regel schriftlich. Bei Vorliegen besonderer Gründe kann es ganz oder teilweise konferenziell durchgeführt werden.
+
+###### § 14 3. Frist
+
+Die Vernehmlassungsfrist beträgt grundsätzlich drei Monate. Bei Dringlichkeit können kürzere Fristen angesetzt werden.
+
+###### § 15 4. Vernehmlassungsteilnehmende
+
+<sup>1</sup> Die für die Eröffnung zuständige Stelle bestimmt, wer angehört werden soll.
+
+<sup>2</sup> Bei Rechtsänderungen von besonderer Tragweite werden in der Regel die Gemeinden, die im Kantonsrat vertretenen Parteien und die für das Sachgebiet zuständigen kantonalen Organisationen angehört.
+
+###### § 16 5. Zusammenstellung des Ergebnisses und Zugänglichkeit
+
+<sup>1</sup> Die zuständige Verwaltungsstelle stellt das Vernehmlassungsergebnis zusammen.
+
+<sup>2</sup> Das Vernehmlassungsergebnis wird in der Weisung und in den Erwägungen des Regierungsrates zusammenfassend dargestellt.
+
+<sup>3</sup> Die Vernehmlassungsunterlagen und die Stellungnahmen unterliegen nicht dem Amtsgeheimnis und können bei der zuständigen Direktion eingesehen werden.
+
+###### § 17 Verwaltungsinterner Mitbericht
+
+Mit der Eröffnung der Vernehmlassung werden in der Regel die Direktionen und die Staatskanzlei zu einem Mitbericht eingeladen.
+
+# IV. Schlussbestimmung
+
+###### § 18 Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2001 in Kraft.
+
+[^1]: Fassung gemäss RRB vom 13. Juli 2022 (OS 77, 422; ABl 2022-07-22). In Kraft seit 1. November 2022.
+[^2]: OS 56, 391.
+[^3]: Fassung gemäss RRB vom 31. Mai 2023 (OS 78, 305; ABl 2023-06-09). In Kraft seit 1. September 2023.
+[^4]: Eingefügt durch RRB vom 13. Juli 2022 (OS 77, 422; ABl 2022-07-22). In Kraft seit 1. November 2022.
