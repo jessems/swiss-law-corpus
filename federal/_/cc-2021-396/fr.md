@@ -3,20 +3,20 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/396"
 title: "Ordonnance du 18 juin 2021 sur les systèmes d’information consulaires du Département fédéral des affaires étrangères"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-396-20220101-fr-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2021-396-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
 852.12
 
-Ordonnance <br>sur les systèmes d’information consulaires du Département fédéral des affaires étrangères
+Ordonnance <br>sur les systèmes d’information consulaires du <br>Département fédéral des affaires étrangères
 
-du 18 juin 2021 (État le 1<sup>er</sup> janvier 2022)
+du 18 juin 2021 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 6 de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^1],<br>vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2],
+vu l’art. 6 de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères[^1],<br>vu l’art. 57*h*<sup>ter</sup> de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2],[^3]
 
 arrête:
 
@@ -37,7 +37,7 @@ La DC est responsable des systèmes d’information.
 Le DFAE utilise le système EDAssist+ pour:
 
 - a. traiter les demandes soumises par la population;
-- b. traiter les cas de protection consulaire visés aux art. 39 à 49 de la loi du 26 septembre 2014 sur les Suisses de l’étranger (LSEtr)[^3];
+- b. traiter les cas de protection consulaire visés aux art. 39 à 49 de la loi du 26 septembre 2014 sur les Suisses de l’étranger (LSEtr)[^4];
 - c. assurer d’autres prestations consulaires au sens des art. 50 à 52 LSEtr;
 - d. traiter les avis de recherche de personnes portées disparues;
 - e. prendre des mesures en cas de crise ou de catastrophe;
@@ -58,7 +58,7 @@ Le système EDAssist+ se compose de quatre modules:
 
 Le module hotline contient des données sur les personnes suivantes:
 
-- a. les personnes visées à l’art. 4, al. 1 et 2, de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères qui sont portées disparues;
+- a. les personnes visées à l’art.4, al.1 et 2, de la loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères qui sont portées disparues;
 - b. les personnes ayant déposé un avis de recherche.
 
 ###### Art. 6 Contenu du module helpline
@@ -197,7 +197,7 @@ La DC édicte pour les deux systèmes d’information un règlement relatif au t
 
 <sup>1</sup> Les accès aux systèmes d’information et les modifications qui y sont effectuées sont journalisés en permanence.
 
-<sup>2</sup> Les fichiers journaux sont conservés pendant un an.
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^5]
 
 # Section 6 Dispositions finales
 
@@ -205,8 +205,8 @@ La DC édicte pour les deux systèmes d’information un règlement relatif au t
 
 Sont abrogées:
 
-- 1. l’ordonnance SAS-DFAE du 5 novembre 2014[^4],
-- 2. l’ordonnance du 9 décembre 2011 sur le système d’information EDAssist+[^5].
+- 1. l’ordonnance SAS-DFAE du 5 novembre 2014[^6],
+- 2. l’ordonnance du 9 décembre 2011 sur le système d’information EDAssist+[^7].
 
 ###### Art. 27 Entrée en vigueur
 
@@ -354,6 +354,8 @@ Annexe 3
 
 [^1]: RS 235.2
 [^2]: RS 172.010
-[^3]: RS 195.1
-[^4]: [RO 2014 3895; 2021 132 annexe ch. 33]
-[^5]: [RO 2012 337; 2016 2933 art. 17 ch. 1; 2021 132 annexe ch. 13]
+[^3]: Nouvelle teneur selon l’annexe 2 ch. II 124 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^4]: RS 195.1
+[^5]: Nouvelle teneur selon l’annexe 2 ch. II 124 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^6]: [RO 2014 3895; 2021 132 annexe ch. 33]
+[^7]: [RO 2012 337; 2016 2933 art. 17 ch. 1; 2021 132 annexe ch. 13]
