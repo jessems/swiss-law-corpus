@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/633"
 title: "Ordonnance du 20 octobre 2021 sur la restitution, la reprise et l’élimination des appareils électriques et électroniques (OREA)"
 short: "OREA"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/633/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-633-20220101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/633/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2021-633-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la restitution, la reprise et l’élimination des appareils �
 
 (OREA)
 
-du 20 octobre 2021 (Etat le 1<sup>er</sup> janvier 2022)
+du 20 octobre 2021 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -89,9 +89,9 @@ Toute personne qui entend se défaire d’un appareil ou d’un composant est te
 
 Les personnes soumises à l’obligation de reprendre doivent signaler qu’elles reprennent gratuitement les appareils et les composants. Cette obligation ne s’applique pas aux personnes soumises à l’obligation de reprendre les appareils visés à l’art. 2, al. 2.
 
-###### Art. 8 Protection des données
+###### Art. 8[^2] Protection des données
 
-Les personnes soumises à l’obligation de reprendre, les exploitants de postes de collecte publics et les entreprises d’élimination doivent respecter les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données[^2] ou les prescriptions cantonales correspondantes pour ce qui est des supports de données qui leur ont été remis et qui contiennent des données personnelles.
+Les personnes soumises à l’obligation de reprendre, les exploitants de postes de collecte publics et les entreprises d’élimination doivent respecter les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^3] ou les prescriptions cantonales correspondantes pour ce qui est des supports de données qui leur ont été remis et qui contiennent des données personnelles.
 
 ###### Art. 9 Obligation d’éliminer
 
@@ -116,7 +116,7 @@ Toute personne qui élimine des appareils ou des composants doit s’assurer que
 
 - a. les appareils et les composants qui présentent un danger particulier pour l’homme et l’environnement, tel qu’un risque d’incendie ou d’explosion ou une dissémination de substances dangereuses, soient éliminés séparément dans le respect des prescriptions de sécurité légales et opérationnelles;
 - b.
-  les composants contenant une quantité particulièrement élevée de polluants visés par l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^3] soient retirés le plus tôt possible lors du processus de traitement et éliminés séparément afin d’éviter toute dissémination de polluants; sont notamment concernés:
+  les composants contenant une quantité particulièrement élevée de polluants visés par l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^4] soient retirés le plus tôt possible lors du processus de traitement et éliminés séparément afin d’éviter toute dissémination de polluants; sont notamment concernés:
   - 1. les composants contenant du mercure ou du cadmium,
   - 2. les gaz nuisibles pour le climat ou appauvrissant la couche d’ozone,
   - 3. les matières plastiques contenant des agents ignifuges ou des métaux lourds,
@@ -170,16 +170,17 @@ Annexe
 
 I
 
-L’ordonnance du 14 janvier 1998 sur la restitution, la reprise et l’élimination des appareils électriques et électroniques[^4] est abrogée.
+L’ordonnance du 14 janvier 1998 sur la restitution, la reprise et l’élimination des appareils électriques et électroniques[^5] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^5]
+…[^6]
 
 [^1]: RS 814.01
-[^2]: RS 235.1
-[^3]: RS 814.81
-[^4]: [RO 1998 827; 2000 703 ch. II 10; 2004 3529; 2005 4199 annexe 3 ch. II 7]
-[^5]: Les mod. peuvent être consultées au RO 2021 633.
+[^2]: Nouvelle teneur selon l’annexe 2 ch. II 105 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^3]: RS 235.1
+[^4]: RS 814.81
+[^5]: [RO 1998 827; 2000 703 ch. II 10; 2004 3529; 2005 4199 annexe 3 ch. II 7]
+[^6]: Les mod. peuvent être consultées au RO 2021 633.
