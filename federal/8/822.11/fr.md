@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/57_57_57"
 title: "Loi fédérale du 13 mars 1964 sur le travail dans l'industrie, l'artisanat et le commerce (Loi sur le travail, LTr)"
 short: "LTr"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20210101-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20230901-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Loi fédérale<br>sur le travail dans l’industrie, l’artisanat et le commerce
 
-(Loi sur le travail, LTr**[^1]**)
+(Loi sur le travail, LTr[^1])
 
-du 13 mars 1964 (Etat le 1<sup>er</sup> janvier 2021)
+du 13 mars 1964 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -199,7 +199,7 @@ Le travail supplémentaire ne peut dépasser deux heures par travailleur et par 
 - a. 170 heures pour les travailleurs dont la durée maximale de la semaine de travail est de quarante-cinq heures;
 - b. 140 heures pour les travailleurs dont la durée maximale de la semaine de travail est de cinquante heures.[^39]
 
-<sup>3</sup> et <sup>4</sup> ...[^40]
+<sup>3 et <sup>4</sup></sup> ...[^40]
 
 ### Indemnité pour travail supplémentaire
 
@@ -684,11 +684,11 @@ Les systèmes d’information ou de documentation peuvent contenir des données 
 
 ###### Art. 46[^93]
 
-L’employeur tient à la disposition des autorités d’exécution et de surveillance les registres ou autres pièces contenant les informations nécessaires à l’exécution de la présente loi et de ses ordonnances. Pour le surplus, la loi fédérale du 19 juin 1992 sur la protection des données[^94] est applicable.
+L’employeur tient à la disposition des autorités d’exécution et de surveillance les registres ou autres pièces contenant les informations nécessaires à l’exécution de la présente loi et de ses ordonnances. Pour le surplus, la loi fédérale du 25 septembre 2020 sur la protection des données[^94] est applicable.[^95]
 
 ### Affichage de l’horaire de travail et des autorisations de dérogation
 
-###### Art. 47[^95]
+###### Art. 47[^96]
 
 <sup>1</sup>
 
@@ -701,7 +701,7 @@ L’employeur doit porter à la connaissance des travailleurs, par voie d’affi
 
 ### Information et consultation
 
-###### Art. 48[^96]
+###### Art. 48[^97]
 
 <sup>1</sup>
 
@@ -721,7 +721,7 @@ Les travailleurs ou leurs représentants dans l’entreprise ont le droit d’ê
 
 <sup>2</sup> Si, pour cause d’urgence, l’employeur ne peut demander à temps un permis concernant la durée du travail, il le fera aussitôt que possible en indiquant la cause du retard. Dans les cas imprévisibles et de minime importance, il peut se dispenser de demander un permis après coup.
 
-<sup>3</sup> Pour la délivrance des permis concernant la durée du travail, il ne peut être perçu qu’un modique émolument de chancellerie.[^97]
+<sup>3</sup> Pour la délivrance des permis concernant la durée du travail, il ne peut être perçu qu’un modique émolument de chancellerie.[^98]
 
 ## 4. Décisions administratives et mesures administratives
 
@@ -739,7 +739,7 @@ Les travailleurs ou leurs représentants dans l’entreprise ont le droit d’ê
 
 <sup>1</sup> En cas d’infraction à la loi, à une ordonnance ou à une décision, l’autorité cantonale, l’Inspection fédérale du travail ou le service médical du travail signale l’infraction au contrevenant et l’invite à respecter la prescription ou décision qu’il a enfreinte.
 
-<sup>2</sup> Si le contrevenant ne donne pas suite à cette intervention, l’autorité cantonale prend la décision voulue, sous menace de la peine prévue à l’art. 292 du code pénal suisse[^98].
+<sup>2</sup> Si le contrevenant ne donne pas suite à cette intervention, l’autorité cantonale prend la décision voulue, sous menace de la peine prévue à l’art. 292 du code pénal suisse[^99].
 
 <sup>3</sup> Lorsqu’une infraction selon l’al. 1 constitue en même temps une violation d’une convention collective de travail, l’autorité cantonale peut tenir compte, d’une manière appropriée, des mesures que les parties contractantes ont prises pour faire respecter la convention.
 
@@ -769,7 +769,7 @@ Les travailleurs ou leurs représentants dans l’entreprise ont le droit d’ê
 
 ## 5. Juridiction administrative
 
-###### Art. 55[^99]
+###### Art. 55[^100]
 
 ### Recours contre les décisions cantonales
 
@@ -779,11 +779,11 @@ Les travailleurs ou leurs représentants dans l’entreprise ont le droit d’ê
 
 <sup>2</sup> La décision doit être motivée et communiquée par écrit, avec indication de la voie et du délai de recours, au recourant et à l’autorité dont le prononcé a été attaqué. Pour le surplus, la procédure est rédigée par le droit cantonal.
 
-###### Art. 57[^100]
+###### Art. 57[^101]
 
 ### Qualité pour recourir
 
-###### Art. 58[^101]
+###### Art. 58[^102]
 
 Les associations des employeurs et des travailleurs intéressés ont également qualité pour recourir contre les décisions des autorités cantonales et fédérales.
 
@@ -791,7 +791,7 @@ Les associations des employeurs et des travailleurs intéressés ont également 
 
 ### Responsabilité pénale de l’employeur
 
-###### Art. 59[^102]
+###### Art. 59[^103]
 
 <sup>1</sup>
 
@@ -801,11 +801,11 @@ Est punissable l’employeur qui enfreint les prescriptions sur:
 - b. la durée du travail ou du repos, s’il agit intentionnellement;
 - c. la protection spéciale des jeunes gens ou des femmes, qu’il agisse intentionnellement ou par négligence.
 
-<sup>2</sup> L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^103] est applicable.
+<sup>2</sup> L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^104] est applicable.
 
 ### Responsabilité pénale du travailleur
 
-###### Art. 60[^104]
+###### Art. 60[^105]
 
 <sup>1</sup> Est punissable le travailleur qui enfreint intentionnellement les prescriptions sur la protection de la santé.
 
@@ -813,7 +813,7 @@ Est punissable l’employeur qui enfreint les prescriptions sur:
 
 ### Peines
 
-###### Art. 61[^105]
+###### Art. 61[^106]
 
 <sup>1</sup> L’employeur est passible d’une peine pécuniaire de 180 jours-amende au plus.
 
@@ -823,21 +823,21 @@ Est punissable l’employeur qui enfreint les prescriptions sur:
 
 ###### Art. 62
 
-<sup>1</sup> Les dispositions spéciales du code pénal suisse[^106] sont réservées.
+<sup>1</sup> Les dispositions spéciales du code pénal suisse[^107] sont réservées.
 
 <sup>2</sup> La poursuite pénale incombe aux cantons.
 
-# VII. Dispositions modifiant des lois fédérales[^107]
+# VII. Dispositions modifiant des lois fédérales[^108]
 
-###### Art. 63[^108]
+###### Art. 63[^109]
 
-###### Art. 64[^109]
+###### Art. 64[^110]
 
-###### Art. 65[^110]
+###### Art. 65[^111]
 
-###### Art. 66[^111]
+###### Art. 66[^112]
 
-###### Art. 67 à 70[^112]
+###### Art. 67 à 70[^113]
 
 # VIII. Dispositions finales et transitoires
 
@@ -848,7 +848,7 @@ Est punissable l’employeur qui enfreint les prescriptions sur:
 Sont en particulier réservées:
 
 - a. la législation fédérale sur la formation professionnelle, sur la prévention des accidents et des maladies professionnelles et sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles;
-- b.[^113] les dispositions fédérales, cantonales et communales sur les rapports de service de droit public; toutefois, les prescriptions en matière de protection de la santé, de temps de travail et de repos ne peuvent faire l’objet de dérogations qu’en faveur des travailleurs;
+- b.[^114] les dispositions fédérales, cantonales et communales sur les rapports de service de droit public; toutefois, les prescriptions en matière de protection de la santé, de temps de travail et de repos ne peuvent faire l’objet de dérogations qu’en faveur des travailleurs;
 - c. les prescriptions de police fédérales, cantonales et communales, notamment celles qui concernent la police des constructions, la police du feu, la police sanitaire et la police des eaux, ainsi que le repos dominical et les heures d’ouverture des entreprises de vente au détail, des restaurants et cafés et des entreprises de spectacle.
 
 ## Abrogation de lois fédérales
@@ -859,17 +859,17 @@ Sont en particulier réservées:
 
 Les lois fédérales suivantes sont abrogées dès l’entrée en vigueur de la présente loi:
 
-- a. la loi fédérale du 2 novembre 1898 concernant la fabrication et la vente des allumettes[^114];
-- b. la loi fédérale du 18 juin 1914 sur le travail dans les fabriques[^115], sous réserve de l’al. 2 ci-après;
-- c. la loi fédérale du 31 mars 1922 sur l’emploi des jeunes gens et des femmes dans les arts et métiers[^116];
-- d. la loi fédérale du 26 septembre 1931 sur le repos hebdomadaire[^117];
-- e. la loi fédérale du 24 juin 1938 sur l’âge minimum des travailleurs[^118].
+- a. la loi fédérale du 2 novembre 1898 concernant la fabrication et la vente des allumettes[^115];
+- b. la loi fédérale du 18 juin 1914 sur le travail dans les fabriques[^116], sous réserve de l’al. 2 ci-après;
+- c. la loi fédérale du 31 mars 1922 sur l’emploi des jeunes gens et des femmes dans les arts et métiers[^117];
+- d. la loi fédérale du 26 septembre 1931 sur le repos hebdomadaire[^118];
+- e. la loi fédérale du 24 juin 1938 sur l’âge minimum des travailleurs[^119].
 
 <sup>2</sup>
 
-Demeurent applicables aux entreprises industrielles les prescriptions suivantes de la loi fédérale du 18 juin 1914 sur le travail dans les fabriques[^119]:
+Demeurent applicables aux entreprises industrielles les prescriptions suivantes de la loi fédérale du 18 juin 1914 sur le travail dans les fabriques[^120]:
 
-- a.[^120] ...
+- a.[^121] ...
 - b. les prescriptions des art. 30, 31 et 33 à 35 sur la conciliation.
 
 ## Abrogation de prescriptions cantonales
@@ -883,11 +883,11 @@ Sont également abrogées dès l’entrée en vigueur de la présente loi:
 - a. les prescriptions cantonales se rapportant aux domaines qu’elle régit;
 - b. les prescriptions cantonales sur les vacances, sous réserve de l’al. 2.
 
-<sup>2</sup> Les prescriptions cantonales prévoyant de plus longues vacances que l’art. 341<sup>bis</sup>, al. 1, du code des obligations[^121] restent en vigueur, à titre de dispositions de droit civil, dans les limites de l’al. 2 dudit article.
+<sup>2</sup> Les prescriptions cantonales prévoyant de plus longues vacances que l’art. 341<sup>bis</sup>, al. 1, du code des obligations[^122] restent en vigueur, à titre de dispositions de droit civil, dans les limites de l’al. 2 dudit article.
 
 <sup>3</sup> Sont réservées les prescriptions cantonales concernant l’examen médical des jeunes gens dans la mesure où la Confédération n’a pas fait usage de la compétence que lui confère l’art. 29, al. 4.
 
-<sup>4</sup> ...[^122]
+<sup>4</sup> ...[^123]
 
 ## Entrée en vigueur
 
@@ -897,9 +897,9 @@ Sont également abrogées dès l’entrée en vigueur de la présente loi:
 
 <sup>2</sup> Si le Conseil fédéral ne met pas simultanément en vigueur toutes les prescriptions de la présente loi, il déterminera, dans chaque acte de mise en vigueur, si et dans quelle mesure sont abrogées les lois mentionnées à l’art. 72, al. 1.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 1966[^123]
+Date de l’entrée en vigueur: 1<sup>er</sup> février 1966[^124]
 
-# Dispositions finales de la modification du 20 mars 1998[^124]
+# Dispositions finales de la modification du 20 mars 1998[^125]
 
 [^1]: Abréviation introduite par le ch. I de la LF du 21 déc. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2903; FF 2007 4051 4059).
 [^2]: [RS 1 3; RO 1976 2001]. Aux disp. mentionnées correspondent actuellement les art. 63, 87, 92, 95, 110, 117, 122 et 177 al. 3, 188, al. 2 et 190, al. 1 (après l’entrée en vigueur de l’AF du 8 oct. 1999 sur la réforme de la justice; FF 1999 7831: art. 188, al. 2, 189, al. 1, 191, al. 3, et 191a, al. 2) de la Cst. du 18 avr. 1999 (RS 101).
@@ -995,33 +995,34 @@ Date de l’entrée en vigueur: 1<sup>er</sup> février 1966[^123]
 [^92]: Nouvelle teneur selon le ch.VII 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 [^93]: Nouvelle teneur selon le ch.VII 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 [^94]: RS 235.1
-[^95]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000 (RO 2000 1569; FF 1998 1128).
+[^95]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 77 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^96]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000 (RO 2000 1569; FF 1998 1128).
-[^97]: Nouvelle teneur selon le ch. II art. 5 de la LF du 25 juin 1971 revisant les titres X et Xbis du CO (Contrat de travail), en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
-[^98]: RS 311.0
-[^99]: Abrogé par le ch. 98 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^97]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000 (RO 2000 1569; FF 1998 1128).
+[^98]: Nouvelle teneur selon le ch. II art. 5 de la LF du 25 juin 1971 revisant les titres X et Xbis du CO (Contrat de travail), en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
+[^99]: RS 311.0
 [^100]: Abrogé par le ch. 98 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^101]: Nouvelle teneur selon le ch. 98 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^102]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1; FF 1976 III 143).
-[^103]: RS 313.0
-[^104]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1; FF 1976 III 143).
-[^105]: Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^106]: RS 311.0
-[^107]: Les mod. originales peuvent être consultées au RO 1966 57.
-[^108]: Abrogé par le ch. II 35 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^109]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000 (RO 2000 1569; FF 1998 1128).
-[^110]: Abrogé par le ch. II 35 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^111]: Abrogé par l’art. 28 al. 1 de la L du 8 oct. 1971 sur la durée du travail, avec effet au 28 mai 1972 (RO 1972 612; FF 1971 I 455).
-[^112]: Abrogés par le ch. II 35 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^113]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er janv. 2005 (RO 2002 2547; FF 2001 3021 5801).
-[^114]: [RS 8 117]
-[^115]: RS 821.41
-[^116]: [RS 8 207]
-[^117]: [RS 8 125]
-[^118]: [RS 8 218 223]
-[^119]: RS 821.41
-[^120]: Abrogée par le ch. II art. 6 ch. 12 de la LF du 25 juin 1971 revisant les titres X et Xbis du CO (Contrat de travail), avec effet au 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
-[^121]: RS 220. À l’art 341bis al. 1 et 2, dans la teneur de la présente loi (RO 1966 57 art. 64), correspond actuellement l’art. 329a al. 1, dans la teneur du 16 déc. 1983.
-[^122]: Abrogé par le ch. II 408 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
-[^123]: ACF du 14 janv. 1966
-[^124]: RO 2000 1569. Abrogées par le ch. II 35 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^101]: Abrogé par le ch. 98 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^102]: Nouvelle teneur selon le ch. 98 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^103]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1; FF 1976 III 143).
+[^104]: RS 313.0
+[^105]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assurance-accidents, en vigueur depuis le 1er janv. 1984 (RO 1982 1676 1724 art. 1 al. 1; FF 1976 III 143).
+[^106]: Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^107]: RS 311.0
+[^108]: Les mod. originales peuvent être consultées au RO 1966 57.
+[^109]: Abrogé par le ch. II 35 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^110]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000 (RO 2000 1569; FF 1998 1128).
+[^111]: Abrogé par le ch. II 35 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^112]: Abrogé par l’art. 28 al. 1 de la L du 8 oct. 1971 sur la durée du travail, avec effet au 28 mai 1972 (RO 1972 612; FF 1971 I 455).
+[^113]: Abrogés par le ch. II 35 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^114]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er janv. 2005 (RO 2002 2547; FF 2001 3021 5801).
+[^115]: [RS 8 117]
+[^116]: RS 821.41
+[^117]: [RS 8 207]
+[^118]: [RS 8 125]
+[^119]: [RS 8 218 223]
+[^120]: RS 821.41
+[^121]: Abrogée par le ch. II art. 6 ch. 12 de la LF du 25 juin 1971 revisant les titres X et Xbis du CO (Contrat de travail), avec effet au 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
+[^122]: RS 220. À l’art 341bis al. 1 et 2, dans la teneur de la présente loi (RO 1966 57 art. 64), correspond actuellement l’art. 329a al. 1, dans la teneur du 16 déc. 1983.
+[^123]: Abrogé par le ch. II 408 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, avec effet au 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^124]: ACF du 14 janv. 1966
+[^125]: RO 2000 1569. Abrogées par le ch. II 35 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
