@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordonnance du 29 octobre 2008 sur l'organisation de la Chancellerie fédérale (Org ChF)"
 short: "Org ChF"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2008-719-20220701-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2008-719-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation de la Chancellerie fédérale
 
 (Org ChF)
 
-du 29 octobre 2008 (Etat le 1<sup>er</sup> juillet 2022)
+du 29 octobre 2008 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -130,20 +130,20 @@ La Conférence des secrétaires généraux décide, sur proposition de la Chance
 
 - a. dans chaque département et à la Chancellerie fédérale;
 - b. au sein de la Délégation des finances et de la Délégation de gestion des Chambres fédérales;
-- c. au sein des services du Préposé fédéral à la protection des données et à la transparence;
-- d. au sein du Contrôle fédéral des finances.[^15]
+- c.[^15] au sein du Préposé fédéral à la protection des données et à la transparence (PFPDT);
+- d. au sein du Contrôle fédéral des finances.[^16]
 
-<sup>4</sup> La Chancellerie fédérale accorde les droits d’accès aux personnes concernées, dans la mesure où elles en ont besoin pour accomplir leurs tâches.[^16]
+<sup>4</sup> La Chancellerie fédérale accorde les droits d’accès aux personnes concernées, dans la mesure où elles en ont besoin pour accomplir leurs tâches.[^17]
 
-###### Art. 6[^17] Publication de rapports, d’études et d’évaluations externes
+###### Art. 6[^18] Publication de rapports, d’études et d’évaluations externes
 
-<sup>1</sup> La Chancellerie fédérale propose une plate-forme en ligne[^18] sur laquelle peuvent être publiés des rapports, des études et des évaluations établis à l’extérieur de l’administration fédérale.
+<sup>1</sup> La Chancellerie fédérale propose une plate-forme en ligne[^19] sur laquelle peuvent être publiés des rapports, des études et des évaluations établis à l’extérieur de l’administration fédérale.
 
 <sup>2</sup> La publication s’accompagne d’indications, notamment sur le donneur d’ouvrage, le mandataire, les coûts et le budget auquel ces derniers sont imputés.
 
 <sup>3</sup> Elle a lieu de façon décentralisée et relève des départements et des offices.
 
-###### Art. 6a[^19] Portail des autorités
+###### Art. 6a[^20] Portail des autorités
 
 La Chancellerie fédérale peut mettre en ligne, à la disposition du public, l’ensemble des informations et des prestations offertes par les autorités fédérales, cantonales et communales, de même que par d’autres organisations qui accomplissent des tâches étatiques. La collaboration entre la Confédération et les cantons et la participation financière de ceux-ci sont réglées dans des conventions de droit public.
 
@@ -155,7 +155,7 @@ La Chancellerie fédérale peut mettre en ligne, à la disposition du public, l�
 
 <sup>3</sup> Elle gère le Centre de presse du Palais fédéral.
 
-<sup>4</sup> …[^20]
+<sup>4</sup> …[^21]
 
 <sup>5</sup> Elle représente les intérêts des départements auprès de la bibliothèque du Parlement.
 
@@ -164,13 +164,13 @@ La Chancellerie fédérale peut mettre en ligne, à la disposition du public, l�
 Sont du ressort de la Chancellerie fédérale:
 
 - a. la légalisation des signatures définitives apposées sur un document par les unités de l’administration fédérale, ambassades et consulats suisses y compris, par les consulats et missions diplomatiques étrangers en Suisse, par les chancelleries d’État des cantons et par les organisations qui assument des tâches publiques dans l’intérêt du pays tout entier;
-- b. l’établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers[^21] et de l’arrêté fédéral du 27 avril 1972[^22] approuvant ladite convention.
+- b. l’établissement des apostilles conformément à l’art. 2 de la convention internationale de La Haye du 5 octobre 1961 supprimant l’exigence de la légalisation des actes publics étrangers[^22] et de l’arrêté fédéral du 27 avril 1972[^23] approuvant ladite convention.
 
 ###### Art. 9 Situations particulières ou extraordinaires
 
 <sup>1</sup> La Chancellerie fédérale assure la formation à la gestion des crises par l’administration fédérale.
 
-<sup>1bis</sup> Elle conseille et soutient les départements d’un point de vue logistique et méthodologique dans les situations particulières ou extraordinaires qui concernent plus d’un département.[^23]
+<sup>1bis</sup> Elle conseille et soutient les départements d’un point de vue logistique et méthodologique dans les situations particulières ou extraordinaires qui concernent plus d’un département.[^24]
 
 <sup>2</sup> Elle organise l’alerte des membres du Conseil fédéral et du chancelier de la Confédération en cas d’événement grave.
 
@@ -180,7 +180,7 @@ Sont du ressort de la Chancellerie fédérale:
 
 ###### Art. 10
 
-<sup>1</sup> Le Préposé à la protection des données et à la transparence (PFPDT) est rattaché administrativement à la Chancellerie fédérale.
+<sup>1</sup> Le PFPDT est rattaché administrativement à la Chancellerie fédérale.[^25]
 
 <sup>2</sup> L’organisation et les tâches du PFPDT sont régies par la législation sur la protection des données.
 
@@ -188,7 +188,7 @@ Sont du ressort de la Chancellerie fédérale:
 
 ###### Art. 11 Abrogation du droit en vigueur
 
-L’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale[^24] est abrogée.
+L’ordonnance du 5 mai 1999 sur l’organisation de la Chancellerie fédérale[^26] est abrogée.
 
 ###### Art. 12 Modification du droit en vigueur
 
@@ -204,7 +204,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^25]
+…[^27]
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
@@ -220,14 +220,16 @@ Annexe
 [^12]: RS 172.010.58
 [^13]: Abrogé par l’art. 13 de l’O du 6 déc. 2013 sur les services d’annuaires de la Confédération exploités par l’OFIT, avec effet au 1er janv. 2014 (RO 2013 4553).
 [^14]: Introduit par le ch. I de l’O du 17 juin 2016, en vigueur depuis le 1er août 2016 (RO 2016 2311).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5765).
+[^15]: Nouvelle teneur selon l’annexe 2 ch. II 22 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^16]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5765).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5765).
-[^18]: Accessible sous www.admin.ch > Documentation > Études
-[^19]: Introduit par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6177).
-[^20]: Abrogé par le ch. I de l’O du 11 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 5765).
-[^21]: RS 0.172.030.4
-[^22]: RO 1973 346
-[^23]: Introduit par l’annexe ch. 2 de l’O du 29 nov. 2013 sur l’organisation du CF, en vigueur depuis le 1er janv. 2014 (RO 2013 4561).
-[^24]: [RO 1999 1757; 2002 2827 ch. III; 2004 4521; 2007 349, 4477 ch. IV 7]
-[^25]: Les mod. peuvent être consultées au RO 2008 5153.
+[^18]: Nouvelle teneur selon le ch. I de l’O du 11 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5765).
+[^19]: Accessible sous www.admin.ch > Documentation > Études
+[^20]: Introduit par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6177).
+[^21]: Abrogé par le ch. I de l’O du 11 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 5765).
+[^22]: RS 0.172.030.4
+[^23]: RO 1973 346
+[^24]: Introduit par l’annexe ch. 2 de l’O du 29 nov. 2013 sur l’organisation du CF, en vigueur depuis le 1er janv. 2014 (RO 2013 4561).
+[^25]: Nouvelle teneur selon l’annexe 2 ch. II 22 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^26]: [RO 1999 1757; 2002 2827 ch. III; 2004 4521; 2007 349, 4477 ch. IV 7]
+[^27]: Les mod. peuvent être consultées au RO 2008 5153.
