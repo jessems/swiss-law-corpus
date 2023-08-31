@@ -4,8 +4,8 @@ sr: "531.215.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
 title: "Ordinanza del 12 agosto 2015 sul centro di notifica per i medicamenti a uso umano d'importanza vitale"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2015-544-20210401-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2015-544-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sul centro di notifica per i medicamenti a uso umano d’importanza vitale
 
-del 12 agosto 2015 (Stato 1° aprile 2021)
+del 12 agosto 2015 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -138,8 +138,8 @@ I dati registrati nel sistema di trattamento vengono conservati per almeno dieci
 
 Per il resto si applicano:
 
-- a. l’ordinanza del 14 giugno 1993[^5] relativa alla legge sulla protezione dei dati;
-- b. l’ordinanza del 27 maggio 2020[^6] sui ciber-rischi.[^7]
+- a.[^5] l’ordinanza del 31 agosto 2022[^6] sulla protezione dei dati;
+- b. l’ordinanza del 27 maggio 2020[^7] sui ciber-rischi.[^8]
 
 ###### Art. 9 Finanziamento
 
@@ -165,7 +165,7 @@ Allegato
 
 # Lista dei principi attivi
 
-| Codice ATC<sup>[^8]2</sup> | Principio attivo | Osservazioni |
+| Codice ATC<sup>[^9]2</sup> | Principio attivo | Osservazioni |
 |---|---|---|
 | A07A | antinfettivi intestinali |  |
 | A09AA02 | polienzimi (lipasi, proteasi, ecc.) |  |
@@ -264,7 +264,8 @@ Allegato
 [^2]: Nuovo testo giusta il n. I 1 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017 3179).
 [^3]: Nuova espr. giusta il n. I 1 dell’O del 10 mag. 2017, in vigore dal 1° giu. 2017 (RU 2017 3179). Di detta mod. é tenuto conto in tutto il presente testo.
 [^4]: RS 832.10
-[^5]: RS 235.11
-[^6]: RS 120.73
-[^7]: Nuovo testo giusta l’all. n. 29 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^8]: 2 Il codice ATC (codice del principio attivo secondo l’«Anatomical Therapeutic Chemical Classification System») può essere consultato nella versione ufficiale inglese sul sito Internet del «Collaborating Centre for Drug Statistics Methodology» dell’Organizzazione mondiale della sanità (OMS): www.whocc.no > ATC/DDD Index. I prodotti sono catalogati secondo la classificazione ATC dell’Istituto svizzero per gli agenti terapeutici.
+[^5]: Nuovo testo giusta l’all. 2 n. II 67 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^6]: RS 235.11
+[^7]: RS 120.73
+[^8]: Nuovo testo giusta l’all. n. 29 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^9]: 2 Il codice ATC (codice del principio attivo secondo l’«Anatomical Therapeutic Chemical Classification System») può essere consultato nella versione ufficiale inglese sul sito Internet del «Collaborating Centre for Drug Statistics Methodology» dell’Organizzazione mondiale della sanità (OMS): www.whocc.no > ATC/DDD Index. I prodotti sono catalogati secondo la classificazione ATC dell’Istituto svizzero per gli agenti terapeutici.

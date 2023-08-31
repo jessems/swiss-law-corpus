@@ -4,8 +4,8 @@ sr: "531.215.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/544"
 title: "Ordonnance du 12 août 2015 sur le bureau de notification pour les médicaments vitaux à usage humain"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2015-544-20210401-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/544/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-544-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur le bureau de notification<br>pour les médicaments vitaux à usage humain
 
-du 12 août 2015 (Etat le 1<sup>er</sup> avril 2021)
+du 12 août 2015 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -138,8 +138,8 @@ Les données enregistrées dans le système de traitement sont conservées penda
 
 Sont en outre applicables:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^4];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^5].[^6]
+- a.[^4] l’ordonnance du 31 août 2022 sur la protection des données[^5];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^6].[^7]
 
 ###### Art. 9 Financement
 
@@ -165,7 +165,7 @@ Annexe
 
 # Liste des principes actifs
 
-| Code ATC<sup>[^7]2</sup> | Principe actif | Remarque |
+| Code ATC<sup>[^8]2</sup> | Principe actif | Remarque |
 |---|---|---|
 | A07A | anti-infectieux intestinaux |  |
 | A09AA02 | enzymes multiples (lipase, protéase, etc.) |  |
@@ -260,7 +260,8 @@ Annexe
 [^1]: RS 531
 [^2]: Nouvelle teneur selon le ch. I 1 de l’O du 10 mai 2017, en vigueur depuis le 1er juin 2017 (RO 2017 3179).
 [^3]: RS 832.10
-[^4]: RS 235.11
-[^5]: RS 120.73
-[^6]: Nouvelle teneur selon l’annexe ch. 29 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^7]: 2 Les codes ATC (codes des principes actifs figurant dans le Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index. La répartition des produits reflète les codes ATC attribués par l’Institut suisse des produits thérapeutiques.
+[^4]: Nouvelle teneur selon l’annexe 2 ch. II 67 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^5]: RS 235.11
+[^6]: RS 120.73
+[^7]: Nouvelle teneur selon l’annexe ch. 29 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^8]: 2 Les codes ATC (codes des principes actifs figurant dans le Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index. La répartition des produits reflète les codes ATC attribués par l’Institut suisse des produits thérapeutiques.
