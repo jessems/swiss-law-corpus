@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "131.4"
 title: "Gesetz über die Harmonisierung der amtlichen Register"
 lang: "de"
-version: "2009-01-15"
-source: "https://gdb.ow.ch/api/de/texts_of_law/131.4/versions/1655/show_as_json"
+version: "2023-09-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/131.4/versions/1827/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13747"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Harmonisierung der amtlichen Register
 
 (kantonales Registerharmonisierungsgesetz, kRHG)
 
-vom 04.12.2008 (Stand 15.01.2009)
+vom 04.12.2008 (Stand 01.09.2023)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -61,9 +61,20 @@ beschliesst:
 
 <sup>1</sup> Die kantonale Datenplattform dient als zentrale Verwaltung der Personen-, Gebäude- und Wohnungsinformationen. Sie speichert die Daten der natürlichen und juristischen Personen mit ihren Zusatzdaten sowie die Gebäude- und Wohnungsdaten.
 
-<sup>2</sup> Die Einwohnergemeinden, die kantonalen Stellen und Dritte, soweit Ihnen Staatsaufgaben übertragen sind, haben im Abrufverfahren elektronischen Zugriff auf diejenigen Daten der kantonalen Datenplattform, die zur Erfüllung ihrer gesetzlichen Aufgaben notwendig sind.
+<sup>2</sup> Die Einwohner- und Bürgergemeinden, die kantonalen Stellen und Dritte, soweit ihnen Staatsaufgaben übertragen sind, haben im Abrufverfahren elektronischen Zugriff auf diejenigen Daten der kantonalen Datenplattform, die zur Erfüllung ihrer gesetzlichen Aufgaben notwendig sind. \*
 
-<sup>3</sup> Die Daten der kantonalen Datenplattform stehen den Einwohnergemeinden und den kantonalen Behörden unentgeltlich zur Verfügung.
+<sup>3</sup> Die Daten der kantonalen Datenplattform stehen den Gemeinden und den kantonalen Behörden unentgeltlich zur Verfügung. \*
+
+###### Art. 4a \* Datenzugang für Kirchgemeinden
+
+<sup>1</sup> Die Kirchgemeinden erhalten im Abrufverfahren elektronischen Zugriff auf diejenigen Daten der kantonalen Plattform, die sie zur Erfassung ihrer Mitglieder, zur Führung ihrer Stimmregister oder zur Erfüllung ihrer kirchlichen Aufgaben, wie sie insbesondere in den Kirchgemeindeordnungen umschrieben sind, benötigen. Der Datenzugang erfasst auch besonders schützenswerte Personendaten.
+
+<sup>2</sup> Die Kirchgemeinden können kirchenrechtlichen Institutionen die Mitgliederdaten zur Erfüllung des kirchlichen Auftrags bekanntgeben. Die kirchenrechtlichen Institutionen sind verpflichtet, die Vorgaben des Datenschutzgesetzes[^5] zu beachten und insbesondere:
+
+- a. die erhaltenen Daten ausschliesslich zweckgebunden zu verwenden; und
+- b. die Datensicherheit mittels geeigneter Datenschutzinfrastruktur sicherzustellen.
+
+<sup>3</sup> Bei Widerhandlungen kann die Datenbekanntgabe an die kirchenrechtlichen Institutionen verweigert, eingeschränkt oder mit Auflagen versehen werden.
 
 # 3. Aufgaben der Einwohnergemeinden
 
@@ -105,7 +116,9 @@ beschliesst:
 
 ###### Art. 10 Datenschutz
 
-<sup>1</sup> Für die Auskunftserteilung gelten die Bestimmungen der Einwohnerregisterverordnung[^5]. Im Übrigen ist die Datenbekanntgabe an Private unzulässig.
+<sup>1</sup> Für die Auskunftserteilung gelten die Bestimmungen der Einwohnerregisterverordnung[^6]. Im Übrigen ist die Datenbekanntgabe an Private unzulässig.
+
+<sup>2</sup> Die mit der Aufsicht über die Register befassten Stellen können diejenigen Daten der kantonalen Datenplattform und der Register, einschliesslich besonders schützenswerter Personendaten, bearbeiten oder bearbeiten lassen, die sie zur Erfüllung ihrer Aufsichtstätigkeit benötigen. \*
 
 ###### Art. 11 Finanzierung
 
@@ -119,21 +132,17 @@ beschliesst:
 
 <sup>1</sup> Die Einwohnergemeinden führen nach den Vorgaben des Bundes und des Kantons ein anerkanntes Gebäude- und Wohnungsregister (GWR) mit einem Strassenverzeichnis auf einer gemeinsamen Datenplattform.
 
-<sup>2</sup> Das Baugesetz[^6] regelt die Nachführung des Gebäude- und Wohnungsregisters.
+<sup>2</sup> Das Baugesetz[^7] regelt die Nachführung des Gebäude- und Wohnungsregisters.
 
 <sup>3</sup> Im anerkannten Gebäude- und Wohnungsregister werden Gebäude mit und ohne Wohnnutzung, provisorische Unterkünfte sowie Sonderbauten gemäss den Definitionen und Anforderungen des Merkmalkatalogs des eidgenössischen Gebäude- und Wohnungsregisters geführt. Der Regierungsrat kann die Führung zusätzlicher Merkmale vorsehen.
 
 ###### Art. 13 Versichertennummer
 
-<sup>1</sup> Die registerführenden Stellen nach Art. 2 Abs. 2 RHG müssen die erstmalige und umfassende Zuweisung und Bekanntgabe der Versichertennummer gemäss Art. 50e AHVG[^7] verlangen.
+<sup>1</sup> Organisationen und Personen im Sinn von Art. 153c Abs. 1 Bst. a Ziff. 4 AHVG[^8] dürfen die AHV-Nummer systematisch verwenden, soweit dies zur Erfüllung ihrer Verwaltungsaufgaben notwendig ist. Der Regierungsrat bestimmt die berechtigten Organisationen und Personen in Ausführungsbestimmungen. \*
 
-<sup>2</sup> Stellen und Institutionen, die mit dem Vollzug von kantonalem Recht betraut sind, dürfen zur Erfüllung ihrer Aufgaben die Versichertennummer nach AHVG systematisch verwenden. Sie darf nur aufgabenbezogen verwendet und entsprechend den gesetzlichen Vorgaben bekannt gegeben werden.
+<sup>2</sup> Die AHV-Nummer darf nur aufgabenbezogen und nach den Bestimmungen des AHVG verwendet und bekannt gegeben werden. \*
 
-<sup>3</sup> Die Versichertennummer ist auf der kantonalen Datenplattform zu speichern.
-
-<sup>4</sup> Die Versichertennummer muss von den Einwohnergemeinden, den kantonalen Stellen und Dritten, welche Staatsaufgaben wahrnehmen, gespeichert werden, soweit sie zur Erfüllung ihrer gesetzlichen Aufgaben notwendig ist.
-
-<sup>5</sup> Die kantonale Gesetzgebung kann von dieser Ermächtigung abweichende Einschränkungen oder Auflagen vorsehen.
+<sup>3–5</sup> … \*
 
 # 5. Übergangs- und Schlussbestimmungen
 
@@ -145,17 +154,27 @@ beschliesst:
 
 ###### Art. 15 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Änderung bisherigen Rechts wird im Anhang geregelt.[^8]
+<sup>1</sup> Die Änderung bisherigen Rechts wird im Anhang geregelt.[^9]
 
 ###### Art. 16 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Ausführungsbestimmungen über die Durchführung der eidgenössischen Volkszählung 2000 vom 8. Juni 1999[^9] werden aufgehoben.
+<sup>1</sup> Die Ausführungsbestimmungen über die Durchführung der eidgenössischen Volkszählung 2000 vom 8. Juni 1999[^10] werden aufgehoben.
 
 ###### Art. 17 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^10] Es unterliegt dem fakultativen Referendum.
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^11] Es unterliegt dem fakultativen Referendum.
 
-<sup>2</sup> Dieses Gesetz ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.[^11] Abschnitt II des Anhangs (Nachtrag zur Abstimmungsverordnung) unterliegt der Genehmigung durch den Bund.[^12]
+<sup>2</sup> Dieses Gesetz ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.[^12] Abschnitt II des Anhangs (Nachtrag zur Abstimmungsverordnung) unterliegt der Genehmigung durch den Bund.[^13]
+
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2008, 109
+
+Ursprüngliches Inkrafttreten: 15. Januar 2009 (OGS 2009, 2)
+
+Geändert durch:
+
+- Nachtrag zum Gesetz über den Datenschutz vom 30. Juni 2023 (OGS 2023, 21), Botschaft und Vorlage des Regierungsrats vom 27. März 2023, Kantonsratssitzungen vom 25. Mai und 30. Juni 2023 (22.23.01), in Kraft seit 1. September 2023 (OGS 2023, 26)
 
 OGS 2008, 109
 
@@ -164,22 +183,41 @@ OGS 2008, 109
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 04.12.2008 | 15.01.2009 | Erlass | Erstfassung | OGS 2008, 109 |
+| 30.06.2023 | 01.09.2023 | Art. 4 Abs. 2 | geändert | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 4 Abs. 3 | geändert | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 4a | eingefügt | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 10 Abs. 2 | eingefügt | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 13 Abs. 1 | geändert | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 13 Abs. 2 | geändert | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 13 Abs. 3 | aufgehoben | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 13 Abs. 4 | aufgehoben | OGS 2023, 21 |
+| 30.06.2023 | 01.09.2023 | Art. 13 Abs. 5 | aufgehoben | OGS 2023, 21 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2008 | 15.01.2009 | Erstfassung | OGS 2008, 109 |
+| Art. 4 Abs. 2 | 30.06.2023 | 01.09.2023 | geändert | OGS 2023, 21 |
+| Art. 4 Abs. 3 | 30.06.2023 | 01.09.2023 | geändert | OGS 2023, 21 |
+| Art. 4a | 30.06.2023 | 01.09.2023 | eingefügt | OGS 2023, 21 |
+| Art. 10 Abs. 2 | 30.06.2023 | 01.09.2023 | eingefügt | OGS 2023, 21 |
+| Art. 13 Abs. 1 | 30.06.2023 | 01.09.2023 | geändert | OGS 2023, 21 |
+| Art. 13 Abs. 2 | 30.06.2023 | 01.09.2023 | geändert | OGS 2023, 21 |
+| Art. 13 Abs. 3 | 30.06.2023 | 01.09.2023 | aufgehoben | OGS 2023, 21 |
+| Art. 13 Abs. 4 | 30.06.2023 | 01.09.2023 | aufgehoben | OGS 2023, 21 |
+| Art. 13 Abs. 5 | 30.06.2023 | 01.09.2023 | aufgehoben | OGS 2023, 21 |
 
 [^1]: SR 431.02
 [^2]: SR 831.10
 [^3]: SR 431.112
 [^4]: GDB 101.0
-[^5]: GDB 113.11 (Art. 16)
-[^6]: GDB 710.1
-[^7]: SR 831.10
-[^8]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2008, 109 konsultiert werden
-[^9]: OGS 1999, 84
-[^10]: Vom Regierungsrat auf 15. Januar 2009 in Kraft gesetzt (OGS 2009, 2)
-[^11]: Art. 21 Abs. 1 RHG (SR 431.02); vom Eidgenössischen Departement des Innern zur Kenntnis genommen am 4. Februar 2009
-[^12]: Art. 91 Abs. 2 BPR (SR 161.1) sowie Art. 8 Abs. 3 BPRAS (SR 161.5); Art. 2 Abs. 2 Bst. c des Registerharmonisierungsgesetzes sowie Art. 3 der Abstimmungsverordnung von der Bundeskanzlei genehmigt am 14. Januar 2009
+[^5]: GDB 137.1
+[^6]: GDB 113.11 (Art. 16)
+[^7]: GDB 710.1
+[^8]: SR 831.10
+[^9]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2008, 109 konsultiert werden
+[^10]: OGS 1999, 84
+[^11]: Vom Regierungsrat auf 15. Januar 2009 in Kraft gesetzt (OGS 2009, 2)
+[^12]: Art. 21 Abs. 1 RHG (SR 431.02); vom Eidgenössischen Departement des Innern zur Kenntnis genommen am 4. Februar 2009
+[^13]: Art. 91 Abs. 2 BPR (SR 161.1) sowie Art. 8 Abs. 3 BPRAS (SR 161.5); Art. 2 Abs. 2 Bst. c des Registerharmonisierungsgesetzes sowie Art. 3 der Abstimmungsverordnung von der Bundeskanzlei genehmigt am 14. Januar 2009
