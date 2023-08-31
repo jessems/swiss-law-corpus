@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/638"
 title: "Ordinanza del 17 ottobre 2012 sulla condotta della guerra elettronica e sull'esplorazione radio (OCGE)"
 short: "OCGE"
 lang: "it"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/638/20170901/it/xml/fedlex-data-admin-ch-eli-cc-2012-638-20170901-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/638/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2012-638-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla condotta della guerra elettronica<br>e sull’esplorazione ra
 
 (OCGE)
 
-del 17 ottobre 2012 (Stato 1° settembre 2017)
+del 17 ottobre 2012 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -78,13 +78,13 @@ Le informazioni di cui al capoverso 2 servono:
 
 <sup>4</sup> Può utilizzare i dati rilevati sulla base di un mandato di esplorazione radio anche per adempiere un altro mandato di esplorazione radio dello stesso mandante.
 
-<sup>5</sup> La notifica delle collezioni di dati, il diritto di informazione e di accesso nonché l’archiviazione sono retti dalle disposizioni legali applicabili al rispettivo mandante.
+<sup>5</sup> La notifica dei registri delle attività di trattamento di dati, il diritto di informazione e di accesso nonché l’archiviazione sono retti dalle disposizioni legali applicabili al rispettivo mandante.[^8]
 
 ###### Art. 5 Dati su persone e fatti in Svizzera
 
 <sup>1</sup> I dati su persone e fatti in Svizzera riconosciuti come tali, sono distrutti immediatamente dal COE.
 
-<sup>2</sup> Sono fatti salvi i dati secondo l’articolo 38 capoversi 4 lettera b e 5 LAIn.[^8]
+<sup>2</sup> Sono fatti salvi i dati secondo l’articolo 38 capoversi 4 lettera b e 5 LAIn.[^9]
 
 ###### Art. 6 Contatti con servizi specializzati esteri
 
@@ -92,13 +92,13 @@ I contatti in materia di servizi informazioni tra il COE e servizi specializzati
 
 ###### Art. 7 Sicurezza
 
-<sup>1</sup> I risultati dei mandati di esplorazione radio sono classificati secondo l’ordinanza del 4 luglio 2007[^9] sulla protezione delle informazioni della Confederazione.
+<sup>1</sup> I risultati dei mandati di esplorazione radio sono classificati secondo l’ordinanza del 4 luglio 2007[^10] sulla protezione delle informazioni della Confederazione.
 
 <sup>2</sup> I servizi interessati assicurano nella propria sfera di responsabilità un’adeguata protezione delle persone, delle informazioni e delle opere.
 
 # Sezione 2:...
 
-###### Art. 8 a 11[^10]
+###### Art. 8 a 11[^11]
 
 # Sezione 3: Condotta della guerra elettronica dell’esercito
 
@@ -122,19 +122,19 @@ I contatti in materia di servizi informazioni tra il COE e servizi specializzati
 
 <sup>3</sup> Il COE può acquistare i mezzi tecnici necessari ed effettuare studi di fattibilità, misurazioni e prove.
 
-<sup>4</sup> Le prestazioni del COE sono indennizzate secondo le disposizioni dell’ordinanza dell’8 novembre 2006[^11] sugli emolumenti del DDPS.
+<sup>4</sup> Le prestazioni del COE sono indennizzate secondo le disposizioni dell’ordinanza dell’8 novembre 2006[^12] sugli emolumenti del DDPS.
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 14 Diritto previgente: abrogazione
 
-L’ordinanza del 15 ottobre 2003[^12] concernente la guerra elettronica è abrogata.
+L’ordinanza del 15 ottobre 2003[^13] concernente la guerra elettronica è abrogata.
 
 ###### Art. 15 Modifica del diritto vigente
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...**[^13]**
+...[^14]
 
 ###### Art. 16 Entrata in vigore
 
@@ -143,13 +143,14 @@ La presente ordinanza entra in vigore il 1° novembre 2012.
 [^1]: RS 121
 [^2]: RS 510.10
 [^3]: RS 784.10
-[^4]: Nuovo testo giusta il n. II 9 dell’all. 4 all’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^5]: Nuovo testo giusta il n. II 9 dell’all. 4 all’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^6]: Nuovo testo giusta il n. II 9 dell’all. 4 all’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^7]: Introdotta dal n. II 9 dell’all. 4 all’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^8]: Nuovo testo giusta il n. II 9 dell’all. 4 all’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
-[^9]: RS 510.411
-[^10]: Abrogati dal n. 5 dell’all. all’O del 16 ago. 2017 concernente la vigilanza sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4231).
-[^11]: RS 172.045.103
-[^12]: [RU 2003 3971, 2006 3719, 2007 4309, 2008 3217, 2009 6937 all. 4 n. II 19]
-[^13]: Le mod. possono essere consultate alla RU 2012 5527.
+[^4]: Nuovo testo giusta l’all. 4 n. II 9 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^5]: Nuovo testo giusta l’all. 4 n. II 9 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^6]: Nuovo testo giusta l’all. 4 n. II 9 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^7]: Introdotta dall’all. 4 n. II 9 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^8]: Nuovo testo giusta l’all. 2 n. II 60 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^9]: Nuovo testo giusta l’all. 4 n. II 9 dell’O del 16 ago. 2017 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4151).
+[^10]: RS 510.411
+[^11]: Abrogati dall’all. n. 5 dell’O del 16 ago. 2017 concernente la vigilanza sulle attività informative, con effetto dal 1° set. 2017 (RU 2017 4231).
+[^12]: RS 172.045.103
+[^13]: [RU 2003 3971, 2006 3719, 2007 4309, 2008 3217, 2009 6937 all. 4 n. II 19]
+[^14]: Le mod. possono essere consultate alla RU 2012 5527.

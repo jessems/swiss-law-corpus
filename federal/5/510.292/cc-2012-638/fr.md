@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/638"
 title: "Ordonnance du 17 octobre 2012 sur la guerre électronique et l'exploration radio (OGE)"
 short: "OGE"
 lang: "fr"
-version: "2017-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/638/20170901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-638-20170901-fr-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/638/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-638-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la guerre électronique et l’exploration radio
 
 (OGE)
 
-du 17 octobre 2012 (Etat le 1<sup>er</sup> septembre 2017)
+du 17 octobre 2012 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -78,13 +78,13 @@ Les informations visées à l’al. 2 servent :
 
 <sup>4</sup> Il peut utiliser les données saisies sur la base d’un mandat d’exploration radio pour exécuter un autre mandat d’exploration radio émis par le même mandant.
 
-<sup>5</sup> L’enregistrement de fichiers, le droit d’accès et le droit de consultation ainsi que l’archivage sont soumis aux dispositions légales applicables aux mandants concernés.
+<sup>5</sup> La déclaration des registres d’activité de traitement, le droit d’accès et le droit de consultation ainsi que l’archivage sont soumis aux dispositions légales applicables aux mandants concernés.[^8]
 
 ###### Art. 5 Données relatives aux personnes et aux événements en Suisse
 
 <sup>1</sup> Les données relatives à des personnes ou à des événements en Suisse qui sont reconnus comme tels sont immédiatement détruites par le COE.
 
-<sup>2</sup> Les données visées aux art. 38, al. 4, let. b, et 5 LRens, sont réservées.[^8]
+<sup>2</sup> Les données visées aux art. 38, al. 4, let. b, et 5 LRens, sont réservées.[^9]
 
 ###### Art. 6 Contacts avec des organes spécialisés étrangers
 
@@ -92,13 +92,13 @@ Les contacts en matière de renseignement du COE avec les organes spécialisés 
 
 ###### Art. 7 Sécurité
 
-<sup>1</sup> Les résultats des mandats d’exploration radio sont classifiés conformément à l’ordonnance du 4 juillet 2007 concernant la protection des informations[^9].
+<sup>1</sup> Les résultats des mandats d’exploration radio sont classifiés conformément à l’ordonnance du 4 juillet 2007 concernant la protection des informations[^10].
 
 <sup>2</sup> Les organes concernés garantissent, dans leurs domaines de compétences respectifs, une protection appropriée des personnes, des informations et des objets.
 
 # Section 2 …
 
-###### Art. 8 à 11[^10]
+###### Art. 8 à 11[^11]
 
 # Section 3 Guerre électronique de l’armée
 
@@ -122,19 +122,19 @@ Les contacts en matière de renseignement du COE avec les organes spécialisés 
 
 <sup>3</sup> Le COE peut acquérir les moyens techniques dont il a besoin et procéder à des études de faisabilité, à des mesures et à des essais.
 
-<sup>4</sup> Les prestations du COE sont remboursées conformément aux dispositions de l’ordonnance du 8 novembre 2006 sur les émoluments perçus par le DDPS[^11].
+<sup>4</sup> Les prestations du COE sont remboursées conformément aux dispositions de l’ordonnance du 8 novembre 2006 sur les émoluments perçus par le DDPS[^12].
 
 # Section 5 Dispositions finales
 
 ###### Art. 14 Abrogation du droit en vigueur
 
-L’ordonnance du 15 octobre 2003 sur la guerre électronique est abrogée[^12].
+L’ordonnance du 15 octobre 2003 sur la guerre électronique est abrogée[^13].
 
 ###### Art. 15 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^13]
+…[^14]
 
 ###### Art. 16 Entrée en vigueur
 
@@ -143,13 +143,14 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> novembre 2012.
 [^1]: RS 121
 [^2]: RS 510.10
 [^3]: RS 784.10
-[^4]: Nouvelle teneur selon le ch. II 9 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
-[^5]: Nouvelle teneur selon le ch. II 9 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
-[^6]: Nouvelle teneur selon le ch. II 9 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
-[^7]: Introduite par le ch. II 9 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
-[^8]: Nouvelle teneur selon le ch. II 9 de l’annexe 4 à l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
-[^9]: RS 510.411
-[^10]: Abrogés par le ch. 5 de l’annexe à l’O du 16 août 2017 sur la surveillance des activités de renseignement, avec effet au 1er sept. 2017 (RO 2017 4231).
-[^11]: RS 172.045.103
-[^12]: [RO 2003 3971, 2006 3719, 2007 4309, 2008 3217, 2009 6937 annexe 4 ch. II 19]
-[^13]: Les mod. peuvent être consultées au RO 2012 5527.
+[^4]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+[^5]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+[^6]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+[^7]: Introduite par l’annexe 4 ch. II 9 de l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 60 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^9]: Nouvelle teneur selon l’annexe 4 ch. II 9 de l’O du 16 août 2017 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4151).
+[^10]: RS 510.411
+[^11]: Abrogés par l’annexe ch. 5 de l’O du 16 août 2017 sur la surveillance des activités de renseignement, avec effet au 1er sept. 2017 (RO 2017 4231).
+[^12]: RS 172.045.103
+[^13]: [RO 2003 3971; 2006 3719; 2007 4309; 2008 3217; 2009 6937 annexe 4 ch. II 19]
+[^14]: Les mod. peuvent être consultées au RO 2012 5527.
