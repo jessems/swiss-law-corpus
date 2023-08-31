@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Ordinanza del 9 giugno 2017 sul Registro federale degli edifici e delle abitazioni (OREA)"
 short: "OREA"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2017-376-20220401-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2017-376-20230901-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Registro federale degli edifici e delle abitazioni
 
 (OREA)
 
-del 9 giugno 2017 (Stato 1° aprile 2022)
+del 9 giugno 2017 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -168,9 +168,9 @@ Per l’aggiornamento delle informazioni registrate nel REA possono essere utili
 - c. serie di dati di base dei registri fondiari cantonali;
 - d. dati di riferimento relativi agli edifici e alle abitazioni per la determinazione del valore fiscale;
 - e. registri amministrativi delle assicurazioni immobiliari cantonali;
-- f. raccolte di dati della Posta, dei servizi di telecomunicazione, dei fornitori di elettricità e di gas nonché dei gestori delle reti di riscaldamento a distanza;
+- f.[^7] banche dati della Posta, dei servizi di telecomunicazione, dei fornitori di elettricità e di gas nonché dei gestori delle reti di riscaldamento a distanza;
 - g. notifiche di committenti, architetti, proprietari e società di gestione immobiliare;
-- h. dati di altre rilevazioni statistiche a condizione che l’utilizzo nel REA sia espressamente menzionato nell’allegato dell’ordinanza del 30 giugno 1993[^7] sulle rilevazioni statistiche;
+- h. dati di altre rilevazioni statistiche a condizione che l’utilizzo nel REA sia espressamente menzionato nell’allegato dell’ordinanza del 30 giugno 1993[^8] sulle rilevazioni statistiche;
 - i. dati rilevati in occasione di controlli cantonali e comunali di impianti di combustione;
 - j. dati rilevati per il rilascio di certificati energetici cantonali degli edifici (CECE).
 
@@ -250,16 +250,20 @@ L’UST pubblica in Internet i dati del REA del livello di autorizzazione all’
 
 <sup>3</sup> È riscosso un emolumento per il ricevimento di dati del REA risultanti da un’elaborazione individuale.
 
-<sup>4</sup> La riscossione degli emolumenti da parte dell’UST è disciplinata nell’ordinanza del 25 giugno 2003[^8] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+<sup>4</sup> La riscossione degli emolumenti da parte dell’UST è disciplinata nell’ordinanza del 25 giugno 2003[^9] sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 # Sezione 4: Sicurezza dei dati
 
-###### Art. 18[^9]
+###### Art. 18[^10]
+
+<sup>1</sup>
 
 La sicurezza dei dati è disciplinata:
 
-- a. nell’ordinanza del 14 giugno 1993[^10] relativa alla legge federale sulla protezione dei dati;
-- b. nell’ordinanza del 27 maggio 2020[^11] sui ciber-rischi.
+- a.[^11] nell’ordinanza del 31 agosto 2022[^12] sulla protezione dei dati (OPDa);
+- b. nell’ordinanza del 27 maggio 2020[^13] sui ciber-rischi.
+
+<sup>2</sup> L’OPDa si applica per analogia alla sicurezza dei dati delle persone giuridiche.[^14]
 
 # Sezione 5: Disposizioni finali
 
@@ -288,7 +292,7 @@ Allegato 1
 | Numero dell’edificio attribuito dal Cantone o dal comune | A |
 | Comune politico | A |
 | Riferimento ai fondi | A |
-| Indicazione dell’indirizzo secondo gli articoli 26*a* e 26*b* ONGeo[^12] | A |
+| Indicazione dell’indirizzo secondo gli articoli 26*a* e 26*b* ONGeo[^15] | A |
 | Categoria dell’edificio | A |
 | Stato dell’edificio (progettato, terminato, demolito) | A |
 | Data o periodo di costruzione e data o periodo di demolizione dell’edificio | A |
@@ -307,7 +311,7 @@ Allegato 1
 | Dimensioni dell’abitazione (superficie) | A |
 | Struttura dell’abitazione (numero di locali, equipaggiata di cucina, su più piani) | A |
 | Destinazione dell’abitazione | B |
-| Limitazione d’uso dell’abitazione (secondo la LASec[^13]) | B |
+| Limitazione d’uso dell’abitazione (secondo la LASec[^16]) | B |
 | Informazioni concernenti i progetti di costruzione |  |
 | Identificatore del progetto di costruzione (EPROID) attribuito dall’UST | B |
 | Comune politico | B |
@@ -329,13 +333,13 @@ Allegato 2
 
 I
 
-L’ordinanza del 31 maggio 2000[^14] sul Registro federale degli edifici e delle abitazioni è abrogata.
+L’ordinanza del 31 maggio 2000[^17] sul Registro federale degli edifici e delle abitazioni è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^15]
+...[^18]
 
 [^1]: RS 431.01
 [^2]: RS 700
@@ -343,12 +347,15 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^4]: RS 510.625
 [^5]: RS 510.518.1
 [^6]: RS 510.625
-[^7]: RS 431.012.1
-[^8]: RS 431.09
-[^9]: Nuovo testo giusta l’all. n. 25 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^10]: RS 235.11
-[^11]: RS 120.73
-[^12]: RS 510.625
-[^13]: RS 702
-[^14]: [RU 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 all. n. 7; 2012 4707]
-[^15]: Le mod. possono essere consultate alla RU 2017 3459.
+[^7]: Nuovo testo giusta l’all. 2 n. II 55 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^8]: RS 431.012.1
+[^9]: RS 431.09
+[^10]: Nuovo testo giusta l’all. n. 25 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^11]: Nuovo testo giusta l’all. 2 n. II 55 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^12]: RS 235.11
+[^13]: RS 120.73
+[^14]: Introdotto dall’all. 2 n. II 55 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^15]: RS 510.625
+[^16]: RS 702
+[^17]: [RU 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 all. n. 7; 2012 4707]
+[^18]: Le mod. possono essere consultate alla RU 2017 3459.

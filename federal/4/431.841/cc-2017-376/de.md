@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Verordnung vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister (VGWR)"
 short: "VGWR"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2017-376-20220401-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2017-376-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das eidgenössische Gebäude- und Wohnungsregister
 
 (VGWR)
 
-vom 9. Juni 2017 (Stand am 1. April 2022) (Stand am 1. April 2022)
+vom 9. Juni 2017 (Stand am 1. September 2023) (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -168,9 +168,9 @@ Für die Nachführung der im GWR geführten Informationen können insbesondere f
 - c. Grunddatensatz der kantonalen Grundbücher;
 - d. Gebäude- und Wohnungs-Referenzdaten für die Bestimmung des Steuerwertes;
 - e. Verwaltungsregister der kantonalen Gebäudeversicherungen;
-- f. Datensammlungen der Post, der Fernmeldedienste, der Elektrizitäts- und Gasversorger und der Betreiber von Wärmeverbünden;
+- f.[^7] Datenbanken der Post, der Fernmeldedienste, der Elektrizitäts- und Gasversorger und der Betreiber von Wärmeverbünden;
 - g. Meldungen der Bauherrschaft, von Architektinnen und Architekten, von Eigentümerinnen und Eigentümern sowie von Immobilienverwaltungen;
-- h. Daten anderer statistischer Erhebungen, sofern deren Verwendung im GWR im Anhang zur Statistikerhebungsverordnung vom 30. Juni 1993[^7] ausdrücklich erwähnt ist;
+- h. Daten anderer statistischer Erhebungen, sofern deren Verwendung im GWR im Anhang zur Statistikerhebungsverordnung vom 30. Juni 1993[^8] ausdrücklich erwähnt ist;
 - i. Daten, die anlässlich kantonaler und kommunaler Feuerungskontrollen erhoben werden;
 - j. Daten, die für die Ausstellung kantonaler Gebäudeenergieausweise (GEAK) erhoben werden.
 
@@ -250,16 +250,20 @@ Das BFS veröffentlicht die Daten des GWR der Stufe A nach Anhang 1 im Internet.
 
 <sup>3</sup> Der Bezug von individuell aufbereiteten Daten des GWR ist gebührenpflichtig.
 
-<sup>4</sup> Die Gebührenerhebung durch das BFS richtet sich nach der Verordnung vom 25. Juni 2003[^8] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
+<sup>4</sup> Die Gebührenerhebung durch das BFS richtet sich nach der Verordnung vom 25. Juni 2003[^9] über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes.
 
 # 4. Abschnitt: Datensicherheit
 
-###### Art. 18[^9]
+###### Art. 18[^10]
+
+<sup>1</sup>
 
 Für die Datensicherheit gelten:
 
-- a. die Verordnung vom 14. Juni 1993[^10] zum Bundesgesetz über den Datenschutz;
-- b. die Cyberrisikenverordnung vom 27. Mai 2020[^11].
+- a.[^11] die Datenschutzverordnung vom 31. August 2022[^12] (DSV);
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^13].
+
+<sup>2</sup> Für die Sicherheit von Daten juristischer Personen gilt die DSV sinngemäss.[^14]
 
 # 5. Abschnitt: Schlussbestimmungen
 
@@ -288,7 +292,7 @@ Anhang 1
 | Gebäudenummer des Kantons oder der Gemeinde | A |
 | Politische Gemeinde | A |
 | Referenz zu den Grundstücken | A |
-| Adressierungsangaben nach Artikel 26*a* und 26*b* GeoNV[^12] | A |
+| Adressierungsangaben nach Artikel 26*a* und 26*b* GeoNV[^15] | A |
 | Gebäudekategorie | A |
 | Gebäudestatus (projektiert, erstellt, abgebrochen) | A |
 | Baudatum oder -periode und Abbruchdatum oder -periode des Gebäudes | A |
@@ -307,7 +311,7 @@ Anhang 1
 | Wohnungsdimensionen (Fläche) | A |
 | Wohnungsstruktur (Anzahl Zimmer, Kocheinrichtung, mehrstöckig) | A |
 | Nutzungsart der Wohnung | B |
-| Nutzungseinschränkung der Wohnung (im Sinne von ZWG[^13]) | B |
+| Nutzungseinschränkung der Wohnung (im Sinne von ZWG[^16]) | B |
 | Bauprojektinformationen |  |
 | Bauprojektidentifikator des BFS (EPROID) | B |
 | Politische Gemeinde | B |
@@ -329,13 +333,13 @@ Anhang 2
 
 I
 
-Die Verordnung vom 31. Mai 2000[^14] über das eidgenössische Gebäude- und Wohnungsregister wird aufgehoben.
+Die Verordnung vom 31. Mai 2000[^17] über das eidgenössische Gebäude- und Wohnungsregister wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^15]
+…[^18]
 
 [^1]: SR 431.01
 [^2]: SR 700
@@ -343,12 +347,15 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^4]: SR 510.625
 [^5]: SR 510.518.1
 [^6]: SR 510.625
-[^7]: SR 431.012.1
-[^8]: SR 431.09
-[^9]: Fassung gemäss Anhang Ziff. 25 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^10]: SR 235.11
-[^11]: SR 120.73
-[^12]: SR 510.625
-[^13]: SR 702
-[^14]: [AS 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 Anhang Ziff. 7; 2012 4707]
-[^15]: Die Änderungen können unter AS 2017 3459 konsultiert werden.
+[^7]: Fassung gemäss Anhang 2 Ziff. II 55 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^8]: SR 431.012.1
+[^9]: SR 431.09
+[^10]: Fassung gemäss Anhang Ziff. 25 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^11]: Fassung gemäss Anhang 2 Ziff. II 55 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^12]: SR 235.11
+[^13]: SR 120.73
+[^14]: Eingefügt durch Anhang 2 Ziff. II 55 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^15]: SR 510.625
+[^16]: SR 702
+[^17]: [AS 2000 1555; 2004 3367; 2005 3381; 2007 3399, 6719 Anhang Ziff. 7; 2012 4707]
+[^18]: Die Änderungen können unter AS 2017 3459 konsultiert werden.
