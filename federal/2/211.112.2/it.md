@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordinanza del 28 aprile 2004 sullo stato civile (OSC)"
 short: "OSC"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2004-362-20220701-it-xml-5.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2004-362-20230901-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sullo stato civile
 
 (OSC)
 
-del 28 aprile 2004 (Stato 1° luglio 2022)
+del 28 aprile 2004 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1403,27 +1403,31 @@ I dati sono registrati con il set di caratteri ISO 8859-15[^255].
 
 <sup>1</sup> Il controllo del rispetto delle prescrizioni sulla protezione dei dati e della garanzia della sicurezza dei dati compete alle autorità di vigilanza e all’UFSC nell’ambito della loro attività di vigilanza e ispezione (art. 84 e 85). Essi provvedono affinché le lacune nella protezione e nella sicurezza dei dati siano eliminate il più rapidamente possibile.
 
-<sup>2</sup> L’UFSC consulta l’Incaricato federale della protezione dei dati e della trasparenza così come il Centro nazionale per la cibersicurezza.[^258]
+<sup>2</sup> Prima di adottare un provvedimento riguardante le questioni della protezione dei dati e della sicurezza dei dati, l’UFSC invita l’Incaricato federale della protezione dei dati e della trasparenza (IFPDT) a presentare un parere.[^258]
 
-# Capitolo 10: Vigilanza e competenze delle autorità federali[^259]
+<sup>3</sup> Consulta il Centro nazionale per la cibersicurezza.[^259]
+
+<sup>4</sup> L’IFPDT, nell’ambito della sua vigilanza, si coordina con l’UFSC e se necessario con le autorità cantonali della protezione dei dati.[^260]
+
+# Capitolo 10: Vigilanza e competenze delle autorità federali[^261]
 
 ###### Art. 84 Autorità
 
-<sup>1</sup> L’UFSC esercita l’alta vigilanza sul servizio dello stato civile svizzero.[^260]
+<sup>1</sup> L’UFSC esercita l’alta vigilanza sul servizio dello stato civile svizzero.[^262]
 
 <sup>2</sup> Le autorità di vigilanza si occupano dell’esecuzione tecnicamente corretta dei compiti dello stato civile nel loro Cantone. Più Cantoni possono prevedere una ripartizione dei compiti o unire le loro autorità di vigilanza. Prendono gli accordi necessari d’intesa con l’UFSC.
 
 <sup>3</sup>
 
-L’UFSC ha in particolare i seguenti compiti:[^261]
+L’UFSC ha in particolare i seguenti compiti:[^263]
 
-- a.[^262] emanazione d’istruzioni concernenti in particolare la documentazione dello stato civile, la preparazione e la celebrazione del matrimonio, la ricezione e la documentazione di dichiarazioni nonché la salvaguardia dei registri e dei documenti giustificativi;
+- a.[^264] emanazione d’istruzioni concernenti in particolare la documentazione dello stato civile, la preparazione e la celebrazione del matrimonio, la ricezione e la documentazione di dichiarazioni nonché la salvaguardia dei registri e dei documenti giustificativi;
 - b. ispezione degli uffici dello stato civile, delle autorità cantonali di vigilanza sullo stato civile e degli archivi cantonali dello stato civile;
-- c.[^263] ...
+- c.[^265] ...
 
 <sup>4</sup> Ai fini dello scambio e dell’ottenimento degli atti di stato civile, esso è autorizzato a corrispondere direttamente con le rappresentanze svizzere all’estero.
 
-<sup>5</sup> L’UFG[^264] può concludere in modo autonomo trattati internazionali di portata limitata in materia di scambio e acquisizione di dati dello stato civile.[^265]
+<sup>5</sup> L’UFG[^266] può concludere in modo autonomo trattati internazionali di portata limitata in materia di scambio e acquisizione di dati dello stato civile.[^267]
 
 <sup>6</sup>
 
@@ -1433,7 +1437,7 @@ Il SIS è responsabile degli aspetti tecnici della gestione, dello sviluppo e de
 - b. svolgimento di ispezioni tecniche;
 - c. gestione dei registri dei Comuni e dei luoghi d’origine;
 - d. scambio e acquisizione di atti dello stato civile;
-- e. armonizzazione dei registri con il numero AVS.[^266]
+- e. armonizzazione dei registri con il numero AVS.[^268]
 
 ###### Art. 85 Ispezioni e rapporti
 
@@ -1441,22 +1445,22 @@ Il SIS è responsabile degli aspetti tecnici della gestione, dello sviluppo e de
 
 <sup>2</sup>
 
-Le autorità di vigilanza fanno rapporto ogni anno all’UFSC su:[^267]
+Le autorità di vigilanza fanno rapporto ogni anno all’UFSC su:[^269]
 
 - a. l’adempimento delle loro incombenze (art. 45 cpv. 2 CC);
 - b. l’emanazione e la modifica di prescrizioni e istruzioni cantonali;
 - c. la gestione degli uffici dello stato civile, in particolare i risultati delle ispezioni e le misure adottate;
 - d. la giurisprudenza di base in materia di stato civile;
-- e. l’adempimento di compiti, per i quali esiste un obbligo particolare di rapporto, come il rispetto della protezione dei dati, la garanzia della sicurezza dei dati nonché i provvedimenti volti all’integrazione dei disabili (art. 18 della LF del 13 dicembre 2002[^268] sui disabili);
+- e. l’adempimento di compiti, per i quali esiste un obbligo particolare di rapporto, come il rispetto della protezione dei dati, la garanzia della sicurezza dei dati nonché i provvedimenti volti all’integrazione dei disabili (art. 18 della LF del 13 dicembre 2002[^270] sui disabili);
 - f. gli elementi per migliorare il disbrigo dei compiti.
 
-<sup>3</sup> ...[^269]
+<sup>3</sup> ...[^271]
 
 ###### Art. 86 Intervento d’ufficio
 
 <sup>1</sup> Le autorità di vigilanza intervengono d’ufficio contro la gestione irregolare degli organi ad esse subordinati e prendono i provvedimenti che le circostanze esigono, all’occorrenza a spese dei Comuni, dei distretti o del Cantone.
 
-<sup>2</sup> Lo stesso diritto spetta all’UFSC, qualora l’autorità cantonale di vigilanza, invitata a prendere provvedimenti, non agisca o prenda provvedimenti insufficienti.[^270]
+<sup>2</sup> Lo stesso diritto spetta all’UFSC, qualora l’autorità cantonale di vigilanza, invitata a prendere provvedimenti, non agisca o prenda provvedimenti insufficienti.[^272]
 
 <sup>3</sup> La procedura e i rimedi giuridici sono retti dagli articoli 89 e 90.
 
@@ -1466,7 +1470,7 @@ Le autorità di vigilanza fanno rapporto ogni anno all’UFSC su:[^267]
 
 <sup>2</sup> La procedura e i rimedi giuridici sono retti dagli articoli 89 e 90.
 
-###### Art. 88[^271]
+###### Art. 88[^273]
 
 # Capitolo 11: Procedura e rimedi giuridici
 
@@ -1474,39 +1478,39 @@ Le autorità di vigilanza fanno rapporto ogni anno all’UFSC su:[^267]
 
 <sup>1</sup> Sempreché la Confederazione non preveda un disciplinamento esaustivo, la procedura davanti agli uffici dello stato civile e alle autorità cantonali di vigilanza è retta dal diritto cantonale.
 
-<sup>2</sup> La procedura davanti alle autorità federali è retta dalle disposizioni generali concernenti l’organizzazione giudiziaria.[^272]
+<sup>2</sup> La procedura davanti alle autorità federali è retta dalle disposizioni generali concernenti l’organizzazione giudiziaria.[^274]
 
 <sup>3</sup>
 
 I collaboratori degli uffici dello stato civile e i loro ausiliari, in particolare i mediatori linguistici che partecipano a operazioni delle autorità dello stato civile o traducono documenti da presentare (art. 3 cpv. 2–6), o i medici che rilasciano un certificato di morte o attestante il parto di un infante nato morto (art. 35 cpv. 5), devono ricusarsi se le operazioni:
 
 - a. li concernono personalmente;
-- b.[^273] concernono il loro coniuge, il loro partner registrato o una persona con cui convivono di fatto;
+- b.[^275] concernono il loro coniuge, il loro partner registrato o una persona con cui convivono di fatto;
 - c. concernono parenti o affini in linea retta, o in linea collaterale fino al terzo grado;
 - d. concernono una persona che hanno rappresentato o assistito nel quadro di un mandato legale o privato;
-- e. se, per altri motivi, non possono fornire tutte le garanzie di indipendenza e imparzialità, segnatamente a causa di rapporti di stretta amicizia o di personale inimicizia.[^274]
+- e. se, per altri motivi, non possono fornire tutte le garanzie di indipendenza e imparzialità, segnatamente a causa di rapporti di stretta amicizia o di personale inimicizia.[^276]
 
 <sup>4</sup>
 
 Le procedure tra privati e autorità dello stato civile possono essere eseguite in forma elettronica alle seguenti condizioni:
 
 - a. l’identità dell’autore deve essere inequivocabilmente comprovata;
-- b. le firme devono soddisfare i requisiti della firma elettronica qualificata ai sensi della legge del 18 marzo 2016[^275] sulla firma elettronica;
-- c. l’integrità e la confidenzialità della trasmissione devono essere garantite.[^276]
+- b. le firme devono soddisfare i requisiti della firma elettronica qualificata ai sensi della legge del 18 marzo 2016[^277] sulla firma elettronica;
+- c. l’integrità e la confidenzialità della trasmissione devono essere garantite.[^278]
 
-<sup>5</sup> Le decisioni possono essere notificate per via elettronica alle parti che hanno acconsentito a questa modalità di trasmissione.[^277]
+<sup>5</sup> Le decisioni possono essere notificate per via elettronica alle parti che hanno acconsentito a questa modalità di trasmissione.[^279]
 
 ###### Art. 90 Rimedi giuridici
 
 <sup>1</sup> Contro le decisioni degli ufficiali dello stato civile è ammesso il ricorso all’autorità di vigilanza.
 
-<sup>2</sup> Contro le decisioni e le decisioni su ricorso dell’autorità di vigilanza è ammesso il ricorso alle autorità cantonali competenti.[^278]
+<sup>2</sup> Contro le decisioni e le decisioni su ricorso dell’autorità di vigilanza è ammesso il ricorso alle autorità cantonali competenti.[^280]
 
 <sup>3</sup> Il ricorso contro le decisioni e le decisioni su ricorso delle autorità federali o delle ultime istanze cantonali è retto dalle disposizioni generali dell’organizzazione giudiziaria.
 
-<sup>4</sup> L’UFG può presentare ricorso contro le decisioni in materia di stato civile alle autorità di ricorso cantonali e contro le decisioni cantonali di ultima istanza al Tribunale federale.[^279]
+<sup>4</sup> L’UFG può presentare ricorso contro le decisioni in materia di stato civile alle autorità di ricorso cantonali e contro le decisioni cantonali di ultima istanza al Tribunale federale.[^281]
 
-<sup>5</sup> Le decisioni su ricorso cantonali devono essere notificate all’UFSC all’indirizzo dell’UFG. Su richiesta di queste autorità devono essere notificate anche decisioni di prima istanza.[^280]
+<sup>5</sup> Le decisioni su ricorso cantonali devono essere notificate all’UFSC all’indirizzo dell’UFG. Su richiesta di queste autorità devono essere notificate anche decisioni di prima istanza.[^282]
 
 # Capitolo 12: Disposizione penale
 
@@ -1520,11 +1524,11 @@ Le procedure tra privati e autorità dello stato civile possono essere eseguite 
 
 # Capitolo 13: Disposizioni finali
 
-###### Art. 92[^281] Uso dei mezzi informatici attuali
+###### Art. 92[^283] Uso dei mezzi informatici attuali
 
 Dopo l’introduzione del sistema di documentazione Infostar, non devono più essere compiute documentazioni con altri mezzi informatici. L’UFSC disciplina la transizione.
 
-###### Art. 92a[^282] Accesso ai registri dello stato civile cartacei
+###### Art. 92a[^284] Accesso ai registri dello stato civile cartacei
 
 <sup>1</sup>
 
@@ -1535,17 +1539,17 @@ L’ufficio dello stato civile competente in virtù del diritto cantonale deve p
 - c. registro delle morti, a partire dal 1° gennaio 1960;
 - d. registro delle famiglie e registro dei riconoscimenti, a partire dalla loro introduzione.
 
-<sup>1bis</sup> L’UFSC deve poter accedere agli originali dei registri dello stato civile tenuti dalle rappresentanze svizzere all’estero a cui il DFGP ha affidato funzioni di stato civile per i periodi di cui al capoverso 1.[^283]
+<sup>1bis</sup> L’UFSC deve poter accedere agli originali dei registri dello stato civile tenuti dalle rappresentanze svizzere all’estero a cui il DFGP ha affidato funzioni di stato civile per i periodi di cui al capoverso 1.[^285]
 
 <sup>2</sup> Gli originali possono essere sostituiti da supporti elettronici di dati oppure da copie leggibili su microfilm.
 
 <sup>3</sup> Se è possibile divulgare i dati accedendo a un supporto elettronico, le indicazioni secondo l’articolo 93 capoverso 1 e le modifiche secondo l’articolo 98 vanno aggiornate soltanto nella versione elettronica dei registri.
 
-###### Art. 92b[^284] Divulgazione dei dati tratti dai registri dello stato civile cartacei
+###### Art. 92b[^286] Divulgazione dei dati tratti dai registri dello stato civile cartacei
 
-<sup>1</sup> I dati dello stato civile tratti dai registri dello stato civile cartacei e dai documenti giustificativi sono divulgati nella forma prevista negli articoli 47−47*b.*[^285]
+<sup>1</sup> I dati dello stato civile tratti dai registri dello stato civile cartacei e dai documenti giustificativi sono divulgati nella forma prevista negli articoli 47−47*b.*[^287]
 
-<sup>1bis</sup> I dati tratti dai registri menzionati nell’articolo 92*a* capoverso 1<sup>bis</sup> sono divulgati dall’UFSC nella forma prevista dagli articoli 47−47*b.*[^286]
+<sup>1bis</sup> I dati tratti dai registri menzionati nell’articolo 92*a* capoverso 1<sup>bis</sup> sono divulgati dall’UFSC nella forma prevista dagli articoli 47−47*b.*[^288]
 
 <sup>2</sup> Prima della firma i documenti dello stato civile allestiti in base ai dati registrati su un supporto elettronico vanno verificati per accertarne la conformità con i dati figuranti nei registri cartacei. Sono fatte salve le indicazioni e le modifiche menzionate nell’articolo 92*a* capoverso 3.
 
@@ -1553,11 +1557,11 @@ L’ufficio dello stato civile competente in virtù del diritto cantonale deve p
 
 <sup>4</sup> Gli interessati possono consultare i propri dati personali nei registri cartacei e nei documenti giustificativi, se la divulgazione non è manifestamente esigibile in un’altra forma.
 
-###### Art. 92c[^287] Salvaguardia dei registri cartacei
+###### Art. 92c[^289] Salvaguardia dei registri cartacei
 
-<sup>1</sup> Al più tardi entro il 31 dicembre 2020, i Cantoni provvedono alla salvaguardia definitiva sotto forma di copie leggibili su microfilm dei dati attestati nei registri delle famiglie a partire dal 1° gennaio 1929.[^288]
+<sup>1</sup> Al più tardi entro il 31 dicembre 2020, i Cantoni provvedono alla salvaguardia definitiva sotto forma di copie leggibili su microfilm dei dati attestati nei registri delle famiglie a partire dal 1° gennaio 1929.[^290]
 
-<sup>1bis</sup> I Cantoni possono sostituire i microfilm con tecniche digitali di archiviazione. In tale caso garantiscono la leggibilità a lungo termine dei dati digitalizzati fino alla loro consegna agli archivi cantonali.[^289]
+<sup>1bis</sup> I Cantoni possono sostituire i microfilm con tecniche digitali di archiviazione. In tale caso garantiscono la leggibilità a lungo termine dei dati digitalizzati fino alla loro consegna agli archivi cantonali.[^291]
 
 <sup>2</sup> Essi si accertano che i registri dello stato civile non più in possesso degli uffici dello stato civile siano conservati in un luogo adeguato e che non sia possibile accedere ai dati, modificarli o distruggerli senza autorizzazione, né trafugarli.
 
@@ -1565,36 +1569,36 @@ L’ufficio dello stato civile competente in virtù del diritto cantonale deve p
 
 ###### Art. 93 Rilevamento retroattivo dei dati dello stato civile
 
-<sup>1</sup> I dati dello stato civile tratti dal registro delle famiglie sono trasferiti nella banca dati centrale Infostar.[^290]
+<sup>1</sup> I dati dello stato civile tratti dal registro delle famiglie sono trasferiti nella banca dati centrale Infostar.[^292]
 
 <sup>2</sup> L’UFSC emana le istruzioni necessarie.
 
-###### Art. 94[^291]
+###### Art. 94[^293]
 
-###### Art. 95 Attestato professionale federale[^292]
+###### Art. 95 Attestato professionale federale[^294]
 
-<sup>1</sup> Gli ufficiali dello stato civile nominati o eletti prima dell’entrata in vigore della presente ordinanza devono conseguire l’attestato professionale (art. 4 cpv. 3 lett. c) soltanto se hanno assunto il loro incarico dopo il 30 giugno 2001.[^293]
+<sup>1</sup> Gli ufficiali dello stato civile nominati o eletti prima dell’entrata in vigore della presente ordinanza devono conseguire l’attestato professionale (art. 4 cpv. 3 lett. c) soltanto se hanno assunto il loro incarico dopo il 30 giugno 2001.[^295]
 
 <sup>2</sup> Il termine per conseguire l’attestato è di tre anni a partire dall’entrata in vigore della presente ordinanza.
 
 <sup>3</sup> In casi eccezionali motivati l’autorità di vigilanza può prorogare il termine di cui al capoverso 2 se è garantita un’esecuzione tecnicamente corretta dei compiti.
 
-###### Art. 96 Celebrazione del matrimonio da parte di membri di un esecutivo comunale [^294]
+###### Art. 96 Celebrazione del matrimonio da parte di membri di un esecutivo comunale [^296]
 
 <sup>1</sup>
 
-Il diritto cantonale può prevedere che determinati membri di un esecutivo comunale siano nominati ufficiali dello stato civile straordinari con l’esclusiva competenza di celebrare matrimoni e ricevere le dichiarazioni di conversione dell’unione domestica registrata in matrimonio, se:[^295]
+Il diritto cantonale può prevedere che determinati membri di un esecutivo comunale siano nominati ufficiali dello stato civile straordinari con l’esclusiva competenza di celebrare matrimoni e ricevere le dichiarazioni di conversione dell’unione domestica registrata in matrimonio, se:[^297]
 
 - a. la celebrazione del matrimonio da parte di queste persone corrisponde a una tradizione che è profondamente radicata nella popolazione; e
 - b. la formazione e il perfezionamento sono garantiti.
 
-<sup>1bis</sup> ...[^296]
+<sup>1bis</sup> ...[^298]
 
-<sup>2</sup> L’autorità di vigilanza fa rapporto all’UFSC in merito alle persone nominate nel quadro del suo pertinente obbligo (art. 85 cpv. 2).[^297]
+<sup>2</sup> L’autorità di vigilanza fa rapporto all’UFSC in merito alle persone nominate nel quadro del suo pertinente obbligo (art. 85 cpv. 2).[^299]
 
-###### Art. 97[^298]
+###### Art. 97[^300]
 
-###### Art. 98[^299] Annotazioni a margine e radiazioni
+###### Art. 98[^301] Annotazioni a margine e radiazioni
 
 <sup>1</sup>
 
@@ -1636,7 +1640,7 @@ Vanno radiate dal registro delle famiglie le iscrizioni concernenti:
 
 <sup>6</sup> L’ufficio dello stato civile competente per la documentazione comunica i fatti di stato civile menzionati nei capoversi 1–4 all’ufficio dello stato civile competente per aggiornare i registri dello stato civile cartacei.
 
-<sup>7</sup> I registri dello stato civile considerati archivi (art. 6*a* cpv. 3) non sono aggiornati.[^300]
+<sup>7</sup> I registri dello stato civile considerati archivi (art. 6*a* cpv. 3) non sono aggiornati.[^302]
 
 ###### Art. 99 Abrogazione e modifica del diritto vigente
 
@@ -1644,32 +1648,32 @@ Vanno radiate dal registro delle famiglie le iscrizioni concernenti:
 
 I seguenti atti sono abrogati:
 
-- 1. ordinanza del 22 dicembre 1980[^301] concernente l’atto d’origine;
-- 2. ordinanza del 1° giugno 1953[^302] sullo stato civile eccettuati gli articoli 130–132 (art. 100 cpv. 3). Gli articoli 130–132 dell’ordinanza del 1° giugno 1953 sullo stato civile sono abrogati con la messa in vigore degli articoli 22 e 43 capoversi 1–3 della nuova ordinanza del 28 aprile 2004 sullo stato civile da parte del DFGP (art. 100 cpv. 3).
+- 1. ordinanza del 22 dicembre 1980[^303] concernente l’atto d’origine;
+- 2. ordinanza del 1° giugno 1953[^304] sullo stato civile eccettuati gli articoli 130–132 (art. 100 cpv. 3). Gli articoli 130–132 dell’ordinanza del 1° giugno 1953 sullo stato civile sono abrogati con la messa in vigore degli articoli 22 e 43 capoversi 1–3 della nuova ordinanza del 28 aprile 2004 sullo stato civile da parte del DFGP (art. 100 cpv. 3).
 
-<sup>2</sup> ...[^303]
+<sup>2</sup> ...[^305]
 
-###### Art. 99a[^304] Disposizioni transitorie concernenti la modifica <br>del 21 novembre 2007
+###### Art. 99a[^306] Disposizioni transitorie concernenti la modifica <br>del 21 novembre 2007
 
 <sup>1</sup> Al momento della prima attribuzione completa e della comunicazione del numero AVS (art. 8*a*), le persone rilevate nel registro dello stato civile sono annunciate all’UCC.
 
 <sup>2</sup> Dopo tale annuncio, ogni persona i cui dati sono trasferiti ai sensi dell’articolo 93 capoverso 1 o 2 è annunciata all’UCC.
 
-<sup>3</sup> La procedura concernente l’attribuzione, la verifica e la divulgazione del numero AVS è retta dagli articoli 133<sup>bis</sup> e 134<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^305] sull’assicurazione per la vecchiaia e per i superstiti.
+<sup>3</sup> La procedura concernente l’attribuzione, la verifica e la divulgazione del numero AVS è retta dagli articoli 133<sup>bis</sup> e 134<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^307] sull’assicurazione per la vecchiaia e per i superstiti.
 
-###### Art. 99b[^306] Disposizione transitoria relativa alla modifica del 7 novembre 2012
+###### Art. 99b[^308] Disposizione transitoria relativa alla modifica del 7 novembre 2012
 
 Se l’amministrazione comunale del luogo di domicilio o di soggiorno della persona interessata non soddisfa le condizioni per l’invio dei dati secondo l’articolo 49 capoverso 3, i dati sono comunicati in forma cartacea fino al 31 dicembre 2014.
 
-###### Art. 99c[^307]
+###### Art. 99c[^309]
 
-###### Art. 99d[^308] Disposizione transitoria della modifica del 31 ottobre 2018
+###### Art. 99d[^310] Disposizione transitoria della modifica del 31 ottobre 2018
 
 Entro cinque anni dall’entrata in vigore della modifica, la persona che ha messo al mondo un infante privo di vita o che si dichiara per scritto procreatore può comunicare all’ufficio dello stato civile la venuta al mondo di un infante privo di vita avvenuta prima dell’entrata in vigore della modifica e farsi rilasciare una conferma.
 
-###### Art. 99e[^309] Disposizione transitoria della modifica del 27 ottobre 2021
+###### Art. 99e[^311] Disposizione transitoria della modifica del 27 ottobre 2021
 
-Le iscrizioni nel Registro svizzero dei pubblici ufficiali secondo l’articolo 6 capoverso 2 OAPuE[^310] devono essere effettuate entro tre anni dall’entrata in vigore della modifica del 27 ottobre 2021.
+Le iscrizioni nel Registro svizzero dei pubblici ufficiali secondo l’articolo 6 capoverso 2 OAPuE[^312] devono essere effettuate entro tre anni dall’entrata in vigore della modifica del 27 ottobre 2021.
 
 ###### Art. 100 Entrata in vigore
 
@@ -1677,7 +1681,7 @@ Le iscrizioni nel Registro svizzero dei pubblici ufficiali secondo l’articolo 
 
 <sup>2</sup> L’articolo 9 capoverso 2 entra in vigore il 1° gennaio 2005.
 
-<sup>3</sup> Il DFGP stabilisce la data dell’entrata in vigore degli articoli 22 e 43 <br>capoversi 1–3.[^311]
+<sup>3</sup> Il DFGP stabilisce la data dell’entrata in vigore degli articoli 22 e 43 <br>capoversi 1–3.[^313]
 
 Allegato
 
@@ -1710,7 +1714,7 @@ Diritti d’accesso
 | 1.1 | Numeri del sistema | R | R | R | R |
 | 1.2 | Tipo di iscrizione | D | RE | R | R |
 | 1.3 | Stato dell’iscrizione | D | RE | R | R |
-| 1.4 | Elenchi (Comuni, circondari dello stato civile, Stati, indirizzi) | R[^312] | R[^313] | R[^314] | D |
+| 1.4 | Elenchi (Comuni, circondari dello stato civile, Stati, indirizzi) | R[^314] | R[^315] | R[^316] | D |
 | 2. | Numero d’identificazione personale | R | R | R | R |
 | 3. | Nomi |  |  |  |  |
 | 3.1 | Cognome | D | RE | R | R |
@@ -1733,7 +1737,7 @@ Diritti d’accesso
 | 8. | Domicilio | D | RE | R | R |
 | 9. | Luogo di soggiorno | D | RE | R | R |
 | 10. | Stato di vita | D | RE | R | R |
-| 11. | Durevolmente incapace di discernimento | U | E | A | A |
+| 11. | Durevolmente incapace di discernimento | D | RE | R | R |
 | 12. | Genitori |  |  |  |  |
 | 12.1 | Cognome della madre | D | RE | R | R |
 | 12.2 | Nomi della madre | D | RE | R | R |
@@ -2018,60 +2022,62 @@ Diritti d’accesso
 [^255]: La norma può essere ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch. Può inoltre essere consultata sul sito Internet dell’Organizzazione internazionale per la normalizzazione; www.iso.org
 [^256]: RS 172.042.110
 [^257]: Nuovo testo giusta l’all. n. II 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^258]: Nuovo testo giusta l’all. n. 9 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^259]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^260]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^261]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^262]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^263]: Abrogata dal n. I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4309).
-[^264]: Nuova espr. giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309). Di detta mod. è tenuto conto in tutto il testo.
-[^265]: Introdotto dal n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^266]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^267]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^268]: RS 151.3
-[^269]: Abrogato dal n. I dell’O del 26 ott. 2016, con effetto dal 1° lug. 2017 (RU 2016 3925).
-[^270]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^271]: Abrogato dal n. II 1 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con effetto dal 1° gen. 2008 (RU 2007 4525).
-[^272]: Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^273]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
-[^274]: Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5679).
-[^275]: RS 943.03
-[^276]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^277]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^278]: Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^279]: Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^258]: Nuovo testo giusta l’all. 2 n. II 27 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^259]: Introdotto dall’all. 2 n. II 27 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^260]: Introdotto dall’all. 2 n. II 27 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^261]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^262]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^263]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^264]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^265]: Abrogata dal n. I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4309).
+[^266]: Nuova espr. giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309). Di detta mod. è tenuto conto in tutto il testo.
+[^267]: Introdotto dal n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^268]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^269]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^270]: RS 151.3
+[^271]: Abrogato dal n. I dell’O del 26 ott. 2016, con effetto dal 1° lug. 2017 (RU 2016 3925).
+[^272]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^273]: Abrogato dal n. II 1 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con effetto dal 1° gen. 2008 (RU 2007 4525).
+[^274]: Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^275]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° gen. 2007 (RU 2006 2923).
+[^276]: Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° gen. 2006 (RU 2005 5679).
+[^277]: RS 943.03
+[^278]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^279]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
 [^280]: Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^281]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^282]: Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^283]: Introdotto dal n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^281]: Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^282]: Nuovo testo giusta il n. II 17 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^283]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
 [^284]: Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^285]: Nuovo testo giusta dell’all. n. II 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^286]: Introdotto dal n. I dell’O del 26 ott. 2016 (RU 2016 3925). Nuovo testo giusta l’all. n. II 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
-[^287]: Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^288]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^289]: Introdotto dal n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^285]: Introdotto dal n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^286]: Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^287]: Nuovo testo giusta dell’all. n. II 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^288]: Introdotto dal n. I dell’O del 26 ott. 2016 (RU 2016 3925). Nuovo testo giusta l’all. n. II 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica, in vigore dal 1° feb. 2018 (RU 2018 89).
+[^289]: Introdotto dal n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
 [^290]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^291]: Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
-[^292]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^293]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^294]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
-[^295]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
-[^296]: Introdotto dal n. I dell’O del 31 ott. 2018 (RU 2018 4309). Abrogato dal n. I dell’O del 30 mar. 2022, con effetto dal 1° lug. 2022 (RU 2022 243).
-[^297]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^298]: Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
-[^299]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^300]: Introdotto dal n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
-[^301]: [RU 1981 34, 2000 2028]
-[^302]: [RU 1953 645; 1977 265; 1987 285; 1988 2030; 1991 1594; 1994 1384; 1997 2006; 1999 3028, 3480 art. 17 n. 3; 2001 3068; 2004 2915 art. 99 cpv. 1 n. 2. RU 2005 1823]
-[^303]: Le mod. possono essere consultate alla RU 2004 2915.
-[^304]: Introdotto dall’all. n. 2 dell’O del 21 nov. 2007 sull’armonizzazione dei registri (RU 2007 6719). Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
-[^305]: RS 831.101
-[^306]: Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
-[^307]: Introdotto dall’all. n. II 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (RU 2018 89). Abrogato dal n. I dell’O del 27 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 666).
-[^308]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309 5447).
-[^309]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
-[^310]: RS 211.435.1
-[^311]: Gli art. 22 e 43 cpv. 1 a 3 sono entrati in vigore il 1° lug. 2005 (O del DFGP dell’11 apr. 2005 – RU 2005 1823).
-[^312]: D per gli indirizzi documentati dagli SC
-[^313]: D per gli indirizzi documentati dagli SC
-[^314]: D per gli indirizzi documentati dalle AV
+[^291]: Introdotto dal n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^292]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^293]: Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
+[^294]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^295]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^296]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309).
+[^297]: Nuovo testo giusta il n. I dell’O del 30 mar. 2022, in vigore dal 1° lug. 2022 (RU 2022 243).
+[^298]: Introdotto dal n. I dell’O del 31 ott. 2018 (RU 2018 4309). Abrogato dal n. I dell’O del 30 mar. 2022, con effetto dal 1° lug. 2022 (RU 2022 243).
+[^299]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^300]: Abrogato dal n. I dell’O del 4 giu. 2010, con effetto dal 1° gen. 2011 (RU 2010 3061).
+[^301]: Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^302]: Introdotto dal n. I dell’O del 26 ott. 2016, in vigore dal 1° lug. 2017 (RU 2016 3925).
+[^303]: [RU 1981 34, 2000 2028]
+[^304]: [RU 1953 645; 1977 265; 1987 285; 1988 2030; 1991 1594; 1994 1384; 1997 2006; 1999 3028, 3480 art. 17 n. 3; 2001 3068; 2004 2915 art. 99 cpv. 1 n. 2. RU 2005 1823]
+[^305]: Le mod. possono essere consultate alla RU 2004 2915.
+[^306]: Introdotto dall’all. n. 2 dell’O del 21 nov. 2007 sull’armonizzazione dei registri (RU 2007 6719). Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^307]: RS 831.101
+[^308]: Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+[^309]: Introdotto dall’all. n. II 2 dell’O dell’8 dic. 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (RU 2018 89). Abrogato dal n. I dell’O del 27 ott. 2021, con effetto dal 1° gen. 2022 (RU 2021 666).
+[^310]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4309 5447).
+[^311]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 666).
+[^312]: RS 211.435.1
+[^313]: Gli art. 22 e 43 cpv. 1 a 3 sono entrati in vigore il 1° lug. 2005 (O del DFGP dell’11 apr. 2005 – RU 2005 1823).
+[^314]: D per gli indirizzi documentati dagli SC
+[^315]: D per gli indirizzi documentati dagli SC
+[^316]: D per gli indirizzi documentati dalle AV
