@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Ordonnance du 24 mai 2006 sur le principe de la transparence dans l'administration (Ordonnance sur la transparence, OTrans)"
 short: "OTrans"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230101-fr-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230901-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le principe de la transparence dans l’administration
 
 (Ordonnance sur la transparence, OTrans)
 
-du 24 mai 2006 (État le 1<sup>er</sup> janvier 2023)
+du 24 mai 2006 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -136,28 +136,28 @@ L’autorité prend position sur les demandes d’accès présentées par les m�
 
 ###### Art. 12 Médiation (art. 13 LTrans)
 
-<sup>1</sup> Le Préposé fédéral à la protection des données et à la transparence (préposé) examine si la façon dont la demande d’accès a été traitée est conforme à la loi et appropriée.
+<sup>1</sup> Le Préposé fédéral à la protection des données et à la transparence (PFPDT) examine si la façon dont la demande d’accès a été traitée est conforme à la loi et appropriée.[^6]
 
 <sup>2</sup> Il entend les parties et s’efforce de les amener à un accord. Il leur soumet, si nécessaire, des propositions. La procédure peut se dérouler oralement ou par écrit.
 
 <sup>3</sup> Il constate le résultat de la médiation et le communique par écrit aux parties.
 
-###### Art. 12a[^6] Demandes en médiation nécessitant un surcroît important de travail (art. 10, al. 4, let. c, 13 et 14 LTrans)
+###### Art. 12a[^7] Demandes en médiation nécessitant un surcroît important de travail (art. 10, al. 4, let. c, 13 et 14 LTrans)
 
 <sup>1</sup>
 
-Une demande en médiation nécessite un surcroît important de travail pour le préposé, notamment:
+Une demande en médiation nécessite un surcroît important de travail pour le PFPDT, notamment:[^8]
 
 - a. lorsqu’elle porte sur des documents particulièrement nombreux ou complexes;
 - b. lorsqu’elle pose des questions juridiques, techniques ou politiques particulièrement ardues.
 
-<sup>2</sup> Lorsqu’une demande en médiation nécessite un surcroît important de travail pour le préposé, celui-ci peut prolonger d’une durée raisonnable le délai pour mener à terme la médiation ou établir la recommandation.
+<sup>2</sup> Lorsqu’une demande en médiation nécessite un surcroît important de travail pour le PFPDT, celui-ci peut prolonger d’une durée raisonnable le délai pour mener à terme la médiation ou établir la recommandation.[^9]
 
-###### Art. 12b[^7] Obligation de collaborer à la médiation (art. 13 et 20 LTrans)
+###### Art. 12b[^10] Obligation de collaborer à la médiation (art. 13 et 20 LTrans)
 
 <sup>1</sup>
 
-Dès qu’il est saisi de la demande en médiation, le préposé en informe l’autorité et lui impartit un délai:
+Dès qu’il est saisi de la demande en médiation, le PFPDT en informe l’autorité et lui impartit un délai:[^11]
 
 - a. pour compléter si nécessaire la motivation de sa prise de position;
 - b. pour lui transmettre les documents requis;
@@ -173,27 +173,27 @@ Les parties sont tenues:
 
 <sup>3</sup> Si le demandeur ne prend pas part à la médiation, la requête est considérée comme retirée et l’affaire est classée.
 
-<sup>4</sup> Lorsque les parties refusent de prêter le concours nécessaire à l’aboutissement d’un accord ou qu’elles retardent abusivement la médiation, le préposé peut constater qu’elle n’a pas abouti.
+<sup>4</sup> Lorsque les parties refusent de prêter le concours nécessaire à l’aboutissement d’un accord ou qu’elles retardent abusivement la médiation, le PFPDT peut constater qu’elle n’a pas abouti.[^12]
 
 ###### Art. 13 Recommandation (art. 14 LTrans)
 
-<sup>1</sup> Dans sa recommandation, le préposé rend les parties à la procédure de médiation notamment attentives au droit de demander que l’autorité rende une décision selon l’art. 15 LTrans et au délai dans lequel cette demande doit être présentée.
+<sup>1</sup> Dans sa recommandation, le PFPDT rend les parties à la procédure de médiation notamment attentives au droit de demander que l’autorité rende une décision selon l’art. 15 LTrans et au délai dans lequel cette demande doit être présentée.[^13]
 
 <sup>2</sup> Il veille à ce que sa recommandation ne contienne aucune information susceptible de porter atteinte à l’un des intérêts énumérés à l’art. 7, al. 1, LTrans.
 
-<sup>3</sup> Il publie ses recommandations; ce faisant, il prend les mesures appropriées pour garantir la protection des données personnelles des parties à la procédure de médiation.
+<sup>3</sup> Il publie ses recommandations; ce faisant, il prend les mesures appropriées pour garantir la protection des données des personnes physiques et morales parties à la procédure de médiation.[^14]
 
-<sup>4</sup> Lorsque la protection visée à l’al. 3 ne peut pas être garantie, le préposé renonce à publier sa recommandation.
+<sup>4</sup> Lorsque la protection visée à l’al. 3 ne peut pas être garantie, le PFPDT renonce à publier sa recommandation.[^15]
 
-###### Art. 13a[^8] Information du préposé par l’autorité (art. 15 et 16 LTrans)
+###### Art. 13a[^16] Information du PFPDT par l’autorité (art. 15 et 16 LTrans)
 
-Les unités de l’administration fédérale centrale communiquent au préposé leur décision et, le cas échéant, celles des autorités de recours.
+Les unités de l’administration fédérale centrale communiquent au PFPDT leur décision et, le cas échéant, celles des autorités de recours.
 
 # Section 5 Émoluments
 
 ###### Art. 14 Principe
 
-L’ordonnance générale sur les émoluments du 8 septembre 2004[^9] est applicable, sous réserve des dispositions spéciales de la présente ordonnance.
+L’ordonnance générale sur les émoluments du 8 septembre 2004[^17] est applicable, sous réserve des dispositions spéciales de la présente ordonnance.
 
 ###### Art. 15 Remise ou réduction de l’émolument (art. 17, al. 2 et 3 LTrans)
 
@@ -203,7 +203,7 @@ L’ordonnance générale sur les émoluments du 8 septembre 2004[^9] est applic
 
 <sup>3</sup> L’autorité peut remettre ou réduire l’émolument lorsqu’elle refuse l’accès aux documents officiels ou lorsqu’elle ne l’accorde que partiellement.
 
-<sup>4</sup> Lorsqu’un émolument est perçu dans le cas d’une demande d’accès présentée par un média, l’autorité le réduit d’au moins 50 %. Elle peut renoncer à la réduction si la demande d’accès nécessite un surcroît important de travail.[^10]
+<sup>4</sup> Lorsqu’un émolument est perçu dans le cas d’une demande d’accès présentée par un média, l’autorité le réduit d’au moins 50 %. Elle peut renoncer à la réduction si la demande d’accès nécessite un surcroît important de travail.[^18]
 
 ###### Art. 16 Tarif des émoluments et information sur les coûts prévisibles (art. 17, al. 3 LTrans)
 
@@ -215,7 +215,7 @@ L’ordonnance générale sur les émoluments du 8 septembre 2004[^9] est applic
 
 ###### Art. 17 Gestion des documents officiels (art. 21, let. a, LTrans)
 
-La gestion et notamment l’enregistrement des documents officiels sont régis par l’art. 22 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^11] et par les dispositions édictées par le département compétent en application de la législation fédérale relative à l’archivage.
+La gestion et notamment l’enregistrement des documents officiels sont régis par l’art. 22 de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^19] et par les dispositions édictées par le département compétent en application de la législation fédérale relative à l’archivage.
 
 ###### Art. 18 Information relative aux documents officiels (art. 21, let. b, LTrans)
 
@@ -245,7 +245,7 @@ La Chancellerie fédérale et chaque département désignent au minimum un conse
 
 ###### Art. 21
 
-Chaque année, les autorités communiquent au préposé les informations suivantes:
+Chaque année, les autorités communiquent au PFPDT les informations suivantes:[^20]
 
 - a. le nombre de demandes d’accès déposées pendant l’année;
 - b. le nombre de demandes acceptées, rejetées ou partiellement rejetées;
@@ -257,7 +257,7 @@ Chaque année, les autorités communiquent au préposé les informations suivant
 
 La modification du droit en vigueur est réglée dans l’annexe 2.
 
-###### Art. 22a[^12] Disposition transitoire de la modification du 20 avril 2011
+###### Art. 22a[^21] Disposition transitoire de la modification du 20 avril 2011
 
 L’ancien droit s’applique aux demandes en médiation déposées avant l’entrée en vigueur de la présente modification.
 
@@ -303,18 +303,27 @@ Annexe 2
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^13]
+…[^22]
 
 [^1]: RS 152.3
 [^2]: Introduite par l’annexe ch. 1 de l’O du 31 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 552).
 [^3]: RS 955.0
 [^4]: RS 941.31
 [^5]: RS 172.010
-[^6]: Introduit par le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
+[^6]: Nouvelle teneur selon l’annexe 2 ch. II 13 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^7]: Introduit par le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
-[^8]: Introduit par le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
-[^9]: RS 172.041.1
-[^10]: Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er sept. 2014 (RO 2014 2169).
-[^11]: RS 172.010.1
-[^12]: Introduit par le ch. I de l’’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
-[^13]: Les mod. peuvent être consultées au RO 2006 2331.
+[^8]: Nouvelle teneur selon l’annexe 2 ch. II 13 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^9]: Nouvelle teneur selon l’annexe 2 ch. II 13 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^10]: Introduit par le ch. I de l’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
+[^11]: Nouvelle teneur selon l’annexe 2 ch. II 13 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^12]: Nouvelle teneur selon l’annexe 2 ch. II 13 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^13]: Nouvelle teneur selon l’annexe 2 ch. II 13 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^14]: Nouvelle teneur selon l’annexe 2 ch. II 13 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^15]: Nouvelle teneur selon l’annexe 2 ch. II 13 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^16]: Introduit par le ch. I de l’O du 20 avril 2011 (RO 2011 1741). Nouvelle teneur selon l’annexe 2 ch. II 13 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^17]: RS 172.041.1
+[^18]: Introduit par le ch. I de l’O du 25 juin 2014, en vigueur depuis le 1er sept. 2014 (RO 2014 2169).
+[^19]: RS 172.010.1
+[^20]: Nouvelle teneur selon l’annexe 2 ch. II 13 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^21]: Introduit par le ch. I de l’’O du 20 avril 2011, en vigueur depuis le 1er juil. 2011 (RO 2011 1741).
+[^22]: Les mod. peuvent être consultées au RO 2006 2331.

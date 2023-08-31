@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Verordnung vom 24. Mai 2006 über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsverordnung, VBGÖ)"
 short: "VBGÖ"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230101-de-xml-7.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230901-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Öffentlichkeitsprinzip der Verwaltung
 
 (Öffentlichkeitsverordnung, VBGÖ)
 
-vom 24. Mai 2006 (Stand am 1. Januar 2023)
+vom 24. Mai 2006 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -135,32 +135,32 @@ Die Behörde nimmt bei der Bearbeitung von Gesuchen, die von Medienschaffenden g
 
 ###### Art. 12 Schlichtung (Art. 13 BGÖ)
 
-<sup>1</sup> Die oder der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (die oder der Beauftragte) klärt ab, ob die Behörde das Zugangsgesuch rechtmässig und angemessen bearbeitet hat.
+<sup>1</sup> Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB) klärt ab, ob die Behörde das Zugangsgesuch rechtmässig und angemessen bearbeitet hat.[^6]
 
-<sup>2</sup> Sie oder er hört die am Schlichtungsverfahren Beteiligten an und strebt zwischen ihnen eine Einigung an. Falls notwendig unterbreitet sie oder er Vorschläge. Das Verfahren kann mündlich oder schriftlich durchgeführt werden.
+<sup>2</sup> Er hört die am Schlichtungsverfahren Beteiligten an und strebt zwischen ihnen eine Einigung an. Falls notwendig unterbreitet er Vorschläge[^7]. Das Verfahren kann mündlich oder schriftlich durchgeführt werden.
 
-<sup>3</sup> Die oder der Beauftragte stellt das Ergebnis des Schlichtungsverfahrens fest und teilt es den Beteiligten schriftlich mit.
+<sup>3</sup> Der EDÖB stellt das Ergebnis des Schlichtungsverfahrens fest und teilt es den Beteiligten schriftlich mit.[^8]
 
-###### Art. 12a[^6] Schlichtungsanträge, die eine besonders aufwendige Bearbeitung erfordern (Art. 10 Abs. 4 Bst. c sowie 13 und 14 BGÖ)
+###### Art. 12a[^9] Schlichtungsanträge, die eine besonders aufwendige Bearbeitung erfordern (Art. 10 Abs. 4 Bst. c sowie 13 und 14 BGÖ)
 
 <sup>1</sup>
 
-Ein Schlichtungsantrag erfordert namentlich eine besonders aufwendige Bearbeitung durch die Beauftragte oder den Beauftragten, wenn er:
+Ein Schlichtungsantrag erfordert namentlich eine besonders aufwendige Bearbeitung durch den EDÖB, wenn er:[^10]
 
 - a. besonders viele oder besonders komplexe Dokumente betrifft;
 - b. besonders schwierige juristische, technische oder politische Fragen aufwirft.
 
-<sup>2</sup> Erfordert ein Schlichtungsantrag eine besonders aufwendige Bearbeitung durch die Beauftragte oder den Beauftragten, so kann diese oder dieser die Frist für das Schlichtungsverfahren oder den Erlass einer Empfehlung angemessen verlängern.
+<sup>2</sup> Erfordert ein Schlichtungsantrag eine besonders aufwendige Bearbeitung durch den EDÖB, so kann dieser die Frist für das Schlichtungsverfahren oder den Erlass einer Empfehlung angemessen verlängern.[^11]
 
-###### Art. 12b[^7] Pflicht zur Mitwirkung am Schlichtungsverfahren (Art. 13 und 20 BGÖ)
+###### Art. 12b[^12] Pflicht zur Mitwirkung am Schlichtungsverfahren (Art. 13 und 20 BGÖ)
 
 <sup>1</sup>
 
-Sobald ein Schlichtungsantrag eingereicht ist, informiert die oder der Beauftragte die Behörde und räumt ihr eine Frist ein, um:
+Sobald ein Schlichtungsantrag eingereicht ist, informiert der EDÖB die Behörde und räumt ihr eine Frist ein, um:[^13]
 
 - a. die Begründung ihrer Stellungnahme wenn nötig zu ergänzen;
-- b. ihr oder ihm die erforderlichen Dokumente zuzustellen;
-- c. ihr oder ihm die Person zu nennen, die sie im Schlichtungsverfahren vertritt.
+- b.[^14] ihm die erforderlichen Dokumente zuzustellen;
+- c.[^15] ihm die Person zu nennen, die sie im Schlichtungsverfahren vertritt.
 
 <sup>2</sup>
 
@@ -172,27 +172,27 @@ Die Parteien sind verpflichtet:
 
 <sup>3</sup> Nimmt die Gesuchstellerin oder der Gesuchsteller nicht an der Schlichtungsverhandlung teil, so gilt der Schlichtungsantrag als zurückgezogen und erledigt.
 
-<sup>4</sup> Weigern sich die Parteien, an der Suche nach einer Schlichtung mitzuwirken oder verzögern sie das Schlichtungsverfahren missbräuchlich, so kann die oder der Beauftragte feststellen, dass die Schlichtung nicht zustande gekommen ist.
+<sup>4</sup> Weigern sich die Parteien, an der Suche nach einer Schlichtung mitzuwirken oder verzögern sie das Schlichtungsverfahren missbräuchlich, so kann der EDÖB feststellen, dass die Schlichtung nicht zustande gekommen ist.[^16]
 
 ###### Art. 13 Empfehlung (Art. 14 BGÖ)
 
-<sup>1</sup> In der Empfehlung weist die oder der Beauftragte insbesondere darauf hin, dass die am Schlichtungsverfahren Beteiligten von der zuständigen Behörde eine Verfügung nach Artikel 15 BGÖ verlangen können, und teilt ihnen mit, welche Frist sie dafür einhalten müssen.
+<sup>1</sup> In der Empfehlung weist der EDÖB insbesondere darauf hin, dass die am Schlichtungsverfahren Beteiligten von der zuständigen Behörde eine Verfügung nach Artikel 15 BGÖ verlangen können, und teilt ihnen mit, welche Frist sie dafür einhalten müssen.[^17]
 
 <sup>2</sup> Die Empfehlung darf keine Informationen enthalten, die eines der geschützten Interessen nach Artikel 7 Absatz 1 BGÖ beeinträchtigen könnten.
 
-<sup>3</sup> Die oder der Beauftragte veröffentlicht die Empfehlungen und trifft dabei geeignete Massnahmen, um den Schutz der Personendaten der am Schlichtungsverfahren Beteiligten sicherzustellen.
+<sup>3</sup> Der EDÖB veröffentlicht die Empfehlungen und trifft dabei geeignete Massnahmen, um den Schutz der Daten der am Schlichtungsverfahren beteiligten natürlichen und juristischen Personen sicherzustellen.[^18]
 
-<sup>4</sup> Ist der Schutz von Personendaten nicht möglich, so verzichtet die oder der Beauftragte auf die Veröffentlichung der Empfehlung.
+<sup>4</sup> Ist der Schutz der Daten nach Absatz 3 nicht möglich, so verzichtet der EDÖB auf die Veröffentlichung der Empfehlung.[^19]
 
-###### Art. 13a[^8] Information der oder des Beauftragten durch die Behörde (Art. 15 und 16 BGÖ)
+###### Art. 13a[^20] Information des EDÖB durch die Behörde (Art. 15 und 16 BGÖ)
 
-Die Verwaltungseinheiten der zentralen Bundesverwaltung stellen der oder dem Beauftragten eine Kopie ihrer Verfügung und allfällige Entscheide der Beschwerdeinstanzen zu.
+Die Verwaltungseinheiten der zentralen Bundesverwaltung stellen dem EDÖB eine Kopie ihrer Verfügung und allfällige Entscheide der Beschwerdeinstanzen zu.
 
 # 5. Abschnitt: Gebühren
 
 ###### Art. 14 Grundsatz
 
-Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^9].
+Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^21].
 
 ###### Art. 15 Erlass oder Reduktion der Gebühren (Art. 17 Abs. 2 und 3 BGÖ)
 
@@ -202,7 +202,7 @@ Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die 
 
 <sup>3</sup> Die Behörde kann auf die Gebührenerhebung verzichten oder die Gebühr reduzieren, wenn sie das Zugangsgesuch ablehnt oder den Zugang nur teilweise gewährt.
 
-<sup>4</sup> Erhebt die Behörde bei einem Zugangsgesuch von Medienschaffenden eine Gebühr, so reduziert sie diese um mindestens 50 Prozent. Sie kann auf die Reduktion verzichten, wenn das Zugangsgesuch eine besonders aufwendige Bearbeitung erfordert.[^10]
+<sup>4</sup> Erhebt die Behörde bei einem Zugangsgesuch von Medienschaffenden eine Gebühr, so reduziert sie diese um mindestens 50 Prozent. Sie kann auf die Reduktion verzichten, wenn das Zugangsgesuch eine besonders aufwendige Bearbeitung erfordert.[^22]
 
 ###### Art. 16 Gebührentarif und Information über voraussichtliche Kosten (Art. 17 Abs. 3 BGÖ)
 
@@ -214,7 +214,7 @@ Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die 
 
 ###### Art. 17 Bewirtschaftung amtlicher Dokumente (Art. 21 Bst a BGÖ)
 
-Die Bewirtschaftung amtlicher Dokumente, namentlich ihre Registrierung, richtet sich nach Artikel 22 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^11] sowie den vom zuständigen Departement in Ausführung der Archivierungsgesetzgebung erlassenen Bestimmungen.
+Die Bewirtschaftung amtlicher Dokumente, namentlich ihre Registrierung, richtet sich nach Artikel 22 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^23] sowie den vom zuständigen Departement in Ausführung der Archivierungsgesetzgebung erlassenen Bestimmungen.
 
 ###### Art. 18 Information über amtliche Dokumente (Art. 21 Bst. b BGÖ)
 
@@ -244,7 +244,7 @@ Die Bundeskanzlei und die Departemente bezeichnen mindestens eine Beraterin oder
 
 ###### Art. 21
 
-Jede Behörde teilt der oder dem Beauftragten jährlich mit:
+Jede Behörde teilt dem EDÖB jährlich mit:[^24]
 
 - a. die Anzahl der im Berichtsjahr eingereichten Gesuche;
 - b. die Anzahl der angenommenen Gesuche und der ganz oder teilweise abgelehnten Gesuche;
@@ -256,7 +256,7 @@ Jede Behörde teilt der oder dem Beauftragten jährlich mit:
 
 Die Änderung bisherigen Rechts wird in Anhang 2 geregelt.
 
-###### Art. 22a[^12] Übergangsbestimmung zur Änderung vom 20. April 2011
+###### Art. 22a[^25] Übergangsbestimmung zur Änderung vom 20. April 2011
 
 Für Schlichtungsanträge, die vor dem Inkrafttreten der Änderung vom 20. April 2011 eingereicht wurden, gilt das bisherige Recht.
 
@@ -302,18 +302,31 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^13]
+…[^26]
 
 [^1]: SR 152.3
 [^2]: Eingefügt durch Anhang Ziff. 1 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
 [^3]: SR 955.0
 [^4]: SR 941.31
 [^5]: SR 172.010
-[^6]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
-[^7]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
-[^8]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
-[^9]: SR 172.041.1
-[^10]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Sept. 2014 (AS 2014 2169).
-[^11]: SR 172.010.1
+[^6]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^7]: Fassung des ersten und zweiten Satzes gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^8]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^9]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
+[^10]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^11]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^12]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
-[^13]: Die Änderungen können unter AS 2006 2331 konsultiert werden.
+[^13]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^14]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^15]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^16]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^17]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^18]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^19]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^20]: Eingefügt durch Ziff. I der V vom 20. April 2011 (AS 2011 1741). Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^21]: SR 172.041.1
+[^22]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Sept. 2014 (AS 2014 2169).
+[^23]: SR 172.010.1
+[^24]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^25]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
+[^26]: Die Änderungen können unter AS 2006 2331 konsultiert werden.
