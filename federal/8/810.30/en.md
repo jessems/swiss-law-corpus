@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/617"
 title: "Federal Act of 30 September 2011 on Research involving Human Beings (Human Research Act, HRA)"
 short: "HRA"
 lang: "en"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2013-617-20230701-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2013-617-20230901-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act*<br>*on Research involving Human Beings
 
 (Human Research Act, HRA)
 
-of 30 September 2011 (Status as of 1 July 2023)
+of 30 September 2011 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -67,10 +67,10 @@ It does not apply to research which involves:
 After consulting the Federal Commission for Human Genetic Testing, the Federal Council may in accordance with Article 54 of the Federal Act of 15 June 2018[^5] on Human Genetic Testing (HGTA) declare that the HGTA applies to research involving human beings in the following fields:
 
 - a. genetic counselling;
-- b. avoiding excess information and handling such information;
+- b. avoiding surplus information and handling such information;
 - c. genetic testing on persons lacking capacity of judgement;
 - d. prenatal testing;
-- e. conducting genetic testing and handling genetic data in connection with employment and insurance matters and in personal liability cases.
+- e. conducting genetic testing and handling genetic data in connection with employment and insurance matters and in personal civil liability cases.
 
 ###### Art. 3 Definitions
 
@@ -99,9 +99,9 @@ The interests, health and welfare of the individual human being shall prevail ov
 
 Research involving human beings may only be carried out if it addresses a topic of scientific relevance concerning:
 
-- a. the understanding of human diseases;
-- b. the structure and function of the human body; or
-- c. public health.
+- the understanding of human diseases;
+- the structure and function of the human body; or
+- public health.
 
 ###### Art. 6 Non-discrimination
 
@@ -160,8 +160,8 @@ Research involving human beings may only be carried out if:
 
 In research projects with an expected direct benefit, the use of a placebo or non‑treatment is only permissible if no additional risk of serious or irreversible harm is to be expected for the persons concerned and:
 
-- a. no standard treatment is available; or
-- b. the use of a placebo is required for compelling, scientifically sound methodological reasons, in order to establish the efficacy or safety of a treatment method.
+- no standard treatment is available; or
+- the use of a placebo is required for compelling, scientifically sound methodological reasons, in order to establish the efficacy or safety of a treatment method.
 
 ###### Art. 14 Non-remunerative participation
 
@@ -460,7 +460,7 @@ Biological material or health-related personal data which has been sampled or co
 
 <sup>1</sup> Biological material or genetic data may be exported for research purposes if informed consent has been given by the person concerned. For consent, Articles 16 and 22–24 and 32 apply *mutatis mutandis*.
 
-<sup>2</sup> Non-genetic health-related personal data may be disclosed abroad for research purposes if the requirements specified in Article 6 of the Federal Act of 19 June 1992[^13] on Data Protection are met.
+<sup>2</sup> Non-genetic health-related personal data may be disclosed abroad for research purposes if the requirements specified in Articles 16 and 17 of the Data Protection Act of 25 September 2020[^13] are met.[^14]
 
 ###### Art. 43 Storage
 
@@ -488,7 +488,7 @@ Authorisation from the responsible ethics committee is required for:
 Authorisation is granted if the ethical, legal and scientific requirements of this Act are met. The decision must be available within two months of submission of the application. The Federal Council may:
 
 - a. specify shorter, risk-adapted maximum limits for processing periods;
-- b. adjust the processing periods, if this is required by recognised international regulations.<sup>[^14]</sup>
+- b. adjust the processing periods, if this is required by recognised international regulations.<sup>[^15]</sup>
 
 <sup>3</sup> The Federal Council may make changes to research projects subject to authorisation. In doing so, it shall have regard to recognised international regulations.
 
@@ -526,9 +526,9 @@ The Federal Council may specify notification or information requirements, in par
 
 ###### Art. 49 Procedure
 
-<sup>1</sup> The documents for the authorisation and notification procedures, and for reporting and supervision, shall be submitted to the cantonal information system referred to in Article 56*a*.<sup>[^15]</sup>
+<sup>1</sup> The documents for the authorisation and notification procedures, and for reporting and supervision, shall be submitted to the cantonal information system referred to in Article 56*a*.<sup>[^16]</sup>
 
-<sup>1bis</sup> The Federal Council shall specify requirements for the procedure so as to ensure consistent enforcement and the implementation of national and international regulations. It may stipulate that the submission of applications, correspondence and the publication of decisions must be effected electronically.<sup>[^16]</sup>
+<sup>1bis</sup> The Federal Council shall specify requirements for the procedure so as to ensure consistent enforcement and the implementation of national and international regulations. It may stipulate that the submission of applications, correspondence and the publication of decisions must be effected electronically.<sup>[^17]</sup>
 
 <sup>2</sup> In particular for research projects involving biological material and genetic data in accordance with Article 32, or non-genetic health-related personal data in accordance with Article 33, it may specify less stringent procedural requirements.
 
@@ -563,7 +563,7 @@ The Federal Council may specify notification or information requirements, in par
 Ethics committees must be composed in such a way that they have the professional skills and experience required to discharge their duties. The members must include:
 
 - a. experts in various disciplines, in particular medicine, ethics and law; and
-- b. at least one person representing patients.<sup>[^17]</sup>
+- b. at least one person representing patients.<sup>[^18]</sup>
 
 <sup>2</sup> Ethics committees may call in external specialists to serve as experts.
 
@@ -595,18 +595,18 @@ Ethics committees must be composed in such a way that they have the professional
 
 ###### Art. 56 Registration
 
-<sup>1</sup> Authorised clinical trials must be recorded in a public registry. The Federal Council shall define the clinical trials in more detail and may specify exemptions from mandatory registration; in doing so, it shall be guided by recognised international regulations.<sup>[^18]</sup>
+<sup>1</sup> Authorised clinical trials must be recorded in a public register. The Federal Council shall define the clinical trials in more detail and may specify exemptions from mandatory registration; in doing so, it shall be guided by recognised international regulations.<sup>[^19]</sup>
 
-<sup>2</sup> It shall designate the registry, provide information on access thereto and specify the content of registration, as well as notification requirements and the notification procedure. In doing so, it shall have regard to recognised international regulations and if possible take existing registries into consideration.
+<sup>2</sup> It shall designate the register, provide information on access thereto and specify the content of registration, as well as notification requirements and the notification procedure. In doing so, it shall have regard to recognised international regulations and if possible take existing registers into consideration.
 
 <sup>3</sup>
 
 It may:
 
-- a. entrust public- or private-law organisations with the establishment and management of the registry;
-- b.<sup>[^19]</sup> specify that the results of registered research projects must be published on a recognised platform.
+- a. entrust public- or private-law organisations with the establishment and management of the register;
+- b.<sup>[^20]</sup> specify that the results of registered research projects must be published on a recognised platform.
 
-###### Art. 56a[^20] Cantonal information system
+###### Art. 56a[^21] Cantonal information system
 
 <sup>1</sup> The cantons shall operate a shared information system for the conduct of authorisation and notification procedures, the transmission of reports and the supervision of research projects.
 
@@ -682,18 +682,18 @@ Confidential data may only be transmitted to foreign authorities and institution
 
 <sup>1</sup>
 
-Unless a more serious offence has been committed under the Criminal Code[^21], any person who wilfully:
+Unless a more serious offence has been committed under the Criminal Code[^22], any person who wilfully:
 
 - a. conducts a research project without the authorisation of an ethics committee or deviating from an authorised protocol (Art. 45) and thereby endangers the health of the participants;
 - b. conducts a research project as defined in Chapter 2, 3, 5 or 6 without obtaining the consent required under this Act (Arts. 16, 17, 18 para. 3, Art. 22 paras. 1, 3 let. a and 4, Arts. 23, 24, 26, 28, 30, 36 paras. 1 and 2, 39 para. 1, 40);
-- c.[^22] offers, grants, demands or accepts payment or any other non-cash advantage in exchange for the human body or parts thereof as such;
-- c<sup>bis</sup>.[^23] uses the human body or parts thereof if they have been subject to a prohibited act as specified in letter c;
+- c.[^23] offers, grants, demands or accepts payment or any other non-cash advantage in exchange for the human body or parts thereof as such;
+- c<sup>bis</sup>.[^24] uses the human body or parts thereof if they have been subject to a prohibited act as specified in letter c;
 - d. conducts a research project designed to modify properties of the embryo or foetus for non-disease-related reasons (Art. 25);
 - e. uses embryos or foetuses from induced or spontaneous abortions for a research project before death has been determined (Art. 39 para. 3, Art. 40 para. 2)
 
 shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>2</sup> If the act is committed for commercial gain, the penalty shall be a custodial sentence not exceeding five years or a monetary penalty.[^24]
+<sup>2</sup> If the act is committed for commercial gain, the penalty shall be a custodial sentence not exceeding five years or a monetary penalty.[^25]
 
 <sup>3</sup> If the act is committed through negligence, the penalty shall be a monetary penalty not exceeding 180 daily penalty units.
 
@@ -716,9 +716,9 @@ shall be liable to a fine.
 
 <sup>1</sup> The cantons have jurisdiction for the prosecution and judgment of offences.
 
-<sup>2</sup> Articles 6, 7 (offences committed within a business) and 15 (forgery of documents, obtaining a false certificate by fraud) of the Federal Act of 22 March 1974[^25] on Administrative Criminal Law apply.
+<sup>2</sup> Articles 6, 7 (offences committed within a business) and 15 (forgery of documents, obtaining a false certificate by fraud) of the Federal Act of 22 March 1974[^26] on Administrative Criminal Law apply.
 
-<sup>3</sup> The competent authorities shall inform the FOPH of all judgments passed in accordance with Article 62 paragraph 1 letters b–c<sup>bis</sup> or Article 63 paragraph 1 letter c on account of an offence involving the human body or parts thereof.<sup>[^26]</sup>
+<sup>3</sup> The competent authorities shall inform the FOPH of all judgments passed in accordance with Article 62 paragraph 1 letters b–c<sup>bis</sup> or Article 63 paragraph 1 letter c on account of an offence involving the human body or parts thereof.<sup>[^27]</sup>
 
 # Chapter 12 Final Provisions
 
@@ -730,7 +730,7 @@ shall be liable to a fine.
 
 In doing so, it shall consider the different extents to which individual research areas and methods involve risks to dignity and privacy, in particular when specifying:
 
-- a. the scientific requirements (Art. 10);
+- the scientific requirements (Art. 10);
 - b. any exemptions from liability (Art. 19) and liability coverage requirements (Art. 20);
 - c. the requirements for insurance and other forms of coverage (Art. 20);
 - d. the procedural requirements (Art. 49).
@@ -755,7 +755,7 @@ Current legislation shall be amended as specified in the Annex.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement Date: 1 January 2014[^27]
+Commencement Date: 1 January 2014[^28]
 
 Annex
 
@@ -765,7 +765,7 @@ Annex
 
 The federal acts below are amended as follows:
 
-...[^28]
+...[^29]
 
 [^1]: SR 101
 [^2]: BBl 2009 8045
@@ -780,18 +780,19 @@ The federal acts below are amended as follows:
 [^11]: SR 170.32
 [^12]: SR 810.21
 [^13]: SR 235.1
-[^14]: Amended by Annex of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^14]: Amended by Annex 1 No II 70 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^15]: Amended by Annex of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^16]: Inserted by Annex of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^17]: Amended by Annex of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^18]: Second sentence amended by Annex of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^19]: Amended by Annex of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^20]: Inserted by Annex of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^21]: SR 311.0
-[^22]: Amended by Annex No 2 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
-[^23]: Inserted by Annex No 2 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
-[^24]: Amended by Annex No I 27 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^25]: SR 313.0
-[^26]: Inserted by Annex No 2 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
-[^27]: FCD of 20 Sept. 2013.
-[^28]: The amendments may be consulted under AS 2013 3215.
+[^16]: Amended by Annex of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^17]: Inserted by Annex of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^18]: Amended by Annex of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^19]: Second sentence amended by Annex of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^20]: Amended by Annex of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^21]: Inserted by Annex of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^22]: SR 311.0
+[^23]: Amended by Annex No 2 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
+[^24]: Inserted by Annex No 2 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
+[^25]: Amended by Annex No I 27 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^26]: SR 313.0
+[^27]: Inserted by Annex No 2 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
+[^28]: FCD of 20 Sept. 2013.
+[^29]: The amendments may be consulted under AS 2013 3215.
