@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
 title: "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)"
 short: "BWIS"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20220601/de/xml/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20220601-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über Massnahmen zur Wahrung <br>der inneren Sicherheit
 
 (BWIS)
 
-vom 21. März 1997 (Stand am 1. Juni 2022)
+vom 21. März 1997 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -172,7 +172,7 @@ Die Daten können erhoben werden:
 
 <sup>1</sup> Der Bundesrat bezeichnet die Prüfbehörden, welche die Sicherheitsprüfungen in Zusammenarbeit mit dem NDB durchführen. Die Prüfbehörden sind weisungsungebunden.[^32]
 
-<sup>2</sup> Die Prüfbehörde teilt der geprüften Person das Ergebnis der Abklärungen und ihre Beurteilung des Sicherheitsrisikos mit. Die geprüfte Person kann innert zehn Tagen Einsicht in die Prüfungsunterlagen nehmen und die Berichtigung falscher Daten verlangen sowie bei Akten des Bundes die Entfernung überholter Daten verlangen oder einen Bestreitungsvermerk anbringen lassen. Für die Einschränkung der Auskunft gilt Artikel 9 des Bundesgesetzes vom 19. Juni 1992[^33] über den Datenschutz (DSG).[^34]
+<sup>2</sup> Die Prüfbehörde teilt der geprüften Person das Ergebnis der Abklärungen und ihre Beurteilung des Sicherheitsrisikos mit. Die geprüfte Person kann innert zehn Tagen Einsicht in die Prüfungsunterlagen nehmen und die Berichtigung falscher Daten verlangen sowie bei Akten des Bundes die Entfernung überholter Daten verlangen oder einen Bestreitungsvermerk anbringen lassen. Für die Einschränkung der Auskunft gilt Artikel 26 des Datenschutzgesetzes vom 25. September 2020[^33] (DSG).[^34]
 
 <sup>3</sup> Wird die Sicherheitserklärung nicht erteilt oder mit Vorbehalten versehen, so kann die betroffene Person Beschwerde beim Bundesverwaltungsgericht führen.[^35]
 
@@ -222,9 +222,9 @@ Der Bundesrat bestimmt:
 
 <sup>3</sup> Die Daten werden spätestens fünf Jahre, nachdem der Schutzbedarf nicht mehr gegeben ist, vernichtet.
 
-<sup>4</sup> Das Auskunftsrecht und das Recht, Daten berichtigen zu lassen, richten sich nach den Artikeln 5 und 8 DSG[^51].
+<sup>4</sup> Das Auskunftsrecht und das Recht, Daten berichtigen zu lassen, richten sich nach den Artikeln 25 und 41 Absatz 2 Buchstabe a DSG[^51].[^52]
 
-###### Art. 23b[^52] Daten, Datenkategorien und Schranken der Datenbearbeitung
+###### Art. 23b[^53] Daten, Datenkategorien und Schranken der Datenbearbeitung
 
 <sup>1</sup>
 
@@ -239,11 +239,11 @@ Es dürfen ausschliesslich folgende Daten bearbeitet werden:
 
 - a. Name, Vorname, Geburtsdatum, Geburtsort, Heimatort und Wohnadresse;
 - b. Aufnahmen in Bild und Ton;
-- c. besonders schützenswerte Personendaten und Persönlichkeitsprofile, soweit sie für die Beurteilung des Grades der Gefährlichkeit notwendig sind, wie Informationen über den Gesundheitszustand, über Verurteilungen oder hängige Verfahren, über Mitgliedschaften in Parteien, Gesellschaften, Vereinen, Organisationen und Institutionen sowie Angaben über deren leitende Organe.
+- c.[^54] Personendaten, einschliesslich besonders schützenswerte Personendaten, soweit sie für die Beurteilung des Grades der Gefährlichkeit notwendig sind, wie Informationen über den Gesundheitszustand, über Verurteilungen oder hängige Verfahren, über Mitgliedschaften in Parteien, Gesellschaften, Vereinen, Organisationen und Institutionen sowie Angaben über deren leitende Organe.
 
-<sup>3</sup> Informationen über die politische Betätigung und über die Ausübung der Meinungs-, der Versammlungs- und der Vereinigungsfreiheit dürfen nicht bearbeitet werden. Die Bearbeitung ist ausnahmsweise zulässig, wenn begründete Anhaltspunkte bestehen, dass eine Organisation oder ihr angehörende Personen die Ausübung der politischen Rechte oder der Grundrechte als Vorwand nehmen, um strafbare Handlungen vorzubereiten oder durchzuführen.
+<sup>3</sup> Informationen über die politische Betätigung und über die Ausübung der Meinungs‑, der Versammlungs- und der Vereinigungsfreiheit dürfen nicht bearbeitet werden. Die Bearbeitung ist ausnahmsweise zulässig, wenn begründete Anhaltspunkte bestehen, dass eine Organisation oder ihr angehörende Personen die Ausübung der politischen Rechte oder der Grundrechte als Vorwand nehmen, um strafbare Handlungen vorzubereiten oder durchzuführen.
 
-###### Art. 23c[^53] Zugriffsrechte und Datenweitergabe
+###### Art. 23c[^55] Zugriffsrechte und Datenweitergabe
 
 <sup>1</sup>
 
@@ -254,7 +254,7 @@ Der Zugriff auf das Informations- und Dokumentationssystem mittels automatisiert
 
 <sup>2</sup>
 
-Folgenden Stellen und Personen dürfen Daten, einschliesslich besonders schützenswerte Personendaten und Persönlichkeitsprofile, bekannt gegeben werden:
+Folgenden Stellen und Personen dürfen Daten, einschliesslich besonders schützenswerter Personendaten, bekannt gegeben werden:[^56]
 
 - a. Departementen, Amtsstellen und Sicherheitsorganen der zivilen und militärischen Verwaltung zum Schutz von Behörden, Gebäuden und Einrichtungen sowie zur Durchführung von Personenschutzmassnahmen;
 - b. für Staatsschutz oder Terrorbekämpfung zuständigen Stellen bei fedpol und beim NDB;
@@ -263,11 +263,11 @@ Folgenden Stellen und Personen dürfen Daten, einschliesslich besonders schütze
 - e. in- und ausländischen Polizeiorganen zur Erfüllung sicherheitspolizeilicher Aufgaben;
 - f. Verantwortlichen von Anlässen und Privaten, soweit die Bekanntgabe notwendig ist, um eine schwere und unmittelbare Gefahr abzuwehren.
 
-###### Art. 23d[^54] Erfüllung der völkerrechtlichen Schutzpflichten
+###### Art. 23d[^57] Erfüllung der völkerrechtlichen Schutzpflichten
 
 Die Kantone treffen in Absprache mit fedpol die Massnahmen auf ihrem Gebiet, die für die Erfüllung der völkerrechtlichen Schutzpflichten der Schweiz notwendig sind; wenn nötig arbeiten sie mit den Sicherheitsdiensten der auf ihrem Gebiet niedergelassenen internationalen oder diplomatischen Vertretungen sowie den ausländischen Polizeibehörden zusammen, die für die Sicherheitsfragen im Grenzgebiet zuständig sind.
 
-# 5. Abschnitt:[^55] Massnahmen zur Verhinderung terroristischer Aktivitäten
+# 5. Abschnitt:[^58] Massnahmen zur Verhinderung terroristischer Aktivitäten
 
 ###### Art. 23e Begriffe
 
@@ -283,7 +283,7 @@ Fedpol verfügt gegenüber einer terroristischen Gefährderin oder einem terrori
 
 - a. der von ihr oder ihm ausgehenden Gefährdung mit sozialen, integrativen oder therapeutischen Massnahmen sowie Massnahmen des Kinder- und Erwachsenenschutzes voraussichtlich nicht wirksam begegnet werden kann;
 - b. Massnahmen der allgemeinen Gefahrenabwehr durch die Kantone nicht ausreichend sind; und
-- c. keine Ersatzmassnahme oder freiheitsentziehende Zwangsmassnahme nach der Strafprozessordnung[^56] angeordnet wurde, die dieselbe Wirkung hat wie eine Massnahme nach den Artikeln 23*k*–23*q;*das Vorgehen ist zwischen fedpol und der zuständigen Staatsanwaltschaft abzusprechen.
+- c. keine Ersatzmassnahme oder freiheitsentziehende Zwangsmassnahme nach der Strafprozessordnung[^59] angeordnet wurde, die dieselbe Wirkung hat wie eine Massnahme nach den Artikeln 23*k*–23*q;*das Vorgehen ist zwischen fedpol und der zuständigen Staatsanwaltschaft abzusprechen.
 
 <sup>2</sup> Die Massnahmen nach den Artikeln 23*k*–23*o*sind nach Möglichkeit mit sozialen, integrativen oder therapeutischen Massnahmen zu begleiten.
 
@@ -303,7 +303,7 @@ Fedpol verfügt gegenüber einer terroristischen Gefährderin oder einem terrori
 
 <sup>2</sup> Die Polizei- und Strafverfolgungsbehörden von Bund und Kantonen sowie die kantonalen Strafvollzugsbehörden, die Kindes- und Erwachsenenschutzbehörden, Schulen und Bildungsbehörden, Integrationsfachstellen, Einwohner-, Migrations-, Jugend- und Sozialämter können die zur Erfüllung der Aufgaben nach diesem Abschnitt erforderlichen Personendaten einschliesslich besonders schützenswerter Personendaten untereinander austauschen. Artikel 6 Absatz 2 bleibt vorbehalten.
 
-<sup>3</sup> Fedpol kann den Betreiber einer kritischen Infrastruktur nach Artikel 6 Absatz 1 Buchstabe a Ziffer 4 des Nachrichtendienstgesetzes vom 25. September 2015[^57] (NDG) über die Anordnung einer Massnahme nach den Artikeln 23*k*–23*q* informieren, wenn die terroristische Gefährderin oder der terroristische Gefährder für diese Infrastruktur eine Gefahr darstellt. Dazu kann fedpol besonders schützenswerte Personendaten übermitteln.
+<sup>3</sup> Fedpol kann den Betreiber einer kritischen Infrastruktur nach Artikel 6 Absatz 1 Buchstabe a Ziffer 4 des Nachrichtendienstgesetzes vom 25. September 2015[^60] (NDG) über die Anordnung einer Massnahme nach den Artikeln 23*k*–23*q* informieren, wenn die terroristische Gefährderin oder der terroristische Gefährder für diese Infrastruktur eine Gefahr darstellt. Dazu kann fedpol besonders schützenswerte Personendaten übermitteln.
 
 ###### Art. 23i Antrag
 
@@ -315,7 +315,7 @@ Fedpol verfügt gegenüber einer terroristischen Gefährderin oder einem terrori
 
 <sup>1</sup> Fedpol verfügt die Massnahmen nach den Artikeln 23*k*–23*q*. Wurde die Massnahme von einer kantonalen oder kommunalen Behörde beantragt, so hört fedpol vorgängig den NDB an. Wurde die Massnahme vom NDB beantragt, so hört fedpol vorgängig den betroffenen Kanton an.
 
-<sup>2</sup> Es schreibt die Massnahme sowie eine Widerhandlung gegen die Massnahme im automatisierten Polizeifahndungssystem (RIPOL) nach Artikel 15 Absatz 1 des Bundesgesetzes vom 13. Juni 2008[^58] über die polizeilichen Informationssysteme des Bundes aus.
+<sup>2</sup> Es schreibt die Massnahme sowie eine Widerhandlung gegen die Massnahme im automatisierten Polizeifahndungssystem (RIPOL) nach Artikel 15 Absatz 1 des Bundesgesetzes vom 13. Juni 2008[^61] über die polizeilichen Informationssysteme des Bundes aus.
 
 <sup>3</sup> Es kann im Einvernehmen mit dem betroffenen Kanton oder der betroffenen Gemeinde eine Massnahme sistieren, wenn wichtige Gründe vorliegen.
 
@@ -364,7 +364,7 @@ Im Falle eines Ausreiseverbots kann fedpol:
 
 <sup>3</sup> Fedpol informiert den betroffenen Staat über die Sicherstellung der ausländischen Reisedokumente. Ist dieser damit nicht einverstanden, so hebt fedpol die Sicherstellung auf und händigt der betroffenen Person die Reisedokumente aus.
 
-<sup>4</sup> Es kann beschlagnahmte Schweizer Reisedokumente für ungültig erklären und im RIPOL, im nationalen Teil des Schengener Informationssystems (SIS) sowie über Interpol (Art. 351 Abs. 2 des Strafgesetzbuchs [StGB][^59]) ausschreiben.
+<sup>4</sup> Es kann beschlagnahmte Schweizer Reisedokumente für ungültig erklären und im RIPOL, im nationalen Teil des Schengener Informationssystems (SIS) sowie über Interpol (Art. 351 Abs. 2 des Strafgesetzbuchs [StGB][^62]) ausschreiben.
 
 <sup>5</sup> Es kann ausländische Reisedokumente im RIPOL, im SIS sowie über Interpol (Art. 351 Abs. 2 StGB) ausschreiben, wenn der betroffene Staat die Dokumente für ungültig erklärt hat und mit der Ausschreibung einverstanden ist.
 
@@ -402,7 +402,7 @@ Die Eingrenzung hat auf eine Liegenschaft zu erfolgen, die von der terroristisch
 
 <sup>2</sup> Soll die Massnahme verlängert werden, so reicht fedpol dem Zwangsmassnahmengericht spätestens vier Tage vor deren Ablauf einen schriftlich begründeten Antrag ein. Das Zwangsmassnahmengericht kann anordnen, dass die Massnahme verlängert wird, bis es über den Antrag entschieden hat.
 
-<sup>3</sup> Die Entschädigung des Kantons Bern richtet sich nach Artikel 65 Absatz 4 des Strafbehördenorganisationsgesetzes vom 19. März 2010[^60].
+<sup>3</sup> Die Entschädigung des Kantons Bern richtet sich nach Artikel 65 Absatz 4 des Strafbehördenorganisationsgesetzes vom 19. März 2010[^63].
 
 <sup>4</sup> Stellt die betroffene Person fedpol ein schriftlich begründetes Gesuch um Aufhebung der Massnahme und lehnt fedpol das Gesuch ab, so leitet es dieses innert dreier Tage mit einer begründeten Stellungnahme an das Zwangsmassnahmengericht weiter. Dieses entscheidet spätestens innert fünf Tagen nach Eingang des Gesuchs.
 
@@ -420,7 +420,7 @@ Fedpol beendet die Eingrenzung auf eine Liegenschaft unverzüglich, wenn:
 
 <sup>2</sup> Geräte zur elektronischen Überwachung können mit dem Körper der terroristischen Gefährderin oder des terroristischen Gefährders fest verbunden werden. Wird das Gerät mit dem Körper nicht fest verbunden, so hat die Gefährderin oder der Gefährder es ständig und in betriebsbereitem Zustand bei sich zu führen. Die Funktionsfähigkeit des Geräts darf nicht beeinträchtigt werden.
 
-<sup>3</sup> Zur Mobilfunklokalisierung kann die für den Vollzug zuständige Behörde die dafür erforderlichen Randdaten des Fernmeldeverkehrs nach Artikel 8 Buchstabe b des Bundesgesetzes vom 18. März 2016[^61] betreffend die Überwachung des Post- und Fernmeldeverkehrs einfordern. Die terroristische Gefährderin oder der terroristische Gefährder hat das Mobilfunkgerät ständig sowie eingeschaltet und in betriebsbereitem Zustand bei sich zu führen.
+<sup>3</sup> Zur Mobilfunklokalisierung kann die für den Vollzug zuständige Behörde die dafür erforderlichen Randdaten des Fernmeldeverkehrs nach Artikel 8 Buchstabe b des Bundesgesetzes vom 18. März 2016[^64] betreffend die Überwachung des Post- und Fernmeldeverkehrs einfordern. Die terroristische Gefährderin oder der terroristische Gefährder hat das Mobilfunkgerät ständig sowie eingeschaltet und in betriebsbereitem Zustand bei sich zu führen.
 
 <sup>4</sup>
 
@@ -443,9 +443,9 @@ Die erhobenen Daten dürfen nur zu den folgenden Zwecken bearbeitet werden:
 
 <sup>3</sup> Die für den Vollzug der Massnahmen zuständigen Behörden können, soweit die zu schützenden Rechtsgüter es rechtfertigen, polizeilichen Zwang und polizeiliche Massnahmen anwenden.
 
-###### Art. 24[^62]
+###### Art. 24[^65]
 
-# Abschnitt 5a:[^63] Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+# Abschnitt 5a:[^66] Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
 ###### Art. 24a Informationen über Gewalttätigkeiten anlässlich <br>von Sportveranstaltungen
 
@@ -453,7 +453,7 @@ Die erhobenen Daten dürfen nur zu den folgenden Zwecken bearbeitet werden:
 
 <sup>2</sup>
 
-In das Informationssystem dürfen Informationen über Personen, gegen die Ausreisesperren, Massnahmen nach kantonalem Recht im Zusammenhang mit Gewalttätigkeiten anlässlich von Sportveranstaltungen oder andere Massnahmen wie Stadionverbote verhängt worden sind, aufgenommen werden, wenn:[^64]
+In das Informationssystem dürfen Informationen über Personen, gegen die Ausreisesperren, Massnahmen nach kantonalem Recht im Zusammenhang mit Gewalttätigkeiten anlässlich von Sportveranstaltungen oder andere Massnahmen wie Stadionverbote verhängt worden sind, aufgenommen werden, wenn:[^67]
 
 - a. die Massnahme von einer richterlichen Behörde ausgesprochen oder bestätigt worden ist;
 - b. die Massnahme aufgrund einer strafbaren Handlung ausgesprochen worden ist, die zur Anzeige an die zuständigen Behörden gebracht wurde; oder
@@ -467,15 +467,15 @@ In das Informationssystem dürfen Informationen über Personen, gegen die Ausrei
 
 <sup>6</sup> Fedpol prüft, ob die Informationen, die ihm übermittelt werden, richtig und erheblich im Sinne von Absatz 2 sind. Es vernichtet unrichtige oder unerhebliche Informationen und benachrichtigt darüber den Absender.
 
-<sup>7</sup> Das Informationssystem steht den für den Vollzug dieses Gesetzes zuständigen Stellen von fedpol sowie den Polizeibehörden der Kantone und dem BAZG über ein Abrufverfahren zur Verfügung.[^65] Der Bundesrat legt die Voraussetzungen für die Aufbewahrung und Löschung der Daten fest. Er bestimmt den Anschluss der kantonalen Sicherheitsorgane im Einzelnen und regelt die Zugriffsrechte.
+<sup>7</sup> Das Informationssystem steht den für den Vollzug dieses Gesetzes zuständigen Stellen von fedpol sowie den Polizeibehörden der Kantone und dem BAZG über ein Abrufverfahren zur Verfügung.[^68] Der Bundesrat legt die Voraussetzungen für die Aufbewahrung und Löschung der Daten fest. Er bestimmt den Anschluss der kantonalen Sicherheitsorgane im Einzelnen und regelt die Zugriffsrechte.
 
 <sup>8</sup> Die Vollzugsbehörden können Personendaten nach Absatz 1 an Organisatoren von Sportveranstaltungen in der Schweiz weitergeben, wenn die Daten für die Anordnung von Massnahmen zur Verhinderung von Gewalttätigkeiten anlässlich bestimmter Veranstaltungen nötig sind. Die Empfänger der Daten dürfen diese nur im Rahmen des Vollzuges der Massnahmen an Dritte weitergeben. Der Bundesrat regelt, wie die Daten durch die Empfänger und durch Dritte bearbeitet werden.
 
-<sup>9</sup> Fedpol kann Personendaten an ausländische Polizeibehörden und Sicherheitsorgane weitergeben. Artikel 61 Absätze 1, 2, 5 und 6 NDG[^66] ist sinngemäss anwendbar. Die Daten dürfen nur weitergegeben werden, wenn die Behörde oder das Organ garantiert, dass die Daten ausschliesslich der Anordnung von Massnahmen zur Verhinderung von Gewalttätigkeiten anlässlich von Sportveranstaltungen dienen. Der Quellenschutz ist zu wahren.[^67]
+<sup>9</sup> Fedpol kann Personendaten an ausländische Polizeibehörden und Sicherheitsorgane weitergeben. Artikel 61 Absätze 1, 2, 5 und 6 NDG[^69] ist sinngemäss anwendbar. Die Daten dürfen nur weitergegeben werden, wenn die Behörde oder das Organ garantiert, dass die Daten ausschliesslich der Anordnung von Massnahmen zur Verhinderung von Gewalttätigkeiten anlässlich von Sportveranstaltungen dienen. Der Quellenschutz ist zu wahren.[^70]
 
-<sup>10</sup> Das Recht, Auskünfte über die Daten im Informationssystem zu bekommen, und das Recht, die Daten berichtigen zu lassen, richten sich nach den Artikeln 5 und 8 des Bundesgesetzes vom 19. Juni 1992[^68] über den Datenschutz. Fedpol teilt der betroffenen Person die Erfassung und Löschung ihrer Daten im Informationssystem mit.
+<sup>10</sup> Das Recht, Auskünfte über die Daten im Informationssystem zu bekommen, und das Recht, die Daten berichtigen zu lassen, richten sich nach Artikel 25 und 41 Absatz 2 Buchstabe a des DSG[^71]. Fedpol teilt der betroffenen Person die Erfassung und Löschung ihrer Daten im Informationssystem mit.[^72]
 
-###### Art. 24b[^69]
+###### Art. 24b[^73]
 
 ###### Art. 24c Ausreisebeschränkung
 
@@ -483,7 +483,7 @@ In das Informationssystem dürfen Informationen über Personen, gegen die Ausrei
 
 Einer Person kann die Ausreise aus der Schweiz in ein bestimmtes Land für eine bestimmte Zeitdauer untersagt werden, wenn:
 
-- a.[^70] gegen sie ein Rayonverbot oder eine Meldeauflage besteht, weil sie sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen oder Sachen beteiligt hat; und
+- a.[^74] gegen sie ein Rayonverbot oder eine Meldeauflage besteht, weil sie sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen oder Sachen beteiligt hat; und
 - b. aufgrund ihres Verhaltens angenommen werden muss, dass sie sich anlässlich einer Sportveranstaltung im Bestimmungsland an Gewalttätigkeiten beteiligen wird.
 
 <sup>2</sup> Eine Ausreisebeschränkung kann auch gegen eine Person verfügt werden, gegen die kein Rayonverbot besteht, sofern konkrete und aktuelle Tatsachen die Annahme begründen, dass sie sich im Bestimmungsland an Gewalttätigkeiten beteiligen werden.
@@ -492,44 +492,44 @@ Einer Person kann die Ausreise aus der Schweiz in ein bestimmtes Land für eine 
 
 <sup>4</sup> Während der Dauer der Beschränkung ist jede Ausreise verboten, mit der ein Aufenthalt im Bestimmungsland angestrebt wird. Ausnahmen können von fedpol bewilligt werden, wenn die betreffende Person wichtige Gründe für den Aufenthalt im Bestimmungsland geltend macht.
 
-<sup>5</sup> Fedpol verfügt die Ausreisebeschränkung. Die Kantone können Ausreisebeschränkungen beantragen.[^71]
+<sup>5</sup> Fedpol verfügt die Ausreisebeschränkung. Die Kantone können Ausreisebeschränkungen beantragen.[^75]
 
-<sup>6</sup> Die Ausreisebeschränkung wird im RIPOL (Art. 15 des BG vom 13. Juni 2008[^72] über die polizeilichen Informationssysteme des Bundes) ausgeschrieben.[^73]
+<sup>6</sup> Die Ausreisebeschränkung wird im RIPOL (Art. 15 des BG vom 13. Juni 2008[^76] über die polizeilichen Informationssysteme des Bundes) ausgeschrieben.[^77]
 
-###### Art. 24d und 24e[^74]
+###### Art. 24d und 24e[^78]
 
-# 5b. Abschnitt: Gemeinsame Bestimmungen zum 5. und 5a. Abschnitt[^75]
+# 5b. Abschnitt: Gemeinsame Bestimmungen zum 5. und 5a. Abschnitt[^79]
 
-###### Art. 24f[^76] Altersgrenze
+###### Art. 24f[^80] Altersgrenze
 
 <sup>1</sup> Die Massnahmen nach den Artikeln 23*k*–23*n* sowie 23*q* und 24*c* können nur gegen eine Person verfügt werden, die das 12. Altersjahr vollendet hat.
 
 <sup>2</sup> Die Massnahme nach Artikel 23*o* kann nur gegen eine Person verfügt werden, die das 15. Altersjahr vollendet hat.
 
-###### Art. 24g[^77] Rechtsschutz
+###### Art. 24g[^81] Rechtsschutz
 
 <sup>1</sup> Gegen Verfügungen von fedpol über Massnahmen nach dem 5. und 5*a*. Abschnitt sowie gegen Entscheide des Zwangsmassnahmengerichts nach Artikel 23*p* kann beim Bundesverwaltungsgericht Beschwerde geführt werden.
 
 <sup>2</sup>
 
-Das Beschwerderecht richtet sich nach Artikel 48 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^78]. Zur Beschwerde berechtigt sind auch:
+Das Beschwerderecht richtet sich nach Artikel 48 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^82]. Zur Beschwerde berechtigt sind auch:
 
 - a. die antragstellende kantonale oder kommunale Behörde gegen Verfügungen von fedpol;
 - b. fedpol gegen Entscheide des Zwangsmassnahmengerichts.
 
 <sup>3</sup> Beschwerden haben keine aufschiebende Wirkung. Die Instruktionsrichterin oder der Instruktionsrichter der Beschwerdeinstanz kann einer Beschwerde von Amtes wegen oder auf Antrag einer Partei aufschiebende Wirkung erteilen, wenn der Zweck der Massnahme dadurch nicht gefährdet wird.
 
-###### Art. 24h[^79]
+###### Art. 24h[^83]
 
 # 6. Abschnitt: Organisatorische Bestimmungen
 
-###### Art. 25–27[^80]
+###### Art. 25–27[^84]
 
 ###### Art. 28 Finanzielle Leistungen an die Kantone
 
-<sup>1</sup> …[^81]
+<sup>1</sup> …[^85]
 
-<sup>2</sup> Der Bund leistet an Kantone, die in grossem Ausmass Schutzaufgaben nach dem fünften Abschnitt[^82] erfüllen müssen, sowie bei ausserordentlichen Ereignissen eine angemessene Abgeltung.
+<sup>2</sup> Der Bund leistet an Kantone, die in grossem Ausmass Schutzaufgaben nach dem fünften Abschnitt[^86] erfüllen müssen, sowie bei ausserordentlichen Ereignissen eine angemessene Abgeltung.
 
 <sup>3</sup> Der Bund gewährt dem Schweizerischen Polizeiinstitut Neuenburg Finanzhilfen für die im Interesse des Bundes erbrachten Leistungen.
 
@@ -537,7 +537,7 @@ Das Beschwerderecht richtet sich nach Artikel 48 des Verwaltungsverfahrensgesetz
 
 Bund und Kantone arbeiten bei der Ausbildung im Bereiche der inneren Sicherheit zusammen, insbesondere durch gemeinsame Ausbildungsangebote.
 
-# 6a. Abschnitt:[^83] Strafbestimmungen
+# 6a. Abschnitt:[^87] Strafbestimmungen
 
 ###### Art. 29a Verstösse gegen Massnahmen nach den Artikeln 23k–23q
 
@@ -559,7 +559,7 @@ Der Bundesrat vollzieht dieses Gesetz. Er erlässt die Ausführungsbestimmungen.
 
 ###### Art. 31 Änderung bisherigen Rechts
 
-### …[^84]
+### …[^88]
 
 ###### Art. 32 Referendum und Inkrafttreten
 
@@ -567,7 +567,7 @@ Der Bundesrat vollzieht dieses Gesetz. Er erlässt die Ausführungsbestimmungen.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^85] <br>4. Abschnitt: 1. Januar 1999 <br>alle übrigen Bestimmungen: 1. Juli 1998
+Datum des Inkrafttretens:[^89] <br>4. Abschnitt: 1. Januar 1999 <br>alle übrigen Bestimmungen: 1. Juli 1998
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
@@ -602,7 +602,7 @@ Datum des Inkrafttretens:[^85] <br>4. Abschnitt: 1. Januar 1999 <br>alle übrige
 [^31]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 [^32]: Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841).
 [^33]: SR 235.1
-[^34]: Fassung gemäss Anhang Ziff. II 1 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^34]: Fassung gemäss Anhang 1 Ziff. II 1 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^35]: Fassung gemäss Ziff. II 1 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 [^36]: Fassung gemäss Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841).
 [^37]: Zweiter Satz aufgehoben durch Ziff. II 1 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
@@ -620,37 +620,41 @@ Datum des Inkrafttretens:[^85] <br>4. Abschnitt: 1. Januar 1999 <br>alle übrige
 [^49]: Aufgehoben durch Anhang Ziff. II 1 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
 [^50]: Eingefügt durch Anhang Ziff. II 1 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
 [^51]: SR 235.1
-[^52]: Eingefügt durch Anhang Ziff. II 1 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^52]: Fassung gemäss Anhang 1 Ziff. II 1 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^53]: Eingefügt durch Anhang Ziff. II 1 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^54]: Ursprünglich: Art. 24.
-[^55]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^56]: SR 312.0
-[^57]: SR 121
-[^58]: SR 361
-[^59]: SR 311.0
-[^60]: SR 173.71
-[^61]: SR 780.1
-[^62]: Aufgehoben. Siehe Art. 23d.
-[^63]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703; BBl 2005 5613).
-[^64]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
-[^65]: Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^66]: SR 121
-[^67]: Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^68]: SR 235.1
-[^69]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
+[^54]: Fassung gemäss Anhang 1 Ziff. II 1 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^55]: Eingefügt durch Anhang Ziff. II 1 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^56]: Fassung gemäss Anhang 1 Ziff. II 1 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^57]: Ursprünglich: Art. 24.
+[^58]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^59]: SR 312.0
+[^60]: SR 121
+[^61]: SR 361
+[^62]: SR 311.0
+[^63]: SR 173.71
+[^64]: SR 780.1
+[^65]: Aufgehoben. Siehe Art. 23d.
+[^66]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. Jan. 2007 (AS 2006 3703; BBl 2005 5613).
+[^67]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
+[^68]: Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^69]: SR 121
 [^70]: Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^71]: Fassung des zweiten Satzes gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^72]: SR 361
-[^73]: Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^74]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
-[^75]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^76]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2006 3703; BBl 2005 5613). Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^77]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2006 3703; BBl 2005 5613). Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^78]: SR 172.021
-[^79]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2006 3703; BBl 2005 5613). Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
-[^80]: Aufgehoben durch Anhang Ziff. II 1 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^81]: Aufgehoben durch Anhang Ziff. II 1 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^82]: Heute: 4a. Abschnitt.
-[^83]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^84]: Die Änderung kann unter AS 1998 1546 konsultiert werden.
-[^85]: BRB vom 15. Juni 1998
+[^71]: SR 235.1
+[^72]: Fassung gemäss Anhang 1 Ziff. II 1 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^73]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
+[^74]: Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^75]: Fassung des zweiten Satzes gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^76]: SR 361
+[^77]: Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^78]: Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
+[^79]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^80]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2006 3703; BBl 2005 5613). Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^81]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2006 3703; BBl 2005 5613). Fassung gemäss Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^82]: SR 172.021
+[^83]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2006 3703; BBl 2005 5613). Aufgehoben durch Ziff. I des BG vom 3. Okt. 2008, mit Wirkung seit 1. Jan. 2010 (AS 2009 5091; BBl 2007 6465).
+[^84]: Aufgehoben durch Anhang Ziff. II 1 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^85]: Aufgehoben durch Anhang Ziff. II 1 des Nachrichtendienstgesetzes vom 25. Sept. 2015, mit Wirkung seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^86]: Heute: 4a. Abschnitt.
+[^87]: Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^88]: Die Änderung kann unter AS 1998 1546 konsultiert werden.
+[^89]: BRB vom 15. Juni 1998

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
 title: "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)"
 short: "LMSI"
 lang: "fr"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20220601-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20230901-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>instituant des mesures visant au maintien de la sûreté inté
 
 (LMSI)
 
-du 21 mars 1997 (État le 1<sup>er</sup> juin 2022)
+du 21 mars 1997 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -172,7 +172,7 @@ Les données peuvent être recueillies:
 
 <sup>1</sup> Le Conseil fédéral désigne les autorités de contrôle qui procèdent aux contrôles de sécurité en collaboration avec le SRC. Elles ne reçoivent pas d’instructions.[^35]
 
-<sup>2</sup> L’autorité de contrôle informe la personne soumise au contrôle du résultat des investigations et de l’appréciation du risque pour la sécurité. La personne soumise au contrôle peut consulter dans les dix jours les documents relatifs au contrôle et demander la rectification des données erronées; pour les dossiers de la Confédération, elle peut en outre demander la suppression de données obsolètes ou l’apposition d’une remarque de contestation. La restriction de la communication des renseignements est régie par l’art. 9 de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^36].[^37]
+<sup>2</sup> L’autorité de contrôle informe la personne soumise au contrôle du résultat des investigations et de l’appréciation du risque pour la sécurité. La personne soumise au contrôle peut consulter dans les dix jours les documents relatifs au contrôle et demander la rectification des données erronées; pour les dossiers de la Confédération, elle peut en outre demander la suppression de données obsolètes ou l’apposition d’une remarque de contestation. La restriction de la communication des renseignements est régie par l’art. 26 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^36].[^37]
 
 <sup>3</sup> Lorsque la déclaration de sécurité n’est pas délivrée ou qu’elle est assortie de réserves, la personne concernée peut se pourvoir auprès du Tribunal administratif fédéral.[^38]
 
@@ -222,9 +222,9 @@ Le Conseil fédéral désigne:
 
 <sup>3</sup> Les données sont détruites au plus tard cinq ans après que les personnes ou bâtiments concernés n’ont plus besoin d’être protégés.
 
-<sup>4</sup> Le droit d’accès et le droit de faire rectifier les données sont régis par les art. 5 et 8 LPD[^54].
+<sup>4</sup> Le droit d’accès et le droit de faire rectifier les données sont régis par les art. 25 et 41, al. 2, let. a, LPD[^54].[^55]
 
-###### Art. 23b[^55] Données, catégories de données et limites du traitement des données
+###### Art. 23b[^56] Données, catégories de données et limites du traitement des données
 
 <sup>1</sup>
 
@@ -239,11 +239,11 @@ Seules les données suivantes peuvent être traitées dans le système:
 
 - a. les nom, prénom, date de naissance, lieu de naissance, lieu d’origine et adresse;
 - b. les enregistrements visuels ou sonores;
-- c. les données sensibles et les profils de la personnalité, dans la mesure où ils sont nécessaires pour évaluer la menace que des personnes représentent, notamment les données concernant l’état de santé, les condamnations ou procédures en cours, l’appartenance à un parti, une société, une association, une organisation ou une institution et des informations sur les organes dirigeants de ces derniers.
+- c.[^57] les données personnelles, y compris les données sensibles, dans la mesure où elles sont nécessaires pour évaluer la menace que des personnes représentent; ces données comprennent notamment les données concernant l’état de santé, les condamnations ou procédures en cours, l’appartenance à un parti, une société, une association, une organisation ou une institution et des informations sur les organes dirigeants de ces derniers.
 
 <sup>3</sup> Les informations relatives aux activités politiques ou à l’exercice de la liberté d’opinion, d’association et de réunion ne peuvent pas être traitées. Le traitement de telles informations est exceptionnellement permis lorsque des indices concrets laissent présumer qu’une organisation ou des personnes qui en font partie se servent des droits politiques ou des droits fondamentaux pour dissimuler la préparation ou l’exécution d’actes punissables.
 
-###### Art. 23c[^56] Droit d’accès et communication de données
+###### Art. 23c[^58] Droit d’accès et communication de données
 
 <sup>1</sup>
 
@@ -254,7 +254,7 @@ L’accès en ligne au système d’information et de documentation est limité 
 
 <sup>2</sup>
 
-Les données, y compris les données sensibles et les profils de la personnalité, peuvent être communiquées aux services et personnes suivants:
+Les données, y compris les données sensibles, peuvent être communiquées aux services et personnes suivants:[^59]
 
 - a. les départements, les offices et les organes de sûreté de l’administration civile et militaire, pour la protection des autorités, des bâtiments et des installations ainsi que pour l’exécution de mesures de protection des personnes;
 - b. les unités de fedpol et du SRC chargées de la protection de l’État ou de la lutte contre le terrorisme;
@@ -263,11 +263,11 @@ Les données, y compris les données sensibles et les profils de la personnalit�
 - e. les organes de police suisses et étrangers, pour accomplir leurs tâches de sécurité;
 - f. les responsables de manifestations et les particuliers, dans la mesure où la communication est nécessaire pour écarter un danger grave et imminent.
 
-###### Art. 23d[^57] Exécution des obligations de protection découlant du droit international public
+###### Art. 23d[^60] Exécution des obligations de protection découlant du droit international public
 
 Les cantons prennent sur leur territoire, après concertation avec fedpol, les mesures nécessaires à l’exécution des obligations de protection qui incombent à la Suisse en vertu du droit international public; au besoin, ils collaborent avec les services de sécurité des organisations internationales ou des missions diplomatiques établies sur leur territoire ou avec les autorités de police étrangères compétentes pour les questions de la sécurité dans les régions frontalières.
 
-# Section 5[^58] Mesures visant à empêcher les activités terroristes
+# Section 5[^61] Mesures visant à empêcher les activités terroristes
 
 ###### Art. 23e Définitions
 
@@ -283,7 +283,7 @@ Fedpol prononce, sous forme de décision, à l’encontre d’un terroriste pote
 
 - a. les risques qu’il représente ne semblent pas pouvoir être écartés efficacement par des mesures sociales, intégratives ou thérapeutiques ni par des mesures de protection de l’enfant et de l’adulte;
 - b. les mesures cantonales de prévention générale des menaces ne sont pas suffisantes;
-- c. aucune mesure de substitution ou de contrainte entraînant une privation de liberté fondée sur le code de procédure pénale[^59] qui ait le même effet que les mesures visées aux art. 23*k* à 23*q* n’a été ordonnée; la procédure doit être convenue entre fedpol et le ministère public compétent.
+- c. aucune mesure de substitution ou de contrainte entraînant une privation de liberté fondée sur le code de procédure pénale[^62] qui ait le même effet que les mesures visées aux art. 23*k* à 23*q* n’a été ordonnée; la procédure doit être convenue entre fedpol et le ministère public compétent.
 
 <sup>2</sup> Les mesures visées aux art. 23*k* à 23*o*sont si possible accompagnées de mesures sociales, intégratives ou thérapeutiques.
 
@@ -303,7 +303,7 @@ Fedpol prononce, sous forme de décision, à l’encontre d’un terroriste pote
 
 <sup>2</sup> Les autorités fédérales et cantonales de police et de poursuite pénale, les autorités cantonales d’exécution, les autorités de protection de l’enfant et de l’adulte, les écoles et autorités en charge de la formation, les bureaux de l’intégration, les services du contrôle des habitants, les offices des migrations, les offices des mineurs et les services sociaux peuvent échanger les données personnelles nécessaires à l’accomplissement des tâches définies à la présente section, y compris des données sensibles. L’art. 6, al. 2, est réservé.
 
-<sup>3</sup> Fedpol peut informer les exploitants d’infrastructures critiques visées à l’art. 6, al. 1, let. a, ch. 4, de la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^60] des mesures prononcées en vertu des art. 23*k* à 23*q* lorsque le terroriste potentiel représente une menace pour ces infrastructures. À cette fin, fedpol peut transmettre des données sensibles.
+<sup>3</sup> Fedpol peut informer les exploitants d’infrastructures critiques visées à l’art. 6, al. 1, let. a, ch. 4, de la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^63] des mesures prononcées en vertu des art. 23*k* à 23*q* lorsque le terroriste potentiel représente une menace pour ces infrastructures. À cette fin, fedpol peut transmettre des données sensibles.
 
 ###### Art. 23i Demande
 
@@ -315,7 +315,7 @@ Fedpol prononce, sous forme de décision, à l’encontre d’un terroriste pote
 
 <sup>1</sup> Fedpol prononce, sous forme de décision, les mesures visées aux art. 23*k* à 23*q*. Si la demande a été déposée par une autorité cantonale ou communale, fedpol consulte le SRC au préalable. Si la demande a été déposée par le SRC, fedpol consulte au préalable le canton concerné.
 
-<sup>2</sup> Il saisit la mesure et l’infraction à la mesure dans le système de recherches informatisées de police (RIPOL) visé à l’art. 15, al. 1, de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^61].
+<sup>2</sup> Il saisit la mesure et l’infraction à la mesure dans le système de recherches informatisées de police (RIPOL) visé à l’art. 15, al. 1, de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^64].
 
 <sup>3</sup> Il peut suspendre une mesure d’entente avec le canton concerné ou la commune concernée pour de justes motifs.
 
@@ -364,7 +364,7 @@ En cas d’interdiction de quitter le territoire, il peut:
 
 <sup>3</sup> Il informe l’État concerné de la saisie des documents de voyage étrangers. Si cet État s’y oppose, fedpol lève la saisie et rend les documents de voyage à la personne concernée.
 
-<sup>4</sup> Il peut déclarer invalides les documents de voyage mis sous séquestre et les signaler dans le RIPOL, dans la partie nationale du Système d’information Schengen (SIS) et via Interpol (art. 351, al. 2, du code pénal [CP][^62]).
+<sup>4</sup> Il peut déclarer invalides les documents de voyage mis sous séquestre et les signaler dans le RIPOL, dans la partie nationale du Système d’information Schengen (SIS) et via Interpol (art. 351, al. 2, du code pénal [CP][^65]).
 
 <sup>5</sup> Il peut signaler des documents de voyage étrangers dans le RIPOL, dans le SIS et via Interpol (art. 351, al. 2, CP) si l’État concerné les a déclarés invalides et approuve le signalement.
 
@@ -402,7 +402,7 @@ L’assignation à résidence doit avoir lieu dans un immeuble que le terroriste
 
 <sup>2</sup> Si la mesure doit être prolongée, fedpol adresse au tribunal des mesures de contrainte une requête écrite et motivée au plus tard quatre jours avant l’échéance de la mesure. Le tribunal peut ordonner une prolongation de la mesure jusqu’à ce qu’il ait statué.
 
-<sup>3</sup> L’art. 65, al. 4, de la loi du 19 mars 2010 sur l’organisation des autorités pénales[^63] s’applique à l’indemnisation du canton de Berne.
+<sup>3</sup> L’art. 65, al. 4, de la loi du 19 mars 2010 sur l’organisation des autorités pénales[^66] s’applique à l’indemnisation du canton de Berne.
 
 <sup>4</sup> Si fedpol n’accède pas à une demande de levée de la mesure motivée par écrit par la personne concernée, il transmet cette demande dans les trois jours au tribunal des mesures de contrainte, en y joignant une prise de position motivée. Le tribunal statue au plus tard dans les cinq jours suivant la réception de la demande.
 
@@ -420,7 +420,7 @@ Fedpol met immédiatement un terme à l’assignation à résidence lorsque:
 
 <sup>2</sup> Le dispositif de surveillance électronique peut être fixé sur le corps du terroriste potentiel. Si le dispositif n’est pas fixé au corps, le terroriste potentiel doit constamment l’avoir avec lui en état de fonctionnement. Le terroriste potentiel ne doit pas restreindre la capacité de fonctionnement du dispositif.
 
-<sup>3</sup> Aux fins de localisation par téléphonie mobile, l’autorité chargée de l’exécution peut exiger que lui soient fournies les données secondaires de télécommunication au sens de l’art. 8, let. b, de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication[^64]. Le terroriste potentiel doit constamment avoir l’appareil de téléphonie avec lui, allumé et en état de fonctionnement.
+<sup>3</sup> Aux fins de localisation par téléphonie mobile, l’autorité chargée de l’exécution peut exiger que lui soient fournies les données secondaires de télécommunication au sens de l’art. 8, let. b, de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication[^67]. Le terroriste potentiel doit constamment avoir l’appareil de téléphonie avec lui, allumé et en état de fonctionnement.
 
 <sup>4</sup>
 
@@ -443,9 +443,9 @@ Les données collectées ne peuvent être traitées que dans les buts suivants:
 
 <sup>3</sup> Les autorités chargées de l’exécution de ces mesures peuvent, dans la mesure où les intérêts à protéger le justifient, faire usage de la contrainte et de mesures policières.
 
-###### Art. 24[^65]
+###### Art. 24[^68]
 
-# Section 5a[^66] Mesures contre la violence lors de manifestations sportives
+# Section 5a[^69] Mesures contre la violence lors de manifestations sportives
 
 ###### Art. 24a Informations relatives aux actes de violence commis lors de manifestations sportives
 
@@ -453,7 +453,7 @@ Les données collectées ne peuvent être traitées que dans les buts suivants:
 
 <sup>2</sup>
 
-Les informations relatives aux personnes contre lesquelles une interdiction de se rendre dans un pays donné, une mesure découlant du droit cantonal et liée à des actes de violence commis lors de manifestations sportives ou d’autres mesures telles que des interdictions de pénétrer dans des stades ont été prononcées peuvent être saisies dans le système d’information dans les cas suivants:[^67]
+Les informations relatives aux personnes contre lesquelles une interdiction de se rendre dans un pays donné, une mesure découlant du droit cantonal et liée à des actes de violence commis lors de manifestations sportives ou d’autres mesures telles que des interdictions de pénétrer dans des stades ont été prononcées peuvent être saisies dans le système d’information dans les cas suivants:[^70]
 
 - a. la mesure a été prononcée ou confirmée par une autorité judiciaire;
 - b. la mesure a été prononcée suite à un acte punissable qui a été dénoncé aux autorités compétentes;
@@ -467,15 +467,15 @@ Les informations relatives aux personnes contre lesquelles une interdiction de s
 
 <sup>6</sup> Fedpol détermine si les informations qui lui sont transmises sont exactes et importantes au sens de l’al. 2. Il détruit celles qui sont inexactes ou qui ne sont pas importantes et en informe l’expéditeur.
 
-<sup>7</sup> Les services de fedpol chargés de l’exécution de la présente loi, les autorités de police des cantons et l’OFDF peuvent consulter en ligne le système d’information.[^68] Le Conseil fédéral fixe les conditions requises pour la conservation et l’effacement des données. Il définit en détail le raccordement des organes de sûreté cantonaux et règle les droits d’accès.
+<sup>7</sup> Les services de fedpol chargés de l’exécution de la présente loi, les autorités de police des cantons et l’OFDF peuvent consulter en ligne le système d’information.[^71] Le Conseil fédéral fixe les conditions requises pour la conservation et l’effacement des données. Il définit en détail le raccordement des organes de sûreté cantonaux et règle les droits d’accès.
 
 <sup>8</sup> Les autorités d’exécution peuvent communiquer des données personnelles visées à l’al. 1 aux organisateurs de manifestations sportives en Suisse si elles sont nécessaires pour ordonner des mesures visant à empêcher les violences lors de certaines manifestations. Les destinataires des données sont autorisés à les communiquer à des tiers uniquement dans le cadre de l’application de ces mesures. Le Conseil fédéral fixe les modalités du traitement des données par les destinataires et par des tiers.
 
-<sup>9</sup> Fedpol peut communiquer des données personnelles à des autorités de police et à des organes de sûreté étrangers. L’art. 61, al. 1, 2, 5 et 6, LRens[^69] est applicable par analogie. Les données ne peuvent être communiquées que si l’autorité ou l’organe garantit qu’elles serviront exclusivement à ordonner des mesures visant à empêcher les violences lors de manifestations sportives. La protection des sources doit être garantie.[^70]
+<sup>9</sup> Fedpol peut communiquer des données personnelles à des autorités de police et à des organes de sûreté étrangers. L’art. 61, al. 1, 2, 5 et 6, LRens[^72] est applicable par analogie. Les données ne peuvent être communiquées que si l’autorité ou l’organe garantit qu’elles serviront exclusivement à ordonner des mesures visant à empêcher les violences lors de manifestations sportives. La protection des sources doit être garantie.[^73]
 
-<sup>10</sup> Le droit d’obtenir des renseignements sur les données figurant dans le système d’information et le droit de faire rectifier les données sont régis par les art. 5 et 8 de la loi fédérale du 19 juin 1992 sur la protection des données[^71]. Fedpol informe la personne visée de l’enregistrement et de l’effacement des données la concernant dans le système d’information.
+<sup>10</sup> Le droit d’obtenir des renseignements sur les données figurant dans le système d’information et le droit de faire rectifier les données sont régis par les art. 25 et 41, al. 2, let. a, LPD[^74]. Fedpol informe la personne visée de l’enregistrement et de l’effacement des données la concernant dans le système d’information.[^75]
 
-###### Art. 24b[^72]
+###### Art. 24b[^76]
 
 ###### Art. 24c Interdiction de se rendre dans un pays donné
 
@@ -483,7 +483,7 @@ Les informations relatives aux personnes contre lesquelles une interdiction de s
 
 Une personne peut être soumise pendant une période déterminée à une interdiction de quitter la Suisse pour se rendre dans un pays donné aux conditions suivantes:
 
-- a.[^73] une interdiction de périmètre ou une obligation de se présenter a été prononcée à son encontre parce qu’elle a, lors de manifestations sportives, pris part de façon avérée à des actes de violence dirigés contre des personnes ou des objets;
+- a.[^77] une interdiction de périmètre ou une obligation de se présenter a été prononcée à son encontre parce qu’elle a, lors de manifestations sportives, pris part de façon avérée à des actes de violence dirigés contre des personnes ou des objets;
 - b. son comportement donne à penser qu’elle prendra part à des actes de violence lors d’une manifestation sportive dans le pays de destination.
 
 <sup>2</sup> Une interdiction de se rendre dans un pays donné peut aussi être prononcée contre une personne qui n’est pas soumise à une interdiction de périmètre dans la mesure où des faits concrets et récents laissent supposer qu’elle prendra part à des actes de violence dans le pays de destination.
@@ -492,44 +492,44 @@ Une personne peut être soumise pendant une période déterminée à une interdi
 
 <sup>4</sup> Pendant la durée de la mesure, il est interdit de quitter la Suisse en vue de se rendre dans le pays de destination. Fedpol peut accorder des dérogations si la personne visée invoque de justes motifs pour séjourner dans le pays de destination.
 
-<sup>5</sup> Fedpol prononce l’interdiction de se rendre dans un pays donné. Les cantons peuvent demander de telles interdictions.[^74]
+<sup>5</sup> Fedpol prononce l’interdiction de se rendre dans un pays donné. Les cantons peuvent demander de telles interdictions.[^78]
 
-<sup>6</sup> L’interdiction de se rendre dans un pays donné est inscrite dans le système de recherche informatisé de police (art. 15 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^75]).[^76]
+<sup>6</sup> L’interdiction de se rendre dans un pays donné est inscrite dans le système de recherche informatisé de police (art. 15 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération[^79]).[^80]
 
-###### Art. 24d et 24e[^77]
+###### Art. 24d et 24e[^81]
 
-# Section 5b Dispositions communes aux sections 5 et 5a[^78]
+# Section 5b Dispositions communes aux sections 5 et 5a[^82]
 
-###### Art. 24f[^79] Âge
+###### Art. 24f[^83] Âge
 
 <sup>1</sup> Les mesures prévues aux art. 23*k* à 23*n,* 23*q* et 24*c* ne peuvent être ordonnées qu’à l’encontre de personnes âgées d’au moins 12 ans.
 
 <sup>2</sup> La mesure prévue à l’art. 23*o* ne peut être ordonnée qu’à l’encontre de personnes âgées d’au moins 15 ans.
 
-###### Art. 24g[^80] Voies de droit
+###### Art. 24g[^84] Voies de droit
 
 <sup>1</sup> Les décisions de fedpol concernant les mesures visées aux sections 5 et 5*a* et les décisions du tribunal des mesures de contrainte visées à l’art. 23*p* peuvent être attaquées devant le Tribunal administratif fédéral.
 
 <sup>2</sup>
 
-Le recours est régi par l’art. 48 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^81]. Ont également qualité pour recourir:
+Le recours est régi par l’art. 48 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^85]. Ont également qualité pour recourir:
 
 - a. l’autorité requérante cantonale ou communale, contre les décisions de fedpol;
 - b. fedpol, contre les décisions du tribunal des mesures de contrainte.
 
 <sup>3</sup> Le recours n’a pas d’effet suspensif. Le juge instructeur de l’autorité de recours peut accorder d’office ou à la demande d’une partie l’effet suspensif lorsque le but de la mesure ne s’en trouve pas compromis.
 
-###### Art. 24h[^82]
+###### Art. 24h[^86]
 
 # Section 6 Dispositions relatives à l’organisation
 
-###### Art. 25 à 27[^83]
+###### Art. 25 à 27[^87]
 
 ###### Art. 28 Prestations financières allouées aux cantons
 
-<sup>1</sup> …[^84]
+<sup>1</sup> …[^88]
 
-<sup>2</sup> La Confédération accorde une indemnité équitable aux cantons qui doivent dans une large mesure accomplir des tâches de protection au sens de la section 5[^85], ou en cas d’événements extraordinaires.
+<sup>2</sup> La Confédération accorde une indemnité équitable aux cantons qui doivent dans une large mesure accomplir des tâches de protection au sens de la section 5[^89], ou en cas d’événements extraordinaires.
 
 <sup>3</sup> La Confédération alloue un soutien financier à l’Institut suisse de police de Neuchâtel pour les prestations fournies en faveur de la Confédération.
 
@@ -537,7 +537,7 @@ Le recours est régi par l’art. 48 de la loi fédérale du 20 décembre 1968 s
 
 La Confédération et les cantons œuvrent de concert à la formation dans le secteur de la sûreté intérieure, notamment par des offres communes de formation.
 
-# Section 6a[^86] Dispositions pénales
+# Section 6a[^90] Dispositions pénales
 
 ###### Art. 29a Violation des mesures visées aux art. 23k à 23q
 
@@ -559,7 +559,7 @@ Le Conseil fédéral est chargé de l’application de la présente loi. Il édi
 
 ###### Art. 31 Modification du droit en vigueur
 
-…[^87]
+…[^91]
 
 ###### Art. 32 Référendum et entrée en vigueur
 
@@ -567,7 +567,7 @@ Le Conseil fédéral est chargé de l’application de la présente loi. Il édi
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:[^88]<br>Section 4: 1<sup>er</sup> janvier 1999<br>Toutes les autres dispositions: 1<sup>er</sup> juillet 1998
+Date de l’entrée en vigueur:[^92]<br>Section 4: 1<sup>er</sup> janvier 1999<br>Toutes les autres dispositions: 1<sup>er</sup> juillet 1998
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
@@ -605,7 +605,7 @@ Date de l’entrée en vigueur:[^88]<br>Section 4: 1<sup>er</sup> janvier 1999<b
 [^34]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^35]: Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 [^36]: RS 235.1
-[^37]: Nouvelle teneur selon l’annexe ch. II 1 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^37]: Nouvelle teneur selon l’annexe 1 ch. II 1 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^38]: Nouvelle teneur selon le ch. II 1 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
 [^39]: Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 [^40]: Phrase abrogée par le ch. II 1 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
@@ -623,37 +623,41 @@ Date de l’entrée en vigueur:[^88]<br>Section 4: 1<sup>er</sup> janvier 1999<b
 [^52]: Abrogé par l’annexe ch. II 1 de la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 [^53]: Introduit par l’annexe ch. II 1 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 [^54]: RS 235.1
-[^55]: Introduit par l’annexe ch. II 1 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^55]: Nouvelle teneur selon l’annexe 1 ch. II 1 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^56]: Introduit par l’annexe ch. II 1 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^57]: Anciennement art. 24.
-[^58]: Introduite par le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^59]: RS 312.0
-[^60]: RS 121
-[^61]: RS 361
-[^62]: RS 311.0
-[^63]: RS 173.71
-[^64]: RS 780.1
-[^65]: Abrogé (v. art. 23d).
-[^66]: Introduite par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703; FF 2005 5285).
-[^67]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
-[^68]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^69]: RS 121
-[^70]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^71]: RS 235.1
-[^72]: Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
+[^57]: Nouvelle teneur selon l’annexe 1 ch. II 1 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^58]: Introduit par l’annexe ch. II 1 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^59]: Nouvelle teneur selon l’annexe 1 ch. II 1 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^60]: Anciennement art. 24.
+[^61]: Introduite par le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^62]: RS 312.0
+[^63]: RS 121
+[^64]: RS 361
+[^65]: RS 311.0
+[^66]: RS 173.71
+[^67]: RS 780.1
+[^68]: Abrogé (v. art. 23d).
+[^69]: Introduite par le ch. I de la LF du 24 mars 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 3703; FF 2005 5285).
+[^70]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
+[^71]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^72]: RS 121
 [^73]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^74]: Nouvelle teneur de la phrase selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^75]: RS 361
-[^76]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^77]: Abrogés par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
-[^78]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^79]: Introduit par le ch. I de la LF du 24 mars 2006 (RO 2006 3703; FF 2005 5285). Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^80]: Introduit par le ch. I de la LF du 24 mars 2006 (RO 2006 3703; FF 2005 5285). Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^81]: RS 172.021
-[^82]: Introduit par le ch. I de la LF du 24 mars 2006 (RO 2006 3703; FF 2005 5285). Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
-[^83]: Abrogés par l’annexe ch. II 1 de la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^84]: Abrogé par l’annexe ch. II 1 de la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^85]: Actuellement: section 4a
-[^86]: Introduite par le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^87]: La mod. peut être consultée au RO 1998 1546.
-[^88]: ACF du 15 juin 1998
+[^74]: RS 235.1
+[^75]: Nouvelle teneur selon l’annexe 1 ch. II 1 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^76]: Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
+[^77]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^78]: Nouvelle teneur de la phrase selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^79]: RS 361
+[^80]: Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^81]: Abrogés par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
+[^82]: Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^83]: Introduit par le ch. I de la LF du 24 mars 2006 (RO 2006 3703; FF 2005 5285). Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^84]: Introduit par le ch. I de la LF du 24 mars 2006 (RO 2006 3703; FF 2005 5285). Nouvelle teneur selon le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^85]: RS 172.021
+[^86]: Introduit par le ch. I de la LF du 24 mars 2006 (RO 2006 3703; FF 2005 5285). Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er janv. 2010 (RO 2009 5091; FF 2007 6111).
+[^87]: Abrogés par l’annexe ch. II 1 de la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^88]: Abrogé par l’annexe ch. II 1 de la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^89]: Actuellement: section 4a
+[^90]: Introduite par le ch. I 1 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^91]: La mod. peut être consultée au RO 1998 1546.
+[^92]: ACF du 15 juin 1998
