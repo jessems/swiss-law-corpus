@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/796"
 title: "Ordonnance du 7 novembre 2018 sur les jeux d'argent (OJAr)"
 short: "OJAr"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-796-20210101-fr-xml-6.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/796/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2018-796-20230901-fr-xml-3.xml"
 format: "akn"
 ---
 
 935.511
 
-Ordonnance <br>sur les jeux d’argent
+Ordonnance<br>sur les jeux d’argent
 
 (OJAr)
 
-du 7 novembre 2018 (État le 1<sup>er</sup> janvier 2021)
+du 7 novembre 2018 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -196,7 +196,7 @@ La CFMJ peut autoriser une maison de jeu à collaborer avec une autre maison de 
 
 La CFMJ peut autoriser une maison de jeu à collaborer avec un exploitant de jeux de casino étranger pour le poker en ligne si la CFMJ peut exercer une surveillance suffisante sur le jeu et que la requérante démontre:
 
-- a. que l’exploitant étranger dispose des autorisations requises pour exploiter le jeu de poker en question dans l’Etat où il a son siège ou dans d’autres Etats;
+- a. que l’exploitant étranger dispose des autorisations requises pour exploiter le jeu de poker en question dans l’État où il a son siège ou dans d’autres États;
 - b. que l’exploitant étranger possède l’honorabilité et la compétence requises;
 - c. que les joueurs domiciliés ou résidant habituellement en Suisse jouent en ligne en utilisant leur compte joueur auprès de la requérante;
 - d. qu’elle a conclu avec l’exploitant étranger un contrat garantissant que le jeu peut être exploité de manière sûre et transparente;
@@ -204,7 +204,7 @@ La CFMJ peut autoriser une maison de jeu à collaborer avec un exploitant de jeu
 
 <sup>2</sup> La procédure de décompte utilisée pour la répartition du produit brut des jeux entre les maisons de jeu doit être approuvée par la CFMJ.
 
-<sup>3</sup> La collaboration ne peut en aucun cas être autorisée lorsque l’exploitant étranger a son siège dans un Etat figurant sur les listes des juridictions à haut risque et non coopératives du Groupe d’action financière (GAFI) ou faisant l’objet de sanctions internationales au sens de la loi du 22 mars 2002 sur les embargos[^2].
+<sup>3</sup> La collaboration ne peut en aucun cas être autorisée lorsque l’exploitant étranger a son siège dans un État figurant sur les listes des juridictions à haut risque et non coopératives du Groupe d’action financière (GAFI) ou faisant l’objet de sanctions internationales au sens de la loi du 22 mars 2002 sur les embargos[^2].
 
 <sup>4</sup> La requérante assume la même responsabilité vis-à-vis de la CFMJ et de ses joueurs que si elle exploitait le jeu elle-même.
 
@@ -330,7 +330,7 @@ L’autorité intercantonale peut autoriser un exploitant de jeux de grande enve
 
 L’autorité intercantonale peut autoriser un exploitant de loteries ou de paris sportifs à exploiter certains jeux de grande envergure en commun avec un exploitant étranger si elle peut exercer une surveillance suffisante sur le jeu considéré et que le requérant démontre que:
 
-- a. l’exploitant étranger dispose des autorisations requises pour exploiter le jeu dans l’Etat où il a son siège ou dans d’autres Etats;
+- a. l’exploitant étranger dispose des autorisations requises pour exploiter le jeu dans l’État où il a son siège ou dans d’autres États;
 - b. l’exploitant étranger jouit d’une bonne réputation;
 - c. le jeu, de par sa conception, ne présenterait pas le même attrait pour les joueurs si le requérant l’exploitait seul, notamment parce que ce jeu requiert le cumul des mises d’un nombre particulièrement élevé de personnes;
 - d. le jeu a une importance stratégique et économique pour le développement de l’offre de jeux;
@@ -338,7 +338,7 @@ L’autorité intercantonale peut autoriser un exploitant de loteries ou de pari
 - f. il a conclu avec l’exploitant étranger un contrat garantissant que le jeu peut être exploité de manière sûre et transparente;
 - g. l’exploitant étranger empêche les joueurs domiciliés ou résidant habituellement en Suisse d’accéder à l’offre de jeux non autorisée en Suisse qu’il propose.
 
-<sup>2</sup> La collaboration ne peut en aucun cas être autorisée lorsque l’exploitant étranger a son siège dans un Etat figurant sur les listes du GAFI ou faisant l’objet de sanctions internationales au sens de la loi du 22 mars 2002 sur les embargos[^3].
+<sup>2</sup> La collaboration ne peut en aucun cas être autorisée lorsque l’exploitant étranger a son siège dans un État figurant sur les listes du GAFI ou faisant l’objet de sanctions internationales au sens de la loi du 22 mars 2002 sur les embargos[^3].
 
 <sup>3</sup> Le requérant assume la même responsabilité vis-à-vis de l’autorité intercantonale et de ses joueurs que s’il exploitait le jeu lui-même.
 
@@ -806,7 +806,7 @@ Les données peuvent concerner:
 - c. les personnes qui participent aux compétitions sportives et leur personnel d’encadrement;
 - d. toute autre personne physique ou morale associée à l’organisation, à l’exploitation ou à la surveillance d’événements sportifs.
 
-<sup>3</sup> L’autorité intercantonale ne peut communiquer des données à une organisation ayant son siège à l’étranger que si la législation de l’État dans lequel elle a son siège dispose d’un niveau de protection adéquat selon l’art. 6 de la loi du 19 juin 1992 sur la protection des données[^6].
+<sup>3</sup> L’autorité intercantonale ne peut communiquer des données à une organisation ayant son siège à l’étranger que si la législation de l’État dans lequel elle a son siège dispose d’un niveau de protection adéquat selon l’art. 16, al. 1, de la loi fédérale du 25 septembre 2020 sur la protection des données[^6].[^7]
 
 ###### Art. 74 Communication à l’autorité intercantonale de données concernant la manipulation de compétitions sportives
 
@@ -816,7 +816,7 @@ Les organisations et autorités au sens de l’art. 73, al. 1, let. a, communiqu
 
 <sup>1</sup>
 
-Les autorités de poursuite pénale et les autorités judiciaires compétentes en cas d’infraction au sens de l’art. 25*a* de la loi du 17 juin 2011 sur l’encouragement du sport[^7] communiquent à l’autorité intercantonale les informations suivantes:
+Les autorités de poursuite pénale et les autorités judiciaires compétentes en cas d’infraction au sens de l’art. 25*a* de la loi du 17 juin 2011 sur l’encouragement du sport[^8] communiquent à l’autorité intercantonale les informations suivantes:
 
 - a. indications relatives au prévenu;
 - b. motif de l’ouverture de l’instruction pénale;
@@ -1005,7 +1005,7 @@ L’exploitant de jeux en ligne met à la disposition du joueur, de manière bie
 
 ###### Art. 92 Délai pour le blocage
 
-Les fournisseurs d’accès à Internet[^8] bloquent l’accès aux offres de jeu communiquées par la CFMJ et l’autorité intercantonale dans un délai maximal de cinq jours ouvrables.
+Les fournisseurs d’accès à Internet[^9] bloquent l’accès aux offres de jeu communiquées par la CFMJ et l’autorité intercantonale dans un délai maximal de cinq jours ouvrables.
 
 ###### Art. 93 Méthode de blocage
 
@@ -1081,7 +1081,7 @@ Elle peut notamment traiter les données personnelles suivantes, y compris les d
 
 <sup>3</sup> La CFMJ s’assure de la sécurité adéquate des données conservées sous forme électronique ou sous forme papier.
 
-<sup>4</sup> Passé le délai prévu à l’al. 1, la CFMJ s’assure de la destruction des données. Les dispositions de la loi du 26 juin 1998 sur l’archivage[^9] sont réservées.
+<sup>4</sup> Passé le délai prévu à l’al. 1, la CFMJ s’assure de la destruction des données. Les dispositions de la loi du 26 juin 1998 sur l’archivage[^10] sont réservées.
 
 ###### Art. 99 Registre
 
@@ -1095,7 +1095,7 @@ Sur demande dûment motivée, la CFMJ donne accès aux autorités sociales et sa
 
 La CFMJ peut conclure des conventions avec les cantons et avec l’autorité intercantonale afin de s’assurer le concours d’experts cantonaux, en particulier d’organes administratifs ou d’organes d’enquête cantonaux.
 
-## Section 2 Emoluments de la CFMJ
+## Section 2 Émoluments de la CFMJ
 
 ###### Art. 102 Calcul
 
@@ -1107,7 +1107,7 @@ Les émoluments sont calculés en fonction du temps investi et des connaissances
 
 <sup>2</sup> La CFMJ peut facturer des débours aux maisons de jeu en appliquant des tarifs uniformes.
 
-###### Art. 104 Emoluments pour investigations extraordinaires
+###### Art. 104 Émoluments pour investigations extraordinaires
 
 Lorsque la maison de jeu est elle-même à l’origine de l’investigation, la CFMJ peut percevoir des émoluments pour les procédures de surveillance qui exigent un travail de contrôle important et n’aboutissent pas à une décision.
 
@@ -1136,9 +1136,9 @@ La CFMJ peut percevoir des émoluments majorés de 50 % au plus pour des prestat
 
 <sup>3</sup> Durant la première année d’exploitation, la taxe de surveillance est calculée sur la base du produit brut des jeux inscrit au budget.
 
-###### Art. 108 Echéance, intérêts et prescription
+###### Art. 108 Échéance, intérêts et prescription
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments[^10] s’applique par analogie à l’échéance, aux intérêts et à la prescription.
+L’ordonnance générale du 8 septembre 2004 sur les émoluments[^11] s’applique par analogie à l’échéance, aux intérêts et à la prescription.
 
 ## Section 4 Autorité intercantonale de surveillance et d’exécution
 
@@ -1148,7 +1148,7 @@ Sur demande dûment motivée, l’autorité intercantonale donne accès aux auto
 
 ###### Art. 110 Lutte contre la manipulation de compétitions sportives
 
-<sup>1</sup> L’autorité intercantonale est désignée plateforme nationale au sens de l’art. 13 de la Convention du Conseil de l’Europe du 18 septembre 2014 sur la manipulation de compétitions sportives[^11].
+<sup>1</sup> L’autorité intercantonale est désignée plateforme nationale au sens de l’art. 13 de la Convention du Conseil de l’Europe du 18 septembre 2014 sur la manipulation de compétitions sportives[^12].
 
 <sup>2</sup> En sa qualité de centre d’information, elle reçoit les informations en lien avec la lutte contre les manipulations de compétitions sportives, notamment les informations relatives aux paris atypiques et suspects, les collecte, les traite et les transmet conformément à l’art. 73.
 
@@ -1287,7 +1287,7 @@ Pour permettre la vérification du produit brut des jeux en ligne, la maison de 
 
 <sup>2</sup> Un intérêt sur les montants à rembourser est accordé sur le trop-perçu d’acomptes et d’impôts à partir de la date d’exigibilité de l’impôt.
 
-<sup>3</sup> Les taux applicables à l’intérêt moratoire et à l’intérêt sur les montants à rembourser correspondent aux pourcentages fixés par le Département fédéral des finances sur la base des art. 162 à 164 de la loi du 14 décembre 1990 sur l’impôt direct[^12].
+<sup>3</sup> Les taux applicables à l’intérêt moratoire et à l’intérêt sur les montants à rembourser correspondent aux pourcentages fixés par le Département fédéral des finances sur la base des art. 162 à 164 de la loi du 14 décembre 1990 sur l’impôt direct[^13].
 
 ###### Art. 126 Taxation et perception de l’impôt cantonal (art. 123, al. 2, LJAr)
 
@@ -1315,11 +1315,11 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 ###### Art. 129 Exclusions régies par l’ancien droit
 
-Les personnes exclues en application de l’art. 22, al. 1, let. a et b, et 4, de la loi du 18 décembre 1998 sur les maisons de jeu (LMJ)[^13] qui figurent dans les registres des exclusions tenus par les maisons de jeu prévus à l’art. 22, al. 5, LMJ, figureront dans le registre des personnes exclues visées à l’art. 82 LJAr.
+Les personnes exclues en application de l’art. 22, al. 1, let. a et b, et 4, de la loi du 18 décembre 1998 sur les maisons de jeu (LMJ)[^14] qui figurent dans les registres des exclusions tenus par les maisons de jeu prévus à l’art. 22, al. 5, LMJ, figureront dans le registre des personnes exclues visées à l’art. 82 LJAr.
 
 ###### Art. 130 Automates de jeux qualifiés d’automates de jeux d’adresse selon l’ancien droit
 
-Les automates de jeux qualifiés d’automates de jeux d’adresse par décision exécutoire de la CFMJ en application de la LMJ[^14] sont considérés comme des jeux d’adresse exploités de manière automatisée au sens de la LJAr.
+Les automates de jeux qualifiés d’automates de jeux d’adresse par décision exécutoire de la CFMJ en application de la LMJ[^15] sont considérés comme des jeux d’adresse exploités de manière automatisée au sens de la LJAr.
 
 ###### Art. 131 Entrée en vigueur
 
@@ -1328,7 +1328,7 @@ Les automates de jeux qualifiés d’automates de jeux d’adresse par décision
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019, sous réserve de l’al. 2 et à l’exception des dispositions suivantes:
 
 - a. Les art. 92 à 95 entrent en vigueur le 1<sup>er</sup> juillet 2019;
-- b. Les art. 41*a* et 41*c* de l’annexe 2, ch. II 3, entrent en vigueur en même temps que les art. 11, al. 1, 16 al, 2<sup>bis</sup>, let. a<sup>bis</sup>, 20*a*, 38, al. 3 et 64, al. 1, let. d, de la modification du 28 septembre 2018[^15] de la loi du 13 octobre 1965 sur l’impôt anticipé[^16].
+- b. Les art. 41*a* et 41*c* de l’annexe 2, ch. II 3, entrent en vigueur en même temps que les art. 11, al. 1, 16 al, 2<sup>bis</sup>, let. a<sup>bis</sup>, 20*a*, 38, al. 3 et 64, al. 1, let. d, de la modification du 28 septembre 2018[^16] de la loi du 13 octobre 1965 sur l’impôt anticipé[^17].
 
 <sup>2</sup> Si les résultats de la votation du 10 juin 2018 sont validés après le 24 décembre 2018, la présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020, à l’exception des dispositions suivantes: les art. 41*a* et 41*c* de l’annexe 2, ch. II 3, entrent en vigueur en même temps que les art. 11, al. 1, 16 al, 2<sup>bis</sup>, let. a<sup>bis</sup>, 20*a*, 38, al. 3 et 64, al. 1, let. d, de la modification du 28 septembre 2018 de la loi du 13 octobre 1965 sur l’impôt anticipé.
 
@@ -1357,14 +1357,14 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 27 mai 1924 relative à la loi fédérale sur les loteries et les paris professionnels[^17];
-- 2. l’ordonnance du 24 septembre 2004 sur les maisons de jeu[^18].
+- 1. l’ordonnance du 27 mai 1924 relative à la loi fédérale sur les loteries et les paris professionnels[^18];
+- 2. l’ordonnance du 24 septembre 2004 sur les maisons de jeu[^19].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^19]
+…[^20]
 
 [^1]: RS 935.51
 [^2]: RS 946.231
@@ -1372,16 +1372,17 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^4]: www.fer.ch. Voir l’O du 21 novembre 2012 sur les normes comptables reconnues (RS 221.432).
 [^5]: RS 946.512
 [^6]: RS 235.1
-[^7]: RS 415.0
-[^8]: Nouvelle expression selon l’annexe ch. 1 de l’O du 18 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 6183). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^9]: RS 152.1
-[^10]: RS 172.041.1
-[^11]: RS 0.415.4
-[^12]: RS 642.11
-[^13]: [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]
+[^7]: Nouvelle teneur selon l’annexe 2 ch. II 134 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^8]: RS 415.0
+[^9]: Nouvelle expression selon l’annexe ch. 1 de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^10]: RS 152.1
+[^11]: RS 172.041.1
+[^12]: RS 0.415.4
+[^13]: RS 642.11
 [^14]: [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]
-[^15]: FF 2018 6093
-[^16]: RS 642.21
-[^17]: [RS 10 258; RO 1948 1161 art. 1, 1997 2779 ch. II 63, 2006 4705 ch. II 105, 2007 4477 ch. IV 79, 2011 4913 art. 4]
-[^18]: [RO 2004 4395, 2007 3989 annexe ch. II 9 4477 ch. IV 80, 2009 5037, 2010 5545, 2015 4019 annexe ch. 4, 2017 27]
-[^19]: Les mod. peuvent être consultées au RO 2018 5155.
+[^15]: [RO 2000 677, 2006 2197 annexe ch. 133 5599 ch. I 15. RO 2018 5103 annexe ch. I 2]
+[^16]: FF 2018 6093
+[^17]: RS 642.21
+[^18]: [RS 10 258; RO 1948 1161 art. 1, 1997 2779 ch. II 63, 2006 4705 ch. II 105, 2007 4477 ch. IV 79, 2011 4913 art. 4]
+[^19]: [RO 2004 4395, 2007 3989 annexe ch. II 9 4477 ch. IV 80, 2009 5037, 2010 5545, 2015 4019 annexe ch. 4, 2017 27]
+[^20]: Les mod. peuvent être consultées au RO 2018 5155.
