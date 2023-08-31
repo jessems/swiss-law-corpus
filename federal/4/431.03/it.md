@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/705"
 title: "Legge federale del 18 giugno 2010 sul numero d'identificazione delle imprese (LIDI)"
 short: "LIDI"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-705-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2010-705-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul numero d’identificazione delle imprese
 
 (LIDI)
 
-del 18 giugno 2010 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 18 giugno 2010 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -58,10 +58,10 @@ Ai sensi della presente legge s’intende per:
   - 7. le unità amministrative della Confederazione, dei Cantoni e dei Comuni che devono essere identificate a causa dei loro compiti amministrativi o per motivi statistici,
   - 8. tutte le istituzioni che svolgono compiti di diritto pubblico,
   - 9. le associazioni e le fondazioni non soggette all’IVA e non iscritte nel registro di commercio che versano contributi AVS;
-- d. *servizi IDI:* unità amministrative di Confederazione, Cantoni e Comuni, enti di diritto pubblico nonché istituzioni private con compiti di diritto pubblico, che gestiscono raccolte di dati sulle unità IDI in considerazione della loro attività economica;
+- d.[^4] *servizi IDI:*unità amministrative di Confederazione, Cantoni e Comuni, enti di diritto pubblico nonché istituzioni private con compiti di diritto pubblico, che gestiscono banche dati sulle unità IDI in considerazione della loro attività economica;
 - e. *numero amministrativo:* numero per l’identificazione di unità amministrative che non sono considerate unità IDI ma che devono essere identificate da determinati servizi IDI in adempimento dei loro compiti;
 - f. *registro IDI:*registro centrale in cui sono iscritte tutte le unità IDI e le unità amministrative;
-- g.[^4] *LEI:* numero unico non significante secondo le raccomandazioni del «Global Legal Entity Identifier System» (GLEIS) che identifica un’unità IDI e le unità da essa gestite, ad esempio fondi e filiali, in modo univoco a livello internazionale.
+- g.[^5] *LEI:* numero unico non significante secondo le raccomandazioni del «Global Legal Entity Identifier System» (GLEIS) che identifica un’unità IDI e le unità da essa gestite, ad esempio fondi e filiali, in modo univoco a livello internazionale.
 
 <sup>2</sup> Il Consiglio federale precisa ulteriormente le unità IDI e i servizi IDI.
 
@@ -82,7 +82,7 @@ Ai sensi della presente legge s’intende per:
 I servizi IDI sono tenuti a:
 
 - a. riconoscere l’IDI quale identificatore;
-- b. gestirlo nelle loro raccolte di dati;
+- b.[^6] utilizzarlo nelle loro banche dati;
 - c. utilizzarlo nello scambio di dati tra di loro e con le unità IDI.
 
 <sup>2</sup> Il Consiglio federale determina i servizi IDI tenuti a riconoscere l’IDI unicamente quale identificatore.
@@ -103,7 +103,7 @@ Il registro IDI contiene i dati relativi alle seguenti caratteristiche delle uni
   - 2. nome, ditta o designazione e indirizzo,
   - 3. status dell’iscrizione nel registro di commercio,
   - 4. status dell’iscrizione nel registro IVA con inizio e fine dell’assoggettamento all’IVA,
-  - 5.[^5] LEI associato all’unità IDI e status dell’iscrizione nel registro della fondazione «Global Legal Entity Identifier Foundation» (registro GLEIF);
+  - 5.[^7] LEI associato all’unità IDI e status dell’iscrizione nel registro della fondazione «Global Legal Entity Identifier Foundation» (registro GLEIF);
 - b. *caratteristiche addizionali:* dati per la distinzione più precisa dell’unità IDI, in particolare designazione dettagliata dell’unità IDI e informazioni sull’attività economica;
 - c. *caratteristiche del sistema:* dati tecnico-organizzativi necessari per la gestione del registro IDI, in particolare la data d’iscrizione nel registro IDI.
 
@@ -111,13 +111,13 @@ Il registro IDI contiene i dati relativi alle seguenti caratteristiche delle uni
 
 <sup>4</sup> Il Consiglio federale designa le caratteristiche addizionali e le caratteristiche del sistema delle unità IDI.
 
-###### Art. 6a[^6] Identificatore personale nel registro IDI
+###### Art. 6a[^8] Identificatore personale nel registro IDI
 
 L’UST può comunicare il numero AVS ai servizi IDI autorizzati a utilizzare sistematicamente il numero AVS, se questo è necessario per identificare la persona in-teressata nel registro IDI.
 
 ###### Art. 7 Effetto giuridico dell’IDI
 
-L’IDI non ha alcun effetto giuridico ai sensi della legge federale del 19 dicembre 2003[^7] sulla firma elettronica.
+L’IDI non ha alcun effetto giuridico ai sensi della legge federale del 19 dicembre 2003[^9] sulla firma elettronica.
 
 ###### Art. 8 Acquisizione, aggiornamento e utilizzo dei dati IDI
 
@@ -125,7 +125,7 @@ L’IDI non ha alcun effetto giuridico ai sensi della legge federale del 19 dice
 
 L’UST acquisisce i dati IDI delle unità IDI:
 
-- a. inizialmente, traendoli dal Registro delle imprese e degli stabilimenti conformemente all’articolo 10 capoverso 3 della legge del 9 ottobre 1992[^8] sulla statistica federale;
+- a. inizialmente, traendoli dal Registro delle imprese e degli stabilimenti conformemente all’articolo 10 capoverso 3 della legge del 9 ottobre 1992[^10] sulla statistica federale;
 - b. successivamente, dalle informazioni notificate dai servizi IDI.
 
 <sup>2</sup> Esso aggiorna costantemente i dati IDI delle unità IDI e rende gli aggiornamenti accessibili in maniera adeguata ai servizi IDI.
@@ -156,7 +156,7 @@ I servizi IDI notificano all’UST:
 
 <sup>3</sup> Il Consiglio federale disciplina le modalità di attribuzione e utilizzo dei numeri amministrativi nonché le caratteristiche necessarie per l’identificazione delle unità amministrative.
 
-# Sezione 2a:[^9] LEI
+# Sezione 2a:[^11] LEI
 
 ###### Art. 10a Attribuzione del LEI
 
@@ -184,13 +184,13 @@ L’UST comunica alla GLEIF i dati necessari per l’iscrizione nel registro GLE
 
 <sup>2</sup> Il Consiglio federale può rendere pubblicamente accessibile per interrogazioni collettive l’IDI senza ulteriori caratteristiche. Esso disciplina le modalità di consultazione.
 
-<sup>3</sup> I dati relativi alle caratteristiche di base di un’unità IDI sono pubblicati unicamente previa autorizzazione da parte di quest’ultima, a meno che un’altra disposizione della legge federale non ne prescriva la pubblicazione. Sino a quando non sia abrogata la legge del 18 dicembre 2020[^10] sulle fideiussioni solidali COVID-19, l’UST pubblica in Internet i dati relativi alle caratteristiche di base di tutte le unità IDI senza la loro autorizzazione.[^11]
+<sup>3</sup> I dati relativi alle caratteristiche di base di un’unità IDI sono pubblicati unicamente previa autorizzazione da parte di quest’ultima, a meno che un’altra disposizione della legge federale non ne prescriva la pubblicazione. Sino a quando non sia abrogata la legge del 18 dicembre 2020[^12] sulle fideiussioni solidali COVID-19, l’UST pubblica in Internet i dati relativi alle caratteristiche di base di tutte le unità IDI senza la loro autorizzazione.[^13]
 
 <sup>4</sup> I dati relativi alle caratteristiche addizionali sono resi accessibili unicamente ai servizi IDI.
 
 <sup>5</sup> I dati relativi alle caratteristiche del sistema sono accessibili unicamente all’UST.
 
-<sup>6</sup> Il numero AVS[^12] non è pubblico.[^13]
+<sup>6</sup> Il numero AVS[^14] non è pubblico.[^15]
 
 ###### Art. 12 Cancellazione dei dati IDI
 
@@ -250,7 +250,7 @@ Ciascun Cantone designa un servizio che funge da servizio di coordinamento nei c
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2011[^14]
+Data dell’entrata in vigore: 1° gennaio 2011[^16]
 
 Allegato
 
@@ -258,20 +258,24 @@ Allegato
 
 # Modifica del diritto vigente
 
-…[^15]
+Le leggi qui appresso sono modificate come segue:
+
+…[^17]
 
 [^1]: RS 101
 [^2]: FF 2009 6817
 [^3]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 15 ott. 2017 (RU 2017 5155; FF 2017 1).
-[^4]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 15 ott. 2017 (RU 2017 5155; FF 2017 1).
-[^5]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 15 ott. 2017 (RU 2017 5155; FF 2017 1).
-[^6]: Introdotto dall’all. n. 3 della LF del 30 set. 2016 (RU 2017 3575; FF 2015 2161). Nuovo testo giusta l’all. n. 12 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^7]: [RU 2004 5085, 2008 3437 n. II 55. RU 2016 4651 n. I all.]. Vedi ora la LF del 18 mar. 2016 sui servizi di certificazione nel campo della firma elettronica e di altre applicazioni di certificati digitalidel (RS 943.03).
-[^8]: RS 431.01
-[^9]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 15 ott. 2017 (RU 2017 5155; FF 2017 1).
-[^10]: RS 951.26
-[^11]: Per. introdotto dall’art. 28 n. 1 della L del 18 dic. 2020 sulle fideiussioni COVID-19, in vigore dal 19 dic. 2020 al 31 dic. 2032 (RU 2020 5831; FF 2020 7427 7713).
-[^12]: Nuova espressione giusta l’all. n. 12 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^13]: Introdotto dall’all. n. 3 della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
-[^14]: DCF del 27 ott. 2010.
-[^15]: Le mod. possono essere consultate alla RU 2010 4989.
+[^4]: Nuovo testo giusta l’all. 1 n. II 36 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^5]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 15 ott. 2017 (RU 2017 5155; FF 2017 1).
+[^6]: Nuovo testo giusta l’all. 1 n. II 36 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^7]: Introdotto dal n. I della LF del 16 giu. 2017, in vigore dal 15 ott. 2017 (RU 2017 5155; FF 2017 1).
+[^8]: Introdotto dall’all. n. 3 della LF del 30 set. 2016 (RU 2017 3575; FF 2015 2161). Nuovo testo giusta l’all. n. 12 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^9]: [RU 2004 5085, 2008 3437 n. II 55. RU 2016 4651 n. I all.]. Vedi ora la LF del 18 mar. 2016 sui servizi di certificazione nel campo della firma elettronica e di altre applicazioni di certificati digitalidel (RS 943.03).
+[^10]: RS 431.01
+[^11]: Introdotta dal n. I della LF del 16 giu. 2017, in vigore dal 15 ott. 2017 (RU 2017 5155; FF 2017 1).
+[^12]: RS 951.26
+[^13]: Per. introdotto dall’art. 28 n. 1 della L del 18 dic. 2020 sulle fideiussioni COVID-19, in vigore dal 19 dic. 2020 al 31 dic. 2032 (RU 2020 5831; FF 2020 7427 7713).
+[^14]: Nuova espressione giusta l’all. n. 12 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^15]: Introdotto dall’all. n. 3 della LF del 30 set. 2016, in vigore dal 1° gen. 2018 (RU 2017 3575; FF 2015 2161).
+[^16]: DCF del 27 ott. 2010.
+[^17]: Le mod. possono essere consultate alla RU 2010 4989.

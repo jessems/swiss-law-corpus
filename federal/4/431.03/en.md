@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/705"
 title: "Federal Act of 18 June 2010 on the Unique Business Identification Number (BINA)"
 short: "BINA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2010-705-20220101-en-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2010-705-20230901-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Federal Act <br>on the Unique Business Identification Number
 
 (BINA)
 
-of 18 June 2010 (Status as of 1 January 2022)
+of 18 June 2010 (Status as of 1 September 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
-on the basis of articles 59 para. 4, 61 para. 4, 65 para. 2, 77 para. 2, <br>80 paras 1 and 2, 95 para. 1, 104 para. 1, 112 para. 1, 113 para. 1, 114 para. 1, 116 paras 2 and 3, 117 para. 1, 118 para. 2 let. a and b, <br>122 para. 1 and 130 para. 1 of the Federal Constitution[^1], <br>having considered the Dispatch of the Federal Council of 28 October 2009[^2],
+on the basis of Articles 59 paragraph 4, 61 paragraph 4, 65 paragraph 2, 77 paragraph 2, 80 paragraphs 1 and 2, 95 paragraph 1, 104 paragraph 1, 112 paragraph 1, 113 paragraph 1, 114 paragraph 1, 116 paras 2 and 3, 117 paragraph 1, 118 paragraph 2 letters a and b, 122 paragraph 1 and 130 paragraph 1 of the Federal Constitution[^1], <br>and having considered the Dispatch of the Federal Council of 28 October 2009[^2],
 
 decrees:
 
@@ -30,7 +30,7 @@ decrees:
 
 ###### Art. 1 Purpose
 
-With a Unique Business Identification Number (UID), enterprises can be clearly identified so that information can be exchanged simply and safely within administrative and statistical processes.
+With a Unique Business Identification Number (UID), businesses can be clearly identified so that information can be exchanged simply and safely within administrative and statistical processes.
 
 ###### Art. 2 Object
 
@@ -60,22 +60,22 @@ In this Act:
   - 7. administrative units of the Confederation, cantons and communes that need to be identified due to their administrative duties or for statistical reasons,
   - 8. all institutions that are charged with the execution of public law duties;
   - 9. associations and foundations that are neither subject to VAT nor registered in the commercial register but pay OASI contributions;
-- d. *UID services:* Administrative entities of the Confederation, cantons and communes, institutions of public law and private institutions charged with public law duties that keep data collections on UID entities due to their economy activity;
-- e. *Administrative number:*Number to identify administrative entities that are not considered UID entities but need to be identified, however, by certain UID services for the fulfilment of duties;
+- d.[^4] *UID services:* Administrative entities of the Confederation, cantons and communes, institutions of public law and private institutions charged with public law duties that keep databases on UID entities due to their economic activity;
+- e. *administrative number:*Number to identify administrative entities that are not considered UID entities but need to be identified, however, by certain UID services for the fulfilment of duties;
 - f. *UID register:* central register of all UID entities and administrative entities;
-- g.[^4] *LEI:*a uniform, non-speaking number pursuant to the requirements of the «Global Legal Entity Identifier System» (GLEIS) that clearly identifies on an international level a UID entity and legal entities that manage these such as funds or subsidiaries.
+- g.[^5] *LEI:*a uniform, non-speaking number pursuant to the requirements of the «Global Legal Entity Identifier System» (GLEIS) that clearly identifies on an international level a UID entity and legal entities that manage these such as funds or subsidiaries.
 
-<sup>2</sup> The Federal Council describes the UID entities and the UID services in further detail.
+<sup>2</sup> The Federal Council shall describe the UID entities and the UID services in further detail.
 
 # Section 2 UID, UID Register and Administrative Number
 
 ###### Art. 4 Allocation of the UID
 
-<sup>1</sup> The Federal Statistical Office (FSO) allocates every UID entity a unique UID free of charge.
+<sup>1</sup> The Federal Statistical Office (FSO) shall allocate every UID entity a unique UID free of charge.
 
 <sup>2</sup> Each UID is only allocated once.
 
-<sup>3</sup> The UID is allocated when the responsible UID service has communicated to the FSO the attributes pursuant to Article 9 para. 1 let. a.
+<sup>3</sup> The UID is allocated when the responsible UID service has communicated to the FSO the attributes pursuant to Article 9 paragraph 1 letter a.
 
 ###### Art. 5 Use of the UID
 
@@ -84,7 +84,7 @@ In this Act:
 The UID services have the following obligations:
 
 - a. to recognise the UID as an identifier;
-- b. record the UID in their data collections;
+- b.[^6] to use the UID in their databases;
 - c. to use the UID in their exchanges with each other and with the UID entities.
 
 <sup>2</sup> The Federal Council designates the UID services that only need to recognise the UID as an identifier.
@@ -105,7 +105,7 @@ The UID register contains data concerning the following key data of the UID enti
   - 2. Name, company name or designation and address,
   - 3. Status of entry in the commercial register,
   - 4. Status of the entry in the VAT register with the start and end date of the obligation to pay VAT,
-  - 5.[^5] LEI for a UID entity and status of the entry in the «Global Legal Entity Identifier Foundation» register (GLEIF register);
+  - 5.[^7] LEI for a UID entity and status of the entry in the «Global Legal Entity Identifier Foundation» register (GLEIF register);
 - b. *Additional data:* Data serving to distinguish the UID entity more specifically, notably a more detailed designation of the UID entity and information about its economic activity;
 - c. *System data:* technical or organisational data that are required to maintain the UID register, particularly the date of entry in the UID register.
 
@@ -113,21 +113,21 @@ The UID register contains data concerning the following key data of the UID enti
 
 <sup>4</sup> The Federal Council designates the additional data and system data of the UID entities.
 
-###### Art. 6a[^6] Identifier in the UID register
+###### Art. 6a[^8] Identifier in the UID register
 
 The FSO may disclose the OASI number to the UID services that are also authorised to use it systematically if this is necessary to identify the person concerned in the register.
 
 ###### Art. 7 Legal effect of the UID
 
-The UID has no legal effect pursuant to the Federal Act of 19 December 2003[^7] on electronic signatures.
+The UID has no legal effect pursuant to the Federal Act of 19 December 2003[^9] on electronic signatures.
 
 ###### Art. 8 Procurement, updating and use of the UID data
 
 <sup>1</sup>
 
-The FSO obtains the UID data from the UID entities:
+The FSO shall obtain the UID data from the UID entities:
 
-- a. for the first time from the Business and Enterprise Register pursuant to Article 10 para. 3 of the Federal Statistics Act of 9 October 1992[^8];
+- a. for the first time from the Business and Enterprise Register pursuant to Article 10 paragraph 3 of the Federal Statistics Act of 9 October 1992[^10];
 - b. on a continuing basis from the information from the UID services.
 
 <sup>2</sup> It updates the UID data from the UID entities on a continuing basis and makes updates available to the UID services in a suitable form.
@@ -144,7 +144,7 @@ The UID services shall disclose to the FSO:
 - b. all changes and rectifications to UID data;
 - c. the termination of a UID entity’s economic activity.
 
-<sup>2</sup> UID services pursuant to Article 5 para. 2 may communicate this information voluntarily.
+<sup>2</sup> UID services pursuant to Article 5 paragraph 2 may communicate this information voluntarily.
 
 <sup>3</sup> The data are taken from the commercial register in unchanged form.
 
@@ -158,7 +158,7 @@ The UID services shall disclose to the FSO:
 
 <sup>3</sup> The Federal Council regulates the allocation and use of the administrative numbers and designates the attributes required to identify the administrative entities.
 
-# Section 2a[^9] LEI
+# Section 2a[^11] LEI
 
 ###### Art. 10a Allocation of the LEI
 
@@ -186,13 +186,13 @@ The FSO discloses to the GLEIF the data required for registration in the GLEIF r
 
 <sup>2</sup> The Federal Council may make the UID accessible to the public for batch requests without further attributes. It regulates the terms of the request.
 
-<sup>3</sup> Data relating to the key data of a UID entity are only published with its consent unless another federal law requires publication. Until the COVID-19 Financial Guarantees Act of 18 December 2020[^10] ceases to apply, the FSO shall publish the data on the key data of all UID entities on the internet without their consent.[^11]
+<sup>3</sup> Data relating to the key data of a UID entity are only published with its consent unless another federal law requires publication. Until the COVID-19 Financial Guarantees Act of 18 December 2020[^12] ceases to apply, the FSO shall publish the data on the key data of all UID entities on the internet without their consent.[^13]
 
 <sup>4</sup> Data relating to the additional data may only be made accessible to the UID services.
 
 <sup>5</sup> Data relating to the system data are only accessible to the FSO.
 
-<sup>6</sup> The OASI number[^12] is not public.[^13]
+<sup>6</sup> The OASI number[^14] is not public.[^15]
 
 ###### Art. 12 Deletion of the UID data
 
@@ -224,9 +224,9 @@ The amendment to the previous legislation is regulated in the annex.
 
 ###### Art. 17 Transitional provisions concerning deadlines
 
-<sup>1</sup> The UID services are bound to use the UID within five years of the enactment of this law pursuant to Article 5 para. 1 or 2 and to report the UID data to the FSO pursuant to Article 9 para. 1.
+<sup>1</sup> The UID services are bound to use the UID within five years of the enactment of this law pursuant to Article 5 paragraph 1 or 2 and to report the UID data to the FSO pursuant to Article 9 paragraph 1.
 
-<sup>2</sup> The Federal Council designates the UID services that already need to fulfil their duties pursuant to para. 1 within three years of the enactment of this law.
+<sup>2</sup> The Federal Council designates the UID services that already need to fulfil their duties pursuant to paragraph 1 within three years of the enactment of this law.
 
 <sup>3</sup> Five years following the enactment of this law at the latest, the UID shall replace all other identification numbers previously used for UID entities in communication between UID services and UID entities. In exceptional cases, the Federal Council may extend the deadlines.
 
@@ -252,7 +252,7 @@ Each canton designates a service that acts as a coordination service vis-à-vis 
 
 <sup>2</sup> The Federal Council determines the commencement date.
 
-Commencement date: 1 January 2011[^14]
+Commencement date: 1 January 2011[^16]
 
 Annex
 
@@ -262,20 +262,22 @@ Annex
 
 The federal laws below are modified as follows:
 
-...[^15]
+...[^17]
 
 [^1]: SR 101
 [^2]: BBl 2009 7855
 [^3]: Inserted by No I of the FA of 16 June 2017, in force since 15 Oct. 2017 (AS 2017 5155; BBl 2017 1).
-[^4]: Inserted by No I of the FA of 16 June 2017, in force since 15 Oct. 2017 (AS 2017 5155; BBl 2017 1).
+[^4]: Amended by Annex 1 No II 36 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^5]: Inserted by No I of the FA of 16 June 2017, in force since 15 Oct. 2017 (AS 2017 5155; BBl 2017 1).
-[^6]: Inserted by Annex No 3 of the FA of 30 Sept. 2016 (AS 2017 3575; BBl 2015 2615). Amended by Annex No 12 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), in force since 1 Jan. 2022 (AS 2021 758; BBl 2019 7359).
-[^7]: [AS 2004 5085, 2008 3437 No II 55. AS 2016 4651 Annex No I]. See now: FA of 18 March 2016 (SR 943.03).
-[^8]: SR 431.01
-[^9]: Inserted by No I of the FA of 16 June 2017, in force since 15 Oct. 2017 (AS 2017 5155; BBl 2017 1).
-[^10]: SR 951.26
-[^11]: Second sentence inserted by Art. 28 No 1 of the COVID-19 Financial Guarantees Act of 18 Dec. 2020, in force from 19 Dec. 2020 to 31 Dec. 2032 (AS 2020 5831; BBl 2020 8477 8819).
-[^12]: Term in accordance with Annex No 12 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), in force since 1 Jan. 2022 (AS 2021 758; BBl 2019 7359).
-[^13]: Inserted by Annex No 3 of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
-[^14]: FCD of 27 Oct. 2010.
-[^15]: The amendments may be consulted under AS 2010 4989.
+[^6]: Amended by Annex 1 No II 36 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^7]: Inserted by No I of the FA of 16 June 2017, in force since 15 Oct. 2017 (AS 2017 5155; BBl 2017 1).
+[^8]: Inserted by Annex No 3 of the FA of 30 Sept. 2016 (AS 2017 3575; BBl 2015 2615). Amended by Annex No 12 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), in force since 1 Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^9]: [AS 2004 5085, 2008 3437 No II 55. AS 2016 4651 Annex No I]. See now: FA of 18 March 2016 (SR 943.03).
+[^10]: SR 431.01
+[^11]: Inserted by No I of the FA of 16 June 2017, in force since 15 Oct. 2017 (AS 2017 5155; BBl 2017 1).
+[^12]: SR 951.26
+[^13]: Second sentence inserted by Art. 28 No 1 of the COVID-19 Financial Guarantees Act of 18 Dec. 2020, in force from 19 Dec. 2020 to 31 Dec. 2032 (AS 2020 5831; BBl 2020 8477 8819).
+[^14]: Term in accordance with Annex No 12 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), in force since 1 Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^15]: Inserted by Annex No 3 of the FA of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^16]: FCD of 27 Oct. 2010.
+[^17]: The amendments may be consulted under AS 2010 4989.
