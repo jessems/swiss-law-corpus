@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.16"
 title: "Rechtsetzungsverordnung"
 lang: "de"
-version: "2022-11-01"
-source: "https://zh.odat.ch/cc/172.16-118.html"
+version: "2023-09-01"
+source: "https://zh.odat.ch/cc/172.16-122.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22671"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,11 +18,11 @@ Der Regierungsrat beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Gegenstand und Zweck
+###### § 1[^3] Gegenstand und Zweck
 
-<sup>1</sup> Diese Verordnung regelt den Gesetzgebungsdienst sowie das Vorverfahren der kantonalen Rechtsetzung.
+<sup>1</sup> Diese Verordnung regelt den Gesetzgebungsdienst, die Redaktionskommission und das Vorverfahren der kantonalen Rechtsetzung.
 
-<sup>2</sup> Der Gesetzgebungsdienst fördert die Qualität und die Einheitlichkeit der kantonalen Rechtsetzung.
+<sup>2</sup> Der Gesetzgebungsdienst und die Redaktionskommission fördern die Qualität und die Einheitlichkeit der kantonalen Rechtsetzung.
 
 ###### § 2 Geltungsbereich
 
@@ -62,7 +62,7 @@ Die Direktion der Justiz und des Innern führt den Gesetzgebungsdienst.
 - d. Übereinstimmung mit höherrangigem Recht,
 - e. Auswirkungen auf die bestehende Rechtsordnung.
 
-###### § 7a[^3] Verfahren – a. Gesetzgebungsdienst
+###### § 7a[^4] Verfahren – a. Gesetzgebungsdienst
 
 <sup>1</sup> Die für die Antragstellung zuständige Direktion übermittelt den Erlassentwurf rechtzeitig dem Gesetzgebungsdienst zur Prüfung.
 
@@ -78,7 +78,7 @@ Die Direktion der Justiz und des Innern führt den Gesetzgebungsdienst.
 
 <sup>3</sup> Eine Vertretung des Gesetzgebungsdienstes und der zuständigen Direktion nehmen mit beratender Stimme teil.
 
-# III. Das Rechtsetzungsverfahren[^3]
+# III. Das Rechtsetzungsverfahren[^4]
 
 ###### § 9 Rechtsänderungen von besonderer Tragweite – 1. Qualifizierung und Planung
 
@@ -100,15 +100,18 @@ Die Direktion der Justiz und des Innern führt den Gesetzgebungsdienst.
 
 Der Regierungsrat verabschiedet das Konzept und beauftragt die federführende Verwaltungsstelle mit der Ausarbeitung eines Erlassentwurfs.
 
-###### § 12 Vernehmlassung – 1. Zweck
+###### § 12[^3] Vernehmlassung – 1. Zweck
 
 <sup>1</sup> Mit der Vernehmlassung wird betroffenen Behörden, Verbänden, Körperschaften und anderen Organisationen Gelegenheit gegeben, sich zu einem Erlassentwurf zu äussern.
 
 <sup>2</sup> Eine Vernehmlassung wird insbesondere dann durchgeführt, wenn
 
 - a. es sich um eine Rechtsänderung von besonderer Tragweite handelt,
-- b. Körperschaften, Behörden, Verbände oder andere Organisationen in ihren Interessen wesentlich betroffen sind oder
-- c. der Erlass in erheblichem Masse ausserhalb der kantonalen Verwaltung vollzogen wird.
+- b. die Gemeindeautonomie betroffen ist,
+- c. Körperschaften, Behörden, Verbände oder andere Organisationen in ihren Interessen wesentlich betroffen sind oder
+- d. der Erlass in erheblichem Masse ausserhalb der kantonalen Verwaltung vollzogen wird.
+
+<sup>3</sup> Ist die Gemeindeautonomie betroffen, wird allen Gemeinden Gelegenheit gegeben, sich zu äussern.
 
 ###### § 13 2. Zuständigkeit und Verfahren
 
@@ -148,4 +151,5 @@ Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
 [^1]: Fassung gemäss RRB vom 13. Juli 2022 (OS 77, 422; ABl 2022-07-22). In Kraft seit 1. November 2022.
 [^2]: OS 56, 391.
-[^3]: Eingefügt durch RRB vom 13. Juli 2022 (OS 77, 422; ABl 2022-07-22). In Kraft seit 1. November 2022.
+[^3]: Fassung gemäss RRB vom 31. Mai 2023 (OS 78, 305; ABl 2023-06-09). In Kraft seit 1. September 2023.
+[^4]: Eingefügt durch RRB vom 13. Juli 2022 (OS 77, 422; ABl 2022-07-22). In Kraft seit 1. November 2022.
