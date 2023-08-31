@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/32"
 title: "Verordnung vom 15. November 2017 über die Überwachung des Post- und Fernmeldeverkehrs (VÜPF)"
 short: "VÜPF"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2018-32-20220601-de-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/32/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-32-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Überwachung des Post- und Fernmeldeverkehrs
 
 (VÜPF)
 
-vom 15. November 2017 (Stand am 1. Juni 2022)
+vom 15. November 2017 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -96,7 +96,7 @@ Der Dienst ÜPF führt auf Ersuchen der anordnenden Behörde eine automatisierte
 
 <sup>1</sup> Der Dienst ÜPF zeichnet zu Beweiszwecken die im Zusammenhang mit der Erfüllung seiner Aufgaben geführten Telefonate auf.
 
-<sup>2</sup> Allfällige Auswertungen der Aufzeichnungen werden durch die Datenschutzbeauftragte oder den Datenschutzbeauftragten des Dienstes ÜPF vorgenommen.
+<sup>2</sup> Allfällige Auswertungen der Aufzeichnungen werden durch die Datenschutzberaterin oder den Datenschutzberater des Dienstes ÜPF vorgenommen.[^6]
 
 <sup>3</sup> Die aufgezeichneten Telefonate werden zwei Jahre durch den Dienst ÜPF aufbewahrt und sind anschliessend zu vernichten.
 
@@ -119,7 +119,7 @@ Die Akte besteht aus allen Unterlagen zum betreffenden Fall, insbesondere:
 - i. den besonderen angeordneten Schutzmassnahmen;
 - j. den Rechnungsunterlagen.
 
-<sup>3</sup> Die Überwachungsdaten werden gemäss Artikel 11 BÜPF aufbewahrt und gemäss Artikel 14 der Verordnung vom 15. November 2017[^6] über das Verarbeitungssystem für die Überwachung des Post- und Fernmeldeverkehrs (VVS-ÜPF) vernichtet.
+<sup>3</sup> Die Überwachungsdaten werden gemäss Artikel 11 BÜPF aufbewahrt und gemäss Artikel 14 der Verordnung vom 15. November 2017[^7] über das Verarbeitungssystem für die Überwachung des Post- und Fernmeldeverkehrs (VVS-ÜPF) vernichtet.
 
 ## 3. Abschnitt: Arbeitszeiten und Pikett-Regelung
 
@@ -139,7 +139,7 @@ Ausserhalb der Normalarbeitszeiten und an den Feiertagen stellt der Dienst ÜPF 
 - b. die Beauftragung der Aktivierung von Echtzeitüberwachungen gemäss den Artikeln 54–59;
 - c. die Beauftragung der Durchführung von als dringend erklärten rückwirkenden Überwachungen gemäss den Artikeln 60–63, 65 und 66;
 - d. die Beauftragung von Notsuchen und Fahndungen gemäss den Artikeln 67 und 68, ausgenommen die Netzabdeckungsanalyse in Vorbereitung eines Antennensuchlaufs gemäss Artikel 64;
-- d<sup>bis</sup>.[^7] die Beauftragung von Mobilfunklokalisierungen terroristischer Gefährderinnen und Gefährder gemäss Artikel 68*a*;
+- d<sup>bis</sup>.[^8] die Beauftragung von Mobilfunklokalisierungen terroristischer Gefährderinnen und Gefährder gemäss Artikel 68*a*;
 - e. die Störungsbehebung.
 
 <sup>2</sup> Die FDA, ausser jenen mit reduzierten Überwachungspflichten gemäss Artikel 51, sowie die Anbieterinnen abgeleiteter Kommunikationsdienste mit weitergehenden Überwachungspflichten gemäss Artikel 52 müssen in der Lage sein, den Dienst ÜPF so zu unterstützen, dass dieser die Leistungen gemäss Absatz 1 jederzeit erbringen kann. Sie müssen für den Dienst ÜPF jederzeit erreichbar sein.
@@ -159,7 +159,7 @@ Der Dienst ÜPF veröffentlicht jährlich eine Statistik über die im abgelaufen
 - c. der Auskünfte;
 - d. der Notsuchen;
 - e. der Fahndungen;
-- f.[^8] der Mobilfunklokalisierungen terroristischer Gefährderinnen und Gefährder.
+- f.[^9] der Mobilfunklokalisierungen terroristischer Gefährderinnen und Gefährder.
 
 <sup>2</sup>
 
@@ -167,7 +167,7 @@ Aus der Statistik gemäss Absatz 1 sind ersichtlich:
 
 - a. die Art des Deliktes;
 - b. der Kanton, aus welchem die anordnende Behörde stammt, beziehungsweise die anordnende Behörde des Bundes oder bei Notsuchen auch eine Behörde des Fürstentums Liechtenstein, beziehungsweise für Auskünfte, die zuständige Behörde des Kantons oder des Bundes (Art. 1 Abs. 2 Bst. c–f);
-- c.[^9] der Typ der Auskunft, der Überwachung, der Notsuche, der Fahndung beziehungsweise der Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder;
+- c.[^10] der Typ der Auskunft, der Überwachung, der Notsuche, der Fahndung beziehungsweise der Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder;
 - d. die Dauer der Überwachung, soweit zutreffend;
 - e. die Gebühren;
 - f. die Entschädigungen.
@@ -228,7 +228,7 @@ Folgende Überwachungstypen können angeordnet werden:
 
 ###### Art. 17 Auskunftsgesuche
 
-<sup>1</sup> Die Auskunftsgesuche der Behörden gemäss Artikel 15 BÜPF an die FDA, die Anbieterinnen abgeleiteter Kommunikationsdienste und die Betreiberinnen interner Fernmeldenetze sowie deren Auskünfte zurück an die Behörden werden im Abrufverfahren oder über die Schnittstellen mittels Verarbeitungssystem gemäss VVS-ÜPF[^10] übermittelt.
+<sup>1</sup> Die Auskunftsgesuche der Behörden gemäss Artikel 15 BÜPF an die FDA, die Anbieterinnen abgeleiteter Kommunikationsdienste und die Betreiberinnen interner Fernmeldenetze sowie deren Auskünfte zurück an die Behörden werden im Abrufverfahren oder über die Schnittstellen mittels Verarbeitungssystem gemäss VVS-ÜPF[^11] übermittelt.
 
 <sup>2</sup> Wenn das Abrufverfahren mittels Verarbeitungssystem aus technischen Gründen nicht zur Verfügung steht, können die Auskunftsgesuche sowie die Auskünfte zurück an die Behörden per Post oder Telefax beim Dienst ÜPF eingereicht werden.
 
@@ -258,7 +258,7 @@ Folgende Überwachungstypen können angeordnet werden:
 
 ###### Art. 20 Erfassung von Angaben zur Person bei Mobilfunkdiensten
 
-<sup>1</sup> Bei Mobilfunkdiensten müssen die FDA und die Wiederverkäuferinnen gemäss Artikel 2 Buchstabe f BÜPF bei der Abgabe des Zugangsmittels oder bei der erstmaligen Aktivierung des Dienstes die Identität des Teilnehmenden anhand eines Reisepasses, einer Identitätskarte oder eines Ausländerausweises im Sinne der Artikel 71 und 71*a* der Verordnung vom 24. Oktober 2007[^11] über Zulassung, Aufenthalt und Erwerbstätigkeit überprüfen. Es ist eine gut lesbare Ausweiskopie aufzubewahren.
+<sup>1</sup> Bei Mobilfunkdiensten müssen die FDA und die Wiederverkäuferinnen gemäss Artikel 2 Buchstabe f BÜPF bei der Abgabe des Zugangsmittels oder bei der erstmaligen Aktivierung des Dienstes die Identität des Teilnehmenden anhand eines Reisepasses, einer Identitätskarte oder eines Ausländerausweises im Sinne der Artikel 71 und 71*a* der Verordnung vom 24. Oktober 2007[^12] über Zulassung, Aufenthalt und Erwerbstätigkeit überprüfen. Es ist eine gut lesbare Ausweiskopie aufzubewahren.
 
 <sup>2</sup>
 
@@ -276,7 +276,7 @@ Bei natürlichen Personen sind folgende Angaben zu erfassen:
 Bei juristischen Personen sind folgende Angaben zu erfassen:
 
 - a. der Name, der Sitz und die Kontaktdaten der juristischen Person;
-- b. die Unternehmens-Identifikationsnummer (UID) gemäss dem Bundesgesetz vom 18. Juni 2010[^12] über die Unternehmens-Identifikationsnummer;
+- b. die Unternehmens-Identifikationsnummer (UID) gemäss dem Bundesgesetz vom 18. Juni 2010[^13] über die Unternehmens-Identifikationsnummer;
 - c. falls vorhanden, die Namen und Vornamen der Personen, die die Dienste der Anbieterin in Anspruch nehmen.
 
 <sup>4</sup>
@@ -309,7 +309,7 @@ Der Dienst ÜPF erklärt eine Anbieterin abgeleiteter Kommunikationsdienste als 
 - a. 100 Auskunftsgesuche in den letzten 12 Monaten (Stichtag: 30. Juni);
 - b. Jahresumsatz in der Schweiz von 100 Millionen Franken in zwei aufeinander folgenden Geschäftsjahren, wobei ein grosser Teil ihrer Geschäftstätigkeit im Anbieten abgeleiteter Kommunikationsdienste besteht, und 5000 Teilnehmende, die die Dienste der Anbieterin in Anspruch nehmen.
 
-<sup>2</sup> Kontrolliert eine Anbieterin im Sinn von Artikel 963 Absatz 2 des Obligationenrechts[^13] ein oder mehrere rechnungslegungspflichtige Unternehmen, so sind bei der Berechnung der Grössen gemäss Absatz 1 die Anbieterin und die kontrollierten Unternehmen als eine Einheit zu betrachten.
+<sup>2</sup> Kontrolliert eine Anbieterin im Sinn von Artikel 963 Absatz 2 des Obligationenrechts[^14] ein oder mehrere rechnungslegungspflichtige Unternehmen, so sind bei der Berechnung der Grössen gemäss Absatz 1 die Anbieterin und die kontrollierten Unternehmen als eine Einheit zu betrachten.
 
 <sup>3</sup> Anbieterinnen, die die Grössen gemäss Absatz 1 Buchstabe b über- oder unterschreiten, haben dies dem Dienst ÜPF innert drei Monaten nach Abschluss ihres Geschäftsjahres schriftlich mitzuteilen und entsprechende Belege einzureichen.
 
@@ -393,7 +393,7 @@ Die betreffenden Anbieterinnen müssen die folgenden Typen von Fahndungen (Art. 
 - c. die Echtzeitüberwachung von Randdaten bei Netzzugangsdiensten oder Anwendungen (Art. 68 Bst. c);
 - d. die rückwirkende Überwachung bei Netzzugangsdiensten oder Anwendungen (Art. 68 Bst. d).
 
-<sup>5</sup> Die betreffenden Anbieterinnen müssen die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder mittels Echtzeitüberwachung von Randdaten bei Netzzugangsdiensten und Anwendungen durchführen (Art. 68*a*).[^14]
+<sup>5</sup> Die betreffenden Anbieterinnen müssen die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder mittels Echtzeitüberwachung von Randdaten bei Netzzugangsdiensten und Anwendungen durchführen (Art. 68*a*).[^15]
 
 ## 2. Abschnitt: Qualitätssicherung
 
@@ -575,7 +575,7 @@ Das Auskunftsgesuch enthält die Angaben über den NAT-Übersetzungsvorgang zum 
 - e. falls für die Identifikation notwendig, den Typ des Transportprotokolls;
 - f. den Zeitpunkt nach Datum und Uhrzeit.
 
-###### Art. 39[^15] Auskunftstyp IR_9_NAT: Auskünfte über NAT‑Übersetzungsvorgänge
+###### Art. 39[^16] Auskunftstyp IR_9_NAT: Auskünfte über NAT‑Übersetzungsvorgänge
 
 <sup>1</sup>
 
@@ -604,7 +604,7 @@ Das Auskunftsgesuch enthält die Angaben über den NAT-Übersetzungsvorgang:
 Der Auskunftstyp IR_10_TEL umfasst die folgenden Angaben über Teilnehmende von Telefonie- und Multimediadiensten:
 
 - a. falls vorhanden, den eindeutigen Teilnehmeridentifikator (z.B. Kundennummer);
-- b.[^16] bei Mobilfunkdiensten, die Angaben zur natürlichen beziehungsweise juristischen Person gemäss Artikel 20 und, falls bekannt, weitere Kontaktdaten und das Geschlecht der natürlichen Person;
+- b.[^17] bei Mobilfunkdiensten, die Angaben zur natürlichen beziehungsweise juristischen Person gemäss Artikel 20 und, falls bekannt, weitere Kontaktdaten und das Geschlecht der natürlichen Person;
 - c. bei den übrigen Telefonie- und Multimediadiensten, die Identifikationsangaben gemäss Artikel 19 und, falls bekannt, die Angaben zur natürlichen beziehungsweise juristischen Person, weitere Kontaktdaten sowie das Geschlecht der natürlichen Person;
 - d.
   die folgenden Angaben über jeden von dem Teilnehmenden bei der Anbieterin bezogenen Telefonie- und Multimediadienst:
@@ -740,7 +740,7 @@ Der Auskunftstyp IR_17_PAY umfasst die folgenden Angaben über die Zahlungsweise
 
 <sup>3</sup>
 
-Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. Es enthält mindestens eines der folgenden Anfragekriterien:[^17]
+Das Auskunftsgesuch präzisiert, auf welchen Zeitraum sich die Anfrage bezieht. Es enthält mindestens eines der folgenden Anfragekriterien:[^18]
 
 - a. den Teilnehmeridentifikator (z.B. Kundennummer);
 - b. den Dienstidentifikator (z.B. Telefonnummer, SIP URI, Benutzername);
@@ -905,8 +905,8 @@ Der Überwachungstyp RT_23_NA_CC_IRI umfasst die Echtzeitüberwachung eines Netz
 Der Überwachungstyp RT_24_TEL_IRI umfasst die Echtzeitüberwachung eines Telefonie- und Multimediadienstes und, falls zutreffend, der mit diesem konvergierenden Dienste, insbesondere SMS, Voice Mail und RCS. Es sind die folgenden Randdaten des Fernmeldeverkehrs, der über die überwachten Dienste gesendet, bearbeitet oder empfangen wird, in Echtzeit zu übermitteln:
 
 - a. das Datum und die Uhrzeit von Anmelde- beziehungsweise Abmeldevorgängen und deren Ergebnis;
-- b.[^18] die verwendeten AAA-Informationen der überwachten Dienste und die Informationen über Registrierungs- und Subskriptionsereignisse sowie die entsprechenden Antworten, insbesondere der Teilnehmeridentifikator (z. B. SIP URI, IMPI) und bei Mobilfunk die IMSI;
-- b<sup>bis</sup>.[^19] soweit zutreffend, die IP-Adressen und Portnummern des Clients und des Servers sowie die Angaben zum benutzten Protokoll;
+- b.[^19] die verwendeten AAA-Informationen der überwachten Dienste und die Informationen über Registrierungs- und Subskriptionsereignisse sowie die entsprechenden Antworten, insbesondere der Teilnehmeridentifikator (z. B. SIP URI, IMPI) und bei Mobilfunk die IMSI;
+- b<sup>bis</sup>.[^20] soweit zutreffend, die IP-Adressen und Portnummern des Clients und des Servers sowie die Angaben zum benutzten Protokoll;
 - c. die Signalisierungsinformationen, insbesondere zum Serving System, zum Status des Teilnehmenden und zur Dienstqualität;
 - d. falls zutreffend, die Präsenzinformationen;
 - e.
@@ -1043,11 +1043,11 @@ Die anordnende Behörde lässt in eigener Regie am fraglichen Standort Referenzk
 
 ###### Art. 66 Überwachungstyp AS_34: Antennensuchlauf
 
-<sup>1</sup> Der Überwachungstyp AS_34 umfasst die rückwirkende Überwachung aller Kommunikationen, Kommunikationsversuche und Netzzugänge, welche über eine bestimmte Mobilfunkzelle beziehungsweise über einen bestimmten öffentlichen WLAN-Zugangspunkt während eines Zeitraumes von bis zu zwei Stunden stattgefunden haben.[^20]
+<sup>1</sup> Der Überwachungstyp AS_34 umfasst die rückwirkende Überwachung aller Kommunikationen, Kommunikationsversuche und Netzzugänge, welche über eine bestimmte Mobilfunkzelle beziehungsweise über einen bestimmten öffentlichen WLAN-Zugangspunkt während eines Zeitraumes von bis zu zwei Stunden stattgefunden haben.[^21]
 
 <sup>2</sup> Die FDA übermittelt die aus Absatz 1 resultierenden Randdaten des vergangenen Fernmeldeverkehrs gemäss Artikel 60 und 61.
 
-## 11. Abschnitt: Notsuche, Fahndung und Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder<sup>[^21]</sup>
+## 11. Abschnitt: Notsuche, Fahndung und Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder<sup>[^22]</sup>
 
 ###### Art. 67 Überwachungstypen EP: Notsuche
 
@@ -1071,9 +1071,9 @@ Für die Fahndung nach verurteilten Personen gemäss Artikel 36 BÜPF können di
 - c. einer der Überwachungstypen der rückwirkenden Überwachung gemäss den Artikeln 60–63;
 - d. der Antennensuchlauf gemäss Artikel 66 und die entsprechenden Vorbereitungen gemäss Artikel 64 und 65.
 
-###### Art. 68a[^22] Überwachungstyp ML_50_RT: Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder in Echtzeit
+###### Art. 68a[^23] Überwachungstyp ML_50_RT: Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder in Echtzeit
 
-<sup>1</sup> Für die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder gemäss Artikel 23*q* Absatz 3 des Bundesgesetzes vom 21. März 1997[^23] über Massnahmen zur Wahrung der inneren Sicherheit kann der Überwachungstyp ML_50_RT angeordnet werden.
+<sup>1</sup> Für die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder gemäss Artikel 23*q* Absatz 3 des Bundesgesetzes vom 21. März 1997[^24] über Massnahmen zur Wahrung der inneren Sicherheit kann der Überwachungstyp ML_50_RT angeordnet werden.
 
 <sup>2</sup> Er umfasst die Kombination der Echtzeitüberwachung der für die Mobilfunklokalisierung erforderlichen Randdaten bei mobilen Netzzugangsdiensten, bei mobilen Telefonie- und Multimediadiensten und, falls zutreffend, bei den mit diesen konvergierenden mobilen Diensten, insbesondere SMS, Voice Mail und RCS.
 
@@ -1113,13 +1113,13 @@ Der Dienst ÜPF stellt elektronische Formulare und Schnittstellen zur Verfügung
 
 ###### Art. 72 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 31. Oktober 2001[^24] über die Überwachung des Post- und Fernmeldeverkehrs wird aufgehoben.
+Die Verordnung vom 31. Oktober 2001[^25] über die Überwachung des Post- und Fernmeldeverkehrs wird aufgehoben.
 
 ###### Art. 73 Änderung anderer Erlasse
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^25]
+…[^26]
 
 ###### Art. 74 Übergangsbestimmungen
 
@@ -1142,7 +1142,7 @@ Spätestens 24 Monate nach Inkrafttreten dieser Verordnung:
 
 <sup>7</sup>
 
-Bis zur Inbetriebnahme des neuen Verarbeitungssystems, das mit dem Programm FMÜ[^26] beschafft wird:
+Bis zur Inbetriebnahme des neuen Verarbeitungssystems, das mit dem Programm FMÜ[^27] beschafft wird:
 
 - a. kann der Dienst ÜPF die Statistiken (Art. 12) noch nach bisherigem Recht erstellen;
 - b. werden die Auskünfte (Art. 35–48) und Überwachungen (Art. 54–68) noch mit dem bestehenden System, den bisherigen Formaten und den entsprechenden Formularen abgewickelt. Dabei werden sie mit einem durch den Dienst ÜPF zugelassenen sicheren Übertragungsmittel, per Post oder Telefax übermittelt; Artikel 17 Absätze 1–2 ist nicht anwendbar;
@@ -1150,7 +1150,7 @@ Bis zur Inbetriebnahme des neuen Verarbeitungssystems, das mit dem Programm FMÜ
 
 <sup>8</sup> Spätestens 12 Monate nach Inbetriebnahme des neuen Verarbeitungssystems passen die FDA und die Anbieterinnen abgeleiteter Kommunikationsdienste mit weitergehenden Auskunftspflichten gemäss Artikel 22 ihre Systeme an, um die Auskünfte gemäss den Artikeln 35–37 und 40–42 sowie Artikel 27 in Verbindung mit den Artikeln 35, 40 und 42 automatisiert über die Abfrageschnittstelle des Verarbeitungssystems erteilen (Art. 18 Abs. 2) und um die flexible Namenssuche gemäss Artikel 27 in Verbindung mit den Artikeln 35, 40, 42 und 43 durchführen zu können.
 
-###### Art. 74a[^27] Übergangsbestimmung zur Änderung vom 4. Mai 2022 betreffend die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder
+###### Art. 74a[^28] Übergangsbestimmung zur Änderung vom 4. Mai 2022 betreffend die Mobilfunklokalisierung terroristischer Gefährderinnen und Gefährder
 
 <sup>1</sup> Der Dienst ÜPF passt sein Verarbeitungssystem innerhalb von 12 Monaten nach der Erneuerung der Echtzeitsystemkomponente des Verarbeitungssystems an, um die Mobilfunklokalisierungen terroristischer Gefährderinnen und Gefährder standardisiert durchführen und in der Statistik erfassen zu können.
 
@@ -1222,25 +1222,26 @@ Anhang
 [^3]: SR 322.1
 [^4]: SR 121
 [^5]: SR 121.1
-[^6]: SR 780.12
-[^7]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^6]: Fassung gemäss Anhang 2 Ziff. II 85 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^7]: SR 780.12
 [^8]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^9]: Fassung gemäss Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^10]: SR 780.12
-[^11]: SR 142.201
-[^12]: SR 431.03
-[^13]: SR 220
-[^14]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^15]: Die Berichtigung vom 9. April 2019 betrifft nur den französischen Text (AS 2019 1201).
-[^16]: Die Berichtigung vom 3. Dez. 2019 betrifft nur den französischen Text (AS 2019 4085).
-[^17]: Die Berichtigung vom 6. März 2018 betrifft nur den französischen Text (AS 2018 989).
-[^18]: Fassung gemäss Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^19]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^20]: Die Berichtigung vom 3. Juli 2018 betrifft nur den italienischen Text (AS 2018 2551).
-[^21]: Fassung gemäss Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^22]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^23]: SR 120
-[^24]: [AS 2001 3111, 2004 1431 2021 Art. 7 3383, 2006 4705 Ziff. II 77, 2007 4029, 2011 5955, 2016 4337 Ziff. II, 2017 4151 Anhang 4 Ziff. II 11]
-[^25]: Die Änderungen können unter AS 2018 147 konsultiert werden.
-[^26]: BBl 2015 3033
-[^27]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^9]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^10]: Fassung gemäss Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^11]: SR 780.12
+[^12]: SR 142.201
+[^13]: SR 431.03
+[^14]: SR 220
+[^15]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^16]: Die Berichtigung vom 9. April 2019 betrifft nur den französischen Text (AS 2019 1201).
+[^17]: Die Berichtigung vom 3. Dez. 2019 betrifft nur den französischen Text (AS 2019 4085).
+[^18]: Die Berichtigung vom 6. März 2018 betrifft nur den französischen Text (AS 2018 989).
+[^19]: Fassung gemäss Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^20]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^21]: Die Berichtigung vom 3. Juli 2018 betrifft nur den italienischen Text (AS 2018 2551).
+[^22]: Fassung gemäss Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^23]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^24]: SR 120
+[^25]: [AS 2001 3111; 2004 1431, 2021 Art. 7, 3383; 2006 4705 Ziff. II 77; 2007 4029; 2011 5955; 2016 4337 Ziff. II; 2017 4151 Anhang 4 Ziff. II 11]
+[^26]: Die Änderungen können unter AS 2018 147 konsultiert werden.
+[^27]: BBl 2015 3033
+[^28]: Eingefügt durch Ziff. I 12 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
