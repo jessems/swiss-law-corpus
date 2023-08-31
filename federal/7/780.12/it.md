@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/36"
 title: "Ordinanza del 15 novembre 2017 sul sistema di trattamento per la sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (OST-SCPT)"
 short: "OST-SCPT"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2018-36-20220601-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-36-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sul sistema di trattamento per la sorveglianza <br>della corrispon
 
 (OST-SCPT)
 
-del 15 novembre 2017 (Stato 1° giugno 2022) (Stato 1° giugno 2022)
+del 15 novembre 2017 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -131,13 +131,13 @@ Su richiesta mediante l’apposito modulo, il Servizio SCPT crea conti utente pe
 
 <sup>3</sup> Il Servizio SCPT verifica periodicamente se sussistono sempre le condizioni per i diritti di accesso.
 
-<sup>4</sup> I diritti di accesso al sistema di trattamento sono disciplinati nell’allegato. Il Servizio SCPT precisa tali diritti in un regolamento per il trattamento dei dati (art. 21 dell’ordinanza del 14 giugno 1993[^4] relativa alla legge federale sulla protezione dei dati).
+<sup>4</sup> I diritti di accesso al sistema di trattamento sono disciplinati nell’allegato. Il Servizio SCPT precisa tali diritti in un regolamento per il trattamento dei dati (art. 6 dell’ordinanza del 31 agosto 2022<sup>[^4]</sup> sulla protezione dei dati).[^5]
 
 ###### Art. 8 Diritto di accesso ai dati di singole sorveglianze
 
 <sup>1</sup> L’ordine di sorveglianza indica al Servizio SCPT quali collaboratori delle autorità di cui all’articolo 9 capoversi 1–3 LSCPT hanno accesso ai dati di quali sorveglianze. Dopo l’autenticazione, i collaboratori ottengono l’accesso, mediante procedura di richiamo, ai dati delle sorveglianze previsti nell’ordine.
 
-<sup>2</sup> Le persone interessate secondo l’articolo 279 del Codice di procedura penale[^5] o l’articolo 70*j* della procedura penale militare del 23 marzo 1979[^6], l’articolo 33 della legge federale del 25 settembre 2015[^7] sulle attività informative (LAIn) e gli articoli 35 e 36 LSCPT e secondo la legge federale del 19 giugno 1992[^8] sulla protezione dei dati, nonché i relativi rappresentanti legali possono trasmettere una domanda di accesso ai dati delle sorveglianze all’autorità competente secondo l’articolo 10 capoversi 1–3 LSCPT. Per il tramite delle autorità competenti e in virtù delle disposizioni applicabili a tali autorità, dette persone ottengono accesso ai dati di cui hanno bisogno per esercitare il loro diritto di consultare gli atti o di accedere ai dati.
+<sup>2</sup> Le persone interessate secondo l’articolo 279 del Codice di procedura penale<sup>[^6]</sup> o l’articolo 70*j* della procedura penale militare del 23 marzo 1979[^7]<sup>,</sup> l’articolo 33 della legge federale del 25 settembre 2015[^8] sulle attività informative, gli articoli 35 e 36 LSCPT e la legge federale del 25 settembre 2020[^9] sulla protezione dei dati, nonché i relativi rappresentanti legali possono trasmettere una domanda di accesso ai dati delle sorveglianze all’autorità competente secondo l’articolo 10 capoversi 1–3 LSCPT.[^10] Per il tramite delle autorità competenti e in virtù delle disposizioni applicabili a tali autorità, dette persone ottengono accesso ai dati di cui hanno bisogno per esercitare il loro diritto di consultare gli atti o di accedere ai dati.
 
 <sup>3</sup> Il Servizio SCPT autorizza singoli collaboratori delle autorità secondo l’articolo 7 capoverso 2 ad assegnare accessi all’interno della propria autorità ea persone autorizzate secondo il capoverso 2, per quanto ciò sia necessario all’adempimento dei loro compiti o all’esercizio dei diritti di terzi.
 
@@ -189,7 +189,7 @@ I dati delle sorveglianze restano a disposizione delle autorità mediante proced
 - b. sei mesi dopo la fine dell’operazione del SIC;
 - c. per sei mesi dopo la fine della ricerca d’emergenza;
 - d. per sei mesi dopo la fine della ricerca di condannati;
-- d<sup>bis</sup>.[^9] a 100 giorni dalla fine della localizzazione di un potenziale terrorista tramite telefonia mobile secondo l’articolo 23*q* capoverso 3 della legge federale del 21 marzo 1997[^10] sulle misure per la salvaguardia della sicurezza interna; se conformemente all’articolo 11 capoverso 4<sup>ter</sup> LSCPT sussiste un motivo concreto per ritenere che tali dati possano servire in un procedimento penale, si applica la lettera a; o
+- d<sup>bis</sup>.[^11] a 100 giorni dalla fine della localizzazione di un potenziale terrorista tramite telefonia mobile secondo l’articolo 23*q* capoverso 3 della legge federale del 21 marzo 1997[^12] sulle misure per la salvaguardia della sicurezza interna; se conformemente all’articolo 11 capoverso 4<sup>ter</sup> LSCPT sussiste un motivo concreto per ritenere che tali dati possano servire in un procedimento penale, si applica la lettera a; o
 - e. all’invio dei supporti di dati o dei documenti all’autorità affinché li trasmetta a un’autorità estera nell’ambito di una procedura di assistenza giudiziaria internazionale.
 
 <sup>2</sup> Successivamente i dati vengono conservati nel sistema di trattamento per un periodo prolungato, con funzioni per il trattamento ridotte, sino alla fine del termine di conservazione di cui all’articolo 11 LSCPT. L’autorità competente può ordinare che i dati siano già precedentemente conservati in questo modo.
@@ -207,13 +207,13 @@ Prima della scadenza del termine di conservazione di cui all’articolo 11 LSCPT
 
 <sup>2</sup> Se, alla scadenza del termine di conservazione, non è possibile risalire all’autorità competente o se questa, benché sollecitata, non fornisce istruzioni, il Servizio SCPT crea un supporto di dati. Consegna il supporto alla massima autorità giudiziaria cantonale o al Tribunale penale federale. Dopo aver ricevuto conferma della ricezione e della leggibilità dei dati, distrugge i dati nel sistema. Verbalizza l’operazione.
 
-<sup>3</sup> I dati relativi a informazioni sono memorizzati per 12 mesi, poi sono conservati per la durata del termine di cui all’articolo 11 LSCPT con funzioni di trattamento ridotte e quindi distrutti.[^11]
+<sup>3</sup> I dati relativi a informazioni sono memorizzati per 12 mesi, poi sono conservati per la durata del termine di cui all’articolo 11 LSCPT con funzioni di trattamento ridotte e quindi distrutti.[^13]
 
 ###### Art. 15 Archiviazione
 
 <sup>1</sup> I dati della Confederazione con valore archivistico destinati alla distruzione sono offerti all’Archivio federale svizzero per archiviazione. I dati senza valore archivistico sono distrutti.
 
-<sup>2</sup> Se previsto dal diritto cantonale, i dati dei Cantoni destinati alla distruzione sono offerti all’autorità cantonale competente. Conformemente all’articolo 4 capoverso 2 della legge federale del 26 giugno 1998[^12] sull’archiviazione, l’archiviazione dei dati dei Cantoni è di competenza dei Cantoni medesimi.
+<sup>2</sup> Se previsto dal diritto cantonale, i dati dei Cantoni destinati alla distruzione sono offerti all’autorità cantonale competente. Conformemente all’articolo 4 capoverso 2 della legge federale del 26 giugno 1998[^14] sull’archiviazione, l’archiviazione dei dati dei Cantoni è di competenza dei Cantoni medesimi.
 
 # Sezione 5: Disposizioni finali
 
@@ -342,11 +342,13 @@ Allegato
 [^2]: RS 780.11
 [^3]: RS 780.11
 [^4]: RS 235.11
-[^5]: RS 312.0
-[^6]: RS 322.1
-[^7]: RS 121
-[^8]: RS 235.1
-[^9]: Introdotta dal n. I 14 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
-[^10]: RS 120
-[^11]: La correzione del 27 feb. 2018 concerne soltanto il testo francese (RU 2018 937).
-[^12]: RS 152.1
+[^5]: Nuovo testo giusta l’all. 2 n. II 86 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^6]: RS 312.0
+[^7]: RS 322.1
+[^8]: RS 121
+[^9]: RS 235.1
+[^10]: Nuovo testo giusta l’all. 2 n. II 86 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^11]: Introdotta dal n. I 14 dell’O del 4 mag. 2022 sulle misure di polizia per la lotta al terrorismo, in vigore dal 1° giu. 2022 (RU 2022 301).
+[^12]: RS 120
+[^13]: La correzione del 27 feb. 2018 concerne soltanto il testo francese (RU 2018 937).
+[^14]: RS 152.1

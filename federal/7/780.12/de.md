@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/36"
 title: "Verordnung vom 15. November 2017 über das Verarbeitungssystem für die Überwachung des Post- und Fernmeldeverkehrs (VVS-ÜPF)"
 short: "VVS-ÜPF"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2018-36-20220601-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/36/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-36-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Verarbeitungssystem für die Überwachung<br>des Post- u
 
 (VVS-ÜPF)
 
-vom 15. November 2017 (Stand am 1. Juni 2022)
+vom 15. November 2017 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -131,13 +131,13 @@ Der Dienst ÜPF erstellt auf Antrag mittels Antragsformulars persönliche Benutz
 
 <sup>3</sup> Er überprüft periodisch, ob die Voraussetzungen für die Zugriffsberechtigungen weiterhin bestehen.
 
-<sup>4</sup> Die Zugriffsberechtigungen auf das Verarbeitungssystem sind im Anhang geregelt. Der Dienst ÜPF präzisiert sie im Bearbeitungsreglement (Art. 21 der Verordnung vom 14. Juni 1993[^4] zum Bundesgesetz über den Datenschutz).
+<sup>4</sup> Die Zugriffsberechtigungen auf das Verarbeitungssystem sind im Anhang geregelt. Der Dienst ÜPF präzisiert sie im Bearbeitungsreglement (Art. 6 der Datenschutzverordnung vom 31. August 2022[^4]).[^5]
 
 ###### Art. 8 Berechtigung zum Zugriff auf Daten aus einzelnen Überwachungen
 
 <sup>1</sup> Mit der Überwachungsanordnung wird dem Dienst ÜPF mitgeteilt, welche Mitarbeiterinnen und Mitarbeiter der in Artikel 9 Absätze 1–3 BÜPF erwähnten Behörden Zugriff auf die Daten welcher Überwachungen benötigen. Nach der Authentifizierung erhalten diese Zugriff mittels Abrufverfahren auf die in der Anordnung vorgesehenen Überwachungsdaten.
 
-<sup>2</sup> Ein Gesuch auf Zugriff auf die Überwachungsdaten können die nach Artikel 279 der Strafprozessordnung[^5], beziehungsweise Artikel 70*j* Militärstrafprozess vom 23. März 1979[^6], nach Artikel 33 des Bundesgesetzes vom 25. September 2015[^7] über den Nachrichtendienst (NDG), nach den Artikeln 35 und 36 BÜPF und nach dem Bundesgesetz vom 19. Juni 1992[^8] über den Datenschutz betroffenen Personen sowie ihre Rechtsbeistände bei der nach Artikel 10 Absatz 1–3 BÜPF zuständigen Behörde einreichen. Sie erhalten über die zuständige Behörde nach deren jeweils anwendbaren Bestimmungen Zugriff auf die Daten, die sie für die Wahrnehmung des ihnen zustehenden Akteneinsichtsrechts beziehungsweise Rechts auf Auskunft über die Daten benötigen.
+<sup>2</sup> Ein Gesuch auf Zugriff auf die Überwachungsdaten können die nach Artikel 279 der Strafprozessordnung[^6] beziehungsweise nach Artikel 70*j* des Militärstrafprozesses vom 23. März 1979[^7], nach Artikel 33 des Nachrichtendienstgesetzes vom 25. September 2015[^8] , nach den Artikeln 35 und 36 BÜPF und nach dem Datenschutzgesetz vom 25. September 2020[^9] betroffenen Personen sowie ihre Rechtsbeistände bei der nach Artikel 10 Absätze 1–3 BÜPF zuständigen Behörde einreichen.[^10] Sie erhalten über die zuständige Behörde nach deren jeweils anwendbaren Bestimmungen Zugriff auf die Daten, die sie für die Wahrnehmung des ihnen zustehenden Akteneinsichtsrechts beziehungsweise Rechts auf Auskunft über die Daten benötigen.
 
 <sup>3</sup> Der Dienst ÜPF berechtigt einzelne Mitarbeiterinnen und Mitarbeiter der Behörden nach Artikel 7 Absatz 2, Zugriffe innerhalb ihrer Behörde und an nach Absatz 2 berechtigte Personen zu vergeben, soweit diese zur Erfüllung der jeweiligen Aufgaben oder zur Wahrnehmung von Rechten von Dritten notwendig sind.
 
@@ -189,7 +189,7 @@ Die Überwachungsdaten stehen den Behörden mittels Abrufverfahren mit sämtlich
 - b. sechs Monate nach dem Abschluss der Operation des Nachrichtendienstes des Bundes (NDB);
 - c. sechs Monate nach Abschluss der Notsuche;
 - d. sechs Monate nach Abschluss der Fahndung;
-- d<sup>bis</sup>.[^9] 100 Tage nach Abschluss der Mobilfunklokalisierung einer terroristischen Gefährderin oder eines terroristischen Gefährders gemäss Artikel 23*q* Absatz 3 des Bundesgesetzes vom 21. März 1997[^10] über Massnahmen zur Wahrung der inneren Sicherheit; besteht gemäss Artikel 11 Absatz 4<sup>ter</sup> BÜPF ein konkreter Grund zur Annahme, dass die Daten in einem Strafverfahren benötigt werden, so ist Buchstabe a anwendbar; oder
+- d<sup>bis</sup>.[^11] 100 Tage nach Abschluss der Mobilfunklokalisierung einer terroristischen Gefährderin oder eines terroristischen Gefährders gemäss Artikel 23*q* Absatz 3 des Bundesgesetzes vom 21. März 1997[^12] über Massnahmen zur Wahrung der inneren Sicherheit; besteht gemäss Artikel 11 Absatz 4<sup>ter</sup> BÜPF ein konkreter Grund zur Annahme, dass die Daten in einem Strafverfahren benötigt werden, so ist Buchstabe a anwendbar; oder
 - e. dem Versand der Datenträger oder Dokumente an die Behörde zur Übermittlung an eine ausländische Behörde im Rahmen eines internationalen Rechtshilfeverfahrens.
 
 <sup>2</sup> Anschliessend werden die Daten mit verminderten Bearbeitungsfunktionen bis zum Ende der Aufbewahrungsdauer nach Artikel 11 BÜPF über einen längeren Zeitraum im Verarbeitungssystem aufbewahrt. Die zuständige Behörde kann anordnen, dass die Daten schon früher in dieser Art gehalten werden.
@@ -207,13 +207,13 @@ Die zuletzt mit dem Verfahren befasste Behörde weist den Dienst ÜPF vor Ablauf
 
 <sup>2</sup> Ist die zuständige Behörde nach Ablauf der Aufbewahrungsfrist nicht mehr eruierbar oder gibt sie trotz Aufforderung keine Instruktion, so erstellt der Dienst ÜPF einen Datenträger. Diesen stellt er der obersten kantonalen gerichtlichen Behörde oder dem Bundesstrafgericht zu. Nachdem diese den Empfang und die Lesbarkeit der Daten bestätigt haben, vernichtet er die Daten im System. Er protokolliert den Vorgang.
 
-<sup>3</sup> Die Daten aus Auskünften werden während zwölf Monaten gespeichert, danach mit verminderten Bearbeitungsfunktionen während der Aufbewahrungsfrist gemäss Artikel 11 BÜPF aufbewahrt und anschliessend vernichtet.[^11]
+<sup>3</sup> Die Daten aus Auskünften werden während zwölf Monaten gespeichert, danach mit verminderten Bearbeitungsfunktionen während der Aufbewahrungsfrist gemäss Artikel 11 BÜPF aufbewahrt und anschliessend vernichtet.[^13]
 
 ###### Art. 15 Archivierung
 
 <sup>1</sup> Zur Vernichtung bestimmte archivwürdige Daten des Bundes werden dem Bundesarchiv zur Archivierung angeboten. Nicht archivwürdige Daten werden vernichtet.
 
-<sup>2</sup> Zur Vernichtung bestimmte Daten der Kantone werden der zuständigen kantonalen Behörde angeboten, sofern das kantonale Recht dies vorsieht. Die Archivierung von Daten der Kantone ist gemäss Artikel 4 Absatz 2 des Archivierungsgesetzes vom 26. Juni 1998[^12] Sache der Kantone.
+<sup>2</sup> Zur Vernichtung bestimmte Daten der Kantone werden der zuständigen kantonalen Behörde angeboten, sofern das kantonale Recht dies vorsieht. Die Archivierung von Daten der Kantone ist gemäss Artikel 4 Absatz 2 des Archivierungsgesetzes vom 26. Juni 1998[^14] Sache der Kantone.
 
 # 5. Abschnitt: Schlussbestimmung
 
@@ -342,11 +342,13 @@ Anhang
 [^2]: SR 780.11
 [^3]: SR 780.11
 [^4]: SR 235.11
-[^5]: SR 312.0
-[^6]: SR 322.1
-[^7]: SR 121
-[^8]: SR 235.1
-[^9]: Eingefügt durch Ziff. I 14 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
-[^10]: SR 120
-[^11]: Die Berichtigung vom 27. Febr. 2018 betrifft nur den französischen Text (AS 2018 937).
-[^12]: SR 152.1
+[^5]: Fassung gemäss Anhang 2 Ziff. II 86 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^6]: SR 312.0
+[^7]: SR 322.1
+[^8]: SR 121
+[^9]: SR 235.1
+[^10]: Fassung gemäss Anhang 2 Ziff. II 86 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^11]: Eingefügt durch Ziff. I 14 der V vom 4. Mai 2022 über polizeiliche Massnahmen zur Bekämpfung von Terrorismus, in Kraft seit 1. Juni 2022 (AS 2022 301).
+[^12]: SR 120
+[^13]: Die Berichtigung vom 27. Febr. 2018 betrifft nur den französischen Text (AS 2018 937).
+[^14]: SR 152.1
