@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/601"
 title: "Verordnung vom 4. September 2013 über den Verkehr mit Tieren und Pflanzen geschützter Arten (VCITES)"
 short: "VCITES"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2013-601-20230101-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2013-601-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Verkehr mit Tieren und Pflanzen <br>geschützter Arten
 
 (VCITES)
 
-vom 4. September 2013 (Stand am 1. Januar 2023)
+vom 4. September 2013 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -676,11 +676,11 @@ Vom BLV erteilte Wiederausfuhrbewilligungen werden:
 
 Das BLV sorgt dafür, dass die Bestimmungen zum Datenschutz eingehalten werden. Für die dafür notwendigen organisatorischen und technischen Massnahmen erlässt es ein Betriebsreglement.
 
-###### Art. 54 Rechte der betroffenen Personen
+###### Art. 54[^58] Rechte der betroffenen Personen
 
-<sup>1</sup> Die Rechte der Personen, über die im Informationssystem Daten bearbeitet werden, insbesondere das Auskunfts-, das Berichtigungs- und das Löschungsrecht, richten sich nach dem Bundesgesetz vom 19. Juni 1992[^58] über den Datenschutz.
+<sup>1</sup> Die Rechte der Personen, über die im Informationssystem Daten bearbeitet werden, insbesondere das Auskunfts-, das Berichtigungs- und das Vernichtungsrecht, richten sich nach dem Datenschutzgesetz vom 25. September 2020[^59].
 
-<sup>2</sup> Will eine betroffene Person Rechte geltend machen, so muss sie sich über ihre Identität ausweisen und ein schriftliches Gesuch beim BLV einreichen.
+<sup>2</sup> Will eine betroffene Person Rechte geltend machen, so muss sie in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^60] ein Gesuch beim BLV einreichen.
 
 ###### Art. 55 Berichtigung von Daten
 
@@ -688,17 +688,17 @@ Für die Berichtigung unrichtiger Daten sorgt, wer diese Daten ins Informationss
 
 ###### Art. 56 Informatiksicherheit
 
-Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Bundesinformatikverordnung vom 9. Dezember 2011[^59].
+Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Bundesinformatikverordnung vom 9. Dezember 2011[^61].
 
 ###### Art. 57 Archivierung und Löschung der Daten
 
-<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^60].
+<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^62].
 
 <sup>2</sup> Die Daten zu erteilten Bewilligungen und zu eingezogenen Exemplaren werden nicht gelöscht. Die Daten zu abgelehnten Gesuchen und zu Verfügungen über Verwaltungsmassnahmen werden nach 30 Jahren gelöscht.
 
 # 8. Kapitel: Strafbestimmung
 
-###### Art. 58[^61]
+###### Art. 58[^63]
 
 Widerhandlungen gegen die Artikel 3 Absatz 1, 7*a* und 30 Absatz 2 sind strafbar nach Artikel 26 Absatz 5 BGCITES.
 
@@ -720,13 +720,13 @@ Anhang
 
 I
 
-Die Artenschutzverordnung vom 18. April 2007[^62] wird aufgehoben.
+Die Artenschutzverordnung vom 18. April 2007[^64] wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^63]
+…[^65]
 
 [^1]: SR 453
 [^2]: SR 922.0
@@ -785,9 +785,11 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^55]: SR 916.472
 [^56]: SR 0.453
 [^57]: SR 0.453
-[^58]: SR 235.1
-[^59]: SR 172.010.58
-[^60]: SR 152.1
-[^61]: Fassung gemäss Ziff. I der V vom 26. Jan. 2022, in Kraft seit 1. März 2022 (AS 2022 129).
-[^62]: [AS 2007 2661; 2008 4619; 2011 553]
-[^63]: Die Änd. können unter AS 2013 3111 konsultiert werden.
+[^58]: Fassung gemäss Anhang 2 Ziff. II 57 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^59]: SR 235.1
+[^60]: SR 235.11
+[^61]: SR 172.010.58
+[^62]: SR 152.1
+[^63]: Fassung gemäss Ziff. I der V vom 26. Jan. 2022, in Kraft seit 1. März 2022 (AS 2022 129).
+[^64]: [AS 2007 2661; 2008 4619; 2011 553]
+[^65]: Die Änd. können unter AS 2013 3111 konsultiert werden.
