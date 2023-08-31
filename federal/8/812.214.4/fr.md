@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/702"
 title: "Ordonnance du 31 octobre 2018 concernant le système d'information sur les antibiotiques en médecine vétérinaire (O-SI ABV)"
 short: "O-SI ABV"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2018-702-20220701-fr-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/702/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2018-702-20230901-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>concernant le système d’information sur les antibiotiques en m
 
 (O-SI ABV)
 
-du 31 octobre 2018 (Etat le 1<sup>er</sup> juillet 2022)
+du 31 octobre 2018 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -176,15 +176,15 @@ D’autres personnes et organisations peuvent déposer une demande de consultati
 
 L’OSAV veille au respect des dispositions sur la protection des données. Il fixe les mesures organisationnelles et techniques nécessaires dans un règlement de traitement des données.
 
-###### Art. 13 Droits des personnes concernées
+###### Art. 13[^23] Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes dont les données sont traitées dans le SI ABV, notamment les droits d’accès et de destruction sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^23].
+<sup>1</sup> Les droits des personnes dont les données sont traitées dans le SI ABV, notamment les droits d’accès, de rectification et de destruction, sont régis par la loi fédérale du 25 septembre 2020 sur la protection des données[^24].
 
-<sup>2</sup> Si une personne veut faire valoir ses droits, elle doit prouver son identité et déposer une demande écrite à l’OSAV.
+<sup>2</sup> Si une personne veut faire valoir ses droits, elle dépose une demande à l’OSAV dans la forme prévue à l’art. 16 de l’ordonnance du 31 août 2022 sur la protection des données[^25].
 
 ###### Art. 14 Rectification des données
 
-<sup>1</sup> Les établissements titulaires d’une autorisation de fabrication ou de commerce de gros et les vétérinaires sont responsables de la rectification des déclarations erronées.[^24]
+<sup>1</sup> Les établissements titulaires d’une autorisation de fabrication ou de commerce de gros et les vétérinaires sont responsables de la rectification des déclarations erronées.[^26]
 
 <sup>2</sup> S’ils constatent qu’ils ont déclaré des données erronées, ils transmettent une déclaration rectificative à l’OSAV.
 
@@ -192,11 +192,11 @@ L’OSAV veille au respect des dispositions sur la protection des données. Il f
 
 ###### Art. 15 Sécurité informatique
 
-Les mesures pour garantir la sécurité informatique sont définies dans les directives édictées par le Conseil fédéral sur la base de l’art. 14, let. e, de l’ordonnance du 9 décembre 2011 sur l’informatique de l’administration fédérale[^25].
+Les mesures pour garantir la sécurité informatique sont définies dans les directives édictées par le Conseil fédéral sur la base de l’art. 14, let. e, de l’ordonnance du 9 décembre 2011 sur l’informatique de l’administration fédérale[^27].
 
 ###### Art. 16 Archivage et destruction des données
 
-<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^26].
+<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^28].
 
 <sup>2</sup> Les données sont détruites au plus tard 30 ans après leur saisie.
 
@@ -215,11 +215,11 @@ L’OSAV édicte des directives techniques concernant notamment:
 
 <sup>2</sup> Il met à disposition des formulaires électroniques pour les déclarations visées à l’art. 4, al. 1 et 2.
 
-###### Art. 18[^27] Obtention de données du SI ABV
+###### Art. 18[^29] Obtention de données du SI ABV
 
 <sup>1</sup> Les systèmes d’information ASAN, ARES et Fleko peuvent tirer des données du SI ABV.
 
-<sup>2</sup> Les données du SI ABV relatives aux cabinets et cliniques vétérinaires peuvent être utilisées dans le cadre d’une déclaration ou d’une demande d’autorisation pour la comparaison électronique avec les données annoncées conformément aux art. 7 à 7*b* de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires<sup>[^28]</sup>.[^29]
+<sup>2</sup> Les données du SI ABV relatives aux cabinets et cliniques vétérinaires peuvent être utilisées dans le cadre d’une déclaration ou d’une demande d’autorisation pour la comparaison électronique avec les données annoncées conformément aux art. 7 à 7*b* de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires<sup>[^30]</sup>.[^31]
 
 ###### Art. 19 Modification de l’annexe
 
@@ -227,7 +227,7 @@ Le Département fédéral de l’intérieur peut apporter des modifications tech
 
 ###### Art. 20 Modification d’autres actes
 
-…[^30]
+…[^32]
 
 ###### Art. 21 Entrée en vigueur
 
@@ -399,7 +399,7 @@ Annexe
 - 1. Titulaire de l’AMM
 - 2. Dénomination de la préparation
 - 3. Numéro de l’AMM
-- 4. Code ATCvet[^31]
+- 4. Code ATCvet[^33]
 - 5. Espèce animale cible
 - 6. Forme galénique
 - 7. Quantité de principe actif par unité
@@ -439,12 +439,14 @@ Annexe
 [^20]: RS 811.117.3
 [^21]: Introduit par le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 350).
 [^22]: RS 431.01
-[^23]: RS 235.1
-[^24]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 350).
-[^25]: [RO 2011 6093; 2015 4873 ch. III 2; 2016 1783, 3445; 2018 1093 annexe 3 ch. II 1; 2020 2107 annexe ch. 1. RO 2020 5871 art. 35 al. 1]. Voir actuellement l’O du 25 nov. 2020 sur la transformation numérique et l’informatique (RS 172.010.58).
-[^26]: RS 152.1
-[^27]: Nouvelle teneur selon l’annexe 4 ch. II 3 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
-[^28]: RS 812.212.27
-[^29]: Introduit par le ch. III 3 de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
-[^30]: Les mod. peuvent être consultées au RO 2018 4353.
-[^31]: Le code ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) peut être consulté en anglais (version officielle) sur le site Internet du WHO Collaborating Centre for Drug Statistics Methodology à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.
+[^23]: Nouvelle teneur selon l’annexe 2 ch. II 102 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^24]: RS 235.1
+[^25]: RS 235.11
+[^26]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 350).
+[^27]: [RO 2011 6093; 2015 4873 ch. III 2; 2016 1783, 3445; 2018 1093 annexe 3 ch. II 1; 2020 2107 annexe ch. 1. RO 2020 5871 art. 35 al. 1]. Voir actuellement l’O du 25 nov. 2020 sur la transformation numérique et l’informatique (RS 172.010.58).
+[^28]: RS 152.1
+[^29]: Nouvelle teneur selon l’annexe 4 ch. II 3 de l’O du 27 avr. 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire, en vigueur depuis le 1er juin 2022 (RO 2022 272).
+[^30]: RS 812.212.27
+[^31]: Introduit par le ch. III 3 de l’O du 3 juin 2022, en vigueur depuis le 1er juil. 2022 (RO 2022 349).
+[^32]: Les mod. peuvent être consultées au RO 2018 4353.
+[^33]: Le code ATCvet (Anatomical Therapeutic Chemical Classification system for veterinary medicinal products) peut être consulté en anglais (version officielle) sur le site Internet du WHO Collaborating Centre for Drug Statistics Methodology à l’adresse suivante: www.whocc.no/ATCvet > ATCvet Index.
