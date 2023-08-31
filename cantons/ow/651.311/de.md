@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.311"
 title: "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/227837/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13146"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 zur Vereinbarung über die Fischerei im
 Vierwaldstättersee
-vom 4. Juni 2008 (Stand 1. Juni 2017)
+vom 4. Juni 2008 (Stand 1. September 2023)
 Die Fischereikommission,
 gestützt auf § 2 der Interkantonalen Vereinbarung über die Fischerei im
 Vierwaldstättersee vom 29. September 19781),
@@ -188,6 +188,12 @@ Hilfsgeräte
 
 Als Hilfsgerät zur Anlandung von gehakten oder im Netz verfangener Fische darf nur der Feumer (Unterfangnetz) verwendet werden.
 1
+
+Das Mitführen oder Verwenden von Echolotgebern mit Live-Sonar-Technologie, die geeignet sind, Bewegungen der Fische in Echtzeit darzustellen, ist verboten. *
+2
+
+Die kantonalen Fischereifachstellen können Ausnahmen vom Mitführund/oder Verwendungsverbot, insbesondere für wissenschaftliche Untersuchungen, zulassen. *
+3
 
 2.2. Fanggeräte und Fangmethoden
 § 14
@@ -494,7 +500,9 @@ Ursprüngliches Inkrafttreten: 1. Januar 2009
 geändert durch:
 - Nachtrag vom 6. Juni 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 76),
 - Nachtrag vom 22. Juni 2015, genehmigt durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) am
-9. September 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 53)
+9. September 2015, in Kraft seit 1. Januar 2016 (OGS 2015, 53),
+- Nachtrag vom 26. Juni 2023, in Kraft seit 1. September 2023 (OGS
+2023, 24)
 Anhang geändert durch:
 - Nachtrag vom 5. Mai 2017, in Kraft seit 1. Juni 2017 (OGS 2017, 23)
 
@@ -522,6 +530,8 @@ Fundstelle
 22.06.2015
 22.06.2015
 05.05.2017
+26.06.2023
+26.06.2023
 
 01.01.2009
 01.01.2012
@@ -532,6 +542,8 @@ Fundstelle
 01.01.2016
 01.01.2016
 01.06.2017
+01.09.2023
+01.09.2023
 
 Erlass
 § 18 Abs. 1, g.
@@ -542,6 +554,8 @@ Erlass
 § 15 Abs. 1, d.
 § 15 Abs. 3
 Anhang 1
+§ 13 Abs. 2
+§ 13 Abs. 3
 
 Erstfassung
 aufgehoben
@@ -552,6 +566,8 @@ geändert
 geändert
 eingefügt
 Inhalt geändert
+eingefügt
+eingefügt
 
 OGS 2008, 75
 OGS 2011, 76
@@ -562,6 +578,8 @@ OGS 2015, 53
 OGS 2015, 53
 OGS 2015, 53
 OGS 2017, 23
+OGS 2023, 24
+OGS 2023, 24
 
 11
 
@@ -579,6 +597,8 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+§ 13 Abs. 2
+§ 13 Abs. 3
 § 15 Abs. 1, a.
 § 15 Abs. 1, b.
 § 15 Abs. 1, c.
@@ -589,6 +609,8 @@ Erlass
 Anhang 1
 
 04.06.2008
+26.06.2023
+26.06.2023
 22.06.2015
 22.06.2015
 22.06.2015
@@ -599,6 +621,8 @@ Anhang 1
 05.05.2017
 
 01.01.2009
+01.09.2023
+01.09.2023
 01.01.2016
 01.01.2016
 01.01.2016
@@ -609,6 +633,8 @@ Anhang 1
 01.06.2017
 
 Erstfassung
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -619,6 +645,8 @@ aufgehoben
 Inhalt geändert
 
 OGS 2008, 75
+OGS 2023, 24
+OGS 2023, 24
 OGS 2015, 53
 OGS 2015, 53
 OGS 2015, 53
