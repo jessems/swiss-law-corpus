@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/751"
 title: "Verordnung vom 3. November 2021 über die Identitas AG und die Tierverkehrsdatenbank (IdTVD-V)"
 short: "IdTVD-V"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/751/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2021-751-20230101-de-xml-3.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/751/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2021-751-20230901-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Identitas AG und die Tierverkehrsdatenbank
 
 (IdTVD-V)
 
-vom 3. November 2021 (Stand am 1. Januar 2023)
+vom 3. November 2021 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -85,7 +85,7 @@ Sie erbringt zudem die folgenden Aufgaben:
 - d. Sie zahlt Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten aus.
 - e. Sie vereinnahmt die Schlachtabgabe.
 
-###### Art. 4 Hardware, Software, Datensammlungen
+###### Art. 4 Hardware, Software, Datenbestände[^8]
 
 <sup>1</sup> Die Identitas AG ist Eigentümerin der Infrastruktur, inklusive Hardware und Software, zur Erbringung ihrer Aufgaben nach Artikel 3. Vorbehalten bleibt Absatz 2.
 
@@ -93,7 +93,7 @@ Sie erbringt zudem die folgenden Aufgaben:
 
 <sup>3</sup> Führt die Identitas AG eine Aufgabe nicht mehr aus, so muss sie die entsprechende Software sowie die dazugehörige Dokumentation dem Bund übertragen.
 
-<sup>4</sup> Der Bund ist Eigentümer der Datensammlungen, die durch die Ausübung der Aufgaben nach Artikel 3 entstehen.
+<sup>4</sup> Der Bund ist Verantwortlicher der Datenbestände, die durch die Ausübung der Aufgaben nach Artikel 3 entstehen.[^9]
 
 ###### Art. 5 Beschaffungen
 
@@ -137,7 +137,7 @@ Die TVD enthält die folgenden Daten:
 - b. die Daten zu Tieren und zum Tierverkehr nach den Artikeln 15–21;
 - c. die Daten zum Gesundheitstatus von Tieren und Tierhaltungen sowie die Verbrauchsdaten von Antibiotika nach Artikel 12;
 - d. die Daten zu Gesuchen um Beiträge an die Kosten der Entsorgung von tierischen Nebenprodukten;
-- e. die Daten zu Gesuchen um Kontingentsanteile für den Import von Fleisch und Fleischwaren nach Artikel 24 der Schlachtviehverordnung vom 26. November 2003[^8] (SV);
+- e. die Daten zu Gesuchen um Kontingentsanteile für den Import von Fleisch und Fleischwaren nach Artikel 24 der Schlachtviehverordnung vom 26. November 2003[^10] (SV);
 - f. die Daten zur neutralen Qualitätseinstufung von geschlachteten Tieren nach Artikel 3 SV;
 - g. die Daten zu den Ergebnissen der Schlachttieruntersuchung sowie zu den Ergebnissen der Fleischuntersuchung, die die Genusstauglichkeit betreffen.
 
@@ -171,20 +171,20 @@ Das Tierdetail umfasst die folgenden Daten eines einzelnen Tiers:
 - b. Identifikationsnummer des Mutter- und, falls vorhanden, des Vatertiers;
 - c. falls vorhanden Mehrlingsgeburten;
 - d. bei Tieren der Rindergattung, Büffeln und Bisons sowie bei Tieren der Schaf- und der Ziegengattung: Nutzungsart;
-- e. bei Equiden: Mikrochipnummer, rudimentäres verbales Signalement sowie Verwendungszweck nach Artikel 15 der Tierarzneimittelverordnung vom 18. August 2004[^9] (TAMV).
+- e. bei Equiden: Mikrochipnummer, rudimentäres verbales Signalement sowie Verwendungszweck nach Artikel 15 der Tierarzneimittelverordnung vom 18. August 2004[^11] (TAMV).
 
 ###### Art. 12 Daten aus anderen Informationssystemen
 
 Die TVD kann folgende Daten aus anderen Informationssystemen beziehen:
 
-- a. aus dem Informationssystem für Betriebs-, Struktur- und Beitragsdaten nach den Artikeln 2–5 ISLV[^10]: die Daten zu den Tierhaltungen und zu den Tierhalterinnen und Tierhaltern nach den Artikeln 7 und 18*a* TSV[^11];
+- a. aus dem Informationssystem für Betriebs-, Struktur- und Beitragsdaten nach den Artikeln 2–5 ISLV[^12]: die Daten zu den Tierhaltungen und zu den Tierhalterinnen und Tierhaltern nach den Artikeln 7 und 18*a* TSV[^13];
 - b.
-  aus dem Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der ISLK-V[^12]:[^13]
+  aus dem Informationssystem für Vollzugsdaten des öffentlichen Veterinärdienstes (ASAN) nach der ISLK-V[^14]:[^15]
   - 1. bei Tieren der Rindergattung, Büffeln und Bisons sowie Tierhaltungen mit solchen Tieren: den Status in Bezug auf die Bovine Virus-Diarrhoe (BVD-Status) der Tiere und der Tierhaltungen,
   - 2. bei Tierhaltungen mit Tieren der Schafgattung: den Moderhinkestatus einer Tierhaltung,
-  - 3. die Information, ob die Anforderungen nach Artikel 36 Absatz 2 der Verordnung vom 25. Mai 2011[^14] über tierische Nebenprodukte erfüllt worden sind;
-- c. aus dem Informationssystem Antibiotika in der Veterinärmedizin nach der Verordnung vom 31. Oktober 2018[^15] über das Informationssystem Antibiotika in der Veterinärmedizin (ISABV-V): die Verbrauchsdaten der Tierhalterinnen und Tierhalter nach Artikel 2 Absatz 1 Buchstabe b Ziffer 1 ISABV-V;
-- d.[^16] aus dem Fleko nach der ISLK-V: die Ergebnisse der Schlachttieruntersuchung sowie die Ergebnisse der Fleischuntersuchung, die die Genusstauglichkeit betreffen;
+  - 3. die Information, ob die Anforderungen nach Artikel 36 Absatz 2 der Verordnung vom 25. Mai 2011[^16] über tierische Nebenprodukte erfüllt worden sind;
+- c. aus dem Informationssystem Antibiotika in der Veterinärmedizin nach der Verordnung vom 31. Oktober 2018[^17] über das Informationssystem Antibiotika in der Veterinärmedizin (ISABV-V): die Verbrauchsdaten der Tierhalterinnen und Tierhalter nach Artikel 2 Absatz 1 Buchstabe b Ziffer 1 ISABV-V;
+- d.[^18] aus dem Fleko nach der ISLK-V: die Ergebnisse der Schlachttieruntersuchung sowie die Ergebnisse der Fleischuntersuchung, die die Genusstauglichkeit betreffen;
 - e. aus dem E-Transit: die Informationen über elektronisch erstellte Begleitdokumente;
 - f. aus dem IAM-System: die Daten zu den Benutzerinnen und Benutzern der TVD.
 
@@ -209,7 +209,7 @@ Tierhalterinnen und Tierhalter mit Tieren der Rindergattung, Büffeln, Bisons, T
 
 <sup>1</sup>
 
-Eigentümerinnen und Eigentümer von Equiden, Personen, die Equiden nach Artikel 15*a* Absatz 2 TSV[^17] kennzeichnen, beauftragte Dritte nach Artikel 23 sowie Fleischverarbeitungs- und Fleischhandelsbetriebe, die ein Gesuch um Kontingentsanteile nach Artikel 24*b* SV[^18] stellen wollen, müssen sich im IAM-System registrieren und dabei folgende Daten übermitteln:
+Eigentümerinnen und Eigentümer von Equiden, Personen, die Equiden nach Artikel 15*a* Absatz 2 TSV[^19] kennzeichnen, beauftragte Dritte nach Artikel 23 sowie Fleischverarbeitungs- und Fleischhandelsbetriebe, die ein Gesuch um Kontingentsanteile nach Artikel 24*b* SV[^20] stellen wollen, müssen sich im IAM-System registrieren und dabei folgende Daten übermitteln:
 
 - a. Name und Adresse;
 - b. Telefonnummer und Korrespondenzsprache;
@@ -253,7 +253,7 @@ Für Tiere der Schweinegattung müssen die Tierhalterinnen und Tierhalter die Da
 
 <sup>3</sup> Wurde bei der Geburt oder bei der Einfuhr eine erwartete Endgrösse von über 148 cm angegeben und erreicht das erwachsene Tier diese Endgrösse nicht, so muss die Eigentümerin oder der Eigentümer die korrigierte Angabe an die TVD übermitteln.
 
-<sup>4</sup> Personen, die Equiden nach Artikel 15*a* Absatz 2 TSV[^19] kennzeichnen, müssen die Daten nach Anhang 1 Ziffer 4 Buchstabe k an die TVD übermitteln.
+<sup>4</sup> Personen, die Equiden nach Artikel 15*a* Absatz 2 TSV[^21] kennzeichnen, müssen die Daten nach Anhang 1 Ziffer 4 Buchstabe k an die TVD übermitteln.
 
 <sup>5</sup>
 
@@ -264,7 +264,7 @@ Schlachtbetriebe müssen die folgenden Daten an die TVD übermitteln:
 
 ###### Art. 20 Ermächtigung zur Änderung von Daten zu Equiden
 
-Bei der Geburt eines Equiden kann die Eigentümerin oder der Eigentümer die Stelle, die den Equidenpass (Art. 15*c* TSV[^20]) ausstellt, ermächtigen, vor der Bestellung des Grundpasses die Daten des Equiden in der TVD zu ändern.
+Bei der Geburt eines Equiden kann die Eigentümerin oder der Eigentümer die Stelle, die den Equidenpass (Art. 15*c* TSV[^22]) ausstellt, ermächtigen, vor der Bestellung des Grundpasses die Daten des Equiden in der TVD zu ändern.
 
 ###### Art. 21 Daten zu Hausgeflügel
 
@@ -290,15 +290,15 @@ Die Identitas AG prüft die Daten nach den Artikeln 16–21 auf ihre Vollständi
 
 ###### Art. 25 Berichtigung von Daten
 
-<sup>1</sup> Die meldepflichtigen Personen und die beauftragten Personen können die von ihnen übermittelten Daten innerhalb von 10 Tagen online ändern oder löschen, mit Ausnahme der Änderung des Verwendungszwecks bei Equiden nach Anhang 1 Ziffer 4 Buchstabe f.[^21]
+<sup>1</sup> Die meldepflichtigen Personen und die beauftragten Personen können die von ihnen übermittelten Daten innerhalb von 10 Tagen online ändern oder löschen, mit Ausnahme der Änderung des Verwendungszwecks bei Equiden nach Anhang 1 Ziffer 4 Buchstabe f.[^23]
 
 <sup>2</sup> Schlachtbetriebe können die TVD-Nummer der Gesuchstellerin oder des Gesuchstellers nach Anhang 1 Ziffer 1 Buchstabe e Ziffer 7, Ziffer 2 Buchstabe e Ziffer 7 sowie Ziffer 4 Buchstabe j Ziffer 5 bis 30 Tage nach der Schlachtung online ändern.
 
 <sup>3</sup> Die meldepflichtigen Personen und die beauftragten Personen können bei der Identitas AG bis 1 Jahr nach dem Tod eines Tiers telefonisch oder schriftlich eine Berichtigung der von ihnen übermittelten Daten beantragen.
 
-<sup>4</sup> Für die Berichtigung von Daten nach Anhang 1 Ziffer 1 Buchstaben c–e, Ziffer 2 Buchstaben c–e sowie Ziffer 3 Buchstaben b und c sind die Begleitdokumente nach Artikel 12 TSV[^22] einzureichen.
+<sup>4</sup> Für die Berichtigung von Daten nach Anhang 1 Ziffer 1 Buchstaben c–e, Ziffer 2 Buchstaben c–e sowie Ziffer 3 Buchstaben b und c sind die Begleitdokumente nach Artikel 12 TSV[^24] einzureichen.
 
-<sup>5</sup> Die kantonalen Stellen, die für den Vollzug der Tierseuchengesetzgebung zuständig sind, können bei der Identitas AG telefonisch oder schriftlich eine Berichtigung von Daten nach Anhang 1 beantragen.[^23]
+<sup>5</sup> Die kantonalen Stellen, die für den Vollzug der Tierseuchengesetzgebung zuständig sind, können bei der Identitas AG telefonisch oder schriftlich eine Berichtigung von Daten nach Anhang 1 beantragen.[^25]
 
 ###### Art. 26 Aktualisierung des Tiergeschichtenstatus bei Klauentieren
 
@@ -306,7 +306,7 @@ Die Identitas AG aktualisiert nach jeder Meldung zu einem Tier der Rindergattung
 
 ###### Art. 27 Zuteilung der UELN, Aufnahmebestätigung und Datenübermittlung im Bereich Equiden
 
-<sup>1</sup> Die Identitas AG teilt jedem Equiden aufgrund der Geburtsmeldung die UELN zu. Ausnahmen für im Ausland anerkannte Organisationen sind in Artikel 15*f* TSV[^24] geregelt.
+<sup>1</sup> Die Identitas AG teilt jedem Equiden aufgrund der Geburtsmeldung die UELN zu. Ausnahmen für im Ausland anerkannte Organisationen sind in Artikel 15*f* TSV[^26] geregelt.
 
 <sup>2</sup>
 
@@ -315,7 +315,7 @@ Sie stellt der Eigentümerin oder dem Eigentümer und der Tierhalterin oder dem 
 - a. der dem Tier zugeteilten UELN;
 - b. den nach Anhang 1 Ziffer 4 Buchstabe a erfassten Daten;
 - c. einem Hinweis auf das weitere Vorgehen in Bezug auf Kennzeichnung (Art. 15*a* Abs. 1 TSV) und Passausstellung (Art. 15*c* Abs. 1 TSV);
-- d. einem Abschnitt zur Erfüllung der Mitteilungspflicht bei Halterwechsel nach Artikel 23 TAMV[^25] und zur Gesundheitsmeldung nach Artikel 24 der Verordnung vom 16. Dezember 2016[^26] über das Schlachten und die Fleischkontrolle.
+- d. einem Abschnitt zur Erfüllung der Mitteilungspflicht bei Halterwechsel nach Artikel 23 TAMV[^27] und zur Gesundheitsmeldung nach Artikel 24 der Verordnung vom 16. Dezember 2016[^28] über das Schlachten und die Fleischkontrolle.
 
 <sup>3</sup>
 
@@ -324,14 +324,14 @@ Sie übermittelt der Organisation der Arbeitswelt Pferdeberufe für die Erhebung
 - a. die TVD-Nummer der Tierhaltung;
 - b. Name, Adresse, E-Mail-Adresse und Telefonnummer der Tierhalterin oder des Tierhalters;
 - c. die Anzahl Equiden, die in der Tierhaltung stehen;
-- d.[^27] die Anzahl Equiden mit einem Alter von über 3 Jahren, die in der Tierhaltung stehen;
+- d.[^29] die Anzahl Equiden mit einem Alter von über 3 Jahren, die in der Tierhaltung stehen;
 - e. die Anzahl Equiden, bei denen die Eigentümerin oder der Eigentümer den Wechsel der Tierhaltung nicht gemeldet hat.
 
 ###### Art. 28 Ausstellung von Tierpässen sowie von Grundpässen für Equiden, Zustellung des Equiden-Klebers
 
 <sup>1</sup> Die Identitas AG stellt Tierpässe für Tiere der Rindergattung, Büffel und Bisons aus, die für die Ausfuhr bestimmt sind.
 
-<sup>2</sup> Sie stellt Grundpässe für Equiden aus und stellt diese den passausstellenden Stellen nach Artikel 15*d*<sup>bis</sup> Absatz 2 TSV[^28] auf Gesuch hin zur Verfügung.
+<sup>2</sup> Sie stellt Grundpässe für Equiden aus und stellt diese den passausstellenden Stellen nach Artikel 15*d*<sup>bis</sup> Absatz 2 TSV[^30] auf Gesuch hin zur Verfügung.
 
 <sup>3</sup> Bei der Änderung des Verwendungszwecks eines Equiden von Nutztier zu Heimtier stellt sie der Eigentümerin oder dem Eigentümer den entsprechenden Kleber für den Equidenpass zu.
 
@@ -339,20 +339,20 @@ Sie übermittelt der Organisation der Arbeitswelt Pferdeberufe für die Erhebung
 
 ###### Art. 29 Sicherstellung der Gesuchseinreichung
 
-Die Identitas AG stellt sicher, dass Gesuche um Kontingentsanteile nach Artikel 24*b* SV[^29] über die TVD eingereicht werden können.
+Die Identitas AG stellt sicher, dass Gesuche um Kontingentsanteile nach Artikel 24*b* SV[^31] über die TVD eingereicht werden können.
 
 ###### Art. 30 Ermittlung der Daten für die Kontingentszuteilung
 
 Die Identitas AG ermittelt für jede Bemessungsperiode pro Gesuchstellerin oder Gesuchsteller die folgenden Daten und übermittelt sie dem BLW bis zum 7. September vor Beginn der Kontingentsperiode:
 
-- a. die Zahl der geschlachteten Tiere der Rinder-, der Schaf-, der Ziegen- und der Pferdegattung nach Artikel 24*a* SV[^30];
-- b. die Nummern der Generaleinfuhrbewilligungen von allfälligen Kontingentsanteilsberechtigten nach Artikel 14 Absätze 1 und 2 der Agrareinfuhrverordnung vom 26. Oktober 2011[^31].
+- a. die Zahl der geschlachteten Tiere der Rinder-, der Schaf-, der Ziegen- und der Pferdegattung nach Artikel 24*a* SV[^32];
+- b. die Nummern der Generaleinfuhrbewilligungen von allfälligen Kontingentsanteilsberechtigten nach Artikel 14 Absätze 1 und 2 der Agrareinfuhrverordnung vom 26. Oktober 2011[^33].
 
 ## 4. Abschnitt: Ergebnisse der neutralen Qualitätseinstufung für geschlachtete Tiere
 
 ###### Art. 31
 
-<sup>1</sup> Die Identitas AG bearbeitet die Ergebnisse der neutralen Qualitätseinstufung nach Artikel 3 Absatz 3 SV[^32].
+<sup>1</sup> Die Identitas AG bearbeitet die Ergebnisse der neutralen Qualitätseinstufung nach Artikel 3 Absatz 3 SV[^34].
 
 <sup>2</sup> Sie liefert der mit der neutralen Qualitätseinstufung nach Artikel 3 SV beauftragten Organisation die Ergebnisse dieser Qualitätseinstufung.
 
@@ -373,16 +373,16 @@ Jede Person kann in folgende Daten Einsicht nehmen und sie verwenden:
 - a. Daten, die sie betreffen;
 - b.
   Daten zu Tierhaltungen:
-  - 1. bei landwirtschaftlichen Tierhaltungen nach Artikel 11 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^33] (LBV): die Gebietszugehörigkeit,
+  - 1. bei landwirtschaftlichen Tierhaltungen nach Artikel 11 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^35] (LBV): die Gebietszugehörigkeit,
   - 2. bei Tierhaltungen mit Tieren der Rindergattung, Büffeln oder Bisons: den BVD-Status,
-  - 3.[^34] bei Tierhaltungen mit Tieren der Schafgattung: den Moderhinkestatus;
+  - 3.[^36] bei Tierhaltungen mit Tieren der Schafgattung: den Moderhinkestatus;
 - c.
   Daten zu einzelnen Tieren:
   - 1. Tiergeschichte,
   - 2. Tierdetail,
   - 3. bei Tieren der Rindergattung, Büffeln und Bisons: den BVD-Status, den Tiergeschichtenstatus und das Geburtsdatum,
   - 4. bei Tieren der Schaf- und der Ziegengattung: den Tiergeschichtenstatus und das Geburtsdatum,
-  - 5. bei Equiden: den Verwendungszweck nach Artikel 15 TAMV[^35].
+  - 5. bei Equiden: den Verwendungszweck nach Artikel 15 TAMV[^37].
 
 <sup>2</sup> Die TVD-Nummer der Tierhaltung dient als Schlüssel für die Einsichtnahme in die Daten nach Absatz 1 Buchstabe b. Die Identifikationsnummer des Tiers oder die Mikrochipnummer des Tiers dienen als Schlüssel für die Einsichtnahme in die Daten nach Absatz 1 Buchstabe c. Die Benutzerin oder der Benutzer beschafft die Schlüssel selber.
 
@@ -396,7 +396,7 @@ Das BLW, das BLV, die Bundesämter für Statistik, für wirtschaftliche Landesve
 
 Die Zucht-, Produzenten- und Labelorganisationen sowie die Tiergesundheitsdienste können in folgende Daten ihrer Mitglieder Einsicht nehmen und sie verwenden:
 
-- a. TVD-Nummer, Standortadresse und Koordinaten von Tierhaltungen, Gemeindenummer sowie Tierhaltungstyp nach Artikel 6 Buchstabe o TSV[^36];
+- a. TVD-Nummer, Standortadresse und Koordinaten von Tierhaltungen, Gemeindenummer sowie Tierhaltungstyp nach Artikel 6 Buchstabe o TSV[^38];
 - b. Auflistung der Identifikationsnummern der Tiere, die in einer Tierhaltung stehen oder gestanden sind;
 - c. Name, Adresse und kantonale Identifikationsnummer von Tierhalterinnen und Tierhaltern;
 - d. Identifikationsnummern auf den Ohrmarken, die von der Identitas AG an die Mitglieder der betreffenden Organisation geliefert worden sind;
@@ -417,7 +417,7 @@ Tierhalterinnen und Tierhalter können in folgende Daten Einsicht nehmen und sie
 
 <sup>2</sup>
 
-Tierhalterinnen und Tierhalter, bei denen ein Tier gestanden ist, sowie eine allfällige Abtretungsempfängerin oder ein allfälliger Abtretungsempfänger nach Artikel 24 Absatz 3 SV[^37] können in folgende Daten Einsicht nehmen und sie verwenden:
+Tierhalterinnen und Tierhalter, bei denen ein Tier gestanden ist, sowie eine allfällige Abtretungsempfängerin oder ein allfälliger Abtretungsempfänger nach Artikel 24 Absatz 3 SV[^39] können in folgende Daten Einsicht nehmen und sie verwenden:
 
 - a. Ergebnisse der neutralen Qualitätseinstufung nach Artikel 3 Absatz 1 SV;
 - b. Rotwert der Farbe beim Kalbfleisch (L*-Wert);
@@ -431,7 +431,7 @@ Eigentümerinnen und Eigentümer von Equiden können in die Daten der Equiden, d
 
 Die beauftragten Personen nach Artikel 23 können in die gleichen Daten der TVD Einsicht nehmen und sie verwenden wie die Personen, von denen sie beauftragt sind.
 
-###### Art. 39[^38] Dritte
+###### Art. 39[^40] Dritte
 
 <sup>1</sup> Die Identitas AG kann auf Gesuch hin Dritten erlauben, für Zuchtzwecke oder wissenschaftliche Untersuchungszwecke in Daten Einsicht zu nehmen und sie zu verwenden. Sie entscheidet im Einvernehmen mit dem BLW.
 
@@ -448,7 +448,7 @@ Die beauftragten Personen nach Artikel 23 können in die gleichen Daten der TVD 
 Die folgenden Informationssysteme können mittels Schnittstellen die Daten aus der TVD beziehen:
 
 - a. das ASAN;
-- b.[^39] das Informationssystem für Resultate von Kontrollen und Untersuchungen nach der ISLK-V[^40];
+- b.[^41] das Informationssystem für Resultate von Kontrollen und Untersuchungen nach der ISLK-V[^42];
 - c. das Informationssystem Antibiotika in der Veterinärmedizin;
 - d. das Informationssystem für Kontrolldaten;
 - e. das Auswertungs- und Analysesystem für Lebensmittel und Veterinary Public Health;
@@ -476,9 +476,9 @@ Der GVE-Rechner kann folgende Daten aus anderen Informationssystemen beziehen:
 
 <sup>1</sup>
 
-Die Identitas AG berechnet für Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden jährlich nach Tierkategorie pro Tierhaltung die Daten nach den Artikeln 36 und 37 der Direktzahlungsverordnung vom 23. Oktober 2013[^41] (DZV):
+Die Identitas AG berechnet für Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden jährlich nach Tierkategorie pro Tierhaltung die Daten nach den Artikeln 36 und 37 der Direktzahlungsverordnung vom 23. Oktober 2013[^43] (DZV):
 
-- a. für Ganzjahresbetriebe nach Artikel 6 LBV[^42]: den massgebenden Tierbestand und den Bestand am 1. Januar, mit Auflistung aller Einzeltiere;
+- a. für Ganzjahresbetriebe nach Artikel 6 LBV[^44]: den massgebenden Tierbestand und den Bestand am 1. Januar, mit Auflistung aller Einzeltiere;
 - b. für Sömmerungs- und Gemeinschaftsweidebetriebe nach den Artikeln 8 und 9 LBV, ohne Bisons: den massgebenden Tierbestand und den Bestand am 25. Juli, mit Auflistung aller Einzeltiere;
 - c. die Entwicklung des Bestands in den Bemessungsperioden nach Artikel 36 DZV auf Ganzjahres-, Sömmerungs- und Gemeinschaftsweidebetrieben.
 
@@ -488,17 +488,17 @@ Die Identitas AG berechnet für Tiere der Rindergattung, Wasserbüffel, Bisons u
 
 <sup>4</sup> Das BLW erlässt Vorgaben, wie die Daten zu berechnen und in welcher Form sie zur Verfügung zu stellen sind.
 
-###### Art. 44[^43]
+###### Art. 44[^45]
 
 ###### Art. 45 Erstellen des GVE-Verzeichnisses für Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden
 
-Die Identitas AG stellt den Tierhalterinnen und Tierhaltern jeweils bis spätestens 15 Tage nach Ablauf der Bemessungsperioden nach Artikel 36 DZV[^44] auf elektronischem Weg ein Verzeichnis ihrer Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden zur Verfügung. Dieses Verzeichnis enthält:
+Die Identitas AG stellt den Tierhalterinnen und Tierhaltern jeweils bis spätestens 15 Tage nach Ablauf der Bemessungsperioden nach Artikel 36 DZV[^46] auf elektronischem Weg ein Verzeichnis ihrer Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden zur Verfügung. Dieses Verzeichnis enthält:
 
 - a. die Angaben nach Artikel 43 Absatz 1;
 - b. für Tiere der Rindergattung, Wasserbüffel und Bisons: die Angaben zur Nutzungsart nach Anhang 1 Ziffer 1 Buchstabe h Ziffer 3;
-- c. für Equiden: die Angaben zum Verwendungszweck nach Artikel 15 TAMV[^45].
+- c. für Equiden: die Angaben zum Verwendungszweck nach Artikel 15 TAMV[^47].
 
-###### Art. 46[^46]
+###### Art. 46[^48]
 
 ###### Art. 47 Bereitstellen eines Berechnungsintruments für Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden
 
@@ -507,7 +507,7 @@ Die Identitas AG stellt den Tierhalterinnen und Tierhaltern sowie den Amtsstelle
 - a. den Bestand an Tieren der Rindergattung, Wasserbüffeln, Bisons und Equiden nach Tierkategorien in Grossvieheinheiten;
 - b. für die Alpung und Sömmerung den Bestand an Tieren der Rindergattung, Wasserbüffeln und Equiden nach Tierkategorien in Normalstössen.
 
-###### Art. 48[^47]
+###### Art. 48[^49]
 
 ###### Art. 49 Zugriffsrechte sowie Schnittstellen zu anderen Systemen
 
@@ -521,9 +521,9 @@ Die Identitas AG stellt den Tierhalterinnen und Tierhaltern sowie den Amtsstelle
 
 ###### Art. 50 Zweck und Inhalt des E-Transit
 
-<sup>1</sup> Das E-Transit ist ein Informationssystem zur Ausstellung und Bearbeitung von elektronischen Begleitdokumenten für Klauentiere nach Artikel 12 TSV[^48].
+<sup>1</sup> Das E-Transit ist ein Informationssystem zur Ausstellung und Bearbeitung von elektronischen Begleitdokumenten für Klauentiere nach Artikel 12 TSV[^50].
 
-<sup>2</sup> Es enthält die Daten nach Artikel 12 Absatz 2 TSV und Artikel 152 Absatz 1 Buchstabe e der Tierschutzverordnung vom 23. April 2008[^49].
+<sup>2</sup> Es enthält die Daten nach Artikel 12 Absatz 2 TSV und Artikel 152 Absatz 1 Buchstabe e der Tierschutzverordnung vom 23. April 2008[^51].
 
 ###### Art. 51 Zuteilung der Identifikationsnummer
 
@@ -546,15 +546,15 @@ Das E-Transit kann folgende Daten aus anderen Informationssystemen beziehen:
 
 <sup>1</sup> Tierhalterinnen und Tierhalter können elektronische Begleitdokumente ausstellen.
 
-<sup>2</sup> Tierhalterinnen und Tierhalter, Transporteure und Tierhandelsunternehmen können elektronische Begleitdokumente einsehen, verwenden und während der Gültigkeitsdauer des Begleitdokuments nach Artikel 12*a* TSV[^50] ergänzen.
+<sup>2</sup> Tierhalterinnen und Tierhalter, Transporteure und Tierhandelsunternehmen können elektronische Begleitdokumente einsehen, verwenden und während der Gültigkeitsdauer des Begleitdokuments nach Artikel 12*a* TSV[^52] ergänzen.
 
-<sup>3</sup> …[^51]
+<sup>3</sup> …[^53]
 
 <sup>4</sup> Polizeiorgane sowie Kontrollorgane, die im Auftrag von Dritten Tiertransporte kontrollieren, können beim BLW einen Zugriff auf das E-Transit beantragen. Nach Bewilligung des Gesuchs können sie die elektronischen Begleitdokumente einsehen und diese verwenden.
 
 <sup>5</sup> Die Identifikationsnummer nach Artikel 51 dient als Schlüssel für die Einsichtnahme in das elektronische Begleitdokument. Die Benutzerin oder der Benutzer beschafft die Schlüssel selber.
 
-<sup>6</sup> Das BLW, das BLV und die kantonalen Stellen, die für den Vollzug der Tierseuchen-, der Landwirtschafts-, der Tierschutz-, der Lebensmittel- und der Heilmittelgesetzgebung zuständig sind, können zur Erfüllung ihrer Aufgaben die elektronischen Begleitdokumente einsehen, verwenden und während der Gültigkeitsdauer des Begleitdokuments nach Artikel 12*a* TSV ergänzen.[^52]
+<sup>6</sup> Das BLW, das BLV und die kantonalen Stellen, die für den Vollzug der Tierseuchen-, der Landwirtschafts-, der Tierschutz-, der Lebensmittel- und der Heilmittelgesetzgebung zuständig sind, können zur Erfüllung ihrer Aufgaben die elektronischen Begleitdokumente einsehen, verwenden und während der Gültigkeitsdauer des Begleitdokuments nach Artikel 12*a* TSV ergänzen.[^54]
 
 ###### Art. 55 Schnittstellen zu anderen Systemen
 
@@ -582,11 +582,11 @@ Das E-Transit kann folgende Daten aus anderen Informationssystemen beziehen:
 
 ###### Art. 58 Auszahlung der Entsorgungsbeiträge
 
-Die Identitas AG zahlt die Entsorgungsbeiträge nach der Verordnung vom 10. November 2004[^53] über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten aus.
+Die Identitas AG zahlt die Entsorgungsbeiträge nach der Verordnung vom 10. November 2004[^55] über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten aus.
 
 ###### Art. 59 Schlachtabgabe
 
-Die Identitas AG vereinnahmt die Schlachtabgabe nach Artikel 38*a* TSV[^54] und liefert sie dem BLV ab.
+Die Identitas AG vereinnahmt die Schlachtabgabe nach Artikel 38*a* TSV[^56] und liefert sie dem BLV ab.
 
 ###### Art. 60 Aufbewahrung und Archivierung der Daten
 
@@ -594,7 +594,7 @@ Die Identitas AG vereinnahmt die Schlachtabgabe nach Artikel 38*a* TSV[^54] und 
 
 <sup>2</sup> Die Daten des E-Transit zu elektronischen Begleitdokumenten sind von der Identitas AG während 3 Jahren aufzubewahren.
 
-<sup>3</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^55].
+<sup>3</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^57].
 
 <sup>4</sup> Sobald die Identitas AG eine Aufgabe für den Bund nicht mehr erfüllt, sind die Daten dem Bundesarchiv anzubieten.
 
@@ -635,7 +635,7 @@ Die Gebühren nach Artikel 45*b* Absatz 3 TSG dienen ausschliesslich der Finanzi
 
 <sup>3</sup> Ist in Anhang 2 kein Ansatz festgelegt, so werden die Gebühren nach Zeitaufwand berechnet. Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis des ausführenden Personals 75–200 Franken.
 
-<sup>4</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^56].
+<sup>4</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^58].
 
 ###### Art. 63 Rechnungsstellung und Gebührenverfügung
 
@@ -742,7 +742,7 @@ Zu den Tieren der Rindergattung, Büffeln und Bisons sind folgende Daten zu übe
   - 3. die Identifikationsnummer des Tiers,
   - 4. das Schlachtdatum,
   - 5. das Datum der Meldung,
-  - 6. das Ergebnis der neutralen Qualitätseinstufung nach Artikel 3 Absatz 1 SV[^57], sofern erhoben,
+  - 6. das Ergebnis der neutralen Qualitätseinstufung nach Artikel 3 Absatz 1 SV[^59], sofern erhoben,
   - 7. die TVD-Nummer der Gesuchstellerin, sofern die Schlachtung bei einem Gesuch um Kontingentsanteile nach Artikel 24*b* SV geltend gemacht werden soll;
 - f.
   bei der Verendung eines Tiers:
@@ -922,7 +922,7 @@ Zu Equiden sind folgende Daten zu übermitteln:
   - 7. eine allfällige Kastration gemäss Equidenpass,
   - 8. das Einfuhrdatum,
   - 9.
-    den Verwendungszweck nach Artikel 15 TAMV[^58]:
+    den Verwendungszweck nach Artikel 15 TAMV[^60]:
     - – Nutztier
     - – Heimtier, gemäss Equidenpass,
   - 10.
@@ -1083,14 +1083,14 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. TVD-Verordnung vom 26. Oktober 2011[^59]
-- 2. Verordnung vom 28. Oktober 2015[^60] über die Gebühren für den Tierverkehr
+- 1. TVD-Verordnung vom 26. Oktober 2011[^61]
+- 2. Verordnung vom 28. Oktober 2015[^62] über die Gebühren für den Tierverkehr
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^61]
+…[^63]
 
 [^1]: SR 916.40
 [^2]: SR 910.1
@@ -1099,57 +1099,59 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^5]: Fassung gemäss Anhang 4 Ziff. II 9 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
 [^6]: SR 916.408
 [^7]: SR 919.117.71
-[^8]: SR 916.341
-[^9]: SR 812.212.27
-[^10]: SR 919.117.71
-[^11]: SR 916.401
-[^12]: SR 916.408
-[^13]: Fassung gemäss Anhang 4 Ziff. II 9 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
-[^14]: SR 916.441.22
-[^15]: SR 812.214.4
-[^16]: Fassung gemäss Anhang 4 Ziff. II 9 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
-[^17]: SR 916.401
-[^18]: SR 910.341
+[^8]: Fassung gemäss Anhang 2 Ziff. II 128 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^9]: Fassung gemäss Anhang 2 Ziff. II 128 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^10]: SR 916.341
+[^11]: SR 812.212.27
+[^12]: SR 919.117.71
+[^13]: SR 916.401
+[^14]: SR 916.408
+[^15]: Fassung gemäss Anhang 4 Ziff. II 9 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^16]: SR 916.441.22
+[^17]: SR 812.214.4
+[^18]: Fassung gemäss Anhang 4 Ziff. II 9 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
 [^19]: SR 916.401
-[^20]: SR 916.401
-[^21]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 760).
+[^20]: SR 910.341
+[^21]: SR 916.401
 [^22]: SR 916.401
-[^23]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 760).
+[^23]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 760).
 [^24]: SR 916.401
-[^25]: SR 812.212.27
-[^26]: SR 817.190
-[^27]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 760).
-[^28]: SR 916.401
-[^29]: SR 916.341
-[^30]: SR 916.341
-[^31]: SR 916.01
+[^25]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 760).
+[^26]: SR 916.401
+[^27]: SR 812.212.27
+[^28]: SR 817.190
+[^29]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 760).
+[^30]: SR 916.401
+[^31]: SR 916.341
 [^32]: SR 916.341
-[^33]: SR 910.91
-[^34]: In Kraft seit 1. Jan. 2023 in Kraft (Art. 69 Abs. 3).
-[^35]: SR 812.212.27
-[^36]: SR 916.401
-[^37]: SR 916.341
-[^38]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 760).
-[^39]: Fassung gemäss Anhang 4 Ziff. II 9 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
-[^40]: SR 916.408
-[^41]: SR 910.13
-[^42]: SR 910.91
-[^43]: Tritt am 1. Januar 2024 in Kraft (Art. 69 Abs. 2).
-[^44]: SR 910.13
-[^45]: SR 812.212.27
-[^46]: Tritt am 1. Januar 2024 in Kraft (Art. 69 Abs. 2).
-[^47]: Tritt am 1. Januar 2024 in Kraft (Art. 69 Abs. 2).
-[^48]: SR 916.401
-[^49]: SR 455.1
+[^33]: SR 916.01
+[^34]: SR 916.341
+[^35]: SR 910.91
+[^36]: In Kraft seit 1. Jan. 2023 in Kraft (Art. 69 Abs. 3).
+[^37]: SR 812.212.27
+[^38]: SR 916.401
+[^39]: SR 916.341
+[^40]: Fassung gemäss Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 760).
+[^41]: Fassung gemäss Anhang 4 Ziff. II 9 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^42]: SR 916.408
+[^43]: SR 910.13
+[^44]: SR 910.91
+[^45]: Tritt am 1. Januar 2024 in Kraft (Art. 69 Abs. 2).
+[^46]: SR 910.13
+[^47]: SR 812.212.27
+[^48]: Tritt am 1. Januar 2024 in Kraft (Art. 69 Abs. 2).
+[^49]: Tritt am 1. Januar 2024 in Kraft (Art. 69 Abs. 2).
 [^50]: SR 916.401
-[^51]: Aufgehoben durch Ziff. I der V vom 2. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 760).
-[^52]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 760).
-[^53]: SR 916.407
-[^54]: SR 916.401
-[^55]: SR 152.1
-[^56]: SR 172.041.1
-[^57]: SR 916.341
-[^58]: SR 812.212.27
-[^59]: [AS 2011 5453; 2012 6859 Anhang Ziff. 1; 2013 1753, 3041 Ziff. I 13, 3999; 2014 1389, 2243 Anhang Ziff. 2; 2015 4255 Anhang Ziff. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 Art. 20 Ziff. 2, 4543 Anhang Ziff. 2; 2019 3673 Ziff. I; 2020 2441 Anhang 4 Ziff. 9; 2021 219 Anhang Ziff. 1]
-[^60]: [AS 2015 4577; 2017 6153; 2018 2091, 4697; 2019 3673 Ziff. II; 2020 5757]
-[^61]: Die Änderungen können unter AS 2021 751 konsultiert werden.
+[^51]: SR 455.1
+[^52]: SR 916.401
+[^53]: Aufgehoben durch Ziff. I der V vom 2. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 760).
+[^54]: Eingefügt durch Ziff. I der V vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 760).
+[^55]: SR 916.407
+[^56]: SR 916.401
+[^57]: SR 152.1
+[^58]: SR 172.041.1
+[^59]: SR 916.341
+[^60]: SR 812.212.27
+[^61]: [AS 2011 5453; 2012 6859 Anhang Ziff. 1; 2013 1753, 3041 Ziff. I 13, 3999; 2014 1389, 2243 Anhang Ziff. 2; 2015 4255 Anhang Ziff. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 Art. 20 Ziff. 2, 4543 Anhang Ziff. 2; 2019 3673 Ziff. I; 2020 2441 Anhang 4 Ziff. 9; 2021 219 Anhang Ziff. 1]
+[^62]: [AS 2015 4577; 2017 6153; 2018 2091, 4697; 2019 3673 Ziff. II; 2020 5757]
+[^63]: Die Änderungen können unter AS 2021 751 konsultiert werden.
