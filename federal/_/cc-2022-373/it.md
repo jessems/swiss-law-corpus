@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/373"
 title: "Legge federale del 17 dicembre 2021 sul trasporto di merci sotterraneo (LTMS)"
 short: "LTMS"
 lang: "it"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/373/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2022-373-20220801-it-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/373/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2022-373-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sul trasporto di merci sotterraneo
 
 (LTMS)
 
-del 17 dicembre 2021 (Stato 1° agosto 2022)
+del 17 dicembre 2021 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -331,11 +331,11 @@ Dopo aver valutato la proporzionalità del provvedimento, l’UFT può pubblicar
 
 <sup>4</sup> Il Consiglio federale disciplina i dettagli, in particolare la forma della pubblicazione.
 
-###### Art. 36 Trattamento di dati da parte delle imprese
+###### Art. 36[^19] Trattamento di dati da parte delle imprese
 
-<sup>1</sup> Per le loro attività, le imprese sottostanno agli articoli 12–15 della legge federale del 19 giugno 1992[^19] sulla protezione dei dati (LPD).
+<sup>1</sup> Per le loro attività, le imprese sottostanno agli articoli 30–32 della legge federale del 25 settembre 2020[^20] sulla protezione dei dati (LPD).
 
-<sup>2</sup> La vigilanza è retta dall’articolo 29 LPD.
+<sup>2</sup> La vigilanza è retta dagli articoli 49–53 LPD.
 
 # Sezione 6: Costi di mantenimento degli enti di difesa
 
@@ -377,15 +377,9 @@ I Cantoni perseguono e giudicano le infrazioni alla presente legge.
 
 <sup>2</sup> Emana le disposizioni d’esecuzione. Può emanare in particolare prescrizioni per impedire discriminazioni nell’accesso ai servizi di trasporto.
 
-###### Art. 42 Coordinamento
+###### Art. 42
 
-All’entrata in vigore della legge federale del 25 settembre 2020[^20] sulla protezione dei dati la disposizione qui appresso ha il seguente tenore:
-
-###### Art. 36 Trattamento di dati da parte delle imprese
-
-<sup>1</sup> Per le loro attività, le imprese sottostanno agli articoli 30–32 della legge federale del 25 settembre 2020[^21] sulla protezione dei dati (LPD).
-
-<sup>2</sup> La vigilanza è retta dagli articoli 49–53 LPD.
+... [^21]
 
 ###### Art. 43 Referendum ed entrata in vigore
 
@@ -413,7 +407,7 @@ Data dell’entrata in vigore: 1° agosto 2022[^22]
 [^16]: RS 814.01
 [^17]: RS 711
 [^18]: RS 742.101
-[^19]: RS 235.1
+[^19]: Testo giusta l’art 42 qui avanti, in vigore dal 1° set. 2023 (RU 2022 491).
 [^20]: RS 235.1; FF 2020 6695
-[^21]: RS 235.1; FF 2020 6695
+[^21]: La disp. di coordinazione può essere consultata alla RU 2022 373.
 [^22]: DCF del 22 giu. 2022.
