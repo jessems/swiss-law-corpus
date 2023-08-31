@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/340"
 title: "Ordinanza del 25 maggio 2011 concernente l'impiego delle designazioni «montagna» e «alpe» per i prodotti agricoli e le derrate alimentari da essi ottenute (Ordinanza sulle designazioni «montagna» e «alpe», ODMA)"
 short: "ODMA"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2011-340-20210101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2011-340-20230901-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’impiego delle designazioni «montagna» e «alpe» 
 
 (Ordinanza sulle designazioni «montagna» e «alpe», ODMA)
 
-del 25 maggio 2011 (Stato 1° gennaio 2021)
+del 25 maggio 2011 (Stato 1° settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -142,13 +142,13 @@ Gli enti di certificazione devono essere autorizzati, su richiesta, dall’Uffic
   - 1. elaborazione di una strategia basata sul rischio per il controllo delle aziende,
   - 2. scambio di informazioni con altri enti di certificazione o con terzi incaricati da questi ultimi e con le autorità esecutive,
   - 3. applicazione e monitoraggio dei provvedimenti adottati in virtù dell’articolo 14*a* capoverso 4 in caso di irregolarità,
-  - 4. rispetto delle disposizioni della legge federale del 19 giugno 1992[^17] sulla protezione dei dati.
+  - 4.[^17] rispetto delle disposizioni della legge federale del 25 settembre 2020[^18] sulla protezione dei dati.
 
 <sup>2</sup> Devono inoltre adempiere gli obblighi di cui agli articoli 12 e 12*a*.
 
 <sup>3</sup> L’UFAG può sospendere o revocare l’autorizzazione di un ente di certificazione se questi non adempie le esigenze e gli oneri. Informa immediatamente il Servizio d’accreditamento svizzero (SAS) della decisione.
 
-###### Art. 12[^18] Controllo
+###### Art. 12[^19] Controllo
 
 <sup>1</sup>
 
@@ -172,7 +172,7 @@ Ogni ente di certificazione deve garantire che nelle aziende per le quali è res
 
 <sup>5</sup> L’ente di certificazione notifica le infrazioni constatate alle autorità cantonali competenti e all’UFAG.
 
-###### Art. 12a[^19] Resoconto degli enti di certificazione
+###### Art. 12a[^20] Resoconto degli enti di certificazione
 
 Gli enti di certificazione forniscono all’UFAG annualmente un rapporto recante le seguenti indicazioni:
 
@@ -181,16 +181,16 @@ Gli enti di certificazione forniscono all’UFAG annualmente un rapporto recante
 
 ###### Art. 13 Obblighi delle aziende
 
-Le aziende di cui all’articolo 12 capoverso 1 devono:[^20]
+Le aziende di cui all’articolo 12 capoverso 1 devono:[^21]
 
 - a. documentare i flussi delle merci;
 - b. tenere un elenco delle aziende che forniscono prodotti sottoposti alla presente ordinanza;
 - c. prendere tutti i provvedimenti necessari per identificare le partite di merci e per evitare qualsiasi confusione con i prodotti che non sono stati ottenuti conformemente alla presente ordinanza;
 - d. a scopi di controllo, permettere all’ente di certificazione di accedere a tutti gli spazi di produzione e mettere a sua disposizione le pezze giustificative necessarie, nonché fornirgli tutte le informazioni utili.
 
-# Sezione 4: Esecuzione[^21]
+# Sezione 4: Esecuzione[^22]
 
-###### Art. 14[^22] Competenze
+###### Art. 14[^23] Competenze
 
 <sup>1</sup> Se sono interessate derrate alimentari, gli organi cantonali di controllo delle derrate alimentari eseguono la presente ordinanza secondo la legislazione sulle derrate alimentari.
 
@@ -208,7 +208,7 @@ Nel quadro dell’esecuzione l’UFAG ha segnatamente i seguenti compiti:
 
 <sup>5</sup> I Cantoni notificano all’UFAG e agli enti di certificazione le infrazioni constatate.
 
-###### Art. 14a[^23] Vigilanza sugli enti di certificazione
+###### Art. 14a[^24] Vigilanza sugli enti di certificazione
 
 <sup>1</sup>
 
@@ -223,19 +223,19 @@ L’attività di vigilanza dell’UFAG comprende in particolare:
 
 <sup>4</sup> Può emanare istruzioni all’attenzione degli enti di certificazione. Queste comprendono altresì un catalogo per l’armonizzazione delle procedure degli enti di certificazione in caso di irregolarità.
 
-###### Art. 14b[^24] Ispezione annuale degli enti di certificazione
+###### Art. 14b[^25] Ispezione annuale degli enti di certificazione
 
 L’UFAG ispeziona annualmente gli enti di certificazione autorizzati in Svizzera secondo l’articolo 11, se ciò non è garantito nel quadro dell’accreditamento.
 
-# Sezione 5: Disposizioni finali[^25]
+# Sezione 5: Disposizioni finali[^26]
 
 ###### Art. 15 Diritto previgente: abrogazione
 
-L’ordinanza dell’8 novembre 2006[^26] sulle designazioni «montagna» e «alpe» è abrogata.
+L’ordinanza dell’8 novembre 2006[^27] sulle designazioni «montagna» e «alpe» è abrogata.
 
 ###### Art. 16 Disposizioni transitorie
 
-<sup>1</sup> I prodotti contenenti la designazione «montagna» o «alpe» possono recare designazioni in virtù dell’articolo 6 dell’ordinanza dell’8 novembre 2006[^27] sulle designazioni «montagna» e «alpe» fino al 31 dicembre 2013.
+<sup>1</sup> I prodotti contenenti la designazione «montagna» o «alpe» possono recare designazioni in virtù dell’articolo 6 dell’ordinanza dell’8 novembre 2006[^28] sulle designazioni «montagna» e «alpe» fino al 31 dicembre 2013.
 
 <sup>2</sup> Le scorte esistenti il 1° gennaio 2014, designate secondo il capoverso 1, possono essere consegnate fino al 31 dicembre 2014.
 
@@ -245,11 +245,11 @@ L’ordinanza dell’8 novembre 2006[^26] sulle designazioni «montagna» e «al
 
 <sup>5</sup> La designazione «Alpi» può essere impiegata in virtù del diritto vigente per prodotti di cui all’articolo 3 capoverso 2 fino al 31 dicembre 2013.
 
-<sup>6</sup> I marchi contenenti la designazione «Alpi», depositati in buona fede prima del 1° gennaio 2011, possono continuare a essere impiegati per i prodotti di cui all’articolo 3 capoverso 2 che non adempiono le esigenze della presente ordinanza.[^28]
+<sup>6</sup> I marchi contenenti la designazione «Alpi», depositati in buona fede prima del 1° gennaio 2011, possono continuare a essere impiegati per i prodotti di cui all’articolo 3 capoverso 2 che non adempiono le esigenze della presente ordinanza.[^29]
 
 <sup>7</sup> I marchi contenenti la designazione «Alpi», depositati tra il 1° gennaio 2011 e il 31 dicembre 2011, possono essere impiegati fino al 31 dicembre 2013 per prodotti di cui all’articolo 3 capoverso 2 che non adempiono le esigenze della presente ordinanza.
 
-###### Art. 16a[^29] Disposizione transitoria della modifica del 18 ottobre 2017
+###### Art. 16a[^30] Disposizione transitoria della modifica del 18 ottobre 2017
 
 Gli enti di certificazione e di controllo già attivi prima dell’entrata in vigore della modifica del 18 ottobre 2017 nel quadro della presente ordinanza e accreditati secondo l’articolo 11 capoverso 1 lettera a, si considerano autorizzati in qualità di enti di certificazione secondo l’articolo 11 capoverso 1.
 
@@ -262,7 +262,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2012.
 [^3]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
 [^4]: RS 912.1
 [^5]: RS 910.13
-[^6]: Nuovo testo giusta il n. 12 dell’all. 9 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
+[^6]: Nuovo testo giusta l’all. 9 n. 12 dell’O del 23 ott. 2013 sui pagamenti diretti, in vigore dal 1° gen. 2014 (RU 2013 4145).
 [^7]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
 [^8]: Introdotta dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5491).
 [^9]: Abrogati dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6089).
@@ -273,16 +273,17 @@ La presente ordinanza entra in vigore il 1° gennaio 2012.
 [^14]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 6089). Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5491).
 [^15]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
 [^16]: RS 946.512
-[^17]: RS 235.1
-[^18]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5491).
-[^19]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
-[^20]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5491).
-[^21]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
+[^17]: Nuovo testo giusta l’all. 2 n. II 127 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^18]: RS 235.1
+[^19]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5491).
+[^20]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
+[^21]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5491).
 [^22]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
-[^23]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
+[^23]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
 [^24]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
-[^25]: Originario avanti l’art. 14.
-[^26]: [RU 2006 4833, 2008 5835]
+[^25]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
+[^26]: Originario avanti l’art. 14.
 [^27]: [RU 2006 4833, 2008 5835]
-[^28]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
-[^29]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089 7645).
+[^28]: [RU 2006 4833, 2008 5835]
+[^29]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089).
+[^30]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6089 7645).

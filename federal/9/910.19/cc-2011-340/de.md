@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/340"
 title: "Verordnung vom 25. Mai 2011 über die Verwendung der Bezeichnungen «Berg» und «Alp» für landwirtschaftliche Erzeugnisse und daraus hergestellte Lebensmittel (Berg- und Alp-Verordnung, BAlV)"
 short: "BAlV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2011-340-20210101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/340/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2011-340-20230901-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Verwendung der Bezeichnungen<br>«Berg» und «Alp» fü
 
 (Berg- und Alp-Verordnung, BAlV)
 
-vom 25. Mai 2011 (Stand am 1. Januar 2021)
+vom 25. Mai 2011 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -95,7 +95,7 @@ Die Bezeichnung «Berg» beziehungsweise «Alp» darf auch verwendet werden, wen
 - d. bei Tieren: die Schlachtung und Zerlegung;
 - e.[^8] bei Honig: das Herausschleudern und die Verarbeitung zu genussfertigem Honig.
 
-<sup>4</sup> und <sup>5</sup>...[^9]
+<sup>4</sup> und <sup>5</sup>…[^9]
 
 ###### Art. 8a[^10] Verwendung der Bezeichnung «Berg» oder «Alp» für einzelne Zutaten landwirtschaftlichen Ursprungs
 
@@ -142,13 +142,13 @@ Die Zertifizierungsstellen müssen für ihre Tätigkeit gemäss dieser Verordnun
   - 1. Aufstellung einer risikobasierten Strategie für die Kontrolle der Betriebe,
   - 2. Informationsaustausch mit anderen Zertifizierungsstellen oder von diesen beauftragten Dritten und mit den mit Vollzugsaufgaben beauftragten Behörden,
   - 3. Anwendung und Weiterverfolgung der Massnahmen nach Artikel 14*a* Absatz 4 im Falle von Unregelmässigkeiten,
-  - 4. Einhaltung der Vorschriften des Bundesgesetzes vom 19. Juni 1992[^17] über den Datenschutz.
+  - 4.[^17] Einhaltung der Vorschriften des Datenschutzgesetzes vom 25. September 2020[^18].
 
 <sup>2</sup> Sie müssen zudem die Pflichten nach den Artikeln 12 und 12*a* erfüllen.
 
 <sup>3</sup> Das BLW kann die Zulassung einer Zertifizierungsstelle suspendieren oder entziehen, wenn eine Zertifizierungsstelle die Anforderungen und die Auflagen nicht erfüllt. Es informiert die der Schweizerischen Akkreditierungsstelle (SAS) umgehend über den Entscheid.
 
-###### Art. 12[^18] Kontrolle
+###### Art. 12[^19] Kontrolle
 
 <sup>1</sup>
 
@@ -172,7 +172,7 @@ Jede Zertifizierungsstelle muss sicherstellen, dass bei den Betrieben, für die 
 
 <sup>5</sup> Die Zertifizierungsstelle meldet den zuständigen kantonalen Behörden und dem BLW die festgestellten Verstösse.
 
-###### Art. 12a[^19] Berichterstattung der Zertifizierungsstellen
+###### Art. 12a[^20] Berichterstattung der Zertifizierungsstellen
 
 Die Zertifizierungsstellen liefern dem BLW jährlich einen Bericht mit folgenden Angaben:
 
@@ -181,16 +181,16 @@ Die Zertifizierungsstellen liefern dem BLW jährlich einen Bericht mit folgenden
 
 ###### Art. 13 Pflichten der Betriebe
 
-Die Betriebe nach Artikel 12 Absatz 1 müssen:[^20]
+Die Betriebe nach Artikel 12 Absatz 1 müssen:[^21]
 
 - a. die Warenflüsse dokumentieren;
 - b. eine Liste der Betriebe führen, die dieser Verordnung unterstehende Erzeugnisse liefern;
 - c. alle Massnahmen treffen, die zur Identifizierung der Warenpartien und zur Vermeidung der Vermischung mit Erzeugnissen, die nicht nach dieser Verordnung erzeugt wurden, erforderlich sind;
 - d. der Zertifizierungsstelle zu Kontrollzwecken Zugang zu sämtlichen Wirtschaftsräumen und Einsicht in die erforderlichen Belege gewähren sowie alle zweckdienlichen Auskünfte erteilen.
 
-# 4. Abschnitt: Vollzug[^21]
+# 4. Abschnitt: Vollzug[^22]
 
-###### Art. 14[^22] Zuständigkeiten
+###### Art. 14[^23] Zuständigkeiten
 
 <sup>1</sup> Sofern Lebensmittel betroffen sind, vollziehen die Organe der kantonalen Lebensmittelkontrolle diese Verordnung gemäss der Lebensmittelgesetzgebung.
 
@@ -208,7 +208,7 @@ Im Rahmen des Vollzugs hat das BLW namentlich folgende Aufgaben:
 
 <sup>5</sup> Die Kantone melden dem BLW und den Zertifizierungsstellen die festgestellten Verstösse.
 
-###### Art. 14a[^23] Überwachung der Zertifizierungsstellen
+###### Art. 14a[^24] Überwachung der Zertifizierungsstellen
 
 <sup>1</sup>
 
@@ -223,19 +223,19 @@ Die Überwachungstätigkeit des BLW umfasst insbesondere:
 
 <sup>4</sup> Es kann Weisungen an die Zertifizierungsstellen erlassen. Die Weisungen umfassen auch einen Katalog zur Harmonisierung des Vorgehens der Zertifizierungsstellen bei Unregelmässigkeiten.
 
-###### Art. 14b[^24] Jährliche Inspektion der Zertifizierungsstellen
+###### Art. 14b[^25] Jährliche Inspektion der Zertifizierungsstellen
 
 Das BLW führt jährlich eine Inspektion der nach Artikel 11 in der Schweiz zugelassenen Zertifizierungsstellen durch, soweit dies nicht im Rahmen der Akkreditierung gewährleistet ist.
 
-# 5. Abschnitt: Schlussbestimmungen[^25]
+# 5. Abschnitt: Schlussbestimmungen[^26]
 
 ###### Art. 15 Aufhebung bisherigen Rechts
 
-Die Berg- und Alp-Verordnung vom 8. November 2006[^26] wird aufgehoben.
+Die Berg- und Alp-Verordnung vom 8. November 2006[^27] wird aufgehoben.
 
 ###### Art. 16 Übergangsbestimmungen
 
-<sup>1</sup> Erzeugnisse, die die Bezeichnung «Berg» oder «Alp» enthalten, dürfen bis zum 31. Dezember 2013 nach Artikel 6 der Berg- und Alp-Verordnung vom 8. November 2006[^27] gekennzeichnet werden.
+<sup>1</sup> Erzeugnisse, die die Bezeichnung «Berg» oder «Alp» enthalten, dürfen bis zum 31. Dezember 2013 nach Artikel 6 der Berg- und Alp-Verordnung vom 8. November 2006[^28] gekennzeichnet werden.
 
 <sup>2</sup> Am 1. Januar 2014 vorhandene Bestände, die nach Absatz 1 gekennzeichnet sind, dürfen noch bis zum 31. Dezember 2014 abgegeben werden.
 
@@ -245,11 +245,11 @@ Die Berg- und Alp-Verordnung vom 8. November 2006[^26] wird aufgehoben.
 
 <sup>5</sup> Die Bezeichnung «Alpen» darf für Erzeugnisse nach Artikel 3 Absatz 2 bis zum 31. Dezember 2013 nach bisherigem Recht verwendet werden.
 
-<sup>6</sup> Marken, die die Bezeichnung «Alpen» enthalten und die vor dem 1. Januar 2011 gutgläubig hinterlegt wurden, dürfen für Erzeugnisse nach Artikel 3 Absatz 2, die die Anforderungen dieser Verordnung nicht erfüllen, weiter verwendet werden.[^28]
+<sup>6</sup> Marken, die die Bezeichnung «Alpen» enthalten und die vor dem 1. Januar 2011 gutgläubig hinterlegt wurden, dürfen für Erzeugnisse nach Artikel 3 Absatz 2, die die Anforderungen dieser Verordnung nicht erfüllen, weiter verwendet werden.[^29]
 
 <sup>7</sup> Marken, die die Bezeichnung «Alpen» enthalten und die zwischen dem 1. Januar 2011 und dem 31. Dezember 2011 hinterlegt wurden, dürfen noch bis zum 31. Dezember 2013 für Erzeugnisse nach Artikel 3 Absatz 2 verwendet werden, die die Anforderungen dieser Verordnung nicht erfüllen.
 
-###### Art. 16a[^29] Übergangsbestimmung zur Änderung vom 18. Oktober 2017
+###### Art. 16a[^30] Übergangsbestimmung zur Änderung vom 18. Oktober 2017
 
 Zertifizierungs- und Kontrollstellen, die vor dem Inkrafttreten der Änderung vom 18. Oktober 2017 im Rahmen dieser Verordnung bereits tätig waren und nach Artikel 11 Absatz 1 Buchstabe a akkreditiert sind, gelten als zugelassen als Zertifizierungsstelle nach Artikel 11 Absatz 1.
 
@@ -273,16 +273,17 @@ Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 [^14]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6089). Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5491).
 [^15]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089).
 [^16]: SR 946.512
-[^17]: SR 235.1
-[^18]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5491).
-[^19]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089).
-[^20]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5491).
-[^21]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089).
+[^17]: Fassung gemäss Anhang 2 Ziff. II 127 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^18]: SR 235.1
+[^19]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5491).
+[^20]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089).
+[^21]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5491).
 [^22]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089).
-[^23]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089).
+[^23]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089).
 [^24]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089).
-[^25]: Ursprünglich: vor Art. 14.
-[^26]: [AS 2006 4833, 2008 5835]
-[^27]: [AS 2006 4833, 2008 5835]
-[^28]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089).
-[^29]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089 7645).
+[^25]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089).
+[^26]: Ursprünglich: vor Art. 14.
+[^27]: [AS 2006 4833; 2008 5835]
+[^28]: [AS 2006 4833; 2008 5835]
+[^29]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089).
+[^30]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6089 7645).
