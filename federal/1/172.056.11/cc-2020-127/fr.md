@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/127"
 title: "Ordonnance du 12 février 2020 sur les marchés publics (OMP)"
 short: "OMP"
 lang: "fr"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2020-127-20230123-fr-xml-4.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/127/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2020-127-20230901-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les marchés publics
 
 (OMP)
 
-du 12 février 2020 (État le 23 janvier 2023)
+du 12 février 2020 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -123,7 +123,7 @@ Le procès-verbal de la rectification d’une offre contient au moins les indica
 
 <sup>2</sup> Le débriefing consiste en particulier à communiquer au soumissionnaire concerné les principales raisons pour lesquelles son offre a été écartée. Les règles de confidentialité définies à l’art. 51, al. 4, LMP doivent être observées.
 
-## Section 4 Procédures de concours et de mandats d’étude parallèles (art. 22 LMP)
+# Section 4 Procédures de concours et de mandats d’étude parallèles (art. 22 LMP)
 
 ###### Art. 13 Types de prestations
 
@@ -251,7 +251,7 @@ Les documents d’appel d’offres peuvent en outre paraître dans une seule lan
 
 <sup>1</sup> Lorsque la libre concurrence fait défaut et que la valeur du marché atteint au moins un million de francs, l’adjudicateur peut convenir avec le soumissionnaire d’un droit de consultation du calcul du prix.
 
-<sup>2</sup> La vérification du prix peut être effectuée auprès du soumissionnaire et de ses sous-traitants par le service de révision interne compétent ou par le Contrôle fédéral des finances (CDF). Si le soumissionnaire ou ses sous-traitants sont étrangers, le service de révision interne compétent ou le CDF peuvent demander à l’organe étranger compétent de procéder à la vérification du prix, à condition qu’un niveau de protection adéquat au sens de la loi fédérale du 19 juin 1992 sur la protection des données[^5] soit assuré.
+<sup>2</sup> La vérification du prix peut être effectuée auprès du soumissionnaire et de ses sous-traitants par le service de révision interne compétent ou par le Contrôle fédéral des finances (CDF). Si le soumissionnaire ou ses sous-traitants sont étrangers, le service de révision interne compétent ou le CDF peuvent demander à l’organe étranger compétent de procéder à la vérification du prix, à condition qu’un niveau de protection adéquat au sens de la loi fédérale du 25 septembre 2020 sur la protection des données[^5] soit assuré.[^6]
 
 <sup>3</sup> Les soumissionnaires et leurs sous-traitants qui exécutent des prestations essentielles sont tenus de fournir gratuitement tous les documents et renseignements nécessaires à l’organe de contrôle compétent.
 
@@ -308,7 +308,7 @@ La liste doit contenir notamment les indications suivantes:
 
 <sup>1</sup> Le SECO calcule les valeurs totales des marchés publics conformément à l’art. 50 LMP.
 
-<sup>2</sup> Il établit et communique les statistiques conformément à l’art. XVI, par. 4, du Protocole du 30 mars 2012 portant amendement de l’accord sur les marchés publics[^6].
+<sup>2</sup> Il établit et communique les statistiques conformément à l’art. XVI, par. 4, du Protocole du 30 mars 2012 portant amendement de l’accord sur les marchés publics[^7].
 
 ###### Art. 29 Coûts et indemnités de la CMCC (art. 59 LMP)
 
@@ -334,10 +334,10 @@ La liste doit contenir notamment les indications suivantes:
 
 Sont abrogées:
 
-- 1. l’ordonnance du 11 décembre 1995 sur les marchés publics[^7];
-- 2. l’ordonnance du DETEC du 18 juillet 2002 sur l’exemption du droit des marchés publics[^8].
+- 1. l’ordonnance du 11 décembre 1995 sur les marchés publics[^8];
+- 2. l’ordonnance du DETEC du 18 juillet 2002 sur l’exemption du droit des marchés publics[^9].
 
-<sup>2</sup> …[^9]
+<sup>2</sup> …[^10]
 
 ###### Art. 32 Entrée en vigueur
 
@@ -363,14 +363,14 @@ Annexe 2
 
 # Conventions relatives à la protection de l’environnement <br>et à la préservation des ressources naturelles
 
-- 1. Convention de Vienne du 22 mars 1985 pour la protection de la couche d’ozone[^10] et Protocole de Montréal du 16 septembre 1987 relatif à des substances qui appauvrissent la couche d’ozone[^11], conclu dans le cadre de la convention
-- 2. Convention de Bâle du 22 mars 1989 sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination[^12]
-- 3. Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants[^13]
-- 4. Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l’objet du commerce international[^14]
-- 5. Convention du 5 juin 1992 sur la diversité biologique[^15]
-- 6. Convention-cadre des Nations Unies du 9 mai 1992 sur les changements climatiques[^16]
-- 7. Convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction[^17]
-- 8. Convention du 13 novembre 1979 sur la pollution atmosphérique transfrontière à longue distance[^18] et les huit protocoles conclus par la Suisse dans le cadre de la convention
+- 1. Convention de Vienne du 22 mars 1985 pour la protection de la couche d’ozone[^11] et Protocole de Montréal du 16 septembre 1987 relatif à des substances qui appauvrissent la couche d’ozone[^12], conclu dans le cadre de la convention
+- 2. Convention de Bâle du 22 mars 1989 sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination[^13]
+- 3. Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants[^14]
+- 4. Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l’objet du commerce international[^15]
+- 5. Convention du 5 juin 1992 sur la diversité biologique[^16]
+- 6. Convention-cadre des Nations Unies du 9 mai 1992 sur les changements climatiques[^17]
+- 7. Convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction[^18]
+- 8. Convention du 13 novembre 1979 sur la pollution atmosphérique transfrontière à longue distance[^19] et les huit protocoles conclus par la Suisse dans le cadre de la convention
 
 Annexe 3
 
@@ -408,16 +408,17 @@ L’adjudicateur peut demander notamment les documents mentionnés dans la prés
 [^3]: RS 172.056.15
 [^4]: RS 172.010.21
 [^5]: RS 235.1
-[^6]: RO 2020 6493
-[^7]: [RO 1996 518, 1997 2779 ch. II 5, 2002 886 1759, 2006 16675613 art. 30 al. 2 ch. 1, 2009 6149, 2010 1565 3175 annexe 3 ch. II, 2015 775, 2017 5161 annexe 2 ch. II 3]
-[^8]: [RO 2002 2663, 2006 4777, 2007 4519]
-[^9]: La mod. peut être consultée au RO 2020 691.
-[^10]: RS 0.814.02
-[^11]: RS 0.814.021
-[^12]: RS 0.814.05
-[^13]: RS 0.814.03
-[^14]: RS 0.916.21
-[^15]: RS 0.451.43
-[^16]: RS 0.814.01
-[^17]: RS 0.453
-[^18]: RS 0.814.32
+[^6]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 21 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^7]: RO 2020 6493
+[^8]: [RO 1996 518, 1997 2779 ch. II 5, 2002 886 1759, 2006 16675613 art. 30 al. 2 ch. 1, 2009 6149, 2010 1565 3175 annexe 3 ch. II, 2015 775, 2017 5161 annexe 2 ch. II 3]
+[^9]: [RO 2002 2663, 2006 4777, 2007 4519]
+[^10]: La mod. peut être consultée au RO 2020 691.
+[^11]: RS 0.814.02
+[^12]: RS 0.814.021
+[^13]: RS 0.814.05
+[^14]: RS 0.814.03
+[^15]: RS 0.916.21
+[^16]: RS 0.451.43
+[^17]: RS 0.814.01
+[^18]: RS 0.453
+[^19]: RS 0.814.32
