@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/414"
 title: "Legge federale del 25 settembre 2020 sulla Scuola universitaria federale per la formazione professionale (Legge sulla SUFFP)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/414/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-414-20220101-it-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/414/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2021-414-20230901-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Legge federale<br>sulla Scuola universitaria federale <br>per la formazione prof
 
 (Legge sulla SUFFP)
 
-del 25 settembre 2020 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 25 settembre 2020 (Stato 1° settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -426,19 +426,19 @@ Nel caso di infrazioni gravi e reiterate può prevedere i seguenti provvedimenti
 
 ###### Art. 33 Sistemi d’informazione
 
-<sup>1</sup> Per adempiere i propri compiti legali la SUFFP gestisce dei sistemi d’informazione con i dati personali dei candidati agli studi, degli studenti, degli uditori nonché degli ex studenti. In questi sistemi d’informazione possono essere trattati anche dati personali degni di particolare protezione e profili della personalità.
+<sup>1</sup> Per adempiere i propri compiti legali la SUFFP gestisce dei sistemi d’informazione con i dati personali dei candidati agli studi, degli studenti, degli uditori nonché degli ex studenti. In questi sistemi d’informazione possono essere trattati anche dati personali degni di particolare protezione.[^13]
 
 <sup>2</sup> Previo il loro consenso, la SUFFP è autorizzata a trattare i dati personali di ex studenti relativi agli studi, al primo impiego e alla carriera professionale.
 
-<sup>3</sup> Per l’adempimento di compiti legali può comunicare o rendere accessibili mediante procedura di richiamo i dati contenuti nei sistemi d’informazione. I dati degni di particolare protezione e i profili della personalità sono comunicati o resi accessibili mediante procedura di richiamo unicamente ai servizi cui compete la gestione degli studi all’interno della SUFFP.
+<sup>3</sup> Per l’adempimento di compiti legali può comunicare o rendere accessibili mediante procedura di richiamo i dati contenuti nei sistemi d’informazione. I dati degni di particolare protezione sono comunicati o resi accessibili mediante procedura di richiamo unicamente ai servizi cui compete la gestione degli studi all’interno della SUFFP.[^14]
 
-<sup>4</sup> Per adempiere i propri compiti legali la SUFFP è autorizzata a utilizzare sistematicamente il numero AVS secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^13] sull’assicurazione per la vecchiaia e per i superstiti.
+<sup>4</sup> Per adempiere i propri compiti legali la SUFFP è autorizzata a utilizzare sistematicamente il numero AVS secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^15] sull’assicurazione per la vecchiaia e per i superstiti.
 
 <sup>5</sup> Al trattamento dei dati personali del personale della SUFFP si applicano le disposizioni del diritto del personale federale.
 
 ###### Art. 34 Progetti di ricerca
 
-<sup>1</sup> Nell’ambito di progetti di ricerca la SUFFP può trattare dati personali, inclusi dati personali degni di particolare protezione e profili della personalità, se necessario per il progetto di ricerca.
+<sup>1</sup> Nell’ambito di progetti di ricerca la SUFFP può trattare dati personali, inclusi dati personali degni di particolare protezione, se necessario per il progetto di ricerca.[^16]
 
 <sup>2</sup> La SUFFP provvede affinché i dati personali siano anonimizzati, non appena lo scopo del trattamento lo consente, in modo tale che le analisi effettuate non permettano di risalire alla persona interessata. I dati personali anonimizzati possono essere conservati per il periodo stabilito per il progetto. Il Consiglio della SUFFP disciplina i dettagli nel regolamento di organizzazione.
 
@@ -454,21 +454,13 @@ Il Consiglio federale emana le disposizioni d’esecuzione per quanto la present
 
 ###### Art. 36 Modifica di un altro atto normativo
 
-...[^14]
+...[^17]
 
 ###### Art. 37 Coordinamento con la legge federale sulla protezione dei dati
 
-All’entrata in vigore della legge federale del 25 settembre 2020*[^15]* sulla protezione dei dati, le disposizioni qui appresso della presente legge avranno il tenore seguente:
+All’entrata in vigore della legge federale del 25 settembre 2020[^18] sulla protezione dei dati, le disposizioni qui appresso della presente legge avranno il tenore seguente:
 
-Art. 33 cpv. 1, secondo periodo e 3, secondo periodo
-
-<sup>1</sup> ... In questi sistemi d’informazione possono essere trattati anche dati personali degni di particolare protezione.
-
-<sup>3</sup> … I dati degni di particolare protezione sono comunicati o resi accessibili mediante procedura di richiamo unicamente ai servizi cui compete la gestione degli studi all’interno della SUFFP.
-
-Art. 34 cpv. 1
-
-<sup>1</sup> Nell’ambito di progetti di ricerca la SUFFP può trattare dati personali, inclusi dati personali degni di particolare protezione, se necessario per il progetto di ricerca.
+...[^19]
 
 ###### Art. 38 Referendum ed entrata in vigore
 
@@ -476,7 +468,7 @@ Art. 34 cpv. 1
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Date dell’entrata in vigore:[^16] <br>art. 1–13 e 16–38: 1° agosto 2021;<br>art. 14 e 15: 1° gennaio 2022
+Date dell’entrata in vigore:[^20] <br>art. 1–13 e 16–38: 1° agosto 2021;<br>art. 14 e 15: 1° gennaio 2022
 
 [^1]: RS 101
 [^2]: FF 2020 627
@@ -490,7 +482,11 @@ Date dell’entrata in vigore:[^16] <br>art. 1–13 e 16–38: 1° agosto 2021;<
 [^10]: RS 220
 [^11]: RS 172.220.1
 [^12]: RS 419.1
-[^13]: RS 831.10
-[^14]: La mod. può essere consultata alla RU 2021 414.
-[^15]: RS 235.1; FF 2020 6695
-[^16]: DCF del 18 giu. 2021.
+[^13]: Testo del per. giusta l’art. 37 qui avanti, in vigore dal 1° set. 2023.
+[^14]: Testo del per. giusta l’art. 37 qui avanti, in vigore dal 1° set. 2023.
+[^15]: RS 831.10
+[^16]: Testo giusta l’art. 37 qui avanti, in vigore dal 1° set. 2023.
+[^17]: La mod. può essere consultata alla RU 2021 414.
+[^18]: RU 2022 491
+[^19]: La disp di coordinamento. può essere consultata alla RU 2021 414.
+[^20]: DCF del 18 giu. 2021.

@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/414"
 title: "Bundesgesetz vom 25. September 2020 über die Eidgenössische Hochschule für Berufsbildung (EHB-Gesetz)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/414/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-414-20220101-de-xml-2.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/414/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2021-414-20230901-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Bundesgesetz<br>über die Eidgenössische Hochschule <br>für Berufsbildung
 
 (EHB-Gesetz)
 
-vom 25. September 2020 (Stand am 1. Januar 2022)
+vom 25. September 2020 (Stand am 1. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -426,19 +426,19 @@ Mit Busse wird bestraft, wer:
 
 ###### Art. 33 Informationssysteme
 
-<sup>1</sup> Zur Erfüllung ihrer gesetzlichen Aufgaben betreibt die EHB Informationssysteme mit Personendaten der Studienanwärterinnen und -anwärter, der Studierenden, der Hörerinnen und Hörer sowie der ehemaligen Studierenden. In diesen Informationssystemen können auch besonders schützenswerte Personendaten und Persönlichkeitsprofile bearbeitet werden.
+<sup>1</sup> Zur Erfüllung ihrer gesetzlichen Aufgaben betreibt die EHB Informationssysteme mit Personendaten der Studienanwärterinnen und -anwärter, der Studierenden, der Hörerinnen und Hörer sowie der ehemaligen Studierenden. In diesen Informationssystemen können auch besonders schützenswerte Personendaten bearbeitet werden.[^13]
 
 <sup>2</sup> Die EHB darf Personendaten von ehemaligen Studierenden über das Studium, den Berufseinstieg und den beruflichen Werdegang mit deren Einwilligung bearbeiten.
 
-<sup>3</sup> Sie kann die in den Informationssystemen enthaltenen Daten zur Erfüllung gesetzlicher Aufgaben bekannt geben oder durch ein Abrufverfahren zugänglich machen. Die Bekanntgabe von besonders schützenswerten Daten und von Persönlichkeitsprofilen oder deren Zugänglichmachung durch ein Abrufverfahren ist nur gegenüber den für die Studienadministration zuständigen Stellen innerhalb der EHB gestattet.
+<sup>3</sup> Sie kann die in den Informationssystemen enthaltenen Daten zur Erfüllung gesetzlicher Aufgaben bekannt geben oder durch ein Abrufverfahren zugänglich machen. Die Bekanntgabe von besonders schützenswerten Daten oder deren Zugänglichmachung durch ein Abrufverfahren ist nur gegenüber den für die Studienadministration zuständigen Stellen innerhalb der EHB gestattet.[^14]
 
-<sup>4</sup> Die EHB ist berechtigt, für die Erfüllung ihrer gesetzlichen Aufgaben die AHV-Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^13] über die Alters- und Hinterlassenenversicherung systematisch zu verwenden.
+<sup>4</sup> Die EHB ist berechtigt, für die Erfüllung ihrer gesetzlichen Aufgaben die AHV-Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^15] über die Alters- und Hinterlassenenversicherung systematisch zu verwenden.
 
 <sup>5</sup> Für die Bearbeitung der Personendaten des Personals der EHB gelten die Bestimmungen des Bundespersonalrechts.
 
 ###### Art. 34 Forschungsprojekte
 
-<sup>1</sup> Die EHB kann im Rahmen von Forschungsprojekten Personendaten, einschliesslich besonders schützenswerter Personendaten sowie Persönlichkeitsprofile, bearbeiten, soweit dies für das entsprechende Forschungsprojekt erforderlich ist.
+<sup>1</sup> Die EHB kann im Rahmen von Forschungsprojekten Personendaten, einschliesslich besonders schützenswerter Personendaten, bearbeiten, soweit dies für das entsprechende Forschungsprojekt erforderlich ist.[^16]
 
 <sup>2</sup> Sie sorgt dafür, dass die Personendaten, sobald es der Zweck des Bearbeitens erlaubt, so anonymisiert werden, dass Auswertungen keine Rückschlüsse auf die betroffene Person erlauben. Die anonymisierten Personendaten dürfen während der für das Projekt festgelegten Frist aufbewahrt werden. Der EHB-Rat regelt die Einzelheiten im Organisationsreglement.
 
@@ -454,21 +454,13 @@ Der Bundesrat erlässt die Ausführungsbestimmungen, soweit dieses Gesetz diese 
 
 ###### Art. 36 Änderung eines anderen Erlasses
 
-...[^14]
+…[^17]
 
 ###### Art. 37 Koordination mit dem Datenschutzgesetz
 
-Mit Inkrafttreten des Datenschutzgesetzes vom 25. September 2020*[^15]* lauten die nachfolgenden Bestimmungen des vorliegenden Gesetzes wie folgt:
+Mit Inkrafttreten des Datenschutzgesetzes vom 25. September 2020[^18] lauten die nachfolgenden Bestimmungen des vorliegenden Gesetzes wie folgt:
 
-Art. 33 Abs. 1 zweiter Satz und 3 zweiter Satz
-
-<sup>1</sup> ... In diesen Informationssystemen können auch besonders schützenswerte Personendaten bearbeitet werden.
-
-<sup>3</sup> ... Die Bekanntgabe von besonders schützenswerten Daten oder deren Zugänglichmachung durch ein Abrufverfahren ist nur gegenüber den für die Studienadministration zuständigen Stellen innerhalb der EHB gestattet.
-
-Art. 34 Abs. 1
-
-<sup>1</sup> Die EHB kann im Rahmen von Forschungsprojekten Personendaten, einschliesslich besonders schützenswerter Personendaten, bearbeiten, soweit dies für das entsprechende Forschungsprojekt erforderlich ist.
+…[^19]
 
 ###### Art. 38 Referendum und Inkrafttreten
 
@@ -476,7 +468,7 @@ Art. 34 Abs. 1
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Daten des Inkrafttretens:[^16] <br>Artikel 1–13 und 16–38 am 1. August 2021; <br>Artikel 14 und 15 am 1. Januar 2022
+Daten des Inkrafttretens:[^20] <br>Artikel 1–13 und 16–38 am 1. August 2021; <br>Artikel 14 und 15 am 1. Januar 2022
 
 [^1]: SR 101
 [^2]: BBl 2020 661
@@ -490,7 +482,11 @@ Daten des Inkrafttretens:[^16] <br>Artikel 1–13 und 16–38 am 1. August 2021;
 [^10]: SR 220
 [^11]: SR 172.220.1
 [^12]: SR 419.1
-[^13]: SR 831.10
-[^14]: Die Änderung kann unter AS 2021 414 konsultiert werden.
-[^15]: SR 235.1; BBl 2020 7639
-[^16]: BRB vom 18. Juni 2021
+[^13]: Fassung des zweiten Satzes gemäss Art. 37 hiernach, in Kraft seit 1. Sept. 2023.
+[^14]: Fassung des zweiten Satzes gemäss Art. 37 hiernach, in Kraft seit 1. Sept. 2023.
+[^15]: SR 831.10
+[^16]: Fassung gemäss Art. 37 hiernach, in Kraft seit 1. Sept. 2023.
+[^17]: Die Änderung kann unter AS 2021 414 konsultiert werden.
+[^18]: AS 2022 491
+[^19]: Die Koordinationsbestimmung kann unter AS 2021 414 konsultiert werden.
+[^20]: BRB vom 18. Juni 2021
