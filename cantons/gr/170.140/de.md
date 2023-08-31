@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229874/de"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Geschäftsordnung des Grossen Rates (GGO)
-Vom 8. Dezember 2005 (Stand 1. April 2023)
+Vom 8. Dezember 2005 (Stand 1. September 2023)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 32 Abs. 1 der Kantonsverfassung2) und Art. 69 des Gesetzes über
@@ -574,8 +574,8 @@ b)
 Übersetzungsdienst;
 c)
 Informationsdienst;
-d)
-Betrieb und Wartung der EDV-Einrichtungen.
+d) * Betrieb und Wartung der EDV-Einrichtungen;
+e) * Simultanverdolmetschung der Grossratsdebatten.
 Art. 34
 Ausfertigungen
 1
@@ -873,6 +873,13 @@ Art. 58
 Organisierte Debatte
 1
 Für die Behandlung eines Geschäftes kann der Rat auf Antrag der Präsidentenkonferenz die Debatte und die Wortmeldungen einschränken.
+Art. 58a *
+Simultanverdolmetschung
+1
+Die Voten in deutscher, rätoromanischer und italienischer Sprache werden in der
+Regel simultan in die deutsche und italienische Sprache gedolmetscht.
+2
+Allfällige Fehler oder ein teilweiser oder gänzlicher Ausfall der Simultanverdolmetschung haben keine rechtlichen Auswirkungen auf die zu beschliessenden Gegenstände.
 
 3.3. ABSTIMMUNGEN
 Art. 59
@@ -893,6 +900,10 @@ habe. Hierauf wird das gleiche Verfahren auf die übrig gebliebenen Anträge ang
 Wer einem Unterabänderungsantrag zugestimmt hat, ist nicht gehalten, auch für
 den Abänderungsantrag zu stimmen; ebenso wenig verpflichtet die Zustimmung
 zum Abänderungsantrag zur Bejahung des Hauptantrages.
+
+18
+
+170.140
 Art. 61
 Zusammengesetzte Anträge
 1
@@ -904,10 +915,7 @@ Stimmabgabe bei Sachgeschäften
 1. Im Allgemeinen *
 1
 Während der Abstimmungen haben sich die Abgeordneten an ihren Plätzen aufzuhalten. Es zählen nur Stimmen, die am eigenen Platz abgegeben werden. *
-
-18
-
-170.140
+2
 Die Stimmabgabe erfolgt offen und mit dem elektronischen Abstimmungssystem.
 Bei defekter Anlage und in besonderen Fällen kann eine Abstimmung durch Aufstehen durchgeführt werden. *
 3
@@ -922,8 +930,6 @@ Die Standespräsidentin oder der Standespräsident gibt das Abstimmungsergebnis
 bekannt. *
 7
 …*
-2
-
 Art. 62a *
 2. Elektronische Stimmabgabe
 1
@@ -942,6 +948,9 @@ Stichentscheid
 1
 Die Präsidentin oder der Präsident stimmt mit. Stehen die Stimmen ein, so entscheidet sie oder er, und zwar ohne Rücksicht auf die schon abgegebene Stimme.
 
+19
+
+170.140
 3.4. WIEDERERWÄGUNG
 Art. 64
 Verfahren
@@ -953,13 +962,9 @@ Auf die Wiedererwägung ist einzutreten, wenn sie mit Zweidrittelmehrheit der
 Stimmenden beschlossen wird. Für die Abstimmung über den materiellen Antrag genügt die Mehrheit der Stimmen, wenn keine andere Vorschrift besteht.
 3
 Bei Beschlüssen zur Geschäftsordnung genügt die einfache Mehrheit.
-
-19
-
-170.140
+4
 Beschlüsse des Grossen Rates, für welche gemäss Absatz 1 eine Wiedererwägung
 ausgeschlossen ist, können nur auf dem Wege des ordentlichen Rechtssetzungsverfahrens geändert werden.
-4
 
 4. Verhandlungsgegenstände
 4.1. PARLAMENTARISCHE VORSTÖSSE
@@ -991,7 +996,9 @@ Anfragen können vom Grossen Rat dringlich erklärt werden, wenn sie spätestens
 an der Eröffnungssitzung einer Session eingereicht werden.
 2
 Ist Dringlichkeit beschlossen, wird die Anfrage in der gleichen Session behandelt.
+20
 
+170.140
 4.1.2. Auftrag
 Art. 67
 Behandlung
@@ -1001,9 +1008,7 @@ nach Einreichung schriftlichen Bericht und Antrag zum Auftrag.
 2
 Die Regierung kann beantragen, einen Auftrag ganz oder teilweise zu überweisen,
 abzuändern, abzuschreiben oder abzulehnen.
-20
-
-170.140
+3
 Der Text des Auftrages kann auf Antrag aus der Mitte des Rates oder der Regierung geändert werden.
 4
 Die Unterzeichnenden können durch Mehrheitsbeschluss:
@@ -1013,8 +1018,6 @@ b)
 eine Gegenüberstellung des ursprünglichen Textes des Auftrages und eines
 allfällig abgeänderten Textes in einer Abstimmung verlangen. Ein nachfolgender Rückzug des Auftrages ist diesfalls ausgeschlossen.
 Für die Meinungsbildung der Unterzeichnenden kann die Behandlung im Rat unterbrochen werden.
-3
-
 Art. 68
 Beratung
 1
@@ -1039,6 +1042,9 @@ als zwei Jahren überwiesen wurde, Angaben zum aktuellen Stand und der vorgesehe
 beantragt die Geschäftsprüfungskommission eine allfällige Abschreibung von Aufträgen. Beruht eine Vorlage der Regierung auf einem Auftrag, stellt die Regierung
 bereits in der Botschaft den Antrag auf Abschreibung.
 
+21
+
+170.140
 4.1.3. Anfrage
 Art. 70
 Verfahren
@@ -1052,9 +1058,7 @@ höchstens vier Minuten erläutert werden.
 3
 Eine Diskussion findet nur statt, wenn sie vom Rat beschlossen wird. Sinngemäss
 gelten diesfalls die allgemeinen Regeln über die Beschränkung der Redezeit.
-21
 
-170.140
 4.1.4. Fragestunde
 Art. 71
 Verfahren
@@ -1086,7 +1090,10 @@ Art. 73
 Einreichung und Überweisung
 1
 Parlamentarische Initiativen werden schriftlich eingereicht.
-2
+
+22
+
+170.140
 Sie sind mit einer Begründung zu versehen und werden sämtlichen Ratsmitgliedern
 nach der Einreichung zur Kenntnis gebracht.
 3
@@ -1103,9 +1110,8 @@ Wenn die Rückweisung nicht akzeptiert wird, entscheidet der Grosse Rat endgült
 Die Standespräsidentin oder der Standespräsident stellt nach der Beratung durch
 Abstimmung fest, ob die parlamentarische Initiative von der Mehrheit der anwesenden Ratsmitglieder erheblich erklärt wird. Trifft dies zu, wird die Initiative einer
 Kommission zur Vorberatung überwiesen. *
-22
+2
 
-170.140
 Art. 74
 Vorberatung in Kommission
 1
@@ -1135,12 +1141,20 @@ Die Präsidentenkonferenz nimmt die notwendigen Abklärungen zur Besetzung der
 Vorschläge müssen der Konferenz in der Regel bis zwei Monate vor der Wahl
 schriftlich eingereicht werden. Als Unterlagen sind ein Lebenslauf der kandidieren den Person sowie Angaben zu Ausbildung, Beruf und spezifischer Eignung für das
 zu besetzende Amt beizulegen.
-3
+1)
+
+BR 110.100
+
+23
+
+170.140
 Die Präsidentenkonferenz ist verpflichtet, sich durch eigene Erhebungen, Befragungen und Beschaffung von Unterlagen ein Bild von den Anforderungen an das zu
 besetzende Amt sowie von der Person der Kandidierenden zu machen.
 4
 Eine Sprecherin oder ein Sprecher der Konferenz erläutert vorgängig der Wahlen
 im Plenum das Ergebnis der Prüfung, ohne Wahlempfehlungen abzugeben.
+3
+
 Art. 77
 Gültiges Mehr
 1
@@ -1151,14 +1165,6 @@ oder von weniger Kandidierenden erreicht, als zu wählen sind, findet ein zweite
 freier Wahlgang statt. In diesem entscheidet das relative Mehr.
 3
 Stehen die Stimmen ein, bestimmt die Standespräsidentin oder der Standespräsident die gewählte Person durch Ziehung des Loses.
-
-1)
-
-BR 110.100
-
-23
-
-170.140
 Art. 78
 Stimmabgabe
 1
@@ -1187,6 +1193,13 @@ Stimmenzählerinnen oder Stimmenzähler ein.
 2
 Die Wahl beziehungsweise Wiederwahl ist den Gewählten, sofern sie nicht Mitglieder der Regierung oder des Grossen Rates sind, schriftlich mitzuteilen.
 
+1)
+
+24
+
+BR 150.100
+
+170.140
 4.3. VEREIDIGUNG, AMTSGELÜBDE
 Art. 82
 Mitglieder der Regierung
@@ -1201,14 +1214,6 @@ Die Worte des Eides: „Ich schwöre es“.
 3
 Der Inhalt des Gelübdes lautet: „Sie, als gewählte Mitglieder der Regierung, geloben, alle Pflichten Ihres Amtes nach bestem Wissen und Gewissen zu erfüllen“. Die
 Worte des Gelübdes: „Ich gelobe es“.
-
-1)
-
-24
-
-BR 150.100
-
-170.140
 Art. 83
 Gerichtspräsidentinnen und -präsidenten
 1
@@ -1238,12 +1243,6 @@ Reglement für die Geschäftsprüfungskommission des Grossen Rates vom
 4.
 Reglement für die Justizkommission des Grossen Rates vom 5. Oktober
 19984).
-Art. 86
-In-Kraft-Treten
-1
-Diese Geschäftsordnung tritt zusammen mit dem Gesetz über den Grossen Rat
-(Grossratsgesetz) in Kraft.
-
 1)
 
 2)
@@ -1257,6 +1256,15 @@ AGS 1994, 3205
 KA 2000, 658 und AGS 2003, 1490
 
 25
+
+170.140
+Art. 86
+In-Kraft-Treten
+1
+Diese Geschäftsordnung tritt zusammen mit dem Gesetz über den Grossen Rat
+(Grossratsgesetz) in Kraft.
+
+26
 
 170.140
 
@@ -1305,11 +1313,12 @@ Beschluss
 19.10.2016
 04.12.2018
 30.08.2019
+21.04.2022
+21.04.2022
+21.04.2022
 14.06.2022
 14.06.2022
 14.06.2022
-
-26
 
 Inkrafttreten
 01.08.2006
@@ -1355,6 +1364,9 @@ Inkrafttreten
 01.11.2016
 01.01.2018
 01.08.2019
+01.09.2023
+01.09.2023
+01.09.2023
 01.04.2023
 01.04.2023
 01.04.2023
@@ -1403,6 +1415,9 @@ Art. 40 Abs. 2
 Art. 40 Abs. 3
 Art. 37 Abs. 1
 Art. 43 Abs. 2
+Art. 33 Abs. 1, d)
+Art. 33 Abs. 1, e)
+Art. 58a
 Art. 11 Abs. 4, ubis)
 Art. 26 Abs. 6
 Art. 26 Abs. 7
@@ -1451,6 +1466,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -1466,9 +1484,14 @@ AGS Fundstelle
 2016-024
 2018-018
 2019-020
+2023-004
+2023-004
+2023-004
 2023-008
 2023-008
 2023-008
+
+27
 
 170.140
 
@@ -1492,6 +1515,8 @@ Art. 26 Abs. 7
 Art. 32 Abs. 1, b)
 Art. 32 Abs. 2
 Art. 32 Abs. 3
+Art. 33 Abs. 1, d)
+Art. 33 Abs. 1, e)
 Art. 36 Abs. 1
 Art. 37 Abs. 1
 Art. 38 Abs. 3
@@ -1506,6 +1531,7 @@ Art. 42
 Art. 43 Abs. 1
 Art. 43 Abs. 2
 Art. 46a
+Art. 58a
 Art. 62
 Art. 62 Abs. 1
 Art. 62 Abs. 2
@@ -1520,6 +1546,8 @@ Art. 62b
 Art. 69
 Art. 71 Abs. 2
 Art. 73 Abs. 5
+
+28
 
 Beschluss
 08.12.2005
@@ -1540,6 +1568,8 @@ Beschluss
 29.05.2007
 29.05.2007
 29.05.2007
+21.04.2022
+21.04.2022
 18.04.2012
 04.12.2018
 18.04.2012
@@ -1554,6 +1584,7 @@ Beschluss
 12.06.2014
 30.08.2019
 23.04.2013
+21.04.2022
 18.04.2012
 18.04.2012
 18.04.2012
@@ -1588,6 +1619,8 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.09.2023
+01.09.2023
 01.08.2012
 01.01.2018
 01.08.2012
@@ -1602,6 +1635,7 @@ Inkrafttreten
 01.08.2014
 01.08.2019
 01.06.2013
+01.09.2023
 01.08.2012
 01.08.2012
 01.08.2012
@@ -1637,6 +1671,8 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -1649,6 +1685,7 @@ eingefügt
 Titel geändert
 geändert
 geändert
+eingefügt
 eingefügt
 Titel geändert
 geändert
@@ -1673,12 +1710,13 @@ AGS Fundstelle
 2010, 4820
 2023-008
 2023-008
+2023-004
+2023-004
 2018-018
 2016-024
 2016-024
 2016-024
 2019-020
+2023-004
 2015-014
 -
-
-27

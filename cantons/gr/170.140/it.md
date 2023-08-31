@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229874/it"
+version: "2023-09-01"
+source: "https://www.lexfind.ch/tolv/231882/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Regolamento organico del Gran Consiglio (ROGC)
-del 8 dicembre 2005 (stato 1 aprile 2023)
+del 8 dicembre 2005 (stato 1 settembre 2023)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti l'art. 32 cpv. 1 della Costituzione cantonale 2) e l'art. 69 della legge sul Gran
@@ -570,8 +570,8 @@ b)
 il servizio traduzioni;
 c)
 il servizio d'informazione;
-d)
-l'esercizio e la manutenzione degli strumenti informatici.
+d) * l'esercizio e la manutenzione degli strumenti informatici;
+e) * l'interpretazione simultanea dei dibattiti in Gran Consiglio.
 Art. 34
 Copie
 1
@@ -596,20 +596,21 @@ Esso viene sottoscritto dal presidente e dal responsabile del protocollo.
 In occasione della seconda seduta successiva, il protocollo è esposto per la presa in
 visione. La Commissione di redazione decide in merito alle proposte di rettifica e
 all'approvazione formale del protocollo.
+
+11
+
+170.140
 Art. 36
 Processo verbale
 1
 I dibattiti in Gran Consiglio vengono inoltre registrati su un supporto audio e tra scritti in un processo verbale. *
-11
-
-170.140
+2
 Il processo verbale rimane a disposizione dei deputati per la presa in visione presso
 la Segreteria del Gran Consiglio, per 20 giorni dopo la fine della sessione. Su richiesta viene inviato un estratto dello stesso. Unitamente alla copia del protocollo i
 membri del Governo ricevono un estratto del protocollo relativo agli affari che essi
 stessi hanno sostenuto dinanzi al Gran Consiglio.
 3
 La Commissione di redazione decide in merito alle proposte di rettifica e all'approvazione formale del protocollo.
-2
 
 2.6. INDENNITÀ DEI DEPUTATI E DELLE FRAZIONI
 2.6.1. Deputati
@@ -645,7 +646,6 @@ Casi speciali
 1
 Durante la sessione le indennità e i rimborsi di cui all'articolo 37 capoverso 1 e
 all'articolo 38 vengono versati anche per le domeniche ed i giorni festivi.
-
 12
 
 170.140
@@ -883,6 +883,14 @@ Dibattito organizzato
 1
 Per la trattazione di un affare il Gran Consiglio può, su richiesta della Conferenza
 dei presidenti, limitare il dibattito e le richieste di parola.
+Art. 58a *
+Interpretazione simultanea
+1
+Di norma gli interventi in lingua tedesca, romancia e italiana vengono interpretati
+in simultanea in lingua tedesca e italiana.
+2
+Eventuali errori o un'interruzione parziale o totale dell'interpretazione simultanea
+non comportano effetti giuridici per gli oggetti sui cui deliberare.
 
 3.3. VOTAZIONI
 Art. 59
@@ -908,6 +916,10 @@ Proposte complesse
 Le proposte complesse vanno divise per la votazione in singole parti. A richiesta di
 un membro, qualsiasi questione che possa essere suddivisa deve essere votata nelle
 sue singole parti.
+
+18
+
+170.140
 Art. 62
 
 Votazione su oggetti
@@ -918,10 +930,9 @@ espressi dal proprio posto. *
 2
 Le votazioni si svolgono a scrutinio aperto mediante procedimento elettronico. In
 caso di difetto del dispositivo e in casi particolari, la votazione può avvenire per alzata e seduta. *
-18
-
-170.140
+3
 Un deputato deve esprimere il suo voto (sì o no) oppure astenersi dal voto. *
+4
 La votazione avviene in forma scritta e segreta in questioni relative a domande di
 grazia oppure se 25 deputati accolgono una proposta in tal senso. *
 5
@@ -930,9 +941,6 @@ Non si vota in merito a proposte incontestate. *
 Il presidente del Gran Consiglio comunica il risultato della votazione. *
 7
 …*
-3
-4
-
 Art. 62a *
 2. Voto elettronico
 1
@@ -962,12 +970,12 @@ prescritto altrimenti.
 3
 Per il riesame di decisioni concernenti il regolamento organico è sufficiente la
 maggioranza semplice.
-4
-Le decisioni del Gran Consiglio, per le quali è escluso un riesame ai sensi del capo verso 1, possono essere modificate solo con una procedura legislativa ordinaria.
-
 19
 
 170.140
+Le decisioni del Gran Consiglio, per le quali è escluso un riesame ai sensi del capo verso 1, possono essere modificate solo con una procedura legislativa ordinaria.
+4
+
 4. Oggetti in deliberazione
 4.1. INTERVENTI PARLAMENTARI
 4.1.1. In generale
@@ -1012,7 +1020,6 @@ venire modificato.
 Con decisione a maggioranza i firmatari possono:
 a)
 ritirare l'incarico fino alla conclusione delle deliberazioni in Gran Consiglio;
-
 20
 
 170.140
@@ -1294,6 +1301,9 @@ Decisione
 19.10.2016
 04.12.2018
 30.08.2019
+21.04.2022
+21.04.2022
+21.04.2022
 14.06.2022
 14.06.2022
 14.06.2022
@@ -1344,6 +1354,9 @@ Entrata in vigore
 01.11.2016
 01.01.2018
 01.08.2019
+01.09.2023
+01.09.2023
+01.09.2023
 01.04.2023
 01.04.2023
 01.04.2023
@@ -1392,6 +1405,9 @@ Art. 40 cpv. 2
 Art. 40 cpv. 3
 Art. 37 cpv. 1
 Art. 43 cpv. 2
+Art. 33 cpv. 1, d)
+Art. 33 cpv. 1, e)
+Art. 58a
 Art. 11 cpv. 4, ubis)
 Art. 26 cpv. 6
 Art. 26 cpv. 7
@@ -1440,6 +1456,9 @@ modifica
 modifica
 modifica
 modifica
+modifica
+introduzione
+introduzione
 introduzione
 modifica
 introduzione
@@ -1455,6 +1474,9 @@ Rimando AGS
 2016-024
 2018-018
 2019-020
+2023-004
+2023-004
+2023-004
 2023-008
 2023-008
 2023-008
@@ -1481,6 +1503,8 @@ Art. 26 cpv. 7
 Art. 32 cpv. 1, b)
 Art. 32 cpv. 2
 Art. 32 cpv. 3
+Art. 33 cpv. 1, d)
+Art. 33 cpv. 1, e)
 Art. 36 cpv. 1
 Art. 37 cpv. 1
 Art. 38 cpv. 3
@@ -1495,6 +1519,7 @@ Art. 42
 Art. 43 cpv. 1
 Art. 43 cpv. 2
 Art. 46a
+Art. 58a
 Art. 62
 Art. 62 cpv. 1
 Art. 62 cpv. 2
@@ -1529,6 +1554,8 @@ Decisione
 29.05.2007
 29.05.2007
 29.05.2007
+21.04.2022
+21.04.2022
 18.04.2012
 04.12.2018
 18.04.2012
@@ -1543,6 +1570,7 @@ Decisione
 12.06.2014
 30.08.2019
 23.04.2013
+21.04.2022
 18.04.2012
 18.04.2012
 18.04.2012
@@ -1577,6 +1605,8 @@ Entrata in vigore
 01.01.2008
 01.01.2008
 01.01.2008
+01.09.2023
+01.09.2023
 01.08.2012
 01.01.2018
 01.08.2012
@@ -1591,6 +1621,7 @@ Entrata in vigore
 01.08.2014
 01.08.2019
 01.06.2013
+01.09.2023
 01.08.2012
 01.08.2012
 01.08.2012
@@ -1626,6 +1657,8 @@ modifica
 modifica
 introduzione
 modifica
+introduzione
+modifica
 modifica
 abrogazione
 modifica
@@ -1638,6 +1671,7 @@ introduzione
 modifica titolo
 modifica
 modifica
+introduzione
 introduzione
 modifica titolo
 modifica
@@ -1662,11 +1696,14 @@ Rimando AGS
 2010, 4820
 2023-008
 2023-008
+2023-004
+2023-004
 2018-018
 2016-024
 2016-024
 2016-024
 2019-020
+2023-004
 2015-014
 -
 
