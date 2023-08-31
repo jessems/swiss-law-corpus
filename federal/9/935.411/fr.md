@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/451"
 title: "Ordonnance du 24 juin 2015 sur les prestations de sécurité privées fournies à l'étranger (OPSP)"
 short: "OPSP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/451/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-451-20210101-fr-xml-9.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/451/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-451-20230901-fr-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les prestations de sécurité privées fournies à l’étrang
 
 (OPSP)
 
-du 24 juin 2015 (État le 1<sup>er</sup> janvier 2021)
+du 24 juin 2015 (État le 1<sup>er</sup> septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -204,7 +204,7 @@ Le Secrétariat d’État DFAE est en outre habilité à traiter les données se
 - e. désignation des autorités concernées;
 - f. copie du jugement et toute autre information liée au jugement.
 
-<sup>4</sup> Les données personnelles et les données sensibles sont proposées aux Archives fédérales quinze ans après avoir été traitées pour la dernière fois (art. 21 de la LF du 19 juin 1992 sur la protection des données[^21]).
+<sup>4</sup> Les données personnelles et les données sensibles sont proposées aux Archives fédérales quinze ans après avoir été traitées pour la dernière fois (art. 38 de la loi fédérale du 25 septembre 2020 sur la protection des données[^21]).[^22]
 
 # Section 4 Assistance administrative en Suisse
 
@@ -261,7 +261,7 @@ Il contient en outre:
 
 ###### Art. 15 Contrat-type
 
-<sup>1</sup> Le DFAE établit un contrat-type.[^22]
+<sup>1</sup> Le DFAE établit un contrat-type.[^23]
 
 <sup>2</sup> Le contrat-type est accessible en ligne.
 
@@ -284,24 +284,25 @@ L’autorité contractante adapte d’ici au 1<sup>er</sup> septembre 2018 les c
 La présente ordonnance entre en vigueur le 1<sup>er</sup> septembre 2015.
 
 [^1]: RS 935.41
-[^2]: Nouvelle teneur selon le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5323).
+[^2]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5323).
 [^3]: RS 0.518.12;0.518.23;0.518.42;0.518.51
 [^4]: RS 0.518.521;0.518.522
 [^5]: RS 124
-[^6]: Introduit par le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5323).
+[^6]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5323).
 [^7]: RS 514.51
 [^8]: RS 946.202
-[^9]: Introduit par le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5323).
+[^9]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5323).
 [^10]: RS 514.51
-[^11]: Introduit par le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5323).
+[^11]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5323).
 [^12]: Ce document peut être consulté à l’adresse Internet suivante: www.icoc-psp.org
-[^13]: La dénomination de l’unité administrative a été adaptée au 1er janvier 2021 en application de l’art. 20, al. 2 de l’O du 7 octobre 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^13]: La dénomination de l’unité administrative a été adaptée au 1er janv. 2021 en application de l’art. 20, al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
 [^14]: RS 0.518.12;0.518.23;0.518.42;0.518.51
 [^15]: RS 0.518.521;0.518.522
-[^16]: Introduit par le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5323).
+[^16]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5323).
 [^17]: RS 514.51
 [^18]: RS 946.202
-[^19]: Introduit par le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5323).
+[^19]: Introduit par le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5323).
 [^20]: RS 172.041.1
 [^21]: RS 235.1
-[^22]: Nouvelle teneur selon le ch. I de l’O du 11 novembre 2020, en vigueur depuis le 1er janvier 2021 (RO 2020 5323).
+[^22]: Nouvelle teneur selon l’annexe 2 ch. II 132 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 11 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5323).

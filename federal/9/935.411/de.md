@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/451"
 title: "Verordnung vom 24. Juni 2015 über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (VPS)"
 short: "VPS"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/451/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2015-451-20210101-de-xml-9.xml"
+version: "2023-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/451/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2015-451-20230901-de-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die im Ausland erbrachten privaten <br>Sicherheitsdienstleis
 
 (VPS)
 
-vom 24. Juni 2015 (Stand am 1. Januar 2021)
+vom 24. Juni 2015 (Stand am 1. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -178,7 +178,7 @@ Das Unternehmen ist verpflichtet, seine Tätigkeiten zu dokumentieren. Es muss i
 
 <sup>1</sup>
 
-Zur Wahrnehmung seiner gesetzlichen Aufgaben ist das Staatssekretariat EDA befugt, besonders schützenswerte Personendaten zu administrativen oder strafrechtlichen Verfolgungen und Sanktionen sowie andere Personendaten zu bearbeiten, wenn diese die folgenden Personen betreffen:
+Zur Wahrnehmung ihrer gesetzlichen Aufgaben ist das Staatssekretariat EDA befugt, besonders schützenswerte Personendaten über verwaltungs- und strafrechtliche Verfolgungen oder Sanktionen sowie andere Personendaten zu bearbeiten, wenn diese die folgenden Personen betreffen:[^20]
 
 - a. die Mitglieder der Geschäftsleitung und die Aufsichtsorgane;
 - b. das Personal des Unternehmens;
@@ -195,7 +195,7 @@ Bearbeitet werden können die folgenden Personendaten:
 
 <sup>3</sup>
 
-Das Staatssekretariat EDA ist ausserdem befugt, die folgenden besonders schützenswerten Personendaten zu administrativen oder strafrechtlichen Verfolgungen und Sanktionen zu bearbeiten:
+Das Staatssekretariat EDA ist ausserdem befugt, die folgenden besonders schützenswerten Personendaten über verwaltungs- und strafrechtliche Verfolgungen oder Sanktionen zu bearbeiten:[^21]
 
 - a. Name, Vorname, Geburtsdatum, Wohnsitz und Nationalität der betroffenen Person;
 - b. Identität des betroffenen Unternehmens;
@@ -204,7 +204,7 @@ Das Staatssekretariat EDA ist ausserdem befugt, die folgenden besonders schütze
 - e. Bezeichnung der betroffenen Behörden;
 - f. Kopie des Urteils sowie alle anderen mit dem Urteil zusammenhängenden Informationen.
 
-<sup>4</sup> Personendaten und besonders schützenswerte Personendaten werden 15 Jahre nach der letzten Bearbeitung dem Bundesarchiv zur Archivierung angeboten (Art. 21 des BG vom 19. Juni 1992[^20] über den Datenschutz).
+<sup>4</sup> Personendaten und besonders schützenswerte Personendaten werden 15 Jahre nach der letzten Bearbeitung dem Bundesarchiv zur Archivierung angeboten (Art. 38 des Datenschutzgesetzes vom 25. September 2020[^22]).[^23]
 
 # 4. Abschnitt: Amtshilfe innerhalb der Schweiz
 
@@ -261,7 +261,7 @@ Er enthält zudem:
 
 ###### Art. 15 Mustervertrag
 
-<sup>1</sup> Das EDA erarbeitet einen Mustervertrag.[^21]
+<sup>1</sup> Das EDA erarbeitet einen Mustervertrag.[^24]
 
 <sup>2</sup> Der Mustervertrag ist online zugänglich.
 
@@ -287,20 +287,23 @@ Diese Verordnung tritt am 1. September 2015 in Kraft.
 [^2]: SR 0.518.12;0.518.23;0.518.42;0.518.51
 [^3]: SR 0.518.521;0.518.522
 [^4]: SR 124
-[^5]: Eingefügt durch Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5323).
+[^5]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5323).
 [^6]: SR 514.51
 [^7]: SR 946.202
-[^8]: Eingefügt durch Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5323).
+[^8]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5323).
 [^9]: SR 514.51
-[^10]: Eingefügt durch Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5323).
+[^10]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5323).
 [^11]: Der internationale Verhaltenskodex für private Sicherheitsdienstleister kann unter folgender Internetadresse abgerufen werden: www.icoc-psp.org
-[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Oktober 2015 (SR 170.512.1) auf den 1. Januar 2021 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2021 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^13]: SR 0.518.12;0.518.23;0.518.42;0.518.51
 [^14]: SR 0.518.521;0.518.522
-[^15]: Eingefügt durch Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5323).
+[^15]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5323).
 [^16]: SR 514.51
 [^17]: SR 946.202
-[^18]: Eingefügt durch Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5323).
+[^18]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5323).
 [^19]: SR 172.041.1
-[^20]: SR 235.1
-[^21]: Fassung gemäss Ziff. I der V vom 11. November 2020, in Kraft seit 1. Januar 2021 (AS 2020 5323).
+[^20]: Fassung gemäss Anhang 2 Ziff. II 132 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^21]: Fassung gemäss Anhang 2 Ziff. II 132 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^22]: SR 235.1
+[^23]: Fassung gemäss Anhang 2 Ziff. II 132 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^24]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5323).
