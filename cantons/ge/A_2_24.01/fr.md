@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 24.01"
 title: "Règlement sur l’organisation des institutions de droit public"
 lang: "fr"
-version: "2023-07-12"
-source: "https://www.lexfind.ch/tolv/231091/fr"
+version: "2023-09-02"
+source: "https://www.lexfind.ch/tolv/232242/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32056"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 12 juillet 2023
+Dernières modifications au 2 septembre 2023
 
 Règlement sur l’organisation des
 institutions de droit public
@@ -463,24 +463,20 @@ Chapitre IV
 
 Election du représentant du personnel
 
-Art. 29(1) Forme du scrutin (art. 39 et 47, al. 3, de la loi)
-L’élection du ou des représentants du personnel s’effectue au bulletin secret de la manière suivante :
-a) selon le système majoritaire lorsqu’il n’y a qu’un siège à repourvoir;
-b) selon le système proportionnel dès qu’il y a 2 sièges ou plus à repourvoir, de manière similaire au système
-proportionnel prévu par la loi sur l’exercice des droits politiques, du 15 octobre 1982, à l’exception des
-dispositions concernant le quorum.
+Art. 29(9) Forme du scrutin (art. 39 et 47, al. 3, de la loi)
+1 L’élection du ou des représentants du personnel s’effectue au bulletin secret, en un tour, à la majorité relative.
+2 En cas d’égalité de suffrages, le département chargé de la surveillance de l’institution concernée organise un
+tirage au sort pour déterminer la personne élue.
 Art. 30(1) Droit de vote et éligibilité (art. 39 et 47, al. 3, de la loi)
 1 Ont le droit de vote les employés au bénéfice d’un contrat de durée indéterminée ayant terminé leur période
 probatoire au 31 décembre de l’année précédant l’élection.
 2 Sont éligibles les employés au bénéfice d’un contrat de dure indéterminée ayant terminé leur période
 probatoire au 31 décembre de l’année précédant l’élection et avec un taux d’activité supérieur ou égal à 50%.
-Art. 31(1)
-
-Organisation du scrutin (art. 39 et 47, al. 3 de la loi)
+Art. 31(1) Organisation du scrutin (art. 39 et 47, al. 3 de la loi)
+1 Les institutions organisent le scrutin.
 Source SILGENEVE PUBLIC, 6
 
 rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
-1 Les institutions organisent le scrutin.
 2 Les départements chargés de leur surveillance fixent par arrêté au plus tard 6 semaines avant la fin du scrutin
 
 le délai pour le dépôt des listes de candidats, la date de l’élection et la date du dépouillement.
@@ -500,7 +496,7 @@ Art. 31B(8) Respect de la parité : procédure (art. 15, al. 3, et 15A à 15C de
 1 Lorsque plusieurs personnes doivent être élues, deux élections distinctes ont lieu simultanément pour élire,
 d’une part, les candidates et, d’autre part, les candidats.
 2 Si le nombre de personnes à élire est impair, sont élus un même nombre de candidates que de candidats
-ainsi que la première candidate ou le premier candidat des viennent-ensuite qui a obtenu le plus de voix.
+ainsi que la première candidate ou le premier candidat qui ensuite a obtenu le plus de voix. (9)
 Art. 32(1) Réglementation subsidiaire (art. 39 et 47, al. 3, de la loi)
 A défaut de règles spécifiques, la procédure prévue par la loi sur l’exercice de droits politiques, du 15 octobre
 1982, s’applique.
@@ -540,6 +536,8 @@ institutions de droit public
 Modifications :
 1. n. : (d. : chap. II-IV >> chap. III-V)
 chap. II, (d. : 5-14 >> 26-35) 5, 6, 7, 8, 9,
+10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+21, 22, 23, 24, 25, 34/c, 36
 
 Date
 d'adoption
@@ -558,8 +556,6 @@ vigueur
 Source SILGENEVE PUBLIC, 7
 
 rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public (ROIDP)
-10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
-21, 22, 23, 24, 25, 34/c, 36
 2. n.t. : 15/1
 3. a. : 15, 16, 17, 18, 24/6
 4. n.t. : 11/1b
@@ -567,6 +563,7 @@ rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public
 6. n. : 4A, 4B
 7. n. : 25A
 8. n. : 31A, 31B
+9. n.t. : 29, 31B/2
 
 14.11.2018
 30.01.2019
@@ -575,6 +572,7 @@ rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public
 30.09.2020
 16.12.2020
 05.07.2023
+30.08.2023
 
 01.01.2019
 06.02.2019
@@ -583,5 +581,6 @@ rsGE A 2 24.01: Règlement sur l’organisation des institutions de droit public
 06.10.2020
 23.12.2020
 12.07.2023
+02.09.2023
 
 Source SILGENEVE PUBLIC, 8
