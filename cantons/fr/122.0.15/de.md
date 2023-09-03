@@ -3,19 +3,19 @@ jurisdiction: "FR"
 number: "122.0.15"
 title: "Protokollreglement"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214047/de"
+version: "2023-09-04"
+source: "https://www.lexfind.ch/tolv/233145/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6691"
 format: "pdf"
 ---
 
 122.0.15
 Protokollreglement
-vom 10.12.2018 (Fassung in Kraft getreten am 01.02.2022)
+vom 04.09.2023 (Fassung in Kraft getreten am 04.09.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 26 Abs. 2 des Gesetzes vom 16. Oktober 2001 über die
-Organisation des Staatsrates und der Verwaltung;
+Organisation des Staatsrates und der Verwaltung (SVOG);
 auf Antrag der Staatskanzlei,
 
 beschliesst:
@@ -26,50 +26,47 @@ Definition und Geltungsbereich
 Art. 1
 Definition
 1
-In diesem Reglement wird festgelegt, welche Rangordnungs- und Gewohnheitsvorschriften bei den amtlichen Feiern, Veranstaltungen und Beziehungen
+In diesem Reglement wird festgelegt, welche Rangordnungs- und Gewohnheitsregelungen bei den amtlichen Feiern, Veranstaltungen und Beziehungen
 beachtet werden müssen.
-2
-In der französischen Version dieses Reglements wird für eine bessere Lesbarkeit das generische Maskulinum verwendet. Die männlichen Bezeichnungen gelten auch für Personen weiblichen Geschlechts und für Funktionen, die
-von Frauen ausgeübt werden.
 Art. 2
 Geltungsbereich
 1
-Dieses Reglement gilt für die Public Relations des Kantons Freiburg im Allgemeinen und für diejenigen der Kantonsregierung im Besonderen. Die Vorschriften werden in Richtlinien näher festgelegt.
+Dieses Reglement gilt für die Public Relations des Kantons Freiburg im Allgemeinen und für diejenigen der Kantonsregierung im Besonderen. Die Regelungen werden wenn nötig in Richtlinien näher festgelegt.
 2
 Der Grosse Rat und die Gerichtsbehörden erlassen ihr eigenes Protokollreglement.
 3
 Bei kantonalen Veranstaltungen mit mehreren Behörden gilt das Reglement
 der organisierenden Behörde.
 4
-Bei Beziehungen und Veranstaltungen auf Bundesebene gilt dieses Reglement ergänzend zum Protokoll des Bundes.
+In den Beziehungen und Veranstaltungen mit dem Bund gilt dieses Reglement ergänzend zum Protokoll des Bundes.
+2
 
+Rangordnung
+
+Art. 3
+Grundsatz
+1
+Welche Rangordnung bei vom Staatsrat organisierten Veranstaltungen,
+Empfängen und Besuchen eingehalten werden muss, wird im Anhang beschrieben.
 1
 
 122.0.15
 
 Protokollreglement
 
-2
-
-Rangfolge
-
-Art. 3
-Grundsatz
-1
-Welche Rangordnung bei vom Staatsrat organisierten Veranstaltungen,
-Empfängen und Besuchen eingehalten werden muss, wird in Anhang 1 beschrieben.
-2
-Die Präsidentin oder der Präsident des Staatsrats ist ausserhalb der Sessionen des Grossen Rates in der Rangordnung höher als die Präsidentin oder der
-Präsident des Parlaments.
+Die Präsidentin oder der Präsident des Staatsrats steht ausserhalb der Sessionen des Grossen Rates in der Rangordnung höher als die Präsidentin oder
+der Präsident des Parlaments.
 3
 Da der Staatsrat für die Aussenbeziehungen des Kantons zuständig ist, hat
 er ausserdem bei derartigen Veranstaltungen den Vorsitz.
 4
-Haben zwei Personen denselben Rang, so bestimmen die Dienstjahre in der
+Haben zwei Personen denselben Rang, so bestimmt das Dienstalter in der
 Funktion oder im Auftrag und subsidiär das Alter, wer Vorrang hat.
 5
-Ein Mitglied des Staatsrats kann erst Präsidentin oder Präsident des Staatsrats werden, wenn während seiner Amtszeit alle seine Kolleginnen und
-Kollegen, die vor ihm gewählt wurden, die Präsidentschaft innehatten.
+Ein Mitglied des Staatsrats kann erst Präsidentin oder Präsident des Staatsrats werden, nachdem alle ihre oder seine Kolleginnen und Kollegen, die vor
+ihr oder ihm gewählt wurden, die Präsidentschaft innehatten.
+2
+
 Art. 4
 Ansprache
 1
@@ -78,8 +75,8 @@ Redner das Wort zuletzt.
 Art. 5
 Begrüssungen
 1
-Die Rangordnungsliste befindet sich in Anhang 1. Bei protokollarischen Zeremonien wird indessen empfohlen, die wichtigsten Behörden und die Personen mit einem besonderen Bezug zur Veranstaltung persönlich zu begrüssen,
-um die Wortmeldungen nicht zu verlängern. Für alle übrigen Teilnehmerinnen und Teilnehmer wird eine allgemeine Formel benützt.
+Die Rangordnungsliste befindet sich im Anhang. Bei protokollarischen Zeremonien wird indessen empfohlen, nur die wichtigsten Behörden und die
+Personen mit einem besonderen Bezug zur Veranstaltung persönlich zu begrüssen, um die Wortmeldungen nicht zu verlängern. Für alle übrigen Teilnehmerinnen und Teilnehmer wird eine allgemeine Formel benützt.
 2
 Im Allgemeinen begrüsst nur die erste Rednerin oder der erste Redner die
 Teilnehmerinnen und Teilnehmer ausführlich.
@@ -88,53 +85,45 @@ Umzüge
 1
 Bei Umzügen, an denen die Behörden offiziell teilnehmen, ist die Reihenfolge allgemein durch die Rangordnung festgelegt; Besonderheiten bleiben
 vorbehalten.
-
-2
-
-122.0.15
-
-Protokollreglement
-
 3
 
 Fahnen und Kantonswappen
 
 Art. 7
-Fahnen
 1
 Die Staatskanzlei ist für die Beflaggung verantwortlich. Sie kann diese Aufgabe dem Hochbauamt übertragen.
 2
 Die Freiburger Fahne wird bei folgenden Gelegenheiten auf dem Rathaus,
-auf der Staatskanzlei und auf gewissen wichtigen kantonalen Verwaltungsgebäuden gehisst:
-a) zum Nationalfeiertag am 1. August;
+auf dem Gebäude der Staatskanzlei an der Chorherrengasse 17 und auf
+gewissen wichtigen kantonalen Verwaltungsgebäuden gehisst:
+a) am Nationalfeiertag am 1. August;
 b) an Fronleichnam;
-c) bei Besuchen von Kantonsregierungen, Botschaftern, Staatschefs oder
-Regierungen ausländischer Staaten (grundsätzlich nur auf der Staatskanzlei).
-3
-Die Fahnen werden bei wichtigen Trauerfällen auf Halbmast gesetzt (s. 7.
-Abschnitt).
-4
-Die Beflaggung oder das Auf-Halbmast-Setzen kann bei weiteren Umständen, bei wichtigen kantonalen und nationalen Veranstaltungen auf Ersuchen
-des Bundes angeordnet werden.
-Art. 8
-Kantonsbanner
-1
-Das Kantonsbanner mit Gendarmerie-Pikett (Ehrengarde) wird bei folgenden Feiern mitgeführt:
-a) Umzug bei der Konstituierung der Behörden zu Beginn der Legislaturperiode;
-b) Vereidigung der Aspirantinnen und Aspiranten der Polizeischule.
 2
-Es wird ebenfalls bei Empfängen, die auf Freiburger Gebiet zu Ehren der
-Bundespräsidentin, des Bundespräsidenten, eines neuen Mitglieds des Bundesrats oder der Präsidentinnen oder Präsidenten der eidgenössischen Räte
-organisiert werden, mitgeführt.
-3
-Die Staatskanzlei kann das Kantonsbanner für weitere Veranstaltungen aufbieten.
-
-3
 
 122.0.15
 
 Protokollreglement
 
+c) bei Besuchen von Staatschefs oder Regierungen ausländischer Staaten.
+3
+Die Fahnen werden bei wichtigen Trauerfällen auf halbmast gesetzt (s. Todesfälle und Begräbnisse, Kapitel 7).
+4
+Die Beflaggung oder das Setzen auf halbmast kann bei weiteren Umständen, bei wichtigen Veranstaltungen im Leben des Kantons oder des Landes
+auf Anfrage des Bundes angeordnet werden.
+Art. 8
+Kantonsbanner
+1
+Das Kantonsbanner mit Gendarmeriepikett (Ehrengarde) wird bei folgenden
+Feiern mitgeführt:
+a) Umzug bei der Konstituierung der Behörden zu Beginn der Legislaturperiode;
+b) Vereidigung der Aspirantinnen und Aspiranten der Polizeischule.
+2
+Es wird ebenfalls bei Empfängen, die auf Freiburger Gebiet zu Ehren der
+Bundespräsidentin oder des Bundespräsidenten, eines neuen Mitglieds des
+Bundesrats und der Präsidentinnen oder der Präsidenten der eidgenössischen
+Räte organisiert werden, mitgeführt.
+3
+Die Staatskanzlei kann das Kantonsbanner für weitere Veranstaltungen aufbieten.
 4
 4.1
 
@@ -146,20 +135,31 @@ Art. 9
 Die Modalitäten der Empfänge werden vom Staatsrat auf Vorschlag der
 Staatskanzlei und gegebenenfalls nach Absprache mit den betroffenen Personen und Behörden festgelegt.
 2
-Die Staatskanzlei führt eine Liste der Behörden nach, die traditionsgemäss
-an den vom Staatsrat organisierten protokollarischen Ereignissen teilnehmen.
+Die Staatskanzlei führt eine Liste der Behörden, die traditionsgemäss an den
+vom Staatsrat organisierten protokollarischen Ereignissen teilnehmen, nach.
 4.2 Beim Bundesrat akkreditierte Botschafterinnen und Botschafter
 und Generalkonsulinnen und Generalkonsuln
 Art. 10
 Botschafterinnen und Botschafter
 1
-In der Regel empfängt der Staatsrat jährlich 2 Botschafterinnen oder Botschafter von Ländern, mit denen der Kanton besondere Verbindungen unterhält. Nach dem offiziellen Empfang folgt ein Essen, an dem die Regierung in
-corpore oder mit einer Delegation teilnimmt.
-2
-Die Botschafterempfänge werden von der Staatskanzlei, die vom Staatssekretariat, Protokoll, des Eidgenössisches Departements für auswärtige Angelegenheiten unterstützt wird, organisiert.
+In der Regel beantwortet der Staatsrat die Besuchsgesuche von Botschafterinnen und Botschaftern, die vom Protokoll des Bundes (Protokoll des Eidgenössischen Departements für auswärtige Angelegenheiten) an ihn gerichtet
+werden.
 3
-Bei Bedarf beauftragt der Staatsrat seine Präsidentin oder seinen Präsidenten und die Staatskanzlerin oder den Staatskanzler mit dem Empfang weiterer
-Botschafterinnen und Botschafter, die um ein Treffen gebeten haben.
+
+122.0.15
+
+Protokollreglement
+
+Der offizielle Empfang wird in Form eines Essens organisiert, an dem die
+Präsidentin oder der Präsident des Staatsrats, die Staatskanzlerin oder der
+Staatskanzler (oder die Vizekanzlerin oder der Vizekanzler) in Begleitung einer Mitarbeiterin oder einem Mitarbeiter des Sektors Aussenbeziehungen bei
+der Staatskanzlei teilnimmt.
+3
+Das Besuchsgesuch wird in das Bordereau einer Sitzung des Staatsrats eingetragen. Bei Interesse können weitere Mitglieder des Staatsrats am offiziellen Empfang teilnehmen.
+4
+Empfänge von Botschafterinnen und Botschaftern werden von der Staatskanzlei mit Unterstützung des Protokolls des Bundes organisiert.
+2
+
 Art. 11
 Generalkonsulinnen und Generalkonsuln
 1
@@ -168,39 +168,37 @@ Kanton Freiburg gehört, werden auf Anfrage von der Sicherheits-, Justiz- und
 Sportdirektorin oder vom Sicherheits-, Justiz- und Sportdirektor zu einer Unterredung empfangen.
 2
 Diese Unterredung wird von ihrer oder seiner Direktion organisiert.
+4.3 Bundesbehörden
+4.3.1
 
+Wahl in den Bundesrat, zur Bundespräsidentin oder zum
+Bundespräsidenten, zur Präsidentin oder zum Präsidenten des
+Nationalrats oder des Ständerats
+
+Art. 12
+Wahl einer Freiburgerin oder eines Freiburgers
+1
+Im Falle einer Freiburger Kandidatur begibt sich am Wahltag eine Delegation des Kantons, die von einer Vertretung des Staatsrats angeführt wird, ins
+Bundeshaus.
+2
+Wird eine Freiburgerin oder ein Freiburger in den Bundesrat gewählt, so begeben sich die übrigen Mitglieder der Regierung umgehend nach Bern, und
+der Staatsrat überbringt der oder dem Gewählten im Normalfall in corpore
+die Glückwünsche des Kantons Freiburg.
+3
+In den Sälen des Bundeshauses wird ein Aperitif offeriert.
+4
+Im Kanton wird ein Empfang zu Ehren der gewählten Person organisiert.
+Art. 13
+Wahl einer Persönlichkeit aus einem anderen Kanton
+1
+Auf Verlangen wird ein Empfang organisiert, wenn der offizielle Zug, der
+die gewählte Persönlichkeit in ihren Wohnkanton führt, durch Freiburger Gebiet fährt.
 4
 
 122.0.15
 
 Protokollreglement
 
-4.3 Bundesbehörden
-4.3.1
-
-Wahl in den Bundesrat, zur Bundespräsidentin oder zum
-Bundespräsidenten des Nationalrats oder des Ständerats
-
-Art. 12
-Wahl einer Freiburgerin oder eines Freiburgers
-1
-Kandidiert eine Freiburgerin oder ein Freiburger für den Bundesrat, für das
-Bundespräsidium oder für das Präsidium des National- oder des Ständerats,
-so begibt sich am Tag der Wahl eine Delegation des Kantons, angeführt von
-einer Vertretung des Staatsrats, ins Bundeshaus.
-2
-Wird eine Freiburgerin oder ein Freiburger in den Bundesrat gewählt, so begeben sich die übrigen Mitglieder der Regierung umgehend nach Bern, und
-der Staatsrat überbringt der oder dem Gewählten grundsätzlich in corpore die
-Glückwünsche des Kantons Freiburg.
-3
-In den Salons des Bundeshauses wird ein Aperitif offeriert.
-4
-Im Kanton wird ein Empfang zu Ehren der gewählten Person organisiert,
-und der offizielle Festakt findet grundsätzlich in Freiburg statt.
-Art. 13
-Wahl einer Persönlichkeit aus einem anderen Kanton
-1
-Fährt der offizielle Zug, der die gewählte Persönlichkeit in ihren Wohnkanton führt, durch Freiburger Gebiet, so wird ein Empfang organisiert.
 4.3.2
 
 Wahl einer Freiburgerin oder eines Freiburgers in ein Bundesgericht
@@ -222,8 +220,32 @@ Bei einem offiziellen Besuch des Bundesrats oder eines seiner Mitglieder
 wird ein Empfang organisiert.
 2
 Handelt es sich um einen von Dritten organisierten Besuch, so delegiert der
-Staatsrat grundsätzlich eines seiner Mitglieder, falls er offiziell eingeladen
-wurde.
+Staatsrat im Normalfall eines seiner Mitglieder, falls er offiziell eingeladen
+wird.
+Art. 16
+Höhere Offizierinnen und Offiziere
+1
+Im Allgemeinen lädt der Staatsrat alle zwei Jahre die Chefin oder den Chef
+der Armee und die höheren Offizierinnen und Offiziere, die Freiburg nahestehen, zu einem Treffen ein, an dem für den Kanton interessante Fragen im
+Zusammenhang mit der Armee besprochen werden.
+Art. 17
+
+Sitzung einer eidgenössischen Kommission oder weiterer Bundesbehörden
+1
+Tagt eine eidgenössische Kommission, die im Normalfall von einem Freiburger Mitglied der Eidgenössischen Kammern präsidiert wird, im Kanton
+Freiburg, so wird ein Treffen mit einer Staatsratsdelegation organisiert. Der
+Staatsrat offeriert ein Essen.
+4.4
+
+Regierungen anderer Kantone, interkantonale Direktoren- und
+Staatsschreiberkonferenzen
+
+Art. 18
+Regierungen der übrigen Kantone
+1
+Im Allgemeinen empfängt der Staatsrat jedes Jahr eine Kantonsregierung zu
+einem Höflichkeitsbesuch und nimmt die Einladung einer anderen Regierung
+an.
 
 5
 
@@ -231,64 +253,37 @@ wurde.
 
 Protokollreglement
 
-Art. 16
-Generalstabsoffizierinnen und Generalstabsoffiziere
-1
-Im Allgemeinen lädt der Staatsrat alle zwei Jahre die Chefin oder den Chef
-der Armee und die höheren Offizierinnen und Offiziere, die Freiburg nahe
-stehen, zu einem Treffen ein, an dem für den Kanton interessante Fragen im
-Zusammenhang mit der Armee besprochen werden.
-Art. 17
-
-Sitzung einer eidgenössischen Kommission oder weiterer Bundesbehörden
-1
-Tagt eine eidgenössische Kommission, die grundsätzlich von einem Freiburger Mitglied des Bundesparlaments präsidiert wird, im Kanton Freiburg,
-so wird ein Treffen mit einer Delegation des Staatsrats organisiert.
-4.4
-
-Regierungen anderer Kantone, interkantonale Direktoren- und
-Staatsschreiberkonferenzen
-
-Art. 18
-Regierungen anderer Kantone
-1
-Im Allgemeinen lädt der Staatsrat jedes Jahr eine andere Kantonsregierung
-ein und nimmt die Einladung einer anderen Regierung an.
 Art. 19
 Interkantonale Direktoren- und Staatsschreiberkonferenzen
 1
-Wenn sie im Kanton Freiburg organisiert werden, werden sie von der
-betreffenden Behörde vorbereitet.
+Werden diese Versammlungen im Kanton Freiburg organisiert, so werden
+sie von der betreffenden Behörde vorbereitet.
 4.5
 
 Freiburger Behörden
 
 Art. 20
-Konstituierung des Staatsrats
+
+Konstituierung des Staatsrats nach den allgemeinen Wahlen oder
+nach der Wahl eines Mitglieds der Regierung während der Legislaturperiode
 1
-Bei der Konstituierung des Staatsrats nach den allgemeinen Wahlen oder
-bei der Wahl eines Mitglieds der Regierung während der Legislaturperiode
-offeriert der Staatsrat am ersten Tag der ordentlichen Session nach der Wahl
-einen Empfang mit einem Auftritt des Musikkorps Landwehr.
+Der Staatsrat offeriert am ersten Tag der ordentlichen Session nach der
+Wahl einen Empfang mit einem Auftritt des Musikkorps Landwehr.
 Art. 21
 
 Begegnung mit den ehemaligen Mitgliedern des Staatsrats und
-den alt Staatskanzlerinnen und Staatskanzlern und den alt Vizekanzlerinnen und Vizekanzlern
+den alt Staatskanzlerinnen und alt Staatskanzlern und alt Vizekanzlerinnen und alt Vizekanzlern
 1
 Einmal im Jahr lädt die Regierung die ehemaligen Mitglieder des Staatsrats,
-die alt Staatskanzlerinnen und Staatskanzler, alt Vizekanzlerinnen und Vizekanzler und ihre Ehegattinnen und Ehegatten ein.
-
-6
-
-122.0.15
-
-Protokollreglement
-
+die alt Staatskanzlerinnen und alt Staatskanzler, die alt Vizekanzlerinnen und
+alt Vizekanzler und ihre Ehegattinnen und Ehegatten zu einem Treffen mit
+Essen ein.
 Art. 22
-Begegnung mit den Gesetzgebungs- und Gerichtsbehörden
+Begegnung mit den Legislativ- und Gerichtsbehörden
 1
-Einmal pro Legislaturperiode trifft sich der Staatsrat mit dem Büro des
-Grossen Rates und mit den Gerichtsbehörden des Kantons.
+Einmal pro Legislaturperiode lädt der Staatsrat das Büro des Grossen Rates
+und die Gerichtsbehörden des Kantons zu einem Treffen zum Netzwerken
+ein.
 4.6
 
 Weitere Empfänge
@@ -296,84 +291,110 @@ Weitere Empfänge
 Art. 23
 Neujahrswünsche des Staatsrats an die Behörden
 1
-Im Laufe des Monats Januar überbringt der Staatsrat den kantonalen legislativen, Gerichts- und offiziell anerkannten kirchlichen Behörden seine Neujahrswünsche.
+Zu Jahresanfang, im Januar, überbringt der Staatsrat der kantonalen Legislative, den kantonalen Gerichtsbehörden und den offiziell anerkannten geistlichen Behörden seine Neujahrswünsche.
 2
-Die Präsidentin oder der Präsident des Staatsrats hält eine Ansprache, auf
-die turnusgemäss eine Vertreterin oder ein Vertreter einer der drei eingeladenen kirchlichen Behörden antwortet.
+Die Präsidentin oder der Präsident des Staatsrats hält zu diesem Anlass eine
+Ansprache; eine Vertreterin oder ein Vertreter der gesetzgebenden oder richterlichen Behörden und eine Vertreterin oder ein Vertreter der geistlichen Behörden antworten in einem bestimmten Turnus darauf.
 Art. 24
-Jahrestag der Schlacht von Murten
-1
-Aufgrund der Vereinbarung von 1879 zwischen dem Domkapitel St. Nikolaus und dem Staatsrat wird der Jahrestag der Schlacht von Murten traditionell am dritten Junisonntag mit einem Dankgottesdienst in der Kathedrale St.
-Nikolaus in Freiburg begangen.
-Art. 25
-In Memoriam
-1
-Das Gedenken an die im Aktivdienst gefallenen Soldaten wird jedes Jahr
-am Sonntag, der dem 11. November am nächsten liegt, gefeiert.
-Art. 26
 
-Persönlichkeiten, die sich besonders ausgezeichnet haben oder
-ihre Amtszeit beenden
+Feier in Memoriam
+
+Das Gedenken an die im Aktivdienst gefallenen Soldaten und dasjenige an
+die Schlacht von Murten werden jedes Jahr am Sonntag, der dem 11. November am nächsten liegt, begangen.
+1
+
+6
+
+122.0.15
+
+Protokollreglement
+
+Diese Feier wird von der Freiburger Offiziersgesellschaft organisiert, und
+im Anschluss daran offeriert der Staatsrat einen Aperitif.
+2
+
+Art. 25
+
+Persönlichkeit, die sich besonders ausgezeichnet hat oder ihre
+Amtszeit beendet
 1
 Der Staatsrat trifft diese Persönlichkeit in corpore oder mit einer Delegation.
 5
 
 Vertretung des Staatsrats an Veranstaltungen
 
-Art. 27
+Art. 26
 Grundsatz
 1
 Der Staatsrat lässt sich an Veranstaltungen, die an Sonn- oder Feiertagen
 stattfinden, nicht vertreten, es sei denn, es handle sich um eine kantonale, nationale oder internationale Veranstaltung.
 2
-Leistet der Staatsrat einer Einladung Folge, so lässt er sich grundsätzlich
-durch eines seiner Mitglieder vertreten.
+Leistet der Staatsrat einer Einladung Folge, so lässt er sich im Normalfall
+von einem seiner Mitglieder vertreten.
 3
-Der Staatsrat kann sich auch durch die Präsidentin oder den Präsidenten des
-Grossen Rates, die Staatskanzlerin oder den Staatskanzler, eine Magistratsperson oder eine Amtsvorsteherin oder einen Amtsvorsteher vertreten lassen.
+Er kann sich auch von der Präsidentin oder vom Präsidenten des Grossen
+Rates, von der Staatskanzlerin oder vom Staatskanzler, von einer Magistratsperson oder einer Amtsvorsteherin oder einem Amtsvorsteher vertreten lassen.
+Art. 27
+Nationale Veranstaltungen und solche eines anderen Kantons
+1
+Nimmt der Staatsrat eine Einladung des Bundesrats oder einer anderen
+Kantonsregierung an, so bezeichnet er seine Vertretung nach den Wünschen
+des Gastgebers.
+Art. 28
+
+Regionale oder kantonale öffentliche Veranstaltung ausserhalb
+des Kantons
+1
+Im Normalfall kann sich die Freiburger Regierung nur dann offiziell vertreten lassen, wenn sie von der Regierung dieses Kantons eingeladen wurde
+oder diese ebenfalls an der Veranstaltung teilnimmt. Falls nötig erkundigt
+sich die Staatskanzlei bei den Organisatoren nach der Teilnahme der Behörden des betreffenden Kantons.
+2
+Nimmt ein Mitglied des Staatrats aus persönlichen Gründen und auf Einladung der Organisatoren an einer ausserkantonalen Veranstaltung teil, so ist es
+verpflichtet, die Staatskanzlei des betreffenden Kantons zu benachrichtigen.
+
 7
 
 122.0.15
 
 Protokollreglement
 
-Art. 28
-Nationale Veranstaltungen und solche eines anderen Kantons
-1
-Nimmt der Staatsrat eine Einladung des Bundesrats oder einer anderen
-Kantonsregierung an, so bezeichnet er seine Vertretung nach den Wünschen
-des Gastgebers.
 Art. 29
-
-Regionale oder kantonale öffentliche Veranstaltungen ausserhalb
-des Kantons
-1
-Grundsätzlich kann sich die Freiburger Regierung nur dann offiziell vertreten lassen, wenn sie von der Regierung dieses Kantons eingeladen wurde
-oder diese ebenfalls an der Veranstaltung teilnimmt. Falls nötig erkundigt
-sich die Staatskanzlei bei den Organisatoren nach der Teilnahme der Behörden des betreffenden Kantons.
-2
-Nimmt ein Mitglied des Staatsrats als Privatperson und auf Einladung der
-Organisatoren an einer ausserkantonalen Veranstaltung teil, so ist es verpflichtet, die Staatskanzlei des betreffenden Kantons zu benachrichtigen.
-Art. 30
 Traditionelle Veranstaltungen im Kanton
 1
-Der Staatsrat nimmt grundsätzlich mit einer Delegation an folgenden Veranstaltungen, die traditionell im Kanton organisiert werden und an die er regelmässig eingeladen wird, teil:
-a) Empfang der neuen Präsidentin oder des neuen Präsidenten des Staatsrats oder eines neuen Mitglieds der Regierung;
+Der Staatsrat nimmt im Normalfall mit einer Delegation an folgenden Veranstaltungen, die traditionell im Kanton organisiert werden und an die er regelmässig eingeladen wird, teil:
+a) Empfang der neuen Präsidentin oder des neuen Präsidenten oder eines
+neuen Mitglieds der Regierung;
 b) Empfang der neuen Grossratspräsidentin oder des neuen Grossratspräsidenten;
-c) Vereidigung der Asprirantinnen und Aspiranten der Polizeischule;
+c) Vereidigung der Aspirantinnen und Aspiranten der Polizeischule;
 d) Dies academicus;
 e) Solennität zur Erinnerung an die Schlacht von Murten;
 f)
 Dreikönigsabend des Musikkorps Landwehr und des Freiburgischen
 Grenadierkorps und Fahnenübergabe des Cadre Noir et Blanc;
 g) Kantonale Sport- und Kulturfeste.
-Art. 31
+Art. 30
 
 Kantonale oder überkantonale Veranstaltungen zu bestimmten
 Themen
 1
 Wenn solche Veranstaltungen im Kanton stattfinden, lässt sich der Staatsrat
-grundsätzlich von derjenigen Direktionsvorsteherin oder demjenigen Direktionsvorsteher vertreten, die oder der vom Thema betroffen ist.
+im Normalfall von derjenigen Direktionsvorsteherin oder demjenigen Direktionsvorsteher vertreten, die oder der vom Thema betroffen ist.
+Art. 31
+Regionale und örtliche Veranstaltungen
+1
+Im Allgemeinen lässt sich der Staatsrat an regionalen oder örtlichen Veranstaltungen nur vertreten, wenn es sich um Jubiläen oder Feiern eines bedeutenden geschichtlichen Ereignisses handelt.
+2
+An einer bedeutenden regionalen Veranstaltung kann allerdings ein Mitglied des Staatsrats, das in dieser Region wohnt oder aus der Region stammt,
+einzeln teilnehmen.
+Art. 32
+Kirchliche Veranstaltungen
+1
+Auf Einladung lässt sich der Staatsrat an einer Bischofsweihe, der Weihe eines Vaterabts, der Ordination oder Primiz eines Priesters und der Einsetzung
+einer Pfarrerin oder eines Pfarrers vertreten.
+2
+In der Tradition der Beziehungen mit den Klöstern trifft der Staatsrat die
+Gemeinschaft von Altenryf jedes Jahr und diejenigen der Kapuziner und der
+Franziskaner abwechslungsweise jedes zweite Jahr.
 
 8
 
@@ -381,40 +402,34 @@ grundsätzlich von derjenigen Direktionsvorsteherin oder demjenigen Direktionsvo
 
 Protokollreglement
 
-Art. 32
-Regionale und örtliche Veranstaltungen
-1
-Im Allgemeinen lässt sich der Staatsrat an regionalen und örtlichen Veranstaltungen wie Jubiläen oder Feiern eines bedeutenden geschichtlichen Ereignisses nicht vertreten.
-2
-An einer bedeutenden regionalen Veranstaltung kann allerdings ein Mitglied des Staatsrats, das in dieser Region wohnt oder aus der Region stammt,
-als Einzelperson teilnehmen.
-Art. 33
-Kirchliche Veranstaltungen
-1
-Auf Einladung lässt sich der Staatsrat an einer Bischofsweihe, der Weihe eines Vaterabts, der Ordination oder Primiz eines Priesters oder der Einsetzung
-einer Pfarrerin oder eines Pfarrers vertreten.
-2
-In der Tradition der Beziehungen mit den Klöstern trifft der Staatsrat jedes
-Jahr die Gemeinschaften von Hauterive, der Kapuziner und der Franziskaner.
+Für kirchliche Feiern in der Stadt Freiburg:
+a) Auf Einladung nimmt der Staatsrat mit einer Delegation an den wichtigsten kirchlichen Feiern in der Stadt Freiburg teil (Fronleichnam,
+Messen an Ostern, am eidgenössischen Dank-, Buss- und Bettag und an
+Weihnachten).
+b) In Erinnerung an das Abkommen von 1879 zwischen dem Domkapitel
+St. Nikolaus und dem Staatsrat wird der Pfarrei St. Nikolaus eine jährliche Entschädigung für die Organisation und Durchführung religiöser
+Feiern gewährt, zu denen die Behörden eingeladen werden.
 3
-Auf Einladung nimmt der Staatsrat mit einer Delegation an den wichtigsten
-kirchlichen Feiern in der Stadt Freiburg teil (Fronleichnam, Messen an Ostern, am eidgenössischen Dank-, Buss- und Bettag und an Weihnachten).
-6 Ehrenkomitee und Schirmherrschaft
+
+6 Ehrenkomitee und Patronat
+Art. 33
+1
+Der Staatsrat kann die Mitwirkung in einem Ehrenkomitee oder die Übernahme des Patronats für eine Veranstaltung annehmen, wenn diese von allgemeinem Interesse ist und den ganzen Kanton betrifft.
+7 Tod und Beerdigungen
 Art. 34
 1
-Der Staatsrat kann das Mitwirken in einem Ehrenkomitee oder die Übernahme der Schirmherrschaft für eine Veranstaltung annehmen, wenn diese von
-allgemeinem Interesse ist und den ganzen Kanton betrifft.
-7 Todesfälle und Begräbnisse
+Der Staatsrat nimmt gemäss den Grundsätzen in den internen Weisungen an
+den Feiern im Zusammenhang mit dem Todesfall einer Persönlichkeit teil.
+2
+Allerdings ist der Wille der verstorbenen Person oder ihrer Familie und gegebenenfalls der betreffenden Behörde massgebend.
+8 Ehrenwein
 Art. 35
 1
-Der Staatsrat nimmt an den Feiern im Zusammenhang mit dem Todesfall einer Persönlichkeit gemäss den Grundsätzen in den internen Weisungen teil.
+Ein Ehrenwein wird an internationalen, nationalen und interkantonalen Veranstaltungen, die auf Freiburger Gebiet stattfinden, offeriert.
 2
-Allerdings haben der Wille der verstorbenen Person oder ihrer Familie oder
-gegebenenfalls der betreffenden Behörde Vorrang.
-8 Ehrenwein
-Art. 36
-1
-Ein Ehrenwein wird offeriert an internationalen, nationalen und interkantonalen Veranstaltungen, die auf Freiburger Gebiet stattfinden.
+An kantonalen Veranstaltungen wird ein Ehrenwein im Normalfall nur offeriert, wenn es sich um einen Geburtstag oder ein Jubiläum handelt.
+3
+Die Staatskanzlei ist für die Genehmigung des Ehrenweins verantwortlich.
 
 9
 
@@ -422,51 +437,43 @@ Ein Ehrenwein wird offeriert an internationalen, nationalen und interkantonalen 
 
 Protokollreglement
 
-An kantonalen Veranstaltungen wird ein Ehrenwein grundsätzlich nur offeriert, wenn es sich um einen Geburtstag oder ein Jubiläum handelt.
-3
-Die Staatskanzlei ist für die Genehmigung des Ehrenweins verantwortlich.
-2
-
 9
 
-Offizielle Korps des Staatsrats
+Freiburgisches Grenadierkorps, Musikkorps Landwehr, Cadre Noir
+et Blanc und Amicale de la Batterie de campagne 13 Fribourg
 
-Art. 37
+Art. 36
 1
 Das Freiburgische Grenadierkorps, das Musikkorps Landwehr, das Cadre
 Noir et Blanc und die Amicale de la Batterie de campagne 13 Fribourg bilden
 die vier offiziellen Korps des Staatsrats und stehen ihm zur Verfügung, um
 ihn zu begleiten oder den Kanton an offiziellen Ehrungen zu vertreten.
 2
-Die Staatskanzlei ist mit den Beziehungen zu diesen vier Korps beauftragt.
+Die Staatskanzlei ist mit den Beziehungen mit diesen vier Korps beauftragt.
 3
-Für offizielle Auftritte im Namen des Staatsrats erhalten die Korps eine
-symbolische Vergütung.
+Der Staat kann ihnen eine jährliche finanzielle Unterstützung gewähren
+und/oder ihnen ein symbolisches Entgelt für offiziell im Namen des Staatsrats erbrachte Leistungen zahlen.
 4
 Falls diese Auftritte ausserhalb des Kantons stattfinden, kann sich der Staat
-an den Transportkosten beteiligen, jedoch nur nach vorgängiger Abmachung.
-Die übrigen Kosten gehen zulasten der Organisatoren.
+an den Fahrtkosten beteiligen, jedoch nur nach vorgängiger Abmachung. Die
+übrigen Kosten gehen zulasten der Organisatoren.
 10
 
 Hundertjährige
 
-Art. 38
+Art. 37
 1
 Der Staatsrat ehrt die im Kanton wohnhaften Personen an ihrem 100. Geburtstag.
 11 Schlussbestimmungen
-Art. 39
-Umsetzung und Kommunikation
+Art. 38
 1
 Die Staatskanzlei ist für die Umsetzung dieses Reglements und die Kommunikation im Zusammenhang mit allen darin erwähnten Veranstaltungen verantwortlich.
-Art. 40
-Aufhebung bisherigen Rechts
-1
-Das nicht veröffentlichte Reglement vom 29. November 2011 über protokollarische Formen des Staatsrats des Kantons Freiburg wird aufgeghoben.
 
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
 
-Tabelle der Rangordnungen (Art. 3)
+Tabelle der Rangordnungen (Art. 3 Abs. 1)
+
 10
 
 122.0.15
@@ -474,151 +481,132 @@ Tabelle der Rangordnungen (Art. 3)
 Protokollreglement
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-10.12.2018
-18.02.2022
+04.09.2023
 
 Berührtes Element
 Erlass
-Art. 11 Abs. 1
 
 Änderungstyp
 Grunderlass
-geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.02.2019
-2019_005
-01.02.2022
-2022_018
+04.09.2023
+2023_097
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
-Art. 11 Abs. 1
 
 Änderungstyp
 Grunderlass
-geändert
 
 Beschluss
-10.12.2018
-18.02.2022
+04.09.2023
 
 11
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.02.2019
-2019_005
-01.02.2022
-2022_018
+04.09.2023
+2023_097
 
 122.0.15
 
 Protokollreglement
 
 ANHANG 1
-Tabelle der Rangordnungen (Art. 3)
->
->
-
-In der französischen Version dieser Tabelle wird für eine bessere Lesbarkeit das generische Maskulinum
-verwendet. Die männlichen Bezeichnungen gelten auch für Personen weiblichen Geschlechts und für Funktionen,
-die von Frauen ausgeübt werden.
-Während der Sessionen des Grossen Rates tritt die Präsidentin oder der Präsident des Grossen Rates an die Stelle
-der Staatsratspräsidentin oder des Staatsratspräsidenten.
-Wenn Personen aus folgenden Bereichen anwesend sind:
-
+Tabelle der Rangordnungen (Art. 3 Abs. 1)
+Während der Sessionen des Grossen Rates tritt die Präsidentin oder der Präsident des Grossen Rates an die Stelle der
+Staatsratspräsidentin oder des Staatsratspräsidenten.
+Wenn
 Kantonale Behörden
 
-Kirche
+geistliche
 
-Militär
+militärische
 
-Diplomatie
+diplomatische
 
-1. Mitglied des Bundesrats
-2. Präsidentin oder Präsident
-des Staatsrats
-3. Präsidentin oder Präsident
-des Grossen Rates
-4. Präsidentin oder Präsident
-des Justizrats
+Behörden anwesend sind
+1. Bundesrätin oder Bundesrat
+2. Präsidentin oder Präsident des
+Staatsrats
+3. Präsidentin oder Präsident des
+Grossen Rates
+4. Präsidentin oder Präsident des
+Justizrats
 
 Apostolischer Nuntius
 
 Beim Bundesrat
 akkreditierte
-Botschafterinnen
-und Botschafter
+Botschafterinnen und Botschafter
 
 1
 
-Verwaltung
-und Schule
+verwaltungstechnische
+und schulische
 
 122.0.15
 
 Protokollreglement
 
-Wenn Personen aus folgenden Bereichen anwesend sind:
+Wenn
 Kantonale Behörden
 
-Kirche
+geistliche
 
-Militär
+militärische
 
-5. Ehemalige Freiburger
-Bundesrätin oder ehemaliger
-Freiburger Bundesrat
-6. Vizepräsidentin oder
-Vizepräsident* und Mitglieder
-des Staatsrats und Staatskanzlerin oder Staatskanzler
-* Ersetzt die Vizepräsidentin oder der
-Vizepräsident des Staatsrats die
-Präsidentin oder den Präsidenten, so
-nimmt sie oder er den entsprechenden
-Platz in der Rangordnung ein.
+diplomatische
 
-7. Präsidentin oder Präsident
-des Kantonsgerichts
-8. Generalstaatsanwältin
-oder Generalstaatsanwalt
-9. Nationalrätinnen
-und Nationalräte
+Behörden anwesend sind
+5. Freiburger alt Bundesrätin oder
+alt Bundesrat
+6. Vizepräsidentin oder Vizepräsident und Mitglieder des
+Staatsrats und Staatskanzlerin
+oder Staatskanzler
+7. Präsidentin oder Präsident des
+Kantonsgerichts
+8. Generalstaatsanwältin oder
+Generalstaatsanwalt
+9. Nationalrätinnen und
+Nationalräte
 10. Ständerätinnen und Ständeräte
 11. Freiburger Bundesrichterinnen
 und Bundesrichter
+
 2
 
-Diplomatie
-
-Verwaltung
-und Schule
+verwaltungstechnische
+und schulische
 
 122.0.15
 
 Protokollreglement
 
-Wenn Personen aus folgenden Bereichen anwesend sind:
+Wenn
 Kantonale Behörden
 
-Kirche
+geistliche
 
-Militär
+militärische
 
-Diplomatie
+diplomatische
 
-Verwaltung
-und Schule
+verwaltungstechnische
+und schulische
 
+Behörden anwesend sind
 12. Vizepräsidentinnen und
-– Diözesanbischof
-Vizepräsidenten und Mitglieder – Präsidentinnen und
-des Büros und Generalsekretärin
-Präsidenten der Synode und
+Vizepräsidenten, Mitglieder des
+Büros und Generalsekretärin
 oder Generalsekretär des
-des Synodalrats
 Grossen Rates
+
+– Diözesanbischof
+– Präsidentinnen und
+Präsidenten der Synode
+und des Synodalrats
 – Präsidentin oder Präsident
 der Israelitischen
 Kultusgemeinde
@@ -633,95 +621,80 @@ dantinnen und
 Korpskomman
 danten
 
-13. alt Staatsrätinnen
-und alt Staatsräte
+13. alt Staatsrätinnen und alt
+Staatsräte
 
-Divisionärinne
-n und
+Divisionärinnen und
 Divisionäre
 
-14. Kantonsrichterinnen
-und Kantonsrichter
+14. Kantonsrichterinnen und
+Kantonsrichter
 
-Brigadierinnen Botschaftsrätinne Rektorin oder
-und Brigadiers n und
-Rektor der
-Botschaftsräte
-Universität
+Brigadierinnen und
+Brigadiers
 
-15. Oberamtfrauen
-und Oberamtmänner
-16. Mitglieder des Grossen Rates
 3
 
-–
-
-Staatssekretärinne
-General n und
-konsulinnen
-Staatssekretäre
-und
-Generalkonsul
-n
+– Generalkonsulinnen und
+Generalkonsuln
 – Konsulinnen
 und Konsuln
+
+Staatssekretärinnen und Staatssekretäre
 
 Direktorinnen und
 Direktoren von
 Bundesämtern
+Botschaftsrätinnen und Botschaftsräte
+
+Rektorin oder
+Rektor der
+Universität
 
 122.0.15
 
 Protokollreglement
 
-Wenn Personen aus folgenden Bereichen anwesend sind:
+Wenn
 Kantonale Behörden
 
-Kirche
+geistliche
 
-Militär
+militärische
 
-Diplomatie
+diplomatische
+
+verwaltungstechnische
+und schulische
+
+Behörden anwesend sind
+15. Oberamtfrauen und
+Oberamtmänner
+16. Mitglieder des Grossen Rates
+17. Präsidentinnen und Präsidenten
+der übrigen kantonalen
+Gerichtsbehörden
+18. Staatsanwältinnen und
+Staatsanwälte
+19. Gemeindepräsidentinnen und
+Ammänner
 
 Oberstinnen
-und Oberste
+und Obersten
+
+20. Präsidentinnen und Präsidenten
+der Generalräte
 
 Konsularische
 Funktionen
 
-Verwaltung
-und Schule
-
-17. Präsidentinnen und Präsidenten
-der übrigen kantonalen
-Gerichtsbehörden
-18. Staatsanwältinnen
-und Staatsanwälte
-19. Gemeindepräsidentinnen
-und Ammänner
-
-20. Präsidentinnen und Präsidenten
-der Generalräte
-21. Mitglieder der Gemeinderäte
-
-Dekaninnen und
+Dekaninnnen und
 Dekane der
 Fakultäten der
 Universität
 Professorinnen
-und Professoren an
-der Universität
-
-Bischofsvikare und Kanzler
-des Bistums
-
-22.
-
-Generalsekretärinn
-en und
-Generalsekretäre
-der Direktionen
-des Staatsrats
+und Professoren
+an der Universität
 
 4
 
@@ -729,28 +702,43 @@ des Staatsrats
 
 Protokollreglement
 
-Wenn Personen aus folgenden Bereichen anwesend sind:
+Wenn
 Kantonale Behörden
 
-Kirche
+geistliche
 
-Militär
+militärische
+
+diplomatische
+
+verwaltungstechnische
+und schulische
+
+Behörden anwesend sind
+21. Gemeinderätinnen und
+Gemeinderäte
+
+Bischofsvikar und Kanzlerin
+oder Kanzler des Bistums
+
+22.
+
+Generalsekretärinnen und
+Generalsekretäre
+der Direktionen
+des Staatsrates
 
 23.
 
 Majorinnen
 und Majore
 
-5
-
-Diplomatie
-
-Verwaltung
-und Schule
 Direktorinnen und
 Direktoren der
 Anstalten des
 Staates und
-Amtsvorsteherinne
-n und
-Amtsvorsteher
+Amtsvorsteherinnen und Amtsvorsteher
+
+1) Wenn die Vizepräsidentin oder der Vizepräsident des Staatsrats die Präsidentin oder den Präsidenten vertritt, nimmt sie oder er den entsprechenden Platz in der Rangfolge ein.
+
+5
