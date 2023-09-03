@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "111.13"
-title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2021"
+title: "Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2022"
 lang: "de"
-version: "2022-08-30"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/111.13/versions/7571/show_as_json"
+version: "2023-09-04"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/111.13/versions/7817/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4911"
 format: "lexwork"
 ---
 
 111.13
 
-Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2021
+Verordnung über den Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2022
 
-vom 30.08.2022 (Fassung in Kraft getreten am 30.08.2022)
+vom 04.09.2023 (Fassung in Kraft getreten am 04.09.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -27,9 +27,9 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Der Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2021 wird im Anhang 1 veröffentlicht.
+<sup>1</sup> Der Bestand der zivilrechtlichen Bevölkerung der Gemeinden im Kanton Freiburg am 31. Dezember 2022 wird im Anhang 1 veröffentlicht.
 
-# A1 ANHANG 1 – Zivilrechtliche Bevölkerung am 31. Dezember 2021 (Art. 1)
+# A1 ANHANG 1 – Zivilrechtliche Bevölkerung am 31. Dezember 2022 (Art. 1)
 
 ###### Art. A1-1 SAANEBEZIRK – 26 Gemeinden
 
@@ -37,33 +37,33 @@ beschliesst:
 
 | Gemeinden | Zivilrechtliche Bevölkerung |
 |---|---|
-| Autigny | 788 |
-| Avry | 1909 |
-| Belfaux | 3356 |
-| Bois-d'Amont | 2315 |
-| La Brillaz | 2110 |
-| Chénens | 838 |
-| Corminbœuf | 2873 |
-| Cottens | 1494 |
-| Ferpicloz | 259 |
-| Fribourg/Freiburg | 37'555 |
-| Gibloux | 7677 |
-| Givisiez | 3172 |
-| Granges-Paccot | 3837 |
-| Grolley | 2098 |
-| Hauterive | 2686 |
-| Marly | 8299 |
-| Matran | 1637 |
-| Le Mouret | 3194 |
-| Neyruz | 2805 |
-| Pierrafortscha | 157 |
-| Ponthaux | 767 |
-| Prez | 2412 |
-| La Sonnaz | 1318 |
-| Treyvaux | 1534 |
-| Villars-sur-Glâne | 12'297 |
-| Villarsel-sur-Marly | 71 |
-| TOTAL | 107'458 |
+| Autigny | 794 |
+| Avry | 1'921 |
+| Belfaux | 3'406 |
+| Bois-d'Amont | 2'344 |
+| La Brillaz | 2'118 |
+| Chénens | 835 |
+| Corminbœuf | 2'893 |
+| Cottens | 1'521 |
+| Ferpicloz | 263 |
+| Fribourg/Freiburg | 37'535 |
+| Gibloux | 7'934 |
+| Givisiez | 3'183 |
+| Granges-Paccot | 3'853 |
+| Grolley | 2'085 |
+| Hauterive | 2'668 |
+| Marly | 8'596 |
+| Matran | 1'677 |
+| Le Mouret | 3'250 |
+| Neyruz | 2'837 |
+| Pierrafortscha | 154 |
+| Ponthaux | 796 |
+| Prez | 2'454 |
+| La Sonnaz | 1'381 |
+| Treyvaux | 1'531 |
+| Villars-sur-Glâne | 12'328 |
+| Villarsel-sur-Marly | 68 |
+| TOTAL | 108'425 |
 
 ###### Art. A1-2 SENSEBEZIRK – 15 Gemeinden
 
@@ -71,22 +71,22 @@ beschliesst:
 
 | Gemeinden | Zivilrechtliche Bevölkerung |
 |---|---|
-| Bösingen | 3398 |
-| Brünisried | 679 |
-| Düdingen | 8580 |
-| Giffers | 1684 |
-| Heitenried | 1427 |
-| Plaffeien | 3597 |
-| Plasselb | 1026 |
-| Rechthalten | 1113 |
-| St. Silvester | 989 |
-| St. Ursen | 1404 |
-| Schmitten | 4179 |
-| Tafers | 7719 |
-| Tentlingen | 1348 |
-| Ueberstorf | 2400 |
-| Wünnewil-Flamatt | 5592 |
-| TOTAL | 45'135 |
+| Bösingen | 3'339 |
+| Brünisried | 694 |
+| Düdingen | 8'793 |
+| Giffers | 1'710 |
+| Heitenried | 1'419 |
+| Plaffeien | 3'619 |
+| Plasselb | 1'038 |
+| Rechthalten | 1'135 |
+| St. Silvester | 1'017 |
+| St. Ursen | 1'431 |
+| Schmitten | 4'262 |
+| Tafers | 7'805 |
+| Tentlingen | 1'336 |
+| Ueberstorf | 2'404 |
+| Wünnewil-Flamatt | 5'641 |
+| TOTAL | 45'643 |
 
 ###### Art. A1-3 GREYERZBEZIRK – 25 Gemeinden
 
@@ -94,57 +94,55 @@ beschliesst:
 
 | Gemeinden | Zivilrechtliche Bevölkerung |
 |---|---|
-| Bas-Intyamon | 1596 |
-| Botterens | 712 |
-| Broc | 2716 |
-| Bulle | 25'070 |
-| Châtel-sur-Montsalvens | 328 |
-| Corbières | 982 |
-| Crésuz | 431 |
-| Echarlens | 862 |
-| Grandvillard | 869 |
-| Gruyères | 2241 |
-| Hauteville | 676 |
-| Haut-Intyamon | 1653 |
-| Jaun | 644 |
-| Marsens | 2051 |
-| Morlon | 649 |
-| Le Pâquier | 1364 |
-| Pont-en-Ogoz | 1939 |
-| Pont-la-Ville | 622 |
-| Riaz | 2871 |
-| La Roche | 1801 |
-| Sâles | 1442 |
-| Sorens | 1106 |
-| Val-de-Charmey | 2587 |
-| Vaulruz | 1089 |
-| Vuadens | 2487 |
-| TOTAL | 58'788 |
+| Bas-Intyamon | 1'598 |
+| Botterens | 733 |
+| Broc | 2'648 |
+| Bulle | 25'722 |
+| Châtel-sur-Montsalvens | 348 |
+| Corbières | 1'021 |
+| Crésuz | 449 |
+| Echarlens | 839 |
+| Grandvillard | 871 |
+| Gruyères | 2'282 |
+| Hauteville | 702 |
+| Haut-Intyamon | 1'664 |
+| Jaun | 636 |
+| Marsens | 2'071 |
+| Morlon | 661 |
+| Le Pâquier | 1'372 |
+| Pont-en-Ogoz | 1'973 |
+| Pont-la-Ville | 630 |
+| Riaz | 2'874 |
+| La Roche | 1'829 |
+| Sâles | 1'448 |
+| Sorens | 1'105 |
+| Val-de-Charmey | 2'619 |
+| Vaulruz | 1'116 |
+| Vuadens | 2'541 |
+| TOTAL | 59'752 |
 
-###### Art. A1-4 SEEBEZIRK – 17 Gemeinden
+###### Art. A1-4 SEEBEZIRK – 15 Gemeinden
 
 <sup>1</sup> Die zivilrechtliche Bevölkerung der Gemeinden des Seebezirks beträgt:
 
 | Gemeinden | Zivilrechtliche Bevölkerung |
 |---|---|
-| Courgevaux | 1405 |
-| Courtepin | 5514 |
-| Cressier | 1015 |
-| Fräschels | 451 |
-| Galmiz | 763 |
-| Gempenach | 306 |
-| Greng | 173 |
-| Gurmels | 4491 |
-| Kerzers | 5160 |
-| Kleinbösingen | 705 |
-| Meyriez | 578 |
-| Misery-Courtion | 2276 |
-| Mont-Vully | 4344 |
-| Muntelier | 957 |
-| Murten/Morat | 8251 |
-| Ried bei Kerzers | 1224 |
-| Ulmiz | 437 |
-| TOTAL | 38'050 |
+| Courgevaux | 1'394 |
+| Courtepin | 5'702 |
+| Cressier | 1'056 |
+| Fräschels | 442 |
+| Greng | 170 |
+| Gurmels | 4'524 |
+| Kerzers | 5'280 |
+| Kleinbösingen | 703 |
+| Meyriez | 565 |
+| Misery-Courtion | 2'321 |
+| Mont-Vully | 4'433 |
+| Muntelier | 956 |
+| Murten/Morat | 9'414 |
+| Ried bei Kerzers | 1'223 |
+| Ulmiz | 423 |
+| TOTAL | 38'606 |
 
 ###### Art. A1-5 GLANEBEZIRK – 18 Gemeinden
 
@@ -152,25 +150,25 @@ beschliesst:
 
 | Gemeinden | Zivilrechtliche Bevölkerung |
 |---|---|
-| Auboranges | 289 |
-| Billens-Hennens | 848 |
-| Chapelle | 337 |
-| Le Châtelard | 346 |
-| Châtonnaye | 866 |
-| Ecublens | 370 |
-| Grangettes | 219 |
-| Massonnens | 570 |
-| Mézières | 1075 |
-| Montet | 471 |
-| Romont | 5458 |
-| Rue | 1525 |
-| Siviriez | 2475 |
-| Torny | 1061 |
-| Ursy | 3392 |
-| Villaz | 2305 |
-| Villorsonnens | 1534 |
-| Vuisternens-devant-Romont | 2361 |
-| TOTAL | 25'502 |
+| Auboranges | 288 |
+| Billens-Hennens | 876 |
+| Chapelle | 334 |
+| Le Châtelard | 354 |
+| Châtonnaye | 884 |
+| Ecublens | 380 |
+| Grangettes | 213 |
+| Massonnens | 586 |
+| Mézières | 1'081 |
+| Montet | 493 |
+| Romont | 5'593 |
+| Rue | 1'588 |
+| Siviriez | 2'528 |
+| Torny | 1'058 |
+| Ursy | 3'486 |
+| Villaz | 2'345 |
+| Villorsonnens | 1'512 |
+| Vuisternens-devant-Romont | 2'381 |
+| TOTAL | 25'980 |
 
 ###### Art. A1-6 BROYEBEZIRK – 18 Gemeinden
 
@@ -178,25 +176,25 @@ beschliesst:
 
 | Gemeinden | Zivilrechtliche Bevölkerung |
 |---|---|
-| Belmont-Broye | 5757 |
+| Belmont-Broye | 5'844 |
 | Châtillon | 513 |
-| Cheyres-Châbles | 2392 |
-| Cugy | 1874 |
-| Delley-Portalban | 1262 |
-| Estavayer | 10'086 |
-| Fétigny | 1147 |
-| Gletterens | 1093 |
-| Lully | 1203 |
-| Ménières | 438 |
-| Montagny | 2865 |
-| Les Montets | 1556 |
-| Nuvilly | 456 |
-| Prévondavaux | 94 |
-| Saint-Aubin | 1864 |
+| Cheyres-Châbles | 2'405 |
+| Cugy | 1'942 |
+| Delley-Portalban | 1'309 |
+| Estavayer | 10'133 |
+| Fétigny | 1'180 |
+| Gletterens | 1'118 |
+| Lully | 1'217 |
+| Ménières | 437 |
+| Montagny | 2'932 |
+| Les Montets | 1'586 |
+| Nuvilly | 487 |
+| Prévondavaux | 101 |
+| Saint-Aubin | 1'929 |
 | Sévaz | 319 |
-| Surpierre | 1206 |
-| Vallon | 490 |
-| TOTAL | 34'615 |
+| Surpierre | 1'208 |
+| Vallon | 501 |
+| TOTAL | 35'161 |
 
 ###### Art. A1-7 VIVISBACHBEZIRK – 9 Gemeinden
 
@@ -204,44 +202,42 @@ beschliesst:
 
 | Gemeinden | Zivilrechtliche Bevölkerung |
 |---|---|
-| Attalens | 3611 |
-| Bossonnens | 1555 |
-| Châtel-Saint-Denis | 7785 |
-| Le Flon | 1223 |
-| Granges | 885 |
-| Remaufens | 1261 |
-| Saint-Martin | 1018 |
-| Semsales | 1469 |
-| La Verrerie | 1310 |
-| TOTAL | 20'117 |
+| Attalens | 3'682 |
+| Bossonnens | 1'575 |
+| Châtel-Saint-Denis | 8'163 |
+| Le Flon | 1'193 |
+| Granges | 922 |
+| Remaufens | 1'288 |
+| Saint-Martin | 1'021 |
+| Semsales | 1'551 |
+| La Verrerie | 1'324 |
+| TOTAL | 20'719 |
 
-###### Art. A1-8 ZUSAMMENSTELLUNG – 128 Gemeinden
+###### Art. A1-8 ZUSAMMENSTELLUNG – 126 Gemeinden
 
 <sup>1</sup> Die zivilrechtliche Bevölkerung des Kantons Freiburg nach Bezirk beträgt:
 
 | Bezirke | Zivilrechtliche Bevölkerung |
 |---|---|
-| Saanebezirk | 107'458 |
-| Sensebezirk | 45'135 |
-| Greyerzbezirk | 58'788 |
-| Seebezirk | 38'050 |
-| Glanebezirk | 25'502 |
-| Broyebezirk | 34'615 |
-| Vivisbachbezirk | 20'117 |
-| KANTON FREIBURG | 329'665 |
+| Saanebezirk | 108'425 |
+| Sensebezirk | 45'643 |
+| Greyerzbezirk | 59'752 |
+| Seebezirk | 38'606 |
+| Glanebezirk | 25'980 |
+| Broyebezirk | 35'161 |
+| Vivisbachbezirk | 20'719 |
+| KANTON FREIBURG | 334'286 |
 
-2022_094
+2023_069
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 30.08.2022 | Erlass | Grunderlass | 30.08.2022 | 2022_094 |
-| 27.09.2022 | Art. A1-4 Abs. 1, Tabelle, "Cressier" / "Zivilrechtliche Bevölkerung" | geändert | 30.08.2022 | 2022_103 |
+| 04.09.2023 | Erlass | Grunderlass | 04.09.2023 | 2023_069 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 30.08.2022 | 30.08.2022 | 2022_094 |
-| Art. A1-4 Abs. 1, Tabelle, "Cressier" / "Zivilrechtliche Bevölkerung" | geändert | 27.09.2022 | 30.08.2022 | 2022_103 |
+| Erlass | Grunderlass | 04.09.2023 | 04.09.2023 | 2023_069 |
