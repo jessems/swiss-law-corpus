@@ -4,8 +4,8 @@ sr: "0.822.725.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/327_327_327"
 title: "Übereinkommen Nr. 150 vom 26. Juni 1978 über die Arbeitsverwaltung: Rolle, Aufgaben, Aufbau"
 lang: "de"
-version: "2016-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20160329/de/xml/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20160329-de-xml-2.xml"
+version: "2023-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20230906/de/xml/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20230906-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,31 +13,31 @@ format: "akn"
 
 AS **1982** 327; BBl **1980** II 436
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen Nr. 150 <br>über die Arbeitsverwaltung: Rolle, Aufgaben, Aufbau
 
 Abgeschlossen in Genf am 26. Juni 1978
 
-Von der Bundesversammlung genehmigt am 16. Dezember 1980[^2]
+Von der Bundesversammlung genehmigt am 16. Dezember 1980[^1]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 3. März 1981
 
 In Kraft getreten für die Schweiz am 3. März 1982
 
-(Stand am 29. März 2016)
+(Stand am 6. September 2023)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen wurde und am 7. Juni 1978 zu ihrer vierundsechzigsten Tagung zusammengetreten ist,
 
-verweist auf die Bestimmungen bestehender internationaler Arbeitsübereinkommen und Empfehlungen, insbesondere des Übereinkommens über die Arbeitsaufsicht, 1947,[^3] des Übereinkommens über die Arbeitsaufsicht (Landwirtschaft), 1969, und des Übereinkommens über die Arbeitsmarktverwaltung, 1948,[^4] in denen die Wahrnehmung bestimmter Aufgaben der Arbeitsverwaltung gefordert wird;
+verweist auf die Bestimmungen bestehender internationaler Arbeitsübereinkommen und Empfehlungen, insbesondere des Übereinkommens über die Arbeitsaufsicht, 1947,[^2] des Übereinkommens über die Arbeitsaufsicht (Landwirtschaft), 1969, und des Übereinkommens über die Arbeitsmarktverwaltung, 1948,[^3] in denen die Wahrnehmung bestimmter Aufgaben der Arbeitsverwaltung gefordert wird;
 
 hält es für wünschenswert, dass Urkunden angenommen werden, die Richtlinien für das Gesamtsystem der Arbeitsverwaltung festlegen;
 
 verweist auf die Bestimmungen des Übereinkommens über die Beschäftigungspolitik, 1964, und des Übereinkommens über die Erschliessung des Arbeitskräftepotentials, 1975; verweist ferner auf das Ziel der Schaffung einer vollen und angemessen entlohnten Beschäftigung und bekräftigt die Notwendigkeit von Programmen der Arbeitsverwaltung, die es ermöglichen, auf dieses Ziel hinzuarbeiten und die in den genannten Übereinkommen dargelegten Ziele zu verwirklichen;
 
-erkennt die Notwendigkeit an, die Unabhängigkeit der Verbände der Arbeitgeber und der Arbeitnehmer voll zu wahren, und verweist in diesem Zusammenhang auf die Bestimmungen bestehender internationaler Arbeitsübereinkommen und Empfehlungen, die die Vereinigungsfreiheit, das Vereinigungsrecht und das Recht zu Kollektivverhandlungen gewährleisten – insbesondere das Übereinkommen über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes, 1948,[^5] und das Übereinkommen über das Vereinigungsrecht und das Recht zu Kollektivverhandlungen, 1949[^6] – und die jede Einmischung der Behörden untersagen, durch die diese Rechte beschränkt würden oder ihre rechtmässige Ausübung behindert würde, und ist der Auffassung, dass den Verbänden der Arbeitgeber und der Arbeitnehmer bei der Erreichung der Ziele des wirtschaftlichen, sozialen und kulturellen Fortschritts eine wesentliche Rolle zufällt;
+erkennt die Notwendigkeit an, die Unabhängigkeit der Verbände der Arbeitgeber und der Arbeitnehmer voll zu wahren, und verweist in diesem Zusammenhang auf die Bestimmungen bestehender internationaler Arbeitsübereinkommen und Empfehlungen, die die Vereinigungsfreiheit, das Vereinigungsrecht und das Recht zu Kollektivverhandlungen gewährleisten – insbesondere das Übereinkommen über die Vereinigungsfreiheit und den Schutz des Vereinigungsrechtes, 1948,[^4] und das Übereinkommen über das Vereinigungsrecht und das Recht zu Kollektivverhandlungen, 1949[^5] – und die jede Einmischung der Behörden untersagen, durch die diese Rechte beschränkt würden oder ihre rechtmässige Ausübung behindert würde, und ist der Auffassung, dass den Verbänden der Arbeitgeber und der Arbeitnehmer bei der Erreichung der Ziele des wirtschaftlichen, sozialen und kulturellen Fortschritts eine wesentliche Rolle zufällt;
 
 hat beschlossen, verschiedene Anträge anzunehmen betreffend die Arbeitsverwaltung: Aufgaben, Befugnisse, Aufbau, eine Frage, die den vierten Gegenstand ihrer Tagesordnung bildet, und
 
@@ -130,7 +130,7 @@ Die förmlichen Ratifikationen dieses Übereinkommens sind dem Generaldirektor d
 
 ###### Art. 15
 
-Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der Vereinten Nationen[^7] vollständige Auskünfte über alle von ihm nach Massgabe der vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
+Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der Vereinten Nationen[^6] vollständige Auskünfte über alle von ihm nach Massgabe der vorausgehenden Artikel eingetragenen Ratifikationen und Kündigungen.
 
 ###### Art. 16
 
@@ -151,7 +151,7 @@ Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende Überei
 
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
-Geltungsbereich am 29. März 2016
+Geltungsbereich am 6. September 2023
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -202,14 +202,15 @@ Geltungsbereich am 29. März 2016
 | Mali | 23. Januar | 2008 | 23. Januar | 2009 |
 | Marokko | 3. April | 2009 | 3. April | 2010 |
 | Mauritius | 5. April | 2004 | 5. April | 2005 |
-| Mazedonien | 22. Juli | 2013 | 22. Juli | 2014 |
 | Mexiko | 10. Februar | 1982 | 10. Februar | 1983 |
 | Moldau | 10. November | 2006 | 10. November | 2007 |
 | Namibia | 28. Juni | 1996 | 28. Juni | 1997 |
 | Niederlande | 8. August | 1980 | 8. August | 1981 |
 | Niger | 29. Juni | 2015 | 29. Juni | 2016 |
+| Nordmazedonien | 22. Juli | 2013 | 22. Juli | 2014 |
 | Norwegen | 19. März | 1980 | 19. März | 1981 |
 | Portugal* | 9. Januar | 1981 | 9. Januar | 1982 |
+| Ruanda | 16. Mai | 2019 | 16. Mai | 2020 |
 | Rumänien | 4. November | 2008 | 4. November | 2009 |
 | Russland | 2. Juli | 1998 | 2. Juli | 1999 |
 | Sambia | 19. August | 1980 | 19. August | 1981 |
@@ -236,16 +237,15 @@ Geltungsbereich am 29. März 2016
 | St. Helena | 11. August | 1980 | 11. August | 1980 |
 | Zentralafrikanische Republik | 5. Juni | 2006 | 5. Juni | 2007 |
 | Zypern | 6. Juli | 1981 | 6. Juli | 1982 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite der Internationalen <br>Arbeitsorganisation: http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Übereink. gilt nicht für die Norfolk Insel. |  |  |  |  |
 | <sup>b</sup> Mit Abweichungen anwendbar. |  |  |  |  |
 | <sup>c</sup> Vom 30. März 1981 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 | <sup>d</sup> Vom 13. Sept. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 7. März 2003 ist das Übereink. seit dem 7. März 2003 auch in der SAR Macau anwendbar. |  |  |  |  |
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: AS 1982 326
-[^3]: SR 0.822.719.1
-[^4]: SR 0.823.111
-[^5]: SR 0.822.719.7
-[^6]: SR 0.822.719.9
-[^7]: SR 0.120
+[^1]: AS 1982 326
+[^2]: SR 0.822.719.1
+[^3]: SR 0.823.111
+[^4]: SR 0.822.719.7
+[^5]: SR 0.822.719.9
+[^6]: SR 0.120
