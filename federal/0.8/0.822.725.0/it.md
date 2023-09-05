@@ -4,8 +4,8 @@ sr: "0.822.725.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/327_327_327"
 title: "Convenzione n. 150 del 26 giugno 1978 concernente l'amministrazione del lavoro: ruolo, funzioni e organizzazione"
 lang: "it"
-version: "2016-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20160329/it/xml/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20160329-it-xml-2.xml"
+version: "2023-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20230906/it/xml/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20230906-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,31 +13,25 @@ format: "akn"
 
 RU **1982** 327; FF **1980** II 433
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione n. 150<br>concernente l’amministrazione del lavoro:<br>ruolo, funzioni e organizzazione
 
-Conclusa a Ginevra il 26 giugno 1978
+Conclusa a Ginevra il 26 giugno 1978<br>Approvata dall’Assemblea federale il 16 dicembre 1980[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 3 marzo 1981<br>Entrata in vigore per la Svizzera il 3 marzo 1982
 
-Approvata dall’Assemblea federale il 16 dicembre 1980[^2]
-
-Ratificata con strumenti depositati dalla Svizzera il 3 marzo 1981
-
-Entrata in vigore per la Svizzera il 3 marzo 1982
-
-(Stato 29 marzo 2016)
+(Stato 6 settembre 2023)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del Lavoro, e riunitasi il 7 giugno 1978, nella sua sessantaquattresima sessione;
 
-Richiamando le convenzioni e raccomandazioni internazionali pertinenti – segnatamente la convenzione sull’ispezione del lavoro, 1947[^3], la convenzione sull’ispezione del lavoro (agricoltura), 1969, e la convenzione sul servizio dell’impiego, 1948[^4] – che richiedono l’esecuzione di talune attività particolari inerenti all’amministrazione del lavoro;
+Richiamando le convenzioni e raccomandazioni internazionali pertinenti – segnatamente la convenzione sull’ispezione del lavoro, 1947[^2], la convenzione sull’ispezione del lavoro (agricoltura), 1969, e la convenzione sul servizio dell’impiego, 1948[^3] – che richiedono l’esecuzione di talune attività particolari inerenti all’amministrazione del lavoro;
 
 Considerando auspicabile adottare degli strumenti che esprimono direttive per un sistema d’amministrazione del lavoro nel suo insieme;
 
 Richiamando i termini della convenzione sulla politica dell’impiego, 1964, e della convenzione sulla valorizzazione delle risorse umane, 1975; richiamando altresì la finalità di un pieno impiego convenientemente rimunerato, e convinta della necessità d’adottare una politica d’amministrazione del lavoro tale da permettere il perseguimento di questo obiettivo e da conseguire gli scopi di dette convenzioni;
 
-Riconoscendo la necessità di rispettare pienamente l’autonomia delle organizzazioni dei datori di lavoro e dei lavoratori; richiamando all’uopo i termini delle convenzioni e raccomandazioni internazionali del lavoro esistenti che garantiscono la libertà e i diritti sindacali e d’associazione nonché di contrattazione collettiva – particolarmente la convenzione sulla libertà sindacale e la protezione del diritto sindacale, 1948[^5], e la convenzione sul diritto d’organizzazione e di negoziato collettivo, 1949[^6] – e che vietano qualsiasi ingerenza da parte delle autorità pubbliche, volte a limitare questi diritti o a impedirne l’esercizio legale; considerando segnatamente che le organizzazioni dei datori di lavoro e dei lavoratori svolgono un ruolo essenziale nel perseguimento degli obiettivi del progresso economico, sociale e culturale;
+Riconoscendo la necessità di rispettare pienamente l’autonomia delle organizzazioni dei datori di lavoro e dei lavoratori; richiamando all’uopo i termini delle convenzioni e raccomandazioni internazionali del lavoro esistenti che garantiscono la libertà e i diritti sindacali e d’associazione nonché di contrattazione collettiva – particolarmente la convenzione sulla libertà sindacale e la protezione del diritto sindacale, 1948[^4], e la convenzione sul diritto d’organizzazione e di negoziato collettivo, 1949[^5] – e che vietano qualsiasi ingerenza da parte delle autorità pubbliche, volte a limitare questi diritti o a impedirne l’esercizio legale; considerando segnatamente che le organizzazioni dei datori di lavoro e dei lavoratori svolgono un ruolo essenziale nel perseguimento degli obiettivi del progresso economico, sociale e culturale;
 
 Avendo deciso d’adottare talune proposte relative all’amministrazione del lavoro: ruolo, funzioni e organizzazione, tema che si configura come quarto punto dell’ordine del giorno della sessione;
 
@@ -132,7 +126,7 @@ Le ratificazioni formali della presente convenzione saranno comunicate al Dirett
 
 ###### Art. 15
 
-Il Direttore generale dell’Ufficio internazionale del Lavoro comunicherà al Segretario generale delle Nazioni Unite, ai fini della registrazione, giusta l’articolo 102 della Carta delle Nazioni Unite[^7], informazioni complete circa tutte le ratificazioni e tutti gli atti di disdetta registrati conformemente agli articoli precedenti.
+Il Direttore generale dell’Ufficio internazionale del Lavoro comunicherà al Segretario generale delle Nazioni Unite, ai fini della registrazione, giusta l’articolo 102 della Carta delle Nazioni Unite[^6], informazioni complete circa tutte le ratificazioni e tutti gli atti di disdetta registrati conformemente agli articoli precedenti.
 
 ###### Art. 16
 
@@ -151,7 +145,7 @@ l. Ove la Conferenza adottasse una nuova convenzione con revisione totale o pa
 
 Le versioni francese e inglese del presente testo fanno parimente fede.
 
-Campo d’applicazione il 29 marzo 2016
+Campo d’applicazione il 6 settembre 2023
 
 | Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -200,7 +194,7 @@ Campo d’applicazione il 29 marzo 2016
 | Libano | 4 aprile | 2005 | 4 aprile | 2006 |
 | Liberia | 2 giugno | 2003 | 2 giugno | 2004 |
 | Lussemburgo | 21 marzo | 2001 | 21 marzo | 2002 |
-| Macedonia | 22 luglio | 2013 | 22 luglio | 2014 |
+| Macedonia del Nord | 22 luglio | 2013 | 22 luglio | 2014 |
 | Malawi | 19 novembre | 1999 | 19 novembre | 2000 |
 | Mali | 23 gennaio | 2008 | 23 gennaio | 2009 |
 | Marocco | 3 aprile | 2009 | 3 aprile | 2010 |
@@ -219,6 +213,7 @@ Campo d’applicazione il 29 marzo 2016
 | Sant'Elena | 11 agosto | 1980 | 11 agosto | 1980 |
 | Rep. Centrafricana | 5 giugno | 2006 | 5 giugno | 2007 |
 | Romania | 4 novembre | 2008 | 4 novembre | 2009 |
+| Ruanda | 16 maggio | 2019 | 16 maggio | 2020 |
 | Russia | 2 luglio | 1998 | 2 luglio | 1999 |
 | San Marino | 19 aprile | 1988 | 19 aprile | 1989 |
 | Seicelle | 23 novembre | 1999 | 23 novembre | 2000 |
@@ -236,16 +231,15 @@ Campo d’applicazione il 29 marzo 2016
 | Venezuela | 17 agosto | 1983 | 17 agosto | 1984 |
 | Zambia | 19 agosto | 1980 | 19 agosto | 1981 |
 | Zimbabwe | 27 agosto | 1998 | 27 agosto | 1999 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet dell’Organizzazione internazionale del lavoro: www.ilo.org/ilolex/french/convdisp1.htm od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>La Conv. non vale per l’Isola Norfolk. |  |  |  |  |
-| <sup>b</sup>Applicable con modifica. |  |  |  |  |
-| <sup>c</sup>Dal 30 mar. 1981 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>d</sup>Dal 13 set. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 7 mar. 2003, la Conv. è applicabile anche alla RAS Macao dal <br>7 mar. 2003. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet dell’Organizzazione internazionale del lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> La Conv. non vale per l’Isola Norfolk. |  |  |  |  |
+| <sup>b</sup> Applicable con modifica. |  |  |  |  |
+| <sup>c</sup> Dal 30 mar. 1981 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>d</sup> Dal 13 set. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 7 mar. 2003, la Conv. è applicabile anche alla RAS Macao dal <br>7 mar. 2003. |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: RU 1982 326
-[^3]: RS 0.822.719.1
-[^4]: RS 0.823.111
-[^5]: RS 0.822.719.7
-[^6]: RS 0.822.719.9
-[^7]: RS 0.120
+[^1]: RU 1982 326
+[^2]: RS 0.822.719.1
+[^3]: RS 0.823.111
+[^4]: RS 0.822.719.7
+[^5]: RS 0.822.719.9
+[^6]: RS 0.120
