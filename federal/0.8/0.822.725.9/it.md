@@ -4,8 +4,8 @@ sr: "0.822.725.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/967_967_967"
 title: "Convenzione n. 159 del 20 giugno 1983 concernente la riabilitazione professionale e l'impiego delle persone andicappate"
 lang: "it"
-version: "2018-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20180703/it/xml/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20180703-it-xml-2.xml"
+version: "2023-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20230906/it/xml/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20230906-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione n. 159<br>concernente la riabilitazione professionale<br>e l’impiego delle persone andicappate
 
-Conchiusa a Ginevra il 20 giugno 1983
+Conchiusa a Ginevra il 20 giugno 1983<br>Approvata dall’Assemblea federale il 21 marzo 1985[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 20 giugno 1985<br>Entrata in vigore per la Svizzera il 20 giugno 1986
 
-Approvata dall’Assemblea federale il 21 marzo 1985[^1]
-
-Ratificata con strumenti depositati dalla Svizzera il 20 giugno 1985
-
-Entrata in vigore per la Svizzera il 20 giugno 1986
-
-(Stato 3 luglio 2018)
+(Stato 6 settembre 2023)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 
@@ -142,7 +136,7 @@ I due testi francese ed inglese della presente Convenzione fanno ugualmente fede
 
 (Seguono le firme)
 
-Campo d’applicazione il 3 luglio 2018
+Campo d’applicazione il 6 settembre 2023
 
 | Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -190,7 +184,7 @@ Campo d’applicazione il 3 luglio 2018
 | Libano | 23 febbraio | 2000 | 23 febbraio | 2001 |
 | Lituania | 26 settembre | 1994 | 26 settembre | 1995 |
 | Lussemburgo | 21 marzo | 2001 | 21 marzo | 2002 |
-| Macedonia | 17 novembre | 1991 S | 17 novembre | 1991 |
+| Macedonia del Nord | 17 novembre | 1991 S | 17 novembre | 1991 |
 | Madagascar | 3 giugno | 1998 | 3 giugno | 1999 |
 | Malawi | 1° ottobre | 1986 | 1° ottobre | 1987 |
 | Mali | 12 giugno | 1995 | 12 giugno | 1996 |
@@ -226,9 +220,11 @@ Campo d’applicazione il 3 luglio 2018
 | Uganda | 27 marzo | 1990 | 27 marzo | 1991 |
 | Ungheria | 20 giugno | 1984 | 20 giugno | 1985 |
 | Uruguay | 13 gennaio | 1988 | 13 gennaio | 1989 |
+| Vietnam | 25 marzo | 2019 | 25 marzo | 2020 |
 | Yemen | 18 novembre | 1991 | 18 novembre | 1992 |
 | Zambia | 5 gennaio | 1989 | 5 gennaio | 1990 |
 | Zimbabwe | 27 agosto | 1998 | 27 agosto | 1999 |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito Internet dell’Organizzazione internazionale del lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1986 966
 [^2]: RS 0.120
