@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.61.1"
 title: "RÈGLEMENT d'application de la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées"
 lang: "fr"
-version: "2022-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4448c115-a145-4305-9b34-9db30fc57b33/html"
+version: "2023-09-06"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ebb9c947-b481-49b1-acff-efa6cbd9d813/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24161"
 format: "portal-html"
 ---
@@ -538,6 +538,12 @@ arrête
 
 <sup>1</sup> Le département ordonne la fermeture des établissements socio-éducatifs lorsque ceux-ci ne donnent pas suite aux injonctions ou si, après vérification par le département, il apparaît que le problème n'est pas résolu.
 
+###### Art. 53a Dispositions transitoires[^9]
+
+<sup>1</sup> En dérogation à l'article 44 RLAIH, le Conseil d'Etat définit le traitement des excédents de charges et de produits des établissements socio-éducatifs par voie d'arrêté jusqu'au 31 décembre 2027.
+
+<sup>2</sup> La période citée à l'alinéa premier court jusqu'à l'échéance de l'exercice comptable 2027, lequel est clôturé dans le courant de l'année 2028.
+
 ###### Art. 54 Abrogation
 
 <sup>1</sup> Le règlement du 24 mai 2006 d'application de la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées est abrogé.
@@ -554,5 +560,6 @@ arrête
 [^6]: Loi fédérale du 06.10.2006 sur les institutions destinées à promouvoir l'integration des personnes invalides (RS 831.26)
 [^7]: Voir arrêté du 06.07.2016 dérogeant, pour les années 2016 à 2018, à l'allocation aux fonds de réserve prévue à l'article 44 du Règlement du 17.12.2015 d'application de la loi du 10.02.2004 sur les mesures d'aide et d'integration des personnes handicapées (RL 850.61.1)
 [^8]: Historique: Modif. 2 du 15.12.2021 (Modification Al. 1; entrée en vigueur au 01.01.2022)
-[^9]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
-[^10]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[^9]: Historique: Modif. 4 du 06.09.2023 (Introduction tArt; entrée en vigueur au 06.09.2023; Introduction Al. 1-2; entrée en vigueur au 06.09.2023; Introduction Art. 53a; entrée en vigueur au 06.09.2023)
+[^10]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
+[^11]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
