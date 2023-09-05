@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.61.1"
 title: "RÈGLEMENT d'application de la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/230281/fr"
+version: "2023-09-06"
+source: "https://www.lexfind.ch/tolv/232305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24161"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2022 jusqu'au 31.12.2023 (Actuelle)
-Document généré le : 16.05.2023
+Entrée en vigueur dès le 06.09.2023 jusqu'au 31.12.2023 (Actuelle)
+Document généré le : 12.09.2023
 
 RÈGLEMENT
 850.61.1
@@ -1203,6 +1203,18 @@ Sanctions (art. 57 LAIH)
 pas suite aux injonctions ou si, après vérification par le département, il apparaît que le problème n'est
 pas résolu.
 
+Art. 53a
+
+Dispositions transitoires 4
+
+1 En dérogation à l'article 44 RLAIH, le Conseil d'Etat définit le traitement des excédents de charges et
+
+de produits des établissements socio-éducatifs par voie d'arrêté jusqu'au 31 décembre 2027.
+
+2 La période citée à l'alinéa premier court jusqu'à l'échéance de l'exercice comptable 2027, lequel est
+
+clôturé dans le courant de l'année 2028.
+
 Art. 54
 
 Abrogation
@@ -1218,5 +1230,9 @@ Entrée en vigueur
 1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui
 
 entre en vigueur le 1er janvier 2015.
+
+4
+
+Modifié par le règlement du 06.09.2023 entré en vigueur le 06.09.2023
 
 16
