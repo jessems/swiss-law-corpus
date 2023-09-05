@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.08"
 title: "Règlement relatif à la valeur locative"
 lang: "fr"
-version: "2022-11-23"
-source: "https://www.lexfind.ch/tolv/222785/fr"
+version: "2023-09-06"
+source: "https://www.lexfind.ch/tolv/232239/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32059"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 3 08.08: Règlement relatif à la valeur locative (RVL)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 23 novembre 2022
+Dernières modifications au 6 septembre 2023
 
 Règlement relatif à la valeur
 locative
@@ -119,10 +119,12 @@ IA
 2020
 2021
 2022
+2023
 
 100,0
 103,8
 111,1
+–
 –
 –
 –
@@ -149,6 +151,7 @@ Indice IB
 146,0
 –
 –
+–
 
 –
 –
@@ -158,6 +161,7 @@ Indice IB
 –
 100,9
 101,7
+102,7
 
 Intitulé
 
@@ -168,6 +172,7 @@ Modifications :
 3. n. : (d. : 3/3 >> 3/4) 3/3;
 n.t. : 3/4, annexe (tableau)
 4. n.t. : annexe (tableau)
+5. n.t. : annexe (tableau)
 
 Indice IC
 
@@ -182,6 +187,7 @@ en %
 118,3
 119,4
 120,3
+121,6
 
 –
 +3,8
@@ -190,7 +196,8 @@ en %
 +0,9
 +0,8
 +0,9
-+0,8(4)
++0,8
++1,1(5)
 
 Date
 d'adoption
@@ -211,7 +218,9 @@ vigueur
 10.11.2021
 
 16.11.2022
+30.08.2023
 
 23.11.2022
+06.09.2023
 
 Source SILGENEVE PUBLIC, 2
