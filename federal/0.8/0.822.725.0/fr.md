@@ -4,42 +4,36 @@ sr: "0.822.725.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/327_327_327"
 title: "Convention n<sup>o</sup> 150 du 26 juin 1978 concernant l'administration du travail: rôle, fonctions et organisation"
 lang: "fr"
-version: "2016-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20160329/fr/xml/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20160329-fr-xml-2.xml"
+version: "2023-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/327_327_327/20230906/fr/xml/fedlex-data-admin-ch-eli-cc-1982-327_327_327-20230906-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.822.725.0
 
-RO **1982** 327; FF **1980** II 444
+<sup></sup>RO **1982** 327; FF **1980** II 444
 
 Texte original
 
 Convention n<sup>o</sup> 150<br>concernant l’administration du travail:<br>rôle, fonctions et organisation
 
-Conclue à Genève le 26 juin 1978
+Conclue à Genève le 26 juin 1978<br>Approuvée par l’Assemblée fédérale le 16 décembre 1980[^1]<br>Instrument de ratification déposé par la Suisse le 3 mars 1981<br>Entrée en vigueur pour la Suisse le 3 mars 1982
 
-Approuvée par l’Assemblée fédérale le 16 décembre 1980[^1]
-
-Instrument de ratification déposé par la Suisse le 3 mars 1981
-
-Entrée en vigueur pour la Suisse le 3 mars 1982
-
-(Etat le 29 mars 2016)
+(État le 6 septembre 2023)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
-convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 7 juin 1978, en sa soixante-quatrième session;
+convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 7 juin 1978, en sa soixante-quatrième session,
 
-rappelant les termes des conventions et recommandations internationales du travail existantes – notamment de la convention sur l’inspection du travail, 1947[^2], de la convention sur l’inspection du travail (agriculture), 1969, et de la convention sur le service de l’emploi, 1948[^3] – qui demandent la mise en œuvre de certaines activités particulières relevant de l’administration du travail;
+rappelant les termes des conventions et recommandations internationales du travail existantes – notamment de la convention sur l’inspection du travail, 1947[^2], de la convention sur l’inspection du travail (agriculture), 1969, et de la convention sur le service de l’emploi, 1948[^3] – qui demandent la mise en œuvre de certaines activités particulières relevant de l’administration du travail,
 
-considérant qu’il est souhaitable d’adopter des instruments formulant des directives relatives au système d’administration du travail dans son ensemble;
+considérant qu’il est souhaitable d’adopter des instruments formulant des directives relatives au système d’administration du travail dans son ensemble,
 
-rappelant les termes de la convention sur la politique de l’emploi, 1964, et de la convention sur la mise en valeur des ressources humaines, 1975; rappelant aussi l’objectif du plein emploi convenablement rémunéré, et convaincue de la nécessité d’adopter une politique d’administration du travail qui soit de nature à permettre la poursuite de cet objectif et à donner effet aux buts desdites conventions;
+rappelant les termes de la convention sur la politique de l’emploi, 1964, et de la convention sur la mise en valeur des ressources humaines, 1975; rappelant aussi l’objectif du plein emploi convenablement rémunéré, et convaincue de la nécessité d’adopter une politique d’administration du travail qui soit de nature à permettre la poursuite de cet objectif et à donner effet aux buts desdites conventions,
 
-reconnaissant la nécessité de respecter pleinement l’autonomie des organisations d’employeurs et de travailleurs; rappelant à cet égard les termes des conventions et recommandations internationales du travail existantes qui garantissent la liberté et les droits syndicaux et d’organisation et de négociation collective – particulièrement la convention sur la liberté syndicale et la protection du droit syndical, 1948[^4], et la convention sur le droit d’organisation et de négociation collective, 1949[^5] – et qui interdisent tous actes d’ingérence de la part des autorités publiques de nature à limiter ces droits ou à en entraver l’exercice légal; considérant également que les organisations d’employeurs et de travailleurs jouent un rôle essentiel dans la poursuite des objectifs du progrès économique, social et culturel;
+reconnaissant la nécessité de respecter pleinement l’autonomie des organisations d’employeurs et de travailleurs; rappelant à cet égard les termes des conventions et recommandations internationales du travail existantes qui garantissent la liberté et les droits syndicaux et d’organisation et de négociation collective – particulièrement la convention sur la liberté syndicale et la protection du droit syndical, 1948[^4], et la convention sur le droit d’organisation et de négociation collective, 1949[^5] – et qui interdisent tous actes d’ingérence de la part des autorités publiques de nature à limiter ces droits ou à en entraver l’exercice légal; considérant également que les organisations d’employeurs et de travailleurs jouent un rôle essentiel dans la poursuite des objectifs du progrès économique, social et culturel,
 
-après avoir décidé d’adopter certaines propositions relatives à l’administration du travail: rôle, fonctions et organisation, question qui constitue le quatrième point à l’ordre du jour de la session;
+après avoir décidé d’adopter certaines propositions relatives à l’administration du travail: rôle, fonctions et organisation, question qui constitue le quatrième point à l’ordre du jour de la session,
 
 après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
 
@@ -94,7 +88,7 @@ Si les conditions nationales l’exigent pour satisfaire les besoins du nombre l
 
 ###### Art. 8
 
-Dans la mesure où la législation et la pratique nationales le permettent, les organes compétents au sein du système d’administration du travail devront participer à la préparation de la politique nationale dans le domaine des relations internationales du travail et à la représentation de l’Etat dans ce domaine ainsi qu’à la préparation des mesures qui doivent être prises à cet effet à l’échelon national.
+Dans la mesure où la législation et la pratique nationales le permettent, les organes compétents au sein du système d’administration du travail devront participer à la préparation de la politique nationale dans le domaine des relations internationales du travail et à la représentation de l’État dans ce domaine ainsi qu’à la préparation des mesures qui doivent être prises à cet effet à l’échelon national.
 
 ###### Art. 9
 
@@ -153,9 +147,9 @@ Au cas où la Conférence adopterait une nouvelle convention portant révision t
 
 Les versions française et anglaise du texte de la présente convention font également foi.
 
-Champ d’application le 29 mars 2016
+Champ d’application le 6 septembre 2023
 
-| Etats parties | Ratification Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 24 juillet | 2002 | 24 juillet | 2003 |
 | Algérie | 26 janvier | 1984 | 26 janvier | 1985 |
@@ -181,10 +175,10 @@ Champ d’application le 29 mars 2016
 | Cuba | 29 décembre | 1980 | 29 décembre | 1981 |
 | Danemark | 5 juin | 1981 | 5 juin | 1982 |
 | Dominique | 26 juillet | 2004 | 26 juillet | 2005 |
-| Egypte | 5 décembre | 1991 | 5 décembre | 1992 |
+| Égypte | 5 décembre | 1991 | 5 décembre | 1992 |
 | El Salvador | 2 février | 2001 | 2 février | 2002 |
 | Espagne | 3 mars | 1982 | 3 mars | 1983 |
-| Etats-Unis | 3 mars | 1995 | 3 mars | 1996 |
+| États-Unis | 3 mars | 1995 | 3 mars | 1996 |
 | Finlande | 25 février | 1980 | 25 février | 1981 |
 | Gabon | 11 octobre | 1979 | 11 octobre | 1980 |
 | Ghana | 27 mai | 1986 | 27 mai | 1987 |
@@ -202,7 +196,7 @@ Champ d’application le 29 mars 2016
 | Liban | 4 avril | 2005 | 4 avril | 2006 |
 | Libéria | 2 juin | 2003 | 2 juin | 2004 |
 | Luxembourg | 21 mars | 2001 | 21 mars | 2002 |
-| Macédoine | 22 juillet | 2013 | 22 juillet | 2014 |
+| Macédoine du Nord | 22 juillet | 2013 | 22 juillet | 2014 |
 | Malawi | 19 novembre | 1999 | 19 novembre | 2000 |
 | Mali | 23 janvier | 2008 | 23 janvier | 2009 |
 | Maroc | 3 avril | 2009 | 3 avril | 2010 |
@@ -221,9 +215,10 @@ Champ d’application le 29 mars 2016
 | Royaume-Uni* | 19 mars | 1980 | 19 mars | 1981 |
 | Gibraltar | 11 août | 1980 | 11 août | 1980 |
 | Guernesey | 12 mai | 1981 | 12 mai | 1981 |
-| Ile de Man | 12 mai | 1981 | 12 mai | 1981 |
+| Île de Man | 12 mai | 1981 | 12 mai | 1981 |
 | Sainte-Hélène | 11 août | 1980 | 11 août | 1980 |
 | Russie | 2 juillet | 1998 | 2 juillet | 1999 |
+| Rwanda | 16 mai | 2019 | 16 mai | 2020 |
 | Saint-Marin | 19 avril | 1988 | 19 avril | 1989 |
 | Serbie | 15 mars | 2013 | 15 mars | 2014 |
 | Seychelles | 23 novembre | 1999 | 23 novembre | 2000 |
@@ -238,11 +233,7 @@ Champ d’application le 29 mars 2016
 | Venezuela | 17 août | 1983 | 17 août | 1984 |
 | Zambie | 19 août | 1980 | 19 août | 1981 |
 | Zimbabwe | 27 août | 1998 | 27 août | 1999 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du travail: www.ilo.org/ilolex/french/convdisp1.htm ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>La conv. n'est pas applicable à l’Ile Norfolk. |  |  |  |  |
-| <sup>b</sup>Applicable avec modification. |  |  |  |  |
-| <sup>c</sup>Du 30 mars 1981 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. Le 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
-| <sup>d</sup>Du 13 sept. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 7 mars 2003, la conv. est également applicable à la RAS Macao à partir du 7 mars 2003. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La conv. n’est pas applicable à l’Île Norfolk.<sup>b</sup> Applicable avec modification.<sup>c</sup> Du 30 mars 1981 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. Le 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>d</sup> Du 13 sept. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 7 mars 2003, la conv. est également applicable à la RAS Macao à partir du 7 mars 2003. |  |  |  |  |
 
 [^1]: RO 1982 326
 [^2]: RS 0.822.719.1
