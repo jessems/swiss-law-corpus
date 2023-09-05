@@ -4,8 +4,8 @@ sr: "0.822.725.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/967_967_967"
 title: "Übereinkommen Nr. 159 vom 20. Juni 1983 über die berufliche Rehabilitation und die Beschäftigung der Behinderten"
 lang: "de"
-version: "2018-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20180703/de/xml/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20180703-de-xml-2.xml"
+version: "2023-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20230906/de/xml/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20230906-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1986** 967; BBl **1984** II 419
 
 Abgeschlossen in Genf am 20. Juni 1983 <br>Von der Bundesversammlung genehmigt am 21. März 1985[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Juni 1985 <br>In Kraft getreten für die Schweiz am 20. Juni 1986
 
-(Stand am 3. Juli 2018)
+(Stand am 6. September 2023)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -138,7 +138,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 3. Juli 2018
+Geltungsbereich am 6. September 2023
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -224,6 +224,7 @@ Geltungsbereich am 3. Juli 2018
 | Ukraine | 15. Mai | 2003 | 15. Mai | 2004 |
 | Ungarn | 20. Juni | 1984 | 20. Juni | 1985 |
 | Uruguay | 13. Januar | 1988 | 13. Januar | 1989 |
+| Vietnam | 25. März | 2019 | 25. März | 2020 |
 | Zypern | 13. April | 1987 | 13. April | 1988 |
 
 [^1]: AS 1986 966

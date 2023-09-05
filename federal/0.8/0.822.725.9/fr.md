@@ -4,36 +4,36 @@ sr: "0.822.725.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/967_967_967"
 title: "Convention n<sup>o</sup> 159 du 20 juin 1983 concernant la réadaptation professionnelle et l'emploi des personnes handicapées"
 lang: "fr"
-version: "2018-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20180703/fr/xml/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20180703-fr-xml-2.xml"
+version: "2023-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/967_967_967/20230906/fr/xml/fedlex-data-admin-ch-eli-cc-1986-967_967_967-20230906-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.822.725.9
 
-RO **1986** 967; FF **1984** II 438
+<sup></sup>RO **1986** 967; FF **1984** II 438
 
 Texte original
 
-Convention n<sup>o</sup> 159*<br>*concernant la réadaptation professionnelle <br>et l’emploi des personnes handicapées
+Convention n<sup>o</sup> 159 *<br>*concernant la réadaptation professionnelle <br>et l’emploi des personnes handicapées
 
 Conclue à Genève le 20 juin 1983*<br>*Approuvée par l’Assemblée fédérale le 21 mars 1985[^1]*<br>*Instrument de ratification déposé par la Suisse le 20 juin 1985*<br>*Entrée en vigueur pour la Suisse le 20 juin 1986
 
-(Etat le 3 juillet 2018)
+(État le 6 septembre 2023)
 
 *La Conférence générale de l’Organisation internationale du Travail,*
 
-convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 1<sup>er</sup> juin 1983 en sa soixante-neuvième session;
+convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 1<sup>er</sup> juin 1983 en sa soixante-neuvième session,
 
-notant les normes internationales existantes énoncées dans la recommandation sur l’adaptation et la réadaptation professionnelles des invalides, 1955, et dans la recommandation sur la mise en valeur des ressources humaines, 1975;
+notant les normes internationales existantes énoncées dans la recommandation sur l’adaptation et la réadaptation professionnelles des invalides, 1955, et dans la recommandation sur la mise en valeur des ressources humaines, 1975,
 
-notant que depuis l’adoption de la recommandation sur l’adaptation et la réadaptation professionnelles des invalides, 1955, la manière d’envisager les besoins de réadaptation, le domaine d’intervention et l’organisation des services de réadaptation, ainsi que la législation et la pratique de nombreux Membres concernant les questions couvertes par ladite recommandation ont évolué de manière significative;
+notant que depuis l’adoption de la recommandation sur l’adaptation et la réadaptation professionnelles des invalides, 1955, la manière d’envisager les besoins de réadaptation, le domaine d’intervention et l’organisation des services de réadaptation, ainsi que la législation et la pratique de nombreux Membres concernant les questions couvertes par ladite recommandation ont évolué de manière significative,
 
-considérant que l’Assemblée générale des Nations Unies a proclamé 1981 Année internationale des personnes handicapées, avec pour thème «pleine participation et égalité» et qu’un Programme d’action mondial concernant les personnes handicapées, de large portée, doit mettre sur pied des mesures efficaces, aux niveaux international et national, en vue de la réalisation des objectifs de «pleine participation» des personnes handicapées à la vie sociale et au développement et d’«égalité»;
+considérant que l’Assemblée générale des Nations Unies a proclamé 1981 Année internationale des personnes handicapées, avec pour thème «pleine participation et égalité» et qu’un Programme d’action mondial concernant les personnes handicapées, de large portée, doit mettre sur pied des mesures efficaces, aux niveaux international et national, en vue de la réalisation des objectifs de «pleine participation» des personnes handicapées à la vie sociale et au développement et d’«égalité»,
 
-considérant que, par suite de cette évolution, il est approprié d’adopter de nouvelles normes internationales en la matière, qui tiennent compte en particulier de la nécessité d’assurer l’égalité de chances et de traitement à toutes les catégories de personnes handicapées, dans les zones rurales aussi bien qu’urbaines, afin qu’elles puissent exercer un emploi et s’insérer dans la collectivité;
+considérant que, par suite de cette évolution, il est approprié d’adopter de nouvelles normes internationales en la matière, qui tiennent compte en particulier de la nécessité d’assurer l’égalité de chances et de traitement à toutes les catégories de personnes handicapées, dans les zones rurales aussi bien qu’urbaines, afin qu’elles puissent exercer un emploi et s’insérer dans la collectivité,
 
-après avoir décidé d’adopter certaines propositions concernant la réadaptation professionnelle qui constitue la quatrième question à l’ordre du jour de la session;
+après avoir décidé d’adopter certaines propositions concernant la réadaptation professionnelle qui constitue la quatrième question à l’ordre du jour de la session,
 
 après avoir décidé que ces propositions prendront la forme d’une convention internationale,
 
@@ -138,9 +138,9 @@ Les versions française et anglaise du texte de la présente convention font ég
 
 (Suivent les signatures)
 
-Champ d’application le 3 juillet 2018
+Champ d’application le 6 septembre 2023
 
-| Etats parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 7 avril | 2010 | 7 avril | 2011 |
 | Allemagne | 14 novembre | 1989 | 14 novembre | 1990 |
@@ -163,11 +163,11 @@ Champ d’application le 3 juillet 2018
 | Croatie | 8 octobre | 1991 S | 8 octobre | 1991 |
 | Cuba | 3 octobre | 1996 | 3 octobre | 1997 |
 | Danemark | 1<sup>er</sup> avril | 1985 | 1<sup>er</sup> avril | 1986 |
-| Egypte | 3 août | 1988 | 3 août | 1989 |
+| Égypte | 3 août | 1988 | 3 août | 1989 |
 | El Salvador | 19 décembre | 1986 | 19 décembre | 1987 |
-| Equateur | 20 mai | 1988 | 20 mai | 1989 |
+| Équateur | 20 mai | 1988 | 20 mai | 1989 |
 | Espagne | 2 août | 1990 | 2 août | 1991 |
-| Ethiopie | 28 janvier | 1991 | 28 janvier | 1992 |
+| Éthiopie | 28 janvier | 1991 | 28 janvier | 1992 |
 | Fidji | 1<sup>er</sup> décembre | 2004 | 1<sup>er</sup> décembre | 2005 |
 | Finlande | 24 avril | 1985 | 24 avril | 1986 |
 | France | 16 mars | 1989 | 16 mars | 1990 |
@@ -185,7 +185,7 @@ Champ d’application le 3 juillet 2018
 | Liban | 23 février | 2000 | 23 février | 2001 |
 | Lituanie | 26 septembre | 1994 | 26 septembre | 1995 |
 | Luxembourg | 21 mars | 2001 | 21 mars | 2002 |
-| Macédoine | 17 novembre | 1991 S | 17 novembre | 1991 |
+| Macédoine du Nord | 17 novembre | 1991 S | 17 novembre | 1991 |
 | Madagascar | 3 juin | 1998 | 3 juin | 1999 |
 | Malawi | 1<sup>er</sup> octobre | 1986 | 1<sup>er</sup> octobre | 1987 |
 | Mali | 12 juin | 1995 | 12 juin | 1996 |
@@ -222,6 +222,7 @@ Champ d’application le 3 juillet 2018
 | Turquie | 26 juin | 2000 | 26 juin | 2001 |
 | Ukraine | 15 mai | 2003 | 15 mai | 2004 |
 | Uruguay | 13 janvier | 1988 | 13 janvier | 1989 |
+| Vietnam | 25 mars | 2019 | 25 mars | 2020 |
 | Yémen | 18 novembre | 1991 | 18 novembre | 1992 |
 | Zambie | 5 janvier | 1989 | 5 janvier | 1990 |
 | Zimbabwe | 27 août | 1998 | 27 août | 1999 |
