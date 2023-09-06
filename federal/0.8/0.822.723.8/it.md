@@ -4,28 +4,22 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Convenzione n. 138 del 26 giugno 1973 concernente l'età minima di ammissione all'impiego"
 lang: "it"
-version: "2019-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20190614/it/xml/fedlex-data-admin-ch-eli-cc-2001-204-20190614-it-xml-2.xml"
+version: "2023-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20230907/it/xml/fedlex-data-admin-ch-eli-cc-2001-204-20230907-it-xml-2.xml"
 format: "akn"
 ---
 
 0.822.723.8
 
-RU **2001**1427; FF **1999**447
+<sup></sup>RU **2001**1427; FF **1999**447
 
 Traduzione
 
 Convenzione n. 138<br>concernente l’età minima di ammissione all’impiego
 
-Conclusa a Ginevra il 26 giugno 1973
+Conclusa a Ginevra il 26 giugno 1973<br>Approvata dall’Assemblea federale il 18 marzo 1999 [^1]<br>Ratificata con strumenti depositati dalla Svizzera il 17 agosto 1999 [^2]<br>Entrata in vigore per la Svizzera il 17 agosto 2000 [^3]
 
-Approvata dall’Assemblea federale il 18 marzo 1999 [^1]
-
-Ratificata con strumenti depositati dalla Svizzera il 17 agosto 1999 [^2]
-
-Entrata in vigore per la Svizzera il 17 agosto 2000 [^3]
-
-(Stato 14 giugno 2019)
+(Stato 7 settembre 2023)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 
@@ -206,7 +200,7 @@ Le versioni francese e inglese del testo della presente Convenzione fanno parime
 
 (Seguono le firme)
 
-Campo d’applicazione il 14 giugno 2019
+Campo d’applicazione il 7 settembre 2023
 
 | Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -218,10 +212,11 @@ Campo d’applicazione il 14 giugno 2019
 | Arabia Saudita <sup>c</sup> | 2 aprile | 2014 | 2 aprile | 2015 |
 | Argentina <sup>b</sup> | 11 novembre | 1996 | 11 novembre | 1997 |
 | Armenia <sup>b</sup> | 27 gennaio | 2006 | 27 gennaio | 2007 |
-| Austria<sup>c</sup> | 18 settembre | 2000 | 18 settembre | 2001 |
+| Austria <sup>c</sup> | 18 settembre | 2000 | 18 settembre | 2001 |
 | Azerbaigian <sup>b</sup> | 19 maggio | 1992 | 19 maggio | 1993 |
 | Bahamas <sup>a</sup> | 31 ottobre | 2001 | 31 ottobre | 2002 |
 | Bahrein <sup>c</sup> | 7 marzo | 2012 | 7 marzo | 2013 |
+| Bangladesh | 22 marzo | 2022 | 22 marzo | 2023 |
 | Barbados <sup>b</sup> | 4 gennaio | 2000 | 4 gennaio | 2001 |
 | Belarus <sup>b</sup> | 3 maggio | 1979 | 3 maggio | 1980 |
 | Belgio <sup>c</sup> | 19 aprile | 1988 | 19 aprile | 1989 |
@@ -321,6 +316,7 @@ Campo d’applicazione il 14 giugno 2019
 | Mongolia <sup>c</sup> | 16 dicembre | 2002 | 16 dicembre | 2003 |
 | Montenegro <sup>c</sup> | 3 giugno | 2006 S | 3 giugno | 2006 |
 | Mozambico <sup>c</sup> | 16 giugno | 2003 | 16 giugno | 2004 |
+| Myanmar | 8 giugno | 2020 | 8 giugno | 2021 |
 | Namibia <sup>a</sup> | 15 novembre | 2000 | 15 novembre | 2001 |
 | Nepal <sup>a</sup> | 30 maggio | 1997 | 30 maggio | 1998 |
 | Nicaragua <sup>a</sup> | 2 novembre | 1981 | 2 novembre | 1982 |
@@ -383,13 +379,13 @@ Campo d’applicazione il 14 giugno 2019
 | Yemen <sup>a</sup> | 15 giugno | 2000 | 15 giugno | 2001 |
 | Zambia <sup>c</sup> | 9 febbraio | 1976 | 9 febbraio | 1977 |
 | Zimbabwe <sup>a</sup> | 6 giugno | 2000 | 6 giugno | 2001 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul Sito Internet dell’Organizzazione internazionale del lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions o ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>L’età minima conformemente all’art. 2 par. 1 è fissata a 14 anni. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito internet dell’Organizzazione internazionale del lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions o ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> L’età minima conformemente all’art. 2 par. 1 è fissata a 14 anni. |  |  |  |  |
 | <sup>b</sup> L’età minima conformemente all’art. 2 par. 1 è fissata a 16 anni. |  |  |  |  |
 | <sup>c</sup> L’età minima conformemente all’art. 2 par. 1 è fissata a 15 anni. |  |  |  |  |
-| <sup>d</sup>Applicazione con deroghe. |  |  |  |  |
-| <sup>e</sup>Applicazione senza deroghe. |  |  |  |  |
-| <sup>f</sup>Non si applica alle Isole Faeröer né alla Groenlandia. |  |  |  |  |
+| <sup>d</sup> Applicazione con deroghe. |  |  |  |  |
+| <sup>e</sup> Applicazione senza deroghe. |  |  |  |  |
+| <sup>f</sup> Non si applica alle Isole Faeröer né alla Groenlandia. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -398,11 +394,11 @@ Svizzera
 Ai fini dell’articolo 3 della Convenzione, in caso di lavori sotterranei l’età minima è fissata al diciannovesimo anno compiuto e al ventesimo anno compiuto per gli apprendisti.
 
 [^1]: RU 2001 1426
-[^2]: In occasione della ratifica, la Svizzera ha preannunciato le seguenti Conv. dell’OIL con effetto al 17 ago. 2000: Conv. n. 58 del 24 ott. 1936 che determina l’età minima per l’ammissione dei fanciulli al lavoro marittimo [RU 1960 494, 1962 1411 1413 art. 1]. Conv. n. 123 del 22 giu. 1965 sull’età minima di ammissione ai lavori sotterranei nelle miniere [RU 1968 175].
-[^3]: All’atto dell’entrata in vigore, la Svizzera è liberata con effetto immediato dagli obblighi che scaturiscono dalle seguenti Conv. dell’OIL: Conv. n. 5 del 28 nov. 1919 che fissa l’età minima per l’ammissione dei fanciulli ai lavori industriali [CS 14 8; RU 1962 1411 1413 art. 1]. Conv. n. 15 dell’11 nov. 1921 concernente l’età minima per l’assunzione nel servizio delle stive e delle caldaia [RU 1960 484, 1962 1411 1413 art. 1].
-[^4]: [CS 14 8; RU 1962 1411 1413 art. 1]
-[^5]: [RU 1960 484, 1962 1411 1413 art. 1]
-[^6]: [RU 1960 494, 1962 1411 1413 art. 1]
+[^2]: In occasione della ratifica, la Svizzera ha denunciato le seguenti Conv. dell’OIL con effetto al 17 ago. 2000: Conv. n. 58 del 24 ott. 1936 che determina l’età minima per l’ammissione dei fanciulli al lavoro marittimo [RU 1960 494; 1962 1411, 1413 art. 1]. Conv. n. 123 del 22 giu. 1965 sull’età minima di ammissione ai lavori sotterranei nelle miniere [RU 1968 175].
+[^3]: All’atto dell’entrata in vigore, la Svizzera è liberata con effetto immediato dagli obblighi che scaturiscono dalle seguenti Conv. dell’OIL: Conv. n. 5 del 28 nov. 1919 che fissa l’età minima per l’ammissione dei fanciulli ai lavori industriali [CS 14 8; RU 1962 1411, 1413 art. 1]. Conv. n. 15 dell’11 nov. 1921 concernente l’età minima per l’assunzione nel servizio delle stive e delle caldaia [RU 1960 484; 1962 1411, 1413 art. 1].
+[^4]: [CS 14 8; RU 1962 1411, 1413 art. 1]
+[^5]: [RU 1960 484, 1962 1411, 1413 art. 1]
+[^6]: [RU 1960 494, 1962 1411, 1413 art. 1]
 [^7]: [RU 1968 175]
 [^8]: RS 0.820.1
 [^9]: RS 0.820.1

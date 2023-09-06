@@ -4,38 +4,32 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Convention n<sup>o</sup> 138 du 26 juin 1973 concernant l'âge minimum d'admission à l'emploi"
 lang: "fr"
-version: "2019-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20190614/fr/xml/fedlex-data-admin-ch-eli-cc-2001-204-20190614-fr-xml-2.xml"
+version: "2023-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20230907/fr/xml/fedlex-data-admin-ch-eli-cc-2001-204-20230907-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.822.723.8
 
-RO **2001** 1427; FF **1999** 475
+<sup></sup>RO **2001** 1427; FF **1999** 475
 
 Texte original
 
 Convention n<sup>o</sup> 138<br>concernant l’âge minimum d’admission à l’emploi
 
-Conclue à Genève le 26 juin 1973
+Conclue à Genève le 26 juin 1973<br>Approuvée par l’Assemblée fédérale le 18 mars 1999[^1]<br>Instrument de ratification déposé par la Suisse le 17 août 1999[^2]<br>Entrée en vigueur pour la Suisse le 17 août 2000[^3]
 
-Approuvée par l’Assemblée fédérale le 18 mars 1999[^1]
-
-Instrument de ratification déposé par la Suisse le 17 août 1999[^2]
-
-Entrée en vigueur pour la Suisse le 17 août 2000[^3]
-
-(Etat le 14 juin 2019)
+(État le 7 septembre 2023)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
-convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 6 juin 1973, en sa cinquante-huitième session;
+convoquée à Genève par le Conseil d’administration du Bureau international du Travail, et s’y étant réunie le 6 juin 1973, en sa cinquante-huitième session,
 
-après avoir décidé d’adopter diverses propositions relatives à l’âge minimum d’admission à l’emploi, question qui constitue le quatrième point à l’ordre du jour de la session;
+après avoir décidé d’adopter diverses propositions relatives à l’âge minimum d’admission à l’emploi, question qui constitue le quatrième point à l’ordre du jour de la session,
 
-notant les termes de la convention sur l’âge minimum (industrie)[^4], 1919, de la convention sur l’âge minimum (travail maritime), 1920, de la convention sur l’âge minimum (agriculture), 1921, de la convention sur l’âge minimum (soutiers et chauffeurs)[^5], 1921, de la convention sur l’âge minimum (travaux non industriels), 1932, de la convention (révisée) sur l’âge minimum (travail maritime)[^6], 1936, de la convention (révisée) de l’âge minimum (industrie), 1937, de la convention (révisée) sur l’âge minimum (travaux non industriels), 1937, de la convention sur l’âge minimum (pêcheurs), 1959, et de la convention sur l’âge minimum (travaux souterrains)[^7], 1965;
+notant les termes de la convention sur l’âge minimum (industrie)[^4], 1919, de la convention sur l’âge minimum (travail maritime), 1920, de la convention sur l’âge minimum (agriculture), 1921, de la convention sur l’âge minimum (soutiers et chauffeurs)[^5], 1921, de la convention sur l’âge minimum (travaux non industriels), 1932, de la convention (révisée) sur l’âge minimum (travail maritime)[^6], 1936, de la convention (révisée) de l’âge minimum (industrie), 1937, de la convention (révisée) sur l’âge minimum (travaux non industriels), 1937, de la convention sur l’âge minimum (pêcheurs), 1959, et de la convention sur l’âge minimum (travaux souterrains)[^7], 1965,
 
-considérant que le moment est venu d’adopter un instrument général sur ce sujet, qui devrait graduellement remplacer les instruments existants applicables à des secteurs économiques limités, en vue de l’abolition totale du travail des enfants;
+considérant que le moment est venu d’adopter un instrument général sur ce sujet, qui devrait graduellement remplacer les instruments existants applicables à des secteurs économiques limités, en vue de l’abolition totale du travail des enfants,
 
 après avoir décidé que cet instrument prendrait la forme d’une convention internationale,
 
@@ -136,7 +130,7 @@ La législation nationale pourra autoriser l’emploi à des travaux légers des
 
 <sup>2.</sup> L’entrée en vigueur de la présente Convention ne ferme pas à une ratification ultérieure la convention (révisée) sur l’âge minimum (travail maritime), 1936, la convention (révisée) de l’âge minimum (industrie), 1937, la convention (révisée) sur l’âge minimum (travaux non industriels), 1937, la convention sur l’âge minimum (pêcheurs), 1959, et la convention sur l’âge minimum (travaux souterrains), 1965.
 
-<sup>3.</sup> La convention sur l’âge minimum (industrie), 1919, la convention sur l’âge minimum (travail maritime), 1920, la convention sur l’âge minimum (agriculture), 1921, et la convention sur l’âge minimum (soutiers et chauffeurs), 1921, seront fermées à toute ratification ultérieure lorsque tous les Etats Membres parties à ces conventions consentiront à cette fermeture, soit en ratifiant la présente Convention, soit par une déclaration communiquée au Directeur général du Bureau international du Travail.
+<sup>3.</sup> La convention sur l’âge minimum (industrie), 1919, la convention sur l’âge minimum (travail maritime), 1920, la convention sur l’âge minimum (agriculture), 1921, et la convention sur l’âge minimum (soutiers et chauffeurs), 1921, seront fermées à toute ratification ultérieure lorsque tous les États Membres parties à ces conventions consentiront à cette fermeture, soit en ratifiant la présente Convention, soit par une déclaration communiquée au Directeur général du Bureau international du Travail.
 
 <sup>4.</sup>
 
@@ -206,9 +200,9 @@ Les versions française et anglaise du texte de la présente Convention font ég
 
 (Suivent les signatures)
 
-Champ d’application le 14 juin 2019
+Champ d’application le 7 septembre 2023
 
-| Etats parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan <sup>a</sup> | 7 avril | 2010 | 7 avril | 2011 |
 | Afrique du Sud <sup>b</sup> | 30 mars | 2000 | 30 mars | 2001 |
@@ -224,6 +218,7 @@ Champ d’application le 14 juin 2019
 | Azerbaïdjan <sup>c</sup> | 19 mai | 1992 | 19 mai | 1993 |
 | Bahamas <sup>a</sup> | 31 octobre | 2001 | 31 octobre | 2002 |
 | Bahreïn <sup>b</sup> | 7 mars | 2012 | 7 mars | 2013 |
+| Bangladesh | 22 mars | 2022 | 22 mars | 2023 |
 | Barbade <sup>c</sup> | 4 janvier | 2000 | 4 janvier | 2001 |
 | Bélarus <sup>c</sup> | 3 mai | 1979 | 3 mai | 1980 |
 | Belgique <sup>b</sup> | 19 avril | 1988 | 19 avril | 1989 |
@@ -242,8 +237,8 @@ Champ d’application le 14 juin 2019
 | Cap-Vert <sup>b</sup> | 7 février | 2011 | 7 février | 2012 |
 | Chili <sup>b</sup> | 1<sup>er</sup> février | 1999 | 1<sup>er</sup> février | 2000 |
 | Chine* <sup>c</sup> | 28 avril | 1999 | 28 avril | 2000 |
-| [tab]Hong Kong* <sup>b d</sup> | 28 avril | 1999 | 28 avril | 2000 |
-| [tab]Macao <sup>c e</sup> | 6 octobre | 2000 | 6 octobre | 2000 |
+| Hong Kong* <sup>b d</sup> | 28 avril | 1999 | 28 avril | 2000 |
+| Macao <sup>c e</sup> | 6 octobre | 2000 | 6 octobre | 2000 |
 | Chypre <sup>b</sup> | 2 octobre | 1997 | 2 octobre | 1998 |
 | Colombie <sup>b</sup> | 2 février | 2001 | 2 février | 2002 |
 | Comores <sup>b</sup> | 17 mars | 2004 | 17 mars | 2005 |
@@ -257,15 +252,15 @@ Champ d’application le 14 juin 2019
 | Danemark <sup>b</sup> <sup>f</sup> | 13 novembre | 1997 | 13 novembre | 1998 |
 | Djibouti <sup>c</sup> | 14 juin | 2005 | 14 juin | 2006 |
 | Dominique <sup>b</sup> | 27 septembre | 1983 | 27 septembre | 1984 |
-| Egypte <sup>b</sup> | 9 juin | 1999 | 9 juin | 2000 |
+| Égypte <sup>b</sup> | 9 juin | 1999 | 9 juin | 2000 |
 | El Salvador <sup>a</sup> | 23 janvier | 1996 | 23 janvier | 1997 |
-| Emirats arabes unis <sup>b</sup> | 2 octobre | 1998 | 2 octobre | 1999 |
-| Equateur <sup>b</sup> | 19 septembre | 2000 | 19 septembre | 2001 |
-| Erythrée <sup>a</sup> | 22 février | 2000 | 22 février | 2001 |
+| Émirats arabes unis <sup>b</sup> | 2 octobre | 1998 | 2 octobre | 1999 |
+| Équateur <sup>b</sup> | 19 septembre | 2000 | 19 septembre | 2001 |
+| Érythrée <sup>a</sup> | 22 février | 2000 | 22 février | 2001 |
 | Espagne <sup>c</sup> | 16 mai | 1977 | 16 mai | 1978 |
 | Estonie <sup>b</sup> | 15 mars | 2007 | 15 mars | 2008 |
 | Eswatini <sup>b</sup> | 23 octobre | 2002 | 23 octobre | 2003 |
-| Ethiopie <sup>a</sup> | 27 mai | 1999 | 27 mai | 2000 |
+| Éthiopie <sup>a</sup> | 27 mai | 1999 | 27 mai | 2000 |
 | Fidji <sup>b</sup> | 3 janvier | 2003 | 3 janvier | 2004 |
 | Finlande <sup>b</sup> | 13 janvier | 1976 | 13 janvier | 1977 |
 | France <sup>c</sup> | 13 juillet | 1990 | 13 juillet | 1991 |
@@ -283,6 +278,7 @@ Champ d’application le 14 juin 2019
 | Haïti <sup>a</sup> | 3 juin | 2009 | 3 juin | 2010 |
 | Honduras <sup>a</sup> | 9 juin | 1980 | 9 juin | 1981 |
 | Hongrie <sup>c</sup> | 28 mai | 1998 | 28 mai | 1999 |
+| Îles Salomon <sup>a</sup> | 22 avril | 2013 | 22 avril | 2014 |
 | Inde <sup>a</sup> | 13 juin | 2017 | 13 juin | 2018 |
 | Indonésie <sup>b</sup> | 7 juin | 1999 | 7 juin | 2000 |
 | Iraq <sup>b</sup> | 13 février | 1985 | 13 février | 1986 |
@@ -320,6 +316,7 @@ Champ d’application le 14 juin 2019
 | Mongolie <sup>b</sup> | 16 décembre | 2002 | 16 décembre | 2003 |
 | Monténégro <sup>b</sup> | 3 juin | 2006 S | 3 juin | 2006 |
 | Mozambique <sup>b</sup> | 16 juin | 2003 | 16 juin | 2004 |
+| Myanmar | 8 juin | 2020 | 8 juin | 2021 |
 | Namibie <sup>a</sup> | 15 novembre | 2000 | 15 novembre | 2001 |
 | Népal <sup>a</sup> | 30 mai | 1997 | 30 mai | 1998 |
 | Nicaragua <sup>a</sup> | 2 novembre | 1981 | 2 novembre | 1982 |
@@ -334,7 +331,7 @@ Champ d’application le 14 juin 2019
 | Papouasie-Nouvelle-Guinée <sup>c</sup> | 2 juin | 2000 | 2 juin | 2001 |
 | Paraguay <sup>a</sup> | 3 mars | 2004 | 3 mars | 2005 |
 | Pays-Bas* <sup>b</sup> | 14 septembre | 1976 | 14 septembre | 1977 |
-| [tab]Aruba <sup>a</sup> <sup>e</sup> | 24 mars | 1987 | 24 mars | 1987 |
+| Aruba <sup>a</sup> <sup>e</sup> | 24 mars | 1987 | 24 mars | 1987 |
 | Pérou <sup>a</sup> | 13 novembre | 2002 | 13 novembre | 2003 |
 | Philippines <sup>b</sup> | 4 juin | 1998 | 4 juin | 1999 |
 | Pologne <sup>b</sup> | 22 mars | 1978 | 22 mars | 1979 |
@@ -350,7 +347,6 @@ Champ d’application le 14 juin 2019
 | Saint-Kitts-et-Nevis <sup>c</sup> | 3 juin | 2005 | 3 juin | 2006 |
 | Saint-Marin <sup>c</sup> | 1<sup>er</sup> février | 1995 | 1<sup>er</sup> février | 1996 |
 | Saint-Vincent-et-les Grenadines <sup>a</sup> | 25 juillet | 2006 | 25 juillet | 2007 |
-| Salomon, Iles <sup>b</sup> | 22 avril | 2013 | 22 avril | 2014 |
 | Samoa <sup>b</sup> | 29 octobre | 2008 | 29 octobre | 2009 |
 | Sao Tomé-et-Principe <sup>a</sup> | 4 mai | 2005 | 4 mai | 2006 |
 | Sénégal* <sup>b</sup> | 15 décembre | 1999 | 15 décembre | 2000 |
@@ -364,8 +360,8 @@ Champ d’application le 14 juin 2019
 | Soudan du Sud <sup>a</sup> | 29 avril | 2012 | 29 avril | 2013 |
 | Sri-Lanka <sup>a</sup> | 11 février | 2000 | 11 février | 2001 |
 | Suède <sup>b</sup> | 23 avril | 1990 | 23 avril | 1991 |
-| Suriname <sup>c</sup> | 15 janvier | 2018 | 15 janvier | 2019 |
 | Suisse* <sup>b</sup> | 17 août | 1999 | 17 août | 2000 |
+| Suriname <sup>c</sup> | 15 janvier | 2018 | 15 janvier | 2019 |
 | Syrie <sup>b</sup> | 18 septembre | 2001 | 18 septembre | 2002 |
 | Tadjikistan <sup>c</sup> | 26 novembre | 1993 | 26 novembre | 1994 |
 | Tanzanie <sup>a</sup> | 16 décembre | 1998 | 16 décembre | 1999 |
@@ -383,13 +379,7 @@ Champ d’application le 14 juin 2019
 | Yémen <sup>a</sup> | 15 juin | 2000 | 15 juin | 2001 |
 | Zambie <sup>b</sup> | 9 février | 1976 | 9 février | 1977 |
 | Zimbabwe <sup>a</sup> | 6 juin | 2000 | 6 juin | 2001 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées <br>au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>L’âge minimum spécifié en application de l’art. 2, al. 1, est de 14 ans. |  |  |  |  |
-| <sup>b</sup> L’âge minimum spécifié en application de l’art. 2, al. 1, est de 15 ans. |  |  |  |  |
-| <sup>c</sup>L’âge minimum spécifié en application de l’art. 2, al. 1, est de 16 ans. |  |  |  |  |
-| <sup>d</sup> Applicable avec modification. |  |  |  |  |
-| <sup>e</sup> Applicable sans modification. |  |  |  |  |
-| <sup>f</sup>Non applicable aux îles Féroé et à Groenland. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées <br>au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’âge minimum spécifié en application de l’art. 2, al. 1, est de 14 ans.<sup>b</sup> L’âge minimum spécifié en application de l’art. 2, al. 1, est de 15 ans.<sup>c</sup> L’âge minimum spécifié en application de l’art. 2, al. 1, est de 16 ans.<sup>d</sup> Applicable avec modification.<sup>e</sup> Applicable sans modification.<sup>f</sup> Non applicable aux îles Féroé et à Groenland. |  |  |  |  |
 
 Réserves et déclarations
 
