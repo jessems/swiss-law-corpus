@@ -4,14 +4,14 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Convention n<sup>o</sup> 182 du 17 juin 1999 concernant l'interdiction des pires formes de travail des enfants et l'action immédiate en vue de leur élimination"
 lang: "fr"
-version: "2019-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20191029/fr/xml/fedlex-data-admin-ch-eli-cc-2003-168-20191029-fr-xml-2.xml"
+version: "2023-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20230907/fr/xml/fedlex-data-admin-ch-eli-cc-2003-168-20230907-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.822.728.2
 
-RO **2003** 927; FF **2000** 292
+<sup></sup>RO **2003** 927; FF **2000** 292
 
 Texte original
 
@@ -19,7 +19,7 @@ Convention n<sup>o</sup> 182 <br>concernant l’interdiction des pires formes de
 
 Conclue à Genève le 17 juin 1999<br>Approuvée par l’Assemblée fédérale le 9 mars 2000[^1]<br>Instrument de ratification déposé par la Suisse le 28 juin 2000<br>Entrée en vigueur pour la Suisse le 28 juin 2001
 
-(Etat le 29 octobre 2019)
+(État le 7 septembre 2023)
 
 La Conférence générale de l’Organisation internationale du Travail,
 
@@ -147,7 +147,7 @@ Au cas où la Conférence adopterait une nouvelle convention portant révision t
 
 Les versions française et anglaise du texte de la présente Convention font également foi.
 
-Champ d’application le 29 octobre 2019
+Champ d’application le 7 septembre 2023
 
 | États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -295,7 +295,7 @@ Champ d’application le 29 octobre 2019
 | République tchèque | 19 juin | 2001 | 19 juin | 2002 |
 | Roumanie | 13 décembre | 2000 | 13 décembre | 2001 |
 | Royaume-Uni | 22 mars | 2000 | 22 mars | 2001 |
-| [tab]Guernesey <sup>b</sup> | 15 octobre | 2001 | 15 octobre | 2001 |
+| Guernesey <sup>b</sup> | 15 octobre | 2001 | 15 octobre | 2001 |
 | Russie | 25 mars | 2003 | 25 mars | 2004 |
 | Rwanda | 23 mai | 2000 | 23 mai | 2001 |
 | Sainte-Lucie | 6 décembre | 2000 | 6 décembre | 2001 |
@@ -325,6 +325,7 @@ Champ d’application le 29 octobre 2019
 | Thaïlande | 16 février | 2001 | 16 février | 2002 |
 | Timor-Leste | 16 juin | 2009 | 16 juin | 2010 |
 | Togo | 19 septembre | 2000 | 19 septembre | 2001 |
+| Tonga | 4 août | 2020 | 4 août | 2021 |
 | Trinité-et-Tobago | 23 avril | 2003 | 23 avril | 2004 |
 | Tunisie | 28 février | 2000 | 28 février | 2001 |
 | Turkménistan | 15 novembre | 2010 | 15 novembre | 2011 |
@@ -338,7 +339,7 @@ Champ d’application le 29 octobre 2019
 | Yémen | 15 juin | 2000 | 15 juin | 2001 |
 | Zambie | 10 décembre | 2001 | 10 décembre | 2002 |
 | Zimbabwe | 11 décembre | 2000 | 11 décembre | 2001 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Non applicable aux îles Féroé et au Groenland.<sup>b</sup>Applicable sans modification à Guernesey (à l’exception de «Bailiwick» de Guernesey dont l’autorité s’étend aux îles d’Aurigny et Sercq). |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du Travail: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Non applicable aux îles Féroé et au Groenland.<sup>b</sup> Applicable sans modification à Guernesey (à l’exception de «Bailiwick» de Guernesey dont l’autorité s’étend aux îles d’Aurigny et Sercq). |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. c de l’AF du 9 mars 2000 (RO 2003 926)
 [^2]: RS 0.822.723.8

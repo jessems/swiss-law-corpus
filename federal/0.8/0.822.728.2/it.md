@@ -4,28 +4,22 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Convenzione n. 182 del 17 giugno 1999 concernente il divieto delle forme più manifeste di sfruttamento del fanciullo sul lavoro e l'azione immediata volta alla loro abolizione"
 lang: "it"
-version: "2019-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20191029/it/xml/fedlex-data-admin-ch-eli-cc-2003-168-20191029-it-xml-2.xml"
+version: "2023-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20230907/it/xml/fedlex-data-admin-ch-eli-cc-2003-168-20230907-it-xml-2.xml"
 format: "akn"
 ---
 
 0.822.728.2
 
-RU **2003** 927; FF **2000** 277
+<sup></sup> RU **2003** 927; FF **2000** 277
 
 Traduzione
 
 Convenzione n. 182*<br>*concernente il divieto delle forme più manifeste<br>di sfruttamento del fanciullo sul lavoro e l’azione<br>immediata volta alla loro abolizione
 
-Conclusa a Ginevra il 17 giugno 1999
+Conclusa a Ginevra il 17 giugno 1999<br>Approvata dall’Assemblea federale il 9 marzo 2000 [^1]<br>Ratificata con strumenti depositati dalla Svizzera il 28 giugno 2000<br>Entrata in vigore per la Svizzera il 28 giugno 2001
 
-Approvata dall’Assemblea federale il 9 marzo 2000 [^1]
-
-Ratificata con strumenti depositati dalla Svizzera il 28 giugno 2000
-
-Entrata in vigore per la Svizzera il 28 giugno 2001
-
-(Stato 29 ottobre 2019)
+(Stato 7 settembre 2023)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 
@@ -153,7 +147,7 @@ Nel caso in cui la Conferenza adottasse una nuova Convenzione comportante una re
 
 I testi francese e inglese della presente Convenzione fanno parimenti fede.
 
-Campo d’applicazione il 29 ottobre 2019
+Campo d’applicazione il 7 settembre 2023
 
 | Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -328,6 +322,7 @@ Campo d’applicazione il 29 ottobre 2019
 | Thailandia | 16 febbraio | 2001 | 16 febbraio | 2002 |
 | Timor-Leste | 16 giugno | 2009 | 16 giugno | 2010 |
 | Togo | 19 settembre | 2000 | 19 settembre | 2001 |
+| Tonga | 4 agosto | 2020 | 4 agosto | 2021 |
 | Trinidad e Tobago | 23 aprile | 2003 | 23 aprile | 2004 |
 | Tunisia | 28 febbraio | 2000 | 28 febbraio | 2001 |
 | Turchia | 2 agosto | 2001 | 2 agosto | 2002 |
@@ -344,9 +339,9 @@ Campo d’applicazione il 29 ottobre 2019
 | Yemen | 15 giugno | 2000 | 15 giugno | 2001 |
 | Zambia | 10 dicembre | 2001 | 10 dicembre | 2002 |
 | Zimbabwe | 11 dicembre | 2000 | 11 dicembre | 2001 |
-| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell'Organizzazione internazionale marittima (IMO): www.imo.org/ > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Non si applica alle Isole Faeröer né alla Groenlandia. |  |  |  |  |
-| <sup>b</sup>S’applica senza mod. a Guernesey (ad eccezione di «Bailiwick» di Guernesey, la cui autorità si estende alle isole di Aurigny e Sercq). |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito internet dell’Organizzazione internazionale marittima (IMO): www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Non si applica alle Isole Faeröer né alla Groenlandia. |  |  |  |  |
+| <sup>b</sup> S’applica senza mod. a Guernesey (ad eccezione di «Bailiwick» di Guernesey, la cui autorità si estende alle isole di Aurigny e Sercq). |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. c del DF del 9 mar. 2000 (RU 2003 926).
 [^2]: RS 0.822.723.8
