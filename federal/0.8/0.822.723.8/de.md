@@ -4,8 +4,8 @@ sr: "0.822.723.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/204"
 title: "Übereinkommen Nr. 138 vom 26. Juni 1973 über das Mindestalter für die Zulassung zur Beschäftigung"
 lang: "de"
-version: "2019-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20190614/de/xml/fedlex-data-admin-ch-eli-cc-2001-204-20190614-de-xml-2.xml"
+version: "2023-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/204/20230907/de/xml/fedlex-data-admin-ch-eli-cc-2001-204-20230907-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 17. August 1999[^2]
 
 In Kraft getreten für die Schweiz am 17. August 2000[^3]
 
-(Stand am 14. Juni 2019)
+(Stand am 7. September 2023)
 
 *Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,*
 
@@ -202,7 +202,7 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 14. Juni 2019
+Geltungsbereich am 7. September 2023
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -219,6 +219,7 @@ Geltungsbereich am 14. Juni 2019
 | Äthiopien <sup>a</sup> | 27. Mai | 1999 | 27. Mai | 2000 |
 | Bahamas <sup>a</sup> | 31. Oktober | 2001 | 31. Oktober | 2002 |
 | Bahrain <sup>c</sup> | 7. März | 2012 | 7. März | 2013 |
+| Bangladesch | 22. März | 2022 | 22. März | 2023 |
 | Barbados <sup>c</sup> | 4. Januar | 2000 | 4. Januar | 2001 |
 | Belarus <sup>c</sup> | 3. Mai | 1979 | 3. Mai | 1980 |
 | Belgien <sup>b</sup> | 19. April | 1988 | 19. April | 1989 |
@@ -311,6 +312,7 @@ Geltungsbereich am 14. Juni 2019
 | Mongolei <sup>b</sup> | 16. Dezember | 2002 | 16. Dezember | 2003 |
 | Montenegro <sup>b</sup> | 3. Juni | 2006 N | 3. Juni | 2006 |
 | Mosambik <sup>b</sup> | 16. Juni | 2003 | 16. Juni | 2004 |
+| Myanmar | 8. Juni | 2020 | 8. Juni | 2021 |
 | Namibia <sup>a</sup> | 15. November | 2000 | 15. November | 2001 |
 | Nepal <sup>a</sup> | 30. Mai | 1997 | 30. Mai | 1998 |
 | Nicaragua <sup>a</sup> | 2. November | 1981 | 2. November | 1982 |
@@ -379,7 +381,8 @@ Geltungsbereich am 14. Juni 2019
 | Vietnam <sup>b</sup> | 24. Juni | 2003 | 24. Juni | 2004 |
 | Zentralafrikanische Republik <sup>a</sup> | 28. Juni | 2000 | 28. Juni | 2001 |
 | Zypern <sup>b</sup> | 2. Oktober | 1997 | 2. Oktober | 1998 |
-| * Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Internationale Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. |  |  |  |  |
+| [tab] Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Mindestalter nach Art. 2 Abs. 1 ist auf 14 Jahre festgesetzt. |  |  |  |  |
 | <sup>b</sup> Das Mindestalter nach Art. 2 Abs. 1 ist auf 15 Jahre festgesetzt. |  |  |  |  |
 | <sup>c</sup> Das Mindestalter nach Art. 2 Abs. 1 ist auf 16 Jahre festgesetzt. |  |  |  |  |
