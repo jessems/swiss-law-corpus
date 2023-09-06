@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Convenzione n. 105 del 25 giugno 1957 concernente la soppressione del lavoro forzato"
 lang: "it"
-version: "2018-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20180612/it/xml/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20180612-it-xml-2.xml"
+version: "2023-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20230907/it/xml/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20230907-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,11 @@ RU **1958** 507; FF **1958** I 571 ediz. franc. **1958** I 530 ediz. ted.
 
 Traduzione
 
-Convenzione Nr. 105 <br>concernente la soppressione del lavoro forzato
+Convenzione n. 105 <br>concernente la soppressione del lavoro forzato
 
-Adottata a Ginevra il 25 giugno 1957
+Adottata a Ginevra il 25 giugno 1957<br>Approvata dall’Assemblea federale il 18 giugno 1958[^1]<br>Ratificata dalla Svizzera con strumento depositato il 18 luglio 1958<br>Entrata in vigore per la Svizzera il 18 luglio 1959
 
-Approvata dall’Assemblea federale il 18 giugno 1958[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 18 luglio 1958
-
-Entrata in vigore per la Svizzera il 18 luglio 1959
-
-(Stato 12 giugno 2018)
+(Stato 7 settembre 2023)
 
 La Conferenza generale dell’Organizzazione internazionale del lavoro,
 
@@ -106,9 +100,9 @@ Nel caso in cui la Conferenza adottasse una nuova convenzione a totale o parzial
 
 I testi francese e inglese della presente convenzione fanno ugualmente fede.
 
-Campo d’applicazione il 12 giugno 2018
+Campo d’applicazione il 7 settembre 2023
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 16 maggio | 1963 | 16 maggio | 1964 |
 | Albania | 27 febbraio | 1997 | 27 febbraio | 1998 |
@@ -144,7 +138,7 @@ Campo d’applicazione il 12 giugno 2018
 | Ceca, Repubblica | 6 agosto | 1996 | 6 agosto | 1997 |
 | Ciad | 8 giugno | 1961 | 8 giugno | 1962 |
 | Cile | 1° febbraio | 1999 | 1° febbraio | 2000 |
-| Cina |  |  |  |  |
+| Cina | 12 agosto | 2022 | 12 agosto | 2023 |
 | [tab]Hong Kong <sup>a</sup> | 6 giugno | 1997 | 1° luglio | 1997 |
 | [tab]Macao <sup>b</sup> <sup>c</sup> | 20 dicembre | 1999 | 20 dicembre | 1999 |
 | Cipro | 23 settembre | 1960 S | 23 settembre | 1960 |
@@ -152,7 +146,6 @@ Campo d’applicazione il 12 giugno 2018
 | Comore | 23 ottobre | 1978 S | 23 ottobre | 1978 |
 | Congo (Brazzaville) | 26 novembre | 1999 | 26 novembre | 2000 |
 | Congo (Kinshasa) | 20 giugno | 2001 | 20 giugno | 2002 |
-| Cook, Isole | 12 giugno | 2015 | 12 giugno | 2016 |
 | Costa Rica | 4 maggio | 1959 | 4 maggio | 1960 |
 | Côte d’Ivoire | 5 maggio | 1961 | 5 maggio | 1962 |
 | Croazia | 5 marzo | 1997 | 5 marzo | 1998 |
@@ -168,6 +161,7 @@ Campo d’applicazione il 12 giugno 2018
 | Emirati Arabi Uniti | 24 febbraio | 1997 | 24 febbraio | 1998 |
 | Eritrea | 22 febbraio | 2000 | 22 febbraio | 2001 |
 | Estonia | 7 febbraio | 1996 | 7 febbraio | 1997 |
+| Eswatini | 28 febbraio | 1979 | 28 febbraio | 1980 |
 | Etiopia | 24 marzo | 1999 | 24 marzo | 2000 |
 | Figi | 19 aprile | 1974 S | 19 aprile | 1974 |
 | Filippine | 17 novembre | 1960 | 17 novembre | 1961 |
@@ -217,7 +211,7 @@ Campo d’applicazione il 12 giugno 2018
 | Libia | 13 giugno | 1961 | 13 giugno | 1962 |
 | Lituania | 26 settembre | 1994 | 26 settembre | 1995 |
 | Lussemburgo | 24 luglio | 1964 | 24 luglio | 1965 |
-| Macedonia | 15 luglio | 2003 | 15 luglio | 2004 |
+| Macedonia del Nord | 15 luglio | 2003 | 15 luglio | 2004 |
 | Madagascar | 6 giugno | 2007 | 6 giugno | 2008 |
 | Malawi | 19 novembre | 1999 | 19 novembre | 2000 |
 | Maldive | 4 gennaio | 2013 | 4 gennaio | 2014 |
@@ -239,12 +233,13 @@ Campo d’applicazione il 12 giugno 2018
 | Nigeria | 17 ottobre | 1960 S | 17 ottobre | 1960 |
 | Norvegia | 14 aprile | 1958 | 14 aprile | 1959 |
 | Nuova Zelanda | 14 giugno | 1968 | 14 giugno | 1969 |
+| Cook, Isole | 12 giugno | 2015 | 12 giugno | 2016 |
 | Niue | 14 giugno | 1968 | 14 giugno | 1969 |
 | Tokelau | 14 giugno | 1968 | 14 giugno | 1969 |
 | Oman | 21 luglio | 2005 | 21 luglio | 2006 |
 | Paesi Bassi |  |  |  |  |
 | Curaçao | 18 febbraio | 1959 | 18 febbraio | 1960 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 18 febbraio | 1959 | 18 febbraio | 1960 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 18 febbraio | 1959 | 18 febbraio | 1960 |
 | Sint Maarten | 18 febbraio | 1959 | 18 febbraio | 1960 |
 | Pakistan | 15 febbraio | 1960 | 15 febbraio | 1961 |
 | Panama | 16 maggio | 1966 | 16 maggio | 1967 |
@@ -293,7 +288,6 @@ Campo d’applicazione il 12 giugno 2018
 | Suriname | 15 giugno | 1976 S | 15 giugno | 1976 |
 | Svezia | 2 giugno | 1958 | 2 giugno | 1959 |
 | Svizzera | 18 luglio | 1958 | 18 luglio | 1959 |
-| Swaziland | 28 febbraio | 1979 | 28 febbraio | 1980 |
 | Tagikistan | 23 settembre | 1999 | 23 settembre | 2000 |
 | Tanzina | 22 giugno | 1964 S | 22 giugno | 1964 |
 | Thailandia | 2 dicembre | 1969 | 2 dicembre | 1970 |
@@ -309,15 +303,16 @@ Campo d’applicazione il 12 giugno 2018
 | Uzbekistan | 15 dicembre | 1997 | 15 dicembre | 1998 |
 | Vanuatu | 28 agosto | 2006 | 28 agosto | 2007 |
 | Venezuela | 16 novembre | 1964 | 16 novembre | 1965 |
+| Vietnam | 14 luglio | 2020 A | 14 luglio | 2021 |
 | Yemen <sup>d</sup> | 14 aprile | 1969 S | 14 aprile | 1969 |
 | Zambia | 22 febbraio | 1965 | 22 febbraio | 1966 |
 | Zimbabwe | 27 agosto | 1998 | 27 agosto | 1999 |
 | * Riserve e dichiarazioni. |  |  |  |  |
-| Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione internazionale del lavoro: www.ilo.org/ilolex/french/convdisp1.htm oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono consultare sul sito internet dell’Organizzazione internazionale del lavoro: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions o ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Dal 25 nov. 1959 al 30 giu. no 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |  |
 | <sup>b</sup> Applicabile senza modifica. |  |  |  |  |
 | <sup>c</sup> Dal 4 ott. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |  |
-| <sup>d</sup> 22 mag. 1990: Unificazione della Repubblica Araba dello Yemen e della Repubblica Democratica Popolare dello Yemen che diventano Repubblica dello Yemen. |  |  |  |  |
+| <sup>d</sup> 22 mag. 1990: Unificazione della Repubblica Araba dello Yemen e della Repubblica <br>Democratica Popolare dello Yemen che diventano Repubblica dello Yemen. |  |  |  |  |
 
 [^1]: RU 1958 505
 [^2]: RS 0.822.713.9
