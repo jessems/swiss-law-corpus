@@ -4,8 +4,8 @@ sr: "0.822.720.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1958/485_507_507"
 title: "Übereinkommen Nr. 105 vom 25. Juni 1957 über die Abschaffung der Zwangsarbeit"
 lang: "de"
-version: "2018-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20180612/de/xml/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20180612-de-xml-2.xml"
+version: "2023-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/485_507_507/20230907/de/xml/fedlex-data-admin-ch-eli-cc-1958-485_507_507-20230907-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1958** 485; BBl **1958** I 530
 
 Angenommen in Genf am 25. Juni 1957 <br>Von der Bundesversammlung genehmigt am 18. Juni 1958[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 18. Juli 1958 <br>In Kraft getreten für die Schweiz am 18. Juli 1959
 
-(Stand am 12. Juni 2018)
+(Stand am 7. September 2023)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -100,7 +100,7 @@ Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende Überei
 
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 
-Geltungsbereich am 12. Juni 2018
+Geltungsbereich am 7. September 2023
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -133,10 +133,9 @@ Geltungsbereich am 12. Juni 2018
 | Burkina Faso | 25. August | 1997 | 25. August | 1998 |
 | Burundi | 11. März | 1963 N | 11. März | 1963 |
 | Chile | 1. Februar | 1999 | 1. Februar | 2000 |
-| China |  |  |  |  |
+| China | 12. August | 2022 | 12. August | 2023 |
 | Hongkong<sup>a</sup> | 6. Juni | 1997 | 1. Juli | 1997 |
 | Macau<sup>b c</sup> | 20. Dezember | 1999 | 20. Dezember | 1999 |
-| Cook-Inseln | 12. Juni | 2015 | 12. Juni | 2016 |
 | Costa Rica | 4. Mai | 1959 | 4. Mai | 1960 |
 | Côte d’Ivoire | 5. Mai | 1961 | 5. Mai | 1962 |
 | Dänemark | 17. Januar | 1958 | 17. Januar | 1959 |
@@ -150,6 +149,7 @@ Geltungsbereich am 12. Juni 2018
 | El Salvador | 18. November | 1958 | 18. November | 1959 |
 | Eritrea | 22. Februar | 2000 | 22. Februar | 2001 |
 | Estland | 7. Februar | 1996 | 7. Februar | 1997 |
+| Eswatini | 28. Februar | 1979 | 28. Februar | 1980 |
 | Fidschi | 19. April | 1974 N | 19. April | 1974 |
 | Finnland | 27. Mai | 1960 | 27. Mai | 1961 |
 | Frankreich* | 18. Dezember | 1969 | 18. Dezember | 1970 |
@@ -214,7 +214,6 @@ Geltungsbereich am 12. Juni 2018
 | Marokko | 1. Dezember | 1966 | 1. Dezember | 1967 |
 | Mauretanien | 3. April | 1997 | 3. April | 1998 |
 | Mauritius | 2. Dezember | 1969 N | 2. Dezember | 1969 |
-| Mazedonien | 15. Juli | 2003 | 15. Juli | 2004 |
 | Mexiko | 1. Juni | 1959 | 1. Juni | 1960 |
 | Moldau | 10. März | 1993 | 10. März | 1994 |
 | Mongolei | 15. März | 2005 | 15. März | 2006 |
@@ -224,6 +223,8 @@ Geltungsbereich am 12. Juni 2018
 | Nauru | 5. September | 1968 N | 5. September | 1968 |
 | Nepal | 30. August | 2007 | 30. August | 2008 |
 | Neuseeland | 14. Juni | 1968 | 14. Juni | 1969 |
+| Cook-Inseln | 12. Juni | 2015 | 12. Juni | 2016 |
+| Niue | 14. Juni | 1968 | 14. Juni | 1969 |
 | Tokelau | 14. Juni | 1968 | 14. Juni | 1969 |
 | Nicaragua | 31. Oktober | 1967 | 31. Oktober | 1968 |
 | Niederlande | 18. Februar | 1959 | 18. Februar | 1960 |
@@ -234,6 +235,7 @@ Geltungsbereich am 12. Juni 2018
 | Sint Maarten | 18. Februar | 1959 | 18. Februar | 1960 |
 | Niger | 23. März | 1962 | 23. März | 1963 |
 | Nigeria | 17. Oktober | 1960 N | 17. Oktober | 1960 |
+| Nordmazedonien | 15. Juli | 2003 | 15. Juli | 2004 |
 | Norwegen | 14. April | 1958 | 14. April | 1959 |
 | Oman | 21. Juli | 2005 | 21. Juli | 2006 |
 | Österreich | 5. März | 1958 | 5. März | 1959 |
@@ -273,7 +275,6 @@ Geltungsbereich am 12. Juni 2018
 | Sudan | 22. Oktober | 1970 | 22. Oktober | 1971 |
 | Südsudan | 29. April | 2012 | 29. April | 2013 |
 | Suriname | 15. Juni | 1976 N | 15. Juni | 1976 |
-| Swasiland | 28. Februar | 1979 | 28. Februar | 1980 |
 | Syrien | 23. Oktober | 1958 | 23. Oktober | 1959 |
 | Tadschikistan | 23. September | 1999 | 23. September | 2000 |
 | Tansania | 22. Juni | 1964 N | 22. Juni | 1964 |
@@ -305,10 +306,11 @@ Geltungsbereich am 12. Juni 2018
 | Montserrat | 10. Juni | 1958 | 17. Januar | 1959 |
 | St. Helena | 10. Juni | 1958 | 17. Januar | 1959 |
 | Vereinigte Staaten* | 25. September | 1991 | 25. September | 1992 |
+| Vietnam | 14. Juli | 2020 B | 14. Juli | 2021 |
 | Zentralafrikanische Republik | 9. Juni | 1964 | 9. Juni | 1965 |
 | Zypern | 23. September | 1960 N | 23. September | 1960 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Vom 25. Nov. 1959 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 | <sup>b</sup> Ohne Abweichungen anwendbar. |  |  |  |  |
 | <sup>c</sup> Vom 4. Okt. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
