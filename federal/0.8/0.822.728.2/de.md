@@ -4,8 +4,8 @@ sr: "0.822.728.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/168"
 title: "Übereinkommen Nr. 182 vom 17. Juni 1999 über das Verbot und unverzügliche Massnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit"
 lang: "de"
-version: "2019-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20191029/de/xml/fedlex-data-admin-ch-eli-cc-2003-168-20191029-de-xml-2.xml"
+version: "2023-09-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/168/20230907/de/xml/fedlex-data-admin-ch-eli-cc-2003-168-20230907-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 28. Juni 2000
 
 In Kraft getreten für die Schweiz am 28. Juni 2001
 
-(Stand am 29. Oktober 2019)
+(Stand am 7. September 2023)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 
@@ -153,9 +153,9 @@ Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende Überei
 
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise verbindlich.
 
-Geltungsbereich am 29. Oktober 2019
+Geltungsbereich am 7. September 2023
 
-| Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 7. April | 2010 | 7. April | 2011 |
 | Ägypten | 6. Mai | 2002 | 6. Mai | 2003 |
@@ -322,7 +322,7 @@ Geltungsbereich am 29. Oktober 2019
 | Tansania | 12. September | 2001 | 12. September | 2002 |
 | Thailand | 16. Februar | 2001 | 16. Februar | 2002 |
 | Timor-Leste | 16. Juni | 2009 | 16. Juni | 2010 |
-| Togo | 19. September | 2000 | 19. September | 2001 |
+| Tonga | 4. August | 2020 | 4. August | 2021 |
 | Trinidad und Tobago | 23. April | 2003 | 23. April | 2004 |
 | Tschad | 6. November | 2000 | 6. November | 2001 |
 | Tschechische Republik | 19. Juni | 2001 | 19. Juni | 2002 |
@@ -344,7 +344,7 @@ Geltungsbereich am 29. Oktober 2019
 | Vietnam | 19. Dezember | 2000 | 19. Dezember | 2001 |
 | Zentralafrikanische Republik | 28. Juni | 2000 | 28. Juni | 2001 |
 | Zypern | 27. November | 2000 | 27. November | 2001 |
-| * Vorbehalte und Erklärungen.<sup><br></sup>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationale Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup>Nicht anwendbar auf die Färöer-Inseln und Grönland.<sup>b</sup>Anwendung ohne Abweichungen auf Guernsey (mit Ausnahme des «Bailiwick» <br>Guernsey, welchem die Inseln Alderney und Sark unterstehen). |  |  |  |  |
+| * Vorbehalte und Erklärungen.<sup><br></sup>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationale Arbeitsorganisation: www.ilo.org > Français > Normes du travail > NORMLEX > Instruments > Conventions et recommandations à jour eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Nicht anwendbar auf die Färöer-Inseln und Grönland.<sup>b</sup> Anwendung ohne Abweichungen auf Guernsey (mit Ausnahme des «Bailiwick» <br>Guernsey, welchem die Inseln Alderney und Sark unterstehen). |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. c des BB vom 9. März 2000 (AS 2003 926).
 [^2]: SR 0.822.723.8
