@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2023-07-04"
-source: "https://srl.lu.ch/api/de/texts_of_law/736a/versions/4094/show_as_json"
+version: "2023-09-08"
+source: "https://srl.lu.ch/api/de/texts_of_law/736a/versions/4128/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 04.07.2023)
+vom 04.07.2017 (Stand 08.09.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -57,6 +57,7 @@ beschliesst:
 | Grossdietwil \* | 30. November 2022 | 27. Juni 2023 |
 | Ermensee \* | 5. September 2022 | 4. Juli 2023 |
 | Sempach \* | 5. April 2022 | 4. Juli 2023 |
+| Ufhusen \* | 1. Dezember 2022 | 8. September 2023 |
 
 K 2017 1947 | G 2017-084
 
@@ -94,6 +95,7 @@ K 2017 1947 | G 2017-084
 | Ziff. 1 Abs. 1, Tabelle, "Grossdietwil" | 27.06.2023 | 27.06.2023 | eingefügt | G 2023-062 |
 | Ziff. 1 Abs. 1, Tabelle, "Ermensee" | 04.07.2023 | 04.07.2023 | eingefügt | G 2023-072 |
 | Ziff. 1 Abs. 1, Tabelle, "Sempach" | 04.07.2023 | 04.07.2023 | eingefügt | G 2023-073 |
+| Ziff. 1 Abs. 1, Tabelle, "Ufhusen" | 08.09.2023 | 08.09.2023 | eingefügt | G 2023-080 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -129,6 +131,7 @@ K 2017 1947 | G 2017-084
 | 27.06.2023 | 27.06.2023 | Ziff. 1 Abs. 1, Tabelle, "Grossdietwil" | eingefügt | G 2023-062 |
 | 04.07.2023 | 04.07.2023 | Ziff. 1 Abs. 1, Tabelle, "Ermensee" | eingefügt | G 2023-072 |
 | 04.07.2023 | 04.07.2023 | Ziff. 1 Abs. 1, Tabelle, "Sempach" | eingefügt | G 2023-073 |
+| 08.09.2023 | 08.09.2023 | Ziff. 1 Abs. 1, Tabelle, "Ufhusen" | eingefügt | G 2023-080 |
 
 [^1]: G 2013 490. Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB; SRL Nr. 737) bei und passte auf dieses Datum hin das Planungs- und Baurecht an diese Vereinbarung an. Gemäss Teil III der Änderung des Planungs- und Baugesetzes (PBG; SRL Nr. 735) vom 17. Juni 2013 gelten für die Gemeinden die im Anhang 1 des PBG aufgeführten älteren Bestimmungen des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch den Regierungsrat weiter. Dasselbe gilt für die im Anhang 1 der Planungs- und Bauverordnung (PBV; SRL Nr. 736) aufgeführten älteren Bestimmungen der PBV, Stand 1. Oktober 2011.
 [^2]: SRL Nr. 736
