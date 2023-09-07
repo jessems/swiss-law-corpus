@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2023-07-04"
-source: "https://www.lexfind.ch/tolv/231009/de"
+version: "2023-09-08"
+source: "https://www.lexfind.ch/tolv/232244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 4. Juli 2023)
+vom 4. Juli 2017 (Stand 8. September 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -107,6 +107,7 @@ Doppleschwand *
 Grossdietwil *
 Ermensee *
 Sempach *
+Ufhusen *
 
 4. März 2018
 9. März 2018
@@ -136,6 +137,7 @@ Sempach *
 30. November 2022
 5. September 2022
 5. April 2022
+1. Dezember 2022
 
 3. Juli 2018
 19. März 2019
@@ -165,6 +167,7 @@ Sempach *
 27. Juni 2023
 4. Juli 2023
 4. Juli 2023
+8. September 2023
 
 Nr. 736a
 
@@ -241,6 +244,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Ermensee"
 Ziff. 1 Abs. 1, Tabelle,
 "Sempach"
+Ziff. 1 Abs. 1, Tabelle,
+"Ufhusen"
 
 21.11.2017
 
@@ -475,6 +480,14 @@ G 2023-072
 eingefügt
 
 G 2023-073
+
+08.09.2023
+
+08.09.2023
+
+eingefügt
+
+G 2023-080
 
 4
 
@@ -719,6 +732,14 @@ G 2023-072
 
 04.07.2023
 
+eingefügt
+
+G 2023-073
+
+08.09.2023
+
+08.09.2023
+
 Ziff. 1 Abs. 1, Tabelle,
 "Menznau"
 Ziff. 1 Abs. 1, Tabelle,
@@ -777,6 +798,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Ermensee"
 Ziff. 1 Abs. 1, Tabelle,
 "Sempach"
+Ziff. 1 Abs. 1, Tabelle,
+"Ufhusen"
 
 Fundstelle G
 K 2017 1947 | G 2017084
@@ -784,4 +807,8 @@ G 2017-103
 
 eingefügt
 
-G 2023-073
+G 2023-080
+
+Nr. 736a
+
+5
