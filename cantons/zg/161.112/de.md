@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "161.112"
 title: "Geschäftsordnung des Obergerichts"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/161.112/versions/872/show_as_json"
+version: "2023-09-08"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.112/versions/2483/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20695"
 format: "lexwork"
 ---
 
 161.112
 
-Geschäftsordnung des Obergerichts
+Geschäftsordnung des Obergerichts \*
 
-Vom 1. Oktober 2010 (Stand 1. Januar 2011)
+(GO OG)
+
+Vom 1. Oktober 2010 (Stand 8. September 2023)
 
 Das Obergericht des Kantons Zug,
 
@@ -41,8 +43,8 @@ beschliesst:
   -  der Mitglieder der Abteilungen und Kammern,
   -  der Abteilungspräsidentinnen bzw. Abteilungspräsidenten (ohne Justizverwaltungsabteilung) aus den Mitgliedern der jeweiligen Abteilung,
   -  der Mitglieder der Schlichtungsbehörde Arbeitsrecht,
-  -  der Mitglieder und Ersatzmitglieder sowie der Präsidentin bzw. des Präsidenten und der Vizepräsidentin bzw. des Vizepräsidenten der Anwaltsprüfungskommission und der Aufsichtskommission über die Rechtsanwälte;
-- f) Änderung des Beschäftigungsgrads der Mitglieder der Gerichte während der laufenden Amtsperiode bis zu höchstens 20 % im Rahmen der für ein Gericht gesamthaft festgelegten Stellenprozente;
+  -  der Mitglieder und Ersatzmitglieder sowie der Präsidentin bzw. des Präsidenten der Anwaltsprüfungskommission und der Aufsichtskommission über die Rechtsanwältinnen und Rechtsanwälte;
+- f) \* Änderung des Beschäftigungsgrads der Mitglieder der Gerichte während der laufenden Amtsperiode bis zu höchstens 50 % im Rahmen der für ein Gericht gesamthaft festgelegten Stellenprozente;
 - g) Zuteilung der Personalstellen;
 - h) Ernennung der Leitenden Oberstaatsanwältin bzw. des Leitenden Oberstaatsanwalts und der Oberstaatsanwältinnen und Oberstaatsanwälte sowie Festsetzung deren Anfangsgehalts und Vornahme von Gehaltskürzungen;
 - i) Erlass genereller Weisungen für die Tätigkeit der Abteilungen;
@@ -59,7 +61,7 @@ beschliesst:
 <sup>1</sup> Das Obergericht umfasst folgende Abteilungen:
 
 - a) die I. und II. Zivilabteilung;
-- b) die Strafabteilung;
+- b) \* die I. und II. Strafabteilung;
 - c) die I. und II. Beschwerdeabteilung;
 - d) die Justizverwaltungsabteilung.
 
@@ -77,11 +79,13 @@ beschliesst:
 
 ###### § 6 Strafabteilung
 
-<sup>1</sup> Die Strafabteilung behandelt alle Berufungen in Strafsachen, inklusive Jugendstrafsachen.
+<sup>1</sup> Die I. Strafabteilung behandelt alle Berufungen, die gegen Urteile des Strafgerichts als Kollegialgericht erhoben werden. Sie ist überdies zuständig für Ausstandstreitigkeiten nach Art. 59 Abs. 1 Bst. c StPO[^3], Revisionsgesuche nach Art. 21 Abs. 1 Bst. b StPO sowie Stellungnahmen im Ermächtigungsverfahren nach Art. 103 Abs. 2 GOG[^4]. \*
+
+<sup>2</sup> Die II. Strafabteilung behandelt alle Berufungen, die gegen Urteile der Einzelrichterinnen und Einzelrichter am Strafgericht erhoben werden. Sie ist zudem Berufungsinstanz in Jugendstrafsachen (Art. 7 Abs. 1. Bst. d JStPO[^5]). \*
 
 ###### § 7 Beschwerdeabteilungen
 
-<sup>1</sup> Die I. Beschwerdeabteilung behandelt die Beschwerden gemäss StPO[^3] und JStPO[^4] sowie subsidiäre Aufsichtsbeschwerden gegen Strafjustizbehörden.
+<sup>1</sup> Die I. Beschwerdeabteilung behandelt die Beschwerden gemäss StPO[^6] und JStPO[^7] sowie subsidiäre Aufsichtsbeschwerden gegen Strafjustizbehörden.
 
 <sup>2</sup> Die II. Beschwerdeabteilung behandelt alle übrigen Beschwerden und ist Aufsichtsbehörde über Schuldbetreibung und Konkurs.
 
@@ -108,7 +112,9 @@ beschliesst:
 - c) Leitung der Geschäfte der Justizverwaltungsabteilung;
 - d) Überwachung der Tätigkeit der Abteilungen und der Kanzlei;
 - e) Erledigung der Geschäfte, welche gemäss Gesetzgebung oder gestützt auf § 8 Abs. 2 dieser Geschäftsordnung dem Präsidium zugewiesen sind;
-- f) Vertretung des Gerichts nach aussen.
+- f) \* Entscheid über den Forderungsverzicht gemäss § 15 FHG für die gesamte Zivil- und Strafrechtspflege;
+- g) \* Entscheid über die Stundung und den Erlass von Kosten abgeschlossener Verfahren;
+- h) \* Vertretung des Gerichts nach aussen.
 
 <sup>2</sup> Sie bzw. er wird im Bereich der Justizverwaltung durch die Vizepräsidentin bzw. den Vizepräsidenten vertreten. Ist diese bzw. dieser verhindert, übernimmt das amtsälteste Mitglied des Obergerichts die Vertretung.
 
@@ -136,7 +142,7 @@ beschliesst:
 
 <sup>6</sup> Die Rechnungsführerin bzw. der Rechnungsführer unterzeichnet einzeln die Entscheide der Obergerichtskanzlei als Vollzugsbehörde in Strafsachen gemäss § 24 Abs. 3 GOG und als Inkassostelle gemäss § 24 Abs. 2 GOG.
 
-<sup>7</sup> Hinsichtlich finanzieller Verpflichtungen ausserhalb der Rechtsprechung gelangen die Regelungen im Finanzhaushaltsgesetz[^5] und in der Verordnung des Obergerichts über die Zeichnungs- und Anweisungsberechtigung in der Zivil- und Strafrechtspflege[^6] zur Anwendung. Diese Regelungen gehen der Geschäftsordnung vor.
+<sup>7</sup> Hinsichtlich finanzieller Verpflichtungen ausserhalb der Rechtsprechung gelangen die Regelungen im Finanzhaushaltsgesetz[^8] und in der Verordnung des Obergerichts über die Zeichnungs- und Anweisungsberechtigung in der Zivil- und Strafrechtspflege[^9] zur Anwendung. Diese Regelungen gehen der Geschäftsordnung vor.
 
 ###### § 13 Kanzlei
 
@@ -179,7 +185,7 @@ beschliesst:
 
 ###### § 16 Informatikkoordinatorin bzw. Informatikkoordinator
 
-<sup>1</sup> Die Informatikkoordinatorin bzw. der Informatikkoordinator bereitet alle Informatikgeschäfte in der Zivil- und Strafrechtspflege vor. Die weiteren Aufgaben richten sich nach der Informatikverordnung des Regierungsrats[^7].
+<sup>1</sup> Die Informatikkoordinatorin bzw. der Informatikkoordinator bereitet alle Informatikgeschäfte in der Zivil- und Strafrechtspflege vor. Die weiteren Aufgaben richten sich nach der Informatikverordnung des Regierungsrats[^10].
 
 ###### § 17 Gerichtskasse
 
@@ -188,7 +194,7 @@ beschliesst:
 - a) Führung der Rechnungen des Obergerichts, des Kantonsgerichts, des Strafgerichts und der Staatsanwaltschaft;
 - b) Inkasso (inkl. Mahnwesen) der gerichtlichen Kosten und Kostenvorschüsse für diese Behörden sowie für die Schlichtungsbehörde Arbeitsrecht und die vom Obergericht bestellten Kommissionen;
 - c) Abwicklung des gesamten Zahlungsverkehrs, soweit dieser nicht von der Finanzverwaltung besorgt wird;
-- d) Vollzug aller finanziellen Forderungen gemäss Schweizerischem Strafgesetzbuch[^8] und Anordnung des Vollzugs von Ersatzfreiheitsstrafen.
+- d) Vollzug aller finanziellen Forderungen gemäss Schweizerischem Strafgesetzbuch[^11] und Anordnung des Vollzugs von Ersatzfreiheitsstrafen.
 
 <sup>2</sup> Die übrigen Aufgaben der Rechnungsführerinnen und der Rechnungsführer richten sich nach der Stellenbeschreibung.
 
@@ -196,7 +202,7 @@ beschliesst:
 
 ###### § 18 Praktikantinnen und Praktikanten (Auditorinnen und Auditoren)
 
-<sup>1</sup> Das Obergericht stellt durch zivilrechtlichen Arbeitsvertrag Personen an, die zu ihrer Ausbildung ein Praktikum in der Rechtspflege absolvieren. Soweit der Arbeitsvertrag keine abweichenden Bestimmungen enthält, finden die Vorschriften des Obligationenrechts Anwendung. Die Voraussetzungen der Anstellung richten sich nach Art. 7 Abs. 1 lit. a und Art. 8 Abs. 1 lit. a und b des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte[^9] .
+<sup>1</sup> Das Obergericht stellt durch zivilrechtlichen Arbeitsvertrag Personen an, die zu ihrer Ausbildung ein Praktikum in der Rechtspflege absolvieren. Soweit der Arbeitsvertrag keine abweichenden Bestimmungen enthält, finden die Vorschriften des Obligationenrechts Anwendung. Die Voraussetzungen der Anstellung richten sich nach Art. 7 Abs. 1 lit. a und Art. 8 Abs. 1 lit. a und b des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte[^12] .
 
 <sup>2</sup> Die Praktikantinnen und Praktikanten können im Verfahren vor der Einzelrichterin bzw. dem Einzelrichter und im Beweisverfahren zur Protokollführung beigezogen werden, soweit bei diesen Verfahren nicht eine Gerichtsschreiberin bzw. ein Gerichtsschreiber mitwirken muss.
 
@@ -210,9 +216,9 @@ beschliesst:
 
 ###### § 20 In-Kraft-Treten und Aufhebung bisherigen Rechts
 
-<sup>1</sup> Diese Geschäftsordnung tritt unter Vorbehalt der Genehmigung durch den Kantonsrat am 1. Januar 2011 in Kraft.
+<sup>1</sup> … \*
 
-<sup>2</sup> Mit dem In-Kraft-Treten dieser Geschäftsordnung wird die Geschäftsordnung des Obergerichts vom 23. September 1997[^10] aufgehoben.
+<sup>2</sup> Mit dem In-Kraft-Treten dieser Geschäftsordnung wird die Geschäftsordnung des Obergerichts vom 23. September 1997[^13] aufgehoben.
 
 Vom Kantonsrat genehmigt am 25. November 2010.
 
@@ -223,20 +229,43 @@ GS 30, 713
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 01.10.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 713 |
+| 31.08.2023 | 08.09.2023 | Erlasstitel | geändert | GS 2023/052 |
+| 31.08.2023 | 08.09.2023 | § 2 Abs. 1, e), 5. | geändert | GS 2023/052 |
+| 31.08.2023 | 08.09.2023 | § 2 Abs. 1, f) | geändert | GS 2023/052 |
+| 31.08.2023 | 08.09.2023 | § 4 Abs. 1, b) | geändert | GS 2023/052 |
+| 31.08.2023 | 08.09.2023 | § 6 Abs. 1 | geändert | GS 2023/052 |
+| 31.08.2023 | 08.09.2023 | § 6 Abs. 2 | eingefügt | GS 2023/052 |
+| 31.08.2023 | 08.09.2023 | § 10 Abs. 1, f) | geändert | GS 2023/052 |
+| 31.08.2023 | 08.09.2023 | § 10 Abs. 1, g) | eingefügt | GS 2023/052 |
+| 31.08.2023 | 08.09.2023 | § 10 Abs. 1, h) | eingefügt | GS 2023/052 |
+| 31.08.2023 | 08.09.2023 | § 20 Abs. 1 | aufgehoben | GS 2023/052 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.10.2010 | 01.01.2011 | Erstfassung | GS 30, 713 |
+| Erlasstitel | 31.08.2023 | 08.09.2023 | geändert | GS 2023/052 |
+| § 2 Abs. 1, e), 5. | 31.08.2023 | 08.09.2023 | geändert | GS 2023/052 |
+| § 2 Abs. 1, f) | 31.08.2023 | 08.09.2023 | geändert | GS 2023/052 |
+| § 4 Abs. 1, b) | 31.08.2023 | 08.09.2023 | geändert | GS 2023/052 |
+| § 6 Abs. 1 | 31.08.2023 | 08.09.2023 | geändert | GS 2023/052 |
+| § 6 Abs. 2 | 31.08.2023 | 08.09.2023 | eingefügt | GS 2023/052 |
+| § 10 Abs. 1, f) | 31.08.2023 | 08.09.2023 | geändert | GS 2023/052 |
+| § 10 Abs. 1, g) | 31.08.2023 | 08.09.2023 | eingefügt | GS 2023/052 |
+| § 10 Abs. 1, h) | 31.08.2023 | 08.09.2023 | eingefügt | GS 2023/052 |
+| § 20 Abs. 1 | 31.08.2023 | 08.09.2023 | aufgehoben | GS 2023/052 |
 
 [^1]: BGS 161.1
 [^2]: SR 272
 [^3]: SR 312.0
-[^4]: SR 312.1
-[^5]: BGS 611.1
-[^6]: BGS 161.76
-[^7]: BGS 153.53
-[^8]: SR 311.0
-[^9]: SR 935.61
-[^10]: GS 25, 723
+[^4]: BGS 161.1
+[^5]: SR 312.1
+[^6]: SR 312.0
+[^7]: SR 312.1
+[^8]: BGS 611.1
+[^9]: BGS 161.76
+[^10]: BGS 153.53
+[^11]: SR 311.0
+[^12]: SR 935.61
+[^13]: GS 25, 723
