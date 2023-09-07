@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "155.11"
 title: "Verordnung über die Vergütungen während der Ausbildung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/231566/de"
+version: "2023-09-08"
+source: "https://www.lexfind.ch/tolv/252227/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3031"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Vergütungen während der Ausbildung
-Vom 24. März 2009 (Stand 1. Januar 2021)
+Vom 24. März 2009 (Stand 8. September 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 11 Abs. 4 des Dekrets zum Personalgesetz (Personaldekret)
 vom 8. Juni 20001),
@@ -74,8 +74,12 @@ sind Praktika notwendig, wenn eine Advokatsprüfung angestrebt wird. Ausbildung 
 § 4
 Familiäre Verpflichtungen
 1
-Entschliesst sich jemand mit familiären Verpflichtungen zu einem Ausbildungsverhältnis, so kann ihm die Anstellungsbehörde, für Lehrpersonen die
-Bildungs-, Kultur- und Sportdirektion, eine von den obgenannten Beträgen abweichende Vergütung gewähren.
+Entschliesst sich jemand mit familiären Verpflichtungen zu einem Ausbildungsverhältnis, so kann ihr bzw. ihm die Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, eine zusätzliche Vergütung von
+monatlich maximal CHF 500.– gewähren. *
+2
+Kommt das Ausbildungsverhältnis im Rahmen einer Zweitausbildung gemäss
+§ 4a zustande, so kann eine zusätzliche Vergütung nur gewährt werden, wenn
+das Pensum maximal 60 % beträgt. *
 § 4a *
 Personen in Zweitausbildung
 1
@@ -93,13 +97,6 @@ entsprechend den Bestimmungen für Weiterbildungen abgeschlossen werden.
 13. Monatslohn
 1
 Der 13. Monatslohn wird gemäss § 20 und 21 des Personaldekrets ausgerichtet.
-§ 6
-Lehrmittel und Schulungskosten in der Berufslehre *
-1
-Der Lehrbetrieb übernimmt die Kosten für die obligatorischen Lehrmittel der
-Lehranstalten. Er trägt die Schulungs- und Kurskosten der entsprechenden
-Lehranstalten, falls vertraglich nichts anderes festgelegt wurde. Bei angeordneten Änderungen des Einsatzorts leistet er Beiträge an die Reise, Verpflegung
-und Unterkunft.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -109,11 +106,25 @@ GS 36.1044
 
 3
 
+§ 6
+Lehrmittel und Schulungskosten in der Berufslehre *
+1
+Der Lehrbetrieb übernimmt die Kosten für die obligatorischen Lehrmittel der
+Lehranstalten. Er trägt die Schulungs- und Kurskosten der entsprechenden
+Lehranstalten, falls vertraglich nichts anderes festgelegt wurde. Bei angeordneten Änderungen des Einsatzorts leistet er Beiträge an die Reise, Verpflegung
+und Unterkunft.
+2
 Die in Ausbildung Stehenden tragen die Kosten für Arbeits- und Schulwege.
 Sie sind ihrem Lehrbetrieb für gewährte Unterkunft und Verpflegung entschädigungspflichtig. Abweichende Regelungen bei einem Schulort ausserhalb der
 Region sind individuell zu verabreden.
+§ 6a *
+Umweltschutzabonnement für Lernende
+1
+Lernende in der Grundbildung haben unabhängig ihres Alters Anspruch auf
+Erstattung des Jahresumweltschutzabonnements (U-Abo) des Tarifverbunds
+Nordwestschweiz im Wert des U-Abos für die Jugend.
 2
-
+Die Richtlinie regelt die Einzelheiten.
 § 7*
 Sozialzulagen
 1
@@ -130,6 +141,18 @@ Die Lohnansprüche während der Einsätze im Rahmen von Öffentlichkeitsdiensten
 Lohnansprüche infolge Mutterschaft, Vaterschaft und Adoption
 1
 Die Ansprüche im Rahmen von Mutterschaft, Vaterschaft und Adoption richten sich nach der Verordnung vom 11. Januar 20113) über den Elternurlaub.
+
+2) SGS 153.17
+3) SGS 153.13
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1044
+
+155.11
+
+4
+
 § 11
 Lohnansprüche bei Krankheit oder Unfall
 1
@@ -148,17 +171,6 @@ beizutreten.
 
 …
 
-2) SGS 153.17
-3) SGS 153.13
-4) SGS 153.12
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.1044
-
-155.11
-
-4
 § 15 *
 
 …
@@ -166,12 +178,13 @@ GS 36.1044
 § 16
 Aufhebung bestehenden Rechts
 1
-Die Verordnung vom 22. Mai 2001 5) über die Vergütung während der Ausbildung wird aufgehoben.
+Die Verordnung vom 22. Mai 20015) über die Vergütung während der Ausbildung wird aufgehoben.
 § 17
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2009 in Kraft.
 
+4) SGS 153.12
 5) GS 34.118
 
 * Änderungstabellen am Schluss des Erlasses
@@ -182,8 +195,8 @@ GS 36.1044
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -323,6 +336,36 @@ Inhalt geändert
 
 GS 2020.087
 
+29.08.2023
+
+08.09.2023
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2023.060
+
+29.08.2023
+
+08.09.2023
+
+§ 4 Abs. 2
+
+eingefügt
+
+GS 2023.060
+
+29.08.2023
+
+08.09.2023
+
+§ 6a
+
+eingefügt
+
+GS 2023.060
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1044
@@ -331,10 +374,10 @@ GS 36.1044
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -382,6 +425,26 @@ eingefügt
 
 GS 37.637
 
+§ 4 Abs. 1
+
+29.08.2023
+
+08.09.2023
+
+geändert
+
+GS 2023.060
+
+§ 4 Abs. 2
+
+29.08.2023
+
+08.09.2023
+
+eingefügt
+
+GS 2023.060
+
 § 4a
 
 20.09.2011
@@ -421,6 +484,16 @@ GS 2020.087
 Titel geändert
 
 GS 37.637
+
+§ 6a
+
+29.08.2023
+
+08.09.2023
+
+eingefügt
+
+GS 2023.060
 
 §7
 
