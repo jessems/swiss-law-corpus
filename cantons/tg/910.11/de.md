@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "910.11"
 title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227466/de"
+version: "2023-09-09"
+source: "https://www.lexfind.ch/tolv/237413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17801"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 910.11
 
 Landwirtschaftsverordnung * (LwV)
-vom 10. April 2001 (Stand 1. Januar 2023)
+vom 10. April 2001 (Stand 9. September 2023)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -133,13 +133,12 @@ bedroht sind. *
 3
 
 910.11
-§ 18
 
 LwV
 
+§ 18
 Schadorganismen und Wirtspflanzen *
-
-Der Pflanzenschutzdienst kann weitere, im Bundesrecht nicht geregelte Schadorganismen und Wirtspflanzen bezeichnen, die zu überwachen oder zu bekämpfen
+1 Der Pflanzenschutzdienst kann weitere, im Bundesrecht nicht geregelte Schadorganismen und Wirtspflanzen bezeichnen, die zu überwachen oder zu bekämpfen
 sind. *
 2 Für die Kontrolle und für die Überwachung oder Bekämpfung der Quarantäneorganismen, geregelten Nicht-Quarantäneorganismen, potenziellen Quarantäneorganismen und weiteren Schadorganismen sowie deren Wirtspflanzen sind zuständig: *
 1. * die Bewirtschaftenden für ihre Kulturen
@@ -150,8 +149,6 @@ Gemeindestrassen
 für ihre Grundstücke im Siedlungsgebiet
 4.
 die nebenamtlichen Kontrolleure und Kontrolleurinnen für die landwirtschaftlichen und gartenbaulichen Kulturen sowie für das übrige Gebiet
-1
-
 § 18a * Überwachung und Bekämpfung des Feuerbrandes
 1 Der Anbau und das Anpflanzen der in Anhang 4 zu dieser Verordnung genannten
 Wirtspflanzen des Feuerbrandes sind im gesamten Kantonsgebiet verboten.
@@ -316,18 +313,14 @@ SR 916.140
 7
 
 910.11
-§ 32 *
 
 LwV
 
+§ 32 *
 Rebbaukataster
-
-Die Fachstelle führt im Auftrag des Landwirtschaftsamtes den Rebbaukataster.
-Flächen werden aus dem Kataster gelöscht, wenn sie seit mehr als zehn Jahren
+1 Die Fachstelle führt im Auftrag des Landwirtschaftsamtes den Rebbaukataster.
+2 Flächen werden aus dem Kataster gelöscht, wenn sie seit mehr als zehn Jahren
 nicht mehr bestockt sind. *
-1
-2
-
 § 33
 Neuanpflanzungen *
 1 Neuanpflanzungen von Reben für die Weinerzeugung auf einer Fläche von mindestens 100 m² bedürfen einer Bewilligung. Gesuche um Erteilung einer Bewilligung
@@ -521,8 +514,25 @@ anhört.
 6.3. Investitionskredite und Betriebshilfe
 § 38
 Vollzugsübertragung
-1 Der Vollzug der bundesrechtlichen Bestimmungen über die Gewährung von Investitionskrediten und Betriebshilfedarlehen wird der Genossenschaft für landwirtschaftliche Investitionskredite und Betriebshilfe (GLIB) übertragen.
+1 Der Vollzug der Bestimmungen über die Gewährung von Investitionskrediten und
+Betriebshilfedarlehen gemäss der Verordnung über die Strukturverbesserungen in
+der Landwirtschaft (Strukturverbesserungsverordnung, SVV)1) und der Verordnung
+über die sozialen Begleitmassnahmen in der Landwirtschaft (SBMV) 2) wird der Genossenschaft für landwirtschaftliche Investitionskredite und Betriebshilfe (GLIB)
+übertragen. *
 2 Das Departement beaufsichtigt den Vollzug und kann Weisungen erteilen.
+
+1)
+2)
+
+12
+
+SR 913.1
+SR 914.11
+
+LwV
+
+910.11
+
 § 39
 Leistungsvereinbarung
 1 Das Departement schliesst mit der GLIB eine Leistungsvereinbarung ab.
@@ -530,17 +540,7 @@ Leistungsvereinbarung
 § 40
 Kantonsvertretung
 1 Dem Kanton ist im Vorstand der GLIB eine angemessene Vertretung einzuräumen.
-
-12
-
-910.11
-
-LwV
-
-2
-
-Der Regierungsrat bezeichnet die den Kanton vertretenden Personen.
-
+2 Der Regierungsrat bezeichnet die den Kanton vertretenden Personen.
 § 41
 Genehmigungs- und Mitteilungspflicht
 1 Die Statuten der GLIB bedürfen der Genehmigung durch den Regierungsrat.
@@ -551,24 +551,33 @@ Personelles
 Haftung
 1 Die Haftung der GLIB sowie die Verantwortlichkeit ihrer Organe und Angestellten
 richten sich nach dem Gesetz über die Verantwortlichkeit (Verantwortlichkeitsgesetz)1).
+§ 43a * Betriebshilfe
+1 Bewirtschaftenden von landwirtschaftlichen Betrieben können Betriebshilfedarlehen im Betrag von Fr. 20'000 bis Fr. 200'000 gewährt werden.
 
 7. Schlussbestimmungen
 § 44 *
 Übergangsbestimmung
 1 Weine aus bis und mit im Jahr 2013 geernteten Trauben dürfen nach dem bisherigen Recht erzeugt und vermarktet werden. *
 2 Sie dürfen noch bis zur Erschöpfung der Bestände an die Konsumenten und Konsumentinnen abgegeben werden.
+
+1)
+
+RB 170.3
+
+13
+
+910.11
+
+LwV
+
 § 44a * Übergangsbestimmung zur Änderung von Anhang 2
 1 Mit der Zusatzbezeichnung «Diessenhofen» zur kontrollierten Ursprungsbezeichnung Thurgau dürfen auch Weine vermarktet und verkauft werden, die aus bis und
 mit im Jahr 2024 geernteten Trauben aus Gailingen hergestellt werden.
 § 45
 
-1)
+14
 
 …
-
-RB 170.3
-
-13
 
 910.11
 
@@ -620,8 +629,6 @@ Titel 3.
 § 26 Abs. 1
 § 28 Abs. 1
 § 28 Abs. 2
-
-14
 
 Beschluss
 10.04.2001
@@ -807,10 +814,9 @@ ABl. 50/2020
 ABl. 50/2020
 ABl. 26/2019
 
+15
+
 910.11
-
-LwV
-
 Element
 § 28 Abs. 3
 Titel 6.1.
@@ -858,6 +864,10 @@ Titel 6.1.
 5.
 § 36abis Abs. 1,
 6.
+
+16
+
+LwV
 
 Beschluss
 25.06.2019
@@ -1047,8 +1057,6 @@ eingefügt
 
 ABl. 26/2019
 
-15
-
 910.11
 
 LwV
@@ -1093,11 +1101,12 @@ Element
 § 37
 § 37 Abs. 1
 § 37 Abs. 2
+§ 38 Abs. 1
 § 43
+§ 43a
 § 44
 § 44 Abs. 1
 § 44a
-Anhang 1
 
 Beschluss
 25.06.2019
@@ -1148,11 +1157,12 @@ ABl. 26/2019
 22.06.2010
 25.06.2019
 25.06.2019
+05.09.2023
 09.12.2003
+05.09.2023
 22.06.2010
 23.09.2014
 08.12.2020
-23.09.2014
 
 01.01.2008
 01.07.2010
@@ -1191,11 +1201,56 @@ ABl. 26/2019
 01.07.2010
 01.07.2019
 01.07.2019
+09.09.2023
 01.06.2004
+09.09.2023
 01.07.2010
 01.10.2014
 12.12.2020
-01.10.2014
+
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 
 ABl. 50/2007
 ABl. 25/2010
@@ -1234,78 +1289,35 @@ ABl. 25/2010
 ABl. 25/2010
 ABl. 26/2019
 ABl. 26/2019
+ABl. 36/2023
 ABl. 50/2003
+ABl. 36/2023
 ABl. 25/2010
 ABl. 39/2014
 ABl. 50/2020
-ABl. 39/2014
 
-Anhang 1
-
-25.06.2019
-
-01.07.2019
-
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Name und Inhalt
-geändert
-aufgehoben
-
-16
-
-ABl. 26/2019
+17
 
 910.11
 
 LwV
 
 Element
-Anhang 2
+Anhang 1
 
 Beschluss
 23.09.2014
 
 Inkrafttreten
+01.10.2014
+
+Anhang 1
+Anhang 2
+
+25.06.2019
+23.09.2014
+
+01.07.2019
 01.10.2014
 
 Anhang 2
@@ -1338,7 +1350,12 @@ Anhang 5
 12.12.2020
 12.12.2020
 
+18
+
 Änderung
+Name und Inhalt
+geändert
+aufgehoben
 Name und Inhalt
 geändert
 Inhalt geändert
@@ -1355,6 +1372,8 @@ geändert
 Amtsblatt
 ABl. 39/2014
 ABl. 26/2019
+ABl. 39/2014
+ABl. 26/2019
 ABl. 50/2020
 ABl. 43/2022
 ABl. 26/2019
@@ -1362,8 +1381,6 @@ ABl. 50/2020
 ABl. 43/2022
 ABl. 50/2020
 ABl. 50/2020
-
-17
 
 910.11
 
