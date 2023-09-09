@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "164"
 title: "Gesetz über die elektronische Geschäftsabwicklung und Kommunikation"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/231857/de"
+version: "2023-09-10"
+source: "https://www.lexfind.ch/tolv/232227/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33751"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die elektronische Geschäftsabwicklung und
 Kommunikation (E-Government-Gesetz, E-GovG)
-Vom 10. September 2020 (Stand 1. Januar 2022)
+Vom 10. September 2020 (Stand 10. September 2023)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1 und § 81 Abs. 1 Bst. c der Verfassung des Kantons
 Basel-Landschaft vom 17. Mai 19841),
@@ -98,7 +98,7 @@ Elektronische Zahlung und Rechnungsstellung
 Die Behörden stellen zur Verfügung:
 a.
 im Rahmen von Behördengängen ein elektronisches Zahlungsverfahren;
-
+b. * die elektronische Rechnungsstellung durch sie und an sie.
 3) SGS 100
 4) SGS 175
 
@@ -109,6 +109,10 @@ GS 2021.115
 3
 
 164
+
+Der Regierungsrat legt fest, unter welchen Kriterien Rechnungen elektronisch
+einzureichen sind, und bestimmt die Ausnahmen. *
+2
 
 § 6
 Elektronische Formulare
@@ -157,10 +161,6 @@ Kosten
 Die ordentliche Nutzung der Online-Service-Plattform ist für die Benutzerinnen und Benutzer kostenlos.
 2
 Die Zugangskosten, insbesondere für Telekommunikation und Authentifizierungsmittel, tragen die Benutzerinnen und Benutzer.
-3
-Verlangen Benutzerinnen oder Benutzer über die ordentliche Nutzung der
-Online-Service-Plattform hinausgehende Leistungen, können ihnen diese in
-Rechnung gestellt werden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.115
@@ -169,8 +169,12 @@ GS 2021.115
 
 164
 
-Der Regierungsrat kann Vorteile finanzieller Natur vorsehen, um die Benutzung der Online-Service-Plattform zu fördern.
+Verlangen Benutzerinnen oder Benutzer über die ordentliche Nutzung der
+Online-Service-Plattform hinausgehende Leistungen, können ihnen diese in
+Rechnung gestellt werden.
 4
+Der Regierungsrat kann Vorteile finanzieller Natur vorsehen, um die Benutzung der Online-Service-Plattform zu fördern.
+3
 
 2.4 Datenschutz
 § 14
@@ -251,6 +255,36 @@ Erstfassung
 
 GS 2021.115
 
+10.09.2020
+
+10.09.2023
+
+§ 5 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2023.058
+
+10.09.2020
+
+10.09.2023
+
+§ 5 Abs. 2
+
+eingefügt
+
+GS 2023.058
+
+10.09.2020
+
+10.09.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.058
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.115
@@ -279,6 +313,36 @@ Erlass
 Erstfassung
 
 GS 2021.115
+
+§ 5 Abs. 1, lit. b.
+
+10.09.2020
+
+10.09.2023
+
+eingefügt
+
+GS 2023.058
+
+§ 5 Abs. 2
+
+10.09.2020
+
+10.09.2023
+
+eingefügt
+
+GS 2023.058
+
+Anhang 1
+
+10.09.2020
+
+10.09.2023
+
+Inhalt geändert
+
+GS 2023.058
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -317,6 +381,12 @@ Datum
 
 GS-Nr.
 
+29.08.2023 2023.058
+
 In Kraft seit Bemerkungen
+10.09.2023 RRB Nr. 2023-1125 vom 29. August 2023:
+
+Inkraftsetzung von § 5 Abs. 1 Bst. b und
+Abs. 2
 
 1/1
