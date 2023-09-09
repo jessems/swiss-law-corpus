@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "164.11"
 title: "Verordnung zum Gesetz über die elektronische Geschäftsabwicklung und Kommunikation"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/222449/de"
+version: "2023-09-10"
+source: "https://www.lexfind.ch/tolv/232226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33752"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über die elektronische Geschäftsabwicklung
 und Kommunikation (E-Government-Verordnung, Vo EGovG)
-Vom 14. Dezember 2021 (Stand 1. Januar 2022)
+Vom 14. Dezember 2021 (Stand 10. September 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das Gesetz über die elektronische Geschäftsabwicklung
@@ -139,7 +139,7 @@ Integrität;
 d.
 Nachvollziehbarkeit.
 
-3 Nutzung der Online-Service-Plattform
+3 Elektronische Geschäftsabwicklung und Kommunikation *
 § 9
 Elektronischer Datenaustausch
 1
@@ -149,14 +149,18 @@ Dokumenten im Rahmen von Behördengängen festschreiben, welche der anerkannten 
 Jede Behörde verfügt über eine E-Mail-Adresse und ein elektronisches Konto
 bei den vom Kanton anerkannten Zustellplattformen, über die Benutzerinnen
 und Benutzer mit der Behörde elektronisch kommunizieren können.
-§ 10
-Elektronische Formulare der Behörden
+§ 9a *
+Elektronische Rechnungsstellung
 1
-Sieht eine Behörde der kantonalen Verwaltung für die Inanspruchnahme einer Leistung die Verwendung von Formularen vor, so hat sie diese elektronisch
-über die Online-Service-Plattform zur Verfügung zu stellen.
+Vertragsparteien des Kantons haben ihre Rechnungen als strukturierte Daten
+einzureichen, wenn sie mindestens 1 der nachfolgenden Kriterien erfüllen:
+a.
+Sie bieten die Einreichung strukturierter Daten bereits an.
+b.
+Sie stellen den kantonalen Behörden insgesamt mehr als 100 Rechnungen pro Jahr zu.
 2
-Elektronische Formulare können auch über spezifische Informatiklösungen
-zur Verfügung gestellt werden, für die eine Genehmigung des ITO-Rats vorliegt.
+Die Finanzverwaltung kann Ausnahmen von Abs. 1 Bst. b gewähren, wenn
+die Einreichung strukturierter Daten für die Vertragspartei mit unverhältnismässigem Aufwand verbunden ist.
 
 6) SGS 140.51
 
@@ -167,6 +171,18 @@ GS 2021.116
 4
 
 164.11
+
+Die Finanzverwaltung regelt die weiteren Modalitäten, nach denen Vertragsparteien ihre Rechnungen dem Kanton elektronisch einreichen.
+3
+
+§ 10
+Elektronische Formulare der Behörden
+1
+Sieht eine Behörde der kantonalen Verwaltung für die Inanspruchnahme einer Leistung die Verwendung von Formularen vor, so hat sie diese elektronisch
+über die Online-Service-Plattform zur Verfügung zu stellen.
+2
+Elektronische Formulare können auch über spezifische Informatiklösungen
+zur Verfügung gestellt werden, für die eine Genehmigung des ITO-Rats vorliegt.
 
 4 Datenschutz
 § 11
@@ -196,8 +212,8 @@ GS 2021.116
 
 5
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -216,6 +232,26 @@ Erlass
 Erstfassung
 
 GS 2021.116
+
+29.08.2023
+
+10.09.2023
+
+Titel 3
+
+geändert
+
+GS 2023.059
+
+29.08.2023
+
+10.09.2023
+
+§ 9a
+
+eingefügt
+
+GS 2023.059
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -228,7 +264,7 @@ GS 2021.116
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -245,6 +281,26 @@ Erlass
 Erstfassung
 
 GS 2021.116
+
+Titel 3
+
+29.08.2023
+
+10.09.2023
+
+geändert
+
+GS 2023.059
+
+§ 9a
+
+29.08.2023
+
+10.09.2023
+
+eingefügt
+
+GS 2023.059
 
 * Änderungstabellen am Schluss des Erlasses
 
