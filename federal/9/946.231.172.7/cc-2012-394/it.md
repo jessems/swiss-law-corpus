@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2023-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20230803/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20230803-it-xml-2.xml"
+version: "2023-09-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20230911/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20230911-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Siria
 
-dell’8 giugno 2012 (Stato 3 agosto 2023)
+dell’8 giugno 2012 (Stato 11 settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -894,7 +894,7 @@ Allegato 10
 [^17]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
 [^18]: Introdotto dal n. I dell’O del 16 ott. 2019 (RU 2019 3429). Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
 [^19]: Introdotto dal n. I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
-[^20]: Introdotto dal n. I dell’O del 10 mar. 2023, in vigore dal 10 mar. 2023 alle 18.00 all’11 set. 2023 (RU 2023 118).
+[^20]: Introdotto dal n. I dell’O del 10 mar. 2023, in vigore dal 10 mar. 2023 alle 18.00 all’11 set. 2023, prolungato fino all’11 mar. 2024 (RU 2023 118, 476).
 [^21]: Introdotta dal n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
 [^22]: Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
 [^23]: Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
