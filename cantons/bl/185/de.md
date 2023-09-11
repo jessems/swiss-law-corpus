@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/185/versions/3501/show_as_json"
+version: "2023-09-12"
+source: "https://bl.clex.ch/api/de/texts_of_law/185/versions/3720/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2942"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzausgleichsgesetz
 
 (FAG)
 
-Vom 25.06.2009 (Stand 01.01.2023)
+Vom 25.06.2009 (Stand 12.09.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -210,6 +210,12 @@ beschliesst:[^2]
 
 <sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der gewichteten Anzahl hochbetagter Einwohner und Einwohnerinnen sowie nach deren wirtschaftlichen Verhältnissen. Der Regierungsrat regelt die Einzelheiten. \*
 
+###### § 15d \* Leistungen der Einwohnergemeinden, Ausfallentschädigung Kinderbetreuung Covid-19
+
+<sup>1</sup> Zur anteilmässigen Kompensation der durch Kanton und Bund vorgeleisteten Ausfallentschädigung Kinderbetreuung Covid-19 leisten die Einwohnergemeinden dem Kanton im Jahr 2020 einmalig CHF 1'604'192.–.
+
+<sup>2</sup> Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
+
 # 5 Schlussbestimmungen
 
 ###### § 16 Änderung des Gesetzes über den öffentlichen Verkehr
@@ -270,7 +276,7 @@ GS 36.1176
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/14730)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/17884)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -356,6 +362,8 @@ GS 36.1176
 | 15.09.2022 | 01.01.2023 | § 15a<sup>bis</sup> | eingefügt | GS 2022.115 |
 | 15.09.2022 | 01.01.2023 | § 21a | eingefügt | GS 2022.115 |
 | 15.09.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.115 |
+| 30.03.2023 | 12.09.2023 | § 15d | eingefügt | GS 2023.064 |
+| 30.03.2023 | 12.09.2023 | Anhang 1 | Inhalt geändert | GS 2023.064 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -427,6 +435,7 @@ GS 36.1176
 | § 15c | 28.01.2016 | 01.01.2016 | eingefügt | GS 2016.003 |
 | § 15c Abs. 1<sup>bis</sup> | 04.03.2018 | 05.03.2018 | eingefügt | GS 2018.057 |
 | § 15c Abs. 2 | 15.06.2017 | 01.01.2018 | geändert | GS 2017.046 |
+| § 15d | 30.03.2023 | 12.09.2023 | eingefügt | GS 2023.064 |
 | Titel 6 | 30.06.2022 | 01.01.2023 | eingefügt | GS 2022.075 |
 | § 21 | 24.09.2015 | 01.01.2016 | eingefügt | GS 2015.081 |
 | § 21a | 15.09.2022 | 01.01.2023 | eingefügt | GS 2022.115 |
@@ -441,6 +450,7 @@ GS 36.1176
 | Anhang 1 | 16.12.2020 | 01.01.2022 | Inhalt geändert | GS 2021.077 |
 | Anhang 1 | 30.06.2022 | 01.01.2023 | Inhalt geändert | GS 2022.075 |
 | Anhang 1 | 15.09.2022 | 01.01.2023 | Inhalt geändert | GS 2022.115 |
+| Anhang 1 | 30.03.2023 | 12.09.2023 | Inhalt geändert | GS 2023.064 |
 
 [^1]: SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 27. August 2009.
