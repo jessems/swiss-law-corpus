@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/734"
 title: "Ordonnance du 10 novembre 2021 sur le système d’entrée et de sortie (OEES)"
 short: "OEES"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2021-734-20230901-fr-xml-3.xml"
+version: "2023-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20230913/fr/xml/fedlex-data-admin-ch-eli-cc-2021-734-20230913-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système d’entrée et de sortie
 
 (OEES)
 
-du 10 novembre 2021 (État le 1<sup>er</sup> septembre 2023)
+du 10 novembre 2021 (État le 13 septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -84,7 +84,7 @@ La consultation de l’EES aux fins de l’examen des demandes de visas et des d
 
 <sup>1</sup> S’il ressort de la consultation de l’EES aux fins de vérification de l’identité d’un ressortissant d’un État tiers visée à l’art. 5 qu’aucun dossier individuel EES n’a encore été créé, le service qui consulte le système peut en créer un.
 
-<sup>2</sup> S’il ressort de la consultation que la date d’entrée dans l’espace Schengen, la date de sortie de cet espace ou le refus d’entrée n’ont pas été saisis dans l’EES, le service qui consulte le système peut les y saisir.
+<sup>2</sup> S’il ressort de la consultation que la date d’entrée dans l’espace Schengen, la date de sortie de cet espace ou le refus d’entrée n’ont pas été saisis dans l’EES, le service qui consulte le système peut les y saisir.[^5]
 
 <sup>3</sup> S’il ressort de la consultation que des données relatives à l’intéressé ont déjà été saisies dans l’EES, le service qui consulte le système peut les mettre à jour.
 
@@ -104,7 +104,7 @@ La consultation de l’EES aux fins de l’examen des demandes de visas et des d
 
 <sup>1</sup>
 
-Les services suivants du SEM peuvent accéder à la liste générée par le mécanisme d’information visé à l’art. 12 du règlement (UE) 2017/2226<sup>[^5]</sup> et contenant les données des ressortissants d’États tiers identifiés comme ayant dépassé la durée maximale du séjour autorisé dans l’espace Schengen:
+Les services suivants du SEM peuvent accéder à la liste générée par le mécanisme d’information visé à l’art. 12 du règlement (UE) 2017/2226<sup>[^6]</sup> et contenant les données des ressortissants d’États tiers identifiés comme ayant dépassé la durée maximale du séjour autorisé dans l’espace Schengen:
 
 - a. le Domaine de direction Planification et ressources, pour établir des statistiques;
 - b. le Domaine de direction Immigration et intégration, pour accomplir ses tâches dans les domaines des visas, des documents de voyage et de l’identification.
@@ -134,8 +134,8 @@ Dans le cadre de leurs tâches légales, les services suivants des autorités f�
   - 7. le domaine Service des étrangers;
 - c.
   auprès du Ministère public de la Confédération:
-  - 1. le Service de l’exécution des jugements: pour exécuter les décisions des autorités pénales de la Confédération, dans la mesure où elle ne relève pas des cantons, notamment en application de l’art. 82, al. 1, de l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative<sup>[^6]</sup>,
-  - 2. les divisions Protection de l’État et organisations criminelles, Criminalité économique, Entraide judiciaire, Terrorisme, Droit pénal international et Cybercriminalité établies à Berne et dans les succursales de Lausanne, de Lugano et de Zurich qui sont chargées de conduire les procédures: pour mener les investigations et dresser les actes d’accusation concernant les infractions qui relèvent de la juridiction fédérale en vertu des art. 23 et 24 du code de procédure pénale<sup>[^7]</sup> ou de lois fédérales spéciales.
+  - 1. le Service de l’exécution des jugements: pour exécuter les décisions des autorités pénales de la Confédération, dans la mesure où elle ne relève pas des cantons, notamment en application de l’art. 82, al. 1, de l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative<sup>[^7]</sup>,
+  - 2. les divisions Protection de l’État et organisations criminelles, Criminalité économique, Entraide judiciaire, Terrorisme, Droit pénal international et Cybercriminalité établies à Berne et dans les succursales de Lausanne, de Lugano et de Zurich qui sont chargées de conduire les procédures: pour mener les investigations et dresser les actes d’accusation concernant les infractions qui relèvent de la juridiction fédérale en vertu des art. 23 et 24 du code de procédure pénale<sup>[^8]</sup> ou de lois fédérales spéciales.
 
 <sup>2</sup> Dans le cadre de leurs tâches légales, les autorités cantonales de police et de poursuite pénale visées à l’art. 103*c*, al. 4, let. d, LEI peuvent demander des données de l’EES à la CEA fedpol pour prévenir et détecter les infractions terroristes ou d’autres infractions pénales graves, et enquêter en la matière.
 
@@ -158,7 +158,7 @@ Les données demandées s’obtiennent à condition:
 
 <sup>2</sup> La CEA fedpol vérifie si les conditions requises sont remplies avant de communiquer les données.
 
-<sup>3</sup> L’obtention de données aux fins d’identification d’une personne inconnue visée à l’al. 1, let. a, ch. 2, présuppose en outre que les services habilités aient consulté au préalable le système automatique d’identification des empreintes digitales (AFIS) conformément à l’ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques<sup>[^8]</sup>.
+<sup>3</sup> L’obtention de données aux fins d’identification d’une personne inconnue visée à l’al. 1, let. a, ch. 2, présuppose en outre que les services habilités aient consulté au préalable le système automatique d’identification des empreintes digitales (AFIS) conformément à l’ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques<sup>[^9]</sup>.
 
 <sup>4</sup>
 
@@ -207,26 +207,26 @@ Le SEM rectifie, complète ou efface, sur demande, les données des ressortissan
 
 ###### Art. 18 Droit de la personne à accéder aux données qui la concernent
 
-<sup>1</sup> Le droit d’accès est soumis aux dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^9].[^10]
+<sup>1</sup> Le droit d’accès est soumis aux dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^10].[^11]
 
 <sup>2</sup> Le SEM traite les demandes d’accès.
 
 ###### Art. 19 Droit de la personne à faire rectifier, compléter ou effacer les données qui la concernent (art. 103f, let. d, LEI)
 
-<sup>1</sup> La procédure relative à l’exercice du droit à faire rectifier, compléter ou effacer les données de l’EES est régie par l’art. 52 du règlement (UE) 2017/2226<sup>[^11]</sup>.
+<sup>1</sup> La procédure relative à l’exercice du droit à faire rectifier, compléter ou effacer les données de l’EES est régie par l’art. 52 du règlement (UE) 2017/2226<sup>[^12]</sup>.
 
 <sup>2</sup> Le SEM traite les demandes visant à faire rectifier, compléter ou effacer les données.
 
 ###### Art. 20 Sécurité des données (art. 103f, let. e, LEI)
 
-<sup>1</sup> S’agissant des services habilités, la sécurité des données est régie par l’art. 43 du règlement (UE) 2017/2226<sup>[^12]</sup>. Ils prennent les mesures requises pour assurer la sécurité des données.
+<sup>1</sup> S’agissant des services habilités, la sécurité des données est régie par l’art. 43 du règlement (UE) 2017/2226<sup>[^13]</sup>. Ils prennent les mesures requises pour assurer la sécurité des données.
 
 <sup>2</sup>
 
 S’agissant des autorités fédérales, la sécurité des données est régie en outre par:
 
-- a.[^13] l’ordonnance du 31 août 2022 sur la protection des données[^14];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques<sup>[^15]</sup>.
+- a.[^14] l’ordonnance du 31 août 2022 sur la protection des données[^15];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques<sup>[^16]</sup>.
 
 ###### Art. 21 Statistiques
 
@@ -238,7 +238,7 @@ S’agissant des autorités fédérales, la sécurité des données est régie e
 
 ###### Art. 22 Responsabilité du traitement des données (art. 103f, let. g, LEI)
 
-Le SEM est l’autorité nationale au sens de l’art. 39, par. 1, du règlement (UE) 2017/2226<sup>[^16]</sup>. Il est chargé de remplir les tâches définies dans ce paragraphe.
+Le SEM est l’autorité nationale au sens de l’art. 39, par. 1, du règlement (UE) 2017/2226<sup>[^17]</sup>. Il est chargé de remplir les tâches définies dans ce paragraphe.
 
 ###### Art. 23 Surveillance du traitement des données (art. 103f, let. f, LEI)
 
@@ -246,7 +246,7 @@ Le SEM est l’autorité nationale au sens de l’art. 39, par. 1, du règlement
 
 <sup>2</sup> Dans l’exercice de ses tâches, le PFPDT collabore avec le Contrôleur européen de la protection des données; il est le point de contact national de ce dernier.
 
-<sup>3</sup> Le PFPDT est l’autorité de contrôle nationale au sens de l’art. 55, par. 2, du règlement (UE) 2017/2226<sup>[^17]</sup>. Il est chargé de remplir les tâches définies dans ce paragraphe.
+<sup>3</sup> Le PFPDT est l’autorité de contrôle nationale au sens de l’art. 55, par. 2, du règlement (UE) 2017/2226<sup>[^18]</sup>. Il est chargé de remplir les tâches définies dans ce paragraphe.
 
 # Section 7 Entrée en vigueur
 
@@ -262,12 +262,12 @@ Annexe 1
 
 Les accords d’association à Schengen comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^18]</sup>;
-- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs<sup>[^19]</sup>;
-- c. Arrangement du 22 septembre 2011 entre l’Union Européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission Européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen<sup>[^20]</sup>;
-- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège<sup>[^21]</sup>;
-- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne<sup>[^22]</sup>;
-- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^23]</sup>.
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^19]</sup>;
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs<sup>[^20]</sup>;
+- c. Arrangement du 22 septembre 2011 entre l’Union Européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission Européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen<sup>[^21]</sup>;
+- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège<sup>[^22]</sup>;
+- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne<sup>[^23]</sup>;
+- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen<sup>[^24]</sup>.
 
 Annexe 2
 
@@ -323,7 +323,7 @@ Services habilités:
 | Date et heure d’entrée | A | B | A | A | B | B | B | B | B | B |
 | Point de passage frontalier lors de l’entrée | A | B | A | A | B | B | B | B | B | B |
 | Autorité compétente | A | B | A | A | B | B | B | B | B | B |
-| Membres de la famille d’un ressortissant d’États tiers au sens de l’art. 2, par. 3, let. b, du règlement (UE) 2017/2226[^24] (oui/non) | A | A | A | A | A | A | A | A | A | A |
+| Membres de la famille d’un ressortissant d’États tiers au sens de l’art. 2, par. 3, let. b, du règlement (UE) 2017/2226[^25] (oui/non) | A | A | A | A | A | A | A | A | A | A |
 | Numéro de la vignette visa | A | A | A | A | A | A | A | A | A | A |
 | Code de l’État de délivrance de la vignette visa | A | A | A | A | A | A | A | A | A | A |
 | Durée de validité du visa: dates de début et d’expiration | A | A | A | A | A | A | A | A | A | A |
@@ -367,23 +367,24 @@ Services habilités:
 [^2]: Règlement (UE) 2017/2226 du Parlement européen et du Conseil du 30 novembre 2017 portant création d’un système d’entrée/de sortie (EES) pour enregistrer les données relatives aux entrées, aux sorties et aux refus d’entrée concernant les ressortissants de pays tiers qui franchissent les frontières extérieures des États membres et portant détermination des conditions d’accès à l’EES à des fins répressives, et modifiant la convention d’application de l’accord de Schengen et les règlements (CE) no 767/2008 et (UE) no 1077/2011, version du JO L 327 du 9.12.2017, p. 20.
 [^3]: RS 142.204
 [^4]: RS 362.0
-[^5]: Cf. note de bas de page relative à l’art. 1, let. a.
-[^6]: RS 142.201
-[^7]: RS 312.0
-[^8]: RS 361.3
-[^9]: RS 235.1
-[^10]: Nouvelle teneur selon l’annexe 2 ch. II 5 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^11]: Cf. note de bas de page relative à l’art. 1, let. a.
+[^5]: Erratum du 13 sept. 2023, ne concerne que le texte italien (RO 2023 508).
+[^6]: Cf. note de bas de page relative à l’art. 1, let. a.
+[^7]: RS 142.201
+[^8]: RS 312.0
+[^9]: RS 361.3
+[^10]: RS 235.1
+[^11]: Nouvelle teneur selon l’annexe 2 ch. II 5 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^12]: Cf. note de bas de page relative à l’art. 1, let. a.
-[^13]: Nouvelle teneur selon l’annexe 2 ch. II 5 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^14]: RS 235.11
-[^15]: RS 120.73
-[^16]: Cf. note de bas de page relative à l’art. 1, let. a.
+[^13]: Cf. note de bas de page relative à l’art. 1, let. a.
+[^14]: Nouvelle teneur selon l’annexe 2 ch. II 5 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^15]: RS 235.11
+[^16]: RS 120.73
 [^17]: Cf. note de bas de page relative à l’art. 1, let. a.
-[^18]: RS 0.362.31
-[^19]: RS 0.362.1
-[^20]: RS 0.362.11
-[^21]: RS 0.362.32
-[^22]: RS 0.362.33
-[^23]: RS 0.362.311
-[^24]: Cf. note de bas de page relative à l’art. 1, let. a.
+[^18]: Cf. note de bas de page relative à l’art. 1, let. a.
+[^19]: RS 0.362.31
+[^20]: RS 0.362.1
+[^21]: RS 0.362.11
+[^22]: RS 0.362.32
+[^23]: RS 0.362.33
+[^24]: RS 0.362.311
+[^25]: Cf. note de bas de page relative à l’art. 1, let. a.

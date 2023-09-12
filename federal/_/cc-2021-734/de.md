@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/734"
 title: "Verordnung vom 10. November 2021 über das Einreise- und Ausreisesystem (EESV)"
 short: "EESV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2021-734-20230901-de-xml-3.xml"
+version: "2023-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20230913/de/xml/fedlex-data-admin-ch-eli-cc-2021-734-20230913-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Einreise- und Ausreisesystem
 
 (EESV)
 
-vom 10. November 2021 (Stand am 1. September 2023)
+vom 10. November 2021 (Stand am 13. September 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -84,7 +84,7 @@ Die Abfrage des EES zur Prüfung von Visumgesuchen und zum Entscheid über solch
 
 <sup>1</sup> Ergibt die Abfrage des EES zur Überprüfung von Drittstaatsangehörigen nach Artikel 5, dass zur betreffenden Person noch kein persönliches EES-Dossier erstellt wurde, so kann die abfragende Stelle ein solches erstellen.
 
-<sup>2</sup> Ergibt die Abfrage, dass zur betreffenden Person der Zeitpunkt der Einreise in den Schengen-Raum oder der Ausreise aus dem Schengen-Raum oder die Einreiseverweigerung im EES nicht erfasst wurde, so kann die abfragende Stelle diesen oder diese erfassen.
+<sup>2</sup> Ergibt die Abfrage, dass zur betreffenden Person der Zeitpunkt der Einreise in den Schengen-Raum oder der Ausreise aus dem Schengen-Raum oder die Einreiseverweigerung im EES nicht erfasst wurde, so kann die abfragende Stelle diesen oder diese erfassen.[^5]
 
 <sup>3</sup> Ergibt die Abfrage, dass zur betreffenden Person bereits Daten im EES erfasst wurden, so kann die abfragende Stelle diese Daten aktualisieren.
 
@@ -104,7 +104,7 @@ Die Abfrage des EES zur Prüfung von Visumgesuchen und zum Entscheid über solch
 
 <sup>1</sup>
 
-Folgende Stellen des SEM können auf die durch den Informationsmechanismus nach Artikel 12 der Verordnung (EU) 2017/2226[^5] generierte Liste von Drittstaatsangehörigen, die die Höchstdauer des zulässigen Aufenthalts im Schengen-Raum überschritten haben, zugreifen:
+Folgende Stellen des SEM können auf die durch den Informationsmechanismus nach Artikel 12 der Verordnung (EU) 2017/2226[^6] generierte Liste von Drittstaatsangehörigen, die die Höchstdauer des zulässigen Aufenthalts im Schengen-Raum überschritten haben, zugreifen:
 
 - a. der Direktionsbereich Planung und Ressourcen: zur Erstellung von Statistiken;
 - b. der Direktionsbereich Zuwanderung und Integration: zur Erfüllung seiner Aufgaben in den Bereichen Visa, Reisedokumente und Identifikation.
@@ -134,8 +134,8 @@ Folgende Stellen des Bundes nach Artikel 103*c* Absatz 4 Buchstaben a–c AIG k�
   - 7. der Bereich Ausländerdienst;
 - c.
   bei der Bundesanwaltschaft:
-  - 1. der Dienst Urteilsvollzug: für den Vollzug der Entscheide der Strafbehörden des Bundes, wenn nicht die Kantone zuständig sind, namentlich in Anwendung von Artikel 82 Absatz 1 der Verordnung vom 24. Oktober 2007[^6] über Zulassung, Aufenthalt und Erwerbstätigkeit,
-  - 2. die verfahrensführenden Abteilungen Staatsschutz und kriminelle Organisationen, Wirtschaftskriminalität, Rechtshilfe, Terrorismus, Völkerstrafrecht und Cyberkriminalität in Bern und in den Zweigstellen in Lausanne, Lugano und Zürich: für die Ermittlung und Anklageerhebung bei Straftaten, die nach den Artikeln 23 und 24 der Strafprozessordnung[^7] oder besonderen Bundesgesetzen der Bundesgerichtsbarkeit unterstehen.
+  - 1. der Dienst Urteilsvollzug: für den Vollzug der Entscheide der Strafbehörden des Bundes, wenn nicht die Kantone zuständig sind, namentlich in Anwendung von Artikel 82 Absatz 1 der Verordnung vom 24. Oktober 2007[^7] über Zulassung, Aufenthalt und Erwerbstätigkeit,
+  - 2. die verfahrensführenden Abteilungen Staatsschutz und kriminelle Organisationen, Wirtschaftskriminalität, Rechtshilfe, Terrorismus, Völkerstrafrecht und Cyberkriminalität in Bern und in den Zweigstellen in Lausanne, Lugano und Zürich: für die Ermittlung und Anklageerhebung bei Straftaten, die nach den Artikeln 23 und 24 der Strafprozessordnung[^8] oder besonderen Bundesgesetzen der Bundesgerichtsbarkeit unterstehen.
 
 <sup>2</sup> Die Polizei- und Strafverfolgungsbehörden der Kantone nach Artikel 103*c* Absatz 4 Buchstabe d AIG können zur Verhütung, Aufdeckung oder Ermittlung terroristischer oder sonstiger schwerer Straftaten im Rahmen ihrer gesetzlichen Aufgaben bei der EAZ fedpol Daten des EES beantragen.
 
@@ -158,7 +158,7 @@ Voraussetzungen für den Erhalt der Daten sind, dass:
 
 <sup>2</sup> Die EAZ fedpol überprüft vor der Datenbekanntgabe, ob die Voraussetzungen erfüllt sind.
 
-<sup>3</sup> Der Erhalt von Daten zur Identifikation von unbekannten Personennach Absatz 1 Buchstabe a Ziffer 2 setzt zusätzlich voraus, dass die zugangsberechtigten Stellen das automatisierte Fingerabdruck-Identifikationssystem (AFIS) nach der Verordnung vom 6. Dezember 2013[^8] über die Bearbeitung biometrischer erkennungsdienstlicher Daten abgefragt haben.
+<sup>3</sup> Der Erhalt von Daten zur Identifikation von unbekannten Personennach Absatz 1 Buchstabe a Ziffer 2 setzt zusätzlich voraus, dass die zugangsberechtigten Stellen das automatisierte Fingerabdruck-Identifikationssystem (AFIS) nach der Verordnung vom 6. Dezember 2013[^9] über die Bearbeitung biometrischer erkennungsdienstlicher Daten abgefragt haben.
 
 <sup>4</sup>
 
@@ -207,26 +207,26 @@ Das SEM berichtigt, ergänzt oder löscht auf Gesuch hin Daten von Drittstaatsan
 
 ###### Art. 18 Recht der betroffenen Personen auf Auskunft über die Daten
 
-<sup>1</sup> Das Auskunftsrecht richtet sich nach dem Datenschutzgesetz vom 25. September 2020[^9].[^10]
+<sup>1</sup> Das Auskunftsrecht richtet sich nach dem Datenschutzgesetz vom 25. September 2020[^10].[^11]
 
 <sup>2</sup> Das SEM bearbeitet die Auskunftsgesuche.
 
 ###### Art. 19 Recht der betroffenen Personen auf Berichtigung, Ergänzung oder Löschung der Daten (Art. 103f Bst. d AIG)
 
-<sup>1</sup> Das Verfahren zur Ausübung des Rechts auf Berichtigung, Ergänzung oder Löschung der Daten im EES richtet sich nach Artikel 52 der Verordnung (EU) 2017/2226[^11].
+<sup>1</sup> Das Verfahren zur Ausübung des Rechts auf Berichtigung, Ergänzung oder Löschung der Daten im EES richtet sich nach Artikel 52 der Verordnung (EU) 2017/2226[^12].
 
 <sup>2</sup> Das SEM bearbeitet die Gesuche zur Berichtigung, Ergänzung oder Löschung der Daten.
 
 ###### Art. 20 Datensicherheit (Art. 103f Bst. e AIG)
 
-<sup>1</sup> Für die zugangsberechtigten Stellen richtet sich die Datensicherheit nach Artikel 43 der Verordnung (EU) 2017/2226[^12]. Sie treffen die erforderlichen Massnahmen zur Gewährleistung der Datensicherheit.
+<sup>1</sup> Für die zugangsberechtigten Stellen richtet sich die Datensicherheit nach Artikel 43 der Verordnung (EU) 2017/2226[^13]. Sie treffen die erforderlichen Massnahmen zur Gewährleistung der Datensicherheit.
 
 <sup>2</sup>
 
 Die Datensicherheit für die Bundesbehörden richtet sich zudem nach:
 
-- a.[^13] der Datenschutzverordnung vom 31. August 2022[^14];
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^15].
+- a.[^14] der Datenschutzverordnung vom 31. August 2022[^15];
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^16].
 
 ###### Art. 21 Statistiken
 
@@ -238,7 +238,7 @@ Die Datensicherheit für die Bundesbehörden richtet sich zudem nach:
 
 ###### Art. 22 Verantwortung für die Datenbearbeitung (Art. 103f Bst. g AIG)
 
-Das SEM ist die nationale Behörde nach Artikel 39 Absatz 1 der Verordnung (EU) 2017/2226[^16]. Es ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
+Das SEM ist die nationale Behörde nach Artikel 39 Absatz 1 der Verordnung (EU) 2017/2226[^17]. Es ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
 
 ###### Art. 23 Aufsicht über die Datenbearbeitung (Art. 103f Bst. f AIG)
 
@@ -246,7 +246,7 @@ Das SEM ist die nationale Behörde nach Artikel 39 Absatz 1 der Verordnung (EU) 
 
 <sup>2</sup> Der EDÖB arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen Datenschutzbeauftragten zusammen; für diesen ist er die nationale Ansprechstelle.
 
-<sup>3</sup> Er ist die nationale Aufsichtsbehörde nach Artikel 55 Absatz 2 der Verordnung (EU) 2017/2226[^17]. Er ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
+<sup>3</sup> Er ist die nationale Aufsichtsbehörde nach Artikel 55 Absatz 2 der Verordnung (EU) 2017/2226[^18]. Er ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
 
 # 7. Abschnitt: Inkrafttreten
 
@@ -262,12 +262,12 @@ Anhang 1
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^18] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. Abkommen vom 26. Oktober 2004[^19] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011[^20] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004[^21] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005[^22] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008[^23] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004[^19] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004[^20] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011[^21] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004[^22] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005[^23] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008[^24] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 Anhang 2
 
@@ -325,7 +325,7 @@ Zugangsberechtigte Stellen:
 | Datum und Uhrzeit der Einreise | A | B | A | A | B | B | B | B | B | B |
 | Grenzübergangsstelle der Einreise | A | B | A | A | B | B | B | B | B | B |
 | Zuständige Behörde | A | B | A | A | B | B | B | B | B | B |
-| Familienangehörige oder Familienangehöriger einer Drittstaatsangehörigen oder eines Drittstaatsangehörigen nach Art. 2 Abs. 3 Bst. b der Verordnung (EU) 2017/2226[^24] (ja/nein) | A | A | A | A | A | A | A | A | A | A |
+| Familienangehörige oder Familienangehöriger einer Drittstaatsangehörigen oder eines Drittstaatsangehörigen nach Art. 2 Abs. 3 Bst. b der Verordnung (EU) 2017/2226[^25] (ja/nein) | A | A | A | A | A | A | A | A | A | A |
 | Nummer der Visumvignette | A | A | A | A | A | A | A | A | A | A |
 | Code des ausstellenden Staates der Visumvignette | A | A | A | A | A | A | A | A | A | A |
 | Gültigkeitsdauer des Visums: Datum des Gültigkeitsbeginns und Ablaufdatum | A | A | A | A | A | A | A | A | A | A |
@@ -369,23 +369,24 @@ Zugangsberechtigte Stellen:
 [^2]: Verordnung (EU) 2017/2226 des Europäischen Parlaments und des Rates vom 30. November 2017 über ein Einreise-/Ausreisesystem (EES) zur Erfassung der Ein- und Ausreisedaten sowie der Einreiseverweigerungsdaten von Drittstaatsangehörigen an den Aussengrenzen der Mitgliedstaaten und zur Festlegung der Bedingungen für den Zugang zum EES zu Gefahrenabwehr- und Strafverfolgungszwecken und zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen sowie der Verordnungen (EG) Nr. 767/2008 und (EU) Nr. 1077/2011, Fassung gemäss ABl. L 327 vom 9.12.2017, S. 20.
 [^3]: SR 142.204
 [^4]: SR 362.0
-[^5]: Siehe Fussnote zu Art. 1 Bst. a.
-[^6]: SR 142.201
-[^7]: SR 312.0
-[^8]: SR 361.3
-[^9]: SR 235.1
-[^10]: Fassung gemäss Anhang 2 Ziff. II 5 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^11]: Siehe Fussnote zu Art. 1 Bst. a.
+[^5]: Erratum vom 13. Sept. 2023, betrifft nur den italienischen Text (AS 2023 508)
+[^6]: Siehe Fussnote zu Art. 1 Bst. a.
+[^7]: SR 142.201
+[^8]: SR 312.0
+[^9]: SR 361.3
+[^10]: SR 235.1
+[^11]: Fassung gemäss Anhang 2 Ziff. II 5 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^12]: Siehe Fussnote zu Art. 1 Bst. a.
-[^13]: Fassung gemäss Anhang 2 Ziff. II 5 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^14]: SR 235.11
-[^15]: SR 120.73
-[^16]: Siehe Fussnote zu Art. 1 Bst. a.
+[^13]: Siehe Fussnote zu Art. 1 Bst. a.
+[^14]: Fassung gemäss Anhang 2 Ziff. II 5 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^15]: SR 235.11
+[^16]: SR 120.73
 [^17]: Siehe Fussnote zu Art. 1 Bst. a.
-[^18]: SR 0.362.31
-[^19]: SR 0.362.1
-[^20]: SR 0.362.11
-[^21]: SR 0.362.32
-[^22]: SR 0.362.33
-[^23]: SR 0.362.311
-[^24]: Siehe Fussnote zu Art. 1 Bst. a.
+[^18]: Siehe Fussnote zu Art. 1 Bst. a.
+[^19]: SR 0.362.31
+[^20]: SR 0.362.1
+[^21]: SR 0.362.11
+[^22]: SR 0.362.32
+[^23]: SR 0.362.33
+[^24]: SR 0.362.311
+[^25]: Siehe Fussnote zu Art. 1 Bst. a.
