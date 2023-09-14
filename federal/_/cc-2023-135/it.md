@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/135"
 title: "Ordinanza del 16 marzo 2023 concernente mutui supplementari a sostegno della liquidità e la concessione da parte della Confederazione di garanzie in caso di dissesto per mutui a sostegno della liquidità erogati dalla Banca nazionale svizzera a banche di rilevanza sistemica"
 lang: "it"
-version: "2023-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/135/20230320/it/xml/fedlex-data-admin-ch-eli-cc-2023-135-20230320-it-xml-5.xml"
+version: "2023-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/135/20230915/it/xml/fedlex-data-admin-ch-eli-cc-2023-135-20230915-it-xml-6.xml"
 format: "akn"
 ---
 
 952.3
 
-Ordinanza <br>concernente mutui supplementari a sostegno della liquidità e la concessione da parte della Confederazione di garanzie in caso di dissesto per mutui a sostegno della liquidità erogati dalla Banca nazionale svizzera a banche di rilevanza sistemica
+Ordinanza<br>concernente mutui supplementari a sostegno della liquidità e la concessione da parte della Confederazione di garanzie in caso di dissesto per mutui a sostegno della liquidità erogati dalla Banca nazionale svizzera a banche di rilevanza sistemica
 
-del 16 marzo 2023 (Stato 20 marzo 2023)
+del 16 marzo 2023 (Stato 15 settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -29,14 +29,12 @@ ordina:
 La presente ordinanza disciplina:
 
 - a. i mutui supplementari a sostegno della liquidità erogati dalla Banca nazionale svizzera (BNS) a una banca di rilevanza sistemica;
-- b. le garanzie in caso di dissesto concesse dalla Confederazione alla BNS per mutui a sostegno della liquidità erogati dalla BNS a banche di rilevanza sistemica;
-- c. lo scambio di informazioni tra il Dipartimento federale delle finanze (DFF), l’Autorità federale di vigilanza sui mercati finanziari (FINMA) e la BNS;
-- d. la riduzione dei rischi;
-- e. gli interessi, i premi di rischio, il premio per la messa a disposizione di una garanzia in caso di dissesto e i costi per prestazioni di terzi;
+- b. a d.[^2] ...
+- e.[^3] gli interessi e i costi per prestazioni di terzi;
 - f. gli obblighi del mutuatario;
-- g. ulteriori provvedimenti;
-- h. il privilegio nel fallimento per mutui a sostegno della liquidità; e
-- i.[^2] la garanzia a copertura delle perdite.
+- g. ulteriori provvedimenti; e
+- h. il privilegio nel fallimento per mutui a sostegno della liquidità;
+- i.[^4] ...
 
 <sup>2</sup> La presente ordinanza intende contribuire a garantire la stabilità dell’economia svizzera e del sistema finanziario svizzero nel caso di sviluppi imprevisti.
 
@@ -44,9 +42,9 @@ La presente ordinanza disciplina:
 
 <sup>1</sup>
 
-Sono considerati mutui a sostegno della liquidità erogati dalla BNS a una banca che ha rilevanza sistemica o che fa parte di un gruppo finanziario di rilevanza sistemica (mutuatario) secondo l’articolo 7 della legge dell’8 novembre 1934[^3] sulle banche (LBCR):
+Sono considerati mutui a sostegno della liquidità erogati dalla BNS a una banca che ha rilevanza sistemica o che fa parte di un gruppo finanziario di rilevanza sistemica (mutuatario) secondo l’articolo 7 della legge dell’8 novembre 1934[^5] sulle banche (LBCR):
 
-- a. i mutui straordinari a sostegno della liquidità, ossia i mutui a sostegno della liquidità secondo le direttive della Banca nazionale svizzera del 25 marzo 2004[^4] sugli strumenti di politica monetaria (stato 1° luglio 2021);
+- a. i mutui straordinari a sostegno della liquidità, ossia i mutui a sostegno della liquidità secondo le direttive della Banca nazionale svizzera del 25 marzo 2004[^6] sugli strumenti di politica monetaria (stato 1° luglio 2021);
 - b. i mutui supplementari a sostegno della liquidità, ossia i mutui a sostegno della liquidità concessi in aggiunta ai mutui straordinari a sostegno della liquidità e garantiti mediante un privilegio nel fallimento;
 - c. i mutui a sostegno della liquidità con garanzia in caso di dissesto, ossia i mutui a sostegno della liquidità che eccedono i mutui supplementari a sostegno della liquidità e che sono garantiti mediante un privilegio nel fallimento e una garanzia in caso di dissesto concessa dalla Confederazione.
 
@@ -56,21 +54,19 @@ Sono considerati mutui a sostegno della liquidità erogati dalla BNS a una banca
 
 ###### Art. 3
 
-<sup>1</sup> In deroga all’articolo 219 capoverso 4 della legge federale dell’11 aprile 1889[^5] sulla esecuzione e sul fallimento (LEF), i crediti della BNS derivanti da mutui supplementari a sostegno della liquidità sono collocati nella seconda classe secondo l’articolo 219 capoverso 4 LEF. In deroga all’articolo 220 capoverso 1 LEF, gli altri crediti all’interno della seconda classe di cui all’articolo 219 capoverso 4 lettere a–f LEF devono essere soddisfatti prioritariamente.
+<sup>1</sup> In deroga all’articolo 219 capoverso 4 della legge federale dell’11 aprile 1889[^7] sulla esecuzione e sul fallimento (LEF), i crediti della BNS derivanti da mutui supplementari a sostegno della liquidità sono collocati nella seconda classe secondo l’articolo 219 capoverso 4 LEF. In deroga all’articolo 220 capoverso 1 LEF, gli altri crediti all’interno della seconda classe di cui all’articolo 219 capoverso 4 lettere a–f LEF devono essere soddisfatti prioritariamente.
 
-<sup>2</sup> Il Consiglio federale stabilisce l’importo massimo dei mutui supplementari a sostegno della liquidità che la BNS può erogare per gruppo finanziario. Consulta previamente la BNS.[^6]
+<sup>2</sup> Il Consiglio federale stabilisce l’importo massimo dei mutui supplementari a sostegno della liquidità che la BNS può erogare per gruppo finanziario. Consulta previamente la BNS.[^8]
 
 <sup>3</sup> Per il resto, la BNS definisce le condizioni dei mutui supplementari a sostegno della liquidità. Nei limiti dell’importo massimo stabilito dal Consiglio federale secondo il capoverso 2, la BNS può concedere mutui supplementari distinti a sostegno della liquidità a più banche di cui all’articolo 2 capoverso 1 facenti parte del medesimo gruppo finanziario.
 
-<sup>4</sup> Gli articoli 4 capoversi 3 e 4, 8 capoversi 1 e 7, 9 e 10 capoverso 1 si applicano per analogia anche alla concessione di mutui supplementari a sostegno della liquidità.[^7]
+<sup>4</sup> Gli articoli 4 capoversi 3 e 4, 8 capoversi 1 e 7, 9 e 10 capoverso 1 si applicano per analogia anche alla concessione di mutui supplementari a sostegno della liquidità.[^9]
 
 # Sezione 3: Mutui a sostegno della liquidità con garanzia in caso di dissesto
 
 ###### Art. 4 Concessione di garanzie in caso di dissesto
 
-<sup>1</sup> La Confederazione può concedere garanzie in caso di dissesto alla BNS per mutui a sostegno della liquidità. La Confederazione valuta i rischi connessi con la concessione di garanzie in caso di dissesto considerando, in particolare, il privilegio nel fallimento secondo l’articolo 11.
-
-<sup>2</sup> Con una garanzia in caso di dissesto la Confederazione si impegna ad assumersi, al termine di una procedura di fallimento bancario nei confronti del mutuatario e nella misura dei mezzi finanziari stanziati, un’eventuale perdita definitiva della BNS derivante dai mutui a sostegno della liquidità garantiti dalla Confederazione, compresi gli interessi maturati e il premio della BNS di cui all’articolo 8 capoverso 2.
+<sup>1 e <sup>2</sup></sup> ...[^10]
 
 <sup>3</sup>
 
@@ -82,47 +78,19 @@ Per la concessione di una garanzia in caso di dissesto devono essere adempiute l
 
 <sup>4</sup> I mutui a sostegno della liquidità con garanzia in caso di dissesto sono erogati quando il mutuatario ha esaurito le fonti di finanziamento reperibili con i propri mezzi. In occasione della prima erogazione, la BNS conferma al DFF che il mutuatario e il gruppo finanziario non dispongono più di alcuna garanzia adeguata per garantire mutui straordinari a sostegno della liquidità e che i mutui supplementari a sostegno della liquidità sono esauriti. La FINMA conferma al DFF che il mutuatario e il gruppo finanziario non dispongono di altre fonti di finanziamento.
 
-<sup>5</sup> Non sussiste alcun diritto alla concessione da parte della Confederazione alla BNS di una garanzia in caso di dissesto per i mutui a sostegno della liquidità erogati al mutuatario.
+<sup>5 e <sup>6</sup></sup> ...[^11]
 
-<sup>6</sup> I dettagli concernenti i mutui a sostegno della liquidità con garanzia in caso di dissesto sono disciplinati nel contratto di garanzia concluso tra la Confederazione e la BNS nonché nel contratto concluso tra la BNS e il mutuatario relativo al credito quadro.
+###### Art. 5[^12]
 
-###### Art. 5 Stanziamento del credito
+###### Art. 5a[^13]
 
-Lo stanziamento del credito d’impegno necessario è retto dall’articolo 28 della legge federale del 7 ottobre 2005[^8] sulle finanze della Confederazione.
+###### Art. 6 e 7[^14]
 
-###### Art. 5a[^9] Fondi propri di base supplementari
-
-Al momento dello stanziamento del credito secondo l’articolo 5 la FINMA può ordinare al mutuatario e al gruppo finanziario di ammortizzare fondi propri di base supplementari.
-
-###### Art. 6 Scambio di informazioni e trattamento dei dati
-
-<sup>1</sup> Il DFF, la FINMA e la BNS si scambiano informazioni non disponibili pubblicamente, necessarie segnatamente per la concessione, la gestione, la sorveglianza e la liquidazione di mutui a sostegno della liquidità e garanzie in caso di dissesto.
-
-<sup>2</sup> Le autorità di cui al capoverso 1, compreso il Controllo federale delle finanze, nonché i terzi cui si fa capo per l’esecuzione della presente ordinanza possono trattare, collegare tra loro e comunicarsi i dati personali e le altre informazioni di cui necessitano ai fini dell’esecuzione della presente ordinanza, segnatamente per la concessione, la gestione, la sorveglianza e la liquidazione di mutui a sostegno della liquidità e garanzie, e per il monitoraggio del mercato.
-
-<sup>3</sup> L’accesso in virtù della legge del 17 dicembre 2004[^10] sulla trasparenza a queste informazioni e a questi dati è escluso.
-
-###### Art. 7 Riduzione dei rischi e rimborso
-
-<sup>1</sup> La FINMA e la BNS quale mutuante provvedono, per quanto possibile, affinché i rischi della Confederazione derivanti dalle garanzie in caso di dissesto vengano ridotti.
-
-<sup>2</sup> A complemento della sua attività di vigilanza, la FINMA controlla in che modo sono utilizzati i mutui a sostegno della liquidità con garanzia in caso di dissesto. A tal fine può adottare segnatamente tutte le misure di cui all’articolo 26 LBCR[^11], indipendentemente dal fatto che siano state decise misure di protezione.
-
-<sup>3</sup> Il mutuatario deve rimborsare i mutui a sostegno della liquidità con garanzia in caso di dissesto prima degli altri mutui che la BNS gli ha concesso. È fatto salvo il rimborso anticipato di mutui straordinari a sostegno della liquidità, se a seguito di cambiamenti del mercato non sussistono più garanzie sufficienti o se, in casi motivati, la Confederazione ha previamente acconsentito a un simile rimborso di un mutuo straordinario o supplementare a sostegno della liquidità.
-
-###### Art. 8 Interessi, premi di rischio, premio per la messa a disposizione di una garanzia in caso di dissesto e costi per prestazioni di terzi
+###### Art. 8 Interessi e costi per prestazioni di terzi[^15]
 
 <sup>1</sup> La BNS ha diritto a riscuotere interessi sui mutui a sostegno della liquidità con garanzia in caso di dissesto.
 
-<sup>2</sup> A titolo di compensazione dei rischi assunti con i mutui a sostegno della liquidità con garanzia in caso di dissesto, la Confederazione e la BNS hanno diritto a un premio di rischio ciascuna. I premi di rischio sono commisurati all’ammontare dei mutui a sostegno della liquidità con garanzia in caso di dissesto erogati e sono stabiliti nel singolo caso. La Confederazione e la BNS possono adeguare il proprio premio di rischio, in particolare in base all’evoluzione della situazione di rischio.
-
-<sup>3</sup> La Confederazione ha diritto a un premio per la messa a disposizione di una garanzia in caso di dissesto. Esso è commisurato all’ammontare della garanzia in caso di dissesto ed è stabilito nel singolo caso.
-
-<sup>4</sup> <sup></sup>La BNS addebita i premi di cui ai capoversi 2 e 3 al mutuatario nel momento in cui gli concede un mutuo e accredita alla Confederazione il premio di rischio e il premio per la messa a disposizione di una garanzia in caso di dissesto che le spettano.
-
-<sup>5</sup> I dettagli sono disciplinati nel contratto di garanzia concluso tra la Confederazione e la BNS nonché nel contratto concluso tra la BNS e il mutuatario relativo al credito quadro.
-
-<sup>6</sup> Nell’ambito di una procedura di fallimento la BNS è autorizzata e tenuta a far valere, a nome della Confederazione, i premi maturati di cui ai capoversi 2 e 3.
+<sup>2 a <sup>6</sup></sup> ...[^16]
 
 <sup>7</sup> I costi per prestazioni di terzi sostenuti dalla Confederazione o dalla BNS per la concessione di mutui a sostegno della liquidità con garanzia in caso di dissesto sono addebitati al mutuatario.
 
@@ -140,70 +108,29 @@ Durante il periodo di validità del contratto concluso tra la BNS e il mutuatari
 
 <sup>3</sup> Il mutuatario e le società del gruppo a cui è legato direttamente o indirettamente non possono né compiere atti che possano ritardare o compromettere il rimborso di questi mutui e il pagamento integrale degli interessi e dei premi di cui all’articolo 8 né astenersi dal compiere atti che sarebbero utili ai fini del rimborso di questi mutui e del pagamento integrale degli interessi e dei premi di cui all’articolo 8.
 
-<sup>4</sup> Gli obblighi secondo il capoverso 1 non sono applicabili se il mutuatario o il gruppo finanziario è assunto da una società terza e il mutuatario o il gruppo finanziario è incorporato in un’unità della società terza.[^12]
+<sup>4</sup> Gli obblighi secondo il capoverso 1 non sono applicabili se il mutuatario o il gruppo finanziario è assunto da una società terza e il mutuatario o il gruppo finanziario è incorporato in un’unità della società terza.[^17]
 
 ###### Art. 10 Ulteriori provvedimenti
 
 <sup>1</sup> Quando si fa ricorso a mutui a sostegno della liquidità con garanzia in caso di dissesto, la FINMA può esigere la sostituzione integrale o parziale dell’organo incaricato della direzione generale, della vigilanza e del controllo nonché dell’organo di direzione del mutuatario se ritiene che ciò sia necessario per la continuazione dell’attività del mutuatario.
 
-<sup>2</sup> Conformemente all’articolo 10*a* LBCR[^13], il DFF emana una decisione relativa a misure concernenti le retribuzioni. La FINMA ne verifica l’attuazione.
+<sup>2</sup> Conformemente all’articolo 10*a* LBCR[^18], il DFF emana una decisione relativa a misure concernenti le retribuzioni. La FINMA ne verifica l’attuazione.
 
-###### Art. 10a[^14] Deroghe alla legge sulla fusione
+###### Art. 10a[^19]
 
-<sup>1</sup>
-
-Nel caso di transazioni secondo la legge del 3 ottobre 2003[^15] sulla fusione (LFus) eseguite tra banche assoggettate alla vigilanza della FINMA che hanno rilevanza sistemica o che fanno parte di un gruppo finanziario di rilevanza sistemica secondo l’articolo 7 LBCR e che sono attive a livello internazionale, oppure tra le loro società del gruppo, si applica quanto segue, se ciò è necessario per la tutela dell’economia svizzera e del sistema finanziario svizzero:
-
-- a. l’esecuzione di queste transazioni non richiede alcuna decisione dell’assemblea generale delle società partecipanti se la transazione avviene d’intesa con la FINMA;
-- b. gli articoli 11, 14, 15 e 16 LFus non sono applicabili se la transazione avviene d’intesa con la FINMA;
-- c. d’intesa con la FINMA è possibile derogare a ulteriori requisiti della LFus relativi a transazioni se le circostanze particolari lo esigono. In questo caso la FINMA consulta previamente le autorità cantonali del registro di commercio interessate e l’Ufficio federale del registro di commercio.
-
-<sup>2</sup> Le decisioni della FINMA sono vincolanti per le autorità del registro di commercio.
-
-###### Art. 11 Privilegio nel fallimento per i crediti concernenti mutui a sostegno della liquidità con garanzia in caso di dissesto
-
-In deroga all’articolo 219 capoverso 4 LEF[^16], i crediti della BNS derivanti da mutui a sostegno della liquidità con garanzia in caso di dissesto nonché gli interessi e i premi maturati di cui all’articolo 8 sono collocati nella seconda classe secondo l’articolo 219 capoverso 4 LEF. In deroga all’articolo 220 capoverso 1 LEF, gli altri crediti all’interno della seconda classe di cui all’articolo 219 capoverso 4 lettere a–f LEF nonché i crediti derivanti da mutui supplementari a sostegno della liquidità devono essere soddisfatti prioritariamente.
-
-###### Art. 12 Richiesta della garanzia in caso di dissesto da parte della BNS
-
-<sup>1</sup>
-
-La richiesta della garanzia in caso di dissesto da parte della BNS presuppone che:
-
-- a. la BNS abbia fatto valere interamente, nell’ambito della procedura di fallimento, i mutui a sostegno della liquidità con garanzia in caso di dissesto, gli interessi maturati, il suo premio di rischio e, a nome della Confederazione, il premio per la messa a disposizione di una garanzia in caso di dissesto e quello di rischio maturati; e
-- b. la procedura di fallimento si sia conclusa con decisione passata in giudicato.
-
-<sup>2</sup> Eventuali ulteriori condizioni per la richiesta della garanzia in caso di dissesto sono definite dalla Confederazione e dalla BNS nel contratto di garanzia.
-
-###### Art. 13 Esigibilità
-
-Il credito coperto da una garanzia in caso di dissesto diventa esigibile cinque anni dopo la conclusione della procedura di fallimento con decisione passata in giudicato.
+###### Art. 11 a 13[^20]
 
 ###### Art. 14 Disposizione penale
 
-<sup>1</sup> Sempre che non si tratti di un reato più grave secondo il Codice penale<sup>[^17]</sup>, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque viola intenzionalmente gli obblighi di cui all’articolo 9.
+<sup>1</sup> Sempre che non si tratti di un reato più grave secondo il Codice penale<sup>[^21]</sup>, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque viola intenzionalmente gli obblighi di cui all’articolo 9.
 
-<sup>2</sup> La competenza è retta dall’articolo 50 della legge del 22 giugno 2007[^18] sulla vigilanza dei mercati finanziari.
+<sup>2</sup> La competenza è retta dall’articolo 50 della legge del 22 giugno 2007[^22] sulla vigilanza dei mercati finanziari.
 
-# Sezione 3a:[^19] Garanzia a copertura delle perdite
+# Sezione 3a: ...
 
-###### Art. 14a
+###### Art. 14a[^23]
 
-<sup>1</sup> Nel quadro di una transazione eseguita secondo la LFus tra banche assoggettate alla vigilanza della FINMA che hanno rilevanza sistemica o che fanno parte di un gruppo finanziario di rilevanza sistemica secondo l’articolo 7 LBCR e che sono attive a livello internazionale, la Confederazione può concedere alla banca assuntrice una garanzia a copertura delle perdite per gli attivi da liquidare della banca assunta.
-
-<sup>2</sup> L’articolo 5 si applica per analogia alla concessione della garanzia a copertura delle perdite. La garanzia a copertura delle perdite ammonta al massimo a 9 miliardi di franchi svizzeri.[^20]
-
-<sup>3</sup>
-
-Per il versamento della garanzia a copertura delle perdite devono essere adempiute le seguenti condizioni:
-
-- a. tutti gli attivi da liquidare sono stati realizzati definitivamente;
-- b.[^21] la banca assuntrice di cui al capoverso 1 ha sostenuto perdite definitive di 5 miliardi di franchi svizzeri sugli attivi da liquidare;
-- c.[^22] la FINMA sorveglia l’adempimento delle condizioni di cui alle lettere a e b e conferma alla Confederazione le perdite di 5 miliardi di franchi svizzeri subite definitivamente dalla banca assuntrice e le perdite definitive da coprire con la garanzia.
-
-<sup>4</sup> I dettagli concernenti la garanzia a copertura delle perdite sono disciplinati nel contratto di garanzia concluso tra la Confederazione e la banca assuntrice di cui al capoverso 1.
-
-# Sezione 4: Entrata in vigore
+# Sezione 4: Entrata in vigore e durata di validità[^24]
 
 ###### Art. 15
 
@@ -211,25 +138,30 @@ Per il versamento della garanzia a copertura delle perdite devono essere adempiu
 
 <sup>2</sup> Si applica per un periodo di sei mesi dalla data d’entrata in vigore.
 
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 16 marzo 2027.[^25]
+
 [^1]: RS 101
-[^2]: Introdotta dal n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
-[^3]: RS 952.0
-[^4]: www.snb.ch > La BNS > Direttive e regolamenti > Direttive della Banca nazionale svizzera sugli strumenti di politica monetaria
-[^5]: RS 281.1
-[^6]: Nuovo testo giusta il n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
-[^7]: Nuovo testo giusta il n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
-[^8]: RS 611.0
-[^9]: Introdotto dal n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
-[^10]: RS 152.3
-[^11]: RS 952.0
-[^12]: Introdotto dal n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
-[^13]: RS 952.0
-[^14]: Introdotto dal n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
-[^15]: RS 221.301
-[^16]: RS 281.1
-[^17]: RS 311.0
-[^18]: RS 956.1
-[^19]: Introdotta dal n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
-[^20]: La correzione del 20 mar. 2023 concerne soltanto il testo francese (RU 2023 137).
-[^21]: La correzione del 20 mar. 2023 concerne soltanto il testo francese (RU 2023 137).
-[^22]: La correzione del 20 mar. 2023 concerne soltanto il testo francese (RU 2023 137).
+[^2]: Abrogate dal n. I dell’O del 6 set. 2023, con effetto dal 15 set. 2023 (RU 2023 495).
+[^3]: Nuovo testo giusta il n. I dell’O del 6 set. 2023, in vigore dal 15 set. 2023 (RU 2023 495).
+[^4]: Introdotta dal n. I dell’O del 19 mar. 2023 (RU 2023 136). Abrogata dal n. I dell’O del 6 set. 2023, con effetto dal 15 set. 2023 (RU 2023 495).
+[^5]: RS 952.0
+[^6]: www.snb.ch > La BNS > Direttive e regolamenti > Direttive della Banca nazionale svizzera sugli strumenti di politica monetaria
+[^7]: RS 281.1
+[^8]: Nuovo testo giusta il n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
+[^9]: Nuovo testo giusta il n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
+[^10]: Abrogati dal n. I dell’O del 6 set. 2023, con effetto dal 15 set. 2023 (RU 2023 495).
+[^11]: Abrogati dal n. I dell’O del 6 set. 2023, con effetto dal 15 set. 2023 (RU 2023 495).
+[^12]: Abrogato dal n. I dell’O del 6 set. 2023, con effetto dal 15 set. 2023 (RU 2023 495).
+[^13]: Introdotto dal n. I dell’O del 19 mar. 2023 (RU 2023 136). Abrogato dal n. I dell’O del 6 set. 2023, con effetto dal 15 set. 2023 (RU 2023 495).
+[^14]: Abrogati dal n. I dell’O del 6 set. 2023, con effetto dal 15 set. 2023 (RU 2023 495).
+[^15]: Nuovo testo giusta il n. I dell’O del 6 set. 2023, in vigore dal 15 set. 2023 (RU 2023 495).
+[^16]: Abrogati dal n. I dell’O del 6 set. 2023, con effetto dal 15 set. 2023 (RU 2023 495).
+[^17]: Introdotto dal n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
+[^18]: RS 952.0
+[^19]: Introdotto dal n. I dell’O del 19 mar. 2023 (RU 2023 136). Abrogato dal n. I dell’O del 6 set. 2023, con effetto dal 15 set. 2023 (RU 2023 495).
+[^20]: Abrogati dal n. I dell’O del 6 set. 2023, con effetto dal 15 set. 2023 (RU 2023 495).
+[^21]: RS 311.0
+[^22]: RS 956.1
+[^23]: Introdotto dal n. I dell’O del 19 mar. 2023 (RU 2023 136). Abrogato dal n. I dell’O del 6 set. 2023, con effetto dal 15 set. 2023 (RU 2023 495).
+[^24]: Nuovo testo giusta il n. I dell’O del 6 set. 2023, in vigore dal 15 set. 2023 (RU 2023 495).
+[^25]: Introdotto dal n. I dell’O del 6 set. 2023, in vigore dal 15 set. 2023 (RU 2023 495).
