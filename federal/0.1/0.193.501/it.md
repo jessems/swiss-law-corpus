@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statuto della Corte internazionale di Giustizia, del 26 giugno 1945"
 lang: "it"
-version: "2017-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20171122/it/xml/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20171122-it-xml-2.xml"
+version: "2023-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20230915/it/xml/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20230915-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Statuto <br>della Corte internazionale di Giustizia del 26 giugno 1945
 
 Atto d’adesione depositato dalla Svizzera il 28 luglio 1948 <br>Approvato dall’AF il 12 marzo 1948[^1]<br>Entrato in vigore per la Svizzera il 28 luglio 1948
 
-(Stato 22 novembre 2017)
+(Stato 15 settembre 2023)
 
 ###### Art. 1
 
@@ -481,7 +481,7 @@ Gli emendamenti al presente Statuto saranno eseguiti seguendo una procedura anal
 
 La Corte può proporre gli emendamenti che essa reputerà necessario di apportare al presente Statuto, mediante comunicazioni scritte dirette al Segretario generale, perché siano esaminati conformemente alle disposizioni dell’articolo 69.
 
-Campo d’applicazione il 22 novembre 2017
+Campo d’applicazione il 15 settembre 2023
 
 | Stati partecipanti | Dal |  | Data del deposito dell’ultima dichiarazione di riconoscimento della giurisdizione obbligatoria giusta l’art. 36 dello Statuto |  |
 |---|---|---|---|---|
@@ -506,25 +506,25 @@ Campo d’applicazione il 22 novembre 2017
 | Belize | 25 settembre | 1981 |  |  |
 | Benin | 20 settembre | 1960 |  |  |
 | Bhutan | 21 settembre | 1971 |  |  |
-| Bolivia <sup>f</sup> | 14 novembre | 1945 |  |  |
-| Bosnia e Erzegovina <sup>a</sup> | 22 maggio | 1992 |  |  |
+| Bolivia <sup>a</sup> | 14 novembre | 1945 |  |  |
+| Bosnia e Erzegovina <sup>b</sup> | 22 maggio | 1992 |  |  |
 | Botswana<sup>*</sup> | 17 ottobre | 1966 | 16 marzo | 1970 |
-| Brasile <sup>f</sup> | 24 ottobre | 1945 |  |  |
+| Brasile <sup>a</sup> | 24 ottobre | 1945 |  |  |
 | Brunei | 21 settembre | 1984 |  |  |
 | Bulgaria<sup>*</sup> | 14 dicembre | 1955 | 2 dicembre | 2015 |
 | Burkina Faso | 20 settembre | 1960 |  |  |
 | Burundi | 18 settembre | 1962 |  |  |
 | Cambogia<sup>*</sup> | 14 dicembre | 1955 | 19 settembre | 1957 |
 | Camerun<sup>*</sup> | 20 settembre | 1960 | 3 marzo | 1994 |
-| Canada | 9 novembre | 1945 | 10 maggio | 1994 |
+| Canada <sup>c</sup> | 9 novembre | 1945 |  |  |
 | Capo Verde | 16 settembre | 1975 |  |  |
 | Ciad | 20 settembre | 1960 |  |  |
 | Cile | 24 ottobre | 1945 |  |  |
 | Cina | 25 ottobre | 1971 |  |  |
-| Hong Kong <sup>b</sup> | 1° luglio | 1997 |  |  |
-| Macao <sup>c</sup> | 20 dicembre | 1999 |  |  |
+| Hong Kong <sup>d</sup> | 1° luglio | 1997 |  |  |
+| Macao <sup>e</sup> | 20 dicembre | 1999 |  |  |
 | Cipro<sup>*</sup> | 20 settembre | 1960 | 3 settembre | 2002 |
-| Colombia <sup>g</sup> | 5 novembre | 1945 |  |  |
+| Colombia <sup>f</sup> | 5 novembre | 1945 |  |  |
 | Comore | 12 novembre | 1975 |  |  |
 | Congo (Brazzaville) | 20 settembre | 1960 |  |  |
 | Congo (Kinshasa) | 20 settembre | 1960 | 8 febbraio | 1889 |
@@ -532,7 +532,7 @@ Campo d’applicazione il 22 novembre 2017
 | Corea (Sud) | 13 settembre | 1991 |  |  |
 | Costa Rica<sup>* **</sup> | 2 novembre | 1945 | 20 febbraio | 1973 |
 | Côte d’Ivoire | 20 settembre | 1960 | 29 agosto | 2001 |
-| Croazia <sup>a</sup> | 22 maggio | 1992 |  |  |
+| Croazia <sup>b</sup> | 22 maggio | 1992 |  |  |
 | Cuba | 24 ottobre | 1945 |  |  |
 | Danimarca | 24 ottobre | 1945 | 10 dicembre | 1956 |
 | Dominica<sup>*</sup> | 18 dicembre | 1978 | 24 marzo | 2006 |
@@ -542,11 +542,12 @@ Campo d’applicazione il 22 novembre 2017
 | Emirati Arabi Uniti | 9 dicembre | 1971 |  |  |
 | Eritrea | 28 maggio | 1993 |  |  |
 | Estonia<sup>*</sup> | 13 settembre | 1991 | 21 ottobre | 1991 |
+| Eswatini<sup>*</sup> | 24 settembre | 1968 | 26 maggio | 1969 |
 | Etiopia | 13 novembre | 1945 |  |  |
 | Figi | 13 ottobre | 1970 |  |  |
 | Filippine<sup>*</sup> | 24 ottobre | 1945 | 18 gennaio | 1972 |
 | Finlandia | 14 dicembre | 1955 | 25 giugno | 1958 |
-| Francia <sup>h</sup> | 24 ottobre | 1945 |  |  |
+| Francia <sup>g</sup> | 24 ottobre | 1945 |  |  |
 | Gabon | 20 settembre | 1960 |  |  |
 | Gambia<sup>*</sup> | 21 settembre | 1965 | 22 giugno | 1966 |
 | Georgia<sup>*</sup> | 31 luglio | 1992 | 20 giugno | 1995 |
@@ -558,35 +559,35 @@ Campo d’applicazione il 22 novembre 2017
 | Giordania | 14 dicembre | 1955 |  |  |
 | Grecia<sup>*</sup> | 25 ottobre | 1945 | 14 gennaio | 2015 |
 | Grenada | 17 settembre | 1974 |  |  |
-| Guatemala <sup>f</sup> | 21 novembre | 1945 |  |  |
+| Guatemala <sup>a</sup> | 21 novembre | 1945 |  |  |
 | Guinea | 12 dicembre | 1958 | 4 dicembre | 1998 |
 | Guinea equatoriale<sup>*</sup> | 12 novembre | 1968 | 21 agosto | 2017 |
 | Guinea-Bissau | 17 settembre | 1974 | 7 agosto | 1989 |
 | Guyana | 20 settembre | 1966 |  |  |
 | Haiti<sup>*</sup> | 24 ottobre | 1945 | 4 ottobre | 1921 |
 | Honduras<sup>*</sup> | 17 dicembre | 1945 | 6 giugno | 1986 |
-| India<sup>*</sup> | 30 ottobre | 1945 | 15 settembre | 1974 |
+| India<sup>*</sup> | 30 ottobre | 1945 | 27 settembre | 2019 |
 | Indonesia | 28 settembre | 1950 |  |  |
-| Iran | 24 ottobre | 1945 |  |  |
+| Iran<sup>*</sup> | 24 ottobre | 1945 | 26 giugno | 2023 |
 | Iraq | 21 dicembre | 1945 |  |  |
-| Irlanda | 14 dicembre | 1955 | 15 dicembre | 2011 |
+| Irlanda<sup>*</sup> | 14 dicembre | 1955 | 15 dicembre | 2011 |
 | Islanda | 19 novembre | 1946 |  |  |
-| Israele <sup>i</sup> | 11 maggio | 1949 |  |  |
+| Israele <sup>h</sup> | 11 maggio | 1949 |  |  |
 | Italia<sup>*</sup> | 14 dicembre | 1955 | 25 novembre | 2014 |
 | Kazakstan | 2 marzo | 1992 |  |  |
-| Kenya<sup>*</sup> | 16 dicembre | 1963 | 19 aprile | 1965 |
+| Kenya <sup>i</sup> | 16 dicembre | 1963 |  |  |
 | Kirghizistan | 2 marzo | 1992 |  |  |
 | Kuwait | 14 maggio | 1963 |  |  |
 | Laos | 14 dicembre | 1955 |  |  |
 | Lesotho<sup>*</sup> | 17 ottobre | 1966 | 6 settembre | 2000 |
-| Lettonia | 13 settembre | 1991 |  |  |
+| Lettonia<sup>*</sup> | 13 settembre | 1991 | 24 settembre | 2019 |
 | Libano | 24 ottobre | 1945 |  |  |
 | Liberia<sup>*</sup> | 2 novembre | 1945 | 20 marzo | 1952 |
 | Libia | 14 dicembre | 1955 |  |  |
 | Liechtenstein<sup>*</sup> | 29 marzo | 1950 | 29 marzo | 1950 |
 | Lituania<sup>*</sup> | 13 settembre | 1991 | 26 settembre | 2012 |
 | Lussemburgo<sup>*</sup> | 24 ottobre | 1945 | 15 settembre | 1930 |
-| Macedonia <sup>a</sup> | 8 aprile | 1993 |  |  |
+| Macedonia del Nord <sup>b</sup> | 8 aprile | 1993 |  |  |
 | Madagascar<sup>*</sup> | 20 settembre | 1960 | 2 luglio | 1992 |
 | Malawi<sup>*</sup> | 1° dicembre | 1964 | 12 dicembre | 1966 |
 | Malaysia | 17 settembre | 1957 |  |  |
@@ -602,7 +603,7 @@ Campo d’applicazione il 22 novembre 2017
 | Moldova | 2 marzo | 1992 |  |  |
 | Monaco | 28 maggio | 1993 |  |  |
 | Mongolia | 27 ottobre | 1961 |  |  |
-| Montenegro<sup>*</sup> <sup>d</sup> | 28 giugno | 2006 | 25 aprile | 1999 |
+| Montenegro<sup>*</sup> <sup>j</sup> | 28 giugno | 2006 | 25 aprile | 1999 |
 | Mozambico | 16 settembre | 1975 |  |  |
 | Myanmar | 19 aprile | 1948 |  |  |
 | Namibia | 23 aprile | 1990 |  |  |
@@ -640,30 +641,29 @@ Campo d’applicazione il 22 novembre 2017
 | São Tomé e Príncipe | 16 settembre | 1975 |  |  |
 | Seicelle | 21 settembre | 1976 |  |  |
 | Senegal<sup>*</sup> | 28 settembre | 1960 | 2 ottobre | 1985 |
-| Serbia<sup>*</sup> <sup>d</sup> | 1° novembre | 2000 | 25 aprile | 1999 |
+| Serbia<sup>*</sup> <sup>j</sup> | 1° novembre | 2000 | 25 aprile | 1999 |
 | Sierra Leone | 27 settembre | 1961 |  |  |
 | Singapore | 21 settembre | 1965 |  |  |
 | Siria | 24 ottobre | 1945 |  |  |
 | Slovacchia<sup>*</sup> | 19 gennaio | 1993 | 28 maggio | 2004 |
-| Slovenia <sup>a</sup> | 22 maggio | 1992 |  |  |
+| Slovenia <sup>b</sup> | 22 maggio | 1992 |  |  |
 | Somalia<sup>*</sup> | 20 settembre | 1960 | 11 aprile | 1963 |
 | Spagna<sup>*</sup> | 14 dicembre | 1955 | 29 ottobre | 1990 |
 | Sri Lanka | 14 dicembre | 1955 |  |  |
-| Stati Uniti <sup>j</sup> | 24 ottobre | 1945 |  |  |
-| Sudafrica <sup>k</sup> | 7 novembre | 1945 |  |  |
+| Stati Uniti <sup>k</sup> | 24 ottobre | 1945 |  |  |
+| Sudafrica <sup>l</sup> | 7 novembre | 1945 |  |  |
 | Sudan<sup>*</sup> | 12 novembre | 1956 | 2 gennaio | 1958 |
 | Suriname<sup>*</sup> | 4 dicembre | 1975 | 31 agosto | 1987 |
 | Svezia<sup>*</sup> | 19 novembre | 1946 | 6 aprile | 1957 |
 | Svizzera<sup>*</sup> | 28 luglio | 1948 | 28 luglio | 1948 |
-| Swaziland<sup>*</sup> | 24 settembre | 1968 | 26 maggio | 1969 |
 | Tagikistan | 2 marzo | 1992 |  |  |
 | Tanzania | 26 aprile | 1964 |  |  |
-| Thailandia <sup>f</sup> | 16 dicembre | 1946 |  |  |
+| Thailandia <sup>a</sup> | 16 dicembre | 1946 |  |  |
 | Timor Est<sup>*</sup> | 27 settembre | 2002 | 4 ottobre | 2012 |
 | Togo<sup>*</sup> | 20 settembre | 1960 | 24 ottobre | 1979 |
 | Trinidad e Tobago | 18 settembre | 1962 |  |  |
 | Tunisia | 12 novembre | 1956 |  |  |
-| Turchia <sup>l</sup> | 24 ottobre | 1945 |  |  |
+| Turchia <sup>m</sup> | 24 ottobre | 1945 |  |  |
 | Turkmenistan | 2 marzo | 1992 |  |  |
 | Ucraina | 24 ottobre | 1945 |  |  |
 | Uganda<sup>*</sup> | 25 ottobre | 1962 | 3 ottobre | 1963 |
@@ -673,26 +673,15 @@ Campo d’applicazione il 22 novembre 2017
 | Vanuatu | 15 settembre | 1981 |  |  |
 | Venezuela | 15 novembre | 1945 |  |  |
 | Vietnam | 20 settembre | 1977 |  |  |
-| Yemen <sup>e</sup> | 30 settembre | 1947 |  |  |
+| Yemen <sup>n</sup> | 30 settembre | 1947 |  |  |
 | Zambia | 1° dicembre | 1964 |  |  |
 | Zimbabwe | 25 agosto | 1980 |  |  |
-| * Riserve.** Dichiarazioni e obiezioni.Le riserve e dichiarazioni, nonché le dichiarazioni previste dall’articolo 36 dello Statuto non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite: https://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Il 28 mag. 1999 i Governi di Bosnia ed Erzegovina, Croazia, Slovenia e Macedonia hanno depositato una comunicazione concernente la dichiarazione prevista dall’art. 36 par. 2 fatta dalla Repubblica federale di Jugoslavia (oggi Serbia) il 25 apr. 1999. |  |  |  |  |
-| <sup>b</sup>Dal 20 giu. 1997 al 30 giu. 1997 lo Statuto era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 20 giu. 1997 lo Statuto è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |  |
-| <sup>c</sup>Dal 13 dic. 1999 al 19 dic. 1999 lo Statuto era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999 lo Statuto è applicabile dal 20 dic. 1999 anche alla RAS Macao. |  |  |  |  |
-| <sup>d</sup>Fino alla sua dissoluzione, la Repubblica federale socialista di Jugoslavia è stata uno dei membri originari delle Nazioni Unite secondo l’art. 3 dello Statuto (RS **0.120,**ratifica: 19.10.1945/entrata in vigore: 24.10.1945) e uno dei membri originari del presente Statuto (partecipazione: dal 24.10.1945). Il 4 feb. 2003 la Repubblica federale di Jugoslavia è diventata Serbia e Montenegro. |  |  |  |  |
-| <sup>e</sup>22 mag. 1990: Unificazione della Repubblica araba dello Yemen e della Repubblica democratica popolare dello Yemen che diventano Repubblica dello Yemen. |  |  |  |  |
-| <sup>f</sup>Le dichiarazioni di Bolivia, Brasile, Guatemala (non pubblicate nella RU) e Thailandia (RU **1959** 288), limitate nel tempo, sono giunte a scadenza. |  |  |  |  |
-| <sup>g</sup>Il 5 dic. 2001, il Governo columbiano ha notificato al Segretario generale delle Nazioni Unite l’abrogazione della sua dichiarazione del 30 ott. 1937 (RU **1970** 1337). L’abrogazione ha preso effetto il 5 dic. 2001. |  |  |  |  |
-| <sup>h</sup>Il 10 gen. 1974, il Governo francese ha notificato al Segretario generale delle Nazioni Unite l’abrogazione della sua dichiarazione del 20 mag. 1966 (RU **1970** 1337). L’abrogazione ha preso effetto il 10 gen. 1974. |  |  |  |  |
-| <sup>i</sup>La dichiarazione d’Israele del 17 ott. 1956 (RU **1959** 285, **1984** 977) è stata ritirata il 19 nov. 1985 con effetto dalla stessa data. |  |  |  |  |
-| <sup>j</sup>La dichiarazione degli Stati Uniti del 26 ago. 1946 (RU **1959** 287, **1984** 977) è stata ritirata il 7 ott. 1985 con effetto dal 7 apr. 1986. |  |  |  |  |
-| <sup>k</sup>La dichiarazione dell’Unione Sudafricana del 12 set. 1955 (RU **1959** 288) è stata revocata il 12 apr. 1967 con effetto immediato. |  |  |  |  |
-| <sup>l</sup>La dichiarazione della Turchia (RU **1959** 1019, **1970** 1336), limitata nel tempo, è giunta a scadenza. |  |  |  |  |
+| * Riserve.** Dichiarazioni e obiezioni.Le riserve, dichiarazioni e obiezioni, nonché le dichiarazioni previste dall’articolo 36 dello Statuto non sono pubblicate nella RU, ad eccezione delle dichiarazioni della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Le dichiarazioni di Bolivia, Brasile, Guatemala (non pubblicate nella RU) e Thailandia (RU **1959** 288), limitate nel tempo, sono giunte a scadenza.<sup>b</sup> Il 28 mag. 1999 i Governi di Bosnia ed Erzegovina, Croazia, Slovenia e Macedonia del Nord hanno depositato una comunicazione concernente la dichiarazione prevista dall’art. 36 par. 2 fatta dalla Repubblica federale di Jugoslavia (oggi Serbia) il 25 apr. 1999.<sup>c</sup> La dichiarazione del Canada del 10 mag. 1994 (RU **2005** 993) è stata abrogata il 28 ago. 2023. L’abrogazione ha preso effetto il 28 ago. 2023.<sup>d</sup> Dal 20 giu. 1997 al 30 giu. 1997 lo Statuto era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 20 giu. 1997 lo Statuto è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong.<sup>e</sup> Dal 13 dic. 1999 al 19 dic. 1999 lo Statuto era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999 lo Statuto è applicabile dal 20 dic. 1999 anche alla RAS Macao.<sup>f</sup> Il 5 dic. 2001, il Governo columbiano ha notificato al Segretario generale delle Nazioni Unite l’abrogazione della sua dichiarazione del 30 ott. 1937 (RU **1970** 1337). L’abrogazione ha preso effetto il 5 dic. 2001.<sup>g</sup> Il 10 gen. 1974, il Governo francese ha notificato al Segretario generale delle Nazioni Unite l’abrogazione della sua dichiarazione del 20 mag. 1966 (RU **1970** 1337). L’abrogazione ha preso effetto il 10 gen. 1974.<sup>h</sup> La dichiarazione d’Israele del 17 ott. 1956 (RU **1959** 285, **1984** 977) è stata ritirata il 19 nov. 1985 con effetto dalla stessa data.<sup>i</sup> La dichiarazione del Kenya del 12 apr. 1956 (RU **1965** 148) è stata ritirata il 24 set. 2021. Il ritiro ha preso effetto il 24 set. 2021.<sup>j</sup> Fino alla sua dissoluzione, la Repubblica federale socialista di Jugoslavia è stata uno dei membri originari delle Nazioni Unite secondo l’art. 3 dello Statuto (RS **0.120,**ratifica: 19.10.1945/entrata in vigore: 24.10.1945) e uno dei membri originari del presente Statuto (partecipazione: dal 24.10.1945). Il 4 feb. 2003 la Repubblica federale di Jugoslavia è diventata Serbia e Montenegro.<sup>k</sup> La dichiarazione degli Stati Uniti del 26 ago. 1946 (RU **1959** 287, **1984** 977) è stata ritirata il 7 ott. 1985 con effetto dal 7 apr. 1986.<sup>l</sup> La dichiarazione dell’Unione Sudafricana del 12 set. 1955 (RU **1959** 288) è stata revocata il 12 apr. 1967 con effetto immediato.<sup>m</sup> La dichiarazione della Turchia (RU **1959** 1019, **1970** 1336), limitata nel tempo, è giunta a scadenza.<sup>n</sup> 22 mag. 1990: Unificazione della Repubblica araba dello Yemen e della Repubblica democratica popolare dello Yemen che diventano Repubblica dello Yemen. |  |  |  |  |
 
-# Riserve e dichiarazioni, obiezioni e dichiarazioni previste dall’articolo 36
+# Dichiarazioni previste dall’articolo 36
 
-Svizzera**[^8]**
+Svizzera[^8]
 
 Il Consiglio federale autorizzato da un decreto federale dell'Assemblea federale del 12 marzo 1948 ed entrato in vigore il 17 giugno 1948,
 
