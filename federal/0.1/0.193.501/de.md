@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statut des Internationalen Gerichtshofs vom 26. Juni 1945"
 lang: "de"
-version: "2017-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20171122/de/xml/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20171122-de-xml-2.xml"
+version: "2023-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20230915/de/xml/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20230915-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 12. März 1948[^1]
 
 Schweizerische Beitrittsurkunde hinterlegt am 28. Juli 1948 <br>In Kraft getreten für die Schweiz am 28. Juli 1948
 
-(Stand am 22. November 2017)
+(Stand am 15. September 2023)
 
 ###### Art. 1
 
@@ -485,7 +485,7 @@ In der Ausübung seiner gutachtlichen Tätigkeit wird sich der Gerichtshof ausse
 
 Der Gerichtshof kann die Änderungen des vorliegenden Statuts, die er als notwendig erachtet, auf dem Wege einer schriftlichen Mitteilung an den Generalsekretär vorschlagen, damit sie nach den Bestimmungen von Artikel 69 geprüft werden.
 
-Geltungsbereich am 22. November 2017
+Geltungsbereich am 15. September 2023
 
 | Teilnehmerstaaten | Teilnahme seit |  | Datum der Hinterlegung der letzten Erklärung über die Anerkennung der obligatorischen Gerichtsbarkeit ge mäss Artikel 36 des Statuts |  |
 |---|---|---|---|---|
@@ -511,18 +511,18 @@ Geltungsbereich am 22. November 2017
 | Belize | 25. September | 1981 |  |  |
 | Benin | 20. September | 1960 |  |  |
 | Bhutan | 21. September | 1971 |  |  |
-| Bolivien <sup>f</sup> | 14. November | 1945 |  |  |
-| Bosnien und Herzegowina <sup>a</sup> | 22. Mai | 1992 |  |  |
+| Bolivien <sup>a</sup> | 14. November | 1945 |  |  |
+| Bosnien und Herzegowina <sup>b</sup> | 22. Mai | 1992 |  |  |
 | Botsuana* | 17. Oktober | 1966 | 16. März | 1970 |
-| Brasilien <sup>f</sup> | 24. Oktober | 1945 |  |  |
+| Brasilien <sup>a</sup> | 24. Oktober | 1945 |  |  |
 | Brunei | 21. September | 1984 |  |  |
 | Bulgarien* | 14. Dezember | 1955 | 2. Dezember | 2015 |
 | Burkina Faso | 20. September | 1960 |  |  |
 | Burundi | 18. September | 1962 |  |  |
 | Chile | 24. Oktober | 1945 |  |  |
 | China | 25. Oktober | 1971 |  |  |
-| Hongkong <sup>b</sup> | 1. Juli | 1997 |  |  |
-| Macau <sup>c</sup> | 20. Dezember | 1999 |  |  |
+| Hongkong <sup>c</sup> | 1. Juli | 1997 |  |  |
+| Macau <sup>d</sup> | 20. Dezember | 1999 |  |  |
 | Costa Rica* ** | 2. November | 1945 | 20. Februar | 1973 |
 | Côte d’Ivoire | 20. September | 1960 | 29. August | 2001 |
 | Dänemark | 24. Oktober | 1945 | 10. Dezember | 1956 |
@@ -534,53 +534,54 @@ Geltungsbereich am 22. November 2017
 | El Salvador* | 24. Oktober | 1945 | 27. November | 1978 |
 | Eritrea | 28. Mai | 1993 |  |  |
 | Estland* | 13. September | 1991 | 21. Oktober | 1991 |
+| Eswatini* | 24. September | 1968 | 26. Mai | 1969 |
 | Fidschi | 13. Oktober | 1970 |  |  |
 | Finnland | 14. Dezember | 1955 | 25. Juni | 1958 |
-| Frankreich <sup>g</sup> | 24. Oktober | 1945 |  |  |
+| Frankreich <sup>e</sup> | 24. Oktober | 1945 |  |  |
 | Gabun | 20. September | 1960 |  |  |
 | Gambia* | 21. September | 1965 | 22. Juni | 1966 |
 | Georgien* | 31. Juli | 1992 | 20. Juni | 1995 |
 | Ghana | 8. März | 1957 |  |  |
 | Grenada | 17. September | 1974 |  |  |
 | Griechenland<sup>*</sup> | 25. Oktober | 1945 | 14. Januar | 2015 |
-| Guatemala <sup>f</sup> | 21. November | 1945 |  |  |
+| Guatemala <sup>a</sup> | 21. November | 1945 |  |  |
 | Guinea | 12. Dezember | 1958 | 4. Dezember | 1998 |
 | Guinea-Bissau | 17. September | 1974 | 7. August | 1989 |
 | Guyana | 20. September | 1966 |  |  |
 | Haiti* | 24. Oktober | 1945 | 4. Oktober | 1921 |
 | Honduras* | 17. Dezember | 1945 | 6. Juni | 1986 |
-| Indien* | 30. Oktober | 1945 | 15. September | 1974 |
+| Indien* | 30. Oktober | 1945 | 27. September | 2019 |
 | Indonesien | 28. September | 1950 |  |  |
 | Irak | 21. Dezember | 1945 |  |  |
-| Iran | 24. Oktober | 1945 |  |  |
-| Irland | 14. Dezember | 1955 | 15. Dezember | 2011 |
+| Iran* | 24. Oktober | 1945 | 26. Juni | 2023 |
+| Irland* | 14. Dezember | 1955 | 15. Dezember | 2011 |
 | Island | 19. November | 1946 |  |  |
-| Israel <sup>h</sup> | 11. Mai | 1949 |  |  |
+| Israel <sup>f</sup> | 11. Mai | 1949 |  |  |
 | Italien* | 14. Dezember | 1955 | 25. November | 2014 |
 | Jamaika | 18. September | 1962 |  |  |
 | Japan* | 18. Dezember | 1956 | 6. Oktober | 2015 |
-| Jemen <sup>d</sup> | 30. September | 1947 |  |  |
+| Jemen <sup>g</sup> | 30. September | 1947 |  |  |
 | Jordanien | 14. Dezember | 1955 |  |  |
 | Kambodscha* | 14. Dezember | 1955 | 19. September | 1957 |
 | Kamerun* | 20. September | 1960 | 3. März | 1994 |
-| Kanada | 9. November | 1945 | 10. Mai | 1994 |
+| Kanada <sup>h</sup> | 9. November | 1945 |  |  |
 | Kap Verde | 16. September | 1975 |  |  |
 | Kasachstan | 2. März | 1992 |  |  |
 | Katar | 21. September | 1971 |  |  |
-| Kenia* | 16. Dezember | 1963 | 19. April | 1965 |
+| Kenia <sup>i</sup> | 16. Dezember | 1963 |  |  |
 | Kirgisistan | 2. März | 1992 |  |  |
-| Kolumbien <sup>i</sup> | 5. November | 1945 |  |  |
+| Kolumbien <sup>j</sup> | 5. November | 1945 |  |  |
 | Komoren | 12. November | 1975 |  |  |
 | Kongo (Brazzaville) | 20. September | 1960 |  |  |
 | Kongo (Kinshasa) | 20. September | 1960 | 8. Februar | 1989 |
 | Korea (Nord-) | 13. September | 1991 |  |  |
 | Korea (Süd-) | 13. September | 1991 |  |  |
-| Kroatien <sup>a</sup> | 22. Mai | 1992 |  |  |
+| Kroatien <sup>b</sup> | 22. Mai | 1992 |  |  |
 | Kuba | 24. Oktober | 1945 |  |  |
 | Kuwait | 14. Mai | 1963 |  |  |
 | Laos | 14. Dezember | 1955 |  |  |
 | Lesotho* | 17. Oktober | 1966 | 6. September | 2000 |
-| Lettland | 13. September | 1991 |  |  |
+| Lettland* | 13. September | 1991 | 24. September | 2019 |
 | Libanon | 24. Oktober | 1945 |  |  |
 | Liberia* | 2. November | 1945 | 20. März | 1952 |
 | Libyen | 14. Dezember | 1955 |  |  |
@@ -597,13 +598,12 @@ Geltungsbereich am 22. November 2017
 | Marshallinseln<sup>*</sup> | 13. September | 1991 | 24. April | 2013 |
 | Mauretanien | 27. Oktober | 1961 |  |  |
 | Mauritius* | 24. April | 1968 | 23. September | 1968 |
-| Mazedonien<sup>a</sup> | 8. April | 1993 |  |  |
 | Mexiko* | 7. November | 1945 | 28. Oktober | 1947 |
 | Mikronesien | 13. September | 1991 |  |  |
 | Moldau | 2. März | 1992 |  |  |
 | Monaco | 28. Mai | 1993 |  |  |
 | Mongolei | 27. Oktober | 1961 |  |  |
-| Montenegro* <sup>e</sup> | 28. Juni | 2006 | 25. April | 1999 |
+| Montenegro* <sup>k</sup> | 28. Juni | 2006 | 25. April | 1999 |
 | Mosambik | 16. September | 1975 |  |  |
 | Myanmar | 19. April | 1948 |  |  |
 | Namibia | 23. April | 1990 |  |  |
@@ -614,6 +614,7 @@ Geltungsbereich am 22. November 2017
 | Niederlande* | 10. Dezember | 1945 | 27. Februar | 2017 |
 | Niger | 20. September | 1960 |  |  |
 | Nigeria* | 7. Oktober | 1960 | 30. April | 1998 |
+| Nordmazedonien <sup>b</sup> | 8. April | 1993 |  |  |
 | Norwegen* | 27. November | 1945 | 24. Juni | 1996 |
 | Oman | 7. Oktober | 1971 |  |  |
 | Österreich* | 14. Dezember | 1955 | 19. Mai | 1971 |
@@ -638,27 +639,26 @@ Geltungsbereich am 22. November 2017
 | Schweden* | 19. November | 1946 | 6. April | 1957 |
 | Schweiz* | 28. Juli | 1948 | 28. Juli | 1948 |
 | Senegal* | 28. September | 1960 | 22. Oktober | 1985 |
-| Serbien* <sup>e</sup> | 1. November | 2000 | 25. April | 1999 |
+| Serbien* <sup>k</sup> | 1. November | 2000 | 25. April | 1999 |
 | Seychellen | 21. September | 1976 |  |  |
 | Sierra Leone | 27. September | 1961 |  |  |
 | Simbabwe | 25. August | 1980 |  |  |
 | Singapur | 21. September | 1965 |  |  |
 | Slowakei* | 19. Januar | 1993 | 28. Mai | 2004 |
-| Slowenien <sup>a</sup> | 22. Mai | 1992 |  |  |
+| Slowenien <sup>b</sup> | 22. Mai | 1992 |  |  |
 | Somalia* | 20. September | 1960 | 11. April | 1963 |
 | Spanien* | 14. Dezember | 1955 | 29. Oktober | 1990 |
 | Sri Lanka | 14. Dezember | 1955 |  |  |
 | St. Kitts und Nevis | 23. September | 1983 |  |  |
 | St. Lucia | 18. September | 1979 |  |  |
 | St. Vincent und die Grenadinen | 16. September | 1980 |  |  |
-| Südafrika <sup>j</sup> | 7. November | 1945 |  |  |
+| Südafrika <sup>l</sup> | 7. November | 1945 |  |  |
 | Sudan* | 12. November | 1956 | 2. Januar | 1958 |
 | Suriname* | 4. Dezember | 1975 | 31. August | 1987 |
-| Swasiland* | 24. September | 1968 | 26. Mai | 1969 |
 | Syrien | 24. Oktober | 1945 |  |  |
 | Tadschikistan | 2. März | 1992 |  |  |
 | Tansania | 26. April | 1964 |  |  |
-| Thailand <sup>f</sup> | 16. Dezember | 1946 |  |  |
+| Thailand <sup>a</sup> | 16. Dezember | 1946 |  |  |
 | Timor-Leste<sup>*</sup> | 27. September | 2002 | 4. Oktober | 2012 |
 | Togo* | 20. September | 1960 | 24. Oktober | 1979 |
 | Trinidad und Tobago | 18. September | 1962 |  |  |
@@ -666,7 +666,7 @@ Geltungsbereich am 22. November 2017
 | Tschechische Republik | 19. Januar | 1993 |  |  |
 | Tunesien | 12. November | 1956 |  |  |
 | Turkmenistan | 2. März | 1992 |  |  |
-| Türkei <sup>k</sup> | 24. Oktober | 1945 |  |  |
+| Türkei <sup>m</sup> | 24. Oktober | 1945 |  |  |
 | Uganda* | 25. Oktober | 1962 | 3. Oktober | 1963 |
 | Ukraine | 24. Oktober | 1945 |  |  |
 | Ungarn* | 14. Dezember | 1955 | 22. Oktober | 1992 |
@@ -675,24 +675,13 @@ Geltungsbereich am 22. November 2017
 | Vanuatu | 15. September | 1981 |  |  |
 | Venezuela | 15. November | 1945 |  |  |
 | Vereinigte Arabische Emirate | 9. Dezember | 1971 |  |  |
-| Vereinigte Staaten <sup>l</sup> | 24. Oktober | 1945 |  |  |
+| Vereinigte Staaten <sup>n</sup> | 24. Oktober | 1945 |  |  |
 | Vereinigtes Königreich* | 24. Oktober | 1945 | 22. Februar | 2017 |
 | Vietnam | 20. September | 1977 |  |  |
 | Zentralafrikanische Republik | 20. September | 1960 |  |  |
 | Zypern* | 20. September | 1960 | 3. September | 2002 |
-| * Vorbehalte und Erklärungen sowie Erklärungen nach Art. 36 des Statuts. <br>Die Vorbehalte und Erklärungen sowie die Erklärungen nach Artikel 36 des Statuts werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
-| <sup>a</sup> <sup>Am 28. Mai 1999 haben die Regierungen von Bosnien und Herzegowina, Kroatien, Slowenien und Mazedonien eine Mitteilung betreffend die Erklärung der Bundesrepublik Jugoslawien (heute: Serbien) betreffend Art. 36 Abs. 2 vom 25. April 1999 gemacht.</sup> |  |  |  |  |
-| <sup>b</sup> Vom 20. Juni 1997 bis zum 30. Juni 1997 war das Statut auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Statut seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
-| <sup>c</sup> Vom 13. Dez. 1999 bis zum 19. Dez. 1999 war das Statut auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. Dez. 1999 ist das Statut seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
-| <sup>d</sup> 22.05.1990: Vereinigung der Jemenitischen Arabischen Republik und der Demokratischen Volksrepublik Jemen zur Republik Jemen. |  |  |  |  |
-| <sup>e</sup> Die Sozialistische Föderative Republik Jugoslawien war bis zu ihrer Aufteilung eines der ursprünglichen Mitglieder der Vereinten Nationen nach Artikel 3 der Charta (RS **0.120**Ratifikation: 19.10.1945/In-Kraft-Treten: 24.10.1945) und dieses Statuts (Teilnahme seit 24.10.1945). Am 04.02.2003 wird die Bundesrepublik Jugoslawien zu Serbien und Montenegro. |  |  |  |  |
-| <sup>f</sup> Die von Bolivien, Brasilien, Guatemala (in der AS nicht veröffentlicht) und Thailand <br>(AS **1959** 296) befristet abgegebenen Erklärungen sind infolge Zeitablaufs gegenstandslos geworden. |  |  |  |  |
-| <sup>g</sup> Die französische Regierung hat am 10. Januar 1974 dem Generalsekretär der Vereinten Nationen die Aufhebung ihrer Erklärung vom 20. Mai 1966 (AS **1970** 1340) notifiziert. Diese Aufhebung ist am 10. Januar 1974 in Kraft getreten. |  |  |  |  |
-| <sup>h</sup> Die Erklärung von Israel vom 17. Okt. 1956 (AS **1959** 281, **1984** 977) wurde am <br>19. Nov. 1985 mit Wirkung vom gleichen Tag zurückgezogen. |  |  |  |  |
-| <sup>i</sup> Die kolumbianische Regierung hat am 5. Dezember 2001 dem Generalsekretär der Vereinten Nationen die Aufhebung ihrer Erklärung vom 30. Oktober 1937 (AS **1970** 1340) notifiziert. Diese Aufhebung ist am 5. Dezember 2001 in Kraft getreten. |  |  |  |  |
-| <sup>j</sup> Die Erklärung der Südafrikanischen Union vom 12. September 1955 (AS **1959** 295) wurde am 12. April 1967 mit Wirkung vom gleichen Tag zurückgezogen. |  |  |  |  |
-| <sup>k</sup> Die von der Türkei (AS **1959**, 992, **1970** 1339) befristet abgegebenen Erklärungen sind infolge Zeitablaufs gegenstandslos geworden. |  |  |  |  |
-| <sup>l</sup> Die Erklärung der Vereinigten Staaten von Amerika vom 26. Aug. 1946 (AS **1959** 298, **1984** 977) wurde am 7. Okt. 1985 mit Wirkung ab 7. April 1986 zurückgezogen. |  |  |  |  |
+| * Vorbehalte, Erklärungen und Erklärungen nach Art. 36 des Statuts.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen sowie die Erklärungen nach Artikel 36 des Statuts werden in der AS nicht veröffentlicht, mit Ausnahme der Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Die von Bolivien, Brasilien, Guatemala (in der AS nicht veröffentlicht) und Thailand <br>(AS **1959** 296) befristet abgegebenen Erklärungen sind infolge Zeitablaufs gegenstandslos geworden.<sup>b</sup> Am 28. Mai 1999 haben die Regierungen von Bosnien und Herzegowina, Kroatien, Slowenien und Nordmazedonien eine Mitteilung betreffend die Erklärung der Bundesrepublik Jugoslawien (heute: Serbien) betreffend Art. 36 Abs. 2 vom 25. April 1999 gemacht.<sup>c</sup> Vom 20. Juni 1997 bis zum 30. Juni 1997 war das Statut auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Statut seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>d</sup> Vom 13. Dezember 1999 bis zum 19. Dezember 1999 war das Statut auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. Dezember 1999 ist das Statut seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.<sup>e</sup> Die französische Regierung hat am 10. Januar 1974 dem Generalsekretär der Vereinten Nationen die Aufhebung ihrer Erklärung vom 20. Mai 1966 (AS **1970** 1340) notifiziert. Diese Aufhebung ist am 10. Januar 1974 in Kraft getreten.<sup>f</sup> Die Erklärung von Israel vom 17. Oktober 1956 (AS **1959** 281, **1984** 977) wurde am <br>19. November 1985 mit Wirkung vom gleichen Tag zurückgezogen.<sup>g</sup> 22. Mai 1990: Vereinigung der Jemenitischen Arabischen Republik und der Demokratischen Volksrepublik Jemen zur Republik Jemen.<sup>h</sup> Die Erklärung Kanadas vom 10. Mai 1994 (AS **2005** 993) wurde am 28. August 2023 aufgehoben. Die Aufhebung ist am 28. August 2023 wirksam geworden.<sup>i</sup> Die Erklärung von Kenia vom 12. April 1965 (AS **1965** 148) wurde am 24. September 2021 zurückgezogen. Der Rückzug ist am 24. September 2021 wirksam geworden.<sup>j</sup> Die kolumbianische Regierung hat am 5. Dezember 2001 dem Generalsekretär der Vereinten Nationen die Aufhebung ihrer Erklärung vom 30. Oktober 1937 (AS **1970** 1340) notifiziert. Diese Aufhebung ist am 5. Dezember 2001 in Kraft getreten.<sup>k</sup> Die Sozialistische Föderative Republik Jugoslawien war bis zu ihrer Aufteilung eines der ursprünglichen Mitglieder der Vereinten Nationen nach Artikel 3 der Charta (RS **0.120**Ratifikation: 19.10.1945/Inkrafttreten: 24.10.1945) und dieses Statuts (Teilnahme seit 24.10.1945). Am 4. Febr. 2003 wird die Bundesrepublik Jugoslawien zu Serbien und Montenegro.<sup>l</sup> Die Erklärung der Südafrikanischen Union vom 12. September 1955 (AS **1959** 295) wurde am 12. April 1967 mit Wirkung vom gleichen Tag zurückgezogen.<sup>m</sup> Die von der Türkei (AS **1959**, 992, **1970** 1339) befristet abgegebenen Erklärungen sind infolge Zeitablaufs gegenstandslos geworden.<sup>n</sup> Die Erklärung der Vereinigten Staaten von Amerika vom 26. Aug. 1946 (AS **1959** 298, **1984** 977) wurde am 7. Oktober 1985 mit Wirkung ab 7. April 1986 zurückgezogen. |  |  |  |  |
 
 # Erklärungen gemäss Artikel 36 des Statuts
 

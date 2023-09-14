@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statut de la Cour internationale de Justice, du 26 juin 1945"
 lang: "fr"
-version: "2017-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20171122/fr/xml/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20171122-fr-xml-2.xml"
+version: "2023-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20230915/fr/xml/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20230915-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Texte original
 
 Statut de la Cour internationale de Justice du 26 juin 1945
 
-Approuvé par l'Assemblée fédérale le 12 mars 1948[^1]
+Approuvé par l’Assemblée fédérale le 12 mars 1948[^1]<br>Instrument d’adhésion déposé par la Suisse le 28 juillet 1948<br>Entré en vigueur pour la Suisse le 28 juillet 1948
 
-Instrument d’adhésion déposé par la Suisse le 28 juillet 1948
-
-Entré en vigueur pour la Suisse le 28 juillet 1948
-
-(Etat le 22 novembre 2017)
+(État le 15 septembre 2023)
 
 ###### Art. 1
 
@@ -37,9 +33,9 @@ La Cour est un corps de magistrats indépendants, élus, sans égard à leur nat
 
 ###### Art. 3
 
-<sup>1.</sup> La Cour se compose de quinze membres. Elle ne pourra comprendre plus d’un ressortissant du même Etat.
+<sup>1.</sup> La Cour se compose de quinze membres. Elle ne pourra comprendre plus d’un ressortissant du même État.
 
-<sup>2.</sup> A cet égard, celui qui pourrait être considéré comme le ressortissant de plus d’un Etat sera censé être ressortissant de celui où il exerce habituellement ses droits civils et politiques.
+<sup>2.</sup> À cet égard, celui qui pourrait être considéré comme le ressortissant de plus d’un État sera censé être ressortissant de celui où il exerce habituellement ses droits civils et politiques.
 
 ###### Art. 4
 
@@ -47,11 +43,11 @@ La Cour est un corps de magistrats indépendants, élus, sans égard à leur nat
 
 <sup>2.</sup> En ce qui concerne les Membres des Nations Unies qui ne sont pas représentés à la Cour permanente d’Arbitrage, les candidats seront présentés par des groupes nationaux, désignés à cet effet par leurs gouvernements, dans les mêmes conditions que celles stipulées pour les membres de la Cour permanente d’Arbitrage par l’art. 44 de la Convention de La Haye de 1907 sur le règlement pacifique des conflits[^3].
 
-<sup>3.</sup> En l’absence d’accord spécial, l’Assemblée générale, sur la recommandation du Conseil de Sécurité, réglera les conditions auxquelles peut participer à l’élection des membres de la Cour un Etat qui, tout en étant partie au présent Statut, n’est pas membre des Nations Unies.
+<sup>3.</sup> En l’absence d’accord spécial, l’Assemblée générale, sur la recommandation du Conseil de Sécurité, réglera les conditions auxquelles peut participer à l’élection des membres de la Cour un État qui, tout en étant partie au présent Statut, n’est pas membre des Nations Unies.
 
 ###### Art. 5
 
-<sup>1.</sup> Trois mois au moins avant la date de l’élection, le Secrétaire général des Nations Unies invite par écrit les membres de la Cour permanente d’Arbitrage appartenant aux Etats qui sont parties au présent Statut, ainsi que les membres des groupes nationaux désignés conformément au par. 2 de l’art. 4, à procéder dans un délai déterminé, par groupes nationaux, à la présentation de personnes en situation de remplir les fonctions de membre de la Cour.
+<sup>1.</sup> Trois mois au moins avant la date de l’élection, le Secrétaire général des Nations Unies invite par écrit les membres de la Cour permanente d’Arbitrage appartenant aux États qui sont parties au présent Statut, ainsi que les membres des groupes nationaux désignés conformément au par. 2 de l’art. 4, à procéder dans un délai déterminé, par groupes nationaux, à la présentation de personnes en situation de remplir les fonctions de membre de la Cour.
 
 <sup>2.</sup> Chaque groupe ne peut, en aucun cas, présenter plus de quatre personnes, dont deux au plus de sa nationalité. En aucun cas, il ne peut être présenté un nombre de candidats plus élevé que le double des sièges à pourvoir.
 
@@ -79,7 +75,7 @@ Dans toute élection, les électeurs auront en vue que les personnes appelées �
 
 <sup>2.</sup> Le vote au Conseil de Sécurité, soit pour l’élection des juges, soit pour la nomination des membres de la commission visée à l’art. 12 ci‑après, ne comportera aucune distinction entre membres permanents et membres non permanents du Conseil de Sécurité.
 
-<sup>3.</sup> Au cas où le double scrutin de l’Assemblée générale et du Conseil de Sécurité se porterait sur plus d’un ressortissant du même Etat, le plus âgé est seul élu.
+<sup>3.</sup> Au cas où le double scrutin de l’Assemblée générale et du Conseil de Sécurité se porterait sur plus d’un ressortissant du même État, le plus âgé est seul élu.
 
 ###### Art. 11
 
@@ -145,7 +141,7 @@ Tout membre de la Cour doit, avant d’entrer en fonction, en séance publique, 
 
 ###### Art. 21
 
-<sup>1.</sup> La Cour nomme, pour trois ans, son Président et son Vice‑Président ; ils sont rééligibles.
+<sup>1.</sup> La Cour nomme, pour trois ans, son Président et son Vice‑Président; ils sont rééligibles.
 
 <sup>2.</sup> Elle nomme son Greffier et peut pourvoir à la nomination de tels autres fonctionnaires qui seraient nécessaires.
 
@@ -245,7 +241,7 @@ Les frais de la Cour sont supportés par les Nations Unies de la manière que l�
 
 ###### Art. 34
 
-<sup>1.</sup> Seuls les Etats ont qualité pour se présenter devant la Cour.
+<sup>1.</sup> Seuls les États ont qualité pour se présenter devant la Cour.
 
 <sup>2.</sup> La Cour, dans les conditions prescrites par son Règlement, pourra demander aux organisations internationales publiques des renseignements relatifs aux affaires portées devant elle, et recevra également lesdits renseignements qui lui seraient présentés par ces organisations de leur propre initiative.
 
@@ -253,11 +249,11 @@ Les frais de la Cour sont supportés par les Nations Unies de la manière que l�
 
 ###### Art. 35
 
-<sup>1.</sup> La Cour est ouverte aux Etats parties au présent Statut.
+<sup>1.</sup> La Cour est ouverte aux États parties au présent Statut.
 
-<sup>2.</sup> Les conditions auxquelles elle est ouverte aux autres Etats sont, sous réserve des dispositions particulières des traités en vigueur, réglées par le Conseil de Sécurité, et, dans tous les cas, sans qu’il puisse en résulter pour les parties aucune inégalité devant la Cour.
+<sup>2.</sup> Les conditions auxquelles elle est ouverte aux autres États sont, sous réserve des dispositions particulières des traités en vigueur, réglées par le Conseil de Sécurité, et, dans tous les cas, sans qu’il puisse en résulter pour les parties aucune inégalité devant la Cour.
 
-<sup>3.</sup> Lorsqu’un Etat, qui n’est pas Membre des Nations Unies, est partie en cause, la Cour fixera la contribution aux frais de la Cour que cette partie devra supporter. Toutefois, cette disposition ne s’appliquera pas, si cet Etat participe aux dépenses de la Cour.
+<sup>3.</sup> Lorsqu’un État, qui n’est pas Membre des Nations Unies, est partie en cause, la Cour fixera la contribution aux frais de la Cour que cette partie devra supporter. Toutefois, cette disposition ne s’appliquera pas, si cet État participe aux dépenses de la Cour.
 
 ###### Art. 36
 
@@ -265,14 +261,14 @@ Les frais de la Cour sont supportés par les Nations Unies de la manière que l�
 
 <sup>2.</sup>
 
-Les Etats parties au présent Statut pourront, à n’importe quel moment, déclarer reconnaître comme obligatoire de plein droit et sans convention spéciale, à l’égard de tout autre Etat acceptant la même obligation, la juridiction de la Cour sur tous les différends d’ordre juridique ayant pour objet:
+Les États parties au présent Statut pourront, à n’importe quel moment, déclarer reconnaître comme obligatoire de plein droit et sans convention spéciale, à l’égard de tout autre État acceptant la même obligation, la juridiction de la Cour sur tous les différends d’ordre juridique ayant pour objet:
 
 - a. l’interprétation d’un traité;
 - b. tout point de droit international,
 - c. la réalité de tout fait qui, s’il était établi, constituerait la violation d’un engagement international;
 - d. la nature ou l’étendue de la réparation due pour la rupture d’un engagement international.
 
-<sup>3.</sup> Les déclarations ci‑dessus visées pourront être faites purement et simplement ou sous condition de réciprocité de la part de plusieurs ou de certains Etats, ou pour un délai déterminé.
+<sup>3.</sup> Les déclarations ci‑dessus visées pourront être faites purement et simplement ou sous condition de réciprocité de la part de plusieurs ou de certains États, ou pour un délai déterminé.
 
 <sup>4.</sup> Ces déclarations seront remises au Secrétaire général des Nations Unies qui en transmettra copie aux parties au présent Statut ainsi qu’au Greffier de la Cour.
 
@@ -290,7 +286,7 @@ Lorsqu’un traité ou une convention en vigueur prévoit le renvoi à une jurid
 
 La Cour, dont la mission est de régler conformément au droit international les différends qui lui sont soumis, applique:
 
-- a. les conventions internationales, soit générales, soit spéciales, établissant des règles expressément reconnues par les Etats en litige,
+- a. les conventions internationales, soit générales, soit spéciales, établissant des règles expressément reconnues par les États en litige;
 - b. la coutume internationale comme preuve d’une pratique générale acceptée comme étant le droit;
 - c. les principes généraux de droit reconnus par les nations civilisées;
 - d. sous réserve de la disposition de l’art. 59, les décisions judiciaires et la doctrine des publicistes les plus qualifiés des différentes nations, comme moyen auxiliaire de détermination des règles de droit.
@@ -303,7 +299,7 @@ La Cour, dont la mission est de régler conformément au droit international les
 
 <sup>1.</sup> Les langues officielles de la Cour sont le français et l’anglais. Si les parties sont d’accord pour que toute la procédure ait lieu en français, le jugement sera prononcé en cette langue. Si les parties sont d’accord pour que toute la procédure ait lieu en anglais, le jugement sera prononcé en cette langue.
 
-<sup>2.</sup> A défaut d’un accord fixant la langue dont il sera fait usage, les parties pourront employer pour les plaidoiries celle des deux langues qu’elles préféreront, et l’arrêt de la Cour sera rendu en français et en anglais. En ce cas, la Cour désignera en même temps celui des deux textes qui fera foi.
+<sup>2.</sup> À défaut d’un accord fixant la langue dont il sera fait usage, les parties pourront employer pour les plaidoiries celle des deux langues qu’elles préféreront, et l’arrêt de la Cour sera rendu en français et en anglais. En ce cas, la Cour désignera en même temps celui des deux textes qui fera foi.
 
 <sup>3.</sup> La Cour, à la demande de toute partie, autorisera l’emploi par cette partie d’une langue autre que le français ou l’anglais.
 
@@ -313,7 +309,7 @@ La Cour, dont la mission est de régler conformément au droit international les
 
 <sup>2.</sup> Le Greffier donne immédiatement communication de la requête à tous intéressés.
 
-<sup>3.</sup> Il en informe également les Membres des Nations Unies par l’entremise du Secrétaire général, ainsi que les autres Etats admis à ester en justice devant la Cour.
+<sup>3.</sup> Il en informe également les Membres des Nations Unies par l’entremise du Secrétaire général, ainsi que les autres États admis à ester en justice devant la Cour.
 
 ###### Art. 41
 
@@ -343,7 +339,7 @@ La Cour, dont la mission est de régler conformément au droit international les
 
 ###### Art. 44
 
-<sup>1.</sup> Pour toute notification à faire à d’autres personnes que les agents, conseils et avocats, la Cour s’adresse directement au gouvernement de l’Etat sur le territoire duquel la notification doit produire effet.
+<sup>1.</sup> Pour toute notification à faire à d’autres personnes que les agents, conseils et avocats, la Cour s’adresse directement au gouvernement de l’État sur le territoire duquel la notification doit produire effet.
 
 <sup>2.</sup> Il en est de même s’il s’agit de faire procéder sur place à l’établissement de tous moyens de preuve.
 
@@ -371,7 +367,7 @@ La Cour peut, même avant tout débat, demander aux agents de produire tout docu
 
 ###### Art. 50
 
-A tout moment, la Cour peut confier une enquête ou une expertise à toute personne, corps, bureau, commission ou organe de son choix.
+À tout moment, la Cour peut confier une enquête ou une expertise à toute personne, corps, bureau, commission ou organe de son choix.
 
 ###### Art. 51
 
@@ -437,13 +433,13 @@ L’arrêt est définitif et sans recours. En cas de contestation sur le sens et
 
 ###### Art. 62
 
-<sup>1.</sup> Lorsqu’un Etat estime que, dans un différend, un intérêt d’ordre juridique est pour lui en cause, il peut adresser à la Cour une requête, à fin d’intervention.
+<sup>1.</sup> Lorsqu’un État estime que, dans un différend, un intérêt d’ordre juridique est pour lui en cause, il peut adresser à la Cour une requête, à fin d’intervention.
 
 <sup>2.</sup> La Cour décide.
 
 ###### Art. 63
 
-<sup>1.</sup> Lorsqu’il s’agit de l’interprétation d’une convention à laquelle ont participé d’autres Etats que les parties en litige, le Greffier les avertit sans délai.
+<sup>1.</sup> Lorsqu’il s’agit de l’interprétation d’une convention à laquelle ont participé d’autres États que les parties en litige, le Greffier les avertit sans délai.
 
 <sup>2.</sup> Chacun d’eux a le droit d’intervenir au procès, et s’il exerce cette faculté, l’interprétation contenue dans la sentence est également obligatoire à son égard.
 
@@ -461,17 +457,17 @@ S’il n’en est autrement décidé par la Cour, chaque partie supporte ses fra
 
 ###### Art. 66
 
-<sup>1.</sup> Le Greffier notifie immédiatement la requête demandant l’avis consultatif à tous les Etats admis à ester en justice devant la Cour.
+<sup>1.</sup> Le Greffier notifie immédiatement la requête demandant l’avis consultatif à tous les États admis à ester en justice devant la Cour.
 
-<sup>2.</sup> En outre, à tout Etat admis à ester devant la Cour et à toute organisation internationale jugés, par la Cour ou par le Président si elle ne siège pas, susceptibles de fournir des renseignements sur la question, le Greffier fait connaître, par communication spéciale et directe, que la Cour est disposée à recevoir des exposés écrits dans un délai à fixer par le Président, ou à entendre des exposés oraux au cours d’une audience publique tenue à cet effet.
+<sup>2.</sup> En outre, à tout État admis à ester devant la Cour et à toute organisation internationale jugés, par la Cour ou par le Président si elle ne siège pas, susceptibles de fournir des renseignements sur la question, le Greffier fait connaître, par communication spéciale et directe, que la Cour est disposée à recevoir des exposés écrits dans un délai à fixer par le Président, ou à entendre des exposés oraux au cours d’une audience publique tenue à cet effet.
 
-<sup>3.</sup> Si un de ces Etats, n’ayant pas été l’objet de la communication spéciale visée au par. 2 du présent article, exprime le désir de soumettre un exposé écrit ou d’être entendu, la Cour statue.
+<sup>3.</sup> Si un de ces États, n’ayant pas été l’objet de la communication spéciale visée au par. 2 du présent article, exprime le désir de soumettre un exposé écrit ou d’être entendu, la Cour statue.
 
-<sup>4.</sup> Les Etats ou organisations qui ont présenté des exposés écrits ou oraux sont admis à discuter les exposés faits par d’autres Etats et organisations dans les formes, mesures et délais fixés, dans chaque cas d’espèce, par la Cour ou, si elle ne siège pas, par le Président. A cet effet, le Greffier communique, en temps voulu, les exposés écrits aux Etats ou organisations qui en ont eux‑mêmes présenté.
+<sup>4.</sup> Les États ou organisations qui ont présenté des exposés écrits ou oraux sont admis à discuter les exposés faits par d’autres États et organisations dans les formes, mesures et délais fixés, dans chaque cas d’espèce, par la Cour ou, si elle ne siège pas, par le Président. À cet effet, le Greffier communique, en temps voulu, les exposés écrits aux États ou organisations qui en ont eux‑mêmes présenté.
 
 ###### Art. 67
 
-La Cour prononcera ses avis consultatifs en audience publique, le Secrétaire général et les représentants des Membres des Nations Unies, des autres Etats et des organisations internationales directement intéressés étant prévenus.
+La Cour prononcera ses avis consultatifs en audience publique, le Secrétaire général et les représentants des Membres des Nations Unies, des autres États et des organisations internationales directement intéressés étant prévenus.
 
 ###### Art. 68
 
@@ -481,15 +477,15 @@ Dans l’exercice de ses attributions consultatives, la Cour s’inspirera en ou
 
 ###### Art. 69
 
-Les amendements au présent Statut seront effectués par la même procédure que celle prévue pour les amendements à la Charte des Nations Unies[^7], sous réserve des dispositions qu’adopterait l’Assemblée générale, sur la recommandation du Conseil de Sécurité, pour régler la participation à cette procédure des Etats qui, tout en ayant accepté le présent Statut de la Cour, ne sont pas Membres des Nations Unies.
+Les amendements au présent Statut seront effectués par la même procédure que celle prévue pour les amendements à la Charte des Nations Unies[^7], sous réserve des dispositions qu’adopterait l’Assemblée générale, sur la recommandation du Conseil de Sécurité, pour régler la participation à cette procédure des États qui, tout en ayant accepté le présent Statut de la Cour, ne sont pas Membres des Nations Unies.
 
 ###### Art. 70
 
 La Cour pourra proposer les amendements qu’elle jugera nécessaire d’apporter au présent Statut, par la voie de communications écrites adressées au Secrétaire général, aux fins d’examen conformément aux dispositions de l’art. 69.
 
-Champ d’application le 22 novembre 2017
+Champ d’application le 15 septembre 2023
 
-| Etats parties | Participation dès le |  | Date du dépôt de la dernière déclaration de reconnaissance obligatoire selon l’art. 36 du Statut |  |
+| États parties | Participation dès le |  | Date du dépôt de la dernière déclaration de reconnaissance obligatoire selon l’art. 36 du Statut |  |
 |---|---|---|---|---|
 | Afghanistan | 19 novembre | 1946 |  |  |
 | Afrique du Sud <sup>a</sup> | 7 novembre | 1945 |  |  |
@@ -524,14 +520,14 @@ Champ d’application le 22 novembre 2017
 | Burundi | 18 septembre | 1962 |  |  |
 | Cambodge* | 14 décembre | 1955 | 19 septembre | 1957 |
 | Cameroun* | 20 septembre | 1960 | 3 mars | 1994 |
-| Canada | 9 novembre | 1945 | 10 mai | 1994 |
+| Canada <sup>d</sup> | 9 novembre | 1945 |  |  |
 | Cap-Vert | 16 septembre | 1975 |  |  |
 | Chili | 24 octobre | 1945 |  |  |
 | Chine | 25 octobre | 1971 |  |  |
-| [tab] Hong Kong <sup>d</sup> | 1<sup>er</sup> juillet | 1997 |  |  |
-| [tab] Macao <sup>e</sup> | 20 décembre | 1999 |  |  |
+| [tab] Hong Kong <sup>e</sup> | 1<sup>er</sup> juillet | 1997 |  |  |
+| [tab] Macao <sup>f</sup> | 20 décembre | 1999 |  |  |
 | Chypre* | 20 septembre | 1960 | 3 septembre | 2002 |
-| Colombie <sup>f</sup> | 5 novembre | 1945 |  |  |
+| Colombie <sup>g</sup> | 5 novembre | 1945 |  |  |
 | Comores | 12 novembre | 1975 |  |  |
 | Congo (Brazzaville) | 20 septembre | 1960 |  |  |
 | Congo (Kinshasa) | 20 septembre | 1960 | 8 février | 1989 |
@@ -544,18 +540,19 @@ Champ d’application le 22 novembre 2017
 | Danemark | 24 octobre | 1945 | 10 décembre | 1956 |
 | Djibouti* | 20 septembre | 1977 | 2 septembre | 2005 |
 | Dominique* | 18 décembre | 1978 | 24 mars | 2006 |
-| Egypte | 24 octobre | 1945 | 22 juillet | 1957 |
+| Égypte | 24 octobre | 1945 | 22 juillet | 1957 |
 | El Salvador* | 24 octobre | 1945 | 27 novembre | 1978 |
-| Emirats arabes unis | 9 décembre | 1971 |  |  |
-| Equateur | 21 décembre | 1945 |  |  |
-| Erythrée | 28 mai | 1993 |  |  |
+| Émirats arabes unis | 9 décembre | 1971 |  |  |
+| Équateur | 21 décembre | 1945 |  |  |
+| Érythrée | 28 mai | 1993 |  |  |
 | Espagne* | 14 décembre | 1955 | 29 octobre | 1990 |
 | Estonie* | 13 septembre | 1991 | 21 octobre | 1991 |
-| Etats-Unis <sup>g</sup> | 24 octobre | 1945 |  |  |
-| Ethiopie | 13 novembre | 1945 |  |  |
+| Eswatini* | 24 septembre | 1968 | 25 mai | 1969 |
+| États-Unis <sup>h</sup> | 24 octobre | 1945 |  |  |
+| Éthiopie | 13 novembre | 1945 |  |  |
 | Fidji | 13 octobre | 1970 |  |  |
 | Finlande | 14 décembre | 1955 | 25 juin | 1958 |
-| France <sup>h</sup> | 24 octobre | 1945 |  |  |
+| France <sup>i</sup> | 24 octobre | 1945 |  |  |
 | Gabon | 20 septembre | 1960 |  |  |
 | Gambie* | 21 septembre | 1965 | 22 juin | 1966 |
 | Géorgie* | 31 juillet | 1992 | 20 juin | 1995 |
@@ -570,32 +567,33 @@ Champ d’application le 22 novembre 2017
 | Haïti* | 24 octobre | 1945 | 4 octobre | 1921 |
 | Honduras* | 17 décembre | 1945 | 6 juin | 1989 |
 | Hongrie* | 14 décembre | 1955 | 22 octobre | 1992 |
-| Iles Marshall* | 13 septembre | 1991 | 24 avril | 2013 |
-| Inde* | 30 octobre | 1945 | 15 septembre | 1974 |
+| Îles Marshall* | 13 septembre | 1991 | 24 avril | 2013 |
+| Îles Salomon | 19 septembre | 1978 |  |  |
+| Inde* | 30 octobre | 1945 | 27 septembre | 2019 |
 | Indonésie | 28 septembre | 1950 |  |  |
-| Iran | 24 octobre | 1945 |  |  |
+| Iran* | 24 octobre | 1945 | 26 juin | 2023 |
 | Iraq | 21 décembre | 1945 |  |  |
-| Irlande | 14 décembre | 1955 | 15 décembre | 2011 |
+| Irlande* | 14 décembre | 1955 | 15 décembre | 2011 |
 | Islande | 19 novembre | 1946 |  |  |
-| Israël <sup>i</sup> | 11 mai | 1949 |  |  |
+| Israël <sup>j</sup> | 11 mai | 1949 |  |  |
 | Italie* | 14 décembre | 1955 | 25 novembre | 2014 |
 | Jamaïque | 18 septembre | 1962 |  |  |
 | Japon* | 18 décembre | 1956 | 6 octobre | 2015 |
 | Jordanie | 14 décembre | 1955 |  |  |
 | Kazakhstan | 2 mars | 1992 |  |  |
-| Kenya* | 16 décembre | 1963 | 19 avril | 1965 |
+| Kenya <sup>k</sup> | 16 décembre | 1963 |  |  |
 | Kirghizistan | 2 mars | 1992 |  |  |
 | Koweït | 14 mai | 1963 |  |  |
 | Laos | 14 décembre | 1955 |  |  |
 | Lesotho* | 17 octobre | 1966 | 6 septembre | 2000 |
-| Lettonie | 13 septembre | 1991 |  |  |
+| Lettonie* | 13 septembre | 1991 | 24 septembre | 2019 |
 | Liban | 24 octobre | 1945 |  |  |
 | Libéria* | 2 novembre | 1945 | 20 mars | 1952 |
 | Libye | 14 décembre | 1955 |  |  |
 | Liechtenstein* | 29 mars | 1950 | 29 mars | 1950 |
 | Lituanie* | 13 septembre | 1991 | 26 septembre | 2012 |
 | Luxembourg* | 24 octobre | 1945 | 15 septembre | 1930 |
-| Macédoine <sup>c</sup> | 8 avril | 1993 |  |  |
+| Macédoine du Nord <sup>c</sup> | 8 avril | 1993 |  |  |
 | Madagascar* | 20 septembre | 1960 | 2 juillet | 1992 |
 | Malaisie | 17 septembre | 1957 |  |  |
 | Malawi* | 1<sup>er</sup> décembre | 1964 | 12 décembre | 1966 |
@@ -610,7 +608,7 @@ Champ d’application le 22 novembre 2017
 | Moldova | 2 mars | 1992 |  |  |
 | Monaco | 28 mai | 1993 |  |  |
 | Mongolie | 27 octobre | 1961 |  |  |
-| Monténégro* | 28 juin | 2006 | 25 avril | 1999 |
+| Monténégro* <sup>l</sup> | 28 juin | 2006 | 25 avril | 1999 |
 | Mozambique | 16 septembre | 1975 |  |  |
 | Myanmar | 19 avril | 1948 |  |  |
 | Namibie | 23 avril | 1990 |  |  |
@@ -646,11 +644,10 @@ Champ d’application le 22 novembre 2017
 | Saint-Marin | 2 mars | 1992 |  |  |
 | Saint-Vincent-et-les Grenadines | 16 septembre | 1980 |  |  |
 | Sainte-Lucie | 18 septembre | 1979 |  |  |
-| Salomon, Iles | 19 septembre | 1978 |  |  |
 | Samoa | 15 décembre | 1976 |  |  |
 | Sao Tomé-et-Principe | 16 septembre | 1975 |  |  |
 | Sénégal* | 28 septembre | 1960 | 22 octobre | 1985 |
-| Serbie* <sup>j</sup> | 1<sup>er</sup> novembre | 2000 | 25 avril | 1999 |
+| Serbie* <sup>l</sup> | 1<sup>er</sup> novembre | 2000 | 25 avril | 1999 |
 | Seychelles | 21 septembre | 1976 |  |  |
 | Sierra Leone | 27 septembre | 1961 |  |  |
 | Singapour | 21 septembre | 1965 |  |  |
@@ -662,7 +659,6 @@ Champ d’application le 22 novembre 2017
 | Suède* | 19 novembre | 1946 | 6 avril | 1957 |
 | Suisse* | 28 juillet | 1948 | 28 juillet | 1948 |
 | Suriname* | 4 décembre | 1975 | 31 août | 1987 |
-| Swaziland* | 24 septembre | 1968 | 25 mai | 1969 |
 | Syrie | 24 octobre | 1945 |  |  |
 | Tadjikistan | 2 mars | 1992 |  |  |
 | Tanzanie | 26 avril | 1964 |  |  |
@@ -673,36 +669,24 @@ Champ d’application le 22 novembre 2017
 | Trinité-et-Tobago | 18 septembre | 1962 |  |  |
 | Tunisie | 12 novembre | 1956 |  |  |
 | Turkménistan | 2 mars | 1992 |  |  |
-| Turquie <sup>k</sup> | 24 octobre | 1945 |  |  |
+| Turquie <sup>m</sup> | 24 octobre | 1945 |  |  |
 | Ukraine | 24 octobre | 1945 |  |  |
 | Uruguay* | 18 décembre | 1945 | 19 janvier | 1921 |
 | Vanuatu | 15 septembre | 1981 |  |  |
 | Venezuela | 15 novembre | 1945 |  |  |
 | Vietnam | 20 septembre | 1977 |  |  |
-| Yémen <sup>l</sup> | 30 septembre | 1947 |  |  |
+| Yémen <sup>n</sup> | 30 septembre | 1947 |  |  |
 | Zambie | 1<sup>er</sup> décembre | 1964 |  |  |
 | Zimbabwe | 25 août | 1980 |  |  |
-| * Réserves et déclarations ainsi que les déclarations selon art. 36 du Statut.** Objections.Les réserves, déclarations et les objections ainsi que les déclarations concernant l’art. 36 du Statut, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>La déclaration de l’Union sud-africaine du 12 sept. 1955 (RO **1959** 310) a été retirée le 12 avril 1967; ce retrait prend effet à compter de la même date. |  |  |  |  |
-| <sup>b</sup>Les déclarations de la Bolivie, du Brésil, du Guatemala (non publiées au RO) et de la Thaïlande (RO **1959** 310), faites pour des durées limitées, sont venues à expiration. |  |  |  |  |
-| <sup>c</sup>Le 28 mai 1999 les Gouvernements de Bosnie-Herzégovine, de Croatie, de Slovénie et de Macédoine ont déposé une communication concernant la déclaration selon l’art. 36 de la République fédéral de Yougoslavie (aujourd’hui Serbie) daté du 25 avril 1999. |  |  |  |  |
-| <sup>d</sup>Du 20 juin 1997 au 30 juin 1997, le Statut était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 20 juin 1997, le Statut est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
-| <sup>e</sup>Du 13 déc. 1999 au 19 déc. 1999, le Statut était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 déc. 1999, le Statut est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
-| <sup>f</sup>Le 5 décembre 2001, le Gouvernement colombien a notifié au Secrétaire général des Nations Unies l’abrogation de sa déclaration du 30 octobre 1937 (RO **1970** 1337). Cette abrogation a pris effet le 5 décembre 2001. |  |  |  |  |
-| <sup>g</sup>La déclaration des Etats-Unis du 26 août 1946 (RO **1959** 294, **1984** 977) a été retirée le 7 oct. 1985 avec effet le 7 avril 1986. |  |  |  |  |
-| <sup>h</sup>Le 10 janv. 1974, le Gouvernement français a notifié au Secrétaire général des Nations Unies l’abrogation de sa déclaration du 20 mai 1966 (RO **1970** 1337). Cette abrogation a pris effet le 10 janv. 1974. |  |  |  |  |
-| <sup>i</sup>La déclaration d’Israël du 17 oct. 1956 (RO **1959** 298, **1984** 977) a été retirée le 19 nov. 1985; ce retrait prend effet à compter de la même date. |  |  |  |  |
-| <sup>j</sup>Jusqu’à son démembrement, la République fédérale de Yougoslavie fut l’un des membres originaires des Nations Unies selon l’art. 3 de la Charte (RS **0.120**, ratification: 19.10.1945/entrée en vigueur: 24.10.1945) et du présent Statut (participation dès le 24.10.1945). Le 4 fév. 2003, la République fédérale socialiste de Yougoslavie devient la Serbie-et-Monténégro. |  |  |  |  |
-| <sup>k</sup>La déclaration de la Turquie (RO **1959** 1031, **1970** 1335), faite pour une durée limitée, est venue à expiration. |  |  |  |  |
-| <sup>l</sup>Le 22 mai 1990: Unification de la République Arabe du Yémen et la République démocratique populaire du Yémen en la République du Yémen. |  |  |  |  |
+| * Réserves et déclarations ainsi que les déclarations selon art. 36 du Statut.** Objections.Les réserves, déclarations et objections, ainsi que les déclarations concernant l’art. 36 du Statut ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La déclaration de l’Union sud-africaine du 12 sept. 1955 (RO **1959** 310) a été retirée le 12 avril 1967; ce retrait prend effet à compter de la même date.<sup>b</sup> Les déclarations de la Bolivie, du Brésil, du Guatemala (non publiées au RO) et de la Thaïlande (RO **1959** 310), faites pour des durées limitées, sont venues à expiration.<sup>c</sup> Le 28 mai 1999 les Gouvernements de Bosnie-Herzégovine, de Croatie, de Slovénie et de Macédoine du Nord ont déposé une communication concernant la déclaration selon l’art. 36 de la République fédéral de Yougoslavie (aujourd’hui Serbie) daté du 25 avril 1999.<sup>d</sup> La déclaration du Canada du 10 mai 1994 (RO **2005** 993) a été abrogée le 28 août 2023. L’abrogation a pris effet le 28 août 2023.<sup>e</sup> Du 20 juin 1997 au 30 juin 1997, le Statut était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 20 juin 1997, le Statut est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>f</sup> Du 13 déc. 1999 au 19 déc. 1999, le Statut était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 déc. 1999, le Statut est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>g</sup> Le 5 décembre 2001, le Gouvernement colombien a notifié au Secrétaire général des Nations Unies l’abrogation de sa déclaration du 30 octobre 1937 (RO **1970** 1337). Cette abrogation a pris effet le 5 décembre 2001.<sup>h</sup> La déclaration des États-Unis du 26 août 1946 (RO **1959** 294, **1984** 977) a été retirée le 7 oct. 1985 avec effet le 7 avril 1986.<sup>i</sup> Le 10 janv. 1974, le Gouvernement français a notifié au Secrétaire général des Nations Unies l’abrogation de sa déclaration du 20 mai 1966 (RO **1970** 1337). Cette abrogation a pris effet le 10 janv. 1974.<sup>j</sup> La déclaration d’Israël du 17 oct. 1956 (RO **1959** 298, **1984** 977) a été retirée le 19 nov. 1985; ce retrait prend effet à compter de la même date.<sup>k</sup> La déclaration du Kenya du 12 avril 1965 (RO **1965** 150) a été retirée le 24 septembre 2021. Le retrait a pris effet le 24 septembre 2021.<sup>l</sup> Jusqu’à son démembrement, la République fédérale de Yougoslavie fut l’un des membres originaires des Nations Unies selon l’art. 3 de la Charte (RS **0.120**, ratification: 19.10.1945/entrée en vigueur: 24.10.1945) et du présent Statut (participation dès le 24.10.1945). Le 4 fév. 2003, la République fédérale socialiste de Yougoslavie devient la Serbie-et-Monténégro.<sup>m</sup> La déclaration de la Turquie (RO **1959** 1031, **1970** 1335), faite pour une durée limitée, est venue à expiration.<sup>n</sup> Le 22 mai 1990: Unification de la République Arabe du Yémen et la République démocratique populaire du Yémen en la République du Yémen. |  |  |  |  |
 
-Réserves et déclarations, ainsi que les déclarations selon art. 36 du Statut
+# Déclarations selon l’art. 36 du Statut
 
 Suisse
 
 Le Conseil fédéral suisse, dûment autorisé à cet effet par un arrêté fédéral pris le 12 mars 1948[^8] par l’Assemblée fédérale de la Confédération suisse et entré en vigueur le 17 juin 1948,
 
-déclare par les présentes que la Confédération suisse reconnaît comme obligatoire de plein droit et sans convention spéciale, à l’égard de tout autre Etat acceptant la même obligation, la juridiction de la Cour internationale de Justice sur tous les différends d’ordre juridique ayant pour objet:
+déclare par les présentes que la Confédération suisse reconnaît comme obligatoire de plein droit et sans convention spéciale, à l’égard de tout autre État acceptant la même obligation, la juridiction de la Cour internationale de Justice sur tous les différends d’ordre juridique ayant pour objet:
 
 - a. l’interprétation d’un traité;
 - b. tout point de droit international;
