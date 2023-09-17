@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.24"
 title: "Gebührenreglement der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219934/de"
+version: "2023-09-18"
+source: "https://www.lexfind.ch/tolv/232363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32125"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gebührenreglement der Pädagogischen Hochschule
 Thurgau
-vom 21. November 2019 (Stand 1. August 2022)
+vom 21. November 2019 (Stand 18. September 2023)
 
 Erlassen vom Hochschulrat der Pädagogischen Hochschule Thurgau gestützt auf
 § 13 Abs. 1 Ziff. 8 des Gesetzes über die tertiäre Bildung (Tertiärbildungsgesetz)1).
@@ -137,6 +137,7 @@ Element
 Erlass
 § 6 Abs. 1
 § 6 Abs. 2
+Anhang 1
 
 4
 
@@ -144,38 +145,39 @@ Beschluss
 21.11.2019
 28.02.2022
 28.02.2022
+04.09.2023
 
 Inkrafttreten
 01.01.2020
 01.08.2022
 01.08.2022
+18.09.2023
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+Inhalt geändert
 
 Amtsblatt
 49/2019
 11/2022
 11/2022
+38/2023
 
 Gebührenreglement PHTG
 
 414.24
 
-Anhang
-Höhe der Gebühren
+Anhang: Höhe der Gebühren
 Gegenstand
-
-Betrag in Fr.
-
 Standortbestimmung im Aufnahmeverfahren
 Verfahren sur dossier
 Anmeldegebühr
 
+Betrag in Fr.
 100
-bis 300
+bis 1'000
 bis 300
 
 Semestergebühr Studiengänge Vorschul- und
