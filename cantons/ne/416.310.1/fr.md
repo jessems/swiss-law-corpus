@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.310.1"
 title: "Règlement d’études et d’examens de la Faculté des lettres et sciences humaines"
 lang: "fr"
-version: "2022-09-20"
-source: "https://www.lexfind.ch/tolv/225196/fr"
+version: "2023-09-19"
+source: "https://www.lexfind.ch/tolv/232783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11516"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’études et d’examens de la Faculté des lettres et sciences
 humaines
 
 État au
-20 septembre 2022
+19 septembre 2023
 
 Le Conseil de Faculté de la Faculté des lettres et sciences humaines,
 vu les articles 32, alinéa 2 et 71, alinéa 2 de la loi sur l’Université de Neuchâtel,
@@ -56,30 +56,33 @@ Par « pilier », il faut entendre un programme d’études constituant une part
 d’un cursus.
 2
 
-Par « plan d’études », il faut entendre l’énoncé de la structure et du contenu
-d’un programme d’études ; y sont définies les prestations générales requises et
-les conditions d’obtention des crédits ECTS (European Credit Transfer System).
+Par « plan d’études », il faut entendre la présentation générale de la discipline
+et notamment l’organisation et la structure d’un programme d’études (blocs et/ou
+modules).
 3
 
-Par « programme des cours », il faut entendre la liste et l’horaire de tous les
-enseignements dispensés pour une année académique.
+Par « annexe au plan d’études », il faut entendre la liste des enseignements
+offerts pour chaque bloc et/ou module pour une année académique et qui
+précise notamment le semestre, le nombre de périodes hebdomadaires ainsi
+que les crédits ECTS (European Credit Transfer System) attribués. L’annexe au
+plan d’études est actualisée chaque année.
 4
 
+FO 2021 No 30
+1) RSN 416.100
+2) Teneur selon A du 12 avril 2022 (FO 2022 N° 37) avec effet à la rentrée académique 20222023, soit le 20 septembre 2022 et A du 21 mars 2023 (FO 2023 N° 34) avec effet au 19
+septembre 2023
+
+1
+
+416.310.1
 5
 
 Par « module », il faut entendre un ensemble d'enseignements présentant une
 cohérence scientifique et pédagogique pour lequel l’obtention de crédits est
 regroupée et au sein duquel certains résultats insuffisants peuvent être
 compensés.
-FO 2021 No 30
-1) RSN 416.100
-2) Teneur selon A du 12 avril 2022 (FO 2022 N° 37) avec effet à la rentrée académique 20222023, soit le 20 septembre 2022
-
-1
-
-416.310.1
 5bis
-
 Par « enseignement isolé », il faut entendre tout enseignement qui ne fait pas
 partie d’un module et dont la note d’évaluation ne peut pas être compensée par
 une autre note, même si cet enseignement est compris dans un bloc
@@ -131,16 +134,24 @@ prestations
 d’études et calcul
 des crédits ECTS
 
-Art. 4 1Toutes les prestations d'études sont exprimées en crédits et doivent
+Art. 43) 1Toutes les prestations d'études sont exprimées en crédits et doivent
 être validées selon un des modes d'évaluation prévus à l'article 25.
-2Le nombre de crédits attribués à chaque prestation est déterminé par
+Le nombre de crédits prévu par les annexes aux plans d’études peut être
+dépassé sur l’initiative de l’étudiante ou de l’étudiant ou lorsque des
+compléments d’études sont exigés par la Faculté pour l’acquisition du Master.
+Les crédits supplémentaires figureront sur le Supplément au diplôme.
+2
 
-les plans
-d'études. Les crédits d'un module ou d’un enseignement ne peuvent être
-comptabilisés qu'une seule fois.
 3Les crédits sont acquis lorsque sont remplies les conditions de réussite prévues
 
 par le présent règlement.
+3)
+
+2
+
+Teneur selon A du 21 mars 2023 (FO 2023 N° 34) avec effet au 19 septembre 2023
+
+416.310.1
 Langue
 d’enseignement
 
@@ -151,9 +162,6 @@ L’enseignement des disciplines portant sur une langue vivante est en principe
 dispensé dans cette langue.
 2
 
-2
-
-416.310.1
 Crédits ECTS
 
 Art. 6 1Le Bachelor comporte 180 crédits et le Master 90 ou 120 crédits ECTS.
@@ -218,6 +226,9 @@ enseignements d’un pilier doivent être en principe suivis. Pour certains cour
 avancés, des prérequis peuvent être exigés.
 4
 
+3
+
+416.310.1
 Lorsqu’un enseignement obligatoire est commun à deux piliers, la validation
 des crédits se fait dans un seul pilier, premièrement selon sa position dans les
 plans d’études, soit dans l’ordre : pilier à 30 ECTS, pilier à 60 ECTS, pilier à 90
@@ -226,9 +237,6 @@ ou de l’étudiant. Il est remplacé dans l’autre pilier par un enseignement
 optionnel.
 5
 
-3
-
-416.310.1
 Piliers hors faculté
 ou hors université
 
@@ -240,10 +248,10 @@ décanat et l’étudiante ou l’étudiant.
 
 Séjour linguistique
 
-Art. 11 Tout pilier principal ou renforcé (90 crédits ou 120 crédits) portant sur
+Art. 114) Tout pilier principal ou renforcé (90 crédits ou 120 crédits) portant sur
 une langue étrangère moderne comporte en principe un séjour linguistique dans
 un pays dont la langue est étudiée. Les modalités d’obtention des crédits prévus
-à ce titre sont précisées dans les plans d’études.
+à ce titre sont précisées dans les annexes aux plans d’études.
 
 TITRE III
 Master
@@ -284,6 +292,14 @@ b) un pilier secondaire de 30 crédits.
 2. Pour le Master à 120 crédits, un bloc à choix parmi :
 a) un renforcement de 30 crédits dans le pilier principal et un pilier
 secondaire de 30 crédits ;
+
+4)
+
+4
+
+Teneur selon A du 21 mars 2023 (FO 2023 N° 34) avec effet au 19 septembre 2023
+
+416.310.1
 b) un renforcement de 30 crédits dans le pilier principal et un bloc libre
 totalisant 30 crédits ;
 c) un pilier secondaire de 30 crédits et un bloc libre totalisant 30 crédits ;
@@ -292,10 +308,6 @@ d) un renforcement de 60 crédits dans le pilier principal.
 
 Le pilier secondaire peut être choisi hors de la Faculté ou de l'Université. Ce
 programme d'études fait alors l'objet d'un contrat pédagogique.
-
-4
-
-416.310.1
 Dénomination du
 titre délivré
 
@@ -360,6 +372,9 @@ mémoire conformément à la procédure du présent article. L’étudiante ou
 l’étudiant a droit à deux tentatives en tout, sous peine d’élimination.
 4
 
+5
+
+416.310.1
 Après la validation du mémoire de Master et d’éventuels amendements
 demandés à l’issue de la soutenance, un exemplaire supplémentaire du
 mémoire doit être déposé à la bibliothèque de la Faculté.
@@ -370,13 +385,11 @@ mémoire doit être déposé à la bibliothèque de la Faculté.
 Le décanat peut édicter des directives complémentaires sur la manière de
 rédiger le mémoire (longueur, mise en page, etc.).
 
-5
-
-416.310.1
 TITRE IV
 Dispositions communes
-CHAPITRE PREMIER
-Types d’enseignement, plans d’études et programmes des cours
+CHAPITRE PREMIER5)
+Types d’enseignement, plans d’études et annexes aux plans
+d’études
 Types
 d’enseignement
 
@@ -388,33 +401,18 @@ Des exceptions peuvent être acceptées par le décanat moyennant une
 justification garantissant une différence quant aux objectifs pédagogiques, aux
 exigences et aux niveaux d’évaluation du travail fourni par l’étudiante ou
 l’étudiant. Ces indications doivent figurer dans les descriptifs des cours.
-Plans d’études
+Plans d’études et Art. 186) Le Conseil de faculté adopte les plans d'études et annexes aux plans
+annexes aux plans d’études des différents piliers de Bachelor et les plans d’études de Master et les
+d’études
 
-Art. 18 1Le Conseil de faculté adopte les plans d'études des différents piliers
-de Bachelor et de Master et les soumet à la ratification du rectorat.
-Les plans d’études précisent les conditions générales de réussite des piliers,
-notamment en déterminant :
-2
+soumet à la ratification du rectorat.
 
-a) la valeur en crédits des enseignements, isolés ou non, et des modules ;
-b) les modalités d'évaluation des connaissances et des compétences, ainsi
-que les conditions de validation des crédits ;
-c) s’il y a lieu, la composition des semestres d’études ;
-d) s’il y a lieu, la composition des modules.
-Programme des
-cours
+Annexes aux plans Art. 197) Les annexes aux plans d’études sont publiées au plus tard dans le
+d’études
+courant du semestre de printemps précédant l’année académique au cours de
 
-Art. 19 1Le programme des cours est publié au plus tard dans le courant du
-semestre de printemps précédant l’année académique au cours de laquelle il
-doit entrer en vigueur. Sont réservés les changements d’horaire ou
-d’enseignants ou enseignantes responsables.
-Il détermine les enseignements auxquels il sera possible de s’inscrire durant
-une année académique donnée et précise :
-2
-
-a) les enseignements pour chacun des semestres avec leur dotation en heures
-d'enseignement et en crédits ;
-b) les enseignantes et enseignants responsables.
+laquelle elles doivent entrer en vigueur. Sont réservés les changements
+d’horaire ou d’enseignants ou enseignantes responsables.
 Descriptif des
 cours
 
@@ -437,13 +435,20 @@ pilier doit être annoncé au secrétariat de la Faculté au plus tard :
 a) au début du cinquième semestre pour les piliers du Bachelor ;
 b) au début du troisième semestre pour les piliers du Master, à l’exclusion des
 piliers du Master en sciences sociales. L’article 12, alinéas 2 et 3 s’applique,
-
-6
-
-416.310.1
 par analogie aux changements de pilier. Conformément à l’article 14, le
 changement de pilier peut impliquer un changement de dénomination du titre
 délivré.
+5)
+6)
+7)
+
+6
+
+Teneur selon A du 21 mars 2023 (FO 2023 N° 34) avec effet au 19 septembre 2023
+Teneur selon A du 21 mars 2023 (FO 2023 N° 34) avec effet au 19 septembre 2023
+Teneur selon A du 21 mars 2023 (FO 2023 N° 34) avec effet au 19 septembre 2023
+
+416.310.1
 2
 
 L'abandon d'un pilier ne donne pas droit à la reconnaissance automatique, dans
@@ -490,8 +495,9 @@ Modes d’évaluation, systèmes de notation et acquisition des crédits
 Modes
 d’évaluation
 
-Art. 253) 1Chaque enseignement fait l’objet d’une évaluation dont la forme est
-précisée dans les plans d’études et dans le descriptif des cours. Il peut s’agir :
+Art. 258) 1Chaque enseignement fait l’objet d’une évaluation dont la forme est
+précisée dans les annexes aux plans d’études et dans le descriptif des cours. Il
+peut s’agir :
 a) d’un examen oral ou écrit, organisé par la Faculté durant les sessions
 d’examens ;
 b) d’une évaluation interne, organisée par les responsables de l’enseignement
@@ -505,16 +511,18 @@ Plusieurs enseignements peuvent, ensemble, faire l’objet d’une seule
 évaluation.
 2
 
-3)
+Tout examen est sanctionné par une note conformément à l’article 27.
 
-Teneur selon A du 12 avril 2022 (FO 2022 N° 37) avec effet à la rentrée académique 20222023, soit le 20 septembre 2022
+3
+
+8)
+
+Teneur selon A du 12 avril 2022 (FO 2022 N° 37) avec effet à la rentrée académique 20222023, soit le 20 septembre 2022 et A du 21 mars 2023 (FO 2023 N° 34) avec effet au 19
+septembre 2023
 
 7
 
 416.310.1
-Tout examen est sanctionné par une note conformément à l’article 27.
-
-3
 4
 
 Les évaluations internes peuvent être sanctionnées par une note ou une
@@ -598,15 +606,14 @@ autre langue avec l’accord de la personne titulaire de l’enseignement.
 
 L'examen a lieu sous la surveillance d'un membre du corps professoral et/ou
 de collaboratrices ou collaborateurs de l'enseignement et de la recherche.
-
-8
-
-416.310.1
 4
 
 L'examen est évalué par un jury de deux membres au moins, dont la ou les
 personne(s) titulaire(s) de l'enseignement ou des enseignements concerné(s).
 Un membre du jury au moins doit être titulaire d’un doctorat.
+8
+
+416.310.1
 Évaluations
 internes
 
@@ -675,15 +682,19 @@ par ex. maladie, accident, décès d’un proche peuvent être admis.
 Les notes des examens qui auraient été passés avant la survenance du juste
 motif sont maintenues.
 Absence pour
-justes motifs à une
+Art. 379) 1Toute absence à une évaluation interne ou toute non-remise d’un
+justes motifs à une travail dans le délai doit être justifiée sans délai, par écrit et pièces à l’appui,
 évaluation interne
+
+auprès de l’enseignant-e responsable sous peine d’échec prononcé par le
+
+9)
+
+Teneur selon A du 12 avril 2022 (FO 2022 N° 37) avec effet à la rentrée académique 20222023, soit le 20 septembre 2022
 
 9
 
 416.310.1
-Art. 374) 1Toute absence à une évaluation interne ou toute non-remise d’un
-travail dans le délai doit être justifiée sans délai, par écrit et pièces à l’appui,
-auprès de l’enseignant-e responsable sous peine d’échec prononcé par le
 décanat. Seuls des justes motifs tels que par ex. maladie, accident, décès d’un
 proche peuvent être admis.
 En cas de justes motifs admis par l’enseignant-e responsable, une nouvelle
@@ -748,14 +759,6 @@ nécessairement être répétée.
 
 Un module est réussi si la moyenne des notes définitives qui le composent,
 pondérée par le nombre de crédits attribués aux enseignements, est de 4 au
-
-4)
-
-10
-
-Teneur selon A du 12 avril 2022 (FO 2022 N° 37) avec effet à la rentrée académique 20222023, soit le 20 septembre 2022
-
-416.310.1
 moins et si aucune évaluation n'a obtenu une note inférieure à 3 ou la mention
 « échec ».
 La moyenne d'un module est calculée au centième et n’est pas arrondie. Les
@@ -763,6 +766,9 @@ La moyenne d'un module est calculée au centième et n’est pas arrondie. Les
 notées.
 5
 
+10
+
+416.310.1
 Obtention de la
 mention « échec »
 
@@ -806,13 +812,10 @@ dans les mêmes piliers.
 ou l’étudiant qui ne peut plus atteindre les 120 crédits pour le
 Master, mais qui satisfait les conditions de celui à 90 crédits peut demander la
 délivrance du Master à 90 crédits.
-Moyenne générale Art. 43
+Moyenne générale Art. 43 1La moyenne générale du titre est le résultat de la pondération des
 du titre
-
-1
-
-La moyenne générale du titre est le résultat de la pondération des
 moyennes de modules et des notes des enseignements isolés par le nombre de
+
 crédits attribués à chacun d’eux.
 2
 
@@ -823,9 +826,6 @@ considération dans la mesure où une note leur a été attribuée.
 La moyenne générale du titre universitaire est calculée au centième et n'est pas
 arrondie.
 
-11
-
-416.310.1
 Section 3 : Élimination et procédure d’évaluation spéciale
 Élimination d’un
 pilier
@@ -834,6 +834,10 @@ Art. 44 1Est éliminée d'un pilier toute personne qui échoue deux fois à un
 enseignement isolé obligatoire ou qui ne satisfait pas aux conditions de réussite
 d’un module au sens de l’article 40, sous réserve des conditions de réussite
 différentes prévues dans des enseignements suivis hors faculté.
+
+11
+
+416.310.1
 L'étudiante ou l’étudiant éliminé-e d'un pilier peut en changer conformément à
 l’article 22, mais sous réserve des articles 7 et 45.
 2
@@ -865,7 +869,7 @@ Procédure
 d’évaluation
 spéciale
 
-Art. 465) 1À la fin de chaque session d’examens, le décanat organise une
+Art. 4610) 1À la fin de chaque session d’examens, le décanat organise une
 consultation afin d’apprécier, sur la base de l’ensemble des notes, les cas limites
 pour les personnes qui se trouvent en situation éliminatoire au sens des articles
 44 ou 45.
@@ -900,14 +904,6 @@ les conditions de réussite conformément à l'article 42.
 
 titre décerné mentionne les piliers choisis. Pour le Master, il indique
 également la ou les orientation(s) choisie(s) pour chaque pilier.
-
-5)
-
-12
-
-Teneur selon A du 12 avril 2022 (FO 2022 N° 37) avec effet à la rentrée académique 20222023, soit le 20 septembre 2022
-
-416.310.1
 3
 
 Dès la réussite du titre et avant sa remise officielle, la Faculté délivre à
@@ -919,9 +915,16 @@ diplôme
 Art. 49 Un Supplément au diplôme, contenant un descriptif du cursus d’études
 suivi avec succès par l’étudiante ou l’étudiant est délivré en même temps que le
 titre. Pour le Master, il indique également la ou les orientation(s) ou
+
+10)
+
+12
+
+Teneur selon A du 12 avril 2022 (FO 2022 N° 37) avec effet à la rentrée académique 20222023, soit le 20 septembre 2022
+
+416.310.1
 spécialisation(s) choisie(s) pour chaque pilier ainsi que le titre du mémoire de
 Master.
-
 Mention
 
 Art. 50 Le titre délivré porte la mention « excellent » si la moyenne générale
@@ -969,9 +972,6 @@ délivré dans le cadre de l’ILCF ;
 b) 30 crédits, à faire valoir comme pilier minimal ou dans le cadre d’un autre
 pilier, au sens de l’article 9, pour les titulaires d’un Certificat délivré dans le
 cadre de l’ILCF.
-13
-
-416.310.1
 5Les
 
 étudiantes et étudiants ayant déjà acquis des crédits dans une autre
@@ -981,6 +981,10 @@ cadre du Bachelor et 30 crédits dans le cadre du Master.
 
 La Faculté peut proposer au rectorat de conclure des conventions
 d'équivalences avec d'autres établissements d'enseignement supérieur.
+
+13
+
+416.310.1
 Mobilité
 
 Art. 52 1Tout projet de mobilité, pour un semestre au moins et deux semestres
@@ -1003,7 +1007,7 @@ de droit
 2
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19796).
+et la juridiction administratives (LPJA), du 27 juin 197911).
 3
 
 Les décisions prises en application du présent règlement sont considérées
@@ -1016,7 +1020,7 @@ de l’année académique 2020-2021 et s’applique à l’ensemble des étudian
 des étudiants dès cette date, sous réserve des dispositions transitoires qui
 suivent.
 Il abroge et remplace le règlement d’études et d’examens de la Faculté des
-lettres et sciences humaines, du 26 mai 20157).
+lettres et sciences humaines, du 26 mai 201512).
 2
 
 3
@@ -1051,16 +1055,6 @@ réforme des plans d’études du Bachelor jusqu’à la fin de leur cursus, sou
 réserve de l’article suivant. Elles ou ils ne sont par conséquent pas soumis au
 Titre II du présent règlement (art. 8 à 11) ni aux articles 44, alinéa 3 et 45, alinéa
 1, lettre a.
-
-6)
-7)
-
-14
-
-RSN 152.130
-FO 2015 N°8
-
-416.310.1
 Les articles 8 à 12 et 48, alinéa 1 lettre a du règlement d’études et d’examens
 de la Faculté des lettres et sciences humaines, du 26 mai 2015, leur sont
 applicables.
@@ -1074,9 +1068,17 @@ Art. 57 Les étudiantes et les étudiants ayant entamé un cursus de Bachelor
 avant l’automne 2020 peuvent demander d’être soumis-e-s aux nouveaux plans
 d’études, moyennant un avis écrit adressé au décanat au plus tard le 10
 septembre 2021 et pour autant qu’elles ou ils n’aient pas acquis plus de 60
+11)
+12)
+
+14
+
+RSN 152.130
+FO 2015 N°8
+
+416.310.1
 crédits ECTS avant le début de l’année académique 2021-2022. Dans un tel
 cas, elles ou ils sont intégralement soumis-e-s au présent règlement.
-
 3. équivalences
 ILCF
 
