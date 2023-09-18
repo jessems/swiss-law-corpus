@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.320"
 title: "Règlement d’études et d’examens de la Faculté des sciences"
 lang: "fr"
-version: "2022-09-20"
-source: "https://www.lexfind.ch/tolv/222652/fr"
+version: "2023-09-19"
+source: "https://www.lexfind.ch/tolv/232782/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10242"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d’études et d’examens de la Faculté des sciences
 
 État au
-20 septembre 2022
+19 septembre 2023
 
 Le Conseil de faculté de la Faculté des sciences,
 vu les articles 19 alinéa 5, 32 alinéa 2 et 71 alinéa 2 de la loi sur l’Université
@@ -157,7 +157,6 @@ Teneur selon A du 17 mai 2022 (FO 2022 N° 36) avec effet dès la rentrée acad�
 
 416.320
 b) Bachelor en sciences pharmaceutiques.
-
 Conditions
 d’admission
 
@@ -214,7 +213,7 @@ TITRE III
 Master of Science
 Master of Science
 
-Art. 10 1Le cursus de Master of Science doit permettre à toute personne
+Art. 104) 1Le cursus de Master of Science doit permettre à toute personne
 candidate d’approfondir ses connaissances dans au moins une discipline en
 sciences et acquérir ainsi les compétences nécessaires à une activité
 professionnelle.
@@ -225,14 +224,20 @@ Les cursus de Master ci-après sont régis par le présent règlement :
 a) Master of Science en biologie (Master of Science in Biology) ;
 b) Master of Science en hydrogéologie et géothermie (Master of Science in
 Hydrogeology and Geothermics) ;
-c) Master of Science en mathématiques (Master of Science in Mathematics) ;
+
+4)
+
+Teneur selon A du 16 mai 2023 (FO 2023 N° 29) avec effet au 19 septembre 2023
+
 3
 
 416.320
-d) Master of Science en psychologie, orientation psychologie du travail et des
-organisations (Master of Science in Psychology, Option in Work and
-Organizational Psychology) ;
-e) Master of Science en statistique (Master of Science in Statistics).
+c) Master of Science en mathématiques (Master of Science in Mathematics) ;
+d) Master of Science en sciences cognitives (commun avec la Faculté des
+lettres et sciences humaines) (Master of Science in Cognitive Science) ;
+e) Master of Science en conservation de la biodiversité (commun avec la
+Faculté des lettres et sciences humaines) (Master in Biodiversity
+conservation).
 Les cursus de Master ci-après font l’objet de règlements interfacultaires ou
 interuniversitaires particuliers et ne sont pas soumis au présent règlement :
 3
@@ -244,8 +249,11 @@ b) Master of Science en informatique (commun dans le cadre de BENEFRI)
 c) Master of Arts en méthodologie d’enquête et opinion publique (commun avec
 les Universités de Lausanne et de Lucerne) (Master of Arts in Public Opinion
 and Survey Methodology) ;
-e) Master of Science en sciences cognitives (commun avec la Faculté des
-lettres et sciences humaines) (Master of Science in Cognitive Science).
+d) Master of Science en sciences cognitives (commun avec la Faculté des
+lettres et sciences humaines) (Master of Science in Cognitive Science) ;
+e) Master of Science en conservation de la biodiversité (commun avec la
+Faculté des lettres et sciences humaines) (Master in Biodiversity
+conservation).
 Conditions
 d’admission
 
@@ -264,7 +272,7 @@ particulières et
 études à temps
 partiel
 
-Art. 12 1Le Master peut comporter 90 ou 120 crédits ECTS et se déroule sur
+Art. 125) 1Le Master peut comporter 90 ou 120 crédits ECTS et se déroule sur
 trois ou quatre semestres, selon un plan d’études établi par la Faculté.
 2
 
@@ -274,9 +282,9 @@ de justes motifs, le décanat peut prolonger ce délai.
 3
 
 Au moins 30 crédits ECTS du Master doivent être acquis au plus tard dans les
-deux semestres suivant l’inscription dans le cursus de Master considéré, sous
-peine d’élimination. Ce délai peut être prolongé par le décanat sur demande
-motivée par écrit.
+deux semestres suivant l’inscription définitive dans le cursus de Master
+considéré, sous peine d’élimination. Ce délai peut être prolongé par le décanat
+sur demande motivée par écrit.
 Lorsqu’il existe de justes motifs, le décanat peut autoriser des études à temps
 partiel. Les modalités sont réglées dans un contrat pédagogique entre le
 décanat et la personne concernée.
@@ -288,6 +296,13 @@ Art. 13 1Le travail de master est un travail personnel de recherche qui est
 présenté à la fin des études de Master. Il est effectué sous la responsabilité d’un
 professeur ou d’une professeure ordinaire, d’un professeur assistant ou d’une
 professeure assistante, d’un ou d’une maître d’enseignement et de recherche.
+5)
+
+4
+
+Teneur selon A du 16 mai 2023 (FO 2023 N° 29) avec effet au 19 septembre 2023
+
+416.320
 Sur autorisation du décanat, d’autres membres du corps professoral peuvent
 diriger un travail de master. Le sujet du travail de master doit préalablement être
 agréé par la personne responsable.
@@ -296,9 +311,6 @@ de la personne responsable du travail de master, il peut être rédigé dans une
 autre langue, notamment en anglais, allemand ou italien.
 2
 
-4
-
-416.320
 Le travail de master doit être évalué par une note suffisante. S’il est évalué par
 une note insuffisante, il doit être refait et ne peut être compensé.
 3
@@ -359,17 +371,19 @@ Les crédits ECTS de chaque enseignement ne sont acquis qu’une fois remplies
 les conditions de réussite du mode d’évaluation prévues au sens de l’article 28.
 2
 
-Équivalences
-
-Art. 18 1La personne candidate à l’un des titres ou grades de la Faculté, qui a
-effectué des prestations d’études auprès d’une Haute école ou un séjour de
-mobilité dans une autre université, peut demander des équivalences pour les
-prestations d’études effectuées comprenant une note ou une appréciation.
-Toutefois, les équivalences accordées ne peuvent dépasser 90 ECTS dans le
-cadre d’un cursus de Bachelor et 30 ECTS dans le cadre d’un cursus de Master.
 5
 
 416.320
+Équivalences
+
+Art. 186) 1La personne candidate à l’un des titres ou grades de la Faculté, qui
+a effectué des prestations d’études auprès d’une Haute école ou un séjour de
+mobilité dans une autre université, peut demander des équivalences pour les
+prestations d’études effectuées comprenant une note ou une appréciation.
+Toutefois, les équivalences accordées ne peuvent dépasser 90 ECTS dans le
+cadre d’un cursus de Bachelor et 30 ECTS dans le cadre d’un cursus de Master
+et les prestations d’études doivent avoir été validées moins de 7 ans avant le
+moment où la demande d’équivalences est déposée.
 Sur préavis du directeur ou de la directrice de l’institut concerné, le décanat
 décide des équivalences. Il ou elle peut conditionner la reconnaissance de
 l’équivalence d’études à la réussite d’examens complémentaires organisés par
@@ -383,7 +397,7 @@ une note suffisante ou une appréciation réussie à la dernière évaluation pa
 pour la matière considérée. Le cas échéant, des crédits ECTS sont
 comptabilisés dans le cursus pour lequel la demande a été faite.
 La personne qui obtient l’équivalence demandée renonce à son droit à passer
-les évaluations de son plan d’études pour le(s) enseignement(s) pour le
+les évaluations de son plan d’études pour le(s) enseignement(s) concerné(s).
 4
 
 Cet article s’applique par analogie aux changements de voies d’études.
@@ -426,6 +440,13 @@ retrait
 Sessions
 d’examens
 
+6)
+
+6
+
+Teneur selon A du 16 mai 2023 (FO 2023 N° 29) avec effet au 19 septembre 2023
+
+416.320
 Art. 21 1Le doyen ou la doyenne fixe les dates des sessions ordinaires
 d’examens, d’après le calendrier officiel de l’Université.
 Le décanat peut, avec l’autorisation du rectorat, organiser des sessions
@@ -439,13 +460,9 @@ résulter de l’aspect interfacultaire ou interuniversitaire des études.
 
 Évaluations
 
-6
-
 Art. 22 1En principe, chaque enseignement fait l’objet d’une évaluation dont la
 forme est précisée dans le plan d’études et dans le descriptif du cours. Il peut
 s’agir de :
-
-416.320
 a) un examen écrit, oral et/ou pratique organisé durant les sessions d’examens ;
 b) un mode alternatif d’évaluation ou contrôle continu.
 2
@@ -480,7 +497,7 @@ désigne un remplaçant ou une remplaçante.
 Inscription aux
 évaluations
 
-Art. 24 1Est admise à s’inscrire (via le système ad hoc mis à disposition) et à
+Art. 247) 1Est admise à s’inscrire (via le système ad hoc mis à disposition) et à
 se présenter à une évaluation toute personne qui s’est valablement inscrite à
 l’enseignement correspondant (via le système ad hoc mis à disposition).
 2Les délais d’inscription sont fixés par le décanat et publiés sur le site internet
@@ -494,11 +511,26 @@ un mode alternatif d’évaluation ou contrôle continu vaut inscription à l’
 personne concernée ne justifie qu’elle a été empêchée d’agir dans les délais
 malgré sa volonté. La demande de restitution de délai, écrite et motivée, doit
 être adressée au décanat, avec justificatifs à l'appui, dans les dix jours qui
+
+7)
+
+Teneur selon A du 16 mai 2023 (FO 2023 N° 29) avec effet au 19 septembre 2023
+
+7
+
+416.320
 suivent la cessation de l'empêchement, mais au plus tard vingt-et-un jours avant
 le début de la session d'examens en cause.
 L’inscription aux évaluations dans une autre faculté ou université est régie par
 les dispositions propres à la faculté ou l’université qui les dispense.
 5
+
+Un enseignement ne peut être inscrit qu’une seule fois. Lorsque l’évaluation
+n’est plus possible avec l’enseignant-e dont la personne candidate a suivi le
+cours, cette dernière peut suivre le cours du nouveau ou de la nouvelle
+enseignant-e et s’inscrire à l’examen concerné lors de la répétition de
+l’évaluation. Le nombre maximal de tentatives reste de deux.
+6
 
 Retrait de
 l’inscription avant
@@ -516,10 +548,6 @@ Passé ce délai, la personne candidate ne peut se retirer de la session
 d’examens que pour justes motifs (par exemple: maladie, accident, décès d’un
 proche), moyennant une requête écrite accompagnée des justificatifs
 nécessaires et adressée sans délai au doyen ou à la doyenne, qui décidera dans
-
-7
-
-416.320
 les plus brefs délais, mais au plus tard la veille de l’examen, si le retrait est admis
 ou non.
 3Lorsque le retrait est admis, l'inscription est caduque pour tous les examens de
@@ -561,6 +589,9 @@ l'empêche pas de se présenter aux évaluations ultérieures de la session.
 
 l’absence à une évaluation.
 
+8
+
+416.320
 CHAPITRE IV
 Fraude
 Fraude ou plagiat
@@ -589,9 +620,6 @@ Les évaluations dont la note est de 4 au moins ou dont l’appréciation est
 « réussi » sont acquises et ne peuvent pas être repassées.
 3
 
-8
-
-416.320
 Lorsque la note d’une évaluation est insuffisante (inférieure à 4), mais
 supérieure ou égale à 3, elle est acquise conditionnellement. Pour être validée,
 elle doit être compensée par les notes des autres évaluations du module de
@@ -629,12 +657,15 @@ c) se rend coupable de fraude ou de plagiat au sens de l’article 27.
 
 Art. 30 Est en situation d’échec définitif, la personne candidate qui :
 a) après épuisement des deux tentatives, obtient une note éliminatoire ou une
-appréciation «échec» à une évaluation d’un enseignement obligatoire ;
+appréciation « échec » à une évaluation d’un enseignement obligatoire ;
+
+9
+
+416.320
 b) après avoir épuisé toutes les tentatives d’une évaluation, obtient une
 moyenne insuffisante à un module au sens de l’article 32 ;
 c) dépasse la durée maximale pour la passation des examens ou pour le cursus
 suivi, au sens des articles 7, 8 et 12.
-
 Procédure
 d’évaluation
 spéciale
@@ -661,10 +692,6 @@ Art. 32 1La moyenne du module est le résultat de la pondération des notes des
 3La moyenne du module est calculée au centième et n’est pas arrondie. Pour
 
 qu’un module soit réussi, elle doit être égale ou supérieure à 4.0.
-
-9
-
-416.320
 Calcul de la
 Art. 33 1La moyenne générale du titre est le résultat de la pondération des
 moyenne générale moyennes de modules et des notes d’enseignements isolés, par le nombre de
@@ -686,9 +713,9 @@ Art. 34 1Seule une moyenne générale de 5.0 ou plus donne droit à une
 mention.
 2
 
-Tout titre de Bachelor ou de Master délivré porte la mention «excellent» si la
-moyenne générale est de 5.75 au moins, la mention «très bien» si la moyenne
-générale est de 5.5 au moins et la mention «bien» si la moyenne est de 5.0 au
+Tout titre de Bachelor ou de Master délivré porte la mention « excellent » si la
+moyenne générale est de 5.75 au moins, la mention « très bien » si la moyenne
+générale est de 5.5 au moins et la mention « bien » si la moyenne est de 5.0 au
 moins, sous réserve de l’alinéa 3.
 3
 
@@ -710,6 +737,9 @@ Les décisions d’échec définitif sont communiquées par courrier postal
 recommandé accompagné du relevé de notes actualisé.
 3
 
+10
+
+416.320
 Remise du titre
 
 Art. 36 1Une fois que la personne candidate a rempli toutes les conditions de
@@ -722,11 +752,13 @@ En plus du titre de Bachelor ou de Master, un supplément au diplôme est remis.
 
 TITRE V
 Autres titres et attestations décernées
-Titres de formation Art. 37 L'Université peut décerner des titres de formation continue à toute
+Titres de formation Art. 37
 continue
-personne admise dans le cursus et remplissant les conditions de réussite,
 
+L'Université peut décerner des titres de formation continue à toute
+personne admise dans le cursus et remplissant les conditions de réussite,
 conformément au règlement spécifique de la formation concernée.
+
 Attestation
 
 Art. 38 1En accord avec l’enseignant ou l’enseignante responsable, la Faculté
@@ -739,9 +771,6 @@ ne sont pas pris en considération dans le plan d’études mais peuvent figurer
 l’attestation.
 2
 
-10
-
-416.320
 TITRE VI
 Procédures et voies de droit
 Décision
@@ -756,7 +785,7 @@ l'objet d'un recours, conformément aux articles 98 et 99 de la loi sur l'Univer
 (LUNE), du 2 novembre 2016.
 2
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19794),
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19798),
 est applicable.
 
 TITRE VII
@@ -769,11 +798,21 @@ applicable à toutes les personnes immatriculées en Faculté des sciences au
 moment de son entrée en vigueur.
 2Il abroge dès son entrée en vigueur le règlement d’études et d’examens de la
 
-Faculté des sciences, du 31 mai 20105).
+Faculté des sciences, du 31 mai 20109).
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+8)
+9)
+
+RSN 152.130
+FO 2010 N° 36
+
+11
+
+416.320
 Dispositions
 transitoires
 
@@ -804,16 +843,6 @@ dispositions du présent règlement sur les résultats (art. 28 et 30) ne lui so
 applicables pour l’évaluation concernée, celles du règlement, du 31 mai 2010
 (art. 29 et 35) restant valables. La moyenne du module est soumise aux
 dispositions du présent règlement.
-
-4)
-5)
-
-RSN 152.130
-FO 2010 N° 36
-
-11
-
-416.320
 4Sous réserve de l’alinéa 3, lorsqu’un module n’a pas été validé intégralement,
 
 la personne candidate au sein d’un cursus de Bachelor est soumise aux
@@ -824,7 +853,22 @@ Les étudiants et les étudiantes qui ont débuté leur formation de Master avan
 l’entrée en vigueur du règlement resteront soumis-e-s aux dispositions du
 règlement facultaire en vigueur au moment de leur immatriculation et ceci
 jusqu’à la fin de la durée des études.
+Art. 4310) 1En raison de motifs impératifs, le cursus du Master of Science en
+statistique (Master of Science in Statistics) de la Faculté des sciences dans sa
+forme actuelle est limité à la fin de l’année académique 2024-2025. L’admission
+des étudiantes et étudiants dans ce cursus n’est donc exceptionnellement
+ouverte qu’aux personnes qui en ont fait la demande et moyennant conclusion
+d’un contrat pédagogique.
+Le présent règlement (art. 10, al. 2, let. e) devra être révisé pour l’année
+académique 2025-2026 et les suivantes si le cursus du Master of Science en
+statistique (Master of Science in Statistics) de la Faculté des sciences n’est pas
+renouvelé.
+2
 
 Ratifié par le rectorat le 14 mai 2018
 
+10)
+
 12
+
+Introduit par A du 16 mai 2023 (FO 2023 N° 29) avec effet au 19 septembre 2023
