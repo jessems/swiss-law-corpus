@@ -3,16 +3,16 @@ jurisdiction: "NE"
 number: "416.324"
 title: "Règlement des études et des examens concernant le Cursus de Bachelor et de Master en Sciences et Pratiques du Sport (SePS)"
 lang: "fr"
-version: "2020-09-14"
-source: "https://www.lexfind.ch/tolv/191994/fr"
+version: "2023-09-19"
+source: "https://www.lexfind.ch/tolv/232778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11119"
 format: "pdf"
 ---
 
 416.324
-2
-septembre
-2019
+22
+mai
+2023
 
 Règlement
 des études et des examens concernant le Cursus de
@@ -20,24 +20,24 @@ Bachelor et de Master en Sciences et Pratiques du Sport
 (SePS)
 
 État au
-14 septembre 2020
+19 septembre 2023
 
-Le rectorat,
-vu la loi sur l’Université, du 2 novembre 20161) ;
+Le Rectorat,
+vu la loi sur l’Université (LUNE), du 2 novembre 20161) ;
 vu le règlement d’études et d’examens de la Faculté des sciences, du 31 mai
 20102) ;
 vu le règlement d'études et d'examens de la Faculté des lettres et sciences
 humaines, du 26 mai 20153) ;
 vu le règlement d'études et d'examens du Bachelor of Science en sciences
-économiques de la Faculté des sciences économiques du 29 mai 20134) ;
+économiques de la Faculté des sciences économiques, du 29 mai 20134) ;
 arrête:
 
 Descriptif
 
-Article premier 1Le présent règlement a pour but de déterminer les
-conditions et la procédure relatives à la délivrance des titres universitaires
-comprenant le programme Sciences et Pratiques du Sport (ci-après SePS).
-Le plan d’études du programme SePS comporte 70 ou 90 crédits ECTS pour
+Article premier 1Le présent règlement a pour but de déterminer les conditions
+et la procédure relatives à la délivrance des titres universitaires comprenant le
+programme Sciences et Pratiques du Sport (ci-après : SePS).
+Le plan d’études du programme SePS comporte 60 ou 90 crédits ECTS pour
 le Bachelor et 30 crédits ECTS pour le Master. Il est adopté par le rectorat, sur
 proposition de la direction du programme en Sciences et Pratiques du Sport.
 2
@@ -46,23 +46,23 @@ Le programme SePS s’intègre :
 
 3
 
-a) dans un Bachelor of Arts comme pilier principal (70 cédits ECTS) ou comme
-pilier principal renforcé (90 crédits ECTS) dont le titre est délivré par la
-Faculté des lettres et sciences humaines ;
+a) dans un Bachelor of Arts comme pilier secondaire (60 crédits ECTS), ou dans
+un Bachelor of Arts comme pilier principal (90 crédits ECTS) dont le titre est
+délivré par la Faculté des lettres et sciences humaines ;
 b) dans un Bachelor of Science en management et sport (Bachelor of Science
 in Management and Sport) et un Bachelor of Science en économie et sport
-(Bachelor of Science in Economics and Sport), tous deux avec un
-programme SePS de 90 crédits ECTS, le titre étant délivré par la Faculté
-des sciences économiques ;
+(Bachelor of Science in Economics and Sport), tous deux avec un programme
+SePS de 90 crédits ECTS, dont le titre est délivré par la Faculté des sciences
+économiques ;
 c) dans un Bachelor of Science en sciences et sport (Bachelor of Science in
-Sciences and Sport » en Faculté des sciences, biologie ou mathématiques
-(70 crédits ECTS), dont le titre est délivré par la Faculté des sciences ;
-d) dans un Master of Arts de la Faculté des lettres et sciences humaines
-comme pilier secondaire et dans un Master of Science de la Faculté des
-sciences comme un mineur lorsque le plan d’études de la faculté concernée
-le prévoit.
+Sciences and Sport) en Faculté des sciences, biologie ou mathématiques (60
+crédits ECTS), dont le titre est délivré par la Faculté des sciences ;
+d) dans un Master of Arts de la Faculté des lettres et sciences humaines comme
+pilier secondaire (30 crédits ECTS) et dans un Master of Science de la
+Faculté des sciences comme un mineur (30 crédits ECTS) lorsque le plan
+d’études de la faculté concernée le prévoit.
 
-FO 2019 No 39
+FO 2023 No 37
 1) RSN 416.100
 2) RSN 416.320
 3) RSN 416.310.1
@@ -72,7 +72,7 @@ FO 2019 No 39
 
 416.324
 L’étudiante ou l’étudiant qui voudrait superposer le programme SePS à un
-cursus de bachelor en droit ou de master de toute autre faculté sera rattaché-e
+cursus de Bachelor en droit ou de Master de toute autre faculté sera rattaché-e
 pour ce programme à la Faculté des lettres et sciences humaines. L’étudiante
 ou l’étudiant qui abandonne son cursus de Bachelor ou de Master est
 automatiquement désinscrit-e du programme SePS lorsque celui-ci a été
@@ -82,72 +82,95 @@ superposé.
 Le programme SePS ne peut pas être suivi indépendamment d’un cursus de
 Bachelor ou de Master en cours. Exceptionnellement, une personne candidate
 ayant déjà obtenu un titre de Bachelor ou de Master universitaire peut être
-admise au programme SePS dans la mesure où celui-ci est une condition ou
-un moyen d’accès reconnu à une formation ou à un emploi. Dans ce cas,
+admise au programme SePS dans la mesure où celui-ci est une condition ou un
+moyen d’accès reconnu à une formation ou à un emploi. Dans ce cas,
 l’immatriculation est prononcée par le service chargé des immatriculations sur
 dossier, lequel doit au moins contenir le préavis de la direction du programme
-SePS. L’étudiante ou l’étudiant est alors inscrit-e pour ce programme en
-Faculté des lettres et sciences humaines.
+SePS. L’étudiante ou l’étudiant est alors inscrit-e pour ce programme en Faculté
+des lettres et sciences humaines.
 5
 
 Conditions
 supplémentaires
 d’admission
 
-Art. 25) 1Le passage d’un test de performances motrices organisé la
-deuxième semaine du semestre 1 d’études de Bachelor (semestre d’automne)
-est obligatoire.
+Art. 2 1Le passage d’un test de performances motrices, organisé la deuxième
+semaine du semestre 1 d’études de Bachelor (semestre d’automne), est
+obligatoire.
 2
 
 Le test a une valeur indicative. Il évalue cinq domaines : athlétisme,
 gymnastique aux agrès, jeux collectifs, natation, patinage.
 Une directive d’application de la direction du programme définit le test et
-l’examen de Performances motrices. La directive d’application est approuvée
+l’examen de performances motrices. La directive d’application est approuvée
 par le rectorat.
 3
 
-Si les critères de réussite prévus dans la directive d’application (al. 3) sont
-remplis lors du test, celui-ci valide l’examen décrit à l’article 3.
+Si tous les critères de réussite prévus dans la directive d’application (al. 3) sont
+remplis lors du test, celui-ci valide l’examen décrit à l’article 3, qui n’a dès lors
+plus lieu d’être passé.
 4
+
+5
+
+Toute absence au test de performances motrices doit être justifiée par écrit et
+accompagnée des moyens de preuve correspondants (tels que des certificats
+médicaux) dans un délai maximal de 5 jours suivant la date du test, auprès de
+la direction du programme en Sciences et Pratiques du Sport, sous peine
+d’inadmissibilité au programme SePS. Seuls des justes motifs (tels que par
+exemple maladie, accident, décès d'un proche), peuvent être admis.
+Lorsque le motif d’absence est admis, la personne candidate a l’obligation de
+se présenter à l’examen de performances motrices à l’issue de son premier
+semestre d’études. Si, conformément à l’article 4 alinéa 1, l’examen ne peut pas
+être passé à ce moment, la personne candidate a l’obligation de présenter son
+examen lors du test du début de l’année académique suivante.
+6
 
 Examen de
 performances
 motrices
 
-Art. 36) 1Au terme du semestre 1 d’études de Bachelor, l’étudiante ou
-l’étudiant doit se présenter à l’examen de Performances motrices,
-conformément aux dispositions de la directive. Chacun des cinq domaines
-prévus à l’article 2, alinéa 2 fait l’objet d’une évaluation.
+Art. 3 1Au terme du semestre 1 d’études de Bachelor, l’étudiante ou l’étudiant
+doit se présenter à l’examen de performances motrices, conformément aux
+dispositions de la directive. Celui-ci a lieu fin janvier, avant la reprise du
+semestre de printemps. Chacun des cinq domaines prévus à l’article 2, alinéa 2
+fait l’objet d’une évaluation.
 Font exception à l’obligation prévue à l’alinéa précédent les étudiantes et
 étudiants ayant rempli les conditions lors du test décrit à l’article 2, alinéa 4.
-1bis
+2
 
 En cas d’échec à cet examen, l’étudiante ou l’étudiant n’est plus autorisé-e à
-poursuivre le programme SePS, les conditions d’admission à celui-ci n’étant
-pas remplies. L’étudiante ou l’étudiant est automatiquement désinscrit-e du
-programme ou du cursus le comprenant selon l’article 1, alinéa 3, et n’est pas
-autorisé-e à se réinscrire dans le programme SePS de l’UniNE.
-2
-
-Il n’est pas possible de suivre des cours pratiques tant que l’examen de
-Performances motrices n’est pas réussi.
+poursuivre le programme SePS, les conditions d’admission à celui-ci n’étant pas
+remplies. L’étudiante ou l’étudiant est automatiquement désinscrit-e du
+programme ou du cursus le comprenant selon l’article 1, alinéa 3. La
 3
 
-Art. 4 En cas de blessure ou de maladie survenue durant le semestre 1
-d’études de Bachelor, empêchant la personne candidate de se présenter à
-l’examen de Performances motrices, un examen de rattrapage peut, sur
-présentation d’un certificat médical, être organisé lors du test de Performances
-motrices.
-
-5)
-6)
-
 2
 
-Teneur selon A du 31 août 2020 (FO 2020 N° 38) avec effet au 14 septembre 2020
-Teneur selon A du 31 août 2020 (FO 2020 N° 38) avec effet au 14 septembre 2020
-
 416.324
+désinscription est effectuée après la publication des résultats par la Faculté
+concernée. L’étudiante ou l’étudiant n’est pas autorisé-e à se réinscrire dans le
+programme SePS de l’UniNE.
+Il n’est, en principe, pas possible de suivre des cours pratiques tant que
+l’examen de performances motrices n’est pas réussi.
+4
+
+Absence pour de
+justes motifs à
+l’examen de
+performances
+motrices
+
+Art. 4 1Toute absence à l’examen de performances motrices doit être justifiée
+par écrit et accompagnée des moyens de preuve correspondants (tels que des
+certificats médicaux) dans un délai maximal de 5 jours suivant la date de
+l’examen, auprès de la direction du programme en Sciences et Pratiques du
+Sport, sous peine d’échec à l’évaluation. Seuls des justes motifs (tels que par
+exemple maladie, accident, décès d'un proche), peuvent être admis.
+Lorsque le motif d’absence est admis, un examen de rattrapage est organisé
+lors du test de performances motrices.
+2
+
 Inscription aux
 examens
 
@@ -157,8 +180,8 @@ l’étudiant doit avoir participé à 80% au moins de l’enseignement considé
 
 Selon les enseignements, des prérequis peuvent être exigés dans les plans
 d’études pour l’inscription aux évaluations.
-En principe, l’étudiante ou l’étudiant ne peut anticiper des évaluations et doit
-s’en tenir aux plans d’études approuvés.
+En principe, la personne candidate ne peut anticiper des évaluations et doit s’en
+tenir aux plans d’études.
 3
 
 4
@@ -167,91 +190,123 @@ Sur demande motivée et justifiée, la direction du programme SePS peut
 accorder des dérogations aux dispositions des alinéas 1 à 3.
 Type d’évaluation
 
-Art. 6 Les évaluations permettant l’obtention des crédits ECTS sont :
+Art. 6
 -
 
-test de performances (résultat indicatif) ;
-examens pratiques ;
-examens théoriques (oraux ou écrits) ;
-évaluations internes ;
-évaluation du rapport de recherche.
+Les évaluations permettant l’obtention des crédits ECTS sont :
 
-Les modalités de ces diverses évaluations sont réglées par voie de directive
-de la direction du programme. La directive est approuvée par le rectorat.
+1
+
+le test de performances (résultat indicatif) ;
+les examens pratiques ;
+les examens théoriques (oraux ou écrits) ;
+les évaluations internes ;
+les évaluations du travail de recherche.
+
+2
+
+Les stages et spécialisations une fois validées donnent droit à des ECTS.
+
 Sessions
 d’examens
 
-Art. 7 Les examens théoriques ont lieu lors des sessions ordinaires ou de
-rattrapage prévues dans le calendrier académique. Les examens pratiques ont
-lieu en principe lors du dernier enseignement du semestre.
+Art. 7
 
-Durée et modalités Art. 8 1Les évaluations des enseignements théoriques se font sous forme
-des examens
-d’examens écrits de 2 heures et d’examens oraux de 15 minutes.
+1
+
+Les examens théoriques ont lieu :
+
+- lors des sessions ordinaires ;
+- lors des sessions de rattrapage ;
+- lors du dernier cours du semestre.
+2
+
+Les examens pratiques ont lieu en principe lors du dernier cours du semestre.
+
+Modalités des
+examens
+
+Art. 8 1Les évaluations des enseignements théoriques peuvent être faites sous
+forme d’examens écrits ou oraux.
 2
 
 Les examens des enseignements pratiques se déroulent selon les modalités
-propres à chaque discipline. Celles-ci sont précisées dans la directive prévue à
-l’art. 6 ci-dessus.
-3
-
-Si la directive le prévoit, un test théorique dans un enseignement pratique
-peut faire partie de l’évaluation.
+propres à chaque discipline et énumérées dans les descriptifs de cours.
 Lorsqu’un cas de blessure se produit durant un examen pratique et est
-admis par le jury, l’examen devient caduc pour l’étudiante ou l’étudiant
+par le jury, l’examen devient caduc pour l’étudiante ou l’étudiant
 concerné-e. Il devra être repassé conformément aux dispositions
 réglementaires en vigueur.
 
 Blessure durant un Art. 9
-examen pratique
+examen pratique admis
 
+3
+
+416.324
 Réussite des
 évaluations
 
 Art. 10 1Chaque enseignement fait l’objet d’une évaluation, laquelle doit être
-réussie. Aucune note insuffisante ne peut être compensée. Le nombre
-maximal de tentatives est de trois pour le cursus de Bachelor et de deux pour
-celui de Master.
-En principe, la répétition d’un examen doit avoir lieu lors de la session
-suivante, sous peine d’échec. Sur demande motivée et justifiée, la direction du
+réussie. Aucune note insuffisante ne peut être compensée. Le nombre maximal
+de tentatives est de trois pour le cursus de Bachelor et de deux pour celui de
+Master.
+En principe, la répétition d’un examen doit avoir lieu lors de la session suivante,
+sous peine d’échec. Sur demande motivée et justifiée, la direction du
 programme SePS peut accorder une dérogation à ce principe.
 2
 
 3
 
 Les conditions de réussite des enseignements pratiques sont précisées dans
-la directive mentionnée à l’article 6.
-Droit supplétif
+la directive déjà mentionnée.
+Absence pour
+justes motifs à un
+examen de
+session
 
-Art. 11 Le règlement d’études et d’examens de la faculté d’inscription est
-applicable pour le surplus. Lorsque l’étudiante ou l’étudiant suit le programme
-SePS en tant que programme superposé au sens de l’article premier, alinéas 5
+Art. 11 1Le règlement d’études et d’examens de la faculté dans laquelle la
+personne candidate est inscrite s’applique aux absences pour justes motifs à un
+examen de session prévu par le présent règlement.
+Le décanat de la Faculté d’inscription est compétent à l’exception des cas
+prévus à l’alinéa suivant.
+2
+
 3
 
-416.324
-et 6, le règlement d’études et d’examens de la Faculté des lettres et sciences
+La direction du programme en Sciences et Pratiques du Sport est compétente
+pour se prononcer en matière de retrait en cours de session lorsque la personne
+candidate se retire exclusivement d’examens prévus par le présent règlement.
+La direction du programme informe la faculté dans laquelle l’étudiante ou
+l’étudiant est inscrit-e.
+Droit supplétif
+
+Art. 12 Le règlement d’études et d’examens de la faculté d’inscription est
+applicable pour le surplus. Lorsque l’étudiante ou l’étudiant suit le programme
+SePS en tant que programme superposé au sens de l’article premier, alinéas 4
+et 5, le règlement d’études et d’examens de la Faculté des lettres et sciences
 humaines s’applique pour ce programme.
+
 Dispositions
 finales
 
-Art. 12
+Art. 13
 
 1
 
-Le présent règlement entre en vigueur le 16 septembre 2019.
+Le présent règlement entre en vigueur le 19 septembre 2023.
 
 2
 
-Le présent règlement abroge le « Règlement / Dispositions spéciales Cursus
-de Bachelor et de Master en Sciences et Pratiques du Sport (SePS) », du 22
-mai 20177).
+Le présent règlement abroge le règlement des études et des examens
+concernant le Cursus de Bachelor et de Master en Sciences et Pratiques du
+Sport (SePS), du 2 septembre 20195).
 3
 
 Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
 de la législation neuchâteloise.
 
-7)
+5)
 
 4
 
-Pas publié au RSN
+FO 2019 N° 39
