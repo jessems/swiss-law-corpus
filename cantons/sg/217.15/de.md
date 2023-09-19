@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.15"
 title: "Universitätsstatut"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.15/versions/3346/show_as_json"
+version: "2023-09-20"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.15/versions/3644/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14898"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Universitätsstatut
 
 (US)
 
-vom 25.10.2010 (Stand 01.05.2022)
+vom 25.10.2010 (Stand 20.09.2023)
 
 Der Universitätsrat der Universität St.Gallen
 
@@ -435,9 +435,9 @@ als Statut:[^2]
 
 <sup>1</sup> Die Anstellungsbedingungen der Dozierenden sind im jeweiligen Wahlbeschluss festgelegt. Sie richten sich nach den Regelungen in diesem Statut, sofern der Universitätsrat keine besonderen Vorschriften erlassen hat. Im Übrigen sind die Bestimmungen für das Staatspersonal des Kantons St.Gallen anwendbar.
 
-<sup>2</sup> Für die Besoldung gilt die Gehaltsordnung für den Lehrkörper und das Verwaltungspersonal der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften.[^6]
+<sup>2</sup> Für die Besoldung gilt das Personalreglement der Universität St.Gallen (HSG) vom 5. Mai 2014.[^6]\*
 
-<sup>3</sup> Der Universitätsrat erlässt ein Personalreglement, das von der Regierung genehmigt wird.
+<sup>3</sup> …\*
 
 ###### Art. 49 Aufgaben a) Grundsatz
 
@@ -1308,6 +1308,8 @@ nGS 46–4
 | Art. 44, Abs. 3<sup>bis</sup> | eingefügt | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 45, Abs. 2 | eingefügt | 2019-022 | 10.12.2018 | 01.01.2019 |
 | Art. 46, Abs. 2 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
+| Art. 48, Abs. 2 | geändert | 2024-015 | 01.03.2024 | 20.09.2023 |
+| Art. 48, Abs. 3 | aufgehoben | 2024-015 | 01.03.2024 | 20.09.2023 |
 | Art. 50, Abs. 1 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
 | Art. 50, Abs. 3 | geändert | 2017-035 | 13.03.2017 | 01.06.2017 |
 | Art. 50, Abs. 3 | geändert | 2019-033 | 14.01.2019 | 01.04.2019 |
@@ -1416,13 +1418,15 @@ nGS 46–4
 | 07.03.2022 | 01.05.2022 | Art. 56, Abs. 3 | geändert | 2022-021 |
 | 07.03.2022 | 01.05.2022 | Art. 75, Abs. 1 | geändert | 2022-021 |
 | 07.03.2022 | 01.05.2022 | Art. 111, Abs. 1 | geändert | 2022-021 |
+| 01.03.2024 | 20.09.2023 | Art. 48, Abs. 2 | geändert | 2024-015 |
+| 01.03.2024 | 20.09.2023 | Art. 48, Abs. 3 | aufgehoben | 2024-015 |
 
 [^1]: sGS 217.11.
 [^2]: Abgekürzt US. Von der Regierung genehmigt am 23. November 2010; in Vollzug ab 1. Januar 2011.
 [^3]: sGS 951.1
 [^4]: Art. 77 ff. StVG, nGS 43–110 (sGS 140.1); aufgehoben durch Art. 92 PersG, sGS 143.1.
 [^5]: sGS 143.1.
-[^6]: sGS 217.31.
+[^6]: sGS 217.32.
 [^7]: sGS 951.1
 [^8]: vgl. Art. 47 Universitätsgesetz
 [^9]: sGS 217.15 (nGS 39-32).
