@@ -4,8 +4,8 @@ sr: "131.226"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/232_fga"
 title: "Constitution du Canton des Grisons, du 14 septembre 2003"
 lang: "fr"
-version: "2022-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20220316/fr/xml/fedlex-data-admin-ch-eli-cc-2004-232_fga-20220316-fr-xml-5.xml"
+version: "2023-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20230920/fr/xml/fedlex-data-admin-ch-eli-cc-2004-232_fga-20230920-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduction[^1]
 
 Constitution <br>du Canton des Grisons
 
-du 18 mai 2003/14 septembre 2003 (État le 16 mars 2022)[^2]
+du 18 mai 2003/14 septembre 2003 (État le 20 septembre 2023)[^2]
 
 Nous, peuple du Canton des Grisons,
 
@@ -123,7 +123,7 @@ Les garanties de procédure et la protection juridique sont garanties dans les l
 
 ###### Art. 11
 
-Les personnes ayant le droit de vote élisent
+Les personnes ayant le droit de vote élisent:
 
 - 1. les membres du Grand Conseil ainsi que leurs suppléants ou suppléantes;
 - 2. les membres du Gouvernement;
@@ -171,7 +171,7 @@ L’initiative est irrecevable en tout ou en partie si:
 
 <sup>2</sup> Elle peut être déclarée partiellement irrecevable si la volonté de ses auteurs ne s’en trouve pas faussée et si la logique et l’unité du projet ne sont pas compromises.
 
-<sup>3</sup> C’est au Grand Conseil qu’il appartient de juger de la recevabilité des initiatives. Sa décision peut être l’objet d’un recours au Tribunal administratif.
+<sup>3</sup> C’est au Grand Conseil qu’il appartient de juger de la recevabilité des initiatives. Sa décision peut être l’objet d’un recours à la Cour suprême.[^10]
 
 ### Procédure
 
@@ -196,7 +196,7 @@ Sont obligatoirement soumis au vote du peuple:
 - 3. les initiatives populaires qui sont rejetées par le Grand Conseil ou auxquelles celui-ci oppose un contre-projet;
 - 4. les décrets du Grand Conseil portant sur de nouvelles dépenses uniques de plus de dix millions de francs ou sur de nouvelles dépenses périodiques de plus d’un million de francs par année;
 - 5. les décrets du Grand Conseil relatifs à des questions de principe au sens de l’art. 19, al. 1;
-- 6.[^10] …
+- 6.[^11] …
 
 ### Référendum facultatif
 
@@ -242,7 +242,7 @@ Sont obligatoirement soumis au vote du peuple:
 
 <sup>2</sup> Leurs activités peuvent être soutenues par le canton à condition que leur organisation et leurs objectifs soient conformes aux principes de la démocratie et du droit.
 
-# IV. Autorités et tribunaux
+# IV. Autorités cantonales[^12]
 
 ## 1. Généralités
 
@@ -250,23 +250,25 @@ Sont obligatoirement soumis au vote du peuple:
 
 ###### Art. 21
 
-<sup>1</sup> Sont éligibles aux autorités et tribunaux du canton ainsi qu’au Conseil des États les citoyens ayant le droit de vote dans le canton. La loi peut prévoir que la condition d’éligibilité doit être remplie seulement lors de l’entrée en fonction.[^11]
+<sup>1</sup> Sont éligibles aux autorités cantonales ainsi qu’au Conseil des États les citoyens ayant le droit de vote dans le canton. La loi peut prévoir que la condition d’éligibilité doit être remplie seulement lors de l’entrée en fonction.[^13]
 
-<sup>2</sup> Les autres conditions d’éligibilité aux autorités et tribunaux du canton ainsi que les conditions d’engagement du personnel de l’État sont régies par la loi.
+<sup>1bis</sup> La loi peut prévoir que l’obligation de domicile comme condition d’éligibilité ne s’applique pas aux membres des autorités judiciaires.[^14]
 
-<sup>3</sup> La loi régit la suspension et la destitution des membres des autorités et des tribunaux.[^12]
+<sup>2</sup> Les autres conditions d’éligibilité applicables aux membres des autorités cantonales ainsi que les conditions d’engagement du personnel de l’État sont régies par la loi.[^15]
+
+<sup>3</sup> La loi régit la suspension et la destitution des membres des autorités cantonales.[^16]
 
 ### Incompatibilités
 
 ###### Art. 22
 
-<sup>1</sup> Nul ne peut être membre de son autorité de surveillance directe.
+<sup>1</sup> Nul ne peut être membre de son autorité cantonale de recours ou de son autorité de surveillance directe. La loi peut prévoir des exceptions.[^17]
 
 <sup>2</sup> Les membres du Gouvernement et des autorités judiciaires, de même que les membres du personnel de l’État engagés à plein temps ou à titre principal ne peuvent pas siéger au Grand Conseil.
 
-<sup>3</sup> Les personnes qui revêtent une fonction de juge dans le canton ne peuvent pas être en même temps membres du Gouvernement ou d’une autre autorité judiciaire du canton.
+<sup>3</sup> Les juges ne peuvent pas être membres du Gouvernement.[^18]
 
-<sup>4</sup> Les membres du Gouvernement et les membres d’une autorité judiciaire qui exercent leur fonction à plein temps ne sont éligibles ni aux Chambres fédérales ni au Tribunal fédéral.
+<sup>4</sup> Les membres du Gouvernement et les membres des autorités judiciaires qui exercent leur fonction à plein temps ne sont éligibles ni aux Chambres fédérales ni au Tribunal fédéral.[^19]
 
 <sup>5</sup> Les autres cas d’incompatibilité de fonctions et de tâches, les restrictions liées à la parenté ainsi que les exceptions sont régies par la loi.
 
@@ -274,7 +276,7 @@ Sont obligatoirement soumis au vote du peuple:
 
 ###### Art. 23
 
-Pour les membres du Grand Conseil, du Gouvernement, des tribunaux et du Conseil des États, la durée de fonction est de quatre ans.
+La durée de fonction est de quatre ans pour les membres du Grand Conseil et du Gouvernement, les membres ordinaires des autorités judiciaires et les membres du Conseil des États.[^20]
 
 ### Immunité
 
@@ -294,7 +296,7 @@ Les autorités et les tribunaux informent régulièrement le public de leurs act
 
 ###### Art. 26
 
-<sup>1</sup> Qu’il y ait eu faute ou non, le Canton, les régions et les communes ainsi que les autres collectivités de droit public et institutions autonomes répondent des dommages que leurs organes et les personnes à leur service ont causés sans droit dans l’exercice de leurs fonctions.[^13]
+<sup>1</sup> Qu’il y ait eu faute ou non, le Canton, les régions et les communes ainsi que les autres collectivités de droit public et institutions autonomes répondent des dommages que leurs organes et les personnes à leur service ont causés sans droit dans l’exercice de leurs fonctions.[^21]
 
 <sup>2</sup> Le législateur peut prévoir des exceptions. En cas de dommages résultant d’actions conformes à la loi, il peut prévoir que les autorités engagent leur responsabilité lorsque l’équité l’exige.
 
@@ -308,9 +310,9 @@ Les autorités et les tribunaux informent régulièrement le public de leurs act
 
 <sup>1</sup> Le Grand Conseil se compose de 120 membres.
 
-<sup>2</sup> Ses membres sont élus au scrutin proportionnel. La loi peut prévoir des quorums et une clause majoritaire.[^14]
+<sup>2</sup> Ses membres sont élus au scrutin proportionnel. La loi peut prévoir des quorums et une clause majoritaire.[^22]
 
-<sup>3</sup> Le canton est divisé en 39 circonscriptions électorales au maximum. La loi règle l’appartenance des communes à ces circonscriptions et les conséquences des regroupements de communes sur le nombre des circonscriptions.[^15]
+<sup>3</sup> Le canton est divisé en 39 circonscriptions électorales au maximum. La loi règle l’appartenance des communes à ces circonscriptions et les conséquences des regroupements de communes sur le nombre des circonscriptions.[^23]
 
 <sup>4</sup> Les sièges sont répartis entre les circonscriptions électorales en fonction du nombre de leurs résidents de nationalité suisse.
 
@@ -354,7 +356,7 @@ Sont considérées comme importantes notamment les dispositions qui doivent êtr
 - 2. la qualité de contribuable, l’objet des impôts et la manière de les calculer, à moins qu’il ne s’agisse de modifications de peu d’importance;
 - 3. le but, l’objet et l’envergure des prestations importantes de l’État;
 - 4. les principes de la répartition des tâches entre le Canton et les communes;
-- 5. le principe de l’organisation et des tâches des autorités et des tribunaux;
+- 5.[^24] le principe de l’organisation et des tâches des autorités cantonales;
 - 6. la nature et l’envergure du transfert de tâches relevant de la puissance publique de l’État à des organismes extérieurs à l’administration cantonale.
 
 <sup>3</sup> La validité des lois peut être limitée dans le temps. Avant d’être prorogées, les lois doivent être examinées quant à leur efficacité.
@@ -373,7 +375,7 @@ Sont considérées comme importantes notamment les dispositions qui doivent êtr
 
 ###### Art. 33
 
-<sup>1</sup> Le Grand Conseil exerce la surveillance sur le Gouvernement ainsi que sur le Tribunal cantonal et le Tribunal administratif.
+<sup>1</sup> Le Grand Conseil exerce la surveillance sur le Gouvernement ainsi que sur la Cour suprême et le Tribunal de la magistrature.[^25]
 
 <sup>2</sup> Il exerce la haute surveillance sur l’administration, les autres secteurs de la justice et sur les autres organismes investis de tâches publiques.
 
@@ -391,7 +393,7 @@ Sont considérées comme importantes notamment les dispositions qui doivent êtr
 
 ###### Art. 35
 
-<sup>1</sup> Compte tenu de la planification financière, le Grand Conseil arrête le budget et approuve le compte d’État. La loi peut prévoir des exceptions.[^16]
+<sup>1</sup> Compte tenu de la planification financière, le Grand Conseil arrête le budget et approuve le compte d’État. La loi peut prévoir des exceptions.[^26]
 
 <sup>2</sup> Il fixe le niveau des impôts en se fondant sur la législation fiscale.
 
@@ -405,7 +407,7 @@ Le Grand Conseil élit:
 
 - 1. ses organes et ses commissions;
 - 2. le président ou la présidente du Gouvernement;
-- 3. les membres du Tribunal cantonal et du Tribunal administratif;
+- 3.[^27] les membres de la Cour suprême et du Tribunal de la magistrature;
 - 4. les membres des autres autorités et organes désignés par la loi.
 
 #### Grâce
@@ -532,43 +534,43 @@ En outre, le Gouvernement s’occupe notamment:
 
 <sup>1</sup> Le Canton peut confier certaines tâches publiques à des organismes extérieurs à l’administration cantonale.
 
-<sup>2</sup> La surveillance par le Gouvernement, une participation adéquate du Grand Conseil et la protection juridique doivent être garanties.
+<sup>2</sup> Une surveillance suffisante, une participation adéquate du Grand Conseil et la protection juridique doivent être garanties.[^28]
 
-<sup>3</sup> Les établissements autonomes de droit public cantonal peuvent édicter des ordonnances si la législation les y habilite expressément et si la matière à régler ne doit pas l’être impérativement au degré législatif.[^17]
+<sup>3</sup> Les établissements autonomes de droit public cantonal peuvent édicter des ordonnances si la législation les y habilite expressément et si la matière à régler ne doit pas l’être impérativement au degré législatif.[^29]
 
-## 4. Tribunaux
+## 4. Autorités judiciaires[^30]
 
 ### Indépendance et impartialité
 
 ###### Art. 51
 
-<sup>1</sup> L’indépendance et l’impartialité des tribunaux sont garanties. La jurisprudence des tribunaux ne doit être dictée que par le droit.
+<sup>1</sup> L’indépendance et l’impartialité des autorités judiciaires sont garanties. La jurisprudence des autorités judiciaires ne doit être dictée que par le droit.[^31]
 
-<sup>2</sup> Sous réserve des compétences du Grand Conseil, l’administration de la justice incombe aux tribunaux.
+<sup>2</sup> Sous réserve des compétences du Grand Conseil, l’administration de la justice incombe aux autorités judiciaires.[^32]
 
-<sup>3</sup> Les juges ne sont pas autorisés à représenter une partie en matière contentieuse devant leur propre instance.
-
-<sup>4</sup> Les membres d’une autorité judiciaire qui exercent leur fonction à plein temps ne sont pas autorisés à avoir une occupation accessoire. La loi peut autoriser des exceptions.
+<sup>3</sup> et <sup>4</sup> …[^33]
 
 ### Finances, droits de participation aux délibérations du Grand Conseil et compétences législatives
 
-###### Art. 51a[^18]
+###### Art. 51a[^34]
 
-<sup>1</sup> Le Tribunal cantonal et le Tribunal administratif soumettent à l’approbation du Grand Conseil leur projet de budget, leurs comptes annuels et leur rapport de gestion.
+<sup>1</sup> La Cour suprême soumet à l’approbation du Grand Conseil son projet de budget ainsi que ses comptes annuels et son rapport de gestion.[^35]
 
-<sup>2</sup> Les présidents participent aux séances du Grand Conseil consacrées à l’examen du budget, des comptes annuels et des rapports de gestion des tribunaux. Ils ont voix consultative et peuvent émettre des propositions.
+<sup>1bis</sup> Elle peut adresser au Grand Conseil des propositions de modifications constitutionnelles et de projets de lois portant sur l’administration de la justice.[^36]
 
-<sup>3</sup> Le Tribunal cantonal et le Tribunal administratif peuvent édicter des ordonnances concernant l’administration et la surveillance de la justice si la législation les y habilite expressément et si la matière à régler ne doit pas l’être impérativement au degré législatif.
+<sup>2</sup> Le président ou la présidente de la Cour suprême participe aux séances du Grand Conseil sur le budget, les comptes annuels et le rapport de gestion ainsi que sur les projets normatifs proposés par la Cour suprême. Il ou elle a voix consultative et peut soumettre des propositions.[^37]
+
+<sup>3</sup> Les tribunaux peuvent édicter des ordonnances concernant l’administration de la justice si la loi les y habilite expressément et si la matière à régler ne doit pas l’être impérativement au degré législatif.[^38]
 
 ### Surveillance des autorités judiciaires
 
 ###### Art. 52
 
-<sup>1</sup> Le Tribunal cantonal exerce la surveillance sur tous les domaines de la justice, tant en matière civile qu’en matière pénale.
+<sup>1</sup> La Cour suprême exerce la surveillance sur la justice en matière civile, pénale et administrative dans la mesure où celle-ci relève des autorités judiciaires. La loi peut lui confier d’autres tâches de surveillance.[^39]
 
-<sup>2</sup> Le Grand Conseil exerce la surveillance sur le Tribunal cantonal et le Tribunal administratif ainsi que la haute surveillance sur les autres secteurs de l’administration de la justice.
+<sup>2</sup> Le Grand Conseil exerce la surveillance sur la Cour suprême et le Tribunal de la magistrature ainsi que la haute surveillance sur les autorités soumises à la surveillance de la Cour suprême.[^40]
 
-<sup>3</sup> La surveillance et la haute surveillance se limitent aux domaines de la gestion et de l’administration.
+<sup>3</sup> La surveillance et la haute surveillance se limitent à l’administration des autorités judiciaires.[^41]
 
 ### Publicité des débats
 
@@ -582,22 +584,30 @@ Sous réserve des exceptions prévues par la loi, les débats sont publics.
 
 La juridiction civile et la juridiction pénale sont exercées par:
 
-- 1. le Tribunal cantonal;
-- 2.[^19] les tribunaux régionaux en tant que tribunaux de première instance du canton;
-- 3.[^20] …
+- 1.[^42] la Cour suprême;
+- 2.[^43] les tribunaux régionaux en tant que tribunaux de première instance du canton;
+- 3.[^44] …
+- 4.[^45] le Tribunal cantonal des mesures de contrainte;
+- 5.[^46] les autorités de conciliation.
 
 ### Juridiction constitutionnelle et juridiction administrative
 
 ###### Art. 55
 
-<sup>1</sup> En dernier ressort, le jugement des litiges de droit public relève du Tribunal administratif, à moins que la loi n’en dispose autrement.
+<sup>1</sup>
+
+La juridiction administrative est exercée par:
+
+- 1. la Cour suprême;
+- 2. le Tribunal de la magistrature;
+- 3. d’autres tribunaux administratifs spéciaux.[^47]
 
 <sup>2</sup>
 
-Le Tribunal administratif fonctionne comme cour constitutionnelle lorsqu’il est appelé à connaître:
+La Cour suprême fonctionne comme cour constitutionnelle lorsqu’elle est appelée à connaître:[^48]
 
 - 1. de recours pour violation de droits constitutionnels, de droits politiques ou du principe de la primauté du droit de rang supérieur;
-- 2.[^21] de recours pour violation de l’autonomie des communes, d’autres corporations de droit public ou des Églises reconnues par l’État.
+- 2.[^49] de recours pour violation de l’autonomie des communes, d’autres corporations de droit public ou des Églises reconnues par l’État.[^50]
 
 <sup>3</sup> Dans le cadre de la procédure devant la juridiction constitutionnelle, les lois et ordonnances peuvent être contestées directement ou alors examinées dans le contexte de leur application concrète.
 
@@ -709,13 +719,13 @@ Toute commune politique doit être dotée:
 
 <sup>3</sup> En cas de difficultés graves, une commune peut être placée sous curatelle.
 
-## 2. Régions[^22]
+## 2. Régions[^51]
 
 ### A. Subdivisions du territoire cantonal
 
 #### Régions
 
-###### Art. 68[^23]
+###### Art. 68[^52]
 
 <sup>1</sup>
 
@@ -735,15 +745,15 @@ Le Canton se compose des régions suivantes:
 
 <sup>2</sup> La loi règle l’appartenance des communes à ces régions.
 
-###### Art. 69[^24]
+###### Art. 69[^53]
 
 ### B. Statut et tâches
 
-###### Art. 70[^25]
+###### Art. 70[^54]
 
 #### Régions
 
-###### Art. 71[^26]
+###### Art. 71[^55]
 
 <sup>1</sup> Les régions sont des corporations régies par le droit public cantonal et accomplissent uniquement les tâches qui leur sont confiées par le canton ou les communes.
 
@@ -751,15 +761,15 @@ Le Canton se compose des régions suivantes:
 
 <sup>3</sup> Les régions sont les circonscriptions judiciaires des tribunaux régionaux.
 
-###### Art. 72[^27]
+###### Art. 72[^56]
 
 ### C. Organisation et surveillance
 
-###### Art. 73[^28]
+###### Art. 73[^57]
 
 #### Surveillance
 
-###### Art. 74[^29]
+###### Art. 74[^58]
 
 <sup>1</sup> Le Gouvernement exerce la surveillance sur les régions dans les limites du droit cantonal. La surveillance des autorités judiciaires ne relève pas de sa compétence.
 
@@ -787,7 +797,7 @@ Le Canton se compose des régions suivantes:
 
 <sup>1</sup> Le Canton et les communes se chargent des tâches d’intérêt public qui ne peuvent pas être assumées de manière suffisante par le secteur privé. Ces tâches sont définies par la Constitution et par la loi.
 
-<sup>2</sup> Le Canton, les régions et les communes coopèrent dans l’accomplissement des tâches publiques. La collaboration avec le secteur privé doit être recherchée le plus souvent possible.[^30]
+<sup>2</sup> Le Canton, les régions et les communes coopèrent dans l’accomplissement des tâches publiques. La collaboration avec le secteur privé doit être recherchée le plus souvent possible.[^59]
 
 ### Décentralisation de l’activité de l’État
 
@@ -851,7 +861,7 @@ Le Canton et les communes s’efforcent d’assurer une utilisation et un dével
 
 ### Participations dans des centrales électriques à charbon
 
-###### Art. 83a[^31]
+###### Art. 83a[^60]
 
 Le canton ne prend pas de participations dans des entreprises qui investissent dans des centrales électriques à charbon. Il veille, dans le cadre de ses possibilités juridiques et politiques, à ce que les entreprises à participation cantonale renoncent à leurs investissements dans des centrales à charbon.
 
@@ -867,7 +877,7 @@ Le canton ne prend pas de participations dans des entreprises qui investissent d
 
 <sup>3</sup> Ils soutiennent les mesures de reconversion, de perfectionnement et de réinsertion professionnelle et favorisent les efforts visant à concilier vie professionnelle et vie de famille.
 
-<sup>4</sup> Ils prennent des mesures pour limiter autant que possible la densité de la réglementation et la charge administrative auxquelles sont soumises les entreprises, en particulier les petites et moyennes entreprises (PME).[^32]
+<sup>4</sup> Ils prennent des mesures pour limiter autant que possible la densité de la réglementation et la charge administrative auxquelles sont soumises les entreprises, en particulier les petites et moyennes entreprises (PME).[^61]
 
 ### Régales et monopoles
 
@@ -1130,7 +1140,7 @@ Sous réserve des exceptions suivantes, les autorités administratives et judici
 
 ## Cercles, districts, syndicats régionaux
 
-###### Art. 108[^33]
+###### Art. 108[^62]
 
 <sup>1</sup> Les cercles qui accomplissent des tâches déléguées par les communes subsistent jusqu’à deux ans après l’entrée en vigueur de la subdivision du canton en régions, en tant que corporations régies par le droit public cantonal. La période de fonction des présidents et de leurs suppléants est prolongée jusqu’au moment où le cercle est dissous.
 
@@ -1150,9 +1160,8 @@ Administration cantonale
 - – direction et surveillance 43
 - – haute surveillance 33
 - – surveillance 22, 30, 33, 47, 50, 52, 67, 74, 83, 97, 99 v. aussi Surveillance, Autorités, Canton
-- – Tribunal administratif v. Tribunaux
 
-Age
+Âge
 
 - – comme condition du droit de vote 9
 
@@ -1191,7 +1200,7 @@ Autorités
 
 Budget
 
-- – du Tribunal cantonal et Tribunal administratif 51*a*
+- – de la Cour suprême 51*a*
 - – fixation par le Grand Conseil 35
 - – approbation par le Gouvernement 46
 - – référendum facultatif 17
@@ -1250,13 +1259,7 @@ Canton
   - – aux cercles 70
   - – aux syndicats régionaux 72
 - – Tribunal cantonal
-  - – compétences législatives 51*a*<sup>3</sup>
-  - – élections 36
-  - – finances 51*a*<sup>1</sup>
-  - – juridiction civile et juridiction pénale 54
-  - – participation aux délibérations du Grand Conseil 51*a*<sup>2</sup>
-  - – surveillance par le Grand Conseil 33, 52
-  - – surveillance sur la justice 52
+  - – mesures de contrainte 54
 
 **Catastrophe** protection en cas de 79
 
@@ -1332,7 +1335,7 @@ Communes
 Compte
 
 - – approbation 35
-- – du Tribunal cantonal e Tribunal administratif 51*a*
+- – Cour suprême 51*a*
 - – référendum facultatif 17
 
 Confédération
@@ -1462,9 +1465,9 @@ Droit(s)
 Élections
 
 - – par le Grand Conseil
+  - – Cour suprême 36
   - – président ou la présidente du Gouvernement 36, 40
-  - – Tribunal administratif 36
-  - – Tribunal cantonal 36
+  - – Tribunal magistrature 36
   - – Tribunaux régionaux 11
 - – par le Gouvernement 47
 - – populaires
@@ -1572,7 +1575,7 @@ Grand Conseil
 - – initiative cantonale 59
 - – législation 31, 32
 - – objectifs politiques et planification 34
-- – participation des présidents du Tribunal cantonal et du Tribunal administratif au séances 51*a*<sup>2</sup>
+- – participation du président ou de la présidente de la Cour suprême 51*a*<sup>2</sup>
 - – pouvoir de légiférer 31, 32
 - – publicité des séances 29
 - – référendum cantonal 58
@@ -1753,8 +1756,8 @@ Publicité
 
 Rapport
 
+- – de la Cour suprême 51*a*<sup>1</sup>
 - – du Gouvernement 47
-- – du Tribunal cantonal et du Tribunal administratif 51*a*<sup>1</sup>
 
 **Recherche**90
 
@@ -1817,6 +1820,8 @@ Social
 Surveillance (haute surveillance)
 
 - – autorité de surveillance. incompatibilités 22
+- – de la Cour suprême
+  - – justice en matière civile, pénale et administrative 52
 - – du Canton
   - – eaux 83
   - – paroisses 99
@@ -1829,8 +1834,7 @@ Surveillance (haute surveillance)
   - – régions 74
   - – communes 67
   - – organismes chargés de tâches publiques 47, 50
-- – du Tribunal cantonal
-  - – justice en matière civile et pénale 52
+  - [tab]
 
 **Syndicats régionaux** 69, 72, 74, 107
 
@@ -1847,9 +1851,17 @@ Tribunaux
 - – autres autorités judiciaires ou extrajudiciaires 56
 - – circonscriptions de juridiction 71
 - – compte annuel 51*a*
+- – Cour suprême
+  - – élection 36
+  - – finances 51*a*<sup>1</sup>
+  - – juridiction constitutionnelle et administrative 55
+  - – législation 51*a*<sup>3</sup>
+  - – participation aux séances du Grand Conseil 51*a*<sup>2</sup>
+  - – recevabilité des initiatives 14
+  - – surveillance par le Grand Conseil 33, 52
 - – durée de fonction 23, 105
 - – élection des membres
-  - – Tribunal cantonal et Tribunal administratif 36
+  - – Cour suprême et Tribunal de la magistrature 36
 - – éligibilité 21
 - – incompatibilités 22
 - – indépendance et impartialité 51
@@ -1863,20 +1875,9 @@ Tribunaux
 - – séparation et équilibre des pouvoirs 4
 - – surveillance de la justice 52
 - – suspension et destitution 21<sup>3</sup>
-- – Tribunal administratif
+- – Tribunal de la magistrature
   - – élection 36
-  - – finances 51*a*<sup>1</sup>
-  - – juridiction constitutionnelle et administrative 55
-  - – législation 51*a*<sup>3</sup>
-  - – participation aux séances du Grand Conseil 51*a*<sup>2</sup>
-  - – recevabilité des initiatives 14
   - – surveillance par le Grand Conseil 33, 52
-- – Tribunal cantonal
-  - – élection 36
-  - – finances 51*a*<sup>1</sup>
-  - – juridiction civile et pénale 54
-  - – surveillance par le Grand Conseil 33, 52
-  - – surveillance sur tous les domaines de la justice 52
 - – tribunaux régionaux
   - – élection 11
   - – juridiction civile et pénale 54, 71
@@ -1900,34 +1901,63 @@ Vote v. Votations
 
 [^1]: Les textes originaux sont publiés, sous le même chiffre, dans les éditions allemande et italienne du présent recueil.
 [^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
-[^3]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
+[^3]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
 [^4]: RS 101
 [^5]: RS 101
-[^6]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337art. 1 ch. 4 193).
-[^7]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2017. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^8]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^9]: Abrogés en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^10]: Abrogé en votation populaire du 3 mars 2013, avec effet au 1er mai 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 6 3573).
-[^11]: Accepté en votation populaire du 26 nov. 2006, en vigueur depuis le 1er janv. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 8, 2007 7197).
-[^12]: Accepté en votation populaire du 26 nov. 2006, en vigueur depuis le 1er janv. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 8, 2007 7197).
-[^13]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^14]: Accepté en votation populaire du 13 juin 2021, en vigueur depuis le 1er oct. 2021. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 2; 2021 2904).
-[^15]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^16]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er janv. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1, ch. 5 2715).
-[^17]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 8, 2007 7197).
-[^18]: Accepté en votation populaire du 26 nov. 2006, en vigueur depuis le 1er janv. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 8, 2007 7197).
-[^19]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2017. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^20]: Abrogé en votation populaire du 17 mai 2009, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 5 1955).
-[^21]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2017. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^22]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^23]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^24]: Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^25]: Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^26]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^27]: Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2017. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^28]: Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2017. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^29]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^30]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447).
-[^31]: Accepté en votation populaire du 14 juin 2015, en vigueur depuis le 1er nov. 2016. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687art. 3 3547).
-[^32]: Accepté en votation populaire du 29 janv. 2012, en vigueur depuis le 29 janv. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337art. 1 ch. 4 193).
-[^33]: Accepté en votation populaire du 23 sept. 2012. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4 3447). L’al. 1 entre en vigueur le 1er mars 2014; les al. 2 à 4 entrent en vigueur le 1er janv. 2015.
+[^6]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337art. 1 ch. 4, 193).
+[^7]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2017. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^8]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^9]: Abrogés en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^10]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^11]: Abrogé en votation populaire du 3 mars 2013, avec effet au 1er mai 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 6, 3573).
+[^12]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^13]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^14]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^15]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^16]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^17]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^18]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^19]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^20]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^21]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^22]: Accepté en votation populaire du 13 juin 2021, en vigueur depuis le 1er oct. 2021. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 2; 2021 2904).
+[^23]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^24]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^25]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^26]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er janv. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1, ch. 5, 2715).
+[^27]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er oct. 2023. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^28]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^29]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 8; 2007 7197).
+[^30]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^31]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^32]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^33]: Abrogés en votation populaire du 27 nov. 2022, avec effet au 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^34]: Accepté en votation populaire du 26 nov. 2006, en vigueur depuis le 1er janv. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1, ch. 8; 2007 7197).
+[^35]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er juil. 2024. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^36]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^37]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er juil. 2024. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^38]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er avr. 2023. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^39]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^40]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^41]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^42]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^43]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2017. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^44]: Abrogé en votation populaire du 17 mai 2009, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 5, 1955).
+[^45]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^46]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^47]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^48]: Accepté en votation populaire du 27 nov. 2022, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 4, 1495).
+[^49]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2018. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^50]: Accepté en votation populaire 26 nov. 2006, en vigueur depuis le 1er janv. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2493 art. 1 ch. 8; 2007 7663).
+[^51]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^52]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^53]: Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^54]: Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^55]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^56]: Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^57]: Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er janv. 2018. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^58]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^59]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2015. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447).
+[^60]: Accepté en votation populaire du 14 juin 2015, en vigueur depuis le 1er nov. 2016. Garantie de l’Ass. féd. du 27 sept. 2016 (FF 2016 7687art. 3, 3547).
+[^61]: Accepté en votation populaire du 29 janv. 2012, en vigueur depuis le 29 janv. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337art. 1 ch. 4, 193).
+[^62]: Accepté en votation populaire du 23 sept. 2012. Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7047 art. 1 ch. 4, 3447). L’al. 1 entre en vigueur le 1er mars 2014; les al. 2 à 4 entrent en vigueur le 1er janv. 2015.

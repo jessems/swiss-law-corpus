@@ -4,8 +4,8 @@ sr: "131.226"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/232_fga"
 title: "Costituzione del Cantone dei Grigioni, del 14 settembre 2003"
 lang: "it"
-version: "2022-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20220316/it/xml/fedlex-data-admin-ch-eli-cc-2004-232_fga-20220316-it-xml-5.xml"
+version: "2023-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20230920/it/xml/fedlex-data-admin-ch-eli-cc-2004-232_fga-20230920-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Costituzione <br>del Cantone dei Grigioni
 
-del 18 maggio 2003/14 settembre 2003 (Stato 16 marzo 2022)[^1]
+del 18 maggio 2003/14 settembre 2003 (Stato 20 settembre 2023)[^1]
 
 Noi, Popolo del Cantone dei Grigioni,
 
@@ -169,7 +169,7 @@ Un’iniziativa è nulla in tutto o in parte se:
 
 <sup>2</sup> Una dichiarazione di nullità parziale è possibile solo se la volontà delle promotrici e dei promotori non viene in tal modo alterata e se la proposta rimane sensata nel suo insieme.
 
-<sup>3</sup> Il Gran Consiglio decide in merito alla nullità. Il relativo decreto può essere impugnato dinanzi al Tribunale amministrativo.
+<sup>3</sup> Il Gran Consiglio decide in merito alla nullità. Il relativo decreto può essere impugnato dinanzi al Tribunale d’appello.[^9]
 
 ### Procedura
 
@@ -194,7 +194,7 @@ Sottostanno al voto del Popolo:
 - 3. le iniziative popolari che il Gran Consiglio non approva o alle quali oppone un controprogetto;
 - 4. i decreti del Gran Consiglio in merito a nuove spese uniche di oltre dieci milioni di franchi e a nuove spese annualmente ricorrenti di oltre un milione di franchi;
 - 5. i decreti del Gran Consiglio concernenti le questioni di principio ai sensi dell’articolo 19 capoverso 1.
-- 6.[^9] …
+- 6.[^10] …
 
 ### Referendum facoltativo
 
@@ -240,7 +240,7 @@ Su richiesta di 1500 aventi diritto di voto o di un decimo dei comuni sono sotto
 
 <sup>2</sup> A tale scopo essi possono essere sostenuti dal Cantone e dai comuni, se nei loro obiettivi e nella loro organizzazione rispecchiano i principi democratici e dello Stato di diritto.
 
-# IV. Autorità e tribunali
+# IV. Autorità cantonali[^11]
 
 ## 1. Disposizioni generali
 
@@ -248,23 +248,25 @@ Su richiesta di 1500 aventi diritto di voto o di un decimo dei comuni sono sotto
 
 ###### Art. 21
 
-<sup>1</sup> Può essere eletto nelle autorità e nei tribunali cantonali nonché nel Consiglio degli Stati chiunque abbia diritto di voto nel Cantone. La legge può prevedere che il requisito di eleggibilità debba essere soddisfatto soltanto al momento dell’assunzione della carica.[^10]
+<sup>1</sup> Può essere eletto nelle autorità cantonali nonché nel Consiglio degli Stati chiunque abbia diritto di voto nel Cantone. La legge può prevedere che il requisito di eleggibilità debba essere soddisfatto soltanto al momento dell’assunzione della carica.[^12]
 
-<sup>2</sup> Altri requisiti di eleggibilità per le autorità e i tribunali cantonali nonché le condizioni di assunzione del personale statale sono disciplinati tramite legge.
+<sup>1bis</sup> Nella legge è possibile prescindere dal requisito del domicilio quale requisito di eleggibilità per i membri delle autorità giudiziarie.[^13]
 
-<sup>3</sup> La legge disciplina la sospensione e la destituzione di membri di autorità e tribunali.[^11]
+<sup>2</sup> Altri requisiti di eleggibilità per i membri di autorità cantonali nonché le condizioni di assunzione del personale statale sono disciplinati tramite legge.[^14]
+
+<sup>3</sup> La legge disciplina la sospensione e la destituzione di membri di autorità cantonali.[^15]
 
 ### Incompatibilità
 
 ###### Art. 22
 
-<sup>1</sup> Nessuno può rivestire una carica in seno alla propria diretta autorità di vigilanza.
+<sup>1</sup> Nessuno può rivestire una carica in seno alla propria autorità di impugnazione cantonale o alla propria autorità di vigilanza diretta. La legge può prevedere delle deroghe.[^16]
 
 <sup>2</sup> I membri del Governo e delle autorità giudiziarie nonché il personale cantonale impiegato a tempo pieno non possono essere membri del Gran Consiglio.
 
-<sup>3</sup> Una o un giudice non può essere contemporaneamente membro del Governo o di un’altra autorità giudiziaria nel Cantone.
+<sup>3</sup> Una o un giudice non può essere membro del Governo.[^17]
 
-<sup>4</sup> I membri del Governo e i membri a tempo pieno di un’autorità giudiziaria non possono essere eletti nell’Assemblea federale o nel Tribunale federale.
+<sup>4</sup> I membri del Governo e i membri delle autorità giudiziarie impiegati a tempo pieno non possono essere eletti nell’Assemblea federale o nel Tribunale federale.[^18]
 
 <sup>5</sup> La legge disciplina altri casi di incompatibilità relativi a cariche e compiti, regola l’esclusione per legami di parentela nonché le eccezioni.
 
@@ -272,7 +274,7 @@ Su richiesta di 1500 aventi diritto di voto o di un decimo dei comuni sono sotto
 
 ###### Art. 23
 
-I membri del Gran Consiglio, del Governo, dei tribunali e del Consiglio degli Stati sono eletti per una durata di quattro anni.
+I membri del Gran Consiglio e del Gover-no, i membri ordinari delle autorità giudiziarie nonché i membri del Consiglio degli Stati sono eletti per una durata di quattro anni.[^19]
 
 ### Immunità
 
@@ -292,7 +294,7 @@ Le autorità e i tribunali informano regolarmente il pubblico sulle loro attivit
 
 ###### Art. 26
 
-<sup>1</sup> Il Cantone, le regioni e i comuni nonché le altre corporazioni di diritto pubblico e gli altri istituti autonomi rispondono, indipendentemente dalla colpa, dei danni che i loro organi e le persone a loro sottoposte hanno illecitamente causato nell’esercizio delle attività connesse al servizio.[^12]
+<sup>1</sup> Il Cantone, le regioni e i comuni nonché le altre corporazioni di diritto pubblico e gli altri istituti autonomi rispondono, indipendentemente dalla colpa, dei danni che i loro organi e le persone a loro sottoposte hanno illecitamente causato nell’esercizio delle attività connesse al servizio.[^20]
 
 <sup>2</sup> La legge può prevedere deroghe come pure una responsabilità fondata sull’equità per danni causati da un atto lecito.
 
@@ -306,9 +308,9 @@ Le autorità e i tribunali informano regolarmente il pubblico sulle loro attivit
 
 <sup>1</sup> Il Gran Consiglio è composto di 120 membri.
 
-<sup>2</sup> L’elezione avviene secondo il sistema proporzionale. La legge può prevedere dei quorum e una clausola maggioritaria.[^13]
+<sup>2</sup> L’elezione avviene secondo il sistema proporzionale. La legge può prevedere dei quorum e una clausola maggioritaria.[^21]
 
-<sup>3</sup> Il Cantone è suddiviso in al massimo 39 circondari elettorali. La legge disciplina l’appartenenza dei comuni ai circondari elettorali, nonché le conseguenze di aggregazioni di comuni sul numero di circondari elettorali.[^14]
+<sup>3</sup> Il Cantone è suddiviso in al massimo 39 circondari elettorali. La legge disciplina l’appartenenza dei comuni ai circondari elettorali, nonché le conseguenze di aggregazioni di comuni sul numero di circondari elettorali.[^22]
 
 <sup>4</sup> I seggi sono ripartiti tra i circondari elettorali in proporzione alla popolazione svizzera ivi residente.
 
@@ -352,7 +354,7 @@ Sono considerate importanti in particolare le disposizioni per le quali la Costi
 - 2. la cerchia delle e dei contribuenti, l’oggetto e le basi di calcolo dei tributi, per quanto essi non siano di natura irrisoria;
 - 3. lo scopo, il contenuto e l’entità di importanti prestazioni statali;
 - 4. i principi della suddivisione dei compiti tra Cantone e comuni;
-- 5. i principi relativi all’organizzazione e ai compiti delle autorità e dei tribunali;
+- 5.[^23] i principi relativi all’organizzazione e ai compiti delle autorità cantonali;
 - 6. il tipo e l’ampiezza della delega di compiti derivanti dalla sovranità e di altri importanti compiti pubblici a enti esterni all’Amministrazione cantonale.
 
 <sup>3</sup> La validità delle leggi può essere limitata. Prima di essere prorogate, le leggi vanno esaminate circa la loro efficacia.
@@ -371,7 +373,7 @@ Sono considerate importanti in particolare le disposizioni per le quali la Costi
 
 ###### Art. 33
 
-<sup>1</sup> Il Gran Consiglio esercita la vigilanza sul Governo nonché sul Tribunale cantonale e sul Tribunale amministrativo.
+<sup>1</sup> Il Gran Consiglio esercita la vigilanza sul Governo nonché sul Tribunale d’appello e sul Tribunale della magistratura.[^24]
 
 <sup>2</sup> Gli compete l’alta vigilanza sull’Amministrazione, sugli altri settori della giustizia e su altri enti che svolgono compiti pubblici.
 
@@ -389,7 +391,7 @@ Sono considerate importanti in particolare le disposizioni per le quali la Costi
 
 ###### Art. 35
 
-<sup>1</sup> Il Gran Consiglio fissa il preventivo tenendo conto del piano finanziario e approva il consuntivo. La legge può prevedere delle deroghe.[^15]
+<sup>1</sup> Il Gran Consiglio fissa il preventivo tenendo conto del piano finanziario e approva il consuntivo. La legge può prevedere delle deroghe.[^25]
 
 <sup>2</sup> Determina l’ammontare delle imposte in conformità alla legislazione fiscale.
 
@@ -403,7 +405,7 @@ Il Gran Consiglio elegge:
 
 - 1. i suoi organi e le sue commissioni;
 - 2. la presidenza del Governo;
-- 3. i membri del Tribunale cantonale e del Tribunale amministrativo;
+- 3.[^26] i membri del Tribunale d’appello e del Tribunale della magistratura;
 - 4. altre e altri titolari di mandati, a norma di legge.
 
 #### Domande di grazia
@@ -530,43 +532,43 @@ Ulteriori compiti del Governo sono segnatamente:
 
 <sup>1</sup> Il Cantone può affidare compiti pubblici a enti esterni all’Amministrazione cantonale.
 
-<sup>2</sup> Devono essere garantiti la vigilanza da parte del Governo, una cooperazione appropriata del Gran Consiglio e l’accesso ai rimedi giuridici.
+<sup>2</sup> Devono essere garantite una vigilanza sufficiente, una cooperazione appropriata del Gran Consiglio e la protezione giuridica.[^27]
 
-<sup>3</sup> Qualora non sia prescritto un atto legislativo sotto forma di legge, gli istituti autonomi di diritto pubblico cantonale possono emanare ordinanze, nella misura in cui vi siano espressamente autorizzati dalla legge.[^16]
+<sup>3</sup> Qualora non sia prescritto un atto legislativo sotto forma di legge, gli istituti autonomi di diritto pubblico cantonale possono emanare ordinanze, nella misura in cui vi siano espressamente autorizzati dalla legge.[^28]
 
-## 4. Tribunali
+## 4. Autorità giudiziarie[^29]
 
 ### Indipendenza e imparzialità
 
 ###### Art. 51
 
-<sup>1</sup> Sono garantite l’indipendenza e l’imparzialità dei tribunali. Nella loro giurisprudenza i tribunali sono vincolati unicamente al diritto.
+<sup>1</sup> Sono garantite l’indipendenza e l’imparzialità delle autorità giudiziarie. Nella loro giurisprudenza le autorità giudiziarie sono vincolate unicamente al diritto.[^30]
 
-<sup>2</sup> Riservata la competenza del Gran Consiglio, l’amministrazione della giustizia compete ai tribunali.
+<sup>2</sup> Fatte salve le competenze del Gran Consiglio, l’amministrazione della giustizia compete alle autorità giudiziarie.[^31]
 
-<sup>3</sup> Le ed i giudici non possono rappresentare dinanzi alla propria autorità le parti coinvolte in procedure contenziose.
-
-<sup>4</sup> Ai membri di un’autorità giudiziaria impiegati a tempo pieno è vietato esercitare un’attività accessoria. La legge può prevedere delle deroghe.
+<sup>3</sup> e <sup>4</sup> *...*[^32]
 
 ### Finanze, cooperazione in Gran Consiglio e legislazione
 
-###### Art. 51a[^17]
+###### Art. 51a[^33]
 
-<sup>1</sup> Il Tribunale cantonale e il Tribunale amministrativo sottopongono al Gran Consiglio per approvazione il progetto di preventivo, nonché il conto annuale e il rapporto annuale.
+<sup>1</sup> Il Tribunale d’appello sottopone al Gran Consiglio per approvazione il progetto di preventivo, nonché il conto annuale e il rapporto di gestione.[^34]
 
-<sup>2</sup> Le e i presidenti prendono parte alle sedute del Gran Consiglio sul preventivo, sul conto annuale e sui rapporti annuali dei tribunali. Essi hanno voto consultivo e possono presentare proposte.
+<sup>1bis</sup> Esso può rivolgersi al Gran Consiglio per proporre modifiche della Costituzione e di leggi concernenti l’amministrazione della giustizia.[^35]
 
-<sup>3</sup> Qualora non sia prescritta la forma di legge, il Tribunale cantonale e il Tribunale amministrativo possono emanare ordinanze nell’ambito dell’amministrazione della giustizia e della vigilanza sulla giustizia, se sono espressamente autorizzati dalla legge a farlo.
+<sup>2</sup> La o il presidente del Tribunale d’appello prende parte alle sedute del Gran Consiglio sul preventivo, sul conto annuale e sul rapporto di gestione nonché su progetti normativi proposti dal Tribunale d’appello. La o il presidente ha voto consultivo e può presentare proposte.[^36]
+
+<sup>3</sup> Qualora non sia prescritta la forma di legge, i tribunali possono emanare ordinanze nell’ambito dell’amministrazione della giustizia, se sono espressamente autorizzati dalla legge a farlo.[^37]
 
 ### Vigilanza sulla giustizia
 
 ###### Art. 52
 
-<sup>1</sup> Il Tribunale cantonale esercita la vigilanza su tutti i settori della giustizia civile e penale.
+<sup>1</sup> Il Tribunale d’appello esercita la vigilanza sulla giustizia civile, sulla giustizia penale e sulla giustizia amministrativa, nella misura in cui queste competano alle autorità giudiziarie. La legge può attribuire ulteriori compiti di vigilanza al Tribunale d’appello.[^38]
 
-<sup>2</sup> Il Gran Consiglio esercita la vigilanza sul Tribunale cantonale, sul Tribunale amministrativo come pure l’alta vigilanza sugli altri settori della giustizia.
+<sup>2</sup> Il Gran Consiglio esercita la vigilanza sul Tribunale d’appello e sul Tribunale della magistratura nonché l’alta vigilanza sulle autorità soggette alla vigilanza del Tribunale d’appello.[^39]
 
-<sup>3</sup> La vigilanza e l’alta vigilanza si limitano alla gestione delle pratiche e all’amministrazione della giustizia.
+<sup>3</sup> La vigilanza e l’alta vigilanza sulle autorità giudiziarie si limitano all’amministrazione della giustizia.[^40]
 
 ### Carattere pubblico dei dibattimenti in tribunale
 
@@ -580,22 +582,30 @@ Per quanto la legge non preveda deroghe, i dibattimenti fra le parti in tribunal
 
 La giurisdizione civile e penale è esercitata:
 
-- 1. dal Tribunale cantonale;
-- 2.[^18] dai tribunali regionali quali tribunali cantonali inferiori;
-- 3.[^19] …
+- 1.[^41] dal Tribunale d’appello;
+- 2.[^42] dai tribunali regionali quali tribunali cantonali inferiori;
+- 3.[^43] …
+- 4.[^44] dal giudice cantonale dei provvedimenti coercitivi;
+- 5.[^45] dalle autorità di conciliazione.
 
 ### Giurisdizione costituzionale e amministrativa
 
 ###### Art. 55
 
-<sup>1</sup> Il giudizio in ultima istanza di controversie di diritto pubblico spetta al Tribunale amministrativo, per quanto la legge non disponga altrimenti.
+<sup>1</sup>
+
+La giurisdizione amministrativa viene esercitata:
+
+- 1. dal Tribunale d’appello;
+- 2. dal Tribunale della magistratura;
+- 3. da altri tribunali amministrativi speciali.[^46]
 
 <sup>2</sup>
 
-In veste di corte costituzionale, il Tribunale amministrativo giudica:
+In veste di corte costituzionale, il Tribunale d’appello giudica:[^47]
 
 - 1. i ricorsi per violazione di diritti costituzionali e politici nonché per violazione del principio della preminenza del diritto di rango superiore;
-- 2.[^20] i ricorsi per violazione dell’autonomia dei comuni e di altri enti di diritto pubblico, nonché delle Chiese riconosciute dallo Stato.[^21]
+- 2.[^48] i ricorsi per violazione dell’autonomia dei comuni e di altri enti di diritto pubblico, nonché delle Chiese riconosciute dallo Stato.[^49]
 
 <sup>3</sup> Nelle pratiche di diritto costituzionale le leggi e le ordinanze possono essere sia impugnate direttamente sia esaminate in caso di applicazione.
 
@@ -707,13 +717,13 @@ Organi obbligatori dei comuni politici sono:
 
 <sup>3</sup> Un comune può essere sottoposto a curatela in gravi casi di amministrazione irregolare.
 
-## 2. Regioni[^22]
+## 2. Regioni[^50]
 
 ### A. Suddivisione del territorio cantonale
 
 #### Regioni
 
-###### Art. 68[^23]
+###### Art. 68[^51]
 
 <sup>1</sup>
 
@@ -733,15 +743,15 @@ Il Cantone è suddiviso nelle regioni seguenti:
 
 <sup>2</sup> La legge disciplina l’appartenenza dei comuni alle regioni.
 
-###### Art. 69[^24]
+###### Art. 69[^52]
 
 ### B. Stato giuridico e compiti
 
-###### Art. 70[^25]
+###### Art. 70[^53]
 
 #### Regioni
 
-###### Art. 71[^26]
+###### Art. 71[^54]
 
 <sup>1</sup> Le regioni sono corporazioni del diritto pubblico cantonale e assolvono esclusivamente i compiti loro assegnati dal Cantone o dai comuni.
 
@@ -749,15 +759,15 @@ Il Cantone è suddiviso nelle regioni seguenti:
 
 <sup>3</sup> Le regioni costituiscono le circoscrizioni giudiziarie per i tribunali regionali.
 
-###### Art. 72[^27]
+###### Art. 72[^55]
 
 ### C. Organizzazione e vigilanza
 
-###### Art. 73[^28]
+###### Art. 73[^56]
 
 #### Vigilanza
 
-###### Art. 74[^29]
+###### Art. 74[^57]
 
 <sup>1</sup> Il Governo esercita, nei limiti previsti dal diritto cantonale, la vigilanza sulle regioni. Fa eccezione la vigilanza sulla giustizia.
 
@@ -785,7 +795,7 @@ Il Cantone è suddiviso nelle regioni seguenti:
 
 <sup>1</sup> Il Cantone e i comuni assolvono i compiti di interesse pubblico, per quanto l’offerta privata non sia sufficiente. I compiti sono stabiliti dalla costituzione e dalla legge.
 
-<sup>2</sup> Il Cantone, le regioni e i comuni cooperano fra loro nell’adempimento dei compiti pubblici. Nel limite del possibile si deve favorire la collaborazione con i privati.[^30]
+<sup>2</sup> Il Cantone, le regioni e i comuni cooperano fra loro nell’adempimento dei compiti pubblici. Nel limite del possibile si deve favorire la collaborazione con i privati.[^58]
 
 ### Adempimento decentralizzato dei compiti
 
@@ -849,7 +859,7 @@ Il Cantone e i comuni mirano ad uno sfruttamento ed uno sviluppo adeguato, econo
 
 ### Partecipazioni in centrali a carbone
 
-###### Art. 83a[^31]
+###### Art. 83a[^59]
 
 Il Cantone non partecipa ad aziende che investono in centrali a carbone. Nel quadro delle sue possibilità legali e politiche si adopera affinché le aziende con partecipazioni cantonali rinuncino a investire in centrali a carbone.
 
@@ -865,7 +875,7 @@ Il Cantone non partecipa ad aziende che investono in centrali a carbone. Nel qua
 
 <sup>3</sup> Sostengono misure a favore della riqualificazione, del prefezionamento e del reinserimento professionale nonché della conciliabilità di lavoro e famiglia.
 
-<sup>4</sup> Adottano misure per mantenere al livello più basso possibile la densità normativa e l’onere amministrativo per le imprese, in particolare per le piccole e medie imprese (PMI).[^32]
+<sup>4</sup> Adottano misure per mantenere al livello più basso possibile la densità normativa e l’onere amministrativo per le imprese, in particolare per le piccole e medie imprese (PMI).[^60]
 
 ### Regalie e monopoli
 
@@ -1128,7 +1138,7 @@ I membri delle autorità e dei tribunali rimangono in carica fino allo scadere d
 
 ## Circoli, distretti, corporazioni regionali
 
-###### Art. 108[^33]
+###### Art. 108[^61]
 
 <sup>1</sup> I circoli che assolvono compiti loro delegati dai comuni continuano a esistere fino ad al massimo due anni dopo l’entrata in vigore della suddivisione del Cantone in regioni quali corporazioni del diritto pubblico cantonale. La durata di carica delle e dei presidenti, nonché delle e dei loro supplenti dei circoli rimanenti è prorogata fino al momento dell’abrogazione.
 
@@ -1156,7 +1166,6 @@ Amministrazione cantonale
 - – alta vigilanza 33
 - – dipartimenti 49
 - – direzione e sorveglianza 43
-- – Tribunale amministrativo v. Tribunali
 - – vigilanza 22, 30, 33, 47, 50, 52, 67, 74, 83, 97, 99 v. anche Vigilanza, Autorità, Cantone
 
 Autorità
@@ -1228,14 +1237,6 @@ Cantone
   - – circondario elettorale 39, 57
 - – trasferimento delle competenze
   - – ad altri enti che svolgono compiti pubblici 50
-- – Tribunale cantonale
-  - – cooperazione in Gran Consiglio 51*a*<sup>2</sup>
-  - – elezioni 36
-  - – finanze 51*a*<sup>1</sup>
-  - – giurisdizione civile e penale 54
-  - – legislazione 51*a*<sup>3</sup>
-  - – vigilanza dal Gran Consiglio 33, 52
-  - – vigilanza sulla giustizia 52
 
 **Catastrofi**. Protezione da 79
 
@@ -1336,12 +1337,12 @@ Confederazione
 Conto consuntivo
 
 - – approvazione del 35
-- – del Tribunale cantonale e Tribunale amministrativo 51*a*
+- – del Tribunale d’appello 51*a*
 - – referendum facoltativo 17
 
 Conto preventivo
 
-- – del Tribunale cantonale e Tribunale amministrativo 51*a*
+- – del Tribunale d’appello 51*a*
 - – fissaggio da parte del Gran Consiglio 35
 - – approvazione da parte del Governo 46
 - – referendum facoltativo 17
@@ -1431,8 +1432,8 @@ Elezioni
 - – da parte del Governo 47
 - – da parte del Gran Consiglio
   - – presidenza del Governo 36, 40
-  - – Tribunale amministrativo 36
-  - – Tribunale cantonale 36
+  - – del Tribunale d’appello 36
+  - – del Tribunale della magistratura 36
 - – popolare
   - – Consiglio nazionale e del Consiglio degli Stati 11, 57
   - – Governo 11, 39
@@ -1538,7 +1539,7 @@ Gran Consiglio
 - – iniziativa cantonale 59
 - – legiferazione 31, 32
 - – obiettivi politici e linee guida, programmazione governativa 34
-- – partecipazione dei presidenti del Tribunale cantonale e del Tribunale amministrativo in sessioni 51*a*<sup>2</sup>
+- – partecipazione del presidente del Tribunale d'appello in sessioni 51*a*<sup>2</sup>
 - – preventivo e consuntivo 46
 - – pubblicità delle sedute 29
 - – referendum cantonale 58
@@ -1720,7 +1721,7 @@ Pubblicità
 **Rapporto**
 
 - – del Governo 47
-- – del Tribunale cantonale e del Tribunale amministrativo 51*a*<sup>1</sup>
+- – del Tribunale d'appello 51*a*<sup>1</sup>
 
 Referendum
 
@@ -1840,7 +1841,7 @@ Tribunale (i)
 - – eleggibilità 21
 - – elezione membri
   - – tribunali regionali 11
-  - – Tribunale cantonale e Tribunale amministrativo 36
+  - – Tribunale d'appello e Tribunale della magistratura 36
 - – giurisdizione 54, 55
 - – incompatibilità 22
 - – indipendenza e imparzialità 51
@@ -1851,20 +1852,21 @@ Tribunale (i)
 - – rapporto annuale 51*a*
 - – separazione e limitazione dei poteri 4
 - – sospensione e destituzione 21<sup>3</sup>
-- – Tribunale amministrativo
-  - – elezione 36
-  - – finanze 51*a*<sup>1</sup>
-  - – giurisdizione costituzionale e amministrativa 55
-  - – legislazione 51*a*<sup>3</sup>
-  - – nullità di un’iniziativa 14
-  - – partecipazione alle sedute del Gran Consiglio 51*a*<sup>2</sup>
-  - – vigilanza da parte del Gran Consiglio 33, 52
-- – Tribunale cantonale
-  - – elezione 36
-  - – finanze 51*a*<sup>1</sup>
+- – Tribunale d’appello
+  - – elezioni 36
+  - – finanze, cooperazione in Gran Consiglio e legislazione 51*a*<sup>3</sup>
   - – giurisdizione civile e penale 54
-  - – vigilanza da parte del Gran Consiglio 33, 52
+  - – giurisdizione costituzionale e amministrativa 55
+  - – nullità 14
+  - – vigilanza e alta vigilanza 33
   - – vigilanza sulla giustizia 52
+- – Tribunale della magistratura
+  - – elezioni 36
+  - – giurisdizione costituzionale e amministrativa 55
+  - – vigilanza e alta vigilanza 33
+  - – vigilanza sulla giustizia 52
+- – tribunali amministrativi speciali
+  - – giurisdizione amministrativa 55
 - – tribunali regionali
   - – elezione 11
   - – giurisdizione civile e penale 54
@@ -1893,11 +1895,9 @@ Vigilanza (alta vigilanza)
   - – enti che svolgono compiti pubblici 47, 50
 - – del Gran Consiglio
   - – finanze 97
-  - – giustizia 52
+  - – giustizia 33, 52
   - – Governo 33
   - – istanza suprema di vigilanza 30
-- – del Tribunale cantonale
-  - – giustizia civile e penale 52
 
 Votazione
 
@@ -1916,9 +1916,6 @@ Votazione
 
 Voto v. Votazione
 
-- [tab]
-- [tab]
-
 [^1]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
 [^2]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
 [^3]: RS 101
@@ -1927,28 +1924,56 @@ Voto v. Votazione
 [^6]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2017. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
 [^7]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
 [^8]: Abrogati nella votazione popolare del 23 set. 2012, con effetto dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
-[^9]: Abrogato nella votazione popolare del 3 mar. 2013 con effetto dal 1° mag. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 6, 3183).
-[^10]: Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8; 2007 6913).
-[^11]: Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8; 2007 6913).
-[^12]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
-[^13]: Accettato nella votazione popolare del 13 giu. 2021, in vigore dal 1° ott. 2021. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 2; 2021 2904).
-[^14]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
-[^15]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° gen. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 5, 2579).
-[^16]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8; 2007 6913).
-[^17]: Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8; 2007 6913).
-[^18]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2017. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
-[^19]: Abrogato nella votazione popolare del 17 mag. 2009 con effetto dal 1° gen. 2011. Garanzia dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 5, 1905).
-[^20]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2017. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
-[^21]: Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8; 2007 6913).
+[^9]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^10]: Abrogato nella votazione popolare del 3 mar. 2013 con effetto dal 1° mag. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 6, 3183).
+[^11]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^12]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^13]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^14]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^15]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^16]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^17]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^18]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^19]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^20]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
+[^21]: Accettato nella votazione popolare del 13 giu. 2021, in vigore dal 1° ott. 2021. Garanzia dell’AF del 16 mar. 2022 (FF 2022 780 art. 2; 2021 2904).
 [^22]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
-[^23]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
-[^24]: Abrogato nella votazione popolare del 23 set. 2012 con effetto dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
-[^25]: Abrogato nella votazione popolare del 23 set. 2012 con effetto dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
-[^26]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
-[^27]: Abrogato nella votazione popolare del 23 set. 2012 con effetto dal 1° gen. 2017. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
-[^28]: Abrogato nella votazione popolare del 23 set. 2012 con effetto dal 1° gen. 2017. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
-[^29]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 ,3267).
-[^30]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
-[^31]: Accettato nella votazione popolare del 14 giu. 2015, in vigore dal 1° nov. 2016. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115art. 3, 3273).
-[^32]: Accettato nella votazione popolare del 29 gen. 2012, in vigore dal 29 gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 195; 2013 2251 art. 1 n. 4).
-[^33]: Accettato nella votazione popolare del 23 set. 2012. Garanzia dell’AF del 23 set. 2013 (FF 2013 3267 art. 1 n. 4 6761). Il cpv. 1 entra in vigore il 1° mar. 2014; i cpv. 2–4 entrano in vigore il 1° gen. 2015.
+[^23]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^24]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^25]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° gen. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 5, 2579).
+[^26]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° ott. 2023. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^27]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^28]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8; 2007 6913).
+[^29]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^30]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^31]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^32]: Abrogati nella votazione popolare del 27 nov. 2022, con effetto dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^33]: Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8; 2007 6913).
+[^34]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° lug. 2024. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^35]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^36]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° lug. 2024. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^37]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° apr. 2023. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^38]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^39]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^40]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^41]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^42]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2017. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
+[^43]: Abrogato nella votazione popolare del 17 mag. 2009 con effetto dal 1° gen. 2011. Garanzia dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 5, 1905).
+[^44]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^45]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^46]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^47]: Accettato nella votazione popolare del 27 nov. 2022, in vigore dal 1° gen. 2025. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 4, 1495).
+[^48]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2018. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
+[^49]: Accettato nella votazione popolare del 26 nov. 2006, in vigore dal 1° gen. 2007. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 8; 2007 6913).
+[^50]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
+[^51]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
+[^52]: Abrogato nella votazione popolare del 23 set. 2012 con effetto dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
+[^53]: Abrogato nella votazione popolare del 23 set. 2012 con effetto dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
+[^54]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
+[^55]: Abrogato nella votazione popolare del 23 set. 2012 con effetto dal 1° gen. 2018. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
+[^56]: Abrogato nella votazione popolare del 23 set. 2012 con effetto dal 1° gen. 2018. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
+[^57]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4 ,3267).
+[^58]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2015. Garanzia dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 4, 3267).
+[^59]: Accettato nella votazione popolare del 14 giu. 2015, in vigore dal 1° nov. 2016. Garanzia dell’AF del 27 set. 2016 (FF 2016 7115art. 3, 3273).
+[^60]: Accettato nella votazione popolare del 29 gen. 2012, in vigore dal 29 gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 195; 2013 2251 art. 1 n. 4).
+[^61]: Accettato nella votazione popolare del 23 set. 2012. Garanzia dell’AF del 23 set. 2013 (FF 2013 3267 art. 1 n. 4 6761). Il cpv. 1 entra in vigore il 1° mar. 2014; i cpv. 2–4 entrano in vigore il 1° gen. 2015.

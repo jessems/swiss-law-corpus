@@ -4,8 +4,8 @@ sr: "131.226"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/232_fga"
 title: "Verfassung des Kantons Graubünden, vom 14. September 2003"
 lang: "de"
-version: "2022-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20220316/de/xml/fedlex-data-admin-ch-eli-cc-2004-232_fga-20220316-de-xml-5.xml"
+version: "2023-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20230920/de/xml/fedlex-data-admin-ch-eli-cc-2004-232_fga-20230920-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Graubünden
 
-vom 18. Mai 2003/14. September 2003 (Stand am 16. März 2022)[^1]
+vom 18. Mai 2003/14. September 2003 (Stand am 20. September 2023)[^1]
 
 Wir, das Volk des Kantons Graubünden,
 
@@ -169,7 +169,7 @@ Eine Initiative ist ganz oder teilweise ungültig, wenn sie:
 
 <sup>2</sup> Sie kann teilweise für ungültig erklärt werden, falls dadurch der Wille der Initiantinnen und Initianten nicht verfälscht wird und die Vorlage ein sinnvolles Ganzes ergibt.
 
-<sup>3</sup> Über die Ungültigkeit entscheidet der Grosse Rat. Dieser Entscheid ist an das Verwaltungsgericht weiterziehbar.
+<sup>3</sup> Über die Ungültigkeit entscheidet der Grosse Rat. Dieser Entscheid ist an das Obergericht weiterziehbar.[^9]
 
 ### Verfahren
 
@@ -194,7 +194,7 @@ Der Volksabstimmung werden unterstellt:
 - 3. Volksinitiativen, denen der Grosse Rat nicht zustimmt oder denen er einen Gegenvorschlag gegenüberstellt;
 - 4. Beschlüsse des Grossen Rates über neue einmalige Ausgaben von mehr als zehn Millionen Franken und über neue jährlich wiederkehrende Ausgaben von mehr als einer Million Franken;
 - 5. Beschlüsse des Grossen Rates über Grundsatzfragen gemäss Artikel 19 Absatz 1;
-- 6.[^9] …
+- 6.[^10] …
 
 ### Fakultatives Referendum
 
@@ -240,7 +240,7 @@ Wenn 1500 Stimmberechtigte oder ein Zehntel der Gemeinden es verlangen, werden d
 
 <sup>2</sup> Sie können dabei vom Kanton unterstützt werden, sofern ihre Ziele und ihr Aufbau demokratischen und rechtsstaatlichen Grundsätzen entsprechen.
 
-# IV. Behörden und Gerichte
+# IV. Kantonale Behörden[^11]
 
 ## 1. Allgemeines
 
@@ -248,23 +248,25 @@ Wenn 1500 Stimmberechtigte oder ein Zehntel der Gemeinden es verlangen, werden d
 
 ###### Art. 21
 
-<sup>1</sup> In die kantonalen Behörden und Gerichte sowie in den Ständerat sind die Stimmberechtigten des Kantons wählbar. Das Gesetz kann vorsehen, dass die Wählbarkeitsvoraussetzung erst bei Amtsantritt erfüllt sein muss.[^10]
+<sup>1</sup> In die kantonalen Behörden sowie in den Ständerat sind die Stimmberechtigten des Kantons wählbar. Das Gesetz kann vorsehen, dass die Wählbarkeitsvoraussetzung erst bei Amtsantritt erfüllt sein muss.[^12]
 
-<sup>2</sup> Weitere Wählbarkeitsvoraussetzungen für die kantonalen Behörden und Gerichte sowie die Anstellungsvoraussetzungen für das Staatspersonal werden durch Gesetz geregelt.
+<sup>1bis</sup> Für die Mitglieder der richterlichen Behörden kann im Gesetz vom Wohnsitzerfordernis als Wählbarkeitsvoraussetzung abgesehen werden.[^13]
 
-<sup>3</sup> Das Gesetz regelt die Einstellung im Amt und die Amtsenthebung von Mitgliedern von Behörden und Gerichten.[^11]
+<sup>2</sup> Weitere Wählbarkeitsvoraussetzungen für die Mitglieder von kantonalen Behörden sowie die Anstellungsvoraussetzungen für das Staatspersonal werden durch Gesetz geregelt.[^14]
+
+<sup>3</sup> Das Gesetz regelt die Einstellung im Amt und die Amtsenthebung von Mitgliedern von kantonalen Behörden.[^15]
 
 ### Unvereinbarkeiten
 
 ###### Art. 22
 
-<sup>1</sup> Niemand darf seiner unmittelbaren Aufsichtsbehörde angehören.
+<sup>1</sup> Niemand darf seiner kantonalen Rechtsmittelbehörde oder seiner unmittelbaren Aufsichtsbehörde angehören. Das Gesetz kann Ausnahmen vorsehen.[^16]
 
 <sup>2</sup> Mitglieder der Regierung und der richterlichen Behörden sowie das voll- und hauptamtliche Personal des Kantons dürfen nicht dem Grossen Rat angehören.
 
-<sup>3</sup> Richterinnen und Richter dürfen nicht gleichzeitig der Regierung oder einer anderen richterlichen Behörde im Kanton angehören.
+<sup>3</sup> Richterinnen und Richter dürfen nicht der Regierung angehören.[^17]
 
-<sup>4</sup> Mitglieder der Regierung und die vollamtlichen Mitglieder einer richterlichen Behörde dürfen nicht der Bundesversammlung oder dem Bundesgericht angehören.
+<sup>4</sup> Mitglieder der Regierung und Mitglieder der richterlichen Behörden, die im Vollpensum tätig sind, dürfen nicht der Bundesversammlung oder dem Bundesgericht angehören.[^18]
 
 <sup>5</sup> Das Gesetz regelt weitere Fälle der Unvereinbarkeit von Ämtern und Aufgaben, den Verwandtenausschluss sowie die Ausnahmen.
 
@@ -272,7 +274,7 @@ Wenn 1500 Stimmberechtigte oder ein Zehntel der Gemeinden es verlangen, werden d
 
 ###### Art. 23
 
-Die Amtsdauer des Grossen Rates, der Regierung, der Gerichte sowie der Mitglieder des Ständerates beträgt vier Jahre.
+Die Amtsdauer des Grossen Rates, der Regierung, der ordentlichen Mitglieder der richterlichen Behörden sowie der Mitglieder des Ständerates beträgt vier Jahre.[^19]
 
 ### Immunität
 
@@ -292,7 +294,7 @@ Behörden und Gerichte informieren die Öffentlichkeit regelmässig über ihre T
 
 ###### Art. 26
 
-<sup>1</sup> Der Kanton, die Regionen und Gemeinden sowie die übrigen öffentlich-rechtlichen Körperschaften und selbständigen Anstalten haften unabhängig vom Verschulden für Schäden, welche ihre Organe und die in ihrem Dienst stehenden Personen in Ausübung dienstlicher Tätigkeiten rechtswidrig verursacht haben.[^12]
+<sup>1</sup> Der Kanton, die Regionen und Gemeinden sowie die übrigen öffentlich-rechtlichen Körperschaften und selbständigen Anstalten haften unabhängig vom Verschulden für Schäden, welche ihre Organe und die in ihrem Dienst stehenden Personen in Ausübung dienstlicher Tätigkeiten rechtswidrig verursacht haben.[^20]
 
 <sup>2</sup> Das Gesetz kann Ausnahmen sowie eine Billigkeitshaftung für Schädigungen durch rechtmässiges Handeln vorsehen.
 
@@ -306,9 +308,9 @@ Behörden und Gerichte informieren die Öffentlichkeit regelmässig über ihre T
 
 <sup>1</sup> Der Grosse Rat besteht aus 120 Mitgliedern.
 
-<sup>2</sup> Die Wahl erfolgt nach dem Verhältniswahlverfahren. Das Gesetz kann Mindestquoren und eine Majorzbedingung vorsehen.[^13]
+<sup>2</sup> Die Wahl erfolgt nach dem Verhältniswahlverfahren. Das Gesetz kann Mindestquoren und eine Majorzbedingung vorsehen.[^21]
 
-<sup>3</sup> Der Kanton ist in höchstens 39 Wahlkreise eingeteilt. Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Wahlkreisen sowie die Auswirkungen von Gemeindezusammenschlüssen auf die Anzahl der Wahlkreise.[^14]
+<sup>3</sup> Der Kanton ist in höchstens 39 Wahlkreise eingeteilt. Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Wahlkreisen sowie die Auswirkungen von Gemeindezusammenschlüssen auf die Anzahl der Wahlkreise.[^22]
 
 <sup>4</sup> Die Sitze werden entsprechend der schweizerischen Wohnbevölkerung auf die Wahlkreise verteilt.
 
@@ -352,7 +354,7 @@ Wichtige Bestimmungen sind insbesondere jene, für welche die Verfassung das Ges
 - 2. Kreis der Abgabepflichtigen, Gegenstand und Bemessungsgrundlagen von Abgaben, soweit diese nicht von geringfügiger Natur sind;
 - 3. Zweck, Inhalt und Umfang von bedeutenden staatlichen Leistungen;
 - 4. Grundsätze der Aufgabenverteilung zwischen Kanton und Gemeinden;
-- 5. Grundsätze von Organisation und Aufgaben der Behörden und Gerichte;
+- 5.[^23] Grundsätze von Organisation und Aufgaben der kantonalen Behörden;
 - 6. Art und Umfang der Übertragung von hoheitlichen und anderen bedeutenden öffentlichen Aufgaben an Trägerschaften ausserhalb der kantonalen Verwaltung.
 
 <sup>3</sup> Die Gültigkeit der Gesetze kann befristet werden. Vor der Verlängerung sind die Gesetze auf ihre Wirksamkeit zu prüfen.
@@ -371,7 +373,7 @@ Wichtige Bestimmungen sind insbesondere jene, für welche die Verfassung das Ges
 
 ###### Art. 33
 
-<sup>1</sup> Der Grosse Rat übt die Aufsicht über die Regierung sowie das Kantonsgericht und das Verwaltungsgericht aus.
+<sup>1</sup> Der Grosse Rat übt die Aufsicht über die Regierung sowie das Obergericht und das Justizgericht aus.[^24]
 
 <sup>2</sup> Ihm obliegt die Oberaufsicht über die Verwaltung, die anderen Zweige der Rechtspflege und über andere Träger öffentlicher Aufgaben.
 
@@ -389,7 +391,7 @@ Wichtige Bestimmungen sind insbesondere jene, für welche die Verfassung das Ges
 
 ###### Art. 35
 
-<sup>1</sup> Der Grosse Rat setzt unter Berücksichtigung des Finanzplans das Budget fest und genehmigt die Staatsrechnung. Das Gesetz kann Ausnahmen vorsehen.[^15]
+<sup>1</sup> Der Grosse Rat setzt unter Berücksichtigung des Finanzplans das Budget fest und genehmigt die Staatsrechnung. Das Gesetz kann Ausnahmen vorsehen.[^25]
 
 <sup>2</sup> Er bestimmt die Höhe der Steuern nach Massgabe der Steuergesetzgebung.
 
@@ -403,7 +405,7 @@ Der Grosse Rat wählt:
 
 - 1. seine Organe und Kommissionen;
 - 2. das Präsidium der Regierung;
-- 3. die Mitglieder des Kantonsgerichtes und des Verwaltungsgerichtes;
+- 3.[^26] die Mitglieder des Obergerichts und des Justizgerichts;
 - 4. weitere Amtsinhaberinnen und -inhaber nach Massgabe der Gesetzgebung.
 
 #### Begnadigung
@@ -530,43 +532,43 @@ Weitere Aufgaben der Regierung sind insbesondere:
 
 <sup>1</sup> Der Kanton kann die Erfüllung von öffentlichen Aufgaben Trägern ausserhalb der kantonalen Verwaltung übertragen.
 
-<sup>2</sup> Die Aufsicht durch die Regierung, eine angemessene Mitwirkung des Grossen Rates und der Rechtsschutz müssen sichergestellt sein.
+<sup>2</sup> Eine hinreichende Aufsicht, eine angemessene Mitwirkung des Grossen Rates und der Rechtsschutz müssen sichergestellt sein.[^27]
 
-<sup>3</sup> Soweit nicht die Form des Gesetzes vorgeschrieben ist, können selbstständige Anstalten des kantonalen öffentlichen Rechts Verordnungen erlassen, wenn sie durch Gesetz ausdrücklich dazu ermächtigt werden.[^16]
+<sup>3</sup> Soweit nicht die Form des Gesetzes vorgeschrieben ist, können selbstständige Anstalten des kantonalen öffentlichen Rechts Verordnungen erlassen, wenn sie durch Gesetz ausdrücklich dazu ermächtigt werden.[^28]
 
-## 4. Gerichte
+## 4. Richterliche Behörden[^29]
 
 ### Unabhängigkeit und Unparteilichkeit
 
 ###### Art. 51
 
-<sup>1</sup> Die Unabhängigkeit und die Unparteilichkeit der Gerichte sind gewährleistet. Die Gerichte sind in ihrer Rechtsprechung nur dem Recht verpflichtet.
+<sup>1</sup> Die Unabhängigkeit und die Unparteilichkeit der richterlichen Behörden sind gewährleistet. Die richterlichen Behörden sind in ihrer Rechtsprechung nur dem Recht verpflichtet.[^30]
 
-<sup>2</sup> Die Justizverwaltung ist unter Vorbehalt der Befugnisse des Grossen Rates Sache der Gerichte.
+<sup>2</sup> Die Justizverwaltung ist unter Vorbehalt der Befugnisse des Grossen Rates Sache der richterlichen Behörden.[^31]
 
-<sup>3</sup> Richterinnen und Richter dürfen Parteien nicht in streitigen Verfahren vor der eigenen Instanz vertreten.
-
-<sup>4</sup> Vollamtlichen Mitgliedern einer richterlichen Behörde ist jede Nebenbeschäftigung untersagt. Das Gesetz kann Ausnahmen vorsehen.
+<sup>3</sup> und <sup>4</sup> ...[^32]
 
 ### Finanzen, Mitwirkung im Grossen Rat und <br>Rechtsetzung
 
-###### Art. 51a[^17]
+###### Art. 51a[^33]
 
-<sup>1</sup> Das Kantons- und das Verwaltungsgericht unterbreiten dem Grossen Rat den Entwurf für ihr Budget sowie die Rechnung und den Jahresbericht zur Genehmigung.
+<sup>1</sup> Das Obergericht unterbreitet dem Grossen Rat den Entwurf für das Budget sowie die Rechnung und den Geschäftsbericht zur Genehmigung.[^34]
 
-<sup>2</sup> Die Präsidentinnen und Präsidenten nehmen an den Sitzungen des Grossen Rates zum Budget, zur Rechnung und zu den Jahresberichten der Gerichte teil. Sie haben beratende Stimme und können Anträge stellen.
+<sup>1bis</sup> Es kann an den Grossen Rat gelangen, um die Justizverwaltung betreffende Verfassungs- und Gesetzesänderungen anzuregen.[^35]
 
-<sup>3</sup> Soweit nicht die Form des Gesetzes vorgeschrieben ist, können das Kantons- und das Verwaltungsgericht auf dem Gebiet der Justizverwaltung und -aufsicht Verordnungen erlassen, wenn sie durch Gesetz ausdrücklich dazu ermächtigt werden.
+<sup>2</sup> Die Präsidentin oder der Präsident des Obergerichts nimmt an den Sitzungen des Grossen Rates zum Budget, zur Rechnung und zum Geschäftsbericht sowie zu den vom Obergericht angeregten Rechtsetzungsvorhaben teil. Sie oder er hat beratende Stimme und kann Anträge stellen.[^36]
+
+<sup>3</sup> Soweit nicht die Form des Gesetzes vorgeschrieben ist, können die Gerichte auf dem Gebiet der Justizverwaltung Verordnungen erlassen, wenn sie durch Gesetz ausdrücklich dazu ermächtigt werden.[^37]
 
 ### Justizaufsicht
 
 ###### Art. 52
 
-<sup>1</sup> Das Kantonsgericht übt die Aufsicht über alle Bereiche der Zivil- und Strafrechtspflege aus.
+<sup>1</sup> Das Obergericht übt die Aufsicht über die Zivil-, die Straf- und die Verwaltungsrechtspflege aus, soweit diese den richterlichen Behörden obliegen. Dem Obergericht können weitere Aufsichtsaufgaben durch Gesetz zugewiesen werden.[^38]
 
-<sup>2</sup> Der Grosse Rat übt die Aufsicht über das Kantonsgericht und das Verwaltungsgericht sowie die Oberaufsicht über die anderen Zweige der Rechtspflege aus.
+<sup>2</sup> Der Grosse Rat übt die Aufsicht über das Obergericht und das Justizgericht sowie die Oberaufsicht über die vom Obergericht beaufsichtigten Behörden aus.[^39]
 
-<sup>3</sup> Aufsicht und Oberaufsicht beschränken sich auf die Geschäftsführung und die Justizverwaltung.
+<sup>3</sup> Aufsicht und Oberaufsicht gegenüber den richterlichen Behörden beschränken sich auf die Justizverwaltung.[^40]
 
 ### Öffentlichkeit der Gerichtsverhandlungen
 
@@ -580,22 +582,30 @@ Die Parteiverhandlungen vor Gericht sind unter Vorbehalt gesetzlicher Ausnahmen 
 
 Die Zivil- und die Strafgerichtsbarkeit werden ausgeübt durch:
 
-- 1. das Kantonsgericht;
-- 2.[^18] die Regionalgerichte als untere kantonale Gerichte;
-- 3.[^19] …
+- 1.[^41] das Obergericht;
+- 2.[^42] die Regionalgerichte als untere kantonale Gerichte;
+- 3.[^43] …
+- 4.[^44] das kantonale Zwangsmassnahmengericht;
+- 5.[^45] die Schlichtungsbehörden.
 
 ### Verfassungs- und Verwaltungsgerichtsbarkeit
 
 ###### Art. 55
 
-<sup>1</sup> Die letztinstanzliche Beurteilung von öffentlich-rechtlichen Streitigkeiten obliegt dem Verwaltungsgericht, sofern nicht ein Gesetz etwas anderes bestimmt.
+<sup>1</sup>
+
+Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
+
+- 1. das Obergericht;
+- 2. das Justizgericht;
+- 3. weitere Spezialverwaltungsgerichte.[^46]
 
 <sup>2</sup>
 
-Das Verwaltungsgericht beurteilt als Verfassungsgericht:
+Das Obergericht beurteilt als Verfassungsgericht:[^47]
 
 - 1. Beschwerden wegen Verletzung von verfassungsmässigen und politischen Rechten sowie des Grundsatzes des Vorrangs von übergeordnetem Recht;
-- 2.[^20] Beschwerden wegen Verletzung der Autonomie der Gemeinden und anderer öffentlich-rechtlicher Körperschaften sowie der Landeskirchen.[^21]
+- 2.[^48] Beschwerden wegen Verletzung der Autonomie der Gemeinden und anderer öffentlich-rechtlicher Körperschaften sowie der Landeskirchen.[^49]
 
 <sup>3</sup> Im verfassungsgerichtlichen Verfahren können Gesetze und Verordnungen sowohl unmittelbar angefochten als auch im Anwendungsfall überprüft werden.
 
@@ -707,13 +717,13 @@ Die obligatorischen Organe der politischen Gemeinden sind:
 
 <sup>3</sup> Bei schwerwiegenden Missständen kann eine Gemeinde unter Kuratel gestellt werden.
 
-## 2. Regionen[^22]
+## 2. Regionen[^50]
 
 ### A. Einteilung des Kantonsgebietes
 
 #### Regionen
 
-###### Art. 68[^23]
+###### Art. 68[^51]
 
 <sup>1</sup>
 
@@ -733,15 +743,15 @@ Der Kanton ist in folgende Regionen gegliedert:
 
 <sup>2</sup> Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Regionen.
 
-###### Art. 69[^24]
+###### Art. 69[^52]
 
 ### B. Rechtsstellung und Aufgaben
 
-###### Art. 70[^25]
+###### Art. 70[^53]
 
 #### Regionen
 
-###### Art. 71[^26]
+###### Art. 71[^54]
 
 <sup>1</sup> Die Regionen sind Körperschaften des kantonalen öffentlichen Rechts und erfüllen ausschliesslich die Aufgaben, die ihnen durch den Kanton oder die Gemeinden übertragen werden.
 
@@ -749,15 +759,15 @@ Der Kanton ist in folgende Regionen gegliedert:
 
 <sup>3</sup> Die Regionen bilden die Gerichtssprengel für die Regionalgerichte.
 
-###### Art. 72[^27]
+###### Art. 72[^55]
 
 ### C. Organisation und Aufsicht
 
-###### Art. 73[^28]
+###### Art. 73[^56]
 
 #### Aufsicht
 
-###### Art. 74[^29]
+###### Art. 74[^57]
 
 <sup>1</sup> Die Regierung übt im Rahmen des kantonalen Rechts die Aufsicht über die Regionen aus. Davon ausgenommen ist die Justizaufsicht.
 
@@ -785,7 +795,7 @@ Der Kanton ist in folgende Regionen gegliedert:
 
 <sup>1</sup> Kanton und Gemeinden erfüllen Aufgaben, die im öffentlichen Interesse liegen, soweit das private Angebot nicht ausreicht. Die Aufgaben richten sich nach Verfassung und Gesetz.
 
-<sup>2</sup> Kanton, Regionen und Gemeinden wirken bei der Erfüllung öffentlicher Aufgaben zusammen. Die Zusammenarbeit mit Privaten ist soweit als möglich anzustreben.[^30]
+<sup>2</sup> Kanton, Regionen und Gemeinden wirken bei der Erfüllung öffentlicher Aufgaben zusammen. Die Zusammenarbeit mit Privaten ist soweit als möglich anzustreben.[^58]
 
 ### Dezentrale <br>Aufgabenerfüllung
 
@@ -849,7 +859,7 @@ Kanton und Gemeinden streben eine zweckmässige, haushälterische, koordinierte 
 
 ### Beteiligungen <br>an Kohlekraftwerken
 
-###### Art. 83a[^31]
+###### Art. 83a[^59]
 
 Der Kanton beteiligt sich nicht an Unternehmen, welche Investitionen in Kohlekraftwerke tätigen. Im Rahmen seiner rechtlichen und politischen Möglichkeiten sorgt er dafür, dass Unternehmen mit Beteiligung des Kantons auf Investitionen in Kohlekraftwerke verzichten.
 
@@ -865,7 +875,7 @@ Der Kanton beteiligt sich nicht an Unternehmen, welche Investitionen in Kohlekra
 
 <sup>3</sup> Sie unterstützen Massnahmen zur beruflichen Umschulung, Weiterbildung und Wiedereingliederung sowie zur Vereinbarkeit von Beruf und Familie.
 
-<sup>4</sup> Sie treffen Massnahmen, um die Regelungsdichte und administrative Belastung für Unternehmen, insbesondere für kleine und mittlere Unternehmen (KMU), so gering wie möglich zu halten.[^32]
+<sup>4</sup> Sie treffen Massnahmen, um die Regelungsdichte und administrative Belastung für Unternehmen, insbesondere für kleine und mittlere Unternehmen (KMU), so gering wie möglich zu halten.[^60]
 
 ### Regale und Monopole
 
@@ -1128,7 +1138,7 @@ Die Mitglieder der Behörden und Gerichte bleiben unter Vorbehalt der folgenden 
 
 ## Kreise, Bezirke, Regionalverbände
 
-###### Art. 108[^33]
+###### Art. 108[^61]
 
 <sup>1</sup> Kreise, welche von Gemeinden delegierte Aufgaben wahrnehmen, bestehen bis zwei Jahre nach Inkrafttreten der Einteilung des Kantons in Regionen als Körperschaften des kantonalen öffentlichen Rechts weiter. Die Amtsdauer der Präsidentinnen und Präsidenten sowie deren Stellvertreterinnen und Stellvertreter der übrigen Kreise verlängert sich bis zum Aufhebungszeitpunkt.
 
@@ -1181,7 +1191,7 @@ Amt
 - – des Kantons
   - – Gewässer 83
   - – Kirchgemeinden 99
-- – des Kantonsgerichts
+- – des Obergerichts
   - – Zivil- und Strafrechtspflege 52
 - – der Regierung
   - – Träger öffentlicher Aufgaben 47, 50
@@ -1224,7 +1234,7 @@ Behörden
 
 Berichterstattung
 
-- – des Kantons- und Verwaltungsgerichts 51*a*<sup>1</sup>
+- – des Obergerichts 51*a*<sup>1</sup>
 - – der Regierung 47
 
 Berufsgeheimnis 28
@@ -1250,7 +1260,7 @@ Bezirke 108
 
 **Budget**
 
-- – des Kantons- und Verwaltungsgerichts 51*a*<sup>1</sup>
+- – des Obergerichts 51*a*<sup>1</sup>
 - – Fehlende Referendumsfähigkeit 17
 - – Festsetzung durch Grossen Rat 35
 - – Verabschiedung durch Regierung 46
@@ -1362,17 +1372,16 @@ Gerichte
 - – Gewaltenteilung und Gewalten-hemmung 4
 - – Information 25
 - – Jahresbericht 51*a*
-- – Kantonsgericht
+- – Justizgericht
   - – Aufsicht durch Grossen Rat 33, 52
   - – Justizaufsicht 52
   - – Wahl 36
-  - – Zivil- und Strafgerichtsbarkeit 54
 - – Öffentlichkeit der Verhandlungen 53
 - – Organisation der Gerichte, Justizverwaltung 31<sup>2</sup>, 51
 - – Rechnung 51*a*
 - – Unabhängigkeit und Unparteilichkeit 51
 - – Unvereinbarkeiten 22
-- – Verwaltungsgericht
+- – Obergericht
   - – Aufsicht durch Grossen Rat 33, 52
   - – Gültigkeit von Initiativen 14
   - – Finanzen 51*a*<sup>1</sup>
@@ -1380,10 +1389,11 @@ Gerichte
   - – Rechtsetzung 51*a*<sup>3</sup>
   - – Verfassungs- und Verwaltungsgerichtsbarkeit 55
   - – Wahl 36
+  - – Zivil- und Strafgerichtsbarkeit 54
 - – Wählbarkeit 21
 - – Wahl der Mitglieder des/der
   - – Regionalgerichte 11
-  - – Kantons- und Verwaltungsgerichts 36
+  - – Obergerichts und Justizgerichts 36
 - – weitere richterliche sowie aussergerichtliche Behörden 56
 
 **Gesetze**
@@ -1485,7 +1495,7 @@ Gerichte
 - – Rechtsetzungsbefugnisse 31, 32
 - – Standesinitiative 59
 - – Stellung der Ratsmitglieder 28
-- – Teilnahme der Präsidenten von Kantons- und Verwaltungsgericht an den Sitzungen 51*a*<sup>2</sup>
+- – Teilnahme des Präsidiums des Obergerichts an den Sitzungen 51*a*<sup>2</sup>
 - – Unvereinbarkeiten 22
 - – Verteilung der Sitze 27
 - – Wahl des Grossen Rates 11
@@ -1535,19 +1545,12 @@ Kanton
 - – Finanzausgleich 96
 - – Interessenvertretung 41
 - – Interkantonale und internationale Verträge 16, 17, 32, 45
+- – Kantonale Behörden 21-59
 - – Kantonales Recht 43, 60, 65, 74, 99
 - – Kantonale Verwaltung 49, 50
 - – Kantonsgebiet
   - – Einteilung 68
   - – Wahlkreis 39, 57
-- – Kantonsgericht
-  - – Aufsicht durch Grossen Rat 33, 52
-  - – Finanzen 51*a*<sup>1</sup>
-  - – Justizaufsicht 52
-  - – Mitwirkung im Grossen Rat 51*a*<sup>2</sup>
-  - – Rechtsetzungskompetenzen 51*a*<sup>3</sup>
-  - – Wahl 36
-  - – Zivil- und Strafgerichtsbarkeit 54
 - – Kantonsreferendum 58
 - – Kantonsverfassung
   - – alte 102, 103
@@ -1663,7 +1666,7 @@ Monopole 85
 
 **Rechnung**
 
-- – des Kantons- und Verwaltungsgerichts 51*a*<sup>1</sup>
+- – des Obergerichts 51*a*<sup>1</sup>
 - – fakultatives Referendum 17
 - – Genehmigung 35
 
@@ -1735,7 +1738,7 @@ Regierung
 
 Revision s. Verfassung
 
-Richter s. Gerichte
+Richterliche Behörden 51-56
 
 **Schlussbestimmungen** 102–107
 
@@ -1754,6 +1757,8 @@ Soziales
 
 - – Familie 88
 - – Integration 86
+
+Spezialverwaltungsgerichte 55
 
 Sport und Freizeitgestaltung 91
 
@@ -1851,9 +1856,7 @@ Verwaltung
 - – Departemente 49
 - – Leitung und Aufsicht 43
 - – Oberaufsicht 33
-- – Verwaltungsgericht s. Gerichte
-
-Verwaltungsgerichtsbarkeit 55
+- – Verwaltungsgerichtsbarkeit 55
 
 Volksabstimmungen
 
@@ -1881,9 +1884,9 @@ Wahlbefugnisse des Volks 11
 Wahlen
 
 - – durch den Grossen Rat
-  - – Kantonsgericht 36
+  - – Justizgericht 36
+  - – Obergericht 36
   - – Präsidium der Regierung 36, 40
-  - – Verwaltungsgericht 36
 - – durch die Regierung 47
 - – Volkswahlen
   - – Regionalgericht 11
@@ -1911,28 +1914,56 @@ Wahlen
 [^6]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
 [^7]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
 [^8]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^9]: Aufgehoben in der Volksabstimmung vom 3. März 2013, mit Wirkung seit 1. Mai 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 6, 3723).
-[^10]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8; 2007 7663).
-[^11]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8; 2007 7663).
-[^12]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^13]: Angenommen in der Volksabstimmung vom 13. Juni 2021, in Kraft seit 1. Okt. 2021. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 2; 2021 2904).
-[^14]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^15]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Jan. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 5, 2891)
-[^16]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8; 2007 7663).
-[^17]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8; 2007 7663).
-[^18]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^19]: Aufgehoben in der Volksabstimmung vom 17. Mai 2009, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 5, 2153).
-[^20]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^21]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8; 2007 7663).
+[^9]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^10]: Aufgehoben in der Volksabstimmung vom 3. März 2013, mit Wirkung seit 1. Mai 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 6, 3723).
+[^11]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^12]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^13]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^14]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^15]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^16]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^17]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^18]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^19]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^20]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^21]: Angenommen in der Volksabstimmung vom 13. Juni 2021, in Kraft seit 1. Okt. 2021. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 2; 2021 2904).
 [^22]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^23]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^24]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^25]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^26]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^27]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^28]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^29]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^30]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
-[^31]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Nov. 2016. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 3, 3705).
-[^32]: Angenommen in der Volksabstimmung vom 29. Jan. 2012, in Kraft seit 29. Jan. 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 4; 2012 195).
-[^33]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. März 2014, Abs. 2–4 seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^23]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^24]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^25]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Jan. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 5, 2891)
+[^26]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Okt. 2023. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^27]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^28]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8; 2007 7663).
+[^29]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^30]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^31]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^32]: Aufgehoben in der Volksabstimmung vom 27. Nov. 2022, mit Wirkung seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^33]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8; 2007 7663).
+[^34]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Juli 2024. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^35]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^36]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Juli 2024. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^37]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. April 2023. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^38]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^39]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^40]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^41]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^42]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^43]: Aufgehoben in der Volksabstimmung vom 17. Mai 2009, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 5, 2153).
+[^44]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^45]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^46]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^47]: Angenommen in der Volksabstimmung vom 27. Nov. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 4, 1495).
+[^48]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^49]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8; 2007 7663).
+[^50]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^51]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^52]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^53]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^54]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^55]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^56]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^57]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^58]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^59]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Nov. 2016. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 3, 3705).
+[^60]: Angenommen in der Volksabstimmung vom 29. Jan. 2012, in Kraft seit 29. Jan. 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 4; 2012 195).
+[^61]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. März 2014, Abs. 2–4 seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
