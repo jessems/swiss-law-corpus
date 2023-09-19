@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga"
 title: "Constitution du canton de Berne, du 6 juin 1993 (ConstC)"
 short: "ConstC"
 lang: "fr"
-version: "2022-09-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20220922/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20220922-fr-xml-5.xml"
+version: "2023-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20230920/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20230920-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Constitution<br>du canton de Berne
 
-du 6 juin 1993 (État le 22 septembre 2022)[^1]
+du 6 juin 1993 (État le 20 septembre 2023)[^1]
 
 Dans l’intention de protéger la liberté et le droit et d’aménager une collectivité dans laquelle tous vivent solidairement et sont conscients de leur responsabilité envers la création,
 
@@ -705,9 +705,9 @@ Sont en outre soumis au vote populaire, lorsque celui-ci est demandé:
 
 <sup>1</sup> Un projet soumis au vote populaire est accepté lorsqu’il a recueilli la majorité des suffrages valablement exprimés dans le canton.
 
-<sup>2</sup> Le Grand Conseil peut joindre un projet alternatif à tout projet soumis à la votation facultative ou obligatoire. Si le vote populaire a lieu, le corps électoral se prononce sur le projet principal et sur le projet alternatif. Si, en cas de votation facultative, le vote populaire n’est pas demandé, le projet alternatif est caduc.
+<sup>2</sup> Le Grand Conseil peut joindre un projet alternatif à tout projet soumis à la votation facultative ou obligatoire. Si le vote populaire a lieu et si aucun projet populaire selon l’al. 3 n’est soumis, le corps électoral se prononce sur le projet principal et sur le projet alternatif. Si, en cas de votation facultative, le vote populaire n’est pas demandé ou si un projet populaire est soumis, le projet alternatif est caduc.[^15]
 
-<sup>3</sup> 10 000 citoyens et citoyennes peuvent proposer un projet populaire dans les trois mois qui suivent la publication d’un projet de loi ou d’arrêté de principe si le Grand Conseil renonce à présenter lui-même un projet alternatif. Le projet populaire a également la valeur d’une demande de vote populaire sur le projet du Grand Conseil.
+<sup>3</sup> 10 000 citoyens et citoyennes peuvent proposer un projet populaire dans les trois mois qui suivent la publication d’un projet de loi ou d’arrêté de principe. Le projet populaire a également la valeur d’une demande de vote populaire sur le projet du Grand Conseil.[^16]
 
 <sup>4</sup> Lorsqu’un projet alternatif ou un projet populaire est présenté, le vote a lieu selon la procédure applicable à une initiative avec contre-projet.
 
@@ -763,7 +763,7 @@ Ne peuvent être simultanément membres du Grand Conseil:
 
 - a. les membres du Conseil-exécutif;
 - b. les membres des autorités judiciaires cantonales;
-- c.[^15] le personnel de l’administration centrale et de l’administration décentralisée du canton;
+- c.[^17] le personnel de l’administration centrale et de l’administration décentralisée du canton;
 - d. les personnes assumant d’autres fonctions déclarées incompatibles par la loi.
 
 <sup>2</sup> Les membres d’une autorité judiciaire cantonale ne peuvent pas simultanément être membres du Conseil-exécutif, ni appartenir à l’administration cantonale.
@@ -812,7 +812,7 @@ Les autorités sont tenues de donner au public une information suffisante sur le
 
 ### Composition, législature
 
-###### Art. 72[^16]
+###### Art. 72[^18]
 
 Le Grand Conseil se compose de 160 membres élus pour une durée de quatre ans.
 
@@ -822,11 +822,11 @@ Le Grand Conseil se compose de 160 membres élus pour une durée de quatre ans.
 
 <sup>1</sup> Le Grand Conseil est élu selon le mode proportionnel.
 
-<sup>2</sup> La loi fixe le découpage des cercles électoraux.[^17]
+<sup>2</sup> La loi fixe le découpage des cercles électoraux.[^19]
 
-<sup>3</sup> Les mandats sont attribués aux cercles électoraux proportionnellement au nombre d’habitants. Douze mandats sont garantis au cercle électoral du Jura bernois. Une représentation équitable doit être garantie à la minorité de langue française du cercle électoral de Bienne-Seeland.[^18]
+<sup>3</sup> Les mandats sont attribués aux cercles électoraux proportionnellement au nombre d’habitants. Douze mandats sont garantis au cercle électoral du Jura bernois. Une représentation équitable doit être garantie à la minorité de langue française du cercle électoral de Bienne-Seeland.[^20]
 
-<sup>4</sup> Les sièges sont répartis entre les listes en fonction des suffrages de parti obtenus dans les cercles électoraux.[^19]
+<sup>4</sup> Les sièges sont répartis entre les listes en fonction des suffrages de parti obtenus dans les cercles électoraux.[^21]
 
 ### Compétences législatives
 
@@ -843,7 +843,7 @@ Le Grand Conseil approuve:
 
 ### Planification
 
-###### Art. 75[^20]
+###### Art. 75[^22]
 
 Le Grand Conseil traite le programme gouvernemental de législature, le plan intégré «mission-financement» et d’autres plans fondamentaux concernant des domaines particuliers.
 
@@ -854,7 +854,7 @@ Le Grand Conseil traite le programme gouvernemental de législature, le plan int
 Le Grand Conseil arrête:
 
 - a. le budget;
-- b.[^21] le rapport de gestion;
+- b.[^23] le rapport de gestion;
 - c. la quotité de l’impôt;
 - d. le cadre d’un nouvel endettement;
 - e. les dépenses qui ne sont pas de la compétence du Conseil-exécutif.
@@ -895,7 +895,7 @@ Le Grand Conseil:
 - c. peut donner son avis lors de consultations fédérales;
 - d. statue sur les conflits de compétence qui surgissent entre les autorités suprêmes du canton;
 - e. accorde l’amnistie et la grâce;
-- f. [^22] …
+- f. [^24] …
 - g. remplit toutes les autres tâches qui lui incombent en vertu de la Constitution ou de la législation.
 
 <sup>2</sup> La loi attribue au Grand Conseil la compétence d’octroyer, modifier, renouveler et transférer d’importantes concessions.
@@ -1003,7 +1003,7 @@ Le Conseil-exécutif fixe les buts de l’activité étatique sous réserve des 
 
 ###### Art. 89
 
-<sup>1</sup> Le Conseil-exécutif élabore le plan intégré ‹mission-financement› et arrête le budget et le rapport de gestion à l’intention du Grand Conseil.[^23]
+<sup>1</sup> Le Conseil-exécutif élabore le plan intégré ‹mission-financement› et arrête le budget et le rapport de gestion à l’intention du Grand Conseil.[^25]
 
 <sup>2</sup>
 
@@ -1050,7 +1050,7 @@ Le Conseil-exécutif peut, sans base légale, prendre des mesures afin de parer 
 
 <sup>3</sup> Une proportion équitable du personnel doit être de langue française.
 
-###### Art. 93[^24]
+###### Art. 93[^26]
 
 <sup>1</sup> Les régions administratives et les arrondissements administratifs sont les unités administratives décentralisées ordinaires du canton. Ils sont désignés par la loi.
 
@@ -1107,7 +1107,7 @@ La loi peut créer un service cantonal de médiation.
 
 <sup>2</sup> Les débats devant les tribunaux sont publics. Les jugements des tribunaux sont motivés par écrit. La loi règle les exceptions.
 
-<sup>3</sup> La loi règle la compétence des tribunaux.[^25]
+<sup>3</sup> La loi règle la compétence des tribunaux.[^27]
 
 ### Juridiction civile
 
@@ -1131,7 +1131,7 @@ La juridiction civile est exercée par:
 La juridiction pénale est exercée par:
 
 - a. les présidents et présidentes des tribunaux;
-- b.[^26] les tribunaux d’arrondissement ou les tribunaux collégiaux régionaux;
+- b.[^28] les tribunaux d’arrondissement ou les tribunaux collégiaux régionaux;
 - c. les tribunaux des mineurs;
 - d. le Tribunal pénal économique;
 - e. la Cour suprême.
@@ -1160,23 +1160,23 @@ La juridiction pénale est exercée par:
 
 <sup>4</sup> Chaque tâche sera périodiquement contrôlée afin de vérifier si elle est encore nécessaire et utile et si la charge financière qu’elle occasionne reste supportable.
 
-## Frein à l’endettement appliqué au compte de fonctionnement[^27]
+## Frein à l’endettement appliqué au compte de fonctionnement[^29]
 
-###### Art. 101a[^28]
+###### Art. 101a[^30]
 
 <sup>1</sup> Le budget ne peut présenter d’excédent de charges.
 
-<sup>2</sup> L’excédent de charges du rapport de gestion est reporté au budget du deuxième exercice suivant, dans la mesure où il ne peut pas être couvert par le capital propre.[^29]
+<sup>2</sup> L’excédent de charges du rapport de gestion est reporté au budget du deuxième exercice suivant, dans la mesure où il ne peut pas être couvert par le capital propre.[^31]
 
-<sup>3</sup> Lors de l’adoption du budget, le Grand Conseil peut déroger à l’al. 1, si trois cinquièmes au moins de ses membres le décident. Lors de l’approbation du rapport de gestion, l’al. 2 n’est pas applicable au montant de l’excédent de charges fixé dans le budget. Le découvert doit être amorti dans les quatre ans.[^30]
+<sup>3</sup> Lors de l’adoption du budget, le Grand Conseil peut déroger à l’al. 1, si trois cinquièmes au moins de ses membres le décident. Lors de l’approbation du rapport de gestion, l’al. 2 n’est pas applicable au montant de l’excédent de charges fixé dans le budget. Le découvert doit être amorti dans les quatre ans.[^32]
 
-<sup>4</sup> Lors de l’approbation du rapport de gestion, le Grand Conseil peut déroger à l’al. 2, dans une mesure à déterminer, si trois cinquièmes au moins de ses membres le décident. Le découvert doit être amorti dans les quatre ans.[^31]
+<sup>4</sup> Lors de l’approbation du rapport de gestion, le Grand Conseil peut déroger à l’al. 2, dans une mesure à déterminer, si trois cinquièmes au moins de ses membres le décident. Le découvert doit être amorti dans les quatre ans.[^33]
 
-<sup>5</sup> Les gains comptables et les amortissements réalisés sur les placements du patrimoine financier ne sont pas pris en compte dans l’application des al. 1 et 2.[^32]
+<sup>5</sup> Les gains comptables et les amortissements réalisés sur les placements du patrimoine financier ne sont pas pris en compte dans l’application des al. 1 et 2.[^34]
 
 ## Frein à l’endettement appliqué au compte des investissements
 
-###### Art. 101b[^33]
+###### Art. 101b[^35]
 
 <sup>1</sup> Le degré d’autofinancement de l’investissement net doit être de 100 pour cent au moins à moyen terme.
 
@@ -1190,7 +1190,7 @@ La juridiction pénale est exercée par:
 
 ## Frein à l’augmentation des impôts
 
-###### Art. 101c[^34]
+###### Art. 101c[^36]
 
 Toute augmentation de la quotité d’impôt par le Grand Conseil qui induit globalement un accroissement des recettes fiscales du canton nécessite l’approbation de la majorité des membres du Grand Conseil.
 
@@ -1274,13 +1274,13 @@ Le canton de Berne connaît les types de communes suivants:
 
 <sup>1</sup> L’existence, le territoire et les biens des communes sont garantis.
 
-<sup>2</sup> Le Conseil-exécutif approuve la création, la suppression ou la modification du territoire de communes, ainsi que les fusions adoptées par les communes concernées. S’il refuse de donner son approbation, le Grand Conseil tranche.[^35]
+<sup>2</sup> Le Conseil-exécutif approuve la création, la suppression ou la modification du territoire de communes, ainsi que les fusions adoptées par les communes concernées. S’il refuse de donner son approbation, le Grand Conseil tranche.[^37]
 
-<sup>3</sup> Le Grand Conseil peut ordonner la fusion de communes contre leur volonté lorsque des intérêts communaux, régionaux ou cantonaux prépondérants l’exigent. Les communes concernées sont entendues au préalable.[^36]
+<sup>3</sup> Le Grand Conseil peut ordonner la fusion de communes contre leur volonté lorsque des intérêts communaux, régionaux ou cantonaux prépondérants l’exigent. Les communes concernées sont entendues au préalable.[^38]
 
-<sup>4</sup> La loi règle les détails, en particulier les conditions et la procédure à respecter pour ordonner une fusion de communes contre leur volonté.[^37]
+<sup>4</sup> La loi règle les détails, en particulier les conditions et la procédure à respecter pour ordonner une fusion de communes contre leur volonté.[^39]
 
-<sup>5</sup> Le canton encourage les fusions de communes.[^38]
+<sup>5</sup> Le canton encourage les fusions de communes.[^40]
 
 ### Autonomie
 
@@ -1304,7 +1304,7 @@ Le canton de Berne connaît les types de communes suivants:
 
 ### Coopération régionale
 
-###### Art. 110a[^39]
+###### Art. 110a[^41]
 
 <sup>1</sup> Le canton prévoit des collectivités de droit communal particulières en vue de la coopération régionale des communes sur une base contraignante.
 
@@ -1342,7 +1342,7 @@ Le canton de Berne connaît les types de communes suivants:
 
 <sup>2</sup> Elles peuvent prélever d’autres impôts pour autant que la loi le prévoit.
 
-<sup>3</sup> La péréquation financière atténue les inégalités résultant des différences de capacité contributive entre les communes municipales et tend à équilibrer la charge fiscale. Dans les cas prévus par la loi, les prestations liées à la péréquation financière peuvent être réduites ou refusées.[^40]
+<sup>3</sup> La péréquation financière atténue les inégalités résultant des différences de capacité contributive entre les communes municipales et tend à équilibrer la charge fiscale. Dans les cas prévus par la loi, les prestations liées à la péréquation financière peuvent être réduites ou refusées.[^42]
 
 #### Droit de vote
 
@@ -2939,29 +2939,31 @@ Variantes
 [^12]: Accepté en votation populaire du 26 sept. 2021, en vigueur depuis le 26 sept. 2021. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 1, 1203).
 [^13]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er juin 2006. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 1 2999).
 [^14]: Acceptée en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^15]: Acceptée en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
-[^16]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 1 2999).
-[^17]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 1 2999).
+[^15]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 15 mai 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 2, 1495).
+[^16]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 15 mai 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 2, 1495).
+[^17]: Acceptée en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
 [^18]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 1 2999).
-[^19]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 1 5361)
-[^20]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^21]: Acceptée en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^22]: Abrogée en votation populaire du 25 sept. 2005, avec effet au 1er juin 2006. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 1 581).
-[^23]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^24]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
-[^25]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
-[^26]: Acceptée en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
-[^27]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^28]: Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 1, 2002 6213).
+[^19]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 1 2999).
+[^20]: Accepté en votation populaire du 22 sept. 2002, en vigueur depuis le 1er janv. 2006. Garantie de l’Ass. féd. du 24 sept. 2003 (FF 2003 6299 art. 1 ch. 1 2999).
+[^21]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 1 5361)
+[^22]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
+[^23]: Acceptée en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
+[^24]: Abrogée en votation populaire du 25 sept. 2005, avec effet au 1er juin 2006. Garantie de l’Ass. féd. du 18 juin 2007 (FF 2007 4689 art. 1 ch. 1 581).
+[^25]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
+[^26]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2010. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
+[^27]: Accepté en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
+[^28]: Acceptée en votation populaire du 24 sept. 2006, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
 [^29]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^30]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
+[^30]: Accepté en votation populaire du 3 mars 2002, en vigueur depuis le 1er mai 2002. Garantie de l’Ass. féd. du 12 mars 2003 (FF 2003 2572 art. 1 ch. 1, 2002 6213).
 [^31]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
 [^32]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
 [^33]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
 [^34]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
-[^35]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
-[^36]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
+[^35]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
+[^36]: Accepté en votation populaire du 24 fév. 2008, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 18 déc. 2008 (FF 2009 465 art. 1 ch. 1, 2008 5497).
 [^37]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
 [^38]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
-[^39]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
+[^39]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
 [^40]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
+[^41]: Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008. Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 1 1265).
+[^42]: Accepté en votation populaire du 23 sept. 2012, en vigueur depuis le 1er janv. 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (2014 (FF 2014 7615 art. 1 ch. 2 3573).
