@@ -4,8 +4,8 @@ sr: "131.224.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga"
 title: "Constitution du canton d'Appenzell Rhodes-Intérieures, du 24 novembre 1872"
 lang: "fr"
-version: "2022-09-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20220922/fr/xml/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20220922-fr-xml-7.xml"
+version: "2023-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1872/3_842_832_842_fga/20230920/fr/xml/fedlex-data-admin-ch-eli-cc-1872-3_842_832_842_fga-20230920-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduction[^1]
 
 Constitution <br>du Canton d’Appenzell Rhodes-Intérieures
 
-du 24 novembre 1872 (État le 22 septembre 2022)[^2]
+du 24 novembre 1872 (État le 20 septembre 2023)[^2]
 
 # Section I Dispositions générales
 
@@ -37,7 +37,7 @@ du 24 novembre 1872 (État le 22 septembre 2022)[^2]
 
 ###### Art. 3[^5]
 
-L’Étaglise catholique romaine et l’Étaglise évangélique réformée sont reconnues corporations de droit public. Elles règlent de manière indépendante leurs affaires internes.
+L’Église catholique romaine et l’Église évangélique réformée sont reconnues corporations de droit public. Elles règlent de manière indépendante leurs affaires internes.
 
 ###### Art. 4
 
@@ -65,7 +65,7 @@ L’Étaglise catholique romaine et l’Étaglise évangélique réformée sont 
 
 ###### Art. 7[^12]
 
-Tous les habitants du canton ainsi que les communautés et les cercles ont le droit de présenter leurs voeux et revendications aux autorités locales et cantonales.
+Tous les habitants du canton ainsi que les communautés et les cercles ont le droit de présenter leurs vœux et revendications aux autorités locales et cantonales.
 
 ###### Art. 7<sup>bis</sup>[^13]
 
@@ -143,25 +143,23 @@ Les conditions de l’établissement sont réglées d’après les dispositions 
 
 ###### Art. 15
 
-<sup>1</sup> Le canton d’Appenzell Rhodes-Intérieures se divise en six districts:
+<sup>1</sup>
 
-Appenzell, Schlatt-Haslen,
+Le canton d’Appenzell Rhodes-Intérieures se divise en cinq districts:
 
-Schwende, Gonten,
-
-Rüte, Oberegg.
+- [tab] Appenzell, Schwende-Rüte, Schlatt-Haslen, Gonten, Oberegg.[^27]
 
 <sup>2</sup> Appenzell est le chef-lieu du canton et, en tant que tel, le siège des autorités cantonales.
 
 # Section III Droits publics et obligations de l’individu
 
-###### Art. 16[^27]
+###### Art. 16[^28]
 
 <sup>1</sup> Tous les citoyens et citoyennes suisses domiciliés dans le canton ont le droit de vote aux *Landsgemeinde* et aux assemblées communales, pour autant qu’ils soient âgés de 18 ans révolus et soient inscrits au registre des électeurs.
 
-<sup>1bis</sup> Les paroisses peuvent introduire le droit de vote et d’éligibilité pour leurs membres étrangers titulaires d’une autorisation d’établissement.[^28]
+<sup>1bis</sup> Les paroisses peuvent introduire le droit de vote et d’éligibilité pour leurs membres étrangers titulaires d’une autorisation d’établissement.[^29]
 
-<sup>2</sup> Les personnes qui, en raison d’une incapacité durable de discernement, sont protégées par une curatelle de portée générale ou par un mandat pour cause d’inaptitude, ne bénéficient pas du droit de vote.[^29]
+<sup>2</sup> Les personnes qui, en raison d’une incapacité durable de discernement, sont protégées par une curatelle de portée générale ou par un mandat pour cause d’inaptitude, ne bénéficient pas du droit de vote.[^30]
 
 <sup>3</sup> En matière communale, les bénéficiaires du droit de vote exercent leurs droits à leur domicile politique.
 
@@ -171,11 +169,11 @@ Chaque bénéficiaire du droit de vote n’est pas seulement autorisé, mais aus
 
 ###### Art. 18
 
-<sup>1</sup> Jusqu’à l’âge de 65 ans révolus, tout électeur a l’obligation d’accepter son élection au Conseil d’État ou au Tribunal cantonal ou sa nomination à une fonction qui lui est confiée par le Grand Conseil, par le Conseil d’État, par une assemblée de district, par une paroisse ou par une commune scolaire, ou encore par un tribunal, par le conseil de district, par le conseil de paroisse ou par la commission scolaire.[^30]
+<sup>1</sup> Jusqu’à l’âge de 65 ans révolus, tout électeur a l’obligation d’accepter son élection au Conseil d’État ou au Tribunal cantonal ou sa nomination à une fonction qui lui est confiée par le Grand Conseil, par le Conseil d’État, par une assemblée de district, par une paroisse ou par une commune scolaire, ou encore par un tribunal, par le conseil de district, par le conseil de paroisse ou par la commission scolaire.[^31]
 
-<sup>2</sup> Sont libérées de cette obligation avant 65 ans révolus les personnes qui ont été membres pendant au moins huit ans en tout de l’une des autorités mentionnées à l’al. 1. Personne ne peut être contraint à revêtir l’une de ces charges durant plus de quatre ans.[^31]
+<sup>2</sup> Sont libérées de cette obligation avant 65 ans révolus les personnes qui ont été membres pendant au moins huit ans en tout de l’une des autorités mentionnées à l’al. 1. Personne ne peut être contraint à revêtir l’une de ces charges durant plus de quatre ans.[^32]
 
-<sup>3</sup> Le Grand Conseil est l’autorité de recours.[^32]
+<sup>3</sup> Le Grand Conseil est l’autorité de recours.[^33]
 
 # Section IV Corps législatif
 
@@ -185,7 +183,7 @@ Chaque bénéficiaire du droit de vote n’est pas seulement autorisé, mais aus
 
 <sup>2</sup> Elle se réunit régulièrement le dernier dimanche d’avril, ou de manière extraordinaire sur décision du Grand Conseil.
 
-<sup>3</sup> Si Pâques tombe le dernier dimanche d’avril, la *Landsgemeinde* a lieu le premier dimanche de mai.[^33]
+<sup>3</sup> Si Pâques tombe le dernier dimanche d’avril, la *Landsgemeinde* a lieu le premier dimanche de mai.[^34]
 
 ###### Art. 20
 
@@ -196,14 +194,14 @@ Chaque bénéficiaire du droit de vote n’est pas seulement autorisé, mais aus
 Elle élit chaque année:
 
 - [tab]
-  1.[^34] le Conseil d’État, composé des sept membres suivants:
+  1.[^35] le Conseil d’État, composé des sept membres suivants:
   - ‒ le *Landammann* en exercice, qui, après deux ans, n’est pas rééligible à cette fonction dans l’année qui suit,
   - ‒ le vice-*Landammann*,
   - ‒ ainsi que le *Statthalter* (représentant du vice-*Landammann*), le directeur des finances, le directeur de l’agriculture, le directeur des travaux publics et le directeur de la police;
 - 2. le Tribunal cantonal, composé d’un président et de douze membres, dont un représentant de chaque district;
-- 3.[^35] …
+- 3.[^36] …
 
-###### Art. 20<sup>bis</sup>[^36]
+###### Art. 20<sup>bis</sup>[^37]
 
 L’année où le Conseil national est intégralement renouvelé, la *Landsgemeinde* ordinaire élit le représentant du canton au Conseil des États.
 
@@ -211,8 +209,8 @@ L’année où le Conseil national est intégralement renouvelé, la *Landsgemei
 
 Les dispositions suivantes s’appliquent encore à la *Landsgemeinde*:
 
-- 1.[^37] elle accepte un rapport sur les offices de l’administration cantonale;
-- 2.[^38] les *Landsgemeinde* convoquées extraordinairement ne peuvent voter que sur le ou les objets pour lesquels la convocation a été demandée.
+- 1.[^38] elle accepte un rapport sur les offices de l’administration cantonale;
+- 2.[^39] les *Landsgemeinde* convoquées extraordinairement ne peuvent voter que sur le ou les objets pour lesquels la convocation a été demandée.
 
 # Section V Autorités administratives
 
@@ -220,17 +218,17 @@ Les dispositions suivantes s’appliquent encore à la *Landsgemeinde*:
 
 ### a. Grand Conseil
 
-###### Art. 22[^39]
+###### Art. 22[^40]
 
 <sup>1</sup> Le Grand Conseil compte 50 sièges.
 
-<sup>2</sup> Chacun des six districts reçoit d’abord quatre sièges, qui sont imputés sur les 4/50<sup>e</sup> du nombre des habitants du district. Les 26 autres sièges sont attribués proportionnellement au nombre d’habitants restants, les fractions étant arrondies à l’unité inférieure. Les mandats qui subsistent sont attribués aux districts en fonction de la valeur des fractions arrondies; en cas d’égalité, le sort décide.
+<sup>2</sup> Chaque district reçoit d’abord quatre sièges, qui sont imputés sur les 4/50<sup>e</sup> du nombre des habitants du district. Les 30 autres sièges sont attribués proportionnellement au nombre d’habitants restants, les fractions étant arrondies à l’unité inférieure. Les mandats qui subsistent sont attribués aux districts en fonction de la valeur des fractions arrondies; en cas d’égalité, le sort décide.[^41]
 
 <sup>3</sup> Les sièges sont attribués sur la base du nombre d’habitants recensés par le contrôle cantonal des habitants le dernier jour de l’année précédant le renouvellement intégral du Grand Conseil.
 
 <sup>4</sup> Le Conseil d’État attribue les sièges aux districts. Le Grand Conseil tranche en cas de contestation.
 
-###### Art. 23[^40]
+###### Art. 23[^42]
 
 <sup>1</sup> Le Grand Conseil se réunit en session ordinaire cinq fois par an.
 
@@ -238,7 +236,7 @@ Les dispositions suivantes s’appliquent encore à la *Landsgemeinde*:
 
 <sup>3</sup> Appenzell est le lieu de réunion. Le Conseil peut décider de se réunir ailleurs.
 
-###### Art. 24[^41]
+###### Art. 24[^43]
 
 <sup>1</sup> La convocation à la première réunion d’une nouvelle législature est faite par le Conseil d’État. Jusqu’à ce que le président du Grand Conseil ait été élu, le doyen dirige les délibérations.
 
@@ -246,11 +244,11 @@ Les dispositions suivantes s’appliquent encore à la *Landsgemeinde*:
 
 <sup>3</sup> Le Grand Conseil se donne un règlement par voie d’ordonnance.
 
-###### Art. 25[^42]
+###### Art. 25[^44]
 
 Les membres du Conseil d’État ont une voix consultative et le droit de faire des propositions lors des délibérations du Grand Conseil.
 
-###### Art. 26[^43]
+###### Art. 26[^45]
 
 <sup>1</sup> Le Grand Conseil détermine l’ordre du jour de la *Landsgemeinde*.
 
@@ -258,35 +256,35 @@ Les membres du Conseil d’État ont une voix consultative et le droit de faire 
 
 <sup>3</sup> Les objets soumis à la *Landsgemeinde* doivent être présentés au Grand Conseil au plus tard pour la troisième session ordinaire précédant la *Landsgemeinde*. Pour les objets urgents ou simples, le Grand Conseil peut, à la majorité des deux tiers de ses membres, décider de déroger à cette règle.
 
-###### Art. 27[^44]
+###### Art. 27[^46]
 
 <sup>1</sup> Le Grand Conseil édicte des ordonnances et des règlements d’exécution de la législation cantonale ainsi que, dans des cas de moindre importance, de la législation fédérale.
 
-<sup>2</sup> Il détermine les frontières des districts et des communes.[^45]
+<sup>2</sup> Il détermine les frontières des districts et des communes.[^47]
 
-<sup>3</sup> II prend les décisions concernant l’adhésion à des concordats, leur modification et leur dénonciation et peut en régler l’exécution.[^46]
+<sup>3</sup> II prend les décisions concernant l’adhésion à des concordats, leur modification et leur dénonciation et peut en régler l’exécution.[^48]
 
-<sup>4</sup> Il décide si une demande de référendum (art. 141, al. 1, Cst.[^47]) ou une initiative (art. 160, al. 1, Cst.) doit être lancée au nom du Canton.[^48]
+<sup>4</sup> Il décide si une demande de référendum (art. 141, al. 1, Cst.[^49]) ou une initiative (art. 160, al. 1, Cst.) doit être lancée au nom du Canton.[^50]
 
-###### Art. 28[^49]
+###### Art. 28[^51]
 
 <sup>1</sup> Le Grand Conseil tranche les recours en grâce dans les cas prévus par la loi.
 
 <sup>2</sup> II octroie le droit de cité.
 
-###### Art. 29[^50]
+###### Art. 29[^52]
 
-<sup>1</sup> Le Grand Conseil surveille la marche des affaires de toutes les autorités. Il peut régler les droits et les devoirs des autorités et des employés cantonaux et fixer l’organisation de l’administration cantonale, y compris en matière d’émoluments. Il règle le nécessaire pour la caisse d’assurance cantonale.[^51]
+<sup>1</sup> Le Grand Conseil surveille la marche des affaires de toutes les autorités. Il peut régler les droits et les devoirs des autorités et des employés cantonaux et fixer l’organisation de l’administration cantonale, y compris en matière d’émoluments. Il règle le nécessaire pour la caisse d’assurance cantonale.[^53]
 
 <sup>2</sup> II examine les rapports annuels que lui remettent le Conseil d’État et le tribunal cantonal ainsi que les autres autorités dans les cas prévus par la loi.
 
 <sup>3</sup> II fixe le taux d’imposition.
 
-<sup>4</sup> Il fixe le budget des recettes et des dépenses de toutes les administrations et de tous les tribunaux du Canton pour chaque année administrative.[^52]
+<sup>4</sup> Il fixe le budget des recettes et des dépenses de toutes les administrations et de tous les tribunaux du Canton pour chaque année administrative.[^54]
 
-<sup>5</sup> Chaque année aussi, il examine et approuve le compte d’État.[^53]
+<sup>5</sup> Chaque année aussi, il examine et approuve le compte d’État.[^55]
 
-###### Art. 29<sup>bis</sup>[^54]
+###### Art. 29<sup>bis</sup>[^56]
 
 <sup>1</sup>
 
@@ -303,11 +301,11 @@ Le Grand Conseil élit pour une année:
 
 ###### Art. 30
 
-<sup>1</sup> Le Conseil d’État se compose des membres désignés à l’art. 20, ch. 1, et élus par la *Lands**gemeinde*, qui ne peuvent appartenir au Grand Conseil, à un conseil de district, à un tribunal ni à une autorité locale.[^55]
+<sup>1</sup> Le Conseil d’État se compose des membres désignés à l’art. 20, ch. 1, et élus par la *Lands**gemeinde*, qui ne peuvent appartenir au Grand Conseil, à un conseil de district, à un tribunal ni à une autorité locale.[^57]
 
 <sup>2</sup> Il répartit les affaires gouvernementales entre ses membres.
 
-<sup>3</sup> Il assure l’exécution des lois et des arrêtés de la Landsgemeinde et celle des ordonnances et des arrêtés du Grand Conseil.[^56]
+<sup>3</sup> Il assure l’exécution des lois et des arrêtés de la Landsgemeinde et celle des ordonnances et des arrêtés du Grand Conseil.[^58]
 
 <sup>4</sup> Il gère les relations diplomatiques.
 
@@ -315,11 +313,11 @@ Le Grand Conseil élit pour une année:
 
 <sup>6</sup> Il édicte les dispositions nécessaires sur l’établissement et le séjour.
 
-<sup>7</sup> Il exerce en particulier la surveillance sur les églises et sur l’administration des biens des coopératives d’exploitation.[^57]
+<sup>7</sup> Il exerce en particulier la surveillance sur les églises et sur l’administration des biens des coopératives d’exploitation.[^59]
 
-<sup>8</sup> II pourvoit à ce que soit donnée rapidement une solution aux recours qui lui sont adressés, conformément à la législation, au sujet de l’administration de la justice et de l’activité des autorités locales.[^58]
+<sup>8</sup> II pourvoit à ce que soit donnée rapidement une solution aux recours qui lui sont adressés, conformément à la législation, au sujet de l’administration de la justice et de l’activité des autorités locales.[^60]
 
-<sup>9</sup> Il conclut les conventions programmes avec la Confédération. Si les obligations financières liées à une convention programme dépassent les montants prévus par l’art. 7<sup>ter</sup> de la Constitution cantonale ou si la conclusion d’une telle convention nécessite la révision de la Constitution, d’une loi ou d’une ordonnance, celle-ci doit être soumise au Grand Conseil ou à la *Landsgemeinde*. Dans ce cas, le Grand Conseil est impliqué dans les négociations.[^59]
+<sup>9</sup> Il conclut les conventions programmes avec la Confédération. Si les obligations financières liées à une convention programme dépassent les montants prévus par l’art. 7<sup>ter</sup> de la Constitution cantonale ou si la conclusion d’une telle convention nécessite la révision de la Constitution, d’une loi ou d’une ordonnance, celle-ci doit être soumise au Grand Conseil ou à la *Landsgemeinde*. Dans ce cas, le Grand Conseil est impliqué dans les négociations.[^61]
 
 <sup>10</sup>
 
@@ -327,39 +325,39 @@ Ne peuvent siéger en même temps au Conseil d’État ou dans les tribunaux:
 
 - – deux personnes unies par le mariage ou vivant sous le régime du partenariat enregistré ou du concubinage. Ni la dissolution du mariage ni celle du partenariat enregistré ne met fin à l’incompatibilité;
 - – les parents en ligne directe ou jusqu’au deuxième degré en ligne collatérale;
-- – les alliés en ligne directe.[^60]
+- – les alliés en ligne directe.[^62]
 
-<sup>11</sup> Dans les affaires importantes, les présidents de districts et, le cas échéant, leurs suppléants peuvent être consultés.[^61]
+<sup>11</sup> Dans les affaires importantes, les présidents de districts et, le cas échéant, leurs suppléants peuvent être consultés.[^63]
 
 ###### Art. 31
 
 <sup>1</sup> Il se réunit aussi souvent que le *Landammann* en fonction ou trois membres des autorités le juge nécessaire.
 
-<sup>2</sup> Les décisions sont valablement prises quand quatre membres sont présents.[^62]
+<sup>2</sup> Les décisions sont valablement prises quand quatre membres sont présents.[^64]
 
 ### c. Le Landammann
 
 ###### Art. 32
 
-<sup>1</sup> Le *Landammann* en fonction préside la *Landsgemeinde* et le Conseil d’État.[^63]
+<sup>1</sup> Le *Landammann* en fonction préside la *Landsgemeinde* et le Conseil d’État.[^65]
 
 <sup>2</sup> Il signe les dossiers émanant de ces autorités et a la garde des sceaux.
 
-<sup>3</sup> La Chancellerie d’État est directement soumise aux ordres du président du Gouvernement; ce dernier surveille l’exécution des décisions du Gouvernement.[^64]
+<sup>3</sup> La Chancellerie d’État est directement soumise aux ordres du président du Gouvernement; ce dernier surveille l’exécution des décisions du Gouvernement.[^66]
 
 <sup>4</sup> En cas d’empêchement, il est remplacé par le vice-*Landammann*.
 
 ## 2. Autorités du district
 
-### a. Assemblée de district[^65]
+### a. Assemblée de district[^67]
 
-###### Art. 33[^66]
+###### Art. 33[^68]
 
-<sup>1</sup> L’assemblée de district est constituée de tous les citoyens du canton et de tous les autres citoyens suisses domiciliés dans le district et disposant du droit de vote selon l’art. 16.[^67]
+<sup>1</sup> L’assemblée de district est constituée de tous les citoyens du canton et de tous les autres citoyens suisses domiciliés dans le district et disposant du droit de vote selon l’art. 16.[^69]
 
-<sup>2</sup> Elle a lieu chaque année une semaine après la *Landsgemeinde* ordinaire.[^68]
+<sup>2</sup> Elle a lieu chaque année une semaine après la *Landsgemeinde* ordinaire.[^70]
 
-<sup>3</sup> Elle élit un *Hauptmann* et un *Hauptmann* suppléant, les autres membres du conseil de district et un membre du tribunal de district.[^69]
+<sup>3</sup> Elle élit un *Hauptmann* et un *Hauptmann* suppléant, les autres membres du conseil de district et un membre du tribunal de district.[^71]
 
 <sup>4</sup> Les années où ont lieu les élections de renouvellement du Conseil national, l’assemblée de district élit conformément à l’art. 22 le nombre de membres du Grand Conseil auquel a droit le district.
 
@@ -367,9 +365,9 @@ Ne peuvent siéger en même temps au Conseil d’État ou dans les tribunaux:
 
 <sup>6</sup> Les membres sortant du Grand Conseil doivent être remplacés dès que possible. Le nouvel élu reste en fonction jusqu’à la fin de la législature en cours.
 
-<sup>7</sup> Les districts peuvent fixer à quatre ans au plus la durée de fonction des conseillers de district, des membres de tribunaux de district et des juges de conciliation.[^70]
+<sup>7</sup> Les districts peuvent fixer à quatre ans au plus la durée de fonction des conseillers de district, des membres de tribunaux de district et des juges de conciliation.[^72]
 
-<sup>8</sup> …[^71]
+<sup>8</sup> …[^73]
 
 ###### Art. 34
 
@@ -381,31 +379,31 @@ En cas d’éventuelle élection, dans des cercles électoraux différents, les 
 
 ### b. Hauptmann et conseils
 
-###### Art. 36[^72]
+###### Art. 36[^74]
 
 <sup>1</sup> Le conseil de district compte au moins cinq membres.
 
-<sup>2</sup> L’Assemblée de district peut fixer les autres compétences dans le cadre d’un règlement.[^73]
+<sup>2</sup> L’Assemblée de district peut fixer les autres compétences dans le cadre d’un règlement.[^75]
 
-###### Art. 37[^74]
+###### Art. 37[^76]
 
 Le *Hauptmann*, le *Hauptmann* suppléant et les conseillers de district sont chargés de l’exécution des décisions de puissance publique, de l’exécution des décisions de l’Assemblée de district, ainsi que de l’examen préalable des projets soumis à l’Assemblée de district par l’autorité communale ou par un particulier.
 
-# Section VI[^75] Autorités judiciaires
+# Section VI[^77] Autorités judiciaires
 
-###### Art. 38[^76]
+###### Art. 38[^78]
 
 Dans chaque district, il y a un office de conciliation. L’assemblée de district nomme le chef de cet office. L’organisation, la gestion de l’office et les fonctions du conciliateur comme organe de la justice sont déterminées par la législation.
 
-###### Art. 39[^77]
+###### Art. 39[^79]
 
 <sup>1</sup> Le tribunal de district est le tribunal de première instance pour les affaires civiles et pénales soumises à sa juridiction en vertu de la législation.
 
-<sup>2</sup> Le tribunal de district se compose du président et des juges élus par l’assemblée de district. Le Grand Conseil peut conclure un concordat intercantonal concernant l’engagement des juges du tribunal des mesures de contrainte.[^78]
+<sup>2</sup> Le tribunal de district se compose du président et des juges élus par l’assemblée de district. Le Grand Conseil peut conclure un concordat intercantonal concernant l’engagement des juges du tribunal des mesures de contrainte.[^80]
 
-<sup>3</sup> L’organisation du tribunal de district est déterminée par la loi.[^79]
+<sup>3</sup> L’organisation du tribunal de district est déterminée par la loi.[^81]
 
-###### Art. 40[^80]
+###### Art. 40[^82]
 
 <sup>1</sup> Le Tribunal cantonal est, en tant que tribunal civil et pénal, l’instance d’appel contre les sentences des tribunaux de district.
 
@@ -413,17 +411,17 @@ Dans chaque district, il y a un office de conciliation. L’assemblée de distri
 
 <sup>3</sup> L’organisation du Tribunal cantonal est réglée par la loi.
 
-###### Art. 41 et 42[^81]
+###### Art. 41 et 42[^83]
 
 ###### Art. 43
 
-<sup>1</sup> À moins que la loi n’en dispose autrement, les débats des tribunaux, ainsi que le prononcé des jugements, sont publics.[^82]
+<sup>1</sup> À moins que la loi n’en dispose autrement, les débats des tribunaux, ainsi que le prononcé des jugements, sont publics.[^84]
 
 <sup>2</sup> La législation détermine le quorum.
 
 <sup>3</sup> Elle prend les dispositions nécessaires quant à la tenue des procès-verbaux et au service de chancellerie.
 
-###### Art. 44[^83]
+###### Art. 44[^85]
 
 <sup>1</sup> Les membres des tribunaux ne peuvent appartenir en même temps à plus d’une autorité judiciaire du canton.
 
@@ -441,25 +439,25 @@ Dans chaque district, il y a un office de conciliation. L’assemblée de distri
 
 ###### Art. 46
 
-<sup>1</sup> Les paroisses et les communes scolaires se composent des personnes qui ont le droit de vote selon l’art. 16.[^84]
+<sup>1</sup> Les paroisses et les communes scolaires se composent des personnes qui ont le droit de vote selon l’art. 16.[^86]
 
-<sup>2</sup> Elles tiennent une assemblée ordinaire par année, exceptionnellement elles peuvent se réunir sur convocation de leurs conseils de paroisses et d’écoles.[^85]
+<sup>2</sup> Elles tiennent une assemblée ordinaire par année, exceptionnellement elles peuvent se réunir sur convocation de leurs conseils de paroisses et d’écoles.[^87]
 
-<sup>3</sup> Elles élisent les conseils paroissiaux et d’écoles.[^86]
+<sup>3</sup> Elles élisent les conseils paroissiaux et d’écoles.[^88]
 
-<sup>4</sup> Les conseils de paroisse et les commissions scolaires se composent de cinq à neuf membres.[^87]
+<sup>4</sup> Les conseils de paroisse et les commissions scolaires se composent de cinq à neuf membres.[^89]
 
-<sup>5</sup> Les paroisses prennent connaissance du rapport annuel sur la gestion financière de leurs administrations. Elles statuent, sans porter atteinte aux fonds, sur la couverture des dépenses qui ne peuvent pas être compensées par les recettes, ainsi que sur là réalisation d’ouvrages d’importance.[^88]
+<sup>5</sup> Les paroisses prennent connaissance du rapport annuel sur la gestion financière de leurs administrations. Elles statuent, sans porter atteinte aux fonds, sur la couverture des dépenses qui ne peuvent pas être compensées par les recettes, ainsi que sur là réalisation d’ouvrages d’importance.[^90]
 
-<sup>6</sup> Il peut être décidé par concordat avec un autre canton que les habitants des deux cantons qui professent la religion catholique-romaine ou évangélique réformée soient pleinement reconnus comme membres par les paroisses de l’autre canton, avec tous les droits et devoirs afférents.[^89]
+<sup>6</sup> Il peut être décidé par concordat avec un autre canton que les habitants des deux cantons qui professent la religion catholique-romaine ou évangélique réformée soient pleinement reconnus comme membres par les paroisses de l’autre canton, avec tous les droits et devoirs afférents.[^91]
 
 ###### Art. 47
 
-Les conseils de paroisse et les commissions scolaires dirigent les administrations qui leur sont confiées en prenant, en particulier, toutes les initiatives de nature à promouvoir le bien de ces administrations.[^90]
+Les conseils de paroisse et les commissions scolaires dirigent les administrations qui leur sont confiées en prenant, en particulier, toutes les initiatives de nature à promouvoir le bien de ces administrations.[^92]
 
 # Section VIII Révision de la Constitution
 
-###### Art. 48[^91]
+###### Art. 48[^93]
 
 <sup>1</sup> La Constitution peut être en tout temps totalement ou partiellement révisée.
 
@@ -467,7 +465,7 @@ Les conseils de paroisse et les commissions scolaires dirigent les administratio
 
 <sup>3</sup> Les dispositions de l’art. 7<sup>bis</sup> s’appliquent par analogie aux initiatives ayant une révision partielle pour objectif.
 
-<sup>4</sup> Si une révision totale est demandée par le Grand Conseil ou par voie d’initiative, la *Landsgemeinde* doit d’abord décider s’il y a lieu ou non de procéder à une telle revision. Si la *Landsgemeinde* décide la révision totale, le Grand Conseil élabore une nouvelle Constitution et la soumet au plus tard à la troisième *Landsgemeinde* ordinaire suivant la votation préalable. Ce délai peut être prolongé de façon appropriée lors de la deuxième *Landsgemeinde* ordinaire suivant la votation préalable.
+<sup>4</sup> Si une révision totale est demandée par le Grand Conseil ou par voie d’initiative, la *Landsgemeinde* doit d’abord décider s’il y a lieu ou non de procéder à une telle révision. Si la *Landsgemeinde* décide la révision totale, le Grand Conseil élabore une nouvelle Constitution et la soumet au plus tard à la troisième *Landsgemeinde* ordinaire suivant la votation préalable. Ce délai peut être prolongé de façon appropriée lors de la deuxième *Landsgemeinde* ordinaire suivant la votation préalable.
 
 <sup>5</sup> Les révisions totales et partielles de la Constitution doivent être traitées par le Grand Conseil en deux lectures.
 
@@ -477,13 +475,21 @@ Les conseils de paroisse et les commissions scolaires dirigent les administratio
 
 <sup>1</sup> La présente Constitution entre en vigueur à la *Landsgemeinde* ordinaire 1873, dimanche, le 27 avril.
 
-<sup>2</sup> Les lois, ordonnances et autres actes cantonaux comportant des normes générales et abstraites doivent tous être publiés dans le recueil des lois. Ceux qui n’y figuraient pas au 1<sup>er</sup> juillet 1992 sont considérés comme abrogés.[^92]
+<sup>2</sup> Les lois, ordonnances et autres actes cantonaux comportant des normes générales et abstraites doivent tous être publiés dans le recueil des lois. Ceux qui n’y figuraient pas au 1<sup>er</sup> juillet 1992 sont considérés comme abrogés.[^94]
 
-…[^93]
+…[^95]
 
-###### Art. 2[^94]
+###### Art. 2[^96]
 
-###### Art. 3[^95]
+###### Art. 3[^97]
+
+###### Art. 4[^98]
+
+<sup>1</sup> La nouvelle procédure d’attribution des sièges au Grand Conseil selon l’art. 22, al. 2, ne s’applique qu’à partir des élections de 2023.
+
+<sup>2</sup> Jusqu’aux élections de 2023, tous les districts gardent leurs sièges actuels au Grand Conseil; le district de Schwende-Rüte reprend ceux des districts de Schwende et de Rüte.
+
+<sup>3</sup> Les mandats au Grand Conseil pour la législature 2019 à 2023 subsistent jusqu’aux élections de 2023.
 
 # Index des matières
 
@@ -513,7 +519,7 @@ Assurances
 
 Autorités
 
-- [tab] – voeux et revendications présentés aux 7
+- [tab] – vœux et revendications présentés aux 7
 - [tab] – surveillance des 10, 29<sup>1</sup>
 - [tab] – siège des 15
 - [tab] – autorité de recours 18<sup>3</sup>
@@ -533,7 +539,7 @@ Biens
 
 Budget
 
-- [tab] – ouvert au publique 11
+- [tab] – ouvert au public 11
 - [tab] – fixé par le Grand Conseil 29<sup>4</sup>
 
 Caisse d’assurance cantonale 29<sup>1</sup>
@@ -575,7 +581,7 @@ Communes 4, 15, 19, 24
 
 – frontières des 27<sup>2</sup>
 
-cf. aussi Étacoles, Étaglises
+cf. aussi Écoles, Églises
 
 Comptes 11<sup>1</sup>
 
@@ -676,7 +682,7 @@ Droits
 - [tab] – fédéral 2, 7<sup>3</sup>, 8, 14
 - [tab] – corporations de droit public 3
 - [tab] – réels immobiliers 4<sup>2</sup>
-- [tab] – de présenter des voeux et revendications 7
+- [tab] – de présenter des vœux et revendications 7
 - [tab] – d’initiative 7<sup>bis.7</sup>
 - [tab] – de vote 7<sup>2</sup>, 16, 17, 33<sup>1</sup>, 46<sup>1</sup>,
 - [tab] – droit de regard et d’intervention du <br>canton 10
@@ -689,17 +695,17 @@ Droits
 - [tab] – administratif 40
 - [tab] – des assurances sociales 40
 
-Étacoles 12, 46
+Écoles 12, 46
 
 – commission scolaire 18, 46, 47
 
 – communes scolaires 12, 18, 46
 
-Étagalité
+Égalité
 
 – des citoyens et devant la loi 2
 
-Étaglise/s 3, 5<sup>1</sup>, 46, 47
+Église/s 3, 5<sup>1</sup>, 46, 47
 
 – élection 18<sup>1</sup>,
 
@@ -709,7 +715,7 @@ Droits
 
 cf. aussi Paroisse
 
-Étalection/s 1
+Élection/s 1
 
 – participation 1
 
@@ -729,11 +735,11 @@ cf. aussi Paroisse
 
 – fédérales 33<sup>4</sup>
 
-Étaligibilité 16<sup>1bis</sup>, 20<sup>2</sup>, 35, 38
+Éligibilité 16<sup>1bis</sup>, 20<sup>2</sup>, 35, 38
 
-Étamoluments 29<sup>1</sup>
+Émoluments 29<sup>1</sup>
 
-Enseignement, cf. Étacoles
+Enseignement, cf. Écoles
 
 État
 
@@ -789,7 +795,7 @@ Grand Conseil 22–29<sup>bis</sup>
 
 – membres du 20<sup>2</sup>
 
-– élections du 22
+– élections du 22, 4 disp. trans.
 
 – élections par le 18, 29
 
@@ -1045,7 +1051,7 @@ Vote/Votations
 - [tab] – droit de vote 7, 16, 17, 33, 46
 - [tab] – soumettre au vote de la *Landsgemeinde* 7
 - [tab] – secret au Grand Conseil 7<sup>ter</sup>
-- [tab] – objets de vote à la *Landsgemeinde* extraor dinaire 21
+- [tab] – objets de vote à la *Landsgemeinde* extraordinaire 21
 - [tab]
 
 [^1]: Le texte en langue originale est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
@@ -1074,72 +1080,75 @@ Vote/Votations
 [^24]: Accepté par la Landsgemeinde du 25 avr. 2004, en vigueur depuis le 25 avr. 2004. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
 [^25]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
 [^26]: Accepté par la Landsgemeinde du 25 avr. 1993, en vigueur depuis le 25 avr. 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 2, 1993 IV 473).
-[^27]: Accepté par la Landsgemeinde du 26 avr. 1992, en vigueur depuis le 26 avr. 1992. Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 8, II 181).
-[^28]: Accepté par la Landsgemeinde du 30 avr. 2017, en vigueur depuis le 30 avr. 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 3 1161).
-[^29]: Accepté par la Landsgemeinde du 26 avr. 2015, en vigueur depuis le 26 avr. 2015. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 6 let. b, 2015 6959).
-[^30]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^31]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-[^32]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^33]: Accepté par la Landsgemeinde du 29 avr. 2007, en vigueur depuis le 29 avr. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197).
-[^34]: Accepté par la Landsgemeinde du 30 avr. 1995, en vigueur depuis le 1er janv. 1997. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I 1249).
-[^35]: Abrogé par la Landsgemeinde du 24 avr. 1994, avec effet au 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-[^36]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^37]: Anciennement ch. 2. L’ancien ch. 1 a été abrogé par la Landsgemeinde du 25 avr. 1993, avec effet au 25 avr. 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 2, 1993 IV 473).
-[^38]: Anciennement ch. 3.
-[^39]: Accepté par la Landsgemeinde du 1er mai 2011, en vigueur depuis le 1er mai 2011. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 2, 2012 7877).
-[^40]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-[^41]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
+[^27]: Accepté par la Landsgemeinde du 24 avr. 2022, en vigueur depuis le 1er mai 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 3, 1495).
+[^28]: Accepté par la Landsgemeinde du 26 avr. 1992, en vigueur depuis le 26 avr. 1992. Garantie de l’Ass. féd. du 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 8, II 181).
+[^29]: Accepté par la Landsgemeinde du 30 avr. 2017, en vigueur depuis le 30 avr. 2017. Garantie de l’Ass. féd. du 6 juin 2018 (FF 2018 3917 art. 3 1161).
+[^30]: Accepté par la Landsgemeinde du 26 avr. 2015, en vigueur depuis le 26 avr. 2015. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 6 let. b, 2015 6959).
+[^31]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
+[^32]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
+[^33]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
+[^34]: Accepté par la Landsgemeinde du 29 avr. 2007, en vigueur depuis le 29 avr. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197).
+[^35]: Accepté par la Landsgemeinde du 30 avr. 1995, en vigueur depuis le 1er janv. 1997. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I 1249).
+[^36]: Abrogé par la Landsgemeinde du 24 avr. 1994, avec effet au 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
+[^37]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
+[^38]: Anciennement ch. 2. L’ancien ch. 1 a été abrogé par la Landsgemeinde du 25 avr. 1993, avec effet au 25 avr. 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 2, 1993 IV 473).
+[^39]: Anciennement ch. 3.
+[^40]: Accepté par la Landsgemeinde du 1er mai 2011, en vigueur depuis le 1er mai 2011. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 2, 2012 7877).
+[^41]: Accepté par la Landsgemeinde du 24 avr. 2022, en vigueur depuis le 1er mai 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 3, 1495). Voir aussi l’art. 4 des disp. trans. à la fin du texte.
 [^42]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
 [^43]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
 [^44]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-[^45]: Accepté par la Landsgemeinde du 29 avr. 2007, en vigueur depuis le 29 avr. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197).
-[^46]: Anciennement al. 2. Accepté par la Landsgemeinde du 28 avr. 2013, en vigueur depuis le 28 avr. 2013. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 6 let. a, 2015 6959).
-[^47]: RS 101
-[^48]: Anciennement al. 3. Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^49]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-[^50]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-[^51]: Accepté par la Landsgemeinde du 28 avr. 2013, en vigueur depuis le 28 avr. 2013. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 6 let. a, 2015 6959).
-[^52]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^53]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^54]: Accepté par la Landsgemeinde du 24 avr. 2005, en vigueur depuis le 24 avr. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 3, 2725).
+[^45]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
+[^46]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
+[^47]: Accepté par la Landsgemeinde du 29 avr. 2007, en vigueur depuis le 29 avr. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197).
+[^48]: Anciennement al. 2. Accepté par la Landsgemeinde du 28 avr. 2013, en vigueur depuis le 28 avr. 2013. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 6 let. a, 2015 6959).
+[^49]: RS 101
+[^50]: Anciennement al. 3. Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
+[^51]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
+[^52]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
+[^53]: Accepté par la Landsgemeinde du 28 avr. 2013, en vigueur depuis le 28 avr. 2013. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 6 let. a, 2015 6959).
+[^54]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
 [^55]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^56]: Accepté par la Landsgemeinde du 25 avr. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 2, 2012 7877).
-[^57]: Anciennement al. 8. Accepté par la Landsgemeinde du 30 avr. 1995, en vigueur depuis le 1er janv. 1997. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I 1249). L’ancien al. 7 a été abrogé par l’art. 209 ch. 1 de la loi d’introduction du Code civil suisse du 30 avr. 1911.
-[^58]: Anciennement al. 9. Accepté par la Landsgemeinde du 24 avr. 1949, en vigueur depuis le 24 avr. 1949. Garantie de l’Ass. féd. du 29 sept. 1949 (FF 1949 II 591 353).
-[^59]: Accepté par la Landsgemeinde du 29 avr. 2007, en vigueur depuis le 29 avr. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197).
-[^60]: Accepté par la Landsgemeinde du 30 avr. 2006, en vigueur depuis le 1er janv. 2007. Garantie de l’Ass. féd. du 18. juin 2007 (FF 2007 4689 art. 1 ch. 4 581).
-[^61]: Accepté par la Landsgemeinde du 24 avr. 1949, en vigueur depuis le 24 avr. 1949. Garantie de l’Ass. féd. du 29 sept. 1949 (FF 1949 II 591 353).
-[^62]: Accepté par la Landsgemeinde du 30 avr. 1995, en vigueur depuis le 1er janv. 1997. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I 1249).
-[^63]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-[^64]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^65]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^66]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
+[^56]: Accepté par la Landsgemeinde du 24 avr. 2005, en vigueur depuis le 24 avr. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 3, 2725).
+[^57]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
+[^58]: Accepté par la Landsgemeinde du 25 avr. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 2, 2012 7877).
+[^59]: Anciennement al. 8. Accepté par la Landsgemeinde du 30 avr. 1995, en vigueur depuis le 1er janv. 1997. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I 1249). L’ancien al. 7 a été abrogé par l’art. 209 ch. 1 de la loi d’introduction du Code civil suisse du 30 avr. 1911.
+[^60]: Anciennement al. 9. Accepté par la Landsgemeinde du 24 avr. 1949, en vigueur depuis le 24 avr. 1949. Garantie de l’Ass. féd. du 29 sept. 1949 (FF 1949 II 591 353).
+[^61]: Accepté par la Landsgemeinde du 29 avr. 2007, en vigueur depuis le 29 avr. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197).
+[^62]: Accepté par la Landsgemeinde du 30 avr. 2006, en vigueur depuis le 1er janv. 2007. Garantie de l’Ass. féd. du 18. juin 2007 (FF 2007 4689 art. 1 ch. 4 581).
+[^63]: Accepté par la Landsgemeinde du 24 avr. 1949, en vigueur depuis le 24 avr. 1949. Garantie de l’Ass. féd. du 29 sept. 1949 (FF 1949 II 591 353).
+[^64]: Accepté par la Landsgemeinde du 30 avr. 1995, en vigueur depuis le 1er janv. 1997. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 5, I 1249).
+[^65]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
+[^66]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
 [^67]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^68]: Accepté par la Landsgemeinde du 29 avr. 2012, en vigueur depuis le 29 avr. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193).
-[^69]: Accepté par la Landsgemeinde du 29 avr. 2012, en vigueur depuis le 29 avr. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193).
-[^70]: Accepté par la Landsgemeinde du 9 mai 2021, en vigueur depuis le 1er juin 2021. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 3, 1203).
-[^71]: Accepté par la Landsgemeinde du 29 avr. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197). Abrogé par la Landsgemeinde du 29 avr. 2012, avec effet au 29 avr. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193).
-[^72]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
-[^73]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^74]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^75]: Accepté par la Landsgemeinde du 24 avr. 1949, en vigueur depuis le 24 avr. 1949. Garantie de l’Ass. féd. du 29 sept. 1949 (FF 1949 II 591 353).
-[^76]: Accepté par la Landsgemeinde du 9 mai 2021, en vigueur depuis le 1er juin 2021. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 3, 1203).
-[^77]: Accepté par la Landsgemeinde du 24 avr. 2005, en vigueur depuis le 24 avr. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 3, 2725).
+[^68]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
+[^69]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
+[^70]: Accepté par la Landsgemeinde du 29 avr. 2012, en vigueur depuis le 29 avr. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193).
+[^71]: Accepté par la Landsgemeinde du 29 avr. 2012, en vigueur depuis le 29 avr. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193).
+[^72]: Accepté par la Landsgemeinde du 9 mai 2021, en vigueur depuis le 1er juin 2021. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 3, 1203).
+[^73]: Accepté par la Landsgemeinde du 29 avr. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197). Abrogé par la Landsgemeinde du 29 avr. 2012, avec effet au 29 avr. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193).
+[^74]: Accepté par la Landsgemeinde du 24 avr. 1994, en vigueur depuis le 30 avr. 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 3, I 957).
+[^75]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
+[^76]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
+[^77]: Accepté par la Landsgemeinde du 24 avr. 1949, en vigueur depuis le 24 avr. 1949. Garantie de l’Ass. féd. du 29 sept. 1949 (FF 1949 II 591 353).
 [^78]: Accepté par la Landsgemeinde du 9 mai 2021, en vigueur depuis le 1er juin 2021. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 3, 1203).
-[^79]: Accepté par la Landsgemeinde du 9 mai 2021, en vigueur depuis le 1er juin 2021. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 3, 1203).
-[^80]: Accepté par la Landsgemeinde du 26 avr. 1998, en vigueur depuis le 26 avr. 1999. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 5, 2000 4851).
-[^81]: Abrogés par la Landsgemeinde du 26 avr. 1998, avec effet au 26 avr. 1999. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 5, 2000 4851).
-[^82]: Accepté par la Landsgemeinde du 27 avr. 1986, en vigueur depuis le 27 avr. 1986. Garantie de l’Ass. féd. du 18 juin 1987 (FF 1987 II 978 art. 1 ch. 3, I 1).
-[^83]: Accepté par la Landsgemeinde du 9 mai 2021, en vigueur depuis le 1er juin 2021. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 3, 1203).
-[^84]: Accepté par la Landsgemeinde du 29 avr. 1979, en vigueur depuis le 29 avr. 1979. Garantie de l’Ass. féd. du 13 déc. 1979 (FF 1979 III 1147 art. 1 ch. 2 849).
-[^85]: Accepté par la Landsgemeinde du 29 avr. 1979, en vigueur depuis le 29 avr. 1979. Garantie de l’Ass. féd. du 13 déc. 1979 (FF 1979 III 1147 art. 1 ch. 2 849).
-[^86]: Accepté par la Landsgemeinde du 29 avr. 2007, en vigueur depuis le 29 avr. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197).
-[^87]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^88]: Anciennement al. 2.
-[^89]: Anciennement al. 3. Accepté par la Landsgemeinde du 27 avr. 2008, en vigueur depuis le 27 avr. 2008. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309art. 1 ch. 2981).
-[^90]: Anciennement al. 1. La teneur de l’ancien al. 2 a été abrogé par la Landsgemeinde du 25 avr. 2004, avec effet au 25 avr. 2004. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^91]: Accepté par la Landsgemeinde du 25 avr. 1982, en vigueur depuis le 25 avr. 1982. Garantie de l’Ass. féd. du 16 déc. 1982 (FF 1982 III 1087 art. 1 ch. 3 725).
-[^92]: Anciennement al. 3. Accepté par la Landsgemeinde du 25 avr. 1993, en vigueur depuis le 25 avr. 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 2, 1993 IV 473). L’ancien al. 2 a été abrogé par la Landsgemeinde du 27 avr. 2003, avec effet au 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^93]: L’ancien al. 4 a été abrogé par la Landsgemeinde du 27 avr. 2003, avec effet au 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
-[^94]: Accepté par la Landsgemeinde du 1er mai 2011. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 2, 2012 7877). Abrogé par la D du Conseil d’Etat du 12 mai 2015, après exécution.
-[^95]: Accepté par la Landsgemeinde du 29 avr. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193). Abrogé par la D du Conseil d’Etat du 18 août 2014, après exécution.
+[^79]: Accepté par la Landsgemeinde du 24 avr. 2005, en vigueur depuis le 24 avr. 2005. Garantie de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 3, 2725).
+[^80]: Accepté par la Landsgemeinde du 9 mai 2021, en vigueur depuis le 1er juin 2021. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 3, 1203).
+[^81]: Accepté par la Landsgemeinde du 9 mai 2021, en vigueur depuis le 1er juin 2021. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 3, 1203).
+[^82]: Accepté par la Landsgemeinde du 26 avr. 1998, en vigueur depuis le 26 avr. 1999. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 5, 2000 4851).
+[^83]: Abrogés par la Landsgemeinde du 26 avr. 1998, avec effet au 26 avr. 1999. Garantie de l’Ass. féd. du 20 mars 2001 (FF 2001 1291 art. 1 ch. 5, 2000 4851).
+[^84]: Accepté par la Landsgemeinde du 27 avr. 1986, en vigueur depuis le 27 avr. 1986. Garantie de l’Ass. féd. du 18 juin 1987 (FF 1987 II 978 art. 1 ch. 3, I 1).
+[^85]: Accepté par la Landsgemeinde du 9 mai 2021, en vigueur depuis le 1er juin 2021. Garantie de l’Ass. féd. du 22 sept. 2022 (FF 2022 2471 art. 3, 1203).
+[^86]: Accepté par la Landsgemeinde du 29 avr. 1979, en vigueur depuis le 29 avr. 1979. Garantie de l’Ass. féd. du 13 déc. 1979 (FF 1979 III 1147 art. 1 ch. 2 849).
+[^87]: Accepté par la Landsgemeinde du 29 avr. 1979, en vigueur depuis le 29 avr. 1979. Garantie de l’Ass. féd. du 13 déc. 1979 (FF 1979 III 1147 art. 1 ch. 2 849).
+[^88]: Accepté par la Landsgemeinde du 29 avr. 2007, en vigueur depuis le 29 avr. 2007. Garantie de l’Ass. féd. du 6 mars 2008 (FF 2008 2273 art. 1 ch. 6, 2007 7197).
+[^89]: Accepté par la Landsgemeinde du 27 avr. 2003, en vigueur depuis le 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
+[^90]: Anciennement al. 2.
+[^91]: Anciennement al. 3. Accepté par la Landsgemeinde du 27 avr. 2008, en vigueur depuis le 27 avr. 2008. Garantie de l’Ass. féd. du 28 mai 2009 (FF 2009 4309art. 1 ch. 2981).
+[^92]: Anciennement al. 1. La teneur de l’ancien al. 2 a été abrogé par la Landsgemeinde du 25 avr. 2004, avec effet au 25 avr. 2004. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
+[^93]: Accepté par la Landsgemeinde du 25 avr. 1982, en vigueur depuis le 25 avr. 1982. Garantie de l’Ass. féd. du 16 déc. 1982 (FF 1982 III 1087 art. 1 ch. 3 725).
+[^94]: Anciennement al. 3. Accepté par la Landsgemeinde du 25 avr. 1993, en vigueur depuis le 25 avr. 1993. Garantie de l’Ass. féd. du 9 juin 1994 (FF 1994 III 334 art. 1 ch. 2, 1993 IV 473). L’ancien al. 2 a été abrogé par la Landsgemeinde du 27 avr. 2003, avec effet au 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
+[^95]: L’ancien al. 4 a été abrogé par la Landsgemeinde du 27 avr. 2003, avec effet au 27 avr. 2003. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 3, 2004 5287).
+[^96]: Accepté par la Landsgemeinde du 1er mai 2011. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2335 art. 1 ch. 2, 2012 7877). Abrogé par la D du Conseil d’Etat du 12 mai 2015, après exécution.
+[^97]: Accepté par la Landsgemeinde du 29 avr. 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 3, 193). Abrogé par la D du Conseil d’Etat du 18 août 2014, après exécution.
+[^98]: Accepté par la Landsgemeinde du 24 avr. 2022, en vigueur depuis le 1er mai 2022. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 3, 1495).
