@@ -4,8 +4,8 @@ sr: "131.229"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga"
 title: "Verfassung von Republik und Kanton Tessin, vom 14. Dezember 1997"
 lang: "de"
-version: "2022-09-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20220922/de/xml/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20220922-de-xml-5.xml"
+version: "2023-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20230920/de/xml/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20230920-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ format: "akn"
 
 Verfassung <br>von Republik und Kanton Tessin
 
-vom 14. Dezember 1997 (Stand am 22. September 2022)[^2]
+vom 14. Dezember 1997 (Stand am 20. September 2023)[^2]
 
 **Präambe****l**
 
@@ -177,6 +177,20 @@ Jedermann muss die Pflichten erfüllen, die ihm Verfassung und Gesetze auferlege
 
 <sup>3</sup> Jede Person hat Anspruch auf einen Mindestlohn, der ihr ein würdiges Dasein sichert. Ist ein Mindestlohn nicht durch einen Gesamtarbeitsvertrag garantiert, der allgemeinverbindlich ist oder der einen obligatorischen Mindestlohn vorsieht, so wird ein solcher vom Staatsrat festgelegt in Form eines prozentualen Anteils des nationalen Medianlohnes für die entsprechende Art der Aufgabe im entsprechenden Wirtschaftszweig.[^8]
 
+## Eingliederung von Menschen mit Behinderungen und Anerkennung der <br>italienischen Gebärdensprache
+
+###### Art. 13a[^9]
+
+<sup>1</sup> Der Kanton und die Gemeinden tragen den besonderen Bedürfnissen von Menschen mit Behinderungen und von ihren Familien Rechnung.
+
+<sup>2</sup> Sie treffen die erforderlichen Massnahmen, um ihre Selbstständigkeit sicherzustellen und ihre soziale, bildungsmässige, berufliche, politische, sportliche und kulturelle Eingliederung wie auch ihre Entwicklung im Schosse der Familien zu fördern.
+
+<sup>3</sup> Im Verkehr mit dem Kanton, den Gemeinden und anderen öffentlich-rechtlichen Körperschaften und Institutionen haben Menschen mit Behinderungen das Recht, Informationen zu erhalten und in einer Form, die ihren Bedürfnissen und Fähigkeiten angepasst ist, zu kommunizieren.
+
+<sup>4</sup> Schwerhörige, Taubblinde oder Menschen mit Sprachstörungen haben das Recht, im Verkehr mit dem Kanton, den Gemeinden und anderen öffentlich-rechtlichen Körperschaften und Institutionen die italienische Gebärdensprache zu verwenden.
+
+<sup>5</sup> Die italienische Gebärdensprache wird anerkannt.
+
 ## Sozialziele
 
 ###### Art. 14
@@ -185,7 +199,7 @@ Jedermann muss die Pflichten erfüllen, die ihm Verfassung und Gesetze auferlege
 
 Der Kanton setzt sich dafür ein, dass:
 
-- a)[^9] jeder seinen Lebensunterhalt durch Arbeit zu angemessenen Bedingungen bestreiten kann, gegen die Folgen von unverschuldeter Arbeitslosigkeit geschützt ist und in den Genuss von bezahlten Ferien gelangt;
+- a)[^10] jeder seinen Lebensunterhalt durch Arbeit zu angemessenen Bedingungen bestreiten kann, gegen die Folgen von unverschuldeter Arbeitslosigkeit geschützt ist und in den Genuss von bezahlten Ferien gelangt;
 - b) auf dem Arbeitsmarkt bei gleichen beruflichen Qualifikationen die Personen, die in seinem Gebiet leben, gegenüber jenen bevorzugt werden, die aus dem Ausland kommen (Umsetzung des Grundsatzes des Vorrangs für Schweizerinnen und Schweizer);
 - c) kein ausländischer Staat schweizerische natürliche oder juristische Personen so beim Zugang zu seinem Binnenmarkt behindert, dass dies dem Geist der mit dem Bund abgeschlossenen völkerrechtlichen Verträge widerspricht;
 - d) jeder eine angemessene Wohnung zu tragbaren Bedingungen finden kann;
@@ -198,7 +212,7 @@ Der Kanton setzt sich dafür ein, dass:
 - k) eine gesunde berufliche Komplementarität von schweizerischen und ausländischen Arbeitnehmerinnen und Arbeitnehmern gefördert wird;
 - l) jede Person, die wegen Alter, Gebrechlichkeit, Krankheit oder Behinderung der Hilfe bedarf, die notwendige Pflege und ausreichende Unterstützung erhält;
 - m) die natürliche Umwelt vor schädlichen und belastenden Einwirkungen geschützt und für die künftigen Generationen erhalten wird;
-- n)[^10] der Grundsatz der Ernährungssouveränität eingehalten wird in Bezug auf den Zugang zu Lebensmitteln, die eine abwechslungsreiche Ernährung ermöglichen, auf die nachhaltige Bodennutzung und auf das Recht der Bürgerinnen und Bürger, über das eigene Ernährungs- und Produktionssystem entscheiden zu können.[^11]
+- n)[^11] der Grundsatz der Ernährungssouveränität eingehalten wird in Bezug auf den Zugang zu Lebensmitteln, die eine abwechslungsreiche Ernährung ermöglichen, auf die nachhaltige Bodennutzung und auf das Recht der Bürgerinnen und Bürger, über das eigene Ernährungs- und Produktionssystem entscheiden zu können.[^12]
 
 <sup>2</sup> Der Kanton fördert den Informationsfluss und sichert dessen Vielfalt. Er fördert die Kunst und die wissenschaftliche Forschung.
 
@@ -212,7 +226,7 @@ Der Kanton setzt sich dafür ein, dass:
 
 <sup>2</sup> Der Kanton fördert die Zusammenarbeit und die Solidarität unter den Gemeinden und setzt sich für eine ausgeglichene Entwicklung zwischen den Regionen ein.
 
-<sup>3</sup> Der Kanton und die Gemeinden leisten bei der Wahrnehmung der öffentlichen Aufgaben gemeinsam ihren Beitrag, um der Bevölkerung ein angemessenes Angebot an öffentlichen Dienstleistungen zu gewährleisten, insbesondere im Bereich der schulischen Einrichtungen und der Leistungen im Sozial- und Gesundheitswesen.[^12]
+<sup>3</sup> Der Kanton und die Gemeinden leisten bei der Wahrnehmung der öffentlichen Aufgaben gemeinsam ihren Beitrag, um der Bevölkerung ein angemessenes Angebot an öffentlichen Dienstleistungen zu gewährleisten, insbesondere im Bereich der schulischen Einrichtungen und der Leistungen im Sozial- und Gesundheitswesen.[^13]
 
 ## Gemeinde
 
@@ -262,13 +276,13 @@ Der Kanton setzt sich dafür ein, dass:
 
 ###### Art. 20
 
-<sup>1</sup> Ohne die Zustimmung ihrer Bürgerinnen und Bürger und die Genehmigung durch den Grossen Rat sind die Gemeinden nicht befugt, sich mit anderen Gemeinden zusammenzuschliessen oder sich aufzuteilen.[^13]
+<sup>1</sup> Ohne die Zustimmung ihrer Bürgerinnen und Bürger und die Genehmigung durch den Grossen Rat sind die Gemeinden nicht befugt, sich mit anderen Gemeinden zusammenzuschliessen oder sich aufzuteilen.[^14]
 
 <sup>2</sup> Der Kanton fördert den Zusammenschluss von Gemeinden.
 
-<sup>3</sup> Unter den vom Gesetz vorgesehenen Voraussetzungen kann der Grosse Rat den Zusammenschluss von zwei oder mehreren Gemeinden oder die Aufteilung von Gemeinden beschliessen.[^14]
+<sup>3</sup> Unter den vom Gesetz vorgesehenen Voraussetzungen kann der Grosse Rat den Zusammenschluss von zwei oder mehreren Gemeinden oder die Aufteilung von Gemeinden beschliessen.[^15]
 
-<sup>4</sup> Unter Vorbehalt der Genehmigung des Grossen Rates vereinbaren die Gemeinden direkt Änderungen ihrer Grenzen und Gebietsabtretungen, soweit diese von untergeordneter Bedeutung sind.[^15]
+<sup>4</sup> Unter Vorbehalt der Genehmigung des Grossen Rates vereinbaren die Gemeinden direkt Änderungen ihrer Grenzen und Gebietsabtretungen, soweit diese von untergeordneter Bedeutung sind.[^16]
 
 ## Bezirke
 
@@ -330,7 +344,7 @@ Der Kanton anerkennt die soziale Funktion der Gewerkschaften und der Wirtschafts
 
 <sup>1</sup> Das Stimmrecht ist das Recht zur Teilnahme an den kantonalen und kommunalen Abstimmungen und Wahlen.
 
-<sup>2</sup> Es beinhaltet zudem das Recht, Initiativ- und Referendumsbegehren sowie Begehren um Abberufung des Staatsrates und um Abberufung des Gemeindevorstands zu unterzeichnen.[^16]
+<sup>2</sup> Es beinhaltet zudem das Recht, Initiativ- und Referendumsbegehren sowie Begehren um Abberufung des Staatsrates und um Abberufung des Gemeindevorstands zu unterzeichnen.[^17]
 
 <sup>3</sup> Das Stimmrecht wird unter Vorbehalt der vom Gesetz bestimmten Ausnahmen in der Wohnsitzgemeinde ausgeübt.
 
@@ -348,7 +362,7 @@ Der Kanton anerkennt die soziale Funktion der Gewerkschaften und der Wirtschafts
 
 ### 4. Nichtwählbarkeit und <br>Amtsenthebung
 
-###### Art. 29a[^17]
+###### Art. 29a[^18]
 
 <sup>1</sup> Als Mitglied des Grossen Rates, des Staatsrates und als Mitglied und Ersatzmitglied des Gemeindevorstands sind Bürger nicht wählbar, die wegen eines Verbrechens oder Vergehens, das mit der Würde des Amtes nicht vereinbar ist, zu einer Freiheits- oder Geldstrafe verurteilt worden sind.
 
@@ -356,7 +370,7 @@ Der Kanton anerkennt die soziale Funktion der Gewerkschaften und der Wirtschafts
 
 ### 5. Auslandtessinerinnen und <br>-tessiner
 
-###### Art. 30[^18]
+###### Art. 30[^19]
 
 Das Gesetz bestimmt die Fälle, in denen die Tessinerbürgerin oder der Tessinerbürger im Ausland die politischen Rechte erwirbt, und legt deren Ausübung fest.
 
@@ -390,7 +404,7 @@ Die Teilnahme an den Abstimmungen und Wahlen ist eine Bürgerpflicht.
 
 <sup>2</sup> Die Ausübung des Stimmrechts muss erleichtert werden.
 
-# Titel V<sup>bis</sup>:[^19] Finanzordnung
+# Titel V<sup>bis</sup>:[^20] Finanzordnung
 
 ## Allgemeine Grundsätze
 
@@ -418,7 +432,7 @@ Die Teilnahme an den Abstimmungen und Wahlen ist eine Bürgerpflicht.
 
 <sup>6</sup> Die Erhöhung des kantonalen Steuerfusses bedarf der Zustimmung von zwei Dritteln der Stimmen im Grossen Rat.
 
-# Titel VI: Wahlen, Volksinitiative, Referendum und Abberufung[^20]
+# Titel VI: Wahlen, Volksinitiative, Referendum und Abberufung[^21]
 
 ## Volkswahlen
 
@@ -434,7 +448,7 @@ In einem einzigen, den ganzen Kanton umfassenden Wahlkreis werden vom Volk gewä
 - d) die Vertreter im Ständerat;
 - e) die Vertreter im Nationalrat.
 
-<sup>2</sup> Der Friedensrichter wird vom Volk in einem Wahlbezirk gewählt, der mit dem Gerichtsbezirk übereinstimmt; nicht wählbar sind Bürger, die wegen eines Verbrechens oder Vergehens, das mit der Würde des Amtes nicht vereinbar ist, zu einer Freiheits- oder Geldstrafe verurteilt worden sind.[^21]
+<sup>2</sup> Der Friedensrichter wird vom Volk in einem Wahlbezirk gewählt, der mit dem Gerichtsbezirk übereinstimmt; nicht wählbar sind Bürger, die wegen eines Verbrechens oder Vergehens, das mit der Würde des Amtes nicht vereinbar ist, zu einer Freiheits- oder Geldstrafe verurteilt worden sind.[^22]
 
 <sup>3</sup>
 
@@ -457,7 +471,7 @@ In der Gemeinde werden vom Volk gewählt:
 - e) die Präsidenten und Mitglieder der Enteignungsgerichte;
 - f) der Jugendrichter;
 - g) die in seine Zuständigkeit fallenden Mitglieder des Richterrates;
-- h)[^22] die kantonalen Geschworenen.
+- h)[^23] die kantonalen Geschworenen.
 
 <sup>2</sup> Die Wahl in die Ämter gemäss Abs. l Bst. a–f erfolgt nach Ausschreibung der Stelle und nachdem eine Kommission, die vom Grossen Rat gewählt wird und aus unabhängigen Experten besteht, die Bewerbungen geprüft und begutachtet hat.
 
@@ -471,7 +485,7 @@ In der Gemeinde werden vom Volk gewählt:
 
 <sup>2</sup> Mit der Initiative kann dem Grossen Rat die Annahme, die Ausarbeitung, die Änderung oder die Aufhebung eines Gesetzes oder eines rechtsetzenden Dekrets vorgeschlagen werden.
 
-<sup>3</sup> Die Unterschriften müssen innert 100 Tagen nach Veröffentlichung des Initiativbegehrens im Amtsblatt gesammelt werden.[^23]
+<sup>3</sup> Die Unterschriften müssen innert 100 Tagen nach Veröffentlichung des Initiativbegehrens im Amtsblatt gesammelt werden.[^24]
 
 ### 2. Gültigkeit
 
@@ -485,9 +499,9 @@ Wird die Unterschriftenzahl erreicht, so überprüft der Grosse Rat zunächst di
 
 <sup>1</sup> Die Volksinitiative kann in der Form eines ausgearbeiteten Entwurfs oder der allgemeinen Anregung eingereicht werden.
 
-<sup>2</sup> Im zweiten Fall muss der Grosse Rat einen Vorschlag im Sinne des Begehrens ausarbeiten.[^24]
+<sup>2</sup> Im zweiten Fall muss der Grosse Rat einen Vorschlag im Sinne des Begehrens ausarbeiten.[^25]
 
-<sup>2bis</sup> In beiden Fällen wird der Vorschlag dem Volk zur Abstimmung unterbreitet, wenn der Grosse Rat dem Begehren nicht zustimmt.[^25]
+<sup>2bis</sup> In beiden Fällen wird der Vorschlag dem Volk zur Abstimmung unterbreitet, wenn der Grosse Rat dem Begehren nicht zustimmt.[^26]
 
 <sup>3</sup> Der Grosse Rat kann gleichzeitig einen Gegenvorschlag zur gleichen Materie unterbreiten. Die Initiative kann in jedem Fall zurückgezogen werden.
 
@@ -509,7 +523,7 @@ Stellt der Grosse Rat der Volksinitiative einen eigenen Gegenvorschlag gegenübe
 
 ###### Art. 42
 
-Der Volksabstimmung unterliegen, wenn dies innert 60 Tagen nach der Veröffentlichung im Amtsblatt von mindestens 7000 Stimmberechtigten oder von einem Fünftel der Gemeinden verlangt wird:[^26]
+Der Volksabstimmung unterliegen, wenn dies innert 60 Tagen nach der Veröffentlichung im Amtsblatt von mindestens 7000 Stimmberechtigten oder von einem Fünftel der Gemeinden verlangt wird:[^27]
 
 - a) die Gesetze und die rechtsetzenden Dekrete mit allgemeinverbindlichem Charakter;
 - b) Ausgabenbeschlüsse, sofern sie einmalige Ausgaben über
@@ -519,7 +533,7 @@ Der Volksabstimmung unterliegen, wenn dies innert 60 Tagen nach der Veröffentli
 
 ## Obligatorisches Finanzreferendum
 
-###### Art. 42a[^27]
+###### Art. 42a[^28]
 
 <sup>1</sup> Unmittelbar nach der Schlussabstimmung über einen Beschluss, der eine einmalige Ausgabe über Fr. 30 000 000.– oder eine jährlich wiederkehrende Ausgabe über Fr. 6 000 000.– während mindestens vier Jahren betrifft, unterstellt der Grosse Rat die Ausgabe dem obligatorischen Referendum, wenn ein Drittel der anwesenden Mitglieder zustimmt, mindestens aber 25 Mitglieder.
 
@@ -545,7 +559,7 @@ Der Volksabstimmung unterliegen, wenn dies innert 60 Tagen nach der Veröffentli
 
 ## Abberufung des Gemeindevorstands
 
-###### Art. 44a[^28]
+###### Art. 44a[^29]
 
 <sup>1</sup> In Gemeindeangelegenheiten Stimmberechtigte können beim Staatsrat ein Begehren um Abberufung des Gemeindevorstands einreichen.
 
@@ -555,7 +569,7 @@ Der Volksabstimmung unterliegen, wenn dies innert 60 Tagen nach der Veröffentli
 
 ## Ausführungsbestimmungen
 
-###### Art. 45[^29]
+###### Art. 45[^30]
 
 Das Gesetz enthält die Ausführungsbestimmungen betreffend Abstimmungen, Wahlen, Initiativen, Referenden sowie Begehren um Abberufung des Staatsrates und um Abberufung des Gemeindevorstands.
 
@@ -567,7 +581,7 @@ Das Gesetz enthält die Ausführungsbestimmungen betreffend Abstimmungen, Wahlen
 
 <sup>2</sup> Die Volksabstimmung muss auf jeden Fall spätestens zwei Jahre nach Veröffentlichung des Zustandekommens der Initiative im Amtsblatt stattfinden.
 
-<sup>3</sup> Die Abstimmung über die Abberufung des Gemeindevorstands muss innert sechzig Tagen seit der Veröffentlichung des Zustandekommens des Begehrens im amtlichen Publikationsorgan der Gemeinde erfolgen.[^30]
+<sup>3</sup> Die Abstimmung über die Abberufung des Gemeindevorstands muss innert sechzig Tagen seit der Veröffentlichung des Zustandekommens des Begehrens im amtlichen Publikationsorgan der Gemeinde erfolgen.[^31]
 
 # Titel VII: Verhältnis zum Bund, zu den Kantonen und zu den Nachbarländern
 
@@ -585,23 +599,23 @@ Das Gesetz enthält die Ausführungsbestimmungen betreffend Abstimmungen, Wahlen
 
 <sup>1</sup> Die Vertreter im Ständerat werden gleichzeitig mit den Vertretern im Nationalrat und für vier Jahre gewählt; im ersten Wahlgang gilt das absolute Mehr.
 
-<sup>2</sup> Nicht wählbar sind Bürger, die wegen eines Verbrechens oder Vergehens, das mit der Würde des Amtes nicht vereinbar ist, zu einer Freiheits- oder Geldstrafe verurteilt worden sind.[^31]
+<sup>2</sup> Nicht wählbar sind Bürger, die wegen eines Verbrechens oder Vergehens, das mit der Würde des Amtes nicht vereinbar ist, zu einer Freiheits- oder Geldstrafe verurteilt worden sind.[^32]
 
-## Grenzüberschreitende Zusammenarbeit und Grundsatz des Minimalstandards[^32]
+## Grenzüberschreitende Zusammenarbeit und Grundsatz des Minimalstandards[^33]
 
 ###### Art. 49
 
 <sup>1</sup> Der Kanton erleichtert und fördert die grenzüberschreitende Zusammenarbeit.
 
-<sup>2</sup> Schränkt ein ausländischer Staat mit abschreckenden internen Regelungen oder Umsetzungsmassnahmen den internen Vollzug völkerrechtlicher Verträge, die mit dem Bund geschlossen wurden, ein, so wendet der Kanton unter Beachtung des Grundsatzes der Reziprozität bei der Umsetzung der Verträge dieselben Mindeststandards an.[^33]
+<sup>2</sup> Schränkt ein ausländischer Staat mit abschreckenden internen Regelungen oder Umsetzungsmassnahmen den internen Vollzug völkerrechtlicher Verträge, die mit dem Bund geschlossen wurden, ein, so wendet der Kanton unter Beachtung des Grundsatzes der Reziprozität bei der Umsetzung der Verträge dieselben Mindeststandards an.[^34]
 
-## Auftrag an die Behörden und Bekämpfung von Lohndumping[^34]
+## Auftrag an die Behörden und Bekämpfung von Lohndumping[^35]
 
 ###### Art. 50
 
 <sup>1</sup> In den Beziehungen zum Bund, zu den anderen Kantonen und zu den Nachbarländern müssen die Behörden die Identität, die Autonomie, die Sozialziele und die wirtschaftlichen Interessen des Kantons fördern und schützen.
 
-<sup>2</sup> In den Beziehungen mit den Nachbarländern wirken die Behörden auf den Arbeitsmarkt entsprechend den Bedürfnissen der im Kantonsgebiet lebenden Personen ein, indem sie die gesunde berufliche Komplementarität von schweizerischen und ausländischen Arbeitnehmerinnen und Arbeitnehmern fördern und den Ersatz inländischer Arbeitskräfte durch ausländische (Verdrängungseffekt) sowie den Wettlauf um Lohnsenkungen (Lohndumping) vermeiden.[^35]
+<sup>2</sup> In den Beziehungen mit den Nachbarländern wirken die Behörden auf den Arbeitsmarkt entsprechend den Bedürfnissen der im Kantonsgebiet lebenden Personen ein, indem sie die gesunde berufliche Komplementarität von schweizerischen und ausländischen Arbeitnehmerinnen und Arbeitnehmern fördern und den Ersatz inländischer Arbeitskräfte durch ausländische (Verdrängungseffekt) sowie den Wettlauf um Lohnsenkungen (Lohndumping) vermeiden.[^36]
 
 # Titel VIII: Behörden
 
@@ -629,7 +643,7 @@ Das Gesetz regelt die Organisation der drei Gewalten und das Verhältnis zwische
 
 ###### Art. 54
 
-<sup>1</sup> Niemand darf gleichzeitig Staatsrat, Mitglied des Grossen Rates und Mitglied einer richterlichen Behörde des Kantons oder des Bundes sein.[^36]
+<sup>1</sup> Niemand darf gleichzeitig Staatsrat, Mitglied des Grossen Rates und Mitglied einer richterlichen Behörde des Kantons oder des Bundes sein.[^37]
 
 <sup>2</sup> Die Staatsräte und die Mitglieder der richterlichen Behörden dürfen nicht gleichzeitig Mitglieder des Ständerates, des Nationalrates oder eines Gemeindevorstandes sein. Die Staatsräte können auch nicht Mitglieder eines Gemeinderates sein.
 
@@ -688,11 +702,11 @@ Der Grosse Rat:
 - i) genehmigt oder bestätigt den Verkauf und die Konzessionierung von Kantonsgütern, soweit dies nach dem Gesetz nicht Sache des Staatsrates ist;
 - l) legt die Entlöhnung der Behördenmitglieder und der Bediensteten fest;
 - m) nimmt die Wahlen vor, die ihm durch die Verfassung und die Gesetze übertragen sind;
-- n)[^37] enthebt ein Mitglied des Grossen Rates oder des Staatsrates, welches sich als nicht wählbar erweist, seines Amtes;
+- n)[^38] enthebt ein Mitglied des Grossen Rates oder des Staatsrates, welches sich als nicht wählbar erweist, seines Amtes;
 - o) übt das Recht der Begnadigung und der Amnestie aus;
 - p) übt die ihm durch das Gesetz übertragenen richterlichen Befugnisse aus;
 - q) genehmigt die öffentlich-rechtlichen Vereinbarungen rechtsetzender Natur sowie diejenigen, die Ausgaben bedingen, welche dem fakultativen Referendum unterstehen;
-- r)[^38] übt das Initiativ- und Referendumsrecht aus, welches die Bundesverfassung dem Kanton zuerkennt.
+- r)[^39] übt das Initiativ- und Referendumsrecht aus, welches die Bundesverfassung dem Kanton zuerkennt.
 
 <sup>2</sup> Jedes Mitglied des Grossen Rates hat das Recht, Initiativen auf Teilrevision der Verfassung und Gesetzesinitiativen einzureichen.
 
@@ -761,7 +775,7 @@ Die verbleibenden Sitze werden verteilt, indem die Stimmenzahl jeder Gruppierung
 
 <sup>5</sup> Das Gesetz regelt das Wahlverfahren im Fall einer Vakanz während der Legislaturperiode, insbesondere wenn eine Gruppierung keine Ersatzperson vorschlägt und die Kandidatenliste erschöpft ist.
 
-###### Art. 67[^39]
+###### Art. 67[^40]
 
 ### Sitzungen
 
@@ -873,7 +887,7 @@ Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 - b) das Versicherungsgericht;
 - c) das Steuergericht;
 - d) das Enteignungsgericht;
-- e)[^40] ...
+- e)[^41] ...
 
 <sup>2</sup> Erstinstanzliche Entscheide können Verwaltungsbehörden übertragen werden.
 
@@ -903,7 +917,7 @@ Das Gesetz legt die Gerichtsorganisation, die Zuständigkeiten, das Verfahren un
 
 ###### Art. 81
 
-<sup>1</sup> Die Richter werden für eine Amtsdauer von zehn Jahren gewählt.[^41]
+<sup>1</sup> Die Richter werden für eine Amtsdauer von zehn Jahren gewählt.[^42]
 
 <sup>2</sup> Die Friedensrichter werden in Einerwahlkreisen nach dem Mehrheitswahlrecht und in den übrigen Wahlkreisen nach dem Verhältniswahlverfahren gewählt.
 
@@ -917,7 +931,7 @@ Das Gesetz legt die Gerichtsorganisation, die Zuständigkeiten, das Verfahren un
 
 <sup>1</sup> Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
 
-<sup>2</sup> Die Vorlagen des Staatsrates und des Grossen Rates zur Totalrevision dürfen zum gleichen Gegenstand höchstens zwei Varianten enthalten.[^42]
+<sup>2</sup> Die Vorlagen des Staatsrates und des Grossen Rates zur Totalrevision dürfen zum gleichen Gegenstand höchstens zwei Varianten enthalten.[^43]
 
 <sup>3</sup> Jede Verfassungsrevision muss dem Volk zur Abstimmung unterbreitet werden.
 
@@ -935,7 +949,7 @@ Die Totalrevision der Verfassung kann vorgeschlagen werden:
 - b) vom Grossen Rat, wenn die Mehrheit seiner Mitglieder dies verlangt;
 - c) von mindestens 10 000 Stimmberechtigten.
 
-<sup>2</sup> Die Unterschriften müssen innert 100 Tagen nach Veröffentlichung des Initiativbegehrens im Amtsblatt gesammelt werden.[^43]
+<sup>2</sup> Die Unterschriften müssen innert 100 Tagen nach Veröffentlichung des Initiativbegehrens im Amtsblatt gesammelt werden.[^44]
 
 ### 2. Verfahren
 
@@ -945,13 +959,13 @@ Die Totalrevision der Verfassung kann vorgeschlagen werden:
 
 <sup>2</sup> Die Volksinitiative auf Totalrevision kann bis zum Zeitpunkt der Vorabstimmung zurückgezogen werden,
 
-<sup>3</sup> Der Verfassungsrat wird innert sechs Monaten nach dem Wahlverfahren für den Grossen Rat gewählt; die Zahl der Mitglieder ist gleich wie beim Grossen Rat und ihre Amtsdauer beträgt höchstens fünf Jahre.[^44]
+<sup>3</sup> Der Verfassungsrat wird innert sechs Monaten nach dem Wahlverfahren für den Grossen Rat gewählt; die Zahl der Mitglieder ist gleich wie beim Grossen Rat und ihre Amtsdauer beträgt höchstens fünf Jahre.[^45]
 
 <sup>4</sup> Der Staatsrat und der Grosse Rat wenden dasselbe Verfahren wie für die kantonale Gesetzgebung an.
 
 ## Teilrevision
 
-### 1. Vorschlag[^45]
+### 1. Vorschlag[^46]
 
 ### 2. ...
 
@@ -963,7 +977,7 @@ Die Totalrevision der Verfassung kann vorgeschlagen werden:
 
 <sup>3</sup> Die Teilrevision muss sich auf eine einheitliche Materie beschränken; sie kann mehrere Bestimmungen umfassen.
 
-<sup>4</sup> Die Unterschriften müssen innert 100 Tagen nach Veröffentlichung des Initiativbegehrens im Amtsblatt gesammelt werden.[^46]
+<sup>4</sup> Die Unterschriften müssen innert 100 Tagen nach Veröffentlichung des Initiativbegehrens im Amtsblatt gesammelt werden.[^47]
 
 ### 3. Gültigkeit
 
@@ -995,7 +1009,7 @@ Stellt der Grosse Rat der Volksinitiative auf Teilrevision einen eigenen Gegenvo
 
 <sup>1</sup> Bei einer Totalrevision muss die beauftragte Behörde innert fünf Jahren nach der Veröffentlichung des Ergebnisses der Vorabstimmung im Amtsblatt die Vorlage ausarbeiten.
 
-<sup>2</sup> Bei einer Teilrevision muss der Grosse Rat innert 18 Monaten nach der Veröffentlichung des Zustandekommens der Volksinitiative im Amtsblatt oder nach der Vorlage der Botschaft durch den Staatsrat die Beratungen abschliessen.[^47]
+<sup>2</sup> Bei einer Teilrevision muss der Grosse Rat innert 18 Monaten nach der Veröffentlichung des Zustandekommens der Volksinitiative im Amtsblatt oder nach der Vorlage der Botschaft durch den Staatsrat die Beratungen abschliessen.[^48]
 
 ## Abstimmung
 
@@ -1047,11 +1061,11 @@ Behörden und Behördenmitglieder bleiben bis zum Ablauf der Amtszeit nach bishe
 
 ## Übergangsbestimmung zu Art. 9a
 
-###### Art. 96[^48]
+###### Art. 96[^49]
 
 Artikel 9*a* tritt gleichzeitig mit dem Ausführungsgesetz in Kraft.
 
-# Übergangsbestimmung[^49]
+# Übergangsbestimmung[^50]
 
 Die Anpassungen der Erlasse infolge der Änderung der Artikel 13 Absatz 3 und 14 Absatz 1 Buchstabe a der Verfassung treten spätestens am 1. Januar 2016 in Kraft.
 
@@ -1128,6 +1142,8 @@ Beamte (Bedienstete)
 
 **Begnadigung** 59<sup>o</sup>
 
+**Behinderung** 13*a*
+
 Behörden
 
 - [tab] – Auftrag an die Behörden 50
@@ -1184,6 +1200,8 @@ Diskriminierung
 
 **Einbürgerung** s. Bürgerrecht
 
+**Eingliederung** 13*a*
+
 **Ernährung** 14<sup>n</sup>
 
 **Familie** 14<sup>f</sup>
@@ -1202,6 +1220,8 @@ Garantie
 - [tab] – der Individual- uns Sozialrechte 4, 8
 - [tab] – des Stimmgeheimnisses 31
 - [tab] – prozessuale –n 10
+
+**Gebärdensprache** 13*a*
 
 Gemeinde(n)
 
@@ -1562,44 +1582,45 @@ Wahlverfahren
 [^6]: Angenommen in der Volksabstimmung vom 9. Febr. 2020, in Kraft seit 28. Febr. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 4, 1414).
 [^7]: Angenommen in der Volksabstimmung vom 22. Sept. 2013, in Kraft seit 1. Juli 2016. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
 [^8]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Sept. 2015. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 3, 1499). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^9]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Sept. 2015. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 3, 1499). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^10]: Angenommen an der Volksabstimmung vom 13. Juni 2021, in Kraft seit 1. Okt. 2021. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 4 Abs. 1, 1203).
-[^11]: Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2; 2017 5849).
-[^12]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Nov. 2017. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 4, 3725).
-[^13]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
+[^9]: Angenommen in der Volksabstimmung vom 30. Okt. 2022, in Kraft seit 1. Jan. 2023. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 6, 1495).
+[^10]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Sept. 2015. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 3, 1499). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^11]: Angenommen an der Volksabstimmung vom 13. Juni 2021, in Kraft seit 1. Okt. 2021. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 4 Abs. 1, 1203).
+[^12]: Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2; 2017 5849).
+[^13]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Nov. 2017. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 4, 3725).
 [^14]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
 [^15]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
-[^16]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
-[^17]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
-[^18]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 15. März 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
-[^19]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juli 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
-[^20]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
-[^21]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
-[^22]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
-[^23]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 15. März 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
-[^24]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 1. April 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
+[^16]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
+[^17]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
+[^18]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
+[^19]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 15. März 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
+[^20]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juli 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
+[^21]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
+[^22]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
+[^23]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
+[^24]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 15. März 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
 [^25]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 1. April 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
-[^26]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 15. März 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
-[^27]: Angenommen an der Volksabstimmung vom 26. Sept. 2021, in Kraft seit 18. Febr. 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 4 Abs. 2, 1203).
-[^28]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
+[^26]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 1. April 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
+[^27]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 15. März 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
+[^28]: Angenommen an der Volksabstimmung vom 26. Sept. 2021, in Kraft seit 18. Febr. 2022. Gewährleistungsbeschluss vom 22. Sept. 2022 (BBl 2022 2471 Art. 4 Abs. 2, 1203).
 [^29]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
 [^30]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
-[^31]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2018 33 Art. 2; 2017 5849).
-[^32]: Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2; 2017 5849).
+[^31]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 4. Febr. 2011. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
+[^32]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2018 33 Art. 2; 2017 5849).
 [^33]: Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2; 2017 5849).
 [^34]: Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2; 2017 5849).
 [^35]: Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2; 2017 5849).
-[^36]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
-[^37]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
-[^38]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
-[^39]: Aufgehoben in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
-[^40]: Aufgehoben in der Volksabstimmung vom 25. Sept. 2005, mit Wirkung seit 14. Juli 2006. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
-[^41]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 1. Jan. 2006. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
-[^42]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 15. März 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
+[^36]: Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 1. April 2018. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 2; 2017 5849).
+[^37]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
+[^38]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
+[^39]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
+[^40]: Aufgehoben in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2015. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
+[^41]: Aufgehoben in der Volksabstimmung vom 25. Sept. 2005, mit Wirkung seit 14. Juli 2006. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
+[^42]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 1. Jan. 2006. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
 [^43]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 15. März 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
-[^44]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
-[^45]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 15. März 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
+[^44]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 15. März 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
+[^45]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
 [^46]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 15. März 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
-[^47]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
-[^48]: Angenommen in der Volksabstimmung vom 22. Sept. 2013, in Kraft seit 1. Juli 2016. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
-[^49]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Sept. 2015. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 3, 1499).
+[^47]: Angenommen in der Volksabstimmung vom 10. Febr. 2019, in Kraft seit 15. März 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 2, 147).
+[^48]: Angenommen in der Volksabstimmung vom 25. Sept. 2005, in Kraft seit 25. Sept. 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 5, 2813).
+[^49]: Angenommen in der Volksabstimmung vom 22. Sept. 2013, in Kraft seit 1. Juli 2016. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 8; 2014 9091).
+[^50]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Sept. 2015. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 3, 1499).
