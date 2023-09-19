@@ -4,8 +4,8 @@ sr: "131.227"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga"
 title: "Costituzione del Cantone di Argovia, del 25 giugno 1980"
 lang: "it"
-version: "2021-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20210921/it/xml/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20210921-it-xml-3.xml"
+version: "2023-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20230920/it/xml/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20230920-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione <br>del Cantone di Argovia
 
-del 25 giugno 1980 (Stato 21 settembre 2021)[^2]
+del 25 giugno 1980 (Stato 20 settembre 2023)[^2]
 
 Il Popolo argoviese,
 
@@ -536,37 +536,39 @@ La votazione popolare su nuove spese concernenti costruzioni o sussidi di costru
 
 <sup>2</sup> Le autorità sono organizzate secondo il principio della divisione dei poteri.
 
-###### § 69 Eleggibilità, incompatibilità e astensione
+###### § 69 Eleggibilità, incompatibilità, astensione e destituzione[^35]
 
-<sup>1</sup> Sono eleggibili al Gran Consiglio, al Consiglio di Stato, nei tribunali e alle cariche istituite dalla presente Costituzione gli aventi diritto di voto nel Cantone. La legge determina le eccezioni applicabili ai tribunali.[^35]
+<sup>1</sup> Sono eleggibili al Gran Consiglio, al Consiglio di Stato, nei tribunali e alle cariche istituite dalla presente Costituzione gli aventi diritto di voto nel Cantone. La legge determina le eccezioni applicabili ai tribunali.[^36]
 
 <sup>2</sup> Per le cariche che richiedono conoscenze speciali possono essere previste condizioni di eleggibilità supplementari.
 
-<sup>3</sup> Nessuno può essere simultaneamente membro del Gran Consiglio e del Consiglio di Stato, né membro di una di queste autorità e del Tribunale cantonale o del Tribunale della magistratura. Ulteriori incompatibilità sono stabilite dalla legge.[^36]
+<sup>3</sup> Nessuno può essere simultaneamente membro del Gran Consiglio e del Consiglio di Stato, né membro di una di queste autorità e del Tribunale cantonale o del Tribunale della magistratura. Ulteriori incompatibilità sono stabilite dalla legge.[^37]
 
 <sup>4</sup> Chi si trova in un rapporto di servizio di diritto pubblico sottostante al diritto cantonale non può far parte del Gran Consiglio. Le eccezioni compatibili con il principio della divisione dei poteri sono determinate dalla legge.
 
 <sup>5</sup> I membri delle autorità e i funzionari devono astenersi negli affari che li concernono direttamente.
 
-###### § 70 Periodo amministrativo e rapporti d’impiego[^37]
+<sup>6</sup> La legge disciplina la sospensione e la destituzione dei membri delle autorità.[^38]
+
+###### § 70 Periodo amministrativo e rapporti d’impiego[^39]
 
 <sup>1</sup> La durata delle funzioni delle autorità è di quattro anni.
 
-<sup>2</sup> Tenuto conto del § 61 della presente Costituzione, la legge determina i collaboratori eletti per un periodo amministrativo e quelli assunti su base contrattuale.[^38]
+<sup>2</sup> Tenuto conto del § 61 della presente Costituzione, la legge determina i collaboratori eletti per un periodo amministrativo e quelli assunti su base contrattuale.[^40]
 
 ###### § 71 Sede ufficiale
 
 La sede del Gran Consiglio, del Consiglio di Stato e del Tribunale cantonale è Aarau.
 
-###### § 71a[^39] Lingua ufficiale
+###### § 71a[^41] Lingua ufficiale
 
 La lingua ufficiale è il tedesco. Le autorità e gli uffici possono comunicare anche in altre lingue nazionali o in inglese se non ne derivano svantaggi per altri partecipanti al procedimento.
 
 ###### § 72 Pubblicità
 
-<sup>1</sup> Ognuno ha diritto di consultare gli incartamenti ufficiali.[^40]
+<sup>1</sup> Ognuno ha diritto di consultare gli incartamenti ufficiali.[^42]
 
-<sup>2</sup> Le deliberazioni del Gran Consiglio e dei tribunali sono pubbliche.[^41]
+<sup>2</sup> Le deliberazioni del Gran Consiglio e dei tribunali sono pubbliche.[^43]
 
 <sup>3</sup> La legge determina le eccezioni che si impongono a tutela di interessi pubblici e privati.
 
@@ -582,43 +584,45 @@ Prima di entrare in funzione, i membri delle autorità e i funzionari s’impegn
 
 ###### § 75 Responsabilità
 
-<sup>1</sup> Il Cantone e i Comuni rispondono dei danni causati illecitamente a terzi dalle loro autorità o dai loro funzionari o altri collaboratori nell’esercizio della loro attività ufficiale. Rispondono parimenti dei danni causati lecitamente se singoli ne risultano gravemente lesi e non si può ragionevolmente pretendere ch’essi abbiano a sopportare il danno da sé. La legge può prevedere eccezioni e disciplina l’esercizio della pretesa di risarcimento.[^42]
+<sup>1</sup> Il Cantone e i Comuni rispondono dei danni causati illecitamente a terzi dalle loro autorità o dai loro funzionari o altri collaboratori nell’esercizio della loro attività ufficiale. Rispondono parimenti dei danni causati lecitamente se singoli ne risultano gravemente lesi e non si può ragionevolmente pretendere ch’essi abbiano a sopportare il danno da sé. La legge può prevedere eccezioni e disciplina l’esercizio della pretesa di risarcimento.[^44]
 
-<sup>2</sup> Le organizzazioni o persone incaricate di compiti pubblici rispondono con il proprio patrimonio del danno da esse causato illecitamente; se questo patrimonio non basta alla copertura del danno, l’ente pubblico che ha affidato loro il mandato risponde per lo scoperto. La legge può prevedere eccezioni e disciplina l’esercizio della pretesa di risarcimento.[^43]
+<sup>2</sup> Le organizzazioni o persone incaricate di compiti pubblici rispondono con il proprio patrimonio del danno da esse causato illecitamente; se questo patrimonio non basta alla copertura del danno, l’ente pubblico che ha affidato loro il mandato risponde per lo scoperto. La legge può prevedere eccezioni e disciplina l’esercizio della pretesa di risarcimento.[^45]
 
-<sup>3</sup> La legge disciplina il regresso del Cantone e dei Comuni nei confronti di chi ha causato il danno ai sensi dei capoversi 1 e 2.[^44]
+<sup>3</sup> La legge disciplina il regresso del Cantone e dei Comuni nei confronti di chi ha causato il danno ai sensi dei capoversi 1 e 2.[^46]
 
 <sup>4</sup> I membri del Gran Consiglio non possono essere tenuti a rispondere in giudizio di quanto da essi dichiarato in Gran Consiglio e nelle sue commissioni. Il Gran Consiglio può tuttavia levare tale immunità nei casi di abuso manifesto.
 
 ## B. Gran Consiglio
 
-###### § 76 1. Statuto e composizione
+###### § 76 1. Statuto, composizione e supplenza[^47]
 
 <sup>1</sup> Il Gran Consiglio è l’autorità legislativa e la suprema autorità di vigilanza del Cantone.
 
-<sup>2</sup> Esso si compone di 140 membri.[^45]
+<sup>2</sup> Esso si compone di 140 membri.[^48]
+
+<sup>3</sup> La legge disciplina la supplenza dei membri impediti a lungo termine.[^49]
 
 ###### § 77 2. Elezione
 
 <sup>1</sup> Il Gran Consiglio è eletto dal Popolo secondo il sistema proporzionale.
 
-<sup>2</sup> I circondari elettorali sono i distretti. I seggi sono assegnati ai gruppi politici in funzione della rispettiva forza elettorale nel Cantone.[^46]
+<sup>2</sup> I circondari elettorali sono i distretti. I seggi sono assegnati ai gruppi politici in funzione della rispettiva forza elettorale nel Cantone.[^50]
 
-<sup>3</sup> I mandati sono ripartiti tra i circondari elettorali proporzionalmente alla popolazione residente.[^47]
+<sup>3</sup> I mandati sono ripartiti tra i circondari elettorali proporzionalmente alla popolazione residente.[^51]
 
 ###### § 78 3. Competenze del Gran Consiglio<br>a) Attività normativa
 
-<sup>1</sup> Il Gran Consiglio emana sotto forma di legge tutte le norme importanti, segnatamente quelle che definiscono i diritti e i doveri dei cittadini o le linee fondamentali dell’organizzazione del Cantone e dei Comuni. Esso disciplina mediante legge l’esecuzione del diritto federale, eccetto che il diritto federale, la presente Costituzione o una legge disponga altrimenti.[^48]
+<sup>1</sup> Il Gran Consiglio emana sotto forma di legge tutte le norme importanti, segnatamente quelle che definiscono i diritti e i doveri dei cittadini o le linee fondamentali dell’organizzazione del Cantone e dei Comuni. Esso disciplina mediante legge l’esecuzione del diritto federale, eccetto che il diritto federale, la presente Costituzione o una legge disponga altrimenti.[^52]
 
 <sup>2</sup> Il Gran Consiglio può emanare decreti d’esecuzione per quanto le leggi lo autorizzino espressamente. Tali decreti non sottostanno al voto del Popolo.
 
 <sup>3</sup> Le leggi devono essere oggetto di duplice lettura.
 
-<sup>4</sup> Le leggi la cui entrata in vigore non possa essere ritardata possono essere messe immediatamente in vigore se la maggioranza assoluta di tutti i membri del Gran Consiglio lo decide. Queste leggi sottostanno poi al voto del Popolo conformemente ai §§ 62 capoverso 1 lettera b o 63 capoverso 1 lettera a della presente Costituzione.[^49]
+<sup>4</sup> Le leggi la cui entrata in vigore non possa essere ritardata possono essere messe immediatamente in vigore se la maggioranza assoluta di tutti i membri del Gran Consiglio lo decide. Queste leggi sottostanno poi al voto del Popolo conformemente ai §§ 62 capoverso 1 lettera b o 63 capoverso 1 lettera a della presente Costituzione.[^53]
 
-<sup>5</sup> La legge può prevedere l’applicabilità di disposizioni d’esecuzione private. Essa disciplina le condizioni e i limiti di tale applicabilità.[^50]
+<sup>5</sup> La legge può prevedere l’applicabilità di disposizioni d’esecuzione private. Essa disciplina le condizioni e i limiti di tale applicabilità.[^54]
 
-###### § 79[^51] b) Pianificazione
+###### § 79[^55] b) Pianificazione
 
 <sup>1</sup> Il Gran Consiglio approva i piani delle attività dello Stato designati dalla legge.
 
@@ -628,9 +632,9 @@ Prima di entrare in funzione, i membri delle autorità e i funzionari s’impegn
 
 Il Gran Consiglio esercita l’alta vigilanza su tutte le autorità e su tutti gli organi che svolgono compiti cantonali.
 
-###### § 81 d) Adozione del bilancio di previsione e rapporto[^52]
+###### § 81 d) Adozione del bilancio di previsione e rapporto[^56]
 
-<sup>1</sup> Il Gran Consiglio adotta il bilancio di previsione e approva il rapporto di gestione con il consuntivo annuale.[^53]
+<sup>1</sup> Il Gran Consiglio adotta il bilancio di previsione e approva il rapporto di gestione con il consuntivo annuale.[^57]
 
 <sup>2</sup> Fatte salve le competenze del Popolo, esso decide circa nuove spese e circa il ricorso a capitali di terzi.
 
@@ -641,20 +645,20 @@ Il Gran Consiglio esercita l’alta vigilanza su tutte le autorità e su tutti g
 Il Gran Consiglio:
 
 - a. approva i trattati internazionali e intercantonali, salvo che per la loro conclusione definitiva la legge dichiari competente il Consiglio di Stato;
-- b. esercita i diritti di partecipazione confederale che la Costituzione federale[^54] conferisce ai Cantoni (art. 86, 89, 89<sup>bis</sup>e 93[^55]);
+- b. esercita i diritti di partecipazione confederale che la Costituzione federale[^58] conferisce ai Cantoni (art. 86, 89, 89<sup>bis</sup>e 93[^59]);
 - c. può pronunciarsi sulle risposte alle consultazioni che il Consiglio di Stato intende inviare alle autorità federali;
 - d. decide i conflitti di competenza tra autorità cantonali;
 - e. stabilisce le retribuzioni, le pensioni, i trattamenti di quiescenza e le eventuali rendite d’invalidità e per superstiti versati dal Cantone;
 - f. fissa gli emolumenti spettanti al Cantone e ai suoi istituti, salvo che la legge disponga altrimenti;
 - g. emana i piani cantonali di obbligatorietà generale concernenti l’utilizzazione del territorio;
-- h.[^56]
+- h.[^60]
   elegge:
   - 1. i presidenti e i membri dei tribunali competenti per l’intero territorio cantonale, eccettuati il giudice dei provvedimenti coercitivi e l’autorità di conciliazione in materia di parità dei sessi,
   - 2. il vicepresidente del Tribunale cantonale,
   - 3. i membri della Direzione della magistratura aventi diritto di voto;
 - i. conferisce la cittadinanza cantonale agli stranieri;
 - k. esercita il diritto di grazia;
-- l[^57]. disciplina gli appalti pubblici mediante decreto.
+- l[^61]. disciplina gli appalti pubblici mediante decreto.
 
 <sup>2</sup> La legge può attribuire al Gran Consiglio ulteriori competenze, sempre che non siano di natura normativa.
 
@@ -662,7 +666,7 @@ Il Gran Consiglio:
 
 ###### § 83 4. Procedura interna <br>a) Presidenza
 
-La presidenza del Gran Consiglio consta di un presidente e di due vicepresidenti. Il presidente e i due vicepresidenti sono eletti per la durata di un anno.[^58]
+La presidenza del Gran Consiglio consta di un presidente e di due vicepresidenti. Il presidente e i due vicepresidenti sono eletti per la durata di un anno.[^62]
 
 ###### § 84 b) Commissioni e gruppi parlamentari
 
@@ -672,13 +676,13 @@ La presidenza del Gran Consiglio consta di un presidente e di due vicepresidenti
 
 <sup>3</sup> I membri del Gran Consiglio possono formare gruppi. Ai gruppi sono versati sussidi.
 
-###### § 85[^59] c) Diritto di proporre nuovi oggetti
+###### § 85[^63] c) Diritto di proporre nuovi oggetti
 
 I membri del Gran Consiglio, i gruppi parlamentari, le commissioni permanenti del Gran Consiglio, il Consiglio di Stato e la Direzione della magistratura hanno il diritto di sottoporre nuovi oggetti al Gran Consiglio per deliberazione.
 
 ###### § 86 5. Norme organizzative
 
-<sup>1</sup> Per quanto la presente Costituzione non disponga altrimenti, le linee fondamentali dell’organizzazione del Gran Consiglio e dei rapporti tra il Gran Consiglio e il Consiglio di Stato o la Direzione della magistratura sono disciplinate dalla legge.[^60]
+<sup>1</sup> Per quanto la presente Costituzione non disponga altrimenti, le linee fondamentali dell’organizzazione del Gran Consiglio e dei rapporti tra il Gran Consiglio e il Consiglio di Stato o la Direzione della magistratura sono disciplinate dalla legge.[^64]
 
 <sup>2</sup> Il Gran Consiglio disciplina in un regolamento interno le altre disposizioni relative alla gestione degli affari parlamentari.
 
@@ -716,11 +720,11 @@ I membri del Gran Consiglio, i gruppi parlamentari, le commissioni permanenti de
 
 <sup>2</sup> Esso provvede affinché l’attività dell’amministrazione sia conforme al diritto ed efficace e, nei limiti della Costituzione e della legge, fa in modo che l’amministrazione sia organizzata in modo appropriato.
 
-<sup>3</sup> Nei limiti dei fondi disponibili per i settori gestionali del Gran Consiglio, stabilisce i fondi occorrenti per i settori gestionali che gli sono attribuiti.[^61]
+<sup>3</sup> Nei limiti dei fondi disponibili per i settori gestionali del Gran Consiglio, stabilisce i fondi occorrenti per i settori gestionali che gli sono attribuiti.[^65]
 
-<sup>4</sup> Il Consiglio di Stato decide sui ricorsi amministrativi deferitigli in virtù della legge.[^62]
+<sup>4</sup> Il Consiglio di Stato decide sui ricorsi amministrativi deferitigli in virtù della legge.[^66]
 
-<sup>5</sup> Esso non dà attuazione agli atti normativi che contraddicano al diritto federale, al diritto costituzionale cantonale o alle leggi cantonali.[^63]
+<sup>5</sup> Esso non dà attuazione agli atti normativi che contraddicano al diritto federale, al diritto costituzionale cantonale o alle leggi cantonali.[^67]
 
 ###### § 91 c) Attività normativa
 
@@ -733,7 +737,7 @@ I membri del Gran Consiglio, i gruppi parlamentari, le commissioni permanenti de
 Il Consiglio di Stato può emanare le disposizioni necessarie all’esecuzione del diritto federale:
 
 - a. laddove il diritto federale determini il contenuto delle disposizioni d’esecuzione ai sensi del capoverso 2;
-- b. negli altri casi, quando vi è urgenza; le disposizioni di tali ordinanze decadono il più tardi due anni dopo essere entrate in vigore.[^64]
+- b. negli altri casi, quando vi è urgenza; le disposizioni di tali ordinanze decadono il più tardi due anni dopo essere entrate in vigore.[^68]
 
 <sup>3</sup> Il Consiglio di Stato emana le ordinanze richieste da trattati internazionali e intercantonali, eccetto che siano necessarie leggi cantonali.
 
@@ -773,15 +777,15 @@ Il Consiglio di Stato può emanare le disposizioni necessarie all’esecuzione d
 
 <sup>2</sup> Essi sono tenuti a non dare attuazione agli atti normativi che contraddicano al diritto federale, al diritto costituzionale cantonale o alle leggi cantonali.
 
-###### § 96 2. Amministrazione della giustizia[^65]
+###### § 96 2. Amministrazione della giustizia[^69]
 
-<sup>1</sup> L’amministrazione della giustizia è di competenza dei tribunali. Ferma restando la competenza di altre autorità, la Direzione della magistratura pianifica l’attività dei tribunali, stabilisce l’importo dei fondi loro assegnati ed esercita la vigilanza. Rappresenta i tribunali nei rapporti con altre autorità.[^66]
+<sup>1</sup> L’amministrazione della giustizia è di competenza dei tribunali. Ferma restando la competenza di altre autorità, la Direzione della magistratura pianifica l’attività dei tribunali, stabilisce l’importo dei fondi loro assegnati ed esercita la vigilanza. Rappresenta i tribunali nei rapporti con altre autorità.[^70]
 
 <sup>2</sup> Non più di due membri del Tribunale cantonale possono far parte dell’Assemblea federale.
 
 ###### § 97 3. Organizzazione giudiziaria e diritto processuale <br>a) In genere
 
-<sup>1</sup> I tribunali sono strutturati in modo chiaro e semplice nella legge. Occorre assicurare che la giustizia sia amministrata in modo affidabile e con celerità.[^67]
+<sup>1</sup> I tribunali sono strutturati in modo chiaro e semplice nella legge. Occorre assicurare che la giustizia sia amministrata in modo affidabile e con celerità.[^71]
 
 <sup>2</sup> Il Cantone provvede affinché vi siano uffici d’informazioni giuridiche gratuite.
 
@@ -789,7 +793,7 @@ Il Consiglio di Stato può emanare le disposizioni necessarie all’esecuzione d
 
 <sup>4</sup> La giurisdizione arbitrale è riconosciuta nelle controversie in materia patrimoniale. I lodi possono essere impugnati dinanzi a tribunali statali nella misura prevista dalla legge.
 
-<sup>5</sup> La Direzione della magistratura può emanare un regolamento sull’organizzazione interna dei tribunali. La legge o un decreto determina lo scopo e i principi contenutistici cui si impronta il regolamento.[^68]
+<sup>5</sup> La Direzione della magistratura può emanare un regolamento sull’organizzazione interna dei tribunali. La legge o un decreto determina lo scopo e i principi contenutistici cui si impronta il regolamento.[^72]
 
 ###### § 98 b) Tribunali civili
 
@@ -797,13 +801,13 @@ Il Consiglio di Stato può emanare le disposizioni necessarie all’esecuzione d
 
 La giurisdizione civile è esercitata da:
 
-- a[^69]. le autorità di conciliazione;
+- a[^73]. le autorità di conciliazione;
 - b. i presidenti dei tribunali distrettuali;
 - c. i tribunali distrettuali;
-- c<sup>bis</sup>[^70]. i giudici unici del Tribunale cantonale;
+- c<sup>bis</sup>[^74]. i giudici unici del Tribunale cantonale;
 - d. il Tribunale cantonale.
 
-<sup>2</sup> Le controversie in materia di diritto del lavoro, di diritto commerciale, di diritto di locazione e di diritto assicurativo possono essere attribuite a tribunali speciali.[^71]
+<sup>2</sup> Le controversie in materia di diritto del lavoro, di diritto commerciale, di diritto di locazione e di diritto assicurativo possono essere attribuite a tribunali speciali.[^75]
 
 ###### § 99 c) Tribunali penali
 
@@ -811,17 +815,17 @@ La giurisdizione civile è esercitata da:
 
 La giurisdizione penale è esercitata da:
 
-- a.[^72] il giudice dei provvedimenti coercitivi;
-- a<sup>bis</sup>.[^73] i presidenti dei tribunali distrettuali;
+- a.[^76] il giudice dei provvedimenti coercitivi;
+- a<sup>bis</sup>.[^77] i presidenti dei tribunali distrettuali;
 - b. i tribunali distrettuali;
-- c.[^74] ...
+- c.[^78] ...
 - d. il Tribunale cantonale.
 
 <sup>2</sup> La legge può autorizzare uffici amministrativi cantonali e autorità comunali a infliggere multe di lieve entità.
 
-<sup>3</sup> La legge può altresì conferire alle autorità fiscali e ai tribunali amministrativi la competenza d’infliggere le multe di diritto penale fiscale previste dal diritto federale per violazione degli obblighi procedurali e per sottrazione d’imposta.[^75]
+<sup>3</sup> La legge può altresì conferire alle autorità fiscali e ai tribunali amministrativi la competenza d’infliggere le multe di diritto penale fiscale previste dal diritto federale per violazione degli obblighi procedurali e per sottrazione d’imposta.[^79]
 
-###### § 100[^76] d) Tribunali amministrativi
+###### § 100[^80] d) Tribunali amministrativi
 
 <sup>1</sup>
 
@@ -845,7 +849,7 @@ La legge può istituire l’Ufficio del difensore civico cantonale.
 
 ## A. Distretti
 
-###### § 102[^77] Statuto e compiti
+###### § 102[^81] Statuto e compiti
 
 I distretti sono organizzazioni territoriali decentralizzate del Cantone, incaricate di compiti dell’amministrazione cantonale e della giustizia, nonché delle elezioni. Vi sono tribunali distrettuali.
 
@@ -853,7 +857,7 @@ I distretti sono organizzazioni territoriali decentralizzate del Cantone, incari
 
 <sup>1</sup> Il Cantone comprende i distretti di Aarau, Baden, Bremgarten, Brugg, Kulm, Laufenburg, Lenzburg, Muri, Rheinfelden, Zofingen e Zurzach.
 
-<sup>2</sup> L’assegnazione dei Comuni ai distretti e le modifiche di confine sono decise con decreto dopo aver sentito i Comuni coinvolti. Se un Comune contesta l’assegnazione, la decisione del Gran Consiglio è sottoposta a referendum facoltativo.[^78]
+<sup>2</sup> L’assegnazione dei Comuni ai distretti e le modifiche di confine sono decise con decreto dopo aver sentito i Comuni coinvolti. Se un Comune contesta l’assegnazione, la decisione del Gran Consiglio è sottoposta a referendum facoltativo.[^82]
 
 ## B. Comuni
 
@@ -883,9 +887,9 @@ I distretti sono organizzazioni territoriali decentralizzate del Cantone, incari
 
 <sup>2</sup> I Comuni determinano la loro organizzazione in un regolamento comunale, nei limiti fissati dalla Costituzione e dalla legge.
 
-###### § 108 Collaborazione intercomunale; aggregazioni[^79]
+###### § 108 Collaborazione intercomunale; aggregazioni[^83]
 
-<sup>1</sup> Il Cantone promuove e disciplina la collaborazione intercomunale. Può sostenere l’aggregazione di Comuni.[^80]
+<sup>1</sup> Il Cantone promuove e disciplina la collaborazione intercomunale. Può sostenere l’aggregazione di Comuni.[^84]
 
 <sup>2</sup> Al fine di svolgere determinati compiti, più Comuni possono associarsi in consorzi. L’organizzazione consortile è disciplinata in uno statuto sottostante all’approvazione del Consiglio di Stato.
 
@@ -1029,11 +1033,11 @@ La Costituzione riveduta è sottoposta al voto del Popolo.
 
 ###### § 126 Entrata in vigore
 
-<sup>1</sup> La presente Costituzione entra in vigore il 1° gennaio dell’anno successivo a quello in cui l’Assemblea federale le avrà conferito la garanzia federale.[^81]
+<sup>1</sup> La presente Costituzione entra in vigore il 1° gennaio dell’anno successivo a quello in cui l’Assemblea federale le avrà conferito la garanzia federale.[^85]
 
-<sup>2</sup> A tale data sarà abrogata la Costituzione del Cantone di Argovia del 23 aprile 1885[^82].
+<sup>2</sup> A tale data sarà abrogata la Costituzione del Cantone di Argovia del 23 aprile 1885[^86].
 
-###### § 126a[^83] Designazioni di persone e funzioni
+###### § 126a[^87] Designazioni di persone e funzioni
 
 Nella presente Costituzione, le designazioni di persone e funzioni si riferiscono ai due sessi.
 
@@ -1051,7 +1055,7 @@ Le disposizioni del diritto anteriore che contraddicano alla presente Costituzio
 
 <sup>4</sup> Il § 82 capoverso 3 della presente Costituzione si applica anche in caso di modifica dei trattati internazionali e intercantonali attualmente in vigore.
 
-<sup>5</sup> Le proposte sottoposte al Gran Consiglio di emanare disposizioni legali o prendere decisioni secondo il § 63 della presente Costituzione sono trattate secondo il diritto anteriore se ancora pendenti dinanzi al Gran Consiglio al momento dell’entrata in vigore della modifica costituzionale del 18 dicembre 2001.[^84]
+<sup>5</sup> Le proposte sottoposte al Gran Consiglio di emanare disposizioni legali o prendere decisioni secondo il § 63 della presente Costituzione sono trattate secondo il diritto anteriore se ancora pendenti dinanzi al Gran Consiglio al momento dell’entrata in vigore della modifica costituzionale del 18 dicembre 2001.[^88]
 
 ###### § 129 Termini transitori per competenze conferite alle autorità
 
@@ -1073,7 +1077,7 @@ Per quanto concerne il diritto di chiedere votazioni popolari facoltative ai sen
 
 - a. il termine di referendum è di 90 giorni dalla pubblicazione ufficiale degli atti normativi o delle decisioni sottoposti a referendum facoltativo;
 - b. l’adesione alla domanda di referendum si esprime con la firma individuale su apposite liste;
-- c. ogni lista di firme deve indicare l’atto normativo o la decisione sottoposti a referendum, la data di adozione da parte del Gran Consiglio e il Comune politico del firmatario avente diritto di voto, nonché menzionare che chiunque altera il numero delle firme a sostegno della domanda di referendum si rende punibile (art. 282 CP[^85]);
+- c. ogni lista di firme deve indicare l’atto normativo o la decisione sottoposti a referendum, la data di adozione da parte del Gran Consiglio e il Comune politico del firmatario avente diritto di voto, nonché menzionare che chiunque altera il numero delle firme a sostegno della domanda di referendum si rende punibile (art. 282 CP[^89]);
 - d. l’avente diritto di voto deve apporre di proprio pugno e leggibilmente il proprio nome sulla lista e dare tutte le indicazioni che consentano di identificare la sua identità, quali prenomi, anno di nascita e indirizzo. Può firmare una sola volta la stessa domanda di referendum;
 - e. le liste delle firme devono essere inviate tempestivamente, prima della scadenza del termine di referendum, alla cancelleria del Comune politico dove i firmatari hanno diritto di voto. Il segretario comunale attesta gratuitamente il diritto di voto dei firmatari aventi diritto di voto nel Comune, dopo di che, senza indugio, rinvia le liste ai mittenti;
 - f. l’attestazione del diritto di voto deve indicare in tutte lettere o in cifre il numero delle firme attestate, dev’essere datata, firmata di proprio pugno dal segretario comunale e munita del timbro dell’attestatore;
@@ -1081,15 +1085,15 @@ Per quanto concerne il diritto di chiedere votazioni popolari facoltative ai sen
 - h. la domanda di referendum dev’essere depositata alla Cancelleria dello Stato entro il termine di referendum;
 - i. la Cancelleria dello Stato può far rimediare ai difetti dell’attestazione prima e dopo la scadenza del termine di referendum, se la riuscita formale del referendum ne dipende;
 - k. sono nulle le firme che figurano su liste che non soddisfanno alle esigenze menzionate o che sono state depositate dopo la scadenza del termine di referendum, nonché quelle di persone il cui diritto di voto non è stato attestato o riguardo alle quali l’attestazione risulta nulla o accordata a torto;
-- 1. scaduto il termine di referendum, il Consiglio di Stato accerta se il referendum è formalmente riuscito e pubblica la relativa decisione nel Foglio ufficiale del Cantone di Argovia, indicando il numero delle firme valide e quello delle firme nulle.
+- l. scaduto il termine di referendum, il Consiglio di Stato accerta se il referendum è formalmente riuscito e pubblica la relativa decisione nel Foglio ufficiale del Cantone di Argovia, indicando il numero delle firme valide e quello delle firme nulle.
 
 ###### § 132 Disposizioni transitorie diverse
 
-<sup>1</sup> a <sup>3</sup> ...[^86]
+<sup>1</sup> a <sup>3</sup> ...[^90]
 
-<sup>4</sup> Il periodo amministrativo dei membri delle autorità di cui al § 61 cpv. 1 lett. a, c, e ed f, dei giudici specializzati dei tribunali distrettuali e dei consiglieri scolastici, che inizia nel 2013, dura fino al 31 dicembre 2016. Il periodo amministrativo successivo inizia il 1° gennaio 2017 e dura quattro anni.[^87]
+<sup>4</sup> Il periodo amministrativo dei membri delle autorità di cui al § 61 cpv. 1 lett. a, c, e ed f, dei giudici specializzati dei tribunali distrettuali e dei consiglieri scolastici, che inizia nel 2013, dura fino al 31 dicembre 2016. Il periodo amministrativo successivo inizia il 1° gennaio 2017 e dura quattro anni.[^91]
 
-<sup>5</sup> Il periodo amministrativo delle autorità e dei collaboratori del Cantone eletti dal Gran Consiglio, che inizia nel 2013, dura fino al 31 dicembre 2018. Il periodo amministrativo successivo inizia il 1° gennaio 2019 e dura quattro anni.[^88]
+<sup>5</sup> Il periodo amministrativo delle autorità e dei collaboratori del Cantone eletti dal Gran Consiglio, che inizia nel 2013, dura fino al 31 dicembre 2018. Il periodo amministrativo successivo inizia il 1° gennaio 2019 e dura quattro anni.[^92]
 
 # Indice delle materie
 
@@ -1114,6 +1118,7 @@ Amministrazione 77
 - [tab] – dei beni 113
 - [tab] – della Giustizia 15, 96
   - [tab] – distretti 102
+- [tab] – destituzione 69
 - [tab] – dipartimenti 93
 - [tab] – direzione 90
 - [tab] – diritto alle informazioni 13
@@ -1226,10 +1231,12 @@ Cantone
 
 Cariche pubbliche
 
+- [tab] – destituzione 69
 - [tab] – durata 70, 83
 - [tab] – eleggibilità alle 69
 - [tab] – incompatibilità 69
 - [tab] – richiedenti conoscenze speciali 69
+- [tab] – sospensione 69
 
 **Censura**13
 
@@ -1361,6 +1368,7 @@ Comune (i)
 **Consiglio di Stato** 87 ss
 
 - [tab] – amministrazione cantonale 93
+- [tab] – collegialità 92
 - [tab] – competenze 89 ss
   - [tab] – attività governative 89
   - [tab] – attività normativa 91
@@ -1373,6 +1381,7 @@ Comune (i)
 - [tab] – composizione 87
 - [tab] – consultazioni 66
 - [tab] – deleghe 93
+- [tab] – destituzione 69
 - [tab] – dipartimenti 93
 - [tab] – durata della funzione 71
 - [tab] – eleggibilità al 69
@@ -1386,7 +1395,7 @@ Comune (i)
 - [tab] – organizzazione e regolamentazioni 94
 - [tab] – organo consultivo del 31
 - [tab] – sede ufficiale 71
-- [tab] – collegialità 92
+- [tab] – sospensione 69
 - [tab] – vigilanza 93
 
 **Consorzio**
@@ -2058,57 +2067,61 @@ Voto
 [^32]: Accettata nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
 [^33]: Accettata nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
 [^34]: Accettato nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
-[^35]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
+[^35]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 1° mag. 2024. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 5 cpv. 1, 1495).
 [^36]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
-[^37]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 1° lug. 2002. Garanzia. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 6 4365).
-[^38]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 1° lug. 2002. Garanzia. dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 6 4365).
-[^39]: Accettato nella votazione popolare del 13 giu. 2010, in vigore dal 1° gen. 2011. Garanzia. dell’AF del 29 sett. 2011 (FF 2011 6777 art. 1 n. 7 4015).
-[^40]: Accettato nella votazione popolare dell’11 mar. 2007, in vigore dal 1° lug. 2008. Garanzia. dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 9, 2007 6913).
-[^41]: Accettato nella votazione popolare dell’11 mar. 2007, in vigore dal 1° lug. 2008. Garanzia. dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 9, 2007 6913).
-[^42]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 1° mar. 2010. Garanzia. dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 1, 2010 4295).
-[^43]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 1° mar. 2010. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 1, 2010 4295).
+[^37]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
+[^38]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 1° mag. 2024. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 5 cpv. 1, 1495).
+[^39]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 1° lug. 2002. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 6 4365).
+[^40]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 1° lug. 2002. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 6 4365).
+[^41]: Accettato nella votazione popolare del 13 giu. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 sett. 2011 (FF 2011 6777 art. 1 n. 7 4015).
+[^42]: Accettato nella votazione popolare dell’11 mar. 2007, in vigore dal 1° lug. 2008. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 9, 2007 6913).
+[^43]: Accettato nella votazione popolare dell’11 mar. 2007, in vigore dal 1° lug. 2008. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 9, 2007 6913).
 [^44]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 1° mar. 2010. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 1, 2010 4295).
-[^45]: Accettato nella votazione popolare del 18 mag. 2003, in vigore dal 1° set. 2004. Garanzia dell’AF del 10 mar. 2004 (FF 2004 1203 art. 1 n. 5, 2003 7009).
-[^46]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° lug. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 4, 2008 5277).
-[^47]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° lug. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 4, 2008 5277).
-[^48]: Accettato nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
-[^49]: Accettato nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
-[^50]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
-[^51]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
-[^52]: Accettata nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
-[^53]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
-[^54]: RS 101
-[^55]: [CS 1 3; RO 1949 1544, RU 1977 I 807 II 2228]. A queste disp. corrispondono ora gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. del 18 apr. 1999 (RS 101).
-[^56]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
-[^57]: Accettata nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
-[^58]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
-[^59]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
+[^45]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 1° mar. 2010. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 1, 2010 4295).
+[^46]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 1° mar. 2010. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 1, 2010 4295).
+[^47]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 1° gen. 2023. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 5 cpv. 2, 1495).
+[^48]: Accettato nella votazione popolare del 18 mag. 2003, in vigore dal 1° set. 2004. Garanzia dell’AF del 10 mar. 2004 (FF 2004 1203 art. 1 n. 5, 2003 7009).
+[^49]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 1° gen. 2023. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 5 cpv. 2, 1495).
+[^50]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° lug. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 4, 2008 5277).
+[^51]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° lug. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 4, 2008 5277).
+[^52]: Accettato nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
+[^53]: Accettato nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
+[^54]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
+[^55]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
+[^56]: Accettata nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
+[^57]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
+[^58]: RS 101
+[^59]: [CS 1 3; RO 1949 1544, RU 1977 I 807 II 2228]. A queste disp. corrispondono ora gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. del 18 apr. 1999 (RS 101).
 [^60]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
-[^61]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
+[^61]: Accettata nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
 [^62]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
-[^63]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
-[^64]: Accettata nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
-[^65]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
-[^66]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
-[^67]: Accettato nella votazione popolare del 13 giu. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 sett. 2011 (FF 2011 6777 art. 1 n. 7 4015).
-[^68]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
-[^69]: Accettata nella votazione popolare del 13 giu. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 sett. 2011 (FF 2011 6777 art. 1 n. 7 4015).
-[^70]: Accettata nella votazione popolare del 13 giu. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 sett. 2011 (FF 2011 6777 art. 1 n. 7 4015).
+[^63]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
+[^64]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
+[^65]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
+[^66]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
+[^67]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
+[^68]: Accettata nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
+[^69]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
+[^70]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
 [^71]: Accettato nella votazione popolare del 13 giu. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 sett. 2011 (FF 2011 6777 art. 1 n. 7 4015).
-[^72]: Accettata nella votazione popolare del 13 giu. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 sett. 2011 (FF 2011 6777 art. 1 n. 7 4015).
-[^73]: In vigore dal 1° gen. 2003.
-[^74]: Abrogata nella votazione popolare dell’11 mar. 2012, con effetto dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
-[^75]: Accettato nella votazione popolare del 18 apr. 1999, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 5 990).
-[^76]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
-[^77]: Accettato nella votazione popolare del 13 giu. 2010, in vigore dal 1° gen. 2013. Garanzia dell’AF del 29 sett. 2011 (FF 2011 6777 art. 1 n. 7 4015).
-[^78]: Accettata nella votazione popolare del 13 feb. 2011, in vigore dal 1° lug. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 4, 2011 7145).
-[^79]: Accettata nella votazione popolare del 30 nov. 2003, in vigore dal 1° gen. 2004. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
-[^80]: Accettato nella votazione popolare del 30 nov. 2003, in vigore dal 1° gen. 2004. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
-[^81]: Garanzia conferita dall’AF il 15 dic. 1981 (FF 1981 III 1059 art. 1 II 253).
-[^82]: [Raccolta delle leggi del Canton Argovia, AGS 1 1]
-[^83]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
-[^84]: Accettato nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
-[^85]: RS 311.0
-[^86]: Abrogati nella votazione popolare del 27 nov. 2011, con effetto dal 1° gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 3 2012 7501).
-[^87]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
-[^88]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
+[^72]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
+[^73]: Accettata nella votazione popolare del 13 giu. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 sett. 2011 (FF 2011 6777 art. 1 n. 7 4015).
+[^74]: Accettata nella votazione popolare del 13 giu. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 sett. 2011 (FF 2011 6777 art. 1 n. 7 4015).
+[^75]: Accettato nella votazione popolare del 13 giu. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 sett. 2011 (FF 2011 6777 art. 1 n. 7 4015).
+[^76]: Accettata nella votazione popolare del 13 giu. 2010, in vigore dal 1° gen. 2011. Garanzia dell’AF del 29 sett. 2011 (FF 2011 6777 art. 1 n. 7 4015).
+[^77]: In vigore dal 1° gen. 2003.
+[^78]: Abrogata nella votazione popolare dell’11 mar. 2012, con effetto dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
+[^79]: Accettato nella votazione popolare del 18 apr. 1999, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 5 990).
+[^80]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
+[^81]: Accettato nella votazione popolare del 13 giu. 2010, in vigore dal 1° gen. 2013. Garanzia dell’AF del 29 sett. 2011 (FF 2011 6777 art. 1 n. 7 4015).
+[^82]: Accettata nella votazione popolare del 13 feb. 2011, in vigore dal 1° lug. 2011. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 4, 2011 7145).
+[^83]: Accettata nella votazione popolare del 30 nov. 2003, in vigore dal 1° gen. 2004. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
+[^84]: Accettato nella votazione popolare del 30 nov. 2003, in vigore dal 1° gen. 2004. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
+[^85]: Garanzia conferita dall’AF il 15 dic. 1981 (FF 1981 III 1059 art. 1 II 253).
+[^86]: [Raccolta delle leggi del Canton Argovia, AGS 1 1]
+[^87]: Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
+[^88]: Accettato nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
+[^89]: RS 311.0
+[^90]: Abrogati nella votazione popolare del 27 nov. 2011, con effetto dal 1° gen. 2012. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 3 2012 7501).
+[^91]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
+[^92]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
