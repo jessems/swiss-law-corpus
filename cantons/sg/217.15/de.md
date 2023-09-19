@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.15"
 title: "Universitätsstatut"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/219560/de"
+version: "2023-09-20"
+source: "https://www.lexfind.ch/tolv/241408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14898"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 217.15
 
 Universitätsstatut
-vom 25. Oktober 2010 (Stand 1. Mai 2022)
+vom 25. Oktober 2010 (Stand 20. September 2023)
 
 Der Universitätsrat der Universität St.Gallen
 erlässt
@@ -60,7 +60,7 @@ Die Universität St.Gallen ist eine öffentlich-rechtliche Anstalt mit eigener R
 2
 
 sGS 217.11.
-Abgekürzt US. Von der Regierung genehmigt am 23. November 2010; in Vollzug ab 1. Ja nuar 2011.
+Abgekürzt US. Von der Regierung genehmigt am 23. November 2010; in Vollzug ab 1. Januar 2011.
 
 nGS 46–4
 
@@ -670,7 +670,7 @@ Die Wahl erfolgt auf eine Amtsdauer von acht Jahren. Die Wiederwahl einer Ordent
 Schadet eine Ordentliche Professorin oder ein Ordentlicher Professor in Erfüllung ihrer oder seiner Amtspflicht oder in ihrem oder seinem sonstigen Verhalten
 dem Ansehen der Universität in schwerwiegender Weise, kann sie oder er auch
 während der Amtsdauer entlassen werden. Im Übrigen werden die Bestimmungen
-des Staatsverwaltungsgesetzes 4 in der Fassung vor der Änderung durch das Personalgesetz vom 25. Januar 20115 über die Auflösung des Beamtenverhältnisses sachgemäss angewendet.
+des Staatsverwaltungsgesetzes4 in der Fassung vor der Änderung durch das Personalgesetz vom 25. Januar 20115 über die Auflösung des Beamtenverhältnisses sachgemäss angewendet.
 3
 
 4
@@ -692,7 +692,7 @@ insbesondere die Rektoratsübernahme, die Emeritierung, die krankheitsbedingte
 Abwesenheit und der unbezahlte Urlaub.*
 1
 
-Der Universitätsrat entscheidet über die Lehrstuhlvertretungen und die Vertretungen. Er erteilt auf Antrag des Senats den Lehrauftrag. Die Lehrstuhlvertreterin nen und Lehrstuhlvertreter und die Vertreterinnen und Vertreter tragen ihren
+Der Universitätsrat entscheidet über die Lehrstuhlvertretungen und die Vertretungen. Er erteilt auf Antrag des Senats den Lehrauftrag. Die Lehrstuhlvertreterinnen und Lehrstuhlvertreter und die Vertreterinnen und Vertreter tragen ihren
 angestammten Titel.
 2
 
@@ -810,11 +810,13 @@ Die Anstellungsbedingungen der Dozierenden sind im jeweiligen Wahlbeschluss
 festgelegt. Sie richten sich nach den Regelungen in diesem Statut, sofern der Universitätsrat keine besonderen Vorschriften erlassen hat. Im Übrigen sind die Bestimmungen für das Staatspersonal des Kantons St.Gallen anwendbar.
 1
 
-Für die Besoldung gilt die Gehaltsordnung für den Lehrkörper und das Verwaltungspersonal der Hochschule St.Gallen für Wirtschafts- und Sozialwissenschaften.6
+Für die Besoldung gilt das Personalreglement der Universität St.Gallen (HSG)
+vom 5. Mai 2014.6*
 2
 
-Der Universitätsrat erlässt ein Personalreglement, das von der Regierung genehmigt wird.
 3
+
+…*
 
 Art. 49
 
@@ -846,17 +848,17 @@ Ordentliche Professorinnen und Ordentliche Professoren, Assoziierte Professorinn
 betreuen überdies Studierende der Doktorats-Stufe und begutachten Dissertationen. Die Rektorin oder der Rektor kann diese Aufgaben auch den übrigen Dozierenden übertragen.*
 3
 
-6
-
-14
-
-sGS 217.31.
-
-217.15
 Die Ordentlichen Professorinnen und Ordentlichen Professoren sowie die Assoziierten Professorinnen und Assoziierten Professoren halten eine öffentliche Antrittsvorlesung. Diese findet in der Regel innert eines Jahres nach Amtsantritt
 statt.*
 4
 
+6
+
+14
+
+sGS 217.32.
+
+217.15
 Die Geschäftsordnung der Abteilung kann eine Antrittsvorlesung auch bei Privatdozentinnen und Privatdozenten vorsehen.
 5
 
@@ -904,9 +906,6 @@ Die Dozierenden und Lehrbeauftragten unterstützen die periodische Überprüfung
 und -verbesserung bei.
 1
 
-15
-
-217.15
 Art. 55
 
 Urheberrechtlich geschützte Werke
@@ -916,6 +915,9 @@ stehen der Urheberin oder dem Urheber zu, soweit darüber keine andere Ordnung
 getroffen ist oder soweit diese nicht vertraglich an die Universität übertragen worden sind.
 1
 
+15
+
+217.15
 In jedem Fall behalten die Universitätsangehörigen das Recht, als Urheberin oder
 Urheber genannt zu werden.
 2
@@ -962,12 +964,12 @@ der Universität an der Diensterfindung schriftlich und in der Regel unentgeltli
 an die Erfinderin oder den Erfinder abtreten.
 5
 
-16
-
-217.15
 Der Universitätsrat kann auf Antrag des Senats Ausführungsbestimmungen erlassen.
 6
 
+16
+
+217.15
 Art. 56
 
 Nebenbeschäftigungen und Verfügbarkeit
@@ -1581,7 +1583,7 @@ a) Geheime Durchführung
 Wenigstens sechs Senatsmitglieder können für bestimmte Geschäfte die Durchführung einer geheimen Abstimmung verlangen.
 1
 
-Der Senat stimmt über den Antrag auf Wahl von Rektorin oder Rektor und Pro rektorinnen und Prorektoren sowie über die Verleihung des Doktorgrades ehrenhalber und die Ernennung zur Ehrensenatorin oder zum Ehrensenator in jedem
+Der Senat stimmt über den Antrag auf Wahl von Rektorin oder Rektor und Prorektorinnen und Prorektoren sowie über die Verleihung des Doktorgrades ehrenhalber und die Ernennung zur Ehrensenatorin oder zum Ehrensenator in jedem
 Fall geheim ab.
 2
 
@@ -1659,7 +1661,7 @@ Die Rektorin oder der Rektor leitet die Universität.
 
 Insbesondere:
 a) hat sie oder er den Vorsitz in Senat und Senatsausschuss;
-b) vertritt sie oder er den Senat wie die übrigen Akademischen Organe und In stitutionen der Universität im Universitätsrat;
+b) vertritt sie oder er den Senat wie die übrigen Akademischen Organe und Institutionen der Universität im Universitätsrat;
 2
 
 28
@@ -2097,7 +2099,8 @@ Vertreter des Mittelbaus und der Studentenschaft gemäss Universitätsgesetz, St
 beträgt ein Jahr und beginnt am 1. Juni.
 2
 
-Die Körperschaft wählt ihre Vertreterinnen und Vertreter selbst. Für die Disziplinarkommission macht sie dem Universitätsrat einen Wahlvorschlag.
+Die Körperschaft wählt ihre Vertreterinnen und Vertreter selbst. Für die
+Disziplinarkommission macht sie dem Universitätsrat einen Wahlvorschlag.
 3
 
 Ist in einem Akademischen Organ nur die Einsitznahme einer Vertreterin oder
@@ -2302,7 +2305,7 @@ Art. 130
 
 Finanzierung
 
-Die Universität finanziert ihre Ausgaben über: 8
+Die Universität finanziert ihre Ausgaben über:8
 a) Gebühren;
 b) Vermögenserträge;
 c) besondere Einnahmen;
@@ -2387,7 +2390,7 @@ sGS 217.15 (nGS 39-32).
 Art. 134bis* Übergangsbestimmungen des Nachtrags vom 13. März 2017
 Die Stellung und das Verfahren für Nachwuchskräfte, die nach Art. 43 des Universitätsstatuts vom 25. Oktober 201010 in der Fassung vor Vollzugsbeginn dieses
 Nachtrags gewählt worden sind, richten sich weiter nach jener Bestimmung sowie
-nach den vom Senat gestützt darauf erlassenen Richtlinien 11.
+nach den vom Senat gestützt darauf erlassenen Richtlinien11.
 1
 
 Art. 135
@@ -2448,8 +2451,8 @@ Art. 44, Abs. 1
 Art. 44, Abs. 3bis
 Art. 45, Abs. 2
 Art. 46, Abs. 2
-Art. 50, Abs. 1
-Art. 50, Abs. 3
+Art. 48, Abs. 2
+Art. 48, Abs. 3
 
 42
 
@@ -2492,7 +2495,7 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
+aufgehoben
 
 nGS-Fundstelle
 46–4
@@ -2603,25 +2606,27 @@ Vollzugsbeginn
 2017-035
 2019-022
 2017-035
-2019-033
-2017-035
+2024-015
+2024-015
 
 13.03.2017
 13.03.2017
 10.12.2018
 13.03.2017
-14.01.2019
-13.03.2017
+01.03.2024
+01.03.2024
 
 01.06.2017
 01.06.2017
 01.01.2019
 01.06.2017
-01.04.2019
-01.06.2017
+20.09.2023
+20.09.2023
 
 217.15
 Bestimmung
+Art. 50, Abs. 1
+Art. 50, Abs. 3
 Art. 50, Abs. 3
 Art. 50, Abs. 4
 Art. 55, Abs. 6
@@ -2657,6 +2662,8 @@ Art. 134bis
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2689,6 +2696,8 @@ eingefügt
 
 nGS-Fundstelle
 2019-033
+2017-035
+2019-033
 2019-033
 2022-021
 2022-021
@@ -2700,6 +2709,8 @@ nGS-Fundstelle
 
 Erlassdatum
 14.01.2019
+13.03.2017
+14.01.2019
 14.01.2019
 07.03.2022
 07.03.2022
@@ -2710,6 +2721,8 @@ Erlassdatum
 14.01.2019
 
 Vollzugsbeginn
+01.04.2019
+01.06.2017
 01.04.2019
 01.04.2019
 01.05.2022
@@ -2803,13 +2816,9 @@ Erlassdatum
 25.10.2010
 13.03.2017
 13.03.2017
-13.03.2017
-13.03.2017
 
 Vollzugsbeginn
 01.01.2011
-01.06.2017
-01.06.2017
 01.06.2017
 01.06.2017
 
@@ -2817,20 +2826,14 @@ Bestimmung
 Erlass
 Art. 33, Abs. 1
 Art. 38, Abs. 1, a), 1bis.
-Art. 39a
-Art. 40, Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
 eingefügt
-eingefügt
-geändert
 
 nGS-Fundstelle
 46–4
-2017-035
-2017-035
 2017-035
 2017-035
 
@@ -2843,6 +2846,8 @@ Erlassdatum
 13.03.2017
 13.03.2017
 13.03.2017
+13.03.2017
+13.03.2017
 
 Vollzugsbeginn
 01.06.2017
@@ -2850,8 +2855,12 @@ Vollzugsbeginn
 01.06.2017
 01.06.2017
 01.06.2017
+01.06.2017
+01.06.2017
 
 Bestimmung
+Art. 39a
+Art. 40, Abs. 1
 Art. 40, Abs. 3
 Art. 42, Abs. 1
 Art. 42, Abs. 3
@@ -2965,22 +2974,18 @@ Art. 110
 
 14.01.2019
 14.01.2019
-14.01.2019
-14.01.2019
 
-01.04.2019
-01.04.2019
 01.04.2019
 01.04.2019
 
 Art. 110, Abs. 1, a)
 Art. 114, Abs. 1, b)
-Art. 114, Abs. 1, c)
-Art. 116, Abs. 2
 
 44
 
 Änderungstyp
+eingefügt
+geändert
 aufgehoben
 geändert
 geändert
@@ -3018,11 +3023,11 @@ eingefügt
 Artikeltitel geändert
 Artikeltitel geändert
 geändert
-geändert
-eingefügt
 geändert
 
 nGS-Fundstelle
+2017-035
+2017-035
 2017-035
 2017-035
 2017-035
@@ -3061,8 +3066,6 @@ nGS-Fundstelle
 2019-033
 2019-033
 2019-033
-2019-033
-2019-033
 
 217.15
 Erlassdatum
@@ -3074,6 +3077,8 @@ Erlassdatum
 14.01.2019
 14.01.2019
 14.01.2019
+14.01.2019
+14.01.2019
 16.03.2020
 16.03.2020
 16.03.2020
@@ -3091,6 +3096,8 @@ Erlassdatum
 07.03.2022
 07.03.2022
 07.03.2022
+01.03.2024
+01.03.2024
 
 Vollzugsbeginn
 01.04.2019
@@ -3101,6 +3108,8 @@ Vollzugsbeginn
 01.04.2019
 01.04.2019
 01.04.2019
+01.04.2019
+01.04.2019
 01.05.2020
 01.05.2020
 01.05.2020
@@ -3118,8 +3127,12 @@ Vollzugsbeginn
 01.05.2022
 01.05.2022
 01.05.2022
+20.09.2023
+20.09.2023
 
 Bestimmung
+Art. 114, Abs. 1, c)
+Art. 116, Abs. 2
 Gliederungstitel 5.
 Art. 125, Abs. 1
 Gliederungstitel 5.2.
@@ -3145,22 +3158,10 @@ Art. 56, Abs. 2
 Art. 56, Abs. 3
 Art. 75, Abs. 1
 Art. 111, Abs. 1
+Art. 48, Abs. 2
+Art. 48, Abs. 3
 
 Änderungstyp
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
 geändert
 geändert
@@ -3169,9 +3170,27 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 nGS-Fundstelle
 2019-033
@@ -3182,6 +3201,8 @@ nGS-Fundstelle
 2019-033
 2019-033
 2019-033
+2019-033
+2019-033
 2020-023
 2020-023
 2020-023
@@ -3199,5 +3220,7 @@ nGS-Fundstelle
 2022-021
 2022-021
 2022-021
+2024-015
+2024-015
 
 45
