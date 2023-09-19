@@ -4,8 +4,8 @@ sr: "131.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/14_fga"
 title: "Constitution du canton de Zurich, du 27 février 2005"
 lang: "fr"
-version: "2023-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20230306/fr/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20230306-fr-xml-5.xml"
+version: "2023-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20230920/fr/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20230920-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduction[^1]
 
 Constitution <br>du Canton de Zurich
 
-du 27 février 2005 (État le 6 mars 2023)[^2]
+du 27 février 2005 (État le 20 septembre 2023)[^2]
 
 **Préambule**
 
@@ -1132,6 +1132,14 @@ L’État et les communes veillent à une occupation rationnelle du territoire, 
 
 <sup>3</sup> Il veille à ce que l’approvisionnement en électricité soit sûr et économiquement optimal.
 
+### Cycles des matières
+
+###### Art. 106a[^18]
+
+<sup>1</sup> Le canton et les communes créent des conditions favorables à une utilisation parcimonieuse des matières premières, des matériaux et des produits et à la fermeture des cycles des matières.
+
+<sup>2</sup> Ils prennent des mesures pour éviter les déchets et pour réutiliser et recycler les matériaux et les produits.
+
 ### Économie et travail
 
 ###### Art. 107
@@ -1678,6 +1686,8 @@ Contre-projet
 
 **Cour suprême**74 <sup>2</sup>
 
+**Cycle des matières** 106*a*
+
 **Culture** 120
 
 Décision
@@ -2166,3 +2176,4 @@ Urgence, législation d’urgence 37
 [^15]: Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
 [^16]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er nov. 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 1; 2022 2963).
 [^17]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er fév. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 1 3849).
+[^18]: Accepté en votation populaire du 25 sept. 2022, en vigueur depuis le 1er avr. 2023. Garantie de l’Ass. féd. du 20 sept. 2023 (FF 2023 2331 art. 1, 1495).
