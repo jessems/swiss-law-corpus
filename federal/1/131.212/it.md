@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga"
 title: "Costituzione del Cantone di Berna, del 6 giugno 1993 (CostC)"
 short: "CostC"
 lang: "it"
-version: "2022-09-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20220922/it/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20220922-it-xml-5.xml"
+version: "2023-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1_401_401_361_fga/20230920/it/xml/fedlex-data-admin-ch-eli-cc-1994-1_401_401_361_fga-20230920-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Traduzione[^1]
 
 Costituzione<br>del Cantone di Berna
 
-del 6 giugno 1993 (Stato 22 settembre 2022)[^2]
+del 6 giugno 1993 (Stato 20 settembre 2023)[^2]
 
 Nell’intento di tutelare la libertà e il diritto, nonché di forgiare una collettività solidale in cui tutti vivano consapevoli della loro responsabilità verso il creato,
 
@@ -707,9 +707,9 @@ Sottostanno inoltre al voto del Popolo, in caso di riuscita formale del referend
 
 <sup>1</sup> Un progetto sottoposto a votazione popolare è accettato se ottiene la maggioranza dei voti validamente espressi nel Cantone.
 
-<sup>2</sup> Il Gran Consiglio può prevedere che un progetto sottostante a votazione popolare sia corredato di una proposta subordinata. Se la votazione popolare ha luogo, agli aventi diritto di voto è sottoposta, insieme al progetto principale, anche la proposta subordinata. Se la votazione popolare non ha luogo, la proposta subordinata decade.
+<sup>2</sup> Il Gran Consiglio può prevedere che un progetto sottostante a votazione popolare sia corredato di una proposta subordinata. Se la votazione popolare ha luogo e non è sottoposto alcun progetto del Popolo secondo il capoverso 3, agli aventi diritto di voto è sottoposta, insieme al progetto principale, anche la proposta subordinata. Se la votazione popolare non ha luogo o se è sottoposto un progetto del Popolo, la proposta subordinata decade.[^16]
 
-<sup>3</sup> Se il Gran Consiglio non presenta una proposta subordinata, 10 000 aventi diritto di voto possono proporre un progetto del Popolo entro tre mesi dalla pubblicazione del progetto di legge o del progetto di decisione di principio. Il progetto del Popolo ha la valenza di un referendum.
+<sup>3</sup> 10 000 aventi diritto di voto possono proporre un progetto del Popolo entro tre mesi dalla pubblicazione del progetto di legge o del progetto di decisione di principio. Il progetto del Popolo ha la valenza di un referendum.[^17]
 
 <sup>4</sup> La procedura in caso di votazioni su proposte subordinate o su progetti del Popolo è la stessa di quella applicabile in caso di iniziative con controprogetto.
 
@@ -765,7 +765,7 @@ Non possono essere simultaneamente membri del Gran Consiglio:
 
 - a. i membri del Consiglio di Stato;
 - b. i membri delle autorità giudiziarie cantonali;
-- c.[^16] il personale dell’amministrazione cantonale centrale e dell’amministrazione cantonale decentralizzata;
+- c.[^18] il personale dell’amministrazione cantonale centrale e dell’amministrazione cantonale decentralizzata;
 - d. altre persone la cui incompatibilità sia prevista dalla legge.
 
 <sup>2</sup> Chi è membro di un’autorità giudiziaria cantonale non può essere simultaneamente membro del Consiglio di Stato, né appartenere all’amministrazione cantonale.
@@ -814,7 +814,7 @@ Le autorità sono tenute ad informare in modo sufficiente sulla loro attività.
 
 ### Membri, durata del mandato
 
-###### Art. 72[^17]
+###### Art. 72[^19]
 
 Il Gran Consiglio si compone di 160 membri eletti per quattro anni.
 
@@ -824,11 +824,11 @@ Il Gran Consiglio si compone di 160 membri eletti per quattro anni.
 
 <sup>1</sup> Il Gran Consiglio è eletto secondo il sistema proporzionale.
 
-<sup>2</sup> La legge designa i circondari elettorali.[^18]
+<sup>2</sup> La legge designa i circondari elettorali.[^20]
 
-<sup>3</sup> I mandati sono assegnati ai circondari elettorali proporzionalmente al numero di abitanti. Al circondario elettorale del Giura Bernese sono garantiti dodici mandati. Un’equa rappresentanza dev’essere garantita alla minoranza francofona del circondario elettorale di Biel/Bienne-Seeland.[^19]
+<sup>3</sup> I mandati sono assegnati ai circondari elettorali proporzionalmente al numero di abitanti. Al circondario elettorale del Giura Bernese sono garantiti dodici mandati. Un’equa rappresentanza dev’essere garantita alla minoranza francofona del circondario elettorale di Biel/Bienne-Seeland.[^21]
 
-<sup>4</sup> I seggi sono ripartiti tra le liste in funzione dei voti di partito ottenuti nei circondari elettorali.[^20]
+<sup>4</sup> I seggi sono ripartiti tra le liste in funzione dei voti di partito ottenuti nei circondari elettorali.[^22]
 
 ### Attività legislativa
 
@@ -845,7 +845,7 @@ Il Gran Consiglio approva:
 
 ### Pianificazione
 
-###### Art. 75[^21]
+###### Art. 75[^23]
 
 Il Gran Consiglio delibera sul programma governativo di legislatura, sulla programmazione dei compiti e finanziaria, nonché su altri piani fondamentali concernenti singoli settori di compiti.
 
@@ -856,7 +856,7 @@ Il Gran Consiglio delibera sul programma governativo di legislatura, sulla progr
 Il Gran Consiglio risolve su:
 
 - a. il bilancio di previsione;
-- b.[^22] il rapporto di gestione;
+- b.[^24] il rapporto di gestione;
 - c. l’aliquota d’imposta;
 - d. i limiti di un nuovo indebitamento;
 - e. le spese che non rientrano nella competenza del Consiglio di Stato.
@@ -897,7 +897,7 @@ Il Gran Consiglio:
 - c. può esprimere il proprio parere nelle procedure di consultazione indette dalle autorità federali;
 - d. decide sui conflitti di competenza tra le autorità cantonali supreme;
 - e. accorda l’amnistia e la grazia;
-- f.[^23] …
+- f.[^25] …
 - g. adempie gli altri compiti conferitigli dalla Costituzione o dalla legislazione.
 
 <sup>2</sup> La legge attribuisce al Gran Consiglio la competenza di rilasciare, modificare, rinnovare e trasferire importanti concessioni.
@@ -1005,7 +1005,7 @@ Il Consiglio di Stato fissa gli obiettivi dell’operato statale, fatte salve le
 
 ###### Art. 89
 
-<sup>1</sup> Il Consiglio di Stato elabora la programmazione dei compiti e finanziaria e licenzia il bilancio di previsione e il rapporto di gestione a destinazione del Gran Consiglio.[^24]
+<sup>1</sup> Il Consiglio di Stato elabora la programmazione dei compiti e finanziaria e licenzia il bilancio di previsione e il rapporto di gestione a destinazione del Gran Consiglio.[^26]
 
 <sup>2</sup>
 
@@ -1054,7 +1054,7 @@ Il Consiglio di Stato può, anche senza base legale, prendere provvedimenti per 
 
 ### Amministrazione distrettuale
 
-###### Art. 93[^25]
+###### Art. 93[^27]
 
 <sup>1</sup> Le regioni amministrative e i circondari amministrativi sono le unità amministrative decentrate ordinarie del Cantone. Sono designate dalla legge.
 
@@ -1111,7 +1111,7 @@ La legge può prevedere l’istituzione di un difensore civico.
 
 <sup>2</sup> Le udienze sono pubbliche. Le sentenze devono essere motivate per scritto. La legge determina le eccezioni.
 
-<sup>3</sup> La legge disciplina altresì la competenza dei tribunali.[^26]
+<sup>3</sup> La legge disciplina altresì la competenza dei tribunali.[^28]
 
 ### Tribunali civili
 
@@ -1135,7 +1135,7 @@ La giurisdizione civile è esercitata da:
 La giurisdizione penale è esercitata da:
 
 - a. i presidenti dei tribunali;
-- b.[^27] i tribunali circondariali o i tribunali collegiali regionali;
+- b.[^29] i tribunali circondariali o i tribunali collegiali regionali;
 - c. i tribunali dei minorenni;
 - d. il Tribunale penale economico;
 - e. la Corte suprema.
@@ -1164,23 +1164,23 @@ La giurisdizione penale è esercitata da:
 
 <sup>4</sup> Ogni compito va controllato periodicamente al fine di verificarne la necessità e l’utilità, nonché esaminarne le ripercussioni finanziarie e la loro sopportabilità.
 
-## Freno all’indebitamento per il conto corrente[^28]
+## Freno all’indebitamento per il conto corrente[^30]
 
-###### Art. 101a[^29]
+###### Art. 101a[^31]
 
 <sup>1</sup> Il bilancio di previsione non può presentare un’eccedenza di uscite.
 
-<sup>2</sup> L’eccedenza di uscite esposta nel rapporto di gestione, per quanto non possa essere coperta con capitale proprio, è riportata nel bilancio di previsione del secondo anno successivo.[^30]
+<sup>2</sup> L’eccedenza di uscite esposta nel rapporto di gestione, per quanto non possa essere coperta con capitale proprio, è riportata nel bilancio di previsione del secondo anno successivo.[^32]
 
-<sup>3</sup> Quando adotta il bilancio di previsione, il Gran Consiglio può derogare al capoverso 1 se almeno i tre quinti dei suoi membri lo decidono. Per quanto concerne l’approvazione del rapporto di gestione, il capoverso 2 non è applicabile all’importo dell’eccedenza di uscite preventivata. Il disavanzo dev’essere ammortato nei quattro anni successivi.[^31]
+<sup>3</sup> Quando adotta il bilancio di previsione, il Gran Consiglio può derogare al capoverso 1 se almeno i tre quinti dei suoi membri lo decidono. Per quanto concerne l’approvazione del rapporto di gestione, il capoverso 2 non è applicabile all’importo dell’eccedenza di uscite preventivata. Il disavanzo dev’essere ammortato nei quattro anni successivi.[^33]
 
-<sup>4</sup> Quando approva il rapporto di gestione, il Gran Consiglio può derogare al capoverso 2 in una misura da determinarsi, se almeno i tre quinti dei suoi membri lo decidono. L’eventuale disavanzo dev’essere ammortato nei quattro anni successivi.[^32]
+<sup>4</sup> Quando approva il rapporto di gestione, il Gran Consiglio può derogare al capoverso 2 in una misura da determinarsi, se almeno i tre quinti dei suoi membri lo decidono. L’eventuale disavanzo dev’essere ammortato nei quattro anni successivi.[^34]
 
-<sup>5</sup> Gli utili contabili e gli ammortamenti realizzati sugli investimenti del patrimonio finanziario non sono considerati nell’applicazione dei capoversi 1 e 2.[^33]
+<sup>5</sup> Gli utili contabili e gli ammortamenti realizzati sugli investimenti del patrimonio finanziario non sono considerati nell’applicazione dei capoversi 1 e 2.[^35]
 
 ## Freno all’indebitamento per il conto degli investimenti
 
-###### Art. 101b[^34]
+###### Art. 101b[^36]
 
 <sup>1</sup> L’autofinanziamento degli investimenti netti deve ammontare almeno al 100 per cento a medio termine.
 
@@ -1194,7 +1194,7 @@ La giurisdizione penale è esercitata da:
 
 ## Freno all’aumento<br>delle imposte
 
-###### Art. 101c[^35]
+###### Art. 101c[^37]
 
 Qualsiasi aumento dell’aliquota d’imposta da parte del Gran Consiglio, se comporta globalmente un aumento del gettito fiscale del Cantone, richiede l’approvazione della maggioranza dei membri del Gran Consiglio.
 
@@ -1278,13 +1278,13 @@ Nel Cantone di Berna vi sono i seguenti tipi di Comune:
 
 <sup>1</sup> L’esistenza, il territorio e il demanio dei Comuni sono garantiti.
 
-<sup>2</sup> Il Consiglio di Stato approva la creazione, la soppressione o la modifica del territorio dei Comuni nonché la loro fusione, se i Comuni direttamente interessati vi hanno acconsentito. Se nega l’approvazione, decide il Gran Consiglio.[^36]
+<sup>2</sup> Il Consiglio di Stato approva la creazione, la soppressione o la modifica del territorio dei Comuni nonché la loro fusione, se i Comuni direttamente interessati vi hanno acconsentito. Se nega l’approvazione, decide il Gran Consiglio.[^38]
 
-<sup>3</sup> Il Gran Consiglio può disporre la fusione di Comuni contro la loro volontà, laddove lo esigano interessi comunali, regionali o cantonali. I Comuni direttamente interessati devono essere previamente sentiti.[^37]
+<sup>3</sup> Il Gran Consiglio può disporre la fusione di Comuni contro la loro volontà, laddove lo esigano interessi comunali, regionali o cantonali. I Comuni direttamente interessati devono essere previamente sentiti.[^39]
 
-<sup>4</sup> La legge disciplina i dettagli, in particolare le condizioni e la procedura per disporre una fusione tra Comuni contro la loro volontà.[^38]
+<sup>4</sup> La legge disciplina i dettagli, in particolare le condizioni e la procedura per disporre una fusione tra Comuni contro la loro volontà.[^40]
 
-<sup>5</sup> Il Cantone promuove la fusione di Comuni.[^39]
+<sup>5</sup> Il Cantone promuove la fusione di Comuni.[^41]
 
 ### Autonomia comunale
 
@@ -1308,7 +1308,7 @@ Nel Cantone di Berna vi sono i seguenti tipi di Comune:
 
 ### Cooperazione regionale
 
-###### Art. 110a[^40]
+###### Art. 110a[^42]
 
 <sup>1</sup> Il Cantone prevede speciali comunità comprensoriali per la cooperazione regionale vincolante dei Comuni.
 
@@ -1346,7 +1346,7 @@ Nel Cantone di Berna vi sono i seguenti tipi di Comune:
 
 <sup>2</sup> Essi possono riscuotere altre imposte, sempre che la legge lo preveda.
 
-<sup>3</sup> Mediante la perequazione finanziaria devono essere compensate le diversità di capacità fiscale dei singoli Comuni e ricercate condizioni equilibrate d’imposizione fiscale. Nei casi previsti dalla legge è possibile ridurre o rifiutare prestazioni vincolate alla perequazione finanziaria.[^41]
+<sup>3</sup> Mediante la perequazione finanziaria devono essere compensate le diversità di capacità fiscale dei singoli Comuni e ricercate condizioni equilibrate d’imposizione fiscale. Nei casi previsti dalla legge è possibile ridurre o rifiutare prestazioni vincolate alla perequazione finanziaria.[^43]
 
 #### Diritto di voto
 
@@ -2685,29 +2685,31 @@ Voto
 [^13]: Accettato nella votazione popolare del 26 set. 2021, in vigore dal 26 set. 2021. Garanzia dell’AF del 22 set. 2022 (FF 2022 2471 art. 1, 1203).
 [^14]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° giu. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1 2908).
 [^15]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
-[^16]: Accettata nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
-[^17]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1 2908).
-[^18]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1 2908).
+[^16]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 15 mag. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 2, 1495).
+[^17]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 15 mag. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 2, 1495).
+[^18]: Accettata nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
 [^19]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1 2908).
-[^20]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2010. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 1 5165).
-[^21]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
-[^22]: Accettata nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
-[^23]: Abrogata nella votazione popolare del 25 set. 2005, con effetto dal 1° giu. 2006. Garanzia dell’AF il 18 giu. 2007 (FF 2007 4533 art. 1 n. 1 593).
-[^24]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
-[^25]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
-[^26]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
-[^27]: Accettata nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
-[^28]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
-[^29]: Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 1° mag. 2002. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 1, 2002 5948).
+[^20]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1 2908).
+[^21]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2006. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 1 2908).
+[^22]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2010. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 1 5165).
+[^23]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
+[^24]: Accettata nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
+[^25]: Abrogata nella votazione popolare del 25 set. 2005, con effetto dal 1° giu. 2006. Garanzia dell’AF il 18 giu. 2007 (FF 2007 4533 art. 1 n. 1 593).
+[^26]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
+[^27]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2010. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
+[^28]: Accettato nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
+[^29]: Accettata nella votazione popolare del 24 set. 2006, in vigore dal 1° gen. 2011. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
 [^30]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
-[^31]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
+[^31]: Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 1° mag. 2002. Garanzia dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 1, 2002 5948).
 [^32]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
 [^33]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
 [^34]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
 [^35]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
-[^36]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2 3183).
-[^37]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2 3183).
+[^36]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
+[^37]: Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° gen. 2008. Garanzia dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 1, 2008 5277).
 [^38]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2 3183).
 [^39]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2 3183).
-[^40]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
+[^40]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2 3183).
 [^41]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2 3183).
+[^42]: Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 1 1187).
+[^43]: Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° gen. 2013. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 2 3183).
