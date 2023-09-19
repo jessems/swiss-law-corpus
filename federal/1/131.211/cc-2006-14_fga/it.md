@@ -4,8 +4,8 @@ sr: "131.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/14_fga"
 title: "Costituzione del Cantone di Zurigo, del 27 febbraio 2005"
 lang: "it"
-version: "2023-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20230306/it/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20230306-it-xml-5.xml"
+version: "2023-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20230920/it/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20230920-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione<br>del Cantone di Zurigo
 
-del 27 febbraio 2005 (Stato 6 marzo 2023)[^2]
+del 27 febbraio 2005 (Stato 20 settembre 2023)[^2]
 
 **Preambolo**
 
@@ -1134,6 +1134,14 @@ Il Cantone e i Comuni provvedono a un’occupazione razionale del territorio, a 
 
 <sup>3</sup> Il Cantone provvede altresì affinché l’approvvigionamento elettrico sia sicuro ed economico.
 
+### Cicli dei materiali
+
+###### Art. 106a[^18]
+
+<sup>1</sup> Il Cantone e i Comuni creano condizioni favorevoli a un’utilizzazione parsimoniosa delle materie prime, dei materiali e dei prodotti nonché alla chiusura dei cicli dei materiali.
+
+<sup>2</sup> Essi prendono provvedimenti per evitare la produzione di rifiuti e per riutilizzare e riciclare i materiali e i prodotti.
+
 ### Economia e lavoro
 
 ###### Art. 107
@@ -1720,6 +1728,8 @@ Chiesa (e)
 - [tab] – ed altre comunità religiose 130
 - [tab] – riconoscimento come enti autonomi di diritto pubblico 130
 
+Cicli dei materiali 106*a*
+
 Cittadinanza 20 ss
 
 - [tab] – acquisto della 20
@@ -2286,6 +2296,8 @@ Istruzione
   - [tab] – deputati al Consiglio degli Stati 82
 - [tab] – sistema 62
 
+Materie prime 106*a*
+
 Municipio
 
 - [tab] – organi dei Comuni 87
@@ -2451,6 +2463,8 @@ Revisione della Costituzione
 - [tab] – competenze normativa del Gran Consiglio 54
 - [tab] – della Costituzione cantonale 132
 
+Rifiuti 106*a*
+
 Scuola (e)
 
 - [tab] – compiti nei settori della 83
@@ -2581,3 +2595,4 @@ Voto
 [^15]: Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011. Garanzia dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 1 4015).
 [^16]: Accettato nella votazione popolare del 15 mag. 2022, in vigore dal 1° nov. 2022. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 1; 2022 2963).
 [^17]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 1° feb. 2018. Garanzia dell’AF del 17 set. 2018 (FF 2018 5335 art. 1 3161).
+[^18]: Accettato nella votazione popolare del 27 feb. 2005, in vigore dal 1° apr. 2023. Garanzia dell’AF del 20 set. 2023 (FF 2023 1495 art. 1 1495).

@@ -4,8 +4,8 @@ sr: "131.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/14_fga"
 title: "Verfassung des Kantons Zürich, vom 27. Februar 2005"
 lang: "de"
-version: "2023-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20230306/de/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20230306-de-xml-5.xml"
+version: "2023-09-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20230920/de/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20230920-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Zürich
 
-vom 27. Februar 2005 (Stand am 6. März 2023)[^1]
+vom 27. Februar 2005 (Stand am 20. September 2023)[^1]
 
 **Präambel**
 
@@ -177,7 +177,9 @@ Jede Person hat das Recht auf Zugang zu amtlichen Dokumenten, soweit nicht über
 
 <sup>1</sup> Die Sozialziele der Bundesverfassung[^3] sind auch Sozialziele des Kantons und der Gemeinden.
 
-<sup>2</sup> Kanton und Gemeinden setzen sich im Weiteren dafür ein, dass
+<sup>2</sup>
+
+Kanton und Gemeinden setzen sich im Weiteren dafür ein, dass:
 
 - a. Eltern vor und nach der Geburt eines Kindes nicht in eine Notlage geraten;
 - b. Voraussetzungen für die Betreuung von Kindern innerhalb und ausserhalb der Familie geschaffen werden;
@@ -1130,6 +1132,14 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>3</sup> Er sorgt für eine sichere und wirtschaftliche Elektrizitätsversorgung.
 
+### Stoffkreisläufe
+
+###### Art. 106a[^17]
+
+<sup>1</sup> Kanton und Gemeinden schaffen günstige Rahmenbedingungen für einen schonenden Umgang mit Rohstoffen, Materialien und Gütern sowie für die Schliessung von Stoffkreisläufen.
+
+<sup>2</sup> Sie treffen Massnahmen zur Vermeidung von Abfällen sowie zur Wiederverwendung und stofflichen Verwertung von Materialien und Gütern.
+
 ### Wirtschaft und Arbeit
 
 ###### Art. 107
@@ -1447,7 +1457,9 @@ Erlasse und Anordnungen, die in einem nach der früheren Verfassung gültigen Ve
 
 ###### Art. 138
 
-<sup>1</sup> Die Behörden treffen innert fünf Jahren nach Inkrafttreten dieser Verfassung die Vorkehrungen, um
+<sup>1</sup>
+
+Die Behörden treffen innert fünf Jahren nach Inkrafttreten dieser Verfassung die Vorkehrungen, um:
 
 - a. die Grundrechte gemäss den Artikel 11 Absatz 4, 14 und 17 zu gewährleisten;
 - b. das Rechtspflegeverfahren an die Vorgaben gemäss den Artikel 76, 77 und 79 Absatz 2 anzupassen.
@@ -1518,6 +1530,8 @@ Die Zahlen verweisen auf die Artikel der Verfassung
 - – gesetzliche Grundlage 38 <sup>1d</sup>
 - – Gesamtbelastung mit 125 <sup>3a</sup>
 - – Grundsätze 125, 126
+
+**Abfälle** s. Stoffkreisläufe
 
 **Abstimmung** 32, 33, 71 <sup>1b</sup>, 144
 
@@ -1853,7 +1867,7 @@ Kirchen
 - – Wahl der Pfarrer 130 <sup>3d</sup>
 - – weitere Religionsgemeinschaften 131
 
-**K****lima** 102*a*
+**Klima** 102*a*
 
 **Kommissionen**
 
@@ -1968,6 +1982,8 @@ Revision der Kantonsverfassung
 
 **Richter**, Amtsdauer der 41 <sup>2</sup>
 
+**Rohstoffe** s. Stoffkreisläufe
+
 **Schule**
 
 - – Bildung s. Bildung
@@ -2046,6 +2062,8 @@ Stimmrecht 22
   - – in Zweckverbänden 93 <sup>2</sup>
 - – Stimmende
   - – Zustimmung für Änderung im <br> Bestand der Gemeinden 84 <sup>1, 2</sup>
+
+Stoffkreisläufe 106*a*
 
 Strafrechtspflege 76
 
@@ -2162,3 +2180,4 @@ Wasser 105
 [^14]: Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 1, 4467).
 [^15]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Nov. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 1; 2022 2963).
 [^16]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Febr. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 1, 3725).
+[^17]: Angenommen in der Volksabstimmung vom 25. Sept. 2022, in Kraft seit 1. April 2023. Gewährleistungsbeschluss vom 20. Sept. 2023 (BBl 2023 2331 Art. 1, 1495).
