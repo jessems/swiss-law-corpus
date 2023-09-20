@@ -4,22 +4,22 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statuto di Roma della Corte penale internazionale del 17 luglio 1998"
 lang: "it"
-version: "2022-05-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20220512/it/xml/fedlex-data-admin-ch-eli-cc-2002-586-20220512-it-xml-2.xml"
+version: "2023-09-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20230921/it/xml/fedlex-data-admin-ch-eli-cc-2002-586-20230921-it-xml-3.xml"
 format: "akn"
 ---
 
 0.312.1
 
-RU **2002** 3743; FF **2001** 311
+<sup></sup>RU **2002** 3743; FF **2001** 311
 
 Traduzione
 
-Statuto di Roma<br>della Corte penale internazionale**[^1]**
+Statuto di Roma<br>della Corte penale internazionale[^1]
 
 Concluso a Roma il 17 luglio 1998<br>Approvato dall’Assemblea federale il 22 giugno 2001[^2]<br>Ratificato con strumenti depositati dalla Svizzera il 12 ottobre 2001<br>Entrato in vigore per la Svizzera il 1° luglio 2002
 
-(Stato 12 maggio 2022)
+(Stato 21 settembre 2023)
 
 *Preambolo*
 
@@ -205,16 +205,17 @@ Agli effetti dello Statuto, si intende per «crimini di guerra»:
   - [tab] xiii)[^9] utilizzare veleno o armi velenose;
   - [tab] xiv)[^10] utilizzare gas asfissianti, gas tossici o gas simili nonché tutti i liquidi, le materie o i procedimenti analoghi;
   - xv)[^11] utilizzare proiettili che si espandono o si appiattiscono facilmente all’interno del corpo umano, quali i proiettili con l’involucro duro che non ricopre interamente la parte centrale o quelli perforati ad in taglio;
-  - [tab] xvi)[^12] utilizzare armi che impiegano agenti microbici o altri agenti biologici o tossine, qualunque ne sia l’origine o il modo di produzione;
-  - [tab] xvii)[^13] utilizzare armi il cui effetto principale sia di ferire mediante schegge che non siano localizzabili nel corpo umano con i raggi X;
-  - [tab] xviii)[^14] utilizzare armi laser specificamente concepite in modo tale che la loro unica funzione di combattimento o una delle loro funzioni di combattimento sia di provocare la cecità permanente delle persone la cui vista non è protetta, ossia che guardano a occhio nudo o che portano lenti correttrici.
+  - xvi)[^12] utilizzare armi che impiegano agenti microbici o altri agenti biologici o tossine, qualunque ne sia l’origine o il modo di produzione;
+  - xvii)[^13] utilizzare armi il cui effetto principale sia di ferire mediante schegge che non siano localizzabili nel corpo umano con i raggi X;
+  - xviii)[^14] utilizzare armi laser specificamente concepite in modo tale che la loro unica funzione di combattimento o una delle loro funzioni di combattimento sia di provocare la cecità permanente delle persone la cui vista non è protetta, ossia che guardano a occhio nudo o che portano lenti correttrici;
+  - xix)[^15] affamare intenzionalmente, come metodo di guerra, i civili privandoli dei beni indi-spensabili alla loro sopravvivenza, compreso il fatto di impedire volontariamente l’invio dei soccorsi.
 - f) Il capoverso e) del paragrafo 2 si applica ai conflitti armati non di carattere internazionale e pertanto non si applica alle situazioni interne di disordine e tensione quali sommosse, atti di violenza sporadici e isolati o atti di natura analoga. Si applica ai conflitti armati che si verificano nel territorio di uno Stato ove si svolga un prolungato conflitto armato tra le forze armate governative e gruppi armati organizzati, o tra altri gruppi.
 
 <sup>3.</sup> Nulla di quanto contenuto nelle disposizioni del paragrafo 2, capoversi c) ed e) può avere incidenza sulle responsabilità dei governi di mantenere o ristabilire l’ordine pubblico all’interno dello Stato o di difendere l’unità e l’integrità territoriale dello Stato con ogni mezzo legittimo.
 
-###### Art. 8<sup>bis</sup>[^15] Crimine di aggressione
+###### Art. 8<sup>bis</sup>[^16] Crimine di aggressione
 
-<sup>1.</sup> Ai fini del presente Statuto, «per crimine di aggressione» s’intende la pianificazione, la preparazione, l’inizio o l’esecuzione, da parte di una persona in grado di esercitare effettivamente il controllo o di dirigere l’azione politica o militare di uno Stato, di un atto di aggressione che per carattere, gravità e portata costituisce una manifesta violazione della Carta delle Nazioni Unite del 26 giugno 1945[^16].
+<sup>1.</sup> Ai fini del presente Statuto, «per crimine di aggressione» s’intende la pianificazione, la preparazione, l’inizio o l’esecuzione, da parte di una persona in grado di esercitare effettivamente il controllo o di dirigere l’azione politica o militare di uno Stato, di un atto di aggressione che per carattere, gravità e portata costituisce una manifesta violazione della Carta delle Nazioni Unite del 26 giugno 1945[^17].
 
 <sup>2.</sup>
 
@@ -230,7 +231,7 @@ Ai fini del paragrafo 1, «per atto di aggressione» s’intende l’uso della f
 
 ###### Art. 9 Elementi dei crimini
 
-<sup>1.</sup> Gli elementi dei crimini sono di ausilio per la Corte nell’interpretazione e nell’applicazione degli articoli 6, 7, 8 e 8*<sup>bis</sup>*.[^17] Devono essere adottati dall’Assemblea degli Stati Parte a maggioranza di due terzi dei membri.
+<sup>1.</sup> Gli elementi dei crimini sono di ausilio per la Corte nell’interpretazione e nell’applicazione degli articoli 6, 7, 8 e 8*<sup>bis</sup>*.[^18] Devono essere adottati dall’Assemblea degli Stati Parte a maggioranza di due terzi dei membri.
 
 <sup>2.</sup>
 
@@ -295,7 +296,7 @@ La Corte può esercitare il proprio potere giurisdizionale su uno dei crimini di
 
 <sup>6.</sup> Se dopo la valutazione preliminare di cui ai paragrafi 1 e 2, il Procuratore conclude che le informazioni fornite non costituiscono un ragionevole fondamento per avviare indagini, ne informa coloro che le hanno fornite. Ciò non preclude al Procuratore la facoltà di prendere in esame, alla luce di fatti o elementi di prova nuovi, ulteriori informazioni a lui eventualmente sottoposte relative alla stessa situazione.
 
-###### Art. 15<sup>bis</sup>[^18] Esercizio del potere giurisdizionale in relazione al crimine di aggressione (Segnalazione da parte di uno Stato o di propria iniziativa)
+###### Art. 15<sup>bis</sup>[^19] Esercizio del potere giurisdizionale in relazione al crimine di aggressione (Segnalazione da parte di uno Stato o di propria iniziativa)
 
 <sup>1.</sup> La Corte può esercitare il proprio potere giurisdizionale in relazione al crimine di aggressione conformemente all’articolo 13 lettere a) e c), fermo restando le disposizioni qui di seguito.
 
@@ -317,7 +318,7 @@ La Corte può esercitare il proprio potere giurisdizionale su uno dei crimini di
 
 <sup>10.</sup> Il presente articolo non pregiudica le disposizioni relative all’esercizio del potere giurisdizionale in relazione agli altri crimini elencati all’articolo 5.
 
-###### Art. 15<sup>ter</sup>[^19] Esercizio del potere giurisdizionale in relazione al crimine di aggressione (Segnalazione da parte del Consiglio di sicurezza)
+###### Art. 15<sup>ter</sup>[^20] Esercizio del potere giurisdizionale in relazione al crimine di aggressione (Segnalazione da parte del Consiglio di sicurezza)
 
 <sup>1.</sup> La Corte può esercitare il proprio potere giurisdizionale in relazione al crimine di aggressione conformemente all’articolo 13 lettera b), fermo restando le disposizioni qui di seguito.
 
@@ -416,7 +417,7 @@ Pendente la decisione della Corte, il Procuratore può richiedere alla stessa l�
 
 <sup>3.</sup>
 
-Chiunque sia stato precedentemente giudicato da una diversa giurisdizione per condotte punibili anche ai sensi degli articoli 6, 7, 8 o 8<sup>bis</sup>, può essere giudicato dalla Corte solo se il procedimento di fronte all’altra giurisdizione:[^20]
+Chiunque sia stato precedentemente giudicato da una diversa giurisdizione per condotte punibili anche ai sensi degli articoli 6, 7, 8 o 8<sup>bis</sup>, può essere giudicato dalla Corte solo se il procedimento di fronte all’altra giurisdizione:[^21]
 
 - a) mirava a sottrarre la persona interessata alla sua responsabilità penale per crimini di competenza della Corte; o
 - b) in ogni caso non era stato condotto in modo indipendente ed imparziale, nel rispetto delle garanzie di un processo equo previste dal diritto internazionale, ma era stato condotto in modo da essere incompatibile, date le circostanze, con il fine di assicurare la persona interessata alla giustizia.
@@ -475,7 +476,7 @@ In conformità del presente Statuto, una persona è penalmente responsabile e pu
 - e) trattandosi di un crimine di genocidio, incita direttamente e pubblicamente altrui a commetterlo;
 - f) tenta di commettere il reato mediante atti che per via del loro carattere sostanziale rappresentano un inizio di esecuzione, senza tuttavia portare a termine il reato per via di circostanze indipendenti dalla sua volontà. Tuttavia la persona che desiste dallo sforzo volto a commettere il reato o ne impedisce in qualche modo l’espletamento, non può essere punita in forza del presente Statuto per il suo tentativo, qualora abbia completamente e volontariamente desistito dal suo progetto criminale.
 
-3<sup>bis</sup>. Con riferimento al crimine di aggressione, le disposizioni del presente articolo trovano applicazione solo per le persone in grado di esercitare effettivamente il controllo o di dirigere l’azione politica o militare di uno Stato.[^21]
+3<sup>bis</sup>. Con riferimento al crimine di aggressione, le disposizioni del presente articolo trovano applicazione solo per le persone in grado di esercitare effettivamente il controllo o di dirigere l’azione politica o militare di uno Stato.[^22]
 
 <sup>4.</sup> Nessuna disposizione del presente Statuto relativa alla responsabilità penale degli individui pregiudica la responsabilità degli Stati nel diritto internazionale.
 
@@ -2096,7 +2097,7 @@ Campo d’applicazione il 12 maggio 2022
 
 Riserve e dichiarazioni
 
-**Svizzera**[^22]
+**Svizzera**[^23]
 
 Dichiarazione in virtù dell’articolo 87 paragrafi 1 e 2
 
@@ -2108,27 +2109,28 @@ La Corte può notificare per posta direttamente al destinatario in Svizzera le p
 
 Dichiarazione in virtù dell’articolo 103 paragrafo 1
 
-Conformemente all’articolo 103 paragrafo 1 dello Statuto, la Svizzera dichiara di essere pronta ad assumersi l’onere dell’esecuzione delle pene privative della libertà inflitte dalla Corte a cittadini svizzeri o a persone che hanno il loro domicilio abituale in Svizzera.
+# Conformemente all’articolo 103 paragrafo 1 dello Statuto, la Svizzera dichiara di essere pronta ad assumersi l’onere dell’esecuzione delle pene privative della libertà inflitte dalla Corte a cittadini svizzeri o a persone che hanno il loro domicilio abituale in Svizzera.
 
 [^1]: Le mod. del 10 giu. 2010 (RS 0.312.12; RU 2015 3833) e dell’11 giu. 2010 (RS 0.312.11; RU 2015 3825) sono introdotte nel presente testo. Le stesse valgono comunque unicamente nei rapporti con gli Stati parte. Vedi pertanto il loro specifico campo d’applicazione.
 [^2]: Art. 1 cpv. 1 del DF del 22 giu. 2001 (RU 2002 3741).
 [^3]: RS 0.120
-[^4]: Abrogato dall’all. I n. 1 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 e con effetto per la Svizzera dal 10 set. 2016 (RU 2015 3825; FF 2014 1827).
+[^4]: Abrogato dall’all. I n. 1 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 e con effetto per la Svizzera dal 10 set. 2016 (RU 2015 3825 3823; FF 2014 1827).
 [^5]: RS 0.518.12; 0.518.23; 0.518.42; 0.518.51
-[^6]: Introdotto dall’all. I degli emendamenti del 14 dic. 2017, accettati dall’AF il 20 dic. 2019 ed in vigore per la Svizzera dal 7 lug. 2021 (RU 2021 334; FF 2019 3231).
-[^7]: Introdotto dall’all. II degli emendamenti del 14 dic. 2017, accettati dall’AF il 20 dic. 2019 ed in vigore per la Svizzera dal 7 lug. 2021 (RU 2021 334; FF 2019 3231).
-[^8]: Introdotto dall’all. III degli emendamenti del 14 dic. 2017, accettati dall’AF il 20 dic. 2019 ed in vigore per la Svizzera dal 7 lug. 2021 (RU 2021 334; FF 2019 3231).
-[^9]: Introdotto dall’all. I degli emendamenti del 10 giu. 2010 relativi ai crimini di guerra, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3833; FF 2014 1827).
-[^10]: Introdotto dall’all. I degli emendamenti del 10 giu. 2010 relativi ai crimini di guerra, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3833; FF 2014 1827).
-[^11]: Introdotto dall’all. I degli emendamenti del 10 giu. 2010 relativi ai crimini di guerra, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3833; FF 2014 1827).
-[^12]: Introdotto dall’all. I degli emendamenti del 14 dic. 2017, accettati dall’AF il 20 dic. 2019 ed in vigore per la Svizzera dal 7 lug. 2021 (RU 2021 334; FF 2019 3231).
-[^13]: Introdotto dall’all. II degli emendamenti del 14 dic. 2017, accettati dall’AF il 20 dic. 2019 ed in vigore per la Svizzera dal 7 lug. 2021 (RU 2021 334; FF 2019 3231).
-[^14]: Introdotto dall’all. III degli emendamenti del 14 dic. 2017, accettati dall’AF il 20 dic. 2019 ed in vigore per la Svizzera dal 7 lug. 2021 (RU 2021 334; FF 2019 3231).
-[^15]: Introdotto dal n. 2 dell’all. I degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825; FF 2014 1827).
-[^16]: RS 0.120
-[^17]: Nuovo testo giusta l’all. I n. 6 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825; FF 2014 1827).
-[^18]: Introdotto dall’all. I n. 3 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825; FF 2014 1827).
-[^19]: Introdotto dall’all. I n. 4 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2015 6(RU 2015 3825; FF 2014 1827).
-[^20]: Nuovo testo giusta l’all. I n. 7 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825; FF 2014 1827).
-[^21]: Introdotto dall’all. I n. 5 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825; FF 2014 1827).
-[^22]: Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741).
+[^6]: Introdotto dall’all. I degli emendamenti del 14 dic. 2017, accettati dall’AF il 20 dic. 2019 ed in vigore per la Svizzera dal 7 lug. 2021 (RU 2021 334 333; FF 2019 3231).
+[^7]: Introdotto dall’all. II degli emendamenti del 14 dic. 2017, accettati dall’AF il 20 dic. 2019 ed in vigore per la Svizzera dal 7 lug. 2021 (RU 2021 334 333; FF 2019 3231).
+[^8]: Introdotto dall’all. III degli emendamenti del 14 dic. 2017, accettati dall’AF il 20 dic. 2019 ed in vigore per la Svizzera dal 7 lug. 2021 (RU 2021 334 333; FF 2019 3231).
+[^9]: Introdotto dall’all. I degli emendamenti del 10 giu. 2010 relativi ai crimini di guerra, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3833 3823; FF 2014 1827).
+[^10]: Introdotto dall’all. I degli emendamenti del 10 giu. 2010 relativi ai crimini di guerra, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3833 3823; FF 2014 1827).
+[^11]: Introdotto dall’all. I degli emendamenti del 10 giu. 2010 relativi ai crimini di guerra, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3833 3823; FF 2014 1827).
+[^12]: Introdotto dall’all. I degli emendamenti del 14 dic. 2017, accettati dall’AF il 20 dic. 2019 ed in vigore per la Svizzera dal 7 lug. 2021 (RU 2021 334 333; FF 2019 3231).
+[^13]: Introdotto dall’all. II degli emendamenti del 14 dic. 2017, accettati dall’AF il 20 dic. 2019 ed in vigore per la Svizzera dal 7 lug. 2021 (RU 2021 334 333; FF 2019 3231).
+[^14]: Introdotto dall’all. III degli emendamenti del 14 dic. 2017, accettati dall’AF il 20 dic. 2019 ed in vigore per la Svizzera dal 7 lug. 2021 (RU 2021 334 333; FF 2019 3231).
+[^15]: Introdotto dall’all. I dell’emendamento del 6 dic. 2019, approvato dall’AF il 18 mar. 2022 ed in vigore per la Svizzera dal 21 set. 2023 (RU 2023 303, 302; FF 2022 708).
+[^16]: Introdotto dal n. 2 dell’all. I degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825 3823; FF 2014 1827).
+[^17]: RS 0.120
+[^18]: Nuovo testo giusta l’all. I n. 6 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825 3823; FF 2014 1827).
+[^19]: Introdotto dall’all. I n. 3 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825 3823; FF 2014 1827).
+[^20]: Introdotto dall’all. I n. 4 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2015 6(RU 2015 3825 3823; FF 2014 1827).
+[^21]: Nuovo testo giusta l’all. I n. 7 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825 3823; FF 2014 1827).
+[^22]: Introdotto dall’all. I n. 5 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 ed in vigore per la Svizzera dal 10 set. 2016 (RU 2015 3825 3823; FF 2014 1827).
+[^23]: Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741).
