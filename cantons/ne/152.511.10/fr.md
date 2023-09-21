@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.10"
 title: "Règlement concernant les traitements de la fonction publique"
 lang: "fr"
-version: "2023-08-14"
-source: "https://www.lexfind.ch/tolv/232295/fr"
+version: "2023-09-22"
+source: "https://www.lexfind.ch/tolv/232776/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10761"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 concernant les traitements de la fonction publique (RTFP)
 
 Etat au
-14 août 2023
+22 septembre 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -558,7 +558,7 @@ l’exercice d’une charge publique dans les limites fixées à l’article 31 
 
 11)
 
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017 et A du
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017 et A du
 17 août 2018 (FO 2018 N° 34) avec effet au 20 août 2018
 12) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017 et A du
 17 août 2018 (FO 2018 N° 34) avec effet au 20 août 2018
@@ -634,8 +634,8 @@ neuchâtelois.
 
 6
 
-Abrogés par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
-Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013. Dans tout
+Abrogés par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1er janvier 2013. Dans tout
 le texte, la désignation du département a été adaptée en application de l'article 12 de l'A fixant
 les attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
@@ -726,9 +726,9 @@ ou plus au moment de leur entrée en fonction, le barème est le suivant:
 - 8 échelons à 40 ans révolus au 1er janvier;
 17)
 
-Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
+Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1er janvier 2013
 Introduit par A du 8 février 2017 (FO 2017 N° 6) avec effet rétroactif au 1 er janvier 2017
-19) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+19) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 20) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 18)
 
@@ -867,8 +867,7 @@ dans les échelons sont celles en vigueur pour le personnel enseignant des
 d’enseignement
 public
 cantonaux,
-communaux
-et
+communaux et
 intercommunaux.
 Changement de
 Art. 2726) 1Lorsqu’un membre du personnel enseignant change de fonction
@@ -893,9 +892,9 @@ nouvelle fonction d’enseignement: elle conserve le nombre d’échelon-s qui
 
 Introduit par A du 27 août 2008 (FO 2008 N° 41) et modifié par A du 5 décembre 2016 (FO
 2016 N° 50) avec effet au 1er janvier 2017
-24) Abrogés par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+24) Abrogés par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
 25) Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er juin 2019
-26) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+26) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 
 9
 
@@ -1139,7 +1138,7 @@ spéciaux sont indemnisés, conformément à l'article 60, lettre a LSt.
 
 12
 
-Introduit par A du 11 décembre 2019 (FO 2019 N° 50) avec effet au 1 er janvier 2020
+Introduit par A du 11 décembre 2019 (FO 2019 N° 50) avec effet au 1er janvier 2020
 
 152.511.10
 Rétribution
@@ -1199,8 +1198,8 @@ Classe S
 31)
 
 Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-Introduit par A du 28 juin 2010 (FO 2010 N° 27) avec effet rétroactif au 1er janvier 2010
-33) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
+Introduit par A du 28 juin 2010 (FO 2010 N° 27) avec effet rétroactif au 1 er janvier 2010
+33) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013 et modifié
 par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017 et par A du 30 août
 2023 (FO 2023 N° 35) avec effet au 14 août 2023
 34) Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et modifié
@@ -1379,7 +1378,7 @@ de 5’718.05 à 5’818 francs
 
 40)
 
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 42) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 41)
@@ -2736,39 +2735,57 @@ Teneur selon A du 22 juin 2022 (RSN 152.513.42; FO 2022 N° 25) avec effet au 1 
 
 152.511.10
 
-Préprofessionnel
-
-Non professionnel
-
-Enseignement
-
 Conservatoire de musique neuchâtelois51)
 
 8
 
-Professeur-e
+Enseignement
+non professionnel
+
+Enseignement
+préprofessionnel
+
+Professeur-e*
+Chargé-e de cours enseignant-e*
+Professeur-e*
+Chargé-e de cours enseignant-e*
+
+Professeur-e invité-e**
+
 Classe B
 (30)
-Chargé-e de cours enseignant-e
-
-Professeur-e
 Classe E
 (24)
-Chargé-e de cours enseignant-e
+Montant forfaitaire
+correspondant à la
+classe B, échelon 12
 
-Stagiaire
+Fonctions
+transversales
+
+Intervenant-e Musique-écoles***
+
+Classe E
+
+Technologue***
+
+Classe B
+
+*Titre requis pour la fonction : Master en pédagogie instrumentale ou vocale d’une haute école
+de musique
+**Rémunération forfaitaire couvrant l’ensemble des heures définies pour la mission par la
+direction incluant la part des vacances et les jours fériés. Les professeur-e-s invité-e-s ne sont
+pas au bénéfice d’un 13e salaire. Exceptionnellement, en accord avec le service des ressources
+humaines de l’État, lorsque les compétences, l’expérience et la réputation de l’intéressé-e le
+justifient, jusqu’à 4 échelons supplémentaires peuvent être octroyés.
+***Pour ces fonctions, les vacances sont définies aux articles 47 à 47e et 52, al. 1bis du
+règlement général d’application de la loi sur le statut de la fonction publique dans l’enseignement
+(RSten), du 21 décembre 2005 et l’horaire de travail par le chapitre 2 du règlement des
+fonctionnaires (RDF), du 9 mars 2005.
 
 51)
 
-Master en pédagogie
-instrumentale
-ou vocale d’une haute
-école de musique
-
-Minimum de la classe E
-(30)
-- 10% de réduction
-
-Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er juin 2019
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er juin 2019 et modifié par A du 20 septembre 2023
+(FO 2023 N° 38) avec effet au 22 septembre 2023
 
 24
