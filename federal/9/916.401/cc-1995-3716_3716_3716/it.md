@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716"
 title: "Ordinanza del 27 giugno 1995 sulle epizoozie (OFE)"
 short: "OFE"
 lang: "it"
-version: "2023-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20230803/it/xml/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20230803-it-xml-2.xml"
+version: "2023-09-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3716_3716_3716/20230922/it/xml/fedlex-data-admin-ch-eli-cc-1995-3716_3716_3716-20230922-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle epizoozie
 
 (OFE)
 
-del 27 giugno 1995 (Stato 3 agosto 2023)
+del 27 giugno 1995 (Stato 22 settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -2740,15 +2740,15 @@ Il seme dei tori la cui analisi sierologica è od era positiva non può essere i
 
 ###### Art. 174b[^484] Riconoscimento ufficiale e sorveglianza
 
-<sup>1</sup> Tutti gli effettivi di bovini, bufali e bisonti sono riconosciuti ufficialmente indenni da BVD. In caso di sospetto di contagio, di sospetto di epizoozia o di epizoozia, all’effettivo interessato è sospeso o revocato il riconoscimento ufficiale fino alla cessazione del sequestro.
+<sup>1</sup> Tutti gli effettivi di bovini, bufali e bisonti sono riconosciuti ufficialmente indenni da BVD. In caso di sospetto di contagio, di sospetto di epizoozia o di epizoozia, all’effettivo interessato è sospeso o revocato il riconoscimento ufficiale fino alla cessazione di tutti i sequestri.[^485]
 
 <sup>2</sup> L’USAV emana prescrizioni tecniche riguardo allo svolgimento della sorveglianza degli effettivi di animali. Esso può inoltre prescrivere l’esame virologico riguardo alla BVD nei vitelli neonati e in quelli nati morti entro cinque giorni dal parto, e imporre un divieto di trasferimento per i vitelli neonati fino all’esito negativo delle analisi.
 
-###### Art. 174c[^485] Sospetto di contagio
+###### Art. 174c[^486] Sospetto di contagio
 
 <sup>1</sup> Vi è sospetto di contagio della BVD se sussistono indizi epidemiologici di un possibile contagio degli animali di un effettivo con il virus della BVD, anche se la fonte del contagio non può più essere identificata mediante la diagnosi di laboratorio.
 
-<sup>2</sup> In caso di sospetto di contagio il veterinario cantonale impone il divieto di trasferimento degli animali presumibilmente entrati in contatto con il virus della BVD e per i quali non si può escludere una gravidanza.[^486]
+<sup>2</sup> In caso di sospetto di contagio il veterinario cantonale impone il divieto di trasferimento degli animali presumibilmente entrati in contatto con il virus della BVD e per i quali non si può escludere una gravidanza.[^487]
 
 <sup>3</sup>
 
@@ -2757,81 +2757,81 @@ Il divieto di trasferimento di una bovina viene abrogato se:
 - a. risulta non gravida o la gravidanza termina prematuramente;
 - b. l’esito dell’esame virologico del vitello o del vitello nato morto è negativo.
 
-<sup>4</sup> Dalla nascita di un animale ai sensi del capoverso 2 fino all’esito negativo dell’esa-me virologico del vitello o del vitello nato morto nessun animale può lasciare l’azienda detentrice di animali in questione. È consentita la cessione diretta di animali al macello.[^487]
+<sup>4</sup> Dalla nascita di un animale ai sensi del capoverso 2 fino all’esito negativo dell’esa-me virologico del vitello o del vitello nato morto nessun animale può lasciare l’azienda detentrice di animali in questione. È consentita la cessione diretta di animali al macello.[^488]
 
-###### Art. 174d[^488] Sospetto di epizoozia
+###### Art. 174d[^489] Sospetto di epizoozia
 
 <sup>1</sup>
 
 Vi è sospetto di BVD se:
 
-- a.[^489] l’esito della prima analisi virologica è stato positivo; oppure
-- b.[^490] l’esito dell’esame sierologico di un gruppo di animali di un effettivo nel quadro della sorveglianza della BVD o della lotta alla BVD è positivo.
+- a.[^490] l’esito della prima analisi virologica è stato positivo; oppure
+- b.[^491] l’esito dell’esame sierologico di un gruppo di animali di un effettivo nel quadro della sorveglianza della BVD o della lotta alla BVD è positivo.
 
 <sup>2</sup>
 
-In caso di sospetto di epizoozia, per tutti gli effettivi dell’azienda detentrice di animali in questione il veterinario cantonale ordina:[^491]
+In caso di sospetto di epizoozia, per tutti gli effettivi dell’azienda detentrice di animali in questione il veterinario cantonale ordina:[^492]
 
 - a. il sequestro semplice di 1° grado fino alla verifica dell’inconsistenza del sospetto di epizoozia;
 - b. l’esame virologico riguardo alla BVD di tutti gli animali sospetti.
 
-<sup>3</sup> Il veterinario cantonale può estendere la validità dei provvedimenti di cui al capoverso 2 ad altri effettivi se vi sono indizi epidemiologici di una fonte di contagio esterna rispetto all’azienda detentrice di animali interessata.[^492]
+<sup>3</sup> Il veterinario cantonale può estendere la validità dei provvedimenti di cui al capoverso 2 ad altri effettivi se vi sono indizi epidemiologici di una fonte di contagio esterna rispetto all’azienda detentrice di animali interessata.[^493]
 
 <sup>4</sup> Il sospetto viene considerato inconsistente se l’esito dell’esame virologico di tutti gli animali controllati è negativo.
 
-###### Art. 174e[^493] Caso di epizoozia
+###### Art. 174e[^494] Caso di epizoozia
 
 <sup>1</sup>
 
-In caso di diagnosi di BVD il veterinario cantonale ordina il sequestro semplice di 1° grado di tutti gli effettivi dell’azienda detentrice di animali infetta. Ordina inoltre:[^494]
+In caso di diagnosi di BVD il veterinario cantonale ordina il sequestro semplice di 1° grado di tutti gli effettivi dell’azienda detentrice di animali infetta. Ordina inoltre:[^495]
 
 - a. la macellazione dell’animale infetto e dei discendenti delle femmine infette;
 - b. l’individuazione e l’esame virologico della madre dell’animale infetto;
 - c. lo svolgimento di accertamenti epidemiologici al fine di identificare la fonte del contagio;
-- d.[^495] l’identificazione degli animali entrati in contatto con l’animale infetto e per i quali non si può escludere una gravidanza;
+- d.[^496] l’identificazione degli animali entrati in contatto con l’animale infetto e per i quali non si può escludere una gravidanza;
 - e. l’esame virologico dei vitelli e dei vitelli nati morti, partoriti da bovine di cui alla lettera d, entro cinque giorni dal parto;
 - f. il divieto di trasferimento delle bovine di cui alla lettera d, il quale cessa se le bovine risultano non gravide o in caso di fine prematura della gravidanza, oppure se l’esito dell’esame virologico del vitello o del vitello nato morto è negativo;
 - g. il divieto di trasferimento dei vitelli di cui alla lettera e, il quale cessa se l’esito dell’esame virologico è negativo.
 
 <sup>2</sup> Al termine degli accertamenti epidemiologici il veterinario cantonale revoca il sequestro semplice di 1° grado, tuttavia solo dopo 14 giorni dall’eliminazione di tutti gli animali infetti dell’effettivo.
 
-<sup>2bis</sup> Al più tardi un anno dopo la revoca di tutti i sequestri, il veterinario cantonale ordina un’analisi sierologica di un gruppo di bovini dell’effettivo riguardo alla BVD.[^496]
+<sup>2bis</sup> Al più tardi un anno dopo la revoca di tutti i sequestri, il veterinario cantonale ordina un’analisi sierologica di un gruppo di bovini dell’effettivo riguardo alla BVD.[^497]
 
-<sup>3</sup> Dalla nascita di un animale ai sensi del capoverso 1 lettera d fino all’esito negativo dell’esame virologico del vitello o del vitello nato morto nessun animale può lasciare l’effettivo interessato. È consentita la cessione diretta di animali al macello.[^497]
+<sup>3</sup> Dalla nascita di un animale ai sensi del capoverso 1 lettera d fino all’esito negativo dell’esame virologico del vitello o del vitello nato morto nessun animale può lasciare l’effettivo interessato. È consentita la cessione diretta di animali al macello.[^498]
 
-###### Art. 174f[^498] Mercati e fiere di bestiame
+###### Art. 174f[^499] Mercati e fiere di bestiame
 
 Ai mercati e alle fiere di bestiame possono essere condotti soltanto animali provenienti da aziende detentrici di animali riconosciute indenni da BVD. Sono eccettuati i mercati di bestiame da macello se è garantita la cessione diretta al macello di tutti gli animali condotti a tali mercati.
 
-###### Art. 174g[^499] Vaccinazioni
+###### Art. 174g[^500] Vaccinazioni
 
 Le vaccinazioni contro la BVD sono vietate.
 
-###### Art. 174h e 174i[^500]
+###### Art. 174h e 174i[^501]
 
-### Sezione 9:[^501] Encefalopatie spongiformi trasmissibili
+### Sezione 9:[^502] Encefalopatie spongiformi trasmissibili
 
 #### A. Disposizioni comuni
 
-###### Art. 175[^502] Campo d’applicazione
+###### Art. 175[^503] Campo d’applicazione
 
 Fatto salvo l’articolo 181, le prescrizioni della presente sezione sono applicabili nella lotta contro le encefalopatie spongiformi trasmissibili (TSE) degli animali delle specie bovina, ovina e caprina.
 
 ###### Art. 176 Diagnosi e prelievo di campioni
 
-<sup>1</sup> La TSE è diagnosticata quando la proteina-prione modificata in maniera classica o atipica è stata messa in evidenza e il risultato è stato confermato dal laboratorio di riferimento.[^503]
+<sup>1</sup> La TSE è diagnosticata quando la proteina-prione modificata in maniera classica o atipica è stata messa in evidenza e il risultato è stato confermato dal laboratorio di riferimento.[^504]
 
 <sup>2</sup> I prelievi di campioni su animali macellati sono effettuati e registrati sotto la diretta sorveglianza del veterinario ufficiale.
 
-<sup>3</sup> I campioni possono essere analizzati unicamente nei laboratori riconosciuti dall’USAV. I processi d’analisi devono essere approvati dall’USAV.[^504]
+<sup>3</sup> I campioni possono essere analizzati unicamente nei laboratori riconosciuti dall’USAV. I processi d’analisi devono essere approvati dall’USAV.[^505]
 
-<sup>4</sup> L’USAV emana prescrizioni tecniche sul prelievo di campioni, sul trattamento delle carcasse degli animali e su ulteriori analisi.[^505]
+<sup>4</sup> L’USAV emana prescrizioni tecniche sul prelievo di campioni, sul trattamento delle carcasse degli animali e su ulteriori analisi.[^506]
 
 ###### Art. 177 Sorveglianza
 
 <sup>1</sup> Dopo aver sentito i Cantoni, l’USAV stabilisce un programma per la sorveglianza degli effettivi di bovini, ovini e caprini.
 
-<sup>2</sup> Dopo aver consultato i veterinari cantonali, stabilisce un piano d’emergenza per il caso in cui si manifesti una TSE non disciplinata dalla presente ordinanza.[^506]
+<sup>2</sup> Dopo aver consultato i veterinari cantonali, stabilisce un piano d’emergenza per il caso in cui si manifesti una TSE non disciplinata dalla presente ordinanza.[^507]
 
 ###### Art. 178 Ricerca
 
@@ -2839,7 +2839,7 @@ L’USAV sostiene la ricerca sulle correlazioni epidemiologiche nei casi di alte
 
 #### B. Encefalopatia spongiforme bovina (BSE)
 
-###### Art. 179[^507] Sorveglianza
+###### Art. 179[^508] Sorveglianza
 
 Gli animali della specie bovina devono essere esaminati dall’età, comprovata o presunta, di 48 mesi per accertare la presenza della proteina-prione modificata se:
 
@@ -2851,12 +2851,12 @@ Gli animali della specie bovina devono essere esaminati dall’età, comprovata 
 
 <sup>1</sup>
 
-Esiste sospetto clinico di BSE quando nei bovini:[^508]
+Esiste sospetto clinico di BSE quando nei bovini:[^509]
 
 - a. la produttività diminuisce progressivamente e si manifestano altri sintomi caratteristici della BSE;
 - b. la BSE non può essere esclusa clinicamente.
 
-<sup>2</sup> Esiste sospetto analitico-diagnostico di BSE quando la proteina-prione modificata è stata messa in evidenza in un bovino senza sospetto clinico.[^509]
+<sup>2</sup> Esiste sospetto analitico-diagnostico di BSE quando la proteina-prione modificata è stata messa in evidenza in un bovino senza sospetto clinico.[^510]
 
 ###### Art. 179b Provvedimenti in caso di sospetto
 
@@ -2866,13 +2866,13 @@ Esiste sospetto clinico di BSE quando nei bovini:[^508]
 
 <sup>3</sup>
 
-Se l’analisi clinica conferma il sospetto di BSE, il veterinario cantonale ordina:[^510]
+Se l’analisi clinica conferma il sospetto di BSE, il veterinario cantonale ordina:[^511]
 
-- a.[^511] che l’animale sospetto sia ucciso in modo incruento e la carcassa dell’animale sia immediatamente incenerita;
+- a.[^512] che l’animale sospetto sia ucciso in modo incruento e la carcassa dell’animale sia immediatamente incenerita;
 - b. che la testa dell’animale sia inviata al laboratorio di riferimento;
 - c. che siano registrati tutti gli animali della specie bovina nati nel periodo che va da un anno prima fino a un anno dopo la nascita dell’animale infetto e che durante questo periodo di tempo si sono trovati in un effettivo in cui l’animale infetto è nato ed è stato allevato.
 
-<sup>4</sup> Se durante il trasporto al macello o nel macello si manifesta un caso di sospetto secondo l’articolo 179*a* capoverso 1, ciò deve essere notificato immediatamente al controllo delle carni. L’animale non può essere macellato.[^512]
+<sup>4</sup> Se durante il trasporto al macello o nel macello si manifesta un caso di sospetto secondo l’articolo 179*a* capoverso 1, ciò deve essere notificato immediatamente al controllo delle carni. L’animale non può essere macellato.[^513]
 
 <sup>5</sup> Se la proteina-prione modificata viene messa in evidenza mediante analisi di laboratorio, il campione deve essere inviato immediatamente al laboratorio di riferimento per la conferma del risultato.
 
@@ -2887,25 +2887,25 @@ In caso di diagnosi di BSE il veterinario cantonale ordina che:
   siano esaminati clinicamente tutti gli animali della specie bovina di un effettivo in cui:
   - 1. si trovava l’animale infetto immediatamente prima dell’uccisione,
   - 2. l’animale infetto è nato ed è stato allevato;
-- c.[^513] siano registrati e, al più tardi al termine della fase produttiva, uccisi tutti gli animali della specie bovina nati nel periodo che va da un anno prima fino a un anno dopo la nascita dell’animale infetto e che durante questo periodo di tempo si sono trovati in un effettivo di cui alla lettera b numero 2;
+- c.[^514] siano registrati e, al più tardi al termine della fase produttiva, uccisi tutti gli animali della specie bovina nati nel periodo che va da un anno prima fino a un anno dopo la nascita dell’animale infetto e che durante questo periodo di tempo si sono trovati in un effettivo di cui alla lettera b numero 2;
 - d. siano uccisi tutti i discendenti diretti delle vacche infette nati durante i due anni che hanno preceduto la diagnosi;
-- e.[^514] siano prelevati ed esaminati campioni per accertare la presenza della proteina-prione modificata in tutti gli animali uccisi della specie bovina dall’età di 24 mesi;
+- e.[^515] siano prelevati ed esaminati campioni per accertare la presenza della proteina-prione modificata in tutti gli animali uccisi della specie bovina dall’età di 24 mesi;
 - f. siano puliti i luoghi e gli utensili contaminati.
 
 <sup>2</sup> Il veterinario cantonale attesta al detentore degli animali che le misure previste al capoverso 1 sono state eseguite e gli comunica il risultato degli esami.
 
 ###### Art. 179d Rimozione del materiale a rischio specificato e altri provvedimenti concernenti la macellazione e il taglio
 
-<sup>1</sup> Nei bovini di età superiore ai 12 mesi, sono considerati materiale a rischio specificato il cranio esclusa la mandibola inferiore, il cervello, gli occhi e il midollo spinale.[^515]
+<sup>1</sup> Nei bovini di età superiore ai 12 mesi, sono considerati materiale a rischio specificato il cranio esclusa la mandibola inferiore, il cervello, gli occhi e il midollo spinale.[^516]
 
 <sup>1bis</sup>
 
-Per i bovini provenienti da Stati con un rischio di BSE controllato o indeterminato secondo la decisione 2007/453/CE[^516] sono inoltre considerati materiale a rischio specificato:
+Per i bovini provenienti da Stati con un rischio di BSE controllato o indeterminato secondo la decisione 2007/453/CE[^517] sono inoltre considerati materiale a rischio specificato:
 
 - a. nei bovini di tutte le fasce d’età: le tonsille, gli ultimi quattro metri dell’intestino tenue, il cieco e il mesentere;
-- b. nei bovini di età superiore ai 30 mesi: la colonna vertebrale inclusi i gangli spinali, ad eccezione delle vertebre caudali, dell’apofisi spinale e delle apofisi traverse delle vertebre cervicali, toraciche e lombari, della *Crista sacralis* mediana e delle ali del sacro.[^517]
+- b. nei bovini di età superiore ai 30 mesi: la colonna vertebrale inclusi i gangli spinali, ad eccezione delle vertebre caudali, dell’apofisi spinale e delle apofisi traverse delle vertebre cervicali, toraciche e lombari, della *Crista sacralis* mediana e delle ali del sacro.[^518]
 
-<sup>2</sup> Il materiale a rischio specificato deve essere eliminato subito dopo la macellazione come sottoprodotto di origine animale della categoria 1 secondo l’articolo 22 OESA[^518].[^519]
+<sup>2</sup> Il materiale a rischio specificato deve essere eliminato subito dopo la macellazione come sottoprodotto di origine animale della categoria 1 secondo l’articolo 22 OESA[^519].[^520]
 
 <sup>3</sup> Dopo lo stordimento la base del cervello non può essere distrutta.
 
@@ -2917,7 +2917,7 @@ Per i bovini provenienti da Stati con un rischio di BSE controllato o indetermin
 
 #### C. Scrapie
 
-###### Art. 180[^520] Caso di sospetto
+###### Art. 180[^521] Caso di sospetto
 
 <sup>1</sup> Esiste sospetto clinico di scrapie quando negli ovini e nei caprini si manifestano prurito cronico, disturbi nervosi centrali o altri sintomi patologici caratteristici della scrapie.
 
@@ -2933,17 +2933,17 @@ Per i bovini provenienti da Stati con un rischio di BSE controllato o indetermin
 
 <sup>4</sup>
 
-Se l’analisi clinica conferma il sospetto di scrapie, il veterinario cantonale ordina:[^521]
+Se l’analisi clinica conferma il sospetto di scrapie, il veterinario cantonale ordina:[^522]
 
 - a. che l’animale sospetto sia ucciso in modo incruento e la carcassa dell’animale sia immediatamente incenerita;
 - b. che la testa dell’animale, comprese le tonsille, sia inviata al laboratorio di riferimento;
 - c. che tutti gli animali dell’effettivo vengano registrati.
 
-<sup>5</sup> Se durante il trasporto al macello o nel macello si manifesta un caso di sospetto secondo l’articolo 180 capoverso 1, ciò deve essere notificato immediatamente al controllo delle carni. L’animale può essere macellato unicamente con il permesso del veterinario cantonale.[^522]
+<sup>5</sup> Se durante il trasporto al macello o nel macello si manifesta un caso di sospetto secondo l’articolo 180 capoverso 1, ciò deve essere notificato immediatamente al controllo delle carni. L’animale può essere macellato unicamente con il permesso del veterinario cantonale.[^523]
 
 <sup>6</sup> Se la proteina-prione modificata viene messa in evidenza mediante analisi di laboratorio, il campione deve essere inviato immediatamente al laboratorio di riferimento per la conferma del risultato.
 
-###### Art. 180b[^523] Caso di epizoozia
+###### Art. 180b[^524] Caso di epizoozia
 
 <sup>1</sup>
 
@@ -2961,7 +2961,7 @@ In caso di diagnosi di scrapie nell’effettivo in cui è stato tenuto l’anima
 
 <sup>3</sup> Se gli animali di cui al capoverso 1 lettera f vengono sottoposti a una genotipizzazione, quelli che presentano almeno un allele ARR e nessun allele VRQ non vengono uccisi o macellati. Il sequestro semplice di 1° grado è revocato non appena nell’effettivo sono presenti solo animali con almeno un allele ARR e nessun allele VRQ.
 
-<sup>4</sup> Se vengono macellati animali di età inferiore ai due mesi (cpv. 1 lett. f), la testa e gli organi della cavità addominale vengono eliminati conformemente all’articolo 22 capoverso 1 OESA[^524].[^525]
+<sup>4</sup> Se vengono macellati animali di età inferiore ai due mesi (cpv. 1 lett. f), la testa e gli organi della cavità addominale vengono eliminati conformemente all’articolo 22 capoverso 1 OESA[^525].[^526]
 
 <sup>5</sup> Per alcune razze rare il veterinario cantonale può, in via eccezionale e dopo aver consultato l’USAV, rinunciare all’uccisione dell’effettivo (cpv. 1 lett. f). In questo caso per tutta la durata del sequestro l’effettivo deve essere visitato due volte all’anno dal veterinario ufficiale. Il sequestro è revocato se dopo due anni non è più comparso alcun caso di scrapie. Se durante il sequestro alcuni animali vengono ceduti per essere uccisi, le loro teste comprese le tonsille devono essere analizzate in un laboratorio di riferimento.
 
@@ -2973,9 +2973,9 @@ Negli ovini e nei caprini di età superiore ai dodici mesi o a cui è spuntato u
 
 - a. il cervello nella scatola cranica;
 - b. gli occhi;
-- c. il midollo spinale con la dura madre (*dura mater*).[^526]
+- c. il midollo spinale con la dura madre (*dura mater*).[^527]
 
-<sup>2</sup> Il materiale a rischio specificato deve essere eliminato subito dopo la macellazione come sottoprodotto di origine animale della categoria 1 (art. 22 OESA[^527]).[^528] Il midollo spinale può essere eliminato anche solo dopo il taglio, se proviene da carcasse indivise la cui colonna vertebrale non aperta, comprendente il midollo spinale, viene eliminata come materiale a rischio specificato.
+<sup>2</sup> Il materiale a rischio specificato deve essere eliminato subito dopo la macellazione come sottoprodotto di origine animale della categoria 1 (art. 22 OESA[^528]).[^529] Il midollo spinale può essere eliminato anche solo dopo il taglio, se proviene da carcasse indivise la cui colonna vertebrale non aperta, comprendente il midollo spinale, viene eliminata come materiale a rischio specificato.
 
 <sup>3</sup> Dopo lo stordimento la base del cervello non può essere distrutta.
 
@@ -2995,9 +2995,9 @@ Negli ovini e nei caprini di età superiore ai dodici mesi o a cui è spuntato u
 
 <sup>3</sup> Egli notifica immediatamente all’USAV ogni caso di encefalopatia spongiforme in altri animali.
 
-### Sezione 9a:[^529] Sindrome riproduttiva e respiratoria dei suini
+### Sezione 9a:[^530] Sindrome riproduttiva e respiratoria dei suini
 
-###### Art. 182[^530] Periodo d’incubazione
+###### Art. 182[^531] Periodo d’incubazione
 
 Il periodo di incubazione è di 21 giorni.
 
@@ -3005,7 +3005,7 @@ Il periodo di incubazione è di 21 giorni.
 
 Tutti gli effettivi di suini sono riconosciuti ufficialmente indenni da PRRS. In caso di sospetto o di epizoozia, all’effettivo colpito è tolto il riconoscimento ufficiale fino alla revoca del sequestro.
 
-###### Art. 184 Caso di sospetto[^531]
+###### Art. 184 Caso di sospetto[^532]
 
 <sup>1</sup>
 
@@ -3016,9 +3016,9 @@ Vi è sospetto di PRRS quando:
 - c. i decessi delle scrofe madri aumentano;
 - d. la capacità d’ingrasso scende di oltre il 20 per cento;
 - e. l’analisi sierologica su un animale è risultata positiva; oppure
-- f.[^532] per unʼinseminazione artificiale o un trasferimento embrionale sono stati utilizzati seme, ovuli o embrioni importati.
+- f.[^533] per unʼinseminazione artificiale o un trasferimento embrionale sono stati utilizzati seme, ovuli o embrioni importati.
 
-<sup>2</sup> Non vi è sospetto ai sensi del capoverso 1 lettera f se per unʼinseminazione artificiale o un trasferimento embrionale sono stati utilizzati seme, ovuli o embrioni congelati importati provenienti da un’azienda che è risultata negativa al test del virus di PRRS non prima di 90 giorni dopo il prelievo.[^533]
+<sup>2</sup> Non vi è sospetto ai sensi del capoverso 1 lettera f se per unʼinseminazione artificiale o un trasferimento embrionale sono stati utilizzati seme, ovuli o embrioni congelati importati provenienti da un’azienda che è risultata negativa al test del virus di PRRS non prima di 90 giorni dopo il prelievo.[^534]
 
 ###### Art. 185 Provvedimenti in caso di sospetto
 
@@ -3033,15 +3033,15 @@ Ordina inoltre i seguenti provvedimenti:
 - c. l’analisi sierologica di un campione rappresentativo di animali di tutte le unità produttive quando nell’effettivo non è emerso alcun problema;
 - d. la messa in evidenza del virus quando il campione rappresentativo (lett. b e c) si compone di animali morti;
 - e. l’eliminazione del seme dei verri risultati positivi all’analisi sierologica;
-- f.[^534] lʼanalisi sierologica e la messa in evidenza del virus in un campione rappresentativo di scrofe madri sottoposte a inseminazione artificiale o a trasferimento embrionale per i quali sono stati utilizzati seme, ovuli o embrioni importati.
+- f.[^535] lʼanalisi sierologica e la messa in evidenza del virus in un campione rappresentativo di scrofe madri sottoposte a inseminazione artificiale o a trasferimento embrionale per i quali sono stati utilizzati seme, ovuli o embrioni importati.
 
-<sup>3</sup> La definizione del campione rappresentativo (cpv. 2 lett. b, c e f) avviene in base ai dati dell’effettivo e dopo aver consultato l’USAV.[^535]
+<sup>3</sup> La definizione del campione rappresentativo (cpv. 2 lett. b, c e f) avviene in base ai dati dell’effettivo e dopo aver consultato l’USAV.[^536]
 
-<sup>3bis</sup> Le analisi di cui al capoverso 2 lettera f possono essere effettuate al più presto 21 giorni dopo lʼinseminazione artificiale o il trasferimento embrionale.[^536]
+<sup>3bis</sup> Le analisi di cui al capoverso 2 lettera f possono essere effettuate al più presto 21 giorni dopo lʼinseminazione artificiale o il trasferimento embrionale.[^537]
 
 <sup>4</sup> Il veterinario cantonale revoca il sequestro se l’analisi degli animali secondo il capoverso 2 è risultata negativa.
 
-###### Art. 185a[^537] Caso di epizoozia
+###### Art. 185a[^538] Caso di epizoozia
 
 <sup>1</sup> In caso di diagnosi di PRRS il veterinario cantonale ordina il sequestro semplice di 1° grado dell’effettivo infetto.
 
@@ -3063,11 +3063,11 @@ Il veterinario cantonale revoca il sequestro dopo che:
 
 <sup>5</sup> L’analisi di cui al capoverso 4 lettera b può essere effettuata al più presto 21 giorni dopo l’eliminazione dell’ultimo animale infetto.
 
-<sup>6</sup> La definizione del campione rappresentativo per l’analisi di verifica avviene in base ai dati dell’effettivo e dopo aver consultato l’USAV*.*[^538]
+<sup>6</sup> La definizione del campione rappresentativo per l’analisi di verifica avviene in base ai dati dell’effettivo e dopo aver consultato l’USAV*.*[^539]
 
-### Sezione 10: Infezioni veneree da Campylobacter fetus e Tritrichomonas foetus[^539]
+### Sezione 10: Infezioni veneree da Campylobacter fetus e Tritrichomonas foetus[^540]
 
-###### Art. 186[^540] Campo d’applicazione
+###### Art. 186[^541] Campo d’applicazione
 
 Le disposizioni della presente sezione sono applicabili nella lotta contro le infezioni veneree causate da *Campylobacter fetus*ssp*. veneralis* e *Tritrichomonas foetus*negli animali della specie bovina, nei bufali e nei bisonti.
 
@@ -3083,7 +3083,7 @@ Il veterinario cantonale ordina l’isolamento degli animali sospetti di infezio
 
 <sup>1</sup>
 
-In caso di diagnosi di un’infezione venerea, il veterinario cantonale ordina il sequestro semplice di 1° grado per tutti gli animali in età riproduttiva dell’effettivo infetto. Ordina inoltre che nell’effettivo infetto:[^541]
+In caso di diagnosi di un’infezione venerea, il veterinario cantonale ordina il sequestro semplice di 1° grado per tutti gli animali in età riproduttiva dell’effettivo infetto. Ordina inoltre che nell’effettivo infetto:[^542]
 
 - a. siano esaminati tutti gli animali in età riproduttiva;
 - b. sia praticata l’inseminazione artificiale;
@@ -3097,7 +3097,7 @@ Egli revoca il sequestro:
 - a. per le bovine infette o sospette di contaminazione, qualora il duplice esame effettuato nell’intervallo di due settimane sia risultato negativo;
 - b. per i tori infetti o sospetti di contaminazione, qualora sia risultato negativo il triplice esame effettuato ad intervalli di due settimane.
 
-### Sezione 10a:[^542] Besnoitiosi
+### Sezione 10a:[^543] Besnoitiosi
 
 ###### Art. 189a Campo dʼapplicazione e diagnosi
 
@@ -3143,7 +3143,7 @@ Revoca il sequestro dopo che:
 
 ### Sezione 11: Brucellosi ovicaprina
 
-###### Art. 190[^543] Campo d’applicazione e periodo d’incubazione
+###### Art. 190[^544] Campo d’applicazione e periodo d’incubazione
 
 <sup>1</sup> Le disposizioni della presente sezione sono applicabili nella lotta contro la brucellosi ovicaprina a seguito di infezioni da *Brucella abortus, B. melitensis* e *B. suis*.
 
@@ -3181,7 +3181,7 @@ In caso di diagnosi di brucellosi ovicaprina, il veterinario cantonale ordina il
 - a. l’eliminazione immediata di tutto l’effettivo; se meno del 10 per cento degli animali sono infetti, l’eliminazione può limitarsi agli animali infetti;
 - b. l’uccisione immediata e l’eliminazione degli animali che hanno abortito o nei quali è stato evidenziato l’agente infettivo;
 - c. l’eliminazione di tutte le secondine e dei feti abortiti;
-- d. l’eliminazione del latte proveniente da animali infetti o sospetti come sottoprodotto di origine animale della categoria 2 ai sensi dell’articolo 6 OESA[^544] o la bollitura dello stesso e la sua utilizzazione come alimento per animali;
+- d. l’eliminazione del latte proveniente da animali infetti o sospetti come sottoprodotto di origine animale della categoria 2 ai sensi dell’articolo 6 OESA[^545] o la bollitura dello stesso e la sua utilizzazione come alimento per animali;
 - e. la pulizia e la disinfezione delle stalle.
 
 <sup>2</sup>
@@ -3189,7 +3189,7 @@ In caso di diagnosi di brucellosi ovicaprina, il veterinario cantonale ordina il
 Egli revoca il sequestro dopo che:
 
 - a. tutti gli animali dell’effettivo sono stati eliminati e le stalle sono state pulite e disinfettate; o
-- [tab] b.[^545] due analisi sierologiche o allergologiche di tutti gli ovini e i caprini di età superiore ai sei mesi hanno dato esito negativo; la prima analisi deve essere effettuata al più presto 90 giorni dopo l’eliminazione dell’ultimo animale sospetto o infetto e la seconda al più presto 180 giorni dopo la prima analisi.
+- [tab] b.[^546] due analisi sierologiche o allergologiche di tutti gli ovini e i caprini di età superiore ai sei mesi hanno dato esito negativo; la prima analisi deve essere effettuata al più presto 90 giorni dopo l’eliminazione dell’ultimo animale sospetto o infetto e la seconda al più presto 180 giorni dopo la prima analisi.
 
 ###### Art. 195 Macellazione
 
@@ -3201,11 +3201,11 @@ Egli revoca il sequestro dopo che:
 
 ### Sezione 12: Agalassia contagiosa
 
-###### Art. 196 Campo d’applicazione[^546]
+###### Art. 196 Campo d’applicazione[^547]
 
 <sup>1</sup> Le prescrizioni della presente sezione sono applicabili nella lotta contro l’agalassia contagiosa delle pecore da latte e delle capre.
 
-<sup>2</sup> ... [^547]
+<sup>2</sup> ... [^548]
 
 <sup>3</sup> Il periodo d’incubazione è di 30 giorni.
 
@@ -3235,17 +3235,17 @@ Egli revoca il sequestro dopo che:
 
 ### Sezione 13: ...
 
-###### Art. 200 a 203a[^548]
+###### Art. 200 a 203a[^549]
 
-### Sezione 14: Epizoozie equine: morbo coitale maligno e anemia infettiva[^549]
+### Sezione 14: Epizoozie equine: morbo coitale maligno e anemia infettiva[^550]
 
 ###### Art. 204 Campo d’applicazione e diagnosi
 
-<sup>1</sup> Le disposizioni della presente sezione sono applicabili nella lotta contro il morbo coitale maligno e l’anemia infettiva in cavalli, asini, zebre e loro incroci.[^550]
+<sup>1</sup> Le disposizioni della presente sezione sono applicabili nella lotta contro il morbo coitale maligno e l’anemia infettiva in cavalli, asini, zebre e loro incroci.[^551]
 
 <sup>2</sup> L’USAV determina i metodi d’analisi per diagnosticare le epizoozie equine. Tiene conto al riguardo dei metodi d’analisi riconosciuti dall’Ufficio internazionale delle epizoozie.
 
-###### Art. 205[^551]
+###### Art. 205[^552]
 
 ###### Art. 206 Caso di sospetto e di epizoozia
 
@@ -3260,9 +3260,9 @@ In caso di epizoozia, il veterinario cantonale ordina:
 - c. l’eliminazione degli animali infetti;
 - d. la pulizia e la disinfezione delle stalle.
 
-<sup>2bis</sup> In caso di diagnosi di anemia infettiva il veterinario cantonale ordina inoltre l’estensione del sequestro semplice di 1° grado a tutte le aziende detentrici di equidi ubicate nell’area circostante l’effettivo infetto entro un raggio di almeno un chilometro.[^552]
+<sup>2bis</sup> In caso di diagnosi di anemia infettiva il veterinario cantonale ordina inoltre l’estensione del sequestro semplice di 1° grado a tutte le aziende detentrici di equidi ubicate nell’area circostante l’effettivo infetto entro un raggio di almeno un chilometro.[^553]
 
-<sup>3</sup> ... [^553]
+<sup>3</sup> ... [^554]
 
 <sup>4</sup> Il sequestro è revocato quando l’analisi degli animali rimanenti rivela che essi sono indenni da agenti dell’epizoozia.
 
@@ -3271,11 +3271,11 @@ In caso di epizoozia, il veterinario cantonale ordina:
 In caso di anemia infettiva il sequestro viene revocato se:
 
 - a. dopo l’eliminazione degli animali infetti, tutti gli equidi restanti sono stati esaminati due volte a distanza di almeno 90 giorni e l’esito delle analisi di laboratorio è stato negativo; oppure
-- b. gli animali infetti sono stati eliminati e si accerta che dalla loro introduzione nell’effettivo sono stati tenuti secondo modalità che consentono di escludere una propagazione della malattia.[^554]
+- b. gli animali infetti sono stati eliminati e si accerta che dalla loro introduzione nell’effettivo sono stati tenuti secondo modalità che consentono di escludere una propagazione della malattia.[^555]
 
 ### Sezione 15: Brucellosi dei suini
 
-###### Art. 207[^555] Campo d’applicazione e periodo d’incubazione
+###### Art. 207[^556] Campo d’applicazione e periodo d’incubazione
 
 <sup>1</sup> Le disposizioni della presente sezione sono applicabili nella lotta contro la brucellosi dei suini a seguito di infezioni da *Brucella abortus*, *B. melitensis* e *B. suis*.
 
@@ -3317,7 +3317,7 @@ Egli revoca il sequestro dopo che:
 
 ### Sezione 1: In generale
 
-###### Art. 212[^556]
+###### Art. 212[^557]
 
 Il presente capitolo contempla le epizoozie da combattere ad eccezione della peste dei gamberi e dellʼinfezione da virus della malattia dei puntini bianchi dei crostacei.
 
@@ -3353,21 +3353,21 @@ In caso di diagnosi di leptospirosi, il veterinario cantonale ordina nell’effe
 
 Le perdite di animali secondo l’articolo 32 capoverso 1 lettere a e b LFE non sono indennizzate.
 
-### Sezione 3:[^557] Artrite encefalite virale caprina[^558]
+### Sezione 3:[^558] Artrite encefalite virale caprina[^559]
 
 ###### Art. 217 Diagnosi
 
-<sup>1</sup> È diagnosticata l’artrite encefalite virale caprina (AEC) qualora l’analisi sierologica abbia dato esito positivo o sia stato messo in evidenza l’agente infettivo.[^559]
+<sup>1</sup> È diagnosticata l’artrite encefalite virale caprina (AEC) qualora l’analisi sierologica abbia dato esito positivo o sia stato messo in evidenza l’agente infettivo.[^560]
 
 <sup>2</sup> L’USAV definisce i metodi di analisi per la messa in evidenza dell’AEC.
 
 <sup>3</sup> Il periodo di incubazione è di due anni.
 
-###### Art. 218 Riconoscimento ufficiale[^560]
+###### Art. 218 Riconoscimento ufficiale[^561]
 
 <sup>1</sup> Tutti gli effettivi di caprini sono riconosciuti ufficialmente indenni da AEC. In caso di sospetto o di epizoozia, all’effettivo colpito è tolto il riconoscimento ufficiale fino alla revoca del sequestro.
 
-<sup>2</sup> ...[^561]
+<sup>2</sup> ...[^562]
 
 ###### Art. 219 Caso di sospetto
 
@@ -3384,7 +3384,7 @@ Vi è sospetto di AEC quando sintomi clinici lo indicano. Se vi è un tale sospe
 
 <sup>4</sup>
 
-Il sospetto di contagio risulta invalidato quando:[^562]
+Il sospetto di contagio risulta invalidato quando:[^563]
 
 - a. due analisi degli animali sospetti di contagio, effettuate a intervalli di sei mesi, hanno fornito un risultato negativo; o
 - b. gli animali sospetti di contagio sono stati immediatamente eliminati e un’analisi di tutti gli animali, effettuata sei mesi più tardi, ha fornito un risultato negativo.
@@ -3435,7 +3435,7 @@ In caso di diagnosi di salmonellosi negli animali ad unghia fessa, il veterinari
 - c. la pulizia e la disinfezione quotidiana dei luoghi e degli utensili infetti;
 - d. la pastorizzazione o la bollitura del latte di animali portatori di salmonelle, se utilizzato come alimento per animali.
 
-<sup>2</sup> Il detentore di animali può fornire per la macellazione solo animali clinicamente sani. A tal fine necessita dell’autorizzazione del veterinario ufficiale. Questi appone sul certificato d’accompagnamento la menzione «Salmonellosi, per macellazione diretta a ...».[^563]
+<sup>2</sup> Il detentore di animali può fornire per la macellazione solo animali clinicamente sani. A tal fine necessita dell’autorizzazione del veterinario ufficiale. Questi appone sul certificato d’accompagnamento la menzione «Salmonellosi, per macellazione diretta a ...».[^564]
 
 <sup>3</sup> Se altri animali, diversi da quelli ad unghia fessa, contraggono la salmonellosi, vanno adottati i provvedimenti di cui ai capoversi 1 e 2, nella misura in cui siano idonei ad evitare una messa in pericolo dell’uomo oppure un’ulteriore diffusione dell’epizoozia.
 
@@ -3450,7 +3450,7 @@ Il veterinario cantonale revoca i provvedimenti di sequestro se gli animali port
 
 I detentori di animali ad unghia fessa e di pollame adottano misure igieniche al fine di evitare infezioni da salmonelle. Provvedono in particolare alla pulizia e alla disinfezione delle stalle e degli utensili prima di ogni reintroduzione di animali nell’effettivo, nonché alla disinfestazione.
 
-###### Art. 226[^564]
+###### Art. 226[^565]
 
 ###### Art. 227 Indennità
 
@@ -3458,7 +3458,7 @@ Le perdite di animali secondo l’articolo 32 capoverso 1 lettere a, b e d LFE n
 
 ### Sezione 5: ...
 
-###### Art. 228 e 229[^565]
+###### Art. 228 e 229[^566]
 
 ### Sezione 6: Ipodermosi
 
@@ -3490,7 +3490,7 @@ Le perdite di animali secondo l’articolo 32 capoverso 1 lettere a e c LFE non 
 
 <sup>1</sup> Il laboratorio notifica al veterinario cantonale i risultati positivi delle analisi sierologiche o batteriologiche.
 
-<sup>1bis</sup> I becchi tenuti insieme agli arieti devono essere esaminati in caso di risultato sierologico o batteriologico positivo in un ariete dello stesso effettivo.[^566]
+<sup>1bis</sup> I becchi tenuti insieme agli arieti devono essere esaminati in caso di risultato sierologico o batteriologico positivo in un ariete dello stesso effettivo.[^567]
 
 <sup>2</sup> Le altre prescrizioni degli articoli 61–64 non sono applicabili.
 
@@ -3506,9 +3506,9 @@ Il Cantone può ordinare che:
 
 Le perdite di animali secondo l’articolo 32 capoverso 1 lettere a, b e c LFE non sono indennizzate.
 
-### Sezione 8:[^567] Paratubercolosi
+### Sezione 8:[^568] Paratubercolosi
 
-###### Art. 236a[^568] Campo d’applicazione
+###### Art. 236a[^569] Campo d’applicazione
 
 Le disposizioni della presente sezione sono applicabili nella lotta contro la paratubercolosi degli animali delle specie bovina, ovina e caprina, dei bisonti, dei bufali e dei camelidi nonché dei ruminanti selvatici tenuti in parchi.
 
@@ -3536,9 +3536,9 @@ Le disposizioni della presente sezione sono applicabili nella lotta contro la pa
 
 In qualsiasi caso di sospetto, il veterinario cantonale ordina inoltre che:
 
-- [tab] a.[^569] l’animale sospetto sia isolato e sottoposto al divieto di trasferimento;
-- [tab] b.[^570] i discendenti di esemplari femmina di cui alla lettera a che sono nati entro gli ultimi 12 mesi prima del caso di sospetto vengano sottoposti a divieto di trasferimento;
-- c. il latte dell’animale sospetto sia eliminato come sottoprodotto di origine animale della categoria 2 secondo l’articolo 6 OESA[^571].
+- [tab] a.[^570] l’animale sospetto sia isolato e sottoposto al divieto di trasferimento;
+- [tab] b.[^571] i discendenti di esemplari femmina di cui alla lettera a che sono nati entro gli ultimi 12 mesi prima del caso di sospetto vengano sottoposti a divieto di trasferimento;
+- c. il latte dell’animale sospetto sia eliminato come sottoprodotto di origine animale della categoria 2 secondo l’articolo 6 OESA[^572].
 
 <sup>4</sup>
 
@@ -3551,74 +3551,74 @@ Il sospetto di paratubercolosi è considerato confutato:
 
 <sup>1</sup>
 
-In qualsiasi caso di epizoozia, il veterinario cantonale ordina inoltre che:[^572]
+In qualsiasi caso di epizoozia, il veterinario cantonale ordina inoltre che:[^573]
 
-- [tab] a.[^573] gli animali infetti siano isolati, uccisi ed eliminati;
-- a<sup>bis</sup>.[^574] i discendenti di esemplari femmina di cui alla lettera a che sono nati entro gli ultimi 12 mesi prima del caso di epizoozia vengano isolati e macellati al più tardi entro l’età di 12 mesi;
+- [tab] a.[^574] gli animali infetti siano isolati, uccisi ed eliminati;
+- a<sup>bis</sup>.[^575] i discendenti di esemplari femmina di cui alla lettera a che sono nati entro gli ultimi 12 mesi prima del caso di epizoozia vengano isolati e macellati al più tardi entro l’età di 12 mesi;
 - b. gli animali dell’effettivo che appartengono a specie ricettive siano sottoposti ad analisi clinica;
-- c. il latte degli animali sospetti o infetti sia eliminato come sottoprodotto di origine animale della categoria 2 secondo l’articolo 6 OESA[^575];
+- c. il latte degli animali sospetti o infetti sia eliminato come sottoprodotto di origine animale della categoria 2 secondo l’articolo 6 OESA[^576];
 - d. le stalle siano pulite e disinfettate.
 
-<sup>1bis</sup> Per gli animali di cui al capoverso 1 lettera a<sup>bis</sup> il veterinario cantonale ordina un divieto di trasferimento fino alla loro macellazione.[^576]
+<sup>1bis</sup> Per gli animali di cui al capoverso 1 lettera a<sup>bis</sup> il veterinario cantonale ordina un divieto di trasferimento fino alla loro macellazione.[^577]
 
 <sup>2</sup>
 
-Il veterinario cantonale revoca il sequestro di cui al capoverso 1 dopo che: [^577]
+Il veterinario cantonale revoca il sequestro di cui al capoverso 1 dopo che: [^578]
 
 - a. l’analisi clinica si è conclusa senza individuare nessun animale sospetto; e
-- b.[^578] gli animali infetti sono stati uccisi ed eliminati e le stalle sono state pulite e disinfettate.
+- b.[^579] gli animali infetti sono stati uccisi ed eliminati e le stalle sono state pulite e disinfettate.
 
 ###### Art. 239 Indennità
 
 Le perdite di animali ai sensi dell’articolo 32 capoverso 1 lettere a, b e d LFE non sono indennizzate.
 
-### Sezione 8a:[^579] Febbre catarrale ovina e malattia emorragica epizootica[^580]
+### Sezione 8a:[^580] Febbre catarrale ovina e malattia emorragica epizootica[^581]
 
-###### Art. 239a[^581] In generale
+###### Art. 239a[^582] In generale
 
-<sup>1</sup> Sono considerati ricettivi alla febbre catarrale ovina (Blue tongue o «malattia della lingua blu») e alla malattia emorragica epizootica (EHD) tutti gli artiodattili, ad eccezione dei suini.[^582]
+<sup>1</sup> Sono considerati ricettivi alla febbre catarrale ovina (Blue tongue o «malattia della lingua blu») e alla malattia emorragica epizootica (EHD) tutti gli artiodattili, ad eccezione dei suini.[^583]
 
-<sup>2</sup> La febbre catarrale ovina è diagnosticata quando, in un effettivo di animali ricettivi, è stato messo in evidenza il virus della febbre catarrale ovina dei sierotipi 1–24.[^583]
+<sup>2</sup> La febbre catarrale ovina è diagnosticata quando, in un effettivo di animali ricettivi, è stato messo in evidenza il virus della febbre catarrale ovina dei sierotipi 1–24.[^584]
 
 <sup>3</sup> La EHD è diagnosticata quando, in un effettivo di animali ricettivi, è stato messo in evidenza il virus della EHD.
 
 ###### Art. 239b Sorveglianza
 
-Dopo avere consultato i Cantoni, l’USAV può stabilire un programma:[^584]
+Dopo avere consultato i Cantoni, l’USAV può stabilire un programma:[^585]
 
 - a. per la sorveglianza degli effettivi di animali ricettivi;
-- b.[^585] per la sorveglianza delle specie di zanzare vettrici dei virus della febbre catarrale ovina e della EHD.
+- b.[^586] per la sorveglianza delle specie di zanzare vettrici dei virus della febbre catarrale ovina e della EHD.
 
 ###### Art. 239c Caso di sospetto
 
 <sup>1</sup>
 
-In caso di sospetto di epizoozia di febbre catarrale ovina o di EHD oppure di contagio, il veterinario cantonale ordina il sequestro semplice di 1° grado dell’effettivo sospetto. Ordina inoltre:[^586]
+In caso di sospetto di epizoozia di febbre catarrale ovina o di EHD oppure di contagio, il veterinario cantonale ordina il sequestro semplice di 1° grado dell’effettivo sospetto. Ordina inoltre:[^587]
 
-- a.[^587] a seconda della situazione iniziale: l’esame degli animali sospettati di avere i virus della febbre catarrale ovina e della EHD o uno dei due agenti infettivi;
+- a.[^588] a seconda della situazione iniziale: l’esame degli animali sospettati di avere i virus della febbre catarrale ovina e della EHD o uno dei due agenti infettivi;
 - b. provvedimenti atti a ridurre la popolazione di zanzare nelle immediate vicinanze degli animali.
 
 <sup>2</sup> Il sospetto è considerato confutato quando non si è più riscontrato nessun virus.
 
-<sup>3</sup> L’USAV può emanare prescrizioni tecniche riguardo al prelievo dei campioni e alla loro analisi, nonché riguardo ai provvedimenti che permettono di ridurre la popolazione delle zanzare vettrici.[^588]
+<sup>3</sup> L’USAV può emanare prescrizioni tecniche riguardo al prelievo dei campioni e alla loro analisi, nonché riguardo ai provvedimenti che permettono di ridurre la popolazione delle zanzare vettrici.[^589]
 
 ###### Art. 239d Caso di epizoozia
 
 <sup>1</sup>
 
-In caso di diagnosi di febbre catarrale ovina o di EHD, il veterinario cantonale ordina il sequestro semplice di 1° grado dell’effettivo infetto. Ordina inoltre:[^589]
+In caso di diagnosi di febbre catarrale ovina o di EHD, il veterinario cantonale ordina il sequestro semplice di 1° grado dell’effettivo infetto. Ordina inoltre:[^590]
 
 - a. l’abbattimento e l’eliminazione degli animali gravemente ammalati;
 - b. provvedimenti atti a ridurre la popolazione di zanzare nelle immediate vicinanze degli animali.
 
 <sup>2</sup>
 
-Il veterinario cantonale leva il sequestro se tutti gli animali ricettivi dell’effettivo:[^590]
+Il veterinario cantonale leva il sequestro se tutti gli animali ricettivi dell’effettivo:[^591]
 
 - a. sono stati sottoposti due volte a esame sierologico a distanza di almeno 60 giorni e non è stato riscontrato alcun nuovo contagio; oppure
-- b.[^591] sono stati vaccinati almeno 60 giorni prima contro l’epizoozia constatata.
+- b.[^592] sono stati vaccinati almeno 60 giorni prima contro l’epizoozia constatata.
 
-###### Art. 239e[^592] Zona delimitata a causa della febbre catarrale ovina o della EHD
+###### Art. 239e[^593] Zona delimitata a causa della febbre catarrale ovina o della EHD
 
 <sup>1</sup> La zona delimitata a causa della febbre catarrale ovina o della EHD comprende un territorio del raggio di circa 100 km intorno agli effettivi infetti. Per delimitare tale zona occorre tenere conto della situazione geografica, delle possibilità di controllo e delle osservazioni epidemiologiche.
 
@@ -3628,19 +3628,19 @@ Il veterinario cantonale leva il sequestro se tutti gli animali ricettivi dell�
 
 ###### Art. 239f Periodi e territori privi di vettori
 
-<sup>1</sup> Dopo avere consultato i Cantoni, l’USAV può dichiarare privi del vettore periodi e territori nei quali non vi sia stata alcuna attività o vi sia stata un’attività ridotta degli insetti che possono essere vettori del virus della febbre catarrale ovina o della EHD.[^593]
+<sup>1</sup> Dopo avere consultato i Cantoni, l’USAV può dichiarare privi del vettore periodi e territori nei quali non vi sia stata alcuna attività o vi sia stata un’attività ridotta degli insetti che possono essere vettori del virus della febbre catarrale ovina o della EHD.[^594]
 
 <sup>2</sup> Durante i periodi e nei territori privi di vettore, il veterinario cantonale può rinunciare, completamente o parzialmente, al sequestro e ai provvedimenti per ridurre la presenza di zanzare vettrici e per le vaccinazioni.
 
-###### Art. 239g[^594] Vaccinazioni
+###### Art. 239g[^595] Vaccinazioni
 
 Dopo avere consultato i Cantoni, l’USAV può prescrivere vaccinazioni contro la febbre catarrale ovina o la EHD per gli animali ricettivi. In questo caso, stabilisce in un’ordinanza i territori all’interno dei quali è prescritta la vaccinazione nonché il tipo e l’impiego di vaccini.
 
-###### Art. 239h[^595] Indennità
+###### Art. 239h[^596] Indennità
 
 <sup>1</sup> Le perdite di animali di cui all’articolo 32 capoverso 1 lettere b–d LFE non sono indennizzate.
 
-<sup>2</sup> ...[^596]
+<sup>2</sup> ...[^597]
 
 ### Sezione 9: Metrite contagiosa equina
 
@@ -3698,9 +3698,9 @@ Le precedenti restrizioni sono applicabili a:
 
 Le perdite di animali causate dalla CEM non sono indennizzate.
 
-### Sezione 9a:[^597] Encefalomielite equina venezuelana [^598]
+### Sezione 9a:[^598] Encefalomielite equina venezuelana [^599]
 
-###### Art. 244a[^599] Campo d’applicazione e diagnosi
+###### Art. 244a[^600] Campo d’applicazione e diagnosi
 
 <sup>1</sup> Le disposizioni della presente sezione sono applicabili nella lotta contro l’encefalomielite equina venezuelana di cavalli, asini, zebre e loro incroci.
 
@@ -3710,7 +3710,7 @@ Le perdite di animali causate dalla CEM non sono indennizzate.
 
 <sup>4</sup> LʼUSAV può prescrivere, per regioni o per tutto il Paese, le analisi e i provvedimenti necessari alla sorveglianza e alla lotta all’encefalomielite equina venezuelana ed estenderli ad altre specie animali.
 
-###### Art. 244b[^600] Obbligo di notifica
+###### Art. 244b[^601] Obbligo di notifica
 
 Il veterinario cantonale notifica ogni sospetto di encefalomielite equina venezuelana al medico cantonale.
 
@@ -3718,7 +3718,7 @@ Il veterinario cantonale notifica ogni sospetto di encefalomielite equina venezu
 
 <sup>1</sup>
 
-Vi è sospetto di encefalomielite equina venezuelana quando:[^601]
+Vi è sospetto di encefalomielite equina venezuelana quando:[^602]
 
 - a. lʼesito dell’analisi sierologica su un animale è positivo; oppure
 - b. gli accertamenti epidemiologici indicano la presenza di unʼepizoozia.
@@ -3727,18 +3727,18 @@ Vi è sospetto di encefalomielite equina venezuelana quando:[^601]
 
 ###### Art. 244d Caso di epizoozia
 
-<sup>1</sup> In caso di diagnosi di encefalomielite equina venezuelana il veterinario cantonale ordina il sequestro semplice di 1° grado dellʼeffettivo infetto.[^602]
+<sup>1</sup> In caso di diagnosi di encefalomielite equina venezuelana il veterinario cantonale ordina il sequestro semplice di 1° grado dellʼeffettivo infetto.[^603]
 
 <sup>2</sup>
 
 Ordina inoltre i seguenti provvedimenti:
 
 - a. lʼaccertamento epidemiologico;
-- a<sup>bis</sup>.[^603] l’eliminazione degli animali infetti;
+- a<sup>bis</sup>.[^604] l’eliminazione degli animali infetti;
 - b. la pulizia e la disinfezione delle stalle;
 - c. ulteriori provvedimenti necessari per impedire la trasmissione dellʼepizoozia, quali il divieto della trasmissione di prodotti sanguigni degli animali dellʼeffettivo interessato o la protezione dellʼeffettivo dalle zanzare vettrici.
 
-<sup>3</sup> ... [^604]
+<sup>3</sup> ... [^605]
 
 <sup>4</sup> Egli revoca il sequestro quando lʼanalisi degli animali rimanenti rivela che questi ultimi non costituiscono una fonte di contagio per lʼuomo o per altri animali.
 
@@ -3746,7 +3746,7 @@ Ordina inoltre i seguenti provvedimenti:
 
 Le perdite di animali secondo l’articolo 32 capoverso 1 lettere a, b e d LFE non sono indennizzate.
 
-### Sezione 10:[^605] Polmoniti dei suini
+### Sezione 10:[^606] Polmoniti dei suini
 
 #### A. Polmonite enzootica
 
@@ -3864,11 +3864,11 @@ Le perdite di animali dovute ad APP non sono indennizzate. Se si manifesta APP a
 
 ### Sezione 11: Clamidiosi degli uccelli
 
-###### Art. 250[^606] Campo d’applicazione
+###### Art. 250[^607] Campo d’applicazione
 
 Le disposizioni della presente sezione sono applicabili nella lotta contro la clamidiosi degli uccelli (*Chlamydia psittaci*).
 
-###### Art. 251[^607] Sorveglianza
+###### Art. 251[^608] Sorveglianza
 
 Chi commercia psittaci, li alleva professionalmente o li espone pubblicamente è obbligato a inviare tutti gli psittaci morti del proprio effettivo a un laboratorio ufficiale designato dal veterinario cantonale onde appurare le cause della morte.
 
@@ -3884,7 +3884,7 @@ In caso di diagnosi di clamidiosi, il veterinario cantonale ordina nell’effett
 
 - a. il sequestro semplice di 2° grado;
 - b. l’identificazione mediante inanellamento e la registrazione di tutti gli psittaci;
-- c.[^608] l’uccisione degli uccelli visibilmente malati; può eccezionalmente autorizzare la loro cura ordinando simultaneamente i necessari provvedimenti di sicurezza;
+- c.[^609] l’uccisione degli uccelli visibilmente malati; può eccezionalmente autorizzare la loro cura ordinando simultaneamente i necessari provvedimenti di sicurezza;
 - d. la cura dei rimanenti uccelli, nella misura in cui il proprietario non preferisca eliminarli;
 - e. l’analisi degli uccelli morti durante la cura.
 
@@ -3899,26 +3899,26 @@ Egli revoca il sequestro:
 
 Le perdite di animali secondo l’articolo 32 capoverso 1 lettere a e b LFE non sono indennizzate.
 
-### Sezione 12:[^609] Infezione del pollame da Salmonella[^610]
+### Sezione 12:[^610] Infezione del pollame da Salmonella[^611]
 
 ###### Art. 255 Campo d’applicazione e diagnosi
 
 <sup>1</sup>
 
-Le prescrizioni della presente sezione sono applicabili nella lotta contro l’infezione da *Salmonella* spp. del pollame appartenente alle seguenti categorie zootecniche:[^611]
+Le prescrizioni della presente sezione sono applicabili nella lotta contro l’infezione da *Salmonella* spp. del pollame appartenente alle seguenti categorie zootecniche:[^612]
 
 - a. animali d’allevamento della specie *Gallus gallus* per la produzione di uova da cova (animali d’allevamento);
 - b. galline ovaiole per la produzione di uova da consumo (ovaiole);
-- c.[^612] animali da ingrasso per la produzione di carne di pollo o di tacchino (animali da ingrasso).
-- d.[^613] ...
+- c.[^613] animali da ingrasso per la produzione di carne di pollo o di tacchino (animali da ingrasso).
+- d.[^614] ...
 
-<sup>2</sup> Un’infezione da *Salmonella* è diagnosticata quando è stato messo in evidenza l’agente patogeno nel pollame, nelle uova o nelle carcasse di pollame.[^614]
+<sup>2</sup> Un’infezione da *Salmonella* è diagnosticata quando è stato messo in evidenza l’agente patogeno nel pollame, nelle uova o nelle carcasse di pollame.[^615]
 
-<sup>3</sup> D’intesa con l’Ufficio federale della sanità pubblica (UFSP), l’USAV definisce i sierotipi di *Salmonella* da combattere per motivi di salute pubblica e i requisiti per i metodi di analisi.[^615]
+<sup>3</sup> D’intesa con l’Ufficio federale della sanità pubblica (UFSP), l’USAV definisce i sierotipi di *Salmonella* da combattere per motivi di salute pubblica e i requisiti per i metodi di analisi.[^616]
 
-###### Art. 256[^616]
+###### Art. 256[^617]
 
-###### Art. 257[^617] Aziende detentrici di pollame da sorvegliare
+###### Art. 257[^618] Aziende detentrici di pollame da sorvegliare
 
 Le aziende detentrici di pollame delle seguenti dimensioni devono essere sottoposte ad analisi per la ricerca di infezioni da *Salmonella*:
 
@@ -3927,7 +3927,7 @@ Le aziende detentrici di pollame delle seguenti dimensioni devono essere sottopo
 - c. polli da ingrasso: se la superficie di base del pollaio dell’azienda detentrice di pollame è superiore a 333 m<sup>2</sup>;
 - d. tacchini da ingrasso: se la superficie di base del pollaio dell’azienda detentrice di pollame è superiore a 200 m<sup>2</sup>.
 
-###### Art. 257a[^618] Prelievi di campioni da parte degli avicoltori
+###### Art. 257a[^619] Prelievi di campioni da parte degli avicoltori
 
 <sup>1</sup>
 
@@ -3951,7 +3951,7 @@ Nelle aziende detentrici di pollame da sorvegliare l’avicoltore preleva, segue
 
 <sup>4</sup> In deroga al capoverso 2 per gli animali da ingrasso è sufficiente un prelievo di campioni una volta l’anno da tutti gli effettivi detenuti in quel momento, purché durante un anno tutti gli effettivi siano risultati negativi al test delle salmonelle.
 
-###### Art. 257b[^619] Prelievi dei campioni da parte del servizio veterinario
+###### Art. 257b[^620] Prelievi dei campioni da parte del servizio veterinario
 
 <sup>1</sup>
 
@@ -3965,13 +3965,13 @@ Nelle aziende detentrici di pollame da sorvegliare il servizio veterinario canto
 
 ###### Art. 258 Prelievo di campioni ed analisi
 
-<sup>1</sup> I campioni devono essere inviati per l’analisi in un laboratorio riconosciuto dall’USAV. Deve essere allegata la domanda di analisi emessa automaticamente nella banca dati sul traffico di animali in caso di notifica secondo l’articolo 18*b.*[^620]
+<sup>1</sup> I campioni devono essere inviati per l’analisi in un laboratorio riconosciuto dall’USAV. Deve essere allegata la domanda di analisi emessa automaticamente nella banca dati sul traffico di animali in caso di notifica secondo l’articolo 18*b.*[^621]
 
-<sup>1bis</sup> ....[^621]
+<sup>1bis</sup> ....[^622]
 
 <sup>2</sup> L’USAV emana prescrizioni tecniche sul prelievo di campioni e sulla loro analisi.
 
-<sup>3</sup> Gli incubatoi e le aziende detentrici di pollame devono conservare i risultati di laboratorio per tre anni e presentarli su richiesta agli organi di controllo.[^622]
+<sup>3</sup> Gli incubatoi e le aziende detentrici di pollame devono conservare i risultati di laboratorio per tre anni e presentarli su richiesta agli organi di controllo.[^623]
 
 ###### Art. 259 Caso di sospetto
 
@@ -3979,30 +3979,30 @@ Nelle aziende detentrici di pollame da sorvegliare il servizio veterinario canto
 
 Vi è il sospetto che un effettivo sia infetto se:
 
-- a.[^623] in un campione prelevato nell’ambiente circostante agli animali viene messa in evidenza la presenza di sierotipi di *Salmonella* di cui all’articolo 255 capoverso 3;
-- b.[^624] l’analisi sierologica ha dato un risultato positivo; oppure
+- a.[^624] in un campione prelevato nell’ambiente circostante agli animali viene messa in evidenza la presenza di sierotipi di *Salmonella* di cui all’articolo 255 capoverso 3;
+- b.[^625] l’analisi sierologica ha dato un risultato positivo; oppure
 - c. gli accertamenti rivelano che persone si sono ammalate a causa del consumo di uova o di carne provenienti dall’effettivo in questione.
 
 <sup>2</sup> In caso di sospetto il veterinario ufficiale procede quanto prima al prelievo di materiale d’analisi e dispone l’analisi batteriologica per la ricerca di infezioni da *Salmonella*.
 
-<sup>3</sup> Il sospetto di un’infezione da *Salmonella* è considerato invalidato quando nel materiale d’analisi di cui al capoverso 2 non si riscontra alcun agente patogeno.[^625]
+<sup>3</sup> Il sospetto di un’infezione da *Salmonella* è considerato invalidato quando nel materiale d’analisi di cui al capoverso 2 non si riscontra alcun agente patogeno.[^626]
 
 ###### Art. 260 Caso di epizoozia
 
 <sup>1</sup>
 
-In caso di accertamento di sierotipi di *Salmonella* di cui all’articolo 255 capoverso 3 il veterinario cantonale ordina il sequestro semplice di 1° grado dell’effettivo avicolo infetto. Ordina inoltre che:[^626]
+In caso di accertamento di sierotipi di *Salmonella* di cui all’articolo 255 capoverso 3 il veterinario cantonale ordina il sequestro semplice di 1° grado dell’effettivo avicolo infetto. Ordina inoltre che:[^627]
 
 - a. l’effettivo infetto sia macellato o ucciso;
-- b. le uova non vengano più utilizzate per la cova e che vengano eliminate come sottoprodotto di origine animale della categoria 2 ai sensi dell’articolo 6 OESA[^627] oppure che siano sottoposte a un trattamento per l’eliminazione delle salmonelle prima di essere messe in commercio a scopi alimentari;
+- b. le uova non vengano più utilizzate per la cova e che vengano eliminate come sottoprodotto di origine animale della categoria 2 ai sensi dell’articolo 6 OESA[^628] oppure che siano sottoposte a un trattamento per l’eliminazione delle salmonelle prima di essere messe in commercio a scopi alimentari;
 - c. le uova già covate siano eliminate come sottoprodotto di origine animale della categoria 2 ai sensi dell’articolo 6 OESA;
 - d. la carne fresca di animali provenienti da un effettivo infetto sia sottoposta a un trattamento per l’eliminazione delle salmonelle prima di essere messa in commercio.
 
 <sup>2</sup> Il veterinario cantonale revoca il sequestro se tutti gli animali dell’effettivo infetto sono stati uccisi o macellati e la pulizia e la disinfezione dei luoghi sono state controllate mediante un’analisi batteriologica.
 
-<sup>3</sup> ...[^628]
+<sup>3</sup> ...[^629]
 
-###### Art. 260a[^629] Obbligo di notifica
+###### Art. 260a[^630] Obbligo di notifica
 
 Il veterinario cantonale notifica al medico e al chimico cantonali gli effettivi di galline ovaiole sospetti o infetti e le carcasse infette. In caso di epizoozia li informa inoltre sui provvedimenti ordinati di cui all’articolo 260 capoverso 1 lettere b e d.
 
@@ -4041,7 +4041,7 @@ In caso di diagnosi di LTI, il veterinario cantonale ordina nell’effettivo inf
 
 <sup>2</sup> Revoca il sequestro al più presto 30 giorni dopo l’ultimo caso di epizoozia.
 
-###### Art. 264a[^630] Trasferimento delle uova da cova
+###### Art. 264a[^631] Trasferimento delle uova da cova
 
 <sup>1</sup>
 
@@ -4097,11 +4097,11 @@ Le perdite di animali di cui all’articolo 32 capoverso 1 lettera a LFE non son
 
 ### Sezione 15: Peste americana delle api
 
-###### Art. 269[^631] Diagnosi
+###### Art. 269[^632] Diagnosi
 
 È diagnostica la peste americana delle api qualora sia stata messa in evidenza la presenza del *Paenibacillus larvae* nelle covate malate.
 
-###### Art. 270[^632] Caso di sospetto
+###### Art. 270[^633] Caso di sospetto
 
 Se vi è sospetto di peste americana delle api, l’ispettore degli apiari invia a un laboratorio il materiale d’analisi per la messa in evidenza del *Paenib**acillus larvae*.
 
@@ -4112,19 +4112,19 @@ Se vi è sospetto di peste americana delle api, l’ispettore degli apiari invia
 In caso di diagnosi di peste americana delle api, il veterinario cantonale ordina negli apiari infetti:
 
 - a. l’analisi immediata di tutte le colonie da parte dell’ispettore degli apiari;
-- [tab] b.[^633] la distruzione integrale, entro dieci giorni, delle colonie e dei loro favi oppure la distruzione delle colonie malate e sospette, secondo le direttive dell’ispettore degli apiari;
-- c.[^634] il divieto di utilizzare il miele per la nutrizione delle api o di venderlo a tal fine;
-- d.[^635] il trattamento dei favi vecchi, della cera e del miele secondo le indicazioni dell’ispettore degli apiari;
+- [tab] b.[^634] la distruzione integrale, entro dieci giorni, delle colonie e dei loro favi oppure la distruzione delle colonie malate e sospette, secondo le direttive dell’ispettore degli apiari;
+- c.[^635] il divieto di utilizzare il miele per la nutrizione delle api o di venderlo a tal fine;
+- d.[^636] il trattamento dei favi vecchi, della cera e del miele secondo le indicazioni dell’ispettore degli apiari;
 - e. la pulizia e la disinfezione delle arnie e degli utensili
 
-<sup>1bis</sup> Dopo aver consultato il competente ispettore degli apiari, il veterinario cantonale determina una zona di sequestro che di regola comprende una regione con un raggio di due chilometri attorno all’apiario infetto. A tal fine tiene conto della configurazione del territorio, in particolare dei confini comunali, cantonali e nazionali nonché degli ostacoli naturali quali foreste, colline, creste, valli e laghi.[^636]
+<sup>1bis</sup> Dopo aver consultato il competente ispettore degli apiari, il veterinario cantonale determina una zona di sequestro che di regola comprende una regione con un raggio di due chilometri attorno all’apiario infetto. A tal fine tiene conto della configurazione del territorio, in particolare dei confini comunali, cantonali e nazionali nonché degli ostacoli naturali quali foreste, colline, creste, valli e laghi.[^637]
 
 <sup>2</sup>
 
-Nella zona di sequestro sono applicabili i seguenti provvedimenti:[^637]
+Nella zona di sequestro sono applicabili i seguenti provvedimenti:[^638]
 
-- a.[^638] sono vietati qualsiasi offerta, trasferimento e introduzione di api e favi. Gli utensili apicoli possono essere trasferiti in un altro apiario soltanto dopo essere stati puliti e disinfettati;
-- [tab] b.[^639] il veterinario cantonale può autorizzare i trasporti di api all’interno della zona di sequestro e l’introduzione di api nella zona di sequestro, ordinando i necessari provvedimenti di sicurezza;
+- a.[^639] sono vietati qualsiasi offerta, trasferimento e introduzione di api e favi. Gli utensili apicoli possono essere trasferiti in un altro apiario soltanto dopo essere stati puliti e disinfettati;
+- [tab] b.[^640] il veterinario cantonale può autorizzare i trasporti di api all’interno della zona di sequestro e l’introduzione di api nella zona di sequestro, ordinando i necessari provvedimenti di sicurezza;
 - c. l’ispettore degli apiari effettua entro 30 giorni un controllo di tutte le colonie della zona di sequestro riguardo alla presenza di peste americana delle api.
 
 <sup>3</sup>
@@ -4134,19 +4134,19 @@ Il veterinario cantonale revoca i provvedimenti di sequestro:
 - a. 30 giorni dopo la distruzione integrale delle colonie e dei favi dell’apiario infetto, nella misura in cui le arnie e gli utensili siano stati puliti e disinfettati, e i controlli nella zona di sequestro non abbiano dato adito a nuovi sospetti;
 - b. 60 giorni dopo la distruzione delle colonie malate e sospette, nella misura in cui i controlli successivi dell’apiario infestato e quelli nella zona di sequestro non abbiano dato adito a nuovi sospetti.
 
-<sup>4</sup> Gli apiari ubicati nella zona di cui è stato revocato il sequestro devono essere controllati la primavera seguente secondo le direttive dell’ispettore degli apiari.[^640]
+<sup>4</sup> Gli apiari ubicati nella zona di cui è stato revocato il sequestro devono essere controllati la primavera seguente secondo le direttive dell’ispettore degli apiari.[^641]
 
-###### Art. 271a[^641] Prescrizioni tecniche sulla lotta alla peste americana delle api
+###### Art. 271a[^642] Prescrizioni tecniche sulla lotta alla peste americana delle api
 
 D’intesa con il Centro di ricerche apicole, l’USAV può emanare prescrizioni tecniche sulla lotta alla peste americana delle api, le quali disciplinano in particolare i provvedimenti volti a evitare una propagazione dell’epizoozia, gli esami diagnostici, la pulizia, la disinfezione e i controlli successivi.
 
-###### Art. 272[^642] Indennità
+###### Art. 272[^643] Indennità
 
 Le perdite di animali secondo l’articolo 32 capoverso 1 lettere a, b e d LFE non sono indennizzate.
 
 ### Sezione 16: Peste europea delle api
 
-###### Art. 273[^643] Lotta
+###### Art. 273[^644] Lotta
 
 <sup>1</sup>
 
@@ -4155,7 +4155,7 @@ In caso di diagnosi di peste europea delle api, il veterinario cantonale ordina 
 - a. l’analisi immediata di tutte le colonie da parte dell’ispettore degli apiari;
 - b. il divieto di trasferire le api e i favi;
 - c. la distruzione integrale, entro dieci giorni, delle colonie e dei loro favi oppure la distruzione delle colonie malate e sospette, secondo le direttive dell’ispettore degli apiari;
-- d.[^644] il divieto di utilizzare il miele per la nutrizione delle api o di venderlo a tal fine;
+- d.[^645] il divieto di utilizzare il miele per la nutrizione delle api o di venderlo a tal fine;
 - e. la pulizia e la disinfezione delle arnie e degli utensili.
 
 <sup>2</sup> Dopo aver consultato il competente ispettore degli apiari, il veterinario cantonale determina una zona di sequestro che comprende di regola una regione con un raggio di un chilometro attorno all’apiario infetto. A tal fine tiene conto della configurazione del territorio, in particolare dei confini comunali, cantonali e nazionali nonché degli ostacoli naturali quali foreste, colline, creste, valli e laghi.
@@ -4164,8 +4164,8 @@ In caso di diagnosi di peste europea delle api, il veterinario cantonale ordina 
 
 Nella zona di sequestro sono applicabili i seguenti provvedimenti:
 
-- a.[^645] sono vietati qualsiasi offerta, trasferimento e introduzione di api e favi. Gli utensili apicoli possono essere trasferiti in un altro apiario soltanto dopo essere stati puliti e disinfettati;
-- [tab] b.[^646] il veterinario cantonale può autorizzare i trasporti di api all’interno della zona di sequestro e l’introduzione di api, ordinando i necessari provvedimenti di sicurezza.
+- a.[^646] sono vietati qualsiasi offerta, trasferimento e introduzione di api e favi. Gli utensili apicoli possono essere trasferiti in un altro apiario soltanto dopo essere stati puliti e disinfettati;
+- [tab] b.[^647] il veterinario cantonale può autorizzare i trasporti di api all’interno della zona di sequestro e l’introduzione di api, ordinando i necessari provvedimenti di sicurezza.
 
 <sup>4</sup> L’ispettore degli apiari ordina il trattamento dei favi vecchi, della cera e del miele.
 
@@ -4180,15 +4180,15 @@ Il veterinario cantonale revoca i provvedimenti di sequestro:
 
 <sup>7</sup> Gli apiari ubicati nella zona di cui è stato revocato il sequestro devono essere controllati la primavera seguente secondo le direttive dell’ispettore degli apiari.
 
-###### Art. 273a[^647] Prescrizioni tecniche sulla lotta alla peste europea delle api
+###### Art. 273a[^648] Prescrizioni tecniche sulla lotta alla peste europea delle api
 
 D’intesa con il Centro di ricerche apicole, l’USAV può emanare prescrizioni tecniche sulla lotta alla peste europea delle api, le quali disciplinano in particolare i provvedimenti volti a evitare una propagazione dell’epizoozia, gli esami diagnostici, la pulizia, la disinfezione e i controlli successivi.
 
-###### Art. 274[^648] Indennità
+###### Art. 274[^649] Indennità
 
 Le perdite di animali secondo l’articolo 32 capoverso 1 lettere a, b e d LFE non sono indennizzate.
 
-### Sezione 17:[^649] Infestazione da piccolo coleottero dell’alveare (Aethina tumida)
+### Sezione 17:[^650] Infestazione da piccolo coleottero dell’alveare (Aethina tumida)
 
 ###### Art. 274a Campo d’applicazione, diagnosi e scopo
 
@@ -4218,7 +4218,7 @@ In caso di diagnosi di infestazione da piccolo coleottero dell’alveare, il vet
 - b. le attrezzature apistiche usate, il miele in favo, i sottoprodotti apicoli e gli altri oggetti che potrebbero essere venuti a contatto con il piccolo coleottero dell’alveare vengano distrutti o puliti e disinfestati immediatamente, secondo le indicazioni dell’ispettore degli apiari;
 - c. l’apiario nonché tutti i locali e tutte le apparecchiature dell’azienda infetta vengano puliti e disinfestati secondo le indicazioni dell’ispettore degli apiari;
 - d. il suolo nell’ambiente circostante l’apiario o il nido di bombi infestato venga trattato secondo le indicazioni dell’ispettore degli apiari;
-- e.[^650] nell’azienda infetta venga creata una colonia sentinella, regolarmente controllata dall’ispettore degli apiari.
+- e.[^651] nell’azienda infetta venga creata una colonia sentinella, regolarmente controllata dall’ispettore degli apiari.
 
 <sup>2</sup> Dopo aver consultato il competente ispettore degli apiari, il veterinario cantonale stabilisce una zona di protezione e di sorveglianza. Di regola la zona di protezione comprende un territorio del raggio di 3 km intorno all’azienda apicola o al nido di bombi infetto, la zona di sorveglianza un territorio del raggio di 10 km. Per delimitare tali zone, occorre tenere conto delle peculiarità geografiche, in particolare dei confini comunali, cantonali e nazionali nonché degli ostacoli naturali quali foreste, colline, creste, valli e laghi.
 
@@ -4229,7 +4229,7 @@ Il veterinario cantonale revoca le zone di protezione e di sorveglianza se:
 - a. i provvedimenti di cui al capoverso 1 sono stati adottati; e
 - b. dopo la conclusione dei controlli successivi nella zona di protezione (art. 274*e* cpv. 5) non vi è più alcun sospetto di infestazione da piccolo coleottero dell’alveare.
 
-<sup>4</sup> In deroga al capoverso 1 lettere a, d ed e l’USAV può ordinare di rinunciare alla distruzione delle colonie di api oppure dei nidi di bombi infestati, al trattamento del suolo e alla creazione di una colonia sentinella se in tal modo non si può impedire la diffusione del piccolo coleottero dell’alveare.[^651]
+<sup>4</sup> In deroga al capoverso 1 lettere a, d ed e l’USAV può ordinare di rinunciare alla distruzione delle colonie di api oppure dei nidi di bombi infestati, al trattamento del suolo e alla creazione di una colonia sentinella se in tal modo non si può impedire la diffusione del piccolo coleottero dell’alveare.[^652]
 
 ###### Art. 274e Provvedimenti nella zona di protezione e nella zona di sorveglianza
 
@@ -4241,7 +4241,7 @@ Il veterinario cantonale può autorizzare, ordinando i necessari provvedimenti d
 
 - a. il trasporto di api e di bombi all’interno della zona di protezione o all’interno della zona di sorveglianza;
 - b. l’introduzione di api e di bombi dalla zona di sorveglianza nella zona di protezione;
-- c. l’introduzione di api e di bombi da una regione esterna alle zone nella zona di protezione o di sorveglianza.[^652]
+- c. l’introduzione di api e di bombi da una regione esterna alle zone nella zona di protezione o di sorveglianza.[^653]
 
 <sup>3</sup> Entro 30 giorni dalla determinazione della zona di protezione, l’ispettore degli apiari controlla se gli apiari ivi ubicati e i nidi di bombi noti al veterinario cantonale sono infestati da piccolo coleottero dell’alveare. Negli apiari e nei nidi di bombi in cui non ha diagnosticato l’infestazione installa trappole che controlla regolarmente.
 
@@ -4257,7 +4257,7 @@ D’intesa con il Centro di ricerche apicole, l’USAV può emanare prescrizioni
 
 Le perdite di animali secondo l’articolo 32 capoverso 1 lettere a, b e d LFE non sono indennizzate.
 
-###### Art. 274h[^653] Apinella
+###### Art. 274h[^654] Apinella
 
 <sup>1</sup>
 
@@ -4279,19 +4279,19 @@ Per i dati di cui al capoverso 1 si applicano i seguenti diritti d’accesso:
 
 <sup>3</sup> L’USAV è responsabile del rispetto delle prescrizioni relative alla protezione dei dati, alla sicurezza dei dati e alla sicurezza informatica.
 
-<sup>4</sup> I dati possono essere conservati per un massimo di 30 anni nel sistema d’informazione. L’archiviazione è retta dalle disposizioni della legge del 26 giugno 1998[^654] sull’archiviazione. I dati resi anonimi possono essere conservati oltre il termine di 30 anni.
+<sup>4</sup> I dati possono essere conservati per un massimo di 30 anni nel sistema d’informazione. L’archiviazione è retta dalle disposizioni della legge del 26 giugno 1998[^655] sull’archiviazione. I dati resi anonimi possono essere conservati oltre il termine di 30 anni.
 
 <sup>5</sup> Il veterinario cantonale è tenuto a cercare apicoltori che accettino di utilizzare Apinella. La loro selezione dovrebbe, nella misura del possibile, consentire una testimonianza rappresentativa della presenza del piccolo coleottero dell’alveare nel Cantone. Il veterinario cantonale notifica all’USAV i dati di cui al capoverso 1 lettera a.
 
 <sup>6</sup> Gli apicoltori che hanno accettato di utilizzare Apinella, tra maggio e ottobre devono controllare ogni due settimane le loro colonie di api per individuare l’eventuale infestazione da piccolo coleottero dell’alveare e registrare il risultato del controllo in Apinella.
 
-## Capitolo 5: Epizoozie degli animali acquatici[^655]
+## Capitolo 5: Epizoozie degli animali acquatici[^656]
 
 ### Sezione 1: Disposizioni comuni
 
-###### Art. 275 e 276[^656]
+###### Art. 275 e 276[^657]
 
-###### Art. 277[^657] Laboratorio di riferimento
+###### Art. 277[^658] Laboratorio di riferimento
 
 Il laboratorio nazionale di riferimento e di analisi per le epizoozie degli animali acquatici è l’Istituto per la salute dei pesci e della fauna selvatica (FIWI) annesso alla facoltà di medicina veterinaria dell’Università di Berna.
 
@@ -4301,11 +4301,11 @@ L’USAV emana prescrizioni tecniche sul prelievo di campioni e sull’analisi.
 
 ###### Art. 279 Collaborazione
 
-<sup>1</sup> Nella lotta alle epizoozie degli animali acquatici l’USAV collabora con l’UFAM.[^658]
+<sup>1</sup> Nella lotta alle epizoozie degli animali acquatici l’USAV collabora con l’UFAM.[^659]
 
 <sup>2</sup> I Cantoni assicurano la collaborazione tra gli organi della polizia epizootica e i servizi cantonali competenti della pesca.
 
-### Sezione 1a : [^659] <br>Necrosi ematopoietica epizootica, sindrome di Taura e malattia della testa gialla
+### Sezione 1a : [^660] <br>Necrosi ematopoietica epizootica, sindrome di Taura e malattia della testa gialla
 
 #### A. Necrosi ematopoietica epizootica
 
@@ -4354,9 +4354,9 @@ Sono considerati ricettivi allʼinfezione da virus della malattia della testa gi
 
 Dopo la conclusione della disinfezione e della disinfestazione di un’azienda infetta, per sei settimane è vietata la reintroduzione di animali.
 
-### Sezione 2: Necrosi emopoietica infettiva, setticemia virale emorragica e anemia infettiva dei Salmonidi[^660]
+### Sezione 2: Necrosi emopoietica infettiva, setticemia virale emorragica e anemia infettiva dei Salmonidi[^661]
 
-###### Art. 280[^661] Campo d’applicazione e diagnosi
+###### Art. 280[^662] Campo d’applicazione e diagnosi
 
 <sup>1</sup> Le prescrizioni della presente sezione si applicano nella lotta contro la necrosi emopoietica infettiva (IHN), la setticemia virale emorragica (VHS) e l’anemia infettiva dei Salmonidi (ISA) dei pesci.
 
@@ -4374,14 +4374,14 @@ Sono considerate specie ittiche ricettive:
 
 <sup>1</sup>
 
-In caso di sospetto di IHN, VHS o ISA, il veterinario cantonale ordina il sequestro semplice di 1° grado dell’azienda di acquacoltura sospetta di epizoozia. Può consentire la macellazione dei pesci e la loro consegna come derrate alimentari. Ordina inoltre: [^662]
+In caso di sospetto di IHN, VHS o ISA, il veterinario cantonale ordina il sequestro semplice di 1° grado dell’azienda di acquacoltura sospetta di epizoozia. Può consentire la macellazione dei pesci e la loro consegna come derrate alimentari. Ordina inoltre: [^663]
 
-- a. l’eliminazione dei pesci morti e degli scarti dei pesci macellati in quanto sottoprodotti di origine animale della categoria 2 ai sensi dell’articolo 6 OESA[^663];
-- b.[^664] l’esame riguardo a IHN, VHS o ISA delle aziende di acquacoltura vicine che condividono il medesimo bacino imbrifero.
+- a. l’eliminazione dei pesci morti e degli scarti dei pesci macellati in quanto sottoprodotti di origine animale della categoria 2 ai sensi dell’articolo 6 OESA[^664];
+- b.[^665] l’esame riguardo a IHN, VHS o ISA delle aziende di acquacoltura vicine che condividono il medesimo bacino imbrifero.
 
 <sup>2</sup> Revoca il sequestro se è stato provato che l’effettivo dei pesci è indenne da virus.
 
-###### Art. 282[^665] Caso di epizoozia in un’azienda di acquacoltura
+###### Art. 282[^666] Caso di epizoozia in un’azienda di acquacoltura
 
 <sup>1</sup>
 
@@ -4389,7 +4389,7 @@ In caso di diagnosi di IHN, VHS o ISA in un’azienda di acquacoltura il veterin
 
 - a. che tutti i pesci dell’azienda siano uccisi o macellati senza indugio;
 - b. che, in presenza di un pericolo di diffusione ulteriore dell’epizoozia nelle acque pubbliche, il flusso idrico in entrata e in uscita venga interrotto, nella misura in cui le condizioni lo permettano, e l’acqua degli impianti di detenzione venga scaricata nella rete fognaria;
-- c. l’eliminazione dei pesci morti o uccisi nonché degli scarti dei pesci macellati in quanto sottoprodotti di origine animale della categoria 2 ai sensi dell’articolo 6 OSOAn[^666];
+- c. l’eliminazione dei pesci morti o uccisi nonché degli scarti dei pesci macellati in quanto sottoprodotti di origine animale della categoria 2 ai sensi dell’articolo 6 OSOAn[^667];
 - d. lo svuotamento, la pulizia e la disinfezione degli impianti di detenzione nonché la pulizia e la disinfezione degli utensili, dell’abbigliamento di protezione utilizzato e dei mezzi di trasporto dell’azienda;
 - e. che prodotti della pesca, alimenti per animali e utensili non possano lasciare l’azienda.
 
@@ -4408,7 +4408,7 @@ Se non sussiste il pericolo di una propagazione dell’epizoozia diagnosticata, 
 
 <sup>3</sup> Il veterinario cantonale ordina una zona di protezione e una zona di sorveglianza. Ne stabilisce l’estensione in funzione del rischio di diffusione dell’epizoozia diagnosticata. La zona di protezione comprende almeno la superficie dell’azienda di acquacoltura.
 
-###### Art. 282a[^667] Provvedimenti nelle zone di protezione e di sorveglianza
+###### Art. 282a[^668] Provvedimenti nelle zone di protezione e di sorveglianza
 
 <sup>1</sup>
 
@@ -4424,11 +4424,11 @@ Per la zona di protezione il veterinario cantonale ordina:
 
 <sup>3</sup> I pesci ricettivi alla VHS, alla IHN o alla ISA non possono essere trasferiti dalla zona di protezione e dalla zona di sorveglianza. Il veterinario cantonale può consentire eccezioni per gli animali clinicamente sani provenienti da un’azienda non infetta oppure da un impianto di detenzione non infetto di un’azienda infetta separato dagli impianti di detenzione infetti in misura sufficiente da impedire la propagazione dell’epizoozia.
 
-###### Art. 282b[^668] Svolgimento ed esecuzione dei provvedimenti
+###### Art. 282b[^669] Svolgimento ed esecuzione dei provvedimenti
 
 L’USAV emana prescrizioni tecniche riguardo allo svolgimento e all’esecuzione dei provvedimenti in caso di epizoozia.
 
-###### Art. 282c[^669] Reintroduzione di animali e revoca dei provvedimenti di sequestro
+###### Art. 282c[^670] Reintroduzione di animali e revoca dei provvedimenti di sequestro
 
 <sup>1</sup>
 
@@ -4445,11 +4445,11 @@ Dopo la conclusione dei lavori di risanamento è vietata la reintroduzione di an
 
 <sup>5</sup> Se l’analisi dell’azienda risanata di cui al capoverso 3 e le analisi di cui all’articolo 282*a*capoversi 1 e 2 hanno dato un risultato negativo, il veterinario cantonale revoca il sequestro e la zona di sorveglianza.
 
-###### Art. 282d[^670] Caso di epizoozia nei pesci che vivono allo stato libero
+###### Art. 282d[^671] Caso di epizoozia nei pesci che vivono allo stato libero
 
 In caso di diagnosi di IHN, VHS o ISA nei pesci che vivono allo stato libero, il veterinario cantonale ordina, d’intesa con l’autorità cantonale preposta alla pesca, i provvedimenti necessari a evitare la propagazione dell’epizoozia.
 
-###### Art. 283[^671] Vaccinazioni
+###### Art. 283[^672] Vaccinazioni
 
 Le vaccinazioni contro IHN, VHS e ISA sono vietate.
 
@@ -4459,28 +4459,28 @@ Le perdite di animali secondo l’articolo 32 capoverso 1 lettere a e b LFE sono
 
 ### Sezione 3: ...
 
-###### Art. 285 a 287[^672]
+###### Art. 285 a 287[^673]
 
-### Sezione 4: Peste dei gamberi e infezione da virus della malattia dei puntini bianchi dei crostacei[^673]
+### Sezione 4: Peste dei gamberi e infezione da virus della malattia dei puntini bianchi dei crostacei[^674]
 
-###### Art. 288[^674] Diagnosi
+###### Art. 288[^675] Diagnosi
 
 La peste dei gamberi o unʼinfezione da virus della malattia dei puntini bianchi dei crostacei è diagnosticata quando l’agente infettivo è stato messo in evidenza nel materiale d’analisi.
 
 ###### Art. 289 Lotta
 
-<sup>1</sup> In caso di diagnosi della peste dei gamberi o di unʼinfezione da virus della malattia dei puntini bianchi dei crostacei, il veterinario cantonale determina una zona di sequestro che comprende il bacino idrografico interessato.[^675]
+<sup>1</sup> In caso di diagnosi della peste dei gamberi o di unʼinfezione da virus della malattia dei puntini bianchi dei crostacei, il veterinario cantonale determina una zona di sequestro che comprende il bacino idrografico interessato.[^676]
 
 <sup>2</sup>
 
 Nella zona di sequestro sono applicabili le seguenti regole:
 
 - a. è vietato introdurre gamberi vivi nella zona di sequestro o trasportarli fuori dalla stessa;
-- b. i gamberi morti e uccisi, che non sono utilizzati come derrate alimentari, devono essere eliminati come sottoprodotto di origine animale della categoria 2 ai sensi dell’articolo 6 OESA[^676].
+- b. i gamberi morti e uccisi, che non sono utilizzati come derrate alimentari, devono essere eliminati come sottoprodotto di origine animale della categoria 2 ai sensi dell’articolo 6 OESA[^677].
 
 <sup>3</sup> Per il resto, il Cantone ordina i provvedimenti di polizia della pesca per evitare una propagazione dell’agente infettivo, come lo spopolamento delle acque in questione.
 
-###### Art. 290[^677] Indennità
+###### Art. 290[^678] Indennità
 
 Le perdite di gamberi causate dalla peste dei gamberi o da unʼinfezione da virus della malattia dei puntini bianchi dei crostacei non sono indennizzate.
 
@@ -4488,15 +4488,15 @@ Le perdite di gamberi causate dalla peste dei gamberi o da unʼinfezione da viru
 
 ###### Art. 291
 
-<sup>1</sup> I laboratori d’analisi, i veterinari, gli ispettori degli apiari, gli organi di sorveglianza della pesca e della caccia che sospettano una delle epizoozie elencate nell’articolo 5 o ne constatano la presenza, lo notificano al veterinario cantonale. Le altre disposizioni relative all’obbligo di notifica e ai primi provvedimenti di cui agli articoli 61–64 non sono applicabili.[^678]
+<sup>1</sup> I laboratori d’analisi, i veterinari, gli ispettori degli apiari, gli organi di sorveglianza della pesca e della caccia che sospettano una delle epizoozie elencate nell’articolo 5 o ne constatano la presenza, lo notificano al veterinario cantonale. Le altre disposizioni relative all’obbligo di notifica e ai primi provvedimenti di cui agli articoli 61–64 non sono applicabili.[^679]
 
 <sup>2</sup> L’USAV e il veterinario cantonale possono ordinare che i casi di sospetto siano accertati.
 
-<sup>2bis</sup> Le perdite di animali dovute a epizoozie da sorvegliare non sono indennizzate.[^679]
+<sup>2bis</sup> Le perdite di animali dovute a epizoozie da sorvegliare non sono indennizzate.[^680]
 
-<sup>3</sup> L’USAV può ordinare, d’intesa con il veterinario cantonale, la lotta contro un’epizoozia non elencata negli articoli 2–4 e diagnosticata per la prima volta in Svizzera o il suo debellamento, se sussiste al riguardo un bisogno sanitario o economico.[^680]
+<sup>3</sup> L’USAV può ordinare, d’intesa con il veterinario cantonale, la lotta contro un’epizoozia non elencata negli articoli 2–4 e diagnosticata per la prima volta in Svizzera o il suo debellamento, se sussiste al riguardo un bisogno sanitario o economico.[^681]
 
-## Capitolo 7:[^681] Disposizioni speciali concernenti le zoonosi
+## Capitolo 7:[^682] Disposizioni speciali concernenti le zoonosi
 
 ###### Art. 291a Sorveglianza delle zoonosi
 
@@ -4510,14 +4510,14 @@ Sono considerate da sorvegliare le seguenti zoonosi e i loro agenti zoonotici:
 - d. la listeriosi;
 - e. la salmonellosi;
 - f. la trichinellosi;
-- g.[^682] la tubercolosi causata da *Mycobacterium bovis*, *M. caprae* o *M. tuberculosis*;
-- h.[^683] *Escherichia coli* produttori della tossina Shiga.
+- g.[^683] la tubercolosi causata da *Mycobacterium bovis*, *M. caprae* o *M. tuberculosis*;
+- h.[^684] *Escherichia coli* produttori della tossina Shiga.
 
 <sup>2</sup> L’USAV sorveglia altre zoonosi o altri agenti zoonotici qualora la situazione epidemiologia o la valutazione dei rischi lo rendano necessario.
 
 ###### Art. 291b Valutazione del rischio
 
-<sup>1</sup> In collaborazione con l’UFSP[^684] e l’UFAG, l’USAV registra i dati che consentono di individuare e caratterizzare i pericoli derivanti dalle zoonosi, di stimare il rischio d’esposizione di persone e animali e di valutare i rischi derivanti dalle zoonosi.
+<sup>1</sup> In collaborazione con l’UFSP[^685] e l’UFAG, l’USAV registra i dati che consentono di individuare e caratterizzare i pericoli derivanti dalle zoonosi, di stimare il rischio d’esposizione di persone e animali e di valutare i rischi derivanti dalle zoonosi.
 
 <sup>2</sup>
 
@@ -4542,7 +4542,7 @@ La sorveglianza è svolta sui seguenti livelli della catena alimentare:
 
 <sup>3</sup> Dopo aver consultato l’UFSP e l’UFAG, l’USAV emana prescrizioni tecniche sulla sorveglianza delle zoonosi e degli agenti zoonotici.
 
-###### Art. 291d[^685] Sorveglianza dell’antibioticoresistenza
+###### Art. 291d[^686] Sorveglianza dell’antibioticoresistenza
 
 <sup>1</sup> In collaborazione con l’UFSP e l’UFAG, l’USAV registra i dati relativi agli animali e alle derrate alimentari di origine animale riguardanti l’antibioticoresistenza degli agenti zoonotici nonché degli agenti patogeni animali e di altri agenti patogeni. A tale scopo effettua un programma di sorveglianza.
 
@@ -4567,25 +4567,25 @@ L’USAV redige e pubblica annualmente un rapporto sulle zoonosi in collaborazio
 
 <sup>1</sup> La vigilanza e la direzione della polizia epizootica spettano all’USAV. Esso vigila sui provvedimenti adottati dai Cantoni ed è autorizzato a modificare o revocare i provvedimenti insufficienti o inadeguati.
 
-<sup>2</sup> L’USAV può svolgere l’attività di vigilanza secondo programmi concordati con il veterinario cantonale.[^686]
+<sup>2</sup> L’USAV può svolgere l’attività di vigilanza secondo programmi concordati con il veterinario cantonale.[^687]
 
-<sup>3</sup> Le autorità cantonali competenti possono coadiuvare gli organi di vigilanza dell’USAV.[^687]
+<sup>3</sup> Le autorità cantonali competenti possono coadiuvare gli organi di vigilanza dell’USAV.[^688]
 
-<sup>4</sup> L’USAV comunica l’esito della vigilanza al veterinario cantonale.[^688]
+<sup>4</sup> L’USAV comunica l’esito della vigilanza al veterinario cantonale.[^689]
 
-###### Art. 292a[^689] Controlli nelle aziende con detenzione di animali da reddito
+###### Art. 292a[^690] Controlli nelle aziende con detenzione di animali da reddito
 
-<sup>1</sup> I controlli si basano sull’ordinanza del 27 maggio 2020[^690] sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso.[^691]
+<sup>1</sup> I controlli si basano sull’ordinanza del 27 maggio 2020[^691] sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso.[^692]
 
-<sup>1bis</sup> ...[^692]
+<sup>1bis</sup> ...[^693]
 
-<sup>2</sup> ...[^693]
+<sup>2</sup> ...[^694]
 
-<sup>3</sup> L’USAV emana prescrizioni tecniche riguardo ai controlli presso le aziende detentrici di animali da reddito.[^694]
+<sup>3</sup> L’USAV emana prescrizioni tecniche riguardo ai controlli presso le aziende detentrici di animali da reddito.[^695]
 
-###### Art. 293 Collaborazione nella sorveglianza e nella lotta contro le zoonosi[^695]
+###### Art. 293 Collaborazione nella sorveglianza e nella lotta contro le zoonosi[^696]
 
-<sup>1</sup> La Confederazione e i Cantoni assicurano la collaborazione fra gli organi della polizia epizootica, della polizia sanitaria e del controllo delle derrate alimentari nel quadro della sorveglianza e della lotta contro le zoonosi.[^696]
+<sup>1</sup> La Confederazione e i Cantoni assicurano la collaborazione fra gli organi della polizia epizootica, della polizia sanitaria e del controllo delle derrate alimentari nel quadro della sorveglianza e della lotta contro le zoonosi.[^697]
 
 <sup>2</sup> Collaborano strettamente nella raccolta di dati e informazioni per la tutela della salute di uomini e animali.
 
@@ -4593,13 +4593,13 @@ L’USAV redige e pubblica annualmente un rapporto sulle zoonosi in collaborazio
 
 <sup>1</sup> Gli organi della polizia epizootica non possono essere ostacolati nella loro attività ufficiale.
 
-<sup>2</sup> Nell’esercizio delle loro funzioni, hanno accesso a stabilimenti, locali, impianti, veicoli, oggetti e animali, nella misura in cui sia necessario per l’esecuzione della LEF[^697] e delle prescrizioni e decisioni emanate in virtù di essa.
+<sup>2</sup> Nell’esercizio delle loro funzioni, hanno accesso a stabilimenti, locali, impianti, veicoli, oggetti e animali, nella misura in cui sia necessario per l’esecuzione della LEF[^698] e delle prescrizioni e decisioni emanate in virtù di essa.
 
 <sup>3</sup> Se qualcuno ostacola o nega loro l’accesso, essi possono chiedere l’aiuto degli organi di polizia.
 
 ###### Art. 295 Collaborazione di autorità e organizzazioni
 
-<sup>1</sup> Le autorità di polizia cantonali, gli organi del Servizio di consulenza in materia di economia lattiera, quelli dei Servizi di sanità animale secondo l’articolo 11*a* LFE e quelli del controllo delle derrate alimentari nonché gli organi cantonali di vigilanza della caccia, della pesca e delle foreste devono prestare aiuto agli organi di polizia epizootica nell’esercizio delle loro attività ufficiali.[^698]
+<sup>1</sup> Le autorità di polizia cantonali, gli organi del Servizio di consulenza in materia di economia lattiera, quelli dei Servizi di sanità animale secondo l’articolo 11*a* LFE e quelli del controllo delle derrate alimentari nonché gli organi cantonali di vigilanza della caccia, della pesca e delle foreste devono prestare aiuto agli organi di polizia epizootica nell’esercizio delle loro attività ufficiali.[^699]
 
 <sup>2</sup> I Cantoni disciplinano la collaborazione degli organi del controllo delle derrate alimentari nel controllo dell’applicazione delle restrizioni di polizia epizootica nel commercio delle derrate alimentari.
 
@@ -4607,19 +4607,19 @@ L’USAV redige e pubblica annualmente un rapporto sulle zoonosi in collaborazio
 
 <sup>4</sup> L’autorità comunale competente è tenuta a sorvegliare i provvedimenti ordinati e, nell’ambito delle sue possibilità, a provvedere affinché siano messi a disposizione il personale e il materiale necessari alla loro esecuzione.
 
-###### Art. 295a[^699] Collaborazione di imprese per il trasporto di viaggiatori, gestori di stazioni, aeroporti, porti e aree di sosta nonché operatori turistici
+###### Art. 295a[^700] Collaborazione di imprese per il trasporto di viaggiatori, gestori di stazioni, aeroporti, porti e aree di sosta nonché operatori turistici
 
 <sup>1</sup>
 
 In caso di comparsa di un’epizoozia altamente contagiosa in Svizzera o all’estero lʼUSAV può obbligare le seguenti imprese a informare la loro clientela sulle limitazioni e i divieti correlati alla comparsa dell’epizoozia:
 
-- a. imprese con una concessione per il trasporto di viaggiatori secondo l’articolo 6 o un’autorizzazione secondo l’articolo 8 capoverso 1 della legge del 20 marzo 2009<sup>[^700]</sup> sul trasporto di viaggiatori;
+- a. imprese con una concessione per il trasporto di viaggiatori secondo l’articolo 6 o un’autorizzazione secondo l’articolo 8 capoverso 1 della legge del 20 marzo 2009<sup>[^701]</sup> sul trasporto di viaggiatori;
 - b. gestori di stazioni ferroviarie, aeroporti, porti e aree di sosta;
 - c. operatori turistici che offrono viaggi nelle zone infette interessate.
 
 <sup>2</sup> Le imprese forniscono informazioni mediante manifesti o fogli informativi distribuiti ai viaggiatori.
 
-<sup>3</sup> LʼUSAV determina le imprese interessate, il contenuto e la durata delle informazioni. Esso armonizza i provvedimenti con gli obblighi di cui all’allegato 11 dellʼAccordo del 21 giugno 1999<sup>[^701]</sup> tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli. Esso mette a disposizione il materiale informativo.
+<sup>3</sup> LʼUSAV determina le imprese interessate, il contenuto e la durata delle informazioni. Esso armonizza i provvedimenti con gli obblighi di cui all’allegato 11 dellʼAccordo del 21 giugno 1999<sup>[^702]</sup> tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli. Esso mette a disposizione il materiale informativo.
 
 ###### Art. 296 Assistenza amministrativa
 
@@ -4635,12 +4635,12 @@ In caso di comparsa di un’epizoozia altamente contagiosa in Svizzera o all’e
 
 L’USAV adempie i seguenti compiti:
 
-- a.[^702] ...
-- b.[^703] designa i laboratori nazionali di riferimento per la sorveglianza della diagnostica delle epizoozie e della resistenza agli antibiotici, e riconosce i laboratori che effettuano analisi nel quadro della lotta contro le epizoozie e della sorveglianza del grado di resistenza;
-- c.[^704] emana prescrizioni tecniche per il prelievo di campioni, per l’omologazione di kit diagnostici veterinari e per le analisi necessarie alla diagnosi delle epizoozie;
-- c<sup>bis</sup>.[^705] stila modelli di documenti e istruzioni all’attenzione dei Cantoni per il controllo del traffico di animali;
+- a.[^703] ...
+- b.[^704] designa i laboratori nazionali di riferimento per la sorveglianza della diagnostica delle epizoozie e della resistenza agli antibiotici, e riconosce i laboratori che effettuano analisi nel quadro della lotta contro le epizoozie e della sorveglianza del grado di resistenza;
+- c.[^705] emana prescrizioni tecniche per il prelievo di campioni, per l’omologazione di kit diagnostici veterinari e per le analisi necessarie alla diagnosi delle epizoozie;
+- c<sup>bis</sup>.[^706] stila modelli di documenti e istruzioni all’attenzione dei Cantoni per il controllo del traffico di animali;
 - d. provvede, in collaborazione con i Cantoni, alla formazione e al perfezionamento dei veterinari cantonali e dei veterinari ufficiali;
-- e.[^706] approva i programmi di lotta elaborati delle organizzazioni professionali se corrispondono agli obiettivi della lotta contro le epizoozie. L’approvazione comporta per le organizzazioni l’obbligo di comunicare regolarmente i risultati dei loro programmi.
+- e.[^707] approva i programmi di lotta elaborati delle organizzazioni professionali se corrispondono agli obiettivi della lotta contro le epizoozie. L’approvazione comporta per le organizzazioni l’obbligo di comunicare regolarmente i risultati dei loro programmi.
 
 <sup>2</sup>
 
@@ -4650,17 +4650,17 @@ L’USAV è inoltre competente per:
 - b. limitare il traffico di animali e di prodotti animali in una regione dove un’epizoozia minaccia di diffondersi pericolosamente;
 - c. ordinare rilevamenti per valutare la situazione epizoologica;
 - d. prescrivere provvedimenti profilattici o terapeutici per determinate epizoozie e specie animali per regioni o per singoli effettivi;
-- e.[^707] stabilire i metodi di analisi da utilizzare per la sorveglianza e la lotta contro le diverse epizoozie;
-- f.[^708] affidare a specialisti e a istituti al di fuori dell’Amministrazione federale compiti di ricerca nell’ambito delle epizoozie;
-- g.[^709] ordinare alle autorità competenti di predisporre posti di disinfezione e di sorveglianza, effettuare vaccinazioni preventive e adottare altri provvedimenti opportuni in base allo stato della scienza a spese della Confederazione se vi è il pericolo che epizoozie siano introdotte in Svizzera dall’estero.
+- e.[^708] stabilire i metodi di analisi da utilizzare per la sorveglianza e la lotta contro le diverse epizoozie;
+- f.[^709] affidare a specialisti e a istituti al di fuori dell’Amministrazione federale compiti di ricerca nell’ambito delle epizoozie;
+- g.[^710] ordinare alle autorità competenti di predisporre posti di disinfezione e di sorveglianza, effettuare vaccinazioni preventive e adottare altri provvedimenti opportuni in base allo stato della scienza a spese della Confederazione se vi è il pericolo che epizoozie siano introdotte in Svizzera dall’estero.
 
-###### Art. 298[^710]
+###### Art. 298[^711]
 
 ###### Art. 299 Esecuzione nell’esercito
 
 <sup>1</sup> Gli organi militari notificano senza indugio all’USAV e ai Cantoni interessati la comparsa di un’epizoozia negli animali dell’esercito.
 
-<sup>2</sup> Gli altri provvedimenti di polizia epizootica nell’esercito e negli stabilimenti dell’amministrazione militare sono retti dall’ordinanza del 25 ottobre 1955[^711] concernente le misure da prendere da parte dell’esercito contro le epidemie e le epizoozie.
+<sup>2</sup> Gli altri provvedimenti di polizia epizootica nell’esercito e negli stabilimenti dell’amministrazione militare sono retti dall’ordinanza del 25 ottobre 1955[^712] concernente le misure da prendere da parte dell’esercito contro le epidemie e le epizoozie.
 
 ## Capitolo 3: Cantone
 
@@ -4668,29 +4668,29 @@ L’USAV è inoltre competente per:
 
 <sup>1</sup> Il Cantone nomina un veterinario cantonale quale capo del servizio veterinario cantonale e disciplina la sua supplenza.
 
-<sup>2</sup> ...[^712]
+<sup>2</sup> ...[^713]
 
 ###### Art. 301 Compiti del veterinario cantonale
 
 <sup>1</sup>
 
-Il veterinario cantonale dirige la lotta contro le epizoozie. Per identificare precocemente, prevenire e regolare i casi di epizoozia, adempie segnatamente i compiti seguenti:[^713]
+Il veterinario cantonale dirige la lotta contro le epizoozie. Per identificare precocemente, prevenire e regolare i casi di epizoozia, adempie segnatamente i compiti seguenti:[^714]
 
 - a. sorveglia l’esecuzione delle disposizioni di polizia epizootica;
 - b. forma gli organi di polizia epizootica e dirige corsi d’istruzione per commercianti di bestiame;
 - c. sorveglia il movimento di animali, prodotti animali, seme e embrioni;
-- d.[^714] sorveglia gli effettivi dal punto di vista della polizia epizootica e garantisce l’esecuzione dei controlli nelle aziende con detenzione di animali da reddito secondo l’articolo 292*a*; a tale scopo può dichiarare obbligatori provvedimenti diagnostici, profilattici e terapeutici per determinati effettivi o per regioni;
-- [tab] d<sup>bis</sup>.[^715] ordina le misure necessarie all’identificazione precoce e alla sorveglianza delle epizoozie designate in questa ordinanza e di altre malattie animali trasmissibili ai sensi dell’articolo 1 capoverso 1 LFE;
+- d.[^715] sorveglia gli effettivi dal punto di vista della polizia epizootica e garantisce l’esecuzione dei controlli nelle aziende con detenzione di animali da reddito secondo l’articolo 292*a*; a tale scopo può dichiarare obbligatori provvedimenti diagnostici, profilattici e terapeutici per determinati effettivi o per regioni;
+- [tab] d<sup>bis</sup>.[^716] ordina le misure necessarie all’identificazione precoce e alla sorveglianza delle epizoozie designate in questa ordinanza e di altre malattie animali trasmissibili ai sensi dell’articolo 1 capoverso 1 LFE;
 - e. sorveglia l’inseminazione artificiale e il trasferimento di embrioni dal punto di vista della polizia epizootica;
 - f. raccoglie dati e informazioni sugli effettivi utili per la lotta contro le epizoozie;
 - g. ordina le restrizioni di polizia epizootica nel commercio delle derrate alimentari;
 - h. provvede all’infrastruttura tecnica per la lotta contro le epizoozie;
-- i.[^716] autorizza le aziende detentrici di animali, le stazioni di inseminazione, i centri di stoccaggio del seme, i laboratori di separazione e altri impianti di trasforma-zione del seme, le unità di raccolta di embrioni e le unità di produzione di em-brioni nonché le aziende che trasformano o immagazzinano ovuli ed embrioni, gli impianti di eliminazione dei sottoprodotti di origine animale, i mercati di bestiame e altre manifestazioni analoghe qualora sia richiesto un riconoscimen-to per gli scambi transfrontalieri di animali e prodotti animali; l’USAV può stabilire i criteri e la procedura di riconoscimento mediante prescrizioni tecni-che;
-- j.[^717] registra in ASAN, per le aziende autorizzate di cui alla lettera i, il numero di autorizzazione, il nome e lʼindirizzo dellʼazienda e le attività autorizzate.
+- i.[^717] autorizza le aziende detentrici di animali, le stazioni di inseminazione, i centri di stoccaggio del seme, i laboratori di separazione e altri impianti di trasforma-zione del seme, le unità di raccolta di embrioni e le unità di produzione di em-brioni nonché le aziende che trasformano o immagazzinano ovuli ed embrioni, gli impianti di eliminazione dei sottoprodotti di origine animale, i mercati di bestiame e altre manifestazioni analoghe qualora sia richiesto un riconoscimen-to per gli scambi transfrontalieri di animali e prodotti animali; l’USAV può stabilire i criteri e la procedura di riconoscimento mediante prescrizioni tecni-che;
+- j.[^718] registra in ASAN, per le aziende autorizzate di cui alla lettera i, il numero di autorizzazione, il nome e lʼindirizzo dellʼazienda e le attività autorizzate.
 
 <sup>2</sup> I Cantoni possono affidare al veterinario cantonale altri compiti che rientrano nel suo campo d’attività.
 
-###### Art. 301a[^718] Informazione e trasmissione dei dati in caso di epizoozia
+###### Art. 301a[^719] Informazione e trasmissione dei dati in caso di epizoozia
 
 Nell’ambito della lotta contro un’epizoozia, il veterinario cantonale può fornire informazioni su casi di epizoozia ai detentori di animali che potrebbero essere interessati dall’epizoozia e alle organizzazioni o agli specialisti che prestano aiuto agli organi d’esecuzione per la gestione dei casi di epizoozia e può comunicare loro dati personali non particolarmente confidenziali.
 
@@ -4698,13 +4698,13 @@ Nell’ambito della lotta contro un’epizoozia, il veterinario cantonale può f
 
 <sup>1</sup> Il Cantone designa il numero necessario di veterinari ufficiali e di supplenti per garantire un’esecuzione efficace. Nomina di regola un veterinario ufficiale per distretto. Può nominare un veterinario ufficiale comune per più distretti.
 
-<sup>1bis</sup> Più Cantoni insieme possono affidare compiti di controllo a un veterinario ufficiale designato in comune.[^719]
+<sup>1bis</sup> Più Cantoni insieme possono affidare compiti di controllo a un veterinario ufficiale designato in comune.[^720]
 
 <sup>2</sup>
 
 Il veterinario ufficiale ha i seguenti compiti:
 
-- a. esegue i compiti che gli sono attribuiti dalla LFE[^720] e dalle relative disposizioni d’esecuzione;
+- a. esegue i compiti che gli sono attribuiti dalla LFE[^721] e dalle relative disposizioni d’esecuzione;
 - b. rilascia i certificati veterinari ufficiali;
 - c. esegue i compiti affidatigli dal veterinario cantonale.
 
@@ -4713,23 +4713,23 @@ Il veterinario ufficiale ha i seguenti compiti:
 I Cantoni possono affidare al veterinario ufficiale altri compiti e provvedono al coordinamento. Si tratta segnatamente di compiti:
 
 - a. nel campo della protezione degli animali;
-- b. in esecuzione dell’articolo 40 capoverso 5 della legge del 9 ottobre 1992[^721] sulle derrate alimentari;
-- c.[^722] ...
+- b. in esecuzione dell’articolo 40 capoverso 5 della legge del 9 ottobre 1992[^722] sulle derrate alimentari;
+- c.[^723] ...
 
-<sup>4</sup> ...[^723]
+<sup>4</sup> ...[^724]
 
-###### Art. 303[^724] Controlli nei macelli
+###### Art. 303[^725] Controlli nei macelli
 
 Il DFI disciplina:
 
 - a. l’analisi degli animali da macello e delle carcasse nei macelli per accertare la presenza di eventuali epizoozie; e
 - b. le misure da prendere in seguito al risultato dell’analisi.
 
-###### Art. 304[^725]
+###### Art. 304[^726]
 
-###### Art. 305[^726]
+###### Art. 305[^727]
 
-###### Art. 306 e 307[^727]
+###### Art. 306 e 307[^728]
 
 ###### Art. 308 Ispettore degli apiari
 
@@ -4739,31 +4739,31 @@ I Cantoni suddividono il loro territorio in circondari di ispezione degli apiari
 
 <sup>1</sup> L’ispettore degli apiari applica, sotto la direzione del veterinario cantonale, le prescrizioni per la lotta contro le epizoozie delle api.
 
-<sup>2</sup> ...[^728]
+<sup>2</sup> ...[^729]
 
-<sup>3</sup> ...[^729]
+<sup>3</sup> ...[^730]
 
-###### Art. 310[^730] Attestato di capacità degli ispettori degli apiari
+###### Art. 310[^731] Attestato di capacità degli ispettori degli apiari
 
-Gli ispettori degli apiari devono disporre di un attestato di capacità di assistente specializzato ufficiale incaricato di altri compiti secondo lʼordinanza del 16 novembre 2011[^731] concernente la formazione, il perfezionamento e lʼaggiornamento delle persone impiegate nel settore veterinario pubblico
+Gli ispettori degli apiari devono disporre di un attestato di capacità di assistente specializzato ufficiale incaricato di altri compiti secondo lʼordinanza del 16 novembre 2011[^732] concernente la formazione, il perfezionamento e lʼaggiornamento delle persone impiegate nel settore veterinario pubblico
 
-###### Art. 311[^732]
+###### Art. 311[^733]
 
 ## Capitolo 4: Laboratori di diagnostica
 
-###### Art. 312[^733] Condizioni per il riconoscimento
+###### Art. 312[^734] Condizioni per il riconoscimento
 
-<sup>1</sup> Per effettuare le analisi ordinate dagli organi di polizia epizootica, i laboratori, compresi gli istituti di patologia, necessitano del riconoscimento da parte dell’USAV. Sono fatte salve le disposizioni dell’ordinanza del 9 maggio 2012[^734] sull’impiego confinato.
+<sup>1</sup> Per effettuare le analisi ordinate dagli organi di polizia epizootica, i laboratori, compresi gli istituti di patologia, necessitano del riconoscimento da parte dell’USAV. Sono fatte salve le disposizioni dell’ordinanza del 9 maggio 2012[^735] sull’impiego confinato.
 
 <sup>2</sup>
 
 Un laboratorio è riconosciuto se:
 
-- a. è accreditato per la diagnosi ufficiale delle epizoozie conformemente all’ordinanza del 17 giugno 1996[^735] sull’accreditamento e sulla designazione;
-- b.[^736] nel quadro dei suoi compiti principali è in grado di analizzare uno spettro di almeno 15 epizoozie di cui agli articoli 3–5 e dispone dei metodi necessari per le analisi;
+- a. è accreditato per la diagnosi ufficiale delle epizoozie conformemente all’ordinanza del 17 giugno 1996[^736] sull’accreditamento e sulla designazione;
+- b.[^737] nel quadro dei suoi compiti principali è in grado di analizzare uno spettro di almeno 15 epizoozie di cui agli articoli 3–5 e dispone dei metodi necessari per le analisi;
 - c. ha sede e svolge le analisi in Svizzera;
 - d. adempie i requisiti in materia di personale di cui ai capoversi 3 e 4;
-- e.[^737] è collegato al sistema d’informazione per i risultati dei controlli e delle analisi secondo l’ordinanza del 27 aprile 2022[^738] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare.
+- e.[^738] è collegato al sistema d’informazione per i risultati dei controlli e delle analisi secondo l’ordinanza del 27 aprile 2022[^739] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare.
 
 <sup>3</sup> Il laboratorio deve essere diretto da un veterinario specializzato in diagnostica delle malattie infettive e da un sostituto con una specializzazione equivalente. Il direttore e il suo sostituto devono avere portato a termine un perfezionamento in lotta alle epizoozie e lavorare almeno al 60 per cento nello stesso laboratorio.
 
@@ -4771,11 +4771,11 @@ Un laboratorio è riconosciuto se:
 
 <sup>5</sup> L’USAV emana prescrizioni tecniche sul riconoscimento dei laboratori, sui metodi di diagnostica delle epizoozie e sulle informazioni che i laboratori riconosciuti devono fornire all’USAV.
 
-###### Art. 312a[^739] Laboratori nazionali di riferimento
+###### Art. 312a[^740] Laboratori nazionali di riferimento
 
 Ai laboratori nazionali di riferimento si applicano per analogia le condizioni di cui all’articolo 312 capoversi 2–4. In casi giustificati, possono essere autorizzate deroghe ai requisiti di cui all’articolo 312 capoverso 2 lettere b e d.
 
-###### Art. 312b[^740] Procedura di riconoscimento, notifica dei riconoscimenti e revoca
+###### Art. 312b[^741] Procedura di riconoscimento, notifica dei riconoscimenti e revoca
 
 <sup>1</sup>
 
@@ -4784,11 +4784,11 @@ La domanda per il riconoscimento di un laboratorio deve essere inoltrata all’U
 - a. la formazione, il perfezionamento nel campo della lotta alle epizoozie e il grado di occupazione del direttore del laboratorio e del suo sostituto;
 - b. il numero di persone incaricate di eseguire le analisi e la loro formazione;
 - c. le epizoozie per le quali viene richiesto il riconoscimento nonché le relative procedure metodologiche;
-- d. la prova dell’accreditamento del laboratorio secondo la norma SN EN ISO/IEC 17025, 2005, Criteri generali per la competenza dei laboratori ad eseguire prove e/o tarature[^741].
+- d. la prova dell’accreditamento del laboratorio secondo la norma SN EN ISO/IEC 17025, 2005, Criteri generali per la competenza dei laboratori ad eseguire prove e/o tarature[^742].
 
 <sup>2</sup> Il riconoscimento è limitato a cinque anni. La domanda di rinnovo del riconoscimento deve essere inoltrata almeno tre mesi prima della sua scadenza.
 
-<sup>3</sup> L’USAV comunica al centro di contatto Biotecnologia della Confederazione (art. 17 dell’ordinanza del 9 maggio 2012[^742] sull’impiego confinato) le analisi per le quali il laboratorio è riconosciuto e la data di rilascio del suo riconoscimento.
+<sup>3</sup> L’USAV comunica al centro di contatto Biotecnologia della Confederazione (art. 17 dell’ordinanza del 9 maggio 2012[^743] sull’impiego confinato) le analisi per le quali il laboratorio è riconosciuto e la data di rilascio del suo riconoscimento.
 
 <sup>4</sup> L’USAV pubblica regolarmente in Internet un elenco dei laboratori riconosciuti e il nominativo dei rispettivi direttori.
 
@@ -4803,7 +4803,7 @@ L’USAV può revocare il riconoscimento se:
 - c. il laboratorio non partecipa regolarmente ai controlli esterni della qualità (esperimenti in comune);
 - d. il controllo esterno della qualità dà adito ripetutamente a contestazioni.
 
-###### Art. 312c[^743] Obblighi dei laboratori e collaborazione con i Cantoni e l’USAV
+###### Art. 312c[^744] Obblighi dei laboratori e collaborazione con i Cantoni e l’USAV
 
 <sup>1</sup> I laboratori riconosciuti devono partecipare regolarmente ai controlli esterni della qualità (esperimenti in comune).
 
@@ -4823,33 +4823,33 @@ Essi notificano regolarmente ad ALIS i seguenti dati:
 
 ## Capitolo 5: Tasse
 
-###### Art. 313[^744]
+###### Art. 313[^745]
 
-Le tasse riscosse per le prestazioni di servizi dell’USAV, come esami, analisi, autorizzazioni e controlli al confine doganale e nazionale o sul territorio svizzero, sono disciplinate dall’ordinanza del 30 ottobre 1985[^745] sulle tasse dell’USAV.
+Le tasse riscosse per le prestazioni di servizi dell’USAV, come esami, analisi, autorizzazioni e controlli al confine doganale e nazionale o sul territorio svizzero, sono disciplinate dall’ordinanza del 30 ottobre 1985[^746] sulle tasse dell’USAV.
 
 # Titolo quinto: Disposizioni finali
 
 ###### Art. 314 Abrogazione e modificazione del diritto vigente
 
-### L’ordinanza d’esecuzione del 15 dicembre 1967<sup>[^746]</sup> sulle epizoozie è abrogata.
+### L’ordinanza d’esecuzione del 15 dicembre 1967<sup>[^747]</sup> sulle epizoozie è abrogata.
 
-### ...<sup>[^747]</sup>
+### ...<sup>[^748]</sup>
 
-###### Art. 315[^748] Disposizione transitoria della modifica del 28 ottobre 2015
+###### Art. 315[^749] Disposizione transitoria della modifica del 28 ottobre 2015
 
 I laboratori che sono riconosciuti al momento dell’entrata in vigore della modifica del 28 ottobre 2015 devono adempiere i requisiti per quanto riguarda il loro direttore (art. 312 cpv. 3) a partire dal 1°dicembre 2020.
 
-###### Art. 315a[^749]
+###### Art. 315a[^750]
 
-###### Art. 315b[^750]
+###### Art. 315b[^751]
 
-###### Art. 315c[^751]
+###### Art. 315c[^752]
 
-###### Art. 315d[^752]
+###### Art. 315d[^753]
 
-###### Art. 315e[^753]
+###### Art. 315e[^754]
 
-###### Art. 315f[^754] Disposizione transitoria della modifica del 23 giugno 2004
+###### Art. 315f[^755] Disposizione transitoria della modifica del 23 giugno 2004
 
 <sup>1</sup> I cani nati prima del 1° gennaio 2006 possono essere ancora contrassegnati e registrati conformemente alle prescrizioni cantonali fino al 31 dicembre 2006. Essi devono essere provvisti almeno di una placchetta di controllo ufficiale o essere altrimenti contrassegnati in modo inequivocabile.
 
@@ -4857,13 +4857,13 @@ I laboratori che sono riconosciuti al momento dell’entrata in vigore della mod
 
 <sup>3</sup> I *microchip* che non soddisfano i requisiti ai sensi dell’articolo 16 capoverso 2 possono essere utilizzati ancora fino al 31 dicembre 2006.
 
-###### Art. 315g[^755] Disposizioni transitorie della modifica del 12 maggio 2010
+###### Art. 315g[^756] Disposizioni transitorie della modifica del 12 maggio 2010
 
 <sup>1</sup> Gli equidi nati prima del 1° gennaio 2011 non devono essere identificati mediante microchip.
 
 <sup>2</sup> Per gli equidi nati prima del 1° gennaio 2011 e ancora sprovvisti di relativo passaporto, il proprietario deve richiedere il rilascio di un passaporto per equide entro il 31 dicembre 2012.
 
-###### Art. 315h[^756] Disposizioni transitorie relative alla modifica del 31 agosto 2022
+###### Art. 315h[^757] Disposizioni transitorie relative alla modifica del 31 agosto 2022
 
 I camelidi del vecchio e del nuovo mondo nati prima del 1° novembre 2022 non devono essere contrassegnati con un microchip.
 
@@ -5359,106 +5359,106 @@ I camelidi del vecchio e del nuovo mondo nati prima del 1° novembre 2022 non de
 [^482]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
 [^483]: Nuova espr. giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069). Di detta mod. è tenuto conto in tutto il presente testo.
 [^484]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^485]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^486]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^485]: Correzione del 22 set. 2023 (RU 2023 537).
+[^486]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
 [^487]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^488]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^489]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^490]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^488]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^489]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
+[^490]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
 [^491]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
 [^492]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^493]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^494]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^493]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^494]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
 [^495]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^496]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^497]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^496]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^497]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
 [^498]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^499]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^500]: Abrogati dal n. I dell’O del 30 nov. 2012, con effetto dal 15 gen. 2013 (RU 2012 6859, 2013 203).
-[^501]: Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3065).
-[^502]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^499]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^500]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
+[^501]: Abrogati dal n. I dell’O del 30 nov. 2012, con effetto dal 15 gen. 2013 (RU 2012 6859, 2013 203).
+[^502]: Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3065).
 [^503]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
 [^504]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^505]: Nuovo testo giusta il n. I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007 (RU 2007 2711).
-[^506]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^507]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1467).
-[^508]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^505]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^506]: Nuovo testo giusta il n. I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007 (RU 2007 2711).
+[^507]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^508]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1467).
 [^509]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
 [^510]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
 [^511]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
 [^512]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^513]: Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
-[^514]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^515]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^516]: Decisione della Commissione, del 29 giugno 2007, che fissa la qualifica sanitaria con riguardo alla BSE di uno Stato membro, di un paese terzo o di una delle loro regioni sulla base del loro rischio di BSE, GU L 172 del 30.6.2007, pag. 84; modificata da ultimo dalla decisione di esecuzione (UE) 2017/1396, del 26 luglio 2017, GU L 197 del 28.7.2017, pag. 9.
-[^517]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^518]: RS 916.441.22
-[^519]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^520]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^513]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^514]: Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
+[^515]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^516]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^517]: Decisione della Commissione, del 29 giugno 2007, che fissa la qualifica sanitaria con riguardo alla BSE di uno Stato membro, di un paese terzo o di una delle loro regioni sulla base del loro rischio di BSE, GU L 172 del 30.6.2007, pag. 84; modificata da ultimo dalla decisione di esecuzione (UE) 2017/1396, del 26 luglio 2017, GU L 197 del 28.7.2017, pag. 9.
+[^518]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^519]: RS 916.441.22
+[^520]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
 [^521]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
 [^522]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^523]: Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
-[^524]: RS 916.441.22
-[^525]: Nuovo testo giusta l’all. 8 n. II 4 dell’O del 25 mag. 2011 concernente l’eliminazione dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
-[^526]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^527]: RS 916.441.22
-[^528]: Nuovo testo giusta l’all. 8 n. II 4 dell’O del 25 mag. 2011 concernente l’eliminazione dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
-[^529]: Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
-[^530]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^531]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
-[^532]: Introdotta dal n. I dell’O del 20 giu. 2014 (RU 2014 2243). Correzione del 3 ago. 2023 (RU 2023 442).
-[^533]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014,(RU 2014 2243). ). Correzione del 3 ago. 2023 (RU 2023 442).
-[^534]: Introdotta dal n. I dell’O del 20 giu. 2014 (RU 2014 2243). ). Correzione del 3 ago. 2023 (RU 2023 442).
-[^535]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
-[^536]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
-[^537]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
-[^538]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^539]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^523]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^524]: Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
+[^525]: RS 916.441.22
+[^526]: Nuovo testo giusta l’all. 8 n. II 4 dell’O del 25 mag. 2011 concernente l’eliminazione dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
+[^527]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^528]: RS 916.441.22
+[^529]: Nuovo testo giusta l’all. 8 n. II 4 dell’O del 25 mag. 2011 concernente l’eliminazione dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
+[^530]: Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
+[^531]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^532]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
+[^533]: Introdotta dal n. I dell’O del 20 giu. 2014 (RU 2014 2243). Correzione del 3 ago. 2023 (RU 2023 442).
+[^534]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014,(RU 2014 2243). ). Correzione del 3 ago. 2023 (RU 2023 442).
+[^535]: Introdotta dal n. I dell’O del 20 giu. 2014 (RU 2014 2243). ). Correzione del 3 ago. 2023 (RU 2023 442).
+[^536]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
+[^537]: Introdotto dal n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
+[^538]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
+[^539]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
 [^540]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
 [^541]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^542]: Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
-[^543]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^544]: RS 916.441.22
-[^545]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^542]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^543]: Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
+[^544]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^545]: RS 916.441.22
 [^546]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^547]: Abrogato dal n. I dell’O del 31 ago. 2022, con effetto dal 1° nov. 2022 (RU 2022 487).
-[^548]: Abrogati dal n. I dell’O del 25 mag. 2011, con effetto dal 1° lug. 2011 (RU 2011 2691).
-[^549]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^547]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^548]: Abrogato dal n. I dell’O del 31 ago. 2022, con effetto dal 1° nov. 2022 (RU 2022 487).
+[^549]: Abrogati dal n. I dell’O del 25 mag. 2011, con effetto dal 1° lug. 2011 (RU 2011 2691).
 [^550]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^551]: Abrogato dal n. I dell’O del 31 ago. 2022, con effetto dal 1° nov. 2022 (RU 2022 487).
-[^552]: Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^553]: Abrogato dal n. I dell’O del 31 ago. 2022, con effetto dal 1° nov. 2022 (RU 2022 487).
-[^554]: Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^555]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^551]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^552]: Abrogato dal n. I dell’O del 31 ago. 2022, con effetto dal 1° nov. 2022 (RU 2022 487).
+[^553]: Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
+[^554]: Abrogato dal n. I dell’O del 31 ago. 2022, con effetto dal 1° nov. 2022 (RU 2022 487).
+[^555]: Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
 [^556]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^557]: Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2691).
-[^558]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
+[^557]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^558]: Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2691).
 [^559]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
-[^560]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^561]: Abrogato dal n. I dell’O del 31 mar. 2021, con effetto dal 1° mag. 2021 (RU 2021 219).
-[^562]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^563]: Nuovo testo del per. giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999 (RU 1999 1523).
-[^564]: Abrogato dal n. I dell’O del 25 apr. 2018, con effetto dal 1° giu. 2018 (RU 2018 2069).
-[^565]: Abrogati dal n. I dell’O del 14 gen. 2009, con effetto dal 1° mar. 2009 (RU 2009 581).
-[^566]: Introdotto dal n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^567]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^568]: Introdotto dal n. I dell’O del 25 apr. 2018 (RU 2018 2069). Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^569]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^570]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^571]: RS 916.441.22
-[^572]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^573]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^574]: Introdotta dal n. I dell’O del 31 mar. 2021 (RU 2021 219). Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^575]: RS 916.441.22
-[^576]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^577]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^560]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
+[^561]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^562]: Abrogato dal n. I dell’O del 31 mar. 2021, con effetto dal 1° mag. 2021 (RU 2021 219).
+[^563]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^564]: Nuovo testo del per. giusta il n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999 (RU 1999 1523).
+[^565]: Abrogato dal n. I dell’O del 25 apr. 2018, con effetto dal 1° giu. 2018 (RU 2018 2069).
+[^566]: Abrogati dal n. I dell’O del 14 gen. 2009, con effetto dal 1° mar. 2009 (RU 2009 581).
+[^567]: Introdotto dal n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^568]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^569]: Introdotto dal n. I dell’O del 25 apr. 2018 (RU 2018 2069). Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^570]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^571]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^572]: RS 916.441.22
+[^573]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^574]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^575]: Introdotta dal n. I dell’O del 31 mar. 2021 (RU 2021 219). Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^576]: RS 916.441.22
+[^577]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
 [^578]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^579]: Introdotta dal n. I dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008 (RU 2008 2275).
-[^580]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^579]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^580]: Introdotta dal n. I dell’O del 14 mag. 2008, in vigore dal 1° giu. 2008 (RU 2008 2275).
 [^581]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^582]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^582]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
 [^583]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^584]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^584]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
 [^585]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
 [^586]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
 [^587]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
@@ -5469,165 +5469,166 @@ I camelidi del vecchio e del nuovo mondo nati prima del 1° novembre 2022 non de
 [^592]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
 [^593]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
 [^594]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^595]: Nuovo testo giusta il n. I dell’O del 20 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 395).
-[^596]: Abrogato dal n. I dell’O del 25 apr. 2018, con effetto dal 1° giu. 2018 (RU 2018 2069).
-[^597]: Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
-[^598]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^595]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^596]: Nuovo testo giusta il n. I dell’O del 20 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 395).
+[^597]: Abrogato dal n. I dell’O del 25 apr. 2018, con effetto dal 1° giu. 2018 (RU 2018 2069).
+[^598]: Introdotta dal n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
 [^599]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
 [^600]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
 [^601]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
 [^602]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^603]: Introdotta dal n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^604]: Abrogato dal n. I dell’O del 31 ago. 2022, con effetto dal 1° nov. 2022 (RU 2022 487).
-[^605]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^606]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^607]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5647).
-[^608]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^609]: Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
-[^610]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^603]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^604]: Introdotta dal n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^605]: Abrogato dal n. I dell’O del 31 ago. 2022, con effetto dal 1° nov. 2022 (RU 2022 487).
+[^606]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
+[^607]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^608]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5647).
+[^609]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^610]: Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
 [^611]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^612]: In vigore dal 1° gen. 2008.
-[^613]: Abrogata dal n. I dell’O del 25 apr. 2018, con effetto dal 1° giu. 2018 (RU 2018 2069).
-[^614]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^615]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
-[^616]: Abrogato dal n. I dell’O del 25 apr. 2018, con effetto dal 1° giu. 2018 (RU 2018 2069).
-[^617]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^618]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^612]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^613]: In vigore dal 1° gen. 2008.
+[^614]: Abrogata dal n. I dell’O del 25 apr. 2018, con effetto dal 1° giu. 2018 (RU 2018 2069).
+[^615]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^616]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243).
+[^617]: Abrogato dal n. I dell’O del 25 apr. 2018, con effetto dal 1° giu. 2018 (RU 2018 2069).
+[^618]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
 [^619]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^620]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^621]: Introdotto dal n. I dell’O del 25 apr. 2018 (RU 2018 2069). Abrogato dal n. I dell’O del 31 mar. 2021, con effetto dal 1° mag. 2021 (RU 2021 219).
-[^622]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^623]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^620]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^621]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^622]: Introdotto dal n. I dell’O del 25 apr. 2018 (RU 2018 2069). Abrogato dal n. I dell’O del 31 mar. 2021, con effetto dal 1° mag. 2021 (RU 2021 219).
+[^623]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
 [^624]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^625]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^626]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^627]: RS 916.441.22
-[^628]: Abrogato dal n. I dell’O del 25 apr. 2018, con effetto dal 1° giu. 2018 (RU 2018 2069).
-[^629]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^630]: Introdotto dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2691).
-[^631]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
+[^625]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^626]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^627]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^628]: RS 916.441.22
+[^629]: Abrogato dal n. I dell’O del 25 apr. 2018, con effetto dal 1° giu. 2018 (RU 2018 2069).
+[^630]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^631]: Introdotto dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2691).
 [^632]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
-[^633]: Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
-[^634]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
+[^633]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
+[^634]: Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
 [^635]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
-[^636]: Introdotto dal n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
-[^637]: Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
-[^638]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^639]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^640]: Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
-[^641]: Introdotto dal n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
-[^642]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^643]: Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
-[^644]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
-[^645]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^646]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^647]: Introdotto dal n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
-[^648]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^649]: Introdotta dal n. I dell’O del 25 mar. 2015, in vigore dal 1° apr. 2015 (RU 2015 1007).
-[^650]: Introdotta dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^651]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^652]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^653]: Introdotto dal n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^654]: RS 152.1
-[^655]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^656]: Abrogati dal n. I dell’O del 30 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6859).
-[^657]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^658]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^659]: Introdotta dal n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^660]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
+[^636]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
+[^637]: Introdotto dal n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
+[^638]: Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
+[^639]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^640]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^641]: Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
+[^642]: Introdotto dal n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
+[^643]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^644]: Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
+[^645]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
+[^646]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^647]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^648]: Introdotto dal n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4255).
+[^649]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^650]: Introdotta dal n. I dell’O del 25 mar. 2015, in vigore dal 1° apr. 2015 (RU 2015 1007).
+[^651]: Introdotta dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^652]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^653]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^654]: Introdotto dal n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^655]: RS 152.1
+[^656]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
+[^657]: Abrogati dal n. I dell’O del 30 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6859).
+[^658]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^659]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
+[^660]: Introdotta dal n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
 [^661]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
 [^662]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^663]: RS 916.441.22
-[^664]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^665]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^666]: RS 916.441.22
-[^667]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^663]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
+[^664]: RS 916.441.22
+[^665]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
+[^666]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^667]: RS 916.441.22
 [^668]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
 [^669]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
 [^670]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^671]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^672]: Abrogati dal n. I dell’O del 31 mar. 2021, con effetto dal 1° mag. 2021 (RU 2021 219).
-[^673]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^671]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^672]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
+[^673]: Abrogati dal n. I dell’O del 31 mar. 2021, con effetto dal 1° mag. 2021 (RU 2021 219).
 [^674]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
 [^675]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^676]: RS 916.441.22
-[^677]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^678]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^679]: Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^680]: Introdotto dal n. I dell’O del 28 mar. 2001, in vigore dal 15 apr. 2001 (RU 2001 1337).
-[^681]: Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
-[^682]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^676]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^677]: RS 916.441.22
+[^678]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^679]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^680]: Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
+[^681]: Introdotto dal n. I dell’O del 28 mar. 2001, in vigore dal 15 apr. 2001 (RU 2001 1337).
+[^682]: Introdotto dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
 [^683]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^684]: Nuova espr. giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243). Di detta mod. è tenuto conto in tutto il presente testo.
-[^685]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^686]: Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3065).
+[^684]: Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^685]: Nuova espr. giusta il n. I dell’O del 20 giu. 2014, in vigore dal 1° ago. 2014 (RU 2014 2243). Di detta mod. è tenuto conto in tutto il presente testo.
+[^686]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
 [^687]: Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3065).
 [^688]: Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3065).
-[^689]: Introdotto dall’all. n. 1 dell’O del 14 nov. 2007 sul coordinamento dei controlli (RU 2007 6167). Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5449).
-[^690]: RS 817.032
-[^691]: Nuovo testo giusta l’all. 4 n. 8 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d'uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^692]: Introdotto dall’all. 3 n. 5 dell’O del 23 ott. 2013 sul coordinamento dei controlli delle aziende agricole (RU 2013 3867). Abrogato dall’all. 4 n. 8 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
-[^693]: Abrogato dall’all. 4 n. 8 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
-[^694]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^695]: Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
+[^689]: Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3065).
+[^690]: Introdotto dall’all. n. 1 dell’O del 14 nov. 2007 sul coordinamento dei controlli (RU 2007 6167). Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5449).
+[^691]: RS 817.032
+[^692]: Nuovo testo giusta l’all. 4 n. 8 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d'uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^693]: Introdotto dall’all. 3 n. 5 dell’O del 23 ott. 2013 sul coordinamento dei controlli delle aziende agricole (RU 2013 3867). Abrogato dall’all. 4 n. 8 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
+[^694]: Abrogato dall’all. 4 n. 8 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
+[^695]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
 [^696]: Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
-[^697]: Nuova espr. giusta il n. I dell’O del 15 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 945).
-[^698]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^699]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^700]: RS 745.1
-[^701]: RS 0.916.026.81
-[^702]: Abrogata dal n. I dell’O del 12 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 4659).
-[^703]: Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3065).
-[^704]: Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
-[^705]: Introdotta dal n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999 (RU 1999 1523).
-[^706]: Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
-[^707]: Introdotta dal n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
-[^708]: Introdotta dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2691).
-[^709]: Introdotta dal n. I dell’O del 20 giu. 2014 (RU 2014 2243). Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
-[^710]: Abrogato dal n. I dell’O del 20 giu. 2014, con effetto dal 1° ago. 2014 (RU 2014 2243).
-[^711]: RS 510.35
-[^712]: Abrogato dall’all. 2 n. 5 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, con effetto dal 1° apr. 2007 (RU 2007 561).
-[^713]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^714]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5449).
-[^715]: Introdotta dal n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^716]: Introdotta dal n. I dell’O del 12 set. 2007 (RU 2007 4659). Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
-[^717]: Introdotta dall’all. 3 n. II 8 dell’O del 6 giu. 2014 concernente i sistemi dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014 (RU 2014 1691).
-[^718]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^719]: Introdotto dal n. I dell’O del 28 mar. 2001, in vigore dal 15 apr. 2001 (RU 2001 1337).
-[^720]: Nuova espr. giusta il n. I dell’O del 15 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 945).
-[^721]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I.]. Vedi ora la L del 20 giu. 2014 (RS 817.0).
-[^722]: Abrogata dall’all. 3 n. 3 dell’O del 18 ago. 2004 sui medicamenti veterinari, con effetto dal 1° set. 2004, con effetto dal 1° set. 2004 (RU 2004 4057).
-[^723]: Abrogato dall’all. 2 n. 5 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, con effetto dal 1° apr. 2007 (RU 2007 561).
-[^724]: Nuovo testo giusta l’all. 3 n. 4 dell’O del 18 apr. 2007 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali, in vigore dal 1° lug. 2007 (RU 2007 1847).
-[^725]: Abrogati dall’all. 2 n. 5 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, con effetto dal 1° apr. 2007 (RU 2007 561).
-[^726]: Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3997).
-[^727]: Abrogati dal n. I dell’O del 15 mar. 1999, con effetto dal 1° lug. 1999 (RU 1999 1523).
-[^728]: Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4255).
-[^729]: Abrogato dal n. I dell’O del 28 mar. 2001, con effetto dal 15 apr. 2001 (RU 2001 1337).
-[^730]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3997).
-[^731]: RS 916.402
-[^732]: Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3997).
-[^733]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^734]: RS 814.912
-[^735]: RS 946.512
-[^736]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^737]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
-[^738]: RS 916.408
-[^739]: Introdoto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^740]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^741]: Il testo della norma menzionata può essere consultato gratuitamente od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^742]: RS 814.912
-[^743]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^744]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^745]: RS 916.472
-[^746]: [RU 1967 2100, 1971 371, 1974 840 1130, 1976 1136, 1977 1194 art. 84 cpv. 1, 1978 325, 1980 1064, 1981 572 art. 72 n. 4, 1982 1300, 1984 1039, 1985 1346, 1988 206 800 art. 89 n. 4, 1990 375, 1991 370 all. n. 221333, 1993 920 art. 29 n. 4 3373].
-[^747]: Le mod. possono essere consultate alla RU 1995 3716.
-[^748]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
-[^749]: Introdotto dal n. I dell’O del 15 mar. 1999 (RU 1999 1523). Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4255).
-[^750]: Introdotto dall’art. 16 dell’O del 18 ago. 1999 concernente la banca dati sul traffico di animali (RU 1999 2622). Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4255).
-[^751]: Introdotto dal n. I dell’O del 20 dic. 2000 (RU 2001 259). Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4255).
-[^752]: Introdotto dal n. I dell’O del 28 mar. 2001 (RU 2001 1337). Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4255).
-[^753]: Introdotto dal n. I dell’O del 9 apr. 2003(RU 2003 956). Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4255).
-[^754]: Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3065).
-[^755]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2011 (RU 2010 2525).
-[^756]: Introdotto dal n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^697]: Nuovo testo giusta il n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
+[^698]: Nuova espr. giusta il n. I dell’O del 15 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 945).
+[^699]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^700]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^701]: RS 745.1
+[^702]: RS 0.916.026.81
+[^703]: Abrogata dal n. I dell’O del 12 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 4659).
+[^704]: Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3065).
+[^705]: Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
+[^706]: Introdotta dal n. I dell’O del 15 mar. 1999, in vigore dal 1° lug. 1999 (RU 1999 1523).
+[^707]: Introdotta dal n. I dell’O del 15 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5217).
+[^708]: Introdotta dal n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 581).
+[^709]: Introdotta dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2691).
+[^710]: Introdotta dal n. I dell’O del 20 giu. 2014 (RU 2014 2243). Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
+[^711]: Abrogato dal n. I dell’O del 20 giu. 2014, con effetto dal 1° ago. 2014 (RU 2014 2243).
+[^712]: RS 510.35
+[^713]: Abrogato dall’all. 2 n. 5 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, con effetto dal 1° apr. 2007 (RU 2007 561).
+[^714]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^715]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 5449).
+[^716]: Introdotta dal n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^717]: Introdotta dal n. I dell’O del 12 set. 2007 (RU 2007 4659). Nuovo testo giusta il n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
+[^718]: Introdotta dall’all. 3 n. II 8 dell’O del 6 giu. 2014 concernente i sistemi dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014 (RU 2014 1691).
+[^719]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^720]: Introdotto dal n. I dell’O del 28 mar. 2001, in vigore dal 15 apr. 2001 (RU 2001 1337).
+[^721]: Nuova espr. giusta il n. I dell’O del 15 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 945).
+[^722]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I.]. Vedi ora la L del 20 giu. 2014 (RS 817.0).
+[^723]: Abrogata dall’all. 3 n. 3 dell’O del 18 ago. 2004 sui medicamenti veterinari, con effetto dal 1° set. 2004, con effetto dal 1° set. 2004 (RU 2004 4057).
+[^724]: Abrogato dall’all. 2 n. 5 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, con effetto dal 1° apr. 2007 (RU 2007 561).
+[^725]: Nuovo testo giusta l’all. 3 n. 4 dell’O del 18 apr. 2007 concernente l’importazione, il transito e l’esportazione di animali e prodotti animali, in vigore dal 1° lug. 2007 (RU 2007 1847).
+[^726]: Abrogati dall’all. 2 n. 5 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario pubblico, con effetto dal 1° apr. 2007 (RU 2007 561).
+[^727]: Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3997).
+[^728]: Abrogati dal n. I dell’O del 15 mar. 1999, con effetto dal 1° lug. 1999 (RU 1999 1523).
+[^729]: Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4255).
+[^730]: Abrogato dal n. I dell’O del 28 mar. 2001, con effetto dal 15 apr. 2001 (RU 2001 1337).
+[^731]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3997).
+[^732]: RS 916.402
+[^733]: Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3997).
+[^734]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^735]: RS 814.912
+[^736]: RS 946.512
+[^737]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^738]: Nuovo testo giusta l’all. 4 n. II 8 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^739]: RS 916.408
+[^740]: Introdoto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^741]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^742]: Il testo della norma menzionata può essere consultato gratuitamente od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^743]: RS 814.912
+[^744]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^745]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
+[^746]: RS 916.472
+[^747]: [RU 1967 2100, 1971 371, 1974 840 1130, 1976 1136, 1977 1194 art. 84 cpv. 1, 1978 325, 1980 1064, 1981 572 art. 72 n. 4, 1982 1300, 1984 1039, 1985 1346, 1988 206 800 art. 89 n. 4, 1990 375, 1991 370 all. n. 221333, 1993 920 art. 29 n. 4 3373].
+[^748]: Le mod. possono essere consultate alla RU 1995 3716.
+[^749]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4255).
+[^750]: Introdotto dal n. I dell’O del 15 mar. 1999 (RU 1999 1523). Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4255).
+[^751]: Introdotto dall’art. 16 dell’O del 18 ago. 1999 concernente la banca dati sul traffico di animali (RU 1999 2622). Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4255).
+[^752]: Introdotto dal n. I dell’O del 20 dic. 2000 (RU 2001 259). Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4255).
+[^753]: Introdotto dal n. I dell’O del 28 mar. 2001 (RU 2001 1337). Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4255).
+[^754]: Introdotto dal n. I dell’O del 9 apr. 2003(RU 2003 956). Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° dic. 2015 (RU 2015 4255).
+[^755]: Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 3065).
+[^756]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2011 (RU 2010 2525).
+[^757]: Introdotto dal n. I dell’O del 31 ago. 2022, in vigore dal 1° nov. 2022 (RU 2022 487).
