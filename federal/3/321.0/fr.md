@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Code pénal militaire du 13 juin 1927 (CPM)"
 short: "CPM"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20230701-fr-xml-3.xml"
+version: "2023-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20230925/fr/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20230925-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Code pénal militaire
 
 (CPM)
 
-du 13 juin 1927 (État le 1<sup>er</sup> juillet 2023)
+du 13 juin 1927 (État le 25 septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2245,7 +2245,7 @@ L’infraction est punie disciplinairement si elle est de peu de gravité.
 
 ###### Art. 148[^257]
 
-<sup>1.</sup> Quiconque, de toute autre manière, attaque autrui dans son honneur par la parole, l’écriture, l’image, le geste ou par des voies de fait, est, sur plainte du lésé ou de l’organe compétent pour rendre l’ordonnance de procéder à une enquête, puni d’une peine pécuniaire de 90 jours-amende au plus.
+<sup>1.</sup> Quiconque, de toute autre manière, attaque autrui dans son honneur par la parole, l’écriture, l’image, le geste ou par des voies de fait, est, sur plainte du lésé ou de l’organe compétent pour rendre l’ordonnance de procéder à une enquête, puni d’une peine pécuniaire de 90 jours-amende au plus.[^258]
 
 Abrogé (2<sup>e</sup> par.)
 
@@ -2257,21 +2257,21 @@ Si l’injurié riposte immédiatement par une injure ou par des voies de fait, 
 
 #### Droit de plainte
 
-###### Art. 148a[^258]
+###### Art. 148a[^259]
 
 <sup>1</sup> Le droit de porter plainte se prescrit par trois mois. Le délai court du jour où l’ayant droit a connu l’auteur de l’infraction.
 
-<sup>2</sup> Lorsqu’un ayant droit porte plainte contre un des participants, tous les participants doivent être poursuivis.[^259]
+<sup>2</sup> Lorsqu’un ayant droit porte plainte contre un des participants, tous les participants doivent être poursuivis.[^260]
 
-<sup>3</sup> La plainte peut être retirée tant que le jugement en deuxième instance n’a pas été prononcé.[^260]
+<sup>3</sup> La plainte peut être retirée tant que le jugement en deuxième instance n’a pas été prononcé.[^261]
 
-<sup>4</sup> Quiconque retire sa plainte ne peut la renouveler.[^261]
+<sup>4</sup> Quiconque retire sa plainte ne peut la renouveler.[^262]
 
-<sup>5</sup> Le retrait de la plainte à l’égard d’un des auteurs profite à tous les autres. Il n’a pas d’effet à l’égard de l’auteur qui s’oppose à ce retrait.[^262]
+<sup>5</sup> Le retrait de la plainte à l’égard d’un des auteurs profite à tous les autres. Il n’a pas d’effet à l’égard de l’auteur qui s’oppose à ce retrait.[^263]
 
 #### Prescription de l’action pénale
 
-###### Art. 148b[^263]
+###### Art. 148b[^264]
 
 L’action pénale pour les atteintes à l’honneur se prescrit par quatre ans.
 
@@ -2279,7 +2279,7 @@ L’action pénale pour les atteintes à l’honneur se prescrit par quatre ans.
 
 #### Menace
 
-###### Art. 149[^264]
+###### Art. 149[^265]
 
 <sup>1</sup> Quiconque, par une menace grave, alarme ou effraie une personne est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -2287,17 +2287,17 @@ L’action pénale pour les atteintes à l’honneur se prescrit par quatre ans.
 
 #### Contrainte
 
-###### Art. 150[^265]
+###### Art. 150[^266]
 
 <sup>1</sup> Quiconque, en usant de violence envers une personne ou en la menaçant d’un dommage sérieux, ou en l’entravant de quelque autre manière dans sa liberté d’action, l’oblige à faire, à ne pas faire ou à laisser faire un acte est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 <sup>2</sup> L’infraction est punie disciplinairement si elle est de peu de gravité.
 
-###### Art. 151[^266]
+###### Art. 151[^267]
 
 #### Séquestration et enlèvement
 
-###### Art. 151a[^267]
+###### Art. 151a[^268]
 
 <sup>1.</sup> Quiconque, sans droit, arrête une personne, la retient prisonnière, ou, de toute autre manière, la prive de sa liberté,
 
@@ -2309,7 +2309,7 @@ est puni d’une peine privative de liberté de cinq ans au plus ou d’une pein
 
 #### Circonstances aggravantes
 
-###### Art. 151b[^268]
+###### Art. 151b[^269]
 
 La séquestration et l’enlèvement sont punis d’une peine privative de liberté d’un an au moins,
 
@@ -2323,7 +2323,7 @@ ou si la santé de la victime est sérieusement mise en danger.
 
 #### Prise d’otage
 
-###### Art. 151c[^269]
+###### Art. 151c[^270]
 
 <sup>1.</sup> Quiconque séquestre, enlève une personne ou de toute autre façon s’en rend maître, pour contraindre un tiers à faire, à ne pas faire ou à laisser faire un acte,
 
@@ -2339,7 +2339,7 @@ est puni d’une peine privative de liberté d’un an au moins.
 
 #### Disparition forcée
 
-###### Art. 151d[^270]
+###### Art. 151d[^271]
 
 Est puni d’une peine privative de liberté d’un an au moins quiconque, dans l’intention de soustraire une personne à la protection de la loi pendant une période prolongée:
 
@@ -2348,27 +2348,27 @@ Est puni d’une peine privative de liberté d’un an au moins quiconque, dans 
 
 #### Violation de domicile
 
-###### Art. 152[^271]
+###### Art. 152[^272]
 
 <sup>1</sup> Quiconque, d’une manière illicite et contre la volonté de l’ayant droit, pénètre dans une maison, dans une habitation, dans un local fermé faisant partie d’une maison, dans un espace, cour ou jardin clos et attenant à une maison, ou dans un chantier, ou y demeure au mépris de l’injonction de sortir à lui adressée par un ayant droit, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 <sup>2</sup> L’infraction est punie disciplinairement si elle est de peu de gravité.
 
-### Chapitre 12[^272] Infractions contre l’intégrité sexuelle
+### Chapitre 12[^273] Infractions contre l’intégrité sexuelle
 
 #### Contrainte sexuelle
 
 ###### Art. 153
 
-<sup>1</sup> Celui qui, notamment en usant de menace ou de violence envers une personne, en exerçant sur elle des pressions d’ordre psychique ou en la mettant hors d’état de résister, l’aura contrainte à subir un acte analogue à l’acte sexuel ou un autre acte d’ordre sexuel, sera puni d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire[^273].
+<sup>1</sup> Celui qui, notamment en usant de menace ou de violence envers une personne, en exerçant sur elle des pressions d’ordre psychique ou en la mettant hors d’état de résister, l’aura contrainte à subir un acte analogue à l’acte sexuel ou un autre acte d’ordre sexuel, sera puni d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire[^274].
 
-<sup>2</sup> Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme dangereuse ou d’un autre objet dangereux, la peine sera une peine privative de liberté[^274] pour trois ans au moins.
+<sup>2</sup> Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme dangereuse ou d’un autre objet dangereux, la peine sera une peine privative de liberté[^275] pour trois ans au moins.
 
 #### Viol
 
 ###### Art. 154
 
-<sup>1</sup> Celui qui, notamment en usant de menace ou de violence, en exerçant sur sa victime des pressions d’ordre psychique ou en la mettant hors d’état de résister, aura contraint une personne de sexe féminin à subir l’acte sexuel, sera puni d’une peine privative de liberté de un an à[^275] dix ans au plus.
+<sup>1</sup> Celui qui, notamment en usant de menace ou de violence, en exerçant sur sa victime des pressions d’ordre psychique ou en la mettant hors d’état de résister, aura contraint une personne de sexe féminin à subir l’acte sexuel, sera puni d’une peine privative de liberté de un an à[^276] dix ans au plus.
 
 <sup>2</sup> Si l’auteur a agi avec cruauté, notamment s’il a fait usage d’une arme dangereuse ou d’un autre objet dangereux, la peine sera une peine privative de liberté pour trois ans au moins.
 
@@ -2378,7 +2378,7 @@ Est puni d’une peine privative de liberté d’un an au moins quiconque, dans 
 
 Celui qui, sachant qu’une personne est incapable de discernement ou de résistance, en aura profité pour commettre sur elle l’acte sexuel, un acte analogue ou un autre acte d’ordre sexuel, sera puni d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire.
 
-###### Art. 155a[^276]
+###### Art. 155a[^277]
 
 #### Actes d’ordre sexuel avec des enfants
 
@@ -2390,23 +2390,23 @@ celui qui aura entraîné un enfant de cet âge à commettre un acte d’ordre s
 
 celui qui aura mêlé un enfant de cet âge à un acte d’ordre sexuel,
 
-sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire[^277].
+sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire[^278].
 
 <sup>2.</sup> L’acte n’est pas punissable si la différence d’âge entre les participants ne dépasse pas trois ans.
 
-<sup>3.</sup> Si, au moment de l’acte, l’auteur avait moins de 20 ans et en cas de circonstances particulières ou si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente pourra renoncer à le renvoyer devant le tribunal ou à lui infliger une peine.[^278]
+<sup>3.</sup> Si, au moment de l’acte, l’auteur avait moins de 20 ans et en cas de circonstances particulières ou si la victime a contracté mariage ou conclu un partenariat enregistré avec l’auteur, l’autorité compétente pourra renoncer à le renvoyer devant le tribunal ou à lui infliger une peine.[^279]
 
 <sup>4.</sup> La peine sera une peine privative de liberté de trois ans au plus ou une peine pécuniaire si l’auteur a agi en admettant par erreur que sa victime était âgée de 16 ans au moins alors qu’en usant des précautions voulues il aurait pu éviter l’erreur.
 
-<sup>5.</sup> …[^279]
+<sup>5.</sup> …[^280]
 
-<sup>6.</sup> …[^280]
+<sup>6.</sup> …[^281]
 
 #### Exploitation d’une situation militaire
 
 ###### Art. 157
 
-Celui qui, profitant de sa situation militaire, aura fait subir ou commettre à une personne un acte d’ordre sexuel, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins[^281].
+Celui qui, profitant de sa situation militaire, aura fait subir ou commettre à une personne un acte d’ordre sexuel, sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins[^282].
 
 ###### Art. 158
 
@@ -2416,7 +2416,7 @@ Abrogé
 
 ###### Art. 159
 
-<sup>1</sup> Celui qui se sera exhibé sera puni d’une peine pécuniaire.[^282]
+<sup>1</sup> Celui qui se sera exhibé sera puni d’une peine pécuniaire.[^283]
 
 <sup>2</sup> Si l’auteur se soumet à un traitement médical, la procédure pourra être suspendue. Elle sera reprise s’il se soustrait au traitement.
 
@@ -2430,7 +2430,7 @@ Abrogé
 
 celui qui aura importuné une personne par des attouchements d’ordre sexuel ou par des paroles grossières,
 
-sera puni d’une amende[^283].
+sera puni d’une amende[^284].
 
 <sup>2</sup> L’infraction sera punie disciplinairement si elle est de peu de gravité.
 
@@ -2444,7 +2444,7 @@ Lorsqu’une infraction prévue dans le présent chapitre aura été commise en 
 
 #### Incendie intentionnel
 
-###### Art. 160[^284]
+###### Art. 160[^285]
 
 <sup>1</sup> Quiconque, intentionnellement, cause un incendie et porte ainsi préjudice à autrui ou fait naître un danger collectif est puni d’une peine privative de liberté d’un an au moins.
 
@@ -2454,7 +2454,7 @@ Lorsqu’une infraction prévue dans le présent chapitre aura été commise en 
 
 #### Incendie par négligence
 
-###### Art. 160a[^285]
+###### Art. 160a[^286]
 
 <sup>1</sup> Quiconque, par négligence, cause un incendie et porte ainsi préjudice à autrui ou fait naître un danger collectif est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire. L’infraction est punie disciplinairement si elle est de peu de gravité.
 
@@ -2462,7 +2462,7 @@ Lorsqu’une infraction prévue dans le présent chapitre aura été commise en 
 
 #### Explosion
 
-###### Art. 161[^286]
+###### Art. 161[^287]
 
 <sup>1.</sup> Quiconque, intentionnellement, cause une explosion de gaz, de benzine, de pétrole ou de substances analogues et, par là, met sciemment en danger la vie ou la santé des personnes, ou la propriété d’autrui, est puni d’une peine privative de liberté d’un an au moins.
 
@@ -2474,7 +2474,7 @@ L’auteur est puni d’une peine privative de liberté de trois ans au moins si
 
 #### Emploi, avec dessein délictueux, d’explosifs ou de gaz toxiques
 
-###### Art. 162[^287]
+###### Art. 162[^288]
 
 <sup>1</sup> Quiconque, intentionnellement et dans un dessein délictueux, au moyen d’explosifs ou de gaz toxiques, expose à un danger la vie ou l’intégrité corporelle des personnes ou la propriété d’autrui, est puni d’une peine privative de liberté d’un an au moins.
 
@@ -2484,7 +2484,7 @@ L’auteur est puni d’une peine privative de liberté de trois ans au moins si
 
 #### Emploi sans dessein délictueux. Emploi par négligence
 
-###### Art. 163[^288]
+###### Art. 163[^289]
 
 <sup>1</sup> Quiconque, intentionnellement mais sans dessein délictueux, au moyen d’explosifs ou de gaz toxiques, expose à un danger la vie ou l’intégrité corporelle des personnes ou la propriété d’autrui est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
@@ -2494,7 +2494,7 @@ L’auteur est puni d’une peine privative de liberté de trois ans au moins si
 
 #### Fabriquer, dissimuler et transporter des explosifs ou des gaz toxiques
 
-###### Art. 164[^289]
+###### Art. 164[^290]
 
 <sup>1</sup> Quiconque fabrique des explosifs ou des gaz toxiques, sachant ou devant présumer qu’ils sont destinés à un emploi délictueux, est puni d’une peine privative de liberté de six mois à dix ans.
 
@@ -2504,7 +2504,7 @@ L’auteur est puni d’une peine privative de liberté de trois ans au moins si
 
 #### Inondation. Écroulement
 
-###### Art. 165[^290]
+###### Art. 165[^291]
 
 <sup>1.</sup> Quiconque, intentionnellement, cause une inondation, l’écroulement d’une construction ou un éboulement et, par là, met sciemment en danger la vie ou l’intégrité corporelle des personnes ou la propriété d’autrui, est puni d’une peine privative de liberté d’un an au moins.
 
@@ -2514,7 +2514,7 @@ Le juge peut prononcer une peine privative de liberté de trois ans au plus ou u
 
 #### Dommages aux installations électriques, travaux hydrauliques et ouvrages de protection
 
-###### Art. 166[^291]
+###### Art. 166[^292]
 
 <sup>1.</sup> Quiconque, intentionnellement, détruit ou endommage des installations électriques, des travaux hydrauliques, notamment des jetées, des barrages, des digues, des écluses, ou des ouvrages de protection contre les forces naturelles, par exemple contre les éboulements ou les avalanches, et par là met sciemment en danger la vie ou l’intégrité corporelle des personnes ou la propriété d’autrui, est puni d’une peine privative de liberté d’un an au moins.
 
@@ -2524,13 +2524,13 @@ Le juge peut prononcer une peine privative de liberté de trois ans au plus ou u
 
 #### Propagation d’une maladie de l’homme
 
-###### Art. 167[^292]
+###### Art. 167[^293]
 
 Quiconque, par bassesse de caractère, propage une maladie de l’homme dangereuse et transmissible est puni d’une peine privative de liberté d’un à cinq ans.
 
 #### Propagation d’une épizootie
 
-###### Art. 168[^293]
+###### Art. 168[^294]
 
 <sup>1.</sup> Quiconque, intentionnellement, propage une épizootie parmi les animaux domestiques est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -2540,7 +2540,7 @@ L’auteur est puni d’une peine privative de liberté d’un à cinq ans s’i
 
 #### Contamination d’eau potable
 
-###### Art. 169[^294]
+###### Art. 169[^295]
 
 <sup>1</sup> Quiconque, intentionnellement, contamine au moyen de substances nuisibles à la santé l’eau potable servant aux personnes ou aux animaux domestiques est puni d’une peine privative de liberté d’un mois à cinq ans ou d’une peine pécuniaire de 30 jours-amende au moins.
 
@@ -2548,7 +2548,7 @@ L’auteur est puni d’une peine privative de liberté d’un à cinq ans s’i
 
 #### Entrave à la circulation publique
 
-###### Art. 169a[^295]
+###### Art. 169a[^296]
 
 <sup>1.</sup> Quiconque, intentionnellement, empêche, trouble ou met en danger la circulation publique, notamment la circulation sur la voie publique, par eau, dans les airs ou par chemins de fer, et par là met sciemment en danger la vie ou l’intégrité corporelle des personnes ou la propriété d’autrui est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
@@ -2558,11 +2558,11 @@ Le juge prononce une peine privative de liberté de dix ans au plus ou d’une p
 
 <sup>3.</sup> Le ch. 2 n’est pas applicable lorsque l’entrave à la circulation publique est provoquée par une violation des règles de la circulation routière.
 
-###### Art. 170[^296]
+###### Art. 170[^297]
 
 #### Entrave aux services d’intérêt général
 
-###### Art. 171[^297]
+###### Art. 171[^298]
 
 <sup>1.</sup> Quiconque, intentionnellement, empêche, trouble ou met en danger l’exploitation d’une entreprise publique de transports ou de communications, notamment celle des chemins de fer, des postes, du télégraphe ou du téléphone,
 
@@ -2574,21 +2574,21 @@ est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 #### Provocation publique au crime ou à la violence
 
-###### Art. 171a[^298]
+###### Art. 171a[^299]
 
-<sup>1</sup> Quiconque provoque publiquement à un délit impliquant la violence contre autrui ou contre des biens ou à un crime est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^299]
+<sup>1</sup> Quiconque provoque publiquement à un délit impliquant la violence contre autrui ou contre des biens ou à un crime est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^300]
 
-<sup>1bis</sup> La provocation publique au génocide (art. 108) est également punissable lorsqu’elle a eu lieu à l’étranger si tout ou partie du génocide devait être commis en Suisse.[^300]
+<sup>1bis</sup> La provocation publique au génocide (art. 108) est également punissable lorsqu’elle a eu lieu à l’étranger si tout ou partie du génocide devait être commis en Suisse.[^301]
 
-<sup>2</sup> …[^301]
+<sup>2</sup> …[^302]
 
 #### Actes préparatoires délictueux
 
-###### Art. 171b[^302]
+###### Art. 171b[^303]
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire, quiconque prend, conformément à un plan, des dispositions concrètes d’ordre technique ou d’organisation, dont la nature et l’ampleur indiquent qu’il s’apprête à passer à l’exécution de l’un des actes suivants:[^303]
+Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire, quiconque prend, conformément à un plan, des dispositions concrètes d’ordre technique ou d’organisation, dont la nature et l’ampleur indiquent qu’il s’apprête à passer à l’exécution de l’un des actes suivants:[^304]
 
 - a. génocide (art. 108);
 - b. crimes contre l’humanité (art. 109);
@@ -2599,16 +2599,16 @@ Est puni d’une peine privative de liberté de cinq ans au plus ou d’une pein
 - g. brigandage (art. 132);
 - h. séquestration et enlèvement (art. 151*a*);
 - i. prise d’otage (art. 151*c*);
-- i<sup>bis</sup>.[^304] disparition forcée (art. 151*d*);
-- j. incendie intentionnel (art. 160).[^305]
+- i<sup>bis</sup>.[^305] disparition forcée (art. 151*d*);
+- j. incendie intentionnel (art. 160).[^306]
 
-<sup>2</sup> Quiconque, de son propre mouvement, renonce à poursuivre jusqu’au bout son activité préparatoire, est exempté de toute peine.[^306]
+<sup>2</sup> Quiconque, de son propre mouvement, renonce à poursuivre jusqu’au bout son activité préparatoire, est exempté de toute peine.[^307]
 
-<sup>3</sup> Est également punissable celui qui commet les actes préparatoires à l’étranger lorsque les infractions doivent être commises en Suisse. L’art. 10, al. 2, est applicable.[^307]
+<sup>3</sup> Est également punissable celui qui commet les actes préparatoires à l’étranger lorsque les infractions doivent être commises en Suisse. L’art. 10, al. 2, est applicable.[^308]
 
-#### Discrimination et incitation à la haine[^308]
+#### Discrimination et incitation à la haine[^309]
 
-###### Art. 171c[^309]
+###### Art. 171c[^310]
 
 <sup>1</sup> Quiconque, publiquement, incite à la haine ou à la discrimination envers une personne ou un groupe de personnes en raison de leur appartenance raciale, ethnique ou religieuse ou de leur orientation sexuelle,
 
@@ -2620,15 +2620,15 @@ quiconque publiquement, par la parole, l’écriture, l’image, le geste, par d
 
 quiconque refuse à une personne ou à un groupe de personnes, en raison de leur appartenance raciale, ethnique ou religieuse ou de leur orientation sexuelle, une prestation destinée à l’usage public,
 
-est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^310]
+est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^311]
 
-<sup>2</sup> L’infraction est punie disciplinairement si elle est de peu de gravité.[^311]
+<sup>2</sup> L’infraction est punie disciplinairement si elle est de peu de gravité.[^312]
 
 ### Chapitre 14 Faux dans les titres
 
 #### Faux dans les titres
 
-###### Art. 172[^312]
+###### Art. 172[^313]
 
 <sup>1.</sup> Quiconque, dans le dessein de porter atteinte aux intérêts pécuniaires ou aux droits d’autrui, ou de se procurer ou de procurer à un tiers un avantage illicite,
 
@@ -2642,7 +2642,7 @@ est puni d’une peine privative de liberté de cinq ans au plus ou d’une pein
 
 #### Obtention frauduleuse d’une constatation fausse
 
-###### Art. 173[^313]
+###### Art. 173[^314]
 
 Quiconque, en induisant en erreur son chef, un fonctionnaire ou un officier public, l’amène à constater faussement dans un titre authentique un fait ayant une portée juridique, notamment à certifier faussement l’authenticité d’une signature ou l’exactitude d’une copie,
 
@@ -2652,15 +2652,15 @@ est puni d’une peine privative de liberté de cinq ans au plus ou d’une pein
 
 #### Suppression de titres
 
-###### Art. 174[^314]
+###### Art. 174[^315]
 
 Quiconque, dans le dessein de porter atteinte aux intérêts pécuniaires ou aux droits d’autrui, ou de se procurer ou de procurer à un tiers un avantage illicite, endommage, détruit, fait disparaître ou soustrait un titre dont il n’a pas seul le droit de disposer est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
 #### Dispositions communes
 
-###### Art. 175[^315]
+###### Art. 175[^316]
 
-<sup>1</sup> Sont réputés titres tous écrits destinés et propres à prouver un fait ayant une portée juridique et tous signes destinés à prouver un tel fait. L’enregistrement sur des supports de données et sur des supports-images est assimilé à un écrit, s’il a la même destination.[^316]
+<sup>1</sup> Sont réputés titres tous écrits destinés et propres à prouver un fait ayant une portée juridique et tous signes destinés à prouver un tel fait. L’enregistrement sur des supports de données et sur des supports-images est assimilé à un écrit, s’il a la même destination.[^317]
 
 <sup>2</sup> Sont réputés titres authentiques tous titres émanant d’une autorité, d’un fonctionnaire agissant en vertu de sa fonction, ou d’un officier public agissant en cette qualité. Sont exceptés toutefois les écrits émanant de l’administration des entreprises économiques et des monopoles de l’État ou d’autres corporations ou établissements de droit public, qui ont trait à des affaires de droit civil.
 
@@ -2670,9 +2670,9 @@ Quiconque, dans le dessein de porter atteinte aux intérêts pécuniaires ou aux
 
 #### Entrave à l’action pénale
 
-###### Art. 176[^317]
+###### Art. 176[^318]
 
-<sup>1</sup> Quiconque soustrait une personne à une poursuite pénale, ou à l’exécution d’une peine ou d’une des mesures prévues aux art. 59 à 61, 63 et 64 CP[^318] est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
+<sup>1</sup> Quiconque soustrait une personne à une poursuite pénale, ou à l’exécution d’une peine ou d’une des mesures prévues aux art. 59 à 61, 63 et 64 CP[^319] est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
 <sup>1bis</sup> Encourt la même peine quiconque soustrait une personne à une poursuite pénale ouverte à l’étranger ou à l’exécution d’une peine privative de liberté ou d’une mesure relevant des art. 59 à 61, 63 ou 64 CP prononcée à l’étranger pour un des crimes visés à l’art. 59 du présent code.
 
@@ -2682,7 +2682,7 @@ Quiconque, dans le dessein de porter atteinte aux intérêts pécuniaires ou aux
 
 #### Faire évader des détenus
 
-###### Art. 177[^319]
+###### Art. 177[^320]
 
 <sup>1.</sup> Quiconque, en usant de violence, de menace ou de ruse, fait évader une personne mise aux arrêts, arrêtée, détenue, ou internée dans un établissement par décision de l’autorité ou lui prête assistance pour s’évader est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -2692,7 +2692,7 @@ Ceux d’entre eux qui commettent des violences contre les personnes ou les prop
 
 #### Dénonciation calomnieuse
 
-###### Art. 178[^320]
+###### Art. 178[^321]
 
 <sup>1.</sup> Quiconque dénonce à un chef ou à une autre autorité militaire ou à l’autorité civile, comme auteur d’un crime ou d’un délit, une personne qu’il sait innocente, en vue de faire ouvrir contre elle une poursuite pénale,
 
@@ -2704,7 +2704,7 @@ est puni d’une peine privative de liberté de cinq ans au plus ou d’une pein
 
 #### Faux témoignage. Faux rapport. Fausse traduction en justice
 
-###### Art. 179[^321]
+###### Art. 179[^322]
 
 <sup>1</sup> Quiconque, étant témoin, expert, traducteur ou interprète dans un procès pénal militaire, fait une déposition fausse sur les faits de la cause, fournit un constat ou un rapport faux, ou fait une traduction fausse est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
@@ -2712,7 +2712,7 @@ est puni d’une peine privative de liberté de cinq ans au plus ou d’une pein
 
 #### Atténuation ou exemption de peine
 
-###### Art. 179a[^322]
+###### Art. 179a[^323]
 
 <sup>1</sup> Si l’auteur d’un crime ou d’un délit prévu aux art. 178 et 179 rectifie sa fausse dénonciation ou sa fausse déclaration de son propre mouvement et avant qu’il en résulte un préjudice pour les droits d’autrui, le juge peut atténuer la peine (art. 42*a*); il peut aussi renoncer à prononcer une peine.
 
@@ -2725,11 +2725,11 @@ L’auteur n’est pas punissable s’il fait une fausse déclaration au sens de
 
 #### Procédure devant les tribunaux internationaux
 
-###### Art. 179b[^323]
+###### Art. 179b[^324]
 
 Les art. 179 et 179*a* sont aussi applicables à la procédure devant les tribunaux internationaux dont la Suisse reconnaît la compétence obligatoire.
 
-# Livre 2[^324] Dispositions concernant les fautes disciplinaires
+# Livre 2[^325] Dispositions concernant les fautes disciplinaires
 
 ## Chapitre 1 Dispositions générales
 
@@ -2739,7 +2739,7 @@ Les art. 179 et 179*a* sont aussi applicables à la procédure devant les tribun
 
 <sup>1</sup>
 
-Commet une faute disciplinaire, à moins que son comportement ne soit punissable comme un crime, un délit ou une contravention, quiconque:[^325]
+Commet une faute disciplinaire, à moins que son comportement ne soit punissable comme un crime, un délit ou une contravention, quiconque:[^326]
 
 - a. contrevient à ses devoirs de service ou trouble la marche du service;
 - b. cause un scandale public;
@@ -2751,17 +2751,17 @@ Sont assimilées aux fautes disciplinaires:
 
 - a. les infractions de peu de gravité pour lesquelles le livre 1 prévoit un règlement disciplinaire;
 - b. les infractions de peu de gravité à la législation fédérale sur la circulation routière, conformément à l’art. 218, al. 3;
-- c. les infractions à la LStup[^326], conformément à l’art. 218, al. 4.
+- c. les infractions à la LStup[^327], conformément à l’art. 218, al. 4.
 
 ### Punissabilité
 
 ###### Art. 181
 
-<sup>1</sup> Est seul punissable quiconque, intentionnellement ou par négligence, agit d’une façon coupable.[^327]
+<sup>1</sup> Est seul punissable quiconque, intentionnellement ou par négligence, agit d’une façon coupable.[^328]
 
-<sup>2</sup> Agit intentionnellement quiconque commet une infraction avec conscience et volonté.[^328]
+<sup>2</sup> Agit intentionnellement quiconque commet une infraction avec conscience et volonté.[^329]
 
-<sup>3</sup> Agit par négligence quiconque, par une imprévoyance coupable, agit sans se rendre compte ou sans tenir compte des conséquences de son acte.[^329] L’imprévoyance est coupable quand l’auteur de l’acte n’a pas usé des précautions commandées par les circonstances et par sa situation personnelle.
+<sup>3</sup> Agit par négligence quiconque, par une imprévoyance coupable, agit sans se rendre compte ou sans tenir compte des conséquences de son acte.[^330] L’imprévoyance est coupable quand l’auteur de l’acte n’a pas usé des précautions commandées par les circonstances et par sa situation personnelle.
 
 <sup>4</sup> Si les crimes, délits et contraventions ne sont réprimés que lorsqu’ils sont commis intentionnellement, ils ne peuvent être sanctionnés disciplinairement s’ils sont commis par négligence.
 
@@ -2773,7 +2773,7 @@ Sont assimilées aux fautes disciplinaires:
 
 <sup>2</sup> Le genre et la mesure de la sanction sont fixés d’après la culpabilité du fautif. Il doit être tenu compte de ses mobiles, de sa situation personnelle et de sa conduite au service militaire.
 
-<sup>3</sup> La durée de l’arrestation provisoire est imputée sur celle des arrêts.[^330]
+<sup>3</sup> La durée de l’arrestation provisoire est imputée sur celle des arrêts.[^331]
 
 <sup>4</sup> La personne qui commet plusieurs fautes disciplinaires est frappée d’une sanction unique.
 
@@ -2787,7 +2787,7 @@ Sont assimilées aux fautes disciplinaires:
 
 <sup>1</sup> Les personnes auxquelles le droit pénal militaire est applicable sont également soumises aux dispositions concernant les fautes disciplinaires.
 
-<sup>2</sup> La responsabilité disciplinaire des membres du corps des gardes-frontière est régie par les dispositions de la loi du 24 mars 2000 sur le personnel de la Confédération[^331], par l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^332], ainsi que par les prescriptions du règlement de la Direction générale des douanes.
+<sup>2</sup> La responsabilité disciplinaire des membres du corps des gardes-frontière est régie par les dispositions de la loi du 24 mars 2000 sur le personnel de la Confédération[^332], par l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^333], ainsi que par les prescriptions du règlement de la Direction générale des douanes.
 
 ### Prescription de la poursuite
 
@@ -2799,7 +2799,7 @@ Sont assimilées aux fautes disciplinaires:
 
 ### Prescription<br>de l’exécution
 
-###### Art. 185[^333]
+###### Art. 185[^334]
 
 <sup>1</sup> L’exécution d’une amende disciplinaire se prescrit par trois ans à compter de la date d’entrée en force de la décision l’infligeant.
 
@@ -2844,7 +2844,7 @@ Une amende disciplinaire peut être prononcée pour toutes les fautes de discipl
 
 <sup>4</sup> Le délai du paiement de l’amende disciplinaire est de deux mois à compter de la date d’entrée en force de la décision.
 
-<sup>5</sup> Lorsque l’amende disciplinaire n’est pas payée à temps, l’autorité d’exécution intente une poursuite pour dettes pour autant qu’un résultat puisse en être attendu. Si l’amende disciplinaire est inexécutable par cette voie, elle est convertie en arrêts. 100 francs équivalent à un jour d’arrêts. Le paiement ultérieur de l’amende disciplinaire entraîne l’annulation des arrêts.[^334]
+<sup>5</sup> Lorsque l’amende disciplinaire n’est pas payée à temps, l’autorité d’exécution intente une poursuite pour dettes pour autant qu’un résultat puisse en être attendu. Si l’amende disciplinaire est inexécutable par cette voie, elle est convertie en arrêts. 100 francs équivalent à un jour d’arrêts. Le paiement ultérieur de l’amende disciplinaire entraîne l’annulation des arrêts.[^335]
 
 <sup>6</sup> La décision de convertir l’amende en arrêts est prise par l’autorité militaire qui a prononcé l’amende disciplinaire. L’amende disciplinaire prononcée par le commandant de troupe est convertie par l’autorité militaire du canton chargé du recouvrement.
 
@@ -2886,7 +2886,7 @@ Une amende disciplinaire peut être prononcée pour toutes les fautes de discipl
 
 <sup>3</sup> L’exécution des arrêts dans des établissements servant à l’exécution des peines ou à la détention préventive n’est autorisée que si le secteur disciplinaire est nettement séparé du secteur pénal.
 
-<sup>4</sup> Si le canton de domicile ne dispose pas de suffisamment de moyens adaptés pour exécuter les arrêts avant l’expiration de la prescription, il peut demander au chef de l’Armée le soutien de l’administration militaire ou de l’armée. Le soutien est accordé uniquement lorsqu’il n’entrave pas l’accomplissement des tâches de celles-ci.[^335]
+<sup>4</sup> Si le canton de domicile ne dispose pas de suffisamment de moyens adaptés pour exécuter les arrêts avant l’expiration de la prescription, il peut demander au chef de l’Armée le soutien de l’administration militaire ou de l’armée. Le soutien est accordé uniquement lorsqu’il n’entrave pas l’accomplissement des tâches de celles-ci.[^336]
 
 ### Confiscation
 
@@ -3014,7 +3014,7 @@ Le Conseil fédéral règle l’étendue de la compétence disciplinaire:
 
 <sup>1</sup> Tout chef, tout supérieur ou tout organe militaire de police ou de contrôle peut appréhender, afin d’établir son identité et les faits, une personne surprise en train de commettre une faute disciplinaire.
 
-<sup>2</sup> L’appréhension et l’arrestation provisoire prévues aux art. 54 à 55*a* de la procédure pénale militaire du 23 mars 1979[^336] sont réservées.
+<sup>2</sup> L’appréhension et l’arrestation provisoire prévues aux art. 54 à 55*a* de la procédure pénale militaire du 23 mars 1979[^337] sont réservées.
 
 ### Contenu de la décision et notification
 
@@ -3075,7 +3075,7 @@ Des renseignements concernant les inscriptions portées au registre des sanction
 
 <sup>7</sup> Toute sanction disciplinaire infligée à un officier doit être communiquée au commandement directement supérieur du commandant qui a prononcé la sanction.
 
-## Chapitre 5 Voies de recours[^337]
+## Chapitre 5 Voies de recours[^338]
 
 ### 1. Recours disciplinaire
 
@@ -3085,7 +3085,7 @@ Des renseignements concernant les inscriptions portées au registre des sanction
 
 <sup>1</sup>
 
-Peut interjeter un recours quiconque fait l’objet:[^338]
+Peut interjeter un recours quiconque fait l’objet:[^339]
 
 - a. d’une sanction disciplinaire;
 - b. d’une décision de conversion de l’amende disciplinaire en arrêts;
@@ -3156,7 +3156,7 @@ La décision sur recours ne peut aggraver la sanction prononcée. Elle peut pron
 
 ###### Art. 210
 
-<sup>1</sup> La section du tribunal militaire d’appel et le Tribunal militaire de cassation appliquent par analogie les dispositions de la procédure pénale militaire du 23 mars 1979[^339] qui concernent la publicité des débats et la police de l’audience (art. 48 à 50), la préparation des débats, ces derniers et le jugement (art. 124 à 154). Les art. 127, 131, 148, al. 3, 149, al. 1, et 150 de la procédure pénale militaire du 23 mars 1979 ne sont pas applicables. L’art. 179 de cette loi s’applique par analogie aux conséquences du défaut.
+<sup>1</sup> La section du tribunal militaire d’appel et le Tribunal militaire de cassation appliquent par analogie les dispositions de la procédure pénale militaire du 23 mars 1979[^340] qui concernent la publicité des débats et la police de l’audience (art. 48 à 50), la préparation des débats, ces derniers et le jugement (art. 124 à 154). Les art. 127, 131, 148, al. 3, 149, al. 1, et 150 de la procédure pénale militaire du 23 mars 1979 ne sont pas applicables. L’art. 179 de cette loi s’applique par analogie aux conséquences du défaut.
 
 <sup>2</sup> Le recourant peut se faire assister. L’obligation de comparaître personnellement est réglée par l’art. 130, al. 3, de la procédure pénale militaire du 23 mars 1979.
 
@@ -3208,7 +3208,7 @@ Le Conseil fédéral édicte les dispositions nécessaires d’exécution du dro
 
 # Livre 3 Entrée en vigueur et application du code
 
-## Titre 1[^340] Relation entre présent code et l’ancien droit
+## Titre 1[^341] Relation entre présent code et l’ancien droit
 
 ### Exécution des jugements antérieurs
 
@@ -3218,7 +3218,7 @@ Le Conseil fédéral édicte les dispositions nécessaires d’exécution du dro
 
 <sup>2</sup> Si le nouveau droit ne réprime plus l’acte pour lequel la condamnation a été prononcée, la peine ou la mesure prononcée en vertu de l’ancien droit n’est plus exécutée.
 
-<sup>3</sup> Les dispositions du CP[^341] relatives au régime d’exécution des peines et des mesures, et aux droits et aux obligations du détenu s’appliquent aussi aux auteurs condamnés en vertu de l’ancien droit.
+<sup>3</sup> Les dispositions du CP[^342] relatives au régime d’exécution des peines et des mesures, et aux droits et aux obligations du détenu s’appliquent aussi aux auteurs condamnés en vertu de l’ancien droit.
 
 ### Prescription
 
@@ -3232,31 +3232,31 @@ Le Conseil fédéral édicte les dispositions nécessaires d’exécution du dro
 
 Abrogé
 
-## Titre 2 Juridiction[^342]
+## Titre 2 Juridiction[^343]
 
 ### Juridiction militaire
 
-###### Art. 218[^343]
+###### Art. 218[^344]
 
-<sup>1</sup> Toute personne à laquelle le droit pénal militaire est applicable est justiciable des tribunaux militaires, sous réserve des art. 9 et 9*a*.[^344]
+<sup>1</sup> Toute personne à laquelle le droit pénal militaire est applicable est justiciable des tribunaux militaires, sous réserve des art. 9 et 9*a*.[^345]
 
 <sup>2</sup> Cette règle est applicable aussi lorsque l’infraction a été commise à l’étranger.
 
-<sup>3</sup> Les personnes auxquelles le droit pénal militaire est applicable sont en outre justiciables des tribunaux militaires si elles commettent une infraction à la législation fédérale sur la circulation routière lors d’un exercice militaire ou d’une activité de service de la troupe ou en relation avec une infraction prévue par le présent code. Les dispositions pénales de droit ordinaire sont applicables. Dans les cas de peu de gravité, l’infraction est punie disciplinairement.[^345]
+<sup>3</sup> Les personnes auxquelles le droit pénal militaire est applicable sont en outre justiciables des tribunaux militaires si elles commettent une infraction à la législation fédérale sur la circulation routière lors d’un exercice militaire ou d’une activité de service de la troupe ou en relation avec une infraction prévue par le présent code. Les dispositions pénales de droit ordinaire sont applicables. Dans les cas de peu de gravité, l’infraction est punie disciplinairement.[^346]
 
-<sup>4</sup> Est aussi soumis à la juridiction militaire quiconque, sans droit, pendant le service, consomme intentionnellement ou possède des quantités minimes de stupéfiants au sens de l’art. 1 LStup[^346]. ou qui, pour assurer sa propre consommation, contrevient à l’art. 19 LStup. L’auteur est puni disciplinairement.[^347]
+<sup>4</sup> Est aussi soumis à la juridiction militaire quiconque, sans droit, pendant le service, consomme intentionnellement ou possède des quantités minimes de stupéfiants au sens de l’art. 1 LStup[^347]. ou qui, pour assurer sa propre consommation, contrevient à l’art. 19 LStup. L’auteur est puni disciplinairement.[^348]
 
 ### Tribunaux ordinaires
 
-###### Art. 219[^348]
+###### Art. 219[^349]
 
-<sup>1</sup> Sous réserve de l’art. 218, al. 3 et 4, les personnes soumises au droit pénal militaire restent justiciables des tribunaux ordinaires pour les infractions non prévues par le présent code.[^349]
+<sup>1</sup> Sous réserve de l’art. 218, al. 3 et 4, les personnes soumises au droit pénal militaire restent justiciables des tribunaux ordinaires pour les infractions non prévues par le présent code.[^350]
 
-<sup>2</sup> Si l’infraction est en relation avec la situation militaire de l’auteur, la poursuite n’a lieu qu’avec l’autorisation du DDPS. Si un commandant en chef de l’armée a été nommé, la poursuite n’a lieu qu’avec son autorisation si l’auteur est subordonné au commandement de l’armée.[^350]
+<sup>2</sup> Si l’infraction est en relation avec la situation militaire de l’auteur, la poursuite n’a lieu qu’avec l’autorisation du DDPS. Si un commandant en chef de l’armée a été nommé, la poursuite n’a lieu qu’avec son autorisation si l’auteur est subordonné au commandement de l’armée.[^351]
 
 ### Tribunaux compétents en cas de participation de civils
 
-###### Art. 220[^351]
+###### Art. 220[^352]
 
 <sup>1</sup> Lorsque des personnes non soumises au droit pénal militaire participent à une infraction purement militaire (art. 61 à 85) ou à une infraction contre la défense nationale ou la puissance défensive du pays (art. 86 à 107) avec d’autres personnes auxquelles le droit pénal militaire est applicable, les tribunaux militaires sont compétents pour juger tous les participants.
 
@@ -3266,13 +3266,13 @@ Abrogé
 
 ### Tribunaux compétents en cas de concours d’infractions ou de lois pénales
 
-###### Art. 221[^352]
+###### Art. 221[^353]
 
 Lorsqu’une personne est prévenue de plusieurs infractions dont les unes sont soumises à la juridiction militaire et les autres à la juridiction ordinaire, le Conseil fédéral peut déférer le jugement de toutes ces infractions aux tribunaux militaires ou aux tribunaux ordinaires.
 
 ### Tribunaux compétents en matière de génocide, de crimes contre l’humanité ou de crimes de guerre
 
-###### Art. 221a[^353]
+###### Art. 221a[^354]
 
 <sup>1</sup> Lorsque plusieurs personnes, dont les unes sont justiciables des tribunaux militaires et les autres des tribunaux ordinaires, participent à un même génocide ou à un même crime contre l’humanité (partie 2, chap. 6, et art. 114*a*) ou encore à un même crime de guerre (partie 2, chap. 6<sup>bis</sup>, et art. 114*a*), le Conseil fédéral peut, sur proposition de l’auditeur en chef ou du procureur général de la Confédération, décider de les assujettir soit à la juridiction militaire, soit à la juridiction ordinaire. Dans ce cas, tous les inculpés sont jugés selon le même droit.
 
@@ -3291,13 +3291,13 @@ Lorsqu’une personne est inculpée de plusieurs infractions dont les unes sont 
 
 <sup>1</sup> Les autorités pénales ordinaires ne peuvent ouvrir ou continuer une poursuite contre une personne se trouvant au service qu’avec l’autorisation du DDPS.
 
-<sup>2</sup> Si un commandant en chef de l’armée a été nommé et si l’auteur est son subordonné, la poursuite ne peut être ouverte ou continuée qu’avec l’autorisation de ce commandant.[^354]
+<sup>2</sup> Si un commandant en chef de l’armée a été nommé et si l’auteur est son subordonné, la poursuite ne peut être ouverte ou continuée qu’avec l’autorisation de ce commandant.[^355]
 
 <sup>3</sup> Si la poursuite a été ouverte avant l’entrée au service, et si l’autorisation de la continuer est refusée, elle demeure suspendue jusqu’au moment où l’inculpé est licencié.
 
 ### Conflits de compétence
 
-###### Art. 223[^355]
+###### Art. 223[^356]
 
 <sup>1</sup> En cas de conflit de compétence entre la juridiction ordinaire et la juridiction militaire, le Tribunal pénal fédéral désigne souverainement la juridiction compétente.
 
@@ -3305,55 +3305,55 @@ Lorsqu’une personne est inculpée de plusieurs infractions dont les unes sont 
 
 <sup>3</sup> La peine subie en vertu du jugement annulé est imputée sur la peine qui devrait être subie en vertu de l’autre jugement.
 
-## Titre 3 Procédure[^356]
+## Titre 3 Procédure[^357]
 
-###### Art. 224[^357]
+###### Art. 224[^358]
 
-## Titre 4 Exécution du jugement[^358]
+## Titre 4 Exécution du jugement[^359]
 
-###### Art. 225[^359]
+###### Art. 225[^360]
 
 ## Titre 5 …
 
-###### Art. 226[^360]
+###### Art. 226[^361]
 
-###### Art. 227[^361]
+###### Art. 227[^362]
 
-## Titre 6 Procédure en réhabilitation[^362]
+## Titre 6 Procédure en réhabilitation[^363]
 
-###### Art. 228 à 232[^363]
+###### Art. 228 à 232[^364]
 
-## Titre 7[^364] Grâce et amnistie[^365]
+## Titre 7[^365] Grâce et amnistie[^366]
 
 ### 1. Grâce
 
-#### Principe<sup>[^366]</sup>
+#### Principe<sup>[^367]</sup>
 
 ###### Art. 232a
 
-La grâce peut être accordée pour toutes les peines prononcées par un jugement passé en force, sauf les sanctions[^367] disciplinaires.
+La grâce peut être accordée pour toutes les peines prononcées par un jugement passé en force, sauf les sanctions[^368] disciplinaires.
 
 #### Compétence
 
-###### Art. 232b[^368]
+###### Art. 232b[^369]
 
 Pour les jugements rendus en vertu du code pénal militaire, le droit de grâce appartient:
 
 - a. au Conseil fédéral ou, si un général a été élu, à celui-ci, dans les causes jugées par un tribunal militaire;
-- b.[^369] à l’Assemblée fédérale dans les causes jugées par le Tribunal pénal fédéral;
+- b.[^370] à l’Assemblée fédérale dans les causes jugées par le Tribunal pénal fédéral;
 - c. à l’autorité compétente du canton, dans les causes jugées par les autorités cantonales.
 
 #### Recours en grâce
 
 ###### Art. 232c
 
-<sup>1</sup> Le recours en grâce peut être formé par le condamné, par son représentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.[^370]
+<sup>1</sup> Le recours en grâce peut être formé par le condamné, par son représentant légal et, avec le consentement du condamné, par son défenseur, par son conjoint ou par son partenaire enregistré.[^371]
 
 <sup>2</sup> En matière de crimes ou délits politiques et d’infractions connexes avec un crime ou un délit politique, le Conseil fédéral ou le gouvernement cantonal peuvent ouvrir d’office une procédure en grâce.
 
 <sup>3</sup> L’autorité qui exerce le droit de grâce peut décider qu’un recours rejeté ne pourra pas être renouvelé avant l’expiration d’un délai déterminé.
 
-<sup>4</sup> …[^371]
+<sup>4</sup> …[^372]
 
 #### Effets
 
@@ -3367,19 +3367,19 @@ Pour les jugements rendus en vertu du code pénal militaire, le droit de grâce 
 
 ### 2. Amnistie
 
-###### Art. 232e[^372]
+###### Art. 232e[^373]
 
 <sup>1</sup> L’Assemblée fédérale peut accorder l’amnistie dans les affaires pénales auxquelles le présent code ou une autre loi fédérale s’appliquent.
 
 <sup>2</sup> L’amnistie exclut la poursuite de certaines infractions ou de certaines catégories d’auteurs et entraîne la remise des peines correspondantes.
 
-## Titre 8 Dispositions complémentaires et dispositions finales[^373]
+## Titre 8 Dispositions complémentaires et dispositions finales[^374]
 
-###### Art. 233[^374]
+###### Art. 233[^375]
 
 ### Renvoi à des dispositions abrogées
 
-###### Art. 234[^375]
+###### Art. 234[^376]
 
 Lorsqu’une prescription du droit fédéral renvoie à une disposition abrogée ou modifiée par le présent code, le renvoi s’applique à la disposition de ce code qui règle la matière.
 
@@ -3387,10 +3387,10 @@ Lorsqu’une prescription du droit fédéral renvoie à une disposition abrogée
 
 ###### Art. 235
 
-Sont réservées:[^376]
+Sont réservées:[^377]
 
-- 1. les dispositions pénales de l’ordonnance du 7 décembre 1925 sur les contrôles militaires[^377], celle de la loi fédérale du 28 juin 1878 sur la taxe d’exemption du service militaire[^378] et les autres dispositions concernant des contraventions de police militaire;
-- 2.[^379] les dispositions disciplinaires applicables aux membres du corps des gardes-frontière.
+- 1. les dispositions pénales de l’ordonnance du 7 décembre 1925 sur les contrôles militaires[^378], celle de la loi fédérale du 28 juin 1878 sur la taxe d’exemption du service militaire[^379] et les autres dispositions concernant des contraventions de police militaire;
+- 2.[^380] les dispositions disciplinaires applicables aux membres du corps des gardes-frontière.
 
 ### Statut du personnel soumis au droit pénal militaire
 
@@ -3400,7 +3400,7 @@ Sont réservées:[^376]
 
 <sup>2</sup> Les chap. 1 à 4 de la partie 2 du livre 1 du présent code leur sont applicables par analogie.
 
-###### Art. 236a[^380]
+###### Art. 236a[^381]
 
 ### Entrée en vigueur
 
@@ -3408,25 +3408,25 @@ Sont réservées:[^376]
 
 Le présent code entrera en vigueur le 1<sup>er</sup> janvier 1928.
 
-# Dispositions finales de la modification du 23 mars 1979[^381]
+# Dispositions finales de la modification du 23 mars 1979[^382]
 
-<sup>1</sup> La relation entre les dispositions nouvelles et la législation antérieure est régie par les art. 215, 216, ch. 2, et 217, al. 2[^382].
+<sup>1</sup> La relation entre les dispositions nouvelles et la législation antérieure est régie par les art. 215, 216, ch. 2, et 217, al. 2[^383].
 
 <sup>2</sup> Les militaires contre lesquels une enquête ordinaire militaire a été ouverte avant l’entrée en vigueur de cette loi restent soumis au droit pénal militaire pour l’infraction en cause, alors même qu’en vertu du nouveau droit ils seraient soumis au droit pénal ordinaire.
 
-# Dispositions finales de la modification du 21 mars 2003[^383]
+# Dispositions finales de la modification du 21 mars 2003[^384]
 
 1. Exécution des peines
 
-<sup>1</sup> L’art. 40 est applicable à la révocation du sursis accordé par un jugement prononcé en vertu de l’ancien droit. Le juge peut ordonner, en lieu et place de la peine privative de liberté, une peine pécuniaire (art. 28 à 30) ou un travail d’intérêt général (art. 31 à 33).[^384]
+<sup>1</sup> L’art. 40 est applicable à la révocation du sursis accordé par un jugement prononcé en vertu de l’ancien droit. Le juge peut ordonner, en lieu et place de la peine privative de liberté, une peine pécuniaire (art. 28 à 30) ou un travail d’intérêt général (art. 31 à 33).[^385]
 
-<sup>2</sup> Les peines accessoires que sont l’incapacité d’exercer une charge ou une fonction (art. 38 ancien[^385]) et l’expulsion en vertu d’un jugement pénal (art. 40 ancien[^386]) prononcées en vertu de l’ancien droit sont supprimées à l’entrée en vigueur de la présente modification.
+<sup>2</sup> Les peines accessoires que sont l’incapacité d’exercer une charge ou une fonction (art. 38 ancien[^386]) et l’expulsion en vertu d’un jugement pénal (art. 40 ancien[^387]) prononcées en vertu de l’ancien droit sont supprimées à l’entrée en vigueur de la présente modification.
 
-<sup>3</sup> Les dispositions du CP[^387] relatives à l’exécution des peines privatives de liberté (art. 74 à 85, 91 et 92 CP), à l’assistance de probation, aux règles de conduite et à l’assistance sociale facultative (art. 93 à 96 CP) s’appliquent aussi aux auteurs condamnés en vertu de l’ancien droit.
+<sup>3</sup> Les dispositions du CP[^388] relatives à l’exécution des peines privatives de liberté (art. 74 à 85, 91 et 92 CP), à l’assistance de probation, aux règles de conduite et à l’assistance sociale facultative (art. 93 à 96 CP) s’appliquent aussi aux auteurs condamnés en vertu de l’ancien droit.
 
-2. …[^388]
+2. …[^389]
 
-# Disposition transitoire de la modification du 19 juin 2015[^389]
+# Disposition transitoire de la modification du 19 juin 2015[^390]
 
 Il ne peut y avoir de sursis à l’exécution d’une peine (art. 36, al. 1) qu’en cas de circonstances particulièrement favorables si, durant les cinq ans qui précèdent l’infraction, l’auteur a été condamné à une peine pécuniaire de plus de 180 jours-amende en vertu de l’ancien droit.
 
@@ -3687,35 +3687,35 @@ Il ne peut y avoir de sursis à l’exécution d’une peine (art. 36, al. 1) qu
 [^255]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^256]: Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942 (RO 57 1301; FF 1940 1021).
 [^257]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^258]: Introduit par le ch. I de la LF du 21 déc. 1950, en vigueur depuis le 1er juil. 1951 (RO 1951 439; FF 1949 II 133). Selon le ch. I 1 al. 2 de la LF du 23 mars 1979 (RO 1979 1037), les articles intercalaires bis, ter, etc. ont été remplacés dans tout le présent code par des aticles a, b, etc.
-[^259]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^258]: Erratum de la CdR de l’Ass. féd. du 21 sept. 2023, publié le 25 sept. 2023, ne concerne que le texte italien (RO 2023 538).
+[^259]: Introduit par le ch. I de la LF du 21 déc. 1950, en vigueur depuis le 1er juil. 1951 (RO 1951 439; FF 1949 II 133). Selon le ch. I 1 al. 2 de la LF du 23 mars 1979 (RO 1979 1037), les articles intercalaires bis, ter, etc. ont été remplacés dans tout le présent code par des aticles a, b, etc.
 [^260]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^261]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^262]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^263]: Introduit par le ch. I 2 de la LF du 23 mars 1979 (RO 1979 1037; FF 1977 II 1). Nouvelle teneur selon le ch. II de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986; FF 2002 2512 1579).
-[^264]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^263]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^264]: Introduit par le ch. I 2 de la LF du 23 mars 1979 (RO 1979 1037; FF 1977 II 1). Nouvelle teneur selon le ch. II de la LF du 22 mars 2002 (Prescription de l’action pénale), en vigueur depuis le 1er oct. 2002 (RO 2002 2986; FF 2002 2512 1579).
 [^265]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^266]: Abrogé par le ch. I de la LF du 9 oct. 1981, avec effet au 1er oct. 1982 (RO 1982 1535; FF 1980 I 1216).
-[^267]: Introduit par le ch. I de la LF du 9 oct. 1981 (RO 1982 1535; FF 1980 I 1216). Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^266]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^267]: Abrogé par le ch. I de la LF du 9 oct. 1981, avec effet au 1er oct. 1982 (RO 1982 1535; FF 1980 I 1216).
 [^268]: Introduit par le ch. I de la LF du 9 oct. 1981 (RO 1982 1535; FF 1980 I 1216). Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^269]: Introduit par le ch. I de la LF du 9 oct. 1981 (RO 1982 1535; FF 1980 I 1216). Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^270]: Introduit par l’annexe 2 ch. 3 de l’AF du 18 déc. 2015 portant approbation et mise en œuvre de la Conv. internationale pour la protection de toutes les personnes contre les disparitions forcées, en vigueur depuis le 1er janv. 2017 (RO 2016 4687; FF 2014 437).
-[^271]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^272]: Nouvelle teneur selon le ch. II de la LF du 21 juin 1991, en vigueur depuis le 1er oct. 1992 (RO 1992 1670; FF 1985 II 1021).
-[^273]: Nouvelle expression selon le ch. II 1 al. 7 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le texte.
-[^274]: Nouvelle expression selon le ch. II 1 al. 1 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le texte.
-[^275]: Nouvelle expression selon le ch. II 1 al. 4 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le texte.
-[^276]: Abrogé par le ch. II de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), avec effet au 1er avr. 2004 (RO 2004 1403; FF 2003 1750 1779).
-[^277]: Nouvelle expression selon le ch. II 1 al. 3 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le texte.
-[^278]: Nouvelle teneur selon l’annexe ch. 22 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^279]: Abrogé par le ch. II de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320).
-[^280]: Introduit par le ch. II de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320). Abrogé par le ch. II de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants), avec effet au 1er oct. 2002 (RO 2002 2993; FF 2000 2769).
-[^281]: Nouvelle expression selon le ch. II 1 al. 24 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^282]: Nouvelle teneur selon le ch. II 2 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
-[^283]: Nouvelle expression selon le ch. II 1 al. 5 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^284]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^285]: Introduit par le ch. I de la LF du 13 juin 1941 (RO 57 1301; FF 1940 1021). Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^286]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^270]: Introduit par le ch. I de la LF du 9 oct. 1981 (RO 1982 1535; FF 1980 I 1216). Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^271]: Introduit par l’annexe 2 ch. 3 de l’AF du 18 déc. 2015 portant approbation et mise en œuvre de la Conv. internationale pour la protection de toutes les personnes contre les disparitions forcées, en vigueur depuis le 1er janv. 2017 (RO 2016 4687; FF 2014 437).
+[^272]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^273]: Nouvelle teneur selon le ch. II de la LF du 21 juin 1991, en vigueur depuis le 1er oct. 1992 (RO 1992 1670; FF 1985 II 1021).
+[^274]: Nouvelle expression selon le ch. II 1 al. 7 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le texte.
+[^275]: Nouvelle expression selon le ch. II 1 al. 1 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le texte.
+[^276]: Nouvelle expression selon le ch. II 1 al. 4 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le texte.
+[^277]: Abrogé par le ch. II de la LF du 3 oct. 2003 (Poursuite des infractions entre conjoints ou partenaires), avec effet au 1er avr. 2004 (RO 2004 1403; FF 2003 1750 1779).
+[^278]: Nouvelle expression selon le ch. II 1 al. 3 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le texte.
+[^279]: Nouvelle teneur selon l’annexe ch. 22 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^280]: Abrogé par le ch. II de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320).
+[^281]: Introduit par le ch. II de la LF du 21 mars 1997 (RO 1997 1626; FF 1996 IV 1315 1320). Abrogé par le ch. II de la LF du 5 oct. 2001 (Prescription de l’action pénale en général et en cas d’infraction contre l’intégrité sexuelle des enfants), avec effet au 1er oct. 2002 (RO 2002 2993; FF 2000 2769).
+[^282]: Nouvelle expression selon le ch. II 1 al. 24 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^283]: Nouvelle teneur selon le ch. II 2 de la LF du 19 juin 2015 (Réforme du droit des sanctions), en vigueur depuis le 1er janv. 2018 (RO 2016 1249; FF 2012 4385).
+[^284]: Nouvelle expression selon le ch. II 1 al. 5 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^285]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^286]: Introduit par le ch. I de la LF du 13 juin 1941 (RO 57 1301; FF 1940 1021). Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^287]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^288]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^289]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
@@ -3724,98 +3724,99 @@ Il ne peut y avoir de sursis à l’exécution d’une peine (art. 36, al. 1) qu
 [^292]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^293]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^294]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^295]: Introduit par le ch. I de la LF du 13 juin 1941 (RO 57 1301; FF 1940 1021). Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^296]: Abrogé par le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^297]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^298]: Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1535; FF 1980 I 1216).
-[^299]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^300]: Introduit par le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-[^301]: Abrogé par le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^302]: Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1535; FF 1980 I 1216).
-[^303]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^304]: Introduite par l’annexe 2 ch. 3 de l’AF du 18 déc. 2015 portant approbation et mise en œuvre de la Convention internationale pour la protection de toutes les personnes contre les disparitions forcées, en vigueur depuis le 1er janv. 2017 (RO 2016 4687; FF 2014 437).
-[^305]: Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-[^306]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^307]: Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^308]: Nouvelle teneur selon le ch. I 2 de la LF du 14 déc. 2018 (Discrimination et incitation à la haine en raison de l’orientation sexuelle), en vigueur depuis le 1er juil. 2020 (RO 2020 1609; FF 2018 3897 5327).
-[^309]: Introduit par l’art. 2 de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 2887; FF 1992 III 265).
-[^310]: Nouvelle teneur selon le ch. I 2 de la LF du 14 déc. 2018 (Discrimination et incitation à la haine en raison de l’orientation sexuelle), en vigueur depuis le 1er juil. 2020 (RO 2020 1609; FF 2018 3897 5327).
-[^311]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^295]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^296]: Introduit par le ch. I de la LF du 13 juin 1941 (RO 57 1301; FF 1940 1021). Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^297]: Abrogé par le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^298]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^299]: Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1535; FF 1980 I 1216).
+[^300]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^301]: Introduit par le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+[^302]: Abrogé par le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^303]: Introduit par le ch. I de la LF du 9 oct. 1981, en vigueur depuis le 1er oct. 1982 (RO 1982 1535; FF 1980 I 1216).
+[^304]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^305]: Introduite par l’annexe 2 ch. 3 de l’AF du 18 déc. 2015 portant approbation et mise en œuvre de la Convention internationale pour la protection de toutes les personnes contre les disparitions forcées, en vigueur depuis le 1er janv. 2017 (RO 2016 4687; FF 2014 437).
+[^306]: Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+[^307]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^308]: Nouvelle teneur de la phrase selon le ch. II 2 de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^309]: Nouvelle teneur selon le ch. I 2 de la LF du 14 déc. 2018 (Discrimination et incitation à la haine en raison de l’orientation sexuelle), en vigueur depuis le 1er juil. 2020 (RO 2020 1609; FF 2018 3897 5327).
+[^310]: Introduit par l’art. 2 de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO 1994 2887; FF 1992 III 265).
+[^311]: Nouvelle teneur selon le ch. I 2 de la LF du 14 déc. 2018 (Discrimination et incitation à la haine en raison de l’orientation sexuelle), en vigueur depuis le 1er juil. 2020 (RO 2020 1609; FF 2018 3897 5327).
 [^312]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^313]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^314]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^315]: Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942 (RO 57 1301; FF 1940 1021).
-[^316]: Nouvelle teneur selon le ch. II de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
-[^317]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^318]: RS 311.0
-[^319]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^315]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^316]: Nouvelle teneur selon le ch. I de la LF du 13 juin 1941, en vigueur depuis le 1er janv. 1942 (RO 57 1301; FF 1940 1021).
+[^317]: Nouvelle teneur selon le ch. II de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933).
+[^318]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^319]: RS 311.0
 [^320]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^321]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^322]: Introduit par le ch. I de la LF du 13 juin 1941 (RO 57 1301; FF 1940 1021). Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^323]: Introduit par le ch. I 2 de la LF du 22 juin 2001 (Infractions aux dispositions sur l’administration de la justice devant les tribunaux internationaux), en vigueur depuis le 1er juil. 2002 (RO 2002 1491; FF 2001 359).
-[^324]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^325]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^326]: RS 812.121
-[^327]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^322]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^323]: Introduit par le ch. I de la LF du 13 juin 1941 (RO 57 1301; FF 1940 1021). Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^324]: Introduit par le ch. I 2 de la LF du 22 juin 2001 (Infractions aux dispositions sur l’administration de la justice devant les tribunaux internationaux), en vigueur depuis le 1er juil. 2002 (RO 2002 1491; FF 2001 359).
+[^325]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^326]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^327]: RS 812.121
 [^328]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^329]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^330]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^331]: RS 172.220.1
-[^332]: RS 172.220.111.3
-[^333]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^331]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^332]: RS 172.220.1
+[^333]: RS 172.220.111.3
 [^334]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^335]: Introduit par l’annexe ch. 1 de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
-[^336]: RS 322.1
-[^337]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
-[^338]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^339]: RS 322.1
-[^340]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^341]: RS 311.0
-[^342]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^343]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er juil. 1968 (RO 1968 228; FF 1967 I 605).
-[^344]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Mod.s découlant de la nouvelle PG CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^345]: Nouvelle teneur de la phrase selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^346]: RS 812.121. Actuellement: art. 2 de la LStup.
-[^347]: Introduit par le ch. II de la LF du 21 juin 1991 (RO 1991 2512; FF 1985 II 1021). Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^348]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er juil. 1968 (RO 1968 228; FF 1967 I 605).
-[^349]: Nouvelle teneur selon le ch. II de la LF du 21 juin 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2512; FF 1985 II 1021).
-[^350]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^351]: Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-[^352]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^353]: Introduit par le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
-[^354]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^335]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^336]: Introduit par l’annexe ch. 1 de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
+[^337]: RS 322.1
+[^338]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
+[^339]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^340]: RS 322.1
+[^341]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^342]: RS 311.0
+[^343]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^344]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er juil. 1968 (RO 1968 228; FF 1967 I 605).
+[^345]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Mod.s découlant de la nouvelle PG CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^346]: Nouvelle teneur de la phrase selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^347]: RS 812.121. Actuellement: art. 2 de la LStup.
+[^348]: Introduit par le ch. II de la LF du 21 juin 1991 (RO 1991 2512; FF 1985 II 1021). Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^349]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 1er juil. 1968 (RO 1968 228; FF 1967 I 605).
+[^350]: Nouvelle teneur selon le ch. II de la LF du 21 juin 1991, en vigueur depuis le 1er janv. 1992 (RO 1991 2512; FF 1985 II 1021).
+[^351]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^352]: Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
+[^353]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^354]: Introduit par le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
 [^355]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
-[^356]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^357]: Abrogé par le ch. I 2 de la LF du 23 mars 1979, avec effet au 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
-[^358]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^359]: Abrogé par le ch. I 2 de la LF du 23 mars 1979, avec effet au 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
-[^360]: Abrogé par l’annexe 1 ch. 7 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
-[^361]: Abrogé par le ch. I de la LF du 13 juin 1941, avec effet au 1er janv. 1942 (RO 57 1301; FF 1940 1021).
-[^362]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^363]: Abrogés par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^364]: Introduit par le ch. II de la LF du 13 juin 1941 , en vigueur depuis le 1er janv. 1942 (RO 57 1301; FF 1940 1021).
-[^365]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^356]: Nouvelle teneur selon le ch. I 2 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^357]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^358]: Abrogé par le ch. I 2 de la LF du 23 mars 1979, avec effet au 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
+[^359]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^360]: Abrogé par le ch. I 2 de la LF du 23 mars 1979, avec effet au 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
+[^361]: Abrogé par l’annexe 1 ch. 7 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^362]: Abrogé par le ch. I de la LF du 13 juin 1941, avec effet au 1er janv. 1942 (RO 57 1301; FF 1940 1021).
+[^363]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^364]: Abrogés par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^365]: Introduit par le ch. II de la LF du 13 juin 1941 , en vigueur depuis le 1er janv. 1942 (RO 57 1301; FF 1940 1021).
 [^366]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^367]: Nouveau terme selon le ch. I 1 al. 3 de la LF du 23 mars 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
-[^368]: Nouvelle teneur selon le ch. I 2 de la LF du 23 mars 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
-[^369]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
-[^370]: Nouvelle teneur selon l’annexe ch. 22 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^371]: Abrogé par le ch. I de la LF du 20 mars 1992, avec effet au 1er sept. 1992 (RO 1992 1679; FF 1991 II 1420, IV 181).
-[^372]: Introduit par le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^373]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^374]: Abrogé par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^375]: Abrogé par le ch. I 2 de la LF du 23 mars 1979 (RO 1979 1037; FF 1977 II 1). Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
-[^376]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^377]: [RO 41 777, 51 175. RS 5 404 art. 92 al. 1]. Actuellement «les dispositions pénales de l’O du 10 déc. 2004» (RS 511.22).
-[^378]: [RS 5 156. RO 1959 2097 art. 48 al. 2 let. a]. Actuellement «les dispositions pénales de la LF du 12 juin 1959 sur la taxe d’exemption de l’obligation de servir» (RS 661).
-[^379]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
-[^380]: Introduit par le ch. I de la LF du 5 oct. 1990 (RO 1991 1352; FF 1987 II 1335). Abrogé par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
-[^381]: RO 1979 1037; FF 1977 II 1
-[^382]: Les art. 215 et 216 ont actuellement une nouvelle teneur et l’art. 217 est abrogé.
-[^383]: RO 2006 3389; FF 1999 1787
-[^384]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle PG CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
-[^385]: RO 1975 55, 1979 1037
-[^386]: RO 1951 439
-[^387]: RS 311.0
-[^388]: Abrogé par l’annexe 1 ch. 7 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
-[^389]: RO 2016 1249; FF 2012 4385
+[^367]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^368]: Nouveau terme selon le ch. I 1 al. 3 de la LF du 23 mars 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
+[^369]: Nouvelle teneur selon le ch. I 2 de la LF du 23 mars 1979, en vigueur depuis le 1er janv. 1980 (RO 1979 1037; FF 1977 II 1).
+[^370]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
+[^371]: Nouvelle teneur selon l’annexe ch. 22 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^372]: Abrogé par le ch. I de la LF du 20 mars 1992, avec effet au 1er sept. 1992 (RO 1992 1679; FF 1991 II 1420, IV 181).
+[^373]: Introduit par le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^374]: Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^375]: Abrogé par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^376]: Abrogé par le ch. I 2 de la LF du 23 mars 1979 (RO 1979 1037; FF 1977 II 1). Nouvelle teneur selon le ch. III de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3389; FF 1999 1787).
+[^377]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^378]: [RO 41 777, 51 175. RS 5 404 art. 92 al. 1]. Actuellement «les dispositions pénales de l’O du 10 déc. 2004» (RS 511.22).
+[^379]: [RS 5 156. RO 1959 2097 art. 48 al. 2 let. a]. Actuellement «les dispositions pénales de la LF du 12 juin 1959 sur la taxe d’exemption de l’obligation de servir» (RS 661).
+[^380]: Nouvelle teneur selon le ch. II de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en vigueur depuis le 1er mars 2004 (RO 2004 921; FF 2002 7285).
+[^381]: Introduit par le ch. I de la LF du 5 oct. 1990 (RO 1991 1352; FF 1987 II 1335). Abrogé par le ch. III de la LF du 21 mars 2003, avec effet au 1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
+[^382]: RO 1979 1037; FF 1977 II 1
+[^383]: Les art. 215 et 216 ont actuellement une nouvelle teneur et l’art. 217 est abrogé.
+[^384]: RO 2006 3389; FF 1999 1787
+[^385]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle PG CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
+[^386]: RO 1975 55, 1979 1037
+[^387]: RO 1951 439
+[^388]: RS 311.0
+[^389]: Abrogé par l’annexe 1 ch. 7 de la L du 17 juin 2016 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 600; FF 2014 5525).
+[^390]: RO 2016 1249; FF 2012 4385
