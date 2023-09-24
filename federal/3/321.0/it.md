@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Codice penale militare del 13 giugno 1927 (CPM)"
 short: "CPM"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20230701/it/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20230701-it-xml-3.xml"
+version: "2023-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20230925/it/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20230925-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Codice penale militare
 
-del 13 giugno 1927 (Stato 1° luglio 2023)
+del 13 giugno 1927 (Stato 25 settembre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -2256,7 +2256,7 @@ Alla diffamazione e alla calunnia verbali sono parificate la diffamazione e la c
 
 ###### Art. 148[^271]
 
-<sup>1.</sup> Chiunque offende in altro modo con parole, scritti, immagini, gesti o vie di fatto l’onore di una persona è punito, a querela della parte lesa o dell’autorità competente a dare l’ordine di procedere all’istruzione preparatoria, con una pena pecuniaria sino a 90 aliquote giornaliere o con la multa.[^272]
+1. Chiunque offende in altro modo con parole, scritti, immagini, gesti o vie di fatto l’onore di una persona è punito, a querela della parte lesa o dell’autorità competente a dare l’ordine di procedere all’istruzione preparatoria, con una pena pecuniaria sino a 90 aliquote giornaliere.[^272]
 
 ...[^273]
 
@@ -3713,7 +3713,7 @@ Se, nei cinque anni prima del reato, l’autore è stato condannato secondo il d
 [^269]: Abrogato dal n. I 2 della LF del 23 mar. 1979, con effetto dal 1° gen. 1980 (RU 1979 1037; FF 1977 II 1).
 [^270]: Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942 (RU 57 1337; FF 1940 513).
 [^271]: Nuovo testo giusta il n. I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942 (RU 57 1337; FF 1940 513).
-[^272]: Nuovo testo giusta il n. I della LF del 21 dic. 1950, in vigore dal 1° luglio 1951 (RU 1951 435; FF 1949 685).
+[^272]: Correzione della Commissione di redazione dell’AF del 21 set. 2023, pubblicata il 25 set. 2023 (RU 2023 538).
 [^273]: Secondo comma abrogato dal n. I 2 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^274]: Abrogato dal n. I 2 della LF del 23 mar. 1979, con effetto dal 1° gen. 1980 (RU 1979 1037; FF 1977 II 1).
 [^275]: Introdotto dal n. I della LF del 21 dic. 1950, in vigore dal 1° lug. 1951 (RU 1951 435; FF 1949 685). Giusta il n. I 1 cpv. 2 della LF del 23 mar. 1979 (RU 1979 1037), nella designazione degli articoli, le lettere «a», «b», «c», «d», ecc. sostituiscono i numerali «bis», «ter», «quater», «quinquies» ecc.
