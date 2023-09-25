@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Lescha federala dals 25 da zercladur 1982 davart il provediment professiunal per vegls, survivents ed invaliditad (LPP)"
 short: "LPP"
 lang: "rm"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20230901-rm-xml-4.xml"
+version: "2023-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20230926/rm/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20230926-rm-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala <br>davart il provediment professiunal per vegls, survivents ed 
 
 (LPP)
 
-dals 25 da zercladur 1982 (versiun dals 1. da settember 2023)
+dals 25 da zercladur 1982 (versiun dals 26 da settember 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -2221,7 +2221,7 @@ Agiunta
 [^226]: Integrà tras la cifra 3 da l’agiunta da la LF dals 17 da dec. 1993 davart la libra circulaziun, en vigur dapi il 1. da schan. 1995 (AS 1994 2386; BBl 1992 III 533).
 [^227]: Integrà tras la cifra I da la LF dals 20 da dec. 2006 (midada da l’instituziun da provediment), en vigur dapi il 1. da matg 2007 (AS 2007 1803; BBl 2005 5941 5953).
 [^228]: Integrà tras la cifra 4 da l’agiunta da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^229]: Integrà tras la cifra I da la LF dals 25 da sett. 2020, en vigur dals 26 da sett. 2020 fin ils 25 da sett. 2023 (AS 2020 3845; BBl 2020 6343).
+[^229]: Integrà tras la cifra I da la LF dals 25 da sett. 2020 (AS 2020 3845; BBl 2020 6343). Versiun tenor la cifra I da la LF dals 16 da zer. 2023, en vigur dals 26 da sett. 2023 fin ils 25 da sett. 2027 (AS 2023 323; BBl 2023 391).
 [^230]: Oriundamain: terz titel. Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 [^231]: Integrà tras la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
 [^232]: Versiun tenor la cifra I da la LF dals 19 da mars 2010 (refurma structurala), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
