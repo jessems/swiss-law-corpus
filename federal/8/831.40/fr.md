@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)"
 short: "LPP"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20230901-fr-xml-10.xml"
+version: "2023-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20230926/fr/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20230926-fr-xml-13.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la prévoyance professionnelle vieillesse, survivants et i
 
 (LPP)
 
-du 25 juin 1982 (État le 1<sup>er</sup> septembre 2023)
+du 25 juin 1982 (État le 26 septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -36,7 +36,7 @@ arrête:
 
 ###### Art. 2[^5] Assurance obligatoire des salariés et des chômeurs
 
-<sup>1</sup> Sont soumis à l’assurance obligatoire les salariés qui ont plus de 17 ans et reçoivent d’un même employeur un salaire annuel supérieur à à 22 050 francs[^6] (art. 7).
+<sup>1</sup> Sont soumis à l’assurance obligatoire les salariés qui ont plus de 17 ans et reçoivent d’un même employeur un salaire annuel supérieur à 22 050 francs[^6] (art. 7).
 
 <sup>2</sup> Si le salarié est occupé par un employeur pendant moins d’une année, est considéré comme salaire annuel celui qu’il obtiendrait s’il était occupé toute l’année.
 
@@ -82,7 +82,7 @@ La deuxième partie de la présente loi fixe des exigences minimales.
 
 ###### Art. 8 Salaire coordonné
 
-<sup>1</sup> La partie du salaire annuel comprise 25 725 et 88 200 francs[^15] doit être assurée. Cette partie du salaire est appelée «salaire coordonné».[^16]
+<sup>1</sup> La partie du salaire annuel comprise entre 25 725 et 88 200 francs[^15] doit être assurée. Cette partie du salaire est appelée «salaire coordonné».[^16]
 
 <sup>2</sup> Si le salaire coordonné n’atteint pas 3675 francs[^17] par an, il est arrondi à ce montant.[^18]
 
@@ -2226,7 +2226,7 @@ Annexe
 [^225]: Introduit par l’annexe ch. 3 de la L du 17 déc. 1993 sur le libre passage, en vigueur depuis le 1er janv. 1995 (RO 1994 2386; FF 1992 III 529).
 [^226]: Introduit par le ch. I de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803; FF 2005 5571 5583).
 [^227]: Introduit par l’annexe ch. 4 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341).
-[^228]: Introduit par le ch. I de la LF du 25 sept. 2020, en vigueur du 26 sept. 2020 au 25 sept. 2023 (RO 2020 3845; FF 2020 6135).
+[^228]: Introduit par le ch. I de la LF du 25 sept. 2020 (RO 2020 3845; FF 2020 6135). Nouvelle teneur selon le ch. I de la LF du 16 juin 2023, en vigueur du 26 sept. 2023 au 25 sept. 2027 (RO 2023 323; FF 2023 391).
 [^229]: Anciennement tit. 3. Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
 [^230]: Introduit par le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
 [^231]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
