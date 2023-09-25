@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)"
 short: "BVG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20230901-de-xml-10.xml"
+version: "2023-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20230926/de/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20230926-de-xml-13.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die berufliche Alters-, Hinterlassenen- <br>und Invaliden
 
 (BVG)
 
-vom 25. Juni 1982 (Stand am 1. September 2023)
+vom 25. Juni 1982 (Stand am 26. September 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -576,7 +576,7 @@ Die Vorsorgeeinrichtung muss der Fachstelle den Eintritt der Fälligkeit folgend
 
 - a. Auszahlung der Leistung als einmalige Kapitalabfindung in der Höhe von mindestens 1000 Franken;
 - b. Barauszahlung nach Artikel 5 FZG[^129] in der Höhe von mindestens 1000 Franken;
-- c. Vorbezug zur Wohneigentumsförderung nach Artikel 30*c* des vorliegenden Gesetzes und nach Artikel 331*e* OR[^130].
+- c. Vorbezug zur Wohneigentumsförderung nach Artikel 30c des vorliegenden Gesetzes und nach Artikel 331e OR[^130].
 
 <sup>4</sup> Sie muss der Fachstelle auch die Verpfändung von Vorsorgeguthaben dieser Versicherten nach Artikel 30*b* sowie die Pfandverwertung dieses Guthabens melden.
 
@@ -2219,7 +2219,7 @@ Anhang
 [^226]: Eingefügt durch Anhang Ziff. 3 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft 1. Jan. 1995 (AS 1994 2386; BBl 1992 III 533).
 [^227]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung), in Kraft seit 1. Mai 2007 (AS 2007 1803; BBl 2005 5941 5953).
 [^228]: Eingefügt durch Anhang Ziff. 4 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^229]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020, in Kraft vom 26. Sept. 2020 bis zum 25. Sept. 2023 (AS 2020 3845; BBl 2020 6343).
+[^229]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020 (AS 2020 3845; BBl 2020 6343). Fassung gemäss Ziff. I des BG vom 16. Juni 2023, in Kraft vom 26. Sept. 2023 bis zum 25. Sept. 2027 (AS 2023 323; BBl 2023 391).
 [^230]: Ursprünglich: Dritter Titel. Fassung gemäss Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
 [^231]: Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
 [^232]: Fassung gemäss Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
