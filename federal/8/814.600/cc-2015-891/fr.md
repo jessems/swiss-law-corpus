@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordonnance du 4 décembre 2015 sur la limitation et l'élimination des déchets (Ordonnance sur les déchets, OLED)"
 short: "OLED"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-891-20230101-fr-xml-4.xml"
+version: "2023-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20230926/fr/xml/fedlex-data-admin-ch-eli-cc-2015-891-20230926-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la limitation et l’élimination des déchets
 
 (Ordonnance sur les déchets, OLED)
 
-du 4 décembre 2015 (État le 1<sup>er</sup> janvier 2023)
+du 4 décembre 2015 (État le 26 septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -385,7 +385,7 @@ Les détenteurs d’installations doivent les exploiter:
 
 - a.[^38] de sorte qu’au moins 55 % du potentiel énergétique des déchets urbains et des déchets de composition analogue soient utilisés en dehors de l’installation; l’utilisation d’énergie à des fins de captage du CO<sub>2</sub> dans les fumées équivaut à une utilisation en dehors de l’installation;
 - b. de sorte que les composés organiques halogénés soient détruits au maximum et qu’un minimum de ces substances se forme lors du processus;
-- c.[^39] de sorte que les déchets spéciaux dont la teneur en composés organiques halogénés liés dépasse 1 % en poids soient traités à une température minimale de 1100 °C pendant au moins deux secondes ; l’autorité peut autoriser d’autres températures minimales ainsi que d’autres temps de séjour s’il est prouvé qu’il n’en résulte pas davantage de résidus de combustion et que ces résidus ne contiennent pas davantage de polluants organiques tels que HAP, PCDD, PCDF ou PCB;
+- c.[^39] de sorte que les déchets spéciaux dont la teneur en composés organiques halogénés liés dépasse 1 % en poids soient traités à une température minimale de 1100 °C pendant au moins deux secondes; l’autorité peut autoriser d’autres températures minimales ainsi que d’autres temps de séjour s’il est prouvé qu’il n’en résulte pas davantage de résidus de combustion et que ces résidus ne contiennent pas davantage de polluants organiques tels que HAP, PCDD, PCDF ou PCB;
 - d.[^40] de sorte que les déchets liquides dont le point d’éclair est inférieur à 60 °C et les déchets spéciaux infectieux soient séparés des autres déchets et amenés le plus directement possible dans la chambre où a lieu le traitement thermique;
 - e. de sorte que la teneur des mâchefers en imbrûlés, exprimée en carbone organique total (COT), n’excède pas 2 % en poids;
 - f. de sorte que, en cas de dérangement, le traitement de tous les déchets qui se trouvent dans la chambre de traitement thermique puisse être achevé;
@@ -1238,7 +1238,7 @@ Test 2
   - f. les cendres de grille et de foyer ainsi que les cendres volantes et les poussières de filtres issues de l’utilisation thermique de bois de chauffage au sens de l’annexe 5, ch. 31, al. 1, de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^58];
   - g. les cendres de grille et de foyer issues du traitement thermique de bois qui n’est pas réputé bois de chauffage au sens de l’annexe 5, ch. 31, al. 2, OPair et dont la teneur en COT ne dépasse pas 20 000 mg par kg;
   - h. les matériaux minéraux non combustibles provenant des buttes pare-balles.
-- 4.2 Les résidus du traitement thermique des déchets doivent contenir aussi peu de dioxines (PCDD) et de furanes (PCDF) que l’état de la technique le permet, mais au maximum 3 μg TEQ par kg. La teneur est calculée à partir de facteurs d’équivalence toxique (FET), conformément à l’état de la technique.
+- 4.2 Les résidus du traitement thermique des déchets doivent contenir aussi peu de dioxines (PCDD) et de furanes (PCDF) que l’état de la technique le permet, mais au maximum 1 μg TEQ par kg. La teneur est calculée à partir de facteurs d’équivalence toxique (FET), conformément à l’état de la technique.
 - 4.3
   Les mâchefers provenant d’installations d’incinération des déchets urbains ou des déchets de composition analogue peuvent être stockés définitivement dans des décharges ou des compartiments de type D:
   - a. si les particules de métaux non ferreux contenues dans les mâchefers ont été récupérées au préalable, du moins de manière qu’elles ne dépassent pas 1 % (en poids) des mâchefers; pour déterminer la teneur en métaux non ferreux sous forme particulaire, les mâchefers sont moulus jusqu’à une granulométrie de 2 mm;
