@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinance of 4 December 2015 on the Avoidance and the Disposal of Waste (Waste Ordinance, ADWO)"
 short: "ADWO"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20230101/en/xml/fedlex-data-admin-ch-eli-cc-2015-891-20230101-en-xml-2.xml"
+version: "2023-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20230926/en/xml/fedlex-data-admin-ch-eli-cc-2015-891-20230926-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Avoidance and the Disposal of Waste
 
 (Waste Ordinance, ADWO)
 
-of 4 December 2015 (Status as of 1 January 2023)
+of 4 December 2015 (Status as of 26 September 2023)
 
 The Swiss Federal Council,
 

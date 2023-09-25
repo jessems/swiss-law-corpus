@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinanza del 4 dicembre 2015 sulla prevenzione e lo smaltimento dei rifiuti (Ordinanza sui rifiuti, OPSR)"
 short: "OPSR"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-891-20230101-it-xml-4.xml"
+version: "2023-09-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20230926/it/xml/fedlex-data-admin-ch-eli-cc-2015-891-20230926-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla prevenzione e lo smaltimento dei rifiuti
 
 (Ordinanza sui rifiuti, OPSR)
 
-del 4 dicembre 2015 (Stato 1° gennaio 2023)
+del 4 dicembre 2015 (Stato 26 settembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -835,7 +835,7 @@ Allegato 2
 - 2.4.3 Le discariche e i compartimenti di tipo B devono essere muniti di dispositivi per il drenaggio, se si trovano in una zona limitrofa delle acque sotterranee utilizzabili o se questo procedimento è necessario al fine di garantire la stabilità della discarica o del compartimento.
 - 2.4.4
   Le discariche e i compartimenti di tipo C, D ed E devono essere muniti di dispositivi per il drenaggio costituiti dai seguenti elementi:
-  - a. sul fondo e sui fianchi, uno strato di drenaggio di buona permeabilità realizzato con materiale conforme ai requisiti di cui all’allegato 5 numero 2;
+  - a. sul fondo e sui fianchi, uno strato di drenaggio di buona permeabilità realizzato con materiale conforme ai requisiti di cui all’allegato 5 numero 2.3;
   - b. all’interno dello strato di drenaggio, condotte di drenaggio destinate a raccogliere ed evacuare l’acqua d’infiltrazione;
   - c. se dal sottosuolo o dai lati della discarica esiste il rischio di infiltrazioni di acqua, impianti idonei collocati sotto l’impermeabilizzazione.
 - 2.4.5 Se le discariche contengono più compartimenti che necessitano di dispositivi per il drenaggio, questi ultimi devono poter essere controllati separatamente e singolarmente.
