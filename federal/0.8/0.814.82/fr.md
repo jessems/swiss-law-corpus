@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2023-06-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20230627/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20230627-fr-xml-2.xml"
+version: "2023-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20230928/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20230928-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 25 mai 2016[^2]
 
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(État le 27 juin 2023)
+(État le 28 septembre 2023)
 
 Les Parties à la présente Convention,
 
@@ -763,18 +763,27 @@ Les produits ci-après sont exclus de la présente annexe:
 | Piles, à l’exception des piles boutons zinc-oxyde d’argent et zinc‑air à teneur en mercure < 2 % | 2020 |
 | Commutateurs et relais, à l’exception des ponts de mesure de capacité et de perte à très haute précision et des commutateurs et relais radio haute fréquence pour instruments de surveillance et de contrôle possédant une teneur maximale en mercure de 20 mg par pont, commutateur ou relais | 2020 |
 | Lampes fluorescentes compactes d’éclairage ordinaire de puissance ≤ 30 W à teneur en mercure supérieure à 5 mg par bec de lampe | 2020 |
+| Lampes fluorescentes compactes d’éclairage ordinaire avec ballast intégré (CFL.i) de puissance ≤ 30 W à teneur en mercure inférieure à 5 mg par bec de lampe | 2025 |
 | Tubes fluorescents linéaires d’éclairage ordinaire:a) au phosphore à trois bandes de puissance < 60 W à teneur en mercure supérieure à 5 mg par lampe;b) au phosphore d’halophosphate de puissance ≤ 40 W à teneur en mercure supérieure à 10 mg par lampe. | 2020 |
 | Lampes d’éclairage ordinaire à vapeur de mercure sous haute pression | 2020 |
 | Mercure contenu dans les lampes fluorescentes à cathode froide et à électrodes externes pour affichages électroniques:a) de faible longueur (≤ 500 mm) à teneur en mercure supérieure à 3,5 mg par lampe;b) de longueur moyenne (> 500 mm et ≤ 1500 mm) à teneur en mercure supérieure à 5 mg par lampe;c) de grande longueur (> 1500 mm) à teneur en mercure supérieure à 13 mg par lampe. | 2020 |
+| Lampes fluorescentes à cathode froide et à électrodes externes pour affichages électroniques de toutes les longueurs ne faisant partie d’aucune des catégories de la liste précédente | 2025 |
 | Cosmétiques (à teneur en mercure supérieure à 1 ppm), y compris les savons et crèmes de blanchissement de la peau, mais à l’exclusion des cosmétiques pour la zone oculaire dans lesquels le mercure est utilisé comme agent de conservation pour lequel aucun substitut efficace et sans danger n’est disponible[^5] | 2020 |
 | Pesticides, biocides et antiseptiques locaux | 2020 |
 | Les instruments de mesure non électroniques ci-après, à l’exception de ceux incorporés dans des équipements de grande taille ou utilisés pour des mesures à haute précision, lorsqu’aucune solution de remplacement convenable sans mercure n’est disponible:a) baromètres;b) hygromètres;c) manomètres;d) thermomètres;e) sphygmomanomètres. | 2020 |
+| Jauges de contrainte pour pléthysmographes | 2025 |
+| Les instruments de mesure électriques et électroniques ci-après, à l’exception de ceux incorporés dans des équipements de grande taille ou utilisés pour des mesures à haute précision, lorsqu’aucune solution de remplacement convenable sans mercure n’est disponible: a) Transducteurs, transmetteurs et capteurs de pression de fusion | 2025 |
+| Pompes à vide au mercure | 2025 |
+| Appareils et masses d’équilibrage de roues | 2025 |
+| Pellicules et papiers photographiques | 2025 |
+| Propergols pour satellites et vaisseaux spatiaux | 2025 |
 
 ## Deuxième partie: produits soumis au par. 3 de l’art. 4
 
 | Produits contenant du mercure ajouté | Dispositions |
 |---|---|
 | Amalgames dentaires | Les mesures qu’une Partie doit prendre pour éliminer progressivement l’utilisation d’amalgames dentaires doivent tenir compte de sa situation nationale et des orientations internationales pertinentes et comprendre deux ou plusieurs des mesures suivantes:i) définir des objectifs nationaux de prévention des caries et de promotion de l’hygiène dentaire pour réduire autant que possible le besoin de restauration dentaire;ii) définir des objectifs nationaux visant à réduire autant que possible leur utilisation;iii) promouvoir l’utilisation de matériaux de restauration dentaire économiques et cliniquement efficaces qui ne contiennent pas de mercure;iv) promouvoir les activités de recherche-développement axées sur des matériaux de restauration dentaire de qualité qui ne contiennent pas de mercure;v) encourager les organisations professionnelles représentatives et les écoles de médecine dentaire à éduquer et former les professionnels du secteur dentaire et les étudiants à l’utilisation de matériaux de restauration dentaire sans mercure et à la promotion des meilleures pratiques de gestion;vi) décourager les polices d’assurance et programmes qui privilégient les amalgames plutôt que les matériaux de restauration dentaire sans mercure;vii) encourager les polices d’assurance et programmes qui favorisent l’utilisation de matériaux de restauration dentaire de qualité sans mercure;viii) restreindre l’utilisation d’amalgames dentaires à leur forme encapsulée;ix) promouvoir l’utilisation des meilleures pratiques environnementales dans les établissements de soins dentaires afin de réduire les rejets de mercure et de composés du mercure dans l’eau et le sol. |
+|  | En outre, les Parties doivent:i) proscrire ou empêcher, en prenant des mesures appropriées, l’utilisation de mercure en vrac par les praticiens dentaires;ii) proscrire ou empêcher, en prenant des mesures appropriées, ou déconseiller l’utilisation d’amalgames dentaires dans les interventions sur des dents de lait, des patients de moins de 15 ans et des femmes enceintes ou allaitantes, à moins que le praticien de l’art dentaire ne l’estime nécessaire en raison des besoins du patient. |
 
 Annexe B
 
