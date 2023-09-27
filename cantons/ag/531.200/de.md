@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/3142/show_as_json"
+version: "2023-09-28"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/3349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gewährleistung der öffentlichen Sicherheit
 
 (Polizeigesetz, PolG)
 
-Vom 06.12.2005 (Stand 01.01.2022)
+Vom 06.12.2005 (Stand 28.09.2023)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -496,10 +496,7 @@ beschliesst:
 
 <sup>7</sup> Die Kantonspolizei teilt den betroffenen Personen spätestens mit Abschluss der präventiven verdeckten Fahndung mit, dass nach ihnen verdeckt gefahndet worden ist.
 
-<sup>8</sup> Die Mitteilung gemäss Absatz 7 kann mit Zustimmung des Zwangsmassnahmengerichts aufgeschoben oder unterlassen werden, wenn
-
-- a) die Erkenntnisse nicht zu Beweiszwecken verwendet werden, und
-- b) der Aufschub oder die Unterlassung zum Schutz überwiegender öffentlicher oder privater Interessen notwendig ist.
+<sup>8</sup> … \*
 
 ###### § 35d \* Präventive verdeckte Ermittlung
 
@@ -561,7 +558,7 @@ beschliesst:
 
 <sup>2</sup> Der automatisierte Abgleich ist zulässig mit
 
-- a) polizeilichen Personen- und Sachfahndungsregistern,
+- a) \* …
 - b) Listen von Kontrollschildern von Fahrzeugen, deren Halterinnen und Halter der Führerausweis entzogen oder verweigert worden ist,
 - c) konkreten Fahndungsaufträgen der Kantonspolizei.
 
@@ -1166,6 +1163,8 @@ Schmid
 | 08.12.2020 | 01.07.2021 | § 61a | eingefügt | 2021/07-03 |
 | 08.12.2020 | 01.07.2021 | Titel 4. | geändert | 2021/07-03 |
 | 08.12.2020 | 01.07.2021 | § 65 | aufgehoben | 2021/07-03 |
+| 28.09.2023 | 28.09.2023 | § 35c Abs. 8 | aufgehoben | 2023/09-06 |
+| 28.09.2023 | 28.09.2023 | § 36b Abs. 2, lit. a) | aufgehoben | 2023/09-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1255,10 +1254,12 @@ Schmid
 | § 35a | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 35b | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 35c | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 35c Abs. 8 | 28.09.2023 | 28.09.2023 | aufgehoben | 2023/09-06 |
 | § 35d | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 35e | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 36a | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 36b | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 36b Abs. 2, lit. a) | 28.09.2023 | 28.09.2023 | aufgehoben | 2023/09-06 |
 | § 38 Abs. 1 | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 38 Abs. 1, lit. c) | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
 | § 38 Abs. 1, lit. d) | 08.12.2020 | 01.07.2021 | geändert | 2021/07-03 |
