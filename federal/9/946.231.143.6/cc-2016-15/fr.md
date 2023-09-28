@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20230601-fr-xml-2.xml"
+version: "2023-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20230929/fr/xml/fedlex-data-admin-ch-eli-cc-2016-15-20230929-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la République islamique d’Iran
 
-du 11 novembre 2015 (État le 1<sup>er</sup> juin 2023)
+du 11 novembre 2015 (État le 29 septembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -50,6 +50,22 @@ Au sens de la présente ordonnance, on entend par:
 
 <sup>4</sup> L’acquisition, l’importation, le transport et le courtage, à partir de l’Iran, de biens, technologies et logiciels visés à l’annexe 1 sont interdits.
 
+###### Art. 2a[^3] Interdiction concernant les biens et technologies servant aux véhicules aériens sans pilote
+
+<sup>1</sup> La vente, la livraison, l’exportation et le transit de biens et technologies servant aux véhicules aériens sans pilote visés à l’annexe 1*a*, à destination de personnes ou d’entités iraniennes ou destinés à un usage en Iran, sont interdits.
+
+<sup>2</sup> Les services de toute sorte, y compris les services financiers, les services de courtage et la formation technique, l’octroi de moyens financiers, ainsi que les investissements, les participations et les coentreprises liés à la vente, à la livraison, à l’exportation, au transit, à la fourniture, à l’entretien, à la fabrication ou à l’utilisation des biens et technologies visés à l’annexe 1*a* sont interdits.
+
+<sup>3</sup> L’acquisition, l’importation, le transit, le transport et le courtage, à partir de l’Iran, de biens et technologies visés à l’annexe 1*a* sont interdits.
+
+<sup>4</sup>
+
+Le Secrétariat d’État à l’économie (SECO) peut autoriser la vente, la fourniture, le transfert, le transit ou l’exportation de biens et technologies visés à l’annexe 1*a* ou la fourniture d’une assistance technique ou d’une aide financière y afférentes destinés à un usage non militaire et à un utilisateur final non militaire après avoir établi que ces biens ou technologies ou l’assistance technique et l’aide financière y afférentes sont nécessaires:
+
+- a. à des fins médicales ou pharmaceutiques;
+
+b. à des fins humanitaires, à des urgences sanitaires, à la prévention ou à l’atténuation à titre urgent d’un événement susceptible d’avoir des effets graves et importants sur la santé et la sécurité humaines ou sur l’environnement, ou en réaction à des catastrophes naturelles.
+
 ###### Art. 3 Régime de l’autorisation pour les biens nucléaires et les biens à double usage
 
 <sup>1</sup>
@@ -60,23 +76,23 @@ Sont soumis à autorisation:
 - b. les services de toute sorte, y compris les services financiers, les services de courtage et la formation technique, l’octroi de moyens financiers, ainsi que les investissements, les participations et les coentreprises liés à la vente, à la livraison, à l’exportation, au transit, à la fourniture, à l’entretien, à la fabrication ou à l’utilisation des biens, technologies et logiciels visés à l’annexe 2;
 - c. l’acquisition, l’importation, le transit, le transport et le courtage, à partir de l’Iran, de biens nucléaires et de biens, technologies et logiciels à double usage visés à l’annexe 2.
 
-<sup>2</sup> L’al. 1 s’applique également aux autres biens qui pourraient être destinés, en totalité ou en partie, aux activités de l’Iran dans les domaines de l’enrichissement de l’uranium, du retraitement de combustible nucléaire et de l’eau lourde et qui seraient incompatibles avec le Plan d’action global commun du 14 juillet 2015[^3] portant sur le dossier nucléaire iranien et visant à lever les sanctions internationales frappant l’Iran.[^4]
+<sup>2</sup> L’al. 1 s’applique également aux autres biens qui pourraient être destinés, en totalité ou en partie, aux activités de l’Iran dans les domaines de l’enrichissement de l’uranium, du retraitement de combustible nucléaire et de l’eau lourde et qui seraient incompatibles avec le Plan d’action global commun du 14 juillet 2015[^4] portant sur le dossier nucléaire iranien et visant à lever les sanctions internationales frappant l’Iran.[^5]
 
 <sup>3</sup>
 
-Le Secrétariat d’État à l’économie (SECO) accorde l’autorisation pour les biens visés à l’al. 2 et à l’annexe 2 partie 1, et pour les services connexes dans le cadre de la procédure prévue à l’art. 16 de l’ordonnance du 3 juin 2016[^5] sur le contrôle des biens (OCB)[^6] si:
+Le Secrétariat d’État à l’économie (SECO) accorde l’autorisation pour les biens visés à l’al. 2 et à l’annexe 2 partie 1, et pour les services connexes dans le cadre de la procédure prévue à l’art. 16 de l’ordonnance du 3 juin 2016[^6] sur le contrôle des biens (OCB)[^7] si:
 
-- a. les exigences des directives du 13 novembre 2013, respectivement de juin 2013 du Groupe des fournisseurs nucléaires (GFN)[^7] sont satisfaites;
+- a. les exigences des directives du 13 novembre 2013, respectivement de juin 2013 du Groupe des fournisseurs nucléaires (GFN)[^8] sont satisfaites;
 - b. l’Iran a accordé les droits de contrôler l’utilisation finale et le lieu de l’utilisation finale de chaque bien livré, et qu’il est possible de faire valoir efficacement ces droits;
-- c. les activités sont compatibles avec le Plan d’action global commun.[^8]
+- c. les activités sont compatibles avec le Plan d’action global commun.[^9]
 
-<sup>3bis</sup> Le SECO accorde l’autorisation pour les biens visés à l’annexe 2, partie 2, et pour les services connexes s’il n’y a pas lieu de penser que l’activité peut contribuer en tout ou partie aux activités de l’Iran dans les domaines de l’enrichissement de l’uranium, du retraitement de combustible nucléaire et de l’eau lourde ou à d’autres activités dans le secteur nucléaire qui sont incompatibles avec le Plan d’action global commun.[^9]
+<sup>3bis</sup> Le SECO accorde l’autorisation pour les biens visés à l’annexe 2, partie 2, et pour les services connexes s’il n’y a pas lieu de penser que l’activité peut contribuer en tout ou partie aux activités de l’Iran dans les domaines de l’enrichissement de l’uranium, du retraitement de combustible nucléaire et de l’eau lourde ou à d’autres activités dans le secteur nucléaire qui sont incompatibles avec le Plan d’action global commun.[^10]
 
-<sup>3ter</sup> Ne sont pas soumis au régime de l’autorisation prévu à l’al. 1, let. b, les services connexes aux biens pour lesquels le SECO a accordé une autorisation en vertu de l’al. 3<sup>bis</sup>.[^10]
+<sup>3ter</sup> Ne sont pas soumis au régime de l’autorisation prévu à l’al. 1, let. b, les services connexes aux biens pour lesquels le SECO a accordé une autorisation en vertu de l’al. 3<sup>bis</sup>.[^11]
 
-<sup>4</sup> Pour autant que la résolution 2231 (2015)[^11] du Conseil de sécurité des Nations Unies le requière, le SECO sollicite la prise de position du Conseil de sécurité ou de la Commission conjointe du Plan d’action global commun.[^12]
+<sup>4</sup> Pour autant que la résolution 2231 (2015)[^12] du Conseil de sécurité des Nations Unies le requière, le SECO sollicite la prise de position du Conseil de sécurité ou de la Commission conjointe du Plan d’action global commun.[^13]
 
-<sup>5</sup> L’exercice d’une activité au sens de l’al. 1 doit être annoncé au SECO dans un délai de cinq jours ouvrés. Le SECO notifie l’exercice de cette activité au Conseil de sécurité des Nations Unies et à l’Agence internationale de l’énergie atomique, conformément à la résolution 2231 (2015).[^13]
+<sup>5</sup> L’exercice d’une activité au sens de l’al. 1 doit être annoncé au SECO dans un délai de cinq jours ouvrés. Le SECO notifie l’exercice de cette activité au Conseil de sécurité des Nations Unies et à l’Agence internationale de l’énergie atomique, conformément à la résolution 2231 (2015).[^14]
 
 ###### Art. 4 Interdictions concernant les biens d’équipement et les biens utilisés à des fins de répression interne
 
@@ -105,7 +121,7 @@ Le SECO peut, après avoir consulté les offices compétents du Département fé
 
 <sup>3</sup> Il est interdit de fournir des services de surveillance ou d’interception des communications téléphoniques ou Internet au gouvernement iranien, à des organismes, entreprises et agences publics d’Iran, ou à des personnes ou entités agissant pour leur compte ou selon leurs instructions.
 
-<sup>4</sup> Le SECO autorise des dérogations aux interdictions visées aux al. 1 et 2 dans le cadre de la procédure prévue à l’art. 27[^14] OCB[^15], dans la mesure où il est garanti que les biens et services concernés ne serviront pas à la surveillance ou à l’interception de communications téléphoniques ou Internet.
+<sup>4</sup> Le SECO autorise des dérogations aux interdictions visées aux al. 1 et 2 dans le cadre de la procédure prévue à l’art. 27[^15] OCB[^16], dans la mesure où il est garanti que les biens et services concernés ne serviront pas à la surveillance ou à l’interception de communications téléphoniques ou Internet.
 
 # Section 3 Restrictions au financement et à la prise de participation
 
@@ -118,21 +134,21 @@ L’entreprise ayant l’intention de conclure un accord avec une personne ou un
 - a. est active dans l’extraction d’uranium, ou qu’elle
 - b.
   développe ou fabrique les biens, technologies ou logiciels suivants:
-  - 1. matières nucléaires visées à l’art. 1 de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire[^16],
-  - 2. biens, technologies ou logiciels visés à l’annexe 2, partie 1, OCB[^17],
+  - 1. matières nucléaires visées à l’art. 1 de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire[^17],
+  - 2. biens, technologies ou logiciels visés à l’annexe 2, partie 1, OCB[^18],
   - 3. biens, technologies ou logiciels visés à l’annexe 2, ch. 2.
 
 <sup>2</sup> L’entreprise visée à l’al. 1 doit demander une autorisation pour recevoir un prêt ou un crédit d’une personne ou d’une entité iranienne.
 
-<sup>3</sup> Le SECO accorde l’autorisation pour autant que les activités soient compatibles avec le Plan d’action global commun[^18].[^19]
+<sup>3</sup> Le SECO accorde l’autorisation pour autant que les activités soient compatibles avec le Plan d’action global commun[^19].[^20]
 
-<sup>4</sup> Pour autant que la résolution 2231 (2015)[^20] du Conseil de sécurité des Nations Unies le requière, le SECO sollicite la prise de position du Conseil de sécurité ou de la Commission conjointe du Plan d’action global commun.[^21]
+<sup>4</sup> Pour autant que la résolution 2231 (2015)[^21] du Conseil de sécurité des Nations Unies le requière, le SECO sollicite la prise de position du Conseil de sécurité ou de la Commission conjointe du Plan d’action global commun.[^22]
 
-# Section 4 Restrictions financières[^22]
+# Section 4 Restrictions financières[^23]
 
 ###### Art. 7 Gel des avoirs et des ressources économiques
 
-<sup>1</sup> Les avoirs et les ressources économiques appartenant à ou sous contrôle des personnes physiques, entreprises et entités citées aux annexes 5, 6 et 7 sont gelés.
+<sup>1</sup> Les avoirs et les ressources économiques appartenant à ou sous contrôle des personnes physiques, entreprises et entités citées aux annexes 5 à 7 sont gelés.[^24]
 
 <sup>2</sup>
 
@@ -150,7 +166,9 @@ L’interdiction prévue à l’al. 2, let. a, ne s’applique pas à l’achemi
 - c. les organisations humanitaires dotées du statut d’observateur auprès de l’Assemblée générale des Nations Unies et les membres de ces organisations;
 - d. les organisations non gouvernementales bénéficiant d’un financement bilatéral ou multilatéral qui participent aux plans d’aide humanitaire des Nations Unies, aux plans d’aide aux réfugiés, à d’autres appels à contributions des Nations Unies ou aux structures humanitaires coordonnées par le Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA);
 - e. les employés, bénéficiaires, organes subsidiaires ou partenaires de réalisation des entités mentionnées aux let. a à d, lorsqu’ils agissent en cette qualité;
-- f. tous les autres acteurs tels que déterminés par le comité compétent du Conseil de sécurité des Nations Unies.[^23]
+- f. tous les autres acteurs tels que déterminés par le comité compétent du Conseil de sécurité des Nations Unies.[^25]
+
+<sup>3bis</sup> L’interdiction prévue à l’al. 2, let. a, ne s’applique pas non plus lorsque le transfert ou la mise à disposition d’avoirs ou de ressources économiques à des personnes physiques, entreprises et entités citées à l’annexe 6*a* est nécessaire à la réalisation d’activités humanitaires en Iran par des services publics ou par des entreprises et entités recevant des contributions de la Confédération pour la réalisation de ces activités.[^26]
 
 <sup>4</sup>
 
@@ -160,10 +178,12 @@ Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des co
 - b. d’honorer des contrats existants;
 - c. d’honorer des créances en application d’une décision judiciaire, administrative ou arbitrale;
 - d. de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires iraniennes;
-- e. de mettre en œuvre le Plan d’action global commun[^24], ou
-- f. de sauvegarder les intérêts de la Suisse.[^25]
+- e. de mettre en œuvre le Plan d’action global commun[^27], ou
+- f. de sauvegarder les intérêts de la Suisse.[^28]
 
-<sup>5</sup> Il accorde les dérogations prévues à l’al. 4 après consultation des services compétents du DFAE et du Département fédéral des finances et, le cas échéant, en conformité avec les résolutions pertinentes du Conseil de sécurité des Nations Unies.[^26]
+<sup>4bis</sup> Le SECO peut autoriser des dérogations aux interdictions prévues aux al. 1 et 2 visant les personnes physiques, entreprises et entités citées à l’annexe 6*a* pour permettre la réalisation d’activités humanitaires ou la fourniture d’une aide à la population civile en Iran.[^29]
+
+<sup>5</sup> Il accorde les dérogations prévues à l’al. 4 après consultation des services compétents du DFAE et du Département fédéral des finances et, le cas échéant, en conformité avec les résolutions pertinentes du Conseil de sécurité des Nations Unies.[^30]
 
 ###### Art. 8 Obligation de déclarer les valeurs patrimoniales gelées
 
@@ -185,13 +205,13 @@ Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des co
 
 ###### Art. 10 Interdiction de séjour et de transit
 
-<sup>1</sup> L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques citées aux annexes 5 et 6.
+<sup>1</sup> L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques citées aux annexes 5, 6 et 6*a*.[^31]
 
-<sup>2</sup> Le Secrétariat d’État aux migrations (SEM) peut accorder des dérogations en conformité avec les décisions du comité compétent du Conseil de sécurité des Nations Unies pour des personnes physiques visées à l’annexe 5.[^27]
+<sup>2</sup> Le Secrétariat d’État aux migrations (SEM) peut accorder des dérogations en conformité avec les décisions du comité compétent du Conseil de sécurité des Nations Unies pour des personnes physiques visées à l’annexe 5.[^32]
 
 <sup>3</sup>
 
-Il peut, pour des personnes physiques visées à l’annexe 6, accorder des dérogations:
+Il peut, pour des personnes physiques visées aux annexe 6 et 6*a*, accorder des dérogations:[^33]
 
 - a. s’il existe des motifs humanitaires avérés;
 - b. si la personne se déplace pour assister à des réunions d’organismes internationaux ou pour mener un dialogue politique concernant l’Iran, ou
@@ -199,7 +219,7 @@ Il peut, pour des personnes physiques visées à l’annexe 6, accorder des dér
 
 ###### Art. 11 Interdiction d’honorer certaines créances
 
-Il est interdit d’honorer les créances des personnes physiques, entreprises et entités suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance, par l’ordonnance du 19 janvier 2011 instituant des mesures à l’encontre de la République islamique d’Iran[^28] ou par l’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran[^29]:
+Il est interdit d’honorer les créances des personnes physiques, entreprises et entités suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance, par l’ordonnance du 19 janvier 2011 instituant des mesures à l’encontre de la République islamique d’Iran[^34] ou par l’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran[^35]:
 
 - a. les personnes ou entités iraniennes;
 - b. les personnes physiques, entreprises et entités citées aux annexes 5, 6 et 7;
@@ -211,7 +231,7 @@ Il est interdit d’honorer les créances des personnes physiques, entreprises e
 
 <sup>1</sup> Le SECO exécute les art. 2 à 9 et 11.
 
-<sup>2</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^30].
+<sup>2</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^36].
 
 <sup>3</sup> Le SEM exécute l’art. 10.
 
@@ -225,19 +245,23 @@ Il est interdit d’honorer les créances des personnes physiques, entreprises e
 
 <sup>3</sup> Le SECO poursuit et juge les infractions aux art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
-# Section 7 Reprise automatique de listes, publication et dispositions finales[^31]
+# Section 7 Reprise automatique de listes, publication et dispositions finales[^37]
 
-###### Art. 14[^32] Reprise automatique des listes des personnes physiques, entreprises et entités visées par les sanctions
+###### Art. 14[^38] Reprise automatique des listes des personnes physiques, entreprises et entités visées par les sanctions
 
 Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de sécurité des Nations Unies a établies ou actualisées (annexe 5) sont reprises automatiquement.
 
-###### Art. 14a[^33] Publication
+###### Art. 14a[^39] Publication
 
-Les inscriptions figurant aux annexes 5 à 7 ne sont publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
+Les inscriptions figurant aux annexes 5 à 7 sont publiées au Recueil officiel du droit fédéral (RO) et au Recueil systématique du droit fédéral (RS) uniquement sous la forme d’un renvoi.
 
 ###### Art. 15 Abrogation d’un autre acte
 
-L’ordonnance du 19 janvier 2011 instituant des mesures à l’encontre de la République islamique d’Iran[^34] est abrogée.
+L’ordonnance du 19 janvier 2011 instituant des mesures à l’encontre de la République islamique d’Iran[^40] est abrogée.
+
+###### Art. 15a[^41] Dispositions transitoires relatives à la modification du 29 septembre 2023
+
+Pour les biens et technologies visés à l’annexe 1*a*, les interdictions prévues à l’art. 2*a*, al. 1 à 3, ne s’appliquent pas jusqu’au 27 octobre 2023 aux obligations découlant d’un contrat conclu avant le 29 septembre 2023.
 
 ###### Art. 16 Entrée en vigueur
 
@@ -245,15 +269,72 @@ La présente ordonnance entre en vigueur le 17 janvier 2016 à 12 heures.
 
 Annexe 1
 
-(art. 2, al. 1)
+(art. 2, al. 1, 2 et 4)
 
-# Biens, technologies et logiciels visés par les interdictions prévues à l’art. 2
+# Biens, technologies et logiciels servant à des systèmes vecteurs visés par les interdictions prévues à l’art. 2
 
 ## Biens, technologies et logiciel
 
 - 1. Les systèmes complets de fusées et de véhicules aériens sans pilote, y compris leurs sous-systèmes complets.
-- 2 Les biens visés à l’annexe 2, partie 2, OCB[^35] avec numéros de liste portant les codes du régime de contrôle 101 à 199.
-- 3. Tous les autres biens pouvant être utilisés en relation avec des systèmes de fusées et de véhicules aériens sans pilote et qui sont visés à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^36].
+- 2 Les biens visés à l’annexe 2, partie 2, OCB[^42] avec numéros de liste portant les codes du régime de contrôle 101 à 199.
+- 3. Tous les autres biens pouvant être utilisés en relation avec des systèmes de fusées et de véhicules aériens sans pilote et qui sont visés à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^43].
+
+Annexe 1a
+
+(art. 2*a*, al. 1 à 4)
+
+# Biens et technologie visés par les interdictions prévues à l’art 2a
+
+## A. Catégorie 1 – Véhicules aériens sans pilote
+
+| Code SH | Description |
+|---|---|
+| 8806.91 | Véhicules aériens sans pilote, autres que ceux conçus pour le transport de passagers, autres que ceux conçus uniquement pour être téléguidés, d’un poids maximal au décollage n’excédant pas 250 g |
+| 8806.92 | Véhicules aériens sans pilote, autres que ceux conçus pour le transport de passagers, autres que ceux conçus uniquement pour être téléguidés, d’un poids maximal au décollage excédant 250 g mais n’excédant pas 7 kg |
+| 8806.93 | Véhicules aériens sans pilote, autres que ceux conçus pour le transport de passagers, autres que ceux conçus uniquement pour être téléguidés, d’un poids maximal au décollage excédant 7 kg mais n’excédant pas 25 kg |
+| 8806.94 | Véhicules aériens sans pilote, autres que ceux conçus pour le transport de passagers, autres que ceux conçus uniquement pour être téléguidés, d’un poids maximal au décollage excédant 25 kg mais n’excédant pas 150 kg |
+| 8806.99 | Véhicules aériens sans pilote, autres que ceux conçus pour le transport de passagers, autres que ceux conçus uniquement pour être téléguidés, d’un poids maximal au décollage excédant 150 kg |
+
+## B. Catégorie 2 – Éléments de propulsion et de navigation
+
+| Code SH | Description |
+|---|---|
+| ex 8411.11 | Turboréacteurs destinés aux aéronefs, d’une poussée n’excédant pas 25 kN |
+| ex 8411.12 | Turboréacteurs destinés aux aéronefs, d’une poussée excédant 25 kN |
+| ex 8411.21 | Turbopropulseurs destinés aux aéronefs, d’une puissance n’excédant pas 1100 kW |
+| ex 8411.22 | Turbopropulseurs destinés aux aéronefs, d’une puissance excédant 1100 kW |
+| ex 8411.91 | Parties spécialement conçues pour turboréacteurs ou turbopropulseurs destinés aux aéronefs |
+| 8407.10 | Moteurs à piston alternatif ou rotatif, à allumage par étincelles (moteurs à explosion) pour l’aviation |
+| 8409.10 | Parties reconnaissables comme étant exclusivement ou principalement destinées aux moteurs à piston pour l’aviation |
+| ex 8408.90 | Moteurs à piston, à allumage par compression pour aéronefs |
+| ex 9014.20 | Systèmes de navigation à inertie, unités de mesure inertielles (IMU), accéléromètres ou gyroscopes |
+| ex 8526.10 | Radars pour véhicules aériens sans pilote et leurs composants spécialement conçus |
+| ex 8529.90 | Radars pour véhicules aériens sans pilote et leurs composants spécialement conçus |
+| ex 8526.91 | Appareils de radionavigation pour aéronefs et leurs composants spécialement conçus |
+| ex 8529.90 | Appareils de radionavigation pour aéronefs et leurs composants spécialement conçus |
+| ex 8807.30 | Contrôle de vol pour véhicule aérien sans pilote (UAV) |
+| ex 8807.30 | Télécommande pour les véhicules aériens sans pilote (UAV) |
+
+## C. Catégorie 3 – Composants et dispositifs électroniques
+
+| Code SH | Description |
+|---|---|
+| ex 8542.31 | Circuits intégrés, comme suit: Réseau programmable de portes (FPGA), microcontrôleur, microprocesseur, dispositif de traitement des signaux, analyseur de signaux |
+| ex 8542.39 | Circuits intégrés, comme suit: Réseau programmable de portes (FPGA), microcontrôleur, microprocesseur, dispositif de traitement des signaux, analyseur de signaux |
+| ex 8542.33 | Amplificateur «MMIC» |
+| ex 8548.00 | Filtre «RF» ou filtre à interférence électromagnétique (EMI) adapté aux aéronefs |
+| 8525.83 | Appareils à vision nocturne |
+| ex 8525.89 | Caméras (visibles ou thermiques) spécialement conçues pour les véhicules aériens sans pilote |
+| ex 9006.30 | Caméras pour photographie aérienne |
+| ex 9025.80 | Capteurs thermiques pour caméras équipant des UAV |
+| ex 9027.50 | Capteurs thermiques pour caméras équipant des UAV |
+
+## D. Catégorie 4 – Autres biens
+
+- 1. Équipements de «système de navigation par satellite», y compris les antennes adaptées à la réception des signaux GNSS
+- 2. Laser pour la mesure des distances aéroporté
+- 3. Systèmes LIDAR
+- 4. Technologies, conçues ou spécifiquement adaptées au test, au développement ou à la production des équipements énumérés ci-dessus
 
 Annexe 2
 
@@ -263,8 +344,8 @@ Annexe 2
 
 ## A. Biens, technologies et logiciels
 
-- 1. Matières nucléaires visées à l’art. 1 de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire[^37].
-- 2. Biens, technologies et logiciels visés à l’annexe 2, partie 1, OCB[^38].
+- 1. Matières nucléaires visées à l’art. 1 de l’ordonnance du 10 décembre 2004 sur l’énergie nucléaire[^44].
+- 2. Biens, technologies et logiciels visés à l’annexe 2, partie 1, OCB[^45].
 - 3. Biens, technologies et logiciels visés à l’annexe 2 OCB avec numéros de liste portant les codes du régime de contrôle 201 à 299.
 
 ## B. Autres biens
@@ -384,7 +465,7 @@ Annexe 3
 
 # Biens susceptibles d’être utilisés à des fins de répression interne
 
-- 1 Bombes et grenades autres que celles citées dans l’annexe 1 OMG[^39] et dans l’annexe 3 OCB[^40].
+- 1 Bombes et grenades autres que celles citées dans l’annexe 1 OMG[^46] et dans l’annexe 3 OCB[^47].
 - 2
   Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie, comme suit:
   - 2.1 véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à des fins anti-émeutes;
@@ -487,11 +568,11 @@ Annexe 5
 
 (art. 7, al. 1, 10, al. 1 et 2, 11, let. b, 14 et 14*a*)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^41]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^48]
 
 **Remarque**
 
-1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies[^42].
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies[^49].
 
 2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies.
 
@@ -499,55 +580,69 @@ Annexe 6
 
 (art. 7, al. 1, 10, al. 1 et 3, et 11, let. b)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^43]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^50]
+
+Annexe 6a
+
+(art. 7, al. 1, 10, al. 1 et 3, et 11, let. b)
+
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^51]
 
 Annexe 7
 
 (art. 7, al. 1, et 11, let. b)
 
-# Personnes physiques visées par les sanctions financières[^44]
+# Personnes physiques visées par les sanctions financières[^52]
 
 [^1]: RS 946.231
 [^2]: Erratum du 25 août 2020 (RO 2020 3607).
-[^3]: Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015) du Conseil de sécurité des Nations Unies. La résolution 2231 (2015) du Conseil de sécurité des Nations Unies peut être consultée à l’adresse suivante: www.un.org/securitycouncil/fr > Documents > Résolutions.
-[^4]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
-[^5]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^6]: RS 946.202.1
-[^7]: Les directives du GFN sont accessibles en ligne à l’adresse: www.nuclearsuppliersgroup.org/fr > Directives.
-[^8]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2016, en vigueur depuis le 18 mai 2016 (RO 2016 1479).
-[^9]: Introduit par le ch. I de l’O du 18 mai 2016, en vigueur depuis le 18 mai 2016 (RO 2016 1479).
+[^3]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 29 sept. 2023 à 18 heures (RO 2023 555).
+[^4]: Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015) du Conseil de sécurité des Nations Unies. La résolution 2231 (2015) du Conseil de sécurité des Nations Unies peut être consultée à l’adresse suivante: www.un.org/securitycouncil/fr > Documents > Résolutions.
+[^5]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^6]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^7]: RS 946.202.1
+[^8]: Les directives du GFN sont accessibles en ligne à l’adresse: www.nuclearsuppliersgroup.org/fr > Directives.
+[^9]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2016, en vigueur depuis le 18 mai 2016 (RO 2016 1479).
 [^10]: Introduit par le ch. I de l’O du 18 mai 2016, en vigueur depuis le 18 mai 2016 (RO 2016 1479).
-[^11]: La résolution du Conseil de sécurité des Nations Unies peut être consultée à l’adresse suivante: www.un.org/securitycouncil/fr > Documents > Résolutions.
-[^12]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^11]: Introduit par le ch. I de l’O du 18 mai 2016, en vigueur depuis le 18 mai 2016 (RO 2016 1479).
+[^12]: La résolution du Conseil de sécurité des Nations Unies peut être consultée à l’adresse suivante: www.un.org/securitycouncil/fr > Documents > Résolutions.
 [^13]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
-[^14]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^15]: RS 946.202.1
-[^16]: RS 732.11
-[^17]: RS 946.202.1. Le texte de l’annexe 2 peut être consulté sur le site du SECO à l’adresse: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^18]: Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015) du Conseil de sécurité des Nations Unies. La résolution 2231 (2015) du Conseil de sécurité des Nations Unies peut être consultée à l’adresse suivante: www.un.org/securitycouncil/fr > Documents > Résolutions.
-[^19]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
-[^20]: La résolution du Conseil de sécurité des Nations Unies peut être consultée à l’adresse suivante: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
-[^21]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^14]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^15]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^16]: RS 946.202.1
+[^17]: RS 732.11
+[^18]: RS 946.202.1. Le texte de l’annexe 2 peut être consulté sur le site du SECO à l’adresse: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^19]: Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015) du Conseil de sécurité des Nations Unies. La résolution 2231 (2015) du Conseil de sécurité des Nations Unies peut être consultée à l’adresse suivante: www.un.org/securitycouncil/fr > Documents > Résolutions.
+[^20]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^21]: La résolution du Conseil de sécurité des Nations Unies peut être consultée à l’adresse suivante: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
 [^22]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
 [^23]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
-[^24]: Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015) du Conseil de sécurité des Nations Unies. La résolution 2231 (2015) du Conseil de sécurité des Nations Unies peut être consultée à l’adresse suivante: www.un.org/securitycouncil/fr > Documents > Résolutions.
+[^24]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 29 sept. 2023 à 18 heures (RO 2023 555).
 [^25]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
-[^26]: Introduit par le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
-[^27]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
-[^28]: [RO 2011 383; 2012 3869; 2013 255 ch. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697; 2015 1369, 2727, 2843]
-[^29]: [RO 2007 403; 2008 1821, 4101; 2010 2879, 3569]
-[^30]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^31]: Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^32]: Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^33]: Introduit par le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^34]: [RO 2011 383; 2012 3869; 2013 255 ch. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^35]: RS 946.202.1
-[^36]: RS 514.511
-[^37]: RS 732.11
-[^38]: RS 946.202.1
-[^39]: RS 514.511
-[^40]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^41]: Cette annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/435 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^42]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/securitycouncil/fr > 2231 (2015) > Liste établie en application de la résolution 2231 (2015).
-[^43]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/227 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^44]: Cette annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/435 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^26]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 29 sept. 2023 à 18 heures (RO 2023 555).
+[^27]: Le texte du Plan d’action global commun figure à l’annexe A de la résolution 2231 (2015) du Conseil de sécurité des Nations Unies. La résolution 2231 (2015) du Conseil de sécurité des Nations Unies peut être consultée à l’adresse suivante: www.un.org/securitycouncil/fr > Documents > Résolutions.
+[^28]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^29]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 29 sept. 2023 à 18 heures (RO 2023 555).
+[^30]: Introduit par le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 29 sept. 2023 à 18 heures (RO 2023 555).
+[^32]: Nouvelle teneur selon le ch. I 9 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 29 sept. 2023 à 18 heures (RO 2023 555).
+[^34]: [RO 2011 383; 2012 3869; 2013 255 ch. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697; 2015 1369, 2727, 2843]
+[^35]: [RO 2007 403; 2008 1821, 4101; 2010 2879, 3569]
+[^36]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^37]: Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^38]: Nouvelle teneur selon le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^39]: Introduit par le ch. I 12 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies (RO 2016 671). Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 29 sept. 2023 à 18 heures (RO 2023 555).
+[^40]: [RO 2011 383; 2012 3869; 2013 255 ch. I 15, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^41]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 29 sept. 2023 à 18 heures (RO 2023 555).
+[^42]: RS 946.202.1
+[^43]: RS 514.511
+[^44]: RS 732.11
+[^45]: RS 946.202.1
+[^46]: RS 514.511
+[^47]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^48]: Cette annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/435 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^49]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/securitycouncil/fr > 2231 (2015) > Liste établie en application de la résolution 2231 (2015).
+[^50]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/227 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^51]: Le contenu de la présente annexe est publié au RO et au RS uniquement sous la forme d’un renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/555 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^52]: Cette annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/435 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
