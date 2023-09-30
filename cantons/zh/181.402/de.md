@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.402"
 title: "Verordnung über das Pfarramt in der Landeskirche"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/230264/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23985"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ A. Grundlagen
 § 5. 1 Die Wahl von Pfarrerinnen und Pfarrern erfolgt auf die Amtsdauer
 Amtsdauer gemäss Art. 21 Abs. 1 KO oder für deren Rest.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 1
 
@@ -119,7 +119,7 @@ sofern eine Pfarrerin oder ein Pfarrer den Gemeindekonvent leitet.
 und Verfahren19
 nach den für die Kirchenpflege massgebenden Bestimmungen.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 3
 
@@ -198,7 +198,7 @@ Wahlzettel aufgeführte Personen und die Wiederholung des gleichen
 Namens sind ungültig. Die vorgeschlagene Person ist gewählt, wenn sie
 mehr Ja-Stimmen als Nein-Stimmen erhalten hat.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 5
 
@@ -286,7 +286,7 @@ Pfarrer zusammen mit der Aufteilung der Stellenprozente mindestens
 sechs Monate vor Ablauf der Amtsdauer als Wahlvorschlag. Sie weist
 auf das Verfahren gemäss § 13 Abs. 3 des Kirchengesetzes4 hin.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 7
 
@@ -381,7 +381,7 @@ Kirchgemeindeversammlung oder des Kirchgemeindeparlaments
 im Umfang der zugeteilten Stellenprozente,
 b. im Übrigen im Rahmen der Anstellungsverfügung.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 9
 
@@ -467,7 +467,7 @@ b. bezüglich der einzelnen Bewerberinnen und Bewerber Abgabe einer
 Empfehlung zuhanden des Kirchenrates hinsichtlich der zu erfüllenden Zulassungsvoraussetzungen gemäss §§ 33 und 34, der Inhalte des Kolloquiums und des Zeitpunkts der Anmeldung zum
 Kolloquium,
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 11
 
@@ -551,7 +551,7 @@ die der Evangelisch-reformierten Kirche Schweiz21, der Gemeinschaft Evangelische
 c. von Bewerberinnen und Bewerbern gemäss § 31 lit. a und b die
 Bestätigung des Studienabschlusses in Theologie an der Universität Basel, Bern oder Zürich oder an einer universitären Hochschule, die Bestätigung über die Zulassung zum Pfarramt in einer
 Kirche gemäss lit. b und die Ordinationsurkunde,
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 13
 
@@ -634,7 +634,7 @@ auf die persönlichen und beruflichen Verhältnisse der Bewerberinnen
 und Bewerber auf zwei Termine aufteilen. Zwischen diesen liegen in
 der Regel mindestens ein und nicht mehr als sechs Monate.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 15
 
@@ -718,7 +718,7 @@ in Europa (GEKE) oder der Weltgemeinschaft Reformierter Kirchen
 dination die Wahlfähigkeit gemäss Art. 128 lit. b KO und stellt das
 Wahlfähigkeitszeugnis aus.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 17
 
@@ -775,10 +775,10 @@ KO ist die Zahl der Mitglieder der Kirchgemeinden massgebend, wie sie
 die Erhebung der Wohnbevölkerung gemäss § 15 der Verordnung zum
 Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden5 am 31. Dezember des Jahres ausweist, das dem Zuteilungsbeschluss
 des Kirchenrates vorangeht.
-3 Kirchgemeinden, die sich zwischen dem Zeitpunkt gemäss Abs. 2
-und dem Beginn der nächsten Amtsdauer der Pfarrerinnen und Pfarrer
-zusammenschliessen, werden die Pfarrstellenprozente gemäss Art. 117
-Abs. 1 und 2 KO entsprechend dem Anspruch jeder am Zusammenschluss beteiligten Kirchgemeinde im Zeitpunkt gemäss Abs. 2 zugeteilt.
+3 Für Kirchgemeinden, die sich zwischen dem Zeitpunkt gemäss
+Abs. 2 und dem Beginn der neuen Amtsdauer der Pfarrerinnen und
+Pfarrer zusammenschliessen, werden die Stellenprozente gemäss Art. 117
+Abs. 1 und 2 KO6 je für die einzelnen Kirchgemeinden und für die zusammengeschlossene Kirchgemeinde berechnet. Die Zuteilung der Stellenprozente erfolgt nach der für die Kirchgemeinde günstigeren Berechnung.23
 4 Der Kirchenrat beschliesst über die Zuteilung der Stellenprozente
 gemäss Art. 117 Abs. 1 und 2 KO spätestens ein Jahr vor Beginn der
 Amtsdauer gemäss Art. 21 Abs. 1 KO.
@@ -796,7 +796,7 @@ notwendig ist.
 2 Der Kirchenrat umschreibt die Voraussetzungen gemäss Abs. 1 in
 geeigneter Weise näher.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 19
 
@@ -891,7 +891,7 @@ b. die Arbeitsteilung im Pfarramt gemäss Art. 115 Abs. 2 KO.
 a. die im Pfarramt über höchstens 100 Stellenprozent verfügen und
 b. in denen zwei Personen, die als Ehegatten, eingetragene Partnerinnen oder Partner oder in faktischer Lebensgemeinschaft zusammenleben, die der Kirchgemeinde gemäss Art. 117 KO zugeteilten Stellenprozente übernehmen.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 21
 
@@ -976,7 +976,7 @@ pro Woche,
 b. bei einem Stellenpensum von weniger als 50% bis zu einem Halbtag
 pro zwei Wochen.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 23
 
@@ -1068,7 +1068,7 @@ Verhinderung von Vizedekaninnen und Vizedekanen wegen Inanspruchnahme durch ihr 
 2 Im Übrigen trägt die Kirchgemeinde, die eine Einzelvertretung in
 Anspruch nimmt, die Kosten dieser Einzelvertretung.15
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 25
 
@@ -1149,7 +1149,7 @@ B. Stellvertreterinnen und Stellvertreter
 Stellvertreter gemäss Art. 121 Abs. 1 KO tätig sind, werden in die Lohnklasse 16 gemäss Anhang 3 VVO PVO eingereiht, soweit nicht gemäss
 § 90 die Voraussetzungen für die Einreihung in die Lohnklasse 17 erfüllt sind.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 27
 
@@ -1232,7 +1232,7 @@ die Arbeitsteilung im Pfarramt gemäss Art. 115 Abs. 2 KO, die Interessen
 der Kirchgemeinde sowie die persönlichen und familiären Verhältnisse
 der Pfarrerinnen und Pfarrer.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 29
 
@@ -1317,7 +1317,7 @@ in der Pfarrwohnung der Kirchgemeinde wohnt, in der sie oder er
 als Stellvertreterin oder Stellvertreter gemäss Art. 121 Abs. 1 lit. a
 KO tätig ist.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 31
 
@@ -1410,7 +1410,7 @@ erkennbar waren, spätestens ein Jahr nach der Rückgabe mit.
 § 106. 1 Die Kirchenpflege erstellt bei der Übergabe des Pfarr- Schlüssel
 hauses oder der Pfarrwohnung ein Schlüsselverzeichnis.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 33
 
@@ -1512,7 +1512,7 @@ Kosten für elektrische Energie und Gas,
 Kabelempfangsgebühren,
 Kosten des Gemeinwesens für Schneeräumung sowie für die Reinigung privater Zugangsstrassen und -wege,
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 35
 
@@ -1598,7 +1598,7 @@ und Jalousien sowie Balkone und Terrassen.
 2 Pfarrerinnen und Pfarrer haben die zum Pfarrhaus oder zur Pfarrwohnung gehörenden Bepflanzungen auf Sitzplätzen, Balkonen und
 Terrassen so zu pflegen, dass ein übermässiger Pflanzenwuchs verhindert wird.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 37
 
@@ -1694,7 +1694,7 @@ c. im privaten Teil des Gartens und der Umgebung.
 3 Die Kirchenpflege kann mit den Pfarrerinnen und Pfarrern durch
 schriftliche Vereinbarung eine abweichende Regelung treffen.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 39
 
@@ -1785,7 +1785,7 @@ ben:
 Rechts
 a. Verordnung über die Neuwahl von Pfarrern vom 1. Dezember 1976,
 b. Satzungen für Kolloquien vom 18. August 1982,
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 41
 
@@ -1864,7 +1864,7 @@ festgesetzt wurde, können binnen sechs Monaten ab dem Inkrafttreten
 dieser Änderung der Verordnung über das Pfarramt in der Landeskirche die Überprüfung ihres Anfangslohns gemäss §§ 81–84 verlangen.
 Sie legen die hierfür nötigen Nachweise vor.
 
-1. 1. 22 - 115
+1. 10. 23 - 122
 
 43
 
@@ -1928,6 +1928,8 @@ seit 1. Juli 2019.
 seit 1. Januar 2022.
 22 Aufgehoben durch B vom 14. Juli 2021 (OS 76, 355; ABl 2021-07-16). In Kraft
 seit 1. Januar 2022.
-1. 1. 22 - 115
+23 Fassung gemäss B vom 7. Juni 2023 (OS 78, 313; ABl 2023-06-16). In Kraft seit
+1. Oktober 2023.
+1. 10. 23 - 122
 
 45
