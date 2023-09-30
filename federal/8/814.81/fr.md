@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20230601-fr-xml-16.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20231001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réduction des risques liés à l’utilisation <br>de subs
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)
 
-du 18 mai 2005 (État le 1<sup>er</sup> juin 2023)
+du 18 mai 2005 (État le 1<sup>er</sup> octobre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1623,30 +1623,9 @@ Annexe 1.10
 
 <sup>2</sup> …
 
-## 4 Disposition transitoire de la modification du 23 décembre 2021
+## 4 Disposition transitoire de la modification du 5 septembre 2023
 
-Les substances suivantes, qui, en vertu du règlement (UE) n<sup>o</sup> 2021/2204<sup>[^76]</sup> sont désormais mentionnées à l’annexe XVII, appendices 1 à 6, du règlement UE-REACH, ainsi que les substances et préparations qui en contiennent peuvent être remises au grand public jusqu’aux dates suivantes:
-
-- a.
-  jusqu’au 1<sup>er</sup> mars 2022: les substances suivantes:
-  - – Fibres de carbure de silicium (diamètre < 3μm, longueur > 5μm et rapport de longueur ≥ 3:1) (CAS 409-21-2 ou CAS 308076-74-6)
-  - – N-(Hydroxyméthyl)glycinate de sodium [formaldéhyde libéré par le <br> N-(hydroxyméthyl)glycinate de sodium] (CAS 70161-44-3)
-  - – Méthylolacrylamide (CAS 924-42-5)
-  - – Éther diglycidylique du résorcinol (CAS 101-90-6)
-  - – Butanone-oxime (CAS 96-29-7)
-  - – Dibenzo[def,p]chrysène; dibenzo[a,l]pyrène (CAS 191-30-0),
-  - – Tris(2-méthoxyéthoxy)vinylsilane (CAS 1067-53-4)
-  - – Dilaurate de dibutylétain (CAS 3648-18-8) et Dérivés stannane, <br> dioctyl-, bis(coco acyloxy) (CAS 91648-39-4)
-  - – Ipconazole (ISO) (CAS 125225-28-7, CAS 115850-69-6, CAS 115937-89-8)
-  - – Tétraglyme (CAS 143-24-8)
-  - – 2-(4-tert-Butylbenzyl)propionaldéhyde (CAS 80-54-6)
-  - – Phtalate de diisooctyle (CAS 27554-26-3)
-  - – Acrylate de 2-méthoxyéthyle (CAS 3121-61-7)
-  - – Pyrithione zincique (CAS 13463-41-7)
-  - – Fluorochloridone (ISO) (CAS 61213-25-0)
-  - – Peroxyde de bis(α,α-diméthylbenzyle) (CAS 80-43-3)
-  - – Dichlorodioctylstannane (CAS 3542-36-7);
-- b. jusqu’au 17 décembre 2022: toutes les substances non couvertes par la let. a.
+Les substances qui, en vertu du règlement (UE) n<sup>o</sup> 2023/1132[^76], sont désormais mentionnées à l’annexe XVII, appendices 1 à 6, du règlement UE-REACH, ainsi que les substances et préparations qui en contiennent peuvent être remises au grand public jusqu’au 30 novembre 2023.
 
 Annexe 1.11
 
@@ -4801,11 +4780,11 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^69]: Directive 2007/46/CE du Parlement européen et du Conseil du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules (directive-cadre), JO L 263 du 9.10.2007, p. 1; modifiée en dernier lieu par le règlement (UE) 2017/1347, JO L 192 du 24.7.2017, p. 1.
 [^70]: En vigueur depuis le 1er juin 2021 (RO 2019 1495).
 [^71]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^72]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) no 2021/2204, JO L 446 du 14.12.2021, p. 34.
-[^73]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement délégué (UE) no 2021/849, JO L 188 du 28.5.2021, p. 27.
+[^72]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) no 2023/1132, JO L 149 du 9.6.2023, p. 49.
+[^73]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement délégué (UE) no 2023/1435, JO L 176 du 11.7.2023, p. 6.
 [^74]: Voir la note relative au ch. 1, al. 1.
 [^75]: RS 817.02
-[^76]: Règlement (UE) no 2021/2204 du 14.12.2021, JO L 446 du 14.12.2021, p. 34.
+[^76]: Règlement (UE) no 2023/1132 du 8 juin 2023 modifiant le règlement (CE) no 1907/2006 du Parlement européen et du Conseil en ce qui concerne les substances cancérogènes, mutagènes ou toxiques pour la reproduction faisant l’objet de restrictions, version du JO L 149 du 9.6.2023, p. 49.
 [^77]: Directive 1999/45/CE du Parlement européen et du Conseil du 31 mai 1999 concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses, JO L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par le R (CE) no 1272/2008, JO L 353 du 31.12.2008, p. 1. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être consultés à l’adresse http://eur-lex.europa.eu.
 [^78]: R (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le R (CE) no 1907/2006 (JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le R (UE) no 618/2012, JO L 179 du 11.7.2012, p. 3.
 [^79]: Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1, modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009 p. 6.
