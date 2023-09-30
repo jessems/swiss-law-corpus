@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.172"
 title: "Personalreglement der Psychiatrischen Universitätsklinik Zürich"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223716/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34137"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ b. die Genehmigung von Richtlinien der Geschäftsleitung betreffend
 die Anstellung von Personal mittels öffentlich-rechtlichen oder privatrechtlichen Vertrags,
 c. die Anstellung von Personal des Spitalrates,
 d. die Ernennung der Mitglieder der Geschäftsleitung,
-1. 1. 23 - 119
+1. 10. 23 - 122
 
 1
 
@@ -58,11 +58,14 @@ von Gesamtarbeitsverträgen für Personal der Psychiatrischen Universitätsklini
 g. den Abschluss und die Änderung von sowie den Beitritt zu Gesamtarbeitsverträgen,
 h. weitere Aufgaben gemäss diesem Reglement.
 2 Er ist zuständig zur Festlegung:
+8
+a. des Umfangs von zusätzlichen Mitteln für die Lohnentwicklung gemäss § 12,
 b. der Entschädigung von Nacht- und Wochenendarbeit sowie von
 Pikett- und Präsenzdienst gemäss § 15,
 c. des Prämienanteils des Personals an einer allfälligen Krankentaggeldversicherung gemäss § 16,
 d. der Beiträge an die Verpflegung und die Abonnemente des öffentlichen Verkehrs für Mitarbeitende, die an mehreren Standorten tätig
 sind,
+e.9
 f. von Sozialplänen gemäss § 27 PG.
 b. Geschäftsleitung
 
@@ -83,14 +86,15 @@ Ausschüsse des Spitalrates delegieren,
 b einzelne Geschäfte aus seinem Zuständigkeitsbereich an ihm nachgeordnete Stellen oder einzelne Personen delegieren.
 2 Die Geschäftsleitung kann Teilaufgaben gemäss Personalreglement
 an einzelne Geschäftsleitungsmitglieder sowie an ihr nachgeordnete Stellen oder einzelne Personen delegieren.
-3 Vorbehalten bleiben die dem Spitalrat und der Geschäftsleitung
-vom Gesetz übertragenen Aufgaben.
 
 2
 
 PR-PUK
 
 813.172
+
+3 Vorbehalten bleiben die dem Spitalrat und der Geschäftsleitung
+vom Gesetz übertragenen Aufgaben.
 
 B. Arbeitsverhältnis
 § 6. 1 Öffentlich-rechtliche Arbeitsverhältnisse mit dem Personal Begründung
@@ -104,6 +108,7 @@ PUKG durch einen privatrechtlichen Vertrag begründet wird.
 Möglichkeit der Kündigung begründet.
 2 Befristete Arbeitsverhältnisse sind zulässig:
 a. im Rahmen von § 13 Abs. 2 PG,
+b.8 für Stellen, die der Aus-, Fort- und Weiterbildung sowie der Forschung dienen, insbesondere Assistenzarzt- und Oberarztstellen,
 c. bei Anstellungen, bei denen der Lohn durch Drittmittel finanziert
 wird,
 d. bei Anstellungen zur Nachwuchsförderung oder zur Bearbeitung
@@ -116,16 +121,17 @@ Jahre ist möglich. Bei Assistenzärztinnen und -ärzten gelten diese Einschrän
 5 Befristete Arbeitsverhältnisse können von jeder Partei gemäss den
 für unbefristete Anstellungsverhältnisse geltenden Bestimmungen gekündigt werden. Im gegenseitigen Einvernehmen kann auf eine Kündigungsmöglichkeit verzichtet werden.
 6 Wird ein befristetes Arbeitsverhältnis weitergeführt, gilt es als unbefristet.
-7 Ist eine Mitarbeiterin am Ende eines befristeten Anstellungsverhältnisses schwanger oder im Mutterschaftsurlaub, verlängert sich das
-Anstellungsverhältnis bis zum Ende des Mutterschaftsurlaubs.
 
-1. 1. 23 - 119
+1. 10. 23 - 122
 
 3
 
 813.172
 
 PR-PUK
+
+7 Ist eine Mitarbeiterin am Ende eines befristeten Anstellungsverhältnisses schwanger oder im Mutterschaftsurlaub, verlängert sich das
+Anstellungsverhältnis bis zum Ende des Mutterschaftsurlaubs.
 
 Sachlich
 zureichende
@@ -171,7 +177,6 @@ a. Festsetzung
 
 § 11. 1 Die Einreihung der Stellen der Psychiatrischen Universitätsklinik richtet sich nach den Grundsätzen und dem Lohnsystem des kantonalen Personalrechts. Die Lohnfestsetzung im Einzelfall erfolgt durch
 die Anstellungsbehörde.
-2 Die Vergütung des ärztlichen Kaders richtet sich nach den Vorgaben gemäss § 18 PUKG.
 
 4
 
@@ -179,9 +184,14 @@ PR-PUK
 
 813.172
 
+2 Die Vergütung des ärztlichen Kaders richtet sich nach den Vorgaben gemäss § 18 PUKG.
 3 Personal, das gleichzeitig in einem Arbeitsverhältnis zur Psychiatrischen Universitätsklinik und zur Universität Zürich steht, hat in der
 Regel einen Lohnanspruch nur gegenüber der Universität.
 
+§ 12.8 1 Der Spitalrat entscheidet auf Antrag der Geschäftsleitung b. Entwicklung
+über die jährliche Lohnentwicklung und den Teuerungsausgleich.
+2 Er kann für einzelne Personalgruppen unterschiedliche Lohnentwicklungen vorsehen.
+3 Die Lohnentwicklung orientiert sich am Arbeitsmarkt im Gesundheitswesen und berücksichtigt die finanzielle Situation der Psychiatrischen Universitätsklinik.
 § 13. 1 Die Vergütung der Mitglieder der Geschäftsleitung und des c. variabler
 mit öffentlich-rechtlichem Vertrag angestellten Personals kann einen Vergütungsbestandteil
 variablen Bestandteil enthalten.
@@ -201,23 +211,27 @@ dem Lohnsystem des Kantons Zürich festgelegt.
 höchstens 1 Mio. Franken pro Jahr. Sie umfasst insbesondere allfällige
 Entschädigungen Dritter und Einnahmen, die mit Gutachten, Zeugnissen und Berichten für Patientinnen und Patienten oder Dritte erzielt
 werden.
-4 Der Grundlohn wird in der Regel bei der BVK Personalvorsorge
-des Kantons Zürich versichert. Die übrigen Vergütungsbestandteile können bei anderen Vorsorgeeinrichtungen versichert werden. Die Versicherung der Vergütung der Oberärztinnen und Oberärzte richtet sich nach
-§ 19 Abs. 2 PUKG.
-5 Der Spitalrat erlässt ein Vergütungsreglement.
-§ 15. 1 Der Spitalrat regelt die Entschädigung für Nacht- und Wo- Nacht- und
-chenendarbeit gemäss § 132 der Vollzugsverordnung zum Personalgesetz WochenendPikettvom 19. Mai 1999 (VVO)4 sowie für Pikett- und Präsenzdienst gemäss arbeit,
-und Präsenz§ 133 VVO.
-dienst
-2 Die Entschädigung entspricht mindestens dem kantonalen Ansatz.
 
-1. 1. 23 - 119
+1. 10. 23 - 122
 
 5
 
 813.172
 
 PR-PUK
+
+4 Der Grundlohn wird in der Regel bei der BVK Personalvorsorge
+des Kantons Zürich versichert. Die übrigen Vergütungsbestandteile können bei anderen Vorsorgeeinrichtungen versichert werden. Die Versicherung der Vergütung der Oberärztinnen und Oberärzte richtet sich nach
+§ 19 Abs. 2 PUKG.
+5 Der Spitalrat erlässt ein Vergütungsreglement.
+
+Nacht- und
+Wochenendarbeit, Pikettund Präsenzdienst
+
+§ 15. 1 Der Spitalrat regelt die Entschädigung für Nacht- und Wochenendarbeit gemäss § 132 der Vollzugsverordnung zum Personalgesetz
+vom 19. Mai 1999 (VVO)4 sowie für Pikett- und Präsenzdienst gemäss
+§ 133 VVO.
+2 Die Entschädigung entspricht mindestens dem kantonalen Ansatz.
 
 Versicherungen
 
@@ -240,31 +254,28 @@ Diskriminierung wegen Geschlecht, Religion, Ethnie, Nationalität, sexueller Ori
 bis hin zur Kündigung führen können. Die strafrechtliche Verfolgung
 bleibt vorbehalten.
 
-D. Nebenbeschäftigungen und öffentliche Ämter
-Begriffe
-
-§ 18. 1 Als Nebenbeschäftigung gilt jede Ausübung einer selbstständigen oder unselbstständigen Tätigkeit neben der Anstellung an der
-Psychiatrischen Universitätsklinik, insbesondere Beratungstätigkeiten,
-Lehrverpflichtungen oder die Wahrnehmung von Organfunktionen bei
-Dritten.
-2 Als öffentliches Amt gilt die Mitgliedschaft in einem Parlament
-oder einer Exekutive, die Tätigkeit an einem Gericht oder in einer Kommission der Eidgenossenschaft, eines Kantons, einer Gemeinde, einer
-Kirchgemeinde oder einer anderen Körperschaft des öffentlichen Rechts.
-
-Nebenbeschäftigungen
-a. Zulässigkeit
-
-§ 19. 1 Nebenbeschäftigungen sind nur zulässig, wenn
-a. die Aufgabenerfüllung der oder des Angestellten nicht beeinträchtigt wird,
-b. die Tätigkeit mit der Stellung der oder des Angestellten an der Psychiatrischen Universitätsklinik vereinbar ist,
-c. die Interessen der Psychiatrischen Universitätsklinik, insbesondere
-ihre Interessen als Arbeitgeberin, nicht beeinträchtigt werden,
 6
 
 PR-PUK
 
 813.172
 
+D. Nebenbeschäftigungen und öffentliche Ämter
+§ 18. 1 Als Nebenbeschäftigung gilt jede Ausübung einer selbst- Begriffe
+ständigen oder unselbstständigen Tätigkeit neben der Anstellung an der
+Psychiatrischen Universitätsklinik, insbesondere Beratungstätigkeiten,
+Lehrverpflichtungen oder die Wahrnehmung von Organfunktionen bei
+Dritten.
+2 Als öffentliches Amt gilt die Mitgliedschaft in einem Parlament
+oder einer Exekutive, die Tätigkeit an einem Gericht oder in einer Kommission der Eidgenossenschaft, eines Kantons, einer Gemeinde, einer
+Kirchgemeinde oder einer anderen Körperschaft des öffentlichen Rechts.
+§ 19. 1 Nebenbeschäftigungen sind nur zulässig, wenn
+Nebena. die Aufgabenerfüllung der oder des Angestellten nicht beeinträch- beschäftigungen
+a. Zulässigkeit
+tigt wird,
+b. die Tätigkeit mit der Stellung der oder des Angestellten an der Psychiatrischen Universitätsklinik vereinbar ist,
+c. die Interessen der Psychiatrischen Universitätsklinik, insbesondere
+ihre Interessen als Arbeitgeberin, nicht beeinträchtigt werden,
 d. die Psychiatrische Universitätsklinik nicht konkurrenziert wird,
 e. nicht der Eindruck erweckt wird, es handle sich um eine Leistung
 der Psychiatrischen Universitätsklinik,
@@ -281,21 +292,8 @@ von sich aus das Einholen einer Bewilligung verlangen.
 § 22. 1 Professorinnen und Professoren, die auch von der Univer- d. Professoren
 sität Zürich angestellt sind, informieren die Geschäftsleitung über ihre der Universität
 Nebenbeschäftigungen.
-2 Beanspruchen sie Infrastruktur oder Personal der Psychiatrischen
-Universitätsklinik, holen sie eine Bewilligung der Geschäftsleitung ein.
-Im Übrigen sind sie vom Bewilligungserfordernis entbunden, soweit die
-Nebenbeschäftigungen von der Universität bewilligt worden sind.
-3 Die Geschäftsleitung kann die Bewilligungen gemäss § 57 der Personalverordnung der Universität Zürich vom 29. November 20146 einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
-4 Sie kann die Abgeltung der Infrastruktur- und Personalkosten verlangen. In Absprache mit der Universität kann sie einen Teil der erzielten Nebeneinkünfte als Abgabe einfordern und Bewilligungen nach
-Abs. 2 unter Auflagen erteilen.
-§ 23. Die Ausübung öffentlicher Ämter richtet sich nach dem Per- Öffentliche
-Ämter
-sonalgesetz.
-§ 24. 1 Die Geschäftsleitung erlässt Ausführungsbestimmungen Ausführungsüber die Nebenbeschäftigungen und die Tätigkeit im Rahmen öffent- bestimmungen
-licher Ämter. Sie regelt dabei insbesondere das Verfahren, die Auflagen,
-die Abgeltungen und die Abgaben.
 
-1. 1. 23 - 119
+1. 10. 23 - 122
 
 7
 
@@ -303,6 +301,24 @@ die Abgeltungen und die Abgaben.
 
 PR-PUK
 
+2 Beanspruchen sie Infrastruktur oder Personal der Psychiatrischen
+Universitätsklinik, holen sie eine Bewilligung der Geschäftsleitung ein.
+Im Übrigen sind sie vom Bewilligungserfordernis entbunden, soweit die
+Nebenbeschäftigungen von der Universität bewilligt worden sind.
+3 Die Geschäftsleitung kann die Bewilligungen gemäss § 57 der Personalverordnung der Universität Zürich vom 29. November 20146 einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
+4 Sie kann die Abgeltung der Infrastruktur- und Personalkosten verlangen. In Absprache mit der Universität kann sie einen Teil der erzielten Nebeneinkünfte als Abgabe einfordern und Bewilligungen nach
+Abs. 2 unter Auflagen erteilen.
+
+Öffentliche
+Ämter
+
+§ 23. Die Ausübung öffentlicher Ämter richtet sich nach dem Personalgesetz.
+
+Ausführungsbestimmungen
+
+§ 24. 1 Die Geschäftsleitung erlässt Ausführungsbestimmungen
+über die Nebenbeschäftigungen und die Tätigkeit im Rahmen öffentlicher Ämter. Sie regelt dabei insbesondere das Verfahren, die Auflagen,
+die Abgeltungen und die Abgaben.
 2 Sie achtet auf eine weitgehende Harmonisierung mit den Vorschriften der Universität Zürich. Sie kann mit den zuständigen Organen der
 Universität ein gemeinsames Reglement erlassen.
 
@@ -324,27 +340,21 @@ Vergütung. Das Obligationenrecht gilt sinngemäss.
 3 Für Erfindungen im Bereich der universitären Forschung und Lehre
 gelten die Bestimmungen der Verordnung über die Forschung und Lehre
 der Universität im Gesundheitsbereich vom 16. April 20035.
-
-Urheberrechtlich geschützte
-Werke
-
-§ 27. 1 Die Verwertungsrechte an einem urheberrechtlich geschützten Werk, das in Ausübung der dienstlichen Tätigkeit geschaffen wurde,
-stehen der Psychiatrischen Universitätsklinik zu, soweit keine anderslautenden Vereinbarungen getroffen wurden.
-2 Die Geschäftsleitung kann den Angestellten die Verwertung überlassen. Angestellte, denen die Verwertung eines urheberrechtlich geschützten Werkes von erheblicher wirtschaftlicher oder technischer Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene
-Vergütung. Das Obligationenrecht gilt sinngemäss.
-
-Weitere
-Arbeitsergebnisse
-
-§ 28. 1 Vorbehältlich §§ 26 und 27 stehen sämtliche in Ausübung
-der dienstlichen Tätigkeit geschaffenen Ergebnisse, insbesondere Protokolle, Skizzen, Laborbücher und Produkte, im Eigentum der Psychiatrischen Universitätsklinik.
-2 Vorbehalten sind anderslautende vertragliche Vereinbarungen.
-
 8
 
 PR-PUK
 
 813.172
+
+§ 27. 1 Die Verwertungsrechte an einem urheberrechtlich geschütz- Urheberrechtten Werk, das in Ausübung der dienstlichen Tätigkeit geschaffen wurde, lich geschützte
+stehen der Psychiatrischen Universitätsklinik zu, soweit keine anders- Werke
+lautenden Vereinbarungen getroffen wurden.
+2 Die Geschäftsleitung kann den Angestellten die Verwertung überlassen. Angestellte, denen die Verwertung eines urheberrechtlich geschützten Werkes von erheblicher wirtschaftlicher oder technischer Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene
+Vergütung. Das Obligationenrecht gilt sinngemäss.
+§ 28. 1 Vorbehältlich §§ 26 und 27 stehen sämtliche in Ausübung Weitere
+der dienstlichen Tätigkeit geschaffenen Ergebnisse, insbesondere Proto- Arbeitskolle, Skizzen, Laborbücher und Produkte, im Eigentum der Psychia- ergebnisse
+trischen Universitätsklinik.
+2 Vorbehalten sind anderslautende vertragliche Vereinbarungen.
 
 F. Übergangsbestimmung
 § 29. Die Geschäftsleitung passt Bewilligungen, Auflagen und Bestehende
@@ -361,6 +371,9 @@ OS 77, 589; Begründung siehe ABl 2022-04-08. Vom Regierungsrat am 1. Juni
 5 LS 415.16.
 6 LS 415.21.
 7 LS 813.17.
-1. 1. 23 - 119
+8 Inkrafttreten: 1. Oktober 2023 (OS 78, 378; ABl 2023-09-01).
+9 Aufgehoben durch Urteil des Verwaltungsgerichts vom 2. März 2023 (AN.
+2022.00007).
+1. 10. 23 - 122
 
 9
