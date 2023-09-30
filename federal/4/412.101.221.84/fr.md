@@ -4,16 +4,18 @@ sr: "412.101.221.84"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/658"
 title: "Ordonnance du SEFRI du 23 août 2012 sur la formation professionnelle initiale de conductrice de véhicules lourds/conducteur de véhicules lourds avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/658/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-2012-658-20210501-fr-xml-2.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/658/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2012-658-20231001-fr-xml-4.xml"
 format: "akn"
 ---
 
 412.101.221.84
 
-Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de conductrice de véhicules lourds/conducteur de véhicules lourds avec certificat fédéral de capacité (CFC)[^1]*
+Ordonnance du SEFRI
 
-du 23 août 2012 (Etat le 1<sup>er</sup> mai 2021)
+sur la formation professionnelle initiale <br>de conductrice de véhicules lourds/conducteur de véhicules lourds avec certificat fédéral de capacité (CFC)[^1]*
+
+du 23 août 2012 (État le 1<sup>er</sup> octobre 2023)
 
 | 73304 | Conductrice de véhicules lourds CFC/ Conducteur de véhicules lourds CFC Strassentransportfachfrau EFZ/ Strassentransportfachmann EFZ Autista di veicoli pesanti AFC |
 |---|---|
@@ -159,7 +161,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>2</sup> ...[^8]
 
-<sup>3</sup> Les courses d’apprentissage sont régies par les art. 15 de la loi fédérale du 19 décembre 1958 sur la circulation routière[^9] et 150, al. 6, de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^10].[^11]
+<sup>3</sup> Les courses d’apprentissage sont régies par l’art. 15 de la loi fédérale du 19 décembre 1958 sur la circulation routière[^9] et par les art. 6, al. 2 et 2<sup>ter</sup>, et 17, al. 5, de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^10].[^11]
 
 <sup>4</sup> Les coûts des leçons de conduite et du premier examen de conduite de toutes les catégories sont à la charge de l’entreprise formatrice.
 
@@ -352,7 +354,7 @@ b. le programme d’enseignement professionnel du 17 septembre 2003 pour les con
 [^8]: Abrogé par le ch. I de l’O du SEFRI du 26 mars 2021, avec effet au 1er mai 2021 (RO 2021 179).
 [^9]: RS 741.01
 [^10]: RS 741.51
-[^11]: Nouvelle teneur selon le ch.I de l’O du 26 mars 2021, en vigueur depuis le 1er mai 2021 (RO 2021 179).
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 10 août 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 471).
 [^12]: RS 741.621
 [^13]: RS 0.741.621
 [^14]: RS 412.101.241

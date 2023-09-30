@@ -4,8 +4,8 @@ sr: "412.101.221.84"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/658"
 title: "Verordnung des SBFI vom 23. August 2012 über die berufliche Grundbildung Strassentransportfachfrau/Strassentransportfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/658/20210501/de/xml/fedlex-data-admin-ch-eli-cc-2012-658-20210501-de-xml-2.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/658/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2012-658-20231001-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung <br>Strassentransportfachfrau/Strassentransportfachmann <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 23. August 2012 (Stand am 1. Mai 2021)
+vom 23. August 2012 (Stand am 1. Oktober 2023)
 
 | 73304 | Strassentransportfachfrau EFZ/ Strassentransportfachmann EFZ Conductrice de véhicules lourds CFC/ Conducteur de véhicules lourds CFC Autista di veicoli pesanti AFC |
 |---|---|
@@ -22,7 +22,7 @@ Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
 gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
-verordnet:*[^4]*
+verordnet:[^4]
 
 # 1. Abschnitt: Gegenstand und Dauer
 
@@ -157,9 +157,9 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 
 <sup>1</sup> Der Lehrbetrieb ist für den Fahrunterricht der Lernenden verantwortlich.
 
-<sup>2</sup> ...[^7]
+<sup>2</sup> …[^7]
 
-<sup>3</sup> Lernfahrten richten sich nach Artikel 15 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^8] und Artikel 150 Absatz 6 der Verkehrszulassungsverordnung vom 27. Oktober 1976[^9].[^10]
+<sup>3</sup> Lernfahrten richten sich nach Artikel 15 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^8] sowie nach den Artikeln 6 Absätze 2 und 2<sup>ter</sup> sowie 17 Absatz 5 Buchstabe c der Verkehrszulassungsverordnung vom 27. Oktober 1976[^9].[^10]
 
 <sup>4</sup> Die Kosten für den Fahrunterricht sowie die erste Führerprüfung jeder Kategorie übernimmt der Lehrbetrieb.
 
@@ -350,7 +350,7 @@ Es werden aufgehoben:
 [^7]: Aufgehoben durch Ziff. I der V des SBFI vom 26. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 179).
 [^8]: SR 741.01
 [^9]: SR 741.51
-[^10]: Fassung gemäss Ziff. I der V des SBFI vom 26. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 179).
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 10. Aug. 2023, in Kraft seit 1. Okt. 2023 (AS 2023 471).
 [^11]: SR 741.621
 [^12]: SR 0.741.621
 [^13]: SR 412.101.241
