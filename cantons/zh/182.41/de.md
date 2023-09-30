@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.41"
 title: "Anstellungsordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231410/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23961"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Handicap wahr,
 – schaffen die notwendigen Instrumente zur Verwirklichung der Personalpolitik.
 Die staatskirchenrechtlichen und innerkirchlichen Organe entscheiden und handeln einvernehmlich.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 1
 
@@ -122,16 +122,28 @@ Anstellung verweigern oder ein bestehendes Arbeitsverhältnis auflösen.
 2 Bei einer Verurteilung zu einem Verbrechen oder Vergehen gegen
 die sexuelle Integrität von Kindern, Jugendlichen oder abhängigen Personen darf die Anstellung nicht erfolgen. Bestehende Arbeitsverhältnisse müssen beendet werden.
 3 Für die Auflösung bestehender Arbeitsverhältnisse bei einer Verurteilung wegen eines Verbrechens oder Vergehens gelten §§ 14 ff. sinngemäss.
-§ 9. Übt eine Angestellte bzw. ein Angestellter mehr als eine Mehrere
-Funktion aus, so ist für jede Funktion eine separate Anstellungsverfü- Funktionen
-gung zu erlassen.
-1. 7. 23 - 121
+
+1. 1. 24 - 123
 
 3
 
 182.41
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
+
+Richtlinien zur
+strukturellen
+Prävention
+von Machtmissbrauch
+
+§ 8 c.15 1 Die Angestellten sind dem Verhaltenskodex zum Umgang mit Macht im Bistum Chur zur Prävention von spirituellem Missbrauch und sexueller Ausbeutung verpflichtet.
+2 Der Synodalrat erlässt ein Reglement zur Umsetzung des Verhaltenskodex.
+
+Mehrere
+Funktionen
+
+§ 9. Übt eine Angestellte bzw. ein Angestellter mehr als eine
+Funktion aus, so ist für jede Funktion eine separate Anstellungsverfügung zu erlassen.
 
 2.2 Dauer
 Im Allgemeinen
@@ -167,37 +179,36 @@ Lohnes für die Dauer der Kündigungsfrist sowie im Rahmen der Zumutbarkeit ande
 2 In begründeten Fällen kann die oder der Angestellte von der
 Arbeit freigestellt werden.
 
-2.4 Beendigung
-Beendigungsgründe
-
-a.
-b.
-c.
-d.
-e.
-f.
-
 4
 
+Anstellungsordnung der Römisch-katholischen Körperschaft
+
+182.41
+
+2.4 Beendigung
 § 14. 1 Das Arbeitsverhältnis endet durch:13
+Beendigungsgründe
 Kündigung,
 fristlose Auflösung aus wichtigen Gründen gemäss § 18,
 Beendigung im gegenseitigen Einvernehmen gemäss § 19,
 Beendigung infolge Invalidität gemäss § 20,
 vorzeitiger Altersrücktritt gemäss § 20 a,
 Erreichen der Altersgrenze gemäss § 20 b Abs. 1 und 3,
-
-Anstellungsordnung der Römisch-katholischen Körperschaft
-
-182.41
-
-g. Verzicht auf Wiederwahl oder Nichtwiederwahl bei Ablauf der Amtsdauer gemäss § 20 c,
+Verzicht auf Wiederwahl oder Nichtwiederwahl bei Ablauf der Amtsdauer gemäss § 20 c,
 h. Ablauf einer befristeten Anstellung gemäss § 21,
 i. Tod.
 2 Der sachlich begründete Entzug der kirchlichen Ernennung oder
 der Missio canonica hat, sofern diese für die Anstellung erforderlich
 sind und vor dem Entzug eine Anhörung durch den Bischof oder seinen Personalverantwortlichen stattfand (rechtliches Gehör), zwingend
 die Kündigung des Arbeitsverhältnisses zur Folge.
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
 § 15. 1 Die Fristen für die Kündigung des Arbeitsverhältnisses Kündigungsfristen und
 nach Ablauf der Probezeit betragen:
 Kündigungsa. im ersten Dienstjahr einen Monat,
@@ -216,19 +227,23 @@ Bestimmungen des Obligationenrechts4.
 4 Erweist sich die Kündigung als missbräuchlich oder sachlich nicht
 gerechtfertigt und wird der oder die Angestellte nicht wieder eingestellt, so bemisst sich die Entschädigung nach den Bestimmungen des
 Obligationenrechts4 über die missbräuchliche Kündigung.
-5 Vor dem Erlass einer Kündigung ist der oder die Betroffene anzuhören.
-§ 17. 1 Tatbestand und Rechtsfolgen der Kündigung zur Unzeit Kündigung
-zur Unzeit
-richten sich nach den Bestimmungen des Obligationenrechts4.
-2 Eine fortgesetzte Kündigungsfrist verlängert sich bis zum nächstfolgenden Monatsende.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 5
 
 182.41
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
+
+5 Vor dem Erlass einer Kündigung ist der oder die Betroffene anzuhören.
+
+Kündigung
+zur Unzeit
+
+§ 17. 1 Tatbestand und Rechtsfolgen der Kündigung zur Unzeit
+richten sich nach den Bestimmungen des Obligationenrechts4.
+2 Eine fortgesetzte Kündigungsfrist verlängert sich bis zum nächstfolgenden Monatsende.
 
 Fristlose
 Auflösung
@@ -278,22 +293,19 @@ erstellen.
 3 Das Arbeitsverhältnis eines Priesters endet am Ende des Monats,
 in dem er das 70. Altersjahr vollendet, ohne Kündigung. Wird er weiterbeschäftigt, müssen eine neue, befristete Anstellungsverfügung und ein
 neues Pflichtenheft erstellt werden.
-
-Verzicht auf
-Wiederwahl
-oder Nichtwiederwahl
-bei Ablauf der
-Amtsdauer
-
-§ 20 c.12 1 Das Arbeitsverhältnis der auf Amtsdauer gewählten Pfarrer und Pfarreibeauftragten endet mit dem Tag des Ablaufs der Amtsdauer (30. Juni) ohne Kündigung.
-2 Werden sie für eine weitere Amtsdauer gewählt, ist eine neue Anstellungsverfügung zu erstellen.
-
 6
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
 
 182.41
 
+§ 20 c.12 1 Das Arbeitsverhältnis der auf Amtsdauer gewählten Pfar- Verzicht auf
+rer und Pfarreibeauftragten endet mit dem Tag des Ablaufs der Amts- Wiederwahl
+oder Nichtdauer (30. Juni) ohne Kündigung.
+wiederwahl
+2 Werden sie für eine weitere Amtsdauer gewählt, ist eine neue An- bei Ablauf der
+Amtsdauer
+stellungsverfügung zu erstellen.
 § 21. 1 Befristete Arbeitsverhältnisse enden ohne vorherige An- Ablauf der
 befristeten
 kündigung.
@@ -326,13 +338,8 @@ Lohnklassen 1–25 gemäss Anhang fest.
 wie folgt:
 1. Für jede Besoldungsklasse bestehen ein Minimum, ein erstes und
 ein zweites Maximum. Das erste Maximum beträgt 128% des Minimums, das zweite 146%.
-2. In jeder Klasse bestehen 16 Erfahrungsstufen von je 1,75% des
-Minimums bis zum ersten Maximum und 12 Leistungsstufen von je
-1,5% des Minimums bis zum zweiten Maximum.
-3. Dem Minimum der Besoldungsklassen sind zwei Anlaufstufen von
-je 1,75% des Minimums vorangestellt.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 7
 
@@ -340,6 +347,11 @@ je 1,75% des Minimums vorangestellt.
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
 
+2. In jeder Klasse bestehen 16 Erfahrungsstufen von je 1,75% des
+Minimums bis zum ersten Maximum und 12 Leistungsstufen von je
+1,5% des Minimums bis zum zweiten Maximum.
+3. Dem Minimum der Besoldungsklassen sind zwei Anlaufstufen von
+je 1,75% des Minimums vorangestellt.
 Umschreibung
 der Richtpositionen und Einreihungsplan
 
@@ -391,28 +403,24 @@ Kinderzulagen
 werden Kinderzulagen nach den jeweils gültigen Bestimmungen des
 kantonalen Gesetzes und den dazugehörenden Vollziehungsverordnungen ausgerichtet.
 
-Familienzulage
-
-§ 34. 1 Angestellte haben Anspruch auf eine Familienzulage pro
-Kind, sofern sie nach den Bestimmungen über die Kinderzulagen zum
-Bezug von Kinderzulagen bei der Arbeitgeberin berechtigt sind.
-2 Die Höhe der Familienzulage beträgt bei einer Vollzeitstelle
-Fr. 150 pro Kind. Bei Teilzeitangestellten reduziert sich die Höhe der
-Familienzulage anteilmässig.
-
 8
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
 
 182.41
 
+§ 34. 1 Angestellte haben Anspruch auf eine Familienzulage pro Familienzulage
+Kind, sofern sie nach den Bestimmungen über die Kinderzulagen zum
+Bezug von Kinderzulagen bei der Arbeitgeberin berechtigt sind.
+2 Die Höhe der Familienzulage beträgt bei einer Vollzeitstelle
+Fr. 150 pro Kind. Bei Teilzeitangestellten reduziert sich die Höhe der
+Familienzulage anteilmässig.
 3 Bezüglich der Dauer der Ausrichtung der Familienzulage, deren
 Ausrichtung an Kinder im Ausland sowie weiterer Einzelfragen sind
 die jeweils gültigen Bestimmungen des kantonalen Gesetzes über die
 Kinderzulagen und die dazugehörenden Vollziehungsverordnungen
 sinngemäss anwendbar.
 4 Familienzulagen gelten nicht als Kinderzulagen im Sinne des kantonalen Gesetzes über Kinderzulagen.
-
 § 35. 1 Nach 10-, 20-, 25-, 30- und 40-jähriger Tätigkeit im Dienste Dienstaltersvon Körperschaft, Kirchgemeinden oder kirchlichen Institutionen im geschenk
 Kanton Zürich erhalten die Angestellten ein Dienstaltersgeschenk.
 2 Bei unterschiedlichem Beschäftigungsgrad richtet sich die Höhe
@@ -435,20 +443,22 @@ ihre Leistung und ihr Verhalten Auskunft gibt.
 auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu
 beschränken.
 
-3.2 Pflichten
-§ 39. Die Angestellten haben sich rechtmässig zu verhalten, die Grundsatz
-Anliegen der Menschen in ihrem Tätigkeitsbereich ernst zu nehmen,
-die ihnen übertragenen Aufgaben persönlich, sorgfältig, gewissenhaft
-und wirtschaftlich auszuführen und die Interessen der Arbeitgeberin
-bzw. des Arbeitgebers in guten Treuen zu wahren.
-
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 9
 
 182.41
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
+
+3.2 Pflichten
+Grundsatz
+
+§ 39. Die Angestellten haben sich rechtmässig zu verhalten, die
+Anliegen der Menschen in ihrem Tätigkeitsbereich ernst zu nehmen,
+die ihnen übertragenen Aufgaben persönlich, sorgfältig, gewissenhaft
+und wirtschaftlich auszuführen und die Interessen der Arbeitgeberin
+bzw. des Arbeitgebers in guten Treuen zu wahren.
 
 Verschwiegenheitspflicht
 
@@ -480,19 +490,17 @@ versprechen lassen.
 Wert.
 3 Besteht Zweifel, ob eine Spende zugunsten von kirchlichen Institutionen oder ein geringfügiges Höflichkeitsgeschenk die Unabhängigkeit von Angestellten beeinträchtigen könnte, entscheidet die personalverantwortliche Stelle der Anstellungsbehörde über die Zulässigkeit der
 Annahme.
-
-Arbeitszeit
-
-§ 41. 1 Der Synodalrat regelt die Arbeitszeit und deren grundsätzliche Ausgestaltung.
-2 Die Angestellten können auch ausserhalb der ordentlichen Dienstzeit und über die vereinbarte Arbeitszeit hinaus in Anspruch genommen werden, wenn es der Dienst erfordert und soweit es zumutbar ist.
-3 Der Synodalrat regelt den Anspruch auf den Ausgleich oder die
-Vergütung von Überzeit, Nacht-, Sonntags- und Pikettdienst.
 10
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
 
 182.41
 
+§ 41. 1 Der Synodalrat regelt die Arbeitszeit und deren grundsätz- Arbeitszeit
+liche Ausgestaltung.
+2 Die Angestellten können auch ausserhalb der ordentlichen Dienstzeit und über die vereinbarte Arbeitszeit hinaus in Anspruch genommen werden, wenn es der Dienst erfordert und soweit es zumutbar ist.
+3 Der Synodalrat regelt den Anspruch auf den Ausgleich oder die
+Vergütung von Überzeit, Nacht-, Sonntags- und Pikettdienst.
 § 42. 1 Die Ausübung einer Nebenbeschäftigung ist nur zulässig, Nebenbeschäftiwenn sie die Aufgabenerfüllung nicht beeinträchtigt und mit der dienst- gung und
 Teilzeitarbeit
 lichen Stellung in der Kirche vereinbar ist.
@@ -522,7 +530,18 @@ montag, 1. Mai, Auffahrt, Pfingstmontag, 1. August, Weihnachten und
 Stephanstag sowie die ortsüblichen Ruhetage.
 2 Für die Vortage von Karfreitag, Auffahrt und Weihnachten legt
 die Arbeitgeberin den Arbeitsschluss fest.
-§ 47. 1 Den voll- und teilzeitbeschäftigten Angestellten steht im Ferien
+
+1. 1. 24 - 123
+
+11
+
+182.41
+
+Anstellungsordnung der Römisch-katholischen Körperschaft
+
+Ferien
+
+§ 47. 1 Den voll- und teilzeitbeschäftigten Angestellten steht im
 Kalenderjahr folgender Ferienanspruch zu:6
 bis und mit dem Kalenderjahr, in dem sie
 das 59. Altersjahr vollenden:
@@ -534,13 +553,6 @@ das 60. Altersjahr vollenden:
 3 Er regelt die Kürzung des Ferienanspruches bei Abwesenheiten
 infolge Krankheit, Unfall, Urlaub, Militär- und Zivilschutzdienst oder
 aus anderen Gründen.
-1. 7. 23 - 121
-
-11
-
-182.41
-
-Anstellungsordnung der Römisch-katholischen Körperschaft
 
 Urlaub
 
@@ -577,16 +589,17 @@ Unterstützungspflicht erfüllt, und auf 75%, wenn er bzw. sie ledig ist.
 2 Die Durchdiener-Rekrutenschule berechtigt höchstens bis zur
 Dauer der ordentlichen Rekrutenschule zur Lohnfortzahlung gemäss
 Abs. 1.
-3 Der Synodalrat bezeichnet die freiwilligen Dienstleistungen, welche zum Bezug von bezahltem Urlaub berechtigen.
-4 Die Erwerbsausfallentschädigung des Bundes fällt der Körperschaft, der Kirchgemeinde oder der anstellenden Institution zu, soweit
-der bzw. die Angestellte für diese Zeit besoldet wird.
-5 Die Dienstpflichtigen haben die unmittelbaren Vorgesetzten rechtzeitig über bevorstehende Dienste zu informieren.
 
 12
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
 
 182.41
+
+3 Der Synodalrat bezeichnet die freiwilligen Dienstleistungen, welche zum Bezug von bezahltem Urlaub berechtigen.
+4 Die Erwerbsausfallentschädigung des Bundes fällt der Körperschaft, der Kirchgemeinde oder der anstellenden Institution zu, soweit
+der bzw. die Angestellte für diese Zeit besoldet wird.
+5 Die Dienstpflichtigen haben die unmittelbaren Vorgesetzten rechtzeitig über bevorstehende Dienste zu informieren.
 
 5. Personalvorsorge
 § 52. Die Angestellten werden im Rahmen der gesetzlichen Be- Unfall
@@ -615,20 +628,25 @@ Folge einer ausserberuflich bewusst eingegangenen, besonderen Gefährdung ist.
 fortzahlung gemäss § 53, so ist der oder dem Angestellten mindestens Lohnfortzahlung und
 das volle Taggeld auszurichten.
 Taggeld
-§ 54. 1 Besteht nach Ablauf der Lohnfortzahlung gemäss § 53 Weiterführung
-begründete Aussicht, dass die oder der Angestellte in absehbarer Zeit der Lohnfortwieder arbeitsfähig wird, oder ist die Wiederaufnahme der Arbeit oder zahlung
-die Auflösung des Arbeitsverhältnisses wegen Invalidität noch ungewiss, kann die Anstellungsinstanz die Weiterausrichtung von höchstens
-75% des Lohnes bis zu einer gesamten Lohnfortzahlungsdauer von
-längstens zwei Jahren bewilligen.
-2 Beim Entscheid ist den Umständen des einzelnen Falles, wie Versicherungsleistungen und Anzahl der Dienstjahre, angemessen Rechnung zu tragen. Taggelder der obligatorischen Unfallversicherung werden angerechnet.
 
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 13
 
 182.41
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
+
+Weiterführung
+der Lohnfortzahlung
+
+§ 54. 1 Besteht nach Ablauf der Lohnfortzahlung gemäss § 53
+begründete Aussicht, dass die oder der Angestellte in absehbarer Zeit
+wieder arbeitsfähig wird, oder ist die Wiederaufnahme der Arbeit oder
+die Auflösung des Arbeitsverhältnisses wegen Invalidität noch ungewiss, kann die Anstellungsinstanz die Weiterausrichtung von höchstens
+75% des Lohnes bis zu einer gesamten Lohnfortzahlungsdauer von
+längstens zwei Jahren bewilligen.
+2 Beim Entscheid ist den Umständen des einzelnen Falles, wie Versicherungsleistungen und Anzahl der Dienstjahre, angemessen Rechnung zu tragen. Taggelder der obligatorischen Unfallversicherung werden angerechnet.
 
 Krankentaggeldversicherung
 
@@ -665,21 +683,20 @@ im Todesfall
 und die zwei folgenden Monate ab dem Todestag an die Hinterlassenen ausgerichtet. Als Hinterlassene gelten
 1. die Ehegattin bzw. der Ehegatte des bzw. der Verstorbenen,
 2. minderjährige Kinder und Kinder, die sich in der Ausbildung befinden, bis zum vollendeten 25. Altersjahr,
-3. die Eltern, Geschwister, die Lebenspartnerin, der Lebenspartner
-oder andere Personen, wenn sie von ihr bzw. ihm regelmässig
-unterstützt worden sind.
-
-6. Datenschutz
-Datenschutz
-
-§ 60. Der Datenschutz richtet sich nach dem übergeordneten
-Recht. Der Synodalrat erlässt Ausführungsbestimmungen.
 
 14
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
 
 182.41
+
+3. die Eltern, Geschwister, die Lebenspartnerin, der Lebenspartner
+oder andere Personen, wenn sie von ihr bzw. ihm regelmässig
+unterstützt worden sind.
+
+6. Datenschutz
+§ 60. Der Datenschutz richtet sich nach dem übergeordneten Datenschutz
+Recht. Der Synodalrat erlässt Ausführungsbestimmungen.
 
 7. Rechtsschutz
 § 61. 1 Meinungsverschiedenheiten zwischen Mitarbeiterinnen Meinungsbzw. Mitarbeitern und Vorgesetzten sollen in direktem Gespräch unter verschiedenheiten und
@@ -699,27 +716,34 @@ belehrung zu versehen.
 Arbeitsscheidet das Zivilgericht.
 verhältnisse
 
-§ 65.8 Soweit diese Anstellungsordnung nichts Abweichendes re- Rechtsmittel
+8
+
+§ 65. Soweit diese Anstellungsordnung nichts Abweichendes re- Rechtsmittel
 gelt, richtet sich das Verfahren des Weiterzugs von personalrechtlichen
 Entscheiden durch das Personal nach dem Verwaltungsrechtspflegegesetz2.
 
-8. Übergangs- und Schlussbestimmungen
-§ 66. 1 Für alle beim Inkrafttreten dieses Gesetzes bereits beste- Bei bestehenhenden Arbeitsverhältnisse gelten ab diesem Zeitpunkt die neue den ArbeitsAnstellungsordnung und ihre Ausführungserlasse. Soweit bisherige verhältnissen
-Anstellungsverhältnisse mit der neuen Anstellungsordnung nicht übereinstimmen, gehen deren Bestimmungen vor.
-2 Für Arbeitsverhältnisse, die beim Inkrafttreten des Personalgesetzes bereits gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
-§ 67. Für diejenigen Kirchgemeinden, welche die Anstellungs- Verbindlichkeit
-ordnung bisher noch nicht verbindlich erklärt haben, tritt die Verbind- der Anstellungsfür alle
-lichkeit dann ein, wenn die entsprechende gesetzliche Grundlage in ordnung
-KirchKraft tritt.
-gemeinden
-
-1. 7. 23 - 121
+1. 1. 24 - 123
 
 15
 
 182.41
 
 Anstellungsordnung der Römisch-katholischen Körperschaft
+
+8. Übergangs- und Schlussbestimmungen
+Bei bestehenden Arbeitsverhältnissen
+
+§ 66. 1 Für alle beim Inkrafttreten dieses Gesetzes bereits bestehenden Arbeitsverhältnisse gelten ab diesem Zeitpunkt die neue
+Anstellungsordnung und ihre Ausführungserlasse. Soweit bisherige
+Anstellungsverhältnisse mit der neuen Anstellungsordnung nicht übereinstimmen, gehen deren Bestimmungen vor.
+2 Für Arbeitsverhältnisse, die beim Inkrafttreten des Personalgesetzes bereits gekündigt, aber noch nicht aufgelöst sind, gilt bisheriges Recht.
+
+Verbindlichkeit
+der Anstellungsordnung für alle
+Kirchgemeinden
+
+§ 67. Für diejenigen Kirchgemeinden, welche die Anstellungsordnung bisher noch nicht verbindlich erklärt haben, tritt die Verbindlichkeit dann ein, wenn die entsprechende gesetzliche Grundlage in
+Kraft tritt.
 
 Erstmalige
 Überführung
@@ -748,7 +772,17 @@ LS 175.2.
 3 LS 182.22.
 4 SR 220.
 5 SR 832.20.
-6 Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft
+2
+
+16
+
+Anstellungsordnung der Römisch-katholischen Körperschaft
+
+182.41
+
+6
+
+Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft
 seit 1. Januar 2019.
 7 Eingefügt durch B vom 11. April 2019 (OS 74, 454; ABl 2019-05-03). In Kraft
 seit 1. September 2019.
@@ -765,13 +799,15 @@ seit 1. April 2023.
 Kraft seit 1. April 2023.
 14 Fassung gemäss B vom 1. Dezember 2022 (OS 78, 128 ABl 2022-12-16). In
 Kraft seit 1. August 2023.
-2
+15 Eingefügt durch B vom 22. Juni 2023 (OS 78, 421; ABl 2023-07-14). In Kraft
+seit 1. Oktober 2023.
+1. 1. 24 - 123
 
-16
-
-Anstellungsordnung der Römisch-katholischen Körperschaft
+17
 
 182.41
+
+Anstellungsordnung der Römisch-katholischen Körperschaft
 
 Anhang
 Beträge des Minimums sowie des 1. und 2. Maximums
@@ -985,6 +1021,4 @@ Minimum (AS 1)
 
 213 877
 
-1. 7. 23 - 121
-
-17
+18
