@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 short: "VBP"
 lang: "de"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20220901/de/xml/fedlex-data-admin-ch-eli-cc-2005-468-20220901-de-xml-7.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2005-468-20231001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Inverkehrbringen von und den Umgang <br>mit Biozidproduk
 
 (Biozidprodukteverordnung, VBP)
 
-vom 18. Mai 2005 (Stand am 1. September 2022)
+vom 18. Mai 2005 (Stand am 1. Oktober 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1938,8 +1938,8 @@ Produkte zur Desinfektion und Konservierung von Leichen oder Tierkadavern oder v
 [^47]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014 (AS 2014 2073).
 [^48]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 817).
 [^49]: Siehe Fussnote zu Art. 1b Abs. 3.
-[^50]: Fassung gemäss Ziff. I der V des BAG vom 23. Mai 2019, in Kraft seit 1. Juli 2019 (AS 2019 1927).
-[^51]: Delegierte Verordnung (EU) Nr. 1062/2014 der Kommission vom 4. August 2014 über das Arbeitsprogramm zur systematischen Prüfung aller in Biozidprodukten enthaltenen alten Wirkstoffe gemäss der Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates, ABl. L 294 vom 10.10.2014, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2019/227, ABl. 37 vom 8.2.2019, S. 1.
+[^50]: Fassung gemäss Ziff. I der V des BAG vom 5. Sept. 2023, in Kraft seit 1. Okt. 2023 (AS 2023 518).
+[^51]: Delegierte Verordnung (EU) Nr. 1062/2014 der Kommission vom 4. August 2014 über das Arbeitsprogramm zur systematischen Prüfung aller in Biozidprodukten enthaltenen alten Wirkstoffe gemäss der Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates, ABl. L 294 vom 10.10.2014, S. 1; zuletzt geändert durch delegierte Verordnung (EU) 2022/825, ABl. L 147 vom 30.5.2022, S. 3.
 [^52]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 817).
 [^53]: Siehe Fussnote zu Art. 1b Abs. 3.
 [^54]: Fassung gemäss Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 817).
@@ -2147,7 +2147,7 @@ Produkte zur Desinfektion und Konservierung von Leichen oder Tierkadavern oder v
 [^256]: Eingefügt durch Anhang Ziff. 1 der V vom 11. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 220).
 [^257]: SR 813.11
 [^258]: Der Inhalt der Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Biozidprodukteverordnung > Anhang 1. Sie gilt in der Fassung vom 1. September 2021.
-[^259]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Sein Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/445 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. Die Unionsliste der genehmigten Wirkstoffe gilt in der Fassung vom 1. Sept. 2022.
+[^259]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/518 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung durch Verweis eines Textteils. Die Unionsliste der genehmigten Wirkstoffe gilt in der Fassung vom 1. Oktober 2023.
 [^260]: Siehe Fussnote zu Art. 1b Abs. 3.
 [^261]: SR 814.600
 [^262]: SR 814.610

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordonnance du 18 mai 2005 concernant la mise sur le marché et l'utilisation des produits biocides (Ordonnance sur les produits biocides, OPBio)"
 short: "OPBio"
 lang: "fr"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-2005-468-20220901-fr-xml-7.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2005-468-20231001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la mise sur le marché et l’utilisation<br>des produi
 
 (Ordonnance sur les produits biocides, OPBio)
 
-du 18 mai 2005 (État le 1<sup>er</sup> septembre 2022)
+du 18 mai 2005 (État le 1<sup>er</sup> octobre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -53,7 +53,7 @@ La présente ordonnance ne s’applique pas:
 - c. au transport des produits biocides et des articles traités par voie routière, ferrée, navigable, aérienne, ou par conduite;
 - d. aux denrées alimentaires et aux aliments pour animaux utilisés comme répulsifs ou appâts;
 - e. aux produits biocides utilisés comme auxiliaires technologiques au sens de l’art. 3, al. 2, let. i, de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux (OSALA)[^7] et de l’art. 2, al. 1, ch. 23, de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)[^8];
-- f.[^9] ...
+- f.[^9] …
 
 <sup>4</sup> Les art. 42 et 45 s’appliquent aux produits biocides et aux articles traités qui sont importés puis réexportés après que seul leur étiquetage a été modifié.[^10]
 
@@ -249,7 +249,7 @@ On distingue les types d’autorisation suivants:
 | k.[^63] autorisation simplifée | 10 ans. |
 | l.[^64] autorisation de produits biocides identiques: | 1. – 10 ans pour des autorisations fondées sur une autorisation ordinaire A<sub>L</sub>– 5 ans pour des autorisations fondées sur une autorisation A<sub>L</sub> contenant une substance active dont la substitution est envisagée ou– 4 ans pour des autorisations fondées sur une autorisation A<sub>L</sub> contenant une substance active autorisée par l’art. 5, par. 2, du règlement (UE) n<sup>o</sup> 528/2012,2. 10 ans pour les produits biocides dont l’autorisation se fonde sur une reconnaissance ou une reconnaissance de l’Union,3. aussi longtemps que l’autorisation pour le produit de référence est valable, pour les produits biocides dont l’autorisation se fonde sur une autorisation A<sub>N</sub> ou A<sub>C</sub>. |
 
-<sup>2</sup> à <sup>4</sup>...[^65]
+<sup>2</sup> à <sup>4</sup>…[^65]
 
 <sup>5</sup> Lorsque l’autorisation du produit biocide a expiré, sa mise sur le marché, sa remise aux utilisateurs finaux et son emploi à titre professionnel ou commercial sont régis par l’art. 26*a*.[^66]
 
@@ -619,7 +619,7 @@ Les organes d’évaluation évaluent les dossiers dans leur domaine de compéte
 - c<sup>bis</sup>.[^120] pour les dossiers afférents aux autorisations A<sub>N</sub>: en vue de déterminer si la substance active est adaptée à l’utilisation et au type de produit demandés; une évaluation au sens de la let. d est effectuée en cas de risque accru ou dans d’autres cas justifiés;
 - d. pour les autres dossiers: conformément à l’état des connaissances techniques et scientifiques.[^121]
 
-<sup>2</sup> ...[^122]
+<sup>2</sup> …[^122]
 
 <sup>3</sup> Les organes d’évaluation procèdent à une évaluation comparative au sens de l’art. 11*g* pour les produits biocides contenant des substances actives dont la substitution est envisagée.
 
@@ -772,7 +772,7 @@ Il modifie une autorisation sur demande justifiée du titulaire. Ce faisant, il 
 
 <sup>1</sup> Les conditions prévues à l’art. 24, al. 1 et 2, s’appliquent par analogie à la révocation.[^129]
 
-<sup>2</sup> ...[^130]
+<sup>2</sup> …[^130]
 
 <sup>3</sup> En accord avec les organes d’évaluation, l’organe de réception des notifications peut révoquer une autorisation de commerce parallèle si l’autorisation du produit biocide est révoquée dans l’État d’origine pour des raisons de sécurité ou d’efficacité*.*
 
@@ -1121,7 +1121,7 @@ Au lieu de figurer sur l’étiquette, les indications visées aux al. 3, let. c
 - a. sur l’emballage, ou
 - b. dans une notice explicative jointe à l’emballage.[^185]
 
-<sup>6</sup> ...[^186]
+<sup>6</sup> …[^186]
 
 ###### Art. 38a[^187] Étiquetage de certains produits biocides classés comme dangereux
 
@@ -1179,7 +1179,7 @@ La documentation comprend au minimum:
 
 <sup>3</sup> Le produit biocide ne doit être employé que pour l’usage prévu. Seuls sont admis les appareils permettant un emploi correct et ciblé du produit biocide.
 
-<sup>4</sup> ...[^197]
+<sup>4</sup> …[^197]
 
 ###### Art. 41a[^198]
 
@@ -1448,7 +1448,7 @@ Annexe 2
 
 (art. 7, al. 1, 8, al. 1, 9, al. 1 et 3, 10, al. 1, 11, al. 2 et 3, 22,<br>31, al. 1, 62, al. 2, et 62*c*, al. 1)
 
-# Liste de l’Union des substances actives approuvées[^258]
+# Liste de l’Union des substances actives approuvées<sup>[^258]</sup>
 
 Annexe 3
 
@@ -1935,8 +1935,8 @@ Produits utilisés pour désinfecter et préserver la totalité ou certaines par
 [^47]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 15 juil. 2014 (RO 2014 2073).
 [^48]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 817).
 [^49]: Cf. note de bas de page relative à l’art. 1b, al. 3.
-[^50]: Nouvelle teneur selon le ch. I de l’O de l’OFSP du 23 mai 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1927).
-[^51]: Règlement délégué (UE) no 1062/2014 de la Commission du 4 août 2014 relatif au programme de travail pour l’examen systématique de toutes les substances actives existantes contenues dans les produits visés dans le règlement (UE) no 528/2012 du Parlement européen et du Conseil, JO L 294 du 10.10.2014, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2019/227, JO L 37 du 8.2.2019, p. 1.
+[^50]: Nouvelle teneur selon le ch. I de l’O de l’OFSP du 5 sept. 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 518).
+[^51]: Règlement délégué (UE) no 1062/2014 de la Commission du 4 août 2014 relatif au programme de travail pour l’examen systématique de toutes les substances actives existantes contenues dans les produits visés dans le règlement (UE) no 528/2012 du Parlement européen et du Conseil, JO L 294 du 10.10.2014, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2022/825, JO L 147 du 30.5.2022, p. 3.
 [^52]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 817).
 [^53]: Cf. note de bas de page relative à l’art. 1b, al. 3.
 [^54]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 817).
@@ -2143,7 +2143,7 @@ Produits utilisés pour désinfecter et préserver la totalité ou certaines par
 [^255]: Introduit par l’annexe ch. 1 de l’O du 11 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 220).
 [^256]: RS 813.11
 [^257]: Le contenu de la liste des substances actives qui se prêtent à la procédure simplifiée n’est pas publié dans le RO. La liste peut être consultée gratuitement sous www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits biocides > Annexe 1. La version en vigueur est celle du 1er septembre 2021.
-[^258]: Cette annexe n’est publiée ni au RO ni au RS. Le texte de l’annexe peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/445 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. La liste de l’Union des substances actives approuvées a effet dans la version du 1er sept. 2022.
+[^258]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/518 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. La liste de l’Union des substances actives approuvées a effet dans la version du 1er octobre 2023.
 [^259]: Cf. note de bas de page relative à l’art. 1b, al. 3.
 [^260]: RS 814.600
 [^261]: RS 814.610
