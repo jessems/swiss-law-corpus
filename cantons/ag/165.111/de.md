@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.111"
 title: "Personal- und Lohnverordnung"
 lang: "de"
-version: "2022-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/3249/show_as_json"
+version: "2023-10-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/3587/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1191"
 format: "lexwork"
 ---
@@ -15,15 +15,15 @@ Personal- und Lohnverordnung
 
 (PLV)
 
-Vom 25.09.2000 (Stand 01.08.2022)
+Vom 25.09.2000 (Stand 01.10.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 4 Abs. 1, 6, 15 Abs. 2, 23 Abs. 3, 25 Abs. 1 und 37 Abs. 5 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^1], die §§ 5 Abs. 4, 9 Abs. 1 und 3, 14 Abs. 2, 16 Abs. 3, 20 Abs. 1 und 2, 29 Abs. 2 sowie Anhang III Ziffer 1 Abs. 2 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999[^2] und auf § 5 Abs. 1 des Organisationsgesetzes vom 26. März 1985[^3], \*
+gestützt auf die §§ 4 Abs. 1, 6, 15 Abs. 2, 23 Abs. 3, 25 Abs. 1 und 37 Abs. 5 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^1], die §§ 5 Abs. 4, 9 Abs. 1 und 3, 14 Abs. 2, 16 Abs. 3, 20 Abs. 1 und 2, 29 Abs. 2 sowie Anhang III Ziffer 1 Abs. 2 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999[^2], auf § 5 Abs. 1 des Organisationsgesetzes vom 26. März 1985[^3] und § 3 Abs. 2 lit. c des Gesetzes über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau (Bevölkerungsschutz- und Zivilschutzgesetz Aargau, BZG-AG) vom 4. Juli 2006[^4], \*
 
 beschliesst:
 
-# 1. Geltungsbereich[^4]
+# 1. Geltungsbereich[^5]
 
 ###### § 1 Geltungsbereich
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>2</sup> Vorbehalten bleiben abweichende und ergänzende Regelungen in andern Erlassen.
 
-# 2. Anstellungsbehörden und Vorgesetzte[^5]
+# 2. Anstellungsbehörden und Vorgesetzte[^6]
 
 ###### § 2 Aufgaben und Kompetenzen der Anstellungsbehörden
 
@@ -84,7 +84,7 @@ beschliesst:
 
 <sup>1</sup> Das Büro des Grossen Rates nimmt für die Ratssekretärin oder den Ratssekretär die Funktionen der Anstellungsbehörde wahr.
 
-# 3. Begründung des Anstellungsverhältnisses[^6]
+# 3. Begründung des Anstellungsverhältnisses[^7]
 
 ###### § 7 Ausschreibung
 
@@ -170,7 +170,7 @@ beschliesst:
 
 ###### § 18 Auflösung infolge Arbeitsunfähigkeit durch Krankheit oder Unfall
 
-<sup>1</sup> Das Arbeitsverhältnis endet ohne Kündigung im Zeitpunkt der Ausrichtung einer vollen Invalidenrente gemäss den Bestimmungen des Bundesgesetzes über die Invalidenversicherung[^7].
+<sup>1</sup> Das Arbeitsverhältnis endet ohne Kündigung im Zeitpunkt der Ausrichtung einer vollen Invalidenrente gemäss den Bestimmungen des Bundesgesetzes über die Invalidenversicherung[^8].
 
 <sup>2</sup> Bei andauernder teilweiser Arbeitsunfähigkeit, spätestens aber im Zeitpunkt der Zusprechung einer Teilinvalidenrente klärt die Anstellungsbehörde die Möglichkeiten einer Umgestaltung des Anstellungsverhältnisses oder eines internen Stellenwechsels ab. \*
 
@@ -239,6 +239,12 @@ beschliesst:
 <sup>3</sup> Mit den Disziplinarmassnahmen kann eine angemessene Lohnkürzung verbunden werden.
 
 <sup>4</sup> Ist ein Disziplinarverfahren eingeleitet, kann in schwerwiegenden Fällen während dessen Dauer eine vorsorgliche Sistierung in der Amtstätigkeit angeordnet werden.
+
+###### § 26b \* Anordnung von Homeoffice
+
+<sup>1</sup> Der Regierungsrat kann bei schwerer Mangellage infolge vom Bundesrat beschlossener 'Kontingentierungen von Strom oder Gas' sowie 'Netzabschaltungen beim Strom' für Mitarbeitende, die ihre Arbeit unabhängig von ihrem üblichen Arbeitsplatz in der kantonalen Verwaltung erledigen können, Homeoffice anordnen.
+
+<sup>2</sup> Ist ein Arbeiten im Homeoffice einer Mitarbeiterin oder einem Mitarbeiter nicht zumutbar, weist die Anstellungsbehörde nach Möglichkeit einen Notarbeitsplatz zu.
 
 # 6. Arbeitszeit, Ferien, Urlaub
 
@@ -350,7 +356,7 @@ beschliesst:
 
 <sup>1</sup> Mindestens 14 Wochen des bezahlten Schwangerschafts- und Mutterschaftsurlaubes sind ab der Niederkunft zu beziehen.
 
-<sup>2</sup> Schiebt die Mitarbeiterin den Anspruch auf die Mutterschaftsentschädigung gemäss Art. 16c Abs. 2 EOG[^8] zufolge längeren Spitalaufenthaltes des Neugeborenen auf, wird der bezahlte Urlaub unterbrochen. Für die betreffende Zeit sind Überstunden zu kompensieren, Ferien zu beziehen, positive Gleitzeitsaldi abzubauen, oder es ist unbezahlter Urlaub zu beziehen.
+<sup>2</sup> Schiebt die Mitarbeiterin den Anspruch auf die Mutterschaftsentschädigung gemäss Art. 16c Abs. 2 EOG[^9] zufolge längeren Spitalaufenthaltes des Neugeborenen auf, wird der bezahlte Urlaub unterbrochen. Für die betreffende Zeit sind Überstunden zu kompensieren, Ferien zu beziehen, positive Gleitzeitsaldi abzubauen, oder es ist unbezahlter Urlaub zu beziehen.
 
 ###### § 34b \* Vaterschaftsurlaub
 
@@ -358,7 +364,7 @@ beschliesst:
 
 <sup>2</sup> Während dieses Urlaubs wird der bisherige Lohn bezahlt.
 
-# 7. Lohn[^9]
+# 7. Lohn[^10]
 
 ###### § 35 Festlegung des Lohns a) Anfangslohn
 
@@ -468,7 +474,7 @@ beschliesst:
 
 <sup>2</sup> Die Personalverantwortlichen sind im Rahmen der personalpolitischen und personalrechtlichen Vorschriften sowie der departementalen Regelungen zuständig für die Belange des Personalwesens.
 
-# 9. Rechtsschutz[^10]
+# 9. Rechtsschutz[^11]
 
 ###### § 48 Verfügungen und Entscheide vertraglicher Natur
 
@@ -495,9 +501,9 @@ beschliesst:
 
 ###### § 52 d) Entschädigung
 
-<sup>1</sup> Die Entschädigung der Präsidentin oder des Präsidenten der Schlichtungskommission richtet sich nach Anhang II zum Lohndekret[^11].
+<sup>1</sup> Die Entschädigung der Präsidentin oder des Präsidenten der Schlichtungskommission richtet sich nach Anhang II zum Lohndekret[^12].
 
-<sup>2</sup> Die Entschädigung der übrigen Mitglieder der Schlichtungskommission richtet sich nach den für die Bezirksgerichte geltenden Ansätzen gemäss Dekret über die Entschädigung der nebenamtlichen Richterinnen und Richter vom 21. September 2010[^12]. \*
+<sup>2</sup> Die Entschädigung der übrigen Mitglieder der Schlichtungskommission richtet sich nach den für die Bezirksgerichte geltenden Ansätzen gemäss Dekret über die Entschädigung der nebenamtlichen Richterinnen und Richter vom 21. September 2010[^13]. \*
 
 ###### § 53 e) Besetzung
 
@@ -534,16 +540,16 @@ beschliesst:
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) die Verordnung zum Dekret über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 19. Juni 1972[^13];
-- b) die Verordnung über das Dienstverhältnis und die Besoldungen der Angestellten in staatlichen Anstalten (Angestelltenverordnung) vom 12. Januar 1972[^14];
-- c) die Verordnung über das Dienstverhältnis und die Besoldung der Aushilfen vom 7. März 1969[^15];
-- d) \* die Verordnung über das Dienstverhältnis und die Besoldung der Handwerker, Chauffeure und Arbeiter sowie der Strassenwärter des Baudepartementes (Personalverordnung Regiebetriebe) vom 5. März 1973[^16], mit Ausnahme von § 11 Einleitungssatz und Ziff. 1 sowie § 13 Abs. 4;
-- e) die Verordnung über das Dienstverhältnis und die Besoldungen der Abwarte in den staatlichen Gebäuden vom 18. Dezember 1969[^17];
-- f) die Verordnung über das Dienstverhältnis der Staatsförster, Forstwarte und Waldarbeiter der Staatsforstverwaltung (Forstpersonalverordnung) vom 13. Januar 1975[^18].
+- a) die Verordnung zum Dekret über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 19. Juni 1972[^14];
+- b) die Verordnung über das Dienstverhältnis und die Besoldungen der Angestellten in staatlichen Anstalten (Angestelltenverordnung) vom 12. Januar 1972[^15];
+- c) die Verordnung über das Dienstverhältnis und die Besoldung der Aushilfen vom 7. März 1969[^16];
+- d) \* die Verordnung über das Dienstverhältnis und die Besoldung der Handwerker, Chauffeure und Arbeiter sowie der Strassenwärter des Baudepartementes (Personalverordnung Regiebetriebe) vom 5. März 1973[^17], mit Ausnahme von § 11 Einleitungssatz und Ziff. 1 sowie § 13 Abs. 4;
+- e) die Verordnung über das Dienstverhältnis und die Besoldungen der Abwarte in den staatlichen Gebäuden vom 18. Dezember 1969[^18];
+- f) die Verordnung über das Dienstverhältnis der Staatsförster, Forstwarte und Waldarbeiter der Staatsforstverwaltung (Forstpersonalverordnung) vom 13. Januar 1975[^19].
 
 ###### § 58 Änderung geltenden Rechts
 
-<sup>1</sup> Die Vollziehungsverordnung zum Bundesgesetz über die Gleichstellung von Frau und Mann vom 3. Juli 1996[^19] wird wie folgt geändert:[^20]
+<sup>1</sup> Die Vollziehungsverordnung zum Bundesgesetz über die Gleichstellung von Frau und Mann vom 3. Juli 1996[^20] wird wie folgt geändert:[^21]
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -555,7 +561,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. April 2001 in Kraft.
 
-<sup>2</sup> Die Bestimmungen des I., II., III., VII. und IX. Abschnitts sowie § 58 treten gestützt auf Ziffer 1 Abs. 2 von Anhang III des Dekrets über die Löhne des kantonalen Personals vom 30. November 1999[^21] am 1. November 2000 in Kraft.
+<sup>2</sup> Die Bestimmungen des I., II., III., VII. und IX. Abschnitts sowie § 58 treten gestützt auf Ziffer 1 Abs. 2 von Anhang III des Dekrets über die Löhne des kantonalen Personals vom 30. November 1999[^22] am 1. November 2000 in Kraft.
 
 <sup>3</sup> § 27a tritt am 1. August 2022 in Kraft und ist befristet bis 30. April 2024. \*
 
@@ -658,6 +664,8 @@ Pfirter
 | 11.11.2020 | 01.01.2021 | § 34b | eingefügt | 2020/15-19 |
 | 02.11.2022 | 01.08.2022 | § 27a | eingefügt | 2022/16-01 |
 | 02.11.2022 | 01.08.2022 | § 59 Abs. 3 | eingefügt | 2022/16-01 |
+| 28.06.2023 | 01.10.2023 | Ingress | geändert | 2023/07-06 |
+| 28.06.2023 | 01.10.2023 | § 26b | eingefügt | 2023/07-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -665,6 +673,7 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 25.09.2000 | 01.04.2001 | Erstfassung | 2000 S. 256 |
 | Ingress | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
+| Ingress | 28.06.2023 | 01.10.2023 | geändert | 2023/07-06 |
 | § 2 Abs. 1, lit. a) | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
 | § 3 Abs. 3 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 4 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 746 |
@@ -691,6 +700,7 @@ Pfirter
 | § 23 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 24 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 26a | 09.06.2010 | 01.09.2010 | eingefügt | 2010 S. 203 |
+| § 26b | 28.06.2023 | 01.10.2023 | eingefügt | 2023/07-06 |
 | § 27 Abs. 3 | 27.02.2002 | 01.04.2002 | geändert | 2002 S. 82 |
 | § 27a | 02.11.2022 | 01.08.2022 | eingefügt | 2022/16-01 |
 | § 28 Abs. 1 | 16.08.2006 | 01.01.2007 | geändert | 2006 S. 166 |
@@ -748,21 +758,22 @@ Pfirter
 [^1]: SAR 165.100
 [^2]: SAR 165.130
 [^3]: SAR 153.100
-[^4]: Inkrafttreten: 1. November 2000
+[^4]: SAR 515.200
 [^5]: Inkrafttreten: 1. November 2000
 [^6]: Inkrafttreten: 1. November 2000
-[^7]: SR 831.20
-[^8]: Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952 (SR 834.1)
-[^9]: Inkrafttreten: 1. November 2000
+[^7]: Inkrafttreten: 1. November 2000
+[^8]: SR 831.20
+[^9]: Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952 (SR 834.1)
 [^10]: Inkrafttreten: 1. November 2000
-[^11]: SAR 165.130
-[^12]: SAR 155.560
-[^13]: AGS Bd. 8 S. 294; Bd. 9 S. 253, 409, 619; Bd. 10 S. 165; Bd. 11 S. 5; Bd. 12 S. 7, 241; Bd. 13 S. 13, 422; Bd. 14 S. 14, 459, 620; 1995 S. 215; 1999 S. 407
-[^14]: AGS Bd. 8 S. 20; Bd. 9 S. 251, 274, 410, 617; Bd. 10 S. 27, 164; Bd. 11 S. 199; Bd. 12 S. 9, 173; Bd. 13 S. 469; Bd. 14 S. 14, 459, 618; 1995 S. 215; 1998 S. 225; 1999 S. 407
-[^15]: AGS Bd. 7 S. 178; Bd. 14 S. 459; 1995 S. 215; 1999 S. 407
-[^16]: AGS Bd. 8 S. 516; Bd. 9 S. 37; Bd. 10 S. 35, 501; Bd. 11 S. 223, 307; Bd. 12 S. 181, 533; Bd. 13 S. 471
-[^17]: AGS Bd. 7 S. 395; 1999 S. 407
-[^18]: AGS. Bd. 9 S. 1
-[^19]: AGS 1996, S. 131; 1998 S. 190 (SAR 221.171)
-[^20]: Inkrafttreten: 1. November 2000
-[^21]: SAR 165.130
+[^11]: Inkrafttreten: 1. November 2000
+[^12]: SAR 165.130
+[^13]: SAR 155.560
+[^14]: AGS Bd. 8 S. 294; Bd. 9 S. 253, 409, 619; Bd. 10 S. 165; Bd. 11 S. 5; Bd. 12 S. 7, 241; Bd. 13 S. 13, 422; Bd. 14 S. 14, 459, 620; 1995 S. 215; 1999 S. 407
+[^15]: AGS Bd. 8 S. 20; Bd. 9 S. 251, 274, 410, 617; Bd. 10 S. 27, 164; Bd. 11 S. 199; Bd. 12 S. 9, 173; Bd. 13 S. 469; Bd. 14 S. 14, 459, 618; 1995 S. 215; 1998 S. 225; 1999 S. 407
+[^16]: AGS Bd. 7 S. 178; Bd. 14 S. 459; 1995 S. 215; 1999 S. 407
+[^17]: AGS Bd. 8 S. 516; Bd. 9 S. 37; Bd. 10 S. 35, 501; Bd. 11 S. 223, 307; Bd. 12 S. 181, 533; Bd. 13 S. 471
+[^18]: AGS Bd. 7 S. 395; 1999 S. 407
+[^19]: AGS. Bd. 9 S. 1
+[^20]: AGS 1996, S. 131; 1998 S. 190 (SAR 221.171)
+[^21]: Inkrafttreten: 1. November 2000
+[^22]: SAR 165.130
