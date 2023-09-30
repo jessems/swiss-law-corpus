@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "217.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/217.11/versions/3633/show_as_json"
+version: "2023-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/217.11/versions/3708/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2855"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Notariatsverordnung
 
 (NotV)
 
-Vom 19.06.2012 (Stand 01.01.2021)
+Vom 19.06.2012 (Stand 01.10.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>2</sup> Dem Gesuch sind beizulegen:
 
-- a. aktuelles Handlungsfähigkeitszeugnisses der Wohnsitzgemeinde;
+- a. \* aktuelles Handlungsfähigkeitszeugnis der Wohnsitzgemeinde;
 - b. aktueller Auszug aus dem Strafregister;
 - c. aktueller Auszug aus dem Betreibungsregister der Wohnsitzgemeinde;
 - d. Bestätigung der Gemeinde betreffend Geschäftsdomizil;
@@ -141,11 +141,15 @@ beschliesst:
 
 ###### § 11 Notariatsprüfung
 
-<sup>1</sup> Die Notariatsprüfung findet 1-mal jährlich im Herbst statt. Die Termine werden vom Prüfungsausschuss festgelegt.
+<sup>1</sup> Die Notariatsprüfung findet in der Regel 1-mal jährlich statt. \*
+
+<sup>2</sup> Der Prüfungsausschuss legt die Termine fest. \*
+
+<sup>3</sup> Die Notariatskommission publiziert die Prüfungstermine mindestens 6 Monate vor der Notariatsprüfung im kantonalen Amtsblatt und im Internet. \*
 
 ###### § 12 Zulassung zur Notariatsprüfung
 
-<sup>1</sup> Gesuche um Zulassung zur Notariatsprüfung sind der Notariatskommission schriftlich bis zum 30. Juni einzureichen.
+<sup>1</sup> Gesuche um Zulassung zur Notariatsprüfung sind der Notariatskommission einzureichen. \*
 
 <sup>2</sup> Dem Gesuch sind beizulegen:
 
@@ -298,7 +302,7 @@ Note 1: sehr schlecht.
 <sup>1</sup> Nach Abschluss des Kalenderjahrs ist der Notariatskommission die Beurkundungsstatistik einzureichen, gegliedert nach Geschäften in folgenden Rechtsgebieten:
 
 - a. Stiftungsrecht;
-- b. Güter- und Erbrecht, Vermögensverträge nach PartG;
+- b. \* Güter- und Erbrecht, Vermögensverträge nach Partnerschaftsgesetz[^4];
 - c. Gesellschaftsrecht;
 - d. Sachenrecht;
 - e. Bürgschaftsrecht;
@@ -395,40 +399,26 @@ Note 1: sehr schlecht.
 
 # 8 Übergangs- und Schlussbestimmungen
 
-###### § 36 Erneuerung der Notariatsbewilligung
+###### § 36 \* …
 
-<sup>1</sup> Bestehende Notariatsbewilligungen sind innert 6 Monaten seit Inkrafttreten dieser Verordnung zu erneuern. § 2 ist sinngemäss anwendbar.
+###### § 37 \* …
 
-<sup>2</sup> Die Einreichung der Unterlagen gemäss § 2 Abs. 1 Bst. f, h und i kann bei einem Erneuerungsgesuch unterbleiben.
+###### § 38 \* …
 
-###### § 37 Nachweis der Berufshaftpflichtversicherung
+###### § 39 \* …
 
-<sup>1</sup> Mit dem Gesuch um Erneuerung der Notariatsbewilligung ist insbesondere der Nachweis einer Berufshaftpflichtversicherung einzureichen, die den Bedingungen von § 3 entspricht.
-
-###### § 38 Notariatsbüro
-
-<sup>1</sup> Bestehende Notariatsbüros sind bis zum 31. Dezember 2013 den Anforderungen von § 20 anzupassen, sofern der entsprechende Nachweis nicht bereits mit dem Erneuerungsgesuch erbracht wird.
-
-<sup>2</sup> Die Notariatskommission überprüft die Einhaltung dieser Massgaben und setzt bei Mängeln eine Frist zur Nachbesserung an.
-
-###### § 39 Gebühr für die Erneuerung
-
-<sup>1</sup> Für die Erneuerung der Notariatsbewilligung wird eine Gebühr von CHF 100.– erhoben.
-
-###### § 40 Notariatsprüfung
-
-<sup>1</sup> Für die nach Inkrafttreten dieser Verordnung stattfindenden Notariatsprüfungen sind die Bestimmungen gemäss § 12 ff. anwendbar. § 63 des Notariatsgesetzes bleibt vorbehalten.
+###### § 40 \* …
 
 ###### § 41 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen vom 23. März 2010[^4] wird wie folgt geändert: ...[^5]
+<sup>1</sup> Die Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen vom 23. März 2010[^5] wird wie folgt geändert: ...[^6]
 
 ###### § 42 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. Notariatsverordnung vom 7. April 1998[^6];
-- b. Verordnung über die Notariatsprüfung für Notarinnen und Notare der Bezirksschreibereien und der Gemeinden vom 21. Dezember 1999[^7].
+- a. Notariatsverordnung vom 7. April 1998[^7];
+- b. Verordnung über die Notariatsprüfung für Notarinnen und Notare der Bezirksschreibereien und der Gemeinden vom 21. Dezember 1999[^8].
 
 ###### § 43 Inkrafttreten
 
@@ -442,18 +432,41 @@ GS 37.1088
 |---|---|---|---|---|
 | 19.06.2012 | 01.07.2012 | Erlass | Erstfassung | GS 37.1088 |
 | 17.11.2020 | 01.01.2021 | § 24 Abs. 4 | geändert | GS 2020.092 |
+| 29.08.2023 | 01.10.2023 | § 1 Abs. 2, Bst. a. | geändert | GS 2023.061 |
+| 29.08.2023 | 01.10.2023 | § 11 Abs. 1 | geändert | GS 2023.061 |
+| 29.08.2023 | 01.10.2023 | § 11 Abs. 2 | eingefügt | GS 2023.061 |
+| 29.08.2023 | 01.10.2023 | § 11 Abs. 3 | eingefügt | GS 2023.061 |
+| 29.08.2023 | 01.10.2023 | § 12 Abs. 1 | geändert | GS 2023.061 |
+| 29.08.2023 | 01.10.2023 | § 25 Abs. 1, Bst. b. | geändert | GS 2023.061 |
+| 29.08.2023 | 01.10.2023 | § 36 | aufgehoben | GS 2023.061 |
+| 29.08.2023 | 01.10.2023 | § 37 | aufgehoben | GS 2023.061 |
+| 29.08.2023 | 01.10.2023 | § 38 | aufgehoben | GS 2023.061 |
+| 29.08.2023 | 01.10.2023 | § 39 | aufgehoben | GS 2023.061 |
+| 29.08.2023 | 01.10.2023 | § 40 | aufgehoben | GS 2023.061 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 19.06.2012 | 01.07.2012 | Erstfassung | GS 37.1088 |
+| § 1 Abs. 2, Bst. a. | 29.08.2023 | 01.10.2023 | geändert | GS 2023.061 |
+| § 11 Abs. 1 | 29.08.2023 | 01.10.2023 | geändert | GS 2023.061 |
+| § 11 Abs. 2 | 29.08.2023 | 01.10.2023 | eingefügt | GS 2023.061 |
+| § 11 Abs. 3 | 29.08.2023 | 01.10.2023 | eingefügt | GS 2023.061 |
+| § 12 Abs. 1 | 29.08.2023 | 01.10.2023 | geändert | GS 2023.061 |
 | § 24 Abs. 4 | 17.11.2020 | 01.01.2021 | geändert | GS 2020.092 |
+| § 25 Abs. 1, Bst. b. | 29.08.2023 | 01.10.2023 | geändert | GS 2023.061 |
+| § 36 | 29.08.2023 | 01.10.2023 | aufgehoben | GS 2023.061 |
+| § 37 | 29.08.2023 | 01.10.2023 | aufgehoben | GS 2023.061 |
+| § 38 | 29.08.2023 | 01.10.2023 | aufgehoben | GS 2023.061 |
+| § 39 | 29.08.2023 | 01.10.2023 | aufgehoben | GS 2023.061 |
+| § 40 | 29.08.2023 | 01.10.2023 | aufgehoben | GS 2023.061 |
 
 [^1]: SGS 100
 [^2]: SGS 217
 [^3]: SGS 175
-[^4]: SGS 158.12
-[^5]: GS 37.1098
-[^6]: GS 33.110
-[^7]: GS 33.965, SGS 217.12
+[^4]: SR 211.231
+[^5]: SGS 158.12
+[^6]: GS 37.1098
+[^7]: GS 33.110
+[^8]: GS 33.965, SGS 217.12
