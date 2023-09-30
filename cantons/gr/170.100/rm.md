@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "rm"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208995/rm"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/242117/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Lescha davart il cussegl grond (LCG)
-dals 08-12-2005 (versiun dals 01-10-2021)
+dals 08-12-2005 (versiun dals 01-10-2023)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 27 al. 5, 28 al. 3, 31, 32 al. 3 e 49 al. 2 da la constituziun
@@ -45,7 +45,7 @@ Art. 5 *
 Art. 6
 Sessiuns
 1
-Il cussegl grond sa raduna a las sessiuns fixadas en l'urden da gestiun 3).
+Il cussegl grond sa raduna a las sessiuns fixadas en l'urden da gestiun3).
 2
 Ulteriuras sessiuns han lieu, sch'il cussegl grond u sche la conferenza da las
 presidentas e dals presidents las decidan u sche almain 20 commembras u
@@ -450,7 +450,7 @@ f)
 far inspecziuns.
 2
 Per l'interrogaziun da perditgas valan confurm al senn las disposiziuns respectivas
-da la procedura civila1)
+da la procedura civila4)
 
 3.3. SECRET D'UFFIZI
 Art. 36
@@ -479,7 +479,7 @@ Ina liberaziun dal secret d'uffizi croda, sche la cumissiun d'inquisiziun
 parlamentara giavischa scleriments e l'extradiziun da las actas sco er sch'ella fa
 interrogaziuns.
 
-1)
+4)
 
 DG 320.000
 
@@ -624,7 +624,7 @@ Cumpetenza
 1
 Il cussegl grond giuditgescha ils recurs ch'èn assegnads expressivamain ad el tras la
 lescha. Per la procedura vegnan applitgadas confurm al senn las disposiziuns da la
-lescha davart la giurisdicziun administrativa1). *
+lescha davart la giurisdicziun administrativa5). *
 2
 L'instrucziun è chaussa da la cumissiun per giustia e segirezza.
 Art. 53
@@ -642,7 +642,7 @@ Decisiun
 Il cussegl grond decida suenter avair consultà l'expertisa da la cumissiun sin basa
 da las actas.
 
-1)
+5)
 
 12
 
@@ -671,17 +671,18 @@ La cumissiun che instruescha fa tut ils scleriments utils e suttametta al cusseg
 grond in rapport ed ina proposta per la proxima sessiun.
 3
 Per la procedura vegnan applitgadas confurm al senn las disposiziuns da la lescha
-davart la giurisdicziun administrativa1). *
+davart la giurisdicziun administrativa6). *
 
 5.4. ELECZIUNS
 Art. 57
 Cumpetenzas electoralas
 1
-Il cussegl grond elegia tenor la constituziun chantunala 2) ses organs e sias
-cumissiuns, il presidi da la regenza, las commembras ed ils commembers da la
-dretgira chantunala e da la dretgira administrativa sco er ulteriuras titularas ed
-ulteriurs titulars d'uffizis a norma da la legislaziun, e quai per regla cun resguardar
-las fracziuns confurm a lur fermezza.
+Il Cussegl grond elegia tenor la Constituziun chantunala 7) ses organs e sias
+cumissiuns, il presidi da la Regenza, las commembras ed ils commembers da la
+Dretgira superiura e da la Dretgira da giustia sco er ulteriuras titularas ed ulteriurs
+titulars d'uffizis a norma da la legislaziun. Quai fa el per regla cun resguardar las
+fracziuns confurm a lur fermezza, uschenavant che la lescha na prevesa betg insatge
+auter. *
 Art. 58
 Elecziun cun scrutini
 1
@@ -692,8 +693,8 @@ en scrit e da l'elecziun secreta. Per quellas vala la votaziun averta, premess c
 betg avant maun pli bleras propostas electoralas che mandats che ston vegnir
 occupads.
 
-1)
-2)
+6)
+7)
 
 DG 370.100
 DG 110.100
@@ -835,7 +836,7 @@ contracts.
 Art. 69
 Urden da gestiun
 1
-Il cussegl grond relascha in urden da gestiun 1) davart il manaschi dal cussegl grond
+Il cussegl grond relascha in urden da gestiun8) davart il manaschi dal cussegl grond
 e per precisar las disposiziuns da questa lescha.
 Art. 70
 
@@ -851,7 +852,7 @@ Art. 71
 1
 Sco ultima sessiun da la perioda d'uffizi 2003–2006 cumenza la sessiun da
 zercladur 2006 il glindesdi suenter la segunda dumengia dal mais da zercladur.
-1)
+8)
 
 16
 
@@ -867,8 +868,8 @@ Aboliziun e midada dal dretg vertent *
 1
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la
 represchentanza dals circuls en il cussegl grond dal chantun Grischun dals 4 da
-zercladur 19721).
-2 2)
+zercladur 19729).
+2 10)
 *
 Art. 73
 Referendum ed entrada en vigur
@@ -880,8 +881,8 @@ sutvart.
 3
 L'artitgel 71 entra en vigur il 1. da zercladur 2006.
 
-1)
-2)
+9)
+10)
 
 CUL 1972, 141 e CUL 1995, 3426
 Las midadas dal dretg vertent na vegnan betg inditgadas.
@@ -936,6 +937,7 @@ Conclus
 16-02-2021
 16-02-2021
 16-02-2021
+14-06-2022
 
 18
 
@@ -984,6 +986,7 @@ Entrada en vigur
 01-10-2021
 01-10-2021
 01-10-2021
+01-10-2023
 
 Element
 relasch
@@ -1030,6 +1033,7 @@ Art. 3
 Art. 4
 Art. 5
 Agiunta 1
+Art. 57 al. 1
 
 Modificaziun
 emprima versiun
@@ -1076,6 +1080,7 @@ aboliziun
 aboliziun
 aboliziun
 aboliziun
+midada
 
 Publicaziun en la CUL
 2006, 4571
@@ -1104,6 +1109,7 @@ Publicaziun en la CUL
 2021-032
 2021-032
 2021-032
+2023-008
 
 170.100
 
@@ -1140,6 +1146,7 @@ Art. 45
 Art. 52 al. 1
 Art. 56 al. 1
 Art. 56 al. 3
+Art. 57 al. 1
 Art. 62 al. 1
 Art. 62 al. 2
 Art. 62 al. 3
@@ -1186,6 +1193,7 @@ Conclus
 31-08-2006
 20-10-2015
 31-08-2006
+14-06-2022
 17-10-2006
 19-10-2011
 19-10-2011
@@ -1232,6 +1240,7 @@ Entrada en vigur
 01-01-2007
 01-01-2017
 01-01-2007
+01-10-2023
 01-05-2007
 01-01-2013
 01-01-2013
@@ -1280,6 +1289,7 @@ midada
 midada
 midada
 midada
+midada
 aboliziun
 aboliziun
 integraziun
@@ -1315,6 +1325,7 @@ Publicaziun en la CUL
 2006, 3309
 2016-001
 2006, 3309
+2023-008
 2021-013
 2021-013
 2015-005
