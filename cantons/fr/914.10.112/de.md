@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.112"
 title: "Verordnung ILFD über den Status der Mitglieder der Einsatzgruppe im Tierseuchenfall"
 lang: "de"
-version: "2015-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.112/versions/5690/show_as_json"
+version: "2023-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/914.10.112/versions/7828/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6566"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über den Status der Mitglieder der Einsatzgruppe im Tierseuchenfall
 
-vom 14.01.2015 (Fassung in Kraft getreten am 01.03.2015)
+vom 14.01.2015 (Fassung in Kraft getreten am 01.10.2023)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -69,9 +69,9 @@ beschliesst:
 
 ###### Art. 7 Entlöhnung und Entschädigung der Mitglieder der Einsatzgruppe die bei einem anderen Arbeitgeber als dem Staat erwerbstätig oder selbständigerwerbend sind
 
-<sup>1</sup> Die Entlöhnung der Mitglieder, die bei einem anderen Arbeitgeber als dem Staat erwerbstätig oder die selbständigerwerbend sind, beträgt 50 Franken brutto pro Stunde für die Tätigkeit im Seuchenfall. In dieser Entlöhnung inbegriffen sind die Ferienentschädigung, der 13. Monatslohn und die Feiertagsentschädigung. Als maximale Entlöhnung wird eine Pauschale von 500 Franken pro Einsatztag festgelegt.
+<sup>1</sup> Die Entlöhnung der Mitglieder, die bei einem anderen Arbeitgeber als dem Staat erwerbstätig oder die selbständigerwerbend sind, beträgt 50 Franken brutto pro Stunde für die Tätigkeit im Seuchenfall und für Übungen. In dieser Entlöhnung inbegriffen sind die Ferienentschädigung, der 13. Monatslohn und die Feiertagsentschädigung. Als maximale Entlöhnung wird eine Pauschale von 500 Franken pro Einsatztag festgelegt.
 
-<sup>2</sup> Die Teilnahme an Vorträgen, Ausbildungskursen und Übungen, die von den Verwaltungseinheiten des Staates oder des Bundes organisiert werden, gibt Anspruch auf eine Entschädigung von pauschal 120 Franken pro Halbtag oder Abend und 190 Franken pro ganzen Tag.
+<sup>2</sup> Die Teilnahme an Vorträgen und Ausbildungskursen, die von den Verwaltungseinheiten des Staates oder des Bundes organisiert werden, gibt Anspruch auf eine Entschädigung von pauschal 120 Franken pro Halbtag oder Abend und 190 Franken pro ganzen Tag.
 
 <sup>3</sup> Zudem haben die Mitglieder Anspruch auf Entschädigung für Dienstreisen nach den Artikeln 119–129 StPR.
 
@@ -102,9 +102,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.01.2015 | Erlass | Grunderlass | 01.03.2015 | 2015_002 |
+| 26.09.2023 | Art. 7 Abs. 1 | geändert | 01.10.2023 | 2023_077 |
+| 26.09.2023 | Art. 7 Abs. 2 | geändert | 01.10.2023 | 2023_077 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.01.2015 | 01.03.2015 | 2015_002 |
+| Art. 7 Abs. 1 | geändert | 26.09.2023 | 01.10.2023 | 2023_077 |
+| Art. 7 Abs. 2 | geändert | 26.09.2023 | 01.10.2023 | 2023_077 |
