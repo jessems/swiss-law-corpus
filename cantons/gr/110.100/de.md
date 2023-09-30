@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229845/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232449/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Verfassung des Kantons Graubünden
-Vom 14. September 2003 (Stand 1. April 2023)
+Vom 14. September 2003 (Stand 1. Oktober 2023)
 
 Wir, das Volk des Kantons Graubünden,
 im Bewusstsein unserer Verantwortung vor Gott sowie gegenüber den Mitmenschen
@@ -430,8 +430,7 @@ Der Grosse Rat wählt:
 seine Organe und Kommissionen;
 2.
 das Präsidium der Regierung;
-3.
-die Mitglieder des Kantonsgerichtes und des Verwaltungsgerichtes;
+3. * die Mitglieder des Obergerichts und des Justizgerichts;
 4.
 weitere Amtsinhaberinnen und -inhaber nach Massgabe der Gesetzgebung.
 Art. 37
@@ -1243,6 +1242,7 @@ Beschluss
 14.06.2015
 13.06.2021
 27.11.2022
+27.11.2022
 
 26
 
@@ -1299,6 +1299,7 @@ Inkrafttreten
 01.01.2016
 01.11.2016
 01.10.2021
+01.10.2023
 01.04.2023
 
 Element
@@ -1354,6 +1355,7 @@ Art. 108 Abs. 3
 Art. 108 Abs. 4
 Art. 83a
 Art. 27 Abs. 2
+Art. 36 Abs. 1, 3.
 Art. 51a Abs. 3
 
 Änderung
@@ -1410,6 +1412,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2015-001
@@ -1453,6 +1456,7 @@ AGS Fundstelle
 2016-023
 2021-031
 2023-007
+2023-007
 
 110.100
 
@@ -1472,6 +1476,7 @@ Art. 26 Abs. 1
 Art. 27 Abs. 2
 Art. 27 Abs. 3
 Art. 35 Abs. 1
+Art. 36 Abs. 1, 3.
 Art. 50 Abs. 3
 Art. 51a
 Art. 51a Abs. 3
@@ -1527,6 +1532,7 @@ Beschluss
 13.06.2021
 13.01.2015
 26.09.2004
+27.11.2022
 24.09.2006
 26.11.2006
 27.11.2022
@@ -1582,6 +1588,7 @@ Inkrafttreten
 01.10.2021
 01.01.2016
 01.01.2005
+01.10.2023
 01.01.2007
 01.01.2007
 01.04.2023
@@ -1637,6 +1644,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1686,6 +1694,7 @@ AGS Fundstelle
 2015-001
 2021-031
 2015-001
+2023-007
 2023-007
 2015-001
 2015-001
