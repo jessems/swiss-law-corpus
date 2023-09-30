@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2023-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5366/show_as_json"
+version: "2023-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5393/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.08.2023)
+Vom 25.05.2004 (Stand 01.10.2023)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -97,7 +97,8 @@ beschliesst:
   -  Verfügungen gemäss der Heilmittel- und Betäubungsmittelgesetzgebung;
   -  Verfügungen über die Zulassung bzw. Nichtzulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung;
   -  Verfügungen und Anordnungen im Bereich der ambulanten Pflege (Spitex), der Langzeitpflege (Alters- und Pflegeheime) sowie in den übrigen Belangen im Zusammenhang mit dem Alter;
-  -  Verfügungen und Anordnungen im Zusammenhang mit Einzelfallanerkennungen für Solothurner und Solothurnerinnen mit ausserkantonalem Heimaufenthalt.
+  -  Verfügungen und Anordnungen im Zusammenhang mit Einzelfallanerkennungen für Solothurner und Solothurnerinnen mit ausserkantonalem Heimaufenthalt;
+  -  Verfügungen und Anordnungen im Suchtbereich.
 - c) vom Leiter oder von der Leiterin der Abteilung Kantonsärztlicher Dienst:
   -  Verfügungen im Bereich der Spitalaufenthalte nach der Gesetzgebung über die Krankenversicherung;
   -  Verfügungen betreffend den ärztlichen Nachweis für eine einwandfreie Berufsausübung von Gesundheitsfachpersonen mit vollendetem 75. Altersjahr;
@@ -111,7 +112,8 @@ beschliesst:
   -  Mitteilungen betreffend die Tätigkeitsaufnahme von 90-Tage-Dienstleistenden;
   -  Mitteilungen betreffend die Tätigkeitsaufnahme von auskunfts- und meldepflichtigen Personen.
 - c<sup>ter</sup>)\* vom Leiter oder von der Leiterin der Abteilung Lebensmittelkontrolle:
-  -  Bewilligungen für Fumoirs.
+  -  Bewilligungen für Fumoirs;
+  -  Verfügungen und Anordnungen beim Vollzug des 1. Abschnitts (Verwendung von Solarien) der Verordnung zum Bundesgesetz über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (V-NISSG) vom 27. Februar 2019 [^7].
 - c<sup>quater</sup>)\* vom Leiter oder von der Leiterin der Abteilung Gesundheitsförderung und Prävention:
   -  Verfügungen und Anordnungen im Bereich der Gesundheitsförderung und Prävention, insbesondere Suchtprävention.
 - c<sup>quinquies</sup>)\* vom Leiter oder von der Leiterin der Abteilung Zentrale Dienste:
@@ -129,11 +131,11 @@ beschliesst:
   -  Beschwerdeentscheide im Bereich der Ausbildungsverpflichtung in Spitälern, Heimen und bei der Spitex;
   -  Beschwerdeentscheide im Bereich der Hundehaltung, für welche das Departement zuständig ist;
   -  …
-  -  Beschwerdeentscheide nach der kantonalen Lebensmittelgesetzgebung;
+  -  Beschwerdeentscheide nach der Lebensmittelgesetzgebung;
   -  Beschwerdeentscheide im Bereich der Sozialhilfe;
   -  …
-  -  Beschwerdeentscheide im Rahmen von § 6 Absatz 2 Buchstabe a des Justizvollzugsgesetzes[^7];
-  -  Beschwerdeentscheide im Rahmen von § 50 Absatz 1 des Gesetzes über die Kantonspolizei[^8];
+  -  Beschwerdeentscheide im Rahmen von § 6 Absatz 2 Buchstabe a des Justizvollzugsgesetzes[^8];
+  -  Beschwerdeentscheide im Rahmen von § 50 Absatz 1 des Gesetzes über die Kantonspolizei[^9];
   -  Aufsichtsbeschwerdeentscheide, für welche das Departement zuständig ist;
   -  Bewilligungen zur Aussage vor Gericht.
 - d<sup>bis</sup>)\* vom Leiter oder von der Leiterin der Abteilung Swisslos-Fonds:
@@ -155,7 +157,7 @@ beschliesst:
   -  …
   -  …
   -  Menschen mit Behinderungen;
-  -  die interkantonale Vereinbarung über soziale Institutionen IVSE;
+  -  die Interkantonale Vereinbarung für soziale Einrichtungen IVSE (Bereiche A und B);
   -  die stationäre Kinder- und Jugendbetreuung;
   -  …
   -  …
@@ -202,7 +204,7 @@ beschliesst:
 - o)\* …
 - p)\* vom Chef oder von der Chefin Amt für Justizvollzug
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
-  -  Entscheide in Anwendung von § 6 Absatz 2 Buchstabe c des Justizvollzugsgesetzes[^9];
+  -  Entscheide in Anwendung von § 6 Absatz 2 Buchstabe c des Justizvollzugsgesetzes[^10];
   -  die den einzelnen Leitern oder Leiterinnen der Abteilungen des Amtes zugewiesenen Verrichtungen.
 - q)\* von der Leitung der Justizvollzugsanstalt Solothurn, von der Leitung der Untersuchungsgefängnisse oder vom Abteilungleiter oder von der Abteilungsleiterin Bewährungshilfe:
   -  Strafanträge wegen Sachbeschädigung.
@@ -226,7 +228,7 @@ beschliesst:
 - c)\* …
 - d)\* …
 - e)\* Vom Vorsteher oder von der Vorsteherin des Volksschulamtes:
-  -  Genehmigung der öffentlich-rechtlichen Verträge über die Bildung von Schulkreisen und der öffentlich-rechtlichen Verträge zur Führung einzelner Schulstufen und Fächer ohne Schulkreisbildung (§§ 13 Abs. 4 und 15 Abs. 2 Volksschulgesetz [VSG] vom 26. Januar 2022[^10]) sowie Genehmigung der kommunalen Schulordnungen (§ 74 Abs. 2 Bst. e VSG);
+  -  Genehmigung der öffentlich-rechtlichen Verträge über die Bildung von Schulkreisen und der öffentlich-rechtlichen Verträge zur Führung einzelner Schulstufen und Fächer ohne Schulkreisbildung (§§ 13 Abs. 4 und 15 Abs. 2 Volksschulgesetz [VSG] vom 26. Januar 2022[^11]) sowie Genehmigung der kommunalen Schulordnungen (§ 74 Abs. 2 Bst. e VSG);
   -  Aufnahme in das kantonale Spezialangebot Verhalten (§ 31 Abs. 4 VSG);
   -  Einzelbeschulungen zu Hause nach einem Spitalaufenthalt (§ 33 Abs. 3 VSG);
   -  Anordnung von Sonderschulmassnahmen (§ 35 Abs. 2 VSG);
@@ -235,9 +237,9 @@ beschliesst:
   -  Bewilligung des Schulbesuchs ausserhalb des Schulorts (§ 48 Abs. 2 VSG);
   -  Erteilung und Entzug der Berufsausübungsbewilligungen für pädagogische und pädagogisch-therapeutische Tätigkeiten (§§ 68 und 69 VSG);
   -  Erteilung und Entzug der Bewilligungen für Privatschulen und Privatunterricht (§§ 99, 100, 104 und 105 VSG);
-  -  Ausstellung von Gleichwertigkeitsanerkennungen (§ 33 Volksschulverordnung [VSV] vom 5. September 2022[^11]);
+  -  Ausstellung von Gleichwertigkeitsanerkennungen (§ 33 Volksschulverordnung [VSV] vom 5. September 2022[^12]);
   -  Beschwerdeentscheide, die das Departement dem Volksschulamt zur Erledigung zuweist;
-  -  Beurlaubung von Lehrpersonen (§ 344 Gesamtarbeitsvertrag [GAV] vom 25. Oktober 2004[^12]).
+  -  Beurlaubung von Lehrpersonen (§ 344 Gesamtarbeitsvertrag [GAV] vom 25. Oktober 2004[^13]).
 
 ### 2.2.4. Geschäftskreis des Finanzdepartementes
 
@@ -257,7 +259,7 @@ beschliesst:
 - e)\* vom Chef oder von der Chefin des Amtes für Finanzen
   -  Verfügungen zur Rückforderung der unentgeltlichen Rechtspflege.
 - f)\* vom Amtsschreiberei-Inspektor oder der Amtsschreiberei-Inspektorin
-  -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^13] beim Verwaltungsgericht Beschwerde zu erheben.
+  -  die Verzichtserklärung, gegen die Erteilung von Bewilligungen der kantonalen Bewilligungsbehörde gemäss Artikel 83 Absatz 3 Bundesgesetz über das bäuerliche Bodenrecht[^14] beim Verwaltungsgericht Beschwerde zu erheben.
 - g)\* vom Chef oder von der Chefin oder vom Leiter oder von der Leiterin der Abteilung Rechtsdienst/Versicherungen des Personalamts
   -  Verfügungen im Zusammenhang mit Anstellungsverhältnissen.
 
@@ -320,7 +322,7 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^14]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^15]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 
@@ -602,6 +604,12 @@ GS 99, 156
 | 25.10.2021 | 01.01.2022 | § 4 Abs. 1, i), 6. | eingefügt | GS 2021, 47 |
 | 05.09.2022 | 01.08.2023 | § 5 Abs. 1, b) | aufgehoben | GS 2022, 33 |
 | 05.09.2022 | 01.08.2023 | § 5 Abs. 1, e) | eingefügt | GS 2022, 33 |
+| 06.06.2023 | 01.10.2023 | § 4 Abs. 1, b<sup>bis</sup>), 5. | geändert | GS 2023, 20 |
+| 06.06.2023 | 01.10.2023 | § 4 Abs. 1, b<sup>bis</sup>), 6. | eingefügt | GS 2023, 20 |
+| 06.06.2023 | 01.10.2023 | § 4 Abs. 1, c<sup>ter</sup>), 1. | geändert | GS 2023, 20 |
+| 06.06.2023 | 01.10.2023 | § 4 Abs. 1, c<sup>ter</sup>), 2. | eingefügt | GS 2023, 20 |
+| 06.06.2023 | 01.10.2023 | § 4 Abs. 1, d), 3. | geändert | GS 2023, 20 |
+| 06.06.2023 | 01.10.2023 | § 4 Abs. 1, g), 9<sup>ter</sup>. | geändert | GS 2023, 20 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -631,6 +639,8 @@ GS 99, 156
 | § 4 Abs. 1, a), 6. | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, b) | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, b<sup>bis</sup>) | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, b<sup>bis</sup>), 5. | 06.06.2023 | 01.10.2023 | geändert | GS 2023, 20 |
+| § 4 Abs. 1, b<sup>bis</sup>), 6. | 06.06.2023 | 01.10.2023 | eingefügt | GS 2023, 20 |
 | § 4 Abs. 1, c), 1. | 22.12.2015 | 01.03.2016 | geändert | GS 2015, 61 |
 | § 4 Abs. 1, c), 1<sup>bis</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
 | § 4 Abs. 1, c), 1<sup>ter</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
@@ -641,6 +651,8 @@ GS 99, 156
 | § 4 Abs. 1, c<sup>bis</sup>) | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
 | § 4 Abs. 1, c<sup>bis</sup>), 2. | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 4 Abs. 1, c<sup>ter</sup>) | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, c<sup>ter</sup>), 1. | 06.06.2023 | 01.10.2023 | geändert | GS 2023, 20 |
+| § 4 Abs. 1, c<sup>ter</sup>), 2. | 06.06.2023 | 01.10.2023 | eingefügt | GS 2023, 20 |
 | § 4 Abs. 1, c<sup>quater</sup>) | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, c<sup>quinquies</sup>) | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, d) | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
@@ -656,6 +668,7 @@ GS 99, 156
 | § 4 Abs. 1, d), 2. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
 | § 4 Abs. 1, d), 3. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, d), 3. | 19.12.2017 | 01.03.2018 | geändert | GS 2017, 60 |
+| § 4 Abs. 1, d), 3. | 06.06.2023 | 01.10.2023 | geändert | GS 2023, 20 |
 | § 4 Abs. 1, d), 4. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
 | § 4 Abs. 1, d), 5. | 19.12.2017 | 01.03.2018 | eingefügt | GS 2017, 60 |
 | § 4 Abs. 1, d), 5. | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
@@ -707,6 +720,7 @@ GS 99, 156
 | § 4 Abs. 1, g), 9. | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, g), 9<sup>bis</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, g), 9<sup>ter</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, g), 9<sup>ter</sup>. | 06.06.2023 | 01.10.2023 | geändert | GS 2023, 20 |
 | § 4 Abs. 1, g), 9<sup>quater</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, g), 10. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, g), 10. | 19.08.2014 | 01.12.2014 | aufgehoben | GS 2014, 30 |
@@ -884,11 +898,12 @@ GS 99, 156
 [^4]: BGS 531.2.
 [^5]: BGS 733.11.
 [^6]: BGS 111.1.
-[^7]: BGS 331.11.
-[^8]: BGS 511.11.
-[^9]: BGS 331.11.
-[^10]: BGS 413.111.
-[^11]: BGS 413.121.1.
-[^12]: BGS 126.3.
-[^13]: SR 211.412.11.
-[^14]: GS 93, 734 (BGS 122.218).
+[^7]: SR 814.711.
+[^8]: BGS 331.11.
+[^9]: BGS 511.11.
+[^10]: BGS 331.11.
+[^11]: BGS 413.111.
+[^12]: BGS 413.121.1.
+[^13]: BGS 126.3.
+[^14]: SR 211.412.11.
+[^15]: GS 93, 734 (BGS 122.218).
