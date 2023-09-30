@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.112"
 title: "Vollzugsverordnung zum Personalgesetz betreffend die Arbeitszeit"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/165.112/versions/639/show_as_json"
+version: "2023-10-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/165.112/versions/1188/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13222"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Personalgesetz betreffend die Arbeitszeit \*
 
 (Arbeitszeitverordnung, AZV)
 
-vom 01.12.1998 (Stand 01.01.2014)
+vom 01.12.1998 (Stand 01.10.2023)
 
 Der Regierungsrat von Nidwalden,
 
@@ -31,11 +31,11 @@ beschliesst:
 
 ###### § 2 \* Öffnungszeiten
 
-<sup>1</sup> Die Büros der Verwaltung sind von Montag bis Freitag am Morgen zwischen 08.00 Uhr und 12.00 Uhr und am Nachmittag zwischen 14.00 Uhr und 17.00 Uhr geöffnet.
+<sup>1</sup> Der Regierungsrat legt auf Antrag der Staatskanzlei die Öffnungszeiten unter Berücksichtigung der Bedürfnisse der Kundinnen und Kunden sowie der Organisationseinheiten regelmässig fest. \*
 
-<sup>2</sup> Vor öffentlichen Ruhetagen endet die Öffnungszeit um 16.30 Uhr.
+<sup>2</sup> Die Öffnungszeiten sind auf der Homepage zu veröffentlichen. \*
 
-<sup>3</sup> In der Zeit vom 24. Dezember bis und mit dem 2. Januar bleiben die Büros der Verwaltung geschlossen. Fällt der 3. Januar auf einen Freitag, bleiben die Büros an diesem Tag ebenfalls geschlossen.
+<sup>3</sup> In der Zeit vom 24. Dezember bis und mit dem 2. Januar bleibt die Verwaltung grundsätzlich geschlossen. Fällt der 3. Januar auf einen Freitag, bleibt die Verwaltung an diesem Tag ebenfalls geschlossen. \*
 
 ###### § 3 \* Arbeitszeit über Weihnachten und Neujahr
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>2</sup> Die Mitarbeitenden haben die Möglichkeit, die während dieser Zeit anfallenden Arbeitstage durch Arbeitsleistung, Ferien oder Kompensation von Gleitzeit auszugleichen. Die Vorsteherin oder der Vorsteher der jeweiligen Direktion kann in begründeten Fällen besondere Vorschriften erlassen.
 
-<sup>3</sup> Die Kompensation von Gleitzeit über Weihnachten und Neujahr wird nicht an die Zahl der Kompensationstage gemäss § 13 Abs. 2 angerechnet.
+<sup>3</sup> … \*
 
 ###### § 4 Wöchentliche Arbeitszeit
 
@@ -61,10 +61,12 @@ beschliesst:
 
 ###### § 6 Blockzeit
 
-<sup>1</sup> Während den folgenden Blockzeiten sind alle Mitarbeiterinnen und Mitarbeiter anwesend:
+<sup>1</sup> Während den folgenden Blockzeiten sind grundsätzlich alle Mitarbeiterinnen und Mitarbeiter anwesend: \*
 
 - 1. von 08.30 Uhr bis 11.30 Uhr;
 - 2. von 14.00 Uhr bis 16.00 Uhr.
+
+<sup>2</sup> Die vorgesetzte Person kann gegenüber den Mitarbeiterinnen und Mitarbeitern unter Berücksichtigung betrieblicher Bedürfnisse Ausnahmen bewilligen. \*
 
 ###### § 7 Pausen
 
@@ -76,10 +78,12 @@ beschliesst:
 
 <sup>1</sup> Für bezahlte Abwesenheiten wie Tagessitzungen oder Tagungen aller Art wird die effektive Arbeitszeit, jedoch höchstens 10 Stunden je Arbeitstag angerechnet. \*
 
+<sup>1a</sup> Als Tagessitzungen oder Tagungen gelten Veranstaltungen, an denen Mitarbeiterinnen und Mitarbeiter aufgrund ihrer beruflichen Funktion nach den Vorgaben der vorgesetzten Person teilnehmen. \*
+
 <sup>2</sup> Im weiteren gilt als bezahlte Abwesenheit:
 
-- 1. Besuch eines Arztes, der im Kanton praktiziert: höchstens eine Stunde;
-- 2. Besuch eines Arztes, der ausserhalb des Kantons praktiziert: höchstens zwei Stunden;
+- 1. \* Besuch eines Arztes, die erforderliche Zeit bis höchstens zwei Stunden;
+- 2. \* …
 - 3. Teilnahme an einer Beerdigung unter Vorbehalt von § 12 Personalverordnung[^2]: höchstens zwei Stunden.
 - 4. Teilnahme an Sitzungen als Behördenmitglied gemäss § 26 Entlöhnungsverordnung[^3].
 
@@ -97,7 +101,7 @@ beschliesst:
 
 <sup>1</sup> Sind Mitarbeiterinnen oder Mitarbeiter am Erscheinen zur Arbeit verhindert, haben sie dies unter Angabe des Grundes, wenn möglich im Voraus, der vorgesetzten Person zu melden. \*
 
-<sup>2</sup> Absenzen infolge Krankheit, Unfall oder Schwangerschaft, die mehr als drei Arbeitstage dauern, sind durch ein ärztliches Zeugnis zu belegen.
+<sup>2</sup> Absenzen infolge Krankheit oder Schwangerschaft, die mehr als fünf Arbeitstage beziehungsweise infolge Unfall mehr als drei Arbeitstage dauern, sind durch ein ärztliches Zeugnis zu belegen. Die vorgesetzte Person ist berechtigt, bereits früher ein ärztliches Zeugnis zu verlangen. \*
 
 # 2 Gleitende Arbeitszeit
 
@@ -111,7 +115,7 @@ beschliesst:
 
 <sup>1</sup> Aus der Differenz zwischen der vorgeschriebenen und der tatsächlich geleisteten Arbeitszeit ergeben sich Zeitguthaben oder Zeitschulden.
 
-<sup>2</sup> Zeitguthaben müssen grundsätzlich ausserhalb der Blockzeiten kompensiert werden. Eine Kompensation während der Blockzeit ist höchstens im Rahmen von zwölf Tagen je Jahr zulässig; sie bedarf der vorgängigen Zustimmung der vorgesetzten Person. \*
+<sup>2</sup> Zeitguthaben sind unter Berücksichtigung der betrieblichen Bedürfnisse zu kompensieren. \*
 
 ###### § 14 Übertrag des Gleitzeitsaldos am Jahresende
 
@@ -148,7 +152,7 @@ beschliesst:
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die nach einer Bandbreite arbeiten möchten, haben dies ihrer vorgesetzten Person vor Jahresende schriftlich zu beantragen.
 
-<sup>2</sup> Eine schriftlich vereinbarte Bandbreite gilt in der Regel während eines Kalenderjahres.
+<sup>2</sup> Eine schriftlich vereinbarte Bandbreite gilt unbefristet. Sie kann auf Ende eines Kalenderjahres einseitig widerrufen werden. \*
 
 <sup>3</sup> Der Bezug der Kompensationstage richtet sich nach den Bestimmungen über die Ferien gemäss § 7 und folgende der Personalverordnung.
 
@@ -271,6 +275,18 @@ A 1998, 2199
 | 05.11.2013 | 01.01.2014 | § 3 | totalrevidiert | A 2013, 1936 |
 | 05.11.2013 | 01.01.2014 | § 7 Abs. 1 | geändert | A 2013, 1936 |
 | 05.11.2013 | 01.01.2014 | § 9a Abs. 2 | aufgehoben | A 2013, 1936 |
+| 19.09.2023 | 01.10.2023 | § 2 Abs. 1 | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 2 Abs. 2 | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 2 Abs. 3 | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 3 Abs. 3 | aufgehoben | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 6 Abs. 1 | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 6 Abs. 2 | eingefügt | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 8 Abs. 1a | eingefügt | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 8 Abs. 2, 1. | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 8 Abs. 2, 2. | aufgehoben | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 10 Abs. 2 | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 13 Abs. 2 | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 17 Abs. 2 | geändert | 2023-032 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -279,17 +295,29 @@ A 1998, 2199
 | Erlass | 01.12.1998 | 01.01.1999 | Erstfassung | A 1998, 2199 |
 | Erlasstitel | 05.11.2013 | 01.01.2014 | geändert | A 2013, 1936 |
 | § 2 | 05.11.2013 | 01.01.2014 | totalrevidiert | A 2013, 1936 |
+| § 2 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
+| § 2 Abs. 2 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
+| § 2 Abs. 3 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
 | § 3 | 19.10.2010 | 01.12.2010 | totalrevidiert | A 2010, 1833 |
 | § 3 | 05.11.2013 | 01.01.2014 | totalrevidiert | A 2013, 1936 |
+| § 3 Abs. 3 | 19.09.2023 | 01.10.2023 | aufgehoben | 2023-032 |
+| § 6 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
+| § 6 Abs. 2 | 19.09.2023 | 01.10.2023 | eingefügt | 2023-032 |
 | § 7 Abs. 1 | 05.11.2013 | 01.01.2014 | geändert | A 2013, 1936 |
 | § 8 Abs. 1 | 13.11.2007 | 01.01.2008 | geändert | A 2007, 1869 |
+| § 8 Abs. 1a | 19.09.2023 | 01.10.2023 | eingefügt | 2023-032 |
+| § 8 Abs. 2, 1. | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
+| § 8 Abs. 2, 2. | 19.09.2023 | 01.10.2023 | aufgehoben | 2023-032 |
 | § 9a | 13.11.2007 | 01.01.2008 | eingefügt | A 2007, 1869 |
 | § 9a Abs. 2 | 05.11.2013 | 01.01.2014 | aufgehoben | A 2013, 1936 |
 | § 10 Abs. 1 | 13.11.2007 | 01.01.2008 | geändert | A 2007, 1869 |
+| § 10 Abs. 2 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
 | § 11 | 13.11.2007 | 01.01.2008 | totalrevidiert | A 2007, 1869 |
 | § 12 | 13.11.2007 | 01.01.2008 | aufgehoben | A 2007, 1869 |
 | § 13 Abs. 2 | 13.11.2007 | 01.01.2008 | geändert | A 2007, 1869 |
+| § 13 Abs. 2 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
 | § 14 Abs. 2 | 13.11.2007 | 01.01.2008 | aufgehoben | A 2007, 1869 |
+| § 17 Abs. 2 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
 | § 18 | 13.11.2007 | 01.01.2008 | aufgehoben | A 2007, 1869 |
 | § 26 | 13.11.2007 | 01.01.2008 | totalrevidiert | A 2007, 1869 |
 | § 27 | 13.11.2007 | 01.01.2008 | totalrevidiert | A 2007, 1869 |
