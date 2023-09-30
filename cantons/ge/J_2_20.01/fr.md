@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218681/fr"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232479/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 1er octobre 2023
 
 Règlement d’exécution de la loi
 en matière de chômage
@@ -50,9 +50,9 @@ Autorité cantonale compétente et office régional de placement
 et de la loi cantonale. Il est désigné en qualité d'office régional de placement au sens de l'article 85b de la loi
 fédérale.
 2 L'office peut confier certaines tâches relatives à un type de public spécifique à l'Hospice général ou à un
-service de celui-ci fonctionnant comme office régional de placement au sens de l'article 85b de la loi fédérale.(6)
+service de celui-ci fonctionnant comme office régional de placement au sens de l'article 85b de la loi fédérale. (6)
 3 Les compétences des caisses de chômage, définies aux articles 77 à 82a de la loi fédérale et en particulier
-de la caisse cantonale genevoise de chômage instituée par l'article 52 de la loi cantonale, sont réservées.(6)
+de la caisse cantonale genevoise de chômage instituée par l'article 52 de la loi cantonale, sont réservées. (6)
 Art. 4
 Coopérative de cautionnement
 La coopérative romande de cautionnement pour les petites et moyennes entreprises est la coopérative de
@@ -98,7 +98,7 @@ Art. 11
 Calcul de la cotisation
 1 Le montant de la cotisation au sens de l'article 10 de la loi cantonale est égal à l'indemnité journalière fédérale
 brute multipliée par le nombre de jours ouvrables moyens par mois (21,7), multipliée par le taux de cotisation.
-2 Le taux de cotisation est fixé à 2%.(11)
+2 Le taux de cotisation est fixé à 3,75%. (16)
 Art. 12
 Prélèvement de la cotisation sur les indemnités de chômage
 1 Les caisses de chômage agissent sur délégation de l'autorité compétente pour le prélèvement de la cotisation
@@ -232,7 +232,7 @@ Art. 23(7) Conditions d'octroi
 1 Pour que le chômeur puisse bénéficier d'une allocation de retour en emploi, il doit, avec l'employeur, remplir
 les conditions énumérées aux articles 31 à 34 de la loi cantonale et présenter par écrit une demande d'allocation
 de retour en emploi à l'office, accompagnée d'un contrat de travail d'une durée indéterminée. (11)
-2 L'office transmet la demande pour préavis à la commission tripartite pour l'économie. (11)
+2 L'office transmet la demande pour préavis à la commission tripartite pour l'économie.(11)
 3 Sur la base de ce préavis, dont il ne s'écarte pas sans raison dûment justifiée, l'office rend une décision écrite
 et motivée concernant l'octroi ou le refus de l'allocation de retour en emploi.
 Art. 24(11) Stages et emplois de courte durée
@@ -557,6 +557,7 @@ n.t. : 11/2, 23/1, 23/2, 24, 27, 28, 30
 13. n.t. : rectification selon 7C/1, B 2 05 (2)
 14. n. : 42/3; n.t. : 43/2
 15. n.t. : rectification selon 7C/1, B 2 05 (2)
+16. n.t. : 11/2
 
 15.05.2014
 
@@ -576,10 +577,12 @@ n.t. : 11/2, 23/1, 23/2, 24, 27, 28, 30
 14.05.2019
 25.09.2019
 31.08.2021
+20.09.2023
 
 04.09.2018
 14.05.2019
 01.01.2020
 31.08.2021
+01.10.2023
 
 Source SILGENEVE PUBLIC, 9
