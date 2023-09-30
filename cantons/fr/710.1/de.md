@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224273/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/234762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "pdf"
 ---
 
 710.1
 Raumplanungs- und Baugesetz (RPBG)
-vom 02.12.2008 (Fassung in Kraft getreten am 01.01.2023)
+vom 02.12.2008 (Fassung in Kraft getreten am 01.10.2023)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 22. Juni 1979 über die Raumplanung;
@@ -1082,6 +1082,21 @@ Art. 77
 Bevor die Gemeinderichtpläne und das Erschliessungsprogramm in die Vernehmlassung gegeben oder die Zonennutzungspläne, Detailbebauungspläne
 und die dazugehörigen Vorschriften öffentlich aufgelegt werden, unterbreitet
 die Gemeinde sie dem Amt zur Prüfung.
+2
+Änderungen des Zonennutzungsplans, die lediglich aus ein- oder mehrmaligem Abtausch innerhalb des Siedlungsgebiets bestehen, sind von der Vorprüfung befreit. Als Abtausch gilt die gleichzeitige Ein- und Auszonung von
+Abschnitten der Bauzone mit gleicher Nutzung, gleichwertiger Fläche und
+Lage in einem gleichen geografischen Bereich. Der Staatsrat legt die Kriterien fest, die der Bereich erfüllen muss, in dem ein solcher Abtausch durchgeführt wird.
+
+3)
+
+Heute: Direktion für Bildung und kulturelle Angelegenheiten.
+
+23
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 2.4.5.2
 
 Gemeinderichtplan und Erschliessungsprogramm
@@ -1097,17 +1112,6 @@ der Gemeindeschreiberei oder beim Oberamt begründete Bemerkungen und
 Vorschläge anbringen.
 3
 Der Staatsrat regelt das Vernehmlassungsverfahren.
-
-3)
-
-Heute: Direktion für Bildung und kulturelle Angelegenheiten.
-
-23
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 Art. 79
 Annahme
 1
@@ -1138,6 +1142,13 @@ Gemeinderichtplan so weit nötig angepasst.
 Wird der Zonennutzungsplan geändert, so wird das Erschliessungsprogramm so weit nötig angepasst.
 3
 Das Verfahren nach den Artikeln 77–80 ist anwendbar.
+
+24
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 2.4.5.3
 
 Zonennutzungspläne, Detailbebauungspläne und ihre Vorschriften
@@ -1152,20 +1163,12 @@ Pläne und deren Bestimmungen in elektronischer Form zur Verfügung. Die
 in dieser Form zur Verfügung gestellten Dokumente sind nicht rechtsverbindlich.
 2
 Gegen die Pläne und die dazugehörigen Vorschriften kann Einsprache erhoben werden.
-
-24
-
-710.1
-
-Raumplanungs- und Baugesetz
-
+3
 Wenn mehr als zehn Personen eine gemeinsame Einsprache oder mehrere
 Einsprachen gleichen Inhalts einreichen, so fordert die Gemeinde die Einsprechenden auf, innert bestimmter Frist eine oder mehrere Personen als Vertretung zu bezeichnen. Läuft diese Frist unbenutzt ab, so bezeichnet sie selbst
 eine Vertretung unter den Einsprechenden.
 4
 Im Übrigen regelt der Staatsrat das Einspracheverfahren.
-3
-
 Art. 84
 Einsprachebefugnis
 1
@@ -1186,10 +1189,21 @@ Der Gemeinderat fällt über die unerledigten Einsprachen einen begründeten
 Entscheid.
 2
 Der Gemeinderat nimmt die Pläne und die dazugehörigen Vorschriften an.
+25
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 86
 Genehmigung
 1
 Das Amt erstellt, nachdem es nötigenfalls die betreffenden Ämter und Organe angehört hat, zuhanden der Direktion ein Gesamtgutachten.
+1a
+Das Amt erstellt kein Gesamtgutachten, wenn die Änderung des Zonennutzungsplans lediglich in einem ein- oder mehrmaligen Abtausch innerhalb des
+Siedlungsgebiets gemäss Artikel 77 Abs. 2 besteht. In diesem Fall hört die
+Direktion selbst nötigenfalls die betreffenden Ämter und Organe an. Im Falle
+einer Beschwerde gemäss Artikel 88 Abs. 1 ist jedoch Absatz 1 anwendbar.
 2
 Beabsichtigt die Direktion, Elemente der angenommenen Pläne und der
 Vorschriften nicht zu genehmigen oder in ihren Genehmigungsentscheid
@@ -1198,17 +1212,9 @@ hört sie vorgängig gemäss den im Ausführungsreglement festgelegten Modalitä
 3
 Die Direktion prüft die Pläne und Vorschriften unter dem Gesichtspunkt der
 Gesetzes- und Zweckmässigkeit und ihrer Übereinstimmung mit den kantonalen und regionalen Plänen und genehmigt sie.
-
-25
-
-710.1
-
-Raumplanungs- und Baugesetz
-
+4
 Die Pläne und Vorschriften treten mit ihrer Genehmigung in Kraft; vorbehalten bleibt die aufschiebende Wirkung allfälliger Beschwerden, die auf
 Einsprachen zurückgehen. Der Genehmigungsentscheid wird in der im Ausführungsreglement vorgesehenen Form veröffentlicht.
-4
-
 Art. 87
 Wirkungen der Pläne und Vorschriften
 1
@@ -1224,6 +1230,13 @@ der Gemeinde erhobenen Beschwerden, wobei sie allfällige Entschädigungsansprü
 deren Vorschriften betroffen sind, dem Enteignungsgericht vorbehält.
 3
 Die Entscheide der Direktion können mit Beschwerde an das Kantonsgericht angefochten werden.
+
+26
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 89
 Änderung der Pläne und Vorschriften
 1
@@ -1245,21 +1258,13 @@ Planungszonen
 1
 Der Staatsrat und der Gemeinderat sind befugt, auf dem Gemeindegebiet
 Planungszonen im Sinne des Bundesgesetzes festzulegen.
-
-26
-
-710.1
-
-Raumplanungs- und Baugesetz
-
+2
 Eine Planungszone hat vom Beginn der öffentlichen Auflage an eine Geltungsdauer von höchstens 5 Jahren.
 3
 Die Direktion kann die Geltungsdauer aus wichtigen Gründen um bis zu 3
 Jahre verlängern, wenn der neue Zonennutzungsplan innerhalb der Gültigkeitsdauer der Planungszone nicht in Kraft getreten ist.
 4
 Artikel 47 Abs. 3 bleibt vorbehalten.
-2
-
 Art. 91
 Zeitweilige Bausperre
 1
@@ -1269,6 +1274,13 @@ Die Baubewilligungsbehörde kann jedoch zur Verhinderung von schädigenden Verz�
 Amtes Bauten und Anlagen bewilligen, die dem aufgelegten Plan entsprechen.
 3
 Die zeitweilige Bausperre begründet keinen Entschädigungsanspruch.
+
+27
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 92
 Aussetzen eines Verfahrens
 1
@@ -1284,13 +1296,6 @@ einen Detailbebauungsplan zu erstellen beabsichtigt.
 Die Unterbrechung des Verfahrens darf nicht länger als 2 Jahre dauern. Hat
 bis zum Ablauf dieser Frist keine öffentliche Auflage stattgefunden, so wird
 das Verfahren wieder fortgesetzt. Die Unterbrechung des Verfahrens begründet keinen Entschädigungsanspruch.
-
-27
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 2.5 Erschliessung, finanzielle Beteiligung der Grundeigentümerschaft
 und Erschliessungsanspruch
 2.5.1
@@ -1317,6 +1322,12 @@ Hauptstrassennetz sowie die Fussgängerverbindungen;
 b) die wichtigsten Versorgungsanlagen und -leitungen für Energie sowie
 Trink- und Löschwasser;
 c) die erforderlichen Anlagen für die Ableitung und Reinigung des Abwassers und zur Sammlung der Abfälle;
+28
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 d) den angemessenen Anschluss zu einem öffentlichen Verkehrsmittel;
 e) gegebenenfalls die Fahrrad-, Fuss- und Wanderwege.
 2
@@ -1328,13 +1339,6 @@ Erschlossenes Gebiet
 Land gilt als erschlossen, wenn die für die betreffende Nutzungszone erforderliche Erschliessung so weit realisiert ist, dass für die vorgesehenen Bauten
 und Anlagen lediglich noch die Anschlüsse erstellt werden müssen, um deren
 Benutzung zu ermöglichen.
-
-28
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 2.5.1.2 Bau und Unterhalt
 Art. 96
 Groberschliessung
@@ -1358,6 +1362,13 @@ ihr festgelegten Bedingungen unterhalten.
 Verwirklicht die Grundeigentümerschaft die Erschliessung nicht, so kann
 die Gemeinde diese Arbeiten auf deren Kosten ausführen. Nötigenfalls übt
 sie ihr Enteignungsrecht aus.
+
+29
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 98
 
 Gemeinsame Benutzung von privaten Erschliessungseinrichtungen
@@ -1371,12 +1382,6 @@ Erschliessungsausführung
 1
 Die Ausführung der Erschliessung, mit Ausnahme der Mobilitätsinfrastrukturen, untersteht dem Baubewilligungsverfahren. Die Bestimmungen der
 Spezialgesetzgebung bleiben vorbehalten.
-29
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 2.5.2
 
 Finanzielle Beteiligung der Grundeigentümerschaft und
@@ -1396,18 +1401,21 @@ Die Erhebung der Beiträge erfolgt auf der Grundlage eines Gemeindereglements.
 2
 Dieses Reglement legt die Beitragsart nach den Erschliessungsbestandteilen, die aufzuteilenden Auslagen, die Grundsätze und Ansätze der Verteilung,
 die Art der Erhebung und das Verfahren fest.
-Art. 102
 
-Verfahren
+30
 
+710.1
+
+Raumplanungs- und Baugesetz
+
+Art. 102 Verfahren
+1
 Die Beitragstabelle, die den Perimeter und alle die Höhe der Gebühr beeinflussenden Elemente enthält, wird vom Gemeinderat während 30 Tagen aufgelegt. Der Gemeinderat informiert die betroffene Eigentümerschaft schriftlich; diese kann während der Auflagefrist Einsprache erheben.
 2
 Der Gemeinderat entscheidet über die Einsprachen innert 60 Tagen.
 3
 Der Entscheid über die Einsprachen kann direkt mit Beschwerde beim
 Kantonsgericht angefochten werden.
-1
-
 Art. 103 Fälligkeit, Schuldnerin oder Schuldner, Pfandrecht
 1
 Die Beiträge sind im Zeitpunkt der Fertigstellung der Erschliessung geschuldet.
@@ -1417,20 +1425,13 @@ derjenigen Vorzugslasten, die unter die Gewässerschutzgesetzgebung fallen,
 um bis zu 5 Jahre aufgeschoben oder während des gleichen Zeitraums gestaffelt werden.
 3
 Der Gemeinderat kann vom Beginn der Arbeiten an Anzahlungen erheben.
-30
-
-710.1
-
-Raumplanungs- und Baugesetz
-
+4
 Geschuldet werden die Beiträge von derjenigen Person, die im Zeitpunkt
 der öffentlichen Auflage der Beitragstabelle Eigentümerin des Grundstücks
 war.
 5
 Die Bezahlung des Beitrags und der entsprechenden Zinsen wird durch ein
 gesetzliches Grundpfandrecht sichergestellt (Art. 73 EGZGB).
-4
-
 Art. 104 Erschliessungsanspruch
 1
 Erschliesst die Gemeinde die Bauzonen nicht innerhalb der im Erschliessungsprogramm vorgesehenen Fristen, so kann die Eigentümerschaft ihr gegenüber den Erschliessungsanspruch geltend machen.
@@ -1442,6 +1443,13 @@ Ist der Entscheid über den Erschliessungsanspruch rechtskräftig, so kann die
 gesuchstellende Person gemäss der erteilten Bewilligung oder den von der
 zuständigen Behörde genehmigten Plänen die Grundstücke selber erschliessen oder die Erschliessungskosten bevorschussen. Der Kostenanteil der
 Gemeinde ist fällig, sobald die Erschliessungsanlagen verwirklicht sind.
+
+31
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 2.6 Baulandumlegung und Grenzbereinigung
 Art. 105 Zweck
 1
@@ -1458,19 +1466,11 @@ Art. 106 Freiwillige Parzellenumlegung und Grenzbereinigung
 Mehrere Grundeigentümerinnen und -eigentümer können schriftlich vereinbaren, eine Parzellenumlegung oder eine Grenzbereinigung vorzunehmen.
 Sie bezeichnen eine patentierte Geometerin bzw. einen patentierten Geometer
 und, wenn nötig, die Unternehmensdirektion sowie Fachpersonen.
-
-31
-
-710.1
-
-Raumplanungs- und Baugesetz
-
+2
 Nur amtliche Geometerinnen und Geometer im Sinne des Gesetzes über die
 amtliche Vermessung können die öffentlichen Urkunden über die Eigentumsübertragung in den von dieser Gesetzgebung vorgesehenen Formen ausfertigen.
 3
 Die Geometerinnen oder Geometer unterbreiten diese Urkunden der Direktion zur Genehmigung, bevor sie sie zur Eintragung anmelden.
-2
-
 Art. 107 Baulandumlegungsverfahren – Eröffnung
 1
 Der Gemeinderat leitet das Baulandumlegungsverfahren auf Antrag der
@@ -1483,13 +1483,21 @@ Die Durchführung der Baulandumlegung wird mit der Gründung der Baulandumlegung
 Mehrheit der beteiligten Eigentümerschaft, der gleichzeitig mehr als die Hälfte der Grundstückflächen im provisorischen Perimeter gehört. Von der
 Grundeigentümerschaft, die an der Versammlung nicht teilnimmt oder sich
 der Stimme enthält, wird angenommen, dass sie der Genossenschaft beitritt.
-4
+
+32
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Die Gründungsversammlung beschliesst die Statuten der Genossenschaft;
 diese müssen zusammen mit dem provisorischen Perimeter dem Staatsrat zur
 Genehmigung vorgelegt werden.
 5
 Wer im Rahmen der Umlegung Grundstücke erwirbt, tritt in die Rechte und
 Pflichten der früheren Eigentümerschaft ein.
+4
+
 Art. 108 Baulandumlegungsverfahren – Grundsätze
 1
 Das erforderliche Land für den allgemeinen Bedarf der Umlegung, namentlich für die Erschliessung und für öffentliche Bauten und Anlagen, wird
@@ -1502,13 +1510,6 @@ Wert des Landes und erfolgt so, dass die Grundeigentümerinnen und -eigentümer 
 3
 Die Kosten für die Durchführung der Baulandumlegung sowie die Barausgleichs- und Entschädigungszahlungen werden auf die Grundeigentümerschaft im Verhältnis zum erzielten Vorteil verteilt. Diese Kosten werden
 durch ein gesetzliches Grundpfandrecht sichergestellt (Art. 73 EGZGB).
-
-32
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 Art. 109 Baulandumlegungsverfahren – Neuer Zustand
 1
 Der Landumlegungsplan, der den Perimeter, den alten Bestand und die
@@ -1520,6 +1521,13 @@ den Übergangskataster bilden. Dieser muss nach der öffentlichen Auflage
 dem Staatsrat zur Genehmigung unterbreitet werden.
 3
 Mit der Genehmigung erfolgt der Eigentumsübergang, und der neue Zustand der Dienstbarkeiten und Grundlasten tritt in Kraft.
+
+33
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 110 Angeordnete Baulandumlegung
 1
 Kann keine Genossenschaft gebildet werden oder führt sie ihre Aufgaben
@@ -1543,17 +1551,10 @@ Beschwerde ans Kantonsgericht angefochten werden.
 2
 Der Entscheid des Gemeinderats über die Anordnung einer Umlegung kann
 mit Beschwerde gemäss dem Gesetz über die Gemeinden angefochten werden.
-33
-
-710.1
-
-Raumplanungs- und Baugesetz
-
+3
 Die Einspracheentscheide der Schätzungskommission, die Entscheide des
 Vorstands der Genossenschaft und im Fall der angeordneten Umlegung diejenigen des Gemeinderates sind mit Beschwerde an die Rekurskommission für
 Bodenverbesserungen anfechtbar.
-3
-
 Art. 113 Ausführungsreglement
 1
 Der Staatsrat erlässt die Ausführungsvorschriften; diese regeln insbesondere:
@@ -1563,136 +1564,280 @@ c) die Gründung, die Auflösung, die Organe und den Mindestinhalt der
 Statuten der Baulandumlegungsgenossenschaft;
 d) die Vertretung der Gemeinde in den Organen der Genossenschaft;
 e) die Landabtretung für die Erschliessung sowie die Zuteilungsgrundsätze;
-f)
-die Übertragung des Enteignungsrechts auf die Baulandumlegungsgenossenschaft.
-2.7
-2.7.1
 
-Ausgleich und Enteignung
-Ausgleich
-
-Art. 113a Mehrwertabgabe
-1
-Der Ausgleich der erheblichen Vorteile, die durch Planungsmassnahmen
-entstehen, erfolgt über eine Mehrwertabgabe.
-2
-Als erheblicher Vorteil gilt die Werterhöhung eines Grundstücks, die sich
-ergibt aus:
-a) der Einzonung eines Grundstücks in eine Nutzungszone gemäss Artikel
-15 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung;
-b) einer Nutzungsänderung der Zone, in der sich das Grundstück befindet.
-3
-Als Nutzungsänderung gemäss Absatz 2 Bst. b gilt jede wesentliche Änderung der Zonenbestimmung und der Typologie der dort zulässigen Bauten.
-4
-Ab Inkrafttreten der Planungsmassnahme wird die Mehrwertabgabepflicht
-auf das Grundstück auf Antrag der Direktion im Grundbuch angemerkt.
-Art. 113b Höhe der Abgabe
-1
-1 Die Höhe der Abgabe beträgt 20 % des Mehrwerts.
 34
 
 710.1
 
 Raumplanungs- und Baugesetz
 
-Der Mehrwert entspricht der Differenz zwischen den Verkehrswerten eines
-Grundstücks vor und nach Rechtskraft der Planungsmassnahme.
-3
-Für die Bemessung der Abgabe wird der bei einer Massnahme gemäss Artikel 113a Abs. 2 Bst. a errechnete Planungsvorteil um den Betrag gekürzt, der
-innert angemessener Frist ab Inkrafttreten der Planungsmassnahme zur Beschaffung einer landwirtschaftlichen Ersatzbaute zur Selbstbewirtschaftung
-verwendet wird.
-4
-Der Betrag wird bei der Bemessung einer allfälligen Grundstückgewinnsteuer als Teil der Aufwendungen vom steuerbaren Gewinn abgezogen.
-2
+f)
 
-Art. 113c Zuweisung der Einnahmen
+die Übertragung des Enteignungsrechts auf die Baulandumlegungsgenossenschaft.
+
+2.7
+
+Ausgleich und Enteignung
+
+2.7.1
+
+Ausgleich
+
+Art. 113a Mehrwertabgabe
 1
-Vom Abgabenertrag werden 4 % des Mehrwerts dem Bodenverbesserungsfonds zugewiesen.
+Der Ausgleich der erheblichen Vorteile, die durch Planungsmassnahmen
+entstehen, erfolgt über eine Mehrwertabgabe, die vom Kanton erhoben wird.
+1a
+Die Gemeinden können auf der Grundlage der kantonalen Veranlagung
+eine Mehrwertabgabe im Zusammenhang mit Planungsmassnahmen erheben.
+Diese Abgabe beträgt höchstens ein Viertel der kantonalen Abgabe. Der auf
+die Gemeinde entfallende Anteil wird vom kantonalen Anteil abgezogen.
 2
-Der Saldo des Abgabenertrags wird in den Mehrwertfonds eingezahlt. Dieser finanziert in der nachfolgend definierten Prioritätenordnung:
-a) die Entschädigungen bei materieller Enteignung, die sich aus einer Planungsmassnahme ergibt;
-b) die regionalen Richtpläne oder deren Revision und die regionalen und
-kommunalen Studien zur Siedlungsrevitalisierung und –verdichtung;
-c) die in Agglomerationsprogrammen oder regionalen Richtplänen vorgesehenen Infrastrukturen, die eine gute Raumentwicklung oder die Förderung der sanften Mobilität zum Ziel haben;
-d) weitere Massnahmen der Raumplanung gemäss Artikel 3 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung.
-3
-Im Rahmen der Verfügbarkeit werden die Beträge, die für den Verwendungszweck nach Absatz 2 bestimmt sind, vom Mehrwertfonds ausbezahlt.
+Als erheblicher Vorteil gilt die Werterhöhung eines Grundstücks, die sich
+ergibt aus:
+a) der Einzonung eines Grundstücks in eine Nutzungszone gemäss Artikel
+15 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung;
+b) einer Nutzungsänderung der Zone, in der sich das Grundstück befindet;
+c) der Erhöhung der Bebauungsmöglichkeiten eines Grundstücks in der
+Bauzone, wenn diese Erhöhung mindestens 50 % der Geschossfläche
+des ursprünglichen Potenzials ausmacht.
+Als Nutzungsänderung gemäss Absatz 2 Bst. b gilt jede wesentliche Änderung der Zonenbestimmung und der Typologie der dort zulässigen Bauten.
 4
-Der Staatsrat regelt die Grundsätze der Verwaltung des Mehrwertfonds.
-Art. 113d Besteuerung
-1
-Die Direktion nimmt auf Antrag der Kommission für Grundstückerwerb die
-Besteuerung mit einer begründeten Verfügung vor. Diese Verfügung kann
-mit Beschwerde vor dem Kantonsgericht angefochten werden.
-2
-Die Mehrwertabgabe wird im Grundbuch angemerkt. Diese Anmerkung ersetzt die gemäss Artikel 113a Abs. 4 eingetragene Anmerkung.
+…
 3
-Das Recht auf Besteuerung verjährt nach fünf Jahren ab Rechtskraft der Planungsmassnahme gemäss Artikel 113a Abs. 2, aber in jedem Fall nach spätestens zehn Jahren ab diesem Tag. Für den Stillstand und die Unterbrechung
-der Verjährung gilt Artikel 151 Abs. 2 und 3 des Gesetzes vom 6. Juni 2000
-über die direkten Kantonssteuern (DStG) sinngemäss.
+
+Art. 113abis Information der Eigentümerschaft
+1
+Auf der Grundlage der Informationen, die im Gesamtgutachten des Amtes
+zur Vorprüfung enthalten sind (Art. 77), weisen die Gemeinden im erläuternden Bericht, der das Planungsdossier begleitet (Art. 39 Abs. 2), die Grundstücke aus, die möglicherweise der Mehrwertabgabe unterliegen.
+2
+Vor der öffentlichen Auflage ihres Planungsdossiers tragen die Gemeinden
+die Liste der betroffenen Grundstücke in eine vom Kanton zur Verfügung gestellte Informatikanwendung ein, die der unverbindlichen Veröffentlichung
+auf einem Kartenportal dient.
+3
+Auf Antrag der Direktion wird die Unterstellung eines Grundstücks unter
+die Mehrwertabgabe im Grundbuch angemerkt, sobald die Planungsmassnahme in Kraft tritt.
+
 35
 
 710.1
 
 Raumplanungs- und Baugesetz
 
-Art. 113e Fälligkeit
+Art. 113b Höhe der Abgabe
 1
-Die Abgabe wird fällig:
-a) innert sechs Monaten ab Rechtskraft der Baubewilligung, die für die
-erste Baute auf dem betroffenen Grundstück nach dem ordentlichen Bewilligungsverfahren erteilt wurde, mit Ausnahme der Detailerschliessungsbewilligungen und der Fälle nach Absatz 2, oder
-b) im Falle der Veräusserung des Grundstücks gemäss Artikel 42 DStG.
+1 Die Höhe der Abgabe beträgt 20 % des Mehrwerts.
 2
-Die Besteuerung wird in den Fällen nach Artikel 43 DStG aufgeschoben.
+Der Mehrwert entspricht der Differenz zwischen den Verkehrswerten eines
+Grundstücks vor und nach Rechtskraft der Planungsmassnahme.
+2a
+Im Falle einer entgeltlichen Veräusserung wird der vereinbarte Preis grundsätzlich als repräsentativ für den Verkehrswert erachtet. Mangels eines Preises oder falls dieser nicht dem Verkehrswert des Grundstücks entspricht, bemisst sich dieser Wert auf der Grundlage einer Vergleichsmethode oder, bei
+Fehlen hinreichend verlässlicher Vergleichspreise, auf der Grundlage der Residualwertmethode oder anderer offiziell anerkannter Schätzungsmethoden.
+2b
+Ausgaben, die für die Aufwertung des Grundstücks notwendig sind, können vom Verkehrswert abgezogen werden. Der Staatsrat legt die Art dieser
+Ausgaben fest.
 3
-Der Schuldner oder die Schuldnerin der Mehrwertabgabe ist die Eigentümerin oder der Eigentümer des Grundstücks im Zeitpunkt der öffentlichen Auflage der Planungsmassnahme gemäss Artikel 113a Abs. 2.
+Für die Bemessung der Abgabe wird der bei einer Massnahme gemäss Artikel 113a Abs. 2 Bst. a errechnete Planungsvorteil um den Betrag gekürzt, der
+innert einer Frist von 5 Jahren ab Inkrafttreten der Planungsmassnahme zur
+Beschaffung einer landwirtschaftlichen Ersatzbaute zur Selbstbewirtschaftung verwendet wird.
 4
-Wenn mehrere Personen Eigentümerinnen eines Grundstücks sind, haften
-sie solidarisch gegenüber dem Staat.
-5
-Die Erben haften solidarisch für die vom Verstorbenen geschuldete Abgabe
-bis zur Höhe ihres Erbteils.
-Art. 113f Erhebung
+Der Betrag wird bei der Bemessung einer allfälligen Grundstückgewinnsteuer als Teil der Aufwendungen vom steuerbaren Gewinn abgezogen.
+Art. 113c Zuweisung der Einnahmen
 1
-Die kantonale Steuerverwaltung ist für die Erhebung der Mehrwertabgabe
-zuständig.
+Vom kantonalen Abgabenertrag werden 4 % des Mehrwerts dem Bodenverbesserungsfonds zugewiesen.
 2
-Das Recht, die Abgabe zu erheben, verjährt nach fünf Jahren ab ihrer Fälligkeit, aber in jedem Fall nach spätestens zehn Jahren ab diesem Tag. Für den
-Stillstand und die Unterbrechung der Verjährung gilt Artikel 151 Abs. 2 und
-3 DStG sinngemäss.
-3
-Die einschlägigen Bestimmungen über die Erhebung der kantonalen Steuern
-gelten für die Erhebung der Mehrwertabgabe sinngemäss; anderslautende Bestimmungen dieses Gesetzes bleiben vorbehalten.
-Art. 113g Gesetzliches Pfandrecht
-1
-Die Zahlung der geschuldeten Abgabe wird mit einem gesetzlichen Pfandrecht sichergestellt (Art. 73 EGZGB), das gleichzeitig mit der garantierten
-Forderung und ohne Eintragung entsteht.
-2
-Auf Antrag der Direktion wird das Pfandrecht mit der Veranlagungsverfügung im Grundbuch eingetragen.
-3
-Das Pfandrecht wird nach vollständiger Zahlung der Abgabe auf Antrag der
-kantonalen Steuerverwaltung gelöscht.
-
+Der Saldo des kantonalen Abgabenertrags wird in den Mehrwertfonds eingezahlt. Dieser finanziert in der nachfolgend definierten Prioritätenordnung,
+nach Abzug des Betriebsaufwands:
+a) die Entschädigungen bei materieller Enteignung, die sich aus einer Planungsmassnahme ergibt, mit Ausnahme der Entschädigungen, die durch
+eine Vereinbarung zwischen der belangten öffentlichen Körperschaft
+und der Eigentümerin oder dem Eigentümer im Rahmen eines Verfahrens wegen materieller Enteignung vor der Enteignungskommission
+festgelegt werden (Art. 60 und 61 [142] des Gesetzes vom 23. Februar
+1984 über die Enteignung);
+b) die regionalen Richtpläne oder deren Revision und die regionalen und
+kommunalen Studien zur Siedlungsrevitalisierung und –verdichtung;
+c) die in Agglomerationsprogrammen oder regionalen Richtplänen vorgesehenen Infrastrukturen, die eine gute Raumentwicklung oder die Förderung der sanften Mobilität zum Ziel haben;
 36
 
 710.1
 
 Raumplanungs- und Baugesetz
 
+d)
+
+weitere Massnahmen der Raumplanung gemäss Artikel 3 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung.
+3
+Im Rahmen der Verfügbarkeit werden die Beträge, die für den Verwendungszweck nach Absatz 2 bestimmt sind, vom Mehrwertfonds ausbezahlt.
+4
+Der Staatsrat regelt die Grundsätze der Verwaltung des Mehrwertfonds.
+5
+Die Verwendung der Gemeindeabgabe muss raumplanerischen Massnahmen dienen. Diese Zweckbestimmung wird in einem allgemein verbindlichen
+Gemeindereglement festgelegt.
+Art. 113d Besteuerung
+1
+Die kantonale Steuerverwaltung (nachfolgend KSTV) ist die Veranlagungsbehörde für die kantonale und die kommunale Abgabe. Die Veranlagung
+stützt sich auf die vom Bau- und Raumplanungsamt übermittelten Informationen. Die KSTV nimmt die Veranlagung mit einer Verfügung vor.
+Gegen diese Verfügung kann innert 30 Tagen nach Zustellung der Veranlagung eine begründete Einsprache bei der KSTV eingereicht werden.
+1a
+Gegen den Einspracheentscheid kann innert 30 Tagen nach seiner Zustellung beim Kantonsgericht Beschwerde erhoben werden.
+1b
+Auf Antrag der KSTV kann die Finanzdirektion eine externe sachverständige Person mit der Schätzung des Mehrwerts beauftragen. Dieses Mandat
+wird gemäss Artikel 113c Abs. 2 aus dem Mehrwertfonds finanziert.
+2
+…
+3
+Das Recht auf Besteuerung verjährt nach fünf Jahren ab Rechtskraft der Planungsmassnahme gemäss Artikel 113a Abs. 2, aber in jedem Fall nach spätestens zehn Jahren ab diesem Tag. Für den Stillstand und die Unterbrechung
+der Verjährung gilt Artikel 151 Abs. 2 und 3 des Gesetzes vom 6. Juni 2000
+über die direkten Kantonssteuern (DStG) sinngemäss.
+Art. 113dbis Mitwirkung anderer Behörden und Dritter und Nutzung von
+Daten
+1
+Die Verwaltungsbehörden, namentlich die Grundbuchämter, und die
+Gemeinden erteilen auf Anfrage der zuständigen Direktionen und Ämter die
+ihnen zur Verfügung stehenden Auskünfte, soweit diese für die Anwendung
+der gesetzlichen Bestimmungen über die Mehrwertabgabe erforderlich sind.
+Die mitgeteilten Elemente sind insbesondere die Veräusserungspreise von
+Grundstücken, wenn diese für die Schätzung des Mehrwerts erforderlich
+sind.
+
+37
+
+710.1
+
+Raumplanungs- und Baugesetz
+
+Die Grundbuchämter ermöglichen den zuständigen Direktionen und Ämtern
+eine Einsicht in die Anmerkungen nach Artikel 113a bis Abs. 3 und melden der
+Direktion Eigentumsübertragungen an Grundstücken, die Gegenstand solcher
+Anmerkungen sind.
+3
+Die zuständigen Direktionen und Ämter können darüber hinaus die folgenden Daten nutzen, soweit sie für die Bearbeitung der Veranlagungsdossiers
+erforderlich sind:
+a) Name und Vorname, Geburtsdatum, AHV-Nummer und die Adresse
+der Eigentümerschaft der abgabepflichtigen Grundstücke oder von Anteilen an gemeinschaftlichem Eigentum an diesen Grundstücken;
+b) Daten, die in den Baubewilligungsdossiers enthalten sind.
+4
+Die KSTV kann der externen sachverständigen Person, die mit der Schätzung beauftragt ist, alle in ihrem Besitz befindlichen Informationen übermitteln, die für die Schätzung notwendig sind.
+2
+
+Art. 113e Fälligkeit
+1
+Die Abgabe wird fällig:
+a) innert sechs Monaten ab Rechtskraft der Baubewilligung, die für die
+erste Baute auf dem betroffenen Grundstück nach dem ordentlichen Bewilligungsverfahren erteilt wurde, mit Ausnahme der Detailerschliessungsbewilligungen oder
+b) im Falle der Veräusserung des Grundstücks gemäss Artikel 42 DStG.
+2
+Die auf das gesamte Grundstück geschuldete Mehrwertabgabe ist anteilig
+zahlbar entsprechend:
+a) den bebauten oder veräusserten Parzellen, wenn das betroffene Grundstück geteilt wurde;
+b) den veräusserten Anteilen eines gemeinschaftlichen Eigentums, mit
+Ausnahme des Falles nach Artikel 113ebis Abs. 2 Bst. c.
+3
+…
+4
+…
+5
+…
+Art. 113ebis Aufgeschobene Fälligkeit
+1
+Die Besteuerung wird in den Fällen nach Artikel 43 Abs. 1 Bst. a-c DStG
+aufgeschoben.
+
+38
+
+710.1
+
+Raumplanungs- und Baugesetz
+
+Steht die Besteuerung des Mehrwerts mit einer Nutzungsänderung oder mit
+einer Erhöhung der Bebauungsmöglichkeiten im Sinne von Artikel 113a Abs.
+2 Bst. b in Zusammenhang, so wird die Zahlung der Abgabe ebenfalls für den
+gesamten geschuldeten Betrag aufgeschoben:
+a) wenn das noch zur Verfügung stehende Baupotenzial nur vernachlässigbar genutzt wird;
+b) wenn die Baubewilligung für eine Baute oder Anlage erteilt wird, die
+für eine landwirtschaftliche Bewirtschaftung erforderlich ist und auf einem Grundstück vorgesehen wird, das der Gesetzgebung über das bäuerliche Bodenrecht untersteht;
+c) im Falle der Veräusserung eines Anteils an Stockwerkeigentum.
+3
+Bei einer Handänderung, welche die Fälligkeit der Abgabe nicht auslöst,
+geht die Pflicht zur Tragung der Abgabe von Amtes wegen auf die neue
+Eigentümerschaft über.
+4
+Der Staatsrat legt die Modalitäten der Anwendung von Absatz 2 im Ausführungsreglement fest.
+2
+
+Art. 113eter Schuldnerin oder Schuldner
+1
+Schuldnerin oder Schuldner der Mehrwertabgabe ist die Eigentümerin oder
+der Eigentümer des Grundstücks zum Zeitpunkt des Inkrafttretens der Planungsmassnahme gemäss Artikel 113a Abs. 2.
+2
+Die Schuldnerin oder der Schuldner ist jedoch die Eigentümerin oder der
+Eigentümer des Grundstücks zum Zeitpunkt der öffentlichen Auflage der Planungsmassnahme, wenn sie oder er eine Baubewilligung gemäss Artikel 91
+Abs. 2 erhalten hat.
+3
+Liegen mehrere Schuldnerinnen und Schuldner vor, haften sie solidarisch
+für die Zahlung.
+4
+Die Erbinnen und Erben haften solidarisch für die von der Verstorbenen
+oder vom Verstorbenen geschuldete Abgabe bis zur Höhe ihres Erbteils.
+Art. 113f Erhebung
+1
+Die KSTV ist für die Erhebung der Mehrwertabgabe, einschliesslich der
+Gemeindeabgabe im Sinne von Artikel 113a Abs. 1a, zuständig. Den
+Gemeinden werden keine Kosten und Gebühren für die zentrale Erhebung
+der Abgabe in Rechnung gestellt.
+1a
+Die Rechnung wird der Schuldnerin oder dem Schuldner mit einer dreissigtägigen Zahlungsfrist zugesandt. Nach Ablauf dieser Frist sind Verzugszinsen zum Satz, der gemäss Artikel 207 Abs. 3 DStG festgelegt wird, zu zahlen.
+39
+
+710.1
+
+Raumplanungs- und Baugesetz
+
+Wenn die Zahlung trotz Mahnung nicht geleistet wird, kann eine Betreibung eingeleitet werden. Die Kosten der Eintreibung gehen zu Lasten der
+Schuldnerin oder des Schuldners.
+1c
+Ist die Zahlung der Abgabe innert der vorgeschriebenen Frist für die
+Schuldnerin oder den Schuldner mit einer erheblichen Härte verbunden, so
+kann die Bezugsbehörde auf begründeten Antrag hin einen Zahlungsaufschub
+oder die Möglichkeit einer Ratenzahlung gewähren. Der Verzugszins ist weiterhin geschuldet.
+2
+Das Recht, die Abgabe zu erheben, verjährt nach fünf Jahren ab ihrer Fälligkeit, aber in jedem Fall nach spätestens zehn Jahren ab diesem Tag. Für den
+Stillstand und die Unterbrechung der Verjährung gilt Artikel 151 Abs. 2 und
+3 DStG sinngemäss.
+3
+…
+1b
+
+Art. 113g Gesetzliches Pfandrecht
+1
+Die Zahlung der geschuldeten Abgabe wird mit einem gesetzlichen Pfandrecht sichergestellt (Art. 73 EGZGB), das gleichzeitig mit der garantierten
+Forderung und ohne Eintragung entsteht.
+2
+Auf Antrag der KSTV wird das Pfandrecht mit der Veranlagungsverfügung
+im Grundbuch eingetragen.
+3
+Das Pfandrecht wird nach vollständiger Zahlung der Abgabe auf Antrag der
+KSTV gelöscht.
 Art. 113h Befreiung
 1
-Öffentlich-rechtliche Körperschaften werden von der Mehrwertabgabe befreit, wenn sie Eigentümerinnen von Grundstücken sind, für die eine Planungsmassnahme nach Artikel 113a Abs. 2 getroffen wird und wenn diese
+Der Staat, die Gemeinden und die Gemeindeverbände sind von der Mehrwertabgabe befreit.
+2
+Die übrigen öffentlich-rechtlichen Körperschaften und die öffentlich-rechtlichen Anstalten mit eigener Rechtspersönlichkeit, die Eigentümer von
+Grundstücken sind, die Gegenstand einer der Planungsmassnahmen nach Artikel 113a Abs. 2 sind, sind von der Mehrwertabgabe befreit, wenn diese
 Grundstücke der Erfüllung von Aufgaben im öffentlichen Interesse dienen,
 die sie selbst oder durch Zuständigkeitsdelegation ausführen.
-2
-Als öffentlich-rechtliche Körperschaften gemäss Absatz 1 gelten:
-a) der Staat;
-b) die Gemeinden und die Gemeindeverbände;
-c) die übrigen öffentlich-rechtlichen Körperschaften, und
-d) die öffentlich-rechtlichen Anstalten mit eigener Rechtspersönlichkeit.
+a) …
+b) …
+c) …
+d) …
 3
 Die Werterhöhung eines Grundstücks nach einer Planungsmassnahme gemäss Artikel 113a Abs. 2 wird von der Mehrwertabgabe befreit, wenn die
 Werterhöhung einen Gesamtbetrag von 20'000 Franken nicht übersteigt.
+40
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 2.7.2
 
 Enteignung
@@ -1718,24 +1863,16 @@ Schulen, Spitäler, Institutionen des sozial-medizinischen Bereichs, Verwaltungs
 …
 3.
 Anlagen für die Wasser- und Energieversorgung sowie für das Fernmeldewesen;
-37
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 4.
-5.
-6.
-7.
-8.
-
 Mobilitätsinfrastrukturen, Parks, öffentliche Plätze und Brunnen;
+5.
 öffentliche Anlagen für kulturelle Zwecke, Sport- und Erholungsanlagen, Skipisten und Bergbahnen;
+6.
 Schiffs- und Bootshäfen;
+7.
 unter Schutz gestellte Naturgüter;
+8.
 Infrastrukturen für das Sammeln tierischer Abfälle.
-
 Art. 117 Gebäude, Erschliessungsanlagen und Plätze öffentlichen Nutzens
 1
 Hat das Gemeinwesen nach Ablauf von 15 Jahren seit Genehmigung eines
@@ -1745,13 +1882,20 @@ der Eigentumsbeschränkung betroffene Eigentümerschaft vom Gemeinwesen
 verlangen, dass es diese Grundstücke innert Jahresfrist erwirbt oder das Enteignungsverfahren einleitet; wird keine dieser Massnahmen getroffen, so teilt
 die zuständige Behörde die Grundstücke nach dem Verfahren der Artikel 83
 ff. einer anderen Nutzungszone zu.
-2
+41
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 In diesem Falle, auch wenn das Gemeinwesen rechtsgültig auf das Projekt
 verzichtet, kann die Eigentümerschaft eine Entschädigung gemäss den Bestimmungen über die materielle Enteignung geltend machen, sofern die Einschränkung ihr in der Zwischenzeit einen Schaden verursacht hat. Dieser Anspruch verjährt ein Jahr nach Inkrafttreten der Planänderung.
 3
 Bei formeller Enteignung berücksichtigt das Gericht bei der Bemessung der
 Entschädigung den gesamten Schaden, der der enteigneten Person in der
 Zwischenzeit durch die Einschränkung entstanden ist.
+2
+
 Art. 118 Anlagen auf Privatgrundstücken
 1
 Die Kantons- und Gemeindebehörden sind befugt, auf Privatgrundstücken
@@ -1764,16 +1908,8 @@ Die Behörde wendet sich zu diesem Zweck an die Eigentümerschaft, deren
 Wünsche über den Standort und die Anbringungsart dieser Installationen
 nach Möglichkeit berücksichtigt werden. Bei einem Einwand einer Eigentümerin oder eines Eigentümers entscheidet die Oberamtsperson auf Begehren
 der Behörde.
-
-38
-
-710.1
-
-Raumplanungs- und Baugesetz
-
-Eine Entschädigung ist nur bei einer erheblichen Behinderung in der Benützung der Liegenschaft geschuldet. Im Streitfall entscheidet das Enteignungsgericht.
 3
-
+Eine Entschädigung ist nur bei einer erheblichen Behinderung in der Benützung der Liegenschaft geschuldet. Im Streitfall entscheidet das Enteignungsgericht.
 3 Bauten
 3.1 Bauvorschriften
 Art. 119 Ausführungsbestimmungen
@@ -1787,13 +1923,18 @@ Staatsrat kann weitere Begriffe definieren, sofern sie nicht Gegenstand der
 interkantonalen Vereinbarung sind.
 3
 Der Staatsrat kann Richtlinien und Normen von Fachorganisationen verbindlich erklären.
+
+42
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 120 Gemeindereglement
 1
 Die Gemeinden können im Rahmen der kantonalen Vorschriften und Begriffsdefinitionen in ihrem Reglement Bauvorschriften erlassen.
-Art. 121
-
-Naturgefahren – Neue Bauten und Anlagen
-
+Art. 121 Naturgefahren – Neue Bauten und Anlagen
+1
 Auf einem Grundstück, das einer erheblichen Gefahr ausgesetzt ist, dürfen
 keine Bauten und Anlagen erstellt werden; ausgenommen sind standortgebundene Bauten und Anlagen von überwiegendem öffentlichen Interesse.
 2
@@ -1802,23 +1943,11 @@ durch Schutz- und Sicherheitsmassnahmen gewährleistet werden kann.
 3
 In Gebieten geringer Gefährdung können je nach Art des Projekts ebenfalls
 besondere Massnahmen verlangt werden.
-1
-
 Art. 122 Naturgefahren – Bestehende Bauten und Anlagen
 1
 An bestehenden Bauten und Anlagen, die einer erheblichen Gefahr ausgesetzt sind, dürfen nur Unterhaltsarbeiten ausgeführt werden. Je nach Höhe
 des Risikos können Umbauarbeiten und geringfügige Bauten bewilligt werden.
-
-39
-
-710.1
-
-Raumplanungs- und Baugesetz
-
-Art. 123
-
-Naturgefahren
-c) Beweislast und Entschädigungsausschluss
+Art. 123 Naturgefahren – Beweislast und Entschädigungsausschluss
 1
 Wird das Bestehen einer Gefahr bestritten, so trägt der Staat die Beweislast,
 bis der Ortsplan, der die auf der Grundlage der Gefahrenkarten zu treffenden
@@ -1834,6 +1963,13 @@ berücksichtigt werden.
 2
 In der geschlossenen Bauweise müssen die Bauten grundsätzlich an der
 Grundstücksgrenze erstellt werden. Im Ortsplan werden die weiteren Vorschriften, namentlich diejenigen über die Gebäudetiefen, die vertikalen Profile und die Baulinien, festgelegt.
+
+43
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 125 Abstimmung und Gestaltung
 1
 Bauten und Anlagen sowie die Aussenräume müssen auf die bauliche und
@@ -1854,13 +1990,6 @@ b) der eine wichtige Infrastrukturfunktion zukommt, oder
 c) die ein Umweltrisiko darstellt.
 3
 Diese Bauwerke müssen verstärkt werden, wenn der Erdbebenschutz verhältnismässig ist und vernünftigerweise zugemutet werden kann.
-
-40
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 Art. 128 Sicherheit und Schutz der Gesundheit
 1
 Bauten und Anlagen müssen entsprechend ihrem Zweck so erstellt werden,
@@ -1877,11 +2006,19 @@ b) Wohngebäude mit 8 oder mehr Wohneinheiten;
 c) Wohngebäude mit 6 oder mehr Wohneinheiten und mindestens 3
 Wohnstockwerken;
 d) Gebäude, die bedeutenden Arbeitszwecken dienen.
-2
+
+44
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Wohnungen in Wohngebäuden mit 8 oder mehr Wohneinheiten sowie Wohnungen in Wohngebäuden mit 6 oder mehr Wohneinheiten und mindestens 3
 Wohnstockwerken müssen den Grundsätzen des hindernisfreien und anpassbaren Wohnbaus entsprechen.
 3
 Im Übrigen bleiben die Vorschriften des Bundesgesetzes über die Beseitigung von Benachteiligungen von Menschen mit Behinderung vorbehalten.
+2
+
 Art. 130
 
 Geschossflächen-, Baumassen-, Überbauungs- und Grünflächenziffern
@@ -1896,15 +2033,8 @@ Art. 131 Übertragung der Ausnützung
 Eine Ausnützung kann auf benachbarte oder nahe liegende Grundstücke innerhalb der gleichen Zone übertragen werden; die Übertragung ist Gegenstand einer Anmerkung im Grundbuch, die nur nach Begutachtung durch die
 Gemeinde und mit der Zustimmung der Oberamtsperson gelöscht werden
 kann.
-41
-
-710.1
-
-Raumplanungs- und Baugesetz
-
-Die erworbene oder die abgetretene Ausnützung muss in jedem Baubewilligungsgesuch für ein von einer Ausnützungsübertragung betroffenes Grundstück angegeben werden.
 2
-
+Die erworbene oder die abgetretene Ausnützung muss in jedem Baubewilligungsgesuch für ein von einer Ausnützungsübertragung betroffenes Grundstück angegeben werden.
 Art. 132 Abstandsvorschriften – Grenzabstand
 1
 Bei offener Bauweise beträgt der Mindestabstand eines Gebäudes zur
@@ -1917,27 +2047,26 @@ Der Staatsrat kann zulassen, dass Nebengebäude, Kleinbauten sowie unterirdische
 4
 Der Staatsrat bestimmt, in welchen Fällen der Grenzabstand erhöht werden
 muss.
+
+45
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 133 Abstandsvorschriften – Abweichungsvertrag
 1
 Die Eigentümerschaft kann schriftlich vereinbaren, von den Vorschriften
 über die Grenzabstände abzuweichen.
 Art. 134
 
-Abstandsvorschriften
-c) Besondere Regelung der Abstandsvorschriften
+Abstandsvorschriften – Besondere Regelung der Abstandsvorschriften
 1
 Die Abstandsvorschriften der Spezialgesetzgebung bleiben vorbehalten.
 2
 In einem Zonennutzungs- oder Detailbebauungsplan können die Mindestabstände, die von Bauten und Anlagen gegenüber vorhandenen oder projektierten Verkehrsanlagen, Gewässern, Wäldern, Grundstücksgrenzen und Aussichtspunkten eingehalten werden müssen, durch Baulinien geregelt werden.
 Baulinien gehen allen andern Grenz- und Abstandsvorschriften vor. Pflichtbaulinien schreiben vor, dass an die Baulinie gebaut werden muss.
-
-42
-
-710.1
-
-Raumplanungs- und Baugesetz
-
-3.2 Bau , Abbruch , Standortbewilligung
+3.2 Bau-, Abbruch-, Standortbewilligung
 3.2.1
 
 Allgemeine Bestimmungen
@@ -1956,7 +2085,15 @@ Ausführungsreglement bezeichnet die Objekte, für die keine Bewilligung erforde
 Soweit es sich um Projekte von grosser Tragweite handelt, kann die
 Gemeinde von der Bauherrschaft finanzielle Nachweise oder Sicherheiten
 verlangen.
+
+46
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 135a Gesuche
+1
 Das Gesuch um eine Bau-, Abbruch- oder Standortbewilligung beziehungsweise das Vorprüfungsgesuch wird zusammen mit den Plänen und Anhängen
 mit der durch den Staat zur Verfügung gestellten Informatikanwendung für
 das Baubewilligungsverfahren bei der zuständigen Behörde eingereicht.
@@ -1969,14 +2106,6 @@ Der Staatsrat legt die Bedingungen fest, unter denen eine Verwaltungsbehörde au
 Der Staatsrat kann die Einreichung von Unterlagen in Papierform in genügender Anzahl fordern.
 5
 Die Bürgerinnen und Bürger haben die Möglichkeit, über eine Fernverbindung auf die elektronischen Unterlagen für die öffentliche Auflage zuzugreifen.
-1
-
-43
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 Art. 135b Informatikanwendung für das Baubewilligungsverfahren
 1
 Der Staat entwickelt und betreibt eine Anwendung für das Baubewilligungsverfahren; dabei berücksichtigt er die Bedürfnisse der Personen und Behörden, die im Verfahren mitwirken. Er trägt die entsprechenden Kosten.
@@ -1992,6 +2121,13 @@ Jedes Bauprojekt kann Gegenstand eines Vorprüfungsgesuchs sein mit dem
 Zweck, die gesuchstellende Person über die Zulässigkeit des Projekts zu informieren.
 2
 Das Baubewilligungsverfahren bleibt vorbehalten.
+
+47
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 138
 
 Untersuchungen und Sondierungen an geschützten oder ins Verzeichnis aufgenommenen Kulturgütern
@@ -2014,13 +2150,6 @@ Verfahren der Gemeinderat.
 2
 Das Ausführungsreglement legt fest, welche Bauvorhaben nach welchem
 Verfahren behandelt werden.
-
-44
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 Art. 140 Verfahren
 1
 Jedes Baubewilligungsgesuch, das im ordentlichen Verfahren behandelt
@@ -2037,6 +2166,13 @@ von öffentlichem Nutzen nach Artikel 116 realisiert werden, so legt die Oberamt
 5
 Der Staatsrat legt im Ausführungsreglement das Baubewilligungsverfahren
 fest.
+
+48
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 141 Beschwerde
 1
 Gegen die Entscheide der Oberamtsperson über Baubewilligungsgesuche
@@ -2057,13 +2193,6 @@ nach dem Gesetz zur Beschwerde berechtigten Behörden.
 5
 Die Beschwerde hat keine aufschiebende Wirkung; diese kann jedoch von
 Amtes wegen oder auf Antrag hin angeordnet werden.
-
-45
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 Art. 142 Sicherheiten
 1
 Wurde die aufschiebende Wirkung auf Antrag der beschwerdeführenden
@@ -2081,6 +2210,13 @@ Die beschwerdeführende Partei muss den durch die aufschiebende Wirkung
 entstandenen Schaden ersetzen, wenn sie arglistig oder grobfahrlässig gehandelt hat.
 2
 Die Schadenersatzklage ist beim Zivilgericht zu erheben.
+
+49
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 144 Vorzeitiger Baubeginn
 1
 Ausnahmsweise kann die zuständige Baubewilligungsbehörde den vorzeitigen Baubeginn unter den im Ausführungsreglement festgelegten Voraussetzungen bewilligen.
@@ -2098,13 +2234,6 @@ Eine Baubewilligung kann von der Behörde, die sie erteilt hat, widerrufen
 werden, sofern ein überwiegendes öffentliches Interesse es rechtfertigt.
 2
 Das Recht auf Entschädigung bleibt vorbehalten.
-
-46
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 Art. 147 Abweichungen – Zuständigkeiten
 1
 Abweichungen werden von der jeweils zuständigen Baubewilligungsbehörde zugelassen.
@@ -2119,6 +2248,13 @@ Die betroffenen Nachbarn werden mit eingeschriebenem Brief benachrichtigt.
 Die Abweichung kann vorübergehend oder endgültig bewilligt werden.
 4
 Die in der Spezialgesetzgebung enthaltenen Bestimmungen über Abweichungen bleiben vorbehalten.
+
+50
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 149 Abweichungen – Entschädigung Dritter
 1
 Wer von einer benachbarten Person, die mit einer Ausnahmebewilligung
@@ -2141,13 +2277,6 @@ Sonderbewilligung der Direktion.
 Von der Abbruchbewilligung kann erst Gebrauch gemacht werden, wenn
 die Beschwerdefrist abgelaufen ist oder einer allfälligen Beschwerde keine
 aufschiebende Wirkung erteilt wurde.
-
-47
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 Art. 151 Besondere Bedingungen
 1
 Würde sich der Abbruch eines Gebäudes nachteilig auf seine Umgebung
@@ -2165,14 +2294,25 @@ Handelt es sich um ein bedeutendes oder besondere Probleme aufweisendes
 Projekt, so kann die gesuchstellende Person vor Einreichung des Baubewilligungsgesuchs ein Standortbewilligungsgesuch unterbreiten.
 2
 Die Gemeinde kann die Einreichung eines solchen Gesuchs verlangen.
-Art. 153 Verfahren und Geltungsdauer der Standortbewilligung
-1
+Art. 153
+
+Verfahren und Geltungsdauer der Standortbewilligung
+
 Für die Standortbewilligung ist das Baubewilligungsverfahren anwendbar;
 eine Verlängerung im Sinne von Artikel 145 Abs. 2 ist jedoch ausgeschlossen.
-2
+1
+
+51
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Eine Standortbewilligung, zu der nicht innert Jahresfrist ein Baubewilligungsgesuch eingereicht wird, wird hinfällig.
 3
 Gegen Elemente des Baubewilligungsgesuchs, über die bereits bei der Erteilung der Standortbewilligung entschieden wurde, kann keine Einsprache erhoben werden.
+2
+
 3.3
 
 Materialabbau
@@ -2185,25 +2325,12 @@ um Abbau oder Ablagerung ein Baubewilligungsgesuch einreichen.
 Die Eröffnung oder Erweiterung einer Materialabbaustelle muss durch die
 Bedürfnisse der Region und der Betreiberin oder des Betreibers gerechtfertigt
 sein.
-Art. 155
-
-Abbaubewilligung – Grundsätze
-
+Art. 155 Abbaubewilligung – Grundsätze
+1
 Eine Abbaubewilligung, die die Direktion nach dem ordentlichen Baubewilligungsverfahren erteilt, ist erforderlich für:
 a) jede Ausbeutung des Bodens zu Abbauzwecken;
-1
-
-48
-
-710.1
-
-Raumplanungs- und Baugesetz
-
-b)
-c)
-
-die Wiedereröffnung einer aufgegebenen Materialabbaustelle;
-die Erweiterung oder Änderung des Perimeters oder der Geländeprofile
+b) die Wiedereröffnung einer aufgegebenen Materialabbaustelle;
+c) die Erweiterung oder Änderung des Perimeters oder der Geländeprofile
 einer bereits bewilligten Materialabbaustelle;
 d) die Deponien und die Aufschüttungen von mehr als 20'000 m³ .
 2
@@ -2220,8 +2347,16 @@ Art. 156 Abbaubewilligung – Anpassung und Widerruf
 1
 Die Direktion kann die Abbaubewilligung bei erheblich veränderten Verhältnissen ändern; dies gilt namentlich dann, wenn die Abbaubedingungen
 dem geltenden Recht angepasst werden müssen.
-2
+
+52
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Die Direktion kann die Abbaubewilligung widerrufen, wenn die Bedingungen der Bewilligung nicht eingehalten werden oder ein überwiegendes öffentliches Interesse es rechtfertigt. Artikel 146 Abs. 2 ist anwendbar.
+2
+
 Art. 157 Übertragung der Bau- und der Abbaubewilligung
 1
 Beim Wechsel der Betreiberin oder des Betreibers ersucht die Nachfolgerin
@@ -2239,27 +2374,25 @@ Zusammenhang mit einer Rodung sichergestellt werden können.
 3
 Der Staatsrat legt den Tarif für die Garantien nach den Absätzen 1 und 2
 fest.
-49
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 Art. 159 Finanzielle Sicherheiten – Überprüfung und Freigabe
 1
 Die finanziellen Sicherheiten werden bei jedem Gesuch um eine Abbaubewilligung überprüft.
 2
 Sie werden freigegeben, sobald die Betreiberin oder der Betreiber ihren
 Verpflichtungen nachgekommen ist.
-Art. 160
-
-Finanzielle Sicherheiten
-c) Haftpflichtversicherung
+Art. 160 Finanzielle Sicherheiten – Haftpflichtversicherung
 1
 Die Betreiberin oder der Betreiber und die Eigentümerschaft sind verpflichtet, eine ausreichende Versicherung zur Deckung ihrer Haftpflichtrisiken abzuschliessen.
 2
 Vor Erteilung der Baubewilligung muss die Betreiberin oder der Betreiber
 der Direktion einen Versicherungsnachweis zustellen.
+
+53
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 161 Unterhaltskosten für Gemeindestrassen
 1
 Die Gemeinde kann für Unterhalts- und Instandstellungskosten an Gemeindestrassen, die durch den Materialabbau verursacht worden sind, einen Beitrag verlangen.
@@ -2279,12 +2412,6 @@ Art. 164 Wiederinstandsetzung des Geländes
 Spätestens am Ende des Materialabbaus muss die Betreiberin oder der Betreiber oder, wenn diese Person nicht belangt werden kann, die Eigentümerschaft sämtliche Anlagen und Bauten der Materialabbaustelle innert Jahresfrist räumen.
 2
 Die Betreiberin oder der Betreiber kann die Kontrolle über die Instandsetzung frühestens ein Jahr nach der Wiederbewirtschaftung des Geländes verlangen.
-50
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 3.4 Baupolizei
 Art. 165 Kontrolle der Arbeiten
 1
@@ -2297,6 +2424,13 @@ verlangen sie das Einschreiten der Gemeinde oder der Oberamtsperson.
 3
 Die Oberamtsperson vergewissert sich, dass die Gemeinden ihre Kontrollpflicht sorgfältig ausüben. Falls nötig, ersucht sie die betreffenden Ämter und
 staatlichen Organe um Mithilfe.
+
+54
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 166 Übereinstimmungsnachweis
 1
 Die Bauherrschaft muss unter Mitwirkung einer befähigten Person nach Artikel 8 einen Übereinstimmungsnachweis erstellen, der bestätigt, dass das
@@ -2321,16 +2455,9 @@ betroffenen Personen und Organe verfügen, dass Änderungen und Anpassungen vorg
 und das Gelände wieder hergestellt wird. Wenn die Umstände es erfordern,
 kann die Oberamtsperson ein Bezugs- oder Nutzungsverbot aussprechen. Die
 Strafmassnahmen bleiben vorbehalten.
-51
-
-710.1
-
-Raumplanungs- und Baugesetz
-
+4
 Wurden Arbeiten ausserhalb der Bauzone ohne Bewilligung oder in Verletzung der in diesem Bereich anwendbaren Bestimmungen erstellt, so ist die
 Direktion zuständig, die Massnahmen nach Absatz 3 zu treffen.
-4
-
 Art. 168 Bezugsbewilligung
 1
 Räume eines neuen, umgebauten oder renovierten Gebäudes, die dem Aufenthalt oder dem Empfang von Personen dienen, dürfen nur bezogen werden,
@@ -2338,8 +2465,15 @@ wenn die Gemeinde gestützt auf den Übereinstimmungsnachweis eine Bewilligung a
 2
 Die Bewilligung kann provisorisch erteilt werden, wenn die Innen- und
 Aussenarbeiten so weit fortgeschritten sind, dass für die Sicherheit und Gesundheit der Bewohner keine Gefahr besteht und die notwendige Erschliessung verwirklicht ist.
-3
+55
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Die Gemeinde oder die Oberamtsperson kann die Bezugsbewilligung entziehen, wenn die Räume den Sicherheits- und Hygienevorschriften nicht entsprechen.
+3
+
 Art. 169 Unterhaltspflicht
 1
 Die bebauten und unbebauten Liegenschaften müssen zur Gewährleistung
@@ -2359,15 +2493,8 @@ f)
 die von ihrem Grundstück ausgehenden übermässigen Emissionen zu
 unterlassen oder zu vermindern;
 g) die bezogenen Räumlichkeiten zu räumen, wenn diese den Sicherheitsund Hygienevorschriften nicht genügen.
-52
-
-710.1
-
-Raumplanungs- und Baugesetz
-
-Die Oberamtsperson kann eine Massnahme nach Absatz 1 von Amtes wegen anordnen.
 2
-
+Die Oberamtsperson kann eine Massnahme nach Absatz 1 von Amtes wegen anordnen.
 Art. 171 Ersatzvornahme
 1
 Wenn die Eigentümerschaft innert einer angemessenen, von der Direktion,
@@ -2377,11 +2504,18 @@ Kosten der Eigentümerschaft ausführen lassen.
 2
 Ist Gefahr im Verzug oder von vornherein ersichtlich, dass die Eigentümerschaft ihre Verpflichtung innert angemessener Frist nicht selber erfüllen will
 oder kann, so kann die Ersatzvornahme ohne vorgängige Androhung durchgeführt werden.
-3
+56
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Der Betrag der in der Schlussabrechnung zusammengestellten Kosten kann
 mit Beschwerde angefochten werden. Es kann nur Willkür gerügt werden.
 4
 Die Kosten für die Ersatzvornahme werden durch ein gesetzliches Grundpfandrecht sichergestellt (Art. 73 EGZGB).
+3
+
 Art. 172 Wiederaufbau aus Gründen der Siedlungsgestaltung
 1
 Wird ein Gebäude, das sich in die geschlossene Bauweise einfügt, durch
@@ -2399,19 +2533,9 @@ Art. 173
 1
 Mit einer Busse bis zu 50'000 Franken wird bestraft, wer:
 a) ohne Bewilligung oder in Verletzung der Pläne, der Bewilligungsbedingungen oder einer Schutzmassnahme ein Bauprojekt oder einen Abbruch ausführt oder ausführen lässt;
-53
-
-710.1
-
-Raumplanungs- und Baugesetz
-
-b)
-c)
-d)
-
-den Bauvorschriften des Gesetzes oder Reglements zuwiderhandelt;
-den Bedingungen der Abbaubewilligung zuwiderhandelt;
-mit dem Abbruch einer Baute oder Anlage vor Ablauf der Beschwerdefrist oder in Verletzung der angeordneten aufschiebenden Wirkung beginnt;
+b) den Bauvorschriften des Gesetzes oder Reglements zuwiderhandelt;
+c) den Bedingungen der Abbaubewilligung zuwiderhandelt;
+d) mit dem Abbruch einer Baute oder Anlage vor Ablauf der Beschwerdefrist oder in Verletzung der angeordneten aufschiebenden Wirkung beginnt;
 e) im Rahmen des Übereinstimmungsnachweises unzutreffende Angaben
 macht.
 2
@@ -2419,7 +2543,15 @@ Es kann eine Busse bis 500'000 Franken ausgesprochen werden in schweren
 Fällen, namentlich wenn:
 a) ein Projekt trotz verweigerter Baubewilligung verwirklicht wird;
 b) es sich um einen Rückfall handelt;
-c) an geschützten oder ins Verzeichnis aufgenommen Gebäuden unerlaubte Arbeiten vorgenommen werden.
+57
+
+710.1
+
+Raumplanungs- und Baugesetz
+
+c)
+
+an geschützten oder ins Verzeichnis aufgenommen Gebäuden unerlaubte Arbeiten vorgenommen werden.
 3
 Es kann die Einziehung von Vermögenswerten, die aus einem Verstoss nach
 den Absätzen 1 oder 2 resultieren, oder eine entsprechende Ersatzforderung
@@ -2443,32 +2575,28 @@ begangen wurde.
 Art. 174 Geltende Pläne und Reglemente
 1
 Die Bestimmungen des vorliegenden Gesetzes sind auf die vor dessen Inkraftsetzung genehmigten Pläne und Reglemente anwendbar.
-Art. 175
-
-Anpassung der Ortspläne
-
+Art. 175 Anpassung der Ortspläne
+1
 Innert 5 Jahren nach Inkrafttreten dieses Gesetzes müssen die Gemeinden
 ihre Ortspläne anpassen.
-1
-
-54
-
-710.1
-
-Raumplanungs- und Baugesetz
-
+2
 Haben die Gemeinden, deren Ortsplan ein ländliches Siedlungsgebiet im
 Sinne von Artikel 53 des Raumplanungs- und Baugesetzes vom 9. Mai 1983
 vorsieht, bei Ablauf der Frist weder eine Gesamtrevision noch eine Änderung
 ihres Ortsplans öffentlich aufgelegt, so sind die ländlichen Siedlungsgebiete
 aufgehoben und die darin enthaltenen Flächen werden als Landwirtschaftszonen betrachtet.
-2
-
 Art. 176 Bewilligungsgesuche
 1
 Bewilligungsgesuche, die vor dem Inkrafttreten dieses Gesetzes öffentlich
 aufgelegt wurden, werden nach dem Raumplanungs- und Baugesetz vom
 9. Mai 1983 behandelt.
+
+58
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 177 Frist zur Erlangung der Abbaubewilligung
 1
 Die Betreiberin oder der Betreiber ist gehalten, innert 3 Jahren nach Inkrafttreten des vorliegenden Gesetzes im Hinblick auf die Erlangung einer Abbaubewilligung die erforderlichen Unterlagen beim Amt einzureichen. Aufgrund
@@ -2487,13 +2615,6 @@ Art. 178a Einführung der Informatikanwendung für das Baubewilligungsverfahren
 1
 Die Direktion kann die Anwendung für das Baubewilligungsverfahren in
 Etappen einführen.
-
-55
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 Art. 178b Frist für die Überbauung
 1
 Für unüberbaute Grundstücke, deren Zuweisung in die Bauzone vor dem
@@ -2509,6 +2630,35 @@ Gesetz zusammenzuschliessen.
 2
 Sollte eine Gemeinde nach Ablauf dieser Frist keiner Region angehören
 oder sollte keine Region gebildet worden sein, so trifft der Staatsrat die notwendigen Massnahmen entsprechend dem Gesetz über die Gemeinden.
+59
+
+710.1
+
+Raumplanungs- und Baugesetz
+
+Art. 178d Mehrwertabgabepflicht und Modalitäten der Fälligkeit
+1
+Der Mehrwertabgabe unterliegen Grundstücke, die Gegenstand einer Einzonung (Art. 113a Abs. 2 Bst. b) oder einer Nutzungsänderung (Art. 113a Abs.
+2 Bst. b) waren, die von der Direktion nach dem 1. Januar 2018 genehmigt
+wurde. Davon ausgenommen sind jedoch Grundstücke, für welche die Planungsmassnahme vor dem 1. Januar 2018 öffentlich aufgelegt wurde, wenn
+die Eigentümerschaft vor diesem Datum das Veräusserungsgeschäft für diese
+Grundstücke unterzeichnet oder eine Baubewilligung erhalten hat.
+2
+Der Mehrwertabgabe unterliegen Grundstücke, die Gegenstand einer Erhöhung der Bebauungsmöglichkeiten (Art. 113a Abs. 2 Bst. c) waren, welche
+erstmals ab dem 1. Mai 2019 öffentlich aufgelegt und bis zum Inkrafttreten
+der Änderung vom 15. Dezember 2022 dieses Gesetzes nicht genehmigt wurden. Davon ausgenommen sind jedoch Grundstücke, für welche die Planungsmassnahme vor dem Inkrafttreten der Änderung vom 15. Dezember
+2022 des vorliegenden Gesetzes öffentlich aufgelegt wurde, wenn die Eigentümerschaft vor diesem Datum eine Baubewilligung erhalten hat.
+3
+Artikel 113eter gilt für Grundstücke, die Gegenstand einer Planungsmassnahme im Sinne von Artikel 113a Abs. 2 waren, welche von der Direktion ab
+dem Inkrafttreten der Änderung vom 15. Dezember 2022 dieses Gesetzes genehmigt wurde. Für Planungsmassnahmen im Sinne von Artikel 113a Abs. 2
+Bst. a und b, die vor diesem Datum genehmigt wurden, ist die Schuldnerin
+oder der Schuldner der auf dem Mehrwert erhobenen Abgabe die Eigentümerschaft der Grundstücke zum Zeitpunkt der öffentlichen Auflage dieser
+Massnahmen. Dasselbe gilt für Grundstücke, die Gegenstand dieser Massnahmen waren, wenn die Massnahmen nach dem Datum des Inkrafttretens
+der Änderung vom 15. Dezember 2022 dieses Gesetzes genehmigt wurden
+und ein Veräusserungsgeschäft vor diesem Datum abgeschlossen wurde.
+4
+Die Artikel 113b Abs. 2a, 113d Abs. 1 und 1a, 113d bis, 113e Abs. 1 und 2,
+113ebis und 113f gelten auch für Grundstücke, die Gegenstand einer Planungsmassnahme im Sinne von Absatz 1 sind.
 4.2 Schlussbestimmungen
 Art. 179
 
@@ -2517,6 +2667,13 @@ Art. 179
 Das Gesetz vom 7. November 1991 über den Schutz der Kulturgüter (SGF
 482.1) wird wie folgt geändert:
 ...
+
+60
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 Art. 180 Änderung bisherigen Rechts – Strassengesetz
 1
 Das Strassengesetz vom 15. Dezember 1967 (SGF 741.1) wird wie folgt geändert:
@@ -2530,13 +2687,6 @@ Art. 182 Änderung bisherigen Rechts – Energiegesetz
 1
 Das Energiegesetz vom 9. Juni 2000 (SGF 770.1) wird wie folgt geändert:
 ...
-
-56
-
-710.1
-
-Raumplanungs- und Baugesetz
-
 Art. 183 Änderung bisherigen Rechts – Verkehrsgesetz
 1
 Das Verkehrsgesetz vom 20. September 1994 (SGF 780.1) wird wie folgt
@@ -2558,6 +2708,17 @@ Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 4)
 2
 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht jedoch
 nicht dem Finanzreferendum.
+
+4)
+
+Datum des Inkrafttretens: 1. Januar 2010 (StRB 27.01.2009).
+
+61
+
+710.1
+
+Raumplanungs- und Baugesetz
+
 A1
 
 ANHANG 1 – Ersetzung der Ausnützungsziffern durch die
@@ -2604,21 +2765,6 @@ neu eine Geschossflächenziffer von:
 
 0,87
 
-4)
-
-Datum des Inkrafttretens: 1. Januar 2010 (StRB 27.01.2009).
-
-57
-
-710.1
-
-Raumplanungs- und Baugesetz
-Bei einer Ausnützungsziffer im Ortsplan
-von:
-
-gilt mit dem Inkrafttreten dieses Gesetzes
-neu eine Geschossflächenziffer von:
-
 0,70
 
 0,93
@@ -2640,7 +2786,7 @@ Die Artikel 69 Abs. 3, 74 Abs. 4 und 131 Abs. 1 sind vom Eidgenössischen
 Justiz- und Polizeidepartement am 20.04.2009 genehmigt worden.
 Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeidepartement am 21.12.2011 genehmigt worden.
 
-58
+62
 
 710.1
 
@@ -2802,7 +2948,7 @@ geändert
 Titel geändert
 aufgehoben
 
-59
+63
 
 Inkrafttreten
 01.01.2010
@@ -2926,6 +3072,44 @@ Beschluss
 05.11.2021
 05.11.2021
 05.11.2021
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
 
 Berührtes Element
 Art. 46 Abs. 3
@@ -2942,6 +3126,44 @@ Art. 67 Abs. 5
 Art. 97 Abs. 1
 Art. 99 Abs. 1
 Art. 116 Abs. 1, 4.
+Art. 113a Abs. 1
+Art. 113a Abs. 1a
+Art. 113a Abs. 2, b)
+Art. 113a Abs. 2, c)
+Art. 113a Abs. 4
+Art. 113abis
+Art. 113b Abs. 2a
+Art. 113b Abs. 2b
+Art. 113b Abs. 3
+Art. 113c Abs. 1
+Art. 113c Abs. 2
+Art. 113c Abs. 2, a)
+Art. 113c Abs. 5
+Art. 113d Abs. 1
+Art. 113d Abs. 1a
+Art. 113d Abs. 1b
+Art. 113d Abs. 2
+Art. 113dbis
+Art. 113e Abs. 1, a)
+Art. 113e Abs. 2
+Art. 113e Abs. 2, a)
+Art. 113e Abs. 2, b)
+Art. 113e Abs. 3
+Art. 113e Abs. 4
+Art. 113e Abs. 5
+Art. 113ebis
+Art. 113eter
+Art. 113f Abs. 1
+Art. 113f Abs. 1a
+Art. 113f Abs. 1b
+Art. 113f Abs. 1c
+Art. 113f Abs. 3
+Art. 113g Abs. 2
+Art. 113g Abs. 3
+Art. 113h Abs. 1
+Art. 113h Abs. 2
+Art. 113h Abs. 2, a)
+Art. 113h Abs. 2, b)
 
 Änderungstyp
 aufgehoben
@@ -2958,6 +3180,46 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+64
 
 Inkrafttreten
 01.01.2019
@@ -2974,6 +3236,44 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
 
 Quelle (ASF seit 2002)
 2018_045
@@ -2990,6 +3290,87 @@ Quelle (ASF seit 2002)
 2021_147
 2021_147
 2021_147
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+
+710.1
+
+Raumplanungs- und Baugesetz
+Beschluss
+15.12.2022
+15.12.2022
+15.12.2022
+25.05.2023
+25.05.2023
+25.08.2023
+
+Berührtes Element
+Art. 113h Abs. 2, c)
+Art. 113h Abs. 2, d)
+Art. 178d
+Art. 77 Abs. 2
+Art. 86 Abs. 1a
+Art. 113b Abs. 2b
+
+Änderungstyp
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+Inkrafttreten
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+
+Quelle (ASF seit 2002)
+2022_144
+2022_144
+2022_144
+2023_045
+2023_045
+2023_115
 
 Inkrafttreten
 01.01.2010
@@ -3020,9 +3401,17 @@ Inkrafttreten
 01.01.2023
 01.01.2014
 01.01.2014
+01.10.2023
 01.01.2018
+01.10.2023
 01.01.2023
 01.01.2023
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2013
+01.01.2018
+01.01.2018
 
 Quelle (ASF seit 2002)
 2008_154
@@ -3053,9 +3442,17 @@ Quelle (ASF seit 2002)
 2021_147
 2012_084
 2012_084
+2023_045
 2016_050
+2023_045
 2021_147
 2021_147
+2011_107
+2012_016
+2011_107
+2012_016
+2016_050
+2016_050
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -3087,9 +3484,17 @@ Art. 64
 Art. 67 Abs. 5
 Art. 72
 Art. 75
+Art. 77 Abs. 2
 Art. 83
+Art. 86 Abs. 1a
 Art. 97 Abs. 1
 Art. 99 Abs. 1
+Art. 103
+Art. 103
+Art. 108
+Art. 108
+Abschnitt 2.7
+Abschnitt 2.7.1
 
 Änderungstyp
 Grunderlass
@@ -3120,9 +3525,17 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Beschluss
 02.12.2008
@@ -3153,33 +3566,299 @@ Beschluss
 05.11.2021
 12.09.2012
 12.09.2012
+25.05.2023
 15.03.2016
+25.05.2023
 05.11.2021
 05.11.2021
+08.09.2011
+10.02.2012
+08.09.2011
+10.02.2012
+15.03.2016
+15.03.2016
 
-60
+65
 
 710.1
 
 Raumplanungs- und Baugesetz
 Berührtes Element
-Art. 103
-Art. 103
-Art. 108
-Art. 108
-Abschnitt 2.7
-Abschnitt 2.7.1
 Art. 113a
+Art. 113a Abs. 1
+Art. 113a Abs. 1a
+Art. 113a Abs. 2, b)
+Art. 113a Abs. 2, c)
+Art. 113a Abs. 4
+Art. 113abis
 Art. 113b
+Art. 113b Abs. 2a
+Art. 113b Abs. 2b
+Art. 113b Abs. 2b
+Art. 113b Abs. 3
 Art. 113c
+Art. 113c Abs. 1
+Art. 113c Abs. 2
+Art. 113c Abs. 2, a)
 Art. 113c Abs. 2, b)
+Art. 113c Abs. 5
 Art. 113d
+Art. 113d Abs. 1
+Art. 113d Abs. 1a
+Art. 113d Abs. 1b
+Art. 113d Abs. 2
+Art. 113dbis
 Art. 113e
 Art. 113e
+Art. 113e Abs. 1, a)
+Art. 113e Abs. 2
+Art. 113e Abs. 2, a)
+Art. 113e Abs. 2, b)
+Art. 113e Abs. 3
+Art. 113e Abs. 4
+Art. 113e Abs. 5
+Art. 113ebis
+Art. 113eter
 Art. 113f
+Art. 113f Abs. 1
+Art. 113f Abs. 1a
+Art. 113f Abs. 1b
+Art. 113f Abs. 1c
+Art. 113f Abs. 3
 Art. 113g
+Art. 113g Abs. 2
+Art. 113g Abs. 3
 Art. 113h
+Art. 113h Abs. 1
+Art. 113h Abs. 2
+Art. 113h Abs. 2, a)
+Art. 113h Abs. 2, b)
+Art. 113h Abs. 2, c)
+Art. 113h Abs. 2, d)
 Abschnitt 2.7.2
+
+Änderungstyp
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+
+Beschluss
+15.03.2016
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.03.2016
+15.12.2022
+15.12.2022
+25.08.2023
+15.12.2022
+15.03.2016
+15.12.2022
+15.12.2022
+15.12.2022
+21.06.2018
+15.12.2022
+15.03.2016
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.03.2016
+06.05.2016
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.03.2016
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.03.2016
+15.12.2022
+15.12.2022
+15.03.2016
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.12.2022
+15.03.2016
+
+66
+
+Inkrafttreten
+01.01.2018
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.01.2018
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.01.2018
+01.10.2023
+01.10.2023
+01.10.2023
+01.01.2019
+01.10.2023
+01.01.2018
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.01.2018
+01.01.2018
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.01.2018
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.01.2018
+01.10.2023
+01.10.2023
+01.01.2018
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.01.2018
+
+Quelle (ASF seit 2002)
+2016_050
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2016_050
+2022_144
+2022_144
+2023_115
+2022_144
+2016_050
+2022_144
+2022_144
+2022_144
+2018_045
+2022_144
+2016_050
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2016_050
+2016_050a
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2016_050
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2016_050
+2022_144
+2022_144
+2016_050
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2022_144
+2016_050
+
+710.1
+
+Raumplanungs- und Baugesetz
+Berührtes Element
 Art. 116
 Art. 116 Abs. 1, 4.
 Art. 129
@@ -3195,6 +3874,7 @@ Art. 173
 Art. 178a
 Art. 178b
 Art. 178c
+Art. 178d
 Art. A1-1
 
 Änderungstyp
@@ -3202,23 +3882,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 eingefügt
 eingefügt
 geändert
@@ -3227,29 +3890,13 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 geändert
 
 Beschluss
-08.09.2011
-10.02.2012
-08.09.2011
-10.02.2012
-15.03.2016
-15.03.2016
-15.03.2016
-15.03.2016
-15.03.2016
-21.06.2018
-15.03.2016
-15.03.2016
-06.05.2016
-15.03.2016
-15.03.2016
-15.03.2016
-15.03.2016
 18.12.2009
 05.11.2021
 09.09.2011
@@ -3265,28 +3912,12 @@ Beschluss
 08.02.2017
 21.06.2018
 21.06.2018
+15.12.2022
 07.02.2013
 
-61
+67
 
 Inkrafttreten
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2013
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2019
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
 01.01.2011
 01.01.2023
 01.01.2012
@@ -3302,26 +3933,10 @@ Inkrafttreten
 01.07.2017
 01.01.2019
 01.01.2019
+01.10.2023
 01.07.2013
 
 Quelle (ASF seit 2002)
-2011_107
-2012_016
-2011_107
-2012_016
-2016_050
-2016_050
-2016_050
-2016_050
-2016_050
-2018_045
-2016_050
-2016_050
-2016_050a
-2016_050
-2016_050
-2016_050
-2016_050
 2010_004
 2021_147
 2011_085
@@ -3337,4 +3952,5 @@ Quelle (ASF seit 2002)
 2017_010
 2018_045
 2018_045
+2022_144
 2013_007
