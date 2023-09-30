@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2023-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/3764/show_as_json"
+version: "2023-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/3776/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.04.2023)
+Vom 06.06.2002 (Stand 01.10.2023)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -867,7 +867,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Aufgaben der SAL sind:
 
-- a. die zentrale Verwaltung der Personendaten von Schülerinnen und Schülern, von Erziehungsberechtigten, von unterrichtenden Personen, von Personen mit einem pädagogisch-therapeutischen Auftrag und von weiteren Personen mit einem schulbezogenen Auftrag;
+- a. \* die zentrale Verwaltung der Personendaten von Schülerinnen und Schülern, von Berufslernenden, von Erziehungsberechtigten, von unterrichtenden Personen, von Personen mit einem pädagogisch-therapeutischen Auftrag und von weiteren Personen mit einem schulbezogenen Auftrag;
 - b. die terminliche, räumliche, personelle Schulorganisation und die Unterstützung bei finanziellen Planungsvorgängen;
 - c. die Administration von Leistungserhebungen und Leistungsbeurteilungen von Schülerinnen und Schülern;
 - d. die gruppenspezifische Kommunikation;
@@ -884,21 +884,30 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 59d \* Bearbeitung
 
-<sup>1</sup> Die berechtigten Stellen dürfen diejenigen Daten in der SAL abfragen oder sich systematisch melden lassen bzw. selber bearbeiten, für deren Bearbeitung die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes[^9] erfüllt sind.
+<sup>1</sup> Die berechtigten Stellen dürfen diejenigen Daten in der SAL abfragen oder sich systematisch melden lassen bzw. selber bearbeiten, für deren Bearbeitung die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes vom 10. Februar 2011[^9] erfüllt sind. \*
 
 <sup>2</sup> Als berechtigte Stellen gelten:
 
-- a. Schulleitungen, Schulsekretariate, Lehrpersonen sowie Personen mit einem pädagogisch-therapeutischen Auftrag der Volksschulen, der Gymnasien und der Berufsfachschulen;
-- b. Schulräte;
-- c. das Generalsekretariat der Bildungs-, Kultur- und Sportdirektion;
-- d. das Amt für Volksschulen;
-- e. die Dienststelle Gymnasien;
-- f. das Amt für Berufsbildung und Berufsberatung;
-- g. das Amt für Daten und Statistik.
+- a. die Mitarbeiterinnen und Mitarbeiter der kantonalen Schulen und der kommunalen Schulen;
+- b. die Mitglieder von Schulräten der kantonalen und der kommunalen Schulen;
+- c. die Mitarbeiterinnen und Mitarbeiter von Bildungseinrichtungen, die durch den Kanton oder die Gemeinden mit unterrichtsbezogenen Aufgaben an öffentlichen Schulen beauftragt sind;
+- d. die Mitarbeiterinnen und Mitarbeiter des Kantons und der Gemeinden mit Aufgaben an den Schulen;
+- e. die Dienststellen der Bildungs-, Kultur- und Sportdirektion;
+- f. das Amt für Daten und Statistik;
+- g. die Ausbildungsverantwortlichen der Lehrbetriebe in der beruflichen Grundbildung;
+- h. die Religionslehrpersonen.
 
-<sup>3</sup> Schülerinnen und Schüler haben Zugriff auf die in der SAL vorhandenen eigenen Daten. Erziehungsberechtigten steht der Zugang zur SAL nur über den Account ihrer Kinder zur Verfügung.
+Das Weitere regelt die Verordnung.
 
-<sup>4</sup> Der Regierungsrat legt in der Verordnung die Abfrageberechtigung im Einzelnen fest.
+<sup>3</sup> Berechtigte Personen ohne Anstellung an den kantonalen oder kommunalen Schulen unterstehen in Bezug auf die Nutzung der SAL den Weisungen der jeweiligen Schulleitung. \*
+
+<sup>4</sup> Berechtigte Personen, die nicht dem Gesetz über die Information und den Datenschutz unterstellt sind, erhalten Zugriff nur bei Vorliegen eines Datenschutz-Revers. \*
+
+<sup>5</sup> Schülerinnen und Schüler bzw. Berufslernende sowie die Erziehungsberechtigten von minderjährigen Schülerinnen und Schülern bzw. Berufslernenden haben Zugang zu den in der SAL vorhandenen eigenen Daten. \*
+
+<sup>6</sup> Die Schülerinnen und Schüler ab der Sekundarstufe I bzw. die Berufslernenden haben überdies einen persönlichen elektronischen Zugriff auf die in der SAL für sie freigegebenen eigenen Daten. Den Erziehungsberechtigten von minderjährigen Schülerinnen und Schülern bzw. Berufslernenden steht der Zugriff über deren Login zur Verfügung. \*
+
+<sup>7</sup> In den kommunalen Schulen entscheiden die Schulleitungen über den elektronischen Zugriff auf die in der SAL für die Schülerinnen und Schüler freigegebenen eigenen Daten. Den Erziehungsberechtigten von Schülerinnen und Schülern steht der Zugriff über deren Login zur Verfügung. \*
 
 ## 3.2 Qualitätssicherung
 
@@ -1626,7 +1635,7 @@ GS 34.0637
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/18673)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/18726)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1915,6 +1924,15 @@ GS 34.0637
 | 15.09.2022 | 01.04.2023 | § 111 Abs. 2 | geändert | GS 2023.018 |
 | 15.09.2022 | 01.04.2023 | § 111b | eingefügt | GS 2023.018 |
 | 15.09.2022 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2023.018 |
+| 14.09.2023 | 01.10.2023 | § 59b Abs. 1, Bst. a. | geändert | GS 2023.080 |
+| 14.09.2023 | 01.10.2023 | § 59d Abs. 1 | geändert | GS 2023.080 |
+| 14.09.2023 | 01.10.2023 | § 59d Abs. 2 | totalrevidiert | GS 2023.080 |
+| 14.09.2023 | 01.10.2023 | § 59d Abs. 3 | geändert | GS 2023.080 |
+| 14.09.2023 | 01.10.2023 | § 59d Abs. 4 | geändert | GS 2023.080 |
+| 14.09.2023 | 01.10.2023 | § 59d Abs. 5 | eingefügt | GS 2023.080 |
+| 14.09.2023 | 01.10.2023 | § 59d Abs. 6 | eingefügt | GS 2023.080 |
+| 14.09.2023 | 01.10.2023 | § 59d Abs. 7 | eingefügt | GS 2023.080 |
+| 14.09.2023 | 01.10.2023 | Anhang 1 | Inhalt geändert | GS 2023.080 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -2109,8 +2127,16 @@ GS 34.0637
 | Titel 3.1<sup>bis</sup> | 30.06.2016 | 01.08.2016 | eingefügt | GS 2016.049 |
 | § 59a | 30.06.2016 | 01.08.2016 | eingefügt | GS 2016.049 |
 | § 59b | 30.06.2016 | 01.08.2016 | eingefügt | GS 2016.049 |
+| § 59b Abs. 1, Bst. a. | 14.09.2023 | 01.10.2023 | geändert | GS 2023.080 |
 | § 59c | 30.06.2016 | 01.08.2016 | eingefügt | GS 2016.049 |
 | § 59d | 30.06.2016 | 01.08.2016 | eingefügt | GS 2016.049 |
+| § 59d Abs. 1 | 14.09.2023 | 01.10.2023 | geändert | GS 2023.080 |
+| § 59d Abs. 2 | 14.09.2023 | 01.10.2023 | totalrevidiert | GS 2023.080 |
+| § 59d Abs. 3 | 14.09.2023 | 01.10.2023 | geändert | GS 2023.080 |
+| § 59d Abs. 4 | 14.09.2023 | 01.10.2023 | geändert | GS 2023.080 |
+| § 59d Abs. 5 | 14.09.2023 | 01.10.2023 | eingefügt | GS 2023.080 |
+| § 59d Abs. 6 | 14.09.2023 | 01.10.2023 | eingefügt | GS 2023.080 |
+| § 59d Abs. 7 | 14.09.2023 | 01.10.2023 | eingefügt | GS 2023.080 |
 | § 60 Abs. 1 | 17.06.2010 | 01.01.2013 | geändert | GS 38.31 |
 | § 60 Abs. 1<sup>bis</sup> | 17.06.2010 | 01.01.2013 | eingefügt | GS 38.31 |
 | § 60 Abs. 4<sup>bis</sup> | 17.06.2010 | 01.01.2013 | geändert | GS 38.31 |
@@ -2203,6 +2229,7 @@ GS 34.0637
 | Anhang 1 | 11.06.2020 | 01.12.2020 | Inhalt geändert | GS 2020.086 |
 | Anhang 1 | 11.06.2020 | 01.08.2021 | Inhalt geändert | GS 2021.057 |
 | Anhang 1 | 15.09.2022 | 01.04.2023 | Inhalt geändert | GS 2023.018 |
+| Anhang 1 | 14.09.2023 | 01.10.2023 | Inhalt geändert | GS 2023.080 |
 
 [^1]: In der Volksabstimmung vom 22. September 2002 angenommen.
 [^2]: SGS 852
