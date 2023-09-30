@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato e l'utilizzazione di biocidi (Ordinanza sui biocidi, OBioc)"
 short: "OBioc"
 lang: "it"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20220901/it/xml/fedlex-data-admin-ch-eli-cc-2005-468-20220901-it-xml-7.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2005-468-20231001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’immissione sul mercato e <br>l’utilizzazione di b
 
 (Ordinanza sui biocidi, OBioc)
 
-del 18 maggio 2005 (Stato 1° settembre 2022)
+del 18 maggio 2005 (Stato 1° ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1448,7 +1448,7 @@ Allegato 2
 
 (art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1 e 3, 10 cpv. 1, 11 cpv. 2 e 3, 22,<br>31 cpv. 1, 62 cpv. 2, 62*c*cpv. 1)
 
-# Elenco dell’Unione contenente i principi attivi approvati[^256]
+# Elenco dell’Unione contenente i principi attivi approvati<sup>[^256]</sup>
 
 Allegato 3
 
@@ -1945,8 +1945,8 @@ Prodotti usati per la disinfezione e la preservazione di cadaveri umani o di ani
 [^45]: Nuovo testo giusta il n. I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
 [^46]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^47]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
-[^48]: Nuovo testo giusta il n. I dell’O dell’UFSP del 23 mag. 2019, in vigore dal 1° lug. 2019 (RU 2019 1927).
-[^49]: Regolamento delegato (UE) n. 1062/2014 della Commissione, del 4 agosto 2014, relativo al programma di lavoro per l’esame sistematico di tutti i principi attivi contenuti nei biocidi di cui al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, GU L 294 del 10.10.2014, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2019/227, GU L 37 dell’8.2.2019, pag. 1.
+[^48]: Nuovo testo giusta il n. I dell’O dell’UFSP del 5 set. 2023, in vigore dal 1° ott. 2023 (RU 2023 518).
+[^49]: Regolamento delegato (UE) n. 1062/2014 della Commissione, del 4 agosto 2014, relativo al programma di lavoro per l’esame sistematico di tutti i principi attivi contenuti nei biocidi di cui al regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, GU L 294 del 10.10.2014, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2022/825, GU L 147 del 30.5.2022, pag. 3.
 [^50]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^51]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^52]: Nuovo testo giusta il n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
@@ -2153,7 +2153,7 @@ Prodotti usati per la disinfezione e la preservazione di cadaveri umani o di ani
 [^253]: Introdotto dall’all. n. 1 dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^254]: RS 813.11
 [^255]: Il contenuto dell’elenco dei principi attivi cui può essere applicata la procedura semplificata non è pubblicato nella RU. Può essere consultato gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui biocidi (OBioc) > Allegato 1. Fa stato la versione del 1° set. 2021.
-[^256]: Questo all. non è pubblicato né nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/445 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° set. 2022.
+[^256]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/518 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° ott. 2023.
 [^257]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^258]: RS 814.600
 [^259]: RS 814.610
