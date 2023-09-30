@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2022-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5267/show_as_json"
+version: "2023-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.10.2022)
+Vom 29.10.2007 (Stand 01.10.2023)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -799,6 +799,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 <sup>1</sup> Die ambulanten Dienstleister stellen beim Einreichen der Abrechnungen über erbrachte Pflegeleistungen folgende Daten über die gepflegten Personen zu:
 
 - a) Name und Vorname;
+- a<sup>bis</sup>)\* Geburtsdatum;
 - b) Adresse am zivilrechtlichen Wohnsitz;
 - c) AHV-Nummer;
 - d) Anzahl verrechnete Stunden pro Leistungskategorie gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^22].
@@ -810,6 +811,7 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 <sup>1</sup> Bei Aufenthalten mit Pflegeversorgung ausserhalb des zivilrechtlichen Wohnsitzes haben die ambulanten Dienstleister folgende Daten über die gepflegte Person zu melden:
 
 - a) Name und Vorname;
+- a<sup>bis</sup>)\* Geburtsdatum;
 - b) Adresse am zivilrechtlichen Wohnsitz;
 - c) Adresse am Aufenthaltsort;
 - d) Zeitraum und voraussichtliche Dauer des Aufenthaltes;
@@ -1055,6 +1057,8 @@ GS 102, 237
 | 23.08.2022 | 01.10.2022 | § 36 Abs. 1, f) | aufgehoben | GS 2022, 27 |
 | 23.08.2022 | 01.10.2022 | § 36 Abs. 1, g) | aufgehoben | GS 2022, 27 |
 | 23.08.2022 | 01.10.2022 | § 36 Abs. 2 | geändert | GS 2022, 27 |
+| 06.06.2023 | 01.10.2023 | § 91<sup>ter</sup> Abs. 1, a<sup>bis</sup>) | eingefügt | GS 2023, 20 |
+| 06.06.2023 | 01.10.2023 | § 91<sup>quater</sup> Abs. 1, a<sup>bis</sup>) | eingefügt | GS 2023, 20 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1149,7 +1153,9 @@ GS 102, 237
 | § 91<sup>bis</sup> | 05.01.2010 | 01.04.2010 | eingefügt | - |
 | Titel 4.6. | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018, 27 |
 | § 91<sup>ter</sup> | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018, 27 |
+| § 91<sup>ter</sup> Abs. 1, a<sup>bis</sup>) | 06.06.2023 | 01.10.2023 | eingefügt | GS 2023, 20 |
 | § 91<sup>quater</sup> | 04.12.2018 | 01.01.2019 | eingefügt | GS 2018, 27 |
+| § 91<sup>quater</sup> Abs. 1, a<sup>bis</sup>) | 06.06.2023 | 01.10.2023 | eingefügt | GS 2023, 20 |
 | § 92 | 25.10.2021 | 01.01.2022 | Sachüberschrift geändert | GS 2021, 47 |
 | § 92 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 92 Abs. 2 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
