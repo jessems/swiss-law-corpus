@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.12"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206711/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/237850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16333"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 811.12
 Vollzugsverordnung zum
 Gesundheitsgesetz (GesV)
-Vom 30. April 2019 (Stand 1. Juni 2021)
+Vom 30. April 2019 (Stand 1. Oktober 2023)
 
 der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 8 Absatz 4, 15 Absatz 4, 18 Absatz 3, 21 Absatz 3 und 66
@@ -26,22 +26,18 @@ Departement
 Das für die kantonalen Aufgaben im Bereich des öffentlichen Gesundheitswesens zuständige Departement ist das Departement des Innern.
 § 2
 Gesundheitsamt
-Das Gesundheitsamt ist das für die Erfüllung der Aufgaben im Bereich des
-öffentlichen Gesundheitswesens zuständige Amt des Departements des
-Innern.
-
 1
+Das Gesundheitsamt ist das für die Erfüllung der Aufgaben im Bereich des
+öffentlichen Gesundheitswesens zuständige Amt des Departements des Innern.
 
 2. Berufe des Gesundheitswesens
 2.1. Bewilligungs- und Meldeverfahren
 § 3
 Bewilligungspflicht
 1
-Das Gesundheitsamt veröffentlicht eine Liste sämtlicher bewilligungspflichtiger Tätigkeiten im Bereich des Gesundheitswesens und sorgt für
-deren laufende Aktualisierung.
+Das Gesundheitsamt veröffentlicht eine Liste sämtlicher bewilligungspflichtiger Tätigkeiten im Bereich des Gesundheitswesens und sorgt für deren laufende Aktualisierung.
 2
-Es prüft stichprobenweise, ob die Bewilligungsvoraussetzungen noch
-erfüllt sind.
+Es prüft stichprobenweise, ob die Bewilligungsvoraussetzungen noch erfüllt sind.
 3
 Einer Berufsausübungsbewilligung gemäss § 8 GesG2) bedarf ebenfalls,
 wer in eigener fachlicher Verantwortung mittels Telekommunikation medizinische Ferndienstleistungen:
@@ -68,6 +64,7 @@ in einer Einrichtung im Kanton Solothurn erbringt.
 
 § 4
 Bewilligungsgesuch
+1
 Das Bewilligungsgesuch ist spätestens drei Monate vor Aufnahme der
 betreffenden Tätigkeit beim Gesundheitsamt einzureichen.
 2
@@ -76,7 +73,8 @@ a)
 Beschrieb des Tätigkeitsbereichs sowie Angaben betreffend Ort der
 Tätigkeit, Zeitpunkt der Tätigkeitsaufnahme und Arbeitspensum;
 b)
-Nachweis der Erfüllung der fachlichen Voraussetzungen für die betreffende Tätigkeit, insbesondere Diplome, Ausbildungsabschlüsse
+Nachweis der Erfüllung der fachlichen Voraussetzungen für die
+betreffende Tätigkeit, insbesondere Diplome, Ausbildungsabschlüsse
 und Weiterbildungstitel;
 c)
 tabellarischer Lebenslauf;
@@ -95,8 +93,7 @@ hat (letter of good standing);
 h)
 Nachweis der Berufshaftpflichtversicherung.
 3
-Inhaber und Inhaberinnen eines ausländischen Diploms oder Ausbildungsabschlusses haben auf Verlangen zusätzlich folgende Unterlagen
-einzureichen:
+Inhaber und Inhaberinnen eines ausländischen Diploms oder Ausbildungsabschlusses haben auf Verlangen zusätzlich folgende Unterlagen einzureichen:
 a)
 Nachweis eines international anerkannten Sprachdiploms der deutschen Sprache der Niveaustufe B2 gemäss dem gemeinsamen europäischen Referenzrahmen für Sprachen;
 b)
@@ -110,14 +107,11 @@ weitere Unterlagen und Angaben verlangen, insbesondere ein sich
 äusserndes Arztzeugnis;
 b)
 Richtlinien betreffend die einzureichenden Gesuchsunterlagen erlassen.
-1
-
 § 5
 
 Anerkennung von Berufsausübungsbewilligungen anderer Kantone
 1
-Sofern die meldende Person bereits über eine Berufsausübungsbewilligung eines anderen Kantons verfügt, wird die betreffende Bewilligung
-gemäss dem Bundesgesetz über den Binnenmarkt (Binnenmarktgesetz,
+Sofern die meldende Person bereits über eine Berufsausübungsbewilligung eines anderen Kantons verfügt, wird die betreffende Bewilligung gemäss dem Bundesgesetz über den Binnenmarkt (Binnenmarktgesetz,
 BGBM) vom 6. Oktober 19951) anerkannt. Mit der Meldung sind insbesondere folgende Unterlagen einzureichen:
 a)
 Beschrieb des Tätigkeitsbereichs sowie Angaben betreffend Ort der
@@ -133,13 +127,12 @@ b)
 c)
 
 gültige Berufsausübungsbewilligung des anderen Kantons;
-aktuelle Bestätigung der zuständigen Aufsichtsbehörde, dass die
-Berufsausübung zu keinen Beanstandungen Anlass gegeben hat
-(letter of good standing);
+aktuelle Bestätigung der zuständigen Aufsichtsbehörde, dass die Berufsausübung zu keinen Beanstandungen Anlass gegeben hat (letter
+of good standing);
 d)
 Nachweis eines international anerkannten Sprachdiploms der deutschen Sprache der Niveaustufe B2 gemäss dem gemeinsamen europäischen Referenzrahmen für Sprachen, sofern die gesuchstellende
-Person über eine Berufsausübungsbewilligung verfügt, die zur Tätigkeit in der französisch- oder italienischsprachigen Region berechtigt oder der bewilligende Kanton die Beherrschung der deutschen
-Sprache nicht geprüft hat;
+Person über eine Berufsausübungsbewilligung verfügt, die zur Tätigkeit in der französisch- oder italienischsprachigen Region berechtigt
+oder der bewilligende Kanton die Beherrschung der deutschen Sprache nicht geprüft hat;
 e)
 Nachweis der Berufshaftpflichtversicherung;
 f)
@@ -155,8 +148,8 @@ aufnehmen darf. Die Tätigkeit darf erst aufgenommen werden, wenn die
 Bestätigung vorliegt.
 § 6
 90-Tage-Dienstleistungserbringende
-Meldungen für 90-Tage-Dienstleistungserbringende, die über eine Berufsausübungsbewilligung eines anderen Kantons verfügen, sind
-dem Gesundheitsamt rechtzeitig einzureichen. Mit der Meldung sind insbesondere folgende Unterlagen einzureichen:
+1
+Meldungen für 90-Tage-Dienstleistungserbringende, die über eine Berufsausübungsbewilligung eines anderen Kantons verfügen, sind dem Gesundheitsamt rechtzeitig einzureichen. Mit der Meldung sind insbesondere folgende Unterlagen einzureichen:
 a)
 Beschrieb des Tätigkeitsbereichs sowie Angaben betreffend Ort der
 Tätigkeit, Zeitpunkt der Tätigkeitsaufnahme, voraussichtliche Dauer
@@ -164,22 +157,19 @@ der Tätigkeit und Arbeitspensum;
 b)
 gültige Berufsausübungsbewilligung des anderen Kantons;
 c)
-aktuelle Bestätigung der zuständigen Aufsichtsbehörde, dass die
-Berufsausübung zu keinen Beanstandungen Anlass gegeben hat
-(letter of good standing);
+aktuelle Bestätigung der zuständigen Aufsichtsbehörde, dass die Berufsausübung zu keinen Beanstandungen Anlass gegeben hat (letter
+of good standing);
 d)
 Nachweis der Berufshaftpflichtversicherung.
 2
 Bei ausländischen Dienstleistungserbringenden sind die Vorschriften des
-Bundesgesetzes über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (BGMD) vom 14. Dezember 20121) sowie die Artikel 10 Absatz 2, Artikel 11 und Artikel 12 Absätze 1, 3 und 4 der Verordnung über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten
+Bundesgesetzes über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (BGMD) vom 14. Dezember 2012 1) sowie die Artikel 10 Absatz 2, Artikel 11 und Artikel 12 Absätze 1, 3 und 4 der Verordnung über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten
 Berufen (VMD) vom 26. Juni 20132) sinngemäss anwendbar. Mit der Meldung sind zusätzlich insbesondere folgende Unterlagen einzureichen:
 a)
 Nachweis eines international anerkannten Sprachdiploms der deutschen Sprache der Niveaustufe B2 gemäss dem gemeinsamen europäischen Referenzrahmen für Sprachen;
 b)
 beglaubigte Übersetzung der Dokumente, falls sie nicht in deutscher
 Sprache abgefasst sind.
-1
-
 1)
 2)
 
@@ -204,8 +194,7 @@ werden, wenn die Bestätigung vorliegt.
 Auskunfts- und Meldepflicht im Bereich der bewilligungsfreien
 Tätigkeiten
 1
-Inhaber und Inhaberinnen eines Zertifikats der Organisation der Arbeitswelt Alternativmedizin Schweiz (OdA AM) dürfen bis zum Erwerb des eidgenössischen Diploms im Bereich der Naturheilkunde eine bewilligungsfreie Tätigkeit gemäss § 10 GesG1) ausüben, sofern sie im Rahmen eines
-akkreditierten Mentorats begleitet und betreut werden.
+Inhaber und Inhaberinnen eines Zertifikats der Organisation der Arbeitswelt Alternativmedizin Schweiz (OdA AM) dürfen bis zum Erwerb des eidgenössischen Diploms im Bereich der Naturheilkunde eine bewilligungsfreie Tätigkeit gemäss § 10 GesG1) ausüben, sofern sie im Rahmen eines akkreditierten Mentorats begleitet und betreut werden.
 2
 Folgende Tätigkeiten unterstehen nicht der Auskunfts- und Meldepflicht
 gemäss § 10 GesG2):
@@ -222,28 +211,27 @@ Mit der Meldung sind insbesondere ein Beschrieb des bisherigen und des
 vorgesehenen Tätigkeitsbereichs einzureichen sowie Angaben betreffend
 Ort der Tätigkeit, Zeitpunkt der Tätigkeitsaufnahme und Arbeitspensum zu machen.
 4
-Das Gesundheitsamt teilt der auskunfts- und meldepflichtigen Person
-namens des Departements des Innern mittels Verfügung schriftlich mit, ob
+Das Gesundheitsamt teilt der auskunfts- und meldepflichtigen Person namens des Departements des Innern mittels Verfügung schriftlich mit, ob
 diese die betreffende Tätigkeit aufnehmen darf, und kann Einschränkungen fachlicher, zeitlicher und räumlicher Art sowie weitere Auflagen und
 Bedingungen vorsehen. Die betreffende Tätigkeit darf erst aufgenommen
 werden, wenn die Bestätigung vorliegt.
 § 8
 Fachliche Voraussetzungen
-Für folgende Tätigkeiten richten sich die fachlichen Voraussetzungen
-abschliessend nach dem Bundesrecht:
+1
+Für folgende Tätigkeiten richten sich die fachlichen Voraussetzungen abschliessend nach dem Bundesrecht:
 a)
 Medizinalberufe gemäss dem Bundesgesetz über die universitären
 Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni
 20063);
 b)
 Psychologieberufe gemäss dem Bundesgesetz über die Psychologieberufe (Psychologieberufegesetz, PsyG) vom 18. März 20114);
-
-1
-
+c)
+Gesundheitsberufe gemäss dem Bundesgesetz über die Gesundheitsberufe (Gesundheitsberufegesetz, GesBG) vom 30. September 20165).
 1)
 2)
 3)
 4)
+5)
 
 4
 
@@ -251,18 +239,15 @@ BGS 811.11.
 BGS 811.11.
 SR 811.11.
 SR 935.81.
+SR 811.21.
 
 811.12
-c)
-
-Gesundheitsberufe gemäss dem Bundesgesetz über die Gesundheitsberufe (Gesundheitsberufegesetz, GesBG) vom 30. September
-20161).
-2
 Für Tätigkeiten, die zur Erbringung von Leistungen zulasten der obligatorischen Krankenpflegeversicherung berechtigen, richten sich die fachlichen
 Voraussetzungen nach den Vorgaben der Krankenversicherungsgesetzgebung. Vorbehalten bleiben abweichende Vorschriften eidgenössischer Erlasse oder interkantonaler Vereinbarungen sowie besondere kantonale
 Vorschriften.
 3
-Für die im Anhang der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (IKV) vom 18. Februar 19932) aufgeführten Tätigkeiten richten sich die fachlichen Voraussetzungen nach den Vorgaben der dort genannten Ausbildungsgänge.
+Für die im Anhang der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen (IKV) vom 18. Februar 19931) aufgeführten Tätigkeiten richten sich die fachlichen Voraussetzungen nach den Vorgaben der dort genannten Ausbildungsgänge.
+2
 
 2.2. Stellvertretung und Berufsausübung unter fachlicher
 Verantwortung
@@ -270,21 +255,51 @@ Verantwortung
 Stellvertretung
 1
 Die Stellvertretung durch eine Person, die nicht bereits über eine Berufsausübungsbewilligung des Kantons Solothurn oder eines anderen Kantons
-verfügt, ist bewilligungspflichtig.
+verfügt, ist grundsätzlich bewilligungspflichtig.*
+1bis
+Erfolgt die Stellvertretung durch angestellte Mitarbeitende der gleichen
+Berufsgattung im Sinne von § 10 Absatz 1, ist sie während einer Abwesenheit von bis zu höchstens 90 Arbeitstagen pro Jahr ohne Bewilligung zulässig.*
 2
-Erfolgt die Stellvertretung durch eine Person, die bereits über eine Berufsausübungsbewilligung des Kantons Solothurn oder eines anderen Kantons verfügt, genügt eine Meldung an das Gesundheitsamt mit den Angaben über die Personalien und die Zeitdauer der Vertretung. Bei Personen
-mit einer Berufsausübungsbewilligung eines anderen Kantons ist zusätzlich
-die betreffende Bewilligung einzureichen.
+Erfolgt die Stellvertretung durch eine Person, die bereits über eine Berufsausübungsbewilligung des Kantons Solothurn oder eines anderen
+Kantons verfügt, genügt eine Meldung an das Gesundheitsamt mit den
+Angaben über die Personalien und die Zeitdauer der Vertretung. Bei Personen mit einer Berufsausübungsbewilligung eines anderen Kantons ist zusätzlich die betreffende Bewilligung einzureichen.
 3
-Inhaber und Inhaberinnen von Berufsausübungsbewilligungen, die sich
-vertreten lassen, sind verpflichtet, dem Gesundheitsamt den Beginn und
-das Ende der Stellvertretungen zu melden.
+…*
 § 10
 Angestellte Mitarbeitende der gleichen Berufsgattung
 1
-Angestellte Mitarbeitende der gleichen Berufsgattung haben die Voraussetzungen für die Ausübung der betreffenden Tätigkeit in eigener fachlicher Verantwortung zu erfüllen. Ärzte und Ärztinnen, Chiropraktoren und
-Chriropraktorinnen sowie Apotheker und Apothekerinnen, die sich
-zwecks Weiterbildung anstellen lassen, haben lediglich die Voraussetzungen gemäss den Artikeln 15 und 36 Absätze 1 und 3 MedBG3) zu erfüllen.
+Angestellte Mitarbeitende der gleichen Berufsgattung haben grundsätzlich die Voraussetzungen für die Ausübung der betreffenden Tätigkeit in
+eigener fachlicher Verantwortung zu erfüllen.*
+1bis
+Ärzte und Ärztinnen, Chiropraktoren und Chiropraktorinnen sowie
+Apotheker und Apothekerinnen, die sich zwecks Weiterbildung anstellen
+lassen, haben lediglich die Voraussetzungen nach den Artikeln 15 und 36
+Absätze 1 und 3 MedBG2) zu erfüllen.*
+1ter
+Liegen wichtige Gründe vor, kann das Gesundheitsamt namens des Departements des Innern ausnahmsweise die Anstellung von Personen, die
+einen universitären Medizinalberuf unter fachlicher Aufsicht ausüben
+möchten und über ein nicht anerkennbares ausländisches, im Medizinalberuferegister eingetragenes Diplom verfügen, befristet und unter Auflagen
+bewilligen. *
+1quater
+Für folgende angestellte Mitarbeitende der gleichen Berufsgattung
+ist ein eidgenössisches Fähigkeitszeugnis ausreichend:*
+a)
+Augenoptiker und Augenoptikerinnen;
+b)
+Drogisten und Drogistinnen;
+1)
+2)
+
+BGS 411.251.
+SR 811.11.
+
+5
+
+811.12
+c)
+
+Podologen und Podologinnen, sofern sie keine Leistungen zulasten
+der obligatorischen Krankenpflegeversicherung erbringen.
 2
 Inhaber und Inhaberinnen von Berufsausübungsbewilligungen sind vor
 der Anstellung von Mitarbeitenden der gleichen Berufsgattung verpflichtet, eingehend zu prüfen, ob diese:
@@ -295,60 +310,43 @@ Gewähr für eine einwandfreie Berufsausübung bieten;
 c)
 die deutsche Sprache beherrschen;
 d)
-nicht mit einem unbefristeten oder einem befristeten, noch in Vollzug stehenden Berufsausübungsverbot sanktioniert worden sind.
-1)
-2)
-3)
-
-SR 811.21.
-BGS 411.251.
-SR 811.11.
-
-5
-
-811.12
+nicht mit einem unbefristeten oder einem befristeten, noch in
+Vollzug stehenden Berufsausübungsverbot sanktioniert worden
+sind.
+3
 Sie haben dafür zu sorgen, dass ihre angestellten Mitarbeitenden der
 gleichen Berufsgattung ordnungsgemäss in ihre Berufshaftpflichtversicherung miteingeschlossen werden.
 4
-Die Anstellungen gemäss § 15 Absatz 3 GesG1) haben sich für Ärzte und
+Die Anstellungen gemäss § 15 Absatz 3 GesG 1) haben sich für Ärzte und
 Ärztinnen, Zahnärzte und Zahnärztinnen, Chiropraktoren und Chiropraktorinnen, Apotheker und Apothekerinnen sowie Tierärzte und Tierärztinnen auf höchstens 4 Stellen und 200 Stellenprozente und für die übrigen
-Tätigkeiten auf höchstens 8 Stellen und 400 Stellenprozente zu beschränken. Die Inhaber und Inhaberinnen von Berufsausübungsbewilligungen
-haben dem Gesundheitsamt die Anstellung von Mitarbeitenden der gleichen Berufsgattung sowie Beschäftigungsgrad und -dauer umgehend zu
-melden.
+Tätigkeiten auf höchstens 8 Stellen und 400 Stellenprozente zu beschränken. *
 5
-Die Vertretung durch angestellte Mitarbeitende der gleichen Berufsgattung ist während einer Abwesenheit von bis zu höchstens 90 Arbeitstagen
-pro Jahr zulässig, sofern die Mitarbeitenden die Voraussetzungen für die
-Ausübung der betreffenden Tätigkeit in eigener fachlicher Verantwortung
-erfüllen.
+…*
 6
-Die Inhaber und Inhaberinnen von Berufsausübungsbewilligungen sind
-verpflichtet, dem Gesundheitsamt die Beendigung der Arbeitsverhältnisse
-mit den Mitarbeitenden der gleichen Berufsgattung zu melden.
+…*
 7
-Die Absätze 4-6 gelten nicht für bewilligungspflichtige Einrichtungen des
-Gesundheitswesens.
-3
-
+…*
 § 11
-Medizinische Praxisassistenten und Praxisassistentinnen
+
+Medizinische Praxisassistenten und Praxisassistentinnen sowie
+Pharma-Assistenten und Pharma-Assistentinnen*
 1
-Medizinische Praxisassistenten und Praxisassistentinnen üben ihre Tätigkeit unter der fachlichen Verantwortung von Ärzten und Ärztinnen, Zahnärzten und Zahnärztinnen sowie Tierärzten und Tierärztinnen mit einer
-Berufsausübungsbewilligung aus.
+Medizinische Praxisassistenten und Praxisassistentinnen sowie PharmaAssistenten und Pharma-Assistentinnen üben ihre Tätigkeit unter der fachlichen Verantwortung von Ärzten und Ärztinnen, Zahnärzten und Zahnärztinnen sowie Tierärzten und Tierärztinnen oder von Apothekern und
+Apothekerinnen mit einer Berufsausübungsbewilligung aus.*
 2
 Sie verfügen über eine abgeschlossene Berufsausbildung mit einem eidgenössischen Fähigkeitszeugnis oder einem als gleichwertig anerkannten
 Ausweis.
 3
-Die gemäss Absatz 1 verantwortlichen Personen sind berechtigt, Tätigkeiten an die medizinischen Praxisassistenten und Praxisassistentinnen zu delegieren, sofern diese aufgrund ihrer abgeschlossenen Berufsausbildung
-sowie allenfalls ergänzenden Sachkundenachweisen über die entsprechenden Fähigkeiten und Kenntnisse verfügen. Die Delegation hat patientenspezifisch und schriftlich zu erfolgen, soweit die delegierte Tätigkeit nicht
-aus der Patientendokumentation ersichtlich ist. Die Erhebung von Befunden nach strukturierten und standardisierten Vorgaben kann an die medizinischen Praxisassistenten und Praxisassistentinnen delegiert werden.
-Nicht delegierbar sind die Diagnose- und Indikationsstellung.
+Die gemäss Absatz 1 verantwortlichen Personen sind berechtigt, einzelne
+Verrichtungen an die Assistenten und Assistentinnen zu delegieren, sofern
+diese aufgrund ihrer abgeschlossenen Berufsausbildung sowie allenfalls ergänzenden Sachkundenachweisen über die entsprechenden Fähigkeiten
+und Kenntnisse verfügen. *
 § 12
 Praktikanten und Praktikantinnen
+1
 Praktikanten und Praktikantinnen mit einer Tätigkeit im Bereich der universitären Medizinalberufe und der Psychologieberufe dürfen beschäftigt
 werden, sofern diese an einer eidgenössischen oder an einer gleichwertigen ausländischen Hochschule einen Bachelorabschluss erlangt haben und
 für den betreffenden Masterstudiengang immatrikuliert sind.
-
-1
 
 1)
 
@@ -366,20 +364,26 @@ und Inhaberinnen von Berufsausübungsbewilligungen.
 
 2.3. Rechte und Pflichten bei der Berufsausübung
 § 13
-Meldepflicht
+Meldepflichten*
 1
 Inhaber und Inhaberinnen von Berufsausübungsbewilligungen melden
-dem Gesundheitsamt insbesondere folgende Tatsachen und Änderungen:
+dem Gesundheitsamt insbesondere folgende Tatsachen und Änderungen
+unverzüglich:*
 a)
 die Aufnahme und die Verlegung der Tätigkeit unter Angabe des
 Standortes;
-b)
-die Änderung der Personalien, der Praxisadresse und der Wohnadresse;
-c)
-die Aufgabe der Tätigkeit.
+b)* die Änderung des Arbeitspensums, des relevanten Fachgebietes, der
+Personalien, der Praxisadresse und der Wohnadresse;
+c)*
+die Aufgabe der Tätigkeit;
+d)* den Beginn und das Ende allfälliger Stellvertretungen gemäss § 9;
+e)*
+die Anstellung von Mitarbeitenden der gleichen Berufsgattung gemäss § 10, einschliesslich Arbeitspensum, Beschäftigungsdauer und
+relevantes Fachgebiet, sowie die Änderung und die Beendigung solcher Anstellungsverhältnisse.
+1bis
+Die Meldepflichten nach Absatz 1 gelten sinngemäss für bewilligungspflichtige Einrichtungen und Organisationen, die als ambulante Leistungserbringer zulasten der obligatorischen Krankenversicherung tätig sind.*
 2
-Absatz 1 gilt sinngemäss für Personen, die gemäss § 10 GesG1) gegenüber
-dem Gesundheitsamt auskunfts- und meldepflichtig sind, sowie für bewilligungspflichtige Einrichtungen des Gesundheitswesens.
+Für die übrigen bewilligungspflichtigen Einrichtungen des Gesundheitswesens sowie für Personen, die gemäss § 10 GesG 1) gegenüber dem Gesundheitsamt auskunfts- und meldepflichtig sind, gelten die Meldepflichten nach Absatz 1 Buchstaben a-c sinngemäss.*
 § 14
 Führung von Zweigpraxen
 1
@@ -392,14 +396,7 @@ nur während der Anwesenheit des Bewilligungsinhabers oder der Bewilligungsinhab
 § 15
 Aufbewahrungsfrist
 1
-Die Aufbewahrungsfrist beträgt 20 Jahre, sofern gemäss Bundesrecht
-keine längeren Aufbewahrungsfristen gelten.
-2
-Im Interesse des Patienten oder der Patientin sowie zu Forschungszwecken kann eine Patientendokumentation während maximal 30 Jahren aufbewahrt werden.
-3
-Bei Einrichtungen des Gesundheitswesens mit öffentlichen Aufgaben ist
-aus den in Absatz 2 genannten Gründen und nach vorgängiger Absprache
-mit dem zuständigen Archiv eine Verlängerung der Aufbewahrungsfrist auf 50 Jahre möglich.
+Die Aufbewahrungsfrist beträgt 20 Jahre, sofern gemäss Bundesrecht keine längeren Aufbewahrungsfristen gelten.
 
 1)
 
@@ -408,15 +405,20 @@ BGS 811.11.
 7
 
 811.12
+Im Interesse des Patienten oder der Patientin sowie zu Forschungszwecken kann eine Patientendokumentation während maximal 30 Jahren aufbewahrt werden.
+3
+Bei Einrichtungen des Gesundheitswesens mit öffentlichen Aufgaben ist
+aus den in Absatz 2 genannten Gründen und nach vorgängiger Absprache
+mit dem zuständigen Archiv eine Verlängerung der Aufbewahrungsfrist auf 50 Jahre möglich.
+2
+
 § 16
 Umgang mit Patientendokumentationen bei Berufsaufgabe
+1
 Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben,
-sind verpflichtet, ihre vorübergehende oder endgültige Berufsaufgabe
-ihren Patienten und Patientinnen mitzuteilen.
+sind verpflichtet, ihre vorübergehende oder endgültige Berufsaufgabe ihren Patienten und Patientinnen mitzuteilen.
 2
-Im Rahmen der Mitteilung gemäss Absatz 1 hat ein Hinweis auf die
-Wahlmöglichkeit der Patienten und Patientinnen zu erfolgen, dass die
-betreffenden Patientendokumentationen:
+Im Rahmen der Mitteilung gemäss Absatz 1 hat ein Hinweis auf die Wahlmöglichkeit der Patienten und Patientinnen zu erfolgen, dass die betreffenden Patientendokumentationen:
 a)
 diesen zu übergeben sind;
 b)
@@ -425,16 +427,12 @@ eine Tätigkeit im Bereich des Gesundheitswesens ausübt, zu übermitteln sind.
 3
 Sofern keine Übergabe gemäss Absatz 2 erfolgen kann, ist die dokumentationspflichtige Person verpflichtet, die Patientendokumentationen selber zu archivieren und zugänglich zu halten. Dabei sind die entsprechenden Sorgfaltspflichten und Aufbewahrungsfristen zu beachten.
 4
-Falls eine private Archivierung nicht möglich ist, hat die Übergabe der
-Patientendokumentationen an eine geeignete Person, Einrichtung oder
-Institution zu erfolgen, welche die Zugänglichkeit der Patientendokumentationen unter Wahrung des Berufsgeheimnisses für die Dauer der Aufbewahrungspflicht sicherstellt. Die betreffenden Kosten trägt die dokumentationspflichtige Person, die ihre Berufstätigkeit aufgibt.
+Falls eine private Archivierung nicht möglich ist, hat die Übergabe der Patientendokumentationen an eine geeignete Person, Einrichtung oder Institution zu erfolgen, welche die Zugänglichkeit der Patientendokumentationen unter Wahrung des Berufsgeheimnisses für die Dauer der Aufbewahrungspflicht sicherstellt. Die betreffenden Kosten trägt die dokumentationspflichtige Person, die ihre Berufstätigkeit aufgibt.
 5
 Übergaben von Patientendokumentationen gemäss Absatz 4 sind dem
 Gesundheitsamt vorgängig zu melden. Dieses kann namens des Departements des Innern eine andere Form der Aufbewahrung anordnen, sofern
 die gewählte Person, Einrichtung oder Institution den Anforderungen
 nicht genügt.
-1
-
 § 17
 Umgang mit Patientendokumentationen im Todesfall
 1
@@ -442,39 +440,34 @@ Stirbt die dokumentationspflichtige Person, sind die Patientendokumentationen de
 übergeben.
 2
 Sofern keine Übergabe gemäss Absatz 1 erfolgen kann, sind die Erben
-und Erbinnen der verstorbenen dokumentationspflichtigen Person verpflichtet, die Patientendokumentationen an eine geeignete Person, Einrichtung oder Institution zu übergeben, welche die Zugänglichkeit der
-Patientendokumentationen unter Wahrung des Berufsgeheimnisses für die
-Dauer der Aufbewahrungspflicht sicherstellt. Die betreffenden Kosten
-tragen die Erben und Erbinnen der verstorbenen dokumentationspflichtigen Person.
-3
-Falls auch ein Vorgehen gemäss Absatz 2 nicht möglich ist, ist die Patientendokumentation dem Gesundheitsamt zu übergeben, welches die erforderlichen Schritte in die Wege leitet. Die entsprechenden Sorgfaltspflichten und Aufbewahrungsfristen sind zu beachten.
-4
-Die dem Gesundheitsamt gemäss Absatz 3 entstehenden Kosten werden
-dem Nachlass der verstorbenen, dokumentationspflichtigen Person belastet.
-§ 18
-Werbung und Bekanntmachung
-Bei Bekanntmachungen sind die in eigener fachlicher Verantwortung
-tätigen Personen namentlich zu nennen.
-
-1
+und Erbinnen der verstorbenen dokumentationspflichtigen Person verpflichtet, die Patientendokumentationen an eine geeignete Person, Einrichtung oder Institution zu übergeben, welche die Zugänglichkeit der Patientendokumentationen unter Wahrung des Berufsgeheimnisses für die
+Dauer der Aufbewahrungspflicht sicherstellt. Die betreffenden Kosten tragen die Erben und Erbinnen der verstorbenen dokumentationspflichtigen
+Person.
 
 8
 
 811.12
+Falls auch ein Vorgehen gemäss Absatz 2 nicht möglich ist, ist die Patientendokumentation dem Gesundheitsamt zu übergeben, welches die erforderlichen Schritte in die Wege leitet. Die entsprechenden Sorgfaltspflichten und Aufbewahrungsfristen sind zu beachten.
+4
+Die dem Gesundheitsamt gemäss Absatz 3 entstehenden Kosten werden
+dem Nachlass der verstorbenen, dokumentationspflichtigen Person belastet.
+3
+
+§ 18
+Werbung und Bekanntmachung
+1
+Bei Bekanntmachungen sind die in eigener fachlicher Verantwortung tätigen Personen namentlich zu nennen.
+2
 Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel,
 die über die akademische Qualifikation täuschen können, dürfen nur unter
 Nennung des Namens oder des Ortes der verleihenden Hochschule oder
 des Herkunftsstaates verwendet werden.
 3
 Die Verwendung von Fachtiteln und die Bezeichnung als Spezialist oder
-Spezialistin sowie die Bezeichnung als Fach- oder Spezialpraxis für eine
-bestimmte Fachrichtung setzen einen eidgenössischen oder eidgenössisch
-anerkannten ausländischen Weiterbildungstitel oder einen Weiterbildungstitel eines gesamtschweizerischen Berufsverbands voraus.
+Spezialistin sowie die Bezeichnung als Fach- oder Spezialpraxis für eine bestimmte Fachrichtung setzen einen eidgenössischen oder eidgenössisch anerkannten ausländischen Weiterbildungstitel oder einen Weiterbildungstitel eines gesamtschweizerischen Berufsverbands voraus.
 4
 Hinweise auf besondere Fachkenntnisse bedingen den Nachweis überdurchschnittlicher theoretischer Kenntnisse und praktischer Fähigkeiten in
 diesen Fachbereichen.
-2
-
 § 19
 Notfalldienst
 1
@@ -493,11 +486,14 @@ Anzahl, Arbeitspensum und Beschäftigungsdauer der von ihnen angestellten Ärzte
 Folgende Notfalldienstreglemente der kantonalen Berufsverbände, welche in geeigneter Weise öffentlich zugänglich zu machen sind, werden für
 verbindlich erklärt:*
 a)
-Reglement der Gesellschaft der Ärztinnen und Ärzte des Kantons
-Solothurn (GAeSO) über den ärztlichen Notfalldienst im Kanton Solothurn (NFDR) in der Fassung vom 4. Juni 2020;
+Reglement der Gesellschaft der Ärztinnen und Ärzte des Kantons Solothurn (GAeSO) über den ärztlichen Notfalldienst im Kanton Solothurn (NFDR) in der Fassung vom 4. Juni 2020;
 b)
 Reglement der Zahnärztegesellschaft des Kantons Solothurn (SSOSolothurn) für den organisierten Notfalldienst in der Fassung vom
 30. Dezember 2020.
+
+9
+
+811.12
 § 20
 
 besondere Berufspflichten im Bereich mittels Telekommunikation
@@ -509,16 +505,12 @@ a)
 erhöhte Sorgfaltspflichten bezüglich der Durchführung der Anamnese und der damit einhergehenden Fragepflicht sowie betreffend
 die Aufklärung der Patienten und Patientinnen;
 b)
-persönliche Untersuchung der Patienten und Patientinnen oder,
-sofern notwendig, deren Überweisung an einen Spezialisten oder
-eine Spezialistin oder in eine geeignete medizinische Einrichtung,
-sofern dies im konkreten Einzelfall angezeigt ist;
+persönliche Untersuchung der Patienten und Patientinnen oder, sofern notwendig, deren Überweisung an einen Spezialisten oder eine
+Spezialistin oder in eine geeignete medizinische Einrichtung, sofern
+dies im konkreten Einzelfall angezeigt ist;
 c)
 Abschluss einer Berufshaftpflichtversicherung, welche die besonderen Risiken von mittels Telekommunikation erbrachten, medizinischen Ferndienstleistungen abdeckt.
 
-9
-
-811.12
 3. Einrichtungen des Gesundheitswesens
 § 21
 Bewilligungspflicht
@@ -550,7 +542,13 @@ Betreffend die besonderen Berufspflichten im Bereich mittels Telekommunikation e
 Bewilligungsgesuch
 1
 Das Bewilligungsgesuch ist spätestens drei Monate vor der Betriebsaufnahme beim Gesundheitsamt einzureichen.
-2
+1)
+
+10
+
+BGS 811.11.
+
+811.12
 Mit dem Gesuch sind folgende Unterlagen einzureichen:
 a)
 Beschrieb des Tätigkeitsbereichs sowie Angaben zu Ort der Tätigkeit
@@ -563,16 +561,7 @@ Einrichtung erforderlichen Räumlichkeiten, Einrichtungen und Apparaturen mitsam
 d)
 der Nachweis über den Einsatz von fachlich hinreichend ausgebildetem Personal in einer der Art und Grösse sowie dem Tätigkeitsgebiet
 der betreffenden Einrichtung entsprechenden Anzahl;
-
-1)
-
-10
-
-BGS 811.11.
-
-811.12
 e)
-
 der Nachweis über den Abschluss einer Betriebshaftpflichtversicherung, welche die mit dem Betrieb der betreffenden Einrichtung verbundenen Risiken in hinreichender Weise abdeckt, es sei denn, die
 Tätigkeit der betreffenden Einrichtung untersteht dem Staatshaftungsrecht;
 f)
@@ -587,9 +576,17 @@ a)
 weitere Unterlagen und Angaben verlangen;
 b)
 Richtlinien betreffend die einzureichenden Gesuchsunterlagen erlassen.
+2
+
+§ 22bis* Angestellte Mitarbeitende der gleichen Berufsgattung
+1
+Die Anstellung von Mitarbeitenden der gleichen Berufsgattung richtet
+sich sinngemäss nach § 10 Absätze 1-3.
 § 23
 Betriebsführung
-Die gesamtverantwortliche Leitungsperson gewährleistet eine vorschriftsgemässe Führung der Einrichtung und die ausschliessliche Erbringung von Dienstleistungen durch Personen, die über die dafür erforderlichen fachlichen Voraussetzungen verfügen.
+1
+Die gesamtverantwortliche Leitungsperson gewährleistet eine vorschriftsgemässe Führung der Einrichtung und die ausschliessliche Erbringung von
+Dienstleistungen durch Personen, die über die dafür erforderlichen fachlichen Voraussetzungen verfügen.
 2
 Die gesamtverantwortliche Leitungsperson hat die Einrichtung persönlich
 zu führen und muss während den Öffnungszeiten in der Regel anwesend
@@ -597,21 +594,27 @@ sein. Ihr Beschäftigungsgrad hat einem Umfang zu entsprechen, der für die
 sachgerechte Wahrnehmung der fachtechnischen Verantwortung und der
 damit verbundenen Aufsichtsfunktion erforderlich ist. Bei längerer Abwesenheit der gesamtverantwortlichen Leitungsperson ist die Anwesenheit
 der als Stellvertreter oder Stellvertreterin bezeichneten Person erforderlich.
-1
 
+11
+
+811.12
 § 24
 
 Besondere Bewilligungsvoraussetzungen für Krankentransportund Rettungsunternehmen
 1
 Krankentransport- und Rettungsunternehmen wird die Betriebsbewilligung erteilt, wenn sie zusätzlich zu den Voraussetzungen gemäss § 22
 GesG1) folgende Anforderungen erfüllen:
-a)
-erfolgte Anerkennung durch den Interverband für Rettungswesen
-(IVR) sowie Anschluss an die kantonale Alarmzentrale;
+a)*
+Anerkennung durch den Interverband für Rettungswesen (IVR);
 b)
 Bezeichnung einer für die medizinischen Belange gesamtverantwortlichen Leitungsperson;
 c)
 Gewährleistung der freien Arzt- und Spitalwahl.
+1bis
+Sofern die Voraussetzungen gemäss Absatz 1 Buchstaben b und c erfüllt
+sind und eine provisorische Anerkennung durch den IVR vorliegt, erteilt
+das Gesundheitsamt namens des Departements des Innern eine befristete
+Betriebsbewilligung und ordnet den provisorischen Anschluss an die kantonale Alarmzentrale an.*
 2
 Sofern die Betriebsbewilligung auf die Durchführung von Sekundärtransporten beschränkt werden soll, genügt anstelle einer Anerkennung durch
 den IVR ein von Letzterem verfasster Expertenbericht, welcher bestätigt,
@@ -622,18 +625,11 @@ und Grösse der betreffenden Einrichtung entsprechenden Anzahl
 verfügt;
 b)
 seine Koordinaten bei der kantonalen Alarmzentrale hinterlegt hat.
-1)
-
-BGS 811.11.
-
-11
-
-811.12
 § 25
 Richtlinien
+1
 Das Gesundheitsamt kann für einzelne Einrichtungen des Gesundheitswesens Richtlinien, insbesondere betreffend die Qualität, erlassen, welche die
 Bewilligungsvoraussetzungen näher umschreiben.
-1
 
 4. Rechte und Pflichten der Patienten und
 Patientinnen
@@ -641,8 +637,7 @@ Patientinnen
 
 Besondere Patientenrechte und -pflichten für stationäre und teilstationäre Einrichtungen
 1
-Alle Patienten und Patientinnen sind berechtigt, innerhalb der allgemeinen oder im Einzelfall festgelegten Zeiten Besuche zu empfangen. Die
-Erziehungsberechtigten dürfen ihre Kinder jederzeit besuchen, sofern der
+Alle Patienten und Patientinnen sind berechtigt, innerhalb der allgemeinen oder im Einzelfall festgelegten Zeiten Besuche zu empfangen. Die Erziehungsberechtigten dürfen ihre Kinder jederzeit besuchen, sofern der
 Spitalbetrieb dadurch nicht übermässig beeinträchtigt wird. Patienten und
 Patientinnen können Besuche ablehnen.
 2
@@ -653,6 +648,14 @@ Alle eintretenden Patienten und Patientinnen bzw. deren Vertreter oder
 Vertreterinnen und Angehörigen sind in geeigneter und verständlicher Art
 und Weise über den Betrieb, die Hausordnung sowie ihre Rechte und
 Pflichten zu informieren.
+
+1)
+
+12
+
+BGS 811.11.
+
+811.12
 § 27
 Transplantation
 1
@@ -670,20 +673,16 @@ Transplantationsgesetzes2) sind zusammen mit dem Nachweis der Ausnahmevoraussetz
 Die vor Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben
 gültig. Ihr Inhalt richtet sich nach geltendem Recht. Fallen die Bewilligungsvoraussetzungen im Vergleich zum alten Recht strenger aus, so müssen diese nach Ablauf einer Frist von zwei Jahren seit Inkrafttreten dieser
 Verordnung erfüllt sein, ansonsten die betreffenden Bewilligungen erlöschen.
-
-1)
-2)
-
-12
-
-SR 810.21.
-SR 810.21.
-
-811.12
 RRB Nr. 2019/720 vom 30. April 2019.
 Die Einspruchsfrist ist am 1. Juli 2019 unbenutzt abgelaufen.
 Inkrafttreten am 1. September 2019.
 Publiziert im Amtsblatt vom 5. Juli 2019.
+
+1)
+2)
+
+SR 810.21.
+SR 810.21.
 
 13
 
@@ -691,36 +690,302 @@ Publiziert im Amtsblatt vom 5. Juli 2019.
 * Änderungstabelle - Nach Beschluss
 Beschluss
 16.03.2021
-
-14
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
 
 Inkrafttreten
 01.06.2021
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
 
 Element
 § 19 Abs. 4
+§ 9 Abs. 1
+§ 9 Abs. 1bis
+§ 9 Abs. 3
+§ 10 Abs. 1
+§ 10 Abs. 1bis
+§ 10 Abs. 1ter
+§ 10 Abs. 1quater
+§ 10 Abs. 4
+§ 10 Abs. 5
+§ 10 Abs. 6
+§ 10 Abs. 7
+§ 11
+
+06.06.2023
+06.06.2023
+06.06.2023
+
+01.10.2023
+01.10.2023
+01.10.2023
+
+§ 11 Abs. 1
+§ 11 Abs. 3
+§ 13
+
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+
+§ 13 Abs. 1
+§ 13 Abs. 1, b)
+§ 13 Abs. 1, c)
+§ 13 Abs. 1, d)
+§ 13 Abs. 1, e)
+§ 13 Abs. 1bis
+§ 13 Abs. 2
+§ 22bis
+§ 24 Abs. 1, a)
+§ 24 Abs. 1bis
+
+14
 
 Änderung
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 
 GS Fundstelle
 GS 2021, 11
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
 
 811.12
 * Änderungstabelle - Nach Artikel
 Element
-§ 19 Abs. 4
+§ 9 Abs. 1
+§ 9 Abs. 1bis
+§ 9 Abs. 3
+§ 10 Abs. 1
+§ 10 Abs. 1bis
+§ 10 Abs. 1ter
+§ 10 Abs. 1quater
+§ 10 Abs. 4
+§ 10 Abs. 5
+§ 10 Abs. 6
+§ 10 Abs. 7
+§ 11
 
 Beschluss
-16.03.2021
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
 
 Inkrafttreten
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+
+§ 11 Abs. 1
+§ 11 Abs. 3
+§ 13
+
+06.06.2023
+06.06.2023
+06.06.2023
+
+01.10.2023
+01.10.2023
+01.10.2023
+
+§ 13 Abs. 1
+§ 13 Abs. 1, b)
+§ 13 Abs. 1, c)
+§ 13 Abs. 1, d)
+§ 13 Abs. 1, e)
+§ 13 Abs. 1bis
+§ 13 Abs. 2
+§ 19 Abs. 4
+§ 22bis
+§ 24 Abs. 1, a)
+§ 24 Abs. 1bis
+
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+06.06.2023
+16.03.2021
+06.06.2023
+06.06.2023
+06.06.2023
+
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
+01.10.2023
 01.06.2021
+01.10.2023
+01.10.2023
+01.10.2023
 
 Änderung
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 
 GS Fundstelle
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
 GS 2021, 11
+GS 2023, 20
+GS 2023, 20
+GS 2023, 20
 
 15
