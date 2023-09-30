@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.41"
 title: "Anstellungsordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2023-08-01"
-source: "https://zh.odat.ch/cc/182.41-121.html"
+version: "2023-10-01"
+source: "https://zh.odat.ch/cc/182.41-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23961"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -100,6 +100,12 @@ Offene Stellen sind in der Regel öffentlich auszuschreiben.
 
 <sup>3</sup> Für die Auflösung bestehender Arbeitsverhältnisse bei einer Verurteilung wegen eines Verbrechens oder Vergehens gelten §§ 14 ff. sinngemäss.
 
+###### § 8c[^7] Richtlinien zur strukturellen Prävention von Machtmissbrauch
+
+<sup>1</sup> Die Angestellten sind dem Verhaltenskodex zum Umgang mit Macht im Bistum Chur zur Prävention von spirituellem Missbrauch und sexueller Ausbeutung verpflichtet.
+
+<sup>2</sup> Der Synodalrat erlässt ein Reglement zur Umsetzung des Verhaltenskodex.
+
 ###### § 9 Mehrere Funktionen
 
 Übt eine Angestellte bzw. ein Angestellter mehr als eine Funktion aus, so ist für jede Funktion eine separate Anstellungsverfügung zu erlassen.
@@ -136,7 +142,7 @@ Angestellte können unter Wahrung einer angemessenen Frist an einen anderen Arbe
 
 ###### § 14 Beendigungsgründe
 
-<sup>1</sup> Das Arbeitsverhältnis endet durch:[^7]
+<sup>1</sup> Das Arbeitsverhältnis endet durch:[^8]
 
 - a. Kündigung,
 - b. fristlose Auflösung aus wichtigen Gründen gemäss § 18,
@@ -194,17 +200,17 @@ Angestellte können unter Wahrung einer angemessenen Frist an einen anderen Arbe
 
 Das Arbeitsverhältnis kann mit schriftlicher Vereinbarung im gegenseitigen Einvernehmen abweichend von den Bestimmungen dieser Anstellungsordnung beendet werden.
 
-###### § 20[^7] Beendigung infolge Invalidität
+###### § 20[^8] Beendigung infolge Invalidität
 
 Der Synodalrat regelt das Verfahren bei Beendigung des Arbeitsverhältnisses infolge Invalidität.
 
-###### § 20a[^8] Vorzeitiger Altersrücktritt
+###### § 20a[^9] Vorzeitiger Altersrücktritt
 
 <sup>1</sup> Angestellte können gemäss den Bestimmungen des Reglements der Pensionskasse einen vorzeitigen Altersrücktritt erklären. Damit verbundene vorsorgerechtliche Leistungen richten sich nach dem Reglement der Vorsorgeeinrichtung.
 
 <sup>2</sup> Der vorzeitige Altersrücktritt ist unter Einhaltung der Kündigungsfristen und der Kündigungstermine zu erklären.
 
-###### § 20b[^8] Erreichen der Altersgrenze
+###### § 20b[^9] Erreichen der Altersgrenze
 
 <sup>1</sup> Das Arbeitsverhältnis endet unter Vorbehalt von Abs. 3 und § 20 c grundsätzlich am Ende des Monats, in dem die Angestellten das 65. Altersjahr vollenden, ohne Kündigung.
 
@@ -212,7 +218,7 @@ Der Synodalrat regelt das Verfahren bei Beendigung des Arbeitsverhältnisses inf
 
 <sup>3</sup> Das Arbeitsverhältnis eines Priesters endet am Ende des Monats, in dem er das 70. Altersjahr vollendet, ohne Kündigung. Wird er weiterbeschäftigt, müssen eine neue, befristete Anstellungsverfügung und ein neues Pflichtenheft erstellt werden.
 
-###### § 20c[^8] Verzicht auf Wiederwahl oder Nichtwiederwahl bei Ablauf der Amtsdauer
+###### § 20c[^9] Verzicht auf Wiederwahl oder Nichtwiederwahl bei Ablauf der Amtsdauer
 
 <sup>1</sup> Das Arbeitsverhältnis der auf Amtsdauer gewählten Pfarrer und Pfarreibeauftragten endet mit dem Tag des Ablaufs der Amtsdauer (30. Juni) ohne Kündigung.
 
@@ -342,7 +348,7 @@ Die Angestellten haben sich rechtmässig zu verhalten, die Anliegen der Menschen
 
 <sup>2</sup> Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
 
-###### § 40a[^9] Seelsorgegeheimis
+###### § 40a[^10] Seelsorgegeheimis
 
 <sup>1</sup> Das Seelsorgegeheimnis umfasst die Verschwiegenheitspflicht bei Geheimnissen, die Seelsorgerinnen und Seelsorgern und ihren Hilfspersonen aufgrund ihres Berufs anvertraut worden sind. Eine Offenlegung ist nur bei ausdrücklicher Entbindung gestattet.
 
@@ -350,7 +356,7 @@ Die Angestellten haben sich rechtmässig zu verhalten, die Anliegen der Menschen
 
 <sup>3</sup> Das Gremium entbindet die Seelsorgerin oder den Seelsorger auf deren oder dessen Gesuch hin vom Seelsorgegeheimnis, wenn ein überwiegendes Interesse an der Offenlegung besteht. Ein überwiegendes Interesse an der Offenlegung besteht insbesondere, wenn die ernsthafte Gefahr besteht, dass die anvertrauende Person sich selbst oder Dritte gefährdet oder eine Straftat begeht, mit der sie jemanden körperlich, seelisch oder materiell schwer schädigt.
 
-###### § 40b[^10] Geschenkannahmeverbot
+###### § 40b[^11] Geschenkannahmeverbot
 
 <sup>1</sup> Angestellte dürfen keine Geschenke oder andere Vergünstigungen, die im Zusammenhang mit ihrer dienstlichen Stellung stehen oder stehen könnten, für sich oder andere annehmen oder sich versprechen lassen.
 
@@ -400,7 +406,7 @@ Der Synodalrat regelt die Modalitäten der vorgeschriebenen, erwünschten und fr
 
 ###### § 47 Ferien
 
-<sup>1</sup> Den voll- und teilzeitbeschäftigten Angestellten steht im Kalenderjahr folgender Ferienanspruch zu:[^11] bis und mit dem Kalenderjahr, in dem sie das 59. Altersjahr vollenden: 5 Wochen ab dem Kalenderjahr, in dem sie das 60. Altersjahr vollenden: 6 Wochen
+<sup>1</sup> Den voll- und teilzeitbeschäftigten Angestellten steht im Kalenderjahr folgender Ferienanspruch zu:[^12] bis und mit dem Kalenderjahr, in dem sie das 59. Altersjahr vollenden: 5 Wochen ab dem Kalenderjahr, in dem sie das 60. Altersjahr vollenden: 6 Wochen
 
 <sup>2</sup> Der Synodalrat regelt den Vollzug.
 
@@ -442,7 +448,7 @@ Die Angestellten werden im Rahmen der gesetzlichen Bestimmungen auf Kosten der A
 
 ###### § 53 Lohnfortzahlung bei Krankheit und Unfall
 
-<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfall im Sinne des Bundesgesetzes über die Unfallversicherung[^12] werden hinsichtlich der Lohnzahlung gleich behandelt.
+<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfall im Sinne des Bundesgesetzes über die Unfallversicherung[^13] werden hinsichtlich der Lohnzahlung gleich behandelt.
 
 <sup>2</sup> Den Angestellten wird im ersten und zweiten Dienstjahr der Lohn unabhängig des Grades der Arbeitsverhinderung wie folgt ausgerichtet:
 
@@ -455,7 +461,7 @@ Die Angestellten werden im Rahmen der gesetzlichen Bestimmungen auf Kosten der A
 
 <sup>4</sup> Der Lohn kann gekürzt werden, wenn der Unfall oder die Krankheit, welche die Arbeitsunfähigkeit verursachten, von der betroffenen Person absichtlich oder grobfahrlässig herbeigeführt worden oder die Folge einer ausserberuflich bewusst eingegangenen, besonderen Gefährdung ist.
 
-###### § 53a[^13] Verhältnis Lohnfortzahlung und Taggeld
+###### § 53a[^14] Verhältnis Lohnfortzahlung und Taggeld
 
 Übersteigt das ausbezahlte Taggeld den Betrag der Lohnfortzahlung gemäss § 53, so ist der oder dem Angestellten mindestens das volle Taggeld auszurichten.
 
@@ -523,7 +529,7 @@ Streitigkeiten aus privatrechtlichen Arbeitsverhältnissen entscheidet das Zivil
 
 ###### § 65[^3] Rechtsmittel
 
-Soweit diese Anstellungsordnung nichts Abweichendes regelt, richtet sich das Verfahren des Weiterzugs von personalrechtlichen Entscheiden durch das Personal nach dem Verwaltungsrechtspflegegesetz[^14].
+Soweit diese Anstellungsordnung nichts Abweichendes regelt, richtet sich das Verfahren des Weiterzugs von personalrechtlichen Entscheiden durch das Personal nach dem Verwaltungsrechtspflegegesetz[^15].
 
 # 8. Übergangs- und Schlussbestimmungen
 
@@ -589,11 +595,12 @@ Diese Anstellungsordnung ersetzt jene vom 23. Mai 1996. Sie tritt am 1. Januar 2
 [^4]: SR 220.
 [^5]: Fassung gemäss B vom 1. Dezember 2022 (OS 78, 128 ABl 2022-12-16). In Kraft seit 1. August 2023.
 [^6]: Eingefügt durch B vom 7. November 2019 (OS 75, 102; ABl 2019-11-22). In Kraft seit 1. Januar 2020.
-[^7]: Fassung gemäss B vom 1. Dezember 2022 (OS 78, 126; ABl 2022-12-16). In Kraft seit 1. April 2023.
-[^8]: Eingefügt durch B vom 1. Dezember 2022 (OS 78, 126; ABl 2022-12-16). In Kraft seit 1. April 2023.
-[^9]: Eingefügt durch B vom 5. November 2020 (OS 76, 31; ABl 2020-11-20). In Kraft seit 1. März 2021.
-[^10]: Nummerierung gemäss B vom 5. November 2020 (OS 76, 31; ABl 2020-11-20). In Kraft seit 1. März 2021.
-[^11]: Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft seit 1. Januar 2019.
-[^12]: SR 832.20.
-[^13]: Eingefügt durch B vom 11. April 2019 (OS 74, 454; ABl 2019-05-03). In Kraft seit 1. September 2019.
-[^14]: LS 175.2.
+[^7]: Eingefügt durch B vom 22. Juni 2023 (OS 78, 421; ABl 2023-07-14). In Kraft seit 1. Oktober 2023.
+[^8]: Fassung gemäss B vom 1. Dezember 2022 (OS 78, 126; ABl 2022-12-16). In Kraft seit 1. April 2023.
+[^9]: Eingefügt durch B vom 1. Dezember 2022 (OS 78, 126; ABl 2022-12-16). In Kraft seit 1. April 2023.
+[^10]: Eingefügt durch B vom 5. November 2020 (OS 76, 31; ABl 2020-11-20). In Kraft seit 1. März 2021.
+[^11]: Nummerierung gemäss B vom 5. November 2020 (OS 76, 31; ABl 2020-11-20). In Kraft seit 1. März 2021.
+[^12]: Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft seit 1. Januar 2019.
+[^13]: SR 832.20.
+[^14]: Eingefügt durch B vom 11. April 2019 (OS 74, 454; ABl 2019-05-03). In Kraft seit 1. September 2019.
+[^15]: LS 175.2.
