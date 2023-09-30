@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordinanza del 5 giugno 2015 sulla protezione contro le sostanze e i preparati pericolosi (Ordinanza sui prodotti chimici, OPChim)"
 short: "OPChim"
 lang: "it"
-version: "2023-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20230424/it/xml/fedlex-data-admin-ch-eli-cc-2015-366-20230424-it-xml-3.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2015-366-20231001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione contro le sostanze e i preparati pericolosi
 
 (Ordinanza sui prodotti chimici, OPChim)
 
-del 5 giugno 2015 (Stato 24 aprile 2023)
+del 5 giugno 2015 (Stato 1° ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1157,7 +1157,6 @@ Per l’organo di notifica è istituito un comitato di direzione. Questo è comp
 - a. UFSP;
 - b. UFAG;
 - c. UFAM;
-
 - d. SECO;
 - e.[^135] USAV.
 
@@ -1270,6 +1269,7 @@ D’intesa con l’UFAM e la SECO, l’UFSP adegua i seguenti allegati:
   - 2.[^139] prende in considerazione le modifiche delle direttive sui test per i prodotti chimici dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE) e definisce la versione determinante del regolamento (CE) n. 440/2008[^140] e del manuale dell’ONU sulle prove e sui criteri per la classificazione dei pericoli fisici (*UN Manual of Tests and Criteria*)[^141],
   - 3. definisce la versione determinante dell’allegato II del regolamento <br> UE-REACH[^142];
 - b. allegato 3 (elenco delle sostanze candidate): prende in considerazione le modifiche dell’«elenco di sostanze candidate all’eventuale inclusione nell’allegato XIV del regolamento (CE) n. 1907/2006» secondo l’articolo 59 paragrafo 1 del regolamento UE-REACH;
+
 - c. allegato 4: prende in considerazione le modifiche agli allegati III e VII–XI del regolamento UE-REACH;
 - d.[^143] allegato 7: prende in considerazione gli sviluppi europei.
 
@@ -1544,11 +1544,15 @@ Le sostanze elencate nel regolamento (UE) 2021/849[^191] (17° ATP) e i preparat
 
 Le sostanze elencate nel regolamento delegato (UE) 2022/692[^192] (18° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 30 novembre 2023.
 
+## 14 Disposizione transitoria della modifica del 5 settembre 2023
+
+Le sostanze elencate nel regolamento delegato (UE) 2023/1435[^193] (20° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 31 gennaio 2025.
+
 Allegato 3
 
 (art. 5 cpv. 2 e 3, 19 lett. c e d, 70 cpv. 1 e 84 lett. b)
 
-# Elenco delle sostanze estremamente problematiche (elenco delle sostanze candidate)[^193]
+# Elenco delle sostanze estremamente problematiche (elenco delle sostanze candidate)[^194]
 
 Allegato 4
 
@@ -1562,7 +1566,7 @@ Allegato 4
 
 1.2 Se sono necessarie le informazioni di cui ai numeri 7–10 dipende dalla quantità immessa sul mercato.
 
-1.3 Nei rimandi agli allegati VII–XI del regolamento UE-REACH[^194] i requisiti relativi ai nanomateriali e alle nanoforme non devono essere adempiuti.
+1.3 Nei rimandi agli allegati VII–XI del regolamento UE-REACH[^195] i requisiti relativi ai nanomateriali e alle nanoforme non devono essere adempiuti.
 
 ## 2 Informazioni generali sul notificante
 
@@ -1602,7 +1606,7 @@ Occorre fornire le seguenti informazioni sulla sostanza:
 
 Occorre indicare:
 
-- a. la classificazione della sostanza secondo l’articolo 6 capoverso 1 della presente ordinanza per tutte le classi e le categorie di pericolo del regolamento UE-CLP[^195]; se non è stata effettuata una classificazione per una classe di pericolo o una differenziazione di una classe di pericolo, occorre indicarne i motivi;
+- a. la classificazione della sostanza secondo l’articolo 6 capoverso 1 della presente ordinanza per tutte le classi e le categorie di pericolo del regolamento UE-CLP[^196]; se non è stata effettuata una classificazione per una classe di pericolo o una differenziazione di una classe di pericolo, occorre indicarne i motivi;
 - b. l’etichettatura della sostanza secondo l’articolo 10;
 - c. gli eventuali limiti di concentrazione specifici risultanti dall’applicazione dell’articolo 10 del regolamento UE-CLP.
 
@@ -1682,14 +1686,14 @@ Allegato 5
 
 # Sostanze e preparati dei gruppi 1 e 2
 
-## 1 Sostanze e preparati etichettati secondo<br>il regolamento UE-CLP[^196]
+## 1 Sostanze e preparati etichettati secondo<br>il regolamento UE-CLP[^197]
 
 ### 1.1 Gruppo 1
 
-| a. | [Bild] in combinazione con | H300[^197]: Letale se ingerito, o H310: Letale a contatto con la pelle, o H330: Letale se inalato, o combinazioni delle suddette indicazioni di pericolo |
+| a. | [Bild] in combinazione con | H300[^198]: Letale se ingerito, o H310: Letale a contatto con la pelle, o H330: Letale se inalato, o combinazioni delle suddette indicazioni di pericolo |
 |---|---|---|
 | b. | [Bild] |  |
-| c. | Sostanze e preparati secondo l’allegato 1.10 ORRPChim[^198] etichettati con: |  |
+| c. | Sostanze e preparati secondo l’allegato 1.10 ORRPChim[^199] etichettati con: |  |
 |  | [Bild] in combinazione con | H340: Può provocare alterazioni genetiche, o H350: Può provocare il cancro (*se inalato*), o H360: Può nuocere alla fertilità / al feto |
 
 ### 1.2 Gruppo 2
@@ -1707,7 +1711,7 @@ Allegato 5
 
 ### 2.1 Gruppo 1
 
-| a. | [Bild] in combinazione con | R28[^199]: Molto tossico per ingestione, o R27: Molto tossico a contatto con la pelle, o R26: Molto tossico per inalazione, o combinazioni delle suddette frasi R. |
+| a. | [Bild] in combinazione con | R28[^200]: Molto tossico per ingestione, o R27: Molto tossico a contatto con la pelle, o R26: Molto tossico per inalazione, o combinazioni delle suddette frasi R. |
 |---|---|---|
 | b. | [Bild] |  |
 | c. | Sostanze e preparati secondo l’allegato 1.10 ORRPChim etichettati con: |  |
@@ -1732,17 +1736,17 @@ Allegato 6
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^200]
+...[^201]
 
 Allegato 7
 
 (art. 26 cpv. 1 lett. j e 84 lett. d)
 
-# Elenco delle nuove sostanze per le quali non è necessaria una notifica<sup>[^201]</sup>
+# Elenco delle nuove sostanze per le quali non è necessaria una notifica<sup>[^202]</sup>
 
 ## Disposizione transitoria della modifica del 9 agosto 2022
 
-Le sostanze «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» e «FSM-004Y», rimosse dall’allegato 7[^202] in seguito alla modifica del 9 agosto 2022, possono essere immesse sul mercato senza notifica sino al 31 dicembre 2023.
+Le sostanze «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» e «FSM-004Y», rimosse dall’allegato 7[^203] in seguito alla modifica del 9 agosto 2022, possono essere immesse sul mercato senza notifica sino al 31 dicembre 2023.
 
 [^1]: RS 455
 [^2]: RS 813.1
@@ -1917,7 +1921,7 @@ Le sostanze «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» e «FSM-
 [^171]: RS 814.82
 [^172]: RS 814.012
 [^173]: RS 941.20
-[^174]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1, modificato da ultimo dal regolamento delegato (UE) 2022/692, GU L 129 del 3.5.2022, pag. 1.
+[^174]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2023/1435, GU L 176 dell’11.7.2023, pag. 6; è eccettuata la modifica introdotta dal regolamento delegato (UE) 2023/707, GU L 93 del 31.3.2023, pag. 7.
 [^175]: Regolamento (CE) n. 440/2008 della Commissione, del 30 maggio 2008, che istituisce dei metodi di prova ai sensi del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), GU L 142 del 31.5.2008, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1390, GU L 247 del 26.9.2019, pag. 1.
 [^176]: Le linee guida dell’OCSE sui test per i prodotti chimici possono essere consultate gratuitamente all’indirizzo: www.oecd.org/fr/securitechimique/essais/lignesdirectricesdelocdepourlesessaisdeproduitschimiques.html.
 [^177]: Il manuale (seventh revised edition 2019 e amendment 1 2021) è disponibile gratuitamente sul sito Internet delle Nazioni Unite al seguente indirizzo: www.unece.org/trans/danger/publi/manual/rev7/manrev7-files_e.html.
@@ -1936,13 +1940,14 @@ Le sostanze «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» e «FSM-
 [^190]: Regolamento delegato (UE) 2020/1182 della Commissione del 19 maggio 2020 recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, dell’allegato VI, parte 3, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 261 dell’11.8.2020, pag. 2.
 [^191]: Regolamento delegato (UE) 2021/849 della Commissione, dell’11 marzo 2021, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, dell’allegato VI, parte 3, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 188 del 28.5.2021, pag. 27.
 [^192]: Regolamento delegato (UE) 2022/692 della Commissione, del 16 febbraio 2022, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 129 del 3.5.2022, pag. 1.
-[^193]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/444 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° set. 2022, che contiene 223 sostanze e gruppi di sostanze.
-[^194]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2022/477, GU L 98 del 25.3.2022, pag. 38.
-[^195]: Cfr. nota a piè di pagina relativa all’all. 2 n. 1.
-[^196]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^197]: Il numero della frase H non deve figurare nell’etichettatura.
-[^198]: RS 814.81
-[^199]: Il numero della frase R non deve figurare nell’etichettatura.
-[^200]: Le mod. possono essere consultate alla RU 2015 1903.
-[^201]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/444 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° set. 2022, che contiene 0 sostanze.
-[^202]: Precedentemente l’elenco poteva essere consultato all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui prodotti chimici. Sino all’entrata in vigore della mod. del 9 ago. 2022 ha fatto stato la versione del 1° mag. 2022, che conteneva 3 sostanze.
+[^193]: Regolamento delegato (UE) 2023/1435 della Commissione, del 2 maggio 2023, che modifica il regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele per quanto riguarda la modifica delle voci dell’allegato VI, parte 3, dell’acido 2-etilesanoico e suoi sali; dell’acido borico; del triossido di diboro; dell’eptaossido di tetraboro e disodio, idrato; del tetraborato di disodio, anidro; dell’acido ortoborico, sale sodico; del tetraborato di disodio decaidrato e del tetraborato di disodio pentaidrato, versione della GU L 176 dell’11.7.2023, pag. 6.
+[^194]: Il contenuto delll’ all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/517 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° ott. 2023, che contiene 233 sostanze e gruppi di sostanze.
+[^195]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2022/477, GU L 98 del 25.3.2022, pag. 38.
+[^196]: Cfr. nota a piè di pagina relativa all’all. 2 n. 1.
+[^197]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^198]: Il numero della frase H non deve figurare nell’etichettatura.
+[^199]: RS 814.81
+[^200]: Il numero della frase R non deve figurare nell’etichettatura.
+[^201]: Le mod. possono essere consultate alla RU 2015 1903.
+[^202]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/444 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° set. 2022, che contiene 0 sostanze.
+[^203]: Precedentemente l’elenco poteva essere consultato all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui prodotti chimici. Sino all’entrata in vigore della mod. del 9 ago. 2022 ha fatto stato la versione del 1° mag. 2022, che conteneva 3 sostanze.
