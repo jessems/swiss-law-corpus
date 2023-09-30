@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.53"
 title: "Organisationsverordnung des Steuerrekursgerichts"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/631.53-071.html"
+version: "2023-10-01"
+source: "https://zh.odat.ch/cc/631.53-122.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22184"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,21 +16,31 @@ Organisationsverordnung des Steuerrekursgerichts (OV StRG)
 
 Das Verwaltungsgericht,
 
-gestützt auf § 118 lit. a des Steuergesetzes vom 8. Juni 1997[^3],
+gestützt auf § 118 lit. a des Steuergesetzes vom 8. Juni 1997 (StG)[^3][^4]
 
 beschliesst:
 
 # A. Zentrale Organe
 
-###### § 1 Plenum – a. Zusammensetzung und Beschlussfassung
+###### § 1[^4] Plenum – a. Zusammensetzung und Beschlussfassung
 
-<sup>1</sup> Das Plenum besteht aus der Gerichtspräsidentin oder dem Gerichtspräsidenten und den weiteren Mitgliedern gemäss § 113 Abs. 2 StG. Die Gerichtspräsidentin oder der Gerichtspräsident führt den Vorsitz.
+<sup>1</sup> Das Plenum besteht aus den Mitgliedern gemäss § 113 Abs. 2 StG.
 
-<sup>2</sup> Das Plenum ist beschlussfähig, wenn mehr als die Hälfte der Mitglieder anwesend ist.
+<sup>2</sup> In der Regel führt das Gerichtspräsidium oder das Gerichtsvizepräsidium den Vorsitz.
 
-<sup>3</sup> Jedes Mitglied ist zur Stimmabgabe verpflichtet. Bei Stimmengleichheit zählt die Stimme der bzw. des Vorsitzenden doppelt.
+<sup>3</sup> Das Plenum ist beschlussfähig, wenn mehr als die Hälfte der Mitglieder anwesend ist.
 
-###### § 2 b. Konstituierung
+<sup>4</sup> Jedes Mitglied ist zur Stimmabgabe verpflichtet. Bei Stimmengleichheit zählt die Stimme der bzw. des Vorsitzenden doppelt.
+
+###### § 1a[^5] b. Co-Präsidien
+
+<sup>1</sup> Das Gerichtspräsidium kann durch ein einzelnes Mitglied oder im Co-Präsidium ausgeübt werden.
+
+<sup>2</sup> Analoges gilt auf Stufe der Abteilungspräsidien.
+
+<sup>3</sup> Die Co-Präsidien einigen sich über die Aufgabenteilung, die Vorsitz- und Stichentscheidkompetenz sowie über die Ausübung des Stimmrechts in der Geschäftsleitung; sie vertreten sich gegenseitig.
+
+###### § 2 c. Konstituierung
 
 <sup>1</sup> Das Plenum konstituiert sich jeweils bei Beginn und auf Mitte einer Amtsperiode. Bei Bedarf kann es sich auch in der Zwischenzeit neu konstituieren.
 
@@ -40,19 +50,20 @@ beschliesst:
 - b. die Zuständigkeit für die Geschäftsbehandlung sowie den weiteren Aufgabenbereich jeder Abteilung,
 - c. die Zuweisung seiner Mitglieder an die Abteilungen.
 
-<sup>3</sup> Es wählt bei seiner Konstituierung:
+<sup>3</sup> Es wählt bei seiner Konstituierung:[^4]
 
-- a. die Gerichtspräsidentin oder den Gerichtspräsidenten als Abteilungspräsidentin oder Abteilungspräsidenten und die weiteren Abteilungspräsidentinnen und Abteilungspräsidenten,
-- b. aus dem Kreis der weiteren Abteilungspräsidentinnen und Abteilungspräsidenten die Stellvertreterin oder den Stellvertreter der Gerichtspräsidentin oder des Gerichtspräsidenten,
-- c. bei einer geraden Anzahl von Abteilungen aus dem Kreis seiner Mitglieder ein zusätzliches Geschäftsleitungsmitglied.
+- a. das Gerichtspräsidium,
+- b. das Gerichtsvizepräsidium; im Fall eines Co-Gerichtspräsidiums kann das Plenum auf die Wahl eines Gerichtsvizepräsidiums verzichten,
+- c. die Abteilungspräsidien,
+- d. bei einer geraden Anzahl stimmberechtigter Geschäftsleitungsmitglieder gemäss § 5 Abs. 2 aus dem Kreis der Gerichtsmitglieder ein zusätzliches Geschäftsleitungsmitglied.
 
-###### § 3 c. Geschäftsordnung
+###### § 3 d. Geschäftsordnung
 
 <sup>1</sup> Das Plenum erlässt die Geschäftsordnung des Steuerrekursgerichts.
 
 <sup>2</sup> Die Geschäftsordnung regelt insbesondere die Zuständigkeit zur Vornahme von Mitarbeitendenbeurteilungen und kann dabei von § 7 dieser Verordnung abweichen
 
-###### § 4 d. Weitere Kompetenzen
+###### § 4 e. Weitere Kompetenzen
 
 <sup>1</sup> Das Plenum beschliesst über:
 
@@ -63,15 +74,22 @@ beschliesst:
 
 <sup>2</sup> Es ernennt die Leitende Gerichtsschreiberin oder den Leitenden Gerichtsschreiber sowie deren bzw. dessen Stellvertreterin oder Stellvertreter.
 
-###### § 5 Geschäftsleitung – a. Zusammensetzung
+###### § 5[^4] Geschäftsleitung – a. Zusammensetzung
 
-<sup>1</sup> Die Geschäftsleitung besteht aus:
+<sup>1</sup> In der Geschäftsleitung sind vertreten:
 
-- a. der Gerichtspräsidentin oder dem Gerichtspräsidenten,
-- b. den weiteren Abteilungspräsidentinnen und Abteilungspräsidenten,
-- c. dem nach § 2 Abs. 3 lit. c gewählten zusätzlichen Mitglied.
+- a. das Gerichtspräsidium,
+- b. das Gerichtsvizepräsidium,
+- c. die Abteilungspräsidien; bei einem Co-Abteilungspräsidium wird ein Mitglied desselben in die Geschäftsleitung entsandt,
+- d. das nach Massgabe von § 2 Abs. 3 lit. d gewählte zusätzliche Geschäftsleitungsmitglied.
 
-<sup>2</sup> Die Gerichtspräsidentin oder der Gerichtspräsident führt den Vorsitz.
+<sup>2</sup> In der Geschäftsleitung verfügen über je ein Stimmrecht:
+
+- a. das Gerichtspräsidium sowie das Gerichtsvizepräsidium,
+- b. die Abteilungspräsidien, sofern diesen nicht bereits ein Stimmrecht gemäss lit. a zusteht,
+- c. das nach Massgabe von § 2 Abs. 3 lit. d gewählte zusätzliche Geschäftsleitungsmitglied.
+
+<sup>3</sup> Der Vorsitz obliegt einem Mitglied aus dem Gerichtspräsidium.
 
 ###### § 6 b. Kompetenzen und Aufgaben
 
@@ -87,13 +105,13 @@ beschliesst:
 
 <sup>3</sup> Die Geschäftsleitung kann in ihre Kompetenz fallende Geschäfte von besonderer Tragweite dem Plenum überweisen.
 
-###### § 7 Gerichtspräsident/in
+###### § 7[^4] Gerichtspräsidium
 
-<sup>1</sup> Die Gerichtspräsidentin oder der Gerichtspräsident vertritt das Gericht gegen aussen und gewährleistet die Zusammenarbeit mit anderen Behörden. Sie oder er kann diese Befugnis fall- oder bereichsweise einer Abteilungspräsidentin oder einem Abteilungspräsidenten oder der Leitenden Gerichtsschreiberin oder dem Leitenden Gerichtsschreiber übertragen.
+<sup>1</sup> Das Gerichtspräsidium bzw. das Gerichtsvizepräsidium vertritt das Gericht gegen aussen und gewährleistet die Zusammenarbeit mit anderen Behörden. Diese Befugnis kann fall- oder bereichsweise einem Abteilungspräsidium oder der Leitenden Gerichtsschreiberin oder dem Leitenden Gerichtsschreiber übertragen werden.
 
-<sup>2</sup> Der Gerichtspräsidentin oder dem Gerichtspräsidenten unterstehen die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber sowie die Zentralkanzlei.
+<sup>2</sup> Dem Gerichtspräsidium bzw. dem Gerichtsvizepräsidium unterstehen die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber sowie die Zentralkanzlei.
 
-<sup>3</sup> Sie oder er entscheidet über Justizverwaltungsgeschäfte von geringer Bedeutung. Sie oder er kann diese Befugnis in Einzelfällen der Leitenden Gerichtsschreiberin oder dem Leitenden Gerichtsschreiber übertragen.
+<sup>3</sup> Das Gerichtspräsidium bzw. das Gerichtsvizepräsidium entscheidet über Justizverwaltungsgeschäfte von geringer Bedeutung. Diese Befugnis kann in Einzelfällen der Leitenden Gerichtsschreiberin oder dem Leitenden Gerichtsschreiber übertragen werden.
 
 ###### § 8 Leitende Gerichtsschreiberin oder Leitender Gerichtsschreiber
 
@@ -121,15 +139,15 @@ beschliesst:
 
 <sup>2</sup> Die übrigen Geschäfte werden durch Einzelrichterinnen und Einzelrichter behandelt.
 
-###### § 10 b. Präsident/in
+###### § 10[^4] b. Präsidium
 
-Jeder Abteilung steht die Gerichtspräsidentin oder der Gerichtspräsident oder ein anderes gemäss § 2 Abs. 3 lit. a gewähltes Mitglied des Steuerrekursgerichts vor.
+Den Abteilungen stehen die gemäss § 2 Abs. 3 lit. c gewählten Präsidien vor.
 
-###### § 11 c. Vizepräsident/in
+###### § 11[^4] c. Vizepräsidium
 
-<sup>1</sup> Jede Abteilung wählt zu Beginn und auf Mitte jeder Amtsperiode sowie bei Bedarf auch in der Zwischenzeit eine Abteilungsvizepräsidentin oder einen Abteilungsvizepräsidenten.
+<sup>1</sup> Jede Abteilung wählt zu Beginn und auf Mitte jeder Amtsperiode sowie bei Bedarf auch in der Zwischenzeit ein Abteilungsvizepräsidium; wird das Abteilungspräsidium durch ein Co-Präsidium ausgeübt, entfällt diese Wahl.
 
-<sup>2</sup> Sie oder er vertritt die Abteilungspräsidentin oder den Abteilungspräsidenten bei deren oder dessen Abwesenheit.
+<sup>2</sup> Das Abteilungsvizepräsidium vertritt das Abteilungspräsidium bei dessen Abwesenheit.
 
 ###### § 12 Ersatzmitglieder
 
@@ -145,40 +163,40 @@ Jeder Abteilung steht die Gerichtspräsidentin oder der Gerichtspräsident oder 
 
 <sup>1</sup> Die Abteilungen behandeln die in ihren Zuständigkeitsbereich fallenden Geschäfte
 
-<sup>2</sup> In Zweifelsfällen verständigen sich die Abteilungspräsidentinnen und Abteilungspräsidenten. Können sie sich nicht einigen, entscheidet die Gerichtspräsidentin oder der Gerichtspräsident.
+<sup>2</sup> In Zweifelsfällen verständigen sich die Abteilungspräsidien. Können sie sich nicht einigen, entscheidet die Geschäftsleitung.[^4]
 
-###### § 14 Prozessleitung bis zur Zuteilung
+###### § 14[^4] Prozessleitung bis zur Zuteilung
 
-<sup>1</sup> Die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber bestimmt beim Eingang des Geschäfts die Gerichtsschreiberin oder den Gerichtsschreiber. Vorbehalten bleibt die abweichende Anordnung der zuständigen Abteilungspräsidentin oder des zuständigen Abteilungspräsidenten.
+<sup>1</sup> Die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber bestimmt beim Eingang des Geschäfts die Gerichtsschreiberin oder den Gerichtsschreiber. Vorbehalten bleibt die abweichende Anordnung des zuständigen Abteilungspräsidiums.
 
-<sup>2</sup> Die Abteilungspräsidentin oder der Abteilungspräsident leitet den Prozess und erlässt die dazu erforderlichen prozessleitenden Anordnungen.
+<sup>2</sup> Das Abteilungspräsidium leitet den Prozess und erlässt die dazu erforderlichen prozessleitenden Anordnungen.
 
-<sup>3</sup> Sie oder er sorgt für eine speditive Behandlung des Prozesses.
+<sup>3</sup> Es sorgt für eine speditive Behandlung des Prozesses.
 
-<sup>4</sup> Sie oder er kann die Prozessleitung ganz oder teilweise der Gerichtsschreiberin oder dem Gerichtsschreiber übertragen.
+<sup>4</sup> Es kann die Prozessleitung ganz oder teilweise der Gerichtsschreiberin oder dem Gerichtsschreiber übertragen.
 
-###### § 15 Zuteilung
+###### § 15[^4] Zuteilung
 
-<sup>1</sup> Die Abteilungspräsidentin oder der Abteilungspräsident bestimmt
+<sup>1</sup> Das Abteilungspräsidium bestimmt für die Geschäftserledigung
 
 - a. den Spruchkörper,
 - b. die Gerichtsschreiberin oder den Gerichtsschreiber,
 - c. aus dem Kreis von lit. a und b eine Referentin oder einen Referenten.
 
-<sup>2</sup> Den Spruchkörper besetzt sie oder er
+<sup>2</sup> Den Spruchkörper besetzt es
 
 - a. bei in Dreierbesetzung zu erledigenden Geschäften (Kammergeschäfte) mit Mitgliedern der Abteilung und Ersatzmitgliedern,
 - b. bei Einzelrichtergeschäften mit einem Mitglied der Abteilung.
 
-<sup>3</sup> Bei Bedarf kann sie oder er auch Mitglieder anderer Abteilungen beiziehen.
+<sup>3</sup> Bei Bedarf können auch Mitglieder anderer Abteilungen beigezogen werden.
 
-###### § 16 Prozess- und Verhandlungsleitung nach der Zuteilung
+###### § 16[^4] Prozess- und Verhandlungsleitung nach der Zuteilung
 
-<sup>1</sup> Ist bei Kammergeschäften die Abteilungspräsidentin oder der Abteilungspräsident oder die Vizepräsidentin oder der Vizepräsident als Referentin oder Referent eingesetzt, ist sie oder er für die weitere Prozess- und Verhandlungsleitung zuständig.
+<sup>1</sup> Ist bei Kammergeschäften das Abteilungspräsidium oder das Abteilungsvizepräsidium als Referentin oder Referent eingesetzt, ist dieses für die weitere Prozess- und Verhandlungsleitung zuständig.
 
-<sup>2</sup> In den übrigen Fällen bestimmt die Abteilungspräsidentin oder der Abteilungspräsident, wem die Prozess- und Verhandlungsleitung obliegt.
+<sup>2</sup> In den übrigen Fällen bestimmt das Abteilungspräsidium, wem die Prozess- und Verhandlungsleitung obliegt.
 
-<sup>3</sup> In Geschäften mit Dreierbesetzung kann die mit der Prozess- und Verhandlungsleitung betraute Person das Beweisverfahren ganz oder teilweise einer Abordnung oder einem einzelnen Mitglied des Spruchkörpers übertragen.
+<sup>3</sup> In Geschäften mit Dreierbesetzung kann die Beweisabnahme an eines oder mehrere Mitglieder des Spruchkörpers delegiert werden. Die Einsetzung eines Mitglieds des Spruchkörpers als Referentin oder Referent schliesst in der Regel eine solche Delegation mit ein.
 
 <sup>4</sup> Die Einzelrichterin oder der Einzelrichter oder in Kammergeschäften die mit der Prozess- und Verfahrensleitung betraute Person sorgt für eine speditive Erledigung des Prozesses.
 
@@ -194,11 +212,11 @@ Jeder Abteilung steht die Gerichtspräsidentin oder der Gerichtspräsident oder 
 
 ###### § 18 Urteilsredaktion
 
-<sup>1</sup> Die Verantwortung für die fachkundige Redaktion trägt:
+<sup>1</sup> Die Verantwortung für die fachkundige Entscheidredaktion trägt:[^4]
 
 - a. die Einzelrichterin oder der Einzelrichter,
-- b. die Vizepräsidentin oder der Vizepräsident, sofern sie oder er bei Kammergeschäften als Referentin oder Referent eingesetzt wurde,
-- c. die Abteilungspräsidentin oder der Abteilungspräsident in allen übrigen Fällen.
+- b. das Abteilungsvizepräsidium, sofern es bei Kammergeschäften als Referentin oder Referent eingesetzt wurde,
+- c. das Abteilungspräsidium in allen übrigen Fällen.
 
 <sup>2</sup> Die Redaktion der Entscheide, Beschlüsse und Verfügungen erfolgt durch die Gerichtsschreiberin oder den Gerichtsschreiber auf Grundlage des Referats und der mündlichen Beratung.
 
@@ -258,3 +276,5 @@ OS 65, 960)
 [^1]: OS 65, 921. Begründung siehe ABl 2010, 2681.
 [^2]: Inkrafttreten: 1. Januar 2011.
 [^3]: LS 631.1.
+[^4]: Fassung gemäss B des Verwaltungsgerichts vom 11. Juli 2023 (OS 78, 324; ABl 2023-07-21). In Kraft seit 1. Oktober 2023.
+[^5]: Eingefügt durch B des Verwaltungsgerichts vom 11. Juli 2023 (OS 78, 324; ABl 2023-07-21). In Kraft seit 1. Oktober 2023.
