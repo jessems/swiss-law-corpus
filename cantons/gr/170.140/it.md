@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/231882/it"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/242118/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 170.140
 
 Regolamento organico del Gran Consiglio (ROGC)
-del 8 dicembre 2005 (stato 1 settembre 2023)
+del 8 dicembre 2005 (stato 1 ottobre 2023)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
-visti l'art. 32 cpv. 1 della Costituzione cantonale 2) e l'art. 69 della legge sul Gran
+visti l'art. 32 cpv. 1 della Costituzione cantonale2) e l'art. 69 della legge sul Gran
 Consiglio3);
 visto il rapporto della Conferenza dei presidenti del 19 settembre 2005,
 decide:
@@ -60,20 +60,20 @@ CSC 170.100
 1
 
 170.140
-La Segreteria del Gran Consiglio pubblica di volta in volta nel Foglio ufficiale can tonale la data dell'apertura delle sessioni.
-5
-Il Gran Consiglio viene convocato per eventuali ulteriori sessioni a norma dell'articolo 6 capoverso 2 della legge sul Gran Consiglio3).
-6
-Gli affari non sbrigati vengono riportati sull'elenco delle trattande della sessione seguente.
 4
 
+La Segreteria del Gran Consiglio pubblica di volta in volta nel Foglio ufficiale cantonale la data dell'apertura delle sessioni.
+5
+Il Gran Consiglio viene convocato per eventuali ulteriori sessioni a norma dell'articolo 6 capoverso 2 della legge sul Gran Consiglio4).
+6
+Gli affari non sbrigati vengono riportati sull'elenco delle trattande della sessione seguente.
 Art. 2
 2. Rinuncia e rinvio
 1
 Se gli affari da sbrigare in una sessione sono pochi e non urgenti, si può rinunciare
 alla convocazione del Gran Consiglio.
 2
-Se dei giorni festivi cadono in una sessione, questa può venire anticipata o postici pata di una settimana, ove ciò risulti necessario in base all'elenco delle trattande.
+Se dei giorni festivi cadono in una sessione, questa può venire anticipata o posticipata di una settimana, ove ciò risulti necessario in base all'elenco delle trattande.
 Art. 3
 3. Non partecipazione
 1
@@ -99,10 +99,9 @@ L'elezione della presidenza del Gran Consiglio ha luogo in forma scritta e segre
 in scrutini separati secondo il principio della maggioranza assoluta. Per la determinazione della maggioranza assoluta non vengono prese in considerazione le schede
 bianche e nulle.
 2
-I primi due turni di scrutinio sono completamente liberi. Il terzo turno concerne
-solo i due candidati che hanno ottenuto il maggior numero di voti nell'elezione. I
-voti a favore di altri candidati sono nulli. In caso di parità decide la sorte.
-3)
+I primi due turni di scrutinio sono completamente liberi. Il terzo turno concerne solo i due candidati che hanno ottenuto il maggior numero di voti nell'elezione. I voti a
+favore di altri candidati sono nulli. In caso di parità decide la sorte.
+4)
 
 2
 
@@ -212,10 +211,10 @@ s)
 la designazione di scrutatori speciali per l'organizzazione di elezioni;
 t)
 l'organizzazione di particolari eventi del Gran Consiglio;
-u) * la preparazione delle elezioni conformemente all'articolo 57 della legge1), se la
+u) * la preparazione delle elezioni conformemente all'articolo 57 della legge5), se la
 competenza non spetta a una commissione;
 
-1)
+5)
 
 4
 
@@ -279,7 +278,7 @@ altri deputati interessati;
 f)
 i tribunali cantonali, nella misura in cui venga toccata la loro sfera d'attività.
 3
-Ricevono inoltre copia dei protocolli delle deliberazioni di affari del Gran Consi glio tutti i deputati, nella misura in cui non vi si opponga il segreto d'ufficio.
+Ricevono inoltre copia dei protocolli delle deliberazioni di affari del Gran Consiglio tutti i deputati, nella misura in cui non vi si opponga il segreto d'ufficio.
 4
 I protocolli sulle deliberazioni delle commissioni sottostanti al segreto d'ufficio,
 vengono distribuiti unicamente ai membri delle commissioni, al Governo e, nella
@@ -300,7 +299,7 @@ Se le commissioni giungono a nuove cognizioni o proposte, prima della conclusion
 Art. 18
 Rapporto
 1
-Nella misura in cui la commissione non decida altrimenti, il relatore in Gran Consi glio è il presidente della commissione.
+Nella misura in cui la commissione non decida altrimenti, il relatore in Gran Consiglio è il presidente della commissione.
 
 2.4.2. Commissioni permanenti
 Art. 19
@@ -335,7 +334,7 @@ Gran Consiglio procede ad una nomina sostitutiva per il periodo di carica rimane
 Art. 20
 Compiti
 1
-Alle commissioni permanenti secondo l'articolo 19 capoverso 1 lettere c -h vengono assegnati settori specifici dalla Conferenza dei presidenti. Ad esse spettano i se guenti compiti:
+Alle commissioni permanenti secondo l'articolo 19 capoverso 1 lettere c -h vengono assegnati settori specifici dalla Conferenza dei presidenti. Ad esse spettano i seguenti compiti:
 a)
 l'esercizio delle funzioni d'iniziativa parlamentari nel loro settore;
 b)
@@ -361,8 +360,7 @@ La Commissione della gestione si compone di 13 membri.
 2
 La Commissione della gestione in qualità di istanza di verifica dell'Amministrazione:
 a)
-sorveglia l'attività dell'Amministrazione cantonale e delle istituzioni a cui
-sono stati affidati compiti cantonali;
+sorveglia l'attività dell'Amministrazione cantonale e delle istituzioni a cui sono stati affidati compiti cantonali;
 b)
 si informa a posteriori circa l'attività amministrativa e l'andamento degli affari
 come pure circa i lavori in corso;
@@ -372,13 +370,13 @@ verifica l'andamento della trattazione di incarichi accolti e se necessario prop
 e)
 controlla se si è tenuto conto delle osservazioni da essa fatte in precedenti rapporti di attività;
 f)
-istruisce ai sensi dell'articolo 56 della legge sul Gran Consiglio1) i ricorsi di vigilanza contro il Governo indirizzati al Gran Consiglio.
+istruisce ai sensi dell'articolo 56 della legge sul Gran Consiglio6) i ricorsi di vigilanza contro il Governo indirizzati al Gran Consiglio.
 3
 La Commissione della gestione in qualità di istanza di verifica delle finanze:
 a)
 controlla l'intera gestione finanziaria e si occupa del suo sviluppo a lungo termine;
 b) * esamina il preventivo, le domande di credito aggiuntivo e il rapporto annuale;
-1)
+6)
 
 CSC 170.100
 
@@ -414,8 +412,7 @@ c)
 bada ad un assolvimento dei compiti razionale ed economico, nonché ad una
 procedura amministrativa efficiente;
 d)
-verifica se le decisioni vengono prese nel rispetto delle competenze e se vi
-sono sufficienti controlli all'interno dell'Amministrazione.
+verifica se le decisioni vengono prese nel rispetto delle competenze e se vi sono sufficienti controlli all'interno dell'Amministrazione.
 Art. 24
 3. Controllo cantonale delle finanze *
 1
@@ -428,7 +425,7 @@ La Commissione della gestione redige annualmente un rapporto sulla propria attiv
 2
 In merito ad affari particolarmente importanti la Commissione della gestione informa il Gran Consiglio durante l'anno e se necessario formula proposte.
 3
-La Conferenza dei presidenti, i membri del Governo, la Segreteria del Gran Consi glio e la Cancelleria dello Stato ricevono per informazione una lista delle trattande
+La Conferenza dei presidenti, i membri del Governo, la Segreteria del Gran Consiglio e la Cancelleria dello Stato ricevono per informazione una lista delle trattande
 della seduta della commissione plenaria.
 4
 Vengono informati mediante estratti dei protocolli, il Governo in merito a decisioni
@@ -453,7 +450,7 @@ domande di grazia;
 b)
 convalida delle elezioni del Governo;
 c)
-riscorsi al Gran Consiglio ai sensi dell'articolo 52 della legge sul Gran Consiglio1);
+riscorsi al Gran Consiglio ai sensi dell'articolo 52 della legge sul Gran Consiglio7);
 d)
 ricorsi di vigilanza sulla giustizia ai sensi dell'articolo 56 della legge sul Gran
 Consiglio;
@@ -465,8 +462,7 @@ formulare proposte all'indirizzo del Gran Consiglio.
 4
 Essa prende posizione su domande di creazione di impieghi e di trasformazione di
 impieghi, nella misura in cui tali domande riguardino i tribunali cantonali, nonché le
-commissioni di vigilanza sui notai e sugli avvocati. In merito a crediti aggiuntivi,
-essa prende posizione all'indirizzo della Commissione della gestione, nella misura in
+commissioni di vigilanza sui notai e sugli avvocati. In merito a crediti aggiuntivi, essa prende posizione all'indirizzo della Commissione della gestione, nella misura in
 cui questi crediti riguardino i tribunali cantonali, nonché le commissioni di vigilanza
 sui notai e sugli avvocati. *
 5
@@ -487,7 +483,7 @@ Gran Consiglio durante l'anno e se necessario formula proposte
 3
 La Commissione di giustizia e sicurezza può informare, tramite estratti dei protocolli, gli uffici competenti in merito ad importanti affari trattati.
 
-1)
+7)
 
 CSC 170.100
 
@@ -649,12 +645,12 @@ all'articolo 38 vengono versati anche per le domeniche ed i giorni festivi.
 12
 
 170.140
+2
+
 Se durante la sessione un deputato viene convocato a sedute che danno diritto ad
 una diaria del Cantone, ma che non fanno parte della sfera delle attività del Gran
 Consiglio, la diaria viene versata solo una volta; se le diarie sono differenti, quella
 più alta. Questa regolamentazione vale anche per il rimborso viaggi.
-2
-
 Art. 40
 Indennità per spese e tempo di trasferta
 1
@@ -772,8 +768,7 @@ Pubblico e massmedia
 Il pubblico ha accesso alla tribuna. Esso deve rimanere in silenzio e astenersi da
 qualsiasi espressione di approvazione o di disapprovazione. Se il pubblico non dà seguito alle esortazioni del presidente, questi potrà fare sgomberare la tribuna.
 2
-Ai rappresentanti della stampa è riservato uno spazio particolare. L'accesso alla
-sala non è consentito senza l'autorizzazione del presidente.
+Ai rappresentanti della stampa è riservato uno spazio particolare. L'accesso alla sala non è consentito senza l'autorizzazione del presidente.
 3
 Le riprese e le registrazioni nella sala delle sedute, nell'atrio o sulla tribuna sono
 permesse solo con l'autorizzazione del presidente.
@@ -810,7 +805,7 @@ Seconda lettura
 1
 Prima della votazione finale su un progetto di legge il presidente deve chiedere al
 Gran Consiglio se debba avvenire una seconda lettura. Se richiesta, una seconda lettura può essere decisa anche per le ordinanze. Nel caso di progetti importanti la
-commissione preparatoria esamina d'ufficio la questione di una seconda lettura e for mula proposte all'indirizzo del Gran Consiglio.
+commissione preparatoria esamina d'ufficio la questione di una seconda lettura e formula proposte all'indirizzo del Gran Consiglio.
 
 3.2.2. Proposte
 Art. 53
@@ -826,9 +821,10 @@ venire invitato alla seduta della commissione per esporre i motivi della sua pro
 16
 
 170.140
+3
+
 Se vengono presentate proposte di questo genere durante la deliberazione in Gran
 Consiglio, la commissione può richiedere che le vengano trasmesse per l'esame preliminare.
-3
 
 3.2.3. Interventi
 Art. 54
@@ -896,7 +892,7 @@ non comportano effetti giuridici per gli oggetti sui cui deliberare.
 Art. 59
 Introduzione
 1
-Prima della votazione il presidente comunica al Gran Consiglio il testo delle propo ste presentate e ordina in quale modo si debba votare. Obiezioni al riguardo sono
+Prima della votazione il presidente comunica al Gran Consiglio il testo delle proposte presentate e ordina in quale modo si debba votare. Obiezioni al riguardo sono
 evase immediatamente dal Consiglio.
 Art. 60
 Pluralità di proposte
@@ -955,7 +951,7 @@ In caso di votazioni aperte per alzata e seduta, gli scrutatori accertano i risu
 Art. 63
 Parità di voti
 1
-Anche il presidente vota. In caso di parità di voti egli prende la decisione senza do versi attenere al voto già emesso.
+Anche il presidente vota. In caso di parità di voti egli prende la decisione senza doversi attenere al voto già emesso.
 
 3.4. RIESAME
 Art. 64
@@ -973,8 +969,9 @@ maggioranza semplice.
 19
 
 170.140
-Le decisioni del Gran Consiglio, per le quali è escluso un riesame ai sensi del capo verso 1, possono essere modificate solo con una procedura legislativa ordinaria.
 4
+
+Le decisioni del Gran Consiglio, per le quali è escluso un riesame ai sensi del capoverso 1, possono essere modificate solo con una procedura legislativa ordinaria.
 
 4. Oggetti in deliberazione
 4.1. INTERVENTI PARLAMENTARI
@@ -1137,7 +1134,7 @@ Art. 76
 Preparazione delle elezioni
 1
 La Conferenza dei presidenti procede ai chiarimenti necessari per l'occupazione
-delle cariche di cui all'articolo 36 numeri 3 e 4 della Costituzione cantonale1).
+delle cariche di cui all'articolo 36 numeri 3 e 4 della Costituzione cantonale8).
 2
 Di regola le proposte devono essere presentate alla Conferenza in forma scritta, al
 più tardi due mesi prima dell'elezione. Quale documentazione devono essere allegati
@@ -1158,7 +1155,7 @@ Se nel primo turno la maggioranza assoluta non viene raggiunta da nessun candida
 In caso di parità di voti il presidente del Gran Consiglio designa l'eletto mediante
 sorteggio.
 
-1)
+8)
 
 CSC 110.100
 
@@ -1183,11 +1180,11 @@ Art. 80
 Diritto applicabile
 1
 Le questioni che non sono disciplinate nel regolamento organico del Gran Consiglio, si giudicano per analogia secondo le disposizioni della legge sull'esercizio dei
-diritti politici nel Cantone dei Grigioni1).
+diritti politici nel Cantone dei Grigioni9).
 Art. 81
 Scrutatori e comunicazione dei risultati
 1
-La Conferenza dei presidenti nomina speciali scrutatori per l'accertamento dei ri sultati dell'elezione.
+La Conferenza dei presidenti nomina speciali scrutatori per l'accertamento dei risultati dell'elezione.
 2
 L'elezione rispettivamente la rielezione deve essere comunicata per iscritto agli
 eletti, qualora essi non siano membri del Governo o del Gran Consiglio.
@@ -1204,10 +1201,10 @@ coscienza“. Testo del giuramento: „Lo giuro.“
 3
 La formula della promessa solenne è la seguente: „Voi, eletti quali membri del Governo, promettete di adempiere tutti i doveri del vostro ufficio secondo scienza e coscienza“. Testo della promessa solenne: „Lo prometto.“
 Art. 83
-Presidenti dei tribunali
+Giudici del Tribunale d'appello e del Tribunale della magistratura *
 1
-I presidenti del Tribunale cantonale e del Tribunale amministrativo prestano il giu ramento prescritto o la promessa prescritta al cospetto del Gran Consiglio.
-1)
+I giudici del Tribunale d'appello e del Tribunale della magistratura prestano il giu ramento prescritto o la promessa prescritta al cospetto del Gran Consiglio. *
+9)
 
 24
 
@@ -1227,29 +1224,28 @@ Abrogazione del diritto previgente
 1
 Con l'entrata in vigore del presente regolamento organico vengono abrogati i seguenti atti normativi:
 1.
-Regolamento organico del Gran Consiglio del 29 maggio 19561);
+Regolamento organico del Gran Consiglio del 29 maggio 195610);
 2.
 Ordinanza sulle indennità dei deputati e delle frazioni del Gran Consiglio del
-31 maggio 19722):
+31 maggio 197211):
 3.
-Regolamento per la Commissione di gestione del Gran Consiglio del 26 settembre 19943);
+Regolamento per la Commissione di gestione del Gran Consiglio del 26 settembre 199412);
 4.
 Regolamento per la Commissione di giustizia del Gran Consiglio del 5 ottobre
-19984).
+199813).
 Art. 86
 Entrata in vigore
 1
 Il presente regolamento organico entra in vigore insieme alla legge sul Gran Consiglio.
 
-1)
-
-2)
-3)
-4)
+10)
 
 aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 e 116, nonché altre modifiche secondo indice AGS
+11)
 AGS 1972, 136, AGS 1974, 658 e altre modifiche secondo indice AGS
+12)
 AGS 1994, 3205
+13)
 FUC 2000, 658 e AGS 2003, 1490
 
 25
@@ -1307,6 +1303,8 @@ Decisione
 14.06.2022
 14.06.2022
 14.06.2022
+14.06.2022
+14.06.2022
 
 26
 
@@ -1360,6 +1358,8 @@ Entrata in vigore
 01.04.2023
 01.04.2023
 01.04.2023
+01.10.2023
+01.10.2023
 
 Elemento
 atto normativo
@@ -1411,6 +1411,8 @@ Art. 58a
 Art. 11 cpv. 4, ubis)
 Art. 26 cpv. 6
 Art. 26 cpv. 7
+Art. 83
+Art. 83 cpv. 1
 
 Cambiamento
 prima versione
@@ -1462,6 +1464,8 @@ introduzione
 introduzione
 modifica
 introduzione
+modifica titolo
+modifica
 
 Rimando AGS
 2007, 1043
@@ -1477,6 +1481,8 @@ Rimando AGS
 2023-004
 2023-004
 2023-004
+2023-008
+2023-008
 2023-008
 2023-008
 2023-008
@@ -1534,6 +1540,8 @@ Art. 62b
 Art. 69
 Art. 71 cpv. 2
 Art. 73 cpv. 5
+Art. 83
+Art. 83 cpv. 1
 
 Decisione
 08.12.2005
@@ -1585,6 +1593,8 @@ Decisione
 23.04.2013
 23.04.2013
 18.04.2012
+14.06.2022
+14.06.2022
 
 Entrata in vigore
 01.08.2006
@@ -1636,6 +1646,8 @@ Entrata in vigore
 01.06.2013
 01.06.2013
 01.08.2012
+01.10.2023
+01.10.2023
 
 Cambiamento
 prima versione
@@ -1687,6 +1699,8 @@ introduzione
 revisione totale
 modifica
 modifica
+modifica titolo
+modifica
 
 Rimando AGS
 2015-002
@@ -1705,6 +1719,7 @@ Rimando AGS
 2019-020
 2023-004
 2015-014
--
+2023-008
+2023-008
 
 27
