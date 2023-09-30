@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208995/it"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/242117/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Legge sul Gran Consiglio (LGC)
-del 8 dicembre 2005 (stato 1 ottobre 2021)
+del 8 dicembre 2005 (stato 1 ottobre 2023)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 27 cpv. 5, 28 cpv. 3, 31, 32 cpv. 3 e 49 cpv. 2 della Costituzione canto nale2);
@@ -43,7 +43,7 @@ Art. 5 *
 Art. 6
 Sessioni
 1
-Il Gran Consiglio si riunisce per le sessioni fissate nel regolamento organico 3).
+Il Gran Consiglio si riunisce per le sessioni fissate nel regolamento organico3).
 2
 Sessioni straordinarie hanno luogo su decisione del Gran Consiglio o della Conferenza dei presidenti o su istanza di almeno 20 membri del Gran Consiglio.
 
@@ -138,7 +138,7 @@ Consiglio.
 Art. 14
 Composizione
 1
-Fanno parte d'ufficio della Conferenza dei presidenti il presidente del Gran Consiglio, che la presiede, il vicepresidente del Gran Consiglio ed i presidenti delle frazio ni rappresentate in Gran Consiglio rispettivamente in caso d'impedimento i loro supplenti.
+Fanno parte d'ufficio della Conferenza dei presidenti il presidente del Gran Consiglio, che la presiede, il vicepresidente del Gran Consiglio ed i presidenti delle frazioni rappresentate in Gran Consiglio rispettivamente in caso d'impedimento i loro supplenti.
 2
 Il Cancelliere ed il capo della Segreteria del Gran Consiglio partecipano alle sedute
 con voto consultivo.
@@ -193,8 +193,7 @@ Art. 20
 Commissione parlamentare d'inchiesta
 1
 Se si verificano avvenimenti di grande portata nell'amministrazione dello Stato o
-della giustizia, che necessitano di particolari chiarimenti, il Gran Consiglio può,
-dopo aver udito il Governo risp. le massime autorità giudiziarie, istituire una Commissione parlamentare d'inchiesta.
+della giustizia, che necessitano di particolari chiarimenti, il Gran Consiglio può, dopo aver udito il Governo risp. le massime autorità giudiziarie, istituire una Commissione parlamentare d'inchiesta.
 2
 La Commissione parlamentare d'inchiesta accerta le fattispecie e fornisce ulteriori
 criteri di giudizio. Essa riferisce al Gran Consiglio e formula proposte.
@@ -239,7 +238,7 @@ Art. 26
 Diritto all'informazione e alla visione degli atti
 1
 Nei confronti dell'Amministrazione i membri del Gran Consiglio hanno il diritto di
-chiedere informazioni, nell'ambito della loro attività parlamentare e fatto salvo il se greto d'ufficio.
+chiedere informazioni, nell'ambito della loro attività parlamentare e fatto salvo il segreto d'ufficio.
 
 5
 
@@ -290,7 +289,7 @@ La Commissione della gestione gode di diritti d'informazione nei confronti di tu
 gli uffici dell'Amministrazione cantonale e di tutte le istituzioni cantonali di diritto
 pubblico, nella misura in cui esse sottostanno alla supervisione del Cantone.
 3
-Per le altre istituzioni i diritti d'informazione si limitano a quegli affari che, diretta mente o indirettamente, sono sovvenzionati dal Cantone.
+Per le altre istituzioni i diritti d'informazione si limitano a quegli affari che, direttamente o indirettamente, sono sovvenzionati dal Cantone.
 4
 Nell'ambito della giustizia la vigilanza della Commissione della gestione si limita
 agli aspetti finanziari. In questo ambito la Commissione della gestione dispone dei
@@ -375,11 +374,11 @@ richiedere informazioni verbali o scritte ad uffici, membri delle autorità e pe
 d)
 consultare esperti;
 e)
-esigere la consegna di tutti gli atti ufficiali necessari all'adempimento del pro prio incarico;
+esigere la consegna di tutti gli atti ufficiali necessari all'adempimento del proprio incarico;
 f)
 effettuare sopralluoghi.
 2
-Per quanto concerne l'audizione di testimoni fanno stato per analogia le disposizioni del codice di procedura civile1).
+Per quanto concerne l'audizione di testimoni fanno stato per analogia le disposizioni del codice di procedura civile4).
 
 3.3. SEGRETO D'UFFICIO
 Art. 36
@@ -400,7 +399,7 @@ atti essa può stendere un rapporto speciale.
 Se dopo la decisione dell'autorità una commissione mantiene la sua domanda di
 consegna di atti, questi le devono essere trasmessi.
 
-1)
+4)
 
 8
 
@@ -445,8 +444,7 @@ normativi e di decreti di obbligatorietà generale non esiste un obbligo di ricu
 2
 I membri di commissioni di vigilanza devono inoltre ricusarsi se:
 a)
-sono parenti ai sensi dell'ordinanza di ricusa generale di una persona, il cui
-atto d'ufficio o attività specifica è oggetto di verifica e di giudizio;
+sono parenti ai sensi dell'ordinanza di ricusa generale di una persona, il cui at to d'ufficio o attività specifica è oggetto di verifica e di giudizio;
 b)
 fanno parte dell'organo di un'istituzione sottoposta alla supervisione del Gran
 Consiglio, in tutte le questioni che interessano questa istituzione.
@@ -535,7 +533,7 @@ L'istruttoria compete alla Commissione di giustizia e sicurezza.
 Art. 53
 Stampa degli atti
 1
-La decisione impugnata, il ricorso al Gran Consiglio e le prese di posizione in me rito vengono stampate o riprodotte a spese delle parti e inviate ai membri del Gran
+La decisione impugnata, il ricorso al Gran Consiglio e le prese di posizione in merito vengono stampate o riprodotte a spese delle parti e inviate ai membri del Gran
 Consiglio.
 2
 Al momento dell'addebito delle spese di stampa il Gran Consiglio può in casi particolari concedere una riduzione di al massimo la metà a carico del Cantone.
@@ -572,19 +570,19 @@ amministrativa. *
 Art. 57
 Competenze d'elezione
 1
-A norma della Costituzione cantonale 1) il Gran Consiglio nomina i suoi organi e le
-sue commissioni, la presidenza del Governo, i membri del Tribunale cantonale e del
-Tribunale amministrativo, nonché altri titolari di cariche ufficiali, conformemente
+A norma della Costituzione cantonale5) il Gran Consiglio nomina i suoi organi e le
+sue commissioni, la presidenza del Governo, i giudici del Tribunale d'appello e del
+Tribunale della magistratura nonché altri titolari di cariche ufficiali conformemente
 alla legge. Al riguardo occorre di regola tenere conto delle frazioni in proporzione
-alla loro consistenza numerica.
+alla loro consistenza numerica, per quanto la legge non preveda nulla di diverso. *
 Art. 58
 Scrutinio segreto
 1
 Le elezioni ai sensi dell'articolo 57 si svolgono per iscritto e a scrutinio segreto.
 2
-Sono escluse dal principio dello scrutinio scritto e segreto le elezioni nelle commis sioni del Gran Consiglio. Esse si svolgono per alzata di mano, per quanto non vi siano più proposte di candidati che seggi da occupare.
+Sono escluse dal principio dello scrutinio scritto e segreto le elezioni nelle commissioni del Gran Consiglio. Esse si svolgono per alzata di mano, per quanto non vi siano più proposte di candidati che seggi da occupare.
 
-1)
+5)
 
 12
 
@@ -623,7 +621,7 @@ programma di Governo e del piano finanziario.
 Art. 62
 2. Programma di Governo e piano finanziario
 1
-Il programma di Governo ed il piano finanziario fissano le priorità e il quadro fi nanziario per il periodo di pianificazione. *
+Il programma di Governo ed il piano finanziario fissano le priorità e il quadro finanziario per il periodo di pianificazione. *
 2
 Il Gran Consiglio decide la struttura dei gruppi di prodotti per ogni periodo di pia nificazione. Su proposta del Governo può decidere cambiamenti all'interno del periodo di pianificazione. *
 3
@@ -709,7 +707,7 @@ sottoporre proposte riguardo al contenuto delle convenzioni.
 Art. 69
 Regolamento organico
 1
-Il Gran Consiglio emana un regolamento organico 1) relativo all'attività del Parlamento e all'attuazione dettagliata delle disposizioni contenute nella presente legge.
+Il Gran Consiglio emana un regolamento organico 6) relativo all'attività del Parlamento e all'attuazione dettagliata delle disposizioni contenute nella presente legge.
 Art. 70
 
 Disposizioni transitorie
@@ -728,10 +726,10 @@ eletto.
 Art. 72
 Abrogazione e modifica del diritto previgente *
 1
-Con l'entrata in vigore della presente legge viene abrogata la legge sulla rappresentanza dei circoli nel Gran Consiglio del Cantone dei Grigioni del 4 giugno 1972 2).
+Con l'entrata in vigore della presente legge viene abrogata la legge sulla rappresentanza dei circoli nel Gran Consiglio del Cantone dei Grigioni del 4 giugno 19727).
 
-1)
-2)
+6)
+7)
 
 CSC 170.140
 AGS 1972, 141 e AGS 1995, 3426
@@ -739,7 +737,7 @@ AGS 1972, 141 e AGS 1995, 3426
 15
 
 170.100
-2 3)
+2 8)
 
 *
 
@@ -752,7 +750,7 @@ La presente legge entra in vigore il 1° agosto 2006 fatto salvo il sottostante 
 3
 L'articolo 71 entra in vigore il 1° giugno 2006.
 
-3)
+8)
 
 16
 
@@ -806,6 +804,7 @@ Decisione
 16.02.2021
 16.02.2021
 16.02.2021
+14.06.2022
 
 Entrata in vigore
 01.08.2006
@@ -852,6 +851,7 @@ Entrata in vigore
 01.10.2021
 01.10.2021
 01.10.2021
+01.10.2023
 
 Elemento
 atto normativo
@@ -898,6 +898,7 @@ Art. 3
 Art. 4
 Art. 5
 Allegato 1
+Art. 57 cpv. 1
 
 Cambiamento
 prima versione
@@ -944,6 +945,7 @@ abrogazione
 abrogazione
 abrogazione
 abrogazione
+modifica
 
 Rimando AGS
 2006, 4571
@@ -972,6 +974,7 @@ Rimando AGS
 2021-032
 2021-032
 2021-032
+2023-008
 
 17
 
@@ -1010,6 +1013,7 @@ Art. 45
 Art. 52 cpv. 1
 Art. 56 cpv. 1
 Art. 56 cpv. 3
+Art. 57 cpv. 1
 Art. 62 cpv. 1
 Art. 62 cpv. 2
 Art. 62 cpv. 3
@@ -1058,6 +1062,7 @@ Decisione
 31.08.2006
 20.10.2015
 31.08.2006
+14.06.2022
 17.10.2006
 19.10.2011
 19.10.2011
@@ -1104,6 +1109,7 @@ Entrata in vigore
 01.01.2007
 01.01.2017
 01.01.2007
+01.10.2023
 01.05.2007
 01.01.2013
 01.01.2013
@@ -1152,6 +1158,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 abrogazione
 abrogazione
 introduzione
@@ -1187,6 +1194,7 @@ Rimando AGS
 2006, 3309
 2016-001
 2006, 3309
+2023-008
 2021-013
 2021-013
 2015-005
