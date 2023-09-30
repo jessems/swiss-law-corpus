@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/793"
 title: "Ordonnance du 22 novembre 2017 concernant la protection des données personnelles du personnel de la Confédération (OPDC)"
 short: "OPDC"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2017-793-20230901-fr-xml-4.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/793/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-793-20231001-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la protection des données personnelles du personnel de
 
 (OPDC)
 
-du 22 novembre 2017 (État le 1<sup>er</sup> septembre 2023)
+du 22 novembre 2017 (État le 1<sup>er</sup> octobre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -322,7 +322,7 @@ L’IGDP comprend les modules suivants:
 Les données, y compris les données sensibles, contenues dans l’IGDP peuvent être communiquées à d’autres systèmes d’information:
 
 - a. si pour l’autre système d’information il existe une base légale pour la communication des données et une base légale formelle pour la communication de données sensibles;
-- b.[^31] si le système d’information a été annoncé au Préposé fédéral à la protection des données et à la transparence conformément à l’art. 12, al. 4, de la loi fédérale du 25 septembre 2020 sur la protection des données[^32];
+- b.[^31] si le système d’information a été annoncé au Préposé fédéral à la protection des données et à la transparence conformément à l’art. 12, al. 4, de la loi fédérale du 25 septembre 2020 sur la protection des données<sup></sup>[^32];
 - c. si un règlement de traitement a été établi pour ce système d’information;
 - d. s’il n’existe pas d’exigence de sécurité accrue pour les données des employés.
 
@@ -379,9 +379,9 @@ Les données relatives à la gestion du temps dans le système d’information p
 
 - a. systèmes d’information nécessaires aux processus de soutien dans les domaines des finances et de la logistique de l’administration fédérale, visés aux art. 42 à 47 de l’ordonnance du 5 avril 2006 sur les finances de la Confédération[^36];
 - b.[^37] système d’information pour la gestion intégrée des ressources, visé aux art. 179*a* à 179*f* LSIA;
-- c.[^38] ...
+- c.[^38] …
 - d. système d’information sur le personnel des unités administratives du DDPS hors du Groupement Défense, visé aux art. 72*j* à 72*j*<sup>sexies</sup> OSIAr;
-- e. système d’information « Perizoll », visé à l’annexe 7 de l’ordonnance du 23 août 2017 sur le traitement des données dans l’Office fédéral de la douane et de la sécurité des frontières[^39] [^40].
+- e. système d’information «Perizoll», visé à l’annexe 7 de l’ordonnance du 23 août 2017 sur le traitement des données dans l’Office fédéral de la douane et de la sécurité des frontières[^39] [^40].
 
 <sup>4</sup> Les données contenues dans le système d’information pour le contrôle de gestion du personnel sont énumérées à l’annexe 4.
 
@@ -565,47 +565,33 @@ Annexe 1
 
 (art. 9, al. 2)
 
-# Données du dossier de candidature
+# Données du dossier de candidature et du système d’information E-Recrutement
 
-Photo
-
-Qualité
-
-Titre
-
-Prénom
-
-Nom
-
-Date de naissance
-
-Adresse électronique
-
-Mot de passe
-
-Langue de correspondance
-
-Première langue
-
-Rue
-
-NPA
-
-Localité
-
-Pays
-
-Téléphone
-
-Lettre de candidature
-
-Curriculum vitae
-
-Certificats, diplômes, références
-
-Autres documents mis à la disposition de l’employeur par le candidat
-
-Sources documentaires
+- 1. Photo
+- 2. Formule de civilité
+- 3. Titre
+- 4. Prénom
+- 5. Nom
+- 6. Date de naissance
+- 7. Rue / N<sup>o</sup>
+- 8. NPA / localité
+- 9. Canton d’origine
+- 10. Pays
+- 11. N° de téléphone
+- 12. Adresse électronique
+- 13. Mot de passe
+- 14. Langue de correspondance
+- 15. Langue première
+- 16. Autres langues (le cas échéant)
+- 17. Correspondance (automatisée et personnelle)
+- 18. Date de dépôt de candidature
+- 19. Statut
+- 20. Paramètres de la visibilité du profil
+- 21. Comment le candidat a pris connaissance de l’offre de poste
+- 22. Évaluation et remarque RH
+- 23. Évaluation et remarque des personnes chargées de la sélection
+- 24. Dossier de candidature, notamment lettre de motivation, CV, certificats, diplômes, références, autres documents et renseignements fournis à l’employeur par le candidat
+- 25. Enregistrements
 
 Annexe 2
 
