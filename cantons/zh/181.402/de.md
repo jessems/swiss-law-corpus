@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.402"
 title: "Verordnung über das Pfarramt in der Landeskirche"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/181.402-115.html"
+version: "2023-10-01"
+source: "https://zh.odat.ch/cc/181.402-122.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23985"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -131,7 +131,7 @@ Die Geschäftsführung der Pfarrwahlkommission richtet sich nach den für die Ki
 
 ###### § 16 f. Dauer
 
-<sup>1</sup> Die Pfarrwahlkommission bleibt im Amt, bis die Installation der neuen Pfarrerin oder des neuen Pfarrer gemäss Art. 110 KO erfolgt ist.
+<sup>1</sup> Die Pfarrwahlkommission bleibt im Amt, bis die Installation der neuen Pfarrerin oder des neuen Pfarrers gemäss Art. 110 KO erfolgt ist.
 
 <sup>2</sup> Werden vorher weitere Stellenprozente frei, so kann die Kirchgemeindeversammlung oder das Kirchgemeindeparlament die bestehende Pfarrwahlkommission mit der Vorbereitung eines Wahlvorschlags auch für diese Stellenprozente beauftragen oder eine neue Pfarrwahlkommission bestellen.[^7]
 
@@ -554,7 +554,7 @@ Bewerberinnen und Bewerber gemäss § 31 lit. c haben nach bestandenem Kolloquiu
 
 <sup>2</sup> Für die Zuteilung der Stellenprozente gemäss Art. 117 Abs. 1 und 2 KO ist die Zahl der Mitglieder der Kirchgemeinden massgebend, wie sie die Erhebung der Wohnbevölkerung gemäss § 15 der Verordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^14] am 31. Dezember des Jahres ausweist, das dem Zuteilungsbeschluss des Kirchenrates vorangeht.
 
-<sup>3</sup> Kirchgemeinden, die sich zwischen dem Zeitpunkt gemäss Abs. 2 und dem Beginn der nächsten Amtsdauer der Pfarrerinnen und Pfarrer zusammenschliessen, werden die Pfarrstellenprozente gemäss Art. 117 Abs. 1 und 2 KO entsprechend dem Anspruch jeder am Zusammenschluss beteiligten Kirchgemeinde im Zeitpunkt gemäss Abs. 2 zugeteilt.
+<sup>3</sup> Für Kirchgemeinden, die sich zwischen dem Zeitpunkt gemäss Abs. 2 und dem Beginn der neuen Amtsdauer der Pfarrerinnen und Pfarrer zusammenschliessen, werden die Stellenprozente gemäss Art. 117 Abs. 1 und 2 KO[^2] je für die einzelnen Kirchgemeinden und für die zusammengeschlossene Kirchgemeinde berechnet. Die Zuteilung der Stellenprozente erfolgt nach der für die Kirchgemeinde günstigeren Berechnung.[^15]
 
 <sup>4</sup> Der Kirchenrat beschliesst über die Zuteilung der Stellenprozente gemäss Art. 117 Abs. 1 und 2 KO spätestens ein Jahr vor Beginn der Amtsdauer gemäss Art. 21 Abs. 1 KO.
 
@@ -719,7 +719,7 @@ Pfarrerinnen und Pfarrer können die gemäss § 88 Abs. 1 PVO im Rahmen der Amts
 
 ###### § 76 Begriff
 
-<sup>1</sup> Sind Pfarrerinnen und Pfarrer kurzzeitig an der Ausübung der pfarramtlichen Aufgaben verhindert und ist eine gegenseitige Stellvertretung gemäss § 89 Abs. 2 PVO und §§ 88 Abs. 1, 88 a Abs. 1 und 2 sowie 157 a Abs. 1 VVO PVO nicht möglich, so ersuchen sie den Kirchenrat um eine Einzelvertretung.[^15]
+<sup>1</sup> Sind Pfarrerinnen und Pfarrer kurzzeitig an der Ausübung der pfarramtlichen Aufgaben verhindert und ist eine gegenseitige Stellvertretung gemäss § 89 Abs. 2 PVO und §§ 88 Abs. 1, 88 a Abs. 1 und 2 sowie 157 a Abs. 1 VVO PVO nicht möglich, so ersuchen sie den Kirchenrat um eine Einzelvertretung.[^16]
 
 <sup>2</sup> Die Einzelvertretung erfolgt als Übernahme eines einzelnen Gottesdienstes oder einer anderen pfarramtlichen Aufgabe im Einzelfall oder als Amtswochenvertretung.
 
@@ -732,7 +732,7 @@ Pfarrerinnen und Pfarrer können die gemäss § 88 Abs. 1 PVO im Rahmen der Amts
 - e. Militär-, Bevölkerungsschutz- und Zivildienstleistung,
 - f. Krankheit und Unfall,
 - g. Bezug eines Freisonntags gemäss § 132 Abs. 1–3 VVO PVO,
-- h. [^15] Weiterbildung gemäss § 155 Abs. 1 VVO PVO,
+- h. [^16] Weiterbildung gemäss § 155 Abs. 1 VVO PVO,
 - i. Retraite des Pfarrkapitels,
 - j. Veranstaltungen der Kirchgemeinde.
 
@@ -746,7 +746,7 @@ Pfarrerinnen und Pfarrer können die gemäss § 88 Abs. 1 PVO im Rahmen der Amts
 
 Ist eine Einzelvertretung ununterbrochen für mindestens fünf Tage erforderlich, so erfolgt sie als Amtswochenvertretung.
 
-###### § 79[^15] Entschädigung
+###### § 79[^16] Entschädigung
 
 <sup>1</sup> Pfarrerinnen und Pfarrer, die eine Einzelvertretung leisten, erhalten eine Pauschalentschädigung.
 
@@ -758,7 +758,7 @@ Ist eine Einzelvertretung ununterbrochen für mindestens fünf Tage erforderlich
 
 ###### § 80 Kostentragung
 
-<sup>1</sup> Die Landeskirche übernimmt die Kosten einer Einzelvertretung bei:[^15]
+<sup>1</sup> Die Landeskirche übernimmt die Kosten einer Einzelvertretung bei:[^16]
 
 - a. [^7] Ferien gemäss § 88 Abs. 3 VVO PVO, soweit es sich um eine Kirchgemeinde handelt, in deren Pfarramt nur eine Person oder zwei Personen tätig sind, die als Ehegatten, eingetragene Partnerinnen oder Partner oder in faktischer Lebensgemeinschaft zusammenleben,
 - b. [^7] bezahltem Urlaub gemäss § 69 Abs. 2 PVO und §§ 92–99 VVO PVO,
@@ -770,7 +770,7 @@ Ist eine Einzelvertretung ununterbrochen für mindestens fünf Tage erforderlich
 - h. Dekaninnen und Dekanen im Rahmen der Entlastung gemäss § 123,
 - i. Verhinderung von Vizedekaninnen und Vizedekanen wegen Inanspruchnahme durch ihr Amt.
 
-<sup>2</sup> Im Übrigen trägt die Kirchgemeinde, die eine Einzelvertretung in Anspruch nimmt, die Kosten dieser Einzelvertretung.[^16]
+<sup>2</sup> Im Übrigen trägt die Kirchgemeinde, die eine Einzelvertretung in Anspruch nimmt, die Kosten dieser Einzelvertretung.[^17]
 
 # 12. Abschnitt: Lohn[^7]
 
@@ -792,7 +792,7 @@ Ist eine Einzelvertretung ununterbrochen für mindestens fünf Tage erforderlich
 
 <sup>1</sup> Pfarrerinnen und Pfarrer erhalten für jede in einem Pfarramt, einer Kirchgemeinde oder einem anderen Dienst einer Mitgliedskirche der Evangelisch-reformierten Kirche Schweiz oder in einer mit der Landeskirche verbundenen Institution geleistete Berufstätigkeit, die im einzelnen Jahr mindestens sechs Monate dauerte, jene Stufen angerechnet, die der Lohnentwicklung gemäss § 93 im jeweiligen Lohnentwicklungsbereich entsprechen.
 
-<sup>2</sup> ...[^17]
+<sup>2</sup> ...[^18]
 
 <sup>3</sup> Berufstätigkeiten gemäss Abs. 1 mit einem durchschnittlichen Beschäftigungsgrad von 50% und mehr werden voll und bei einem durchschnittlichen Beschäftigungsgrad von weniger als 50% und mehr als 20% zur Hälfte angerechnet. Berufstätigkeiten mit einem durchschnittlichen Beschäftigungsgrad bis 20% werden nicht berücksichtigt.
 
@@ -814,7 +814,7 @@ Haben Pfarrerinnen und Pfarrer neben einer beruflichen oder anderweitigen Tätig
 
 Sind die Voraussetzungen gemäss §§ 82–84 für die Anrechnung der nutzbaren Erfahrung gleichzeitig erfüllt, erfolgt die Einstufung nach jener Bestimmung, die für die Pfarrerin oder den Pfarrer günstiger ist.
 
-###### § 86[^17]
+###### § 86[^18]
 
 ###### § 87 Pfarrerinnen und Pfarrer in Institutionen
 
@@ -944,7 +944,7 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 ###### § 100 Regelung
 
-<sup>1</sup> Die Nutzung von Pfarrhäusern und Pfarrwohnungen durch gewählte Pfarrerinnen und Pfarrer, die in der Kirchgemeinde, in der sie tätig sind, im Pfarrhaus oder in der Pfarrwohnung wohnen, richtet sich nach § 67 PVO, § 171 VVO PVO und §§ 101–122. Findet sich in diesen Bestimmungen keine Regelung, so sind die Bestimmungen des Obligationenrechts[^18] über die Miete sinngemäss anwendbar.
+<sup>1</sup> Die Nutzung von Pfarrhäusern und Pfarrwohnungen durch gewählte Pfarrerinnen und Pfarrer, die in der Kirchgemeinde, in der sie tätig sind, im Pfarrhaus oder in der Pfarrwohnung wohnen, richtet sich nach § 67 PVO, § 171 VVO PVO und §§ 101–122. Findet sich in diesen Bestimmungen keine Regelung, so sind die Bestimmungen des Obligationenrechts[^19] über die Miete sinngemäss anwendbar.
 
 <sup>2</sup> Über das Pfarrhaus oder die Pfarrwohnung einschliesslich Autoabstellplätze, Garten und Umgebung wird kein Mietvertag abgeschlossen, wenn
 
@@ -952,7 +952,7 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 - b. die Voraussetzungen gemäss § 171 Abs. 2 VVO PVO erfüllt sind,
 - c. eine Pfarrerin oder ein Pfarrer bis zum Stellenantritt im Wahlverhältnis oder nach Beendigung des Wahlverhältnisses im Pfarrhaus oder in der Pfarrwohnung der Kirchgemeinde wohnt, in der sie oder er als Stellvertreterin oder Stellvertreter gemäss Art. 121 Abs. 1 lit. a KO tätig ist.
 
-<sup>3</sup> Im Übrigen schliesst die Kirchenpflege mit Nutzerinnen und Nutzern eines Pfarrhauses oder einer Pfarrwohnung einen Mietvertrag nach den Bestimmungen des Obligationenrechts[^18]. Erfolgt die Vermietung unbefristet, so bringt sie den Vorbehalt einer Kündigung wegen Eigenbedarfs an.
+<sup>3</sup> Im Übrigen schliesst die Kirchenpflege mit Nutzerinnen und Nutzern eines Pfarrhauses oder einer Pfarrwohnung einen Mietvertrag nach den Bestimmungen des Obligationenrechts[^19]. Erfolgt die Vermietung unbefristet, so bringt sie den Vorbehalt einer Kündigung wegen Eigenbedarfs an.
 
 ###### § 101 Dauer
 
@@ -1260,7 +1260,7 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 ###### § 137 Änderung bisherigen Rechts
 
-Die Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011[^4] wird wie folgt geändert: . . .[^19]
+Die Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011[^4] wird wie folgt geändert: . . .[^20]
 
 ###### § 138 Inkrafttreten
 
@@ -1306,11 +1306,12 @@ Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 [^12]: LS 181.41.
 [^13]: LS 101.
 [^14]: LS 180.11.
-[^15]: Fassung gemäss B vom 20. September 2017 (OS 72, 615; ABl 2017-10-06). In Kraft seit 1. Januar 2018.
-[^16]: Fassung gemäss B vom 20. April 2016 (OS 71, 276; ABl 2016-06-10). In Kraft seit 1. September 2016.
-[^17]: Aufgehoben durch B vom 14. Juli 2021 (OS 76, 355; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
-[^18]: SR 220.
-[^19]: Text siehe OS 69, 451.
-[^20]: LS 161.
-[^21]: LS 181.421.
-[^22]: Fassung gemäss B vom 1. Juni 2016 (OS 71, 277; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^15]: Fassung gemäss B vom 7. Juni 2023 (OS 78, 313; ABl 2023-06-16). In Kraft seit 1. Oktober 2023.
+[^16]: Fassung gemäss B vom 20. September 2017 (OS 72, 615; ABl 2017-10-06). In Kraft seit 1. Januar 2018.
+[^17]: Fassung gemäss B vom 20. April 2016 (OS 71, 276; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^18]: Aufgehoben durch B vom 14. Juli 2021 (OS 76, 355; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
+[^19]: SR 220.
+[^20]: Text siehe OS 69, 451.
+[^21]: LS 161.
+[^22]: LS 181.421.
+[^23]: Fassung gemäss B vom 1. Juni 2016 (OS 71, 277; ABl 2016-06-10). In Kraft seit 1. September 2016.
