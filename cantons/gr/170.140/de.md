@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/231882/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/242118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Geschäftsordnung des Grossen Rates (GGO)
-Vom 8. Dezember 2005 (Stand 1. September 2023)
+Vom 8. Dezember 2005 (Stand 1. Oktober 2023)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 32 Abs. 1 der Kantonsverfassung2) und Art. 69 des Gesetzes über
@@ -61,11 +61,11 @@ BR 170.100
 1
 
 170.140
-Zu allfälligen weiteren Sessionen wird der Grosse Rat nach Massgabe von Arti kel 6 Absatz 2 des Grossratsgesetzes3) einberufen.
-6
-Nicht erledigte Geschäfte werden auf das Geschäftsverzeichnis der nächsten Session übertragen.
 5
 
+Zu allfälligen weiteren Sessionen wird der Grosse Rat nach Massgabe von Artikel 6 Absatz 2 des Grossratsgesetzes4) einberufen.
+6
+Nicht erledigte Geschäfte werden auf das Geschäftsverzeichnis der nächsten Session übertragen.
 Art. 2
 2. Verzicht und Verlegung
 1
@@ -101,7 +101,7 @@ nur die zwei Kandidatinnen oder Kandidaten mit der höchsten Stimmenzahl in der
 Wahl. Stimmen zugunsten anderer Kandidatinnen oder Kandidaten sind ungültig.
 Beim Einstehen der Stimmen entscheidet das Los.
 
-3)
+4)
 
 2
 
@@ -114,7 +114,7 @@ Vereidigung und Amtsgelübde
 Die Formel des Eides lautet: „Sie als gewählte Präsidentin beziehungsweise
 gewählter Präsident des Grossen Rates (als gewählte Mitglieder des Grossen Rates),
 schwören zu Gott, alle Pflichten Ihres Amtes nach bestem Wissen und Gewissen zu
-erfüllen.“ Der Eid wird durch das Nachsprechen der Worte „Ich schwöre es“ geleis tet.
+erfüllen.“ Der Eid wird durch das Nachsprechen der Worte „Ich schwöre es“ geleistet.
 2
 Die Formel des Gelübdes lautet: „Sie als gewählte Präsidentin beziehungsweise als
 gewählter Präsident des Grossen Rates (als gewählte Mitglieder des Grossen Rates),
@@ -214,7 +214,7 @@ die Durchführung besonderer Anlässe des Grossen Rates;
 4
 
 170.140
-u) * die Vorbereitung der Wahlen gemäss Artikel 57 des Gesetzes1), soweit nicht
+u) * die Vorbereitung der Wahlen gemäss Artikel 57 des Gesetzes5), soweit nicht
 eine Kommission zuständig ist;
 ubis) * die Ermittlung der Fraktion, die rechnerisch Anspruch auf eine auszuschreibende Richterstelle am Obergericht erheben kann. Sie teilt dieses Ergebnis der
 Kommission für Justiz und Sicherheit mit;
@@ -253,13 +253,15 @@ Art. 15
 Sekretariat und Protokoll
 1
 Die Sekretariats- und Protokollführung für die Kommissionen obliegt dem Ratssekretariat soweit Gesetz oder Verordnung nichts anderes vorsehen.
-1)
+5)
 
 BR 170.100
 
 5
 
 170.140
+2
+
 Die Kommissionen bestimmen die Ausführlichkeit des Protokolls selbst, wobei das
 Beschlussprotokoll die Regel ist. Protokolle über Kommissionsverhandlungen, die
 nicht dem Amtsgeheimnis unterliegen, erhalten:
@@ -280,8 +282,6 @@ Protokolle über die Vorberatung von Ratsgeschäften erhalten überdies alle Rat
 4
 Protokolle über Kommissionsverhandlungen, die dem Amtsgeheimnis unterliegen,
 erhalten nur die Kommissionsmitglieder, die Regierung und, soweit ihr Aufgabenbereich betroffen ist, die kantonalen Gerichte.
-2
-
 Art. 16
 Öffentlichkeit und Information
 1
@@ -349,7 +349,7 @@ Koordination mit den Kommissionen, die dieselben oder ähnliche Fragen bearbeite
 Art. 21
 Kommission für Staatspolitik und Strategie
 1
-Die Kommission für Staatspolitik und Strategie ist für die Ausarbeitung der über geordneten politischen Ziele und Leitsätze des Grossen Rates zuständig.
+Die Kommission für Staatspolitik und Strategie ist für die Ausarbeitung der übergeordneten politischen Ziele und Leitsätze des Grossen Rates zuständig.
 2
 Sie berät die von der Regierung vorgelegten mittelfristigen Planungen im Aufgaben- und Finanzbereich vor und sorgt für die Koordination der Planungen.
 3
@@ -376,15 +376,17 @@ e)
 überwacht, ob ihren in früheren Tätigkeitsberichten gemachten Bemerkungen
 Rechnung getragen wurde;
 f)
-instruiert im Sinne von Artikel 56 des Grossratsgesetzes1) an den Grossen Rat
+instruiert im Sinne von Artikel 56 des Grossratsgesetzes6) an den Grossen Rat
 gerichtete Aufsichtsbeschwerden gegen die Regierung.
-1)
+6)
 
 BR 170.100
 
 7
 
 170.140
+3
+
 Die Geschäftsprüfungskommission als Finanzprüfungsinstanz:
 a)
 überwacht den gesamten Finanzhaushalt und befasst sich mit seiner längerfristigen Entwicklung;
@@ -403,8 +405,6 @@ von anderen Kommissionen vorzuberatende Vorlagen und Geschäfte mit finanziellen
 Der Grosse Rat kann der Geschäftsprüfungskommission weitere Aufgaben überweisen.
 5
 Verfügungen und Entscheide der Regierung, der Departemente und der Dienststellen können durch die Geschäftsprüfungskommission weder aufgehoben noch abgeändert werden.
-3
-
 Art. 23
 2. Prüfungskriterien
 1
@@ -434,6 +434,8 @@ den Grossen Rat während des Jahres und stellt allenfalls Anträge.
 8
 
 170.140
+3
+
 Die Präsidentenkonferenz, die Mitglieder der Regierung, das Ratssekretariat und
 die Standeskanzlei erhalten zur Information eine Traktandenliste der Sitzung der Gesamtkommission.
 4
@@ -441,8 +443,6 @@ Mittels Protokollauszügen werden die Regierung über Grundsatzentscheide der
 Geschäftsprüfungskommission und die einzelnen Departementsvorsteherinnen oder
 Departementsvorsteher über wichtige behandelte Sachgeschäfte ihres Departementes
 informiert.
-3
-
 Art. 26
 
 Kommission für Justiz und Sicherheit
@@ -457,7 +457,7 @@ Begnadigungsgesuche;
 b)
 Erwahrung der Regierungsratswahlen;
 c)
-Beschwerden an den Grossen Rat im Sinne von Artikel 52 Grossratsgesetz1);
+Beschwerden an den Grossen Rat im Sinne von Artikel 52 Grossratsgesetz7);
 d)
 Justizaufsichtsbeschwerden im Sinne von Artikel 56 Grossratsgesetz;
 e)
@@ -486,17 +486,17 @@ Bericht mit Anträgen an den Grossen Rat.
 2
 Über wichtige Geschäfte orientiert die Kommission für Justiz und Sicherheit den
 Grossen Rat während des Jahres und stellt allenfalls Anträge.
-1)
+7)
 
 BR 170.100
 
 9
 
 170.140
-Die Kommission für Justiz und Sicherheit kann mittels Protokollauszügen die
-betroffenen Stellen über wichtige behandelte Sachgeschäfte informieren.
 3
 
+Die Kommission für Justiz und Sicherheit kann mittels Protokollauszügen die
+betroffenen Stellen über wichtige behandelte Sachgeschäfte informieren.
 Art. 28
 Redaktionskommission
 1
@@ -658,7 +658,7 @@ zum höheren Ansatz, ausgerichtet. Diese Regelung gilt auch für die Reiseentsch
 Art. 40
 Reisekosten- und Reisezeitentschädigung
 1
-Für Reisen zu den Ratssitzungen erhält jedes Mitglied des Grossen Rates eine Rei sekostenentschädigung von 70 Rappen pro Strassenkilometer für die Distanz zwischen Wohnsitz und Sitzungsort und zurück. *
+Für Reisen zu den Ratssitzungen erhält jedes Mitglied des Grossen Rates eine Reisekostenentschädigung von 70 Rappen pro Strassenkilometer für die Distanz zwischen Wohnsitz und Sitzungsort und zurück. *
 2
 Die Mitglieder des Grossen Rates erhalten zusätzlich zur Reisekostenentschädigung gemäss Absatz 1 eine Reisezeitentschädigung in gleicher Höhe. *
 3
@@ -729,13 +729,13 @@ Nachmittag von 14.00 bis 18.00 Uhr.
 14
 
 170.140
-Je nach Geschäftslast können Nachmittagssitzungen verlängert oder Abendsitzungen durchgeführt werden.
 4
 
+Je nach Geschäftslast können Nachmittagssitzungen verlängert oder Abendsitzungen durchgeführt werden.
 Art. 45
 Präsenzpflicht
 1
-Die Anwesenheit der Ratsmitglieder wird zu Beginn jeder Sitzung durch Eintra gung in die Präsenzliste festgestellt. Diese wird eine Stunde nach Sitzungsbeginn geschlossen.
+Die Anwesenheit der Ratsmitglieder wird zu Beginn jeder Sitzung durch Eintragung in die Präsenzliste festgestellt. Diese wird eine Stunde nach Sitzungsbeginn geschlossen.
 2
 Ratsmitglieder, welche bis dahin nicht anwesend sind, verlieren das Sitzungsgeld,
 es sei denn, dass sie sich vorher bei der Standespräsidentin oder dem Standespräsidenten unter Angabe der Gründe abgemeldet haben. Das Sitzungsgeld verliert auch,
@@ -756,10 +756,8 @@ Einmal pro Sitzungstag erfolgt eine kurze formelle Anrede.
 Art. 47
 Öffentlichkeit und Medien
 1
-Den Zuhörenden steht die Tribüne offen. Sie haben sich ruhig zu verhalten und
-jede Äusserung von Beifall oder Missbilligung zu unterlassen. Befolgen sie die
-Mahnung der Präsidentin oder des Präsidenten zur Ruhe nicht, so kann diese oder
-dieser die Tribüne räumen lassen.
+Den Zuhörenden steht die Tribüne offen. Sie haben sich ruhig zu verhalten und jede Äusserung von Beifall oder Missbilligung zu unterlassen. Befolgen sie die Mahnung der Präsidentin oder des Präsidenten zur Ruhe nicht, so kann diese oder dieser
+die Tribüne räumen lassen.
 2
 Den Vertreterinnen oder Vertretern der Medien wird ein besonderer Platz angewiesen. Das Betreten des Saales ist ohne Bewilligung der Vorsitzenden oder des Vorsitzenden nicht zulässig.
 3
@@ -794,7 +792,7 @@ Art. 51
 Rückkommen
 1
 Nach Abschluss der Detailberatung kann jedes Mitglied beantragen, auf einzelne
-Artikel oder Abschnitte zurückzukommen. Eine kurze Begründung des Rückkommensantrages und eines Gegenantrages ist gestattet; der Rat entscheidet ohne weite re Diskussion. Nimmt er den Antrag an, so wird der betreffende Artikel oder
+Artikel oder Abschnitte zurückzukommen. Eine kurze Begründung des Rückkommensantrages und eines Gegenantrages ist gestattet; der Rat entscheidet ohne weitere Diskussion. Nimmt er den Antrag an, so wird der betreffende Artikel oder
 Abschnitt nochmals beraten.
 Art. 52
 Zweite Lesung
@@ -885,7 +883,7 @@ Allfällige Fehler oder ein teilweiser oder gänzlicher Ausfall der Simultanverd
 Art. 59
 Einleitung
 1
-Vor der Abstimmung gibt die Präsidentin oder der Präsident dem Rate die gestell ten Anträge im Wortlaut bekannt und ordnet an, in welcher Weise abgestimmt werden soll. Einwendungen dagegen werden vom Rate sogleich erledigt.
+Vor der Abstimmung gibt die Präsidentin oder der Präsident dem Rate die gestellten Anträge im Wortlaut bekannt und ordnet an, in welcher Weise abgestimmt werden soll. Einwendungen dagegen werden vom Rate sogleich erledigt.
 Art. 60
 Mehrere Anträge
 1
@@ -894,8 +892,7 @@ Hauptanträgen zur Abstimmung zu bringen.
 2
 Liegen mehr als zwei Hauptanträge vor, so werden sie nebeneinander zur Abstimmung gebracht, wobei jedes Mitglied nur einem von ihnen stimmen darf. Hat keiner
 die absolute Mehrheit der Stimmen erreicht, so ist darüber abzustimmen, welcher
-von denjenigen Anträgen, welche die wenigsten Stimmen erhielten, wegzufallen
-habe. Hierauf wird das gleiche Verfahren auf die übrig gebliebenen Anträge ange wendet, bis einer die absolute Mehrheit erhält.
+von denjenigen Anträgen, welche die wenigsten Stimmen erhielten, wegzufallen habe. Hierauf wird das gleiche Verfahren auf die übrig gebliebenen Anträge angewendet, bis einer die absolute Mehrheit erhält.
 3
 Wer einem Unterabänderungsantrag zugestimmt hat, ist nicht gehalten, auch für
 den Abänderungsantrag zu stimmen; ebenso wenig verpflichtet die Zustimmung
@@ -1094,6 +1091,8 @@ Parlamentarische Initiativen werden schriftlich eingereicht.
 22
 
 170.140
+2
+
 Sie sind mit einer Begründung zu versehen und werden sämtlichen Ratsmitgliedern
 nach der Einreichung zur Kenntnis gebracht.
 3
@@ -1110,8 +1109,6 @@ Wenn die Rückweisung nicht akzeptiert wird, entscheidet der Grosse Rat endgült
 Die Standespräsidentin oder der Standespräsident stellt nach der Beratung durch
 Abstimmung fest, ob die parlamentarische Initiative von der Mehrheit der anwesenden Ratsmitglieder erheblich erklärt wird. Trifft dies zu, wird die Initiative einer
 Kommission zur Vorberatung überwiesen. *
-2
-
 Art. 74
 Vorberatung in Kommission
 1
@@ -1136,25 +1133,25 @@ Art. 76
 Wahlvorbereitung
 1
 Die Präsidentenkonferenz nimmt die notwendigen Abklärungen zur Besetzung der
-Ämter gemäss Artikel 36 Ziffern 3 und 4 der Kantonsverfassung1) vor.
+Ämter gemäss Artikel 36 Ziffern 3 und 4 der Kantonsverfassung8) vor.
 2
 Vorschläge müssen der Konferenz in der Regel bis zwei Monate vor der Wahl
-schriftlich eingereicht werden. Als Unterlagen sind ein Lebenslauf der kandidieren den Person sowie Angaben zu Ausbildung, Beruf und spezifischer Eignung für das
+schriftlich eingereicht werden. Als Unterlagen sind ein Lebenslauf der kandidierenden Person sowie Angaben zu Ausbildung, Beruf und spezifischer Eignung für das
 zu besetzende Amt beizulegen.
-1)
+8)
 
 BR 110.100
 
 23
 
 170.140
+3
+
 Die Präsidentenkonferenz ist verpflichtet, sich durch eigene Erhebungen, Befragungen und Beschaffung von Unterlagen ein Bild von den Anforderungen an das zu
 besetzende Amt sowie von der Person der Kandidierenden zu machen.
 4
 Eine Sprecherin oder ein Sprecher der Konferenz erläutert vorgängig der Wahlen
 im Plenum das Ergebnis der Prüfung, ohne Wahlempfehlungen abzugeben.
-3
-
 Art. 77
 Gültiges Mehr
 1
@@ -1184,7 +1181,7 @@ Art. 80
 Anwendbares Recht
 1
 Fragen, die in der Geschäftsordnung des Grossen Rates nicht geregelt sind, beurteilen sich sinngemäss nach den Bestimmungen des Gesetzes über die Ausübung der
-politischen Rechte im Kanton Graubünden1).
+politischen Rechte im Kanton Graubünden9).
 Art. 81
 Stimmenzählende und Mitteilung der Ergebnisse
 1
@@ -1193,7 +1190,7 @@ Stimmenzählerinnen oder Stimmenzähler ein.
 2
 Die Wahl beziehungsweise Wiederwahl ist den Gewählten, sofern sie nicht Mitglieder der Regierung oder des Grossen Rates sind, schriftlich mitzuteilen.
 
-1)
+9)
 
 24
 
@@ -1215,9 +1212,10 @@ Die Worte des Eides: „Ich schwöre es“.
 Der Inhalt des Gelübdes lautet: „Sie, als gewählte Mitglieder der Regierung, geloben, alle Pflichten Ihres Amtes nach bestem Wissen und Gewissen zu erfüllen“. Die
 Worte des Gelübdes: „Ich gelobe es“.
 Art. 83
-Gerichtspräsidentinnen und -präsidenten
+Mitglieder des Obergerichts und des Justizgerichts *
 1
-Die Präsidentinnen oder Präsidenten des Kantonsgerichtes und des Verwaltungsgerichtes leisten vor dem Grossen Rat den vorgeschriebenen Eid oder das vorgeschriebene Gelübde.
+Die Mitglieder des Obergerichts und des Justizgerichts leisten vor dem Grossen
+Rat den vorgeschriebenen Eid oder das vorgeschriebene Gelübde. *
 Art. 84
 Ausnahmen
 1
@@ -1233,26 +1231,25 @@ Aufhebung bisherigen Rechts
 Mit dem In-Kraft-Treten dieser Geschäftsordnung werden nachfolgende Erlasse
 aufgehoben:
 1.
-Geschäftsordnung des Grossen Rates vom 29. Mai 19561);
+Geschäftsordnung des Grossen Rates vom 29. Mai 195610);
 2.
 Verordnung über die Entschädigung der Mitglieder und der Fraktionen des
-Grossen Rates vom 31. Mai 19722);
+Grossen Rates vom 31. Mai 197211);
 3.
 Reglement für die Geschäftsprüfungskommission des Grossen Rates vom
-26. September 19943);
+26. September 199412);
 4.
 Reglement für die Justizkommission des Grossen Rates vom 5. Oktober
-19984).
-1)
-
-2)
-3)
-4)
+199813).
+10)
 
 aRB 67; AGS 1967, 358, AGS 1971, 12, AGS 1972, 6 und 116 sowie weitere Änderungen
 gemäss Register AGS
+11)
 AGS 1972, 136, AGS 1974, 658 und weitere Änderungen gemäss Register AGS
+12)
 AGS 1994, 3205
+13)
 KA 2000, 658 und AGS 2003, 1490
 
 25
@@ -1319,6 +1316,8 @@ Beschluss
 14.06.2022
 14.06.2022
 14.06.2022
+14.06.2022
+14.06.2022
 
 Inkrafttreten
 01.08.2006
@@ -1370,6 +1369,8 @@ Inkrafttreten
 01.04.2023
 01.04.2023
 01.04.2023
+01.10.2023
+01.10.2023
 
 Element
 Erlass
@@ -1421,6 +1422,8 @@ Art. 58a
 Art. 11 Abs. 4, ubis)
 Art. 26 Abs. 6
 Art. 26 Abs. 7
+Art. 83
+Art. 83 Abs. 1
 
 Änderung
 Erstfassung
@@ -1472,6 +1475,8 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+Titel geändert
+geändert
 
 AGS Fundstelle
 2007, 1043
@@ -1487,6 +1492,8 @@ AGS Fundstelle
 2023-004
 2023-004
 2023-004
+2023-008
+2023-008
 2023-008
 2023-008
 2023-008
@@ -1546,6 +1553,8 @@ Art. 62b
 Art. 69
 Art. 71 Abs. 2
 Art. 73 Abs. 5
+Art. 83
+Art. 83 Abs. 1
 
 28
 
@@ -1599,6 +1608,8 @@ Beschluss
 23.04.2013
 23.04.2013
 18.04.2012
+14.06.2022
+14.06.2022
 
 Inkrafttreten
 01.08.2006
@@ -1650,6 +1661,8 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.08.2012
+01.10.2023
+01.10.2023
 
 Änderung
 Erstfassung
@@ -1701,6 +1714,8 @@ eingefügt
 totalrevidiert
 geändert
 geändert
+Titel geändert
+geändert
 
 AGS Fundstelle
 2015-002
@@ -1719,4 +1734,5 @@ AGS Fundstelle
 2019-020
 2023-004
 2015-014
--
+2023-008
+2023-008
