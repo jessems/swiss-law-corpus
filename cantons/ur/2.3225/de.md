@@ -1,198 +1,116 @@
 ---
 jurisdiction: "UR"
 number: "2.3225"
-title: "REGLEMENT über die Justizverwaltung"
+title: "Reglement über die Justizverwaltung"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215617/de"
+version: "2023-10-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.3225/versions/1023/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18320"
-format: "pdf"
+format: "lexwork"
 ---
 
 2.3225
-REGLEMENT
-über die Justizverwaltung
-(vom 28. November 20191; Stand am 1. Mai 2022)
+
+Reglement<br>über die Justizverwaltung
+
+Vom 28.11.2019 (Stand 01.10.2023)
 
 Das Obergericht des Kantons Uri,
-gestützt auf Artikel 8c des Gesetzes vom 17. Mai 1992 über die Organisation der richterlichen Behörden (Gerichtsorganisationsgesetz [GOG]) 2,
+
+gestützt auf Artikel 8c des Gesetzes vom 17. Mai 1992 über die Organisation der richterlichen Behörden (Gerichtsorganisationsgesetz, GOG, RB 2.3221),
+
 beschliesst:
-Artikel 1
 
-Gegenstand
+###### Artikel 1 Gegenstand
 
-Dieses Reglement vollzieht die Bestimmungen des GOG über die Justizverwaltung.
-Artikel 2
+<sup>1</sup> Dieses Reglement vollzieht die Bestimmungen des GOG über die Justizverwaltung.
 
-Behörden
+###### Artikel 2 Behörden
 
-Die Bestimmungen des GOG über die Justizverwaltung werden vollzogen
-durch:
-a) Aufsichtskommission;
-b) Verwaltungskommission.
-Artikel 3
+<sup>1</sup> Die Bestimmungen des GOG über die Justizverwaltung werden vollzogen durch:
 
-Aufsichtskommission
+- a) Aufsichtskommission
+- b) Verwaltungskommission
+- c) \* Administrative Leitung im Auftrag der Verwaltungskommission
 
-Die Zusammensetzung, die Beschlussfähigkeit, die Beratung und
-Abstimmung richten sich nach dem GOG.
-Artikel 43
+###### Artikel 3 Aufsichtskommission
 
-Verwaltungskommission
-a) Zusammensetzung
+<sup>1</sup> Die Zusammensetzung, die Beschlussfähigkeit, die Beratung und Abstimmung richten sich nach dem GOG.
 
-1 Die Kommission besteht aus dem oder der Vorsitzenden, einer Stellvertre-
+###### Artikel 4 \* Verwaltungskommission: Zusammensetzung
 
-tung und drei Mitgliedern.
+<sup>1</sup> Die Kommission besteht aus dem oder der Vorsitzenden, einer Stellvertretung und drei Mitgliedern.
 
-AB vom 20. Dezember 2019
-RB 2.3221
-Fassung gemäss OGB vom 22. April 2022, in Kraft gesetzt auf den 1. Mai 2022 (AB vom
-29. April 2022).
-1
-2
-3
+<sup>2</sup> Der oder die Vorsitzende, die Stellvertretung und zwei Mitglieder gehören dem Obergericht an und werden von der Aufsichtskommission gewählt. Das fünfte Mitglied ist das Landgerichtspräsidium I Uri.
 
-1
+###### Artikel 5 Verwaltungskommission: Anhörungsrecht
 
-2.3225
-2 Der oder die Vorsitzende, die Stellvertretung und zwei Mitglieder gehören
+<sup>1</sup> Berührt ein Geschäft eine andere richterliche Behörde als das Obergericht oder das Landgerichtspräsidium oder Landgericht Uri, ist diese anzuhören.
 
-der Aufsichtskommission an und werden von dieser gewählt. Das fünfte
-Mitglied ist das Landgerichtspräsidium I Uri.
-3 Das Landgerichtspräsidium I Uri wirkt in Angelegenheiten, die das
+<sup>2</sup> … \*
 
-Personal anderer richterlicher Behörden als das Landgericht oder Landgerichtspräsidium Uri betreffen, nicht mit. In diesen Fällen ist die Kommission
-durch ein weiteres Mitglied aus der Aufsichtskommission zu ergänzen.
-Artikel 5
+###### Artikel 6 \* Verwaltungskommission: Beschlussfähigkeit
 
-b) Anhörungsrecht
+<sup>1</sup> Die Beschlussfähigkeit der Kommission richtet sich nach Artikel 80 Absatz 1 der Kantonsverfassung (RB 1.1101).
 
-1 Berührt ein Geschäft eine andere richterliche Behörde als das Obergericht
+###### Artikel 7 Verwaltungskommission: Abstimmung
 
-oder das Landgerichtspräsidium oder Landgericht Uri, ist diese anzuhören.
-2 ...4
+<sup>1</sup> Bei Abstimmungen entscheidet die Mehrheit der Stimmen. Der Vorsitzende oder die Vorsitzende stimmt nicht. Bei Stimmengleichheit gibt er oder sie den Stichentscheid.
 
-Artikel 65
+###### Artikel 8 \* Zuständigkeiten: Aufsichtskommission
 
-c) Beschlussfähigkeit
+<sup>1</sup> Die Aufgaben der Aufsichtskommission im Rahmen der Justizverwaltung richten sich nach den Bestimmungen des GOG.
 
-Die Beschlussfähigkeit der Kommission richtet sich nach Artikel 80 Absatz 1
-der Kantonsverfassung6.
-Artikel 7
+###### Artikel 9 \* Zuständigkeiten: Verwaltungskommission
 
-d) Abstimmung
+<sup>1</sup> Die Verwaltungskommission ist das administrative Leitungsorgan der richterlichen Behörden. Zu ihren Aufgaben gehören insbesondere die Verabschiedung des Budgets zu Handen des Landrates sowie die personellen, organisatorischen und übrigen administrativen Belange. Sie kann Aufgaben zur Erfüllung an die Vorsitzende oder den Vorsitzenden delegieren.
 
-Bei Abstimmungen entscheidet die Mehrheit der Stimmen. Der Vorsitzende
-oder die Vorsitzende stimmt nicht. Bei Stimmengleichheit gibt er oder sie
-den Stichentscheid.
-Artikel 8
+###### Artikel 9a \* Personalrechtliche Verfügungen
 
-Zuständigkeiten
-a) Aufsichtskommission
+<sup>1</sup> Die Anstellung des Personals richtet sich nach Artikel 8b GOG.
 
-Die Aufsichtskommission nimmt im Rahmen der Justizverwaltung alle
-Aufgaben wahr, deren Erledigung einer Verfügung bedarf, und die nicht
-einer anderen Behörde übertragen sind.
-Artikel 9
+###### Artikel 10 Administrative Leitung \*
 
-b) Verwaltungskommission
+<sup>1</sup> Die administrative Leiterin oder der administrative Leiter ist die Stabsstelle der richterlichen Behörden des Kantons Uri und nimmt Aufgaben für alle richterlichen Behörden wahr.
 
-1 Die Verwaltungskommission ist das administrative Leitungsorgan der rich-
+<sup>2</sup> Sie oder er nimmt an den Sitzungen der Verwaltungskommission mit beratender Stimme teil. Sie oder er bereitet die Geschäfte der Verwaltungskommission vor und setzt deren Beschlüsse um.
 
-terlichen Behörden. Mit Ausnahme des Personalrechts nimmt sie alle
-Aufgaben wahr, deren Erledigung nicht einer Verfügung bedarf.
+<sup>3</sup> Wahlbehörde ist die Verwaltungskommission. \*
 
-Aufgehoben durch OGB vom 22. April 2022, in Kraft gesetzt auf den 1. Mai 2022 (AB
-vom 29. April 2022).
-5
-Fassung gemäss OGB vom 22. April 2022, in Kraft gesetzt auf den 1. Mai 2022 (AB vom
-29. April 2022).
-6
-RB 1.1101
-4
+###### Artikel 11 Inkrafttreten
 
-2
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2020 in Kraft.
 
-2.3225
-2 Zu diesen Aufgaben gehören insbesondere:
+AB 20.12.2019
 
-a) Rechnungswesen:
-1. Verabschiedung Budget, Rechnung und Finanzplan zuhanden
-des Landrates;
-2. Aufsicht über die Führung der Gerichtsbuchhaltung;
-3. Aufsicht über die Kreditoren- und Debitorenbewirtschaftung.
-b) Personalwesen:
-1. Gewinnung, Führung, Förderung und Entwicklung des Personals;
-2. Anstellung des Personals für das Obergericht und die übrigen
-richterlichen Behörden im Sinne von Art. 8b Abs. 1 GOG;
-3. Erlass personalrechtlicher Verfügungen.
-c) Infrastruktur (Mobiliar, Büromaterial, Arbeitsinstrumente):
-1. Bedarfsabklärungen und -kontrolle;
-2. Koordination Anschaffungen;
-3. Koordination Unterhalt/Reparaturen;
-4. Verantwortlichkeit Sicherheitsfragen;
-5. Verwaltung Gerichtsbibliothek;
-6. Verwaltung Gerichtsarchiv.
-d) Informatik (Hardware/Software):
-1. Bedarfsabklärungen und -kontrolle;
-2. Projektmanagement und Controlling;
-3. Anschaffung / Unterhalt / Reparaturen;
-4. Verantwortlichkeit Geschäftsverwaltungsprogramm;
-5. Verantwortlichkeit IT-Sicherheit.
-e) Diverses:
-1. Verantwortlichkeit Webauftritt Gerichte;
-2. Erstellung von Statistiken.7
+# Änderungstabelle - Nach Beschluss
 
-Fassung gemäss OGB vom 22. April 2022, in Kraft gesetzt auf den 1. Mai 2022 (AB vom
-29. April 2022).
-7
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 28.11.2019 | 01.01.2020 | Erlass | Erstfassung | AB 20.12.2019 |
+| 22.04.2022 | 01.05.2022 | Artikel 5 Abs. 2 | aufgehoben | AB 29.04.2022 |
+| 22.04.2022 | 01.05.2022 | Artikel 6 | totalrevidiert | AB 29.04.2022 |
+| 22.04.2022 | 01.05.2022 | Artikel 8 | totalrevidiert | AB 29.04.2022 |
+| 22.04.2022 | 01.05.2022 | Artikel 9 | totalrevidiert | AB 29.04.2022 |
+| 22.04.2022 | 01.05.2022 | Artikel 9a | eingefügt | AB 29.04.2022 |
+| 13.09.2023 | 01.10.2023 | Artikel 2 Abs. 1, c) | eingefügt | AB 22.09.2023 |
+| 13.09.2023 | 01.10.2023 | Artikel 4 | totalrevidiert | AB 22.09.2023 |
+| 13.09.2023 | 01.10.2023 | Artikel 9a | totalrevidiert | AB 22.09.2023 |
+| 13.09.2023 | 01.10.2023 | Artikel 10 | Titel geändert | AB 22.09.2023 |
+| 13.09.2023 | 01.10.2023 | Artikel 10 Abs. 3 | geändert | AB 22.09.2023 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-2.3225
-Artikel 9a8
-
-Personalrechtliche Verfügungen
-
-1 Die Zuständigkeit des oder der Vorsitzenden und der Verwaltungskom-
-
-mission zum Erlass personalrechtlicher Verfügungen richtet sich sinngemäss nach der Personalverordnung9 und dem Personalreglement10.
-
-2 Soweit in diesen Erlassen der Regierungsrat als zuständig erklärt wird, ist
-
-es im Bereich der Justizverwaltung die Verwaltungskommission andernfalls
-der oder die Vorsitzende.
-Artikel 10
-
-Administrative Leiterin oder Administrativer Leiter
-
-1 Die administrative Leiterin oder der administrative Leiter ist die Stabsstelle
-
-der richterlichen Behörden des Kantons Uri und nimmt Aufgaben für alle
-richterlichen Behörden wahr.
-
-2 Sie oder er nimmt an den Sitzungen der Verwaltungskommission mit bera-
-
-tender Stimme teil. Sie oder er bereitet die Geschäfte der Verwaltungskommission vor und setzt deren Beschlüsse um.
-3 Wahlbehörde ist die Verwaltungskommission. Das Landgerichtspräsidium
-
-I Uri ist anzuhören.
-Artikel 11
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. Januar 2020 in Kraft.
-Im Namen des Obergerichtes
-Der Präsident: Rolf Dittli
-Der Gerichtsschreiber: Matthias Jenal
-
-Eingefügt durch OGB vom 22. April 2022, in Kraft gesetzt auf den 1. Mai 2022 (AB vom
-29. April 2022).
-9
-RB 2.4211
-10
-RB 2.4213
-8
-
-4
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.11.2019 | 01.01.2020 | Erstfassung | AB 20.12.2019 |
+| Artikel 2 Abs. 1, c) | 13.09.2023 | 01.10.2023 | eingefügt | AB 22.09.2023 |
+| Artikel 4 | 13.09.2023 | 01.10.2023 | totalrevidiert | AB 22.09.2023 |
+| Artikel 5 Abs. 2 | 22.04.2022 | 01.05.2022 | aufgehoben | AB 29.04.2022 |
+| Artikel 6 | 22.04.2022 | 01.05.2022 | totalrevidiert | AB 29.04.2022 |
+| Artikel 8 | 22.04.2022 | 01.05.2022 | totalrevidiert | AB 29.04.2022 |
+| Artikel 9 | 22.04.2022 | 01.05.2022 | totalrevidiert | AB 29.04.2022 |
+| Artikel 9a | 22.04.2022 | 01.05.2022 | eingefügt | AB 29.04.2022 |
+| Artikel 9a | 13.09.2023 | 01.10.2023 | totalrevidiert | AB 22.09.2023 |
+| Artikel 10 | 13.09.2023 | 01.10.2023 | Titel geändert | AB 22.09.2023 |
+| Artikel 10 Abs. 3 | 13.09.2023 | 01.10.2023 | geändert | AB 22.09.2023 |
