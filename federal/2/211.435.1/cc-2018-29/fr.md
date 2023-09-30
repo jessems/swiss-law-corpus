@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/29"
 title: "Ordonnance du 8 décembre 2017 sur l'établissement d'actes authentiques électroniques et la légalisation électronique (OAAE)"
 short: "OAAE"
 lang: "fr"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/29/20180201/fr/xml/fedlex-data-admin-ch-eli-cc-2018-29-20180201-fr-xml-2.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/29/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2018-29-20231001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’établissement d’actes authentiques électroniques et la
 
 (OAAE)
 
-du 8 décembre 2017 (Etat le 1<sup>er</sup> février 2018)
+du 8 décembre 2017 (État le 1<sup>er</sup> octobre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -151,6 +151,8 @@ La confirmation d’admission contient:
   - 6. la description de la compétence octroyée à l’officier public par le droit déterminant d’établir des actes authentiques électroniques et de procéder à une légalisation électronique;
 - b. un cachet électronique réglementé avec horodatage électronique qualifié conformément à l’art. 2, let. d, SCSE.
 
+<sup>2bis</sup> En cas de dérangement technique, une autre signature électronique avancée d’un fournisseur de services de certification reconnu conformément à la SCSE peut être utilisée pour la confirmation d’admission au lieu d’un cachet électronique réglementé.[^6]
+
 <sup>3</sup> Les cantons peuvent prévoir que soient insérés, sur la page de verbalisation, des éléments complémentaires tels qu’un cachet électronique réglementé avec horodatage électronique qualifié conformément à l’art. 2, let. d, SCSE ainsi que d’autres éléments visibles ou invisibles. Ces éléments complémentaires n’affectent pas, sur le plan du droit fédéral, la validité des actes authentiques électroniques et des légalisations électroniques.
 
 <sup>4</sup> Les requêtes de confirmations d’admission en ligne entre le système informatique utilisé par l’officier public et le RegOP peuvent être transmises par des tiers. Ceux-ci ont besoin d’une autorisation de l’OFJ (art. 20).
@@ -200,7 +202,7 @@ Si le document produit est signé électroniquement, l’officier public examine
 - a. l’intégrité du document;
 - b. l’identité du signataire;
 - c. la validité et la qualité de la signature, y compris ses attributs éventuels;
-- d. le moment de la signature et la présence d’un horodatage électronique qualifié sur le document, conformément à l’art. 2, let. j, SCSE[^6].
+- d. le moment de la signature et la présence d’un horodatage électronique qualifié sur le document, conformément à l’art. 2, let. j, SCSE[^7].
 
 <sup>3</sup> Il constate le résultat de l’examen ainsi que d’éventuels attributs contenus dans la signature dans la formule de verbalisation.
 
@@ -234,7 +236,7 @@ L’officier public légalise de manière électronique une signature électroni
 
 ###### Art. 18
 
-L’OFJ met à disposition un programme ou des parties de programme qui comprennent les fonctions de programme en lien avec la vérification ainsi que l’obtention et l’insertion des confirmations d’admission.[^7]
+L’OFJ met à disposition un programme ou des parties de programme qui comprennent les fonctions de programme en lien avec la vérification ainsi que l’obtention et l’insertion des confirmations d’admission.[^8]
 
 # Section 6 Système de validation
 
@@ -281,7 +283,7 @@ Le DFJP règle les détails, en particulier:
 
 ###### Art. 22 Application de l’ordonnance générale sur les émoluments
 
-Dans la mesure où la présente ordonnance ne prévoit pas de règle particulière, les dispositions prévues par l’ordonnance générale du 8 septembre 2004 sur les émoluments[^8] sont applicables.
+Dans la mesure où la présente ordonnance ne prévoit pas de règle particulière, les dispositions prévues par l’ordonnance générale du 8 septembre 2004 sur les émoluments[^9] sont applicables.
 
 ###### Art. 23 Facturation et effets de la demeure
 
@@ -308,13 +310,13 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 Le DFJP règle le moyen par lequel les offices du registre du commerce et les offices du registre foncier examinent la validité des actes authentiques électroniques et des légalisations électroniques établis entre le 1<sup>er</sup> août 2013 et le 31 décembre 2013.
 
-###### Art. 27 Disposition transitoire relative à l’art. 166, al. 6, de l’ordonnance du 17 octobre 2007 sur le registre du commerce[^9]
+###### Art. 27 Disposition transitoire relative à l’art. 166, al. 6, de l’ordonnance du 17 octobre 2007 sur le registre du commerce[^10]
 
 <sup>1</sup>
 
 En dérogation aux art. 10 et 13, les règles suivantes peuvent être appliquées à l’établissement d’une copie électronique légalisée d’un document sur papier à des fins de conservation jusqu'au 31 décembre 2022:
 
-- a. les copies électroniques issues de la numérisation des documents sur papier doivent être munies d’une signature électronique qualifiée au sens de l’art. 2, let. e et j, SCSE[^10].
+- a. les copies électroniques issues de la numérisation des documents sur papier doivent être munies d’une signature électronique qualifiée au sens de l’art. 2, let. e et j, SCSE[^11].
 - b.
   les certificats qualifiés utilisés par les offices du registre du commerce pour les légalisations doivent contenir les éléments suivants:
   - 1. les noms et les prénoms ainsi que la désignation de la fonction officielle du titulaire du certificat,
@@ -338,23 +340,24 @@ Annexe
 
 I
 
-L’ordonnance du 23 septembre 2011 sur l’acte authentique électronique[^11] est abrogée.
+L’ordonnance du 23 septembre 2011 sur l’acte authentique électronique[^12] est abrogée.
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^12]
+…[^13]
 
 [^1]: RS 210
 [^2]: RS 220
 [^3]: RS 943.03
 [^4]: RS 431.03
 [^5]: RS 943.03
-[^6]: RS 943.03
-[^7]: Le programme ou les parties de programme peuvent être obtenus auprès de l’OFJ sous www.openegov.admin.ch > Produits Open eGov > Signature.
-[^8]: RS 172.041.1
-[^9]: RS 221.411
-[^10]: RS 943.03
-[^11]: [RO 2011 4779, 2012 5433, 2016 4667 II 11]
-[^12]: Les mod. peuvent être consultées au RO 2018 89.
+[^6]: Introduit par le ch. I de l’O du 23 août 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 479).
+[^7]: RS 943.03
+[^8]: Le programme ou les parties de programme peuvent être obtenus auprès de l’OFJ sous www.openegov.admin.ch > Produits Open eGov > Signature.
+[^9]: RS 172.041.1
+[^10]: RS 221.411
+[^11]: RS 943.03
+[^12]: [RO 2011 4779; 2012 5433; 2016 4667 II 11]
+[^13]: Les mod. peuvent être consultées au RO 2018 89.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/29"
 title: "Ordinanza dell' 8 dicembre 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (OAPuE)"
 short: "OAPuE"
 lang: "it"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/29/20180201/it/xml/fedlex-data-admin-ch-eli-cc-2018-29-20180201-it-xml-2.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/29/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2018-29-20231001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla realizzazione di atti pubblici e <br>autenticazioni in forma 
 
 (OAPuE)
 
-dell’8 dicembre 2017 (Stato 1° febbraio 2018)
+dell’8 dicembre 2017 (Stato 1° ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -150,6 +150,8 @@ La conferma di ammissione contiene:
   - 6. la descrizione della competenza che il diritto determinante conferisce al pubblico ufficiale di realizzare atti pubblici o autenticazioni in forma elettronica;
 - b. un sigillo elettronico regolamentato di cui all’articolo 2 lettera d FiEle corredato di una marca temporale elettronica qualificata.
 
+<sup>2bis</sup> In caso di problemi tecnici, per la conferma di ammissione può essere utilizzata al posto del sigillo elettronico regolamentato un’altra firma elettronica avanzata di un prestatore di servizi di certificazione riconosciuto secondo la FiEle.[^6]
+
 <sup>3</sup> I Cantoni possono prevedere l’inserimento di ulteriori elementi nella pagina di verbale, quali un sigillo elettronico regolamentato di cui all’articolo 2 lettera d FiEle corredato di una marca temporale elettronica qualificata e altri elementi visibili o invisibili. Tali elementi aggiuntivi non hanno alcun effetto sulla validità ai sensi del diritto federale di atti pubblici e autenticazioni in forma elettronica.
 
 <sup>4</sup> Il collegamento tra il sistema d’informazione utilizzato dal pubblico ufficiale e il RegPU può essere fornito da terzi. Questi necessitano dell’autorizzazione dell’UFG (art. 20).
@@ -201,7 +203,7 @@ Se il documento elettronico originale reca una firma elettronica, il pubblico uf
 - a. l’integrità del documento;
 - b. l’identità del firmatario;
 - c. la validità e la qualità del certificato compresi eventuali attributi;
-- d. il momento della firma e la presenza sul documento di una marca temporale elettronica qualificata ai sensi dell’articolo 2 lettera j FiEle[^6].
+- d. il momento della firma e la presenza sul documento di una marca temporale elettronica qualificata ai sensi dell’articolo 2 lettera j FiEle[^7].
 
 <sup>3</sup> Iscrive a verbale il risultato della verifica ed eventuali attributi contenuti nella firma.
 
@@ -235,7 +237,7 @@ Il pubblico ufficiale autentica elettronicamente una firma elettronica allegando
 
 ###### Art. 18
 
-L’UFG mette a disposizione un programma o componenti di un programma che comprendono funzioni connesse alla verifica, alla richiesta e all’inserimento di conferme di ammissione[^7].
+L’UFG mette a disposizione un programma o componenti di un programma che comprendono funzioni connesse alla verifica, alla richiesta e all’inserimento di conferme di ammissione[^8].
 
 # Sezione 6: Sistema di validazione
 
@@ -282,7 +284,7 @@ Il DFGP disciplina i dettagli, in particolare:
 
 ###### Art. 22 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004**[^8]** sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004**[^9]** sugli emolumenti.
 
 ###### Art. 23 Fatturazione e conseguenze della mora
 
@@ -309,13 +311,13 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 Il DFGP disciplina le modalità mediante le quali gli uffici del registro di commercio e del registro fondiario verificano la validità di atti pubblici e autenticazioni in forma elettronica risalenti al periodo tra il 1° agosto 2013 e il 31 dicembre 2013.
 
-###### Art. 27 Disposizione transitoria dell’articolo 166 capoverso 6 dell’ordinanza del 17 ottobre 2007[^9] sul registro di commercio
+###### Art. 27 Disposizione transitoria dell’articolo 166 capoverso 6 dell’ordinanza del 17 ottobre 2007[^10] sul registro di commercio
 
 <sup>1</sup>
 
 In deroga agli articoli 10 e 13, fino al 31 dicembre 2022 la realizzazione di una copia elettronica autenticata di un documento cartaceo a fini di conservazione può essere retta dalle seguenti disposizioni:
 
-- a. le copie elettroniche allestite per mezzo della digitalizzazione dei documenti cartacei devono recare una firma elettronica qualificata corredata di una marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e j FiEle[^10];
+- a. le copie elettroniche allestite per mezzo della digitalizzazione dei documenti cartacei devono recare una firma elettronica qualificata corredata di una marca temporale elettronica qualificata ai sensi dell’articolo 2 lettere e j FiEle[^11];
 - b.
   i certificati qualificati usati dagli uffici del registro di commercio per l’autenticazione devono contenere i seguenti elementi:
   - 1. il cognome e il nome nonché la designazione ufficiale della funzione del titolare del certificato,
@@ -339,23 +341,24 @@ Allegato
 
 I
 
-L’ordinanza del 23 settembre 2011[^11] sugli atti pubblici in forma elettronica è abrogata.
+L’ordinanza del 23 settembre 2011[^12] sugli atti pubblici in forma elettronica è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^12]
+...[^13]
 
 [^1]: RS 210
 [^2]: RS 220
 [^3]: RS 943.03
 [^4]: RS 431.03
 [^5]: RS 943.03
-[^6]: RS 943.03
-[^7]: Il programma o le componenti del programma sono disponibili presso l’UFG all’indirizzo www.openegov.admin.ch > Prodotti Open eGov > Firma.
-[^8]: RS 172.041.1
-[^9]: RS 221.411
-[^10]: RS 943.03
-[^11]: [RU 2011 4779, 2012 5433, 2016 4667 all. n. II 11]
-[^12]: Le mod. possono essere consultate alla RU 2018 89.
+[^6]: Introdotto dal n. I dell’O del 23 ago. 2023, in vigore dal 1° ott. 2023 (RU 2023 479).
+[^7]: RS 943.03
+[^8]: Il programma o le componenti del programma sono disponibili presso l’UFG all’indirizzo www.openegov.admin.ch > Prodotti Open eGov > Firma.
+[^9]: RS 172.041.1
+[^10]: RS 221.411
+[^11]: RS 943.03
+[^12]: [RU 2011 4779, 2012 5433, 2016 4667 all. n. II 11]
+[^13]: Le mod. possono essere consultate alla RU 2018 89.

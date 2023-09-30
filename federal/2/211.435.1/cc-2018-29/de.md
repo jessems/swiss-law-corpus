@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/29"
 title: "Verordnung vom 8. Dezember 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen (EÖBV)"
 short: "EÖBV"
 lang: "de"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/29/20180201/de/xml/fedlex-data-admin-ch-eli-cc-2018-29-20180201-de-xml-2.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/29/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2018-29-20231001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Erstellung elektronischer öffentlicher Urkunden und el
 
 (EÖBV)
 
-vom 8. Dezember 2017 (Stand am 1. Februar 2018)
+vom 8. Dezember 2017 (Stand am 1. Oktober 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -150,6 +150,8 @@ Die Zulassungsbestätigung enthält folgenden Inhalt:
   - 6. die Umschreibung der Befugnis, die die Urkundsperson nach dem <br> massgebenden Recht hat, elektronische öffentliche Urkunden oder elektronische Beglaubigungen zu erstellen;
 - b. ein mit einem qualifizierten elektronischen Zeitstempel verbundenes geregeltes elektronisches Siegel nach Artikel 2 Buchstabe d ZertES.
 
+<sup>2bis</sup> Bei technischen Störungen kann für die Zulassungsbestätigung anstelle des geregelten elektronischen Siegels eine andere fortgeschrittene elektronische Signatur einer nach ZertES anerkannten Anbieterin von Zertifizierungsdiensten verwendet werden.[^6]
+
 <sup>3</sup> Der Kanton kann vorsehen, dass auf der Verbalseite zusätzliche Elemente wie ein mit einem qualifizierten Zeitstempel verbundenes geregeltes elektronisches Siegel nach Artikel 2 Buchstabe d ZertESund andere sichtbare oder unsichtbare Elemente anzubringen sind. Diese Elemente haben keinen Einfluss auf die bundesrechtliche Gültigkeit elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen.
 
 <sup>4</sup> Der Kontakt zwischen dem von der Urkundsperson verwendeten Informatiksystem und dem UPReg kann durch Dritte vermittelt werden. Diese bedürfen einer Bewilligung des BJ (Art. 20).
@@ -199,7 +201,7 @@ Ist das vorgelegte elektronische Dokument elektronisch signiert, so überprüft 
 - a. Integrität des Dokuments;
 - b. Identität des Unterzeichners oder der Unterzeichnerin;
 - c. Gültigkeit und Qualität des Zertifikats einschliesslich allfälliger Attribute;
-- d. Zeitpunkt der Signatur und Angabe, ob das Dokument mit einem qualifizierten elektronischen Zeitstempel nach Artikel 2 Buchstabe j ZertES[^6] versehen ist.
+- d. Zeitpunkt der Signatur und Angabe, ob das Dokument mit einem qualifizierten elektronischen Zeitstempel nach Artikel 2 Buchstabe j ZertES[^7] versehen ist.
 
 <sup>3</sup> Sie hält im Verbal das Ergebnis der Prüfung sowie allfällige in der Signatur enthaltene Attribute fest.
 
@@ -233,7 +235,7 @@ Die Urkundsperson beglaubigt eine elektronische Signatur elektronisch, indem sie
 
 ###### Art. 18
 
-Das BJ stellt ein Programm oder Programmbestandteile zur Verfügung, die Funktionen im Zusammenhang mit der Prüfung und mit dem Anfordern und Einfügen von Zulassungsbestätigungen umfassen.[^7]
+Das BJ stellt ein Programm oder Programmbestandteile zur Verfügung, die Funktionen im Zusammenhang mit der Prüfung und mit dem Anfordern und Einfügen von Zulassungsbestätigungen umfassen.[^8]
 
 # 6. Abschnitt: Validatorsystem
 
@@ -280,7 +282,7 @@ Das EJPD regelt die Einzelheiten, insbesondere:
 
 ###### Art. 22 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^8].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^9].
 
 ###### Art. 23 Rechnungsstellung und Verzugsfolgen
 
@@ -307,13 +309,13 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 Das EJPD regelt, wie die Handelsregister- und Grundbuchämter die Gültigkeit elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen überprüfen, die zwischen dem 1. August 2013 und dem 31. Dezember 2013 erstellt worden sind.
 
-###### Art. 27 Übergangsbestimmung zu Art. 166 Abs. 6 der Handelsregisterverordnung vom 17. Oktober 2007[^9]
+###### Art. 27 Übergangsbestimmung zu Art. 166 Abs. 6 der Handelsregisterverordnung vom 17. Oktober 2007[^10]
 
 <sup>1</sup>
 
 In Abweichung zu den Artikeln 10 und 13 kann sich die Erstellung einer beglaubigten elektronischen Kopie eines Papierdokuments zwecks Aufbewahrung bis zum 31. Dezember 2022 nach den nachstehenden Bestimmungen richten:
 
-- a. Durch Einlesen der Papierdokumente entstandene elektronische Kopien müssen mit einer qualifizierten elektronischen Signatur mit qualifiziertem elektronischem Zeitstempel nach Artikel 2 Buchstaben e und j ZertES[^10] unterzeichnet sein.
+- a. Durch Einlesen der Papierdokumente entstandene elektronische Kopien müssen mit einer qualifizierten elektronischen Signatur mit qualifiziertem elektronischem Zeitstempel nach Artikel 2 Buchstaben e und j ZertES[^11] unterzeichnet sein.
 - b.
   Die für Beglaubigungen von den Handelsregisterämtern verwendeten qualifizierten Zertifikate müssen folgende Elemente enthalten:
   - 1. den Namen und Vornamen sowie die offizielle Funktionsbezeichnung der Inhaberin oder des Inhabers,
@@ -337,23 +339,24 @@ Anhang
 
 I
 
-Die Verordnung vom 23. September 2011[^11] über die elektronische öffentliche Beurkundung wird aufgehoben.
+Die Verordnung vom 23. September 2011[^12] über die elektronische öffentliche Beurkundung wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^12]
+…[^13]
 
 [^1]: SR 210
 [^2]: SR 220
 [^3]: SR 943.03
 [^4]: SR 431.03
 [^5]: SR 943.03
-[^6]: SR 943.03
-[^7]: Das Programm oder die Programmbestandteile können beim Bundesamt für Justiz unter www.openegov.admin.ch > Open eGov Produkte > Signieren bezogen werden.
-[^8]: SR 172.041.1
-[^9]: SR 221.411
-[^10]: SR 943.03
-[^11]: [AS 2011 4779, 2012 5433, 2016 4667 Anhang Ziff. II 11]
-[^12]: Die Änderungen können unter AS 2018 89 konsultiert werden.
+[^6]: Eingefügt durch Ziff. I der V vom 23. Aug. 2023, in Kraft seit 1. Okt 2023 (AS 2023 479).
+[^7]: SR 943.03
+[^8]: Das Programm oder die Programmbestandteile können beim Bundesamt für Justiz unter www.openegov.admin.ch > Open eGov Produkte > Signieren bezogen werden.
+[^9]: SR 172.041.1
+[^10]: SR 221.411
+[^11]: SR 943.03
+[^12]: [AS 2011 4779; 2012 5433; 2016 4667 Anhang Ziff. II 11]
+[^13]: Die Änderungen können unter AS 2018 89 konsultiert werden.
