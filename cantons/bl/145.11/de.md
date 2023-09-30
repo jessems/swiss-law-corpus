@@ -3,51 +3,60 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230748/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/237651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "pdf"
 ---
 
-1
-
 145.11
+
+1
 
 Dienstordnung
 der Sicherheitsdirektion *
-Vom 23. Oktober 1984 (Stand 1. Juli 2023)
+Vom 23. Oktober 1984 (Stand 1. Oktober 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 20171)
-über die Organisation des Regierungsrats und der Verwaltung des Kantons
-Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz BaselLandschaft, RVOG BL), *
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841), das Gesetz über die Organisation des Regierungsrats und der
+Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL) vom 28. September 20172), das
+Einführungsgesetz zur Schweizerischen Strafprozessordnung (EG StPO) vom
+12. März 20093) und das Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung (EG JStPO) vom 23. September 20104), *
 beschliesst:
 
 1 Allgemeine Bestimmungen
-§ 1
-Aufgaben
+§ 1*
+Aufgaben der Sicherheitsdirektion
 1
-In den Geschäftsbereich der Sicherheitsdirektion (kurz: Direktion) fallen namentlich: *
+In den Geschäftsbereich der Sicherheitsdirektion fallen namentlich:
 a.
-im Bereich des Justizwesens:
+Im Bereich des Justizwesens:
 1.
 juristische Vorbereitung der Gesetzgebung,
 2.
 Begutachtung der vom Regierungsrat zugewiesenen Rechtsfragen,
-2.bis * Vorbereitung von Beschwerdeentscheiden des Regierungsrats,
 3.
+Vorbereitung von Beschwerdeentscheiden des Regierungsrats,
+4.
 Massnahmen staatsrechtlicher Natur im Verkehr mit anderen Kantonen, dem Bund oder dem Ausland,
-4. * Aufsicht über das Erbschafts-, das Grundbuch-, das Betreibungsund Konkurswesen sowie die Handelsregisterführung;
-4bis. * Vorbereitung von Entscheiden betreffend Umwandlung, Aufhebung
+5.
+Aufsicht über das Erbschafts-, das Grundbuch-, das Betreibungsund Konkurswesen sowie die Handelsregisterführung;
+6.
+Vorbereitung von Entscheiden betreffend Umwandlung, Aufhebung
 und Löschung von Stiftungen unter kommunaler Aufsicht gemäss
 Art. 85, 86, 88 und 89 ZGB bzw. § 52 EG ZGB,
-5. * Aufsicht über die Kindes- und Erwachsenenschutzbehörden; Aufgaben der kantonalen Zentralbehörde für internationalen Kindes- und
+7.
+Aufsicht über die Kindes- und Erwachsenenschutzbehörden; Aufgaben der kantonalen Zentralbehörde für internationalen Kindes- und
 Erwachsenenschutz,
-*
-6.
-die Strafverfolgung,
-7. * …
-8. * Bürgerrechtswesen,
-1) SGS 140
+1)
+2)
+3)
+4)
+
+SGS 100
+SGS 140
+SGS 250
+SGS 242
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -56,57 +65,63 @@ GS 28.710
 145.11
 
 2
+8.
+9.
+10.
+11.
+12.
+13.
+b.
 
-b. *
+c.
 
-c. *
-
-9. * …
-10. * Zivilstandswesen,
-11. * Integrationsfragen,
-12. * Kindesschutz- und Familienfragen,
-13. * Entbindungen vom Amtsgeheimnis für Dienststellenleitungen und
+die Strafverfolgung,
+Bürgerrechtswesen,
+Zivilstandswesen,
+Integrationsfragen,
+Kindesschutz- und Familienfragen,
+Entbindungen vom Amtsgeheimnis für Dienststellenleitungen und
 Mitarbeitende der Sicherheitsdirektion.
-im Bereich öffentliche Sicherheit:
+Im Bereich öffentliche Sicherheit:
 1.
 Sicherheits-, Kriminal- und Verkehrspolizei,
-*
 2.
-…
-3.
 Motorfahrzeugkontrolle,
-4.
+3.
 kantonale Koordinationsstelle Strafregister,
-5.
+4.
 Straf- und Massnahmenvollzug sowie Bewährungshilfe,
-6.
+5.
 Gefängniswesen,
-7. * …
-8.
+6.
 Opferhilfe,
-9.
+7.
 Frauenhaus,
-10. Klärung und Regelung der Anwesenheitsberechtigung von ausländischen Personen,
-11. Ausweisschriften für Schweizerbürgerinnen und -bürger (Pässe und
+8.
+Klärung und Regelung der Anwesenheitsberechtigung von ausländischen Personen,
+9.
+Ausweisschriften für Schweizerbürgerinnen und -bürger (Pässe und
 Identitätskarten),
-12. Bewilligungen, Vollzug und Aufsicht im Bereich des Reisendengewerbes,
-13. Bewilligungen, Vollzug und Aufsicht im Bereich des Gastgewerbes
+10. Bewilligungen, Vollzug und Aufsicht im Bereich des Reisendengewerbes,
+11. Bewilligungen, Vollzug und Aufsicht im Bereich des Gastgewerbes
 und des Alkoholverkaufs,
-*
-14. Bewilligungen, Vollzug und Aufsicht im Bereich des Sammlungswesens, der Kleinspiele (Kleinlotterien, lokale Sportwetten, kleine Pokerturniere, kleine Geschicklichkeitsspiele), Vollzug und Aufsicht der
+12. Bewilligungen, Vollzug und Aufsicht im Bereich des Sammlungswesens, der Kleinspiele (Kleinlotterien, lokale Sportwetten, kleine Pokerturniere, kleine Geschicklichkeitsspiele), Vollzug und Aufsicht der
 Kleinspiele an Unterhaltungsanlässen (Tombola, Lottospiele), sowie
 Erhebung von Abgaben auf Geschicklichkeitsspielautomaten;
-15. Aufsicht über das Filmwesen,
-16. * Verwaltung des Swisslos-Fonds,
-17. * Vollzug zivil- und verwaltungsrechtlicher Entscheide,
-18. * Bedrohungsmanagement.
-im Bereich des Militärwesens und des Bevölkerungsschutzes:
+13. Aufsicht über das Filmwesen,
+14. Verwaltung des Swisslos-Fonds,
+15. Vollzug zivil- und verwaltungsrechtlicher Entscheide,
+16. Bedrohungsmanagement.
+Im Bereich des Militärwesens und des Bevölkerungsschutzes:
 1.
 Vollzug der Militärgesetzgebung und der Verfügungen des Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS),
 2.
 Vollzug des Gesetzes über Beiträge an Schiessanlagen,
 3.
 Vollzug der Vorschriften über den Wehrpflichtersatz,
+4.
+Aufsicht über das Schiesswesen ausser Dienst und Ernennung der
+kantonalen Schiesskommission,
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -115,37 +130,18 @@ GS 28.710
 145.11
 
 3
-4.
-5. *
-6. *
-7. *
-8.
+5.
+6.
+7.
 
-Aufsicht über das Schiesswesen ausser Dienst und Ernennung der
-kantonalen Schiesskommission,
 Vollzug der Militärgesetzgebung,
 Vollzug der Gesetzgebung über den Bevölkerungsschutz, den Zivilschutz, den Kulturgüterschutz und der wirtschaftlichen Landesversorgung,
-…
 Sicherstellung der Einsatzbereitschaft der Schadenplatzkommandos.
 
-§ 2
+§ 2*
 Dienststellen
 1
-Die Gliederung der Direktion in Dienststellen richtet sich nach § 10 der Verordnung vom 19. Dezember 20172) zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft. *
-a. * …
-b. * …
-c. * …
-d. * …
-e. * …
-f. * …
-g. * …
-h. * …
-i. * …
-k. * …
-2
-…*
-3
-... *
+Die Gliederung der Direktion in Dienststellen richtet sich nach § 10 der Verordnung vom 19. Dezember 20175) zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft.
 § 2a *
 
 …
@@ -164,20 +160,10 @@ Geschäftsleitung
 Die Geschäftsleitung setzt sich aus folgenden Mitgliedern zusammen: *
 a. * der Direktionsvorsteherin oder dem Direktionsvorsteher;
 b. * der Generalsekretärin oder dem Generalsekretär;
-2) SGS 140.11
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-4
-
-145.11
-
-c. *
-
-4 Dienststellenleiterinnen oder Dienststellenleitern, die von der Direktionsvorsteherin oder vom Direktionsvorsteher bestimmt werden;
-d. * der Leiterin oder dem Leiter Kommunikation.
+c. * 4 Dienststellenleiterinnen oder Dienststellenleitern, die von der Direktionsvorsteherin oder vom Direktionsvorsteher bestimmt werden;
+*
+d.
+der Leiterin oder dem Leiter Kommunikation.
 Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen
 zur Teilnahme an den Sitzungen der Geschäftsleitung einladen.
 2
@@ -194,22 +180,33 @@ Die Sitzungen der Geschäftsleitung finden in der Regel 14-täglich statt.
 2
 Es wird eine Aktennotiz über den Inhalt und die Ergebnisse der Sitzungen
 verfasst.
-3
+5) SGS 140.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+4
+
+145.11
+
 Das Generalsekretariat stellt die Aktennotiz allen Dienststellenleiterinnen und
 Dienststellenleitern zur Information zu.
+3
+
 § 4
 Befugnisse der Dienststellen
 1
 Die Befugnis der Dienststellen, Verfügungen zu erlassen, richtet sich nach
 der Gesetzgebung und den Vorschriften dieser Verordnung (§ 20 Abs. 4
-RVOG BL3)). *
+RVOG BL6)). *
 2
 Die Befugnis der Abteilungen und Ressorts, Verfügungen zu erlassen, richtet
 sich nach der Gesetzgebung. Soweit ihre Abteilungen und Ressorts von der
 Dienststelle mit der selbständigen Erledigung von Aufgaben beauftragt sind,
 erlassen und unterzeichnen sie die Verfügungen im Namen der Dienststellen.
 3
-Die Dienststelle, welche die Verfügung erlassen hat, stellt die Rechtskraftbescheinigung gemäss § 30 Abs. 3 Bst. a der Verordnung vom 30. November 20044) zum Verwaltungsverfahrensgesetz Basel-Landschaft (Vo VwVG BL)
+Die Dienststelle, welche die Verfügung erlassen hat, stellt die Rechtskraftbescheinigung gemäss § 30 Abs. 3 Bst. a der Verordnung vom 30. November 20047) zum Verwaltungsverfahrensgesetz Basel-Landschaft (Vo VwVG BL)
 aus. *
 § 5*
 Dienststellenleiterinnen und Dienststellenleiter
@@ -220,8 +217,24 @@ Sie oder er kann die Unterschriftsberechtigung an Mitarbeitende delegieren,
 unter Vorbehalt von § 4 Abs. 2 2. Satz.
 3
 Sie oder er erlässt die Stellenbeschriebe für die Abteilungs- und Ressortleiterinnen und -leiter. *
-3) SGS 140
-4) SGS 175.11
+4
+Die Delegation der Unterschriftsberechtigung und die Stellenbeschriebe bedürfen der Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers. *
+§ 5bis *
+Pikettdienst
+1
+Zuständig für die schriftliche Anordnung von Pikettdienst für die Dienststellenleitungen ist die Vorsteherin oder der Vorsteher der Sicherheitsdirektion.
+2
+Zuständig für die schriftliche Anordnung von Pikettdienst für alle anderen
+Arbeitsverhältnisse ist die Dienststellenleiterin oder der Dienststellenleiter.
+3
+Die zuständige Person kann die Anordnungskompetenz delegieren.
+§ 5ter *
+
+Pikettdienst bei der Staatsanwaltschaft und Jugendanwaltschaft
+1
+Die Erste Staatsanwältin oder der Erste Staatsanwalt und die Leitende Jugendanwältin oder der Leitende Jugendanwalt können den Pikettdienst anordnen oder diese Kompetenz delegieren.
+6) SGS 140
+7) SGS 175.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -230,9 +243,6 @@ GS 28.710
 145.11
 
 5
-
-Die Delegation der Unterschriftsberechtigung und die Stellenbeschriebe bedürfen der Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers. *
-4
 
 § 5a *
 Direktionskonferenz
@@ -265,77 +275,97 @@ Die Dienststellenleiterin oder der Dienststellenleiter verfügt über die Entbin
 Generalsekretariat
 1
 Das Generalsekretariat ist in folgende Einheiten gegliedert:
-a. * …
-a.bis * Support:
+a.
+Support:
 1.
 Informatik;
 2.
-Finanzen;
-3.
 Sekretariat;
-ter *
-a.
-Controlling;
+b.
+Betriebswirtschaft:
+1.
+Finanzen;
+c.
+Human Resources (HR):
+1.
+Organisation;
+d.
+Digitalisierung;
+e.
+Familien, Integration und Dienste mit den Fachbereichen:
+1.
+Familien;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
 
-6
-
 145.11
 
-a.quater *
-Human Resources (HR):
-1.
-Organisation;
-a.quinquies *
-Ressort Digitalisierung;
-b.
-Familien, Integration und Dienste mit den Fachbereichen:
-1.
-Familien;
+6
+
+f.
+g.
+h.
+i.
+
 2.
 Integration;
-*
 3.
-…
-3.1 * …
-3.2 * …
-4. * Fundbüro und Verwertungsdienst;
-5. * Kindes- und Jugendschutz;
-6. * Passbüro;
-7. * Bewilligungen;
-c.
+Fundbüro und Verwertungsdienst;
+4.
+Passbüro;
+5.
+Kindes- und Jugendschutz;
+6.
+Bewilligungen;
 Kommunikation;
-d.
 Rechtsetzung;
-e. * …
-f. * Administrative Aufsicht Kindes- und Erwachsenenschutzbehörden
+Administrative Aufsicht Kindes- und Erwachsenenschutzbehörden
 (KESB) / Administrative Aufsicht Schuldbetreibung und Konkurs (SchK);
-g. * Swisslos-Fonds.
+Swisslos-Fonds.
+
 § 6b *
 Generalsekretariat, selbständige Aufgabenerledigung
 1
 Dem Generalsekretariat werden folgende Aufgaben der Sicherheitsdirektion
 zur selbständigen Erledigung übertragen:
-a. * …
-b.
+a.
 Familien, Integration und Dienste:
 1.
 Verfügungen des Fundbüros und des Verwertungsdienstes;
-2. * Verfügungen betreffend Staatshaftung;
-3. * Verfügungen betreffend Ausweisschriften für Schweizer Bürgerinnen und Bürger;
-4. * Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Kleinspiele
+2.
+Verfügungen betreffend Staatshaftung;
+3.
+Verfügungen betreffend Ausweisschriften für Schweizer Bürgerinnen und Bürger;
+4.
+Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Kleinspiele
 (Kleinlotterien, lokale Sportwetten, kleine Pokerturniere), Kleinspiele
 an Unterhaltungsanlässen (Tombolas, Lottospiele), Geschicklichkeitskleinspiele, Reisendengewerbe, Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins
 Ausland, Konsumkreditvermittlungen und -vergaben, freiwillige
-Fahrnisversteigerung;
-*
-c.
+Fahrnisversteigerung.
+b.
 Administrative Aufsicht Kindes- und Erwachsenenschutzbehörden
 (KESB):
 1.
 Verfügungen betreffend Aufsicht.
+§ 6c *
+Amt für Justizvollzug
+1
+Das Amt für Justizvollzug ist in folgende Einheiten gegliedert:
+a.
+Straf- und Massnahmenvollzug;
+b.
+Bewährungshilfe;
+c.
+Gefängnisse;
+d.
+Opferhilfe;
+e.
+Interventionsstelle gegen häusliche Gewalt;
+f.
+Vollzugsbehörde Zivil- und Verwaltungsrecht;
+g.
+Massnahmenzentrum für junge Erwachsene Arxhof;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -343,35 +373,9 @@ GS 28.710
 145.11
 
 7
-§ 6c *
-Amt für Justizvollzug
-1
-Das Amt für Justizvollzug ist in folgende Einheiten gegliedert:
-a.
-Straf- und Massnahmenvollzug:
-1.
-Besondere Vollzugsformen;
-b.
-Bewährungshilfe:
-1.
-Bewährungshilfe Strafgesetzbuch;
-2.
-Sozialdienst Gefängnisse;
-3.
-Beratungsstelle bei Wegweisung;
-c.
-Gefängnisse;
-d. * Opferhilfe:
-1. * …
-2. * …
-bis *
-d . Interventionsstelle gegen häusliche Gewalt;
-e.
-Vollzugsbehörde Zivil- und Verwaltungsrecht;
-*
-f.
-…
-g. * Massnahmenzentrum für junge Erwachsene Arxhof.
+h.
+
+Stabsdienst.
 
 § 6d *
 Amt für Justizvollzug, selbständige Aufgabenerledigung
@@ -405,14 +409,6 @@ Verfügungen betreffend Vollzug zivil- und verwaltungsrechtlicher Entscheide.
 1
 Das Amt für Militär und Bevölkerungsschutz ist in folgende Einheiten gegliedert:
 a. * Ausbildung;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-8
-
-145.11
-
 b. * Operationen;
 c. * Stab.
 2
@@ -435,51 +431,56 @@ Anerkennung der Schiessvereine, die Betriebsbewilligung für Schiessanlagen, die
 g.
 die Leitung der Planung, Umsetzung, Koordination und Steuerung der
 Belange des Bevölkerungsschutzes;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+8
+
+145.11
+
 h.
+
 die Leitung und Sicherstellung der Einsatzbereitschaft des Kantonalen
 Krisenstabs;
-i.
 die Sicherstellung der Einsatzbereitschaft der Schadenplatzkommandantinnen und Schadenplatzkommandanten sowie der Schadenplatzkommandos;
-j.
 die Leitung und Sicherstellung der Einsatzbereitschaft der kantonalen
 Einsatzorganisationen;
-k.
 die Sicherstellung der Einsatzbereitschaft der kantonalen spezifischen
 Stützpunktfeuerwehren für A-, B-, C-Ereignisse, Verunreinigungen auf
 Oberflächengewässer sowie der Rheinrettung;
-l.
 die Ausbildung, das Training und die Prüfung von Führungsstäben, Formationen und Fachpersonen in den zugewiesenen Bereichen;
-m. den Vollzug der eidgenössischen und kantonalen Gesetze des Zivilschutzes sowie in den zugewiesenen Bereichen;
-n.
+den Vollzug der eidgenössischen und kantonalen Gesetze des Zivilschutzes sowie in den zugewiesenen Bereichen;
 die Koordination der Massnahmen in den zugewiesenen Bereichen mit
 dem Bund, den benachbarten Kantonen, den Gemeinden, der Armee,
 dem benachbarten Ausland und Privaten;
-o.
 die Sicherstellung des kantonalen Delegierten der Wirtschaftlichen
 Landesversorgung.
+
+i.
+j.
+k.
+l.
+m.
+n.
+o.
+
 § 10b * Zusammenarbeit mit anderen Dienststellen
 1
 Die Dienststellen der kantonalen Verwaltung erteilen dem Amt für Militär und
 Bevölkerungsschutz
 alle
-erforderlichen Auskünfte
+erforderlichen
+Auskünfte
 in
 Bezug
 auf
 Grossereignisse, Katastrophen, Notlagen, schwere Mangellagen und Krisen
 und stellen ihm die nötigen Unterlagen zur Verfügung.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-9
-
-§ 10c * Leitung Kantonaler Krisenstab
+§ 10c * Leitung Kantonaler Führungsstab *
 1
 Der Leiter oder die Leiterin des Amts für Militär und Bevölkerungsschutz leitet
-den Kantonalen Krisenstab (KKS).
+den Kantonalen Führungsstab. *
 § 10d * Kreiskommandant oder Kreiskommandantin
 1
 Der Kreiskommandant oder die Kreiskommandantin muss einen Offiziersgrad
@@ -488,101 +489,99 @@ der Armee bekleiden.
 
 …
 
-§ 12
-Zivilrechtsverwaltung, Aufgaben *
+§ 12 *
+Zivilrechtsverwaltung, Aufgaben
 1
-Der Aufgabenbereich der Zivilrechtsverwaltung umfasst namentlich: *
-a. * Grundbuchführung;
-b. * Handelsregisterführung;
-c. * Betreibungs- und Konkurswesen;
-d. * Verschreibungsprotokoll für die Viehverpfändung;
-e. * Eigentumsvorbehaltsregister;
-f. * öffentliche Grundstücksversteigerungen;
-g. * Zivilstandswesen;
-h. * Erbschaftswesen;
-i. * …
-j. * Adoptionen und Namensänderungen;
-k. * Aktuariat der Notariatskommission;
-l. * Führung des Schiffsregisters;
-m. * Aufbewahrung von Vorsorgeaufträgen.
-2
-…*
-3
-…*
-4
-…*
-§ 12a * Zivilrechtsverwaltung, Organisation *
-1
-Die Zivilrechtsverwaltung gliedert sich wie folgt: *
-a. * Leitung;
-1. * …
-2. * …
-3. * …
-4. * …
-5. * …
-6. * …
+Der Aufgabenbereich der Zivilrechtsverwaltung umfasst namentlich:
+a.
+Grundbuchführung;
+b.
+Handelsregisterführung;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
 
 145.11
 
-10
+9
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
+k.
+l.
 
-b. *
-c. *
-d. *
-e. *
-f. *
-g. *
-h. *
-i. *
-j. *
+Betreibungs- und Konkurswesen;
+Verschreibungsprotokoll für die Viehverpfändung;
+Eigentumsvorbehaltsregister;
+öffentliche Grundstücksversteigerungen;
+Zivilstandswesen;
+Erbschaftswesen;
+Adoptionen und Namensänderungen;
+Aktuariat der Notariatskommission;
+Führung des Schiffsregisters;
+Aufbewahrung von Vorsorgeaufträgen.
 
-7. * …
-8. * …
-9. * …
-…
+§ 12a * Zivilrechtsverwaltung, Organisation *
+1
+Die Zivilrechtsverwaltung gliedert sich wie folgt:
+a.
+Leitung;
+b.
 Abteilung Finanz und Administration, umfassend die Ressorts Finanzen,
 Namensänderungen, Adoptionen, Support- und Infrastrukturdienste;
+c.
 Grundbuchamt;
+d.
 Handelsregisteramt;
+e.
 Zivilstandsamt;
+f.
 Erbschaftsamt;
-…
+g.
 Abteilung Recht und Aufsicht, umfassend den Rechtsdienst der Dienststelle und die kantonale Aufsicht im Zivilstandswesen;
+h.
 Hauptabteilung Betreibungs- und Konkursamt, umfassend die Abteilung
 Betreibungen und die Abteilung Konkurse.
-
 § 12b * Zivilrechtsverwaltung, selbständige Aufgabenerledigung *
 1
 Der Zivilrechtsverwaltung werden folgende Aufgaben der Sicherheitsdirektion
-zur selbständigen Erledigung übertragen: *
-1. * Prüfung von Bewilligungen betreffend das bäuerliche Bodenrecht und
+zur selbständigen Erledigung übertragen:
+1.
+Prüfung von Bewilligungen betreffend das bäuerliche Bodenrecht und
 Verfügung über den allfälligen Beschwerdeverzicht;
-2. * Prüfung von Bewilligungen betreffend Grundstückserwerb durch Personen im Ausland und Verfügung über den allfälligen Beschwerdeverzicht;
-3. * Verfügungen im Bereich des Adoptionswesens;
-4. * Auskunftsersuchen von adoptierten Personen;
-5. * Verfügungen im Bereich von Namensänderungsverfahren;
-6. * …
-7. * …
-8. * Verfügungen und Entscheide im Bereich des Zivilstandswesens, die gemäss Bundesrecht und kantonalem Recht in die Zuständigkeit der Aufsichtsbehörde fallen;
-9. * Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss
-Art. 576 sowie 587 Abs. 2 ZGB5);
-*
-10. Verfügungen betreffend die Führung des Handelsregisters;
-11. * von Amtes wegen zu erhebende Klagen auf Ungültigkeit der Ehe und der
-eingetragenen Partnerschaft.
-
-5) SR 210
-
+2.
+Prüfung von Bewilligungen betreffend Grundstückserwerb durch Personen im Ausland und Verfügung über den allfälligen Beschwerdeverzicht;
+3.
+Verfügungen im Bereich des Adoptionswesens;
+4.
+Auskunftsersuchen von adoptierten Personen;
+5.
+Verfügungen im Bereich von Namensänderungsverfahren;
+6.
+Verfügungen und Entscheide im Bereich des Zivilstandswesens, die gemäss Bundesrecht und kantonalem Recht in die Zuständigkeit der Aufsichtsbehörde fallen;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
 
-11
+10
 
 145.11
+
+7.
+
+Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss
+Art. 576 sowie 587 Abs. 2 ZGB8);
+Verfügungen betreffend die Führung des Handelsregisters;
+von Amtes wegen zu erhebende Klagen auf Ungültigkeit der Ehe und der
+eingetragenen Partnerschaft.
+
+8.
+9.
 
 § 13 *
 Amt für Migration und Bürgerrecht *
@@ -590,16 +589,22 @@ Amt für Migration und Bürgerrecht *
 Das Amt für Migration und Bürgerrecht hat folgende Aufgaben: *
 a. * Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen;
 b. * Vollzug der strafrechtlichen Landesverweisung gemäss den Art. 66a–66d
-des Schweizerischen Strafgesetzbuchs6);
+des Schweizerischen Strafgesetzbuchs9);
 c. * Vollzug der Bürgerrechtsgesetzgebung.
 2
 Es umfasst folgende Abteilungen:
-a. * Asyl und Rückkehr;
-b. * Einreise/Aufenthalt EU/EFTA-Staatsangehörige;
-c. * Einreise/Aufenthalt Drittstaatsangehörige;
-d. * Bürgerrecht;
-e. * Massnahmen und Recht;
-f. * Geschäftsführung/Ressourcen.
+a.
+Asyl und Rückkehr;
+b.
+Einreise und Aufenthalt;
+c.
+Bürgerrecht;
+d.
+Massnahmen und Recht;
+e.
+Zentrale Dienste;
+f.
+Stab.
 § 13a *
 
 Amt für Migration und Bürgerrecht, selbständige Aufgabenerledigung
@@ -616,6 +621,18 @@ Jugendanwaltschaft
 Die Jugendanwaltschaft hat die Aufgaben und Befugnisse, die ihr die Gesetzgebung im Bereich der Jugendstrafrechtspflege überträgt.
 2
 Sie besteht aus der leitenden Jugendanwältin oder dem leitenden Jugendanwalt, den Jugendanwältinnen und Jugendanwälten, den Untersuchungsbeauftragten, den Sozialarbeiterinnen und Sozialarbeitern und dem Sekretariat. *
+
+8) SR 210
+9) SR 311.0
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+11
+
 § 15 *
 Polizei Basel-Landschaft
 1
@@ -625,22 +642,16 @@ der Polizei- und Strafprozessgesetzgebung.
 Die Polizei Basel-Landschaft gliedert sich wie folgt:
 a.
 Leitung (Polizeikommandantin oder Polizeikommandant),
-b. * …
-c. * Sicherheitspolizei,
-d. * Kriminalpolizei,
-6) SR 311.0
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-12
-
-e. * Verkehrspolizei,
-f. * Planung und Einsatz,
-g. * Kommandobereiche.
+b.
+Sicherheitspolizei,
+c.
+Kriminalpolizei,
+d.
+Verkehrspolizei,
+e.
+Planung und Einsatz,
+f.
+Kommandobereiche.
 3
 Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet seine Stellvertreterin oder seinen Stellvertreter.
 § 16 *
@@ -680,7 +691,16 @@ die Mitwirkung bei der Ausarbeitung von Rechtserlassen;
 c.
 die Ausarbeitung von juristischen Gutachten und Mitberichten zu Handen
 des Landrates, des Regierungsrats und der Direktionen;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+12
 d.
+
 die Ausarbeitung von Rechtsschriften an das Kantonsgericht und an die
 Bundesbehörden in verfassungs- und verwaltungsrechtlichen Verfahren
 sowie die Vertretung des Regierungsrats und des Landrats vor dem
@@ -688,18 +708,9 @@ Kantonsgericht in solchen Verfahren, soweit diese Aufgaben nicht von
 der sachlich zuständigen Dienststelle oder Direktion wahrgenommen werden.
 2
 Der Landrat, der Regierungsrat und die Direktionsvorsteherin oder der Direktionsvorsteher können dem Rechtsdienst von Regierungsrat und Landrat weitere Aufgaben rechtlicher Natur übertragen. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-13
-
+3
 Die Sekretariatsarbeiten für den Rechtsdienst von Regierungsrat und Landrat
 besorgt das Sekretariat des Generalsekretariats der Sicherheitsdirektion. *
-3
-
 § 19 *
 
 …
@@ -707,8 +718,11 @@ besorgt das Sekretariat des Generalsekretariats der Sicherheitsdirektion. *
 § 19a * Aufgaben der Staatsanwaltschaft
 1
 Die Aufgaben der Staatsanwaltschaft richten sich nach der Schweizerischen
-Strafprozessordnung7) sowie dem Einführungsgesetz zur Schweizerischen
-Strafprozessordnung8).
+Strafprozessordnung10) sowie dem Einführungsgesetz zur Schweizerischen
+Strafprozessordnung11).
+2
+Die Staatsanwaltschaft führt die Kantonale Koordinationsstelle Strafregister
+(KOST) gemäss Art. 4 Abs. 1 Strafregistergesetz12). *
 § 19b * Administrative Zuordnung sowie Leitung
 1
 Die Staatsanwaltschaft ist administrativ und organisatorisch der Sicherheitsdirektion zugeordnet.
@@ -726,24 +740,12 @@ Die Staatsanwaltschaft gliedert sich wie folgt:
 a.
 Leitung,
 b.
-Allgemeine Hauptabteilung I (inklusive passive Rechtshilfe für die gesamte Staatsanwaltschaft),
+Hauptabteilung Allgemeine Delikte,
 c.
-Allgemeine Hauptabteilung II,
-d.
-Allgemeine Hauptabteilung III,
-e.
-Hauptabteilung Betäubungsmitteldelikte und Organisierte Kriminalität,
-f.
-Hauptabteilung Wirtschaftskriminalität,
-g.
-Hauptabteilung Strafbefehle.
-§ 19e * Geschäftsleitung
-1
-Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich
-nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung 9).
-7) SR 312.0
-8) SGS 250
-9) SGS 250
+Hauptabteilung Besondere Delikte,
+10) SR 312.0
+11) SGS 250
+12) SR 330
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -751,76 +753,34 @@ GS 28.710
 
 145.11
 
-14
+13
+d.
+e.
+f.
 
+Hauptabteilung Wirtschaftskriminalität,
+Hauptabteilung Strafbefehle,
+Zentrale Dienste.
+
+§ 19e * Geschäftsleitung
+1
+Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich
+nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung13).
+2
 Die Geschäftsleitung wird von der Ersten Staatsanwältin oder dem Ersten
 Staatsanwalt geleitet.
-2
-
 § 19f
 
 …
 
-§ 19g * Sachliche Zuständigkeit
-1
-Die Allgemeinen Hauptabteilungen sind für alle Delikte des Schweizerischen
-Strafgesetzbuchs10), des Nebenstrafrechts des Bundes sowie gemäss den
-kantonalen Gesetzen zuständig.
-2
-Die Hauptabteilung Betäubungsmitteldelikte und Organisierte Kriminalität ist,
-unter Vorbehalt der Zuständigkeit der Bundesorgane, zuständig für:
-a.
-die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz11);
-b.
-die Verfolgung von Straftaten, die von einer Personenmehrheit ausgehen,
-deren Organisationsgrad jener einer blossen Bande deutlich übersteigt
-und nicht gleichzeitig der Wirtschaftskriminalität zugeordnet werden können;
-c. * Verfahren, in denen eine verdeckte Ermittlung angeordnet wird;
-d. * die Verfolgung von Cyber-Kriminalität aus der gesamten Straf- und
-Nebengesetzgebung gemäss Weisung der Ersten Staatsanwältin oder
-des Ersten Staatsanwalts.
-3
-Die Hauptabteilung Wirtschaftskriminalität ist zuständig für die Verfolgung von
-Verbrechen und Vergehen, die auf dem Gebiet des kaufmännischen Verkehrs
-begangen worden sind, und
-a.
-denen umfangreiche, komplizierte oder schwerwiegende Vorgänge zugrunde liegen oder
-b.
-deren Untersuchung besondere wirtschaftliche oder buchhalterische
-Kenntnisse erfordert.
-4
-Die Hauptabteilung Strafbefehle ist zuständig für die Verfolgung beziehungsweise Beurteilung von:
-a.
-richterlichen Verboten,
-b.
-sämtlichen Straftaten aus dem Bereich der Strassenverkehrsgesetzgebung,
-c.
-Übertretungen und
-d.
-Vergehen, sofern:
-1.
-sie mit wenig Untersuchungshandlungen verbunden sind und
-2.
-voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Art. 201–205 der Schweizerischen Strafprozessordnung12)) erforderlich sind und
-10) SR 311.0
-11) SR 812.121
-12) SR 312.0
+§ 19g *
 
-* Änderungstabellen am Schluss des Erlasses
+…
 
-GS 28.710
+§ 19h *
 
-145.11
+…
 
-15
-3.
-
-voraussichtlich mittels Strafbefehl, Nichtanhandnahmeverfügung
-oder Einstellungsverfügung erledigt werden können.
-
-§ 19h * Abweichende sachliche Zuständigkeiten
-1
-Die Erste Staatsanwältin oder der Erste Staatsanwalt kann jederzeit Strafverfahren abweichend von der in dieser Verordnung festgelegten Zuständigkeit einer Hauptabteilung oder einer bestimmten Staatsanwältin oder einem bestimmten Staatsanwalt zuweisen oder zur eigenen Bearbeitung an sich ziehen.
 § 19i *
 
 …
@@ -834,19 +794,20 @@ Die Erste Staatsanwältin oder der Erste Staatsanwalt kann jederzeit Strafverfah
 Änderungen bisherigen Rechts
 1
 Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung
-vom 19. September 197813) wird wie folgt geändert: ...14)
+vom 19. September 197814) wird wie folgt geändert: ...15)
 2
 Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom
-10. Dezember 197415) wird wie folgt geändert: ...16)
+10. Dezember 197416) wird wie folgt geändert: ...17)
 § 22
 Inkrafttreten
 1
 Diese Ordnung tritt am 1. November 1984 in Kraft.
 
-13) GS 26.779
-14) GS 28.717
-15) GS 25.671
-16) GS 28.717
+13) SGS 250
+14) GS 26.779
+15) GS 28.717
+16) GS 25.671
+17) GS 28.717
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -854,7 +815,7 @@ GS 28.710
 
 145.11
 
-16
+14
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -907,86 +868,6 @@ aufgehoben
 
 GS 29.188
 
-13.12.1988
-
-01.01.1989
-
-§ 2 Abs. 2
-
-geändert
-
-GS 29.794
-
-13.08.1991
-
-01.01.1992
-
-§ 1 Abs. 1, lit. a., 9.
-
-eingefügt
-
-GS 30.639
-
-26.01.1999
-
-01.02.1999
-
-§ 1 Abs. 1, lit. a., 4.
-
-geändert
-
-GS 33.584
-
-26.01.1999
-
-01.02.1999
-
-§ 1 Abs. 1, lit. a., 10.
-
-eingefügt
-
-GS 33.584
-
-17.12.2002
-
-01.01.2003
-
-§ 1 Abs. 1, lit. a., 8.
-
-geändert
-
-GS 34.760
-
-17.12.2002
-
-01.01.2003
-
-§ 1 Abs. 1, lit. b.
-
-geändert
-
-GS 34.760
-
-17.12.2002
-
-01.01.2003
-
-§ 1 Abs. 1, lit. c.
-
-geändert
-
-GS 34.760
-
-17.12.2002
-
-01.01.2003
-
-§ 2 Abs. 1
-
-geändert
-
-GS 34.760
-
 17.12.2002
 
 01.01.2003
@@ -1014,26 +895,6 @@ GS 34.760
 § 10
 
 totalrevidiert
-
-GS 34.760
-
-17.12.2002
-
-01.01.2003
-
-§ 12 Abs. 1, lit. f.
-
-geändert
-
-GS 34.760
-
-17.12.2002
-
-01.01.2003
-
-§ 12 Abs. 1, lit. g.
-
-eingefügt
 
 GS 34.760
 
@@ -1087,36 +948,6 @@ aufgehoben
 
 GS 34.760
 
-29.05.2007
-
-01.08.2007
-
-§ 1 Abs. 1, lit. a., 11.
-
-eingefügt
-
-GS 36.125
-
-23.10.2007
-
-01.10.2007
-
-§ 2 Abs. 1, lit. d.
-
-geändert
-
-GS 36.329
-
-23.10.2007
-
-01.10.2007
-
-§ 2 Abs. 3
-
-aufgehoben
-
-GS 36.329
-
 23.10.2007
 
 01.10.2007
@@ -1171,16 +1002,6 @@ GS 36.329
 
 01.10.2007
 
-§ 12 Abs. 4
-
-eingefügt
-
-GS 36.329
-
-23.10.2007
-
-01.10.2007
-
 § 12a
 
 eingefügt
@@ -1201,68 +1022,11 @@ GS 36.663
 
 01.07.2008
 
-§ 1 Abs. 1
-
-geändert
-
-GS 36.663
-
-27.05.2008
-
-01.07.2008
-
-§ 1 Abs. 1
-
-geändert
-
-GS 36.663
-
-27.05.2008
-
-01.07.2008
-
-§ 1 Abs. 1, lit. a., 12.
-
-eingefügt
-
-GS 36.663
-
-27.05.2008
-
-01.07.2008
-
-§ 1 Abs. 1, lit. c., 5.
-
-geändert
-
-GS 36.663
-
-27.05.2008
-
-01.07.2008
-
 § 4 Abs. 3
 
 eingefügt
 
 GS 36.663
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-17
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 27.05.2008
 
@@ -1273,46 +1037,6 @@ Publiziert mit
 totalrevidiert
 
 GS 36.663
-
-27.05.2008
-
-01.07.2008
-
-§ 12 Abs. 4, lit. a., 5.
-
-aufgehoben
-
-GS 36.663
-
-27.05.2008
-
-01.07.2008
-
-§ 12a Abs. 1
-
-geändert
-
-GS 36.663
-
-27.05.2008
-
-01.07.2008
-
-§ 12a Abs. 1
-
-geändert
-
-GS 36.663
-
-15.06.2010
-
-01.07.2010
-
-§ 1 Abs. 1, lit. b., 14.
-
-geändert
-
-GS 37.165
 
 08.11.2011
 
@@ -1334,81 +1058,11 @@ geändert
 
 GS 37.684
 
-17.01.2012
-
-01.01.2012
-
-§ 12 Abs. 4, lit. b., 2.
-
-aufgehoben
-
-GS 37.815
-
-17.01.2012
-
-01.01.2012
-
-§ 12a Abs. 1, lit. b.
-
-geändert
-
-GS 37.815
-
-04.12.2012
-
-01.01.2013
-
-§ 12 Abs. 4, lit. a., 3.
-
-geändert
-
-GS 37.1145
-
-04.12.2012
-
-01.01.2013
-
-§ 1 Abs. 1, lit. a., 5.
-
-geändert
-
-wg. GS 37.1145
-
-04.12.2012
-
-01.01.2013
-
-§ 12a Abs. 1, lit. a., 5.
-
-aufgehoben
-
-wg. GS 37.1145
-
-04.12.2012
-
-01.01.2013
-
-§ 12a Abs. 1, lit. a., 6.
-
-aufgehoben
-
-wg. GS 37.1145
-
 04.06.2013
 
 01.07.2013
 
 Ingress
-
-geändert
-
-GS 38.138
-
-04.06.2013
-
-01.07.2013
-
-§ 1 Abs. 1, lit. a., 6.
 
 geändert
 
@@ -1538,16 +1192,6 @@ GS 38.202
 
 01.01.2015
 
-§ 1 Abs. 1, lit. a., 6.
-
-geändert
-
-GS 2014.107
-
-28.10.2014
-
-01.01.2015
-
 § 2a Abs. 1, lit. a.
 
 geändert
@@ -1563,6 +1207,23 @@ GS 2014.107
 geändert
 
 GS 2014.107
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+15
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 28.10.2014
 
@@ -1668,193 +1329,6 @@ GS 2016.032
 
 01.01.2018
 
-§ 1 Abs. 1, lit. a., 2.bis
-
-eingefügt
-
-GS 2017.079
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-18
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. a., 4.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. a., 5.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. a., 6.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. a., 7.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. a., 9.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. a., 10.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. a., 11.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. b.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. b., 2.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. b., 7.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. b., 16.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. b., 17.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. b., 18.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. c., 5.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. c., 6.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 1 Abs. 1, lit. c., 7.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
 §6
 
 aufgehoben
@@ -1935,203 +1409,6 @@ GS 2017.079
 
 01.01.2018
 
-§ 12
-
-Titel geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1, lit. a.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1, lit. b.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1, lit. c.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1, lit. d.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1, lit. e.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1, lit. f.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1, lit. g.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1, lit. h.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1, lit. i.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1, lit. j.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1, lit. k.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1, lit. l.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 1, lit. m.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 2
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 3
-
-aufgehoben
-
-GS 2017.079
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-19
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-12.12.2017
-
-01.01.2018
-
-§ 12 Abs. 4
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
 § 12a
 
 Titel geändert
@@ -2142,329 +1419,9 @@ GS 2017.079
 
 01.01.2018
 
-§ 12a Abs. 1
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. a.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. a., 1.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. a., 2.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. a., 3.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. a., 4.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. a., 5.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. a., 6.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. a., 7.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. a., 8.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. a., 9.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. b.
-
-aufgehoben
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. c.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. d.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. e.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. f.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. g.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. h.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. i.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12a Abs. 1, lit. j.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
 § 12b
 
 Titel geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12b Abs. 1
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12b Abs. 1, lit. 1.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12b Abs. 1, lit. 2.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12b Abs. 1, lit. 3.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12b Abs. 1, lit. 4.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12b Abs. 1, lit. 5.
-
-geändert
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12b Abs. 1, lit. 6.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12b Abs. 1, lit. 7.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12b Abs. 1, lit. 8.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12b Abs. 1, lit. 9.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12b Abs. 1, lit. 10.
-
-eingefügt
-
-GS 2017.079
-
-12.12.2017
-
-01.01.2018
-
-§ 12b Abs. 1, lit. 11.
-
-eingefügt
 
 GS 2017.079
 
@@ -2528,143 +1485,6 @@ geändert
 
 GS 2017.086
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-20
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1
-
-geändert
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. a.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. b.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. c.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. d.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. e.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. f.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. g.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. h.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. i.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 1, lit. k.
-
-aufgehoben
-
-GS 2017.086
-
-19.12.2017
-
-01.01.2018
-
-§ 2 Abs. 2
-
-aufgehoben
-
-GS 2017.086
-
 19.12.2017
 
 01.01.2018
@@ -2695,246 +1515,6 @@ geändert
 
 GS 2017.086
 
-13.03.2018
-
-01.04.2018
-
-§ 15 Abs. 2, lit. b.
-
-geändert
-
-GS 2018.012
-
-13.03.2018
-
-01.04.2018
-
-§ 15 Abs. 2, lit. c.
-
-geändert
-
-GS 2018.012
-
-13.03.2018
-
-01.04.2018
-
-§ 15 Abs. 2, lit. d.
-
-geändert
-
-GS 2018.012
-
-13.03.2018
-
-01.04.2018
-
-§ 15 Abs. 2, lit. e.
-
-geändert
-
-GS 2018.012
-
-13.03.2018
-
-01.04.2018
-
-§ 15 Abs. 2, lit. f.
-
-geändert
-
-GS 2018.012
-
-13.03.2018
-
-01.04.2018
-
-§ 15 Abs. 2, lit. g.
-
-eingefügt
-
-GS 2018.012
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. a.
-
-aufgehoben
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. a.bis
-
-eingefügt
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. a.ter
-
-eingefügt
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. a.quater
-
-eingefügt
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. b., 3.
-
-aufgehoben
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. b., 3.1
-
-aufgehoben
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. b., 3.2
-
-aufgehoben
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. b., 4.
-
-eingefügt
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. b., 5.
-
-eingefügt
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. b., 6.
-
-eingefügt
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. b., 7.
-
-eingefügt
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. e.
-
-aufgehoben
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. f.
-
-geändert
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6a Abs. 1, lit. g.
-
-eingefügt
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6b Abs. 1, lit. a.
-
-aufgehoben
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6b Abs. 1, lit. b., 2.
-
-geändert
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6b Abs. 1, lit. b., 3.
-
-eingefügt
-
-GS 2018.024
-
-20.03.2018
-
-01.01.2019
-
-§ 6b Abs. 1, lit. b., 4.
-
-eingefügt
-
-GS 2018.024
-
 20.03.2018
 
 01.01.2019
@@ -2954,63 +1534,6 @@ GS 2018.024
 eingefügt
 
 GS 2018.024
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-21
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-05.06.2018
-
-01.01.2019
-
-§ 12 Abs. 1, lit. i.
-
-aufgehoben
-
-GS 2018.040
-
-05.06.2018
-
-01.01.2019
-
-§ 12a Abs. 1, lit. h.
-
-aufgehoben
-
-GS 2018.040
-
-05.06.2018
-
-01.01.2019
-
-§ 12b Abs. 1, lit. 6.
-
-aufgehoben
-
-GS 2018.040
-
-05.06.2018
-
-01.01.2019
-
-§ 12b Abs. 1, lit. 7.
-
-aufgehoben
-
-GS 2018.040
 
 05.06.2018
 
@@ -3066,66 +1589,6 @@ GS 2018.040
 
 01.01.2019
 
-§ 13 Abs. 2, lit. a.
-
-geändert
-
-GS 2018.040
-
-05.06.2018
-
-01.01.2019
-
-§ 13 Abs. 2, lit. b.
-
-geändert
-
-GS 2018.040
-
-05.06.2018
-
-01.01.2019
-
-§ 13 Abs. 2, lit. c.
-
-geändert
-
-GS 2018.040
-
-05.06.2018
-
-01.01.2019
-
-§ 13 Abs. 2, lit. d.
-
-eingefügt
-
-GS 2018.040
-
-05.06.2018
-
-01.01.2019
-
-§ 13 Abs. 2, lit. e.
-
-eingefügt
-
-GS 2018.040
-
-05.06.2018
-
-01.01.2019
-
-§ 13 Abs. 2, lit. f.
-
-eingefügt
-
-GS 2018.040
-
-05.06.2018
-
-01.01.2019
-
 § 13a
 
 eingefügt
@@ -3171,6 +1634,23 @@ GS 2018.075
 eingefügt
 
 GS 2018.075
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+16
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 27.11.2018
 
@@ -3296,108 +1776,11 @@ GS 2018.079
 
 01.01.2021
 
-§ 6c Abs. 1, lit. g.
-
-eingefügt
-
-GS 2020.014
-
-04.02.2020
-
-01.01.2021
-
 § 11
 
 aufgehoben
 
 GS 2020.014
-
-09.06.2020
-
-01.07.2020
-
-§ 6a Abs. 1, lit. f.
-
-geändert
-
-GS 2020.052
-
-09.06.2020
-
-01.07.2020
-
-§ 6b Abs. 1, lit. c.
-
-geändert
-
-GS 2020.052
-
-09.06.2020
-
-01.07.2020
-
-§ 6c Abs. 1, lit. d.
-
-geändert
-
-GS 2020.052
-
-09.06.2020
-
-01.07.2020
-
-§ 6c Abs. 1, lit. d., 1.
-
-aufgehoben
-
-GS 2020.052
-
-09.06.2020
-
-01.07.2020
-
-§ 6c Abs. 1, lit. d., 2.
-
-aufgehoben
-
-GS 2020.052
-
-09.06.2020
-
-01.07.2020
-
-§ 6c Abs. 1, lit. dbis.
-
-eingefügt
-
-GS 2020.052
-
-09.06.2020
-
-01.07.2020
-
-§ 6c Abs. 1, lit. f.
-
-aufgehoben
-
-GS 2020.052
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-22
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 09.06.2020
 
@@ -3419,56 +1802,6 @@ eingefügt
 
 GS 2020.052
 
-15.12.2020
-
-01.01.2021
-
-§ 1 Abs. 1, lit. b., 14.
-
-geändert
-
-GS 2020.119
-
-15.12.2020
-
-01.01.2021
-
-§ 6b Abs. 1, lit. b., 4.
-
-geändert
-
-GS 2020.119
-
-13.04.2021
-
-01.04.2022
-
-§ 1 Abs. 1, lit. a., 4bis.
-
-eingefügt
-
-GS 2021.039
-
-22.06.2021
-
-01.08.2021
-
-§ 1 Abs. 1, lit. a., 12.
-
-geändert
-
-GS 2021.054
-
-22.06.2021
-
-01.08.2021
-
-§ 1 Abs. 1, lit. a., 13.
-
-eingefügt
-
-GS 2021.054
-
 22.06.2021
 
 01.08.2021
@@ -3479,35 +1812,195 @@ eingefügt
 
 GS 2021.054
 
-22.06.2021
+15.08.2023
 
-01.08.2021
+01.10.2023
 
-§ 15 Abs. 2, lit. b.
-
-aufgehoben
-
-GS 2021.054
-
-22.06.2021
-
-01.08.2021
-
-§ 15 Abs. 2, lit. g.
+Ingress
 
 geändert
 
-GS 2021.054
+GS 2023.056
 
-27.06.2023
+15.08.2023
 
-01.07.2023
+01.10.2023
 
-§ 6a Abs. 1, lit. a.quinquies
+§1
+
+totalrevidiert
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§2
+
+totalrevidiert
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 5bis
 
 eingefügt
 
-GS 2023.049
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 5ter
+
+eingefügt
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 6a Abs. 1
+
+totalrevidiert
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 6b Abs. 1
+
+totalrevidiert
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 6c Abs. 1
+
+totalrevidiert
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 10c
+
+Titel geändert
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 10c Abs. 1
+
+geändert
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 12
+
+totalrevidiert
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 12a Abs. 1
+
+totalrevidiert
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 12b Abs. 1
+
+totalrevidiert
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 13 Abs. 2
+
+totalrevidiert
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 15 Abs. 2
+
+totalrevidiert
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 19a Abs. 2
+
+eingefügt
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 19d Abs. 1
+
+totalrevidiert
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 19g
+
+aufgehoben
+
+GS 2023.056
+
+15.08.2023
+
+01.10.2023
+
+§ 19h
+
+aufgehoben
+
+GS 2023.056
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3515,7 +2008,7 @@ GS 28.710
 
 145.11
 
-23
+17
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3568,542 +2061,35 @@ geändert
 
 GS 2017.086
 
-§ 1 Abs. 1
+Ingress
 
-27.05.2008
+15.08.2023
 
-01.07.2008
-
-geändert
-
-GS 36.663
-
-§ 1 Abs. 1
-
-27.05.2008
-
-01.07.2008
+01.10.2023
 
 geändert
 
-GS 36.663
+GS 2023.056
 
-§ 1 Abs. 1, lit. a., 2.bis
+§1
 
-12.12.2017
+15.08.2023
 
-01.01.2018
+01.10.2023
 
-eingefügt
+totalrevidiert
 
-GS 2017.079
+GS 2023.056
 
-§ 1 Abs. 1, lit. a., 4.
+§2
 
-26.01.1999
+15.08.2023
 
-01.02.1999
+01.10.2023
 
-geändert
+totalrevidiert
 
-GS 33.584
-
-§ 1 Abs. 1, lit. a., 4.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. a., 4bis.
-
-13.04.2021
-
-01.04.2022
-
-eingefügt
-
-GS 2021.039
-
-§ 1 Abs. 1, lit. a., 5.
-
-04.12.2012
-
-01.01.2013
-
-geändert
-
-wg. GS 37.1145
-
-§ 1 Abs. 1, lit. a., 5.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. a., 6.
-
-04.06.2013
-
-01.07.2013
-
-geändert
-
-GS 38.138
-
-§ 1 Abs. 1, lit. a., 6.
-
-28.10.2014
-
-01.01.2015
-
-geändert
-
-GS 2014.107
-
-§ 1 Abs. 1, lit. a., 6.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. a., 7.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. a., 8.
-
-17.12.2002
-
-01.01.2003
-
-geändert
-
-GS 34.760
-
-§ 1 Abs. 1, lit. a., 9.
-
-13.08.1991
-
-01.01.1992
-
-eingefügt
-
-GS 30.639
-
-§ 1 Abs. 1, lit. a., 9.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. a., 10.
-
-26.01.1999
-
-01.02.1999
-
-eingefügt
-
-GS 33.584
-
-§ 1 Abs. 1, lit. a., 10.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. a., 11.
-
-29.05.2007
-
-01.08.2007
-
-eingefügt
-
-GS 36.125
-
-§ 1 Abs. 1, lit. a., 11.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. a., 12.
-
-27.05.2008
-
-01.07.2008
-
-eingefügt
-
-GS 36.663
-
-§ 1 Abs. 1, lit. a., 12.
-
-22.06.2021
-
-01.08.2021
-
-geändert
-
-GS 2021.054
-
-§ 1 Abs. 1, lit. a., 13.
-
-22.06.2021
-
-01.08.2021
-
-eingefügt
-
-GS 2021.054
-
-§ 1 Abs. 1, lit. b.
-
-17.12.2002
-
-01.01.2003
-
-geändert
-
-GS 34.760
-
-§ 1 Abs. 1, lit. b.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. b., 2.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. b., 7.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. b., 14.
-
-15.06.2010
-
-01.07.2010
-
-geändert
-
-GS 37.165
-
-§ 1 Abs. 1, lit. b., 14.
-
-15.12.2020
-
-01.01.2021
-
-geändert
-
-GS 2020.119
-
-§ 1 Abs. 1, lit. b., 16.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. b., 17.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. b., 18.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. c.
-
-17.12.2002
-
-01.01.2003
-
-geändert
-
-GS 34.760
-
-§ 1 Abs. 1, lit. c., 5.
-
-27.05.2008
-
-01.07.2008
-
-geändert
-
-GS 36.663
-
-§ 1 Abs. 1, lit. c., 5.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-24
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 1 Abs. 1, lit. c., 6.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 1 Abs. 1, lit. c., 7.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 2 Abs. 1
-
-17.12.2002
-
-01.01.2003
-
-geändert
-
-GS 34.760
-
-§ 2 Abs. 1
-
-19.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. a.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. b.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. c.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. d.
-
-23.10.2007
-
-01.10.2007
-
-geändert
-
-GS 36.329
-
-§ 2 Abs. 1, lit. d.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. e.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. f.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. g.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. h.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. i.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 1, lit. k.
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 2
-
-13.12.1988
-
-01.01.1989
-
-geändert
-
-GS 29.794
-
-§ 2 Abs. 2
-
-19.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.086
-
-§ 2 Abs. 3
-
-23.10.2007
-
-01.10.2007
-
-aufgehoben
-
-GS 36.329
+GS 2023.056
 
 § 2a
 
@@ -4335,23 +2321,6 @@ eingefügt
 
 GS 36.663
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-25
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 §5
 
 17.12.2002
@@ -4382,6 +2351,26 @@ geändert
 
 GS 2014.107
 
+§ 5bis
+
+15.08.2023
+
+01.10.2023
+
+eingefügt
+
+GS 2023.056
+
+§ 5ter
+
+15.08.2023
+
+01.10.2023
+
+eingefügt
+
+GS 2023.056
+
 § 5a
 
 17.12.2002
@@ -4411,6 +2400,23 @@ GS 2018.075
 eingefügt
 
 GS 2018.075
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+18
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 5a Abs. 2, lit. b.
 
@@ -4482,165 +2488,15 @@ eingefügt
 
 GS 2017.079
 
-§ 6a Abs. 1, lit. a.
+§ 6a Abs. 1
 
-20.03.2018
+15.08.2023
 
-01.01.2019
+01.10.2023
 
-aufgehoben
+totalrevidiert
 
-GS 2018.024
-
-§ 6a Abs. 1, lit. a.bis
-
-20.03.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.024
-
-§ 6a Abs. 1, lit. a.ter
-
-20.03.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.024
-
-§ 6a Abs. 1, lit. a.quater
-
-20.03.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.024
-
-§ 6a Abs. 1, lit. a.quinquies
-
-27.06.2023
-
-01.07.2023
-
-eingefügt
-
-GS 2023.049
-
-§ 6a Abs. 1, lit. b., 3.
-
-20.03.2018
-
-01.01.2019
-
-aufgehoben
-
-GS 2018.024
-
-§ 6a Abs. 1, lit. b., 3.1
-
-20.03.2018
-
-01.01.2019
-
-aufgehoben
-
-GS 2018.024
-
-§ 6a Abs. 1, lit. b., 3.2
-
-20.03.2018
-
-01.01.2019
-
-aufgehoben
-
-GS 2018.024
-
-§ 6a Abs. 1, lit. b., 4.
-
-20.03.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.024
-
-§ 6a Abs. 1, lit. b., 5.
-
-20.03.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.024
-
-§ 6a Abs. 1, lit. b., 6.
-
-20.03.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.024
-
-§ 6a Abs. 1, lit. b., 7.
-
-20.03.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.024
-
-§ 6a Abs. 1, lit. e.
-
-20.03.2018
-
-01.01.2019
-
-aufgehoben
-
-GS 2018.024
-
-§ 6a Abs. 1, lit. f.
-
-20.03.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.024
-
-§ 6a Abs. 1, lit. f.
-
-09.06.2020
-
-01.07.2020
-
-geändert
-
-GS 2020.052
-
-§ 6a Abs. 1, lit. g.
-
-20.03.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.024
+GS 2023.056
 
 § 6b
 
@@ -4652,65 +2508,15 @@ eingefügt
 
 GS 2017.079
 
-§ 6b Abs. 1, lit. a.
+§ 6b Abs. 1
 
-20.03.2018
+15.08.2023
 
-01.01.2019
+01.10.2023
 
-aufgehoben
+totalrevidiert
 
-GS 2018.024
-
-§ 6b Abs. 1, lit. b., 2.
-
-20.03.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.024
-
-§ 6b Abs. 1, lit. b., 3.
-
-20.03.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.024
-
-§ 6b Abs. 1, lit. b., 4.
-
-20.03.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.024
-
-§ 6b Abs. 1, lit. b., 4.
-
-15.12.2020
-
-01.01.2021
-
-geändert
-
-GS 2020.119
-
-§ 6b Abs. 1, lit. c.
-
-09.06.2020
-
-01.07.2020
-
-geändert
-
-GS 2020.052
+GS 2023.056
 
 § 6c
 
@@ -4722,82 +2528,15 @@ eingefügt
 
 GS 2018.024
 
-§ 6c Abs. 1, lit. d.
+§ 6c Abs. 1
 
-09.06.2020
+15.08.2023
 
-01.07.2020
+01.10.2023
 
-geändert
+totalrevidiert
 
-GS 2020.052
-
-§ 6c Abs. 1, lit. d., 1.
-
-09.06.2020
-
-01.07.2020
-
-aufgehoben
-
-GS 2020.052
-
-§ 6c Abs. 1, lit. d., 2.
-
-09.06.2020
-
-01.07.2020
-
-aufgehoben
-
-GS 2020.052
-
-§ 6c Abs. 1, lit. dbis.
-
-09.06.2020
-
-01.07.2020
-
-eingefügt
-
-GS 2020.052
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-26
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 6c Abs. 1, lit. f.
-
-09.06.2020
-
-01.07.2020
-
-aufgehoben
-
-GS 2020.052
-
-§ 6c Abs. 1, lit. g.
-
-04.02.2020
-
-01.01.2021
-
-eingefügt
-
-GS 2020.014
+GS 2023.056
 
 § 6d
 
@@ -4919,6 +2658,26 @@ eingefügt
 
 GS 2017.079
 
+§ 10c
+
+15.08.2023
+
+01.10.2023
+
+Titel geändert
+
+GS 2023.056
+
+§ 10c Abs. 1
+
+15.08.2023
+
+01.10.2023
+
+geändert
+
+GS 2023.056
+
 § 10d
 
 12.12.2017
@@ -4981,270 +2740,13 @@ GS 2014.107
 
 § 12
 
-12.12.2017
+15.08.2023
 
-01.01.2018
+01.10.2023
 
-Titel geändert
+totalrevidiert
 
-GS 2017.079
-
-§ 12 Abs. 1
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12 Abs. 1, lit. a.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12 Abs. 1, lit. b.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12 Abs. 1, lit. c.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12 Abs. 1, lit. d.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12 Abs. 1, lit. e.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12 Abs. 1, lit. f.
-
-17.12.2002
-
-01.01.2003
-
-geändert
-
-GS 34.760
-
-§ 12 Abs. 1, lit. f.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12 Abs. 1, lit. g.
-
-17.12.2002
-
-01.01.2003
-
-eingefügt
-
-GS 34.760
-
-§ 12 Abs. 1, lit. g.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12 Abs. 1, lit. h.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12 Abs. 1, lit. i.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12 Abs. 1, lit. i.
-
-05.06.2018
-
-01.01.2019
-
-aufgehoben
-
-GS 2018.040
-
-§ 12 Abs. 1, lit. j.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12 Abs. 1, lit. k.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12 Abs. 1, lit. l.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12 Abs. 1, lit. m.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12 Abs. 2
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 12 Abs. 3
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 12 Abs. 4
-
-23.10.2007
-
-01.10.2007
-
-eingefügt
-
-GS 36.329
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-27
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 12 Abs. 4
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 12 Abs. 4, lit. a., 3.
-
-04.12.2012
-
-01.01.2013
-
-geändert
-
-GS 37.1145
-
-§ 12 Abs. 4, lit. a., 5.
-
-27.05.2008
-
-01.07.2008
-
-aufgehoben
-
-GS 36.663
-
-§ 12 Abs. 4, lit. b., 2.
-
-17.01.2012
-
-01.01.2012
-
-aufgehoben
-
-GS 37.815
+GS 2023.056
 
 § 12a
 
@@ -5268,263 +2770,13 @@ GS 2017.079
 
 § 12a Abs. 1
 
-27.05.2008
+15.08.2023
 
-01.07.2008
+01.10.2023
 
-geändert
+totalrevidiert
 
-GS 36.663
-
-§ 12a Abs. 1
-
-27.05.2008
-
-01.07.2008
-
-geändert
-
-GS 36.663
-
-§ 12a Abs. 1
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. a.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. a., 1.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. a., 2.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. a., 3.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. a., 4.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. a., 5.
-
-04.12.2012
-
-01.01.2013
-
-aufgehoben
-
-wg. GS 37.1145
-
-§ 12a Abs. 1, lit. a., 5.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. a., 6.
-
-04.12.2012
-
-01.01.2013
-
-aufgehoben
-
-wg. GS 37.1145
-
-§ 12a Abs. 1, lit. a., 6.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. a., 7.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. a., 8.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. a., 9.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. b.
-
-17.01.2012
-
-01.01.2012
-
-geändert
-
-GS 37.815
-
-§ 12a Abs. 1, lit. b.
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. c.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. d.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. e.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. f.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. g.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. h.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. h.
-
-05.06.2018
-
-01.01.2019
-
-aufgehoben
-
-GS 2018.040
-
-§ 12a Abs. 1, lit. i.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12a Abs. 1, lit. j.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
+GS 2023.056
 
 § 12b
 
@@ -5548,160 +2800,13 @@ GS 2017.079
 
 § 12b Abs. 1
 
-12.12.2017
+15.08.2023
 
-01.01.2018
+01.10.2023
 
-geändert
+totalrevidiert
 
-GS 2017.079
-
-§ 12b Abs. 1, lit. 1.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12b Abs. 1, lit. 2.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12b Abs. 1, lit. 3.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12b Abs. 1, lit. 4.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12b Abs. 1, lit. 5.
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017.079
-
-§ 12b Abs. 1, lit. 6.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-28
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 12b Abs. 1, lit. 6.
-
-05.06.2018
-
-01.01.2019
-
-aufgehoben
-
-GS 2018.040
-
-§ 12b Abs. 1, lit. 7.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12b Abs. 1, lit. 7.
-
-05.06.2018
-
-01.01.2019
-
-aufgehoben
-
-GS 2018.040
-
-§ 12b Abs. 1, lit. 8.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12b Abs. 1, lit. 9.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12b Abs. 1, lit. 10.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
-
-§ 12b Abs. 1, lit. 11.
-
-12.12.2017
-
-01.01.2018
-
-eingefügt
-
-GS 2017.079
+GS 2023.056
 
 § 13
 
@@ -5722,6 +2827,23 @@ GS 34.760
 Titel geändert
 
 GS 2018.040
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+19
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 13 Abs. 1
 
@@ -5773,65 +2895,15 @@ eingefügt
 
 GS 2018.040
 
-§ 13 Abs. 2, lit. a.
+§ 13 Abs. 2
 
-05.06.2018
+15.08.2023
 
-01.01.2019
+01.10.2023
 
-geändert
+totalrevidiert
 
-GS 2018.040
-
-§ 13 Abs. 2, lit. b.
-
-05.06.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.040
-
-§ 13 Abs. 2, lit. c.
-
-05.06.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.040
-
-§ 13 Abs. 2, lit. d.
-
-05.06.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.040
-
-§ 13 Abs. 2, lit. e.
-
-05.06.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.040
-
-§ 13 Abs. 2, lit. f.
-
-05.06.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.040
+GS 2023.056
 
 § 13a
 
@@ -5873,85 +2945,15 @@ totalrevidiert
 
 GS 38.138
 
-§ 15 Abs. 2, lit. b.
+§ 15 Abs. 2
 
-13.03.2018
+15.08.2023
 
-01.04.2018
+01.10.2023
 
-geändert
+totalrevidiert
 
-GS 2018.012
-
-§ 15 Abs. 2, lit. b.
-
-22.06.2021
-
-01.08.2021
-
-aufgehoben
-
-GS 2021.054
-
-§ 15 Abs. 2, lit. c.
-
-13.03.2018
-
-01.04.2018
-
-geändert
-
-GS 2018.012
-
-§ 15 Abs. 2, lit. d.
-
-13.03.2018
-
-01.04.2018
-
-geändert
-
-GS 2018.012
-
-§ 15 Abs. 2, lit. e.
-
-13.03.2018
-
-01.04.2018
-
-geändert
-
-GS 2018.012
-
-§ 15 Abs. 2, lit. f.
-
-13.03.2018
-
-01.04.2018
-
-geändert
-
-GS 2018.012
-
-§ 15 Abs. 2, lit. g.
-
-13.03.2018
-
-01.04.2018
-
-eingefügt
-
-GS 2018.012
-
-§ 15 Abs. 2, lit. g.
-
-22.06.2021
-
-01.08.2021
-
-geändert
-
-GS 2021.054
+GS 2023.056
 
 § 16
 
@@ -6043,22 +3045,15 @@ eingefügt
 
 GS 38.138
 
-* Änderungstabellen am Schluss des Erlasses
+§ 19a Abs. 2
 
-GS 28.710
+15.08.2023
 
-145.11
+01.10.2023
 
-29
-Element
+eingefügt
 
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
+GS 2023.056
 
 § 19b
 
@@ -6090,6 +3085,16 @@ totalrevidiert
 
 GS 38.202
 
+§ 19d Abs. 1
+
+15.08.2023
+
+01.10.2023
+
+totalrevidiert
+
+GS 2023.056
+
 § 19e
 
 04.06.2013
@@ -6109,6 +3114,16 @@ GS 38.138
 totalrevidiert
 
 GS 38.202
+
+§ 19g
+
+15.08.2023
+
+01.10.2023
+
+aufgehoben
+
+GS 2023.056
 
 § 19g Abs. 2, lit. c.
 
@@ -6139,6 +3154,16 @@ GS 2020.052
 totalrevidiert
 
 GS 38.202
+
+§ 19h
+
+15.08.2023
+
+01.10.2023
+
+aufgehoben
+
+GS 2023.056
 
 § 19i
 
