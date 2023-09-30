@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.91"
 title: "Verordnung über das Fundwesen und das Verwertungswesen"
 lang: "de"
-version: "2021-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/211.91/versions/3032/show_as_json"
+version: "2023-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/211.91/versions/3599/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3742"
 format: "lexwork"
 ---
@@ -15,36 +15,38 @@ Verordnung<br>über das Fundwesen und das Verwertungswesen \*
 
 (Vo FuV)
 
-Vom 17.07.2007 (Stand 01.07.2021)
+Vom 17.07.2007 (Stand 01.10.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 1984[^1], § 124 Absatz 2 des Gesetzes vom 16. November 2006[^2] über die Einführung des Zivilgesetzbuches (EG ZGB), § 2 Absatz 3 des Einführungsgesetzes vom 19. September 1996[^3] über Schuldbetreibung und Konkurs (EG SchKG) sowie § 33 Absatz 3 des Polizeigesetzes vom 28. November 1996[^4] (PolG), \*
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], das Gesetz über die Einführung des Zivilgesetzbuches (EG ZGB) vom 16. November 2006[^2], das Einführungsgesetz über Schuldbetreibung und Konkurs (EG SchKG) vom 19. September 1996[^3], das Polizeigesetz (PolG) vom 28. November 1996[^4] sowie das Gesetz über den Vollzug von Strafen und Massnahmen (StVG) vom 21. April 2005[^5], \*
 
 beschliesst:
 
 ###### § 1 Zuständigkeiten
 
-<sup>1</sup> Beim Generalsekretariat der Sicherheitsdirektion ist das Ressort Fundbüro und Verwertungsdienst zuständig für: \*
+<sup>1</sup> Beim Generalsekretariat der Sicherheitsdirektion ist der Fachbereich Fundbüro und Verwertungsdienst zuständig für: \*
 
 - a. die Verwahrung, Herausgabe und Verwertung von Fundsachen;
 - b. die Verwahrung und Verwertung von Fahrnis aus Pfändungs- und Konkursmassen im Auftrag der Betreibungs- und Konkursämter;
-- c. \* die Verwahrung und Verwertung von sichergestellten Sachen gemäss Polizeigesetz[^5] im Auftrag der Polizei Basel-Landschaft;
-- d. \* die Verwahrung und Verwertung von beschlagnahmten oder eingezogenen Gütern gemäss der Schweizerischen Strafprozessordnung im Auftrag der verfahrensleitenden Staatsanwaltschaft, Jugendanwaltschaft und Gerichte (kurz: Verfahrensleitung);
+- c. \* die Verwahrung und Verwertung von sichergestellten Sachen gemäss Polizeigesetz[^6] im Auftrag der Polizei Basel-Landschaft;
+- d. \* die Verwahrung, Verwaltung und Verwertung von beschlagnahmten oder eingezogenen Fahrnisgegenständen, Beteiligungen ohne Markt- resp. Börsenwert und Grundstücken gemäss der Schweizerischen Strafprozessordnung im Auftrag der verfahrensleitenden Staatsanwaltschaft, Jugendanwaltschaft und Gerichte (kurz: Verfahrensleitung);
 - e. die Vernichtung und Entsorgung nicht verwertbarer Güter.
 - f. \* die Verwahrung und Verwertung von Fahrnis für die zivil- und verwaltungsgerichtlichen Behörden sowie für die Behörde für den Vollzug zivil- und verwaltungsrechtlicher Entscheide;
 - g. \* die Verwertung von Fahrnis für die Direktionen und deren Dienststellen.
-- h. \* die Verwertung von Fahrnis im Auftrag ausserkantonaler staatlicher Stellen.
+- h. \* die Verwaltung und Verwertung von Fahrnis, Beteiligungen ohne Markt- resp. Börsenwert und Grundstücken im Auftrag ausserkantonaler staatlicher Stellen.
 
 <sup>2</sup> Die Volkswirtschafts- und Gesundheitsdirektion bezeichnet die Meldestelle für verlorene Tiere. \*
 
 ###### § 2 Gemeinsame Datenbank der beteiligten Behörden
 
-<sup>1</sup> Die Betreibungs- und Konkursämter erfassen die Fahrnis und die Polizei Basel-Landschaft die Fundsachen in einer gemeinsamen Datenbank, wenn sie diese dem Fundbüro oder Verwertungsdienst zur Aufbewahrung und Verwertung übergeben. \*
+<sup>1</sup> Die Direktionen und deren Dienststellen erfassen die Fundsachen in einer gemeinsamen Datenbank, wenn sie diese dem Fachbereich Fundbüro und Verwertungsdienst zur Aufbewahrung und Verwertung übergeben. \*
 
-<sup>2</sup> Die Polizei Basel-Landschaft und die Verfahrensleitung erfassen die sichergestellten und beschlagnahmten Güter in der gemeinsamen Datenbank, wenn sie diese im Untersuchungsverfahren der nachfolgenden Behörde oder dem Verwertungsdienst übergeben. \*
+<sup>2</sup> Die Direktionen und deren Dienststellen erfassen die sichergestellten und beschlagnahmten Güter in der gemeinsamen Datenbank, wenn sie diese im Untersuchungsverfahren der nachfolgenden Behörde oder dem Verwertungsdienst übergeben. \*
 
-<sup>3</sup> Die beteiligten Behörden sind befugt, die mit Verwahrung und Verwertung der Güter in Verbindung stehenden Personendaten bekannt zu geben.
+<sup>2<sup>bis</sup></sup> Der Fachbereich Fundbüro und Verwertungsdienst ist gesamtverantwortlich für den Informationsbestand der gemeinsamen Datenbank und die Einhaltung der Datenschutzbestimmungen. Er vergibt die Berechtigung zur Erfassung von Fundsachen, sichergestellten und beschlagnahmten Gütern in der gemeinsamen Datenbank an interne Dienststellen auf Anfrage. \*
+
+<sup>3</sup> Die beteiligten Behörden sind befugt, einander die mit Verwahrung und Verwertung der Güter in Verbindung stehenden Personendaten bekannt zu geben, soweit es für die Verwahrung und Verwertung erforderlich ist. \*
 
 <sup>4</sup> Fundbüro und Verwertungsdienst bearbeiten die Geschäftsfälle betreffend Verwahrung und Verwertung der übergebenen Güter in der gemeinsamen Datenbank.
 
@@ -71,7 +73,7 @@ beschliesst:
 
 <sup>4</sup> Gegenstände, die durch die berechtigten Personen trotz Aufforderung nicht abgeholt werden, können verwertet oder entsorgt werden.
 
-<sup>5</sup> Für die Verwertung von Fahrnis aus Pfändungs- und Konkursmassen sind die Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs[^6] anwendbar.
+<sup>5</sup> Für die Verwertung von Fahrnis aus Pfändungs- und Konkursmassen sind die Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs[^7] anwendbar.
 
 ###### § 4 Verbotene Rechtsgeschäfte
 
@@ -83,31 +85,40 @@ beschliesst:
 
 <sup>1</sup> Im Fundwesen hat die Eigentümerin oder der Eigentümer oder die Finderin oder der Finder bei Aushändigung der Fundsache an sie oder ihn folgende Gebühren zu entrichten:
 
-- a. \* ...
-- b. übrige Gegenstände: CHF 100;
+- a. \* Kleingegenstände von geringem Wert: kostenlos;
+- b. \* übrige Gegenstände: CHF 20–100.– je nach Aufwand für Lagerung und Bewirtschaftung;
 - c. Gegenstände mit mehr als 100 kg Gewicht oder mehr als 1 m³ Volumen oder mit aufwändiger Lagerung: Zeitaufwand nach Stundenansatz gemäss Absatz 4.
 
-<sup>2</sup> Für die Verwahrung von sichergestellten, beschlagnahmten und eingezogenen Gütern werden folgende Gebühren erhoben:
+<sup>2</sup> Für die Verwahrung von sichergestellten, beschlagnahmten oder eingezogenen Gütern werden folgende Gebühren erhoben: \*
 
 - a. Zeitaufwand nach Stundenansatz gemäss Absatz 4;
-- b. \* für Autos: gedeckter Abstellplatz CHF 100 pro Monat;
+- b. \* für Autos: gedeckter Abstellplatz CHF 150.– pro Monat;
+- b<sup>bis</sup>. \* für Motorräder: CHF 60.– pro Monat;
 - c. \* Lagerraum Kategorie A (Standardlagerraum, beheizt):
-  -  für Gegenstände bis 10 cm² : CHF 1.00 pro Monat
-  -  für Gegenstände bis 25 cm² : CHF 2.50 pro Monat
-  -  für Gegenstände bis 50 cm² : CHF 5.00 pro Monat
-- d. \* Lagerraum Kategorie B (Lagerhalle, unbeheizt): CHF 9.00 pro m² pro Monat.
+  -  für Gegenstände bis 100 cm³ (Grundfläche rund 10 cm²): CHF 1.– pro Monat;
+  -  für Gegenstände bis 600 cm³ (Grundfläche rund 25 cm²): CHF 2.50 pro Monat;
+  -  für Gegenstände bis 2500 cm³ (Grundfläche 50 cm²) CHF 5.– pro Monat;
+- d. \* Lagerraum Kategorie B (Lagerhalle, unbeheizt): CHF 15.– pro m³ pro Monat.
 
 <sup>2 <sup>bis</sup></sup> Angebrochene Monate sind tageweise zu verrechnen. \*
 
 <sup>2<sup>ter</sup></sup> Für die Verwahrung und Verwertung von Fahrnis aus Pfändungs- und Konkursmassen ist die Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs anwendbar. \*
 
-<sup>3</sup> Für die Verwertung und den Transport von sichergestellten, beschlagnahmten und eingezogenen Gütern wird eine Gebühr nach dem Zeitaufwand erhoben. Der Stundenansatz richtet sich nach Absatz 4. \*
+<sup>3</sup> Für die Verwertung und Verwaltung sichergestellter, beschlagnahmter oder eingezogener Fahrnisgegenstände, Grundstücke und Beteiligungen ohne Markt- resp. Börsenwert, sowie für die Aushändigung und den Transport von sichergestellten, beschlagnahmten und eingezogenen Gütern wird eine Gebühr nach dem Zeitaufwand und der zurückgelegten Distanz erhoben. Der Stundenansatz richtet sich nach Abs. 4. Die Distanz wird mit CHF 0.70 pro Kilometer berechnet. \*
+
+<sup>3<sup>bis</sup></sup> Für die Abholung und sofortige Vernichtung von beschlagnahmten und eingezogenen Gütern wird eine Pauschale von CHF 80.– erhoben. Einfach zu vernichtende Gegenstände, für welche kein separater Abholaufwand entsteht, werden kostenlos vernichtet. \*
+
+<sup>3<sup>ter</sup></sup> Für die Vernichtung von Kleingegenständen werden folgende Gebühren pro Stück erhoben: \*
+
+- a. bis 100 cm³ (Grundfläche rund 10 cm²): CHF 5.–;
+- b. bis 600 cm³ (Grundfläche rund 25 cm²): CHF 10.–;
+- c. bis 2500 cm³ (Grundfläche rund 50 cm²): CHF 50.–.
 
 <sup>4</sup> Die Stundenansätze betragen für:
 
-- a. die Abteilungsleiterin oder den Abteilungsleiter CHF 100;
-- b. die Sachbearbeiterin oder den Sachbearbeiter CHF 80;
-- c. das Lagerpersonal CHF 65.
+- a. \* die Abteilungsleiterin oder den Abteilungsleiter CHF 130.–;
+- b. \* die Sachbearbeiterin oder den Sachbearbeiter CHF 90.–;
+- c. \* …
 
 <sup>4 <sup>bis</sup></sup> Werden mehrere Gegenstände zusammen transportiert bzw. verwertet, werden die Kosten für Transport bzw. Verwertung anteilmässig verrechnet. \*
 
@@ -165,19 +176,7 @@ beschliesst:
 
 <sup>5</sup> Der Erlös verfällt der Staatskasse.
 
-###### § 9 Fundsachen in öffentlichen Verkehrsbetrieben
-
-<sup>1</sup> Fundsachen, die in öffentliche Verkehrsbetrieben verloren gehen, werden durch diese entgegengenommen. Die öffentlichen Verkehrsbetriebe können die Fundsachen unter Vorbehalt Absatz 3 dem Fundbüro zur Aufbewahrung und Verwertung übergeben.
-
-<sup>2</sup> ... \*
-
-<sup>3</sup> Offensichtlich wertlose oder defekte Sachen werden durch die öffentlichen Verkehrsbetriebe entsorgt.
-
-<sup>4</sup> Nach Ablauf eines Jahres seit der Verwahrung gemäss Absatz 1 wird die Fundsache verwertet.
-
-<sup>5</sup> Werden die Fundsachen dem Fundbüro gemäss Absatz 1 übergeben, schliesst die Sicherheitsdirektion mit den öffentlichen Verkehrsbetrieben Leistungsvereinbarungen ab. \*
-
-<sup>6</sup> Der Erlös verfällt der Staatskasse. \*
+###### § 9 \* …
 
 ###### § 9a \* Fundsachen in privaten Gebäuden oder Anstalten
 
@@ -291,7 +290,7 @@ beschliesst:
 
 ###### § 15 Änderung der Dienstordnung des Generalsekretariates der Justiz-, Polizei- und Militärdirektion
 
-<sup>1</sup> Die Dienstordnung vom 12. Dezember 2000[^7] des Generalsekretariates der Justiz-, Polizei- und Militärdirektion wird wie folgt geändert: ...[^8]
+<sup>1</sup> Die Dienstordnung vom 12. Dezember 2000[^8] des Generalsekretariates der Justiz-, Polizei- und Militärdirektion wird wie folgt geändert: ...[^9]
 
 ###### § 16 \* …
 
@@ -361,6 +360,31 @@ GS 36.0236
 | 20.08.2013 | 01.10.2013 | § 7a Abs. 2 | geändert | GS 38.235 |
 | 22.06.2021 | 01.07.2021 | Erlasstitel | geändert | GS 2021.055 |
 | 22.06.2021 | 01.07.2021 | § 5 Abs. 7 | eingefügt | GS 2021.055 |
+| 23.05.2023 | 01.10.2023 | Ingress | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 1 Abs. 1 | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 1 Abs. 1, Bst. d. | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 1 Abs. 1, Bst. h. | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 2 Abs. 1 | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 2 Abs. 2 | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 2 Abs. 2<sup>bis</sup> | eingefügt | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 2 Abs. 3 | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 1, Bst. a. | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 1, Bst. b. | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 2 | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 2, Bst. b. | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 2, Bst. b<sup>bis</sup>. | eingefügt | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 2, Bst. c. | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 2, Bst. c., 1. | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 2, Bst. c., 2. | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 2, Bst. c., 3. | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 2, Bst. d. | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 3 | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 3<sup>bis</sup> | eingefügt | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 3<sup>ter</sup> | eingefügt | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 4, Bst. a. | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 4, Bst. b. | geändert | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 5 Abs. 4, Bst. c. | aufgehoben | GS 2023.035 |
+| 23.05.2023 | 01.10.2023 | § 9 | aufgehoben | GS 2023.035 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -369,24 +393,48 @@ GS 36.0236
 | Erlass | 17.07.2007 | 01.08.2007 | Erstfassung | GS 36.0236 |
 | Erlasstitel | 22.06.2021 | 01.07.2021 | geändert | GS 2021.055 |
 | Ingress | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| Ingress | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
 | § 1 Abs. 1 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 1 Abs. 1 | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
 | § 1 Abs. 1, Bst. c. | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
 | § 1 Abs. 1, Bst. d. | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 1 Abs. 1, Bst. d. | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
 | § 1 Abs. 1, Bst. f. | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
 | § 1 Abs. 1, Bst. g. | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
 | § 1 Abs. 1, Bst. h. | 20.08.2013 | 01.10.2013 | eingefügt | GS 38.235 |
+| § 1 Abs. 1, Bst. h. | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
 | § 1 Abs. 2 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
 | § 2 Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 2 Abs. 1 | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
 | § 2 Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 2 Abs. 2 | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
+| § 2 Abs. 2<sup>bis</sup> | 23.05.2023 | 01.10.2023 | eingefügt | GS 2023.035 |
+| § 2 Abs. 3 | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
 | § 2a | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
 | § 3 Abs. 2, Bst. e. | 20.08.2013 | 01.10.2013 | eingefügt | GS 38.235 |
 | § 5 Abs. 1, Bst. a. | 20.08.2013 | 01.10.2013 | aufgehoben | GS 38.235 |
+| § 5 Abs. 1, Bst. a. | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
+| § 5 Abs. 1, Bst. b. | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
+| § 5 Abs. 2 | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
 | § 5 Abs. 2, Bst. b. | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 5 Abs. 2, Bst. b. | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
+| § 5 Abs. 2, Bst. b<sup>bis</sup>. | 23.05.2023 | 01.10.2023 | eingefügt | GS 2023.035 |
 | § 5 Abs. 2, Bst. c. | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 5 Abs. 2, Bst. c. | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
+| § 5 Abs. 2, Bst. c., 1. | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
+| § 5 Abs. 2, Bst. c., 2. | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
+| § 5 Abs. 2, Bst. c., 3. | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
 | § 5 Abs. 2, Bst. d. | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 5 Abs. 2, Bst. d. | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
 | § 5 Abs. 2 <sup>bis</sup> | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
 | § 5 Abs. 2<sup>ter</sup> | 20.08.2013 | 01.10.2013 | eingefügt | GS 38.235 |
 | § 5 Abs. 3 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 5 Abs. 3 | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
+| § 5 Abs. 3<sup>bis</sup> | 23.05.2023 | 01.10.2023 | eingefügt | GS 2023.035 |
+| § 5 Abs. 3<sup>ter</sup> | 23.05.2023 | 01.10.2023 | eingefügt | GS 2023.035 |
+| § 5 Abs. 4, Bst. a. | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
+| § 5 Abs. 4, Bst. b. | 23.05.2023 | 01.10.2023 | geändert | GS 2023.035 |
+| § 5 Abs. 4, Bst. c. | 23.05.2023 | 01.10.2023 | aufgehoben | GS 2023.035 |
 | § 5 Abs. 4 <sup>bis</sup> | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
 | § 5 Abs. 5 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
 | § 5 Abs. 7 | 22.06.2021 | 01.07.2021 | eingefügt | GS 2021.055 |
@@ -402,6 +450,7 @@ GS 36.0236
 | § 8 Abs. 1 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
 | § 8 Abs. 2 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
 | § 8 Abs. 2 <sup>bis</sup> | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 9 | 23.05.2023 | 01.10.2023 | aufgehoben | GS 2023.035 |
 | § 9 Abs. 2 | 21.04.2009 | 01.07.2009 | aufgehoben | GS 36.1087 |
 | § 9 Abs. 5 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
 | § 9 Abs. 6 | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
@@ -419,11 +468,12 @@ GS 36.0236
 | § 14b | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
 | § 16 | 15.01.2013 | 01.03.2013 | aufgehoben | wg. GS 38.12 |
 
-[^1]: SGS 100, GS 29.276
-[^2]: SGS 211, GS 36.0153
-[^3]: SGS 233, GS 32.753
-[^4]: SGS 700, GS 32.778
-[^5]: SGS 700, GS 32.778
-[^6]: SR 281.1
-[^7]: SGS 145.12, GS 33.1454
-[^8]: GS 36.242
+[^1]: SGS 100
+[^2]: SGS 211
+[^3]: SGS 233
+[^4]: SGS 700
+[^5]: SGS 261
+[^6]: SGS 700, GS 32.778
+[^7]: SR 281.1
+[^8]: SGS 145.12, GS 33.1454
+[^9]: GS 36.242
