@@ -3,18 +3,18 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/227460/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/237852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "pdf"
 ---
 
 831.2
 Sozialverordnung (SV)
-Vom 29. Oktober 2007 (Stand 1. Oktober 2022)
+Vom 29. Oktober 2007 (Stand 1. Oktober 2023)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf § 173 des Sozialgesetzes (SG) vom 31. Januar 2007 1)
+gestützt auf § 173 des Sozialgesetzes (SG) vom 31. Januar 20071)
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -77,7 +77,7 @@ teilstationären Dienste gemäss § 142 SG und die Pflegeheime gemäss
 verpflichtet, der SOdAS die zum Vollzug der Aus- und Weiterbildungsverpflichtung notwendigen Daten unentgeltlich zur Verfügung zu stellen. Sie
 haben dieser insbesondere die Vollzeitstellen bzw. die jährliche Anzahl
 Stunden gemäss Artikel 7a Absatz 1 Verordnung des EDI über Leistungen
-in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995 1) pro Beruf sowie die Anzahl geleisteter Ausbildungswochen pro Beruf zu melden.
+in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 19951) pro Beruf sowie die Anzahl geleisteter Ausbildungswochen pro Beruf zu melden.
 2
 Bei Nichterfüllen der Mitwirkungspflicht trotz Mahnung wird eine Berechnung nach pflichtgemässem Ermessen vorgenommen.
 3
@@ -527,8 +527,7 @@ Rahmen von +/-20% den geänderten Verhältnissen anpassen. Als anerkanntes Dossi
 a)
 im Sozialhilferecht, jedes beim Kanton angemeldetes Dossier, welches im jeweiligen Stichjahr mit Unterstützungsleistungen bebucht
 wurde;
-b)*
-im Kindes- und Erwachsenenschutz, jede Beistandschaft und Vormundschaft, die für eine Kindes- und Erwachsenenschutzbehörde
+b)* im Kindes- und Erwachsenenschutz, jede Beistandschaft und Vormundschaft, die für eine Kindes- und Erwachsenenschutzbehörde
 des Kantons Solothurn geführt wird, unabhängig davon, ob von einer Amts- oder Privatperson geführt.
 Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der Sozialregionen geführt werden.
 3
@@ -558,10 +557,8 @@ Das Departement genehmigt, in Absprache mit den Einwohnergemeinden, jeweils auf 
 spezifische regionale Verhältnisse berücksichtigen.
 10
 
-2. Prävention
-
 831.2
-
+2. Prävention
 § 40
 Sozialpreis, § 58 und 59 SG
 1
@@ -759,7 +756,7 @@ aufgeteilt und ist von diesen zu begleichen.
 Familienausgleichskassen, welche die Lastenausgleichszahlung nicht innert 30 Tagen ab Rechnungsstellung leisten, haben Verzugszinsen ab dem
 Tag, der dem Zeitpunkt des Ablaufs der Zahlungsfrist folgt, zu entrichten.
 Wenn die Angaben nach Absatz 1 nicht bis zum genannten Termin eingereicht werden, sind Verzugszinsen ab dem 1. August zu entrichten. Ergänzend gelten sinngemäss die Bestimmungen des Bundesgesetzes über den
-Allgemeinen Teil des Sozialversicherungsrechts (ATSG) 1) und des AHVG.
+Allgemeinen Teil des Sozialversicherungsrechts (ATSG)1) und des AHVG.
 4
 Die Ausgleichszahlungen nach § 75 Absatz 2 SG werden grundsätzlich bis
 zum 31. August ausgerichtet. Wenn die zur Berechnung erforderlichen Angaben der Familienausgleichskassen nicht fristgerecht gemeldet werden,
@@ -1087,10 +1084,8 @@ Kantonale Bevorschussungs- und Inkassostelle namens des Departementes ist das Ob
 20
 
 831.2
-
 4. Unterstützung in Lebens- und Problemlagen
 4.1. Familie, Kinder, Jugend und Alter
-
 § 80
 Pflegekinder, § 110 SG
 1
@@ -1180,8 +1175,7 @@ und für die Kündigung des Vermieters (Art. 266 l OR) und sorgt dafür, dass in
 b)
 leitet die Aus- und Weiterbildung der Mitglieder der Schlichtungsstellen;
 c)
-berichtet dem Eidgenössischen Volkswirtschaftsdepartement halbjährlich über die Tätigkeit der Schlichtungsstellen (Art. 23 Abs. 1
-VMWG).
+berichtet dem Eidgenössischen Volkswirtschaftsdepartement halbjährlich über die Tätigkeit der Schlichtungsstellen (Art. 23 Abs. 1 VMWG).
 3
 Wenn die Vermieterschaft den Mietzins auf Grund der vereinbarten Staffelung erhöht, gilt als rechtsgenügendes Formular für die Mitteilung die
 Kopie der Mietzinsvereinbarung (Art. 19 Abs. 2 VMWG).
@@ -1262,6 +1256,7 @@ Die ambulanten Dienstleister stellen beim Einreichen der Abrechnungen
 über erbrachte Pflegeleistungen folgende Daten über die gepflegten Personen zu:
 a)
 Name und Vorname;
+abis)* Geburtsdatum;
 b)
 Adresse am zivilrechtlichen Wohnsitz;
 c)
@@ -1281,6 +1276,7 @@ Wohnsitzes haben die ambulanten Dienstleister folgende Daten über die
 gepflegte Person zu melden:
 a)
 Name und Vorname;
+abis)* Geburtsdatum;
 b)
 Adresse am zivilrechtlichen Wohnsitz;
 c)
@@ -1300,6 +1296,14 @@ Merkblätter und Formulare.*
 2
 Das Amt reicht die Forderungen aufgrund des von der Amtschreiberei
 angezeigten Inventars über den Vermögensnachlass ein.*
+
+1)
+
+24
+
+SR 832.112.31.
+
+831.2
 § 93
 Abweichungen von den SKOS-Richtlinien, § 152 SG*
 1
@@ -1308,16 +1312,7 @@ Richtlinien (SKOS-Richtlinien) gelten folgende Abweichungen:*
 a)*
 Sanktionen: Der Grundbedarf kann bei Pflichtverletzungen bis zu
 30% gekürzt werden. Bei wiederholten, schweren Pflichtverletzungen kann auf Nothilfe herabgesetzt werden.
-1)
-
-24
-
-SR 832.112.31.
-
-831.2
-b)*
-
-Wohnkosten: Diese werden maximal bis zur ortsüblichen Höhe vergütet. Kosten für Mietkautionen werden nicht übernommen. Missbräuchlich hohe Mietkosten dürfen von Beginn der Unterstützung
+b)* Wohnkosten: Diese werden maximal bis zur ortsüblichen Höhe vergütet. Kosten für Mietkautionen werden nicht übernommen. Missbräuchlich hohe Mietkosten dürfen von Beginn der Unterstützung
 an auf die ortsübliche Höhe herabgesetzt werden.
 c)*
 Mit Ausnahme von schmerzstillenden Massnahmen dürfen die
@@ -1358,24 +1353,21 @@ m)* Die Richtlinien zur Berechnung von Elternbeiträgen werden nicht
 angewendet.
 n)* Die Pauschale für bedürftige Personen in stationären Einrichtungen
 beträgt 300 Franken.
-1bis
+
+25
+
+831.2
 Junge Erwachsene erhalten nur im Ausnahmefall Unterstützungsleistungen, die ein eigenständiges Wohnen ausserhalb des Elternhauses ermöglichen. Ist das eigenständige Wohnen gerechtfertigt, gelten zusätzlich die
 nachfolgenden Ausnahmen von den SKOS-Richtlinien:*
 a)
 Grundbedarf für den Lebensunterhalt (GBL): Die Ansätze gelten mit
 einer Kürzung von 20%.
-
-25
-
-831.2
 b)
-
 Wohnkosten: Diese werden grundsätzlich nur bis zur Hälfte der ortsüblichen Höhe vergütet. Dieser Kostenrahmen kann ausnahmsweise
 überschritten werden, wenn nachweislich kein Wohnraum innerhalb
 dieses Preissegments verfügbar ist.
 c)
-Integrationszulage: Wird eine Berufsausbildung absolviert, kann
-eine Integrationszulage von maximal 100 Franken ausgerichtet werden.
+Integrationszulage: Wird eine Berufsausbildung absolviert, kann eine Integrationszulage von maximal 100 Franken ausgerichtet werden.
 Für junge Erwachsene, welche mit eigenen Kindern zusammenleben, gelten die genannten Einschränkungen nicht.
 1ter
 Teuerungsausgleiche auf den Grundbedarf für den Lebensunterhalt
@@ -1386,6 +1378,8 @@ Für asylsuchende und vorläufig aufgenommene Personen wird der tarifliche Teil 
 Personen, die mit rechtskräftigem Nichteintretens- oder Abweisungsentscheid weggewiesen werden und solche die Mehrfachgesuche gestellt haben, erhalten keine Leistungen nach den SKOS-Richtlinien. Sie sind nur im
 Rahmen der Nothilfe zu unterstützen. Vorbehalten bleiben Härtefälle. Der
 Regierungsrat erlässt Richtlinien. Diese gelten auch für die reguläre Sozialhilfe im Falle von Sanktionen gemäss Ansatz 1 Buchstabe a).*
+1bis
+
 § 94
 Darlehen
 1
@@ -1410,10 +1404,8 @@ Vorfahren zuletzt erworben haben.
 
 26
 
-6. Schlussbestimmungen
-
 831.2
-
+6. Schlussbestimmungen
 § 97
 Aufhebung bisherigen Rechts
 1
@@ -1426,21 +1418,21 @@ c)
 die Verordnung über die Verwendung des Alkoholzehntels vom
 27. Juni 19393);
 d)
-die Pflegekinderverordnung vom 2. Juni 1987 4);
+die Pflegekinderverordnung vom 2. Juni 19874);
 e)
 die Verordnung über die vorläufige Einführung des neuen Obligationenrechts über die Miete und die nicht landwirtschaftliche Pacht
 vom 29. Mai 19905);
 f)
-die Verordnung über das Bestattungswesen vom 13. Juni 1969 6);
+die Verordnung über das Bestattungswesen vom 13. Juni 19696);
 g)
 die Verordnung zum Einführungsgesetz zu den Bundesgesetzen
-über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (VV AHV/IV-SO) vom 10. Juni 1997 7);
+über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (VV AHV/IV-SO) vom 10. Juni 19977);
 h)
 die Verordnung über das Schiedsgericht in der Invalidenversicherung
 vom 29. September 19878);
 i)
 die Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung vom 7. Januar 1966 9);
+Hinterlassenen- und Invalidenversicherung vom 7. Januar 19669);
 j)
 die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 199710);
 k)
@@ -1492,8 +1484,8 @@ GS 93, 808 (BGS 835.222).
 831.2
 o)
 
-die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 1971 1);
-die Verordnung über die Jugendförderung vom 24. März 1992 2);
+die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 19711);
+die Verordnung über die Jugendförderung vom 24. März 19922);
 die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 19973);
 die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom
 23. September 20024).
@@ -2093,6 +2085,7 @@ c)
 23.08.2022
 23.08.2022
 23.08.2022
+06.06.2023
 
 01.01.2022
 01.01.2022
@@ -2107,6 +2100,11 @@ c)
 01.10.2022
 01.10.2022
 01.10.2022
+01.10.2023
+
+06.06.2023
+
+01.10.2023
 
 § 92 Abs. 1
 § 92 Abs. 2
@@ -2121,6 +2119,10 @@ c)
 § 36 Abs. 1, f)
 § 36 Abs. 1, g)
 § 36 Abs. 2
+§ 91ter Abs. 1,
+abis)
+§ 91quater Abs.
+1, abis)
 
 Änderung
 geändert
@@ -2153,6 +2155,15 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+
+GS 2021, 47
+GS 2021, 47
+GS 2021, 47
+
+eingefügt
+
+GS 2023, 20
 
 GS 2021, 47
 GS 2021, 47
@@ -2166,9 +2177,6 @@ GS 2021, 47
 GS 2021, 47
 GS 2021, 47
 GS 2021, 47
-GS 2021, 47
-GS 2021, 47
-GS 2021, 47
 GS 2022, 27
 GS 2022, 27
 GS 2022, 27
@@ -2177,6 +2185,7 @@ GS 2022, 27
 GS 2022, 27
 GS 2022, 27
 GS 2022, 27
+GS 2023, 20
 
 31
 
@@ -2454,6 +2463,71 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 
+GS Fundstelle
+-
+
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.04.2010
+01.04.2010
+01.01.2019
+01.01.2019
+01.10.2023
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
 § 58 Abs. 1
 § 59
 
@@ -2545,7 +2619,11 @@ Titel 4.5.
 § 91bis
 Titel 4.6.
 § 91ter
+§ 91ter Abs. 1,
+abis)
 § 91quater
+§ 91quater Abs.
+1, abis)
 § 92
 
 25.10.2021
@@ -2558,91 +2636,26 @@ Titel 4.6.
 05.01.2010
 04.12.2018
 04.12.2018
+06.06.2023
 04.12.2018
+06.06.2023
+
+01.01.2019
+01.10.2023
+
+eingefügt
+eingefügt
+
+GS 2018, 27
+GS 2023, 20
+
 25.10.2021
 
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.04.2010
-01.04.2010
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2022
 
-§ 92 Abs. 1
-§ 92 Abs. 2
-§ 93
-
-25.10.2021
-25.10.2021
-16.09.2014
-
-01.01.2022
-01.01.2022
-01.01.2015
-
-Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Sachüberschrift
-geändert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-Sachüberschrift
+Sachüberschrift GS 2021, 47
 geändert
 
-GS Fundstelle
 GS 2012, 81
 GS 2012, 81
 GS 2014, 43
@@ -2662,16 +2675,26 @@ GS 2021, 47
 GS 2021, 47
 GS 2018, 27
 GS 2018, 27
-GS 2018, 27
-GS 2021, 47
-GS 2021, 47
-GS 2021, 47
-GS 2014, 41
+GS 2023, 20
 
 33
 
 831.2
 Element
+§ 92 Abs. 1
+§ 92 Abs. 2
+§ 93
+
+Beschluss
+25.10.2021
+25.10.2021
+16.09.2014
+
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2015
+
 § 93 Abs. 1
 § 93 Abs. 1, a)
 § 93 Abs. 1, b)
@@ -2700,9 +2723,6 @@ Element
 § 100
 § 101 Abs. 3
 
-34
-
-Beschluss
 16.09.2014
 16.09.2014
 16.09.2014
@@ -2731,7 +2751,6 @@ Beschluss
 07.12.2009
 25.08.2015
 
-Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
@@ -2760,7 +2779,13 @@ Inkrafttreten
 01.01.2010
 01.01.2016
 
+34
+
 Änderung
+geändert
+geändert
+Sachüberschrift
+geändert
 geändert
 geändert
 geändert
@@ -2790,6 +2815,9 @@ aufgehoben
 eingefügt
 
 GS Fundstelle
+GS 2021, 47
+GS 2021, 47
+GS 2014, 41
 GS 2014, 41
 GS 2014, 41
 GS 2014, 41
