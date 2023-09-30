@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.114"
 title: "Vollzugsverordnung zum Personalgesetz betreffend die Aus-, Fort- und Weiterbildung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/229237/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232453/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13186"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung
 zum Personalgesetz betreffend die Aus-, Fort- und
 Weiterbildung *
 (Weiterbildungsverordnung, WBV)
-vom 1. Dezember 1998 (Stand 1. Januar 2014)
+vom 1. Dezember 1998 (Stand 1. Oktober 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
@@ -68,6 +68,10 @@ Das Personalamt koordiniert die Weiterbildungsmassnahmen und organisiert die nic
 Die Amtsvorsteherinnen und Amtsvorsteher sorgen für eine zweckmässige fachliche und nichtfachliche Weiterbildung ihrer Mitarbeiterinnen und Mitarbeiter und informieren sie über geeignete Weiterbildungsmöglichkeiten.
 2
 
+Mitarbeiterinnen und Mitarbeiter mit Führungsfunktion haben in der
+Regel binnen eines Jahres nach Übernahme dieser Funktion eine geeignete Führungsausbildung zu beginnen oder nachzuweisen. *
+3
+
 § 4
 
 Weiterbildungsgesuche
@@ -87,56 +91,96 @@ Für die Bewilligung der Weiterbildung von mehr als fünf Arbeitstagen
 je Jahr ist die Direktionsvorsteherin oder der Direktionsvorsteher zuständig.
 2
 
-Das Personalamt ist über die erteilten Bewilligungen ohne Verzug
-schriftlich zu orientieren.
 3
+
+Das Personalamt ist über die erteilten Bewilligungen zu informieren. *
 
 3 Kostenübernahme
 § 6
 
 Grundsatz
 
-Kostenbeiträge an die Weiterbildung werden im Rahmen des Voranschlages gewährt, wenn die Gesuchstellerin oder der Gesuchsteller persönlich und fachlich geeignet ist.
+Kostenbeiträge an die Weiterbildung werden im Rahmen der bewilligten Kredite gewährt, wenn die Gesuchstellerin oder der Gesuchsteller
+persönlich und fachlich geeignet ist. *
 1
 
+Steht ein vergleichbares Angebot der Verwaltungsweiterbildung
+Zentralschweiz zur Verfügung, ist grundsätzlich dieses zu nutzen. *
+2
+
+2
+
+165.114
 § 7
 
 Kursgeld
 
 Für eine ausschliesslich im Interesse der Mitarbeiterin oder des Mitarbeiters liegende Weiterbildung werden keine Beiträge an das Kursgeld
-geleistet.
+oder Prüfungsgebühren geleistet. *
 1
 
-2
-
-165.114
 Für eine Weiterbildung, die sowohl im Interesse der Mitarbeiterin oder
 des Mitarbeiters als auch im Interesse der Arbeitgeberin oder des
-Arbeitgebers ist, werden Beiträge bis zur Hälfte des Kursgeldes geleistet.
+Arbeitgebers ist, können Beiträge bis zur Hälfte des Kursgeldes und der
+Prüfungsgebühren geleistet werden. *
 2
 
-Steht die Weiterbildung in unmittelbarem Zusammenhang mit der Tätigkeit, kann das Kursgeld mit Zustimmung des Personalamtes von der
-Arbeitgeberin oder vom Arbeitgeber übernommen werden. *
+Steht eine Weiterbildung vorwiegend im Interesse der Arbeitgeberin
+beziehungsweise des Arbeitgebers, können das Kursgeld und die Prüfungsgebühren vollständig übernommen werden. *
 3
+
+Beiträge Dritter an das Kursgeld oder die Prüfungsgebühren werden
+bei der Berechnung des Beitrags der Arbeitgeberin beziehungsweise
+des Arbeitgebers vorgängig in Abzug gebracht. *
+4
+
+§ 7a *
+
+Auszahlung
+
+Die Arbeitgeberin beziehungsweise der Arbeitgeber zahlt die Kurskosten und Prüfungsgebühren. Ein allfälliger eigener Anteil der Mitarbeiterin
+oder des Mitarbeiters an den Kurskosten wird mit dem Lohn verrechnet.
+1
+
+Bei Weiterbildungen mit Weiterbildungsvertrag oder Weiterbildungen,
+die mit Bundesbeiträgen unterstützt werden, hat die Mitarbeiterin beziehungsweise der Mitarbeiter die Kurskosten und die Prüfungsgebühren
+zu bezahlen. Die Arbeitgeberin oder der Arbeitgeber zahlt seinen Anteil
+der Mitarbeiterin beziehungsweise dem Mitarbeiter aus. Das Personalamt kann für bestimmte Weiterbildungen Ausnahmen festlegen.
+2
 
 § 8
 
 Entlöhnung und Entschädigung
 
-Bei Bewilligung der Weiterbildung gewährt die Arbeitgeberin oder der
-Arbeitgeber die ordentliche Entlöhnung. Die Entschädigungen gemäss
-§ 27 und § 28 der Entlöhnungsverordnung2) werden im verhältnismässig
-gleichen Umfang wie das Kursgeld gemäss § 7 übernommen. *
+Für bewilligte Weiterbildungen, die während der üblichen Arbeitszeit
+stattfinden, entrichtet die Arbeitgeberin oder der Arbeitgeber die vollständigen Entschädigungen gemäss §§ 27 und 28 der Entlöhnungsverordnung. *
 1
 
-Die Originalrechnung der Kurskosten ist mit dem Visum der direkt vorgesetzten Stelle zur Bezahlung dem Personalamt zuzustellen. Der Anteil der Kurskosten zu Lasten der Mitarbeiterin oder des Mitarbeiters
-wird in Rechnung gestellt. *
 2
 
+…*
+
 Die Zeit, die für den Besuch eines bewilligten Weiterbildungskurses
-oder Seminars benötigt wird, gilt dann als Arbeitszeit, wenn sie in die
-mit der Mitarbeiterin oder dem Mitarbeiter vereinbarte ordentliche
-Arbeitszeit fällt und wenn die Weiterbildung im Interesse der Arbeitgeberin oder des Arbeitgebers ist. Ausnahmen bewilligt der Regierungsrat. *
+benötigt wird, kann in der Bewilligung je nach Interessenlage ganz oder
+teilweise als Arbeitszeit angerechnet werden. *
+3
+
+3
+
+165.114
+§ 8a *
+
+Eintritt in bestehende Weiterbildungsvereinbarungen
+
+Bei einer Neuanstellung kann die Arbeitgeberin beziehungsweise der
+Arbeitgeber eine bestehende Verpflichtung zur Rückzahlung von Kursgeld oder Prüfungsgebühren mit vorherigen Arbeitgeberinnen und
+Arbeitgebern ganz oder teilweise übernehmen, wenn die Voraussetzungen gemäss dieser Verordnung erfüllt sind.
+1
+
+Die Auszahlung erfolgt nur, wenn keine Kündigung binnen der Probezeit erfolgt.
+2
+
+Die Rückerstattungspflicht richtet sich nach § 9 ff. Die Verpflichtungszeit beginnt mit dem neuen Arbeitsverhältnis.
 3
 
 4 Rückerstattung
@@ -151,13 +195,6 @@ Mitarbeiter den Betrag gemäss § 10 zurückzuerstatten, wenn sie weniger als dr
 Im Auftrag der für die Bewilligung zuständigen Person erstellt das Personalamt den Entwurf des Weiterbildungsvertrages, in welchem eine allfällige Rückerstattung und deren Berechnung zu regeln ist.
 2
 
-2)
-
-NG 165.113
-
-3
-
-165.114
 § 10 *
 
 Austritt während der Verpflichtungszeit
@@ -178,15 +215,20 @@ Weiterbildung im Arbeitsverhältnis der Arbeitgeberin oder des Arbeitgebers verb
 Der Rückerstattungsbetrag wird wie folgt berechnet:
 1.
 Kursgeld, Entschädigungen und Entlöhnung (Gesamtkosten)
-2.
-Abzug des verpflichtungsfreien Betrags
-3.
-= Verpflichtungsbetrag
-4.
-Abzug für absolvierte Pflichtzeit
-5.
-= Rückerstattungsbetrag
 4
+
+4
+
+165.114
+2.
+3.
+4.
+5.
+
+Abzug des verpflichtungsfreien Betrags
+= Verpflichtungsbetrag
+Abzug für absolvierte Pflichtzeit
+= Rückerstattungsbetrag
 
 Die Entlöhnung wird je Stunde mit 1/2000 des Jahreslohnes ohne
 Sozial- und andere Zulagen berechnet.
@@ -223,9 +265,6 @@ der nicht zurückerstatteten Kosten.
 
 4
 
-165.114
-4
-
 Der Rückerstattungsbetrag kann mit dem Lohn verrechnet werden.
 
 § 13
@@ -245,15 +284,18 @@ Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1999 in Kraft; sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 1
 
+5
+
+165.114
 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 13. April 1992 betreffend die
-Aus-, Fort- und Weiterbildung von Beamten und Angestellten (Weiterbildungsreglement)3).
+Aus-, Fort- und Weiterbildung von Beamten und Angestellten (Weiterbildungsreglement)2).
 2
 
-3)
+2)
+
+6
 
 A 1992, 603
-
-5
 
 165.114
 Änderungstabelle - Nach Beschluss
@@ -357,7 +399,137 @@ geändert
 
 A 2013, 1938
 
-6
+19.09.2023
+
+01.10.2023
+
+§ 3 Abs. 3
+
+eingefügt
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 5 Abs. 3
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 6 Abs. 1
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 6 Abs. 2
+
+eingefügt
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 7 Abs. 1
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 7 Abs. 2
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 7 Abs. 3
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 7 Abs. 4
+
+eingefügt
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 7a
+
+eingefügt
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 8 Abs. 1
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 8 Abs. 2
+
+aufgehoben
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 8 Abs. 3
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 8a
+
+eingefügt
+
+2023-032
+
+7
 
 165.114
 Änderungstabelle - Nach Artikel
@@ -391,6 +563,66 @@ geändert
 
 A 2013, 1938
 
+§ 3 Abs. 3
+
+19.09.2023
+
+01.10.2023
+
+eingefügt
+
+2023-032
+
+§ 5 Abs. 3
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
+§ 6 Abs. 1
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
+§ 6 Abs. 2
+
+19.09.2023
+
+01.10.2023
+
+eingefügt
+
+2023-032
+
+§ 7 Abs. 1
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
+§ 7 Abs. 2
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
 § 7 Abs. 3
 
 13.11.2007
@@ -400,6 +632,36 @@ A 2013, 1938
 geändert
 
 A 2007, 1875
+
+§ 7 Abs. 3
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
+§ 7 Abs. 4
+
+19.09.2023
+
+01.10.2023
+
+eingefügt
+
+2023-032
+
+§ 7a
+
+19.09.2023
+
+01.10.2023
+
+eingefügt
+
+2023-032
 
 § 8 Abs. 1
 
@@ -411,6 +673,16 @@ geändert
 
 A 2013, 1938
 
+§ 8 Abs. 1
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
 § 8 Abs. 2
 
 13.11.2007
@@ -421,6 +693,16 @@ geändert
 
 A 2007, 1875
 
+§ 8 Abs. 2
+
+19.09.2023
+
+01.10.2023
+
+aufgehoben
+
+2023-032
+
 § 8 Abs. 3
 
 09.06.2009
@@ -430,6 +712,26 @@ A 2007, 1875
 geändert
 
 A 2009, 1107
+
+§ 8 Abs. 3
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
+§ 8a
+
+19.09.2023
+
+01.10.2023
+
+eingefügt
+
+2023-032
 
 §9
 
@@ -461,4 +763,4 @@ geändert
 
 A 2007, 1875
 
-7
+8
