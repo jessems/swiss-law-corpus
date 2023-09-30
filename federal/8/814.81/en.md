@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinance of 18 May 2005 on the Reduction of Risks relating to the Use of Certain Particularly Dangerous Substances, Preparations and Articles (Chemical Risk Reduction Ordinance, ORRChem)"
 short: "ORRChem"
 lang: "en"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20230601/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20230601-en-xml-15.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20231001/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20231001-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Reduction of Risks relating to the Use of Certain Particula
 
 (Chemical Risk Reduction Ordinance, ORRChem)
 
-of 18 May 2005 (Status as of 1 June 2023)
+of 18 May 2005 (Status as of 1 October 2023)
 
 The Swiss Federal Council,
 
@@ -1624,30 +1624,9 @@ Annex 1.10
 
 <sup>2</sup> …
 
-## 4 Transitional Provision to the Amendment of 23 December 2021
+## 4 Transitional Provision to the Amendment of 5 September 2023
 
-The following substances included by Regulation (EU) 2021/2204[^79] in Annex XVII Appendices 1–6 of the EU REACH Regulation, and substances and preparations that contain such substances may continue to be supplied to the general public until the following dates:
-
-- a.
-  until 1 March 2022: the following substances:
-  - – Silicon carbide fibres (with diameter of < 3 μm, length > 5 μm and aspect ratio ≥ 3:1) (CAS 409-21-2 or CAS 308076-74-6)
-  - – Sodium-N-(hydroxymethyl) glycinate; [formaldehyde released from sodium-N-(hydroxymethyl) glycinate] (CAS 70161-44-3)
-  - – Methylolacrylamide (CAS 924-42-5)
-  - – Resorcinol diglycidyl ether (CAS 101-90-6)
-  - – Butanone oxime (CAS 96-29-7)
-  - – Dibenzo[def,p]chrysene / Dibenzo[a,l]pyrene (CAS 191-30-0)
-  - – Tris(2-methoxyethoxy) vinylsilane (CAS 1067-53-4)
-  - – Dioctyltin dilaurate (CAS 3648-18-8) and stannane, dioctyl, bis (coco acyloxy) derivatives (CAS 91648-39-4)
-  - – Ipconazole (ISO) (CAS 125225-28-7, CAS 115850-69-6, CAS 115937-89-8)
-  - – Tetraethylene glycol dimethyl ether (CAS 143-24-8)
-  - – 2-(4-tert-Butylbenzyl) propionaldehyde (CAS 80-54-6)
-  - – Diisooctyl phthalate (CAS 27554-26-3)
-  - – 2-Methoxyethyl acrylate (CAS 3121-61-7)
-  - – Pyrithione zinc (CAS 13463-41-7)
-  - – Flurochloridone (ISO) (CAS 61213-25-0)
-  - – Bis(α,α-dimethylbenzyl) peroxide (CAS 80-43-3)
-  - – Dichlordioctyl stannane (CAS 3542-36-7);
-- b. until 30 September 2021: all substances that do not fall under letter a.
+Substances included by Regulation (EU) 2023/1132[^79] in Annex XVII Appendices 1–6 of the EU REACH Regulation, and substances and preparations that contain such substances may continue to be supplied to the general public until 30 November 2023.
 
 Annex 1.11
 
@@ -4803,11 +4782,11 @@ For batteries in electrical and electronic equipment, Annex 2.15 applies.
 [^72]: Directive 2007/46/EC of the European Parliament and of the Council of 5 September 2007 establishing a framework for the approval of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (Framework Directive), OJ L 263 of 9.10.2007, p. 1; last amended by Regulation (EU) 2017/1347, OJ L 192 of 24.7.2017, p. 1.
 [^73]: In force since 1 June 2021 (AS 2019 1495).
 [^74]: The standard may be inspected free of charge or obtained for a fee from the Swiss Association for Standardization (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^75]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1; last amended by Regulation (EU) 2021/2204, OJ L 446 of 14.12.2021, p. 34.
-[^76]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Delegated Regulation (EU) 2021/849, OJ L 188 of 28.5.2021, p.27.
+[^75]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1; last amended by Regulation (EU) 2023/1132, OJ L 149 of 9.6.2023, p. 49.
+[^76]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Delegated Regulation (EU) 2023/1435, OJ L 176 of 11.7.2023, p. 6.
 [^77]: See footnote to No 1 para. 1.
 [^78]: SR 817.02
-[^79]: Commission Regulation (EU) 2021/2204 der of 13 December 2021, last amended by OJ L 446 of 14.12.2021, p. 34.
+[^79]: Commission Regulation (EU) 2023/1132 of 8 June 2023 amending Regulation (EC) No 1907/2006 of the European Parliament and of the Council as regards carcinogenic, mutagenic or reproductive toxicant substances subject to restrictions, last amended by OJ L 149 of 9.6.2023, p. 49.
 [^80]: Directive 1999/45/EC of the European Parliament and of the Council of 31 May 1999 on the approximation of the laws, regulations and administrative provisions of the Member States relating to the classification, packaging and labelling of dangerous preparations, OJ L 200, 30.7.1999, p. 1; last amended by Regulation (EC) No 1272/2008, OJ L 353, 31.12.2008, p. 1. The texts of the European Union legal documents mentioned in this Annex may be accessed at: http://eur-lex.europa.eu/
 [^81]: Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Regulation (EU) No 618/2012, OJ L 179, 11.7.2012, p. 3.
 [^82]: Council Directive 67/548/EEC of 27 June 1967 on the approximation of laws, regulations and administrative provisions relating to the classification, packaging and labelling of dangerous substances, OJ L 196, 16.8.1967, p. 1; last amended by Directive 2009/2/EC, OJ L 11, 16.1.2009, p. 6.
