@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20230601-it-xml-16.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20231001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la riduzione dei rischi nell'utilizzazione di determina
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)
 
-del 18 maggio 2005 (Stato 1° giugno 2023)
+del 18 maggio 2005 (Stato 1° ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1627,30 +1627,9 @@ Allegato 1.10
 
 <sup>2</sup> ...
 
-## 4 Disposizione transitoria della modifica del 23 dicembre 2021
+## 4 Disposizione transitoria della modifica del 5 settembre 2023
 
-Le seguenti sostanze che in virtù del regolamento (UE) 2021/2204[^77] sono ora elencate nell’allegato XVII appendici 1–6 del regolamento EU-REACH nonché le sostanze e i preparati che contengono sostanze di questo tipo possono essere forniti al grande pubblico fino alle seguenti date:
-
-- a.
-  fino al 1° marzo 2022:
-  - – Fibre di carburo di silicio (con diametro < 3 μm, lunghezza > 5 μm e rapporto dimensionale ≥ 3:1) (CAS 409-21-2 o CAS 308076-74-6)
-  - – N-(idrossimetil)glicinato di sodio; [formaldeide rilasciata da N-(idrossimetil)glicinato di sodio] (CAS 70161-44-3)
-  - – Metilolacrilammide (CAS 924-42-5)
-  - – Etere diglicidilico di resorcinolo (CAS 101-90-6)
-  - – Butanonossima (CAS 96-29-7)
-  - – Dibenzo[def,p]crisene; dibenzo[a,l]pirene (CAS 191-30-0),
-  - – Tris(2-metossietossi)vinilsilano (CAS 1067-53-4)
-  - – Diottil dilaurato (CAS 3648-18-8) e Stannano, diottil-, bis(coco acilossi) derivati (CAS 91648-39-4)
-  - – Ipconazolo (ISO) (CAS 125225-28-7, CAS 115850-69-6, CAS 115937-89-8)
-  - – Tetraglima (CAS 143-24-8)
-  - – 2-(4-terz-butilbenzil)propionaldeide (CAS 80-54-6)
-  - – Diisottilftalato (CAS 27554-26-3)
-  - – 2-metossietil-acrilato (CAS 3121-61-7)
-  - – Zinco piritione (CAS 13463-41-7)
-  - – Fluorocloridone (ISO) (CAS 61213-25-0)
-  - – Perossido di bis(α,α-dimetilbenzile) (CAS 80-43-3)
-  - – Diclorodiottilstannano (CAS 3542-36-7);
-- b. fino al 17 dicembre 2022: tutte le sostanze non contemplate dalla lettera a.
+Le seguenti sostanze che in virtù del regolamento (UE) 2023/1132[^77] sono ora elencate nell’allegato XVII appendici 1–6 del regolamento EU-REACH nonché le sostanze e i preparati che contengono sostanze di questo tipo possono essere forniti al grande pubblico fino al 30 novembre 2023.
 
 Allegato 1.11
 
@@ -4805,11 +4784,11 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 [^70]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli (direttiva quadro), GU L 263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2017/1347, modificato dalla GU L 192 del 24.7.2017, pag. 1.
 [^71]: In vigore dal 1° gen. 2021 (RU 2019 1495).
 [^72]: La norma può essere consultata gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^73]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2021/2204, GU L 446 del 14.12.2021, pag. 34.
-[^74]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento delegato (UE) n. 2021/849, GU L 188 del 28.5.2021 pag. 27.
+[^73]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2023/1132, GU L 149 del 9.6.2023, pag. 49.
+[^74]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2023/1435, GU L 176 dell’11.7.2023 pag. 6.
 [^75]: Cfr. nota al n. 1 cpv. 1.
 [^76]: RS 817.02
-[^77]: Regolamento (UE) 2021/2204 della Commissione, del 13 dicembre 2021, versione della GU L 446 del 14.12.2021, pag. 34.
+[^77]: Regolamento (UE) 2023/1132 della Commissione, dell’8 giugno 2023, recante modifica del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio per quanto riguarda le sostanze cancerogene, mutagene o tossiche per la riproduzione soggette a restrizioni, versione della GU L 149 del 9.6.2023, pag. 49.
 [^78]: Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati membri relative alla classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi, GU L 200 del 30.7.1999, pag. 1; modificata l’ultima volta dal regolamento (CE) n. 1272/2008, GU L 353 del 31.12.2008, pag. 1. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo http://eur-lex.europa.eu/.
 [^79]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pag. 3.
 [^80]: Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967, pag. 1; modificata l’ultima volta dalla direttiva 2009/2/CE, GU L 11 del 16.1.2009, pag. 6.

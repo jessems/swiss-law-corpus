@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20230601-de-xml-16.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20231001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zur Reduktion von Risiken beim Umgang <br>mit bestimmten besonders
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
 
-vom 18. Mai 2005 (Stand am 1. Juni 2023)
+vom 18. Mai 2005 (Stand am 1. Oktober 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1591,7 +1591,7 @@ Anhang 1.10
 
 ## 1 Verbot
 
-<sup>1</sup> Krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Stoffe nach Anhang XVII Anlagen 1–6 der Verordnung (EG) Nr. 1907/2006 (EU-REACH-Verordnung)[^75] sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen nicht an die breite Öffentlichkeit abgegeben werden, wenn ihr Massengehalt den massgebenden Grenzwert nach Anhang I Ziffer 1.1.2.2 der Verordnung (EG) Nr. 1272/2008[^76] übersteigt.
+<sup>1</sup> Krebserzeugende, erbgutverändernde und fortpflanzungsgefährdende Stoffe nach Anhang XVII Anlagen 1–6 der Verordnung (EG) Nr. 1907/2006 (EU-REACH-Verordnung)[^75] sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen nicht an die breite Öffentlichkeit abgegeben werden, wenn ihr Massengehalt den massgebenden Grenzwert nach Anhang I Ziffer 1.1.2.2 der Verordnung (EG) Nr. 1272/<br>2008[^76] übersteigt.
 
 <sup>2</sup> Das Bundesamt für Gesundheit (BAG) passt im Einvernehmen mit dem Bundesamt für Umwelt (BAFU) sowie dem SECO Absatz 1 an Änderungen von Anhang XVII Anlagen 1–6 der Verordnung (EG) Nr. 1907/2006 an.
 
@@ -1623,30 +1623,9 @@ Anhang 1.10
 
 <sup>2</sup> …
 
-## 4 Übergangsbestimmung zur Änderung vom 23. Dezember 2021
+## 4 Übergangsbestimmung zur Änderung vom 5. September 2023
 
-Die folgenden Stoffe, die durch die Verordnung (EU) 2021/2204[^79] neu in Anhang XVII Anlagen 1–6 der EU-REACH-Verordnung aufgenommen worden sind, sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen noch bis zum folgenden Zeitpunkt an die breite Öffentlichkeit abgegeben werden:
-
-- a.
-  bis zum 1. März 2022: die folgenden Stoffe:
-  - – Siliciumcarbidfasern (mit Durchmesser < 3 μm, Länge > 5 μm und Seitenverhältnis ≥ 3:1) (CAS 409-21-2 oder CAS 308076-74-6)
-  - – Natrium-N-(hydroxymethyl)glycinat; [aus Natrium-N-(hydroxy-methyl)glycinat freigesetztes Formaldehyd] (CAS 70161-44-3)
-  - – Methylolacrylamid (CAS 924-42-5)
-  - – Resorcinoldiglycidylether (CAS 101-90-6)
-  - – Butanonoxim (CAS 96-29-7)
-  - – Dibenzo[def,p]chrysen / Dibenzo[a,l]pyren (CAS 191-30-0)
-  - – Tris(2-methoxyethoxy)vinylsilan (CAS 1067-53-4)
-  - – Dioctylzinndilaurat (CAS 3648-18-8) und Stannan, Dioctyl-, Bis(kokos-acyloxy)derivate (CAS 91648-39-4)
-  - – Ipconazol (ISO) (CAS 125225-28-7, CAS 115850-69-6, CAS 115937-89-8)
-  - – Tetraethylenglycoldimethylether (CAS 143-24-8)
-  - – 2-(4-tert-Butylbenzyl)propionaldehyd (CAS 80-54-6)
-  - – Diisooctylphthalat (CAS 27554-26-3)
-  - – 2-Methoxyethylacrylat (CAS 3121-61-7)
-  - – Zink-Pyrithion (CAS 13463-41-7)
-  - – Flurochloridon (ISO) (CAS 61213-25-0)
-  - – Bis(α,α-dimethylbenzyl)peroxid (CAS 80-43-3)
-  - – Dichlordioctylstannan (CAS 3542-36-7);
-- b. bis zum 17. Dezember 2022: alle Stoffe, die nicht unter Buchstabe a fallen.
+Stoffe, die durch die Verordnung (EU) 2023/1132[^79] neu in Anhang XVII Anlagen 1–6 der EU-REACH-Verordnung aufgenommen worden sind, sowie Stoffe und Zubereitungen, die solche Stoffe enthalten, dürfen noch bis zum 30. November 2023 an die breite Öffentlichkeit abgegeben werden.
 
 Anhang 1.11
 
@@ -4804,11 +4783,11 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 [^72]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2017/1347, ABl. L 192 vom 24.7.2017, S. 1.
 [^73]: In Kraft seit 1. Juni 2021 (AS 2019 1495).
 [^74]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^75]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2021/2204, ABl L 446 vom 14.12.2021, S. 34.
-[^76]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch die delegierte Verordnung (EU) 2021/849, ABl L 188 vom 28.5.2021, S.27.
+[^75]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2023/1132, ABl. L 149 vom 9.6.2023, S. 49.
+[^76]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch delegierte Verordnung (EU) 2023/1435, ABl. L 176 vom 11.7.2023, S. 6.
 [^77]: Siehe Fussnote zu Ziffer 1 Absatz 1.
 [^78]: SR 817.02
-[^79]: Verordnung (EU) 2021/2204 der Kommission vom 13. Dezember 2021, Fassung gemäss ABl. L 446 vom 14.12.2021, S. 34.
+[^79]: Verordnung (EU) 2023/1132 der Kommission vom 8. Juni 2023 zur Änderung der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates in Bezug auf krebserzeugende, erbgutverändernde oder fortpflanzungsgefährdende Stoffe, die Beschränkungen unterliegen, Fassung gemäss ABl. L 149 vom 9.6.2023, S. 49.
 [^80]: Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom 30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom 31.12.2008, S. 1. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter http://eur-lex.europa.eu/ abrufbar.
 [^81]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr.618/2012, ABl. L 179 vom 11.7.2012, S. 3.
 [^82]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch Richtlinie 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
