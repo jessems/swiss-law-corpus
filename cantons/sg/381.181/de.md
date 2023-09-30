@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/231194/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232638/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. Juli 2023)
+vom 20. Dezember 2011 (Stand 1. Oktober 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -116,9 +116,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -164,6 +166,7 @@ nGS-Fundstelle
 2022-051
 2023-021
 2023-041
+2023-058
 
 Erlassdatum
 20.12.2011
@@ -188,6 +191,7 @@ Erlassdatum
 13.09.2022
 21.03.2023
 30.05.2023
+29.08.2023
 
 Vollzugsbeginn
 01.01.2012
@@ -212,10 +216,10 @@ Vollzugsbeginn
 01.10.2022
 01.04.2023
 01.07.2023
+01.10.2023
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -241,7 +245,6 @@ nGS-Fundstelle
 2018-023
 2018-035
 2018-066
-2019-041
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -257,7 +260,6 @@ Erlassdatum
 12.12.2017
 06.03.2018
 14.08.2018
-30.04.2019
 
 Vollzugsbeginn
 01.01.2012
@@ -272,11 +274,9 @@ Vollzugsbeginn
 01.02.2018
 01.04.2018
 01.10.2018
-01.06.2019
 
 Bestimmung
 Erlass
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -293,6 +293,7 @@ Anhang 1
 
 381.181
 Erlassdatum
+30.04.2019
 29.10.2019
 03.03.2020
 26.01.2021
@@ -302,10 +303,12 @@ Erlassdatum
 13.09.2022
 21.03.2023
 30.05.2023
+29.08.2023
 
 4
 
 Vollzugsbeginn
+01.06.2019
 01.01.2020
 01.05.2020
 01.02.2021
@@ -315,8 +318,11 @@ Vollzugsbeginn
 01.10.2022
 01.04.2023
 01.07.2023
+01.10.2023
 
 Bestimmung
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -337,8 +343,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2019-041
 2019-080
 2020-006
 2021-024
@@ -348,6 +357,7 @@ nGS-Fundstelle
 2022-051
 2023-021
 2023-041
+2023-058
 
 381.181
 Anhang
@@ -401,8 +411,8 @@ Evang. Pflegeheim Heiligkreuz
 …
 1.20
 Kursana Residenz
-1.217
-obvita Wohnen im Seniorenalter
+1.2110
+b51 Wohnen und Pflege im Alter
 
 1
 2
@@ -413,6 +423,7 @@ obvita Wohnen im Seniorenalter
 7
 8
 9
+10
 
 Standort
 
@@ -464,7 +475,7 @@ St.Gallen
 …
 …
 64
-60
+44
 
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
@@ -475,6 +486,7 @@ Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Aufgehoben durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
+Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
 
 381.181
 Nr.
@@ -666,21 +678,21 @@ Alters- und Pflegeheim Hof Haslach
 Senioren- und Spitexzentrum Verahus
 3.06
 Alters- und Pflegeheim Städtli
-3.077
+3.07 5
 Zentrum Rheinauen
-3.087
+3.086
 Altersheim Feldhof
 3.09
 Altersheim Geserhus Rebstein-Marbach
 3.103
 Alterswohnsitz Salvia
-3.115
+3.117
 Altensteig Pflege und Wohnen
 3.12
 Alters- und Pflegeheim Fahr
-3.13
-Haus Augiessen
-3.146
+3.135
+Alters- und Pflegezentrum Zehntfeld
+3.148
 Verein RHYBOOT
 
 1
@@ -690,6 +702,7 @@ Verein RHYBOOT
 5
 6
 7
+8
 
 Standort
 
@@ -711,7 +724,7 @@ Rebstein
 60
 48
 42
-78
+90
 74
 48
 
@@ -724,16 +737,17 @@ Altstätten
 24
 26
 80
-46
+102
 38
 
 Aufgehoben durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch Nachtrag vom 22. Januar 2013, nGS 48–62.
 Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
+Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
+Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
 Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
-Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 
 381.181
 Nr.
@@ -905,7 +919,7 @@ Name der Einrichtung
 6 Wahlkreis See-Gaster
 6.01
 Alters- und Pflegeheim Aeschen
-Altersheim Tschächli
+Alters- und Pflegeheim Tschächli
 6.02 1
 6.03 2
 Pflegezentren Eschenbach «Mürtschen»
@@ -987,7 +1001,7 @@ Gommiswald
 Jona
 Rapperswil-Jona
 
-Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
+Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
 Geändert durch XXIII. Nachtrag vom 30. Mai 2023, nGS 2023-041.
 Aufgehoben durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
@@ -1041,27 +1055,27 @@ Seniorenheim Neckertal
 Seniorenzentrum Solino
 7.043
 Alters- und Pflegeheime Ebnat-Kappel
-7.05 3
+7.05 4
 Tertianum Rosenau
 7.06
 Sonnegrund, Haus für Betagte
-7.07 4
+7.07 5
 Pflegeheim Rosengarten
-7.08 5
+7.08 6
 …
-7.09 6
+7.09 7
 Alters- und Pflegeheim Hofwis
-7.10 7
+7.10 8
 Alterszentrum Churfirsten
-7.118
-7.12 11
+7.119
+7.12 10
 
 …
 Pflege- und Kurhaus Dorfplatz
 
-7.139
-7.144
-7.1510
+7.1311
+7.145
+7.1512
 
 …
 Alters- und Pflegeheim Risi
@@ -1078,6 +1092,7 @@ Tertianum Krone
 9
 10
 11
+12
 
 Standort
 
@@ -1099,22 +1114,23 @@ Wattwil
 
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
+Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
 Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Aufgehoben durch Nachtrag vom 22. Januar 2013, nGS 48-62.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Aufgehoben durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
+Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
-Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 
 Plätze
 
 35
 68
 103
-106
+121
 75
 80
 20
