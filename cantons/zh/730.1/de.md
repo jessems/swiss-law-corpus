@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/220793/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Lieferung ab. Der Verkauf zu Tagespreisen ist zulässig, um überschüssige Ener
 2 Bei der Festsetzung der Gebühren werden nach Möglichkeit die
 tatsächlichen Kosten und die Art des Energiebezugs berücksichtigt.
 
-1. 10. 22 - 118
+1. 10. 23 - 122
 
 1
 
@@ -95,13 +95,18 @@ zusammenhängenden Energieversorgungsgebiets zur Durchführung
 einer Energieplanung verpflichten.
 2 Die Energieplanung kann für das Angebot der Wärmeversorgung
 mit leitungsgebundenen Energieträgern Gebietsausscheidungen enthalten, die insbesondere bei Massnahmen der Raumplanung als Entscheidungsgrundlage dienen.
-3 Die kommunale Energieplanung unterliegt der Genehmigung der
-Direktion.
+
 2
 
 Energiegesetz (EnerG)
 
 730.1
+
+3 Die in der Energieversorgung tätigen Unternehmen wirken an der
+Energieplanung mit. Sie und die Verbraucher liefern der Gemeinde die
+erforderlichen Auskünfte.36
+4 Die kommunale Energieplanung unterliegt der Genehmigung der
+Direktion.
 
 § 8.30
 
@@ -126,6 +131,15 @@ d. Erbringung von Energiedienstleistungen, insbesondere zur Bereitstellung von W
 § 8 c.19 1 Im zugewiesenen Gebiet ist ausschliesslich der Netzbetrei- Anschlussrecht
 und Anschlussber berechtigt, Netzanschlüsse für Endverbraucher zu erstellen.
 pflicht
+
+1. 10. 23 - 122
+
+3
+
+730.1
+
+Energiegesetz (EnerG)
+
 2 Ein Netzbetreiber ist verpflichtet, sämtliche Endverbraucher seines
 Gebiets anzuschliessen, ausgenommen diejenigen Endverbraucher, die
 von ihrem Anschlussrecht keinen Gebrauch machen wollen. Befindet
@@ -134,14 +148,6 @@ Im Streitfall entscheidet der Netzbetreiber mit Verfügung.
 3 Ein Netzbetreiber kann einen Endverbraucher ausserhalb seines
 Netzgebietes anschliessen, wenn dieser, die betroffenen Netzbetreiber
 und Gemeinden sowie die zuständige Direktion zustimmen.
-
-1. 10. 22 - 118
-
-3
-
-730.1
-
-Energiegesetz (EnerG)
 
 Angleichung
 unterschiedlicher Netznutzungstarife
@@ -172,23 +178,19 @@ mit Geräten zur Erfassung des Heizwärmeverbrauchs pro Gebäude auszurüsten, w
 zu über 75% wärmetechnisch saniert wird.
 5 Gebäude und Gebäudegruppen können von der Ausrüstungsund Abrechnungspflicht befreit werden, wenn besondere Verhältnisse
 es rechtfertigen.
-§ 10.9
-
-Deckung des
-Wärmebedarfs
-von Neubauten
-
-§ 10 a.33 1 Neubauten und Erweiterungen von bestehenden Gebäuden wie Aufstockungen oder Anbauten müssen so gebaut und ausgerüstet werden, dass für Heizung, Warmwasser, Lüftung und Klimatisierung möglichst wenig Energie benötigt wird.
-
 4
 
 Energiegesetz (EnerG)
 
 730.1
 
+§ 10.9
+§ 10 a.33 1 Neubauten und Erweiterungen von bestehenden Ge- Deckung des
+bäuden wie Aufstockungen oder Anbauten müssen so gebaut und aus- Wärmebedarfs
+gerüstet werden, dass für Heizung, Warmwasser, Lüftung und Klima- von Neubauten
+tisierung möglichst wenig Energie benötigt wird.
 2 Die Verordnung regelt Art und Umfang der Anforderungen an
 den Energieeinsatz. Sie berücksichtigt dabei insbesondere die Wirtschaftlichkeit sowie besondere Verhältnisse wie Verschattung oder Quartiersituationen.
-
 § 10 b.23 1 Ortsfeste elektrische Widerstandsheizungen zur Ge- Ortsfeste
 elektrische
 bäudebeheizung dürfen nicht
@@ -212,12 +214,8 @@ d. die Ausnahmen.
 § 11.24, 34 1 Der Energiebedarf von Neubauten für Heizung, Warm- Wärmeerzeuger
 wasser, Lüftung und Klimatisierung muss ohne CO2-Emissionen aus a. Grundsatz
 fossilen Brennstoffen gedeckt werden.
-2 Werden Wärmeerzeuger in bestehenden Bauten ersetzt, müssen
-ausschliesslich erneuerbare Energien eingesetzt werden, wenn dies
-a. technisch möglich ist und
-b. die Lebenszykluskosten um höchstens 5% erhöht.
 
-1. 10. 22 - 118
+1. 10. 23 - 122
 
 5
 
@@ -225,6 +223,10 @@ b. die Lebenszykluskosten um höchstens 5% erhöht.
 
 Energiegesetz (EnerG)
 
+2 Werden Wärmeerzeuger in bestehenden Bauten ersetzt, müssen
+ausschliesslich erneuerbare Energien eingesetzt werden, wenn dies
+a. technisch möglich ist und
+b. die Lebenszykluskosten um höchstens 5% erhöht.
 3 Die Lebenszykluskosten werden berechnet aus den Investitionskosten und den Betriebskosten über die Lebensdauer. In die Investitionskosten eingerechnet werden neben dem Ersatz des Wärmeerzeugers auch für den Betrieb notwendige Zusatzinvestitionen im und am
 Gebäude.
 4 Sind die Voraussetzungen von Abs. 2 für den Einsatz von ausschliesslich erneuerbaren Energien nicht erfüllt, sind beim Wärmeerzeugerersatz die Bauten so auszurüsten, dass der Anteil nichterneuerbarer
@@ -249,8 +251,6 @@ angerechnet werden.
 a. ein Anschluss an ein Gasnetz, wenn der geforderte Anteil im Versorgungsgebiet durch den Gasnetzbetreiber sichergestellt wird,
 b. der Abschluss einer Bezugsvereinbarung mit einem Energielieferanten oder
 c. eine Kombination aus lit. a und lit. b, die in der Summe den geforderten Anteil erreicht.
-3 Die Lieferung der erneuerbaren Brennstoffe ist in einem zentralen Register zu erfassen. Der Energielieferant bestätigt jährlich die Einhaltung von Abs. 1 und informiert die Gemeinden und den Kanton über
-Änderungen.
 
 6
 
@@ -258,6 +258,8 @@ Energiegesetz (EnerG)
 
 730.1
 
+3 Die Lieferung der erneuerbaren Brennstoffe ist in einem zentralen Register zu erfassen. Der Energielieferant bestätigt jährlich die Einhaltung von Abs. 1 und informiert die Gemeinden und den Kanton über
+Änderungen.
 4 Es wird sichergestellt, dass die gelieferten Mengen der zulässigen
 Brennstoffe der Energielieferanten mit den Angaben zu Produktion
 und Lager übereinstimmen. Diese Aufgabe kann Dritten übertragen
@@ -289,16 +291,17 @@ Interessen vorliegen und die zumutbaren Massnahmen für eine effiziente
 Energienutzung getroffen werden.
 3 Der Bau neuer und die Sanierung bestehender beheizter Freiluftbäder sowie der Ersatz und die wesentliche Änderung der technischen
 Einrichtungen zu deren Beheizung sind nur zulässig, wenn die Beheizung ausschliesslich mit erneuerbarer Energie oder mit nicht anderweitig nutzbarer Abwärme erfolgt.
-4 Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche
-gegen Wärmeverluste vorhanden ist.
 
-1. 10. 22 - 118
+1. 10. 23 - 122
 
 7
 
 730.1
 
 Energiegesetz (EnerG)
+
+4 Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche
+gegen Wärmeverluste vorhanden ist.
 
 Kompostierbare Abfälle
 
@@ -335,20 +338,17 @@ und Winterthur verpflichtet werden, ihren Energieverbrauch zu analysieren und zu
 2 Absatz 1 ist nicht anwendbar für Grossverbraucher, die sich verpflichten, individuell oder in einer Gruppe vom Regierungsrat vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten. Überdies kann sie der Regierungsrat von der Einhaltung näher zu
 bezeichnender energietechnischer Vorschriften entbinden.
 
-Gebäudeenergieausweis
-der Kantone
-
-§ 13 b.22 Der Regierungsrat kann für bestimmte Bauten die Erstellung eines Gebäudeenergieausweises der Kantone (GEAK) verlangen.
-
-Minergie
-
-§ 13 c.33 Die Direktion kann die Zertifizierungsstelle für den Minergie-Standard führen.
 8
 
 Energiegesetz (EnerG)
 
 730.1
 
+§ 13 b.22 Der Regierungsrat kann für bestimmte Bauten die Erstel- Gebäudelung eines Gebäudeenergieausweises der Kantone (GEAK) verlangen. energieausweis
+der Kantone
+
+§ 13 c.33 Die Direktion kann die Zertifizierungsstelle für den Miner- Minergie
+gie-Standard führen.
 § 13 d.33 1 In Nichtwohnbauten ist innerhalb dreier Jahre nach In- Betriebsbetriebsetzung eine Betriebsoptimierung für die Gewerke Heizung, optimierung
 Lüftung, Klima, Kälte, Sanitär, Elektro und Gebäudeautomation vorzunehmen. Ausgenommen sind Bauten und Anlagen von Grossverbrauchern, die mit der zuständigen Behörde eine Vereinbarung im Sinne
 von § 13 a abgeschlossen haben.
@@ -374,18 +374,19 @@ Pilotprojekte zur rationellen Energienutzung und zur Nutzung von Abwärme und er
 für die Energieversorgung sowie die Information, die Beratung und
 die berufliche Weiterbildung auf den Gebieten der Energieversorgung
 und -nutzung fördern.
-2 Der Kantonsrat bewilligt mindestens alle vier Jahre einen Rahmenkredit, aus dem der Regierungsrat oder die Direktion Subventionen gemäss Abs. 1 gewährt.
-3 Aus den Globalbeiträgen des Bundes aus der Teilzweckbindung
-der CO2-Abgabe zur Verminderung der CO2-Emissionen und der Verbesserung der Energieeffizienz bei Gebäuden können Subventionen
-gewährt werden.
 
-1. 10. 22 - 118
+1. 10. 23 - 122
 
 9
 
 730.1
 
 Energiegesetz (EnerG)
+
+2 Der Kantonsrat bewilligt mindestens alle vier Jahre einen Rahmenkredit, aus dem der Regierungsrat oder die Direktion Subventionen gemäss Abs. 1 gewährt.
+3 Aus den Globalbeiträgen des Bundes aus der Teilzweckbindung
+der CO2-Abgabe zur Verminderung der CO2-Emissionen und der Verbesserung der Energieeffizienz bei Gebäuden können Subventionen
+gewährt werden.
 
 IV. Schlussbestimmungen
 Vollzug
@@ -404,19 +405,31 @@ der Genehmigung durch den Kantonsrat.
 
 b. Direktion
 
-§ 17 a.33 Die Direktion kann
-a. Wärmedämmvorschriften erlassen,
-b. für untergeordnete Sachverhalte Vollzugsvereinfachungen vorsehen,
-c. Formvorschriften und Berechnungsregeln aufstellen,
-d. das Förderprogramm im Sinne von § 16 festlegen,
-e. den Dritten gemäss § 11 a Abs. 4 bezeichnen.
-
+a.
+b.
+c.
+d.
+e.
 Strafbestimmung
+
+§ 17 a.33 Die Direktion kann
+Wärmedämmvorschriften erlassen,
+für untergeordnete Sachverhalte Vollzugsvereinfachungen vorsehen,
+Formvorschriften und Berechnungsregeln aufstellen,
+das Förderprogramm im Sinne von § 16 festlegen,
+den Dritten gemäss § 11 a Abs. 4 bezeichnen.
 
 § 18. 1 Wer vorsätzlich den Bestimmungen der §§ 9, 10 a, 10 b,
 10 c, 11, 11 a, 12, 13 a Abs. 1 und 14 a dieses Gesetzes, den dazugehörigen Ausführungsbestimmungen und sich darauf stützenden Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis Fr. 20 000 bestraft.34
 2 Bei Gewinnsucht kann Busse in unbeschränkter Höhe ausgefällt
 werden.
+
+10
+
+Energiegesetz (EnerG)
+
+730.1
+
 3 Wer fahrlässig handelt, wird mit Busse bis Fr. 5000 bestraft. In
 besonders leichten Fällen kann auf Bestrafung verzichtet werden.
 4 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
@@ -424,12 +437,6 @@ besonders leichten Fällen kann auf Bestrafung verzichtet werden.
 sowie Inhaberinnen und Inhaber von Einzelfirmen haften solidarisch
 für Bussen und Kosten, die ihren Organen oder Hilfspersonen auferlegt werden. Im Verfahren stehen ihnen die gleichen Rechte wie den
 Beschuldigten zu.
-
-10
-
-Energiegesetz (EnerG)
-
-730.1
 
 § 19. Das Gesetz über die Raumplanung und das öffentliche Bau- Änderung
 recht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt bisherigen
@@ -450,6 +457,16 @@ Die bisherigen Zuständigkeiten gelten auch dann, wenn die Rechtsmittelfrist vor
 hat, aber erst nachher endet. Im Übrigen findet das neue Recht auf
 hängige Verfahren Anwendung.
 
+1. 10. 23 - 122
+
+11
+
+Inkrafttreten
+
+730.1
+
+Energiegesetz (EnerG)
+
 Übergangsbestimmung zur Änderung vom 26. Oktober 2020
 (OS 77, 361)
 § 9 Abs. 3 tritt drei Jahre nach Inkrafttreten dieser Gesetzesänderung in Kraft.
@@ -459,21 +476,8 @@ hängige Verfahren Anwendung.
 OS 48, 757.
 SR 730.
 3 SR 734.7.
-2
-
-1. 10. 22 - 118
-
-11
-
-Inkrafttreten
-
-730.1
-4
-
-Energiegesetz (EnerG)
-
-Aufgehoben per 1. Januar 1999.
-Text siehe OS 48, 757.
+4 Aufgehoben per 1. Januar 1999.
+5 Text siehe OS 48, 757.
 6 In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
 7 Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996
 (OS 53, 302).
@@ -502,7 +506,17 @@ seit 1. September 2010.
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 19 Eingefügt durch G vom 20. September 2010 (OS 66, 55; ABl 2009, 1706). In
 Kraft seit 1. März 2011.
-20 Fassung gemäss G vom 20. September 2010 (OS 66, 55; ABl 2009, 1706). In
+2
+
+12
+
+Energiegesetz (EnerG)
+
+730.1
+
+20
+
+Fassung gemäss G vom 20. September 2010 (OS 66, 55; ABl 2009, 1706). In
 Kraft seit 1. März 2011.
 21 Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl
 2009, 172). In Kraft seit 1. Januar 2012.
@@ -514,17 +528,7 @@ Kraft seit 1. März 2011.
 seit 1. Juni 2013.
 25 Fassung gemäss Planungs- und Baugesetz vom 28. Oktober 2013 (OS 69, 262;
 ABl 2011, 1119). In Kraft seit 1. Juli 2014.
-5
-
-12
-
-Energiegesetz (EnerG)
-
-730.1
-
-26
-
-Eingefügt durch G vom 20. Januar 2014 (OS 70, 257; ABl 2012, 960). In Kraft
+26 Eingefügt durch G vom 20. Januar 2014 (OS 70, 257; ABl 2012, 960). In Kraft
 seit 1. Januar 2016.
 27 Fassung gemäss G vom 20. Januar 2014 (OS 70, 257; ABl 2012, 960). In Kraft
 seit 1. Januar 2016.
@@ -543,7 +547,8 @@ seit 1. September 2022.
 seit 1. September 2022.
 35 Aufgehoben durch G vom 19. April 2021 (OS 77, 363; ABl 2020-05-15). In Kraft
 seit 1. September 2022.
-
-1. 10. 22 - 118
+36 Eingefügt durch G vom 5. Dezember 2022 (OS 78, 376; ABl 2022-07-08). In
+Kraft seit 1. Oktober 2023.
+1. 10. 23 - 122
 
 13
