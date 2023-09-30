@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.6.1"
 title: "Gesetz über die Steuer zum Ausgleich der Verminderung des Kulturlandes"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.6.1/versions/6360/show_as_json"
+version: "2023-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.6.1/versions/8689/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6003"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'impôt destiné à compenser la diminution de l'aire agricole
 
 (LIAA)
 
-du 28.09.1993 (version entrée en vigueur le 01.01.2018)
+du 28.09.1993 (version entrée en vigueur le 01.10.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -29,13 +29,22 @@ Décrète:
 
 ###### Art. 1 Objet
 
-<sup>1</sup> L'Etat prélève un impôt destiné à compenser la diminution de l'aire agricole (ci-après: l'impôt) sur les terrains dont la mise en zone constructible a été approuvée avant l'entrée en vigueur de la modification du 15 mars 2016 de la loi sur l'aménagement du territoire et les constructions.
+<sup>1</sup> L'Etat prélève un impôt destiné à compenser la diminution de l'aire agricole (ci-après: l'impôt).
+
+###### Art. 1a Champ d'application en lien avec la taxe sur la plus-value
+
+<sup>1</sup> L'impôt est prélevé sur les terrains qui ne sont pas assujettis à la taxe sur la plus-value, soit:
+
+- a) les bien-fonds dont la mise en zone constructible a été approuvée avant le 1<sup>er</sup> janvier 2018 et
+- b) les bien-fonds dont la mise en zone constructible a été approuvée après le 1<sup>er</sup> janvier 2018 lorsque l'acte d'aliénation de ces terrains (art. 3 et 4) a été signé avant cette date.
+
+<sup>2</sup> Lorsqu'un bien-fonds dont la mise en zone constructible a été approuvée avant le 1<sup>er</sup> janvier 2018 a fait l'objet, après cette date, d'un changement d'affectation ou d'une augmentation de possibilités de construire donnant lieu au prélèvement de la taxe sur la plus-value, l'impôt est calculé sur la base de la valeur vénale du terrain sans la plus-value résultant de la nouvelle mesure d'aménagement.
 
 ###### Art. 2 Affectation
 
 <sup>1</sup> Le produit de l'impôt est versé au Fonds des améliorations foncières (ci-après: le fonds).
 
-<sup>2</sup> L'utilisation du fonds est régie par les articles 188 à 192 de la loi du 30 mai 1990 sur les améliorations foncières.
+<sup>2</sup> L'utilisation du fonds est régie par les articles 188 à 192 de la loi du 30 mai 1990 sur les améliorations foncières[^1].
 
 <sup>3</sup> Le Conseil d'Etat fait rapport au Grand Conseil sur le produit de la perception de l'impôt et sur son utilisation, dans le compte rendu annuel.
 
@@ -45,7 +54,7 @@ Décrète:
 
 <sup>2</sup> Lorsque le terrain a été soustrait à l'aire agricole dans les deux ans avant son aliénation, l'impôt est prélevé lors de celle-ci dans la mesure où il n'a pas été prélevé antérieurement.
 
-<sup>3</sup> L'impôt n'est pas prélevé si l'aliénation du terrain n'a pas eu lieu avant l'entrée en force d'un changement d'affectation de la zone qui entraîne une plus-value en application de l'article 113a al. 2 let. b LATeC.
+<sup>3</sup> …
 
 ###### Art. 4 Aliénation
 
@@ -71,7 +80,7 @@ Décrète:
 
 <sup>1</sup> Le droit de taxer se prescrit par cinq ans à compter du jour de la conclusion de l'acte d'aliénation donnant lieu à prélèvement.
 
-<sup>2</sup> L'article 151 al. 2 et 3 de la loi du 6 juin 2000 sur les impôts cantonaux directs est applicable par analogie à la suspension et à l'interruption de la prescription.
+<sup>2</sup> L'article 151 al. 2 et 3 de la loi du 6 juin 2000 sur les impôts cantonaux directs[^2] est applicable par analogie à la suspension et à l'interruption de la prescription.
 
 <sup>3</sup> Le droit de taxer se périme par dix ans à compter du jour de la conclusion de l'acte d'aliénation donnant lieu à prélèvement, sous réserve d'un délai plus long du droit de sanctionner.
 
@@ -94,9 +103,9 @@ Décrète:
 <sup>1</sup> Les autorités d'application sont:
 
 - a) le Conseil d'Etat;
-- b) la Direction en charge de l'agriculture[^1] (ci-après: la Direction);
+- b) la Direction en charge de l'agriculture[^3] (ci-après: la Direction);
 - c) les conservateurs du registre foncier;
-- d) le service chargé de l'encaissement[^2] .
+- d) le service chargé de l'encaissement[^4] .
 
 <sup>2</sup> Le Service cantonal des contributions communique sur demande les éléments nécessaires à l'application de la présente loi. Ces données peuvent être rendues accessibles au moyen d'une procédure d'appel électronique.
 
@@ -130,7 +139,7 @@ Décrète:
 
 <sup>1</sup> La taxation se fait sur la base des pièces justificatives jointes à la réquisition d'inscription au registre foncier.
 
-<sup>2</sup> Elle se fait également à partir des indications complémentaires que doivent fournir, sur demande, le débiteur de l'impôt ou son représentant à l'acte, l'officier public instrumentant, les éventuelles autres parties à l'acte ainsi que la commune concernée. Les articles 142, 149, 159, 160 et 162 de la loi du 6 juin 2000 sur les impôts cantonaux directs sont au surplus applicables.
+<sup>2</sup> Elle se fait également à partir des indications complémentaires que doivent fournir, sur demande, le débiteur de l'impôt ou son représentant à l'acte, l'officier public instrumentant, les éventuelles autres parties à l'acte ainsi que la commune concernée. Les articles 142, 149, 159, 160 et 162 de la loi du 6 juin 2000 sur les impôts cantonaux directs[^5] sont au surplus applicables.
 
 <sup>3</sup> Au besoin, l'autorité de taxation soumet le cas à une commission d'estimation.
 
@@ -174,7 +183,7 @@ Décrète:
 
 ###### Art. 22 Recours – Procédure
 
-<sup>1</sup> La procédure de recours est régie par le code de procédure et de juridiction administrative, sous réserve des dispositions qui suivent.
+<sup>1</sup> La procédure de recours est régie par le code de procédure et de juridiction administrative[^6], sous réserve des dispositions qui suivent.
 
 ###### Art. 23 Recours – Effet suspensif
 
@@ -192,7 +201,7 @@ Décrète:
 
 ###### Art. 25 Révision
 
-<sup>1</sup> Les décisions passées en force peuvent être révisées pour les motifs et selon la procédure prévus par les articles 188, 189 et 190 de la loi du 6 juin 2000 sur les impôts cantonaux directs applicables par analogie.
+<sup>1</sup> Les décisions passées en force peuvent être révisées pour les motifs et selon la procédure prévus par les articles 188, 189 et 190 de la loi du 6 juin 2000 sur les impôts cantonaux directs[^7] applicables par analogie.
 
 # 5 Perception
 
@@ -202,7 +211,7 @@ Décrète:
 
 ###### Art. 27 Intérêt moratoire
 
-<sup>1</sup> Pour l'impôt non payé dans le délai, il est dû dès l'échéance un intérêt moratoire dont le taux correspond à celui qui est fixé en application de l'article 207 al. 3 de la loi du 6 juin 2000 sur les impôts cantonaux directs.
+<sup>1</sup> Pour l'impôt non payé dans le délai, il est dû dès l'échéance un intérêt moratoire dont le taux correspond à celui qui est fixé en application de l'article 207 al. 3 de la loi du 6 juin 2000 sur les impôts cantonaux directs[^8].
 
 ###### Art. 28 Sommation et poursuite
 
@@ -240,7 +249,7 @@ Décrète:
 
 ###### Art. 33 Demande en restitution de l'indu
 
-<sup>1</sup> Dans les cas prévus à l'article 213 al. 1 de la loi du 6 juin 2000 sur les impôts cantonaux directs, le débiteur peut demander la restitution de l'impôt, de l'intérêt moratoire ou de l'amende qu'il a payés.
+<sup>1</sup> Dans les cas prévus à l'article 213 al. 1 de la loi du 6 juin 2000 sur les impôts cantonaux directs[^9], le débiteur peut demander la restitution de l'impôt, de l'intérêt moratoire ou de l'amende qu'il a payés.
 
 <sup>2</sup> La demande doit être formulée par écrit, motivée et adressée à l'autorité de taxation.
 
@@ -312,9 +321,9 @@ Décrète:
 
 ###### Art. 44 Application du droit pénal et de la procédure pénale
 
-<sup>1</sup> Les dispositions générales du code pénal suisse sont applicables, sous réserve des règles spéciales figurant aux articles 45 et 46.
+<sup>1</sup> Les dispositions générales du code pénal suisse[^10] sont applicables, sous réserve des règles spéciales figurant aux articles 45 et 46.
 
-<sup>2</sup> La poursuite et le jugement des délits fiscaux ont lieu conformément à la loi sur la justice.
+<sup>2</sup> La poursuite et le jugement des délits fiscaux ont lieu conformément à la loi sur la justice[^11].
 
 # 6.3 Prescription et péremption
 
@@ -352,7 +361,7 @@ Décrète:
 
 ###### Art. 51 Durée de validité
 
-<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de cette loi dont il fixe la date d'entrée en vigueur.[^3]
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de cette loi dont il fixe la date d'entrée en vigueur.[^12]
 
 <sup>2</sup> Cette loi est applicable pendant quinze ans à compter de l'entrée en vigueur de la modification du 15 mars 2016 de la loi sur l'aménagement du territoire et les constructions.
 
@@ -408,6 +417,9 @@ BL/AGS 1993 f 449 / d 452
 | 15.03.2016 | Art. 3 | modifié | 01.01.2018 | 2016_050 |
 | 15.03.2016 | Art. 51 | modifié | 01.01.2018 | 2016_050 |
 | 06.05.2016 | Art. 51 | modifié | 01.01.2018 | 2016_050a |
+| 15.12.2022 | Art. 1 al. 1 | modifié | 01.10.2023 | 2022_144 |
+| 15.12.2022 | Art. 1a | introduit | 01.10.2023 | 2022_144 |
+| 15.12.2022 | Art. 3 al. 3 | abrogé | 01.10.2023 | 2022_144 |
 
 # Tableau des modifications – Par article
 
@@ -415,7 +427,10 @@ BL/AGS 1993 f 449 / d 452
 |---|---|---|---|---|
 | Acte | acte de base | 28.09.1993 | 01.01.1994 | BL/AGS 1993 f 449 / d 452 |
 | Art. 1 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
+| Art. 1 al. 1 | modifié | 15.12.2022 | 01.10.2023 | 2022_144 |
+| Art. 1a | introduit | 15.12.2022 | 01.10.2023 | 2022_144 |
 | Art. 3 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
+| Art. 3 al. 3 | abrogé | 15.12.2022 | 01.10.2023 | 2022_144 |
 | Art. 7 | modifié | 01.05.1996 | 01.01.1997 | BL/AGS 1996 f 185 / d 187 |
 | Art. 7 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 8 | modifié | 18.11.2004 | 01.01.2005 | 2004_140 |
@@ -456,6 +471,15 @@ BL/AGS 1993 f 449 / d 452
 | Art. 51 | modifié | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 51 | modifié | 06.05.2016 | 01.01.2018 | 2016_050a |
 
-[^1]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
-[^2]: Actuellement: Service financier cantonal.
-[^3]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1994 (ACE 10.01.1994).
+[^1]: RSF 917.1
+[^2]: RSF 631.1
+[^3]: Actuellement: Direction des institutions, de l'agriculture et des forêts.
+[^4]: Actuellement: Service financier cantonal.
+[^5]: RSF 631.1
+[^6]: RSF 150.1
+[^7]: RSF 631.1
+[^8]: RSF 631.1
+[^9]: RSF 631.1
+[^10]: RS 311.0
+[^11]: RSF 130.1
+[^12]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1994 (ACE 10.01.1994).
