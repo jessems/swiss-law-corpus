@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.152"
 title: "Personalreglement des Universitätsspitals Zürich"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/221389/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232459/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23617"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Anstellung von Personal mittels öffentlich-rechtlichen oder privatrechtlichen V
 die Anstellung von Personal des Spitalrates,
 die Ernennung der Mitglieder der Spitaldirektion,
 
-1. 10. 22 - 118
+1. 10. 23 - 122
 
 1
 
@@ -65,12 +65,17 @@ von Gesamtarbeitsverträgen für Personal des Universitätsspitals,
 g. den Abschluss und die Änderung von sowie den Beitritt zu Gesamtarbeitsverträgen,
 h. weitere Aufgaben gemäss diesem Reglement.
 2 Er ist zuständig zur Festlegung:
+14
+a. des Umfangs von zusätzlichen Mitteln für die Lohnentwicklung
+gemäss § 9 a,
 b. der Entschädigung von Nacht- und Wochenendarbeit sowie von
 Pikett- und Präsenzdienst gemäss § 12,
 c. des Prämienanteils des Personals an einer allfälligen Krankentaggeldversicherung gemäss § 14,
-d. der Beiträge an die Verpflegung und die Abonnemente des öffentlichen Verkehrs für Mitarbeitende, die an mehreren Standorten tätig
-sind,
-f. von Sozialplänen gemäss § 27 PG4.
+d. der Beiträge an die Verpflegung und die Abonnemente des öffentlichen Verkehrs für Mitarbeitende, die an mehreren Standorten
+tätig sind,
+e.15
+f.
+von Sozialplänen gemäss § 27 PG4.
 b. Spitaldirektion
 
 § 3. 1 Die Spitaldirektion ist Anstellungsbehörde des Universitätsspitals und für alle Personalangelegenheiten zuständig, die nicht in der
@@ -110,12 +115,12 @@ Abs. 1 USZG8 durch einen privatrechtlichen Vertrag begründet wird.
 Möglichkeit der Kündigung begründet.
 2 Befristete Arbeitsverhältnisse sind zulässig:
 a. im Rahmen von § 13 Abs. 2 PG4,
-b. für Stellen, die der Aus-, Fort- und Weiterbildung sowie der Forschung dienen, wie namentlich Assistenzarzt- und Oberarztstellen,
+b.14 für Stellen, die der Aus-, Fort- und Weiterbildung sowie der Forschung dienen, insbesondere Assistenzarzt- und Oberarztstellen,
 c. bei Anstellungen, bei denen der Lohn durch Drittmittel finanziert
 wird,
 d. bei Anstellungen zur Nachwuchsförderung oder zur Bearbeitung
-von befristeten Projekten oder anderen besonderen Aufgaben, die
-eine Anstellung auf Zeit erfordern.
+von befristeten Projekten oder anderen besonderen Aufgaben,
+die eine Anstellung auf Zeit erfordern.
 3 Befristungen gemäss Abs. 2 lit. b–d sind höchstens auf sieben Jahre
 zulässig. Eine einmalige Verlängerung auf insgesamt höchstens zehn
 Jahre ist möglich. Bei Assistenzärztinnen und -ärzten gelten diese Einschränkungen nicht.
@@ -127,7 +132,7 @@ unbefristet.
 7 Ist eine Mitarbeiterin am Ende eines befristeten Anstellungsverhältnisses schwanger oder im Mutterschaftsurlaub, verlängert sich das
 Anstellungsverhältnis bis zum Ende des Mutterschaftsurlaubs.
 
-1. 10. 22 - 118
+1. 10. 23 - 122
 
 3
 
@@ -187,6 +192,10 @@ Personalreglement des Universitätsspitals Zürich (PR-USZ)
 
 813.152
 
+§ 9 a.14 1 Der Spitalrat entscheidet auf Antrag der Spitaldirektion b. Entwicklung
+über die jährliche Lohnentwicklung und den Teuerungsausgleich.
+2 Er kann für einzelne Personalgruppen unterschiedliche Lohnentwicklungen vorsehen.
+3 Die Lohnentwicklung orientiert sich am Arbeitsmarkt im Gesundheitswesen und berücksichtigt die finanzielle Situation des Universitätsspitals.
 § 10.12 1 Die Vergütung der Mitglieder der Spitaldirektion und des c. variabler
 mit öffentlich-rechtlichem Vertrag angestellten Personals kann einen Vergütungsbestandteil
 variablen Bestandteil enthalten.
@@ -210,20 +219,22 @@ Dritte erzielt werden.
 des Kantons Zürich versichert. Die übrigen Vergütungsbestandteile können bei anderen Vorsorgeeinrichtungen versichert werden. Die Versicherung der Vergütung der Oberärztinnen und Oberärzte richtet sich nach
 § 15 Abs. 2 USZG.
 5 Der Spitalrat erlässt ein Vergütungsreglement.
-§ 12.12 1 Der Spitalrat regelt die Entschädigung für Nacht- und Wo- Nacht- und
-chenendarbeit gemäss § 132 der Vollzugsverordnung zum Personalgesetz WochenendPikettvom 19. Mai 1999 (VVO)5 sowie für Pikett- und Präsenzdienst gemäss arbeit,
-und Präsenz§ 133 VVO.
-dienst
-2 Die Entschädigung entspricht mindestens dem kantonalen Ansatz.
-§ 13.13
 
-1. 10. 22 - 118
+1. 10. 23 - 122
 
 5
 
 813.152
+Nacht- und
+Wochenendarbeit, Pikettund Präsenzdienst
 
 Personalreglement des Universitätsspitals Zürich (PR-USZ)
+
+§ 12.12 1 Der Spitalrat regelt die Entschädigung für Nacht- und Wochenendarbeit gemäss § 132 der Vollzugsverordnung zum Personalgesetz
+vom 19. Mai 1999 (VVO)5 sowie für Pikett- und Präsenzdienst gemäss
+§ 133 VVO.
+2 Die Entschädigung entspricht mindestens dem kantonalen Ansatz.
+§ 13.13
 
 Versicherungen
 
@@ -247,32 +258,26 @@ zu genehmigen sind.
 D. Nebenbeschäftigungen und öffentliche Ämter12
 Begriffe
 
-Nebenbeschäftigungen
-a. Zulässigkeit
-
 § 16.12 1 Als Nebenbeschäftigung gilt jede Ausübung einer selbstständigen oder unselbstständigen Tätigkeit neben der Anstellung am
 Universitätsspital, insbesondere Beratungstätigkeiten, Lehrverpflichtungen oder die Wahrnehmung von Organfunktionen bei Dritten.
 2 Als öffentliches Amt gilt die Mitgliedschaft in einem Parlament
 oder einer Exekutive, die Tätigkeit an einem Gericht oder in einer Kommission der Eidgenossenschaft, eines Kantons, einer Gemeinde, einer
 Kirchgemeinde oder einer anderen Körperschaft des öffentlichen Rechts.
-a.
-b.
-c.
-d.
 
 6
-
-§ 17.12 1 Nebenbeschäftigungen sind nur zulässig, wenn
-die Aufgabenerfüllung der oder des Angestellten nicht beeinträchtigt wird,
-die Tätigkeit mit der Stellung der oder des Angestellten am Universitätsspital vereinbar ist,
-die Interessen des Universitätsspitals, insbesondere seine Interessen
-als Arbeitgeber, nicht beeinträchtigt werden,
-das Universitätsspital nicht konkurrenziert wird,
 
 Personalreglement des Universitätsspitals Zürich (PR-USZ)
 
 813.152
 
+§ 17.12 1 Nebenbeschäftigungen sind nur zulässig, wenn
+Nebena. die Aufgabenerfüllung der oder des Angestellten nicht beeinträch- beschäftigungen
+a. Zulässigkeit
+tigt wird,
+b. die Tätigkeit mit der Stellung der oder des Angestellten am Universitätsspital vereinbar ist,
+c. die Interessen des Universitätsspitals, insbesondere seine Interessen
+als Arbeitgeber, nicht beeinträchtigt werden,
+d. das Universitätsspital nicht konkurrenziert wird,
 e. nicht der Eindruck erweckt wird, es handle sich um eine Leistung
 des Universitätsspitals,
 f. die Interessen anderer Angestellter des Universitätsspitals nicht beeinträchtigt werden.
@@ -293,21 +298,27 @@ sind sie vom Bewilligungserfordernis entbunden, soweit die Nebenbeschäftigungen
 3 Die Spitaldirektion kann die Bewilligungen gemäss §§ 57 der Personalverordnung der Universität Zürich vom 29. November 20147 einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
 4 Sie kann die Abgeltung der Infrastruktur- und Personalkosten verlangen. In Absprache mit der Universität kann sie einen Teil der erzielten Nebeneinkünfte als Abgabe einfordern und Bewilligungen nach
 Abs. 2 unter Auflagen erteilen.
-§ 21.12 Die Ausübung öffentlicher Ämter richtet sich nach dem Per- Öffentliche
-Ämter
-sonalgesetz.
-§ 22. 1 Die Spitaldirektion erlässt Ausführungsbestimmungen über Ausführungsdie Nebenbeschäftigungen und die Tätigkeit im Rahmen öffentlicher bestimmungen
-Ämter. Sie regelt dabei insbesondere das Verfahren, die Auflagen, die
-Abgeltungen und die Abgaben.12
-2 Sie achtet auf eine weitgehende Harmonisierung mit den Vorschriften der Universität Zürich. Sie kann mit den zuständigen Organen der Universität ein gemeinsames Reglement erlassen.
 
-1. 10. 22 - 118
+1. 10. 23 - 122
 
 7
 
 813.152
 
 Personalreglement des Universitätsspitals Zürich (PR-USZ)
+
+Öffentliche
+Ämter
+
+§ 21.12 Die Ausübung öffentlicher Ämter richtet sich nach dem Personalgesetz.
+
+Ausführungsbestimmungen
+
+§ 22. 1 Die Spitaldirektion erlässt Ausführungsbestimmungen über
+die Nebenbeschäftigungen und die Tätigkeit im Rahmen öffentlicher
+Ämter. Sie regelt dabei insbesondere das Verfahren, die Auflagen, die
+Abgeltungen und die Abgaben.12
+2 Sie achtet auf eine weitgehende Harmonisierung mit den Vorschriften der Universität Zürich. Sie kann mit den zuständigen Organen der Universität ein gemeinsames Reglement erlassen.
 
 E. Erfindungen und urheberrechtlich geschützte Werke
 Grundsatz
@@ -337,26 +348,21 @@ Vereinbarungen getroffen wurden.
 geschützten Werkes von erheblicher wirtschaftlicher oder technischer
 Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene Vergütung. Das Obligationenrecht gilt sinngemäss.
 
-Weitere
-Arbeitsergebnisse
-
-§ 25 a.11 1 Vorbehältlich §§ 24 und 25 stehen sämtliche in Ausübung
-der dienstlichen Tätigkeit geschaffenen Ergebnisse, insbesondere Protokolle, Skizzen, Laborbücher und Produkte, im Eigentum des Universitätsspitals.
-2 Vorbehalten sind anderslautende vertragliche Vereinbarungen.
-
-F. Schluss- und Übergangsbestimmungen
-Bestehende
-Arbeitsverhältnisse
-
-§ 26. Die Spitaldirektion passt Bewilligungen, Auflagen und andere, im Zeitpunkt des Inkrafttretens dieses Reglements bestehende
-Dauerrechtsverhältnisse an die Vorgaben dieses Reglements an.
-
 8
 
 Personalreglement des Universitätsspitals Zürich (PR-USZ)
 
 813.152
 
+§ 25 a.11 1 Vorbehältlich §§ 24 und 25 stehen sämtliche in Ausübung Weitere
+der dienstlichen Tätigkeit geschaffenen Ergebnisse, insbesondere Proto- Arbeitskolle, Skizzen, Laborbücher und Produkte, im Eigentum des Universi- ergebnisse
+tätsspitals.
+2 Vorbehalten sind anderslautende vertragliche Vereinbarungen.
+
+F. Schluss- und Übergangsbestimmungen
+§ 26. Die Spitaldirektion passt Bewilligungen, Auflagen und an- Bestehende
+dere, im Zeitpunkt des Inkrafttretens dieses Reglements bestehende Arbeitsverhältnisse
+Dauerrechtsverhältnisse an die Vorgaben dieses Reglements an.
 § 27. Dieses Personalreglement tritt am ersten Tag des zweiten Inkrafttreten
 Monats nach seiner Genehmigung durch den Regierungsrat2 in Kraft3.
 
@@ -379,8 +385,11 @@ seit 1. August 2022 (ABl 2022-08-19).
 seit 1. August 2022 (ABl 2022-08-19).
 13 Aufgehoben durch B vom 9. März 2022 (OS 77, 438; ABl 2022-04-08). In Kraft
 seit 1. August 2022 (ABl 2022-08-19).
+14 Inkrafttreten: 1. Oktober 2023 (OS 78, 377; ABl 2023-09-15).
+15 Aufgehoben durch Urteil des Verwaltungsgerichts vom 2. März 2023 (AN.
+2022.00006).
 2
 
-1. 10. 22 - 118
+1. 10. 23 - 122
 
 9
