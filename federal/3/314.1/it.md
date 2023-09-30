@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Legge del 18 marzo 2016 sulle multe disciplinari (LMD)"
 short: "LMD"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2017-725-20230101-it-xml-3.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2017-725-20231001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sulle multe disciplinari
 
 (LMD)
 
-del 18 marzo 2016 (Stato 1° gennaio 2023)
+del 18 marzo 2016 (Stato 1° ottobre 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -111,7 +111,7 @@ Le infrazioni non sono neppure punite nella procedura della multa disciplinare s
 
 ###### Art. 7 Responsabilità del detentore del veicolo
 
-<sup>1</sup> Se il conducente di un veicolo non viene sorpreso o fermato al momento dell’infrazione alla LCStr[^28], alle ordinanze emanate in virtù della stessa oppure alla LUSN[^29], la multa è inflitta al detentore del veicolo indicato nella licenza di circolazione.
+<sup>1</sup> Se il conducente di un veicolo non viene sorpreso o fermato al momento dell’in-frazione alla LCStr[^28], alle ordinanze emanate in virtù della stessa oppure alla LUSN[^29], la multa è inflitta alla persona fisica o giuridica indicata nella licenza di circolazione come detentore del veicolo.[^30]
 
 <sup>2</sup> La multa è comunicata per scritto al detentore indicato nella licenza di circolazione. Questi può pagarla entro 30 giorni.
 
@@ -123,7 +123,7 @@ Le infrazioni non sono neppure punite nella procedura della multa disciplinare s
 
 ###### Art. 8 Messa al sicuro e confisca
 
-<sup>1</sup> Con la riscossione della multa disciplinare sono messi al sicuro oggetti e valori patrimoniali che vanno confiscati secondo gli articoli 69 e 70 del Codice penale[^30].
+<sup>1</sup> Con la riscossione della multa disciplinare sono messi al sicuro oggetti e valori patrimoniali che vanno confiscati secondo gli articoli 69 e 70 del Codice penale[^31].
 
 <sup>2</sup> Gli oggetti e i valori patrimoniali messi al sicuro sono considerati confiscati con il pagamento della multa.
 
@@ -177,7 +177,7 @@ Nella procedura della multa disciplinare non sono riscosse spese.
 
 <sup>1</sup> Il rappresentante dell’organo competente comunica all’imputato che egli può opporsi alla procedura della multa disciplinare.
 
-<sup>2</sup> Se l’imputato si oppone alla procedura, è avviato un procedimento penale ordinario; è fatto salvo l’articolo 15 capoverso 3 LUSN[^31].
+<sup>2</sup> Se l’imputato si oppone alla procedura, è avviato un procedimento penale ordinario; è fatto salvo l’articolo 15 capoverso 3 LUSN[^32].
 
 ###### Art. 14 Multa disciplinare nella procedura penale ordinaria
 
@@ -193,11 +193,11 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 17 Coordinamento
 
-All’entrata in vigore della legge del 20 giugno 2014[^32] sulle derrate alimentari la disposizione qui appresso della presente legge avrà il seguente tenore:
+All’entrata in vigore della legge del 20 giugno 2014[^33] sulle derrate alimentari la disposizione qui appresso della presente legge avrà il seguente tenore:
 
 Art. 1 cpv. 1 lett. a n. 12
 
-... [^33]
+... [^34]
 
 ###### Art. 18 Referendum ed entrata in vigore
 
@@ -205,7 +205,7 @@ Art. 1 cpv. 1 lett. a n. 12
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2020[^34]
+Data dell’entrata in vigore: 1° gennaio 2020[^35]
 
 Allegato
 
@@ -215,13 +215,13 @@ Allegato
 
 I
 
-La legge del 24 giugno 1970[^35] sulle multe disciplinari è abrogata.
+La legge del 24 giugno 1970[^36] sulle multe disciplinari è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^36]
+...[^37]
 
 [^1]: RS 101
 [^2]: FF 2015 869
@@ -252,10 +252,11 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^27]: RS 312.0
 [^28]: RS 741.01
 [^29]: RS 741.71
-[^30]: RS 311.0
-[^31]: RS 741.71
-[^32]: RS 817.0
-[^33]: Testo inserito qui avanti.
-[^34]: O del 16 gen. 2019 (RU 2019 527).
-[^35]: [RU 1972 666, 1996 1075, 2006 3545 art. 44 n. 4, 2012 6291]
-[^36]: Le mod. possono essere consultate alla RU 2017 6559.
+[^30]: Nuovo testo giusta l’all. 1 n. II 1 della LF del 17 mar. 2023, in vigore dal 1° ott. 2023 (RU 2023 453; FF 2021 3026).
+[^31]: RS 311.0
+[^32]: RS 741.71
+[^33]: RS 817.0
+[^34]: Testo inserito qui avanti.
+[^35]: O del 16 gen. 2019 (RU 2019 527).
+[^36]: [RU 1972 666, 1996 1075, 2006 3545 art. 44 n. 4, 2012 6291]
+[^37]: Le mod. possono essere consultate alla RU 2017 6559.
