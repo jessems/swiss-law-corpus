@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Règlement du 17 janvier 1961 sur l'assurance-invalidité (RAI)"
 short: "RAI"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20230901-fr-xml-3.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20231001-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement<br>sur l’assurance-invalidité
 
 (RAI)[^1]
 
-du 17 janvier 1961 (État le 1<sup>er</sup> septembre 2023)
+du 17 janvier 1961 (État le 1<sup>er</sup> octobre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -218,17 +218,17 @@ L’OFSP peut facturer annuellement au Fonds de compensation de l’AI les coût
 
 Pour autant qu’ils figurent sur les listes visées à l’art. 52, al. 1, LAMal[^33], l’assurance-invalidité rembourse:
 
-- a. les spécialités pharmaceutiques et les médicaments confectionnés;
-- b. les produits et les substances actives et auxiliaires employés pour la prescription magistrale;
-- c. les analyses de laboratoire, et
-- d. les moyens et appareils diagnostiques ou thérapeutiques.
+- a. les spécialités pharmaceutiques et les médicaments confectionnés, et
+- b. les produits et les substances actives et auxiliaires employés pour la prescription magistrale.
 
 <sup>2</sup>
 
 Elle rembourse aussi:
 
 - a. les médicaments destinés au traitement des infirmités congénitales au sens de l’art. 3<sup>sexies</sup>;
-- b. les mesures diagnostiques servant au diagnostic ou au traitement d’une infirmité congénitale et de ses séquelles.
+- b. les mesures diagnostiques servant au diagnostic ou au traitement d’une infirmité congénitale et de ses séquelles;
+- c. les analyses de laboratoire, et
+- d. les moyens et appareils diagnostiques ou thérapeutiques.
 
 ###### Art. 3<sup>decies</sup>[^34] Remboursement de médicaments dans des cas particuliers
 
@@ -2181,7 +2181,7 @@ Les conventions existantes entre l’OFAS et les titulaires d’autorisation qui
 [^29]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^30]: RS 832.102
 [^31]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
-[^32]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
+[^32]: Introduit par le ch. I de l’O du 3 nov. 2021 (RO 2021 706). Nouvelle teneur selon le ch. I de l’O du 6 sept. 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 509).
 [^33]: RS 832.10
 [^34]: Introduit par le ch. I de l’O du 3 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 706).
 [^35]: RS 832.10

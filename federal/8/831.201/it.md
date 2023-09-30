@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Ordinanza del 17 gennaio 1961 sull'assicurazione per l'invalidità (OAI)"
 short: "OAI"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20230901-it-xml-3.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20231001/it/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20231001-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione per l’invalidità
 
 (OAI)[^1]
 
-del 17 gennaio 1961 (Stato 1° settembre 2023)
+del 17 gennaio 1961 (Stato 1° ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -218,17 +218,17 @@ L’UFSP può fatturare annualmente al Fondo di compensazione AI le spese legate
 
 A condizione che figurino negli elenchi di cui all’articolo 52 capoverso 1 LAMal[^34], l’assicurazione per l’invalidità rimborsa:
 
-- a. le specialità farmaceutiche e medicamenti confezionati;
-- b. i preparati e le sostanze attive e ausiliarie impiegati per la prescrizione magistrale;
-- c. analisi di laboratorio; e
-- d. mezzi e apparecchi diagnostici o terapeutici.
+- a. le specialità farmaceutiche e i medicamenti confezionati; e
+- b. i preparati e le sostanze attive e ausiliarie impiegati per la prescrizione magistrale.
 
 <sup>2</sup>
 
 Rimborsa inoltre:
 
 - a. i medicamenti necessari per la cura delle infermità congenite secondo l’articolo 3<sup>sexies</sup>;
-- b. i provvedimenti diagnostici necessari per la diagnosi o la cura delle infermità congenite e dei relativi postumi.
+- b. i provvedimenti diagnostici necessari per la diagnosi o la cura delle infermità congenite e dei relativi postumi;
+- c. le analisi di laboratorio; e
+- d. i mezzi e gli apparecchi diagnostici o terapeutici.
 
 ###### Art. 3<sup>decies</sup>[^35] Rimborso dei medicamenti nel singolo caso
 
@@ -2182,7 +2182,7 @@ Le convenzioni esistenti concluse tra l’UFAS e il titolare dell’omologazione
 [^30]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^31]: RS 832.102
 [^32]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^33]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^33]: Introdotto dal n. I dell’O del 3 nov. 2021 (RU 2021 706). Nuovo testo giusta il n. I dell’O del 6 set. 2023, in vigore dal 1° ott. 2023 (RU 2023 509).
 [^34]: RS 832.10
 [^35]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^36]: RS 832.10
