@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.121"
 title: "Verordnung über die Berufe, Organisationen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.121/versions/2555/show_as_json"
+version: "2023-10-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.121/versions/3637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1461"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Berufe, Organisationen und Betriebe im Gesundheitswesen
 
 (VBOB)
 
-Vom 11.11.2009 (Stand 01.01.2018)
+Vom 11.11.2009 (Stand 01.10.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 2 Abs. 1, 4 Abs. 3, 5 Abs. 2, 7 Abs. 5, 8 Abs. 2, 9 Abs. 5, 15 Abs. 3, 18 Abs. 2, 21 Abs. 3, 26 Abs. 3 und 27 Abs. 2 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^1],
+gestützt auf die §§ 2 Abs. 1, 4 Abs. 3, 4 Abs. 4, 5 Abs. 2, 7 Abs. 5, 8 Abs. 2, 9 Abs. 5, 15 Abs. 3, 18 Abs. 2, 21 Abs. 3, 26 Abs. 3 und 27 Abs. 2 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^1], \*
 
 beschliesst:
 
@@ -165,7 +165,7 @@ beschliesst:
 - m) Podologinnen und Podologen,
 - n) Physiotherapeutinnen und Physiotherapeuten,
 - o) \* Psychotherapeutinnen und Psychotherapeuten,
-- p) \* Naturheilpraktikerinnen und Naturheilpraktiker unter eidgenössisch anerkanntem Diplom,
+- p) \* Naturheilpraktikerinnen und Naturheilpraktiker,
 - q) \* Neuropsychologinnen und Neuropsychologen.
 
 <sup>2</sup> Die Berufsausübungsbewilligung ist für das ganze Kantonsgebiet gültig.
@@ -275,6 +275,14 @@ beschliesst:
 
 <sup>2</sup> Die fachlich unselbstständig tätige Person darf nur in der Praxis beziehungsweise dem Geschäft der Bewilligungsinhaberin oder des Bewilligungsinhabers eingesetzt werden.
 
+###### § 28a \* Fachlich unselbstständige Tätigkeit in tiermedizinischen Praxen
+
+<sup>1</sup> Die Dauer der Assistenzzeit in einer tiermedizinischen Praxis im Kanton Aargau ist bei einem Beschäftigungsgrad von mindestens 80 Stellenprozent auf maximal fünf Jahre, bei einem geringeren Beschäftigungsgrad auf maximal sieben Jahre beschränkt.
+
+<sup>2</sup> Nach Ablauf der Dauer der Assistenzzeit gemäss Absatz 1 ist innerhalb von drei Monaten eine Berufsausübungsbewilligung zu beantragen. Die zuständige Behörde kann auf Gesuch hin Ausnahmen von dieser Antragspflicht bewilligen und Auflagen verfügen.
+
+<sup>3</sup> In Abweichung vom Regelfall gemäss § 28 Abs. 1 genügt bei fachlich unselbstständiger Tätigkeit in einer tiermedizinischen Praxis die gleichzeitige Erreichbarkeit der Bewilligungsinhaberin oder des Bewilligungsinhabers.
+
 ###### § 29 \* …
 
 ## 3.4. Stellvertretungen gemäss den §§ 9 und 27 GesG
@@ -330,8 +338,8 @@ beschliesst:
 
 dass sie
 
-- a) den Betrieb hauptberuflich führt und mindestens 60% der allgemein üblichen Öffnungszeit mit ihrer Anwesenheit abdeckt,
-- b) in keinem anderen Betrieb fachverantwortlich ist,
+- a) \* den Betrieb hauptberuflich führt und mindestens 30% der allgemein üblichen Öffnungszeit mit ihrer Anwesenheit abdeckt,
+- b) \* …
 - c) sofern sie nicht Eigentümerin oder Eigentümer des Betriebes ist, fachlich unabhängig ist.
 
 <sup>3</sup> Die Stellvertretung gemäss § 26 Abs. 1 lit. d GesG hat in fachlicher Hinsicht grundsätzlich über sämtliche Voraussetzungen, welche auch die fachverantwortliche Leitungsperson zu erfüllen hat, zu verfügen. Bei Geeignetheit kann vom Nachweis der verlangten praktischen Tätigkeit abgesehen werden. Die Verantwortung für Auswahl und Einsatz der Stellvertretung obliegt der Inhaberin oder dem Inhaber der Betriebsbewilligung.
@@ -642,7 +650,9 @@ dass sie
 
 <sup>1</sup> Personen und Organisationen, die bereits gemäss den §§ 10 Abs. 1 lit. q beziehungsweise 35 Abs. 1 lit. l und m tätig sind, haben innert zwei Jahren seit Inkrafttreten der Änderung vom 8. November 2017 ein Gesuch um Erteilung einer Bewilligung einzureichen.
 
-<sup>2</sup> Naturheilpraktikerinnen und Naturheilpraktiker haben innert fünf Jahren seit Inkrafttreten der Änderung vom 8. November 2017 die Bewilligungsvoraussetzungen gemäss § 25a zu erfüllen und ein Gesuch um Erteilung einer Berufsausübungsbewilligung einzureichen.
+<sup>2</sup> Naturheilpraktikerinnen und Naturheilpraktiker haben innert sieben Jahren seit Inkrafttreten der Änderung vom 8. November 2017 die Bewilligungsvoraussetzungen gemäss § 25a zu erfüllen und ein Gesuch um Erteilung einer Berufsausübungsbewilligung einzureichen. \*
+
+<sup>3</sup> Kann eine Naturheilpraktikerin oder ein Naturheilpraktiker am 1. Januar 2025 noch kein eidgenössisches Diplom, aber das Zertifikat oder dessen Beantragung vorweisen, das nach vollständiger Absolvierung sämtlicher Module M1 bis M6[^10] ausgestellt wird, darf sie oder er bis längstens 31. Dezember 2027 tätig sein, ohne die Bewilligungsvoraussetzungen gemäss § 25a zu erfüllen. Dies gilt analog für Personen, die bis zum 1. Januar 2025 direkt zur Abschlussprüfung zugelassen worden sind. \*
 
 ###### § 63 Publikation und Inkrafttreten
 
@@ -745,12 +755,20 @@ Dr. Grünenfelder
 | 08.11.2017 | 01.01.2018 | § 49 Abs. 4 | aufgehoben | 2017/9-25 |
 | 08.11.2017 | 01.01.2018 | § 54 Abs. 4 | geändert | 2017/9-25 |
 | 08.11.2017 | 01.01.2018 | § 62b | eingefügt | 2017/9-25 |
+| 06.09.2023 | 01.10.2023 | Ingress | geändert | 2023/08-01 |
+| 06.09.2023 | 01.10.2023 | § 10 Abs. 1, lit. p) | geändert | 2023/08-01 |
+| 06.09.2023 | 01.10.2023 | § 28a | eingefügt | 2023/08-01 |
+| 06.09.2023 | 01.10.2023 | § 33 Abs. 2, lit. a) | geändert | 2023/08-01 |
+| 06.09.2023 | 01.10.2023 | § 33 Abs. 2, lit. b) | aufgehoben | 2023/08-01 |
+| 06.09.2023 | 01.10.2023 | § 62b Abs. 2 | geändert | 2023/08-01 |
+| 06.09.2023 | 01.10.2023 | § 62b Abs. 3 | eingefügt | 2023/08-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 421 |
+| Ingress | 06.09.2023 | 01.10.2023 | geändert | 2023/08-01 |
 | § 2 Abs. 3 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 6 Abs. 1 | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
 | § 6 Abs. 2 | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
@@ -767,6 +785,7 @@ Dr. Grünenfelder
 | § 9 Abs. 4 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 10 Abs. 1, lit. o) | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
 | § 10 Abs. 1, lit. p) | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
+| § 10 Abs. 1, lit. p) | 06.09.2023 | 01.10.2023 | geändert | 2023/08-01 |
 | § 10 Abs. 1, lit. q) | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 10 Abs. 3 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 10 Abs. 4 | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
@@ -779,6 +798,7 @@ Dr. Grünenfelder
 | § 25a | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 25b | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 26 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 28a | 06.09.2023 | 01.10.2023 | eingefügt | 2023/08-01 |
 | § 29 | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
 | § 30 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 30 Abs. 4 | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
@@ -788,6 +808,8 @@ Dr. Grünenfelder
 | § 33 Abs. 1, lit. g) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 33 Abs. 1, lit. h) | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
 | § 33 Abs. 1, lit. h) | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
+| § 33 Abs. 2, lit. a) | 06.09.2023 | 01.10.2023 | geändert | 2023/08-01 |
+| § 33 Abs. 2, lit. b) | 06.09.2023 | 01.10.2023 | aufgehoben | 2023/08-01 |
 | § 34 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 35 Abs. 1, lit. i) | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 35 Abs. 1, lit. j) | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
@@ -829,6 +851,8 @@ Dr. Grünenfelder
 | § 62 Abs. 4 | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
 | § 62a | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
 | § 62b | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
+| § 62b Abs. 2 | 06.09.2023 | 01.10.2023 | geändert | 2023/08-01 |
+| § 62b Abs. 3 | 06.09.2023 | 01.10.2023 | eingefügt | 2023/08-01 |
 
 [^1]: SAR 301.100
 [^2]: SR 811.11
@@ -839,3 +863,4 @@ Dr. Grünenfelder
 [^7]: SR 832.10
 [^8]: SR 832.112.31
 [^9]: SAR 210.300
+[^10]: http://www.oda-am.ch/de/module
