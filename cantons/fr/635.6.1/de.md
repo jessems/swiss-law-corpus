@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.6.1"
 title: "Gesetz über die Steuer zum Ausgleich der Verminderung des Kulturlandes"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.6.1/versions/6360/show_as_json"
+version: "2023-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.6.1/versions/8689/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6003"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Steuer zum Ausgleich der Verminderung des Kulturlandes
 
 (KVStG)
 
-vom 28.09.1993 (Fassung in Kraft getreten am 01.01.2018)
+vom 28.09.1993 (Fassung in Kraft getreten am 01.10.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -29,13 +29,22 @@ beschliesst:
 
 ###### Art. 1 Zweck
 
-<sup>1</sup> Der Staat erhebt eine Steuer, die dazu bestimmt ist, die Verminderung des Kulturlandes auf Grundstücken, deren Einzonung vor dem Inkrafttreten der Änderung vom 15. März 2016 des Raumplanungs- und Baugesetzes genehmigt worden ist, auszugleichen (die Steuer).
+<sup>1</sup> Der Staat erhebt eine Steuer, die dazu bestimmt ist, die Verminderung des Kulturlandes auszugleichen (die Steuer).
+
+###### Art. 1a Anwendungsbereich im Zusammenhang mit der Mehrwertabgabe
+
+<sup>1</sup> Die Steuer wird auf Grundstücken erhoben, die nicht der Mehrwertabgabe unterliegen, also:
+
+- a) Grundstücke, deren Einzonung vor dem 1. Januar 2018 genehmigt worden ist und
+- b) Grundstücke, deren Einzonung nach dem 1. Januar 2018 genehmigt worden ist, wenn das Veräusserungsgeschäft dieser Grundstücke (Art. 3 und 4) vor diesem Zeitpunkt unterzeichnet worden ist.
+
+<sup>2</sup> Wenn ein Grundstück, dessen Einzonung vor dem 1. Januar 2018 genehmigt worden ist, nach diesem Zeitpunkt Gegenstand einer Nutzungsänderung oder einer Erhöhung der Bebauungsmöglichkeiten bildet, die zur Erhebung der Mehrwertabgabe führt, wird die Steuer auf der Grundlage des Verkehrswerts des Grundstücks ohne den Mehrwert, der aus der neuen Planungsmassnahme entsteht, berechnet.
 
 ###### Art. 2 Verwendung
 
 <sup>1</sup> Der Ertrag der Steuer wird dem Fonds für Bodenverbesserungen überwiesen (der Fonds).
 
-<sup>2</sup> Die Verwendung des Fonds richtet sich nach den Artikeln 188-192 des Gesetzes vom 30. Mai 1990 über die Bodenverbesserungen.
+<sup>2</sup> Die Verwendung des Fonds richtet sich nach den Artikeln 188-192 des Gesetzes vom 30. Mai 1990 über die Bodenverbesserungen[^1].
 
 <sup>3</sup> Der Staatsrat berichtet dem Grossen Rat im jährlichen Rechenschaftsbericht über den Ertrag der Steuer und dessen Verwendung.
 
@@ -45,7 +54,7 @@ beschliesst:
 
 <sup>2</sup> Wurde das Grundstück in den zwei Jahren vor seiner Veräusserung dem Kulturland entzogen, so wird die Steuer bei der Veräusserung erhoben, soweit sie nicht bereits vorher erhoben wurde.
 
-<sup>3</sup> Die Steuer wird nicht erhoben, wenn die Veräusserung des Grundstücks nicht vor dem Inkrafttreten einer Zonennutzungsänderung, die einen Mehrwert gemäss Artikel 113a Abs. 2 Bst. b RPBG verursacht, stattgefunden hat.
+<sup>3</sup> …
 
 ###### Art. 4 Veräusserung
 
@@ -71,7 +80,7 @@ beschliesst:
 
 <sup>1</sup> Das Recht zur Veranlagung verjährt fünf Jahre nach Abschluss des steuerpflichtigen Rechtsgeschäfts.
 
-<sup>2</sup> Der Artikel 151 Abs. 2 und 3 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern gilt sinngemäss für den Stillstand und die Unterbrechung der Verjährung.
+<sup>2</sup> Der Artikel 151 Abs. 2 und 3 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern[^2] gilt sinngemäss für den Stillstand und die Unterbrechung der Verjährung.
 
 <sup>3</sup> Das Recht zur Veranlagung ist zehn Jahre nach Abschluss des steuerpflichtigen Rechtsgeschäfts verwirkt, sofern für das Recht zur Strafverfolgung nicht eine längere Frist vorgesehen ist.
 
@@ -94,9 +103,9 @@ beschliesst:
 <sup>1</sup> Die Vollzugsbehörden sind:
 
 - a) der Staatsrat;
-- b) die für die Landwirtschaft zuständige Direktion[^1] (die Direktion);
+- b) die für die Landwirtschaft zuständige Direktion[^3] (die Direktion);
 - c) die Grundbuchverwalter;
-- d) der mit dem Inkasso beauftragte Dienst[^2] .
+- d) der mit dem Inkasso beauftragte Dienst[^4] .
 
 <sup>2</sup> Die Kantonale Steuerverwaltung teilt auf Ersuchen die für die Anwendung dieses Gesetzes erforderlichen Elemente mit. Diese Daten können durch ein elektronisches Abrufverfahren zugänglich gemacht werden.
 
@@ -130,7 +139,7 @@ beschliesst:
 
 <sup>1</sup> Die Veranlagung beruht auf den Belegen, die der Grundbuchanmeldung beiliegen.
 
-<sup>2</sup> Sie beruht ausserdem auf den zusätzlichen Auskünften, die der Steuerschuldner oder sein Vertreter beim Rechtsgeschäft, die Urkundsperson, allfällige andere Parteien des Rechtsgeschäfts sowie die betreffende Gemeinde auf Verlangen erteilen müssen. Die Artikel 142, 149, 159, 160 und 162 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern sind ebenfalls anwendbar.
+<sup>2</sup> Sie beruht ausserdem auf den zusätzlichen Auskünften, die der Steuerschuldner oder sein Vertreter beim Rechtsgeschäft, die Urkundsperson, allfällige andere Parteien des Rechtsgeschäfts sowie die betreffende Gemeinde auf Verlangen erteilen müssen. Die Artikel 142, 149, 159, 160 und 162 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern[^5] sind ebenfalls anwendbar.
 
 <sup>3</sup> Wenn nötig unterbreitet die Veranlagungsbehörde den Fall einer Schätzungskommission.
 
@@ -174,7 +183,7 @@ beschliesst:
 
 ###### Art. 22 Beschwerde – Verfahren
 
-<sup>1</sup> Das Beschwerdeverfahren richtet sich unter Vorbehalt der nachfolgenden Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege.
+<sup>1</sup> Das Beschwerdeverfahren richtet sich unter Vorbehalt der nachfolgenden Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege[^6].
 
 ###### Art. 23 Beschwerde – Aufschiebende Wirkung
 
@@ -192,7 +201,7 @@ beschliesst:
 
 ###### Art. 25 Revision
 
-<sup>1</sup> Rechtskräftige Entscheide können aus den Gründen und nach dem Verfahren nach den Artikeln 188, 189 und 190 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern, die sinngemäss gelten, revidiert werden.
+<sup>1</sup> Rechtskräftige Entscheide können aus den Gründen und nach dem Verfahren nach den Artikeln 188, 189 und 190 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern[^7], die sinngemäss gelten, revidiert werden.
 
 # 5 Bezug
 
@@ -202,7 +211,7 @@ beschliesst:
 
 ###### Art. 27 Verzugszins
 
-<sup>1</sup> Auf der nicht innert dieser Frist bezahlten Steuer wird ab Fristablauf ein Verzugszins geschuldet, dessen Satz dem in Anwendung von Artikel 207 Abs. 3 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern festgesetzten Satz entspricht.
+<sup>1</sup> Auf der nicht innert dieser Frist bezahlten Steuer wird ab Fristablauf ein Verzugszins geschuldet, dessen Satz dem in Anwendung von Artikel 207 Abs. 3 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern[^8] festgesetzten Satz entspricht.
 
 ###### Art. 28 Mahnung und Betreibung
 
@@ -240,7 +249,7 @@ beschliesst:
 
 ###### Art. 33 Steuerrückforderung
 
-<sup>1</sup> In den Fällen nach Artikel 213 Abs. 1 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern kann der Schuldner die Steuer, den Verzugszins oder die Busse, die er gezahlt hat, zurückfordern.
+<sup>1</sup> In den Fällen nach Artikel 213 Abs. 1 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern[^9] kann der Schuldner die Steuer, den Verzugszins oder die Busse, die er gezahlt hat, zurückfordern.
 
 <sup>2</sup> Das Gesuch ist schriftlich und begründet an die Veranlagungsbehörde zu richten.
 
@@ -312,9 +321,9 @@ beschliesst:
 
 ###### Art. 44 Anwendbarkeit des Strafrechts und des Strafprozessrechts
 
-<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches sind unter Vorbehalt der besonderen Bestimmungen der Artikel 45 und 46 anwendbar.
+<sup>1</sup> Die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches[^10] sind unter Vorbehalt der besonderen Bestimmungen der Artikel 45 und 46 anwendbar.
 
-<sup>2</sup> Steuervergehen werden nach dem Justizgesetz verfolgt und beurteilt.
+<sup>2</sup> Steuervergehen werden nach dem Justizgesetz[^11] verfolgt und beurteilt.
 
 # 6.3 Verjährung und Verwirkung
 
@@ -352,7 +361,7 @@ beschliesst:
 
 ###### Art. 51 Geltungsdauer
 
-<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^3]
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^12]
 
 <sup>2</sup> Dieses Gesetz gilt während 15 Jahren ab dem Inkrafttreten der Änderung vom 15. März 2016 des Raumplanungs- und Baugesetzes.
 
@@ -408,6 +417,9 @@ BL/AGS 1993 f 449 / d 452
 | 15.03.2016 | Art. 3 | geändert | 01.01.2018 | 2016_050 |
 | 15.03.2016 | Art. 51 | geändert | 01.01.2018 | 2016_050 |
 | 06.05.2016 | Art. 51 | geändert | 01.01.2018 | 2016_050a |
+| 15.12.2022 | Art. 1 Abs. 1 | geändert | 01.10.2023 | 2022_144 |
+| 15.12.2022 | Art. 1a | eingefügt | 01.10.2023 | 2022_144 |
+| 15.12.2022 | Art. 3 Abs. 3 | aufgehoben | 01.10.2023 | 2022_144 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -415,7 +427,10 @@ BL/AGS 1993 f 449 / d 452
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.09.1993 | 01.01.1994 | BL/AGS 1993 f 449 / d 452 |
 | Art. 1 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
+| Art. 1 Abs. 1 | geändert | 15.12.2022 | 01.10.2023 | 2022_144 |
+| Art. 1a | eingefügt | 15.12.2022 | 01.10.2023 | 2022_144 |
 | Art. 3 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
+| Art. 3 Abs. 3 | aufgehoben | 15.12.2022 | 01.10.2023 | 2022_144 |
 | Art. 7 | geändert | 01.05.1996 | 01.01.1997 | BL/AGS 1996 f 185 / d 187 |
 | Art. 7 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 8 | geändert | 18.11.2004 | 01.01.2005 | 2004_140 |
@@ -456,6 +471,15 @@ BL/AGS 1993 f 449 / d 452
 | Art. 51 | geändert | 15.03.2016 | 01.01.2018 | 2016_050 |
 | Art. 51 | geändert | 06.05.2016 | 01.01.2018 | 2016_050a |
 
-[^1]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
-[^2]: Heute: kantonaler Finanzdienst.
-[^3]: Datum des Inkrafttretens: 1. Januar 1994 (StRB 10.01.1994).
+[^1]: SGF 917.1
+[^2]: SGF 631.1
+[^3]: Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
+[^4]: Heute: kantonaler Finanzdienst.
+[^5]: SGF 631.1
+[^6]: SGF 150.1
+[^7]: SGF 631.1
+[^8]: SGF 631.1
+[^9]: SGF 631.1
+[^10]: SR 311.0
+[^11]: SGF 130.1
+[^12]: Datum des Inkrafttretens: 1. Januar 1994 (StRB 10.01.1994).
