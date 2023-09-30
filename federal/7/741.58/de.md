@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/783"
 title: "Verordnung vom 30. November 2018 über das Informationssystem Verkehrszulassung (IVZV)"
 short: "IVZV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-783-20230901-de-xml-3.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/783/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2018-783-20231001-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Informationssystem Verkehrszulassung
 
 (IVZV)
 
-vom 30. November 2018 (Stand am 1. September 2023)
+vom 30. November 2018 (Stand am 1. Oktober 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -162,17 +162,7 @@ Die Übermittlung von Daten ans IVZ muss über die vom ASTRA definierten Schnitt
 
 ###### Art. 16 Datenbearbeitung und Zugriff im Abrufverfahren
 
-<sup>1</sup>
-
-Das BAZG kann neben den Behörden nach Artikel 89*d* SVG die Daten bearbeiten, die erforderlich sind für:
-
-- a. die Kontrolle der Verzollung und Versteuerung nach dem AstG[^10];
-- a<sup>bis</sup>.[^11]
-  die folgenden Aufgaben im Zusammenhang mit der Erhebung der Nationalstrassenabgabe nach dem Nationalstrassenabgabegesetz vom 19. März 2010[^12]:
-  - 1. die Überprüfung der Entrichtung der Nationalstrassenabgabe,
-  - 2. die Verfolgung und Beurteilung von Wiederhandlungen, und
-  - 3. die Überprüfung der Übertragung der E-Vignette auf ein anderes Kontrollschild (Art. 5 Nationalstrassenabgabeverordnung vom 16. Juni 2023[^13]);
-- b. die Erhebung der leistungsabhängigen Schwerverkehrsabgabe nach dem Schwerverkehrsabgabegesetz vom 19. Dezember 1997[^14].
+<sup>1</sup> …[^10]
 
 <sup>2</sup> Die Stellen, die nach Artikel 89*e* SVG durch ein Abrufverfahren Einsicht in Daten des IVZ nehmen können, bezeichnen die Personen, die zur Einsicht berechtigt sind.
 
@@ -185,9 +175,9 @@ Das ASTRA veröffentlicht jährlich:
 - a. eine Statistik über die Fahrberechtigungen;
 - b. eine Statistik über die Administrativmassnahmen.
 
-<sup>2</sup> Es erstellt jährlich ein Verzeichnis der bewilligten Werkstätten und der zugehörigen Werkstattkarten. Im Verzeichnis aufgeführt sind die zum Einbau, zur Nachprüfung und zur Reparatur von Fahrtschreibern zugelassenen Werkstätten nach Artikel 101 der Verordnung vom 19. Juni 1995[^15] über die technischen Anforderungen an Strassenfahrzeuge.
+<sup>2</sup> Es erstellt jährlich ein Verzeichnis der bewilligten Werkstätten und der zugehörigen Werkstattkarten. Im Verzeichnis aufgeführt sind die zum Einbau, zur Nachprüfung und zur Reparatur von Fahrtschreibern zugelassenen Werkstätten nach Artikel 101 der Verordnung vom 19. Juni 1995[^11] über die technischen Anforderungen an Strassenfahrzeuge.
 
-<sup>3</sup> Das BFS veröffentlicht die Fahrzeugstatistik nach Artikel 127 der Verkehrszulassungsverordnung vom 27. Oktober 1976[^16].
+<sup>3</sup> Das BFS veröffentlicht die Fahrzeugstatistik nach Artikel 127 der Verkehrszulassungsverordnung vom 27. Oktober 1976[^12].
 
 ###### Art. 18 Datenbekanntgabe
 
@@ -199,13 +189,13 @@ Das ASTRA veröffentlicht jährlich:
 
 <sup>4</sup> Das ASTRA kann anonymisierte Daten oder Sachdaten auch der Öffentlichkeit zugänglich machen.
 
-<sup>5</sup> Die Bekanntgabe von Daten zu Statistik- oder Forschungszwecken richtet sich nach dem DSG und der Datenschutzverordnung vom 31. August 2022[^17] sowie nach dem BStatG und der Statistikerhebungsverordnung vom 30. Juni 1993[^18].[^19]
+<sup>5</sup> Die Bekanntgabe von Daten zu Statistik- oder Forschungszwecken richtet sich nach dem DSG und der Datenschutzverordnung vom 31. August 2022[^13] sowie nach dem BStatG und der Statistikerhebungsverordnung vom 30. Juni 1993[^14].[^15]
 
 ###### Art. 19 Datenaustausch mit ausländischen Behörden
 
 <sup>1</sup> An ausländische Behörden dürfen Daten aus dem IVZ bekannt gegeben werden, soweit ein völkerrechtlicher Vertrag dies vorsieht.
 
-<sup>2</sup> Zur Prüfung der Einmaligkeit der Fahrerkarte nach Artikel 13*b*Absatz 4 ARV 1[^20] ist der Datenaustausch mit den entsprechenden ausländischen Behörden zulässig.
+<sup>2</sup> Zur Prüfung der Einmaligkeit der Fahrerkarte nach Artikel 13*b*Absatz 4 ARV 1[^16] ist der Datenaustausch mit den entsprechenden ausländischen Behörden zulässig.
 
 ###### Art. 20 Datensicherheit
 
@@ -288,7 +278,7 @@ Anhang 1
 ### 16 Weitere zweckgebundene Daten (Art. 89b SVG)
 
 - – Sperrdaten
-- – Daten zur Kontrolle der Verzollung und Versteuerung nach dem AstG[^21]
+- – Daten zur Kontrolle der Verzollung und Versteuerung nach dem AstG[^17]
 - – Daten zur Erhebung der leistungsabhängigen Schwerverkehrsabgabe
 - – Daten zur Treibstoffrationierung sowie zur Belegung oder Einmietung von Fahrzeugen für Armee, Zivilschutz und wirtschaftliche Landesversorgung
 
@@ -544,16 +534,16 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 23. August 2000[^22] über das Fahrberechtigungsregister;
-- 2. ADMAS-Register-Verordnung vom 18. Oktober 2000[^23];
-- 3. MOFIS-Register-Verordnung vom 3. September 2003[^24];
-- 4. Verordnung vom 29. März 2006[^25] über das Fahrtschreiberkartenregister.
+- 1. Verordnung vom 23. August 2000[^18] über das Fahrberechtigungsregister;
+- 2. ADMAS-Register-Verordnung vom 18. Oktober 2000[^19];
+- 3. MOFIS-Register-Verordnung vom 3. September 2003[^20];
+- 4. Verordnung vom 29. März 2006[^21] über das Fahrtschreiberkartenregister.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^26]
+…[^22]
 
 [^1]: SR 741.01
 [^2]: SR 235.1
@@ -564,20 +554,16 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^7]: SR 741.31
 [^8]: SR 822.221
 [^9]: SR 431.01
-[^10]: SR 641.51
-[^11]: Eingefügt durch Anhang Ziff. 3 der Nationalstrassenabgabeverordnung vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 338).
-[^12]: SR 741.71
-[^13]: SR 741.711
-[^14]: SR 641.81
-[^15]: SR 741.41
-[^16]: SR 741.51
-[^17]: SR 235.11
-[^18]: SR 431.012.1
-[^19]: Fassung gemäss Anhang 2 Ziff. II 79 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^20]: SR 822.221
-[^21]: SR 641.51
-[^22]: [AS 2000 2300; 2002 3316; 2003 3375; 2004 5071; 2006 1685; 2007 105; 2010 1653; 2011 3903]
-[^23]: [AS 2000 2800; 2002 3320; 2004 2871, 5073; 2007 107, 5043; 2010 1655]
-[^24]: [AS 2003 3376; 2007 109; 2008 4943 Ziff. I 18; 2010 1657]
-[^25]: [AS 2006 1703; 2011 3911]
-[^26]: Die Änderungen können unter AS 2018 4997 konsultiert werden.
+[^10]: Aufgehoben durch Ziff. I der V vom 16. Aug. 2023, mit Wirkung seit 1. Okt. 2023 (AS 2023 474).
+[^11]: SR 741.41
+[^12]: SR 741.51
+[^13]: SR 235.11
+[^14]: SR 431.012.1
+[^15]: Fassung gemäss Anhang 2 Ziff. II 79 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^16]: SR 822.221
+[^17]: SR 641.51
+[^18]: [AS 2000 2300; 2002 3316; 2003 3375; 2004 5071; 2006 1685; 2007 105; 2010 1653; 2011 3903]
+[^19]: [AS 2000 2800; 2002 3320; 2004 2871, 5073; 2007 107, 5043; 2010 1655]
+[^20]: [AS 2003 3376; 2007 109; 2008 4943 Ziff. I 18; 2010 1657]
+[^21]: [AS 2006 1703; 2011 3911]
+[^22]: Die Änderungen können unter AS 2018 4997 konsultiert werden.
