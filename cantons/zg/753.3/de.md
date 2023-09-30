@@ -3,499 +3,354 @@ jurisdiction: "ZG"
 number: "753.3"
 title: "Verordnung über die Inbetriebnahme und das Stationieren von Booten"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/102952/de"
+version: "2023-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/753.3/versions/2485/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19895"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 753.3
 
-Verordnung
-über die Inbetriebnahme und das Stationieren von Booten
-Vom 17. Dezember 1974 (Stand 1. Oktober 2013)
+Verordnung<br>über die Inbetriebnahme und das Stationieren von Booten \*
+
+(Bootsstationierungsverordnung, BSVO)
+
+Vom 17. Dezember 1974 (Stand 1. Oktober 2023)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf §§ 67 bis 88 des Gesetzes über die Gewässer vom 22. Dezember19691), im Rahmen von Art. 9 der Allgemeinen Gewässerschutzverordnung des Bundesrats vom 19. Juni 19722) und von Art. 2 Abs. 2,
-Art. 50 Abs. 2 und Art. 51 der Interkantonalen Verordnung über die Schifffahrt auf dem Zugersee vom 28. Dezember 19503),
+
+gestützt auf § 2 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^1] und auf § 5 des Gesetzes über die Gewässer (GewG) vom 25. November 1999[^2], \*
+
 beschliesst:
-§ 1
-Geltungsbereich
-1
-Diese Verordnung gilt für die öffentlichen Gewässer des Kantons Zug.
-§ 2
-Inbetriebnahme von Wasserfahrzeugen
-1
-Eine neue Betriebsbewilligung für ein Wasserfahrzeug darf nur dann erteilt
-werden, wenn das Wasserfahrzeug die Voraussetzungen der Art. 5 bis 8 der
-Interkantonalen Verordnung über die Schifffahrt auf dem Zugersee erfüllt
-und wenn für das Wasserfahrzeug ein bewilligter Standplatz vorhanden ist.
-2
-Betriebsbewilligungspflichtige motorisierte Wasserfahrzeuge, die weder
-eine Betriebsbewilligung des Kantons Zug noch der Kantone Luzern und
-Schwyz besitzen, dürfen auf dem Zugersee nicht verkehren, ausgenommen
-bei organisierten Wassersportveranstaltungen.
-3
-Auf dem Ägerisee dürfen nur motorisierte Wasserfahrzeuge eingesetzt
-werden, für welche eine Betriebsbewilligung für den Kanton Zug vorliegt.
 
-1)
-2)
-3)
+# 1. Allgemeine Bestimmungen \*
 
-BGS 731.1
-SR 814. 201
-BGS 753.1
+###### § 1 Geltungsbereich und Gegenstand \*
+
+<sup>1</sup> Diese Verordnung gilt für die öffentlichen Gewässer des Kantons Zug.
+
+<sup>2</sup> Sie regelt die Inbetriebnahme von Wasserfahrzeugen, die Konzessionspflichten für Standplätze und andere Anlagen sowie den Schutz der Gewässer vor Schadorganismen. \*
+
+###### § 2 Inbetriebnahme von Wasserfahrzeugen
+
+<sup>1</sup> Eine Immatrikulation für ein Wasserfahrzeug darf nur dann erteilt werden, wenn für das Wasserfahrzeug insbesondere auch ein Standplatz im Sinne von § 3 vorhanden ist. \*
+
+<sup>1a</sup> Die Schifffahrtskontrolle führt ein Verzeichnis über die Art und die Kontrollnummer der stationierten Boote sowie deren Standplätze. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+###### § 3 Umschreibung der Standplätze
+
+<sup>1</sup> Als Standplätze gelten im Kanton Zug liegende: \*
+
+- a) \* konzessionierte Bootshäfen und Bootshäuser;
+- b) \* konzessionierte Bojen;
+- c) \* konzessionierte Bootsanlegeplätze und andere ähnliche Einrichtungen;
+- d) \* konzessionierte Lagerstellen im Uferbereich an Land;
+- e) \* Lagerplätze auf Binnengrundstücken, sofern Gewähr geboten ist, dass das Schiff nach jedem Gebrauch an den gemäss § 5 bezeichneten Stellen aus dem Wasser genommen und an einem geeigneten Ort (Garage, Unterstand, privater Platz usw.) abgestellt werden kann. Diese Abstellplätze haben den öffentlichen Interessen zu genügen, insbesondere jenen der Raumplanung sowie des Natur-, Gewässer- und Landschaftsschutzes.
+
+###### § 3<sup>bis</sup> \* …
+
+# 2. Konzessionspflichten \*
+
+###### § 4 Konzessionspflicht für Standplätze
+
+<sup>1</sup> Vorbehältlich § 3 Bst. e dürfen Wasserfahrzeuge in und an öffentlichen Gewässern nur auf konzessionierten Standplätzen verankert oder stationiert werden. \*
+
+<sup>2</sup> Konzessionen kommen grundsätzlich nur noch für zentrale Bootsanlagen in Frage, für Anlagen mit einzelnen Booten ausnahmsweise, sofern besondere Umstände es rechtfertigen.
+
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
+
+###### § 5 Wassern und Anlandnehmen von Booten
+
+<sup>1</sup> Wassern und Anlandnehmen von Booten ist nur an den hiefür von der Baudirektion bezeichneten Stellen gestattet oder an Orten, wo konzessionierte Anlagen vorhanden sind (Schiffhütten, Wasserschienen, Aufzüge, Rampen).
+
+###### § 6 Konzessionspflicht für Anlagen \*
+
+<sup>1</sup> Folgende Anlagen bedürfen einer Konzession gemäss § 38 Bst. d GewG[^3]: \*
+
+- a) \* Bootshäfen;
+- b) \* Bootshäuser und Bootsstege;
+- c) \* Bojenfelder;
+- d) \* Bootsanlegeplätze; und
+- e) \* Sammellagerstellen im Uferbereich an Land.
+
+<sup>1a</sup> In der Konzession werden der Standort und die Grösse der Anlage sowie die zugelassenen Bootstypen festgelegt. \*
+
+<sup>2</sup> Die Richt- und Nutzungsplanung sowie das Baubewilligungsverfahren bleiben vorbehalten.
+
+###### § 7 Verfahrensvorschriften
+
+<sup>1</sup> Konzessionsgesuche sind der Baudirektion einzureichen. \*
+
+<sup>2</sup> Überdies ist ein Nachweis über das Zugangsrecht zur Uferparzelle und über ausreichende Zufahrts- und Parkplatzmöglichkeiten zu erbringen.
+
+###### § 8 Bojenfelder \*
+
+<sup>1</sup> … \*
+
+<sup>1a</sup> Bojenfelder setzen eine Konzession des Amtes für Raum und Verkehr sowie eine Zustimmung der Schifffahrtskontrolle voraus. \*
+
+<sup>1b</sup> Die Bojenfelder sind durch die Konzessionärin bzw. den Konzessionär auf ihre bzw. seine Kosten zu setzen und zu unterhalten (nach dem Stand der Technik). Die Bojen stehen im Eigentum der Konzessionärin bzw. des Konzessionärs. \*
+
+<sup>1c</sup> Vor der Inbetriebnahme sind die Bojenfelder durch die Schifffahrtskontrolle abzunehmen. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+###### § 9 Vermietung von Bootsplätzen
+
+<sup>1</sup> Der Konzessionärin bzw. dem Konzessionär von zentralen Bootsanlagen (Bootshäfen, Bootshäuser, Bojenfelder und dgl.) steht das Recht zu, die einzelnen Plätze zu vermieten. \*
+
+<sup>2</sup> Der Kanton kann für eigene Wasserfahrzeuge, für den Vollzug von öffentlichen Aufgaben sowie in weiteren begründeten Einzelfällen Standplätze für sich beanspruchen. \*
+
+<sup>3</sup> Die Baudirektion, die Schifffahrtskontrolle sowie die Polizei haben jederzeit das Recht, Auskünfte und Unterlagen insbesondere in Form eines Verzeichnisses über die vermieteten Plätze zu verlangen. \*
+
+<sup>4</sup> Die Höhe der Mietzinse richtet sich nach den Aufwendungen für den Bau, den Unterhalt und die Beaufsichtigung der Anlagen unter Berücksichtigung einer angemessenen Verzinsung der Investitionen. Nötigenfalls kann die Baudirektion über Mietzinse und Kündigungsmöglichkeiten Weisungen erlassen.
+
+# 3. Schutz vor Schadorganismen \*
+
+###### § 9a \* Verhinderung des Einschleppens von Schadorganismen
+
+<sup>1</sup> Wer ein immatrikulierungspflichtiges Boot in einem Zuger Gewässer einwassern will, muss mit geeigneten Massnahmen sicherstellen, dass dabei keine Schadorganismen in das Gewässer eingeschleppt werden.
+
+<sup>2</sup> Insbesondere sind immatrikulierungspflichtige Boote vor der Einwasserung fachmännisch zu reinigen, wenn sonst eine Einschleppungsgefahr besteht.
+
+###### § 9b \* Meldepflicht und Einwasserungsbewilligung
+
+<sup>1</sup> Wer beabsichtigt, ein immatrikulierungspflichtiges Boot im Zugersee oder im Ägerisee einzuwassern, das zuvor auf einem anderen kantonalen, ausserkantonalen oder ausländischen Gewässer eingesetzt worden ist (Gewässerwechsel), muss dies vorher der Direktion des Innern melden und nachweisen, dass keine Gefahr der Einschleppung von Schadorganismen besteht.
+
+<sup>2</sup> Eine Einwasserung ist nur mit Bewilligung der Direktion des Innern zulässig. Die Details und Modalitäten der Bewilligungserteilung regelt die Direktion des Innern in einer Weisung.
+
+<sup>3</sup> Der Kanton kann hierzu ein elektronisches Bewilligungsverfahren einführen.
+
+###### § 9c \* Mitwirkung der Inhaber von Bootsreinigungsanlagen
+
+<sup>1</sup> Die Direktion des Innern kann mit Inhaberinnen und Inhabern von Bootsreinigungsanlagen Vereinbarungen über die Reinigung von einzuwassernden Booten abschliessen.
+
+<sup>2</sup> Soweit die fachmännische Bootsreinigung durch Inhaberinnen und Inhaber konzessionierter Einwasserungsstellen vorgenommen werden soll, kann dies auch in der Konzession geregelt werden.
+
+###### § 10 \* …
+
+###### § 11 \* …
+
+###### § 12 \* …
+
+# 4. Aufsicht und Sanktionen \*
+
+###### § 13 Aufsicht
+
+<sup>1</sup> Der Schifffahrtskontrolle steht die Aufsicht über alle Standplätze zu. \*
+
+<sup>2</sup> Die Schifffahrtskontrolle überprüft bei der Immatrikulation und bei den periodischen Fahrzeugprüfungen von Wasserfahrzeugen, ob ein Standplatz im Sinne von § 3 Abs. 1 vorhanden ist. \*
+
+###### § 14 Amtliche Verwahrung \*
+
+<sup>1</sup> … \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+<sup>4</sup> Auf Kosten und Gefahr des Schiffeigentümers werden von der Polizei in amtliche Verwahrung genommen: \*
+
+- a) Boote, welche Anlagen oder andere Wasserfahrzeuge gefährden oder die Schifffahrt behindern;
+- b) Boote (einschliesslich Bootsmaterial) ohne Kontrollnummern und ohne Betriebsbewilligungen und solche, die ohne Erlaubnis in öffentlichem Gewässer oder im Uferbereich stationiert sind und die trotz Mahnung nicht entfernt werden oder deren Eigentümer unbekannt oder nicht erreichbar sind;
+- c) im Wasser liegende Boote, die trotz Mahnung von den Eigentümern nicht zur amtlichen Untersuchung vorgeführt worden sind.
+
+###### § 14a \* Überwachung der Verpflichtungen gemäss §§ 9a und 9b
+
+<sup>1</sup> Die Einhaltung der Verpflichtungen gemäss §§ 9a und 9b überwachen auf dem See die Seepolizei und an Land das Amt für Wald und Wild und das Amt für Umwelt.
+
+<sup>2</sup> Die Seepolizei, das Amt für Wald und Wild sowie das Amt für Umwelt sind befugt, entsprechende Kontrollen durchzuführen.
+
+###### § 15 \* Rechtspflege
+
+<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^4]. \*
+
+###### § 16 Strafbestimmungen
+
+<sup>1</sup> Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss Übertretungsstrafgesetz[^5] mit Busse bestraft. \*
+
+<sup>2</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes. \*
+
+# 5. Intertemporalrecht \*
+
+###### § 17 Übergangs- und Schlussbestimmungen
+
+<sup>1</sup> Bisher erteilte Bewilligungen und Konzessionen behalten ihre Geltung, bis die Baudirektion eine neue Verfügung trifft. Einzelbojen sind in zentrale Bootsanlagen zu verlegen. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+###### § 18 \* …
 
 GS 20, 483
 
-1
+# Änderungstabelle - Nach Beschluss
 
-753.3
-§ 3
-Umschreibung der Standplätze
-1
-Als Standplätze gelten:
-a) Bootshäfen und Bootshäuser;
-b) Bojen;
-c) Bootsanlegeplätze und andere ähnliche Einrichtungen;
-d) Lagerstellen im Uferbereich an Land;
-e) * Lagerplätze auf Binnengrundstücken, sofern Gewähr geboten ist, dass
-das Schiff nach jedem Gebrauch an den gemäss § 5 bezeichneten Stellen aus dem Wasser genommen und an einem geeigneten Ort (Garage,
-Unterstand, privater Platz usw.) abgestellt werden kann. Diese Abstellplätze haben den öffentlichen Interessen zu genügen, insbesondere jenen der Raumplanung sowie des Natur-, Gewässer- und Landschaftsschutzes.
-§ 3bis *
-Ausserkantonale Schiffe
-1
-Schiffe mit ausserkantonalem Standort bedürfen für die Stationierung und
-den Verkehr auf einem schiffbaren Gewässer des Kantons einer speziellen
-Zulassungsbewilligung.
-2
-Die mit der Zulassungsbewilligung abgegebene Kontrollvignette wird pro
-Boot jährlich einmal erteilt und ist für den Kalendermonat gültig, für den sie
-ausgestellt ist. *
-§ 4
-Konzessionspflicht für Standplätze
-1
-Vorbehältlich § 3 Bst. e dürfen Wasserfahrzeuge in und an öffentlichen
-Gewässern nur auf konzessionierten Standplätzen verankert oder stationiert
-werden. *
-2
-Konzessionen kommen grundsätzlich nur noch für zentrale Bootsanlagen
-in Frage, für Anlagen mit einzelnen Booten ausnahmsweise, sofern besondere Umstände es rechtfertigen.
-3
-…*
-4
-…*
-§ 5
-Wassern und Anlandnehmen von Booten
-1
-Wassern und Anlandnehmen von Booten ist nur an den hiefür von der
-Baudirektion bezeichneten Stellen gestattet oder an Orten, wo konzessionierte Anlagen vorhanden sind (Schiffhütten, Wasserschienen, Aufzüge,
-Rampen).
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 17.12.1974 | 01.01.1975 | Erlass | Erstfassung | GS 20, 483 |
+| 30.05.1989 | 30.05.1989 | § 3 Abs. 1, e) | eingefügt | GS 23, 305 |
+| 30.05.1989 | 30.05.1989 | § 3<sup>bis</sup> | eingefügt | GS 23, 305 |
+| 30.05.1989 | 30.05.1989 | § 4 Abs. 1 | geändert | GS 23, 305 |
+| 17.04.2000 | 01.05.2000 | § 4 Abs. 3 | aufgehoben | GS 26, 635 |
+| 17.04.2000 | 01.05.2000 | § 4 Abs. 4 | aufgehoben | GS 26, 635 |
+| 17.04.2000 | 01.05.2000 | § 7 Abs. 1 | geändert | GS 26, 635 |
+| 17.04.2000 | 01.05.2000 | § 17 Abs. 1 | geändert | GS 26, 635 |
+| 29.06.2004 | 10.07.2004 | § 3<sup>bis</sup> Abs. 2 | geändert | GS 28, 129 |
+| 11.12.2007 | 01.01.2008 | § 8 Abs. 2 | geändert | GS 29, 557 |
+| 11.12.2007 | 01.01.2008 | § 9 Abs. 1 | geändert | GS 29, 557 |
+| 11.12.2007 | 01.01.2008 | § 9 Abs. 3 | geändert | GS 29, 557 |
+| 11.12.2007 | 01.01.2008 | § 14 Abs. 1 | geändert | GS 29, 557 |
+| 11.12.2007 | 01.01.2008 | § 14 Abs. 2 | geändert | GS 29, 557 |
+| 11.12.2007 | 01.01.2008 | § 14 Abs. 4 | geändert | GS 29, 557 |
+| 11.12.2007 | 01.01.2008 | § 15 | totalrevidiert | GS 29, 557 |
+| 11.12.2007 | 01.01.2008 | § 16 Abs. 1 | geändert | GS 29, 557 |
+| 11.12.2007 | 01.01.2008 | § 16 Abs. 2 | geändert | GS 29, 557 |
+| 03.09.2013 | 01.10.2013 | § 16 Abs. 1 | geändert | GS 2013/053 |
+| 19.09.2023 | 01.10.2023 | Erlasstitel | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | Ingress | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | Titel 1. | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 1 | Titel geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 1 Abs. 2 | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 2 Abs. 1 | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 2 Abs. 1a | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 2 Abs. 2 | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 2 Abs. 3 | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 3 Abs. 1 | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 3 Abs. 1, a) | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 3 Abs. 1, b) | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 3 Abs. 1, c) | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 3 Abs. 1, d) | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 3<sup>bis</sup> | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | Titel 2. | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 6 | Titel geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 6 Abs. 1 | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 6 Abs. 1, a) | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 6 Abs. 1, b) | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 6 Abs. 1, c) | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 6 Abs. 1, d) | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 6 Abs. 1, e) | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 6 Abs. 1a | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 8 | Titel geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 8 Abs. 1 | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 8 Abs. 1a | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 8 Abs. 1b | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 8 Abs. 1c | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 8 Abs. 2 | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 8 Abs. 3 | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 9 Abs. 1 | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 9 Abs. 2 | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 9 Abs. 3 | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | Titel 3. | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 9a | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 9b | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 9c | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 10 | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 11 | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 12 | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | Titel 4. | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 13 Abs. 1 | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 13 Abs. 2 | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 14 | Titel geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 14 Abs. 1 | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 14 Abs. 2 | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 14 Abs. 3 | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 14a | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 15 Abs. 1 | geändert | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | Titel 5. | eingefügt | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 17 Abs. 2 | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 17 Abs. 3 | aufgehoben | GS 2023/054 |
+| 19.09.2023 | 01.10.2023 | § 18 | aufgehoben | GS 2023/054 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-753.3
-§ 6
-Zuständigkeitsvorschriften
-1
-Bootshäfen, Bootshäuser und Bootsstege, Bojenfelder, Bootsanlegeplätze
-und Sammellagerstellen im Uferbereich an Land bedürfen einer Konzession
-gemäss § 38 Bst. d des Gesetzes über die Gewässer1). In der Konzession
-werden der Standort und die Grösse der Anlage sowie die zugelassenen
-Bootstypen festgelegt.
-2
-Die Richt- und Nutzungsplanung sowie das Baubewilligungsverfahren
-bleiben vorbehalten.
-§ 7
-Verfahrensvorschriften
-1
-Konzessionsgesuche sind der Baudirektion einzureichen. *
-2
-Überdies ist ein Nachweis über das Zugangsrecht zur Uferparzelle und
-über ausreichende Zufahrts- und Parkplatzmöglichkeiten zu erbringen.
-§ 8
-Verwendung von Einheitsbojen
-1
-Für Bojenfelder und Einzelbojen sind Einheitsbojen zu verwenden. Diese
-werden von der Baudirektion zur Verfügung gestellt. Sie bleiben im
-Eigentum des Kantons.
-2
-Die Bojen werden von der Polizei gesetzt. Allfällige Schäden an Bojen,
-die nicht auf die natürliche Abnützung zurückzuführen sind, werden auf
-Kosten des Bewilligungsinhabers behoben. *
-3
-Der Bewilligungsinhaber hat sein Boot an der vorhandenen Einrichtung
-fachgerecht zu vertäuen. Im übrigen sind die Weisungen der Polizei zu beachten.
-§ 9
-Vermietung von Bootsplätzen
-1
-Dem Konzessionär für zentrale Bootsanlagen (Bootshäfen, Bootshäuser,
-Bojenfelder usw.) steht das Recht zu, die einzelnen Plätze zu vermieten. Pro
-Bootshalter darf nur ein Platz vermietet werden; ausnahmsweise können an
-Wassersportvereine oder Bootsunternehmungen und dergleichen mehrere
-Plätze vermietet werden. Die Namen der Bootshalter müssen spätestens 30
-Tage nach Vermietung der Baudirektion sowie der Polizei gemeldet werden.
-Der Polizei ist über dies eine Kopie des Ausweises über die Betriebsbewilligung für den Kanton Zug beizulegen. *
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.12.1974 | 01.01.1975 | Erstfassung | GS 20, 483 |
+| Erlasstitel | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| Ingress | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| Titel 1. | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 1 | 19.09.2023 | 01.10.2023 | Titel geändert | GS 2023/054 |
+| § 1 Abs. 2 | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 2 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| § 2 Abs. 1a | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 2 Abs. 2 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| § 2 Abs. 3 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| § 3 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| § 3 Abs. 1, a) | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| § 3 Abs. 1, b) | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| § 3 Abs. 1, c) | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| § 3 Abs. 1, d) | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| § 3 Abs. 1, e) | 30.05.1989 | 30.05.1989 | eingefügt | GS 23, 305 |
+| § 3<sup>bis</sup> | 30.05.1989 | 30.05.1989 | eingefügt | GS 23, 305 |
+| § 3<sup>bis</sup> | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| § 3<sup>bis</sup> Abs. 2 | 29.06.2004 | 10.07.2004 | geändert | GS 28, 129 |
+| Titel 2. | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 4 Abs. 1 | 30.05.1989 | 30.05.1989 | geändert | GS 23, 305 |
+| § 4 Abs. 3 | 17.04.2000 | 01.05.2000 | aufgehoben | GS 26, 635 |
+| § 4 Abs. 4 | 17.04.2000 | 01.05.2000 | aufgehoben | GS 26, 635 |
+| § 6 | 19.09.2023 | 01.10.2023 | Titel geändert | GS 2023/054 |
+| § 6 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| § 6 Abs. 1, a) | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 6 Abs. 1, b) | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 6 Abs. 1, c) | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 6 Abs. 1, d) | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 6 Abs. 1, e) | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 6 Abs. 1a | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 7 Abs. 1 | 17.04.2000 | 01.05.2000 | geändert | GS 26, 635 |
+| § 8 | 19.09.2023 | 01.10.2023 | Titel geändert | GS 2023/054 |
+| § 8 Abs. 1 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| § 8 Abs. 1a | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 8 Abs. 1b | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 8 Abs. 1c | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 8 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| § 8 Abs. 2 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| § 8 Abs. 3 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| § 9 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| § 9 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| § 9 Abs. 2 | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| § 9 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| § 9 Abs. 3 | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| Titel 3. | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 9a | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 9b | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 9c | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 10 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| § 11 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| § 12 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| Titel 4. | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 13 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| § 13 Abs. 2 | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 14 | 19.09.2023 | 01.10.2023 | Titel geändert | GS 2023/054 |
+| § 14 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| § 14 Abs. 1 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| § 14 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| § 14 Abs. 2 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| § 14 Abs. 3 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| § 14 Abs. 4 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| § 14a | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 15 | 11.12.2007 | 01.01.2008 | totalrevidiert | GS 29, 557 |
+| § 15 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | GS 2023/054 |
+| § 16 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| § 16 Abs. 1 | 03.09.2013 | 01.10.2013 | geändert | GS 2013/053 |
+| § 16 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| Titel 5. | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023/054 |
+| § 17 Abs. 1 | 17.04.2000 | 01.05.2000 | geändert | GS 26, 635 |
+| § 17 Abs. 2 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| § 17 Abs. 3 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
+| § 18 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
 
-1)
-
-BGS 731.1
-
-3
-
-753.3
-2
-
-Mindestens 30 Prozent der Plätze einer zentralen Bootsanlage sind für die
-Öffentlichkeit, d. h. für die Zuteilung durch den Kanton freizuhalten. Die
-Zuteilung (Standplatzbewilligung) erfolgt nach Anhörung des Eigentümers
-der Anlage durch die Baudirektion gemäss § 10 dieser Verordnung. Diese
-Plätze müssen auf dem Situationsplan ersichtlich sein.
-3
-Die Baudirektion sowie die Polizei haben jederzeit das Recht, Auskunft
-und Unterlagen über die vermieteten Plätze zu verlangen. *
-4
-Die Höhe der Mietzinse richtet sich nach den Aufwendungen für den Bau,
-den Unterhalt und die Beaufsichtigung der Anlagen unter Berücksichtigung
-einer angemessenen Verzinsung der Investitionen. Nötigenfalls kann die
-Baudirektion über Mietzinse und Kündigungsmöglichkeiten Weisungen erlassen.
-§ 10
-Zuteilung der Bootsplätze
-1
-Bootsplätze, die der Öffentlichkeit gemäss § 9 Abs. 2 zur Verfügung stehen, werden unter dem Vorbehalt der nachfolgenden Bestimmungen in der
-Reihenfolge der Anmeldungen zum Abschluss eines Mietvertrages mit dem
-Konzessionär zugewiesen. Die Benützer einer Anlage gemäss § 9 Abs. 2
-sind den Benützern gemäss § 9 Abs. 1 gleichgestellt.
-2
-Die Zuweisung erfolgt in Form einer Bewilligung der Baudirektion
-(Standplatzbewilligung).
-3
-Die Baudirektion führt zu diesem Zwecke für die einzelnen Gewässer eine
-Warteliste.
-4
-Im Rahmen der Warteliste haben die Bewerber gemäss nachstehender Reihenfolge den Vorrang:
-a) Kantonseinwohner;
-b) Haus- und Wohnungseigentümer der Ufergemeinde, die nicht im
-Kanton Wohnsitz haben;
-c) übrige Gesuchsteller.
-§ 11
-Dauer der Bewilligung oder Konzession
-1
-Die Bewilligung oder Konzession für Standplätze wird in der Regel auf
-zehn Jahre befristet. Die Bewilligung oder Konzession wird erneuert, wenn
-keine Gefährdung öffentlicher Interessen zu befürchten ist. Im Übrigen dauert die Bewilligung bis zum Verzicht durch den Berechtigten oder bis zum
-Entzug durch die Baudirektion.
-2
-Eine Bewilligung verfällt, wenn der Standplatz mehr als sechs Monate
-vom Bewilligungsinhaber ohne ausreichende Begründung nicht mehr benützt wird.
-4
-
-753.3
-3
-
-Wechselt eine konzessionierte Anlage den Besitzer, bedarf eine Konzessionsübertragung der Zustimmung der Baudirektion.
-4
-Konzessionen oder Bewilligungen können jederzeit entschädigungslos widerrufen werden, wenn öffentliche Interessen es erfordern, ferner bei Verstoss gegen die Bestimmungen dieser Verordnung, insbesondere bei missbräuchlicher Verwendung oder mangelhaftem Unterhalt der Anlage oder des
-Bootes, bei unerlaubter Untervermietung, bei Nichtbezahlung oder verspäteter Bezahlung der Gebühren, bei Vermietung zu übersetzten Mietzinsen
-oder wenn ein Boot von der Seepolizei in Verwahrung genommen werden
-muss.
-§ 12
-Gebühren
-1
-Für die bewilligten Anlagen wird in der Konzessionsurkunde eine Konzessionsgebühr festgelegt. Der Konzessionär einer Anlage hat auch für die gemäss § 9 Abs. 2 zugeteilten Plätze die festgesetzte Konzessionsgebühr zu
-bezahlen und diese von den betreffenden Benützern direkt einzuziehen. Die
-Gebühr kann in Anlehnung an eine allfällige Erhöhung der verlangten Mietzinse von der Baudirektion erhöht werden.
-2
-Für die Behandlung der Gesuche um Erteilung einer Standplatzbewilligung werden eine Spruchgebühr sowie eine einmalige Gebühr für das Setzen der Bojen erhoben.
-3
-Vorbehalten bleiben spezielle Auslagen für Augenscheine und dergleichen.
-4
-Die Gebühren sind jährlich jeweils auf den 1. Dezember im Voraus der
-Staatskasse zu entrichten.
-§ 13
-Aufsicht
-1
-Der Baudirektion steht die Aufsicht über alle Standplätze zu.
-§ 14
-Kontrolle
-1
-Die Polizei kontrolliert die Standplätze nach Bedarf, jedoch mindestens
-alle zwei Jahre. *
-2
-Die Baudirektion und die Polizei führen je ein Verzeichnis aller Standplätze mit Angaben über den Inhaber, die Art und die Kontrollnummer der stationierten Boote mit der Höhe der Gebühren. *
-3
-Die Baudirektion lässt unbenützte, unbewilligte oder vorschriftswidrige
-Anlagen nach vergeblicher Mahnung auf Kosten der Inhaber beseitigen.
-
-5
-
-753.3
-4
-
-Auf Kosten und Gefahr des Schiffeigentümers werden von der Polizei in
-amtliche Verwahrung genommen: *
-a) Boote, welche Anlagen oder andere Wasserfahrzeuge gefährden oder
-die Schifffahrt behindern;
-b) Boote (einschliesslich Bootsmaterial) ohne Kontrollnummern und
-ohne Betriebsbewilligungen und solche, die ohne Erlaubnis in öffentlichem Gewässer oder im Uferbereich stationiert sind und die trotz
-Mahnung nicht entfernt werden oder deren Eigentümer unbekannt
-oder nicht erreichbar sind;
-c) im Wasser liegende Boote, die trotz Mahnung von den Eigentümern
-nicht zur amtlichen Untersuchung vorgeführt worden sind.
-§ 15 *
-Rechtspflege
-1
-Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in
-Verwaltungssachen (Verwaltungsrechtspflegegesetz).
-§ 16
-Strafbestimmungen
-1
-Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss
-Übertretungsstrafgesetz1) mit Busse bestraft. *
-2
-Vorbehalten bleiben die Strafbestimmungen des Bundes. *
-§ 17
-Übergangs- und Schlussbestimmungen
-1
-Bisher erteilte Bewilligungen und Konzessionen behalten ihre Geltung, bis
-die Baudirektion eine neue Verfügung trifft. Einzelbojen sind in zentrale
-Bootsanlagen zu verlegen. *
-2
-Die Einheitsbojen sind sofort zu verwenden. Für den Ägerisee sind die alten Bojen bis Ende 1975 durch Einheitsbojen zu ersetzen, für den Zugersee
-gemäss Weisung der Baudirektion.
-3
-Die Freihaltung gemäss § 9 Abs. 2 kommt bei bestehenden zentralen Stationierungsanlagen erst bei einer Erneuerung der Konzession zur Anwendung.
-§ 18
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. Januar 1975 in Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
-1)
-
-6
-
-BGS 312.1
-
-753.3
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-17.12.1974
-30.05.1989
-30.05.1989
-30.05.1989
-17.04.2000
-17.04.2000
-17.04.2000
-17.04.2000
-29.06.2004
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-03.09.2013
-
-Inkrafttreten
-01.01.1975
-30.05.1989
-30.05.1989
-30.05.1989
-01.05.2000
-01.05.2000
-01.05.2000
-01.05.2000
-10.07.2004
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.10.2013
-
-Element
-Erlass
-§ 3 Abs. 1, e)
-§ 3bis
-§ 4 Abs. 1
-§ 4 Abs. 3
-§ 4 Abs. 4
-§ 7 Abs. 1
-§ 17 Abs. 1
-§ 3bis Abs. 2
-§ 8 Abs. 2
-§ 9 Abs. 1
-§ 9 Abs. 3
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 14 Abs. 4
-§ 15
-§ 16 Abs. 1
-§ 16 Abs. 2
-§ 16 Abs. 1
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 20, 483
-GS 23, 305
-GS 23, 305
-GS 23, 305
-GS 26, 635
-GS 26, 635
-GS 26, 635
-GS 26, 635
-GS 28, 129
-GS 29, 557
-GS 29, 557
-GS 29, 557
-GS 29, 557
-GS 29, 557
-GS 29, 557
-GS 29, 557
-GS 29, 557
-GS 29, 557
-GS 2013/053
-
-7
-
-753.3
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§ 3 Abs. 1, e)
-§ 3bis
-§ 3bis Abs. 2
-§ 4 Abs. 1
-§ 4 Abs. 3
-§ 4 Abs. 4
-§ 7 Abs. 1
-§ 8 Abs. 2
-§ 9 Abs. 1
-§ 9 Abs. 3
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 14 Abs. 4
-§ 15
-§ 16 Abs. 1
-§ 16 Abs. 1
-§ 16 Abs. 2
-§ 17 Abs. 1
-
-8
-
-Beschluss
-17.12.1974
-30.05.1989
-30.05.1989
-29.06.2004
-30.05.1989
-17.04.2000
-17.04.2000
-17.04.2000
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-11.12.2007
-03.09.2013
-11.12.2007
-17.04.2000
-
-Inkrafttreten
-01.01.1975
-30.05.1989
-30.05.1989
-10.07.2004
-30.05.1989
-01.05.2000
-01.05.2000
-01.05.2000
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.10.2013
-01.01.2008
-01.05.2000
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 20, 483
-GS 23, 305
-GS 23, 305
-GS 28, 129
-GS 23, 305
-GS 26, 635
-GS 26, 635
-GS 26, 635
-GS 29, 557
-GS 29, 557
-GS 29, 557
-GS 29, 557
-GS 29, 557
-GS 29, 557
-GS 29, 557
-GS 29, 557
-GS 2013/053
-GS 29, 557
-GS 26, 635
+[^1]: BGS 753.1
+[^2]: BGS 731.1
+[^3]: BGS 731.1
+[^4]: BGS 162.1
+[^5]: BGS 312.1
