@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.111"
 title: "Personal- und Lohnverordnung"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/222726/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1191"
 format: "pdf"
 ---
@@ -12,33 +12,21 @@ format: "pdf"
 165.111
 
 Personal- und Lohnverordnung (PLV)
-Vom 25. September 2000 (Stand 1. August 2022)
+Vom 25. September 2000 (Stand 1. Oktober 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 1, 6, 15 Abs. 2, 23 Abs. 3, 25 Abs. 1 und 37 Abs. 5 des
 Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom
 16. Mai 2000 1), die §§ 5 Abs. 4, 9 Abs. 1 und 3, 14 Abs. 2, 16 Abs. 3, 20 Abs. 1 und
-2, 29 Abs. 2 sowie Anhang III Ziffer 1 Abs. 2 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 2) und auf § 5 Abs. 1 des Organisationsgesetzes vom 26. März 1985 3), *
+2, 29 Abs. 2 sowie Anhang III Ziffer 1 Abs. 2 des Dekrets über die Löhne des kantonalen Personals (Lohndekret) vom 30. November 1999 2), auf § 5 Abs. 1 des Organisationsgesetzes vom 26. März 1985 3) und § 3 Abs. 2 lit. c des Gesetzes über den
+Bevölkerungsschutz und den Zivilschutz im Kanton Aargau (Bevölkerungsschutzund Zivilschutzgesetz Aargau, BZG-AG) vom 4. Juli 2006 4), *
 beschliesst:
 
-1. Geltungsbereich 4)
+1. Geltungsbereich 5)
 § 1
 Geltungsbereich
-1
-Diese Verordnung gilt für alle Mitarbeiterinnen und Mitarbeiter des Kantons.
+1 Diese Verordnung gilt für alle Mitarbeiterinnen und Mitarbeiter des Kantons.
 2 Vorbehalten bleiben abweichende und ergänzende Regelungen in andern Erlassen.
-
-2. Anstellungsbehörden und Vorgesetzte 5)
-§ 2
-Aufgaben und Kompetenzen der Anstellungsbehörden
-1 Die Anstellungsbehörden haben folgende Aufgaben und Kompetenzen:
-a) * Begründung und Auflösung des Anstellungsverhältnisses;
-b)
-Festsetzung des Anfangslohns und Erlass weiterer Lohnverfügungen;
-c)
-Ansetzen einer Bewährungszeit gemäss § 10 Abs. 1 lit. c und d des Personalgesetzes;
-d)
-weitere Kompetenzen gemäss dieser Verordnung.
 
 1)
 2)
@@ -49,7 +37,7 @@ weitere Kompetenzen gemäss dieser Verordnung.
 SAR 165.100
 SAR 165.130
 SAR 153.100
-Inkrafttreten: 1. November 2000
+SAR 515.200
 Inkrafttreten: 1. November 2000
 
 * Änderungstabellen am Schluss des Erlasses
@@ -58,9 +46,18 @@ Inkrafttreten: 1. November 2000
 1
 
 165.111
-2 Ist der Regierungsrat Anstellungsbehörde, nehmen die Vorgesetzen der Mitarbeite-
-
-rin oder des Mitarbeiters die Kompetenzen gemäss Absatz 1 lit. c und d wahr. Für die
+2. Anstellungsbehörden und Vorgesetzte 1)
+§ 2
+Aufgaben und Kompetenzen der Anstellungsbehörden
+1 Die Anstellungsbehörden haben folgende Aufgaben und Kompetenzen:
+a) * Begründung und Auflösung des Anstellungsverhältnisses;
+b)
+Festsetzung des Anfangslohns und Erlass weiterer Lohnverfügungen;
+c)
+Ansetzen einer Bewährungszeit gemäss § 10 Abs. 1 lit. c und d des Personalgesetzes;
+d)
+weitere Kompetenzen gemäss dieser Verordnung.
+2 Ist der Regierungsrat Anstellungsbehörde, nehmen die Vorgesetzen der Mitarbeiterin oder des Mitarbeiters die Kompetenzen gemäss Absatz 1 lit. c und d wahr. Für die
 Staatsschreiberin oder den Staatsschreiber übernimmt der Landammann die Funktion
 des Vorgesetzten.
 § 3
@@ -68,8 +65,7 @@ Aufgaben und Kompetenzen der Vorgesetzten
 1 Die Vorgesetzten tragen die Führungsverantwortung für die ihnen unterstellten Mitarbeiterinnen und Mitarbeiter.
 2 Die Vorgesetzten haben das Recht und die Pflicht, bei Entscheiden der Anstellungsbehörden, welche die Ihnen unterstellten Mitarbeiterinnen und Mitarbeiter betreffen,
 mitzuwirken.
-3
-Mitarbeiterinnen oder Mitarbeiter, welche mit einem Führungsentscheid des oder
+3 Mitarbeiterinnen oder Mitarbeiter, welche mit einem Führungsentscheid des oder
 der Vorgesetzten nicht einverstanden sind, können einen Entscheid der Anstellungsbehörde verlangen. Mitarbeiterinnen und Mitarbeiter, deren Vorgesetzte zugleich Anstellungsbehörde sind, können einen Entscheid der Departementsleitung, der Staatskanzleileitung oder der Justizleitung verlangen. *
 § 4
 
@@ -82,7 +78,17 @@ die Staatsschreiber-Stellvertreterin und Generalsekretärin der Staatskanzlei
 oder den Staatsschreiber-Stellvertreter und Generalsekretär der Staatskanzlei;
 b)
 die Leiterinnen oder die Leiter der Abteilungen und Stabsstellen der Staatskanzlei.
-3 Auf Vorschlag der zuständigen Departementsvorsteherin oder des zuständigen Departementsvorstehers stellt der Regierungsrat an:
+
+1)
+
+2
+
+Inkrafttreten: 1. November 2000
+
+165.111
+3 Auf Vorschlag der zuständigen Departementsvorsteherin oder des zuständigen De-
+
+partementsvorstehers stellt der Regierungsrat an:
 a) * die Generalsekretärinnen oder die Generalsekretäre;
 b)
 die Leiterinnen oder die Leiter der direkt unterstellten Ämter, Abteilungen und
@@ -97,11 +103,7 @@ cc) * …
 b) Staatskanzlei und Departemente
 1 Die Departemente und die Staatskanzlei sind – unter Vorbehalt von § 4 – Anstellungsbehörde für ihre Mitarbeiterinnen und Mitarbeiter.
 2 Die Departemente und die Staatskanzlei können weitere Anstellungsbehörden bezeichnen. Sie legen deren Kompetenzen fest.
-2
-
-165.111
 3 Die Direktionen der unselbstständigen Anstalten sind Anstellungsbehörden für ihre
-
 Mitarbeiterinnen und Mitarbeiter. Abweichende Vorschriften bleiben vorbehalten.
 4 Die Departemente, die Staatskanzlei und die Gerichte sowie die Justizverwaltung
 informieren Human Resources Aargau (HR Aargau) über die von ihnen getroffenen
@@ -120,10 +122,17 @@ verzichten. Ein Verzicht auf eine Ausschreibung ist insbesondere möglich bei be
 Schutzes der Persönlichkeitsrechte einer Mitarbeiterin oder eines Mitarbeiters.
 3 Die Ausschreibung erfolgt im Auftrag der Anstellungsbehörde durch HR Aargau
 oder gemäss den Vorgaben von HR Aargau durch die Anstellungsbehörde. *
+
+1)
+
+Inkrafttreten: 1. November 2000
+
+3
+
+165.111
 § 8
 Anstellungsvertrag
-1
-Das Anstellungsverhältnis wird durch öffentlich-rechtlichen Vertrag zwischen der
+1 Das Anstellungsverhältnis wird durch öffentlich-rechtlichen Vertrag zwischen der
 Anstellungsbehörde als Vertreterin des Kantons und der Mitarbeiterin oder dem Mitarbeiter begründet. *
 2 Die Anstellungsbehörde stellt den Anstellungsvertrag gemäss den formellen Vorgaben von HR Aargau aus. *
 3 Vertragsänderungen sind schriftlich zu vereinbaren.
@@ -136,17 +145,7 @@ Frist von 7 Tagen gekündigt werden. *
 § 10
 Befristung des Vertrags
 1 Das Anstellungsverhältnis ist in der Regel unbefristet. *
-
-1)
-
-Inkrafttreten: 1. November 2000
-
-3
-
-165.111
-2 Die Befristung eines Vertrags und dessen Verlängerung sind nur in begründeten Fäl-
-
-len möglich. Dabei darf die maximale Dauer von 5 Jahren nicht überschritten werden.
+2 Die Befristung eines Vertrags und dessen Verlängerung sind nur in begründeten Fällen möglich. Dabei darf die maximale Dauer von 5 Jahren nicht überschritten werden.
 3 Wird ein befristetes Anstellungsverhältnis in ein unbefristetes überführt, so ist ein
 neuer Anstellungsvertrag abzuschliessen. *
 § 11
@@ -173,6 +172,10 @@ f)
 Auflösung infolge Arbeitsunfähigkeit wegen Krankheit oder Unfall;
 g)
 Tod.
+
+4
+
+165.111
 § 13
 Auflösung im gegenseitigen Einvernehmen
 1 Das Anstellungsverhältnis kann durch schriftliche Vereinbarung zwischen der Anstellungsbehörde und der Mitarbeiterin oder dem Mitarbeiter jederzeit aufgelöst werden. *
@@ -186,10 +189,6 @@ Rechtsmittelbelehrung versehen.
 Fristlose Auflösung
 1 Die fristlose Auflösung erfolgt schriftlich und ist zu begründen.
 2 Die fristlose Auflösung durch die Anstellungsbehörde ist mit einer Rechtsmittelbelehrung zu versehen.
-
-4
-
-165.111
 § 16
 Auflösung eines befristeten Anstellungsverhältnisses *
 1 Das befristete Anstellungsverhältnis endet:
@@ -213,6 +212,13 @@ vollen Invalidenrente gemäss den Bestimmungen des Bundesgesetzes über die Inva
 einer Umgestaltung des Anstellungsverhältnisses oder eines internen Stellenwechsels
 ab. *
 
+1)
+
+SR 831.20
+
+5
+
+165.111
 5. Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter
 § 19
 Schutz der Persönlichkeit
@@ -224,19 +230,10 @@ die unselbstständigen Anstalten bezeichnen je eine interne Anlaufstelle für Mi
 sind. Sie melden diese Stelle HR Aargau. *
 § 20
 Schutz vor ungerechtfertigten Angriffen
-1
-Falls eine Mitarbeiterin oder ein Mitarbeiter bei ungerechtfertigten Angriffen oder
+1 Falls eine Mitarbeiterin oder ein Mitarbeiter bei ungerechtfertigten Angriffen oder
 Ansprüchen, die im Zusammenhang mit ihrer Aufgabenerfüllung stehen, den Rechtsweg beschreiten muss, prüfen die Departemente, die Staatskanzlei oder die Gerichte
 und die Justizverwaltung auf Gesuch hin die Übernahme der Kosten für den Rechtsschutz. *
-1)
-
-SR 831.20
-
-5
-
-165.111
 2 Gerichts- und Anwaltskosten werden übernommen, wenn eine rechtliche Vertretung
-
 und bzw. oder die Beschreitung des Rechtswegs notwendig ist, um die Rechte der
 Mitarbeiterin oder des Mitarbeiters zu wahren oder finanziellen Schaden abzuwenden
 oder zu beseitigen.
@@ -246,8 +243,7 @@ Personalakten, Datenschutz
 die Direktionen der unselbstständigen Anstalten bezeichnen die zuständigen Stellen
 für die Führung der Personalakten. *
 2 Personendaten dürfen nur so weit bearbeitet werden, als sie für das Anstellungsverhältnis relevante Daten enthalten. *
-3
-Die zur Führung der Personalakten zuständige Stelle gewährt den Mitarbeiterinnen
+3 Die zur Führung der Personalakten zuständige Stelle gewährt den Mitarbeiterinnen
 und Mitarbeitern auf Gesuch hin Auskunft und Einsicht in ihre persönlichen Akten
 und entscheidet über eine allfällige Berichtigung oder Beseitigung der darin enthaltenen Daten.
 § 22
@@ -259,7 +255,12 @@ weitere Personen beigezogen werden.
 Vertrauensärztliche Untersuchung
 1 Die Anstellungsbehörde kann eine vertrauensärztliche Untersuchung anordnen,
 wenn berechtigte Zweifel an der Arbeitsfähigkeit oder der Arbeitsunfähigkeit der Mitarbeiterin oder des Mitarbeiters bestehen.
-2 Der Regierungsrat kann auf Antrag der Departemente, der Staatskanzlei, der Gerichte und der Justizverwaltung sowie der Direktionen der unselbstständigen Anstalten eine vertrauensärztliche Untersuchung für einzelne Berufsgruppen als obligatorisch erklären. *
+6
+
+165.111
+2 Der Regierungsrat kann auf Antrag der Departemente, der Staatskanzlei, der Ge-
+
+richte und der Justizverwaltung sowie der Direktionen der unselbstständigen Anstalten eine vertrauensärztliche Untersuchung für einzelne Berufsgruppen als obligatorisch erklären. *
 § 24
 Befreiung vom Amtsgeheimnis
 1 Mitarbeiterinnen und Mitarbeiter können vom Amtsgeheimnis befreit werden, wenn
@@ -269,10 +270,6 @@ der Rechtspflege aussagen sollen.
 3 Die Ermächtigung darf verweigert werden, wenn wichtige Interessen des Kantons
 es verlangen oder wenn die Ermächtigung die Verwaltung in der Durchführung ihrer
 Aufgaben wesentlich beeinträchtigen würde.
-
-6
-
-165.111
 § 25
 Nebenbeschäftigungen und öffentliche Ämter
 1 Wird für Nebenbeschäftigungen Arbeitszeit in Anspruch genommen, so muss die
@@ -280,7 +277,8 @@ beanspruchte Arbeitszeit kompensiert oder das Arbeitspensum reduziert werden.
 2 Bei der Ausübung eines öffentlichen Amtes können für die Teilnahme an Sitzungen
 während der Arbeitszeit pro Woche durchschnittlich 2 Arbeitsstunden ohne Kompensation beansprucht werden. Die darüber hinausgehende Arbeitszeit muss kompensiert
 werden.
-3 Die Einnahmen aus Nebenbeschäftigungen und öffentlichen Ämtern verbleiben den
+3
+Die Einnahmen aus Nebenbeschäftigungen und öffentlichen Ämtern verbleiben den
 Mitarbeiterinnen und Mitarbeitern.
 § 26
 Arbeitszeugnis
@@ -298,8 +296,17 @@ c)
 Entlassung aus dem Amt.
 3 Mit den Disziplinarmassnahmen kann eine angemessene Lohnkürzung verbunden
 werden.
+7
+
+165.111
 4 Ist ein Disziplinarverfahren eingeleitet, kann in schwerwiegenden Fällen während
+
 dessen Dauer eine vorsorgliche Sistierung in der Amtstätigkeit angeordnet werden.
+§ 26b * Anordnung von Homeoffice
+1 Der Regierungsrat kann bei schwerer Mangellage infolge vom Bundesrat beschlossener 'Kontingentierungen von Strom oder Gas' sowie 'Netzabschaltungen beim
+Strom' für Mitarbeitende, die ihre Arbeit unabhängig von ihrem üblichen Arbeitsplatz
+in der kantonalen Verwaltung erledigen können, Homeoffice anordnen.
+2 Ist ein Arbeiten im Homeoffice einer Mitarbeiterin oder einem Mitarbeiter nicht zumutbar, weist die Anstellungsbehörde nach Möglichkeit einen Notarbeitsplatz zu.
 
 6. Arbeitszeit, Ferien, Urlaub
 § 27
@@ -310,21 +317,19 @@ Anordnung der oder des Vorgesetzten hin geleistet wird.
 3 Ist die Zeitkompensation aus betrieblichen Gründen innerhalb von 12 Monaten nicht
 möglich, ordnet die Anstellungsbehörde ausnahmsweise die Auszahlung der Überstunden an. Diese berechnet sich auf der Grundlage des individuellen Jahreslohns
 ohne Zulagen mit einem Zuschlag von 25 %. *
-
-7
-
-165.111
-4 An Angestellte sowie Beamtinnen und Beamte ab Lohnstufe 16 gemäss Einrei-
-
-hungsplan werden keine Überstunden ausbezahlt.
+4
+An Angestellte sowie Beamtinnen und Beamte ab Lohnstufe 16 gemäss Einreihungsplan werden keine Überstunden ausbezahlt.
 § 27a * Überstunden infolge Mehrarbeit im Rahmen der Strom- und Gas-Mangellage oder im Zusammenhang mit Schutzsuchenden aus der Ukraine
 1 Bei Überstunden, die infolge Mehrarbeit im Rahmen der Strom- und Gas-Mangellage oder im Zusammenhang mit Schutzsuchenden aus der Ukraine entstanden sind
 und bei denen eine Kompensation durch Gewährung von Freizeit nicht möglich ist,
 kann eine Auszahlung erfolgen.
 2 Dies gilt entgegen der Regelung von § 27 Abs. 4 unabhängig der Lohnstufe für alle
 Mitarbeitenden, die der Pflicht zur Arbeitszeiterfassung unterstehen.
-3
-Die Auszahlung erfolgt jeweils im Kalenderjahr, in welchem die Arbeitsleistung erbracht worden ist.
+3 Die Auszahlung erfolgt jeweils im Kalenderjahr, in welchem die Arbeitsleistung erbracht worden ist.
+
+8
+
+165.111
 § 28
 Ferienanspruch
 1 Der jährliche Ferienanspruch beträgt: *
@@ -343,20 +348,22 @@ Berechnung der Ferien
 2 Im Eintritts- und Austrittsjahr berechnet sich der Anspruch nach Massgabe der
 Dauer des Anstellungsverhältnisses, aufgerundet auf einen halben Tag. *
 § 30 * Bezug der Ferien
-1
-Die Ferien sind in der Regel im Laufe des Kalenderjahres zu beziehen; dabei sollten
+1 Die Ferien sind in der Regel im Laufe des Kalenderjahres zu beziehen; dabei sollten
 wenigstens zwei Ferienwochen zusammenhängen.
 2 Die bzw. der Vorgesetzte entscheidet über den Zeitpunkt der Ferien und nimmt dabei
 auf die Wünsche der Mitarbeiterin bzw. des Mitarbeiters soweit Rücksicht, als dies
 mit den betrieblichen Bedürfnissen der einzelnen Organisationseinheiten vereinbar
 ist.
 3 Nicht bezogene Ferien werden nur bei Austritt entschädigt.
-8
-
-165.111
 § 30a * Ferien bei Änderung des Beschäftigungsgrads
 1 Vor einer Änderung des Beschäftigungsgrads sind die Ferien anteilsmässig zu beziehen.
-2 Die Leitung der Departemente, der Staatskanzlei und der Gerichte sowie der Justizverwaltung entscheidet auf Antrag der Anstellungsbehörde, ob ausnahmsweise von
+
+9
+
+165.111
+2 Die Leitung der Departemente, der Staatskanzlei und der Gerichte sowie der Justiz-
+
+verwaltung entscheidet auf Antrag der Anstellungsbehörde, ob ausnahmsweise von
 Absatz 1 abgewichen werden kann. Gegebenenfalls ist wie folgt vorzugehen:
 a)
 Wurden weniger Ferientage bezogen, werden zur Berechnung der Ferientage
@@ -384,7 +391,7 @@ Ostermontag, Auffahrtstag, Pfingstmontag, sowie Neujahr, Berchtoldstag, Weihnach
 Zofingen sowie der Verenatag Zurzach gelten ebenfalls als Feiertage. An den anderen
 Arbeitsorten können die Mitarbeitenden individuell einen zusätzlichen freien Tag beziehen.
 
-9
+10
 
 165.111
 § 33
@@ -436,9 +443,9 @@ die Direktionen der unselbstständigen Anstalten können bezahlten Urlaub gewäh
 für unbezahlte Arbeitseinsätze, die im öffentlichen Interesse geboten sind. *
 1)
 
-10
-
 Verordnung über die Rekrutierung (VREK) vom 10. April 2002 (SR 511.11).
+
+11
 
 165.111
 3 Bei den Beamtinnen und Beamten der Gerichte entscheidet die Justizleitung, bei den
@@ -474,10 +481,10 @@ Haus-, Erziehungs- und Betreuungsarbeit werden angemessen einbezogen.
 
 2)
 
+12
+
 Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952 (SR 834.1)
 Inkrafttreten: 1. November 2000
-
-11
 
 165.111
 § 36
@@ -519,7 +526,7 @@ Unbezahlter Urlaub wird abgezogen.
 4 Die Anstellungsbehörde entscheidet, ob das Dienstaltersgeschenk wegen ungenügenden Leistungen nicht gewährt wird.
 5 Ausgerichtete Dienstaltersgeschenke werden bei einer Änderung des Beschäftigungsgrads analog § 30a behandelt. *
 
-12
+13
 
 165.111
 § 40
@@ -559,7 +566,7 @@ die Direktionen der unselbstständigen Anstalten entscheiden, ob für Mahlzeiten
 am Arbeitsort eingenommen werden müssen und zu Lasten des Arbeitgebers gehen,
 Abzüge vom Lohn vorgenommen werden. Die Höhe der Abzüge bestimmt sich nach
 den Vorschriften der Sozialversicherungsgesetzgebung. *
-13
+14
 
 165.111
 2 Der Mietzins für Dienstwohnungen wird durch das Departement Finanzen und Res-
@@ -598,7 +605,7 @@ Aufgaben und Kompetenzen der Personalverantwortlichen
 2 Die Personalverantwortlichen sind im Rahmen der personalpolitischen und personalrechtlichen Vorschriften sowie der departementalen Regelungen zuständig für die
 Belange des Personalwesens.
 
-14
+15
 
 165.111
 9. Rechtsschutz 1)
@@ -648,11 +655,11 @@ Schlichtungskommission den Vorsitz.
 2)
 3)
 
+16
+
 Inkrafttreten: 1. November 2000
 SAR 165.130
 SAR 155.560
-
-15
 
 165.111
 § 54
@@ -689,7 +696,7 @@ Bezeichnung der den Parteien zur Verfügung stehenden Rechtsmittel,
 h)
 Unterschrift der Präsidentin oder des Präsidenten.
 
-16
+17
 
 165.111
 10. Schluss- und Übergangsbestimmungen
@@ -721,7 +728,10 @@ Text im betreffenden Erlass eingefügt.
 § 58a * Publikation von Änderungen
 1 Änderungen, welche eine Verschlechterung der Stellung der Mitarbeiterinnen und
 Mitarbeiter mit sich bringen, sind 4 Monate vor ihrem Inkrafttreten zu publizieren.
-
+§ 59
+Publikation und Inkrafttreten
+1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. April
+2001 in Kraft.
 1)
 
 2)
@@ -733,6 +743,8 @@ Mitarbeiter mit sich bringen, sind 4 Monate vor ihrem Inkrafttreten zu publizier
 6)
 7)
 8)
+
+18
 
 AGS Bd. 8 S. 294; Bd. 9 S. 253, 409, 619; Bd. 10 S. 165; Bd. 11 S. 5; Bd. 12 S. 7, 241; Bd. 13
 S. 13, 422; Bd. 14 S. 14, 459, 620; 1995 S. 215; 1999 S. 407
@@ -746,14 +758,9 @@ AGS. Bd. 9 S. 1
 AGS 1996, S. 131; 1998 S. 190 (SAR 221.171)
 Inkrafttreten: 1. November 2000
 
-17
-
 165.111
-§ 59
-Publikation und Inkrafttreten
-1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. April
-2001 in Kraft.
 2 Die Bestimmungen des I., II., III., VII. und IX. Abschnitts sowie § 58 treten gestützt
+
 auf Ziffer 1 Abs. 2 von Anhang III des Dekrets über die Löhne des kantonalen Personals vom 30. November 1999 1) am 1. November 2000 in Kraft.
 3 § 27a tritt am 1. August 2022 in Kraft und ist befristet bis 30. April 2024. *
 
@@ -767,13 +774,13 @@ PFIRTER
 
 1)
 
-18
-
 SAR 165.130
 
+19
+
 165.111
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 21.02.2001
 21.02.2001
 27.02.2002
@@ -838,6 +845,8 @@ Beschlussdatum
 16.10.2019
 16.10.2019
 16.10.2019
+
+20
 
 Inkrafttreten
 01.04.2001
@@ -1103,10 +1112,8 @@ AGS Fundstelle
 2019/7-09
 2019/7-09
 
-19
-
 165.111
-Beschlussdatum
+Beschluss
 16.10.2019
 16.10.2019
 16.10.2019
@@ -1123,8 +1130,8 @@ Beschlussdatum
 11.11.2020
 02.11.2022
 02.11.2022
-
-20
+28.06.2023
+28.06.2023
 
 Inkrafttreten
 01.01.2020
@@ -1143,6 +1150,8 @@ Inkrafttreten
 01.01.2021
 01.08.2022
 01.08.2022
+01.10.2023
+01.10.2023
 
 Element
 § 34 Abs. 1
@@ -1161,6 +1170,8 @@ Element
 § 34b
 § 27a
 § 59 Abs. 3
+Ingress
+§ 26b
 
 Änderung
 geändert
@@ -1178,6 +1189,8 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -1197,11 +1210,16 @@ AGS Fundstelle
 2020/15-19
 2022/16-01
 2022/16-01
+2023/07-06
+2023/07-06
+
+21
 
 165.111
 Änderungstabelle - Nach Paragraph
 Element
 Ingress
+Ingress
 § 2 Abs. 1, lit. a)
 § 3 Abs. 3
 § 4 Abs. 2
@@ -1228,6 +1246,7 @@ Ingress
 § 23 Abs. 2
 § 24 Abs. 2
 § 26a
+§ 26b
 § 27 Abs. 3
 § 27a
 § 28 Abs. 1
@@ -1263,11 +1282,12 @@ Ingress
 § 40 Abs. 2bis
 § 40 Abs. 3
 § 41 Abs. 1
-§ 41 Abs. 2
-§ 41 Abs. 3
 
-Beschlussdatum
+22
+
+Beschluss
 16.10.2019
+28.06.2023
 24.10.2012
 27.06.2012
 23.11.2005
@@ -1294,6 +1314,7 @@ Beschlussdatum
 16.10.2019
 16.10.2019
 09.06.2010
+28.06.2023
 27.02.2002
 02.11.2022
 16.08.2006
@@ -1329,11 +1350,10 @@ Beschlussdatum
 17.12.2008
 27.02.2002
 24.10.2012
-16.10.2019
-16.10.2019
 
 Inkrafttreten
 01.01.2020
+01.10.2023
 01.01.2013
 01.01.2013
 01.01.2006
@@ -1360,6 +1380,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.09.2010
+01.10.2023
 01.04.2002
 01.08.2022
 01.01.2007
@@ -1395,8 +1416,6 @@ Inkrafttreten
 01.01.2009
 01.04.2002
 01.01.2013
-01.01.2020
-01.01.2020
 
 Änderung
 geändert
@@ -1404,6 +1423,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1425,6 +1445,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -1460,12 +1481,11 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
 geändert
 
 AGS Fundstelle
 2019/7-09
+2023/07-06
 2012/7-24
 2012/5-09
 2005 S. 746
@@ -1492,6 +1512,7 @@ AGS Fundstelle
 2019/7-09
 2019/7-09
 2010 S. 203
+2023/07-06
 2002 S. 82
 2022/16-01
 2006 S. 166
@@ -1527,13 +1548,11 @@ AGS Fundstelle
 2009 S. 33
 2002 S. 82
 2012/7-24
-2019/7-09
-2019/7-09
-
-21
 
 165.111
 Element
+§ 41 Abs. 2
+§ 41 Abs. 3
 § 42 Abs. 1
 § 42 Abs. 2
 § 43 Abs. 1
@@ -1551,9 +1570,9 @@ Element
 § 58a
 § 59 Abs. 3
 
-22
-
-Beschlussdatum
+Beschluss
+16.10.2019
+16.10.2019
 16.10.2019
 10.08.2005
 16.10.2019
@@ -1572,6 +1591,8 @@ Beschlussdatum
 02.11.2022
 
 Inkrafttreten
+01.01.2020
+01.01.2020
 01.01.2020
 01.09.2005
 01.01.2020
@@ -1597,6 +1618,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1608,6 +1631,8 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2019/7-09
+2019/7-09
 2019/7-09
 2005 S. 356
 2019/7-09
@@ -1624,3 +1649,5 @@ AGS Fundstelle
 2001 S. 37
 2001 S. 37
 2022/16-01
+
+23
