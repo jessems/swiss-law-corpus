@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "222.153.231"
 title: "Contrat-type de travail prévoyant des salaires minimaux pour le personnel au service de la vente dans le commerce de détail"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188997/fr"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232485/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9678"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Contrat-type de travail
 prévoyant des salaires minimaux pour le personnel au service
 de la vente dans le commerce de détail
-du 12 mai 2020
+du 16 août 2023
 
 Le Gouvernement de la République et Canton du Jura,
 vu l'article 360a du Code des obligations (CO)1),
-vu l'article 12 de la loi d'introduction du Code civil suisse du 9 novembre 1978 2),
+vu l'article 12 de la loi d'introduction du Code civil suisse du 9 novembre 19782),
 arrête :
 
 Champ
@@ -50,7 +50,7 @@ le dernier jour du mois.
 1
 
 222.153.231
-2 Les salaires minima de base, sans la part du 13 e salaire, respectivement
+2 Les salaires minima de base, sans la part du treizième salaire, respectivement
 
 mensuels et à l’heure, tenant compte de la formation et de l’expérience dans la
 branche de la vente, sont les suivants :
@@ -69,44 +69,52 @@ Horaire
 
 moins de 5 ans
 
-CHF 3'365
+CHF 3'477
 
-CHF 18.50
+CHF 19.05
 
 plus de 5 ans
 
-CHF 3'383
+CHF 3'495
 
-CHF 18.60
-
-moins de 3 ans
-
-CHF 3'383
-
-CHF 18.60
-
-plus de 3 ans
-
-CHF 3'400
-
-CHF 18.70
+CHF 19.15
 
 moins de 3 ans
 
-CHF 3'430
+CHF 3'495
 
-CHF 18.85
+CHF 19.15
 
 plus de 3 ans
 
-CHF 3'640
+CHF 3'514
 
-CHF 20.00
+CHF 19.25
 
-3 En ce qui concerne les salaires mensuels, le salaire minimum est calculé en
+moins de 3 ans
+
+CHF 3'541
+
+CHF 19.40
+
+plus de 3 ans
+
+CHF 3'760
+
+CHF 20.60
+
+3 Si, en cours de validité du présent contrat-type de travail, le montant du salaire
+
+minimum au sens de l’article 5 de l’ordonnance d’exécution de la loi sur le
+salaire minimum cantonal du 10 mai 20224) est revu à la hausse ou à la baisse,
+les salaires au sens de l’alinéa 2 sont adaptés automatiquement dans les
+mêmes proportions, à la date d’entrée en vigueur de la révision de l’ordonnance
+précitée. Le Service de l’économie et de l’emploi publie les adaptations d’une
+manière appropriée.
+4 En ce qui concerne les salaires mensuels, le salaire minimum est calculé en
 
 fonction d’une durée hebdomadaire de travail de 42 heures.
-4
+5
 
 Effets
 
@@ -116,7 +124,7 @@ Art. 4 1 Il ne peut être dérogé au contenu du présent contrat-type de travai
 défaveur du travailleur.
 2 Les dispositions du contrat-type de travail du 20 juin 2006 pour le personnel
 
-au service de la vente dans le commerce de détail4) s’appliquent pour le surplus.
+au service de la vente dans le commerce de détail5) s’appliquent pour le surplus.
 3 Le droit fédéral impératif est réservé.
 
 Applicabilité aux
@@ -129,7 +137,7 @@ existants dès son entrée en vigueur.
 Entrée en
 vigueur
 
-Art. 6 1 Le présent contrat-type de travail entre en vigueur le 1er juillet 2020.
+Art. 6 1 Le présent contrat-type de travail entre en vigueur le 1er octobre 2023.
 
 2
 
@@ -138,21 +146,23 @@ Art. 6 1 Le présent contrat-type de travail entre en vigueur le 1er juillet 202
 2 La durée de la validité du présent contrat-type de travail est limitée à trois ans
 
 à compter de son entrée en vigueur.
-Delémont, le 12 mai 2020
+Delémont, le 16 août 2023
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Martial Courtet
-La chancelière : Gladys Winkler Docourt
+Le président : Jacques Gerber
+Le chancelier : Jean-Baptiste Maître
 
 1)
 2)
 3)
 4)
+5)
 
 RS 220
 RSJU 211.1
 RS 822.11
+RSJU 822.411
 RSJU 222.153.23
 
 3
