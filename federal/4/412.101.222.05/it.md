@@ -4,8 +4,8 @@ sr: "412.101.222.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/103"
 title: "Ordinanza della SEFRI del 4 febbraio 2014 sulla formazione professionale di base Autista di veicoli leggeri con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/103/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2014-103-20210501-it-xml-2.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/103/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2014-103-20231001-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Autista di veicoli leggeri <br>con certificato federale di formazione pratica (CFP)
 
-del 4 febbraio 2014 (Stato 1° maggio 2021) (Stato 1° maggio 2021)
+del 4 febbraio 2014 (Stato 1° ottobre 2023)
 
 | 73305 | Autista di veicoli leggeri CFP Strassentransportpraktikerin EBA/ Strassentransportpraktiker EBA Conductrice de véhicules légers AFP/ Conducteur de véhicules légers AFP |
 |---|---|
@@ -22,7 +22,7 @@ La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
 visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:*[^4]*
+ordina:[^4]
 
 # Sezione 1: Oggetto e durata
 
@@ -153,7 +153,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 <sup>2</sup> ...[^7]
 
-<sup>3</sup> Le lezioni di guida si svolgono conformemente all’articolo 15 della legge federale del 19 dicembre 1958[^8] sulla circolazione stradale.[^9]
+<sup>3</sup> Le lezioni di guida si svolgono conformemente all’articolo 15 della legge federale del 19 dicembre 1958[^8] e all’articolo 6 capoversi 2<sup>bis</sup> e 2<sup>ter</sup> dell’ordinanza del 27 ottobre 1976[^9] sull’ammissione alla circolazione.[^10]
 
 <sup>4</sup> I costi per le lezioni di guida e per il primo esame pratico per conducente di ogni categoria sono a carico dell’azienda di tirocinio.
 
@@ -218,7 +218,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da sei a otto ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata da due a tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di mezz’ora;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -320,5 +320,6 @@ Essa svolge in particolare i seguenti compiti:
 [^6]: RS 412.101.241
 [^7]: Abrogato dal n. I dell’O della SEFRI del 26 mar. 2021, con effetto dal 1° mag. 2021 (RU 2021 180).
 [^8]: RS 741.01
-[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 26 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 180).
-[^10]: RS 412.101.241
+[^9]: RS 741.51
+[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 10 ago. 2023, in vigore dal 1° ott. 2023 (RU 2023 472).
+[^11]: RS 412.101.241

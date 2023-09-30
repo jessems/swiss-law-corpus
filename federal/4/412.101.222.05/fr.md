@@ -4,16 +4,16 @@ sr: "412.101.222.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/103"
 title: "Ordonnance du SEFRI du 4 février 2014 sur la formation professionnelle initiale de conductrice de véhicules légers/conducteur de véhicules légers avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/103/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-2014-103-20210501-fr-xml-2.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/103/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2014-103-20231001-fr-xml-2.xml"
 format: "akn"
 ---
 
 412.101.222.05
 
-Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de conductrice de véhicules légers/conducteur de véhicules légers avec attestation fédérale de formation professionnelle (AFP)**[^1]***
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de conductrice de véhicules légers/conducteur de véhicules légers avec attestation fédérale de formation professionnelle (AFP)[^1]*
 
-du 4 février 2014 (Etat le 1<sup>er</sup> mai 2021)
+du 4 février 2014 (État le 1<sup>er</sup> octobre 2023)
 
 | 73305 | Conductrice de véhicules légers AFP/ Conducteur de véhicules légers AFP Strassentransportpraktikerin EBA/ Strassentransportpraktiker EBA Autista di veicoli leggeri CFP |
 |---|---|
@@ -22,7 +22,7 @@ Le Secrétariat d’État à la formation, à la recherche et à l’innovation 
 
 vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:*[^5]*
+arrête:[^5]
 
 # Section 1 Objet et durée
 
@@ -140,8 +140,6 @@ L’enseignement de la culture générale est régi par l’ordonnance du SEFRI 
 
 ###### Art. 10 Exigences minimales posées aux formateurs
 
-<sup>1</sup>
-
 Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr, sont remplies par:
 
 - a. les conducteurs de véhicules lourds CFC justifiant d’au moins 3 ans d’expérience professionnelle;
@@ -155,7 +153,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>2</sup> …[^8]
 
-<sup>3</sup> Les courses d’apprentissage sont régies par l’art. 15 de la loi fédérale du 19 décembre 1958 sur la circulation routière[^9].[^10]
+<sup>3</sup> Les courses d’apprentissage sont régies par les art. 15 de la loi fédérale du 19 décembre 1958 sur la circulation routière[^9] et 6, al. 2<sup>bis</sup> et 2<sup>ter</sup>, de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^10].[^11]
 
 <sup>4</sup> Les coûts des leçons de conduite et du premier examen de conduite dans toutes les catégories sont à la charge de l’entreprise formatrice.
 
@@ -220,7 +218,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 6 à 8 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 à 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure une demi-heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -323,5 +321,6 @@ Elle est notamment chargée des tâches suivantes:
 [^7]: RS 412.101.241
 [^8]: Abrogé par le ch. I de l’O du SEFRI du 26 mars 2021, avec effet au 1er mai 2021 (RO 2021 180).
 [^9]: RS 741.01
-[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 26 mars 2021, en vigueur depuis le 1er mai 2021 (RO 2021 180).
-[^11]: RS 412.101.241
+[^10]: RS 741.51
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 10 août 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 472).
+[^12]: RS 412.101.241
