@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.152"
 title: "Personalreglement des Universitätsspitals Zürich"
 lang: "de"
-version: "2022-08-01"
-source: "https://zh.odat.ch/cc/813.152-118.html"
+version: "2023-10-01"
+source: "https://zh.odat.ch/cc/813.152-122.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23617"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -51,9 +51,11 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>2</sup> Er ist zuständig zur Festlegung:
 
+- a. [^6] des Umfangs von zusätzlichen Mitteln für die Lohnentwicklung gemäss § 9 a,
 - b. der Entschädigung von Nacht- und Wochenendarbeit sowie von Pikett- und Präsenzdienst gemäss § 12,
 - c. des Prämienanteils des Personals an einer allfälligen Krankentaggeldversicherung gemäss § 14,
 - d. der Beiträge an die Verpflegung und die Abonnemente des öffentlichen Verkehrs für Mitarbeitende, die an mehreren Standorten tätig sind,
+- e. [^7]
 - f. von Sozialplänen gemäss § 27 PG[^3].
 
 ###### § 3 b. Spitaldirektion
@@ -64,7 +66,7 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>3</sup> Wo gemäss Personalrecht für das Staatspersonal das Einvernehmen des Personalamtes vorgesehen ist, entscheidet die Spitaldirektion in alleiniger Kompetenz.
 
-###### § 4[^6] c. Delegation
+###### § 4[^8] c. Delegation
 
 <sup>1</sup> Der Spitalrat kann:
 
@@ -92,7 +94,7 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 <sup>2</sup> Befristete Arbeitsverhältnisse sind zulässig:
 
 - a. im Rahmen von § 13 Abs. 2 PG[^3],
-- b. für Stellen, die der Aus-, Fort- und Weiterbildung sowie der Forschung dienen, wie namentlich Assistenzarzt- und Oberarztstellen,
+- b. [^6] für Stellen, die der Aus-, Fort- und Weiterbildung sowie der Forschung dienen, insbesondere Assistenzarzt- und Oberarztstellen,
 - c. bei Anstellungen, bei denen der Lohn durch Drittmittel finanziert wird,
 - d. bei Anstellungen zur Nachwuchsförderung oder zur Bearbeitung von befristeten Projekten oder anderen besonderen Aufgaben, die eine Anstellung auf Zeit erfordern.
 
@@ -144,6 +146,14 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>3</sup> Personal, das gleichzeitig in einem Arbeitsverhältnis zum Universitätsspital und zur Universität Zürich steht, hat in der Regel einen Lohnanspruch nur gegenüber der Universität.
 
+###### § 9a[^6] b. Entwicklung
+
+<sup>1</sup> Der Spitalrat entscheidet auf Antrag der Spitaldirektion über die jährliche Lohnentwicklung und den Teuerungsausgleich.
+
+<sup>2</sup> Er kann für einzelne Personalgruppen unterschiedliche Lohnentwicklungen vorsehen.
+
+<sup>3</sup> Die Lohnentwicklung orientiert sich am Arbeitsmarkt im Gesundheitswesen und berücksichtigt die finanzielle Situation des Universitätsspitals.
+
 ###### § 10[^4] c. variabler Vergütungsbestandteil
 
 <sup>1</sup> Die Vergütung der Mitglieder der Spitaldirektion und des mit öffentlich-rechtlichem Vertrag angestellten Personals kann einen variablen Bestandteil enthalten.
@@ -168,11 +178,11 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 ###### § 12[^4] Nacht- und Wochenendarbeit, Pikett- und Präsenzdienst
 
-<sup>1</sup> Der Spitalrat regelt die Entschädigung für Nacht- und Wochenendarbeit gemäss § 132 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^7] sowie für Pikett- und Präsenzdienst gemäss § 133 VVO.
+<sup>1</sup> Der Spitalrat regelt die Entschädigung für Nacht- und Wochenendarbeit gemäss § 132 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^9] sowie für Pikett- und Präsenzdienst gemäss § 133 VVO.
 
 <sup>2</sup> Die Entschädigung entspricht mindestens dem kantonalen Ansatz.
 
-###### § 13[^8]
+###### § 13[^10]
 
 ###### § 14[^4] Versicherungen
 
@@ -225,7 +235,7 @@ Vor der Übernahme einer Nebenbeschäftigung informiert die oder der Angestellte
 
 <sup>2</sup> Beanspruchen sie Infrastruktur oder Personal des Universitätsspitals, holen sie eine Bewilligung der Spitaldirektion ein. Im Übrigen sind sie vom Bewilligungserfordernis entbunden, soweit die Nebenbeschäftigungen von der Universität bewilligt worden sind.
 
-<sup>3</sup> Die Spitaldirektion kann die Bewilligungen gemäss §§ 57 der Personalverordnung der Universität Zürich vom 29. November 2014[^9] einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
+<sup>3</sup> Die Spitaldirektion kann die Bewilligungen gemäss §§ 57 der Personalverordnung der Universität Zürich vom 29. November 2014[^11] einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
 
 <sup>4</sup> Sie kann die Abgeltung der Infrastruktur- und Personalkosten verlangen. In Absprache mit der Universität kann sie einen Teil der erzielten Nebeneinkünfte als Abgabe einfordern und Bewilligungen nach Abs. 2 unter Auflagen erteilen.
 
@@ -251,7 +261,7 @@ Das Universitätsspital unterstützt die Entwicklung und Verwertung von Erfindun
 
 <sup>2</sup> Die Spitaldirektion kann den Angestellten die Auswertung oder das Verwendungsrecht überlassen. Angestellte, denen die Auswertung einer Erfindung von erheblicher wirtschaftlicher oder technischer Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene Vergütung. Das Obligationenrecht gilt sinngemäss.
 
-<sup>3</sup> Für Erfindungen im Bereich der universitären Forschung und Lehre gelten die Bestimmungen der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^10].
+<sup>3</sup> Für Erfindungen im Bereich der universitären Forschung und Lehre gelten die Bestimmungen der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^12].
 
 ###### § 25 Urheberrechtlich geschützte Werke
 
@@ -273,18 +283,20 @@ Die Spitaldirektion passt Bewilligungen, Auflagen und andere, im Zeitpunkt des I
 
 ###### § 27 Inkrafttreten
 
-Dieses Personalreglement tritt am ersten Tag des zweiten Monats nach seiner Genehmigung durch den Regierungsrat[^11] in Kraft[^12].
+Dieses Personalreglement tritt am ersten Tag des zweiten Monats nach seiner Genehmigung durch den Regierungsrat[^13] in Kraft[^14].
 
 [^1]: OS 64, 23; Begründung siehe ABl 2009, 52.
 [^2]: LS 813.15.
 [^3]: LS 177.10.
 [^4]: Fassung gemäss B vom 9. März 2022 (OS 77, 438; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-08-19).
 [^5]: Eingefügt durch B vom 9. März 2022 (OS 77, 438; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-08-19).
-[^6]: Fassung gemäss B des Spitalrates vom 10. Februar 2010 (OS 65, 143; ABl 2010, 321). In Kraft seit 1. April 2010.
-[^7]: LS 177.111.
-[^8]: Aufgehoben durch B vom 9. März 2022 (OS 77, 438; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-08-19).
-[^9]: LS 415.21.
-[^10]: LS 415.16.
-[^11]: Vom Regierungsrat genehmigt am 3. Dezember 2008.
-[^12]: Inkrafttreten: 1. Februar 2009.
-[^13]: Obsolet.
+[^6]: Inkrafttreten: 1. Oktober 2023 (OS 78, 377; ABl 2023-09-15).
+[^7]: Aufgehoben durch Urteil des Verwaltungsgerichts vom 2. März 2023 (AN. 2022.00006).
+[^8]: Fassung gemäss B des Spitalrates vom 10. Februar 2010 (OS 65, 143; ABl 2010, 321). In Kraft seit 1. April 2010.
+[^9]: LS 177.111.
+[^10]: Aufgehoben durch B vom 9. März 2022 (OS 77, 438; ABl 2022-04-08). In Kraft seit 1. August 2022 (ABl 2022-08-19).
+[^11]: LS 415.21.
+[^12]: LS 415.16.
+[^13]: Vom Regierungsrat genehmigt am 3. Dezember 2008.
+[^14]: Inkrafttreten: 1. Februar 2009.
+[^15]: Obsolet.
