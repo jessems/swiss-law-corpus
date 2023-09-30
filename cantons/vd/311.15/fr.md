@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "311.15"
 title: "LOI pénale vaudoise"
 lang: "fr"
-version: "2018-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0d6df529-94b1-4046-b1ab-476fa779e086/html"
+version: "2023-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/14fd4fa3-7884-44ed-95d6-5dd73f2015c5/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19239"
 format: "portal-html"
 ---
@@ -157,6 +157,19 @@ sont réprimées conformément aux dispositions du Code pénal (titres X, XI, XI
 
 ###### Art. 24 …[^21]
 
+###### Art. 25 Mesure d'éloignement[^22]
+
+<sup>1</sup> La police peut éloigner une personne d'un lieu ou d'un périmètre déterminé et lui en interdire l'accès, si :
+
+- a. elle-même ou un rassemblement de personnes auquel elle participe menace l'ordre ou la sécurité publics ;
+- b. elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des tiers ;
+- c. elle participe à des transactions portant sur des biens dont le commerce est prohibé, notamment des stupéfiants.
+
+<sup>2</sup> La mesure d'éloignement peut être prononcée :
+
+- a. verbalement, pour une durée maximale de 24 heures ;
+- b. par écrit, pour une durée maximale de 3 mois.
+
 [^1]: Historique: Modif. 4 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
 [^2]: Code pénal suisse du 21.12.1937, RS 311.0
 [^3]: Historique: Modif. 3 du 18.01.2005 (Modification Al. 2; entrée en vigueur au 01.05.2005)
@@ -178,3 +191,4 @@ sont réprimées conformément aux dispositions du Code pénal (titres X, XI, XI
 [^19]: Historique: Modif. 1 du 28.02.1944 (Introduction Art. 23bis; entrée en vigueur au 10.03.1944) / Modif. 2 du 18.11.1969 (Modification Art. 23bis; entrée en vigueur au 01.04.1970)
 [^20]: Historique: Modif. 4 du 04.07.2006 (Abrogation Art. 23a; entrée en vigueur au 01.01.2007)
 [^21]: Historique: Modif. 4 du 04.07.2006 (Abrogation Art. 24; entrée en vigueur au 01.01.2007)
+[^22]: Historique: Modif. 7 du 21.12.2022 (Introduction tArt; entrée en vigueur au 01.10.2023; Introduction Al. 1-2; entrée en vigueur au 01.10.2023; Introduction Art. 25; entrée en vigueur au 01.10.2023)
