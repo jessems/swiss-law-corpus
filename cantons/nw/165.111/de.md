@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/229234/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232455/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13228"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 zum Personalgesetz *
 (Personalverordnung, PersV)
-vom 1. Dezember 1998 (Stand 1. Januar 2021)
+vom 1. Dezember 1998 (Stand 1. Oktober 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
@@ -36,6 +36,26 @@ Anstellungsinstanz
 
 Die zuständige Anstellungsinstanz wird im Anhang 1 geregelt.
 
+§ 2a *
+
+Registerauszüge
+
+Die Arbeitgeberin oder der Arbeitgeber kann folgende Registerauszüge einverlangen:
+1.
+Strafregisterauszug (Privatauszug und Sonderprivatauszug);
+2.
+Betreibungsregisterauszug.
+1
+
+1)
+
+NG 165.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+165.111
 § 3
 
 Arbeitsteilung
@@ -48,15 +68,6 @@ Kündigung gilt als wesentlicher Kündigungsgrund im Sinne von Art. 59
 Abs. 1 des Personalgesetzes.
 1
 
-1)
-
-NG 165.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-165.111
 § 4
 
 Aufbewahrungsdauer für Personalakten
@@ -64,6 +75,47 @@ Aufbewahrungsdauer für Personalakten
 Die Personalakten werden zehn Jahre nach dem Austritt dem Staatsarchiv übergeben.
 1
 
+§ 4a *
+
+Personalamt
+
+Das Personalamt ist für alle Entscheide zuständig, die nicht ausdrücklich einer anderen Behörde zugewiesen sind.
+1
+
+Es ist insbesondere zuständig für:
+1.
+die Erarbeitung von fachlichen Entscheidungsgrundlagen in Personal- und allgemeinen Organisationsfragen;
+2.
+die Vorbereitung und den rechtsgleichen Vollzug der personalrechtlichen Erlasse;
+3.
+die Unterstützung bei der Personalrekrutierung;
+4.
+die Ausfertigung aller individuellen Arbeitsverträge;
+5.
+die Beurteilung allgemeiner und individueller Personalfragen;
+6.
+die Sicherstellung der einheitlichen Personalbeurteilung;
+7.
+die Durchführung der Lohngleichheitsanalyse;
+8.
+die Bearbeitung grundsätzlicher Fragen der Führung und der Organisation;
+9.
+die Schaffung der Voraussetzungen zur geeigneten Aus-, Fort-,
+und Weiterbildung;
+10. die Betreuung der Arbeitnehmerinnen und Arbeitnehmer;
+11. die Zusammenarbeit mit den Personalverbänden;
+12. die Förderung der beruflichen Chancengleichheit von Frau und
+Mann;
+13. die Anordnung vertrauensärztlicher Untersuchungen;
+14. die Vorbereitung und Durchführung von Massnahmen zur Vermeidung beruflicher Absenzen und zur rascheren beruflichen
+Reintegration bei Absenzen infolge Krankheit oder Unfall;
+15. die Personaladministration sowie Bereitstellung einheitlicher Instrumente;
+16. die Öffentlichkeitsarbeit im Zusammenhang mit der Personalpolitik des Kantons.
+2
+
+2
+
+165.111
 2 Arbeitsfreie Tage, Ferien und Urlaub
 § 5
 
@@ -116,9 +168,9 @@ Nachgewährung von Ferientagen.
 
 2)
 
-2
-
 NG 921.1
+
+3
 
 165.111
 § 8*
@@ -130,6 +182,10 @@ laufenden Kalenderjahr nicht bezogen werden, sind sie mit Zustimmung
 der vorgesetzten Person bis spätestens zum 30. April des folgenden
 Kalenderjahres nachzubeziehen. Danach verfallen nicht bezogene Ferien entschädigungslos.
 1
+
+Die Anstellungsinstanz kann die Frist mit Zustimmung des Personalamts ausnahmsweise bis längstens Ende Kalenderjahr verlängern,
+wenn der rechtzeitige Bezug der Ferien nicht zumutbar ist. *
+2
 
 § 9
 
@@ -177,25 +233,22 @@ Arbeitstage der Verhinderung um einen Zwölftel gekürzt. *
 Bei unbezahltem Urlaub wird die Dauer der Ferien anteilsmässig gekürzt.
 3
 
+4
+
+165.111
 Bei Militär- oder Bevölkerungsschutzdienst von mehr als 20 Arbeitstagen je Kalenderjahr wird die Dauer der Ferien je 20 weitere Arbeitstage
 der Verhinderung um einen Zwölftel gekürzt; vorbehalten bleiben besondere Vorschriften des Regierungsrates in Fällen von Ernstfalleinsätzen.
 4
 
-3
-
-165.111
 § 12
 
 Urlaub
 1. allgemein
 
 Mitarbeiterinnen und Mitarbeiter können nach der Meldung an die vorgesetzte Person und soweit begründet höchstens folgende bezahlte Urlaubstage beziehen, sofern diese in die Arbeitszeit fallen:
-1.
-für die Trauung oder die Begründung einer eingetragenen Partnerschaft:
+1. * für die Trauung
 2 Tage
-2.
-bei der Trauung oder der Begründung einer eingetragenen Partnerschaft von Kindern, Geschwistern oder
-eines Elternteils:
+2. * bei der Trauung von Kindern, Geschwistern oder eines Elternteils:
 1 Tag
 3. * bei der Geburt eines Kindes:
 10 Tage
@@ -234,15 +287,17 @@ höchstens fünf Urlaubstage je Kalenderjahr bewilligen.
 1.
 Lehrlingen sowie Mitarbeiterinnen und Mitarbeitern bis zum
 vollendeten 30. Altersjahr;
+1
+
+5
+
+165.111
 2.
+
 Mitarbeiterinnen und Mitarbeitern, die das 30. Altersjahr vollendet
 haben, sofern sie zu gleichen Teilen auch ordentliche Ferientage
 zur Verfügung stellen.
-1
 
-4
-
-165.111
 Es besteht kein Rechtsanspruch auf Urlaub für ausserschulische Jugendarbeit.
 2
 
@@ -262,6 +317,103 @@ im Betrage von Fr. 60.– der Arbeitgeberin oder dem Arbeitgeber abzuliefern.
 
 Es besteht kein Rechtsanspruch auf Urlaub für Schutzdienstleistungen.
 3
+
+2a Telearbeit *
+§ 15a *
+
+Grundsatz
+
+Die Arbeitgeberin oder der Arbeitgeber fördert im Rahmen der betrieblichen Möglichkeiten ortsunabhängige Arbeitsformen (Telearbeit).
+1
+
+Telearbeit liegt vor, wenn Mitarbeitende regelmässig einen Teil ihrer
+Arbeitsleistung an einem auswärtigen, mit der Informatikinfrastruktur der
+Arbeitgeberin oder des Arbeitgebers vernetzten Arbeitsort, erbringen.
+2
+
+Diese Bestimmungen gelten nicht für Telearbeit in besonderen oder
+ausserordentlichen Lagen.
+3
+
+§ 15b *
+
+Freiwilligkeit
+
+Telearbeit ist für die Mitarbeiterinnen und Mitarbeiter freiwillig. Es besteht kein Rechtsanspruch.
+1
+
+Für die Telearbeit zahlt die Arbeitgeberin beziehungsweise der Arbeitgeber keine zusätzlichen Entschädigungen aus.
+2
+
+6
+
+165.111
+§ 15c *
+
+Voraussetzungen, Umfang
+
+Die vorgesetzte Person kann Telearbeit bewilligen, wenn:
+1.
+die Tätigkeit für Telearbeit geeignet ist und in Bezug auf Effizienz,
+Effektivität und Qualität wie am regulären Arbeitsplatz erbracht
+werden kann;
+2.
+die um Telearbeit ersuchende Person mit ihrem Tätigkeitsgebiet
+vertraut ist und ihre Arbeit selbstständig und zuverlässig erledigen
+kann;
+3.
+der Telearbeitsplatz ein ungestörtes und effizientes Arbeiten ermöglicht und die geltenden Bestimmungen des Datenschutzes,
+der Datensicherheit und der Schweigepflicht, des Arbeits- und
+Gesundheitsschutzes sowie die geltenden Weisungen eingehalten werden können;
+4.
+die Organisation und Arbeit in der Amtsstelle dadurch nicht wesentlich erschwert werden;
+5.
+allfällig eingesetzte elektronische Arbeitsmittel den sicherheitstechnischen Kriterien genügen.
+1
+
+Vom vertraglich vereinbarten Beschäftigungsgrad können Mitarbeiterinnen und Mitarbeiter in der Regel höchstens 50 Prozent in Form von
+Telearbeit leisten.
+2
+
+§ 15d *
+
+Vereinbarung
+1. Grundsatz
+
+Für die Telearbeit schliessen die vorgesetzte Person und die Mitarbeiterin beziehungsweise der Mitarbeiter eine schriftliche Telearbeitsvereinbarung ab.
+1
+
+In dieser Vereinbarung werden die wichtigsten Grundsätze und Rahmenbedingungen nach den Vorgaben des Personalamtes geregelt.
+2
+
+§ 15e *
+1
+
+2. Dauer, Kündigung
+
+Die Telearbeitsvereinbarung gilt grundsätzlich unbefristet.
+
+Jede Partei kann die Vereinbarung in den ersten drei Monaten jederzeit mit sofortiger Wirkung künden. Danach ist eine Kündigung mit einer
+Frist von einem Monat auf das Ende eines Monats möglich.
+2
+
+Aus wichtigem Grund oder im gegenseitigen Einvernehmen kann die
+Vereinbarung jederzeit mit sofortiger Wirkung gekündigt beziehungsweise aufgelöst werden.
+3
+
+Die Kündigung beziehungsweise Auflösung der Telearbeitsvereinbarung hat schriftlich zu erfolgen.
+4
+
+7
+
+165.111
+§ 15f *
+
+Richtlinien
+
+Die für das Personalwesen zuständige Direktion legt in Richtlinien die
+wesentlichen Vorgaben zur Telearbeit fest, insbesondere zur Erreichbarkeit der Mitarbeiterinnen und Mitarbeiter, zum Umgang mit Absenzen, zum Arbeits- und Gesundheitsschutz, zur Telefonie, zum Verbrauchsmaterial, zur technischen Ausstattung oder zum Versicherungsschutz.
+1
 
 § 15 *
 
@@ -284,13 +436,6 @@ Der Mutterschaftsurlaub hat keine Kürzung des Ferienanspruchs zur
 Folge. Krankheits , Unfall- und Feiertage, die in die Zeit des Mutterschaftsurlaubs fallen, können nicht nachbezogen werden.
 4
 
-3)
-
-SR 834.1
-
-5
-
-165.111
 3 Versicherungen
 § 16
 
@@ -303,15 +448,23 @@ Jahre, erhöht sich der Anspruch auf volle Entlöhnung auf sechs Monate.
 1
 
 Anschliessend richtet sich das Krankentaggeld nach dem jeweiligen
-Versicherungsvertrag; es wird bis zum 730. Tag zu 80% des im Durchschnitt der letzten zwölf Monate erzielten Lohnes ausbezahlt. *
+Versicherungsvertrag; es wird bis zum 730. Tag 80 % des aktuellen
+Lohnes ausbezahlt. *
 2
 
+3)
+
+8
+
+SR 834.1
+
+165.111
 Mitarbeiterinnen und Mitarbeiter, die das ordentliche AHV-Rentenalter
 erfüllt haben, erhalten während den ersten drei beziehungsweise sechs
 Monaten ebenfalls den vollen Lohn. Anschliessend richtet sich das
 Krankentaggeld nach dem jeweiligen Versicherungsvertrag; es wird für
-alle Krankheitsfälle zusammen während höchstens 180 Tagen, längstens bis zur Erfüllung des 70. Altersjahres, zu 80% des im Durchschnitt
-der letzten zwölf Monate erzielten Lohnes ausbezahlt. *
+alle Krankheitsfälle zusammen während höchstens 180 Tagen, längstens bis zur Erfüllung des 70. Altersjahres, 80 % des aktuellen Lohnes
+ausbezahlt. *
 3
 
 Die Versicherungsleistung fällt an die Arbeitgeberin oder den Arbeitgeber. *
@@ -322,7 +475,7 @@ Die Versicherungsleistung fällt an die Arbeitgeberin oder den Arbeitgeber. *
 Unfall
 
 Bei Berufsunfällen haben die Mitarbeiterinnen und Mitarbeiter Anspruch auf die volle Entlöhnung bis zur Wiedererlangung der Arbeitsfähigkeit oder Pensionierung sowie auf die Bezahlung der Heilungskosten
-im Rahmen der Versicherungsbedingungen.
+im Rahmen der Versicherungsbedingungen. Vorbehalten bleibt die ganze oder teilweise Auflösung des Arbeitsverhältnisses infolge Invalidität. *
 1
 
 Bei Nichtberufsunfällen haben die Mitarbeiterinnen und Mitarbeiter, die
@@ -336,9 +489,6 @@ erhöht sich der Anspruch auf volle Entlöhnung auf sechs Monate. *
 Die Versicherungsleistung fällt an die Arbeitgeberin oder den Arbeitgeber.
 3
 
-6
-
-165.111
 § 18
 
 Einsichtsrecht
@@ -356,6 +506,9 @@ Beginn des internen Verfahrens der zu untersuchende Sachverhalt zur
 Kenntnis zu geben.
 1
 
+9
+
+165.111
 § 20
 
 Untersuchung
@@ -395,9 +548,6 @@ Schriftlicher Bericht
 Der Abschlussbericht des internen Verfahrens hat den Ablauf der Untersuchung und den Sachverhalt zu enthalten.
 1
 
-7
-
-165.111
 5 Schlussbestimmung
 § 22a *
 
@@ -415,6 +565,9 @@ Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1999 in Kraft; sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 1
 
+10
+
+165.111
 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 28. Januar 1991 über das
 Arbeitsverhältnis der Beamten und Angestellten (Beamtenreglement) 4),
 der Landratsbeschluss vom 24. März 1993 über die Liste der geschaffenen Stellen, die durch den Regierungsrat zu besetzen sind 5), der Regierungsratsbeschluss vom 28. April 1998 über die Liste der geschaffenen
@@ -429,20 +582,6 @@ A1 Anhang 1: Kompetenzenregelung
 
 Kompetenzenregelung:
 
-A 1991, 103
-A 1993, 553
-6)
-A 1998, 747
-7)
-A 1991, 1717
-8)
-A 1998, 748
-4)
-5)
-
-8
-
-165.111
 Personalka- Ansteltegorie
 lungs- bzw.
 Entlassungsinstanz9)10)
@@ -461,6 +600,34 @@ vorsteherin rat
 -beamte beoder -vorsteziehungsweiher
 se Amtsvorsteherinnen
 oder Amtsvorsteher
+
+A 1991, 103
+A 1993, 553
+6)
+A 1998, 747
+7)
+A 1991, 1717
+8)
+A 1998, 748
+9)
+Alle Entscheide müssen in Zusammenarbeit mit dem Personalamt vorbereitet werden.
+10)
+Entlassungen bedürfen zu ihrer Gültigkeit der Zustimmung des Regierungsrates.
+11)
+Alle Entscheide müssen in Zusammenarbeit mit dem Personalamt vorbereitet werden.
+4)
+5)
+
+11
+
+165.111
+Personalka- AnstelFestlegung Personalge- Individuelle
+tegorie
+lungs- bzw. des Anspräch
+LohnanpasEntlasfangslohnes
+sung
+)
+sungsinstanz))
 Stellvertrete- Direktionsrin oder Stell- vorsteherin
 vertreter
 oder -vorsteher
@@ -475,32 +642,8 @@ auch die Direktionsvorsteherin oder
 der Direktionsvorsteher
 den Lohnvorschlag zu visieren
 
-Alle Entscheide müssen in Zusammenarbeit mit dem Personalamt vorbereitet werden.
-Entlassungen bedürfen zu ihrer Gültigkeit der Zustimmung des Regierungsrates.
-11)
-Alle Entscheide müssen in Zusammenarbeit mit dem Personalamt vorbereitet werden.
-9)
-
-10)
-
-9
-
-165.111
-Personalka- AnstelFestlegung Personalge- Individuelle
-tegorie
-lungs- bzw. des Anspräch
-LohnanpasEntlasfangslohnes
-sung
-)
-sungsinstanz))
 Abteilungsleiterin oder
 -leiter
-
-Amtsvorsteherin oder
--vorsteher
-
-Amtsvorsteherin oder
--vorsteher
 
 Amtsvorsteherin oder
 -vorsteher
@@ -511,6 +654,22 @@ auch die Direktionsvorsteherin oder
 der Direktionsvorsteher
 den Lohnvorschlag zu visieren
 
+12
+
+Amtsvorsteherin oder
+-vorsteher
+
+Amtsvorsteherin oder
+-vorsteher
+
+165.111
+Personalka- AnstelFestlegung Personalge- Individuelle
+tegorie
+lungs- bzw. des Anspräch
+LohnanpasEntlasfangslohnes
+sung
+)
+sungsinstanz))
 Mitarbeiterin, AmtsvorsteMitarbeiter
 herin oder
 Ämter
@@ -528,16 +687,6 @@ auch die Direktionsvorsteherin oder
 der Direktionsvorsteher
 den Lohnvorschlag zu visieren
 
-10
-
-165.111
-Personalka- AnstelFestlegung Personalge- Individuelle
-tegorie
-lungs- bzw. des Anspräch
-LohnanpasEntlasfangslohnes
-sung
-)
-sungsinstanz))
 Mitarbeiterin, AbteilungsMitarbeiter
 leiterin oder
 Abteilungen -leiter
@@ -560,7 +709,7 @@ rin oder
 Berufsbildner
 *
 
-11
+13
 
 165.111
 Änderungstabelle - Nach Beschluss
@@ -687,7 +836,127 @@ geändert
 
 A 2020, 2515
 
-12
+19.09.2023 01.10.2023
+
+§ 2a
+
+eingefügt
+
+2023-032
+
+19.09.2023 01.10.2023
+
+§ 4a
+
+eingefügt
+
+2023-032
+
+19.09.2023 01.10.2023
+
+§ 8 Abs. 2
+
+eingefügt
+
+2023-032
+
+19.09.2023 01.10.2023
+
+§ 12 Abs. 1, 1.
+
+geändert
+
+2023-032
+
+19.09.2023 01.10.2023
+
+§ 12 Abs. 1, 2.
+
+geändert
+
+2023-032
+
+19.09.2023 01.10.2023
+
+Titel 2a
+
+eingefügt
+
+2023-032
+
+19.09.2023 01.10.2023
+
+§ 15a
+
+eingefügt
+
+2023-032
+
+19.09.2023 01.10.2023
+
+§ 15b
+
+eingefügt
+
+2023-032
+
+19.09.2023 01.10.2023
+
+§ 15c
+
+eingefügt
+
+2023-032
+
+19.09.2023 01.10.2023
+
+§ 15d
+
+eingefügt
+
+2023-032
+
+19.09.2023 01.10.2023
+
+§ 15e
+
+eingefügt
+
+2023-032
+
+19.09.2023 01.10.2023
+
+§ 15f
+
+eingefügt
+
+2023-032
+
+19.09.2023 01.10.2023
+
+§ 16 Abs. 2
+
+geändert
+
+2023-032
+
+19.09.2023 01.10.2023
+
+§ 16 Abs. 3
+
+geändert
+
+2023-032
+
+19.09.2023 01.10.2023
+
+§ 17 Abs. 1
+
+geändert
+
+2023-032
+
+14
 
 Fundstelle
 A 2006, 1077
@@ -712,11 +981,37 @@ Erlasstitel
 
 geändert
 
+A 2013, 1934
+
+§ 2a
+
+19.09.2023 01.10.2023
+
+eingefügt
+
+2023-032
+
+§ 4a
+
+19.09.2023 01.10.2023
+
+eingefügt
+
+2023-032
+
 §8
 
 01.09.2009 15.09.2009
 
 totalrevidiert A 2009, 1605
+
+§ 8 Abs. 2
+
+19.09.2023 01.10.2023
+
+eingefügt
+
+2023-032
 
 § 11 Abs. 1
 
@@ -724,11 +1019,29 @@ totalrevidiert A 2009, 1605
 
 geändert
 
+A 2006, 1077
+
 § 11 Abs. 2
 
 20.06.2006 01.07.2006
 
 aufgehoben A 2006, 1077
+
+§ 12 Abs. 1, 1.
+
+19.09.2023 01.10.2023
+
+geändert
+
+2023-032
+
+§ 12 Abs. 1, 2.
+
+19.09.2023 01.10.2023
+
+geändert
+
+2023-032
 
 § 12 Abs. 1, 3.
 
@@ -754,6 +1067,62 @@ eingefügt
 
 A 2007, 1866
 
+Titel 2a
+
+19.09.2023 01.10.2023
+
+eingefügt
+
+2023-032
+
+§ 15a
+
+19.09.2023 01.10.2023
+
+eingefügt
+
+2023-032
+
+§ 15b
+
+19.09.2023 01.10.2023
+
+eingefügt
+
+2023-032
+
+§ 15c
+
+19.09.2023 01.10.2023
+
+eingefügt
+
+2023-032
+
+§ 15d
+
+19.09.2023 01.10.2023
+
+eingefügt
+
+2023-032
+
+§ 15e
+
+19.09.2023 01.10.2023
+
+eingefügt
+
+2023-032
+
+§ 15f
+
+19.09.2023 01.10.2023
+
+eingefügt
+
+2023-032
+
 § 15
 
 20.06.2006 01.07.2006
@@ -768,6 +1137,14 @@ geändert
 
 A 2007, 1866
 
+§ 16 Abs. 2
+
+19.09.2023 01.10.2023
+
+geändert
+
+2023-032
+
 § 16 Abs. 3
 
 13.11.2007 01.01.2008
@@ -776,6 +1153,14 @@ geändert
 
 A 2007, 1866
 
+§ 16 Abs. 3
+
+19.09.2023 01.10.2023
+
+geändert
+
+2023-032
+
 § 16 Abs. 4
 
 13.11.2007 01.01.2008
@@ -783,6 +1168,14 @@ A 2007, 1866
 geändert
 
 A 2007, 1866
+
+§ 17 Abs. 1
+
+19.09.2023 01.10.2023
+
+geändert
+
+2023-032
 
 § 17 Abs. 2
 
@@ -817,7 +1210,4 @@ geändert
 
 A 2007, 1866
 
-A 2013, 1934
-A 2006, 1077
-
-13
+15
