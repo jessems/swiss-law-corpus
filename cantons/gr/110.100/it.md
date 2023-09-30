@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "it"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229845/it"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232449/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Costituzione del Cantone dei Grigioni
-del 14 settembre 2003 (stato 1 aprile 2023)
+del 14 settembre 2003 (stato 1 ottobre 2023)
 
 Noi, Popolo del Cantone dei Grigioni,
 coscienti della nostra responsabilità dinanzi a Dio e nei confronti del prossimo e del
@@ -434,8 +434,7 @@ Il Gran Consiglio elegge:
 i suoi organi e le sue commissioni;
 2.
 la presidenza del Governo;
-3.
-i membri del Tribunale cantonale e del Tribunale amministrativo;
+3. * i membri del Tribunale d'appello e del Tribunale della magistratura;
 4.
 altre e altri titolari di mandati, a norma di legge.
 Art. 37
@@ -1257,6 +1256,7 @@ Decisione
 14.06.2015
 13.06.2021
 27.11.2022
+27.11.2022
 
 26
 
@@ -1313,6 +1313,7 @@ Entrata in vigore
 01.01.2016
 01.11.2016
 01.10.2021
+01.10.2023
 01.04.2023
 
 Elemento
@@ -1368,6 +1369,7 @@ Art. 108 cpv. 3
 Art. 108 cpv. 4
 Art. 83a
 Art. 27 cpv. 2
+Art. 36 cpv. 1, 3.
 Art. 51a cpv. 3
 
 Cambiamento
@@ -1424,6 +1426,7 @@ introduzione
 introduzione
 modifica
 modifica
+modifica
 
 Rimando AGS
 2015-001
@@ -1467,6 +1470,7 @@ Rimando AGS
 2016-023
 2021-031
 2023-007
+2023-007
 
 110.100
 
@@ -1486,6 +1490,7 @@ Art. 26 cpv. 1
 Art. 27 cpv. 2
 Art. 27 cpv. 3
 Art. 35 cpv. 1
+Art. 36 cpv. 1, 3.
 Art. 50 cpv. 3
 Art. 51a
 Art. 51a cpv. 3
@@ -1541,6 +1546,7 @@ Decisione
 13.06.2021
 13.01.2015
 26.09.2004
+27.11.2022
 24.09.2006
 26.11.2006
 27.11.2022
@@ -1596,6 +1602,7 @@ Entrata in vigore
 01.10.2021
 01.01.2016
 01.01.2005
+01.10.2023
 01.01.2007
 01.01.2007
 01.04.2023
@@ -1651,6 +1658,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 introduzione
 introduzione
 modifica
@@ -1700,6 +1708,7 @@ Rimando AGS
 2015-001
 2021-031
 2015-001
+2023-007
 2023-007
 2015-001
 2015-001

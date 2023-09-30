@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "rm"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229845/rm"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232449/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Constituziun dal chantun Grischun
-dals 14-09-2003 (versiun dals 01-04-2023)
+dals 14-09-2003 (versiun dals 01-10-2023)
 
 Nus, il pievel dal chantun Grischun,
 conscients da nossa responsabladad avant Dieu sco er envers ils conumans e la
@@ -488,11 +488,11 @@ il presidi da la regenza;
 9
 
 110.100
-3.
+3. *
 4.
 
-las commembras ed ils commembers da la dretgira chantunala e da la dretgira
-administrativa;
+las commembras ed ils commembers da la Dretgira superiura e da la Dretgira
+da giustia;
 ulteriuras titularas ed ulteriurs titulars d'in uffizi a norma da la legislaziun.
 
 Art. 37
@@ -1407,6 +1407,7 @@ Conclus
 14-06-2015
 13-06-2021
 27-11-2022
+27-11-2022
 
 26
 
@@ -1463,6 +1464,7 @@ Entrada en vigur
 01-01-2016
 01-11-2016
 01-10-2021
+01-10-2023
 01-04-2023
 
 Element
@@ -1518,6 +1520,7 @@ Art. 108 al. 3
 Art. 108 al. 4
 Art. 83a
 Art. 27 al. 2
+Art. 36 al. 1, 3.
 Art. 51a al. 3
 
 Modificaziun
@@ -1574,6 +1577,7 @@ integraziun
 integraziun
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2015-001
@@ -1617,6 +1621,7 @@ Publicaziun en la CUL
 2016-023
 2021-031
 2023-007
+2023-007
 
 110.100
 
@@ -1636,6 +1641,7 @@ Art. 26 al. 1
 Art. 27 al. 2
 Art. 27 al. 3
 Art. 35 al. 1
+Art. 36 al. 1, 3.
 Art. 50 al. 3
 Art. 51a
 Art. 51a al. 3
@@ -1691,6 +1697,7 @@ Conclus
 13-06-2021
 13-01-2015
 26-09-2004
+27-11-2022
 24-09-2006
 26-11-2006
 27-11-2022
@@ -1746,6 +1753,7 @@ Entrada en vigur
 01-10-2021
 01-01-2016
 01-01-2005
+01-10-2023
 01-01-2007
 01-01-2007
 01-04-2023
@@ -1801,6 +1809,7 @@ midada
 midada
 midada
 midada
+midada
 integraziun
 integraziun
 midada
@@ -1850,6 +1859,7 @@ Publicaziun en la CUL
 2015-001
 2021-031
 2015-001
+2023-007
 2023-007
 2015-001
 2015-001
