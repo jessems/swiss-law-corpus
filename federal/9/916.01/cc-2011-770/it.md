@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20230801/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20230801-it-xml-2.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20231001-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° agosto 2023)
+del 26 ottobre 2011 (Stato 1° ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -2723,7 +2723,7 @@ Allegato 3
 | **[1]** | **[1]** | **[1]** |
 | 09 | Uova di volatili, in guscio, di cui | 33 735 |
 | 09.1 | Uova di consumo | **17 428** |
-| 09.1.1 | Aumento temporaneo del contingente doganale parziale <br>per il 2021: dal 1° ottobre fino al 31 dicembre 2021 | 3500 |
+| 09.1.1 | Aumento temporaneo del contingente doganale parziale <br>per il 2023: dal 1° ottobre fino al 31 dicembre 2023 | 5500 |
 | 09.2 | Uova di trasformazione destinate all’industria alimentare | **16 307** |
 | 10 | Prodotti di uova essiccate | 977 |
 |  |  | **[2]** |
@@ -2795,6 +2795,7 @@ Allegato 3
 |---|---|---|
 | **[1]** | **[1]** | **[1]** |
 | 20 | Frutta da sidro e per la distillazione | 172 |
+| 20.1 | Aumento temporaneo del contingente doganale per il 2023: dal 1° ottobre fino al 31 dicembre 2023 | 500 |
 | 21 | Prodotti a base di frutta a granella <br>(in equivalenti di frutta a granella) | <br>244 |
 
 ## 12. Disciplinamenti del mercato: grano duro, cereali panificabili e cereali grezzi
