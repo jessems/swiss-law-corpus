@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "311.15"
 title: "LOI pénale vaudoise"
 lang: "fr"
-version: "2018-11-01"
-source: "https://www.lexfind.ch/tolv/209675/fr"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/253957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19239"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.11.2018 (Actuelle)
-Document généré le : 16.10.2021
+Entrée en vigueur dès le 01.10.2023 jusqu'au 30.06.2025 (Actuelle)
+Document généré le : 19.06.2025
 
 LOI
 pénale vaudoise
@@ -304,8 +304,43 @@ Art. 24
 
 …4
 
+Art. 25
+
+Mesure d'éloignement 7
+
+1 La police peut éloigner une personne d'un lieu ou d'un périmètre déterminé et lui en interdire l'accès,
+
+si :
+
+a.
+
+elle-même ou un rassemblement de personnes auquel elle participe menace l'ordre ou la sécurité
+publics ;
+
+b.
+
+elle-même ou un rassemblement de personnes auquel elle participe importune sérieusement des
+tiers ;
+
+c.
+
+elle participe à des transactions portant sur des biens dont le commerce est prohibé, notamment
+des stupéfiants.
+
+2 La mesure d'éloignement peut être prononcée :
+
 4
+7
+
+a.
+
+verbalement, pour une durée maximale de 24 heures ;
+
+b.
+
+par écrit, pour une durée maximale de 3 mois.
 
 Modifié par la loi du 04.07.2006 entrée en vigueur le 01.01.2007
+Modifié par la loi du 21.12.2022 entrée en vigueur le 01.10.2023
 
 5
