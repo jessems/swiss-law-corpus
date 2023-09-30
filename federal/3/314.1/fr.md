@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Loi du 18 mars 2016 sur les amendes d'ordre (LAO)"
 short: "LAO"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-725-20230101-fr-xml-3.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-725-20231001-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur les amendes d’ordre[^1]*
 
 (LAO)
 
-du 18 mars 2016 (État le 1<sup>er</sup> janvier 2023)
+du 18 mars 2016 (État le 1<sup>er</sup> octobre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -50,7 +50,7 @@ Est sanctionné par une amende d’ordre dans une procédure simplifiée (procé
   - 15. loi du 20 juin 1986 sur la chasse[^19],
   - 16. loi fédérale du 21 juin 1991 sur la pêche[^20],
   - 17. loi fédérale du 23 mars 2001 sur le commerce itinérant[^21], ou
-- b. prévue dans une ordonnance d’exécution des lois citées à la let. a, ch. 1 à 9 et 11 à 17. ...[^22]
+- b. prévue dans une ordonnance d’exécution des lois citées à la let. a, ch. 1 à 9 et 11 à 17. …[^22]
 
 <sup>2</sup> La procédure de l’amende d’ordre n’est applicable qu’aux contraventions figurant dans les listes établies en vertu de l’art. 15.
 
@@ -111,7 +111,7 @@ Les infractions ne sont pas non plus sanctionnées dans la procédure de l’ame
 
 ###### Art. 7 Responsabilité du détenteur du véhicule
 
-<sup>1</sup> Si le conducteur d’un véhicule n’a pas été intercepté ou appréhendé lors de l’infraction à la LCR[^29], à une de ses ordonnances d’exécution ou à la LVA[^30], l’amende est établie au nom du détenteur du véhicule figurant dans le permis de circulation.
+<sup>1</sup> Si le conducteur d’un véhicule n’a pas été intercepté ou appréhendé lors de l’infraction à la LCR[^29], à l’une de ses ordonnances d’exécution ou à la LVA[^30], l’amende est établie au nom de la personne physique ou morale inscrite comme détenteur du véhicule dans le permis de circulation.[^31]
 
 <sup>2</sup> L’amende est notifiée par écrit au détenteur du véhicule figurant dans le permis de circulation. Le détenteur du véhicule dispose d’un délai de 30 jours pour la payer.
 
@@ -123,7 +123,7 @@ Les infractions ne sont pas non plus sanctionnées dans la procédure de l’ame
 
 ###### Art. 8 Saisie et confiscation
 
-<sup>1</sup> Lors de la perception de l’amende d’ordre, les objets et valeurs patrimoniales qui doivent être confisqués en vertu des art. 69 et 70 du code pénal[^31] sont saisis.
+<sup>1</sup> Lors de la perception de l’amende d’ordre, les objets et valeurs patrimoniales qui doivent être confisqués en vertu des art. 69 et 70 du code pénal[^32] sont saisis.
 
 <sup>2</sup> Les objets et valeurs patrimoniales saisis sont réputés confisqués une fois l’amende payée.
 
@@ -177,7 +177,7 @@ Il n’est pas perçu de frais dans la procédure de l’amende d’ordre.
 
 <sup>1</sup> Le représentant de l’organe compétent est tenu d’informer le prévenu qu’il peut s’opposer à la procédure de l’amende d’ordre.
 
-<sup>2</sup> Si le prévenu s’oppose à la procédure de l’amende d’ordre, une procédure pénale ordinaire est engagée; l’art. 15, al. 3, LVA[^32] est réservé.
+<sup>2</sup> Si le prévenu s’oppose à la procédure de l’amende d’ordre, une procédure pénale ordinaire est engagée; l’art. 15, al. 3, LVA[^33] est réservé.
 
 ###### Art. 14 Amende d’ordre infligée dans la procédure pénale ordinaire
 
@@ -193,11 +193,11 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 ###### Art. 17 Coordination
 
-À l’entrée en vigueur de la loi du 20 juin 2014 sur les denrées alimentaires[^33], la disposition ci-après aura la teneur suivante:
+À l’entrée en vigueur de la loi du 20 juin 2014 sur les denrées alimentaires[^34], la disposition ci-après aura la teneur suivante:
 
 Art. 1, al. 1, let. a, ch. 12
 
-...[^34]
+…[^35]
 
 ###### Art. 18 Référendum et entrée en vigueur
 
@@ -205,7 +205,7 @@ Art. 1, al. 1, let. a, ch. 12
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2020[^35]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2020[^36]
 
 Annexe
 
@@ -215,13 +215,13 @@ Annexe
 
 I
 
-La loi du 24 juin 1970 sur les amendes d’ordre[^36] est abrogée.
+La loi du 24 juin 1970 sur les amendes d’ordre[^37] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^37]
+…[^38]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -253,10 +253,11 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^28]: RS 312.0
 [^29]: RS 741.01
 [^30]: RS 741.71
-[^31]: RS 311.0
-[^32]: RS 741.71
-[^33]: RS 817.0
-[^34]: Texte inséré.
-[^35]: O du 16 janv. 2019 (RO 2019 527)
-[^36]: [RO 1972 742, 1996 1075, 2006 3545 art. 44 ch. 4, 2012 6291 ch. II, 2013 4669]
-[^37]: Les mod. peuvent être consultées au RO 2017 6559.
+[^31]: Nouvelle teneur selon l’annexe 1 ch. II 1 de la LF du 17 mars 2023, en vigueur depuis le 1er oct. 2023 (RO 2023 453; FF 2021 3026).
+[^32]: RS 311.0
+[^33]: RS 741.71
+[^34]: RS 817.0
+[^35]: Texte inséré.
+[^36]: O du 16 janv. 2019 (RO 2019 527)
+[^37]: [RO 1972 742, 1996 1075, 2006 3545 art. 44 ch. 4, 2012 6291 ch. II, 2013 4669]
+[^38]: Les mod. peuvent être consultées au RO 2017 6559.

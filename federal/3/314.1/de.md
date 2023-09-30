@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Ordnungsbussengesetz vom 18. März 2016 (OBG)"
 short: "OBG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-725-20230101-de-xml-3.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2017-725-20231001-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussengesetz
 
 (OBG)
 
-vom 18. März 2016 (Stand am 1. Januar 2023)
+vom 18. März 2016 (Stand am 1. Oktober 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -111,7 +111,7 @@ Widerhandlungen werden zudem nicht im Ordnungsbussenverfahren geahndet, wenn:
 
 ###### Art. 7 Haftung der Fahrzeughalterin oder des Fahrzeughalters
 
-<sup>1</sup> Wird die Fahrzeugführerin oder der Fahrzeugführer nicht anlässlich der Widerhandlung gegen das SVG[^29], die gestützt darauf erlassenen Verordnungen oder das NSAG[^30] angetroffen oder angehalten, so wird die Busse der im Fahrzeugausweis eingetragenen Fahrzeughalterin oder dem im Fahrzeugausweis eingetragenen Fahrzeughalter auferlegt.
+<sup>1</sup> Wird die Fahrzeugführerin oder der Fahrzeugführer nicht anlässlich der Widerhandlung gegen das SVG[^29], die gestützt darauf erlassenen Verordnungen oder das NSAG[^30] angetroffen oder angehalten, so wird die Busse der im Fahrzeugausweis als Fahrzeughalterin oder Fahrzeughalter eingetragenen natürlichen oder juristischen Person auferlegt.[^31]
 
 <sup>2</sup> Der Halterin oder dem Halter wird die Busse schriftlich eröffnet. Sie oder er kann sie innerhalb von 30 Tagen bezahlen.
 
@@ -123,7 +123,7 @@ Widerhandlungen werden zudem nicht im Ordnungsbussenverfahren geahndet, wenn:
 
 ###### Art. 8 Sicherstellung und Einziehung
 
-<sup>1</sup> Mit der Erhebung der Ordnungsbusse werden Gegenstände und Vermögenswerte, die nach den Artikeln 69 und 70 des Strafgesetzbuches[^31] einzuziehen sind, sichergestellt.
+<sup>1</sup> Mit der Erhebung der Ordnungsbusse werden Gegenstände und Vermögenswerte, die nach den Artikeln 69 und 70 des Strafgesetzbuches[^32] einzuziehen sind, sichergestellt.
 
 <sup>2</sup> Die sichergestellten Gegenstände und Vermögenswerte gelten mit der Bezahlung der Busse als eingezogen.
 
@@ -177,7 +177,7 @@ Im Ordnungsbussenverfahren werden keine Kosten erhoben.
 
 <sup>1</sup> Die Vertreterin oder der Vertreter des zuständigen Organs hat der beschuldigten Person mitzuteilen, dass sie das Ordnungsbussenverfahren ablehnen kann.
 
-<sup>2</sup> Lehnt die beschuldigte Person das Verfahren ab, so wird ein ordentliches Strafverfahren durchgeführt; vorbehalten bleibt Artikel 15 Absatz 3 NSAG[^32].
+<sup>2</sup> Lehnt die beschuldigte Person das Verfahren ab, so wird ein ordentliches Strafverfahren durchgeführt; vorbehalten bleibt Artikel 15 Absatz 3 NSAG[^33].
 
 ###### Art. 14 Ordnungsbusse im ordentlichen Strafverfahren
 
@@ -193,7 +193,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 ###### Art. 17 Koordinationsbestimmung
 
-…[^33]
+…[^34]
 
 ###### Art. 18 Referendum und Inkrafttreten
 
@@ -201,7 +201,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2020[^34]
+Datum des Inkrafttretens: 1. Januar 2020[^35]
 
 Anhang
 
@@ -211,13 +211,13 @@ Anhang
 
 I
 
-Das Ordnungsbussengesetz vom 24. Juni 1970[^35] wird aufgehoben.
+Das Ordnungsbussengesetz vom 24. Juni 1970[^36] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^36]
+…[^37]
 
 [^1]: SR 101
 [^2]: BBl 2015 959
@@ -249,9 +249,10 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^28]: SR 312.0
 [^29]: SR 741.01
 [^30]: SR 741.71
-[^31]: SR 311.0
-[^32]: SR 741.71
-[^33]: Text eingefügt hiervor.
-[^34]: V vom 16. Jan. 2019 (AS 2019 527)
-[^35]: [AS 1972 734; 1996 1075; 2006 3545 Art. 44 Ziff. 4; 2012 6291 Ziff. II; 2013 4669]
-[^36]: Die Änderungen können unter AS 2017 6559 konsultiert werden.
+[^31]: Fassung gemäss Anhang 1 Ziff. II 1 des BG vom 17. März 2023, in Kraft seit 1. Okt. 2023 (AS 2023 453; BBl 2021 3026).
+[^32]: SR 311.0
+[^33]: SR 741.71
+[^34]: Text eingefügt hiervor.
+[^35]: V vom 16. Jan. 2019 (AS 2019 527)
+[^36]: [AS 1972 734; 1996 1075; 2006 3545 Art. 44 Ziff. 4; 2012 6291 Ziff. II; 2013 4669]
+[^37]: Die Änderungen können unter AS 2017 6559 konsultiert werden.
