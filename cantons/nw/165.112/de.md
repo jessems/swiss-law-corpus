@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.112"
 title: "Vollzugsverordnung zum Personalgesetz betreffend die Arbeitszeit"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/229235/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13222"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Vollzugsverordnung
 zum Personalgesetz betreffend die Arbeitszeit *
 (Arbeitszeitverordnung, AZV)
-vom 1. Dezember 1998 (Stand 1. Januar 2014)
+vom 1. Dezember 1998 (Stand 1. Oktober 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
@@ -34,16 +34,17 @@ keine abweichenden Bestimmungen enthält.
 
 Öffnungszeiten
 
-Die Büros der Verwaltung sind von Montag bis Freitag am Morgen zwischen 08.00 Uhr und 12.00 Uhr und am Nachmittag zwischen 14.00 Uhr
-und 17.00 Uhr geöffnet.
+Der Regierungsrat legt auf Antrag der Staatskanzlei die Öffnungszeiten unter Berücksichtigung der Bedürfnisse der Kundinnen und Kunden
+sowie der Organisationseinheiten regelmässig fest. *
 1
 
 2
 
-Vor öffentlichen Ruhetagen endet die Öffnungszeit um 16.30 Uhr.
+Die Öffnungszeiten sind auf der Homepage zu veröffentlichen. *
 
-In der Zeit vom 24. Dezember bis und mit dem 2. Januar bleiben die
-Büros der Verwaltung geschlossen. Fällt der 3. Januar auf einen Freitag, bleiben die Büros an diesem Tag ebenfalls geschlossen.
+In der Zeit vom 24. Dezember bis und mit dem 2. Januar bleibt die
+Verwaltung grundsätzlich geschlossen. Fällt der 3. Januar auf einen
+Freitag, bleibt die Verwaltung an diesem Tag ebenfalls geschlossen. *
 3
 
 § 3*
@@ -67,9 +68,9 @@ von Gleitzeit auszugleichen. Die Vorsteherin oder der Vorsteher der jeweiligen D
 erlassen.
 2
 
-Die Kompensation von Gleitzeit über Weihnachten und Neujahr wird
-nicht an die Zahl der Kompensationstage gemäss § 13 Abs. 2 angerechnet.
 3
+
+…*
 
 § 4
 1
@@ -101,12 +102,16 @@ Bei der Einteilung und Abstimmung der Arbeitszeiten sind die betrieblichen Bedü
 
 Blockzeit
 
-Während den folgenden Blockzeiten sind alle Mitarbeiterinnen und Mitarbeiter anwesend:
+Während den folgenden Blockzeiten sind grundsätzlich alle Mitarbeiterinnen und Mitarbeiter anwesend: *
 1.
 von 08.30 Uhr bis 11.30 Uhr;
 2.
 von 14.00 Uhr bis 16.00 Uhr.
 1
+
+Die vorgesetzte Person kann gegenüber den Mitarbeiterinnen und Mitarbeitern unter Berücksichtigung betrieblicher Bedürfnisse Ausnahmen
+bewilligen. *
+2
 
 § 7
 
@@ -133,13 +138,15 @@ Art wird die effektive Arbeitszeit, jedoch höchstens 10 Stunden je
 Arbeitstag angerechnet. *
 1
 
+Als Tagessitzungen oder Tagungen gelten Veranstaltungen, an denen
+Mitarbeiterinnen und Mitarbeiter aufgrund ihrer beruflichen Funktion
+nach den Vorgaben der vorgesetzten Person teilnehmen. *
+1a
+
 Im weiteren gilt als bezahlte Abwesenheit:
-1.
-Besuch eines Arztes, der im Kanton praktiziert: höchstens eine
-Stunde;
-2.
-Besuch eines Arztes, der ausserhalb des Kantons praktiziert:
-höchstens zwei Stunden;
+1. * Besuch eines Arztes, die erforderliche Zeit bis höchstens zwei
+Stunden;
+2. * …
 3.
 Teilnahme an einer Beerdigung unter Vorbehalt von § 12 Personalverordnung2): höchstens zwei Stunden.
 4.
@@ -176,10 +183,6 @@ Sind Mitarbeiterinnen oder Mitarbeiter am Erscheinen zur Arbeit verhindert, habe
 Voraus, der vorgesetzten Person zu melden. *
 1
 
-Absenzen infolge Krankheit, Unfall oder Schwangerschaft, die mehr
-als drei Arbeitstage dauern, sind durch ein ärztliches Zeugnis zu belegen.
-2
-
 2)
 3)
 
@@ -189,6 +192,12 @@ NG 165.113
 3
 
 165.112
+Absenzen infolge Krankheit oder Schwangerschaft, die mehr als fünf
+Arbeitstage beziehungsweise infolge Unfall mehr als drei Arbeitstage
+dauern, sind durch ein ärztliches Zeugnis zu belegen. Die vorgesetzte
+Person ist berechtigt, bereits früher ein ärztliches Zeugnis zu verlangen. *
+2
+
 2 Gleitende Arbeitszeit
 § 11 *
 
@@ -212,7 +221,7 @@ Aus der Differenz zwischen der vorgeschriebenen und der tatsächlich
 geleisteten Arbeitszeit ergeben sich Zeitguthaben oder Zeitschulden.
 1
 
-Zeitguthaben müssen grundsätzlich ausserhalb der Blockzeiten kompensiert werden. Eine Kompensation während der Blockzeit ist höchstens im Rahmen von zwölf Tagen je Jahr zulässig; sie bedarf der vorgängigen Zustimmung der vorgesetzten Person. *
+Zeitguthaben sind unter Berücksichtigung der betrieblichen Bedürfnisse zu kompensieren. *
 2
 
 § 14
@@ -364,8 +373,8 @@ Mitarbeiterinnen und Mitarbeiter, die nach einer Bandbreite arbeiten
 möchten, haben dies ihrer vorgesetzten Person vor Jahresende schriftlich zu beantragen.
 1
 
-Eine schriftlich vereinbarte Bandbreite gilt in der Regel während eines
-Kalenderjahres.
+Eine schriftlich vereinbarte Bandbreite gilt unbefristet. Sie kann auf
+Ende eines Kalenderjahres einseitig widerrufen werden. *
 2
 
 Der Bezug der Kompensationstage richtet sich nach den Bestimmungen über die Ferien gemäss § 7 und folgende der Personalverordnung.
@@ -776,6 +785,126 @@ aufgehoben
 
 A 2013, 1936
 
+19.09.2023
+
+01.10.2023
+
+§ 2 Abs. 1
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 2 Abs. 2
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 2 Abs. 3
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 3 Abs. 3
+
+aufgehoben
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 6 Abs. 1
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 6 Abs. 2
+
+eingefügt
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 8 Abs. 1a
+
+eingefügt
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 8 Abs. 2, 1.
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 8 Abs. 2, 2.
+
+aufgehoben
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 10 Abs. 2
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 13 Abs. 2
+
+geändert
+
+2023-032
+
+19.09.2023
+
+01.10.2023
+
+§ 17 Abs. 2
+
+geändert
+
+2023-032
+
 10
 
 165.112
@@ -820,6 +949,36 @@ totalrevidiert
 
 A 2013, 1936
 
+§ 2 Abs. 1
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
+§ 2 Abs. 2
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
+§ 2 Abs. 3
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
 §3
 
 19.10.2010
@@ -840,6 +999,36 @@ totalrevidiert
 
 A 2013, 1936
 
+§ 3 Abs. 3
+
+19.09.2023
+
+01.10.2023
+
+aufgehoben
+
+2023-032
+
+§ 6 Abs. 1
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
+§ 6 Abs. 2
+
+19.09.2023
+
+01.10.2023
+
+eingefügt
+
+2023-032
+
 § 7 Abs. 1
 
 05.11.2013
@@ -859,6 +1048,36 @@ A 2013, 1936
 geändert
 
 A 2007, 1869
+
+§ 8 Abs. 1a
+
+19.09.2023
+
+01.10.2023
+
+eingefügt
+
+2023-032
+
+§ 8 Abs. 2, 1.
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
+§ 8 Abs. 2, 2.
+
+19.09.2023
+
+01.10.2023
+
+aufgehoben
+
+2023-032
 
 § 9a
 
@@ -890,6 +1109,16 @@ geändert
 
 A 2007, 1869
 
+§ 10 Abs. 2
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
 § 11
 
 13.11.2007
@@ -920,6 +1149,16 @@ geändert
 
 A 2007, 1869
 
+§ 13 Abs. 2
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
+
 § 14 Abs. 2
 
 13.11.2007
@@ -929,6 +1168,16 @@ A 2007, 1869
 aufgehoben
 
 A 2007, 1869
+
+§ 17 Abs. 2
+
+19.09.2023
+
+01.10.2023
+
+geändert
+
+2023-032
 
 § 18
 
