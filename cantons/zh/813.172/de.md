@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.172"
 title: "Personalreglement der Psychiatrischen Universitätsklinik Zürich"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/813.172-119.html"
+version: "2023-10-01"
+source: "https://zh.odat.ch/cc/813.172-122.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34137"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -51,9 +51,11 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>2</sup> Er ist zuständig zur Festlegung:
 
+- a. [^5] des Umfangs von zusätzlichen Mitteln für die Lohnentwicklung gemäss § 12,
 - b. der Entschädigung von Nacht- und Wochenendarbeit sowie von Pikett- und Präsenzdienst gemäss § 15,
 - c. des Prämienanteils des Personals an einer allfälligen Krankentaggeldversicherung gemäss § 16,
 - d. der Beiträge an die Verpflegung und die Abonnemente des öffentlichen Verkehrs für Mitarbeitende, die an mehreren Standorten tätig sind,
+- e. [^6]
 - f. von Sozialplänen gemäss § 27 PG.
 
 ###### § 4 b. Geschäftsleitung
@@ -91,6 +93,7 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 <sup>2</sup> Befristete Arbeitsverhältnisse sind zulässig:
 
 - a. im Rahmen von § 13 Abs. 2 PG,
+- b. [^5] für Stellen, die der Aus-, Fort- und Weiterbildung sowie der Forschung dienen, insbesondere Assistenzarzt- und Oberarztstellen,
 - c. bei Anstellungen, bei denen der Lohn durch Drittmittel finanziert wird,
 - d. bei Anstellungen zur Nachwuchsförderung oder zur Bearbeitung von befristeten Projekten oder anderen besonderen Aufgaben, die eine Anstellung auf Zeit erfordern.
 
@@ -142,6 +145,14 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 <sup>3</sup> Personal, das gleichzeitig in einem Arbeitsverhältnis zur Psychiatrischen Universitätsklinik und zur Universität Zürich steht, hat in der Regel einen Lohnanspruch nur gegenüber der Universität.
 
+###### § 12[^5] b. Entwicklung
+
+<sup>1</sup> Der Spitalrat entscheidet auf Antrag der Geschäftsleitung über die jährliche Lohnentwicklung und den Teuerungsausgleich.
+
+<sup>2</sup> Er kann für einzelne Personalgruppen unterschiedliche Lohnentwicklungen vorsehen.
+
+<sup>3</sup> Die Lohnentwicklung orientiert sich am Arbeitsmarkt im Gesundheitswesen und berücksichtigt die finanzielle Situation der Psychiatrischen Universitätsklinik.
+
 ###### § 13 c. variabler Vergütungsbestandteil
 
 <sup>1</sup> Die Vergütung der Mitglieder der Geschäftsleitung und des mit öffentlich-rechtlichem Vertrag angestellten Personals kann einen variablen Bestandteil enthalten.
@@ -166,7 +177,7 @@ Der Spitalrat bestimmt die Personalpolitik im Rahmen der Eigentümerstrategie so
 
 ###### § 15 Nacht- und Wochenendarbeit, Pikett- und Präsenzdienst
 
-<sup>1</sup> Der Spitalrat regelt die Entschädigung für Nacht- und Wochenendarbeit gemäss § 132 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^5] sowie für Pikett- und Präsenzdienst gemäss § 133 VVO.
+<sup>1</sup> Der Spitalrat regelt die Entschädigung für Nacht- und Wochenendarbeit gemäss § 132 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^7] sowie für Pikett- und Präsenzdienst gemäss § 133 VVO.
 
 <sup>2</sup> Die Entschädigung entspricht mindestens dem kantonalen Ansatz.
 
@@ -221,7 +232,7 @@ Vor der Übernahme einer Nebenbeschäftigung informiert die oder der Angestellte
 
 <sup>2</sup> Beanspruchen sie Infrastruktur oder Personal der Psychiatrischen Universitätsklinik, holen sie eine Bewilligung der Geschäftsleitung ein. Im Übrigen sind sie vom Bewilligungserfordernis entbunden, soweit die Nebenbeschäftigungen von der Universität bewilligt worden sind.
 
-<sup>3</sup> Die Geschäftsleitung kann die Bewilligungen gemäss § 57 der Personalverordnung der Universität Zürich vom 29. November 2014[^6] einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
+<sup>3</sup> Die Geschäftsleitung kann die Bewilligungen gemäss § 57 der Personalverordnung der Universität Zürich vom 29. November 2014[^8] einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
 
 <sup>4</sup> Sie kann die Abgeltung der Infrastruktur- und Personalkosten verlangen. In Absprache mit der Universität kann sie einen Teil der erzielten Nebeneinkünfte als Abgabe einfordern und Bewilligungen nach Abs. 2 unter Auflagen erteilen.
 
@@ -247,7 +258,7 @@ Die Psychiatrische Universitätsklinik unterstützt die Entwicklung und Verwertu
 
 <sup>2</sup> Die Geschäftsleitung kann den Angestellten die Auswertung oder das Verwendungsrecht überlassen. Angestellte, denen die Auswertung einer Erfindung von erheblicher wirtschaftlicher oder technischer Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene Vergütung. Das Obligationenrecht gilt sinngemäss.
 
-<sup>3</sup> Für Erfindungen im Bereich der universitären Forschung und Lehre gelten die Bestimmungen der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^7].
+<sup>3</sup> Für Erfindungen im Bereich der universitären Forschung und Lehre gelten die Bestimmungen der Verordnung über die Forschung und Lehre der Universität im Gesundheitsbereich vom 16. April 2003[^9].
 
 ###### § 27 Urheberrechtlich geschützte Werke
 
@@ -271,6 +282,8 @@ Die Geschäftsleitung passt Bewilligungen, Auflagen und andere im Zeitpunkt des 
 [^2]: Inkrafttreten: 1. Januar 2023 (ABl 2022-11-18).
 [^3]: LS 813.17.
 [^4]: LS 177.10.
-[^5]: LS 177.111.
-[^6]: LS 415.21.
-[^7]: LS 415.16.
+[^5]: Inkrafttreten: 1. Oktober 2023 (OS 78, 378; ABl 2023-09-01).
+[^6]: Aufgehoben durch Urteil des Verwaltungsgerichts vom 2. März 2023 (AN. 2022.00007).
+[^7]: LS 177.111.
+[^8]: LS 415.21.
+[^9]: LS 415.16.
