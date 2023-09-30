@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.0.1"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.1/versions/6944/show_as_json"
+version: "2023-10-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.1/versions/7826/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6541"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la protection de la nature et du paysage
 
 (LPNat)
 
-du 12.09.2012 (version entrée en vigueur le 01.01.2022)
+du 12.09.2012 (version entrée en vigueur le 01.10.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -70,7 +70,9 @@ Décrète:
 
 ###### Art. 4 Principes – Politique globale
 
-<sup>1</sup> Les grandes lignes de la politique du canton en matière de protection de la nature et du paysage sont définies dans le plan directeur cantonal.
+<sup>1</sup> Les grandes lignes de la politique du canton en matière de protection de la nature et du paysage sont définies dans le plan directeur cantonal ainsi que dans la Stratégie cantonale biodiversité; ces planifications définissent les objectifs spécifiques ainsi que les axes stratégiques de l'Etat permettant d'atteindre, respectivement de mettre en œuvre, les objectifs fixés par la présente loi.
+
+<sup>1a</sup> Dès son adoption par le Conseil d'Etat, la Stratégie cantonale biodiversité a force obligatoire pour les autorités cantonales.
 
 <sup>2</sup> Le plan différencie les mesures à réaliser en fonction des entités paysagères et des catégories d'objets concernés et fixe sur cette base des priorités d'action; l'article 33 al. 2 est en outre réservé.
 
@@ -81,6 +83,7 @@ Décrète:
 <sup>1</sup> Le Conseil d'Etat exerce les attributions suivantes:
 
 - a) il définit les grandes lignes de la politique du canton conformément à l'article 4;
+- a1) il adopte la Stratégie cantonale biodiversité;
 - b) il désigne les organes de l'administration cantonale chargés de la mise en œuvre de la présente loi et répartit les compétences entre eux;
 - c) il donne l'avis du canton dans les cas où celui-ci est requis par la législation fédérale et peut déléguer cette compétence aux conditions prévues pour les réponses aux consultations fédérales;
 - d) il assure une surveillance générale sur les activités de protection de la nature et du paysage et sur les délégataires de tâches de l'Etat dans ce domaine;
@@ -487,7 +490,7 @@ Décrète:
 
 <sup>2</sup> Les dispositions de la législation sur les finances de l'Etat relatives aux crédits d'engagement sont applicables.
 
-<sup>3</sup> Le projet de crédit est accompagné du programme pluriannuel de mise en œuvre mentionné à l'article 4.
+<sup>3</sup> Le projet de crédit est accompagné du programme pluriannuel de mise en œuvre et de la Stratégie cantonale biodiversité mentionnés à l'article 4.
 
 ###### Art. 49 Financement – Affectation des montants compensatoires
 
@@ -612,13 +615,21 @@ Décrète:
 | 30.03.2018 | Art. 20 | modifié | 01.01.2014 | 2012_084a |
 | 06.10.2021 | Art. 57 al. 4 | introduit | 01.01.2022 | 2021_120 |
 | 06.10.2021 | Art. 58 al. 1 | modifié | 01.01.2022 | 2021_120 |
+| 30.06.2023 | Art. 4 al. 1 | modifié | 01.10.2023 | 2023_060 |
+| 30.06.2023 | Art. 4 al. 1a | introduit | 01.10.2023 | 2023_060 |
+| 30.06.2023 | Art. 5 al. 1, a1) | introduit | 01.10.2023 | 2023_060 |
+| 30.06.2023 | Art. 48 al. 3 | modifié | 01.10.2023 | 2023_060 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 12.09.2012 | 01.01.2014 | 2012_084 / 2012_084a |
+| Art. 4 al. 1 | modifié | 30.06.2023 | 01.10.2023 | 2023_060 |
+| Art. 4 al. 1a | introduit | 30.06.2023 | 01.10.2023 | 2023_060 |
+| Art. 5 al. 1, a1) | introduit | 30.06.2023 | 01.10.2023 | 2023_060 |
 | Art. 20 | modifié | 30.03.2018 | 01.01.2014 | 2012_084a |
+| Art. 48 al. 3 | modifié | 30.06.2023 | 01.10.2023 | 2023_060 |
 | Art. 57 al. 4 | introduit | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 58 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 58 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
