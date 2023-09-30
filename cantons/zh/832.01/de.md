@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "832.01"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2020-11-15"
-source: "https://zh.odat.ch/cc/832.01-111.html"
+version: "2023-10-01"
+source: "https://zh.odat.ch/cc/832.01-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23217"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,17 +26,19 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden prüfen, ob Personen, die sich dort niederlassen oder Aufenthalt begründen, für Krankenpflege gemäss dem Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)[^4] versichert sind. Sie weisen versicherungspflichtige Personen, die nicht versichert sind, einem Versicherer zu.
 
-<sup>2</sup> Der Regierungsrat kann diese Aufgaben für bestimmte Gruppen von Personen gemäss Abs. 1 auf kantonale Amtsstellen übertragen. Er regelt die Zuständigkeit für diese Aufgaben bei Personen ohne Niederlassung und Aufenthalt in einer Gemeinde.
+<sup>2</sup> Der Regierungsrat kann diese Aufgaben für bestimmte Gruppen von Personen gemäss Abs. 1 auf kantonale Amtsstellen oder gegen eine kostendeckende Entschädigung der Sozialversicherungsanstalt (SVA) übertragen. Er regelt die Zuständigkeit für diese Aufgaben bei Personen ohne Niederlassung und Aufenthalt in einer Gemeinde.[^5]
 
 <sup>3</sup> Auf Verlangen haben die Versicherten die für die Überprüfung ihres Versicherungsschutzes erforderlichen Unterlagen einzureichen.
 
 <sup>4</sup> Der Regierungsrat regelt die Information über die Versicherungspflicht gemäss Art. 6 a KVG in der Verordnung.
 
-###### § 2 Ausnahmen und Befreiung
+###### § 2[^5] Ausnahmen und Befreiung
 
-<sup>1</sup> Die für das Krankenversicherungswesen zuständige Direktion (Direktion) entscheidet über Ausnahmen und Befreiungen von der Versicherungspflicht.
+<sup>1</sup> Die SVA entscheidet über Ausnahmen und Befreiungen von der Versicherungspflicht mittels anfechtbarer Verfügung.
 
 <sup>2</sup> Sie kann von den Antragstellenden, ihren Arbeitgebern, den Versicherern und den kantonalen und kommunalen Behörden Auskunft und Belege verlangen über die Personalien, die Meldeverhältnisse, den Zivilstand, die berufliche Tätigkeit, den Aufenthaltszweck, die Versicherungsverhältnisse und den Gesundheitszustand der Antragstellenden.
+
+<sup>3</sup> Sie erhält vom Kanton eine kostendeckende Entschädigung.
 
 # 2. Abschnitt: Prämienverbilligung
 
@@ -52,7 +54,7 @@ beschliesst:
 
 <sup>4</sup> Personen, die sich freiwillig für Leistungen der obligatorischen Krankenpflegeversicherung versichern lassen, erhalten keine Prämienverbilligung.
 
-<sup>5</sup> Kein Anspruch auf Prämienverbilligung besteht, wenn die vom Regierungsrat festgelegten Vermögensgrenzen überschritten werden.[^5]
+<sup>5</sup> Kein Anspruch auf Prämienverbilligung besteht, wenn die vom Regierungsrat festgelegten Vermögensgrenzen überschritten werden.[^6]
 
 ###### § 4 b. Referenzprämie
 
@@ -129,7 +131,7 @@ Richten sich die Prämienverbilligungsbeiträge nach dem Alter der anspruchsbere
 
 <sup>1</sup> Verändern sich die Grundlagen zur Berechnung der Prämienverbilligung einer Person, sodass sie eine wesentlich höhere Prämienverbilligung zugute hätte, kann sie im Folgejahr deren Anpassung verlangen.
 
-<sup>2</sup> Die Sozialversicherungsanstalt (SVA) passt die Prämienverbilligung rückwirkend auf der Grundlage der Steuererklärung für das betreffende Jahr oder ersatzweise anderer Ausweise an.
+<sup>2</sup> Die SVA[^5] passt die Prämienverbilligung rückwirkend auf der Grundlage der Steuererklärung für das betreffende Jahr oder ersatzweise anderer Ausweise an.
 
 <sup>3</sup> In Härtefällen und in weiteren in der Verordnung bezeichneten Fällen kann die SVA die Prämienverbilligung bereits im Jahr, in dem die Änderung eingetreten ist, ganz oder teilweise anpassen.
 
@@ -149,7 +151,7 @@ Richten sich die Prämienverbilligungsbeiträge nach dem Alter der anspruchsbere
 
 ###### § 14 Personen mit Anspruch auf Ergänzungsleistungen
 
-<sup>1</sup> Bei Personen mit Anspruch auf Ergänzungsleistungen gemäss Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^6] überweist die SVA dem Versicherer einen Betrag in der Höhe des Mindestanspruchs nach ELG und höchstens in der Höhe der nach ELG anerkannten Ausgabe für die obligatorische Krankenpflegeversicherung.
+<sup>1</sup> Bei Personen mit Anspruch auf Ergänzungsleistungen gemäss Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^7] überweist die SVA dem Versicherer einen Betrag in der Höhe des Mindestanspruchs nach ELG und höchstens in der Höhe der nach ELG anerkannten Ausgabe für die obligatorische Krankenpflegeversicherung.
 
 <sup>2</sup> Die Überweisungen gemäss Abs. 1 gehen zulasten des Gesamtbetrags für die Prämienverbilligung.
 
@@ -161,7 +163,7 @@ Richten sich die Prämienverbilligungsbeiträge nach dem Alter der anspruchsbere
 
 <sup>2</sup> Die durch die Prämienverbilligung nicht gedeckte Prämie wird direkt dem Versicherer überwiesen.
 
-<sup>3</sup> Die Forderungen der Versicherer gegenüber der versicherten Person gehen auf die Gemeinde oder die SVA über. Diese macht sie unter den Voraussetzungen von §§ 26–30 des Sozialhilfegesetzes vom 14. Juni 1981[^7] geltend und leitet den Erlös dem Kanton weiter.
+<sup>3</sup> Die Forderungen der Versicherer gegenüber der versicherten Person gehen auf die Gemeinde oder die SVA über. Diese macht sie unter den Voraussetzungen von §§ 26–30 des Sozialhilfegesetzes vom 14. Juni 1981[^8] geltend und leitet den Erlös dem Kanton weiter.
 
 <sup>4</sup> Der Kanton vergütet der Gemeinde oder der SVA die Aufwendungen zulasten des Gesamtbetrags für die Prämienverbilligung.
 
@@ -237,7 +239,7 @@ Der Regierungsrat regelt die Einzelheiten des Verfahrens in der Verordnung.
 
 ###### § 26 Bearbeitung von Personendaten
 
-<sup>1</sup> Die SVA kann jederzeit verlangen, dass die Versicherer ihr die Daten der im Kanton versicherten Personen gemäss Art. 105 g der Verordnung vom 27. Juni 1995 über die Krankenversicherung[^8] melden.
+<sup>1</sup> Die SVA kann jederzeit verlangen, dass die Versicherer ihr die Daten der im Kanton versicherten Personen gemäss Art. 105 g der Verordnung vom 27. Juni 1995 über die Krankenversicherung[^9] melden.
 
 <sup>2</sup> Sie ist berechtigt, Daten im Abrufverfahren aus nationalen, kantonalen und kommunalen Registern, insbesondere den Steuerregistern, der kantonalen Einwohnerdatenplattform und dem Familienzulagenregister, sowie aus Veranlagungssystemen der Steuerbehörden zu beziehen und zu bearbeiten, soweit sie die Daten für die Durchführung der Prämienverbilligungen benötigt.
 
@@ -259,7 +261,7 @@ Der Regierungsrat regelt die Einzelheiten des Verfahrens in der Verordnung.
 
 ###### § 29 Abrechnungen und Revision
 
-<sup>1</sup> Die SVA erstellt Abrechnungen zuhanden der Direktion und stellt ihr jährlich Revisionsberichte zu.
+<sup>1</sup> Die SVA erstellt Abrechnungen zuhanden der für das Gesundheitswesen zuständigen Direktion (Direktion)[^5] und stellt ihr jährlich Revisionsberichte zu.
 
 <sup>2</sup> Die Verordnung regelt Inhalt und Ablieferungsdaten der Abrechnungen und des Revisionsberichts.
 
@@ -275,9 +277,13 @@ Die Versicherer, die SVA und die kantonalen und kommunalen Verwaltungseinheiten 
 
 ###### § 32 Anwendbares Verfahrensrecht
 
-<sup>1</sup> Für die Ausrichtung von Prämienverbilligungen gilt das Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^9].
+<sup>1</sup> Für die Ausrichtung von Prämienverbilligungen gilt das Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^10].
 
 <sup>2</sup> In Abweichung von Art. 58 Abs. 1 ATSG ist das Sozialversicherungsgericht dann zur Beurteilung von Beschwerden zuständig, wenn der Kanton für die Ausrichtung der Prämienverbilligung zuständig ist.
+
+###### § 32a[^11] Aufsicht
+
+Soweit die SVA Aufgaben nach diesem Gesetz erfüllt, untersteht sie der allgemeinen Aufsicht des Regierungsrates und der Oberaufsicht des Kantonsrates.
 
 ###### § 33 Strafbestimmungen
 
@@ -298,22 +304,24 @@ Die nachfolgenden Gesetze werden wie folgt geändert:
 
 # Sozialhilfegesetz
 
-vom 14. Juni 1981[^7] wird wie folgt geändert: . . .[^10]
+vom 14. Juni 1981[^8] wird wie folgt geändert: . . .[^12]
 
 - b. Das
 
 # Gesetz über das Sozialversicherungsgericht
 
-vom 7. März 1993[^11] wird wie folgt geändert: . . .[^10]
+vom 7. März 1993[^13] wird wie folgt geändert: . . .[^12]
 
 [^1]: OS 75, 174.
 [^2]: Inkrafttreten: 1. April 2020.
 [^3]: ABl 2016-10-07.
 [^4]: SR 832.10.
-[^5]: Eingefügt durch G vom 2. November 2020 (OS 75, 473; ABl 2020-08-28). In Kraft seit 15. November 2020.
-[^6]: SR 831.30.
-[^7]: LS 851.1.
-[^8]: SR 832.102.
-[^9]: SR 830.1.
-[^10]: Text siehe OS 75, 174.
-[^11]: LS 212.81.
+[^5]: Fassung gemäss G vom 23. Mai 2022 (OS 78, 97; ABl 2021-09-17). In Kraft seit 1. Oktober 2023.
+[^6]: Eingefügt durch G vom 2. November 2020 (OS 75, 473; ABl 2020-08-28). In Kraft seit 15. November 2020.
+[^7]: SR 831.30.
+[^8]: LS 851.1.
+[^9]: SR 832.102.
+[^10]: SR 830.1.
+[^11]: Eingefügt durch G vom 23. Mai 2022 (OS 78, 97; ABl 2021-09-17). In Kraft seit 1. Oktober 2023.
+[^12]: Text siehe OS 75, 174.
+[^13]: LS 212.81.
