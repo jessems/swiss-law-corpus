@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "753.11"
 title: "Verordnung über die Gebühren im Schiffsverkehr"
 lang: "de"
-version: "2022-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/753.11/versions/2290/show_as_json"
+version: "2023-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/753.11/versions/2486/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20514"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren im Schiffsverkehr \*
 
 (Schiffsgebührenverordnung; SGV)
 
-Vom 13. Dezember 2005 (Stand 1. Januar 2022)
+Vom 13. Dezember 2005 (Stand 1. Oktober 2023)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -81,7 +81,7 @@ beschliesst:
 
 <sup>2</sup> Bewilligung zum Ablegen der Schiffsführerprüfung in einem anderen Kanton: Fr. 35.–
 
-<sup>3</sup> Zulassungsbewilligung ausserkantonaler Schiffe (inkl. Kontrollvignette) pro Kalendermonat: Fr. 200.–
+<sup>3</sup> … \*
 
 <sup>4</sup> Übrige Verfügungen und Bewilligungen (für Gesuchsprüfungen und Abklärungen aller Art): Fr. 60.– bis Fr. 2 500.– \*
 
@@ -142,6 +142,7 @@ GS 28, 579
 | 07.12.2021 | 01.01.2022 | § 3 Abs. 4 | geändert | GS 2021/072 |
 | 07.12.2021 | 01.01.2022 | § 4 Abs. 8 | eingefügt | GS 2021/072 |
 | 07.12.2021 | 01.01.2022 | § 4 Abs. 9 | eingefügt | GS 2021/072 |
+| 19.09.2023 | 01.10.2023 | § 3 Abs. 3 | aufgehoben | GS 2023/054 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -164,6 +165,7 @@ GS 28, 579
 | § 2 Abs. 2, 2., b) | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
 | § 2 Abs. 3, 1. | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
 | § 3 Abs. 1 | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
+| § 3 Abs. 3 | 19.09.2023 | 01.10.2023 | aufgehoben | GS 2023/054 |
 | § 3 Abs. 4 | 07.12.2021 | 01.01.2022 | geändert | GS 2021/072 |
 | § 4 Abs. 8 | 07.12.2021 | 01.01.2022 | eingefügt | GS 2021/072 |
 | § 4 Abs. 9 | 07.12.2021 | 01.01.2022 | eingefügt | GS 2021/072 |
