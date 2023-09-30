@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.114"
 title: "Vollzugsverordnung zum Personalgesetz betreffend die Aus-, Fort- und Weiterbildung"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/165.114/versions/819/show_as_json"
+version: "2023-10-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/165.114/versions/1189/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13186"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Personalgesetz betreffend die Aus-, Fort- und Weiterbi
 
 (Weiterbildungsverordnung, WBV)
 
-vom 01.12.1998 (Stand 01.01.2014)
+vom 01.12.1998 (Stand 01.10.2023)
 
 Der Regierungsrat von Nidwalden,
 
@@ -47,6 +47,8 @@ beschliesst:
 
 <sup>2</sup> Die Amtsvorsteherinnen und Amtsvorsteher sorgen für eine zweckmässige fachliche und nichtfachliche Weiterbildung ihrer Mitarbeiterinnen und Mitarbeiter und informieren sie über geeignete Weiterbildungsmöglichkeiten.
 
+<sup>3</sup> Mitarbeiterinnen und Mitarbeiter mit Führungsfunktion haben in der Regel binnen eines Jahres nach Übernahme dieser Funktion eine geeignete Führungsausbildung zu beginnen oder nachzuweisen. \*
+
 ###### § 4 Weiterbildungsgesuche
 
 <sup>1</sup> Weiterbildungsgesuche sind mit den zur Beurteilung erforderlichen Unterlagen an die vorgesetzte Person zu richten. Diese stellt bei der zuständigen Stelle Antrag.
@@ -57,29 +59,47 @@ beschliesst:
 
 <sup>2</sup> Für die Bewilligung der Weiterbildung von mehr als fünf Arbeitstagen je Jahr ist die Direktionsvorsteherin oder der Direktionsvorsteher zuständig.
 
-<sup>3</sup> Das Personalamt ist über die erteilten Bewilligungen ohne Verzug schriftlich zu orientieren.
+<sup>3</sup> Das Personalamt ist über die erteilten Bewilligungen zu informieren. \*
 
 # 3 Kostenübernahme
 
 ###### § 6 Grundsatz
 
-<sup>1</sup> Kostenbeiträge an die Weiterbildung werden im Rahmen des Voranschlages gewährt, wenn die Gesuchstellerin oder der Gesuchsteller persönlich und fachlich geeignet ist.
+<sup>1</sup> Kostenbeiträge an die Weiterbildung werden im Rahmen der bewilligten Kredite gewährt, wenn die Gesuchstellerin oder der Gesuchsteller persönlich und fachlich geeignet ist. \*
+
+<sup>2</sup> Steht ein vergleichbares Angebot der Verwaltungsweiterbildung Zentralschweiz zur Verfügung, ist grundsätzlich dieses zu nutzen. \*
 
 ###### § 7 Kursgeld
 
-<sup>1</sup> Für eine ausschliesslich im Interesse der Mitarbeiterin oder des Mitarbeiters liegende Weiterbildung werden keine Beiträge an das Kursgeld geleistet.
+<sup>1</sup> Für eine ausschliesslich im Interesse der Mitarbeiterin oder des Mitarbeiters liegende Weiterbildung werden keine Beiträge an das Kursgeld oder Prüfungsgebühren geleistet. \*
 
-<sup>2</sup> Für eine Weiterbildung, die sowohl im Interesse der Mitarbeiterin oder des Mitarbeiters als auch im Interesse der Arbeitgeberin oder des Arbeitgebers ist, werden Beiträge bis zur Hälfte des Kursgeldes geleistet.
+<sup>2</sup> Für eine Weiterbildung, die sowohl im Interesse der Mitarbeiterin oder des Mitarbeiters als auch im Interesse der Arbeitgeberin oder des Arbeitgebers ist, können Beiträge bis zur Hälfte des Kursgeldes und der Prüfungsgebühren geleistet werden. \*
 
-<sup>3</sup> Steht die Weiterbildung in unmittelbarem Zusammenhang mit der Tätigkeit, kann das Kursgeld mit Zustimmung des Personalamtes von der Arbeitgeberin oder vom Arbeitgeber übernommen werden. \*
+<sup>3</sup> Steht eine Weiterbildung vorwiegend im Interesse der Arbeitgeberin beziehungsweise des Arbeitgebers, können das Kursgeld und die Prüfungsgebühren vollständig übernommen werden. \*
+
+<sup>4</sup> Beiträge Dritter an das Kursgeld oder die Prüfungsgebühren werden bei der Berechnung des Beitrags der Arbeitgeberin beziehungsweise des Arbeitgebers vorgängig in Abzug gebracht. \*
+
+###### § 7a \* Auszahlung
+
+<sup>1</sup> Die Arbeitgeberin beziehungsweise der Arbeitgeber zahlt die Kurskosten und Prüfungsgebühren. Ein allfälliger eigener Anteil der Mitarbeiterin oder des Mitarbeiters an den Kurskosten wird mit dem Lohn verrechnet.
+
+<sup>2</sup> Bei Weiterbildungen mit Weiterbildungsvertrag oder Weiterbildungen, die mit Bundesbeiträgen unterstützt werden, hat die Mitarbeiterin beziehungsweise der Mitarbeiter die Kurskosten und die Prüfungsgebühren zu bezahlen. Die Arbeitgeberin oder der Arbeitgeber zahlt seinen Anteil der Mitarbeiterin beziehungsweise dem Mitarbeiter aus. Das Personalamt kann für bestimmte Weiterbildungen Ausnahmen festlegen.
 
 ###### § 8 Entlöhnung und Entschädigung
 
-<sup>1</sup> Bei Bewilligung der Weiterbildung gewährt die Arbeitgeberin oder der Arbeitgeber die ordentliche Entlöhnung. Die Entschädigungen gemäss § 27 und § 28 der Entlöhnungsverordnung[^2] werden im verhältnismässig gleichen Umfang wie das Kursgeld gemäss § 7 übernommen. \*
+<sup>1</sup> Für bewilligte Weiterbildungen, die während der üblichen Arbeitszeit stattfinden, entrichtet die Arbeitgeberin oder der Arbeitgeber die vollständigen Entschädigungen gemäss §§ 27 und 28 der Entlöhnungsverordnung. \*
 
-<sup>2</sup> Die Originalrechnung der Kurskosten ist mit dem Visum der direkt vorgesetzten Stelle zur Bezahlung dem Personalamt zuzustellen. Der Anteil der Kurskosten zu Lasten der Mitarbeiterin oder des Mitarbeiters wird in Rechnung gestellt. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Zeit, die für den Besuch eines bewilligten Weiterbildungskurses oder Seminars benötigt wird, gilt dann als Arbeitszeit, wenn sie in die mit der Mitarbeiterin oder dem Mitarbeiter vereinbarte ordentliche Arbeitszeit fällt und wenn die Weiterbildung im Interesse der Arbeitgeberin oder des Arbeitgebers ist. Ausnahmen bewilligt der Regierungsrat. \*
+<sup>3</sup> Die Zeit, die für den Besuch eines bewilligten Weiterbildungskurses benötigt wird, kann in der Bewilligung je nach Interessenlage ganz oder teilweise als Arbeitszeit angerechnet werden. \*
+
+###### § 8a \* Eintritt in bestehende Weiterbildungsvereinbarungen
+
+<sup>1</sup> Bei einer Neuanstellung kann die Arbeitgeberin beziehungsweise der Arbeitgeber eine bestehende Verpflichtung zur Rückzahlung von Kursgeld oder Prüfungsgebühren mit vorherigen Arbeitgeberinnen und Arbeitgebern ganz oder teilweise übernehmen, wenn die Voraussetzungen gemäss dieser Verordnung erfüllt sind.
+
+<sup>2</sup> Die Auszahlung erfolgt nur, wenn keine Kündigung binnen der Probezeit erfolgt.
+
+<sup>3</sup> Die Rückerstattungspflicht richtet sich nach § 9 ff. Die Verpflichtungszeit beginnt mit dem neuen Arbeitsverhältnis.
 
 # 4 Rückerstattung
 
@@ -133,7 +153,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt auf den 1. Januar 1999 in Kraft; sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
-<sup>2</sup> Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 13. April 1992 betreffend die Aus-, Fort- und Weiterbildung von Beamten und Angestellten (Weiterbildungsreglement)[^3].
+<sup>2</sup> Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 13. April 1992 betreffend die Aus-, Fort- und Weiterbildung von Beamten und Angestellten (Weiterbildungsreglement)[^2].
 
 A 1998, 2239
 
@@ -150,6 +170,19 @@ A 1998, 2239
 | 09.06.2009 | 01.07.2009 | § 8 Abs. 3 | geändert | A 2009, 1107 |
 | 05.11.2013 | 01.01.2014 | Erlasstitel | geändert | A 2013, 1938 |
 | 05.11.2013 | 01.01.2014 | § 8 Abs. 1 | geändert | A 2013, 1938 |
+| 19.09.2023 | 01.10.2023 | § 3 Abs. 3 | eingefügt | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 5 Abs. 3 | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 6 Abs. 1 | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 6 Abs. 2 | eingefügt | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 7 Abs. 1 | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 7 Abs. 2 | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 7 Abs. 3 | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 7 Abs. 4 | eingefügt | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 7a | eingefügt | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 8 Abs. 1 | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 8 Abs. 2 | aufgehoben | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 8 Abs. 3 | geändert | 2023-032 |
+| 19.09.2023 | 01.10.2023 | § 8a | eingefügt | 2023-032 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -157,14 +190,26 @@ A 1998, 2239
 |---|---|---|---|---|
 | Erlass | 01.12.1998 | 01.01.1999 | Erstfassung | A 1998, 2239 |
 | Erlasstitel | 05.11.2013 | 01.01.2014 | geändert | A 2013, 1938 |
+| § 3 Abs. 3 | 19.09.2023 | 01.10.2023 | eingefügt | 2023-032 |
+| § 5 Abs. 3 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
+| § 6 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
+| § 6 Abs. 2 | 19.09.2023 | 01.10.2023 | eingefügt | 2023-032 |
+| § 7 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
+| § 7 Abs. 2 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
 | § 7 Abs. 3 | 13.11.2007 | 01.01.2008 | geändert | A 2007, 1875 |
+| § 7 Abs. 3 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
+| § 7 Abs. 4 | 19.09.2023 | 01.10.2023 | eingefügt | 2023-032 |
+| § 7a | 19.09.2023 | 01.10.2023 | eingefügt | 2023-032 |
 | § 8 Abs. 1 | 05.11.2013 | 01.01.2014 | geändert | A 2013, 1938 |
+| § 8 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
 | § 8 Abs. 2 | 13.11.2007 | 01.01.2008 | geändert | A 2007, 1875 |
+| § 8 Abs. 2 | 19.09.2023 | 01.10.2023 | aufgehoben | 2023-032 |
 | § 8 Abs. 3 | 09.06.2009 | 01.07.2009 | geändert | A 2009, 1107 |
+| § 8 Abs. 3 | 19.09.2023 | 01.10.2023 | geändert | 2023-032 |
+| § 8a | 19.09.2023 | 01.10.2023 | eingefügt | 2023-032 |
 | § 9 | 13.11.2007 | 01.01.2008 | totalrevidiert | A 2007, 1875 |
 | § 10 | 13.11.2007 | 01.01.2008 | totalrevidiert | A 2007, 1875 |
 | § 12 Abs. 1 | 13.11.2007 | 01.01.2008 | geändert | A 2007, 1875 |
 
 [^1]: NG 165.1
-[^2]: NG 165.113
-[^3]: A 1992, 603
+[^2]: A 1992, 603
