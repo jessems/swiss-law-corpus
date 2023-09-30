@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "431.02"
 title: "LOI d'application de la loi fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes"
 lang: "fr"
-version: "2015-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3fe5bc6c-570d-4abd-bf0f-f153e33ce4e9/html"
+version: "2023-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/431.02?id=79723ea0-1b96-4588-94a6-9d1371e32ab5"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24237"
 format: "portal-html"
 ---
@@ -74,7 +74,7 @@ décrète
 - des données mentionnées aux articles 4, alinéa 1, lettres e) et h) et 9, alinéa 1, lettres c) à e) de la loi sur le contrôle des habitants[^4] ;
 - des données relatives à la détention dans un établissement pénitentiaire.
 
-<sup>2</sup> Le service en charge de l'information sur le territoire a accès aux données mentionnées à l'article 9, alinéa 1 lettres c) et d) de la loi sur le contrôle des habitants[^4].
+<sup>2</sup> Le service en charge de l'information sur le territoire[^7], ainsi que le service en charge de la protection civile et de la protection de la population[^7] ont accès aux données mentionnées à l'article 9, alinéa 1 lettres c) et d) de la loi sur le contrôle des habitants[^4].
 
 <sup>3</sup> Le service en charge des droits politiques[^7] a accès aux données mentionnées à l'article 9, alinéa 1 lettre e) de la loi sur le contrôle des habitants.
 
@@ -83,6 +83,8 @@ décrète
 <sup>5</sup> Les administrations communales ont les accès prévus à l'alinéa 1er. Elles ont cependant accès à toutes les données concernant leurs communes.
 
 <sup>6</sup> L'Administration cantonale des impôts et le service en charge de la population[^7] ont accès à toutes les données.
+
+<sup>6bis</sup> Le service en charge de la protection des mineurs[^7] a accès aux données de l'article 4, alinéa 1, lettre h) de la loi sur le contrôle des habitants[^4].
 
 <sup>7</sup> Les autorités et personnes mentionnées aux alinéas précédents peuvent accéder aux données au moyen d'une procédure d'appel. Elles ne peuvent transmettre à des tiers les données auxquelles elles ont accès.
 
