@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "817.116"
 title: "Verordnung über die Spitalliste"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/81240/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/237865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16445"
 format: "pdf"
 ---
 
 817.116
 Verordnung über die Spitalliste (SpiVO)
-Vom 27. September 2011 (Stand 1. Januar 2020)
+Vom 27. September 2011 (Stand 1. Oktober 2023)
 
 Der Regierungsrat von Solothurn
 gestützt auf Artikel 79 Absatz 2 der Kantonsverfassung (KV) vom 6. Juni
@@ -70,13 +70,13 @@ GS 2011, 47
 1
 
 817.116
-4
-
 Spitäler und Geburtshäuser sind weiter verpflichtet:*
 a)
 ein interdisziplinäres und interprofessionelles Critical Incident Reporting System (CIRS) zu führen;
 b)
 ein systematisches Beschwerde- und Haftpflichtmanagement zu etablieren und zu betreiben.
+4
+
 § 5
 Wirtschaftlichkeit*
 1
@@ -86,8 +86,7 @@ Versicherungsarten und der Kosten für weitere Dienstleistungen ermöglicht. Als
 Die Wirtschaftlichkeit der Leistungserbringung beurteilt sich insbesondere anhand von:*
 a)*
 schweregradbereinigten Fallkostenvergleichen im Bereich Akutsomatik;
-b)*
-Kostenvergleichen in den Bereichen Psychiatrie und Rehabilitation.
+b)* Kostenvergleichen in den Bereichen Psychiatrie und Rehabilitation.
 3
 …*
 4
@@ -119,7 +118,8 @@ Aus- und Weiterbildung
 …*
 2
 Die Beteiligung kann in Form eigener Aus- und Weiterbildungsplätze, in
-einem Ausbildungsverbund, bei welchem sich die Aus- und Weiterbildungsplätze im Kanton Solothurn befinden, oder durch Einkauf bei einem anderen Betrieb im Kanton Solothurn erfolgen.*
+einem Ausbildungsverbund, bei welchem sich die Aus- und Weiterbildungsplätze im Kanton Solothurn befinden, oder durch Einkauf bei einem
+anderen Betrieb im Kanton Solothurn erfolgen.*
 3
 Bei der Festlegung des Bedarfs können die Empfehlungen der Berufsverbände berücksichtigt werden.
 4
@@ -189,8 +189,7 @@ Arbeitsbedingungen
 Arbeitsbedingungen sind dem Gesamtarbeitsvertrag (GAV) vom 25. Oktober 20041) gleichgestellt, wenn:*
 a)*
 das Spital oder das Geburtshaus selbst einem privat- oder öffentlichrechtlichen GAV untersteht;
-b)*
-das Spital oder das Geburtshaus dem ausserkantonalen öffentlichen
+b)* das Spital oder das Geburtshaus dem ausserkantonalen öffentlichen
 Personalrecht untersteht, das mit dem solothurnischen kantonalen
 GAV vergleichbar ist;
 c)*
@@ -208,11 +207,11 @@ b)
 inner- und interkantonale Kooperationen mit anderen Spitälern und
 weiteren Leistungserbringern sowie mit Krankenversicherern und
 Gemeinwesen;
-c)
-Implementierung von vor- und nachgelagerten Versorgungspartnern
-(integrierte Versorgungsmodelle);
-d)
-Ausschluss von direkt fallzahlenabhängigen Bonuszahlungen.
+c)*
+Implementierung von vor- und nachgelagerten Versorgungspartnern (integrierte Versorgungsmodelle).
+d)* …
+1bis
+Sie können zudem mit den in Artikel 58f der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 19952) aufgeführten Auflagen verbunden werden.*
 2
 Leistungsaufträge sowie Leistungsvereinbarungen können von den Spitälern und Geburtshäusern, nach schriftlicher Ankündigung, unter Einhaltung einer sechsmonatigen Kündigungsfrist jeweils auf das Jahresende gekündigt werden.
 § 13
@@ -233,16 +232,22 @@ e)
 die Beteiligung an der Aus- und Weiterbildung;
 f)
 die Standards für die Rechnungslegung und Rechnungskontrolle.
+
+1)
+2)
+
+4
+
+BGS 126.3.
+SR 832.102.
+
+817.116
 RRB Nr. 2011/2087 vom 27. September 2011.
 Inkrafttreten am 1. Januar 2012.
 Die Einspruchsfrist ist am 2. Dezember 2011 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 9. Dezember 2011.
 
-1)
-
-4
-
-BGS 126.3.
+5
 
 817.116
 * Änderungstabelle - Nach Beschluss
@@ -310,7 +315,6 @@ Element
 30.04.2019
 30.04.2019
 30.04.2019
-30.04.2019
 
 01.08.2016
 01.08.2016
@@ -323,7 +327,6 @@ Element
 01.01.2018
 01.01.2018
 01.01.2018
-01.09.2019
 01.09.2019
 01.09.2019
 01.09.2019
@@ -400,7 +403,8 @@ Ingress
 § 12 Abs. 1, a)
 § 12 Abs. 1, b)
 § 12 Abs. 1, c)
-§ 12 Abs. 2
+
+6
 
 Änderung
 Sachüberschrift
@@ -448,7 +452,6 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -502,42 +505,64 @@ GS 2019, 8
 GS 2019, 8
 GS 2019, 8
 GS 2019, 8
-GS 2019, 8
-
-5
 
 817.116
 Beschluss
 30.04.2019
 30.04.2019
 30.04.2019
+30.04.2019
 24.09.2019
-
-6
+06.06.2023
+06.06.2023
 
 Inkrafttreten
 01.09.2019
 01.09.2019
 01.09.2019
+01.09.2019
 01.01.2020
+01.10.2023
+01.10.2023
+
+06.06.2023
+
+01.10.2023
 
 Element
+§ 12 Abs. 2
 § 12bis
 § 13 Abs. 1
 § 13 Abs. 2
 § 9bis Abs. 2
+§ 12bis Abs. 1, c)
+§ 12bis Abs. 1,
+d)
+§ 12bis Abs. 1bis
 
 Änderung
+geändert
 eingefügt
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 2019, 8
 GS 2019, 8
 GS 2019, 8
+GS 2019, 8
 GS 2019, 36
+GS 2023, 20
+GS 2023, 20
+
+eingefügt
+
+GS 2023, 20
+
+7
 
 817.116
 * Änderungstabelle - Nach Artikel
@@ -633,7 +658,6 @@ Inkrafttreten
 § 12 Abs. 1
 § 12 Abs. 1, a)
 § 12 Abs. 1, b)
-§ 12 Abs. 1, c)
 
 30.04.2019
 09.05.2016
@@ -652,7 +676,6 @@ Inkrafttreten
 19.09.2017
 24.09.2019
 19.09.2017
-30.04.2019
 30.04.2019
 30.04.2019
 30.04.2019
@@ -695,7 +718,8 @@ Inkrafttreten
 01.09.2019
 01.09.2019
 01.09.2019
-01.09.2019
+
+8
 
 Änderung
 geändert
@@ -744,7 +768,6 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -797,39 +820,61 @@ GS 2019, 8
 GS 2019, 8
 GS 2019, 8
 GS 2019, 8
-GS 2019, 8
-
-7
 
 817.116
 Element
+§ 12 Abs. 1, c)
 § 12 Abs. 2
 § 12bis
+§ 12bis Abs. 1, c)
+§ 12bis Abs. 1,
+d)
+§ 12bis Abs. 1bis
 § 13 Abs. 1
 § 13 Abs. 2
-
-8
 
 Beschluss
 30.04.2019
 30.04.2019
 30.04.2019
-30.04.2019
+06.06.2023
+06.06.2023
 
 Inkrafttreten
 01.09.2019
 01.09.2019
 01.09.2019
-01.09.2019
+01.10.2023
+01.10.2023
 
 Änderung
 geändert
+geändert
 eingefügt
 geändert
-geändert
+aufgehoben
 
 GS Fundstelle
 GS 2019, 8
 GS 2019, 8
 GS 2019, 8
+GS 2023, 20
+GS 2023, 20
+
+06.06.2023
+30.04.2019
+30.04.2019
+
+01.10.2023
+01.09.2019
+01.09.2019
+
+eingefügt
+geändert
+geändert
+
+GS 2023, 20
 GS 2019, 8
+GS 2019, 8
+
+9
