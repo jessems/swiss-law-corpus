@@ -3,22 +3,22 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/818"
 title: "Convenzione del 9 settembre 2021 sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera"
 lang: "it"
-version: "2022-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20220816/it/xml/fedlex-data-admin-ch-eli-cc-2021-818-20220816-it-xml-3.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2021-818-20231001-it-xml-3.xml"
 format: "akn"
 ---
 
 0.831.109.367.2
 
-RU **2021** 818
+RU **2021** 818; FF **2022** 1180
 
 *Traduzione*
 
 Convenzione<br>sul coordinamento della sicurezza sociale <br>tra il Regno Unito di Gran Bretagna e Irlanda del Nord <br>e la Confederazione Svizzera
 
-Conclusa il 9 settembre 2021<br>Applicata provvisoriamente mediante scambio di note il 1° novembre 2021
+Conclusa il 9 settembre 2021<br>Applicata provvisoriamente mediante scambio di note il 1° novembre 2021<br>Approvata dall’Assemblea federale il 16 dicembre 2022[^1]<br>Entrata in vigore il 1° ottobre 2023[^2]
 
-(Stato 16 agosto 2022)
+(Stato 1° ottobre 2023)
 
 La Confederazione Svizzera («Svizzera») <br>e <br>il Regno Unito di Gran Bretagna e Irlanda del Nord («Regno Unito»)<br>(insieme «gli Stati» e singolarmente «lo Stato»),
 
@@ -79,7 +79,7 @@ Ai fini della presente convenzione si applicano le definizioni seguenti:
 - (aa) «periodo di assicurazione»: i periodi di contribuzione, di occupazione o di attività lavorativa autonoma, quali sono definiti o riconosciuti come periodi di assicurazione dalla legislazione sotto la quale sono maturati o sono considerati maturati, nonché tutti i periodi equiparati, nella misura in cui sono riconosciuti da tale legislazione come equivalenti ai periodi di assicurazione;
 - (bb) «periodo di residenza»: i periodi definiti o riconosciuti tali dalla legislazione sotto la quale sono maturati o sono considerati maturati;
 - (cc) «dati personali»: qualsiasi dato riguardante una persona fisica identificata o identificabile;
-- (dd) «rifugiato»: ha il significato attribuitogli nell’articolo 1 della convenzione di Ginevra del 28 luglio 1951[^1] sullo statuto dei rifugiati;
+- (dd) «rifugiato»: ha il significato attribuitogli nell’articolo 1 della convenzione di Ginevra del 28 luglio 1951[^3] sullo statuto dei rifugiati;
 - (ee) «sede legale o domicilio»: la sede legale o il domicilio in cui sono adottate le decisioni essenziali dell’impresa e in cui sono svolte le funzioni della sua amministrazione centrale;
 - (ff) «residenza» (salvo nell’art. 3): il luogo in cui una persona risiede abitualmente;
 - (gg)
@@ -90,7 +90,7 @@ Ai fini della presente convenzione si applicano le definizioni seguenti:
     - (B) unicamente la protezione specifica delle persone disabili, in stretto collegamento con il contesto sociale di tali persone nello Stato interessato, e
   - (ii) che sono finanziate esclusivamente dalla tassazione obbligatoria destinata a coprire la spesa pubblica generale e le cui condizioni di concessione e modalità di calcolo non dipendono da alcun contributo da parte del beneficiario. Le prestazioni concesse a integrazione di una prestazione contributiva non sono tuttavia da considerare prestazioni contributive per questo solo motivo;
 - (hh) «regime speciale per pubblici dipendenti»: qualsiasi regime di sicurezza sociale diverso dal regime di sicurezza sociale generale che si applica ai lavoratori subordinati nello Stato interessato e al quale sono direttamente soggetti tutti i pubblici dipendenti o talune categorie di essi;
-- (ii) «apolide»: ha il significato attribuitogli nell’articolo 1 della convenzione di New York del 28 settembre 1954[^2] sullo statuto degli apolidi;
+- (ii) «apolide»: ha il significato attribuitogli nell’articolo 1 della convenzione di New York del 28 settembre 1954[^4] sullo statuto degli apolidi;
 - (jj) «dimora»: la residenza temporanea;
 - (kk) «cittadino svizzero»: un cittadino svizzero ai sensi della Costituzione federale della Confederazione Svizzera;
 - (ll)
@@ -133,7 +133,7 @@ In deroga al paragrafo 3, il Regno Unito applica le disposizioni della presente 
 
 <sup>(1)</sup> La presente convenzione si applica alle persone che soggiornano legalmente in Svizzera o nel Regno Unito.
 
-<sup>(2)</sup> Il paragrafo 1 del presente articolo lascia impregiudicati i diritti a prestazioni in denaro relativi a precedenti periodi di soggiorno legale delle persone di cui all’articolo 2.[^3]
+<sup>(2)</sup> Il paragrafo 1 del presente articolo lascia impregiudicati i diritti a prestazioni in denaro relativi a precedenti periodi di soggiorno legale delle persone di cui all’articolo 2.[^5]
 
 ###### Art. 4 Situazioni transfrontaliere
 
@@ -244,7 +244,7 @@ Fatti salvi gli articoli 14–17:
 
 <sup>(5)</sup> Un’attività svolta dagli equipaggi di condotta e di cabina addetti a servizi di trasporto aereo passeggeri o merci è considerata un’attività svolta nello Stato in cui è situata la base di servizio.
 
-- (6) (a)[^4] I familiari che risiedono o dimorano con una persona soggetta alla legislazione di uno Stato a seguito dell’applicazione del paragrafo 3 lettera b, dell’articolo 14 o dell’articolo 17 sono anch’essi soggetti alla legislazione di tale Stato.
+- (6) (a)[^6] I familiari che risiedono o dimorano con una persona soggetta alla legislazione di uno Stato a seguito dell’applicazione del paragrafo 3 lettera b, dell’articolo 14 o dell’articolo 17 sono anch’essi soggetti alla legislazione di tale Stato.
 - (b) La lettera a non si applica ai familiari che esercitano un’attività subordinata o autonoma oppure sono pubblici dipendenti.
 
 ###### Art. 14 Lavoratori distaccati
@@ -813,7 +813,7 @@ Gli allegati (incluse le appendici) costituiscono parte integrante della present
 
 # Titolo V: Disposizioni transitorie e finali
 
-###### Art. 72[^5] Entrata in vigore
+###### Art. 72[^7] Entrata in vigore
 
 La presente convenzione entra in vigore il primo giorno del terzo mese successivo alla data di ricevimento dell’ultima delle notifiche scritte degli Stati secondo cui essi soddisfano tutti i requisiti legali e costituzionali per l’entrata in vigore della presente convenzione.
 
@@ -856,7 +856,7 @@ Per determinare il diritto a prestazioni ai sensi della presente convenzione, oc
 
 ###### Art. 77 Relazioni con la convenzione del 1968
 
-<sup>(1)</sup> La convenzione del 1968[^6] tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Svizzera («Convenzione del 1968») continua ad applicarsi all’Isola di Man, a Jersey, Guernsey, Alderney, Herm e Jethou.
+<sup>(1)</sup> La convenzione del 1968[^8] tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Svizzera («Convenzione del 1968») continua ad applicarsi all’Isola di Man, a Jersey, Guernsey, Alderney, Herm e Jethou.
 
 <sup>(2)</sup> Fatto salvo il paragrafo 3, la convenzione del 1968 cessa di applicarsi, dalla data di entrata in vigore della presente convenzione, all’Inghilterra, alla Scozia, al Galles e all’Irlanda del Nord.
 
@@ -1112,7 +1112,7 @@ Regno Unito
 
 Svizzera
 
-- (a) Le prestazioni complementari (legge federale del 6 ottobre 2006[^7] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità) e le prestazioni analoghe previste dalle legislazioni cantonali.
+- (a) Le prestazioni complementari (legge federale del 6 ottobre 2006[^9] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità) e le prestazioni analoghe previste dalle legislazioni cantonali.
 - (b) Le prestazioni non contributive di tipo misto in caso di disoccupazione, previste dalle legislazioni cantonali.
 
 ## Parte 2 Prestazioni per l’assistenza a lungo termine (art. 6 par. 4 lett. d)
@@ -1129,7 +1129,7 @@ Regno Unito
 
 Svizzera
 
-Gli assegni per grandi invalidi previsti dalla legge federale svizzera del 19 giugno 1959[^8] sull’assicurazione per l’invalidità (LAI) e dalla legge federale del 20 dicembre 1946[^9] sull’assicurazione per la vecchiaia e per i superstiti (LAVS), modificata l’8 ottobre 1999[^10].
+Gli assegni per grandi invalidi previsti dalla legge federale svizzera del 19 giugno 1959[^10] sull’assicurazione per l’invalidità (LAI) e dalla legge federale del 20 dicembre 1946[^11] sull’assicurazione per la vecchiaia e per i superstiti (LAVS), modificata l’8 ottobre 1999[^12].
 
 ## Parte 3 Pagamenti collegati a un settore di sicurezza sociale elencato all’articolo 6 paragrafo 1 che sono erogati per coprire le spese di riscaldamento durante la stagione fredda (art. 6 par. 4 lett. f)
 
@@ -1206,13 +1206,15 @@ Svizzera
 
 I cittadini del Regno Unito hanno diritto, alle stesse condizioni dei cittadini svizzeri, di ricevere una rendita straordinaria di vecchiaia, per superstiti o d’invalidità in sostituzione di una rendita d’invalidità o per superstiti se, immediatamente prima della data in cui chiedono la rendita, hanno risieduto in Svizzera per un periodo ininterrotto di almeno cinque anni. Non si tiene conto dei periodi durante i quali gli interessati erano esonerati dall’assicurazione svizzera per la vecchiaia, i superstiti e l’invalidità. Un periodo di residenza in Svizzera non è considerato interrotto, se l’assenza dalla Svizzera non supera i tre mesi in un anno civile. Il periodo di tre mesi può essere prolungato in casi eccezionali.
 
-[^1]: RS 0.142.301
-[^2]: RS 0.142.40
-[^3]: Correzione del 16 ago. 2022 (RU 2022 450).
-[^4]: Correzione del 16 ago. 2022 (RU 2022 450).
-[^5]: La correzione del 21 feb. 2022 concerne soltanto il testo francese (RU 2022 108).
-[^6]: RS 0.831.109.367.1
-[^7]: RS 831.30
-[^8]: RS 831.20
-[^9]: RS 831.10
-[^10]: RU 2002 701
+[^1]: RU 2024 74
+[^2]: RU 2023 422
+[^3]: RS 0.142.301
+[^4]: RS 0.142.40
+[^5]: Correzione del 16 ago. 2022 (RU 2022 450).
+[^6]: Correzione del 16 ago. 2022 (RU 2022 450).
+[^7]: La correzione del 21 feb. 2022 concerne soltanto il testo francese (RU 2022 108).
+[^8]: RS 0.831.109.367.1
+[^9]: RS 831.30
+[^10]: RS 831.20
+[^11]: RS 831.10
+[^12]: RU 2002 701
