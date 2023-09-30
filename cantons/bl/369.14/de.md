@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "369.14"
 title: "Verordnung über den Preis für Baselbieter Freiwilligenarbeit im Sozialbereich"
 lang: "de"
-version: "2014-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/369.14/versions/3687/show_as_json"
+version: "2023-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/369.14/versions/3722/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3891"
 format: "lexwork"
 ---
@@ -13,17 +13,21 @@ format: "lexwork"
 
 Verordnung<br>über den Preis für Baselbieter Freiwilligenarbeit im Sozialbereich
 
-Vom 21.05.2013 (Stand 01.05.2014)
+Vom 21.05.2013 (Stand 01.10.2023)
 
-Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und Art. 2 Abs. 1 der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen vom 2. Mai 2019 [^2], \*
+
+beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Der Kanton kann in Anerkennung der Freiwilligenarbeit den Preis für Baselbieter Freiwilligenarbeit verleihen.
+<sup>1</sup> Der Regierungsrat des Kantons Basel-Landschaft kann in Anerkennung der Freiwilligenarbeit den Preis für Baselbieter Freiwilligenarbeit an 1 oder mehrere Preisträgerinnen und Preisträger verleihen. \*
 
 ###### § 2 Preisträgerinnen und Preisträger
 
-<sup>1</sup> Der Baselbieter Freiwilligenpreis wird für Personen und Institutionen mit Wohn- oder Geschäftssitz im Kanton Basel-Landschaft verliehen, die sich mit ehrenamtlichen Einsätzen im Sozialbereich verdient gemacht haben.
+<sup>1</sup> Der Preis für Baselbieter Freiwilligenarbeit wird an Personen und Institutionen mit Wohn- oder Geschäftssitz im Kanton Basel-Landschaft verliehen, die sich mit ehrenamtlichen Einsätzen im Sozialbereich verdient gemacht haben. \*
 
 ###### § 3 Auswahlkriterien
 
@@ -41,7 +45,10 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
 ###### § 4 Preis
 
-<sup>1</sup> Die Höhe des Preises beträgt CHF 5'000.–.
+<sup>1</sup> Die Höhe des Preises beträgt gesamthaft maximal CHF 10'000.-. Dabei können ausbezahlt werden: \*
+
+- a. \* max. CHF 8'000.– an nicht gewinnorientierte Organisationen;
+- b. \* max. CHF 2'000.– an Einzelpersonen.
 
 <sup>2</sup> Der Preis und die mit der Verleihung verbundenen Ausgaben werden über den Swisslos-Fonds finanziert.
 
@@ -82,11 +89,26 @@ GS 38.0128
 | 21.05.2013 | 01.07.2013 | Erlass | Erstfassung | GS 38.0128 |
 | 06.05.2014 | 01.05.2014 | § 3 Abs. 1, Bst. c. | eingefügt | GS 2014.040 |
 | 06.05.2014 | 01.05.2014 | § 3 Abs. 2, Bst. b. | aufgehoben | GS 2014.040 |
+| 19.09.2023 | 01.10.2023 | Ingress | geändert | GS 2023.066 |
+| 19.09.2023 | 01.10.2023 | § 1 Abs. 1 | geändert | GS 2023.066 |
+| 19.09.2023 | 01.10.2023 | § 2 Abs. 1 | geändert | GS 2023.066 |
+| 19.09.2023 | 01.10.2023 | § 4 Abs. 1 | geändert | GS 2023.066 |
+| 19.09.2023 | 01.10.2023 | § 4 Abs. 1, Bst. a. | eingefügt | GS 2023.066 |
+| 19.09.2023 | 01.10.2023 | § 4 Abs. 1, Bst. b. | eingefügt | GS 2023.066 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 21.05.2013 | 01.07.2013 | Erstfassung | GS 38.0128 |
+| Ingress | 19.09.2023 | 01.10.2023 | geändert | GS 2023.066 |
+| § 1 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | GS 2023.066 |
+| § 2 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | GS 2023.066 |
 | § 3 Abs. 1, Bst. c. | 06.05.2014 | 01.05.2014 | eingefügt | GS 2014.040 |
 | § 3 Abs. 2, Bst. b. | 06.05.2014 | 01.05.2014 | aufgehoben | GS 2014.040 |
+| § 4 Abs. 1 | 19.09.2023 | 01.10.2023 | geändert | GS 2023.066 |
+| § 4 Abs. 1, Bst. a. | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023.066 |
+| § 4 Abs. 1, Bst. b. | 19.09.2023 | 01.10.2023 | eingefügt | GS 2023.066 |
+
+[^1]: SGS 100
+[^2]: SGS 543.3
