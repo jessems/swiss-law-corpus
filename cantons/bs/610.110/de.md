@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "610.110"
 title: "Verordnung zum Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225377/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/233011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4572"
 format: "pdf"
 ---
 
-Finanzhaushaltverordnung
-
 610.110
+
+Finanzordnung
 
 Verordnung zum Gesetz über den kantonalen Finanzhaushalt
 (Finanzhaushaltverordnung)
-Vom 22. Mai 2012 (Stand 1. Januar 2023)
+Vom 22. Mai 2012 (Stand 1. Oktober 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 14. März
 2012 1),
@@ -73,9 +73,9 @@ SG 610.100.
 
 1
 
-Finanzhaushaltverordnung
-
 610.110
+
+Finanzordnung
 
 Vorlagen müssen mit der Bestätigung der erfolgten Vorprüfung vorgelegt werden. Bestehen Differenzen zwischen dem Fachdepartement und dem zuständigen Departement, stellt das für die Vorprüfung zuständige Departement den Grund seines Vorbehalts dem Regierungsrat im Bestätigungsformular der erfolgten Prüfung transparent dar.
 4
@@ -147,12 +147,12 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstab
 
 2
 
-Finanzhaushaltverordnung
+610.110
+
+Finanzordnung
 
 § 10
 1
-
-610.110
 
 Fehlender Budgetbeschluss
 
@@ -226,9 +226,9 @@ Kreditüberschreitung
 Die bewilligte Kreditüberschreitung erhöht den Budgetkredit nicht.
 3
 
-Finanzhaushaltverordnung
-
 610.110
+
+Finanzordnung
 
 Können Kreditüberschreitungen von Dienststellen innerhalb ihres Betriebsergebnisses vor Abschreibungen auf Grossinvestitionen kompensiert werden oder sind sie durch Fondsmittel oder Rücklagen
 gedeckt oder ist die Kreditüberschreitung unbedeutend, delegiert der Regierungsrat seine Kompetenz
@@ -297,9 +297,9 @@ Für die Verwendung von Rücklagen gelten die ordentlichen Ausgabenkompetenzen.
 
 4
 
-Finanzhaushaltverordnung
-
 610.110
+
+Finanzordnung
 
 (II.) 4. Abschnitt: Betriebliche Steuerung
 § 18
@@ -372,11 +372,11 @@ sind an die Finanzverwaltung zu richten.
 
 5
 
-Finanzhaushaltverordnung
+610.110
+
+Finanzordnung
 
 § 22
-
-610.110
 
 Internes Kontrollsystem (IKS)
 
@@ -466,11 +466,11 @@ Person gemäss der Kompetenzordnung des jeweiligen Departements bewilligt. Die D
 
 6
 
-Finanzhaushaltverordnung
+610.110
+
+Finanzordnung
 
 § 27
-
-610.110
 
 Erläuterungen zu Ausgabenbewilligungen
 
@@ -494,8 +494,12 @@ die betrieblichen, personellen sowie indirekten Folgeaufwendungen und -erträge.
 
 Nicht oder teilweise genutzte Ausgabenbewilligung
 
-Nicht oder nur teilweise genutzte Ausgabenbewilligungen verfallen drei Jahre nach Bewilligung oder
-nach letztmaliger Verwendung.
+Nicht oder nur teilweise genutzte Ausgabenbewilligungen verfallen vier Jahre nach Beschlussfassung
+oder nach letztmaliger Verwendung. 3)
+2
+Der Regierungsrat kann die Geltungsdauer gemäss Abs. 1 um maximal vier Jahre verlängern, wenn
+das Vorhaben aufgrund von nicht beeinflussbaren Faktoren Verzögerungen erfahren hat und sich die
+Rahmenbedingungen nicht grundsätzlich verändert haben. 4)
 1
 
 § 29
@@ -539,9 +543,22 @@ Das Regelwerk gemäss § 34 Abs. 2 des Finanzhaushaltgesetzes sind die Internati
 Accounting Standards (IPSAS).
 2
 Enthalten die IPSAS für einen Sachverhalt keine Regelungen, werden dafür andere anerkannte Standards angewendet.
-3
-Die massgeblichen Standards und die abweichenden Regelungen werden im Anhang zu dieser Verordnung ausgewiesen.
 1
+
+3)
+4)
+
+Fassung vom 19. September 2023, in Kraft seit 1. Oktober 2023 (KB 23.09.2023)
+Eingefügt am 19. September 2023, in Kraft seit 1. Oktober 2023 (KB 23.09.2023)
+
+7
+
+610.110
+
+Finanzordnung
+
+Die massgeblichen Standards und die abweichenden Regelungen werden im Anhang zu dieser Verordnung ausgewiesen.
+3
 
 § 32
 1
@@ -551,31 +568,26 @@ Abweichungen vom Regelwerk
 Die Abweichungen vom Regelwerk sind:
 a)
 die Verbuchung der Fiskaleinnahmen nach Fälligkeiten,
-7
-
-Finanzhaushaltverordnung
-
 b)
+die Anwendung von Swiss GAAP FER 16 für Vorsorgeverpflichtungen,
 c)
+die Festlegung von Ausnahmen von der Konsolidierungspflicht für beherrschte Organisationen,
 d)
+der Verzicht auf die Offenlegung eines vollständigen Anhangs in der konsolidierten
+Rechnung,
 e)
-f) 3)
-g) 4)
-h) 5)
+die Art der Offenlegung der erhaltenen Investitionsbeiträge,
+5)
+f)
+die Nichtanwendung des Komponentenansatzes im Bereich Tiefbau,
+g) 6)
+die Bildung von Rückstellungen für wesentliche, zusätzliche künftige NFA-Zahlungen
+aufgrund ausserordentlicher, einmaliger Steuererträge,
+h) 7)
+die Bewertung aller Positionen des Finanzvermögens zu Verkehrswerten und aller Positionen des Verwaltungsvermögens zu Anschaffungswerten gemäss § 44 des Finanzhaushaltgesetzes.
 
 § 33
 
-610.110
-
-die Anwendung von Swiss GAAP FER 16 für Vorsorgeverpflichtungen,
-die Festlegung von Ausnahmen von der Konsolidierungspflicht für beherrschte Organisationen,
-der Verzicht auf die Offenlegung eines vollständigen Anhangs in der konsolidierten
-Rechnung,
-die Art der Offenlegung der erhaltenen Investitionsbeiträge,
-die Nichtanwendung des Komponentenansatzes im Bereich Tiefbau,
-die Bildung von Rückstellungen für wesentliche, zusätzliche künftige NFA-Zahlungen
-aufgrund ausserordentlicher, einmaliger Steuererträge,
-die Bewertung aller Positionen des Finanzvermögens zu Verkehrswerten und aller Positionen des Verwaltungsvermögens zu Anschaffungswerten gemäss § 44 des Finanzhaushaltgesetzes.
 Handbuch für Rechnungslegung
 
 Das Handbuch regelt die Umsetzung der Rechnungslegungsstandards für den Kanton.
@@ -622,6 +634,20 @@ um die nicht geldwirksamen Transaktionen bereinigt und um die Zu- und Abgänge v
 Finanzvermögen ergänzt.
 1
 
+5)
+6)
+7)
+
+Fassung vom 28. Januar 2020, in Kraft seit 1. Januar 2020 (KB 25.03.2020)
+Eingefügt am 28. Januar 2020, in Kraft seit 1. Januar 2020 (KB 25.03.2020)
+Eingefügt am 1. Februar 2022, in Kraft seit 1. Januar 2022 (KB 05.02.2022)
+
+8
+
+610.110
+
+Finanzordnung
+
 § 37
 
 Aktivierungsgrenzen
@@ -629,32 +655,13 @@ Aktivierungsgrenzen
 In der Regel werden Anlagen aktiviert, wenn die jeweiligen Bedingungen für eine Aktivierung gegeben sind und folgende Aktivierungsgrenzen überschritten werden:
 a)
 Mobilien 50'000 Franken,
-6)
-b)
+b) 8)
 Hoch- und Tiefbauten 50'000 Franken,
-1
-
-3)
-4)
-5)
-6)
-
-Fassung vom 28. Januar 2020, in Kraft seit 1. Januar 2020 (KB 25.03.2020)
-Eingefügt am 28. Januar 2020, in Kraft seit 1. Januar 2020 (KB 25.03.2020)
-Eingefügt am 1. Februar 2022, in Kraft seit 1. Januar 2022 (KB 05.02.2022)
-§ 37 Abs. 1 lit. b in der Fassung des RRB vom 4. 11. 2014 (wirksam seit 9. 11. 2014).
-
-8
-
-Finanzhaushaltverordnung
-
 c)
-d)
-
-610.110
-
 Immaterielle Anlagen 50'000 Franken,
+d)
 Investitionsbeiträge 50'000 Franken.
+1
 
 In besonderen Fällen können tiefere Aktivierungsgrenzen festgelegt werden.
 Im Handbuch für Rechnungslegung wird festgelegt, wie der für die Aktivierung massgebende Betrag
@@ -727,10 +734,21 @@ Eventualforderungen und -verbindlichkeiten
 
 Die Departemente sind verantwortlich für das Registrieren und Überwachen aller in ihrem Bereich
 bestehenden Eventualforderungen und -verbindlichkeiten.
-2
+1
+
+8)
+
+§ 37 Abs. 1 lit. b in der Fassung des RRB vom 4. 11. 2014 (wirksam seit 9. 11. 2014).
+
+9
+
+610.110
+
+Finanzordnung
+
 Sie melden dem Finanzdepartement ihre Eventualforderungen und -verbindlichkeiten im Rahmen der
 Erstellung des Jahresberichts.
-1
+2
 
 § 43
 1
@@ -742,30 +760,25 @@ a)
 Änderungen von Bilanzierungs- und Bewertungsgrundsätzen und deren Auswirkungen,
 b)
 wesentliche Annahmen und Schätzungen,
-9
-
-Finanzhaushaltverordnung
-
 c)
+Angaben über das finanzielle Risikomanagement,
 d)
+Detailinformationen zu Positionen der Erfolgsrechnung, Investitionsrechnung, Geldflussrechnung, Bilanz und des Eigenkapitalnachweises,
 e)
+Anlage- und Beteiligungsspiegel,
 f)
+Eventualforderungen und Eventualverbindlichkeiten,
 g)
+finanzielle Zusicherungen,
 h)
+wesentliche Ereignisse nach dem Bilanzstichtag,
 i)
+Informationen zu Nahestehenden und
 j)
+Informationen über die Departemente, Gerichte und Behörden (Segmentinformationen).
+
 § 44
 
-610.110
-
-Angaben über das finanzielle Risikomanagement,
-Detailinformationen zu Positionen der Erfolgsrechnung, Investitionsrechnung, Geldflussrechnung, Bilanz und des Eigenkapitalnachweises,
-Anlage- und Beteiligungsspiegel,
-Eventualforderungen und Eventualverbindlichkeiten,
-finanzielle Zusicherungen,
-wesentliche Ereignisse nach dem Bilanzstichtag,
-Informationen zu Nahestehenden und
-Informationen über die Departemente, Gerichte und Behörden (Segmentinformationen).
 Treuhänderisch verwaltete Fonds
 
 Treuhänderisch verwaltete Fonds, die 25'000 Franken nicht überschreiten und maximal acht Jahre be stehen, werden nicht bilanziert.
@@ -819,6 +832,12 @@ Die übrigen Beteiligungen werden zu Anschaffungskosten bewertet.
 1
 2
 
+10
+
+610.110
+
+Finanzordnung
+
 (IV.) 4. Abschnitt: Rechnungsführung
 § 49
 
@@ -827,22 +846,15 @@ Buchführungsgrundsätze
 Die buchungspflichtigen Vorgänge werden lückenlos und periodengerecht erfasst. Die Jahresrechnung und die konsolidierte Rechnung enthalten alle erfassungspflichtigen Sachverhalte.
 2
 In der Buchhaltung werden die Vorgänge und Sachverhalte willkürfrei und unverfälscht erfasst.
-1
-
-10
-
-Finanzhaushaltverordnung
-
-610.110
-
+3
 Die Buchhaltung ist aktuell zu halten.
+4
 Die Vorgänge werden chronologisch verbucht.
 5
 Die Sachverhalte werden in der Buchhaltung klar und verständlich erfasst. Korrekturen werden ge kennzeichnet.
 6
 Jede Buchung erfordert einen gültigen Beleg, aus dem der wirtschaftliche Sachverhalt hervorgeht.
-3
-4
+1
 
 § 50
 
@@ -901,26 +913,26 @@ a)
 Vertretung der Eigentümerschaft im Immobilienbereich und insbesondere bei Bauprojekten sowie Betreuung von immobilien- und bodenpolitischen Fragen,
 b)
 Erarbeitung und regelmässige Überarbeitung der strategischen Portfolioplanung,
-c)
-Durchführung und Begleitung von Projektentwicklungen auf bebauten und unbebauten
-Parzellen,
-d)
-Verhandlungen und Vertragsabschlüsse bei Transaktionen (insbesondere bei Käufen und
-Verkäufen),
 2
 
 11
 
-Finanzhaushaltverordnung
+610.110
 
+Finanzordnung
+
+c)
+d)
 e)
 f)
 g)
 h)
 i)
 
-610.110
-
+Durchführung und Begleitung von Projektentwicklungen auf bebauten und unbebauten
+Parzellen,
+Verhandlungen und Vertragsabschlüsse bei Transaktionen (insbesondere bei Käufen und
+Verkäufen),
 Raumbewirtschaftung und Vermietung der Immobilien des Verwaltungsvermögens sowie
 Zumiete und Vermietung der für den Verwaltungsgebrauch eigengenutzten Räume und
 Flächen (Fremdmieten),
@@ -985,17 +997,17 @@ Zahlstelle für die Entrichtung oder Sicherstellung der Handänderungssteuer gem
 150b Abs. 2 der Verordnung zum Gesetz über die direkten Steuern (Steuerverordnung)
 vom 14. November 2000.
 
+12
+
+610.110
+
+Finanzordnung
+
 Die Finanzverwaltung ist berechtigt, Beratungsaufträge und Aufträge zur Vermögensverwaltung von
 Institutionen und Organisationen mit öffentlicher oder gemeinnütziger Zwecksetzung gegen Bezahlung mindestens der Vollkosten zu übernehmen.
 2
 
-12
-
-Finanzhaushaltverordnung
-
 § 56
-
-610.110
 
 Geld- und Kapitalmarktgeschäfte
 
@@ -1028,16 +1040,26 @@ Die bisherige Verordnung gilt für den Haushaltsvollzug bis Ende 2012 und bis zu
 Staatsrechnung 2012 durch den Grossen Rat im 2013.
 1
 
+§ 57a 9)
+
+Übergangsbestimmung zu § 28
+
+Die bei Inkrafttreten von § 28 dieser Verordnung laufenden Ausgabenbewilligungen unterliegen der
+neuen Regelung.
+1
+
 § 58
 
 Publikation und Wirksamkeit
 
-Diese Verordnung ist zu publizieren; sie wird gleichzeitig wie das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) wirksam. 7) Auf den gleichen Zeitpunkt wird die Verordnung zum
-Gesetz über den kantonalen Finanzhaushalt vom 2. November 1999 aufgehoben.
+Diese Verordnung ist zu publizieren; sie wird gleichzeitig wie das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) wirksam. 10) Auf den gleichen Zeitpunkt wird die Verordnung
+zum Gesetz über den kantonalen Finanzhaushalt vom 2. November 1999 aufgehoben.
 1
 
-7)
+9)
+10)
 
+Eingefügt am 19. September 2023, in Kraft seit 1. Oktober 2023 (KB 23.09.2023)
 Wirksam seit 1. 4. 2012 (publiziert am 13. 6. 2012).
 
 13
