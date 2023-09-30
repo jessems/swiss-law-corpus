@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Verordnung vom 17. Januar 1961 über die Invalidenversicherung (IVV)"
 short: "IVV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20230901-de-xml-3.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20231001/de/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20231001-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Invalidenversicherung
 
 (IVV)<sup>[^1]</sup>
 
-vom 17. Januar 1961 (Stand am 1. September 2023)
+vom 17. Januar 1961 (Stand am 1. Oktober 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -218,17 +218,17 @@ Das BAG kann die Kosten im Zusammenhang mit der Erstellung der Geburtsgebrechen-
 
 Sofern sie in den Listen nach Artikel 52 Absatz 1 KVG[^34] aufgenommen sind, vergütet die Invalidenversicherung:
 
-- a. pharmazeutische Spezialitäten und konfektionierte Arzneimittel;
-- b. die in der Rezeptur verwendeten Präparate, Wirk- und Hilfsstoffe;
-- c. Laboranalysen; und
-- d. der Untersuchung oder Behandlung dienende Mittel und Gegenstände.
+- a. pharmazeutische Spezialitäten und konfektionierte Arzneimittel; und
+- b. die in der Rezeptur verwendeten Präparate, Wirk- und Hilfsstoffe.
 
 <sup>2</sup>
 
 Sie vergütet auch:
 
 - a. Arzneimittel zur Behandlung von Geburtsgebrechen nach Artikel 3<sup>sexies</sup>;
-- b. diagnostische Massnahmen, die der Diagnose oder Behandlung eines Geburtsgebrechens und seiner Folgen dienen.
+- b. diagnostische Massnahmen, die der Diagnose oder Behandlung eines Geburtsgebrechens und seiner Folgen dienen;
+- c. Laboranalysen; und
+- d. der Untersuchung oder Behandlung dienende Mittel und Gegenstände.
 
 ###### Art. 3<sup>decies</sup>[^35] Vergütung von Arzneimitteln im Einzelfall
 
@@ -1749,7 +1749,7 @@ Eine Revision wird von Amtes wegen durchgeführt, wenn:
 Die Erhöhung der Renten, der Hilflosenentschädigungen und der Assistenzbeiträge erfolgt frühestens:[^390]
 
 - a. sofern der Versicherte die Revision verlangt, von dem Monat an, in dem das Revisionsbegehren gestellt wurde;
-- b. bei einer Revision von Amtes wegen von dem für diesen vorgesehenen Monat an;
+- b. bei einer Revision von Amtes wegen von dem für diese vorgesehenen Monat an;
 - c. falls festgestellt wird, dass der Beschluss der IV-Stelle zum Nachteil des Versicherten zweifellos unrichtig war, von dem Monat an, in dem der Mangel entdeckt wurde.[^391]
 
 <sup>2</sup>
@@ -2183,7 +2183,7 @@ Bestehende Vereinbarungen zwischen dem BSV und der Zulassungsinhaberin, die vor 
 [^30]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^31]: SR 832.102
 [^32]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
-[^33]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
+[^33]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021 (AS 2021 706). Fassung gemäss Ziff. I der V vom 6. Sept. 2023, in Kraft seit 1. Okt. 2023 (AS 2023 509).
 [^34]: SR 832.10
 [^35]: Eingefügt durch Ziff. I der V vom 3. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 706).
 [^36]: SR 832.10
