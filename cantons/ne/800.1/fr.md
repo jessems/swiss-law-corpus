@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.1"
 title: "Loi de santé"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/232283/fr"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232784/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10527"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 de santé (LS)
 
 Etat au
-1er août 2023
+1er octobre 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991, et d'une commission
@@ -717,7 +717,7 @@ a) principe
 32)
 
 Teneur selon par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du
-5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 33) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 2 novembre 2010 (FO 2010 N° 45)
 avec effet au 1er janvier 2011 et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec
 effet au 1er janvier 2013
@@ -797,7 +797,7 @@ Signalement
 
 Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet au 1 er janvier 2015
 Introduit par L du 4 novembre 2014 (FO 2014 N° 47) avec effet au 1 er janvier 2015
-39) Abrogés par L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier
+39) Abrogés par L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 er janvier
 2013
 40) Introduit par L du 24 février 2004 (FO 2004 N° 20) et modifié par L du 5 novembre 2019 (FO
 2019 N° 47) avec effet au 1er janvier 2020
@@ -951,8 +951,8 @@ Art. 46c48) 1Le dossier de santé de l’élève peut être constitué sous form
 dossier papier ou électronique.
 43)
 
-Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
-Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
+Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 45) RSN 150.30
 46) Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 47) RS 818.101.1
@@ -1206,7 +1206,7 @@ Teneur selon L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 20
 Introduit par L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1er janvier 2013 et modifié par
 L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
 60) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
-61) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1er janvier 2020
+61) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
 62) RS 818.33
 63) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
 59)
@@ -1288,11 +1288,11 @@ i) les transports publics et autres transports professionnels de personnes.
 
 64)
 
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1 er janvier 2020
+Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet rétroactif au 1er janvier 2020
 Introduit par L du 29 septembre 2020 (FO 2020 N° 43) avec effet janvier 2021
 66) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 18 février 2014 (RSN 941.01; FO
 2014 N° 11) avec effet au 1er janvier 2015
-67) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1er avril 2009 et modifié par
+67) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et modifié par
 L du 18 février 2014 (RSN 933.10; FO 2014 N° 11) avec effet au 1 er janvier 2015
 65)
 
@@ -1355,8 +1355,8 @@ d) les autres professions de la santé dont le Conseil d'Etat établit la liste 
 conditions d'octroi des autorisations de pratique, par voie réglementaire.
 68)
 
-Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1er juin 2005, L du
+Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1er avril 2009
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 er juin 2005, L du
 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du 5 novembre 2019 (FO
 2019 N° 47) avec effet au 1er janvier 2020, excepté la lettre c qui entre en vigueur à la date
 d’entrée en vigueur de la loi fédérale sur les professions de la santé (LPSan), soit le 1er février
@@ -1440,10 +1440,10 @@ Teneur selon L du 6 septembre 2006 (FO 2006 N° 69), L du 4 novembre 2008 (FO 20
 52) avec effet au 1er avril 2009 et L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er
 janvier 2020
 74) Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-75) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 er juin 2005, L du
+75) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1er juin 2005, L du
 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du 5 novembre 2019 (FO
 2019 N° 47) avec effet au 1er janvier 2020
-76) Introduit par L du 23 mai 2023 (FO 2023 N° 23) avec effet au 1er août 2023
+76) Introduit par L du 23 mai 2023 (FO 2023 N° 23) avec effet au 1 er août 2023
 77) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du 5
 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 
@@ -1531,7 +1531,7 @@ Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2
 Introduit par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 80) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du 5
 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-81) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et modifié par
+81) Introduit par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1er avril 2009 et modifié par
 L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 79)
 
@@ -1614,7 +1614,7 @@ L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du 5 novembre 2019 (FO
 2019 N° 47) avec effet au 1er janvier 2020
 87) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 er juin 2005, L du 4 novembre
-2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du 5 novembre 2019 (FO 2019 N° 47)
+2008 (FO 2008 N° 52) avec effet au 1er avril 2009 et L du 5 novembre 2019 (FO 2019 N° 47)
 avec effet au 1er janvier 2020
 
 20
@@ -1691,7 +1691,7 @@ novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 92) Abrogé par L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009
 93) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 21 septembre 2005 et L du
-5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 94) RS 311.0
 
 21
@@ -1760,11 +1760,11 @@ d'eux et ne peut les ouvrir qu'alternativement.
 95)
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 96) Teneur selon L du 20 février 2007 (RSN 561.1; FO 2007 N° 15) avec effet au 1 er septembre
 2007 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-97) Teneur selon L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1er avril 2009, L du 5
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+97) Teneur selon L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 er avril 2009, L du 5
 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020 et L du 29 septembre 2020
 (FO 2020 N° 43) avec effet au 1er janvier 2021
 98) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 er avril 2009 et L du 5
@@ -1848,7 +1848,7 @@ novembre 2008 (FO 2008 N°52) avec effet au 1er avril 2009
 
 avec effet au 1er avril 2009 et L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier
 2020
-104) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 er avril 2009 et L du 5
+104) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1er avril 2009 et L du 5
 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 105) Teneur selon L du 4 novembre 2008 (FO 2008 N 52) avec effet au 1 er avril 2009 et L du 5
 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
@@ -1925,11 +1925,11 @@ a) principe
 Art. 74110) 1A côté de ses engagements en matière universitaire et en matière
 de formation aux professions réglementées par le secrétariat d’Etat à la
 106) Introduit par L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 er avril 2009
-107) Introduit par L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1er avril 2009
+107) Introduit par L du 4 novembre 2008 (FO 2008 N°52) avec effet au 1 er avril 2009
 108) Introduit par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
 
 2011, modifié par A du 21 février 2011 (FO 2011 N° 8) avec effet rétroactif au 1 er janvier 2011
-et L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
+et L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
 109) RS 832.102
 110) Teneur selon L du 19 juin 2002 (FO 2002 N° 47) et L du 5 novembre 2019 (FO 2019 N° 47)
 avec effet au 1er janvier 2020
@@ -1991,7 +1991,7 @@ Autorisation
 111) Teneur selon L du 6 septembre 2006 (FO 2006 N° 69) et L du 1 er novembre 2022 (RSN 800.4;
 
 FO 2022 N° 46) avec effet au 1er janvier 2023
-112) Teneur selon L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013, L du 29
+112) Teneur selon L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1er janvier 2013, L du 29
 
 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015 et L du 1er novembre 2022
 (RSN 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
@@ -2076,7 +2076,7 @@ Le retrait de l'autorisation est publié dans la Feuille officielle.
 du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
 114) Teneur selon L du 24 février 2004 (FO 2004 N° 20), L du 29 mai 2012 (FO 2012 N° 23) avec
 
-effet au 1er janvier 2013 et L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier
+effet au 1er janvier 2013 et L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier
 2020
 115) Introduit par L du 29 septembre 2020 (FO 2020 N° 43) avec effet au 1 er janvier 2021
 116) RSN 442.20
@@ -2106,9 +2106,9 @@ sur l'état de la planification.
 4
 
 Ce rapport doit notamment porter sur les options stratégiques ainsi que sur la
-réalisation des objectifs confiés à RHNe, à Nomad et au CNP, ainsi que sur
-l’organisation de la prise en charge des soins préhospitaliers au sens de l’article
-116a, alinéa 2.
+réalisation des objectifs confiés à RHNe, à AROSS, à NOMAD et au CNP, ainsi
+que sur l’organisation de la prise en charge des soins préhospitaliers au sens
+de l’article 116a, alinéa 2.
 b) au sens de la
 LAMal
 
@@ -2156,15 +2156,15 @@ lourds ou d'autres équipements de médecine de pointe, dans le domaine
 hospitalier ou ambulatoire, public ou privé, est soumise à l'autorisation du
 Conseil d'Etat sur préavis du Conseil de santé.
 
-118) Teneur selon L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015, L du
+118) Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017, L du 1er
 
-6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017 et L du 1er novembre 2022
-(RSN 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
+novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023 et L du 28 mars
+2023 (RSN 800.5 ; FO 2023 N° 18) avec effet au 1er octobre 2023
 119) Introduit par L du 2 février 1998 (FO 1998 N° 12), modifié par L du 27 septembre 2011 (FO
 2011 N° 41) avec effet au 1er janvier 2012 et L du 1er septembre 2015 (FO 2015 N° 37) avec
 effet au 1er janvier 2016
 120) Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012 et modifié
-par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
 
 27
 
@@ -2232,7 +2232,7 @@ soutien financier des pouvoirs publics.
 123) RSN 832.30
 124) RSN 800.4
 125) Introduit par L du 23 mai 2023 (FO 2023 N° 23) avec effet au 1 er août 2023
-126) Teneur selon L du 23 mai 2023 (FO 2023 N° 23) avec effet au 1 er août 2023
+126) Teneur selon L du 23 mai 2023 (FO 2023 N° 23) avec effet au 1er août 2023
 
 28
 
@@ -2297,7 +2297,7 @@ FO 2022 N° 46) avec effet au 1er janvier 2023
 130) Abrogée par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier
 
 2023
-131) Abrogé par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023
+131) Abrogé par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
 132) Teneur selon L du 29 mai 2012 (FO 2012 N° 23) avec effet au 1 er janvier 2013, L du 29
 
 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015 et L du 1er novembre 2022
@@ -2378,7 +2378,7 @@ N° 23) avec effet au 1er janvier 2013
 138) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 28 septembre 2010 (RSN 832.30;
 
 FO 2010 N° 41) avec effet au 1er janvier 2013
-139) Abrogé par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1er janvier
+139) Abrogé par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
 
 2013
 
@@ -2500,8 +2500,8 @@ a) la loi sur le Réseau hospitalier neuchâtelois (LRHNe), du 19 février 2019;
 b) la loi sur Nomad (LNomad), du 6 septembre 2006;
 c) la loi sur le Centre neuchâtelois de psychiatrie (LCNP), du 29 janvier 2008154);
 d) la loi sur le financement des EMS (LFinEMS), du 28 septembre 2010;
-e) la loi sur l’accompagnement et le soutien à domicile (LASDom), du 1er
-novembre 2022.
+e) la loi sur AROSS (Accueil Réseau Orientation Santé Social ; LAROSS), du
+28 mars 2023.
 2
 
 Abrogé.
@@ -2515,15 +2515,15 @@ a) des soins aigus et de transition au sens de l'article 25a, alinéa 2 LAMal;
 
 148) Abrogé par L du 30 novembre 2004 (FO 2004 N° 96) avec effet au 24 août 2005
 149) Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012
-150) Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1er janvier 2012
+150) Teneur selon L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012
 151) Teneur selon L du 24 février 2004 (FO 2004 N° 20)
 152) Teneur selon L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-153) Teneur selon L du 1er novembre 2016 (RSN 802.4; FO 2016 N° 46) avec effet au 1 er mars
+153) Teneur selon L du 19 février 2019 (RSN 802.4; FO 2019 N° 10) avec effet au 1 er novembre
 
-2017, L du 19 février 2019 (RSN 802.4; FO 2019 N° 10) avec effet au 1 er novembre 2019 et L
-du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1er janvier 2023
+2019, L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023 et
+L du 28 mars 2023 (RSN 800.5 ; FO 2023 N° 18) avec effet au 1er octobre 2023
 154) RSN 802.310
-155) Introduit par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1er janvier
+155) Introduit par L du 28 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier
 2011 et A du 21 février 2011 (FO 2011 N° 8) avec effet rétroactif au 1 er janvier 2011
 
 32
@@ -2588,7 +2588,7 @@ sens de la présente loi.
 156) RS 832.112.31
 157) Abrogé par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023
 158) Introduit par L du 27 septembre 2011 (FO 2011 N° 41) avec effet au 1 er janvier 2012
-159) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
+159) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
 160) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015 et
 
 modifié par L du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
@@ -2652,7 +2652,7 @@ avec des principes actifs connus par une pharmacie publique ou une
 pharmacie d'hôpital et qui sont destinés à une personne ou à un cercle de
 personnes déterminé;
 161) Abrogé par L du 1er novembre 2022 (RSN 800.4; FO 2022 N° 46) avec effet au 1 er janvier 2023
-162) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1er décembre 2015
+162) Introduit par L du 29 septembre 2015 (FO 2015 N° 42) avec effet au 1 er décembre 2015
 163) Teneur selon L du 24 février 2004 (FO 2004 N° 20) et L du 25 janvier 2005 (FO 2005 N° 10)
 
 avec effet au 1er juin 2005
@@ -2801,7 +2801,7 @@ Formules propres
 172) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 1 er juin 2005, L du 28
 
 septembre 2010 (RSN 832.30; FO 2010 N° 41) avec effet au 1 er janvier 2013 et L du 5
-novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
+novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
 
 36
 
@@ -2953,9 +2953,9 @@ mesures nécessaires pour faire face aux événements exigeant l'engagement de
 
 2015 N° 42) avec effet au 1er décembre 2015 et L du 5 novembre 2019 (FO 2019 N° 47) avec
 effet au 1er janvier 2020
-180) Teneur selon L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014
+180) Teneur selon L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1er janvier 2014
 181) Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014 et modifié par L
-du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1 er janvier 2017
 182) Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014
 183) Introduit par L du 10 avril 2013 (FO 2013 N° 18) avec effet au 1 er janvier 2014 et modifié par L
 du 5 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
@@ -3040,7 +3040,7 @@ a) ordonner la fermeture de locaux;
 avec effet au 1er avril 2009 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier
 2011
 188) RS 312.1
-189) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1 er avril 2009 et L du 2
+189) Teneur selon L du 4 novembre 2008 (FO 2008 N° 52) avec effet au 1er avril 2009 et L du 2
 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 
 39
@@ -3321,7 +3321,7 @@ de la faisabilité et de l'opportunité de confier à un organisme du canton la 
 d'une centrale sanitaire d'alarme et d'engagement commune aux domaines
 sanitaire et du feu.
 
-205) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+205) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 206) RSN 312.0
 207) RLN II 812
 208) RLN II 379
