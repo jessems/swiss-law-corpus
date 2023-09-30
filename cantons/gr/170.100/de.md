@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208995/de"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/242117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Gesetz über den Grossen Rat (Grossratsgesetz; GRG)
-Vom 8. Dezember 2005 (Stand 1. Oktober 2021)
+Vom 8. Dezember 2005 (Stand 1. Oktober 2023)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 27 Abs. 5, 28 Abs. 3, 31, 32 Abs. 3 und 49 Abs. 2 der Kantonsverfassung2),
@@ -374,7 +374,7 @@ Augenscheine vornehmen.
 2
 
 Für die Befragung von Zeugen gelten sinngemäss die einschlägigen Bestimmungen
-der Zivilprozessordnung1).
+der Zivilprozessordnung4).
 
 3.3. AMTSGEHEIMNIS
 Art. 36
@@ -409,7 +409,7 @@ Stellvertretung
 Ist ein Mitglied verhindert, an einer Session des Rates teilzunehmen, so ist es durch
 eine Stellvertreterin oder einen Stellvertreter zu ersetzen. Über die Zulassung entscheidet, wenn dagegen Einspruch erhoben wird, der Rat.
 
-1)
+4)
 
 BR 320.000
 
@@ -536,8 +536,7 @@ Der angefochtene Entscheid, die Beschwerdeeingabe an den Grossen Rat und die
 Vernehmlassungen dazu werden auf Kosten der Parteien gedruckt oder vervielfältigt
 und den Mitgliedern des Grossen Rates zugestellt.
 2
-Bei der Auferlegung der Druckkosten kann der Grosse Rat in besonderen Fällen
-eine Ermässigung bis zur Hälfte zu Lasten des Kantons gewähren.
+Bei der Auferlegung der Druckkosten kann der Grosse Rat in besonderen Fällen eine Ermässigung bis zur Hälfte zu Lasten des Kantons gewähren.
 Art. 54
 Entscheid
 1
@@ -572,9 +571,7 @@ sinngemäss Anwendung. *
 Art. 57
 Wahlbefugnisse
 1
-Der Grosse Rat wählt gemäss Kantonsverfassung1) seine Organe und Kommissionen, das Präsidium der Regierung, die Mitglieder des Kantonsgerichtes und des Verwaltungsgerichtes sowie weitere Amtsinhaberinnen und -inhaber nach Massgabe der
-Gesetzgebung. Dabei sind die Fraktionen in der Regel entsprechend ihrer Stärke zu
-berücksichtigen.
+Der Grosse Rat wählt gemäss Kantonsverfassung5) seine Organe und Kommissionen, das Präsidium der Regierung, die Mitglieder des Obergerichts und des Justizgerichts sowie weitere Amtsinhaberinnen und -inhaber nach Massgabe der Gesetzgebung. Dabei sind die Fraktionen in der Regel entsprechend ihrer Stärke zu berücksichtigen, soweit gesetzlich nichts anderes vorgesehen ist. *
 Art. 58
 Geheime Wahl
 1
@@ -593,7 +590,7 @@ der Regierung, schriftlich einzureichen.
 2
 Sie müssen die Unterschriften von mindestens 25 Ratsmitgliedern tragen.
 
-1)
+5)
 
 BR 110.100
 
@@ -677,7 +674,7 @@ Die Regierung unterbreitet dem Grossen Rat solche besonderen Berichte zur
 Kenntnisnahme.
 3
 Besondere Berichte sind vom Grossen Rat zu genehmigen, wenn es ein Gesetz
-oder eine Verordnung vorsieht. Er kann sie auch teilweise genehmigen oder die Ge nehmigung verweigern.
+oder eine Verordnung vorsieht. Er kann sie auch teilweise genehmigen oder die Genehmigung verweigern.
 Art. 66
 Stellungnahme
 1
@@ -707,7 +704,7 @@ Die Kommissionen stehen der Regierung während den Vertragsverhandlungen beraten
 Art. 69
 Geschäftsordnung
 1
-Der Grosse Rat erlässt eine Geschäftsordnung1) für den Ratsbetrieb und zur näheren Ausführung der Bestimmungen dieses Gesetzes.
+Der Grosse Rat erlässt eine Geschäftsordnung6) für den Ratsbetrieb und zur näheren Ausführung der Bestimmungen dieses Gesetzes.
 Art. 70
 
 Übergangsbestimmungen
@@ -726,10 +723,10 @@ Art. 72
 Aufhebung und Änderung bisherigen Rechts *
 1
 Mit dem In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Vertretung der
-Kreise im Grossen Rat des Kantons Graubünden vom 4. Juni 19722) aufgehoben.
+Kreise im Grossen Rat des Kantons Graubünden vom 4. Juni 19727) aufgehoben.
 
-1)
-2)
+6)
+7)
 
 16
 
@@ -737,7 +734,7 @@ BR 170.140
 AGS 1972, 141 und AGS 1995, 3426
 
 170.100
-2 3)
+2 8)
 
 *
 
@@ -751,7 +748,7 @@ Dieses Gesetz tritt unter Vorbehalt des nachstehenden Absatzes 3 am 1. August
 3
 Artikel 71 tritt am 1. Juni 2006 in Kraft.
 
-3)
+8)
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 
@@ -805,6 +802,7 @@ Beschluss
 16.02.2021
 16.02.2021
 16.02.2021
+14.06.2022
 
 18
 
@@ -853,6 +851,7 @@ Inkrafttreten
 01.10.2021
 01.10.2021
 01.10.2021
+01.10.2023
 
 Element
 Erlass
@@ -899,6 +898,7 @@ Art. 3
 Art. 4
 Art. 5
 Anhang 1
+Art. 57 Abs. 1
 
 Änderung
 Erstfassung
@@ -945,6 +945,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 AGS Fundstelle
 2006, 4571
@@ -973,6 +974,7 @@ AGS Fundstelle
 2021-032
 2021-032
 2021-032
+2023-008
 
 170.100
 
@@ -1009,6 +1011,7 @@ Art. 45
 Art. 52 Abs. 1
 Art. 56 Abs. 1
 Art. 56 Abs. 3
+Art. 57 Abs. 1
 Art. 62 Abs. 1
 Art. 62 Abs. 2
 Art. 62 Abs. 3
@@ -1055,6 +1058,7 @@ Beschluss
 31.08.2006
 20.10.2015
 31.08.2006
+14.06.2022
 17.10.2006
 19.10.2011
 19.10.2011
@@ -1101,6 +1105,7 @@ Inkrafttreten
 01.01.2007
 01.01.2017
 01.01.2007
+01.10.2023
 01.05.2007
 01.01.2013
 01.01.2013
@@ -1149,6 +1154,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -1184,6 +1190,7 @@ AGS Fundstelle
 2006, 3309
 2016-001
 2006, 3309
+2023-008
 2021-013
 2021-013
 2015-005
