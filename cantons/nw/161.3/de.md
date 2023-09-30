@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "161.3"
 title: "Gesetz über die Entschädigung der Behörden"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/161.3/versions/638/show_as_json"
+version: "2023-10-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/161.3/versions/1185/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Entschädigung der Behörden \*
 
 (Entschädigungsgesetz, EntschG)
 
-vom 17.12.2008 (Stand 01.07.2018)
+vom 17.12.2008 (Stand 01.10.2023)
 
 Der Landrat von Nidwalden,
 
@@ -185,7 +185,7 @@ beschliesst:
 - 1. Ober- und Verwaltungsgerichtspräsidium:
 - 2. geschäftsleitendes Kantonsgerichtspräsidium:
 - 3. Kantonsgerichtspräsidium:
-- 4. Ober- und Verwaltungsgerichtsvizepräsidium:
+- 4. \* Ober- und Verwaltungsgerichtsvizepräsidium:
 
 <sup>2</sup> Das Anfangsgehalt wird durch das Landratsbüro festgelegt; hierauf wird das Gehalt bis zur Erreichung des Maximums jeweils auf Beginn des Kalenderjahres um ein Prozent erhöht. Beim Amtsantritt nach dem 1. Juli erfolgt die erste Erhöhung auf den Beginn des übernächsten Kalenderjahres.
 
@@ -308,7 +308,7 @@ beschliesst:
 
 ###### Art. 38 Auszahlung
 
-<sup>1</sup> Die Entschädigungen gemäss Art. 32–37 werden in der Regel im Dezember ausbezahlt.
+<sup>1</sup> Die Entschädigungen gemäss Art. 32–37 werden halbjährlich ausbezahlt. \*
 
 ###### Art. 39 Überprüfung und Anpassung der Entschädigungen
 
@@ -401,6 +401,8 @@ A 2008, 2533; A 2009, 355
 | 22.11.2017 | 01.07.2018 | Art. 34a | eingefügt | A 2017, 2068; A 2018, 584 |
 | 22.11.2017 | 01.07.2018 | Art. 42a | eingefügt | A 2017, 2068; A 2018, 584 |
 | 22.11.2017 | 01.07.2018 | Art. 42b | eingefügt | A 2017, 2068; A 2018, 584 |
+| 28.06.2023 | 01.10.2023 | Art. 23 Abs. 1, 4. | geändert | 2023-033 |
+| 28.06.2023 | 01.10.2023 | Art. 38 Abs. 1 | geändert | 2023-033 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -418,6 +420,7 @@ A 2008, 2533; A 2009, 355
 | Art. 21 | 22.11.2017 | 01.07.2018 | aufgehoben | A 2017, 2068; A 2018, 584 |
 | Art. 22 Abs. 2 | 25.09.2013 | 01.01.2014 | geändert | A 2013, 1582; A 2014, 9 |
 | Art. 23 | 23.11.2016 | 01.08.2017 | totalrevidiert | A 2016, 1986; A 2017, 1000 |
+| Art. 23 Abs. 1, 4. | 28.06.2023 | 01.10.2023 | geändert | 2023-033 |
 | Art. 24 | 23.11.2016 | 01.08.2017 | totalrevidiert | A 2016, 1986; A 2017, 1000 |
 | Art. 25 | 23.11.2016 | 01.08.2017 | totalrevidiert | A 2016, 1986; A 2017, 1000 |
 | Art. 26 Abs. 3 | 23.11.2016 | 01.08.2017 | geändert | A 2016, 1986; A 2017, 1000 |
@@ -435,6 +438,7 @@ A 2008, 2533; A 2009, 355
 | Art. 34a | 22.11.2017 | 01.07.2018 | eingefügt | A 2017, 2068; A 2018, 584 |
 | Art. 35 Abs. 1 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
 | Art. 36 Abs. 1 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
+| Art. 38 Abs. 1 | 28.06.2023 | 01.10.2023 | geändert | 2023-033 |
 | Art. 41 | 23.11.2016 | 01.08.2017 | totalrevidiert | A 2016, 1986; A 2017, 1000 |
 | Art. 42a | 22.11.2017 | 01.07.2018 | eingefügt | A 2017, 2068; A 2018, 584 |
 | Art. 42b | 22.11.2017 | 01.07.2018 | eingefügt | A 2017, 2068; A 2018, 584 |
