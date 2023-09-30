@@ -4,8 +4,8 @@ sr: "412.101.221.84"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/658"
 title: "Ordinanza della SEFRI del 23 agosto 2012 sulla formazione professionale di base Autista di veicoli pesanti con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/658/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2012-658-20210501-it-xml-2.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/658/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2012-658-20231001-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Autista di veicoli pesanti <br>con attestato federale di capacità (AFC)
 
-del 23 agosto 2012 (Stato 1° maggio 2021) (Stato 1° maggio 2021)
+del 23 agosto 2012 (Stato 1° ottobre 2023)
 
 | 73304 | Autista di veicoli pesanti AFC Strassentransportfachfrau EFZ/ Strassentransportfachmann EFZ Conductrice de véhicules lourd CFC/ Conducteur de véhicules lourds CFC |
 |---|---|
@@ -22,7 +22,7 @@ La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
 visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
-ordina:*[^4]*
+ordina:[^4]
 
 # Sezione 1: Oggetto e durata
 
@@ -159,7 +159,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 <sup>2</sup> *...*[^7]
 
-<sup>3</sup> Le lezioni di guida si svolgono conformemente all’articolo 15 della legge del 19 dicembre 1958[^8] sulla circolazione stradale e all’articolo 150 capoverso 6 dell’ordinanza del 27 ottobre 1976[^9] sull’ammissione alla circolazione (OAC).[^10]
+<sup>3</sup> Le lezioni di guida si svolgono conformemente all’articolo 15 della legge del 19 dicembre 1958[^8] sulla circolazione stradale e agli articoli 6 capoversi 2 e 2<sup>ter</sup> nonché 17 capoverso 5 lettera c dell’ordinanza del 27 ottobre 1976[^9] sull’ammissione alla circolazione.[^10]
 
 <sup>4</sup> I costi per le lezioni di guida e per il primo esame di guida di ogni categoria sono a carico dell’azienda di tirocinio.
 
@@ -350,7 +350,7 @@ Sono abrogati:
 [^7]: Abrogato dal n. I dell’O della SEFRI del 26 mar. 2021, con effetto dal 1° mag. 2021 (RU 2021 179).
 [^8]: RS 741.01
 [^9]: RS 741.51
-[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 26 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 179).
+[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 10 ago. 2023, in vigore dal 1° ott. 2023 (RU 2023 471).
 [^11]: RS 741.621
 [^12]: RS 0.741.621
 [^13]: RS 412.101.241
