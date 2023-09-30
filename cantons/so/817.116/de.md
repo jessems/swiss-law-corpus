@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "817.116"
 title: "Verordnung über die Spitalliste"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/817.116/versions/4866/show_as_json"
+version: "2023-10-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/817.116/versions/5397/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16445"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Spitalliste
 
 (SpiVO)
 
-Vom 27.09.2011 (Stand 01.01.2020)
+Vom 27.09.2011 (Stand 01.10.2023)
 
 Der Regierungsrat von Solothurn
 
@@ -146,8 +146,10 @@ beschliesst:
 
 - a) angemessene Partizipation an der Digitalisierung;
 - b) inner- und interkantonale Kooperationen mit anderen Spitälern und weiteren Leistungserbringern sowie mit Krankenversicherern und Gemeinwesen;
-- c) Implementierung von vor- und nachgelagerten Versorgungspartnern (integrierte Versorgungsmodelle);
-- d) Ausschluss von direkt fallzahlenabhängigen Bonuszahlungen.
+- c)\* Implementierung von vor- und nachgelagerten Versorgungspartnern (integrierte Versorgungsmodelle).
+- d)\* …
+
+<sup>1<sup>bis</sup></sup> Sie können zudem mit den in Artikel 58*f* der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^5] aufgeführten Auflagen verbunden werden.\*
 
 <sup>2</sup> Leistungsaufträge sowie Leistungsvereinbarungen können von den Spitälern und Geburtshäusern, nach schriftlicher Ankündigung, unter Einhaltung einer sechsmonatigen Kündigungsfrist jeweils auf das Jahresende gekündigt werden.
 
@@ -231,6 +233,9 @@ GS 2011, 47
 | 30.04.2019 | 01.09.2019 | § 13 Abs. 1 | geändert | GS 2019, 8 |
 | 30.04.2019 | 01.09.2019 | § 13 Abs. 2 | geändert | GS 2019, 8 |
 | 24.09.2019 | 01.01.2020 | § 9<sup>bis</sup> Abs. 2 | geändert | GS 2019, 36 |
+| 06.06.2023 | 01.10.2023 | § 12<sup>bis</sup> Abs. 1, c) | geändert | GS 2023, 20 |
+| 06.06.2023 | 01.10.2023 | § 12<sup>bis</sup> Abs. 1, d) | aufgehoben | GS 2023, 20 |
+| 06.06.2023 | 01.10.2023 | § 12<sup>bis</sup> Abs. 1<sup>bis</sup> | eingefügt | GS 2023, 20 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -287,6 +292,9 @@ GS 2011, 47
 | § 12 Abs. 1, c) | 30.04.2019 | 01.09.2019 | geändert | GS 2019, 8 |
 | § 12 Abs. 2 | 30.04.2019 | 01.09.2019 | geändert | GS 2019, 8 |
 | § 12<sup>bis</sup> | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
+| § 12<sup>bis</sup> Abs. 1, c) | 06.06.2023 | 01.10.2023 | geändert | GS 2023, 20 |
+| § 12<sup>bis</sup> Abs. 1, d) | 06.06.2023 | 01.10.2023 | aufgehoben | GS 2023, 20 |
+| § 12<sup>bis</sup> Abs. 1<sup>bis</sup> | 06.06.2023 | 01.10.2023 | eingefügt | GS 2023, 20 |
 | § 13 Abs. 1 | 30.04.2019 | 01.09.2019 | geändert | GS 2019, 8 |
 | § 13 Abs. 2 | 30.04.2019 | 01.09.2019 | geändert | GS 2019, 8 |
 
@@ -294,3 +302,4 @@ GS 2011, 47
 [^2]: BGS 817.11.
 [^3]: BGS 817.11.
 [^4]: BGS 126.3.
+[^5]: SR 832.102.
