@@ -3,18 +3,17 @@ jurisdiction: "TI"
 number: "853.110"
 title: "Regolamento della legge di applicazione della legge federale sull’assicurazione malattie"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211325/it"
+version: "2023-10-01"
+source: "https://www.lexfind.ch/tolv/232437/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20948"
 format: "pdf"
 ---
 
 853.110
-
 Regolamento
 della legge di applicazione della legge federale sull’assicurazione malattie
 (RLCAMal)1
-(del 29 maggio 2012)
+del 29 maggio 2012 (stato 1° ottobre 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge di applicazione della legge federale sull’assicurazione malattie del 26 giugno 1997
@@ -63,6 +62,7 @@ a) l’avvenuta iscrizione di ogni persona soggetta all’obbligo d’assicurazi
 b) le avvenute dimissioni di ogni persona soggetta all’obbligo d’assicurazione.
 2Le notifiche di cui alle lett. a) e b) del capoverso 1 avvengono tramite il modulo allestito dalla Cassa
 cantonale di compensazione AVS/AI/IPG.
+
 1
 2
 
@@ -71,7 +71,6 @@ Ingresso modificato dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
 1
 
 853.110
-
 D. Doveri dei datori di lavoro
 (art. 16-17 LCAMal)
 Art. 6
@@ -481,11 +480,11 @@ prestazioni.
 Capitolo quarto
 Intervento sociale
 A. Attività preventiva dei Comuni
-(art. 22n cpv. 1 LCAMal)
+(art. 22n LCAMal)
+I. Assicurati morosi ed escussi25
 1I Comuni svolgono attività preventiva nei confronti degli assicurati che non pagano i
 Art. 37
 premi dell’assicurazione obbligatoria delle cure medico-sanitarie e per questo escussi.
-I. Assicurati morosi ed escussi
 2A questo scopo essi convocano gli assicurati morosi ed escussi e verificano la loro situazione
 economica.
 II. Assicurati morosi ed escussi beneficiari di AFI/API
@@ -495,21 +494,32 @@ morosi ed escussi beneficiari di assegni familiari integrativi e di prima infanz
 2Essi convocano l’assicurato interessato e, verificato il motivo del mancato pagamento dei crediti
 relativi all’assicurazione obbligatoria delle cure medico-sanitarie, comunicano alla Cassa cantonale
 di compensazione AVS/AI/IPG l’esito della valutazione.
+III. Convocazione, comminatoria penale e segnalazione
+Art. 38a26 1I Comuni inviano un richiamo scritto assortito della comminatoria dell'azione penale
+giusta l'art. 292 del codice penale svizzero del 21 dicembre 1937 nei confronti degli assicurati morosi
+25
+26
+
+8
+
+Nota marginale modificata dal R 23.8.2023; in vigore dal 1.10.2023 - BU 2023, 280.
+Art. introdotto dal R 23.8.2023; in vigore dal 1.10.2023 - BU 2023, 280.
+
+853.110
+ed escussi che non si sono presentati alla prima convocazione o non hanno fornito le informazioni
+richieste.
+2I Comuni segnalano immediatamente all'autorità penale gli assicurati che non danno seguito al
+richiamo e ne informano la Cassa cantonale di compensazione AVS/AI/IPG.
 B. Valutazione dei Comuni
 (art. 22g cpv. 2 LCAMal)
 I. Modalità
 (art. 22n cpv. 1 LCAMal)
-
-8
-
-853.110
 1I Comuni trasmettono alla Cassa cantonale di compensazione AVS/AI/IPG l’esito
 Art. 39
 dell’accertamento della situazione economica relativa agli assicurati morosi ed escussi. Un modulo,
 che riassume i redditi, la sostanza e le spese considerate, funge da supporto.
 2Su richiesta della Cassa cantonale di compensazione AVS/AI/IPG o spontaneamente, i Comuni
 valutano nuovamente la situazione economica degli assicurati segnalati.
-
 II. Criteri
 1. In generale
 1La valutazione tiene conto dei parametri di calcolo contenuti nell’apposito modulo che
@@ -568,6 +578,10 @@ dell’assicurato interessato al suo Comune da parte della Cassa cantonale di co
 AVS/AI/IPG.
 2Il Comune preavvisa la sospensione, se l’assicurato moroso non si presenta o non fornisce la
 documentazione richiesta nei tempi indicati.
+
+9
+
+853.110
 D. Indennizzo
 (art. 22p LCAMal)
 Art. 45
@@ -576,10 +590,6 @@ di compensazione AVS/AI/IPG, per unità di riferimento o debitore dei premi dell
 obbligatoria delle cure medico-sanitarie, è definito tramite decreto esecutivo.
 Capitolo quinto
 Disposizioni transitorie
-
-9
-
-853.110
 A. Termine adeguato
 (art. 22g cpv. 3 e 22n cpv. 3 LCAMal)
 Art. 46
@@ -594,11 +604,11 @@ Art. 48
 Richiamato l’art. 84 LCAMal, dall’anno 2013 il limite di reddito disponibile di riferimento
 per la determinazione dell’importo normativo massimo di riduzione di premio si estende fino al limite
 di fabbisogno minimo, senza computo della pigione, ai sensi della Laps.
-TITOLO IVa25
+TITOLO IVa27
 Ospedalizzazioni nel Cantone
-Istituti acuti ai sensi dell’art. 39 cpv. 1 LAMal26
+Istituti acuti ai sensi dell’art. 39 cpv. 1 LAMal28
 Determinazione dei volumi di attività
-27
+29
 Art. 48a Lo Stato e gli Istituti acuti (di seguito Istituti), ai fini della determinazione dei volumi di
 attività da finanziare con contributo globale, considerano in particolare i seguenti elementi:
 a) evoluzione storica dei pazienti e dell’attività misurata in termini di caseload o di giornate di cura
@@ -610,44 +620,50 @@ di prestazioni limitati, sulla base delle comunicazioni ufficiali di SwissDRG;
 d) modifiche dei mandati attribuiti richieste dall’Autorità cantonale o imposte da disposizioni
 federali (medicina altamente specializzata).
 Adeguamenti del contributo globale
-Art. 48b28 1Il contributo globale rimane fisso entro una soglia del +/-3% di variazione dell’attività a
+Art. 48b30 1Il contributo globale rimane fisso entro una soglia del +/-3% di variazione dell’attività a
 consuntivo.
 2L’attività a consuntivo è verificata dall’Unità statistiche sanitarie del Dipartimento della sanità e della
 socialità, sulla base delle codifiche inviate ogni anno all’Ufficio federale di statistica, conformemente
 all’art. 48g.
 3Variazioni oltre la soglia sono remunerate a costi variabili.
 Determinazione dei costi variabili
-Art. 48c29 I costi variabili rappresentano una percentuale dei costi totali di ogni Istituto e si
+Art. 48c31 I costi variabili rappresentano una percentuale dei costi totali di ogni Istituto e si
 riferiscono alle seguenti categorie di costo riprese dal piano contabile REKOLE:
 a) gruppi 30-39 Costi del personale: per il settore somatico-acuto si considera la variazione del
 costo totale degli ultimi due consuntivi; per la psichiatria e la riabilitazione si considerano il 75%
 del costo del personale curante e il 25% del costo del personale terapeutico del consuntivo
 dell’anno del contributo;
-b) gruppo 38 Onorari medici;
-c) gruppo 40 Fabbisogno medico;
-d) gruppo 41 Prodotti alimentari;
-e) gruppo 42 Economia domestica;
-f) gruppo 48 Altre prestazioni ai pazienti.
-Ammontare dell’adeguamento
-
 Titolo introdotto dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 382.
 Sottotitolo modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-27 Art. modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76; precedente modifica: BU 2016,
+29 Art. modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76; precedente modifica: BU 2016,
 382.
-28 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-29 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-25
-26
+30 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+31 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+27
+28
 
 10
 
 853.110
-Art. 48d30 1La percentuale di costi variabili determinata secondo i parametri dell’art. 48c è applicata
+b)
+c)
+d)
+e)
+f)
+
+gruppo 38 Onorari medici;
+gruppo 40 Fabbisogno medico;
+gruppo 41 Prodotti alimentari;
+gruppo 42 Economia domestica;
+gruppo 48 Altre prestazioni ai pazienti.
+
+Ammontare dell’adeguamento
+Art. 48d32 1La percentuale di costi variabili determinata secondo i parametri dell’art. 48c è applicata
 alla quota parte di tariffa a carico dello Stato (tariffa degressiva).
 2L’adeguamento a costi variabili risulta dalla moltiplica della tariffa degressiva per la variazione di
 attività oltre la soglia ai sensi dell’art. 48b.
 Adeguamenti del contributo globale per fattori straordinari e imprevedibili
-Art. 48e31 Il contributo globale può essere adeguato, con modalità da concordare di volta in volta
+Art. 48e33 Il contributo globale può essere adeguato, con modalità da concordare di volta in volta
 per:
 a) eventi eccezionali (epidemie, catastrofi, ecc.);
 b) attribuzione di compiti non previsti dalla legislazione in vigore o a seguito di modifiche dei
@@ -656,7 +672,7 @@ c) modifiche legislative federali o cantonali comportanti segnatamente una diver
 finanziamento tra lo Stato e le assicurazioni sociali, come pure accordi intercantonali sulle
 ospedalizzazioni fuori Cantone.
 Obbligo informativo
-Art. 48f32 1Gli Istituti sono tenuti a fornire all’Area di gestione sanitaria del Dipartimento della sanità
+Art. 48f34 1Gli Istituti sono tenuti a fornire all’Area di gestione sanitaria del Dipartimento della sanità
 e della socialità, entro il 30 aprile di ogni anno:
 –
 il formulario ITAR-K completo di tutti i suoi fogli;
@@ -683,34 +699,33 @@ il rapporto di attività (se esistente);
 la dichiarazione di completezza.
 2Resta riservato l’art. 66n LCAMal.
 Statistiche
-Art. 48g33 1Gli Istituti sono tenuti a fornire all’Unità statistiche sanitarie del Dipartimento della sanità
+Art. 48g35 1Gli Istituti sono tenuti a fornire all’Unità statistiche sanitarie del Dipartimento della sanità
 e della socialità (USS) i dati statistici richiesti dall’Ufficio federale di statistica in ossequio alle
 disposizioni LAMal.
 2L’USS può richiedere eventuali statistiche supplementari connesse al controllo dei mandati di
 prestazione.
 Risultato d’esercizio dell’attività finanziata con contributo globale
-Art. 48h34 1Gli Istituti predispongono la propria contabilità al fine di determinare il risultato
+Art. 48h36 1Gli Istituti predispongono la propria contabilità al fine di determinare il risultato
 d’esercizio dell’attività finanziata con contributo globale, conformemente alle disposizioni federali in
 materia.
 2Gli Istituti presentano il risultato di cui al capoverso 1 certificato dall’Ufficio di revisione o
 autocertificato dalla Direzione.
-TITOLO IVb35
-Ospedalizzazioni fuori Cantone
-Verifica dei requisiti e competenza decisionale
 
 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-32 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-33 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
 34 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-35 Titolo introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-30
-31
+35 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+36 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+32
+33
 
 11
 
 853.110
-Art. 48i36 1L’Area di gestione sanitaria è l’istanza deputata alla verifica dei requisiti formali per
+TITOLO IVb37
+Ospedalizzazioni fuori Cantone
+Verifica dei requisiti e competenza decisionale
+Art. 48i38 1L’Area di gestione sanitaria è l’istanza deputata alla verifica dei requisiti formali per
 l’ottenimento della garanzia finanziaria per un ricovero ospedaliero fuori Cantone (domicilio del
 paziente, status dell’istituto di destinazione, tariffe richieste).
 2L’Ufficio del Medico cantonale è l’istanza deputata alla verifica dei requisiti che determinano la
@@ -718,11 +733,11 @@ tipologia di finanziamento da parte del Cantone (integrale per motivi medici o p
 cui la prestazione richiesta sia disponibile in uno degli istituti dell’elenco cantonale).
 3Esperite le verifiche di cui ai cpv. 1 e 2, l’Area di gestione sanitaria decide sull’assunzione da parte
 del Cantone dei costi dei ricoveri ospedalieri fuori Cantone.
-TITOLO IVc37
+TITOLO IVc39
 Autorizzazione dei fornitori di prestazioni
 (art. 36 LAMal)
 Competenza
-Art. 48l38 1L’Ufficio di sanità è l’autorità competente a rilasciare l’autorizzazione ad esercitare a
+Art. 48l40 1L’Ufficio di sanità è l’autorità competente a rilasciare l’autorizzazione ad esercitare a
 carico dell’assicurazione obbligatoria delle cure medico-sanitarie (di seguito AOMS).
 2Esso può delegare ad altri organi amministrativi e a ordini e associazioni professionali (in tal caso
 considerati ausiliari dell’Ufficio di sanità) la valutazione di specifici requisiti formali per l’ottenimento
@@ -730,7 +745,7 @@ dell’autorizzazione AOMS; la responsabilità decisionale resta dell’Ufficio 
 3L’Ufficio di sanità può inoltre delegare agli enti di cui al cpv. 2 compiti di vigilanza sui requisiti formali
 per l’ottenimento dell’autorizzazione AOMS.
 Procedura
-Art. 48m39 1Il fornitore di prestazioni che vuole esercitare a carico dell’AOMS deve presentare istanza
+Art. 48m41 1Il fornitore di prestazioni che vuole esercitare a carico dell’AOMS deve presentare istanza
 d’autorizzazione al competente ufficio corredata di tutta la necessaria documentazione.
 2Dopo le necessarie verifiche l’Ufficio di sanità decide sull’autorizzazione; esso ha la facoltà di
 rilasciare delle autorizzazioni limitate nel tempo.
@@ -738,36 +753,37 @@ rilasciare delle autorizzazioni limitate nel tempo.
 provvede a revocare l’autorizzazione ad esercitare a carico dell’AOMS.
 Vigilanza
 (art. 38 LAMal)
-Art. 48n40 L’Ufficio di sanità vigila sui fornitori di prestazioni al beneficio dell’autorizzazione ad
+Art. 48n42 L’Ufficio di sanità vigila sui fornitori di prestazioni al beneficio dell’autorizzazione ad
 esercitare a carico dell’AOMS, al fine di garantire l’osservanza delle condizioni formali e pronuncia
 se del caso le necessarie misure.
 Tasse
-Art. 48o41 1Per l’istruzione delle pratiche amministrative, come pure per i compiti speciali di visita,
+Art. 48o43 1Per l’istruzione delle pratiche amministrative, come pure per i compiti speciali di visita,
 di controllo, di ispezione e di consulenza sono percepite tasse e spese fino a un massimo di 2'000
 franchi.
 2Per le decisioni d’autorizzazione, di rifiuto o di revoca ad esercitare a carico dell’AOMS, sono prelevate
 delle tasse da 300 a 2'000 franchi.
 Rimedi di diritto
-Art. 48p42 Contro le decisioni dell’Ufficio di sanità e del Dipartimento della sanità e della socialità è
+Art. 48p44 Contro le decisioni dell’Ufficio di sanità e del Dipartimento della sanità e della socialità è
 dato ricorso al Consiglio di Stato, le cui decisioni sono impugnabili dinnanzi al Tribunale cantonale
 amministrativo. Il ricorso non ha effetto sospensivo.
-TITOLO V
-Approvazione delle convenzioni tariffali
-Convenzioni tariffali
 
+Titolo introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-Titolo introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
-38 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
-39 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
+39 Titolo introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
 40 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
 41 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
 42 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
-36
+43 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
+44 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
 37
+38
 
 12
 
 853.110
+TITOLO V
+Approvazione delle convenzioni tariffali
+Convenzioni tariffali
 Art. 49
 Ai fini dell’approvazione delle convenzioni e della relativa pubblicazione degli atti, le parti
 presentano la seguente documentazione:
@@ -776,10 +792,10 @@ b) il testo della convenzione e degli eventuali allegati, in formato elettronico
 TITOLO VI
 Disposizione abrogativa e finale
 A. Abrogazione
-1Il Regolamento della legge di applicazione della legge federale sull’assicurazione
+1Il regolamento della legge di applicazione della legge federale sull’assicurazione
 Art. 50
 malattie (LCAMal), del 5 aprile 2011, è abrogato.
-2Rimangono applicabili43:
+2Rimangono applicabili45:
 a) l’articolo 21 relativo all’importo minimo della riduzione di premio per l’anno 2012;
 b) gli articoli 33 cpv. 2 secondo trattino e 35 cpv. 1 lett. b. per le domande presentate prima del 1°
 gennaio 2012 e per le garanzie rilasciate su domande presentate entro il 31 dicembre 2011
@@ -797,35 +813,34 @@ applicazione della legge federale sull’assicurazione malattie (LCAMal), del 13
 1) gli articoli 58 e 59 per i crediti scoperti maturati dall’assicuratore prima del 1° gennaio 2006;
 2) gli articoli 8–38 per determinare il diritto alla riduzione dei premi per l’anno 2011 e per gli
 anni precedenti.
-Art. 50a44 Il decreto esecutivo che designa l’istanza deputata a verificare se sono adempiuti i
+Art. 50a46 Il decreto esecutivo che designa l’istanza deputata a verificare se sono adempiuti i
 requisiti per l’assunzione da parte del Cantone dei costi di cui all’art. 41 cpv. 3 LAMal del 10
 dicembre 2002, è abrogato.
 B. Entrata in vigore
 Art. 51
 Il presente regolamento è pubblicato nel Bollettino Ufficiale delle leggi e degli atti
-esecutivi ed entra in vigore immediatamente,45 tranne gli articoli 21 e 48 che entreranno in vigore il
+esecutivi ed entra in vigore immediatamente,47 tranne gli articoli 21 e 48 che entreranno in vigore il
 1° gennaio 2013.
 Pubblicato nel BU 2012, 206.
 DISPOSIZIONI PREVIGENTI
 
 Regolamento
-della legge di applicazione della legge federale
-sull’assicurazione malattie (LCAMal)
+della legge di applicazione della legge federale sull’assicurazione malattie
+(LCAMal)
 (del 5 aprile 2011)
-
-B. Pagamento in generale
-I. Importo minimo della riduzione di premio
-(art. 39 LCAMal)
 
 Gli articoli seguenti sono riportati alla fine del regolamento.
 Art. introdotto dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 382.
-45 Entrata in vigore: 1° giugno 2012 - BU 2012, 206.
-43
-44
+47 Entrata in vigore: 1° giugno 2012 - BU 2012, 206.
+45
+46
 
 13
 
 853.110
+B. Pagamento in generale
+I. Importo minimo della riduzione di premio
+(art. 39 LCAMal)
 Art. 21
 L’importo minimo al di sotto del quale il versamento della riduzione dei premi decade è
 di 12.– franchi all’anno per ogni singolo assicurato.
@@ -884,17 +899,17 @@ solidali, tali attestati devono essere ceduti al Cantone.
 3Se nel quadro della procedura esecutiva l’assicuratore:
 a) realizza delle entrate: esso restituisce immediatamente alla Cassa cantonale di compensazione
 AVS/AI/IPG quanto da essa anticipato a titolo di crediti scoperti;
-b) ottiene un attestato di carenza di beni per il periodo durante il quale il Cantone ha assunto i
-crediti scoperti: cede questo titolo di credito alla Cassa cantonale di compensazione
-AVS/AI/IPG, nella forma originale.
-Ciò vale anche nel caso di procedure contro i debitori solidali.
 
 14
 
 853.110
-4L’assicuratore
+b)
 
-fornisce immediatamente, e in ogni momento, alla Cassa cantonale di
+ottiene un attestato di carenza di beni per il periodo durante il quale il Cantone ha assunto i
+crediti scoperti: cede questo titolo di credito alla Cassa cantonale di compensazione
+AVS/AI/IPG, nella forma originale.
+Ciò vale anche nel caso di procedure contro i debitori solidali.
+4L’assicuratore fornisce immediatamente, e in ogni momento, alla Cassa cantonale di
 compensazione AVS/AI/IPG, previa richiesta:
 a) lo stato esatto dei crediti scoperti maturati fino a quel periodo da un assicurato in mora;
 b) ogni altra informazione relativa allo stato dei pagamenti, o dei crediti scoperti, concernenti
@@ -950,15 +965,15 @@ carenza di beni rilasciato al paziente.
 due attestati di carenza di beni in un periodo di 24 mesi precedenti le richieste. In questo caso il
 fornitore di prestazioni deve allegare alla richiesta di pagamento la copia della dichiarazione di
 insolvenza rilasciata dall’Ufficio di esecuzione e falllimenti.
+
+15
+
+853.110
 E. Pagamenti del Cantone
 Art. 48
 I pagamenti verso i fornitori di prestazioni ammessi si limitano ai costi delle cure di prima
 necessità prestate, ma non comprendono le spese di incasso o, in particolare, le spese esecutive
 di cui agli art. 43 cpv. 3 lett. b) e 47 cpv. 2 e cpv. 3.
-15
-
-853.110
-
 F. Documentazione
 1I fornitori di prestazioni ammessi devono presentare la medesima documentazione
 Art. 49
@@ -975,17 +990,17 @@ sia per i prodotti prescritti che per la durata temporale del trattamento, allo 
 da motivi di ordine medico, devono essere documentate al momento della richiesta di pagamento
 al Cantone.
 A. Abrogazione
-1Il Regolamento della legge di applicazione della legge federale sull’assicurazione
+1Il regolamento della legge di applicazione della legge federale sull’assicurazione
 Art. 52
 malattie (LCAMal), del 13 novembre 2007, è abrogato.
 2Rimangono applicabili:
 a) gli articoli 58 e 59 per i crediti scoperti maturati dall’assicuratore prima del 1° gennaio 2006;
-b) gli articoli 8 – 38 per determinare il diritto alla riduzione dei premi per l’anno 2011 e per gli anni
+b) gli articoli 8 - 38 per determinare il diritto alla riduzione dei premi per l’anno 2011 e per gli anni
 precedenti.
 
 Regolamento
-della legge di applicazione della legge federale
-sull’assicurazione malattie (LCAMal)
+della legge di applicazione della legge federale sull’assicurazione malattie
+(LCAMal)
 (del 13 novembre 2007)
 
 Capitolo II
@@ -1011,14 +1026,14 @@ A. Norme generali
 1L’istanza di riduzione di premio avviene per mezzo dei moduli ufficiali. Resta riservato
 Art. 10
 l’art. 12.
-2I moduli ufficiali sono recapitati dall’Istituto delle assicurazioni sociali ai potenziali beneficiari della
-riduzione di premio o possono essere ritirati dai singoli richiedenti presso la Cancelleria del Comune
-di residenza.
-3L’istanza dev’essere corredata dei documenti richiesti con il modulo ufficiale.
 16
 
 853.110
+2I moduli ufficiali sono recapitati dall’Istituto delle assicurazioni sociali ai potenziali beneficiari della
 
+riduzione di premio o possono essere ritirati dai singoli richiedenti presso la Cancelleria del Comune
+di residenza.
+3L’istanza dev’essere corredata dei documenti richiesti con il modulo ufficiale.
 B. Termini di presentazione dell’istanza
 1L’Istituto delle assicurazioni sociali stabilisce i termini di presentazione dell’istanza,
 Art. 11
@@ -1074,14 +1089,15 @@ massimo per persone sole ai sensi della legge federale sulle prestazioni complem
 base mensile.
 2Il diritto alla riduzione di premio e l’importo della stessa sono definiti tramite la trasformazione delle
 entrate lorde in reddito determinante a partire dalle tabelle ufficiali di conversione.
+
+17
+
+853.110
 III. persone che al momento dell’istanza hanno un’età non inferiore ai 35 anni
 1Le persone sole con reddito imponibile nullo o totale dei redditi registrati nella
 Art. 18
 tassazione applicabile inferiore a 6’000.-- franchi, sono esentate dallo specificare il nucleo primario
 di riferimento se, al momento dell’istanza, cumulativamente:
-17
-
-853.110
 a) conducono un’esistenza autonoma;
 b) hanno un’età non inferiore a 35 anni, ma non superiore all’età AVS.
 2Il diritto alla riduzione di premio e il calcolo della stessa sono definiti a partire dai dati dell’istante
@@ -1138,12 +1154,12 @@ in ragione del mancato versamento personale degli oneri LAMal. Se così fosse, g
 saranno oggetto di compensazione;
 b) se ci sono degli scoperti presso l’assicuratore attuale. Se così fosse, il versamento diretto
 all’assicurato è momentaneamente sospeso in attesa di chiarimenti.
-Sezione V
-Conteggio degli importi di riduzione di premio
-
 18
 
 853.110
+
+Sezione V
+Conteggio degli importi di riduzione di premio
 A. Acconti agli assicuratori
 Art. 27
 L’istituto delle assicurazioni sociali versa agli assicuratori acconti mensili anticipati
@@ -1202,15 +1218,11 @@ circolazione delle persone o dell’Accordo di emendamento della Convenzione ist
 dell’AELS, non tassate in Svizzera o tassate alla fonte.
 o) diminuzione importante dei valori di sostanza desunti dalla tassazione applicabile, nel caso in
 cui sia comprovato, e giustificato, l’utilizzo della sostanza per necessità primarie proprie. In
-questo caso la riduzione di premio è decisa in considerazione dei parametri di sostanza riportati
-nell’ultima tassazione cresciuta in giudicato al momento dell’istanza.46
-46
-
-Lett. introdotta dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
 19
 
 853.110
-
+questo caso la riduzione di premio è decisa in considerazione dei parametri di sostanza riportati
+nell’ultima tassazione cresciuta in giudicato al momento dell’istanza.48
 B. Norme di controllo
 Art. 32
 L’Istituto delle assicurazioni sociali verifica l’attendibilità delle dichiarazioni dell’assicurato
@@ -1248,7 +1260,7 @@ partner registrati e quella per i figli a carico, in analogia con i disposti del
 Accordi bilaterali CH/CE o della Convenzione istitutiva dell’AELS, si richiamano le disposizioni
 federali specifiche relative al calcolo del reddito determinante.
 G. Rinuncia a sostanza
-Art. 36a47 1In caso di rinuncia a sostanza, per donazione o cessione in usufrutto durante il periodo
+Art. 36a49 1In caso di rinuncia a sostanza, per donazione o cessione in usufrutto durante il periodo
 fiscale di riferimento, sul medesimo sono riportati i valori antecedenti la rinuncia.
 2Tali valori sono riportati anche sui periodi fiscali successivi. L’ammontare è ridotto annualmente di
 10’000.-- franchi.
@@ -1264,27 +1276,29 @@ Art. 38
 retroattivi, il premio può essere versato direttamente all’assicurato.
 2In questo caso fa stato il riferimento per analogia all’art. 26.
 Sezione IV
-Crediti scoperti maturati dall’assicuratore prima del 1° gennaio 2006
-A. Riferimento
-47
+48
+49
 
 20
 
+Lett. introdotta dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
 Art. introdotto dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
 
 853.110
+Crediti scoperti maturati dall’assicuratore prima del 1° gennaio 2006
+A. Riferimento
 Art. 58
 I crediti scoperti maturati prima del 1° gennaio 2006, oppure successivamente ai sensi
 del DL che disciplina le conseguenze del mancato pagamento dei premi e delle partecipazioni
 LAMal, sono assunti giusta i disposti di cui al Regolamento della legge sull’assicurazione
 obbligatoria contro le malattie del 18 maggio 1994, ad eccezione dell’art. 83.
 B. Deroghe al previgente regolamento
-Art. 5948 L’Istituto delle assicurazioni sociali può derogare all’art. 58 se, cumulativamente:
+Art. 5950 L’Istituto delle assicurazioni sociali può derogare all’art. 58 se, cumulativamente:
 a) si tratta di un caso di reintegrazione di cui agli art. 42, 45 e 47;
 b) è comprovata l’impossibilità di un pagamento in proprio da parte dell’assicurato, o per il tramite
 di enti o associazioni specifici, oppure di altre fonti.
 
-48
+50
 
 Art. modificato dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
 21
