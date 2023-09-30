@@ -3,22 +3,22 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/818"
 title: "Abkommen vom 9. September 2021 zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland"
 lang: "de"
-version: "2022-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20220816/de/xml/fedlex-data-admin-ch-eli-cc-2021-818-20220816-de-xml-3.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2021-818-20231001-de-xml-3.xml"
 format: "akn"
 ---
 
 0.831.109.367.2
 
-AS **2021** 818
+AS **2021** 818; BBl **2022** 1180
 
 *Originaltext*
 
 Abkommen <br>zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland
 
-Abgeschlossen am 9. September 2021 <br>Provisorisch angewendet durch Notenaustausch ab 1. November 2021
+Abgeschlossen am 9. September 2021 <br>Von der Bundesversammlung genehmigt am 16. Dezember 2022[^1] <br>Provisorisch angewendet durch Notenaustausch ab 1. November 2021 <br>In Kraft getreten am 1. Oktober 2023[^2]
 
-(Stand am 16. August 2022)
+(Stand am 1. Oktober 2023)
 
 Die Schweizerische Eidgenossenschaft («Schweiz») <br>und <br>das Vereinigte Königreich von Grossbritannien und Nordirland <br>(«Vereinigtes Königreich») (zusammen «die Staaten» und einzeln «der Staat»)
 
@@ -64,7 +64,7 @@ Für die Zwecke dieses Abkommens bezeichnet der Ausdruck:
 - q) «Versicherter» in Bezug auf den Geltungsbereich von Titel III Kapitel 1 und 3, jede Person, die unter Berücksichtigung der Bestimmungen dieses Abkommens die für einen Leistungsanspruch nach den Rechtsvorschriften des gemäss Titel II zuständigen Staates vorgesehenen Voraussetzungen erfüllt;
 - r) «Rechtmässiger Aufenthalt» Wohnort oder Aufenthalt in Übereinstimmung mit den Immigrationsbestimmungen des betreffenden Staates;
 - s) «Rechtsvorschriften» für jeden Staat die Gesetze, Verordnungen und sonstigen Rechtsvorschriften sowie alle anderen Durchführungsvorschriften in Bezug auf den Geltungsbereich dieses Abkommens nach Artikel 6; ausgenommen sind Vertragsbestimmungen, die nicht der Erfüllung einer Versicherungspflicht dienen, die sich aus den unter diesem Buchstaben genannten Rechts- und Verwaltungsvorschriften ergibt, oder die Gegenstand einer Entscheidung der öffentlichen Stellen waren, die sie verbindlich vorschreibt oder deren Anwendungsbereich erweitert, sofern der betreffende Staat eine entsprechende Erklärung abgibt, die dem Gemischten Verwaltungsausschuss mitgeteilt wird;
-- t)[^1] «Verbindungsstelle» eine von einer zuständigen Behörde für einen oder mehrere der in Artikel 6 dieses Abkommens genannte Zweige der sozialen Sicherheit bezeichnete Stelle, die Anfragen und Verwaltungshilfeersuchen für die Zwecke der Durchführung dieses Abkommens beantwortet und die die ihr nach Titel IV des Anhangs 1 zugewiesenen Aufgaben zu erfüllen hat;
+- t)[^3] «Verbindungsstelle» eine von einer zuständigen Behörde für einen oder mehrere der in Artikel 6 dieses Abkommens genannte Zweige der sozialen Sicherheit bezeichnete Stelle, die Anfragen und Verwaltungshilfeersuchen für die Zwecke der Durchführung dieses Abkommens beantwortet und die die ihr nach Titel IV des Anhangs 1 zugewiesenen Aufgaben zu erfüllen hat;
 - u) «Sachleistungen bei Pflegebedürftigkeit» eine Sach- oder Geldleistung, die dazu dient, den Pflegebedürfnissen einer Person Rechnung zu tragen, die aufgrund einer Beeinträchtigung erhebliche Unterstützung benötigt, einschliesslich, aber nicht beschränkt auf Unterstützung durch eine oder mehrere andere Personen, um grundlegende Tätigkeiten des täglichen Lebens über einen längeren Zeitraum auszuüben, um ihre persönliche Autonomie zu unterstützen; dies umfasst auch Leistungen, die einer Person, die diese Unterstützung leistet, zum selben Zweck gewährt werden:
 - v)
   «Familienangehöriger»:
@@ -79,7 +79,7 @@ Für die Zwecke dieses Abkommens bezeichnet der Ausdruck:
 - aa) «Versicherungszeiten» die Beitragszeiten, Beschäftigungszeiten oder Zeiten einer selbstständigen Erwerbstätigkeit, die nach den Rechtsvorschriften, nach denen sie zurückgelegt worden sind oder als zurückgelegt gelten, als Versicherungszeiten bestimmt oder anerkannt sind, sowie alle gleichgestellten Zeiten, soweit sie nach diesen Rechtsvorschriften als den Versicherungszeiten gleichwertig anerkannt sind;
 - bb) «Wohnzeiten» die Zeiten, die nach den Rechtsvorschriften, nach denen sie zurückgelegt worden sind oder als zurückgelegt gelten, als solche bestimmt oder anerkannt sind;
 - cc) «personenbezogene Daten» alle Daten, die eine identifizierte oder identifizierbare natürliche Person betreffen oder sich auf sie beziehen;
-- dd) «Flüchtling» eine Person im Sinne des Artikels 1 des am 28. Juli 1951[^2] in Genf unterzeichneten Abkommens über die Rechtsstellung der Flüchtlinge;
+- dd) «Flüchtling» eine Person im Sinne des Artikels 1 des am 28. Juli 1951[^4] in Genf unterzeichneten Abkommens über die Rechtsstellung der Flüchtlinge;
 - ee) «eingetragener Sitz oder Niederlassung» den satzungsmässigen Sitz oder die Niederlassung, an dem/der die wesentlichen Entscheidungen des Unternehmens getroffen und die Handlungen zu dessen zentraler Verwaltung vorgenommen werden;
 - ff) «Wohnort» (ausser in Artikel 3) den Ort des gewöhnlichen Aufenthalts einer Person;
 - gg) «besondere beitragsunabhängige Geldleistungen» die beitragsunabhängigen Geldleistungen,
@@ -89,7 +89,7 @@ Für die Zwecke dieses Abkommens bezeichnet der Ausdruck:
     - (B) allein dem besonderen Schutz des Behinderten zu dienen, der eng mit dem sozialen Umfeld dieser Person in dem betreffenden Staat verknüpft ist, und
   - (ii) deren Finanzierung ausschliesslich durch obligatorische Steuern zur Deckung der allgemeinen öffentlichen Ausgaben erfolgt und deren Gewährung und Berechnung nicht von Beiträgen hinsichtlich der Leistungsempfänger abhängen. Jedoch sind Leistungen, die zusätzlich zu einer beitragsabhängigen Leistung gewährt werden, nicht allein aus diesem Grund als beitragsabhängige Leistungen zu betrachten;
 - (hh) «Sondersystem für Beamte» jedes System der sozialen Sicherheit, das sich von dem allgemeinen System der sozialen Sicherheit, das auf die Arbeitnehmer des betreffenden Staates anwendbar ist, unterscheidet und das für alle oder bestimmte Gruppen von Beamten unmittelbar gilt;
-- (ii) «Staatenloser» eine Person im Sinne des Artikels 1 des am 28. September 1954[^3] in New York unterzeichneten Abkommens über die Rechtsstellung der Staatenlosen;
+- (ii) «Staatenloser» eine Person im Sinne des Artikels 1 des am 28. September 1954[^5] in New York unterzeichneten Abkommens über die Rechtsstellung der Staatenlosen;
 - (jj) «Aufenthalt» den vorübergehenden Aufenthalt;
 - (kk) «Schweizer Staatsangehöriger» ein Schweizer Bürger gemäss der Bundesverfassung der Schweizerischen Eidgenossenschaft;
 - (ll) «Staatsangehöriger des Vereinigten Königreichs»
@@ -131,7 +131,7 @@ Ungeachtet des Absatzes 3 wendet das Vereinigte Königreich die Bestimmungen die
 
 <sup>(1)</sup> Dieses Abkommen gilt für Personen, die sich rechtmässig in der Schweiz oder im Vereinigten Königreich aufhalten.
 
-<sup>(2)</sup> Absatz 1 dieses Artikels berührt nicht die Ansprüche auf Geldleistungen, die sich auf frühere Zeiten rechtmässigen Aufenthalts von Personen beziehen, die unter Artikel 2 fallen.[^4]
+<sup>(2)</sup> Absatz 1 dieses Artikels berührt nicht die Ansprüche auf Geldleistungen, die sich auf frühere Zeiten rechtmässigen Aufenthalts von Personen beziehen, die unter Artikel 2 fallen.[^6]
 
 ###### Art. 4 Grenzüberschreitende Situationen
 
@@ -195,7 +195,7 @@ Diese Bestimmung gilt nicht in Bezug auf die schweizerischen Rechtsvorschriften 
 - b) die Alters-, Hinterlassenen- und Invalidenversicherung von schweizerischen Staatsangehörigen, die im Dienste der Eidgenossenschaft oder einer Organisation im Sinne des Artikels 1*a* Absatz 1 Buchstabe (c) des Bundesgesetzes über die Alters- und Hinterlassenenversicherung im Ausland tätig sind;
 - c) die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung für Schweizer Angestellte einer Organisation im Sinne des Artikels 1*a* Absatz 4 Buchstabe (b) des Bundesgesetzes über die Alters- und Hinterlassenenversicherung.
 
-###### Art. 9 Gleichbehandlung von Leistungen, Einkünften, Sachverhalten oder Ereignissen[^5]
+###### Art. 9 Gleichbehandlung von Leistungen, Einkünften, Sachverhalten oder Ereignissen[^7]
 
 Sofern in diesem Abkommen nichts anderes bestimmt ist, gewährleisten die Staaten die Anwendung des Grundsatzes der Gleichbehandlung von Leistungen, Einkünften, Sachverhalten oder Ereignissen wie folgt:
 
@@ -223,7 +223,7 @@ Sofern nichts anderes bestimmt ist, wird aufgrund dieses Abkommens ein Anspruch 
 
 # Titel II: Bestimmung des anwendbaren Rechts
 
-###### Art. 13 Allgemeine Regelung[^6]
+###### Art. 13 Allgemeine Regelung[^8]
 
 <sup>(1)</sup> Personen, für die dieses Abkommen gilt, unterliegen den Rechtsvorschriften nur eines Staates. Welche Rechtsvorschriften dies sind, bestimmt sich nach diesem Titel.
 
@@ -512,9 +512,9 @@ Soweit dies in den Rechtsvorschriften des Staates, der die Leistung bei Invalidi
 
 ###### Art. 47 Allgemeine Bestimmungen
 
-<sup>(1)</sup> Wird ein Leistungsantrag gestellt, so stellen die zuständigen Träger die Leistungsansprüche nach den Rechtsvorschriften der Staaten fest, die für die betreffende Person galten, es sei denn, die betreffende Person beantragt ausdrücklich, die Feststellung der nach den Rechtsvorschriften eines oder beider Staaten erworbenen Ansprüche auf Leistungen bei Alter aufzuschieben.[^7]
+<sup>(1)</sup> Wird ein Leistungsantrag gestellt, so stellen die zuständigen Träger die Leistungsansprüche nach den Rechtsvorschriften der Staaten fest, die für die betreffende Person galten, es sei denn, die betreffende Person beantragt ausdrücklich, die Feststellung der nach den Rechtsvorschriften eines oder beider Staaten erworbenen Ansprüche auf Leistungen bei Alter aufzuschieben.[^9]
 
-<sup>(2)</sup> Erfüllt die betreffende Person zu einem bestimmten Zeitpunkt nicht oder nicht mehr die Voraussetzungen für die Leistungsgewährung nach den Rechtsvorschriften der Staaten, die für sie galten, so lassen die Träger, nach deren Rechtsvorschriften die Voraussetzungen erfüllt sind, bei der Berechnung nach Artikel 49 Absatz 1 Buchstabe (a) oder (b) die Zeiten, die nach den Rechtsvorschriften zurückgelegt wurden, deren Voraussetzungen nicht oder nicht mehr erfüllt sind, unberücksichtigt, wenn diese Berücksichtigung zu einem niedrigeren Leistungsbetrag führt.[^8]
+<sup>(2)</sup> Erfüllt die betreffende Person zu einem bestimmten Zeitpunkt nicht oder nicht mehr die Voraussetzungen für die Leistungsgewährung nach den Rechtsvorschriften der Staaten, die für sie galten, so lassen die Träger, nach deren Rechtsvorschriften die Voraussetzungen erfüllt sind, bei der Berechnung nach Artikel 49 Absatz 1 Buchstabe (a) oder (b) die Zeiten, die nach den Rechtsvorschriften zurückgelegt wurden, deren Voraussetzungen nicht oder nicht mehr erfüllt sind, unberücksichtigt, wenn diese Berücksichtigung zu einem niedrigeren Leistungsbetrag führt.[^10]
 
 <sup>(3)</sup> Hat die betreffende Person ausdrücklich beantragt, die Feststellung von Leistungen bei Alter aufzuschieben, so gilt Absatz 2 entsprechend.
 
@@ -805,7 +805,7 @@ Die Anhänge (Anlagen eingeschlossen) sind integrierende Bestandteile dieses Abk
 
 # Titel V: Übergangs- und Schlussbestimmungen
 
-###### Art. 72[^9] Inkrafttreten
+###### Art. 72[^11] Inkrafttreten
 
 Dieses Abkommen tritt am ersten Tag des dritten Monats in Kraft, der auf den Eingang der schriftlichen Notifikation des letzten der beiden Staaten folgt, dass sie alle gesetzlichen und verfassungsrechtlichen Voraussetzungen für das Inkrafttreten dieses Abkommens erfüllen.
 
@@ -848,7 +848,7 @@ Für die Feststellung des Leistungsanspruchs nach diesem Abkommen wird auch Folg
 
 ###### Art. 77 Verhältnis zum Abkommen von 1968
 
-<sup>(1)</sup> Das Abkommen zwischen der Schweiz und dem Vereinigten Königreich von Grossbritannien und Nordirland über Soziale Sicherheit aus dem Jahr 1968[^10] (Abkommen von 1968) gilt weiterhin für die Inseln Man, Jersey, Guernsey, Alderney, Herm und Jethou.
+<sup>(1)</sup> Das Abkommen zwischen der Schweiz und dem Vereinigten Königreich von Grossbritannien und Nordirland über Soziale Sicherheit aus dem Jahr 1968[^12] (Abkommen von 1968) gilt weiterhin für die Inseln Man, Jersey, Guernsey, Alderney, Herm und Jethou.
 
 <sup>(2)</sup> Ab dem Zeitpunkt des Inkrafttretens dieses Abkommens ist das Abkommen von 1968 für England, Schottland, Wales und Nordirland nicht mehr anzuwenden, vorbehaltlich des Absatzes 3.
 
@@ -1793,7 +1793,7 @@ Vereinigtes Königreich
 
 Schweiz
 
-- a) Ergänzungsleistungen (Bundesgesetz vom 6. Oktober 2006[^11] über Ergänzungsleistungen) und gleichartige in kantonalen Rechtsvorschriften vorgesehene Leistungen.
+- a) Ergänzungsleistungen (Bundesgesetz vom 6. Oktober 2006[^13] über Ergänzungsleistungen) und gleichartige in kantonalen Rechtsvorschriften vorgesehene Leistungen.
 - b) Beitragsunabhängige Mischleistungen bei Arbeitslosigkeit nach kantonalen Rechtsvorschriften.
 
 ## Teil 2: Leistungen bei Pflegebedürftigkeit (Artikel 6 Absatz 4 Buchstabe d)
@@ -1810,7 +1810,7 @@ Vereinigtes Königreich
 
 Schweiz
 
-Hilflosenentschädigungen im Rahmen des Bundesgesetzes vom 19. Juni 1959[^12] über die Invalidenversicherung (IVG) und des Bundesgesetzes vom 20. Dezember 1946[^13] über die Alters- und Hinterlassenenversicherung (AHVG) in der geänderten Fassung vom 8. Oktober 1999[^14].
+Hilflosenentschädigungen im Rahmen des Bundesgesetzes vom 19. Juni 1959[^14] über die Invalidenversicherung (IVG) und des Bundesgesetzes vom 20. Dezember 1946[^15] über die Alters- und Hinterlassenenversicherung (AHVG) in der geänderten Fassung vom 8. Oktober 1999[^16].
 
 ## Teil 3: Zahlungen, die mit einem Zweig der sozialen Sicherheit verbunden sind, der in Artikel 6 Absatz 1 aufgeführt ist, und die zur Deckung der Heizkosten bei kaltem Wetter erbracht werden (Artikel 6 Absatz 4 Buchstabe f)
 
@@ -1887,17 +1887,19 @@ Schweiz
 
 Staatsangehörige des Vereinigtes Königreichs haben unter denselben Voraussetzungen wie schweizerische Staatsangehörige Anspruch auf eine schweizerische ausserordentliche Hinterlassenen-, Invaliden- oder Altersrente, die an die Stelle einer Invaliden- oder Hinterlassenenrente tritt, wenn sie unmittelbar vor dem Zeitpunkt, ab dem sie die Rente beantragen, mindestens fünf Jahre lang ununterbrochen in der Schweiz gewohnt haben. Zeiten, in denen die betreffenden Personen von der schweizerischen Alters-, Hinterlassenen- und Invalidenversicherung befreit sind, werden nicht berücksichtigt. Wohnzeiten in der Schweiz gelten nicht als unterbrochen, wenn die Schweiz für höchstens drei Monate pro Kalenderjahr verlassen wird. In Ausnahmefällen kann der Zeitraum von drei Monaten verlängert werden.
 
-[^1]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
-[^2]: SR 0.142.301
-[^3]: SR 0.142.40
-[^4]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
-[^5]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
+[^1]: AS 2024 74
+[^2]: AS 2023 422
+[^3]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
+[^4]: SR 0.142.301
+[^5]: SR 0.142.40
 [^6]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
 [^7]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
 [^8]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
-[^9]: Die Berichtigung vom 21. Febr. 2022 betrifft nur den französischen Text (AS 2022 108).
-[^10]: SR 0.831.109.367.1
-[^11]: SR 831.30
-[^12]: SR 831.20
-[^13]: SR 831.10
-[^14]: AS 2002 701
+[^9]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
+[^10]: Berichtigung vom 16. Aug. 2022 (AS 2022 450).
+[^11]: Die Berichtigung vom 21. Febr. 2022 betrifft nur den französischen Text (AS 2022 108).
+[^12]: SR 0.831.109.367.1
+[^13]: SR 831.30
+[^14]: SR 831.20
+[^15]: SR 831.10
+[^16]: AS 2002 701

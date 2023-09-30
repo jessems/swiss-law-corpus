@@ -3,22 +3,24 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/818"
 title: "Convention du 9 septembre 2021 sur la coordination de la sécurité sociale entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord"
 lang: "fr"
-version: "2022-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20220816/fr/xml/fedlex-data-admin-ch-eli-cc-2021-818-20220816-fr-xml-3.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2021-818-20231001-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.831.109.367.2
 
-RO **2021** 818
+RO **2021** 818; FF **2022** 1180
 
 Traduction
 
 Convention <br>sur la coordination de la sécurité sociale <br>entre la Confédération suisse et <br>le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord
 
-Conclue le 9 septembre 2021<br>Appliquée provisoirement par échange de notes dès le 1<sup>er</sup> novembre 2021
+Conclue le 9 septembre 2021<br>Approuvée par l’Assemblée fédérale le 16 décembre 2022[^1]
 
-(État le 16 août 2022)
+Appliquée provisoirement par échange de notes dès le 1<sup>er</sup> novembre 2021<br>Entrée en vigueur le 1<sup>er</sup> octobre 2023[^2]
+
+(État le 1<sup>er</sup> octobre 2023)
 
 La Confédération suisse («Suisse»)<br>et<br>le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord («Royaume-Uni») (ensemble «les États» et individuellement «l’État»)
 
@@ -64,7 +66,7 @@ Les définitions suivantes sont applicables aux fins de la présente convention:
 - q) «personne assurée» désigne, par rapport aux matières visées aux chapitres 1 et 3 du titre III, toute personne qui satisfait aux conditions requises par la législation de l’État compétent en vertu du titre II pour avoir droit aux prestations, compte tenu des dispositions de la présente convention;
 - r) «résidence légale» désigne la résidence ou le séjour en conformité avec les lois sur l’immigration de l’État concerné;
 - s) «législation» désigne, pour chaque État, les lois, règlements et autres dispositions légales et toutes autres mesures d’application qui concernent les matières auxquelles la présente convention s’applique en vertu de l’art. 6, à l’exclusion des dispositions conventionnelles autres que celles qui servent à la mise en œuvre d’une obligation d’assurance résultant des lois et règlements visés à la présente lettre ou qui ont fait l’objet d’une décision des pouvoirs publics les rendant obligatoires ou étendant leur champ d’application, pour autant que l’État concerné fasse une déclaration en ce sens, notifiée au Comité administratif mixte;
-- t)[^1] «organisme de liaison» désigne toute entité désignée par une autorité compétente, pour une ou plusieurs branches de sécurité sociale visées à l’art. 6 de la présente convention, pour répondre aux demandes de renseignements et d’assistance aux fins de l’application de la présente convention et chargée d’accomplir les tâches qui lui incombent en vertu du titre IV de l’annexe 1;
+- t)[^3] «organisme de liaison» désigne toute entité désignée par une autorité compétente, pour une ou plusieurs branches de sécurité sociale visées à l’art. 6 de la présente convention, pour répondre aux demandes de renseignements et d’assistance aux fins de l’application de la présente convention et chargée d’accomplir les tâches qui lui incombent en vertu du titre IV de l’annexe 1;
 - u) «prestations pour des soins de longue durée» désigne les prestations en nature ou en espèces ayant pour finalité de répondre aux besoins en soins des personnes qui, en raison d’une déficience, nécessitent une assistance considérable, y compris, mais pas exclusivement, une assistance donnée par une ou plusieurs autres personnes pour accomplir les activités essentielles de la vie quotidienne pendant une période prolongée pour favoriser leur autonomie personnelle; ces termes recouvrent les prestations octroyées aux mêmes fins à une personne qui fournit cette assistance;
 - v)
   «membre de la famille» désigne:
@@ -79,7 +81,7 @@ Les définitions suivantes sont applicables aux fins de la présente convention:
 - aa) «période d’assurance» désigne les périodes de cotisation, d’emploi ou d’activité non salariée telles qu’elles sont définies ou admises comme périodes d’assurance par la législation sous laquelle elles ont été accomplies ou sont considérées comme accomplies, ainsi que toutes les périodes assimilées dans la mesure où elles sont reconnues par cette législation comme équivalant aux périodes d’assurance;
 - bb) «période de résidence» désigne les périodes définies ou admises comme telles par la législation sous laquelle elles ont été accomplies ou sont considérées comme accomplies;
 - cc) «données personnelles» désigne toute donnée concernant ou se rapportant à une personne physique identifiée ou identifiable;
-- dd) «réfugié» désigne une personne au sens de l’art. 1<sup>er</sup> de la convention relative au statut des réfugiés, signée à Genève le 28 juillet 1951[^2];
+- dd) «réfugié» désigne une personne au sens de l’art. 1<sup>er</sup> de la convention relative au statut des réfugiés, signée à Genève le 28 juillet 1951[^4];
 - ee) «siège social ou siège d’exploitation» désigne le lieu où sont adoptées les décisions essentielles de l’entreprise et où sont exercées les fonctions d’administration centrale de celle-ci;
 - ff) «résidence» (sauf à l’art. 3) désigne le lieu où une personne réside habituellement;
 - gg)
@@ -89,7 +91,7 @@ Les définitions suivantes sont applicables aux fins de la présente convention:
   - (B) soit uniquement à assurer la protection spécifique des personnes handicapées, en étant étroitement liées à l’environnement social de ces personnes dans l’État concerné, et
   - ii) qui sont financées exclusivement par des contributions fiscales obligatoires destinées à couvrir des dépenses publiques générales et dont les conditions d’attribution et modalités de calcul ne sont pas fonction d’une quelconque contribution pour ce qui concerne leurs bénéficiaires. Les prestations versées à titre de complément d’une prestation contributive ne sont toutefois pas considérées, pour ce seul motif, comme des prestations contributives;
 - hh) «régime spécial destiné aux fonctionnaires» désigne tout régime de sécurité sociale qui diffère du régime général applicable aux personnes salariées dans l’État concerné et auquel sont directement soumis tous les fonctionnaires ou certaines catégories de la fonction publique;
-- ii) «apatride» désigne une personne au sens de l’art. 1<sup>er</sup> de la convention relative au statut des apatrides, signée à New York le 28 septembre 1954[^3].
+- ii) «apatride» désigne une personne au sens de l’art. 1<sup>er</sup> de la convention relative au statut des apatrides, signée à New York le 28 septembre 1954[^5].
 - jj) «séjour» désigne le séjour temporaire;
 - kk) «ressortissant suisse» désigne un citoyen suisse au sens de la Constitution fédérale de la Confédération suisse;
 - ll)
@@ -104,35 +106,35 @@ Les définitions suivantes sont applicables aux fins de la présente convention:
 
 Telle qu’elle est appliquée par la Suisse, la présente convention s’applique:
 
-- a) aux ressortissants du Royaume-Uni, aux ressortissants suisses, aux ressortissants d’un État membre de l’Union européenne, aux apatrides et aux réfugiés, qui sont ou ont été soumis à la législation de l’un ou l’autre des États ou des deux; et
+- a) aux ressortissants du Royaume-Uni, aux ressortissants suisses, aux ressortissants d’un État membre de l’Union européenne, aux apatrides et aux réfugiés, qui sont ou ont été soumis à la législation de l’un ou l’autre des États ou des deux, et
 - b) aux membres de la famille et aux survivants des personnes visées à la let. a).
 
 <sup>(2)</sup>
 
 Nonobstant le par. 1, la Suisse applique les dispositions de la présente convention, dans la mesure où elles concernent la détermination de la législation applicable aux fins du titre II:
 
-- a) aux personnes qui sont ou ont été soumises à la législation de l’un ou l’autre des États ou des deux; et
+- a) aux personnes qui sont ou ont été soumises à la législation de l’un ou l’autre des États ou des deux, et
 - b) aux membres de la famille et aux survivants des personnes visées à la let. a).
 
 <sup>(3)</sup>
 
 Telle qu’elle est appliquée par le Royaume-Uni, la présente convention s’applique:
 
-- a) aux personnes qui sont ou ont été soumises à la législation de l’un ou l’autre des États ou des deux; et
+- a) aux personnes qui sont ou ont été soumises à la législation de l’un ou l’autre des États ou des deux, et
 - b) aux membres de la famille et aux survivants des personnes visées à la let. a).
 
 <sup>(4)</sup>
 
 Nonobstant le par. 3, le Royaume-Uni applique les dispositions de la présente convention (à l’exception de l’art. 19), dans la mesure où elles concernent les prestations en nature, uniquement:
 
-- a) aux ressortissants du Royaume-Uni, aux ressortissants suisses, aux ressortissants d’un État membre de l’Union européenne, aux apatrides et aux réfugiés, qui sont ou ont été soumis à la législation de l’un ou l’autre des États ou des deux; et
+- a) aux ressortissants du Royaume-Uni, aux ressortissants suisses, aux ressortissants d’un État membre de l’Union européenne, aux apatrides et aux réfugiés, qui sont ou ont été soumis à la législation de l’un ou l’autre des États ou des deux, et
 - b) aux membres de la famille et aux survivants des personnes visées à la let. a).
 
 ###### Art. 3 Résidence légale
 
 <sup>(1)</sup> La présente convention s’applique aux personnes résidant légalement en Suisse ou au Royaume-Uni.
 
-<sup>(2)</sup> Le par. 1 du présent article ne porte pas atteinte aux droits aux prestations en espèces qui se rapportent à des périodes de résidence légale antérieures accomplies par des personnes visées à l’art. 2.[^4]
+<sup>(2)</sup> Le par. 1 du présent article ne porte pas atteinte aux droits aux prestations en espèces qui se rapportent à des périodes de résidence légale antérieures accomplies par des personnes visées à l’art. 2.[^6]
 
 ###### Art. 4 Situations transfrontalières
 
@@ -178,7 +180,7 @@ La présente convention ne s’applique pas:
 
 ###### Art. 7 Relations avec d’autres accords
 
-<sup>(1)</sup> La présente convention s’applique sans préjudice de l’accord entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes, signé le 25 février 2019.[^5]
+<sup>(1)</sup> La présente convention s’applique sans préjudice de l’accord entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes, signé le 25 février 2019.[^7]
 
 <sup>(2)</sup> Aucune disposition de la présente convention ne peut être interprétée comme exigeant de l’un ou l’autre État d’agir d’une manière incompatible avec les obligations qui lui incombent en vertu d’accords avec des États tiers.
 
@@ -193,7 +195,7 @@ La présente convention ne s’applique pas:
 La présente disposition ne s’applique pas à la législation suisse sur:
 
 - a) l’assurance vieillesse, survivants et invalidité facultative;
-- b) l’assurance vieillesse, survivants et invalidité des ressortissants suisses qui travaillent à l’étranger au service de la Confédération suisse ou d’organisations au sens de l’art. 1*a*, al. 1, let. c, de de la loi fédérale sur l’assurance-vieillesse et survivants; et
+- b) l’assurance vieillesse, survivants et invalidité des ressortissants suisses qui travaillent à l’étranger au service de la Confédération suisse ou d’organisations au sens de l’art. 1*a*, al. 1, let. c, de de la loi fédérale sur l’assurance-vieillesse et survivants, et
 - c) l’assurance vieillesse, survivants et invalidité facultative des ressortissants suisses employés par des organisations au sens de de l’art. 1*a*, al. 4, let. b, de la loi fédérale sur l’assurance-vieillesse et survivants.
 
 ###### Art. 9 Assimilation de prestations, de revenus, de faits ou d’événements
@@ -208,7 +210,7 @@ La présente disposition ne s’applique pas à la législation suisse sur:
 À moins que la présente convention n’en dispose autrement, l’institution compétente d’un État tient compte, dans la mesure nécessaire, des périodes d’assurance, d’emploi, d’activité non salariée ou de résidence accomplies sous la législation de l’autre État comme s’il s’agissait de périodes accomplies sous la législation qu’elle applique, lorsque sa législation subordonne à l’accomplissement de périodes d’assurance, d’emploi, d’activité non salariée ou de résidence:
 
 - a) l’acquisition, le maintien, la durée ou le recouvrement du droit aux prestations;
-- b) l’admission au bénéfice d’une législation; ou
+- b) l’admission au bénéfice d’une législation, ou
 - c) l’accès à l’assurance obligatoire, facultative continuée ou volontaire, ou la dispense de ladite assurance.
 
 ###### Art. 11 Levée des clauses de résidence
@@ -251,7 +253,7 @@ Sous réserve des art. 14 à 17:
 
 La personne qui exerce une activité salariée dans un État pour le compte d’un employeur y exerçant normalement ses activités, et que cet employeur envoie pour effectuer un travail pour son compte dans l’autre État, demeure soumise à la législation du premier État, à condition que:
 
-- a) la durée de ce travail n’excède pas vingt-quatre mois; et que
+- a) la durée de ce travail n’excède pas vingt-quatre mois, et que
 - b) cette personne ne soit pas envoyée en remplacement d’une autre personne détachée.
 
 <sup>(2)</sup> La personne qui exerce normalement une activité non salariée dans un État et qui part effectuer une activité semblable dans l’autre État demeure soumise à la législation du premier État, à condition que la durée prévisible de cette activité n’excède pas vingt-quatre mois.
@@ -272,7 +274,7 @@ Si cette personne n’exerce pas une partie substantielle de son activité décr
 
 La personne qui exerce normalement une activité non salariée dans les deux États est soumise:
 
-- a) à la législation de l’État de résidence, si cette personne exerce une partie substantielle de son activité dans cet État; ou
+- a) à la législation de l’État de résidence, si cette personne exerce une partie substantielle de son activité dans cet État, ou
 - b) à la législation de l’État dans lequel se situe le centre d’intérêt de ses activités, si cette personne ne réside pas dans l’un des États où elle exerce une partie substantielle de son activité.
 
 <sup>(4)</sup> La personne qui exerce normalement une activité salariée et une activité non salariée dans les deux États est soumise à la législation de l’État dans lequel elle exerce une activité salariée ou, si cette personne exerce une telle activité dans les deux États, à la législation déterminée conformément au par. 1.
@@ -330,7 +332,7 @@ Cependant, lorsque cet État compétent est le Royaume-Uni, les membres de la fa
 À moins que le par. 2 n’en dispose autrement, la personne assurée et les membres de sa famille qui séjournent dans l’État autre que l’État compétent ont droit aux prestations en nature servies, pour le compte de l’institution compétente, par l’institution du lieu de séjour conformément à la législation qu’elle s’applique, comme si les personnes concernées étaient assurées en vertu de ladite législation, lorsque:
 
 - a) les prestations en nature s’avèrent nécessaires du point de vue médical au cours du séjour, de l’avis du prestataire des prestations en nature, compte tenu de la nature des prestations et de la durée prévue du séjour;
-- b) la personne ne s’est pas rendue dans cet État aux fins d’y recevoir des prestations en nature, sauf si elle est un passager ou un membre d’équipage à bord d’un navire ou d’un aéronef se rendant dans cet État et que les prestations en nature s’avèrent nécessaires du point de vue médical au cours du voyage ou du vol; et
+- b) la personne ne s’est pas rendue dans cet État aux fins d’y recevoir des prestations en nature, sauf si elle est un passager ou un membre d’équipage à bord d’un navire ou d’un aéronef se rendant dans cet État et que les prestations en nature s’avèrent nécessaires du point de vue médical au cours du voyage ou du vol, et
 - c) une attestation de droit en cours de validité est présentée conformément à l’art. 22, par. 1, de l’annexe 1.
 
 <sup>(2)</sup> Le Comité administratif mixteétablit une liste des prestations en nature qui, pour être servies pendant un séjour dans l’autre État, nécessitent pour des raisons pratiques un accord préalable entre la personne concernée et l’institution dispensant les soins.
@@ -375,7 +377,7 @@ La personne qui perçoit des pensions en vertu de la législation des deux État
 
 Lorsqu’une personne:
 
-- a) perçoit une pension ou des pensions en vertu de la législation d’un ou des deux États; et
+- a) perçoit une pension ou des pensions en vertu de la législation d’un ou des deux États, et
 - b) réside dans l’État autre que celui où résident les membres de sa famille,
 
 les membres de la famille de cette personne ont droit à des prestations en nature servies par l’institution de leur lieu de résidence selon la législation qu’elle applique, pour autant que le titulaire de pension ait droit à des prestations en nature en vertu de la législation de l’un ou l’autre État. Le coût de ces prestations incombe à l’institution compétente responsable des coûts des prestations en nature servies au titulaire de pension dans son État de résidence.
@@ -473,7 +475,7 @@ En cas d’aggravation d’une maladie professionnelle pour laquelle une victime
 
 L’art. 9 s’applique à l’institution compétente dans un État en ce qui concerne l’assimilation des accidents du travail et des maladies professionnelles survenus ou constatés ultérieurement sous la législation de l’autre État au moment où il s’agit d’apprécier le degré d’incapacité, l’ouverture du droit aux prestations ou le montant de celles-ci, à condition:
 
-- a) que l’accident du travail ou la maladie professionnelle antérieurement survenu ou constaté en vertu de la législation qu’elle applique n’ait pas donné lieu à indemnisation; et
+- a) que l’accident du travail ou la maladie professionnelle antérieurement survenu ou constaté en vertu de la législation qu’elle applique n’ait pas donné lieu à indemnisation, et
 - b) que l’accident du travail ou la maladie professionnelle survenu ou constaté postérieurement ne donne pas lieu à indemnisation en vertu de la législation de l’autre État sous laquelle il est survenu ou constaté.
 
 ###### Art. 41 Remboursements entre institutions
@@ -549,7 +551,7 @@ L’institution compétente calcule le montant de la prestation due:
 Lorsque le calcul effectué dans un seul État conformément au par. 1, let. a), a toujours pour résultat que la prestation autonome est égale ou supérieure à la prestation au *prorata*, calculée conformément au par. 1, let. b), l’institution compétente renonce au calcul au *prorata*, à condition:
 
 - a) que cette situation soit décrite à l’annexe 3, partie 1;
-- b) qu’aucune législation comportant des règles anticumul visées aux art. 50 et 52 ne soit applicable, à moins que les conditions fixées à l’art. 52, par. 2, ne soient remplies; et
+- b) qu’aucune législation comportant des règles anticumul visées aux art. 50 et 52 ne soit applicable, à moins que les conditions fixées à l’art. 52, par. 2, ne soient remplies, et
 - c) que l’art. 54 ne soit pas applicable aux périodes accomplies au titre de la législation de l’autre État, compte tenu de circonstances particulières dans ce cas précis.
 
 <sup>(5)</sup> Nonobstant les dispositions des par. 1, 2 et 3, le calcul au *prorata* ne s’applique pas aux régimes prévoyant des prestations dont le calcul ne repose pas sur des périodes, à condition que ces régimes soient mentionnés à l’annexe 3, partie 2. Dans ce cas, la personne concernée a droit à la prestation calculée conformément à la législation de l’État concerné.
@@ -577,7 +579,7 @@ Aux fins des clauses anticumul prévues par la législation d’un État en cas 
 
 Les clauses anticumul s’appliquent à une prestation autonome uniquement à la condition qu’il s’agisse:
 
-- a) d’une prestation dont le montant est indépendant de la durée des périodes d’assurance ou de résidence; ou
+- a) d’une prestation dont le montant est indépendant de la durée des périodes d’assurance ou de résidence, ou
 - b)
   d’une prestation dont le montant est déterminé en fonction d’une période fictive censée être accomplie entre la date de réalisation du risque et une date ultérieure, lorsqu’il y a cumul d’une telle prestation:
   - i) soit avec une prestation du même type, sauf si un accord a été conclu entre les États pour éviter de prendre en considération la même période fictive plus d’une fois, ou
@@ -621,7 +623,7 @@ Pour le calcul du montant théorique et du *prorata* visés à l’art. 49, par.
 
 Nonobstant l’art. 49, par. 1, let. b), l’institution de l’un des États n’est pas tenue de servir des prestations au titre de périodes accomplies sous la législation qu’elle applique et qui sont à prendre en compte au moment de la réalisation du risque si:
 
-- a) la durée totale desdites périodes n’atteint pas une année; et
+- a) la durée totale desdites périodes n’atteint pas une année, et
 - b) compte tenu de ces seules périodes, aucun droit aux prestations n’est acquis en vertu de cette législation.
 
 Aux fins du présent article, on entend par «périodes» toutes les périodes d’assurance, d’emploi salarié, d’activité non salariée ou de résidence qui donnent droit à la prestation concernée ou la majorent directement.
@@ -810,7 +812,7 @@ Les annexes (y compris les appendices) font partie intégrante de la présente c
 
 # Titre V Dispositions transitoires et finales
 
-###### Art. 72[^6] Entrée en vigueur
+###### Art. 72[^8] Entrée en vigueur
 
 Le présent accord entre en vigueur le 1<sup>er</sup> jour du 3<sup>ème</sup> mois suivant la réception de la notification écrite par le dernier des deux États qu’ils ont rempli toutes les conditions légales et constitutionnelles requises pour l’entrée en vigueur du présent accord.
 
@@ -832,8 +834,8 @@ Sous réserve de l’art. 75, la présente convention reste en vigueur jusqu’�
 
 En cas de dénonciation de la présente convention conformément à l’art. 74, les droits aux prestations en espèces acquis par une personne selon les dispositions de la présente convention sont maintenus si:
 
-- a) elle bénéficie desdites prestations en espèces à la date de la dénonciation; ou
-- b) à la date de la dénonciation ou avant, elle a introduit une demande pour ces prestations en espèces et aurait le droit de les recevoir; ou
+- a) elle bénéficie desdites prestations en espèces à la date de la dénonciation, ou
+- b) à la date de la dénonciation ou avant, elle a introduit une demande pour ces prestations en espèces et aurait le droit de les recevoir, ou
 - c) la seule raison pour laquelle elle n’a pas droit à ces prestations en espèces est qu’elle n’a pas introduit de demande à cet effet à la date de la dénonciation ou avant.
 
 <sup>(2)</sup> Avant l’expiration du délai visé à l’art. 74 et sans préjudice des garanties visées au par. 1, les États entament des discussions sur les mesures consécutives et transitoires appropriées pour la protection des personnes concernées par la dénonciation de la présente convention.
@@ -846,14 +848,14 @@ En cas de dénonciation de la présente convention conformément à l’art. 74,
 
 Sont également pris en considération pour la détermination du droit aux prestations en vertu de la présente convention:
 
-- i) toute période d’assurance et, le cas échéant, toute période d’activité salariée ou non-salariée, ou de résidence accomplie sous la législation des États avant la date d’entrée en vigueur de la présente convention; et
+- i) toute période d’assurance et, le cas échéant, toute période d’activité salariée ou non-salariée, ou de résidence accomplie sous la législation des États avant la date d’entrée en vigueur de la présente convention, et
 - ii) les événements assurés survenus avant la date d’entrée en vigueur de la présente convention.
 
 <sup>(3)</sup> La présente convention ne s’applique pas aux droits éteints par le versement d’une indemnité forfaitaire.
 
 ###### Art. 77 Relation avec la Convention de 1968
 
-<sup>(1)</sup> La Convention de 1968 entre la Suisse et le Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord (la Convention de 1968)[^7] continue à s’appliquer à l’Île de Man, Jersey, Guernesey, Alderney, Herm et Jethou.
+<sup>(1)</sup> La Convention de 1968 entre la Suisse et le Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord (la Convention de 1968)[^9] continue à s’appliquer à l’Île de Man, Jersey, Guernesey, Alderney, Herm et Jethou.
 
 <sup>(2)</sup> La Convention de 1968 cesse de s’appliquer à l’Angleterre, à l’Écosse, au Pays de Galles et à l’Irlande du Nord à partir de la date d’entrée en vigueur de la présente convention, sous réserve du par. 3.
 
@@ -1074,7 +1076,7 @@ La durée minimale pendant laquelle cette personne doit avoir déjà exercé son
 
 Pour déterminer si une partie substantielle des activités est exercée dans un État, il est tenu compte des critères indicatifs qui suivent:
 
-- a) dans le cas d’une activité salariée, le temps de travail ou la rémunération; et
+- a) dans le cas d’une activité salariée, le temps de travail ou la rémunération, et
 - b) dans le cas d’une activité non salariée, le chiffre d’affaires, le temps de travail, le nombre de services prestés ou le revenu.
 
 Dans le cadre d’une évaluation globale, la réunion de moins de 25% des critères précités indiquera qu’une partie substantielle des activités n’est pas exercée dans l’État concerné.
@@ -1156,7 +1158,7 @@ L’institution du lieu de résidence avise l’institution compétente de toute
 Lorsqu’une personne ou les membres de sa famille:
 
 - a) ont reçu le document visé au par. 1;
-- b) ont enregistré ce document auprès de l’institution de leur lieu de résidence, conformément au par. 1; et
+- b) ont enregistré ce document auprès de l’institution de leur lieu de résidence, conformément au par. 1, et
 - c) qu’une redevance pour soins de santé a été acquittée par, ou pour le compte de, cette personne ou des membres de sa famille à l’État de résidence, dans le cadre d’une demande de permis d’entrée, de séjour, de travail ou de résidence dans cet État,
 
 cette personne ou les membres de sa famille peuvent demander à l’institution de l’État de résidence le remboursement (intégral ou partiel, selon le cas) de la redevance pour soins de santé acquittée.
@@ -1205,7 +1207,7 @@ Lorsqu’une personne:
 
 - a) est titulaire d’une attestation de droit en cours de validité, visé à l’appendice 1, délivré par l’institution compétente;
 - b) a été admise par un établissement d’enseignement supérieur d’un État autre que l’État compétent («État d’études») à suivre un cycle d’études à temps plein menant à un diplôme de l’enseignement supérieur reconnu par cet État, y compris des diplômes, certificats ou titres de doctorat d’un établissement d’enseignement supérieur pouvant couvrir un cycle préparatoire préalable à ce type de formation, conformément au droit national en vigueur, ou une formation obligatoire;
-- c) n’exerce pas ou n’a pas exercé d’activité salariée ou non salariée dans l’État d’études pendant la période à laquelle se rapporte la redevance pour soins de santé; et
+- c) n’exerce pas ou n’a pas exercé d’activité salariée ou non salariée dans l’État d’études pendant la période à laquelle se rapporte la redevance pour soins de santé, et
 - d) qu’une la redevance pour soins de santé a été versée par cette personne, ou pour son compte, à l’État d’études dans le cadre d’une demande de permis d’entrée, de séjour ou de résidence, aux fins d’y suivre un cycle d’études à temps plein;
 
 cette personne peut demander à l’institution de l’État d’études le remboursement <br>(intégral ou partiel, selon le cas) de la redevance pour soins de santé acquittée.
@@ -1413,7 +1415,7 @@ Il incombe à cette institution d’instruire la demande de prestations au titre
 
 Nonobstant l’art. 2, par. 1, de la présente convention, l’institution suisse notifie également à l’institution de contact du Royaume-Uni les périodes d’assurance accomplies sous la législation suisse aux fins de l’application de la Convention par le Royaume-Uni à:
 
-- a) une personne qui ne relève pas du champ d’application de la présente convention telle qu’appliquée par la Suisse en vertu de l’art. 2, par. 1, de la présente convention, en raison de sa nationalité; et
+- a) une personne qui ne relève pas du champ d’application de la présente convention telle qu’appliquée par la Suisse en vertu de l’art. 2, par. 1, de la présente convention, en raison de sa nationalité, et
 - b) les membres de la famille d’une personne décrite à la let. a).
 
 ###### Art. 38 Notification des décisions au requérant
@@ -1477,7 +1479,7 @@ Chaque institution a, conformément à sa législation, la faculté de faire exa
 
 Dans le cas du Royaume-Uni et, le montant des prestations en nature servies:
 
-- a) sous réserve de l’art. 34 de la présente convention, aux membres de la famille qui ne résident pas dans le même État que la personne assurée, en vertu de l’art. 20 de la présente convention; et
+- a) sous réserve de l’art. 34 de la présente convention, aux membres de la famille qui ne résident pas dans le même État que la personne assurée, en vertu de l’art. 20 de la présente convention, et
 - b) aux pensionnés et aux membres de leur famille, en vertu des art. 27, par. 1 et 28 de la présente convention,
 
 est remboursé par les institutions compétentes aux institutions qui ont servi lesdites prestations, sur la base d’un forfait établi pour chaque année civile. Le montant de ce forfait doit être aussi proche que possible des dépenses réelles.
@@ -1616,7 +1618,7 @@ Aux fins de la présente section, on entend par:
 L’entité requise n’est pas tenue de fournir des renseignements:
 
 - a) qu’elle ne serait pas en mesure d’obtenir pour le recouvrement des créances similaires nées sur son propre territoire;
-- b) qui divulgueraient un secret commercial, industriel ou professionnel; ou
+- b) qui divulgueraient un secret commercial, industriel ou professionnel, ou
 - c) dont la communication serait de nature à porter atteinte à la sécurité ou à l’ordre public d’un État.
 
 <sup>(4)</sup> L’entité requise informe l’entité requérante des motifs qui s’opposent à ce que la demande de renseignements soit satisfaite.
@@ -1705,7 +1707,7 @@ L’entité requise n’est pas tenue:
 
 Les questions concernant la prescription sont régies:
 
-- a) par les règles de droit en vigueur dans l’État de l’entité requérante, pour autant qu’elles concernent la créance ou le titre qui en permet l’exécution; et
+- a) par les règles de droit en vigueur dans l’État de l’entité requérante, pour autant qu’elles concernent la créance ou le titre qui en permet l’exécution, et
 - b) par les règles de droit en vigueur dans l’État de l’entité requise, pour autant qu’elles portent sur les mesures d’exécution dans l’État de l’entité requise.
 
 <sup>(2)</sup> Le délai de prescription selon les règles de droit en vigueur dans l’État de l’entité requise commence à courir à compter de la date de reconnaissance directe ou de la date d’homologation, de reconnaissance, de complément ou de remplacement du titre conformément à l’art. 60 de la présente annexe.
@@ -1799,7 +1801,7 @@ Royaume-Uni
 
 Suisse
 
-- a) Les prestations complémentaires (loi fédérale sur les prestations complémentaires à l’AVS et à l’AI du 6 octobre 2006[^8]) et prestations similaires prévues par les législations cantonales.
+- a) Les prestations complémentaires (loi fédérale sur les prestations complémentaires à l’AVS et à l’AI du 6 octobre 2006[^10]) et prestations similaires prévues par les législations cantonales.
 - b) Les prestations non contributives de type mixte en cas de chômage prévues par les législations cantonales.
 
 ## Partie 2 Prestations pour des soins de longue durée (Art. 6, par. 4, let. d)
@@ -1816,7 +1818,7 @@ Royaume-Uni
 
 Suisse
 
-Les allocations pour impotents prévues par la loi fédérale sur l’assurance-invalidité du 19 juin 1959 (LAI)[^9] et par la loi fédérale sur l’assurance-vieillesse et survivants du 20 décembre 1946 (LAVS) [^10], dans leurs versions révisées du 8 octobre 1999[^11].
+Les allocations pour impotents prévues par la loi fédérale sur l’assurance-invalidité du 19 juin 1959 (LAI)[^11] et par la loi fédérale sur l’assurance-vieillesse et survivants du 20 décembre 1946 (LAVS) [^12], dans leurs versions révisées du 8 octobre 1999[^13].
 
 ## Partie 3 Paiements liés à une branche de la sécurité sociale visée à l’art. 6, par. 1, et versés pour couvrir les frais de chauffage par temps froid (Art. 6, par. 4, let. f))
 
@@ -1857,7 +1859,7 @@ Royaume-Uni
 
 1. Lorsque, en vertu de la législation du Royaume-Uni, une personne peut prétendre au bénéfice d’une pension de retraite si:
 
-- a) les cotisations de l’ex-conjoint sont prises en compte comme des cotisations personnelles; ou
+- a) les cotisations de l’ex-conjoint sont prises en compte comme des cotisations personnelles, ou
 - b)
   les conditions de cotisations sont remplies par son conjoint ou ex-conjoint, et qu’en tout état de cause, son conjoint ou ex-conjoint est ou a été soumis, en qualité de travailleur salarié ou non salarié, à la législation des deux États, les dispositions du chapitre 5 du titre III de la présente convention s’appliquent pour la détermination de ses droits à pension au titre de la législation du Royaume-Uni. Dans ce cas, toute référence, dans le chapitre 5 du titre III de la présente convention, à une «période d’assurance» est considérée comme une référence à une période d’assurance accomplie par:
   - i)
@@ -1893,14 +1895,16 @@ Suisse
 
 Les ressortissants du Royaume-Uni ont droit, sous les mêmes conditions que les ressortissants suisses, à une rente extraordinaire suisse de survivants ou d’invalidité, ou à une rente de vieillesse qui remplace une rente d’invalidité ou de survivants, si, immédiatement avant la date à partir de laquelle ils demandent la rente, ils ont résidé en Suisse de manière ininterrompue pendant cinq ans au moins. Les périodes pendant lesquelles les personnes concernées étaient exemptées de l’assurance vieillesse, survivants et invalidité suisse ne sont pas prises en compte. Une période de résidence en Suisse n’est pas considérée comme interrompue si l’absence de la Suisse n’excède pas trois mois au cours d’une année civile. Cette période de trois mois peut être prolongée à titre exceptionnel.
 
-[^1]: Erratum du 16 août 2022 (RO 2022 450).
-[^2]: RS 0.142.301
-[^3]: RS 0.142.40
-[^4]: Erratum du 16 août 2022 (RO 2022 450).
-[^5]: Erratum du 16 août 2022 (RO 2022 450).
-[^6]: Erratum du 21 fév. 2022 (RO 2022 108).
-[^7]: RS 0.831.109.367.1
-[^8]: RS 831.30
-[^9]: RS 831.20
-[^10]: RS 831.10
-[^11]: RU 2002 701
+[^1]: RO 2024 74
+[^2]: RO 2023 422
+[^3]: Erratum du 16 août 2022 (RO 2022 450).
+[^4]: RS 0.142.301
+[^5]: RS 0.142.40
+[^6]: Erratum du 16 août 2022 (RO 2022 450).
+[^7]: Erratum du 16 août 2022 (RO 2022 450).
+[^8]: Erratum du 21 fév. 2022 (RO 2022 108).
+[^9]: RS 0.831.109.367.1
+[^10]: RS 831.30
+[^11]: RS 831.20
+[^12]: RS 831.10
+[^13]: RU 2002 701
