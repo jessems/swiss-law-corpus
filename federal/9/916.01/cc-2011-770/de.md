@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2023-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20230801/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20230801-de-xml-2.xml"
+version: "2023-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20231001-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. August 2023)
+vom 26. Oktober 2011 (Stand am 1. Oktober 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -2731,7 +2731,7 @@ Anhang 3
 |---|---|---|
 | 09 | Vogeleier in der Schale, davon | 33 735 |
 | 09.1 | Konsumeier | **17 428** |
-| 09.1.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2021: ab 1. Oktober bis 31. Dezember 2021 | <br>3500 |
+| 09.1.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2023: ab 1. Oktober bis 31. Dezember 2023 | <br>5500 |
 | 09.2 | Verarbeitungseier für die Nahrungsmittelindustrie | **16 307** |
 | 10 | Eiprodukte getrocknet | 977 |
 |  |  | [2] |
@@ -2801,6 +2801,7 @@ Anhang 3
 | Nummer des <br>Zollkontingents | Erzeugnis | Umfang des <br>Zollkontingents (Tonnen) |
 |---|---|---|
 | 20 | Obst zu Most- und Brennzwecken | 172 |
+| 20.1 | Vorübergehende Erhöhung des Zollkontingents <br>für 2023: ab 1. Oktober bis 31. Dezember 2023 | 500 |
 | 21 | Erzeugnisse aus Kernobst<br>(in Kernobstäquivalenten) | <br>244 |
 
 ## 12. Marktordnungen Hartweizen, Brot- und Grobgetreide
