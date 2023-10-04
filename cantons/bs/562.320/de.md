@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "562.320"
 title: "Verordnung betreffend Messen und Märkte in der Stadt Basel"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/562.320/versions/6039/show_as_json"
+version: "2023-10-05"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/562.320/versions/6040/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3471"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend Messen und Märkte in der Stadt Basel
 
-Vom 16. Juni 2009 (Stand 1. Juli 2020)
+Vom 16. Juni 2009 (Stand 5. Oktober 2023)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -46,6 +46,8 @@ beschliesst:
 ###### § 4 Bewilligungspflicht
 
 <sup>1</sup> Die Teilnahme an einer Veranstaltung im Sinn von § 2 untersteht der Bewilligungspflicht, sofern keine abweichenden Bestimmungen bestehen.
+
+<sup>2</sup> Die Bewilligungen werden je nach Veranstaltung in Form von Jahresbewilligungen, unterjährig befristeten Bewilligungen und Tagesbewilligungen erteilt. \*
 
 ###### § 5 Bewilligungsverfahren
 
@@ -125,13 +127,15 @@ beschliesst:
 
 ## 1. Abschnitt: Basler Herbstmesse
 
-###### § 15 Begriff
+###### § 15 Allgemeines \*
 
 <sup>1</sup> Die Basler Herbstmesse ist eine traditionelle, im regionalen und nationalen Brauchtum verankerte, jährlich wiederkehrende öffentliche Veranstaltung, an der fliegende Bauten, Spiel- und Schiessgeschäfte, Handels- und Handwerksstände, Verpflegungs- und Süsswarenstände betrieben und Waren und Lebensmittel ausserhalb von ständigen Verkaufsräumen feilgeboten werden. Sie richtet sich an die Basler Bevölkerung sowie die Besucherinnen und Besucher der Stadt Basel als Zielpublikum.
 
 <sup>2</sup> Die Standorte der Basler Herbstmesse sollen auf die Basler Innerstadt konzentriert werden.
 
 <sup>3</sup> Mit der Auswahl der Geschäfte, welche an der Basler Herbstmesse vertreten sind, soll unter Berücksichtigung des nationalen Charakters der Veranstaltung eine Attraktivitätssteigerung der Stadt Basel erreicht werden.
+
+<sup>4</sup> Gesuche für die Bewilligung eines Standplatzes sind bis am 31. Januar des jeweiligen Jahres einzureichen. \*
 
 ###### § 16 Dauer
 
@@ -147,11 +151,13 @@ beschliesst:
 
 ## 2. Abschnitt: Basler Weihnachtsmarkt
 
-###### § 19 Begriff
+###### § 19 Allgemeines \*
 
 <sup>1</sup> Am Basler Weihnachtsmarkt werden Waren vertrieben, welche in einem direkten Zusammenhang zur Adventszeit und zum Weihnachtsfest stehen. Es soll vorweihnachtliche Stimmung verbreitet werden. Der Basler Weihnachtsmarkt ist ein wichtiger Bestandteil der Basler Weihnacht und auf die Basler Innenstadt ausgerichtet. Ziel der Basler Weihnacht und damit des Basler Weihnachtsmarktes ist es, der Bevölkerung sowie den Besucherinnen und Besuchern der Stadt Basel während der Vorweihnachtszeit eine besonders attraktive Innerstadt zu bieten.
 
 <sup>2</sup> Zur Ergänzung des Marktgeschehens werden Verpflegungsstände bewilligt.
+
+<sup>3</sup> Gesuche für die Bewilligung eines Standplatzes sind bis am letzten Tag im Februar des jeweiligen Jahres einzureichen. \*
 
 ###### § 20 Dekorationspflicht
 
@@ -177,38 +183,42 @@ beschliesst:
 
 <sup>4</sup> … \*
 
-## 3. Abschnitt: Basler Stadtmarkt
+## 3. Abschnitt: Basler Stadtmarkt und Basler Schlemmer-Markt \*
 
-###### § 24 Begriff
+###### § 24 Allgemeines \*
 
-<sup>1</sup> Am Basler Stadtmarkt werden Frischwaren zum Verkauf angeboten.
+<sup>1</sup> Am Basler Stadtmarkt werden Frischwaren zum Verkauf angeboten. Bei der Vergabe von Standplätzen werden Stände mit nachhaltiger Eigenproduktion aus dem trinationalen Raum bevorzugt. \*
 
 <sup>2</sup> Verpflegungseinheiten können zur Ergänzung des Angebots bewilligt werden.
 
 <sup>3</sup> Der Verkauf von weiteren Marktwaren kann in Einzelfällen bewilligt werden.
 
+<sup>4</sup> Am Basler Schlemmer-Markt, welcher montags stattfindet, werden Verpflegungsgelegenheiten angeboten. Bei der Vergabe von Standplätzen werden Stände mit nachhaltig produzierten Produkten bevorzugt. \*
+
 ###### § 25 Marktstandort
 
-<sup>1</sup> Der Basler Stadtmarkt findet ganzjährig auf dem Marktplatz statt.
+<sup>1</sup> Der Basler Stadtmarkt und der Basler Schlemmer-Markt finden ganzjährig auf dem Marktplatz statt. \*
 
 ###### § 26 \* Marktzeiten
 
-<sup>1</sup> Es gelten folgende Marktzeiten:
+<sup>1</sup> Die Marktzeiten sind: \*
 
-- a) Montag bis Donnerstag: 08.00–14.00 Uhr
-- b) Freitag und Samstag: 08.00–18.00 Uhr
+- a) \* Montag bis Donnerstag: 07.00–14.00 Uhr
+- b) \* Freitag und Samstag: 07.00–18.00 Uhr
+
+Die effektiven Betriebszeiten des Marktes werden von der Vollzugsbehörde geregelt.
 
 <sup>2</sup> Spätestens eine Stunde nach Marktschluss müssen alle Marktstände weggeräumt und der Marktplatz frei von Geschäften und Fahrzeugen sein.
 
-<sup>3</sup> Von Montag bis Samstag müssen die bewilligten Marktstände zwingend von 08.30–14.00 Uhr betrieben werden. Freitags und Samstags sind die Standbetreiberinnen bzw. Standbetreiber berechtigt, den Markt zwischen 14.00 und 15.00 Uhr zu verlassen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Vor und während Feiertagen sowie für öffentliche Veranstaltungen von übergeordneter Bedeutung legt die Vollzugsbehörde die Marktzeiten fest und kann vorübergehend auch auf die Durchführung des Stadtmarktes verzichten. Die von der Vollzugsbehörde festgelegten Marktzeiten und der vorübergehende Verzicht auf die Durchführung des Stadtmarktes müssen jeweils vier Wochen im Voraus kommuniziert werden.
 
-###### § 27 \* Stammplatz
+###### § 27 \* Bewilligungen \*
 
-<sup>1</sup> Die Bewilligung zum Betrieb eines Standes auf dem Basler Stadtmarkt ist auf ein Jahr befristet, wenn dieser an höchstens zwei Tagen pro Woche betrieben wird. In diesen Fällen wird die Bewilligung automatisch um ein Jahr verlängert, sofern sie nicht von der Standbetreiberin bzw. dem Standbetreiber oder der Bewilligungsbehörde mindestens zwei Monate vor Ablauf der Bewilligung gekündigt wird.
+<sup>1</sup> Jahresbewilligungen für den Betrieb eines Standes auf dem Basler Stadtmarkt und Basler Schlemmer-Markt, welche mehr als zwei Tage pro Woche betrieben werden, werden automatisch um ein Jahr verlängert, sofern sie nicht von der Standbetreiberin oder dem Standbetreiber mindestens zwei Monate vor Ablauf der Bewilligung gekündigt oder von der Bewilligungsbehörde widerrufen werden. Veränderte oder neue Marktangebote müssen fristgerecht beantragt und bewilligt werden. \*
 
-<sup>2</sup> Die Bewilligung zum Betrieb eines Standes auf dem Basler Stadtmarkt ist auf zwei Jahre befristet, wenn dieser an mehr als zwei Tagen pro Woche betrieben wird. In diesen Fällen wird die Bewilligung automatisch um zwei Jahre verlängert, sofern sie nicht von der Standbetreiberin bzw. dem Standbetreiber oder der Bewilligungsbehörde mindestens ein Jahr vor Ablauf der Bewilligung gekündigt wird.
+<sup>2</sup> Andere Jahresbewilligungen sowie Tagesbewilligungen und unterjährig befristete Bewilligungen verlängern sich nicht automatisch. \*
 
 ## 4. Abschnitt: Neuwarenmarkt
 
@@ -224,19 +234,21 @@ beschliesst:
 
 ###### § 30 Marktzeiten
 
-<sup>1</sup> Der Neuwarenmarkt findet vom ersten Donnerstag im Januar bis drittletzten Donnerstag im Oktober grundsätzlich jeden Donnerstag jeweils von 7.00–20.00 Uhr statt.
+<sup>1</sup> Der Neuwarenmarkt findet vom ersten Donnerstag im Januar bis drittletzten Donnerstag im Oktober grundsätzlich jeden Donnerstag zwischen 07.00 bis 20.00 Uhr statt. \*
 
-###### § 31 Stammplatz
+<sup>2</sup> Die effektiven Betriebszeiten des Marktes werden von der Vollzugsbehörde geregelt. \*
 
-<sup>1</sup> Die Bewilligungsbehörde (§ 3 Abs. 1) kann einen Stammplatz bewilligen, sofern an mindestens drei Vierteln aller Markttage des Vorjahres ein Stand betrieben wurde.
+###### § 31 Bewilligungen \*
 
-<sup>2</sup> Die Bewilligung für einen Stammplatz ist ein Jahr gültig.
+<sup>1</sup> Die Bewilligungsbehörde bewilligt den Betrieb eines Standes mittels Jahres- oder Tagesbewilligungen. \*
+
+<sup>2</sup> … \*
 
 ## 5. Abschnitt: Flohmärkte
 
-###### § 32 Begriff
+###### § 32 Allgemeines \*
 
-<sup>1</sup> Am Flohmarkt wird mit alten sowie gebrauchten Waren jeglicher Art gehandelt.
+<sup>1</sup> Am Flohmarkt wird mit alten sowie gebrauchten Waren gehandelt. Die Vollzugsbehörde kann den Handel mit bestimmten Waren oder Warengruppen einschränken oder verbieten. \*
 
 <sup>2</sup> In Ergänzung zum Angebot können einzelne Verpflegungsstände bewilligt werden.
 
@@ -246,22 +258,24 @@ beschliesst:
 
 ###### § 34 Marktzeiten
 
-<sup>1</sup> Es gelten folgende Marktzeiten:
+<sup>1</sup> Die Marktzeiten sind: \*
 
 - a) Barfüsserplatz: vom zweiten Mittwoch im Januar bis zum zweiten Mittwoch im Oktober jeweils am zweiten und vierten Mittwoch eines jeden Monats von 6.30–19.00 Uhr.
 - b) Petersplatz: in der Zeit vom ersten Samstag im Januar bis zum ersten oder zweiten Samstag im Oktober sowie ab dem vierten Samstag im November bis am Samstag vor der Weihnachtswoche grundsätzlich jeden Samstag von 7.30–16.00 Uhr.
 
 <sup>2</sup> Allfällige kurzfristige Änderungen der Marktzeiten bleiben vorbehalten.
 
-###### § 35 Platzzuteilung
+<sup>3</sup> Die effektiven Betriebszeiten des Marktes werden von der Vollzugsbehörde geregelt. \*
 
-<sup>1</sup> Die Zuteilung der Standplätze, Verpflegungsstände ausgenommen, erfolgt gemäss Eingang der Anmeldungen.
+###### § 35 Bewilligungen \*
 
-<sup>2</sup> Die Bewilligungsbehörde (§ 3 Abs. 1) kann einen Stammplatz bewilligen, sofern an mindestens drei Vierteln aller Markttage des Vorjahres ein Stand betrieben wurde.
+<sup>1</sup> Die Zuteilung der Standplätze erfolgt gemäss Eingang der Gesuche, mit Ausnahme der Verpflegungsstände, wo die Zuteilung nach Art des Angebots erfolgt. \*
 
-<sup>3</sup> Die Bewilligung für einen Stammplatz ist ein Jahr gültig.
+<sup>2</sup> Die Bewilligungsbehörde bewilligt den Betrieb eines Standes mittels Jahres- oder Tagesbewilligungen. \*
 
-<sup>4</sup> Betreiberinnen und Betreiber von Verpflegungsständen benötigen eine Bewilligung.
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
 
 ## 6. Abschnitt: Quartiermärkte
 
@@ -308,7 +322,7 @@ beschliesst:
 
 <sup>4</sup> Die Behebung der Beanstandung vermittelt keinen Anspruch auf Neuerteilung der Bewilligung.
 
-<sup>5</sup> Als administrative Massnahme kann auch eine gebührenpflichtige Verwarnung ausgesprochen werden.
+<sup>5</sup> … \*
 
 ###### § 44 Strafbestimmungen \*
 
@@ -331,6 +345,10 @@ beschliesst:
 ###### § 47 Wirksamkeit
 
 <sup>1</sup> Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2010 wirksam.
+
+###### § 48 \* Übergangsbestimmung
+
+<sup>1</sup> Die zum Zeitpunkt des Inkrafttretens des neuen Rechts hängigen Bewilligungen laufen gemäss den altrechtlichen Konditionen weiter bis zum Ablauf ihrer Befristung. Sie verlängern sich nicht automatisch.
 
 KB 20.06.2009
 
@@ -357,6 +375,39 @@ KB 20.06.2009
 | 05.05.2020 | 01.07.2020 | Ingress | geändert | KB 09.05.2020 |
 | 05.05.2020 | 01.07.2020 | § 44 | Titel geändert | KB 09.05.2020 |
 | 05.05.2020 | 01.07.2020 | § 44 Abs. 1 | geändert | KB 09.05.2020 |
+| 26.09.2023 | 05.10.2023 | § 4 Abs. 2 | eingefügt | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 15 | Titel geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 15 Abs. 4 | eingefügt | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 19 | Titel geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 19 Abs. 3 | eingefügt | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | Titel 3. | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 24 | Titel geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 24 Abs. 1 | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 24 Abs. 4 | eingefügt | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 25 Abs. 1 | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 26 Abs. 1 | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 26 Abs. 1, lit. a) | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 26 Abs. 1, lit. b) | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 26 Abs. 3 | aufgehoben | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 27 | Titel geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 27 Abs. 1 | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 27 Abs. 2 | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 30 Abs. 1 | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 30 Abs. 2 | eingefügt | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 31 | Titel geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 31 Abs. 1 | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 31 Abs. 2 | aufgehoben | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 32 | Titel geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 32 Abs. 1 | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 34 Abs. 1 | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 34 Abs. 3 | eingefügt | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 35 | Titel geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 35 Abs. 1 | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 35 Abs. 2 | geändert | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 35 Abs. 3 | aufgehoben | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 35 Abs. 4 | aufgehoben | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 43 Abs. 5 | aufgehoben | KB 30.09.2023 |
+| 26.09.2023 | 05.10.2023 | § 48 | eingefügt | KB 30.09.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -364,7 +415,12 @@ KB 20.06.2009
 |---|---|---|---|---|
 | Erlass | 16.06.2009 | 01.01.2010 | Erstfassung | KB 20.06.2009 |
 | Ingress | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
+| § 4 Abs. 2 | 26.09.2023 | 05.10.2023 | eingefügt | KB 30.09.2023 |
+| § 15 | 26.09.2023 | 05.10.2023 | Titel geändert | KB 30.09.2023 |
+| § 15 Abs. 4 | 26.09.2023 | 05.10.2023 | eingefügt | KB 30.09.2023 |
 | § 17 Abs. 1 | 24.03.2015 | 29.03.2015 | geändert | KB 28.03.2015 |
+| § 19 | 26.09.2023 | 05.10.2023 | Titel geändert | KB 30.09.2023 |
+| § 19 Abs. 3 | 26.09.2023 | 05.10.2023 | eingefügt | KB 30.09.2023 |
 | § 21 | 02.02.2010 | 01.01.2010 | totalrevidiert | - |
 | § 21 Abs. 1 | 24.03.2015 | 29.03.2015 | geändert | KB 28.03.2015 |
 | § 21 Abs. 2 | 24.03.2015 | 29.03.2015 | geändert | KB 28.03.2015 |
@@ -372,14 +428,42 @@ KB 20.06.2009
 | § 23 Abs. 2 | 24.03.2015 | 29.03.2015 | aufgehoben | KB 28.03.2015 |
 | § 23 Abs. 3 | 24.03.2015 | 29.03.2015 | aufgehoben | KB 28.03.2015 |
 | § 23 Abs. 4 | 24.03.2015 | 29.03.2015 | aufgehoben | KB 28.03.2015 |
+| Titel 3. | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
+| § 24 | 26.09.2023 | 05.10.2023 | Titel geändert | KB 30.09.2023 |
+| § 24 Abs. 1 | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
+| § 24 Abs. 4 | 26.09.2023 | 05.10.2023 | eingefügt | KB 30.09.2023 |
+| § 25 Abs. 1 | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
 | § 26 | 17.09.2013 | 01.01.2014 | totalrevidiert | - |
+| § 26 Abs. 1 | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
+| § 26 Abs. 1, lit. a) | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
+| § 26 Abs. 1, lit. b) | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
+| § 26 Abs. 3 | 26.09.2023 | 05.10.2023 | aufgehoben | KB 30.09.2023 |
 | § 27 | 17.09.2013 | 01.01.2014 | totalrevidiert | - |
+| § 27 | 26.09.2023 | 05.10.2023 | Titel geändert | KB 30.09.2023 |
+| § 27 Abs. 1 | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
+| § 27 Abs. 2 | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
+| § 30 Abs. 1 | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
+| § 30 Abs. 2 | 26.09.2023 | 05.10.2023 | eingefügt | KB 30.09.2023 |
+| § 31 | 26.09.2023 | 05.10.2023 | Titel geändert | KB 30.09.2023 |
+| § 31 Abs. 1 | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
+| § 31 Abs. 2 | 26.09.2023 | 05.10.2023 | aufgehoben | KB 30.09.2023 |
+| § 32 | 26.09.2023 | 05.10.2023 | Titel geändert | KB 30.09.2023 |
+| § 32 Abs. 1 | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
+| § 34 Abs. 1 | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
+| § 34 Abs. 3 | 26.09.2023 | 05.10.2023 | eingefügt | KB 30.09.2023 |
+| § 35 | 26.09.2023 | 05.10.2023 | Titel geändert | KB 30.09.2023 |
+| § 35 Abs. 1 | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
+| § 35 Abs. 2 | 26.09.2023 | 05.10.2023 | geändert | KB 30.09.2023 |
+| § 35 Abs. 3 | 26.09.2023 | 05.10.2023 | aufgehoben | KB 30.09.2023 |
+| § 35 Abs. 4 | 26.09.2023 | 05.10.2023 | aufgehoben | KB 30.09.2023 |
 | § 38 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
 | § 39 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
 | § 40 | 14.02.2017 | 26.02.2017 | aufgehoben | KB 25.02.2017 |
 | § 41 | 17.09.2013 | 01.01.2014 | aufgehoben | - |
 | § 42 | 17.09.2013 | 01.01.2014 | aufgehoben | - |
+| § 43 Abs. 5 | 26.09.2023 | 05.10.2023 | aufgehoben | KB 30.09.2023 |
 | § 44 | 05.05.2020 | 01.07.2020 | Titel geändert | KB 09.05.2020 |
 | § 44 Abs. 1 | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
+| § 48 | 26.09.2023 | 05.10.2023 | eingefügt | KB 30.09.2023 |
 
 [^1]: SG 724.100
