@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "562.350"
 title: "Gebührenverordnung betreffend Messen und Märkte in der Stadt Basel"
 lang: "de"
-version: "2015-03-29"
-source: "https://www.lexfind.ch/tolv/185969/de"
+version: "2023-10-05"
+source: "https://www.lexfind.ch/tolv/240211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4437"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Messen und Märkte: Gebührenverordnung
 562.350
 
 Gebührenverordnung betreffend Messen und Märkte in der Stadt Basel
-Vom 11. August 2009 (Stand 29. März 2015)
+Vom 11. August 2009 (Stand 5. Oktober 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Verwaltungsgebühren vom 9. März 1972 1),
 beschliesst:
@@ -48,6 +48,80 @@ SG 153.800.
 Für die Standplatzgebühren siehe Anhang.
 
 1
+
+562.350
+
+Messen und Märkte: Gebührenverordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+11.08.2009
+
+01.01.2010
+
+Erlass
+
+Erstfassung
+
+KB 15.08.2009
+
+26.09.2023
+
+05.10.2023
+
+Anhang 01
+
+Inhalt geändert
+
+KB 30.09.2023
+
+2
+
+562.350
+
+Messen und Märkte: Gebührenverordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+11.08.2009
+
+01.01.2010
+
+Erstfassung
+
+KB 15.08.2009
+
+Anhang 01
+
+26.09.2023
+
+05.10.2023
+
+Inhalt geändert
+
+KB 30.09.2023
+
+3
 
 Messen und Märkte: Gebührenverordnung
 
@@ -139,9 +213,6 @@ CHF 20 pro m2
 
 Handelsgeschäfte
 Kategorie 8
-
-1)
-
 Handelsgeschäfte,
 staatliche Einheiten;
 Marktbuden
@@ -155,18 +226,20 @@ Marktstände
 CHF 160 pro m2
 zuzügl. MWSt
 
-Ziff. 1 geändert durch RRB vom 24. 3. 2015 (wirksam seit 29. 3. 2015).
+1) Ziff. 1 geändert durch RRB vom 24. 3. 2015 (wirksam seit 29. 3. 2015).
+
 1
 
 Messen und Märkte: Gebührenverordnung
-Handelsgeschäfte,
-eigene Einheiten
-eigene Einheiten
-«Häfelimärt»
 
 Anhang
 bis 12 m2
 ab 13 m2
+
+Handelsgeschäfte,
+eigene Einheiten
+eigene Einheiten
+«Häfelimärt»
 
 562.350
 
@@ -191,11 +264,11 @@ Handelsgeschäfte,
 staatliche Einheiten;
 Marktbuden
 Kategorie 2
-Eigene Einheiten
-
 bis 18 m2
 19 m2 bis 30 m2
 ab 31 m2
+
+Eigene Einheiten
 
 CHF 350 pro m2
 CHF 100 pro m2
@@ -235,36 +308,24 @@ CHF 20 pro m2
 Fahrgeschäfte
 Für Fahrgeschäfte, die für den Basler Weihnachtsmarkt zugelassen werden, gelten die Gebühren der
 Basler Herbstmesse.
-3. Basler Stadtmarkt:
+3. Basler Stadtmarkt und Schlemmer-Markt:2)
 Handelsgeschäfte mit Jahresbewilligung
 Kategorie 1
-bis 6 m2
-(Mindestbelegung)
+Teilnahme an 5 – 6 Tagen pro Woche:
+bis 6 m2 (Mindestbelegung) pro Woche CHF 50 pro m2
 ab 7 m2 zusätzlich
 
-CHF 50 pro m2
+pro Woche CHF 4 pro m2
 
-Teilnahme pro Woche:
+Teilnahme an 1 – 4 Tagen pro Woche:
+bis 6 m2 (Mindestbelegung) pro Tag CHF 3.50 pro m2
+ab 7 m2 zusätzlich
 
-bis 6 m2
-(Mindestbelegung)
+pro Tag CHF 0.50 pro m2
 
-CHF 3.50 pro m2
-
-1–4 Tage
 (Berechnung pro Tag)
+2) Fassung vom 26. September 2023, in Kraft seit 5. Oktober 2023 (KB 30.09.2023)
 
-ab 7 m2 zusätzlich
-
-CHF 0.50 pro m2
-
-Teilnahme pro Woche:
-5–6 Tage
-(Berechnung pro Monat)
-
-CHF 4 pro m2
-
-Alle Handelsgeschäfte mit Jahresbewilligung erhalten jeweils eine Monatsrechnung. Teilnahmen ausserhalb der angemeldeten Markttage werden separat verrechnet. Die angemeldeten Tage sind einzuhalten, andernfalls ein anderer Tarif zur Anwendung gelangen kann.
 2
 
 Messen und Märkte: Gebührenverordnung
@@ -273,13 +334,14 @@ Anhang
 
 562.350
 
+Alle Handelsgeschäfte mit Jahresbewilligung erhalten jeweils eine Monatsrechnung. Teilnahmen ausserhalb der angemeldeten Markttage werden separat verrechnet. Die angemeldeten Tage sind einzuhalten, andernfalls ein anderer Tarif zur Anwendung gelangen kann.
 Handelsgeschäfte ohne Jahresbewilligung
 Kategorie 2
-Tagesgebühr:
-
 bis 6 m2
 (Mindestbelegung)
 ab 7 m2 zusätzlich
+
+Tagesgebühr:
 
 Administrationsgebühr pro Teilnahme
 
@@ -287,27 +349,38 @@ CHF 3.50 pro m2
 CHF 0.50 pro m2
 CHF 10
 
-Die Gebühren für Handelsgeschäfte ohne Jahresbewilligung sind jeweils vor Ort bar zu bezahlen.
-Verpflegungsgeschäfte mit Jahresbewilligung
+Verpflegungsgeschäfte
 Kategorie 3
-Teilnahme pro Woche:
-
-bis 6 m2
-(Mindestbelegung)
-
-CHF 60 pro m2
-
-5–6 Tage
-(Berechnung pro Monat)
-
+Jahresbewilligungen oder unterjährig befristete Bewilligungen
+Teilnahme an 5 – 6 Tagen pro Woche:
+bis 6 m2 (Mindestbelegung) pro Woche CHF 60 pro m2
 ab 7 m2 zusätzlich
 
-CHF 10 pro m2
+pro Woche CHF 10 pro m2
 
-Alle Verpflegungsgeschäfte mit Jahresbewilligung erhalten jeweils eine Monatsrechnung. Geschäfte,
-die sowohl Handels- wie auch Verpflegungsware anbieten, werden gemäss der entsprechenden Kategorie verrechnet, sofern ein klar getrennter Verkauf mit separater Theke stattfindet. Sollte eine räumlich klare Unterscheidung nicht möglich sein, kommen die Gebühren für Verpflegungsgeschäfte mit
-Jahresbewilligung zur Anwendung.
-4. Neuwarenmarkt:
+Teilnahme an 1 – 4 Tagen pro Woche:
+bis 6 m2 (Mindestbelegung) pro Tag CHF 7 pro m2
+ab 7 m2 zusätzlich
+
+pro Tag CHF 1 pro m2
+
+Tagesbewilligungen
+Für die Tagesbewilligung gilt der Tarif 1 – 4 Tage plus Administrationsgebühr von CHF 10
+Steh- oder Sitzflächen
+Separate Steh- oder Sitzflächen, sofern Platz vorhanden:
+Teilnahme an 5 – 6 Tagen pro Woche:
+pro m2
+
+pro Monat CHF 2.50
+
+Teilnahme an 1 – 4 Tagen pro Woche:
+pro m2
+
+pro Tag CHF 2.50
+
+Abrechnung
+Alle Verpflegungsgeschäfte erhalten jeweils eine Monatsrechnung. Geschäfte, die sowohl Handelswie auch Verpflegungsware anbieten, werden gemäss der entsprechenden Kategorie verrechnet, sofern ein klar getrennter Verkauf mit separater Theke stattfindet. Sollte eine räumlich klare Unterscheidung nicht möglich sein, kommen die Gebühren für Verpflegungsgeschäfte zur Anwendung.
+4. Neuwarenmarkt:3)
 Neuwarengeschäfte mit Jahresbewilligung
 Kategorie 1
 Standplatzgebühr mit mindestens 2 Laufmetern
@@ -318,39 +391,9 @@ Gebührenzuschlag für Tiefen von mehr als 3 Metern pro Tag
 
 CHF 10 pro Tiefenmeter
 
-Neuwarengeschäfte mit einer Jahresbewilligung erhalten eine Reduktion von 10% auf den Jahresgesamtbetrag.
+Neuwarengeschäfte mit einer Jahresbewilligung erhalten eine Reduktion von 10 % auf den Jahresgesamtbetrag.
 Neuwarengeschäfte ohne Jahresbewilligung
-Kategorie 2
-Standplatzgebühr mit mindestens 2 Laufmetern
-
-CHF 10 pro Laufmeter
-
-Gebührenzuschlag für Tiefen von mehr als 3 Metern pro Tag
-
-CHF 10 pro Tiefenmeter
-
-Verpflegungs- und Süsswarengeschäfte mit Jahresbewilligung
-Kategorie 3
-Standplatzgebühr mit mindestens 2 Laufmetern
-
-CHF 20 pro Laufmeter
-
-Verpflegungs- und Süsswarengeschäfte können als Ergänzung zum Neuwarenangebot zugelassen
-werden. Diese erhalten nur mit einer Jahresbewilligung (mit 10% Ermässigung) einen Standplatz.
-5. Flohmärkte:
-Flohmarktgeschäfte mit Jahresbewilligung
-Kategorie 1
-Standplatzgebühr mit mindestens 2 Laufmetern
-
-CHF 10 pro Laufmeter
-
-Flohmarktgeschäfte mit einer Jahresbewilligung erhalten eine Reduktion von 10% Ermässigung auf
-dem Jahresgesamtbetrag.
-Flohmarktgeschäfte ohne Jahresbewilligung
-Kategorie 2
-Standplatzgebühr mit mindestens 2 Laufmetern
-
-CHF 10 pro Laufmeter
+3) Fassung vom 26. September 2023, in Kraft seit 5. Oktober 2023 (KB 30.09.2023)
 
 3
 
@@ -360,14 +403,46 @@ Anhang
 
 562.350
 
-Verpflegungs- und Süsswarengeschäfte mit Jahresbewilligung
-Kategorie 3
+Kategorie 2
 Standplatzgebühr mit mindestens 2 Laufmetern
 
-CHF 20 pro Laufmeter
+CHF 10 pro Laufmeter
 
-Verpflegungs- und Süsswarengeschäfte können als Ergänzung zum Flohmarktangebot zugelassen
-werden. Diese erhalten nur mit einer Jahresbewilligung (mit 10% Ermässigung) einen Standplatz.
+Gebührenzuschlag für Tiefen von mehr als 3 Metern pro Tag
+
+CHF 10 pro Tiefenmeter
+
+Verpflegungsgeschäfte
+Kategorie 3
+bis 6 m2 (Mindestbelegung) pro Tag CHF 7 pro m2
+ab 7 m2 zusätzlich
+
+pro Tag CHF 1 pro m2
+
+Verpflegungsgeschäfte können als Ergänzung zum Neuwarenangebot zugelassen werden. Verpflegungsgeschäfte mit einer Jahresbewilligung erhalten eine Reduktion von 10 % auf den Jahresgesamtbetrag.
+5. Flohmärkte:4)
+Flohmarktgeschäfte mit Jahresbewilligung
+Kategorie 1
+Standplatzgebühr mit mindestens 2 Laufmetern
+
+CHF 10 pro Laufmeter
+
+Flohmarktgeschäfte mit einer Jahresbewilligung erhalten eine Reduktion von 10 % Ermässigung auf
+dem Jahresgesamtbetrag.
+Flohmarktgeschäfte ohne Jahresbewilligung
+Kategorie 2
+Standplatzgebühr mit mindestens 2 Laufmetern
+
+CHF 10 pro Laufmeter
+
+Verpflegungsgeschäfte
+Kategorie 3
+bis 6 m2 (Mindestbelegung) pro Tag CHF 7 pro m2
+ab 7 m2 zusätzlich
+
+pro Tag CHF 1 pro m2
+
+Verpflegungsgeschäfte können als Ergänzung zum Flohmarktangebot zugelassen werden. Verpflegungsgeschäfte mit einer Jahresbewilligung erhalten eine Reduktion von 10% auf den Jahresgesamtbetrag.
 6. Quartiermärkte:
 Berechnung nach
 Gesamtfläche des
@@ -377,16 +452,11 @@ Mindestbelegung 50 m2
 
 CHF 1.10 pro m2
 
-7. Weihnachtsbaummarkt:
-Berechnung nach Platzvergabe
-Administrationsgebühr
+7. Weihnachtsbaummarkt:5)
+8. Zirkusse:6)
 
-CHF 300 pro Platz
-CHF 50 pro Platzvergabe
+4) Fassung vom 26. September 2023, in Kraft seit 5. Oktober 2023 (KB 30.09.2023)
+5) Aufgehoben am 26. September 2023, in Kraft seit 5. Oktober 2023 (KB 30.09.2023)
+6) Ziff. 8 aufgehoben durch RRB vom 17. 9. 2013 (wirksam seit 1. 1. 2014).
 
-8. Zirkusse:2)
-
-2)
-
-Ziff. 8 aufgehoben durch RRB vom 17. 9. 2013 (wirksam seit 1. 1. 2014).
 4
