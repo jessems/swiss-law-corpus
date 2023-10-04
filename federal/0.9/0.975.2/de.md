@@ -4,8 +4,8 @@ sr: "0.975.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/982_1022_938"
 title: "Übereinkommen vom 18. März 1965 zur Beilegung von Investitionsstreitigkeiten zwischen Staaten und Angehörigen anderer Staaten"
 lang: "de"
-version: "2020-12-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20201216/de/xml/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20201216-de-xml-2.xml"
+version: "2023-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20231005/de/xml/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20231005-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 15. Mai 1968
 
 In Kraft getreten für die Schweiz am 14. Juni 1968
 
-(Stand am 16. Dezember 2020)
+(Stand am 5. Oktober 2023)
 
 *Präambel*
 
@@ -174,10 +174,10 @@ Können die Ausgaben des Zentrums nicht aus den für die Inanspruchnahme seiner 
 
 ###### Art. 18
 
-Das Zentrum besitzt volle internationale Rechtspersönlichkeit. Es besitzt unter anderem die Fähigkeit,
+Das Zentrum besitzt volle internationale Rechtspersönlichkeit. Es besitzt unter anderem die Fähigkeit:
 
-- a. Verträge zu schliessen,
-- b. bewegliches und unbewegliches Vermögen zu erwerben und darüber zu verfügen,
+- a. Verträge zu schliessen;
+- b. bewegliches und unbewegliches Vermögen zu erwerben und darüber zu verfügen;
 - c. vor Gericht zu klagen und verklagt zu werden.
 
 ###### Art. 19
@@ -190,9 +190,9 @@ Das Zentrum, sein Eigentum und seine sonstigen Vermögenswerte geniessen Immunit
 
 ###### Art. 21
 
-Der Vorsitzende, die Mitglieder des Verwaltungsrats, die als Vermittler, Schiedsrichter oder Mitglieder eines in Artikel 52 Absatz 3 vorgesehenen Ausschusses tätigen Personen sowie die Bediensteten des Sekretariats
+Der Vorsitzende, die Mitglieder des Verwaltungsrats, die als Vermittler, Schiedsrichter oder Mitglieder eines in Artikel 52 Absatz 3 vorgesehenen Ausschusses tätigen Personen sowie die Bediensteten des Sekretariats:
 
-- a. sind wegen der von ihnen in Ausübung ihrer amtlichen Tätigkeit vorgenommenen Handlungen von der Gerichtsbarkeit befreit, falls nicht das Zentrum diese Immunität aufhebt,
+- a. sind wegen der von ihnen in Ausübung ihrer amtlichen Tätigkeit vorgenommenen Handlungen von der Gerichtsbarkeit befreit, falls nicht das Zentrum diese Immunität aufhebt;
 - b. geniessen, falls sie nicht Angehörige des Staates sind, in dem sie ihre amtliche Tätigkeit ausüben, dieselben Befreiungen auf dem Gebiet der Einwanderung, der Ausländermeldepflicht, der Wehrpflicht und der Pflicht zu ähnlichen Leistungen sowie dieselben Erleichterungen im Devisen- und Reiseverkehr, wie sie von den Vertragsstaaten den in vergleichbarem Rang stehenden Vertretern und Bediensteten anderer Vertragsstaaten gewährt werden.
 
 ###### Art. 22
@@ -223,7 +223,7 @@ Artikel 21 findet auf die Personen Anwendung, die als Parteien, Bevollmächtigte
 
 Der Ausdruck «Angehöriger eines anderen Vertragsstaats» bedeutet:
 
-- a. jede natürliche Person, die im Zeitpunkt, zu dem die Parteien der Unterwerfung der Streitigkeit unter ein Vergleichs- oder Schiedsverfahren zugestimmt haben, sowie im Zeitpunkt, zu dem das Begehren nach Artikel 28 Absatz 3 oder nach Artikel 36 Absatz 3 registriert worden ist, die Staatsangehörigkeit eines anderen Vertragsstaats besessen hat als des Staates, der Streitpartei ist; ausgenommen sind Personen, die in einem dieser Zeitpunkte auch die Staatsangehörigkeit des Vertragsstaats besessen haben, der Streitpartei ist,
+- a. jede natürliche Person, die im Zeitpunkt, zu dem die Parteien der Unterwerfung der Streitigkeit unter ein Vergleichs- oder Schiedsverfahren zugestimmt haben, sowie im Zeitpunkt, zu dem das Begehren nach Artikel 28 Absatz 3 oder nach Artikel 36 Absatz 3 registriert worden ist, die Staatsangehörigkeit eines anderen Vertragsstaats besessen hat als des Staates, der Streitpartei ist; ausgenommen sind Personen, die in einem dieser Zeitpunkte auch die Staatsangehörigkeit des Vertragsstaats besessen haben, der Streitpartei ist;
 - b. jede juristische Person, die im Zeitpunkt, zu dem die Parteien der Unterwerfung der Streitigkeit unter ein Vergleichs- oder Schiedsverfahren zugestimmt haben, die Staatsangehörigkeit eines anderen Vertragsstaats besessen hat als des Staates, der Streitpartei ist, sowie jede juristische Person, die im gleichen Zeitpunkt die Staatsangehörigkeit des Vertragsstaats besessen hat, der Streitpartei ist, wenn die Parteien übereingekommen sind, diese juristische Person wegen der von ausländischen Interessen über sie ausgeübten Kontrolle als Angehörigen eines anderen Vertragsstaats im Sinne dieses Übereinkommens zu betrachten.
 
 <sup>(3)</sup> Die Zustimmung einer von einem Vertragsstaat abhängigen Gebietskörperschaft oder Stelle bedarf der Genehmigung dieses Staates, sofern er nicht dem Zentrum mitteilt, dass die Genehmigung nicht erforderlich ist.
@@ -346,9 +346,9 @@ Die Mehrheit der Schiedsrichter muss anderen Staaten als demjenigen, der Streitp
 
 ###### Art. 43
 
-Sofern die Parteien nicht anderes vereinbaren, kann das Gericht, wenn es dies für nötig hält, jederzeit während des Verfahrens
+Sofern die Parteien nicht anderes vereinbaren, kann das Gericht, wenn es dies für nötig hält, jederzeit während des Verfahrens:
 
-- a. die Parteien auffordern, alle Urkunden oder sonstigen Beweismittel vorzulegen,
+- a. die Parteien auffordern, alle Urkunden oder sonstigen Beweismittel vorzulegen;
 - b. sich an Ort und Stelle begeben und dort alle Untersuchungen vornehmen, die es für erforderlich erachtet.
 
 ###### Art. 44
@@ -413,10 +413,10 @@ Sofern die Parteien nichts anderes vereinbaren, kann das Gericht, wenn die Umst�
 
 Jede Partei kann beim Generalsekretär schriftlich die Aufhebung eines Schiedsspruchs aus einem oder mehreren der folgenden Gründe beantragen:
 
-- a. nicht ordnungsgemässe Bildung des Gerichts,
-- b. offensichtliche Überschreitung der Befugnisse des Gerichts,
-- c. Bestechung eines Mitglieds des Gerichts,
-- d. schwerwiegende Abweichung von einer grundlegenden Verfahrensvorschrift,
+- a. nicht ordnungsgemässe Bildung des Gerichts;
+- b. offensichtliche Überschreitung der Befugnisse des Gerichts;
+- c. Bestechung eines Mitglieds des Gerichts;
+- d. schwerwiegende Abweichung von einer grundlegenden Verfahrensvorschrift;
 - e. Fehlen der Begründung des Schiedsspruchs.
 
 <sup>(2)</sup> Der Antrag ist binnen 120 Tagen nach Erlass des Schiedsspruchs zu stellen, sofern nicht die Aufhebung wegen Bestechung verlangt wird; in diesem Fall ist der Antrag binnen 120 Tagen nach Entdecken der Bestechung, jedenfalls aber binnen drei Jahren nach Erlass des Schiedsspruchs zu stellen.
@@ -495,7 +495,7 @@ Die Vergleichs- und Schiedsverfahren finden vorbehaltlich der folgenden Bestimmu
 
 Wenn die Parteien dies beschliessen, können Vergleichs- und Schiedsverfahren stattfinden:
 
-- a. am Sitz des Ständigen Schiedshofs oder einer anderen geeigneten öffentlichen oder privaten Institution, mit der das Zentrum entsprechende Abmachungen getroffen hat,
+- a. am Sitz des Ständigen Schiedshofs oder einer anderen geeigneten öffentlichen oder privaten Institution, mit der das Zentrum entsprechende Abmachungen getroffen hat;
 - b. an jedem anderen von der Kommission oder dem Gericht nach Konsultierung des Generalsekretärs gebilligten Ort.
 
 # Kapitel VIII Streitigkeiten zwischen Vertragsstaaten
@@ -554,13 +554,13 @@ Die Verwahrstelle lässt dieses Übereinkommen nach Artikel 102 der Satzung der 
 
 ###### Art. 75
 
-Die Verwahrstelle notifiziert allen Unterzeichnerstaaten
+Die Verwahrstelle notifiziert allen Unterzeichnerstaaten:
 
-- a. die Unterzeichnungen nach Artikel 67,
-- b. die Hinterlegung von Ratifikations-, Annahme- oder Genehmigungsurkunden nach Artikel 73,
-- c. den Tag des Inkrafttretens dieses Übereinkommens nach Artikel 68,
-- d. die Ausnahmen von der räumlichen Anwendung nach Artikel 70,
-- e. den Tag des Inkrafttretens jeder Änderung dieses Übereinkommens nach Artikel 66,
+- a. die Unterzeichnungen nach Artikel 67;
+- b. die Hinterlegung von Ratifikations-, Annahme- oder Genehmigungsurkunden nach Artikel 73;
+- c. den Tag des Inkrafttretens dieses Übereinkommens nach Artikel 68;
+- d. die Ausnahmen von der räumlichen Anwendung nach Artikel 70;
+- e. den Tag des Inkrafttretens jeder Änderung dieses Übereinkommens nach Artikel 66;
 - f. die Kündigung nach Artikel 71.
 
 Geschehen zu Washington in englischer, französischer und spanischer Sprache, wobei jeder Wortlauf gleichermassen verbindlich ist, in einer Urschrift, die im Archiv der Internationalen Bank für Wiederaufbau und Entwicklung hinterlegt bleibt, welche durch ihre nachstehende Unterschrift angezeigt hat, dass sie die ihr in diesem Übereinkommen zugewiesenen Aufgaben annimmt.
@@ -572,7 +572,7 @@ Für die Internationale Bank für Wiederaufbau und Entwicklung
 
 <sup>18.</sup> März 1965
 
-Geltungsbereich am 16. Dezember 2020
+Geltungsbereich am 5. Oktober 2023
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -580,6 +580,7 @@ Geltungsbereich am 16. Dezember 2020
 | Ägypten | 3. Mai | 1972 | 2. Juni | 1972 |
 | Albanien | 15. Oktober | 1991 | 14. November | 1991 |
 | Algerien | 21. Februar | 1996 | 22. März | 1996 |
+| Angola | 21. September | 2022 | 21. Oktober | 2022 |
 | Argentinien | 19. Oktober | 1994 | 18. November | 1994 |
 | Armenien | 16. September | 1992 | 16. Oktober | 1992 |
 | Aserbaidschan | 18. September | 1992 | 18. Oktober | 1992 |
@@ -593,7 +594,7 @@ Geltungsbereich am 16. Dezember 2020
 | Benin | 6. September | 1966 | 14. Oktober | 1966 |
 | Bosnien und Herzegowina | 14. Mai | 1997 | 13. Juni | 1997 |
 | Botsuana | 15. Januar | 1970 | 14. Februar | 1970 |
-| Brunei | 16. Februar | 2002 | 16. Oktober | 2002 |
+| Brunei | 16. September | 2002 | 16. Oktober | 2002 |
 | Bulgarien | 13. April | 2001 | 13. Mai | 2001 |
 | Burkina Faso | 29. August | 1966 | 14. Oktober | 1966 |
 | Burundi | 5. November | 1969 | 5. Dezember | 1969 |
@@ -607,6 +608,7 @@ Geltungsbereich am 16. Dezember 2020
 | Färöer | 30. Oktober | 1968 | 30. Oktober | 1968 |
 | Deutschland | 18. April | 1969 | 18. Mai | 1969 |
 | Dschibuti | 9. Juni | 2020 | 9. Juli | 2020 |
+| Ecuador | 4. August | 2021 | 3. September | 2021 |
 | El Salvador | 6. März | 1984 | 5. April | 1984 |
 | Estland | 23. Juni | 1992 | 23. Juli | 1992 |
 | Eswatini | 14. Juni | 1971 | 14. Juli | 1971 |
@@ -641,6 +643,7 @@ Geltungsbereich am 16. Dezember 2020
 | Kasachstan | 21. September | 2000 | 21. Oktober | 2000 |
 | Katar | 21. Dezember | 2010 | 20. Januar | 2011 |
 | Kenia | 3. Januar | 1967 | 2. Februar | 1967 |
+| Kirgisistan | 21. April | 2022 | 21. Mai | 2022 |
 | Kolumbien | 15. Juli | 1997 | 14. August | 1997 |
 | Komoren | 7. November | 1978 | 7. Dezember | 1978 |
 | Kongo (Brazzaville) | 23. Juni | 1966 | 14. Oktober | 1966 |
@@ -676,7 +679,7 @@ Geltungsbereich am 16. Dezember 2020
 | Niederlande | 14. September | 1966 | 14. Oktober | 1966 |
 | Aruba | 14. September | 1966 | 14. Oktober | 1966 |
 | Curaçao | 14. September | 1966 | 14. Oktober | 1966 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 14. September | 1966 | 14. Oktober | 1966 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 14. September | 1966 | 14. Oktober | 1966 |
 | Sint Maarten | 14. September | 1966 | 14. Oktober | 1966 |
 | Niger | 14. November | 1966 | 14. Dezember | 1966 |
 | Nigeria | 23. August | 1965 | 14. Oktober | 1966 |
@@ -741,7 +744,7 @@ Geltungsbereich am 16. Dezember 2020
 | Jersey |  |  | 1. Juli | 1979 |
 | Zentralafrikanische Republik | 23. Februar | 1966 | 14. Oktober | 1966 |
 | Zypern | 25. November | 1966 | 25. Dezember | 1966 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Bank für Wiederaufbau und Entwicklung: https://icsid.worldbank.org/resources/lists/measures-by-member-states-ICSID/8 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Übereinkommen gilt nicht für die Cook-Inseln, Niue und Tokelau. |  |  |  |  |
 
 [^1]: AS 1968 981

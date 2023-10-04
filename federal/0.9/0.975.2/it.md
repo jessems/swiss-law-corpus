@@ -4,8 +4,8 @@ sr: "0.975.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/982_1022_938"
 title: "Convenzione del 18 marzo 1965 per la composizione delle controversie relative agli investimenti fra Stati e cittadini d'altri Stati"
 lang: "it"
-version: "2020-12-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20201216/it/xml/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20201216-it-xml-2.xml"
+version: "2023-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20231005/it/xml/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20231005-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,9 @@ Traduzione
 
 Convenzione<br>per la composizione delle controversie relative agli investimenti fra Stati e cittadini d’altri Stati
 
-Conchiusa a Washington il 18 marzo 1965
+Conchiusa a Washington il 18 marzo 1965<br>Firmata dalla Svizzera il 22 settembre 1967<br>Approvata dall’Assemblea federale il 12 marzo 1968[^1]<br>Deposito dell’istrumento di ratificazione da parte della Svizzera il 15 maggio 1968<br>Data dell’entrata in vigore per la Svizzera il 14 giugno 1968
 
-Firmata dalla Svizzera il 22 settembre 1967
-
-Approvata dall’Assemblea federale il 12 marzo 1968[^1]
-
-Deposito dell’istrumento di ratificazione da parte della Svizzera: 15 maggio 1968
-
-Data dell’entrata in vigore per la Svizzera: 14 giugno 1968
-
-(Stato 16 dicembre 2020) (Stato 16 dicembre 2020)
+(Stato 5 ottobre 2023)
 
 *Preambolo*
 
@@ -218,8 +210,8 @@ Le disposizioni dell’articolo 21 sono applicabili alle persone che partecipano
 
 2) «Cittadino d’un altro Stato contraente» indica:
 
-- a. Tutte le persone fisiche che possiedono la nazionalità di uno Stato contraente che non sia Parte nella controversia alla data in cui le Parti hanno convenuto di sottoporre la controversia alla procedura di conciliazione o d’arbitrato oppure alla data in cui la richiesta è stata registrata conformemente all’articolo 28, capoverso 3) o 36, capoverso 3, eccettuate quelle persone che, in una qualsiasi di tali date, sono ugualmente in possesso della nazionalità dello Stato contraente Parte nella controversia;
-- b. Tutte le persone giuridiche che possiedono la nazionalità di uno Stato contraente, che non sia Parte nella controversia, alla data in cui le Parti hanno convenuto di sottoporre la controversia alla procedura di conciliazione o d’arbitrato, come pure tutte le persone giuridiche aventi la nazionalità dello Stato contraente, Parte nella controversia alla data di cui sopra, ma che le Parti hanno convenuto, ai sensi della presente Convenzione, di considerare nazionali d’un altro Stato contraente, in ragione del controllo esercitato su di essi da interessi esteri.
+- a. tutte le persone fisiche che possiedono la nazionalità di uno Stato contraente che non sia Parte nella controversia alla data in cui le Parti hanno convenuto di sottoporre la controversia alla procedura di conciliazione o d’arbitrato oppure alla data in cui la richiesta è stata registrata conformemente all’articolo 28, capoverso 3) o 36, capoverso 3, eccettuate quelle persone che, in una qualsiasi di tali date, sono ugualmente in possesso della nazionalità dello Stato contraente Parte nella controversia;
+- b. tutte le persone giuridiche che possiedono la nazionalità di uno Stato contraente, che non sia Parte nella controversia, alla data in cui le Parti hanno convenuto di sottoporre la controversia alla procedura di conciliazione o d’arbitrato, come pure tutte le persone giuridiche aventi la nazionalità dello Stato contraente, Parte nella controversia alla data di cui sopra, ma che le Parti hanno convenuto, ai sensi della presente Convenzione, di considerare nazionali d’un altro Stato contraente, in ragione del controllo esercitato su di essi da interessi esteri.
 
 3) Il consenso dato da una collettività pubblica o da un ente dipendente da uno Stato contraente è subordinato all’approvazione di detto Stato, salvo se quest’ultimo comunichi all’Ufficio che l’approvazione di cui sopra non è necessaria.
 
@@ -254,7 +246,7 @@ Il consenso delle Parti alla procedura d’arbitrato, giusta la presente Convenz
 1) La Commissione di conciliazione (appresso Commissione) è costituita appena possibile dopo l’avvenuta registrazione della richiesta conformemente all’articolo 28.
 
 - 2) a. La Commissione si compone di un conciliatore unico oppure d’un numero dispari di conciliatori, nominati conformemente all’accordo delle Parti.
-  - b. In mancanza d’accordo fra le Parti sul numero dei conciliatori e sul sistema di nomina, la Commissione si comporrà di tre conciliatori; ogni Parte ne nomina uno mentre il terzo, che funge da Presidente della Commissione, è eletto di comune accordo fra le Parti.
+- b. In mancanza d’accordo fra le Parti sul numero dei conciliatori e sul sistema di nomina, la Commissione si comporrà di tre conciliatori; ogni Parte ne nomina uno mentre il terzo, che funge da Presidente della Commissione, è eletto di comune accordo fra le Parti.
 
 ###### Art. 30
 
@@ -307,7 +299,7 @@ Salvo contraria disposizione fra le Parti, nessuna di esse può, in occasione di
 1) Il Tribunale arbitrale (dappresso: Tribunale) è costituito il più presto possibile, dopo la registrazione d’una domanda conformemente all’articolo 36.
 
 - 2) a. Il Tribunale è composto di un arbitro unico o d’un numero dispari di essi, designati conformemente all’accordo delle Parti.
-  - b. Se le Parti non s’accordano sul numero degli arbitri e sul modo di designarli, il Tribunale sarà composto di tre arbitri; ciascuna Parte ne nomina uno, e il terzo, che presiede il Tribunale, è designato d’intesa fra le Parti.
+- b. Se le Parti non s’accordano sul numero degli arbitri e sul modo di designarli, il Tribunale sarà composto di tre arbitri; ciascuna Parte ne nomina uno, e il terzo, che presiede il Tribunale, è designato d’intesa fra le Parti.
 
 ###### Art. 38
 
@@ -565,13 +557,14 @@ Per la Banca Internazionale per la Ricostruzione e il Promovimento economico:
 
 18 marzo 1965
 
-Campo d’applicazione il 16 dicembre 2020
+Campo d’applicazione il 5 ottobre 2023
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 25 giugno | 1968 | 25 luglio | 1968 |
 | Albania | 15 ottobre | 1991 | 14 novembre | 1991 |
 | Algeria | 21 febbraio | 1996 | 22 marzo | 1996 |
+| Angola | 21 settembre | 2022 | 21 ottobre | 2022 |
 | Arabia Saudita | 8 maggio | 1980 | 7 giugno | 1980 |
 | Argentina | 19 ottobre | 1994 | 18 novembre | 1994 |
 | Armenia | 16 settembre | 1992 | 16 ottobre | 1992 |
@@ -587,7 +580,7 @@ Campo d’applicazione il 16 dicembre 2020
 | Benin | 6 settembre | 1966 | 14 ottobre | 1966 |
 | Bosnia e Erzegovina | 14 maggio | 1997 | 13 giugno | 1997 |
 | Botswana | 15 gennaio | 1970 | 14 febbraio | 1970 |
-| Brunei | 16 febbraio | 2002 | 16 ottobre | 2002 |
+| Brunei | 16 settembre | 2002 | 16 ottobre | 2002 |
 | Bulgaria | 13 aprile | 2001 | 13 maggio | 2001 |
 | Burkina Faso | 29 agosto | 1966 | 14 ottobre | 1966 |
 | Burundi | 5 novembre | 1969 | 5 dicembre | 1969 |
@@ -612,6 +605,7 @@ Campo d’applicazione il 16 dicembre 2020
 | Croazia | 22 settembre | 1998 | 22 ottobre | 1998 |
 | Danimarca | 24 aprile | 1968 | 24 maggio | 1968 |
 | Isole Faeröer | 30 ottobre | 1968 | 30 ottobre | 1968 |
+| Ecuador | 4 agosto | 2021 | 3 settembre | 2021 |
 | Egitto | 3 maggio | 1972 | 2 giugno | 1972 |
 | El Salvador | 6 marzo | 1984 | 5 aprile | 1984 |
 | Emirati Arabi Uniti | 23 dicembre | 1981 | 22 gennaio | 1982 |
@@ -645,6 +639,7 @@ Campo d’applicazione il 16 dicembre 2020
 | Italia | 29 marzo | 1971 | 28 aprile | 1971 |
 | Kazakstan | 21 settembre | 2000 | 21 ottobre | 2000 |
 | Kenya | 3 gennaio | 1967 | 2 febbraio | 1967 |
+| Kirghizistan | 21 aprile | 2022 | 21 maggio | 2022 |
 | Kosovo | 29 giugno | 2009 | 29 luglio | 2009 |
 | Kuwait | 2 febbraio | 1979 | 4 marzo | 1979 |
 | Lesotho | 8 luglio | 1969 | 7 agosto | 1969 |
@@ -679,7 +674,7 @@ Campo d’applicazione il 16 dicembre 2020
 | Paesi Bassi | 14 settembre | 1966 | 14 ottobre | 1966 |
 | Aruba | 14 settembre | 1966 | 14 ottobre | 1966 |
 | Curaçao | 14 settembre | 1966 | 14 ottobre | 1966 |
-| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 14 settembre | 1966 | 14 ottobre | 1966 |
+| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 14 settembre | 1966 | 14 ottobre | 1966 |
 | Sint Maarten | 14 settembre | 1966 | 14 ottobre | 1966 |
 | Pakistan | 15 settembre | 1966 | 15 ottobre | 1966 |
 | Panama | 8 aprile | 1996 | 8 maggio | 1996 |
@@ -734,7 +729,7 @@ Campo d’applicazione il 16 dicembre 2020
 | Yemen | 21 ottobre | 2004 | 20 novembre | 2004 |
 | Zambia | 17 giugno | 1970 | 17 luglio | 1970 |
 | Zimbabwe | 20 maggio | 1994 | 19 giugno | 1994 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet della Banca Internazionale per la Ricostruzione e lo Sviluppo: https://icsid.worldbank.org/resources/lists/measures-by-member-states-ICSID/8, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> La Conv. non vale per le Isole Cook, Niue e Tokélau. |  |  |  |  |
 
 [^1]: RU 1968 938; FF 1967 II 1460 ediz. franc. 1442 ediz. ted. RU 1968 937
