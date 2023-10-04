@@ -4,30 +4,22 @@ sr: "0.975.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/982_1022_938"
 title: "Convention du 18 mars 1965 pour le Règlement des Différends relatifs aux Investissements entre États et Ressortissants d'autres États"
 lang: "fr"
-version: "2020-12-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20201216/fr/xml/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20201216-fr-xml-2.xml"
+version: "2023-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20231005/fr/xml/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20231005-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.975.2
 
-RO **1968** 1022; FF **1967** II 1460
+<sup></sup>RO **1968** 1022; FF **1967** II 1460
 
 Texte original
 
 Convention<br>pour le Règlement des différends relatifs aux investissements entre États et ressortissants d’autres États
 
-Conclue à Washington le 18 mars 1965
+Conclue à Washington le 18 mars 1965<br>Signée par la Suisse le 22 septembre 1967<br>Approuvée par l’Assemblée fédérale le 12 mars 1968[^1]<br>Instrument de ratification déposé par la Suisse le 15 mai 1968<br>Entrée en vigueur pour la Suisse le 14 juin 1968
 
-Signée par la Suisse le 22 septembre 1967
-
-Approuvée par l’Assemblée fédérale le 12 mars 1968[^1]
-
-Instrument de ratification déposé par la Suisse le 15 mai 1968
-
-Entrée en vigueur pour la Suisse le 14 juin 1968
-
-(Etat le 16 décembre 2020)
+(État le 5 octobre 2023)
 
 *Préambule*
 
@@ -573,7 +565,7 @@ Pour la Banque Internationale pour la Reconstruction et le Développement:
 
 18 mars 1965
 
-Champ d’application le 16 décembre 2020
+Champ d’application le 5 octobre 2023
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -581,6 +573,7 @@ Champ d’application le 16 décembre 2020
 | Albanie | 15 octobre | 1991 | 14 novembre | 1991 |
 | Algérie | 21 février | 1996 | 22 mars | 1996 |
 | Allemagne | 18 avril | 1969 | 18 mai | 1969 |
+| Angola | 21 septembre | 2022 | 21 octobre | 2022 |
 | Arabie Saoudite | 8 mai | 1980 | 7 juin | 1980 |
 | Argentine | 19 octobre | 1994 | 18 novembre | 1994 |
 | Arménie | 16 septembre | 1992 | 16 octobre | 1992 |
@@ -596,7 +589,7 @@ Champ d’application le 16 décembre 2020
 | Bénin | 6 septembre | 1966 | 14 octobre | 1966 |
 | Bosnie et Herzégovine | 14 mai | 1997 | 13 juin | 1997 |
 | Botswana | 15 janvier | 1970 | 14 février | 1970 |
-| Brunéi | 16 février | 2002 | 16 octobre | 2002 |
+| Brunéi | 16 septembre | 2002 | 16 octobre | 2002 |
 | Bulgarie | 13 avril | 2001 | 13 mai | 2001 |
 | Burkina Faso | 29 août | 1966 | 14 octobre | 1966 |
 | Burundi | 5 novembre | 1969 | 5 décembre | 1969 |
@@ -605,7 +598,7 @@ Champ d’application le 16 décembre 2020
 | Canada | 1<sup>er</sup> novembre | 2013 | 1<sup>er</sup> décembre | 2013 |
 | Cap-Vert | 27 décembre | 2010 | 26 janvier | 2011 |
 | Chili | 24 septembre | 1991 | 24 octobre | 1991 |
-| Chine<sup>*</sup> | 7 janvier | 1993 | 6 février | 1993 |
+| Chine* | 7 janvier | 1993 | 6 février | 1993 |
 | Hong Kong | 4 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
 | Macao | 13 décembre | 1999 | 20 décembre | 1999 |
 | Chypre | 25 novembre | 1966 | 25 décembre | 1966 |
@@ -623,6 +616,7 @@ Champ d’application le 16 décembre 2020
 | Égypte | 3 mai | 1972 | 2 juin | 1972 |
 | El Salvador | 6 mars | 1984 | 5 avril | 1984 |
 | Émirats arabes unis | 23 décembre | 1981 | 22 janvier | 1982 |
+| Équateur | 4 août | 2021 | 3 septembre | 2021 |
 | Espagne | 18 août | 1994 | 17 septembre | 1994 |
 | Estonie | 23 juin | 1992 | 23 juillet | 1992 |
 | Eswatini | 14 juin | 1971 | 14 juillet | 1971 |
@@ -654,6 +648,7 @@ Champ d’application le 16 décembre 2020
 | Jordanie | 30 octobre | 1972 | 29 novembre | 1972 |
 | Kazakhstan | 21 septembre | 2000 | 21 octobre | 2000 |
 | Kenya | 3 janvier | 1967 | 2 février | 1967 |
+| Kirghizistan | 21 avril | 2022 | 21 mai | 2022 |
 | Kosovo | 29 juin | 2009 | 29 juillet | 2009 |
 | Koweït | 2 février | 1979 | 4 mars | 1979 |
 | Lesotho | 8 juillet | 1969 | 7 août | 1969 |
@@ -683,7 +678,7 @@ Champ d’application le 16 décembre 2020
 | Niger | 14 novembre | 1966 | 14 décembre | 1966 |
 | Nigéria | 23 août | 1965 | 14 octobre | 1966 |
 | Norvège | 16 août | 1967 | 15 septembre | 1967 |
-| Nouvelle-Zélande<sup>a</sup> | 2 avril | 1980 | 2 mai | 1980 |
+| Nouvelle-Zélande <sup>a</sup> | 2 avril | 1980 | 2 mai | 1980 |
 | Oman | 24 juillet | 1995 | 23 août | 1995 |
 | Ouganda | 7 juin | 1966 | 14 octobre | 1966 |
 | Ouzbékistan | 26 juillet | 1995 | 25 août | 1995 |
@@ -694,7 +689,7 @@ Champ d’application le 16 décembre 2020
 | Pays-Bas | 14 septembre | 1966 | 14 octobre | 1966 |
 | Aruba | 14 septembre | 1966 | 14 octobre | 1966 |
 | Curaçao | 14 septembre | 1966 | 14 octobre | 1966 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 14 septembre | 1966 | 14 octobre | 1966 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 14 septembre | 1966 | 14 octobre | 1966 |
 | Sint Maarten | 14 septembre | 1966 | 14 octobre | 1966 |
 | Pérou | 9 août | 1993 | 8 septembre | 1993 |
 | Philippines | 17 novembre | 1978 | 17 décembre | 1978 |
@@ -703,7 +698,7 @@ Champ d’application le 16 décembre 2020
 | République centrafricaine | 23 février | 1966 | 14 octobre | 1966 |
 | République tchèque | 23 mars | 1993 | 22 avril | 1993 |
 | Roumanie | 12 septembre | 1975 | 12 octobre | 1975 |
-| Royaume-Uni<sup>*</sup> | 19 décembre | 1966 | 18 janvier | 1967 |
+| Royaume-Uni* | 19 décembre | 1966 | 18 janvier | 1967 |
 | Guernesey |  |  | 10 décembre | 1968 |
 | Île de Man |  |  | 1<sup>er</sup> novembre | 1983 |
 | Jersey |  |  | 1<sup>er</sup> juillet | 1979 |
@@ -742,7 +737,7 @@ Champ d’application le 16 décembre 2020
 | Yémen | 21 octobre | 2004 | 20 novembre | 2004 |
 | Zambie | 17 juin | 1970 | 17 juillet | 1970 |
 | Zimbabwe | 20 mai | 1994 | 19 juin | 1994 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>La convention n’est pas applicable aux Îles Cook, à Nioué et Tokelau. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse de la Banque Internationale pour la Reconstruction et le Développement : https://icsid.worldbank.org/resources/lists/measures-by-member-states-ICSID/8, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La convention n’est pas applicable aux Îles Cook, à Nioué et Tokelau. |  |  |  |  |
 
 [^1]: RO 1968 1021
 [^2]: RS 120
