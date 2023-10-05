@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2023-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20230930/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20230930-it-xml-2.xml"
+version: "2023-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20231006/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20231006-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 30 settembre 2023)
+del 4 marzo 2022 (Stato 6 ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -2342,7 +2342,7 @@ Allegato 20
 |  | 8407 | Motori a pistone alternativo o rotativo, con accensione a scintilla (motori a scoppio) |
 |  | 8408 | Motori a pistone, con accensione per compressione (motori diesel o semi-diesel) |
 |  | 8409 | Parti riconoscibili come destinate, esclusivamente o principalmente, ai motori delle voci 8407 o 8408 |
-|  | 8411 | Turboreattori, turbopropulsori e altre turbine a gas, esclusi pezzi di turboreattori o di turboeliche della voce 8411 91 |
+|  | 8411 | Turboreattori, turbopropulsori e altre turbine a gas |
 |  | 8412 | Altri motori e macchine motrici |
 |  | 8413 | Pompe per liquidi, anche aventi un dispositivo misuratore; elevatori per liquidi |
 |  | 8414 | Pompe per aria o per vuoto, compressori di aria o di altri gas e ventilatori; cappe aspiranti, a estrazione o a riciclaggio, con ventilatore incorporato, anche filtranti; cabine di biosicurezza a tenuta di gas, anche filtranti |
