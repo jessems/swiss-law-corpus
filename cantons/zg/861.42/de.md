@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.42"
 title: "Verordnung betreffend Sozialhilfe für Personen aus dem Asylbereich"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193075/de"
+version: "2023-10-06"
+source: "https://www.lexfind.ch/tolv/243593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21210"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 betreffend Sozialhilfe für Personen aus dem Asylbereich
-Vom 27. Januar 2009 (Stand 1. Januar 2021)
+Vom 27. Januar 2009 (Stand 6. Oktober 2023)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 12bis des Gesetzes über die Sozialhilfe im Kanton Zug (Sozialhilfegesetz [SHG]) vom 16. Dezember 19821),
@@ -34,7 +34,7 @@ Asylentscheid, welche Nothilfe beanspruchen (§§ 9–11).
 Grundsatz
 1
 Soweit diese Verordnung nichts Abweichendes regelt, sind für die Ausgestaltung und Bemessung der Unterstützung sowie für die persönliche Hilfe
-für Personen aus dem Asylbereich, welche nicht im Besitz einer Niederlassungsbewilligung sind, die Sozialhilfegesetzgebung 2) und die Richtlinien
+für Personen aus dem Asylbereich, welche nicht im Besitz einer Niederlassungsbewilligung sind, die Sozialhilfegesetzgebung2) und die Richtlinien
 der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) sinngemäss anwendbar.
 
 1)
@@ -72,12 +72,12 @@ Unterstützungsrichtlinien
 1
 Für die Bemessung der Unterstützung von Personen ohne Aufenthaltsbewilligung (B-Ausweis) legt die Direktion des Innern Unterstützungsrichtlinien fest. Die zur Anwendung gelangenden Ansätze sind tiefer als in der ordentlichen Sozialhilfe und berücksichtigen die Entwicklung der Bundesabgeltung.
 2
-Paragraph 15bis Abs. 3 des Sozialhilfegesetzes vom 16. Dezember 19821)
-sowie die Richtlinien über die Ausgestaltung und Bemessung von Soziallöhnen im Rahmen von Integrationsprojekten vom 15. Dezember 19982)
+Paragraph 15bis Abs. 3 des Sozialhilfegesetzes vom 16. Dezember 19823)
+sowie die Richtlinien über die Ausgestaltung und Bemessung von Soziallöhnen im Rahmen von Integrationsprojekten vom 15. Dezember 19984)
 finden keine Anwendung.
 
-1)
-2)
+3)
+4)
 
 2
 
@@ -97,10 +97,8 @@ Durchgangsstation
 1
 Das kantonale Sozialamt sorgt für die Erstaufnahme in einer Durchgangsstation und für eine angemessene Betreuung.
 1a
-Die Nutzung von strategischen Unterbringungsreserven in einer Durchgangsstation bedarf der Zustimmung durch die Vorsteherin oder den Vorsteher der Direktion des Innern. Diese ist grundsätzlich vorgängig zu erteilen.
-Sie gilt bis auf Widerruf oder bis der Schwellenwert in drei aufeinanderfolgenden Monaten durchgehend unterschritten wurde. Vorbehalten bleiben die
-Bestimmungen des Gesetzes betreffend den Schutz der Bevölkerung vom
-26. September 20191). *
+Die Nutzung von strategischen Unterbringungsreserven in einer Durchgangsstation bedarf der Zustimmung durch die Vorsteherin oder den Vorsteher der Direktion des Innern. Diese ist grundsätzlich vorgängig zu erteilen. Sie gilt bis auf Widerruf oder bis der Schwellenwert in drei aufeinanderfolgenden Monaten durchgehend unterschritten wurde. Vorbehalten bleiben die Bestimmungen des Gesetzes betreffend den Schutz der Bevölkerung
+vom 26. September 20195). *
 2
 Die Aufenthaltsdauer in der Durchgangsstation beträgt in der Regel zwischen sieben und zwölf Monaten.
 3
@@ -119,13 +117,27 @@ Das kantonale Sozialamt erlässt eine Regelung betreffend Aufenthalt und
 Unterbringung, die insbesondere Bestimmungen zur Wahrung von Ruhe
 und Ordnung enthält.
 
-1)
+5)
 
 BGS 541.1
 
 3
 
 861.42
+4
+
+Verstösse gegen die vom kantonalen Sozialamt erlassene Regelung betreffend Aufenthalt und Unterbringung kann dieses insbesondere mit folgenden
+Massnahmen sanktionieren: *
+a) schriftlicher Verweis;
+b) Verbot, bestimmte Räume in einer Unterkunft zu betreten;
+c) Hausverbot;
+d) Verdichtung des Auszahlungsrhythmus mit der Pflicht zur persönlichen Anwesenheit;
+e) Kürzung des Grundbedarfs bis zu 10%;
+f)
+temporärer Ausschluss aus einer Unterkunft;
+g) definitiver Ausschluss aus einer Unterkunft.
+5
+Ist Dringlichkeit geboten, ordnet die Leitung der Unterkunft die Massnahme an. Sie ist durch das kantonale Sozialamt zu bestätigen. *
 § 9
 Mitwirkung der Einwohnergemeinden
 1
@@ -150,8 +162,14 @@ Umfang der Nothilfe
 1
 Die Nothilfe wird nach Möglichkeit in Form von Sachleistungen ausgerichtet. Sie beinhaltet:
 a) Obdach in dafür bezeichneten Unterkünften;
-b) Nahrung und Hygieneartikel gemäss Unterstützungsrichtlinien;
-c) Kleidungsstücke und andere Sachmittel bei dringendem und nachgewiesenem Bedarf;
+4
+
+861.42
+b)
+c)
+
+Nahrung und Hygieneartikel gemäss Unterstützungsrichtlinien;
+Kleidungsstücke und andere Sachmittel bei dringendem und nachgewiesenem Bedarf;
 d) ärztliche und zahnärztliche Notfallversorgung.
 2
 Das kantonale Sozialamt verlangt für die ärztliche und zahnärztliche Notfallversorgung vom Zuweisungskanton die Erstattung der Kosten. Für eine
@@ -161,9 +179,6 @@ Bei unbegleiteten Minderjährigen und bei anderen verletzlichen Personen
 kann das kantonale Sozialamt die Nothilfeleistungen in Abweichung zu
 Abs. 1 individuell aufgrund der besonderen Bedürfnisse festlegen.
 
-4
-
-861.42
 3. Verwaltungskostenpauschale
 § 12
 Aufteilung
@@ -172,33 +187,18 @@ Der vom Bund jährlich vergütete Pauschalbeitrag an die Verwaltungskosten gemä
 a) Amt für Migration: 45 %
 b) Kantonales Sozialamt: 55 %
 
-4. Schlussbestimmungen
-§ 13
+4. … *
+§ 13 *
 
-Änderung bisherigen Rechts1)
+…
 
-§ 14
-Aufhebung bisherigen Rechts
-1
-Der Regierungsratsbeschluss vom 21. September 1999 betreffend Verteilung der bundesrechtlichen Abgeltungen zwischen Kanton und Gemeinden /
-Fürsorgeleistungen an Asylsuchende und Schutzbedürftige wird aufgehoben.
-2
-Der Regierungsratsbeschluss vom 11. Dezember 2007 und die darauf gestützte Verwaltungsvereinbarung zwischen dem Kanton Zug und den
-Einwohnergemeinden des Kantons Zug über die Organisation und Durchführung der Nothilfe für Personen mit einem rechtskräftigen Nichteintretensentscheid (NEE-Personen) sowie einem rechtskräftigen negativen Asylentscheid (NAE-Personen) vom 11. Dezember 2007 werden aufgehoben.
-3
-Der Regierungsratsbeschluss vom 28. November 2006 und die darauf gestützte Leistungsvereinbarung zwischen dem Kanton Zug und den
-Einwohnergemeinden des Kantons Zug über die Organisation und Durchführung der Sozialhilfe für anerkannte Flüchtlinge und Schutzbedürftige mit
-Aufenthaltsbewilligung im Kanton Zug vom 30. Mai 2006 werden aufgehoben.
-§ 15
-Inkrafttreten
-1
-Diese Verordnung tritt zusammen mit der Änderung des Sozialhilfegesetzes in Kraft.2)
+§ 14 *
 
-1)
-2)
+…
 
-Die Änderung der SHV ist dort publiziert.
-Inkrafttreten am 1. Juli 2009
+§ 15 *
+
+…
 
 5
 
@@ -208,24 +208,54 @@ Inkrafttreten am 1. Juli 2009
 Beschluss
 27.01.2009
 01.12.2020
+03.10.2023
+03.10.2023
+03.10.2023
+03.10.2023
+03.10.2023
+03.10.2023
 
 6
 
 Inkrafttreten
 01.07.2009
 01.01.2021
+06.10.2023
+06.10.2023
+06.10.2023
+06.10.2023
+06.10.2023
+06.10.2023
 
 Element
 Erlass
 § 7 Abs. 1a
+§ 8 Abs. 4
+§ 8 Abs. 5
+Titel 4.
+§ 13
+§ 14
+§ 15
 
 Änderung
 Erstfassung
 eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 30, 99
 GS 2020/084
+GS 2023/060
+GS 2023/060
+GS 2023/060
+GS 2023/060
+GS 2023/060
+GS 2023/060
 
 861.42
 
@@ -233,21 +263,51 @@ GS 2020/084
 Element
 Erlass
 § 7 Abs. 1a
+§ 8 Abs. 4
+§ 8 Abs. 5
+Titel 4.
+§ 13
+§ 14
+§ 15
 
 Beschluss
 27.01.2009
 01.12.2020
+03.10.2023
+03.10.2023
+03.10.2023
+03.10.2023
+03.10.2023
+03.10.2023
 
 Inkrafttreten
 01.07.2009
 01.01.2021
+06.10.2023
+06.10.2023
+06.10.2023
+06.10.2023
+06.10.2023
+06.10.2023
 
 Änderung
 Erstfassung
 eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 30, 99
 GS 2020/084
+GS 2023/060
+GS 2023/060
+GS 2023/060
+GS 2023/060
+GS 2023/060
+GS 2023/060
 
 7
