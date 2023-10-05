@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.42"
 title: "Verordnung betreffend Sozialhilfe für Personen aus dem Asylbereich"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.42/versions/2177/show_as_json"
+version: "2023-10-06"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.42/versions/2491/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend Sozialhilfe für Personen aus dem Asylbereich
 
-Vom 27. Januar 2009 (Stand 1. Januar 2021)
+Vom 27. Januar 2009 (Stand 6. Oktober 2023)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -80,6 +80,18 @@ beschliesst:
 
 <sup>3</sup> Das kantonale Sozialamt erlässt eine Regelung betreffend Aufenthalt und Unterbringung, die insbesondere Bestimmungen zur Wahrung von Ruhe und Ordnung enthält.
 
+<sup>4</sup> Verstösse gegen die vom kantonalen Sozialamt erlassene Regelung betreffend Aufenthalt und Unterbringung kann dieses insbesondere mit folgenden Massnahmen sanktionieren: \*
+
+- a) schriftlicher Verweis;
+- b) Verbot, bestimmte Räume in einer Unterkunft zu betreten;
+- c) Hausverbot;
+- d) Verdichtung des Auszahlungsrhythmus mit der Pflicht zur persönlichen Anwesenheit;
+- e) Kürzung des Grundbedarfs bis zu 10%;
+- f) temporärer Ausschluss aus einer Unterkunft;
+- g) definitiver Ausschluss aus einer Unterkunft.
+
+<sup>5</sup> Ist Dringlichkeit geboten, ordnet die Leitung der Unterkunft die Massnahme an. Sie ist durch das kantonale Sozialamt zu bestätigen. \*
+
 ###### § 9 Mitwirkung der Einwohnergemeinden
 
 <sup>1</sup> Die Einwohnergemeinden unterstützen den Kanton bei der Suche nach geeigneten Unterkünften.
@@ -116,21 +128,13 @@ beschliesst:
 - a) Amt für Migration: 45 %
 - b) Kantonales Sozialamt: 55 %
 
-# 4. Schlussbestimmungen
+# 4. … \*
 
-###### § 13 Änderung bisherigen Rechts[^6]
+###### § 13 \* …
 
-###### § 14 Aufhebung bisherigen Rechts
+###### § 14 \* …
 
-<sup>1</sup> Der Regierungsratsbeschluss vom 21. September 1999 betreffend Verteilung der bundesrechtlichen Abgeltungen zwischen Kanton und Gemeinden / Fürsorgeleistungen an Asylsuchende und Schutzbedürftige wird aufgehoben.
-
-<sup>2</sup> Der Regierungsratsbeschluss vom 11. Dezember 2007 und die darauf gestützte Verwaltungsvereinbarung zwischen dem Kanton Zug und den Einwohnergemeinden des Kantons Zug über die Organisation und Durchführung der Nothilfe für Personen mit einem rechtskräftigen Nichteintretensentscheid (NEE-Personen) sowie einem rechtskräftigen negativen Asylentscheid (NAE-Personen) vom 11. Dezember 2007 werden aufgehoben.
-
-<sup>3</sup> Der Regierungsratsbeschluss vom 28. November 2006 und die darauf gestützte Leistungsvereinbarung zwischen dem Kanton Zug und den Einwohnergemeinden des Kantons Zug über die Organisation und Durchführung der Sozialhilfe für anerkannte Flüchtlinge und Schutzbedürftige mit Aufenthaltsbewilligung im Kanton Zug vom 30. Mai 2006 werden aufgehoben.
-
-###### § 15 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt zusammen mit der Änderung des Sozialhilfegesetzes in Kraft.[^7]
+###### § 15 \* …
 
 GS 30, 99
 
@@ -140,6 +144,12 @@ GS 30, 99
 |---|---|---|---|---|
 | 27.01.2009 | 01.07.2009 | Erlass | Erstfassung | GS 30, 99 |
 | 01.12.2020 | 01.01.2021 | § 7 Abs. 1a | eingefügt | GS 2020/084 |
+| 03.10.2023 | 06.10.2023 | § 8 Abs. 4 | eingefügt | GS 2023/060 |
+| 03.10.2023 | 06.10.2023 | § 8 Abs. 5 | eingefügt | GS 2023/060 |
+| 03.10.2023 | 06.10.2023 | Titel 4. | aufgehoben | GS 2023/060 |
+| 03.10.2023 | 06.10.2023 | § 13 | aufgehoben | GS 2023/060 |
+| 03.10.2023 | 06.10.2023 | § 14 | aufgehoben | GS 2023/060 |
+| 03.10.2023 | 06.10.2023 | § 15 | aufgehoben | GS 2023/060 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -147,11 +157,15 @@ GS 30, 99
 |---|---|---|---|---|
 | Erlass | 27.01.2009 | 01.07.2009 | Erstfassung | GS 30, 99 |
 | § 7 Abs. 1a | 01.12.2020 | 01.01.2021 | eingefügt | GS 2020/084 |
+| § 8 Abs. 4 | 03.10.2023 | 06.10.2023 | eingefügt | GS 2023/060 |
+| § 8 Abs. 5 | 03.10.2023 | 06.10.2023 | eingefügt | GS 2023/060 |
+| Titel 4. | 03.10.2023 | 06.10.2023 | aufgehoben | GS 2023/060 |
+| § 13 | 03.10.2023 | 06.10.2023 | aufgehoben | GS 2023/060 |
+| § 14 | 03.10.2023 | 06.10.2023 | aufgehoben | GS 2023/060 |
+| § 15 | 03.10.2023 | 06.10.2023 | aufgehoben | GS 2023/060 |
 
 [^1]: BGS 861.4
 [^2]: BGS 861.4; 861.41
 [^3]: BGS 861.4
 [^4]: BGS 861.61
 [^5]: BGS 541.1
-[^6]: Die Änderung der SHV ist dort publiziert.
-[^7]: Inkrafttreten am 1. Juli 2009
