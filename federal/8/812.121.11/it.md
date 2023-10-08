@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordinanza del DFI del 30 maggio 2011 sugli elenchi degli stupefacenti, delle sostanze psicotrope, dei precursori e dei coadiuvanti chimici (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)"
 short: "OEStup-DFI"
 lang: "it"
-version: "2023-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20230331/it/xml/fedlex-data-admin-ch-eli-cc-2011-363-20230331-it-xml-2.xml"
+version: "2023-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20231009/it/xml/fedlex-data-admin-ch-eli-cc-2011-363-20231009-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sugli elenchi degli stupefacenti, delle sostanze psicotrope
 
 (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)
 
-del 30 maggio 2011 (Stato 31 marzo 2023)
+del 30 maggio 2011 (Stato 9 ottobre 2023)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -1434,6 +1434,17 @@ Allegato 6
 | 300 | Etonitazepipne 2-[(4-etossifenil)metil]-5-nitro-1-(2-piperidin-1-iletil)-1H-benzimidazolo |
 | 301 | Esaidrocannabinolo 6a,7,8,9,10,10a-esaidro-6,6,9-trimetil-3-pentil-6H-dibenzo[b,d]piran-1-olo HHC |
 | 302 | Idrossietamina 2-(etilammino)-2-(3-idrossifenil)cicloesan-1-one HXE |
+| 303 | Cannabinoidi sintetici 2 Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d nonché f) la cui struttura deriva da 6H-benzo(c)cromen-1-olo (6H-dibenzo(b,d)piran-1-olo), indipendentemente dal grado di idrogenazione dell’anello benzenico non fenolico, per sostituzione: [Bild] – sulle posizioni 3, 6 e 9 con qualsiasi gruppo alchilico. L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 304 | Gidazepam 2-(7-bromo-2-osso-5-fenil-2,3-diidro-1H-1,4-benzodiazepin-1-il)acetoidrazide Hydazepam L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 305 | Desalchilgidazepam 7-bromo-5-fenil-1,3-diidro-2H-1,4-benzodiazepin-2-one Bromonordiazepam L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 306 | 1D-LSD 1-(1,2-dimetilciclobutano-1-carbonil)-N,N-dietil-6-metil-9,10-dideidroergolina-8-carbossamide 1-(1,2-dimetilciclobutano-1-carbonil)-dietilamideacidolisergico |
+| 307 | HHCP 6,6,9-trimetil-3-eptil-6a,7,8,9,10,10a-esaidro-6H-benzo[c]cromen-1-olo Esaidrocannabiforolo L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 308 | delta-9-THCP 3-eptil-6,6,9-trimetil-6a,7,8,10a-tetraidro-6H-benzo[c]cromen-1-olo delta-9-tetraidrocannabiforolo L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 309 | delta-8-THCP 3-eptil-6,6,9-trimetil-6a,7,10,10a-tetraidro-6H-benzo[c]cromen-1-olo delta-8-tetraidrocannabiforolo L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 310 | A-PONASA N-adamantil-4-(pentilossinaftalen-1-il)-sulfonamide |
+| 311 | A-FUBIATA N-(adamantan-1-il)-2-(1-(4-fluorobenzil)-1H-indol-3-il)acetamide |
+| 312 | N,N-dimetilpentilone 1-(1,3-benzodiossol-5-il)-2-(dimetilamino)pentan-1-one Dipentilone |
+| 313 | H4CBD 2-(2-isopropil-5-metilcicloesil)-5-pentilbenzo-1,3-diolo Tetraidrocannabidiolo L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 
 Allegato 7
 

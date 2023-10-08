@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordonnance du DFI du 30 mai 2011 sur les tableaux des stupéfiants, des substances psychotropes, des précurseurs et des adjuvants chimiques (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)"
 short: "OTStup-DFI"
 lang: "fr"
-version: "2023-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20230331/fr/xml/fedlex-data-admin-ch-eli-cc-2011-363-20230331-fr-xml-2.xml"
+version: "2023-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20231009/fr/xml/fedlex-data-admin-ch-eli-cc-2011-363-20231009-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les tableaux des stupéfiants, des substances psychotro
 
 (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)
 
-du 30 mai 2011 (État le 31 mars 2023)
+du 30 mai 2011 (État le 9 octobre 2023)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1392,7 +1392,7 @@ Annexe 6
 | 257 | 3-HO-PCP 3-[1-(1-pipéridinyl)cyclohexyl]phénol 3-hydroxyphéncyclidine |
 | 258 | Bromazolam 8-bromo-1-méthyl-6-phényl-4H-[1,2,4]triazolo[4,3-a]benzodiazépine L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. **L****’****usage privé n****’****est pas soustrait au contrôle.** |
 | 259 | … |
-| 260 | 4'-fluoro-4-méthylaminorex 5-(4-fluorophényl)-4,5-dihydro-4-méthyl-2-oxazolamine 4F-MAR |
+| 260 | 4’-fluoro-4-méthylaminorex 5-(4-fluorophényl)-4,5-dihydro-4-méthyl-2-oxazolamine 4F-MAR |
 | 261 | Thiothinone 2-(méthylamino)-1-(2-thiophényl)-1-propanone βk-MPA |
 | 262 | MMB-CHMINACA Méthyl-2-[[1-(cyclohexylméthyl)-1H-indazole-3-carbonyl]amino]-3-méthylbutanoate AMB-CHMINACA |
 | 263 | Dérivés de l’acide lysergique Toute substance (autre que la méthylergométrine, le méthysergide, l’amésergide ou qu’une des substances soumises à contrôle figurant dans les tableaux a, b, d et f), dont la structure est dérivée de l’amide de l’acide lysergique (ergine), [Bild] dès lors que:– l’azote du cycle à cinq atomes (R1) n’est pas substitué ou est substitué par un quelconque groupe alkyle ou carbonyle, que – l’azote du groupe amide (R2 et R3) n’est pas substitué ou est substitué dans n’importe quelle mesure par des groupes alkyles, alkényles, alcoxy-alkyles ou hydroxyalkyles, et que – l’azote (R6) est substitué par un quelconque groupe alkyle ou alkényle. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
@@ -1418,12 +1418,12 @@ Annexe 6
 | 283 | ADB-BINACA N-[1-(Aminocarbonyl)-2,2-diméthylpropyl]-1-butyl-1H-indazole-3-carboxamide |
 | 284 | ADB-4en-PINACA N-[1-(Aminocarbonyl)-2,2-diméthylpropyl]-1-pent-4ène-1-yl-1H-indazole-3-carboxamide |
 | 285 | EDMB-PINACA Éthyl-2-(1-pentyl)-1H-indazole-3-carboxamido)-3,3-diméthylbutanoate |
-| 286 | Désalkylflurazépam 7-Chloro-5-(2-fluorophényl)-1,3-dihydro-1,4-benzodiazépine-2-one Norflurazépam, norfludiazépam L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L'usage privé n'est pas soustrait au contrôle. |
+| 286 | Désalkylflurazépam 7-Chloro-5-(2-fluorophényl)-1,3-dihydro-1,4-benzodiazépine-2-one Norflurazépam, norfludiazépam L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
 | 287 | Désoxyméthoxétamine 2-Éthylamino-2-(3-méthylphényl)cyclohexane-1-one DMXE |
 | 288 | 3-Me-PCP 3-Méthylphéncyclidine 1-[1-(3-Méthylphényl)cyclohexyl]pipéridine |
 | 289 | Méphédrène N-Méthyl-1-(5-méthylthiophène-2-yl)propane-2-amine 5-Méthylméthiopropamine 5-MMPA |
 | 290 | Méthoxisopropamine 2-Isopropylamino-2-(3-méthoxyphényl)cyclohexane-1-one MXiPr |
-| 291 | Arylcyclohexylamine Toutes les substances (à l’exception des substances soumises à contrôle des tableaux a, b, d et f) dont la structure est dérivée de la phénylcyclohexylamine suite à une substitution d’une ou de plusieurs des manières suivantes: [Bild] – au niveau de l'atome d’azote du groupe aminé avec des structures alkyl ou alkényl à n’importe quelle extension, ou avec des structures cycliques ou hétérocycliques incluant l’atome d’azote;– au niveau du cycle cyclohexyl par des groupes alkyl, aryl, arylalkyl, hydroxy, alkoxy ou oxo à n'importe quelle extension;– au niveau de l’aromate avec des groupes halogène, alkoxy, alkyl ou hydroxy à n’importe quelle extension, quel que soit le système aromatique. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L'usage privé n'est pas soustrait au contrôle. |
+| 291 | Arylcyclohexylamine Toutes les substances (à l’exception des substances soumises à contrôle des tableaux a, b, d et f) dont la structure est dérivée de la phénylcyclohexylamine suite à une substitution d’une ou de plusieurs des manières suivantes: [Bild] – au niveau de l’atome d’azote du groupe aminé avec des structures alkyl ou alkényl à n’importe quelle extension, ou avec des structures cycliques ou hétérocycliques incluant l’atome d’azote;– au niveau du cycle cyclohexyl par des groupes alkyl, aryl, arylalkyl, hydroxy, alkoxy ou oxo à n’importe quelle extension;– au niveau de l’aromate avec des groupes halogène, alkoxy, alkyl ou hydroxy à n’importe quelle extension, quel que soit le système aromatique. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
 | 292 | 4-HO-DET 3-[2-(dipropylamino)éthyl]-1H-indol-4-ole 4-hydroxy-N,N-dipropyltryptamine |
 | 293 | Ortho-desméthyltramadol 3-[2-((diméthylamino)méthyl)-1-hydroxycyclohexyl]phénol O-DMST L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
 | 294 | BZO-4ène-POXIZID N-[(Z)-(2-oxo-1-(pent-4-ényl)indoline-3-ylidène)amino]benzamide |
@@ -1435,6 +1435,17 @@ Annexe 6
 | 300 | Etonitazépipne 2-[(4-éthoxyphényl)méthyl]-5-nitro-1-(2-pipéridine-1-yléthyl)-1H-benzimidazole |
 | 301 | Hexahydrocannabinol 6a,7,8,9,10,10a-hexahydro-6,6,9-triméthyl-3-pentyl-6H-dibenzo[b,d]pyrane‑1-ole HHC |
 | 302 | Hydroxétamine 2-(éthylamino)-2-(3-hydroxyphényl)cyclohexane-1-on HXE |
+| 303 | Cannabinoïdes de synthèse 2 Toutes les substances (à l’exception des substances soumises à contrôle des tableaux a, b, d et f) dont la structure est dérivée du 6H-benzo(c)chromène-1-ol (6H-dibenzo(b,d)pyrane-1-ol), quel que soit le taux d’hydrogénation de l’anneau de benzène non phénolique, suite à une substitution: [Bild] – au niveau des positions 3, 6 et 9 par n’importe quel groupe alkyle. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 304 | Gidazépam 2-(7-bromo-2-oxo-5-phényl-2,3-dihydro-1H-1,4-benzodiazépine-1-yl)acétate hydrique hydazépam L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 305 | Désalkylgidazépam 7-bromo-5-phényl-1,3-dihydro-2H-1,4-benzodiazépine-2-one bromonordiazépam L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 306 | 1D-LSD 1-(1,2-diméthylcyclobutane-1-carbonyl)-N,N-diéthyl-6-méthyl-9,10-didéhydroergoline-8-carboxamide 1-(1,2-diméthylcyclobutane-1-carbonyl)-acide lysergique diéthylamide |
+| 307 | HHCP 6,6,9-triméthyl-3-heptyl-6a,7,8,9,10,10a-hexahydro-6H-benzo[c]chromène-1-ol hexahydrocannabiphorol L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 308 | Delta-9-THCP 3-heptyl-6,6,9-triméthyl-6a,7,8,10a-tétrahydro-6H-benzo[c]chromène-1-ol delta-9-tétrahydrocannabiphorol L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 309 | Delta-8-THCP 3-heptyl-6,6,9-triméthyl-6a,7,10,10a-tétrahydro-6H-benzo[c]chromène-1-ol delta-8-tétrahydrocannabiphorol L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 310 | A-PONASA N-adamantyl-4-(pentyloxynaphthaline-1-yl)-sulfonamide |
+| 311 | A-FUBIATA N-(adamantane-1-yl)-2-(1-(4-fluorobenzyl)-1H-indol-3-yl)acétamide |
+| 312 | N,N-diméthylpentylone 1-(1,3-benzodioxol-5-yl)-2-(diméthylamino)pentane-1-one dipentylone |
+| 313 | H4CBD 2-(2-isopropyl-5-méthylcyclohexyl)-5-pentylbenzo-1,3-diol tetrahydrocannabidiol L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
 
 Annexe 7
 
@@ -1539,7 +1550,7 @@ Les pays cibles sont:
 [^1]: RS 812.121.1
 [^2]: RS 812.121
 [^3]: Abrogé par le ch. I de l’O du DFI du 22 juin 2022, avec effet au 1er août 2022 (RO 2022 387).
-[^4]: RS 812.212.21. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019. Il a été tenu compte de cette mod. dans tout le texte.
+[^4]: RS 812.212.21. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019. Il a été tenu compte de cette mod. dans tout le texte.
 [^5]: RS 812.212.21
 [^6]: RS 812.121.1
 [^7]: Pays désignés comme tels par l’Organe international de contrôle des stupéfiants (OICS) de l’Organisation des Nations Unies ou par l’Union européenne.
