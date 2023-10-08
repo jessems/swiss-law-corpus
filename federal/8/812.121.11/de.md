@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Verordnung des EDI vom 30. Mai 2011 über die Verzeichnisse der Betäubungsmittel, psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)"
 short: "BetmVV-EDI"
 lang: "de"
-version: "2023-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20230331/de/xml/fedlex-data-admin-ch-eli-cc-2011-363-20230331-de-xml-2.xml"
+version: "2023-10-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20231009/de/xml/fedlex-data-admin-ch-eli-cc-2011-363-20231009-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über die Verzeichnisse der Betäubungsmittel, <br>psycho
 
 (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)
 
-vom 30. Mai 2011 (Stand am 31. März 2023)
+vom 30. Mai 2011 (Stand am 9. Oktober 2023)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -1149,8 +1149,6 @@ Anhang 6
 |  | Cathinone sind von der Kontrolle nach den Kapiteln 5 und 6 der Verordnung über die Betäubungsmittelkontrolle vom 25. Mai 2011[^6] ausgenommen, wenn sie von Unternehmen mit einer Betriebsbewilligung für den Umgang mit kontrollierten Substanzen des Verzeichnisses e industriell eingesetzt werden. Für Substanzmengen bis zu 100 g benötigen diese Unternehmen keine Ein- oder Ausfuhrbewilligung. |
 | 2 | Naphthylpyrovalerone |
 |  | Jede Substanz (ausgenommen kontrollierte Substanzen der Verzeichnisse a, b, d, f und g), deren Struktur abgeleitet wird von 2-Aminopropan-1-on durch Substitution an der Position 1 mit irgendeinem monozyklischen oder kondensierten polyzyklischen Ringsystem (ausgenommen einem Phenylring oder einem Alkylendioxyphenyl-Ringsystem), unabhängig davon, ob die Verbindung durch eine der folgenden Arten modifiziert wird: |
-| [tab] | [tab] |
-| [tab] | [tab] |
 | [tab] | – durch Substitution im Ringsystem mit Alkyl-, Alkoxy-, Halogenalkyl- oder Halogenid-Substituenten in irgendeinem Ausmass, unabhängig davon, ob diese im Ringsystem durch einen oder mehrere andere univalente Substituenten weiter substituiert werden; |
 | [tab] | – durch Substitution an der Position 3 mit einem Alkyl-Substituenten; |
 | [tab] | – durch Substitution am 2-Amino-Stickstoffatom mit Alkyl- oder Dialkylgruppen oder durch Einschluss des 2-Amino-Stickstoffatoms in eine zyklische Struktur. |
@@ -1566,6 +1564,17 @@ Anhang 6
 | 300 | Etonitazepipne 2-[(4-Ethoxyphenyl)methyl]-5-nitro-1-(2-piperidin-1-ylethyl)-1H-benzimidazol |
 | 301 | Hexahydrocannabinol 6a,7,8,9,10,10a-Hexahydro-6,6,9-trimethyl-3-pentyl-6H-dibenzo[b,d]pyran‑1-ol HHC |
 | 302 | Hydroxetamin 2-(Ethylamino)-2-(3-hydroxyphenyl)cyclohexan-1-on [tab]HXE |
+| 303 | Synthetische Cannabinoide 2 Jede Substanz (ausgenommen kontrollierte Substanzen der Verzeichnisse a, b, d und f), deren Struktur abgeleitet wird von 6H-Benzo(c)chromen-1-ol (6H-Dibenzo(b,d)pyran-1-ol), unabhängig vom Hydrierungsgrad des nicht phenolischen Benzorings, durch Substitution: [Bild] – an den Positionen 3, 6 und 9 durch beliebige Alkylgruppen. Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 304 | Gidazepam 2-(7-Brom-2-oxo-5-phenyl-2,3-dihydro-1H-1,4-benzodiazepin-1-yl)acetohydrazid Hydazepam Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 305 | Desalkylgidazepam 7-Brom-5-phenyl-1,3-dihydro-2H-1,4-benzodiazepin-2-on Bromnordiazepam Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 306 | 1D-LSD 1-(1,2-Dimethylcyclobutan-1-carbonyl)-N,N-diethyl-6-methyl-9,10-didehydroergolin-8-carboxamid 1-(1,2-Dimethylcyclobutan-1-carbonyl)-lysergsäurediethylamid |
+| 307 | HHCP 6,6,9-Trimethyl-3-heptyl-6a,7,8,9,10,10a-hexahydro-6H-benzo[c]chromen-1-ol Hexahydrocannabiphorol Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 308 | delta-9-THCP 3-Heptyl-6,6,9-trimethyl-6a,7,8,10a-tetrahydro-6H-benzo[c]chromen-1-ol delta-9-Tetrahydrocannabiphorol Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 309 | delta-8-THCP 3-Heptyl-6,6,9-trimethyl-6a,7,10,10a-tetrahydro-6H-benzo[c]chromen-1-ol delta-8-Tetrahydrocannabiphorol Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 310 | A-PONASA N-Adamantyl-4-(pentyloxynaphthalin-1-yl)-sulfonamid |
+| 311 | A-FUBIATA N-(Adamantan-1-yl)-2-(1-(4-fluorbenzyl)-1H-indol-3-yl)acetamid |
+| 312 | N,N-Dimethylpentylon 1-(1,3-Benzodioxol-5-yl)-2-(dimethylamino)pentan-1-on Dipentylon |
+| 313 | H4CBD 2-(2-Isopropyl-5-methylcyclohexyl)-5-pentylbenzo-1,3-diol Tetrahydrocannabidiol Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
 
 Anhang 7
 
