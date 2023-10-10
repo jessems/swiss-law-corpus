@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/189"
 title: "Budapester Übereinkommen vom 22. Juni 2001 über den Vertrag über die Güterbeförderung in der Binnenschifffahrt (CMNI)"
 short: "CMNI"
 lang: "de"
-version: "2013-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20130221/de/xml/fedlex-data-admin-ch-eli-cc-2005-189-20130221-de-xml-2.xml"
+version: "2023-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20231011/de/xml/fedlex-data-admin-ch-eli-cc-2005-189-20231011-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Originaltext
 
 Abgeschlossen in Budapest am 22. Juni 2001 <br>Von der Bundesversammlung genehmigt am 19. Dezember 2003[^1] <br>Ratifikationsurkunde von der Schweiz hinterlegt am 13. Mai 2004 <br>Inkrafttreten für die Schweiz am 1. April 2005
 
-(Stand am 21. Februar 2013)
+(Stand am 11. Oktober 2023)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -472,7 +472,7 @@ Geschehen zu Budapest, am 22. Juni 2001, in einer Urschrift, deren deutscher, en
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 21. Februar 2013
+Geltungsbereich am 11. Oktober 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -490,7 +490,8 @@ Geltungsbereich am 21. Februar 2013
 | Serbien<sup>*</sup> | 21. Juli | 2010 | 1. November | 2010 |
 | Slowakei | 27. November | 2007 | 1. März | 2008 |
 | Tschechische Republik | 14. November | 2005 | 1. März | 2006 |
-| Ungarn* | 7. Mai | 2002 | 1. April | 2005 |
+| Ukraine | 17. April | 2014 | 1. Januar | 2015 |
+| Ungarn | 7. Mai | 2002 | 1. April | 2005 |
 | * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 
 # Erklärungen
