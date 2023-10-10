@@ -4,8 +4,8 @@ sr: "0.979.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707"
 title: "Abkommen vom 25. Mai 1955 über die Internationale Finanz-Corporation (mit Verzeichnis)"
 lang: "de"
-version: "2020-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707/20200416/de/xml/fedlex-data-admin-ch-eli-cc-1992-2707_2707_2707-20200416-de-xml.xml"
+version: "2023-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707/20231011/de/xml/fedlex-data-admin-ch-eli-cc-1992-2707_2707_2707-20231011-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Durch die Schweiz unterzeichnet und angenommen am 29. Mai 1992
 
 In Kraft getreten für die Schweiz am 29. Mai 1992
 
-(Stand am 16. April 2020)
+(Stand am 11. Oktober 2023)
 
 Die Regierungen, in deren Namen dieses Abkommen unterzeichnet ist,
 
@@ -45,7 +45,7 @@ Die Aufgabe der Corporation besteht in der Unterstützung der wirtschaftlichen E
 - (ii) bestrebt zu sein, Gelegenheiten zur Kapitalanlage, in‑ und ausländisches privates Kapital sowie erfahrene Geschäftsführung zusammenzubringen und
 - (iii) bestrebt zu sein, Verhältnisse, die zur Herbeiführung des Flusses von privatem in‑ und ausländischem Kapital in produktive Kapitalanlagen in den Mitgliedsländern geeignet sind, anzuregen und bei ihrer Schaffung mitzuhelfen.
 
-Die Bestimmungen dieses Artikels sind für alle Entscheidungen der Corporation massgebend.
+Die Bestimmungen dieses Artikels sind für alle Entscheidungen der Corporation <br>massgebend.
 
 ###### Art. II Mitgliedschaft und Kapital
 
@@ -415,9 +415,9 @@ Verzeichnis A
 | Vereinigtes Königreich | 14 400 | 14 400 000 |
 | Summe | 100 000 | 100 000 000 $ |
 
-Geltungsbereich am 20. Juni 2014
+Geltungsbereich am 11. Oktober 2023
 
-| Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation[^8] Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 23. September | 1957 | 23. September | 1957 |
 | Ägypten | 16. Dezember | 1955 | 20. Juli | 1956 |
@@ -444,6 +444,7 @@ Geltungsbereich am 20. Juni 2014
 | Bosnien und Herzegowina | 25. Februar | 1993 N | 25. Februar | 1993 |
 | Botsuana | 23. März | 1979 | 23. März | 1979 |
 | Brasilien | 31. Dezember | 1956 | 31. Dezember | 1956 |
+| Brunei | 24. November | 2021 | 24. November | 2021 |
 | Bulgarien | 22. Juli | 1991 | 22. Juli | 1991 |
 | Burkina Faso | 20. August | 1975 | 20. August | 1975 |
 | Burundi | 28. November | 1979 | 28. November | 1979 |
@@ -591,6 +592,7 @@ Geltungsbereich am 20. Juni 2014
 | Tunesien | 25. Juli | 1962 | 25. Juli | 1962 |
 | Türkei | 19. Dezember | 1956 | 19. Dezember | 1956 |
 | Turkmenistan | 29. Mai | 1997 | 29. Mai | 1997 |
+| Tuvalu | 13. April | 2019 | 13. April | 2019 |
 | Uganda | 27. September | 1963 | 27. September | 1963 |
 | Ukraine | 18. Oktober | 1993 | 18. Oktober | 1993 |
 | Ungarn | 29. April | 1985 | 29. April | 1985 |
@@ -612,3 +614,4 @@ Geltungsbereich am 20. Juni 2014
 [^5]: Geändert am 21. Sept. 1961. Originaltext: (iv) die Corporation darf für die Leitung von Unternehmen, in denen sie Kapital angelegt hat, keine Verantwortung übernehmen;
 [^6]: Letzter Satz durch die Änd. vom 1. Sept. 1965 hinzugefügt.
 [^7]: Geändert am 1. Sept.1965. Der Originaltext enthielt folgenden Satz: «Die Corporation darf der Bank weder Kredite gewähren noch bei ihr solche aufnehmen.»
+[^8]: Das Datum der Annahme ist auch das Unterzeichnungsdatum.

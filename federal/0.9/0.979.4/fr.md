@@ -4,8 +4,8 @@ sr: "0.979.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707"
 title: "Statuts de la Société Financière Internationale, du 25 mai 1955 (avec annexe)"
 lang: "fr"
-version: "2020-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707/20200416/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2707_2707_2707-20200416-fr-xml.xml"
+version: "2023-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707/20231011/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2707_2707_2707-20231011-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Statuts<br>de la Société Financière Internationale
 
 Adoptés à Washington le 25 mai 1955<br>Modifiés avec effet les 21 septembre 1961 et 1<sup>er</sup> septembre 1965<br>Approuvés par l’Assemblée fédérale le 4 octobre 1991[^1]<br>Signés et acceptés par la Suisse le 29 mai 1992<br>Entrés en vigueur pour la Suisse le 29 mai 1992
 
-(État le 16 avril 2020)
+(État le 11 octobre 2023)
 
 Les Gouvernements, aux noms desquels est signé le présent Accord, conviennent de ce qui suit:
 
@@ -409,7 +409,7 @@ la Société Financière Internationale
 | Yougoslavie | 443 | 443 000 |  |
 | Total | 100 000 | 100 000 000 | $ |
 
-Champ d’application le 20 juin 2014
+Champ d’application le 11 octobre 2023
 
 | États parties | Acceptation[^8]<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -439,6 +439,7 @@ Champ d’application le 20 juin 2014
 | Bosnie et Herzégovine | 25 février | 1993 S | 25 février | 1993 |
 | Botswana | 23 mars | 1979 | 23 mars | 1979 |
 | Brésil | 31 décembre | 1956 | 31 décembre | 1956 |
+| Brunéi | 24 novembre | 2021 | 24 novembre | 2021 |
 | Bulgarie | 22 juillet | 1991 | 22 juillet | 1991 |
 | Burkina Faso | 20 août | 1975 | 20 août | 1975 |
 | Burundi | 28 novembre | 1979 | 28 novembre | 1979 |
@@ -590,6 +591,7 @@ Champ d’application le 20 juin 2014
 | Tunisie | 25 juillet | 1962 | 25 juillet | 1962 |
 | Turkménistan | 29 mai | 1997 | 29 mai | 1997 |
 | Turquie | 19 décembre | 1956 | 19 décembre | 1956 |
+| Tuvalu | 13 avril | 2019 | 13 avril | 2019 |
 | Ukraine | 18 octobre | 1993 | 18 octobre | 1993 |
 | Uruguay | 22 août | 1968 | 22 août | 1968 |
 | Vanuatu | 28 septembre | 1981 | 28 septembre | 1981 |
