@@ -4,8 +4,8 @@ sr: "0.979.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707"
 title: "Statuto della Società finanziaria internazionale, del 25 maggio 1955 (con All.)"
 lang: "it"
-version: "2020-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707/20200416/it/xml/fedlex-data-admin-ch-eli-cc-1992-2707_2707_2707-20200416-it-xml.xml"
+version: "2023-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2707_2707_2707/20231011/it/xml/fedlex-data-admin-ch-eli-cc-1992-2707_2707_2707-20231011-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Statuto<br>della Società finanziaria internazionale
 
 Adottato a Washington il 25 maggio 1955<br>Modificato con effetto il 21 settembre 1961 e 1° settembre 1965<br>Approvato dall’Assemblea federale il 4 ottobre 1991[^1]<br>Firmato e accettato dalla Svizzera il 29 maggio 1992<br>Entrato in vigore per la Svizzera il 29 maggio 1992
 
-(Stato 16 aprile 2020)
+(Stato 11 ottobre 2023)
 
 I Governi in nome dei quali è firmato il presente accordo
 
@@ -404,11 +404,11 @@ Supplemento A
 | Unione Sudafricana | 1 108 | 1 108 000 |
 | Uruguay | 116 | 116 000 |
 | Venezuela | 116 | 116 000 |
-| Totale | 100 000 | 100 000 000 |
+| **Totale** | **100 000** | **100 000 000** |
 
-Campo d’applicazione il 20 giugno 2014
+Campo d’applicazione l’11 ottobre 2023
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica[^8] Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 23 settembre | 1957 | 23 settembre | 1957 |
 | Albania | 15 ottobre | 1991 | 15 ottobre | 1991 |
@@ -434,6 +434,7 @@ Campo d’applicazione il 20 giugno 2014
 | Bosnia e Erzegovina | 25 febbraio | 1993 S | 25 febbraio | 1993 |
 | Botswana | 23 marzo | 1979 | 23 marzo | 1979 |
 | Brasile | 31 dicembre | 1956 | 31 dicembre | 1956 |
+| Brunei | 24 novembre | 2021 | 24 novembre | 2021 |
 | Bulgaria | 22 luglio | 1991 | 22 luglio | 1991 |
 | Burkina Faso | 20 agosto | 1975 | 20 agosto | 1975 |
 | Burundi | 28 novembre | 1979 | 28 novembre | 1979 |
@@ -462,6 +463,7 @@ Campo d’applicazione il 20 giugno 2014
 | Emirati Arabi Uniti | 30 settembre | 1977 | 30 settembre | 1977 |
 | Eritrea | 11 ottobre | 1995 | 11 ottobre | 1995 |
 | Estonia | 9 agosto | 1993 | 9 agosto | 1993 |
+| Eswatini | 22 settembre | 1969 | 22 settembre | 1969 |
 | Etiopia | 26 gennaio | 1956 | 20 luglio | 1956 |
 | Figi | 12 luglio | 1979 | 12 luglio | 1979 |
 | Filippine | 12 agosto | 1957 | 12 agosto | 1957 |
@@ -508,7 +510,7 @@ Campo d’applicazione il 20 giugno 2014
 | Libia | 18 settembre | 1958 | 18 settembre | 1958 |
 | Lituania | 15 gennaio | 1993 | 15 gennaio | 1993 |
 | Lussemburgo | 4 ottobre | 1956 | 4 ottobre | 1956 |
-| Macedonia | 25 febbraio | 1993 S | 25 febbraio | 1993 |
+| Macedonia del Nord | 25 febbraio | 1993 S | 25 febbraio | 1993 |
 | Madagascar | 27 settembre | 1963 | 27 settembre | 1963 |
 | Malawi | 19 luglio | 1965 | 19 luglio | 1965 |
 | Malaysia | 20 marzo | 1958 | 20 marzo | 1958 |
@@ -573,7 +575,6 @@ Campo d’applicazione il 20 giugno 2014
 | Suriname | 1° settembre | 2011 | 1° settembre | 2011 |
 | Svezia | 6 giugno | 1956 | 20 luglio | 1956 |
 | Svizzera | 29 maggio | 1992 | 29 maggio | 1992 |
-| Swaziland | 22 settembre | 1969 | 22 settembre | 1969 |
 | Tagikistan | 2 dicembre | 1994 | 2 dicembre | 1994 |
 | Tanzania | 10 settembre | 1962 | 10 settembre | 1962 |
 | Thailandia | 3 dicembre | 1956 | 3 dicembre | 1956 |
@@ -584,6 +585,7 @@ Campo d’applicazione il 20 giugno 2014
 | Tunisia | 25 luglio | 1962 | 25 luglio | 1962 |
 | Turchia | 19 dicembre | 1956 | 19 dicembre | 1956 |
 | Turkmenistan | 29 maggio | 1997 | 29 maggio | 1997 |
+| Tuvalu | 13 aprile | 2019 | 13 aprile | 2019 |
 | Ucraina | 18 ottobre | 1993 | 18 ottobre | 1993 |
 | Uganda | 27 settembre | 1963 | 27 settembre | 1963 |
 | Ungheria | 29 aprile | 1985 | 29 aprile | 1985 |
@@ -603,3 +605,4 @@ Campo d’applicazione il 20 giugno 2014
 [^5]: Modificato il 21 set. 1961. Il testo originale era il seguente: (iv) la Società non assume responsabilità nella direzione delle imprese in cui ha investito fondi.
 [^6]: L’ultima clausola è stata aggiunta conformemente all’emendamento entrato in vigore il 1° set. 1965.
 [^7]: Modificato il 1° set. 1965. Il testo originale era il seguente: «La Società non può né prestare, né prendere in prestito dalla Banca.»
+[^8]: La data d’accettazione e la data della firma coincidono.
