@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/189"
 title: "Convenzione di Budapest del 22 giugno 2001 concernente il contratto di trasporto di merci per navigazione interna (CMNI)"
 short: "CMNI"
 lang: "it"
-version: "2013-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20130221/it/xml/fedlex-data-admin-ch-eli-cc-2005-189-20130221-it-xml-2.xml"
+version: "2023-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/189/20231011/it/xml/fedlex-data-admin-ch-eli-cc-2005-189-20231011-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -20,15 +20,9 @@ Convenzione di Budapest<br>concernente il contratto di trasporto di merci<br>per
 
 (CMNI)
 
-Conclusa a Budapest il 22 giugno 2001
+Conclusa a Budapest il 22 giugno 2001<br>Approvata dall’Assemblea federale il 19 dicembre 2003[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 13 maggio 2004<br>Entrata in vigore per la Svizzera il 1° aprile 2005
 
-Approvata dall’Assemblea federale il 19 dicembre 2003[^1]
-
-Ratificata con strumenti depositati dalla Svizzera il 13 maggio 2004
-
-Entrata in vigore per la Svizzera il 1° aprile 2005
-
-(Stato 21 febbraio 2013)
+(Stato 11 ottobre 2023)
 
 Gli Stati contraenti della presente Convenzione,
 
@@ -498,7 +492,7 @@ Fatto a Budapest il 22 giugno 2001 in un solo esemplare originale, nelle lingue 
 
 (Seguono le firme)
 
-Campo d’applicazione il 21 febbraio 2013
+Campo d’applicazione l’11 ottobre 2023
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -516,7 +510,8 @@ Campo d’applicazione il 21 febbraio 2013
 | Serbia<sup>*</sup> | 21 luglio | 2010 | 1° novembre | 2010 |
 | Slovacchia | 27 novembre | 2007 | 1° marzo | 2008 |
 | Svizzera<sup>*</sup> | 13 maggio | 2004 | 1° aprile | 2005 |
-| Ungheria<sup>*</sup> | 7 maggio | 2002 | 1° aprile | 2005 |
+| Ucraina | 17 aprile | 2014 | 1° gennaio | 2015 |
+| Ungheria | 7 maggio | 2002 | 1° aprile | 2005 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. <br>Il testo può essere ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Dichiarazione
