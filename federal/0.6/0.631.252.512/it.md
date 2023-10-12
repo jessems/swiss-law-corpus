@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convenzione doganale del 14 novembre 1975 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR) (con allegati)"
 lang: "it"
-version: "2022-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20220625/it/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20220625-it-xml-2.xml"
+version: "2023-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20231013/it/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20231013-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Convenzione doganale<br>concernente il trasporto internazionale di merci con lib
 
 Conchiusa a Ginevra il 14 novembre 1975<br>Approvata dall’Assemblea federale il 27 settembre 1977[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 3 febbraio 1978<br>Entrata in vigore per la Svizzera il 3 agosto 1978
 
-(Stato 25 giugno 2022)
+(Stato 13 ottobre 2023)
 
 Le Parti Contraenti,
 
@@ -1957,7 +1957,7 @@ Risposta dell’ufficio doganale di destinazione
 | Data: | Timbro e/o<br>firma |  |  |  |  |  |  |
 | * I dati si riferiscono all’**ufficio doganale di destinazione** nel quale si è conclusa l’operazione TIR. |  |  |  |  |  |  |  |
 
-Campo d’applicazione l’8 gennaio 2019
+Campo d’applicazione il 13 ottobre 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratifica (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1982,6 +1982,7 @@ Campo d’applicazione l’8 gennaio 2019
 | Croazia | 3 agosto | 1992 S | 8 ottobre | 1991 |
 | Danimarca* ** | 20 dicembre | 1982 | 20 giugno | 1983 |
 | Isole Faeröer | 20 dicembre | 1982 | 20 giugno | 1983 |
+| Egitto* | 16 dicembre | 2020 A | 16 giugno | 2021 |
 | Emirati Arabi Uniti | 20 aprile | 2007 A | 20 ottobre | 2007 |
 | Estonia | 21 settembre | 1992 A | 21 marzo | 1993 |
 | Finlandia | 27 febbraio | 1978 | 27 agosto | 1978 |
@@ -1993,6 +1994,7 @@ Campo d’applicazione l’8 gennaio 2019
 | India* | 15 giugno | 2017 A | 15 dicembre | 2017 |
 | Indonesia | 11 ottobre | 1989 A | 11 aprile | 1990 |
 | Iran | 16 agosto | 1984 A | 16 febbraio | 1985 |
+| Iraq | 27 marzo | 2023 A | 27 settembre | 2023 |
 | Irlanda* | 20 dicembre | 1982 | 20 giugno | 1983 |
 | Israele | 14 febbraio | 1984 A | 14 agosto | 1984 |
 | Israele* | 14 febbraio | 1984 A | 14 agosto | 1984 |
@@ -2005,7 +2007,7 @@ Campo d’applicazione l’8 gennaio 2019
 | Liberia | 16 settembre | 2005 A | 16 marzo | 2006 |
 | Lituania | 26 febbraio | 1993 A | 26 agosto | 1993 |
 | Lussemburgo* | 20 dicembre | 1982 | 20 giugno | 1983 |
-| Macedonia | 2 dicembre | 1993 S | 17 novembre | 1991 |
+| Macedonia del Nord | 2 dicembre | 1993 S | 17 novembre | 1991 |
 | Malta | 18 febbraio | 1977 A | 20 marzo | 1978 |
 | Marocco | 31 marzo | 1983 | 30 settembre | 1983 |
 | Moldova | 26 maggio | 1993 A | 26 novembre | 1993 |
@@ -2013,7 +2015,7 @@ Campo d’applicazione l’8 gennaio 2019
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
 | Norvegia | 11 gennaio | 1980 A | 11 luglio | 1980 |
 | Oman* | 29 novembre | 2018 A | 29 maggio | 2019 |
-| Paesi Bassi* ** |  |  |  |  |
+| Paesi Bassi* ** | 20 dicembre | 1982 | 20 giugno | 1982 |
 | Aruba | 20 dicembre | 1982 | 20 giugno | 1983 |
 | Curaçao | 20 dicembre | 1982 | 20 giugno | 1983 |
 | Parte caraibica <br> (Bonaire, Sant’Eustachio <br> e Saba) | 20 dicembre | 1982 | 20 giugno | 1983 |
@@ -2037,7 +2039,7 @@ Campo d’applicazione l’8 gennaio 2019
 | Spagna | 11 agosto | 1982 A | 11 febbraio | 1983 |
 | Stati Uniti d’America* | 18 settembre | 1981 A | 18 marzo |  |
 | Svezia | 17 dicembre | 1976 F | 20 marzo | 1978 |
-| Svizzera* | 3 febbraio | 1978 | 3 agosto | 1978 |
+| Svizzera | 3 febbraio | 1978 | 3 agosto | 1978 |
 | Tagikistan | 11 settembre | 1996 A | 11 marzo | 1997 |
 | Tunisia | 13 ottobre | 1977 | 13 aprile | 1978 |
 | Turchia | 12 novembre | 1984 A | 12 maggio | 1985 |
@@ -2047,14 +2049,8 @@ Campo d’applicazione l’8 gennaio 2019
 | Unione europea** | 20 dicembre | 1982 | 20 giugno | 1983 |
 | Uruguay | 24 dicembre | 1980 A | 24 giugno | 1981 |
 | [tab]Uzbekistan | 28 settembre | 1995 A | 28 marzo | 1996 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve e dichiarazioni ed obiezioni non sono pubblicate nella RU, ad eccezione delle riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nel RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> La Conv. non si applica a Hong Kong e Macao. |  |  |  |  |
-
-Dichiarazione
-
-**Svizzera**
-
-In conformità all’articolo 60a paragrafo 1 della Convenzione TIR, la Svizzera dichiara di non accettare, per il momento, l’allegato 11.
 
 [^1]: RU 1978 1280
 [^2]: Nuovo testo giusta la mod. approvata dal CF l’8 mar. 2002, in vigore dal 12 mag. 2002 (RU 2003 915).
