@@ -4,8 +4,8 @@ sr: "0.103.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/757"
 title: "Convention internationale du 20 décembre 2006 pour la protection de toutes les personnes contre les disparitions forcées"
 lang: "fr"
-version: "2022-09-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20220916/fr/xml/fedlex-data-admin-ch-eli-cc-2016-757-20220916-fr-xml-3.xml"
+version: "2023-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/757/20231013/fr/xml/fedlex-data-admin-ch-eli-cc-2016-757-20231013-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Convention internationale<br>pour la protection de toutes les personnes contre les disparitions forcées
 
-Conclue à New York le 20 décembre 2006
+Conclue à New York le 20 décembre 2006<br>Approuvée par l’Assemblée fédérale le 18 décembre 2015[^1]<br>Instrument de ratification déposé par la Suisse le 2 décembre 2016<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2017
 
-Approuvée par l’Assemblée fédérale le 18 décembre 2015[^1]
-
-Instrument de ratification déposé par la Suisse le 2 décembre 2016
-
-Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2017
-
-(État le 16 septembre 2022)
+(État le 13 octobre 2023)
 
 Les États Parties à la présente Convention,
 
@@ -485,7 +479,7 @@ La présente Convention est sans préjudice des dispositions du droit internatio
 
 (Suivent les signatures)
 
-Champ d’application le 16 septembre 2022
+Champ d’application le 13 octobre 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -502,8 +496,10 @@ Champ d’application le 16 septembre 2022
 | Brésil | 29 novembre | 2010 | 29 décembre | 2010 |
 | Burkina Faso | 3 décembre | 2009 | 23 décembre | 2010 |
 | Cambodge | 27 juin | 2013 A | 27 juillet | 2013 |
+| Cap-Vert | 20 décembre | 2022 | 19 janvier | 2023 |
 | Chili | 8 décembre | 2009 | 23 décembre | 2010 |
 | Colombie | 11 juillet | 2012 | 10 août | 2012 |
+| Corée (Sud) | 4 janvier | 2023 A | 3 février | 2023 |
 | Costa Rica | 16 février | 2012 | 17 mars | 2012 |
 | Croatie | 31 janvier | 2022 | 2 mars | 2022 |
 | Cuba* | 2 février | 2009 | 23 décembre | 2010 |
@@ -512,6 +508,7 @@ Champ d’application le 16 septembre 2022
 | Équateur | 20 octobre | 2009 | 23 décembre | 2010 |
 | Espagne | 24 septembre | 2009 | 23 décembre | 2010 |
 | Fidji* | 19 août | 2019 A | 18 septembre | 2019 |
+| Finlande* ** | 24 mars | 2023 | 23 avril | 2023 |
 | France** | 23 septembre | 2008 | 23 décembre | 2010 |
 | Gabon | 19 janvier | 2011 | 18 février | 2011 |
 | Gambie | 28 septembre | 2018 | 28 octobre | 2018 |
@@ -525,6 +522,7 @@ Champ d’application le 16 septembre 2022
 | Lituanie | 14 août | 2013 | 13 septembre | 2013 |
 | Luxembourg | 1<sup>er</sup> avril | 2022 | 1<sup>er</sup> mai | 2022 |
 | Malawi | 14 juillet | 2017 A | 13 août | 2017 |
+| Maldives | 31 juillet | 2023 | 30 août | 2023 |
 | Mali | 1<sup>er</sup> juillet | 2009 | 23 décembre | 2010 |
 | Malte | 27 mars | 2015 | 26 avril | 2015 |
 | Maroc* | 14 mai | 2013 | 13 juin | 2013 |
@@ -541,25 +539,25 @@ Champ d’application le 16 septembre 2022
 | Pays-Bas** | 23 mars | 2011 | 22 avril | 2011 |
 | Aruba | 21 décembre | 2017 | 21 décembre | 2017 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 23 mars | 2011 | 22 avril | 2011 |
-| Portugal** | 27 janvier | 2014 | 26 février | 2014 |
 | Pérou | 26 septembre | 2012 A | 26 octobre | 2012 |
+| Portugal** | 27 janvier | 2014 | 26 février | 2014 |
 | République centrafricaine | 11 octobre | 2016 A | 10 novembre | 2016 |
 | République tchèque | 8 février | 2017 | 10 mars | 2017 |
 | Samoa | 27 novembre | 2012 | 27 décembre | 2012 |
+| Sénégal | 11 décembre | 2008 | 23 décembre | 2010 |
 | Serbie | 18 mai | 2011 | 17 juin | 2011 |
+| Seychelles | 18 janvier | 2017 A | 17 février | 2017 |
 | Slovaquie | 15 décembre | 2014 | 14 janvier | 2015 |
 | Slovénie | 15 décembre | 2021 | 14 janvier | 2022 |
-| Sri Lanka | 25 mai | 2016 | 24 juin | 2016 |
-| Sénégal | 11 décembre | 2008 | 23 décembre | 2010 |
-| Seychelles | 18 janvier | 2017 A | 17 février | 2017 |
 | Soudan* | 10 août | 2021 A | 9 septembre | 2021 |
+| Sri Lanka | 25 mai | 2016 | 24 juin | 2016 |
 | Suisse* ** | 2 décembre | 2016 | 1 janvier | 2017 |
 | Togo | 21 juillet | 2014 | 20 août | 2014 |
 | Tunisie | 29 juin | 2011 | 29 juillet | 2011 |
 | Ukraine* | 14 août | 2015 A | 13 septembre | 2015 |
 | Uruguay | 4 mars | 2009 | 23 décembre | 2010 |
 | Zambie | 4 avril | 2011 | 4 mai | 2011 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La convention ne s’applique pas aux îles Féroé et au Groenland. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La convention ne s’applique pas aux îles Féroé et au Groenland. |  |  |  |  |
 
 Déclarations
 
@@ -587,17 +585,23 @@ Chili
 
 Colombie (art. 31)
 
+Corée (Sud)
+
 Croatie
 
 Équateur
 
 Espagne
 
+Finlande
+
 France
 
 Japon (art. 32)
 
 Lituanie
+
+Luxembourg
 
 Mali
 
