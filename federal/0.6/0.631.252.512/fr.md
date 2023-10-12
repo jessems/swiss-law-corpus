@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR (Convention TIR) (avec annexes)"
 lang: "fr"
-version: "2022-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20220625/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20220625-fr-xml-2.xml"
+version: "2023-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20231013/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20231013-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,15 +19,9 @@ Convention douanière<br>relative au transport international de marchandises sou
 
 (Convention TIR)
 
-Conclue à Genève le 14 novembre 1975
+Conclue à Genève le 14 novembre 1975<br>Approuvée par l’Assemblée fédérale le 27 septembre 1977[^1]<br>Instrument de ratification déposé par la Suisse le 3 février 1978<br>Entrée en vigueur pour la Suisse le 3 août 1978
 
-Approuvée par l’Assemblée fédérale le 27 septembre 1977[^1]
-
-Instrument de ratification déposé par la Suisse le 3 février 1978
-
-Entrée en vigueur pour la Suisse le 3 août 1978
-
-(Etat le 25 juin 2022)
+(État le 13 octobre 2023)
 
 Les Parties contractantes,
 
@@ -1042,7 +1036,7 @@ Annexe 6
 
 ## 1 Annexe 1
 
-- 1.10 c) *Règles relatives à l’utilisation du carnet TIR* *–* *Listes de chargement annexées au manifeste des marchandises*
+- 1.10 c) *Règles relatives à l’utilisation du carnet TIR* *<br>* *–* *Listes de chargement annexées au manifeste des marchandises*
 - L’art. 10 c) des règles relatives à l’utilisation du carnet TIR autorise l’utilisation, sous forme d’annexe à ce carnet, de listes de chargement, même s’il y a assez d’espace pour inscrire sur le manifeste toutes les marchandises transportées. Toutefois, cette pratique n’est autorisée que si ces listes présentent, sous une forme lisible et reconnaissable, toutes les indications requises aux fins du manifeste des marchandises et si toutes les autres dispositions de la règle 10 c) sont respectées.
 
 ## 2 Annexe 2
@@ -1346,7 +1340,7 @@ Bâche faite de plusieurs pièces
 
 [Bild]
 
-- Note: Les coutures d'angle effectuées selon la méthode illustrée par le croquis n<sup>o</sup> 2a de l’annexe 2 à la présente Convention sont également admises.
+- Note: Les coutures d’angle effectuées selon la méthode illustrée par le croquis n<sup>o</sup> 2a de l’annexe 2 à la présente Convention sont également admises.
 
 *Croquis n**<sup>o</sup>**3*
 
@@ -1366,7 +1360,7 @@ Raccommodage de la bâche
 
 *Croquis n**<sup>o</sup>**5*
 
-Spécimen d'embout
+Spécimen d’embout
 
 [Bild]
 
@@ -2009,7 +2003,7 @@ Réponse du bureau de douane de destination
 | <br><br><br><br>Date: | Tampon et/ou <br>signature<br><br><br> |  |  |  |  |  |  |
 | * | Veuillez noter que ces données se réfèrent au **bureau de douane de destination** où l’opération TIR s’est terminée.» |  |  |  |  |  |  |
 
-Champ d’application le 8 janvier 2019
+Champ d’application le 13 octobre 2023
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -2028,12 +2022,13 @@ Champ d’application le 8 janvier 2019
 | Bulgarie* | 20 octobre | 1977 A | 20 avril | 1978 |
 | Canada | 21 octobre | 1980 A | 21 avril | 1981 |
 | Chili | 6 octobre | 1982 A | 6 avril | 1983 |
-| Chine<sup>*</sup> <sup>a</sup> | 5 juillet | 2016 A | 5 janvier | 2017 |
+| Chine*<sup>a</sup> | 5 juillet | 2016 A | 5 janvier | 2017 |
 | Chypre | 7 août | 1981 A | 7 février | 1982 |
 | Corée (Sud) | 29 janvier | 1982 A | 29 juillet | 1982 |
 | Croatie | 3 août | 1992 S | 8 octobre | 1991 |
 | Danemark* ** | 20 décembre | 1982 | 20 juin | 1983 |
 | Îles Féroé | 20 décembre | 1982 | 20 juin | 1983 |
+| Égypte* | 16 décembre | 2020 A | 16 juin | 2021 |
 | Émirats arabes unis | 20 avril | 2007 A | 20 octobre | 2007 |
 | Espagne | 11 août | 1982 A | 11 février | 1983 |
 | Estonie | 21 septembre | 1992 A | 21 mars | 1993 |
@@ -2046,19 +2041,20 @@ Champ d’application le 8 janvier 2019
 | Inde* | 15 juin | 2017 A | 15 décembre | 2017 |
 | Indonésie | 11 octobre | 1989 A | 11 avril | 1990 |
 | Iran | 16 août | 1984 A | 16 février | 1985 |
+| Iraq | 27 mars | 2023 A | 27 septembre | 2023 |
 | Irlande* | 20 décembre | 1982 | 20 juin | 1983 |
 | Israël* | 14 février | 1984 A | 14 août | 1984 |
 | Italie* | 20 décembre | 1982 | 20 juin | 1983 |
 | Jordanie | 24 décembre | 1985 A | 24 juin | 1986 |
 | Kazakhstan | 17 juillet | 1995 A | 17 janvier | 1996 |
 | Kirghizistan | 2 avril | 1998 A | 2 octobre | 1998 |
-| Koweït<sup>*</sup> | 23 novembre | 1983 A | 23 mai | 1984 |
+| Koweït* | 23 novembre | 1983 A | 23 mai | 1984 |
 | Lettonie | 19 avril | 1993 A | 19 octobre | 1993 |
 | Liban | 25 novembre | 1997 A | 25 mai | 1998 |
 | Libéria | 16 septembre | 2005 A | 16 mars | 2006 |
 | Lituanie | 26 février | 1993 A | 26 août | 1993 |
 | Luxembourg* | 20 décembre | 1982 | 20 juin | 1983 |
-| Macédoine | 2 décembre | 1993 S | 17 novembre | 1991 |
+| Macédoine du Nord | 2 décembre | 1993 S | 17 novembre | 1991 |
 | Malte | 18 février | 1977 A | 20 mars | 1978 |
 | Maroc | 31 mars | 1983 | 30 septembre | 1983 |
 | Moldova | 26 mai | 1993 A | 26 novembre | 1993 |
@@ -2089,22 +2085,16 @@ Champ d’application le 8 janvier 2019
 | Slovaquie* | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 6 juillet | 1992 S | 25 juin | 1991 |
 | Suède | 17 décembre | 1976 Si | 20 mars | 1978 |
-| Suisse* | 3 février | 1978 | 3 août | 1978 |
+| Suisse | 3 février | 1978 | 3 août | 1978 |
 | Syrie* | 11 janvier | 1999 A | 11 juillet | 1999 |
 | Tadjikistan | 11 septembre | 1996 A | 11 mars | 1997 |
 | Tunisie | 13 octobre | 1977 | 13 avril | 1978 |
 | Turkménistan | 18 septembre | 1996 A | 18 mars | 1997 |
 | Turquie | 12 novembre | 1984 A | 12 mai | 1985 |
-| Union européenne<br> (CE/UE/CEE)** | 20 décembre | 1982 | 20 juin | 1983 |
 | Ukraine | 11 octobre | 1994 S | 12 septembre | 1991 |
+| Union européenne<br> (CE/UE/CEE)** | 20 décembre | 1982 | 20 juin | 1983 |
 | Uruguay | 24 décembre | 1980 A | 24 juin | 1981 |
-| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas à Hong Kong et Macao. |  |  |  |  |
-
-Déclaration
-
-**Suisse**
-
-Conformément à l’art. 60*a* paragraphe 1 de la Convention TIR, la Suisse déclare qu’elle n’accepte pas, pour le moment, l’Annexe 11.
+| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas à Hong Kong et Macao. |  |  |  |  |
 
 [^1]: RO 1978 1280
 [^2]: Nouvelle expression selon la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le 12 mai 2002 (RO 2003 915). Il a été tenu compte de cette mod. dans tout le texte.

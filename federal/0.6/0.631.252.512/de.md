@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Zollabkommen vom 14. November 1975 über den internationalen Warentransport mit Carnets TIR (TIR-Abkommen) (mit Anlagen)"
 lang: "de"
-version: "2022-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20220625/de/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20220625-de-xml-2.xml"
+version: "2023-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20231013/de/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20231013-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Zollabkommen über den internationalen <br>Warentransport mit Carnets TIR
 
 Abgeschlossen in Genf am 14. November 1975 <br>Von der Bundesversammlung genehmigt am 27. September 1977[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 3. Februar 1978 <br>In Kraft getreten für die Schweiz am 3. August 1978
 
-(Stand am 25. Juni 2022)
+(Stand am 13. Oktober 2023)
 
 Die Vertragsparteien,
 
@@ -1959,11 +1959,12 @@ Antwort der Bestimmungszollstelle
 | <br><br><br><br>Datum: | Stempel und/oder <br>Unterschrift<br><br><br> |  |  |  |  |  |  |
 | * Bitte beachten: Es handelt sich um Angaben zu der Bestimmungszollstelle, bei der der TIR‑Versand beendet wurde.» |  |  |  |  |  |  |  |
 
-Geltungsbereich am 8. Januar 2019
+Geltungsbereich am 13. Oktober 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan* | 23. September | 1982 B | 23. März | 1983 |
+| Ägypten* | 16. Dezember | 2020 B | 16. Juni | 2021 |
 | Albanien* | 4. Januar | 1985 B | 4. Juli | 1985 |
 | Algerien* | 28. Februar | 1989 B | 28. August | 1989 |
 | Argentinien | 31. Oktober | 2018 B | 30. April | 2019 |
@@ -1986,6 +1987,7 @@ Geltungsbereich am 8. Januar 2019
 | Griechenland | 15. Mai | 1980 | 15. November | 1980 |
 | Indien* | 15. Juni | 2017 B | 15. Dezember | 2017 |
 | Indonesien | 11. Oktober | 1989 B | 11. April | 1990 |
+| Irak | 27. März | 2023 B | 27. September | 2023 |
 | Iran | 16. August | 1984 B | 16. Februar | 1985 |
 | Irland* | 20. Dezember | 1982 | 20. Juni | 1983 |
 | Israel* | 14. Februar | 1984 B | 14. August | 1984 |
@@ -2011,7 +2013,7 @@ Geltungsbereich am 8. Januar 2019
 | Niederlande* ** | 20. Dezember | 1982 | 20. Juni | 1983 |
 | Aruba | 20. Dezember | 1982 | 20. Juni | 1983 |
 | Curaçao | 20. Dezember | 1982 | 20. Juni | 1983 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 20. Dezember | 1982 | 20. Juni | 1983 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 20. Dezember | 1982 | 20. Juni | 1983 |
 | Sint Maarten | 20. Dezember | 1982 | 20. Juni | 1983 |
 | Nordmazedonien | 2. Dezember | 1993 N | 17. November | 1991 |
 | Norwegen | 11. Januar | 1980 B | 11. Juli | 1980 |
@@ -2025,7 +2027,7 @@ Geltungsbereich am 8. Januar 2019
 | Russland* | 8. Juni | 1982 B | 8. Dezember | 1982 |
 | Saudi-Arabien | 17. Mai | 2018 B | 17. November | 2018 |
 | Schweden | 17. Dezember | 1976 U | 20. März | 1978 |
-| Schweiz* | 3. Februar | 1978 | 3. August | 1978 |
+| Schweiz | 3. Februar | 1978 | 3. August | 1978 |
 | Serbien | 12. März | 2001 N | 27. April | 1992 |
 | Slowakei* | 28. Mai | 1993 N | 1. Januar | 1993 |
 | Slowenien | 6. Juli | 1992 N | 25. Juni | 1991 |
@@ -2049,12 +2051,6 @@ Geltungsbereich am 8. Januar 2019
 | Jersey | 8. Oktober | 1982 | 8. April | 1983 |
 | Zypern | 7. August | 1981 B | 7. Februar | 1982 |
 | * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Hong Kong und Macao. |  |  |  |  |
-
-Erklärung
-
-**Schweiz**
-
-Gemäss Artikel 60*a* Absatz 1 des TIR-Abkommens erklärt die Schweiz, dass sie die Anlage 11 zur Zeit nicht akzeptiert.
 
 [^1]: AS 1978 1280
 [^2]: Ausdruck gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
