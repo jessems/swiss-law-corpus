@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordonnance du 12 avril 2006 sur le système d'information central sur la migration (Ordonnance SYMIC)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2006-303-20230901-fr-xml-4.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20231015/fr/xml/fedlex-data-admin-ch-eli-cc-2006-303-20231015-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système d’information central sur la migration
 
 (Ordonnance SYMIC)
 
-du 12 avril 2006 (État le 1<sup>er</sup> septembre 2023)
+du 12 avril 2006 (État le 15 octobre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -66,19 +66,20 @@ Au sens de la présente ordonnance, on entend par:[^2]
 
 Le SYMIC comprend les sous-systèmes suivants:
 
-- a.[^20] ...
+- a.[^20] …
 - b.[^21] un système de gestion électronique de dossiers personnels et de la documentation (eDossier SYMIC).
 
 <sup>2</sup>
 
-Pour autant que l’utilisateur y soit autorisé, une consultation des bases de données suivantes a lieu automatiquement dans SYMIC lors d’une recherche au sujet d’une personne ou avant de délivrer une autorisation:
+Pour autant que l’utilisateur y soit autorisé, une consultation des bases de données suivantes peut avoir lieu automatiquement dans le SYMIC lors d’une recherche au sujet d’une personne ou avant de délivrer une autorisation:[^22]
 
-- a. le système national d’information sur les visas (ORBIS) prévu par l’ordonnance VIS du 18 décembre 2013[^22];
-- b. le système de recherches informatisées de police (RIPOL) prévu par l’ordonnance RIPOL du 26 octobre 2016[^23];
-- c. le Système d’information Schengen (SIS) prévu par l’ordonnance N-SIS du 8 mars 2013[^24];
-- d. la banque de données *Automated Search Facility* d’Interpol (ASF-Interpol) prévue par l’ordonnance Interpol du 21 juin 2013[^25].[^26]
+- a. le système national d’information sur les visas (ORBIS) prévu par l’ordonnance VIS du 18 décembre 2013[^23];
+- b. le système de recherches informatisées de police (RIPOL) prévu par l’ordonnance RIPOL du 26 octobre 2016[^24];
+- c. le Système d’information Schengen (SIS) prévu par l’ordonnance N-SIS du 8 mars 2013[^25];
+- d. la banque de données *Automated Search Facility* d’Interpol (ASF-Interpol) prévue par l’ordonnance Interpol du 21 juin 2013[^26];
+- e.[^27] le casier judiciaire informatique (VOSTRA) prévu par la loi du 17 juin 2016 sur le casier judiciaire[^28].[^29]
 
-<sup>3</sup> À des fins de facturation, le SYMIC dispose d’une interface avec le système d’informations financières utilisé par le Secrétariat d’État aux migrations (SEM).[^27]
+<sup>3</sup> À des fins de facturation, le SYMIC dispose d’une interface avec le système d’informations financières utilisé par le Secrétariat d’État aux migrations (SEM).[^30]
 
 ###### Art. 4 Contenu du SYMIC (art. 4 LDEA)
 
@@ -95,19 +96,19 @@ Les données de base de la partie générale contiennent les catégories de donn
 
 - a. l’identité de la personne concernée (noms, prénoms, noms d’emprunt, date de naissance, sexe, nationalité, état civil);
 - b. le numéro personnel;
-- c.[^28] le numéro AVS.
+- c.[^31] le numéro AVS.
 
-<sup>3</sup> L’annexe 1 définit de manière exhaustive les données traitées dans le SYMIC et fixe les autorisations de consulter ou de traiter des données.[^29]
+<sup>3</sup> L’annexe 1 définit de manière exhaustive les données traitées dans le SYMIC et fixe les autorisations de consulter ou de traiter des données.[^32]
 
-<sup>4</sup> ...[^30]
+<sup>4</sup> …[^33]
 
 # Section 3 Obligations d’annonce
 
-###### Art. 5[^31] Annonce des autorités cantonales et communales (art. 7, al. 1 et 4, LDEA)
+###### Art. 5[^34] Annonce des autorités cantonales et communales (art. 7, al. 1 et 4, LDEA)
 
 <sup>1</sup>
 
-Les autorités cantonales et communales chargées des questions relatives aux étrangers, les autorités chargées de l’exécution des expulsions pénales et les autorités cantonales et communales du marché du travail annoncent sans tarder:[^32]
+Les autorités cantonales et communales chargées des questions relatives aux étrangers, les autorités chargées de l’exécution des expulsions pénales et les autorités cantonales et communales du marché du travail annoncent sans tarder:[^35]
 
 - a. les autorisations de courte durée ou de séjour initiales octroyées ainsi que leur renouvellement, leur prolongation, leur modification ou leur révocation et les décisions préalables en matière de marché du travail;
 - b. les transformations des autorisations de courte durée;
@@ -121,28 +122,28 @@ Les autorités cantonales et communales chargées des questions relatives aux é
 - j. les naturalisations ordinaires, les constatations de droit de cité et les décisions d’annulation;
 - k. les changements et les rectifications d’identité;
 - l. les adresses des employeurs sollicitant une autorisation;
-- m. les travailleurs détachés au sens de l’art. 1 de la loi fédérale du 8 octobre 1999 sur les travailleurs détachés[^33], ainsi que les autres travailleurs et les indépendants qui ne doivent pas justifier d’une autorisation de séjour ou de courte durée;
+- m. les travailleurs détachés au sens de l’art. 1 de la loi fédérale du 8 octobre 1999 sur les travailleurs détachés[^36], ainsi que les autres travailleurs et les indépendants qui ne doivent pas justifier d’une autorisation de séjour ou de courte durée;
 - n. la disparition ainsi que la réapparition de personnes relevant du domaine de l’asile;
-- o.[^34] les décisions de renvoi ainsi que tout retard ou report de leur exécution, ou leur suspension;
-- p.[^35] les expulsions pénales avec ordre d’exécution et celles dont l’exécution est reportée, ainsi que la levée de ce report.
+- o.[^37] les décisions de renvoi ainsi que tout retard ou report de leur exécution, ou leur suspension;
+- p.[^38] les expulsions pénales avec ordre d’exécution et celles dont l’exécution est reportée, ainsi que la levée de ce report.
 
 <sup>2</sup> Les autorités cantonales et communales d’aide sociale annoncent la disparition et la réapparition des personnes relevant du domaine de l’asile.
 
-###### Art. 6 Annonce de données personnelles par d’autres services (art. 7, al. 1 et 2, LDEA)[^36]
+###### Art. 6 Annonce de données personnelles par d’autres services (art. 7, al. 1 et 2, LDEA)[^39]
 
 <sup>1</sup>
 
-Les autorités ci-après annoncent les données suivantes:[^37]
+Les autorités ci-après annoncent les données suivantes:[^40]
 
-- a.[^38] le Secrétariat d’État du Département fédéral des affaires étrangères (DFAE), les représentations suisses à l’étranger ainsi que les missions: conformément aux directives du SEM, les données personnelles relatives aux visas délivrés pour autant que ces données soient nécessaires à l’exécution des tâches prescrites par la LEI[^39] et les accords d’association à Schengen;
-- b. les postes frontière: les données personnelles relatives aux refoulements et à l’octroi de visas exceptionnels; le SEM[^40] édicte les directives à ce sujet;
+- a.[^41] le Secrétariat d’État du Département fédéral des affaires étrangères (DFAE), les représentations suisses à l’étranger ainsi que les missions: conformément aux directives du SEM, les données personnelles relatives aux visas délivrés pour autant que ces données soient nécessaires à l’exécution des tâches prescrites par la LEI[^42] et les accords d’association à Schengen;
+- b. les postes frontière: les données personnelles relatives aux refoulements et à l’octroi de visas exceptionnels; le SEM[^43] édicte les directives à ce sujet;
 - c. les autorités fédérales et cantonales compétentes: les listes d’étrangers pour lesquels un examen approfondi d’une éventuelle demande d’entrée et de séjour est nécessaire.
 
 <sup>2</sup> Le SEM peut recueillir des informations sur les étrangers qui ont quitté la Suisse ou n’y ont aucun lieu de résidence connu et qui ne s’acquittent pas de leurs obligations de droit public ou de leurs dettes alimentaires.
 
-###### Art. 6a[^41] Données relatives à la procédure d’annonce en vue de l’exercice d’une activité lucrative de courte durée
+###### Art. 6a[^44] Données relatives à la procédure d’annonce en vue de l’exercice d’une activité lucrative de courte durée
 
-<sup>1</sup> Lorsque l’annonce prévue à l’art. 6 de la loi du 8 octobre 1999 sur les travailleurs détachés[^42] ou à l’art. 9, al. 1<sup>bis</sup>, de l’ordonnance du 22 mai 2002 sur l’introduction de la libre circulation des personnes[^43] est faite en ligne, les données personnelles concernées sont enregistrées dans une mémoire intermédiaire sur les serveurs du Département fédéral de justice et police (DFJP), puis transférées dans le SYMIC.
+<sup>1</sup> Lorsque l’annonce prévue à l’art. 6 de la loi du 8 octobre 1999 sur les travailleurs détachés[^45] ou à l’art. 9, al. 1<sup>bis</sup>, de l’ordonnance du 22 mai 2002 sur l’introduction de la libre circulation des personnes[^46] est faite en ligne, les données personnelles concernées sont enregistrées dans une mémoire intermédiaire sur les serveurs du Département fédéral de justice et police (DFJP), puis transférées dans le SYMIC.
 
 <sup>2</sup> Les données enregistrées dans la mémoire intermédiaire qui n’ont pas été actualisées depuis deux ans sont automatiquement détruites.
 
@@ -152,15 +153,15 @@ Les autorités ci-après annoncent les données suivantes:[^37]
 
 Les données personnelles peuvent être annoncées:
 
-- a.[^44] en ligne au moyen de l’application web;
-- b.[^45] électroniquement au moyen des interfaces appropriées;
+- a.[^47] en ligne au moyen de l’application web;
+- b.[^48] électroniquement au moyen des interfaces appropriées;
 - c. sous la forme papier au moyen d’un formulaire d’annonce.
 
 <sup>2</sup> Le SEM détermine les conditions dans lesquelles les données personnelles peuvent être communiquées par voie informatique et de quelle manière elles doivent être vérifiées avant leur transmission en ligne (tests de plausibilité).
 
-<sup>3</sup> Il enregistre immédiatement les données communiquées dans le SYMIC.[^46]
+<sup>3</sup> Il enregistre immédiatement les données communiquées dans le SYMIC.[^49]
 
-###### Art. 8[^47] Données sur les recours (art. 8 LDEA)
+###### Art. 8[^50] Données sur les recours (art. 8 LDEA)
 
 Le Tribunal administratif fédéral transmet régulièrement au SEM, sous forme électronique, les données sur les recours déposés et sur la décision rendue.
 
@@ -171,54 +172,54 @@ Le Tribunal administratif fédéral transmet régulièrement au SEM, sous forme 
 Le SEM peut accorder aux autorités ci-après un accès direct par procédure d’appel aux données relevant du domaine des étrangers:
 
 - a. les autorités cantonales et communales chargées des questions relatives aux étrangers, les autorités cantonales et communales de police ainsi que les autorités cantonales et communales compétentes en matière d’emploi et de nationalité, pour qu’elles puissent accomplir les tâches qui leur incombent dans le domaine des étrangers, ainsi que les autorités cantonales et communales de police, pour qu’elles puissent procéder à l’identification des personnes;
-- a<sup>bis</sup>.[^48] les autorités chargées de l’exécution des expulsions au sens des art. 66*a* ou 66*a*<sup>bis</sup> CP[^49] ou 49*a* ou 49*a*<sup>bis</sup> CPM[^50], pour qu’elles puissent inscrire celles-ci en tant que signalements aux fins de retour ou de non-admission et d’interdiction de séjour dans la partie nationale du Système d’information Schengen;
+- a<sup>bis</sup>.[^51] les autorités chargées de l’exécution des expulsions au sens des art. 66*a* ou 66*a*<sup>bis</sup> CP[^52] ou 49*a* ou 49*a*<sup>bis</sup> CPM[^53], pour qu’elles puissent inscrire celles-ci en tant que signalements aux fins de retour ou de non-admission et d’interdiction de séjour dans la partie nationale du Système d’information Schengen;
 - b.
   les services suivants de l’Office fédéral de la police (fedpol):
-  - 1.[^51] la Division Droit et mesures, exclusivement pour décider de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure de la Suisse conformément à la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)[^52] et pour examiner des mesures d’éloignement conformément à la LEI[^53],
-  - 2.[^54] le service chargé de la gestion du RIPOL, exclusivement pour l’identification des personnes dans le cadre du contrôle des saisies RIPOL au sens de l’ordonnance RIPOL du 26 octobre 2016[^55],
-  - 3.[^56] les services chargés de la correspondance Interpol, la division Centrale d’engagement et le bureau SIRENE, exclusivement pour l’identification de personnes dans le domaine de l’échange d’informations policières aux niveaux intercantonal et international, notamment dans le cadre de la coopération avec l’Office européen de police (Europol), et pour l’examen des mesures d’éloignement destinées à sauvegarder la sûreté intérieure et extérieure de la Suisse,
-  - 4.[^57]
+  - 1.[^54] la Division Droit et mesures, exclusivement pour décider de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure de la Suisse conformément à la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)[^55] et pour examiner des mesures d’éloignement conformément à la LEI[^56],
+  - 2.[^57] le service chargé de la gestion du RIPOL, exclusivement pour l’identification des personnes dans le cadre du contrôle des saisies RIPOL au sens de l’ordonnance RIPOL du 26 octobre 2016[^58],
+  - 3.[^59] les services chargés de la correspondance Interpol, la division Centrale d’engagement et le bureau SIRENE, exclusivement pour l’identification de personnes dans le domaine de l’échange d’informations policières aux niveaux intercantonal et international, notamment dans le cadre de la coopération avec l’Office européen de police (Europol), et pour l’examen des mesures d’éloignement destinées à sauvegarder la sûreté intérieure et extérieure de la Suisse,
+  - 4.[^60]
     les services compétents de la Police judiciaire fédérale, exclusivement:
     - – pour l’identification des personnes dans le cadre de l’entraide administrative, lors d’enquêtes de la police de sûreté et de la police judiciaire, et dans le domaine de l’échange intercantonal et international d’informations policières,
     - – pour la vérification de l’aptitude d’une personne à faire l’objet d’un programme de protection des témoins et pour l’établissement d’une analyse des risques,
   - 5. le service compétent en matière de documents d’identité et de recherches de personnes disparues, exclusivement pour les recherches concernant la résidence des personnes,
-  - 6.[^58] le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 102, al. 1 LEI[^59],
-  - 7. le service en charge du Bureau de communication en matière de blanchiment d’argent, exclusivement en vue de l’identification des personnes et de leur statut légal en relation avec ses obligations légales de lutte contre le blanchiment d’argent, la criminalité organisée et le financement du terrorisme selon l’art. 23 de la loi fédérale du 10 octobre 1997 sur le blanchiment d’argent[^60],
-  - 8.[^61] le service chargé de l’accomplissement des tâches prévues par la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles (LPSE)[^62], exclusivement pour identifier des personnes lors du traitement de demandes d’autorisation d’acquisition et d’autorisation exceptionnelle, vérifier ces autorisations et traiter les signalements d’événements suspects;
-- c.[^63]
+  - 6.[^61] le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 102, al. 1 LEI[^62],
+  - 7. le service en charge du Bureau de communication en matière de blanchiment d’argent, exclusivement en vue de l’identification des personnes et de leur statut légal en relation avec ses obligations légales de lutte contre le blanchiment d’argent, la criminalité organisée et le financement du terrorisme selon l’art. 23 de la loi fédérale du 10 octobre 1997 sur le blanchiment d’argent[^63],
+  - 8.[^64] le service chargé de l’accomplissement des tâches prévues par la loi fédérale du 25 septembre 2020 sur les précurseurs de substances explosibles (LPSE)[^65], exclusivement pour identifier des personnes lors du traitement de demandes d’autorisation d’acquisition et d’autorisation exceptionnelle, vérifier ces autorisations et traiter les signalements d’événements suspects;
+- c.[^66]
   les services suivants de l’Office fédéral de la justice (OFJ):
-  - 1. la Division de l’entraide judiciaire internationale, en relation avec la procédure d’entraide judiciaire internationale conformément à la loi fédérale du 20 mars 1981 sur l’entraide internationale en matière pénale[^64],
-  - 2. le Domaine de direction Droit privé, en relation avec la procédure régie par la loi fédérale du 21 décembre 2007 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes (LF-EEA)[^65];
-- d.[^66] le Tribunal administratif fédéral pour l’instruction des recours conformément à la LEI;
-- e.[^67] les postes frontière des polices cantonales et le Corps des gardes-frontière, pour qu’ils puissent procéder aux contrôles d’identité, à l’établissement de visas exceptionnels et au signalement des départs des personnes devant quitter l’espace Schengen;
+  - 1. la Division de l’entraide judiciaire internationale, en relation avec la procédure d’entraide judiciaire internationale conformément à la loi fédérale du 20 mars 1981 sur l’entraide internationale en matière pénale[^67],
+  - 2. le Domaine de direction Droit privé, en relation avec la procédure régie par la loi fédérale du 21 décembre 2007 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes (LF-EEA)[^68];
+- d.[^69] le Tribunal administratif fédéral pour l’instruction des recours conformément à la LEI;
+- e.[^70] les postes frontière des polices cantonales et le Corps des gardes-frontière, pour qu’ils puissent procéder aux contrôles d’identité, à l’établissement de visas exceptionnels et au signalement des départs des personnes devant quitter l’espace Schengen;
 - f. les représentations suisses à l’étranger et les missions, pour qu’elles puissent procéder à l’examen des demandes de visa et accomplir les tâches qui leur incombent en vertu du droit de la nationalité;
-- g.[^68] le Secrétariat d’État, la Direction politique et la Direction consulaire du DFAE, pour qu’ils puissent procéder à l’examen des demandes de visa relevant de la compétence du département;
+- g.[^71] le Secrétariat d’État, la Direction politique et la Direction consulaire du DFAE, pour qu’ils puissent procéder à l’examen des demandes de visa relevant de la compétence du département;
 - h. la Centrale de compensation, pour qu’elle puisse procéder à l’examen des demandes de prestations ainsi qu’à l’attribution et à la vérification des numéros AVS;
 - i. les autorités fiscales cantonales, pour qu’elles puissent accomplir les tâches liées au prélèvement de l’impôt à la source;
-- j. les commissions tripartites prévues comme organes de contrôle et visées à l’art. 7, al. 1, let. b, de la loi fédérale du 8 octobre 1999 sur les travailleurs détachés[^69], pour les tâches définies à l’art. 11 de l’ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse[^70];
-- k.[^71] les offices de l’état civil, les autorités cantonales de surveillance de l’état civil et l’Office fédéral de l’état civil, à des fins d’identification des personnes en relation avec des événements de l’état civil, en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat et pour empêcher le contournement du droit des étrangers visé aux art. 97*a*, al. 1, du code civil[^72] et 6, al. 2, de la loi du 18 juin 2004 sur le partenariat[^73];
-- l. les services cantonaux de coordination asile et réfugiés, exclusivement pour l’octroi de l’aide sociale en vertu de la LAsi[^74];
-- m.[^75] les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006 sur l’harmonisation de registres[^76] dans le cadre de l’harmonisation des registres et de la mise à jour du numéro AVS[^77];
-- n.[^78]
+- j. les commissions tripartites prévues comme organes de contrôle et visées à l’art. 7, al. 1, let. b, de la loi fédérale du 8 octobre 1999 sur les travailleurs détachés[^72], pour les tâches définies à l’art. 11 de l’ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse[^73];
+- k.[^74] les offices de l’état civil, les autorités cantonales de surveillance de l’état civil et l’Office fédéral de l’état civil, à des fins d’identification des personnes en relation avec des événements de l’état civil, en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat et pour empêcher le contournement du droit des étrangers visé aux art. 97*a*, al. 1, du code civil[^75] et 6, al. 2, de la loi du 18 juin 2004 sur le partenariat[^76];
+- l. les services cantonaux de coordination asile et réfugiés, exclusivement pour l’octroi de l’aide sociale en vertu de la LAsi[^77];
+- m.[^78] les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006 sur l’harmonisation de registres[^79] dans le cadre de l’harmonisation des registres et de la mise à jour du numéro AVS[^80];
+- n.[^81]
   le Service de renseignement de la Confédération (SRC):
-  - 1. pour qu’il puisse identifier des personnes en vue de déceler à temps et de prévenir des menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, let. a, de la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^79],
-  - 2. pour qu’il puisse accomplir ses tâches d’appréciation de la menace pour la sûreté intérieure ou extérieure au sens de la LN[^80], de la LEI et de la LAsi,
+  - 1. pour qu’il puisse identifier des personnes en vue de déceler à temps et de prévenir des menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, let. a, de la loi fédérale du 25 septembre 2015 sur le renseignement (LRens)[^82],
+  - 2. pour qu’il puisse accomplir ses tâches d’appréciation de la menace pour la sûreté intérieure ou extérieure au sens de la LN[^83], de la LEI et de la LAsi,
   - 3. pour qu’il puisse examiner les mesures d’éloignement conformément à la LEI;
-- o.[^81]
+- o.[^84]
   l’Administration fédérale des contributions pour qu’elle puisse accomplir les tâches liées:
   - 1. au prélèvement de la taxe sur la valeur ajoutée portant sur les prestations que les assujettis fournissent à titre onéreux sur le territoire suisse (impôt grevant les opérations réalisées sur le territoire suisse) et sur l’acquisition, par un destinataire se trouvant sur le territoire suisse, de prestations fournies par une entreprise ayant son siège à l’étranger (impôt sur les acquisitions), ainsi qu’à l’application de l’impôt anticipé,
   - 2. à l’exécution de procédures pénales, ainsi que de procédures d’entraide administrative et judiciaire;
-- p.[^82]
-  l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^83] pour accomplir les tâches liées:
+- p.[^85]
+  l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^86] pour accomplir les tâches liées:
   - 1. au prélèvement de la taxe sur la valeur ajoutée portant sur l’importation de biens (impôt sur les importations),
   - 2. à l’identification des personnes dans le domaine de la division principale Antifraude douanière;
-- q.[^84] ...
-- r.[^85]
+- q.[^87] …
+- r.[^88]
   l’Office fédéral des assurances sociales, pour qu’il puisse accomplir les tâches qui lui incombent:
-  - 1. en tant qu’autorité compétente en matière d’entraide administrative conformément à l’art. 76, par. 2, du règlement (CE) n<sup>o</sup> 883/2004[^86],
+  - 1. en tant qu’autorité compétente en matière d’entraide administrative conformément à l’art. 76, par. 2, du règlement (CE) n<sup>o</sup> 883/2004[^89],
   - 2. en tant qu’organisme de liaison dans la mise en œuvre de l’entraide administrative en matière de prestations familiales conformément aux art. 67 à 69 du règlement (CE) n<sup>o</sup> 883/2004;
-- s.[^87] les autorités cantonales d’exécution des sanctions pénales, pour la gestion des cas et pour l’exécution de jugements et de charges prévus par le CP[^88];
-- t.[^89] le Ministère public de la Confédération, pour la recherche d’adresses en vue de l’exécution de jugements.
+- s.[^90] les autorités cantonales d’exécution des sanctions pénales, pour la gestion des cas et pour l’exécution de jugements et de charges prévus par le CP[^91];
+- t.[^92] le Ministère public de la Confédération, pour la recherche d’adresses en vue de l’exécution de jugements.
 
 ###### Art. 10 Données relevant du domaine de l’asile (art. 9, al. 2, LDEA)
 
@@ -227,42 +228,42 @@ Le SEM peut accorder aux autorités ci-après un accès direct par procédure d�
 - a. les autorités cantonales et communales chargées des questions relatives aux étrangers, les autorités cantonales et communales de police et les services de coordination asile et réfugiés ainsi que les autorités compétentes en matière d’emploi, pour qu’ils puissent accomplir les tâches qui leur incombent dans le domaine de l’asile, ainsi que les autorités cantonales et communales de police, pour qu’elles puissent procéder à l’identification de personnes;
 - b.
   les services suivants de fedpol:
-  - 1.[^90] le Service juridique, exclusivement pour décider de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure de la Suisse conformément à la LMSI;
-  - 2.[^91] le service chargé de la gestion du RIPOL, exclusivement pour l’identification des personnes dans le cadre du contrôle des saisies RIPOL au sens de l’ordonnance RIPOL du 26 octobre 2016[^92],
-  - 3.[^93] les services chargés de la correspondance Interpol, la division centrale d’engagement et le bureau SIRENE, exclusivement pour l’identification des personnes dans le cadre de tâches relatives à l’échange intercantonal et international d’informations policières, notamment dans le cadre de la collaboration avec Europol,
-  - 4.[^94]
+  - 1.[^93] le Service juridique, exclusivement pour décider de mesures d’éloignement pour sauvegarder la sûreté intérieure et extérieure de la Suisse conformément à la LMSI;
+  - 2.[^94] le service chargé de la gestion du RIPOL, exclusivement pour l’identification des personnes dans le cadre du contrôle des saisies RIPOL au sens de l’ordonnance RIPOL du 26 octobre 2016[^95],
+  - 3.[^96] les services chargés de la correspondance Interpol, la division centrale d’engagement et le bureau SIRENE, exclusivement pour l’identification des personnes dans le cadre de tâches relatives à l’échange intercantonal et international d’informations policières, notamment dans le cadre de la collaboration avec Europol,
+  - 4.[^97]
     les services compétents de la Police judiciaire fédérale, exclusivement:
     - – pour l’identification des personnes dans le cadre de l’entraide administrative, lors d’enquêtes de la police de sûreté et de la police judiciaire, et dans le domaine de l’échange intercantonal et international d’informations policières,
     - – pour la vérification de l’aptitude d’une personne à faire l’objet d’un programme de protection des témoins et pour l’établissement d’une analyse des risques,
   - 5. le service compétent en matière de documents d’identité et de recherches de personnes disparues, exclusivement pour les recherches concernant la résidence des personnes,
-  - 6. le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 99 LAsi[^95],
-  - 7. le service en charge du Bureau de communication en matière de blanchiment d’argent, exclusivement en vue de l’identification des personnes et de leur statut légal, en relation avec ses obligations légales de lutte contre le blanchiment d’argent, la criminalité organisée et le financement du terrorisme selon l’art. 23 de la loi fédérale du 10 octobre 1997 sur le blanchiment d’argent[^96],
-  - 8.[^97] le service chargé de l’accomplissement des tâches prévues par la LPSE[^98], exclusivement pour identifier des personnes lors du traitement de demandes d’autorisation d’acquisition et d’autorisation exceptionnelle, vérifier ces autorisations et traiter les signalements d’événements suspects;
-- c.[^99]
+  - 6. le service chargé de la gestion d’AFIS, exclusivement pour l’identification de personnes au sens de l’art. 99 LAsi[^98],
+  - 7. le service en charge du Bureau de communication en matière de blanchiment d’argent, exclusivement en vue de l’identification des personnes et de leur statut légal, en relation avec ses obligations légales de lutte contre le blanchiment d’argent, la criminalité organisée et le financement du terrorisme selon l’art. 23 de la loi fédérale du 10 octobre 1997 sur le blanchiment d’argent[^99],
+  - 8.[^100] le service chargé de l’accomplissement des tâches prévues par la LPSE[^101], exclusivement pour identifier des personnes lors du traitement de demandes d’autorisation d’acquisition et d’autorisation exceptionnelle, vérifier ces autorisations et traiter les signalements d’événements suspects;
+- c.[^102]
   les services suivants de l’Office fédéral de la justice (OFJ):
-  - 1. la Division de l’entraide judiciaire internationale, en relation avec la procédure d’entraide judiciaire internationale conformément à la loi fédérale du 20 mars 1981 sur l’entraide internationale en matière pénale[^100];
-  - 2. le Domaine de direction Droit privé, en relation avec la procédure régie par la LF-EEA[^101];
-- d.[^102] le Tribunal administratif fédéral, pour l’instruction des recours conformément à la LAsi;
+  - 1. la Division de l’entraide judiciaire internationale, en relation avec la procédure d’entraide judiciaire internationale conformément à la loi fédérale du 20 mars 1981 sur l’entraide internationale en matière pénale[^103];
+  - 2. le Domaine de direction Droit privé, en relation avec la procédure régie par la LF-EEA[^104];
+- d.[^105] le Tribunal administratif fédéral, pour l’instruction des recours conformément à la LAsi;
 - e. les postes frontière des polices cantonales et le Corps des gardes-frontière, pour qu’ils puissent procéder aux contrôles d’identité et à l’établissement de visas exceptionnels;
 - f. le Contrôle fédéral des finances, pour qu’il puisse garantir la surveillance financière;
 - g. la Centrale de compensation, pour qu’elle puisse procéder à l’examen des demandes de prestations ainsi qu’à l’attribution et à la vérification des numéros AVS;
 - h. les autorités fiscales cantonales, pour qu’elles puissent accomplir les tâches liées au prélèvement de l’impôt à la source;
-- i.[^103] les offices de l’état civil, les autorités cantonales de surveillance de l’état civil et l’Office fédéral de l’état civil, à des fins d’identification des personnes en relation avec des événements de l’état civil, en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat et pour empêcher le contournement du droit des étrangers visé aux art. 97*a*, al. 1, du code civil[^104] et 6, al. 2, de la loi du 18 juin 2004 sur le partenariat[^105];
-- j.[^106] les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006 sur l’harmonisation de registres[^107] dans le cadre de l’harmonisation des registres et de la mise à jour du numéro AVS;
-- k.[^108] le SRC, exclusivement pour qu’il puisse identifier des personnes en vue de déceler à temps et de prévenir des menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, let. a, LRens[^109] et accomplir ses tâches d’appréciation de la menace pour la sûreté intérieure ou extérieure au sens de la LN[^110], de la LEI[^111] et de la LAsi;
-- l.[^112]
+- i.[^106] les offices de l’état civil, les autorités cantonales de surveillance de l’état civil et l’Office fédéral de l’état civil, à des fins d’identification des personnes en relation avec des événements de l’état civil, en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat et pour empêcher le contournement du droit des étrangers visé aux art. 97*a*, al. 1, du code civil[^107] et 6, al. 2, de la loi du 18 juin 2004 sur le partenariat[^108];
+- j.[^109] les services chargés des registres au sens de l’art. 2 de la loi du 23 juin 2006 sur l’harmonisation de registres[^110] dans le cadre de l’harmonisation des registres et de la mise à jour du numéro AVS;
+- k.[^111] le SRC, exclusivement pour qu’il puisse identifier des personnes en vue de déceler à temps et de prévenir des menaces pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, let. a, LRens[^112] et accomplir ses tâches d’appréciation de la menace pour la sûreté intérieure ou extérieure au sens de la LN[^113], de la LEI[^114] et de la LAsi;
+- l.[^115]
   l’Administration fédérale des contributions pour qu’elle puisse accomplir les tâches liées:
   - 1. au prélèvement de la taxe sur la valeur ajoutée portant sur les prestations que les assujettis fournissent à titre onéreux sur le territoire suisse (impôt grevant les opérations réalisées sur le territoire suisse) et sur l’acquisition, par un destinataire se trouvant sur le territoire suisse, de prestations fournies par une entreprise ayant son siège à l’étranger (impôt sur les acquisitions), ainsi qu’à l’application de l’impôt anticipé,
   - 2. à l’exécution de procédures pénales, ainsi que de procédures d’entraide administrative et judiciaire;
-- m.[^113]
+- m.[^116]
   l’OFDF pour l’accomplissement des tâches liées:
   - 1. au prélèvement de la taxe sur la valeur ajoutée portant sur l’importation de biens (impôt sur les importations),
   - 2. pour l’identification des personnes dans le domaine de la division principale Antifraude douanière;
-- n.[^114] ...
-- o.[^115] les représentations suisses à l’étranger et les missions, pour qu’elles puissent vérifier s’il existe une procédure d’asile concernant un requérant;
-- p.[^116] le Secrétariat d’État, la Direction politique et la Direction consulaire du DFAE, pour qu’ils puissent vérifier s’il existe une procédure d’asile concernant un requérant;
-- q.[^117] les autorités cantonales d’exécution des sanctions pénales, pour la gestion des cas et pour l’exécution de jugements et de charges prévus par le CP[^118];
-- r.[^119] le Ministère public de la Confédération, pour la recherche d’adresses en vue de l’exécution de jugements.
+- n.[^117] …
+- o.[^118] les représentations suisses à l’étranger et les missions, pour qu’elles puissent vérifier s’il existe une procédure d’asile concernant un requérant;
+- p.[^119] le Secrétariat d’État, la Direction politique et la Direction consulaire du DFAE, pour qu’ils puissent vérifier s’il existe une procédure d’asile concernant un requérant;
+- q.[^120] les autorités cantonales d’exécution des sanctions pénales, pour la gestion des cas et pour l’exécution de jugements et de charges prévus par le CP[^121];
+- r.[^122] le Ministère public de la Confédération, pour la recherche d’adresses en vue de l’exécution de jugements.
 
 ###### Art. 11 Octroi de l’accès à des tiers mandatés (art. 11 LDEA)
 
@@ -290,18 +291,18 @@ Le DFJP règle la procédure relative à l’octroi des droits d’accès au SYM
 
 <sup>1</sup>
 
-Le SEM peut, dans un cas particulier ou périodiquement, communiquer, sous forme de banques de données ou de listes, les données personnelles traitées dans le SYMIC aux autorités ou aux organisations ci-après pour qu’elles puissent accomplir leurs tâches légales:[^120]
+Le SEM peut, dans un cas particulier ou périodiquement, communiquer, sous forme de banques de données ou de listes, les données personnelles traitées dans le SYMIC aux autorités ou aux organisations ci-après pour qu’elles puissent accomplir leurs tâches légales:[^123]
 
 - a. les autorités visées aux art. 9 et 10;
 - b. les tiers mandatés visés à l’art. 11 LDEA;
-- c. l’Organisation suisse d’aide aux réfugiés, pour qu’elle puisse coordonner les tâches confiées en vertu de la LAsi[^121] aux œuvres d’entraide autorisées;
+- c. l’Organisation suisse d’aide aux réfugiés, pour qu’elle puisse coordonner les tâches confiées en vertu de la LAsi[^124] aux œuvres d’entraide autorisées;
 - d. la Caisse suisse de compensation et les caisses cantonales de compensation, pour qu’elles puissent accomplir leurs tâches en matière de financement et d’éventuel remboursement des cotisations AVS minimales pour les requérants d’asile n’exerçant pas d’activité lucrative.
 
 <sup>2</sup> Ne sont communiquées aux autorités et services visés à l’al. 1, let. c et d que les données personnelles mentionnées à l’annexe 2.
 
-<sup>3</sup> Les livraisons de données effectuées en application de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^122] et de l’ordonnance du 21 novembre 2007 sur l’harmonisation de registres[^123] se font via sedex ou au moyen de supports électroniques de données.[^124]
+<sup>3</sup> Les livraisons de données effectuées en application de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^125] et de l’ordonnance du 21 novembre 2007 sur l’harmonisation de registres[^126] se font via sedex ou au moyen de supports électroniques de données.[^127]
 
-<sup>4</sup> Les données visées à l’art. 5, al. 2, let. a, sont communiquées de manière continue sous forme de banques de données au registre IDE de l’OFS.[^125]
+<sup>4</sup> Les données visées à l’art. 5, al. 2, let. a, sont communiquées de manière continue sous forme de banques de données au registre IDE de l’OFS.[^128]
 
 ###### Art. 14 À des fins de planification, d’étude scientifique et de statistiques
 
@@ -313,7 +314,7 @@ Le SEM peut communiquer des données rendues anonymes:
 - b. aux hautes écoles suisses et à leurs instituts, à des fins scientifiques;
 - c. à des organisations privées, à des fins scientifiques et de planification.
 
-<sup>2</sup> …[^126]
+<sup>2</sup> …[^129]
 
 ###### Art. 15 Aux autorités étrangères et aux privés (art. 14 et 15 LDEA)
 
@@ -321,7 +322,7 @@ Le SEM peut communiquer des données rendues anonymes:
 
 <sup>2</sup> Il peut uniquement communiquer l’adresse et, en ce qui concerne les personnes relevant du domaine des étrangers, le genre d’autorisation de séjour des personnes, à des autorités étrangères, à des particuliers et à des organisations privées, lorsque le requérant rend vraisemblable que l’étranger concerné a refusé le renseignement dans le but de se soustraire à des prétentions fondées en droit ou d’empêcher la sauvegarde d’autres intérêts dignes de protection. Le SEM invite la personne concernée à se prononcer au préalable, dans la mesure où cela est possible et raisonnablement admissible.
 
-###### Art. 15a[^127]
+###### Art. 15a[^130]
 
 # Section 6 Protection des données et sécurité informatique
 
@@ -337,12 +338,12 @@ Le SEM peut communiquer des données rendues anonymes:
 
 La sécurité des données est régie par:
 
-- a.[^128] l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^129];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^130].[^131]
+- a.[^131] l’ordonnance du 31 août 2022 sur la protection des données (OPDo)[^132];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^133].[^134]
 
-<sup>2</sup> Le SEM, les autorités visées aux art. 9 et 10, l’Office fédéral de la statistique, l’Organisation suisse d’aide aux réfugiés, les tiers mandatés pour la gestion des comptes de sûreté en vertu de la LAsi[^132], la Caisse suisse de compensation et les caisses cantonales de compensation prennent, chacun dans leur secteur, les mesures organisationnelles et techniques propres à assurer la sécurité des données.
+<sup>2</sup> Le SEM, les autorités visées aux art. 9 et 10, l’Office fédéral de la statistique, l’Organisation suisse d’aide aux réfugiés, les tiers mandatés pour la gestion des comptes de sûreté en vertu de la LAsi[^135], la Caisse suisse de compensation et les caisses cantonales de compensation prennent, chacun dans leur secteur, les mesures organisationnelles et techniques propres à assurer la sécurité des données.
 
-###### Art. 18 Archivage, destruction[^133] et restriction de l’accès (art. 17, let. c et d, LDEA)
+###### Art. 18 Archivage, destruction[^136] et restriction de l’accès (art. 17, let. c et d, LDEA)
 
 <sup>1</sup> Les données qui ne sont plus utilisées sont proposées aux Archives fédérales. Les données que les Archives fédérales jugent sans valeur archivistique sont détruites.
 
@@ -354,17 +355,18 @@ La sécurité des données est régie par:
 - b. dans la mesure où le séjour de l’enfant placé ou placé en vue d’adoption n’est pas régularisé, les données de la décision d’entrée les concernant sont détruites après 26 mois;
 - c. cinq ans après le décès;
 - d. quinze ans après la fin du séjour en Suisse;
-- e.[^134] les données sur l’engagement visées aux art. 19, al. 4, let. b, et 34 de l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative (OASA)[^135] sont détruites après dix ans;
-- f.[^136] les déclarations d’engagement sont détruites après cinq ans;
-- g.[^137] les données biométriques propres au titre de séjour sont effacées lors de chaque nouvelle saisie des données biométriques ou, au plus tard, cinq ans après la saisie de ces données.
+- e.[^137] les données sur l’engagement visées aux art. 19, al. 4, let. b, et 34 de l’ordonnance du 24 octobre 2007 relative à l’admission, au séjour et à l’exercice d’une activité lucrative (OASA)[^138] sont détruites après dix ans;
+- f.[^139] les déclarations d’engagement sont détruites après cinq ans;
+- g.[^140] les données biométriques propres au titre de séjour sont effacées lors de chaque nouvelle saisie des données biométriques ou, au plus tard, cinq ans après la saisie de ces données;
+- h.[^141] les données relatives aux documents de voyage suisses pour étrangers sont détruites vingt ans après le premier enregistrement.
 
 <sup>5</sup> Si une mesure d’éloignement figure dans un cas visé à l’al. 4, let. d, les données personnelles sont détruites au plus tôt cinq ans après l’échéance de ladite mesure.
 
 ###### Art. 19 Droits des personnes concernées (art. 6 LDEA)
 
-<sup>1</sup> Les droits des personnes concernées, notamment le droit d’accès, le droit d’être informé sur la collecte de données personnelles et le droit de rectifier et de détruire les données, sont régis par les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^138], et de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^139] et par les art. 111*e* à 111*g* LEI[^140].[^141]
+<sup>1</sup> Les droits des personnes concernées, notamment le droit d’accès, le droit d’être informé sur la collecte de données personnelles et le droit de rectifier et de détruire les données, sont régis par les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^142], et de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^143] et par les art. 111*e* à 111*g* LEI[^144].[^145]
 
-<sup>2</sup> Si une personne concernée veut faire valoir des droits, elle doit présenter une demande au SEM dans la forme prévue à l’art. 16 OPDo[^142].[^143]
+<sup>2</sup> Si une personne concernée veut faire valoir des droits, elle doit présenter une demande au SEM dans la forme prévue à l’art. 16 OPDo[^146].[^147]
 
 <sup>3</sup> Les données inexactes doivent être corrigées d’office.
 
@@ -374,7 +376,7 @@ La sécurité des données est régie par:
 
 <sup>1</sup> En collaboration avec l’Office fédéral de la statistique, le SEM établit dans le cadre de l’accomplissement de ses tâches légales des statistiques périodiques sur la base des données enregistrées dans le SYMIC. Les statistiques ne peuvent en aucun cas servir à reconstituer des données personnelles par recoupement.
 
-<sup>2</sup> Il communique aux autorités de la Confédération, des cantons et des communes les statistiques dont elles ont besoin pour accomplir les tâches prescrites par la LEI[^144], la LAsi[^145], la LN[^146], l’accord sur la libre circulation des personnes avec la CE[^147] et la Convention instituant l’AELE[^148] ainsi que les accords d’association à Schengen[^149] et les accords d’association à Dublin[^150].[^151]
+<sup>2</sup> Il communique aux autorités de la Confédération, des cantons et des communes les statistiques dont elles ont besoin pour accomplir les tâches prescrites par la LEI[^148], la LAsi[^149], la LN[^150], l’accord sur la libre circulation des personnes avec la CE[^151] et la Convention instituant l’AELE[^152] ainsi que les accords d’association à Schengen[^153] et les accords d’association à Dublin[^154].[^155]
 
 <sup>3</sup> Il publie les statistiques les plus importantes.
 
@@ -382,10 +384,10 @@ La sécurité des données est régie par:
 
 <sup>5</sup>
 
-Il collabore à l’établissement de la statistique fédérale annuelle de l’effectif de la population, de la migration et de l’activité lucrative. Pour permettre à l’Office fédéral de la statistique d’accomplir ses tâches conformément à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^152], il lui fournit:
+Il collabore à l’établissement de la statistique fédérale annuelle de l’effectif de la population, de la migration et de l’activité lucrative. Pour permettre à l’Office fédéral de la statistique d’accomplir ses tâches conformément à l’ordonnance du 30 juin 1993 sur les relevés statistiques[^156], il lui fournit:
 
 - a. à intervalles réguliers, les données relatives à l’effectif des étrangers enregistrés dans le SYMIC et à son évolution;
-- b. les données relatives aux requérants d’asile, aux personnes admises à titre provisoire et aux réfugiés, qui sont nécessaires à l’établissement de la statistique de l’aide sociale.[^153]
+- b. les données relatives aux requérants d’asile, aux personnes admises à titre provisoire et aux réfugiés, qui sont nécessaires à l’établissement de la statistique de l’aide sociale.[^157]
 
 <sup>6</sup> Il peut autoriser les services ayant un accès en ligne au SYMIC d’établir des statistiques sur la base des données qu’ils ont eux-mêmes enregistrées.
 
@@ -399,7 +401,7 @@ Il collabore à l’établissement de la statistique fédérale annuelle de l’
 
 ###### Art. 22
 
-<sup>1</sup> Le SEM perçoit une taxe de 40 francs pour une demande d’adresse présentée par un particulier ou par une organisation privée au sens de l’art. 15, al. 2.[^154]
+<sup>1</sup> Le SEM perçoit une taxe de 40 francs pour une demande d’adresse présentée par un particulier ou par une organisation privée au sens de l’art. 15, al. 2.[^158]
 
 <sup>2</sup>
 
@@ -410,23 +412,23 @@ Il perçoit une taxe couvrant ses frais:
 
 <sup>3</sup> Si une personne provoque la saisie de données incorrecte, les frais de rectification peuvent lui être facturés.
 
-<sup>4</sup> Pour le reste, les dispositions générales du Tarif des émoluments LEI du 24 octobre 2007[^155] sont applicables.[^156]
+<sup>4</sup> Pour le reste, les dispositions générales du Tarif des émoluments LEI du 24 octobre 2007[^159] sont applicables.[^160]
 
 # Section 9 Dispositions finales
 
 ###### Art. 23 Abrogation du droit en vigueur
 
-L’ordonnance du 23 novembre 1994 sur le Registre central des étrangers[^157] est abrogée.
+L’ordonnance du 23 novembre 1994 sur le Registre central des étrangers[^161] est abrogée.
 
 ###### Art. 24 Modification du droit en vigueur
 
 La modification du droit en vigueur est réglée à l’annexe 3.
 
-###### Art. 25[^158]
+###### Art. 25[^162]
 
-###### Art. 25a[^159] Dispositions transitoires relatives à la modification du 21 novembre 2007
+###### Art. 25a[^163] Dispositions transitoires relatives à la modification du 21 novembre 2007
 
-<sup>1</sup> La modification du 21 novembre 2007 entre en vigueur en même temps que les art. 6, let. a, et 13, al. 1, et que les ch. 1 à 3 de l’annexe de la loi du 23 juin 2006 sur l’harmonisation de registres[^160].
+<sup>1</sup> La modification du 21 novembre 2007 entre en vigueur en même temps que les art. 6, let. a, et 13, al. 1, et que les ch. 1 à 3 de l’annexe de la loi du 23 juin 2006 sur l’harmonisation de registres[^164].
 
 <sup>2</sup>
 
@@ -435,7 +437,7 @@ Le numéro AVS des personnes déjà enregistrées dans SYMIC au moment de la pre
 - a. s’il s’agit de personnes de nationalité étrangère titulaires d’une autorisation de séjour valable de plus de quatre mois,
 - b. s’il s’agit de personnes relevant du domaine de l’asile dont le dossier n’est pas encore fini d’être traité.
 
-<sup>3</sup> La procédure de première mise à jour complète et de communication du numéro AVS à SYMIC est réglée par les art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^161].
+<sup>3</sup> La procédure de première mise à jour complète et de communication du numéro AVS à SYMIC est réglée par les art. 133<sup>bis</sup> et 134<sup>quater</sup> du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^165].
 
 ###### Art. 26 Entrée en vigueur
 
@@ -475,7 +477,7 @@ Unités organisationnelles
 - CdC Centrale de compensation
 - CDF Contrôle fédéral des finances
 - CdH Autorités cantonales et communales de contrôle des habitants
-- COM Commissions tripartites selon l’art. 7, al. 1, let. b, de la loi du 8 octobre 1999 sur les travailleurs détachés[^162]
+- COM Commissions tripartites selon l’art. 7, al. 1, let. b, de la loi du 8 octobre 1999 sur les travailleurs détachés[^166]
 - CP Autorités cantonales et communales de police
 - DFAE Département fédéral des affaires étrangères, Secrétariat d’État, Direction politique et Direction consulaire
 - EC Autorités cantonales et communales de l’état civil
@@ -507,9 +509,9 @@ Unités organisationnelles
 
 ## Catalogue des données SYMIC
 
-| Champs de données SYMIC | SEM |  |  |  |  | Partenaires du SEM |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Champs de données SYMIC | SEM |  |  |  | Partenaires du SEM |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  |  |  |  |  | MIGRA | OCT | OCF | CP | EC | fedpol |  |  |  | SRC | TAF I | CdC | RSE | DFAE | TAF II | OFJ | COM | NAT | CDF | AS | IC | CdH | AFC | OFDF | OFAS | AEE | ACSP | MPC |
+|  |  |  |  |  |  | MIGRA | OCT | OCF | CP | EC | fedpol |  |  | SRC | TAF I | CdC | RSE | DFAE | TAF II | OFJ | COM | NAT | CDF | AS | IC | CdH | AFC | OFDF | OFAS | AEE | ACSP | MPC |  |
 |  | I | II | III | IV | V |  |  |  |  |  | I | II | III | IV |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | I. Données de base |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Identité |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -522,14 +524,14 @@ Unités organisationnelles
 | État civil | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A | A |  |  |
 | Numéro de téléphone | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A | A |  | A |
 | Courriel | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A | A |  | A |
-| Photographie | B | B |  | B |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Empreintes digitales | B | B |  | B |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Signature | B | B |  | B |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Photographie | B | B |  | B |  | B |  | A | A |  | A |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Empreintes digitales | B | B |  | B |  | B |  | A | A |  | A |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Signature | B | B |  | B |  | B |  | A | A |  | A |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2. Numéro personnel |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| N<sup>o</sup> personnel SYMIC <br>(e‑Dossier) | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A |  | A |  |  |
-| N<sup>o</sup> personnel domaine des étrangers | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | W | A | A |  | A |  |  |
-| N<sup>o</sup> personnel domaine de l’asile | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | W | A | A |  |  |  |  |
-| N<sup>o</sup> d’assuré AVS | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A | A |  |  |
+| Numéro personnel SYMIC (e‑Dossier) | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A |  | A |  |  |
+| Numéro personnel domaine des étrangers | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | W | A | A |  | A |  |  |
+| Numéro personnel domaine de l’asile | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | W | A | A |  |  |  |  |
+| Numéro d’assuré AVS | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A | A |  |  |
 | II. eDossier |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Gestion des dossiers |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Détenteur du dossier | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -540,14 +542,14 @@ Unités organisationnelles
 | Date d’annulation | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Classe d’archivage | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2. Informations sur le document |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Catégorie (LEI[^163], LAsi[^164], LN[^165]) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Catégorie (LEI[^167], LAsi[^168], LN[^169]) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Désignation | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date du document | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Collaborateur compétent | B | B | B | B | B | B | B | A | A |  |  |  | A | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Provenance (date/genre) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date d’annulation | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | III. Autorisation électronique relevant du droit des étrangers (eARB) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| N<sup>o</sup> de l’affaire | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Numéro de l’affaire | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Type de l’affaire | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Catégorie | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | État du traitement | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -556,7 +558,7 @@ Unités organisationnelles
 | Date de la demande | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date de la décision préalable | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | IV. Autorisation électronique relevant du droit d’asile (eAsile) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| N<sup>o</sup> de l’affaire | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Numéro de l’affaire | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Type de l’affaire | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Catégorie | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | État du traitement | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -564,7 +566,29 @@ Unités organisationnelles
 | Utilisateur eAsile | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date de la demande | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date de la décision préalable | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| V. Dossiers papier |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| V. Établissement des documents de voyage suisses et des autorisations de retour pour étrangers (eISR) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Type de document de voyage | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Taille | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Date d’établissement | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Durée de validité | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Code pays | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Numéro du document de voyage | B | A | A | A |  | A |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Autorité d’établissement | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Représentant légal de l’étranger mineur ou interdit | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Informations inscrites à la demande de la personne | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Durée du voyage | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Statut de séjour | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Motif du voyage | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Destination | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Indications relatives à la perte d’un document de voyage | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Indications relatives à l’enregistrement ou à la suppression de l’enregistrement d’un document de voyage dans RIPOL | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Retrait | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Date du dépôt de la demande | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Date de la décision | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Autres indications relatives à la demande | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Autres indications relatives au document de voyage | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Signature du représentant légal de l’étranger mineur ou interdit | B | B | A | A |  | B |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| VI. Dossiers papier |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Emplacement |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Lieu | B | B | B | B | B | B | A |  |  |  |  | B |  | B |  | A | A |  |  | A | A |  |  |  |  |  |  | A |  |  |  |  |  |
 | 2. Informations sur le dossier |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -576,91 +600,91 @@ Unités organisationnelles
 | Provenance <br>(collaborateur, date) | A | A | A | A | A | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date d’enregistrement | A | B | A | A | A | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date de sortie <br>(par ex. actes d’origine) | A | B | A | A | A | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| VI. Autres champs de données SYMIC |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| VII. Autres champs de données SYMIC |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Numéros de référence |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| N<sup>o</sup> de référence | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  | A |  | A |
-| N<sup>o</sup> de référence cantonal | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |
-| N<sup>o</sup> de référence LN | B | B | B | A | B | A |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Numéro de référence | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  | A |  | A |
+| Numéro de référence cantonal | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |
+| Numéro de référence LN | B | B | B | A | B | A |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
 | Commune | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A |  | A |  |  | A |  | A |
 | Dossier (lieu, date, heure et durée de validité) | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A |  | A |  |  |  |  |  |
-| Communication du centre de saisie biométrique | A | A |  | A |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Token (code) | A | A |  | A |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Date de saisie <br>de la biométrie | A | A |  | A |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Communication du centre de saisie biométrique | A | A |  | A |  | B |  | A | A |  | A |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Token (code) | A | A |  | A |  | B |  | A | A |  | A |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Date de saisie de la biométrie | A | A |  | A |  | B |  | A | A |  | A |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2. Domaine des étrangers |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | a. Identité |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date du premier enregistrement | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A | A |  |  |
 | Statut de la personne (code) | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | W | A | A |  | A |  |  |
-| N<sup>o</sup> assurance sociale étrangère | B | A |  | A | A | B | B |  |  |  |  | A |  |  |  |  | A |  |  |  |  | A |  |  |  | A |  | A | A | A |  | A |  |
-| Pays de provenance | B | B | B | A | A | B | B | A |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  | A | A | W | A | A | A |  | A |  |
-| Lieu de provenance | B | B | B | A | A | B | B | A |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A | W | A | A | A |  | A |  |
-| Statut dans le pays <br>de provenance | B | A |  | A | A | B | B |  |  |  |  | A |  | A |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  | A |  |
-| Nationalité du conjoint | B | B | B | A | A | B | B | B |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A |  |  |  | A | A | A |  |
-| Nationalité du partenaire enregistré | B | B | B | A | A | B | B | B |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A |  |  |  | A | A | A |  |
-| Lieu de naissance | B | B | B | B | B | B | B | B |  | A |  | A | A | A |  | A | A | A | A |  |  |  | A |  |  | A | W | A | A | A | B | A |  |
+| Numéro assurance sociale étrangère | B | A |  | A | A | B | B |  |  |  | A | A |  |  |  |  | A |  |  |  |  | A |  |  |  | A |  | A | A | A |  | A |  |
+| Pays de provenance | B | B | B | A | A | B | B | A |  |  | A | A |  | A |  | A | A |  |  | A |  |  | A |  | A | A | W | A | A | A |  | A |  |
+| Lieu de provenance | B | B | B | A | A | B | B | A |  |  | A | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A | W | A | A | A |  | A |  |
+| Statut dans le pays de provenance | B | A |  | A | A | B | B |  |  |  | A | A |  | A |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  | A |  |
+| Nationalité du conjoint | B | B | B | A | A | B | B | B |  |  | A | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A |  |  |  | A | A | A |  |
+| Nationalité du partenaire enregistré | B | B | B | A | A | B | B | B |  |  | A | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A |  |  |  | A | A | A |  |
+| Lieu de naissance | B | B | B | B | B | B | B | B |  | A | A | A | A | A |  | A | A | A | A |  |  |  | A |  |  | A | W | A | A | A | B | A |  |
 | Naissance en Suisse (oui/non) | B | B | B | A | A | B | B | A | A | A | A | A | A | A | A | A | A | A | A |  | A |  | A |  |  | A | W | A | A | A | A | A |  |
 | Décédé(e) le | B | B | A | A | A | B | A | A | A |  | A | A | A | A | A | A | A |  |  | A | A |  | A | A | A | A |  | A | A | A |  | A |  |
 | Le conjoint est suisse (oui/non) | B | B | B | A | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A | A | A |  |
 | Le partenaire enregistré est suisse (oui/non) | B | B | B | A | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  |  | A |  | A |  | A | A | W | A | A | A | A | A |  |
-| Permis pour étrangers des parents | B | B | B | A | A | B | B |  |  |  |  | A | A |  |  | A | A |  |  |  |  |  | A |  |  | A |  |  |  |  | A |  |  |
+| Permis pour étrangers des parents | B | B | B | A | A | B | B |  |  |  | A | A | A |  |  | A | A |  |  |  |  |  | A |  |  | A |  |  |  |  | A |  |  |
 | L’un des parents est suisse (oui/non) | B | B | B | A | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  |  | A |  | A |  | A | A |  | A | A | A |  | A |  |
-| Noms et prénoms <br>des parents | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A |  |  | A |  | A | A | W |  |  | A | B | A |  |
-| Noms, prénoms et date de naissance des enfants | B | A |  | A | A | B | B | A |  | A |  | A |  |  |  |  | A |  |  | A |  |  | A |  | A | A | W |  |  | A |  | A |  |
-| Famille ou groupe (code) | B | B | B | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | W |  |  |  |  |  |  |
-| Numéro de famille ou de groupe | B | B | B | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Noms et prénoms des parents | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A |  |  | A |  | A | A | W |  |  | A | B | A |  |
+| Noms, prénoms et date de naissance des enfants | B | A |  | A | A | B | B | A |  | A | A | A |  |  |  |  | A |  |  | A |  |  | A |  | A | A | W |  |  | A |  | A |  |
+| Famille ou groupe (code) | B | B | B | A | A | B | A |  |  |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A | W |  |  |  |  |  |  |
+| Numéro de famille ou de groupe | B | B | B | A | A | B | A |  |  |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
 | Numéro de contrôle du processus (PCN) | B | B | A | A | A | B |  | A | B |  | A | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
 | Lieu, date et heure du relevé des empreintes digitales | B | B | A | A | A | B |  | A | B |  | A | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
 | b. Adresses |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Adresse à l’étranger | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A |  | A |  |  | A |  | A | A | A |  | A | A |
 | Adresse en Suisse | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A |  | A | A |
 | Commune de résidence | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A |  | A | A |
-| Adresse postale | B | B | B | B | A | B | B | A |  | A |  | A |  | A |  | A | A |  |  | A | A |  | A |  |  | A |  | A | A | A |  | A | A |
-| Adresse valable à partir de | B | B | B | B | A | B | B | A |  | A |  | A |  | A |  | A | A |  |  | A | A |  | A |  | A | A |  | A | A | A |  | A | A |
-| Adresse en Suisse ou à l’étranger du travailleur détaché | B | A |  | A | A | B | B | A |  |  |  | A |  | A |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |  |  |
+| Adresse postale | B | B | B | B | A | B | B | A |  | A | A | A |  | A |  | A | A |  |  | A | A |  | A |  |  | A |  | A | A | A |  | A | A |
+| Adresse valable à partir de | B | B | B | B | A | B | B | A |  | A | A | A |  | A |  | A | A |  |  | A | A |  | A |  | A | A |  | A | A | A |  | A | A |
+| Adresse en Suisse ou à l’étranger du travailleur détaché | B | A |  | A | A | B | B | A |  |  | A | A |  | A |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |  |  |
 | c. Documents de voyage ou d’identité |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Classification <br>(original, copie ...) | B | B | B | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  | A | A |  | A | A |  | B | A |  |
+| Classification <br>(original, copie …) | B | B | B | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  | A | A |  | A | A |  | B | A |  |
 | Genre de la pièce de légitimation | B | B | B | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  | A | A |  | A | A |  | B | A |  |
-| Autorité émettrice, <br>lieu et pays | B | B | B | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  | A | A |  | A | A |  | B | A |  |
+| Autorité émettrice, lieu et pays | B | B | B | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  | A | A |  | A | A |  | B | A |  |
 | Date de délivrance/durée de validité | B | B | B | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  | A | A |  | A | A |  | B | A |  |
 | Numéro | B | B | B | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  | A | A |  | A | A |  | B | A |  |
 | d. Entrée |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Pays limitrophe | B | A |  | A | A | B | B | A |  |  |  | A | A | A |  |  |  |  |  |  |  |  |  |  |  | A |  | A | A | A |  | A |  |
+| Pays limitrophe | B | A |  | A | A | B | B | A |  |  | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  | A |  | A | A | A |  | A |  |
 | Représentation suisse à l’étranger compétente | B | B | A | B | A | B | A | A |  |  | A | A | A | A | A | A | A | A | A | A | A |  |  |  |  | A |  | A | A |  |  |  |  |
 | Décision d’entrée valable à partir du/jusqu’au | B | B | A | A | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  |  |  | A |  | A | A | A |  | A |  |
-| Durée du séjour prévu | B | B | A | B | A | B | A | A |  | A |  | A | A | A |  | A | A |  |  |  |  |  |  |  |  | A |  | A | A |  |  | A |  |
-| Nombre de membres <br>de la famille faisant partie du voyage | B | B | A | A | A | B | A | A | A |  | A | A | A |  | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |
+| Durée du séjour prévu | B | B | A | B | A | B | A | A |  | A | A | A | A | A |  | A | A |  |  |  |  |  |  |  |  | A |  | A | A |  |  | A |  |
+| Nombre de membres de la famille faisant partie du voyage | B | B | A | A | A | B | A | A | A |  | A | A | A |  | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |
 | Profession | B | B | A | A | A | B | A | A |  |  | A | A | A | A | A |  | A |  |  |  | A |  |  |  |  | A |  | A | A |  |  | A |  |
 | Conditions d’entrée en Suisse | B | B | A | A | A | B | A | A | A | A | A | A | A |  | A | A | A |  |  |  | A |  |  |  |  | A |  | A | A |  |  | A |  |
-| Durée du séjour demandée | B | B | A | A | A | B |  | A |  | A |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  | A |  | A | A | A |  | A |  |
+| Durée du séjour demandée | B | B | A | A | A | B |  | A |  | A | A | A | A |  |  |  | A |  |  |  |  |  |  |  |  | A |  | A | A | A |  | A |  |
 | e. Mesures de contrainte |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Type de détention | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A | A |  |  |  |
-| Début de la détention | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
-| Fin de la détention | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
-| Jours de détention | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A | A |  |  |  |
-| Retour (oui/non) | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Type de détention | B | B |  |  |  | B |  | A | B |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A | A |  |  |  |
+| Début de la détention | B | B |  |  |  | B |  | A | B |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Fin de la détention | B | B |  |  |  | B |  | A | B |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Jours de détention | B | B |  |  |  | B |  | A | B |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A | A |  |  |  |
+| Retour (oui/non) | B | B |  |  |  | B |  | A | B |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Représentation légale pour les mineurs (oui/non) | B | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Mesures de protection de l’enfant (oui/non) | B | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Lieu de la détention | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Durée de la détention ordonnée | B | B |  |  |  | B |  | A | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Lieu de la détention | B | B |  |  |  | B |  | A | B |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Durée de la détention ordonnée | B | B |  |  |  | B |  | A | B |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | f. Séjour en Suisse et départ pour l’étranger |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Numéro de permis | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  | A | A | W | A | A |  |  |  |  |
 | Statut | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  |  |  |  |  |  | A | A | A |  |  |  |
 | Indications sur la délivrance du permis | A | A | A | A | A | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  | A | A | W | A | A |  |  |  |  |
 | Genre de permis | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  | A | A | W | A | A |  | A | A |  |
 | Date effective d’entrée en Suisse | B | B | A | B | A | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | W | A | A | A |  |  |  |
-| Date déterminante pour l’autorisation d’établissement | B | B | A | A | A | B | A |  |  |  |  | A | A |  |  | A | A |  |  | A |  |  |  |  | A | A |  | A | A |  |  |  |  |
-| Date du changement <br>de statut | B | B | A | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  | A |  |  |  |  | A | A |  | A | A |  |  |  |  |
-| Motif de la date déterminante | B | B | A | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  | A |  |  |  |  |  |  |  | A | A |  |  |  |  |
-| Date de l’annonce | B | B | A | A | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Date déterminante pour l’autorisation d’établissement | B | B | A | A | A | B | A |  |  |  | A | A | A |  |  | A | A |  |  | A |  |  |  |  | A | A |  | A | A |  |  |  |  |
+| Date du changement de statut | B | B | A | A | A | B | A |  |  |  | A | A |  |  |  | A | A |  |  | A |  |  |  |  | A | A |  | A | A |  |  |  |  |
+| Motif de la date déterminante | B | B | A | A | A | B | A |  |  |  | A | A |  |  |  | A | A |  |  | A |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Date de l’annonce | B | B | A | A | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | Autorisation valable du/au | B | B | A | A | A | B | B | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A |  | A | A |  | A | A | A |  | A |  |
-| Autorité émettrice | A | A | A | A | A | B | A | A |  |  |  | A | A |  | A |  |  |  |  |  |  |  |  |  |  | A |  | A | A |  |  |  |  |
-| Genre d’admission (code) | B | B | A | A | A | B | B | A |  |  |  | A | A |  | A | A | A | A | A | A |  |  |  |  | A | A | W | A | A |  |  | A |  |
+| Autorité émettrice | A | A | A | A | A | B | A | A |  |  | A | A | A |  | A |  |  |  |  |  |  |  |  |  |  | A |  | A | A |  |  |  |  |
+| Genre d’admission (code) | B | B | A | A | A | B | B | A |  |  | A | A | A |  | A | A | A | A | A | A |  |  |  |  | A | A | W | A | A |  |  | A |  |
 | g. Décision préalable en fonction du marché du travail (AVOR) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Référence du bureau <br>de travail | B | B | A |  |  | B | B |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
-| Durée de validité <br>de la décision | B | B | A |  |  | A | B |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  | A |  |
+| Référence du bureau de travail | B | B | A |  |  | B | B |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Durée de validité de la décision | B | B | A |  |  | A | B |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  | A |  |
 | Genre de contingent | A | A | A |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | Numéro de contingent | A | A | A |  |  | A | A |  |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | Période de contingent | B | B | A |  |  | A | B |  |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
-| Nombre d’unités <br>du contingent | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Nombre d’unités du contingent | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | Date d’enregistrement | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | Date de la demande | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  | A |  |
 | Article (demandé/autorisé) | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
@@ -671,46 +695,46 @@ Unités organisationnelles
 | Référence de l’entreprise | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | h. Activité lucrative |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Activité exercée | B | B | A | B | A | B | B | B | A |  | A | A | A | A | A | A | A |  |  | A | A | A | A |  | A | A |  | A | A | A |  | A |  |
-| Position dans la profession | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  | A |  | A | A |  |  | A |  | A | A |  |  |  |  |
-| Prise et cessation d’emploi | B | B | A | B | A | B | B | A |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  | A | A |  | A | A | A |  | A |  |
-| Pays de travail | B | B | A | A | A | B | B | A |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  |  |  |
-| Activité lucrative secondaire | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  | A |  |
-| Nombre d’heures de travail hebdomadaires | B | B | A | A | A | B | B | A |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  |  |  |
-| Lieu et adresse <br>de détachement | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  | A | A |  | A | A | A |  | A |  |
+| Position dans la profession | B | B | A | B | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  | A |  | A | A |  |  | A |  | A | A |  |  |  |  |
+| Prise et cessation d’emploi | B | B | A | B | A | B | B | A |  |  | A | A |  |  |  | A | A |  |  | A |  | A |  |  | A | A |  | A | A | A |  | A |  |
+| Pays de travail | B | B | A | A | A | B | B | A |  |  | A | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  |  |  |
+| Activité lucrative secondaire | B | B | A | B | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  | A |  |
+| Nombre d’heures de travail hebdomadaires | B | B | A | A | A | B | B | A |  |  | A | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  |  |  |
+| Lieu et adresse de détachement | B | A |  |  |  | B | B | A |  |  | A | A |  |  |  |  |  |  |  |  |  | A |  |  | A | A |  | A | A | A |  | A |  |
 | État de la procédure d’annonce selon l’accord sur la libre circulation | B | A |  |  |  | B | B | A | A |  | A | A | A | A | A |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
-| Jours de prestation <br>de service déjà accomplis | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |  |  |
-| Décision négative concernant l’activité lucrative indépendante conformément à l’OLCP[^166] | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
+| Jours de prestation de service déjà accomplis | B | A |  |  |  | B | B | A |  |  | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |  |  |
+| Décision négative concernant l’activité lucrative indépendante conformément à l’OLCP[^170] | B | A |  |  |  | B | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
 | Salaire | B | B |  |  |  | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A |  |  |  | A |  |
 | i. Données sur l’entreprise |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Numéro SYMIC | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  | A | A |  |  | A |  | A |  |  | A | A |  | A | A |  |  |  |  |
 | Nom de l’entreprise | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |  |  |  |
 | Adresse | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |  |  |  |
-| Agglomération | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
-| Groupe économique | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
-| Commune de travail | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  |  |  |
-| Dernière mutation <br>(utilisateur, date) | A | A | A | A | A | A | A |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  | A | A |  | A | A | A |  |  |  |
-| Pays (code) | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
-| Numéro collectif <br>d’entreprise | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
-| Nombre maximum de danseuses par établissement | B | B | B |  |  | A | A |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Entreprise | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |  |  |
+| Agglomération | B | B | A | B | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
+| Groupe économique | B | B | A | B | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
+| Commune de travail | B | B | A | B | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |  |  |  |
+| Dernière mutation <br>(utilisateur, date) | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  |  |  |  | A |  |  | A | A |  | A | A | A |  |  |  |
+| Pays (code) | B | B | A | B | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
+| Numéro collectif d’entreprise | B | B | A | B | A | B | B |  |  |  | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |  |  |  |
+| Nombre maximum de danseuses par établissement | B | B | B |  |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Entreprise | B | A |  |  |  | B | B |  |  |  | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A | A |  |  |  |
 | j. Naturalisation: généralités |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Numéro et catégorie <br>de dossier | B | A | B | A | B | A |  |  |  |  |  |  |  | A | A | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
+| Numéro et catégorie de dossier | B | A | B | A | B | A |  |  |  |  |  |  |  | A | A | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
 | Type et numéro de l’affaire | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
 | Langue maternelle | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
-| Date de naissance <br>du conjoint | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
-| Date de naissance <br>du partenaire enregistré | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
+| Date de naissance du conjoint | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
+| Date de naissance du partenaire enregistré | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
 | Lieu de naissance | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
 | Décédé(e) le | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
-| Noms et prénoms <br>des parents | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
+| Noms et prénoms des parents | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
 | Nationalité suisse (oui/non) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
 | Le conjoint est suisse (oui/non) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
 | Le partenaire enregistré est suisse (oui/non) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
 | L’un des parents est suisse (oui/non) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
-| Genre et durée <br>de l’autorisation | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
+| Genre et durée de l’autorisation | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
 | Lieu d’origine | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
 | Date d’entrée et de sortie | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
 | Adresse en Suisse et à l’étranger | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |
-| Représentation à l’étranger en cas de demande <br>à l’étranger | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
+| Représentation à l’étranger en cas de demande à l’étranger | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
 | Genre de naturalisation | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
 | Commune de naturalisation | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
 | Date de la décision | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
@@ -719,12 +743,12 @@ Unités organisationnelles
 | Date de l’entrée en force de la décision | B | A | B | A | B | A |  |  |  |  |  |  |  |  | A | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
 | Dispositions et mesures prises | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
 | Noms et adresses des personnes concernées | B | A | B |  | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
-| Contrôle du règlement <br>du cas | B | A | B |  | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
+| Contrôle du règlement du cas | B | A | B |  | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
 | Facturation | B | A | B | A | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | k. Naturalisation: procédure d’annulation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date de la dernière décision rendue | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date de naissance de la personne dont la nationalité doit être annulée | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Date de naissance <br>du conjoint ou du partenaire enregistré | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Date de naissance du conjoint ou du partenaire enregistré | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date du mariage | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Nom et prénom du conjoint suisse | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date de l’audition directe du conjoint | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -734,55 +758,55 @@ Unités organisationnelles
 | Déclaration de communauté de vie | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date de la signature de la déclaration de communauté de vie | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Auteur de la demande de divorce | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Date de la demande <br>de divorce | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Date de la demande de divorce | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date du divorce | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | l. Mesures d’éloignement (décision de retour selon l’art. 68a, al. 1, let. a, c et d, LEI et interdiction d’entrée selon l’art. 67 LEI) eMAP |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Autorité compétente | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  | A |  | A | A |  | A |  | A |  |  |  |  | A | A |  | B |  |  |
-| Décision (type) | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
-| Date de la décision | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
-| Renonciation au prononcé d’une expulsion pénale obligatoire | A | A | A | A | A | A |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
-| Motifs (décision de retour) | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
-| Interdiction d’entrée subséquente (oui/non) | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
-| Menace pour la sécurité ou l’ordre public (oui/non) | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
-| Infractions commises | A | A | A | A | A | A |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
-| Caractéristiques particulières | B | B | A | B | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
-| Date de la notification / entrée en vigueur | B | B | A | A | A | B |  | B | A | A |  | A | A | A |  | A |  |  |  |  |  |  | A |  |  |  |  | A | A |  | B |  |  |
+| Autorité compétente | B | B | A | B | A | B |  | A | A |  | A |  | A | A |  | A |  | A | A |  | A |  | A |  |  |  |  | A | A |  | B |  |  |
+| Décision (type) | B | B | A | B | A | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
+| Date de la décision | B | B | A | B | A | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
+| Renonciation au prononcé d’une expulsion pénale obligatoire | A | A | A | A | A | A |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
+| Motifs (décision de retour) | B | B | A | B | A | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
+| Interdiction d’entrée subséquente (oui/non) | B | B | A | B | A | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
+| Menace pour la sécurité ou l’ordre public (oui/non) | B | B | A | B | A | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
+| Infractions commises | A | A | A | A | A | A |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
+| Caractéristiques particulières | B | B | A | B | A | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
+| Date de la notification / entrée en vigueur | B | B | A | A | A | B |  | B | A | A | A | A | A | A |  | A |  |  |  |  |  |  | A |  |  |  |  | A | A |  | B |  |  |
 | Valable du / au / durée | B | B | A | A | A | B |  | B | A | A | A | A | A | A | A | A |  | A | A |  | A |  | A |  |  |  |  | A | A |  | B |  |  |
-| Abrogation | B | B | A | B | A | B |  | B | A | A |  | A | A | A |  | A |  | A | A |  |  |  | A |  |  |  |  | A | A |  | B |  |  |
-| Motifs <br>(interdiction d’entrée) | B | B | A | A | A | B |  | B | A | A | A |  | A | A | A | A |  | A | A |  |  |  |  |  |  |  |  | A | A |  | B |  |  |
-| Branche économique | B | B | A | A | A | B |  | B |  |  |  | A | A | A |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
-| Demande du | B | B | A | A | A | B |  | B |  |  |  | A | A |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Abrogation | B | B | A | B | A | B |  | B | A | A | A | A | A | A |  | A |  | A | A |  |  |  | A |  |  |  |  | A | A |  | B |  |  |
+| Motifs (interdiction d’entrée) | B | B | A | A | A | B |  | B | A | A | A |  | A | A | A | A |  | A | A |  |  |  |  |  |  |  |  | A | A |  | B |  |  |
+| Branche économique | B | B | A | A | A | B |  | B |  |  | A | A | A | A |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Demande du | B | B | A | A | A | B |  | B |  |  | A | A | A |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
 | Délai de départ | B | B | A | B | A | B | A | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  |  |  | A | A |  | B |  |  |
 | Date et lieu du départ | B | B | A | B | A | B |  | B | A | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  |  | A |  | A | A |  | B |  |  |
 | État dans lequel la personne retourne | B | B | A | B | A | B |  | B | A | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  | B |  |  |
 | Catégorie du départ | B | B | A | B | A | B |  | B | A | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  | B |  |  |
 | Suspension / effet suspensif / report | B | B | A | B | A | B |  | B | A | A | A | A | A | A | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  | B |  |  |
-| Remarque selon la décision | B | B | A | A | A | B |  | B | A | A |  | A | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A |  | B |  |  |
-| Autorité judiciaire et référence du jugement | A | A | A | A | A | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  | B |  |  |
-| Membre de la famille <br>d’un ressortissant UE/AELE | B | B |  | B |  | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  | B |  |  |
-| Statut SIS | B | B |  | B |  | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
-| Documents numérisés <br>(décisions, jugements, etc.) | B | B | B | B |  | B |  | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
+| Remarque selon la décision | B | B | A | A | A | B |  | B | A | A | A | A | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A |  | B |  |  |
+| Autorité judiciaire et référence du jugement | A | A | A | A | A | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  | B |  |  |
+| Membre de la famille d’un ressortissant UE/AELE | B | B |  | B |  | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  | B |  |  |
+| Statut SIS | B | B |  | B |  | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
+| Documents numérisés <br>(décisions, jugements, etc.) | B | B | B | B |  | B |  | A | A |  | A |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |
 | m. Rapport de contrôle à la frontière |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Numéro du poste-frontière | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |  |  |  |
 | Désignation du poste-frontière/fonctionnaire | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |  |  |  |
 | Lieu du franchissement de la frontière | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |  |  |  |
 | Dates d’entrée et de sortie | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |  | A |  |
 | Moyen de transport | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |  |  |  |
-| Motif de la rétention | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
-| Franchissement <br>de la frontière observé par/non observé | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
-| Faits | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
-| Remarques internes | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
-| Description <br>de la falsification | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
-| Date et heure <br>du refoulement | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |  |  |  |
+| Motif de la rétention | B | A | A |  |  | A |  | B |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Franchissement de la frontière observé par/non observé | B | A | A |  |  | A |  | B |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Faits | B | A | A |  |  | A |  | B |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Remarques internes | B | A | A |  |  | A |  | B |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Description de la falsification | B | A | A |  |  | A |  | B |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |  |  |  |
+| Date et heure du refoulement | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |  |  |  |
 | Un rapport de police a été établi (oui/non) | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |  |  |  |
 | Motifs du refoulement (code) | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |  |  |  |
 | Date et heure de la remise de l’intéressé à la police | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |  |  |  |
 | n. Remarques structurées |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Codes d’observation | B | B | B | A | A | B | B | A | A |  |  | A | A |  |  | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
-| Codes d’observation valables du/au | B | B | B | A | A | B | B | A | A |  |  | A | A |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
-| Collaborateur | B | B | B | A | A | B | B | A | A |  |  | A | A |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
-| Utilisateur | B | B | B | A | A | B | B | A | A |  |  | A | A |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
-| Date de la mutation | B | B | B | A | A | B | B | A | A |  |  | A | A |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
+| Codes d’observation | B | B | B | A | A | B | B | A | A |  | A | A | A |  |  | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
+| Codes d’observation valables du/au | B | B | B | A | A | B | B | A | A |  | A | A | A |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
+| Collaborateur | B | B | B | A | A | B | B | A | A |  | A | A | A |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
+| Utilisateur | B | B | B | A | A | B | B | A | A |  | A | A | A |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
+| Date de la mutation | B | B | B | A | A | B | B | A | A |  | A | A | A |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |
 | o. Recherche d’adresses |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Requérant (nom et adresse: seulement pour le décompte des taxes) | B |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | p. Émoluments |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -795,18 +819,18 @@ Unités organisationnelles
 | Utilisateur | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |  |  |  |
 | Date de la mutation | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |  |  |  |
 | Date de l’événement | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |  |  |  |
-| Date de la délivrance <br>du document | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |
-| Autorité de décision <br>et autorité requérante | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |  |  |  |
+| Date de la délivrance du document | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |
+| Autorité de décision et autorité requérante | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |  |  |  |
 | Genre de la décision | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |  | A |  | A |  | A |  |  |  | A |  |  |  |  |
 | 3. Domaine de l’asile |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | a. Identité |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Religion | B | A | B | B | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |  |  |  |
 | Langue maternelle | B | A | B | B | A | A |  | A |  |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
 | Appartenance ethnique | B | A | B | B | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
-| Nationalité à la naissance | B | A |  | B | A | A |  | A |  | A |  | A | A | A |  | A | A |  |  |  |  |  |  |  | A | A | W | A | A |  |  | A |  |
-| Lieu de naissance | B | A |  | B | A | A |  | A | A | A |  | A | A | A |  | A | A |  |  |  |  |  |  |  | A | A | W | A | A |  |  | A |  |
+| Nationalité à la naissance | B | A |  | B | A | A |  | A |  | A | A | A | A | A |  | A | A |  |  |  |  |  |  |  | A | A | W | A | A |  |  | A |  |
+| Lieu de naissance | B | A |  | B | A | A |  | A | A | A | A | A | A | A |  | A | A |  |  |  |  |  |  |  | A | A | W | A | A |  |  | A |  |
 | Provenance (code) | B | B |  | B | A | A | A | A | A |  | A | A | A | A | A |  |  |  |  | A |  |  |  |  | A | A | W | A | A |  |  |  |  |
-| Noms et prénoms <br>des parents | B | A | B | B | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A |  |  | A |  |
+| Noms et prénoms des parents | B | A | B | B | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A |  |  | A |  |
 | Moyens financiers propres | B | A | B | B | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  |  |  |  | A |  |  | A | A |  |  |  |  |
 | Déclaration de prise en charge | B | A | B | B | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  |  |  |  | A |  |  | A | A |  |  |  |  |
 | Adresse | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A | W | A | A |  |  |  |  |
@@ -815,9 +839,9 @@ Unités organisationnelles
 | Formation | B | B | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Activité lucrative exercée jusqu’ici | B | B | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | b. Documents de voyage ou d’identité |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Classification <br>(original, copie…) | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
-| Genre de la pièce <br>de légitimation | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
-| Autorité émettrice, <br>lieu et pays | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
+| Classification (original, copie …) | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
+| Genre de la pièce de légitimation | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
+| Autorité émettrice, lieu et pays | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
 | Date de délivrance/durée de validité | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
 | Numéro | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
 | c. Procédure |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -825,16 +849,16 @@ Unités organisationnelles
 | Cas médical | B | A | B | B |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Type de l’affaire | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |  |  |  |
 | Manière de régler l’affaire | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |  |  |  |
-| Date et heure du dépôt <br>de la demande | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  | A | A | A | A |  |  |  |  |  | A |  |
+| Date et heure du dépôt de la demande | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  | A | A | A | A |  |  |  |  |  | A |  |
 | État de la procédure | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  | A | A | A | A |  |  |  |  |  | A |  |
 | Noms et adresses des personnes concernées | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |
 | Canton d’attribution | B | A | B | A | A | A |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  |  |  |  |  | A |  |
 | Date de l’entrée de l’affaire | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  | A | A | A | A |  | A | A | A | A |  |  |  |  |  |  |  |
-| Date du règlement <br>de l’affaire | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |  | A |  |
+| Date du règlement de l’affaire | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |  | A |  |
 | Entrée en force | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |  | A |  |
 | Délais | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  | A | A | A | A |  |  |  |  |  |  |  |
-| Code d’observation | B | A | B | A | A | A |  | A |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Date du dépôt et <br>du règlement du recours | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  | A | A | A | A |  | A | A | A | A |  |  |  |  |  | A |  |
+| Code d’observation | B | A | B | A | A | A |  | A |  |  | A |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Date du dépôt et du règlement du recours | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  | A | A | A | A |  | A | A | A | A |  |  |  |  |  | A |  |
 | Collaborateur compétent | A | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  | A | A | A |  |  |  |  |  |  |  |  |
 | Empreintes digitales: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Numéro du contrôle de processus (PCN) | B | B | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -846,13 +870,13 @@ Unités organisationnelles
 | Date de la répartition | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
 | Mise en compte (oui/non) | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
 | Lignes de commentaires | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
-| collaborateur | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
+| Collaborateur | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
 | Pièces de légitimation: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Catégorie | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |  | A |  |
 | Valable jusqu’au | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |  | A |  |
 | Date d’établissement | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A | A |  | A | A |  |  | A |  |
-| Activité lucrative | B | A | A | A | A | B | A |  |  |  |  | A | A | A |  | A | A |  |  | A |  |  |  | A | A | A |  | A | A |  |  | A |  |
-| Nom et adresse de l’employeur | B | A | A | A | A | B | A | A | A |  |  | A | A | A |  | A |  |  |  | A |  |  |  | A | A | A |  | A | A |  |  |  |  |
+| Activité lucrative | B | A | A | A | A | B | A |  |  |  | A | A | A | A |  | A | A |  |  | A |  |  |  | A | A | A |  | A | A |  |  | A |  |
+| Nom et adresse de l’employeur | B | A | A | A | A | B | A | A | A |  | A | A | A | A |  | A |  |  |  | A |  |  |  | A | A | A |  | A | A |  |  |  |  |
 | Collaborateur | B | A | B | A | A | B |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |  |  |  |
 | Taxe spéciale: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Assujettissement | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |  |  |  |
@@ -869,13 +893,13 @@ Unités organisationnelles
 | Maîtrise de la langue | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Langue maternelle | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Statut du mandat | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Autres indications <br>du requérant | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Autres indications du requérant | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date de l’entretien | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date de clôture | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Saisi le | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Pays | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Lieux de séjour/région | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Date de début et de fin <br>du séjour | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Date de début et de fin du séjour | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Analyses et rapports: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Enregistrement sonore | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Expert | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -936,7 +960,7 @@ Annexe 3
 
 # Modification du droit en vigueur
 
-...[^167]
+…[^171]
 
 Annexe 4
 
@@ -948,21 +972,21 @@ Annexe 4
 
 Les accords d’association à Schengen comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^168];
-- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^169];
-- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^170];
-- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^171];
-- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^172];
-- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^173].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^172];
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^173];
+- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^174];
+- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^175];
+- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^176];
+- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^177].
 
 ## 2. Accords d’association à Dublin
 
 Les accords d’association à Dublin comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse[^174];
-- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^175];
-- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^176];
-- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^177].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse[^178];
+- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^179];
+- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^180];
+- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^181].
 
 [^1]: RS 142.51
 [^2]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
@@ -985,159 +1009,163 @@ Les accords d’association à Dublin comprennent les accords suivants:
 [^19]: Introduit par le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
 [^20]: Abrogée par l’annexe 4 de l’O du 18 déc. 2013 sur le système central d’information sur les visas et sur le système national d’information sur les visas, avec effet au 20 janv. 2014 (RO 2014 3).
 [^21]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 73).
-[^22]: RS 142.512
-[^23]: RS 361.0
-[^24]: RS 362.0
-[^25]: RS 366.1
-[^26]: Nouvelle teneur selon le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
-[^27]: Introduit par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 15 avr. 2017 (RO 2017 2177).
-[^28]: Introduite par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres (RO 2007 6719). Nouvelle teneur selon l’annexe ch. II 3 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 933).
-[^30]: Introduit par le ch. I de l’O du 24 oct. 2007 (RO 2007 5615). Abrogé par le ch. I de l’O du 1er mai 2019, avec effet au 1er juin 2019 (RO 2019 1453).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1453).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
-[^33]: RS 823.20
-[^34]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
-[^35]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
-[^36]: Nouvelle teneur du renvoi selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
-[^37]: Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 15 avr. 2017 (RO 2017 2177).
-[^39]: RS 142.20
-[^40]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^41]: Introduit par le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin) (RO 2008 5421). Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 933).
-[^42]: RS 823.20
-[^43]: RS 142.203
-[^44]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 73).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 73).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
-[^47]: Nouvelle teneur selon le ch. II 7 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^48]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
-[^49]: RS 311.0
-[^50]: RS 321.0
-[^51]: Nouvelle teneur selon le ch. I 4 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
-[^52]: RS 120
-[^53]: RS 142.20
-[^54]: Nouvelle teneur selon le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
-[^55]: RS 361.0
-[^56]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
-[^57]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
-[^59]: RS 142.20
-[^60]: RS 955.0
-[^61]: Introduit par l’annexe 2 ch. 1 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
-[^62]: RS 941.42
-[^63]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
-[^64]: RS 351.1
-[^65]: RS 211.222.32
-[^66]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
-[^68]: Nouvelle teneur selon l’annexe 4 de l’O du 18 déc. 2013 sur le système central d’information sur les visas et sur le système national d’information sur les visas, en vigueur depuis le 20 janv. 2014 (RO 2014 3).
-[^69]: RS 823.20
-[^70]: RS 823.201
-[^71]: Nouvelle teneur selon l’annexe ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^72]: RS 210
-[^73]: RS 211.231
-[^74]: RS 142.31
-[^75]: Introduite par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
-[^76]: RS 431.02
-[^77]: Nouvelle expression selon l’annexe ch. II 3 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800). Il a été tenu compte de cette mod. dans tout le texte.
-[^78]: Introduite par l’annexe ch. 9 de l’O du 12 déc. 2008 (RO 2008 6305). Nouvelle teneur selon le ch. I 4 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
-[^79]: RS 121
-[^80]: RS 141.0
-[^81]: Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
-[^82]: Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5197). Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4569).
-[^83]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^84]: Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5197). Abrogée par le ch. I de l’O du 21 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4569).
-[^85]: Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3047).
-[^86]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale, JO L 166 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) no 1372/2013, JO L 346 du 20.12.2013, p. 27.
-[^87]: Introduite par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
-[^88]: RS 311.0
-[^89]: Introduite par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
-[^90]: Nouvelle teneur selon l’annexe ch. 9 de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
-[^91]: Nouvelle teneur selon le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
-[^92]: RS 361.0
-[^93]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
-[^94]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
-[^95]: RS 142.31
-[^96]: RS 955.0
-[^97]: Introduit par l’annexe 2 ch. 1 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
-[^98]: RS 941.42
-[^99]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
-[^100]: RS 351.1
-[^101]: RS 211.222.32
-[^102]: Nouvelle teneur selon le ch. II 7 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^103]: Nouvelle teneur selon l’annexe ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
-[^104]: RS 210
-[^105]: RS 211.231
-[^106]: Introduite par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
-[^107]: RS 431.02
-[^108]: Introduite par l’annexe ch. 9 de l’O du 12 déc. 2008 (RO 2008 6305). Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 933).
-[^109]: RS 121
-[^110]: RS 141.0
-[^111]: RS 142.20
-[^112]: Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
-[^113]: Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5197). Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4569).
-[^114]: Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5197). Abrogée par le ch. I de l’O du 21 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4569).
-[^115]: Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3047).
-[^116]: Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3047).
-[^117]: Introduite par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
-[^118]: RS 311.0
-[^119]: Introduite par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
-[^120]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^121]: RS 142.31
-[^122]: RS 431.012.1
-[^123]: RS 431.021
-[^124]: Introduit par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
-[^125]: Introduit par l’annexe ch. 1 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises (RO 2011 533). Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^126]: Abrogé par l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 568).
-[^127]: Introduit par l’annexe ch. 2 de l’O du 17 déc. 2010 (RO 2011 99). Abrogé par le ch. I de l’O du 19 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 933).
-[^128]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^129]: RS 235.11
-[^130]: RS 120.73
-[^131]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^132]: RS 142.31
-[^133]: Nouvelle expression selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 933). Il a été tenu compte de cette mod. dans tout l’acte.
-[^134]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
-[^135]: RS 142.201
-[^136]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
-[^137]: Introduite par l’annexe ch. 2 de l’O du 17 déc. 2010, en vigueur depuis le 24 janv. 2011 (RO 2011 99).
-[^138]: RS 235.1
-[^139]: RS 172.021
-[^140]: RS 142.20
-[^141]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^142]: RS 235.11
-[^143]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^22]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 15 sept. 2023, en vigueur depuis le 15 oct. 2023 (RO 2023 552).
+[^23]: RS 142.512
+[^24]: RS 361.0
+[^25]: RS 362.0
+[^26]: RS 366.1
+[^27]: Introduite par l’annexe ch. 1 de l’O du 15 sept. 2023, en vigueur depuis le 15 oct. 2023 (RO 2023 552).
+[^28]: RS 330
+[^29]: Nouvelle teneur selon le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
+[^30]: Introduit par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 15 avr. 2017 (RO 2017 2177).
+[^31]: Introduite par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres (RO 2007 6719). Nouvelle teneur selon l’annexe ch. II 3 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 933).
+[^33]: Introduit par le ch. I de l’O du 24 oct. 2007 (RO 2007 5615). Abrogé par le ch. I de l’O du 1er mai 2019, avec effet au 1er juin 2019 (RO 2019 1453).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1453).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
+[^36]: RS 823.20
+[^37]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
+[^38]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
+[^39]: Nouvelle teneur du renvoi selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
+[^40]: Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 15 avr. 2017 (RO 2017 2177).
+[^42]: RS 142.20
+[^43]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^44]: Introduit par le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin) (RO 2008 5421). Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 933).
+[^45]: RS 823.20
+[^46]: RS 142.203
+[^47]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 73).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 73).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
+[^50]: Nouvelle teneur selon le ch. II 7 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^51]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
+[^52]: RS 311.0
+[^53]: RS 321.0
+[^54]: Nouvelle teneur selon le ch. I 4 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^55]: RS 120
+[^56]: RS 142.20
+[^57]: Nouvelle teneur selon le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
+[^58]: RS 361.0
+[^59]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
+[^60]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
+[^62]: RS 142.20
+[^63]: RS 955.0
+[^64]: Introduit par l’annexe 2 ch. 1 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^65]: RS 941.42
+[^66]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
+[^67]: RS 351.1
+[^68]: RS 211.222.32
+[^69]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
+[^71]: Nouvelle teneur selon l’annexe 4 de l’O du 18 déc. 2013 sur le système central d’information sur les visas et sur le système national d’information sur les visas, en vigueur depuis le 20 janv. 2014 (RO 2014 3).
+[^72]: RS 823.20
+[^73]: RS 823.201
+[^74]: Nouvelle teneur selon l’annexe ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^75]: RS 210
+[^76]: RS 211.231
+[^77]: RS 142.31
+[^78]: Introduite par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
+[^79]: RS 431.02
+[^80]: Nouvelle expression selon l’annexe ch. II 3 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800). Il a été tenu compte de cette mod. dans tout le texte.
+[^81]: Introduite par l’annexe ch. 9 de l’O du 12 déc. 2008 (RO 2008 6305). Nouvelle teneur selon le ch. I 4 de l’O du 4 mai 2022 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1erer juin 2022 (RO 2022 301).
+[^82]: RS 121
+[^83]: RS 141.0
+[^84]: Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
+[^85]: Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5197). Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4569).
+[^86]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^87]: Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5197). Abrogée par le ch. I de l’O du 21 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4569).
+[^88]: Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3047).
+[^89]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale, JO L 166 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) no 1372/2013, JO L 346 du 20.12.2013, p. 27.
+[^90]: Introduite par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
+[^91]: RS 311.0
+[^92]: Introduite par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
+[^93]: Nouvelle teneur selon l’annexe ch. 9 de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305).
+[^94]: Nouvelle teneur selon le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
+[^95]: RS 361.0
+[^96]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 647).
+[^97]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
+[^98]: RS 142.31
+[^99]: RS 955.0
+[^100]: Introduit par l’annexe 2 ch. 1 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
+[^101]: RS 941.42
+[^102]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
+[^103]: RS 351.1
+[^104]: RS 211.222.32
+[^105]: Nouvelle teneur selon le ch. II 7 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^106]: Nouvelle teneur selon l’annexe ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3061).
+[^107]: RS 210
+[^108]: RS 211.231
+[^109]: Introduite par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
+[^110]: RS 431.02
+[^111]: Introduite par l’annexe ch. 9 de l’O du 12 déc. 2008 (RO 2008 6305). Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 933).
+[^112]: RS 121
+[^113]: RS 141.0
+[^114]: RS 142.20
+[^115]: Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
+[^116]: Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5197). Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4569).
+[^117]: Introduite par le ch. I de l’O du 16 nov. 2011 (RO 2011 5197). Abrogée par le ch. I de l’O du 21 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4569).
+[^118]: Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3047).
+[^119]: Introduite par le ch. I de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3047).
+[^120]: Introduite par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
+[^121]: RS 311.0
+[^122]: Introduite par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 juin 2023 (RO 2023 247).
+[^123]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^124]: RS 142.31
+[^125]: RS 431.012.1
+[^126]: RS 431.021
+[^127]: Introduit par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
+[^128]: Introduit par l’annexe ch. 1 de l’O du 26 janv. 2011 sur le numéro d’identification des entreprises (RO 2011 533). Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^129]: Abrogé par l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, avec effet au 1er sept. 2023 (RO 2022 568).
+[^130]: Introduit par l’annexe ch. 2 de l’O du 17 déc. 2010 (RO 2011 99). Abrogé par le ch. I de l’O du 19 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 933).
+[^131]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^132]: RS 235.11
+[^133]: RS 120.73
+[^134]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^135]: RS 142.31
+[^136]: Nouvelle expression selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 933). Il a été tenu compte de cette mod. dans tout l’acte.
+[^137]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
+[^138]: RS 142.201
+[^139]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
+[^140]: Introduite par l’annexe ch. 2 de l’O du 17 déc. 2010, en vigueur depuis le 24 janv. 2011 (RO 2011 99).
+[^141]: Introduite par l’annexe ch. 1 de l’O du 15 sept. 2023, en vigueur depuis le 15 oct. 2023 (RO 2023 552).
+[^142]: RS 235.1
+[^143]: RS 172.021
 [^144]: RS 142.20
-[^145]: RS 142.31
-[^146]: RS 141.0
-[^147]: RS 0.142.112.681
-[^148]: RS 0.632.31
-[^149]: Ces Ac. sont mentionnés à l’annexe 4, ch. 1.
-[^150]: Ces Ac. sont mentionnés à l’annexe 4, ch. 2.
-[^151]: Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
-[^152]: RS 431.012.1
-[^153]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
-[^154]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
-[^155]: RS 142.209
-[^156]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
-[^157]: [RO 1994 2859; 1996 194; 1999 1240; 2001 3184; 2002 1741 art. 35 ch. 3; 2003 1380 art. 18 ch. 1; 2004 1569 ch. II 3, 4813 annexe ch. 4; 2005 1321]
-[^158]: Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er mars 2022 (RO 2022 73).
-[^159]: Introduit par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
-[^160]: RS 431.02
-[^161]: RS 831.101
-[^162]: RS 823.20
-[^163]: RS 142.20
-[^164]: RS 142.31
-[^165]: RS 141.0
-[^166]: Ordonnance du 22 mai 2002 sur la libre circulation des personnes (RS 142.203).
-[^167]: Les mod. peuvent être consultées au RO 2006 1945.
-[^168]: RS 0.362.31
-[^169]: RS 0.362.1
-[^170]: RS 0.362.11
-[^171]: RS 0.362.32
-[^172]: RS 0.362.33
-[^173]: RS 0.362.311
-[^174]: RS 0.142.392.68
+[^145]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^146]: RS 235.11
+[^147]: Nouvelle teneur selon l’annexe 2 ch. II 8 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^148]: RS 142.20
+[^149]: RS 142.31
+[^150]: RS 141.0
+[^151]: RS 0.142.112.681
+[^152]: RS 0.632.31
+[^153]: Ces Ac. sont mentionnés à l’annexe 4, ch. 1.
+[^154]: Ces Ac. sont mentionnés à l’annexe 4, ch. 2.
+[^155]: Nouvelle teneur selon le ch. I 1 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
+[^156]: RS 431.012.1
+[^157]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
+[^158]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er déc. 2011 (RO 2011 5197).
+[^159]: RS 142.209
+[^160]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5615).
+[^161]: [RO 1994 2859; 1996 194; 1999 1240; 2001 3184; 2002 1741 art. 35 ch. 3; 2003 1380 art. 18 ch. 1; 2004 1569 ch. II 3, 4813 annexe ch. 4; 2005 1321]
+[^162]: Abrogé par le ch. I de l’O du 2 fév. 2022, avec effet au 1er mars 2022 (RO 2022 73).
+[^163]: Introduit par l’annexe ch. 1 de l’O du 21 nov. 2007 sur l’harmonisation des registres, en vigueur depuis le 1er janv. 2008 (RO 2007 6719).
+[^164]: RS 431.02
+[^165]: RS 831.101
+[^166]: RS 823.20
+[^167]: RS 142.20
+[^168]: RS 142.31
+[^169]: RS 141.0
+[^170]: Ordonnance du 22 mai 2002 sur la libre circulation des personnes (RS 142.203)
+[^171]: Les mod. peuvent être consultées au RO 2006 1945.
+[^172]: RS 0.362.31
+[^173]: RS 0.362.1
+[^174]: RS 0.362.11
 [^175]: RS 0.362.32
-[^176]: RS 0.142.393.141
-[^177]: RS 0.142.395.141
+[^176]: RS 0.362.33
+[^177]: RS 0.362.311
+[^178]: RS 0.142.392.68
+[^179]: RS 0.362.32
+[^180]: RS 0.142.393.141
+[^181]: RS 0.142.395.141
