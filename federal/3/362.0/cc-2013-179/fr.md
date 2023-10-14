@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Ordonnance du 8 mars 2013 sur la partie nationale du Système d'information Schengen (N-SIS) et sur le bureau SIRENE (Ordonnance N-SIS)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-179-20230901-fr-xml-5.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20231015/fr/xml/fedlex-data-admin-ch-eli-cc-2013-179-20231015-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la partie nationale du Système d’information Schengen (N-SI
 
 (Ordonnance N-SIS)
 
-du 8 mars 2013 (État le 1<sup>er</sup> septembre 2023)
+du 8 mars 2013 (État le 15 octobre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -483,7 +483,7 @@ Le RIPOL émet automatiquement dans le SIS les signalements d’objets qui ont �
 
 - a.[^113] le système d’information relatif à l’admission à la circulation (SIAC) au sens des art. 89*a* à 89*h* de la loi fédérale du 19 décembre 1958 sur la circulation routière[^114];
 - b. le système d’information relatif aux documents d’identité (ISA) au sens de l’art. 11 de la loi du 22 juin 2001 sur les documents d’identité[^115];
-- c. le système d’information sur les documents de voyage (ISR) au sens de l’art. 111 LEI[^116].
+- c.[^116] …
 
 ###### Art. 18 Procédure en cas de réponse positive en Suisse
 
@@ -2203,7 +2203,7 @@ Mise en garde contre les dangers (personne armée, brutale, en fuite, suicidaire
 [^113]: Nouvelle teneur selon l’annexe 4 ch. II 3 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
 [^114]: RS 741.01
 [^115]: RS 143.1
-[^116]: RS 142.20
+[^116]: Abrogée par l’annexe ch. 3 de l’O du 15 sept. 2023, avec effet au 15 oct. 2023 (RO 2023 552).
 [^117]: Nouvelle expression selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 651). Il a été tenu compte de cette mod. dans tout le texte.
 [^118]: RS 142.20
 [^119]: Nouvelle teneur selon le ch. I 13 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).

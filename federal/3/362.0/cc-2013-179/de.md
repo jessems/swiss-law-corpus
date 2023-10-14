@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Verordnung vom 8. März 2013 über den nationalen Teil des Schengener Informationssystems (N-SIS) und das SIRENE-Büro (N-SIS-Verordnung)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2013-179-20230901-de-xml-5.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20231015/de/xml/fedlex-data-admin-ch-eli-cc-2013-179-20231015-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über den nationalen Teil des Schengener <br>Informationssystems (
 
 (N-SIS-Verordnung)
 
-vom 8. März 2013 (Stand am 1. September 2023)
+vom 8. März 2013 (Stand am 15. Oktober 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -479,7 +479,7 @@ Sachausschreibungen werden durch das RIPOL automatisch im SIS ausgeschrieben, we
 
 - a.[^115] über das Informationssystem Verkehrszulassung (IVZ) nach den Artikeln 89*a*–89*h* des Strassenverkehrsgesetzes vom 19. Dezember 1958[^116];
 - b. über das Informationssystem Ausweisschriften (ISA) nach Artikel 11 des Ausweisgesetzes vom 22. Juni 2001[^117];
-- c. über das Informationssystem für Reisepapiere (ISR) nach Artikel 111 AIG[^118].
+- c.[^118] ...
 
 ###### Art. 18 Verfahren bei einem Treffer in der Schweiz
 
@@ -2205,7 +2205,7 @@ Gefahrenhinweise (bewaffnet, gewalttätig, auf der Flucht, selbstmordgefährdet,
 [^115]: Fassung gemäss Anhang 4 Ziff. II 3 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
 [^116]: SR 741.01
 [^117]: SR 143.1
-[^118]: SR 142.20
+[^118]: Aufgehoben durch Anhang Ziff. 3 der V vom 15. Sept. 2023, mit Wirkung seit 15. Okt. 2023 (AS 2023 552).
 [^119]: SR 142.20
 [^120]: Fassung gemäss Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 [^121]: Eingefügt durch Ziff. I 13 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung (AS 2017 563). Aufgehoben durch Ziff. I der V vom 19. Okt. 2022, mit Wirkung seit 22. Nov. 2022 (AS 2022 651).
