@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Verordnung vom 14. November 2012 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV)"
 short: "RDV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2012-713-20230901-de-xml-4.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20231015/de/xml/fedlex-data-admin-ch-eli-cc-2012-713-20231015-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ausstellung von Reisedokumenten <br>für ausländische 
 
 (RDV)
 
-vom 14. November 2012 (Stand am 1. September 2023)
+vom 14. November 2012 (Stand am 15. Oktober 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -184,11 +184,12 @@ Als schriftenlos im Sinne dieser Verordnung gilt eine ausländische Person, die 
 
 Die Reisedokumente sind gültig:
 
-- a. Reiseausweis für Flüchtlinge: fünf Jahre;
-- b. Pass für eine ausländische Person für Personen nach Artikel 4 Absätze 1 und 2 Buchstabe a: fünf Jahre;
+- a.[^30] Reiseausweis für Flüchtlinge und Pass für eine ausländische Person für Personen nach Artikel 4 Absatz 1, wenn die betroffenen Personen im Zeitpunkt der Gesuchseinreichung das 18. Lebensjahr zurückgelegt haben: zehn Jahre;
+- b.[^31] Reiseausweis für Flüchtlinge und Pass für eine ausländische Person für Per-sonen nach Artikel 4 Absatz 1, wenn die betroffenen Personen im Zeitpunkt der Gesuchseinreichung das 18. Lebensjahr nicht zurückgelegt haben: fünf Jahre;
+- b<sup>bis</sup>.[^32] Pass für eine ausländische Person für Personen nach Artikel 4 Absatz 2 Buchstabe a: fünf Jahre;
 - c. Pass für eine ausländische Person für Personen nach Artikel 4 Absatz 2 Buchstabe b: zehn Monate; dieser Pass verliert seine Gültigkeit nach Abschluss der erlaubten Reise nach Artikel 9;
 - d. Pass für eine ausländische Person für Personen nach Artikel 4 Absatz 2 Buchstabe c: dieser Pass verliert seine Gültigkeit nach erfolgter Einreise in den Zielstaat;
-- e. Reiseersatzdokument: für eine einmalige Aus-, Rück- oder Einreise.[^30]
+- e. Reiseersatzdokument: für eine einmalige Aus-, Rück- oder Einreise.[^33]
 
 <sup>2</sup> Das Rückreisevisum wird für die Gültigkeitsdauer von höchstens zehn Monaten ausgestellt.
 
@@ -196,7 +197,7 @@ Die Reisedokumente sind gültig:
 
 <sup>4</sup> Die Gültigkeitsdauer eines Reisedokuments kann nicht verlängert werden.
 
-<sup>5</sup> …[^31]
+<sup>5</sup> …[^34]
 
 ###### Art. 14 Verfahren für die Ausstellung eines Reisedokuments
 
@@ -204,7 +205,7 @@ Die Reisedokumente sind gültig:
 
 <sup>2</sup> Das Gesuch ist wenn möglich sechs Wochen vor Ablauf der Gültigkeitsdauer des alten Dokuments beziehungsweise vor Antritt der beabsichtigten Reise einzureichen.
 
-<sup>3</sup> Die zuständige kantonale Behörde erfasst das Gesuch in der Datenbank des Informationssystems zur Ausstellung von schweizerischen Reisedokumenten und von Bewilligungen zur Wiedereinreise an Ausländerinnen und Ausländer (ISR). Sie übernimmt zu diesem Zweck aus der Datenbank ZEMIS die persönlichen Daten der gesuchstellenden Person nach Artikel 111 Absatz 2 Buchstabe a AIG mit Ausnahme der Fotografie und der Fingerabdrücke. Sie leitet das Gesuch, die erhobenen Daten und allfällige Gesuchsunterlagen an das SEM weiter.
+<sup>3</sup> Die zuständige kantonale Behörde erfasst das Gesuch im Zentralen Migrationsinformationssystem (ZEMIS) und leitet es an das SEM weiter.[^35]
 
 <sup>4</sup> Die gesuchstellende Person oder die gesetzliche Vertretung einer minderjährigen oder entmündigten ausländischen Person hat mit ihrer Unterschrift die Richtigkeit der Angaben zu bestätigen.
 
@@ -224,17 +225,17 @@ Die Reisedokumente sind gültig:
 
 <sup>3</sup> Artikel 14 Absätze 3 und 4 ist sinngemäss anwendbar.
 
-<sup>4</sup> Das SEM entscheidet über die Erteilung eines Rückreisevisums und informiert die gesuchstellende Person darüber.[^32]
+<sup>4</sup> Das SEM entscheidet über die Erteilung eines Rückreisevisums und informiert die gesuchstellende Person darüber.[^36]
 
-<sup>5</sup> Nach Entrichtung der Gebühr muss die gesuchstellende Person bei der für ihren Wohnort zuständigen Behörde vorsprechen, um ihre Fotografie und Fingerabdrücke gemäss Artikel 6 der Visa-Informationssystem-Verordnung vom 18. Dezember 2013[^33] erfassen zu lassen.[^34]
+<sup>5</sup> Nach Entrichtung der Gebühr muss die gesuchstellende Person bei der für ihren Wohnort zuständigen Behörde vorsprechen, um ihre Fotografie und Fingerabdrücke gemäss Artikel 6 der Visa-Informationssystem-Verordnung vom 18. Dezember 2013[^37] erfassen zu lassen.[^38]
 
-<sup>6</sup> Das SEM wird über die Erfassung der Daten unterrichtet und stellt das Rückreisevisum aus. Es stellt das mit dem Rückreisevisum versehene Reisedokument der gesuchstellenden Person zu.[^35]
+<sup>6</sup> Das SEM wird über die Erfassung der Daten unterrichtet und stellt das Rückreisevisum aus. Es stellt das mit dem Rückreisevisum versehene Reisedokument der gesuchstellenden Person zu.[^39]
 
-<sup>7</sup> Der Kanton wird für den Aufwand, der ihm bei der biometrischen Erfassung entstanden ist, entschädigt.[^36]
+<sup>7</sup> Der Kanton wird für den Aufwand, der ihm bei der biometrischen Erfassung entstanden ist, entschädigt.[^40]
 
-###### Art. 16 Erfassung von Fotografie und Fingerabdrücken für die Reisedokumente[^37]
+###### Art. 16 Erfassung von Fotografie und Fingerabdrücken für die Reisedokumente[^41]
 
-<sup>1</sup> Die zuständige kantonale Behörde erstellt von der gesuchstellenden Person eine digitale Fotografie.[^38]
+<sup>1</sup> Die zuständige kantonale Behörde erstellt von der gesuchstellenden Person eine digitale Fotografie.[^42]
 
 <sup>2</sup> Sie erfasst zwei Fingerabdrücke der gesuchstellenden Person in Form des flachen Abdrucks des linken und des rechten Zeigefingers. Bei Fehlen eines Zeigefingers, ungenügender Qualität des Fingerabdrucks oder Verletzungen der Fingerkuppe wird ersatzweise der flache Abdruck des Mittelfingers, des Ringfingers oder des Daumens erfasst.
 
@@ -242,7 +243,7 @@ Die Reisedokumente sind gültig:
 
 <sup>4</sup> Können Fingerabdrücke aus medizinischen Gründen, die nur vorübergehender Art sind, nicht erfasst werden, wird ein Reisedokument ausgestellt, dessen Gültigkeitsdauer maximal zwölf Monate beträgt. Eine verkürzte Gültigkeitsdauer hat keinen Einfluss auf die Höhe der Gebühren.
 
-###### Art. 17[^39] Unbrauchbarmachung und Vernichtung von Reisedokumenten
+###### Art. 17[^43] Unbrauchbarmachung und Vernichtung von Reisedokumenten
 
 <sup>1</sup> Zurückgegebene Reisedokumente werden vom SEM unbrauchbar gemacht und anschliessend vernichtet.
 
@@ -262,7 +263,7 @@ Das SEM verweigert die Ausstellung eines Reisedokuments oder eines Rückreisevis
 - b. die Ausstellung eines Reisedokuments oder eines Rückreisevisums einer Verfügung widersprechen würde, die von einer schweizerischen Behörde gestützt auf Bundesrecht oder kantonales Recht ergangen ist;
 - c. die zuständige Behörde des Bundes oder des Kantons dies beantragt, weil die ausländische Person in der Schweiz wegen eines Verbrechens oder Vergehens strafrechtlich verfolgt wird;
 - d. die zuständige Behörde des Bundes oder des Kantons dies beantragt, weil die ausländische Person von einem schweizerischen Gericht rechtskräftig verurteilt worden und die Strafe oder Massnahme weder verjährt noch verbüsst ist;
-- d<sup>bis</sup>.[^40] die ausländische Person mit einer rechtskräftigen Landesverweisung belegt ist;
+- d<sup>bis</sup>.[^44] die ausländische Person mit einer rechtskräftigen Landesverweisung belegt ist;
 - e. die ausländische Person wegen eines Verbrechens oder Vergehens im automatisierten Polizeifahndungssystem (RIPOL) zur Verhaftung ausgeschrieben oder im Schengener Informationssystem (SIS) aufgeführt ist;
 - f. die dem bisherigen Aufenthaltsstatus der ausländischen Person zugrunde liegende vorläufige Aufnahme, Aufenthalts- oder Niederlassungsbewilligung nicht mehr gültig ist.
 
@@ -322,7 +323,7 @@ Findet Artikel 19 Absatz 2 Anwendung, so kann das SEM für die erfolgten notwend
 
 ###### Art. 25 Abklärungen im Ausland
 
-Umfangreiche Abklärungen im Ausland werden vom SEM nach Aufwand in Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 29. November 2006[^41] über die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz.
+Umfangreiche Abklärungen im Ausland werden vom SEM nach Aufwand in Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 29. November 2006[^45] über die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz.
 
 ###### Art. 26 Inkasso
 
@@ -330,33 +331,13 @@ Mit Ausnahme der vom Kanton erhobenen Gebühr für die Entgegennahme des Gesuchs
 
 ###### Art. 27 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^42].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^46].
 
-###### Art. 28 Informationssysteme für Reisedokumente[^43]
-
-Die Berechtigung zur Abfrage und zur Bearbeitung von Daten des ISR nach Artikel 111 AIG sind im Anhang 1 geregelt.
-
-###### Art. 29 Archivierung der Daten
-
-<sup>1</sup> Nicht mehr ständig benötigte Daten werden dem Schweizerischen Bundesarchiv zur Archivierung angeboten. Die vom Bundesarchiv als nicht archivwürdig bewerteten Daten werden vom SEM gelöscht.
-
-<sup>2</sup> Die im ISR gespeicherten Daten zu einem Ausweis werden 20 Jahre nach ihrer ersten Speicherung vernichtet, soweit sie nicht im Bundesarchiv aufzubewahren sind. Über die Archivwürdigkeit der Personendaten entscheidet das Bundesarchiv.
-
-###### Art. 30 Datenschutz
-
-<sup>1</sup> Jede ausländische Person kann beim SEM in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^44] Auskunft verlangen, ob Daten über sie im ISR bearbeitet werden.[^45]
-
-<sup>2</sup> Die Auskunft erfolgt schriftlich und ist kostenlos. Sie enthält sämtliche im ISR gespeicherten Daten über die Auskunft verlangende Person.
-
-<sup>3</sup> Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt Artikel 26 des Datenschutzgesetzes vom 25. September 2020[^46] (DSG).[^47]
-
-<sup>4</sup> Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
-
-<sup>5</sup> Weitere Ansprüche der Betroffenen richten sich nach Artikel 41 DSG.[^48]
+###### Art. 28–30[^47]
 
 ###### Art. 31 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 20. Januar 2010[^49] über die Ausstellung von Reisedokumenten für ausländische Personen wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 20. Januar 2010[^48] über die Ausstellung von Reisedokumenten für ausländische Personen wird aufgehoben.
 
 <sup>2</sup> Die Änderung bisherigen Rechts wird in Anhang 4 geregelt.
 
@@ -369,62 +350,6 @@ Für die im Zeitpunkt des Inkrafttretens dieser Verordnung hängigen Verfahren u
 Diese Verordnung tritt am 1. Dezember 2012 in Kraft.
 
 Anhang 1
-
-(Art. 28)
-
-# Berechtigung zur Abfrage und Bearbeitung von im ISR gespeicherten Daten
-
-Die nachfolgend aufgeführten Daten werden unterteilt in Daten, welche auf dem Reisedokument und in der Datenbank ersichtlich sind (I. Reisedokumentdaten), und solche, welche nur in der Datenbank einsehbar sind (II. Zusatzdaten in Datenbank).
-
-A = Abfrage; B = Bearbeitung und Abfrage
-
-| Datenfeldname | Bund |  |  |  |  |  |  |  | Kanton und Gemeinde |
-|---|---|---|---|---|---|---|---|---|---|
-|  | fedpol | SEM Admin | SEM User | SEM Leser | BBL | GWK | Ausländerbehörden | Passämter | Polizeistellen |
-| Datensatz Reisedokumente + Datenbank |  |  |  |  |  |  |  |  |  |
-| I. Reisedokumentdaten |  |  |  |  |  |  |  |  |  |
-| Reisedokumentart (Art. 3 und 4 RDV) | A | B | B | A | A | A | B | A | A |
-| Name(n) (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
-| Vorname(n) (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
-| Geschlecht (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
-| Geburtsdatum (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
-| Geburtsort (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
-| Staatsangehörigkeit oder Staatenlosigkeit (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
-| Grösse (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
-| Fotografie (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | B | A |
-| Fingerabdrücke (Art. 111 Abs. 2 Bst. a AIG) |  | B | B | A | A | A | B | B |  |
-| Personennummer (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
-| Ausstellungsdatum (Art. 111 Abs. 2 Bst. c AIG) | A | B | B | A | B | A | B | A | A |
-| Gültigkeitsdauer (Art. 111 Abs. 2 Bst. c AIG) | A | B | B | A | A | A | B | A | A |
-| Ländercode (Art. 111 Abs. 2 Bst. c AIG) | A | B | B | A | A | A | B | A | A |
-| Reisedokumentnummer (Art. 111 Abs. 2 Bst. c AIG) | A | B | B | A | B | A | B | A | A |
-| Ausstellende Behörde (Art. 111 Abs. 2 Bst. c AIG) | A | B | B | A | A | A | B | A | A |
-| Gesetzliche Vertretung von minderjährigen <br>oder entmündigten ausländischen Personen (Art. 111 Abs. 2 Bst. d AIG) | A | B | B | A | A | A | B | A | A |
-| Von der antragstellenden Person verlangte Eintragungen (Art. 111 Abs. 2 Bst. e AIG) | A | B | B | A | A | A | B | A | A |
-| Reisedauer (Art. 111 Abs. 2 Bst. c AIG und Art. 4 Abs. 4 RDV) | A | B | B | A | A | A | B | A | A |
-| Aufenthaltsrechtlicher Status (Art. 111 Abs. 2 Bst. c AIG und Art. 4 Abs. 4 RDV) | A | B | B | A | A | A | B | A | A |
-| Reisegrund (Art. 111 Abs. 2 Bst. c AIG und Art. 4 Abs. 4 RDV) | A | B | B | A | A | A | B | B | A |
-| Reiseziel (Art. 111 Abs. 2 Bst. c AIG und Art. 4 Abs. 4 RDV) | A | B | B | A | A | A | B | B | A |
-| II. Zusatzdaten in Datenbank |  |  |  |  |  |  |  |  |  |
-| Angaben zum Verlust eines Reisedokumentes (Art. 111 Abs. 2 Bst. f AIG und Art. 20 Abs. 1 RDV) | A | B | B | A | A | A | B | A | A |
-| Angaben zu einer Ausschreibung oder der Revozierung einer Ausschreibung eines Reisedokumentes im RIPOL (Art. 111 Abs. 2 Bst. f AIG und Art. 20 Abs. 5 RDV) | A | B | B | A | A | A | B | A | A |
-| Entzug (Art. 22 RDV) | A | B | B | A | A | A | B | A | A |
-| Adresse (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
-| Namen und Vornamen der Eltern (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
-| Ledignamen der Eltern (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
-| Unterschrift (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
-| Dossiernummer (Art. 111 Abs. 2 Bst. a AIG) | A | B | B | A | A | A | B | A | A |
-| Gesuchseingang (Art. 111 Abs. 2 Bst. b AIG) | A | B | B | A | A | A | B | A | A |
-| Gesuchsentscheid (Art. 111 Abs. 2 Bst. b AIG) | A | B | B | A | A | A | B | A | A |
-| Weitere Angaben zum Stand des Gesuchs (Art. 111 Abs. 2 Bst. b AIG) | A | B | B | A | A | A | B | A | A |
-| Weitere Angaben zum Status eines Reisedokumentes (Art. 111 Abs. 2 Bst. c AIG) | A | B | B | A | A | A | B | A | A |
-| Unterschriften der gesetzlichen Vertretung von minderjährigen oder entmündigten ausländischen Personen (Art. 111 Abs. 2 Bst. d AIG) | A | B | B | A | A | A | B | A | A |
-
-Abkürzungen
-
-Bundesstellenfedpol Bundesamt für Polizei, SIRENE-Büro (Art. 7*a* Abs. 3 Bst. g und 9 Abs. 1 Bst. c und p, Abs. 2 Bst. c des Bundesgesetzes vom 20. Juni 2003<sup>[^50]</sup> über das Informationssystem für den Ausländer- und den Asylbereich)SEM Admin Staatssekretariat für Migration, Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1)SEM User Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt und Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1 dieser Verordnung und Art. 111 Abs. 4 AIG)SEM Leser Staatssekretariat für Migration, Abteilungsleitung und stellvertretende Abteilungsleitung der Abteilung Zulassung Aufenthalt und Sektion Reisedokumente der Abteilung Zulassung Aufenthalt (Art. 1)BBL Bundesamt für Bauten und Logistik, Hersteller der Reisedokumente (Art. 111 Abs. 5 Bst. a AIG)GWK Grenzwachtkorps sowie Grenzposten der Polizeibehörden der Kantone (Art. 111 Abs. 5 Bst. b AIG)
-
-Kantonale und kommunale Stellen[tab]Ausländerbehörden und PassämterZuständige kantonale und kommunale Behörden (Art. 14–16)Polizeistellen Von den Kantonen bezeichnete Polizeistellen zur Identitätsabklärung und zur Aufnahme von Meldungen verlorener Reisedokumente (Art. 20 Abs. 5 Bst. a dieser Verordnung und Art. 111 Abs. 5 Bst. c AIG)
 
 Anhang 2
 
@@ -443,7 +368,7 @@ Anhang 2
 
 |  | EUR |
 |---|---|
-| 2.1 für Kinder unter 6 Jahren (Art. 13 der Gebührenverordnung AIG vom 24. Okt. 2007[^51]) | gebührenfrei |
+| 2.1 für Kinder unter 6 Jahren (Art. 13 der Gebührenverordnung AIG vom 24. Okt. 2007[^49]) | gebührenfrei |
 | 2.2 für Personen zwischen 6 und 12 Jahren | 40.– |
 | 2.3 für Personen ab 13 Jahren | 80.– |
 
@@ -456,7 +381,7 @@ Anhang 2
 |  | CHF |
 |---|---|
 | 4.1 Gebühr für die Entgegennahme des Gesuchs | 25.– |
-| 4.2 Gebühr für die Zustellung einer Ablehnungsverfügung (Art. 2 der Allgemeinen Gebührenverordnung vom 8. Sept. 2004[^52]) | 150.– |
+| 4.2 Gebühr für die Zustellung einer Ablehnungsverfügung (Art. 2 der Allgemeinen Gebührenverordnung vom 8. Sept. 2004[^50]) | 150.– |
 
 Anhang 3
 
@@ -477,8 +402,8 @@ Anhang 3
 | Personen ab 13 Jahren |  | EUR 80.– | CHF 25.– | – |
 | Rückreisevisa mit biometrischen Daten |  |  |  |  |
 | Kinder unter 6 Jahren |  | – | – | – |
-| Personen zwischen 6 und 12 Jahren |  | Restbetrag[^53] | – | CHF 20.– |
-| Personen ab 13 Jahren |  | Restbetrag<sup>[^54]</sup> | CHF 25.– | CHF 20.– |
+| Personen zwischen 6 und 12 Jahren |  | Restbetrag[^51] | – | CHF 20.– |
+| Personen ab 13 Jahren |  | Restbetrag<sup>[^52]</sup> | CHF 25.– | CHF 20.– |
 
 Anhang 4
 
@@ -488,7 +413,7 @@ Anhang 4
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^55]
+…[^53]
 
 [^1]: SR 142.20
 [^2]: SR 142.31
@@ -519,29 +444,27 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^27]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 955).
 [^28]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 955).
 [^29]: Aufgehoben durch Ziff. I der V vom 15. Aug. 2018, mit Wirkung seit 15. Sept. 2018 (AS 2018 3129).
-[^30]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3129).
-[^31]: Aufgehoben durch Ziff. I der V vom 15. Aug. 2018, mit Wirkung seit 15. Sept. 2018 (AS 2018 3129).
-[^32]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
-[^33]: SR 142.512
-[^34]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
-[^35]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
-[^36]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
-[^37]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
-[^38]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3129).
-[^39]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 955).
-[^40]: Eingefügt durch Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Lan-desverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^41]: [AS 2006 5321. AS 2015 3849 Art. 17]. Siehe heute: die Gebührenverordnung vom 7. Okt. 2015 (SR 191.11).
-[^42]: SR 172.041.1
-[^43]: Fassung gemäss Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^44]: SR 235.11
-[^45]: Fassung gemäss Anhang 2 Ziff. II 10 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^46]: SR 235.1
-[^47]: Fassung gemäss Anhang 2 Ziff. II 10 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^48]: Fassung gemäss Anhang 2 Ziff. II 10 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^49]: [AS 2010 621]
-[^50]: SR 142.51
-[^51]: SR 142.209
-[^52]: SR 172.041.1
-[^53]: 40 Euro für das Visum abzüglich der 20 Franken für den Kanton.
-[^54]: 80 Euro für das Visum abzüglich der 20 Franken für den Kanton.
-[^55]: Die Änderungen können unter AS 2012 6049 konsultiert werden.
+[^30]: Fassung gemäss Ziff. I der V vom 10. Mai 2023, in Kraft seit 15. Okt. 2023 (AS 2023 248).
+[^31]: Fassung gemäss Ziff. I der V vom 10. Mai 2023, in Kraft seit 15. Okt. 2023 (AS 2023 248).
+[^32]: Eingefügt durch Ziff. I der V vom 10. Mai 2023, in Kraft seit 15. Okt. 2023 (AS 2023 248).
+[^33]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3129).
+[^34]: Aufgehoben durch Ziff. I der V vom 15. Aug. 2018, mit Wirkung seit 15. Sept. 2018 (AS 2018 3129).
+[^35]: Fassung gemäss Ziff. I der V vom 15. Sept. 2023, in Kraft seit 15. Okt. 2023 (AS 2023 552).
+[^36]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
+[^37]: SR 142.512
+[^38]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
+[^39]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
+[^40]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
+[^41]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
+[^42]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3129).
+[^43]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 955).
+[^44]: Eingefügt durch Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^45]: [AS 2006 5321. AS 2015 3849 Art. 17]. Siehe heute: die Gebührenverordnung vom 7. Okt. 2015 (SR 191.11).
+[^46]: SR 172.041.1
+[^47]: Aufgehoben durch Ziff. I der V vom 15. Sept. 2023, mit Wirkung seit 15. Okt. 2023 (AS 2023 552).
+[^48]: [AS 2010 621]
+[^49]: SR 142.209
+[^50]: SR 172.041.1
+[^51]: 40 Euro für das Visum abzüglich der 20 Franken für den Kanton.
+[^52]: 80 Euro für das Visum abzüglich der 20 Franken für den Kanton.
+[^53]: Die Änderungen können unter AS 2012 6049 konsultiert werden.
