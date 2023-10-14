@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20231001/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20231001-de-xml-4.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20231015/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20231015-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. Oktober 2023)
+vom 26. Oktober 2011 (Stand am 15. Oktober 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -2760,6 +2760,7 @@ Anhang 3
 | 14.2.2 | Vorübergehende Erhöhung des Teilzollkontingents<br>für 2023: 1. Februar bis 30. Juni 2023 | **13 000** |
 | 14.2.3 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2023: 1. März bis 30. Juni 2023 | **15****500** |
 | 14.2.4 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2023: 1. bis 31. August 2023 | **5000** |
+| 14.2.5 | Vorübergehende Erhöhung des Teilzollkontingents für 2023: ab 15. Oktober bis 31. Dezember 2023 | **25 000** |
 | 14.3 | Speisekartoffeln | **6500** |
 | 14.3.1 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2023: 1. März bis 15. Juli 2023 | **6000** |
 | 14.3.2 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2023: 1. Mai bis 31. Juli 2023 | **4000** |

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20231001/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20231001-fr-xml-4.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20231015/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20231015-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (État le 1<sup>er</sup> octobre 2023)
+du 26 octobre 2011 (État le 15 octobre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -2738,6 +2738,7 @@ Annexe 3
 | 14.2.2 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2023: du 1<sup>er</sup> février au 30 juin 2023 | **13 000** |
 | 14.2.3 | Augmentation temporaire du contingent tarifaire partiel pour 2023: du 1<sup>er</sup> mars au 30 juin 2023 | **15 500** |
 | 14.2.4 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2023: du 1<sup>er</sup> au 31 août 2023 | **5000** |
+| 14.2.5 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2023: du 15 octobre au 31 décembre 2023 | **25 000** |
 | 14.3 | Pommes de terre de table | **6500** |
 | 14.3.1 | Augmentation temporaire du contingent tarifaire partiel pour 2023: du 1<sup>er</sup> mars au 15 juillet 2023 | **6000** |
 | 14.3.2 | Augmentation temporaire du contingent tarifaire<br>partiel pour 2023: du 1<sup>er</sup> mai au 31 juillet 2023 | **4000** |
