@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordonnance du 14 novembre 2012 sur l'établissement de documents de voyage pour étrangers (ODV)"
 short: "ODV"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-713-20230901-fr-xml-4.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20231015/fr/xml/fedlex-data-admin-ch-eli-cc-2012-713-20231015-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur l’établissement de documents de voyage pour étrangers
 
 (ODV)
 
-du 14 novembre 2012 (État le 1<sup>er</sup> septembre 2023)
+du 14 novembre 2012 (État le 15 octobre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -184,11 +184,12 @@ Un étranger est réputé dépourvu de documents de voyage au sens de la présen
 
 La durée de validité des documents de voyage est fixée comme suit:
 
-- a. titre de voyage pour réfugiés: cinq ans;
-- b. passeport pour étrangers remis aux personnes visées à l’art. 4, al. 1 et 2, let a: cinq ans;
+- a.[^30] titre de voyage pour réfugiés et passeport pour étrangers remis aux personnes visées à l’art. 4, al. 1, âgées de 18 ans au moins au moment de la demande: dix ans;
+- b.[^31] titre de voyage pour réfugiés et passeport pour étrangers remis aux personnes visées à l’art. 4, al. 1, âgées de moins de 18 ans au moment de la demande: cinq ans;
+- b<sup>bis</sup>.[^32] passeport pour étrangers remis aux personnes visées à l’art. 4, al. 2, let. a: cinq ans;
 - c. passeport pour étrangers remis aux personnes visées à l’art. 4, al. 2, let. b: dix mois; ce passeport perd sa validité après que le voyage autorisé au sens de l’art. 9 a eu lieu;
 - d. passeport pour étrangers remis aux personnes visées à l’art. 4, al. 2, let. c: ce passeport perd sa validité après que l'entrée dans le pays de destination a eu lieu;
-- e. document de voyage supplétif: limité à une seule entrée, une seule sortie ou un seul retour.[^30]
+- e. document de voyage supplétif: limité à une seule entrée, une seule sortie ou un seul retour.[^33]
 
 <sup>2</sup> La durée de validité d’un visa de retour est de dix mois au maximum.
 
@@ -196,7 +197,7 @@ La durée de validité des documents de voyage est fixée comme suit:
 
 <sup>4</sup> La durée de validité d’un document de voyage ne peut pas être prorogée.
 
-<sup>5</sup> ...[^31]
+<sup>5</sup> ...[^34]
 
 ###### Art. 14 Procédure pour l’obtention d’un document de voyage
 
@@ -204,7 +205,7 @@ La durée de validité des documents de voyage est fixée comme suit:
 
 <sup>2</sup> Dans la mesure du possible, la demande doit être déposée six semaines avant l’échéance de la durée de validité de l’ancien document ou le voyage prévu.
 
-<sup>3</sup> L’autorité cantonale compétente saisit la demande dans le système d’information en vue de l’établissement des documents de voyage suisses et des autorisations de retour pour étrangers (ISR). À cette fin, elle extrait de la banque de données SYMIC les données personnelles du requérant selon l’art. 111, al. 2, let. a, LEI, à l’exception de sa photographie et de ses empreintes digitales. Elle transmet la demande au SEM, accompagnée des données saisies et, le cas échéant, des documents qui lui sont annexés.
+<sup>3</sup> L’autorité cantonale compétente saisit la demande dans le système d’information central sur la migration (SYMIC) et la transmet au SEM.[^35]
 
 <sup>4</sup> Le requérant ou le représentant légal de l’étranger mineur ou interdit est tenu de confirmer, par sa signature, l’exactitude des données.
 
@@ -224,17 +225,17 @@ La durée de validité des documents de voyage est fixée comme suit:
 
 <sup>3</sup> L’art. 14, al. 3 et 4, s’applique par analogie.
 
-<sup>4</sup> Le SEM décide de l’octroi d’un visa de retour et en informe le requérant.[^32]
+<sup>4</sup> Le SEM décide de l’octroi d’un visa de retour et en informe le requérant.[^36]
 
-<sup>5</sup> Après payement de l’émolument, le requérant doit se présenter à l’autorité compétente de son lieu de domicile afin que celle-ci saisisse sa photographie et ses empreintes digitales conformément à l’art. 6 de l’ordonnance VIS du 18 décembre 2013[^33].[^34]
+<sup>5</sup> Après payement de l’émolument, le requérant doit se présenter à l’autorité compétente de son lieu de domicile afin que celle-ci saisisse sa photographie et ses empreintes digitales conformément à l’art. 6 de l’ordonnance VIS du 18 décembre 2013[^37].[^38]
 
-<sup>6</sup> Le SEM est informé de la saisie des données et établit le visa de retour. Il remet au requérant son document de voyage muni du visa de retour.[^35]
+<sup>6</sup> Le SEM est informé de la saisie des données et établit le visa de retour. Il remet au requérant son document de voyage muni du visa de retour.[^39]
 
-<sup>7</sup> Le canton est dédommagé des frais que lui occasionne la saisie biométrique.[^36]
+<sup>7</sup> Le canton est dédommagé des frais que lui occasionne la saisie biométrique.[^40]
 
-###### Art. 16 Saisie de la photographie et des empreintes digitales pour les documents de voyage[^37]
+###### Art. 16 Saisie de la photographie et des empreintes digitales pour les documents de voyage[^41]
 
-<sup>1</sup> L’autorité cantonale compétente prend une photographie numérique du requérant.[^38]
+<sup>1</sup> L’autorité cantonale compétente prend une photographie numérique du requérant.[^42]
 
 <sup>2</sup> L’autorité d’établissement compétente saisit à plat l’empreinte des index gauche et droit du requérant. Si le requérant a été amputé d’un index ou s’est blessé au bout du doigt ou encore si l’empreinte est de mauvaise qualité, elle relève l’empreinte du majeur, de l’annulaire ou du pouce.
 
@@ -242,7 +243,7 @@ La durée de validité des documents de voyage est fixée comme suit:
 
 <sup>4</sup> Lorsque, pour des raisons médicales temporaires, les empreintes digitales ne peuvent pas être prises, l’autorité d’établissement établit un document de voyage dont la durée de validité ne peut être supérieure à douze mois. La limitation de la durée de validité n’a aucune répercussion sur le montant des émoluments.
 
-###### Art. 17[^39] Mise hors d’usage et destruction de documents de voyage
+###### Art. 17[^43] Mise hors d’usage et destruction de documents de voyage
 
 <sup>1</sup> Le SEM rend les documents de voyage restitués inutilisables, puis les détruit.
 
@@ -262,7 +263,7 @@ Le SEM refuse d’établir un document de voyage ou un visa de retour lorsque:
 - b. l’établissement du document de voyage ou du visa de retour serait contraire à une décision fondée sur le droit fédéral ou cantonal prise par une autorité suisse;
 - c. les autorités fédérales ou cantonales compétentes le demandent parce que l’étranger fait l’objet d’une poursuite pénale en Suisse pour un crime ou un délit;
 - d. les autorités fédérales ou cantonales compétentes le demandent parce que l’étranger a été condamné par un tribunal suisse à une peine ou une mesure exécutoires et que la condamnation n’est ni prescrite ni purgée;
-- d<sup>bis</sup>.[^40] l’étranger fait l’objet d’une décision exécutoire d’expulsion pénale;
+- d<sup>bis</sup>.[^44] l’étranger fait l’objet d’une décision exécutoire d’expulsion pénale;
 - e. l’étranger fait l’objet d’un mandat de détention pour un crime ou un délit dans le système de recherches informatisées de police (RIPOL) ou est enregistré dans le système d’information Schengen (SIS);
 - f. l’admission provisoire, l’autorisation de séjour ou l’autorisation d’établissement constitutive du statut actuel de l’étranger n’est plus valable.
 
@@ -322,7 +323,7 @@ Lorsque l’art. 19, al. 2, est applicable, le SEM peut percevoir un émolument 
 
 ###### Art. 25 Investigations à l’étranger
 
-S’il doit mener des investigations approfondies à l’étranger, le SEM facture les frais effectifs correspondants. Le tarif de ces émoluments est régi par l’ordonnance du 29 novembre 2006 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses[^41].
+S’il doit mener des investigations approfondies à l’étranger, le SEM facture les frais effectifs correspondants. Le tarif de ces émoluments est régi par l’ordonnance du 29 novembre 2006 sur les émoluments à percevoir par les représentations diplomatiques et consulaires suisses[^45].
 
 ###### Art. 26 Encaissement des émoluments et des débours
 
@@ -330,29 +331,9 @@ S’il doit mener des investigations approfondies à l’étranger, le SEM factu
 
 ###### Art. 27 Applicabilité de l’ordonnance générale sur les émoluments
 
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^42] s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de réglementation particulière.
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^46] s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de réglementation particulière.
 
-###### Art. 28 Système d’information sur les documents de voyage
-
-L’autorisation de consulter ou de traiter des données du système ISR visé à l’art. 111 LEI est réglementée dans l’annexe 1.
-
-###### Art. 29 Archivage des données
-
-<sup>1</sup> Les données qui ne sont plus nécessaires en permanence sont proposées aux Archives fédérales pour archivage. Le SEM détruit les données déclarées sans valeur archivistique par les Archives fédérales.
-
-<sup>2</sup> Les données relatives à une pièce de légitimation enregistrées dans le système ISR sont détruites vingt ans après le premier enregistrement si elles ne sont pas conservées par les Archives fédérales. Celles-ci décident de l’opportunité de conserver des données personnelles.
-
-###### Art. 30 Protection des données
-
-<sup>1</sup> Tout étranger peut demander au SEM, dans la forme prévue à l’art. 16 de l’ordonnance du 31 août 2022 sur la protection des données[^43], si des données le concernant sont traitées dans le système ISR.[^44]
-
-<sup>2</sup> Les renseignements sont fournis par écrit et gratuitement. Ils comprennent toutes les données sur l’étranger qui sont enregistrées dans le système ISR.
-
-<sup>3</sup> Le refus, la restriction et le report de la communication des renseignements sont régis par l’art. 26 de la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^45].[^46]
-
-<sup>4</sup> Toute personne peut demander la rectification des données inexactes la concernant.
-
-<sup>5</sup> Les autres droits des intéressés sont régis par l’art. 41 LPD.[^47]
+###### Art. 28-30[^47]
 
 ###### Art. 31 Abrogation et modification du droit en vigueur
 
@@ -369,62 +350,6 @@ Les procédures d’établissement de documents de voyage pendantes à l’entr�
 La présente ordonnance entre en vigueur le 1<sup>er</sup> décembre 2012.
 
 Annexe 1
-
-(art. 28)
-
-# Autorisation de consulter ou de traiter des données du système ISR
-
-Les données énumérées ci-après sont réparties en deux catégories: celles qui apparaissent sur le document de voyage et dans la banque de données (I. Données figurant sur le document de voyage) et celles qui n’apparaissent que dans la banque de données (II. Données complémentaires enregistrées dans la banque de données).
-
-C = Consultation; T = Traitement et consultation
-
-| Nom du champ de données | Confédération |  |  |  |  |  |  | Cantons <br>et communes |  |
-|---|---|---|---|---|---|---|---|---|---|
-|  | fedpol | SEM Admin | SEM Utilisateur | SEM Lecteur | OFCL | Cgfr | Autorités migratoires | Bureaux des passeports | Postes de police |
-| Données documents de voyage + banque de données |  |  |  |  |  |  |  |  |  |
-| I. Données figurant sur le document de voyage |  |  |  |  |  |  |  |  |  |
-| Type de document de voyage (art. 3 et 4 ODV) | C | T | T | C | C | C | T | C | C |
-| Nom(s) (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
-| Prénom(s) (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
-| Sexe (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
-| Date de naissance (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
-| Lieu de naissance (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
-| Nationalité ou apatridie (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
-| Taille (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
-| Photographie (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | T | C |
-| Empreintes digitales (art. 111, al. 2, let. a, LEI) |  | T | T | C | C | C | T | T |  |
-| Numéro personnel (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
-| Date d’établissement (art. 111, al. 2, let. c, LEI) | C | T | T | C | T | C | T | C | C |
-| Durée de validité (art. 111, al. 2, let. c, LEI) | C | T | T | C | C | C | T | C | C |
-| Code pays (art. 111, al. 2, let. c, LEI) | C | T | T | C | C | C | T | C | C |
-| Numéro du document de voyage (art. 111, al. 2, let. c, LEI) | C | T | T | C | T | C | T | C | C |
-| Autorité d’établissement (art. 111, al. 2, let. c, LEI) | C | T | T | C | C | C | T | C | C |
-| Représentant légal de l’étranger mineur ou interdit (art. 111, al. 2, let. d, LEI) | C | T | T | C | C | C | T | C | C |
-| Informations inscrites à la demande de la personne (art. 111, al. 2, let. e, LEI) | C | T | T | C | C | C | T | C | C |
-| Durée du voyage (art. 111, al. 2, let. c, LEI et 4, al. 4, ODV) | C | T | T | C | C | C | T | C | C |
-| Statut de séjour (art. 111, al. 2, let. c, LEI et 4, al. 4, ODV) | C | T | T | C | C | C | T | C | C |
-| Motif du voyage (art. 111, al. 2, let. c, LEI et 4, al. 4, ODV) | C | T | T | C | C | C | T | T | C |
-| Destination (art. 111, al. 2, let. c, LEI et 4, al. 4, ODV) | C | T | T | C | C | C | T | T | C |
-| II. Données complémentaires enregistrées dans la banque de données |  |  |  |  |  |  |  |  |  |
-| Indications relatives à la perte d’un document de voyage (art. 111, al. 2, let. f, LEI et 20, al. 1, ODV) | C | T | T | C | C | C | T | C | C |
-| Indications relatives à l’enregistrement ou à la suppression de l’enregistrement d’un document de voyage dans RIPOL (art. 111, al. 2, let. f, LEI et 20, al. 5, ODV) | C | T | T | C | C | C | T | C | C |
-| Retrait (art. 22 ODV) | C | T | T | C | C | C | T | C | C |
-| Adresse (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
-| Noms et prénoms des parents (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
-| Noms des parents avant mariage (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
-| Signature (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
-| Numéro de dossier (art. 111, al. 2, let. a, LEI) | C | T | T | C | C | C | T | C | C |
-| Date du dépôt de la demande (art. 111, al. 2, let. b, LEI) | C | T | T | C | C | C | T | C | C |
-| Date de la décision (art. 111, al. 2, let. b, LEI) | C | T | T | C | C | C | T | C | C |
-| Autres indications relatives à la demande (art. 111, al. 2, let. b, LEI) | C | T | T | C | C | C | T | C | C |
-| Autres indications relatives au document de voyage (art. 111, al. 2, let. c, LEI) | C | T | T | C | C | C | T | C | C |
-| Signature du représentant légal de l’étranger mineur ou interdit (art. 111, al. 2, let. d, LEI) | C | T | T | C | C | C | T | C | C |
-
-Abréviations
-
-Organes fédérauxfedpol Office fédéral de la police, bureau SIRENE (art. 7*a*, al. 3, let. g, et 9, al. 1, let. c et p, et al. 2, let. c, de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^49])SEM Admin Secrétariat d’État aux migrations, Section Documents de voyage de la Division Admission Séjour (art. 1)SEM Utilisateur Secrétariat d’État aux migrations, Direction et suppléance de la Direction de la Division Admission Séjour et Section Documents de voyage de la Division Admission Séjour (art. 1 de la présente ordonnance et 111, al. 4, LEI)SEM Lecteur Secrétariat d’État aux migrations, Direction et suppléance de la Direction de la Division Admission Séjour et Section Documents de voyage de la Division Admission Séjour (art. 1)OFCL Office fédéral des constructions et de la logistique, service chargé de fabriquer les documents de voyage (art. 111, al. 5, let. a, LEI)Cgfr Corps des gardes-frontière et postes-frontière des polices cantonales (art. 111, al. 5, let. b, LEI)
-
-Organes cantonaux et communaux[tab]Autorités migratoires et bureaux des passeportsAutorités cantonales et communales compétentes (art. 14 à 16)Postes de police Postes de police désignés par les cantons pour les vérifications d’identité et l’enregistrement des déclarations de perte de documents de voyage (art. 20, al. 5, let. a, de la présente ordonnance et 111, al. 5, let. c, LEI)
 
 Annexe 2
 
@@ -443,7 +368,7 @@ Annexe 2
 
 |  | EUR |
 |---|---|
-| 2.1 Enfants de moins de 6 ans (art. 13 du tarif des émoluments LEI du 24 octobre 2007[^50]) | gratuit |
+| 2.1 Enfants de moins de 6 ans (art. 13 du tarif des émoluments LEI du 24 octobre 2007[^49]) | gratuit |
 | 2.2 Enfants de 6 à 12 ans | 40.– |
 | 2.3 Personnes de 13 ans et plus | 80.– |
 
@@ -456,7 +381,7 @@ Annexe 2
 |  | CHF |
 |---|---|
 | 4.1 Émolument pour la réception de la demande | 25.– |
-| 4.2 Émolument pour l’établissement d’une décision de refus (art. 2 de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^51]) | 150.– |
+| 4.2 Émolument pour l’établissement d’une décision de refus (art. 2 de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^50]) | 150.– |
 
 Annexe 3
 
@@ -477,8 +402,8 @@ Annexe 3
 | Personnes de 13 ans et plus |  | 80 euros | 25 francs | – |
 | Visa de retour avec données biométriques |  |  |  |  |
 | Enfants de moins de 6 ans |  | – | – | – |
-| Enfants de 6 à 12 ans |  | Solde[^52] | – | 20 francs |
-| Personnes de 13 ans et plus |  | Solde<sup>[^53]</sup> | 25 francs | 20 francs |
+| Enfants de 6 à 12 ans |  | Solde[^51] | – | 20 francs |
+| Personnes de 13 ans et plus |  | Solde<sup>[^52]</sup> | 25 francs | 20 francs |
 
 Annexe 4
 
@@ -488,7 +413,7 @@ Annexe 4
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^54]
+...[^53]
 
 [^1]: RS 142.20
 [^2]: RS 142.31
@@ -519,28 +444,27 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^27]: Introduit par le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 955).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 955).
 [^29]: Abrogé par le ch. I de l’O du 15 août 2018, avec effet au 15 sept. 2018 (RO 2018 3129).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018 (RO 2018 3129).
-[^31]: Abrogé par le ch. I de l’O du 15 août 2018, avec effet au 15 sept. 2018 (RO 2018 3129).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015 (RO 2015 4237).
-[^33]: RS 142.512
-[^34]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015 (RO 2015 4237).
-[^35]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015 (RO 2015 4237).
-[^36]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015 (RO 2015 4237).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015 (RO 2015 4237).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018 (RO 2018 3129).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 955).
-[^40]: Introduite par le ch. I 8 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^41]: [RO 2006 5321. RO 2015 3849 art. 17]. Voir actuellement l’O du 7 oct. 2015 sur les émoluments du DFAE (RS 191.11).
-[^42]: RS 172.041.1
-[^43]: RS 235.11
-[^44]: Nouvelle teneur selon l’annexe 2 ch. II 10 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^45]: RS 235.1
-[^46]: Nouvelle teneur selon l’annexe 2 ch. II 10 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^47]: Nouvelle teneur selon l’annexe 2 ch. II 10 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 oct. 2023 (RO 2024 248).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 oct. 2023 (RO 2024 248).
+[^32]: Introduite par le ch. I de l’O du 10 mai 2023, en vigueur depuis le 15 oct. 2023 (RO 2024 248).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018 (RO 2018 3129).
+[^34]: Abrogé par le ch. I de l’O du 15 août 2018, avec effet au 15 sept. 2018 (RO 2018 3129).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2023, in vigueur depuis le 15 oct. 2023 (RO 2023 552).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015 (RO 2015 4237).
+[^37]: RS 142.512
+[^38]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015 (RO 2015 4237).
+[^39]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015 (RO 2015 4237).
+[^40]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015 (RO 2015 4237).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 20 nov. 2015 (RO 2015 4237).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018 (RO 2018 3129).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 955).
+[^44]: Introduite par le ch. I 8 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^45]: [RO 2006 5321. RO 2015 3849 art. 17]. Voir actuellement l’O du 7 oct. 2015 sur les émoluments du DFAE (RS 191.11).
+[^46]: RS 172.041.1
+[^47]: Abrogés par le ch. I de l’O du 15 sept. 2023, avec effet au 15 oct. 2023 (RO 2023 552).
 [^48]: [RO 2010 621]
-[^49]: RS 142.51
-[^50]: RS 142.209
-[^51]: RS 172.041.1
-[^52]: Les 20 francs payés au canton sont déduits des 40 euros perçus pour le visa.
-[^53]: Les 20 francs payés au canton sont déduits des 80 euros perçus pour le visa.
-[^54]: Les mod. peuvent être consultées au RO 2012 6049.
+[^49]: RS 142.209
+[^50]: RS 172.041.1
+[^51]: Les 20 francs payés au canton sont déduits des 40 euros perçus pour le visa.
+[^52]: Les 20 francs payés au canton sont déduits des 80 euros perçus pour le visa.
+[^53]: Les mod. peuvent être consultées au RO 2012 6049.

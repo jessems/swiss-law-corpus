@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Ordinanza del 14 novembre 2012 concernente il rilascio di documenti di viaggio per stranieri (ODV)"
 short: "ODV"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2012-713-20230901-it-xml-4.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20231015/it/xml/fedlex-data-admin-ch-eli-cc-2012-713-20231015-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente il rilascio di documenti <br>di viaggio per stranieri
 
 (ODV)
 
-del 14 novembre 2012 (Stato 1° settembre 2023)
+del 14 novembre 2012 (Stato 15 ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -37,9 +37,7 @@ La Segreteria di Stato della migrazione (SEM)[^6] rilascia i seguenti documenti 
 
 <sup>2</sup> La SEM può rilasciare un’autorizzazione al ritorno sotto forma di visto di ritorno.
 
-**Art. 2** Documenti di viaggio muniti di un microchip
-
-(art. 59*a* cpv. 2 LStrI)[^11]
+###### Art. 2 Documenti di viaggio muniti di un microchip (art. 59a cpv. 2 LStrI)[^11]
 
 <sup>1</sup> I documenti di viaggio di cui all’articolo 1 capoverso 1 lettere a e b sono muniti di un microchip.
 
@@ -186,11 +184,12 @@ Una persona ammessa provvisoriamente può ottenere un documento di viaggio o un 
 
 I documenti di viaggio sono validi:
 
-- a. il titolo di viaggio per rifugiati: cinque anni;
-- b. il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoversi 1 e 2 lettera a: cinque anni;
+- a.[^30] il titolo di viaggio per rifugiati e il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 1, se al momento di presentare la domanda le persone interessate hanno compiuto 18 anni: dieci anni;
+- b.[^31] il titolo di viaggio per rifugiati e il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 1, se al momento di presentare la domanda le persone interessate non hanno compiuto 18 anni: cinque anni;
+- b<sup>bis</sup>.[^32] il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 2 lettera a: cinque anni;
 - c. il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 2 lettera b: dieci mesi; dopo il viaggio autorizzato conformemente all’articolo 9 il passaporto per stranieri perde la propria validità;
 - d. il passaporto per stranieri rilasciato alle persone di cui all’articolo 4 capoverso 2 lettera c: dopo l’entrata nello Stato di destinazione il passaporto per stranieri perde la propria validità;
-- e. il documento di viaggio sostitutivo: unicamente per una partenza, un ritorno o un’entrata. [^30]
+- e. il documento di viaggio sostitutivo: unicamente per una partenza, un ritorno o un’entrata. [^33]
 
 <sup>2</sup> Il visto di ritorno è rilasciato per la durata di validità massima di dieci mesi.
 
@@ -198,7 +197,7 @@ I documenti di viaggio sono validi:
 
 <sup>4</sup> La durata di validità di un documento di viaggio non può essere prorogata.
 
-<sup>5</sup> ...[^31]
+<sup>5</sup> ...[^34]
 
 ###### Art. 14 Procedura di rilascio di un documento di viaggio
 
@@ -206,7 +205,7 @@ I documenti di viaggio sono validi:
 
 <sup>2</sup> Se possibile, la domanda deve essere presentata sei settimane prima della scadenza della durata di validità del vecchio documento o prima dell’inizio del viaggio previsto.
 
-<sup>3</sup> La competente autorità cantonale registra la domanda nella banca dati del sistema d’informazione per il rilascio di documenti di viaggio svizzeri e di autorizzazioni al ritorno (ISR). A tal fine riprende dalla banca dati SIMIC i dati personali del richiedente di cui all’articolo 111 capoverso 2 lettera a LStrI tranne la fotografia e le impronte digitali. Trasmette alla SEM la domanda, i dati rilevati e eventuali documenti relativi alla domanda.
+<sup>3</sup> La competente autorità cantonale registra la domanda nella banca dati del sistema d’informazione centrale sulla migrazione (SIMIC) e la trasmette alla SEM.[^35]
 
 <sup>4</sup> Il richiedente o il rappresentante legale dello straniero minorenne o interdetto deve confermare con la propria firma la correttezza dei dati.
 
@@ -226,17 +225,17 @@ I documenti di viaggio sono validi:
 
 <sup>3</sup> L’articolo 14 capoversi 3 e 4 è applicabile per analogia.
 
-<sup>4</sup> La SEM decide in merito al rilascio del visto di ritorno e ne informa il richiedente.[^32]
+<sup>4</sup> La SEM decide in merito al rilascio del visto di ritorno e ne informa il richiedente.[^36]
 
-<sup>5</sup> Previo versamento dell’emolumento, il richiedente si presenta alla competente autorità nel luogo di domicilio per la registrazione della fotografia e delle impronte digitali secondo l’articolo 6 dell’ordinanza VIS del 18 dicembre 2013[^33].[^34]
+<sup>5</sup> Previo versamento dell’emolumento, il richiedente si presenta alla competente autorità nel luogo di domicilio per la registrazione della fotografia e delle impronte digitali secondo l’articolo 6 dell’ordinanza VIS del 18 dicembre 2013[^37].[^38]
 
-<sup>6</sup> Una volta informata dell’avvenuto rilevamento dei dati, la SEM rilascia il visto di ritorno. Fa pervenire al richiedente il documento di viaggio munito del visto di ritorno.[^35]
+<sup>6</sup> Una volta informata dell’avvenuto rilevamento dei dati, la SEM rilascia il visto di ritorno. Fa pervenire al richiedente il documento di viaggio munito del visto di ritorno.[^39]
 
-<sup>7</sup> Il Cantone è indennizzato per l’onere occasionato dal rilevamento biometrico.[^36]
+<sup>7</sup> Il Cantone è indennizzato per l’onere occasionato dal rilevamento biometrico.[^40]
 
-###### Art. 16 Registrazione della fotografia e delle impronte digitali per i documenti di viaggio[^37]
+###### Art. 16 Registrazione della fotografia e delle impronte digitali per i documenti di viaggio[^41]
 
-<sup>1</sup> L’autorità cantonale competente scatta una fotografia digitale del richiedente.[^38]
+<sup>1</sup> L’autorità cantonale competente scatta una fotografia digitale del richiedente.[^42]
 
 <sup>2</sup> L’autorità cantonale competente registra due impronte digitali del richiedente sotto forma di impronta piatta dell’indice sinistro e destro. Se manca un indice, se la qualità dell’impronta digitale non è sufficiente o il polpastrello è ferito, in via sostitutiva è possibile registrare l’impronta piatta del dito medio, dell’anulare o del pollice.
 
@@ -244,7 +243,7 @@ I documenti di viaggio sono validi:
 
 <sup>4</sup> Se le impronte digitali non possono essere registrate per motivi medici di natura temporanea, è rilasciato un documento di viaggio la cui validità non può superare 12 mesi. Una durata di validità ridotta non influisce sull’importo degli emolumenti.
 
-###### Art. 17[^39] Messa fuori uso e distruzione di documenti di viaggio
+###### Art. 17[^43] Messa fuori uso e distruzione di documenti di viaggio
 
 <sup>1</sup> I documenti di viaggio restituiti sono resi inutilizzabili e successivamente distrutti dalla SEM.
 
@@ -264,7 +263,7 @@ La SEM rifiuta il rilascio di un documento di viaggio o di un visto di ritorno, 
 - b. il rilascio di un documento di viaggio o di un visto di ritorno sarebbe in contrasto con una decisione pronunciata da un’autorità svizzera in base al diritto federale o cantonale;
 - c. la competente autorità federale o cantonale lo chiede perché lo straniero è perseguito penalmente in Svizzera per un crimine o un delitto;
 - d. la competente autorità federale o cantonale lo chiede perché lo straniero è stato condannato da un tribunale svizzero con sentenza passata in giudicato e la pena o la misura non è né prescritta né scontata;
-- d<sup>bis</sup>.[^40] lo straniero è stato condannato, con sentenza passata in giudicato, all’espulsione giudiziaria;
+- d<sup>bis</sup>.[^44] lo straniero è stato condannato, con sentenza passata in giudicato, all’espulsione giudiziaria;
 - e. lo straniero è segnalato per arresto nel sistema informatizzato di ricerca di polizia (RIPOL) o nel Sistema d’informazione Schengen (SIS) per un crimine o un delitto;
 - f. l’ammissione provvisoria, il permesso di dimora o il permesso di domicilio su cui si basa lo statuto di soggiorno attuale dello straniero non sono più validi.
 
@@ -324,7 +323,7 @@ Se si applica l’articolo 19 capoverso 2, la SEM può prelevare un emolumento f
 
 ###### Art. 25 Accertamenti all’estero
 
-Per accertamenti approfonditi all’estero, la SEM calcola l’emolumento in base al dispendio di tempo. Allo scopo applica la tariffa dell’ordinanza del 29 novembre 2006[^41] sulle tasse delle rappresentanze diplomatiche e consolari svizzere.
+Per accertamenti approfonditi all’estero, la SEM calcola l’emolumento in base al dispendio di tempo. Allo scopo applica la tariffa dell’ordinanza del 29 novembre 2006[^45] sulle tasse delle rappresentanze diplomatiche e consolari svizzere.
 
 ###### Art. 26 Riscossione degli emolumenti e delle spese
 
@@ -332,29 +331,9 @@ Eccezion fatta per l’emolumento riscosso dai Cantoni per la ricezione della do
 
 ###### Art. 27 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Nella misura in cui la presente ordinanza non comporta disciplinamenti speciali, vigono le disposizioni dell’ordinanza generale dell’8 settembre 2004[^42] sugli emolumenti.
+Nella misura in cui la presente ordinanza non comporta disciplinamenti speciali, vigono le disposizioni dell’ordinanza generale dell’8 settembre 2004[^46] sugli emolumenti.
 
-###### Art. 28 Sistema d’informazione per il rilascio di documenti di viaggio
-
-L’autorizzazione per consultare e trattare i dati dell’ISR secondo l’articolo 111 LStrI è disciplinata nell’allegato 1.
-
-###### Art. 29 Archiviazione dei dati
-
-<sup>1</sup> I dati non più impiegati permanentemente sono proposti all’Archivio federale per l’archiviazione. I dati che l’Archivio federale ritiene privi d’interesse ai fini dell’archiviazione sono cancellati dalla SEM.
-
-<sup>2</sup> I dati memorizzati nell’ISR per un documento d’identità sono distrutti dopo 20 anni dalla loro prima memorizzazione, sempre che non siano da custodire nell’Archivio federale. L’Archivio federale decide sul valore archivistico dei dati personali.
-
-###### Art. 30 Protezione dei dati
-
-<sup>1</sup> Ogni straniero può domandare alla SEM nella forma prevista dall’articolo 16 dell’ordinanza del 31 agosto 2022<sup>[^43]</sup> sulla protezione dei dati se nell’ISR sono elaborati dati che lo riguardano.[^44]
-
-<sup>2</sup> L’informazione è data per scritto ed è gratuita. Comprende tutti i dati sul richiedente memorizzati nell’ISR.
-
-<sup>3</sup> Il rifiuto, la limitazione e il differimento dell’informazione richiesta sono retti dall’articolo 26 della legge federale del 25 giugno 2020<sup>[^45]</sup> sulla protezione dei dati (LPD).[^46]
-
-<sup>4</sup> Ogni persona interessata può richiedere la rettifica di dati personali inesatti.
-
-<sup>5</sup> Le altre pretese degli interessati sono rette dall’articolo 41 LPD.[^47]
+###### Art. 28 a 30[^47]
 
 ###### Art. 31 Abrogazione e modifica del diritto vigente
 
@@ -374,71 +353,6 @@ Allegato 1
 
 (art. 28)
 
-# Autorizzazione per la consultazione e il trattamento dei dati registrati nell’ISR
-
-I dati elencati qui di seguito sono suddivisi in dati che figurano sul documento di viaggio e nella banca dati (I. Dati del documento di viaggio) e dati che si trovano unicamente nella banca dati (II. Dati supplementari nella banca dati).
-
-C = consultazione; T = trattamento e consultazione
-
-| Nome del campo dei dati | Confederazione |  |  |  |  |  |  |  | Cantone e Comune |
-|---|---|---|---|---|---|---|---|---|---|
-|  | fedpol | SEM Admin | SEM User | SEM Lettori | UFCL | Cgcf | Autorità degli stranieri | Uffici dei passaporti | Posti di polizia |
-| Dati doc. di viaggio + banca dati |  |  |  |  |  |  |  |  |  |
-| I. Dati del documento di viaggio |  |  |  |  |  |  |  |  |  |
-| Tipo di documento di viaggio (art. 3 e 4 ODV) | C | T | T | C | C | C | T | C | C |
-| Cognome(i) (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
-| Nome(i) (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
-| Sesso (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
-| Data di nascita (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
-| Luogo di nascita (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
-| Cittadinanza o apolidia (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
-| Statura (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
-| Fotografia (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | T | C |
-| Impronte digitali (art. 111 cpv. 2 lett. a LStrI) |  | T | T | C | C | C | T | T |  |
-| Numero personale (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
-| Data del rilascio (art. 111 cpv. 2 lett. c LStrI) | C | T | T | C | T | C | T | C | C |
-| Durata di validità (art. 111 cpv. 2 lett. c LStrI) | C | T | T | C | C | C | T | C | C |
-| Codice del Paese (art. 111 cpv. 2 lett. c LStrI) | C | T | T | C | C | C | T | C | C |
-| Numero del documento di viaggio (art. 111 cpv. 2 lett. c LStrI) | C | T | T | C | T | C | T | C | C |
-| Autorità di rilascio (art. 111 cpv. 2 lett. c LStrI) | C | T | T | C | C | C | T | C | C |
-| Rappresentante legale degli stranieri minorenni o interdetti (art. 111 cpv. 2 lett. d LStrI) | C | T | T | C | C | C | T | C | C |
-| Registrazioni su richiesta del richiedente (art. 111 cpv. 2 lett. e LStrI) | C | T | T | C | C | C | T | C | C |
-| Durata del viaggio (art. 111 cpv. 2 lett. c LStrI e art. 4 cpv. 4 ODV) | C | T | T | C | C | C | T | C | C |
-| Statuto di soggiorno (art. 111 cpv. 2 lett. c LStrI e art. 4 cpv. 4 ODV) | C | T | T | C | C | C | T | C | C |
-| Motivo del viaggio (art. 111 cpv. 2 lett. c LStrI e art. 4 cpv. 4 ODV) | C | T | T | C | C | C | T | T | C |
-| Destinazione (art. 111 cpv. 2 lett. c LStrI e art. 4 cpv. 4 ODV) | C | T | T | C | C | C | T | T | C |
-| II. Dati supplementari nella banca dati |  |  |  |  |  |  |  |  |  |
-| Dati sulla perdita di un documento di viaggio (art. 111 cpv. 2 lett. f LStrI e art. 20 cpv. 1 ODV) | C | T | T | C | C | C | T | C | C |
-| Dati sulla registrazione o sulla revoca di una registrazione di un documento di viaggio nel RIPOL (art. 111 cpv. 2 lett. f LStrI e art. 20 cpv. 5 ODV) | C | T | T | C | C | C | T | C | C |
-| Revoca (art. 22 ODV) | C | T | T | C | C | C | T | C | C |
-| Indirizzo (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
-| Cognomi e nomi dei genitori <br>(art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
-| Cognomi dei genitori prima del matrimonio (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
-| Firma (art. 111 cpv. 2 lett. a LStrI) | C | T | T | C | C | C | T | C | C |
-| Numero dell’incarto (art. 111 cpv. 2 lett. a LStr) | C | T | T | C | C | C | T | C | C |
-| Data di presentazione della domanda <br>(art. 111 cpv. 2 lett. b LStrI) | C | T | T | C | C | C | T | C | C |
-| Data della decisione sulla domanda <br>(art. 111 cpv. 2 lett. b LStrI) | C | T | T | C | C | C | T | C | C |
-| Altri dati relativi alla domanda <br>(art. 111 cpv. 2 lett. b LStrI) | C | T | T | C | C | C | T | C | C |
-| Altri dati relativi al documento di viaggio (art. 111 cpv. 2 lett. c LStrI) | C | T | T | C | C | C | T | C | C |
-| Firme dei rappresentanti legali di stranieri minorenni o interdetti (art. 111 cpv. 2 lett. d LStrI) | C | T | T | C | C | C | T | C | C |
-
-Abbreviazioni
-
-Servizi federali
-
-- fedpol Ufficio federale di polizia, Ufficio SIRENE (art. 7*a* cpv. 3 lett. g e 9 cpv. 1 lett. c e p, cpv. 2 lett. c della legge federale del 20 giungo 2003[^49] sul sistema d’informazione per il settore degli stranieri e dell’asilo)
-- SEM Admin Segreteria di Stato della migrazione, Sezione Documenti di viaggio della Divisione Ammissione Dimora (art. 1)
-- SEM User Segreteria di Stato della migrazione, Direzione e supplenza della direzione della Divisione Ammissione Dimora e Sezione Documenti di viaggio della Divisione Ammissione Dimora (art. 1 della presente ordinanza e art. 111 cpv. 4 LStrI)
-- SEM Lettori Segreteria di Stato della migrazione, Direzione e supplenza della direzione della Divisione Ammissione Dimora e Sezione Documenti di viaggio della Divisione Ammissione Dimora (art. 1)
-- UFCL Ufficio federale delle costruzioni e della logistica, servizio preposto all’allestimento dei documenti di viaggio (art. 111 cpv. 5 lett. a LStrI)
-- Cgcf Corpo delle guardie di confine e posti di confine delle autorità di polizia dei Cantoni (art. 111 cpv. 5 lett. b LStrI)
-
-Servizi cantonali e comunali
-
-- [tab] Autorità degli stranieri e uffici dei passaporti
-- Autorità cantonali e comunali competenti (art. 14–16)
-- Posti di polizia Posti di polizia designati dai Cantoni per l’identificazione delle persone e per la ricezione di notificazioni concernenti documenti di viaggio smarriti (art. 20 cpv. 5 lett. a della presente ordinanza e art. 111 cpv. 5 lett. c LStrI)
-
 Allegato 2
 
 (art. 23 cpv. 2 e 3)
@@ -456,7 +370,7 @@ Allegato 2
 
 |  | EUR |
 |---|---|
-| 2.1 bambini minori di sei anni (art. 13 dell’O del 24 ott. 2007[^50] sugli emolumenti LStrI) | Esente da emolumento |
+| 2.1 bambini minori di sei anni (art. 13 dell’O del 24 ott. 2007[^49] sugli emolumenti LStrI) | Esente da emolumento |
 | 2.2 bambini di età tra i sei e i 12 anni | 40.– |
 | 2.3 persone a partire dai 13 anni | 80.– |
 
@@ -469,7 +383,7 @@ Allegato 2
 |  | CHF |
 |---|---|
 | 4.1 Emolumento per la ricezione della domanda | 25.– |
-| 4.2 Emolumento per la notifica di una decisione di rifiuto della domanda (art. 2 dell’O generale dell’8 set. 2004[^51] sugli emolumenti) | 150.– |
+| 4.2 Emolumento per la notifica di una decisione di rifiuto della domanda (art. 2 dell’O generale dell’8 set. 2004[^50] sugli emolumenti) | 150.– |
 
 Allegato 3
 
@@ -490,8 +404,8 @@ Allegato 3
 | Persone a partire dai 13 anni |  | EUR 80.– | CHF 25.– | – |
 | Visto di ritorno con dati biometrici |  |  |  |  |
 | Bambini minori di sei anni |  | – | – | – |
-| Bambini di età tra i sei e i 12 anni |  | Importo <br>residuo[^52] | – | CHF 20.– |
-| Persone a partire dai 13 anni |  | Importo <br>residuo<sup>[^53]</sup> | CHF 25.– | CHF 20.– |
+| Bambini di età tra i sei e i 12 anni |  | Importo <br>residuo[^51] | – | CHF 20.– |
+| Persone a partire dai 13 anni |  | Importo <br>residuo<sup>[^52]</sup> | CHF 25.– | CHF 20.– |
 
 Allegato 4
 
@@ -501,59 +415,58 @@ Allegato 4
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^54]
+...[^53]
 
 [^1]: RS 142.20
 [^2]: RS 142.31
 [^3]: RS 0.142.30
 [^4]: RS 0.142.40
-[^5]: Nuovo testo giusta il n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1475).
+[^5]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1475).
 [^6]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-[^7]: Abrogata dal n. I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
-[^8]: Nuovo testo giusta il n. I 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^7]: Abrogata dalla cifra I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
+[^8]: Nuovo testo giusta la cifra I 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^9]: RS 311.0
 [^10]: RS 321.0
-[^11]: Nuovo testo giusta il n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1475).
+[^11]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1475).
 [^12]: Regolamento (CE) n. 2252/2004 del Consiglio del 13 dic. 2004 relativo alle norme sulle caratteristiche di sicurezza e sugli elementi biometrici dei passaporti e dei documenti di viaggio rilasciati dagli Stati membri, GU L 385 del 29.12.2004, pag. 1; modificato da ultimo dal regolamento (CE) n. 444/2009, GU L 142 del 6.6.2009, pag. 1.
-[^13]: Introdotto dal n. I dell’O del 7 lug. 2016, in vigore dal 1° ago. 2016 (RU 2016 2637).
+[^13]: Introdotto dalla cifra I dell’O del 7 lug. 2016, in vigore dal 1° ago. 2016 (RU 2016 2637).
 [^14]: Regolamento (CE) n. 2252/2004 del Consiglio del 13 dicembre 2004 relativo alle norme sulle caratteristiche di sicurezza e sugli elementi biometrici dei passaporti e dei documenti di viaggio rilasciati dagli Stati membri, GU L 385 del 29.12.2004, pag. 1, modificato da ultimo dal regolamento (CE) n. 444/2009, GU L 142 del 6.6.2009, pag. 1.
-[^15]: Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
+[^15]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
 [^16]: RS 0.142.305
-[^17]: Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
+[^17]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
 [^18]: RS 192.121
-[^19]: Abrogato dal n. I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
-[^20]: Nuovo testo giusta il n. I 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^21]: Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
-[^22]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2022, in vigore dal 12 mar. 2022 (RU 2022 168).
+[^19]: Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
+[^20]: Nuovo testo giusta la cifra I 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^21]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
+[^22]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 12 mar. 2022 (RU 2022 168).
 [^23]: Decisione 94/795/GAI del Consiglio, del 30 nov. 1994, relativa a un’azione comune adottata dal Consiglio sulla base dell’art. K.3 par. 2 lett. b) del trattato sull’Unione europea in materia di agevolazioni per i viaggi compiuti da scolari di paesi terzi residenti in uno Stato membro, GU L 327 del 19.12.1994, pag. 1.
-[^24]: Introdotto dal n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
+[^24]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
 [^25]: FF 2022 586
-[^26]: Introdotto dal n. I dell’O dell’11 mar. 2022, in vigore dal 12 mar. 2022 (RU 2022 168).
-[^27]: Introdotto dal n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
-[^28]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
-[^29]: Abrogato dal n. I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
-[^30]: Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
-[^31]: Abrogato dal n. I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
-[^32]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
-[^33]: RS 142.512
-[^34]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
-[^35]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
-[^36]: Introdotto dal n. I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
-[^37]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
-[^38]: Nuovo testo giusta il n. I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
-[^39]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
-[^40]: Introdotta dal n. I 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^41]: [RU 2006 5321. RU 2015 3849 art. 17]. Vedi ora: l’O del 7 ott. 2015 sugli emolumenti del DFAE (RS 191.11).
-[^42]: RS 172.041.1
-[^43]: RS 235.11
-[^44]: Nuovo testo giusta l’all. 2 n. II 10 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^45]: RS 235.1
-[^46]: Nuovo testo giusta l’all. 2 n. II 10 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^47]: Nuovo testo giusta l’all. 2 n. II 10 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^26]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 12 mar. 2022 (RU 2022 168).
+[^27]: Introdotto dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
+[^28]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
+[^29]: Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
+[^30]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 15 ott. 2023 (RU 2023 248).
+[^31]: Nuovo testo giusta la cifra I dell’O del 10 mag. 2023, in vigore dal 15 ott. 2023 (RU 2023 248).
+[^32]: Introdotta dalla cifra I dell’O del 10 mag. 2023, in vigore dal 15 ott. 2023 (RU 2023 248).
+[^33]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
+[^34]: Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 15 set. 2018 (RU 2018 3129).
+[^35]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 552).
+[^36]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
+[^37]: RS 142.512
+[^38]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
+[^39]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
+[^40]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
+[^41]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 20 nov. 2015 (RU 2015 4237).
+[^42]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3129).
+[^43]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 955).
+[^44]: Introdotta dalla cifra I 8 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^45]: [RU 2006 5321. RU 2015 3849 art. 17]. Vedi ora: l’O del 7 ott. 2015 sugli emolumenti del DFAE (RS 191.11).
+[^46]: RS 172.041.1
+[^47]: Abrogati dalla cifra I dell’O del 15 set. 2023, con effetto dal 15 ott. 2023 (RU 2023 552).
 [^48]: [RU 2010 621]
-[^49]: RS 142.51
-[^50]: RS 142.209
-[^51]: RS 172.041.1
-[^52]: I 20 franchi versati al Cantone sono dedotti dai 40 euro prelevati per il visto.
-[^53]: I 20 franchi versati al Cantone sono dedotti dagli 80 euro prelevati per il visto.
-[^54]: Le mod. possono essere consultate alla RU 2012 6049.
+[^49]: RS 142.209
+[^50]: RS 172.041.1
+[^51]: I 20 franchi versati al Cantone sono dedotti dai 40 euro prelevati per il visto.
+[^52]: I 20 franchi versati al Cantone sono dedotti dagli 80 euro prelevati per il visto.
+[^53]: Le mod. possono essere consultate alla RU 2012 6049.
