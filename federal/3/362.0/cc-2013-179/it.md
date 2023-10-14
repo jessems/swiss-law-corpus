@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Ordinanza dell' 8 marzo 2013 sulla parte nazionale del Sistema d'informazione di Schengen (N-SIS) e sull'ufficio SIRENE (Ordinanza N-SIS)"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2013-179-20230901-it-xml-5.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20231015/it/xml/fedlex-data-admin-ch-eli-cc-2013-179-20231015-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla parte nazionale del Sistema d’informazione <br>di Schengen
 
 (Ordinanza N-SIS)
 
-dell’8 marzo 2013 (Stato 1° settembre 2023)
+dell’8 marzo 2013 (Stato 15 ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -486,7 +486,7 @@ RIPOL diffonde automaticamente nel SIS le segnalazioni di oggetti che sono state
 
 - a.[^115] il sistema d’informazione sull’ammissione alla circolazione (SIAC) di cui agli articoli 89*a*-89*h* della legge federale del 19 dicembre 1958[^116] sulla circolazione stradale;
 - b. il sistema d’informazione sui documenti d’identità (ISA) di cui all’articolo 11 della legge del 22 giugno 2001[^117] sui documenti d’identità;
-- c. il sistema d’informazione per documenti di viaggio (ISR) di cui all’articolo 111 LStrI[^118].
+- c.[^118] ...
 
 ###### Art. 18 Procedura in caso di riscontro positivo in Svizzera
 
@@ -2212,7 +2212,7 @@ Avvisi di pericolo (persona armata, violenta, in fuga, a rischio di suicidio, pe
 [^115]: Nuovo testo giusta l’all. 4 n. II 3 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^116]: RS 741.01
 [^117]: RS 143.1
-[^118]: RS 142.20
+[^118]: Abrogata dall’all. n. 3 dell’O del 15 set. 2023, con effetto dal 15 ott. 2023 (RU 2023 552).
 [^119]: RS 142.20
 [^120]: Nuovo testo giusta il n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^121]: Introdotto dal n. I 13 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Abrogato dal n. I dell’O del 19 nov. 2022, con effetto dal 22 nov. 2022 (RU 2022 651).
