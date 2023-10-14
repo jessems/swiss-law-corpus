@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordonnance du 26 octobre 2016 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-665-20230901-fr-xml-6.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20231015/fr/xml/fedlex-data-admin-ch-eli-cc-2016-665-20231015-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système de recherches informatisées de police
 
 (Ordonnance RIPOL)
 
-du 26 octobre 2016 (État le 1<sup>er</sup> septembre 2023)
+du 26 octobre 2016 (État le 15 octobre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -87,7 +87,7 @@ Les autorités suivantes peuvent annoncer à fedpol des signalements en vue de l
 - j.[^12] les autorités chargées de l’exécution des peines et mesures, aux fins énoncées à l’art. 15, al. 1, let. c, d et l, LSIP;
 - k.[^13] le Service de renseignement de la Confédération (SRC), aux fins énoncées à l’art. 15, al. 1, let. k, LSIP;
 - l. l’organe fédéral chargé de l’exécution du service civil[^14], en ce qui concerne les signalements de personnes, aux fins énoncées à l’art. 15, al. 1, let. a, LSIP;
-- m.[^15] ...
+- m.[^15] …
 - n.[^16] fedpol en qualité d’autorité pénale administrative, aux fins énoncées à l’art. 15, al. 1, let. a et g, LSIP.
 
 <sup>2</sup>
@@ -98,7 +98,7 @@ Dans le cadre de leurs tâches légales, les autorités suivantes qui participen
 - a<sup>bis</sup>.[^17] fedpol en qualité d’autorité pénale administrative, aux fins énoncées à l’art. 15, al. 1, let. a et g, LSIP;
 - b. les autorités cantonales de police conformément à l’art. 15, al. 1, LSIP;
 - c. les offices de la circulation routière pour les plaques d’immatriculation;
-- d.[^18] ...
+- d.[^18] …
 
 ###### Art. 5 Obligation de renseigner incombant aux offices de l’état civil
 
@@ -225,7 +225,7 @@ Le RIPOL permet de consulter des données des systèmes d’information suivants
 - d. la banque de données Automated Search Facility d’Interpol (ASF);
 - e. la partie nationale du Système d’information Schengen (N-SIS);
 - f. le système d’information relatif aux documents d’identité (ISA);
-- g. le système d’information en vue de l’établissement des documents de voyage suisses et des autorisations de retour pour étrangers (ISR);
+- g.[^46] …
 - h. le système électronique d’information HOOGAN (HOOGAN);
 - i. le registre informatisé de l’état civil (Infostar).
 
@@ -234,17 +234,17 @@ Le RIPOL permet de consulter des données des systèmes d’information suivants
 Le RIPOL peut au surplus échanger électroniquement des données avec les systèmes d’information suivants:
 
 - a. SYMIC;
-- b.[^46] SIAC-Véhicules;
-- c.[^47] SIAC-Personnes;
+- b.[^47] SIAC-Véhicules;
+- c.[^48] SIAC-Personnes;
 - d. ASF-Interpol;
 - e. N-SIS;
 - f. ISA;
-- g. ISR;
+- g.[^49] …
 - h. Infostar;
 - i. le système d’informations eVERA du Département fédéral des affaires étrangères;
 - j. les systèmes d’information de police ainsi que des offices de la circulation et de la navigation;
-- k.[^48] le système d’information Ordipro du DFAE;
-- l.[^49] le système automatique d’identification des empreintes digitales (AFIS).
+- k.[^50] le système d’information Ordipro du DFAE;
+- l.[^51] le système automatique d’identification des empreintes digitales (AFIS).
 
 ###### Art. 12 Signalements
 
@@ -254,11 +254,11 @@ Fedpol règle dans son règlement de traitement les sortes de signalements ainsi
 
 ###### Art. 13 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes concernées, notamment le droit à la consultation, à la rectification et à la destruction de données, sont régis par les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^50].[^51]
+<sup>1</sup> Les droits des personnes concernées, notamment le droit à la consultation, à la rectification et à la destruction de données, sont régis par les dispositions de la loi fédérale du 25 septembre 2020 sur la protection des données[^52].[^53]
 
-<sup>1bis</sup> Les demandes de renseignement sur l’existence d’un signalement en vue d’une arrestation d’une personne concernée aux fins d’extradition sont régies par l’article 8*a* de la LSIP[^52].[^53]
+<sup>1bis</sup> Les demandes de renseignement sur l’existence d’un signalement en vue d’une arrestation d’une personne concernée aux fins d’extradition sont régies par l’article 8*a* de la LSIP[^54].[^55]
 
-<sup>2</sup> Pour faire valoir ses droits, la personne concernée doit présenter une demande à fedpol ou à une autorité cantonale de police dans la forme prévue à l’art. 16 OPDo[^54].[^55] Si la requête concerne également des renseignements sur des inscriptions émanant d’une autorité étrangère, elle doit contenir un accord de consultation de l’autorité étrangère concernée.
+<sup>2</sup> Pour faire valoir ses droits, la personne concernée doit présenter une demande à fedpol ou à une autorité cantonale de police dans la forme prévue à l’art. 16 OPDo[^56].[^57] Si la requête concerne également des renseignements sur des inscriptions émanant d’une autorité étrangère, elle doit contenir un accord de consultation de l’autorité étrangère concernée.
 
 <sup>3</sup> Les autorités de la Confédération et des cantons statuent après avoir consulté l’autorité qui a inscrit ou fait inscrire les données et notifient leur décision en indiquant les voies de recours. Elles informent fedpol de leur décision.
 
@@ -270,8 +270,8 @@ Fedpol règle dans son règlement de traitement les sortes de signalements ainsi
 
 La sécurité des données est régie par:
 
-- a.[^56] l’OPDo[^57];
-- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^58].[^59]
+- a.[^58] l’OPDo[^59];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^60].[^61]
 
 <sup>3</sup> Les autorités concernées adoptent, dans leur domaine, les mesures organisationnelles et techniques qui s’imposent conformément aux dispositions légales sur la protection des données.
 
@@ -279,9 +279,9 @@ La sécurité des données est régie par:
 
 ###### Art. 15 Journalisation
 
-<sup>1</sup> Les utilisateurs qui enregistrent ou modifient des données dans le RIPOL font en permanence l’objet d’un procès-verbal. Celui-ci doit être conservé pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^60]
+<sup>1</sup> Les utilisateurs qui enregistrent ou modifient des données dans le RIPOL font en permanence l’objet d’un procès-verbal. Celui-ci doit être conservé pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^62]
 
-<sup>2</sup> Les consultations relatives aux personnes et aux lésés font en permanence l’objet d’un procès-verbal de journalisation. Celui-ci est conservé durant un an, séparément du système dans lequel les données personnelles sont traitées.[^61]
+<sup>2</sup> Les consultations relatives aux personnes et aux lésés font en permanence l’objet d’un procès-verbal de journalisation. Celui-ci est conservé durant un an, séparément du système dans lequel les données personnelles sont traitées.[^63]
 
 ###### Art. 16 Durée de conservation
 
@@ -295,7 +295,7 @@ Les dispositions suivantes s’appliquent aux signalements de personnes:
 - b. les données relatives aux mesures d’éloignement et aux mesures de contrainte prises à l’égard d’étrangers, visées à l’art. 15, al. 1, let. d, LSIP, sont conservées jusqu’à l’expiration de la mesure, mais au plus tard jusqu’au 100<sup>e</sup> anniversaire de l’étranger concerné;
 - c. les données relatives aux avis de disparition sont conservées jusqu’à l’expiration de leur validité, mais au plus tard jusqu’au 100<sup>e</sup> anniversaire de la personne disparue;
 - d. les données relatives aux enfants présentant des risques élevés d’enlèvement ou à des personnes susceptibles de commettre un tel enlèvement sont conservées tout au plus un an après qu’elles ont été introduites;
-- e.[^62] les données relatives aux personnes à protéger adultes qui sont capables de discernement sont conservées jusqu’à l’expiration de leur validité, mais au plus tard jusqu’au 100<sup>e</sup> anniversaire de la personne concernée.
+- e.[^64] les données relatives aux personnes à protéger adultes qui sont capables de discernement sont conservées jusqu’à l’expiration de leur validité, mais au plus tard jusqu’au 100<sup>e</sup> anniversaire de la personne concernée.
 
 <sup>3</sup>
 
@@ -471,7 +471,7 @@ Abréviations
 | Membre de la famille d’un ressortissant de l’UE: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
 | Message |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Validité du message: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  |  | A | A | A | A |  |  | A | A |
-| Texte du message : | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
+| Texte du message: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
 | Motif de la levée du message: | M | A | A | A | A | A |  | A | A | A | A | A | A | A | A | M | A |  |  |  | M | A | A | A |  |  | A | A |
 | *Notification* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Destinataire, responsable de la saisie: | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  |  | A | A | A | A |  |  | A | A |
@@ -589,11 +589,11 @@ Annexe 2
 
 I
 
-L’ordonnance RIPOL du 15 octobre 2008[^63] est abrogée.
+L’ordonnance RIPOL du 15 octobre 2008[^65] est abrogée.
 
 II
 
-… [^64]
+… [^66]
 
 [^1]: RS 361
 [^2]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
@@ -608,7 +608,7 @@ II
 [^11]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
-[^14]: Depuis le 1er janv. 2019 : Office fédéral du service civil.
+[^14]: Depuis le 1er janv. 2019: Office fédéral du service civil.
 [^15]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale (RO 2017 563). Abrogée par le ch. I de l’O du 19 oct. 2022, avec effet au 22 nov. 2022 (RO 2022 649).
 [^16]: Introduite par l’annexe 2 ch. 6 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
 [^17]: Introduite par l’annexe 2 ch. 6 de l’O du 25 mai 2022 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 353).
@@ -622,7 +622,7 @@ II
 [^25]: RS 143.1
 [^26]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
 [^27]: RS 121
-[^28]: Depuis le 1er janv. 2019 : Office fédéral du service civil.
+[^28]: Depuis le 1er janv. 2019: Office fédéral du service civil.
 [^29]: Introduite par le ch. I 11 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale (RO 2017 563). Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
 [^30]: RS 311.0
 [^31]: RS 321.0
@@ -640,22 +640,24 @@ II
 [^43]: RS 510.411
 [^44]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
 [^45]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
-[^46]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
+[^46]: Abrogée par l’annexe ch. 2 de l’O du 15 sept. 2023, avec effet au 15 oct. 2023 (RO 2023 552).
 [^47]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
-[^48]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
-[^49]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
-[^50]: RS 235.1
-[^51]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^52]: RS 361
-[^53]: Introduit par l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^54]: RS 235.11
-[^55]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^56]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^57]: RS 235.11
-[^58]: RS 120.73
-[^59]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^60]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^61]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^62]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
-[^63]: [RO 2008 5013; 2009 6937 annexe 4 ch. II 15; 2014 3789 ch. I 4]
-[^64]: La mod. peut être consultée au RO 2016 3931.
+[^48]: Nouvelle teneur selon l’annexe 4 ch. II 2 de l’O du 30 nov. 2018 sur le système d’information relatif à l’admission à la circulation, en vigueur depuis le 1er janv. 2019 (RO 2018 4997).
+[^49]: Abrogée par l’annexe ch. 2 de l’O du 15 sept. 2023, avec effet au 15 oct. 2023 (RO 2023 552).
+[^50]: Introduite par l’art. 17 ch. 1 de l’O Ordipro du 22 mars 2019, en vigueur depuis le 1er mai 2019 (RO 2019 1089).
+[^51]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^52]: RS 235.1
+[^53]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^54]: RS 361
+[^55]: Introduit par l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^56]: RS 235.11
+[^57]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^58]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^59]: RS 235.11
+[^60]: RS 120.73
+[^61]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^62]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^63]: Nouvelle teneur selon l’annexe 2 ch. II 42 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^64]: Introduite par le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 649).
+[^65]: [RO 2008 5013; 2009 6937 annexe 4 ch. II 15; 2014 3789 ch. I 4]
+[^66]: La mod. peut être consultée au RO 2016 3931.

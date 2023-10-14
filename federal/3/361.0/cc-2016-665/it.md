@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordinanza del 26 ottobre 2016 sul sistema di ricerca informatizzato di polizia (Ordinanza RIPOL)"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2016-665-20230901-it-xml-6.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20231015/it/xml/fedlex-data-admin-ch-eli-cc-2016-665-20231015-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema di ricerca informatizzato di polizia
 
 (Ordinanza RIPOL)
 
-del 26 ottobre 2016 (Stato 1° settembre 2023)
+del 26 ottobre 2016 (Stato 15 ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -225,7 +225,7 @@ Tramite RIPOL è possibile consultare i dati dei sistemi d’informazione seguen
 - d. la banca dati Automated Search Facility di Interpol (ASF);
 - e. la parte nazionale del Sistema d’informazione di Schengen (N-SIS);
 - f. il sistema d’informazione sui documenti d’identità (ISA);
-- g. il sistema d’informazione per documenti di viaggio (ISR);
+- g.[^45] ...
 - h. il sistema d’informazione elettronico HOOGAN (HOOGAN);
 - i. il registro informatizzato dello stato civile (Infostar).
 
@@ -234,17 +234,17 @@ Tramite RIPOL è possibile consultare i dati dei sistemi d’informazione seguen
 Il RIPOL può inoltre scambiare elettronicamente dati con i sistemi d’informazione seguenti:
 
 - a. SIMIC;
-- b.[^45] SIAC Veicoli;
-- c.[^46] SIAC Persone;
+- b.[^46] SIAC Veicoli;
+- c.[^47] SIAC Persone;
 - d. ASF-Interpol;
 - e. N-SIS;
 - f. ISA;
-- g. ISR;
+- g.[^48] ...
 - h. Infostar;
 - i. il sistema d’informazione eVERA del Dipartimento federale degli affari esteri;
 - j. i sistemi d’informazione cantonali di polizia nonché degli uffici della circolazione stradale e della navigazione;
-- k.[^47] il sistema d’informazione Ordipro del DFAE;
-- l.[^48] il sistema automatico d’identificazione delle impronte digitali (AFIS).
+- k.[^49] il sistema d’informazione Ordipro del DFAE;
+- l.[^50] il sistema automatico d’identificazione delle impronte digitali (AFIS).
 
 ###### Art. 12 Segnalazioni
 
@@ -254,11 +254,11 @@ Fedpol disciplina nel regolamento sul trattamento dei dati i tipi di segnalazion
 
 ###### Art. 13 Diritti degli interessati
 
-<sup>1</sup> I diritti degli interessati, segnatamente il diritto di accesso, rettifica e distruzione, sono retti dalle disposizioni della legge federale del 25 settembre 2020[^49] sulla protezione dei dati.[^50]
+<sup>1</sup> I diritti degli interessati, segnatamente il diritto di accesso, rettifica e distruzione, sono retti dalle disposizioni della legge federale del 25 settembre 2020[^51] sulla protezione dei dati.[^52]
 
-<sup>1bis</sup> Le domande d’informazioni sulla segnalazione di una persona interessata per l’arresto a scopo di estradizione sono rette dall’articolo 8*a* LSIP[^51].[^52]
+<sup>1bis</sup> Le domande d’informazioni sulla segnalazione di una persona interessata per l’arresto a scopo di estradizione sono rette dall’articolo 8*a* LSIP[^53].[^54]
 
-<sup>2</sup> La persona interessata che intende far valere i propri diritti deve presentare a fedpol o a un’autorità di polizia del Cantone una domanda nella forma prevista dall’articolo 16 ODPa[^53].[^54] Se la domanda concerne anche informazioni su segnalazioni effettuate sulla base di una richiesta estera, essa deve contenere il consenso a consultare l’autorità estera.
+<sup>2</sup> La persona interessata che intende far valere i propri diritti deve presentare a fedpol o a un’autorità di polizia del Cantone una domanda nella forma prevista dall’articolo 16 ODPa[^55].[^56] Se la domanda concerne anche informazioni su segnalazioni effettuate sulla base di una richiesta estera, essa deve contenere il consenso a consultare l’autorità estera.
 
 <sup>3</sup> Le autorità federali e cantonali decidono d’intesa con l’autorità che ha iscritto o fatto iscrivere i dati nel sistema e notificano la decisione con atto impugnabile. Esse informano fedpol della loro decisione.
 
@@ -270,8 +270,8 @@ Fedpol disciplina nel regolamento sul trattamento dei dati i tipi di segnalazion
 
 La sicurezza dei dati è disciplinata:
 
-- a.[^55] dall’OPDa[^56];
-- b. dall’ordinanza del 27 maggio 2020[^57] sui ciber-rischi.[^58]
+- a.[^57] dall’OPDa[^58];
+- b. dall’ordinanza del 27 maggio 2020[^59] sui ciber-rischi.[^60]
 
 <sup>3</sup> Le autorità partecipanti adottano, nei rispettivi settori, le misure adeguate d’ordine organizzativo e tecnico in virtù delle disposizioni in materia di protezione dei dati.
 
@@ -279,9 +279,9 @@ La sicurezza dei dati è disciplinata:
 
 ###### Art. 15 Verbalizzazione
 
-<sup>1</sup> Gli utenti che trattano o mutano dati sono registrati costantemente nel RIPOL. Il verbale è conservato per un anno separatamente dal sistema in cui sono trattati i dati personali.[^59]
+<sup>1</sup> Gli utenti che trattano o mutano dati sono registrati costantemente nel RIPOL. Il verbale è conservato per un anno separatamente dal sistema in cui sono trattati i dati personali.[^61]
 
-<sup>2</sup> Le consultazioni relative a persone e a danneggiati sono registrate costantemente. I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^60]
+<sup>2</sup> Le consultazioni relative a persone e a danneggiati sono registrate costantemente. I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^62]
 
 ###### Art. 16 Durata di conservazione dei dati
 
@@ -295,7 +295,7 @@ Le disposizioni seguenti si applicano alle segnalazioni di persone:
 - b. i dati concernenti le misure di allontanamento e le misure coercitive nei confronti degli stranieri di cui all’articolo 15 capoverso 1 lettera d LSIP sono conservati fino alla scadenza della validità, tuttavia al massimo fino all’età di 100 anni;
 - c. i dati concernenti gli avvisi di scomparsa sono conservati fino alla scadenza della validità, tuttavia al massimo fino all’età di 100 anni;
 - d. i dati relativi a bambini che presentano un rischio elevato di essere rapiti o a possibili autori di un tale rapimento sono conservati al massimo per un anno dal loro inserimento;
-- e.[^61] i dati relativi ad adulti capaci di discernimento bisognosi di protezione sono conservati fino alla scadenza della validità, tuttavia al massimo fino all’età di 100 anni.
+- e.[^63] i dati relativi ad adulti capaci di discernimento bisognosi di protezione sono conservati fino alla scadenza della validità, tuttavia al massimo fino all’età di 100 anni.
 
 <sup>3</sup>
 
@@ -589,11 +589,11 @@ Allegato 2
 
 I
 
-L’ordinanza RIPOL del 15 ottobre 2008[^62] è abrogata.
+L’ordinanza RIPOL del 15 ottobre 2008[^64] è abrogata.
 
 II
 
-...[^63]
+...[^65]
 
 [^1]: RS 361
 [^2]: Nuovo testo giusta l’all. 2 n. II 42 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
@@ -639,22 +639,24 @@ II
 [^42]: RS 510.411
 [^43]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^44]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^45]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^45]: Abrogata dall’all. n. 2 dell’O del 15 set. 2023, con effetto dal 15 ott. 2023 (RU 2023552).
 [^46]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
-[^47]: Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
-[^48]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
-[^49]: RS 235.1
-[^50]: Nuovo testo giusta l’all. 2 n. II 42 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^51]: RS 361
-[^52]: Introdotto dall’all. 2 n. II 42 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^53]: SR 235.11
-[^54]: Nuovo testo giusta l’all. 2 n. II 42 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^55]: Nuovo testo giusta l’all. 2 n. II 42 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^56]: RS 235.11
-[^57]: RS 120.73
-[^58]: Nuovo testo giusta l’all. n. 18 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
-[^59]: Novo testo del per. giusta l’all. 2 n. II 42 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^60]: Nuovo testo giusta l’all. 2 n. II 42 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^61]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
-[^62]: [RU 2008 5013, 2009 6937 all. 4 n. II 15, 2011 1031 all. 3 n. 4, 2014 3789 n. I 4]
-[^63]: La mod. può essere consultata alla RU 2016 3931.
+[^47]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^48]: Abrogata dall’all. n. 2 dell’O del 15 set. 2023, con effetto dal 15 ott. 2023 (RU 2023 552).
+[^49]: Introdotta dall’art 17 n. 1 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
+[^50]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
+[^51]: RS 235.1
+[^52]: Nuovo testo giusta l’all. 2 n. II 42 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^53]: RS 361
+[^54]: Introdotto dall’all. 2 n. II 42 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^55]: SR 235.11
+[^56]: Nuovo testo giusta l’all. 2 n. II 42 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^57]: Nuovo testo giusta l’all. 2 n. II 42 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^58]: RS 235.11
+[^59]: RS 120.73
+[^60]: Nuovo testo giusta l’all. n. 18 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^61]: Novo testo del per. giusta l’all. 2 n. II 42 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^62]: Nuovo testo giusta l’all. 2 n. II 42 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^63]: Introdotta dal n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 649).
+[^64]: [RU 2008 5013, 2009 6937 all. 4 n. II 15, 2011 1031 all. 3 n. 4, 2014 3789 n. I 4]
+[^65]: La mod. può essere consultata alla RU 2016 3931.

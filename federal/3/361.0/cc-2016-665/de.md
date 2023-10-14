@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Verordnung vom 26. Oktober 2016 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2016-665-20230901-de-xml-6.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20231015/de/xml/fedlex-data-admin-ch-eli-cc-2016-665-20231015-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das automatisierte Polizeifahndungssystem
 
 (RIPOL-Verordnung)
 
-vom 26. Oktober 2016 (Stand am 1. September 2023)
+vom 26. Oktober 2016 (Stand am 15. Oktober 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -225,7 +225,7 @@ Aus dem RIPOL können Daten der folgenden Informationssysteme abgefragt werden:
 - d. Datenbank Automated Search Facility von Interpol (ASF);
 - e. nationaler Teil des Schengener Informationssystems (N-SIS);
 - f. Informationssystem für Ausweisschriften (ISA);
-- g. Informationssystem für Reisepapiere (ISR);
+- g.[^45] ...
 - h. elektronisches Informationssystem HOOGAN (HOOGAN);
 - i. informatisiertes Zivilstandsregister (Infostar).
 
@@ -234,17 +234,17 @@ Aus dem RIPOL können Daten der folgenden Informationssysteme abgefragt werden:
 Das RIPOL kann zusätzlich mit folgenden Informationssystemen elektronisch Daten austauschen:
 
 - a. ZEMIS;
-- b.[^45] IVZ-Fahrzeuge;
-- c.[^46] IVZ-Personen;
+- b.[^46] IVZ-Fahrzeuge;
+- c.[^47] IVZ-Personen;
 - d. ASF-Interpol;
 - e. N-SIS;
 - f. ISA;
-- g. ISR;
+- g.[^48] ...
 - h. Infostar;
 - i. Informationssystem eVERA des Eidgenössischen Departements für auswärtige Angelegenheiten;
 - j. kantonale Informationssysteme der Polizei sowie der Strassen- und Schifffahrtsämter;
-- k.[^47] Informationssystem Ordipro des EDA;
-- l.[^48] automatisiertes Fingerabdruck-Identifikationssystem (AFIS).
+- k.[^49] Informationssystem Ordipro des EDA;
+- l.[^50] automatisiertes Fingerabdruck-Identifikationssystem (AFIS).
 
 ###### Art. 12 Ausschreibungen
 
@@ -254,11 +254,11 @@ Die Arten der Ausschreibungen sowie deren Prüfung und Verbreitung müssen von f
 
 ###### Art. 13 Rechte der Betroffenen
 
-<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Vernichtungsrecht, richten sich nach den Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^49].[^50]
+<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und Vernichtungsrecht, richten sich nach den Bestimmungen des Datenschutzgesetzes vom 25. September 2020[^51].[^52]
 
-<sup>1bis</sup> Gesuche um Auskunft darüber, ob eine betroffene Person zur Festnahme zum Zweck der Auslieferung ausgeschrieben ist, richten sich nach Artikel 8*a* BPI[^51].[^52]
+<sup>1bis</sup> Gesuche um Auskunft darüber, ob eine betroffene Person zur Festnahme zum Zweck der Auslieferung ausgeschrieben ist, richten sich nach Artikel 8*a* BPI[^53].[^54]
 
-<sup>2</sup> Will eine betroffene Person Rechte geltend machen, so muss sie in der Form nach Artikel 16 DSV[^53] ein Gesuch bei fedpol oder einer Polizeibehörde des Kantons einreichen.[^54] Umfasst das Gesuch auch Auskünfte über Ausschreibungen auf der Grundlage eines ausländischen Ersuchens, hat das Gesuch eine Zustimmung zur Rücksprache mit der ausländischen Behörde zu enthalten.
+<sup>2</sup> Will eine betroffene Person Rechte geltend machen, so muss sie in der Form nach Artikel 16 DSV[^55] ein Gesuch bei fedpol oder einer Polizeibehörde des Kantons einreichen.[^56] Umfasst das Gesuch auch Auskünfte über Ausschreibungen auf der Grundlage eines ausländischen Ersuchens, hat das Gesuch eine Zustimmung zur Rücksprache mit der ausländischen Behörde zu enthalten.
 
 <sup>3</sup> Die Behörden des Bundes und der Kantone entscheiden nach Rücksprache mit der Behörde, welche die Daten eingetragen hat oder hat eintragen lassen, und eröffnen ihren Entscheid mit einer beschwerdefähigen Verfügung. Sie informieren fedpol über ihren Entscheid.
 
@@ -270,8 +270,8 @@ Die Arten der Ausschreibungen sowie deren Prüfung und Verbreitung müssen von f
 
 Die Datensicherheit richtet sich nach:
 
-- a.[^55] der DSV[^56];
-- b. der Cyberrisikenverordnung vom 27. Mai 2020[^57].[^58]
+- a.[^57] der DSV[^58];
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^59].[^60]
 
 <sup>3</sup> Die beteiligten Behörden treffen in ihren Bereichen die gemäss den datenschutzrechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahmen.
 
@@ -279,9 +279,9 @@ Die Datensicherheit richtet sich nach:
 
 ###### Art. 15 Protokollierung
 
-<sup>1</sup> Im RIPOL werden die Benutzerinnen und Benutzer, welche die Daten erfassen oder mutieren, laufend protokolliert. Das Protokoll ist während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufzubewahren.[^59]
+<sup>1</sup> Im RIPOL werden die Benutzerinnen und Benutzer, welche die Daten erfassen oder mutieren, laufend protokolliert. Das Protokoll ist während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufzubewahren.[^61]
 
-<sup>2</sup> Die Abfragen betreffend Personen und Geschädigte werden laufend protokolliert. Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^60]
+<sup>2</sup> Die Abfragen betreffend Personen und Geschädigte werden laufend protokolliert. Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^62]
 
 ###### Art. 16 Aufbewahrungsdauer
 
@@ -295,7 +295,7 @@ Für Personenausschreibungen gelten folgende Bestimmungen:
 - b. Die Daten über Fernhalte- und Zwangsmassnahmen gegen Ausländer nach Artikel 15 Absatz 1 Buchstabe d BPI werden bis zum Ablauf der Gültigkeit, jedoch längstens bis zum 100. Altersjahr, aufbewahrt.
 - c. Die Daten über Vermisstmeldungen werden bis zum Ablauf der Gültigkeit aufbewahrt, jedoch höchstens bis zum 100. Altersjahr.
 - d. Die Daten von Kindern, bei denen ein erhöhtes Risiko gegeben ist, dass sie entführt werden könnten oder von Personen, die eine solche Entführung begehen könnten, werden höchstens ein Jahr nach Eingabe aufbewahrt.
-- e.[^61] Die Daten über erwachsene urteilsfähige, schutzbedürftige Personen werden bis zum Ablauf der Gültigkeit aufbewahrt, jedoch höchstens bis zum 100. Altersjahr.
+- e.[^63] Die Daten über erwachsene urteilsfähige, schutzbedürftige Personen werden bis zum Ablauf der Gültigkeit aufbewahrt, jedoch höchstens bis zum 100. Altersjahr.
 
 <sup>3</sup>
 
@@ -589,11 +589,11 @@ Anhang 2
 
 I
 
-Die RIPOL-Verordnung vom 15. Oktober 2008[^62] wird aufgehoben.
+Die RIPOL-Verordnung vom 15. Oktober 2008[^64] wird aufgehoben.
 
 II
 
-…[^63]
+…[^65]
 
 [^1]: SR 361
 [^2]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
@@ -639,22 +639,24 @@ II
 [^42]: SR 510.411
 [^43]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
 [^44]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-[^45]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^45]: Aufgehoben durch Anhang Ziff. 2 der V vom 15. Sept. 2023, mit Wirkung seit 15. Okt. 2023 (AS 2023 552).
 [^46]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-[^47]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
-[^48]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^49]: SR 235.1
-[^50]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^51]: SR 361
-[^52]: Eingefügt durch Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^53]: SR 235.11
-[^54]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^55]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^56]: SR 235.11
-[^57]: SR 120.73
-[^58]: Fassung gemäss Anhang Ziff. 18 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^59]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^60]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^61]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
-[^62]: [AS 2008 5013; 2009 6937 Anhang 4 Ziff. II 15; 2011 1031 Anhang 3 Ziff. 4; 2014 3789 Ziff. I 4]
-[^63]: Die Änderung kann unter AS 2016 3931 konsultiert werden.
+[^47]: Fassung gemäss Anhang 4 Ziff. II 2 der V vom 30. Nov. 2018 über das Informationssystem Verkehr, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^48]: Aufgehoben durch Anhang Ziff. 2 der V vom 15. Sept. 2023, mit Wirkung seit 15. Okt. 2023 (AS 2023 552).
+[^49]: Eingefügt durch Art. 17 Ziff. 1 der Ordipro-Verordnung vom 22. März 2019, in Kraft seit 1. Mai 2019 (AS 2019 1089).
+[^50]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^51]: SR 235.1
+[^52]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^53]: SR 361
+[^54]: Eingefügt durch Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^55]: SR 235.11
+[^56]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^57]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^58]: SR 235.11
+[^59]: SR 120.73
+[^60]: Fassung gemäss Anhang Ziff. 18 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^61]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^62]: Fassung gemäss Anhang 2 Ziff. II 42 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^63]: Eingefügt durch Ziff. I der V vom 19. Okt. 2022, in Kraft seit 22. Nov. 2022 (AS 2022 649).
+[^64]: [AS 2008 5013; 2009 6937 Anhang 4 Ziff. II 15; 2011 1031 Anhang 3 Ziff. 4; 2014 3789 Ziff. I 4]
+[^65]: Die Änderung kann unter AS 2016 3931 konsultiert werden.
