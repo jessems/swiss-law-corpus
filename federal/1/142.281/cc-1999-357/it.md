@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE)"
 short: "OEAE"
 lang: "it"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20220901/it/xml/fedlex-data-admin-ch-eli-cc-1999-357-20220901-it-xml-3.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20231015/it/xml/fedlex-data-admin-ch-eli-cc-1999-357-20231015-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’esecuzione dell’allontanamento <br>e dell’espul
 
 (OEAE)
 
-dell’11 agosto 1999 (Stato 1° settembre 2022) (Stato 1° settembre 2022)
+dell’11 agosto 1999 (Stato 15 ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -618,48 +618,46 @@ Allegato 1
 
 Livelli d’accesso:
 
-- A: Consultazione in rete
-- B: Trattamento
+- A Consultazione in rete
+- B Trattamento
 - Vuoto: Nessun accesso
 
 Unità organizzative:
 
-- Air: Collaboratori esterni incaricati dalla SEM nel settore dell’organizzazione delle partenze
-- AVR: Collaboratori di organizzazioni non governative incaricate dalla SEM o da un Cantone per assumere i compiti nel settore dell’aiuto al ritorno
+- Air Collaboratori esterni incaricati dalla SEM nel settore dell’organizzazione delle partenze
+- AVR Collaboratori di organizzazioni non governative incaricate dalla SEM o da un Cantone per assumere i compiti nel settore dell’aiuto al ritorno
 - CGCF Guardie di frontiera incaricate del controllo delle partenze
 - CP Autorità cantonali di polizia incaricate dell’esecuzione del ritorno (anche presso gli aeroporti)
 - CVR Servizi cantonali di consulenza al ritorno
-- MEDI: Collaboratori esterni incaricati di valutare l’idoneità al trasporto e di eseguire l’accompagnamento medico
-- MIGRA: Uffici cantonali e comunali preposti alla migrazione - Ritorno
-- SEM: Segreteria di Stato della migrazione
-- – I: Pianificazione e risorse / Fornitori di prestazioni informatiche
-- – II: Collaboratore specialista della Divisione Ritorno (compreso swissREPAT)
-- – III: Collaboratore specialista in spese di partenza
-- – IV: Collaboratore specialista nei centri e negli alloggi della Confederazione
-- – V: Settore Scambio di dati e identificazione
-- – VI: Settore Acquisizione e gestione dei dati
-- – VII: Settore Analisi linguistiche
-- [tab]
+- MEDI Collaboratori esterni incaricati di valutare l’idoneità al trasporto e di eseguire l’accompagnamento medico
+- MIGRA Uffici cantonali e comunali preposti alla migrazione - Ritorno
+- SEM Segreteria di Stato della migrazione
+- – I Pianificazione e risorse / Fornitori di prestazioni informatiche
+- – II Collaboratore specialista della Divisione Ritorno (compreso swissREPAT)
+- – III Collaboratore specialista in spese di partenza
+- – IV Collaboratore specialista nei centri e negli alloggi della Confederazione
+- – V Settore Scambio di dati e identificazione
+- – VI Settore Acquisizione e gestione dei dati
+- – VII Settore Analisi linguistiche
 
-### Catalogo dei dati eRetour
+## Catalogo dei dati eRetour
 
 | Denominazione dei campi dati eRetour | SEM | Partner SEM |  |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  |  | MIGRA | CVR | CP | CGCF | Air | MEDI | AVR |  |  |  |  |  |  |
-|  | I | II | III | IV | V | VI | VII |  |  |  |  |  |  |  |
+|  | I | II | III | IV | V | VI | VII | MIGRA | CVR | CP | CGCF | Air | MEDI | AVR |
 | I. Dati di base |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Identità |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Pseudonimi | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Cognomi | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Nomi | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
-| N. SIMIC | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Numero SIMIC | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Numero d’incarto Asilo | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Collocazione dell’incarto Asilo | A | A | A | A | A | A | A | A | A |  |  | A |  |  |
 | Data di nascita | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Sesso | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Nazionalità attuale e alla nascita | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Lingua | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Tipi d’identità (principale / secondaria) | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
+| Tipi d’identità (principale / secondaria) | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Tipo di persona (principale / secondaria) oggetto della domanda | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Tipo di relazione | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Cantone d’attribuzione | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
@@ -695,9 +693,9 @@ Unità organizzative:
 | Misure di protezione dei minori | A | A | A | A |  |  |  | A |  | A |  |  |  |  |
 | Conteggio delle spese della carcerazione amministrativa | B | A | B | A |  |  |  | B |  | B |  |  |  |  |
 | 6. Altri dati di base |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Data della partenza dalla Svizzera | B | B | A | B | A | B | A | B | B | B | B | B |  | A |
-| Tipo di partenza (terrestre/aerea/marittima) | B | B | A | B | A | B | A | B | B | B | B | B |  | A |
-| Data di registrazione della partenza e collaboratore che ha registrato questo dato | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
+| Data della partenza dalla Svizzera | B | B | A | B | A | B | A | B | B | B | B | B | A | A |
+| Tipo di partenza (terrestre/aerea/marittima) | B | B | A | B | A | B | A | B | B | B | B | B | A | A |
+| Data di registrazione della partenza e collaboratore che ha registrato questo dato | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Età | A | A | A | A |  | A | A | A | A | A | A | A |  | A |
 | Minorenne | A | A | A | A |  | A | A | A | A | A | A | A |  | A |
 | Minorenne non accompagnato (sì/no) | B | B | A | A |  | A | A | B | B | A | A | A |  | B |
@@ -706,33 +704,33 @@ Unità organizzative:
 | Reato (sì / no) | B | B | A | B |  |  |  | B | A | A | A | A |  | A |
 | II. Trattamento delle domande |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Dati di base relativi alle domande |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Tipo di domanda eRetour | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
-| Numero della domanda eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Data e ora d’invio della domanda eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Data d’inizio della domanda eRetour | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
-| Data della fine della domanda eRetour | B | B | A | B | A | A | A | A | A | A | A | A |  | A |
-| Data e ora della modifica della domanda eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Autore della domanda | B | B | A | B | A | A | A | B | B | B | A | A |  | B |
-| Tipo di disbrigo della domanda | B | B | B | B | A | A | A | B | A | A | A | B |  | A |
-| Collaboratore incaricato della modifica della domanda | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Cronologia delle domande trattate | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Riattivazione della domanda | B | B | B | B | A | A | B | B | B | B | A | A |  |  |
-| Data della riattivazione della domanda | B | B | B | B | A | A | A | A | A | A | A | A |  | A |
+| Tipo di domanda eRetour | B | B | B | B | A | A | A | B | B | B | A | A | A | B |
+| Numero della domanda eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Data e ora d’invio della domanda eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Data d’inizio della domanda eRetour | B | B | B | B | A | A | A | B | B | B | A | A | A | B |
+| Data della fine della domanda eRetour | B | B | A | B | A | A | A | A | A | A | A | A | A | A |
+| Data e ora della modifica della domanda eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Autore della domanda | B | B | A | B | A | A | A | B | B | B | A | A | A | B |
+| Tipo di disbrigo della domanda | B | B | B | B | A | A | A | B | A | A | A | B | A | A |
+| Collaboratore incaricato della modifica della domanda | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Cronologia delle domande trattate | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Data della riattivazione della domanda | B | B | B | B | A | A | A | A | A | A | A | A | A | A |
+| Commento relativo alla domanda | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
 | 2. Dati di base specifici agli affari eRetour |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Tipo dell’affare eRetour | B | B | B | B | A | A | A | B | B | B | A | B |  | B |
-| Numero dell’affare eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Data e ora dell’invio dell’affare eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Data dell’inizio dell’affare eRetour | B | B | B | B | A | A | A | B | B | B | A | B |  | B |
-| Data della fine dell’affare eRetour | B | B | B | B | A | A | A | A | A | A | A | A |  | A |
-| Data e ora della modifica dell’affare eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Autore dell’affare | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
-| Tipo di disbrigo dell’affare | B | B | B | B | A | A | A | A | A | A | A | B |  | A |
-| Stato dell’affare | B | B | B | B | A | A | A | A | A | A | A | B |  | A |
-| Data e ora della modifica dello stato dell’affare e collaboratore competente | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Cronologia degli affari trattati | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
+| Tipo dell’affare eRetour | B | B | B | B | A | A | A | B | B | B | A | B | A | B |
+| Numero dell’affare eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Data e ora dell’invio dell’affare eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Data dell’inizio dell’affare eRetour | B | B | B | B | A | A | A | B | B | B | A | B | A | B |
+| Data della fine dell’affare eRetour | B | B | B | B | A | A | A | A | A | A | A | A | A | A |
+| Data e ora della modifica dell’affare eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Autore dell’affare | B | B | B | B | A | A | A | B | B | B | A | A | A | B |
+| Tipo di disbrigo dell’affare | B | B | B | B | A | A | A | A | A | A | A | B | A | A |
+| Stato dell’affare | B | B | B | B | A | A | A | A | A | A | A | B | A | A |
+| Data e ora della modifica dello stato dell’affare e collaboratore competente | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Commento relativo all’affare | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
+| Cronologia degli affari trattati | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | 3. Dati di base specifici alle attività eRetour |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Tipo di attività eRetour | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
-| Numero dell’attività eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Data e ora d’invio dell’attività eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Data d’inizio e fine dell’attività eRetour | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
 | Data e ora della modifica dell’attività eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
@@ -754,24 +752,24 @@ Unità organizzative:
 | Destinatari della comunicazione | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
 | Numero di allegati alla comunicazione | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
 | Visualizzazione con i dati personali specifici al classificatore eRetour | B | B | B | B |  |  |  |  |  |  |  |  |  |  |
-| Data della memorizzazione nell’incarto SIMIC | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
+| Data della memorizzazione nell’incarto SIMIC | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | 5. Dati specifici alla gestione dei documenti |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Nome del documento allegato | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
 | Formato del documento allegato | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Data e ora del caricamento del documento in eRetour e collaboratore competente | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Indicazioni sulle persone interessate dal documento allegato | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
-| Data e ora del salvataggio del documento nell’incarto SIMIC e collaboratore competente | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
+| Data e ora del salvataggio del documento nell’incarto SIMIC e collaboratore competente | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Data di richiamo della cancellazione del documento allegato in eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
 | Blocco della cancellazione del documento in eRetour | B | B | B | B |  |  |  |  |  |  |  |  |  |  |
 | Blocco del caricamento del documento nell’incarto SIMIC | B | B | B | B |  |  | B |  |  |  |  |  |  |  |
 | Blocco parziale della visualizzazione del documento in eRetour | B | B | B | B | B | B | B |  |  |  |  |  |  |  |
 | Visualizzazione dell’elenco dei documenti allegati per persona per domanda eRetour | B | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Visualizzazione dell’elenco dei documenti allegati per persona par affare eRetour | B | A | A | A | A | A | A | A | A | A | A | A |  | A |
+| Visualizzazione dell’elenco dei documenti allegati per persona par affare eRetour | B | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Visualizzazione dell’elenco dei documenti allegati per persona per attività eRetour | B | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Esportazione di un documento allegato | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
 | Cancellazione di un documento allegato | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
 | Caricamento di un documento nell’incarto SIMIC | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
-| Accesso selettivo ai sottoincarti Retour dell’incarto SIMIC | B | B | B | B | B | B | B | A | A | A | A | A |  |  |
+| Accesso selettivo ai sottoincarti Retour dell’incarto SIMIC | B | B | B | B | B | B | B | A | A | A | A | A | A | A |
 | Accesso libero a tutto l’incarto SIMIC | B | B | B | B | B | B | B |  |  |  |  |  |  |  |
 | III. Sostegno all’esecuzione del rinvio |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Dati di base specifici alle domande di sostegno (identificazione, ottenimento del documento, organizzazione della partenza) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -786,8 +784,8 @@ Unità organizzative:
 | Data della partenza dalla Svizzera | B | B | A | B | A | A | A | B | B | A | A | A |  | A |
 | Modalità di partenza dalla Svizzera | B | B | A | B | A | A | A | B | B | A | A | A |  | A |
 | Data della registrazione della partenza dalla Svizzera e collaboratore che ha registrato questo dato | B | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Elenco delle domande presentate per persona di contatto | A | A | A | A |  |  |  | A | A | A |  |  |  | AG |
-| 2. Dati relativi alla domanda di sostegno all’esecuzione del rinvio(identificazione e ottenimento dei documenti) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Elenco delle domande presentate per persona di contatto | A | A | A | A |  |  |  | A | A | A |  |  |  | A |
+| 2. Dati relativi alla domanda di sostegno all’esecuzione del rinvio (identificazione e ottenimento dei documenti) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Esistenza di procedure in vista della partenza o del rinvio | B | A |  | B |  |  |  | B | B | B |  |  |  | B |
 | Descrizione delle procedure svolte in vista della partenza o del rinvio | B | A |  | B |  |  |  | B | B | B |  |  |  | B |
 | Colloquio di partenza svolto (sì/no) | B | A |  | B |  |  |  | B | B | B |  |  |  | B |
@@ -818,7 +816,7 @@ Unità organizzative:
 | Indicazioni complementari sui genitori e nonni <br>(domicilio e numero di telefono) | B | B |  | B |  |  | A | B | B | B |  |  |  | B |
 | Coniuge o figli nello Stato d’origine o in uno Stato terzo | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
 | Identità del coniuge o dei figli (cognomi, nomi, data di nascita, luogo di nascita) nello Stato d’origine o in uno Stato terzo | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
-| Indicazioni complementari sul coniuge o sui figli (tipo i relazione, domicilio e numero di telefono) nello Stato di origine o nello Stato terzo | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
+| Indicazioni complementari sul coniuge o sui figli (tipo di relazione, domicilio e numero di telefono) nello Stato di origine o nello Stato terzo | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
 | Tipo di parente nello Stato d’origine o nello Stato terzo | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
 | Identità del parente (cognomi, nomi, data di nascita, luogo di nascita) nello Stato d’origine o nello Stato terzo | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
 | Indicazioni complementari sul parente (tipo di relazione, domicilio e numero di telefono) nello Stato d’origine o nello Stato terzo | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
@@ -836,6 +834,8 @@ Unità organizzative:
 | 5. Dati della pianificazione delle audizioni centralizzate |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Paese d’audizione previsto | B | B | A | A |  |  |  | A |  |  |  |  |  |  |
 | Periodo d’audizione previsto e fissato | B | B | A | A |  |  |  | A |  |  |  |  |  |  |
+| Caso prioritario (sì/no) | B | B | A | A |  |  |  | A |  |  |  |  |  |  |
+| Estratti Lingua disponibili (sì/no) | B | B |  | A |  |  |  | A |  |  |  |  |  |  |
 | Data della presa in considerazione di un’audizione centralizzata | B | B | A | A |  |  |  | A |  |  |  |  |  |  |
 | Data della convocazione all’audizione centralizzata | B | B | A | A |  |  |  | A |  | A |  |  |  |  |
 | Data e fascia oraria o ora dell’audizione centralizzata | B | B | A | A |  |  |  | A |  | A |  |  |  |  |
@@ -854,20 +854,21 @@ Unità organizzative:
 | IV. Organizzazione della partenza |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Dati di base specifici alle domande di organizzazione della partenza |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Data della domanda | B | B | A | B | A | A | A | B | B | B | A | B | A | B |
-| Persone interessate e coordinate | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
-| Interlocutore della polizia del Cantone richiedente e coordinate | B | B | A | B |  |  |  | B |  | B | B | A |  |  |
-| Interlocutore preso la SEM e coordinate | B | B | A | B |  | A | A | B | B | B | A | B |  |  |
+| Persone interessate e coordinate | B | B | A | B |  |  |  | B | B | B | A | A | A | B |
+| Interlocutore della polizia del Cantone richiedente e coordinate | B | B | A | B |  |  |  | B |  | B | B | A | A |  |
+| Interlocutore preso la SEM e coordinate | B | B | A | B |  | A | A | B | B | B | A | B | A |  |
 | 2. Dati relativi alla domanda di prenotazione del volo (volo di linea e volo speciale) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Tipo di partenza | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
-| Categoria di partenza | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
-| Aeroporto di destinazione | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Aeroporto di partenza indicato dal Cantone | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Periodo di partenza indicato dal Cantone | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Motivi per la data di partenza | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Fascia oraria di partenza indicata dal Cantone | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Motivi dell’orario | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Copia dei documenti allegati alla domanda | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Osservazioni generali sulla domanda di prenotazione | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
+| Tipo di partenza | B | B | A | B |  |  |  | B | B | B | A | A | A | B |
+| Categoria di partenza | B | B | A | B |  |  |  | B | B | B | A | A | A | B |
+| Aeroporto di destinazione | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Aeroporto di partenza indicato dal Cantone | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Periodo di partenza indicato dal Cantone | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Termine Dublino | B | B | A | B |  |  |  | B | B | B | A | B | A | B |
+| Motivi per la data di partenza | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Fascia oraria di partenza indicata dal Cantone | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Motivi dell’orario | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Copia dei documenti allegati alla domanda | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Osservazioni generali sulla domanda di prenotazione | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
 | 3. Dati tecnici relativi alle prenotazioni di volo (volo di linea e volo speciale) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Statuto del passeggero | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Motivo della partenza | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
@@ -876,19 +877,19 @@ Unità organizzative:
 | Aeroporto di partenza | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Compagnia aerea | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Numero del volo | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
+| Aeroporto e Paese di destinazione | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Ora e data di arrivo a destinazione | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
-| Aeroporto di transito | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
+| Aeroporto e Paese di transito | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Ora e data dell’arrivo all’aeroporto di transito | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Ora e data della partenza dall’aeroporto di transito | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Compagnia aerea per il transito | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Numero del volo di partenza dall’aeroporto di transito | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Data e ora della riservazione, della comunicazione e d’annullamento del volo | A | A | A | A |  |  |  | A | A | A | A | A | A | A |
 | Identificatore della persona che ha prenotato, comunicato o annullato il volo | A | A | A | A |  |  |  | A | A | A | A | A | A | A |
-| Data e ora della comunicazione della prenotazione del volo | A | A | A | A |  |  |  | A | A | A | A | A | A | A |
-| Identificatore della persona che ha comunicato la prenotazione del volo | A | A | A | A |  |  |  | A | A | A | A | A | A | A |
 | Data e ora della domanda d’annullamento della prenotazione del volo | A | A | A | A |  |  |  | A | A | A | A | A | A | A |
-| Identificatore della persona che ha annullato il voloi | A | A | A | A |  |  |  | A | A | A | A | A | A | A |
+| Identificatore della persona che ha annullato il volo | A | A | A | A |  |  |  | A | A | A | A | A | A | A |
 | Motivo dell’annullamento | B | B | A | B |  |  |  | B | B | B | A | A | B | B |
+| Cooperazione Frontex (sì/no) | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Prezzo e valuta del biglietto aereo | B | B | A |  |  |  |  | A | A |  |  | B |  | A |
 | Domanda di rimborso effettuata presso la compagnia | B | B | B |  |  |  |  |  |  |  |  | B |  | A |
 | Fatturazione delle spese al mandante | B | B | B |  |  |  |  | A | A |  |  | B |  | A |
@@ -900,8 +901,9 @@ Unità organizzative:
 | Compagnia aerea | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Numero del volo | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Data e ora della partenza fissata per il volo | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
+| Aeroporto e Paese di destinazione | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Ora e data dell’arrivo a destinazione | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
-| Aeroporto di transito | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
+| Aeroporto e Paese di transito | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Ora e data dell’arrivo all’aeroporto di transito | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Ora e data della partenza dall’aeroporto di transito | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Durata dell’impiego prevista | B | B | A |  |  |  |  | A |  | A |  | A | A |  |
@@ -920,43 +922,43 @@ Unità organizzative:
 | Luogo di nascita | B | B | A | B |  |  |  | B | B | B |  | B |  | B |
 | Domicilio nello Stato di destinazione (volo di linea) | B | B | A | B |  |  |  | B | B | B |  | B |  | B |
 | 6. Dati relativi alla sicurezza concernente la persona principale |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Volontà di lasciare la Svizzera (sì/no) | B | A | A | B |  |  |  | B | B | B |  |  |  | B |
-| Motivi del rifiuto di lasciare la Svizzera | B | A | A | B |  |  |  | B | B | B |  |  |  | B |
-| Volo rifiutato | B | A | A | B |  |  |  | B | B | B |  |  |  | B |
-| Tipo dei voli rifiutati | B | A | A | B |  |  |  | B | B | B |  |  |  | B |
-| Data dei voli rifiutati | B | A | A | B |  |  |  | B | B | B |  |  |  | B |
-| Complementi relativi alla sicurezza (sì/no) | B | A |  | B |  |  |  | B | B | B |  | A |  | B |
-| Indicazioni dettagliate relative alla sicurezza | B | A |  | B |  |  |  | B | B | B |  | A |  | B |
-| Complementi concernenti eventuali atti di delinquenza | B | A |  | B |  |  |  | B | B | B |  |  |  | B |
-| Indicazioni dettagliate relative a eventuali atti di delinquenza | B | A |  | B |  |  |  | B | B | B |  |  |  | B |
-| Copia dei documenti di polizia e delle sentenze | B | A |  | B |  |  |  | B | B | B |  |  |  | B |
-| Indirizzo del luogo di soggiorno attuale | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
-| Modalità di viaggio fino all’aeroporto | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
-| Esistenza di rischi in materia di sicurezza per sé stesso o per altri | B | A |  | B |  |  |  | B | B | B |  | A |  | B |
-| Dettagli dei rischi in materia di sicurezza indicati | B | A |  | B |  |  |  | B | B | B |  | A |  | B |
+| Volontà di lasciare la Svizzera (sì/no) | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Motivi del rifiuto di lasciare la Svizzera | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Volo rifiutato | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
+| Tipo dei voli rifiutati | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
+| Data dei voli rifiutati | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
+| Complementi relativi alla sicurezza (sì/no) | B | B |  | B |  |  |  | B | B | B |  | A |  | B |
+| Indicazioni dettagliate relative alla sicurezza | B | B |  | B |  |  |  | B | B | B |  | A |  | B |
+| Complementi concernenti eventuali atti di delinquenza | B | B |  | B |  |  |  | B | B | B |  | A |  | B |
+| Indicazioni dettagliate relative a eventuali atti di delinquenza | B | B |  | B |  |  |  | B | B | B |  | A |  | B |
+| Copia dei documenti di polizia e delle sentenze | B | B |  | B |  |  |  | B | B | B |  | A |  | B |
+| Indirizzo del luogo di soggiorno attuale | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Modalità di viaggio fino all’aeroporto | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Esistenza di rischi in materia di sicurezza per sé stesso o per altri | B | B |  | B |  |  |  | B | B | B |  | A | A | B |
+| Dettagli dei rischi in materia di sicurezza indicati | B | B |  | B |  |  |  | B | B | B |  | A | A | B |
 | 7. Esame relativo alla sicurezza concernente la persona principale (volo di linea e volo speciale) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Analisi dei rischi effettuata | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Data dell’analisi dei rischi | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Identificatore della persona che ha effettuato l’analisi dei rischi | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Risultato finale dell’analisi dei rischi | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Elenco delle ricerche effettuate | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Date delle ricerche | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Risultati delle ricerche effettuate | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Proposta di modifica del livello di rischio | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Convalida della modifica del livello di rischio | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Identificatore della persona che ha convalidato la modifica del livello di rischio | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Data d’informazione del mandatario | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Accettazione della modifica da parte del mandatario | B | B | A | A |  |  |  | B |  | B | A | A |  |  |
-| Accompagnamento necessario | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Tipo d’accompagnamento | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Numero di accompagnatori da prevedere | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Altre misure da prevedere | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
+| Analisi dei rischi effettuata | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Data dell’analisi dei rischi | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Identificatore della persona che ha effettuato l’analisi dei rischi | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Risultato finale dell’analisi dei rischi | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
+| Elenco delle ricerche effettuate | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Date delle ricerche | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Risultati delle ricerche effettuate | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Proposta di modifica del livello di rischio | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Convalida della modifica del livello di rischio | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Identificatore della persona che ha convalidato la modifica del livello di rischio | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Data d’informazione del mandatario | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Accettazione della modifica da parte del mandatario | B | B | A | A |  |  |  | B |  | B | A | B |  |  |
+| Accompagnamento necessario | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
+| Tipo d’accompagnamento | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
+| Numero di accompagnatori da prevedere | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
+| Altre misure da prevedere | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
 | 8. Dati medici concernenti la persona principale e i membri della sua famiglia |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Questioni relative allo stato di salute poste e esami medici necessari effettuati | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
-| Indicazioni concernenti problemi di salute | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
-| Copia dei rapporti medici trasmessi | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
-| Indicazioni concernenti misure e mezzi ausiliari necessari | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
-| Dettagli delle misure e dei mezzi ausiliari necessari | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
+| Questioni relative allo stato di salute poste e esami medici necessari effettuati | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
+| Indicazioni concernenti problemi di salute | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
+| Rapporti medici disponibili al momento della domanda (sì/no) | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Indicazioni concernenti misure e mezzi ausiliari necessari | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
+| Dettagli delle misure e dei mezzi ausiliari necessari | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | 9. Esame dei dati medici concernenti la persona principale e i membri della sua famiglia |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Valutazione dell’idoneità al trasporto necessaria | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
 | Numero del mandato di valutazione | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
@@ -978,17 +980,22 @@ Unità organizzative:
 | Identificatore della persona che ha trasmesso il mandato | B | A | A |  |  |  |  | A |  |  |  |  | A |  |
 | Documenti complementari necessari per la valutazione | B | B | A |  |  |  |  | A |  |  |  |  | B |  |
 | Data e ora della ricezione della valutazione | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Risultato della valutazione | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Idoneità a viaggiare in aereo (sì/no) | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Accompagnamento necessario | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Medicamenti attuali | B | A | A | A |  |  |  | A | A | A |  | A | B | A |
-| Aiuti necessari durante il volo | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Codificazione | B | A | A |  |  |  |  |  |  |  |  |  | B |  |
-| Pericoli per la propria persona (sì/no) | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Pericoli per gli altri (sì/no) | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Indicazioni, misure, misure di precauzione per l’organizzazione al suolo, presa in carico al momento della partenza | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Fattore costi | B | A | A |  |  |  |  |  |  |  |  |  | B |  |
+| Risultato e durata di validità della valutazione | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Caso medico (sì/no) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Idoneità a viaggiare in aereo (sì/no) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Accompagnamento necessario | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Medicamenti attuali | B | B | A | A |  |  |  | A | A | A |  | A | B | A |
+| Aiuti necessari durante il volo | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Codificazione | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
+| Pericoli per la propria persona (sì/no) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Pericoli per gli altri (sì/no) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Indicazioni, misure, misure di precauzione per l’organizzazione al suolo, presa in carico al momento della partenza | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Fattore costi | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
 | Identificatore della persona che ha trasmesso il risultato della valutazione | B | A | A | A |  |  |  | A | A | A | A |  | A | A |
+| Gravidanza (sì/no) | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
+| Data prevista di raggiungimento della 32<sup>a</sup> settimana di gravidanza | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
+| Controlling – caso selezionato (sì/no) | B | B | A |  |  |  |  |  |  |  |  |  |  |  |
+| Controlling dell’accompagnamento medico (sì/no) | B | B | A |  |  |  |  |  |  |  |  |  |  |  |
 | Conteggio delle spese per la valutazione dell’idoneità al trasporto | B | B | B |  |  |  |  |  |  |  |  |  | B |  |
 | 10. Dati complementari sui documenti d’identità |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Tipo di documento | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
@@ -1009,17 +1016,17 @@ Unità organizzative:
 | Importo dell’indennità di viaggio Cantone in franchi | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Data e ora della concessione | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Convalida del versamento da effettuare | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
-| Indennità di partenza (ai sensi dell’art. 59abis OAsi 2) | B | B | A | A |  |  |  | B | A | B | A | A |  | A |
+| Indennità di partenza (ai sensi dell’art. 59*a*<sup>bis</sup> OAsi 2) | B | B | A | A |  |  |  | B | A | B | A | A |  | A |
 | Importo dell’indennità di partenza in franchi | B | B | A | A |  |  |  | B | A | B | A | A |  | A |
 | Data e ora della concessione | B | A | A | A |  |  |  | A | A | A | A | A |  | A |
 | Convalida del versamento da effettuare | B | B | A | A |  |  |  | A | A | A | A | A |  | A |
 | Aiuto al ritorno Confederazione | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
-| * Importo dell’aiuto al ritorno Confederazione in franchi | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
-| * Data e ora della concessione | B | A | A | A |  |  |  | A | A | A | A | A |  | A |
-| * Convalida del versamento da effettuare | B | B | A | B |  |  |  | A | A | A | A | A |  | A |
+| Importo dell’aiuto al ritorno Confederazione in franchi | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
+| Data e ora della concessione | B | A | A | A |  |  |  | A | A | A | A | A |  | A |
+| Convalida del versamento da effettuare | B | B | A | B |  |  |  | A | A | A | A | A |  | A |
 | Aiuto al ritorno Cantone | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
 | Importo dell’aiuto al ritorno Cantone in franchi | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
-| Data e ora della concessione | B | A | A | B |  |  |  | B | B | B | A | A |  | B |
+| Data e ora della concessione | B | A | A | B |  |  |  | B | B | A | A | A |  | B |
 | Convalida del versamento da effettuare | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
 | Importo totale da versare da parte di swissREPAT in franchi | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Valuta dei versamenti da effettuare (CHF/USD/EUR) | B | B | A | B |  |  |  | B | B | B | A | B |  | B |
@@ -1029,38 +1036,43 @@ Unità organizzative:
 | Firme elettroniche dei versamenti effettuati | B | B | A | B |  |  |  | A | A | B | B | B |  | A |
 | Copia delle ricevute per tipo di aiuto versato | B | B | B | B |  |  |  | B | B | B | B | B |  | B |
 | 13. Dati relativi agli accompagnamenti |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Data degli accompagnamenti previsti | B | B | A |  |  |  |  | B | B | A | A | A |  | B |
-| Data degli accompagnamenti effettuati | B | B | A |  |  |  |  | B | A | B | B | B | B | B |
-| Itinerario degli accompagnamenti (aeroporto di partenza, transito, destinazione, ritorno) | B | B | A |  |  |  |  | A | A | A |  | A | A | A |
-| Tipo d’accompagnamento | B | B | A |  |  |  |  | B | B | B |  | A | B | B |
-| Durata degli accompagnamenti | B | B | A |  |  |  |  | B | B | B |  |  | B | B |
-| Identità degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  |  | B | B |
-| Funzione degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  |  | B | B |
-| Elenco degli accompagnamenti previsti per data, tipo, luogo | B | B | B |  |  |  |  | B | B | B | A | A | B | B |
+| Data degli accompagnamenti previsti | B | B | A |  |  |  |  | B | B | B | A | A | A | B |
+| Data degli accompagnamenti effettuati | B | B | A |  |  |  |  | B | B | B | B | B | B | B |
+| Itinerario degli accompagnamenti (aeroporto di partenza, transito, destinazione, ritorno) | B | B | A |  |  |  |  | A | A | A |  | B | A | A |
+| Tipo d’accompagnamento | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Durata degli accompagnamenti | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Cognome e nome degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Data di nascita, sesso e nazionalità degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Numero telefonico di picchetto degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Indirizzo e-mail degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Tipo di documento di viaggio degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Numero del documento, Paese di rilascio, data di scadenza | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Funzione e unità organizzativa degli accompagnatori | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Elenco degli accompagnamenti previsti per data, tipo, luogo | B | B | B |  |  |  |  | B | B | B | A | B | B | B |
 | Elenco degli accompagnamenti effettuati per data, tipo, luogo | B | B | B |  |  |  |  | B | B | B |  | B | B | B |
 | Elenco degli impieghi previsti per accompagnatore e per tipo | B | B | B |  |  |  |  | B | B | B |  | B | B | B |
 | Elenco degli impieghi effettuati per accompagnatore e per tipo | B | B | B |  |  |  |  | B | B | B |  | B | B | B |
 | Computo delle spese d’accompagnamento | B | B | B |  |  |  |  | B | B | B |  | B | B | B |
 | V. Consulenza e concessione dell’aiuto al ritorno |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Dati di base specifici alla consulenza per il ritorno |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ambito giuridico | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Cantone incaricato della domanda | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Autorità che ha fornito la consulenza | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Interlocutore presso la SEM e presso il Cantone in cui è presentata la domanda | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Data della domanda d’asilo | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Identità del beneficiario (cognomi, nomi, data de nascita, sesso) | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Nazionalità del beneficiario | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Numero di beneficiari | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Status dei beneficiari al momento della consulenza | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Data del termine per la partenza | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Data del primo colloquio | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Numero di colloqui effettuati | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Informazioni generali sui beneficiari | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Natura dell’aiuto al ritorno concesso | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Data della partenza prevista | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Data della partenza effettiva | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Statuto attuale dei beneficiari | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Elenco dettagliato dei casi in cui è stata fornita consulenza, per un dato periodo, per statuto | B | B |  |  |  |  |  |  | B |  |  |  |  | B |
+| Ambito giuridico | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Cantone incaricato della domanda | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Autorità che ha fornito la consulenza | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Interlocutore presso la SEM e presso il Cantone in cui è presentata la domanda | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Data della domanda d’asilo | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Identità del beneficiario (cognomi, nomi, data de nascita, sesso) | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Nazionalità del beneficiario | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Numero di beneficiari | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Status dei beneficiari al momento della consulenza | B | B |  | AB |  |  |  | B | B |  |  |  |  | B |
+| Data del termine per la partenza | B | B |  | AB |  |  |  | B | B |  |  |  |  | B |
+| Data del primo colloquio | B | B |  | AB |  |  |  | B | B |  |  |  |  | B |
+| Numero di colloqui effettuati | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Informazioni generali sui beneficiari | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Natura dell’aiuto al ritorno concesso | B | B |  | BA |  |  |  | B | B |  |  |  |  | B |
+| Data della partenza prevista | B | B |  | BA |  |  |  | B | B |  |  |  |  | B |
+| Data della partenza effettiva | B | B |  | BA |  |  |  | B | B |  |  |  |  | B |
+| Statuto attuale dei beneficiari | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Elenco dettagliato dei casi in cui è stata fornita consulenza, per un dato periodo, per statuto | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | 2. Dati de base specifici a una domanda di aiuto al ritorno |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Data della domanda | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
 | Ambito giuridico | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
@@ -1075,10 +1087,13 @@ Unità organizzative:
 | Indicazioni relative ai beneficiari minorenni inclusi | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Genere di domanda di aiuto al ritorno eRetour | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Codice della domanda di aiuto al ritorno SIMIC | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
-| Cronologia delle domande trattate | B | A | A | A |  |  |  | A | A |  |  |  |  | A |
+| Aiuto al ritorno già percepito (sì/no) | B | ~~A~~B | A | B |  |  |  | A | A |  |  |  |  | A |
+| Protezione disponibile (sì/no) | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Data di riattivazione della domanda | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
 | 3. Dati specifici alla domanda di aiuto al ritorno individuale |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Paese di destinazione | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
+| Indirizzo nel Paese di destinazione | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
+| Regione dell’indirizzo nel Paese di destinazione | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Tipo di partenza previsto (terrestre / aerea / marittima) | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Data o periodo della partenza previsto | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Compagnia aerea prevista | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
@@ -1086,12 +1101,13 @@ Unità organizzative:
 | Appartenenza a una categoria di beneficiari verificata | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Disposizioni necessarie adottate in vista della partenza | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Domanda d’asilo in sospeso o oggetto di ricorso: ritiro firmato | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
-| Rifugiati riconosciuti: rinuncia firmata | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Status di rifugiato: rinuncia firmata | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Protezione provvisoria: rinuncia firmata | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Data del ritiro della domanda d’asilo | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Luogo del ritiro della domanda d’asilo | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Copia della dichiarazione di ritiro | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
-| Data della rinuncia allo status di rifugiato | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
-| Luogo della rinuncia allo status di rifugiato | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Data della rinuncia allo status di rifugiato o alla protezione provvisoria | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Luogo della rinuncia allo status di rifugiato o alla protezione provvisoria | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Copia della dichiarazione di rinuncia | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | 5. Controllo delle limitazioni |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Nessun crimine grave o delitti ripetuti (sì/no) | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
@@ -1099,11 +1115,11 @@ Unità organizzative:
 | Mancanza di mezzi finanziari sufficienti o di valori patrimoniali importanti (sì/no) | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | 6. Tipo e importo degli aiuti richiesti, concessi e versati |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Importo dell’aiuto finanziario richiesto dal Cantone | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
-| Importo dell’aiuto finanziario accordato dalla SEM | B | B | A | A |  |  |  | A | A |  |  |  |  | A |
+| Importo dell’aiuto finanziario accordato dalla SEM | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
 | Importo dell’aiuto complementare materiale richiesto dal Cantone | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
-| Importo dell’aiuto complementare materiale concesso dalla SEM | B | B | A | A |  |  |  | A | A |  |  |  |  | A |
-| Importo dell’aiuto di natura medica richiesto dal Cantone | B | B | A | A |  |  |  | B | B |  |  |  |  | B |
-| Importo dell’aiuto di natura medica concesso dalla SEM | B | B | A | A |  |  |  | A | A |  |  |  |  | A |
+| Importo dell’aiuto complementare materiale concesso dalla SEM | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
+| Importo dell’aiuto di natura medica richiesto dal Cantone | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
+| Importo dell’aiuto di natura medica concesso dalla SEM | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
 | Importo totale dell’aiuto richiesto | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Importo totale dell’aiuto concesso dalla SEM | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
 | Commenti relativi alla domanda | B | B | A | B |  |  |  | B | B |  |  | A |  | B |
@@ -1111,14 +1127,15 @@ Unità organizzative:
 | Importo totale che deve versare swissREPAT | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
 | Importo totale da versare all’estero | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
 | Convalida 1 degli importi da versare | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
-| Data e ora della convalida 1 | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Convalida 2 degli importi da versare | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Data e ora della convalida 2 | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Data del mandato SEM di versamento all’estero | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Autorità incaricata dei versamenti all’estero | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Valuta dei versamenti da effettuare all’estero (CHF/USD/EUR) | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Date dei versamenti effettuati all’estero | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Data di chiusura del progetto | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
+| Data e ora della convalida 1 | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Convalida 2 degli importi da versare | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Data e ora della convalida 2 | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Data del mandato SEM di versamento all’estero | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Autorità incaricata dei versamenti all’estero | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Valuta dei versamenti da effettuare all’estero (CHF/USD/EUR) | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Numero IBAN del conto del beneficiario | B | B | B | B |  |  |  | B | B |  |  |  |  | B |
+| Date dei versamenti effettuati all’estero | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Data di chiusura del progetto | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
 | 7. Dati specifici del progetto previsto |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Identità del beneficiario del progetto | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Paese di destinazione | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
@@ -1147,12 +1164,12 @@ Unità organizzative:
 | Osservazioni e informazioni complementari relative al progetto | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Allegati al progetto | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | 8. Dati tecnici relativi al rimborso di un aiuto al ritorno riscosso |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Data della scadenza del rimborso dell’aiuto al ritorno riscosso | B | A | A | A |  |  |  | A | A |  |  |  |  | A |
-| Data del ritorno in Svizzera | B | B |  | B |  |  |  |  |  |  |  |  |  |  |
-| Indirizzo del beneficiario in Svizzera | B | B |  | B |  |  |  |  |  |  |  |  |  |  |
-| Data della domanda di rimborso | B | B |  | A |  |  |  |  |  |  |  |  |  |  |
-| Modalità di rimborso definite | B | B |  | A |  |  |  |  |  |  |  |  |  |  |
-| Data della fine del rimborso | B | B |  | A |  |  |  |  |  |  |  |  |  |  |
+| Data della scadenza del rimborso dell’aiuto al ritorno riscosso | B | B | B | A |  |  |  | A | A |  |  |  |  | A |
+| Data del ritorno in Svizzera | B | B | B | B |  |  |  | A | A |  |  |  |  | A |
+| Indirizzo del beneficiario in Svizzera | B | B | B | B |  |  |  |  |  |  |  |  |  |  |
+| Data della domanda di rimborso | B | B | B | A |  |  |  |  |  |  |  |  |  |  |
+| Modalità di rimborso definite | B | B | B | A |  |  |  |  |  |  |  |  |  |  |
+| Data della fine del rimborso | B | B | B | A |  |  |  |  |  |  |  |  |  |  |
 | 9. Dati di riferimento |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Dati di riferimento | B | B | A | A |  |  |  |  |  |  |  |  |  |  |
 
@@ -1199,7 +1216,7 @@ Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 - c. Convenzione del 22 settembre 2011[^126] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
 - d. Accordo del 17 dicembre 2004[^127] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 - e. Accordo del 28 aprile 2005[^128] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- f. Protocollo del 28 febbraio 2008[^129] tra la Confederazion (Stato 1° settembre 2022) e Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- f. Protocollo del 28 febbraio 2008[^129] tra la Confederazion (Stato 15 ottobre 2023) e Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 [^1]: RS 142.20
 [^2]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.

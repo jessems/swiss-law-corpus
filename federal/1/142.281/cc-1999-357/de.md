@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL)"
 short: "VVWAL"
 lang: "de"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20220901/de/xml/fedlex-data-admin-ch-eli-cc-1999-357-20220901-de-xml-3.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20231015/de/xml/fedlex-data-admin-ch-eli-cc-1999-357-20231015-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Vollzug der Weg- und Ausweisung sowie <br>der Landesverw
 
 (VVWAL)<sup>[^2]</sup>
 
-vom 11. August 1999 (Stand am 1. September 2022)
+vom 11. August 1999 (Stand am 15. Oktober 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -659,8 +659,8 @@ Organisationseinheiten:
 | Geschlecht | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Aktuelle Staatsangehörigkeit und bei der Geburt | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Sprache | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Identitätsart (Hauptidentität/Nebenidentität) | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Personenart (Hauptperson/Nebenperson), die Gegenstand des Gesuchs ist | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Identitätsart (Hauptidentität/Nebenidentität) | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Personenart (Hauptperson/Nebenperson) Gesuchsteller/in | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Beziehungsart | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Zuweisungskanton | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
 | Datum des Asylgesuchs | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
@@ -675,7 +675,7 @@ Organisationseinheiten:
 | Art und Klassifizierung des Ausweises | B | B | A | B | A | A | A | B | B | A | A | A |  | A |
 | Nummer | B | B | A | B | A | A | A | B | B | A | A | A |  | A |
 | Ausstellende Behörde, Ort und Land | B | B | A | B | A | A | A | B | B | A | A | A |  | A |
-| Austellungsdatum / Dauer der Gültigkeit | B | B | A | B | A | A | A | B | B | A | A | A |  | A |
+| Ausstellungsdatum/Dauer der Gültigkeit | B | B | A | B | A | A | A | B | B | A | A | A |  | A |
 | Standort des Ausweises | B | B | A | B | A | A | A | B | B | B | B | B |  | B |
 | 4. Daten im Zusammenhang mit dem Bestehen einer Ausschaffung oder Landesverweisung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Bestehen einer Ausschaffung oder Landesverweisung | B | B | A | B | A | A | A | B | A | A | A | A |  | A |
@@ -695,9 +695,9 @@ Organisationseinheiten:
 | Kindesschutzmassnahmen | A | A | A | A |  |  |  | A |  | A |  |  |  |  |
 | Abrechnung Kosten der Administrativhaft | B | A | B | A |  |  |  | B |  | B |  |  |  |  |
 | 6. Weitere Stammdaten |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Datum der Ausreise aus der Schweiz | B | B | A | B | A | B | A | B | B | B | B | B |  | A |
-| Art der Ausreise (Landweg/Luftweg/Seeweg) | B | B | A | B | A | B | A | B | B | B | B | B |  | A |
-| Datum der Erfassung der Ausreise aus der Schweiz und Mitarbeiter/in, die/der diese Daten erfasst hat | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
+| Datum der Ausreise aus der Schweiz | B | B | A | B | A | B | A | B | B | B | B | B | A | A |
+| Art der Ausreise (Landweg/Luftweg/Seeweg) | B | B | A | B | A | B | A | B | B | B | B | B | A | A |
+| Datum der Erfassung der Ausreise aus der Schweiz und Mitarbeiter/in, die/der diese Daten erfasst hat | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Alter | A | A | A | A |  | A | A | A | A | A | A | A |  | A |
 | Minderjährige/r | A | A | A | A |  | A | A | A | A | A | A | A |  | A |
 | Unbegleitete/r Minderjährige/r (ja/nein) | B | B | A | A |  | A | A | B | B | A | A | A |  | B |
@@ -706,29 +706,31 @@ Organisationseinheiten:
 | Straftat (ja/nein) | B | B | A | B |  |  |  | B | A | A | A | A |  | A |
 | II. Bearbeitung der Gesuche |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Stammdaten zu Gesuchen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Art des Gesuchs in eRetour | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
-| Nummer des Gesuchs in eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Datum und Uhrzeit der Übermittlung des Gesuchs eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Datum Beginn des Gesuchs eRetour | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
-| Datum Ende des Gesuchs eRetour | B | B | A | B | A | A | A | A | A | A | A | A |  | A |
-| Datum und Uhrzeit der Änderung des Gesuchs eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Gesuch durch | B | B | A | B | A | A | A | B | B | B | A | A |  | B |
-| Art der Erledigung des Gesuchs | B | B | B | B | A | A | A | B | A | A | A | B |  | A |
-| Mitarbeiter/in, die/der mit der Änderung des Gesuchs betraut ist | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Verlauf der bearbeiteten Gesuche | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Datum der Reaktivierung des Gesuchs | B | B | B | B | A | A | A | A | A | A | A | A |  | A |
+| Art des Gesuchs in eRetour | B | B | B | B | A | A | A | B | B | B | A | A | A | B |
+| Nummer des Gesuchs in eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Datum und Uhrzeit der Übermittlung des Gesuchs eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Datum Beginn des Gesuchs eRetour | B | B | B | B | A | A | A | B | B | B | A | A | A | B |
+| Datum Ende des Gesuchs eRetour | B | B | A | B | A | A | A | A | A | A | A | A | A | A |
+| Datum und Uhrzeit der Änderung des Gesuchs eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Gesuch durch | B | B | A | B | A | A | A | B | B | B | A | A | A | B |
+| Art der Erledigung des Gesuchs | B | B | B | B | A | A | A | B | A | A | A | B | A | A |
+| Mitarbeiter/in, die/der mit der Änderung des Gesuchs betraut ist | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Verlauf der bearbeiteten Gesuche | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Datum der Reaktivierung des Gesuchs | B | B | B | B | A | A | A | A | A | A | A | A | A | A |
+| Vermerk zum Gesuch | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
 | 2. Stammdaten der eRetour-Geschäfte |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Geschäftsart eRetour | B | B | B | B | A | A | A | B | B | B | A | B |  | B |
-| Geschäftsnummer eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Datum und Uhrzeit der Übermittlung des Geschäfts eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Datum Beginn des Geschäfts eRetour | B | B | B | B | A | A | A | B | B | B | A | B |  | B |
-| Datum Ende des Geschäfts eRetour | B | B | B | B | A | A | A | A | A | A | A | A |  | A |
-| Datum und Uhrzeit der Änderung des Geschäfts eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Geschäft erfasst durch | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
-| Art der Geschäftserledigung | B | B | B | B | A | A | A | A | A | A | A | B |  | A |
-| Geschäftsstatus | B | B | B | B | A | A | A | A | A | A | A | B |  | A |
-| Datum und Uhrzeit der Änderung des Geschäftsstatus sowie zuständige/r Mitarbeiter/in | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Verlauf der bearbeiteten Geschäfte | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
+| Geschäftsart eRetour | B | B | B | B | A | A | A | B | B | B | A | B | A | B |
+| Geschäftsnummer eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Datum und Uhrzeit der Übermittlung des Geschäfts eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Datum Beginn des Geschäfts eRetour | B | B | B | B | A | A | A | B | B | B | A | B | A | B |
+| Datum Ende des Geschäfts eRetour | B | B | B | B | A | A | A | A | A | A | A | A | A | A |
+| Datum und Uhrzeit der Änderung des Geschäfts eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Geschäft erfasst durch | B | B | B | B | A | A | A | B | B | B | A | A | A | B |
+| Art der Geschäftserledigung | B | B | B | B | A | A | A | A | A | A | A | B | A | A |
+| Geschäftsstatus | B | B | B | B | A | A | A | A | A | A | A | B | A | A |
+| Datum und Uhrzeit der Änderung des Geschäftsstatus sowie zuständige/r Mitarbeiter/in | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
+| Vermerk zum Geschäft | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
+| Verlauf der bearbeiteten Geschäfte | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | 3. Stammdaten zu Aktivitäten eRetour |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Aktivitätsart eRetour | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
 | Datum und Uhrzeit der Übermittlung der Aktivität eRetour | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
@@ -758,18 +760,18 @@ Organisationseinheiten:
 | Format des beigefügten Dokuments | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Datum und Uhrzeit des Ladens des Dokuments in eRetour und zuständige/r Mitarbeiter/in | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Angaben zu den vom beigefügten Dokument betroffenen Personen | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
-| Datum und Uhrzeit der Speicherung des Dokuments im ZEMIS-Dossier und zuständige/r Mitarbeiter/in | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
+| Datum und Uhrzeit der Speicherung des Dokuments im ZEMIS-Dossier und zuständige/r Mitarbeiter/in | A | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Erinnerungsdatum der Löschung des beigefügten Dokuments in eRetour | A | A | A | A | A | A | A | A | A | A | A | A |  | A |
 | Sperrung der Löschung des Dokuments in eRetour | B | B | B | B |  |  |  |  |  |  |  |  |  |  |
 | Sperrung des Ladens des Dokuments im ZEMIS-Dossier | B | B | B | B |  |  | B |  |  |  |  |  |  |  |
 | Teilweise Sperrung der Anzeige des Dokuments in eRetour | B | B | B | B | B | B | B |  |  |  |  |  |  |  |
-| Anzeige der Liste der beigefügten Dokumente pro Person <br>und eRetour-Abfrage | B | A | A | A | A | A | A | A | A | A | A | A |  | A |
-| Anzeige der Liste der beigefügten Dokumente pro Person <br>und eRetour-Geschäft | B | A | A | A | A | A | A | A | A | A | A | A |  | A |
+| Anzeige der Liste der beigefügten Dokumente pro Person <br>und eRetour-Gesuch | B | A | A | A | A | A | A | A | A | A | A | A |  | A |
+| Anzeige der Liste der beigefügten Dokumente pro Person <br>und eRetour-Geschäft | B | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Anzeige der Liste der beigefügten Dokumente pro Person <br>und eRetour-Aktivität | B | A | A | A | A | A | A | A | A | A | A | A | A | A |
 | Export eines beigefügten Dokuments | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
 | Löschung eines beigefügten Dokuments | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
 | Laden eines Dokuments in das ZEMIS-Dossier | B | B | B | B | B | B | B | B | B | B | B | B | B | B |
-| Selektiver Zugriff auf das Unterdossier Rückkehr im ZEMIS-Dossier | B | B | B | B | B | B | B | A | A | A | A | A |  | A |
+| Selektiver Zugriff auf das Unterdossier Rückkehr im ZEMIS-Dossier | B | B | B | B | B | B | B | A | A | A | A | A | A | A |
 | Freier Zugriff auf alle ZEMIS-Dossiers | B | B | B | B | B | B | B |  |  |  |  |  |  |  |
 | III. Rückkehrunterstützung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Stammdaten zu Gesuchen um Rückkehrunterstützung (Identifikation, Papierbeschaffung, Organisation der Ausreise) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -816,7 +818,7 @@ Organisationseinheiten:
 | Ergänzende Angaben zu den Eltern und Grosseltern (Wohnsitz und Telefonnummer) | B | B |  | B |  |  | A | B | B | B |  |  |  | B |
 | Ehegatte oder Kinder im Herkunftsstaat oder in einem Drittstaat | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
 | Personalien des Ehegatten oder der Kinder (Namen, Vornamen, Geburtsdatum, Geburtsort) im Herkunftsstaat oder in einem Drittstaat | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
-| Ergänzende Angaben zum Ehegatten oder den Kindern (Art der Beziehung, Wohnsitz und Telefonnummer) im Herkunftsstaat oder in einem Drittstaat | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
+| Ergänzende Angaben zum Ehegatten oder zu den Kindern (Art der Beziehung, Wohnsitz und Telefonnummer) im Herkunftsstaat oder in einem Drittstaat | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
 | Verwandtschaftsverhältnis im Herkunftsstaat oder in einem Drittstaat | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
 | Personalien der/des Verwandten (Namen, Vornamen, Geburtsdatum, Geburtsort) im Herkunftsstaat oder in einem Drittstaat | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
 | Ergänzende Angaben zur/zum Verwandten (Art der Beziehung, Wohnsitz und Telefonnummer) im Herkunftsstaat oder in einem Drittstaat | B | B |  | B |  |  | A | B | B |  |  |  |  | B |
@@ -834,6 +836,8 @@ Organisationseinheiten:
 | 5. Daten zur Planung der zentralen Befragungen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Vorgesehenes Land der Befragung | B | B | A | A |  |  |  | A |  |  |  |  |  |  |
 | Vorgesehener und festgesetzter Zeitraum für die zentrale Befragung | B | B | A | A |  |  |  | A |  |  |  |  |  |  |
+| Prioritätsfall (ja/nein) | B | B | A | A |  |  |  | A |  |  |  |  |  |  |
+| LINGUA-Auszüge vorhanden (ja/nein) | B | B |  | A |  |  |  | A |  |  |  |  |  |  |
 | Datum der Berücksichtigung für eine zentrale Befragung | B | B | A | A |  |  |  | A |  |  |  |  |  |  |
 | Datum der Vorladung zur zentralen Befragung | B | B | A | A |  |  |  | A |  | A |  |  |  |  |
 | Datum und Zeitfenster oder Uhrzeit der zentralen Befragung | B | B | A | A |  |  |  | A |  | A |  |  |  |  |
@@ -852,39 +856,42 @@ Organisationseinheiten:
 | IV. Organisation der Ausreise |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Stammdaten zu Gesuchen um Organisation der Ausreise |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Gesuchsdatum | B | B | A | B | A | A | A | B | B | B | A | B | A | B |
-| Betroffene Personen und Kontaktdaten | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
-| Ansprechperson der Polizei des ersuchenden Kantons und Kontaktdaten | B | B | A | B |  |  |  | B |  | B | B | A |  |  |
-| Ansprechperson beim SEM und Kontaktdaten | B | B | A | B |  | A | A | B | B | B | A | B |  |  |
+| Betroffene Personen und Kontaktdaten | B | B | A | B |  |  |  | B | B | B | A | A | A | B |
+| Ansprechperson der Polizei des ersuchenden Kantons und Kontaktdaten | B | B | A | B |  |  |  | B |  | B | B | A | A |  |
+| Ansprechperson beim SEM und Kontaktdaten | B | B | A | B |  | A | A | B | B | B | A | B | A |  |
 | 2. Daten zur Flugreservationsanfrage (Linienflug und Sonderflug) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Art der Ausreise | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
-| Kategorie der Ausreise | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
-| Zielflughafen | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Vom Kanton angegebener Abgangsflughafen | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Vom Kanton angegebener Ausreisezeitraum | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Gründe für das Ausreisedatum | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Vom Kanton angegebener Ausreisezeitraum | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Gründe für den Zeitraum | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Kopie der dem Gesuch beigefügten Dokumente | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
-| Allgemeine Bemerkungen zur Buchungsanfrage | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
+| Art der Ausreise | B | B | A | B |  |  |  | B | B | B | A | A | A | B |
+| Kategorie der Ausreise | B | B | A | B |  |  |  | B | B | B | A | A | A | B |
+| Zielflughafen | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Vom Kanton angegebener Abgangsflughafen | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Vom Kanton angegebener Ausreisezeitraum | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Dublin-Frist | B | B | A | B |  |  |  | B | B | B | A | B | A | B |
+| Gründe für das Ausreisedatum | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Vom Kanton angegebener Ausreisezeitraum | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Gründe für den Zeitraum | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Kopie der dem Gesuch beigefügten Dokumente | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Allgemeine Bemerkungen zur Buchungsanfrage | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
 | 3. Technische Daten zu Flugbuchungen (Linienflug und Sonderflug) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Passagierstatus | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Grund für die Ausreise | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Datum der Ausreise | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Uhrzeit der Ausreise | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
-| Abgangsflughafen | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
+| Abflugort | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Fluggesellschaft | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Flugnummer | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
+| Zielflughafen und Land | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Uhrzeit und Datum der Ankunft am Zielort | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
-| Transitflughafen | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
+| Transitflughafen und Land | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Uhrzeit und Datum der Ankunft am Transitflughafen | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Uhrzeit und Datum des Abflugs vom Transitflughafen | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Fluggesellschaft für den Transit | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Flugnummer des Abflugs vom Transitflughafen | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
-| Datum und Uhrzeit der Buchung, Mitteilung und Annullierung eines Fluges | A | A | A | A |  |  |  | A | A | A | A | A | A | A |
+| Datum und Uhrzeit der Buchung, Mitteilung und Annullierung eines Flugs | A | A | A | A |  |  |  | A | A | A | A | A | A | A |
 | Benutzername der Person, die die Flüge gebucht, mitgeteilt oder annulliert hat | A | A | A | A |  |  |  | A | A | A | A | A | A | A |
 | Datum und Uhrzeit des Ersuchens um Annullierung der Flugbuchungen | A | A | A | A |  |  |  | A | A | A | A | A | A | A |
 | Benutzername der Person, die um Annullierung der Flugbuchungen ersucht hat | A | A | A | A |  |  |  | A | A | A | A | A | A | A |
 | Grund für die Annullierung | B | B | A | B |  |  |  | B | B | B | A | A | B | B |
+| Frontex-Zusammenarbeit (ja/nein) | B | B | A | A |  |  |  | A | A | A | A | B | A | A |
 | Preis und Währung des Flugtickets | B | B | A |  |  |  |  | A | A |  |  | B |  | A |
 | Erfolgter Rückerstattungsantrag bei der Fluggesellschaft | B | B | B |  |  |  |  |  |  |  |  | B |  | A |
 | Fakturierung der Kosten an den Auftragnehmer | B | B | B |  |  |  |  | A | A |  |  | B |  | A |
@@ -892,12 +899,13 @@ Organisationseinheiten:
 | 4. Daten zur Planung der Sonderflüge |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Vorgesehener Zielflughafen | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Vorgesehener Flugzeitraum | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
-| Abgangsflughafen | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
+| Abflugort | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Fluggesellschaft | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Flugnummer | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Datum und Uhrzeit des Abflugs | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
+| Zielflughafen und Land | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Zeitpunkt und Datum der Ankunft am Zielort | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
-| Transitflughafen | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
+| Transitflughafen und Land | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Zeitpunkt und Datum der Ankunft am Transitflughafen | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Zeitpunkt und Datum des Abflugs vom Transitflughafen | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Vorgesehene Einsatzdauer | B | B | A |  |  |  |  | A |  | A |  | A | A |  |
@@ -906,9 +914,9 @@ Organisationseinheiten:
 | Daten des Status der Flugorganisation | B | B | A |  |  |  |  | A |  | A |  |  | A |  |
 | Anzahl verfügbarer Plätze | B | B | A |  |  |  |  | A |  | A |  |  | A |  |
 | Anzahl besetzter Plätze | B | B | A |  |  |  |  | A |  | A |  |  | A |  |
-| Datum der Flugannullierung | B | B | A |  |  |  |  | A |  | A |  | A | A |  |
+| Datum der Flugannullierung | B | B | A | A |  |  |  | A |  | A |  | A | A |  |
 | Anzahl vorgesehener Begleitpersonen, pro Art | B | B |  |  |  |  |  | A |  | A |  | A | A |  |
-| Angabe des Equipenleiters / der Equipenleiterin des Flugs | B | B |  |  |  |  |  | A |  | B |  | A | A |  |
+| Angabe des Equipenleiters bzw. der Equipenleiterin des Flugs | B | B |  |  |  |  |  | A |  | B |  | A | A |  |
 | Liste der Passagiere, pro Art und Kanton | B | B |  |  |  |  |  | A |  | B |  | A | A |  |
 | Liste der Begleitpersonen, pro Art | B | B |  |  |  |  |  | A |  | B |  | A | B |  |
 | 5. Personendaten, die zur Organisation der Ausreise verwendet werden |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -916,43 +924,43 @@ Organisationseinheiten:
 | Geburtsort | B | B | A | B |  |  |  | B | B | B |  | B |  | B |
 | Wohnsitz im Rückkehrland | B | B | A | B |  |  |  | B | B | B |  | B |  | B |
 | 6. Sicherheitsbezogene Daten betreffend die Hauptperson und deren Familienangehörigen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Bereitschaft, die Schweiz zu verlassen (ja/nein) | B | A | A | B |  |  |  | B | B | B |  |  |  | B |
-| Gründe für die Weigerung, die Schweiz zu verlassen | B | A | A | B |  |  |  | B | B | B |  |  |  | B |
-| Verweigerter Flug | B | A | A | B |  |  |  | B | B | B |  |  |  | B |
-| Art der verweigerten Flüge | B | A | A | B |  |  |  | B | B | B |  |  |  | B |
-| Datum der verweigerten Flüge | B | A | A | B |  |  |  | B | B | B |  |  |  | B |
-| Ergänzungen zur Sicherheit (ja/nein) | B | A |  | B |  |  |  | B | B | B |  | A |  | B |
-| Detaillierte Angaben zur Sicherheit | B | A |  | B |  |  |  | B | B | B |  | A |  | B |
-| Ergänzungen zu möglichen Straftaten | B | A |  | B |  |  |  | B | B | B |  |  |  | B |
-| Detaillierte Angaben zu möglichen Straftaten | B | A |  | B |  |  |  | B | B | B |  |  |  | B |
-| Kopie der polizeilichen Unterlagen und Urteile | B | A |  | B |  |  |  | B | B | B |  |  |  | B |
-| Adresse des aktuellen Aufenthaltsorts | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
-| Art der Reise zum Flughafen | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
-| Bestehen von Sicherheitsrisiken für die eigene Person oder andere | B | A |  | B |  |  |  | B | B | B |  | A |  | B |
-| Einzelheiten zu gemeldeten Sicherheitsrisiken | B | A |  | B |  |  |  | B | B | B |  | A |  | B |
+| Bereitschaft, die Schweiz zu verlassen (ja/nein) | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Gründe für die Weigerung, die Schweiz zu verlassen | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Verweigerter Flug | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
+| Art der verweigerten Flüge | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
+| Datum der verweigerten Flüge | B | B | A | B |  |  |  | B | B | B |  | A |  | B |
+| Ergänzungen zur Sicherheit (ja/nein) | B | B |  | B |  |  |  | B | B | B |  | A |  | B |
+| Detaillierte Angaben zur Sicherheit | B | B |  | B |  |  |  | B | B | B |  | A |  | B |
+| Ergänzungen zu möglichen Straftaten | B | B |  | B |  |  |  | B | B | B |  | A |  | B |
+| Detaillierte Angaben zu möglichen Straftaten | B | B |  | B |  |  |  | B | B | B |  | A |  | B |
+| Kopie der polizeilichen Unterlagen und Urteile | B | B |  | B |  |  |  | B | B | B |  | A |  | B |
+| Adresse des aktuellen Aufenthaltsorts | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Art der Reise zum Flughafen | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Bestehen von Sicherheitsrisiken für die eigene Person oder andere | B | B |  | B |  |  |  | B | B | B |  | A | A | B |
+| Einzelheiten zu gemeldeten Sicherheitsrisiken | B | B |  | B |  |  |  | B | B | B |  | A | A | B |
 | 7. Sicherheitsüberprüfung betreffend die Hauptperson und deren Familienangehörigen (Linienflug und Sonderflug) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Durchgeführte Risikoanalyse | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Datum der durchgeführten Risikoanalyse | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Benutzername der Person, die die Risikoanalyse durchgeführt hat | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Endergebnis der Risikoanalyse | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Liste der durchgeführten Ermittlungen | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Daten der durchgeführten Ermittlungen | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Ergebnisse der durchgeführten Ermittlungen | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Antrag zur Änderung der Risikostufe | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Validierung der Änderung der Risikostufe | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Benutzername der Person, die die Änderung der Risikostufe bestätigt hat | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Datum der Information des Auftragnehmers | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Annahme der Änderung durch den Auftragnehmer | B | B | A | A |  |  |  | B |  | B | A | A |  |  |
-| Begleitung erforderlich | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Art der Begleitung | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Anzahl vorzusehende Begleitpersonen | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
-| Weitere vorzusehende Massnahmen | B | B | A | A |  |  |  | A |  | A | A | A |  |  |
+| Durchgeführte Risikoanalyse | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Datum der durchgeführten Risikoanalyse | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Benutzername der Person, die die Risikoanalyse durchgeführt hat | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Endergebnis der Risikoanalyse | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
+| Liste der durchgeführten Ermittlungen | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Daten der durchgeführten Ermittlungen | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Ergebnisse der durchgeführten Ermittlungen | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Antrag zur Änderung der Risikostufe | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Validierung der Änderung der Risikostufe | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Benutzername der Person, die die Änderung der Risikostufe bestätigt hat | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Datum der Information des Auftragnehmers | B | B | A | A |  |  |  | A |  | A | A | B |  |  |
+| Annahme der Änderung durch den Auftragnehmer | B | B | A | A |  |  |  | B |  | B | A | B |  |  |
+| Begleitung erforderlich | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
+| Art der Begleitung | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
+| Anzahl vorzusehender Begleitpersonen | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
+| Weitere vorzusehende Massnahmen | B | B | A | A |  |  |  | A |  | A | A | B | A |  |
 | 8. Medizinische Daten zur Hauptperson und zu deren Familienangehörigen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Gestellte Fragen zum Gesundheitszustand und durchgeführte ärztliche Untersuchungen | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
-| Angaben zu gesundheitlichen Problemen | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
-| Kopie der übermittelten Arztberichte | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
-| Angaben zu erforderlichen Massnahmen und Hilfsmitteln | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
-| Details zu erforderlichen Massnahmen und Hilfsmitteln | B | A | A | B |  |  |  | B | B | B |  | A |  | B |
+| Gestellte Fragen zum Gesundheitszustand und durchgeführte ärztliche Untersuchungen | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
+| Angaben zu gesundheitlichen Problemen | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
+| Arztberichte vorhanden beim Antrag (ja/nein) | B | B | A | B |  |  |  | B | B | B |  | A | A | B |
+| Angaben zu erforderlichen Massnahmen und Hilfsmitteln | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
+| Details zu erforderlichen Massnahmen und Hilfsmitteln | B | A | A | B |  |  |  | B | B | B |  | A | A | B |
 | 9. Überprüfung der medizinischen Daten zur Hauptperson und zu deren Familienangehörigen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Erforderliche Beurteilung der Transportfähigkeit | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
 | Nummer des Beurteilungsauftrags | B | B | A | A |  |  |  | A | A | A |  |  | A | A |
@@ -974,17 +982,22 @@ Organisationseinheiten:
 | Benutzername der Person, die den Auftrag übermittelt hat | B | A | A |  |  |  |  | A |  |  |  |  | A |  |
 | Ergänzende Unterlagen, die zur Beurteilung benötigt werden | B | B | A |  |  |  |  | A |  |  |  |  | B |  |
 | Datum und Uhrzeit des Erhalts der Beurteilung | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Ergebnis der Beurteilung | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Flugtauglichkeit (ja/nein) | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Begleitung erforderlich | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Aktuelle Medikamente | B | A | A | A |  |  |  | A | A | A |  | A | B | A |
-| Hilfsmittel erforderlich auf dem Flug | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Kodifizierung | B | A | A |  |  |  |  |  |  |  |  |  | B |  |
-| Gefährdung der eigenen Person (ja/nein) | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Gefährdung anderer (ja/nein) | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Angaben, Massnahmen, Vorsichtsmassnahmen für die Bodenorganisation, Betreuung ab dem Abflug | B | A | A | A |  |  |  | A | A | A | A | A | B | A |
-| Kostenfaktor | B | A | A |  |  |  |  |  |  |  |  |  | B |  |
+| Ergebnis und Dauer der Gültigkeit der Beurteilung | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Medizinalfall (ja/nein) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Flugtauglichkeit (ja/nein) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Begleitung erforderlich | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Aktuelle Medikamente | B | B | A | A |  |  |  | A | A | A |  | A | B | A |
+| Hilfsmittel erforderlich auf dem Flug | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Kodifizierung | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
+| Gefährdung der eigenen Person (ja/nein) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Gefährdung anderer (ja/nein) | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Angaben, Massnahmen, Vorsichtsmassnahmen für die Bodenorganisation, Betreuung ab dem Abflug | B | B | A | A |  |  |  | A | A | A | A | A | B | A |
+| Kostenfaktor | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
 | Benutzername der Person, die das Beurteilungsergebnis übermittelt hat | B | A | A | A |  |  |  | A | A | A | A |  | A | A |
+| Schwangerschaft (ja/nein) | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
+| Vorraussichtliches Datum der Vollendung der 32. Schwangerschaftswoche | B | B | A |  |  |  |  |  |  |  |  |  | B |  |
+| Controlling – Fallauswahl (ja/nein) | B | B | A |  |  |  |  |  |  |  |  |  |  |  |
+| Controlling der medizinischen Begleitung (ja/nein) | B | B | A |  |  |  |  |  |  |  |  |  |  |  |
 | Abrechnung der Kosten für die Beurteilung der Transportfähigkeit | B | B | B |  |  |  |  |  |  |  |  |  | B |  |
 | 10. Ergänzende Daten zu den Identitätsausweisen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Art des Dokuments | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
@@ -1010,9 +1023,9 @@ Organisationseinheiten:
 | Datum und Uhrzeit der Ausrichtung | B | A | A | A |  |  |  | A | A | A | A | A |  | A |
 | Validierung der vorzunehmenden Auszahlung | B | B | A | A |  |  |  | A | A | A | A | A |  | A |
 | Rückkehrhilfe Bund | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
-| * Betrag der Rückkehrhilfe Bund in Franken | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
-| * Datum und Uhrzeit der Ausrichtung | B | A | A | A |  |  |  | A | A | A | A | A |  | A |
-| * Validierung der vorzunehmenden Auszahlung | B | B | A | B |  |  |  | A | A | A | A | A |  | A |
+| Betrag der Rückkehrhilfe Bund in Franken | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
+| Datum und Uhrzeit der Ausrichtung | B | A | A | A |  |  |  | A | A | A | A | A |  | A |
+| Validierung der vorzunehmenden Auszahlung | B | B | A | B |  |  |  | A | A | A | A | A |  | A |
 | Rückkehrhilfe Kanton | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
 | Betrag der Rückkehrhilfe Kanton in Franken | B | B | A | B |  |  |  | B | B | A | A | A |  | B |
 | Datum und Uhrzeit der Ausrichtung | B | A | A | B |  |  |  | B | B | A | A | A |  | B |
@@ -1025,38 +1038,43 @@ Organisationseinheiten:
 | Elektronische Unterschriften ausbezahlte Beträge | B | B | A | B |  |  |  | A | A | B | B | B |  | A |
 | Kopie der Belege nach Art der ausgerichteten Hilfe | B | B | B | B |  |  |  | B | B | B | B | B |  | B |
 | 13. Daten zu Begleitungen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Datum der vorgesehenen Begleitungen | B | B | A |  |  |  |  | B | B | B | A | A |  | B |
+| Datum der vorgesehenen Begleitungen | B | B | A |  |  |  |  | B | B | B | A | A | A | B |
 | Datum der erfolgten Begleitungen | B | B | A |  |  |  |  | B | B | B | B | B | B | B |
-| Route der Begleitungen (Abgangsflughafen, Transit, Ankunft, Rückkehr) | B | B | A |  |  |  |  | A | A | A |  | A | A | A |
-| Art der Begleitung | B | B | A |  |  |  |  | B | B | B |  | A | B | B |
-| Dauer der Begleitungen | B | B | A |  |  |  |  | B | B | B |  |  | B | B |
-| Personalien der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  |  | B | B |
-| Funktion der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  |  | B | B |
-| Liste der vorgesehenen Begleitungen nach Datum, Art und Ort | B | B | B |  |  |  |  | B | B | B | A | A | B | B |
+| Route der Begleitungen (Abgangsflughafen, Transit, Ankunft, Rückkehr) | B | B | A |  |  |  |  | A | A | A |  | B | A | A |
+| Art der Begleitung | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Dauer der Begleitungen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Name, Vorname der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Geburtsdatum, Geschlecht und Nationalität der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Pikett-Telefonnummer der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| E-Mail-Adresse der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Art der Ausreisedokumente der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Nummer, Ausstellungsland, Ablaufdatum der Ausreisedokumente | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Funktion und Organisationseinheit der Begleitpersonen | B | B | A |  |  |  |  | B | B | B |  | B | B | B |
+| Liste der vorgesehenen Begleitungen nach Datum, Art und Ort | B | B | B |  |  |  |  | B | B | B | A | B | B | B |
 | Liste der erfolgten Begleitungen nach Datum und Art | B | B | B |  |  |  |  | B | B | B |  | B | B | B |
 | Liste der vorgesehenen Einsätze pro Begleitperson und Art | B | B | B |  |  |  |  | B | B | B |  | B | B | B |
 | Liste der erfolgten Einsätze pro Begleitperson und Art | B | B | B |  |  |  |  | B | B | B |  | B | B | B |
 | Kostenabrechnung für die Begleitung | B | B | B |  |  |  |  | B | B | B |  | B | B | B |
 | V. Rückkehrberatung und Rückkehrhilfe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1. Stammdaten zu Rückkehrberatung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Rechtsbereich | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Für das Gesuch zuständiger Kanton | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Behörde, die die Rückkehrberatung durchgeführt hat | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Ansprechperson beim SEM und beim Kanton, in dem das Gesuch gestellt wird | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Datum des Asylgesuchs | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Personalien des Begünstigten (Namen, Vornamen, Geburtsdatum, Geschlecht) | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Staatsangehörigkeit des Begünstigten | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Anzahl Begünstigte | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Status der Begünstigten zum Zeitpunkt der Beratung | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Datum der Ausreisefrist | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Datum des ersten Gesprächs | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Anzahl durchgeführter Gespräche | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Allgemeine Informationen zu den Begünstigten | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Art der gewährten Rückkehrhilfe | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Datum der vorgesehenen Ausreise | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Datum der effektiven Ausreise | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Aktueller Status der Begünstigten | B | B |  | A |  |  |  |  | B |  |  |  |  | B |
-| Detaillierte Liste der Beratungsfälle, für einen bestimmten Zeitraum, pro Status | B | B |  |  |  |  |  |  | B |  |  |  |  | B |
+| Rechtsbereich | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Für das Gesuch zuständiger Kanton | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Behörde, die die Rückkehrberatung durchgeführt hat | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Ansprechperson beim SEM und beim Kanton, in dem das Gesuch gestellt wird | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Datum des Asylgesuchs | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Personalien der/des Begünstigten (Namen, Vornamen, Geburtsdatum, Geschlecht) | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Staatsangehörigkeit der/des Begünstigten | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Anzahl Begünstigte | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Status der Begünstigten zum Zeitpunkt der Beratung | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Datum der Ausreisefrist | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Datum des ersten Gesprächs | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Anzahl durchgeführter Gespräche | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Allgemeine Informationen zu den Begünstigten | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Art der gewährten Rückkehrhilfe | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Datum der vorgesehenen Ausreise | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Datum der effektiven Ausreise | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Aktueller Status der Begünstigten | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Detaillierte Liste der Beratungsfälle, für einen bestimmten Zeitraum, pro Status | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | 2. Stammdaten zu Gesuchen um Rückkehrhilfe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Datum des Gesuchs | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
 | Rechtsbereich | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
@@ -1064,17 +1082,20 @@ Organisationseinheiten:
 | Behörde, die das Gesuch eingereicht hat | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
 | Ansprechperson beim SEM und beim Kanton, in dem das Gesuch gestellt wird | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
 | Art und kantonale Referenznummer | B | B | A | B | A | A | A | B | B | B | A | A |  | B |
-| Personenart (Hauptperson/Nebenperson), die das Gesuch gestellt hat | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
+| Personenart (Hauptperson/Nebenperson) Gesuchsteller/in | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
 | Art der Beziehung zur Hauptperson, die das Gesuch gestellt hat | B | B | B | B | A | A | A | B | B | B | A | A |  | B |
 | Angaben zu den in das Gesuch eingeschlossenen volljährigen Begünstigten | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Datum und elektronische Unterschrift der volljährigen Begünstigten | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Angaben zu den in das Gesuch eingeschlossenen minderjährigen Begünstigten | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Art des Gesuchs um Rückkehrhilfe eRetour | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | ZEMIS-Code Gesuch um Rückkehrhilfe | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
-| Verlauf der bearbeiteten Gesuche | B | A | A | A |  |  |  | A | A |  |  |  |  | A |
+| Rückkehrhilfe schon bezogen (ja/nein) | B | ~~A~~B | A | B |  |  |  | A | A |  |  |  |  | A |
+| Schutz vorhanden (ja/nein) | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Datum der Reaktivierung des Gesuchs | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
 | 3. Daten zu Gesuchen um individuelle Rückkehrhilfe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Rückkehrland | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
+| Adresse im Rückkehrland | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
+| Region der Adresse im Rückkehrland | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Vorgesehene Art der Ausreise (Landweg/Luftweg/Seeweg) | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Datum oder Zeitraum der vorgesehenen Ausreise | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Vorgesehene Fluggesellschaft | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
@@ -1082,12 +1103,13 @@ Organisationseinheiten:
 | Zugehörigkeit zum Kreis der Begünstigten geprüft | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Alle notwendigen Schritte zur Ausreise vorgenommen | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Hängiges Asylgesuch oder Beschwerde: Rückzugserklärung liegt vor | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
-| Anerkannte Flüchtlinge: Verzichtserklärung liegt vor | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Flüchtlingsstatus: Verzichtserklärung liegt vor | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Vorübergehender Schutz: Verzichtserklärung liegt vor | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Datum des Rückzugs des Asylgesuchs | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Ort des Rückzugs des Asylgesuchs | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Kopie der Rückzugserklärung | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
-| Datum des Verzichts auf den Flüchtlingsstatus | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
-| Ort des Verzichts auf den Flüchtlingsstatus | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Datum des Verzichts auf den Flüchtlingsstatus oder den vorübergehenden Schutz | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Ort des Verzichts auf den Flüchtlingsstatus oder den vorübergehenden Schutz | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Kopie der Verzichtserklärung | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | 5. Kontrolle der Ausschlussgründe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Keine Verbrechen oder mehrfachen Vergehen begangen (ja/nein) | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
@@ -1095,28 +1117,29 @@ Organisationseinheiten:
 | Keine genügenden finanziellen Mittel oder andere Vermögenswerte vorhanden (ja/nein) | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | 6. Art und Betrag der beantragten, gewährten und ausgerichteten Hilfe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Betrag der vom Kanton beantragten finanziellen Hilfe | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
-| Betrag der vom SEM gewährten finanziellen Hilfe | B | B | A | A |  |  |  | A | A |  |  |  |  | A |
+| Betrag der vom SEM gewährten finanziellen Hilfe | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
 | Betrag der vom Kanton beantragten materiellen Zusatzhilfe | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
-| Betrag der vom SEM gewährten materiellen Zusatzhilfe | B | B | A | A |  |  |  | A | A |  |  |  |  | A |
-| Betrag der vom Kanton beantragten medizinischen Hilfe | B | B | A | A |  |  |  | B | B |  |  |  |  | B |
-| Betrag der vom SEM gewährten medizinischen Hilfe | B | B | A | A |  |  |  | A | A |  |  |  |  | A |
+| Betrag der vom SEM gewährten materiellen Zusatzhilfe | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
+| Betrag der vom Kanton beantragten medizinischen Hilfe | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
+| Betrag der vom SEM gewährten medizinischen Hilfe | B | B | A | B |  |  |  | A | A |  |  |  |  | A |
 | Gesamtbetrag der beantragten Hilfe | B | B | A | B |  |  |  | B | B |  |  |  |  | B |
 | Gesamtbetrag der vom SEM gewährten Hilfe | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
 | Bemerkungen zum Gesuch | B | B | A | B |  |  |  | B | B |  |  | A |  | B |
 | Vom Kanton auszurichtender Gesamtbetrag | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
 | Von swissREPAT auszurichtender Gesamtbetrag | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
-| An die ausländische Person auszurichtender Gesamtbetrag | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Ins Ausland auszurichtender Gesamtbetrag | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
 | Validierung 1 der auszurichtenden Beträge | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
-| Datum und Uhrzeit der Validierung 1 | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Validierung 2 der auszurichtenden Beträge | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Datum und Uhrzeit der Validierung 2 | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Datum des Auftrags SEM zur Auszahlung ins Ausland | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Für Auszahlung(en) ins Ausland zuständige Behörde | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Währung der vorzunehmenden Auszahlungen ins Ausland (CHF/USD/EUR) | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Datum der erfolgten Auszahlungen ins Ausland | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
-| Datum Projektabschluss | B | B | A | A |  |  |  | A | A |  |  | A |  | A |
+| Datum und Uhrzeit der Validierung 1 | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Validierung 2 der auszurichtenden Beträge | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Datum und Uhrzeit der Validierung 2 | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Datum des Auftrags SEM zur Auszahlung ins Ausland | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Für Auszahlung(en) ins Ausland zuständige Behörde | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Währung der vorzunehmenden Auszahlungen ins Ausland (CHF/USD/EUR) | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Konto-Nr. (IBAN) des/der Begünstigten | B | B | B | B |  |  |  | B | B |  |  |  |  | B |
+| Datum der erfolgten Auszahlungen ins Ausland | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
+| Datum Projektabschluss | B | B | A | B |  |  |  | A | A |  |  | A |  | A |
 | 7. Daten zum geplanten Projekt |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Personalien des Projektbegünstigten | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
+| Personalien des/der Projektbegünstigten | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Rückkehrland | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Adresse am Zielort | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
 | Datum des Projekts | B | B |  | B |  |  |  | B | B |  |  |  |  | B |
@@ -1145,7 +1168,7 @@ Organisationseinheiten:
 | 8. Technische Daten im Zusammenhang mit der Rückerstattung von Rückkehrhilfe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Ablauf der Frist zur Rückerstattung der erhaltenen Rückkehrhilfe | B | B | B | A |  |  |  | A | A |  |  |  |  | A |
 | Datum der Rückkehr in die Schweiz | B | B | B | B |  |  |  | A | A |  |  |  |  | A |
-| Adresse des Begünstigten in der Schweiz | B | B | B | B |  |  |  |  |  |  |  |  |  |  |
+| Adresse des/der Begünstigten in der Schweiz | B | B | B | B |  |  |  |  |  |  |  |  |  |  |
 | Datum des Ersuchens um Rückerstattung | B | B | B | A |  |  |  |  |  |  |  |  |  |  |
 | Festgelegte Modalitäten der Rückerstattung | B | B | B | A |  |  |  |  |  |  |  |  |  |  |
 | Datum Beendigung der Rückerstattung | B | B | B | A |  |  |  |  |  |  |  |  |  |  |
