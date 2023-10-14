@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2023-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20231001/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20231001-it-xml-4.xml"
+version: "2023-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20231015/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20231015-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° ottobre 2023)
+del 26 ottobre 2011 (Stato 15 ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -2752,6 +2752,7 @@ Allegato 3
 | 14.2.2 | Aumento temporaneo del contingente doganale parziale <br>per il 2023: dal 1° febbraio al 30 giugno 2023 | **13 000** |
 | 14.2.3 | Aumento temporaneo del contingente doganale parziale per il 2023: dal 1° marzo al 30 giugno 2023 | **15 500** |
 | 14.2.4 | Aumento temporaneo del contingente doganale parziale<br>per il 2023: dal 1° al 31 agosto 2023 | **5000** |
+| 14.2.5 | Aumento temporaneo del contingente doganale parziale<br>per il 2023: dal 15 ottobre al 31 dicembre 2023 | **25 000** |
 | 14.3 | Patate da tavola | **6500** |
 | 14.3.1 | Aumento temporaneo del contingente doganale parziale per il 2023: dal 1° marzo al 15 luglio 2023 | **6000** |
 | 14.3.2 | Aumento temporaneo del contingente doganale parziale <br>per il 2023: dal 1° maggio al 31 luglio 2023 | **4000** |
