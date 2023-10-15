@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2023-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20231015/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20231015-fr-xml-2.xml"
+version: "2023-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20231016/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20231016-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (État le 15 octobre 2023)
+du 26 octobre 2011 (État le 16 octobre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -2692,7 +2692,7 @@ Annexe 3
 | 07.3 | Divers produits laitiers | **210** |
 | 07.4 | Beurre et autres matières grasses du lait | 100 |
 | 07.4.1 | Augmentation temporaire du contingent tarifaire partiel pour 2023: à partir du 1<sup>er</sup> janvier et jusqu’au 31 décembre 2023 | **<br>3000** |
-| 07.4.2 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 1<sup>er</sup> avril et jusqu’au 31 décembre | <br>2000 |
+| 07.4.2 | Augmentation temporaire du contingent tarifaire partiel pour 2023: à partir du 16 octobre et jusqu’au 31 décembre | 500 |
 | 07.4.3 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 1<sup>er</sup> juillet et jusqu’au 31 décembre | **<br>1000** |
 | 07.4.4 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 22 août et jusqu’au 31 décembre | **1000** |
 | 07.4.5 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 17 octobre et jusqu’au 31 décembre | 1000 |
