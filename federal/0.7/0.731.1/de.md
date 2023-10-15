@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/259"
 title: "Satzung vom 26. Januar 2009 der Internationalen Organisation für erneuerbare Energien (IRENA) (mit Erkl.)"
 short: "IRENA"
 lang: "de"
-version: "2015-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/259/20151123/de/xml/fedlex-data-admin-ch-eli-cc-2011-259-20151123-de-xml-2.xml"
+version: "2023-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/259/20231016/de/xml/fedlex-data-admin-ch-eli-cc-2011-259-20231016-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 AS **2011** 1721; BBl **2010**401
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
 Satzung <br>der Internationalen Organisation für <br>erneuerbare Energien (IRENA)
 
 Abgeschlossen in Bonn am 26. Januar 2009 <br>Von der Bundesversammlung genehmigt am 1. Oktober 2010[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. März 2011 <br>In Kraft getreten für die Schweiz am 31. März 2011
 
-(Stand am 23. November 2015)
+(Stand am 16. Oktober 2023)
 
 Die Vertragsparteien dieser Satzung,
 
@@ -268,10 +268,11 @@ Die Vertreter der Staaten, die zur Gründungskonferenz der Internationalen Organ
 
 Von der am 26. Januar 2009 in Bonn unterzeichneten Satzung der Internationalen Organisation für erneuerbare Energien, einschliesslich dieser Erklärung, werden auf Ersuchen der betreffenden Unterzeichner verbindliche Wortlaute auch in den anderen Amtssprachen der Vereinten Nationen als Englisch sowie in der Sprache des Verwahrers festgelegt.[^5] [^6]
 
-Geltungsbereich am 23. November 2015
+Geltungsbereich am 16. Oktober 2023
 
 | [tab]Vertragsstaaten | [tab]Ratifikation[tab]Beitritt (B) | [tab] | [tab]Inkrafttreten | [tab] |
 |---|---|---|---|---|
+| Afghanistan | 20. Juli | 2016 | 19. August | 2016 |
 | Ägypten | 11. Juni | 2012 | 11. Juli | 2012 |
 | Äthiopien | 9. Februar | 2012 | 10. März | 2012 |
 | Albanien | 14. Juli | 2010 | 13. August | 2010 |
@@ -279,8 +280,8 @@ Geltungsbereich am 23. November 2015
 | Angola | 15. Dezember | 2011 | 14. Januar | 2012 |
 | Antigua und Barbuda | 10. September | 2010 | 10. Oktober | 2010 |
 | Argentinien | 16. Mai | 2013 | 15. Juni | 2013 |
-| Armenien | 30. März | 2010 | 8. Juli | 2010 |
-| Aserbaidschan | 11. Juni | 2014 | 11. Juli | 2014 |
+| Armenien* | 30. März | 2010 | 8. Juli | 2010 |
+| Aserbaidschan* | 11. Juni | 2014 | 11. Juli | 2014 |
 | Australien | 6. Januar | 2011 | 5. Februar | 2011 |
 | Bahamas | 3. April | 2014 B | 3. Mai | 2014 |
 | Bahrain | 21. Mai | 2012 | 20. Juni | 2012 |
@@ -290,19 +291,24 @@ Geltungsbereich am 23. November 2015
 | Belgien | 17. Dezember | 2013 B | 16. Januar | 2014 |
 | Belize | 28. Dezember | 2012 B | 27. Januar | 2013 |
 | Benin | 22. Oktober | 2012 | 21. November | 2012 |
+| Bhutan | 2. Mai | 2016 B | 1. Juni | 2016 |
+| Botsuana | 24. Mai | 2016 B | 23. Juni | 2016 |
 | Bosnien und Herzegowina | 13. Dezember | 2010 | 12. Januar | 2011 |
 | Brunei | 20. April | 2011 | 20. Mai | 2011 |
 | Bulgarien | 23. März | 2010 | 8. Juli | 2010 |
 | Burkina Faso | 25. Juni | 2013 | 25. Juli | 2013 |
 | China | 3. Dezember | 2013 B | 2. Januar | 2014 |
+| Costa Rica | 18. Mai | 2018 | 17. Juni | 2018 |
 | Côte d’Ivoire | 16. September | 2013 | 16. Oktober | 2013 |
 | Dänemark | 5. Februar | 2010 | 8. Juli | 2010 |
 | Deutschland | 25. August | 2009 | 8. Juli | 2010 |
-| Dominikanische Republik | 9. Juni | 2010 | 9. Juli | 2010 |
+| Dominica | 9. Oktober | 2020 B | 8. November | 2020 |
 | Dschibuti | 12. Mai | 2011 | 11. Juni | 2011 |
 | Ecuador | 13. Januar | 2011 | 12. Februar | 2011 |
+| El Salvador | 22. Mai | 2017 B | 21. Juni | 2017 |
 | Eritrea | 6. Juli | 2010 | 5. August | 2010 |
 | Estland | 31. Mai | 2012 | 30. Juni | 2012 |
+| Eswatini | 4. März | 2011 | 3. April | 2011 |
 | Europäische Union | 5. Juli | 2010 | 4. August | 2010 |
 | Fidschi | 2. November | 2010 | 2. Dezember | 2010 |
 | Finnland | 23. Februar | 2011 | 25. März | 2011 |
@@ -313,13 +319,16 @@ Geltungsbereich am 23. November 2015
 | Ghana | 7. Januar | 2014 | 6. Februar | 2014 |
 | Grenada | 15. Juni | 2011 | 15. Juli | 2011 |
 | Griechenland | 26. Januar | 2012 | 25. Februar | 2012 |
+| Guatemala | 18. Juli | 2023 | 17. August | 2023 |
+| Guinea | 28. November | 2019 | 28. Dezember | 2019 |
 | Guyana | 14. Januar | 2014 B | 13. Februar | 2014 |
+| Honduras | 20. August | 2021 | 19. September | 2021 |
 | Indien | 4. Mai | 2010 | 8. Juli | 2010 |
 | Indonesien | 8. August | 2014 B | 7. September | 2014 |
 | Irak | 30. November | 2012 | 30. Dezember | 2012 |
 | Iran | 21. Februar | 2013 | 23. März | 2013 |
 | Irland | 9. Juni | 2015 | 9. Juli | 2015 |
-| Island | 18. Mai | 2010 | 8. Juli | 2010 |
+| Island | 19. Mai | 2010 | 8. Juli | 2010 |
 | Israel | 8. Juni | 2010 | 8. Juli | 2010 |
 | Italien | 25. September | 2012 | 25. Oktober | 2012 |
 | Jamaika | 28. Januar | 2014 B | 27. Februar | 2014 |
@@ -327,10 +336,12 @@ Geltungsbereich am 23. November 2015
 | Jemen | 22. Februar | 2012 | 23. März | 2012 |
 | Jordanien | 3. Juli | 2014 | 2. August | 2014 |
 | Kamerun | 21. Juli | 2011 | 20. August | 2011 |
+| Kanada | 10. Dezember | 2018 B | 9. Januar | 2019 |
 | Kap Verde | 18. Januar | 2011 | 17. Februar | 2011 |
-| Kasachstan | 21. Juli | 2011 | 20. August | 2011 |
+| Kasachstan | 5. Juni | 2013 | 5. Juli | 2013 |
 | Katar | 30. März | 2011 | 29. April | 2011 |
 | Kenia | 26. Juni | 2009 | 8. Juli | 2010 |
+| Kirgisistan | 14. April | 2021 | 14. Mai | 2021 |
 | Kiribati | 23. April | 2013 | 23. Mai | 2013 |
 | Kolumbien | 8. Januar | 2015 | 7. Februar | 2015 |
 | Komoren | 9. Oktober | 2015 | 9. November | 2015 |
@@ -340,6 +351,7 @@ Geltungsbereich am 23. November 2015
 | Kuwait | 6. Februar | 2014 | 8. März | 2014 |
 | Lesotho | 16. September | 2010 | 16. Oktober | 2010 |
 | Lettland | 15. April | 2010 | 8. Juli | 2010 |
+| Libanon | 5. Oktober | 2017 | 4. November | 2017 |
 | Liechtenstein | 29. Juni | 2009 | 8. Juli | 2010 |
 | Litauen | 1. März | 2011 | 31. März | 2011 |
 | Luxemburg | 9. September | 2010 | 9. Oktober | 2010 |
@@ -347,10 +359,10 @@ Geltungsbereich am 23. November 2015
 | Malediven | 30. Juni | 2009 | 8. Juli | 2010 |
 | Mali | 19. Oktober | 2010 | 18. November | 2010 |
 | Malta | 19. April | 2011 | 19. Mai | 2011 |
+| Marokko | 24. November | 2015 | 24. Dezember | 2015 |
 | Marshallinseln | 16. November | 2010 | 16. Dezember | 2010 |
 | Mauretanien | 13. März | 2012 | 12. April | 2012 |
 | Mauritius | 25. März | 2011 | 24. April | 2011 |
-| Mazedonien | 29. November | 2010 | 29. Dezember | 2010 |
 | Mexiko | 4. März | 2011 | 3. April | 2011 |
 | Mikronesien | 24. Oktober | 2014 B | 23. November | 2014 |
 | Moldau | 4. Juli | 2011 | 3. August | 2011 |
@@ -360,16 +372,25 @@ Geltungsbereich am 23. November 2015
 | Mosambik | 29. März | 2011 | 28. April | 2011 |
 | Namibia | 28. November | 2013 B | 28. Dezember | 2013 |
 | Nauru | 10. August | 2010 | 9. September | 2010 |
+| Nepal | 14. November | 2017 | 14. Dezember | 2017 |
 | Neuseeland | 1. April | 2011 B | 1. Mai | 2011 |
 | Nicaragua | 23. September | 2010 | 23. Oktober | 2010 |
-| Niederlande | 13. Dezember | 2010 | 12. Januar | 2011 |
+| Niederlande <sup>a</sup> | 13. Dezember | 2010 | 12. Januar | 2011 |
+| Aruba | 13. Dezember | 2010 | 12. Januar | 2011 |
+| Curaçao | 13. Dezember | 2010 | 12. Januar | 2011 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 13. Dezember | 2010 | 12. Januar | 2011 |
+| Sint Maarten | 13. Dezember | 2010 | 12. Januar | 2011 |
 | Niger | 16. November | 2010 | 16. Dezember | 2010 |
 | Nigeria | 31. August | 2010 | 30. September | 2010 |
+| Nordmazedonien | 29. November | 2010 | 29. Dezember | 2010 |
 | Norwegen | 6. Oktober | 2009 | 8. Juli | 2010 |
 | Oman | 5. August | 2010 | 4. September | 2010 |
+| Österreich | 2. Dezember | 2020 | 1. Januar | 2021 |
 | Pakistan | 24. Mai | 2013 | 23. Juni | 2013 |
 | Palau | 27. November | 2009 | 8. Juli | 2010 |
 | Panama | 16. Dezember | 2011 | 15. Januar | 2012 |
+| Papua-Neuguinea | 3. Juni | 2022 | 3. Juli | 2022 |
+| Paraguay | 31. Januar | 2018 B | 2. März | 2018 |
 | Peru | 22. Oktober | 2013 | 21. November | 2013 |
 | Philippinen | 10. Juni | 2011 | 10. Juli | 2011 |
 | Polen | 1. April | 2010 | 8. Juli | 2010 |
@@ -377,6 +398,8 @@ Geltungsbereich am 23. November 2015
 | Ruanda | 25. Mai | 2012 | 24. Juni | 2012 |
 | Rumänien | 22. Juli | 2010 | 21. August | 2010 |
 | Russland | 22. Juni | 2015 | 22. Juli | 2015 |
+| Samoa | 5. Juli | 2010 | 4. August | 2010 |
+| San Marino | 30. November | 2021 B | 30. Dezember | 2021 |
 | St. Kitts und Nevis | 21. Mai | 2013 B | 20. Juni | 2013 |
 | St. Vincent und die Grenadinen | 10. Oktober | 2012 | 9. November | 2012 |
 | Salomoninseln | 5. Juli | 2013 B | 4. August | 2013 |
@@ -391,31 +414,38 @@ Geltungsbereich am 23. November 2015
 | Serbien | 4. Februar | 2010 | 8. Juli | 2010 |
 | Sierra Leone | 25. März | 2011 | 24. April | 2011 |
 | Simbabwe | 18. August | 2014 | 17. September | 2014 |
-| Singapur | 5. Februar | 2013 B | 4. März | 2013 |
-| Slowakei | 22. März | 2010 | 8. Juli | 2010 |
+| Singapur | 5. Februar | 2013 B | 7. März | 2013 |
+| Slowakei | 1. April | 2010 | 8. Juli | 2010 |
 | Slowenien | 22. März | 2010 | 8. Juli | 2010 |
 | Somalia | 13. November | 2013 | 13. Dezember | 2013 |
 | Spanien | 2. März | 2011 | 1. April | 2011 |
 | Sri Lanka | 27. Januar | 2011 | 26. Februar | 2011 |
+| St. Lucia | 1. März | 2016 B | 31. März | 2016 |
 | Südafrika | 30. November | 2010 | 30. Dezember | 2010 |
 | Sudan | 19. Mai | 2011 | 18. Juni | 2011 |
-| Swasiland | 4. März | 2011 | 3. April | 2011 |
 | Tadschikistan | 17. Juli | 2013 | 16. August | 2013 |
+| Thailand | 31. März | 2016 B | 30. April | 2016 |
 | Togo | 8. September | 2011 | 8. Oktober | 2011 |
-| Tonga | 3. Februar | 2010 | 8. Juli | 2010 |
+| Tonga | 4. Februar | 2010 | 8. Juli | 2010 |
 | Trinidad und Tobago | 16. Januar | 2014 B | 15. Februar | 2014 |
+| Tschad | 24. April | 2018 | 24. Mai | 2018 |
 | Tschechische Republik | 31. Mai | 2011 | 30. Juni | 2011 |
 | Tunesien | 18. August | 2011 | 17. September | 2011 |
 | Türkei | 2. März | 2012 | 1. April | 2012 |
+| Turkmenistan | 4. September | 2018 B | 4. Oktober | 2018 |
 | Tuvalu | 13. Januar | 2013 B | 12. Februar | 2013 |
 | Uganda | 17. April | 2012 | 17. Mai | 2012 |
+| Ukraine | 25. Januar | 2018 B | 24. Februar | 2018 |
 | Ungarn | 16. Dezember | 2014 B | 15. Januar | 2015 |
 | Uruguay | 29. Juli | 2011 | 28. August | 2011 |
+| Usbekistan | 25. Juli | 2017 | 24. August | 2017 |
 | Vanuatu | 30. Januar | 2013 | 1. März | 2013 |
 | Vereinigte Arabische Emirate | 18. Juni | 2009 | 8. Juli | 2010 |
 | Vereinigtes Königreich | 10. April | 2012 | 10. Mai | 2012 |
 | Vereinigte Staaten | 4. März | 2011 | 3. April | 2011 |
+| Zentralafrikanische Republik | 28. Juli | 2021 | 27. August | 2021 |
 | Zypern | 27. Mai | 2010 | 8. Juli | 2010 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die deutschen und englischen Texte können auf der Internetseite des Depositars (Regierung der Bundesrepublik Deutschland): www.auswaertigesamt.de/de/aussenpolitik/regelbasierte-internationale-ordnung/voelkerrecht-internationales-recht/-/240200 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa.[tab] |  |  |  |  |
 
 [^1]: Zwischen Deutschland, der Schweiz, Österreich und Liechtenstein abgestimmte Übersetzung auf der Basis des englischen Originaltextes.
 [^2]: AS 2011 1719
