@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2023-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20231015/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20231015-it-xml-2.xml"
+version: "2023-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20231016/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20231016-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 15 ottobre 2023)
+del 26 ottobre 2011 (Stato 16 ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -2703,7 +2703,7 @@ Allegato 3
 | 07.3 | Latticini diversi | **210** |
 | 07.4 | Burro e altre materie grasse del latte | **100** |
 | 07.4.1 | Aumento temporaneo del contingente doganale parziale per il 2023: dal 1° gennaio fino al 31 dicembre 2023 | <br>**3000** |
-| 07.4.2 | Aumento temporaneo del contingente doganale parziale per il 2022: dal 1° aprile fino al 31 dicembre 2022 | <br>2000 |
+| 07.4.2 | Aumento temporaneo del contingente doganale parziale per il 2023: dal 16 ottobre fino al 31 dicembre 2023 | <br>500 |
 | 07.4.3 | Aumento temporaneo del contingente doganale parziale per il 2022: dal 1° luglio fino al 31 dicembre 2022 | <br>1000 |
 | 07.4.4 | Aumento temporaneo del contingente doganale parziale per il 2022: dal 22 agosto fino al 31 dicembre 2022 | <br>1000 |
 | 07.4.5 | Aumento temporaneo del contingente doganale parziale per il 2022: dal 17 ottobre fino al 31 dicembre | 1000 |
