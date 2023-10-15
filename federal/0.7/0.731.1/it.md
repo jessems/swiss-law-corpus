@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/259"
 title: "Statuto del 26 gennaio 2009 dell'Agenzia internazionale per le energie rinnovabili (IRENA) (con dichiarazione)"
 short: "IRENA"
 lang: "it"
-version: "2015-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/259/20151123/it/xml/fedlex-data-admin-ch-eli-cc-2011-259-20151123-it-xml-2.xml"
+version: "2023-10-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/259/20231016/it/xml/fedlex-data-admin-ch-eli-cc-2011-259-20231016-it-xml-2.xml"
 format: "akn"
 ---
 
 0.731.1
 
-RU **2011** 1721; FF **2010** 327
+<sup></sup>RU **2011** 1721; FF **2010** 327
 
-Traduzione*[^1]*
+Traduzione
 
 Statuto<br>dell’Agenzia internazionale per le energie rinnovabili (IRENA)
 
-Concluso a Bonn il 26 gennaio 2009 <br>Approvato dall’Assemblea federale il 1° ottobre 2010[^2] <br>Strumento di ratifica depositato dalla Svizzera il 1° marzo 2011 <br>Entrato in vigore per la Svizzera il 31 marzo 2011
+Concluso a Bonn il 26 gennaio 2009 <br>Approvato dall’Assemblea federale il 1° ottobre 2010[^1] <br>Strumento di ratifica depositato dalla Svizzera il 1° marzo 2011 <br>Entrato in vigore per la Svizzera il 31 marzo 2011
 
-(Stato 23 novembre 2015)
+(Stato 16 ottobre 2023)
 
 Le Parti del presente Statuto,
 
@@ -223,7 +223,7 @@ A condizione dell’approvazione dell’Assemblea, il Consiglio sarà autorizzat
 
 ###### Art. XVI Composizione delle controversie
 
-- A. I Membri dovranno comporre qualsiasi controversia tra loro in relazione all’interpretazione o all’applicazione di questo Statuto con mezzi pacifici, in conformità all’articolo 2 paragrafo 3 dello Statuto delle Nazioni Unite[^3] e, a questo scopo, dovranno ricercare una soluzione tramite i mezzi di cui all’articolo 33 paragrafo 1 dello Statuto delle Nazioni Unite.
+- A. I Membri dovranno comporre qualsiasi controversia tra loro in relazione all’interpretazione o all’applicazione di questo Statuto con mezzi pacifici, in conformità all’articolo 2 paragrafo 3 dello Statuto delle Nazioni Unite[^2] e, a questo scopo, dovranno ricercare una soluzione tramite i mezzi di cui all’articolo 33 paragrafo 1 dello Statuto delle Nazioni Unite.
 - B. Il Consiglio può contribuire alla composizione di una controversia in qualsiasi modalità ritenga appropriata, inclusa l’offerta della propria assistenza, l’invito ai Membri coinvolti ad avviare una procedura di composizione a loro scelta e la raccomandazione di un limite di tempo per qualsiasi procedura concordata.
 
 ###### Art. XVII Sospensione temporanea dei diritti
@@ -247,7 +247,7 @@ La sede dell’Agenzia sarà determinata dall’Assemblea nel corso della sua pr
 ###### Art. XX Depositario, registrazione, testo autentico
 
 - A. Il governo della Repubblica federale di Germania è designato come Depositario del presente Statuto e di qualsiasi strumento di ratifica o adesione.
-- B. Il presente Statuto sarà registrato dal Governo depositario in conformità con l’articolo 102 dello Statuto delle Nazioni Unite[^4].
+- B. Il presente Statuto sarà registrato dal Governo depositario in conformità con l’articolo 102 dello Statuto delle Nazioni Unite[^3].
 - C. Il presente Statuto, redatto in inglese, sarà depositato negli archivi del Governo depositario.
 - D. Copie debitamente autenticate del presente Statuto saranno trasmesse dal Governo depositario ai governi degli Stati e agli organi esecutivi delle organizzazioni intergovernative regionali di integrazione economica che abbiano sottoscritto lo Statuto o la cui ammissione sia stata approvata in conformità con l’articolo VI paragrafo B numero 2.
 - E. Il Governo depositario dovrà senza ritardo informare tutti i firmatari del presente Statuto della data di deposito di ogni strumento di ratifica e della data di entrata in vigore dello Statuto.
@@ -266,21 +266,23 @@ concernente i testi autentici dello Statuto
 
 Riuniti a Bonn il 26 gennaio 2009, i rappresentanti degli Stati invitati alla Conferenza istitutiva dell’Agenzia internazionale per le energie rinnovabili hanno adottato la dichiarazione seguente, che è parte integrante dello Statuto:
 
-Lo Statuto dell’Agenzia internazionale per le energie rinnovabili, firmato a Bonn il 26 gennaio 2009, deve essere parimenti autentificato, insieme alla presente dichiarazione, nelle lingue ufficiali delle Nazioni Unite diverse dall’inglese, come pure nella lingua del depositario, su richiesta dei firmatari interessati[^5] [^6].
+Lo Statuto dell’Agenzia internazionale per le energie rinnovabili, firmato a Bonn il 26 gennaio 2009, deve essere parimenti autentificato, insieme alla presente dichiarazione, nelle lingue ufficiali delle Nazioni Unite diverse dall’inglese, come pure nella lingua del depositario, su richiesta dei firmatari interessati[^4] [^5].
 
-Campo d’applicazione il 23 novembre 2015
+Campo d’applicazione il 16 ottobre 2023
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Afghanistan | 20 luglio | 2016 | 19 agosto | 2016 |
 | Albania | 14 luglio | 2010 | 13 agosto | 2010 |
 | Algeria | 9 maggio | 2012 | 8 giugno | 2012 |
 | Angola | 15 dicembre | 2011 | 14 gennaio | 2012 |
 | Antigua e Barbuda | 10 settembre | 2010 | 10 ottobre | 2010 |
 | Arabia Saudita | 30 dicembre | 2011 A | 29 gennaio | 2012 |
 | Argentina | 16 maggio | 2013 | 15 giugno | 2013 |
-| Armenia | 30 marzo | 2010 | 8 luglio | 2010 |
+| Armenia<sup>*</sup> | 30 marzo | 2010 | 8 luglio | 2010 |
 | Australia | 6 gennaio | 2011 | 5 febbraio | 2011 |
-| Azerbaigian | 11 giugno | 2014 | 11 luglio | 2014 |
+| Austria | 2 dicembre | 2020 | 1° gennaio | 2021 |
+| Azerbaigian* | 11 giugno | 2014 | 11 luglio | 2014 |
 | Bahama | 3 aprile | 2014 A | 3 maggio | 2014 |
 | Bahrein | 21 maggio | 2012 | 20 giugno | 2012 |
 | Bangladesh | 21 ottobre | 2010 | 20 novembre | 2010 |
@@ -288,28 +290,36 @@ Campo d’applicazione il 23 novembre 2015
 | Belgio | 17 dicembre | 2013 A | 16 gennaio | 2014 |
 | Belize | 28 dicembre | 2012 A | 27 gennaio | 2013 |
 | Benin | 22 ottobre | 2012 | 21 novembre | 2012 |
+| Bhutan | 2 maggio | 2016 A | 1° giugno | 2016 |
 | Bielorussia | 28 gennaio | 2011 | 27 febbraio | 2011 |
 | Bosnia ed Erzegovina | 13 dicembre | 2010 | 12 gennaio | 2011 |
+| Botswana | 24 maggio | 2016 A | 23 giugno | 2016 |
 | Brunei | 20 aprile | 2011 | 20 maggio | 2011 |
 | Bulgaria | 23 marzo | 2010 | 8 luglio | 2010 |
 | Burkina Faso | 25 giugno | 2013 | 25 luglio | 2013 |
 | Camerun | 21 luglio | 2011 | 20 agosto | 2011 |
+| Canada | 10 dicembre | 2018 A | 9 gennaio | 2019 |
 | Capo Verde | 18 gennaio | 2011 | 17 febbraio | 2011 |
 | Ceca, Repubblica | 31 maggio | 2011 | 30 giugno | 2011 |
+| Ciad | 24 aprile | 2018 | 24 maggio | 2018 |
 | Cina | 3 dicembre | 2013 A | 2 gennaio | 2014 |
 | Cipro | 27 maggio | 2010 | 8 luglio | 2010 |
 | Colombia | 8 gennaio | 2015 | 7 febbraio | 2015 |
 | Comore | 9 ottobre | 2015 | 9 novembre | 2015 |
 | Corea del Sud | 18 maggio | 2010 | 8 luglio | 2010 |
 | Costa d’Avorio | 16 settembre | 2013 | 16 ottobre | 2013 |
+| Costa Rica | 18 maggio | 2018 | 17 giugno | 2018 |
 | Croazia | 24 giugno | 2011 | 24 luglio | 2011 |
 | Cuba | 30 marzo | 2012 A | 29 aprile | 2012 |
 | Danimarca | 5 febbraio | 2010 | 8 luglio | 2010 |
+| Dominica | 9 ottobre | 2020 A | 8 novembre | 2020 |
 | Ecuador | 13 gennaio | 2011 | 12 febbraio | 2011 |
 | Egitto | 11 giugno | 2012 | 11 luglio | 2012 |
+| El Salvador | 22 maggio | 2017 A | 21 giugno | 2017 |
 | Emirati Arabi Uniti | 18 giugno | 2009 | 8 luglio | 2010 |
 | Eritrea | 6 luglio | 2010 | 5 agosto | 2010 |
 | Estonia | 31 maggio | 2012 | 30 giugno | 2012 |
+| Eswatini | 4 marzo | 2011 | 3 aprile | 2011 |
 | Etiopia | 9 febbraio | 2012 | 10 marzo | 2012 |
 | Figi | 2 novembre | 2010 | 2 dicembre | 2010 |
 | Filippine | 10 giugno | 2011 | 10 luglio | 2011 |
@@ -326,29 +336,35 @@ Campo d’applicazione il 23 novembre 2015
 | Giordania | 3 luglio | 2014 | 2 agosto | 2014 |
 | Grecia | 26 gennaio | 2012 | 25 febbraio | 2012 |
 | Grenada | 15 giugno | 2011 | 15 luglio | 2011 |
+| Guatemala | 18 luglio | 2023 | 17 agosto | 2023 |
+| Guinea | 28 novembre | 2019 | 28 dicembre | 2019 |
 | Guyana | 14 gennaio | 2014 A | 13 febbraio | 2014 |
+| Honduras | 20 agosto | 2021 | 19 settembre | 2021 |
 | India | 4 maggio | 2010 | 8 luglio | 2010 |
 | Indonesia | 8 agosto | 2014 A | 7 settembre | 2014 |
 | Iran | 21 febbraio | 2013 | 23 marzo | 2013 |
 | Iraq | 30 novembre | 2012 | 30 dicembre | 2012 |
 | Irlanda | 9 giugno | 2015 | 9 luglio | 2015 |
-| Islanda | 18 maggio | 2010 | 8 luglio | 2010 |
+| Islanda | 19 maggio | 2010 | 8 luglio | 2010 |
 | Israele | 8 giugno | 2010 | 8 luglio | 2010 |
 | Italia | 25 settembre | 2012 | 25 ottobre | 2012 |
-| Kazakistan | 21 luglio | 2011 | 20 agosto | 2011 |
+| Kazakistan | 5 giugno | 2013 | 5 luglio | 2013 |
 | Kenya | 26 giugno | 2009 | 8 luglio | 2010 |
+| Kirghizistan | 14 aprile | 2021 | 14 maggio | 2021 |
 | Kiribati | 23 aprile | 2013 | 23 maggio | 2013 |
 | Kuwait | 6 febbraio | 2014 | 8 marzo | 2014 |
 | Lesotho | 16 settembre | 2010 | 16 ottobre | 2010 |
 | Lettonia | 15 aprile | 2010 | 8 luglio | 2010 |
+| Libano | 5 ottobre | 2017 | 4 novembre | 2017 |
 | Liechtenstein | 29 giugno | 2009 | 8 luglio | 2010 |
 | Lituania | 1° marzo | 2011 | 31 marzo | 2011 |
 | Lussemburgo | 9 settembre | 2010 | 9 ottobre | 2010 |
-| Macedonia | 29 novembre | 2010 | 29 dicembre | 2010 |
+| Macedonia del Nord | 29 novembre | 2010 | 29 dicembre | 2010 |
 | Malaysia | 28 dicembre | 2010 | 27 gennaio | 2011 |
 | Maldive | 30 giugno | 2009 | 8 luglio | 2010 |
 | Mali | 19 ottobre | 2010 | 18 novembre | 2010 |
 | Malta | 19 aprile | 2011 | 19 maggio | 2011 |
+| Marocco | 24 novembre | 2015 | 24 dicembre | 2015 |
 | Marshall, Isole | 16 novembre | 2010 | 16 dicembre | 2010 |
 | Mauritania | 13 marzo | 2012 | 12 aprile | 2012 |
 | Maurizio | 25 marzo | 2011 | 24 aprile | 2011 |
@@ -361,36 +377,46 @@ Campo d’applicazione il 23 novembre 2015
 | Mozambico | 29 marzo | 2011 | 28 aprile | 2011 |
 | Namibia | 28 novembre | 2013 A | 28 dicembre | 2013 |
 | Nauru | 10 agosto | 2010 | 9 settembre | 2010 |
+| Nepal | 14 novembre | 2017 | 14 dicembre | 2017 |
 | Nicaragua | 23 settembre | 2010 | 23 ottobre | 2010 |
 | Niger | 16 novembre | 2010 | 16 dicembre | 2010 |
 | Nigeria | 31 agosto | 2010 | 30 settembre | 2010 |
 | Norvegia | 6 ottobre | 2009 | 8 luglio | 2010 |
 | Nuova Zelanda | 1° aprile | 2011 A | 1° maggio | 2011 |
 | Oman | 5 agosto | 2010 | 4 settembre | 2010 |
-| Paesi Bassi | 13 dicembre | 2010 | 12 gennaio | 2011 |
+| Paesi Bassi <sup>a</sup> | 13 dicembre | 2010 | 12 gennaio | 2011 |
+| Aruba | 13 dicembre | 2010 | 12 gennaio | 2011 |
+| Curaçao | 13 dicembre | 2010 | 12 gennaio | 2011 |
+| Parte caraibica (Bonaire, <br> Sint Eustatius e Saba) | 13 dicembre | 2010 | 12 gennaio | 2011 |
+| Sint Maarten | 13 dicembre | 2010 | 12 gennaio | 2011 |
 | Pakistan | 24 maggio | 2013 | 23 giugno | 2013 |
 | Palau | 27 novembre | 2009 | 8 luglio | 2010 |
 | Panama | 16 dicembre | 2011 | 15 gennaio | 2012 |
+| Papua Nuova Guinea | 3 giugno | 2022 | 3 luglio | 2022 |
+| Paraguay | 31 gennaio | 2018 A | 2 marzo | 2018 |
 | Perù | 22 ottobre | 2013 | 21 novembre | 2013 |
 | Polonia | 1° aprile | 2010 | 8 luglio | 2010 |
 | Portogallo | 30 giugno | 2011 | 30 luglio | 2011 |
 | Qatar | 30 marzo | 2011 | 29 aprile | 2011 |
 | Regno Unito | 10 aprile | 2012 | 10 maggio | 2012 |
+| Rep. Centrafricana | 28 luglio | 2021 | 27 agosto | 2021 |
 | Repubblica Dominicana | 9 giugno | 2010 | 9 luglio | 2010 |
 | Romania | 22 luglio | 2010 | 21 agosto | 2010 |
 | Ruanda | 25 maggio | 2012 | 24 giugno | 2012 |
 | Russia | 22 giugno | 2015 | 22 luglio | 2015 |
 | Saint Kitts e Nevis | 21 maggio | 2013 A | 20 giugno | 2013 |
+| Saint Lucia | 1° marzo | 2016 A | 31 marzo | 2016 |
 | Saint Vincent e Grenadine | 10 ottobre | 2012 | 9 novembre | 2012 |
 | Salomone, Isole | 5 luglio | 2013 A | 4 agosto | 2013 |
-| Samoa | 12 luglio | 2010 | 11 agosto | 2010 |
+| Samoa | 5 luglio | 2010 | 4 agosto | 2010 |
+| San Marino | 30 novembre | 2021 A | 30 dicembre | 2021 |
 | São Tomé e Príncipe | 2 ottobre | 2014 | 1° novembre | 2014 |
 | Seicelle | 3 maggio | 2011 | 2 giugno | 2011 |
 | Senegal | 19 ottobre | 2010 | 18 novembre | 2010 |
 | Serbia | 4 febbraio | 2010 | 8 luglio | 2010 |
 | Sierra Leone | 25 marzo | 2011 | 24 aprile | 2011 |
-| Singapore | 5 febbraio | 2013 A | 4 marzo | 2013 |
-| Slovacchia | 22 marzo | 2010 | 8 luglio | 2010 |
+| Singapore | 5 febbraio | 2013 A | 7 marzo | 2013 |
+| Slovacchia | 1° aprile | 2010 | 8 luglio | 2010 |
 | Slovenia | 22 marzo | 2010 | 8 luglio | 2010 |
 | Somalia | 13 novembre | 2013 | 13 dicembre | 2013 |
 | Spagna | 2 marzo | 2011 | 1° aprile | 2011 |
@@ -400,26 +426,29 @@ Campo d’applicazione il 23 novembre 2015
 | Sudan | 19 maggio | 2011 | 18 giugno | 2011 |
 | Svezia | 10 luglio | 2009 | 8 luglio | 2010 |
 | Svizzera | 1° marzo | 2011 | 31 marzo | 2011 |
-| Swaziland | 4 marzo | 2011 | 3 aprile | 2011 |
 | Tagikistan | 17 luglio | 2013 | 16 agosto | 2013 |
+| Thailandia | 31 marzo | 2016 A | 30 aprile | 2016 |
 | Togo | 8 settembre | 2011 | 8 ottobre | 2011 |
-| Tonga | 3 febbraio | 2010 | 8 luglio | 2010 |
+| Tonga | 4 febbraio | 2010 | 8 luglio | 2010 |
 | Trinidad e Tobago | 16 gennaio | 2014 A | 15 febbraio | 2014 |
 | Tunisia | 18 agosto | 2011 | 17 settembre | 2011 |
 | Turchia | 2 marzo | 2012 | 1° aprile | 2012 |
+| Turkmenistan | 4 settembre | 2018 A | 4 ottobre | 2018 |
 | Tuvalu | 13 gennaio | 2013 A | 12 febbraio | 2013 |
+| Ucraina | 25 gennaio | 2018 A | 24 febbraio | 2018 |
 | Uganda | 17 aprile | 2012 | 17 maggio | 2012 |
 | Ungheria | 16 dicembre | 2014 A | 15 gennaio | 2015 |
 | Unione europea | 5 luglio | 2010 | 4 agosto | 2010 |
 | Uruguay | 29 luglio | 2011 | 28 agosto | 2011 |
+| Uzbekistan | 25 luglio | 2017 | 24 agosto | 2017 |
 | Vanuatu | 30 gennaio | 2013 | 1° marzo | 2013 |
 | Yemen | 22 febbraio | 2012 | 23 marzo | 2012 |
 | Zambia | 23 maggio | 2013 | 22 giugno | 2013 |
 | Zimbabwe | 18 agosto | 2014 | 17 settembre | 2014 |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in tedesco e inglese, può essere consultato sul sito Internet del Depositario (Governo della Repubblica Federale di Germania): www.auswaertiges-amt.de/de/aussenpolitik/regelbasierte-internationale-ordnung/voelkerrecht-internationales-recht/-/240200 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa.[tab] |  |  |  |  |
 
-[^1]: Traduzione dal testo originale inglese.
-[^2]: RU 2011 1719
+[^1]: RU 2011 1719
+[^2]: RS 0.120
 [^3]: RS 0.120
-[^4]: RS 0.120
-[^5]: La Conferenza prende atto che la Francia ha già inviato al Governo depositario una versione francese dello Statuto in vista della sua autentificazione in lingua francese.
-[^6]: La presente dichiarazione non pregiudica l’accordo della conferenza preparatoria finale di Madrid concernente la lingua di lavoro.
+[^4]: La Conferenza prende atto che la Francia ha già inviato al Governo depositario una versione francese dello Statuto in vista della sua autentificazione in lingua francese.
+[^5]: La presente dichiarazione non pregiudica l’accordo della conferenza preparatoria finale di Madrid concernente la lingua di lavoro.
