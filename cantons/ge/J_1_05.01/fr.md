@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/230553/fr"
+version: "2023-10-18"
+source: "https://www.lexfind.ch/tolv/232602/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les rel
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juin 2023
+Dernières modifications au 18 octobre 2023
 
 Règlement d’application de la loi
 sur l'inspection et les relations
@@ -544,7 +544,7 @@ Requête d'extension ordinaire
 1 L'extension doit être demandée par toutes les parties signataires et adressée au Conseil d'Etat avec copie
 pour l'office.
 2 Le Conseil d'Etat nomme, le cas échéant, les experts indépendants, au sens de l'article 11 de la loi fédérale
-permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956.(19)
+permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956. (19)
 3 Le Conseil d'Etat statue relativement aux frais engendrés par la procédure d'extension. Cette décision est
 assimilée à un jugement exécutoire, conformément à l'article 15 de la loi fédérale permettant d'étendre le champ
 d'application de la convention collective de travail, du 28 septembre 1956. (19)
@@ -677,22 +677,14 @@ Art. 56D(27) Travailleurs concernés
 Sont des travailleurs accomplissant habituellement leur travail dans le canton au sens de l'article 39I de la loi
 les travailleurs dont l'activité est accomplie dans le canton soit de manière exclusive, prépondérante ou
 régulière.
-Art. 56E(27) Stagiaires
-1 Les contrats de stage au sens de l'article 39J, lettre b, de la loi sont les stages :
-a) d'orientation entre 2 formations; ou
-b) de réinsertion professionnelle, respectivement sociale, régis par le droit fédéral ou cantonal; ou
-c) de réinsertion professionnelle, respectivement sociale, organisés par les communes, sous réserve de
-l'approbation unanime du conseil de surveillance; ou
-d) prévus dans un cursus de formation; ou
-e) validés par un institut de formation.
-2 Dans les secteurs couverts par une convention collective de travail de branche, l'exception prévue à l'article
-39J, lettre b, de la loi s'applique aux activités professionnelles occasionnelles d'étudiants de 18 ans révolus aux
-conditions cumulatives suivantes :
-a) l'étudiant est immatriculé auprès d'un établissement de formation;
-b) l'activité professionnelle occasionnelle est déployée pendant la période de vacances de l'établissement de
-formation;
-c) l'activité professionnelle occasionnelle n'excède pas 60 jours continus par année civile;
-d) le salaire pour l'activité professionnelle occasionnelle est fixé par la commission paritaire compétente.
+Art. 56E(30) Exceptions
+1 Les critères que doivent remplir les contrats de stage au sens de l'article 39J, lettre b, de la loi sont déterminés
+par le conseil de surveillance, statuant à l'unanimité.
+2 Le conseil de surveillance peut également, à l'unanimité, admettre à titre d'exception au sens de l'article 39J,
+lettre b, de la loi d'autres dispositifs assimilables, notamment dans le domaine de l'insertion professionnelle,
+respectivement sociale.
+3 L'office publie, sous forme de directives, les critères propres aux stages et aux dispositifs assimilés sur le site
+Internet de l'Etat de Genève.
 Art. 56F(27) Versement et établissement du salaire minimum
 1 Peuvent être pris en compte dans la composition du salaire horaire minimum les éléments de salaire visés à
 l'article 39K, alinéa 4, de la loi.
@@ -719,19 +711,21 @@ Le répertoire des entreprises du canton de Genève (ci-après : répertoire) es
 sur l'activité exercée par le secteur privé, public et international dans le canton de Genève. Il contient des
 informations relatives aux entreprises, entités, collectivités et établissements qui en dépendent (ci-après :
 entreprises), quelle que soit leur forme juridique.
-Source SILGENEVE PUBLIC, 11
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 Art. 58
 But
 Le répertoire vise en particulier à :
 a) rationaliser la gestion des services de l'administration;
 b) fournir des informations à l'administration et aux particuliers, dans les limites des articles 61 et 62; (19)
 c) mettre à jour le registre fédéral des entreprises et établissements;
-d) servir de base à des travaux de planification, de statistique et d'étude. (19)
+d) servir de base à des travaux de planification, de statistique et d'étude.(19)
 Art. 59
+
 Contenu
+Source SILGENEVE PUBLIC, 11
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 1 Chaque entreprise ou entité fait l'objet d'un enregistrement contenant les données suivantes :
+
 a) numéro d'identification;
 b) nom, raison sociale ou enseigne;
 c) adresse topographique;
@@ -750,7 +744,7 @@ un engagement de respecter les usages au sens de l'article 25 de la loi; (26)
 o) données indiquant le nombre de personnes occupées au sein de l'entreprise ou de l'entité. (26)
 2 L'office met régulièrement à jour les données contenues dans le répertoire. Pour actualiser les données, il
 s'appuie sur l'obligation de renseigner visée à l'article 60 du présent règlement et procède à des enquêtes par
-tout moyen approprié, notamment par courriel, téléphone ou envoi de questionnaires.(26)
+tout moyen approprié, notamment par courriel, téléphone ou envoi de questionnaires. (26)
 Art. 60(26) Obligation de renseigner
 1 Les entreprises ont l'obligation de fournir gratuitement les renseignements demandés par l'office dans le cadre
 de ses enquêtes; les renseignements fournis doivent être complets et précis.
@@ -768,7 +762,7 @@ cas de refus, l'office rend une décision.
 Art. 62(19) Données accessibles au public
 1 Sont accessibles au public les données mentionnées à l'article 59, lettres a à n.
 2 Elles peuvent être consultées par tout intéressé sur le site Internet du répertoire. Sur demande, l'office fournit
-des extraits sur la base de critères déterminés; l'article 71 fixe les émoluments y relatifs. (26)
+des extraits sur la base de critères déterminés; l'article 71 fixe les émoluments y relatifs.(26)
 3 Les extraits accessibles aux détenteurs d'un compte e-démarches sont gratuits.(26)
 4 L'utilisation et l’exploitation des données à des fins illicites, notamment de revente, fait l’objet des sanctions
 prévues par l'article 46 de la loi. Les sanctions administratives ou pénales fondées sur d’autres lois fédérales
@@ -779,15 +773,15 @@ Art. 63(19) Données non publiques
 communales, cantonales ou fédérales, ainsi qu'à d'autres institutions ou délégataires de tâches publiques.
 3 Sur demande, l’office peut également transmettre ces données aux organisations professionnelles
 concernées par une procédure d'extension de convention collective de travail ou à d'autres personnes privées
-Source SILGENEVE PUBLIC, 12
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 (physiques ou morales), notamment à des fins de recherche. Sauf exception dûment motivée, les données sont
 anonymisées.
 Art. 64(19) Protection des données
 L'office prend les mesures organisationnelles et techniques propres à protéger les données contre tout
 traitement illicite.
 Art. 65(19) Exclusion de responsabilité
+Source SILGENEVE PUBLIC, 12
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 Les données qui figurent dans le répertoire ne bénéficient pas de la foi publique. L'office n'encourt aucune
 responsabilité pour celles qui ne seraient pas conformes à la réalité.
 
@@ -840,12 +834,6 @@ construction, la transformation ou l'aménagement de locaux de travail, locaux s
 entreprises industrielles et non industrielles.
 2 L’émolument est calculé en fonction de la surface des locaux soumis, sur la base du calcul effectué par le
 requérant et joint à la requête, selon le barème suivant :
-m2
-
-fr.
-Source SILGENEVE PUBLIC, 13
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 0
 201
 401
@@ -855,6 +843,41 @@ rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les rel
 2 001
 2 401
 2 801
+
+m2
+à
+à
+à
+à
+à
+à
+à
+à
+à
+
+200
+400
+800
+1 200
+1 600
+2 000
+2 400
+2 800
+3 200
+
+fr.
+100
+110
+120
+140
+160
+180
+200
+220
+240
+Source SILGENEVE PUBLIC, 13
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 3 201
 3 601
 4 001
@@ -899,25 +922,7 @@ dès 32 001
 à
 à
 à
-à
-à
-à
-à
-à
-à
-à
-à
-à
 
-200
-400
-800
-1 200
-1 600
-2 000
-2 400
-2 800
-3 200
 3 600
 4 000
 4 500
@@ -940,15 +945,6 @@ dès 32 001
 27 000
 32 000
 
-100
-110
-120
-140
-160
-180
-200
-220
-240
 260
 280
 330
@@ -1022,16 +1018,18 @@ Art. 69(23) Emolument pour la délivrance de l’attestation relative à l’emp
 à l'article 25, alinéa 1, de la loi.
 2 L'émolument relatif au traitement de la demande reste acquis ou dû, même en cas de rejet ou de retrait de
 cette dernière.
-Source SILGENEVE PUBLIC, 14
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 Art. 69A(19) Emoluments perçus par le service de la main-d’œuvre étrangère
 En matière de main-d'œuvre étrangère, l'office perçoit les émoluments prévus par les dispositions cantonales
 d'exécution de la loi fédérale sur les étrangers, du 16 décembre 2005, et de ses ordonnances. L’article 66 du
 présent règlement est réservé.
 Art. 69B(8) Emoluments perçus par le service de police du commerce et de lutte contre le travail au
 noir(21)
+
+Source SILGENEVE PUBLIC, 14
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 1 Des frais de contrôle sont mis à la charge des personnes contrôlées dans la mesure où celles-ci n'ont pas
+
 respecté leurs obligations en matière d'annonce et d'autorisation visées à l'article 6 de la loi fédérale concernant
 des mesures en matière de lutte contre le travail au noir, du 17 juin 2005.
 2 Un tarif horaire de 150 francs est appliqué.
@@ -1082,16 +1080,17 @@ Amendes administratives
 soit, entrave ou tente d'entraver la mission de l'autorité compétente ou viole l'obligation de collaborer au sens
 de l'article 76 du présent règlement.(29)
 2 L'employeur répond solidairement des comportements adoptés par ses travailleurs ou ses auxiliaires.
-Source SILGENEVE PUBLIC, 15
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 3 Lorsque l'enquête rendrait nécessaire à l'égard des personnes punissables selon l'alinéa 1 des mesures
-
 d'instruction hors de proportion avec la peine encourue, il est loisible de renoncer à poursuivre ces personnes
 et de condamner à leur place au paiement de l'amende la personne morale, la société en nom collectif ou en
 commandite ou l'entreprise individuelle.
 4 L'alinéa 1 est applicable par analogie aux entités sans personnalité juridique.
+
+Source SILGENEVE PUBLIC, 15
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 5 Dans la fixation du montant de l'amende administrative prévue par la loi ou le présent règlement, il est tenu
+
 compte du degré de gravité de l'infraction. Le dessein de lucre et les cas de récidive constituent notamment
 des circonstances aggravantes.
 6 L’article 66, alinéa 9, du présent règlement est applicable pour le surplus. (19)
@@ -1125,7 +1124,7 @@ Art. 78
 Clause abrogatoire
 Sont abrogés :
 a) le règlement instituant un répertoire des entreprises du canton de Genève, du 28 juin 1989;
-b) le règlement d'application de la loi instituant un service des relations du travail, du 1 er décembre 1943;
+b) le règlement d'application de la loi instituant un service des relations du travail, du 1er décembre 1943;
 c) le règlement d'application de la loi fédérale sur le travail à domicile, du 5 mai 1970;
 d) le règlement d'exécution de la loi d'application de la loi fédérale sur le travail, du 20 décembre 1972;
 e) le règlement d'exécution de la loi fédérale sur la sécurité d'installations et d'appareils techniques, du 10
@@ -1151,6 +1150,11 @@ Modifications :
 12, 14, 32, 33, 52, 62)
 3. n.t. : 31/a
 4. n.t. : 14/1a
+5. a. : 52/c
+6. n.t. : 66/3
+7. n.t. : 40/1, 69
+8. n. : 30/f, 31/h, chap. IIIA, 35A,
+(d. : 42/4 >> 42/5) 42/4, chap. IVA, 56A,
 
 Date
 d'adoption
@@ -1170,17 +1174,20 @@ vigueur
 
 22.08.2006
 13.12.2006
+20.02.2007
+23.05.2007
+17.12.2007
+02.04.2008
 
 01.09.2006
 01.01.2007
+20.02.2007
+31.05.2007
+01.01.2008
+10.04.2008
 Source SILGENEVE PUBLIC, 16
 
 rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
-5. a. : 52/c
-6. n.t. : 66/3
-7. n.t. : 40/1, 69
-8. n. : 30/f, 31/h, chap. IIIA, 35A,
-(d. : 42/4 >> 42/5) 42/4, chap. IVA, 56A,
 56B, 56C, 66A, 66B, 66C, 69A, 69B,
 78/g;
 n.t. : cons., 1/a, 34 (note), 34/2, 34/3, 54,
@@ -1233,16 +1240,10 @@ n.t. : 59/1n, 59/1o, 59/2, 60, 62/2
 56H;
 n.t. : 1A/1, 1A/4c, 1A/6, 2/2
 28. n. : 66B/2
-
-20.02.2007
-23.05.2007
-17.12.2007
-02.04.2008
-
-20.02.2007
-31.05.2007
-01.01.2008
-10.04.2008
+29. n. : 42A/3, 73A;
+n.t. : 40, 40A, 41, 42, 42A/1, 56, 75/1, 76,
+77
+30. n.t. : 56E
 
 11.11.2008
 
@@ -1307,17 +1308,13 @@ n.t. : 1A/1, 1A/4c, 1A/6, 2/2
 23.04.2021
 
 16.03.2022
+26.04.2023
 
 26.03.2022
-
-Source SILGENEVE PUBLIC, 17
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
-29. n. : 42A/3, 73A;
-26.04.2023
-n.t. : 40, 40A, 41, 42, 42A/1, 56, 75/1, 76,
-77
-
 01.06.2023
 
-Source SILGENEVE PUBLIC, 18
+11.10.2023
+
+18.10.2023
+
+Source SILGENEVE PUBLIC, 17
