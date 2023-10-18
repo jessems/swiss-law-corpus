@@ -4,8 +4,8 @@ sr: "0.451.46"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354"
 title: "Convenzione del 23 giugno 1979 sulla conservazione delle specie migratrici della fauna selvatica (con. All.)"
 lang: "it"
-version: "2021-02-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20210204/it/xml/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20210204-it-xml-2.xml"
+version: "2023-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2354_2354_2354/20231019/it/xml/fedlex-data-admin-ch-eli-cc-1996-2354_2354_2354-20231019-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,15 +15,9 @@ Traduzione
 
 Convenzione<br>sulla conservazione delle specie migratrici<br>della fauna selvatica
 
-Conclusa a Bonn il 23 giugno 1979
+Conclusa a Bonn il 23 giugno 1979<br>Approvata dall’Assemblea federale il 14 dicembre 1994[^1]<br>Strumento d’adesione depositato dalla Svizzera il 7 aprile 1995<br>Entrata in vigore per la Svizzera il 1° luglio 1995
 
-Approvata dall’Assemblea federale il 14 dicembre 1994[^1]
-
-Strumento d’adesione depositato dalla Svizzera il 7 aprile 1995
-
-Entrata in vigore per la Svizzera il 1° luglio 1995
-
-(Stato 4 febbraio 2021)
+(Stato 19 ottobre 2023)
 
 Le Parti contraenti,
 
@@ -709,109 +703,109 @@ Salvo indicazione contraria, nel caso di riferimento ad un taxon superiore alla 
 |---|---|
 | Danaidae | *Danaus plexippus* |
 
-Campo d’applicazione il 4 febbraio 2021
+Campo d’applicazione il 19 ottobre 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 19 maggio | 2015 A | 1° agosto | 2015 |
-| Albania | 25 maggio | 2001 A | 1° settembre | 2001 |
-| Algeria | 31 agosto | 2005 A | 1° dicembre | 2005 |
-| Angola | 28 aprile | 2006 A | 1° dicembre | 2006 |
+| Albania | 21 giugno | 2001 A | 1° settembre | 2001 |
+| Algeria | 14 settembre | 2005 A | 1° dicembre | 2005 |
+| Angola | 20 settembre | 2006 A | 1° dicembre | 2006 |
 | Antigua e Barbuda | 4 luglio | 2007 A | 1° ottobre | 2007 |
 | Arabia Saudita | 17 dicembre | 1990 A | 1° marzo | 1991 |
-| Argentina<sup>*</sup> | 10 ottobre | 1991 A | 1° gennaio | 1992 |
+| Argentina* | 10 ottobre | 1991 A | 1° gennaio | 1992 |
 | Armenia | 29 dicembre | 2010 A | 1° marzo | 2011 |
-| Australia | 26 giugno | 1991 A | 1° settembre | 1991 |
-| Austria | 28 marzo | 2005 A | 1° luglio | 2005 |
-| Bangladesh | 31 luglio | 2005 A | 1° dicembre | 2005 |
-| Belarus | 28 aprile | 2003 | 1° settembre | 2003 |
+| Australia* | 26 giugno | 1991 A | 1° settembre | 1991 |
+| Austria | 21 aprile | 2005 A | 1° luglio | 2005 |
+| Bahrein | 6 dicembre | 2021 A | 1° marzo | 2022 |
+| Bangladesh | 29 settembre | 2005 A | 1° dicembre | 2005 |
 | Belgio | 11 luglio | 1990 A | 1° ottobre | 1990 |
 | Benin | 14 gennaio | 1986 A | 1° aprile | 1986 |
-| Bolivia<sup>*</sup> | 16 dicembre | 2002 A | 1° marzo | 2003 |
-| Bosnia e Erzegovina | 8 settembre | 2017 B | 1° dicembre | 2017 |
+| Bielorussia | 3 giugno | 2003 | 1° settembre | 2003 |
+| Bolivia* | 16 dicembre | 2002 A | 1° marzo | 2003 |
+| Bosnia ed Erzegovina | 8 settembre | 2017 A | 1° dicembre | 2017 |
 | Brasile | 2 luglio | 2015 A | 1° ottobre | 2015 |
 | Bulgaria | 30 agosto | 1999 A | 1° novembre | 1999 |
 | Burkina Faso | 9 ottobre | 1989 A | 1° gennaio | 1990 |
 | Burundi | 18 aprile | 2011 A | 1° luglio | 2011 |
 | Camerun | 7 settembre | 1981 | 1° novembre | 1983 |
-| Capo Verde | 14 dicembre | 2005 A | 1° maggio | 2006 |
-| Ceca, Repubblica | 8 febbraio | 1994 A | 1° maggio | 1994 |
-| Centrafricana, Repubblica | 14 settembre | 2018 | 1° dicembre | 2018 |
-| Ciad | 23 giugno | 1997 | 1° settembre | 1997 |
+| Capo Verde | 18 gennaio | 206 A | 1° aprile | 2006 |
+| Ciad | 18 giugno | 1997 | 1° settembre | 1997 |
 | Cile | 15 settembre | 1981 A | 1° novembre | 1983 |
-| Cina<sup>*</sup> |  |  |  |  |
-| Hong Kong | 4 giugno | 1997 | 1° luglio | 1997 |
+| Cina |  |  |  |  |
+| Hong Kong | 1° aprile | 1997 | 1° luglio | 1997 |
 | Cipro | 2 agosto | 2001 A | 1° novembre | 2001 |
-| Congo (Brazzaville) | 4 ottobre | 1999 A | 1° gennaio | 2000 |
+| Congo (Brazzaville) | 1° ottobre | 1999 A | 1° gennaio | 2000 |
 | Congo (Kinshasa) | 22 giugno | 1990 A | 1° settembre | 1990 |
 | Costa Rica | 25 maggio | 2007 A | 1° agosto | 2007 |
-| Côte d’Ivoire | 7 gennaio | 2003 | 1° luglio | 2003 |
-| Croazia | 17 luglio | 2000 A | 1° ottobre | 2000 |
+| Croazia | 3 luglio | 2000 A | 1° ottobre | 2000 |
 | Cuba | 6 novembre | 2007 A | 1° febbraio | 2008 |
-| Danimarca<sup>a *</sup> | 5 agosto | 1982 | 1° novembre | 1983 |
+| Costa d’Avorio | 23 aprile | 2003 | 1° luglio | 2003 |
+| Danimarca* <sup>a</sup> | 5 agosto | 1982 | 1° novembre | 1983 |
+| Isole Færøer | 7 aprile | 1989 | 7 aprile | 1989 |
 | Ecuador | 21 novembre | 2003 A | 1° febbraio | 2004 |
 | Egitto | 11 febbraio | 1982 | 1° novembre | 1983 |
-| Emirati Arabi Uniti | 1° febbraio | 2016 B | 1° maggio | 2016 |
+| Emirati Arabi Uniti | 1° febbraio | 2016 A | 1° maggio | 2016 |
 | Eritrea | 24 novembre | 2004 A | 1° febbraio | 2005 |
 | Estonia | 9 luglio | 2008 A | 1° ottobre | 2008 |
 | Eswatini | 22 ottobre | 2012 A | 1° gennaio | 2013 |
 | Etiopia | 23 ottobre | 2009 A | 1° gennaio | 2010 |
-| Figi | 4 gennaio | 2013 A | 1° aprile | 2013 |
+| Figi | 23 gennaio | 2013 A | 1° aprile | 2013 |
 | Filippine | 15 novembre | 1993 | 1° febbraio | 1994 |
 | Finlandia | 3 ottobre | 1988 A | 1° gennaio | 1989 |
-| Francia<sup>*</sup> | 23 aprile | 1990 | 1° luglio | 1990 |
+| Francia* | 23 aprile | 1990 | 1° luglio | 1990 |
 | Gabon | 23 maggio | 2008 A | 1° agosto | 2008 |
-| Gambia | 14 dicembre | 2000 A | 1° agosto | 2001 |
-| Georgia | 15 marzo | 2000 A | 1° giugno | 2000 |
+| Gambia | 25 gennaio | 2001 A | 1° agosto | 2001 |
+| Georgia | 6 marzo | 2000 A | 1° giugno | 2000 |
 | Germania | 31 luglio | 1984 | 1° ottobre | 1984 |
 | Ghana | 19 gennaio | 1988 A | 1° aprile | 1988 |
-| Gibuti | 6 dicembre | 2003 A | 1° novembre | 2004 |
-| Giordania | 30 ottobre | 2000 A | 1° marzo | 2001 |
+| Gibuti | 1° agosto | 2004 A | 1° novembre | 2004 |
+| Giordania | 21 dicembre | 2000 A | 1° marzo | 2001 |
 | Grecia | 29 luglio | 1999 | 1° ottobre | 1999 |
+| Guinea equatoriale | 19 maggio | 2010 | 1° agosto | 2010 |
 | Guinea | 21 maggio | 1993 A | 1° agosto | 1993 |
-| Guinea Equatoriale | 19 maggio | 2010 | 1° agosto | 2010 |
 | Guinea-Bissau | 19 giugno | 1995 A | 1° settembre | 1995 |
 | Honduras | 9 gennaio | 2007 A | 1° aprile | 2007 |
 | India | 4 maggio | 1982 | 1° novembre | 1983 |
-| Irak | 11 maggio | 2016 B | 1° agosto | 2016 |
 | Iran | 13 novembre | 2007 A | 1° febbraio | 2008 |
+| Iraq | 11 maggio | 2016 A | 1° agosto | 2016 |
 | Irlanda | 5 agosto | 1983 | 1° novembre | 1983 |
-| Isole Cook | 8 maggio | 2006 A | 1° agosto | 2006 |
 | Israele | 17 maggio | 1983 A | 1° novembre | 1983 |
 | Italia | 26 agosto | 1983 | 1° novembre | 1983 |
-| Kazakistan | 14 gennaio | 2006 A | 1° maggio | 2006 |
+| Kazakistan | 1° febbraio | 2006 A | 1° maggio | 2006 |
 | Kenya | 26 febbraio | 1999 A | 1° maggio | 1999 |
 | Kirghizistan | 20 febbraio | 2014 A | 1° maggio | 2014 |
 | Lettonia | 26 aprile | 1999 A | 1° luglio | 1999 |
 | Libano | 11 marzo | 2019 A | 1° giugno | 2019 |
-| Liberia | 13 agosto | 2004 A | 1° dicembre | 2004 |
-| Libia | 24 giugno | 2002 A | 1° settembre | 2002 |
+| Liberia | 28 settembre | 2004 A | 1° dicembre | 2004 |
+| Libia | 25 giugno | 2002 A | 1° settembre | 2002 |
 | Liechtenstein | 18 agosto | 1997 A | 1° novembre | 1997 |
-| Lituania | 8 ottobre | 2001 A | 1° febbraio | 2002 |
+| Lituania | 20 novembre | 2001 A | 1° febbraio | 2002 |
 | Lussemburgo | 30 novembre | 1982 | 1° novembre | 1983 |
 | Macedonia del Nord | 26 agosto | 1999 A | 1° novembre | 1999 |
 | Madagascar | 13 ottobre | 2006 | 1° gennaio | 2007 |
 | Malawi | 24 giugno | 2019 A | 1° settembre | 2019 |
 | Maldive | 7 agosto | 2019 A | 1° novembre | 2019 |
-| Mali | 28 luglio | 1987 A | 1° ottobre | 1987 |
+| Mali | 20 luglio | 1987 A | 1° ottobre | 1987 |
 | Malta | 1° marzo | 2001 A | 1° giugno | 2001 |
-| Marocco<sup>*</sup> | 12 agosto | 1993 | 1° novembre | 1993 |
+| Marocco* | 12 agosto | 1993 | 1° novembre | 1993 |
 | Mauritania | 7 aprile | 1998 | 1° luglio | 1998 |
 | Maurizio* | 22 marzo | 2004 A | 1° giugno | 2004 |
 | Moldova | 8 gennaio | 2001 A | 1° aprile | 2001 |
 | Monaco | 1° marzo | 1993 A | 1° giugno | 1993 |
-| Mongolia | 29 luglio | 1999 A | 1° novembre | 1999 |
+| Mongolia | 24 agosto | 1999 A | 1° novembre | 1999 |
 | Montenegro | 9 dicembre | 2008 A | 1° marzo | 2009 |
 | Mozambico | 18 maggio | 2009 A | 1° agosto | 2009 |
 | Niger | 3 luglio | 1980 | 1° novembre | 1983 |
 | Nigeria | 15 ottobre | 1986 A | 1° gennaio | 1987 |
-| Norvegia | 30 maggio | 1985 | 1° agosto | 1985 |
+| Norvegia* | 30 maggio | 1985 | 1° agosto | 1985 |
 | Nuova Zelanda | 7 luglio | 2000 A | 1° ottobre | 2000 |
-| Paesi Bassi<sup>*</sup> | 5 giugno | 1981 | 1° novembre | 1983 |
-| Aruba | 30 dicembre | 1985 | 1° gennaio | 1986 |
-| Curaçao | 5 giugno | 1981 | 1° novembre | 1983 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 5 giugno | 1981 | 1° novembre | 1983 |
-| Sint Maarten | 5 giugno | 1981 | 1° novembre | 1983 |
+| Isole Cook | 8 maggio | 2006 A | 1° agosto | 2006 |
+| Paesi Bassi* | 5 giugno | 1981 | 1° novembre | 1983 |
+| Aruba | 5 giugno | 1981 | 1° gennaio | 1986 |
+| Curaçao | 10 ottobre | 2010 | 10 ottobre | 2010 |
+| Parte caraibica <br>(Bonaire, Sint Eustatius e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
+| Sint Maarten | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Pakistan | 22 settembre | 1987 A | 1° dicembre | 1987 |
 | Palau | 20 novembre | 2007 A | 1° febbraio | 2008 |
 | Panama | 20 febbraio | 1989 A | 1° maggio | 1989 |
@@ -819,17 +813,31 @@ Campo d’applicazione il 4 febbraio 2021
 | Perù | 20 marzo | 1997 A | 1° giugno | 1997 |
 | Polonia | 1° febbraio | 1996 A | 1° maggio | 1996 |
 | Portogallo | 21 gennaio | 1981 | 1° novembre | 1983 |
-| Regno Unito<sup>*</sup> | 23 luglio | 1985 | 1° ottobre | 1985 |
+| Regno Unito* | 23 luglio | 1985 | 1° ottobre | 1985 |
+| Akrotiri e Dhekelia | 23 luglio | 1985 | 1° ottobre | 1985 |
+| Bermuda | 23 luglio | 1985 | 1° ottobre | 1985 |
+| Gibilterra | 23 luglio | 1985 | 1° ottobre | 1985 |
+| Guernesey | 23 luglio | 1985 | 1° ottobre | 1985 |
 | Isola di Man | 20 agosto | 1992 | 1° novembre | 1992 |
-| Repubblica dominicana | 23 agosto | 2017 B | 1° novembre | 2017 |
+| Isole Caimane | 23 luglio | 1985 | 1° ottobre | 1985 |
+| Isole Falkland e dipendenze (Georgia del Sud e Isole <br>Sandwich del Sud) | 23 luglio | 1985 | 1° ottobre | 1985 |
+| Isole Turche e Caicos | 23 luglio | 1985 | 1° ottobre | 1985 |
+| Isole Vergini britanniche | 23 luglio | 1985 | 1° ottobre | 1985 |
+| Jersey | 23 luglio | 1985 | 1° ottobre | 1985 |
+| Montserrat | 23 luglio | 1985 | 1° ottobre | 1985 |
+| Sant’Elena e dipendenze <br>(Ascension e Tristan da Cunha) | 23 luglio | 1985 | 1° ottobre | 1985 |
+| Territorio britannico dell’Oceano Indiano | 23 luglio | 1985 | 1° ottobre | 1985 |
+| gruppo Isole Pitcairn (Ducie, <br>Oeno, Henderson e Pitcairn) | 23 luglio | 1985 | 1° ottobre | 1985 |
+| Rep. Centrafricana | 14 settembre | 2018 | 1° dicembre | 2018 |
+| Repubblica Ceca | 8 febbraio | 1994 A | 1° maggio | 1994 |
+| Repubblica Dominicana | 23 agosto | 2017 A | 1° novembre | 2017 |
 | Romania | 14 aprile | 1998 A | 1° luglio | 1998 |
-| Ruanda | 18 ottobre | 2004 A | 1° giugno | 2005 |
+| Ruanda | 7 marzo | 2005 A | 1° giugno | 2005 |
 | Samoa | 31 agosto | 2005 A | 1° novembre | 2005 |
-| São Tomé e Príncipe | 22 luglio | 2001 A | 1° dicembre | 2001 |
-| Seicelle | 4 febbraio | 2005 A | 1° agosto | 2005 |
+| Seycelles | 26 maggio | 2005 A | 1° agosto | 2005 |
 | Senegal | 18 marzo | 1988 A | 1° giugno | 1988 |
 | Serbia | 11 dicembre | 2007 A | 1° marzo | 2008 |
-| Siria<sup>*</sup> | 31 marzo | 2003 | 1° luglio | 2003 |
+| Siria* | 31 marzo | 2003 | 1° giugno | 2003 |
 | Slovacchia | 14 dicembre | 1994 A | 1° marzo | 1995 |
 | Slovenia | 20 novembre | 1998 A | 1° febbraio | 1999 |
 | Somalia | 11 novembre | 1985 | 1° febbraio | 1986 |
@@ -838,7 +846,8 @@ Campo d’applicazione il 4 febbraio 2021
 | Sudafrica | 27 settembre | 1991 A | 1° dicembre | 1991 |
 | Svezia | 9 giugno | 1983 | 1° novembre | 1983 |
 | Svizzera | 7 aprile | 1995 A | 1° luglio | 1995 |
-| Tagikistan | 13 novembre | 2000 A | 1° febbraio | 2001 |
+| São Tomé e Príncipe | 24 settembre | 2001 A | 1° dicembre | 2001 |
+| Tagikistan | 20 novembre | 200 A | 1° febbraio | 2001 |
 | Tanzania | 23 aprile | 1999 A | 1° luglio | 1999 |
 | Togo | 9 novembre | 1995 | 1° febbraio | 1996 |
 | Trinidad e Tobago | 28 settembre | 2018 A | 1° dicembre | 2018 |
@@ -847,13 +856,12 @@ Campo d’applicazione il 4 febbraio 2021
 | Ucraina | 2 agosto | 1999 A | 1° novembre | 1999 |
 | Uganda | 16 maggio | 2000 | 1° agosto | 2000 |
 | Ungheria | 12 luglio | 1983 A | 1° novembre | 1983 |
-| Unione europea | 1° agosto | 1983 S | 1° novembre | 1983 |
+| Unione europea (UE)* | 1° agosto | 1983 S | 1° novembre | 1983 |
 | Uruguay | 1° febbraio | 1990 A | 1° maggio | 1990 |
 | Uzbekistan | 12 giugno | 1998 A | 1° settembre | 1998 |
 | Yemen | 30 settembre | 2006 A | 1° dicembre | 2006 |
 | Zimbabwe | 1° marzo | 2012 A | 1° giugno | 2012 |
-| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in tedesco possono essere consultati sul sito Internet del Governo tedesco: <br>www.auswaertiges-amt.de>de>aussenpolitik>themen/internationales-recht>vertraege oppure richiesti alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>La Conv. non vale né per la Groenlandia né per le Isole Färöer. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in tedesco e inglese, può essere consultato sul sito Internet del Depositario (Governo della Repubblica Federale di Germania): www.auswaertiges-amt.de > Aussen- und Europapolitik > Regelbasierte internationale Ordnung > Völkerrecht / Internationales Recht oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alla Groenlandia.[tab] |  |  |  |  |
 
 [^1]: RU 1996 2354; FF 1994 III 841 RU 1996 2353
 [^2]: Finora inclusa in Gorilla gorilla
