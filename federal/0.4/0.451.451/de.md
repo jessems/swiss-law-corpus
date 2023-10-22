@@ -4,24 +4,26 @@ sr: "0.451.451"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/380_380_380"
 title: "Protokoll vom 3. Dezember 1982 zur Änderung des Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung"
 lang: "de"
-version: "2016-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20160711/de/xml/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20160711-de-xml-2.xml"
+version: "2023-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/380_380_380/20231023/de/xml/fedlex-data-admin-ch-eli-cc-1987-380_380_380-20231023-de-xml-2.xml"
 format: "akn"
 ---
 
 0.451.451
 
-Übersetzung*[^1]*
+<sup></sup>AS **1987** 380
+
+Übersetzung
 
 Protokoll<br>zur Änderung des Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser‑ und Watvögel, von internationaler Bedeutung
 
-Abgeschlossen in Paris am 3. Dezember 1982<br>Von der Schweiz unterzeichnet am 30. Mai 1984[^2]<br>In Kraft getreten für die Schweiz am 1. Oktober 1986
+Abgeschlossen in Paris am 3. Dezember 1982<br>Von der Schweiz unterzeichnet am 30. Mai 1984[^1]<br>In Kraft getreten für die Schweiz am 1. Oktober 1986
 
-(Stand am 11. Juli 2016)
+(Stand am 23. Oktober 2023)
 
 Die Vertragsparteien,
 
-in der Erwägung, dass es für die Wirksamkeit des am 2. Februar 1971[^3] in Ramsar beschlossenen Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser‑ und Watvögel, von internationaler Bedeutung (im folgenden als «Übereinkommen» bezeichnet) unerlässlich ist, die Zahl der Vertragsparteien zu erhöhen,
+in der Erwägung, dass es für die Wirksamkeit des am 2. Februar 1971[^2] in Ramsar beschlossenen Übereinkommens über Feuchtgebiete, insbesondere als Lebensraum für Wasser‑ und Watvögel, von internationaler Bedeutung (im folgenden als «Übereinkommen» bezeichnet) unerlässlich ist, die Zahl der Vertragsparteien zu erhöhen,
 
 in dem Bewusstsein, dass die Aufnahme weiterer verbindlicher Sprachfassungen eine grössere Teilnahme an dem Übereinkommen erleichtern würde,
 
@@ -35,7 +37,7 @@ Zwischen Artikel 10 und Artikel 11 des Übereinkommens wird folgender Artikel ei
 
 ## Art. 10<sup>bis</sup>
 
-...[^4]
+...[^3]
 
 ###### Art. 2
 
@@ -82,7 +84,7 @@ Dieses Protokoll liegt vom 3. Dezember 1982 an am Sitz der Unesco in Paris zur U
 - c) Hinterlegungen von Beitrittsurkunden zu diesem Protokoll;
 - d) dem Zeitpunkt des Inkrafttretens dieses Protokolls.
 
-<sup>3.</sup> Sobald dieses Protokoll in Kraft getreten ist, lässt der Verwahrer es nach Artikel 102 der Charta[^5] beim Sekretariat der Vereinten Nationen registrieren.
+<sup>3.</sup> Sobald dieses Protokoll in Kraft getreten ist, lässt der Verwahrer es nach Artikel 102 der Charta[^4] beim Sekretariat der Vereinten Nationen registrieren.
 
 *Zu Urkund dessen* haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 
@@ -90,16 +92,17 @@ Geschehen zu Paris am 3. Dezember 1982.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 11. Juli 2016
+Geltungsbereich am 23. Oktober 2023
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N)<br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 9. September | 1988 B | 9. September | 1988 |
 | Albanien | 31. Oktober | 1995 B | 29. Februar | 1996 |
+| Andorra | 23. Juli | 2012 | 23. November | 2012 |
+| Angola | 10. Juni | 2021 B | 10. Oktober | 2021 |
 | Antigua und Barbuda | 2. Juni | 2005 B | 2. Oktober | 2005 |
 | Äquatorialguinea | 2. Juni | 2003 B | 2. Oktober | 2003 |
-| Ägypten | 9. September | 1988 B | 9. Januar | 1989 |
-| Argentinien | 4. Mai | 1992 | 4. September | 1992 |
+| Argentinien<sup>*</sup> | 4. Mai | 1992 | 4. September | 1992 |
 | Armenien | 6. Juli | 1993 B | 6. November | 1993 |
 | Aserbaidschan | 21. Mai | 2001 B | 21. September | 2001 |
 | Australien | 12. August | 1983 B | 1. Oktober | 1986 |
@@ -108,6 +111,7 @@ Geltungsbereich am 11. Juli 2016
 | Bangladesch | 21. Mai | 1992 B | 21. September | 1992 |
 | Barbados | 12. Dezember | 2005 B | 12. April | 2006 |
 | Belarus | 10. September | 1999 N | 21. Dezember | 1991 |
+| Belgien | 28. Oktober | 1998 B | 28. Oktober | 1998 |
 | Belize | 22. April | 1998 B | 22. August | 1998 |
 | Benin | 24. Januar | 2000 B | 24. Mai | 2000 |
 | Bhutan | 7. Mai | 2012 B | 7. September | 2012 |
@@ -119,16 +123,17 @@ Geltungsbereich am 11. Juli 2016
 | Burundi | 5. Juni | 2002 B | 5. Oktober | 2002 |
 | Chile | 14. Februar | 1985 | 1. Oktober | 1986 |
 | China | 31. März | 1992 B | 31. Juli | 1992 |
-| Hongkong<sup>a</sup> | 9. Juni | 1997 | 1. Juli | 1997 |
+| Hongkong | 9. Juni | 1997 | 1. Juli | 1997 |
 | Costa Rica | 27. Dezember | 1991 | 27. April | 1992 |
 | Côte d’Ivoire | 27. Februar | 1996 B | 27. Juni | 1996 |
-| Dänemark | 3. Dezember | 1982 U | 1. Oktober | 1986 |
 | Deutschland | 13. Januar | 1983 U | 1. Oktober | 1986 |
 | Dominikanische Republik | 15. Mai | 2002 B | 15. September | 2002 |
 | Dschibuti | 22. November | 2002 B | 22. März | 2003 |
+| Dänemark | 3. Dezember | 1982 U | 1. Oktober | 1986 |
 | Ecuador | 7. September | 1990 B | 7. Januar | 1991 |
 | El Salvador | 22. Januar | 1999 | 22. Mai | 1999 |
 | Estland | 29. März | 1994 | 29. Juli | 1994 |
+| Eswatini | 15. Februar | 2013 B | 15. Juni | 2013 |
 | Fidschi | 11. April | 2006 B | 11. August | 2006 |
 | Finnland | 15. Mai | 1984 | 1. Oktober | 1986 |
 | Frankreich | 26. Juli | 1984 | 1. Oktober | 1986 |
@@ -136,7 +141,7 @@ Geltungsbereich am 11. Juli 2016
 | Gambia | 16. September | 1996 | 16. Januar | 1997 |
 | Georgien | 7. Februar | 1997 B | 7. Juni | 1997 |
 | Ghana | 22. Februar | 1988 B | 22. Juni | 1988 |
-| Grenada | 22. Mai | 2012 | 22. September | 2012 |
+| Grenada | 22. Mai | 2012 B | 22. September | 2012 |
 | Griechenland | 2. Juni | 1988 B | 2. Juni | 1988 |
 | Guatemala | 26. Juni | 1990 B | 26. Oktober | 1990 |
 | Guinea | 18. November | 1992 B | 18. März | 1993 |
@@ -158,16 +163,20 @@ Geltungsbereich am 11. Juli 2016
 | Kamerun | 20. März | 2006 B | 20. Juli | 2006 |
 | Kanada | 2. Juni | 1983 U | 1. Oktober | 1986 |
 | Kap Verde | 18. Juli | 2005 | 18. November | 2005 |
-| Kasachstan | 2. Januar | 2007 | 2. Mai | 2007 |
+| Kasachstan | 2. Januar | 2007 B | 2. Mai | 2007 |
 | Kenia | 5. Juni | 1990 B | 5. Oktober | 1990 |
-| Kirgisistan | 12. November | 2002 B | 12. Februar | 2003 |
+| Kirgisistan | 12. November | 2002 B | 12. März | 2003 |
+| Kiribati | 3. April | 2013 B | 3. August | 2013 |
 | Kolumbien | 18. Juni | 1998 B | 18. Oktober | 1998 |
 | Komoren | 9. Februar | 1995 B | 9. Juni | 1995 |
 | Kongo (Brazzaville) | 18. Juni | 1998 B | 18. Oktober | 1998 |
 | Kongo (Kinshasa) | 18. Januar | 1996 B | 18. Mai | 1996 |
+| Korea (Nord-) | 16. Januar | 2018 B | 16. Mai | 2018 |
 | Korea (Süd-) | 28. März | 1997 B | 28. Juli | 1997 |
+| Kroatien | 19. November | 1992 N | 8. Oktober | 1991 |
 | Kuba | 12. April | 2001 | 12. August | 2001 |
 | Kuwait | 5. Mai | 2015 B | 5. September | 2015 |
+| Laos | 28. Mai | 2010 B | 28. September | 2010 |
 | Lesotho | 1. Juli | 2004 B | 1. November | 2004 |
 | Lettland | 25. Juli | 1995 B | 25. November | 1995 |
 | Libanon | 16. April | 1999 B | 16. August | 1999 |
@@ -186,7 +195,7 @@ Geltungsbereich am 11. Juli 2016
 | Mauritius | 30. Mai | 2001 | 30. September | 2001 |
 | Mexiko | 4. Juli | 1986 B | 1. Oktober | 1986 |
 | Moldau | 20. Juni | 2000 B | 20. Oktober | 2000 |
-| Monaco | 20. August | 1997 | 20. Dezember | 1997 |
+| Monaco | 20. August | 1997 B | 20. Dezember | 1997 |
 | Mongolei | 8. Dezember | 1997 B | 8. April | 1998 |
 | Montenegro | 26. April | 2007 N | 3. Juni | 2006 |
 | Mosambik | 3. August | 2004 B | 3. Dezember | 2004 |
@@ -198,7 +207,7 @@ Geltungsbereich am 11. Juli 2016
 | Niederlande | 12. Oktober | 1983 | 1. Oktober | 1986 |
 | Aruba | 12. Oktober | 1983 | 1. Oktober | 1986 |
 | Curaçao | 12. Oktober | 1983 | 1. Oktober | 1986 |
-| Karibische Gebiete <br> (Bonaire, Sint Eustatius <br> und Saba) | 12. Oktober | 1983 | 1. Oktober | 1986 |
+| Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba) | 12. Oktober | 1983 | 1. Oktober | 1986 |
 | Sint Maarten | 12. Oktober | 1983 | 1. Oktober | 1986 |
 | Niger | 30. April | 1987 U | 30. August | 1987 |
 | Nigeria | 2. Oktober | 2000 B | 2. Februar | 2001 |
@@ -213,33 +222,33 @@ Geltungsbereich am 11. Juli 2016
 | Peru | 30. März | 1992 | 30. März | 1992 |
 | Philippinen | 8. Juli | 1994 B | 8. November | 1994 |
 | Polen | 8. Februar | 1984 B | 1. Oktober | 1986 |
-| Portugal | 18. Dezember | 1984 B | 1. Oktober | 1986 |
+| Portugal | 18. Dezember | 1984 U | 1. Oktober | 1986 |
 | Ruanda | 1. Dezember | 2005 B | 1. April | 2006 |
-| Rumänien | 21. Mai | 1991 B | 21. Mai | 1991 |
 | Russland | 11. Februar | 1992 B | 11. Februar | 1992 |
 | Sambia | 28. August | 1991 B | 28. Dezember | 1991 |
 | Samoa | 6. Oktober | 2004 B | 6. Februar | 2005 |
-| São Tomé und Príncipe | 21. August | 2006 | 21. Dezember | 2006 |
 | Schweden | 3. Mai | 1984 U | 1. Oktober | 1986 |
 | Schweiz | 30. Mai | 1984 U | 1. Oktober | 1986 |
 | Senegal | 15. Mai | 1985 | 1. Oktober | 1986 |
+| Serbien | 3. Juli | 2001 N | 27. April | 1992 |
 | Seychellen | 22. November | 2004 B | 22. März | 2005 |
 | Sierra Leone | 13. Dezember | 1999 B | 13. April | 2000 |
 | Simbabwe | 3. Januar | 2013 B | 3. Mai | 2013 |
 | Slowakei | 31. März | 1993 N | 1. Januar | 1993 |
-| Slowenien | 13. April | 2004 B | 13. August | 2004 |
+| Slowenien | 13. April | 2004 B | 13. April | 2004 |
 | Spanien | 27. Mai | 1987 | 27. Mai | 1987 |
 | Sri Lanka | 15. Juni | 1990 B | 15. Oktober | 1990 |
 | St. Lucia | 19. Februar | 2002 B | 19. Juni | 2002 |
+| Sudan | 7. Januar | 2005 B | 7. Mai | 2005 |
+| Syrien<sup>*</sup> | 5. März | 1998 B | 5. Juli | 1998 |
+| São Tomé und Príncipe | 21. August | 2006 B | 21. Dezember | 2006 |
 | Südafrika | 26. Mai | 1983 U | 1. Oktober | 1986 |
-| Südsudan | 10. Juni | 2013 B | 10. Juni | 2013 |
-| Syrien | 5. März | 1998 B | 5. Juli | 1998 |
+| Südsudan | 10. Juni | 2013 B | 10. Oktober | 2013 |
 | Tadschikistan | 18. Juli | 2001 B | 18. November | 2001 |
 | Tansania | 13. April | 2000 B | 13. August | 2000 |
 | Thailand | 13. Mai | 1998 | 13. September | 1998 |
 | Togo | 4. Juli | 1995 B | 4. November | 1995 |
 | Trinidad und Tobago | 21. Dezember | 1992 B | 21. April | 1993 |
-| Tschad | 13. Juni | 1990 | 13. Oktober | 1990 |
 | Tschechische Republik | 26. März | 1993 N | 1. Januar | 1993 |
 | Tunesien | 15. Mai | 1987 B | 15. Mai | 1987 |
 | Turkmenistan | 3. März | 2009 B | 3. Juli | 2009 |
@@ -248,31 +257,30 @@ Geltungsbereich am 11. Juli 2016
 | Ukraine | 15. Juli | 1997 N | 11. Februar | 1977 |
 | Ungarn | 28. August | 1986 B | 1. Oktober | 1986 |
 | Usbekistan | 8. Oktober | 2001 B | 8. Februar | 2002 |
+| Vanuatu | 4. Juli | 2019 B | 4. November | 2019 |
 | Venezuela | 23. November | 1988 B | 23. November | 1988 |
-| Vereinigte Arabische Emirate | 29. August | 2007 | 29. Dezember | 2007 |
+| Vereinigte Arabische Emirate | 29. August | 2007 B | 29. Dezember | 2007 |
 | Vereinigte Staaten | 18. Dezember | 1986 | 18. Dezember | 1986 |
 | Vereinigtes Königreich* | 19. April | 1984 | 1. Oktober | 1986 |
 | Akrotiri und Dhekelia | 28. Juni | 2002 B | 28. Oktober | 2002 |
 | Bermudas | 19. April | 1984 | 1. Oktober | 1986 |
-| Britisches Territorium im <br> Indischen Ozean | 8. September | 1998 | 8. Januar | 1999 |
-| Falkland-Inseln und <br> abhängige Gebiete <br> (Südgeorgien und Südli- <br> che Sandwich-Inseln) | 19. April | 1984 | 1. Oktober | 1986 |
+| Britisches Territorium <br> im Indischen Ozean | 8. September | 1998 | 8. Januar | 1999 |
+| Falkland-Inseln und abhängige<br> Gebiete (Südgeorgien und <br> Südliche Sandwich-Inseln) | 19. April | 1984 | 1. Oktober | 1986 |
 | Gibraltar | 19. April | 1984 | 1. Oktober | 1986 |
 | Guernsey | 8. September | 1998 | 8. Januar | 1999 |
+| Hongkong | 19. April | 1984 | 1. Oktober | 1986 |
 | Jersey | 19. April | 1984 | 1. Oktober | 1986 |
 | Kaimaninseln | 19. April | 1984 | 1. Oktober | 1986 |
 | Montserrat | 19. April | 1984 | 1. Oktober | 1986 |
-| Pitcairn-Inseln (Ducie, <br> Oeno, Henderson und <br> Pitcairn) | 19. April | 1984 | 1. Oktober | 1986 |
-| St. Helena und Nebengebiete <br> (Ascension und Tristan <br> da Cunha) | 19. April | 1984 | 1. Oktober | 1986 |
+| Pitcairn-Inseln (Ducie, Oeno,<br> Henderson und Pitcairn) | 19. April | 1984 | 1. Oktober | 1986 |
+| St. Helena und Nebengebiete<br> (Ascension und Tristan da Cunha) | 19. April | 1984 | 1. Oktober | 1986 |
 | Turks- und Caicosinseln | 19. April | 1984 | 1. Oktober | 1986 |
 | Vietnam | 20. September | 1988 B | 20. Januar | 1989 |
 | Zentralafrikanische Republik | 5. Dezember | 2005 B | 5. April | 2006 |
 | Zypern | 11. Juli | 2001 B | 11. November | 2001 |
-| * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der UNESCO eingesehen werden: http://www.unesco.org/new/en/unesco/ |  |  |  |  |
-| <sup>a</sup> Vom 1. Okt. 1986 bis zum 30. Juni 1997 war das Prot. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 <br>bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. <br>Auf Grund der chinesischen Erklärung vom 9. Juni 1997 ist das Prot. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur (UNESCO): www.unesco.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.[tab] |  |  |  |  |
 
-[^1]: AS 1987 380 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: Ohne Ratifikationsvorbehalt.
-[^3]: SR 0.451.45
-[^4]: Text eingefügt im genannten Übereink.
-[^5]: SR 0.120
+[^1]: Ohne Ratifikationsvorbehalt.
+[^2]: SR 0.451.45
+[^3]: Text eingefügt im genannten Übereink.
+[^4]: SR 0.120
