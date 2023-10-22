@@ -4,8 +4,8 @@ sr: "0.451.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139"
 title: "Übereinkommen vom 2. Februar 1971 über Feuchtgebiete, insbesondere als Lebensraum für Wasser- und Watvögel, von internationaler Bedeutung"
 lang: "de"
-version: "2016-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20160707/de/xml/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20160707-de-xml-2.xml"
+version: "2023-10-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1139_1139_1139/20231023/de/xml/fedlex-data-admin-ch-eli-cc-1976-1139_1139_1139-20231023-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Originaltext
 
 Abgeschlossen in Ramsar am 2. Februar 1971 <br>Von der Bundesversammlung genehmigt am 19. Juni 1975[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Januar 1976 <br>In Kraft getreten für die Schweiz am 16. Mai 1976
 
-(Stand am 7. Juli 2016)
+(Stand am 23. Oktober 2023)
 
 Die Vertragsparteien,
 
@@ -176,49 +176,53 @@ Geschehen zu Ramsar am 2. Februar 1971 in einer einzigen Urschrift in deutscher,
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 7. Juli 2016
+Geltungsbereich am 23. Okt. 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
-| Ägypten | 9. September | 1988 | 9. Januar | 1989 |
+| Ägypten | 9. September | 1988 | 9. September | 1988 |
 | Albanien | 31. Oktober | 1995 B | 29. Februar | 1996 |
 | Algerien | 4. November | 1983 B | 4. März | 1984 |
 | Andorra | 23. Juli | 2012 | 23. November | 2012 |
+| Angola | 10. Juni | 2021 B | 10. Oktober | 2021 |
 | Antigua und Barbuda | 2. Juni | 2005 B | 2. Oktober | 2005 |
 | Äquatorialguinea | 2. Juni | 2003 B | 2. Oktober | 2003 |
-| Argentinien | 4. Mai | 1992 | 4. September | 1992 |
+| Argentinien<sup>*</sup> | 4. Mai | 1992 | 4. September | 1992 |
 | Armenien | 6. Juli | 1993 B | 6. November | 1993 |
 | Aserbaidschan | 21. Mai | 2001 B | 21. September | 2001 |
 | Australien | 8. Mai | 1974 U | 21. Dezember | 1975 |
+| Bahamas | 7. Februar | 1997 | 7. Juni | 1997 |
 | Bahrain | 27. Oktober | 1997 B | 27. Februar | 1998 |
 | Bangladesch | 21. Mai | 1992 B | 21. September | 1992 |
 | Barbados | 12. Dezember | 2005 B | 12. April | 2006 |
 | Belarus | 10. September | 1999 N | 21. Dezember | 1991 |
-| Belgien* | 4. März | 1986 | 4. Juli | 1986 |
+| Belgien | 4. März | 1986 | 4. Juli | 1986 |
 | Belize | 22. April | 1998 B | 22. August | 1998 |
 | Benin | 24. Januar | 2000 B | 24. Mai | 2000 |
 | Bhutan | 7. Mai | 2012 B | 7. September | 2012 |
 | Bolivien | 27. Juni | 1990 B | 27. Oktober | 1990 |
 | Bosnien und Herzegowina | 24. September | 2001 N | 1. März | 1992 |
+| Botsuana | 9. Dezember | 1996 B | 9. April | 1997 |
 | Brasilien | 24. Mai | 1993 B | 24. September | 1993 |
-| Bulgarien* | 24. September | 1975 U | 24. Januar | 1976 |
+| Bulgarien<sup>*</sup> | 24. September | 1975 U | 24. Januar | 1976 |
 | Burkina Faso | 27. Juni | 1990 B | 27. Oktober | 1990 |
 | Burundi | 5. Juni | 2002 B | 5. Oktober | 2002 |
 | Chile | 27. Juli | 1981 B | 27. November | 1981 |
 | China | 31. März | 1992 B | 31. Juli | 1992 |
-| Hongkong <sup>a</sup> | 9. Juni | 1997 | 1. Juli | 1997 |
+| Hongkong | 9. Juni | 1997 | 1. Juli | 1997 |
 | Costa Rica | 27. Dezember | 1991 | 27. April | 1992 |
 | Côte d’Ivoire | 27. Februar | 1996 B | 27. Juni | 1996 |
-| Dänemark* | 2. September | 1977 B | 2. Januar | 1978 |
-| Deutschland* | 25. Februar | 1976 | 25. Juni | 1976 |
+| Deutschland<sup>*</sup> | 25. Februar | 1976 | 25. Juni | 1976 |
 | Dominikanische Republik | 15. Mai | 2002 B | 15. September | 2002 |
 | Dschibuti | 22. November | 2002 B | 22. März | 2003 |
+| Dänemark<sup>*</sup> | 2. September | 1977 B | 2. Januar | 1978 |
 | Ecuador | 7. September | 1990 B | 7. Januar | 1991 |
 | El Salvador | 22. Januar | 1999 | 22. Mai | 1999 |
 | Estland | 29. März | 1994 | 29. Juli | 1994 |
+| Eswatini | 15. Februar | 2013 B | 15. Juni | 2013 |
 | Fidschi | 11. April | 2006 B | 11. August | 2006 |
 | Finnland | 28. Mai | 1974 | 21. Dezember | 1975 |
-| Frankreich | 1. Dezember | 1986 | 9. Januar | 1989 |
+| Frankreich | 1. Dezember | 1986 | 1. April | 1987 |
 | Gabun | 30. Dezember | 1986 U | 30. April | 1987 |
 | Gambia | 16. September | 1996 | 16. Januar | 1997 |
 | Georgien | 7. Februar | 1997 B | 7. Juni | 1997 |
@@ -239,7 +243,7 @@ Geltungsbereich am 7. Juli 2016
 | Italien | 14. Dezember | 1976 | 14. April | 1977 |
 | Jamaika | 7. Oktober | 1997 B | 7. Februar | 1998 |
 | Japan | 17. Juni | 1980 B | 17. Oktober | 1980 |
-| Jemen | 8. Oktober | 1007 B | 8. Februar | 2008 |
+| Jemen | 8. Oktober | 2007 B | 8. Februar | 2008 |
 | Jordanien | 10. Januar | 1977 B | 10. Mai | 1977 |
 | Kambodscha | 23. Juni | 1999 B | 23. Oktober | 1999 |
 | Kamerun | 20. März | 2006 B | 20. Juli | 2006 |
@@ -253,10 +257,12 @@ Geltungsbereich am 7. Juli 2016
 | Komoren | 9. Februar | 1995 B | 9. Juni | 1995 |
 | Kongo (Brazzaville) | 18. Juni | 1998 B | 18. Oktober | 1998 |
 | Kongo (Kinshasa) | 18. Januar | 1996 B | 18. Mai | 1996 |
+| Korea (Nord-) | 16. Januar | 2018 B | 16. Mai | 2018 |
 | Korea (Süd-) | 28. März | 1997 B | 28. Juli | 1997 |
 | Kroatien | 19. November | 1992 N | 8. Oktober | 1991 |
-| Kuba | 12. April§ | 2001 | 12. August | 2001 |
+| Kuba | 12. April | 2001 | 12. August | 2001 |
 | Kuwait | 5. Mai | 2015 | 5. September | 2015 |
+| Laos | 28. Mai | 2010 B | 28. September | 2010 |
 | Lesotho | 1. Juli | 2004 B | 1. November | 2004 |
 | Lettland | 25. Juli | 1995 B | 25. November | 1995 |
 | Libanon | 16. April | 1999 B | 16. August | 1999 |
@@ -269,15 +275,14 @@ Geltungsbereich am 7. Juli 2016
 | Malawi | 14. November | 1996 B | 14. März | 1997 |
 | Malaysia | 10. November | 1994 | 10. März | 1995 |
 | Mali | 25. Mai | 1987 B | 25. September | 1987 |
-| Malta | 30. September | 1988 B | 30. September | 1988 |
+| Malta | 30. September | 1988 B | 30. Januar | 1989 |
 | Marokko | 20. Juni | 1980 U | 20. Oktober | 1980 |
 | Marshallinseln | 13. Juli | 2004 B | 13. November | 2004 |
 | Mauretanien | 22. Oktober | 1982 B | 22. Februar | 1983 |
-| Mauritius | 30. Mai | 2001 | 30. September | 2001 |
-| Mazedonien | 4. April | 1995 N | 17. September | 1991 |
+| Mauritius<sup>*</sup> | 30. Mai | 2001 | 30. September | 2001 |
 | Mexiko | 4. Juli | 1986 B | 4. November | 1986 |
 | Moldau | 20. Juni | 2000 B | 20. Oktober | 2000 |
-| Monaco | 20. August | 1997 | 20. Dezember | 1997 |
+| Monaco | 20. August | 1997 B | 20. Dezember | 1997 |
 | Mongolei | 8. Dezember | 1997 B | 8. April | 1998 |
 | Montenegro | 26. April | 2007 N | 3. Juni | 2006 |
 | Mosambik | 3. August | 2004 B | 3. Dezember | 2004 |
@@ -289,13 +294,14 @@ Geltungsbereich am 7. Juli 2016
 | Niue | 13. August | 1976 U | 13. Dezember | 1976 |
 | Tokelau | 13. August | 1976 U | 13. Dezember | 1976 |
 | Nicaragua | 30. Juli | 1997 B | 30. November | 1997 |
-| Niederlande | 23. Mai | 1980 | 23. September | 1980 |
+| Niederlande | 23. Mai | 1980 B | 23. September | 1980 |
 | Aruba | 23. Mai | 1980 | 23. September | 1980 |
 | Curaçao | 23. Mai | 1980 | 23. September | 1980 |
-| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 23. Mai | 1980 | 23. September | 1980 |
+| Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba) | 23. Mai | 1980 | 23. September | 1980 |
 | Sint Maarten | 23. Mai | 1980 | 23. September | 1980 |
 | Niger | 30. April | 1987 U | 30. August | 1987 |
 | Nigeria | 2. Oktober | 2000 B | 2. Februar | 2001 |
+| Nordmazedonien | 4. April | 1995 N | 17. September | 1991 |
 | Norwegen | 9. Juli | 1974 U | 21. Dezember | 1975 |
 | Oman | 19. April | 2013 B | 19. August | 2013 |
 | Österreich | 16. Dezember | 1982 B | 16. April | 1983 |
@@ -310,10 +316,9 @@ Geltungsbereich am 7. Juli 2016
 | Portugal | 24. November | 1980 | 24. März | 1981 |
 | Ruanda | 1. Dezember | 2005 B | 1. April | 2006 |
 | Rumänien | 21. Mai | 1991 B | 21. September | 1991 |
-| Russland* | 11. Oktober | 1976 | 11. Februar | 1977 |
+| Russland<sup>*</sup> | 11. Oktober | 1976 | 11. Februar | 1977 |
 | Sambia | 28. August | 1991 B | 28. Dezember | 1991 |
 | Samoa | 6. Oktober | 2004 B | 6. Februar | 2005 |
-| São Tomé und Príncipe | 21. August | 2006 B | 21. Dezember | 2006 |
 | Schweden | 5. Dezember | 1974 U | 21. Dezember | 1975 |
 | Schweiz | 16. Januar | 1976 | 16. Mai | 1976 |
 | Senegal | 11. Juli | 1977 B | 11. November | 1977 |
@@ -326,12 +331,12 @@ Geltungsbereich am 7. Juli 2016
 | Spanien | 4. Mai | 1982 B | 4. September | 1982 |
 | Sri Lanka | 15. Juni | 1990 B | 15. Oktober | 1990 |
 | St. Lucia | 19. Februar | 2002 B | 19. Juni | 2002 |
-| Südafrika | 12. März | 1975 U | 21. Dezember | 1975 |
 | Sudan | 7. Januar | 2005 B | 7. Mai | 2005 |
-| Südsudan | 10. Juni | 2013 B | 10. Oktober | 2013 |
 | Suriname | 22. Juli | 1985 B | 22. November | 1985 |
-| Swasiland | 15. Februar | 2013 | 15. Juni | 2013 |
-| Syrien | 5. März | 1998 B | 5. Juli | 1998 |
+| Syrien<sup>*</sup> | 5. März | 1998 B | 5. Juli | 1998 |
+| São Tomé und Príncipe | 21. August | 2006 B | 21. Dezember | 2006 |
+| Südafrika | 12. März | 1975 U | 21. Dezember | 1975 |
+| Südsudan | 10. Juni | 2013 B | 10. Oktober | 2013 |
 | Tadschikistan | 18. Juli | 2001 B | 18. November | 2001 |
 | Tansania | 13. April | 2000 B | 13. August | 2000 |
 | Thailand | 13. Mai | 1998 U | 13. September | 1998 |
@@ -344,33 +349,35 @@ Geltungsbereich am 7. Juli 2016
 | Türkei | 13. Juli | 1994 B | 13. November | 1994 |
 | Uganda | 4. März | 1988 | 4. Juli | 1988 |
 | Ukraine | 15. Juli | 1997 N | 11. Februar | 1977 |
-| Ungarn* | 11. April | 1979 B | 11. August | 1979 |
+| Ungarn<sup>*</sup> | 11. April | 1979 B | 11. August | 1979 |
 | Uruguay | 22. Mai | 1984 B | 22. September | 1984 |
 | Usbekistan | 8. Oktober | 2001 B | 8. Februar | 2002 |
+| Vanuatu | 4. Juli | 2019 | 4. November | 2019 |
 | Venezuela | 23. November | 1988 N | 23. März | 1989 |
 | Vereinigte Arabische Emirate | 29. August | 2007 B | 29. Dezember | 2007 |
-| Vereinigte Staaten | 18. Dezember | 1986 | 18. Dezember | 1986 |
+| Vereinigte Staaten | 18. Dezember | 1986 | 18. April | 1987 |
 | Vereinigtes Königreich | 5. Januar | 1976 | 5. Mai | 1976 |
 | Akrotiri und Dhekelia | 28. Juni | 2002 B | 28. Oktober | 2002 |
 | Anguilla | 15. Februar | 1991 | 15. Juni | 1991 |
 | Bermudas | 5. Januar | 1976 | 5. Mai | 1976 |
 | Britische Jungferninseln | 15. Februar | 1991 | 15. Juni | 1991 |
-| Britisches Territorium im <br> Indischen Ozean | 8. September | 1998 | 8. Januar | 1999 |
-| Falkland-Inseln und <br> abhängige Gebiete <br> (Südgeorgien und <br> Südliche Sandwich-Inseln) | 5. Januar | 1976 | 5. Mai | 1976 |
+| Britisches Territorium <br> im Indischen Ozean | 8. September | 1998 | 8. Januar | 1999 |
+| Falkland-Inseln und abhägige <br> Gebiete (Südgeorgien und <br> Südliche Sandwich-Inseln) | 5. Januar | 1976 | 5. Mai | 1976 |
 | Gibraltar | 5. Januar | 1976 | 5. Mai | 1976 |
 | Guernsey | 8. September | 1998 | 8. Januar | 1999 |
+| Hongkong | 10. Mai | 1979 | 10. September | 1979 |
 | Insel Man | 1. Juni | 1992 | 1. Oktober | 1992 |
 | Jersey | 5. Januar | 1976 | 5. Mai | 1976 |
 | Kaimaninseln | 5. Januar | 1976 | 5. Mai | 1976 |
 | Montserrat | 5. Januar | 1976 | 5. Mai | 1976 |
-| Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn) | 5. Januar | 1976 | 5. Mai | 1976 |
-| St. Helena und Nebengebiete <br> (Ascension und Tristan da <br> Cunha) | 5. Januar | 1976 | 5. Mai | 1976 |
+| Pitcairn-Inseln (Ducie, Oeno,<br> Henderson und Pitcairn) | 5. Januar | 1976 | 5. Mai | 1976 |
+| St. Helena und Nebengebiete <br> (Ascension und Tristan <br> da Cunha) | 5. Januar | 1976 | 5. Mai | 1976 |
 | Turks- und Caicosinseln | 5. Januar | 1976 | 5. Mai | 1976 |
-| Vietnam* | 20. September | 1988 B | 20. Januar | 1989 |
+| Vietnam<sup>*</sup> | 20. September | 1988 B | 20. Januar | 1989 |
 | Zentralafrikanische Republik | 5. Oktober | 2005 B | 5. April | 2006 |
 | Zypern | 11. Juli | 2001 B | 11. November | 2001 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der UNESCO eingesehen werden:www.unesco.org/new/en/unesco/ |  |  |  |  |
-| <sup>a</sup> Vom 10. Sept. 1979 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 1. Juli 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur (UNESCO): www.unesco.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.[tab] [tab] |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur (UNESCO): www.unesco.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.[tab] |  |  |  |  |
 
 [^1]: AS 1976 1139; BBl 1974 II 549 Art. 1 Abs. 1 des BB vom 19. Juni 1975 (AS 1975 2221).
 [^2]: Fassung gemäss Änd. vom 28. Mai 1987, von der BVers genehmigt am 16. Dez. 1988 und in Kraft getreten für die Schweiz am 1. Mai 1994 (AS 1995 65; BBl 1988 II 1).
