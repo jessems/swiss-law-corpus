@@ -4,8 +4,8 @@ sr: "0.972.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/389"
 title: "Statuts du 29 juin 2015 de la Banque asiatique d'investissement dans les infrastructures (avec annexes)"
 lang: "fr"
-version: "2021-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20210705/fr/xml/fedlex-data-admin-ch-eli-cc-2016-389-20210705-fr-xml-2.xml"
+version: "2023-10-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/389/20231024/fr/xml/fedlex-data-admin-ch-eli-cc-2016-389-20231024-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 25 avril 2016
 
 Entrés en vigueur pour la Suisse le 25 avril 2016
 
-(Etat le 5 juillet 2021)
+(État le 24 octobre 2023)
 
 Les pays au nom desquels est signé le présent Accord,
 
@@ -772,7 +772,7 @@ Le Conseil des gouverneurs définit les règles d’organisation de chaque élec
 
 10. *Privilèges de membre fondateur.* La désignation et le vote des gouverneurs au profit des administrateurs, ainsi que la désignation des administrateurs suppléants par les administrateurs, respectent le principe selon lequel chaque membre fondateur a le privilège de désigner l’administrateur ou un administrateur suppléant de sa circonscription à titre permanent ou sur une base tournante.
 
-Champ d’application le 5 juillet 2021
+Champ d’application le 24 octobre 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -788,16 +788,18 @@ Champ d’application le 5 juillet 2021
 | Bangladesh | 22 mars | 2016 | 22 mars | 2016 |
 | Bélarus | 17 janvier | 2019 A | 17 janvier | 2019 |
 | Belgique | 10 juillet | 2019 A | 10 juillet | 2019 |
-| Bénin | 27 mai | 2020 A | 27 mai | 2020 |
+| Bénin | 25 mai | 2020 A | 25 mai | 2020 |
 | Brésil | 2 novembre | 2020 | 2 novembre | 2020 |
 | Brunéi | 12 octobre | 2015 | 25 décembre | 2015 |
 | Cambodge | 17 mai | 2016 | 17 mai | 2016 |
 | Canada | 19 mars | 2018 A | 19 mars | 2018 |
+| Chili | 2 juillet | 2021 A | 2 juillet | 2021 |
 | Chine | 26 novembre | 2015 | 25 décembre | 2015 |
 | Hong Kong | 2 décembre | 2015 | 25 décembre | 2015 |
 | Chypre | 25 juin | 2018 A | 25 juin | 2018 |
 | Corée (Sud) | 11 décembre | 2015 | 25 décembre | 2015 |
 | Côte d’Ivoire | 26 février | 2020 A | 26 février | 2020 |
+| Croatie | 17 décembre | 2021 A | 17 décembre | 2021 |
 | Danemark | 15 janvier | 2016 | 15 janvier | 2016 |
 | Égypte | 4 août | 2016 | 4 août | 2016 |
 | Émirats arabes unis | 15 janvier | 2016 | 15 janvier | 2016 |
@@ -805,17 +807,18 @@ Champ d’application le 5 juillet 2021
 | Espagne | 19 décembre | 2017 | 19 décembre | 2017 |
 | Éthiopie | 13 mai | 2017 A | 13 mai | 2017 |
 | Fidji | 11 décembre | 2017 A | 11 décembre | 2017 |
-| France | 16 juin | 2016 | 16 juin | 2016 |
 | Finlande | 7 janvier | 2016 | 7 janvier | 2016 |
+| France | 16 juin | 2016 | 16 juin | 2016 |
 | Géorgie | 14 décembre | 2015 | 25 décembre | 2015 |
 | Ghana | 21 février | 2020 A | 21 février | 2020 |
 | Grèce | 20 août | 2019 A | 20 août | 2019 |
 | Guinée | 12 juillet | 2019 A | 12 juillet | 2019 |
 | Hongrie | 16 juin | 2017 A | 16 juin | 2017 |
-| Ìles Cook | 1<sup>er</sup> juin | 2020 A | 1<sup>er</sup> juin | 2020 |
+| Îles Cook | 1<sup>er</sup> juin | 2020 A | 1<sup>er</sup> juin | 2020 |
 | Inde | 11 janvier | 2016 | 11 janvier | 2016 |
 | Indonésie | 14 janvier | 2016 | 14 janvier | 2016 |
 | Iran | 16 janvier | 2017 | 16 janvier | 2017 |
+| Iraq | 4 août | 2022 A | 4 août | 2022 |
 | Irlande | 23 octobre | 2017 A | 23 octobre | 2017 |
 | Islande | 4 mars | 2016 | 4 mars | 2016 |
 | Israël | 15 janvier | 2016 | 15 janvier | 2016 |
@@ -825,21 +828,24 @@ Champ d’application le 5 juillet 2021
 | Kirghizistan | 11 avril | 2016 | 11 avril | 2016 |
 | Laos | 15 janvier | 2016 | 15 janvier | 2016 |
 | Libéria | 4 janvier | 2021 A | 4 janvier | 2021 |
+| Libye | 12 septembre | 2023 A | 12 septembre | 2023 |
 | Luxembourg | 8 décembre | 2015 | 25 décembre | 2015 |
 | Madagascar | 25 juin | 2018 A | 25 juin | 2018 |
 | Malaisie | 27 mars | 2017 A | 27 mars | 2017 |
 | Maldives | 4 janvier | 2016 | 4 janvier | 2016 |
 | Malte | 7 janvier | 2016 | 7 janvier | 2016 |
+| Maroc | 4 mai | 2022 A | 4 mai | 2022 |
 | Mongolie | 27 novembre | 2015 | 25 décembre | 2015 |
 | Myanmar | 1<sup>er</sup> juillet | 2015 | 25 décembre | 2015 |
+| Népal | 13 janvier | 2016 | 13 janvier | 2016 |
 | Norvège | 22 décembre | 2015 | 25 décembre | 2015 |
 | Nouvelle-Zélande | 7 décembre | 2015 | 25 décembre | 2015 |
-| Népal | 13 janvier | 2016 | 13 janvier | 2016 |
 | Oman | 21 juin | 2016 | 21 juin | 2016 |
 | Ouzbékistan | 30 novembre | 2016 | 30 novembre | 2016 |
 | Pakistan | 22 décembre | 2015 | 25 décembre | 2015 |
 | Pays-Bas* | 16 décembre | 2015 | 25 décembre | 2015 |
-| Philippines | 28 décembre | 2016 A | 28 décembre | 2016 |
+| Pérou | 14 janvier | 2022 A | 14 janvier | 2022 |
+| Philippines | 28 décembre | 2016 | 28 décembre | 2016 |
 | Pologne | 15 juin | 2016 | 15 juin | 2016 |
 | Portugal | 8 février | 2017 | 8 février | 2017 |
 | Qatar | 24 juin | 2016 | 24 juin | 2016 |
@@ -855,14 +861,15 @@ Champ d’application le 5 juillet 2021
 | Suède* | 23 juin | 2016 | 23 juin | 2016 |
 | Suisse* | 25 avril | 2016 | 25 avril | 2016 |
 | Tadjikistan | 16 janvier | 2016 | 16 janvier | 2016 |
-| Tonga | 5 janveir | 2021 A | 5 janvier | 2021 |
-| Turquie | 15 janvier | 2016 | 15 janvier | 2016 |
 | Thaïlande* | 20 juin | 2016 | 20 juin | 2016 |
 | Timor-Leste | 22 novembre | 2017 A | 22 novembre | 2017 |
+| Tonga | 5 janveir | 2021 A | 5 janvier | 2021 |
+| Tunisie | 29 avril | 2022 A | 29 avril | 2022 |
+| Turquie | 15 janvier | 2016 | 15 janvier | 2016 |
 | Uruguay | 28 avril | 2020 A | 28 avril | 2020 |
 | Vanuatu | 6 mars | 2018 A | 6 mars | 2018 |
 | Vietnam* | 11 avril | 2016 | 11 avril | 2016 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarationsLes réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés sur le site internet de la Banque asiatique d’investissement dans les infrastructures: www.aiib.org > Who we are > Governance > Members and prospective members of the bank ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserve
 
