@@ -4,8 +4,8 @@ sr: "946.231.158.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/470"
 title: "Ordonnance du 24 juin 2020 instituant des mesures à l'encontre du Nicaragua"
 lang: "fr"
-version: "2023-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20230124/fr/xml/fedlex-data-admin-ch-eli-cc-2020-470-20230124-fr-xml-2.xml"
+version: "2023-10-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20231024/fr/xml/fedlex-data-admin-ch-eli-cc-2020-470-20231024-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Nicaragua
 
-du 24 juin 2020 (État le 24 janvier 2023)
+du 24 juin 2020 (État le 24 octobre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -123,4 +123,4 @@ Annexe
 
 [^1]: RS 946.231
 [^2]: Erratum du 25 août 2020 (RO 2020 3607).
-[^3]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/25 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^3]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/601 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
