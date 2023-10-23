@@ -4,8 +4,8 @@ sr: "946.231.158.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/470"
 title: "Ordinanza del 24 giugno 2020 che istituisce provvedimenti nei confronti del Nicaragua"
 lang: "it"
-version: "2023-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20230124/it/xml/fedlex-data-admin-ch-eli-cc-2020-470-20230124-it-xml-2.xml"
+version: "2023-10-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20231024/it/xml/fedlex-data-admin-ch-eli-cc-2020-470-20231024-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>del Nicaragua
 
-del 24 giugno 2020 (Stato 24 gennaio 2023)
+del 24 giugno 2020 (Stato 24 ottobre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -123,4 +123,4 @@ Allegato
 
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^3]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/25 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^3]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/601 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
