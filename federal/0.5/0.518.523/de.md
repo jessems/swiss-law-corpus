@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Zusatzprotokoll vom 8. Dezember 2005 zu den Genfer Abkommen vom 12. August 1949 über die Annahme eines zusätzlichen Schutzzeichens (Protokoll III)"
 lang: "de"
-version: "2020-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20200619/de/xml/fedlex-data-admin-ch-eli-cc-2007-38-20200619-de-xml-2.xml"
+version: "2023-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20231025/de/xml/fedlex-data-admin-ch-eli-cc-2007-38-20231025-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juli 2006
 
 In Kraft getreten für die Schweiz am 14. Januar 2007
 
-(Stand am 19. Juni 2020)
+(Stand am 25. Oktober 2023)
 
 *Präambel*
 
@@ -182,7 +182,7 @@ Anhang
 | [Bild] | [Bild] Einfügung in Übereinstimmung mit Art. 3 |
 |---|---|
 
-Geltungsbereich am 19. Juni 2020
+Geltungsbereich am 25. Okt. 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten<br> |  |
 |---|---|---|---|---|
@@ -202,6 +202,7 @@ Geltungsbereich am 19. Juni 2020
 | Dänemark | 25. Mai | 2007 | 25. November | 2007 |
 | Deutschland | 17. Juni | 2009 | 17. Dezember | 2009 |
 | Dominikanische Republik | 1. April | 2009 | 1. Oktober | 2009 |
+| Ecuador | 6. Oktober | 2020 | 6. April | 2021 |
 | El Salvador | 12. September | 2007 | 12. März | 2008 |
 | Estland | 28. Februar | 2008 | 28. August | 2008 |
 | Fidschi | 30. Juli | 2008 B | 30. Januar | 2009 |
@@ -215,6 +216,7 @@ Geltungsbereich am 19. Juni 2020
 | Island | 4. August | 2006 | 4. Februar | 2007 |
 | Israel* | 22. November | 2007 | 22. Mai | 2008 |
 | Italien | 29. Januar | 2009 | 29. Juli | 2009 |
+| Kamerun | 23. September | 2021 B | 23. März | 2022 |
 | Kanada* | 26. November | 2007 | 26. Mai | 2008 |
 | Kasachstan | 24. Juni | 2009 B | 24. Dezember | 2009 |
 | Kenia | 28. Oktober | 2013 | 28. April | 2014 |
@@ -231,12 +233,14 @@ Geltungsbereich am 19. Juni 2020
 | Monaco | 12. März | 2007 | 12. September | 2007 |
 | Nauru | 4. Dezember | 2012 | 4. Juni | 2013 |
 | Neuseeland | 23. Oktober | 2013 | 23. April | 2014 |
+| Cook-Inseln | 7. September | 2011 B | 7. März | 2012 |
 | Nicaragua | 2. April | 2009 | 2. Oktober | 2009 |
 | Niederlande <sup>a</sup> | 13. Dezember | 2006 | 13. Juni | 2007 |
 | Aruba | 13. Dezember | 2006 | 13. Juni | 2007 |
 | Curaçao | 13. Dezember | 2006 | 13. Juni | 2007 |
 | Sint Maarten | 13. Dezember | 2006 | 13. Juni | 2007 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 13. Dezember | 2006 | 13. Juni | 2007 |
+| Aruba | 13. Dezember | 2006 | 13. Juni | 2007 |
 | Nordmazedonien | 14. Oktober | 2008 | 14. April | 2009 |
 | Norwegen | 13. Juni | 2006 | 14. Januar | 2007 |
 | Österreich | 3. Juni | 2009 | 3. Dezember | 2009 |
@@ -252,10 +256,10 @@ Geltungsbereich am 19. Juni 2020
 | Schweden | 21. August | 2014 | 21. Februar | 2015 |
 | Schweiz | 14. Juli | 2006 | 14. Januar | 2007 |
 | Serbien | 18. August | 2010 | 18. Februar | 2011 |
-| Spanien | 10. Dezember | 2010 | 10. Juni | 2011 |
 | Singapur | 7. Juli | 2008 | 7. Januar | 2009 |
 | Slowakei | 30. Mai | 2007 | 30. November | 2007 |
 | Slowenien | 10. März | 2008 | 10. September | 2008 |
+| Spanien | 10. Dezember | 2010 | 10. Juni | 2011 |
 | Südsudan | 25. Januar | 2013 B | 25. Januar | 2013 |
 | Suriname | 25. Juni | 2013 B | 25. Dezember | 2013 |
 | Timor-Leste | 29. Juli | 2011 | 29. Januar | 2012 |
@@ -283,7 +287,8 @@ Geltungsbereich am 19. Juni 2020
 | Südgeorgien und Südliche <br> Sandwichinseln | 15. Juni | 2011 | 15. Dezember | 2011 |
 | Turks- und Caicosinseln | 15. Juni | 2011 | 15. Dezember | 2011 |
 | Zypern | 27. November | 2007 | 27. Mai | 2008 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Internationalen Komitees vom Roten Kreuz: www.icrc.org > Français > Guerre et Droit > Traités et droit coutumier eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| [tab]* Vorbehalte und Erklärungen.[tab]Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen Texte können auf der Internetseite des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA): www.eda.admin.ch > Politique extérieure > Droit international public > Traités internationaux > Dépositaire > Protection des victimes de la guerre eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das königreich in Europa. |  |  |  |  |
+| [tab] |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 des BB vom 24. März 2006 (AS 2007 185).
 [^2]: SR 0.518.12,0.518.23,0.518.42,0.518.51

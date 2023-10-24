@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocole additionnel du 8 décembre 2005 aux Conventions de Genève du 12 août 1949 relatif à l'adoption d'un signe distinctif additionnel (Protocole III) (avec annexe)"
 lang: "fr"
-version: "2020-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20200619/fr/xml/fedlex-data-admin-ch-eli-cc-2007-38-20200619-fr-xml-2.xml"
+version: "2023-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20231025/fr/xml/fedlex-data-admin-ch-eli-cc-2007-38-20231025-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 14 juillet 2006
 
 Entré en vigueur pour la Suisse le 14 janvier 2007
 
-(Etat le 19 juin 2020)
+(État le 25 octobre 2023)
 
 *Préambule*
 
@@ -182,7 +182,7 @@ Annexe
 | [Bild] | [Bild] Incorporation selon l’art. 3 |
 |---|---|
 
-Champ d’application le 19 juin 2020
+Champ d’application le 25 octobre 2023
 
 | États parties | Ratification Adhésions (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -198,6 +198,7 @@ Champ d’application le 19 juin 2020
 | Brésil | 28 août | 2009 | 28 février | 2010 |
 | Bulgarie | 13 septembre | 2006 | 13 mars | 2007 |
 | Burkina Faso | 7 octobre | 2016 | 7 avril | 2017 |
+| Cameroun | 23 septembre | 2021 A | 23 mars | 2022 |
 | Canada* | 26 novembre | 2007 | 26 mai | 2008 |
 | Chili | 6 juillet | 2009 | 6 janvier | 2010 |
 | Chypre | 27 novembre | 2007 | 27 mai | 2008 |
@@ -205,6 +206,7 @@ Champ d’application le 19 juin 2020
 | Croatie | 13 juin | 2007 | 13 décembre | 2007 |
 | Danemark | 25 mai | 2007 | 25 novembre | 2007 |
 | El Salvador | 12 septembre | 2007 | 12 mars | 2008 |
+| Équateur | 6 octobre | 2020 | 6 avril | 2021 |
 | Espagne | 10 décembre | 2010 | 10 juin | 2011 |
 | Estonie | 28 février | 2008 | 28 août | 2008 |
 | États-Unis<sup>*</sup> | 8 mars | 2007 | 8 septembre | 2007 |
@@ -217,7 +219,6 @@ Champ d’application le 19 juin 2020
 | Guyana | 21 septembre | 2009 A | 21 mars | 2010 |
 | Honduras | 8 décembre | 2006 | 8 juin | 2007 |
 | Hongrie | 15 novembre | 2006 | 15 mai | 2007 |
-| Îles Cook | 7 septembre | 2011 A | 7 mars | 2012 |
 | Islande | 4 août | 2006 | 4 février | 2007 |
 | Israël* | 22 novembre | 2007 | 22 mai | 2008 |
 | Italie | 29 janvier | 2009 | 29 juillet | 2009 |
@@ -238,6 +239,7 @@ Champ d’application le 19 juin 2020
 | Nicaragua | 2 avril | 2009 | 2 octobre | 2009 |
 | Norvège | 13 juin | 2006 | 14 janvier | 2007 |
 | Nouvelle-Zélande | 23 octobre | 2013 | 23 avril | 2014 |
+| Îles Cook | 7 septembre | 2011 A | 7 mars | 2012 |
 | Ouganda | 21 mai | 2008 A | 21 novembre | 2008 |
 | Palestine | 4 janvier | 2015 A | 4 janvier | 2015 |
 | Panama | 30 avril | 2012 | 30 octobre | 2012 |
@@ -258,8 +260,8 @@ Champ d’application le 19 juin 2020
 | Akrotiri et Dhekelia | 15 juin | 2011 | 15 décembre | 2011 |
 | Anguilla | 15 juin | 2011 | 15 décembre | 2011 |
 | Bermudes | 15 juin | 2011 | 15 décembre | 2011 |
-| Guernesey | 15 juin | 2011 | 15 décembre | 2011 |
 | Géorgie du Sud et <br> Îles Sandwich du Sud | 15 juin | 2011 | 15 décembre | 2011 |
+| Guernesey | 15 juin | 2011 | 15 décembre | 2011 |
 | Île de Man | 15 juin | 2011 | 15 décembre | 2011 |
 | Îles Cayman | 15 juin | 2011 | 15 décembre | 2011 |
 | Îles Falkland | 15 juin | 2011 | 15 décembre | 2011 |
@@ -270,7 +272,7 @@ Champ d’application le 19 juin 2020
 | Montserrat | 15 juin | 2011 | 15 décembre | 2011 |
 | Sainte-Hélène et dépendances<br> (Ascension et Tristan da <br> Cunha) | 15 juin | 2011 | 15 décembre | 2011 |
 | Territoire antarctique britannique | 15 juin | 2011 | 15 décembre | 2011 |
-| Territoire britannique de l’Océan Indien | 15 juin | 2011 | 15 décembre | 2011 |
+| Territoire britannique de<br> l’Océan Indien | 15 juin | 2011 | 15 décembre | 2011 |
 | Saint-Marin | 22 juin | 2007 | 22 décembre | 2007 |
 | Serbie | 18 août | 2010 | 18 février | 2011 |
 | Singapour | 7 juillet | 2008 | 7 janvier | 2009 |
@@ -283,7 +285,7 @@ Champ d’application le 19 juin 2020
 | Timor-Leste | 29 juillet | 2011 | 29 janvier | 2012 |
 | Ukraine | 19 janvier | 2010 | 19 juillet | 2010 |
 | Uruguay | 19 octobre | 2012 | 19 avril | 2013 |
-| * Réserves et déclarations.[tab]Les réserves et déclarations ne sont pas publiées au RO. Les textes peuvent être consultés à l’adresse du site web du dépositaire www.dfae.admin.ch/depositaire ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.[tab]Les réserves et déclarations ne sont pas publiées au RO. Les textes en français peuvent être consultés sur le site Internet du Département fédéral des affaires étrangères (DFAE): www.eda.admin.ch > Politique extérieure > Droit international public > Traités internationaux > Dépositaire > Protection des victimes de la guerre ou obtenus auprès de la Direction du droit international public, Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 de l’AF du 24 mars 2006 (RO 2007 185)
 [^2]: RS 0.518.12, 0.518.23,0.518.42,0.518.51
