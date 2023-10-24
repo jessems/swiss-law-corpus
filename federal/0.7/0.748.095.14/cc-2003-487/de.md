@@ -4,8 +4,8 @@ sr: "0.748.095.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/487"
 title: "Notenaustausch vom 27. Januar 2003 zwischen der Schweiz und Liechtenstein betreffend die Zusammenarbeit der schweizerischen und der liechtensteinischen Behörden im Bereich der Zivilluftfahrt (mit Anlagen)"
 lang: "de"
-version: "2023-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20230425/de/xml/fedlex-data-admin-ch-eli-cc-2003-487-20230425-de-xml-2.xml"
+version: "2023-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20231025/de/xml/fedlex-data-admin-ch-eli-cc-2003-487-20231025-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Notenaustausch vom 27. Januar 2003<br>zwischen der Schweiz und Liechtenstein bet
 
 In Kraft getreten am 27. Januar 2003
 
-(Stand am 25. April 2023)
+(Stand am 25. Oktober 2023)
 
 Originaltext
 

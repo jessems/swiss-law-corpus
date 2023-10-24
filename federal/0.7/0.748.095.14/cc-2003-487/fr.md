@@ -4,8 +4,8 @@ sr: "0.748.095.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/487"
 title: "Echange de notes du 27 janvier 2003 entre la Suisse et le Liechtenstein concernant la collaboration entre les autorités suisses et liechtensteinoises dans le secteur de l'aviation civile (avec annexes)"
 lang: "fr"
-version: "2023-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20230425/fr/xml/fedlex-data-admin-ch-eli-cc-2003-487-20230425-fr-xml-2.xml"
+version: "2023-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20231025/fr/xml/fedlex-data-admin-ch-eli-cc-2003-487-20231025-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ RO **2003** 3431
 
 Entré en vigueur le 27 janvier 2003
 
-(État le 25 avril 2023)
+(État le 25 octobre 2023)
 
 Traduction
 
