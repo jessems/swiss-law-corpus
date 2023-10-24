@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convention du 17 octobre 2003 pour la sauvegarde du patrimoine culturel immatériel"
 lang: "fr"
-version: "2020-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20200325/fr/xml/fedlex-data-admin-ch-eli-cc-2008-674-20200325-fr-xml-2.xml"
+version: "2023-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20231025/fr/xml/fedlex-data-admin-ch-eli-cc-2008-674-20231025-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 16 juillet 2008
 
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(Etat le 25 mars 2020)
+(État le 25 octobre 2023)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la science et la culture,
 
@@ -431,7 +431,7 @@ Conformément à l’art. 102 de la Charte des Nations Unies[^5], la présente C
 
 *(Suivent les signatures)*
 
-Champ d’application le 25 mars 2020
+Champ d’application le 25 octobre 2023
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -440,6 +440,7 @@ Champ d’application le 25 mars 2020
 | Algérie | 15 mars | 2004 | 20 avril | 2006 |
 | Allemagne | 10 avril | 2013 | 10 juillet | 2013 |
 | Andorre | 8 novembre | 2013 | 8 février | 2014 |
+| Angola | 28 juillet | 2020 | 28 octobre | 2020 |
 | Antigua-et-Barbuda | 25 avril | 2013 | 25 juillet | 2013 |
 | Arabie Saoudite* | 10 janvier | 2008 | 10 avril | 2008 |
 | Argentine* | 9 août | 2006 | 9 novembre | 2006 |
@@ -469,11 +470,11 @@ Champ d’application le 25 mars 2020
 | Chili | 10 décembre | 2008 | 10 mars | 2009 |
 | Chine | 2 décembre | 2004 | 20 avril | 2006 |
 | Hong Kong | 6 janvier | 2005 | 20 avril | 2006 |
+| Chypre | 24 février | 2006 | 24 mai | 2006 |
+| Colombie* | 19 mars | 2008 | 19 juin | 2008 |
 | Comores | 20 novembre | 2013 | 20 février | 2013 |
 | Congo (Brazzaville) | 16 juillet | 2012 | 16 octobre | 2012 |
 | Congo (Kinshasa) | 28 septembre | 2010 | 28 décembre | 2010 |
-| Chypre | 24 février | 2006 | 24 mai | 2006 |
-| Colombie* | 19 mars | 2008 | 19 juin | 2008 |
 | Corée (Nord) | 21 novembre | 2008 | 21 février | 2009 |
 | Corée (Sud) | 9 février | 2005 | 20 avril | 2006 |
 | Costa Rica | 23 février | 2007 | 23 mai | 2007 |
@@ -510,7 +511,6 @@ Champ d’application le 25 mars 2020
 | Haïti | 17 septembre | 2009 | 17 décembre | 2009 |
 | Honduras | 24 juillet | 2006 | 24 octobre | 2006 |
 | Hongrie | 17 mars | 2006 | 17 juin | 2006 |
-| Îles Cook | 3 mai | 2016 | 3 août | 2016 |
 | Îles Marshall | 14 avril | 2015 | 14 juillet | 2015 |
 | Îles Salomon | 11 mai | 2018 | 11 août | 2018 |
 | Inde | 9 septembre | 2005 | 20 avril | 2006 |
@@ -520,8 +520,8 @@ Champ d’application le 25 mars 2020
 | Irlande | 22 décembre | 2015 | 22 mars | 2016 |
 | Islande | 23 novembre | 2005 | 20 avril | 2006 |
 | Italie | 30 octobre | 2007 | 30 janvier | 2008 |
-| Japon | 15 juin | 2004 | 20 avril | 2006 |
 | Jamaïque | 27 septembre | 2010 | 27 décembre | 2010 |
+| Japon | 15 juin | 2004 | 20 avril | 2006 |
 | Jordanie | 24 mars | 2006 | 24 juin | 2006 |
 | Kazakhstan | 28 décembre | 2011 | 28 mars | 2012 |
 | Kenya | 24 octobre | 2007 | 24 janvier | 2008 |
@@ -558,6 +558,8 @@ Champ d’application le 25 mars 2020
 | Niger | 27 avril | 2007 | 27 mai | 2007 |
 | Nigéria | 21 octobre | 2005 | 20 avril | 2006 |
 | Norvège | 17 janvier | 2007 | 17 avril | 2007 |
+| Nouvelle-Zélande |  |  |  |  |
+| Îles Cook | 3 mai | 2016 | 3 août | 2016 |
 | Oman | 4 août | 2005 | 20 avril | 2006 |
 | Ouganda | 13 mai | 2009 | 13 août | 2009 |
 | Ouzbékistan | 29 janvier | 2008 | 29 avril | 2008 |
@@ -570,7 +572,7 @@ Champ d’application le 25 mars 2020
 | Pays-Bas | 15 mai | 2012 | 15 août | 2012 |
 | Aruba | 15 mai | 2012 | 15 août | 2012 |
 | Curaçao | 29 juillet | 2016 | 29 juillet | 2016 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 15 mai | 2012 | 15 août | 2012 |
+| Partie caraïbe (Bonaire,<br> Sint Eustatius et Saba) | 15 mai | 2012 | 15 août | 2012 |
 | Sint Maarten | 21 mai | 2014 | 21 mai | 2014 |
 | Pérou | 23 septembre | 2005 | 20 avril | 2006 |
 | Philippines | 18 août | 2006 | 18 novembre | 2006 |
@@ -582,8 +584,9 @@ Champ d’application le 25 mars 2020
 | République tchèque | 18 février | 2009 | 18 mai | 2009 |
 | Roumanie | 20 janvier | 2006 | 20 avril | 2006 |
 | Rwanda | 21 janvier | 2013 | 21 avril | 2013 |
-| Saint-Vincent-et-les Grenadines | 25 septembre | 2009 | 25 décembre | 2009 |
 | Saint-Kitts-et-Nevis | 15 avril | 2016 | 15 juillet | 2016 |
+| Saint-Marin | 17 novembre | 2022 | 17 février | 2023 |
+| Saint-Vincent-et-les Grenadines | 25 septembre | 2009 | 25 décembre | 2009 |
 | Sainte-Lucie | 1<sup>er</sup> février | 2007 | 1<sup>er</sup> mai | 2007 |
 | Samoa | 13 novembre | 2013 | 13 février | 2014 |
 | Sao Tomé-et-Principe | 25 juillet | 2006 | 25 octobre | 2006 |
@@ -620,7 +623,7 @@ Champ d’application le 25 mars 2020
 | Yémen | 8 octobre | 2007 | 8 janvier | 2008 |
 | Zambie | 10 mai | 2006 | 10 août | 2006 |
 | Zimbabwe | 30 mai | 2006 | 30 août | 2006 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO): www.unesco.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 2008 4799
 [^2]: RS 0.103.1

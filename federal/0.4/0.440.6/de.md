@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Übereinkommen vom 17. Oktober 2003 zur Bewahrung des immateriellen Kulturerbes"
 lang: "de"
-version: "2020-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20200325/de/xml/fedlex-data-admin-ch-eli-cc-2008-674-20200325-de-xml-2.xml"
+version: "2023-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20231025/de/xml/fedlex-data-admin-ch-eli-cc-2008-674-20231025-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2008** 4801; BBl **2007** 7251
 
 Abgeschlossen in Paris am 17. Oktober 2003 <br>Von der Bundesversammlung genehmigt am 20. März 2008[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008 <br>In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 25. März 2020)
+(Stand am 25. Oktober 2023)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Bildung, <br>Wissenschaft und Kultur,
 
@@ -425,7 +425,7 @@ Auf Ersuchen des Generaldirektors der UNESCO wird dieses Übereinkommen nach Art
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 25. März 2020
+Geltungsbereich am 25. Okt. 2023
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -434,6 +434,7 @@ Geltungsbereich am 25. März 2020
 | Albanien | 4. Juni | 2006 | 4. Juli | 2006 |
 | Algerien | 15. März | 2004 | 20. April | 2006 |
 | Andorra | 8. November | 2013 | 8. Februar | 2014 |
+| Angola | 28. Juli | 2020 | 28. Oktober | 2020 |
 | Antigua und Barbuda | 25. April | 2013 | 25. Juli | 2013 |
 | Äquatorialguinea | 17. Juni | 2010 | 17. September | 2010 |
 | Argentinien* | 9. August | 2006 | 9. November | 2006 |
@@ -460,7 +461,6 @@ Geltungsbereich am 25. März 2020
 | Chile | 10. Dezember | 2008 | 10. März | 2009 |
 | China | 2. Dezember | 2004 | 20. April | 2006 |
 | Hongkong | 6. Januar | 2005 | 20. April | 2006 |
-| Cook-Inseln | 3. Mai | 2016 | 3. August | 2016 |
 | Costa Rica | 23. Februar | 2007 | 23. Mai | 2007 |
 | Côte d’Ivoire | 13. Juli | 2006 | 13. Oktober | 2006 |
 | Dänemark | 30. Oktober | 2009 | 30. Januar | 2010 |
@@ -542,6 +542,8 @@ Geltungsbereich am 25. März 2020
 | Myanmar | 7. Mai | 2014 | 7. August | 2014 |
 | Namibia | 19. September | 2007 | 19. Dezember | 2007 |
 | Nauru | 1. März | 2013 | 1. Juni | 2013 |
+| Neuseeland |  |  |  |  |
+| Cook-Inseln | 3. Mai | 2016 | 3. August | 2016 |
 | Nepal | 15. Juni | 2010 | 15. September | 2010 |
 | Nicaragua | 14. Februar | 2006 | 14. Mai | 2006 |
 | Niederlande | 15. Mai | 2012 | 15. August | 2012 |
@@ -570,6 +572,7 @@ Geltungsbereich am 25. März 2020
 | Salomoninseln | 11. Mai | 2018 | 11. August | 2018 |
 | Sambia | 10. Mai | 2006 | 10. August | 2006 |
 | Samoa | 13. November | 2013 | 13. Februar | 2014 |
+| San Marino | 17. November | 2022 | 17. Februar | 2023 |
 | São Tomé und Príncipe | 25. Juli | 2006 | 25. Oktober | 2006 |
 | Saudi-Arabien* | 10. Januar | 2008 | 10. April | 2008 |
 | Schweden | 26. Januar | 2011 | 26. April | 2011 |
@@ -614,7 +617,7 @@ Geltungsbereich am 25. März 2020
 | Vietnam | 20. September | 2005 | 20. April | 2006 |
 | Zentralafrikanische Republik | 7. Dezember | 2004 | 20. April | 2006 |
 | Zypern | 24. Februar | 2006 | 24. Mai | 2006 |
-| * [tab]Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * [tab]Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 2008 4799
 [^2]: SR 0.103.1
