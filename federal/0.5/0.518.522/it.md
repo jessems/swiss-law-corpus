@@ -4,8 +4,8 @@ sr: "0.518.522"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432"
 title: "Protocollo aggiuntivo dell'8 giugno 1977 alle Convenzioni di Ginevra del 12 agosto 1949 relativo alla protezione delle vittime dei conflitti armati non internazionali (Protocollo II) (con All.)"
 lang: "it"
-version: "2018-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20180712/it/xml/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20180712-it-xml-2.xml"
+version: "2023-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20231025/it/xml/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20231025-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,15 +19,9 @@ Protocollo aggiuntivo<br>alle Convenzioni di Ginevra del 12 agosto 1949<br>relat
 
 (Protocollo II)
 
-Adottato a Ginevra l’8 giugno 1977
+Adottato a Ginevra l’8 giugno 1977<br>Approvato dall’Assemblea federale il 9 ottobre 1981[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 17 febbraio 1982<br>Entrato in vigore per la Svizzera il 17 agosto 1982
 
-Approvato dall’Assemblea federale il 9 ottobre 1981[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 17 febbraio 1982
-
-Entrato in vigore per la Svizzera il 17 agosto 1982
-
-(Stato 12 luglio 2018)
+(Stato 25 ottobre 2023)
 
 *Preambolo*
 
@@ -267,13 +261,14 @@ L’originale del presente Protocollo, di cui i testi arabo, cinese, francese, i
 
 (Seguono le firme)
 
-Campo d’applicazione il 12 luglio 2018
+Campo d’applicazione il 25 ottobre 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 10 novembre | 2009 A | 10 maggio | 2010 |
 | Albania | 16 luglio | 1993 A | 16 gennaio | 1994 |
 | Algeria | 16 agosto | 1989 A | 16 febbraio | 1990 |
+| Angola | 7 ottobre | 2019 A | 7 aprile | 2020 |
 | Antigua e Barbuda | 6 ottobre | 1986 A | 6 aprile | 1987 |
 | Arabia Saudita | 28 novembre | 2001 A | 28 maggio | 2002 |
 | Argentina<sup>*</sup> <sup>**</sup> | 26 novembre | 1986 A | 26 maggio | 1987 |
@@ -324,6 +319,7 @@ Campo d’applicazione il 12 luglio 2018
 | El Salvador | 23 novembre | 1978 | 23 maggio | 1979 |
 | Emirati Arabi Uniti | 9 marzo | 1983 A | 9 settembre | 1983 |
 | Estonia | 18 gennaio | 1993 A | 18 luglio | 1993 |
+| Eswatini | 2 novembre | 1995 A | 2 maggio | 1996 |
 | Etiopia | 8 aprile | 1994 A | 8 ottobre | 1994 |
 | Figi | 30 luglio | 2008 A | 30 gennaio | 2009 |
 | Filippine | 11 dicembre | 1986 A | 11 giugno | 1987 |
@@ -349,7 +345,6 @@ Campo d’applicazione il 12 luglio 2018
 | Honduras | 16 febbraio | 1995 | 16 agosto | 1995 |
 | Irlanda<sup>*</sup> | 19 maggio | 1999 | 19 novembre | 1999 |
 | Islanda | 10 aprile | 1987 | 10 ottobre | 1987 |
-| Isole Cook | 7 maggio | 2002 A | 7 novembre | 2002 |
 | Italia | 27 febbraio | 1986 | 27 agosto | 1986 |
 | Kazakstan | 5 maggio | 1992 S | 21 dicembre | 1991 |
 | Kenya | 23 febbraio | 1999 A | 23 agosto | 1999 |
@@ -364,7 +359,7 @@ Campo d’applicazione il 12 luglio 2018
 | Liechtenstein<sup>*</sup> | 10 agosto | 1989 | 10 febbraio | 1990 |
 | Lituania | 13 luglio | 2000 A | 13 gennaio | 2001 |
 | Lussemburgo | 29 agosto | 1989 | 28 febbraio | 1990 |
-| Macedonia | 1° settembre | 1993 S | 8 settembre | 1991 |
+| Macedonia del Nord | 1° settembre | 1993 S | 8 settembre | 1991 |
 | Madagascar | 8 maggio | 1992 | 8 novembre | 1992 |
 | Malawi | 7 ottobre | 1991 A | 7 aprile | 1992 |
 | Maldive | 3 settembre | 1991 A | 3 marzo | 1992 |
@@ -372,7 +367,7 @@ Campo d’applicazione il 12 luglio 2018
 | Malta<sup>*</sup> | 17 aprile | 1989 A | 17 ottobre | 1989 |
 | Marocco | 3 giugno | 2011 | 3 dicembre | 2011 |
 | Mauritania | 14 marzo | 1980 A | 14 settembre | 1980 |
-| Maurizio | 22 marzo | 1982 A | 22 settembre | 1982 |
+| Maurizio<sup>*</sup> | 22 marzo | 1982 A | 22 settembre | 1982 |
 | Micronesia | 19 settembre | 1995 A | 19 marzo | 1996 |
 | Moldova | 24 maggio | 1993 A | 24 novembre | 1993 |
 | Monaco | 7 gennaio | 2000 A | 7 luglio | 2000 |
@@ -385,6 +380,7 @@ Campo d’applicazione il 12 luglio 2018
 | Nigeria | 10 ottobre | 1988 A | 10 aprile | 1989 |
 | Norvegia | 14 dicembre | 1981 | 14 giugno | 1982 |
 | Nuova Zelanda <sup>c</sup> | 8 febbraio | 1988 | 8 agosto | 1988 |
+| Isole Cook | 7 maggio | 2002 A | 7 novembre | 2002 |
 | Oman | 29 marzo | 1984 A | 29 settembre | 1984 |
 | Paesi Bassi | 26 giugno | 1987 | 26 dicembre | 1987 |
 | Aruba | 26 giugno | 1987 | 26 dicembre | 1987 |
@@ -441,7 +437,6 @@ Campo d’applicazione il 12 luglio 2018
 | Suriname | 16 dicembre | 1985 A | 16 giugno | 1986 |
 | Svezia | 31 agosto | 1979 | 29 febbraio | 1980 |
 | Svizzera | 17 febbraio | 1982 | 17 agosto | 1982 |
-| Swaziland | 2 novembre | 1995 A | 2 maggio | 1996 |
 | Tagikistan | 13 gennaio | 1993 S | 21 dicembre | 1991 |
 | Tanzania | 15 febbraio | 1983 A | 15 agosto | 1983 |
 | Timor-Leste | 12 aprile | 2005 A | 12 ottobre | 2005 |
@@ -460,10 +455,10 @@ Campo d’applicazione il 12 luglio 2018
 | Yemen | 17 aprile | 1990 | 17 ottobre | 1990 |
 | Zambia | 4 maggio | 1995 A | 4 novembre | 1995 |
 | Zimbabwe | 19 ottobre | 1992 A | 19 aprile | 1993 |
-| * Riserve e dichiarazioni.** Obbiezioni.Le riserve, dichiarazioni e obbiezioni non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito Internet del Comitato internazionale della Croce Rossa: http://www.icrc.org/dih.nsf/WEB?OpenNavigator oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>In base ad una dichiarazione della Repubblica Popolare Cinese del 14 apr. 1999, il Prot. è applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di Hong Kong. |  |  |  |  |
-| <sup>b</sup>In base ad una dichiarazione della Repubblica Popolare Cinese del 31 mag. 1999, il Prot. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
-| <sup>c</sup>Il Prot. non vale per Nioue né per Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obbiezioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, in francese e inglese, possono essere consultati sul sito Internet del Comitato internazionale della Croce Rossa: www.icrc.org > Français > Guerre et Droit > Traités et droit coutumier, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> In base ad una dichiarazione della Repubblica Popolare Cinese del 14 apr. 1999, il Prot. è applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di Hong Kong. |  |  |  |  |
+| <sup>b</sup> In base ad una dichiarazione della Repubblica Popolare Cinese del 31 mag. 1999, il Prot. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
+| <sup>c</sup> Il Prot. non vale per Nioue né per Tokelau. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. b del DF del 9 ott. 1981 (RS 518.52).
 [^2]: RS 0.518.12, 0.518.23, 0.518.42, 0.518.51

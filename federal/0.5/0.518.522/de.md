@@ -4,8 +4,8 @@ sr: "0.518.522"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432"
 title: "Zusatzprotokoll vom 8. Juni 1977 zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer nicht internationaler bewaffneter Konflikte (Protokoll II)"
 lang: "de"
-version: "2018-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20180712/de/xml/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20180712-de-xml-2.xml"
+version: "2023-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20231025/de/xml/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20231025-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Zusatzprotokoll <br>zu den Genfer Abkommen vom 12. August 1949 <br>über den Sch
 
 Angenommen in Genf am 8. Juni 1977 <br>Von der Bundesversammlung genehmigt am 9. Oktober 1981[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 17. Februar 1982 <br>In Kraft getreten für die Schweiz am 17. August 1982
 
-(Stand am 12. Juli 2018)
+(Stand am 25. Oktober 2023)
 
 *Präambel*
 
@@ -255,7 +255,7 @@ Die Urschrift dieses Protokolls, dessen arabischer, chinesischer, englischer, fr
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 12. Juli 2018
+Geltungsbereich am 25. Oktober 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -263,6 +263,7 @@ Geltungsbereich am 12. Juli 2018
 | Ägypten* | 9. Oktober | 1992 | 9. April | 1993 |
 | Albanien | 16. Juli | 1993 B | 16. Januar | 1994 |
 | Algerien | 16. August | 1989 B | 16. Februar | 1990 |
+| Angola | 7. Oktober | 2019 B | 7. April | 2020 |
 | Antigua und Barbuda | 6. Oktober | 1986 B | 6. April | 1987 |
 | Äquatorialguinea | 24. Juli | 1986 B | 24. Januar | 1987 |
 | Argentinien* ** | 26. November | 1986 B | 26. Mai | 1987 |
@@ -289,7 +290,6 @@ Geltungsbereich am 12. Juli 2018
 | China | 14. September | 1983 B | 14. März | 1984 |
 | Hongkong <sup>a</sup> | 14. April | 1999 | 1. Juli | 1997 |
 | Macau <sup>b</sup> | 31. Mai | 1999 | 20. Dezember | 1999 |
-| Cook-Inseln | 7. Mai | 2002 B | 7. November | 2002 |
 | Costa Rica | 15. Dezember | 1983 B | 15. Juni | 1984 |
 | Côte d’Ivoire | 20. September | 1989 | 20. März | 1990 |
 | Dänemark | 17. Juni | 1982 | 17. Dezember | 1982 |
@@ -300,6 +300,7 @@ Geltungsbereich am 12. Juli 2018
 | Ecuador | 10. April | 1979 | 10. Oktober | 1979 |
 | El Salvador | 23. November | 1978 | 23. Mai | 1979 |
 | Estland | 18. Januar | 1993 B | 18. Juli | 1993 |
+| Eswatini | 2. November | 1995 B | 2. Mai | 1996 |
 | Fidschi | 30. Juli | 2008 B | 30. Januar | 2009 |
 | Finnland | 7. August | 1980 | 7. Februar | 1981 |
 | Frankreich | 24. Februar | 1984 B | 24. August | 1984 |
@@ -355,8 +356,7 @@ Geltungsbereich am 12. Juli 2018
 | Malta* | 17. April | 1989 B | 17. Oktober | 1989 |
 | Marokko | 3. Juni | 2011 | 3. Dezember | 2011 |
 | Mauretanien | 14. März | 1980 B | 14. September | 1980 |
-| Mauritius | 22. März | 1982 B | 22. September | 1982 |
-| Mazedonien | 1. September | 1993 N | 8. September | 1991 |
+| Mauritius* | 22. März | 1982 B | 22. September | 1982 |
 | Mikronesien | 19. September | 1995 B | 19. März | 1996 |
 | Moldau | 24. Mai | 1993 B | 24. November | 1993 |
 | Monaco | 7. Januar | 2000 B | 7. Juli | 2000 |
@@ -365,6 +365,7 @@ Geltungsbereich am 12. Juli 2018
 | Namibia | 18. Oktober | 1983 B | 18. April | 1984 |
 | Nauru | 27. Juni | 2006 B | 27. Dezember | 2006 |
 | Neuseeland <sup>c</sup> | 8. Februar | 1988 | 8. August | 1988 |
+| Cook-Inseln | 7. Mai | 2002 B | 7. November | 2002 |
 | Nicaragua | 19. Juli | 1999 | 19. Januar | 2000 |
 | Niederlande | 26. Juni | 1987 | 26. Dezember | 1987 |
 | Aruba | 26. Juni | 1987 | 26. Dezember | 1987 |
@@ -373,6 +374,7 @@ Geltungsbereich am 12. Juli 2018
 | Sint Maarten | 26. Juni | 1987 | 26. Dezember | 1987 |
 | Niger | 8. Juni | 1979 | 8. Dezember | 1979 |
 | Nigeria | 10. Oktober | 1988 B | 10. April | 1989 |
+| Nordmazedonien | 1. September | 1993 N | 8. September | 1991 |
 | Norwegen | 14. Dezember | 1981 | 14. Juni | 1982 |
 | Oman | 29. März | 1984 B | 29. September | 1984 |
 | Österreich* | 13. August | 1982 | 13. Februar | 1983 |
@@ -410,7 +412,6 @@ Geltungsbereich am 12. Juli 2018
 | Sudan | 13. Juli | 2006 B | 13. Januar | 2007 |
 | Südsudan | 25. Januar | 2013 B | 25. Januar | 2013 |
 | Suriname | 16. Dezember | 1985 B | 16. Juni | 1986 |
-| Swasiland | 2. November | 1995 B | 2. Mai | 1996 |
 | Tadschikistan | 13. Januar | 1993 N | 21. Dezember | 1991 |
 | Tansania | 15. Februar | 1983 B | 15. August | 1983 |
 | Timor-Leste | 12. April | 2005 B | 12. Oktober | 2005 |
@@ -442,15 +443,15 @@ Geltungsbereich am 12. Juli 2018
 | Jersey | 7. Januar | 2013 | 7. Juli | 2013 |
 | Kaimaninseln | 2. Juli | 2002 | 2. Januar | 2003 |
 | Montserrat | 2. Juli | 2002 | 2. Januar | 2003 |
-| Pitcairn-Inseln (Ducie, Oeno, Henderson und Pitcairn) | 2. Juli | 2002 | 2. Januar | 2003 |
-| St. Helena und Nebengebiete <br> (Ascension und Tristan da Cunha) | 2. Juli | 2002 | 2. Januar | 2003 |
+| Pitcairn-Inseln (Ducie, <br> Oeno, Henderson und Pitcairn) | 2. Juli | 2002 | 2. Januar | 2003 |
+| St. Helena und Nebengebiete <br> (Ascension und Tristan <br> da Cunha) | 2. Juli | 2002 | 2. Januar | 2003 |
 | Südgeorgien und Südliche <br> Sandwichinseln | 2. Juli | 2002 | 2. Januar | 2003 |
 | Turks- und Caicosinseln | 2. Juli | 2002 | 2. Januar | 2003 |
 | Zentralafrikanische Republik | 17. Juli | 1984 B | 17. Januar | 1985 |
 | Zypern | 18. März | 1996 B | 18. September | 1996 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
 | ** Einwendungen. |  |  |  |  |
-| Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Internationalen Komitees vom Roten Kreuz: http:www.icrc.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen Texte können auf der Internetseite des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA): <br>www.eda.admin.ch/ > Politique extérieure > Droit international public > Traités internationaux > Dépositaire > Protection des victimes de la guerre eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Auf Grund einer Erklärung der Volksrepublik China vom 14. April 1999 ist das Protokoll seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar. |  |  |  |  |
 | <sup>b</sup> Auf Grund einer Erklärung der Volksrepublik China vom 31. Mai 1999 ist das Protokoll seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
 | <sup>c</sup> Das Protokoll gilt nicht für Niue und Tokelau. |  |  |  |  |
