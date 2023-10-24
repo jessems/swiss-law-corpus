@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "K 1 21.01"
 title: "Règlement d'application de la loi sur les transports sanitaires urgents et l'aide sanitaire associée"
 lang: "fr"
-version: "2021-03-17"
-source: "https://www.lexfind.ch/tolv/218769/fr"
+version: "2023-10-25"
+source: "https://www.lexfind.ch/tolv/232646/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31589"
 format: "pdf"
 ---
 
-rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents ...
+rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents et l'aide ...
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 25 octobre 2023
 
 Règlement d'application de la loi
 sur les transports sanitaires
@@ -69,34 +69,35 @@ Commission consultative des transports sanitaires urgents et de l’aide sanitai
 1 La commission consultative des transports sanitaires urgents et de l’aide sanitaire associée (ci-après : la
 commission consultative) assiste le service du médecin cantonal dans l'accomplissement de ses tâches
 conformément à la loi.
-
+2 La commission consultative se compose de 13 personnes, nommées par le Conseil d'Etat et représentant les
+divers acteurs des transports sanitaires urgents et de l'aide sanitaire associée, soit :
 Source SILGENEVE PUBLIC, 1
 
-rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents ...
-2 La commission consultative se compose de 12 personnes, nommées par le Conseil d'Etat et représentant les
-
-divers acteurs des transports sanitaires urgents et de l’aide sanitaire associée, soit :
-a) d'un collaborateur de la direction générale de la santé, qui la préside;
-b) d'un représentant de la faculté de médecine chargé de la médecine d'urgence;
-c) d'un représentant de l'Ecole supérieure de soins ambulanciers de Genève;
-d) du médecin responsable de la CASU;
-e) d'un représentant de la brigade sanitaire cantonale;
-f) d'un représentant des services publics au sens de l'article 3, lettre b, de la loi, soit du groupement
-intercommunal chargé de la défense contre l’incendie (groupement SIS) ou du service de sauvetage et de
-lutte contre les incendies aéroportuaires de l'Aéroport international de Genève;
-g) d'un représentant des entreprises privées assurant les transports sanitaires urgents;
-h) d'un représentant des médecins responsables des services d'ambulance;
-i) d'un représentant des assureurs;
-j) d'un représentant des médecins privés;
-k) d'un représentant des patients;
-l) d'un représentant du personnel élu au scrutin majoritaire par les ambulanciers en activité au bénéfice d'un
-droit de pratique.
-3 La commission consultative se réunit au moins quatre fois par année, en présence du médecin cantonal.
+rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents et l'aide ...
+a) d'une collaboratrice ou d’un collaborateur de la direction générale de la santé, qui la préside;
+b) d'une représentante ou d’un représentant de la faculté de médecine chargé de la médecine d'urgence;
+c) d'une représentante ou d’un représentant de l'Ecole supérieure de soins ambulanciers de Genève;
+d) de la ou du médecin responsable de la CASU;
+e) d'une représentante ou d’un représentant de la brigade sanitaire cantonale;
+f) d'une représentante ou d’un représentant des services publics au sens de l'article 3, lettre b, de la loi, soit
+du groupement intercommunal chargé de la défense contre l’incendie (groupement SIS) ou du service de
+sauvetage et de lutte contre les incendies aéroportuaires de l'Aéroport international de Genève;
+g) d'une représentante ou d’un représentant des entreprises privées assurant les transports sanitaires
+urgents;
+h) d'une représentante ou d’un représentant des médecins responsables des services d'ambulance;
+i) d'une représentante ou d’un représentant des assureurs;
+j) d'une représentante ou d’un représentant des médecins privés;
+k) d'une représentante ou d’un représentant des patientes et des patients;
+l) d'une représentante ou d’un représentant du personnel ambulancier;
+m) d'une représentante ou d’un représentant du réseau des urgences genevois (RUG). (1)
+3 La commission consultative se réunit au moins quatre fois par année, en présence de la ou du médecin
+cantonal.(1)
 4 Le secrétariat de la commission consultative est assuré par la direction générale de la santé.
 5 La commission consultative peut fonctionner sous forme de sous-commission ou de groupe de travail pour
 préparer des préavis.
 6 La commission consultative peut solliciter des collaborations extérieures, privées ou publiques, et entendre
-librement des personnes de son choix, y compris les représentants d’associations professionnelles.
+librement des personnes de son choix, y compris les représentantes et représentants d’associations
+professionnelles.(1)
 
 Chapitre II
 
@@ -136,14 +137,12 @@ planifiée ou imprévue, le cas échéant sur site;
 g) à documenter les interventions par le biais d'une fiche d'intervention pré-hospitalière électronique;
 h) à analyser les statistiques disponibles et les projections en vue de préparer les planifications énoncées
 aux articles 9 et suivants. A cette fin, la CASU transmet des rapports réguliers à la commission consultative.
-Art. 5
-
-Organisation et régulation des moyens d'intervention
 Source SILGENEVE PUBLIC, 2
 
-rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents ...
+rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents et l'aide ...
+Art. 5
+Organisation et régulation des moyens d'intervention
 1 La CASU définit, en concertation avec l'ensemble des partenaires des transports sanitaires urgents et de l’aide
-
 sanitaire associée, les modalités de mise à disposition des moyens d'intervention tout en les organisant
 conformément aux articles 6 et 7 de la loi.
 2 Un groupe comprenant l'ensemble des services partenaires des transports sanitaires urgents et de l'aide
@@ -208,10 +207,10 @@ a) disposer d'une certification de qualité basée sur les directives profession
 pour les nouveaux services, l'acquérir dans les 2 ans suivant leur création;
 b) se conformer à la législation fédérale en matière de circulation routière, et en particulier à l'aide-mémoire
 concernant l'utilisation des feux bleus et des avertisseurs à 2 sons alternés;
-c) être reliés à un système indiquant leur localisation et leur disponibilité en temps réel, fourni par la CASU;
 Source SILGENEVE PUBLIC, 3
 
-rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents ...
+rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents et l'aide ...
+c) être reliés à un système indiquant leur localisation et leur disponibilité en temps réel, fourni par la CASU;
 d) faire figurer visiblement sur leurs véhicules le numéro 144 de la CASU, le numéro de l'indicatif radio, la
 fonction du véhicule, la raison sociale du propriétaire du véhicule et, le cas échéant, le signe distinctif de
 la certification de l'interassociation de sauvetage du service concerné, à l'exception de toute autre
@@ -279,7 +278,7 @@ Le présent règlement entre en vigueur le lendemain de sa publication dans la F
 
 Source SILGENEVE PUBLIC, 4
 
-rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents ...
+rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents et l'aide ...
 
 RSG
 
@@ -288,7 +287,8 @@ Intitulé
 K 1 21.01 R d'application de la loi sur les
 transports sanitaires urgents et
 l'aide sanitaire associée
-Modification : néant
+Modifications :
+1. n.t. : 2/2, 2/3, 2/6
 
 Date
 d'adoption
@@ -299,5 +299,9 @@ vigueur
 10.03.2021
 
 17.03.2021
+
+18.10.2023
+
+25.10.2023
 
 Source SILGENEVE PUBLIC, 5
