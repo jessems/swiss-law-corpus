@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocollo aggiuntivo dell' 8 dicembre 2005 alle Convenzioni di Ginevra del 12 agosto 1949 relativo all'adozione di un segno distintivo addizionale (Protocollo III)"
 lang: "it"
-version: "2020-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20200619/it/xml/fedlex-data-admin-ch-eli-cc-2007-38-20200619-it-xml-2.xml"
+version: "2023-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20231025/it/xml/fedlex-data-admin-ch-eli-cc-2007-38-20231025-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,15 +19,9 @@ Protocollo aggiuntivo<br>alle Convenzioni di Ginevra del 12 agosto 1949 relativo
 
 (Protocollo III)
 
-Concluso a Ginevra l’8 dicembre 2005
+Concluso a Ginevra l’8 dicembre 2005<br>Approvato dall’Assemblea federale il 24 marzo 2006[^1]<br>Strumento di ratifica depositato dalla Svizzera il 14 luglio 2006<br>Entrato in vigore per la Svizzera il 14 gennaio 2007
 
-Approvato dall’Assemblea federale il 24 marzo 2006[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 14 luglio 2006
-
-Entrato in vigore per la Svizzera il 14 gennaio 2007
-
-(Stato 19 giugno 2020)
+(Stato 25 ottobre 2023)
 
 *Preambolo*
 
@@ -181,7 +175,7 @@ Allegato
 | [Bild] | [Bild] Incorporazione secondo l’art. 3 |
 |---|---|
 
-Campo d’applicazione il 19 giugno 2020
+Campo d’applicazione il 25 ottobre 2023
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -196,15 +190,16 @@ Campo d’applicazione il 19 giugno 2020
 | Brasile | 28 agosto | 2009 | 28 febbraio | 2010 |
 | Bulgaria | 13 settembre | 2006 | 13 marzo | 2007 |
 | Burkina Faso | 7 ottobre | 2016 | 7 aprile | 2017 |
+| Camerun | 23 settembre | 2021 A | 23 marzo | 2022 |
 | Canada* | 26 novembre | 2007 | 26 maggio | 2008 |
 | Ceca, Repubblica | 23 maggio | 2007 | 23 novembre | 2007 |
 | Cile | 6 luglio | 2009 | 6 gennaio | 2010 |
 | Cipro | 27 novembre | 2007 | 27 maggio | 2008 |
-| Cook, Isole | 7 settembre | 2011 A | 7 marzo | 2012 |
 | Costa Rica | 30 giugno | 2008 | 30 dicembre | 2008 |
 | Croazia | 13 giugno | 2007 | 13 dicembre | 2007 |
 | Danimarca | 25 maggio | 2007 | 25 novembre | 2007 |
 | Dominicana, Repubblica | 1° aprile | 2009 | 1° ottobre | 2009 |
+| Ecuador | 6 ottobre | 2020 | 6 aprile | 2021 |
 | El Salvador | 12 settembre | 2007 | 12 marzo | 2008 |
 | Estonia | 28 febbraio | 2008 | 28 agosto | 2008 |
 | Figi | 30 luglio | 2008 A | 30 gennaio | 2009 |
@@ -239,8 +234,9 @@ Campo d’applicazione il 19 giugno 2020
 | Nuova Zelanda | 23 ottobre | 2013 | 23 aprile | 2014 |
 | Paesi Bassi <sup>a</sup> | 13 dicembre | 2006 | 13 giugno | 2007 |
 | Aruba | 13 dicembre | 2006 | 13 giugno | 2007 |
+| Cook, Isole | 7 settembre | 2011 A | 7 marzo | 2012 |
 | Curaçao | 13 dicembre | 2006 | 13 giugno | 2007 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 13 dicembre | 2006 | 13 giugno | 2007 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 13 dicembre | 2006 | 13 giugno | 2007 |
 | Sint Maarten | 13 dicembre | 2006 | 13 giugno | 2007 |
 | Palestina | 4 gennaio | 2015 A | 4 gennaio | 2015 |
 | Panama | 30 aprile | 2012 | 30 ottobre | 2012 |
@@ -259,10 +255,10 @@ Campo d’applicazione il 19 giugno 2020
 | Jersey | 7 gennaio | 2013 | 7 luglio | 2013 |
 | Man, Isola di | 15 giugno | 2011 | 15 dicembre | 2011 |
 | Montserrat | 15 giugno | 2011 | 15 dicembre | 2011 |
-| Pitcairn, Isole (Ducie, Oeno, Henderson e Pitcairn) | 15 giugno | 2011 | 15 dicembre | 2011 |
+| Pitcairn, Isole (Ducie, Oeno,<br> Henderson e Pitcairn) | 15 giugno | 2011 | 15 dicembre | 2011 |
 | Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 15 giugno | 2011 | 15 dicembre | 2011 |
 | Territorio Antartico Britannico | 15 giugno | 2011 | 15 dicembre | 2011 |
-| Territorio Britannico dell’Oceano Indiano | 15 giugno | 2011 | 15 dicembre | 2011 |
+| Territorio Britannico <br> dell’Oceano indiano | 15 giugno | 2011 | 15 dicembre | 2011 |
 | Turks e Caicos, Isole | 15 giugno | 2011 | 15 dicembre | 2011 |
 | Vergini Britanniche, Isole | 15 giugno | 2011 | 15 dicembre | 2011 |
 | Romania | 15 maggio | 2015 | 15 novembre | 2015 |
@@ -282,7 +278,7 @@ Campo d’applicazione il 19 giugno 2020
 | Uganda | 21 maggio | 2008 A | 21 novembre | 2008 |
 | Ungheria | 15 novembre | 2006 | 15 maggio | 2007 |
 | Uruguay | 19 ottobre | 2012 | 19 aprile | 2013 |
-| * Riserve e dichiarazioni.[tab]Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, in francese e inglese, possono essere consultati sul sito Internet del Comitato internazionale della Croce Rossa: www.icrc.org > Français > Guerre et Droit > Traités et droit coutumier, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.<sup>a</sup>Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi in francese si possono consultare sul sito del Dipartimento federale degli affari esteri (DFAE): www.eda.admin.ch > Politique extérieure > Droit international public > Traités internationaux > Dépositaire > Protection des victimes de la guerre o richiedere alla Direzione del diritto internazionale, Sezione dei trattati degli Stati, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 del DF del 24 mar. 2006 (RU 2007 185).
 [^2]: RS 0.518.12, 0.518.23,0.518.42,0.518.51
