@@ -4,28 +4,22 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convenzione del 17 ottobre 2003 per la salvaguardia del patrimonio culturale immateriale"
 lang: "it"
-version: "2020-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20200325/it/xml/fedlex-data-admin-ch-eli-cc-2008-674-20200325-it-xml-2.xml"
+version: "2023-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20231025/it/xml/fedlex-data-admin-ch-eli-cc-2008-674-20231025-it-xml-2.xml"
 format: "akn"
 ---
 
 0.440.6
 
-RU **2008** 4801; FF **2007** 6571
+<sup></sup>RU **2008** 4801; FF **2007** 6571
 
 Traduzione
 
 Convenzione<br>per la salvaguardia del patrimonio culturale immateriale
 
-Conclusa a Parigi il 17 ottobre 2003
+Conclusa a Parigi il 17 ottobre 2003<br>Approvata dall’Assemblea federale il 20 marzo 2008[^1]<br>Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008<br>Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-Approvata dall’Assemblea federale il 20 marzo 2008[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
-
-Entrata in vigore per la Svizzera il 16 ottobre 2008
-
-(Stato 25 marzo 2020)
+(Stato 25 ottobre 2023)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura,
 
@@ -431,7 +425,7 @@ In conformità all’articolo 102 dello Statuto delle Nazioni Unite[^5], la pres
 
 (Seguono le firme)
 
-Campo d’applicazione il 25 marzo 2020
+Campo d’applicazione il 25 ottobre 2023
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -439,6 +433,7 @@ Campo d’applicazione il 25 marzo 2020
 | Albania | 4 giugno | 2006 | 4 luglio | 2006 |
 | Algeria | 15 marzo | 2004 | 20 aprile | 2006 |
 | Andorra | 8 novembre | 2013 | 8 febbraio | 2014 |
+| Angola | 28 luglio | 2020 | 28 ottobre | 2020 |
 | Antigua e Barbuda | 25 aprile | 2013 | 25 luglio | 2013 |
 | Arabia Saudita<sup>*</sup> | 10 gennaio | 2008 | 10 aprile | 2008 |
 | Argentina<sup>*</sup> | 9 agosto | 2006 | 9 novembre | 2006 |
@@ -475,7 +470,6 @@ Campo d’applicazione il 25 marzo 2020
 | Comore | 20 novembre | 2013 | 20 febbraio | 2013 |
 | Congo (Brazzaville) | 16 luglio | 2012 | 16 ottobre | 2012 |
 | Congo (Kinshasa) | 28 settembre | 2010 | 28 dicembre | 2010 |
-| Cook, Isole | 3 maggio | 2016 | 3 agosto | 2016 |
 | Corea (Nord) | 21 novembre | 2008 | 21 febbraio | 2009 |
 | Corea (Sud) | 9 febbraio | 2005 | 20 aprile | 2006 |
 | Costa Rica | 23 febbraio | 2007 | 23 maggio | 2007 |
@@ -559,11 +553,13 @@ Campo d’applicazione il 25 marzo 2020
 | Niger | 27 aprile | 2007 | 27 maggio | 2007 |
 | Nigeria | 21 ottobre | 2005 | 20 aprile | 2006 |
 | Norvegia | 17 gennaio | 2007 | 17 aprile | 2007 |
+| Nuova Zelanda |  |  |  |  |
+| Cook, Isole | 3 maggio | 2016 | 3 agosto | 2016 |
 | Oman | 4 agosto | 2005 | 20 aprile | 2006 |
 | Paesi Bassi | 15 maggio | 2012 | 15 agosto | 2012 |
 | Aruba | 15 maggio | 2012 | 15 agosto | 2012 |
 | Curaçao | 29 luglio | 2016 | 29 luglio | 2016 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 15 maggio | 2012 | 15 agosto | 2012 |
+| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 15 maggio | 2012 | 15 agosto | 2012 |
 | Sint Maarten | 21 maggio | 2014 | 21 maggio | 2014 |
 | Pakistan | 7 ottobre | 2005 | 20 aprile | 2006 |
 | Palau | 2 novembre | 2011 | 2 febbraio | 2012 |
@@ -583,6 +579,7 @@ Campo d’applicazione il 25 marzo 2020
 | Saint Vincent e Grenadine | 25 settembre | 2009 | 25 dicembre | 2009 |
 | Salomone, Isole | 11 maggio | 2018 | 11 agosto | 2018 |
 | Samoa | 13 novembre | 2013 | 13 febbraio | 2014 |
+| San Marino | 17 novembre | 2022 | 17 febbraio | 2023 |
 | São Tomé e Príncipe | 25 luglio | 2006 | 25 ottobre | 2006 |
 | Seicelle | 15 febbraio | 2005 | 20 aprile | 2006 |
 | Senegal | 5 gennaio | 2006 | 20 aprile | 2006 |
@@ -620,7 +617,7 @@ Campo d’applicazione il 25 marzo 2020
 | Yemen | 8 ottobre | 2007 | 8 gennaio | 2008 |
 | Zambia | 10 maggio | 2006 | 10 agosto | 2006 |
 | Zimbabwe | 30 maggio | 2006 | 30 agosto | 2006 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazione Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 2008 4799
 [^2]: RS 0.103.1
