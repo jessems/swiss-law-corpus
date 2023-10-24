@@ -4,8 +4,8 @@ sr: "0.518.522"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432"
 title: "Protocole additionnel du 8 juin 1977 aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés non internationaux (Protocole II)"
 lang: "fr"
-version: "2018-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20180712/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20180712-fr-xml-2.xml"
+version: "2023-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20231025/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20231025-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 17 février 1982
 
 Entré en vigueur pour la Suisse le 17 août 1982
 
-(Etat le 12 juillet 2018)
+(État le 25 octobre 2023)
 
 *Préambule*
 
@@ -55,11 +55,11 @@ sont convenues de ce qui suit:
 
 <sup>1.</sup> Le présent Protocole s’applique sans aucune distinction de caractère défavorable fondée sur la race, la couleur, le sexe, la langue, la religion ou la croyance, les opinions politiques ou autres, l’origine nationale ou sociale, la fortune, la naissance ou une autre situation, ou tous autres critères analogues (ci‑après appelés «distinction de caractère défavorable») à toutes les personnes affectées par un conflit armé au sens de l’article premier.
 
-<sup>2.</sup> A la fin du conflit armé, toutes les personnes qui auront été l’objet d’une privation ou d’une restriction de liberté pour des motifs en relation avec ce conflit, ainsi que celles qui seraient l’objet de telles mesures après le conflit pour les mêmes motifs, bénéficieront des dispositions des art. 5 et 6 jusqu’au terme de cette privation ou de cette restriction de liberté.
+<sup>2.</sup> À la fin du conflit armé, toutes les personnes qui auront été l’objet d’une privation ou d’une restriction de liberté pour des motifs en relation avec ce conflit, ainsi que celles qui seraient l’objet de telles mesures après le conflit pour les mêmes motifs, bénéficieront des dispositions des art. 5 et 6 jusqu’au terme de cette privation ou de cette restriction de liberté.
 
 ###### Art. 3 Non‑intervention
 
-<sup>1.</sup> Aucune disposition du présent Protocole ne sera invoquée en vue de porter atteinte à la souveraineté d’un Etat ou à la responsabilité du gouvernement de maintenir ou de rétablir l’ordre public dans l’Etat ou de défendre l’unité nationale et l’intégrité territoriale de l’Etat par tous les moyens légitimes.
+<sup>1.</sup> Aucune disposition du présent Protocole ne sera invoquée en vue de porter atteinte à la souveraineté d’un État ou à la responsabilité du gouvernement de maintenir ou de rétablir l’ordre public dans l’État ou de défendre l’unité nationale et l’intégrité territoriale de l’État par tous les moyens légitimes.
 
 <sup>2.</sup> Aucune disposition du présent Protocole ne sera invoquée comme une justification d’une intervention directe ou indirecte, pour quelque raison que ce soit, dans un conflit armé ou dans les affaires intérieures ou extérieures de la Haute Partie contractante sur le territoire de laquelle ce conflit se produit.
 
@@ -137,7 +137,7 @@ Aucune condamnation ne sera prononcée ni aucune peine exécutée à l’encontr
 
 <sup>4.</sup> La peine de mort ne sera pas prononcée contre les personnes âgées de moins de dix‑huit ans au moment de l’infraction et elle ne sera pas exécutée contre les femmes enceintes et les mères d’enfants en bas âge.
 
-<sup>5.</sup> A la cessation des hostilités, les autorités au pouvoir s’efforceront d’accorder la plus large amnistie possible aux personnes qui auront pris part au conflit armé ou qui auront été privées de liberté pour des motifs en relation avec le conflit armé, qu’elles soient internées ou détenues.
+<sup>5.</sup> À la cessation des hostilités, les autorités au pouvoir s’efforceront d’accorder la plus large amnistie possible aux personnes qui auront pris part au conflit armé ou qui auront été privées de liberté pour des motifs en relation avec le conflit armé, qu’elles soient internées ou détenues.
 
 # Titre III Blessés, malades et naufragés
 
@@ -252,7 +252,7 @@ Le présent Protocole sera ouvert à l’adhésion de toute Partie aux Conventio
 Le dépositaire informera les Hautes Parties contractantes ainsi que les Parties aux Conventions, qu’elles soient signataires ou non du présent Protocole:
 
 - a) des signatures apposées au présent Protocole et des instruments de ratification et d’adhésion déposés conformément aux art. 21 et 22;
-- b) de la date à laquelle le présent Protocole entrera en vigueur conformément à l’art. 23; et
+- b) de la date à laquelle le présent Protocole entrera en vigueur conformément à l’art. 23, et
 - c) des communications et déclarations reçues conformément à l’art. 24.
 
 ###### Art. 27 Enregistrement
@@ -267,15 +267,16 @@ L’original du présent Protocole, dont les textes anglais, arabe, chinois, esp
 
 (Suivent les signatures)
 
-Champ d’application le 12 juillet 2018
+Champ d’application le 25 octobre 2023
 
-| Etats parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 10 novembre | 2009 A | 10 mai | 2010 |
 | Afrique du Sud | 21 novembre | 1995 A | 21 mai | 1996 |
 | Albanie | 16 juillet | 1993 A | 16 janvier | 1994 |
 | Algérie | 16 août | 1989 A | 16 février | 1990 |
 | Allemagne* | 14 février | 1991 | 14 août | 1991 |
+| Angola | 7 octobre | 2019 A | 7 avril | 2020 |
 | Antigua-et-Barbuda | 6 octobre | 1986 A | 6 avril | 1987 |
 | Arabie Saoudite | 28 novembre | 2001 A | 28 mai | 2002 |
 | Argentine* ** | 26 novembre | 1986 A | 26 mai | 1987 |
@@ -319,13 +320,14 @@ Champ d’application le 12 juillet 2018
 | Danemark | 17 juin | 1982 | 17 décembre | 1982 |
 | Djibouti | 8 avril | 1991 A | 8 octobre | 1991 |
 | Dominique | 25 avril | 1996 A | 25 octobre | 1996 |
-| Egypte* | 9 octobre | 1992 | 9 avril | 1993 |
+| Égypte* | 9 octobre | 1992 | 9 avril | 1993 |
 | El Salvador | 23 novembre | 1978 | 23 mai | 1979 |
-| Emirats arabes unis | 9 mars | 1983 A | 9 septembre | 1983 |
-| Equateur | 10 avril | 1979 | 10 octobre | 1979 |
+| Émirats arabes unis | 9 mars | 1983 A | 9 septembre | 1983 |
+| Équateur | 10 avril | 1979 | 10 octobre | 1979 |
 | Espagne | 21 avril | 1989 | 21 octobre | 1989 |
 | Estonie | 18 janvier | 1993 A | 18 juillet | 1993 |
-| Ethiopie | 8 avril | 1994 A | 8 octobre | 1994 |
+| Eswatini | 2 novembre | 1995 A | 2 mai | 1996 |
+| Éthiopie | 8 avril | 1994 A | 8 octobre | 1994 |
 | Fidji | 30 juillet | 2008 A | 30 janvier | 2009 |
 | Finlande | 7 août | 1980 | 7 février | 1981 |
 | France | 24 février | 1984 A | 24 août | 1984 |
@@ -343,7 +345,7 @@ Champ d’application le 12 juillet 2018
 | Haïti | 20 décembre | 2006 A | 20 juin | 2007 |
 | Honduras | 16 février | 1995 | 16 août | 1995 |
 | Hongrie | 12 avril | 1989 | 12 octobre | 1989 |
-| Iles Cook | 7 mai | 2002 A | 7 novembre | 2002 |
+| Îles Salomon | 19 septembre | 1988 A | 19 mars | 1989 |
 | Irlande* | 19 mai | 1999 | 19 novembre | 1999 |
 | Islande | 10 avril | 1987 | 10 octobre | 1987 |
 | Italie | 27 février | 1986 | 27 août | 1986 |
@@ -363,14 +365,14 @@ Champ d’application le 12 juillet 2018
 | Liechtenstein* | 10 août | 1989 | 10 février | 1990 |
 | Lituanie | 13 juillet | 2000 A | 13 janvier | 2001 |
 | Luxembourg | 29 août | 1989 | 28 février | 1990 |
-| Macédoine | 1<sup>er</sup> septembre | 1993 S | 8 septembre | 1991 |
+| Macédoine du Nord | 1<sup>er</sup> septembre | 1993 S | 8 septembre | 1991 |
 | Madagascar | 8 mai | 1992 | 8 novembre | 1992 |
 | Malawi | 7 octobre | 1991 A | 7 avril | 1992 |
 | Maldives | 3 septembre | 1991 A | 3 mars | 1992 |
 | Mali | 8 février | 1989 A | 8 août | 1989 |
 | Malte* | 17 avril | 1989 A | 17 octobre | 1989 |
 | Maroc | 3 juin | 2011 | 3 décembre | 2011 |
-| Maurice | 22 mars | 1982 A | 22 septembre | 1982 |
+| Maurice*<sup>a</sup> | 22 mars | 1982 A | 22 septembre | 1982 |
 | Mauritanie | 14 mars | 1980 A | 14 septembre | 1980 |
 | Micronésie | 19 septembre | 1995 A | 19 mars | 1996 |
 | Moldova | 24 mai | 1993 A | 24 novembre | 1993 |
@@ -384,6 +386,7 @@ Champ d’application le 12 juillet 2018
 | Nigéria | 10 octobre | 1988 A | 10 avril | 1989 |
 | Norvège | 14 décembre | 1981 | 14 juin | 1982 |
 | Nouvelle-Zélande* <sup>c</sup> | 8 février | 1988 | 8 août | 1988 |
+| Îles Cook | 7 mai | 2002 A | 7 novembre | 2002 |
 | Oman | 29 mars | 1984 A | 29 septembre | 1984 |
 | Ouganda | 13 mars | 1991 A | 13 septembre | 1991 |
 | Ouzbékistan | 8 octobre | 1993 A | 8 avril | 1994 |
@@ -409,14 +412,14 @@ Champ d’application le 12 juillet 2018
 | Akrotiri et Dhekelia | 2 juillet | 2002 | 2 janvier | 2003 |
 | Anguilla | 2 juillet | 2002 | 2 janvier | 2003 |
 | Bermudes | 2 juillet | 2002 | 2 janvier | 2003 |
-| Géorgie du Sud et Iles<br> Sandwich du Sud | 2 juillet | 2002 | 2 janvier | 2003 |
+| Géorgie du Sud et Îles<br> Sandwich du Sud | 2 juillet | 2002 | 2 janvier | 2003 |
 | Guernesey | 15 juin | 2011 | 15 décembre | 2011 |
-| Ile de Man | 15 juin | 2011 | 15 décembre | 2011 |
-| Iles Cayman | 2 juillet | 2002 | 2 janvier | 2003 |
-| Iles Falkland | 2 juillet | 2002 | 2 janvier | 2003 |
-| Iles Pitcairn (Ducie, Oeno,<br> Henderson et Pitcairn) | 2 juillet | 2002 | 2 janvier | 2003 |
-| Iles Turques et Caïques | 2 juillet | 2002 | 2 janvier | 2003 |
-| Iles Vierges britanniques | 2 juillet | 2002 | 2 janvier | 2003 |
+| Île de Man | 15 juin | 2011 | 15 décembre | 2011 |
+| Îles Cayman | 2 juillet | 2002 | 2 janvier | 2003 |
+| Îles Falkland | 2 juillet | 2002 | 2 janvier | 2003 |
+| Îles Pitcairn (Ducie, Oeno,<br> Henderson et Pitcairn) | 2 juillet | 2002 | 2 janvier | 2003 |
+| Îles Turques et Caïques | 2 juillet | 2002 | 2 janvier | 2003 |
+| Îles Vierges britanniques | 2 juillet | 2002 | 2 janvier | 2003 |
 | Jersey | 7 janvier | 2013 | 7 juillet | 2013 |
 | Montserrat | 2 juillet | 2002 | 2 janvier | 2003 |
 | Sainte-Hélène et dépendances<br> (Ascension et Tristan da<br> Cunha) | 2 juillet | 2002 | 2 janvier | 2003 |
@@ -424,12 +427,11 @@ Champ d’application le 12 juillet 2018
 | Territoire britannique de<br> l’Océan Indien | 2 juillet | 2002 | 2 janvier | 2003 |
 | Russie | 29 septembre | 1989 | 29 mars | 1990 |
 | Rwanda | 19 novembre | 1984 A | 19 mai | 1985 |
-| Sainte-Lucie | 7 octobre | 1982 A | 7 avril | 1983 |
 | Saint-Kitts-et-Nevis | 14 février | 1986 A | 14 août | 1986 |
 | Saint-Marin | 5 avril | 1994 | 5 octobre | 1994 |
 | Saint-Siège | 21 novembre | 1985 | 21 mai | 1986 |
 | Saint-Vincent-et-les Grenadines | 8 avril | 1983 A | 8 octobre | 1983 |
-| Salomon, Iles | 19 septembre | 1988 A | 19 mars | 1989 |
+| Sainte-Lucie | 7 octobre | 1982 A | 7 avril | 1983 |
 | Samoa | 23 août | 1984 A | 23 février | 1985 |
 | Sao Tomé-et-Principe | 5 juillet | 1996 A | 5 janvier | 1997 |
 | Sénégal | 7 mai | 1985 | 7 novembre | 1985 |
@@ -443,7 +445,6 @@ Champ d’application le 12 juillet 2018
 | Suède | 31 août | 1979 | 29 février | 1980 |
 | Suisse | 17 février | 1982 | 17 août | 1982 |
 | Suriname | 16 décembre | 1985 A | 16 juin | 1986 |
-| Swaziland | 2 novembre | 1995 A | 2 mai | 1996 |
 | Tadjikistan | 13 janvier | 1993 S | 21 décembre | 1991 |
 | Tanzanie | 15 février | 1983 A | 15 août | 1983 |
 | Tchad | 17 janvier | 1997 A | 17 juillet | 1997 |
@@ -460,10 +461,10 @@ Champ d’application le 12 juillet 2018
 | Yémen | 17 avril | 1990 | 17 octobre | 1990 |
 | Zambie | 4 mai | 1995 A | 4 novembre | 1995 |
 | Zimbabwe | 19 octobre | 1992 A | 19 avril | 1993 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Comité international <br>de la Croix Rouge: www.icrc.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>En vertu d’une déclaration de la République populaire de Chine du 14 avril 1999, le protocole est applicable à la Région administrative spéciale (RAS) de Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
-| <sup>b</sup>En vertu d’une déclaration de la République populaire de Chine du 31 mai 1999,<br>le protocole est applicable à la Région administrative spéciale (RAS) de Macao à partir du <br>20 déc. 1999. |  |  |  |  |
-| <sup>c</sup>Le protocole ne s’applique pas à Nioué et Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français peuvent être consultés sur le site Internet du Département fédéral des affaires étrangères (DFAE): www.eda.admin.ch > Politique extérieure > Droit international public > Traités internationaux > Dépositaire > Protection des victimes de la guerre ou obtenus auprès de la Direction du droit international public, Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>a</sup> En vertu d’une déclaration de la République populaire de Chine du 14 avril 1999, le protocole est applicable à la Région administrative spéciale (RAS) de Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
+| <sup>b</sup> En vertu d’une déclaration de la République populaire de Chine du 31 mai 1999,<br>le protocole est applicable à la Région administrative spéciale (RAS) de Macao à partir du <br>20 déc. 1999. |  |  |  |  |
+| <sup>c</sup> Le protocole ne s’applique pas à Nioué et Tokélaou. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. b de l’AF du 9 oct. 1981 (RS 518.52)
 [^2]: RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
