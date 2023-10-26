@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "741.280"
 title: "Decreto esecutivo concernente gli incentivi per l'acquisto di veicoli, motoveicoli, quadricicli e tricicli elettrici, lo sviluppo di infrastrutture di ricarica e la messa fuori circolazione di veicoli inquinanti"
 lang: "it"
-version: "2023-03-10"
-source: "https://www.lexfind.ch/tolv/226981/it"
+version: "2023-10-27"
+source: "https://www.lexfind.ch/tolv/232652/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23515"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Decreto esecutivo
 concernente gli incentivi per l'acquisto di veicoli, motoveicoli, quadricicli e
 tricicli elettrici, lo sviluppo di infrastrutture di ricarica e la messa fuori
 circolazione di veicoli inquinanti
-dell’8 marzo 2023 (stato 10 marzo 2023)
+dell’8 marzo 2023 (stato 27 ottobre 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge cantonale sull’energia dell’8 febbraio 1994 (Len);
@@ -91,27 +91,28 @@ a domicilio o presso datori di lavoro è concesso un incentivo forfettario di:
 a) fr. 500.- per stazioni di ricarica monodirezionali (sia singole che doppie);
 b) fr. 4'000.- per stazioni di ricarica bidirezionali.
 2L’incentivo di cui al capoverso 1 è concesso a datori di lavoro solo se la stazione di ricarica è
-destinata ad uso del personale impiegato.
-3La stazione di ricarica deve essere fissata al muro o su di un supporto dedicato.
+destinata ad uso esclusivo del personale impiegato.1
+3La stazione di ricarica deve essere fissata in modo permanente al muro o su di un supporto
+dedicato.2
 4La stazione di ricarica deve avere una potenza nominale minima di 3.7 kW ed essere conforme al
-Modo 3 o al Modo 4 secondo il quaderno tecnico SIA 2060.
+Modo 2, Modo 3 o al Modo 4 secondo il quaderno tecnico SIA 2060.3
 5L’allacciamento alla rete elettrica deve essere eseguito a regola d’arte da un installatore elettricista
 autorizzato e notificato al gestore di rete.
 Impianto di ricarica con gestione dinamica del carico
-1Per l’installazione di un impianto di ricarica per veicoli elettrici a domicilio o presso datori
+1Per l’installazione di un impianto di ricarica per veicoli elettrici a domicilio o presso
 Art. 6
-di lavoro, dotato di un sistema di gestione del carico centralizzato, corrispondente al livello di
-equipaggiamento D del quaderno tecnico SIA 2060, composto da:
-a) un sistema di gestione dinamica del carico centralizzato finalizzato al controllo delle potenze di
-ricarica nei singoli punti di ricarica;
-b) una linea di alimentazione fino alla stazione di ricarica direttamente sopra i posteggi; è
-concesso il seguente incentivo forfettario:
-– fr. 1'200.- a stazione di ricarica installata;
-– fr. 4'000.- a stazione di ricarica bidirezionale installata;
+datori di lavoro, dotato di un sistema di gestione del carico centralizzato finalizzato al controllo delle
+potenze di ricarica nei singoli punti di ricarica corrispondente al livello di equipaggiamento D, ready
+to charge pronta per l’uso, secondo il quaderno tecnico SIA 2060, è concesso il seguente incentivo
+forfettario:
+–
+fr. 1'200.− a stazione di ricarica installata;
+–
+fr. 4'000.− a stazione di ricarica bidirezionale installata.4
 2L’incentivo di cui al capoverso 1 è concesso a datori di lavoro solo se l’impianto di ricarica è
 destinato ad uso esclusivo del personale impiegato.
-3Le stazioni di ricarica devono avere una potenza minima di 3.7 kW ed essere conformi al Modo 3 o
-al Modo 4 secondo il quaderno tecnico SIA 2060.
+3Le stazioni di ricarica devono avere una potenza minima di 3.7 kW ed essere conformi al Modo 2,
+Modo 3 o al Modo 4 secondo il quaderno tecnico SIA 2060.5
 4L’allacciamento alla rete elettrica deve essere eseguito a regola d’arte da un installatore elettricista
 autorizzato e notificato al gestore di rete.
 Acquisto di motoveicoli, quadricicli e tricicli con propulsione totalmente elettrica
@@ -119,26 +120,34 @@ Acquisto di motoveicoli, quadricicli e tricicli con propulsione totalmente elett
 Art. 7
 aventi una velocità massima per la loro costruzione superiore a 45 km/h è concesso un incentivo
 forfettario di 1’000 franchi.
-2L’erogazione dell’incentivo di cui al capoverso 1 è vincolata all’acquisto del veicolo presso un
-rivenditore in Ticino. Fanno eccezione i veicoli che non dispongono di rivenditori in Ticino per i quali
-la consegna deve in ogni caso avvenire in territorio Ticinese. Sono esclusi veicoli acquistati al di
-fuori della Svizzera.
-3L’incentivo di cui al capoverso 1 è concesso unicamente alla prima immatricolazione in
-Ticino di un veicolo mai immatricolato in precedenza, né in un altro Cantone né all’estero. Sono
-esclusi veicoli acquistati al di fuori della Svizzera.
-4In deroga al capoverso 3 la SPAAS si riserva la facoltà di concedere l’incentivo di cui al capoverso
-1 per richieste inerenti motoveicoli, quadricicli o tricicli di dimostrazione di concessionari ufficiali con
+2L’erogazione dell’incentivo di cui al capoverso 1 è vincolata all’acquisto del veicolo presso
+concessionari o rivenditori in Ticino. Fanno eccezione i veicoli che non dispongono di concessionari
+o rivenditori in Ticino. Sono esclusi veicoli acquistati al di fuori della Svizzera.6
+
+Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
+Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
+3 Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
+4 Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
+5 Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
+6 Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
+1
+2
 
 2
 
 741.280
-sede in Ticino. Veicoli di dimostrazione sono considerati tali solo se sono stati immatricolati da meno
-di un anno e se hanno meno di 2'000 km.
+3L’incentivo di cui al capoverso 1 è concesso unicamente alla prima immatricolazione in
+Ticino di un veicolo mai immatricolato in precedenza, né in un altro cantone né all’estero.7
+4In deroga al capoverso 3 la SPAAS si riserva la facoltà di concedere l’incentivo di cui al capoverso 1
+per richieste inerenti motoveicoli, quadricicli o tricicli di dimostrazione di concessionari o rivenditori
+con sede in Ticino. Veicoli di dimostrazione sono considerati tali solo se sono stati immatricolati da
+meno di un anno e se hanno meno di 2'000 km.8
 5Ogni richiedente (persona fisica o giuridica) può presentare al massimo una richiesta d’incentivo
 ai sensi del presente articolo.
 6L’ottenimento dell’incentivo vincola il richiedente a mantenere il veicolo immatricolato a proprio
 nome per un periodo di almeno 12 mesi.
 7L'incentivo di cui al presente articolo non è cumulabile con l'incentivo di cui all'articolo 8.
+
 Messa fuori circolazione di un veicolo ad alte emissioni di CO2 e inquinanti
 1Per la messa fuori circolazione di un'automobile dotata di motore a combustione interna
 Art. 8
@@ -149,33 +158,41 @@ B6a o superiore, oppure
 –
 fr. 4'000.- in caso di immatricolazione di una nuova automobile totalmente elettrica o a celle a
 combustibile, con codice di emissione A24 rispettivamente A27.
-2Per la messa fuori circolazione di motoveicoli, quadricicli a motore o tricicli a motore immatricolati
-prima del 1° gennaio 2005 è concesso l'incentivo seguente:
+2Per la messa fuori circolazione di motoveicoli, quadricicli a motore o tricicli a motore aventi una
+velocità massima per la loro costruzione superiore a 45 km/h immatricolati prima del 1° gennaio
+2005 è concesso l'incentivo seguente:
 –
-fr. 1'000.- in caso di immatricolazione di motoveicoli, quadricicli a motore o tricicli a motore con
-codice di emissione C05 o superiore, oppure
+fr. 1'000.− in caso di immatricolazione di motoveicoli, quadricicli a motore o tricicli a motore
+aventi una velocità massima per la loro costruzione superiore a 45 km/h con codice di
+emissione C05 o superiore, oppure
 –
-fr. 2'000.- in caso di immatricolazione di motoveicoli, quadricicli a motore o tricicli a motore
-totalmente elettrici.
+fr. 2'000.− in caso di immatricolazione di motoveicoli, quadricicli a motore o tricicli a motore con
+propulsione totalmente elettrica aventi una velocità massima per la loro costruzione superiore
+a 45 km/h.9
 3Gli incentivi di cui ai capoversi 1 e 2 sono concessi unicamente se sono date cumulativamente le
 seguenti condizioni:
 –
-il richiedente è stato detentore del veicolo per almeno gli ultimi 2 anni prima della sua messa
-fuori circolazione;
-–
-il veicolo è stato immatricolato con targhe ticinesi per almeno 3 mesi all'anno nel corso degli
+il richiedente figurava come detentore del veicolo nella licenza di circolazione per almeno gli
 ultimi 2 anni prima della sua messa fuori circolazione;
+–
+il veicolo messo fuori circolazione è stato immatricolato con targhe ticinesi per almeno 3 mesi
+all'anno nel corso degli ultimi 2 anni prima della sua messa fuori circolazione;
 –
 il veicolo messo fuori circolazione deve essere rottamato o ceduto a terzi. In nessun caso il
 veicolo potrà essere rimesso in circolazione in Svizzera;
 –
+il nuovo veicolo non è mai stato immatricolato in precedenza né in Ticino, né in un altro cantone
+né all'estero;
+–
 il nuovo veicolo è acquistato presso concessionari o rivenditori con sede in Ticino. Fanno
-eccezione i veicoli che non dispongono di concessionari o rivenditori in Ticino, per i quali la
-consegna deve in ogni caso avvenire in territorio Ticinese. Sono esclusi veicoli acquistati al di
-fuori della Svizzera.
-4In deroga ai capoversi 1 e 2 la SPAAS si riserva la facoltà di concedere l’incentivo per l'acquisto di
-veicoli di dimostrazione di concessionari con sede in Ticino. Veicoli di dimostrazione sono
-considerati tali solo se sono stati immatricolati da meno di un anno e se hanno meno di 5'000 km.
+eccezione i veicoli che non dispongono di concessionari o rivenditori in Ticino. Sono esclusi
+veicoli acquistati al di fuori della Svizzera.10
+4In deroga al capoverso 3 la SPAAS si riserva la facoltà di concedere l’incentivo per l'acquisto di veicoli
+di dimostrazione di concessionari o rivenditori con sede in Ticino. Veicoli di dimostrazione sono
+considerati tali solo se sono stati immatricolati da meno di un anno e:
+– per le automobili: se hanno meno di 5'000 km;
+– per i motoveicoli, quadricicli a motore o tricicli a motore aventi una velocità massima per la loro
+costruzione superiore a 45 km/h: se hanno meno di 2'000 km.11
 5Ogni richiedente (persona fisica o giuridica) può presentare al massimo una richiesta d’incentivo
 ai sensi del capoverso 1 e una ai sensi del capoverso 2.
 6L’ottenimento dell’incentivo vincola il richiedente a mantenere il nuovo veicolo immatricolato a
@@ -183,6 +200,17 @@ proprio nome per un periodo di almeno 12 mesi.
 Capitolo quarto
 Disposizioni finali
 Abrogazione
+Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
+Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
+9 Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
+10 Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
+11 Cpv. modificato dal DE 25.10.2023; in vigore dal 27.10.2023 - BU 2023, 298.
+7
+8
+
+3
+
+741.280
 Art. 9
 Il decreto esecutivo concernente le condizioni per l’ottenimento degli incentivi per
 l’acquisto di automobili totalmente elettriche e per l’installazione di stazioni di ricarica elettrica a
@@ -195,16 +223,13 @@ esecutivo.
 2Le richieste di incentivo per stazioni di ricarica giusta l’articolo 6 del DE 2019 pendenti, sono decise
 sulla base di tale decreto.
 Entrata in vigore
-1Il presente decreto esecutivo entra in vigore immediatamente1.
+1Il presente decreto esecutivo entra in vigore immediatamente.12
 Art. 11
 2Esso decade con l’esaurimento del credito.
-1
-
-Entrata in vigore: 10 marzo 2023 - BU 2023, 74.
-3
-
-741.280
-
 Pubblicato nel BU 2023, 74.
 
+12
+
 4
+
+Entrata in vigore: 10 marzo 2023 - BU 2023, 74.
