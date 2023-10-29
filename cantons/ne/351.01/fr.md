@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.01"
 title: "Arrêté sur l’exécution des peines et des mesures pour les personnes adultes"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/208648/fr"
+version: "2023-10-30"
+source: "https://www.lexfind.ch/tolv/232777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12066"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l’exécution des peines et des mesures pour les
 personnes adultes (APMPA)
 
 État au
-25 mai 2021
+30 octobre 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu le code pénal suisse (CP), du 21 décembre 19371) ;
@@ -368,16 +368,22 @@ alimentaires. Elle ne choisit toutefois pas le menu ni la confection.
 
 En cas de prescription médicale, la composition des menus est adaptée.
 
-Tabac
+Tabac et
+cigarettes
 
-Art. 32 À l'intérieur de l'établissement, la consommation de tabac est
+Art. 328) À l'intérieur de l'établissement, la consommation de tabac est
 exclusivement autorisée en cellule et dans les lieux dûment identifiés.
-L'introduction, la possession et l'usage de cigarettes électroniques ou de
-dispositifs similaires sont interdits.
+L'introduction, la possession et l'usage de cigarettes électroniques, de dispositifs
+
+8)
+
+Teneur selon A du 30 octobre 2023 (FO 2023 N° 44) avec effet immédiat
 
 5
 
 351.01
+similaires ou de leurs accessoires ne sont admis que si la direction de
+l’établissement l’autorise.
 Achats
 
 Art. 33 1La personne détenue peut acheter, à la cantine de l'établissement, des
@@ -453,7 +459,6 @@ requête écrite et motivée, avec un membre de la direction de l'établissement
 
 En cas de nécessité, la direction peut accorder à la personne détenue un
 entretien sans requête préalable.
-
 6
 
 351.01
@@ -953,8 +958,8 @@ activité ou une rente.
 Abrogation
 
 Art. 73 Le présent arrêté abroge l'arrêté sur l'application et exécution des
-peines et des mesures pour les personnes adultes (APMPA), du 9 mars 20118),
-et l’arrêté relatif à la santé et aux soins en milieu carcéral, du 13 mai 20099).
+peines et des mesures pour les personnes adultes (APMPA), du 9 mars 20119),
+et l’arrêté relatif à la santé et aux soins en milieu carcéral, du 13 mai 200910).
 
 Entrée en vigueur
 
@@ -969,8 +974,8 @@ Le présent arrêté entre en vigueur le 1er janvier 2019.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
 9)
+10)
 
 FO 2011 N° 10
 FO 2009 N° 19
