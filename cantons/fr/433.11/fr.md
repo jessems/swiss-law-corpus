@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.11"
 title: "Reglement über die Pädagogische Hochschule Freiburg"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.11/versions/7310/show_as_json"
+version: "2023-10-31"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.11/versions/7845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32217"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la Haute Ecole pédagogique Fribourg
 
 (RHEPF)
 
-du 14.01.2020 (version entrée en vigueur le 01.02.2022)
+du 14.01.2020 (version entrée en vigueur le 31.10.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -205,7 +205,7 @@ Arrête:
 - a) les personnes titulaires d'un diplôme d'enseignement reconnu par la CDIP;
 - b) les personnes titulaires d'une maturité professionnelle ou d'une maturité spécialisée autre que l'orientation pédagogie, ayant réussi l'examen complémentaire de la Commission suisse de maturité (passerelle);
 - c) les personnes titulaires de titres étrangers d'études secondaires de formation générale, reconnus comme admissibles dans les universités suisses sur la base de l'évaluation des certificats étrangers de fin d'études établie par swissuniversities; en principe, les conditions propres à chaque pays appliquées par l'Université de Fribourg font foi;
-- d) les personnes titulaires d'un diplôme obtenu après une formation d'au moins trois ans au degré secondaire II suivie d'une activité professionnelle de plusieurs années, âgées de 30 ans au minimum, dont l'aptitude aux études a été vérifiée et confirmée dans le cadre d'une procédure d'admission sur dossier.
+- d) les personnes titulaires d'un diplôme obtenu après une formation d'au moins trois ans au degré secondaire II suivie d'une activité professionnelle de plusieurs années, âgées de 27 ans au minimum, dont l'aptitude aux études a été vérifiée et confirmée dans le cadre d'une procédure d'admission sur dossier.
 
 <sup>2</sup> Sont admissibles en formation initiale, sous condition de réussite de l'examen permettant l'accès à la procédure d'admission en formation initiale de la HEP-PH FR:
 
@@ -668,6 +668,7 @@ Arrête:
 | 04.03.2022 | Art. 57 al. 2 | modifié | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 66 al. 1, c) | modifié | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 66 al. 6 | modifié | 01.02.2022 | 2022_026 |
+| 31.10.2023 | Art. 22 al. 1, d) | modifié | 31.10.2023 | 2023_089 |
 
 # Tableau des modifications – Par article
 
@@ -675,6 +676,7 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 14.01.2020 | 01.01.2020 | 2020_008 |
 | Art. 20 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 22 al. 1, d) | modifié | 31.10.2023 | 31.10.2023 | 2023_089 |
 | Art. 22 al. 4 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 26 | titre modifié | 12.10.2021 | 12.10.2021 | 2021_124 |
 | Art. 26 al. 1 | modifié | 12.10.2021 | 12.10.2021 | 2021_124 |
