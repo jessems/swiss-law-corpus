@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2023-09-08"
-source: "https://www.lexfind.ch/tolv/232244/de"
+version: "2023-10-31"
+source: "https://www.lexfind.ch/tolv/232727/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 8. September 2023)
+vom 4. Juli 2017 (Stand 31. Oktober 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -108,6 +108,7 @@ Grossdietwil *
 Ermensee *
 Sempach *
 Ufhusen *
+Schwarzenberg *
 
 4. März 2018
 9. März 2018
@@ -138,6 +139,7 @@ Ufhusen *
 5. September 2022
 5. April 2022
 1. Dezember 2022
+7. Juli 2022
 
 3. Juli 2018
 19. März 2019
@@ -168,6 +170,7 @@ Ufhusen *
 4. Juli 2023
 4. Juli 2023
 8. September 2023
+31. Oktober 2023
 
 Nr. 736a
 
@@ -490,8 +493,26 @@ eingefügt
 G 2023-080
 
 4
+Element
+Ziff. 1 Abs. 1, Tabelle,
+"Schwarzenberg"
 
 Nr. 736a
+Beschlussdatum
+31.10.2023
+
+Inkrafttreten
+31.10.2023
+
+Änderung
+eingefügt
+
+Fundstelle G
+G 2023-087
+
+Nr. 736a
+
+5
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -809,6 +830,20 @@ eingefügt
 
 G 2023-080
 
-Nr. 736a
+6
+Beschlussdatum
+31.10.2023
 
-5
+Nr. 736a
+Inkrafttreten
+31.10.2023
+
+Element
+Ziff. 1 Abs. 1, Tabelle,
+"Schwarzenberg"
+
+Änderung
+eingefügt
+
+Fundstelle G
+G 2023-087
