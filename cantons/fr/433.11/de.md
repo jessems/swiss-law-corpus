@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.11"
 title: "Reglement über die Pädagogische Hochschule Freiburg"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214722/de"
+version: "2023-10-31"
+source: "https://www.lexfind.ch/tolv/232803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32217"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 433.11
 Reglement über die Pädagogische Hochschule Freiburg
 (PHFR)
-vom 14.01.2020 (Fassung in Kraft getreten am 01.02.2022)
+vom 14.01.2020 (Fassung in Kraft getreten am 31.10.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 30. September 2011 über die Förderung
@@ -322,7 +322,7 @@ Ausbildungsabschlüsse von swissuniversities zur Aufnahme an die
 Schweizer Universitäten berechtigt; grundsätzlich gelten für jedes Land
 die spezifischen Bedingungen, die von der Universität Freiburg angewendet werden;
 d) ein Diplom einer mindestens dreijährigen Ausbildung auf Sekundarstufe II mit mehrjähriger Berufserfahrung; die betreffende Person muss
-mindestens 30 Jahre alt und zuvor in einem Aufnahmeverfahren auf
+mindestens 27 Jahre alt und zuvor in einem Aufnahmeverfahren auf
 ihre Studieneignung geprüft worden sein («Admission sur Dossier»).
 2
 Zur Grundausbildung wird ausserdem zugelassen, wer über eine der folgenden Vorbildungen verfügt, sofern sie oder er die Prüfung, welche die Zulassung zum Aufnahmeverfahren in die Grundausbildung der HEP-PH FR regelt, bestanden hat:
@@ -1072,6 +1072,7 @@ Beschluss
 04.03.2022
 04.03.2022
 04.03.2022
+31.10.2023
 
 Berührtes Element
 Erlass
@@ -1086,6 +1087,7 @@ Art. 22 Abs. 4
 Art. 57 Abs. 2
 Art. 66 Abs. 1, c)
 Art. 66 Abs. 6
+Art. 22 Abs. 1, d)
 
 Änderungstyp
 Grunderlass
@@ -1100,6 +1102,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.01.2020
@@ -1114,6 +1117,7 @@ Inkrafttreten
 01.02.2022
 01.02.2022
 01.02.2022
+31.10.2023
 
 Quelle (ASF seit 2002)
 2020_008
@@ -1128,10 +1132,12 @@ Quelle (ASF seit 2002)
 2022_026
 2022_026
 2022_026
+2023_089
 
 Inkrafttreten
 01.01.2020
 01.02.2022
+31.10.2023
 01.02.2022
 12.10.2021
 12.10.2021
@@ -1146,6 +1152,7 @@ Inkrafttreten
 Quelle (ASF seit 2002)
 2020_008
 2022_026
+2023_089
 2022_026
 2021_124
 2021_124
@@ -1161,6 +1168,7 @@ Quelle (ASF seit 2002)
 Berührtes Element
 Erlass
 Art. 20 Abs. 1
+Art. 22 Abs. 1, d)
 Art. 22 Abs. 4
 Art. 26
 Art. 26 Abs. 1
@@ -1176,6 +1184,7 @@ Art. 66 Abs. 6
 Grunderlass
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1189,6 +1198,7 @@ geändert
 Beschluss
 14.01.2020
 04.03.2022
+31.10.2023
 04.03.2022
 12.10.2021
 12.10.2021

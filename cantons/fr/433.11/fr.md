@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.11"
 title: "Reglement über die Pädagogische Hochschule Freiburg"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214722/fr"
+version: "2023-10-31"
+source: "https://www.lexfind.ch/tolv/232803/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32217"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 433.11
 Règlement sur la Haute Ecole pédagogique Fribourg
 (RHEPF)
-du 14.01.2020 (version entrée en vigueur le 01.02.2022)
+du 14.01.2020 (version entrée en vigueur le 31.10.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 30 septembre 2011 sur l'encouragement des hautes
@@ -320,7 +320,7 @@ suisses sur la base de l'évaluation des certificats étrangers de fin
 d'études établie par swissuniversities; en principe, les conditions
 propres à chaque pays appliquées par l'Université de Fribourg font foi;
 d) les personnes titulaires d'un diplôme obtenu après une formation d'au
-moins trois ans au degré secondaire II suivie d'une activité professionnelle de plusieurs années, âgées de 30 ans au minimum, dont l'aptitude
+moins trois ans au degré secondaire II suivie d'une activité professionnelle de plusieurs années, âgées de 27 ans au minimum, dont l'aptitude
 aux études a été vérifiée et confirmée dans le cadre d'une procédure
 d'admission sur dossier.
 2
@@ -1054,6 +1054,7 @@ Elément touché
 04.03.2022
 04.03.2022
 04.03.2022
+31.10.2023
 
 Acte
 Art. 26
@@ -1067,6 +1068,7 @@ Art. 22 al. 4
 Art. 57 al. 2
 Art. 66 al. 1, c)
 Art. 66 al. 6
+Art. 22 al. 1, d)
 
 Type de
 modification
@@ -1082,6 +1084,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -1097,6 +1100,7 @@ vigueur
 01.02.2022
 01.02.2022
 01.02.2022
+31.10.2023
 
 Source (ROF depuis 2002)
 
@@ -1104,6 +1108,7 @@ Entrée en
 vigueur
 01.01.2020
 01.02.2022
+31.10.2023
 01.02.2022
 12.10.2021
 12.10.2021
@@ -1129,11 +1134,13 @@ Source (ROF depuis 2002)
 2022_026
 2022_026
 2022_026
+2023_089
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 20 al. 1
+Art. 22 al. 1, d)
 Art. 22 al. 4
 Art. 26
 Art. 26 al. 1
@@ -1148,6 +1155,7 @@ Art. 66 al. 6
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 titre modifié
@@ -1163,6 +1171,7 @@ modifié
 Adoption
 14.01.2020
 04.03.2022
+31.10.2023
 04.03.2022
 12.10.2021
 12.10.2021
@@ -1178,6 +1187,7 @@ Adoption
 
 2020_008
 2022_026
+2023_089
 2022_026
 2021_124
 2021_124
