@@ -1,131 +1,89 @@
 ---
 jurisdiction: "FR"
 number: "551.23"
-title: "Beschluss über die Hilfspolizisten der Kantonspolizei"
+title: "Verordnung über die Hilfspolizistinnen und Hilfspolizisten der Kantonspolizei"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/220298/fr"
+version: "2023-10-31"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.23/versions/7847/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5625"
-format: "pdf"
+format: "lexwork"
 ---
 
 551.23
-Arrêté sur les agents auxiliaires de la Police cantonale
-du 23.12.1991 (version entrée en vigueur le 01.01.2007)
+
+Ordonnance sur les agents et agentes auxiliaires de la Police cantonale
+
+du 31.10.2023 (version entrée en vigueur le 31.10.2023)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu l'article 15 let. e de la loi du 15 novembre 1990 sur la Police cantonale;
-Sur la proposition de la Direction de la justice, de la police et des affaires militaires,
+
+Vu l'article 15 al.1 let. e de la loi du 15 novembre 1990 sur la Police cantonale (LPol);
+
+Sur la proposition de la Direction de la sécurité, de la justice et du sport,
 
 Arrête:
-Art. 1
-Agents auxiliaires
-1
-Sont des agents auxiliaires de la Police cantonale:
-a) les hôtesses de police;
-b) les chauffeurs convoyeurs;
-c) …
-Art. 2
-Tâches – Hôtesses de police
-1
-Les hôtesses de police collaborent à l'accomplissement de tâches de police
-de la circulation.
-2
-Elles assurent notamment la surveillance du trafic et du stationnement des
-véhicules ainsi que la régulation du trafic.
-3
-Elles peuvent être chargées de remplir, occasionnellement, d'autres tâches.
-Art. 3
-Tâches – Chauffeurs convoyeurs
-1
-Les chauffeurs convoyeurs assurent le transfèrement des détenus.
-2
-Ils conduisent les véhicules cellulaires et escortent les personnes transférées,
-seuls ou en collaboration avec des gendarmes.
-Art. 4
 
-…
+###### Art. 1 Agents et agentes auxiliaires
 
-Art. 5
-Ordres de service
-1
-Le commandant de la Police cantonale précise par des ordres de service les
-fonctions exercées par les agents auxiliaires.
-1
+<sup>1</sup> Sont des agents et agentes auxiliaires de la Police cantonale:
 
-551.23
-Art. 6
-Abrogation
-1
-L'arrêté du 10 mars 1975 concernant les auxiliaires de la gendarmerie cantonale est abrogé.
-Art. 7
-Entrée en vigueur
-1
-Cet arrêté entre en vigueur le 1er janvier 1992.
-2
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+- a) les assistants et assistantes de sécurité publique;
+- b) les agents et agentes de police judiciaire spécialisés.
 
-2
+###### Art. 2 Assistants et assistantes de sécurité publique – Tâches
 
-551.23
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>1</sup> Les assistants et assistantes de sécurité publique exercent les missions générales de police qui ne nécessitent pas une formation certifiée de policier ou de policière.
 
-Elément touché
+<sup>2</sup> Ils assument en particulier des tâches de convoyage, d'appui aux tâches d'intervention de police, de réception, de régulation du trafic et de police administrative.
 
-23.12.1991
-12.12.2006
-12.12.2006
+<sup>3</sup> Ils peuvent être chargés de remplir, occasionnellement, d'autres tâches si les circonstances l'exigent et en fonction des besoins du service.
 
-Acte
-Art. 1
-Art. 4
+###### Art. 3 Assistants et assistantes de sécurité publique – Formation
 
-Type de
-modification
-acte de base
-modifié
-abrogé
+<sup>1</sup> Les assistants et assistantes de sécurité publique sont au bénéfice d'un CFC et d'une formation d'assistant ou d'assistante de sécurité publique, armée ou non en fonction de leurs missions, reconnue par l'Institut suisse de police.
 
-Entrée en
-vigueur
-01.01.1992
-01.01.2007
-01.01.2007
+###### Art. 4 Assistants et assistantes de sécurité publique – Armement
 
-Source (ROF depuis 2002)
+<sup>1</sup> Les assistants et assistantes de sécurité publique qui sont au bénéfice d'une formation d'assistant ou d'assistante de sécurité publique armée reconnue par l'Institut suisse de police, sont armés pour les tâches de convoyage.
 
-Entrée en
-vigueur
-01.01.1992
-01.01.2007
-01.01.2007
+<sup>2</sup> Sur autorisation du commandant ou de la commandante ou de son remplaçant ou sa remplaçante, les autres assistants et assistantes de sécurité publique peuvent être armés si les circonstances l'exigent et en fonction des besoins du service.
 
-Source (ROF depuis 2002)
+<sup>3</sup> Ils doivent avoir suivi les modules spécifiques de l'école de police. Ils reçoivent une attestation de formation.
 
-BL/AGS 1991 f 882 / d 897
-2007_022
-2007_022
+###### Art. 5 Agents et agentes de police judiciaire spécialisés – Tâches
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 1
-Art. 4
+<sup>1</sup> Les agents et agentes de police judiciaire spécialisés exercent les missions spécifiques de police qui ne nécessitent pas une formation certifiée de policier ou de policière.
 
-Type de
-modification
-acte de base
-modifié
-abrogé
+<sup>2</sup> Ils assument en particulier des tâches de prévention, d'analyse, de soutien aux enquêtes ainsi que des tâches de police administrative.
 
-Adoption
-23.12.1991
-12.12.2006
-12.12.2006
+<sup>3</sup> Ils peuvent être chargés de remplir, occasionnellement, d'autres tâches si les circonstances l'exigent et en fonction des besoins du service.
 
-3
+###### Art. 6 Agents et agentes de police judiciaire spécialisés – Formation
 
-BL/AGS 1991 f 882 / d 897
-2007_022
-2007_022
+<sup>1</sup> Les agents et agentes de police judiciaire spécialisés sont au bénéfice d'un CFC ou d'une formation supérieure en fonction des exigences du poste occupé.
+
+<sup>2</sup> Selon leur fonction au sein de la police, ils suivent les modules utiles au sein d'une école de police dûment reconnue. Ils reçoivent une attestation de formation.
+
+###### Art. 7 Agents et agentes de police judiciaire spécialisés – Armement
+
+<sup>1</sup> Les agents et agentes de police judiciaire spécialisés qui sont diplômés de l'Ecole des sciences criminelles, dits inspecteurs et inspectrices techniques, sont armés.
+
+<sup>2</sup> Sur autorisation du commandant ou de la commandante ou de son remplaçant ou sa remplaçante, les agents et agentes de police judiciaire spécialisés, non diplômés de l'Ecole des sciences criminelles peuvent être armés selon les besoins de leurs activités.
+
+###### Art. 8 Directives internes
+
+<sup>1</sup> Le commandant ou la commandante précise par directives internes les tâches exercées par les assistants et assistantes de sécurité publique et par les agents et agentes de police judiciaire spécialisés.
+
+2023_090
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 31.10.2023 | Acte | acte de base | 31.10.2023 | 2023_090 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 31.10.2023 | 31.10.2023 | 2023_090 |
