@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.11"
 title: "Reglement über die Pädagogische Hochschule Freiburg"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.11/versions/7310/show_as_json"
+version: "2023-10-31"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.11/versions/7845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32217"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Pädagogische Hochschule Freiburg
 
 (PHFR)
 
-vom 14.01.2020 (Fassung in Kraft getreten am 01.02.2022)
+vom 14.01.2020 (Fassung in Kraft getreten am 31.10.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -205,7 +205,7 @@ beschliesst:
 - a) ein von der EDK anerkanntes Lehrdiplom;
 - b) einen Berufsmaturitätsausweis oder einen Fachmaturitätsausweis ausserhalb des Berufsfelds Pädagogik mit bestandener Ergänzungsprüfung der Schweizerischen Maturitätskommission (Passerellenreglement);
 - c) einen ausländischen Ausweis über eine allgemeinbildende Ausbildung der Sekundarstufe, der aufgrund der Beurteilung der ausländischen Ausbildungsabschlüsse von swissuniversities zur Aufnahme an die Schweizer Universitäten berechtigt; grundsätzlich gelten für jedes Land die spezifischen Bedingungen, die von der Universität Freiburg angewendet werden;
-- d) ein Diplom einer mindestens dreijährigen Ausbildung auf Sekundarstufe II mit mehrjähriger Berufserfahrung; die betreffende Person muss mindestens 30 Jahre alt und zuvor in einem Aufnahmeverfahren auf ihre Studieneignung geprüft worden sein («Admission sur Dossier»).
+- d) ein Diplom einer mindestens dreijährigen Ausbildung auf Sekundarstufe II mit mehrjähriger Berufserfahrung; die betreffende Person muss mindestens 27 Jahre alt und zuvor in einem Aufnahmeverfahren auf ihre Studieneignung geprüft worden sein («Admission sur Dossier»).
 
 <sup>2</sup> Zur Grundausbildung wird ausserdem zugelassen, wer über eine der folgenden Vorbildungen verfügt, sofern sie oder er die Prüfung, welche die Zulassung zum Aufnahmeverfahren in die Grundausbildung der HEP-PH FR regelt, bestanden hat:
 
@@ -668,6 +668,7 @@ beschliesst:
 | 04.03.2022 | Art. 57 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 66 Abs. 1, c) | geändert | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 66 Abs. 6 | geändert | 01.02.2022 | 2022_026 |
+| 31.10.2023 | Art. 22 Abs. 1, d) | geändert | 31.10.2023 | 2023_089 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -675,6 +676,7 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.01.2020 | 01.01.2020 | 2020_008 |
 | Art. 20 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 22 Abs. 1, d) | geändert | 31.10.2023 | 31.10.2023 | 2023_089 |
 | Art. 22 Abs. 4 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 26 | Titel geändert | 12.10.2021 | 12.10.2021 | 2021_124 |
 | Art. 26 Abs. 1 | geändert | 12.10.2021 | 12.10.2021 | 2021_124 |
