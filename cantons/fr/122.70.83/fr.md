@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.83"
 title: "Verordnung über die Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220540/fr"
+version: "2023-10-31"
+source: "https://www.lexfind.ch/tolv/232802/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6482"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.70.83
 Ordonnance concernant les conditions de retraite des agents
 et agentes de la force publique
-du 07.12.2021 (version entrée en vigueur le 01.01.2022)
+du 07.12.2021 (version entrée en vigueur le 31.10.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 50 al. 4, 51 al. 4, 52 al. 1 let. b et 54 al. 1 de la loi du 17 oc tobre 2001 sur le personnel de l'Etat (LPers);
@@ -33,19 +33,28 @@ Ont le statut d'agents et agentes de la force publique au sens de la présente
 ordonnance:
 a) les agents et agentes de police au sens de l'article 8 al. 1 let. a de la loi
 du 15 novembre 1990 sur la Police cantonale;
-b) les convoyeurs et les convoyeuses au sens de l'article 3 de l'arrêté du
-23 décembre 1991 sur les agents auxiliaires de la Police cantonale et
-leurs chef-fe-s;
-c) les collaborateurs et collaboratrices de l'Etablissement de détention fribourgeois chargés de la surveillance et de l'encadrement au sens de l'article 32 al. 2 de la loi du 7 octobre 2016 sur l'exécution des peines et
-des mesures;
-d) les garde-faune, au sens de l'article 10 al. 2 de l'ordonnance du 16 décembre 2003 sur la surveillance de la faune et de la flore, de la chasse et
-de la pêche (OSurv).
+b) les assistants et assistantes de sécurité publique qui sont armés au sens
+de l'article 4 de l'ordonnance du 31 octobre 2023 sur les agents et
+agentes auxiliaires de la Police cantonale et leurs chef-fe-s, à l'exclusion
+des autres assistants et assistantes de sécurité publique autorisés à être
+armés par le commandant ou la commandante selon l'article 4 al. 2 de
+l'ordonnance précitée;
+
 1
 
 Retraite agents et agentes de la force publique – O
 
 122.70.83
 
+b1) les agents et agentes de police judiciaire spécialisés qui sont armés au
+sens de l'article 7 de l'ordonnance du 31 octobre 2023 sur les agents et
+agentes auxiliaires de la Police cantonale, à l'exclusion des autres
+agents et agentes de police judiciaire spécialisés autorisés à être armés
+par le commandant ou la commandante selon l'article 7 al. 2 de l'ordonnance précitée;
+c) les collaborateurs et collaboratrices de l'Etablissement de détention fribourgeois chargés de la surveillance et de l'encadrement au sens de l'article 32 al. 2 de la loi du 7 octobre 2016 sur l'exécution des peines et
+des mesures;
+d) les garde-faune, au sens de l'article 10 al. 2 de l'ordonnance du 16 décembre 2003 sur la surveillance de la faune et de la flore, de la chasse et
+de la pêche (OSurv).
 Art. 2
 Droit aux prestations
 1
@@ -74,20 +83,6 @@ la retraite est fixé à 62 ans.
 Pour les agents et agentes de la force publique engagés avant le 31 décembre 2018 et âgés de plus de 45 ans au 1 er janvier 2022, qui bénéficient des
 mesures transitoires au sens de l'article 29c LCP, l'âge limite de la retraite est
 fixé à 60 ans.
-4
-Pour les titulaires de la fonction de chef/fe convoyeur/euse et de
-convoyeur/euse engagés avant le 31 décembre 2018 et âgés de plus de 45 ans
-au 1er janvier 2022, qui bénéficient des mesures transitoires au sens de l'article 29c LCP, l'âge limite de la retraite passe de 65 à 62 ans.
-5
-Dès le mois suivant celui au cours duquel l'agent ou l'agente de la force publique a atteint l'âge limite de la retraite fixé aux alinéas 1 à 4, les rapports de
-service cessent de plein droit.
-Art. 4
-Retraite volontaire et partielle
-1
-Les agents et agentes de la force publique ont le droit de prendre une retraite
-volontaire entre 58 ans et l'âge limite qui leur est applicable au sens de l'article 3 al. 1 à 4.
-2
-La retraite volontaire entre 58 et 60 ans ne peut pas être partielle.
 
 2
 
@@ -95,10 +90,24 @@ Retraite agents et agentes de la force publique – O
 
 122.70.83
 
+Pour les titulaires de la fonction de chef/fe convoyeur/euse et de
+convoyeur/euse engagés avant le 31 décembre 2018 et âgés de plus de 45 ans
+au 1er janvier 2022, qui bénéficient des mesures transitoires au sens de l'article 29c LCP, l'âge limite de la retraite passe de 65 à 62 ans.
+5
+Dès le mois suivant celui au cours duquel l'agent ou l'agente de la force publique a atteint l'âge limite de la retraite fixé aux alinéas 1 à 4, les rapports de
+service cessent de plein droit.
+4
+
+Art. 4
+Retraite volontaire et partielle
+1
+Les agents et agentes de la force publique ont le droit de prendre une retraite
+volontaire entre 58 ans et l'âge limite qui leur est applicable au sens de l'article 3 al. 1 à 4.
+2
+La retraite volontaire entre 58 et 60 ans ne peut pas être partielle.
+3
 La retraite volontaire entre 60 et 62 ans est régie conformément à l'article 37
 du règlement du personnel de l'Etat du 17 décembre 2002 (RPers).
-3
-
 3
 
 Prestations de retraite pour les agents et agentes de la force publique
@@ -122,12 +131,18 @@ En cas de retraite volontaire avant l'âge de 60 ans, le droit à la participati
 financière de l'Etat est supprimé d'office, sans compensation.
 4
 Lors d'une interruption de moins de 10 ans de l'activité, suivie d'un réengagement en tant qu'agent ou agente de la force publique, la participation financière reste garantie.
+5
 La participation financière est calculée d'une manière progressive et proportionnelle pour les agents et agentes de la force publique ayant moins de treize
 années de service à l'âge limite de la retraite (1/13ème par année).
-6
+3
+
+Retraite agents et agentes de la force publique – O
+
+122.70.83
+
 La participation financière de l'Etat-employeur est versée à la Caisse de prévoyance du personnel de l'Etat (ci-après: CPPEF) au moment de la retraite de
 l'agent ou de l'agente de la force publique par l'autorité d'engagement, qui inscrit les dépenses à cet effet dans son budget ordinaire.
-5
+6
 
 Art. 6
 
@@ -137,13 +152,7 @@ Participation de l'Etat-employeur au rachat du taux de conversion
 Le capital total nécessaire afin de compenser la baisse du taux de conversion est calculé par la CPPEF selon la formule suivante:
 Capital = Avoir de vieillesse x (taux de conversion 65 ans - taux de
 conversion de l'âge limite ) / (taux de conversion de l'âge limite)
-
-3
-
-Retraite agents et agentes de la force publique – O
-
-122.70.83
-
+2
 L'avoir de vieillesse ne prend pas en compte notamment les rachats, retraits
 et remboursements dus à l'encouragement à la propriété du logement ou suite
 à un divorce, qui ont été effectués pendant toute la durée d'affiliation à la CPPEF.
@@ -156,8 +165,6 @@ de départ pris en compte correspond au capital de libre passage lors du réenga
 5
 Le taux de conversion pris en compte est celui en vigueur lors de la date de
 la prise de la retraite selon les annexes techniques du RRP.
-2
-
 Art. 7
 
 Capital complémentaire correspondant au 10 % de la rente
@@ -174,6 +181,13 @@ favorable au collaborateur ou à la collaboratrice.
 3
 La rente simple maximale AVS prise en compte est celle en vigueur à la
 date de la retraite de l'agent ou de l'agente de la force publique.
+
+4
+
+Retraite agents et agentes de la force publique – O
+
+122.70.83
+
 Art. 8
 
 Participation de l'agent ou de l'agente de la force publique au rachat du taux de conversion
@@ -190,13 +204,6 @@ l'âge ordinaire de 65 ans
 Le remboursement de l'avance AVS consentie par la CPPEF, en vertu de
 l'article 45 RRP, est financé par l'Etat, jusqu'à concurrence de 90 % de la
 rente maximale AVS.
-
-4
-
-Retraite agents et agentes de la force publique – O
-
-122.70.83
-
 Art. 10
 
 Remboursement de l'avance AVS en cas de retraite volontaire
@@ -229,11 +236,18 @@ entre 58 et 60 ans
 En cas de retraite volontaire entre 58 ans et l'âge limite de 60 ans, l'Etat participe au financement du remboursement de l'avance AVS consentie par la
 CPPEF en vertu de l'article 45 RRP. Les conditions de cette participation sont
 celles qui sont fixées à l'article 37 al. 2 et 3 RPers.
-2
-La participation au remboursement de l'avance AVS est égale à 90 % de la
-rente maximale AVS, montant réduit proportionnellement par mois d'anticipation du départ volontaire à la retraite avant l'âge de 60 ans.
 
 5
+
+Retraite agents et agentes de la force publique – O
+
+122.70.83
+
+La participation au remboursement de l'avance AVS est égale à 90 % de la
+rente maximale AVS, montant réduit proportionnellement par mois d'anticipation du départ volontaire à la retraite avant l'âge de 60 ans.
+2
+
+6
 
 122.70.83
 
@@ -244,38 +258,58 @@ Adoption
 Elément touché
 
 07.12.2021
+31.10.2023
+31.10.2023
 
 Acte
+Art. 1 al. 1, b)
+Art. 1 al. 1, b1)
 
 Type de
 modification
 acte de base
+modifié
+introduit
 
 Entrée en
 vigueur
 01.01.2022
+31.10.2023
+31.10.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2022
+31.10.2023
+31.10.2023
 
 Source (ROF depuis 2002)
 
 2021_164
+2023_090
+2023_090
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 1 al. 1, b)
+Art. 1 al. 1, b1)
 
 Type de
 modification
 acte de base
+modifié
+introduit
 
 Adoption
 07.12.2021
+31.10.2023
+31.10.2023
 
-6
+7
 
 2021_164
+2023_090
+2023_090

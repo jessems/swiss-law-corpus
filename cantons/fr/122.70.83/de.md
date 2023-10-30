@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.83"
 title: "Verordnung über die Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220540/de"
+version: "2023-10-31"
+source: "https://www.lexfind.ch/tolv/232802/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6482"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.70.83
 Verordnung über die Pensionierung der Beamtinnen und
 Beamten mit Polizeibefugnissen
-vom 07.12.2021 (Fassung in Kraft getreten am 01.01.2022)
+vom 07.12.2021 (Fassung in Kraft getreten am 31.10.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 50 Abs. 4, 51 Abs. 4, 52 Abs. 1 Bst. b und 54 Abs. 1
@@ -35,8 +35,24 @@ Den Status von Beamtinnen und Beamten mit Polizeibefugnissen im Sinne
 dieser Verordnung haben:
 a) die Polizeibeamtinnen und -beamten im Sinne von Artikel 8 Abs. 1 Bst.
 a des Gesetzes vom 15. November 1990 über die Kantonspolizei;
-b) die Gefangenenbegleiterinnen und Gefangenenbegleiter im Sinne von
-Artikel 3 des Beschlusses vom 23. Dezember 1991 über die Hilfspolizisten der Kantonspolizei sowie ihre Chefinnen und Chefs;
+b) die polizeilichen Sicherheitsassistentinnen und Sicherheitsassistenten,
+die im Sinne von Artikel 4 der Verordnung vom 31. Oktober 2023 über
+die Hilfspolizistinnen und Hilfspolizisten der Kantonspolizei bewaffnet
+sind, sowie ihre Chefinnen und Chefs, mit Ausnahme der anderen polizeilichen Sicherheitsassistentinnen und Sicherheitsassistenten, deren
+Bewaffnung die Kommandantin oder der Kommandant gemäss Artikel
+4 Abs. 2 der genannten Verordnung bewilligen kann;
+
+1
+
+Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
+
+122.70.83
+
+b1) die spezialisierten Beamtinnen und Beamten der Gerichtspolizei, die im
+Sinne von Artikel 7 der Verordnung vom 31. Oktober 2023 über die
+Hilfspolizistinnen und Hilfspolizisten der Kantonspolizei bewaffnet
+sind, mit Ausnahme der anderen spezialisierten Beamtinnen und Beamten der Gerichtspolizei, deren Bewaffnung die Kommandantin oder der
+Kommandant gemäss Artikel 7 Abs. 2 der genannten Verordnung bewilligen kann;
 c) die Mitarbeiterinnen und Mitarbeiter der Freiburger Strafanstalt, die im
 Sinne von Artikel 32 Abs. 2 des Gesetzes vom 7. Oktober 2016 über
 den Straf- und Massnahmenvollzug mit der Aufsicht und Betreuung der
@@ -44,12 +60,6 @@ Gefangenen beauftragt sind;
 d) die Wildhüterinnen-Fischereiaufseherinnen/Wildhüter-Fischereiaufseher im Sinne von Artikel 10 Abs. 2 der Verordnung vom 16. Dezember
 2003 über die Aufsicht über die Tier- und Pflanzenwelt und über die
 Jagd und die Fischerei (AufsV).
-1
-
-Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
-
-122.70.83
-
 Art. 2
 Leistungsanspruch
 1
@@ -73,7 +83,13 @@ bei 62 Jahren.
 Das Höchstalter für die Pensionierung der Beamtinnen und Beamten mit
 Polizeibefugnissen, die vor dem 31. Dezember 2018 angestellt wurden, am 1.
 Januar 2022 noch nicht 45 Jahre alt sind und nicht von den Übergangsmassnahmen im Sinne von Artikel 29c PKG profitieren, liegt bei 62 Jahren.
-3
+
+2
+
+Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
+
+122.70.83
+
 Das Höchstalter für die Pensionierung der Beamtinnen und Beamten mit
 Polizeibefugnissen, die vor dem 31. Dezember 2018 angestellt wurden, am 1.
 Januar 2022 älter als 45 Jahre sind und von den Übergangsmassnahmen im
@@ -88,6 +104,8 @@ PKG profitieren, liegt neu bei 62 statt wie bisher bei 65 Jahren.
 Ab dem Folgemonat des Monats, in dem die Beamtinnen und Beamten mit
 Polizeibefugnissen das Höchstalter für die Pensionierung nach den Absätzen
 1-4 erreichen, wird das Dienstverhältnis von Rechts wegen beendet.
+3
+
 Art. 4
 Freiwillige Pensionierung und Teilpensionierung
 1
@@ -95,17 +113,10 @@ Die Beamtinnen und Beamten mit Polizeibefugnissen haben das Recht, zwischen 58 J
 2
 Bei der freiwilligen Pensionierung zwischen 58 und 60 Jahren ist keine
 Teilpensionierung möglich.
-2
-
-Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
-
-122.70.83
-
+3
 Für die freiwillige Pensionierung zwischen 60 und 62 Jahren ist Artikel 37
 des Reglements vom 17. Dezember 2002 über das Staatspersonal (StPR)
 massgebend.
-3
-
 3
 
 Altersleistungen für die Beamtinnen und Beamten mit
@@ -123,9 +134,17 @@ Die finanzielle Beteiligung besteht in:
 a) einer Beteiligung zu 85 % am notwendigen Kapital zur Kompensation
 der Senkung des Umwandlungssatzes zwischen 65 Jahren und dem
 Höchstalter für die Pensionierung von 62 Jahren;
-b) einem Zusatzkapital im Umfang von 10 % der maximalen einfachen
+b)
+
+einem Zusatzkapital im Umfang von 10 % der maximalen einfachen
 AHV-Rente zwischen 62 und 65 Jahren.
+
 3
+
+Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
+
+122.70.83
+
 Bei freiwilliger Pensionierung vor Erreichen des 60. Altersjahres entfällt die
 finanzielle Beteiligung des Staates automatisch und ohne Kompensation.
 4
@@ -137,12 +156,7 @@ Jahr).
 6
 Die finanzielle Beteiligung des Arbeitsgebers Staat wird der PKSPF zum
 Zeitpunkt der Pensionierung der Beamtin oder des Beamten mit Polizeibefugnissen von der Anstellungsbehörde überwiesen, welche die entsprechenden Ausgaben in ihren ordentlichen Voranschlag einstellt.
-
 3
-
-Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
-
-122.70.83
 
 Art. 6
 
@@ -163,6 +177,13 @@ der Anstellung beim Staat datieren, werden von der PKSPF unverändert
 Bei einer Wiederanstellung nach Artikel 5 Abs. 4 entspricht das berücksichtigte neue Altersguthaben dem Freizügigkeitskapital bei der Wiederanstellung.
 5
 Der berücksichtigte Umwandlungssatz ist der zum Zeitpunkt der Pensionierung gemäss den technischen Anhängen des RPP geltende.
+
+4
+
+Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
+
+122.70.83
+
 Art. 7
 
 Zusatzkapital im Umfang von 10 % der maximalen einfachen
@@ -180,13 +201,6 @@ Jahre für die Mitarbeiterin oder den Mitarbeiter vorteilhafter aus, werden jedo
 Massgebend für die Berechnung ist die zum Zeitpunkt der Pensionierung
 der Beamtin oder des Beamten mit Polizeibefugnissen geltende maximale
 einfache AHV-Rente.
-
-4
-
-Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
-
-122.70.83
-
 Art. 8
 
 Beteiligung der Beamtin oder des Beamten mit Polizeibefugnissen am Einkauf des Umwandlungssatzes
@@ -211,10 +225,18 @@ Pensionierung von 62 Jahren beteiligt sich der Staat an der Finanzierung der
 Rückerstattung des von der PKSPF in Anwendung von Artikel 45 RPP
 gewährten AHV-Vorschusses. Die Bedingungen dieser Beteiligung werden
 in Artikel 37 Abs. 2 und 3 StPR geregelt.
-2
+
+5
+
+Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
+
+122.70.83
+
 Die Beteiligung an der Rückerstattung des AHV-Vorschusses beläuft sich
 auf 90 % der maximalen AHV-Rente. Dieser Betrag wird proportional zur
 Zahl der Monate gekürzt, die der Person beim Eintritt in den freiwilligen Ruhestand bis zum Alter von 60 Jahren fehlen.
+2
+
 4
 
 Altersleistungen für die Beamtinnen und Beamten mit
@@ -228,14 +250,7 @@ für die Pensionierung von 60 Jahren und dem ordentlichen Pensionsalter von 65 J
 Die Rückerstattung des von der PKSPF in Anwendung von Artikel 45 RPP
 gewährten AHV-Vorschusses wird vom Staat bis zum Betrag von 100 % der
 maximalen AHV-Rente finanziert.
-
-5
-
-Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
-
 Art. 12
-
-122.70.83
 
 Rückerstattung des AHV-Vorschusses bei freiwilliger Pensionierung zwischen 58 und 60 Jahren
 1
@@ -258,29 +273,53 @@ Pensionierung der Beamtinnen und Beamten mit Polizeibefugnissen – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 07.12.2021
+31.10.2023
+31.10.2023
 
 Berührtes Element
 Erlass
+Art. 1 Abs. 1, b)
+Art. 1 Abs. 1, b1)
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2022
+31.10.2023
+31.10.2023
+
+Quelle (ASF seit 2002)
 2021_164
+2023_090
+2023_090
+
+Inkrafttreten
+01.01.2022
+31.10.2023
+31.10.2023
+
+Quelle (ASF seit 2002)
+2021_164
+2023_090
+2023_090
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 1, b)
+Art. 1 Abs. 1, b1)
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
 
 Beschluss
 07.12.2021
+31.10.2023
+31.10.2023
 
 7
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2022
-2021_164
