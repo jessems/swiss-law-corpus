@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Ordinanza del 23 dicembre 1999 sulla protezione dalle radiazioni non ionizzanti (ORNI)"
 short: "ORNI"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2000-38-20220101-it-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2000-38-20231101-it-xml-15.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione dalle radiazioni non ionizzanti
 
 (ORNI)
 
-del 23 dicembre 1999 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 23 dicembre 1999 (Stato 1° novembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -108,9 +108,9 @@ Sono definite possibili dal punto di vista tecnico e dell’esercizio le misure 
 
 ## Sezione 2: Prescrizioni speciali per i nuovi impianti
 
-###### Art. 6
+###### Art. 6[^9]
 
-Se, dopo la sua messa in servizio, un nuovo impianto è modificato ai sensi dell’allegato 1, si applicano le prescrizioni sulla limitazione delle emissioni per gli impianti nuovi.
+Se, dopo la sua messa in esercizio, un nuovo impianto è modificato ai sensi dell’allegato 1, si applicano le prescrizioni sulla limitazione delle emissioni per gli impianti nuovi.
 
 ## Sezione 3: Prescrizioni speciali per i vecchi impianti
 
@@ -128,7 +128,7 @@ Se, dopo la sua messa in servizio, un nuovo impianto è modificato ai sensi dell
 
 <sup>2</sup> Per le limitazioni completive o più severe delle emissioni, il termine di risanamento è di tre anni al massimo. L’autorità fissa termini più brevi, ma almeno di tre mesi, se le misure possono essere attuate senza investimenti rilevanti.
 
-###### Art. 9[^9] Modifica di vecchi impianti
+###### Art. 9[^10] Modifica di vecchi impianti
 
 Se si modifica un vecchio impianto ai sensi dell’allegato 1, si applicano le prescrizioni concernenti la limitazione delle emissioni per i nuovi impianti, a meno che l’allegato 1 non preveda prescrizioni derogatorie
 
@@ -140,7 +140,7 @@ Il titolare di un impianto è tenuto a fornire all’autorità, su richiesta del
 
 ###### Art. 11 Obbligo di notifica
 
-<sup>1</sup> Il titolare di un impianto, per il quale l’allegato 1 fissa limitazioni delle emissioni, deve inoltrare all’autorità competente una scheda dei dati sul sito prima della costruzione di un nuovo impianto, del trasferimento di un impianto in un altro sito, della sostituzione di un impianto nel medesimo sito oppure prima della sua modifica ai sensi dell’allegato 1. Fanno eccezione le installazioni elettriche domestiche (all. 1 n. 4).[^10]
+<sup>1</sup> Il titolare di un impianto, per il quale l’allegato 1 fissa limitazioni delle emissioni, deve inoltrare all’autorità competente una scheda dei dati sul sito prima della costruzione di un nuovo impianto, del trasferimento di un impianto in un altro sito, della sostituzione di un impianto nel medesimo sito oppure prima della sua modifica ai sensi dell’allegato 1. Fanno eccezione le installazioni elettriche domestiche (all. 1 n. 4).[^11]
 
 <sup>2</sup>
 
@@ -155,11 +155,31 @@ La scheda dei dati sul sito deve contenere:
   - 3. in tutti i luoghi a utilizzazione sensibile in cui il valore limite dell’impianto giusta l’allegato 1 è superato;
 - d. una planimetria che illustra le indicazioni menzionate alla lettera c.
 
+###### Art. 11a[^12] Obbligo di notifica concernente gli impianti di trasmissione per la telefonia mobile e per i collegamenti telefonici senza filo
+
+<sup>1</sup>
+
+Il titolare di un impianto di trasmissione per la telefonia mobile e per i collegamenti telefonici senza filo deve notificare all’Ufficio federale delle comunicazioni (UFCOM):
+
+- a. i dati indicati dall’UFCOM d’intesa con i competenti servizi della protezione dell’ambiente riportati nella versione autorizzata o notificata della scheda dei dati sul sito: entro 14 giorni dalla conclusione della procedura di autorizzazione o di notifica, ma al più tardi entro la messa in esercizio;
+- b. la data in cui l’impianto è messo in esercizio in base alla scheda dei dati sul sito: entro la messa in esercizio;
+- c. i dati di esercizio attuali: in un intervallo definito dall’UFCOM, ma almeno ogni 14 giorni.
+
+<sup>2</sup> Per gli impianti che comprendono antenne di trasmissione di più gestori, i dati di cui al capoverso 1 lettera c sono notificati dai rispettivi gestori.
+
+###### Art. 11b[^13] Sistema d’informazione
+
+<sup>1</sup> L’UFCOM gestisce un sistema d’informazione elettronico per la registrazione dei dati di cui all’articolo 11*a* capoverso 1.
+
+<sup>2</sup> Le autorità incaricate dell’esecuzione della presente ordinanza e della vigilanza, i titolari di un impianto di trasmissione per la telefonia mobile e per i collegamenti telefonici senza filo come pure i gestori nei casi di cui all’articolo 11*a* capoverso 2 sono autorizzati al trattamento dei dati contenuti nel sistema d’informazione, nella misura in cui ciò è necessario per l’adempimento dei loro compiti e obblighi legali.
+
+<sup>3</sup> L’UFCOM concede l’accesso online agli aventi diritto di cui al capoverso 2.
+
 ###### Art. 12 Controllo
 
 <sup>1</sup> L’autorità controlla che siano rispettate le limitazioni delle emissioni.
 
-<sup>2</sup> Per controllare che sia rispettato il valore limite dell’impianto giusta l’allegato 1, essa effettua misurazioni o calcoli, li fa eseguire oppure si basa sui rilevamenti di terzi. L’Ufficio federale dell’ambiente (UFAM)[^11] raccomanda metodi di misurazione e di calcolo idonei.
+<sup>2</sup> Per controllare che sia rispettato il valore limite dell’impianto giusta l’allegato 1, essa effettua misurazioni o calcoli, li fa eseguire oppure si basa sui rilevamenti di terzi. L’Ufficio federale dell’ambiente (UFAM)[^14] raccomanda metodi di misurazione e di calcolo idonei.
 
 <sup>3</sup>
 
@@ -172,7 +192,7 @@ Se, a causa delle deroghe accordate, il valore limite dell’impianto giusta l�
 
 ###### Art. 13 Validità dei valori limite d’immissione
 
-<sup>1</sup> I valori limite d’immissione giusta l’allegato 2 devono essere rispettati ovunque possano soggiornare persone.[^12]
+<sup>1</sup> I valori limite d’immissione giusta l’allegato 2 devono essere rispettati ovunque possano soggiornare persone.[^15]
 
 <sup>2</sup> Essi si applicano soltanto alle radiazioni che agiscono in modo omogeneo su tutto il corpo umano.
 
@@ -216,19 +236,21 @@ Se autorità federali applicano altre leggi federali o accordi di diritto intern
 
 <sup>2</sup> L’autorità coordinatrice procede secondo i principi di coordinamento previsti nella legge federale del 22 giugno 1979 sulla pianificazione del territorio.
 
-###### Art. 19a[^13] Geoinformazione
+###### Art. 19a[^16] Geoinformazione
 
-L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^14] sulla geoinformazione.
+L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^17] sulla geoinformazione.
 
-###### Art. 19b[^15] Rilevazioni e informazione
+###### Art. 19b[^18] Rilevazioni e informazione
 
-<sup>1</sup> L’UFAM pubblica periodicamente una panoramica nazionale dei carichi da radiazioni ai quali è esposta la popolazione. A tale scopo può effettuare rilevazioni. I titolari degli impianti e le autorità federali e cantonali sono obbligati a fornire all’UFAM i dati richiesti.
+<sup>1</sup> L’UFAM pubblica periodicamente una panoramica nazionale dell’esposizione della popolazione alle radiazioni.[^19] A tale scopo può effettuare rilevazioni. I titolari degli impianti e le autorità federali e cantonali sono obbligati a fornire all’UFAM i dati richiesti.
+
+<sup>1bis</sup> L’UFCOM pubblica i dati sugli impianti di trasmissione per la telefonia mobile e per i collegamenti telefonici senza filo di cui all’articolo 11*a* capoverso 1. Sono fatti salvi interessi preponderanti pubblici o privati che esigono l’osservanza del segreto; il segreto di fabbricazione e d’affari è in ogni caso protetto.[^20]
 
 <sup>2</sup> L’UFAM informa periodicamente sullo stato della scienza e l’esperienza sugli effetti delle radiazioni degli impianti fissi sulle persone e sull’ambiente.
 
 ## Sezione 2: Disposizione transitoria ed entrata in vigore
 
-###### Art. 20[^16] Disposizione transitoria relativa alla modifica del 1° luglio 2009
+###### Art. 20[^21] Disposizione transitoria relativa alla modifica del 1° luglio 2009
 
 Gli impianti cui, prima dell’entrata in vigore della modifica del 1° luglio 2009, era stata rilasciata un’autorizzazione definitiva e che soddisfacevano le esigenze giusta gli articoli 4 e 5, devono rispettare le nuove disposizioni dell’allegato 1 se sono sostituiti, trasferiti in un altro sito oppure modificati ai sensi dell’allegato 1.
 
@@ -286,7 +308,7 @@ Allegato 1
 <sup>2</sup> È considerata corrente determinante:
 
 - a. per le linee aeree: la corrente continua massima calcolata secondo lo stato della tecnica e ammessa per una temperatura ambiente di 40 °C e un vento di velocità pari a 0.5 m/s;
-- b. per le linee sotterranee: la corrente continua massima calcolata secondo lo stato della tecnica, segnatamente secondo la norma IEC 60287[^17].
+- b. per le linee sotterranee: la corrente continua massima calcolata secondo lo stato della tecnica, segnatamente secondo la norma IEC 60287[^22].
 
 <sup>3</sup> Nella decisione relativa all’approvazione del piano l’autorità può fissare per la corrente determinante un valore inferiore a quello di cui al capoverso 2. Tale valore va rispettato per almeno il 98 per cento dell’anno.
 
@@ -366,7 +388,7 @@ Le disposizioni della presente cifra si applicano agli impianti di trasformazion
 <sup>1</sup> Un impianto comprende:
 
 - a. tutte le parti di una sottostazione o di un impianto di distribuzione che sono sotto alta tensione;
-- b. per le sottostazioni o gli impianti di distribuzione che alimentano impianti della linea di contatto giusta l’allegato 4 lettera c dell’ordinanza del 23 novembre 1983[^18] sulle ferrovie (Oferr) anche le parti che conducono corrente di ritorno.
+- b. per le sottostazioni o gli impianti di distribuzione che alimentano impianti della linea di contatto giusta l’allegato 4 lettera c dell’ordinanza del 23 novembre 1983[^23] sulle ferrovie (Oferr) anche le parti che conducono corrente di ritorno.
 
 <sup>2</sup> È considerato modifica di un impianto l’aumento della potenza nominale oppure lo spostamento o l’ampliamento di parti che sono sotto alta tensione.
 
@@ -388,11 +410,11 @@ Il valore limite dell’impianto per il valore efficace della densità del fluss
 
 ## 4 Installazioni elettriche domestiche
 
-<sup>1</sup> Le disposizioni del presente numero si applicano alle installazioni domestiche giusta l’articolo 14 della legge del 24 giugno 1902[^19] sugli impianti elettrici, ad esclusione degli apparecchi allacciati in modo fisso come pure di quelli fissi inseriti.
+<sup>1</sup> Le disposizioni del presente numero si applicano alle installazioni domestiche giusta l’articolo 14 della legge del 24 giugno 1902[^24] sugli impianti elettrici, ad esclusione degli apparecchi allacciati in modo fisso come pure di quelli fissi inseriti.
 
 <sup>2</sup> Le installazioni domestiche devono essere eseguite secondo lo stato della tecnica riconosciuto in modo da ridurre al minimo la densità del flusso magnetico nei luoghi a utilizzazione sensibile.
 
-<sup>3</sup> Per stato della tecnica riconosciuto s’intendono in particolare le prescrizioni della norma per le installazioni a bassa tensione (NIBT)[^20].
+<sup>3</sup> Per stato della tecnica riconosciuto s’intendono in particolare le prescrizioni della norma per le installazioni a bassa tensione (NIBT)[^25].
 
 ## 5 Ferrovie
 
@@ -596,7 +618,7 @@ Allegato 2
 
 <sup>1</sup> I valori limite d’immissione per il valore efficace dell’intensità del campo elettrico, dell’intensità del campo magnetico e della densità del flusso magnetico sono:
 
-| Frequenza | Valore limite d’immissione per il valore efficace della |  |  | Durata <sup>d’apprezzamento<br></sup><br><br>(minuti) |
+| Frequenza | Valore limite d’immissione per il valore efficace della |  |  | Durata <sup>d’apprezzamento</sup><sup><br></sup><br><br>(minuti) |
 |---|---|---|---|---|
 |  | intensità del campo elettrico<br>*E**<sub>G,f</sub>* (V/m) | intensità del campo magnetico<br>*H**<sub>G,f</sub>* (A/m) | densità del flusso magnetico<br>*B**<sub>G,f</sub>* (µT) |  |
 | < 1 Hz | – | 32 000 | 40 000 | –<sup>a</sup> |
@@ -607,9 +629,9 @@ Allegato 2
 | 3–100 kHz | 87 | 5 | 6,25 | –<sup>a</sup> |
 | 100–150 kHz | 87 | 5 | 6,25 | 6 |
 | 0,15–1 MHz | 87 | 0,73 / *f* | 0,92 / *f* | 6 |
-| 1–10 MHz | 87 /<sub>[Bild]</sub> | 0,73 / *f* | 0,92 / *f* | 6 |
+| 1–10 MHz | 87 / f | 0,73 / *f* | 0,92 / *f* | 6 |
 | 10–400 MHz | 28 | 0,073 | 0,092 | 6 |
-| 400–2000 MHz | 1,375 · <sub>[Bild]</sub> | 0,0037 · <sub>[Bild]</sub> | 0,0046 · <sub>[Bild]</sub> | 6 |
+| 400–2000 MHz | 1,375 · f | 0,0037 · f | 0,0046 · f | 6 |
 | 2–10 GHz | 61 | 0,16 | 0,20 | 6 |
 | 10–300 GHz | 61 | 0,16 | 0,20 | 68 / *f*<sup>1.05</sup> |
 | *f* è la frequenza espressa nell’unità di misura indicata nella prima colonna della tabella. <sup>a</sup> È determinante il valore efficace più elevato (art. 14 cpv. 5). |  |  |  |  |
@@ -620,7 +642,7 @@ Allegato 2
 |---|---|---|---|---|
 |  | intensità del campo elettrico *E**<sub>P,f</sub>* (V/m) | intensità del campo magnetico<br>*H**<sub>P,f</sub>* (A/m) | densità del flusso magnetico<br>*B**<sub>P,f</sub>* (µT) |  |
 | 10–400 MHz | 900 | 2,3 | 2,9 | durata dell’impulso |
-| 400–2000 MHz | 44 · <sub>[Bild]</sub> | 0,12 · <sub>[Bild]</sub> | 0,15 · <sub>[Bild]</sub> | durata dell’impulso |
+| 400–2000 MHz | 44·f | 0.12·f | 0.15·f | durata dell’impulso |
 | 2–300 GHz | 1950 | 5,1 | 6,4 | durata dell’impulso |
 | [tab]*f* è la frequenza in MHz. |  |  |  |  |
 
@@ -653,17 +675,17 @@ Il valore limite d’immissione per il valore efficace della corrente di contatt
 
 | N. | Intervallo di frequenza | Grandezza fisica | Prescrizioni sulla somma | Durata d’apprezzamento |
 |---|---|---|---|---|
-| 221 | 1 Hz–10 MHz | intensità del campo elettrico | [Bild] | –<sup>a</sup> |
-|  |  | intensità del campo magnetico | [Bild] | –<sup>a</sup> |
-|  |  | densità del flusso magnetico | [Bild] | –<sup>a</sup> |
-| 222 | 100 kHz–300 GHz | intensità del campo elettrico | [Bild] | 6 minuti |
-|  |  | intensità del campo magnetico | [Bild] | 6 minuti |
-|  |  | densità del flusso magnetico | [Bild] | 6 minuti |
-| 223 | inoltre in caso di immissioni pulsate | intensità del campo elettrico | [Bild] | durata dell’impulso |
-|  | 10 MHz–300 GHz | intensità del campo magnetico | [Bild] | durata dell’impulso |
-|  |  | densità del flusso magnetico | [Bild] | durata dell’impulso |
-| 224 | 10 MHz–110 MHz | corrente attraverso il corpo | [Bild] | 6 minuti |
-| 225 | 1 Hz–110 MHz | corrente di contatto | [Bild] | –<sup>a</sup> |
+| 221 | 1 Hz–10 MHz | intensità del campo elettrico | ∑1Hz1MHzEfEG,f +∑>1MHz10MHzEf87 | –<sup>a</sup> |
+|  |  | intensità del campo magnetico | ∑1Hz65kHzHfHG,f +∑>65kHz10MHzHf5 | –<sup>a</sup> |
+|  |  | densità del flusso magnetico | ∑1Hz65kHzBfBG,f +∑>65kHz10MHzBf6,25 | –<sup>a</sup> |
+| 222 | 100 kHz–300 GHz | intensità del campo elettrico | ∑100kHz1MHz(Ef87)2∙ f+∑>1MHz300GHz(EfEG,f)2 | 6 minuti |
+|  |  | intensità del campo magnetico | ∑100kHz1MHz(Hf0,73)2∙f2+∑>1MHz300GHz(HfHG,f)2 | 6 minuti |
+|  |  | densità del flusso magnetico | ∑100kHz1MHz(Bf0,92)2∙f2+∑>1MHz300GHz(BfBG,f)2 | 6 minuti |
+| 223 | inoltre in caso di immissioni pulsate | intensità del campo elettrico | ∑10MHz300GHz(EfEP,f)2 | durata dell’impulso |
+|  | 10 MHz–300 GHz | intensità del campo magnetico | ∑10MHz300GHz(HfHP,f)2 | durata dell’impulso |
+|  |  | densità del flusso magnetico | ∑10MHz300GHz(BfBP,f)2 | durata dell’impulso |
+| 224 | 10 MHz–110 MHz | corrente attraverso il corpo | ∑10MHz110MHz(IK, f45)2 | 6 minuti |
+| 225 | 1 Hz–110 MHz | corrente di contatto | ∑1Hz110MHzIB, fIB, G, f | –<sup>a</sup> |
 | <sup>a</sup> Sono determinanti i valori efficaci più elevati (art. 14 cpv. 5). |  |  |  |  |
 
 La somma va calcolata all’interno di ciascun intervallo di frequenza indicato nel segno di sommatoria, su tutte le frequenze *f* alle quali avvengono immissioni simultanee.
@@ -704,15 +726,20 @@ Spiegazione dei simboli:
 [^6]: Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 1° set. 2009 (RU 2009 3565).
 [^7]: Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 1° set. 2009 (RU 2009 3565).
 [^8]: Nuova espr. giusta il n. I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1135). Di detta mod. è tenuto conto in tutto il presente testo.
-[^9]: Nuovo testo giusta il n. I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1135).
-[^10]: Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 1° set. 2009 (RU 2009 3565).
-[^11]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^12]: Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 1° set. 2009 (RU 2009 3565).
-[^13]: Introdotto dal n. 12 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^14]: RS 510.620
-[^15]: Introdotto dal n. I dell’O del 17 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1491).
-[^16]: Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 1° set. 2009 (RU 2009 3565).
-[^17]: International Standard IEC 60287, Electric cables – Calculation of the current rating. Le norme tecniche menzionate nella presente ordinanza possono essere consultate gratuitamente presso l’Ufficio federale dell’ambiente, 3003 Berna o acquistate presso Electrosuisse (www.electrosuisse.ch).
-[^18]: RS 742.141.1
-[^19]: RS 734.0
-[^20]: SN 411000:2015
+[^9]: Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 583).
+[^10]: Nuovo testo giusta il n. I dell’O del 23 mar. 2016, in vigore dal 1° lug. 2016 (RU 2016 1135).
+[^11]: Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 1° set. 2009 (RU 2009 3565).
+[^12]: Introdotto dal n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 583).
+[^13]: Introdotto dal n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 583).
+[^14]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^15]: Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 1° set. 2009 (RU 2009 3565).
+[^16]: Introdotto dall’all. 2 n. 12 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^17]: RS 510.620
+[^18]: Introdotto dal n. I dell’O del 17 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1491).
+[^19]: Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 583).
+[^20]: Introdotto dal n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 583).
+[^21]: Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 1° set. 2009 (RU 2009 3565).
+[^22]: International Standard IEC 60287, Electric cables – Calculation of the current rating. Le norme tecniche menzionate nella presente ordinanza possono essere consultate gratuitamente presso l’Ufficio federale dell’ambiente, 3003 Berna o acquistate presso Electrosuisse (www.electrosuisse.ch).
+[^23]: RS 742.141.1
+[^24]: RS 734.0
+[^25]: SN 411000:2015

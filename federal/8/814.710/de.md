@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Verordnung vom 23. Dezember 1999 über den Schutz vor nichtionisierender Strahlung (NISV)"
 short: "NISV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2000-38-20220101-de-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2000-38-20231101-de-xml-15.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Schutz vor nichtionisierender Strahlung
 
 (NISV)
 
-vom 23. Dezember 1999 (Stand am 1. Januar 2022)
+vom 23. Dezember 1999 (Stand am 1. November 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -155,11 +155,31 @@ Das Standortdatenblatt muss enthalten:
   - 3. an allen Orten mit empfindlicher Nutzung, an denen der Anlagegrenzwert nach Anhang 1 überschritten ist;
 - d. einen Situationsplan, der die Angaben nach Buchstabe c darstellt.
 
+###### Art. 11a[^10] Meldepflicht für Sendeanlagen für Mobilfunk und drahtlose Teilnehmeranschlüsse
+
+<sup>1</sup>
+
+Der Inhaber einer Sendeanlage für Mobilfunk und drahtlose Teilnehmeranschlüsse muss dem Bundesamt für Kommunikation (BAKOM) melden:
+
+- a. die vom BAKOM in Absprache mit den zuständigen Umweltschutzfachstellen bezeichneten Daten aus dem Standortdatenblatt in der genehmigten oder gemeldeten Fassung: bis 14 Tage nach Abschluss des Bewilligungs- oder Meldeverfahrens, spätestens jedoch bis zur Inbetriebnahme;
+- b. das Datum, an dem die Anlage basierend auf dem Standortdatenblatt in Betrieb genommen wird: bis zur Inbetriebnahme;
+- c. die aktuellen Betriebsdaten: in einem vom BAKOM festgelegten Intervall, mindestens jedoch alle 14 Tage.
+
+<sup>2</sup> Bei Anlagen, die Sendeantennen mehrerer Betreiberinnen umfassen, werden die Daten nach Absatz 1 Buchstabe c von den jeweiligen Betreiberinnen gemeldet.
+
+###### Art. 11b[^11] Informationssystem
+
+<sup>1</sup> Das BAKOM betreibt ein elektronisches Informationssystem zur Erfassung der Daten nach Artikel 11*a* Absatz 1.
+
+<sup>2</sup> Die mit dem Vollzug dieser Verordnung und die mit der Aufsicht betrauten Behörden, die Inhaber einer Sendeanlage für Mobilfunk und drahtlose Teilnehmeranschlüsse sowie die Betreiberinnen in den Fällen nach Artikel 11*a* Absatz 2 sind zur Bearbeitung der im Informationssystem enthaltenen Daten berechtigt, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben und Pflichten erforderlich ist.
+
+<sup>3</sup> Das BAKOM gewährt den Berechtigten nach Absatz 2 einen Online-Zugriff.
+
 ###### Art. 12 Kontrolle
 
 <sup>1</sup> Die Behörde überwacht die Einhaltung der Emissionsbegrenzungen.
 
-<sup>2</sup> Zur Kontrolle der Einhaltung des Anlagegrenzwertes nach Anhang 1 führt sie Messungen oder Berechnungen durch, lässt solche durchführen oder stützt sich auf die Ermittlungen Dritter. Das Bundesamt für Umwelt (BAFU)[^10] empfiehlt geeignete Mess- und Berechnungsmethoden.
+<sup>2</sup> Zur Kontrolle der Einhaltung des Anlagegrenzwertes nach Anhang 1 führt sie Messungen oder Berechnungen durch, lässt solche durchführen oder stützt sich auf die Ermittlungen Dritter. Das Bundesamt für Umwelt (BAFU)[^12] empfiehlt geeignete Mess- und Berechnungsmethoden.
 
 <sup>3</sup>
 
@@ -216,19 +236,21 @@ Wenden Bundesbehörden andere Bundesgesetze oder völkerrechtliche Vereinbarunge
 
 <sup>2</sup> Die koordinierende Behörde geht nach den Koordinationsgrundsätzen des Raumplanungsgesetzes vom 22. Juni 1979 vor
 
-###### Art. 19a[^11] Geoinformation
+###### Art. 19a[^13] Geoinformation
 
-Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^12] als Fachstelle des Bundes bezeichnet ist.
+Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^14] als Fachstelle des Bundes bezeichnet ist.
 
-###### Art. 19b[^13] Erhebungen und Information
+###### Art. 19b[^15] Erhebungen und Information
 
 <sup>1</sup> Das BAFU veröffentlicht periodisch eine nationale Übersicht über die Belastung der Bevölkerung durch Strahlung. Es kann dazu Erhebungen durchführen. Inhaber von Anlagen sowie Behörden des Bundes und der Kantone sind verpflichtet, dem BAFU auf Anfrage die erforderlichen Auskünfte zu erteilen.
+
+<sup>1bis</sup> Das BAKOM veröffentlicht die Daten über Sendeanlagen für Mobilfunk und drahtlose Teilnehmeranschlüsse nach Artikel 11*a* Absatz 1. Vorbehalten bleiben überwiegende private und öffentliche Geheimhaltungsinteressen; das Fabrikations- und Geschäftsgeheimnis bleibt in jedem Fall gewahrt.[^16]
 
 <sup>2</sup> Das BAFU informiert periodisch über den Stand der Wissenschaft und der Erfahrung über die Auswirkungen der Strahlung von ortsfesten Anlagen auf den Menschen und die Umwelt.
 
 ## 2. Abschnitt: Übergangsbestimmung und Inkrafttreten
 
-###### Art. 20[^14] Übergangsbestimmung zur Änderung vom 1. Juli 2009
+###### Art. 20[^17] Übergangsbestimmung zur Änderung vom 1. Juli 2009
 
 Anlagen, die vor Inkrafttreten der Änderung vom 1. Juli 2009 rechtskräftig bewilligt waren und den Anforderungen nach Artikel 4 und 5 entsprachen, müssen die Bestimmungen nach Anhang 1 einhalten, sobald sie ersetzt, an einen andern Standort verlegt oder im Sinne von Anhang 1 geändert werden.
 
@@ -286,7 +308,7 @@ Anhang 1
 <sup>2</sup> Als massgebender Strom gilt:
 
 - a. für Freileitungen: der nach dem Stand der Technik berechnete maximal zulässige Dauerstrom bei 40 °C Umgebungstemperatur und 0.5 m/s Windgeschwindigkeit;
-- b. für Kabelleitungen: der nach dem Stand der Technik, namentlich nach der Norm IEC 60287[^15] berechnete maximal zulässige Dauerstrom.
+- b. für Kabelleitungen: der nach dem Stand der Technik, namentlich nach der Norm IEC 60287[^18] berechnete maximal zulässige Dauerstrom.
 
 <sup>3</sup> Die Behörde kann in der Plangenehmigungsverfügung für den massgebenden Strom einen niedrigeren Wert als nach Absatz 2 festlegen. Dieser muss während mindestens 98 Prozent der Zeit eines Jahres eingehalten werden.
 
@@ -366,7 +388,7 @@ Die Bestimmungen dieser Ziffer gelten für Anlagen zur Transformation zwischen z
 <sup>1</sup> Eine Anlage umfasst:
 
 - a. alle unter Hochspannung stehenden Teile eines Unterwerks oder einer Schaltanlage;
-- b. bei einem Unterwerk oder einer Schaltanlage zur Speisung von Fahrleitungsanlagen nach Anhang 4 Buchstabe c der Eisenbahnverordnung vom 23. November 1983[^16] (EBV) zusätzlich die Rückstrom führenden Teile.
+- b. bei einem Unterwerk oder einer Schaltanlage zur Speisung von Fahrleitungsanlagen nach Anhang 4 Buchstabe c der Eisenbahnverordnung vom 23. November 1983[^19] (EBV) zusätzlich die Rückstrom führenden Teile.
 
 <sup>2</sup> Als Änderung einer Anlage gilt die Erhöhung der Nennleistung oder die Verschiebung oder Erweiterung von Teilen, die unter Hochspannung stehen.
 
@@ -388,11 +410,11 @@ Der Anlagegrenzwert für den Effektivwert der magnetischen Flussdichte beträgt 
 
 ## 4 Elektrische Hausinstallationen
 
-<sup>1</sup> Die Bestimmungen dieser Ziffer gelten für Hausinstallationen nach Artikel 14 des Elektrizitätsgesetzes vom 24. Juni 1902[^17] unter Ausschluss von fest angeschlossenen sowie gesteckten ortsfesten Erzeugnissen.
+<sup>1</sup> Die Bestimmungen dieser Ziffer gelten für Hausinstallationen nach Artikel 14 des Elektrizitätsgesetzes vom 24. Juni 1902[^20] unter Ausschluss von fest angeschlossenen sowie gesteckten ortsfesten Erzeugnissen.
 
 <sup>2</sup> Hausinstallationen sind nach dem anerkannten Stand der Technik so auszuführen, dass die magnetische Flussdichte an den Orten mit empfindlicher Nutzung minimiert wird.
 
-<sup>3</sup> Als anerkannter Stand der Technik gelten insbesondere die Vorschriften der Niederspannungs-Installationsnorm (NIN)[^18].
+<sup>3</sup> Als anerkannter Stand der Technik gelten insbesondere die Vorschriften der Niederspannungs-Installationsnorm (NIN)[^21].
 
 ## 5 Eisenbahnen
 
@@ -607,9 +629,9 @@ Anhang 2
 | 3–100 kHz | 87 | 5 | 6,25 | –<sup>a</sup> |
 | 100–150 kHz | 87 | 5 | 6,25 | 6 |
 | 0,15–1 MHz | 87 | 0,73 / *f* | 0,92 / *f* | 6 |
-| 1–10 MHz | 87 /<sub>[Bild]</sub> | 0,73 / *f* | 0,92 / *f* | 6 |
+| 1–10 MHz | 87 / f | 0,73 / *f* | 0,92 / *f* | 6 |
 | 10–400 MHz | 28 | 0,073 | 0,092 | 6 |
-| 400–2000 MHz | 1,375 · <sub>[Bild]</sub> | 0,0037 · <sub>[Bild]</sub> | 0,0046 · <sub>[Bild]</sub> | 6 |
+| 400–2000 MHz | 1,375 · f | 0,0037 · f | 0,0046 · f | 6 |
 | 2–10 GHz | 61 | 0,16 | 0,20 | 6 |
 | 10–300 GHz | 61 | 0,16 | 0,20 | 68 / *f*<sup>1.05</sup> |
 | Dabei bedeutet *f* die Frequenz in der in der ersten Tabellenspalte angegebenen Einheit. <sup>a</sup> Massgebend ist der höchste Effektivwert (Art. 14 Abs. 5). |  |  |  |  |
@@ -620,7 +642,7 @@ Anhang 2
 |---|---|---|---|---|
 |  | elektrischen Feldstärke *E**<sub>P,f</sub>* (V/m) | magnetischen Feldstärke *H**<sub>P,f</sub>* (A/m) | magnetischen Flussdichte *B**<sub>P,f</sub>* (µT) |  |
 | 10–400 MHz | 900 | 2,3 | 2,9 | Pulsdauer |
-| 400–2000 MHz | 44 · <sub>[Bild]</sub> | 0,12 · <sub>[Bild]</sub> | 0,15 · <sub>[Bild]</sub> | Pulsdauer |
+| 400–2000 MHz | 44 · f | 0,12 · f | 0,15 · f | Pulsdauer |
 | 2–300 GHz | 1950 | 5,1 | 6,4 | Pulsdauer |
 | [tab]Dabei bedeutet *f* die Frequenz in MHz. |  |  |  |  |
 
@@ -653,17 +675,17 @@ Der Immissionsgrenzwert für den Effektivwert des Berührungsstroms beträgt:
 
 | Ziffer | Frequenzbereich | Physikalische Grösse | Summierungsvorschrift | Mittelungsdauer |
 |---|---|---|---|---|
-| 221 | 1 Hz–10 MHz | elektrische Feldstärke | <sub>[Bild]</sub> | –<sup>a</sup> |
-|  |  | magnetische Feldstärke | <sub>[Bild]</sub> | –<sup>a</sup> |
-|  |  | magnetische Flussdichte | <sub>[Bild]</sub> | –<sup>a</sup> |
-| 222 | 100 kHz–300 GHz | elektrische Feldstärke | <sub>[Bild]</sub> | 6 Minuten |
-|  |  | magnetische Feldstärke | <sub>[Bild]</sub> | 6 Minuten |
-|  |  | magnetische Flussdichte | <sub>[Bild]</sub> | 6 Minuten |
-| 223 | Zusätzlich bei gepulsten Immissionen | elektrische Feldstärke | <sub>[Bild]</sub> | Pulsdauer |
-|  | 10 MHz–300 GHz | magnetische Feldstärke | <sub>[Bild]</sub> | Pulsdauer |
-|  |  | magnetische Flussdichte | <sub>[Bild]</sub> | Pulsdauer |
-| 224 | 10 MHz–110 MHz | Körperableitstrom | <sub>[Bild]</sub> | 6 Minuten |
-| 225 | 1 Hz–110 MHz | Berührungsstrom | <sub>[Bild]</sub> | –<sup>a</sup> |
+| 221 | 1 Hz–10 MHz | elektrische Feldstärke | ∑1Hz1MHzEfEG,f +∑>1MHz10MHzEf87 | –<sup>a</sup> |
+|  |  | magnetische Feldstärke | ∑1Hz65kHzHfHG,f +∑>65kHz10MHzHf5 | –<sup>a</sup> |
+|  |  | magnetische Flussdichte | ∑1Hz65kHzBfBG,f +∑>65kHz10MHzBf6,25 | –<sup>a</sup> |
+| 222 | 100 kHz–300 GHz | elektrische Feldstärke | ∑100kHz1MHz(Ef87)2∙ f+∑>1MHz300GHz(EfEG,f)2 | 6 Minuten |
+|  |  | magnetische Feldstärke | ∑100kHz1MHz(Hf0,73)2∙f2+∑>1MHz300GHz(HfHG,f)2 | 6 Minuten |
+|  |  | magnetische Flussdichte | ∑100kHz1MHz(Bf0,92)2∙f2+∑>1MHz300GHz(BfBG,f)2 | 6 Minuten |
+| 223 | Zusätzlich bei gepulsten Immissionen | elektrische Feldstärke | ∑10MHz300GHz(EfEP,f)2 | Pulsdauer |
+|  | 10 MHz–300 GHz | magnetische Feldstärke | ∑10MHz300GHz(HfHP,f)2 | Pulsdauer |
+|  |  | magnetische Flussdichte | ∑10MHz300GHz(BfBP,f)2 | Pulsdauer |
+| 224 | 10 MHz–110 MHz | Körperableitstrom | ∑10MHz110MHz(IK, f45)2 | 6 Minuten |
+| 225 | 1 Hz–110 MHz | Berührungsstrom | ∑1Hz110MHzIB, fIB, G, f | –<sup>a</sup> |
 | <sup>a</sup> Massgebend sind die höchsten Effektivwerte (Art. 14 Abs. 5). |  |  |  |  |
 
 Die Summierung erfolgt jeweils innerhalb des beim Summenzeichen angegebenen Frequenzbereichs über alle Frequenzen *f*, bei denen Immissionen gleichzeitig vorhanden sind.
@@ -698,19 +720,22 @@ Dabei bedeuten:
 
 [^1]: SR 814.01
 [^2]: SR 700
-[^3]: [AS 1996 987 1868, 1998 1496 Ziff. I, II. AS 2001 3487 Art. 28 Bst. a]. Siehe heute: die V vom 17. Okt. 2001 (SR 812.213).
+[^3]: [AS 1996 987, 1868; 1998 1496 Ziff. I und II. AS 2001 3487 Art. 28 Bst. a]. Siehe heute: die V vom 17. Okt. 2001 (SR 812.213).
 [^4]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1135).
 [^5]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1135).
 [^6]: Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3565).
 [^7]: Ausdruck gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1135). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^8]: Fassung gemäss Ziff. I der V vom 23. März 2016, in Kraft seit 1. Juli 2016 (AS 2016 1135).
 [^9]: Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3565).
-[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^11]: Eingefügt durch Anhang 2 Ziff. 12 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
-[^12]: SR 510.620
-[^13]: Eingefügt durch Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1491).
-[^14]: Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3565).
-[^15]: International Standard IEC 60287, Electric cables – Calculation of the current rating. Die in dieser Verordnung genannten technischen Normen können beim Bundesamt für Umwelt, 3003 Bern, kostenlos eingesehen oder gegen Entgelt bei Electrosuisse (www.electrosuisse.ch) bezogen werden.
-[^16]: SR 742.141.1
-[^17]: SR 734.0
-[^18]: SN 411000:2015
+[^10]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 583).
+[^11]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 583).
+[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^13]: Eingefügt durch Anhang 2 Ziff. 12 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^14]: SR 510.620
+[^15]: Eingefügt durch Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1491).
+[^16]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 583).
+[^17]: Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3565).
+[^18]: International Standard IEC 60287, Electric cables – Calculation of the current rating. Die in dieser Verordnung genannten technischen Normen können beim Bundesamt für Umwelt, 3003 Bern, kostenlos eingesehen oder gegen Entgelt bei Electrosuisse (www.electrosuisse.ch) bezogen werden.
+[^19]: SR 742.141.1
+[^20]: SR 734.0
+[^21]: SN 411000:2015
