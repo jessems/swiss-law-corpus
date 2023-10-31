@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.15.1"
 title: "RÈGLEMENT d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif"
 lang: "fr"
-version: "2022-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/687984b3-a4c8-4053-bc86-43043a72fa7c/html"
+version: "2023-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/840.15.1?id=774e397c-e591-45d8-877b-82a91b77b647"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20109"
 format: "portal-html"
 ---
@@ -292,7 +292,40 @@ arrête
 
 <sup>2</sup> Les nouvelles SUP selon la norme SIA 416 édition 2003 construites sur un bien-fonds acquis au moyen du droit de préemption prévu par les articles 31 et suivants de la loi doivent être vouées aux LUP au moins à 75%, sous réserve du cas d'application de l'article 35, alinéa 2 de la loi.
 
-<sup>3</sup> La commune ayant préempté des logements existants dispose d'un délai de 3 ans pour en faire reconnaitre le caractère d'utilité publique. Sur demande motivée, le département peut prolonger ce délai de 2 ans au maximum.
+<sup>3</sup> La commune ayant préempté des logements existants dispose d'un délai de 3 ans pour en faire reconnaître le caractère d'utilité publique. Sur demande motivée, le département peut prolonger ce délai de 2 ans au maximum. Le délai court à compter de la date d'inscription du transfert de propriété au registre foncier.
+
+###### Art. 34b Documents à fournir à la commune[^7]
+
+<sup>1</sup> Lorsque la commune préempte un bien-fonds sur lequel existe un bâtiment, les documents minimums à fournir à la commune avec l'avis de l'acte de vente sont :
+
+- a. La police assurance incendie (ECA) avec le détail des volumes et des coûts,
+- b. L'état locatif en vigueur lors de la vente (listing de gérance, etc.),
+- c. Le rapport OIBT,
+- d. Le CECB.
+
+###### Art. 34c Droit de réméré et droit d'emption de l'acquéreur évincé - délai[^8]
+
+<sup>1</sup> Le délai de trois ans dont dispose la commune pour mettre à disposition d'un tiers le bien-fonds ou déposer une demande de permis de construire ou celui de cinq ans dont la commune dispose pour déposer un projet à l'examen préalable lorsque la demande nécessite une adaptation du plan d'affectation courent à compter de la date de l'inscription du transfert de propriété au registre foncier.
+
+###### Art. 34d Avis au département en cas d'exercice du droit de préemption[^9]
+
+<sup>1</sup> A des fins statistiques la commune informe le département lorsqu'elle exerce son droit de préemption. Lorsque la commune préempte un bien-fonds sur lequel existe un bâtiment, elle transmet au département les documents reçus des parties en vertu de l'article 34b.
+
+###### Art. 34e Adjudication publique[^10]
+
+<sup>1</sup> Une fois qu'elle a acquis un bien-fonds au moyen de son droit de préemption, la commune qui souhaite le mettre à disposition d'un tiers, conformément à l'article 35, alinéa 2 LPPPL, doit procéder à une procédure d'adjudication publique visant la création de LUP. L'adjudication peut définir des conditions de réalisation des LUP (p.ex. niveau de performance énergétique, niveau de loyers, types de LUP).
+
+###### Art. 34f Vente de lots de propriété par étages ou de parts de copropriété[^11]
+
+<sup>1</sup> La vente d'un lot de propriété par étages ou d'une part de copropriété n'ouvre pas la voie au droit de préemption à moins que l'acte de vente porte sur la vente simultanée à un même acquéreur de la totalité des lots de la propriété par étages ou des parts de copropriété.
+
+###### Art. 34g Vente d'une pluralité d'immeubles[^12]
+
+<sup>1</sup> Le droit de préemption peut s'exercer en cas de vente en lien avec un bien-fonds spécifique, même si celui-ci fait partie d'un portefeuille ou d'une vente en bloc de divers biens immobiliers, situés ou non sur le territoire d'une même commune.
+
+###### Art. 34h Exercice du droit de préemption en cas de droit de superficie[^13]
+
+<sup>1</sup> La constitution d'un droit distinct et permanent de superficie n'ouvre pas la voie au droit de préemption. En revanche, la vente d'un immeuble qui fait l'objet du droit de superficie est soumise au droit de préemption, si les conditions matérielles de l'article 31, alinéa 2 sont remplies.
 
 # Chapitre III Dispositions finales
 
@@ -305,4 +338,11 @@ arrête
 [^3]: Loi du 04.12.1985 l'aménagement du territoire et les constructions (BLV 700.11); règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11.1)
 [^4]: Loi du 09.09.1975 sur le logement (BLV 840.11)
 [^5]: Historique: Modif. 2 du 09.10.2019 (Modification Al. 6; entrée en vigueur au 01.01.2020)
-[^6]: Historique: Modif. 3 du 01.11.2023 (Modification Al. 3; entrée en vigueur au 01.11.2023; Introduction Art. 34b; entrée en vigueur au 01.11.2023; Introduction Art. 34c; entrée en vigueur au 01.11.2023; Introduction Art. 34d; entrée en vigueur au 01.11.2023; Introduction Art. 34e; entrée en vigueur au 01.11.2023; Introduction Art. 34f; entrée en vigueur au 01.11.2023; Introduction Art. 34g; entrée en vigueur au 01.11.2023; Introduction Art. 34h; entrée en vigueur au 01.11.2023)
+[^6]: Historique: Modif. 3 du 01.11.2023 (Modification Al. 3; entrée en vigueur au 01.11.2023)
+[^7]: Historique: Modif. 3 du 01.11.2023 (Introduction tArt; entrée en vigueur au 01.11.2023; Introduction Al. 1; entrée en vigueur au 01.11.2023; Introduction Art. 34b; entrée en vigueur au 01.11.2023)
+[^8]: Historique: Modif. 3 du 01.11.2023 (Introduction tArt; entrée en vigueur au 01.11.2023; Introduction Al. 1; entrée en vigueur au 01.11.2023; Introduction Art. 34c; entrée en vigueur au 01.11.2023)
+[^9]: Historique: Modif. 3 du 01.11.2023 (Introduction Art. 34d; entrée en vigueur au 01.11.2023)
+[^10]: Historique: Modif. 3 du 01.11.2023 (Introduction tArt; entrée en vigueur au 01.11.2023; Introduction Al. 1; entrée en vigueur au 01.11.2023; Introduction Art. 34e; entrée en vigueur au 01.11.2023)
+[^11]: Historique: Modif. 3 du 01.11.2023 (Introduction tArt; entrée en vigueur au 01.11.2023; Introduction Al. 1; entrée en vigueur au 01.11.2023; Introduction Art. 34f; entrée en vigueur au 01.11.2023)
+[^12]: Historique: Modif. 3 du 01.11.2023 (Introduction Art. 34g; entrée en vigueur au 01.11.2023)
+[^13]: Historique: Modif. 3 du 01.11.2023 (Introduction tArt; entrée en vigueur au 01.11.2023; Introduction Al. 1; entrée en vigueur au 01.11.2023; Introduction Art. 34h; entrée en vigueur au 01.11.2023)
