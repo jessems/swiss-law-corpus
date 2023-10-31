@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Ordonnance du 15 décembre 1986 sur la protection contre le bruit (OPB)"
 short: "OPB"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20210701-fr-xml-5.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20231101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la protection contre le bruit
 
 (OPB)
 
-du 15 décembre 1986 (Etat le 1<sup>er</sup> juillet 2021)
+du 15 décembre 1986 (État le 1<sup>er</sup> novembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -98,7 +98,7 @@ Les émissions de bruit extérieur produites par des appareils et des machines m
 
 <sup>4</sup> Les émissions produites par les appareils et machines qui servent au fonctionnement d’une installation fixe sont limitées par les prescriptions sur les installations fixes.
 
-###### Art. 5[^3] Evaluation de la conformité et marquage des appareils et des machines
+###### Art. 5[^3] Évaluation de la conformité et marquage des appareils et des machines
 
 <sup>1</sup> Les appareils et les machines prévus pour une utilisation à l’air libre ne seront mis dans le commerce qu’après avoir passé une évaluation de leur conformité et avoir été marqués.
 
@@ -113,9 +113,9 @@ Le Département fédéral de l’environnement, des transports, de l’énergie 
 - e. les contrôles ultérieurs;
 - f. la reconnaissance des expertises et marquages étrangers.
 
-###### Art. 6 Directives sur le bruit des chantiers
+###### Art. 6[^5] Directives sur le bruit des chantiers
 
-L’Office fédéral de l’environnement[^5] édicte des directives sur les mesures de construction et d’exploitation destinées à limiter le bruit des chantiers.
+L’Office fédéral de l’environnement (OFEV) édicte des directives sur les mesures de construction et d’exploitation destinées à limiter le bruit des chantiers.
 
 # Chapitre 3 Installations fixes nouvelles et modifiées
 
@@ -130,15 +130,17 @@ Les émissions de bruit d’une nouvelle installation fixe seront limitées conf
 
 <sup>2</sup> L’autorité d’exécution accorde des allégements dans la mesure où le respect des valeurs de planification constituerait une charge disproportionnée pour l’installation et que cette dernière présente un intérêt public prépondérant, notamment sur le plan de l’aménagement du territoire. Les valeurs limites d’immission ne doivent cependant pas être dépassées.[^6]
 
+<sup>3</sup> Les mesures supplémentaires de limitation des émissions prévues à l’al. 1, let. a, ne s’appliquent aux nouvelles pompes à chaleur air-eau qui sont majoritairement destinées au chauffage de locaux ou d’eau potable et dont les immissions de bruit ne dépassent pas les valeurs de planification que si les émissions peuvent être réduites d’au moins 3 dB moyennant au plus 1 % des coûts d’investissement de l’installation.[^7]
+
 ###### Art. 8 Limitation des émissions d’installations fixes modifiées
 
-<sup>1</sup> Lorsqu’une installation fixe déjà existante est modifiée, les émissions de bruit des éléments d’installation nouveaux ou modifiés devront, conformément aux dispositions de l’autorité d’exécution, être limitées dans la mesure où cela est réalisable sur le plan de la technique et de l’exploitation, et économiquement supportable.[^7]
+<sup>1</sup> Lorsqu’une installation fixe déjà existante est modifiée, les émissions de bruit des éléments d’installation nouveaux ou modifiés devront, conformément aux dispositions de l’autorité d’exécution, être limitées dans la mesure où cela est réalisable sur le plan de la technique et de l’exploitation, et économiquement supportable.[^8]
 
 <sup>2</sup> Lorsque l’installation est notablement modifiée, les émissions de bruit de l’ensemble de l’installation devront au moins être limitées de façon à ne pas dépasser les valeurs limites d’immission.
 
 <sup>3</sup> Les transformations, agrandissements et modifications d’exploitation provoqués par le détenteur de l’installation sont considérés comme des modifications notables d’une installation fixe lorsqu’il y a lieu de s’attendre à ce que l’installation même ou l’utilisation accrue des voies de communication existantes entraînera la perception d’immissions de bruit plus élevées. La reconstruction d’installations est considérée dans tous les cas comme modification notable.
 
-<sup>4</sup> Lorsqu’une nouvelle installation fixe est modifiée, l’art. 7 est applicable.[^8]
+<sup>4</sup> Lorsqu’une nouvelle installation fixe est modifiée, l’art. 7 est applicable.[^9]
 
 ###### Art. 9 Utilisation accrue des voies de communication
 
@@ -262,9 +264,9 @@ Sont déterminants pour évaluer l’urgence d’un cas:
 Le délai pour réaliser les assainissements et les mesures d’isolation acoustique sur les routes (al. 3) est prolongé:
 
 - a. pour les routes nationales: jusqu’au 31 mars 2015 au plus tard;
-- b. pour les routes principales selon l’art. 12 de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire (LUMin)[^9] et pour les autres routes: jusqu’au 31 mars 2018 au plus tard.[^10]
+- b. pour les routes principales selon l’art. 12 de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire (LUMin)[^10] et pour les autres routes: jusqu’au 31 mars 2018 au plus tard.[^11]
 
-<sup>5</sup> Pour la réalisation des assainissements et des mesures d’isolation acoustique concernant les installations ferroviaires, les délais sont fixés dans la loi fédérale du 24 mars 2000 sur la réduction du bruit émis par les chemins de fer[^11].[^12]
+<sup>5</sup> Pour la réalisation des assainissements et des mesures d’isolation acoustique concernant les installations ferroviaires, les délais sont fixés dans la loi fédérale du 24 mars 2000 sur la réduction du bruit émis par les chemins de fer[^12].[^13]
 
 <sup>6</sup>
 
@@ -272,18 +274,18 @@ L’assainissement et les mesures d’isolation acoustique doivent avoir été m
 
 - a. pour les aérodromes militaires: au 31 juillet 2020;
 - b. pour les aérodromes civils où circulent de grands avions: au 31 mai 2016;
-- c. pour les installations de tir civiles devant être assainies en vertu de la modification du 23 août 2006[^13] de l’annexe 7: au 1<sup>er</sup> novembre 2016;
-- d. pour les places d’armes, de tir et d’exercice militaires: au 31 juillet 2025.[^14]
+- c. pour les installations de tir civiles devant être assainies en vertu de la modification du 23 août 2006[^14] de l’annexe 7: au 1<sup>er</sup> novembre 2016;
+- d. pour les places d’armes, de tir et d’exercice militaires: au 31 juillet 2025.[^15]
 
 ###### Art. 18 Contrôles
 
 L’autorité d’exécution s’assurera, au plus tard un an après l’exécution de l’assainissement et des mesures d’isolation acoustique, s’ils correspondent aux mesures qui ont été ordonnées. En cas de doute, elle examine l’efficacité des mesures.
 
-###### Art. 19[^15]
+###### Art. 19[^16]
 
-###### Art. 20[^16] Enquêtes périodiques
+###### Art. 20[^17] Enquêtes périodiques
 
-<sup>1</sup> L’Office fédéral de l’environnement enquête périodiquement auprès des autorités d’exécution pour connaître l’état des assainissements et des mesures d’isolation acoustique concernant notamment les routes, les installations ferroviaires, les aérodromes et les installations de tir, ainsi que sur les places de tir et d’exercice militaires.
+<sup>1</sup> L’OFEV[^18] enquête périodiquement auprès des autorités d’exécution pour connaître l’état des assainissements et des mesures d’isolation acoustique concernant notamment les routes, les installations ferroviaires, les aérodromes et les installations de tir, ainsi que sur les places de tir et d’exercice militaires.
 
 <sup>2</sup>
 
@@ -300,28 +302,28 @@ S’agissant des routes, il demande aux autorités d’exécution de fournir cha
   - 1. les assainissements de routes ou de tronçons routiers et les mesures d’isolation acoustique réalisés au cours de l’année précédente, et sur
   - 2. l’efficacité et le coût de ces assainissements et de ces mesures d’isolation acoustique.
 
-<sup>3</sup> Pour les routes nationales, il demande à l’Office fédéral des routes les indications prévues à l’al. 2. Pour les routes principales et les autres routes, il demande ces informations aux cantons. Ces informations doivent être fournies conformément aux directives de l’Office fédéral de l’environnement.
+<sup>3</sup> Pour les routes nationales, il demande à l’Office fédéral des routes les indications prévues à l’al. 2. Pour les routes principales et les autres routes, il demande ces informations aux cantons. Ces informations doivent être fournies conformément aux directives de l’OFEV.
 
-<sup>4</sup> L’Office fédéral de l’environnement évalue ces informations en particulier du point de vue de l’avancement des travaux d’assainissement, ainsi que du coût et de l’efficacité des mesures. Il communique les résultats aux autorités d’exécution et les publie.
+<sup>4</sup> L’OFEV évalue ces informations en particulier du point de vue de l’avancement des travaux d’assainissement, ainsi que du coût et de l’efficacité des mesures. Il communique les résultats aux autorités d’exécution et les publie.
 
-## Section 2[^17] Subventions fédérales à l’assainissement et aux mesures d’isolation acoustique des routes (principales et autres) existantes
+## Section 2[^19] Subventions fédérales à l’assainissement et aux mesures d’isolation acoustique des routes (principales et autres) existantes
 
 ###### Art. 21 Droit aux subventions
 
 <sup>1</sup>
 
-La Confédération alloue des subventions en faveur de l’assainissement et des mesures d’isolation acoustique appliqués à des bâtiments existants:[^18]
+La Confédération alloue des subventions en faveur de l’assainissement et des mesures d’isolation acoustique appliqués à des bâtiments existants:[^20]
 
-- a. pour les routes principales, au sens de l’art. 12 LUMin[^19];
+- a. pour les routes principales, au sens de l’art. 12 LUMin[^21];
 - b. pour les autres routes.
 
 <sup>2</sup> Les subventions visées à l’al. 1, let. a, font partie des contributions globales prévues à l’art. 13 LUMin. Les subventions visées à l’al. 1, let. b, sont octroyées globalement pour les tronçons définis dans les conventions-programmes conclues avec les cantons.
 
-<sup>3</sup> ...[^20]
+<sup>3</sup> …[^22]
 
 ###### Art. 22 Demande
 
-<sup>1</sup> Le canton présente la demande de subventions pour des assainissements et des mesures d’isolation acoustique appliqués aux routes visées à l’art. 21, al. 1, let. b, à l’Office fédéral de l’environnement.
+<sup>1</sup> Le canton présente la demande de subventions pour des assainissements et des mesures d’isolation acoustique appliqués aux routes visées à l’art. 21, al. 1, let. b, à l’OFEV.
 
 <sup>2</sup>
 
@@ -333,7 +335,7 @@ La demande doit notamment contenir des indications relatives:
 
 ###### Art. 23 Convention-programme
 
-<sup>1</sup> L’Office fédéral de l’environnement conclut la convention-programme avec l’autorité cantonale compétente.
+<sup>1</sup> L’OFEV conclut la convention-programme avec l’autorité cantonale compétente.
 
 <sup>2</sup>
 
@@ -343,9 +345,9 @@ La convention-programme a notamment pour objets:
 - b. la prestation fournie par la Confédération;
 - c. le controlling.
 
-<sup>3</sup> La durée de la convention-programme est de quatre ans; dans des cas dûment motivés, une durée plus courte ou plus longue peut être convenue.[^21]
+<sup>3</sup> La durée de la convention-programme est de quatre ans; dans des cas dûment motivés, une durée plus courte ou plus longue peut être convenue.[^23]
 
-<sup>4</sup> L’Office fédéral de l’environnement édicte des directives sur la procédure à suivre dans le cadre des conventions-programmes et sur les informations et documents relatifs aux objets de celles-ci.
+<sup>4</sup> L’OFEV édicte des directives sur la procédure à suivre dans le cadre des conventions-programmes et sur les informations et documents relatifs aux objets de celles-ci.
 
 ###### Art. 24 Taux des subventions
 
@@ -360,7 +362,7 @@ Le montant des subventions pour les assainissements est fonction:
 
 <sup>3</sup> Le montant des subventions est négocié entre la Confédération et les cantons.
 
-###### Art. 24a et 24b
+###### Art. 24aet 24b
 
 *Abrogés*
 
@@ -370,11 +372,11 @@ Les subventions globales sont versées par paiements échelonnés.
 
 ###### Art. 26 Compte rendu et contrôle
 
-<sup>1</sup> Le canton rend compte chaque année à l’Office fédéral de l’environnement de l’utilisation des subventions.
+<sup>1</sup> Le canton rend compte chaque année à l’OFEV de l’utilisation des subventions.
 
 <sup>2</sup>
 
-L’Office fédéral de l’environnement contrôle par sondages:
+L’OFEV contrôle par sondages:
 
 - a. l’exécution des diverses mesures en fonction des objectifs du programme;
 - b. l’utilisation des subventions versées.
@@ -383,16 +385,16 @@ L’Office fédéral de l’environnement contrôle par sondages:
 
 <sup>1</sup>
 
-L’Office fédéral de l’environnement retient tout ou partie des paiements échelonnés, pendant la durée du programme, si le canton:
+L’OFEV retient tout ou partie des paiements échelonnés, pendant la durée du programme, si le canton:
 
 - a. ne s’acquitte pas de son devoir de compte rendu (art. 26, al. 1);
 - b. entrave considérablement et par sa propre faute l’exécution de sa prestation.
 
-<sup>2</sup> Si, après la durée du programme, il s’avère que la prestation a été fournie de manière imparfaite, l’Office fédéral de l’environnement en exige l’exécution correcte par le canton; il lui fixe un délai raisonnable à cet effet.
+<sup>2</sup> Si, après la durée du programme, il s’avère que la prestation a été fournie de manière imparfaite, l’OFEV en exige l’exécution correcte par le canton; il lui fixe un délai raisonnable à cet effet.
 
-<sup>3</sup> Si des installations qui ont bénéficié d’indemnités sont affectées à un autre but, l’Office fédéral de l’environnement peut exiger du canton qu’il renonce à cette désaffectation ou l’annule, dans un délai raisonnable.
+<sup>3</sup> Si des installations qui ont bénéficié d’indemnités sont affectées à un autre but, l’OFEV peut exiger du canton qu’il renonce à cette désaffectation ou l’annule, dans un délai raisonnable.
 
-<sup>4</sup> Si le canton n’exécute pas correctement la prestation malgré l’injonction de l’office fédéral de l’environnement ou s’il renonce pas à la désaffectation ou ne l’annule pas, la restitution est régie par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions (LSu)[^22].
+<sup>4</sup> Si le canton n’exécute pas correctement la prestation malgré l’injonction de l’OFEV ou s’il renonce pas à la désaffectation ou ne l’annule pas, la restitution est régie par les art. 28 et 29 de la loi du 5 octobre 1990 sur les subventions (LSu)[^24].
 
 ###### Art. 28
 
@@ -404,9 +406,9 @@ Abrogé
 
 <sup>1</sup> Les nouvelles zones à bâtir destinées à des bâtiments comprenant des locaux à usage sensible au bruit, et les nouvelles zones non constructibles qui requièrent une protection accrue contre le bruit, ne peuvent être délimitées qu’en des secteurs où les immissions de bruit ne dépassent pas les valeurs de planification ou en des secteurs dans lesquels des mesures de planification, d’aménagement ou de construction permettent de respecter ces valeurs.
 
-<sup>2</sup> …[^23]
+<sup>2</sup> …[^25]
 
-###### Art. 30[^24] Equipement des zones à bâtir
+###### Art. 30[^26] Équipement des zones à bâtir
 
 Les zones à bâtir destinées à des bâtiments comprenant des locaux à usage sensible au bruit, qui ne sont pas encore équipées au moment de l’entrée en vigueur de la loi, ne pourront être équipées que dans la mesure où les valeurs de planification sont respectées ou peuvent l’être par un changement du mode d’affectation ou par des mesures de planification, d’aménagement ou de construction. L’autorité d’exécution peut accorder des exceptions pour de petites parties de zones à bâtir.
 
@@ -416,21 +418,21 @@ Les zones à bâtir destinées à des bâtiments comprenant des locaux à usage 
 
 Lorsque les valeurs limites d’immission sont dépassées, les nouvelles constructions ou les modifications notables de bâtiments comprenant des locaux à usage sensible au bruit, ne seront autorisées que si ces valeurs peuvent être respectées par:
 
-- a. la disposition des locaux à usage sensible au bruit sur le côté du bâtiment opposé au bruit; ou.
-- b. des mesures de construction ou d’aménagement susceptibles de protéger le bâtiment contre le bruit.[^25]
+- a. la disposition des locaux à usage sensible au bruit sur le côté du bâtiment opposé au bruit, ou
+- b. des mesures de construction ou d’aménagement susceptibles de protéger le bâtiment contre le bruit.[^27]
 
 <sup>2</sup> Si les mesures fixées à l’al. 1 ne permettent pas de respecter les valeurs limites d’immission, le permis de construire ne sera délivré qu’avec l’assentiment de l’autorité cantonale et pour autant que l’édification du bâtiment présente un intérêt prépondérant.
 
 <sup>3</sup> Le coût des mesures est à la charge des propriétaires du terrain.
 
-###### Art. 31a[^26] Dispositions spéciales concernant les aéroports où circulent de grands avions
+###### Art. 31a[^28] Dispositions spéciales concernant les aéroports où circulent de grands avions
 
 <sup>1</sup>
 
 Pour les aéroports où circulent de grands avions, les valeurs limites de planification et les valeurs limites d’immissions selon l’annexe 5, ch. 222, pour les heures de la nuit sont considérées comme respectées si:
 
 - a. aucune opération de vol n’est prévue entre 24 et 6 heures;
-- b. les locaux à usage sensible au bruit bénéficient d’une isolation acoustique contre le bruit, extérieur et intérieur, répondant au moins aux exigences accrues de la norme SIA 181 du 1<sup>er</sup> juin 2006 de la Société suisse des ingénieurs et des architectes[^27]; et que
+- b. les locaux à usage sensible au bruit bénéficient d’une isolation acoustique contre le bruit, extérieur et intérieur, répondant au moins aux exigences accrues de la norme SIA 181 du 1<sup>er</sup> juin 2006 de la Société suisse des ingénieurs et des architectes[^29], et que
 - c.
   les chambres à coucher:
   - 1. disposent d’une fenêtre qui se ferme automatiquement entre 22 et 24 heures et peut s’ouvrir automatiquement le reste du temps, et
@@ -438,19 +440,19 @@ Pour les aéroports où circulent de grands avions, les valeurs limites de plani
 
 <sup>2</sup> L’autorité chargée de la délimitation ou de l’équipement de zones à bâtir veille à ce que les exigences formulées à l’al. 1, let. b et c, soient contraignantes pour les propriétaires fonciers.
 
-<sup>3</sup> L’Office fédéral de l’environnement peut édicter des recommandations relatives à l’exécution de l’al. 1, let. c. Il y tient compte des normes techniques pertinentes.
+<sup>3</sup> L’OFEV peut édicter des recommandations relatives à l’exécution de l’al. 1, let. c. Il y tient compte des normes techniques pertinentes.
 
 # Chapitre 6 Isolation acoustique des nouveaux bâtiments
 
 ###### Art. 32 Exigences
 
-<sup>1</sup> Le maître de l’ouvrage d’un nouveau bâtiment doit s’assurer que l’isolation acoustique des éléments extérieurs et des éléments de séparation des locaux à usage sensible au bruit, ainsi que des escaliers et des équipements, satisfont aux règles reconnues de la construction. Sont notamment applicables, contre le bruit des aérodromes civils où circulent de grands avions, les exigences renforcées, et contre le bruit des autres installations stationnaires, les exigences minimales selon la norme SIA 181 de l’Association suisse des ingénieurs et architectes.[^28]
+<sup>1</sup> Le maître de l’ouvrage d’un nouveau bâtiment doit s’assurer que l’isolation acoustique des éléments extérieurs et des éléments de séparation des locaux à usage sensible au bruit, ainsi que des escaliers et des équipements, satisfont aux règles reconnues de la construction. Sont notamment applicables, contre le bruit des aérodromes civils où circulent de grands avions, les exigences renforcées, et contre le bruit des autres installations stationnaires, les exigences minimales selon la norme SIA 181 de l’Association suisse des ingénieurs et architectes.[^30]
 
 <sup>2</sup> Lorsque les valeurs limites d’immission sont dépassées et que les conditions fixées à l’art. 31, al. 2, pour l’attribution du permis de construire sont remplies, l’autorité d’exécution renforce dans une mesure appropriée les exigences posées en matière d’insonorisation des éléments extérieurs.
 
 <sup>3</sup> Les exigences s’appliquent également aux éléments extérieurs, aux éléments de séparation, aux escaliers et aux équipements qui sont transformés, remplacés ou montés à neuf. Sur requête, l’autorité d’exécution accorde des allégements lorsque le respect des exigences est disproportionné.
 
-###### Art. 33 Eléments extérieurs et éléments de séparation, équipements du bâtiment
+###### Art. 33 Éléments extérieurs et éléments de séparation, équipements du bâtiment
 
 <sup>1</sup> Les éléments extérieurs délimitent un local vers le dehors du bâtiment (p. ex. fenêtres, portes et murs extérieurs, toits).
 
@@ -474,11 +476,11 @@ Dans la demande de permis de construire, le maître de l’ouvrage doit indiquer
 
 Après l’achèvement des travaux de construction, l’autorité d’exécution contrôle, par pointages, si les mesures d’isolation acoustique satisfont aux exigences. En cas de doute, elle procède à un examen plus approfondi.
 
-# Chapitre 7 Détermination, évaluation et contrôle des immissions de bruit extérieur dues aux installations fixes[^29]
+# Chapitre 7 Détermination, évaluation et contrôle des immissions de bruit extérieur dues aux installations fixes[^31]
 
 ## Section 1 Détermination
 
-###### Art. 36[^30] Détermination obligatoire
+###### Art. 36[^32] Détermination obligatoire
 
 <sup>1</sup> L’autorité d’exécution détermine les immissions de bruit extérieur dues aux installations fixes ou ordonne leur détermination si elle a des raisons de supposer que les valeurs limites d’exposition en vigueur sont déjà ou vont être dépassées.
 
@@ -489,11 +491,11 @@ Elle tient compte des augmentations ou des diminutions des immissions de bruit a
 - a. la construction, la modification ou l’assainissement d’installations fixes, notamment si les projets concernés sont déjà autorisés ou mis à l’enquête publique au moment de la détermination;
 - b. la construction, la modification ou la démolition d’autres ouvrages, si les projets sont déjà mis à l’enquête publique au moment de la détermination.
 
-<sup>3</sup> …[^31]
+<sup>3</sup> …[^33]
 
-###### Art. 37[^32] Cadastres de bruit
+###### Art. 37[^34] Cadastres de bruit
 
-<sup>1</sup> Pour les routes, les installations ferroviaires, les aérodromes ainsi que les places d’armes, de tir et d’exercice militaires, l’autorité d’exécution consigne dans un cadastre (cadastre de bruit) les immissions de bruit déterminées selon l’art. 36.[^33]
+<sup>1</sup> Pour les routes, les installations ferroviaires, les aérodromes ainsi que les places d’armes, de tir et d’exercice militaires, l’autorité d’exécution consigne dans un cadastre (cadastre de bruit) les immissions de bruit déterminées selon l’art. 36.[^35]
 
 <sup>2</sup>
 
@@ -509,37 +511,37 @@ Les cadastres de bruit indiquent:
 
 <sup>3</sup> L’autorité d’exécution veille à ce que les cadastres soient contrôlés et rectifiés.
 
-<sup>4</sup> Elle remet les cadastres à l’Office fédéral de l’environnement à sa demande. L’office peut édicter des recommandations afin que les données soient saisies et présentées de manière comparable.
+<sup>4</sup> Elle remet les cadastres à l’OFEV à sa demande. L’office peut édicter des recommandations afin que les données soient saisies et présentées de manière comparable.
 
 <sup>5</sup> L’Office fédéral de l’aviation civile est responsable de la détermination des immissions de bruit provoquées par l’aéroport de Bâle-Mulhouse sur le territoire suisse.
 
 <sup>6</sup> Toute personne peut consulter les cadastres de bruit dans la mesure où ni le secret d’affaires et de fabrication ni d’autres intérêts prépondérants ne s’y opposent.
 
-###### Art. 37a[^34] Fixation des immissions de bruit et contrôle
+###### Art. 37a[^36] Fixation des immissions de bruit et contrôle
 
 <sup>1</sup> Dans sa décision concernant la construction, la modification ou l’assainissement d’une installation, l’autorité d’exécution consigne les immissions de bruit admissibles.
 
 <sup>2</sup> S’il est établi ou à craindre que les immissions de bruit dues à l’installation diffèrent notablement et durablement des immissions consignées dans la décision, l’autorité d’exécution prend les mesures nécessaires.
 
-<sup>3</sup> L’Office fédéral de l’environnement peut édicter des recommandations afin que les immissions de bruit consignées dans ces décisions soient saisies et présentées de manière comparable.
+<sup>3</sup> L’OFEV peut édicter des recommandations afin que les immissions de bruit consignées dans ces décisions soient saisies et présentées de manière comparable.
 
 ###### Art. 38 Méthodes de détermination
 
-<sup>1</sup> Les immissions de bruit sont déterminées sous forme de niveau d’évaluation Lr ou de niveau maximum Lmax sur la base de calculs ou de mesures.[^35]
+<sup>1</sup> Les immissions de bruit sont déterminées sous forme de niveau d’évaluation Lr ou de niveau maximum Lmax sur la base de calculs ou de mesures.[^37]
 
-<sup>2</sup> Les immissions de bruit des avions sont en principe déterminées par calcul. Les calculs doivent être effectués conformément à l’état admis de la technique. L’Office fédéral de l’environnement recommande des méthodes de calcul appropriées.[^36]
+<sup>2</sup> Les immissions de bruit des avions sont en principe déterminées par calcul. Les calculs doivent être effectués conformément à l’état admis de la technique. L’OFEV recommande des méthodes de calcul appropriées.[^38]
 
-<sup>3</sup> Les exigences en matière de modèles de calcul et d’appareils de mesure seront conformes à l’annexe 2.[^37]
+<sup>3</sup> Les exigences en matière de modèles de calcul et d’appareils de mesure seront conformes à l’annexe 2.[^39]
 
 ###### Art. 39 Lieu de la détermination
 
-<sup>1</sup> Pour les bâtiments, les immissions de bruit seront déterminées au milieu de la fenêtre ouverte des locaux à usage sensible au bruit. Les immissions de bruit des avions peuvent aussi être déterminées à proximité des bâtiments.[^38]
+<sup>1</sup> Pour les bâtiments, les immissions de bruit seront déterminées au milieu de la fenêtre ouverte des locaux à usage sensible au bruit. Les immissions de bruit des avions peuvent aussi être déterminées à proximité des bâtiments.[^40]
 
 <sup>2</sup> Sur le secteur non construit de zones qui requièrent une protection accrue contre le bruit, les immissions de bruit seront déterminées à 1,5 m du sol.
 
 <sup>3</sup> Dans les zones à bâtir non encore construites, les immissions de bruit seront déterminées là où, conformément au droit sur l’aménagement du territoire et des constructions, pourront être érigés des bâtiments comprenant des locaux à usage sensible au bruit.
 
-## Section 2 Evaluation
+## Section 2 Évaluation
 
 ###### Art. 40 Valeurs limites d’exposition
 
@@ -572,7 +574,7 @@ Elles sont également valables:
 
 <sup>1</sup>
 
-Dans les zones d’affectation selon les art. 14 et suivants de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^39], les degrés de sensibilité suivants sont à appliquer:
+Dans les zones d’affectation selon les art. 14 et suivants de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^41], les degrés de sensibilité suivants sont à appliquer:
 
 - a. le degré de sensibilité I dans les zones qui requièrent une protection accrue contre le bruit, notamment dans les zones de détente;
 - b. le degré de sensibilité II dans les zones où aucune entreprise gênante n’est autorisée, notamment dans les zones d’habitation ainsi que dans celles réservées à des constructions et installations publiques;
@@ -585,21 +587,21 @@ Dans les zones d’affectation selon les art. 14 et suivants de la loi fédéral
 
 <sup>1</sup> Les cantons veillent à ce que les degrés de sensibilité soient attribués aux zones d’affectation dans les règlements de construction ou les plans d’affectation communaux.
 
-<sup>2</sup> Les degrés de sensibilité seront attribués lors de la délimitation ou de la modification des zones d’affectation ou lors de la modification des règlements de construction.[^40]
+<sup>2</sup> Les degrés de sensibilité seront attribués lors de la délimitation ou de la modification des zones d’affectation ou lors de la modification des règlements de construction.[^42]
 
 <sup>3</sup> Avant l’attribution, les degrés de sensibilité seront déterminés cas par cas par les cantons au sens de l’art. 43.
 
-<sup>4</sup> …[^41]
+<sup>4</sup> …[^43]
 
 # Chapitre 8 Dispositions finales
 
 ## Section 1 Exécution
 
-###### Art. 45[^42] Compétences de la Confédération et des cantons[^43]
+###### Art. 45[^44] Compétences de la Confédération et des cantons[^45]
 
 <sup>1</sup> Les cantons exécutent la présente ordonnance, à moins que celle-ci ne confie l’exécution à la Confédération.
 
-<sup>2</sup> Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’Office fédéral de l’environnement et des cantons est régie par l’art. 41, al. 2 et 4, de la loi; les dispositions légales sur l’obligation de garder le secret sont réservées.
+<sup>2</sup> Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. La collaboration de l’OFEV et des cantons est régie par l’art. 41, al. 2 et 4, de la loi; les dispositions légales sur l’obligation de garder le secret sont réservées.
 
 <sup>3</sup>
 
@@ -607,11 +609,11 @@ Sont tenus de veiller à l’exécution des prescriptions sur la limitation des 
 
 - a.
   pour les installations ferroviaires:
-  - 1. le DETEC, dans la mesure où les prescriptions concernent des grands projets ferroviaires au sens de l’annexe à la loi fédérale du 20 décembre 1957 sur les chemins de fer[^44], et où elles doivent être mises en œuvre dans le cadre d’une procédure d’approbation des plans,
+  - 1. le DETEC, dans la mesure où les prescriptions concernent des grands projets ferroviaires au sens de l’annexe à la loi fédérale du 20 décembre 1957 sur les chemins de fer[^46], et où elles doivent être mises en œuvre dans le cadre d’une procédure d’approbation des plans,
   - 2. dans les autres cas, l’Office fédéral des transports;
 - b.
   pour les aérodromes civils:
-  - 1. le DETEC, dans la mesure où les prescriptions concernent des constructions ou des installations au sens de l’art. 37 de la loi fédérale du 21 décembre 1948 sur l’aviation[^45], où elles servent à exploiter un aéroport et où elles doivent être exécutées dans le cadre d’une procédure d’approbation des plans,
+  - 1. le DETEC, dans la mesure où les prescriptions concernent des constructions ou des installations au sens de l’art. 37 de la loi fédérale du 21 décembre 1948 sur l’aviation[^47], où elles servent à exploiter un aéroport et où elles doivent être exécutées dans le cadre d’une procédure d’approbation des plans,
   - 2. dans les autres cas, l’Office fédéral de l’aviation civile;
 - c.
   pour les routes nationales:
@@ -620,25 +622,25 @@ Sont tenus de veiller à l’exécution des prescriptions sur la limitation des 
 - d. pour les installations de la défense nationale: le Département fédéral de la défense, de la protection de la population et des sports;
 - e.
   pour les installations électriques:
-  - 1. l’Office fédéral de l’énergie, dans les cas où l’Inspection fédérale des installations à courant fort (ESTI) n’a pas réussi à régler les oppositions ou à supprimer les divergences entre autorités fédérales au sens de l’art. 16, al. 2, let. b, de la loi du 24 juin 1902 sur les installations électriques[^46],
+  - 1. l’Office fédéral de l’énergie, dans les cas où l’Inspection fédérale des installations à courant fort (ESTI) n’a pas réussi à régler les oppositions ou à supprimer les divergences entre autorités fédérales au sens de l’art. 16, al. 2, let. b, de la loi du 24 juin 1902 sur les installations électriques[^48],
   - 2. dans les autres cas, l’ESTI;
-- f. pour les installations à câbles au sens de l’art. 2 de la loi du 23 juin 2006 sur les installations à câbles[^47]: l’Office fédéral des transports.[^48]
+- f. pour les installations à câbles au sens de l’art. 2 de la loi du 23 juin 2006 sur les installations à câbles[^49]: l’Office fédéral des transports.[^50]
 
 <sup>4</sup> Lorsqu’une autorité fédérale est compétente pour ordonner la limitation des émissions et l’assainissement, et que les autorités cantonales prescrivent les mesures d’isolation acoustique, les deux autorités coordonnent leurs mesures.
 
-<sup>5</sup> Pour les routes nationales, le DETEC veille aussi à l’exécution des prescriptions relatives à l’isolation acoustique (art. 10 et 15). Il coordonne l’exécution de ces prescriptions avec les mesures d’isolation acoustique ordonnées par les cantons.[^49]
+<sup>5</sup> Pour les routes nationales, le DETEC veille aussi à l’exécution des prescriptions relatives à l’isolation acoustique (art. 10 et 15). Il coordonne l’exécution de ces prescriptions avec les mesures d’isolation acoustique ordonnées par les cantons.[^51]
 
-###### Art. 45a[^50] Vue d’ensemble nationale de l’exposition au bruit
+###### Art. 45a[^52] Vue d’ensemble nationale de l’exposition au bruit
 
-L’Office fédéral de l’environnement tient une vue d’ensemble nationale de l’exposition au bruit. Il publie une représentation géoréférencée de l’exposition au bruit, notamment pour les bruits routier, ferroviaire et aérien, ainsi que pour le bruit des places d’armes, de tir et d’exercice militaires. Il actualise cette représentation au moins tous les cinq ans.
+L’OFEV tient une vue d’ensemble nationale de l’exposition au bruit. Il publie une représentation géoréférencée de l’exposition au bruit, notamment pour les bruits routier, ferroviaire et aérien, ainsi que pour le bruit des places d’armes, de tir et d’exercice militaires. Il actualise cette représentation au moins tous les cinq ans.
 
-###### Art. 46[^51] Géoinformation
+###### Art. 46[^53] Géoinformation
 
-L’Office fédéral de l’environnement prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^52].
+L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^54].
 
 ## Section 2 Dispositions transitoires
 
-###### Art. 47[^53] Installations fixes et bâtiments
+###### Art. 47[^55] Installations fixes et bâtiments
 
 <sup>1</sup> Les installations fixes sont réputées nouvelles si, au moment de l’entrée en vigueur de la loi, la décision qui autorise le début des travaux n’est pas encore entrée en force.
 
@@ -648,11 +650,11 @@ L’Office fédéral de l’environnement prescrit les modèles de géodonnées 
 
 <sup>4</sup> Pour les bâtiments qui doivent être modifiés, les art. 31 et 32, al. 3, s’appliquent uniquement si, au moment de l’entrée en vigueur de la loi, le permis de construire n’est pas encore entré en force.
 
-###### Art. 48[^54]
+###### Art. 48[^56]
 
-###### Art. 48a[^55]
+###### Art. 48a[^57]
 
-###### Art. 49[^56]
+###### Art. 49[^58]
 
 ## Section 3 Entrée en vigueur
 
@@ -699,11 +701,11 @@ Annexe 2
 - c. les effets du sol sur la propagation du son;
 - d. les effets des constructions et des obstacles naturels sur la propagation du son (atténuation et réflexions dues aux obstacles).
 
-<sup>2</sup> L’Office fédéral de l’environnement recommande aux autorités d’exécution des méthodes de calcul appropriées et adaptées à l’état de la technique.
+<sup>2</sup> L’OFEV recommande aux autorités d’exécution des méthodes de calcul appropriées et adaptées à l’état de la technique.
 
 ## 2 Instruments de mesure
 
-L’ordonnance du 15 février 2006 sur les instruments de mesure[^57] et les dispositions d’exécution du Département fédéral de justice et police s’appliquent aux instruments de mesure des immissions de bruit.
+L’ordonnance du 15 février 2006 sur les instruments de mesure[^59] et les dispositions d’exécution du Département fédéral de justice et police s’appliquent aux instruments de mesure des immissions de bruit.
 
 Annexe 3
 
@@ -731,7 +733,7 @@ Les valeurs limites d’exposition selon le ch. 2 s’appliquent au bruit du tra
 
 <sup>1</sup> Le niveau d’évaluation Lr pour le bruit du trafic routier se calcule à partir des niveaux d’évaluation partiels du bruit des véhicules à moteur (Lr<sub>1</sub>) et du bruit des chemins de fer (Lr<sub>2</sub>):
 
-[Bild]
+Lr = 10 ⋅ log (10<sup>0,1</sup><sup>⋅</sup><sup>Lr</sup><sub>1</sub> + 10<sup>0,1</sup><sup>⋅</sup><sup>Lr</sup><sub>2</sub>)
 
 <sup>2</sup> Le niveau d’évaluation partiel Lr<sub>1</sub> est la somme du niveau moyen Leq,m, pondéré A, engendré par les véhicules à moteur, et de la correction de niveau K<sub>1</sub>:
 
@@ -822,7 +824,7 @@ Annexe 4
 
 <sup>1</sup> Le niveau d’évaluation Lr pour le bruit des chemins de fer se calcule à partir des niveaux d’évaluation partiels du bruit de la circulation des trains (Lr1) et du bruit des manoeuvres (Lr2):
 
-[Bild]
+Lr = 10 ⋅ log (10<sup>01,</sup> <sup>⋅</sup> <sup>Lr1</sup> + 10<sup>01,</sup> <sup>⋅</sup> <sup>Lr2</sup>)
 
 <sup>2</sup> Le niveau d’évaluation partiel Lr1 est la somme du niveau moyen Leq,f, pondéré A, engendré par la circulation des trains, et de la correction de niveau K1:
 
@@ -1108,7 +1110,7 @@ Annexe 7
 - f. fusils de chasse à grenaille;
 - g. autres armes à feu.
 
-<sup>3</sup> Les installations de tir civiles sont réputées publiques dès qu’elles accueillent des exercices de tir selon les art. 62 et 63 de la loi du 3 février 1995 sur l’armée et l’administration militaire[^58].
+<sup>3</sup> Les installations de tir civiles sont réputées publiques dès qu’elles accueillent des exercices de tir selon les art. 62 et 63 de la loi du 3 février 1995 sur l’armée et l’administration militaire[^60].
 
 ## 2 Valeurs limites d’exposition
 
@@ -1120,7 +1122,7 @@ Annexe 7
 | III | 60 | 65 | 75 |
 | IV | 65 | 70 | 80 |
 
-Aucune valeur d’alarme n’est valable pour le bruit des installations publiques selon le ch. 1, al. 3[^59], où les catégories d’armes a ou b affichent une correction de niveau Ki < –15. Pour ces installations, des mesures d’isolation acoustique au sens de l’art. 15 ne sont pas nécessaires. La correction de niveau Ki est calculée selon le ch. 321.
+Aucune valeur d’alarme n’est valable pour le bruit des installations publiques selon le ch. 1, al. 3[^61], où les catégories d’armes a ou b affichent une correction de niveau Ki < –15. Pour ces installations, des mesures d’isolation acoustique au sens de l’art. 15 ne sont pas nécessaires. La correction de niveau Ki est calculée selon le ch. 321.
 
 ## 3 Détermination du niveau d’évaluation
 
@@ -1289,14 +1291,14 @@ Annexe 9
 
 Le niveau d’évaluation Lr pour le bruit de tir des places d’armes, de tir et d’exercice militaires se calcule à partir des niveaux de bruit de l’événement acoustique L<sub>AE1</sub> et L<sub>AE2</sub> ainsi que des corrections de niveau K1 et K2, comme suit:
 
-[Bild]
+L<sub>r</sub> =10 **<sup>.</sup>**log(10<sup>0.</sup> <sup>1</sup><sup>.</sup><sup>L</sup> <sup>AE1</sup> +10<sup>0.</sup> <sup>1</sup><sup>.</sup><sup>(L</sup> <sup>AE2</sup> <sup>+K1)</sup> ) – 10 **<sup>.</sup>**log(T) + K2
 
 Définitions:
 
 - L<sub>r</sub> niveau d’évaluation pour le bruit de tir des places d’armes, de tir et d’exercice militaires;
 - T temps d’évaluation en secondes = 52 semaines · 5 jours · 12 heures · 60 minutes · 60 secondes;
 - L<sub>AE1</sub> niveau de bruit de l’événement acoustique de tous les événements de tir intervenus pendant une année, durant les périodes du lundi au vendredi, entre 7 heures et 19 heures;
-- L<sub>AE2</sub> niveau de bruit de l’événement acoustique de tous les événements de tir intervenus pendant une année, en dehors des périodes du lundi au vendredi, entre 7 heures et 19 heures;[^60]
+- L<sub>AE2</sub> niveau de bruit de l’événement acoustique de tous les événements de tir intervenus pendant une année, en dehors des périodes du lundi au vendredi, entre 7 heures et 19 heures;[^62]
 - K1 5
 - K2 15
 
@@ -1310,59 +1312,61 @@ Définitions:
 [^2]: Abrogé par le ch. I de l’O du 12 avr. 2000, avec effet au 1er mai 2000 (RO 2000 1388).
 [^3]: Nouvelle teneur selon le ch. I de l’O du 23 août 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 3693).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
-[^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: Nouvelle teneur selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 582).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 16 juin 1997, en vigueur depuis le 1er août 1997 (RO 1997 1588).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 16 juin 1997, en vigueur depuis le 1er août 1997 (RO 1997 1588).
-[^9]: RS 725.116.2
-[^10]: Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
-[^11]: RS 742.144
-[^12]: Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
-[^13]: RO 2006 3693
-[^14]: Introduit par le ch. I de l’O du 23 août 2006 (RO 2006 3693). Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
-[^15]: Abrogé par le ch. I de l’O du 1er sept. 2004, avec effet au 1er oct. 2004 (RO 2004 4167).
-[^16]: Nouvelle teneur selon le ch. I 14 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^7]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 582).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 16 juin 1997, en vigueur depuis le 1er août 1997 (RO 1997 1588).
+[^10]: RS 725.116.2
+[^11]: Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
+[^12]: RS 742.144
+[^13]: Introduit par le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
+[^14]: RO 2006 3693
+[^15]: Introduit par le ch. I de l’O du 23 août 2006 (RO 2006 3693). Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
+[^16]: Abrogé par le ch. I de l’O du 1er sept. 2004, avec effet au 1er oct. 2004 (RO 2004 4167).
 [^17]: Nouvelle teneur selon le ch. I 14 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2018, en vigueur depuis le 1er avr. 2018 (RO 2018 965).
-[^19]: RS 725.116.2
-[^20]: Introduit par le ch. I de l’O du 21 fév. 2018 (RO 2018 965). Abrogé par le ch.I de l’O du 12 mai 2021, avec effet au 1er juillet 2021 (RO 2021 293).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2018, en vigueur depuis le 1er avr. 2018 (RO 2018 965).
-[^22]: RS 616.1
-[^23]: Abrogé par le ch. I de l’O du 16 juin 1997, avec effet au 1er août 1997 (RO 1997 1588).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 16 juin 1997, en vigueur depuis le 1er août 1997 (RO 1997 1588).
-[^26]: Introduit par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er fév. 2015 (RO 2014 4501).
-[^27]: Cette norme peut être consultée gratuitement auprès de la Société suisse des ingénieurs et des architectes (SIA), Selnaustrasse 16, 8027 Zurich, ou être téléchargée contre paiement sur le site Internet www.sia.ch
-[^28]: Nouvelle teneur de la phrase selon le ch. I de l’O du 12 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1388).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
-[^31]: Abrogé par l’art. 15 de l’O du 4 déc. 2015 sur la réduction du bruit émis par les chemins de fer, avec effet au 1er janv. 2016 (RO 2015 5691).
+[^18]: Nouvelle expression selon le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 582). Il a été tenu compte de cette mod. dans tout le texte.
+[^19]: Nouvelle teneur selon le ch. I 14 de l’O du 7 nov. 2007 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2018, en vigueur depuis le 1er avr. 2018 (RO 2018 965).
+[^21]: RS 725.116.2
+[^22]: Introduit par le ch. I de l’O du 21 fév. 2018 (RO 2018 965). Abrogé par le ch. I de l’O du 12 mai 2021, avec effet au 1er juil. 2021 (RO 2021 293).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 21 fév. 2018, en vigueur depuis le 1er avr. 2018 (RO 2018 965).
+[^24]: RS 616.1
+[^25]: Abrogé par le ch. I de l’O du 16 juin 1997, avec effet au 1er août 1997 (RO 1997 1588).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 16 juin 1997, en vigueur depuis le 1er août 1997 (RO 1997 1588).
+[^28]: Introduit par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er fév. 2015 (RO 2014 4501).
+[^29]: Cette norme peut être consultée gratuitement auprès de la Société suisse des ingénieurs et des architectes (SIA), Selnaustrasse 16, 8027 Zurich, ou être téléchargée contre paiement sur le site Internet www.sia.ch
+[^30]: Nouvelle teneur de la phrase selon le ch. I de l’O du 12 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1388).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
-[^34]: Introduit par le ch. I de l’O du 12 avr. 2000 (RO 2000 1388). Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
-[^36]: Introduit par le ch. I de l’O du 12 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1388).
-[^37]: Anciennement al. 2.
-[^38]: Erratum du 7 mai 2019 (RO 2019 1337).
-[^39]: RS 700
-[^40]: Nouvelle teneur selon le ch. IV 31 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
-[^41]: Abrogé par le ch. I de l’O du 27 juin 1995, avec effet au 1er août 1995 (RO 1995 3694).
-[^42]: Nouvelle teneur selon le ch. II 14 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
-[^43]: Introduit par l’annexe 2 ch. 9 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
-[^44]: RS 742.101
-[^45]: RS 748.0
-[^46]: RS 734.0
-[^47]: RS 743.01
-[^48]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
-[^49]: Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
-[^50]: Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
-[^51]: Nouvelle teneur selon l’annexe 2 ch. 9 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
-[^52]: RS 510.620
-[^53]: Nouvelle teneur selon le ch. I de l’O du 23 août 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 3693).
-[^54]: Abrogé par le ch. I de l’O du 30 juin 2010, avec effet au 1er août 2010 (RO 2010 3223).
-[^55]: Introduit par le ch. I de l’O du 1er sept. 2004 (RO 2004 4167). Abrogé par le ch. I de l’O du 21 fév. 2018, avec effet au 1er avr. 2018 (RO 2018 965).
-[^56]: Abrogé par le ch. IV 31 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^57]: RS 941.210
-[^58]: RS 510.10
-[^59]: Le renvoi a été adapté au 1er août 2010 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^60]: RO 2012 7507
+[^33]: Abrogé par l’art. 15 de l’O du 4 déc. 2015 sur la réduction du bruit émis par les chemins de fer, avec effet au 1er janv. 2016 (RO 2015 5691).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
+[^36]: Introduit par le ch. I de l’O du 12 avr. 2000 (RO 2000 1388). Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 1er sept. 2004, en vigueur depuis le 1er oct. 2004 (RO 2004 4167).
+[^38]: Introduit par le ch. I de l’O du 12 avr. 2000, en vigueur depuis le 1er mai 2000 (RO 2000 1388).
+[^39]: Anciennement al. 2.
+[^40]: Erratum du 7 mai 2019 (RO 2019 1337).
+[^41]: RS 700
+[^42]: Nouvelle teneur selon le ch. IV 31 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er janv. 2008 (RO 2007 4477).
+[^43]: Abrogé par le ch. I de l’O du 27 juin 1995, avec effet au 1er août 1995 (RO 1995 3694).
+[^44]: Nouvelle teneur selon le ch. II 14 de l’O du 2 fév. 2000 relative à la LF sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars 2000 (RO 2000 703).
+[^45]: Introduit par l’annexe 2 ch. 9 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+[^46]: RS 742.101
+[^47]: RS 748.0
+[^48]: RS 734.0
+[^49]: RS 743.01
+[^50]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
+[^51]: Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
+[^52]: Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3223).
+[^53]: Nouvelle teneur selon l’annexe 2 ch. 9 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juil. 2008 (RO 2008 2809).
+[^54]: RS 510.620
+[^55]: Nouvelle teneur selon le ch. I de l’O du 23 août 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 3693).
+[^56]: Abrogé par le ch. I de l’O du 30 juin 2010, avec effet au 1er août 2010 (RO 2010 3223).
+[^57]: Introduit par le ch. I de l’O du 1er sept. 2004 (RO 2004 4167). Abrogé par le ch. I de l’O du 21 fév. 2018, avec effet au 1er avr. 2018 (RO 2018 965).
+[^58]: Abrogé par le ch. IV 31 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^59]: RS 941.210
+[^60]: RS 510.10
+[^61]: Le renvoi a été adapté au 1er août 2010 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^62]: RO 2012 7507
