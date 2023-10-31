@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400.11"
 title: "Verordnung zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/231872/de"
+version: "2023-11-01"
+source: "https://www.lexfind.ch/tolv/232671/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2497"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Raumplanungs- und Baugesetz (RBV)
-Vom 27. Oktober 1998 (Stand 1. September 2023)
+Vom 27. Oktober 1998 (Stand 1. November 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Kantonsverfassung1),
 beschliesst:
@@ -1726,9 +1726,8 @@ von der Einhaltung aller übrigen Bauvorschriften.
 1
 Solaranlagen und Wärmepumpen gemäss § 94 Abs. 1 Bst. e und j unterstehen einer vorgängigen Meldepflicht bei der zuständigen Baubewilligungsbehörde gemäss § 118 Abs. 1 und 3 RBG. Im Rahmen der Meldepflicht ist bei Wärmepumpen zudem ein Lärmschutznachweis zu erbringen. *
 2
-Die Meldung hat mindestens 30 Tage vor Baubeginn schriftlich an die zuständige Baubewilligungsbehörde zu erfolgen mittels Meldung im Internet unter
-www.bauinspektorat.bl.ch oder mit den Formularen «Meldung Solaranlagen»
-bzw. «Meldung Wärmepumpen», welche bei der Baubewilligungsbehörde bezogen oder vom Internet heruntergeladen werden können. *
+Die Meldung hat mindestens 30 Tage vor Baubeginn mittels Online-Formular
+im Internet unter www.bauinspektorat.bl.ch an die zuständige Baubewilligungsbehörde zu erfolgen. *
 § 94b * Rückbauten, die keiner Bewilligung bedürfen
 1
 Keiner Rückbaubewilligung bedürfen:
@@ -1760,7 +1759,11 @@ Auf Verlangen einer Partei wird zu einer mündlichen Verhandlung geladen.
 4
 Bei der Beschlussfassung muss die Kommission vollzählig sein. Dringende
 Fälle können auf dem Zirkulationsweg entschieden werden.
-
+§ 96
+Augenscheine
+1
+Zur Ermittlung des Sachverhalts können die präsidierende Person und das
+Aktuariat oder das Aktuariat allein Augenscheine durchführen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -1769,14 +1772,10 @@ GS 33.0340
 
 400.11
 
-§ 96
-Augenscheine
-1
-Zur Ermittlung des Sachverhalts können die präsidierende Person und das
-Aktuariat oder das Aktuariat allein Augenscheine durchführen.
-2
 Wird unmittelbar danach eine mündliche Parteiverhandlung durchgeführt, hat
 die Kommission am Augenschein vollzählig anwesend zu sein.
+2
+
 § 97
 Zuständigkeiten
 1
@@ -1810,7 +1809,9 @@ Zur anrechenbaren Grundstücksfläche (aGSF) gehören die in der entsprechenden 
 der Erteilung der Baubewilligung.
 2
 Parzellenteile, die mit anderen Zonen (beispielsweise Uferschutzzonen) überlagert sind, können ganz oder teilweise in die Nutzungsberechnung einbezogen werden, sofern die Zonenvorschriften dies vorsehen.
-
+3
+Der Gemeinderat kann den Einbezug von für Strassen und Anlagen abgetretenem Land bei der Nutzungsberechnung gestatten, sofern dies bei der
+Landentschädigung berücksichtigt wurde und die Zonenvorschriften dies vorsehen.
 29) Die Nummerierung der Bestimmungen im vorliegenden Abschnitt 7 (Bestimmungen IVHB) entspricht der Nummerierung
 derjenigen Bestimmungen, an deren Stelle sie nach Umsetzung der IVHB treten (siehe jeweilige Paragrafen und Absät ze: nicht erwähnte Absätze eines angeführten Paragrafen bleiben bestehen). Allfällige Titel und Untertitel werden jeweils
 VOR den nachfolgenden Paragrafen eingefügt werden. Gemäss § 1a RBV gelten die Regelungen unter Abschnitt 7 für
@@ -1823,10 +1824,6 @@ GS 33.0340
 36
 
 400.11
-
-Der Gemeinderat kann den Einbezug von für Strassen und Anlagen abgetretenem Land bei der Nutzungsberechnung gestatten, sofern dies bei der
-Landentschädigung berücksichtigt wurde und die Zonenvorschriften dies vorsehen.
-3
 
 § 47 IVHB *
 Berechnung der Überbauungsziffer
@@ -3486,6 +3483,16 @@ eingefügt
 
 GS 2023.047
 
+31.10.2023
+
+01.11.2023
+
+§ 94a Abs. 2
+
+geändert
+
+GS 2023.071
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -4539,6 +4546,16 @@ geändert
 
 GS 2022.054
 
+§ 94a Abs. 2
+
+31.10.2023
+
+01.11.2023
+
+geändert
+
+GS 2023.071
+
 § 94b
 
 20.06.2023
@@ -4729,16 +4746,6 @@ eingefügt
 
 GS 2014.106
 
-§ 53a IVHB
-
-02.12.2014
-
-01.01.2015
-
-eingefügt
-
-GS 2014.106
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -4755,6 +4762,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 53a IVHB
+
+02.12.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.106
 
 § 53b IVHB
 
