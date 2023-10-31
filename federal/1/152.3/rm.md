@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Lescha federala dals 17 da december 2004 davart il princip da la transparenza da l'administraziun (Lescha da transparenza, LTrans)"
 short: "LTrans"
 lang: "rm"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-2006-355-20230901-rm-xml-3.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20231101/rm/xml/fedlex-data-admin-ch-eli-cc-2006-355-20231101-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart il princip da la transparenza da l’administraziun
 
 (Lescha da transparenza, LTrans)
 
-dals 17 da december 2004 (versiun dal 1. da settember 2023)
+dals 17 da december 2004 (versiun dal 1. da november 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -180,52 +180,46 @@ Il Cussegl federal regla ils detagls da la procedura:
 
 <sup>1</sup>
 
-Mintga persuna po far ina dumonda da mediaziun:
+Mintga persuna po far ina dumonda da mediaziun:[^13]
 
 - a. sche l’access a documents uffizials vegn limità, suspendì u refusà ad ella;
 - b. sche l’autoritad n’ha betg prendì posiziun davart sia dumonda entaifer il termin; u
 - c. sche l’autoritad vul conceder l’access cunter sia voluntad, suenter ch’ella è vegnida tadlada tenor l’artitgel 11.
 
-<sup>2</sup> La dumonda da mediaziun sto vegnir fatga en scrit a l’Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT) entaifer 20 dis suenter avair retschavì la posiziun da l’autoritad u suenter la scadenza dal termin che stat a disposiziun a l’autoritad per prender posiziun.[^13]
+<sup>2</sup> La dumonda da mediaziun sto vegnir fatga en scrit a l’Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT) entaifer 20 dis suenter avair retschavì la posiziun da l’autoritad u suenter la scadenza dal termin che stat a disposiziun a l’autoritad per prender posiziun.[^14]
 
 <sup>3</sup> Sch’ina mediaziun reussescha, è la procedura liquidada.
 
 ###### Art. 14 Recumandaziun
 
-Sche la mediaziun na reussescha betg, consegna il IFPDT[^14], entaifer 30 dis suenter avair retschavì la dumonda da mediaziun, ina decleraziun en scrit a las persunas participadas.
+Sche la mediaziun na reussescha betg, consegna il IFPDT[^15], entaifer 30 dis suenter avair retschavì la dumonda da mediaziun, ina decleraziun en scrit a las persunas participadas.
 
 ###### Art. 15 Disposiziun
 
-<sup>1</sup> Il petent u la persuna consultada po pretender, entaifer 10 dis suenter avair retschavì la recumandaziun, ch’i vegnia decretada ina disposiziun tenor l’artitgel 5 da la Lescha federala dals 20 da december 1968[^15] davart la procedura administrativa.
+<sup>1</sup> Il petent u la persuna consultada po pretender, entaifer 10 dis suenter avair retschavì la recumandaziun, ch’i vegnia decretada ina disposiziun tenor l’artitgel 5 da la Lescha federala dals 20 da december 1968[^16] davart la procedura administrativa.
 
 <sup>2</sup>
 
 Dal rest decretescha l’autoritad ina disposiziun, sch’ella vul – cuntrari a la recumandaziun:
 
 - a. limitar, suspender u refusar il dretg d’access ad in document uffizial;
-- b.[^16] conceder l’access ad in document uffizial che pudess violar la sfera privata da terzas persunas, en cas ch’el vegn rendì accessibel.
+- b.[^17] conceder l’access ad in document uffizial che pudess violar la sfera privata da terzas persunas, en cas ch’el vegn rendì accessibel.
 
 <sup>3</sup> La disposiziun sto vegnir decretada entaifer 20 dis suenter avair retschavì la recumandaziun u la dumonda da decisiun tenor l’alinea 1.
 
-###### Art. 16[^17] Recurs
+###### Art. 16[^18] Recurs
 
 <sup>1</sup> La procedura da recurs sa drizza tenor las disposiziuns generalas davart l’organisaziun giudiziala.
 
 <sup>2</sup> Las autoritads da recurs han er access a documents uffizials ch’èn suttamess a l’obligaziun da tegnair secret.
 
-###### Art. 17 Taxas
+###### Art. 17 Access gratuit a documents uffizials[^19]
 
-<sup>1</sup> L’access als documents uffizials è per regla suttamess al pajament d’ina taxa.[^18]
+<sup>1</sup> En proceduras per l’access a documents uffizials na vegnan incassadas naginas taxas.[^20]
 
-<sup>2</sup>
+<sup>2</sup> Excepziunalmain pon vegnir incassadas taxas, sche l’elavuraziun d’ina dumonda d’access chaschuna spezialmain blera lavur per l’autoritad. Il Cussegl federal regla ils detagls e fixescha la tariffa da taxas per la lavur impundida. L’autoritad infurmescha ordavant il petent davart l’intenziun d’incassar ina taxa sco er davart l’autezza da questa taxa.[^21]
 
-I na vegnan betg incassadas taxas per:
-
-- a. il tractament d’ina dumonda che pretenda pauca lavur;
-- b. proceduras da mediaziun (art. 13); e
-- c. proceduras da decisiun (art. 15).
-
-<sup>3</sup> Il Cussegl federal fixescha ils detagls e la tariffa da taxas tenor ils custs effectivs. Resalvadas restan las regulaziuns da taxas divergentas sin fundament da legislaziuns spezialas.
+<sup>3</sup> En proceduras da mediaziun (art. 13) ed en proceduras per decretar ina disposiziun (art. 15) na vegnan mai incassadas taxas.[^22]
 
 <sup>4</sup> Per consegnar rapports, broschuras u auters stampats e purtaders d’infurmaziuns po en mintga cas vegnir incassada ina taxa.
 
@@ -233,11 +227,11 @@ I na vegnan betg incassadas taxas per:
 
 ###### Art. 18 Incumbensas e cumpetenzas
 
-Tenor questa lescha ha il IFPDT en spezial las suandantas incumbensas e cumpetenzas:[^19]
+Tenor questa lescha ha il IFPDT en spezial las suandantas incumbensas e cumpetenzas:[^23]
 
-- a.[^20] el maina la procedura da mediaziun (art. 13) e fa ina recumandaziun, sch’ina mediaziun na reussescha betg (art. 14);
-- b.[^21] el infurmescha – d’uffizi u sin dumonda da persunas privatas e d’autoritads – davart las modalitads da l’access a documents uffizials;
-- c.[^22] el po s’exprimer davart ils sbozs da decrets e davart las mesiras da la Confederaziun che concernan considerablamain il princip da transparenza.
+- a.[^24] el maina la procedura da mediaziun (art. 13) e fa ina recumandaziun, sch’ina mediaziun na reussescha betg (art. 14);
+- b.[^25] el infurmescha – d’uffizi u sin dumonda da persunas privatas e d’autoritads – davart las modalitads da l’access a documents uffizials;
+- c.[^26] el po s’exprimer davart ils sbozs da decrets e davart las mesiras da la Confederaziun che concernan considerablamain il princip da transparenza.
 
 ###### Art. 19 Evaluaziun
 
@@ -251,7 +245,7 @@ Tenor questa lescha ha il IFPDT en spezial las suandantas incumbensas e cumpeten
 
 <sup>1</sup> En il rom da la procedura da mediaziun ha il IFPDT er access a documents uffizials ch’èn suttamess a l’obligaziun da tegnair secret.
 
-<sup>2</sup> Il IFPDT è suttamess al secret d’uffizi en la medema dimensiun sco las autoritads che concedan access a documents uffizials u che dattan infurmaziuns ad el.[^23]
+<sup>2</sup> Il IFPDT è suttamess al secret d’uffizi en la medema dimensiun sco las autoritads che concedan access a documents uffizials u che dattan infurmaziuns ad el.[^27]
 
 # 5. secziun Disposiziuns finalas
 
@@ -271,13 +265,17 @@ La midada dal dretg vertent vegn reglada en l’agiunta.
 
 Questa lescha vegn applitgada per ils documents uffizials ch’èn vegnids fatgs u retschavids d’ina autoritad suenter ch’ella è entrada en vigur.
 
+###### Art. 23a[^28] Disposiziun transitorica da la midada dals 30 da settember 2022
+
+Per dumondas ch’èn pendentas il mument da l’entrada en vigur da la midada dals 30 da settember 2022 vegn applitgà il dretg vertent.
+
 ###### Art. 24 Referendum ed entrada en vigur
 
 <sup>1</sup> Questa lescha è suttamessa al referendum facultativ.
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da fanadur 2006[^24]
+Data da l’entrada en vigur: 1. da fanadur 2006[^29]
 
 Agiunta
 
@@ -287,7 +285,7 @@ Agiunta
 
 Las leschas qua sutvart vegnan midadas sco suonda:
 
-…[^25]
+…[^30]
 
 [^1]: SR 101
 [^2]: BBl 2003 1963
@@ -301,16 +299,21 @@ Las leschas qua sutvart vegnan midadas sco suonda:
 [^10]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
 [^11]: Versiun da la segunda frasa tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
 [^12]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^13]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^14]: Expressiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941). Questa midada è vegnida resguardada en l’entir decret.
-[^15]: SR 172.021
-[^16]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^17]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^18]: Correctura dals 19 d’avust 2014 (AS 2014 2599). Pertutga mo il text talian.
-[^19]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^20]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^21]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^22]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^13]: La rectificaziun dals 30 da sett. 2022, publitgada ils 25 da sett. 2023, concerna mo il text talian (AS 2023 538).
+[^14]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^15]: Expressiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941). Questa midada è vegnida resguardada en l’entir decret.
+[^16]: SR 172.021
+[^17]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^18]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^19]: Versiun tenor la cifra I da la LF dals 30 da sett. 2022, en vigur dapi il 1. da nov. 2023 (AS 2023 584; BBl 2020 8337, 9369).
+[^20]: Versiun tenor la cifra I da la LF dals 30 da sett. 2022, en vigur dapi il 1. da nov. 2023 (AS 2023 584; BBl 2020 8337, 9369).
+[^21]: Versiun tenor la cifra I da la LF dals 30 da sett. 2022, en vigur dapi il 1. da nov. 2023 (AS 2023 584; BBl 2020 8337, 9369).
+[^22]: Versiun tenor la cifra I da la LF dals 30 da sett. 2022, en vigur dapi il 1. da nov. 2023 (AS 2023 584; BBl 2020 8337, 9369).
 [^23]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^24]: COCF dals 24 da matg 2006.
-[^25]: Las midadas pon vegnir consultadas en la AS 2006 2319.
+[^24]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^25]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^26]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^27]: Versiun tenor la cifra II 10 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^28]: Integrà tras la cifra I da la LF dals 30 da sett. 2022, en vigur dapi il 1. da nov. 2023 (AS 2023 584; BBl 2020 8337, 9369).
+[^29]: COCF dals 24 da matg 2006.
+[^30]: Las midadas pon vegnir consultadas en la AS 2006 2319.

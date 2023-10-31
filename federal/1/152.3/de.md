@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 title: "Bundesgesetz vom 17. Dezember 2004 über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsgesetz, BGÖ)"
 short: "BGÖ"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2006-355-20230901-de-xml-7.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2006-355-20231101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über das Öffentlichkeitsprinzip der Verwaltung
 
 (Öffentlichkeitsgesetz, BGÖ)
 
-vom 17. Dezember 2004 (Stand am 1. September 2023)
+vom 17. Dezember 2004 (Stand am 1. November 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -178,52 +178,46 @@ Der Bundesrat regelt die Einzelheiten des Verfahrens:
 
 <sup>1</sup>
 
-Einen Schlichtungsantrag stellen kann eine Person:
+Einen Schlichtungsantrag stellen kann eine Person:[^13]
 
 - a. deren Zugang zu amtlichen Dokumenten eingeschränkt, aufgeschoben oder verweigert wird;
 - b. zu deren Gesuch die Behörde nicht fristgerecht Stellung genommen hat; oder
 - c. die nach Artikel 11 angehört worden ist, wenn die Behörde gegen ihren Willen den Zugang gewähren will.
 
-<sup>2</sup> Der Schlichtungsantrag ist dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) innert 20 Tagen nach Empfang der Stellungnahme oder nach Ablauf der der Behörde für die Stellungnahme zur Verfügung stehenden Frist schriftlich zu stellen.[^13]
+<sup>2</sup> Der Schlichtungsantrag ist dem Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) innert 20 Tagen nach Empfang der Stellungnahme oder nach Ablauf der der Behörde für die Stellungnahme zur Verfügung stehenden Frist schriftlich zu stellen.[^14]
 
 <sup>3</sup> Kommt eine Schlichtung zustande, so gilt das Verfahren als erledigt.
 
 ###### Art. 14 Empfehlung
 
-Kommt keine Schlichtung zustande, so gibt der EDÖB[^14] innert 30 Tagen nach Empfang des Schlichtungsantrages den am Schlichtungsverfahren Beteiligten eine schriftliche Empfehlung ab.
+Kommt keine Schlichtung zustande, so gibt der EDÖB[^15] innert 30 Tagen nach Empfang des Schlichtungsantrages den am Schlichtungsverfahren Beteiligten eine schriftliche Empfehlung ab.
 
 ###### Art. 15 Verfügung
 
-<sup>1</sup> Der Gesuchsteller, die Gesuchstellerin oder die angehörte Person kann innerhalb von zehn Tagen nach Erhalt der Empfehlung den Erlass einer Verfügung nach Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^15] verlangen.
+<sup>1</sup> Der Gesuchsteller, die Gesuchstellerin oder die angehörte Person kann innerhalb von zehn Tagen nach Erhalt der Empfehlung den Erlass einer Verfügung nach Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^16] verlangen.
 
 <sup>2</sup>
 
 Im Übrigen erlässt die Behörde eine Verfügung, wenn sie in Abweichung von der Empfehlung:
 
 - a. das Recht auf Zugang zu einem amtlichen Dokument einschränken, aufschieben oder verweigern will;
-- b.[^16] den Zugang zu einem amtlichen Dokument gewähren will, durch dessen Zugänglichmachung die Privatsphäre Dritter beeinträchtigt werden kann.
+- b.[^17] den Zugang zu einem amtlichen Dokument gewähren will, durch dessen Zugänglichmachung die Privatsphäre Dritter beeinträchtigt werden kann.
 
 <sup>3</sup> Die Verfügung ist innert 20 Tagen nach Empfang der Empfehlung oder nach Eingang des Gesuches nach Absatz 1 zu erlassen.
 
-###### Art. 16[^17] Beschwerde
+###### Art. 16[^18] Beschwerde
 
 <sup>1</sup> Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
 <sup>2</sup> Die Beschwerdeinstanzen haben auch Zugang zu amtlichen Dokumenten, die der Geheimhaltung unterliegen.
 
-###### Art. 17 Gebühren
+###### Art. 17 Kostenloser Zugang zu amtlichen Dokumenten[^19]
 
-<sup>1</sup> Für den Zugang zu amtlichen Dokumenten wird in der Regel eine Gebühr erhoben.[^18]
+<sup>1</sup> In Verfahren für den Zugang zu amtlichen Dokumenten werden keine Gebühren erhoben.[^20]
 
-<sup>2</sup>
+<sup>2</sup> Ausnahmsweise können Gebühren erhoben werden, wenn ein Zugangsgesuch eine besonders aufwändige Bearbeitung durch die Behörde erfordert. Der Bundesrat legt die Einzelheiten und den Gebührentarif nach Aufwand fest. Der Gesuchsteller oder die Gesuchstellerin wird vorgängig über die Absicht der Behörde, eine Gebühr zu erheben, sowie über die Höhe dieser Gebühr informiert.[^21]
 
-Keine Gebühren werden erhoben:
-
-- a. wenn die Bearbeitung eines Gesuches einen geringen Aufwand erfordert;
-- b. für Schlichtungsverfahren (Art. 13); und
-- c. für Verfahren auf Erlass einer Verfügung (Art. 15).
-
-<sup>3</sup> Der Bundesrat legt die Einzelheiten und den Gebührentarif nach Aufwand fest. Abweichende Gebührenregelungen durch die Spezialgesetzgebung bleiben vorbehalten.
+<sup>3</sup> In Schlichtungsverfahren (Art. 13) und Verfahren auf Erlass einer Verfügung (Art. 15) werden in keinem Fall Gebühren erhoben.[^22]
 
 <sup>4</sup> Für die Abgabe von Berichten, Broschüren oder anderen Drucksachen und Informationsträgern kann in jedem Fall eine Gebühr erhoben werden.
 
@@ -231,11 +225,11 @@ Keine Gebühren werden erhoben:
 
 ###### Art. 18 Aufgaben und Kompetenzen
 
-Der EDÖB hat nach dem vorliegenden Gesetz insbesondere folgende Aufgaben und Kompetenzen:[^19]
+Der EDÖB hat nach dem vorliegenden Gesetz insbesondere folgende Aufgaben und Kompetenzen:[^23]
 
-- a.[^20] Er leitet das Schlichtungsverfahren (Art. 13) und gibt, für den Fall, dass es zu keiner Schlichtung kommt, eine Empfehlung ab (Art. 14).
-- b.[^21] Er informiert von Amtes wegen oder auf Anfrage Private und Behörden über die Modalitäten des Zugangs zu amtlichen Dokumenten.
-- c.[^22] Er kann sich zu Erlassentwürfen und Massnahmen des Bundes, welche das Öffentlichkeitsprinzip wesentlich betreffen, äussern.
+- a.[^24] Er leitet das Schlichtungsverfahren (Art. 13) und gibt, für den Fall, dass es zu keiner Schlichtung kommt, eine Empfehlung ab (Art. 14).
+- b.[^25] Er informiert von Amtes wegen oder auf Anfrage Private und Behörden über die Modalitäten des Zugangs zu amtlichen Dokumenten.
+- c.[^26] Er kann sich zu Erlassentwürfen und Massnahmen des Bundes, welche das Öffentlichkeitsprinzip wesentlich betreffen, äussern.
 
 ###### Art. 19 Evaluation
 
@@ -249,7 +243,7 @@ Der EDÖB hat nach dem vorliegenden Gesetz insbesondere folgende Aufgaben und Ko
 
 <sup>1</sup> Im Rahmen des Schlichtungsverfahrens hat der EDÖB auch Zugang zu amtlichen Dokumenten, die der Geheimhaltung unterliegen.
 
-<sup>2</sup> Der EDÖB untersteht dem Amtsgeheimnis im gleichen Ausmass wie die Behörden, in deren amtliche Dokumente er Einsicht nimmt oder die ihm Auskunft erteilen.[^23]
+<sup>2</sup> Der EDÖB untersteht dem Amtsgeheimnis im gleichen Ausmass wie die Behörden, in deren amtliche Dokumente er Einsicht nimmt oder die ihm Auskunft erteilen.[^27]
 
 # 5. Abschnitt: Schlussbestimmungen
 
@@ -269,13 +263,17 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 Dieses Gesetz ist auf amtliche Dokumente anwendbar, die nach seinem Inkrafttreten von einer Behörde erstellt oder empfangen wurden.
 
+###### Art. 23a[^28] Übergangsbestimmung zur Änderung vom 30. September 2022
+
+Auf Gesuche, die im Zeitpunkt des Inkrafttretens der Änderung vom 30. September 2022 hängig sind, findet das bisherige Recht Anwendung.
+
 ###### Art. 24 Referendum und Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 2006[^24]
+Datum des Inkrafttretens: 1. Juli 2006[^29]
 
 Anhang
 
@@ -285,7 +283,7 @@ Anhang
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-…[^25]
+…[^30]
 
 [^1]: SR 101
 [^2]: BBl 2003 1963
@@ -299,16 +297,21 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^10]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^11]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^12]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^13]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^14]: Ausdruck gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^15]: SR 172.021
-[^16]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^17]: Fassung gemäss Anhang Ziff. 7 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^18]: Berichtigung vom 19. Aug. 2014 (AS 2014 2599). Betrifft nur den italienischen Text.
-[^19]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^20]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^21]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^22]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^13]: Die Berichtigung vom 30. Sept. 2022, veröffentlicht am 25. Sept. 2023 betrifft nur den italienischen Text (AS 2023 538).
+[^14]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^15]: Ausdruck gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^16]: SR 172.021
+[^17]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^18]: Fassung gemäss Anhang Ziff. 7 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^19]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2022, in Kraft seit 1. Nov. 2023 (AS 2023 584; BBl 2020 8657, 9681).
+[^20]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2022, in Kraft seit 1. Nov. 2023 (AS 2023 584; BBl 2020 8657, 9681).
+[^21]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2022, in Kraft seit 1. Nov. 2023 (AS 2023 584; BBl 2020 8657, 9681).
+[^22]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2022, in Kraft seit 1. Nov. 2023 (AS 2023 584; BBl 2020 8657, 9681).
 [^23]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^24]: BRB vom 24. Mai 2006
-[^25]: Die Änderungen können unter AS 2006 2319 konsultiert werden.
+[^24]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^25]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^26]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^27]: Fassung gemäss Anhang 1 Ziff. II 10 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^28]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022, in Kraft seit 1. Nov. 2023 (AS 2023 584; BBl 2020 8657, 9681).
+[^29]: BRB vom 24. Mai 2006
+[^30]: Die Änderungen können unter AS 2006 2319 konsultiert werden.
