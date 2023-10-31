@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.111"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200576/de"
+version: "2023-11-01"
+source: "https://www.lexfind.ch/tolv/245674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1454"
 format: "pdf"
 ---
@@ -13,13 +13,14 @@ format: "pdf"
 
 Verordnung
 zum Gesundheitsgesetz (GesV)
-Vom 11. November 2009 (Stand 1. März 2021)
+Vom 11. November 2009 (Stand 1. November 2023)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 2 Abs. 1, 3 Abs. 1 lit. b, 34 Abs. 3, 36a, 37 Abs. 3, 38 Abs. 5, 40
-Abs. 3, 40b Abs. 3, 40c Abs. 1, 40d Abs. 4 und 40e Abs. 2 des Gesetzes über die
-Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 1) und § 57 des Gesundheitsgesetzes (GesG) vom 20. Januar
-2009 2), *
+gestützt auf Art. 8 des Bundesgesetzes über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (NISSG) vom 16. Juni 2017 1), die §§ 2 Abs. 1, 3
+Abs. 1 lit. b, 34 Abs. 3, 36a, 37 Abs. 3, 38 Abs. 5, 40 Abs. 3, 40b Abs. 3, 40c Abs. 1,
+40d Abs. 4 und 40e Abs. 2 des Gesetzes über die Organisation des Regierungsrates
+und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 2) und § 57
+des Gesundheitsgesetzes (GesG) vom 20. Januar 2009 3), *
 beschliesst:
 
 1. Allgemeines
@@ -45,20 +46,24 @@ c)
 Kantonschemikerin oder Kantonschemiker,
 d)
 Kantonstierärztin oder Kantonstierarzt,
-e)
-Kantonszahnärztin oder Kantonszahnarzt,
 1)
 2)
+3)
 
+SR 814.71
 SAR 153.100
 SAR 301.100
 
 * Änderungstabellen am Schluss des Erlasses
-2009 S. 194
 
 1
 
 301.111
+e)
+f) *
+g)
+
+Kantonszahnärztin oder Kantonszahnarzt,
 …
 Apothekeninspektorinnen und Apothekeninspektoren sowie Drogerieinspektorinnen und Drogerieinspektoren,
 h)
@@ -74,9 +79,6 @@ n) * Anordnungsberechtigte Ärzteschaft im Bereich von fürsorgerischen Unterbri
 o) * Infektionsärztinnen und -ärzte,
 p) * Ärztinnen und Ärzte des koordinierten Sanitätsdienstes (KSD-Ärztinnen und
 -Ärzte).
-f) *
-g)
-
 § 3
 Aufgaben; Kantonsärztin oder Kantonsarzt
 1 Die Kantonsärztin oder der Kantonsarzt leitet den kantonsärztlichen Dienst.
@@ -107,7 +109,6 @@ sowie die Drogerieinspektorinnen und Drogerieinspektoren.
 § 5
 Kantonschemikerin oder Kantonschemiker
 1 Die Kantonschemikerin oder der Kantonschemiker leitet die kantonale Lebensmittelkontrolle.
-
 2
 
 301.111
@@ -171,7 +172,7 @@ Leiterin oder Leiter Chemiesicherheit
 1 Die Leiterin oder der Leiter Chemiesicherheit hat unter Aufsicht der Kantonschemikerin oder des Kantonschemikers insbesondere folgende Aufgaben:
 a)
 Beratung des Kantons in Fragen der Chemiesicherheit,
-abis) * Vollzug der Radon-Schutzmassnahmen gemäss Art. 158 lit. a Ziff. 1 der Strahlenschutzverordnung (StSV) vom 26. April 2017 1),
+abis) * Vollzug der Radon-Schutzmassnahmen gemäss Art. 158 lit. a Ziff. 1 der Strahlenschutzverordnung (StSV) vom 26. April 2017 4),
 b) * Vollzug der weiteren ihr oder ihm durch das eidgenössische oder kantonale
 Recht übertragenen Aufgaben.
 § 11
@@ -205,7 +206,7 @@ Fleischkontrollorgane die ihnen durch das eidgenössische oder kantonale Recht �
 § 14b * Infektionsärztinnen und -ärzte
 1 Unter Aufsicht der Kantonsärztin oder des Kantonsarztes leisten die Infektionsärztinnen und -ärzte Unterstützung beim Vollzug der Epidemiengesetzgebung.
 
-1)
+4)
 
 4
 
@@ -215,6 +216,10 @@ SR 814.501
 § 14c * KSD-Ärztinnen und -Ärzte
 1 Unter Aufsicht der Kantonsärztin oder des Kantonsarztes leisten die KSD-Ärztinnen
 und -Ärzte Unterstützung bei Ereignissen mit grossem Patientenanfall.
+§ 14d * Vollzug Bundesgesetzgebung nichtionisierende Strahlung durch Amt für
+Verbraucherschutz
+1 Das Amt für Verbraucherschutz vollzieht die gemäss Art. 8 NISSG vorgesehenen
+kantonalen Aufgaben betreffend Verwendung von Solarien und Verwendung von Produkten für kosmetische Zwecke und erlässt die erforderlichen Massnahmen.
 
 3. Gesundheitsvorsorge
 3.1. Mütter- und Väterberatung
@@ -448,7 +453,7 @@ Normansatz.
 gemäss Anhang 3 zwecks Berechnung des Ausbildungs-Solls auf die einzelnen Gesundheitsberufe gemäss Anhang 1 verteilt.
 4 Bei Organisationen der Krankenpflege und Hilfe zu Hause (Spitex) wird anstelle der
 Vollzeitäquivalente gemäss Absatz 2 lit. a die jährliche Anzahl Stunden gemäss
-Art. 7a Abs. 1 der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995 1) geteilt durch 1'000 verwendet.
+Art. 7a Abs. 1 der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995 5) geteilt durch 1'000 verwendet.
 § 29c * Berechnung der Ist-Ausbildungspunkte
 1 Die in einem Kalenderjahr von einem Leistungserbringer erreichten Ausbildungspunkte (Ist-Ausbildungspunkte) ergeben sich aus der Summe der Ausbildungspunkte
 aller Gesundheitsberufe gemäss Absatz 2.
@@ -470,7 +475,7 @@ auf einen Bonus nach § 29f.
 3…*
 § 29e * Ersatzabgabe (Malus)
 1 Die prozentuale Höhe der Ersatzabgabe gemäss § 40d Abs. 1 GesG beträgt 200 %. *
-1)
+5)
 
 SR 832.112.31
 
@@ -509,14 +514,15 @@ Gesundheit und Soziales sind je mit einer Person vertreten. *
 1ter Die Steuergruppe ist beschlussfähig, wenn mindestens zwei Drittel der Mitglieder
 anwesend sind. Bei Stimmengleichheit hat die Vertretung der Abteilung Gesundheit
 den Stichentscheid. *
-2 Der Steuergruppe obliegen insbesondere folgende Aufgaben:
-a) * Steuerung der Weiterentwicklung der Ausbildungsverpflichtung und Mitwirkung an derselben,
-b) * Periodische Überprüfung der Gesundheitsberufe mit Ausbildungsverpflichtung
-und der Berechnungswerte gemäss den Anhängen 1 bis 3,
 
 12
 
 301.111
+2 Der Steuergruppe obliegen insbesondere folgende Aufgaben:
+
+a) * Steuerung der Weiterentwicklung der Ausbildungsverpflichtung und Mitwirkung an derselben,
+b) * Periodische Überprüfung der Gesundheitsberufe mit Ausbildungsverpflichtung
+und der Berechnungswerte gemäss den Anhängen 1 bis 3,
 c) * Abgabe von Empfehlungen zur Anpassung der Berechnungswerte an die Abteilung Gesundheit,
 d) * Beobachtung der Entwicklungen in der Berufsbildung im Gesundheitswesen
 sowie bei Bedarf Antragstellung an die zuständige Behörde,
@@ -537,11 +543,16 @@ können die zur Berechnung der Soll- beziehungsweise Ist-Ausbildungspunkte gemä
 § 29i * Datenbearbeitung
 1 Das Departement Gesundheit und Soziales kann für die Erhebung und Bearbeitung
 von Daten der Leistungserbringer Dritte beauftragen. Es schliesst mit dem Dritten eine Leistungsvereinbarung ab.
+
+13
+
+301.111
 2 Das Departement Gesundheit und Soziales und der beauftragte Dritte können zur
+
 Überprüfung der Angaben eines Leistungserbringers insbesondere folgende Daten unentgeltlich beiziehen:
 a)
 Stellenpläne und Daten aus den Qualitätsreportings der stationären Pflegeeinrichtungen und der Organisationen der Krankenpflege und Hilfe zu Hause (Spitex) gemäss den §§ 9 Abs. 1 lit. d und 37 Abs. 2 der Pflegeverordnung vom
-21. November 2012 1),
+21. November 2012 6),
 b)
 vom Departement Bildung, Kultur und Sport: Anonymisierte Liste der Lernenden der Sekundarstufe II pro Leistungserbringer,
 c)
@@ -549,14 +560,6 @@ von der Berufsfachschule Gesundheit und Soziales: Anonymisierte Liste der
 Lernenden der Sekundarstufe II pro Leistungserbringer inklusive Schultag,
 d)
 von der Höheren Fachschule Gesundheit: Anonymisierte Liste der Studierenden der Tertiärstufe pro Leistungserbringer.
-
-1)
-
-SAR 301.215
-
-13
-
-301.111
 § 29j * Datentransparenz
 1 Das Departement macht die Ausbildungsdaten und Ausbildungsleistungen der einzelnen Leistungserbringer der Öffentlichkeit und weiteren Interessierten in geeigneter
 Weise zugänglich.
@@ -575,11 +578,16 @@ BROGLI
 Staatsschreiber
 DR. GRÜNENFELDER
 
+6)
+
 14
+
+SAR 301.215
 
 301.111
 Änderungstabelle - Nach Beschluss
 Beschluss
+11.11.2009
 06.11.2013
 06.11.2013
 25.06.2014
@@ -645,6 +653,7 @@ Beschluss
 17.02.2021
 
 Inkrafttreten
+01.01.2010
 01.01.2014
 01.01.2014
 01.09.2014
@@ -710,6 +719,7 @@ Inkrafttreten
 01.03.2021
 
 Element
+Erlass
 § 2 Abs. 1, lit. m)
 § 14
 § 28
@@ -775,6 +785,7 @@ Titel 3.1.bis
 § 29g Abs. 2, lit. e)
 
 Änderung
+Erstfassung
 aufgehoben
 aufgehoben
 Titel geändert
@@ -840,6 +851,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2009 S. 194
 2013/7-21
 2013/7-21
 2014/4-07
@@ -907,8 +919,33 @@ AGS 2021/02-07
 15
 
 301.111
+Beschluss
+30.08.2023
+30.08.2023
+
+16
+
+Inkrafttreten
+01.11.2023
+01.11.2023
+
+Element
+Ingress
+§ 14d
+
+Änderung
+geändert
+eingefügt
+
+AGS Fundstelle
+2023/09-05
+2023/09-05
+
+301.111
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+Ingress
 Ingress
 Ingress
 Ingress
@@ -929,6 +966,7 @@ Ingress
 § 14a
 § 14b
 § 14c
+§ 14d
 Titel 3.1.bis
 § 15a
 § 15b
@@ -970,15 +1008,13 @@ Anhang 1
 Anhang 1
 Anhang 2
 Anhang 2
-Anhang 3
-Anhang 3
-
-16
 
 Beschluss
+11.11.2009
 28.10.2015
 21.10.2020
 11.11.2020
+30.08.2023
 28.10.2015
 28.10.2015
 02.11.2016
@@ -996,6 +1032,7 @@ Beschluss
 02.11.2016
 02.11.2016
 02.11.2016
+30.08.2023
 11.11.2020
 11.11.2020
 11.11.2020
@@ -1037,13 +1074,13 @@ Beschluss
 15.01.2020
 28.10.2015
 15.01.2020
-28.10.2015
-15.01.2020
 
 Inkrafttreten
+01.01.2010
 01.01.2016
 01.01.2021
 01.01.2021
+01.11.2023
 01.01.2016
 01.01.2016
 01.01.2017
@@ -1061,6 +1098,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.11.2023
 01.01.2021
 01.01.2021
 01.01.2021
@@ -1102,10 +1140,10 @@ Inkrafttreten
 01.03.2020
 01.01.2016
 01.03.2020
-01.01.2016
-01.03.2020
 
 Änderung
+Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1123,6 +1161,7 @@ aufgehoben
 eingefügt
 geändert
 aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1167,13 +1206,13 @@ eingefügt
 Inhalt geändert
 eingefügt
 Inhalt geändert
-eingefügt
-Inhalt geändert
 
 AGS Fundstelle
+2009 S. 194
 2015/6-19
 2020/15-16
 2020/15-24
+2023/09-05
 2015/6-19
 2015/6-19
 2016/7-37
@@ -1191,6 +1230,7 @@ AGS Fundstelle
 2016/7-37
 2016/7-37
 2016/7-37
+2023/09-05
 2020/15-24
 2020/15-24
 2020/15-24
@@ -1232,6 +1272,29 @@ AGS 2021/02-07
 2020/1-11
 2015/6-19
 2020/1-11
+
+17
+
+301.111
+Element
+Anhang 3
+Anhang 3
+
+18
+
+Beschluss
+28.10.2015
+15.01.2020
+
+Inkrafttreten
+01.01.2016
+01.03.2020
+
+Änderung
+eingefügt
+Inhalt geändert
+
+AGS Fundstelle
 2015/6-19
 2020/1-11
 
