@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/556"
 title: "Ordinanza del 17 agosto 2005 sul trasporto aereo (OTrA)"
 short: "OTrA"
 lang: "it"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2005-556-20230401-it-xml-3.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2005-556-20231101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul trasporto aereo
 
 (OTrA)
 
-del 17 agosto 2005 (Stato 1° aprile 2023)
+del 17 agosto 2005 (Stato 1° novembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -304,6 +304,8 @@ La dichiarazione deve essere presentata all’UFAC da una persona dell’impresa
 
 <sup>4</sup> L’UFAC invita regolarmente le imprese che hanno presentato una dichiarazione a confermare i dati forniti. In mancanza di conferma, la validità della dichiarazione decade automaticamente entro un periodo di tempo comunicato dall’UFAC.
 
+<sup>5</sup> Se non è disponibile alcuna dichiarazione, il punto di accettazione merci deve respingere la spedizione di merci pericolose provenienti da imprese soggette all’obbligo di dichiarazione di cui al capoverso 1 al momento della procedura di accettazione merci, conformemente alla Part 7, Chapter 1 delle T.I. dell’Annesso 18 ICAO.
+
 ###### Art. 16e[^25] Acquisizione, trattamento e utilizzo dei dati
 
 <sup>1</sup>
@@ -392,7 +394,7 @@ II
 [^21]: Introdotto dal n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
 [^22]: Regolamento (UE) n. 965/2012 della Commissione del 5 ottobre 2012 che stabilisce i requisiti tecnici e le procedure amministrative per quanto riguarda le operazioni di volo ai sensi del regolamento (CE) n. 216/2008 del Parlamento europeo e del Consiglio, nell’edizione vincolante per la Svizzera secondo il numero 3 dell’allegato all’accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
 [^23]: Introdotto dal n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
-[^24]: Introdotto dal n. I dell’O del 12 ott. 2022, in vigore dal 1° apr. 2023 (RU 2022 622)
+[^24]: Introdotto dal n. I dell’O del 12 ott. 2022, in vigore dal 1° apr. 2023, ad eccezione del cpv. 5 in vigore dal 1° nov. 2023 (RU 2022 622).
 [^25]: Introdotto dal n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
 [^26]: RS 0.818.61. Vedi anche l’Acc. del 26 ott. 1973 sulla traslazione delle salme (RS 0.818.62).
 [^27]: RU 2008 2301

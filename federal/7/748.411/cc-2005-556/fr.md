@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/556"
 title: "Ordonnance du 17 août 2005 sur le transport aérien (OTrA)"
 short: "OTrA"
 lang: "fr"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2005-556-20230401-fr-xml-3.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-556-20231101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur le transport aérien
 
 (OTrA)
 
-du 17 août 2005 (État le 1<sup>er</sup> avril 2023)
+du 17 août 2005 (État le 1<sup>er</sup> novembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -304,6 +304,8 @@ La déclaration doit être adressée à l’OFAC par une personne de l’entrepr
 
 <sup>4</sup> L’OFAC invite régulièrement les entreprises qui lui ont adressé une déclaration à confirmer les données communiquées. Faute de confirmation, la validité de la déclaration expire automatiquement au terme du délai communiqué par l’OFAC.
 
+<sup>5</sup> En l’absence de déclaration, lorsqu’il réceptionne le fret conformément à la partie 7, chapitre 1 des instructions techniques relatives à l’Annexe 18 OACI, le point de réception du fret refuse tout envoi de marchandises dangereuses en provenance d’une entreprise soumise à l’obligation de déclaration en vertu de l’al. 1.
+
 ###### Art. 16e[^25] Enregistrement, traitement et utilisation des données
 
 <sup>1</sup>
@@ -394,7 +396,7 @@ L’ordonnance du 14 novembre 1973 sur l’aviation[^29] est modifiée comme sui
 [^21]: Introduit par le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 622).
 [^22]: Règlement (UE) no 965/2012 de la Commission du 5 octobre 2012 déterminant les exigences techniques et les procédures administratives applicables aux opérations aériennes conformément au règlement (CE) no 216/2008 du Parlement européen et du Conseil, dans sa version qui lie la Suisse en vertu du ch. 3 de l’annexe de l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
 [^23]: Introduit par le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 622).
-[^24]: Introduit par le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er avr. 2023 (RO 2022 622).
+[^24]: Introduit par le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er avr. 2023, sous réserve de l’al. 5, en vigueur depuis le 1er nov. 2023 (RO 2022 622).
 [^25]: Introduit par le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 622).
 [^26]: RS 0.818.61. Voir aussi l’Ac. du 26 oct. 1973 sur le transfert des corps des personnes décédées (RS 0.818.62).
 [^27]: RO 2008 2301
