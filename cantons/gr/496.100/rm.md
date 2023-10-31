@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.100"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "rm"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/208890/rm"
+version: "2023-11-01"
+source: "https://www.lexfind.ch/tolv/242204/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun chantunala davart la protecziun da la natira e
 da la patria (ONPGR)
-dals 18-04-2011 (versiun dals 01-07-2020)
+dals 18-04-2011 (versiun dals 01-11-2023)
 
 sa basond sin l'art. 45 da la constituziun chantunala1)
 relaschada da la regenza ils 18 d'avrigl 2011
@@ -62,7 +62,7 @@ maximalmain nov commembras e commembers.
 2
 Tar la cumposiziun da la cumissiun ston vegnir resguardads ils differents champs
 d'incumbensas tenor l'artitgel 1 da la lescha chantunala davart la protecziun da la
-natira e da la patria1).
+natira e da la patria2).
 3
 La cumissiun vegn convocada da la presidenta u dal president, sch'igl è avant maun
 ina dumonda d'in departament u d'ina vischnanca u sche las fatschentas pretendan
@@ -83,7 +83,7 @@ pertutgads.
 Ils inventaris chantunals pon vegnir actualisads dals posts chantunals spezialisads
 en il rom da proceduras d'approvaziun u da permissiun, sche la procedura
 correspunda a las prescripziuns da l'artitgel 4 alinea 1 e da l'artitgel 5 da la Lescha
-chantunala davart la protecziun da la natira e da la patria 2) e sche la decisiun da
+chantunala davart la protecziun da la natira e da la patria 3) e sche la decisiun da
 l'autoritad cumpetenta ha per consequenza che objects da l'inventari ston vegnir
 midads. *
 3
@@ -98,8 +98,8 @@ Prestaziun cumpensatorica
 L'autezza da la taxa da cumpensaziun vegn eruida a maun da las directivas da la
 regenza.
 
-1)
 2)
+3)
 
 2
 
@@ -151,7 +151,7 @@ L'autezza da la taxa da cumpensaziun vegn eruida a maun da las directivas da la
 regenza.
 2
 En cas d'intervenziuns en biotops da guaud rars vegn l'autezza da la taxa da
-cumpensaziun eruida tenor la basa da l'uffizi forestal.
+cumpensaziun eruida tenor la basa da l'Uffizi da guaud e privels da la natira. *
 3
 L'autezza da la taxa da cumpensaziun correspunda a la media dals custs d'ina
 cumpensaziun reala equivalenta.
@@ -246,14 +246,28 @@ survegnan in document da legitimaziun dal departament.
 3. Protecziun da la patria
 3.1. TGIRA DA MONUMENTS
 Art. 14
-Inventari chantunal dals edifizis
+Elavuraziun da l'Inventari chantunal dals edifizis *
 1
-Cun far l'inventari chantunal dals edifizis e dals stabiliments degns da vegnir
-protegids vegnan resguardads ils inventaris ed ils plans secturials da la
-confederaziun, ils plans directivs ed ils plans d'utilisaziun dal chantun e da las
-vischnancas sco er ulteriuras basas.
+Cun elavurar l'inventari chantunal dals edifizis e dals stabiliments degns da vegnir
+protegids (Inventari chantunal dals edifizis) vegnan resguardads ils inventaris ed ils
+plans sectorials da la Confederaziun, ils plans directivs ed ils plans d'utilisaziun dal
+chantun e da las vischnancas sco er ulteriuras basas. *
+1bis
+Il post spezialisà orientescha la vischnanca al cumenzament da l'elavuraziun u da
+l'actualisaziun da l'Inventari chantunal dals edifizis – inditgond las basas da
+giudicament – davart l'introducziun dal process d'inventarisaziun e dat a la
+vischnanca la pussaivladad da preschentar ulteriurs documents. *
+1ter
+Sch'i vegn fatga ina inspecziun dal lieu, da la gruppa d'edifizis u d'edifizis
+singuls, sto il post spezialisà conceder a la vischnanca la pussaivladad da sa
+participar a questa inspecziun. *
 2
-L'inventari po vegnir consultà tar la tgira chantunala da monuments.
+L'Inventari chantunal dals edifizis po vegnir consultà tar la Tgira chantunala da
+monuments. *
+
+5
+
+496.100
 Art. 15
 Mesiras da protecziun definitivas
 1
@@ -265,9 +279,6 @@ patria.
 Las mesiras da protecziun preventivas daventan obsoletas, sch'i vegn desistì
 entaifer quest termin d'ordinar mesiras da protecziun definitivas.
 
-5
-
-496.100
 3.2. EXCHAVAZIUNS ARCHEOLOGICAS
 Art. 16
 Exchavaziuns archeologicas
@@ -302,6 +313,10 @@ lavurs.
 2
 Per in'adattaziun da la garanzia da contribuziun sto vegnir inoltrada ina dumonda
 correspundenta.
+
+6
+
+496.100
 Art. 19
 Perdita dal dretg da survegnir ina contribuziun
 1
@@ -313,11 +328,10 @@ Art. 20
 Expertisa
 1
 Ils posts spezialisads cumpetents suttamettan dumondas per contribuziuns da passa
-200 000 francs a la cumissiun chantunala per la protecziun da la natira e da la patria.
-
-6
-
-496.100
+200 000 francs a la Cumissiun chantunala per la protecziun da la natira e da la patria.
+Exceptadas da quai èn dumondas per contribuziuns en il sectur da la protecziun da la
+cuntrada e da la natira, che pertutgan meds finanzials federals e chantunals or da
+cunvegnas da program. *
 Art. 21
 Cumpetenza
 1
@@ -359,9 +373,13 @@ reparaziun e per la tgira da monuments architectonics degns da vegnir protegids
 importan:
 a)
 15 pertschient per edifizis publics;
+7
+
+496.100
 b)
-20 pertschient per edifizis privats;
 c)
+
+20 pertschient per edifizis privats;
 fin 35 pertschient per mesiras cun custs spezialmain gronds inclusiv las
 mesiras per la protecziun dal maletg dal vitg.
 2
@@ -377,9 +395,6 @@ b) custs da l'acquist
 La contribuziun chantunala a l'acquist d'edifizis ch'èn degns da vegnir protegids e
 che han ina impurtanza naziunala importa maximalmain 20 pertschient dal pretsch
 da cumpra da l'object stimà uffizialmain.
-7
-
-496.100
 Art. 26
 c) lieus da chats archeologics
 1
@@ -415,16 +430,22 @@ suandantas cundiziuns e pretensiuns:
 a)
 l'object sto vegnir mantegnì en in stadi che correspunda a l'intent da la
 contribuziun;
+
+8
+
+496.100
 b)
+c)
+d)
+
 midadas dal stadi da l'object basegnan l'approvaziun dal post spezialisà
 cumpetent;
-c)
 las directivas dal post spezialisà cumpetent ston vegnir observadas;
-d)
 objects, als quals vegnan pajadas contribuziuns da passa 25 000 francs, ston
 vegnir mess sut protecziun. Sch'els vegnan mess sut protecziun, sto quai
 vegnir remartgà en il register funsil sco restricziun da la proprietad da dretg
 public.
+
 Art. 29
 Pajament
 1
@@ -436,9 +457,18 @@ progress dal project.
 Il pajament final vegn fatg suenter ch'il rendaquint final è vegnì controllà e suenter
 ch'ina documentaziun professiunala è vegnida furnida.
 
-8
+4a. Disposiziuns da procedura *
+Art. 29a *
+Autoritad d'approvaziun tenor la legislaziun speziala
+1
+En cas ch'in project è suttamess ad ina procedura d'approvaziun da concessiun u da
+project da dretg spezial, po l'autoritad d'approvaziun respectiva conceder las
+eventualas permissiuns tenor il dretg davart la protecziun da la natira.
+2
+Las permissiuns tenor il dretg davart la protecziun da la natira dastgan vegnir
+concedidas mo, sche l'approvaziun da quella autoritad da permissiun, ch'è
+normalmain cumpetenta, è avant maun.
 
-496.100
 5. Disposiziuns penalas
 Art. 30
 
@@ -448,9 +478,17 @@ Procedura da multas disciplinaras tenor il dretg chantunal
 Surpassaments da las disposiziuns chantunalas da la protecziun dals bulieus e da
 las plantas pon vegnir chastiads en ina procedura da multas disciplinaras a norma da
 la lescha introductiva tar il cudesch da procedura penala svizzer (LItCPP) dals 16 da
-zercladur 20101). *
+zercladur 20104). *
 2
 Ils imports da las multas èn inditgads en l'agiunta 3. *
+
+4)
+
+DG 350.100
+
+9
+
+496.100
 Art. 31
 2. organs cumpetents
 1
@@ -486,20 +524,9 @@ Art. 34a *
 Procedura da multas disciplinaras tenor il dretg federal
 1
 Ils organs designads en l'artitgel 31 èn cumpetents per incassar multas disciplinaras
-tenor la legislaziun federala davart las multas disciplinaras 2).
-
-1)
-2)
-
-DG 350.100
-CS 741.03; CS 741.031
-
-9
-
-496.100
+tenor la legislaziun federala davart las multas disciplinaras5).
 2
-
-La procedura sa drizza tenor la lescha federala davart las multas disciplinaras 3).
+La procedura sa drizza tenor la lescha federala davart las multas disciplinaras6).
 
 6. Disposiziuns finalas
 Art. 35
@@ -508,36 +535,45 @@ Aboliziun dal dretg vertent
 Cun l'entrada en vigur da questa ordinaziun vegnan abolids ils suandants relaschs:
 a)
 disposiziuns executivas tar l'ordinaziun davart la protecziun da la natira e da la
-patria dals 16 da december 19853);
+patria dals 16 da december 19857);
 b)
-ordinaziun davart la protecziun dals bulieus (OPB) dals 9 da december 1996 4);
+ordinaziun davart la protecziun dals bulieus (OPB) dals 9 da december 19968);
+5)
+6)
+7)
+8)
+
+10
+
+CS 741.03; CS 741.031
+CS 741.03
+CUL 1985, 1587
+CUL 1996, 3786
+
+496.100
 c)
-reglament per las survegliadras e per ils survegliaders auxiliars en servetsch
-da la protecziun da las plantas e dals bulieus dals 7 da fanadur 1975 5);
 d)
+
+reglament per las survegliadras e per ils survegliaders auxiliars en servetsch
+da la protecziun da las plantas e dals bulieus dals 7 da fanadur 19759);
 reglament per pajar contribuziuns a las mesiras per la protecziun da la natira e
-da la patria dals 19 da favrer 19916).
+da la patria dals 19 da favrer 199110).
+
 Art. 36
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur ensemen cun lescha chantunala davart la
-protecziun da la natira e da la patria (LNPGR)7).
+protecziun da la natira e da la patria (LNPGR)11).
 
-3)
-3)
-4)
-5)
-6)
-7)
+9)
 
-10
-
-CS 741.03
-CUL 1985, 1587
-CUL 1996, 3786
 CUL 1975, 849
 CUL 1991, 2747
+11)
 1. da matg 2011
+10)
+
+11
 
 496.100
 
@@ -594,16 +630,48 @@ Agiunta 3
 30-06-2020
 30-06-2020
 30-06-2020
+24-10-2023
+24-10-2023
+24-10-2023
+24-10-2023
+24-10-2023
+24-10-2023
+24-10-2023
+24-10-2023
+24-10-2023
+24-10-2023
 
 01-07-2020
 01-07-2020
 01-07-2020
 01-07-2020
+01-11-2023
+01-11-2023
+01-11-2023
+01-11-2023
+01-11-2023
+01-11-2023
+01-11-2023
+01-11-2023
+01-11-2023
+01-11-2023
 
 Art. 1 al. 3
 Art. 3 al. 2
 Art. 3 al. 3
 Art. 9 al. 1
+Art. 7 al. 2
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 1bis
+Art. 14 al. 1ter
+Art. 14 al. 2
+Art. 20 al. 1
+Titel 4a.
+Art. 29a
+Agiunta 2
+
+12
 
 Modificaziun
 emprima versiun
@@ -625,6 +693,17 @@ midada
 integraziun
 integraziun
 midada
+midada
+midada dal titel
+midada
+integraziun
+integraziun
+midada
+midada
+integraziun
+integraziun
+midada dal num e dal
+cuntegn
 
 Publicaziun en la CUL
 2019-030
@@ -637,8 +716,16 @@ Publicaziun en la CUL
 2020-035
 2020-035
 2020-035
-
-11
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
 
 496.100
 
@@ -650,20 +737,27 @@ Art. 3 al. 2
 Art. 3 al. 3
 Art. 4 al. 3
 Art. 6 al. 3
+Art. 7 al. 2
 Art. 7 al. 4
 Art. 8 al. 3
 Art. 9 al. 1
 Art. 12 al. 1
 Art. 12 al. 3
 Art. 12 al. 5
+Art. 14
+Art. 14 al. 1
+Art. 14 al. 1bis
+Art. 14 al. 1ter
+Art. 14 al. 2
+Art. 20 al. 1
+Titel 4a.
+Art. 29a
 Art. 30
 Art. 30 al. 1
 Art. 30 al. 2
 Art. 31 al. 1
 Art. 34a
-Agiunta 3
-
-12
+Agiunta 2
 
 Conclus
 18-04-2011
@@ -672,18 +766,27 @@ Conclus
 30-06-2020
 25-09-2012
 25-09-2012
+24-10-2023
 25-09-2012
 25-09-2012
 30-06-2020
 05-07-2011
 05-07-2011
 05-07-2011
+24-10-2023
+24-10-2023
+24-10-2023
+24-10-2023
+24-10-2023
+24-10-2023
+24-10-2023
+24-10-2023
 10-12-2019
 10-12-2019
 10-12-2019
 10-12-2019
 10-12-2019
-10-12-2019
+24-10-2023
 
 Entrada en vigur
 01-05-2011
@@ -692,17 +795,32 @@ Entrada en vigur
 01-07-2020
 01-12-2012
 01-12-2012
+01-11-2023
 01-12-2012
 01-12-2012
 01-07-2020
 01-08-2011
 01-08-2011
 01-08-2011
+01-11-2023
+01-11-2023
+01-11-2023
+01-11-2023
+01-11-2023
+01-11-2023
+01-11-2023
+01-11-2023
 01-01-2020
 01-01-2020
 01-01-2020
 01-01-2020
 01-01-2020
+01-11-2023
+
+Agiunta 3
+
+10-12-2019
+
 01-01-2020
 
 Modificaziun
@@ -717,6 +835,15 @@ midada
 midada
 midada
 midada
+midada
+integraziun
+midada dal titel
+midada
+integraziun
+integraziun
+midada
+midada
+integraziun
 integraziun
 midada dal titel
 midada
@@ -725,18 +852,32 @@ midada
 integraziun
 midada dal num e dal
 cuntegn
+midada dal num e dal
+cuntegn
 
 Publicaziun en la CUL
 2020-035
 2020-035
 2020-035
+2023-033
 2020-035
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
 2019-030
 2019-030
 2019-030
 2019-030
 2019-030
+2023-033
 2019-030
+
+13
 
 496.100-A1
 
@@ -776,8 +917,9 @@ importar almain 20 pertschient dal chagliom.
 
 496.100-A2
 
-Agiunta 2: art. 10
-(versiun dals 01-12-2012)
+Agiunta 2: Plantas ed animals protegids en il chantun
+(art. 10)
+(Versiun dal 1. da november 2023)
 
 1. Glista da las plantas protegidas en il Grischun
 num scientific
@@ -798,16 +940,16 @@ gentiana prostrata
 helleborus viridis
 leontopodium alpinum
 lomatogonium carinthiacum
-lychnis flos-jovis
+silene flos-jovis (L.) Clairv.
 menyanthes trifoliata
-pinguicula L.
+pinguicula, tut las spezias
 primula auricula L.
-narcissus
+narcissus, spezias alvas
 pulsatilla montana Rchb.
 ranunculus pygmaeus
 saxifraga cernua
 scilla bifolia
-stipa
+stipa, tut las spezias
 swertia perennis
 trientalis europaea L.
 
@@ -827,17 +969,16 @@ stailalva
 urnatta tschairada
 silena da Jupiter
 traifegl amar
-grassetta
+grassettas
 primula auricla
 narcissa, spezias alvas
 anemona da muntogna (violet stgir)
 ranunchel nanin
 fendacrap pendus
 stailetta blaua
-stipa, tut las spezias
+stipa pennada
 taranta
 trientala europeica
-
 1
 
 496.100-A2

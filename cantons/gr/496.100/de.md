@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.100"
 title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/208890/de"
+version: "2023-11-01"
+source: "https://www.lexfind.ch/tolv/242204/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 496.100
 
 Kantonale Natur- und Heimatschutzverordnung (KNHV)
-Vom 18. April 2011 (Stand 1. Juli 2020)
+Vom 18. April 2011 (Stand 1. November 2023)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 18. April 2011
@@ -50,7 +50,7 @@ BR 110.100
 496.100
 2
 
-Bei der Zusammensetzung der Kommission sind die verschiedenen Aufgabenbereiche gemäss Artikel 1 des Kantonalen Natur- und Heimatschutzgesetzes 1) zu berücksichtigen.
+Bei der Zusammensetzung der Kommission sind die verschiedenen Aufgabenbereiche gemäss Artikel 1 des Kantonalen Natur- und Heimatschutzgesetzes2) zu berücksichtigen.
 3
 Die Kommission wird von der Präsidentin oder dem Präsidenten einberufen, wenn
 ein Antrag eines Departementes oder einer Gemeinde vorliegt oder die Geschäfte es
@@ -66,7 +66,7 @@ Inventare
 Im Rahmen der öffentlichen Auflage von neuen Inventaren sowie deren Nachführungen werden neben den betroffenen Grundeigentümerinnen und Grundeigentümern auch die betroffenen Baurechtsnehmerinnen und Baurechtsnehmer benachrichtigt.
 2
 Die kantonalen Inventare können im Rahmen von Genehmigungs- oder Bewilligungsverfahren durch die Fachstellen nachgeführt werden, wenn das Verfahren den
-Vorgaben von Artikel 4 Absatz 1 und Artikel 5 des Kantonalen Natur- und Heimatschutzgesetzes2) entspricht und der Entscheid der zuständigen Behörde Änderungen
+Vorgaben von Artikel 4 Absatz 1 und Artikel 5 des Kantonalen Natur- und Heimatschutzgesetzes3) entspricht und der Entscheid der zuständigen Behörde Änderungen
 an Inventarobjekten zur Folge hat. *
 3
 Die Regierung kann Richtlinien für die ordentliche und die nach Absatz 2 vereinfachte Nachführung der kantonalen Inventare erlassen. *
@@ -86,8 +86,8 @@ Reduktion oder Befreiung von der Ersatzpflicht
 1
 Gesuche um Reduktion oder Befreiung von der Ersatzpflicht bei Eingriffen in
 kantonal geschützte Landschaften sind der Fachstelle einzureichen.
-1)
 2)
+3)
 
 2
 
@@ -121,7 +121,7 @@ Ersatzleistung
 Die Höhe der Ersatzpflicht wird anhand der Richtlinien der Regierung ermittelt.
 2
 Bei Eingriffen in seltene Waldgesellschaften wird die Höhe der Ersatzpflicht nach
-den Grundlagen des Amtes für Wald ermittelt.
+den Grundlagen des Amts für Wald und Naturgefahren ermittelt. *
 3
 Die Höhe der Ersatzabgabe entspricht den durchschnittlichen Kosten für gleichwertigen Realersatz.
 4
@@ -159,7 +159,7 @@ Die Pflege der Hecken und Feldgehölze erfolgt in Absprache und nach den Anweisu
 Art. 10
 Kantonal geschützte Pflanzen und Tiere
 1
-Auf dem Gebiet des Kantons Graubünden sind zusätzlich zu den durch Bundes recht geschützten Pflanzen und Tieren alle im Anhang 2 aufgeführten Arten ge schützt.
+Auf dem Gebiet des Kantons Graubünden sind zusätzlich zu den durch Bundesrecht geschützten Pflanzen und Tieren alle im Anhang 2 aufgeführten Arten geschützt.
 Art. 11
 Pflanzen- und Pilzschutzgebiete
 1
@@ -187,7 +187,7 @@ Art. 13
 Aufsicht
 1
 Für die Überwachung und Einhaltung der Bestimmungen zum Schutz der Pflanzen
-und Pilze sorgen die Organe der Polizei, des Forstdienstes, der Jagd- und Fischerei aufsicht sowie die Hilfsaufseherinnen und Hilfsaufseher für den Pflanzen- und Pilzschutz.
+und Pilze sorgen die Organe der Polizei, des Forstdienstes, der Jagd- und Fischereiaufsicht sowie die Hilfsaufseherinnen und Hilfsaufseher für den Pflanzen- und Pilzschutz.
 2
 Die Hilfsaufseherinnen und Hilfsaufseher für den Pflanzen- und Pilzschutz werden
 vom Departement für die Dauer von jeweils vier Jahren gewählt. Sie haben in der
@@ -196,12 +196,19 @@ Ausübung ihrer Tätigkeit Dritten gegenüber die Stellung eines nebenamtlichen 
 3. Heimatschutz
 3.1. DENKMALPFLEGE
 Art. 14
-Kantonales Bauinventar
+Erstellung des kantonalen Bauinventars *
 1
-Bei der Erstellung des kantonalen Inventars der schutzwürdigen Bauten und Anlagen werden die Inventare und Sachpläne des Bundes, die Richt- und Nutzungspläne
-des Kantons und der Gemeinden sowie weitere Grundlagen berücksichtigt.
+Bei der Erstellung des kantonalen Inventars der schutzwürdigen Bauten und Anlagen (kantonales Bauinventar) werden die Inventare und Sachpläne des Bundes, die
+Richt- und Nutzungspläne des Kantons und der Gemeinden sowie weitere Grundlagen berücksichtigt. *
+1bis
+Die Fachstelle orientiert die Gemeinde zu Beginn der Erstellung oder Nachführung des kantonalen Bauinventars unter Angabe der Beurteilungsgrundlagen über
+die Einleitung des Inventarisierungsprozesses und gibt dieser die Möglichkeit, weitere Grundlagen beizubringen. *
+1ter
+Wird eine Besichtigung der Ortschaft, von Gebäudegruppen oder von Einzelbauten durchgeführt, hat die Fachstelle der Gemeinde die Möglichkeit zur Teilnahme
+einzuräumen. *
 2
-Das Inventar kann bei der kantonalen Denkmalpflege eingesehen werden.
+Das kantonale Bauinventar kann bei der kantonalen Denkmalpflege eingesehen
+werden. *
 Art. 15
 Definitive Schutzmassnahmen
 1
@@ -210,6 +217,9 @@ Nach der Anordnung von vorsorglichen Schutzmassnahmen sind durch die zuständige
 Die vorsorglichen Schutzmassnahmen werden hinfällig, wenn innert dieser Frist
 auf die Anordnung von definitiven Schutzmassnahmen verzichtet wird.
 
+5
+
+496.100
 3.2. ARCHÄOLOGISCHE AUSGRABUNGEN
 Art. 16
 Archäologische Ausgrabungen
@@ -219,9 +229,6 @@ eine sachgerechte Durchführung gewährleistet ist.
 2
 Der Einsatz von Metalldetektoren zur Suche von vermuteten archäologischen Gegenständen durch Dritte bedarf der Bewilligung der Fachstelle.
 
-5
-
-496.100
 4. Kantonsbeiträge
 Art. 17
 Gesuche
@@ -248,7 +255,12 @@ während der Realisierung nicht vorgängig von der für die Beitragsgewährung z
 Art. 20
 Begutachtung
 1
-Die zuständigen Fachstellen unterbreiten Beitragsgesuche von über 200 000 Franken der kantonalen Natur- und Heimatschutzkommission.
+Die zuständigen Fachstellen unterbreiten Beitragsgesuche von über 200 000 Franken der kantonalen Natur- und Heimatschutzkommission. Davon ausgenommen sind
+Beitragsgesuche im Bereich des Landschafts- und Naturschutzes, welche Bundesund Kantonsmittel aus Programmvereinbarungen betreffen. *
+
+6
+
+496.100
 Art. 21
 Zuständigkeit
 1
@@ -265,11 +277,7 @@ Bemessung der Beiträge
 1
 Die Höhe des Kantonsbeitrages sowie die Einzelheiten der Beitragsgewährung
 werden mit Verfügung oder im Rahmen einer Leistungsvereinbarung geregelt.
-6
-
-496.100
 2
-
 Als anrechenbare Kosten gelten diejenigen Aufwendungen, welche in unmittelbarem Zusammenhang mit den Bestrebungen des Natur- und Landschaftsschutzes stehen.
 Art. 23
 2. Pärke
@@ -304,6 +312,9 @@ b) Kosten des Erwerbs
 1
 Der Kantonsbeitrag an den Erwerb von schutzwürdigen Bauten von nationaler Bedeutung beläuft sich auf höchstens 20 Prozent des amtlich geschätzten Kaufpreises
 des Objektes.
+7
+
+496.100
 Art. 26
 c) Archäologische Fundstellen
 1
@@ -314,14 +325,10 @@ ausserordentlichen Fällen höhere Beiträge gewähren.
 3
 Der Kantonsbeitrag an den Erwerb von archäologischen Fundstellen beläuft sich
 auf höchstens 50 Prozent des amtlichen Schätzwertes des Grundstücks.
-
-7
-
-496.100
 Art. 27
 4. Forschung, Öffentlichkeitsarbeit
 1
-An Forschungsvorhaben werden nur Kantonsbeiträge ausgerichtet, wenn deren Ergebnisse einen konkreten Nutzen für den Vollzug der kantonalen Natur- und Hei matschutzgesetzgebung erwarten lassen. Anrechenbar sind die Kosten für die Feldarbeit und deren Auswertung.
+An Forschungsvorhaben werden nur Kantonsbeiträge ausgerichtet, wenn deren Ergebnisse einen konkreten Nutzen für den Vollzug der kantonalen Natur- und Heimatschutzgesetzgebung erwarten lassen. Anrechenbar sind die Kosten für die Feldarbeit und deren Auswertung.
 2
 Die Kantonsbeiträge an Forschungsvorhaben sowie an Massnahmen zur Sensibilisierung der Öffentlichkeit für die Belange des Natur- und Heimatschutzes belaufen
 sich auf höchstens 35 Prozent der anrechenbaren Kosten.
@@ -353,6 +360,17 @@ Projektfortschrittes möglich.
 3
 Die Schlusszahlung erfolgt nach Prüfung der Schlussabrechnung und der Ablieferung einer fachgerechten Dokumentation.
 
+8
+
+496.100
+4a. Verfahrensbestimmungen *
+Art. 29a *
+Genehmigungsbehörde gemäss Spezialgesetzgebung
+1
+Sofern ein Vorhaben einem spezialgesetzlichen Konzessions- oder Projektgenehmigungsverfahren unterliegt, kann die betreffende Genehmigungsbehörde die allfälligen naturschutzrechtlichen Bewilligungen erteilen.
+2
+Die naturschutzrechtlichen Bewilligungen dürfen nur erteilt werden, wenn die Zustimmung der üblicherweise zuständigen Bewilligungsbehörde vorliegt.
+
 5. Strafbestimmungen
 Art. 30
 
@@ -361,18 +379,9 @@ Ordnungsbussenverfahren nach kantonalem Recht
 1
 Übertretungen der Pilz- und Pflanzenschutzbestimmungen des Kantons können
 nach Massgabe des Einführungsgesetzes zur Schweizerischen Strafprozessordnung
-(EGzStPO) vom 16. Juni 20101) im Ordnungsbussenverfahren geahndet werden. *
-1)
-
-8
-
-BR 350.100
-
-496.100
+(EGzStPO) vom 16. Juni 20104) im Ordnungsbussenverfahren geahndet werden. *
 2
-
 Die Bussenbeträge sind in Anhang 3 aufgeführt. *
-
 Art. 31
 2. Zuständige Organe
 1
@@ -396,6 +405,14 @@ Bezahlt die Täterin oder der Täter die Busse nicht sofort, so erhält sie oder
 Rechnungsstellung eine Bedenkfrist von 30 Tagen. Wird die Rechnung innert dieser
 Frist bezahlt, ist das ausgefüllte Bussenformular zu vernichten. Andernfalls ist das
 Strafverfahren vor Verwaltungsbehörden einzuleiten.
+
+4)
+
+BR 350.100
+
+9
+
+496.100
 Art. 34
 5. Formulare
 1
@@ -404,9 +421,9 @@ Anhang 4 enthalten.
 Art. 34a *
 Ordnungsbussenverfahren nach Bundesrecht
 1
-Die in Artikel 31 bezeichneten Organe sind zuständig für die Erhebung von Ordnungsbussen gemäss bundesrechtlicher Ordnungsbussengesetzgebung1).
+Die in Artikel 31 bezeichneten Organe sind zuständig für die Erhebung von Ordnungsbussen gemäss bundesrechtlicher Ordnungsbussengesetzgebung5).
 2
-Das Verfahren richtet sich nach dem Ordnungsbussengesetz des Bundes 2).
+Das Verfahren richtet sich nach dem Ordnungsbussengesetz des Bundes6).
 
 6. Schlussbestimmungen
 Art. 35
@@ -414,45 +431,38 @@ Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
 a)
-Ausführungsbestimmungen zur Verordnung über den Natur- und Heimatschutz vom 16. Dezember 19853);
-1)
-2)
-3)
-
-SR 741.03; SR 741.031
-SR 741.03
-AGS 1985, 1587
-
-9
-
-496.100
+Ausführungsbestimmungen zur Verordnung über den Natur- und Heimatschutz vom 16. Dezember 19857);
 b)
-c)
-d)
-
 Verordnung über den Schutz der Pilze (Pilzschutzverordnung, PSV) vom
-9. Dezember 19962);
+9. Dezember 19968);
+c)
 Reglement für die Hilfsaufseher im Dienste des Pflanzen- und Pilzschutzes
-vom 7. Juli 19753);
+vom 7. Juli 19759);
+d)
 Reglement für die Ausrichtung von Beiträgen an Massnahmen des Natur- und
-Heimatschutzes vom 19. Februar 19914).
-
+Heimatschutzes vom 19. Februar 199110).
 Art. 36
 Inkrafttreten
 1
-Diese Verordnung tritt zusammen mit dem Kantonalen Natur- und Heimatschutzgesetz (KNHG) in Kraft5).
+Diese Verordnung tritt zusammen mit dem Kantonalen Natur- und Heimatschutzgesetz (KNHG) in Kraft11).
 
-2)
-3)
-4)
 5)
 
-10
-
+SR 741.03; SR 741.031
+SR 741.03
+7)
+AGS 1985, 1587
+8)
 AGS 1996, 3786
+9)
 AGS 1975, 849
+10)
 AGS 1991, 2747
+11)
 1. Mai 2011
+6)
+
+10
 
 496.100
 
@@ -509,16 +519,46 @@ Anhang 3
 30.06.2020
 30.06.2020
 30.06.2020
+24.10.2023
+24.10.2023
+24.10.2023
+24.10.2023
+24.10.2023
+24.10.2023
+24.10.2023
+24.10.2023
+24.10.2023
+24.10.2023
 
 01.07.2020
 01.07.2020
 01.07.2020
 01.07.2020
+01.11.2023
+01.11.2023
+01.11.2023
+01.11.2023
+01.11.2023
+01.11.2023
+01.11.2023
+01.11.2023
+01.11.2023
+01.11.2023
 
 Art. 1 Abs. 3
 Art. 3 Abs. 2
 Art. 3 Abs. 3
 Art. 9 Abs. 1
+Art. 7 Abs. 2
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 1bis
+Art. 14 Abs. 1ter
+Art. 14 Abs. 2
+Art. 20 Abs. 1
+Titel 4a.
+Art. 29a
+Anhang 2
 
 Änderung
 Erstfassung
@@ -539,6 +579,16 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+Name und Inhalt geändert
 
 AGS Fundstelle
 2019-030
@@ -551,6 +601,16 @@ AGS Fundstelle
 2020-035
 2020-035
 2020-035
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
 
 11
 
@@ -564,20 +624,27 @@ Art. 3 Abs. 2
 Art. 3 Abs. 3
 Art. 4 Abs. 3
 Art. 6 Abs. 3
+Art. 7 Abs. 2
 Art. 7 Abs. 4
 Art. 8 Abs. 3
 Art. 9 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 3
 Art. 12 Abs. 5
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 1bis
+Art. 14 Abs. 1ter
+Art. 14 Abs. 2
+Art. 20 Abs. 1
+Titel 4a.
+Art. 29a
 Art. 30
 Art. 30 Abs. 1
 Art. 30 Abs. 2
 Art. 31 Abs. 1
 Art. 34a
-Anhang 3
-
-12
+Anhang 2
 
 Beschluss
 18.04.2011
@@ -586,18 +653,27 @@ Beschluss
 30.06.2020
 25.09.2012
 25.09.2012
+24.10.2023
 25.09.2012
 25.09.2012
 30.06.2020
 05.07.2011
 05.07.2011
 05.07.2011
+24.10.2023
+24.10.2023
+24.10.2023
+24.10.2023
+24.10.2023
+24.10.2023
+24.10.2023
+24.10.2023
 10.12.2019
 10.12.2019
 10.12.2019
 10.12.2019
 10.12.2019
-10.12.2019
+24.10.2023
 
 Inkrafttreten
 01.05.2011
@@ -606,18 +682,35 @@ Inkrafttreten
 01.07.2020
 01.12.2012
 01.12.2012
+01.11.2023
 01.12.2012
 01.12.2012
 01.07.2020
 01.08.2011
 01.08.2011
 01.08.2011
+01.11.2023
+01.11.2023
+01.11.2023
+01.11.2023
+01.11.2023
+01.11.2023
+01.11.2023
+01.11.2023
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2023
+
+Anhang 3
+
+10.12.2019
+
 01.01.2020
+
+12
 
 Änderung
 Erstfassung
@@ -631,6 +724,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
 eingefügt
 Titel geändert
 geändert
@@ -638,17 +740,28 @@ geändert
 geändert
 eingefügt
 Name und Inhalt geändert
+Name und Inhalt geändert
 
 AGS Fundstelle
 2020-035
 2020-035
 2020-035
+2023-033
 2020-035
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
+2023-033
 2019-030
 2019-030
 2019-030
 2019-030
 2019-030
+2023-033
 2019-030
 
 496.100-A1
@@ -683,8 +796,9 @@ Baumarten zu verwenden. Der Anteil an Dornen tragenden Sträuchern muss mindeste
 
 496.100-A2
 
-Anhang 2: Art. 10
-(Stand 1. Dezember 2012)
+Anhang 2: Kantonal geschützte Pflanzen und Tiere
+(Art. 10)
+(Stand 1. November 2023)
 
 1. Liste der kantonal geschützten Pflanzen
 wissenschaftlich
@@ -705,9 +819,9 @@ Gentiana prostrata
 Helleborus viridis
 Leontopodium alpinum
 Lomatogonium carinthiacum
-Lychnis flos-jovis
+Silene flos-jovis (L.) Clairv.
 Menyanthes trifoliata
-Pinguicula L.
+Pinguicula, alle Arten
 Primula Auricula L.
 Narcissus, weisse Arten
 Pulsatilla montana Rchb.
@@ -734,7 +848,7 @@ Edelweiss
 Saumnarbe
 Jupiters Lichtnelke
 Fieberklee
-Fettblatt, Fettkraut
+Fettblätter
 Aurikel
 Narzisse, weisse Arten
 Berg-Anemone (dunkelviolett)
@@ -744,7 +858,6 @@ Zweiblättriger Blaustern
 Federgras
 Moorenzian
 Siebenstern
-
 1
 
 496.100-A2
