@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/553"
 title: "Ordinance of 1 July 2020 on Clinical Trials with Medical Devices (CTO-MedD)"
 short: "CTO-MedD"
 lang: "en"
-version: "2022-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20220526/en/xml/fedlex-data-admin-ch-eli-cc-2020-553-20220526-en-xml-3.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/553/20231101/en/xml/fedlex-data-admin-ch-eli-cc-2020-553-20231101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Clinical Trials with Medical Devices
 
 (ClinO-MD)
 
-of 1 July 2020 (Status as of 26 May 2022)
+of 1 July 2020 (Status as of 1 November 2023)
 
 The Swiss Federal Council,
 
@@ -72,15 +72,15 @@ The conduct of non-interventional performance studies is governed by Chapter 2 o
 
 <sup>2</sup> The conduct of non-interventional performance studies in which only already sampled biological material or already collected health-related personal data are further used is governed by Chapter 3 of the HRO.
 
-<sup>3</sup> The conduct of non-interventional performance studies in which only already sampled anonymised biological material or already collected anonymised health-related data are further used is governed by Articles 3 and 4 of the Ordinance of 20 September 2013[^13] on Clinical Trials (ClinO), Article 25 HRO and Article 57 of Regulation (EU) 2017/746[^14] (EU-IVDR**)**.
+<sup>3</sup> The conduct of non-interventional performance studies in which only already sampled anonymised biological material or already collected anonymised health-related data are further used is governed by Articles 3 and 4 of the Ordinance of 20 September 2013[^13] on Clinical Trials (ClinO), Article 25 HRO and Article 57 of Regulation (EU) 2017/746[^14] (EU-IVDR**)**.[^15]
 
-<sup>4</sup> The conduct of clinical trials with devices in accordance with Article 2*a* paragraph 2 TPA or combinations in accordance with Article 2 paragraph 1 letters f, g and j MedDO[^15] is governed by the ClinO.
+<sup>4</sup> The conduct of clinical trials with devices in accordance with Article 2*a* paragraph 2 TPA or combinations in accordance with Article 2 paragraph 1 letters f, g and j MedDO[^16] is governed by the ClinO.
 
 ###### Art. 3 Applicable provisions
 
 <sup>1</sup>
 
-The following provisions of the Ordinance of 20 September 2013[^16] on Clinical Trials in Human Research (ClinO) apply to clinical trials with devices:
+The following provisions of the Ordinance of 20 September 2013[^17] on Clinical Trials in Human Research (ClinO) apply to clinical trials with devices:
 
 - a. for scientific integrity and scientific quality: Articles 3 and 4 ClinO;
 - b. for participant information, consent and withdrawal of consent: Articles 7–9 ClinO;
@@ -89,9 +89,9 @@ The following provisions of the Ordinance of 20 September 2013[^16] on Clinical 
 - e. for the storage of personal health data and biological material: Article 18 ClinO;
 - f. for inspections and administrative measures: Article 46 paragraphs 1, 2, 4 and 5 and Article 47 and 48 ClinO.
 
-<sup>2</sup> The powers exercised by Swissmedic and the duty to cooperate and provide information incumbent on the sponsor and investigator in the event of inspections and administrative measures are governed by Articles 77 and 78 MedDO[^17] or by Articles 70 and 71 IvDO[^18].[^19]
+<sup>2</sup> The powers exercised by Swissmedic and the duty to cooperate and provide information incumbent on the sponsor and investigator in the event of inspections and administrative measures are governed by Articles 77 and 78 MedDO[^18] or by Articles 70 and 71 IvDO[^19].[^20]
 
-<sup>3</sup> …[^20]
+<sup>3</sup> …[^21]
 
 ## Section 2 General Obligations of the Sponsor and Investigator and Professional Qualifications
 
@@ -101,10 +101,10 @@ The following provisions of the Ordinance of 20 September 2013[^16] on Clinical 
 
 The sponsor and investigator must fulfil:
 
-- a. for clinical investigations: the requirements in accordance with Article 72 and Annex XV Chapters I and III of Regulation (EU) 2017/745[^21] (EU-MDR);
-- b. for performance studies: the requirements in accordance with Article 68 and Annex XIII Part A of EU-IVDR[^22].[^23]
+- a.[^22] for clinical investigations: the requirements in accordance with Article 72 and Annex XV Chapters I and III of Regulation (EU) 2017/745[^23] (EU-MDR);
+- b. for performance studies: the requirements in accordance with Article 68 and Annex XIII Part A of EU-IVDR[^24].[^25]
 
-<sup>2</sup> Compliance with the requirements of paragraph 1, specified in greater detail by designated technical standards or common specifications in accordance with Article 9 paragraph 1 EU-MDR or Article 9 paragraph 1 EU-IVDR, is presumed if the clinical trial is conducted in accordance with those standards or specifications. Article 6 paragraph 5 MedDO[^24] and Article 6 paragraph 4 IvDO[^25] apply *mutatis mutandis*.[^26]
+<sup>2</sup> Compliance with the requirements of paragraph 1, specified in greater detail by designated technical standards or common specifications in accordance with Article 9 paragraph 1 EU-MDR or Article 9 paragraph 1 EU-IVDR, is presumed if the clinical trial is conducted in accordance with those standards or specifications. Article 6 paragraph 5 MedDO[^26] and Article 6 paragraph 4 IvDO[^27] apply *mutatis mutandis*.[^28]
 
 <sup>3</sup> If the sponsor is not domiciled in Switzerland and does not have a place of business there, it must designate an agent that is domiciled or has a place of business in Switzerland as an address for correspondence. This agent must ensure compliance with the sponsor’s obligations.
 
@@ -124,13 +124,13 @@ Clinical trial investigators must:
 
 ## Section 1 General Provisions
 
-###### Art. 6 Categorisation of clinical investigations[^27]
+###### Art. 6 Categorisation of clinical investigations[^29]
 
 <sup>1</sup>
 
-Clinical investigations fall into category A if:[^28]
+Clinical investigations fall into category A if:[^30]
 
-- a. the device to be investigated carries a conformity marking in accordance with Article 13 MedDO[^29];
+- a. the device to be investigated carries a conformity marking in accordance with Article 13 MedDO[^31];
 - b. the device to be investigated is used in accordance with the instructions for use; and
 - c. it is not prohibited to make the device to be investigated available on the market, put it into service or use it in Switzerland.
 
@@ -139,7 +139,7 @@ Clinical investigations fall into category A if:[^28]
 Category A clinical investigations are divided into sub-categories as follows:
 
 - a. if the participants do not undergo additional invasive or burdensome procedures compared to the procedures performed under the normal conditions of use of the device to be investigated: sub-category A1;
-- b. if the participants undergo additional invasive or burdensome procedures compared to the procedures performed under the normal conditions of use of the device to be investigated: sub-category A2.[^30]
+- b. if the participants undergo additional invasive or burdensome procedures compared to the procedures performed under the normal conditions of use of the device to be investigated: sub-category A2.[^32]
 
 <sup>3</sup>
 
@@ -147,9 +147,9 @@ Clinical investigations fall into category C if:
 
 - a. the device to be investigated carries a conformity marking in accordance with Article 13 MedDO, but is not used in accordance with the instructions for use (sub-category C1);
 - b. the device to be investigated does not carry a conformity marking in accordance with Article 13 MedDO (sub-category C2); or
-- c. it is prohibited to make the device to be investigated available on the market, put it into service or use it in Switzerland (sub-category C3).[^31]
+- c. it is prohibited to make the device to be investigated available on the market, put it into service or use it in Switzerland (sub-category C3).[^33]
 
-###### Art. 6a[^32] Categorisation of performance studies
+###### Art. 6a[^34] Categorisation of performance studies
 
 <sup>1</sup>
 
@@ -157,7 +157,7 @@ Performance studies fall into category A if:
 
 - a.
   an interventional performance study is involved and the following conditions are met (sub-category A1):
-  - 1. the device to be investigated carries a conformity marking in accordance with Article 12 IvDO<sup>[^33]</sup>,
+  - 1. the device to be investigated carries a conformity marking in accordance with Article 12 IvDO<sup>[^35]</sup>,
   - 2. the device to be investigated is used in accordance with the instructions for use,
   - 3. it is not prohibited to make the device to be investigated available on the market, put it into service or use it in Switzerland,
   - 4. none of the procedures stated in letter b point 2 are used;
@@ -174,7 +174,7 @@ Performance studies fall into category A if:
 
 Category A clinical trials are exempt from the requirement to obtain approval from Swissmedic as set out in Article 54 paragraph 1 TPA.
 
-###### Art. 8[^34] Processing of data in electronic systems and information exchange
+###### Art. 8[^36] Processing of data in electronic systems and information exchange
 
 <sup>1</sup>
 
@@ -194,7 +194,7 @@ For inputting and transmitting decisions and for exchanging information with the
 
 The medical devices information system in accordance with Article 62*c* TPA and the Cantons' information system in accordance with Article 56*a* HRA may contain information on administrative or criminal proceedings or sanctions:
 
-- a. concerning the sponsor, investigator or an economic operator in accordance with Article 4 paragraph 1 letter j MedDO[^35] or Article 4 paragraph 1 letter i IvDO[^36]; and
+- a. concerning the sponsor, investigator or an economic operator in accordance with Article 4 paragraph 1 letter j MedDO[^37] or Article 4 paragraph 1 letter i IvDO[^38]; and
 - b. required in order to fulfil the duties of Swissmedic and the competent Ethics Committee under this Ordinance.
 
 <sup>4</sup> Swissmedic shall, upon request, forward the sensitive personal data in accordance with paragraph 3 to the Ethics Committee.
@@ -203,7 +203,7 @@ The medical devices information system in accordance with Article 62*c* TPA and 
 
 The competent Ethics Committee and Swissmedic shall provide information to each other on the following aspects and coordinate their assessments:
 
-- a.[^37] the categorisation of clinical trials in accordance Article 6 or 6*a*;
+- a.[^39] the categorisation of clinical trials in accordance Article 6 or 6*a*;
 - b. aspects concerning the review areas in accordance with Article 11 and Article 17;
 - c. the conduct of the procedures set out in Articles 12 and 19 and in Chapter 3.
 
@@ -211,7 +211,7 @@ The competent Ethics Committee and Swissmedic shall provide information to each 
 
 ###### Art. 10 Application
 
-<sup>1</sup> The sponsor shall submit the application documents specified in Annex 1.[^38]
+<sup>1</sup> The sponsor shall submit the application documents specified in Annex 1.[^40]
 
 <sup>2</sup> The Ethics Committee may demand additional information.
 
@@ -219,7 +219,7 @@ The competent Ethics Committee and Swissmedic shall provide information to each 
 
 ###### Art. 11 Review areas
 
-The areas to be reviewed by the Ethics Committee are governed by Article 25 <br>ClinO[^39].
+The areas to be reviewed by the Ethics Committee are governed by Article 25 <br>ClinO[^41].
 
 ###### Art. 12 Procedures and periods
 
@@ -243,11 +243,11 @@ The areas to be reviewed by the Ethics Committee are governed by Article 25 <br>
 
 ###### Art. 14 Procedure for investigations involving radiation sources
 
-<sup>1</sup> For investigations involving radiation sources, the sponsor shall submit the additional application documents specified in Annex 1 number 4. The approval procedure shall be governed by Articles 10–13 and 15, subject to the paragraphs below.[^40]
+<sup>1</sup> For investigations involving radiation sources, the sponsor shall submit the additional application documents specified in Annex 1 number 4. The approval procedure shall be governed by Articles 10–13 and 15, subject to the paragraphs below.[^42]
 
 <sup>2</sup>
 
-The sponsor shall submit the additional application documents specified in Annex 1 number 5 if the effective dose, taking account of the uncertainty factor, exceeds 5mSv per person and year and:[^41]
+The sponsor shall submit the additional application documents specified in Annex 1 number 5 if the effective dose, taking account of the uncertainty factor, exceeds 5mSv per person and year and:[^43]
 
 - a. the trial involves a radiopharmaceutical that is not authorised in Switzerland;
 - b. the trial involves a radiopharmaceutical that is authorised in Switzerland but does not involve a routine nuclear medicine examination; or
@@ -268,9 +268,9 @@ The Ethics Committee shall grant approval if:
 
 ###### Art. 15 Modifications
 
-<sup>1</sup> All modifications to an approved clinical trial that are likely to have a substantial impact on the safety, health or rights of the participants or on the robustness or reliability of the clinical data generated by the study (substantial modifications) must be approved by the Ethics Committee prior to their implementation. This obligation does not extend to measures that have to be taken immediately to protect the participants.[^42]
+<sup>1</sup> All modifications to an approved clinical trial that are likely to have a substantial impact on the safety, health or rights of the participants or on the robustness or reliability of the clinical data generated by the study (substantial modifications) must be approved by the Ethics Committee prior to their implementation. This obligation does not extend to measures that have to be taken immediately to protect the participants.[^44]
 
-<sup>2</sup> The sponsor shall submit the application documents specified in Article 10 paragraph 1 that are affected by the modification. The modifications must be clearly marked. At the same time, the sponsor shall submit information on the reasons for and the nature of the modification.[^43]
+<sup>2</sup> The sponsor shall submit the application documents specified in Article 10 paragraph 1 that are affected by the modification. The modifications must be clearly marked. At the same time, the sponsor shall submit information on the reasons for and the nature of the modification.[^45]
 
 <sup>3</sup> The Ethics Committee shall issue its decision on substantial modifications within 30 days. Article 12 applies *mutatis mutandis*.
 
@@ -303,9 +303,9 @@ For clinical trials, Swissmedic shall verify:
 
 It shall conduct a simplified review if the sponsor demonstrates the following in its application:
 
-- a.[^44] the clinical trial involves:
-- 1. a clinical investigation in sub-category C1 or C2 with a non-invasive device classified as class I or IIa under Article 15 MedDO<sup>[^45]</sup>, or
-- 2. an interventional performance study in sub-category C1 or C2 with a device classified as class A or B under Article 14 IvDO<sup>[^46]</sup>.
+- a.[^46] the clinical trial involves:
+- 1. a clinical investigation in sub-category C1 or C2 with a non-invasive device classified as class I or IIa under Article 15 MedDO<sup>[^47]</sup>, or
+- 2. an interventional performance study in sub-category C1 or C2 with a device classified as class A or B under Article 14 IvDO<sup>[^48]</sup>.
 - b. the use of the device to be investigated entails at most minimal risk for the trial participants;
 - c. the investigator has signed a written agreement with the sponsor requiring the investigator to notify the sponsor without delay of serious adverse events or any other incident as specified in Article 32;
 - d. the sponsor operates a risk management and safety monitoring system.
@@ -314,7 +314,7 @@ It shall conduct a simplified review if the sponsor demonstrates the following i
 
 ###### Art. 18 Clinical trials with devices capable of emitting ionising radiation
 
-<sup>1</sup> The additional application documents specified in Annex 1 numbers 4 and 5 must be submitted for category C clinical trials.[^47]
+<sup>1</sup> The additional application documents specified in Annex 1 numbers 4 and 5 must be submitted for category C clinical trials.[^49]
 
 <sup>2</sup> Swissmedic shall seek an opinion from the FOPH before it grants approval. The FOPH shall review compliance with radiological protection legislation and the dose estimation.
 
@@ -349,13 +349,13 @@ Swissmedic shall grant approval if:
 
 <sup>4</sup> Other modifications applicable to the application documents submitted to Swissmedic must be notified to Swissmedic as quickly as possible.
 
-<sup>4bis</sup> For conformity-related clinical trials in sub-categories C1 and C2 that are also being conducted, or are also due to be conducted, in states of the European Union (EU) or the European Economic Area (EEA), the sponsor shall notify Swissmedic of the reasons for and nature of substantial modifications to the clinical trial in EU or EEA states that affect the clinical trial plan, the device to be investigated or the instructions for use for the device to be investigated.[^48]
+<sup>4bis</sup> For conformity-related clinical trials in sub-categories C1 and C2 that are also being conducted, or are also due to be conducted, in states of the European Union (EU) or the European Economic Area (EEA), the sponsor shall notify Swissmedic of the reasons for and nature of substantial modifications to the clinical trial in EU or EEA states that affect the clinical trial plan, the device to be investigated or the instructions for use for the device to be investigated.[^50]
 
 <sup>5</sup> The sponsor of a conformity-related clinical trial in sub-categories C1 and C2 shall also notify the contracting states in which the clinical trial is being conducted or is due to be conducted of the nature of and reasons for the modifications; it shall attach the documents as specified in Annex 1 which are affected by the modifications.
 
 # Chapter 3 ...
 
-###### Art. 21–31[^49]
+###### Art. 21–31[^51]
 
 # Chapter 4 Documentation, Notifications and Reporting
 
@@ -378,10 +378,10 @@ The sponsor must document the following adverse events that occur during a clini
 
 The definitions of adverse events and device deficiencies are based:
 
-- a. for devices in accordance with the MedDO[^50]: on Article 2 points 57–59 EU-MDR[^51];
-- b. for devices in accordance with the IvDO[^52]: on Article 2 points 60–62 EU-IVDR[^53].[^54]
+- a. for devices in accordance with the MedDO[^52]: on Article 2 points 57–59 EU-MDR[^53];
+- b. for devices in accordance with the IvDO[^54]: on Article 2 points 60–62 EU-IVDR[^55].[^56]
 
-###### Art. 33[^55] Reporting of serious adverse events
+###### Art. 33[^57] Reporting of serious adverse events
 
 <sup>1</sup>
 
@@ -406,19 +406,19 @@ The reports specified in paragraph 1 shall also be submitted to the contracting 
 
 <sup>6</sup> For category A clinical investigations and sub-category A1 performance studies, the sponsor is responsible for ensuring that the competent Ethics Committee is informed, without delay, of any serious adverse event for which a causal relationship between the event and the test procedure used in the clinical trial has been ascertained. Paragraph 4 is applicable.
 
-<sup>7</sup> For category A clinical trials, the sponsor is responsible for reporting serious adverse events to Swissmedic in application of Article 66 MedDO[^56] or Article 59 IvDO[^57].
+<sup>7</sup> For category A clinical trials, the sponsor is responsible for reporting serious adverse events to Swissmedic in application of Article 66 MedDO[^58] or Article 59 IvDO[^59].
 
 ###### Art. 34 Reporting of safety and protective measures
 
 <sup>1</sup> If safety and protective measures have to be implemented without delay during the course of a clinical trial, the sponsor shall report these measures and the circumstances that necessitated them to the Ethics Committee within two days.
 
-<sup>1bis</sup> For clinical trials that are also being conducted or are also due to be conducted in EU or EEA states, the sponsor shall also notify the Ethics Committee within two days of all imposed or voluntary safety and protective measures that are being implemented in EU or EEA states and the circumstances that necessitated them.[^58]
+<sup>1bis</sup> For clinical trials that are also being conducted or are also due to be conducted in EU or EEA states, the sponsor shall also notify the Ethics Committee within two days of all imposed or voluntary safety and protective measures that are being implemented in EU or EEA states and the circumstances that necessitated them.[^60]
 
 <sup>2</sup> The sponsor must report any clinical trial that is terminated early or interrupted for reasons of safety in accordance with Article 36 paragraph 4.
 
-<sup>3</sup> For category C clinical trials, the reports specified in paragraphs 1 and 1bis must also be submitted to Swissmedic.[^59]
+<sup>3</sup> For category C clinical trials, the reports specified in paragraphs 1 and 1bis must also be submitted to Swissmedic.[^61]
 
-<sup>4</sup> For conformity-related performance studies in sub-category A2 and clinical trials in sub-categories C1 and C2, the sponsor shall, within 2 days, also provide reports in accordance with paragraph 1 to the contracting states in which the clinical trial is conducted or due to be conducted.[^60]
+<sup>4</sup> For conformity-related performance studies in sub-category A2 and clinical trials in sub-categories C1 and C2, the sponsor shall, within 2 days, also provide reports in accordance with paragraph 1 to the contracting states in which the clinical trial is conducted or due to be conducted.[^62]
 
 ## Section 2 Reporting on the Safety of Participants and Reporting at the End, Early Termination or Interruption of a Clinical Trial
 
@@ -428,7 +428,7 @@ The reports specified in paragraph 1 shall also be submitted to the contracting 
 
 <sup>2</sup> For category C clinical trials that are also being conducted abroad, the list and report must also include adverse events and device deficiencies that occurred abroad.
 
-<sup>2bis</sup> For category C clinical trials that are also being conducted in, or are also due to be conducted in, EU or EEA states, the report in accordance with paragraph 2 must include the status of the clinical trial in the states in question.[^61]
+<sup>2bis</sup> For category C clinical trials that are also being conducted in, or are also due to be conducted in, EU or EEA states, the report in accordance with paragraph 2 must include the status of the clinical trial in the states in question.[^63]
 
 ###### Art. 36 Reporting the end, early termination and interruption of a clinical trial
 
@@ -445,7 +445,7 @@ If the trial is terminated early or interrupted for reasons of safety, the follo
 - a. The report must be submitted within 24 hours.
 - b. The report must also be submitted to those contracting states in which the clinical trial is being conducted or is due to be conducted.
 
-<sup>4bis</sup> For clinical trials that are also being conducted in EU or EEA states, the sponsor must also report any early termination or interruption of the trial in EU or EEA states to the Ethics Committee within 24 hours if the early termination or interruption was for reasons of safety.[^62]
+<sup>4bis</sup> For clinical trials that are also being conducted in EU or EEA states, the sponsor must also report any early termination or interruption of the trial in EU or EEA states to the Ethics Committee within 24 hours if the early termination or interruption was for reasons of safety.[^64]
 
 <sup>5</sup> If a multi-centre clinical trial is terminated early or interrupted at one of the trial sites, the sponsor must also perform the reporting in accordance with paragraph 3 and 4 to the other Ethics Committees concerned.
 
@@ -453,7 +453,7 @@ If the trial is terminated early or interrupted for reasons of safety, the follo
 
 <sup>1</sup>
 
-The sponsor shall submit to the Ethics Committee a final report for clinical investigations in accordance with Section 2.8 of Chapter I and Section 7 of Chapter III of Annex XV to EU-MDR[^63] and for performance studies in accordance with Part A Section 2.3.3 of Annex XIII to EU-IVDR[^64]:[^65]
+The sponsor shall submit to the Ethics Committee a final report for clinical investigations in accordance with Section 2.8 of Chapter I and Section 7 of Chapter III of Annex XV to EU-MDR[^65] and for performance studies in accordance with Part A Section 2.3.3 of Annex XIII to EU-IVDR[^66]:[^67]
 
 - a. within one year of the end of the clinical trial;
 - b. within three months of the clinical trial being terminated early or interrupted.
@@ -470,7 +470,7 @@ For category C clinical trials, the notifications and reports specified in Artic
 
 ###### Art. 39 Verification, notification and reporting in relation with the use of radiation sources
 
-<sup>1</sup> For clinical trials with devices capable of emitting ionising radiation and investigations with radiation sources, the sponsor shall verify compliance with the dose constraint specified in Article 45 RPO[^66].
+<sup>1</sup> For clinical trials with devices capable of emitting ionising radiation and investigations with radiation sources, the sponsor shall verify compliance with the dose constraint specified in Article 45 RPO[^68].
 
 <sup>2</sup> Should the dose constraint be exceeded at any time, the sponsor shall notify the fact to the competent Ethics Committee within 7 days of becoming aware of it.
 
@@ -490,13 +490,13 @@ For category C clinical trials, the notifications and reports specified in Artic
 
 # Chapter 5 Transparency
 
-###### Art. 41[^67] Registration
+###### Art. 41[^69] Registration
 
-The sponsor must register clinical trials in accordance with Articles 64, 65 paragraphs 1 and 3, and Articles 66 and 67 ClinO[^68].
+The sponsor must register clinical trials in accordance with Articles 64, 65 paragraphs 1 and 3, and Articles 66 and 67 ClinO[^70].
 
-###### Art. 42[^69] Publication of results
+###### Art. 42[^71] Publication of results
 
-The sponsor must publish the results of clinical trials in a recognised register in accordance with Article 64 paragraph 1 ClinO[^70] within the following deadlines:
+The sponsor must publish the results of clinical trials in a recognised register in accordance with Article 64 paragraph 1 ClinO[^72] within the following deadlines:
 
 - a. for concluded clinical trials with devices that already bear a conformity marking and were used in accordance with the instructions for use, or in the event of an early termination or interruption of a clinical trial: immediately after submitting the final report in accordance with Article 37;
 - b. for all other concluded clinical trials: at the latest before the device is placed on the market or one year after submitting the final report in accordance with Article 37 if the device has not been placed on the market by this point in time.
@@ -511,7 +511,7 @@ The Federal Department of Home Affairs may update Annex 1 in line with internati
 
 The amendment of other legislation is regulated in Annex 2.
 
-###### Art. 45[^71] Information on directly applicable legal acts of the European Commission
+###### Art. 45[^73] Information on directly applicable legal acts of the European Commission
 
 Swissmedic shall provide on its website information on legal acts of the European Commission that, under the terms of this Ordinance, are directly applicable in Switzerland in the version binding upon the Member States of the European Union.
 
@@ -521,15 +521,15 @@ Swissmedic shall provide on its website information on legal acts of the Europea
 
 <sup>2</sup>
 
-For the purposes of enforcing this Ordinance, and particularly in providing electronic forms and aids to enforcement, Swissmedic and the Ethics Committees shall comply with the implementing acts and delegated acts adopted by the European Commission under Articles 70, 78 and 81 EU-MDR[^72] and Articles 66, 74 and 77 EU-IVDR[^73], specifically in reference to:[^74]
+For the purposes of enforcing this Ordinance, and particularly in providing electronic forms and aids to enforcement, Swissmedic and the Ethics Committees shall comply with the implementing acts and delegated acts adopted by the European Commission under Articles 70, 78 and 81 EU-MDR[^74] and Articles 66, 74 and 77 EU-IVDR[^75], specifically in reference to:[^76]
 
 - a. harmonised electronic forms for applications for clinical trials and their assessment, procedures to be performed by Ethics Committees and Swissmedic and for the coordinated assessment procedure;
 - b. harmonised electronic forms for substantial modifications;
 - c. harmonised electronic forms for reporting serious adverse events and device deficiencies;
 - d. the exchange of information between the Member States and Switzerland in the course of communication of intended measures, the early termination of a clinical trial for reasons of safety, the withdrawal of an application and refusal to authorise a clinical trial;
 - e. deadlines for reporting serious adverse events and device deficiencies that are notifiable by virtue of their gravity;
-- f.[^75] the requirements of Chapter II of Annex XV to EU-MDR and Chapter I of Annex XIV to EU-IVDR;
-- g.[^76] ...
+- f.[^77] the requirements of Chapter II of Annex XV to EU-MDR and Chapter I of Annex XIV to EU-IVDR;
+- g.[^78] ...
 
 ###### Art. 47 Cooperation with the European Commission and authorities of the contracting states
 
@@ -541,21 +541,21 @@ For the purposes of enforcing this Ordinance, and particularly in providing elec
 
 <sup>1</sup> Approvals for clinical trials of devices issued by the competent Ethics Committee and Swissmedic prior to the entry into force of this Ordinance shall remain valid until their expiry date.
 
-<sup>2</sup> The results of clinical trials of devices that are still in progress when this Ordinance enters into force have to be published in a recognised registry in accordance with Article 64 paragraph 1 ClinO[^77] within the deadlines specified in Article 42.
+<sup>2</sup> The results of clinical trials of devices that are still in progress when this Ordinance enters into force have to be published in a recognised registry in accordance with Article 64 paragraph 1 ClinO[^79] within the deadlines specified in Article 42.
 
 <sup>3</sup> Where clinical trials in accordance with paragraph 1 undergo substantial modifications, the sponsor must apply for categorisation under Article 6 at the same time.
 
-###### Art. 48a[^78] Transitional provisions for performance studies approved prior to the entry into force of the amendment of 4 May 2022
+###### Art. 48a[^80] Transitional provisions for performance studies approved prior to the entry into force of the amendment of 4 May 2022
 
 If a clinical trial in accordance with Article 48 is a performance study, in the event of substantial modifications, the sponsor must also simultaneously apply for a categorisation in accordance with Article 6*a*.
 
-###### Art. 49[^79]
+###### Art. 49[^81]
 
 ###### Art. 50 Entry into force
 
 <sup>1</sup> Subject to the exceptions in paragraph 2, this Ordinance enters into force on 26 May 2021.
 
-<sup>2</sup> ...[^80]
+<sup>2</sup> ...[^82]
 
 Annex 1
 
@@ -566,7 +566,7 @@ Annex 1
 ## 1 Application documents for category A clinical trials
 
 - 1.1
-  The application documents specified in Chapter II of Annex XV to EU-MDR[^81] or Chapter I of Annex XIV and Section 2.3.2 letter c of Annex XIII to EU-IVDR[^82], taking account of the amendments to these Annexes adopted by the European Commission by means of delegated acts on the basis of Article 70 EU-MDR and Article 66 EU-IVDR, must be submitted, including:
+  The application documents specified in Chapter II of Annex XV to EU-MDR[^83] or Chapter I of Annex XIV and Section 2.3.2 letter c of Annex XIII to EU-IVDR[^84], taking account of the amendments to these Annexes adopted by the European Commission by means of delegated acts on the basis of Article 70 EU-MDR and Article 66 EU-IVDR, must be submitted, including:
   - a. the following specification with reference to Chapter II Sections 1.1 and 3.1.2 of Annex XV to EU-MDR and Chapter I Section 1.1 of Annex XIV to EU-IVDR: name, address and contact details of the sponsor and, where the sponsor is not domiciled or does not have a place of business in Switzerland, its agent in Switzerland;
   - b. the following information in addition to that required by Chapter II Section 3.1 of Annex XV to EU-MDR and Section 2.3.2 letter c of Annex XIII to EU-IVDR for multi-centre clinical trials in Switzerland: name, address and contact details of the coordinating investigator in Switzerland.
 - 1.1bis For clinical trials that are also being conducted or are due to be conducted in EU or EEA states, any opinions of the relevant foreign Ethics Committee on the clinical trial must also be submitted, including any conditions and the reasons for these conditions.
@@ -601,7 +601,7 @@ Annex 1
 For clinical trials with devices capable of emitting ionising radiation and for investigations involving radiation sources (Art. 14 para. 1), the following additional information and documents must be submitted:
 
 - a. information on significant radiation protection aspects, particularly a calculation or estimation of the effective dose-equivalent, the doses absorbed by the organs and, if applicable, the doses absorbed by the tumours;
-- b. the necessary permits in accordance with Article 28 of the Radiological Protection Act of 22 March 1991[^83].
+- b. the necessary permits in accordance with Article 28 of the Radiological Protection Act of 22 March 1991[^85].
 
 ## 5 Additional application documents for category C clinical trials with devices capable of emitting ionising radiation and for clinical trials involving investigations with radiation sources and requiring an opinion from the FOPH in accordance with Article 14 paragraph 2
 
@@ -611,7 +611,7 @@ For category C clinical trials with devices capable of emitting ionising radiati
 - b. for authorised radiopharmaceuticals: the information for healthcare professionals;
 - c. for non-authorised radiopharmaceuticals: information on the manufacturing process and quality control of the radiopharmaceutical, the names of the individuals responsible for both and their professional qualifications;
 - d. the names of the individuals responsible for the use of the radiopharmaceutical on humans and their professional qualifications;
-- e. information required by the FOPH form for clinical trials with radiopharmaceuticals or radiolabelled substances[^84].
+- e. information required by the FOPH form for clinical trials with radiopharmaceuticals or radiolabelled substances[^86].
 
 Annex 2
 
@@ -621,7 +621,7 @@ Annex 2
 
 The following are amended as follows:
 
-...[^85]
+...[^87]
 
 [^1]: SR 810.30
 [^2]: SR 812.21
@@ -636,75 +636,77 @@ The following are amended as follows:
 [^11]: Inserted by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
 [^12]: SR 810.301
 [^13]: SR 810.305
-[^14]: Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2020/227/EU, OJ L 117 of 5.5.2017, p. 176; last amended by Regulation (EU) 2022/112, OJ L 19 of 28.1.2022, p. 3.
-[^15]: SR 812.213
-[^16]: SR 810.305
-[^17]: SR 812.213
-[^18]: SR 812.219
-[^19]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^20]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
-[^21]: Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC, OJ L117 of 5.5. 2017, p. 1, last amended by Regulation (EU) 202/561, OJ L 130 of 24.4.2020, p. 18.
-[^22]: See the footnote to Art. 2a para. 3.
-[^23]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^24]: SR 812.213
-[^25]: SR 812.219
-[^26]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^27]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^14]: Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2020/227/EU, OJ L 117 of 5.5.2017, p. 176; last amended by Regulation (EU) 2023/607, OJ L 80 of 20.3.2023, p. 24.
+[^15]: Amended by Annex No 1 of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 576).
+[^16]: SR 812.213
+[^17]: SR 810.305
+[^18]: SR 812.213
+[^19]: SR 812.219
+[^20]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^21]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
+[^22]: Amended by Annex No 1 of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 576).
+[^23]: Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC, OJ L117 of 5.5. 2017, p. 1, last amended by Regulation (EU) 2023/607, OJ L 80 of 20.3.2023, p. 24.
+[^24]: See the footnote to Art. 2a para. 3.
+[^25]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^26]: SR 812.213
+[^27]: SR 812.219
 [^28]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^29]: SR 812.213
+[^29]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
 [^30]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^31]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^32]: Inserted by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^33]: SR 812.219
-[^34]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^35]: SR 812.213
-[^36]: SR 812.219
-[^37]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^38]: Amended by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
-[^39]: SR 810.305
+[^31]: SR 812.213
+[^32]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^33]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^34]: Inserted by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^35]: SR 812.219
+[^36]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^37]: SR 812.213
+[^38]: SR 812.219
+[^39]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
 [^40]: Amended by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
-[^41]: Amended by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
-[^42]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^43]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^41]: SR 810.305
+[^42]: Amended by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
+[^43]: Amended by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
 [^44]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^45]: SR 812.213
-[^46]: SR 812.219
-[^47]: Amended by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
-[^48]: Inserted by Annex No 1 of the O of 19 May 2021 (AS 2021 281). Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^49]: AS 2022 294
-[^50]: SR 812.213
-[^51]: See the footnote to Art. 4 para. 1 let. a.
-[^52]: SR 812.219
-[^53]: See the footnote to Art. 2a para. 3.
-[^54]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^55]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^56]: SR 812.213
-[^57]: SR 812.219
-[^58]: Inserted by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
-[^59]: Amended by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
-[^60]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^61]: Inserted by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
-[^62]: Inserted by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
-[^63]: See the footnote to Art. 4 para. 1 let. a.
-[^64]: See the footnote to Art. 2a para. 3.
-[^65]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^66]: SR 814.501
+[^45]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^46]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^47]: SR 812.213
+[^48]: SR 812.219
+[^49]: Amended by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
+[^50]: Inserted by Annex No 1 of the O of 19 May 2021 (AS 2021 281). Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^51]: AS 2022 294
+[^52]: SR 812.213
+[^53]: See the footnote to Art. 4 para. 1 let. a.
+[^54]: SR 812.219
+[^55]: See the footnote to Art. 2a para. 3.
+[^56]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^57]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^58]: SR 812.213
+[^59]: SR 812.219
+[^60]: Inserted by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
+[^61]: Amended by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
+[^62]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^63]: Inserted by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
+[^64]: Inserted by Annex No 1 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
+[^65]: See the footnote to Art. 4 para. 1 let. a.
+[^66]: See the footnote to Art. 2a para. 3.
 [^67]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^68]: SR 810.305
+[^68]: SR 814.501
 [^69]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
 [^70]: SR 810.305
 [^71]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^72]: See the footnote to Art. 4 para. 1 let. a.
-[^73]: See the footnote to Art. 2a para. 3.
-[^74]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^75]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^76]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
-[^77]: SR 810.305
-[^78]: Inserted by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
-[^79]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
-[^80]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
-[^81]: See the footnote to Art. 4 para. 1 let. a.
-[^82]: See the footnote to Art. 2a para. 3.
-[^83]: SR 814.50
-[^84]: This form can be obtained from FOPH, Radiation Protection Division, 3003 Bern or on the Internet at www.bag.admin.ch > Healthy living > Environment & health > Radiation, radioactivity & sound.
-[^85]: The amendments may be consulted under AS 2020 3033.
+[^72]: SR 810.305
+[^73]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^74]: See the footnote to Art. 4 para. 1 let. a.
+[^75]: See the footnote to Art. 2a para. 3.
+[^76]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^77]: Amended by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^78]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
+[^79]: SR 810.305
+[^80]: Inserted by No I of the O of 4 May 2022, in force since 26 May 2022 (AS 2022 294).
+[^81]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
+[^82]: Repealed by No I of the O of 4 May 2022, with effect from 26 May 2022 (AS 2022 294).
+[^83]: See the footnote to Art. 4 para. 1 let. a.
+[^84]: See the footnote to Art. 2a para. 3.
+[^85]: SR 814.50
+[^86]: This form can be obtained from FOPH, Radiation Protection Division, 3003 Bern or on the Internet at www.bag.admin.ch > Healthy living > Environment & health > Radiation, radioactivity & sound.
+[^87]: The amendments may be consulted under AS 2020 3033.
