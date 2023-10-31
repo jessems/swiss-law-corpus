@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2021-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/3807/show_as_json"
+version: "2023-11-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/4133/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.09.2021)
+vom 06.05.2003 (Stand 01.11.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -171,7 +171,7 @@ beschliesst:
   -  Dienststelle Volksschulbildung
   -  Dienststelle Gymnasialbildung
   -  Dienststelle Berufs- und Weiterbildung
-  -  Dienststelle Hochschulbildung und Kultur
+  -  Dienststelle Kultur
 - c. \* Finanzdepartement
   -  Departementssekretariat
   -  Dienststelle Finanzen
@@ -248,6 +248,7 @@ G 2003 127
 | § 8 Abs. 1, a., 3. | 29.10.2013 | 01.01.2014 | geändert | G 2013 567 |
 | § 8 Abs. 1, a., 6. | 05.06.2007 | 01.01.2008 | aufgehoben | G 2007 177 |
 | § 8 Abs. 1, b., 5. | 30.08.2011 | 01.09.2011 | geändert | G 2011 235 |
+| § 8 Abs. 1, b., 5. | 15.11.2022 | 01.11.2023 | geändert | G 2022-067 |
 | § 8 Abs. 1, c. | 16.03.2007 | 01.07.2007 | geändert | G 2007 33 |
 | § 8 Abs. 1, c., 1. | 11.12.2007 | 01.01.2008 | geändert | G 2007 497 |
 | § 8 Abs. 1, c., 6. | 11.12.2007 | 01.01.2008 | geändert | G 2007 497 |
@@ -330,6 +331,7 @@ G 2003 127
 | 19.11.2019 | 01.01.2020 | § 6 Abs. 1, b<sup>bis</sup>. | eingefügt | G 2019-057 |
 | 19.11.2019 | 01.01.2020 | § 7 Abs. 1, b<sup>bis</sup>. | aufgehoben | G 2019-057 |
 | 23.08.2021 | 01.09.2021 | § 8 Abs. 1, f., 1. | geändert | G 2021-055 |
+| 15.11.2022 | 01.11.2023 | § 8 Abs. 1, b., 5. | geändert | G 2022-067 |
 
 [^1]: SRL Nr. 20
 [^2]: SRL Nr. 20
