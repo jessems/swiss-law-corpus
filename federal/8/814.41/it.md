@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Ordinanza del 15 dicembre 1986 contro l'inquinamento fonico (OIF)"
 short: "OIF"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20210701-it-xml-5.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20231101/it/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20231101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>contro l’inquinamento fonico
 
 (OIF)
 
-del 15 dicembre 1986 (Stato 1° luglio 2021)
+del 15 dicembre 1986 (Stato 1° novembre 2023)
 
 Il Consiglio federale svizzero,
 
@@ -48,7 +48,7 @@ Essa non regola:
 - a. la protezione contro il rumore prodotto sull’area di un’azienda nella misura in cui colpisce l’edificio aziendale e le abitazioni annesse all’interno di detta area;
 - b. la protezione contro gli infrasuoni e gli ultrasuoni.
 
-<sup>4</sup> …[^2]
+<sup>4</sup> ...[^2]
 
 ###### Art. 2 Definizioni
 
@@ -113,9 +113,9 @@ Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle 
 - e. il controllo successivo;
 - f. il riconoscimento di risultati d’esame e di contrassegni esteri.
 
-###### Art. 6 Direttive sul rumore dei cantieri
+###### Art. 6[^5] Direttive sul rumore dei cantieri
 
-L’Ufficio federale dell’ambiente[^5] emana direttive sui provvedimenti di costruzione e d’esercizio per limitare il rumore dei cantieri.
+L’Ufficio federale dell’ambiente (UFAM) emana direttive sui provvedimenti di costruzione e d’esercizio per limitare il rumore dei cantieri.
 
 # Capitolo 3: Impianti fissi nuovi o modificati
 
@@ -130,15 +130,17 @@ Le emissioni foniche di un impianto fisso nuovo devono essere limitate secondo l
 
 <sup>2</sup> Se l’osservanza dei valori di pianificazione costituisse un onere sproporzionato rispetto all’impianto e se esiste un interesse pubblico preponderante per l’impianto, segnatamente anche in relazione alla pianificazione del territorio, l’autorità esecutiva accorda facilitazioni. I valori limite d’immissione non possono tuttavia essere superati.[^6]
 
+<sup>3</sup> Nel caso di pompe di calore aria-acqua nuove utilizzate prevalentemente per il riscaldamento di locali o di acqua potabile e le cui immissioni foniche non superano i valori di pianificazione, le ulteriori limitazioni delle emissioni di cui al capoverso 1 lettera a devono essere adottate solo se è possibile ottenere una limitazione delle emissioni di almeno 3 dB con al massimo l’1 per cento dei costi di investimento dell’impianto.[^7]
+
 ###### Art. 8 Limitazione delle emissioni degli impianti fissi modificati
 
-<sup>1</sup> Se un impianto fisso già esistente viene modificato, le emissioni foniche delle parti d’impianto nuove o modificate devono essere limitate secondo le disposizioni dell’autorità esecutiva nella maggior misura possibile dal punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo economico.[^7]
+<sup>1</sup> Se un impianto fisso già esistente viene modificato, le emissioni foniche delle parti d’impianto nuove o modificate devono essere limitate secondo le disposizioni dell’autorità esecutiva nella maggior misura possibile dal punto di vista tecnico e dell’esercizio e sopportabile sotto il profilo economico.[^8]
 
 <sup>2</sup> Se un impianto è modificato sostanzialmente, le emissioni foniche dell’intero impianto devono essere almeno limitate in modo tale da non superare i valori limite d’immissione.
 
 <sup>3</sup> Le trasformazioni, gli ingrandimenti e i cambiamenti dell’esercizio causati dal titolare dell’impianto sono considerati come modificazione sostanziale di un impianto fisso, se c’è da aspettarsi che l’impianto stesso o la maggiore sollecitazione degli impianti per il traffico esistenti provochi immissioni foniche percettibilmente più elevate. La ricostruzione dell’impianto è sempre considerata una modificazione sostanziale.
 
-<sup>4</sup> Nel caso in cui un impianto fisso nuovo venga modificato, vale l’articolo 7.[^8]
+<sup>4</sup> Nel caso in cui un impianto fisso nuovo venga modificato, vale l’articolo 7.[^9]
 
 ###### Art. 9 Maggiore sollecitazione degli impianti per il traffico
 
@@ -262,9 +264,9 @@ Per la valutazione dell’urgenza sono determinanti:
 Per la realizzazione di risanamenti e provvedimenti d’isolamento acustico inerenti alle strade il termine (cpv. 3) è prorogato come segue:
 
 - a. fino al 31 marzo 2015 per le strade nazionali;
-- b. fino al 31 marzo 2018 per le strade principali ai sensi dell’articolo 12 della legge federale del 22 marzo 1985[^9] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata (LUMin) nonché per le altre strade.[^10]
+- b. fino al 31 marzo 2018 per le strade principali ai sensi dell’articolo 12 della legge federale del 22 marzo 1985[^10] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata (LUMin) nonché per le altre strade.[^11]
 
-<sup>5</sup> Per la realizzazione di risanamenti e provvedimenti d’isolamento acustico di impianti ferroviari valgono i termini previsti dalla legge federale del 24 marzo 2000[^11] concernente il risanamento fonico delle ferrovie.[^12]
+<sup>5</sup> Per la realizzazione di risanamenti e provvedimenti d’isolamento acustico di impianti ferroviari valgono i termini previsti dalla legge federale del 24 marzo 2000[^12] concernente il risanamento fonico delle ferrovie.[^13]
 
 <sup>6</sup>
 
@@ -272,22 +274,22 @@ I risanamenti e i provvedimenti d’isolamento acustico devono essere realizzati
 
 - a. entro il 31 luglio 2020, per gli aerodromi militari;
 - b. entro il 31 maggio 2016, per gli aerodromi civili sui quali circolano velivoli grandi;
-- c. entro il 1° novembre 2016, per gli impianti di tiro civili per i quali vige l’obbligo di risanamento in base alla modifica del 23 agosto 2006[^13] dell’allegato 7;
-- d. entro il 31 luglio 2025, per le piazze d’armi, di tiro e d’esercizio militari.[^14]
+- c. entro il 1° novembre 2016, per gli impianti di tiro civili per i quali vige l’obbligo di risanamento in base alla modifica del 23 agosto 2006[^14] dell’allegato 7;
+- d. entro il 31 luglio 2025, per le piazze d’armi, di tiro e d’esercizio militari.[^15]
 
 ###### Art. 18 Controlli
 
 L’autorità esecutiva controlla, al più tardi un anno dopo l’esecuzione del risanamento o dei provvedimenti d’isolamento acustico, che questi siano conformi alle misure ordinate. In caso di dubbio esamina l’efficacia dei provvedimenti.
 
-###### Art. 19[^15]
+###### Art. 19[^16]
 
-###### Art. 20[^16] Rilevamenti periodici
+###### Art. 20[^17] Rilevamenti periodici
 
-<sup>1</sup> L’Ufficio federale dell’ambiente effettua periodicamente, presso le autorità esecutive, rilevamenti sullo stato dei risanamenti e dei provvedimenti d’isolamento acustico concernenti in particolare le strade, gli impianti ferroviari, gli aerodromi, i poligoni di tiro, nonché le piazze di tiro e d’esercizio militari.
+<sup>1</sup> L’UFAM[^18] effettua periodicamente, presso le autorità esecutive, rilevamenti sullo stato dei risanamenti e dei provvedimenti d’isolamento acustico concernenti in particolare le strade, gli impianti ferroviari, gli aerodromi, i poligoni di tiro, nonché le piazze di tiro e d’esercizio militari.
 
 <sup>2</sup>
 
-Per le strade, l’Ufficio federale dell’ambiente chiede alle autorità esecutive di presentare, entro il 31 marzo, in particolare:
+Per le strade, l’UFAM chiede alle autorità esecutive di presentare, entro il 31 marzo, in particolare:
 
 - a.
   una panoramica concernente:
@@ -300,28 +302,28 @@ Per le strade, l’Ufficio federale dell’ambiente chiede alle autorità esecut
   - 1. i risanamenti effettuati durante l’anno precedente su strade o tratti stradali e i provvedimenti d’isolamento acustico, e
   - 2. l’efficacia di tali risanamenti e provvedimenti d’isolamento acustico, nonché le spese da essi derivanti.
 
-<sup>3</sup> Per le strade nazionali, l’Ufficio federale dell’ambiente chiede le informazioni di cui al capoverso 2 all’Ufficio federale delle strade. Per le strade principali e le altre strade le chiede ai Cantoni. Le informazioni devono essere inoltrate secondo le disposizioni dell’Ufficio federale dell’ambiente.
+<sup>3</sup> Per le strade nazionali, l’UFAM chiede le informazioni di cui al capoverso 2 all’Ufficio federale delle strade. Per le strade principali e le altre strade le chiede ai Cantoni. Le informazioni devono essere inoltrate secondo le disposizioni dell’UFAM.
 
-<sup>4</sup> L’Ufficio federale dell’ambiente valuta le informazioni raccolte, con particolare attenzione allo stato di avanzamento dei risanamenti, nonché all’efficacia dei provvedimenti e alle relative spese. Infine, comunica alle autorità esecutive i risultati della valutazione e li pubblica.
+<sup>4</sup> L’UFAM valuta le informazioni raccolte, con particolare attenzione allo stato di avanzamento dei risanamenti, nonché all’efficacia dei provvedimenti e alle relative spese. Infine, comunica alle autorità esecutive i risultati della valutazione e li pubblica.
 
-## Sezione 2:[^17] Sussidi federali per il risanamento e i provvedimenti d’isolamento acustico nel caso di strade principali e altre strade esistenti
+## Sezione 2:[^19] Sussidi federali per il risanamento e i provvedimenti d’isolamento acustico nel caso di strade principali e altre strade esistenti
 
 ###### Art. 21 Diritto ai sussidi
 
 <sup>1</sup>
 
-La Confederazione accorda sussidi per risanamenti e provvedimenti d’isolamento acustico su edifici esistenti:[^18]
+La Confederazione accorda sussidi per risanamenti e provvedimenti d’isolamento acustico su edifici esistenti:[^20]
 
-- a. per le strade principali secondo l’articolo 12 LUMin[^19];
+- a. per le strade principali secondo l’articolo 12 LUMin[^21];
 - b. per le altre strade.
 
 <sup>2</sup> I sussidi di cui al capoverso 1 lettera a sono parte integrante dei sussidi globali secondo l’articolo 13 LUMin, mentre i sussidi di cui al capoverso 1 lettera b sono accordati globalmente per i tratti fissati negli accordi programmatici con i Cantoni.
 
-<sup>3</sup> ...[^20]
+<sup>3</sup> ...[^22]
 
 ###### Art. 22 Domanda
 
-<sup>1</sup> Il Cantone presenta la domanda di sussidi per i risanamenti e i provvedimenti d’isolamento acustico relativi alle strade di cui all’articolo 21 capoverso 1 lettera b all’Ufficio federale dell’ambiente.
+<sup>1</sup> Il Cantone presenta la domanda di sussidi per i risanamenti e i provvedimenti d’isolamento acustico relativi alle strade di cui all’articolo 21 capoverso 1 lettera b all’UFAM.
 
 <sup>2</sup>
 
@@ -333,7 +335,7 @@ La domanda deve contenere in particolare informazioni concernenti:
 
 ###### Art. 23 Accordo programmatico
 
-<sup>1</sup> L’Ufficio federale dell’ambiente stipula un accordo programmatico con l’autorità cantonale competente.
+<sup>1</sup> L’UFAM stipula un accordo programmatico con l’autorità cantonale competente.
 
 <sup>2</sup>
 
@@ -343,9 +345,9 @@ Oggetto dell’accordo programmatico sono in particolare:
 - b. i sussidi della Confederazione;
 - c. il controlling.
 
-<sup>3</sup> La durata dell’accordo programmatico è di quattro anni; in casi motivati può essere concordata una durata superiore o inferiore.[^21]
+<sup>3</sup> La durata dell’accordo programmatico è di quattro anni; in casi motivati può essere concordata una durata superiore o inferiore.[^23]
 
-<sup>4</sup> L’Ufficio federale dell’ambiente emana direttive relative alla procedura in materia di accordi programmatici, nonché alle informazioni e ai documenti riguardanti l’oggetto dell’accordo programmatico.
+<sup>4</sup> L’UFAM emana direttive relative alla procedura in materia di accordi programmatici, nonché alle informazioni e ai documenti riguardanti l’oggetto dell’accordo programmatico.
 
 ###### Art. 24 Calcolo dei sussidi
 
@@ -370,11 +372,11 @@ I sussidi globali sono pagati a rate.
 
 ###### Art. 26 Rendicontazione e controllo
 
-1 Il Cantone presenta ogni anno all’Ufficio federale dell’ambiente un rapporto sull’impiego dei sussidi.
+1 Il Cantone presenta ogni anno all’UFAM un rapporto sull’impiego dei sussidi.
 
 <sup>2</sup>
 
-L’Ufficio federale dell’ambiente controlla a campione:
+L’UFAM controlla a campione:
 
 - a. l’esecuzione di singole misure conformemente agli obiettivi programmatici;
 - b. l’impiego dei sussidi versati.
@@ -383,16 +385,16 @@ L’Ufficio federale dell’ambiente controlla a campione:
 
 <sup>1</sup>
 
-L’Ufficio federale dell’ambiente sospende totalmente o in parte i pagamenti rateali nel corso del programma se il Cantone:
+L’UFAM sospende totalmente o in parte i pagamenti rateali nel corso del programma se il Cantone:
 
 - a. non adempie all’obbligo di rendicontazione (art. 26 cpv. 1);
 - b. cagiona per colpa propria una grave inadempienza nella sua prestazione.
 
-<sup>2</sup> Se, dopo la conclusione del programma, risulta che la prestazione è stata eseguita solo parzialmente, l’Ufficio federale dell’ambiente ne esige la corretta esecuzione da parte del Cantone, stabilendo un termine adeguato.
+<sup>2</sup> Se, dopo la conclusione del programma, risulta che la prestazione è stata eseguita solo parzialmente, l’UFAM ne esige la corretta esecuzione da parte del Cantone, stabilendo un termine adeguato.
 
-<sup>3</sup> Se impianti per i quali sono stati accordati aiuti finanziari o indennità sono sottratti al loro scopo, l’Ufficio federale dell’ambiente può esigere che il Cantone ordini, entro un termine adeguato, la cessazione della sottrazione allo scopo o il suo annullamento.
+<sup>3</sup> Se impianti per i quali sono stati accordati aiuti finanziari o indennità sono sottratti al loro scopo, l’UFAM può esigere che il Cantone ordini, entro un termine adeguato, la cessazione della sottrazione allo scopo o il suo annullamento.
 
-<sup>4</sup> Se le lacune non sono colmate o la sottrazione allo scopo non cessa o non è annullata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 1990[^22] sui sussidi.
+<sup>4</sup> Se le lacune non sono colmate o la sottrazione allo scopo non cessa o non è annullata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 1990[^24] sui sussidi.
 
 ###### Art. 28
 
@@ -404,9 +406,9 @@ Abrogato
 
 <sup>1</sup> Le nuove zone edificabili destinate ad edifici con locali sensibili al rumore e le nuove zone non edificabili che richiedono una protezione fonica elevata possono essere delimitate solo nelle zone nelle quali le immissioni foniche non superano i valori di pianificazione o nelle quali tali valori possono essere rispettati grazie a misure di pianificazione, sistemazione o costruzione.
 
-<sup>2</sup> …[^23]
+<sup>2</sup> …[^25]
 
-###### Art. 30[^24] Urbanizzazione delle zone edificabili
+###### Art. 30[^26] Urbanizzazione delle zone edificabili
 
 Le zone edificabili destinate ad edifici con locali sensibili al rumore che al momento dell’entrata in vigore della legge non erano ancora urbanizzate possono essere urbanizzate solo nella misura in cui i valori di pianificazione sono rispettati oppure possono esserlo sia mediante il cambiamento della destinazione delle zone sia mediante misure di pianificazione, sistemazione o costruzione. L’autorità esecutiva può accordare delle eccezioni per piccole parti di zone edificabili.
 
@@ -417,20 +419,20 @@ Le zone edificabili destinate ad edifici con locali sensibili al rumore che al m
 Quando i valori limite d’immissione sono superati, la costruzione o la modificazione sostanziale di un edificio con locali sensibili al rumore può essere autorizzata soltanto se detti valori possono essere rispettati:
 
 - a. grazie alla disposizione dei locali sensibili al rumore sul lato opposto dell’edificio rispetto al rumore stesso; oppure
-- b. grazie a misure di costruzione o di sistemazione che proteggano l’edificio dai rumori.[^25]
+- b. grazie a misure di costruzione o di sistemazione che proteggano l’edificio dai rumori.[^27]
 
 <sup>2</sup> Se i provvedimenti di cui al capoverso 1 non permettono di rispettare i valori limite d’immissione, l’autorizzazione di costruire può essere accordata solo se esiste un interesse preponderante per la costruzione dell’edificio e se l’autorità cantonale è consenziente.
 
 <sup>3</sup> Le spese per detti provvedimenti sono a carico del proprietario del terreno.
 
-###### Art. 31a[^26] Disposizioni speciali per gli aeroporti con traffico di velivoli grandi
+###### Art. 31a[^28] Disposizioni speciali per gli aeroporti con traffico di velivoli grandi
 
 <sup>1</sup>
 
 In prossimità di aeroporti sui quali circolano velivoli grandi, i valori di pianificazione e i valori limite d’immissione secondo l’allegato 5 numero 222 sono rispettati durante le ore notturne se:
 
 - a. dalle ore 24 alle 6 non è prevista alcuna attività aerea;
-- b. i locali sensibili al rumore sono protetti contro il rumore esterno e interno almeno secondo le esigenze maggiorate in materia di isolamento acustico previste dalla norma SIA 181 del 1° giugno 2006[^27] della Società svizzera degli ingegneri e degli architetti; e
+- b. i locali sensibili al rumore sono protetti contro il rumore esterno e interno almeno secondo le esigenze maggiorate in materia di isolamento acustico previste dalla norma SIA 181 del 1° giugno 2006[^29] della Società svizzera degli ingegneri e degli architetti; e
 - c.
   le camere da letto:
   - 1. dispongono di una finestra che si chiude automaticamente tra le ore 22 e le 24 e si può aprire automaticamente nelle restanti ore, e
@@ -438,13 +440,13 @@ In prossimità di aeroporti sui quali circolano velivoli grandi, i valori di pia
 
 <sup>2</sup> Al momento della delimitazione o dell’urbanizzazione di zone edificabili, l’autorità competente provvede affinché le esigenze di cui al capoverso 1 lettere b e c siano definite in modo vincolante per i proprietari fondiari.
 
-<sup>3</sup> L’Ufficio federale dell’ambiente emana raccomandazioni per l’esecuzione del capoverso 1 lettera c. A tal fine, tiene conto delle norme tecniche determinanti.
+<sup>3</sup> L’UFAM emana raccomandazioni per l’esecuzione del capoverso 1 lettera c. A tal fine, tiene conto delle norme tecniche determinanti.
 
 # Capitolo 6: Isolamento acustico dei nuovi edifici
 
 ###### Art. 32 Esigenze
 
-<sup>1</sup> Il committente di un nuovo edificio provvede affinché l’isolamento acustico degli elementi edili esterni e di quelli di separazione dei locali sensibili al rumore come pure delle scale e degli impianti tecnici dell’edificio corrisponda alle regole riconosciute dell’edilizia. Come tali valgono in particolare, per il rumore degli aerodromi con traffico di velivoli grandi, le esigenze più severe e, per il rumore degli altri impianti fissi, le esigenze minime secondo la norma SIA 181 della Società svizzera degli ingegneri e degli architetti.[^28]
+<sup>1</sup> Il committente di un nuovo edificio provvede affinché l’isolamento acustico degli elementi edili esterni e di quelli di separazione dei locali sensibili al rumore come pure delle scale e degli impianti tecnici dell’edificio corrisponda alle regole riconosciute dell’edilizia. Come tali valgono in particolare, per il rumore degli aerodromi con traffico di velivoli grandi, le esigenze più severe e, per il rumore degli altri impianti fissi, le esigenze minime secondo la norma SIA 181 della Società svizzera degli ingegneri e degli architetti.[^30]
 
 <sup>2</sup> Quando i valori limite d’immissione sono superati e le premesse ai sensi dell’articolo 31 capoverso 2 per l’accordo dell’autorizzazione di costruire sono adempite, l’autorità esecutiva inasprisce in misura adeguata le esigenze in materia d’isolamento acustico degli elementi edili esterni.
 
@@ -474,11 +476,11 @@ Nella richiesta dell’autorizzazione di costruire il committente deve indicare:
 
 Al termine dei lavori di costruzione l’autorità esecutiva verifica, mediante prove a caso, se i provvedimenti d’isolamento acustico adempiono le esigenze. In caso di dubbio, procede ad un esame approfondito.
 
-# Capitolo 7: Determinazione, valutazione e controllo delle immissioni foniche esterne degli impianti fissi[^29]
+# Capitolo 7: Determinazione, valutazione e controllo delle immissioni foniche esterne degli impianti fissi[^31]
 
 ## Sezione 1: Determinazione
 
-###### Art. 36[^30] Obbligo della determinazione
+###### Art. 36[^32] Obbligo della determinazione
 
 <sup>1</sup> L’autorità esecutiva determina o fa determinare le immissioni foniche esterne degli impianti fissi, se ha motivo di ritenere che i valori limite d’esposizione determinanti di detti impianti siano o potrebbero essere superati.
 
@@ -489,11 +491,11 @@ Essa tiene conto a tal fine degli aumenti o delle diminuzioni prevedibili delle 
 - a. alla costruzione, alla modifica o al risanamento di impianti fissi, in particolare se, al momento della determinazione, i relativi progetti sono già stati approvati o pubblicati; e
 - b. alla costruzione, alla modifica o alla demolizione di altri edifici, se, al momento della determinazione, i relativi progetti sono già pubblicati.
 
-<sup>3</sup> ...[^31]
+<sup>3</sup> ...[^33]
 
-###### Art. 37[^32] Catasto dei rumori
+###### Art. 37[^34] Catasto dei rumori
 
-<sup>1</sup> Per le strade, gli impianti ferroviari, gli aerodromi e le piazze d’armi, di tiro e d’esercizio militari, l’autorità esecutiva registra in un catasto (catasto dei rumori) le immissioni foniche determinate secondo l’articolo 36.[^33]
+<sup>1</sup> Per le strade, gli impianti ferroviari, gli aerodromi e le piazze d’armi, di tiro e d’esercizio militari, l’autorità esecutiva registra in un catasto (catasto dei rumori) le immissioni foniche determinate secondo l’articolo 36.[^35]
 
 <sup>2</sup>
 
@@ -509,31 +511,31 @@ Nel catasto dei rumori sono contemplati:
 
 <sup>3</sup> L’autorità esecutiva provvede alla verifica e alla rettifica del relativo catasto dei rumori.
 
-<sup>4</sup> Su richiesta, essa inoltra detto catasto dei rumori all’Ufficio federale dell’ambiente, il quale può emanare raccomandazioni volte ad assicurare la comparabilità del rilevamento e della rappresentazione dei dati.
+<sup>4</sup> Su richiesta, essa inoltra detto catasto dei rumori all’UFAM, il quale può emanare raccomandazioni volte ad assicurare la comparabilità del rilevamento e della rappresentazione dei dati.
 
 <sup>5</sup> La determinazione delle immissioni foniche generate dall’aeroporto di Basilea- Mulhouse sul territorio svizzero è effettuata dall’Ufficio federale dell’aviazione civile.
 
 <sup>6</sup> Chiunque può prendere visione dei catasti dei rumori, a condizione che il segreto di fabbricazione e d’affari siano garantiti e che nessun altro interesse preponderante vi si opponga.
 
-###### Art. 37a[^34] Definizione delle immissioni foniche e controllo
+###### Art. 37a[^36] Definizione delle immissioni foniche e controllo
 
 <sup>1</sup> Nella sua decisione concernente la costruzione, la modifica o il risanamento di un impianto, l’autorità esecutiva definisce le immissioni foniche consentite.
 
 <sup>2</sup> Nel caso in cui risulti accertato o sia lecito attendersi che le immissioni foniche di un impianto divergano sensibilmente e durevolmente dalle immissioni definite nella decisione, l’autorità esecutiva adotta le misure necessarie.
 
-<sup>3</sup> L’Ufficio federale dell’ambiente può emanare raccomandazioni volte ad assicurare la comparabilità dei rilevamenti e della rappresentazione dei dati relativi alle immissioni foniche definite in tali decisioni.
+<sup>3</sup> L’UFAM può emanare raccomandazioni volte ad assicurare la comparabilità dei rilevamenti e della rappresentazione dei dati relativi alle immissioni foniche definite in tali decisioni.
 
 ###### Art. 38 Metodi di determinazione
 
-<sup>1</sup> Le immissioni foniche sono determinate sotto forma di livello di valutazione Lr o livello massimo Lmass in base a calcoli o misurazioni.[^35]
+<sup>1</sup> Le immissioni foniche sono determinate sotto forma di livello di valutazione Lr o livello massimo Lmass in base a calcoli o misurazioni.[^37]
 
-<sup>2</sup> Le immissioni foniche degli aeroplani sono di regola determinate mediante calcoli. Tali calcoli vanno eseguiti secondo lo stato riconosciuto della tecnica. L’Ufficio federale dell’ambiente raccomanda le procedure di calcolo idonee.[^36]
+<sup>2</sup> Le immissioni foniche degli aeroplani sono di regola determinate mediante calcoli. Tali calcoli vanno eseguiti secondo lo stato riconosciuto della tecnica. L’UFAM raccomanda le procedure di calcolo idonee.[^38]
 
-<sup>3</sup> Le esigenze poste ai metodi di calcolo e agli apparecchi di misura sono rette dall’allegato 2.[^37]
+<sup>3</sup> Le esigenze poste ai metodi di calcolo e agli apparecchi di misura sono rette dall’allegato 2.[^39]
 
 ###### Art. 39 Luogo della determinazione
 
-<sup>1</sup> Per gli edifici, le immissioni foniche devono essere determinate al centro delle finestre aperte dei locali sensibili al rumore. Le immissioni foniche degli aeroplani possono essere determinate anche in prossimità dell’edificio.[^38]
+<sup>1</sup> Per gli edifici, le immissioni foniche devono essere determinate al centro delle finestre aperte dei locali sensibili al rumore. Le immissioni foniche degli aeroplani possono essere determinate anche in prossimità dell’edificio.[^40]
 
 <sup>2</sup> Nelle zone non edificate di zone che richiedono una protezione fonica elevata, le immissioni foniche devono essere determinate ad 1,5 m dal suolo.
 
@@ -572,7 +574,7 @@ Sono inoltre applicabili:
 
 <sup>1</sup>
 
-Nelle zone d’utilizzazione ai sensi degli articoli 14 e seguenti della legge federale del 22 giugno 1979[^39] sulla pianificazione del territorio sono applicabili i seguenti gradi di sensibilità:
+Nelle zone d’utilizzazione ai sensi degli articoli 14 e seguenti della legge federale del 22 giugno 1979[^41] sulla pianificazione del territorio sono applicabili i seguenti gradi di sensibilità:
 
 - a. il grado di sensibilità I nelle zone che richiedono una protezione fonica elevata, segnatamente nelle zone ricreative;
 - b. il grado di sensibilità II nelle zone in cui non sono ammesse aziende moleste, segnatamente le zone destinate all’abitazione e quelle riservate agli edifici e impianti pubblici;
@@ -585,21 +587,21 @@ Nelle zone d’utilizzazione ai sensi degli articoli 14 e seguenti della legge f
 
 <sup>1</sup> I Cantoni provvedono affinché nei regolamenti edili o nei piani d’utilizzazione dei Comuni siano assegnati i gradi di sensibilità alle zone d’utilizzazione.
 
-<sup>2</sup> I gradi di sensibilità devono essere assegnati al momento della delimitazione o della modificazione delle zone d’utilizzazione oppure in occasione di modificazioni del regolamento edile.[^40]
+<sup>2</sup> I gradi di sensibilità devono essere assegnati al momento della delimitazione o della modificazione delle zone d’utilizzazione oppure in occasione di modificazioni del regolamento edile.[^42]
 
 <sup>3</sup> Fino all’assegnazione, i Cantoni stabiliscono caso per caso il grado di sensibilità secondo l’articolo 43.
 
-<sup>4</sup> …[^41]
+<sup>4</sup> …[^43]
 
 # Capitolo 8: Disposizioni finali
 
 ## Sezione 1: Esecuzione
 
-###### Art. 45[^42] Competenze della Confederazione e dei Cantoni[^43]
+###### Art. 45[^44] Competenze della Confederazione e dei Cantoni[^45]
 
 <sup>1</sup> I Cantoni eseguono la presente ordinanza ad eccezione dei compiti da essa attribuiti alla Confederazione.
 
-<sup>2</sup> Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio federale e dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 della legge; sono salve le disposizioni legali sull’obbligo di tutela del segreto.
+<sup>2</sup> Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono in tal ambito anche la presente ordinanza. La collaborazione dell’UFAM e dei Cantoni è retta dall’articolo 41 capoversi 2 e 4 della legge; sono salve le disposizioni legali sull’obbligo di tutela del segreto.
 
 <sup>3</sup>
 
@@ -607,11 +609,11 @@ Per l’esecuzione delle prescrizioni sulla limitazione delle emissioni (art. 4,
 
 - a.
   per gli impianti ferroviari:
-  - 1. il DATEC, se le prescrizioni concernono grandi progetti ferroviari secondo l’allegato della legge federale del 20 dicembre 1957[^44] sulle ferrovie e sono attuate nel quadro di una procedura di approvazione dei piani,
+  - 1. il DATEC, se le prescrizioni concernono grandi progetti ferroviari secondo l’allegato della legge federale del 20 dicembre 1957[^46] sulle ferrovie e sono attuate nel quadro di una procedura di approvazione dei piani,
   - 2. l’Ufficio federale dei trasporti, negli altri casi;
 - b.
   per gli aerodromi civili:
-  - 1. il DATEC, se le prescrizioni concernono edifici e impianti di cui all’articolo 37 della legge federale del 21 dicembre 1948[^45] sulla navigazione aerea, sono utili alla gestione di un aeroporto e sono attuate nel quadro di una procedura di approvazione dei piani,
+  - 1. il DATEC, se le prescrizioni concernono edifici e impianti di cui all’articolo 37 della legge federale del 21 dicembre 1948[^47] sulla navigazione aerea, sono utili alla gestione di un aeroporto e sono attuate nel quadro di una procedura di approvazione dei piani,
   - 2. l’Ufficio federale dell’aviazione civile, negli altri casi;
 - c.
   per le strade nazionali:
@@ -620,25 +622,25 @@ Per l’esecuzione delle prescrizioni sulla limitazione delle emissioni (art. 4,
 - d. per gli impianti della difesa nazionale: il Dipartimento federale della difesa, della protezione della popolazione e dello sport;
 - e.
   per gli impianti elettrici:
-  - 1. l’Ufficio federale dell’energia, nei casi in cui l’Ispettorato federale degli impianti a corrente forte (ESTI) non ha potuto dirimere opposizioni o divergenze con le autorità federali coinvolte secondo l’articolo 16 capoverso 2 lettera b della legge del 24 giugno 1902[^46] sugli impianti elettrici,
+  - 1. l’Ufficio federale dell’energia, nei casi in cui l’Ispettorato federale degli impianti a corrente forte (ESTI) non ha potuto dirimere opposizioni o divergenze con le autorità federali coinvolte secondo l’articolo 16 capoverso 2 lettera b della legge del 24 giugno 1902[^48] sugli impianti elettrici,
   - 2. l’ESTI, negli altri casi;
-- f. per gli impianti a fune secondo l’articolo 2 della legge del 23 giugno 2006[^47] sugli impianti a fune: l’Ufficio federale dei trasporti.[^48]
+- f. per gli impianti a fune secondo l’articolo 2 della legge del 23 giugno 2006[^49] sugli impianti a fune: l’Ufficio federale dei trasporti.[^50]
 
 <sup>4</sup> Se le autorità federali sono competenti per ordinare limitazioni delle emissioni e risanamenti e quelle cantonali lo sono per ordinare provvedimenti d’isolamento acustico, le due autorità concordano tra loro i provvedimenti.
 
-<sup>5</sup> Per le strade nazionali, il DATEC provvede anche all’esecuzione delle prescrizioni concernenti i provvedimenti d’isolamento acustico (art. 10 e 15). Coordina l’esecuzione di tali prescrizioni con i provvedimenti d’isolamento acustico ordinati dai Cantoni.[^49]
+<sup>5</sup> Per le strade nazionali, il DATEC provvede anche all’esecuzione delle prescrizioni concernenti i provvedimenti d’isolamento acustico (art. 10 e 15). Coordina l’esecuzione di tali prescrizioni con i provvedimenti d’isolamento acustico ordinati dai Cantoni.[^51]
 
-###### Art. 45a[^50] Panoramica nazionale dell’inquinamento fonico
+###### Art. 45a[^52] Panoramica nazionale dell’inquinamento fonico
 
-L’Ufficio federale dell’ambiente cura una panoramica nazionale dell’inquinamento fonico. Pubblica una rappresentazione georeferenziata dell’inquinamento fonico in particolare per il rumore del traffico stradale, ferroviario e aereo, nonché per il rumore delle piazze d’armi, di tiro e d’esercizio militari. Aggiorna tale rappresentazione almeno ogni cinque anni.
+L’UFAM cura una panoramica nazionale dell’inquinamento fonico. Pubblica una rappresentazione georeferenziata dell’inquinamento fonico in particolare per il rumore del traffico stradale, ferroviario e aereo, nonché per il rumore delle piazze d’armi, di tiro e d’esercizio militari. Aggiorna tale rappresentazione almeno ogni cinque anni.
 
-###### Art. 46[^51] Geoinformazione
+###### Art. 46[^53] Geoinformazione
 
-L’Ufficio federale dell’ambiente stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^52] sulla geoinformazione.
+L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^54] sulla geoinformazione.
 
 ## Sezione 2: Disposizioni transitorie
 
-###### Art. 47[^53] Impianti fissi ed edifici
+###### Art. 47[^55] Impianti fissi ed edifici
 
 <sup>1</sup> Gli impianti fissi sono considerati nuovi se al momento dell’entrata in vigore della legge la decisione che autorizza l’inizio dei lavori di costruzione non ha ancora valore legale.
 
@@ -648,11 +650,11 @@ L’Ufficio federale dell’ambiente stabilisce i modelli di geodati e i modelli
 
 <sup>4</sup> Per gli edifici che devono essere modificati, gli articoli 31 e 32 capoverso 3 valgono solo se al momento dell’entrata in vigore della legge l’autorizzazione di costruzione non ha ancora valore legale.
 
-###### Art. 48[^54]
+###### Art. 48[^56]
 
-###### Art. 48a[^55]
+###### Art. 48a[^57]
 
-###### Art. 49[^56]
+###### Art. 49[^58]
 
 ## Sezione 3: Entrata in vigore
 
@@ -699,11 +701,11 @@ Allegato 2
 - c. gli effetti del suolo sulla propagazione del suono;
 - d. gli effetti delle costruzioni e degli ostacoli naturali sulla propagazione del suono (attenuazione dovuta agli ostacoli e riflessioni).
 
-<sup>2</sup> L’Ufficio federale dell’ambiente raccomanda alle autorità esecutive metodi di calcolo adeguati in base allo stato della tecnica.
+<sup>2</sup> L’UFAM raccomanda alle autorità esecutive metodi di calcolo adeguati in base allo stato della tecnica.
 
 ## 2 Strumenti di misura
 
-Agli strumenti di misurazione utilizzati per misurare le immissioni foniche si applicano i requisiti previsti nell’ordinanza del 15 febbraio 2006[^57] sugli strumenti di misurazione e nelle relative prescrizioni esecutive del Dipartimento federale di giustizia e polizia.
+Agli strumenti di misurazione utilizzati per misurare le immissioni foniche si applicano i requisiti previsti nell’ordinanza del 15 febbraio 2006[^59] sugli strumenti di misurazione e nelle relative prescrizioni esecutive del Dipartimento federale di giustizia e polizia.
 
 Allegato 3
 
@@ -1112,7 +1114,7 @@ Allegato 7
 - f. fucili a pallini;
 - g. altre armi da fuoco.
 
-<sup>3</sup> Gli impianti di tiro civili sono considerati pubblici se vi vengono effettuati esercizi di tiro conformemente agli articoli 62 e 63 della legge militare del 3 febbraio 1995[^58].
+<sup>3</sup> Gli impianti di tiro civili sono considerati pubblici se vi vengono effettuati esercizi di tiro conformemente agli articoli 62 e 63 della legge militare del 3 febbraio 1995[^60].
 
 ## 2 Valori limite d’esposizione al rumore
 
@@ -1124,7 +1126,7 @@ Allegato 7
 | III | 60 | 65 | 75 |
 | IV | 65 | 70 | 80 |
 
-Per il rumore causato da impianti pubblici secondo la cifra 1 capoverso 3[^59] nei quali le categorie di armi a o b presentano una correzione del livello Ki < -15 non si applica nessun valore d’allarme. Per tali impianti i provvedimenti d’isolamento acustico di cui all’articolo 15 non sono necessari. La correzione del livello Ki determinata è calcolata secondo la cifra 321.
+Per il rumore causato da impianti pubblici secondo la cifra 1 capoverso 3[^61] nei quali le categorie di armi a o b presentano una correzione del livello Ki < -15 non si applica nessun valore d’allarme. Per tali impianti i provvedimenti d’isolamento acustico di cui all’articolo 15 non sono necessari. La correzione del livello Ki determinata è calcolata secondo la cifra 321.
 
 ## 3 Determinazione del livello di valutazione
 
@@ -1321,58 +1323,60 @@ K2 15
 [^2]: Abrogato dal n. I dell’O del 12 apr. 2000, con effetto dal 1° mag. 2000 (RU 2000 1388).
 [^3]: Nuovo testo giusta il n. I dell’O del 23 ago. 2006, in vigore dal 1° nov. 2006 (RU 2006 3693).
 [^4]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
-[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^5]: Nuovo testo giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 582).
 [^6]: Nuovo testo giusta il n. I dell’O del 16 giu. 1997, in vigore dal 1° ago. 1997 (RU 1997 1588).
-[^7]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
-[^8]: Nuovo testo giusta il n. I dell’O del 16 giu. 1997, in vigore dal 1° ago. 1997 (RU 1997 1588).
-[^9]: RS 725.116.2
-[^10]: Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
-[^11]: RS 742.144
-[^12]: Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
-[^13]: RU 2006 3693
-[^14]: Introdotto dal n. I dell’O del 23 ago. 2006 (RU 2006 3693). Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
-[^15]: Abrogato dal n. I dell’O del 1° set. 2004, con effetto dal 1° ott. 2004 (RU 2004 4167).
-[^16]: Nuovo testo giusta il n. I 14 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^7]: Introdotto dal n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 582).
+[^8]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
+[^9]: Nuovo testo giusta il n. I dell’O del 16 giu. 1997, in vigore dal 1° ago. 1997 (RU 1997 1588).
+[^10]: RS 725.116.2
+[^11]: Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
+[^12]: RS 742.144
+[^13]: Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
+[^14]: RU 2006 3693
+[^15]: Introdotto dal n. I dell’O del 23 ago. 2006 (RU 2006 3693). Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
+[^16]: Abrogato dal n. I dell’O del 1° set. 2004, con effetto dal 1° ott. 2004 (RU 2004 4167).
 [^17]: Nuovo testo giusta il n. I 14 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^18]: Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 1° apr. 2018 (RU 2018 965).
-[^19]: RS 725.116.2
-[^20]: Introdotto dal n. I dell’O del 21 feb. 2018 (RU 2018 965). Abrogato dal n. I dell’O del 12 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 293).
-[^21]: Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 1° apr. 2018 (RU 2018 965).
-[^22]: RS 616.1
-[^23]: Abrogato dal n. I dell’O del 16 giu. 1997, con effetto dal 1° ago. 1997 (RU 1997 1588).
-[^24]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
-[^25]: Nuovo testo giusta il n. I dell’O del 16 giu. 1997, in vigore dal 1° ago. 1997 (RU 1997 1588).
-[^26]: Introdotto dal n. I dell’O del 28 nov. 2014, in vigore dal 1° feb. 2015 (RU 2014 4501).
-[^27]: La norma menzionata può essere consultata gratuitamente presso la Società svizzera degli ingegneri e degli architetti (SIA), Selnaustrasse 16, 8027 Zurigo, o ordinata dietro pagamento all’indirizzo Internet: www.sia.ch.
-[^28]: Nuovo testo del per. giusta il n. I dell’O del 12 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1388).
-[^29]: Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
-[^30]: Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
-[^31]: Abrogato dell’art. 15 dell’O del 4 dic. 2015 concernente il risanamento fonico delle ferrovie, con effetto dal 1° gen. 2016 (RU 2015 5691).
+[^18]: Nuova espr. giusta il n. I dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 582). Di detta mod. é tenuto conto in tutto il presente testo.
+[^19]: Nuovo testo giusta il n. I 14 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^20]: Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 1° apr. 2018 (RU 2018 965).
+[^21]: RS 725.116.2
+[^22]: Introdotto dal n. I dell’O del 21 feb. 2018 (RU 2018 965). Abrogato dal n. I dell’O del 12 mag. 2021, con effetto dal 1° lug. 2021 (RU 2021 293).
+[^23]: Nuovo testo giusta il n. I dell’O del 21 feb. 2018, in vigore dal 1° apr. 2018 (RU 2018 965).
+[^24]: RS 616.1
+[^25]: Abrogato dal n. I dell’O del 16 giu. 1997, con effetto dal 1° ago. 1997 (RU 1997 1588).
+[^26]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
+[^27]: Nuovo testo giusta il n. I dell’O del 16 giu. 1997, in vigore dal 1° ago. 1997 (RU 1997 1588).
+[^28]: Introdotto dal n. I dell’O del 28 nov. 2014, in vigore dal 1° feb. 2015 (RU 2014 4501).
+[^29]: La norma menzionata può essere consultata gratuitamente presso la Società svizzera degli ingegneri e degli architetti (SIA), Selnaustrasse 16, 8027 Zurigo, o ordinata dietro pagamento all’indirizzo Internet: www.sia.ch.
+[^30]: Nuovo testo del per. giusta il n. I dell’O del 12 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1388).
+[^31]: Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
 [^32]: Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
-[^33]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
-[^34]: Introdotto dal n. I dell’O del 12 apr. 2000 (RU 2000 1388). Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
-[^35]: Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167 4313).
-[^36]: Introdotto dal n. I dell’O del 12 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1388).
-[^37]: Originario cpv. 2.
-[^38]: La correzione del 7 mag. 2019 concerne soltanto il testo francese (RU 2019 1337).
-[^39]: RS 700
-[^40]: Nuovo testo giusta il n. IV 31 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-[^41]: Abrogato dal n. I dell’O del 27 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3694).
-[^42]: Nuovo testo giusta il n. II 14 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^43]: Introdotta dall’all. 2 n. 9 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^44]: RS 742.101
-[^45]: RS 748.0
-[^46]: RS 734.0
-[^47]: RS 743.01
-[^48]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
-[^49]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
-[^50]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
-[^51]: Nuovo testo giusta l’all. 2 n. 9 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^52]: RS 510.620
-[^53]: Nuovo testo giusta il n. I dell’O del 23 ago. 2006, in vigore dal 1° nov. 2006 (RU 2006 3693).
-[^54]: Abrogato dal n. I dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3223).
-[^55]: Introdotto dal n. I dell’O del 1° set. 2004 (RU 2004 4167). Abrogato dal n. I dell’O del 21 feb. 2018, con effetto dal 1° apr. 2018 (RU 2018 965).
-[^56]: Abrogato dal n. IV 31 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^57]: RS 941.210
-[^58]: RS 510.10
-[^59]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° ago. 2010.
+[^33]: Abrogato dell’art. 15 dell’O del 4 dic. 2015 concernente il risanamento fonico delle ferrovie, con effetto dal 1° gen. 2016 (RU 2015 5691).
+[^34]: Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
+[^35]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
+[^36]: Introdotto dal n. I dell’O del 12 apr. 2000 (RU 2000 1388). Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167).
+[^37]: Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4167 4313).
+[^38]: Introdotto dal n. I dell’O del 12 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1388).
+[^39]: Originario cpv. 2.
+[^40]: La correzione del 7 mag. 2019 concerne soltanto il testo francese (RU 2019 1337).
+[^41]: RS 700
+[^42]: Nuovo testo giusta il n. IV 31 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+[^43]: Abrogato dal n. I dell’O del 27 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3694).
+[^44]: Nuovo testo giusta il n. II 14 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^45]: Introdotta dall’all. 2 n. 9 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^46]: RS 742.101
+[^47]: RS 748.0
+[^48]: RS 734.0
+[^49]: RS 743.01
+[^50]: Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
+[^51]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
+[^52]: Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3223).
+[^53]: Nuovo testo giusta l’all. 2 n. 9 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^54]: RS 510.620
+[^55]: Nuovo testo giusta il n. I dell’O del 23 ago. 2006, in vigore dal 1° nov. 2006 (RU 2006 3693).
+[^56]: Abrogato dal n. I dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3223).
+[^57]: Introdotto dal n. I dell’O del 1° set. 2004 (RU 2004 4167). Abrogato dal n. I dell’O del 21 feb. 2018, con effetto dal 1° apr. 2018 (RU 2018 965).
+[^58]: Abrogato dal n. IV 31 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^59]: RS 941.210
+[^60]: RS 510.10
+[^61]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° ago. 2010.
