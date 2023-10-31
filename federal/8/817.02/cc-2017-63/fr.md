@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/63"
 title: "Ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)"
 short: "ODAlOUs"
 lang: "fr"
-version: "2022-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20220715/fr/xml/fedlex-data-admin-ch-eli-cc-2017-63-20220715-fr-xml-3.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/63/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-63-20231101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance <br>sur les denrées alimentaires et les objets usuels
 
 (ODAlOUs)
 
-du 16 décembre 2016 (Etat le 15 juillet 2022)
+du 16 décembre 2016 (État le 1<sup>er</sup> novembre 2023)
 
 Le Conseil fédéral suisse,
 
-vu la loi fédérale du 20 juin 2014 sur les denrées alimentaires (LDAl)[^1], <br>vu l’art. 29 de la loi du 7 octobre 1983 sur la protection de l’environnement (LPE)[^2], <br>vu les art. 16, al. 2, et 17 de la loi du 21 mars 2003 sur le génie génétique (LGG)[^3], <br>vu les art 4, al. 1, et 7, al. 1, de la loi fédérale du 12 juin 2009 sur la sécurité des produits (LSPro)[^4],<br>en exécution de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^5],
+vu la loi fédérale du 20 juin 2014 sur les denrées alimentaires (LDAl)[^1], <br>vu l’art. 29 de la loi du 7 octobre 1983 sur la protection de l’environnement (LPE)[^2], <br>vu les art. 16, al. 2, et 17 de la loi du 21 mars 2003 sur le génie génétique (LGG)[^3], <br>vu les art 4, al. 1, et 7, al. 1, de la loi fédérale du 12 juin 2009 sur la sécurité des produits (LSPro)[^4], <br>en exécution de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^5],
 
 arrête:
 
@@ -47,7 +47,7 @@ Les ordonnances ci-après priment les dispositions de la présente ordonnance:
 
 - a. l’ordonnance du 23 novembre 2005 sur la production primaire[^6] et les actes législatifs dérivés;
 - b. l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes[^7] et les actes dérivés;
-- c. les ordonnances édictées en application de la loi fédérale du 21 mars 2014 sur les produits de construction (LPCo)[^8]; les prescriptions techniques relatives à la législation alimentaire sont toutefois applicables à l’utilisation, à la mise en service, à l'application ou à l’installation des objets usuels qui sont en même temps des produits de construction au sens de la LPCo.
+- c. les ordonnances édictées en application de la loi fédérale du 21 mars 2014 sur les produits de construction (LPCo)[^8]; les prescriptions techniques relatives à la législation alimentaire sont toutefois applicables à l’utilisation, à la mise en service, à l’application ou à l’installation des objets usuels qui sont en même temps des produits de construction au sens de la LPCo.
 
 ###### Art. 2 Définitions
 
@@ -57,7 +57,7 @@ Dans la présente ordonnance et dans les ordonnances dérivées du Département 
 
 - 1. *établissement du secteur alimentaire:* toute unité d’une entreprise qui fabrique, importe, exporte, transforme, traite, entrepose, transporte, étiquette, promeut, distribue ou remet des denrées alimentaires (manipule des denrées alimentaires);
 - 2. *établissement du secteur des objets usuels:* toute unité d’une entreprise qui fabrique, importe, exporte, transforme, traite, entrepose, transporte, étiquette, promeut, distribue ou remet des objets usuels;
-- 3. *établissement de commerce de détail:* tout établissement du secteur alimentaire ou du secteur des objets usuels qui manipule des denrées alimentaires ou des objets usuels au point de vente ou de remise au consommateur final, tels les commerces, les restaurants, la restauration collective et les cantines, ainsi que les plateformes de distribution vers les es grandes surfaces et les grossistes;
+- 3. *établissement de commerce de détail:* tout établissement du secteur alimentaire ou du secteur des objets usuels qui manipule des denrées alimentaires ou des objets usuels au point de vente ou de remise au consommateur final, tels les commerces, les restaurants, la restauration collective et les cantines, ainsi que les plateformes de distribution vers les grandes surfaces et les grossistes;
 - 4. *établissement de découpe:* établissement de désossage ou de découpe de la viande;
 - 5. *établissements de restauration collective:* tout établissement tel qu’un restaurant, une cantine, une école, un hôpital ou un service de restauration, y compris un véhicule ou un étal fixe ou mobile, dans lequel des denrées alimentaires prêtes à être consommées par le consommateur final sont préparées;
 - 6. *établissement de très petite taille:* un établissement qui ne compte pas plus de 9 collaborateurs;
@@ -905,11 +905,7 @@ Le DFI fixe les exigences de sécurité auxquelles doivent satisfaire:
 - a. les couleurs utilisées pour le tatouage et le maquillage permanent;
 - b. les appareils et instruments utilisés pour le piercing, le tatouage et le maquillage permanent.
 
-###### Art. 63 Lentilles de contact cosmétiques afocales
-
-<sup>1</sup> Les lentilles de contact cosmétiques afocales sont destinées en particulier à modifier la couleur de l’iris ou la forme de la pupille et ne servent pas à corriger la vue.
-
-<sup>2</sup> Le DFI fixe les exigences de sécurité des lentilles de contact cosmétiques afocales.
+###### Art. 63[^54]
 
 ###### Art. 64 Produits textiles et articles en cuir
 
@@ -996,7 +992,7 @@ Le DFI peut fixer pour l’eau destinée à entrer en contact avec le corps huma
 
 ###### Art. 73 Personne responsable
 
-<sup>1</sup> Il y a lieu de désigner, pour chaque établissement du secteur alimentaire et du secteur des objets usuels, une personne responsable ayant une adresse professionnelle en Suisse (art. 2, al. 1, ch. 7).[^54]
+<sup>1</sup> Il y a lieu de désigner, pour chaque établissement du secteur alimentaire et du secteur des objets usuels, une personne responsable ayant une adresse professionnelle en Suisse (art. 2, al. 1, ch. 7).[^55]
 
 <sup>2</sup> À défaut, la sécurité des produits dans l’établissement relève de la responsabilité de la direction de l’établissement ou de l’entreprise.
 
@@ -1044,7 +1040,7 @@ Le devoir d’autocontrôle comprend en particulier les éléments suivants:
 
 ###### Art. 76 Bonnes pratiques d’hygiène
 
-<sup>1</sup> Les bonnes pratiques d’hygiène pour les denrées alimentaires comprennent toutes les mesures qui permettent d’exclure les effets préjudiciables sur les matières premières, les produits intermédiaires, les produits semi-finis et les produits finis. Elles sont régies par le Code d’usages international recommandé du Codex Alimentarius[^55].
+<sup>1</sup> Les bonnes pratiques d’hygiène pour les denrées alimentaires comprennent toutes les mesures qui permettent d’exclure les effets préjudiciables sur les matières premières, les produits intermédiaires, les produits semi-finis et les produits finis. Elles sont régies par le Code d’usages international recommandé du Codex Alimentarius[^56].
 
 <sup>2</sup>
 
@@ -1108,7 +1104,7 @@ Les principes HACCP comprennent les composantes suivantes:
 
 ###### Art. 80
 
-<sup>1</sup> Pour autant que les mêmes objectifs puissent être atteints, l’industrie des denrées alimentaires peut établir des guides par branche d’activitépour se conformer aux exigences des art. 76 à 79.
+<sup>1</sup> Pour autant que les mêmes objectifs puissent être atteints, l’industrie des denrées alimentaires peut établir des guides par branche d’activité pour se conformer aux exigences des art. 76 à 79.
 
 <sup>2</sup> Les guides par branche doivent être approuvés par l’OSAV.
 
@@ -1116,7 +1112,7 @@ Les principes HACCP comprennent les composantes suivantes:
 
 Ils doivent être élaborés en concertation avec les milieux concernés et:
 
-- a. tenir compte des codes des usages pertinents du Codex Alimentarius[^56];
+- a. tenir compte des codes des usages pertinents du Codex Alimentarius[^57];
 - b. garantir la mise en œuvre correcte des procédés visés à l’art. 78, al. 1;
 
 <sup>4</sup> Ils peuvent fixer des exigences simplifiées pour l’autocontrôle à effectuer dans les très petits établissements.
@@ -1129,11 +1125,11 @@ Ils doivent être élaborés en concertation avec les milieux concernés et:
 
 <sup>2</sup> La vérification des mesures d’autocontrôle doit être adaptée au risque pour la sécurité des produits et au volume de la production.
 
-<sup>3</sup> Le DFI peut déclarer obligatoires certaines méthodes d’analyse et de prélèvement d’échantillons.[^57]
+<sup>3</sup> Le DFI peut déclarer obligatoires certaines méthodes d’analyse et de prélèvement d’échantillons.[^58]
 
 ###### Art. 82 Analyses visant à détecter les agents zoonotiques
 
-Les établissements du secteur alimentaire qui procèdent eux-mêmes à des analyses visant à détecter des agents zoonotiques et qui font parallèlement l’objet d’un programme de surveillance au sens de l’art. 11, al. 2, de l’ordonnance du 16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels[^58] sont tenus:
+Les établissements du secteur alimentaire qui procèdent eux-mêmes à des analyses visant à détecter des agents zoonotiques et qui font parallèlement l’objet d’un programme de surveillance au sens de l’art. 11, al. 2, de l’ordonnance du 16 décembre 2016 sur le plan de contrôle national de la chaîne alimentaire et des objets usuels[^59] sont tenus:
 
 - a. d’archiver les résultats et de conserver les souches pendant au moins trois ans;
 - b. de communiquer les résultats ou de remettre les souches à l’autorité compétente, à sa demande.
@@ -1212,7 +1208,7 @@ Si l’eau potable ou l’eau destinée à entrer en contact avec le corps humai
 
 <sup>4</sup> Le DFI peut régler les modalités documentaires.
 
-# Chapitre 4a[^59] Obligations des établissements du secteur des denrées alimentaires et des objets usuels lors des contrôles officiels et autres activités officielles
+# Chapitre 4a[^60] Obligations des établissements du secteur des denrées alimentaires et des objets usuels lors des contrôles officiels et autres activités officielles
 
 ###### Art. 85a
 
@@ -1266,18 +1262,18 @@ Les établissements qui fabriquent, transforment, traitent, entreposent ou trans
 
 ## Section 2 Denrées alimentaires soumises à des contrôles renforcés à l’importation
 
-###### Art. 90[^60] Modalités d’importation
+###### Art. 90[^61] Modalités d’importation
 
 <sup>1</sup>
 
-Toute personne qui importe, par transport aérien via les aéroports de Genève et de Zurich, des denrées alimentaires soumises à des contrôles renforcés en vertu de l’annexe 2 ou 3 de l’ordonnance du 27 mai 2020 sur l’exécution de la législation sur les denrées alimentaires (OELDAl)[^61] doit notifier au préalable par voie électronique à l’autorité compétente pour les contrôles officiels:
+Toute personne qui importe, par transport aérien via les aéroports de Genève et de Zurich, des denrées alimentaires soumises à des contrôles renforcés en vertu de l’annexe 2 ou 3 de l’ordonnance du 27 mai 2020 sur l’exécution de la législation sur les denrées alimentaires (OELDAl)[^62] doit notifier au préalable par voie électronique à l’autorité compétente pour les contrôles officiels:
 
 - a. la date et l’heure prévues de l’arrivée du lot au point d’entrée désigné et les éventuels retards;
 - b. la nature du lot.
 
 <sup>2</sup> L’importateur, visé à l’art. 2, al. 1, let. j, OELDAl, est responsable de la notification préalable. Il peut déléguer cette tâche à une personne assujettie à l’obligation de déclarer.
 
-<sup>3</sup> Pour la notification préalable, il y a lieu de compléter la partie I du formulaire visé aux articles 56 à 58 du règlement (UE) 2017/625[^62] (document sanitaire commun d’entrée, DSCE) dans le *Trade Control and Expert System* (TRACES)[^63]. Le DSCE doit être transmis à l’autorité d’exécution du point d’entrée au plus tard un jour ouvrable avant l’arrivée du lot.
+<sup>3</sup> Pour la notification préalable, il y a lieu de compléter la partie I du formulaire visé aux articles 56 à 58 du règlement (UE) 2017/625[^63] (document sanitaire commun d’entrée, DSCE) dans le *Trade Control and Expert System* (TRACES)[^64]. Le DSCE doit être transmis à l’autorité d’exécution du point d’entrée au plus tard un jour ouvrable avant l’arrivée du lot.
 
 <sup>4</sup> Un émolument supplémentaire indiqué au ch. 1.6 de l’annexe 4 OELDAl est perçu pour le surcroît de travail occasionné par les lots importés ou en transit qui n’ont pas fait l’objet d’une notification préalable.
 
@@ -1300,15 +1296,15 @@ Il y a lieu de mettre à la disposition de l’autorité compétente pour les co
 
 ###### Art. 91 Documents requis
 
-<sup>1</sup> Les denrées alimentaires soumises à des contrôles renforcés en vertu de l’art. 90, al. 1, ne peuvent être importées en Suisse que sur présentation de la partie II du DSCE remplie et signée par le poste d’inspection frontalier.[^64]
+<sup>1</sup> Les denrées alimentaires soumises à des contrôles renforcés en vertu de l’art. 90, al. 1, ne peuvent être importées en Suisse que sur présentation de la partie II du DSCE remplie et signée par le poste d’inspection frontalier.[^65]
 
-<sup>1</sup> <sup>bis</sup> L’original du DSCE accompagne le lot durant son acheminement jusqu’à son arrivée à la destination indiquée dans ledit document. Le DFI peut prévoir des dérogations.[^65]
+<sup>1bis</sup> L’original du DSCE accompagne le lot durant son acheminement jusqu’à son arrivée à la destination indiquée dans ledit document. Le DFI peut prévoir des dérogations.[^66]
 
-<sup>2</sup> Les échantillonnages et analyses visés dans la partie II du formulaire de l’annexe II du règlement (UE) n<sup>o</sup> 669/2009 doivent être effectués conformément au règlement (CE) n<sup>o</sup> 401/2006[^66] ou selon des procédés équivalents.
+<sup>2</sup> Les échantillonnages et analyses visés dans la partie II du formulaire de l’annexe II du règlement (UE) n<sup>o</sup> 669/2009 doivent être effectués conformément au règlement (CE) n<sup>o</sup> 401/2006[^67] ou selon des procédés équivalents.
 
-<sup>3</sup> Les denrées alimentaires soumises à des contrôles renforcés au sens de l’annexe 3 OELDAl doivent être accompagnées non seulement du DSCE, mais aussi du certificat officiel visé à l’annexe IV du règlement d’exécution (UE) 2019/1793[^67]. Celui-ci doit être délivré par les autorités compétentes du pays d’origine ou par les autorités compétentes du pays duquel le lot a été expédié. Il est valable quatre mois à compter de la date de délivrance ou six mois à compter de la date des résultats des analyses de laboratoire.[^68]
+<sup>3</sup> Les denrées alimentaires soumises à des contrôles renforcés au sens de l’annexe 3 OELDAl doivent être accompagnées non seulement du DSCE, mais aussi du certificat officiel visé à l’annexe IV du règlement d’exécution (UE) 2019/1793[^68]. Celui-ci doit être délivré par les autorités compétentes du pays d’origine ou par les autorités compétentes du pays duquel le lot a été expédié. Il est valable quatre mois à compter de la date de délivrance ou six mois à compter de la date des résultats des analyses de laboratoire.[^69]
 
-<sup>3bis</sup> Chaque lot au sens de l’annexe 3 OELDAl doit porter un code d’identification. Ce code doit se référer au certificat officiel qui accompagne le lot. Il doit figurer sur chaque emballage ou autre unité d’emballage du lot. Si un emballage contient plusieurs autres unités d’emballage, le code peut apparaitre sur l’emballage principal.[^69]
+<sup>3bis</sup> Chaque lot au sens de l’annexe 3 OELDAl doit porter un code d’identification. Ce code doit se référer au certificat officiel qui accompagne le lot. Il doit figurer sur chaque emballage ou autre unité d’emballage du lot. Si un emballage contient plusieurs autres unités d’emballage, le code peut apparaitre sur l’emballage principal.[^70]
 
 <sup>4</sup> Le certificat d’exportation doit être rédigé dans l’une des langues officielles de la Confédération ou en anglais.
 
@@ -1319,7 +1315,7 @@ Il y a lieu de mettre à la disposition de l’autorité compétente pour les co
 L’OSAV peut édicter des dispositions sur:
 
 - a. les procédures à respecter pour garantir la traçabilité;
-- b. les documents qui doivent accompagner les marchandises lorsque des échantillons ont été prélevés par les autorités compétentes.[^70]
+- b. les documents qui doivent accompagner les marchandises lorsque des échantillons ont été prélevés par les autorités compétentes.[^71]
 
 # Chapitre 6 Délégation de la compétence législative et procédure de décision
 
@@ -1337,7 +1333,7 @@ Le DFI détermine celles de ses dispositions administratives ou techniques que l
 
 ###### Art. 94 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels[^71] est abrogée.
+<sup>1</sup> L’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels[^72] est abrogée.
 
 <sup>2</sup> La modification d’autres actes est réglée en annexe.
 
@@ -1351,9 +1347,9 @@ Un délai transitoire d’un an à compter de l’entrée en vigueur de la prés
 - b. à l’interdiction de mettre sur le marché des produits cosmétiques si la formulation finale ou des ingrédients de celle-ci ont été testés sur des animaux (art. 59);
 - c. au devoir d’annonce incombant aux établissements qui proposent un service de tatouage ou de maquillage permanent (art. 62);
 - d. à la désignation d’une personne responsable ayant une adresse professionnelle en Suisse si la personne responsable avait auparavant une adresse professionnelle ou son domicile à l’étranger (art. 73, al. 1);
-- e.[^72] ...
+- e.[^73] …
 
-<sup>1bis</sup> Un délai transitoire de trois ans à compter de l’entrée en vigueur de la présente ordonnance s’applique aux dispositions relatives à l’importation de denrées alimentaires soumises à des contrôles renforcés (art. 90 et 91).[^73]
+<sup>1bis</sup> Un délai transitoire de trois ans à compter de l’entrée en vigueur de la présente ordonnance s’applique aux dispositions relatives à l’importation de denrées alimentaires soumises à des contrôles renforcés (art. 90 et 91).[^74]
 
 <sup>2</sup> Un délai transitoire de quatre ans à compter de l’entrée en vigueur de la présente ordonnance s’applique à la composition, à l’étiquetage et à la publicité des denrées alimentaires et des objets usuels, à condition que le délai transitoire prévu à l’al. 1, let. a, ne s’applique pas; les denrées alimentaires et les objets usuels composés et étiquetés en vertu du droit en vigueur peuvent encore être remis aux consommateurs, après l’échéance du délai transitoire, jusqu’à épuisement des stocks.
 
@@ -1368,9 +1364,13 @@ Dans certains domaines, le DFI peut prévoir d’autres délais transitoires:
 
 <sup>5</sup> Les autorisations délivrées selon l’ancien droit pour une durée indéterminée doivent être renouvelées d’ici au 30 avril 2021. Elles expirent si aucune demande de renouvellement n’a été déposée jusqu’à cette date.
 
-###### Art. 95a[^74] Disposition transitoire de la modification du 27 mai 2020
+###### Art. 95a[^75] Disposition transitoire de la modification du 27 mai 2020
 
 Les denrées alimentaires non conformes à la modification du 27 mai 2020 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 30 juin 2021 et remises au consommateur jusqu’à épuisement des stocks.
+
+###### Art. 95b[^76] Disposition transitoire relative à la modification du 29 septembre 2023
+
+Tant que les lentilles de contact cosmétiques afocales peuvent être commercialisées sans certificat de conformité conformément à l’art. 106 de l’ordonnance du 1<sup>er</sup> juillet 2020 sur les dispositifs médicaux[^77], les exigences établies par le DFI en vertu de l’ancien art. 63 de la présente ordonnance demeurent applicables. Le contrôle de ces exigences est effectué par les autorités d’exécution au sens de la législation sur les denrées alimentaires et les objets usuels.
 
 ###### Art. 96 Entrée en vigueur
 
@@ -1384,7 +1384,7 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^75]
+…[^78]
 
 [^1]: RS 817.0
 [^2]: RS 814.01
@@ -1420,8 +1420,8 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^32]: Introduite par le ch. I de l’O du 29 juin 2022, en vigueur depuis le 15 juil. 2022 (RO 2022 396).
 [^33]: 2010/791/UE: décision de la commission du 20 décembre 2010 établissant la liste des produits visés à l’annexe XII, point III 1, deuxième alinéa, du règlement (CE) n° 1234/2007 du Conseil, JO L 336 du 21.12.2010, p. 55.
 [^34]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^35]: www.codexalimentarius.org, Norme générale du Codex pour les denrées alimentaires irradiées, Codex Stan 106-1983, modifiée en dernier lieu en 2003; www.codexalimentarius.org, Code d’usages international recommandé – principes généraux d’hygiène alimentaire 1-1969, modifié en dernier lieu en 2003.
-[^36]: www.codexalimentarius.org, Code d’usages international recommandé pour le traitement des aliments par irradiation (CAC/RCP 19-1979)
+[^35]: www.codexalimentarius.org , Norme générale du Codex pour les denrées alimentaires irradiées, Codex Stan 106-1983, modifiée en dernier lieu en 2003; www.codexalimentarius.org , Code d’usages international recommandé – principes généraux d’hygiène alimentaire 1-1969, modifié en dernier lieu en 2003.
+[^36]: www.codexalimentarius.org , Code d’usages international recommandé pour le traitement des aliments par irradiation (CAC/RCP 19-1979)
 [^37]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
 [^38]: RS 455
 [^39]: RS 818.101
@@ -1439,25 +1439,28 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^51]: Erratum du 16 juil. 2019 (RO 2019 2193).
 [^52]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
 [^53]: Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre 2009 relatif aux produits cosmétiques, JO L 342 du 22.12.2009, p. 59, dans la version en vigueur dans l’UE.
-[^54]: L’erratum du 2 mai 2017 ne concerne que le texte italien (RO 2017 2695).
-[^55]: www.codexalimentarius.org; Code d’usages international recommandé – principes généraux d’hygiène alimentaire 1-1969; modifié en dernier lieu en 2003.
-[^56]: www.codexalimentarius.org; Code d’usages international recommandé – principes généraux d’hygiène alimentaire 1-1969; modifié en dernier lieu en 2003.
-[^57]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^58]: [RO 2017 339; 2018 4171 annexe 2 ch. 2, 4209 annexe 8 ch. 5. RO 2020 2441 art. 22]. Voir actuellement art. 18 al. 2 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels (RS 817.032).
-[^59]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^61]: RS 817.042
-[^62]: Voir la note de bas de page relative à l’art. 2, al. 4, let. e.
-[^63]: Règlement d’exécution (UE) 2019/1715 de la Commission du 30 septembre 2019 établissant les règles de fonctionnement du système de gestion de l’information sur les contrôles officiels et de ses composantes (règlement IMSOC), JO L 261 du 14.10.2019, p. 37.
-[^64]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^65]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^66]: Règlement (CE) no 401/2006 de la Commission du 23 février 2006 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en mycotoxines des denrées alimentaires, JO L 70 du 9.3.2006, p. 12; modifié en dernier lieu par le règlement (UE) no 519/2014, JO L 147 du 17.05.2014, p. 29.
-[^67]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) n° 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) n° 669/2009, (UE) n° 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89.
-[^68]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^69]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^54]: Abrogé par l’annexe ch. 3 de l’O du 29 sept. 2023, avec effet au 1er nov. 2023 (RO 2023 576).
+[^55]: L’erratum du 2 mai 2017 ne concerne que le texte italien (RO 2017 2695).
+[^56]: www.codexalimentarius.org ; Code d’usages international recommandé – principes généraux d’hygiène alimentaire 1-1969; modifié en dernier lieu en 2003.
+[^57]: www.codexalimentarius.org ; Code d’usages international recommandé – principes généraux d’hygiène alimentaire 1-1969; modifié en dernier lieu en 2003.
+[^58]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^59]: [RO 2017 339; 2018 4171 annexe 2 ch. 2, 4209 annexe 8 ch. 5. RO 2020 2441 art. 22]. Voir actuellement art. 18 al. 2 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels (RS 817.032).
+[^60]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^62]: RS 817.042
+[^63]: Voir la note de bas de page relative à l’art. 2, al. 4, let. e.
+[^64]: Règlement d’exécution (UE) 2019/1715 de la Commission du 30 septembre 2019 établissant les règles de fonctionnement du système de gestion de l’information sur les contrôles officiels et de ses composantes (règlement IMSOC), JO L 261 du 14.10.2019, p. 37.
+[^65]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^66]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^67]: Règlement (CE) no 401/2006 de la Commission du 23 février 2006 portant fixation des modes de prélèvement d’échantillons et des méthodes d’analyse pour le contrôle officiel des teneurs en mycotoxines des denrées alimentaires, JO L 70 du 9.3.2006, p. 12; modifié en dernier lieu par le règlement (UE) no 519/2014, JO L 147 du 17.05.2014, p. 29.
+[^68]: Règlement d’exécution (UE) 2019/1793 de la Commission du 22 octobre 2019 relatif au renforcement temporaire des contrôles officiels et aux mesures d’urgence régissant l’entrée dans l’Union de certains biens provenant de certains pays tiers, mettant en œuvre les règlements (UE) 2017/625 et (CE) n° 178/2002 du Parlement européen et du Conseil et abrogeant les règlements (CE) n° 669/2009, (UE) n° 884/2014, (UE) 2015/175, (UE) 2017/186 et (UE) 2018/1660 de la Commission, JO L 277 du 29.10.2019, p. 89.
+[^69]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
 [^70]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^71]: [RO 2005 5451, 2006 4909, 2007 1469 annexe 4 ch. 47, 2008 789 4377 annexe 5 ch. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 annexe 2 ch. II 3, 2012 4713 6809, 2013 3041 ch. I 7 3669, 2014 1691 annexe 3 ch. II 4 2073 annexe 11 ch. 3, 2015 5201, annexe ch. II 2 2016 277 annexe ch. 5].
-[^72]: Abrogée par le ch. I de l’O du 28 mars 2018, avec effet au 1er mai 2018 (RO 2018 1243).
-[^73]: Introduit par le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1243).
-[^74]: Introduit par le ch. I de l’O du 16 avr. 2020 (RO 2020 1243). Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
-[^75]: Les mod. peuvent être consultées au RO 2017 283.
+[^71]: Introduit par le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^72]: [RO 2005 5451, 2006 4909, 2007 1469 annexe 4 ch. 47, 2008 789 4377 annexe 5 ch. 8 5167 6025, 2009 1611, 2010 4611, 2011 5273 art. 37 5803 annexe 2 ch. II 3, 2012 4713 6809, 2013 3041 ch. I 7 3669, 2014 1691 annexe 3 ch. II 4 2073 annexe 11 ch. 3, 2015 5201, annexe ch. II 2 2016 277 annexe ch. 5].
+[^73]: Abrogée par le ch. I de l’O du 28 mars 2018, avec effet au 1er mai 2018 (RO 2018 1243).
+[^74]: Introduit par le ch. I de l’O du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1243).
+[^75]: Introduit par le ch. I de l’O du 16 avr. 2020 (RO 2020 1243). Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2229).
+[^76]: Introduit par l’annexe ch. 3 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 576).
+[^77]: RS 812.213
+[^78]: Les mod. peuvent être consultées au RO 2017 283.
