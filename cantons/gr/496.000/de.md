@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.000"
 title: "Gesetz über den Natur- und Heimatschutz im Kanton Graubünden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/46144/de"
+version: "2023-11-01"
+source: "https://www.lexfind.ch/tolv/242203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8630"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz über den Natur- und Heimatschutz im Kanton
 Graubünden (Kantonales Natur- und Heimatschutzgesetz,
 KNHG)
-Vom 19. Oktober 2010 (Stand 1. Januar 2013)
+Vom 19. Oktober 2010 (Stand 1. November 2023)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 und Art. 81 Abs. 3 der Kantonsverfassung2),
@@ -40,7 +40,7 @@ die Förderung von Massnahmen zu Gunsten von Natur und Landschaft, der
 Denkmalpflege und der Archäologie.
 2
 Dieses Gesetz ergänzt die Bundesgesetzgebung über den Natur- und Heimatschutz
-(Bundesgesetzgebung) 4) und regelt deren Vollzug.
+(Bundesgesetzgebung)4) und regelt deren Vollzug.
 
 1)
 2)
@@ -60,7 +60,7 @@ SR 451
 Art. 2
 Zuständigkeit
 1
-Der Kanton vollzieht die Bundesgesetzgebung 2) sowie die kantonale Natur- und
+Der Kanton vollzieht die Bundesgesetzgebung5) sowie die kantonale Natur- und
 Heimatschutzgesetzgebung, soweit dafür nicht das kantonale Recht die Gemeinden
 für zuständig erklärt.
 2
@@ -74,7 +74,7 @@ Erfüllung von öffentlichen Aufgaben
 Der Kanton und die Gemeinden sorgen bei der Erfüllung ihrer Aufgaben dafür,
 dass schutzwürdige Landschaften, die Lebensräume der einheimischen Tiere und
 Pflanzen (Biotope), wertvolle Ortsbilder, Gebäudegruppen und Einzelbauten, deren
-Umgebung sowie archäologische Fundstellen geschont und, wo das öffentliche In teresse an ihrer Erhaltung überwiegt, soweit als möglich erhalten werden. Bei diesen
+Umgebung sowie archäologische Fundstellen geschont und, wo das öffentliche Interesse an ihrer Erhaltung überwiegt, soweit als möglich erhalten werden. Bei diesen
 Massnahmen ist schutzwürdigen land- und forstwirtschaftlichen Interessen Rechnung zu tragen.
 2
 Sie erfüllen diese Aufgabe namentlich:
@@ -98,11 +98,15 @@ kantonale Inventare der schutzwürdigen Objekte (Schutzobjekte). Die Inventare
 werden periodisch nachgeführt und den veränderten Verhältnissen angepasst.
 2
 Die Aufnahme eines Objektes in ein kantonales Inventar stützt sich auf Kriterien
-wie Seltenheit, Vielfalt, Gefährdung, Eigenart, ästhetische Werte, Lage, Grösse, ökologische Funktion und wissenschaftliche Bedeutung.
+wie Seltenheit, Vielfalt, Gefährdung, Eigenart, ästhetische Werte, Lage, Grösse,
+ökologische Funktion und wissenschaftliche Bedeutung.
+2bis
+Neben den in Artikel 4 Absatz 2 genannten Kriterien bedarf die Aufnahme eines
+Objekts in das kantonale Bauinventar eines äusserst hohen wissenschaftlichen, kulturellen oder heimatkundlichen Werts (zwei von drei Kriterien müssen kumulativ erfüllt sein). *
 3
 Die Inventare enthalten eine Umschreibung der Objekte, der Schutzziele, der massgeblichen Kriterien für ihre Einstufung sowie ihres Schutzstatus.
 
-2)
+5)
 
 2
 
@@ -115,7 +119,7 @@ Art. 5
 Der Kanton legt neue Inventare sowie Nachführungen in den betroffenen Gemeinden und beim Kanton während 30 Tagen öffentlich auf und gibt die Auflage im amtlichen Publikationsorgan der Gemeinde und im Kantonsamtsblatt bekannt. Die
 betroffenen Grundeigentümerinnen und Grundeigentümer werden benachrichtigt.
 2
-Während der Auflage haben die Gemeinden und die betroffenen Grundeigentüme rinnen und Grundeigentümer Gelegenheit zur Stellungnahme.
+Während der Auflage haben die Gemeinden und die betroffenen Grundeigentümerinnen und Grundeigentümer Gelegenheit zur Stellungnahme.
 3
 Die Ergebnisse des Auflageverfahrens sowie die Nachführungen werden den
 Gemeinden und den Mitwirkenden in geeigneter Form bekannt gegeben.
@@ -195,7 +199,7 @@ oder erdgeschichtlicher Bedeutung auszeichnen.
 Art. 11
 Kantonales Inventar
 1
-Der Kanton erstellt und führt ein Inventar der schutzwürdigen Objekte von regio naler Bedeutung.
+Der Kanton erstellt und führt ein Inventar der schutzwürdigen Objekte von regionaler Bedeutung.
 2
 Er berücksichtigt dabei die Inventare und Sachpläne des Bundes, die Richt- und
 Nutzungspläne des Kantons und der Gemeinden, die Inventare der Gemeinden sowie
@@ -231,7 +235,7 @@ Art. 14
 1
 Ist es den Verursachenden des Eingriffs nicht möglich oder zumutbar, für Realersatz zu sorgen, werden sie von der zuständigen Behörde verpflichtet, eine Ersatzabgabe zu leisten.
 2
-Die für die Bewilligung des Eingriffs zuständige Behörde legt auf Antrag der Fach stelle die Höhe der Ersatzabgabe fest. Diese richtet sich nach den Aufwendungen für
+Die für die Bewilligung des Eingriffs zuständige Behörde legt auf Antrag der Fachstelle die Höhe der Ersatzabgabe fest. Diese richtet sich nach den Aufwendungen für
 Realersatz.
 3
 Die aus den Ersatzabgaben fliessenden Erträge sind vollumfänglich für Aufwertungsmassnahmen an Schutzobjekten zu reservieren.
@@ -242,12 +246,11 @@ Art. 15
 Schutzobjekte
 1
 Objekte des Biotopschutzes (Schutzobjekte) sind die schutzwürdigen Lebensräume
-im Sinne der Bundesgesetzgebung1).
+im Sinne der Bundesgesetzgebung6).
 Art. 16
 Kantonales Inventar
 1
-Der Kanton erstellt und führt in Anwendung der Bundesgesetzgebung 2) ein Inventar
-der schutzwürdigen Biotope von regionaler und lokaler Bedeutung.
+Der Kanton erstellt und führt in Anwendung der Bundesgesetzgebung 7) ein Inventar der schutzwürdigen Biotope von regionaler und lokaler Bedeutung.
 2
 Er berücksichtigt dabei die Inventare und Sachpläne des Bundes, die Richt- und
 Nutzungspläne des Kantons und der Gemeinden sowie Daten aus Projekten.
@@ -256,8 +259,8 @@ Vernetzung und ökologischer Ausgleich
 1
 Kanton und Gemeinden treffen Massnahmen zur Vernetzung isolierter Lebensräume und ihrer Lebensgemeinschaften.
 
-1)
-2)
+6)
+7)
 
 SR 451
 SR 451
@@ -291,7 +294,7 @@ Art. 19
 1
 Ist es den Verursachenden des Eingriffs nicht möglich oder zumutbar, für Realersatz zu sorgen, werden sie von der zuständigen Behörde verpflichtet, eine Ersatzabgabe zu leisten.
 2
-Die für die Bewilligung des Eingriffs zuständige Behörde legt auf Antrag der Fach stelle die Höhe der Ersatzabgabe fest. Diese richtet sich nach den Aufwendungen für
+Die für die Bewilligung des Eingriffs zuständige Behörde legt auf Antrag der Fachstelle die Höhe der Ersatzabgabe fest. Diese richtet sich nach den Aufwendungen für
 Realersatz.
 3
 Die aus den Ersatzabgaben fliessenden Erträge sind vollumfänglich für Aufwertungsmassnahmen an Schutzobjekten zu reservieren.
@@ -367,7 +370,7 @@ vorgeschichtliche und geschichtliche Stätten sowie Gebiete von archäologischer
 
 3.2. DENKMALPFLEGE
 Art. 25
-Kantonales Inventar
+Kantonales Bauinventar *
 1
 Der Kanton erstellt und führt ein Inventar der schutzwürdigen Bauten und Anlagen.
 2
@@ -417,7 +420,7 @@ d)
 geboten sind durch Verhältnisse, welche die Einhaltung des Schutzzieles als
 unzumutbar erscheinen lassen.
 3
-Das Verfahren richtet sich nach den Bestimmungen der kantonalen Raumplanungsgesetzgebung1) über Gesuche für koordinationsbedürftige Zusatzbewilligungen.
+Das Verfahren richtet sich nach den Bestimmungen der kantonalen Raumplanungsgesetzgebung8) über Gesuche für koordinationsbedürftige Zusatzbewilligungen.
 
 3.3. BEWEGLICHE KULTURGÜTER
 Art. 30
@@ -438,7 +441,7 @@ c)
 wenn der Gegenstand aus dem Kantonsgebiet ausgeführt wird.
 2
 Die Veräusserung und die Ausfuhr der Gegenstände sind dem zuständigen Departement rechtzeitig anzuzeigen.
-1)
+8)
 
 BR 801.100
 
@@ -467,7 +470,7 @@ Sämtliche archäologischen Ausgrabungen im Kanton stehen unter der Aufsicht des
 Kantons.
 2
 Wer unbefugt archäologische Ausgrabungen durchführt, namentlich Fundschichten
-stört, haftet dem Kanton für den Aufwand, den die Bergung und die wissenschaftli che Untersuchung der betroffenen Objekte sowie die Sicherung der Fundstelle ver ursachen.
+stört, haftet dem Kanton für den Aufwand, den die Bergung und die wissenschaftliche Untersuchung der betroffenen Objekte sowie die Sicherung der Fundstelle verursachen.
 3
 Die Ergebnisse der Ausgrabungen sind wissenschaftlich auszuwerten, zu dokumentieren und nach Möglichkeit zu publizieren.
 Art. 35
@@ -493,8 +496,8 @@ Eigentum des Kantons.
 496.000
 2
 
-Wer archäologische Funde entdeckt, hat dies unverzüglich der kantonalen Fachstelle zu melden. Finderinnen und Finder solcher Gegenstände haben Anspruch auf eine
-angemessene Vergütung.
+Wer archäologische Funde entdeckt, hat dies unverzüglich der kantonalen Fachstelle zu melden. Finderinnen und Finder solcher Gegenstände haben Anspruch auf
+eine angemessene Vergütung.
 3
 Die kantonale Fachstelle hat die Funde zu untersuchen, zu inventarisieren, soweit
 nötig instand zu stellen, zu konservieren sowie fachgemäss aufzubewahren.
@@ -645,10 +648,10 @@ c)
 angemessenen Ersatz zu leisten, wenn die Wiederherstellung nicht möglich
 ist.
 2
-Wenn gleichzeitig ein Verstoss gegen Bestimmungen der Raumplanungsgesetzgebung vorliegt, findet das Verfahren gemäss Artikel 94 des Raumplanungsgesetzes 1)
+Wenn gleichzeitig ein Verstoss gegen Bestimmungen der Raumplanungsgesetzgebung vorliegt, findet das Verfahren gemäss Artikel 94 des Raumplanungsgesetzes9)
 für den Kanton Graubünden Anwendung.
 
-1)
+9)
 
 BR 801.100
 
@@ -662,12 +665,12 @@ Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 a)
 Gesetz über die Förderung des Natur- und Heimatschutzes vom 24. Oktober
-19651);
+196510);
 b)
-Gesetz über den Schutz von Pflanzen und Pilzen vom 8. Juni 19752).
+Gesetz über den Schutz von Pflanzen und Pilzen vom 8. Juni 197511).
 Art. 49
 
-Änderung bisherigen Rechts3)
+Änderung bisherigen Rechts12)
 
 Art. 50 *
 Aufhebung des Natur- und Heimatschutzfonds
@@ -677,23 +680,23 @@ werden der Spezialfinanzierung Landeslotterie zugeführt.
 Art. 51
 Referendum und Inkrafttreten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum 4).
+Dieses Gesetz untersteht dem fakultativen Referendum13).
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 5).
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes14).
 
-1)
-2)
-3)
-4)
-5)
-
-14
+10)
 
 AGS 1966, 92
 AGS 1975, 813
+12)
 Änderungen bisherigen Rechts werden nicht aufgeführt.
+13)
 Die Referendumsfrist ist am 26. Januar 2011 unbenutzt abgelaufen.
+14)
 Mit RB vom 18. April 2011 auf den 1. Mai 2011 in Kraft gesetzt.
+11)
+
+14
 
 496.000
 
@@ -703,27 +706,36 @@ Beschluss
 25.09.2012
 25.09.2012
 06.11.2012
+17.10.2022
+17.10.2022
 
 Inkrafttreten
 01.05.2011
 01.12.2012
 01.12.2012
 01.01.2013
+01.11.2023
+01.11.2023
 
 Element
 Erlass
 Art. 41 Abs. 3
 Art. 50
 Art. 17a
+Art. 4 Abs. 2bis
+Art. 25
 
 Änderung
 Erstfassung
 geändert
 totalrevidiert
 eingefügt
+eingefügt
+Titel geändert
 
 AGS Fundstelle
--
+2023-032
+2023-032
 
 15
 
@@ -732,7 +744,9 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 4 Abs. 2bis
 Art. 17a
+Art. 25
 Art. 41 Abs. 3
 Art. 50
 
@@ -740,21 +754,29 @@ Art. 50
 
 Beschluss
 19.10.2010
+17.10.2022
 06.11.2012
+17.10.2022
 25.09.2012
 25.09.2012
 
 Inkrafttreten
 01.05.2011
+01.11.2023
 01.01.2013
+01.11.2023
 01.12.2012
 01.12.2012
 
 Änderung
 Erstfassung
 eingefügt
+eingefügt
+Titel geändert
 geändert
 totalrevidiert
 
 AGS Fundstelle
+2023-032
+2023-032
 -
