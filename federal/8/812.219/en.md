@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/291"
 title: "Ordinance of 26 May 2022 on In Vitro Diagnostic Medical Devices (IvDO)"
 short: "IvDO"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2022-291-20230901-en-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20231101/en/xml/fedlex-data-admin-ch-eli-cc-2022-291-20231101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on In Vitro Diagnostic Medical Devices
 
 (IvDO)
 
-of 4 May 2022 (Status as of 1 September 2023)
+of 4 May 2022 (Status as of 1 November 2023)
 
 The Swiss Federal Council,
 
@@ -86,7 +86,7 @@ In this Ordinance:
 - b. *placing on the market* means the first making available of a device, other than a device for performance study, on the Swiss market;
 - c. *putting into service* means the stage at which a device, other than a device for performance study, has been made available to the final user as being ready for use on the Swiss market for the first time for its intended purpose;
 - d. *maintenance* means measures such as preventive maintenance, software updates, inspection, repair, preparation for first use and reprocessing for reuse or measures to keep a device in functional condition or restore it to functional condition;
-- e. *manufacturer* means a natural or legal person who manufactures or fully refurbishes a device or has a device designed, manufactured or fully refurbished, and markets that device under its name or trademark; this definition is subject to the clarifying explanations and exceptions set out in Article 16 paragraphs 1 and 2 of Regulation (EU) 2017/746[^9] (EU-IVDR);
+- e.[^9] *manufacturer* means a natural or legal person who manufactures or fully refurbishes a device or has a device designed, manufactured or fully refurbished, and markets that device under its name or trademark; this definition is subject to the clarifying explanations and exceptions set out in Article 16 paragraphs 1 and 2 of Regulation (EU) 2017/746[^10] (EU-IVDR);
 - f. *authorised representative* means any natural or legal person domiciled in Switzerland who has received and accepted a written mandate from a manufacturer located abroad to act on the manufacturer's behalf in relation to specified tasks with regard to the latter's obligations under this Ordinance;
 - g. *importer* means any natural or legal person domiciled in Switzerland that places a device from abroad on the Swiss market;
 - h. *distributor* means any natural or legal person in the supply chain, other than the manufacturer or the importer, that makes a device available on the Swiss market, up until the point of putting into service;
@@ -100,7 +100,7 @@ In this Ordinance:
 
 ###### Art. 5 References to European legislation
 
-<sup>1</sup> The equivalent terms specified in Annex 1 and as used in EU-IVDR<sup>[^10]</sup> and this Ordinance shall apply.
+<sup>1</sup> The equivalent terms specified in Annex 1 and as used in EU-IVDR<sup>[^11]</sup> and this Ordinance shall apply.
 
 <sup>2</sup> Where this Ordinance makes reference to provisions of EU-IVDR which, in turn, refer to other provisions of EU-IVDR or other EU legislative acts, those provisions shall also apply. The version in the footnote to Article 4 paragraph 1 letter e is authoritative for references to EU-IVDR, while the versions of the relevant EU acts set out in Annex 2 point 1 apply to references to other EU acts. This provision excludes onward references to the EU acts listed in Annex 2 number 2; here the Swiss provisions listed in the Annex shall apply.
 
@@ -112,9 +112,9 @@ In this Ordinance:
 
 <sup>1</sup> A device may be placed on the market or put into service only if it complies with this Ordinance when duly supplied and properly installed, maintained and used in accordance with its intended purpose.
 
-<sup>2</sup> Devices shall meet the general safety and performance requirements set out in Annex I to EU-IVDR<sup>[^11]</sup>, taking into account its intended purpose.
+<sup>2</sup> Devices shall meet the general safety and performance requirements set out in Annex I to EU-IVDR<sup>[^12]</sup>, taking into account its intended purpose.
 
-<sup>3</sup> If the device complies with the applicable technical standards or common specifications designated by the Swiss Agency for Therapeutic Products (Swissmedic), or relevant sections thereof, or with pharmacopoeial requirements in accordance with the Pharmacopoeia Ordinance of 17 October 2001[^12], then the device shall be presumed to comply with those requirements of this Ordinance covered by the applicable designated technical standards or common specifications, or relevant sections thereof, or by the pharmacopoeial requirements.
+<sup>3</sup> If the device complies with the applicable technical standards or common specifications designated by the Swiss Agency for Therapeutic Products (Swissmedic), or relevant sections thereof, or with pharmacopoeial requirements in accordance with the Pharmacopoeia Ordinance of 17 October 2001[^13], then the device shall be presumed to comply with those requirements of this Ordinance covered by the applicable designated technical standards or common specifications, or relevant sections thereof, or by the pharmacopoeial requirements.
 
 <sup>4</sup> The presumption in paragraph 3 also applies to compliance with the system or process requirements to be fulfilled in accordance with this Ordinance by economic operators, including requirements relating to quality management systems, risk management, post-market surveillance systems, performance studies, clinical evidence or post-market performance follow-up.
 
@@ -140,11 +140,11 @@ A device is deemed to be supplied via an information society service if that ser
 
 ###### Art. 8 Specific requirements
 
-Devices that are also machines within the meaning of Article 1 of the Machine Ordinance of 2 April 2008[^13] must satisfy the relevant general safety and health protection requirements of the Machine Ordinance where these requirements are more specific than those of Chapter II of Annex I to EU-IVDR[^14].
+Devices that are also machines within the meaning of Article 1 of the Machine Ordinance of 2 April 2008[^14] must satisfy the relevant general safety and health protection requirements of the Machine Ordinance where these requirements are more specific than those of Chapter II of Annex I to EU-IVDR[^15].
 
 ###### Art. 9 Devices manufactured and used in healthcare institutions
 
-<sup>1</sup> Devices manufactured and used solely within healthcare institutions, with the exception of devices for performance studies, are deemed to have been put into service. Such devices are subject to the pertinent general safety and performance requirements of Annex I EU-IVDR<sup>[^15]</sup>, but not to any of the other requirements set out in this Ordinance, provided the requirements of Article 5 paragraph 5 letters a–i EU-IVDR are fulfilled.
+<sup>1</sup> Devices manufactured and used solely within healthcare institutions, with the exception of devices for performance studies, are deemed to have been put into service. Such devices are subject to the pertinent general safety and performance requirements of Annex I EU-IVDR<sup>[^16]</sup>, but not to any of the other requirements set out in this Ordinance, provided the requirements of Article 5 paragraph 5 letters a–i EU-IVDR are fulfilled.
 
 <sup>2</sup> The documentation specified in Article 5 paragraph 5 letter g EU-IVDR is required for devices of all classes in accordance with Article 14.
 
@@ -174,14 +174,14 @@ Healthcare institutions that manufacture and use devices as specified in Article
 
 ###### Art. 12 Conformity marking and identification number
 
-<sup>1</sup> Devices placed on the market in Switzerland or made available on the Swiss market must bear a conformity marking in accordance with Annex 4. The conformity marking presented in Annex V to EU-IVDR[^16] is also a permissible conformity marking.
+<sup>1</sup> Devices placed on the market in Switzerland or made available on the Swiss market must bear a conformity marking in accordance with Annex 4. The conformity marking presented in Annex V to EU-IVDR[^17] is also a permissible conformity marking.
 
 <sup>2</sup>
 
 The following must not bear a conformity marking:
 
 - a. devices exclusively for demonstration and presentation purposes;
-- b. devices for performance studies, subject to the provisions of Article 6*a* of the Ordinance of 1 July 2020[^17] on Clinical Trials with Medical Devices;
+- b. devices for performance studies, subject to the provisions of Article 6*a* of the Ordinance of 1 July 2020[^18] on Clinical Trials with Medical Devices;
 - c. devices in accordance with Article 9.
 
 <sup>3</sup> Where the conformity of a device has to be assessed by a conformity assessment body that is designated in accordance with this Ordinance or recognised in connection with an international agreement (designated body), the identification number of this body must be affixed to the conformity marking.
@@ -194,17 +194,17 @@ The following must not bear a conformity marking:
 
 <sup>3</sup> The conformity marking shall also appear on the instructions for use and on the sales packaging.
 
-<sup>4</sup> The requirements of Article 18 paragraphs 3–6 EU-IVDR[^18] and the general principles stated in Article 30 of Regulation (EC) No. 765/2008[^19] must also be observed when affixing the conformity marking.
+<sup>4</sup> The requirements of Article 18 paragraphs 3–6 EU-IVDR[^19] and the general principles stated in Article 30 of Regulation (EC) No. 765/2008[^20] must also be observed when affixing the conformity marking.
 
 ## Section 2 <br>Classification, Product Information and Device Identification
 
 ###### Art. 14 Classification
 
-Devices shall be divided into classes A, B, C and D, taking into account the intended purpose of the devices and their inherent risks. This classification must comply with the provisions of Annex VIII to EU-IVDR<sup>[^20]</sup>.
+Devices shall be divided into classes A, B, C and D, taking into account the intended purpose of the devices and their inherent risks. This classification must comply with the provisions of Annex VIII to EU-IVDR<sup>[^21]</sup>.
 
 ###### Art. 15 Product information
 
-<sup>1</sup> Product information comprises the labelling and instructions for use. It is governed by Chapter III of Annex I to EU-IVDR<sup>[^21]</sup>.
+<sup>1</sup> Product information comprises the labelling and instructions for use. It is governed by Chapter III of Annex I to EU-IVDR<sup>[^22]</sup>.
 
 <sup>2</sup> It must be written in all three official languages of Switzerland. Symbols established by means of technical standards may be used to replace written statements.
 
@@ -229,15 +229,15 @@ The product information may be provided in fewer than the three official languag
 
 ###### Art. 16 Unique device identification
 
-<sup>1</sup> The manufacturer shall assign to the device and all superordinate packaging layers a unique device identifier (UDI[^22]) prior to placing it on the market.
+<sup>1</sup> The manufacturer shall assign to the device and all superordinate packaging layers a unique device identifier (UDI[^23]) prior to placing it on the market.
 
 <sup>2</sup> The manufacturer must state the UDI on the labelling of the device and all higher levels of packaging. Shipping containers are not considered as a higher level of packaging. .
 
-<sup>3</sup> The manufacturer shall maintain a list of all the UDIs he has assigned. This list is part of the technical documentation specified in Annex II to EU-IVDR[^23]. It must be kept up-to-date at all times.
+<sup>3</sup> The manufacturer shall maintain a list of all the UDIs he has assigned. This list is part of the technical documentation specified in Annex II to EU-IVDR[^24]. It must be kept up-to-date at all times.
 
-<sup>4</sup> The obligations and modalities associated with device identification and registration are governed by Articles 24 and 26 and Annex VI to EU--IVDR, taking account of the amendments to this Annex adopted by the European Commission by means of delegated acts[^24].
+<sup>4</sup> The obligations and modalities associated with device identification and registration are governed by Articles 24 and 26 and Annex VI to EU--IVDR, taking account of the amendments to this Annex adopted by the European Commission by means of delegated acts[^25].
 
-<sup>5</sup> …[^25]
+<sup>5</sup> …[^26]
 
 # Chapter 3 Conformity Assessment, Certificate and Declaration
 
@@ -250,7 +250,7 @@ The product information may be provided in fewer than the three official languag
 - [tab] <sup>2</sup> A manufacturer domiciled in Switzerland and who places a device on the market in Switzerland or in a contracting state must, prior to placing it on the market, carry out an assessment of the device’s conformity in accordance with the applicable conformity assessment procedures. The manufacturer and the importer must be able to prove that such a conformity assessment has been carried out and that the device is compliant.
 - [tab] <sup>3</sup> A manufacturer who puts into service in Switzerland or in a contracting state a device that is not placed on the market, with the exception of devices in accordance with Article 9, and who is domiciled in Switzerland must carry out an assessment of the device’s conformity with the relevant conformity assessment procedures before it is put into service. The manufacturer must be able to prove that an according conformity assessment has been carried out and that the device is in compliant.
 
-<sup>4</sup> The demonstration of conformity with the general safety and performance requirements shall also include a performance evaluation in accordance with Article 56 EU-IVDR[^26].
+<sup>4</sup> The demonstration of conformity with the general safety and performance requirements shall also include a performance evaluation in accordance with Article 56 EU-IVDR[^27].
 
 ###### Art. 18 Exemptions
 
@@ -275,7 +275,7 @@ Individual devices, apart from devices for self-testing, that have not undergone
 
 ###### Art. 19 Procedure
 
-The conformity assessment procedure is governed by Article 48 and by Annexes IX–XI to EU-IVDR[^27].
+The conformity assessment procedure is governed by Article 48 and by Annexes IX–XI to EU-IVDR[^28].
 
 ###### Art. 20 Involvement of a designated body
 
@@ -287,17 +287,17 @@ The conformity assessment procedure is governed by Article 48 and by Annexes IX�
 
 <sup>4</sup> If a manufacturer withdraws its application to have a conformity assessment procedure carried out before the designated body has issued its decision on the assessment, the designated body in question shall notify Swissmedic and the other designated bodies.
 
-<sup>5</sup> Where a manufacturer voluntarily changes the designated body, it must comply with the requirements of Article 53 EU-IVDR[^28].
+<sup>5</sup> Where a manufacturer voluntarily changes the designated body, it must comply with the requirements of Article 53 EU-IVDR[^29].
 
 ## Section 2 Certificate of Conformity
 
 ###### Art. 21 Issuing and content
 
-<sup>1</sup> The designated bodies issue certificates of conformity in accordance with Annexes IX–XI to EU-IVDR[^29] (Certificates).
+<sup>1</sup> The designated bodies issue certificates of conformity in accordance with Annexes IX–XI to EU-IVDR[^30] (Certificates).
 
 <sup>2</sup> The certificates must be issued in one of the three official languages of Switzerland or in English.
 
-<sup>3</sup> They must, as a minimum, include the information required in Annex XII to EU-IVDR, taking account of the amendments to this Annex adopted by the European Commission by means of delegated acts[^30].
+<sup>3</sup> They must, as a minimum, include the information required in Annex XII to EU-IVDR, taking account of the amendments to this Annex adopted by the European Commission by means of delegated acts[^31].
 
 <sup>4</sup>
 
@@ -333,7 +333,7 @@ The designated body shall provide Swissmedic and the other designated bodies wit
 - c. information on certificates it has refused;
 - d. information on restrictions imposed on certificates.
 
-<sup>2</sup> Notifications of certificates for Class D devices, with the exception of applications to supplement or renew existing certificates, must include the documents specified in Article 50 paragraph 1 EU-IVDR[^31].
+<sup>2</sup> Notifications of certificates for Class D devices, with the exception of applications to supplement or renew existing certificates, must include the documents specified in Article 50 paragraph 1 EU-IVDR[^32].
 
 ## Section 3 Declaration of Conformity
 
@@ -341,7 +341,7 @@ The designated body shall provide Swissmedic and the other designated bodies wit
 
 <sup>1</sup> If the applicable conformity assessment procedure has demonstrated that the requirements of this Ordinance have been fulfilled, the manufacturer of devices, apart from devices used for performance studies, issues a declaration of conformity. The manufacturer shall continuously update this declaration.
 
-<sup>2</sup> The declaration of conformity shall include the information required in Annex IV to EU-IVDR<sup>[^32]</sup>, taking account of the amendments to this Annex adopted by the European Commission by means of delegated acts[^33]. It must be written in one of the three official languages of Switzerland or English or translated into one of these languages.
+<sup>2</sup> The declaration of conformity shall include the information required in Annex IV to EU-IVDR<sup>[^33]</sup>, taking account of the amendments to this Annex adopted by the European Commission by means of delegated acts[^34]. It must be written in one of the three official languages of Switzerland or English or translated into one of these languages.
 
 <sup>3</sup> If a device also requires a manufacturer's declaration of conformity for aspects not covered by this Ordinance but nevertheless required by other legislation in order to demonstrate compliance with that legislation, a single declaration of conformity shall be drawn up.
 
@@ -353,7 +353,7 @@ The designated body shall provide Swissmedic and the other designated bodies wit
 
 ###### Art. 26 Requirements and application
 
-<sup>1</sup> Swissmedic shall only designate conformity assessment bodies which are domiciled in Switzerland, have completed an assessment procedure in accordance with Article 27 and which comply with the requirements set out in Annex VII to EU-IVDR[^34].
+<sup>1</sup> Swissmedic shall only designate conformity assessment bodies which are domiciled in Switzerland, have completed an assessment procedure in accordance with Article 27 and which comply with the requirements set out in Annex VII to EU-IVDR[^35].
 
 <sup>2</sup>
 
@@ -398,7 +398,7 @@ This shall comprise the following:
 
 <sup>1</sup> Designated bodies that delegate part of the work to sub-contractors or to subsidiaries bear full responsibility for the work carried out on their behalf by sub-contractors or by the subsidiaries.
 
-<sup>2</sup> They shall verify that the sub-contractor or the subsidiary meets the applicable requirements of Annex VII to EU-IVDR[^35].
+<sup>2</sup> They shall verify that the sub-contractor or the subsidiary meets the applicable requirements of Annex VII to EU-IVDR[^36].
 
 <sup>3</sup> They must notify Swissmedic if they delegate work under the terms of paragraph 1. They must be able to demonstrate to Swissmedic that the sub-contractor or the subsidiary is capable of carrying out the tasks assigned to it.
 
@@ -410,7 +410,7 @@ This shall comprise the following:
 
 <sup>1</sup> The designated bodies, including their subsidiaries and sub-contractors, are required to keep available for Swissmedic at all times all data that is necessary for assessment, designation, monitoring and re-assessment, including the documents required to assess the qualifications of sub-contractors or subsidiaries. The data must be kept up-to-date at all times.
 
-<sup>2</sup> The designated bodies shall notify Swissmedic within 15 days of any change which may affect their compliance with the requirements of Annex VII to EU-IVDR[^36] or their ability to conduct conformity assessments.
+<sup>2</sup> The designated bodies shall notify Swissmedic within 15 days of any change which may affect their compliance with the requirements of Annex VII to EU-IVDR[^37] or their ability to conduct conformity assessments.
 
 ###### Art. 32 Tariffs
 
@@ -486,9 +486,9 @@ If Swissmedic revokes the designation of a designated body, the certificates aff
 
 ###### Art. 38
 
-<sup>1</sup> Swissmedic shall monitor the designated bodies and their subsidiaries and sub-contractors and carry out re-assessments. In the course of monitoring and re-assessing designated bodies and reviewing their assessments, Swissmedic shall take account of the requirements and procedures set out in Articles 40 and 41 EU-IVDR[^37].
+<sup>1</sup> Swissmedic shall monitor the designated bodies and their subsidiaries and sub-contractors and carry out re-assessments. In the course of monitoring and re-assessing designated bodies and reviewing their assessments, Swissmedic shall take account of the requirements and procedures set out in Articles 40 and 41 EU-IVDR[^38].
 
-<sup>2</sup> <sup></sup>It shall verify whether designated bodies still satisfy the requirements of Article 32 paragraph 1 and Annex VII to EU-IVDR three years after designation, and then every four years, in the course of a full re-assessment. This provision is subject to changes in assessment intervals resulting from delegated acts[^38] issued by the European Commission.
+<sup>2</sup> <sup></sup>It shall verify whether designated bodies still satisfy the requirements of Article 32 paragraph 1 and Annex VII to EU-IVDR three years after designation, and then every four years, in the course of a full re-assessment. This provision is subject to changes in assessment intervals resulting from delegated acts[^39] issued by the European Commission.
 
 <sup>3</sup> Swissmedic shall carry out an on-site audit at least once a year to ascertain whether the designated bodies and, where necessary, their subsidiaries and sub-contractors fulfil the requirements and obligations of Annex VII to EU-IVDR.
 
@@ -509,11 +509,11 @@ For this purpose, it may at any time:
 
 <sup>2</sup> They must affix the conformity marking to their devices.
 
-<sup>3</sup> They must conduct a performance evaluation in accordance with Article 56 and Annex XIII to EU-IVDR[^39]. They must update this performance evaluation based on the results of the post-market performance follow-up.
+<sup>3</sup> They must conduct a performance evaluation in accordance with Article 56 and Annex XIII to EU-IVDR[^40]. They must update this performance evaluation based on the results of the post-market performance follow-up.
 
 ###### Art. 40 Technical documentation
 
-<sup>1</sup> Manufacturers must specify in the technical documentation the information required in Annexes II and III to EU-IVDR<sup>[^40]</sup>, taking account of the amendments to these Annexes made by the European Commission by means of delegated acts[^41].
+<sup>1</sup> Manufacturers must specify in the technical documentation the information required in Annexes II and III to EU-IVDR<sup>[^41]</sup>, taking account of the amendments to these Annexes made by the European Commission by means of delegated acts[^42].
 
 <sup>2</sup> Manufacturers must submit either the complete technical documentation or a summary thereof when requested to do so by the competent authority.
 
@@ -531,7 +531,7 @@ a copy of the certificates issued, including any amendments and supplements.
 
 <sup>1</sup> Manufacturers must have available within their organisation at least one person responsible for regulatory compliance who possesses the requisite expertise in the field of in vitro diagnostic medical devices.
 
-<sup>2</sup> Proof of the requisite expertise the person responsible for regulatory compliance possesses, the responsibilities of this person, exceptions and further modalities are governed by Article 15 EU-IVDR[^42].
+<sup>2</sup> Proof of the requisite expertise the person responsible for regulatory compliance possesses, the responsibilities of this person, exceptions and further modalities are governed by Article 15 EU-IVDR[^43].
 
 <sup>3</sup> The person responsible for regulatory compliance must have a deputy. If a number of persons are jointly responsible for regulatory compliance, their respective areas of responsibility shall be stipulated in writing.
 
@@ -539,7 +539,7 @@ a copy of the certificates issued, including any amendments and supplements.
 
 ###### Art. 43 Further obligations
 
-The further obligations incumbent on manufacturers, particularly the requirements regarding their quality and risk management systems, are governed by Article 10 EU-IVDR<sup>[^43]</sup>.
+The further obligations incumbent on manufacturers, particularly the requirements regarding their quality and risk management systems, are governed by Article 10 EU-IVDR<sup>[^44]</sup>.
 
 ## Section 2 Authorised Representative
 
@@ -549,7 +549,7 @@ The further obligations incumbent on manufacturers, particularly the requirement
 
 <sup>2</sup> The authorised representative is responsible for the formal and safety-related aspects of placing the device on the market.
 
-<sup>3</sup> The authorised representative’s rights and obligations and the scope of its mandate are governed by Article 11 EU-IVDR[^44].
+<sup>3</sup> The authorised representative’s rights and obligations and the scope of its mandate are governed by Article 11 EU-IVDR[^45].
 
 <sup>4</sup> The manufacturer and authorised representative may contractually agree that, instead of the authorised representative keeping available a copy of the technical documentation, the manufacturer shall, on request, submit the documentation straight to Swissmedic. The authorised representative must ensure that the documentation is submitted within seven days.
 
@@ -581,7 +581,7 @@ Importers may only place on the market devices that comply with this Ordinance. 
 
 <sup>4</sup>
 
-The further obligations of importers prior to and after placing a device on the market are governed by Articles 13 and 16 paragraphs 3 and 4 EU-IVDR[^45]. In particular, importers must comply with the following obligations:
+The further obligations of importers prior to and after placing a device on the market are governed by Articles 13 and 16 paragraphs 3 and 4 EU-IVDR[^46]. In particular, importers must comply with the following obligations:
 
 - a. storage, transport and quality management system;
 - b. cooperation with the manufacturer, authorised representative, designated body and competent authorities;
@@ -607,7 +607,7 @@ When making a device available on the market, distributors must, in the context 
 
 <sup>4</sup>
 
-The further obligations of distributors prior to and after making a device available on the market are governed by Articles 14 and 16 paragraphs 3 and 4 EU-IVDR[^46]. In particular, distributors must fulfil the following obligations:
+The further obligations of distributors prior to and after making a device available on the market are governed by Articles 14 and 16 paragraphs 3 and 4 EU-IVDR[^47]. In particular, distributors must fulfil the following obligations:
 
 - a. storage, transport and quality management system;
 - b. cooperation with the manufacturer, authorised representative, importer and competent authorities;
@@ -617,7 +617,7 @@ The further obligations of distributors prior to and after making a device avail
 
 ###### Art. 48
 
-<sup>1</sup> Manufacturers or their authorised representatives and importers must register the information required by Part A, Section 1, of Annex VI to EU-IVDR[^47] with Swissmedic within three months of placing a device on the market for the first time.
+<sup>1</sup> Manufacturers or their authorised representatives and importers must register the information required by Part A, Section 1, of Annex VI to EU-IVDR[^48] with Swissmedic within three months of placing a device on the market for the first time.
 
 <sup>2</sup> The economic operator in question must report any changes to the information provided to Swissmedic within one week.
 
@@ -635,7 +635,7 @@ The further obligations of distributors prior to and after making a device avail
 
 <sup>2</sup> The system must be suited to actively and systematically gathering, recording and analysing relevant data on the quality, performance and safety of a device throughout its entire lifetime, and to drawing the necessary conclusions and to determining, implementing and monitoring any preventive and corrective actions.
 
-<sup>3</sup> The modalities of the system, particularly the resulting actions, updates and amendments to technical documentation, are governed by Article 78 paragraph 3 EU-IVDR[^48].
+<sup>3</sup> The modalities of the system, particularly the resulting actions, updates and amendments to technical documentation, are governed by Article 78 paragraph 3 EU-IVDR[^49].
 
 ###### Art. 50 Incidents and actions
 
@@ -645,7 +645,7 @@ The further obligations of distributors prior to and after making a device avail
 
 ###### Art. 51 Plan
 
-The post-market surveillance plan must satisfy the requirements of Section 1 of Annex III to EU-IVDR[^49]. The plan shall be part of the technical documentation referred to in Annex II to EU-IVDR.
+The post-market surveillance plan must satisfy the requirements of Section 1 of Annex III to EU-IVDR[^50]. The plan shall be part of the technical documentation referred to in Annex II to EU-IVDR.
 
 ###### Art. 52 Report
 
@@ -658,7 +658,7 @@ This report must contain:
 - a. a summary of the results and conclusions of the analyses of the data gathered as a result of the plan in accordance with Article 51;
 - b. a description of any preventive and corrective actions taken, including their rationale.
 
-<sup>3</sup> The report is part of the post-market surveillance technical documentation specified in Annex III to EU-IVDR[^50].
+<sup>3</sup> The report is part of the post-market surveillance technical documentation specified in Annex III to EU-IVDR[^51].
 
 <sup>4</sup> The manufacturer must update the report when necessary and make it available to the designated body and the competent authority upon request.
 
@@ -690,7 +690,7 @@ Throughout the lifetime of the device concerned, the safety report must set out:
 - e. characteristics of the population in letter d;
 - f. the frequency of device usage, where practicable.
 
-<sup>3</sup> The safety report forms part of the technical documentation specified in Annexes II and III to EU-IVDR[^51].
+<sup>3</sup> The safety report forms part of the technical documentation specified in Annexes II and III to EU-IVDR[^52].
 
 ###### Art. 55 Review
 
@@ -708,7 +708,7 @@ Throughout the lifetime of the device concerned, the safety report must set out:
 
 <sup>2</sup> This summary shall be written in a way that is clear to the intended user and, if relevant, to the patient.
 
-<sup>3</sup> The minimum content of the summary is governed by Article 29 paragraph 2 EU-IVDR[^52].
+<sup>3</sup> The minimum content of the summary is governed by Article 29 paragraph 2 EU-IVDR[^53].
 
 <sup>4</sup> The draft of the summary, together with the documentation, must be submitted to the designated body involved in the conformity assessment for validation by that body.
 
@@ -726,7 +726,7 @@ Throughout the lifetime of the device concerned, the safety report must set out:
 
 ###### Art. 58 Storage of the UDI
 
-Economic operators and healthcare institutions shall store and keep, preferably by electronic means, the UDI of devices which they have supplied or with which they have been supplied. The list of these devices, device categories or device groups is specified in implementing acts[^53] of the EU Commission in accordance with Article 24 paragraph 11 letter a EU-IVDR[^54].
+Economic operators and healthcare institutions shall store and keep, preferably by electronic means, the UDI of devices which they have supplied or with which they have been supplied. The list of these devices, device categories or device groups is specified in implementing acts[^54] of the EU Commission in accordance with Article 24 paragraph 11 letter a EU-IVDR[^55].
 
 ## Section 5 Vigilance
 
@@ -739,7 +739,7 @@ Manufacturers of devices made available on the market in Switzerland must report
 - a. any serious incidents involving the device in question that have occurred in Switzerland as soon as they become aware of them;
 - b. any field safety corrective actions undertaken in Switzerland.
 
-<sup>2</sup> Exemptions from this reporting obligation, modalities, periodic summary reports, trend reporting and analyses of serious incidents and field safety corrective actions are governed by Article 24 paragraph 5 and Articles 82–84 EU-IVDR[^55].
+<sup>2</sup> Exemptions from this reporting obligation, modalities, periodic summary reports, trend reporting and analyses of serious incidents and field safety corrective actions are governed by Article 24 paragraph 5 and Articles 82–84 EU-IVDR[^56].
 
 <sup>3</sup> Where an authorised representative is required pursuant to Article 44, this representative is responsible for the reporting obligation in paragraph 1. Furthermore, the authorised representative shall submit the trend reports pursuant to paragraph 2 on incidents in Switzerland and abroad to Swissmedic without being requested to do so. Final reports prepared in accordance with Article 84 paragraph 5 EU-IVDR should be submitted to Swissmedic. The transfer of these obligations from the manufacturer to the authorised representative must be agreed in writing in the mandate.
 
@@ -761,7 +761,7 @@ Manufacturers of devices made available on the market in Switzerland must report
 
 <sup>1</sup> Devices are supplied in accordance with their intended purpose and the information provided by the manufacturer.
 
-<sup>2</sup> Devices for self-testing may be supplied only if the dispensing point can guarantee that professional advice is available and that the operational requirements are satisfied. Article 9 of the Federal Act of 8 October 2004[^56] on Human Genetic Testing also applies.
+<sup>2</sup> Devices for self-testing may be supplied only if the dispensing point can guarantee that professional advice is available and that the operational requirements are satisfied. Article 13 of the Federal Act of 15 June 2018[^57] on Human Genetic Testing also applies.[^58]
 
 <sup>3</sup> Dispensing devices for the diagnosis of human communicable diseases to the general public is prohibited. Swissmedic may approve exceptions in the interests of public health.
 
@@ -788,7 +788,7 @@ Maintenance must be carried out in accordance with the principles of a quality m
 - a. the manufacturer's instructions;
 - b. the particular risk associated with the device and its use.
 
-<sup>3</sup> For devices with a measurement function, test procedures may be required in accordance with the Measuring Instruments Ordinance of 15 February 2006[^57].
+<sup>3</sup> For devices with a measurement function, test procedures may be required in accordance with the Measuring Instruments Ordinance of 15 February 2006[^59].
 
 <sup>4</sup> Swissmedic may issue and publish requirements for maintenance measures. These requirements shall be deemed to constitute the current scientific and technological standards.
 
@@ -804,7 +804,7 @@ Maintenance must be carried out in accordance with the principles of a quality m
 
 <sup>1</sup> Inspections under the auspices of market surveillance shall cover devices made available on the market, conformity assessment procedures, device surveillance, device handling and economic operators’ fulfilment of their obligations. They shall also cover devices made available in contracting states by natural or legal persons domiciled in Switzerland, the conformity assessment procedures and surveillance activities for such devices and the natural or legal persons’ fulfilment of their obligations.
 
-<sup>2</sup> The market surveillance activities undertaken by Swissmedic and the Cantons are governed by Article 66 TPA and Articles 88–90, 92 and 93 EU-IVDR[^58]. Article 92 paragraph 3 and Article 93 paragraphs 3 and 4 EU-IVDR are excluded.
+<sup>2</sup> The market surveillance activities undertaken by Swissmedic and the Cantons are governed by Article 66 TPA and Articles 88–90, 92 and 93 EU-IVDR[^60]. Article 92 paragraph 3 and Article 93 paragraphs 3 and 4 EU-IVDR are excluded.
 
 <sup>3</sup> The Cantons shall draw up annual plans for their market surveillance activities under paragraph 2. They shall provide Swissmedic with an annual summary of the results of their surveillance activities. Swissmedic may determine both the content of the summary and the form in which it is made available.
 
@@ -869,13 +869,13 @@ For the purposes of verifying conformity, the authorities responsible for monito
 
 ###### Art. 72 Data processing in general
 
-The provisions of Chapter 10 of MedDO, with the exception of Article 90 MedDO[^59], apply mutatis mutandis to data process by Swissmedic and third parties contracted by Swissmedic.
+The provisions of Chapter 10 of MedDO, with the exception of Article 90 MedDO[^61], apply mutatis mutandis to data process by Swissmedic and third parties contracted by Swissmedic.
 
 ###### Art. 73 Publication of data
 
 Swissmedic may publish the following in the medical devices information system:
 
-- a. device data, as specified in Part B of Annex VI to EU-IVDR[^60];
+- a. device data, as specified in Part B of Annex VI to EU-IVDR[^62];
 - b. information on economic operators and devices, as specified in Part A of Annex VI to EU-IVDR;
 - c. the general information specified in Article 31 paragraph 7 EU-IVDR governing the assessment, designation and notification of conformity assessment bodies and for the monitoring of designated bodies, and on changes that have a significant impact on such tasks;
 - d. summaries of the annual report on monitoring and on-site assessment activities drawn up in accordance with Article 40 paragraph 12 EU-IVDR;
@@ -901,7 +901,7 @@ Swissmedic shall provide on its website information on legal acts of the Europea
 
 ###### Art. 76 Harmonisation of enforcement
 
-When implementing this Ordinance, Swissmedic shall respect implementing acts adopted by the European Commission on the basis of EU-IVDR[^61].
+When implementing this Ordinance, Swissmedic shall respect implementing acts adopted by the European Commission on the basis of EU-IVDR[^63].
 
 ###### Art. 77 Cooperation with the European Commission and authorities of the contracting states
 
@@ -921,7 +921,7 @@ When implementing this Ordinance, Swissmedic shall respect implementing acts ado
 
 ###### Art. 79 EU reference laboratories in Switzerland
 
-<sup>1</sup> Laboratories that wish to be designated an EU reference laboratory by the European Commission according to Article 100 paragraph 1 EU-IVDR[^62] may apply to Swissmedic for this designation.
+<sup>1</sup> Laboratories that wish to be designated an EU reference laboratory by the European Commission according to Article 100 paragraph 1 EU-IVDR[^64] may apply to Swissmedic for this designation.
 
 <sup>2</sup>
 
@@ -959,27 +959,20 @@ Provided the following devices continue to comply with the old legislation as of
 
 <sup>2</sup> The post-market surveillance of devices specified in paragraph 1, their market surveillance, vigilance, registration of economic operators and of the devices themselves are subject to the provisions of this Ordinance.
 
-<sup>3</sup> Devices legally placed on the market prior to 26 May 2022 under the old legislation may continue to be made available on the market or put into service until 26 May 2025.
+<sup>3</sup> Devices legally placed on the market prior to 26 May 2022 under the old legislation and devices legally placed on the market in accordance with paragraph 1 from 26 May 2022 may continue to be made available on the market or put into service.[^65]
 
-<sup>4</sup>
-
-Devices legally placed on the market prior to 26 May 2022 in accordance with paragraph 1 may continue to be made available on the market or put into service until the following dates:
-
-- a. devices specified in paragraph 1 letters a and b point 1: until 26 May 2026;
-- b. devices specified in paragraph 1 letter b point 2: until 26 May 2027;
-- c. devices specified in paragraph 1 letter b points 3 and 4: until 26 May 2028.
+<sup>4</sup> …[^66]
 
 ###### Art. 83 Requirements for devices manufactured and used in healthcare institutions
 
 The requirements set out in Article 9 for devices manufactured and used in healthcare institutions shall apply from the following dates:
 
-a. the requirements set out in Article 5 paragraph 5 letters b, c and e-i EU-IVDR[^63]: from 26 May 2024;
-
-b. the requirements set out in Article 5 paragraph 5 letter d EU-IVDR: 26 May 2028.
+- a. the requirements set out in Article 5 paragraph 5 letters b, c and e-i EU-IVDR[^67]: from 26 May 2024;
+- b. the requirements set out in Article 5 paragraph 5 letter d EU-IVDR: 26 May 2028.
 
 ###### Art. 84 Exemptions for in vitro diagnostic medical devices
 
-Exemptions issued by Swissmedic under Article 9 paragraph 4 and Article 17 paragraph 3 MedDO[^64] in the version dated 1 August 2020[^65] shall retain their validity.
+Exemptions issued by Swissmedic under Article 9 paragraph 4 and Article 17 paragraph 3 MedDO[^68] in the version dated 1 August 2020[^69] shall retain their validity.
 
 ###### Art. 85 Affixing the UDI
 
@@ -999,27 +992,27 @@ If the manufacturer is domiciled in an EU or EEA state or has designated an auth
 
 ###### Art. 87 Placing information about the authorised representative
 
-For devices which are not intended for self-testing and are placed on the market according to the new legislation, the information specified in Annex 1 Chapter III Section 20.2 letter d EU-IVDR[^66] about the authorised representative according to Article 44 paragraph 1 of this Ordinance may be included in a document accompanying the device until 31 March 2025.
+For devices which are not intended for self-testing and are placed on the market according to the new legislation, the information specified in Annex 1 Chapter III Section 20.2 letter d EU-IVDR[^70] about the authorised representative according to Article 44 paragraph 1 of this Ordinance may be included in a document accompanying the device until 31 March 2025.
 
 ###### Art. 88 Registration of economic operators
 
-Economic operators that have placed devices on the market prior to 26 May 2022 in accordance with Article 22*a* MedDO[^67] in the version dated 26 November 2017[^68] must register the information required under Article 48 paragraph 1 by 26 November 2022.
+Economic operators that have placed devices on the market prior to 26 May 2022 in accordance with Article 22*a* MedDO[^71] in the version dated 26 November 2017[^72] must register the information required under Article 48 paragraph 1 by 26 November 2022.
 
 ###### Art. 89 Conformity assessment bodies
 
-<sup>1</sup> Conformity assessment body designations issued under Section 4 of MedDO[^69] in the version dated 26 November 2017[^70] shall become void for in vitro diagnostic medical devices.
+<sup>1</sup> Conformity assessment body designations issued under Section 4 of MedDO[^73] in the version dated 26 November 2017[^74] shall become void for in vitro diagnostic medical devices.
 
 <sup>2</sup> The conformity assessment body that issued the certificates under the old legislation remains responsible for the appropriate surveillance of these devices. It is subject to supervision by Swissmedic.
 
-<sup>3</sup> Conformity assessment body designations issued under Section 4*a* of MedDO in the version dated 1 August 2020[^71] retain their validity for in vitro diagnostic medical devices.
+<sup>3</sup> Conformity assessment body designations issued under Section 4*a* of MedDO in the version dated 1 August 2020[^75] retain their validity for in vitro diagnostic medical devices.
 
-<sup>4</sup> If an application for designation as a conformity assessment body according to Section 4*a* of MedDO in the version dated 26 November 2017[^72] was submitted before 26 May 2022, the designation is issued according to the new legislation.
+<sup>4</sup> If an application for designation as a conformity assessment body according to Section 4*a* of MedDO in the version dated 26 November 2017[^76] was submitted before 26 May 2022, the designation is issued according to the new legislation.
 
 ###### Art. 90 Notification of devices
 
-<sup>1</sup> Until Article 16 paragraph 5 enters into force, the notification obligation for manufacturers domiciled in Switzerland according to Article 6 paragraphs 2 and 4 MedDO[^73] in the version dated 26 November 2017[^74] continue to apply.
+<sup>1</sup> Until Article 16 paragraph 5 enters into force, the notification obligation for manufacturers domiciled in Switzerland according to Article 6 paragraphs 2 and 4 MedDO[^77] in the version dated 26 November 2017[^78] continue to apply.
 
-<sup>2</sup> ...[^75]
+<sup>2</sup> ...[^79]
 
 <sup>3</sup>
 
@@ -1041,7 +1034,7 @@ Annex 1
 
 # Equivalent terms
 
-The terms listed below and used in EU-IVDR[^76] and this Ordinance are equivalent as follows:
+The terms listed below and used in EU-IVDR[^80] and this Ordinance are equivalent as follows:
 
 | EU | Switzerland |
 |---|---|
@@ -1117,7 +1110,7 @@ Annex 2
 
 ## 1 EU law
 
-Where this Ordinance makes reference to provisions of EU-IVDR[^77] that in turn make reference to EU law, the versions below remain applicable:
+Where this Ordinance makes reference to provisions of EU-IVDR[^81] that in turn make reference to EU law, the versions below remain applicable:
 
 - 1. 1 Regulation (EC) 1272/2008 of the European Parliament and of the Council of 16 December 2008 on classification, labelling and packaging of substances and mixtures, amending and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC) No 1907/2006, OJ L 353 of 31.12.2008, p. 1; last amended by Delegated Regulation (EU) 2021/1962, OJ L 400 of 12.11.2021, p. 16.
 - 1. 2 Commission Regulation (EU) No 722/2012 of 8 August 2012 concerning particular requirements as regards the requirements laid down in Council Directives 90/385/EEC and 93/42/EEC with respect to active implantable medical devices and medical devices manufactured utilising tissues of animal origin, OJ L 212 of 9.8.2012, p. 3.
@@ -1130,19 +1123,19 @@ Where this Ordinance makes reference to provisions of EU-IVDR that in turn make 
 |---|---|
 | 1. Directive 2001/83/EC of the European Parliament and of the Council of 6 November 2001 on the Community code relating to medicinal products for human use, OJ L 311 of 28.11.2001, p. 67 | [tab]Therapeutic Products Act of <br>15 December 2000 |
 | 2. Regulation (EC) No 726/2004 of the European Parliament and of the Council of 31 March 2004 laying down Community procedures for the authorisation and supervision of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136 of 30.4.2004, p. 1 | [tab]Therapeutic Products Act of <br>15 December 2000 |
-| 3. Council Directive 85/374/EEC of 25 July 1985 on the approximation of the laws, regulations and administrative provisions of the Member States concerning liability for defective products, OJ L 210 of 7.8.1985, p. 29 | [tab]Product Liability Act of 18 June 1993[^78] |
-| 4. Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility, OJ L 96 of 29.3.2001, p. 79 | [tab]Ordinance of 25 November 2015[^79] on Electromagnetic Compatibility |
-| 5. Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery, and amending Directive 95/16/EC, OJ L 157 of 09.06.2006, p. 24 | [tab]Machine Ordinance of 2 April 2008[^80] |
-| 6. Regulation (EU) No 1025/2012 of the European Parliament and of the Council of 25 October 2012 on European standardisation, amending Council Directives 89/686/EEC and 93/15/EEC and Directives 94/9/EC, 94/25/EC, 95/16/EC, 97/23/EC, 98/34/EC, 2004/22/EC, 2007/23/EC, 2009/23/EC and 2009/105/EC of the European Parliament and of the Council and repealing Council Decision 87/95/EEC and Decision No 1673/2006/EC of the European Parliament and of the Council, OJ L 316 of 14.11.2021, p. 12 | [tab]Therapeutic Products Act of <br>15 December 2000 and Federal Act of 6 October 1995[^81] on Technical Barriers to Trade |
-| 7. Regulation (EC) No 45/2001 of the European Parliament and of the Council of 18 December 2000 on the protection of individuals with regard to the processing of personal data by the Community institutions and bodies and on the free movement of such data, OJ L 8 of 12.1.2001, p. 1 | [tab]Data Protection Act of 25 September 2023[^82] |
-| 8. Regulation (EC) No. 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93, OJ L 218 of 13.8.2008, p. 30 | [tab]Federal Act of 6 October 1995 on Technical Barriers to Trade and Product Safety Act of 12 June 2009[^83] |
-| 9. Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1 | [tab]Chemicals Act of 15 December 2000[^84] |
-| 10. Council Directive 80/181/EEC of 20 December 1979 on the approximation of the laws of the Member States relating to units of measurement and on the repeal of Directive 71/354/EEC, OJ L 39 of 15.2.1980, p. 40 | [tab]Metrology Act of 17 June 2011[^85] |
-| 11. Council Directive 2013/59/Euratom of 5 December 2013 laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation, and repealing Directives 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom and 2003/122/Euratom, OJ L 13 of 17.1.2014, p. 1 | [tab]Radiological Protection Act of <br>22 March 1991[^86] |
-| 12. Council Directive 90/385/EEC of 20 June 1990 on the approximation of the laws of the Member States relating to active implantable medical devices, OJ L 189 of 20.7.1990, p. 17 | [tab]Medical Devices Ordinance of <br>17 October 2001[^87] |
+| 3. Council Directive 85/374/EEC of 25 July 1985 on the approximation of the laws, regulations and administrative provisions of the Member States concerning liability for defective products, OJ L 210 of 7.8.1985, p. 29 | [tab]Product Liability Act of 18 June 1993[^82] |
+| 4. Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility, OJ L 96 of 29.3.2001, p. 79 | [tab]Ordinance of 25 November 2015[^83] on Electromagnetic Compatibility |
+| 5. Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery, and amending Directive 95/16/EC, OJ L 157 of 09.06.2006, p. 24 | [tab]Machine Ordinance of 2 April 2008[^84] |
+| 6. Regulation (EU) No 1025/2012 of the European Parliament and of the Council of 25 October 2012 on European standardisation, amending Council Directives 89/686/EEC and 93/15/EEC and Directives 94/9/EC, 94/25/EC, 95/16/EC, 97/23/EC, 98/34/EC, 2004/22/EC, 2007/23/EC, 2009/23/EC and 2009/105/EC of the European Parliament and of the Council and repealing Council Decision 87/95/EEC and Decision No 1673/2006/EC of the European Parliament and of the Council, OJ L 316 of 14.11.2021, p. 12 | [tab]Therapeutic Products Act of <br>15 December 2000 and Federal Act of 6 October 1995[^85] on Technical Barriers to Trade |
+| 7. Regulation (EC) No 45/2001 of the European Parliament and of the Council of 18 December 2000 on the protection of individuals with regard to the processing of personal data by the Community institutions and bodies and on the free movement of such data, OJ L 8 of 12.1.2001, p. 1 | [tab]Data Protection Act of 25 September 2023[^86] |
+| 8. Regulation (EC) No. 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93, OJ L 218 of 13.8.2008, p. 30 | [tab]Federal Act of 6 October 1995 on Technical Barriers to Trade and Product Safety Act of 12 June 2009[^87] |
+| 9. Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1 | [tab]Chemicals Act of 15 December 2000[^88] |
+| 10. Council Directive 80/181/EEC of 20 December 1979 on the approximation of the laws of the Member States relating to units of measurement and on the repeal of Directive 71/354/EEC, OJ L 39 of 15.2.1980, p. 40 | [tab]Metrology Act of 17 June 2011[^89] |
+| 11. Council Directive 2013/59/Euratom of 5 December 2013 laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation, and repealing Directives 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom and 2003/122/Euratom, OJ L 13 of 17.1.2014, p. 1 | [tab]Radiological Protection Act of <br>22 March 1991[^90] |
+| 12. Council Directive 90/385/EEC of 20 June 1990 on the approximation of the laws of the Member States relating to active implantable medical devices, OJ L 189 of 20.7.1990, p. 17 | [tab]Medical Devices Ordinance of <br>17 October 2001[^91] |
 | 13. Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169 of 12.7.1993, p. 1 | [tab]Medical Devices Ordinance of <br>17 October 2001[tab] |
 | 14. Directive 98/79/EC of the European Parliament and of the Council of 27 October 1998 on in vitro diagnostic medical devices, OJ L 331 of 7.12.1998, p. 1. | [tab]Medical Devices Ordinance of <br>17 October 2001[tab] |
-| 15. Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC, OJ L117 of 5.5. 2017, p. 1. | [tab]Medical Devices Ordinance of <br>1 July 2020[^88] |
+| 15. Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices, amending Directive 2001/83/EC, Regulation (EC) No 178/2002 and Regulation (EC) No 1223/2009 and repealing Council Directives 90/385/EEC and 93/42/EEC, OJ L117 of 5.5. 2017, p. 1. | [tab]Medical Devices Ordinance of <br>1 July 2020[^92] |
 
 Annex 3
 
@@ -1150,7 +1143,7 @@ Annex 3
 
 # Delegated acts of the European Commission based on the <br>EU-IVDR
 
-For the purposes of implementing this Ordinance, the legal acts adopted on the basis of the provisions of EU-IVDR[^89] set out below apply in Switzerland in the binding version applicable to the EU Member States:
+For the purposes of implementing this Ordinance, the legal acts adopted on the basis of the provisions of EU-IVDR[^93] set out below apply in Switzerland in the binding version applicable to the EU Member States:
 
 | Subject matter | Passed by the European Commission based on the EU-IVDR |
 |---|---|
@@ -1181,7 +1174,7 @@ Annex 5
 
 The legislation below is amended as follows:
 
-…<sup>[^90]</sup>
+…<sup>[^94]</sup>
 
 [^1]: SR 812.21
 [^2]: SR 734.0
@@ -1191,40 +1184,40 @@ The legislation below is amended as follows:
 [^6]: SR 946.51
 [^7]: SR 812.213
 [^8]: SR 812.213
-[^9]: Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU, OJ L 117 of 5.5.2017, p. 176; last amended by Regulation (EU) 2022/112, OJ L 19 of 28.1.2022, p. 3.
-[^10]: See the footnote to Art. 4 para. 1 let. e.
+[^9]: Amended by Annex No 2 of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 576).
+[^10]: Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices and repealing Directive 98/79/EC and Commission Decision 2010/227/EU, OJ L 117 of 5.5.2017, p. 176; last amended by Regulation (EU) 2023/607, OJ L 80 of 20.3.2023, p. 24.
 [^11]: See the footnote to Art. 4 para. 1 let. e.
-[^12]: SR 812.211
-[^13]: SR 819.14
-[^14]: See the footnote to Art. 4 para. 1 let. e.
+[^12]: See the footnote to Art. 4 para. 1 let. e.
+[^13]: SR 812.211
+[^14]: SR 819.14
 [^15]: See the footnote to Art. 4 para. 1 let. e.
 [^16]: See the footnote to Art. 4 para. 1 let. e.
-[^17]: SR 810.306
-[^18]: See the footnote to Art. 4 para. 1 let. e.
-[^19]: Regulation (EC) No. 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 of the Council, version according to OJ L 218 of 13.8.2008, p. 30.
-[^20]: See the footnote to Art. 4 para. 1 let. e.
+[^17]: See the footnote to Art. 4 para. 1 let. e.
+[^18]: SR 810.306
+[^19]: See the footnote to Art. 4 para. 1 let. e.
+[^20]: Regulation (EC) No. 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Regulation (EEC) No 339/93 of the Council, version according to OJ L 218 of 13.8.2008, p. 30.
 [^21]: See the footnote to Art. 4 para. 1 let. e.
-[^22]: Stands for «unique device identifier».
-[^23]: See the footnote to Art. 4 para. 1 let. e.
-[^24]: See Annex 3.
-[^25]: Enters into force at a later date (see Art. 91 para. 2).
-[^26]: See the footnote to Art. 4 para. 1 let. e.
+[^22]: See the footnote to Art. 4 para. 1 let. e.
+[^23]: Stands for «unique device identifier».
+[^24]: See the footnote to Art. 4 para. 1 let. e.
+[^25]: See Annex 3.
+[^26]: Enters into force at a later date (see Art. 91 para. 2).
 [^27]: See the footnote to Art. 4 para. 1 let. e.
 [^28]: See the footnote to Art. 4 para. 1 let. e.
 [^29]: See the footnote to Art. 4 para. 1 let. e.
-[^30]: See Annex 3.
-[^31]: See the footnote to Art. 4 para. 1 let. e.
+[^30]: See the footnote to Art. 4 para. 1 let. e.
+[^31]: See Annex 3.
 [^32]: See the footnote to Art. 4 para. 1 let. e.
-[^33]: See Annex 3.
-[^34]: See the footnote to Art. 4 para. 1 let. e.
+[^33]: See the footnote to Art. 4 para. 1 let. e.
+[^34]: See Annex 3.
 [^35]: See the footnote to Art. 4 para. 1 let. e.
 [^36]: See the footnote to Art. 4 para. 1 let. e.
 [^37]: See the footnote to Art. 4 para. 1 let. e.
-[^38]: See Annex 3.
-[^39]: See the footnote to Art. 4 para. 1 let. e.
+[^38]: See the footnote to Art. 4 para. 1 let. e.
+[^39]: See Annex 3.
 [^40]: See the footnote to Art. 4 para. 1 let. e.
-[^41]: See Annex 3.
-[^42]: See the footnote to Art. 4 para. 1 let. e.
+[^41]: See the footnote to Art. 4 para. 1 let. e.
+[^42]: See Annex 3.
 [^43]: See the footnote to Art. 4 para. 1 let. e.
 [^44]: See the footnote to Art. 4 para. 1 let. e.
 [^45]: See the footnote to Art. 4 para. 1 let. e.
@@ -1235,41 +1228,45 @@ The legislation below is amended as follows:
 [^50]: See the footnote to Art. 4 para. 1 let. e.
 [^51]: See the footnote to Art. 4 para. 1 let. e.
 [^52]: See the footnote to Art. 4 para. 1 let. e.
-[^53]: See Annex 3.
-[^54]: See the footnote to Art. 4 para. 1 let. e.
+[^53]: See the footnote to Art. 4 para. 1 let. e.
+[^54]: See Annex 3.
 [^55]: See the footnote to Art. 4 para. 1 let. e.
-[^56]: SR 810.12
-[^57]: SR 941.210
-[^58]: See the footnote to Art. 4 para. 1 let. e.
-[^59]: SR 812.213
+[^56]: See the footnote to Art. 4 para. 1 let. e.
+[^57]: SR 810.12
+[^58]: Amended by Annex No 2 of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 576).
+[^59]: SR 941.210
 [^60]: See the footnote to Art. 4 para. 1 let. e.
-[^61]: See the footnote to Art. 4 para. 1 let. e.
+[^61]: SR 812.213
 [^62]: See the footnote to Art. 4 para. 1 let. e.
-[^63]: See the footnote to Art. 4 para. 1 let. e
-[^64]: SR 812.213
-[^65]: AS 2001 3487; 2020 2975
-[^66]: See the footnote to Art. 4 para.1 let. e
-[^67]: SR 812.213
-[^68]: AS 2017 5935
-[^69]: SR 812.213
-[^70]: AS 2001 3487; 2010 1215; 2015 999; 2017 5935
-[^71]: AS 2017 5935
+[^63]: See the footnote to Art. 4 para. 1 let. e.
+[^64]: See the footnote to Art. 4 para. 1 let. e.
+[^65]: Amended by Annex No 2 of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 576).
+[^66]: Repealed by Annex No 2 of the O of 29 Sept. 2023, with effect from 1 Nov. 2023 (AS 2023 576).
+[^67]: See the footnote to Art. 4 para. 1 let. e
+[^68]: SR 812.213
+[^69]: AS 2001 3487; 2020 2975
+[^70]: See the footnote to Art. 4 para.1 let. e
+[^71]: SR 812.213
 [^72]: AS 2017 5935
 [^73]: SR 812.213
-[^74]: AS 2001 3487; 2017 5935
-[^75]: Enters into force at a later date (see Art. 91 para. 2).
-[^76]: See the footnote to Art. 4 para. 1 let. e.
-[^77]: See the footnote to Art. 4 para. 1 let. e.
-[^78]: SR 221,112,944
-[^79]: SR 734.5
-[^80]: SR 819.14
-[^81]: SR 946.51
-[^82]: SR 235.1
-[^83]: SR 930.11
-[^84]: SR 813.1
-[^85]: SR 941.20
-[^86]: SR 814.50
-[^87]: AS 2001 3487;2004 4037; 2008 4377; 2010 1215, 2749; 2015 999; 2017 5935; 2019 999, 2020 2975
-[^88]: SR 812.213
-[^89]: See the footnote to Art. 4 para. 1 let. e.
-[^90]: The amendments may be consulted under AS 2022 291.
+[^74]: AS 2001 3487; 2010 1215; 2015 999; 2017 5935
+[^75]: AS 2017 5935
+[^76]: AS 2017 5935
+[^77]: SR 812.213
+[^78]: AS 2001 3487; 2017 5935
+[^79]: Enters into force at a later date (see Art. 91 para. 2).
+[^80]: See the footnote to Art. 4 para. 1 let. e.
+[^81]: See the footnote to Art. 4 para. 1 let. e.
+[^82]: SR 221,112,944
+[^83]: SR 734.5
+[^84]: SR 819.14
+[^85]: SR 946.51
+[^86]: SR 235.1
+[^87]: SR 930.11
+[^88]: SR 813.1
+[^89]: SR 941.20
+[^90]: SR 814.50
+[^91]: AS 2001 3487;2004 4037; 2008 4377; 2010 1215, 2749; 2015 999; 2017 5935; 2019 999, 2020 2975
+[^92]: SR 812.213
+[^93]: See the footnote to Art. 4 para. 1 let. e.
+[^94]: The amendments may be consulted under AS 2022 291.
