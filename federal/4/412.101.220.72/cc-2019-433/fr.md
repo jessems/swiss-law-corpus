@@ -4,8 +4,8 @@ sr: "412.101.220.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/433"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> juillet 2019 sur la formation professionnelle initiale de ferblantière/ferblantier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-433-20200101-fr-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-433-20231101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale de<br>ferblantière/ferblantier<br>avec certificat fédéral de capacité (CFC)
 
-du 1<sup>er</sup> juillet 2019 (Etat le 1<sup>er</sup> janvier 2020)
+du 1<sup>er</sup> juillet 2019 (État le 1<sup>er</sup> novembre 2023)
 
 | 45405 | Ferblantière CFC / Ferblantier CFC Spenglerin EFZ / Spengler EFZ Lattoniera AFC / Lattoniere AFC |
 |---|---|
@@ -149,13 +149,13 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | 1 | 2 | Aménager et sécuriser le poste de travail | 1 jour |
 | 1 | 3 | Fabriquer des tôles profilées Assembler des tôles profilées en éléments de ferblanterie Monter des tôles profilées | 8 jours |
 | 2 | 4 | Contrôler des sous-constructions Fabriquer des tôles profilées Fabriquer des couvertures de toit et des revêtements de façade Monter des systèmes de couverture | 4 jours |
-| 2 | 5 | Contrôler des sous-constructions Trier et éliminer les déchets Démonter des matériaux Poser des couches de barrière Poser des systèmes d’étanchéité Poser des systèmes d’isolation Monter des éléments préfabriqués | 8 jours |
+| 2 | 5 | Contrôler des sous-constructions Trier et éliminer les déchets Démonter des matériaux Poser des couches de barrière Poser des systèmes d’étanchéité Poser des systèmes d’isolation Monter des éléments préfabriqués Poser des couches d’usure et de protection | 8 jours |
 | 3 | 6 | Développer des modèles de revêtement de façade Contrôler des sous-constructions Fabriquer des sous-constructions Fabriquer des tôles profilées Fabriquer des couvertures de toit et des revêtements de façade Monter des sous-constructions Monter des revêtements de façade | 8 jours |
-| 3 | 7 | Poser des couches d’usure et de protection | 4 jours |
+| 3 | 7 | Fabriquer des tôles profilées Assembler des tôles profilées en éléments de ferblanterie Monter des tôles profilées | 4 jours |
 | 3 | 8 | Monter des tôles profilées Monter des installations solaires Remettre l’installation au client | 4 jours |
 | 4 | 9 | Transporter les éléments de ferblanterie et le matériel sur le lieu du montage | 4 jours |
 | 4 | 10 | Remettre l’installation au client Établir le métré final Rédiger des rapports | 2 jours |
-| Total |  |  | 51 jours |
+| Total |  |  | 51 jours.[^5] |
 
 <sup>3</sup> Aucun cours interentreprises ne doit avoir lieu durant le dernier semestre de la formation professionnelle initiale.
 
@@ -163,7 +163,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^5] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^6] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -267,7 +267,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Exécution de travaux finaux | 10 % |
 | 4 | Entretien professionnel | 15 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -374,7 +374,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale de ferblantière/ferblantier avec certificat fédéral de capacité (CFC)[^7] est abrogée.
+L’ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale de ferblantière/ferblantier avec certificat fédéral de capacité (CFC)[^8] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -392,6 +392,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020.
 [^2]: RS 412.101
 [^3]: RS 822.115
 [^4]: RS 412.101.241
-[^5]: Le plan de formation du 1er juillet 2019 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^6]: RS 412.101.241
-[^7]: [RO 2008 107, 2014 3625, 2017 7331 ch. I 48, II 48 et IV]
+[^5]: Mis à jour par le ch. I de l’O du SEFRI du 22 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 573).
+[^6]: Le plan de formation du 1er juillet 2019 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^7]: RS 412.101.241
+[^8]: [RO 2008 107, 2014 3625, 2017 7331 ch. I 48, II 48 et IV]

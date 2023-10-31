@@ -4,8 +4,8 @@ sr: "412.101.220.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/433"
 title: "Ordinanza della SEFRI del 1° luglio 2019 sulla formazione professionale di base Lattoniera/Lattoniere con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2019-433-20200101-it-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2019-433-20231101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Lattoniera/Lattoniere<br>con attestato federale di capacità (AFC)
 
-del 1° luglio 2019 (Stato 1° gennaio 2020)
+del 1° luglio 2019 (Stato 1° novembre 2023)
 
 | 45405 | Lattoniera AFC / Lattoniere AFC Spenglerin EFZ / Spengler EFZ Ferblantière CFC / Ferblantier CFC |
 |---|---|
@@ -149,13 +149,13 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 | 1 | 2 | Allestire la postazione di lavoro e metterla in sicurezza | 1 giorno |
 | 1 | 3 | Fabbricare profilati in lamiera Assemblare profilati in lamiera e altri elementi di lattoneria Montare i profilati in lamiera | 8 giorni |
 | 2 | 4 | Controllare le sottostrutture Fabbricare profilati in lamiera Realizzare coperture per tetti e rivestimenti per facciate Montare i sistemi di copertura | 4 giorni |
-| 2 | 5 | Controllare le sottostrutture Separare e smaltire i rifiuti Rimuovere il materiale Posare strati barriera Posare sistemi di impermeabilizzazione Posare sistemi di coibentazione Montare i componenti prefabbricati | 8 giorni |
+| 2 | 5 | Controllare le sottostrutture Separare e smaltire i rifiuti Rimuovere il materiale Posare strati barriera Posare sistemi di impermeabilizzazione Posare sistemi di coibentazione Montare i componenti prefabbricati Posare strati di protezione e usura | 8 giorni |
 | 3 | 6 | Sviluppare modelli di rivestimenti per facciate Controllare le sottostrutture Realizzare sottostrutture Fabbricare profilati in lamiera Realizzare coperture per tetti e rivestimenti per facciate Montare le sottostrutture Montare i rivestimenti per facciate | 8 giorni |
-| 3 | 7 | Posare strati di protezione e usura | 4 giorni |
+| 3 | 7 | Fabbricare profilati in lamiera Assemblare profilati in lamiera e altri elementi di lattoneria Montare i profilati in lamiera | 4 giorni |
 | 3 | 8 | Montare i profilati in lamiera Montare gli impianti solari Consegnare l’opera al cliente | 4 giorni |
 | 4 | 9 | Trasportare gli elementi di lattoneria e il materiale sul luogo del montaggio | 4 giorni |
 | 4 | 10 | Consegnare l’opera al cliente Effettuare i rilievi finali Redigere rapporti | 2 giorni |
-| Totale |  |  | 51 giorni |
+| Totale |  |  | 51 giorni .[^5] |
 
 <sup>3</sup> Nell’ultimo semestre della formazione professionale di base non si possono svolgere corsi interaziendali.
 
@@ -163,7 +163,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^6] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -267,7 +267,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Esecuzione dei lavori di rifinitura | 10 % |
 | 4 | Colloquio professionale | 15 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -374,7 +374,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 12 dicembre 2007[^7] sulla formazione professionale di base Lattoniera/Lattoniere con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 12 dicembre 2007[^8] sulla formazione professionale di base Lattoniera/Lattoniere con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -392,6 +392,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2020
 [^2]: RS 412.101
 [^3]: RS 822.115
 [^4]: RS 412.101.241
-[^5]: Il piano del 1° luglio 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^6]: RS 412.101.241
-[^7]: [RU 2008 107, 2014 3625, 2017 7331 n. I 48, II 48 e IV]
+[^5]: Aggiornato dal n. I dell’O della SEFRI del 22 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 573).
+[^6]: Il piano del 1° luglio 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^7]: RS 412.101.241
+[^8]: [RU 2008 107, 2014 3625, 2017 7331 n. I 48, II 48, IV]
