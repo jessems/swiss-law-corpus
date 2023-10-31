@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2023-10-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20231025/de/xml/fedlex-data-admin-ch-eli-cc-2012-856-20231025-de-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2012-856-20231101-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Reduktion der CO<sub>2</sub>-Emissionen
 
 (CO<sub>2</sub>-Verordnung)
 
-vom 30. November 2012 (Stand am 25. Oktober 2023)
+vom 30. November 2012 (Stand am 1. November 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -136,11 +136,11 @@ Die gesuchstellende Person reicht dem Bundesamt für Umwelt (BAFU) ein Konzept f
 - d. die Fachkenntnisse der an der wissenschaftlichen Begleitung beteiligten Personen;
 - e. die Unabhängigkeit sowie mögliche Interessenkonflikte der an der wissenschaftlichen Begleitung beteiligten Personen.
 
-<sup>3</sup> Die wissenschaftliche Begleitung wird beendet, wenn die Wirkung des Projekts oder Programmes ausreichend genau quantifiziert worden ist. Das BAFU entscheidet über die Beendigung der wissenschaftlichen Begleitung. Es berücksichtigt bei seinem Entscheid die Empfehlung der Verifizierungsstelle.
+<sup>3</sup> Die wissenschaftlichen Begleitung wird beendet, wenn die Wirkung des Projekts oder Programmes ausreichend genau quantifiziert worden ist. Das BAFU entscheidet über die Beendigung der wissenschaftlichen Begleitung.[^13]
 
 <sup>4</sup> Die Resultate der wissenschaftlichen Begleitung sind unter Wahrung des Fabrikations- und Geschäftsgeheimnisses zu publizieren.
 
-###### Art. 6[^13] Validierung von Projekten und Programmen
+###### Art. 6[^14] Validierung von Projekten und Programmen
 
 <sup>1</sup> Wer für ein Projekt oder ein Programm Bescheinigungen beantragen möchte, muss dieses durch eine vom BAFU zugelassene Validierungsstelle auf eigene Kosten validieren lassen.
 
@@ -170,13 +170,13 @@ Der Validierungsstelle ist eine Beschreibung des Projekts oder des Programms ein
 
 <sup>4</sup> Die gesuchstellende Person kann eine Projektskizze durch das BAFU vorprüfen lassen. Hat das BAFU eine Vorprüfung der Projektskizze durchgeführt, so sind der Validierungsstelle zusätzlich zu den Angaben nach Absatz 2 die Projektskizze und die Resultate der Vorprüfung einzureichen.
 
-<sup>5</sup> Bei der Validierung prüft die Validierungsstelle die Angaben nach Absatz 2 sowie, ob das Projekt den Anforderungen nach Artikel 5 beziehungsweise ob das Programm den Anforderungen nach den Artikeln 5 und 5*a* entspricht.
+<sup>5</sup> Die Validierungsstelle prüft die Angaben nach Absatz 2 sowie, ob das Projekt den Anforderungen nach Artikel 5 beziehungsweise ob das Programm den Anforderungen nach den Artikeln 5 und 5*a* entspricht. Sie führt soweit notwendig Besichtigungen durch. Diese sind der gesuchstellenden Person und dem BAFU rechtzeitig anzukündigen.[^15]
 
 <sup>6</sup> Die Validierungsstelle fasst die Ergebnisse der Prüfung in einem Validierungsbericht zusammen.
 
 <sup>7</sup> Das BAFU legt die Form der Beschreibung des Projekts oder Programmes und des Validierungsberichts fest.
 
-###### Art. 7[^14] Gesuch um die Beurteilung der Eignung eines Projekts oder Programms für das Ausstellen von Bescheinigungen
+###### Art. 7[^16] Gesuch um die Beurteilung der Eignung eines Projekts oder Programms für das Ausstellen von Bescheinigungen
 
 <sup>1</sup> Wer für ein Projekt oder ein Programm Bescheinigungen beantragen möchte, muss dem BAFU ein Gesuch um die Beurteilung der Eignung für die Ausstellung von Bescheinigungen einreichen. Das Gesuch umfasst die Projekt- oder Programmbeschreibung und den Validierungsbericht.
 
@@ -184,7 +184,7 @@ Der Validierungsstelle ist eine Beschreibung des Projekts oder des Programms ein
 
 <sup>3</sup> Das BAFU kann von der gesuchstellenden Person zusätzliche Informationen verlangen, soweit es diese für die Beurteilung des Gesuchs benötigt.
 
-###### Art. 8[^15] Entscheid über die Eignung eines Projekts oder Programms für das Ausstellen von Bescheinigungen
+###### Art. 8[^17] Entscheid über die Eignung eines Projekts oder Programms für das Ausstellen von Bescheinigungen
 
 <sup>1</sup> Das BAFU entscheidet gestützt auf das Gesuch und gegebenenfalls auf die zusätzlichen Informationen nach Artikel 7 Absatz 3, ob das Projekt beziehungsweise das Programm für die Ausstellung von Bescheinigungen geeignet ist.
 
@@ -192,7 +192,7 @@ Der Validierungsstelle ist eine Beschreibung des Projekts oder des Programms ein
 
 <sup>3</sup> Der Entscheid gilt ab dem Beginn der Umsetzung des Projektes beziehungsweise des Programmes bis spätestens am 31. Dezember 2030 (Kreditierungsperiode).
 
-###### Art. 8a[^16] Anmerkung im Grundbuch
+###### Art. 8a[^18] Anmerkung im Grundbuch
 
 <sup>1</sup> Die Nutzungsbeschränkung als biologischer oder geologischer Speicher von Kohlenstoff ist auf Anmeldung des BAFU im Grundbuch anzumerken. Dies gilt nicht für die Speicherung von Kohlenstoff in Baustoffen.
 
@@ -207,7 +207,7 @@ Das BAFU meldet die Löschung der Anmerkung im Grundbuch an, wenn:
 
 <sup>4</sup> Die Kantone informieren das BAFU unverzüglich, sobald das betroffene Grundstück anderweitig genutzt wird.
 
-###### Art. 8b[^17] Verlängerung der Kreditierungsperiode
+###### Art. 8b[^19] Verlängerung der Kreditierungsperiode
 
 <sup>1</sup>
 
@@ -218,13 +218,15 @@ Die Kreditierungsperiode für Projekte oder Programme im Inland, die vor dem 1. 
 
 <sup>2</sup> Das BAFU genehmigt die Verlängerung, wenn die massgebenden Anforderungen nach den Artikeln 5 und 5*a* weiterhin erfüllt sind.
 
-###### Art. 9[^18] Monitoringbericht und Verifizierung des Monitoringberichts
+###### Art. 9[^20] Monitoringbericht und Verifizierung des Monitoringberichts
 
 <sup>1</sup> Die gesuchstellende Person erhebt die Daten, die gemäss dem Monitoringkonzept für den Nachweis der Emissionsverminderungen oder der Erhöhung der Senkenleistungen und ihrer Permanenz erforderlich sind, und hält diese in einem Monitoringbericht fest.
 
 <sup>2</sup> Sie lässt den Monitoringbericht auf eigene Kosten von einer vom BAFU zugelassenen Verifizierungsstelle verifizieren. Die Verifizierung darf nicht von der Stelle durchgeführt werden, die das Projekt oder das Programm zuletzt validiert hat.
 
 <sup>3</sup> Die Verifizierungsstelle prüft, ob die ausgewiesenen Emissionsverminderungen oder die Erhöhung der Senkenleistungen die Anforderungen nach Artikel 5 erfüllen. Bei Programmen prüft sie zusätzlich, ob die Projekte die Aufnahmekriterien nach Artikel 5*a* Absatz 1 Buchstabe c erfüllen. Sie kann die Prüfung auf einzelne repräsentative Projekte des Programmes beschränken.
+
+<sup>3bis</sup> Sie führt soweit notwendig Besichtigungen durch. Diese sind der gesuchstellenden Person und dem BAFU rechtzeitig anzukündigen.[^21]
 
 <sup>4</sup> Die Verifizierungsstelle hält die Ergebnisse der Verifizierung in einem Verifizierungsbericht fest.
 
@@ -238,7 +240,7 @@ Die Kreditierungsperiode für Projekte oder Programme im Inland, die vor dem 1. 
 
 <sup>9</sup> Das BAFU macht Vorgaben für die Form des Monitoring- und des Verifizierungsberichts.
 
-###### Art. 10[^19] Ausstellung der Bescheinigungen
+###### Art. 10[^22] Ausstellung der Bescheinigungen
 
 <sup>1</sup> Das BAFU prüft den Monitoringbericht und den dazugehörigen Verifizierungsbericht. Soweit es für die Ausstellung von Bescheinigungen notwendig ist, führt das BAFU bei der gesuchstellenden Person weitere Abklärungen durch.
 
@@ -252,11 +254,11 @@ Die Kreditierungsperiode für Projekte oder Programme im Inland, die vor dem 1. 
 
 <sup>6</sup> Die Bescheinigungen werden im Umfang der gesamten jährlich ausgewiesenen Emissionsverminderungen oder Erhöhung der Senkenleistung ausgestellt.
 
-<sup>7</sup> Die Emissionsverminderungen oder die Erhöhung der Senkenleistungen, die auf nichtrückzahlbare Geldleistungen von Bund, Kantonen oder Gemeinden zur Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes zurückzuführen sind, werden der gesuchstellenden Person nur bescheinigt, wenn diese nachweist, dass das zuständige Gemeinwesen die Emissionsverminderungen nicht anderweitig geltend macht. Nicht bescheinigt werden Emissionsverminderungen, die auf die Ausrichtung von Mitteln gestützt auf Artikel 19 des Energiegesetzes vom 30. September 2016[^20] (EnG) zurückzuführen sind.
+<sup>7</sup> Die Emissionsverminderungen oder die Erhöhung der Senkenleistungen, die auf nichtrückzahlbare Geldleistungen von Bund, Kantonen oder Gemeinden zur Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes zurückzuführen sind, werden der gesuchstellenden Person nur bescheinigt, wenn diese nachweist, dass das zuständige Gemeinwesen die Emissionsverminderungen nicht anderweitig geltend macht. Nicht bescheinigt werden Emissionsverminderungen, die auf die Ausrichtung von Mitteln gestützt auf Artikel 19 des Energiegesetzes vom 30. September 2016[^23] (EnG) zurückzuführen sind.
 
 <sup>8</sup> Der ökologische Mehrwert von Emissionsverminderungen oder der Erhöhung der Senkenleistung ist mit der Ausstellung der Bescheinigung abgegolten. Ist der ökologische Mehrwert bereits vergütet worden, so werden keine Bescheinigungen ausgestellt.
 
-###### Art. 11[^21] Wesentliche Änderungen des Projekts oder des Programms
+###### Art. 11[^24] Wesentliche Änderungen des Projekts oder des Programms
 
 <sup>1</sup> Wesentliche Änderungen des Projekts oder des Programms, die nach dem Entscheid über die Eignung oder die Verlängerung der Kreditierungsperiode erfolgen, müssen dem BAFU gemeldet werden.
 
@@ -277,79 +279,91 @@ Eine Änderung eines Projekts oder Programms ist insbesondere dann wesentlich, w
 
 <sup>6</sup> Nach einer erneuten Validierung dauert die Kreditierungsperiode ab dem Zeitpunkt des Eintritts der wesentlichen Änderung bis spätestens zum 31. Dezember 2030.
 
-## 5a. Abschnitt: Bescheinigungen für Betreiber von Anlagen[^22]
-
-###### Art. 12[^23] Bescheinigungen für Betreiber mit Verminderungsverpflichtung[^24]
+###### Art. 11a[^25] Validierungs- und Verifizierungsstellen
 
 <sup>1</sup>
 
-Betreibern mit Verminderungsverpflichtung nach Artikel 66 Absatz 1, für die ein Emissionsziel nach Artikel 67 gilt und die keine Projekte oder Programme nach Artikel 5 oder 5*a* durchführen, die vom Emissionsziel erfasste Emissionsverminderungen bewirken, werden auf Gesuch hin Bescheinigungen für Emissionsverminderungen im Inland in den Jahren 2013–2021 ausgestellt, wenn:[^25]
+Das BAFU lässt eine Validierungs- und Verifizierungsstelle auf Gesuch hin zu, wenn sie:
+
+- a. über nachweisbare fachliche Kompetenzen im Zusammenhang mit der Validierung oder Verifizierung von Kompensationsprojekten verfügt;
+- b. über Prozesse zur Qualitätssicherung verfügt; und
+- c. ihre Aufgaben unabhängig wahrnimmt.
+
+<sup>2</sup> Erfüllt eine Validierungs- oder Verifizierungsstelle die Voraussetzungen nach Absatz 1 nicht mehr, so ordnet das BAFU Massnahmen an. Werden diese nicht genügend umgesetzt, so kann es die Zulassung entziehen.
+
+## 5a. Abschnitt: Bescheinigungen für Betreiber von Anlagen[^26]
+
+###### Art. 12[^27] Bescheinigungen für Betreiber mit Verminderungsverpflichtung[^28]
+
+<sup>1</sup>
+
+Betreibern mit Verminderungsverpflichtung nach Artikel 66 Absatz 1, für die ein Emissionsziel nach Artikel 67 gilt und die keine Projekte oder Programme nach Artikel 5 oder 5*a* durchführen, die vom Emissionsziel erfasste Emissionsverminderungen bewirken, werden auf Gesuch hin Bescheinigungen für Emissionsverminderungen im Inland in den Jahren 2013–2021 ausgestellt, wenn:[^29]
 
 - a. der Betreiber glaubhaft darlegt, dass das Emissionsziel ohne Anrechnung von Emissionsminderungszertifikaten erreicht wird;
-- b.[^26]
+- b.[^30]
   die Treibhausgasemissionen der Anlagen im betreffenden Jahr den Reduktionspfad nach Artikel 67 um den folgenden Prozentsatz unterschritten haben:
   - 1. in den Jahren 2013–2020: um mehr als 5 Prozent,
   - 2. im Jahr 2021: um mehr als 10 Prozent; und
-- c. für emissionsvermindernde Massnahmen weder nichtrückzahlbare Geldleistungen von Bund, Kantonen oder Gemeinden zur Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes noch Mittel aus dem Zuschlag nach Artikel 35 EnG[^27] für Geothermie, Biomasse oder Abfälle aus Biomasse ausgerichtet wurden; davon ausgenommen sind Betreiber, die bereits vor dem Inkrafttreten der Änderung vom 8. Oktober 2014[^28] für den Erhalt solcher Mittel angemeldet waren.[^29]
+- c. für emissionsvermindernde Massnahmen weder nichtrückzahlbare Geldleistungen von Bund, Kantonen oder Gemeinden zur Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes noch Mittel aus dem Zuschlag nach Artikel 35 EnG[^31] für Geothermie, Biomasse oder Abfälle aus Biomasse ausgerichtet wurden; davon ausgenommen sind Betreiber, die bereits vor dem Inkrafttreten der Änderung vom 8. Oktober 2014[^32] für den Erhalt solcher Mittel angemeldet waren.[^33]
 
-<sup>1bis</sup> Das Gesuch um Ausstellung von Bescheinigungen ist dem BAFU bis am 31. Dezember 2023 einzureichen.[^30]
+<sup>1bis</sup> Das Gesuch um Ausstellung von Bescheinigungen ist dem BAFU bis am 31. Dezember 2023 einzureichen.[^34]
 
-<sup>2</sup> Die Bescheinigungen werden für Emissionsverminderungen im Umfang der Differenz zwischen dem Reduktionspfad abzüglich dem massgebenden Prozentsatz nach Absatz 1 Buchstabe b und den Treibhausgasemissionen im betreffenden Jahr, letztmals 2021, ausgestellt.[^31]
+<sup>2</sup> Die Bescheinigungen werden für Emissionsverminderungen im Umfang der Differenz zwischen dem Reduktionspfad abzüglich dem massgebenden Prozentsatz nach Absatz 1 Buchstabe b und den Treibhausgasemissionen im betreffenden Jahr, letztmals 2021, ausgestellt.[^35]
 
-<sup>3</sup> …[^32]
+<sup>3</sup> …[^36]
 
-###### Art. 12a[^33] Bescheinigungen für Betreiber von Anlagen mit Zielvereinbarung über die Entwicklung des Energieverbrauchs[^34]
+###### Art. 12a[^37] Bescheinigungen für Betreiber von Anlagen mit Zielvereinbarung über die Entwicklung des Energieverbrauchs[^38]
 
 <sup>1</sup>
 
-Betreibern von Anlagen, die mit dem Bund Ziele über die Entwicklung des Energieverbrauchs vereinbart haben und die sich zusätzlich zur Verminderung der CO<sub>2</sub>-Emissionen verpflichten (Zielvereinbarung mit Emissionsziel), ohne dafür von der CO<sub>2</sub>-Abgabe befreit zu werden, werden auf Gesuch hin Bescheinigungen für Emissionsverminderungen im Inland in den Jahren 2013–2021 ausgestellt, wenn:[^35]
+Betreibern von Anlagen, die mit dem Bund Ziele über die Entwicklung des Energieverbrauchs vereinbart haben und die sich zusätzlich zur Verminderung der CO<sub>2</sub>-Emissionen verpflichten (Zielvereinbarung mit Emissionsziel), ohne dafür von der CO<sub>2</sub>-Abgabe befreit zu werden, werden auf Gesuch hin Bescheinigungen für Emissionsverminderungen im Inland in den Jahren 2013–2021 ausgestellt, wenn:[^39]
 
 - a. die Zielvereinbarung mit Emissionsziel den Anforderungen nach Artikel 67 Absätze 1–3 entspricht und auf Kosten des Betreibers von einer vom BAFU zugelassenen Stelle validiert und vom BAFU als geeignet beurteilt worden ist;
 - b. der Betreiber jährlich bis zum 31. Mai einen Monitoringbericht nach Artikel 72 einreicht;
-- c.[^36]
+- c.[^40]
   die CO<sub>2</sub>-Emissionen der Anlagen während der vergangenen drei Jahre den in der Zielvereinbarung mit Emissionsziel vereinbarten Reduktionspfad um den folgenden Prozentsatz unterschritten haben:
   - 1. in den Jahren 2013–2020: in jedem Jahr um mehr als 5 Prozent,
   - 2. im Jahr 2021: um mehr als 10 Prozent; und
-- d. dem Betreiber für emissionsvermindernde Massnahmen weder nichtrückzahlbare Geldleistungen von Bund, Kantonen oder Gemeinden zur Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes noch Mittel aus dem Zuschlag nach Artikel 35 Absatz 1 EnG[^37] für Geothermie, Biomasse oder Abfälle aus Biomasse ausgerichtet wurden; davon ausgenommen sind Betreiber, die bereits vor dem Inkrafttreten der Änderung vom 8. Oktober 2014[^38] für den Erhalt solcher Mittel angemeldet waren.[^39]
+- d. dem Betreiber für emissionsvermindernde Massnahmen weder nichtrückzahlbare Geldleistungen von Bund, Kantonen oder Gemeinden zur Förderung erneuerbarer Energien, der Energieeffizienz oder des Klimaschutzes noch Mittel aus dem Zuschlag nach Artikel 35 Absatz 1 EnG[^41] für Geothermie, Biomasse oder Abfälle aus Biomasse ausgerichtet wurden; davon ausgenommen sind Betreiber, die bereits vor dem Inkrafttreten der Änderung vom 8. Oktober 2014[^42] für den Erhalt solcher Mittel angemeldet waren.[^43]
 
-<sup>1bis</sup> Das Gesuch um Ausstellung von Bescheinigungen ist dem BAFU bis am 31. Dezember 2023 einzureichen.[^40]
+<sup>1bis</sup> Das Gesuch um Ausstellung von Bescheinigungen ist dem BAFU bis am 31. Dezember 2023 einzureichen.[^44]
 
 <sup>2</sup> Die validierte Zielvereinbarung mit Emissionsziel ist dem BAFU bis zum 31. Mai des Jahres, ab dem Bescheinigungen beantragt werden, einzureichen.
 
 <sup>3</sup> Wesentliche und dauerhafte Änderungen nach den Artikeln 73 sowie Änderungen nach Artikel 78 müssen dem BAFU gemeldet werden. Das BAFU ordnet soweit notwendig eine erneute Validierung an.
 
-<sup>4</sup> Die Bescheinigungen werden für Emissionsverminderungen im Umfang der Differenz zwischen dem Reduktionspfad abzüglich dem massgebenden Prozentsatz nach Absatz 1 Buchstabe c und den Treibhausgasemissionen im betreffenden Jahr, letztmals 2021, ausgestellt.[^41]
+<sup>4</sup> Die Bescheinigungen werden für Emissionsverminderungen im Umfang der Differenz zwischen dem Reduktionspfad abzüglich dem massgebenden Prozentsatz nach Absatz 1 Buchstabe c und den Treibhausgasemissionen im betreffenden Jahr, letztmals 2021, ausgestellt.[^45]
 
-## 5b. Abschnitt: Verwaltung von Bescheinigungen und Datenschutz[^42]
+## 5b. Abschnitt: Verwaltung von Bescheinigungen und Datenschutz[^46]
 
-###### Art. 13[^43] Verwaltung der Bescheinigungen und der Daten
+###### Art. 13[^47] Verwaltung der Bescheinigungen und der Daten
 
-<sup>1</sup> Wer die Ausstellung von Bescheinigungen beantragt, muss dem BAFU gleichzeitig das Konto angeben, auf das die Bescheinigungen ausgestellt werden sollen. Die Bescheinigungen werden im Emissionshandelsregister ausgestellt und nach den Artikeln 57–65 verwaltet.[^44]
+<sup>1</sup> Wer die Ausstellung von Bescheinigungen beantragt, muss dem BAFU gleichzeitig das Konto angeben, auf das die Bescheinigungen ausgestellt werden sollen. Die Bescheinigungen werden im Emissionshandelsregister ausgestellt und nach den Artikeln 57–65 verwaltet.[^48]
 
 <sup>2</sup>
 
 Die folgenden Daten und Dokumente werden in einer vom BAFU geführten Datenbank verwaltet:
 
-- a. Vornamen, Namen und Kontaktangaben der gesuchstellenden Person[^45], der Validierungsstelle und der Verifizierungsstelle;
+- a. Vornamen, Namen und Kontaktangaben der gesuchstellenden Person[^49], der Validierungsstelle und der Verifizierungsstelle;
 - b. die Anzahl ausgestellter Bescheinigungen;
 - c. die Kerndaten des Projekts beziehungsweise des Programms; und
-- d.[^46] die Projekt- und Programmbeschreibung, die Validierungs-, die Monitoring- und die Verifizierungsberichte sowie die dazugehörigen Daten.
+- d.[^50] die Projekt- und Programmbeschreibung, die Validierungs-, die Monitoring- und die Verifizierungsberichte sowie die dazugehörigen Daten.
 
 <sup>3</sup> Dem Inhaber einer Bescheinigung wird auf Anfrage Einsicht in die Daten nach Absatz 2 Buchstaben a und b gewährt, die im Zusammenhang mit seiner Bescheinigung stehen. Einsicht in die Daten und Unterlagen nach Absatz 2 Buchstaben c und d kann unter Wahrung des Fabrikations- und Geschäftsgeheimnisses gewährt werden.
 
-###### Art. 14[^47] Veröffentlichung von Informationen
+###### Art. 14[^51] Veröffentlichung von Informationen
 
 <sup>1</sup>
 
 Das BAFU kann unter Wahrung des Fabrikations- und Geschäftsgeheimnisses veröffentlichen:
 
-- a.[^48] Beschreibungen der Projekte und Programme zur Emissionsverminderung oder zur Erhöhung der Senkenleistung;
-- b.[^49] die Validierungsberichte nach Artikel 6 Absatz 6;
+- a.[^52] Beschreibungen der Projekte und Programme zur Emissionsverminderung oder zur Erhöhung der Senkenleistung;
+- b.[^53] die Validierungsberichte nach Artikel 6 Absatz 6;
 - c. die Monitoringberichte nach Artikel 9 Absatz 1;
 - d. die Verifizierungsberichte nach Artikel 9 Absatz 4;
-- e.[^50] die Entscheide nach den Artikeln 8 Absatz 1 und 10 Absatz 1<sup>bis</sup>.
+- e.[^54] die Entscheide nach den Artikeln 8 Absatz 1 und 10 Absatz 1<sup>bis</sup>.
 
-<sup>2</sup> Vor der Veröffentlichung stellt das BAFU der gesuchstellenden Person die Unterlagen nach Absatz 1 zu. Es fordert die gesuchstellende Person auf, die Informationen zu bezeichnen, die aus ihrer Sicht dem Fabrikations- und Geschäftsgeheimnis unterliegen.[^51]
+<sup>2</sup> Vor der Veröffentlichung stellt das BAFU der gesuchstellenden Person die Unterlagen nach Absatz 1 zu. Es fordert die gesuchstellende Person auf, die Informationen zu bezeichnen, die aus ihrer Sicht dem Fabrikations- und Geschäftsgeheimnis unterliegen.[^55]
 
 ## 6. Abschnitt: Koordination der Anpassungsmassnahmen
 
@@ -376,11 +390,11 @@ Der Bericht muss Angaben enthalten über:
 
 <sup>3</sup> Die Kantone stellen dem BAFU auf Verlangen die notwendigen Unterlagen zum Bericht zur Verfügung.
 
-# 3. Kapitel:[^52] Massnahmen zur Verminderung der CO<sub>2</sub>-Emissionen von Personenwagen, Lieferwagen und leichten Sattelschleppern
+# 3. Kapitel:[^56] Massnahmen zur Verminderung der CO<sub>2</sub>-Emissionen von Personenwagen, Lieferwagen und leichten Sattelschleppern
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 17[^53] Persönlicher Geltungsbereich[^54]
+###### Art. 17[^57] Persönlicher Geltungsbereich[^58]
 
 <sup>1</sup>
 
@@ -394,33 +408,33 @@ Den Bestimmungen dieses Kapitels untersteht, wer eines der folgenden Fahrzeuge, 
 
 Als Importeur eines Fahrzeugs gilt, wer:
 
-- a. Inhaber der Typengenehmigung oder des Datenblatts nach den Artikeln 3 und 3*a* der Verordnung vom 19. Juni 1995[^55] über die Typengenehmigung von Strassenfahrzeugen (TGV) ist: wenn für die Zulassung des Fahrzeugs zum Verkehr dessen Typengenehmigung oder das entsprechende Datenblatt verwendet wird;
-- b.[^56] gemäss der Zollanmeldung Importeur des Fahrzeugs ist: wenn für die Zulassung des Fahrzeugs die elektronische Übereinstimmungsbescheinigung nach Artikel 37 der Verordnung (EU) 2018/858[^57] (*Certificate of Conformity*, COC) verwendet wird; oder
+- a. Inhaber der Typengenehmigung oder des Datenblatts nach den Artikeln 3 und 3*a* der Verordnung vom 19. Juni 1995[^59] über die Typengenehmigung von Strassenfahrzeugen (TGV) ist: wenn für die Zulassung des Fahrzeugs zum Verkehr dessen Typengenehmigung oder das entsprechende Datenblatt verwendet wird;
+- b.[^60] gemäss der Zollanmeldung Importeur des Fahrzeugs ist: wenn für die Zulassung des Fahrzeugs die elektronische Übereinstimmungsbescheinigung nach Artikel 37 der Verordnung (EU) 2018/858[^61] (*Certificate of Conformity*, COC) verwendet wird; oder
 - c. sich vom Bundesamt für Strassen (ASTRA) als Importeur bescheinigen lässt: wenn für die Zulassung keines der Dokumente nach den Buchstaben a und b verwendet wird.
 
-###### Art. 17a[^58] Personenwagen
+###### Art. 17a[^62] Personenwagen
 
-<sup>1</sup> Die Bestimmungen dieses Kapitels gelten für Personenwagen nach Artikel 11 Absatz 2 Buchstabe a der Verordnung vom 19. Juni 1995[^59] über die technischen Anforderungen an Strassenfahrzeuge (VTS).
+<sup>1</sup> Die Bestimmungen dieses Kapitels gelten für Personenwagen nach Artikel 11 Absatz 2 Buchstabe a der Verordnung vom 19. Juni 1995[^63] über die technischen Anforderungen an Strassenfahrzeuge (VTS).
 
-<sup>2</sup> Sie gelten nicht für Fahrzeuge mit besonderer Zweckbestimmung nach Anhang II Teil A Ziffer 5 der Richtlinie 2007/46/EG[^60] oder nach Anhang I Teil A Ziffer 5 der Verordnung (EU) 2018/858[^61].
+<sup>2</sup> Sie gelten nicht für Fahrzeuge mit besonderer Zweckbestimmung nach Anhang I Teil A Ziffer 5 der Verordnung (EU) 2018/858[^64].[^65]
 
-###### Art. 17b[^62] Lieferwagen
+###### Art. 17b[^66] Lieferwagen
 
 <sup>1</sup> Die Bestimmungen dieses Kapitels gelten für Lieferwagen nach Artikel 11 Absatz 2 Buchstabe e VTS mit einem Gesamtgewicht von höchstens 3,50 t sowie Fahrzeuge mit einem emissionsfreien Antrieb und einem Gesamtgewicht von über 3,50 t bis zu 4,25 t, die abgesehen vom Gewicht der Definition des Lieferwagens entsprechen und bei denen das 3,50 t überschreitende Gewicht einzig durch das Mehrgewicht des emissionsfreien Antriebs verursacht wird.
 
-<sup>2</sup> Sie gelten nicht für Lieferwagen mit einem Leergewicht von über 2,585 t, die nach dem Messverfahren für schwere Motorwagen gemäss Verordnung (EG) Nr. 595/2009[^63] gemessen werden und die nicht mit Elektrizität oder mit Wasserstoff als Energiequelle ausschliesslich elektrisch angetrieben werden, sowie für Fahrzeuge mit besonderer Zweckbestimmung nach Anhang 2 Teil A Ziffer 5 der Richtlinie 2007/46/EG[^64] oder nach Anhang I Teil A Ziffer 5 der Verordnung (EU) 2018/858[^65].[^66]
+<sup>2</sup> Sie gelten nicht für Lieferwagen mit einem Leergewicht von über 2,585 t, die nach dem Messverfahren für schwere Motorwagen gemäss Verordnung (EG) Nr. 595/2009[^67] gemessen werden und die nicht mit Elektrizität oder mit Wasserstoff als Energiequelle ausschliesslich elektrisch angetrieben werden, sowie für Fahrzeuge mit besonderer Zweckbestimmung nach Anhang I Teil A Ziffer 5 der Verordnung (EU) 2018/858[^68].[^69]
 
-###### Art. 17c[^67] Leichter Sattelschlepper
+###### Art. 17c[^70] Leichter Sattelschlepper
 
 <sup>1</sup> Die Bestimmungen dieses Kapitels gelten für Sattelschlepper nach Artikel 11 Absatz 2 Buchstabe i VTS mit einem Gesamtgewicht von bis zu 3,50 t.
 
-<sup>2</sup> Sie gelten nicht für Sattelschlepper mit einem Leergewicht von über 2,585 t, die nach dem Messverfahren für schwere Motorwagen gemäss Verordnung (EG) Nr. 595/2009[^68] gemessen werden, sowie für Fahrzeuge mit besonderer Zweckbestimmung nach Anhang 2 Teil A Ziffer 5 der Richtlinie 2007/46/EG[^69] oder nach Anhang 1 Teil A Ziffer 5 der Verordnung (EU) 2018/858[^70].
+<sup>2</sup> Sie gelten nicht für Sattelschlepper mit einem Leergewicht von über 2,585 t, die nach dem Messverfahren für schwere Motorwagen gemäss Verordnung (EG) Nr. 595/2009[^71] gemessen werden, sowie für Fahrzeuge mit besonderer Zweckbestimmung nach Anhang 1 Teil A Ziffer 5 der Verordnung (EU) 2018/858[^72].[^73]
 
-###### Art. 17d[^71] Erstmaliges Inverkehrsetzen
+###### Art. 17d[^74] Erstmaliges Inverkehrsetzen
 
 <sup>1</sup> Als erstmals in der Schweiz in Verkehr gesetzt gelten Fahrzeuge, die erstmals zum Verkehr in der Schweiz zugelassen werden und bei denen die in der erstmaligen Zulassung festgelegte Verwendung der tatsächlichen Verwendung durch die Endabnehmerin oder den Endabnehmer entspricht.
 
-<sup>2</sup> Das Inverkehrsetzen in einem Zollausschlussgebiet nach Artikel 3 Absatz 3 des Zollgesetzes vom 18. März 2005[^72] (ZG) sowie in Liechtenstein gilt als Inverkehrsetzen in der Schweiz. Das Inverkehrsetzen in einem Zollanschlussgebiet nach Artikel 3 Absatz 2 ZG, mit Ausnahme von Liechtenstein, gilt als Inverkehrsetzen im Ausland.
+<sup>2</sup> Das Inverkehrsetzen in einem Zollausschlussgebiet nach Artikel 3 Absatz 3 des Zollgesetzes vom 18. März 2005[^75] (ZG) sowie in Liechtenstein gilt als Inverkehrsetzen in der Schweiz. Das Inverkehrsetzen in einem Zollanschlussgebiet nach Artikel 3 Absatz 2 ZG, mit Ausnahme von Liechtenstein, gilt als Inverkehrsetzen im Ausland.
 
 <sup>3</sup> Nicht als erstmals in Verkehr gesetzt gelten eingeführte Fahrzeuge, wenn sie vor mehr als sechs Monaten vor der Zollanmeldung zum Verkehr im Ausland zugelassen worden sind.
 
@@ -431,19 +445,19 @@ Führt die Frist nach Absatz 3 zu einer wesentlichen Ungleichbehandlung von Impo
 - [tab] a. die Frist kürzen oder auf höchstens ein Jahr verlängern; oder
 - [tab] b. eine erforderliche Mindestzahl an zurückgelegten Kilometern festlegen.
 
-###### Art. 17e[^73] Referenzjahr
+###### Art. 17e[^76] Referenzjahr
 
 Als Referenzjahr gilt das Kalenderjahr, in dem die Erreichung der individuellen Zielvorgabe überprüft wird.
 
-###### Art. 17f[^74] Anwendbare Prüf- und Korrelationsverfahren und Zielwerte nach Artikel 10 Absätze 1 und 2 des CO<sub>2</sub>-Gesetzes
+###### Art. 17f[^77] Anwendbare Prüf- und Korrelationsverfahren und Zielwerte nach Artikel 10 Absätze 1 und 2 des CO<sub>2</sub>-Gesetzes
 
 <sup>1</sup>
 
 Für die Bestimmung der Zielwerte nach Artikel 10 Absätze 1 und 2 des CO<sub>2</sub>-Gesetzes werden folgende Prüf- und Korrelationsverfahren angewendet:
 
-- a. das weltweit harmonisierte Prüfverfahren für leichte Nutzfahrzeuge gemäss Anhang XXI der Verordnung (EU) 2017/1151[^75] (WLTP);
-- b. die Prüf- und Korrelationsverfahren gemäss Anhang I der Durchführungsverordnung (EU) 2017/1152[^76];
-- c. die Prüf- und Korrelationsverfahren gemäss Anhang I der Durchführungsverordnung 2017/1153[^77].
+- a. das weltweit harmonisierte Prüfverfahren für leichte Nutzfahrzeuge gemäss Anhang XXI der Verordnung (EU) 2017/1151[^78] (WLTP);
+- b. die Prüf- und Korrelationsverfahren gemäss Anhang I der Durchführungsverordnung (EU) 2017/1152[^79];
+- c. die Prüf- und Korrelationsverfahren gemäss Anhang I der Durchführungsverordnung 2017/1153[^80].
 
 <sup>2</sup>
 
@@ -454,7 +468,7 @@ In Anwendung der Prüf- und Korrelationsverfahren nach Absatz 1 entsprechen die 
 
 ## 2. Abschnitt: Importeure und Hersteller
 
-###### Art. 18[^78] Grossimporteur
+###### Art. 18[^81] Grossimporteur
 
 <sup>1</sup>
 
@@ -465,13 +479,13 @@ Ein Importeur gilt in einem Referenzjahr für die jeweiligen Fahrzeuge als Gross
 
 <sup>2</sup> Bestand eine Neuwagenflotte eines Importeurs im Vorjahr aus der Anzahl Fahrzeuge nach Absatz 1 oder mehr, so wird der Importeur für die betreffenden Fahrzeuge im Referenzjahr provisorisch wie ein Grossimporteur behandelt.
 
-<sup>3</sup> Bestand eine Neuwagenflotte eines Importeurs im Vorjahr aus weniger Fahrzeugen als jenen nach Absatz 1, so kann der Importeur beim Bundesamt für Energie (BFE) beantragen, dass er im Referenzjahr ab dem Datum der Gutheissung des Gesuchs für die betreffenden Fahrzeuge provisorisch wie ein Grossimporteur behandelt wird.
+<sup>3</sup> Bestand eine Neuwagenflotte eines Importeurs im Vorjahr aus weniger Fahrzeugen als jenen nach Absatz 1, so kann der Importeur beim BFE beantragen, dass er im Referenzjahr ab dem Datum der Gutheissung des Gesuchs für die betreffenden Fahrzeuge provisorisch wie ein Grossimporteur behandelt wird.[^82]
 
 <sup>4</sup> Stellt sich am 31. Dezember des Referenzjahres heraus, dass die Neuwagenflotte nach Absatz 2 oder 3 aus weniger Fahrzeugen als jenen nach Absatz 1 besteht, so gilt der Importeur für die betreffenden Fahrzeuge im Referenzjahr als Kleinimporteur.
 
-###### Art. 19[^79]
+###### Art. 19[^83]
 
-###### Art. 20[^80] Kleinimporteur
+###### Art. 20[^84] Kleinimporteur
 
 Ein Importeur gilt in einem Referenzjahr für die jeweiligen Fahrzeuge als Kleinimporteur, wenn die betreffende Neuwagenflotte am 31. Dezember des Referenzjahres weniger Fahrzeuge umfasst als:
 
@@ -484,41 +498,41 @@ Abhängig von der Anzahl der im Jahr vor dem Referenzjahr erstmals in Verkehr ge
 
 ###### Art. 22 Emissionsgemeinschaft
 
-<sup>1</sup> Importeure und Hersteller, die sich zu einer Emissionsgemeinschaft zusammenschliessen wollen, müssen dem BFE bis zum 31. Dezember des Jahres vor dem Referenzjahr einen entsprechenden Antrag für die Dauer von ein bis fünf Jahren stellen.[^81]
+<sup>1</sup> Importeure und Hersteller, die sich zu einer Emissionsgemeinschaft zusammenschliessen wollen, müssen dem BFE bis zum 31. Dezember des Jahres vor dem Referenzjahr einen entsprechenden Antrag für die Dauer von ein bis fünf Jahren stellen.[^85]
 
 <sup>2</sup> Die Emissionsgemeinschaft hat eine Vertreterin oder einen Vertreter zu bezeichnen.
 
-###### Art. 22a[^82] Vereinbarung zur Übernahme von Fahrzeugen
+###### Art. 22a[^86] Vereinbarung zur Übernahme von Fahrzeugen
 
 <sup>1</sup> Ein Importeur kann mit einem Grossimporteur vereinbaren, dass dieser Fahrzeuge von ihm übernimmt und damit in Bezug auf diese Fahrzeuge in sämtliche Pflichten nach diesem Kapitel eintritt.
 
 <sup>2</sup> Er muss dies dem ASTRA vor dem erstmaligen Inverkehrsetzen der betreffenden Fahrzeuge melden. Die Meldung muss eine Einverständniserklärung des übernehmenden Grossimporteurs enthalten.
 
-<sup>3</sup> Fahrzeuge können nur einmal abgetreten werden. Ein Widerruf einer Abtretung ist nicht möglich.[^83]
+<sup>3</sup> Fahrzeuge können nur einmal abgetreten werden. Ein Widerruf einer Abtretung ist nicht möglich.[^87]
 
 ## 3. Abschnitt: Bemessungsgrundlagen
 
-###### Art. 23[^84] Pflichten der Importeure
+###### Art. 23[^88] Pflichten der Importeure
 
 <sup>1</sup> Importeure müssen dem ASTRA vor dem erstmaligen Inverkehrsetzen eines Fahrzeugs die Daten bekannt geben, die für dessen Zuweisung zum Importeur und für die Berechnung einer allfälligen Sanktion erforderlich sind.
 
-<sup>1bis</sup> Bei Fahrzeugen mit einer Typengenehmigung oder einem Datenblatt nach den Artikeln 3 und 3*a* TGV sowie bei Lieferwagen und leichten Sattelschleppern mit einer Mehrstufen-Typengenehmigung nach Artikel 3 Ziffer 7 der Richtlinie 2007/46/EG[^85] oder nach Artikel 3 Ziffer 8 der Verordnung (EU) 2018/858[^86] kann ein Grossimporteur dem BFE für die Sanktionsberechnung bis zum 31. Januar des Folgejahres des Referenzjahres COC-basierte Daten einreichen. Das BFE kann zur Kontrolle der Daten verlangen, dass der Grossimporteur ein Duplikat oder eine Kopie des COC nachreicht.[^87]
+<sup>1bis</sup> Bei Fahrzeugen mit einer Typengenehmigung oder einem Datenblatt nach den Artikeln 3 und 3*a* TGV sowie bei Lieferwagen und leichten Sattelschleppern mit einer Mehrstufen-Typengenehmigung nach Artikel 3 Ziffer 7 der Richtlinie 2007/46/EG[^89] oder nach Artikel 3 Ziffer 8 der Verordnung (EU) 2018/858[^90] kann ein Grossimporteur dem BFE für die Sanktionsberechnung bis zum 31. Januar des Folgejahres des Referenzjahres COC-basierte Daten einreichen. Das BFE kann zur Kontrolle der Daten verlangen, dass der Grossimporteur ein Duplikat oder eine Kopie des COC nachreicht.[^91]
 
 <sup>2</sup> Ein Kleinimporteur muss dem ASTRA vor dem erstmaligen Inverkehrsetzen eines Fahrzeugs zudem die Sanktion nach Artikel 13 des CO<sub>2</sub>-Gesetzes entrichten, sofern eine solche geschuldet ist.
 
-###### Art. 24[^88] Quellen der Daten für die Berechnung der Zielvorgabe und der durchschnittlichen CO<sub>2</sub>-Emissionen der Neuwagenflotte
+###### Art. 24[^92] Quellen der Daten für die Berechnung der Zielvorgabe und der durchschnittlichen CO<sub>2</sub>-Emissionen der Neuwagenflotte
 
-Die für die Berechnung der individuellen Zielvorgabe und für die Berechnung der durchschnittlichen CO<sub>2</sub>-Emissionen der Neuwagenflotte verwendeten Daten müssen einem Dokument entstammen, das vom Fahrzeughersteller, von einer staatlichen Behörde oder von einer in Anhang 2 TGV[^89] aufgeführten Prüfstelle oder einer ausländischen Prüfstelle ausgestellt worden ist und dem COC gleichwertig ist.
+Die für die Berechnung der individuellen Zielvorgabe und für die Berechnung der durchschnittlichen CO<sub>2</sub>-Emissionen der Neuwagenflotte verwendeten Daten müssen einem Dokument entstammen, das vom Fahrzeughersteller, von einer staatlichen Behörde oder von einer in Anhang 2 TGV[^93] aufgeführten Prüfstelle oder einer ausländischen Prüfstelle ausgestellt worden ist und dem COC gleichwertig ist.
 
-###### Art. 25[^90] Bestimmung der CO<sub>2</sub>-Emissionen eines Fahrzeugs
+###### Art. 25[^94] Bestimmung der CO<sub>2</sub>-Emissionen eines Fahrzeugs
 
-<sup>1</sup> Für die Bestimmung der CO<sub>2</sub>-Emissionen eines Fahrzeugs werden die kombinierten Emissionen gemäss dem WLTP verwendet.
+<sup>1</sup> Für die Bestimmung der CO<sub>2</sub>-Emissionen eines Fahrzeugs werden die Emissionen gemäss dem WLTP verwendet.[^95]
 
 <sup>2</sup> Für Fahrzeuge, für die keine nach dem WLTP ermittelten Werte vorliegen, werden die CO<sub>2</sub>-Emissionen nach Anhang 4 berechnet.
 
 <sup>3</sup> Können die CO<sub>2</sub>-Emissionen nicht nach Anhang 4 berechnet werden, so werden bei Personenwagen 350 g CO<sub>2</sub>/km und bei Lieferwagen und leichten Sattelschleppern 400 g CO<sub>2</sub>/km angenommen.
 
-###### Art. 26[^91] CO<sub>2</sub>-vermindernde Faktoren bei Fahrzeugen
+###### Art. 26[^96] CO<sub>2</sub>-vermindernde Faktoren bei Fahrzeugen
 
 <sup>1</sup> Werden die durchschnittlichen CO<sub>2</sub>-Emissionen einer Neuwagenflotte eines Grossimporteurs oder eines Fahrzeugs eines Kleinimporteurs durch den Einsatz von Ökoinnovationen vermindert, so wird diese Verminderung bis höchstens 7g CO<sub>2</sub>/km berücksichtigt.
 
@@ -530,31 +544,31 @@ Die aufgrund von Ökoinnovationen erzielten CO<sub>2</sub>-Verminderungen, die i
 - b. im Referenzjahr 2022: 1,7;
 - c. im Referenzjahr 2023: 1,5.
 
-<sup>3</sup> Bei Fahrzeugen, die mit einem Treibstoffgemisch aus Erd- und Biogas betrieben werden können, wird von den CO<sub>2</sub>-Emissionen der Prozentsatz des biogenen Anteils nach Artikel 12*a*Absatz 2 der Energieeffizienzverordnung vom 1. November 2017[^92] abgezogen; das Ergebnis wird arithmetisch auf einen Zehntel Gramm CO<sub>2</sub>/km gerundet.
+<sup>3</sup> Bei Fahrzeugen, die mit einem Treibstoffgemisch aus Erd- und Biogas betrieben werden können, wird von den CO<sub>2</sub>-Emissionen der Prozentsatz des biogenen Anteils nach Artikel 12*a*Absatz 2 der Energieeffizienzverordnung vom 1. November 2017[^97] abgezogen; das Ergebnis wird arithmetisch auf einen Zehntel Gramm CO<sub>2</sub>/km gerundet.
 
 ###### Art. 27 Berechnung der durchschnittlichen CO<sub>2</sub>-Emissionen bei Grossimporteuren
 
 <sup>1</sup> Die durchschnittlichen CO<sub>2</sub>-Emissionen einer Neuwagenflotte eines Grossimporteurs berechnen sich aus dem arithmetischen Mittel der CO<sub>2</sub>-Emissionen der im Referenzjahr erstmals in Verkehr gesetzten Personenwagen beziehungsweise Lieferwagen und leichten Sattelschlepper des Grossimporteurs, gerundet auf drei Dezimalstellen.
 
-<sup>2</sup> Für die Berechnung der durchschnittlichen CO<sub>2</sub>-Emissionen der Neuwagenflotte von Lieferwagen und leichten Sattelschleppern werden aus der Neuwagenflotte im Referenzjahr 2022 nur jene 95 Prozent der Fahrzeuge berücksichtigt, die die tiefsten CO<sub>2</sub>-Emissionen aufweisen.[^93]
+<sup>2</sup> Für die Berechnung der durchschnittlichen CO<sub>2</sub>-Emissionen der Neuwagenflotte von Lieferwagen und leichten Sattelschleppern werden aus der Neuwagenflotte im Referenzjahr 2022 nur jene 95 Prozent der Fahrzeuge berücksichtigt, die die tiefsten CO<sub>2</sub>-Emissionen aufweisen.[^98]
 
 <sup>3</sup>
 
-Für die Berechnung der durchschnittlichen CO<sub>2</sub>-Emissionen der Neuwagenflotte von Personenwagen und der Neuwagenflotte von Lieferwagen und leichten Sattelschleppern werden Fahrzeuge mit CO<sub>2</sub>-Emissionen von weniger als 50 g CO<sub>2</sub>/km für die Referenzjahre 2020–2022 wie folgt berücksichtigt:[^94]
+Für die Berechnung der durchschnittlichen CO<sub>2</sub>-Emissionen der Neuwagenflotte von Personenwagen und der Neuwagenflotte von Lieferwagen und leichten Sattelschleppern werden Fahrzeuge mit CO<sub>2</sub>-Emissionen von weniger als 50 g CO<sub>2</sub>/km für die Referenzjahre 2020–2022 wie folgt berücksichtigt:[^99]
 
 - a. im Referenzjahr 2020: 2-fach;
 - b. im Referenzjahr 2021: 1,67-fach;
-- c. im Referenzjahr 2022: 1,33-fach.[^95]
+- c. im Referenzjahr 2022: 1,33-fach.[^100]
 
-<sup>4</sup> Die Mehrfachberücksichtigung von Fahrzeugen nach Absatz 3 erfolgt nur bis zu einer Verminderung der durchschnittlichen CO<sub>2</sub>-Emissionen der jeweiligen Neuwagenflotte von total höchstens 9,3 g CO<sub>2</sub>/km gemäss WLTP. Im Jahr 2020 erzielte Verminderungen, deren Umfang mit den bis Ende 2020 angewandten Messmethoden bestimmt worden ist, werden mit dem Faktor 1,24 multipliziert.[^96]
+<sup>4</sup> Die Mehrfachberücksichtigung von Fahrzeugen nach Absatz 3 erfolgt nur bis zu einer Verminderung der durchschnittlichen CO<sub>2</sub>-Emissionen der jeweiligen Neuwagenflotte von total höchstens 9,3 g CO<sub>2</sub>/km gemäss WLTP. Im Jahr 2020 erzielte Verminderungen, deren Umfang mit den bis Ende 2020 angewandten Messmethoden bestimmt worden ist, werden mit dem Faktor 1,24 multipliziert.[^101]
 
-###### Art. 28[^97] Individuelle Zielvorgabe
+###### Art. 28[^102] Individuelle Zielvorgabe
 
 Die individuelle Zielvorgabe für die CO<sub>2</sub>-Emissionen der Neuwagenflotte eines Grossimporteurs oder des einzelnen Fahrzeugs eines Kleinimporteurs berechnet sich nach Anhang 4*a*.
 
 ###### Art. 29 Sanktionsbeträge
 
-<sup>1</sup> Das UVEK legt die Beträge nach Artikel 13 Absatz 1 des CO<sub>2</sub>-Gesetzes jährlich für das folgende Referenzjahr in Anhang 5 fest. Es stützt sich dabei auf die in der Europäischen Union geltenden Beträge gemäss Artikel 8 der Verordnung (EU) 2019/631[^98] und den Wechselkurs gemäss Absatz 2.[^99]
+<sup>1</sup> Das UVEK legt die Beträge nach Artikel 13 Absatz 1 des CO<sub>2</sub>-Gesetzes jährlich für das folgende Referenzjahr in Anhang 5 fest. Es stützt sich dabei auf die in der Europäischen Union geltenden Beträge gemäss Artikel 8 der Verordnung (EU) 2019/631[^103] und den Wechselkurs gemäss Absatz 2.[^104]
 
 <sup>2</sup> Für die Umrechnung in Schweizerfranken gilt jeweils der Mittelwert der Devisen-Tageskurse im Verkauf der zwölf Monate vor dem 30. Juni des Jahres vor dem Referenzjahr.
 
@@ -562,13 +576,13 @@ Die individuelle Zielvorgabe für die CO<sub>2</sub>-Emissionen der Neuwagenflot
 
 ###### Art. 30 Sanktion bei Überschreiten der individuellen Zielvorgabe
 
-<sup>1</sup> Überschreiten die durchschnittlichen CO<sub>2</sub>-Emissionen einer Neuwagenflotte eines Grossimporteurs die individuelle Zielvorgabe, so verfügt das BFE die Sanktion.[^100]
+<sup>1</sup> Überschreiten die durchschnittlichen CO<sub>2</sub>-Emissionen einer Neuwagenflotte eines Grossimporteurs die individuelle Zielvorgabe, so verfügt das BFE die Sanktion.[^105]
 
 <sup>2</sup> Emissionen, welche die individuelle Zielvorgabe überschreiten, werden zur Berechnung der Sanktion auf das nächste Zehntel Gramm CO<sub>2</sub>/km abgerundet.
 
-<sup>3</sup> Bezahlt ein Grossimporteur die Sanktion nicht fristgerecht, so schuldet er einen Verzugszins. Das Eidgenössische Finanzdepartement (EFD) legt den Zinssatz fest.[^101]
+<sup>3</sup> Bezahlt ein Grossimporteur die Sanktion nicht fristgerecht, so schuldet er einen Verzugszins. Das Eidgenössische Finanzdepartement (EFD) legt den Zinssatz fest.[^106]
 
-<sup>4</sup> …[^102]
+<sup>4</sup> …[^107]
 
 ###### Art. 31 Quartalsweise Anzahlungen
 
@@ -580,13 +594,13 @@ Es kann Grossimporteuren quartalsweise Anzahlungen in Anrechnung an die allfäll
 
 - a. die durchschnittlichen CO<sub>2</sub>-Emissionen einer Neuwagenflotte die individuelle Zielvorgabe im Referenzjahr um mehr als 5 g CO<sub>2</sub>/km überschreitet;
 - b. der Grossimporteur Sitz im Ausland hat;
-- c. gegen den Grossimporteur Betreibungen hängig sind oder ein Verlustschein vorliegt.[^103]
+- c. gegen den Grossimporteur Betreibungen hängig sind oder ein Verlustschein vorliegt.[^108]
 
 <sup>3</sup> Die Höhe der Anzahlungen berechnet das BFE aufgrund der Daten nach Absatz 1. Bereits geleistete Anzahlungen werden bei der Rechnungsstellung berücksichtigt.
 
-<sup>4</sup> Übersteigen die geleisteten Anzahlungen die für das ganze Jahr geschuldete Sanktion für die Neuwagenflotte, so erstattet das BFE die Differenz zuzüglich eines Rückerstattungszinses zurück.[^104]
+<sup>4</sup> Übersteigen die geleisteten Anzahlungen die für das ganze Jahr geschuldete Sanktion für die Neuwagenflotte, so erstattet das BFE die Differenz zuzüglich eines Rückerstattungszinses zurück.[^109]
 
-###### Art. 32 und 33[^105]
+###### Art. 32 und 33[^110]
 
 ###### Art. 34 Sicherheiten
 
@@ -596,13 +610,13 @@ Es kann Grossimporteuren quartalsweise Anzahlungen in Anrechnung an die allfäll
 
 ## 5. Abschnitt: Berechnung und Erhebung der Sanktion bei Kleinimporteuren
 
-###### Art. 35[^106]
+###### Art. 35[^111]
 
 <sup>1</sup> Überschreiten die CO<sub>2</sub>-Emissionen eines Fahrzeugs eines Kleinimporteurs die individuelle Zielvorgabe, so verfügt das ASTRA die Sanktion.
 
 <sup>2</sup> Artikel 30 Absätze 2 und 3 gilt sinngemäss.
 
-<sup>3</sup> Allfällige Sanktionen für Lieferwagen und leichte Sattelschlepper werden im Jahr 2022 um 5 Prozent vermindert.[^107]
+<sup>3</sup> Allfällige Sanktionen für Lieferwagen und leichte Sattelschlepper werden im Jahr 2022 um 5 Prozent vermindert.[^112]
 
 ## 6. Abschnitt: Berichterstattung und Information der Öffentlichkeit
 
@@ -624,7 +638,7 @@ Das BFE informiert die Öffentlichkeit jährlich in geeigneter Form über die Er
 
 ###### Art. 37
 
-<sup>1</sup> Ein allfälliger Ertrag aus der Sanktion nach Artikel 13 des CO<sub>2</sub>-Gesetzes wird im Folgejahr, nach Erstellung der Schlussabrechnung des BFE, dem Fonds zur Finanzierung der Nationalstrassen und des Agglomerationsverkehrs gemäss Bundesgesetz über den Fonds für die Nationalstrassen und den Agglomerationsverkehr (NAFG) vom 30. September 2016[^108] zugewiesen.
+<sup>1</sup> Ein allfälliger Ertrag aus der Sanktion nach Artikel 13 des CO<sub>2</sub>-Gesetzes wird dem Fonds nach dem Bundesgesetz vom 30. September 2016[^113] über den Fonds für die Nationalstrassen und den Agglomerationsverkehr zugewiesen.[^114]
 
 <sup>2</sup> Der Ertrag entspricht den für das Referenzjahr erhobenen Sanktionen einschliesslich Verzugszinsen und abzüglich Vollzugskosten, Debitorenverlusten und Rückerstattungszinsen.
 
@@ -634,29 +648,29 @@ Aufgehoben
 
 # 4. Kapitel: Emissionshandelssystem
 
-## 1. Abschnitt: Betreiber von Anlagen[^109]
+## 1. Abschnitt: Betreiber von Anlagen[^115]
 
-###### Art. 40 ZurTeilnahme verpflichtete Betreiber von Anlagen[^110]
+###### Art. 40 ZurTeilnahme verpflichtete Betreiber von Anlagen[^116]
 
-<sup>1</sup> Ein Betreiber von Anlagen ist zur Teilnahme am EHS verpflichtet, wenn er eine Tätigkeit nach Anhang 6 ausübt.[^111]
+<sup>1</sup> Ein Betreiber von Anlagen ist zur Teilnahme am EHS verpflichtet, wenn er eine Tätigkeit nach Anhang 6 ausübt.[^117]
 
-<sup>2</sup> Ein Betreiber von Anlagen, der eine Tätigkeit nach Anhang 6 neu aufnehmen will, muss dies dem BAFU spätestens drei Monate vor der geplanten Aufnahme der Tätigkeit melden.[^112]
+<sup>2</sup> Ein Betreiber von Anlagen, der eine Tätigkeit nach Anhang 6 neu aufnehmen will, muss dies dem BAFU spätestens drei Monate vor der geplanten Aufnahme der Tätigkeit melden.[^118]
 
-<sup>3</sup> Die Meldung muss Angaben zu den Tätigkeiten nach Anhang 6 und den Treibhausgasemissionen enthalten.[^113]
+<sup>3</sup> Die Meldung muss Angaben zu den Tätigkeiten nach Anhang 6 und den Treibhausgasemissionen enthalten.[^119]
 
-<sup>4</sup> Das BAFU kann weitere Angaben verlangen, soweit es diese für die Beurteilung der Meldung benötigt.[^114]
+<sup>4</sup> Das BAFU kann weitere Angaben verlangen, soweit es diese für die Beurteilung der Meldung benötigt.[^120]
 
-###### Art. 41[^115] Ausnahme von der Pflicht zur Teilnahme
+###### Art. 41[^121] Ausnahme von der Pflicht zur Teilnahme
 
 <sup>1</sup> Ein Betreiber von Anlagen nach Artikel 40 Absatz 1 kann jeweils bis zum 1. Juni beantragen, dass er mit Wirkung ab Beginn des Folgejahres von der Pflicht zur Teilnahme am EHS ausgenommen wird, wenn die Treibhausgasemissionen der Anlagen in den vergangenen drei Jahren weniger als 25 000 Tonnen CO<sub>2</sub>eq pro Jahr betrugen.
 
 <sup>1bis</sup> Ein Betreiber von Anlagen gemäss Artikel 40 Absatz 2, der glaubhaft nachweist, dass die Treibhausgasemissionen der Anlagen dauerhaft weniger als 25 000 Tonnen CO<sub>2</sub>eq pro Jahr betragen werden, kann die Ausnahme von der Pflicht zur Teilnahme am EHS mit sofortiger Wirkung beantragen.
 
-<sup>1ter</sup> Ein Betreiber von mit Gas oder anderen Energieträgern betriebenen Reservekraftwerken, der bei einem Abruf der Reserve nach der Winterreserveverordnung vom 25. Januar 2023[^116] Strom produziert und ins Netz einspeist, kann keine Ausnahmen nach den Absätzen 1 und 1<sup>bis</sup> beantragen.[^117]
+<sup>1ter</sup> Ein Betreiber von mit Gas oder anderen Energieträgern betriebenen Reservekraftwerken, der bei einem Abruf der Reserve nach der Winterreserveverordnung vom 25. Januar 2023[^122] Strom produziert und ins Netz einspeist, kann keine Ausnahmen nach den Absätzen 1 und 1<sup>bis</sup> beantragen.[^123]
 
 <sup>2</sup> Der Betreiber von Anlagen nach den Absätzen 1 und 1<sup>bis</sup> muss weiterhin ein Monitoringkonzept (Art. 51) und einen Monitoringbericht (Art. 52) einreichen, es sei denn, er hat sich zu einer Verminderung der Treibhausgasemissionen nach Artikel 31 Absatz 1 des CO<sub>2</sub>-Gesetzes verpflichtet.
 
-<sup>3</sup> Steigen die Treibhausgasemissionen der Anlagen während eines Jahres auf mehr als 25 000 Tonnen CO<sub>2</sub>eq, so muss der Betreiber ab Beginn des Folgejahres am EHS teilnehmen. Emissionen von Notstromgruppen und WKK-Anlagen, die ein Reserveabruf nach der Winterreserveverordnung durch die Stromproduktion verursacht, werden dabei nicht berücksichtigt.[^118]
+<sup>3</sup> Steigen die Treibhausgasemissionen der Anlagen während eines Jahres auf mehr als 25 000 Tonnen CO<sub>2</sub>eq, so muss der Betreiber ab Beginn des Folgejahres am EHS teilnehmen. Emissionen von Notstromgruppen und WKK-Anlagen, die ein Reserveabruf nach der Winterreserveverordnung durch die Stromproduktion verursacht, werden dabei nicht berücksichtigt.[^124]
 
 ###### Art. 42 Teilnahme auf Gesuch
 
@@ -665,44 +679,44 @@ Aufgehoben
 Ein Betreiber von Anlagen kann auf Gesuch am EHS teilnehmen, wenn:
 
 - a. er eine Tätigkeit nach Anhang 7 ausübt; und
-- b. die Gesamtfeuerungswärmeleistung der Anlagen dabei mindestens 10 Megawatt (MW) beträgt.[^119]
+- b. die Gesamtfeuerungswärmeleistung der Anlagen dabei mindestens 10 Megawatt (MW) beträgt.[^125]
 
-<sup>2</sup> Ein Betreiber, bei dem absehbar ist, dass er die Teilnahmevoraussetzungen nach Absatz 1 neu erfüllen wird, muss das Gesuch spätestens drei Monate vor dem Zeitpunkt der Erfüllung einreichen.[^120]
+<sup>2</sup> Ein Betreiber, bei dem absehbar ist, dass er die Teilnahmevoraussetzungen nach Absatz 1 neu erfüllen wird, muss das Gesuch spätestens drei Monate vor dem Zeitpunkt der Erfüllung einreichen.[^126]
 
-<sup>2bis</sup> …[^121]
+<sup>2bis</sup> …[^127]
 
 <sup>3</sup>
 
 Das Gesuch muss Angaben enthalten über:
 
 - a. die Tätigkeiten nach Anhang 7;
-- b.[^122] die in den Anlagen installierten Feuerungswärmeleistungen;
-- c.[^123] die von den Anlagen ausgestossenen Treibhausgase der vergangenen drei Jahre.
+- b.[^128] die in den Anlagen installierten Feuerungswärmeleistungen;
+- c.[^129] die von den Anlagen ausgestossenen Treibhausgase der vergangenen drei Jahre.
 
 <sup>4</sup> Das BAFU kann weitere Angaben verlangen, soweit es diese für die Beurteilung des Gesuchs benötigt.
 
-###### Art. 43 Nicht berücksichtigte Anlagen[^124]
+###### Art. 43 Nicht berücksichtigte Anlagen[^130]
 
-<sup>1</sup> Bei der Festlegung, ob die Voraussetzungen nach Artikel 40 Absatz 1 oder 42 Absatz 1 erfüllt sind, sowie bei der Berechnung der Menge der Emissionsrechte, die der Betreiber von Anlagen dem Bund jährlich abgeben muss, werden Anlagen in Spitälern nicht berücksichtigt.[^125]
+<sup>1</sup> Bei der Festlegung, ob die Voraussetzungen nach Artikel 40 Absatz 1 oder 42 Absatz 1 erfüllt sind, sowie bei der Berechnung der Menge der Emissionsrechte, die der Betreiber von Anlagen dem Bund jährlich abgeben muss, werden Anlagen in Spitälern nicht berücksichtigt.[^131]
 
 <sup>2</sup>
 
-Der Betreiber von Anlagen kann beantragen, dass zudem folgende Anlagen nicht berücksichtigt werden:[^126]
+Der Betreiber von Anlagen kann beantragen, dass zudem folgende Anlagen nicht berücksichtigt werden:[^132]
 
 - a. Anlagen, die ausschliesslich für die Forschung, Entwicklung und Prüfung neuer Produkte und Prozesse genutzt werden;
-- b.[^127] Anlagen, deren Hauptzweck die Entsorgung von Sonderabfällen nach Artikel 3 Buchstabe c der Abfallverordnung vom 4. Dezember 2015[^128] (VVEA) ist.
+- b.[^133] Anlagen, deren Hauptzweck die Entsorgung von Sonderabfällen nach Artikel 3 Buchstabe c der Abfallverordnung vom 4. Dezember 2015[^134] (VVEA) ist.
 
-<sup>3</sup> Für Brennstoffe, die in nicht berücksichtigten Anlagen verwendet werden, wird die CO<sub>2</sub>-Abgabe nicht zurückerstattet.[^129]
+<sup>3</sup> Für Brennstoffe, die in nicht berücksichtigten Anlagen verwendet werden, wird die CO<sub>2</sub>-Abgabe nicht zurückerstattet.[^135]
 
-###### Art. 43a[^130] Austritt
+###### Art. 43a[^136] Austritt
 
 Ein Betreiber von Anlagen, der die Voraussetzungen nach Artikel 40 Absatz 1 oder 42 Absatz 1 dauerhaft nicht mehr erfüllt, kann bis zum 1. Juni beantragen, dass er mit Wirkung ab Beginn des Folgejahres nicht mehr am EHS teilnimmt.
 
-###### Art. 44[^131] Verfügung
+###### Art. 44[^137] Verfügung
 
 Das BAFU entscheidet durch Verfügung über die Teilnahme von Betreibern von Anlagen am EHS und über die Nichtberücksichtigung von Anlagen nach Artikel 43.
 
-###### Art. 45[^132] Maximal zur Verfügung stehende Menge der Emissionsrechte
+###### Art. 45[^138] Maximal zur Verfügung stehende Menge der Emissionsrechte
 
 <sup>1</sup> Das BAFU berechnet die Menge der Emissionsrechte, die jährlich für die Gesamtheit der Betreiber von Anlagen im EHS maximal zur Verfügung stehen. Die Berechnung erfolgt nach Anhang 8.
 
@@ -710,7 +724,7 @@ Das BAFU entscheidet durch Verfügung über die Teilnahme von Betreibern von Anl
 
 Es behält jährlich einen Anteil der nach Absatz 1 berechneten Menge zurück, um sie folgenden Betreibern von Anlagen zugänglich zu machen:
 
-- a.[^133] Betreibern von Anlagen, die nach Artikel 46*a* Absatz 1 einen Anspruch auf eine kostenlose Zuteilung von Emissionsrechten haben; und
+- a.[^139] Betreibern von Anlagen, die nach Artikel 46*a* Absatz 1 einen Anspruch auf eine kostenlose Zuteilung von Emissionsrechten haben; und
 - b.
   Betreibern von Anlagen, die bereits am EHS teilnehmen, wenn:
   - 1. sie zusätzliche Zuteilungselemente nach Artikel 46*a* Absatz 2 in Betrieb nehmen, oder
@@ -720,7 +734,7 @@ Es behält jährlich einen Anteil der nach Absatz 1 berechneten Menge zurück, u
 
 Der Anteil nach Absatz 2 ist die Summe von:
 
-- a.[^134] mindestens 5 Prozent der Emissionsrechte nach Absatz 1; und
+- a.[^140] mindestens 5 Prozent der Emissionsrechte nach Absatz 1; und
 - b.
   der Gesamtheit der Emissionsrechte, die nicht mehr kostenlos zugeteilt werden aufgrund:
   - 1. der Ausnahme von der Pflicht zur Teilnahme am EHS nach Artikel 41 oder aufgrund von Austritten aus dem EHS nach Artikel 43*a*,
@@ -734,19 +748,19 @@ Reicht der Anteil nach Absatz 2 nicht aus, um die Ansprüche vollständig zu erf
 - a. Betreibern nach Artikel 46*a*, die seit mindestens einem ganzen Kalenderjahr am EHS teilnehmen beziehungsweise deren neue Zuteilungselemente seit mindestens einem ganzen Kalenderjahr in Betrieb sind;
 - b. Betreibern nach Artikel 46*a*, deren Teilnahme am EHS im Vorjahr begonnen hat beziehungsweise deren neue Zuteilungselemente im Vorjahr in Betrieb genommen wurden;
 - c. Betreibern von Anlagen nach Absatz 2 Buchstabe b Ziffer 2;
-- d. Betreibern von Anlagen nach Artikel 46*a*, die im betreffenden Jahr neu am EHS teilnehmen beziehungsweise deren neue Zuteilungselemente im betreffenden Jahr in Betrieb genommen wurden.[^135]
+- d. Betreibern von Anlagen nach Artikel 46*a*, die im betreffenden Jahr neu am EHS teilnehmen beziehungsweise deren neue Zuteilungselemente im betreffenden Jahr in Betrieb genommen wurden.[^141]
 
-<sup>5</sup> Können die Ansprüche innerhalb einer Gruppe nach Absatz 4 Buchstabe a, b oder d nicht vollständig erfüllt werden, so ist für die Zuteilung der Emissionsrechte an die einzelnen Betreiber der Zeitpunkt der Teilnahme am EHS beziehungsweise der Inbetriebnahme neuer Zuteilungselemente massgebend. Erfolgt die Meldung erst nach der Aufnahme der Tätigkeit beziehungsweise erst nach Inbetriebnahme eines neuen Zuteilungselements, so ist das Datum der Meldung massgebend.[^136]
+<sup>5</sup> Können die Ansprüche innerhalb einer Gruppe nach Absatz 4 Buchstabe a, b oder d nicht vollständig erfüllt werden, so ist für die Zuteilung der Emissionsrechte an die einzelnen Betreiber der Zeitpunkt der Teilnahme am EHS beziehungsweise der Inbetriebnahme neuer Zuteilungselemente massgebend. Erfolgt die Meldung erst nach der Aufnahme der Tätigkeit beziehungsweise erst nach Inbetriebnahme eines neuen Zuteilungselements, so ist das Datum der Meldung massgebend.[^142]
 
-<sup>6</sup> Können die Ansprüche innerhalb der Gruppe nach Absatz 4 Buchstabe c nicht vollständig erfüllt werden, so kürzt das BAFU die Menge der den einzelnen Betreibern kostenlos zuzuteilenden Emissionsrechte anteilsmässig.[^137]
+<sup>6</sup> Können die Ansprüche innerhalb der Gruppe nach Absatz 4 Buchstabe c nicht vollständig erfüllt werden, so kürzt das BAFU die Menge der den einzelnen Betreibern kostenlos zuzuteilenden Emissionsrechte anteilsmässig.[^143]
 
-###### Art. 46[^138] Kostenlose Zuteilung von Emissionsrechten
+###### Art. 46[^144] Kostenlose Zuteilung von Emissionsrechten
 
 <sup>1</sup> Das BAFU berechnet die Menge der Emissionsrechte, die einem Betreiber von Anlagen jährlich kostenlos zuzuteilen sind, basierend auf den Benchmarks und Anpassungsfaktoren nach Anhang 9. Es berücksichtigt dabei die Vorschriften der Europäischen Union.
 
-<sup>2</sup> Überschreitet die Gesamtmenge der kostenlos zuzuteilenden Emissionsrechte die maximal zur Verfügung stehende Menge der Emissionsrechte abzüglich der Menge nach Artikel 45 Absatz 3 Buchstabe a, so kürzt das BAFU die den einzelnen Betreibern zugeteilte Menge anteilsmässig.[^139]
+<sup>2</sup> Überschreitet die Gesamtmenge der kostenlos zuzuteilenden Emissionsrechte die maximal zur Verfügung stehende Menge der Emissionsrechte abzüglich der Menge nach Artikel 45 Absatz 3 Buchstabe a, so kürzt das BAFU die den einzelnen Betreibern zugeteilte Menge anteilsmässig.[^145]
 
-###### Art. 46a[^140] Kostenlose Zuteilung von Emissionsrechten für Betreiber von Anlagen, die neu am EHS teilnehmen und für Betreiber von Anlagen mit neuen Zuteilungselementen
+###### Art. 46a[^146] Kostenlose Zuteilung von Emissionsrechten für Betreiber von Anlagen, die neu am EHS teilnehmen und für Betreiber von Anlagen mit neuen Zuteilungselementen
 
 <sup>1</sup> Ein Betreiber von Anlagen, der ab dem 2. Januar 2021 neu am EHS teilnimmt, erhält ab dem Zeitpunkt der Teilnahme am EHS Emissionsrechte aus dem Anteil nach Artikel 45 Absatz 2 kostenlos zugeteilt.
 
@@ -754,7 +768,7 @@ Reicht der Anteil nach Absatz 2 nicht aus, um die Ansprüche vollständig zu erf
 
 <sup>3</sup> Die kostenlose Zuteilung von Emissionsrechten richtet sich nach den Artikeln 46 und 46*b*.
 
-###### Art. 46b[^141] Anpassung der Menge der kostenlos zuzuteilenden Emissionsrechte
+###### Art. 46b[^147] Anpassung der Menge der kostenlos zuzuteilenden Emissionsrechte
 
 <sup>1</sup> Die Menge der einem Betreiber von Anlagen jährlich kostenlos zuzuteilenden Emissionsrechte wird angepasst, wenn die Aktivitätsrate eines Zuteilungselements im Umfang nach Anhang 9 Ziffer 5.1.1 geändert wird. Die Anpassung erfolgt nach den Vorgaben von Anhang 9 Ziffer 5.1.
 
@@ -766,13 +780,13 @@ Reicht der Anteil nach Absatz 2 nicht aus, um die Ansprüche vollständig zu erf
 
 <sup>5</sup> Wird der Betrieb eines Zuteilungselements eingestellt, so werden dem Betreiber ab dem Zeitpunkt der Ausserbetriebnahme für dieses Zuteilungselement keine Emissionsrechte mehr kostenlos zugeteilt.
 
-###### Art. 46c[^142]
+###### Art. 46c[^148]
 
-## 1a. Abschnitt:[^143] Betreiber von Luftfahrzeugen
+## 1a. Abschnitt:[^149] Betreiber von Luftfahrzeugen
 
 ###### Art. 46d ZurTeilnahme verpflichtete Betreiber von Luftfahrzeugen
 
-<sup>1</sup> Ein Betreiber von Luftfahrzeugen nach Anhang der Luftfahrtverordnung vom 14. November 1973[^144] (Luftfahrzeugbetreiber) ist zur Teilnahme am EHS verpflichtet, wenn er Flüge nach Anhang 13 durchführt.
+<sup>1</sup> Ein Betreiber von Luftfahrzeugen nach Anhang der Luftfahrtverordnung vom 14. November 1973[^150] (Luftfahrzeugbetreiber) ist zur Teilnahme am EHS verpflichtet, wenn er Flüge nach Anhang 13 durchführt.
 
 <sup>2</sup> Ein Luftfahrzeugbetreiber, der zur Teilnahme am EHS verpflichtet ist, meldet sich unverzüglich bei der zuständigen Behörde nach Anhang 14.
 
@@ -780,7 +794,7 @@ Reicht der Anteil nach Absatz 2 nicht aus, um die Ansprüche vollständig zu erf
 
 <sup>4</sup> Das BAFU kann verlangen, dass ein Luftfahrzeugbetreiber ein Zustellungsdomizil in der Schweiz bezeichnet.
 
-###### Art. 46e[^145] Maximal zur Verfügung stehende Menge der Emissionsrechte
+###### Art. 46e[^151] Maximal zur Verfügung stehende Menge der Emissionsrechte
 
 <sup>1</sup> Das BAFU berechnet die Menge der Emissionsrechte, die jährlich für die Gesamtheit der Luftfahrzeugbetreiber maximal zur Verfügung stehen. Die Berechnung erfolgt nach Anhang 15 Ziffern 1–3.
 
@@ -788,19 +802,19 @@ Reicht der Anteil nach Absatz 2 nicht aus, um die Ansprüche vollständig zu erf
 
 <sup>3</sup> Es behält jährlich einen Anteil der nach Absatz 1 berechneten Menge zurück, um ihn neuen oder wachstumsstarken Betreibern von Luftfahrzeugen zugänglich zu machen. Die Höhe des Anteils wird nach Anhang 15 Ziffer 4 berechnet.
 
-<sup>4</sup> Die Menge an Emissionsrechten nach Absatz 3 wird der Sonderreserve nach Anhang IB des Abkommens vom 23. November 2017[^146] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union zur Verknüpfung ihrer jeweiligen Systeme für den Handel mit Treibhausgasemissionen (EHS-Abkommen) zugewiesen.
+<sup>4</sup> Die Menge an Emissionsrechten nach Absatz 3 wird der Sonderreserve nach Anhang IB des Abkommens vom 23. November 2017[^152] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union zur Verknüpfung ihrer jeweiligen Systeme für den Handel mit Treibhausgasemissionen (EHS-Abkommen) zugewiesen.
 
 ###### Art. 46f Kostenlose Zuteilung von Emissionsrechten
 
-<sup>1</sup> Das BAFU berechnet die Menge der Emissionsrechte, die einem Luftfahrzeugbetreiber kostenlos zuzuteilen sind, nach Anhang 15 Ziffern 6 und 7. Die Zuteilung erfolgt nur, wenn der Luftfahrzeugbetreiber einen Tonnenkilometer-Monitoringbericht nach der Verordnung vom 2. Juni 2017[^147] über die Erhebung von Tonnenkilometerdaten und die Erstellung von Monitoringplänen bei Flugstrecken eingereicht hat.[^148]
+<sup>1</sup> Das BAFU berechnet die Menge der Emissionsrechte, die einem Luftfahrzeugbetreiber kostenlos zuzuteilen sind, nach Anhang 15 Ziffern 6 und 7. Die Zuteilung erfolgt nur, wenn der Luftfahrzeugbetreiber einen Tonnenkilometer-Monitoringbericht nach der Verordnung vom 2. Juni 2017[^153] über die Erhebung von Tonnenkilometerdaten und die Erstellung von Monitoringplänen bei Flugstrecken eingereicht hat.[^154]
 
-<sup>2</sup> …[^149]
+<sup>2</sup> …[^155]
 
-<sup>3</sup> Führt ein Luftfahrzeugbetreiber, dem kostenlos Emissionsrechte zugeteilt worden sind, in einem bestimmten Jahr keine Flüge nach Anhang 13 durch, muss er die für dieses Jahr kostenlos zugeteilten Emissionsrechte bis zum 30. November des Folgejahres an das BAFU zurückgeben. Die zurückgegebenen Emissionsrechte werden gelöscht.[^150]
+<sup>3</sup> Führt ein Luftfahrzeugbetreiber, dem kostenlos Emissionsrechte zugeteilt worden sind, in einem bestimmten Jahr keine Flüge nach Anhang 13 durch, muss er die für dieses Jahr kostenlos zugeteilten Emissionsrechte bis zum 30. November des Folgejahres an das BAFU zurückgeben. Die zurückgegebenen Emissionsrechte werden gelöscht.[^156]
 
 <sup>4</sup> Emissionsrechte, die nicht kostenlos zugeteilt werden können, werden gelöscht.
 
-## 2. Abschnitt:[^151] Versteigerung von Emissionsrechten
+## 2. Abschnitt:[^157] Versteigerung von Emissionsrechten
 
 ###### Art. 47 Berechtigung zur Teilnahme
 
@@ -812,10 +826,10 @@ Zur Teilnahme an der Versteigerung von Emissionsrechten berechtigt sind Betreibe
 
 Das BAFU versteigert regelmässig:
 
-- a.[^152] die Emissionsrechte für Anlagen des entsprechenden Jahres, die nicht kostenlos zugeteilt werden;
-- b.[^153] 15 Prozent der jährlich maximal zur Verfügung stehenden Emissionsrechte für Luftfahrzeuge nach Anhang 15 Ziffer 3.
+- a.[^158] die Emissionsrechte für Anlagen des entsprechenden Jahres, die nicht kostenlos zugeteilt werden;
+- b.[^159] 15 Prozent der jährlich maximal zur Verfügung stehenden Emissionsrechte für Luftfahrzeuge nach Anhang 15 Ziffer 3.
 
-<sup>1bis</sup> Die Menge der nach Absatz 1 Buchstabe a zu versteigernden Emissionsrechte wird um fünfzig Prozent reduziert, wenn die Differenz zwischen dem Angebot an Emissionsrechten für Anlagen und der Nachfrage nach Emissionsrechten für Anlagen (Umlaufmenge) mehr als fünfzig Prozent der im Vorjahr maximal zur Verfügung stehenden Menge an Emissionsrechten für Anlagen nach Artikel 45 Absatz 1 beträgt. Die Berechnung der Umlaufmenge erfolgt nach den Vorgaben von Anhang 8 Ziffer 2.[^154]
+<sup>1bis</sup> Die Menge der nach Absatz 1 Buchstabe a zu versteigernden Emissionsrechte wird um fünfzig Prozent reduziert, wenn die Differenz zwischen dem Angebot an Emissionsrechten für Anlagen und der Nachfrage nach Emissionsrechten für Anlagen (Umlaufmenge) mehr als fünfzig Prozent der im Vorjahr maximal zur Verfügung stehenden Menge an Emissionsrechten für Anlagen nach Artikel 45 Absatz 1 beträgt. Die Berechnung der Umlaufmenge erfolgt nach den Vorgaben von Anhang 8 Ziffer 2.[^160]
 
 <sup>2</sup>
 
@@ -869,36 +883,36 @@ Die in der Europäischen Union zur Versteigerung zugelassenen Unternehmen aus de
 
 ## 3. Abschnitt: Datenerhebung und Monitoring
 
-###### Art. 50[^155] Datenerhebung
+###### Art. 50[^161] Datenerhebung
 
 <sup>1</sup>
 
 Das BAFU oder eine von ihm beauftragte Stelle erhebt die Daten, die erforderlich sind für:
 
 - a. die Berechnung der jährlich für die Gesamtheit der Betreiber von Anlagen im EHS maximal zur Verfügung stehenden Menge der Emissionsrechte;
-- b. die erstmalige Berechnung der Menge der kostenlos zuzuteilenden Emissionsrechte.[^156]
+- b. die erstmalige Berechnung der Menge der kostenlos zuzuteilenden Emissionsrechte.[^162]
 
-<sup>1bis</sup> Der Betreiber erhebt die Daten, die für die Anpassung der Menge der kostenlos zuzuteilenden Emissionsrechte nach Artikel 46*b* erforderlich sind.[^157]
+<sup>1bis</sup> Der Betreiber erhebt die Daten, die für die Anpassung der Menge der kostenlos zuzuteilenden Emissionsrechte nach Artikel 46*b* erforderlich sind.[^163]
 
 <sup>2</sup> Die Betreiber von Anlagen sind zur Mitwirkung verpflichtet. Wird die Mitwirkungspflicht verletzt, so werden keine kostenlosen Emissionsrechte zugeteilt.
 
 <sup>3</sup> Die Luftfahrzeugbetreiber sind für die Erhebung jener Daten zuständig, welche ihre Tätigkeiten nach dieser Verordnung betreffen.
 
-###### Art. 51[^158] Monitoringkonzept
+###### Art. 51[^164] Monitoringkonzept
 
-<sup>1</sup> Betreiber von Anlagen reichen der zuständigen Behörde nach Anhang 14 spätestens drei Monate nach Ablauf der Meldefrist nach Artikel 40 Absatz 2 oder nach Einreichung des Teilnahmegesuchs nach Artikel 42 ein Monitoringkonzept zur Genehmigung ein. Sie verwenden die dazu vom BAFU zur Verfügung gestellte oder genehmigte Vorlage.[^159]
+<sup>1</sup> Betreiber von Anlagen reichen der zuständigen Behörde nach Anhang 14 spätestens drei Monate nach Ablauf der Meldefrist nach Artikel 40 Absatz 2 oder nach Einreichung des Teilnahmegesuchs nach Artikel 42 ein Monitoringkonzept zur Genehmigung ein. Sie verwenden die dazu vom BAFU zur Verfügung gestellte oder genehmigte Vorlage.[^165]
 
-<sup>2</sup> Betreiber von Luftfahrzeugen im EHS der Schweiz reichen der zuständigen Behörde nach Anhang 14 spätestens drei Monate nach der Meldung der erstmaligen Teilnahmepflicht nach Artikel 46*d* Absatz 2 ein Monitoringkonzept zur Genehmigung ein. Muss das Monitoringkonzept dem BAFU eingereicht werden, so verwenden sie die dazu vom BAFU zur Verfügung gestellte oder genehmigte Vorlage.[^160]
+<sup>2</sup> Betreiber von Luftfahrzeugen im EHS der Schweiz reichen der zuständigen Behörde nach Anhang 14 spätestens drei Monate nach der Meldung der erstmaligen Teilnahmepflicht nach Artikel 46*d* Absatz 2 ein Monitoringkonzept zur Genehmigung ein. Muss das Monitoringkonzept dem BAFU eingereicht werden, so verwenden sie die dazu vom BAFU zur Verfügung gestellte oder genehmigte Vorlage.[^166]
 
 <sup>3</sup> Das Monitoringkonzept muss den Anforderungen nach Anhang 16 genügen.
 
-<sup>4</sup> Das Monitoringkonzept muss angepasst werden, wenn es den Anforderungen nach Anhang 16 nicht mehr genügt. Das angepasste Monitoringkonzept ist der zuständigen Behörde nach Anhang 14 zur Genehmigung einzureichen.[^161]
+<sup>4</sup> Das Monitoringkonzept muss angepasst werden, wenn es den Anforderungen nach Anhang 16 nicht mehr genügt. Das angepasste Monitoringkonzept ist der zuständigen Behörde nach Anhang 14 zur Genehmigung einzureichen.[^167]
 
-<sup>5</sup> Der CO<sub>2</sub>-Monitoringplan nach der Verordnung vom 2. Juni 2017[^162] über die Erhebung von Tonnenkilometerdaten und die Erstellung von Monitoringplänen bei Flugstrecken gilt als Monitoringkonzept.
+<sup>5</sup> Der CO<sub>2</sub>-Monitoringplan nach der Verordnung vom 2. Juni 2017[^168] über die Erhebung von Tonnenkilometerdaten und die Erstellung von Monitoringplänen bei Flugstrecken gilt als Monitoringkonzept.
 
-###### Art. 52[^163] Monitoringbericht
+###### Art. 52[^169] Monitoringbericht
 
-<sup>1</sup> Betreiber von Anlagen oder von Luftfahrzeugen reichen jährlich bis zum 31. März des Folgejahres den Monitoringbericht bei der zuständigen Behörde nach Anhang 14 eingereicht werden. Muss der Monitoringbericht dem BAFU eingereicht werden, so ist dazu eine vom BAFU zur Verfügung gestellte oder genehmigte Vorlage zu verwenden.[^164]
+<sup>1</sup> Betreiber von Anlagen oder von Luftfahrzeugen reichen jährlich bis zum 31. März des Folgejahres den Monitoringbericht bei der zuständigen Behörde nach Anhang 14 eingereicht werden. Muss der Monitoringbericht dem BAFU eingereicht werden, so ist dazu eine vom BAFU zur Verfügung gestellte oder genehmigte Vorlage zu verwenden.[^170]
 
 <sup>2</sup> Der Monitoringbericht muss die jeweiligen Angaben nach Anhang 17 enthalten. Das BAFU kann weitere Angaben verlangen, soweit es diese für das Monitoring benötigt.
 
@@ -906,15 +920,15 @@ Das BAFU oder eine von ihm beauftragte Stelle erhebt die Daten, die erforderlich
 
 <sup>4</sup> Luftfahrzeugbetreiber müssen ihren Monitoringbericht von einer Verifizierungsstelle nach Anhang 18 verifizieren lassen.
 
-<sup>5</sup> Der Monitoringbericht von Luftfahrzeugbetreibern mit CO<sub>2</sub>-Emissionen, welche die in Artikel 28*a* Absatz 6 der Richtlinie 2003/87/EG[^165] genannten Schwellenwerte unterschreiten, gilt als verifiziert, wenn der Luftfahrzeugbetreiber sich dafür auf ein Instrument nach Artikel 55 Absatz 2 der Durchführungsverordnung (EU) 2018/2066[^166] abstützt.[^167]
+<sup>5</sup> Der Monitoringbericht von Luftfahrzeugbetreibern mit CO<sub>2</sub>-Emissionen, welche die in Artikel 28*a* Absatz 6 der Richtlinie 2003/87/EG[^171] genannten Schwellenwerte unterschreiten, gilt als verifiziert, wenn der Luftfahrzeugbetreiber sich dafür auf ein Instrument nach Artikel 55 Absatz 2 der Durchführungsverordnung (EU) 2018/2066[^172] abstützt.[^173]
 
-<sup>6</sup> Wird ein Monitoringbericht fehlerhaft, nicht vollständig oder nicht fristgemäss eingereicht, so schätzt die zuständige Behörde nach Anhang 14 die massgebenden Emissionen auf Kosten des Betreibers der Anlagen oder der Luftfahrzeuge.[^168]
+<sup>6</sup> Wird ein Monitoringbericht fehlerhaft, nicht vollständig oder nicht fristgemäss eingereicht, so schätzt die zuständige Behörde nach Anhang 14 die massgebenden Emissionen auf Kosten des Betreibers der Anlagen oder der Luftfahrzeuge.[^174]
 
 <sup>7</sup> Ergeben sich Zweifel an der Richtigkeit des verifizierten Monitoringberichts, so kann die zuständige Behörde nach Anhang 14 die Emissionen nach pflichtgemässem Ermessen korrigieren.
 
-<sup>8</sup> Werden im Monitoringbericht die erforderlichen Angaben für eine Anpassung nach Artikel 46*b* fehlerhaft oder nicht vollständig ausgewiesen, so setzt das BAFU eine angemessene Frist zur Nachbesserung. Wird der Monitoringbericht innerhalb dieser Frist nicht nachgebessert, so werden für die davon betroffenen Zuteilungselemente für das entsprechende Jahr keine Emissionsrechte kostenlos zugeteilt.[^169]
+<sup>8</sup> Werden im Monitoringbericht die erforderlichen Angaben für eine Anpassung nach Artikel 46*b* fehlerhaft oder nicht vollständig ausgewiesen, so setzt das BAFU eine angemessene Frist zur Nachbesserung. Wird der Monitoringbericht innerhalb dieser Frist nicht nachgebessert, so werden für die davon betroffenen Zuteilungselemente für das entsprechende Jahr keine Emissionsrechte kostenlos zugeteilt.[^175]
 
-###### Art. 53[^170] Meldepflicht bei Änderungen
+###### Art. 53[^176] Meldepflicht bei Änderungen
 
 <sup>1</sup>
 
@@ -930,35 +944,35 @@ EHS-Teilnehmer informieren die zuständige Behörde nach Anhang 14 unverzüglich
 Betreiber von Anlagen, die eine Tätigkeit nach Anhang 6 ausüben und von der Pflicht zur Teilnahme am EHS ausgenommen sind, informieren das BAFU unverzüglich:
 
 - a. wenn die jährlichen Treibhausgasemissionen der Anlagen 25 000 Tonnen CO<sub>2</sub>eq oder mehr betragen;
-- b. über Änderungen der Kontaktangaben.[^171]
+- b. über Änderungen der Kontaktangaben.[^177]
 
 ###### Art. 54 Aufgaben der Kantone
 
-<sup>1</sup> Die Kantone überprüfen, ob die Betreiber von Anlagen ihren Meldepflichten nach den Artikeln 40 Absatz 2 und 53 Absatz 1 und 3 nachkommen und ob die gemeldeten Informationen vollständig und nachvollziehbar sind.[^172]
+<sup>1</sup> Die Kantone überprüfen, ob die Betreiber von Anlagen ihren Meldepflichten nach den Artikeln 40 Absatz 2 und 53 Absatz 1 und 3 nachkommen und ob die gemeldeten Informationen vollständig und nachvollziehbar sind.[^178]
 
 <sup>2</sup> Das BAFU stellt den Kantonen die dafür benötigten Angaben zur Verfügung.
 
 <sup>3</sup> Stellt ein Kanton fest, dass die Anforderungen dieser Verordnung nicht erfüllt sind, so informiert er das BAFU unverzüglich.
 
-<sup>4</sup> Das BAFU kann die Kantone zur Klärung von Fragen beiziehen, die für den Vollzug der Bestimmungen zum EHS zu beantworten sind.[^173]
+<sup>4</sup> Das BAFU kann die Kantone zur Klärung von Fragen beiziehen, die für den Vollzug der Bestimmungen zum EHS zu beantworten sind.[^179]
 
-## 4. Abschnitt: Pflicht zur Abgabe von Emissionsrechten[^174]
+## 4. Abschnitt: Pflicht zur Abgabe von Emissionsrechten[^180]
 
-###### Art. 55[^175] Pflicht
+###### Art. 55[^181] Pflicht
 
-<sup>1</sup> Betreiber von Anlagen geben dem BAFU jährlich Emissionsrechte ab. Massgebend sind die relevanten Treibhausgasemissionen der berücksichtigten Anlagen.[^176]
+<sup>1</sup> Betreiber von Anlagen geben dem BAFU jährlich Emissionsrechte ab. Massgebend sind die relevanten Treibhausgasemissionen der berücksichtigten Anlagen.[^182]
 
-<sup>2</sup> Luftfahrzeugbetreiber geben der zuständigen Behörde nach Anhang 14 jährlich Emissionsrechte ab. Massgebend sind die im Rahmen von Artikel 52 erhobenen CO<sub>2</sub>-Emissionen des Luftfahrzeugbetreibers.[^177]
+<sup>2</sup> Luftfahrzeugbetreiber geben der zuständigen Behörde nach Anhang 14 jährlich Emissionsrechte ab. Massgebend sind die im Rahmen von Artikel 52 erhobenen CO<sub>2</sub>-Emissionen des Luftfahrzeugbetreibers.[^183]
 
-<sup>2bis</sup> Hat ein Luftfahrzeugbetreiber sowohl im EHS der Schweiz als auch im EHS der EU Pflichten zu erfüllen, so rechnet das BAFU bei den Betreibern, die es verwaltet, die abgegebenen Emissionsrechte zuerst an die Erfüllung der Pflicht unter dem EHS der EU an.[^178]
+<sup>2bis</sup> Hat ein Luftfahrzeugbetreiber sowohl im EHS der Schweiz als auch im EHS der EU Pflichten zu erfüllen, so rechnet das BAFU bei den Betreibern, die es verwaltet, die abgegebenen Emissionsrechte zuerst an die Erfüllung der Pflicht unter dem EHS der EU an.[^184]
 
 <sup>3</sup> EHS-Teilnehmer erfüllen diese Pflicht jeweils bis zum 30. April für die Treibhausgasemissionen des Vorjahres.
 
-###### Art. 55a[^179] Härtefall
+###### Art. 55a[^185] Härtefall
 
 <sup>1</sup>
 
-Das BAFU kann auf Gesuch hin in Fällen, in denen europäische Emissionsrechte im Schweizer EHS gemäss Artikel 4 Absatz 1 des EHS-Abkommens[^180] nicht anerkannt sind, europäische Emissionsrechte an die Pflicht eines EHS-Teilnehmers nach Artikel 55 anrechnen, wenn dieser nachweist, dass:
+Das BAFU kann auf Gesuch hin in Fällen, in denen europäische Emissionsrechte im Schweizer EHS gemäss Artikel 4 Absatz 1 des EHS-Abkommens[^186] nicht anerkannt sind, europäische Emissionsrechte an die Pflicht eines EHS-Teilnehmers nach Artikel 55 anrechnen, wenn dieser nachweist, dass:
 
 - a. er seine Pflicht zur Abgabe nach Artikel 55 ohne die Anrechnung nicht erfüllen kann;
 - b. er an der Versteigerung von Emissionsrechten nach Artikel 48 teilgenommen hat und dabei für die benötigte Menge von Emissionsrechten Gebote zu Marktpreisen gemacht hat;
@@ -970,25 +984,25 @@ Das BAFU kann auf Gesuch hin in Fällen, in denen europäische Emissionsrechte i
 
 <sup>4</sup> Soweit keine Verknüpfung mit dem europäischen Emissionshandelsregister vorliegt oder absehbar ist, sind die europäischen Emissionsrechte jährlich auf ein Konto der Schweizerischen Eidgenossenschaft im Emissionshandelsregister der Europäischen Union zu transferieren.
 
-###### Art. 55b–55d[^181]
+###### Art. 55b–55d[^187]
 
 ###### Art. 56 Nichteinhaltung der Pflicht
 
-<sup>1</sup> Erfüllt ein EHS-Teilnehmer seine Pflicht zur Abgabe von Emissionsrechten nicht fristgemäss, so verfügt das BAFU die Sanktion nach Artikel 21 des CO<sub>2</sub>-Gesetzes.[^182]
+<sup>1</sup> Erfüllt ein EHS-Teilnehmer seine Pflicht zur Abgabe von Emissionsrechten nicht fristgemäss, so verfügt das BAFU die Sanktion nach Artikel 21 des CO<sub>2</sub>-Gesetzes.[^188]
 
-<sup>2</sup> Die Zahlungsfrist beträgt 30 Tage ab Eröffnung der Verfügung. Bei verspäteter Zahlung ist ein Verzugszins geschuldet. Das EFD setzt den Zinssatz fest.[^183]
+<sup>2</sup> Die Zahlungsfrist beträgt 30 Tage ab Eröffnung der Verfügung. Bei verspäteter Zahlung ist ein Verzugszins geschuldet. Das EFD setzt den Zinssatz fest.[^189]
 
-<sup>3</sup> Gibt der EHS-Teilnehmer die fehlenden Emissionsrechte nicht bis zum 31. Januar des Folgejahres ab, so werden sie mit den in diesem Jahr kostenlos zuzuteilenden Emissionsrechten verrechnet.[^184]
+<sup>3</sup> Gibt der EHS-Teilnehmer die fehlenden Emissionsrechte nicht bis zum 31. Januar des Folgejahres ab, so werden sie mit den in diesem Jahr kostenlos zuzuteilenden Emissionsrechten verrechnet.[^190]
 
-## 5. Abschnitt: Emissionshandelsregister[^185]
+## 5. Abschnitt: Emissionshandelsregister[^191]
 
-###### Art. 57[^186] Grundsatz
+###### Art. 57[^192] Grundsatz
 
 <sup>1</sup> EHS-Teilnehmer müssen ein Betreiberkonto im Emissionshandelsregister haben; ausgenommen sind Luftfahrzeugbetreiber, die durch eine ausländische Behörde nach Anhang 14 verwaltet werden.
 
 <sup>2</sup> Betreiber von Anlagen und von Luftfahrzeugen im EHS der Europäischen Union sowie die übrigen in der Europäischen Union zur Versteigerung zugelassenen Unternehmen aus dem EWR, die an der Versteigerung teilnehmen wollen, müssen ein Personenkonto haben.
 
-<sup>3</sup> Importeure und Hersteller fossiler Treibstoffe nach dem 7. Kapitel, die Emissionsrechte, Emissionsminderungszertifikate oder Bescheinigungen im Emissionshandelsregister halten oder mit diesen handeln wollen, müssen ein Betreiberkonto oder ein Personenkonto haben.[^187]
+<sup>3</sup> Importeure und Hersteller fossiler Treibstoffe nach dem 7. Kapitel, die Emissionsrechte, Emissionsminderungszertifikate oder Bescheinigungen im Emissionshandelsregister halten oder mit diesen handeln wollen, müssen ein Betreiberkonto oder ein Personenkonto haben.[^193]
 
 <sup>4</sup> Alle übrigen Unternehmen und Personen, die Emissionsrechte, Emissionsminderungszertifikate oder Bescheinigungen im Emissionshandelsregister halten oder mit diesen handeln wollen, müssen ein Personenkonto haben.
 
@@ -996,7 +1010,7 @@ Das BAFU kann auf Gesuch hin in Fällen, in denen europäische Emissionsrechte i
 
 <sup>6</sup> Ein Inhaber oder eine Inhaberin von Personenkonten darf auf seinen oder ihren Personenkonten maximal eine Million Emissionsrechte aufbewahren.
 
-###### Art. 58[^188] Kontoeröffnung
+###### Art. 58[^194] Kontoeröffnung
 
 <sup>1</sup> Wer nach Artikel 57 die Eröffnung eines Kontos beantragt, muss beim BAFU ein Gesuch einreichen.
 
@@ -1006,7 +1020,7 @@ Das Gesuch muss enthalten:
 
 - a. für Betreiber von Anlagen oder von Luftfahrzeugen und übrige Unternehmen: einen Auszug aus dem Handelsregister sowie eine Kopie eines Identitätsnachweises der Person, die zur Vertretung berechtigt ist;
 - b. für natürliche Personen: einen Identitätsnachweis;
-- b<sup>bis</sup>.[^189] für zuständige Behörden eines Partnerstaates: eine offizielle Bestätigung der Regierung sowie eine Kopie eines Identitätsnachweises der Person, die zur Vertretung berechtigt ist;
+- b<sup>bis</sup>.[^195] für zuständige Behörden eines Partnerstaates: eine offizielle Bestätigung der Regierung sowie eine Kopie eines Identitätsnachweises der Person, die zur Vertretung berechtigt ist;
 - c. Vornamen, Namen, Post- und E-Mail-Adresse und Identitätsnachweis der gesuchstellenden Person;
 - d. Vornamen, Namen, Postadresse, persönliche E-Mail-Adresse, Mobiltelefonnummer, Identitätsnachweis und Strafregisterauszug von mindestens einer oder einem, höchstens vier Kontobevollmächtigten;
 - e. Vornamen, Namen, Postadresse, persönliche E-Mail-Adresse, Mobiltelefonnummer, Identitätsnachweis und Strafregisterauszug von mindestens einer oder einem Transaktionsvalidierenden, höchstens aber vier Transaktionsvalidierenden;
@@ -1024,7 +1038,7 @@ Das Gesuch muss enthalten:
 
 <sup>8</sup> Luftfahrzeugbetreiber, für die das BAFU zuständig ist, müssen innerhalb von 30 Arbeitstagen nach der Genehmigung ihres Monitoringkonzepts oder nach ihrer Zuordnung zur Schweiz einen Antrag zur Eröffnung eines Kontos im Emissionshandelsregister stellen. Der Antrag muss das eindeutige Luftfahrzeugkennzeichen jedes vom Antragsteller betriebenen Luftfahrzeugs enthalten, das unter das EHS der Schweiz oder das EHS der Europäischen Union fällt.
 
-###### Art. 59[^190] Zustellungsdomizil und Sitz oder Wohnsitz
+###### Art. 59[^196] Zustellungsdomizil und Sitz oder Wohnsitz
 
 <sup>1</sup>
 
@@ -1041,7 +1055,7 @@ Wer ein Betreiber- oder Personenkonto nach Artikel 57 hat, muss für die folgend
 - a. die Auktionsbevollmächtigten; und
 - b. die Gebotsvalidierenden.
 
-<sup>2bis</sup> Wer Sitz oder Wohnsitz im Vereinigten Königreich hat, kann für Personen nach Absatz 2 anstelle eines Zustellungsdomizils in der Schweiz oder im EWR ein Zustellungsdomizil im Vereinigten Königreich bezeichnen.[^191]
+<sup>2bis</sup> Wer Sitz oder Wohnsitz im Vereinigten Königreich hat, kann für Personen nach Absatz 2 anstelle eines Zustellungsdomizils in der Schweiz oder im EWR ein Zustellungsdomizil im Vereinigten Königreich bezeichnen.[^197]
 
 <sup>3</sup> Ein Unternehmen, das ein Betreiberkonto oder Personenkonto nach Artikel 57 hat, muss einen Sitz in der Schweiz oder im EWR bezeichnen und über ein Bankkonto in der Schweiz oder im EWR verfügen.
 
@@ -1053,9 +1067,9 @@ Die Absätze 3 und 4 gelten nicht:
 
 - a. für Konten von Betreibern von Luftfahrzeugen ausserhalb der Schweiz und des EWR;
 - b. für Unternehmen und Personen mit Sitz oder Wohnsitz im Vereinigten Königreich, sofern diese über ein Bankkonto in der Schweiz, im EWR oder im Vereinigten Königreich verfügen;
-- c.[^192] für die zuständigen Behörden eines Partnerstaates.[^193]
+- c.[^198] für die zuständigen Behörden eines Partnerstaates.[^199]
 
-###### Art. 59a[^194] Ablehnung einer Kontoeröffnung
+###### Art. 59a[^200] Ablehnung einer Kontoeröffnung
 
 <sup>1</sup>
 
@@ -1066,9 +1080,9 @@ Das BAFU lehnt die Kontoeröffnung oder den Eintrag von Kontobevollmächtigten, 
 
 <sup>2</sup> Es sistiert die Kontoeröffnung oder den Eintrag, wenn gegen das Unternehmen oder eine Person nach Absatz 1 Buchstabe b wegen einer in Absatz 1 Buchstabe b genannten strafbaren Handlung eine Untersuchung hängig ist.
 
-<sup>3</sup> Wird bei einem Betreiber von Anlagen oder von Luftfahrzeugen, der zur Teilnahme am EHS verpflichtet ist, die Eröffnung eines Kontos abgelehnt, so eröffnet das BAFU ein Sperrkonto, auf das die nach Artikel 46, 46*b* oder 46*f* zugeteilten Emissionsrechte gutgeschrieben werden. Die Sperrung des Kontos dauert bis zum Wegfall der Gründe, die zur Ablehnung der Kontoeröffnung geführt haben.[^195]
+<sup>3</sup> Wird bei einem Betreiber von Anlagen oder von Luftfahrzeugen, der zur Teilnahme am EHS verpflichtet ist, die Eröffnung eines Kontos abgelehnt, so eröffnet das BAFU ein Sperrkonto, auf das die nach Artikel 46, 46*b* oder 46*f* zugeteilten Emissionsrechte gutgeschrieben werden. Die Sperrung des Kontos dauert bis zum Wegfall der Gründe, die zur Ablehnung der Kontoeröffnung geführt haben.[^201]
 
-###### Art. 60[^196] Eintragung ins Emissionshandelsregister
+###### Art. 60[^202] Eintragung ins Emissionshandelsregister
 
 <sup>1</sup> Sämtliche Emissionsrechte, Emissionsminderungszertifikate, Bescheinigungen und Versteigerungsgebote müssen im Emissionshandelsregister eingetragen sein.
 
@@ -1082,9 +1096,9 @@ Emissionsminderungszertifikate für die folgenden Emissionsverminderungen könne
 - b. temporär zertifizierte Emissionsreduktionen (tCER);
 - c. zertifizierte Emissionsreduktionen aus Projekten zur CO<sub>2</sub>-Abscheidung und geologischen CO<sub>2</sub>-Sequestrierung (CCS).
 
-<sup>4</sup> Das BAFU führt über die Ausstellung von Bescheinigungen und Emissionsrechten ein Protokoll in der Form einer elektronischen Datenbank.[^197]
+<sup>4</sup> Das BAFU führt über die Ausstellung von Bescheinigungen und Emissionsrechten ein Protokoll in der Form einer elektronischen Datenbank.[^203]
 
-###### Art. 61[^198] Transaktionen
+###### Art. 61[^204] Transaktionen
 
 <sup>1</sup> Emissionsrechte, Emissionsminderungszertifikate und Bescheinigungen sind frei handelbar.
 
@@ -1101,7 +1115,7 @@ Die Kontobevollmächtigten müssen bei jeder Anordnung zur Transaktion von Emiss
 
 <sup>5</sup> Die Transaktion erfolgt nach einem standardisierten Verfahren.
 
-###### Art. 62[^199] Registerführung
+###### Art. 62[^205] Registerführung
 
 <sup>1</sup> Das BAFU führt das Emissionshandelsregister elektronisch und protokolliert alle Transaktionen und Versteigerungsgebote.
 
@@ -1109,17 +1123,17 @@ Die Kontobevollmächtigten müssen bei jeder Anordnung zur Transaktion von Emiss
 
 <sup>3</sup> Es kann zusätzlich zu den bei der Kontoeröffnung eingereichten Angaben jederzeit weitere Angaben verlangen, wenn dies für den sicheren Betrieb des Emissionshandelsregisters notwendig ist.
 
-<sup>4</sup> Mindestens einmal alle drei Jahre überprüft das BAFU, ob die für die Kontoeröffnung übermittelten Angaben nach wie vor vollständig, aktuell und richtig sind, und fordert die Kontoinhaberin oder den Kontoinhaber auf, etwaige Änderungen gegebenenfalls zu melden.[^200]
+<sup>4</sup> Mindestens einmal alle drei Jahre überprüft das BAFU, ob die für die Kontoeröffnung übermittelten Angaben nach wie vor vollständig, aktuell und richtig sind, und fordert die Kontoinhaberin oder den Kontoinhaber auf, etwaige Änderungen gegebenenfalls zu melden.[^206]
 
 ###### Art. 63 Haftungsausschluss
 
 Der Bund haftet nicht für Schäden wegen:
 
-- a.[^201] mangelhafter Transaktion der Emissionsrechte, Emissionsminderungszertifikate, Bescheinigungen und Versteigerungsgebote;
+- a.[^207] mangelhafter Transaktion der Emissionsrechte, Emissionsminderungszertifikate, Bescheinigungen und Versteigerungsgebote;
 - b. eingeschränkten Zugangs zum Emissionshandelsregister;
 - c. Missbrauchs des Emissionshandelsregisters durch Dritte.
 
-###### Art. 64[^202] Kontosperrung und -schliessung
+###### Art. 64[^208] Kontosperrung und -schliessung
 
 <sup>1</sup> Wird gegen die Vorschriften über das Emissionshandelsregister verstossen oder ist wegen einer in Artikel 59*a* Absatz 1 Buchstabe b genannten strafbaren Handlung eine Untersuchung hängig, so sperrt das BAFU die betroffenen Nutzerzugänge oder Konten. Die Sperrung dauert so lange, bis die Vorschriften wieder eingehalten sind beziehungsweise die Untersuchung eingestellt ist.
 
@@ -1129,13 +1143,13 @@ Das BAFU kann Konten schliessen:
 
 - a. auf denen keine Emissionsrechte, Emissionsminderungszertifikate und Bescheinigungen verbucht sind und die während mindestens eines Jahres nicht benutzt wurden;
 - b. deren Inhaberinnen oder Inhaber oder deren registrierte Nutzer seit mindestens einem Jahr gegen die Vorschriften über das Emissionshandelsregister verstossen;
-- c. wenn die jährlichen Kontoführungsgebühren seit mehr als einem Jahr nicht bezahlt wurden.[^203]
+- c. wenn die jährlichen Kontoführungsgebühren seit mehr als einem Jahr nicht bezahlt wurden.[^209]
 
-<sup>2bis</sup> Das BAFU schliesst ab dem 1. Januar 2026 Betreiberkonten von Betreibern mit Verminderungsverpflichtung nach Artikel 31 des CO<sub>2</sub>-Gesetzes. Die betroffenen Betreiber haben die Möglichkeit, ein Personenkonto nach Artikel 57 Absatz 4 zu eröffnen.[^204]
+<sup>2bis</sup> Das BAFU schliesst ab dem 1. Januar 2026 Betreiberkonten von Betreibern mit Verminderungsverpflichtung nach Artikel 31 des CO<sub>2</sub>-Gesetzes. Die betroffenen Betreiber haben die Möglichkeit, ein Personenkonto nach Artikel 57 Absatz 4 zu eröffnen.[^210]
 
-<sup>3</sup> Weist ein Konto, das geschlossen werden soll, einen positiven Kontostand auf, so fordert das BAFU die Kontoinhaberin oder den Kontoinhaber auf, innerhalb von 40 Arbeitstagen ein anderes Konto anzugeben, auf das die Einheiten transferiert werden sollen. Wird dieser Aufforderung nicht Folge geleistet, so löscht das BAFU die betroffenen Einheiten.[^205]
+<sup>3</sup> Weist ein Konto, das geschlossen werden soll, einen positiven Kontostand auf, so fordert das BAFU die Kontoinhaberin oder den Kontoinhaber auf, innerhalb von 40 Arbeitstagen ein anderes Konto anzugeben, auf das die Einheiten transferiert werden sollen. Wird dieser Aufforderung nicht Folge geleistet, so löscht das BAFU die betroffenen Einheiten.[^211]
 
-###### Art. 65[^206] Veröffentlichung von Informationen und Datenschutz
+###### Art. 65[^212] Veröffentlichung von Informationen und Datenschutz
 
 Das BAFU kann folgende im Emissionshandelsregister enthaltene Daten unter Wahrung des Fabrikations- und Geschäftsgeheimnisses elektronisch veröffentlichen:
 
@@ -1149,20 +1163,20 @@ Das BAFU kann folgende im Emissionshandelsregister enthaltene Daten unter Wahrun
   - 5. Transaktionsvalidierenden;
 - c. Emissionsrechte, Emissionsminderungszertifikate und Bescheinigungen pro Konto;
 - c<sup>bis</sup>. Transaktionen;
-- d.[^207] bei EHS-Teilnehmern: Anlagen-, Luftfahrzeug- und Emissionsdaten, Menge der kostenlos zugeteilten Emissionsrechte, Menge der zur Erfüllung der Pflicht abgegebenen Emissionsrechte und Emissionsminderungszertifikate;
-- d<sup>bis</sup>.[^208] bei Luftfahrzeugbetreibern, die bis zum Inkrafttreten des EHS-Abkommens[^209] durch eine ausländische Behörde verwaltet worden sind: Luftfahrzeug- und Emissionsdaten, Menge der kostenlos zugeteilten Emissionsrechte, Menge der zur Erfüllung der Pflicht abgegebenen Emissionsrechte und Emissionsminderungszertifikate, jeweils frühestens seit 2012;
-- d<sup>ter</sup>.[^210] bei Versteigerungen: Versteigerungsgebote, Versteigerungsdatum und –menge, Mindest- und Höchstgebotsmenge, Zuschlagspreis und -menge, an der Versteigerung zugelassene Teilnehmer;
-- e.[^211] bei Projekten und Programmen für Emissionsverminderungen oder die Erhöhung der Senkenleistungen im In- und Ausland: Menge der ausgestellten Bescheinigungen pro Monitoringperiode sowie Kontonummer des Betreiber- oder Personenkontos, auf das die Bescheinigungen für das Projekt oder das Programm ausgestellt werden;
-- f.[^212] bei kompensationspflichtigen Personen: Höhe der Kompensationspflicht, Menge der zur Erfüllung der Pflicht abgegebenen Bescheinigungen, Emissionsminderungszertifikate und Emissionsrechte;
-- g.[^213] bei Betreibern mit Verminderungsverpflichtung: Menge der zur Erfüllung der Verminderungsverpflichtung abgegebenen Emissionsminderungszertifikate und Emissionsrechte.
+- d.[^213] bei EHS-Teilnehmern: Anlagen-, Luftfahrzeug- und Emissionsdaten, Menge der kostenlos zugeteilten Emissionsrechte, Menge der zur Erfüllung der Pflicht abgegebenen Emissionsrechte und Emissionsminderungszertifikate;
+- d<sup>bis</sup>.[^214] bei Luftfahrzeugbetreibern, die bis zum Inkrafttreten des EHS-Abkommens[^215] durch eine ausländische Behörde verwaltet worden sind: Luftfahrzeug- und Emissionsdaten, Menge der kostenlos zugeteilten Emissionsrechte, Menge der zur Erfüllung der Pflicht abgegebenen Emissionsrechte und Emissionsminderungszertifikate, jeweils frühestens seit 2012;
+- d<sup>ter</sup>.[^216] bei Versteigerungen: Versteigerungsgebote, Versteigerungsdatum und –menge, Mindest- und Höchstgebotsmenge, Zuschlagspreis und -menge, an der Versteigerung zugelassene Teilnehmer;
+- e.[^217] bei Projekten und Programmen für Emissionsverminderungen oder die Erhöhung der Senkenleistungen im In- und Ausland: Menge der ausgestellten Bescheinigungen pro Monitoringperiode sowie Kontonummer des Betreiber- oder Personenkontos, auf das die Bescheinigungen für das Projekt oder das Programm ausgestellt werden;
+- f.[^218] bei kompensationspflichtigen Personen: Höhe der Kompensationspflicht, Menge der zur Erfüllung der Pflicht abgegebenen Bescheinigungen, Emissionsminderungszertifikate und Emissionsrechte;
+- g.[^219] bei Betreibern mit Verminderungsverpflichtung: Menge der zur Erfüllung der Verminderungsverpflichtung abgegebenen Emissionsminderungszertifikate und Emissionsrechte.
 
 # 5. Kapitel: Verpflichtung zur Verminderung der Treibhausgasemissionen
 
-###### Art. 66[^214] Voraussetzungen
+###### Art. 66[^220] Voraussetzungen
 
 <sup>1</sup>
 
-Ein Betreiber von Anlagen kann sich nach Artikel 31 Absatz 1 des CO<sub>2</sub>-Gesetzes verpflichten, seine Treibhausgasemissionen zu vermindern (Betreiber mit Verminderungsverpflichtung), wenn er:[^215]
+Ein Betreiber von Anlagen kann sich nach Artikel 31 Absatz 1 des CO<sub>2</sub>-Gesetzes verpflichten, seine Treibhausgasemissionen zu vermindern (Betreiber mit Verminderungsverpflichtung), wenn er:[^221]
 
 - a. eine Tätigkeit nach Anhang 7 ausübt;
 - b. mit der Tätigkeit nach Anhang 7 mindestens 60 Prozent seiner Treibhausgasemissionen verursacht; und
@@ -1176,13 +1190,13 @@ Mehrere Betreiber von Anlagen können sich gemeinsam verpflichten, die Treibhaus
 
 - a. jeder von ihnen eine Tätigkeit nach Anhang 7 ausübt;
 - b. jeder von ihnen mit der Tätigkeit nach Anhang 7 mindestens 60 Prozent seiner Treibhausgasemissionen verursacht; und
-- c. sie gemeinsam in einem der vergangenen zwei Jahre Treibhausgase im Umfang von insgesamt mehr als 100 Tonnen CO<sub>2</sub>eq ausgestossen haben.[^216]
+- c. sie gemeinsam in einem der vergangenen zwei Jahre Treibhausgase im Umfang von insgesamt mehr als 100 Tonnen CO<sub>2</sub>eq ausgestossen haben.[^222]
 
-<sup>4</sup> Die Betreiber von Anlagen nach Absatz 3 gelten als ein Betreiber. Sie müssen eine Vertreterin oder einen Vertreter bezeichnen.[^217]
+<sup>4</sup> Die Betreiber von Anlagen nach Absatz 3 gelten als ein Betreiber. Sie müssen eine Vertreterin oder einen Vertreter bezeichnen.[^223]
 
 ###### Art. 67 Emissionsziel
 
-<sup>1</sup> Das Emissionsziel umfasst die Gesamtmenge der Treibhausgase, die der Betreiber von Anlagen bis Ende 2020 höchstens ausstossen darf.[^218]
+<sup>1</sup> Das Emissionsziel umfasst die Gesamtmenge der Treibhausgase, die der Betreiber von Anlagen bis Ende 2020 höchstens ausstossen darf.[^224]
 
 <sup>2</sup> Das BAFU berechnet das Emissionsziel auf der Grundlage eines linearen Reduktionspfads.
 
@@ -1190,39 +1204,39 @@ Mehrere Betreiber von Anlagen können sich gemeinsam verpflichten, die Treibhaus
 
 Dieser orientiert sich an Artikel 31 Absatz 3 des CO<sub>2</sub>-Gesetzes sowie:
 
-- a.[^219] an den Treibhausgasemissionen der Anlagen der vergangenen zwei Jahre;
-- b.[^220] am Stand der in den Anlagen verwendeten Technik;
+- a.[^225] an den Treibhausgasemissionen der Anlagen der vergangenen zwei Jahre;
+- b.[^226] am Stand der in den Anlagen verwendeten Technik;
 - c. an den bereits realisierten treibhausgaswirksamen Massnahmen sowie an deren Wirkung;
 - d. am verbleibenden Verminderungspotenzial;
 - e. an der Wirtschaftlichkeit der möglichen treibhausgaswirksamen Massnahmen;
-- f.[^221] …
+- f.[^227] …
 - g. am Anteil der produzierten Fernwärme oder -kälte;
 - h. am Umfang der CO<sub>2</sub>-Abgaben, die eingespart werden können.
 
-<sup>4</sup> Ein Betreiber von Anlagen, der in den Jahren 2008–2012 einer Verminderungsverpflichtung unterlag und diese ab dem Jahr 2013 lückenlos weiterführen möchte, kann die vereinfachte Festlegung des Reduktionspfads beantragen.[^222]
+<sup>4</sup> Ein Betreiber von Anlagen, der in den Jahren 2008–2012 einer Verminderungsverpflichtung unterlag und diese ab dem Jahr 2013 lückenlos weiterführen möchte, kann die vereinfachte Festlegung des Reduktionspfads beantragen.[^228]
 
-<sup>5</sup> Bei der vereinfachten Festlegung des Reduktionspfads orientiert sich dieser an den Treibhausgasemissionen der Anlagen der Jahre 2010 und 2011 sowie an Artikel 3 des CO<sub>2</sub>-Gesetzes. Soweit der Betreiber von Anlagen in den Jahren 2008–2012 über die Verpflichtung hinausgehende Mehrleistungen erbracht hat, werden diese bei der Festlegung des Reduktionspfads berücksichtigt. Ausgenommen sind Mehrleistungen, die als Folge des Einsatzes von Abfallbrennstoffen erzielt wurden.[^223]
+<sup>5</sup> Bei der vereinfachten Festlegung des Reduktionspfads orientiert sich dieser an den Treibhausgasemissionen der Anlagen der Jahre 2010 und 2011 sowie an Artikel 3 des CO<sub>2</sub>-Gesetzes. Soweit der Betreiber von Anlagen in den Jahren 2008–2012 über die Verpflichtung hinausgehende Mehrleistungen erbracht hat, werden diese bei der Festlegung des Reduktionspfads berücksichtigt. Ausgenommen sind Mehrleistungen, die als Folge des Einsatzes von Abfallbrennstoffen erzielt wurden.[^229]
 
 ###### Art. 68 Massnahmenziel
 
-<sup>1</sup> Ein Betreiber, dessen Anlagen in der Regel nicht mehr als 1500 Tonnen CO<sub>2</sub>eq pro Jahr ausstossen, kann beantragen, dass der Umfang der Verminderung mittels eines Massnahmenziels festgelegt wird.[^224]
+<sup>1</sup> Ein Betreiber, dessen Anlagen in der Regel nicht mehr als 1500 Tonnen CO<sub>2</sub>eq pro Jahr ausstossen, kann beantragen, dass der Umfang der Verminderung mittels eines Massnahmenziels festgelegt wird.[^230]
 
-<sup>2</sup> Das Massnahmenziel umfasst die Gesamtmenge der Treibhausgasemissionen, die der Betreiber von Anlagen bis Ende 2020 mittels Massnahmen vermindern muss.[^225]
+<sup>2</sup> Das Massnahmenziel umfasst die Gesamtmenge der Treibhausgasemissionen, die der Betreiber von Anlagen bis Ende 2020 mittels Massnahmen vermindern muss.[^231]
 
 <sup>3</sup>
 
 Es orientiert sich an Artikel 31 Absatz 3 des CO<sub>2</sub>-Gesetzes sowie:
 
-- a.[^226] am Stand der in den Anlagen verwendeten Technik;
+- a.[^232] am Stand der in den Anlagen verwendeten Technik;
 - b. am verbleibenden Verminderungspotenzial;
 - c. an der Wirtschaftlichkeit der möglichen treibhausgaswirksamen Massnahmen;
-- d.[^227] …
+- d.[^233] …
 - e. am Anteil der produzierten Fernwärme oder -kälte;
 - f. am Umfang der CO<sub>2</sub>-Abgaben, die eingespart werden können.
 
 ###### Art. 69 Gesuch um Festlegung einer Verminderungsverpflichtung
 
-<sup>1</sup> Das Gesuch um Festlegung einer Verminderungsverpflichtung ist dem BAFU bis zum 1. September des Vorjahres einzureichen. Das BAFU kann die Frist auf Gesuch hin angemessen erstrecken. Es legt in einer Richtlinie die Form des Gesuchs fest.[^228]
+<sup>1</sup> Das Gesuch um Festlegung einer Verminderungsverpflichtung ist dem BAFU bis zum 1. September des Vorjahres einzureichen. Das BAFU kann die Frist auf Gesuch hin angemessen erstrecken. Es legt in einer Richtlinie die Form des Gesuchs fest.[^234]
 
 <sup>2</sup>
 
@@ -1232,17 +1246,17 @@ Das Gesuch muss Angaben enthalten über:
 - b. die Treibhausgasemissionen und Produktionsmengen der vergangenen zwei Jahre;
 - c. das angestrebte Emissions- oder Massnahmenziel.
 
-<sup>2bis</sup> Der Vorschlag für das Massnahmenziel muss unter Beizug einer der vom BAFU dazu beauftragten privaten Organisationen nach Artikel 130 Absatz 6 erarbeitet werden.[^229]
+<sup>2bis</sup> Der Vorschlag für das Massnahmenziel muss unter Beizug einer der vom BAFU dazu beauftragten privaten Organisationen nach Artikel 130 Absatz 6 erarbeitet werden.[^235]
 
 <sup>3</sup>
 
 Soweit es für die Festlegung der Verminderungsverpflichtung notwendig ist, kann das BAFU weitere Angaben verlangen, insbesondere über:
 
-- a.[^230] den Stand der in den Anlagen verwendeten Technik;
-- b.[^231] bereits realisierte treibhausgaswirksame Massnahmen, deren Wirkung und Finanzierung;
+- a.[^236] den Stand der in den Anlagen verwendeten Technik;
+- b.[^237] bereits realisierte treibhausgaswirksame Massnahmen, deren Wirkung und Finanzierung;
 - c. die technisch und wirtschaftlich möglichen treibhausgaswirksamen Massnahmen mit Abschätzung der Wirkung und der Kosten.
 
-<sup>4</sup> Es kann verlangen, dass der Betreiber von Anlagen ein Monitoringkonzept nach Artikel 51 einreicht.[^232]
+<sup>4</sup> Es kann verlangen, dass der Betreiber von Anlagen ein Monitoringkonzept nach Artikel 51 einreicht.[^238]
 
 ###### Art. 70 Verfügung
 
@@ -1259,9 +1273,9 @@ Emissionsverminderungen, die ein Betreiber von Anlagen aufgrund von Produkteverb
 
 <sup>2</sup> Für das Verfahren gelten die Artikel 6–11 sinngemäss.
 
-###### Art. 72[^233] Monitoringbericht
+###### Art. 72[^239] Monitoringbericht
 
-<sup>1</sup> Der Betreiber von Anlagen reicht den nach Artikel 130 Absatz 6 beauftragten privaten Organisationen jährlich bis zum 31. Mai des Folgejahres einen Monitoringbericht ein. Endet die Zusammenarbeit mit den privaten Organisationen, reicht der Betreiber den Monitoringbericht dem BFE ein. Die beauftragten privaten Organisationen beziehungsweise das BFE leiten den Monitoringbericht an das BAFU weiter.[^234]
+<sup>1</sup> Der Betreiber von Anlagen reicht den nach Artikel 130 Absatz 6 beauftragten privaten Organisationen jährlich bis zum 31. Mai des Folgejahres einen Monitoringbericht ein. Endet die Zusammenarbeit mit den privaten Organisationen, reicht der Betreiber den Monitoringbericht dem BFE ein. Die beauftragten privaten Organisationen beziehungsweise das BFE leiten den Monitoringbericht an das BAFU weiter.[^240]
 
 <sup>2</sup>
 
@@ -1281,7 +1295,7 @@ Der Monitoringbericht muss enthalten:
 
 <sup>1</sup>
 
-Das BAFU passt das Emissionsziel an, wenn die Treibhausgasemissionen der Anlagen den Reduktionspfad wegen einer wesentlichen und dauerhaften Änderung der Produktionsmenge oder des Produktemixes oder wegen eines Wärme- oder Kältebezugs von einem Dritten über- oder unterschreiten:[^235]
+Das BAFU passt das Emissionsziel an, wenn die Treibhausgasemissionen der Anlagen den Reduktionspfad wegen einer wesentlichen und dauerhaften Änderung der Produktionsmenge oder des Produktemixes oder wegen eines Wärme- oder Kältebezugs von einem Dritten über- oder unterschreiten:[^241]
 
 - a. in drei aufeinanderfolgenden Jahren um mindestens 10 Prozent pro Jahr; <br> oder
 - b. in einem Jahr um mindestens 30 Prozent.
@@ -1292,17 +1306,17 @@ Das BAFU passt das Emissionsziel an, wenn die Treibhausgasemissionen der Anlagen
 
 ###### Art. 74 Anpassung des Massnahmenziels
 
-<sup>1</sup> Das BAFU passt das Massnahmenziel an, wenn sich die Treibhausgasemissionen der Anlagen wegen einer Änderung der Produktionsmenge oder des Produktemixes oder wegen eines Wärme- oder Kältebezugs von einem Dritten erheblich ändern.[^236]
+<sup>1</sup> Das BAFU passt das Massnahmenziel an, wenn sich die Treibhausgasemissionen der Anlagen wegen einer Änderung der Produktionsmenge oder des Produktemixes oder wegen eines Wärme- oder Kältebezugs von einem Dritten erheblich ändern.[^242]
 
 <sup>2</sup> Es berücksichtigt bei der Anpassung die Kriterien nach Artikel 68 Absatz 3.
 
-###### Art. 74a[^237] Anrechnung von Bescheinigungen an das Emissionsziel
+###### Art. 74a[^243] Anrechnung von Bescheinigungen an das Emissionsziel
 
 Emissionsverminderungen, für die Bescheinigungen nach den Artikeln 5 oder 12 Absatz 2 ausgestellt werden, gelten im Hinblick auf die Erfüllung des Emissionsziels als Treibhausgasemissionen der jeweiligen Betreiber von Anlagen.
 
-###### Art. 74b[^238] Anpassung der Verminderungsverpflichtung von Betreibern von WKK-Anlagen[^239]
+###### Art. 74b[^244] Anpassung der Verminderungsverpflichtung von Betreibern von WKK-Anlagen[^245]
 
-<sup>1</sup> Das BAFU passt die Verminderungsverpflichtung von Betreibern von WKK-Anlagen, welche die Rückerstattung der CO<sub>2</sub>-Abgabe nach Artikel 96*a* beantragen, auf Gesuch hin an.[^240]
+<sup>1</sup> Das BAFU passt die Verminderungsverpflichtung von Betreibern von WKK-Anlagen, welche die Rückerstattung der CO<sub>2</sub>-Abgabe nach Artikel 96*a* beantragen, auf Gesuch hin an.[^246]
 
 <sup>2</sup> Das Gesuch ist dem BAFU bis zum 31. Mai des Folgejahres einzureichen.
 
@@ -1315,7 +1329,7 @@ Das Gesuch muss Angaben enthalten über:
 
 <sup>4</sup> Das BAFU macht Vorgaben für die Form des Gesuchs.
 
-###### Art. 75[^241] Anrechnung von Emissionsminderungszertifikaten
+###### Art. 75[^247] Anrechnung von Emissionsminderungszertifikaten
 
 <sup>1</sup>
 
@@ -1323,38 +1337,38 @@ Ein Betreiber von Anlagen, der sein Emissions- oder Massnahmenziel nicht erreich
 
 - a. für Betreiber von Anlagen, die bereits in den Jahren 2008–2012 einer Verminderungsverpflichtung unterlagen: 8 Prozent des Fünffachen der im Durchschnitt in diesem Zeitraum jährlich zugestandenen Emissionen, abzüglich derjenigen in diesem Zeitraum angerechneten Emissionsminderungszertifikate, die der Betreiber nicht für die Erfüllung der Verminderungsverpflichtung 2008–2012 benötigte;
 - b. für die übrigen Betreiber von Anlagen und Treibhausgasemissionen: 4,5 Prozent der Treibhausgasemissionen der Jahre 2013–2020;
-- c.[^242] für Betreiber von Anlagen, die ihre Verminderungsverpflichtung nach Artikel 31 Absatz 1<sup>bis</sup> des CO<sub>2</sub>-Gesetzes bis Ende 2021 verlängern: 4,5 Prozent der Treibhausgasemissionen der Jahre 2013–2021.
+- c.[^248] für Betreiber von Anlagen, die ihre Verminderungsverpflichtung nach Artikel 31 Absatz 1<sup>bis</sup> des CO<sub>2</sub>-Gesetzes bis Ende 2021 verlängern: 4,5 Prozent der Treibhausgasemissionen der Jahre 2013–2021.
 
 <sup>2</sup>
 
 Die Menge der anrechenbaren Emissionsminderungszertifikate nach Absatz 1 wird:
 
 - a. für einen Betreiber von Anlagen, der in den Jahren 2013–2020 nur zeitweise einer Verminderungsverpflichtung unterliegt: entsprechend dieser Zeitdauer reduziert;
-- b.[^243] für einen Betreiber von Anlagen, der bis 2021 im Vergleich zum Jahr 2012 zusätzlich ausserhalb der Anlagen verwendeten Strom produziert: im Umfang von 50 Prozent der dadurch erforderlichen zusätzlichen Verminderungsleistung erhöht;
+- b.[^249] für einen Betreiber von Anlagen, der bis 2021 im Vergleich zum Jahr 2012 zusätzlich ausserhalb der Anlagen verwendeten Strom produziert: im Umfang von 50 Prozent der dadurch erforderlichen zusätzlichen Verminderungsleistung erhöht;
 - c. für einen Betreiber von Anlagen nach Absatz 1 Buchstabe a, dessen Emissions- oder Massnahmenziel angepasst wird: nach Massgabe der Anpassung erhöht oder reduziert; die Menge der anrechenbaren Emissionsminderungszertifikate wird dabei reduziert auf maximal 8 Prozent des Fünffachen der im Durchschnitt in den Jahren 2008–2012 jährlich zugestandenen Emissionen abzüglich der in diesem Zeitraum angerechneten Emissionsminderungszertifikate.
 
-###### Art. 76 Nichterfüllung der Verminderungsverpflichtung und der Investitionspflicht[^244]
+###### Art. 76 Nichterfüllung der Verminderungsverpflichtung und der Investitionspflicht[^250]
 
-<sup>1</sup> Erfüllt ein Betreiber von Anlagen seine Verminderungsverpflichtung nicht, so verfügt das BAFU die Sanktion nach Artikel 32 des CO<sub>2</sub>-Gesetzes.[^245]
+<sup>1</sup> Erfüllt ein Betreiber von Anlagen seine Verminderungsverpflichtung nicht, so verfügt das BAFU die Sanktion nach Artikel 32 des CO<sub>2</sub>-Gesetzes.[^251]
 
-<sup>1bis</sup> Erfüllt ein Betreiber von WKK-Anlagen die Investitionspflicht nach Artikel 96*a* Absatz 2 oder nach Artikel 98*a* Absatz 2 nicht, so verfügt das BAFU die Rückzahlung von 40 Prozent der geleisteten Rückerstattung für Brennstoffe, die zur Stromproduktion nach Artikel 32*a* des CO<sub>2</sub>-Gesetzes eingesetzt wurden.[^246]
+<sup>1bis</sup> Erfüllt ein Betreiber von WKK-Anlagen die Investitionspflicht nach Artikel 96*a* Absatz 2 oder nach Artikel 98*a* Absatz 2 nicht, so verfügt das BAFU die Rückzahlung von 40 Prozent der geleisteten Rückerstattung für Brennstoffe, die zur Stromproduktion nach Artikel 32*a* des CO<sub>2</sub>-Gesetzes eingesetzt wurden.[^252]
 
-<sup>2</sup> Die Zahlungsfrist beträgt 30 Tage ab Eröffnung der Verfügung. Bei verspäteter Zahlung ist ein Verzugszins geschuldet. Das EFD setzt den Zinssatz fest.[^247]
+<sup>2</sup> Die Zahlungsfrist beträgt 30 Tage ab Eröffnung der Verfügung. Bei verspäteter Zahlung ist ein Verzugszins geschuldet. Das EFD setzt den Zinssatz fest.[^253]
 
-<sup>3</sup> Die rückbezahlten Beträge nach Absatz 1<sup>bis</sup> gelten als Einnahme aus der CO<sub>2</sub>-Abgabe.[^248]
+<sup>3</sup> Die rückbezahlten Beträge nach Absatz 1<sup>bis</sup> gelten als Einnahme aus der CO<sub>2</sub>-Abgabe.[^254]
 
 ###### Art. 77 Sicherstellung der Sanktion
 
 Ist die Zielerreichung bei einem Betreiber von Anlagen gefährdet, so kann das BAFU die Sicherstellung der voraussichtlichen Sanktion verlangen, bis die Gefährdung nicht mehr besteht.
 
-###### Art. 78 Meldepflicht bei Änderungen[^249]
+###### Art. 78 Meldepflicht bei Änderungen[^255]
 
-Der Betreiber von Anlagen meldet dem BAFU unverzüglich:[^250]
+Der Betreiber von Anlagen meldet dem BAFU unverzüglich:[^256]
 
 - a. Änderungen, die sich auf die Verminderungsverpflichtung auswirken könnten;
 - b. Änderungen der Kontaktangaben.
 
-###### Art. 79[^251] Veröffentlichung von Informationen
+###### Art. 79[^257] Veröffentlichung von Informationen
 
 Das BAFU kann unter Wahrung des Fabrikations- und Geschäftsgeheimnisses veröffentlichen:
 
@@ -1362,15 +1376,15 @@ Das BAFU kann unter Wahrung des Fabrikations- und Geschäftsgeheimnisses veröff
 - b. die Emissions- oder Massnahmenziele;
 - c. die Treibhausgasemissionen jeder Anlage;
 - d. den Umfang der Emissionsverminderungen nach Artikel 71, die jeder Betreiber von Anlagen an die Erfüllung der Verminderungsverpflichtung anrechnen lässt;
-- e.[^252] die Menge der Emissionsminderungszertifikate oder der Emissionsrechte, die jeder Betreiber von Anlagen abgibt;
+- e.[^258] die Menge der Emissionsminderungszertifikate oder der Emissionsrechte, die jeder Betreiber von Anlagen abgibt;
 - f. die Menge der Gutschriften nach Artikel 138 Absatz 1 Buchstabe b, die jeder Betreiber von Anlagen an die Erfüllung der Verminderungsverpflichtung anrechnen lässt;
 - g. die Menge der Bescheinigungen nach Artikel 12, die jedem Betreiber von Anlagen ausgestellt werden;
 - h. den Umfang der getätigten Investitionen nach Artikel 96*a* Absatz 2 oder nach Artikel 98*a* Absatz 2;
-- i.[^253] die nach Artikel 69 Absatz 2<sup>bis</sup> beauftragte private Organisation.
+- i.[^259] die nach Artikel 69 Absatz 2<sup>bis</sup> beauftragte private Organisation.
 
 # 6. Kapitel: …
 
-###### Art. 80–85[^254]
+###### Art. 80–85[^260]
 
 # 7. Kapitel: Kompensation der CO<sub>2</sub>-Emissionen von Treibstoffen
 
@@ -1383,7 +1397,7 @@ Der Kompensationspflicht unterliegt, wer:
 - a. Treibstoffe nach Anhang 10 in den steuerrechtlich freien Verkehr überführt; oder
 - b. fossile Gase zu Brennzwecken in Gase nach Anhang 10 zu Treibstoffzwecken umwandelt.
 
-<sup>2</sup> Nicht kompensiert werden müssen die CO<sub>2</sub>-Emissionen von Treibstoffen, die nach Artikel 17 des Mineralölsteuergesetzes vom 21. Juni 1996[^255] ganz von der Mineralölsteuer befreit sind.
+<sup>2</sup> Nicht kompensiert werden müssen die CO<sub>2</sub>-Emissionen von Treibstoffen, die nach Artikel 17 des Mineralölsteuergesetzes vom 21. Juni 1996[^261] ganz von der Mineralölsteuer befreit sind.
 
 ###### Art. 87 Ausnahme von der Kompensationspflicht bei geringen Mengen
 
@@ -1399,7 +1413,7 @@ Der Kompensationspflicht unterliegt, wer:
 
 <sup>3</sup> Sie hat eine Vertreterin oder einen Vertreter zu bezeichnen.
 
-###### Art. 89[^256] Kompensationssatz
+###### Art. 89[^262] Kompensationssatz
 
 <sup>1</sup> Kompensiert werden müssen die CO<sub>2</sub>-Emissionen, die bei der energetischen Nutzung der im betreffenden Jahr in den steuerrechtlich freien Verkehr überführten Treibstoffe entstehen.
 
@@ -1415,7 +1429,7 @@ Der Kompensationssatz insgesamt beträgt:
 
 <sup>4</sup> Die CO<sub>2</sub>-Emissionen je Treibstoff berechnen sich anhand der Emissionsfaktoren nach Anhang 10.
 
-###### Art. 90[^257] Zulässige Kompensationsmassnahmen
+###### Art. 90[^263] Zulässige Kompensationsmassnahmen
 
 <sup>1</sup> Zur Erfüllung der Kompensationspflicht ist die Abgabe von Bescheinigungen für Emissionsverminderungen oder die Erhöhung der Senkenleistungen zugelassen.
 
@@ -1425,25 +1439,21 @@ Der Kompensationssatz insgesamt beträgt:
 
 ###### Art. 91 Erfüllung der Kompensationspflicht
 
-<sup>1</sup> Die kompensationspflichtige Person erfüllt ihre Kompensationspflicht jeweils bis zum 31. Dezember des Folgejahres.[^258]
+<sup>1</sup> Die kompensationspflichtige Person erfüllt ihre Kompensationspflicht jeweils bis zum 31. Dezember des Folgejahres.[^264]
 
-<sup>2</sup> …[^259]
+<sup>2</sup> …[^265]
 
-<sup>3</sup> … [^260]
+<sup>3</sup> … [^266]
 
-<sup>4</sup> Mit der Erfüllung der Kompensationspflicht erstattet die kompensationspflichtige Person detailliert und transparent Bericht über die Kosten je kompensierte Tonne CO<sub>2</sub>.[^261]
+<sup>4</sup> Mit der Erfüllung der Kompensationspflicht erstattet die kompensationspflichtige Person detailliert und transparent Bericht über die Kosten je kompensierte Tonne CO<sub>2</sub>.[^267]
 
 <sup>5</sup>
 
 In einer vom BAFU geführten Datenbank werden pro kompensationspflichtige Person die folgenden Daten und Dokumente verwaltet:
 
-- a. das Ausmass der Kompensationspflicht;
-- b. die Monitoringberichte und Verifizierungsberichte der selbst durchgeführten Projekte oder Programme;
-- c. die nachgewiesenen Emissionsverminderungen aus selbst durchgeführten Projekten oder Programmen;
-- d. Menge der noch nicht zur Kompensation verwendeten Emissionsverminderungen aus selbst durchgeführten Projekten oder Programmen;
-- e. Menge der noch nicht zur Kompensation verwendeten Emissionsverminderungen;
-- f. Angaben über die Kosten je kompensierte Tonne CO<sub>2</sub>;
-- g. die Entwicklungs- und Betriebskosten bei selbst durchgeführten Projekten oder Programmen.[^262]
+- a. die Menge der CO<sub>2</sub>-Emissionen, die kompensiert werden müssen;
+- b. die Menge der noch nicht zur Erfüllung der Kompensationspflicht verwendeten Bescheinigungen;
+- c. die Höhe der Kosten je kompensierte Tonne CO<sub>2</sub>.[^268]
 
 ###### Art. 92 Nichterfüllung der Kompensationspflicht
 
@@ -1451,9 +1461,9 @@ In einer vom BAFU geführten Datenbank werden pro kompensationspflichtige Person
 
 <sup>2</sup> Erfüllt sie ihre Kompensationspflicht auch nach Ablauf dieser Frist nicht, so verfügt das BAFU die Sanktion nach Artikel 28 des CO<sub>2</sub>-Gesetzes.
 
-<sup>3</sup> Die Zahlungsfrist beträgt 30 Tage ab Eröffnung der Verfügung. Bei verspäteter Zahlung ist ein Verzugszins geschuldet. Das EFD setzt den Zinssatz fest.[^263]
+<sup>3</sup> Die Zahlungsfrist beträgt 30 Tage ab Eröffnung der Verfügung. Bei verspäteter Zahlung ist ein Verzugszins geschuldet. Das EFD setzt den Zinssatz fest.[^269]
 
-<sup>4</sup> Bei fehlender Kompensation nach Artikel 28 Absatz 2 des CO<sub>2</sub>-Gesetzes sind dem Bund Emissionsminderungszertifikate, Emissionsrechte oder internationale Bescheinigungen bis zum 1. Juni des Folgejahres abzugeben.[^264]
+<sup>4</sup> Die Frist für die Abgabe der Emissionsrechte und der internationalen Bescheinigungen ist der 1. Juni des Folgejahres.[^270]
 
 # 8. Kapitel: CO<sub>2</sub>-Abgabe
 
@@ -1464,7 +1474,7 @@ In einer vom BAFU geführten Datenbank werden pro kompensationspflichtige Person
 Der CO<sub>2</sub>-Abgabe unterliegen die Herstellung, Gewinnung und Einfuhr:
 
 - a. von Kohle;
-- b. der übrigen Brennstoffe nach Artikel 2 Absatz 1 des CO<sub>2</sub>-Gesetzes, sofern sie der Mineralölsteuer nach dem Mineralölsteuergesetz vom 21. Juni 1996[^265] unterliegen.
+- b. der übrigen Brennstoffe nach Artikel 2 Absatz 1 des CO<sub>2</sub>-Gesetzes, sofern sie der Mineralölsteuer nach dem Mineralölsteuergesetz vom 21. Juni 1996[^271] unterliegen.
 
 ###### Art. 94 Abgabesatz
 
@@ -1481,11 +1491,11 @@ Der Abgabesatz wird wie folgt erhöht:
   ab 1. Januar 2018:
   - 1. auf 96 Franken je Tonne CO<sub>2</sub>, falls die CO<sub>2</sub>-Emissionen aus Brennstoffen im Jahr 2016 mehr als 73 Prozent der Emissionen des Jahres 1990 betrugen,
   - 2. auf 120 Franken je Tonne CO<sub>2</sub>, falls die CO<sub>2</sub>-Emissionen aus Brennstoffen im Jahr 2016 mehr als 76 Prozent der Emissionen des Jahres 1990 betrugen;
-- [tab] d.[^266] ab 1. Januar 2022: auf 120 Franken je Tonne CO<sub>2</sub>, falls die CO<sub>2</sub>-Emissionen aus Brennstoffen im Jahr 2020 mehr als 67 Prozent der Emissionen des Jahres 1990 betrugen.
+- [tab] d.[^272] ab 1. Januar 2022: auf 120 Franken je Tonne CO<sub>2</sub>, falls die CO<sub>2</sub>-Emissionen aus Brennstoffen im Jahr 2020 mehr als 67 Prozent der Emissionen des Jahres 1990 betrugen.
 
 <sup>2</sup> Die CO<sub>2</sub>-Abgabe wird nach dem Tarif in Anhang 11 erhoben.
 
-###### Art. 95[^267] Nachweis der Abgabeentrichtung
+###### Art. 95[^273] Nachweis der Abgabeentrichtung
 
 Wer mit Brennstoffen nach Artikel 93 handelt, muss auf den Rechnungen für Erwerberinnen und Erwerber die mit der CO<sub>2</sub>-Abgabe belastete Brennstoffmenge und den angewendeten Abgabesatz angeben.
 
@@ -1495,11 +1505,11 @@ Wer mit Brennstoffen nach Artikel 93 handelt, muss auf den Rechnungen für Erwer
 
 <sup>1</sup>
 
-Die Rückerstattung der CO<sub>2</sub>-Abgabe beantragen können Betreiber von Anlagen und Personen:[^268]
+Die Rückerstattung der CO<sub>2</sub>-Abgabe beantragen können Betreiber von Anlagen und Personen:[^274]
 
 - a. die von der CO<sub>2</sub>-Abgabe befreit sind;
 - b. die WKK-Anlagen betreiben, die weder am EHS teilnehmen noch einer Verminderungsverpflichtung unterliegen (Art. 32*a* Abs. 1 CO<sub>2</sub>-Gesetz); oder
-- c. die abgabebelastete Brennstoffe nicht energetisch nutzen (Art. 32*c* CO<sub>2</sub>-Gesetz).[^269]
+- c. die abgabebelastete Brennstoffe nicht energetisch nutzen (Art. 32*c* CO<sub>2</sub>-Gesetz).[^275]
 
 <sup>2</sup>
 
@@ -1507,32 +1517,32 @@ Von der CO<sub>2</sub>-Abgabe befreit sind:
 
 - a. Betreiber von Anlagen, die am EHS teilnehmen (Art. 17 CO<sub>2</sub>-Gesetz);
 - b. *Aufgehoben*
-- c. Betreiber von Anlagen mit Verminderungsverpflichtung (Art. 31 und 31*a* CO<sub>2</sub>-Gesetz).[^270]
+- c. Betreiber von Anlagen mit Verminderungsverpflichtung (Art. 31 und 31*a* CO<sub>2</sub>-Gesetz).[^276]
 
-###### Art. 96a[^271] Rückerstattung für Betreiber von WKK-Anlagen mit Verminderungsverpflichtung[^272]
+###### Art. 96a[^277] Rückerstattung für Betreiber von WKK-Anlagen mit Verminderungsverpflichtung[^278]
 
 <sup>1</sup>
 
-Ein Betreiber von Anlagen mit Verminderungsverpflichtung, der WKK-Anlagen betreibt, erhält auf Gesuch hin 60 Prozent der CO<sub>2</sub>-Abgabe auf den Brennstoffen, die für die Stromproduktion nach Artikel 32*a* des CO<sub>2</sub>-Gesetzes eingesetzt wurden, rückerstattet, wenn:[^273]
+Ein Betreiber von Anlagen mit Verminderungsverpflichtung, der WKK-Anlagen betreibt, erhält auf Gesuch hin 60 Prozent der CO<sub>2</sub>-Abgabe auf den Brennstoffen, die für die Stromproduktion nach Artikel 32*a* des CO<sub>2</sub>-Gesetzes eingesetzt wurden, rückerstattet, wenn:[^279]
 
 - a. eine oder mehrere WKK-Anlagen je eine Feuerungswärmeleistung von mindestens 0.5 MW und höchstens 20 MW aufweist;
 - b. eine oder mehrere WKK-Anlagen gegenüber dem Jahr 2012 zusätzlich 1,22 GWh Strom pro Jahr produziert hat, der mit fossilen Brennstoffen erzeugt wurde; und
-- c.[^274] der zusätzlich produzierte Strom ausserhalb der Anlagen verwendet wurde.
+- c.[^280] der zusätzlich produzierte Strom ausserhalb der Anlagen verwendet wurde.
 
 <sup>2</sup>
 
-Er hat Anspruch auf die Rückerstattung der restlichen 40 Prozent der CO<sub>2</sub>-Abgabe auf den Brennstoffen, die zur Stromproduktion nach Artikel 32*a* des CO<sub>2</sub>-Gesetzes eingesetzt wurden, wenn er:[^275]
+Er hat Anspruch auf die Rückerstattung der restlichen 40 Prozent der CO<sub>2</sub>-Abgabe auf den Brennstoffen, die zur Stromproduktion nach Artikel 32*a* des CO<sub>2</sub>-Gesetzes eingesetzt wurden, wenn er:[^281]
 
 - a. diesen Betrag für Massnahmen nach Artikel 31*a* Absatz 2 des CO<sub>2</sub>-Gesetzes einsetzt;
 - b. die Massnahme wirksam der Steigerung der Energieeffizienz dient;
-- c.[^276] die Massnahmen nicht in einer anderen Anlage, deren Betreiber eine Verminderungsverpflichtung eingegangen ist oder der am EHS teilnimmt, umsetzt;
+- c.[^282] die Massnahmen nicht in einer anderen Anlage, deren Betreiber eine Verminderungsverpflichtung eingegangen ist oder der am EHS teilnimmt, umsetzt;
 - d. die Wirkung der Massnahmen nicht anderweitig geltend macht;
-- e.[^277] die Massnahmen bis 2021 umsetzt;
+- e.[^283] die Massnahmen bis 2021 umsetzt;
 - f. dem BAFU nach Artikel 72 regelmässig Bericht erstattet; und
 - g. dem BAFU allfällige Abweichungen von der Investitionspflicht nach Buchstabe a mit einer Begründung und Angabe der vorgesehenen Korrekturmassnahmen meldet.
 - [tab] <sup>3</sup> Das BAFU kann die Frist nach Absatz 2 Buchstabe e auf Gesuch hin um zwei Jahre erstrecken.
 
-###### Art. 96b[^278] Rückerstattung für Betreiber von fossil-thermischen Kraftwerken
+###### Art. 96b[^284] Rückerstattung für Betreiber von fossil-thermischen Kraftwerken
 
 <sup>1</sup> Ein Betreiber von fossil-thermischen Kraftwerken erhält auf Gesuch hin die Differenz zwischen der bezahlten CO<sub>2</sub>-Abgabe auf Brennstoffen und dem Mindestpreis nach Artikel 17 CO<sub>2</sub>-Gesetz rückerstattet.
 
@@ -1545,32 +1555,32 @@ Als fossil-thermische Kraftwerke gelten Anlagen, die aus fossilen Energieträger
 - c. die Strom an Dritte verkaufen;
 - d. die an einem Standort während mindestens zwei Jahren oder während mehr als 50 Stunden pro Jahr betrieben werden;
 - e. die nicht ausschliesslich für die Forschung, Entwicklung und Prüfung neuer Produkte und Prozesse genutzt werden; und
-- f. deren Hauptzweck nicht die Entsorgung von Siedlungs- oder Sonderabfällen nach Artikel 3 Buchstaben a beziehungsweise c VVEA[^279] ist.
+- f. deren Hauptzweck nicht die Entsorgung von Siedlungs- oder Sonderabfällen nach Artikel 3 Buchstaben a beziehungsweise c VVEA[^285] ist.
 
 <sup>3</sup> Für die Beurteilung der externen Kosten nach Artikel 17 des CO<sub>2</sub>-Gesetzes berücksichtigt das BAFU insbesondere den jeweiligen Stand der wissenschaftlichen Erkenntnisse.
 
 <sup>4</sup> Betreiber von fossil-thermischen Kraftwerken reichen das Rückerstattungsgesuch bis zum 30. Juni beim BAFU zuhanden der Vollzugsbehörden ein. Das Gesuch muss die Preise für den Kauf der Emissionsrechte der vergangenen zwölf Monate enthalten. Die entsprechenden Belege sind beizulegen.
 
-<sup>5</sup> Liefert der Betreiber keine belegbaren Angaben zu den bezahlten Beträgen, so wird ein Wert von null Franken angenommen.[^280]
+<sup>5</sup> Liefert der Betreiber keine belegbaren Angaben zu den bezahlten Beträgen, so wird ein Wert von null Franken angenommen.[^286]
 
-###### Art. 97 Gesuch um Rückerstattung[^281]
+###### Art. 97 Gesuch um Rückerstattung[^287]
 
-<sup>1</sup> Das Rückerstattungsgesuch ist beim Bundesamt für Zoll und Grenzsicherheit (BAZG)[^282] in der von diesem vorgeschriebenen Form einzureichen.
+<sup>1</sup> Das Rückerstattungsgesuch ist beim Bundesamt für Zoll und Grenzsicherheit (BAZG)[^288] in der von diesem vorgeschriebenen Form einzureichen.
 
 <sup>2</sup>
 
 Es muss enthalten:
 
 - a. eine genaue Zusammenstellung der bezahlten CO<sub>2</sub>-Abgaben;
-- b.[^283] …
+- b.[^289] …
 - c. Menge und Art der erworbenen Brennstoffe;
 - d. den angewendeten CO<sub>2</sub>-Abgabesatz.
 
-<sup>3</sup> Das BAZG kann weitere Nachweise verlangen, soweit es diese für die Rückerstattung benötigt. Insbesondere sind ihm auf Verlangen die Rechnungen über die bezahlten CO<sub>2</sub>-Abgaben vorzulegen.[^284]
+<sup>3</sup> Das BAZG kann weitere Nachweise verlangen, soweit es diese für die Rückerstattung benötigt. Insbesondere sind ihm auf Verlangen die Rechnungen über die bezahlten CO<sub>2</sub>-Abgaben vorzulegen.[^290]
 
-###### Art. 98 Periodizität der Rückerstattung[^285]
+###### Art. 98 Periodizität der Rückerstattung[^291]
 
-<sup>1</sup> Ein Rückerstattungsgesuch umfasst einen Zeitraum von 12 Monaten. Es kann einen kürzeren Zeitraum umfassen, sofern sich der beantragte Betrag auf mindestens 100 000 Franken beläuft.[^286]
+<sup>1</sup> Ein Rückerstattungsgesuch umfasst einen Zeitraum von 12 Monaten. Es kann einen kürzeren Zeitraum umfassen, sofern sich der beantragte Betrag auf mindestens 100 000 Franken beläuft.[^292]
 
 <sup>2</sup>
 
@@ -1581,7 +1591,7 @@ Es ist bis zum 30. Juni einzureichen für die bezahlten CO<sub>2</sub>-Abgaben a
 
 <sup>3</sup> Der Anspruch auf Rückerstattung verwirkt, wenn das Gesuch nicht fristgemäss eingereicht wird.
 
-###### Art. 98a[^287] Rückerstattung für Betreiber von WKK-Anlagen, die weder am EHS teilnehmen noch einer Verminderungsverpflichtung unterliegen
+###### Art. 98a[^293] Rückerstattung für Betreiber von WKK-Anlagen, die weder am EHS teilnehmen noch einer Verminderungsverpflichtung unterliegen
 
 <sup>1</sup> Ein Betreiber von Anlagen, der weder am EHS teilnimmt noch einer Verminderungsverpflichtung unterliegt und der WKK-Anlagen nach Artikel 32*a* Absatz 1 des CO<sub>2</sub>-Gesetzes betreibt, erhält für jede WKK-Anlage, die je eine Feuerungswärmeleistung von mindestens 0.5 MW und höchstens 20 MW aufweist, auf Gesuch hin 60 Prozent der CO<sub>2</sub>-Abgabe auf den Brennstoffen, die zur Stromproduktion eingesetzt wurden, rückerstattet.
 
@@ -1596,31 +1606,31 @@ Der Betreiber von WKK-Anlagen hat Anspruch auf die Rückerstattung der restliche
 - e. er die Massnahmen innerhalb von drei Folgejahren umsetzt.
 - [tab] <sup>3</sup> Das BAFU kann die Frist nach Absatz 2 Buchstabe e auf Gesuch hin um zwei Jahre erstrecken.
 
-###### Art. 98b[^288] Gesuch um Rückerstattung für Betreiber von WKK-Anlagen, die weder am EHS teilnehmen noch einer Verminderungsverpflichtung unterliegen[^289]
+###### Art. 98b[^294] Gesuch um Rückerstattung für Betreiber von WKK-Anlagen, die weder am EHS teilnehmen noch einer Verminderungsverpflichtung unterliegen[^295]
 
 <sup>1</sup>
 
-Betreiber von WKK-Anlagen, die weder am EHS teilnehmen noch einer Verminderungsverpflichtung unterliegen, reichen das Rückerstattungsgesuch bis zum 30. Juni zuhanden der Vollzugsbehörde ein. Es muss insbesondere enthalten:[^290]
+Betreiber von WKK-Anlagen, die weder am EHS teilnehmen noch einer Verminderungsverpflichtung unterliegen, reichen das Rückerstattungsgesuch bis zum 30. Juni zuhanden der Vollzugsbehörde ein. Es muss insbesondere enthalten:[^296]
 
 - a. die Menge der für die Stromproduktion verwendeten abgabebelasteten Brennstoffe; diese berechnet sich anhand der auf dem Herkunftsnachweis ausgewiesenen jährlichen Strommenge und des Heizwertes des verwendeten Energieträgers;
-- b. den Herkunftsnachweis nach Artikel 9 Absatz 1 EnG[^291];
+- b. den Herkunftsnachweis nach Artikel 9 Absatz 1 EnG[^297];
 - c. Angaben über die Feuerungswärmeleistung;
 - d. den Monitoringbericht;
 - e. Angaben über die jährliche Entwicklung der CO<sub>2</sub>-Emissionen, die aufgrund der gemessenen Produktion von Strom entstanden sind;
 - f. die Bestätigung des Standortkantons, dass die Luftreinhalteverordnung eingehalten ist;
 - g. Angaben über geplante Massnahmen;
-- [tab] h. und i.[^292] …
-- j.[^293] die Bestätigung, dass für den Betrieb der WKK-Anlagen abgabebelastete Brennstoffe eingesetzt wurden, sowie die Angabe des angewendeten CO<sub>2</sub>-Abgabesatzes.
+- [tab] h. und i.[^298] …
+- j.[^299] die Bestätigung, dass für den Betrieb der WKK-Anlagen abgabebelastete Brennstoffe eingesetzt wurden, sowie die Angabe des angewendeten CO<sub>2</sub>-Abgabesatzes.
 
 <sup>2</sup> Das BAFU macht Vorgaben für die Form des Gesuchs.
 
 <sup>3</sup> Es prüft die Voraussetzungen nach Absatz 1 Buchstaben a–g und leitet das Gesuch zum Entscheid an das BAZG weiter.
 
-<sup>3bis</sup> Dem BAZG sind auf Verlangen die Rechnungen über die bezahlten CO<sub>2</sub>-Abgaben vorzulegen.[^294]
+<sup>3bis</sup> Dem BAZG sind auf Verlangen die Rechnungen über die bezahlten CO<sub>2</sub>-Abgaben vorzulegen.[^300]
 
 <sup>4</sup> Der Monitoringbericht nach Absatz 1 Buchstabe d muss insbesondere Angaben über die Entwicklung der CO<sub>2</sub>-Emissionen, die aufgrund der Stromproduktion entstanden sind, sowie eine Beschreibung der umgesetzten Massnahmen und Investitionen enthalten. Das BAFU macht Vorgaben für die Form des Berichts.
 
-###### Art. 98c[^295] Periodizität der Rückerstattung für Betreiber von WKK-Anlagen, die weder am EHS teilnehmen noch einer Verminderungsverpflichtung unterliegen[^296]
+###### Art. 98c[^301] Periodizität der Rückerstattung für Betreiber von WKK-Anlagen, die weder am EHS teilnehmen noch einer Verminderungsverpflichtung unterliegen[^302]
 
 <sup>1</sup> Das Rückerstattungsgesuch nach Artikel 98*b*wird für einen Zeitraum von 12 Monaten eingereicht und gilt für die verbrauchten Brennstoffe im Vorjahr oder in dem im Vorjahr abgelaufenen Geschäftsjahr.
 
@@ -1632,7 +1642,7 @@ Betreiber von WKK-Anlagen, die weder am EHS teilnehmen noch einer Verminderungsv
 
 <sup>1</sup> Wer abgabebelastete Brennstoffe nicht energetisch nutzt und eine Rückerstattung beantragen will, muss nachweisen, welche Mengen nicht energetisch genutzt worden sind. Er oder sie muss zu diesem Zweck Aufzeichnungen (Verbrauchskontrollen) über Eingang, Ausgang und Verbrauch der Brennstoffe sowie über die Lagerbestände führen.
 
-<sup>1bis</sup> Das BAZG kann die Rückerstattung der Abgabe für nicht energetisch genutzte Brennstoffe aufgrund der eingekauften Menge gewähren, sofern aufgrund der betrieblichen Verhältnisse bei der gesuchstellenden Person keine Zweifel am nicht energetischen Verwendungszweck bestehen und die gesuchstellende Person die nicht energetische Verwendung der Brennstoffe gegenüber dem BAZG verbindlich bestätigt.[^297]
+<sup>1bis</sup> Das BAZG kann die Rückerstattung der Abgabe für nicht energetisch genutzte Brennstoffe aufgrund der eingekauften Menge gewähren, sofern aufgrund der betrieblichen Verhältnisse bei der gesuchstellenden Person keine Zweifel am nicht energetischen Verwendungszweck bestehen und die gesuchstellende Person die nicht energetische Verwendung der Brennstoffe gegenüber dem BAZG verbindlich bestätigt.[^303]
 
 <sup>2</sup> Das Rückerstattungsgesuch ist beim BAZG in der von diesem vorgeschriebenen Form einzureichen.
 
@@ -1644,7 +1654,7 @@ Es muss Angaben enthalten über:
 - b. Menge und Art der nicht energetisch genutzten Brennstoffe;
 - c. den angewendeten CO<sub>2</sub>-Abgabesatz.
 
-<sup>4</sup> Das BAZG kann weitere Nachweise verlangen, soweit es diese für die Rückerstattung benötigt. Insbesondere sind ihm auf Verlangen die Rechnungen über die bezahlten CO<sub>2</sub>-Abgaben vorzulegen.[^298]
+<sup>4</sup> Das BAZG kann weitere Nachweise verlangen, soweit es diese für die Rückerstattung benötigt. Insbesondere sind ihm auf Verlangen die Rechnungen über die bezahlten CO<sub>2</sub>-Abgaben vorzulegen.[^304]
 
 ###### Art. 100 Periodizität der Rückerstattung für nicht energetische Nutzung
 
@@ -1658,7 +1668,7 @@ Es muss Angaben enthalten über:
 
 Alle für die Rückerstattung wesentlichen Unterlagen sind während fünf Jahren aufzubewahren und dem BAZG auf Verlangen vorzulegen.
 
-###### Art. 102[^299] Mindestbetrag für eine Rückerstattung
+###### Art. 102[^305] Mindestbetrag für eine Rückerstattung
 
 Rückerstattungsbeträge unter 100 Franken pro Gesuch werden nicht ausbezahlt.
 
@@ -1668,7 +1678,7 @@ Verletzt ein Betreiber von Anlagen oder eine Person nach Artikel 96 seine Mitwir
 
 # 9. Kapitel: Verwendung der Erträge aus der CO<sub>2</sub>-Abgabe
 
-## 1. Abschnitt:[^300] Globalbeiträge zur langfristigen Verminderung der CO<sub>2</sub>-Emissionen bei Gebäuden
+## 1. Abschnitt:[^306] Globalbeiträge zur langfristigen Verminderung der CO<sub>2</sub>-Emissionen bei Gebäuden
 
 ###### Art. 104 Globalbeitragsberechtigung
 
@@ -1676,7 +1686,7 @@ Verletzt ein Betreiber von Anlagen oder eine Person nach Artikel 96 seine Mitwir
 
 Der Bund gewährt den Kantonen Globalbeiträge nach Artikel 34 Absatz 1 des CO<sub>2</sub>-Gesetzes für die Förderung von Massnahmen zur langfristigen Verminderung der CO<sub>2</sub>-Emissionen bei Gebäuden einschliesslich Senkung des Stromverbrauchs im Winterhalbjahr, wenn:
 
-- a. die Anforderungen nach den Artikeln 55–60 der Energieverordnung vom 1. November 2017[^301] (EnV) eingehalten sind;
+- a. die Anforderungen nach den Artikeln 55–60 der Energieverordnung vom 1. November 2017[^307] (EnV) eingehalten sind;
 - b. mit den Massnahmen wirksam CO<sub>2</sub>-Emissionen vermindert werden, einschliesslich Senkung des Stromverbrauchs im Winterhalbjahr; und
 - c. die Massnahmen kantonsübergreifend harmonisiert umgesetzt werden.
 
@@ -1684,20 +1694,20 @@ Der Bund gewährt den Kantonen Globalbeiträge nach Artikel 34 Absatz 1 des CO<s
 
 Er gewährt keine Globalbeiträge insbesondere für Massnahmen:
 
-- a.[^302] die in Anlagen umgesetzt werden, deren Betreiber eine Verminderungsverpflichtung nach dem CO<sub>2</sub>-Gesetz eingegangen ist oder der am EHS teilnimmt;
+- a.[^308] die in Anlagen umgesetzt werden, deren Betreiber eine Verminderungsverpflichtung nach dem CO<sub>2</sub>-Gesetz eingegangen ist oder der am EHS teilnimmt;
 - b. die im Rahmen von Vereinbarungen mit dem Bund nach Artikel 4 Absatz 3 des CO<sub>2</sub>-Gesetzes zur Erreichung des gesetzlichen Reduktionsziels umgesetzt werden, wenn damit keine zusätzliche Emissionsverminderung erzielt wird;
 - c. die bereits anderweitig durch den Bund oder eine private Organisation im Klimabereich unterstützt werden, wenn damit keine zusätzliche Emissionsverminderung erzielt wird.
 
 ###### Art. 105 Verfahren
 
-Das Verfahren richtet sich nach den Artikeln 63, 64 und 67 EnV[^303], wobei:
+Das Verfahren richtet sich nach den Artikeln 63, 64 und 67 EnV[^309], wobei:
 
 - a. der Kanton im Gesuch um Globalbeiträge zusätzlich seine Bereitschaft erklären muss, ein Programm mit Massnahmen nach Artikel 104 durchzuführen;
 - b. das BFE das Gesuch zur Kenntnisnahme an das BAFU weiterleitet.
 
 ###### Art. 106 Einsatz der Mittel
 
-Der Kanton muss mindestens 80 Prozent der Mittel, die sich aus den Globalbeiträgen des Bundes und den vom Kanton für das betreffende Programm selbst bereitgestellten Kredite ergeben, für Massnahmen zur Energie- und Abwärmenutzung nach Artikel 50 EnG[^304] einsetzen.
+Der Kanton muss mindestens 80 Prozent der Mittel, die sich aus den Globalbeiträgen des Bundes und den vom Kanton für das betreffende Programm selbst bereitgestellten Kredite ergeben, für Massnahmen zur Energie- und Abwärmenutzung nach Artikel 50 EnG[^310] einsetzen.
 
 ###### Art. 107 Auszahlung
 
@@ -1717,7 +1727,7 @@ Die Globalbeiträge werden den Kantonen jährlich ausbezahlt.
 
 ###### Art. 110 Berichterstattung
 
-<sup>1</sup> Die Berichterstattung richtet sich nach Artikel 59 EnV[^305].
+<sup>1</sup> Die Berichterstattung richtet sich nach Artikel 59 EnV[^311].
 
 <sup>2</sup> Der Bericht muss zusätzlich zu den Angaben nach Artikel 59 Absatz 3 EnV pro gefördertes Projekt und aufgeteilt nach den einzelnen Massnahmen angemessen Auskunft geben über die mit dem Förderprogramm erwarteten und erzielten Emissionsverminderungen.
 
@@ -1725,25 +1735,25 @@ Die Globalbeiträge werden den Kantonen jährlich ausbezahlt.
 
 ###### Art. 111 Kontrolle
 
-Die Kontrolle der korrekten Verwendung der Globalbeiträge richtet sich nach Artikel 60 EnV[^306].
+Die Kontrolle der korrekten Verwendung der Globalbeiträge richtet sich nach Artikel 60 EnV[^312].
 
 ###### Art. 111a
 
 Aufgehoben
 
-## 1a. Abschnitt: Unterstützung von Projekten zur direkten Nutzung der Geothermie für die Wärmebereitstellung[^307]
+## 1a. Abschnitt: Unterstützung von Projekten zur direkten Nutzung der Geothermie für die Wärmebereitstellung[^313]
 
-###### Art. 112[^308] Zu einem Beitrag berechtigende Projekte
+###### Art. 112[^314] Zu einem Beitrag berechtigende Projekte
 
 <sup>1</sup> Für Projekte zur direkten Nutzung der Geothermie für die Wärmebereitstellung (Art. 34 Abs. 2 CO<sub>2</sub>-Gesetz) können Beiträge für die Prospektion und die Erschliessung von Geothermie-Reservoiren gewährt werden, wenn die Projekte die Anforderungen gemäss Anhang 12 erfüllen.
 
 <sup>2</sup> Die Beiträge betragen höchstens 60 Prozent der anrechenbaren Investitionskosten des Projektes; diese werden in Anhang 12 festgelegt.
 
-###### Art. 113[^309] Gesuch
+###### Art. 113[^315] Gesuch
 
 <sup>1</sup> Das Gesuch um Leistung eines Beitrags ist beim BFE einzureichen.
 
-<sup>2</sup> Gesuche um Unterstützung der Prospektion müssen den Anforderungen nach Anhang 12 Ziffer 3.1, Gesuche um Unterstützung der Erschliessung den Anforderungen nach Anhang 12 Ziffern 4.1 und 4.2, entsprechen. Die Gesuche müssen den Nachweis enthalten, dass die Gesuche der für das Projekt notwendigen Bewilligungen und Konzessionen bei den zuständigen Behörden vollständig eingereicht wurden und die Finanzierung des Projekts gesichert ist.[^310]
+<sup>2</sup> Gesuche um Unterstützung der Prospektion müssen den Anforderungen nach Anhang 12 Ziffer 3.1, Gesuche um Unterstützung der Erschliessung den Anforderungen nach Anhang 12 Ziffern 4.1 und 4.2, entsprechen. Die Gesuche müssen den Nachweis enthalten, dass die Gesuche der für das Projekt notwendigen Bewilligungen und Konzessionen bei den zuständigen Behörden vollständig eingereicht wurden und die Finanzierung des Projekts gesichert ist.[^316]
 
 <sup>3</sup> Das BFE zieht zur Prüfung der Gesuche ein vom Projekt unabhängiges Expertengremium aus bis zu sechs Fachleuten bei. Daneben kann der Standortkanton eine Vertreterin oder einen Vertreter in das Expertengremium entsenden.
 
@@ -1751,15 +1761,15 @@ Aufgehoben
 
 <sup>5</sup> Sind die Voraussetzungen für die Gewährung eines Beitrages gegeben, so schliesst der Bund mit der gesuchstellenden Person einen verwaltungsrechtlichen Vertrag ab. Darin sind insbesondere die Voraussetzungen für die Rückforderung nach Artikel 113*b*festzuhalten.
 
-###### Art. 113a[^311] Reihenfolge der Berücksichtigung
+###### Art. 113a[^317] Reihenfolge der Berücksichtigung
 
 <sup>1</sup> Stehen für ein Projekt keine oder nicht genügend Mittel zur Verfügung, so nimmt das BFE das Projekt in eine Warteliste auf, es sei denn, es erfüllt die Anspruchsvoraussetzungen offensichtlich nicht. Das BFE teilt dies der gesuchstellenden Person mit.
 
 <sup>2</sup> Stehen wieder Mittel zur Verfügung, so berücksichtigt das BFE die am weitesten fortgeschrittenen Projekte. Sind mehrere Projekte gleich weit fortgeschritten, so wird das Projekt berücksichtigt, für das das vollständige Gesuch am frühesten eingereicht wurde.
 
-###### Art. 113b[^312] Rückforderung
+###### Art. 113b[^318] Rückforderung
 
-<sup>1</sup> Für die Rückforderung der Beiträge sind die Artikel 28–30 des Subventionsgesetzes vom 5. Oktober 1990[^313] (SuG) sinngemäss anwendbar. Die Beiträge können zudem zurückgefordert werden, wenn mit dem Betrieb der Anlage Gewinne erwirtschaftet werden, welche die Subventionen im Nachhinein unnötig erscheinen lassen.
+<sup>1</sup> Für die Rückforderung der Beiträge sind die Artikel 28–30 des Subventionsgesetzes vom 5. Oktober 1990[^319] (SuG) sinngemäss anwendbar. Die Beiträge können zudem zurückgefordert werden, wenn mit dem Betrieb der Anlage Gewinne erwirtschaftet werden, welche die Subventionen im Nachhinein unnötig erscheinen lassen.
 
 <sup>2</sup> Wird das Projekt anderweitig genutzt und damit ein Gewinn erzielt, so kann das BFE die anteilsmässige oder vollständige Rückzahlung der ausbezahlten Beiträge verfügen.
 
@@ -1783,7 +1793,7 @@ Der Bund verbürgt Darlehen für Anlagen und Verfahren nach Artikel 35 Absatz 3 
 - b. die Darlehensnehmerin ihre Kreditwürdigkeit glaubhaft darlegen kann; und
 - c. die Darlehensgeberin die Bürgschaft bei der Festlegung des Darlehenszinses berücksichtigt.
 
-<sup>2</sup> Er verbürgt nur Darlehen, die eine Bank nach dem Bankengesetz vom 8. November 1934[^314] oder eine andere geeignete Darlehensgeberin gewährt.
+<sup>2</sup> Er verbürgt nur Darlehen, die eine Bank nach dem Bankengesetz vom 8. November 1934[^320] oder eine andere geeignete Darlehensgeberin gewährt.
 
 <sup>3</sup> Die Bürgschaft kann das verbürgte Darlehen ganz oder teilweise absichern. Sie darf höchstens drei Millionen Franken betragen.
 
@@ -1802,7 +1812,7 @@ Das Gesuch um Zusicherung der Bürgschaft muss enthalten:
 
 <sup>3</sup> Das BAFU kann weitere Angaben verlangen, soweit es diese für die Beurteilung des Gesuchs benötigt.
 
-<sup>4</sup> Es kann in begründeten Fällen für die Zusicherung der Bürgschaft Sicherheiten einfordern.[^315]
+<sup>4</sup> Es kann in begründeten Fällen für die Zusicherung der Bürgschaft Sicherheiten einfordern.[^321]
 
 ###### Art. 116 Meldepflicht und Berichterstattung
 
@@ -1815,15 +1825,15 @@ Eine Darlehensnehmerin, die über ein verbürgtes Darlehen verfügt, informiert 
 
 <sup>2</sup>
 
-Sie erstattet dem BAFU vierteljährlich Bericht über:[^316]
+Sie erstattet dem BAFU vierteljährlich Bericht über:[^322]
 
 - a. den Stand des verbürgten Darlehens;
-- b.[^317] den Geschäftsgang und dessen voraussichtliche Entwicklung; und
-- c.[^318] die Liquidität und die Finanzstruktur.
+- b.[^323] den Geschäftsgang und dessen voraussichtliche Entwicklung; und
+- c.[^324] die Liquidität und die Finanzstruktur.
 
-<sup>3</sup> Sie lässt dem BAFU jährlich den Geschäftsbericht sowie die Bilanz und Erfolgsrechnung zukommen. Diese sind spätestens drei Monate nach deren Abschluss einzureichen.[^319]
+<sup>3</sup> Sie lässt dem BAFU jährlich den Geschäftsbericht sowie die Bilanz und Erfolgsrechnung zukommen. Diese sind spätestens drei Monate nach deren Abschluss einzureichen.[^325]
 
-###### Art. 117[^320] Vollzug
+###### Art. 117[^326] Vollzug
 
 <sup>1</sup> Das UVEK setzt zur Verwaltung des Technologiefonds einen Steuerungsausschuss und mittels verwaltungsrechtlichem Vertrag ein Bürgschaftskomitee und eine Geschäftsstelle ein. Es legt die Grundsätze über die Bürgschaftsvergabe und über die Organisation fest.
 
@@ -1833,7 +1843,7 @@ Sie erstattet dem BAFU vierteljährlich Bericht über:[^316]
 
 <sup>4</sup> Die Geschäftsstelle führt den Technologiefonds operativ. Ihr obliegt insbesondere die Prüfung der Bürgschaftsgesuche, die Verwaltung der Bürgschaften und die Abwicklung von Bürgschaftsfällen sowie die Kontrolle der Berichterstattung nach Artikel 116. Sie erstattet dem Steuerungsausschuss Bericht über die Tätigkeiten und die finanzielle Situation des Technologiefonds.
 
-<sup>5</sup> Die Geschäftsstelle erhebt von den Bürgschaftsnehmerinnen und -nehmern Gebühren für die Prüfung der Bürgschaftsgesuche sowie für die Kontrolle der Bürgschaftsnehmerinnen und -nehmer während der Laufzeit der Bürgschaft. Die Gebühr für die Prüfung des Bürgschaftsgesuchs wird pauschal bemessen und richtet sich nach Ziffer 9 des Anhangs der Gebührenverordnung BAFU vom 3. Juni 2005[^321] (GebV-BAFU). Die jährliche Bürgschaftsgebühr wird nach Aufwand bemessen (Art. 4 GebV-BAFU); sie beträgt pro Jahr höchstens 0,9 Prozent der Bürgschaftssumme.[^322]
+<sup>5</sup> Die Geschäftsstelle erhebt von den Bürgschaftsnehmerinnen und -nehmern Gebühren für die Prüfung der Bürgschaftsgesuche sowie für die Kontrolle der Bürgschaftsnehmerinnen und -nehmer während der Laufzeit der Bürgschaft. Die Gebühr für die Prüfung des Bürgschaftsgesuchs wird pauschal bemessen und richtet sich nach Ziffer 9 des Anhangs der Gebührenverordnung BAFU vom 3. Juni 2005[^327] (GebV-BAFU). Die jährliche Bürgschaftsgebühr wird nach Aufwand bemessen (Art. 4 GebV-BAFU); sie beträgt pro Jahr höchstens 0,9 Prozent der Bürgschaftssumme.[^328]
 
 ###### Art. 118 Finanzierung
 
@@ -1847,20 +1857,20 @@ Sie erstattet dem BAFU vierteljährlich Bericht über:[^316]
 
 ###### Art. 119 Ertragsanteil der Bevölkerung
 
-<sup>1</sup> Der Anteil der Bevölkerung am Abgabeertrag (Ertragsanteil der Bevölkerung) umfasst den Anteil der Bevölkerung am geschätzten Jahresertrag des Erhebungsjahres und die Differenz zum zwei Jahre zuvor geschätzten Anteil sowie den Anteil der Bevölkerung an den zwei Jahren zuvor nicht ausgeschöpften Mittel nach Artikel 34 Absatz 4 des CO<sub>2</sub>-Gesetzes.[^323]
+<sup>1</sup> Der Anteil der Bevölkerung am Abgabeertrag (Ertragsanteil der Bevölkerung) umfasst den Anteil der Bevölkerung am geschätzten Jahresertrag des Erhebungsjahres und die Differenz zum zwei Jahre zuvor geschätzten Anteil sowie den Anteil der Bevölkerung an den zwei Jahren zuvor nicht ausgeschöpften Mittel nach Artikel 34 Absatz 4 des CO<sub>2</sub>-Gesetzes.[^329]
 
 <sup>2</sup> Der geschätzte Jahresertrag entspricht den voraussichtlichen Einnahmen zuzüglich positiver und abzüglich negativer Zinsen per 31. Dezember.
 
 ###### Art. 120 Verteilung
 
-<sup>1</sup> Der Ertragsanteil der Bevölkerung wird im Auftrag und unter Aufsicht des BAFU von den Versicherern jeweils im Erhebungsjahr verteilt. Die Differenz zwischen dem geschätzten und dem tatsächlichen Jahresertrag sowie der Anteil der Bevölkerung an den nicht ausgeschöpften Mittel nach Artikel 34 Absatz 4 des CO<sub>2</sub>-Gesetzes werden jeweils bei der Ertragsverteilung im übernächsten Jahr ausgeglichen.[^324]
+<sup>1</sup> Der Ertragsanteil der Bevölkerung wird im Auftrag und unter Aufsicht des BAFU von den Versicherern jeweils im Erhebungsjahr verteilt. Die Differenz zwischen dem geschätzten und dem tatsächlichen Jahresertrag sowie der Anteil der Bevölkerung an den nicht ausgeschöpften Mittel nach Artikel 34 Absatz 4 des CO<sub>2</sub>-Gesetzes werden jeweils bei der Ertragsverteilung im übernächsten Jahr ausgeglichen.[^330]
 
 <sup>2</sup>
 
 Als Versicherer gelten:
 
-- a. die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^325] über die Krankenversicherung (KVG);
-- b. die Militärversicherung nach dem Bundesgesetz vom 19. Juni 1992[^326] über die Militärversicherung (MVG).
+- a. die Versicherer der obligatorischen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^331] über die Krankenversicherung (KVG);
+- b. die Militärversicherung nach dem Bundesgesetz vom 19. Juni 1992[^332] über die Militärversicherung (MVG).
 
 <sup>3</sup>
 
@@ -1890,31 +1900,31 @@ Jeder Versicherer meldet dem Bundesamt für Gesundheit bis zum 20. März des Erh
 - a. die Anzahl der bei ihm versicherten Personen, die per 1. Januar des Erhebungsjahres die Voraussetzungen nach Artikel 120 Absatz 3 erfüllen;
 - b. die Summe der im Vorjahr tatsächlich verteilten Beträge.
 
-<sup>2</sup> Die Versicherer informieren die versicherten Personen anlässlich der Mitteilung der neuen Prämie für das Erhebungsjahr über die Höhe des zu verteilenden Betrags. Zusätzlich müssen sie den versicherten Personen ein vom BAFU verfasstes Merkblatt über den Ablauf der Rückverteilung zukommen lassen.[^327]
+<sup>2</sup> Die Versicherer informieren die versicherten Personen anlässlich der Mitteilung der neuen Prämie für das Erhebungsjahr über die Höhe des zu verteilenden Betrags. Zusätzlich müssen sie den versicherten Personen ein vom BAFU verfasstes Merkblatt über den Ablauf der Rückverteilung zukommen lassen.[^333]
 
 ###### Art. 123 Entschädigung der Versicherer
 
-Für den Vollzugsaufwand nach dieser Verordnung sowie nach der Verordnung vom 12. November 1997[^328] über die Lenkungsabgabe auf flüchtigen organischen Verbindungen werden die Versicherer pro versicherte Person, die per 1. Januar des Erhebungsjahres die Voraussetzungen nach Artikel 120 Absatz 3 erfüllt, mit insgesamt 30 Rappen entschädigt.
+Für den Vollzugsaufwand nach dieser Verordnung sowie nach der Verordnung vom 12. November 1997[^334] über die Lenkungsabgabe auf flüchtigen organischen Verbindungen werden die Versicherer pro versicherte Person, die per 1. Januar des Erhebungsjahres die Voraussetzungen nach Artikel 120 Absatz 3 erfüllt, mit insgesamt 30 Rappen entschädigt.
 
 ## 4. Abschnitt: Verteilung an die Wirtschaft
 
 ###### Art. 124 Ertragsanteil der Wirtschaft
 
-<sup>1</sup> Der Anteil der Wirtschaft am Abgabeertrag (Ertragsanteil der Wirtschaft) umfasst den Anteil der Wirtschaft am geschätzten Jahresertrag des Erhebungsjahres und die Differenz zum zwei Jahre zuvor geschätzten Anteil sowie die nicht ausgeschöpften Mittel nach Artikel 34 Absatz 4 des CO<sub>2</sub>-Gesetzes abzüglich des Anteils der Bevölkerung an den zwei Jahren zuvor nicht ausgeschöpften Mittel nach Artikel 34 Absatz 4 des CO<sub>2</sub>-Gesetzes.[^329]
+<sup>1</sup> Der Anteil der Wirtschaft am Abgabeertrag (Ertragsanteil der Wirtschaft) umfasst den Anteil der Wirtschaft am geschätzten Jahresertrag des Erhebungsjahres und die Differenz zum zwei Jahre zuvor geschätzten Anteil sowie die nicht ausgeschöpften Mittel nach Artikel 34 Absatz 4 des CO<sub>2</sub>-Gesetzes abzüglich des Anteils der Bevölkerung an den zwei Jahren zuvor nicht ausgeschöpften Mittel nach Artikel 34 Absatz 4 des CO<sub>2</sub>-Gesetzes.[^335]
 
 <sup>2</sup> Der geschätzte Jahresertrag entspricht den voraussichtlichen Einnahmen zuzüglich positiver und abzüglich negativer Zinsen per 31. Dezember.
 
 ###### Art. 125 Verteilung
 
-<sup>1</sup> Der Ertragsanteil der Wirtschaft wird im Auftrag und unter Aufsicht des BAFU sowie nach den Weisungen des Bundesamtes für Sozialversicherungen den Arbeitgebern von den AHV-Ausgleichskassen (Ausgleichskassen) und mit Beteiligung der Zentralen Ausgleichsstelle verteilt. Die Differenz zwischen dem geschätzten und dem tatsächlichen Jahresertrag sowie der Anteil der Bevölkerung an den nicht ausgeschöpften Mitteln nach Artikel 34 Absatz 4 des CO<sub>2</sub>-Gesetzes werden jeweils bei der Ertragsverteilung im übernächsten Jahr ausgeglichen.[^330]
+<sup>1</sup> Der Ertragsanteil der Wirtschaft wird im Auftrag und unter Aufsicht des BAFU sowie nach den Weisungen des Bundesamtes für Sozialversicherungen den Arbeitgebern von den AHV-Ausgleichskassen (Ausgleichskassen) und mit Beteiligung der Zentralen Ausgleichsstelle verteilt. Die Differenz zwischen dem geschätzten und dem tatsächlichen Jahresertrag sowie der Anteil der Bevölkerung an den nicht ausgeschöpften Mitteln nach Artikel 34 Absatz 4 des CO<sub>2</sub>-Gesetzes werden jeweils bei der Ertragsverteilung im übernächsten Jahr ausgeglichen.[^336]
 
-<sup>2</sup> Die Ausgleichskassen verteilen den Ertragsanteil der Wirtschaft bis zum 30. September des Erhebungsjahres. In begründeten Fällen kann das BAFU diese Frist auf Gesuch hin angemessen erstrecken.[^331]
+<sup>2</sup> Die Ausgleichskassen verteilen den Ertragsanteil der Wirtschaft bis zum 30. September des Erhebungsjahres. In begründeten Fällen kann das BAFU diese Frist auf Gesuch hin angemessen erstrecken.[^337]
 
 <sup>3</sup> Sie verteilen den Ertragsanteil der Wirtschaft entsprechend dem zwei Jahre vor dem Erhebungsjahr abgerechneten massgebenden Lohn der Arbeitnehmerinnen und Arbeitnehmer. Nachträglich korrigierte Lohnsummen aus Arbeitgeberkontrollen werden nicht berücksichtigt.
 
-<sup>4</sup> Die Ausgleichskassen verteilen den Ertragsanteil der Wirtschaft, indem sie ihn mit den im Erhebungsjahr fälligen Beitragsabrechnungen der Arbeitgeber verrechnen oder ihn an die Arbeitgeber auszahlen. Beträge, die nicht verrechnet werden können, werden ab einer Höhe von 50 Franken ausbezahlt. Bei Mutationen werden Beträge ab einer Höhe von 50 Franken verrechnet oder ausbezahlt.[^332]
+<sup>4</sup> Die Ausgleichskassen verteilen den Ertragsanteil der Wirtschaft, indem sie ihn mit den im Erhebungsjahr fälligen Beitragsabrechnungen der Arbeitgeber verrechnen oder ihn an die Arbeitgeber auszahlen. Beträge, die nicht verrechnet werden können, werden ab einer Höhe von 50 Franken ausbezahlt. Bei Mutationen werden Beträge ab einer Höhe von 50 Franken verrechnet oder ausbezahlt.[^338]
 
-<sup>5</sup> Die Revisionsstellen der Ausgleichskassen prüfen im Rahmen der Abschlussrevision die Verteilung des Ertragsanteils der Wirtschaft und erstatten dem BAFU nach den Weisungen des Bundesamts für Sozialversicherungen Bericht.[^333]
+<sup>5</sup> Die Revisionsstellen der Ausgleichskassen prüfen im Rahmen der Abschlussrevision die Verteilung des Ertragsanteils der Wirtschaft und erstatten dem BAFU nach den Weisungen des Bundesamts für Sozialversicherungen Bericht.[^339]
 
 ###### Art. 126 Organisation
 
@@ -1932,7 +1942,7 @@ Für den Vollzugsaufwand nach dieser Verordnung sowie nach der Verordnung vom 12
 
 ###### Art. 128 Förderung der Aus- und Weiterbildung
 
-<sup>1</sup> Das BAFU fördert in Zusammenarbeit mit den Kantonen und Organisationen der Arbeitswelt nach Artikel 1 des Berufsbildungsgesetzes vom 13. Dezember 2002[^334] die Aus- und Weiterbildung von Personen, die Tätigkeiten im Zusammenhang mit der Verminderung der Treibhausgasemissionen oder der Bewältigung der Folgen der erhöhten Treibhausgaskonzentration in der Atmosphäre ausüben.
+<sup>1</sup> Das BAFU fördert in Zusammenarbeit mit den Kantonen und Organisationen der Arbeitswelt nach Artikel 1 des Berufsbildungsgesetzes vom 13. Dezember 2002[^340] die Aus- und Weiterbildung von Personen, die Tätigkeiten im Zusammenhang mit der Verminderung der Treibhausgasemissionen oder der Bewältigung der Folgen der erhöhten Treibhausgaskonzentration in der Atmosphäre ausüben.
 
 <sup>2</sup> Es gewährt im Rahmen der bewilligten Kredite Finanzhilfen an öffentliche und private Organisationen, die Aus- und Weiterbildungen im Bereich des Klimaschutzes und der Bewältigung der Folgen der erhöhten Treibhausgaskonzentration in der Atmosphäre anbieten.
 
@@ -1948,9 +1958,9 @@ Das BAFU informiert die Öffentlichkeit insbesondere über:
 
 ###### Art. 130 Vollzugsbehörden
 
-<sup>1</sup> Das BAFU vollzieht diese Verordnung. Vorbehalten bleiben die Absätze 2–7 sowie Anhang 14 Ziffer 2.1.[^335]
+<sup>1</sup> Das BAFU vollzieht diese Verordnung. Vorbehalten bleiben die Absätze 2–7 sowie Anhang 14 Ziffer 2.1.[^341]
 
-<sup>2</sup> Das BFE vollzieht die Bestimmungen über die Verminderung der CO<sub>2</sub>-Emissionen von Personenwagen, Lieferwagen und leichten Sattelschleppern. Es wird dabei vom ASTRA unterstützt.[^336]
+<sup>2</sup> Das BFE vollzieht die Bestimmungen über die Verminderung der CO<sub>2</sub>-Emissionen von Personenwagen, Lieferwagen und leichten Sattelschleppern. Es wird dabei vom ASTRA unterstützt.[^342]
 
 <sup>3</sup> Das BAZG vollzieht die Bestimmungen über die CO<sub>2</sub>-Abgabe.
 
@@ -1959,17 +1969,17 @@ Das BAFU informiert die Öffentlichkeit insbesondere über:
 Das BAFU vollzieht:
 
 - a. im Einvernehmen mit dem BFE: die Bestimmungen über die Bescheinigungen für Emissionsverminderungen und die Erhöhung der Senkenleistungen im Inland sowie über die Förderung von Technologien zur Verminderung der Treibhausgasemissionen;
-- b. im Einvernehmen mit dem BFE, dem Staatssekretariat für Wirtschaft und dem Eidgenössischen Departement für auswärtige Angelegenheiten: die Bestimmungen über die Bescheinigungen für Emissionsverminderungen und die Erhöhung der Senkenleistungen im Ausland.[^337]
+- b. im Einvernehmen mit dem BFE, dem Staatssekretariat für Wirtschaft und dem Eidgenössischen Departement für auswärtige Angelegenheiten: die Bestimmungen über die Bescheinigungen für Emissionsverminderungen und die Erhöhung der Senkenleistungen im Ausland.[^343]
 
-<sup>4bis</sup> Das BFE vollzieht die Bestimmungen über die Globalbeiträge zur langfristigen Verminderung der CO<sub>2</sub>-Emissionen bei Gebäuden und über die Beiträge für die direkte Nutzung der Geothermie.[^338]
+<sup>4bis</sup> Das BFE vollzieht die Bestimmungen über die Globalbeiträge zur langfristigen Verminderung der CO<sub>2</sub>-Emissionen bei Gebäuden und über die Beiträge für die direkte Nutzung der Geothermie.[^344]
 
 <sup>5</sup> Das BAFU vollzieht nach Anhörung des BFE die Bestimmungen über die Förderung der Aus- und Weiterbildung.
 
 <sup>6</sup> Das BFE sowie vom BFE oder vom BAFU beauftragte private Organisationen unterstützen das BAFU beim Vollzug der Bestimmungen über die Verpflichtung zur Verminderung der Treibhausgasemissionen.
 
-<sup>7</sup> Das Bundesamt für Zivilluftfahrt (BAZL) unterstützt das BAFU beim Vollzug der Bestimmungen zum Emissionshandel für Betreiber von Luftfahrzeugen.[^339]
+<sup>7</sup> Das Bundesamt für Zivilluftfahrt (BAZL) unterstützt das BAFU beim Vollzug der Bestimmungen zum Emissionshandel für Betreiber von Luftfahrzeugen.[^345]
 
-###### Art. 130a[^340] Informations- und Dokumentationssysteme
+###### Art. 130a[^346] Informations- und Dokumentationssysteme
 
 - [tab] <sup>1</sup> Die folgenden Verfahren werden elektronisch über die Informations-und Dokumentationssysteme des BAFU durchgeführt:
 - a. Verfahren über die Ausstellung von Bescheinigungen für Emissionsverminderungen oder die Erhöhung der Senkenleistungen (Art. 5–11);
@@ -1987,19 +1997,19 @@ Das BAFU vollzieht:
 Es berechnet gestützt auf das Treibhausgasinventar, ob das Reduktionsziel nach Artikel 3 CO<sub>2</sub>-Gesetz erreicht wurde. Dabei werden die von Betreibern von Anlagen im EHS abgegebenen Emissionsrechte aus der Europäischen Union berücksichtigt, wenn:
 
 - a. die im Schweizer EHS erfassten Emissionen dieser Anlagen höher sind als die Gesamtmenge an Schweizer Emissionsrechten für Anlagen im Schweizer EHS; und
-- b. die Gesamtemissionen der Schweiz das Reduktionsziel gemäss Artikel 3 Absatz 1 CO<sub>2</sub>-Gesetz übertreffen.[^341]
+- b. die Gesamtemissionen der Schweiz das Reduktionsziel gemäss Artikel 3 Absatz 1 CO<sub>2</sub>-Gesetz übertreffen.[^347]
 
-<sup>3</sup> Diese Emissionsrechte werden im Umfang der gemäss Absatz 2 zusätzlich verursachten Emissionen nach Abzug der abgegebenen Emissionsminderungszertifikate dem Inlandziel angerechnet. Das BAFU weist dies in der Berichterstattung zur Zielerreichung aus.[^342]
+<sup>3</sup> Diese Emissionsrechte werden im Umfang der gemäss Absatz 2 zusätzlich verursachten Emissionen nach Abzug der abgegebenen Emissionsminderungszertifikate dem Inlandziel angerechnet. Das BAFU weist dies in der Berichterstattung zur Zielerreichung aus.[^348]
 
-<sup>4</sup> Die Gesamtmenge an Schweizer Emissionsrechten berechnet sich als Summe der verfügbaren Menge an Emissionsrechten für Anlagen nach Artikel 18 Absatz 1 des CO<sub>2</sub>-Gesetzes und den übertragenen Emissionsrechten nach Artikel 48 Absatz 1 des CO<sub>2</sub>-Gesetzes abzüglich der gelöschten Emissionsrechte nach Artikel 19 Absatz 5 des CO<sub>2</sub>-Gesetzes.[^343]
+<sup>4</sup> Die Gesamtmenge an Schweizer Emissionsrechten berechnet sich als Summe der verfügbaren Menge an Emissionsrechten für Anlagen nach Artikel 18 Absatz 1 des CO<sub>2</sub>-Gesetzes und den übertragenen Emissionsrechten nach Artikel 48 Absatz 1 des CO<sub>2</sub>-Gesetzes abzüglich der gelöschten Emissionsrechte nach Artikel 19 Absatz 5 des CO<sub>2</sub>-Gesetzes.[^349]
 
-###### Art. 132[^344] Aufwandsentschädigung
+###### Art. 132[^350] Aufwandsentschädigung
 
-Die Entschädigung für den Vollzugsaufwand beträgt 1,45 Prozent der Einnahmen aus der CO<sub>2</sub>-Abgabe (Einnahmen). Das UVEK reduziert den Prozentsatz bei einer Erhöhung der Einnahmen im Einvernehmen mit dem Eidgenössischen Finanzdepartement angemessen.
+Die Entschädigung für den Vollzugsaufwand beträgt 1,85 Prozent der Einnahmen aus der CO<sub>2</sub>‑Abgabe (Einnahmen). Das UVEK reduziert den Prozentsatz bei einer Erhöhung der Einnahmen im Einvernehmen mit dem Eidgenössischen Finanzdepartement angemessen.
 
 ###### Art. 133 Kontrollen und Auskunftspflicht
 
-<sup>1</sup> Die Vollzugsbehörden können jederzeit unangemeldet Kontrollen durchführen, insbesondere bei EHS-Teilnehmern, Betreibern von Anlagen mit Verminderungsverpflichtung, Betreibern von WKK-Anlagen, abgabepflichtigen Unternehmen und Personen sowie bei Personen, die ein Gesuch um Rückerstattung der CO<sub>2</sub>-Abgabe stellen.[^345]
+<sup>1</sup> Die Vollzugsbehörden können jederzeit unangemeldet Kontrollen durchführen, insbesondere bei EHS-Teilnehmern, Betreibern von Anlagen mit Verminderungsverpflichtung, Betreibern von WKK-Anlagen, abgabepflichtigen Unternehmen und Personen sowie bei Personen, die ein Gesuch um Rückerstattung der CO<sub>2</sub>-Abgabe stellen.[^351]
 
 <sup>2</sup>
 
@@ -2014,31 +2024,31 @@ Den Vollzugsbehörden sind auf Verlangen:
 
 Die im Rahmen des Vollzugs dieser Verordnung erhobenen Daten stehen den betroffenen Vollzugsbehörden zur Verfügung, soweit sie diese für den Vollzug benötigen. Insbesondere übermittelt:
 
-- a.[^346] das ASTRA dem BFE die Daten, die für den Vollzug des 3. Kapitels dieser Verordnung erforderlich sind;
-- b.[^347]
+- a.[^352] das ASTRA dem BFE die Daten, die für den Vollzug des 3. Kapitels dieser Verordnung erforderlich sind;
+- b.[^353]
   das BAFU dem BFE die Daten, die erforderlich sind für die Prüfung der:
   - 1. Gesuche um Ausstellung von Bescheinigungen (Art. 7, 12 und 12*a*),
   - 2. Gesuche um Festlegung der Verminderungsverpflichtung, und
   - 3. Monitoringberichte (Art. 9, 52, 72 und 91);
-- c.[^348]
+- c.[^354]
   das BAZG dem BAFU die Daten, die erforderlich sind für die Prüfung der:
   - 1. Erfüllung der Kompensationspflicht bei Treibstoffen,
   - 2. Monitoringberichte (Art. 9, 52, 72 und 91), und
   - 3. Gesuche um Ausstellung von Bescheinigungen (Art. 7, 12 und 12*a*);
-- d.[^349] das BAFU dem BAZG die Daten, die für die Rückerstattung der CO<sub>2</sub>-Abgabe erforderlich sind;
-- e.[^350]
+- d.[^355] das BAFU dem BAZG die Daten, die für die Rückerstattung der CO<sub>2</sub>-Abgabe erforderlich sind;
+- e.[^356]
   das BAZL dem BAFU die Daten, die erforderlich sind für die Prüfung der:
   - 1. Teilnahmepflicht (Art. 46*d*),
   - 2. Monitoringkonzepte (Art. 51), und
   - 3. Monitoringberichte (Art. 52).
 
-<sup>2</sup> Die Oberzolldirektion und die Schweizerische Pflichtlagerorganisation für flüssige Treib- und Brennstoffe (Carbura) können Daten für den Vollzug der Bestimmungen über die Kompensation der CO<sub>2</sub>-Emissionen von Treibstoffen austauschen.[^351]
+<sup>2</sup> Die Oberzolldirektion und die Schweizerische Pflichtlagerorganisation für flüssige Treib- und Brennstoffe (Carbura) können Daten für den Vollzug der Bestimmungen über die Kompensation der CO<sub>2</sub>-Emissionen von Treibstoffen austauschen.[^357]
 
-<sup>3</sup> Das BAFU bietet in Übereinstimmung mit dem Archivierungsgesetz vom 26. Juni 1998[^352] die Personendaten, die es nicht mehr ständig benötigt, dem Bundesarchiv zur Aufbewahrung an. Vom Bundesarchiv als nicht archivwürdig beurteilte Daten werden vernichtet.[^353]
+<sup>3</sup> Das BAFU bietet in Übereinstimmung mit dem Archivierungsgesetz vom 26. Juni 1998[^358] die Personendaten, die es nicht mehr ständig benötigt, dem Bundesarchiv zur Aufbewahrung an. Vom Bundesarchiv als nicht archivwürdig beurteilte Daten werden vernichtet.[^359]
 
-###### Art. 134a[^354] Koordination mit der Europäischen Union
+###### Art. 134a[^360] Koordination mit der Europäischen Union
 
-Das BAFU unterstützt die Europäische Kommission im Rahmen von Artikel 11 des EHS-Abkommens[^355]. Es übermittelt ihr insbesondere die dafür notwendigen Informationen.
+Das BAFU unterstützt die Europäische Kommission im Rahmen von Artikel 11 des EHS-Abkommens[^361]. Es übermittelt ihr insbesondere die dafür notwendigen Informationen.
 
 ###### Art. 135 Anpassung der Anhänge
 
@@ -2046,20 +2056,20 @@ Das UVEK passt an:
 
 - a. Anhang 2: nach Massgabe der Kriterien nach Artikel 6 Absatz 2 des CO<sub>2</sub>‑Gesetzes;
 - b. Anhang 3: an die technische und wirtschaftliche Entwicklung;
-- b<sup>bis</sup>.[^356] Anhang 3*a*: an die technische und wirtschaftliche Entwicklung;
-- b<sup>ter</sup>.[^357] Anhang 3*b*: an die technische und wirtschaftliche Entwicklung;
-- c.[^358] Anhang 4*a* Ziffer 2: zur jährlichen Festlegung des durchschnittlichen Leergewichts der jeweils im Kalenderjahr zuvor erstmals in Verkehr gesetzten Personenwagen, Lieferwagen und leichten Sattelschlepper;
-- c<sup>bis</sup>.[^359] Anhang 5: zur jährlichen Festlegung der Beträge nach Artikel 13 Absatz 1 des CO<sub>2</sub>-Gesetzes;
-- c<sup>ter</sup>.[^360] Anhang 6: wenn die Anlagenkategorien aufgrund vergleichbarer internationaler Regelungen ändern;
+- b<sup>bis</sup>.[^362] Anhang 3*a*: an die technische und wirtschaftliche Entwicklung;
+- b<sup>ter</sup>.[^363] Anhang 3*b*: an die technische und wirtschaftliche Entwicklung;
+- c.[^364] Anhang 4*a* Ziffer 2: zur jährlichen Festlegung des durchschnittlichen Leergewichts der jeweils im Kalenderjahr zuvor erstmals in Verkehr gesetzten Personenwagen, Lieferwagen und leichten Sattelschlepper;
+- c<sup>bis</sup>.[^365] Anhang 5: zur jährlichen Festlegung der Beträge nach Artikel 13 Absatz 1 des CO<sub>2</sub>-Gesetzes;
+- c<sup>ter</sup>.[^366] Anhang 6: wenn die Anlagenkategorien aufgrund vergleichbarer internationaler Regelungen ändern;
 - d. Anhang 7: wenn weitere Wirtschaftszweige ähnlichen Rahmenbedingungen unterliegen;
-- [tab] d<sup>bis</sup>.[^361] Anhang 9 Ziffern 1 und 4: wenn die Durchführungsverordnung (EU) 2021/447[^362] geändert oder ersetzt wird;
-- d<sup>ter</sup>.[^363] Anhang 9 Ziffer 3: wenn der Delegierte Beschluss 2019/708/EU[^364] geändert oder ersetzt wird;
+- [tab] d<sup>bis</sup>.[^367] Anhang 9 Ziffern 1 und 4: wenn die Durchführungsverordnung (EU) 2021/447[^368] geändert oder ersetzt wird;
+- d<sup>ter</sup>.[^369] Anhang 9 Ziffer 3: wenn der Delegierte Beschluss 2019/708/EU[^370] geändert oder ersetzt wird;
 - e. Anhang 11: entsprechend der Erhöhung des Abgabesatzes (Art. 94 Abs. 1);
-- f.[^365] Anhang 14: wenn die Verordnung (EG) Nr. 748/2009[^366] ändert.
+- f.[^371] Anhang 14: wenn die Verordnung (EG) Nr. 748/2009[^372] ändert.
 
-###### Art. 135a[^367] Genehmigung von Beschlüssen untergeordneter Tragweite
+###### Art. 135a[^373] Genehmigung von Beschlüssen untergeordneter Tragweite
 
-Das UVEK kann technische sowie administrative Beschlüsse untergeordneter Tragweite des Gemischten Ausschusses des EHS-Abkommens[^368] genehmigen.
+Das UVEK kann technische sowie administrative Beschlüsse untergeordneter Tragweite des Gemischten Ausschusses des EHS-Abkommens[^374] genehmigen.
 
 # 12. Kapitel: Schlussbestimmungen
 
@@ -2069,19 +2079,19 @@ Das UVEK kann technische sowie administrative Beschlüsse untergeordneter Tragwe
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. CO<sub>2</sub>-Anrechnungsverordnung vom 22. Juni 2005[^369];
-- 2. CO<sub>2</sub>-Verordnung vom 8. Juni 2007[^370];
-- 3. Verordnung des UVEK vom 27. September 2007[^371] über das nationale Emissionshandelsregister;
-- 4. CO<sub>2</sub>-Kompensationsverordnung vom 24. November 2010[^372];
-- 5. Verordnung vom 16. Dezember 2011[^373] über die Verminderung der CO<sub>2</sub>‑Emissionen von Personenwagen.
+- 1. CO<sub>2</sub>-Anrechnungsverordnung vom 22. Juni 2005[^375];
+- 2. CO<sub>2</sub>-Verordnung vom 8. Juni 2007[^376];
+- 3. Verordnung des UVEK vom 27. September 2007[^377] über das nationale Emissionshandelsregister;
+- 4. CO<sub>2</sub>-Kompensationsverordnung vom 24. November 2010[^378];
+- 5. Verordnung vom 16. Dezember 2011[^379] über die Verminderung der CO<sub>2</sub>‑Emissionen von Personenwagen.
 
 ###### Art. 137 Änderung bisherigen Rechts
 
-…[^374]
+…[^380]
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
-###### Art. 138[^375] Umwandlung nicht verwendeter Emissionsrechte
+###### Art. 138[^381] Umwandlung nicht verwendeter Emissionsrechte
 
 <sup>1</sup>
 
@@ -2093,19 +2103,19 @@ Emissionsrechte, die in den Jahren 2008–2012 nicht verwendet wurden, werden am
 
 <sup>2</sup> Betreiber von Anlagen mit Verminderungsverpflichtung können jederzeit beantragen, dass ihre Gutschriften nach Absatz 1 Buchstabe b in Bescheinigungen umgewandelt werden.
 
-###### Art. 139 Übertragung nicht verwendeter Emissionsminderungszertifikate aus dem Zeitraum 2008–2012[^376]
+###### Art. 139 Übertragung nicht verwendeter Emissionsminderungszertifikate aus dem Zeitraum 2008–2012[^382]
 
-<sup>1</sup> Betreiber von Anlagen im EHS oder Betreiber von Anlagen mit Verminderungsverpflichtung können beim BAFU beantragen, dass höchstens so viele nicht verwendete Emissionsminderungszertifikate aus dem Zeitraum 2008–2012 in den Zeitraum 2013–2020 übertragen werden, wie sie zur Erfüllung ihrer Pflichten nach dieser Verordnung voraussichtlich abgeben können.[^377]
+<sup>1</sup> Betreiber von Anlagen im EHS oder Betreiber von Anlagen mit Verminderungsverpflichtung können beim BAFU beantragen, dass höchstens so viele nicht verwendete Emissionsminderungszertifikate aus dem Zeitraum 2008–2012 in den Zeitraum 2013–2020 übertragen werden, wie sie zur Erfüllung ihrer Pflichten nach dieser Verordnung voraussichtlich abgeben können.[^383]
 
 <sup>2</sup> Es können nur Emissionsminderungszertifikate übertragen werden, die den Anforderungen nach Artikel 4 entsprechen.
 
 <sup>3</sup> Das BAFU legt die gestützt auf die völkerrechtlichen Verpflichtungen der Schweiz übertragbare Gesamtmenge fest.
 
-<sup>4</sup> Die Übertragung wird vorrangig den Betreibern von Anlagen im EHS und den Betreibern mit Verminderungsverpflichtung bewilligt.[^378]
+<sup>4</sup> Die Übertragung wird vorrangig den Betreibern von Anlagen im EHS und den Betreibern mit Verminderungsverpflichtung bewilligt.[^384]
 
-<sup>5</sup> Nicht übertragene Emissionsminderungszertifikate können bis zum 30. April 2015 zur Erfüllung von Pflichten nach dieser Verordnung abgegeben werden, sofern sie den Anforderungen nach Artikel 4 entsprechen.[^379]
+<sup>5</sup> Nicht übertragene Emissionsminderungszertifikate können bis zum 30. April 2015 zur Erfüllung von Pflichten nach dieser Verordnung abgegeben werden, sofern sie den Anforderungen nach Artikel 4 entsprechen.[^385]
 
-<sup>6</sup> Nicht übertragene Emissionsminderungszertifikate werden nach dem 30. April 2015 vom BAFU gelöscht.[^380]
+<sup>6</sup> Nicht übertragene Emissionsminderungszertifikate werden nach dem 30. April 2015 vom BAFU gelöscht.[^386]
 
 ###### Art. 140 Bescheinigungen für Projekte zur Emissionsverminderung im Inland
 
@@ -2129,11 +2139,11 @@ Personenwagen mit CO<sub>2</sub>-Emissionen von weniger als 50 g CO<sub>2</sub>/
 
 <sup>3</sup> EHS-Betreiber von Anlagen, die ab 2013 von der Pflicht zur Teilnahme am EHS ausgenommen werden möchten, reichen das Gesuch bis zum 1. Juni 2013 ein.
 
-###### Art. 142a[^381] Frist zur Meldung eines Sitzes oder Wohnsitzes für Personenkonten
+###### Art. 142a[^387] Frist zur Meldung eines Sitzes oder Wohnsitzes für Personenkonten
 
 Kontoinhaber von Personenkonten mit Sitz oder Wohnsitz ausserhalb der Schweiz oder des EWR müssen innerhalb von 12 Monaten ab Inkrafttreten der Änderung vom 13. November 2019 einen Sitz oder Wohnsitz innerhalb der Schweiz oder dem EWR bezeichnen. Nach Ablauf der Frist kann das BAFU die betroffenen Konten nach Artikel 64 schliessen.
 
-###### Art. 143[^382]
+###### Art. 143[^388]
 
 ###### Art. 144 Verpflichtung zur Verminderung der Treibhausgasemissionen
 
@@ -2141,7 +2151,7 @@ Kontoinhaber von Personenkonten mit Sitz oder Wohnsitz ausserhalb der Schweiz od
 
 <sup>2</sup> Für die Beurteilung der Erfüllung oder Nichterfüllung der Verpflichtungen und die Sanktionierung einer allfälligen Nichterfüllung im Zeitraum 2008–2012 gilt das bisherige Recht.
 
-###### Art. 145[^383]
+###### Art. 145[^389]
 
 ###### Art. 146 Rückerstattung der CO<sub>2</sub>-Abgabe
 
@@ -2154,7 +2164,7 @@ Das BAZG kann die CO<sub>2</sub>-Abgabe auf Gesuch vorläufig rückerstatten, we
 
 <sup>2</sup> Erfüllt der Betreiber von Anlagen die Voraussetzungen für die Teilnahme am EHS nicht oder wird das Gesuch um Festlegung einer Verminderungsverpflichtung abgelehnt, so muss er die vorläufig rückerstatteten Beträge einschliesslich Zinsen nachzahlen.
 
-## 2a. Abschnitt:[^384] Übergangsbestimmungen zur Änderung vom 8. Oktober 2014
+## 2a. Abschnitt:[^390] Übergangsbestimmungen zur Änderung vom 8. Oktober 2014
 
 ###### Art. 146a Bescheinigungen für Emissionsverminderungen im Inland
 
@@ -2166,14 +2176,14 @@ Das BAFU überträgt Bescheinigungen für Emissionsverminderungen im Inland, die
 
 Emissionsminderungszertifikate nach Artikel 60 Absatz 3, die vor dem Inkrafttreten der Änderung vom 8. Oktober 2014 im Emissionshandelsregister eingetragen worden sind, müssen spätestens bis zum 30. April 2015:
 
-- a. in ein Emissionshandelsregister einer anderen Vertragspartei nach Anhang B des Kyoto-Protokolls[^385] transferiert werden; oder
+- a. in ein Emissionshandelsregister einer anderen Vertragspartei nach Anhang B des Kyoto-Protokolls[^391] transferiert werden; oder
 - b. nach den Regeln des Kyoto-Protokolls freiwillig gelöscht werden.
 
 <sup>2</sup> Emissionsminderungszertifikate nach Artikel 60 Absatz 3, die vor dem 30. April 2015 ablaufen, können durch die entsprechende Anzahl von nach Artikel 4 anrechenbaren Emissionsminderungszertifikaten nach den Regeln des Kyoto-Protokolls ersetzt werden.
 
 <sup>3</sup> Abgelaufene Emissionsminderungszertifikate werden gelöscht.
 
-## 2b. Abschnitt:[^386] Übergangsbestimmungen[^387]
+## 2b. Abschnitt:[^392] Übergangsbestimmungen[^393]
 
 ###### Art. 146c
 
@@ -2181,15 +2191,15 @@ Emissionsminderungszertifikate nach Artikel 60 Absatz 3, die vor dem Inkrafttret
 
 <sup>2</sup> Nicht verwendete Mittel von Programmvereinbarungen, die vor Inkrafttreten der Änderung vom 22. Juni 2016 abgeschlossen wurden, erstattet der Kanton dem Bund bis spätestens drei Jahre nach Ablauf der Programmvereinbarung zurück.
 
-###### Art. 146d[^388]
+###### Art. 146d[^394]
 
 Die Bestimmungen des 3. Kapitels, soweit sie Lieferwagen und leichte Sattelschlepper betreffen, sind ab dem Referenzjahr 2020 anwendbar.
 
-###### Art. 146e[^389]
+###### Art. 146e[^395]
 
 Bei der erstmaligen Anwendung von Artikel 37 umfasst die Schlussabrechnung auch die Mittel aus bis zum Inkrafttreten dieser Verordnung erhobenen Sanktionen nach Artikel 13 des CO<sub>2</sub>-Gesetzes.
 
-## 2c. Abschnitt:[^390] Übergangsbestimmungen zur Änderung vom 25. November 2020
+## 2c. Abschnitt:[^396] Übergangsbestimmungen zur Änderung vom 25. November 2020
 
 ###### Art. 146f Gutschriften
 
@@ -2243,19 +2253,19 @@ Vorläufig rückerstattete Beträge, einschliesslich Zinsen, müssen zurückzahl
 
 <sup>2</sup> Das BAFU passt das Emissionsziel nach Artikel 67 sowie das Massnahmenziel nach Artikel 68 für das Jahr 2020 bei einer Unterschreitung des Reduktionspfades nur infolge eines Wärme- oder Kältebezugs von einem Dritten oder durch die Schliessung einer Anlage an.
 
-## 2d. Abschnitt:[^391] Übergangsbestimmungen zur Änderung vom 24. November 2021
+## 2d. Abschnitt:[^397] Übergangsbestimmungen zur Änderung vom 24. November 2021
 
 ###### Art. 146k
 
 Das BAFU kann die Frist nach Artikel 55 Absatz 3 für die Abgabe von Emissionsrechten des Jahres 2021 auf einen Termin nach dem 30. April 2022 verschieben, wenn sich die Berechnung der Menge der Emissionsrechte, die kostenlos zugeteilt werden, verzögert.
 
-## 2e. Abschnitt:[^392] Übergangsbestimmungen zur Änderung vom 4. Mai 2022
+## 2e. Abschnitt:[^398] Übergangsbestimmungen zur Änderung vom 4. Mai 2022
 
 ###### Art. 146l Anrechnung von Emissionsverminderungen für Projekte im Ausland bis 2021
 
 Emissionsverminderungen im Ausland sind bis im Jahr 2021 anrechenbar, wenn:
 
-- a. sie mit einem Emissionsminderungszertifikat nach dem Rahmenübereinkommen vom 9. Mai 1992[^393] der Vereinten Nationen über Klimaänderungen bescheinigt sind; und
+- a. sie mit einem Emissionsminderungszertifikat nach dem Rahmenübereinkommen vom 9. Mai 1992[^399] der Vereinten Nationen über Klimaänderungen bescheinigt sind; und
 - b. ihre Anrechnung nicht nach Anhang 2 ausgeschlossen ist.
 
 ###### Art. 146m Beginn der Umsetzung für Projekte und Programme im Ausland oder zur Erhöhung der Senkenleistung im Inland
@@ -2300,17 +2310,17 @@ Betreiber von Anlagen, die nach Artikel 31 Absatz 1<sup>ter</sup> des CO<sub>2</
 
 <sup>2</sup> Das BAFU passt das Emissionsziel nach Artikel 67 sowie das Massnahmenziel nach Artikel 68 für das Jahr 2021 bei einer Unterschreitung des Reduktionspfades nur infolge eines Wärme- oder Kältebezugs von einem Dritten oder durch die Schliessung einer Anlage an.
 
-###### Art. 146s[^394]
+###### Art. 146s[^400]
 
 ###### Art. 146t Anrechnung von Emissionsrechten
 
 Ein Betreiber von Anlagen, der sein Emissions- oder Massnahmenziel nicht erreicht hat und dem keine Bescheinigungen nach Artikel 12 ausgestellt wurden, kann sich für die Jahre 2022–2024 Emissionsrechte im Umfang von 4,5 Prozent der Treibhausgasemissionen der Jahre 2022–2024 an die Erfüllung der Verminderungsverpflichtung anrechnen lassen.
 
-###### Art. 146u[^395] Anpassung des Emissions- und des Massnahmenziels in den Jahren 2022 bis 2024
+###### Art. 146u[^401] Anpassung des Emissions- und des Massnahmenziels in den Jahren 2022 bis 2024
 
 Das BAFU passt das Emissionsziel nach Artikel 67 sowie das Massnahmenziel nach Artikel 68 für die Jahre 2022 bis 2024 bei einer Unterschreitung des Reduktionspfades nur infolge eines Wärme- oder Kältebezugs von einem Dritten oder infolge der Schliessung einer Anlage an.
 
-###### Art. 146v[^396] Nichtberücksichtigung von CO<sub>2</sub>-Emissionen bei Wechsel des Energieträgers
+###### Art. 146v[^402] Nichtberücksichtigung von CO<sub>2</sub>-Emissionen bei Wechsel des Energieträgers
 
 <sup>1</sup> CO<sub>2</sub>-Emissionen, die ein vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung und des UVEK empfohlener oder vom Bundesrat verordneter Wechsel des Energieträgers verursacht, werden in den Jahren 2022 bis 2024 auf Gesuch hin bei der Beurteilung der Erfüllung oder Nichterfüllung der Verminderungsverpflichtung nicht berücksichtigt.
 
@@ -2325,11 +2335,11 @@ Das Gesuch um Nichtberücksichtigung der CO<sub>2</sub>-Emissionen gemäss Absat
 
 <sup>3</sup> Das BAFU kann die mit dem Wechsel des Energieträgers verbundene Menge an CO<sub>2</sub>-Emissionen publizieren.
 
-## 2f. Abschnitt:[^397] Übergangsbestimmungen zur Änderung vom 25. Januar 2023
+## 2f. Abschnitt:[^403] Übergangsbestimmungen zur Änderung vom 25. Januar 2023
 
 ###### Art. 146w
 
-Emissionen, die durch die Stromproduktion infolge eines Reserveabrufs nach der Winterreserveverordnung vom 25. Januar 2023[^398] verursacht werden, werden bis 2024 bei der Beurteilung der Erfüllung oder Nichterfüllung der Verminderungsverpflichtung nicht berücksichtigt.
+Emissionen, die durch die Stromproduktion infolge eines Reserveabrufs nach der Winterreserveverordnung vom 25. Januar 2023[^404] verursacht werden, werden bis 2024 bei der Beurteilung der Erfüllung oder Nichterfüllung der Verminderungsverpflichtung nicht berücksichtigt.
 
 ## 3. Abschnitt: Inkrafttreten
 
@@ -2403,7 +2413,7 @@ Anhang 2
 
 3. Ziffer 1 Buchstabe a gilt nicht für:
 
-- a. Emissionsminderungszertifikate aus Projekten nach Artikel 12 des Kyoto-Protokolls vom 11. Dezember 1997[^399], die vor dem 1. Januar 2013 registriert wurden;
+- a. Emissionsminderungszertifikate aus Projekten nach Artikel 12 des Kyoto-Protokolls vom 11. Dezember 1997[^405], die vor dem 1. Januar 2013 registriert wurden;
 - b. Emissionsminderungszertifikate aus Projekten nach Artikel 6 des Kyoto-Protokolls vom 11. Dezember 1997 über Emissionsverminderungen, die vor dem 1. Januar 2013 erzielt wurden.
 
 Anhang 2a
@@ -2412,8 +2422,9 @@ Anhang 2a
 
 # Emissionsverminderungen oder Erhöhung der Senkenleistungen im Ausland, für die keine Bescheinigungen ausgestellt werden
 
-- [tab] Für ein Projekt oder Programm im Ausland werden keine internationalen Bescheinigungen ausgestellt, wenn die Emissionsverminderungen oder die Erhöhungen der Senkenleistungen erzielt werden durch:
-- a. Investitionen in die Nutzung fossiler Brenn- oder Treibstoffe zur Energiegewinnung oder in die Extraktion fossiler Energieträger;
+1. Für ein Projekt oder Programm im Ausland werden keine internationalen Bescheinigungen ausgestellt, wenn die Emissionsverminderungen oder die Erhöhungen der Senkenleistungen erzielt werden durch:
+
+- a. Investitionen in die Nutzung fossiler Brenn- oder Treibstoffe zur Energiegewinnung oder in die Extraktion fossiler Energieträger; ausgenommen sind Investitionen, die zu einer Verbesserung der Energieeffizienz beitragen, ohne dass an der Anlage zur Nutzung fossiler Brennstoffe zur Energiegewinnung etwas geändert wird;
 - b. den Einsatz von Kernenergie;
 - c. den Einsatz von Wasserkraftanlagen mit einer installierten Produktionskapazität von mehr als 20 MW;
 - d. Projekte in industriellen Grossbetrieben, die nicht dem im globalen Markt verfügbaren Stand der Technik entsprechen;
@@ -2426,6 +2437,10 @@ Anhang 2a
 - k. Aktivitäten, die erhebliche negative soziale oder ökologische Auswirkungen haben;
 - l. Aktivitäten, die Anliegen der Aussen- oder Entwicklungspolitik der Schweiz widersprechen.
 
+2. Bei Aktivitäten im Abfallsektor mit einer verzögerten energetischen Nutzung des Abfalls werden 55 Prozent der Emissionsverminderungen erst bescheinigt, wenn die energetische Nutzung tatsächlich stattfindet.
+
+- [tab]
+
 Anhang 3
 
 (Art. 5 Abs. 1 Bst. a)
@@ -2436,221 +2451,216 @@ Für ein Projekt oder Programm im Inland werden keine nationalen Bescheinigungen
 
 - a. den Einsatz von Kernenergie;
 - b. Forschung und Entwicklung oder Information und Beratung;
-- c. den Einsatz biogener Brenn- und Treibstoffe, die den ökologischen und sozialen Anforderungen nach Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^400] und der dazugehörigen Ausführungsvorschriften nicht entsprechen;
+- c. den Einsatz biogener Brenn- und Treibstoffe, die den ökologischen und sozialen Anforderungen nach Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^406] und der dazugehörigen Ausführungsvorschriften nicht entsprechen;
 - d. den Ersatz fossiler Energieträger durch fossile Energieträger (z.B. in Heizkesseln, Fahrzeugen und Hybridfahrzeugen);
-- e. den Einsatz von Wasserstoff; ausgenommen ist die Verwendung von Biowasserstoff nach Artikel 19*a* Buchstabe f der Mineralölsteuerverordnung vom 20. November 1996[^401] in Brennstoffzellen;
+- e.
+  den Einsatz von Wasserstoff; ausgenommen ist die Verwendung von:
+  - 1. Wasserstoff aus Biomasse oder anderen erneuerbaren Energieträgern als biogener Treibstoff (Art. 19*a* Bst. f Mineralölsteuerverordnung vom 20. Nov. 1996[^407]), der die Anforderungen nach Artikel 12*b* des Mineralölsteuergesetzes vom 21. Juni 1996[^408] erfüllt, oder
+  - 2. Wasserstoff aus Biomasse oder anderen erneuerbaren Energieträgern, der die Anforderungen nach Artikel 12*b* des Mineralölsteuergesetzes erfüllt, aber nicht als Treibstoff verwendet wird;
 - f. Strom als Brennstoffersatz für Prozesswärme; ausgenommen ist die Verwendung in Wärmepumpen;
 - g. Nutzungsverzicht oder Unternutzung;
-- h. den Einsatz von Pflanzenkohle; ausgenommen ist der Einsatz von weniger als acht Tonnen pro Hektare pro Kreditierungsperiode, wenn die eingesetzte Pflanzenkohle den Anforderungen nach der Dünger-Verordnung vom 10. Januar 2001[^402] entspricht;
-- i. den Einsatz von Ad- und Absorptionstechniken zur Bereitstellung von Kälte oder Wärme; ausgenommen ist deren Einsatz bei der dezentralen Nutzung von ausreichend verfügbarer Abwärme nach Artikel 2 Buchstabe e der Energieförderungsverordnung vom 1. November 2017[^403].
+- h.
+  den Einsatz von Pflanzenkohle; ausgenommen ist die Verwendung als:
+  - 1. Dünger, wenn weniger als acht Tonnen pro Hektare pro Kreditierungsperiode ausgebracht werden und die eingesetzte Pflanzenkohle den Anforderungen nach der Dünger-Verordnung vom 10. Januar 2001[^409] entspricht, oder
+  - 2. Baumaterial;
+- i. den Einsatz von Ad- und Absorptionstechniken zur Bereitstellung von Kälte oder Wärme; ausgenommen ist deren Einsatz bei der dezentralen Nutzung von ausreichend verfügbarer Abwärme nach Artikel 2 Buchstabe e der Energieförderungsverordnung vom 1. November 2017[^410].
 - [tab]
 
 Anhang 3a
 
-(Art. 6 Abs. 2<sup>bis</sup>)
+(Art. 6 Abs. 3)
 
 # Anforderungen an die Berechnung der Emissionsverminderungen und das Monitoringkonzept für Projekte und Programme im Zusammenhang mit Wärmeverbünden
 
 ## 1 Geltungsbereich
 
-Die Anforderungen dieses Anhangs gelten für Projekte und Programme, wenn diese umfassen:
+Dieser Anhang gilt für Projekte und Programme, wenn diese umfassen:
 
-- a. den Bau eines neuen Wärmenetzes mit einer mehrheitlich CO<sub>2</sub>-neutraler Wärmequelle;
-- b. den Ersatz eines zentralen, fossil betriebenen Kessels in einem bestehenden Wärmenetz mit ausschliesslich fossilen Wärmequellen durch eine oder mehrere mehrheitlich CO<sub>2</sub>-neutrale Wärmequellen;
-- c. die Ergänzung eines zentralen, fossil betriebenen Kessels in einem bestehenden Wärmenetz mit ausschliesslich fossilen Wärmequellen durch eine oder mehrere mehrheitlich CO<sub>2</sub>-neutrale Wärmequellen;
-- d. den Bau eines neuen Wärmenetzes, welches auch den Ersatz eines zentralen, fossil betriebenen Kessels in einem bestehenden Wärmenetz mit ausschliesslich fossilen Wärmequellen durch eine oder mehrere mehrheitlich CO<sub>2</sub>-neutrale Wärmequellen vorsieht; oder
-- e. den Bau eines neuen Wärmenetzes, welches auch die Ergänzung eines zentralen, fossil betriebenen Kessels in einem bestehenden Wärmenetz mit ausschliesslich fossilen Wärmequellen durch eine oder mehrere mehrheitlich CO<sub>2</sub>-neutrale Wärmequellen vorsieht.
+- a. den Bau eines neuen Wärmeverbunds mit einer oder mehreren CO<sub>2</sub>-neutralen Wärmequellen;
+- b. die Erweiterung oder die Verdichtung eines bestehenden Wärmeverbunds mit mehrheitlich CO<sub>2</sub>-neutralen Wärmequellen;
+- c. den Ersatz oder die Ergänzung einer oder mehrerer zentraler fossiler Wärmequellen in einem bestehenden Wärmeverbund durch eine oder mehrere mehrheitlich CO<sub>2</sub>-neutrale Wärmequellen.
 
 ## 2 Begriffe
 
 Im Sinne dieses Anhangs bedeuten:
 
-- a. *Wärmeverbund:* Netz zur Verteilung von Wärme mit zentralen Quellen und dezentralen Bezügern (Wärmebezügern);
-- b. *Bestehende Bezüger:* Wärmebezüger, welche bereits vor Beginn der Umsetzung nach Artikel 5 Absatz 2 an einen bestehenden Wärmeverbund angeschlossen sind;
-- c. *Neubauten:* Gebäude, die zum Zeitpunkt des Anschlusses an den Wärmeverbund erstellt werden und keine bestehenden Bezüger sind.
+- a. *Wärmeverbund:* Netz zur Verteilung von Wärme mit zentralen Wärmequellen und dezentralen Bezügern;
+- b. *neue Bezüger:* Wärmebezüger, welche nach Beginn der Umsetzung des Projekts (Art. 5 Abs. 3) an einen neuen oder bestehenden Wärmeverbund angeschlossen werden;
+- c. *bestehende Bezüger:* Wärmebezüger, welche bereits vor Beginn der Umsetzung des Projekts an einen bestehenden Wärmeverbund angeschlossen sind;
+- d. *Neubauten:* Gebäude, die zum Zeitpunkt des Anschlusses an den Wärmeverbund erstellt werden und keine bestehenden Bezüger sind.
 
 ## 3 Anforderungen an die Berechnung der Emissionsverminderungen
 
 ### 3.1 Messtechnische Anforderungen
 
-Projekte und Programme müssen insbesondere alle folgenden messtechnischen Anforderungen erfüllen:
+Für die Berechnung der Emissionsverminderungen von Projekten und Programmen ist insbesondere zu messen:
 
-- a. Es sind der Verbrauch aller fossiler Energieträger der Heizzentrale und der Elektrizitätsverbrauch von Wärmepumpen der Heizzentrale zu messen.
-- b. Es sind die Wärmemengen bei allen Wärmebezügern zu messen, wobei Wärmemengen an Neubauten und an von der CO<sub>2</sub>-Abgabe befreite Betreiber von Anlagen nach Artikel 96 Absatz 2 separat ausgewiesen werden müssen.
+- a. der Verbrauch aller zentralen fossilen Wärmequellen;
+- b. der Elektrizitätsverbrauch der Wärmepumpen;
+- c.
+  die Wärmemengen bei allen Wärmebezügern, wobei die folgenden Wärmemengen separat ausgeweisen werden müssen:
+  - – Wärmemengen, die an Neubauten verteilt werden,
+  - – Wärmemengen, die an von der CO<sub>2</sub>-Abgabe befreite Betreiber von Anlagen nach Artikel 96 Absatz 2 verteilt werden.
 
 ### 3.2 Systemgrenzen
 
-Die Systemgrenzen des Projektes oder Programmes müssen die Heizzentrale, das Wärmenetz und alle Bezüger, eingehende Energieflüsse sowie die aus dem Projekt resultierenden Emissionen umfassen.
+Die Systemgrenzen des Projektes oder Programmes müssen umfassen:
+
+- a. die zentralen Wärmequellen;
+- b. das Netz zur Verteilung der Wärme:
+- c. die Wärmebezüger;
+- d. die eingehenden Energieflüsse;
+- e. die aus dem Projekt oder Programm resultierenden Emissionen.
 
 ### 3.3 Referenzszenario
 
-1. In der Beschreibung des Projektes oder Programmes sind mindestens zwei plausible alternative Szenarien zum Projekt respektive Programm darzustellen.
+1. In der Beschreibung des Projektes oder Programmes sind mindestens zwei plausible alternative Szenarien zum Projekt oder Programm darzustellen.
 
-2. In diesen müssen mindestens die folgenden Situationen beschrieben werden:
+2. Die Szenarien sind auf maximal 20 Jahre auszulegen.
 
-- a. die Fortführung der bestehenden Situation, ohne Umsetzung des Projektes oder Programmes; und
-- b. der projektierte Wärmeverbund, aber ohne Einnahmen aus Bescheinigungen.
-
-3. Die Eintrittswahrscheinlichkeiten dieser Szenarien sind in der Beschreibung des Projektes oder Programmes darzulegen, wobei das wahrscheinlichste Szenario als Referenzszenario gewählt wird.
+3. Es ist die Wahrscheinlichkeit des Eintritts der einzelnen Szenarien darzulegen und zu bestimmen, welches Szenario das wahrscheinlichste ist. Dieses gilt als Referenzszenario.
 
 ### 3.4 Berechnung der Referenzemissionen
 
-Die jährlichen Gesamtemissionen in der Referenzentwicklung sind wie folgt zu berechnen:
+Die jährlichen Gesamtemissionen im Referenzszenario sind wie folgt zu berechnen:
 
-*RE**<sub>y</sub>**= (RE**<sub>neu,y</sub>**+ RE**<sub>bestehend,y</sub>**) * F**<sub>KEV</sub>* (1)
-
-dabei bedeuten:
-
-- RE<sub>y</sub> Emissionen des Referenzszenarios im Jahr y [tCO<sub>2</sub>eq].
-- RE<sub>neu,y</sub> Emissionen des Referenzszenarios von neuen Bezügern im Jahr y [tCO<sub>2</sub>eq], s. Gleichung (2)
-- RE<sub>bestehend,y</sub> Emissionen des Referenzszenarios von bestehenden Bezügern im Jahr y [tCO<sub>2</sub>eq] s. Gleichung (3)
-- F<sub>KEV</sub> Abschlagfaktor kostendeckende Einspeisevergütung (KEV); dieser Parameter ist gleich 1 zu setzen.
-- Wird mit der Wärmequelle des Wärmeverbundes Elektrizität produziert und wird diese durch die kostendeckende Einspeisevergütung vergütet, ist der einzusetzende Parameter wie folgt zu bestimmen:
-- 1. für KEV-Projekte vor dem 1. Januar 2018 ist nach Anhang 1.5 der Energieverordnung vom 7. Dezember 1998[^404] (EnV) die Mindestanforderung für die Wärmenutzung ins Verhältnis zur gesamten Wärmenutzung der Anlage zu setzen; oder
-- 2. für KEV-Projekte ab dem 1. Januar 2018 ist nach Anhang 1.5 der Verordnung über die Förderung der Produktion von Elektrizität aus erneuerbaren Energien vom 1. November 2017[^405] (EnFV) die Mindestanforderung für die Wärmenutzung ins Verhältnis zur gesamten Wärmenutzung der Anlage zu setzen.
-
-Die einzelnen Terme sind wie folgt zu berechnen:
-
-*RE**<sub>neu,y</sub>**= ∑**<sub>i</sub>**W**<sub>neu,i,y</sub>*** EF**<sub>WV</sub>* (2)
+*RE**<sub>y</sub>**= (RE**<sub>neu,y</sub>**+ RE**<sub>bestehend,y</sub>* *+ RE*<sub>EHS,y</sub>*)* (1)
 
 dabei bedeuten:
 
-- W<sub>neu,i,y</sub> Erwartete Wärmelieferung an neue Bezüger des Wärmenetzes im Jahr y [MWh]; dieser Parameter wird im Monitoring durch den gemessenen Wert nach Ziffer 4.2 ersetzt.
-- i Alle neuen Bezüger ohne Neubauten und von der CO<sub>2</sub>-Abgabe befreite Betreiber von Anlagen nach Artikel 96 Absatz 2.
-- EF<sub>WV</sub> Pauschaler Emissionsfaktor des Wärmeverbundes = 0,22 tCO<sub>2</sub>eq/MWh.
+- RE<sub>y</sub> Emissionen des Referenzszenarios im Jahr y [tCO<sub>2</sub>eq]
+- RE<sub>neu,y</sub> Emissionen des Referenzszenarios von neuen Bezügern im Jahr y [tCO<sub>2</sub>eq], vgl. Gleichung (2)
+- RE<sub>bestehend,y</sub> Emissionen des Referenzszenarios von bestehenden Bezügern im Jahr y [tCO<sub>2</sub>eq], vgl. Gleichung (3)
+- RE<sub>EHS,y</sub> Parameter, der eingesetzt wird, um die Doppelzählung von Emissionen hier und im Emissionshandelssystem zu verhindern; dieser Parameter ist gleich 0 zu setzen.
+- Bezieht das Projekt Wärme aus einer Wärmequelle, welche sich im Perimeter einer Anlage befindet, deren Betreiber am Emissionshandelssystem teilnimmt, so hat der Parameter den Wert der zugeteilten Emissionsrechte im Jahr y [tCO<sub>2</sub>eq]; dieser Wert wird beim Gesuch um die Beurteilung der Eignung des Projektes festgelegt und während der Kreditierungsperiode nur geändert, wenn sich Änderungen im Emissionshandelssystem ergeben, die eine Anpassung notwendig machen.
 
-*RE**<sub>bestehend,y</sub>**= ∑**<sub>k</sub>**W**<sub>bestehend,k,y</sub>*** EF**<sub>bestehend</sub>*** RF**<sub>y</sub>***1/(1-WVN))* (3)
+Die Terme sind wie folgt zu berechnen:
+
+*RE**<sub>neu</sub>**<sub>,y</sub>**= ∑**<sub>i</sub>**W**<sub>neu,i,y</sub>*** EF**<sub>WV</sub>* (2)
+
+dabei bedeuten:
+
+- W<sub>neu,i,y</sub> Erwartete Wärmelieferung an neue Bezüger im Jahr y [MWh]; dieser Parameter wird im Monitoring durch den gemessenen Wert nach Ziffer 4.2 ersetzt.
+- i Alle neuen Bezüger ohne:
+- – Neubauten,
+- – Gebäude, die vor Anschluss an den Wärmeverbund bereits CO<sub>2</sub>-neutral beheizt wurden, und
+- – Anlagen, deren Betreiber nach Artikel 96 Absatz 2 von der CO<sub>2</sub>-Abgabe befreit sind.
+- EF<sub>WV</sub> Pauschaler Emissionsfaktor des Wärmeverbundes = 0,211 tCO<sub>2</sub>eq/MWh.
+
+*RE**<sub>bestehend,y</sub>**= ∑**<sub>k</sub>**W**<sub>bestehend,k,y</sub>*** EF**<sub>bestehend</sub>*** RF**<sub>y</sub>***1/(1–WVN))* (3)
 
 dabei bedeuten:
 
 - W<sub>bestehend,k,y</sub> Erwartete Wärmelieferungen an bestehende Bezüger im Jahr y [MWh]; dieser Parameter wird im Monitoring durch den gemessenen Wert nach Ziffer 4.2 ersetzt.
-- <sub>k</sub> Alle bestehenden Wärmebezüger ohne von der CO<sub>2</sub>-Abgabe befreite Betreiber von Anlagen.
-- RF<sub>y</sub> Referenzfaktor des Jahres y; dieser beträgt 100 %, wenn das Jahr y innerhalb der ersten 20 Jahre seit der Installation des alten Kessels liegt, sonst beträgt er 70 %.
-- WVN Pauschaler Abzug für Wärmeverluste des Wärmenetzes von 10 %.
-- EF<sub>bestehend</sub> Emissionsfaktor des Wärmeverbundes, abhängig von der Art des zu ersetzenden zentralen Heizkessels.
-- Bei Ersatz eines Erdgaskessels beträgt der Emissionsfaktor des Wärmeverbundes EF1<sub>Gas</sub> / 90 %.
-- Bei Ersatz eines Heizölkessels beträgt der Emissionsfaktor des Wärmeverbundes EF1<sub>Heizöl</sub> / 85 %.
-- EF1<sub>Gas</sub> Emissionsfaktor von Erdgas nach Anhang 10 in tCO<sub>2</sub>eq/MWh umgerechnet. Für die Umrechnung der Einheit tCO<sub>2</sub>eq/TJ in tCO<sub>2</sub>eq/MWh ist der Faktor 0.0036 TJ/MWh zu verwenden.
-- EF1<sub>Heizöl</sub> Emissionsfaktor von Heizöl; dieser beträgt 0,265 tCO<sub>2</sub>eq/MWh.
-- EF<sub>Strom</sub> Emissionsfaktor von elektrischem Strom; dieser beträgt 29,8 * 10<sup>-6</sup> tCO<sub>2</sub>eq/kWh.
+- <sub>k</sub> Alle bestehenden Bezüger, ohne Anlagen, deren Betreiber nach Artikel 96 Absatz 2 von der CO<sub>2</sub>-Abgabe befreit sind.
+- RF<sub>y</sub> Referenzfaktor des Jahres y; dieser beträgt 100 %, wenn das Jahr y innerhalb der ersten 20 Jahre seit der Installation der ältesten zentralen fossilen Wärmequelle liegt; in allen anderen Fällen beträgt er 70 %.
+- WVN Pauschaler Abzug für Wärmeverluste des Netzes zur Verteilung der Wärme; dieser beträgt 10 %.
+- EF<sub>bestehend</sub> Emissionsfaktor des bestehenden Wärmeverbundes inklusive Wirkungsgrad, abhängig von der Art der zu ersetzenden zentralen Wärmequelle oder den zu ersetzenden zentralen Wärmequellen; er wird wie folgt berechnet:
+- – für Projekte, die nur erdgasbetriebene Wärmequellen ersetzen: EF<sub>bestehend</sub> = 0,226 tCO<sub>2</sub>/MWh
+- <sub>–</sub> für Projekte, die nur heizölbetriebene Wärmequellen ersetzen: EF<sub>bestehend</sub> = 0,312 tCO<sub>2</sub>/MWh
+- <sub>–</sub> für Projekte, die nur erdgas- und heizölbetriebene Wärmequellen ersetzen: EF<sub>bestehend</sub> = 0,269 tCO<sub>2</sub>/MWh
+- – für Projekte, die fossile und erneuerbare Wärmequellen ersetzen: EF<sub>bestehend</sub> = 0,113 tCO<sub>2</sub>/MWh
 
 ### 3.5 Berechnung der Projekt- oder Programmemissionen
 
-Die jährlichen Projektemissionen des Projekts oder die Projektemissionen eines jeden Projekts des Programmes sind wie folgt zu berechnen:
+Die jährlichen Emissionen eines Projektes und die jährlichen Emissionen jedes Projektes eines Programmes sind wie folgt zu berechnen:
 
-*PE**<sub>y</sub>**= EF2**<sub>Heizöl</sub>*** M**<sub>Heizöl,y</sub>**+ EF2**<sub>Gas</sub>*** M**<sub>Gas,y</sub>**+ EF**<sub>el</sub>*** M**<sub>el,y</sub>* (4)
+*PE**<sub>y</sub>**= EF**<sub>Heizöl</sub>*** M**<sub>Heizöl,y</sub>**+ EF**<sub>Gas</sub>*** M**<sub>Gas,y</sub>**+ EF**<sub>Strom</sub>*** M**<sub>Strom,y</sub>**+ PE**<sub>EHS,y</sub>* (4)
 
 dabei bedeuten:
 
-- PE<sub>y</sub> Erwartete Projektemissionen des Projekts oder des Projekts des Programmes im Jahr y [tCO<sub>2</sub>eq]
-- M<sub>Heizöl,y</sub> Erwartete Menge an verbranntem Heizöl zum Betrieb der Heizzentrale im Jahr y [l]; dieser Parameter wird im Monitoring durch den gemessenen Wert nach Ziffer 4.4 ersetzt.
-- M<sub>Gas,y</sub> Erwartete Menge an verbranntem Gas zum Betrieb der Heizzentrale im Jahr y [Nm<sup>3</sup>]; dieser Parameter wird im Monitoring durch den gemessenen Wert nach Ziffer 4.5 ersetzt.
-- M<sub>el,y</sub> Erwartete Menge an elektrischer Energie zum Betrieb von Wärmepumpen in der Heizzentrale im Jahr y [kWh]; dieser Parameter wird im Monitoring durch den gemessenen Wert nach Ziffer 4.6 ersetzt.
-- EF2<sub>Gas</sub> Emissionsfaktor Erdgas nach Anhang 10 in tCO<sub>2</sub>eq/Nm<sup>3</sup> oder in tCO<sub>2</sub>eq/MWh umgerechnet je nachdem welche Einheit für M<sub>Gas</sub> verwendet wird. Für die Umrechnung der Einheit tCO<sub>2</sub>/TJ in die Einheit tCO<sub>2</sub>eq/MWh ist der Faktor 0,0036 TJ/MWh zu verwenden.
-- EF2<sub>Heizöl</sub> Emissionsfaktor von Heizöl; dieser beträgt 2,65 tCO<sub>2</sub>eq/1000 l.
+- PE<sub>y</sub> Erwartete Emissionen des Projektes im Jahr y [tCO<sub>2</sub>eq]
+- M<sub>Heizöl,y</sub> Erwartete Menge an verbranntem Heizöl zum Betrieb der zentralen Wärmequelle oder der zentralen Wärmequellen im Jahr y [l]; dieser Parameter wird im Monitoring durch den gemessenen Wert nach Ziffer 4.4 ersetzt.
+- M<sub>Gas,y</sub> Erwartete Menge an verbranntem Gas zum Betrieb der zentralen Wärmequelle oder der zentralen Wärmequellen im Jahr y [Nm<sup>3</sup> oder im MWh]; dieser Parameter wird im Monitoring durch den gemessenen Wert nach Ziffer 4.5 ersetzt.
+- M<sub>Strom,y</sub> Erwartete Menge an elektrischer Energie zum Betrieb von zentralen Wärmepumpen im Jahr y [kWh]; dieser Parameter wird im Monitoring durch den gemessenen Wert nach Ziffer 4.6 ersetzt.
+- EF<sub>Gas</sub> Emissionsfaktor Erdgas nach Anhang 10 in tCO<sub>2</sub>eq/Nm<sup>3</sup> oder in tCO<sub>2</sub>eq/MWh umgerechnet je nachdem, welche Einheit für M<sub>Gas</sub> verwendet wird. Für die Umrechnung der Einheit tCO<sub>2</sub>/TJ in die Einheit tCO<sub>2</sub>eq/MWh ist der Faktor 0,0036 TJ/MWh zu verwenden.
+- EF<sub>Heizöl</sub> Emissionsfaktor von Heizöl; dieser beträgt 2,65 tCO<sub>2</sub>eq/1 000 l.
+- PE<sub>EHS,y</sub> Parameter, der eingesetzt wird, um die Doppelzählung von Emissionen hier und im Emissionshandelssystem zu verhindern; dieser Parameter ist gleich 0 zu setzen.
+- Bezieht der Wärmeverbund Wärme aus einer Wärmequelle, welche sich im Perimeter einer Anlage befindet, deren Betreiber am Emissionshandelssystem teilnimmt, so hat der Parameter den Wert der zugeteilten Emissionsrechte im Jahr y [tCO<sub>2</sub>eq]; dieser Wert wird jährlich im Monitoringbericht festgelegt; er entspricht den dem Betreiber der Anlagen im Emissionshandelssystem ausgestellten Emissionsrechten.
+- EF<sub>Strom</sub> Emissionsfaktor von Strom; dieser beträgt 29,6 * 10–6 tCO<sub>2</sub>eq/kWh.
 
-### 3.6 Berechnung der Emissionsverminderungen
+### 3.6 Berechnung der jährlichen Emissionsverminderungen
 
-Die jährlichen Emissionsverminderungen sind für Projekte oder Projekte von Programmen wie folgt zu berechnen:
+Die jährlichen Emissionsverminderungen sind für Projekte wie folgt zu berechnen:
 
 - *ER**<sub>y</sub>**= RE**<sub>y</sub>**– PE**<sub>y</sub>* (5)
 
 dabei bedeuten:
 
-- ER<sub>y</sub> Emissionsverminderungen im Jahr y [tCO<sub>2</sub>eq].
-- RE<sub>y</sub> Emissionen des Referenzszenarios im Jahr y [tCO<sub>2</sub>eq].
-- PE<sub>y</sub> Projektemissionen des Wärmeverbundes im Jahr y [tCO<sub>2</sub>eq].
+- ER<sub>y</sub> Emissionsverminderungen im Jahr y [tCO<sub>2</sub>eq]
+- RE<sub>y</sub> Emissionen des Referenzszenarios im Jahr y [tCO<sub>2</sub>eq]
+- PE<sub>y</sub> Projektemissionen des Wärmeverbundes im Jahr y [tCO<sub>2</sub>eq]
 
 ## 4 Anforderungen an das Monitoringkonzept
 
-1. Für Projekte und Programme nach diesem Anhang sind im Monitoringbericht die in Ziffer 4.1–4.6 aufgeführten Messwerte, Belege und Anforderungen zu berücksichtigen.
+### 4.1 Wärmebezügerliste mit nachgewiesenen Wärmelieferungen
 
-2. Die Berechnung der Emissionsverminderungen muss anhand der Messwerte bestimmt werden.
+1. Dem Monitoringbericht ist eine Liste aller Wärmebezüger beizulegen. Diese muss die folgenden Angaben enthalten:
 
-### 4.1 Wärmebezügerliste mit belegten Wärmelieferungen
+- a. Name und Adresse der Bezüger;
+- b. Jahr, in dem die Bezüger an den Wärmeverbund angeschlossen wurden;
+- c. Menge an Wärme in MWh, die den Bezügern in der Monitoringperiode geliefert wurde, aufgeschlüsselt nach Kalenderjahr; die Menge ist gemäss Ziffer 2.4 zu berechnen.
 
-1. Dem Monitoringbericht ist eine Liste aller Wärmebezüger mit der in der Monitoringperiode gelieferten Menge an Wärme in MWh beizulegen; die Menge an Wärme in MWh ist jeweils nach Kalenderjahr aufzuschlüsseln. Die Messung hat gemäss Ziffer 4.2 zu erfolgen.
+2. Handelt es sich bei den Bezügern um von der CO<sub>2</sub>-Abgabe befreite Betreiber von Anlagen nach Artikel 96 Absatz 2, so muss die Liste zusätzlich zu den Angaben nach Ziffer 1 die Emissionen des Referenzszenarios in tCO<sub>2</sub>eq enthalten. Die Emissionen sind nach Ziffer 3.4 zu berechnen.
 
-2. Die Einträge in der Wärmebezügerliste müssen so beschaffen sein, dass eine eindeutige Identifizierung der Wärmebezüger möglich ist.
+### 4.2 Messung der an Wärmebezüger gelieferte Wärmemenge
 
-3. Für von der CO<sub>2</sub>-Abgabe befreite Betreiber von Anlagen nach Artikel 96 Absatz 2 sind zusätzlich:
+Bei der Messung der an neue und bestehende Wärmebezüger gelieferten Wärme (W<sub>neu,1,y</sub>) (W<sub>bestehend,l,y</sub>) sind die folgenden Anforderungen zu erfüllen:
 
-- a. Namen und Adressen anzugeben; und
-- b. die Emissionen des Referenzszenarios in tCO<sub>2</sub>eq für jeden Betreiber von Anlagen auszuweisen.
+- a. Es ist die gelieferte Wärme an den Wärmebezüger *l* im Jahr *y* zu messen.
+- b. Als Datenquelle muss ein Wärmemengenzähler verwendet werden.
+- c. Die Messung hat in Kilowattstunden (kWh) oder Megawattstunden (MWh) zu erfolgen.
+- d. Die Messung hat kontinuierlich zu erfolgen.
+- e. Die Qualitätssicherung hat nach den Anforderungen der Messmittelverordnung vom 15. Februar 2006[^411] (MessMV) und den entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements (EJPD) zu erfolgen.
+- f. Als Messort ist die Übergabestelle zum Wärmebezüger zu verwenden.
 
-4. Die Emissionen nach Ziffer 3 Buchstabe b sind wie folgt zu berechnen:
+### 4.3 Alter der zu ersetzenden zentralen fossilen Wärmequelle
 
-*RE**<sub>Betreiber von Anlagen,neu,m,y</sub>**= W**<sub>Betreiber von Anlagen,neu,m,y</sub>*** EF**<sub>WV</sub>*
+Zur Bestimmung des Referenzfaktors ist das Herstellerjahr oder das Installationsjahr der ältesten zu ersetzenden fossil betriebenen Wärmequelle zu berücksichtigen.
 
-dabei bedeuten:
+### 4.4 Messung der Heizölmenge
 
-- W<sub>Betreiber von Anlagen,neu,m,y</sub> Wärmelieferung des neuen Wärmeverbundes an das von der CO<sub>2</sub>-Abgabe befreite Betreiber von Anlagen m im Jahr y [MWh].
-- EF<sub>WV</sub> Pauschaler Emissionsfaktor des Wärmeverbundes = 0,22 tCO<sub>2</sub>eq/MWh.
+Bei der Messung der Heizölmenge (M<sub>Heizöl,y</sub>) sind die folgenden Anforderungen zu erfüllen:
 
-*RE**<sub>Betreiber von Anlagen,bestehend,n,y</sub>**= W**<sub>Betreiber von Anlagen,bestehend,n,y</sub>*** EF**<sub>bestehend</sub>*** RF**<sub>y</sub>***1/(1-WVN))*
-
-dabei bedeuten:
-
-- W<sub>Betreiber von Anlagen,bestehend,n,y</sub> Wärmelieferung des bestehenden Wärmeverbundes an den von der CO<sub>2</sub>-Abgabe befreiten Betreiber von Anlagen n im Jahr y [MWh].
-- RF<sub>y</sub> Referenzfaktor des Jahres y; dieser beträgt 100 %, wenn das Jahr y innerhalb der ersten 20 Jahre seit der Installation des alten Kessels liegt, sonst beträgt er 70 %.
-- WVN Wärmeverlust des Wärmenetzes als pauschaler Abzug von 10 %.
-- EF<sub>bestehend</sub> Emissionsfaktor des Wärmeverbundes, abhängig von der Art des zu ersetzenden zentralen Heizkessels.
-- Bei Ersatz eines Erdgaskessels beträgt der Emissionsfaktor des Wärmeverbundes EF1<sub>Gas</sub> / 90 %.
-- Bei Ersatz eines Heizölkessels beträgt der Emissionsfaktor des Wärmeverbundes EF1<sub>Heizöl</sub> / 85 %.
-- EF1<sub>Gas</sub> Emissionsfaktor von Erdgas nach Anhang 10 in tCO<sub>2</sub>eq/<br> MWh umgerechnet. Für die Umrechnung der Einheit tCO<sub>2</sub>eq/MJ in tCO<sub>2</sub>eq/MWh ist der Faktor 0.0036 TJ zu verwenden.
-- EF1<sub>Heizöl</sub> Emissionsfaktor von Heizöl; dieser beträgt 0,265 tCO<sub>2</sub>eq/MWh.
-- EF<sub>Strom</sub> Emissionsfaktor von elektrischem Strom; dieser beträgt <br> 29,8 * 10<sup>-6</sup> tCO<sub>2</sub>eq/kWh.
-
-### 4.2 Bei Bezügern gemessene Wärmemenge
-
-Bei der Messung der gelieferten Wärme (W<sub>neu,1,y</sub>) (W<sub>bestehend,l,y</sub>) an neue und bestehende Bezüger sind die folgenden Anforderungen zu beachten:
-
-- a. es ist die gelieferte Wärme an den Bezüger *l* im Jahr *y* zu messen;
-- b. als Datenquelle muss ein Wärmemengenzähler verwendet werden;
-- c. die Messung hat in Megawattstunden (MWh) zu erfolgen;
-- d. die Messung hat kontinuierlich zu erfolgen;
-- e. die Qualitätssicherung hat nach den Anforderungen der Messmittelverordnung vom 15. Februar 2006[^406] (MessMV) und den entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements (EJPD) zu erfolgen; und
-- f. als Messort ist die Übergabestelle des Wärmeverbundes zum Bezüger zu verwenden.
-
-### 4.3 Alter des ersetzten Kessels
-
-Zur Bestimmung des Referenzfaktors ist das Herstellerjahr oder das Installationsjahr des ersetzten oder ergänzten fossil betriebenen Kessels zu berücksichtigen.
-
-### 4.4 Heizölmenge
-
-Bei der Messung der Heizölmenge (M<sub>Heizöl,y</sub>) sind alle der folgenden Anforderungen zu beachten:
-
-- a. Es ist die Menge an verbranntem Heizöl zum Betrieb der Heizzentrale im Jahr y zu messen.
+- a. Es ist die Menge an verbranntem Heizöl zum Betrieb der zentralen fossilen Wärmequelle oder Wärmequellen im Jahr y zu messen.
 - b. Als Datenquelle muss ein Heizölzähler oder eine Heizöllagerbilanz verwendet werden.
 - c. Die Messung hat in Litern (l) zu erfolgen.
-- d. Die Messung hat entweder pro Monitoringperiode oder, wenn diese über ein Kalenderjahr hinaus geht, pro Kalenderjahr zu erfolgen.
-- e. Die Qualitätssicherung erfolgt durch Kalibrierung des Heizölzählers, ansonsten muss eine Plausibilisierung über alternative Datenquellen erfolgen.
+- d. Die Messung hat entweder pro Monitoringperiode oder, wenn diese über ein Kalenderjahr hinausgeht, pro Kalenderjahr zu erfolgen.
+- e. Die Qualitätssicherung erfolgt durch Kalibrierung des Heizölzählers; ansonsten muss eine Plausibilisierung über alternative Datenquellen erfolgen.
 
-### 4.5 Gasmenge
+### 4.5 Messung der Gasmenge
 
-Bei der Messung der Gasmenge (M<sub>Gas,y</sub>) sind alle der folgenden Anforderungen zu beachten:
+Bei der Messung der Gasmenge (M<sub>Gas,y</sub>) sind die folgenden Anforderungen zu erfüllen:
 
-- a. Es ist die gemessene Menge an verbranntem Gas zum Betrieb der Heizzentrale im Jahr y zu messen.
+- a. Es ist die Menge an verbranntem Gas zum Betrieb der zentralen fossilen Wärmequelle oder Wärmequellen im Jahr y zu messen.
 - b. Als Datenquelle muss ein Gaszähler verwendet werden.
-- c. Die Messung hat in Normkubikmetern (Nm<sup>3</sup>) zu erfolgen.
+- c. Die Messung hat in Normkubikmetern (Nm<sup>3</sup>) oder Megawhattstunden (MWh) zu erfolgen.
 - d. Die Messung hat kontinuierlich zu erfolgen.
-- e. Die Qualitätssicherung hat nach den Anforderungen der MessMV und den entsprechenden Ausführungsvorschriften des EJPD zu erfolgen.
+- e. Die Qualitätssicherung hat nach den Vorgaben der MessMV und den entsprechenden Ausführungsvorschriften des EJPD zu erfolgen.
 
-### 4.6 Elektrische Energie
+### 4.6 Messung der Menge an elektrischer Energie
 
-Bei der Messung von elektrischer Energie (M<sub>el,y</sub>) sind alle der folgenden Anforderungen zu beachten:
+Bei der Messung der Menge an elektrischer Energie (M<sub>Strom,y</sub>) sind die folgenden Anforderungen zu erfüllen:
 
-- a. Es ist die gemessene Menge an elektrischer Energie zum Betrieb von Wärmepumpen in der Heizzentrale im Jahr y zu messen.
+- a. Es ist die Menge an elektrischer Energie zum Betrieb der zentralen Wärmepumpe oder Wärmepumpen im Jahr y zu messen.
 - b. Als Datenquelle muss ein Elektrizitätszähler verwendet werden.
 - c. Die Messung hat in Kilowattstunden (kWh) oder Megawattstunden (MWh) zu erfolgen.
 - d. Die Messung hat kontinuierlich zu erfolgen.
 - e. Die Qualitätssicherung hat nach den Vorgaben der MessMV und den entsprechenden Ausführungsvorschriften des EJPD zu erfolgen.
 
+### 4.7 Erwartete Projektemissionen: Verhinderung von Doppelzählungen mit dem Emissionshandelssystem (PE<sub>EHS,y</sub>)
+
+1. Bezieht ein Projekt Wärme aus einer Wärmequelle, welche sich im Perimeter einer Anlage befindet, deren Betreiber am Emissionshandelssystem teilnimmt, so hat dieser Parameter den Wert der zugeteilten Emissionsrechte im Jahr y [tCO<sub>2</sub>eq].
+
+2. Dieser Wert wird jährlich im Monitoringbericht als die dem Betreiber der Anlagen im Emissionshandelssystem ausgestellten Emissionsrechte festgelegt.
+
+- [tab]
+
 Anhang 3b
 
-(Art. 6 Abs. 4)
+(Art. 6 Abs. 3[^412])
 
-# Anforderungen an die Berechnung der Emissionsverminderungen und das Monitoringkonzept für Deponiegasprojekte- und -programme
+# Anforderungen an die Berechnung der Methandreduktion und das Monitoringkonzept für Deponiegasprojekte und ‑programme
 
 ## 1 Geltungsbereich
 
@@ -2690,54 +2700,53 @@ Für die Festlegung des Werts für den in den Berechnungen der Emissionsverminde
 
 [Bild]
 
-### 3.3 Ex-ante Berechnung der Emissionsverminderungen
+### 3.3 Ex-ante-Berechnung der Methanreduktion
 
-- [tab] Die Emissionsverminderungen können ex-ante aufgrund von Messdaten der vorhergegangenen ein bis drei Jahre ermittelt oder gemäss nachfolgender Formel berechnet werden:
+Die Methanreduktion kann ex-ante aufgrund von Messdaten der vorhergegangenen ein bis drei Jahre ermittelt oder gemäss nachfolgender Formel berechnet werden:
 
-*ER**<sub>ex-ante,y,Fackel</sub>**= (AE – OX) * SE * FOD**CH4,y*** GWP**eff,CH4**– PE**y* (1)
-
-- [tab] dabei bedeuten:
-- ER<sub>ex-ante,y,Fackel</sub> Abgeschätzte Emissionsverminderungen bei einer Schwachgasbehandlung im Jahr y (tCO<sub>2</sub>eq).
-- GWP<sub>eff,CH4</sub> Effektives Treibhausgaspotenzial von Methan (25,25 tCO<sub>2</sub>eq / t CH<sub>4</sub>).
-- AE Abfackelungseffizienz.
-- OX Oxidationsfaktor.
-- SE Saugeffizienz.
-- FOD<sub>CH4,y</sub> Die mit einer «First Order Decay» Formel berechnete Methanmenge, die in der Deponie im Jahr y erzeugt wird (t CH<sub>4</sub>); s. Formel (2).
-- PE<sub>y</sub> Projektemissionen aus dem Jahr y.
-
-*FOD**<sub>CH4,y</sub>**= (16/12) * F * DOC**<sub>f</sub>*** ∑**<sub>x</sub>**∑**<sub>j</sub>**A**<sub>j,x</sub>*** DOC**<sub>j</sub>****
-
-*Exp(-k**<sub>j</sub>**(y-x)) * (1 – Exp(-k**<sub>j</sub>**))* (2)
+*ER**<sub>ex-ante,y,Fackel</sub>**= (AE – OX) * SE * FOD**<sub>CH4,y</sub>*** GWP**<sub>CH4</sub>**– PE**<sub>y</sub>* (1)
 
 dabei bedeuten:
 
-- y Jahr, für welches die Methanemissionen berechnet werden.
-- x Jahr, in dem die Deponie mit einer gewissen Abfallmenge A<sub>j,x</sub> der Kategorie j befüllt wurde, läuft von EJ bis y.
-- 16/12 Quotient Molekulargewicht CH<sub>4</sub> zu C.
-- F = 0.5; Anteil an Methan im Methan/Kohlendioxid-Gemisch im Deponiegas.
-- DOC<sub>f</sub> Anteil des biologisch abbaubaren Kohlenstoffes, der unter anaeroben Bedingungen abgebaut wird (Massen-%).
-- A<sub>j,x</sub> Abfallmenge der Abfallkategorie j, die im Jahr x deponiert wurde (t Abfall).
-- EJ Eröffnungsjahr der Deponie, das erste Jahr in dem Abfall eingelagert wurde.
-- j Abfallkategorie.
-- DOC<sub>j</sub> Anteil des abbaubaren organischen Kohlenstoffes der jeweiligen Abfallkategorie (t C / t Abfall).
-- k<sub>j</sub> Abbaukonstante der jeweiligen Abfallkategorie j (1/Jahr).
+- ER<sub>ex-ante,y,Fackel</sub> Geschätzte Emissionsverminderungen bei einer Schwachgasbehandlung im Jahr y (tCO<sub>2</sub>eq)
+- GWP<sub>CH4</sub> Treibhausgaspotenzial von Methan gemäss Anhang 1
+- AE Abfackelungseffizienz
+- OX Oxidationsfaktor
+- SE Saugeffizienz
+- FOD<sub>CH4,y</sub> Die mit einer «First Order Decay»-Formel berechnete Methanmenge, die in der Deponie im Jahr y erzeugt wird (t CH<sub>4</sub>), vgl. Gleichung (2)
+- PE<sub>y</sub> Projektemissionen aus dem Jahr y
 
-### 3.4 Ex-post Berechnung der Emissionsverminderungen
+*FOD**<sub>CH4,y</sub>**= (16/12)*F*DOC**<sub>f</sub>*** ∑**<sub>x</sub>**∑**<sub>j</sub>**A**<sub>j,x</sub>***DOC**<sub>j</sub>***Exp(-k**<sub>j</sub>**(y–x))*(1–Exp(-k**<sub>j</sub>**))* (2)
+
+dabei bedeuten:
+
+- y Jahr, für welches die Methanemissionen berechnet werden
+- x Jahr, in dem die Deponie mit einer gewissen Abfallmenge Aj,x der Kategorie j befüllt wurde; läuft von EJ bis y.
+- 16/12 Quotient Molekulargewicht CH<sub>4</sub> zu C
+- F= 0.5 Anteil an Methan im Methan/Kohlendioxid-Gemisch im Deponiegas
+- DOC<sub>f</sub> Anteil des biologisch abbaubaren Kohlenstoffes, der unter anaeroben Bedingungen abgebaut wird (Massen‑%)
+- A<sub>j,x</sub> Abfallmenge der Abfallkategorie j, die im Jahr x deponiert wurde (t Abfall)
+- EJ Das erste Jahr in dem Abfall eingelagert wurde (Eröffnungsjahr der Deponie)
+- j Abfallkategorie
+- DOC<sub>j</sub> Anteil des abbaubaren organischen Kohlenstoffes der jeweiligen Abfallkategorie (t C / t Abfall)
+- k<sub>j</sub> Abbaukonstante der jeweiligen Abfallkategorie j (1/Jahr)
+
+### 3.4 Ex-post-Berechnung der Methanreduktion
 
 Für neue und bestehende Entgasungsanlagen ist die Methanreduktion ex-post wie folgt zu berechnen:
 
-*ER**<sub>ex-post,y,Fackel</sub>**= (AE – OX) * GWP**<sub>effCH4</sub>*** V**<sub>DG,y</sub>*** c**<sub>CH4</sub>*** D**<sub>CH4</sub>**– PE**<sub>y</sub>* (3)
+*ER**<sub>ex-post,y,Fackel</sub>**= (AE – OX) * GWP**<sub>CH4</sub>*** V**<sub>DG,y</sub>*** c**<sub>CH4</sub>*** D**<sub>CH4</sub>**– PE**<sub>y</sub>* (3)
 
 dabei bedeuten:
 
-- ER<sub>ex-post,y,Fackel</sub> Anrechenbare Emissionsverminderungen, ex-post bestimmt mit Hilfe der gemessenen Emissionen während der Schwachgasbehandlung im Jahr y (tCO<sub>2</sub>eq).
-- AE Abfackelungseffizienz.
-- OX Oxidationsfaktor.
-- GWP<sub>eff,CH4</sub> Effektives Treibhausgaspotenzial von Methan (22.25 tCO<sub>2</sub>eq/ tCH<sub>4</sub>).
+- ER<sub>ex-post,y,Fackel</sub> Anrechenbare Emissionsverminderungen, ex-post bestimmt mithilfe der gemessenen Emissionen während der Schwachgasbehandlung im Jahr y (tCO<sub>2</sub>eq)
+- AE Abfackelungseffizienz
+- OX Oxidationsfaktor
+- GWP<sub>CH4</sub> Treibhausgaspotenzial von Methan gemäss Anhang 1
 - V<sub>DG,y</sub> Volumenstrom an Deponiegas, der am Eingang der Schwachgasbehandlung gemessen wird im Jahr y (Nm<sup>3</sup>); dieser Parameter wird im Monitoring durch den gemessenen Wert nach Ziffer 4 ersetzt.
-- c<sub>CH4</sub> Methangehalt im Deponiegas (Volumen-%); dieser Parameter wird im Monitoring durch den gemessenen Wert nach Ziffer 4 ersetzt.
-- D<sub>CH4</sub> Methandichte bei Standardbedingungen (0.0007202 tCH<sub>4</sub>/Nm<sup>3</sup>).
-- PE<sub>y</sub> Projektemissionen im Jahr y.
+- c<sub>CH4</sub> Methangehalt im Deponiegas (Volumen‑%); dieser Parameter wird im Monitoring durch den gemessenen Wert nach Ziffer 4 ersetzt.
+- D<sub>CH4</sub> Methandichte bei Standardbedingungen (0,0007202 tCH<sub>4</sub>/Nm<sup>3</sup>)
+- PE<sub>y</sub> Projektemissionen im Jahr y
 
 ### 3.5 Berechnung der Projektemissionen
 
@@ -2953,7 +2962,7 @@ Anhang 6
 
 Ein Betreiber von Anlagen, der mindestens eine der folgenden Tätigkeiten ausübt, muss am EHS teilnehmen:
 
-- 1. Verbrennung von fossilen oder teilweise fossilen Energieträgern mit einer Gesamtfeuerungswärmeleistung von über 20 MW; ausgenommen ist die Verbrennung von fossilen oder teilweise fossilen Energieträgern in Anlagen, deren Hauptzweck die Entsorgung von Siedlungsabfällen nach Artikel 3 Buchstabe a VVEA[^407] ist;
+- 1. Verbrennung von fossilen oder teilweise fossilen Energieträgern mit einer Gesamtfeuerungswärmeleistung von über 20 MW; ausgenommen ist die Verbrennung von fossilen oder teilweise fossilen Energieträgern in Anlagen, deren Hauptzweck die Entsorgung von Siedlungsabfällen nach Artikel 3 Buchstabe a VVEA[^413] ist;
 - 2. Raffination von Mineralöl;
 - 3. Herstellung von Koks;
 - 4. Röstung oder Sinterung einschliesslich Pelletierung von Metallerz, einschliesslich Sulfiderz;
@@ -3128,7 +3137,7 @@ Anhang 9
 ## 3 Anpassungsfaktoren
 
 - 3.1
-  Für Sektoren und Teilsektoren, die nicht im Anhang des Beschlusses 2019/708/EU[^408] aufgeführt sind, werden die nach den Ziffern 2 und 4 berechneten Mengen mit den folgenden Anpassungsfaktoren multipliziert:
+  Für Sektoren und Teilsektoren, die nicht im Anhang des Beschlusses 2019/708/EU[^414] aufgeführt sind, werden die nach den Ziffern 2 und 4 berechneten Mengen mit den folgenden Anpassungsfaktoren multipliziert:
   - 3.1.1 für das Jahr 2021: 0,3
   - 3.1.2 für das Jahr 2022: 0,3
   - 3.1.3 für das Jahr 2023: 0,3
@@ -3141,7 +3150,7 @@ Anhang 9
   - 3.1.10 für das Jahr 2030: 0
 - 3.2 Liefert ein Betreiber einer Anlage Wärme an Dritte, so ist der Anpassungsfaktor des Wärmebezügers massgebend.
 - 3.3 Der Anpassungsfaktor für messbare Wärme beträgt 0,3, wenn sie über ein Netzwerk verteilt und zur Warmwasserbereitung, Raumheizung oder Raumkühlung in Gebäuden oder an Standorten, deren Betreiber nicht am EHS teilnehmen, verwendet wird; ausgenommen ist messbare Wärme, die direkt oder indirekt für die Herstellung von Produkten oder die Stromerzeugung verwendet wird.
-- 3.4 Für die Herstellung von Niacin sowie für Anlagen, deren Hauptzweck die Entsorgung von Sonderabfällen nach Artikel 3 Buchstabe c VVEA[^409] ist, beträgt der Anpassungsfaktor 1.
+- 3.4 Für die Herstellung von Niacin sowie für Anlagen, deren Hauptzweck die Entsorgung von Sonderabfällen nach Artikel 3 Buchstabe c VVEA[^415] ist, beträgt der Anpassungsfaktor 1.
 
 ## 4 Besondere Anpassungsfaktoren bei mit Brennstoffen undStrom betriebenen Produktionsprozessen
 
@@ -3205,7 +3214,7 @@ Anhang 10
 
 # Treibstoffe, deren CO<sub>2</sub>-Emissionen kompensiert werden müssen
 
-| Zolltarifnummer<sup>[^410]</sup> | Warenbezeichnung | Emissionsfaktor t CO<sub>2</sub> je 1000 kg | Emissionsfaktor t CO<sub>2</sub>je TJ | Emissionsfaktor t CO<sub>2</sub> je m<sup>3</sup> |
+| Zolltarifnummer<sup>[^416]</sup> | Warenbezeichnung | Emissionsfaktor t CO<sub>2</sub> je 1000 kg | Emissionsfaktor t CO<sub>2</sub>je TJ | Emissionsfaktor t CO<sub>2</sub> je m<sup>3</sup> |
 |---|---|---|---|---|
 | 2710.1211 | Benzin und seine Fraktionen, sowie Mineralölanteil in Mischungen dieser Nummer, ohne Flugbenzin | 3,15 | 73,80 bei einem Heizwert (Hu) von 42,6 MJ/kg | 2,32 bei einer Dichte* von 737 kg/m<sup>3</sup> |
 | ex 2710.1211 | Flugbenzin | 3,17 | 72,50 bei einem Heizwert (Hu) von 43,7 MJ/kg | 2,27 bei einer Dichte* von 715 kg/m<sup>3</sup> |
@@ -3231,7 +3240,7 @@ Anhang 11
 
 Für die folgenden Brennstoffe gelten die folgenden Abgabesätze:
 
-| Zolltarifnummer<sup>[^411]</sup> | Warenbezeichnung | Abgabesatz<br>Fr. |
+| Zolltarifnummer<sup>[^417]</sup> | Warenbezeichnung | Abgabesatz<br>Fr. |
 |---|---|---|
 |  |  | je 1 000 kg |
 | 2701. | Steinkohle; Briketts und ähnliche feste Brennstoffe aus Steinkohle: |  |
@@ -3252,10 +3261,10 @@ Für die folgenden Brennstoffe gelten die folgenden Abgabesätze:
 | 1291 | – – – – Benzin und seine Fraktionen | 278.40 |
 | 1292 | – – – – White Spirit | 278.40 |
 | 1299 | – – – – andere | 278.40 |
-|  | – – andere: |  |
 
 | Zolltarifnummer | Warenbezeichnung | Abgabesatz<br>Fr. |
 |---|---|---|
+|  | – – andere: |  |
 |  | – – – zu andern Zwecken: |  |
 | 1991 | – – – – Petroleum | 301.20 |
 | 1992 | – – – – Heizöle zu Feuerungszwecken: |  |
@@ -3438,7 +3447,7 @@ Anhang 12
 ## 5 Geodaten
 
 - 5.1 Die gesuchstellende Person stellt dem swisstopo und dem Standortkanton jeweils spätestens sechs Monate nach der Erhebung die jeweiligen Geodaten nach den technischen Vorgaben des swisstopo unentgeltlich zur Verfügung.
-- 5.2 Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetz vom 5. Oktober 2007[^412] sowie der Landesgeologieverordnung vom 21. Mai 2008[^413] nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
+- 5.2 Das swisstopo darf diese Geodaten gemäss den Zielsetzungen des Geoinformationsgesetz vom 5. Oktober 2007[^418] sowie der Landesgeologieverordnung vom 21. Mai 2008[^419] nutzen und bearbeiten, die Standortkantone gemäss ihren jeweiligen kantonalen Regelungen.
 - 5.3 Es stellt die primären und die prozessierten primären Geodaten innert 24 Monaten nach Abschluss der Prospektion und innert 12 Monaten nach Abschluss der Erschliessung der Öffentlichkeit zur Verfügung.
 
 Anhang 13
@@ -3457,7 +3466,7 @@ Anhang 13
   - a. Flüge, die ausschliesslich zur Beförderung von in offizieller Mission befindlichen Monarchinnen und Monarchen und ihren unmittelbaren Familienangehörigen sowie von Staatschefinnen und -chefs, Regierungschefinnen und -chefs und von zur Regierung gehörenden Ministerinnen und Ministern durchgeführt werden, soweit dies durch einen entsprechenden Statusindikator im Flugplan vermerkt ist;
   - b. Militär-, Zoll- und Polizeiflüge;
   - c. Flüge im Zusammenhang mit Such- und Rettungsflugeinsätzen, Löschflüge, Flüge im humanitären Einsatz sowie Ambulanzflüge in medizinischen Notfällen;
-  - d. Flüge, die ausschliesslich nach Sichtflugregeln im Sinne von Anhang 2 des Übereinkommens vom 7. Dezember 1944[^414] über die internationale Zivilluftfahrt durchgeführt werden;
+  - d. Flüge, die ausschliesslich nach Sichtflugregeln im Sinne von Anhang 2 des Übereinkommens vom 7. Dezember 1944[^420] über die internationale Zivilluftfahrt durchgeführt werden;
   - e. Flüge, bei denen das Luftfahrzeug ohne geplante Zwischenlandung wieder zum Ausgangsort zurückkehrt;
   - f. Übungsflüge, die ausschliesslich zum Erwerb oder Erhalt einer Pilotenlizenz oder einer Berechtigung für die Cockpit-Besatzung durchgeführt werden, sofern dies im Flugplan entsprechend vermerkt ist und die Flüge nicht zur Beförderung von Fluggästen oder Fracht oder zur Positionierung oder Überführung von Luftfahrzeugen dienen;
   - g. Flüge, die ausschliesslich der wissenschaftlichen Forschung dienen;
@@ -3491,7 +3500,7 @@ Anhang 14
 
 ## 2 Luftfahrzeugbetreiber
 
-- 2.1 Für Luftfahrzeugbetreiber, die zur Teilnahme am EHS verpflichtet sind, ergibt sich der für deren Verwaltung zuständige Staat aus der Verordnung (EG) Nr. 748/2009[^415].
+- 2.1 Für Luftfahrzeugbetreiber, die zur Teilnahme am EHS verpflichtet sind, ergibt sich der für deren Verwaltung zuständige Staat aus der Verordnung (EG) Nr. 748/2009[^421].
 - 2.2
   Massgebend für die Verwaltung von Luftfahrzeugbetreibern ist:
   - a. welcher Staat die Betriebsgenehmigung erteilt hat; oder
@@ -3575,7 +3584,7 @@ Anhang 16
 - Kerosin (Jet A-1 oder Jet A): 3,15
 - Jet B: 3,10
 - Flugbenzin (AvGas): 3,10
-- 3.3 Der Emissionsfaktor von Treibstoffen aus Biomasse ist null, sofern die eingesetzte Biomasse die Nachhaltigkeitskriterien nach Artikel 29 der Richtlinie (EU) 2018/2001[^416] erfüllt.
+- 3.3 Der Emissionsfaktor von Treibstoffen aus Biomasse ist null, sofern die eingesetzte Biomasse die Nachhaltigkeitskriterien nach Artikel 29 der Richtlinie (EU) 2018/2001[^422] erfüllt.
 
 Anhang 17
 
@@ -3608,7 +3617,7 @@ Anhang 17
   - g. die Summe aller CO<sub>2</sub>-Emissionen der Flüge, für die Daten zu erfassen sind und die vom Betreiber im Kalenderjahr durchgeführt wurden, aufgeschlüsselt nach Abflug- und Ankunftsstaaten sowie aufgeschlüsselt nach Schweizer EHS und EHS der Europäischen Union;
   - h. bei Datenlücken eine Beschreibung der Gründe für die Datenlücke, die angewandte Methode zur Schätzung der Ersatzdaten und die daraus berechneten Emissionen;
   - i. für jedes Flugplatzpaar die Flugplatz-Bezeichnung gemäss ICAO und die Anzahl Flüge, für die Daten zu erfassen sind, und die damit verbundenen Jahresemissionen.
-- 2.2 Kleinemittenten gemäss Artikel 55 Absatz 1 der Durchführungsverordnung (EU) 2018/2066[^417] können ihren Treibstoffverbrauch mit einem Instrument für Kleinemittenten gemäss Artikel 55 Absatz 2 der Durchführungsverordnung (EU) 2018/2066 schätzen.
+- 2.2 Kleinemittenten gemäss Artikel 55 Absatz 1 der Durchführungsverordnung (EU) 2018/2066[^423] können ihren Treibstoffverbrauch mit einem Instrument für Kleinemittenten gemäss Artikel 55 Absatz 2 der Durchführungsverordnung (EU) 2018/2066 schätzen.
 
 Anhang 18
 
@@ -3643,8 +3652,8 @@ Die Verifizierung der Monitoringberichte erfolgt in folgenden Schritten:
 
 - 4.1
   Die Verifizierungsstelle muss für die Verifizierungstätigkeit, für die sie beauftragt wird, akkreditiert sein gemäss:
-  - a. der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996<sup>[^418]</sup>; oder
-  - b. der Verordnung (EG) Nr. 765/2008<sup>[^419]</sup> sowie der Durchführungsverordnung (EU) 2018/2067<sup>[^420]</sup>.
+  - a. der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996<sup>[^424]</sup>; oder
+  - b. der Verordnung (EG) Nr. 765/2008<sup>[^425]</sup> sowie der Durchführungsverordnung (EU) 2018/2067<sup>[^426]</sup>.
 - 4.2 Sie muss vom Luftfahrzeugbetreiber unabhängig sein und ihre Aufgaben professionell und objektiv durchführen.
 - 4.3 Sie muss über nachweisbare fachliche Kompetenzen im Zusammenhang mit der Verifizierung von CO<sub>2</sub>-Emissionsdaten im Bereich des Luftverkehrs verfügen und vertraut sein mit dem Zustandekommen aller Informationen für den Monitoringbericht, insbesondere im Hinblick auf die Sammlung, messtechnische Erhebung, Berechnung und Übermittlung von Daten.
 - 4.4 Sie muss vertraut sein mit allen relevanten Bestimmungen sowie den geltenden Rechts- und Verwaltungsvorschriften.
@@ -3663,411 +3672,417 @@ Die Verifizierung der Monitoringberichte erfolgt in folgenden Schritten:
 [^10]: Ausdruck gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311). Diese Anpassung wurde im ganzen Text vorgenommen.
 [^11]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
 [^12]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^13]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^13]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 581).
 [^14]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^15]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^15]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 581).
 [^16]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^17]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^17]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
 [^18]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^19]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^20]: SR 730.0
-[^21]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^22]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^23]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^24]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^25]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^26]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^27]: SR 730.0
-[^28]: AS 2014 3293
-[^29]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^30]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^31]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^32]: Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6753).
-[^33]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293). Die Berichtigung vom 9. Dez. 2014 betrifft nur den französischen Text (AS 2014 4437).
-[^34]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^19]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^20]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^21]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 581).
+[^22]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^23]: SR 730.0
+[^24]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^25]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 581).
+[^26]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^27]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^28]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^29]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^30]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^31]: SR 730.0
+[^32]: AS 2014 3293
+[^33]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^34]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
 [^35]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^36]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^37]: SR 730.0
-[^38]: AS 2014 3293
-[^39]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^40]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^41]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^42]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^43]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^44]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^45]: Ausdruck gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^46]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^36]: Aufgehoben durch Ziff. I der V vom 1. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6753).
+[^37]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293). Die Berichtigung vom 9. Dez. 2014 betrifft nur den französischen Text (AS 2014 4437).
+[^38]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^39]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^40]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^41]: SR 730.0
+[^42]: AS 2014 3293
+[^43]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^44]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^45]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^46]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
 [^47]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^48]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^49]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^50]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^51]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^52]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^53]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^54]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^55]: SR 741.511
-[^56]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^57]: Verordnung (EU) 2018/858 des Europäischen Parlaments und des Rates vom 30. Mai 2018 über die Genehmigung und die Marktüberwachung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, zur Änderung der Verordnungen (EG) Nr. 715/2007 und (EG) Nr. 595/2009 und zur Aufhebung der Richtlinie 2007/46/EG, ABl. L 151 vom 14.6.2018, S. 1; zuletzt geändert durch Verordnung (EU) 2019/2144, ABl. L 325 vom 16.12.2019, S. 1.
-[^58]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^59]: SR 741.41
-[^60]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2019/543, ABl. L 95 vom 4.4.2019, S. 1.
-[^61]: Siehe Fussnote zu Art. 17 Abs. 2 Bst. b.
+[^48]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^49]: Ausdruck gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^50]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^51]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^52]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^53]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^54]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^55]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^56]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^57]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^58]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^59]: SR 741.511
+[^60]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^61]: Verordnung (EU) 2018/858 des Europäischen Parlaments und des Rates vom 30. Mai 2018 über die Genehmigung und die Marktüberwachung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, zur Änderung der Verordnungen (EG) Nr. 715/2007 und (EG) Nr. 595/2009 und zur Aufhebung der Richtlinie 2007/46/EG, ABl. L 151 vom 14.6.2018, S. 1; zuletzt geändert durch Verordnung (EU) 2019/2144, ABl. L 325 vom 16.12.2019, S. 1.
 [^62]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^63]: Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Typengenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr. 715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG, 2005/55/EG und 2005/78/EG, ABl. L 188 vom 18.7.2009, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 133/2014, ABl. L 47 vom 18.2.2014, S. 1.
-[^64]: Siehe Fussnote zu Art. 17a Abs. 2.
-[^65]: Siehe Fussnote zu Art. 17 Abs. 2 Bst. b.
-[^66]: Die Berichtigung vom 25. Okt. 2023 betrifft nur den französischen Text (AS 2023 605).
-[^67]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^68]: Siehe Fussnote zu Art. 17b Abs. 2.
-[^69]: Siehe Fussnote zu Art. 17a Abs. 2.
-[^70]: Siehe Fussnote zu Art. 17 Abs. 2 Bst. b.
-[^71]: Ursprünglich: Art. 17a. Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^72]: SR 631.0
-[^73]: Ursprünglich: Art. 17a, dann Art. 17abis. Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^74]: Ursprünglich: Art. 17b. Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^75]: Verordnung (EU) Nr. 2017/1151 der Kommission vom 1. Juni 2017 zur Ergänzung der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, der Verordnung (EG) Nr. 692/2008 der Kommission sowie der Verordnung (EU) Nr. 1230/2012 der Kommission und zur Aufhebung der Verordnung (EG) Nr. 692/2008 der Kommission, ABl. L 175 vom 7.7.2017, S. 1; zuletzt geändert durch Verordnung (EU) 2020/49, ABl. L 17 vom 22.1.2020, S. 1.
-[^76]: Durchführungsverordnung (EU) 2017/1152 der Kommission vom 2. Juni 2017 zur Festlegung eines Verfahrens für die Ermittlung der Korrelationsparameter, die erforderlich sind, um der Änderung des Regelprüfverfahrens in Bezug auf leichte Nutzfahrzeuge Rechnung zu tragen, und zur Änderung der Durchführungsverordnung (EU) Nr. 293/2012, ABl. L 175 vom 7.7.2017, S. 644; zuletzt geändert durch Durchführungsverordnung (EU) 2019/1839, ABl. L 282 vom 4.11.2019, S. 1.
-[^77]: Durchführungsverordnung (EU) 2017/1153 der Kommission vom 2. Juni 2017 zur Festlegung eines Verfahrens für die Ermittlung der Korrelationsparameter, die erforderlich sind, um der Änderung des Regelprüfverfahrens Rechnung zu tragen, und zur Änderung der Verordnung (EU) Nr. 1014/2010, ABl. L 175 vom 7.7.2017, S. 679; zuletzt geändert durch Durchführungsverordnung (EU) 2019/1840, ABl. L 282 vom 4.11.2019, S. 9.
-[^78]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 311).
-[^79]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 311).
-[^80]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 311).
-[^81]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^82]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^83]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^84]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^85]: Siehe Fussnote zu Art. 17a Abs. 2.
-[^86]: Siehe Fussnote zu Art. 17 Abs. 2 Bst. b.
-[^87]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022 (AS 2022 311).
+[^63]: SR 741.41
+[^64]: Verordnung (EU) 2018/858 des Europäischen Parlaments und des Rates vom 30. Mai 2018 über die Genehmigung und die Marktüberwachung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, zur Änderung der Verordnungen (EG) Nr. 715/2007 und (EG) Nr. 595/2009 und zur Aufhebung der Richtlinie 2007/46/EG, ABl. L 151 vom 14.6.2018, S. 1; zuletzt geändert durch Verordnung (EU) 2019/2144, ABl. L 325 vom 16.12.2019, S. 1.
+[^65]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 581).
+[^66]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^67]: Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Typengenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr. 715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG, 2005/55/EG und 2005/78/EG, ABl. L 188 vom 18.7.2009, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 133/2014, ABl. L 47 vom 18.2.2014, S. 1.
+[^68]: Siehe Fussnote zu Art. 17a Abs. 2.
+[^69]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 581).
+[^70]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^71]: Siehe Fussnote zu Art. 17b Abs. 2.
+[^72]: Siehe Fussnote zu Art. 17a Abs. 2.
+[^73]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 581).
+[^74]: Ursprünglich: Art. 17a. Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^75]: SR 631.0
+[^76]: Ursprünglich: Art. 17a, dann Art. 17abis. Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^77]: Ursprünglich: Art. 17b. Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^78]: Verordnung (EU) Nr. 2017/1151 der Kommission vom 1. Juni 2017 zur Ergänzung der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, der Verordnung (EG) Nr. 692/2008 der Kommission sowie der Verordnung (EU) Nr. 1230/2012 der Kommission und zur Aufhebung der Verordnung (EG) Nr. 692/2008 der Kommission, ABl. L 175 vom 7.7.2017, S. 1; zuletzt geändert durch Verordnung (EU) 2020/49, ABl. L 17 vom 22.1.2020, S. 1.
+[^79]: Durchführungsverordnung (EU) 2017/1152 der Kommission vom 2. Juni 2017 zur Festlegung eines Verfahrens für die Ermittlung der Korrelationsparameter, die erforderlich sind, um der Änderung des Regelprüfverfahrens in Bezug auf leichte Nutzfahrzeuge Rechnung zu tragen, und zur Änderung der Durchführungsverordnung (EU) Nr. 293/2012, ABl. L 175 vom 7.7.2017, S. 644; zuletzt geändert durch Durchführungsverordnung (EU) 2019/1839, ABl. L 282 vom 4.11.2019, S. 1.
+[^80]: Durchführungsverordnung (EU) 2017/1153 der Kommission vom 2. Juni 2017 zur Festlegung eines Verfahrens für die Ermittlung der Korrelationsparameter, die erforderlich sind, um der Änderung des Regelprüfverfahrens Rechnung zu tragen, und zur Änderung der Verordnung (EU) Nr. 1014/2010, ABl. L 175 vom 7.7.2017, S. 679; zuletzt geändert durch Durchführungsverordnung (EU) 2019/1840, ABl. L 282 vom 4.11.2019, S. 9.
+[^81]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 311).
+[^82]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 581).
+[^83]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 311).
+[^84]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2023 (AS 2022 311).
+[^85]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^86]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^87]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
 [^88]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^89]: SR 741.511
-[^90]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^91]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^92]: SR 730.02
-[^93]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^89]: Siehe Fussnote zu Art. 17a Abs. 2.
+[^90]: Siehe Fussnote zu Art. 17 Abs. 2 Bst. b.
+[^91]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022 (AS 2022 311).
+[^92]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^93]: SR 741.511
 [^94]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^95]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^95]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 581).
 [^96]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^97]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^98]: Siehe Fussnote zu Art. 24 Abs. 3 Bst. a Ziff. 3.
-[^99]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^100]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^101]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^102]: Aufgehoben durch Ziff. I der V vom 24. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 859).
-[^103]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^104]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^105]: Aufgehoben durch Ziff. I der V vom 24. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 859).
-[^106]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^107]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022 (AS 2022 311).
-[^108]: SR 725.13
-[^109]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^110]: Ausdruck gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335). Diese Änd. wurde im ganzen Erlass berücksichtigt. Die Berichtigung vom 4. März 2022 betrifft nur den französischen Text (AS 2022 150).
-[^111]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^112]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^113]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^114]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^97]: SR 730.02
+[^98]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^99]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^100]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^101]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^102]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^103]: Siehe Fussnote zu Art. 24 Abs. 3 Bst. a Ziff. 3.
+[^104]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^105]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^106]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^107]: Aufgehoben durch Ziff. I der V vom 24. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 859).
+[^108]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^109]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^110]: Aufgehoben durch Ziff. I der V vom 24. Nov. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 859).
+[^111]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^112]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022 (AS 2022 311).
+[^113]: SR 725.13
+[^114]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 581).
 [^115]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^116]: SR 734.722
-[^117]: Eingefügt durch Anhang Ziff. II 1 der Winterreserveverordnung vom 25. Jan. 2023, in Kraft vom 15. Febr. 2023 bis zum 31. Dez. 2026 (AS 2023 43).
-[^118]: Fassung gemäss Anhang Ziff. II 1 der Winterreserveverordnung vom 25. Jan. 2023, in Kraft vom 15. Febr. 2023 bis zum 31. Dez. 2026 (AS 2023 43).
-[^119]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^120]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^121]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
-[^122]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^123]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^124]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^125]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^126]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^127]: Fassung gemäss Anhang 6 Ziff. 2 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5699).
-[^128]: SR 814.600
+[^116]: Ausdruck gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335). Diese Änd. wurde im ganzen Erlass berücksichtigt. Die Berichtigung vom 4. März 2022 betrifft nur den französischen Text (AS 2022 150).
+[^117]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^118]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^119]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^120]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^121]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^122]: SR 734.722
+[^123]: Eingefügt durch Anhang Ziff. II 1 der Winterreserveverordnung vom 25. Jan. 2023, in Kraft vom 15. Febr. 2023 bis zum 31. Dez. 2026 (AS 2023 43).
+[^124]: Fassung gemäss Anhang Ziff. II 1 der Winterreserveverordnung vom 25. Jan. 2023, in Kraft vom 15. Febr. 2023 bis zum 31. Dez. 2026 (AS 2023 43).
+[^125]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^126]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^127]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
+[^128]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^129]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^130]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^131]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^132]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^133]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^134]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^135]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^136]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^137]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^138]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^139]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^140]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^141]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^142]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
-[^143]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^144]: SR 748.01
+[^130]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^131]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^132]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^133]: Fassung gemäss Anhang 6 Ziff. 2 der Abfallverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5699).
+[^134]: SR 814.600
+[^135]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^136]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^137]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^138]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^139]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^140]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^141]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^142]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^143]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^144]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^145]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^146]: SR 0.814.011.268
-[^147]: [AS 2017 3477; 2019 1477]
-[^148]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^149]: Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
-[^150]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^151]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^152]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^153]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^154]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^155]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^156]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^157]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^158]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^146]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^147]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^148]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
+[^149]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^150]: SR 748.01
+[^151]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^152]: SR 0.814.011.268
+[^153]: [AS 2017 3477; 2019 1477]
+[^154]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^155]: Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
+[^156]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^157]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^158]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
 [^159]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^160]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^161]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^162]: [AS 2017 3477; 2019 1477]
-[^163]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^164]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^165]: Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates vom 13. Oktober 2003 über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG des Rates, ABl. L 275 vom 25.10.2003, S. 32; zuletzt geändert durch Richtlinie (EU) 2018/410, ABl. L 76 vom 19.3.2018, S. 3.
-[^166]: Durchführungsverordnung (EU) 2018/2066 der Kommission vom 19. Dezember 2018 über die Überwachung von und die Berichterstattung über Treibhausgasemissionen gemäß der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates und zur Änderung der Verordnung (EU) Nr. 601/2012 der Kommission, ABl. L 334 vom 31.12.2018, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2020/2085, ABl. L 423 vom 15.12.2020, S. 37.
+[^160]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^161]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^162]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^163]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^164]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^165]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^166]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
 [^167]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^168]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^169]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^170]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^171]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^172]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^173]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^174]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^175]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^176]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^177]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^178]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^179]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^180]: SR 0.814.011.268
-[^181]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019 (AS 2019 4335). Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
+[^168]: [AS 2017 3477; 2019 1477]
+[^169]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^170]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^171]: Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates vom 13. Oktober 2003 über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG des Rates, ABl. L 275 vom 25.10.2003, S. 32; zuletzt geändert durch Richtlinie (EU) 2018/410, ABl. L 76 vom 19.3.2018, S. 3.
+[^172]: Durchführungsverordnung (EU) 2018/2066 der Kommission vom 19. Dezember 2018 über die Überwachung von und die Berichterstattung über Treibhausgasemissionen gemäß der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates und zur Änderung der Verordnung (EU) Nr. 601/2012 der Kommission, ABl. L 334 vom 31.12.2018, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2020/2085, ABl. L 423 vom 15.12.2020, S. 37.
+[^173]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^174]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^175]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^176]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^177]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^178]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^179]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^180]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^181]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^182]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^183]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^184]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^185]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^186]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^187]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^188]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^189]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^190]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^191]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^192]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^193]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^194]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^195]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^196]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^197]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^198]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^199]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^200]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^201]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^183]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^184]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^185]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^186]: SR 0.814.011.268
+[^187]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019 (AS 2019 4335). Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
+[^188]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^189]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^190]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^191]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^192]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^193]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^194]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^195]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^196]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^197]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^198]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^199]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^200]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^201]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
 [^202]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^203]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^204]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^205]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^206]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^207]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^208]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^209]: SR 0.814.011.268
-[^210]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^211]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^212]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^203]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^204]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^205]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^206]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^207]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^208]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^209]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^210]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^211]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^212]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^213]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^214]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^215]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^216]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^217]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^218]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^219]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^220]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^221]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 1. Jan. 2022 (AS 2022 311).
+[^214]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^215]: SR 0.814.011.268
+[^216]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^217]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^218]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^219]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^220]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^221]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^222]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^223]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^224]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^225]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^226]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^227]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 1. Jan. 2022 (AS 2022 311).
-[^228]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^229]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2473).
+[^228]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^229]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^230]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^231]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^231]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^232]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^233]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^234]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^235]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^233]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 1. Jan. 2022 (AS 2022 311).
+[^234]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^235]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2473).
 [^236]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^237]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017 (AS 2017 6753). Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^238]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^239]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^240]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^237]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^238]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^239]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^240]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
 [^241]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^242]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^243]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^244]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^242]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^243]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017 (AS 2017 6753). Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^244]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
 [^245]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^246]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017 (AS 2017 6753). Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^247]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^248]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^246]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^247]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^248]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
 [^249]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^250]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^250]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
 [^251]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^252]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^253]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^254]: Aufgehoben durch Ziff. I der V vom 13. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4335).
-[^255]: SR 641.61
-[^256]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022 (AS 2022 311).
-[^257]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022 (AS 2022 311).
-[^258]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^259]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 1. Jan. 2022 (AS 2022 311).
-[^260]: Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
-[^261]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^262]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^252]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017 (AS 2017 6753). Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^253]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^254]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^255]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^256]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^257]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^258]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^259]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^260]: Aufgehoben durch Ziff. I der V vom 13. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4335).
+[^261]: SR 641.61
+[^262]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022 (AS 2022 311).
 [^263]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022 (AS 2022 311).
-[^264]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022 (AS 2022 311).
-[^265]: SR 641.61
-[^266]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^264]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^265]: Aufgehoben durch Ziff. I der V vom 4. Mai 2022, mit Wirkung seit 1. Jan. 2022 (AS 2022 311).
+[^266]: Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
 [^267]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^268]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^269]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^270]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^271]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^272]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^273]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^268]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 581).
+[^269]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022 (AS 2022 311).
+[^270]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 581).
+[^271]: SR 641.61
+[^272]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^273]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
 [^274]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^275]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^275]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
 [^276]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^277]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^278]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^279]: SR 814.600
-[^280]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^277]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^278]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^279]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^280]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^281]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^282]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^283]: Augehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
-[^284]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^285]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^286]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^287]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017 (AS 2017 6753). Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^288]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^289]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^282]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^283]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^284]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^285]: SR 814.600
+[^286]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^287]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^288]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^289]: Augehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
 [^290]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^291]: SR 730.0
-[^292]: Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
-[^293]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
-[^294]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
-[^295]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^296]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^297]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
-[^298]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
-[^299]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^300]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^301]: SR 730.01
+[^291]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^292]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^293]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017 (AS 2017 6753). Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^294]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^295]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^296]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^297]: SR 730.0
+[^298]: Aufgehoben durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
+[^299]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
+[^300]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
+[^301]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
 [^302]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^303]: SR 730.01
-[^304]: SR 730.0
-[^305]: SR 730.01
-[^306]: SR 730.01
-[^307]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^308]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^309]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^310]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^311]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^312]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^313]: SR 616.1
-[^314]: SR 952.0
-[^315]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^316]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^317]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^318]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^319]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^320]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^321]: SR 814.014
-[^322]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^323]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^324]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^325]: SR 832.10
-[^326]: SR 833.1
-[^327]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^328]: SR 814.018
+[^303]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
+[^304]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
+[^305]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^306]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^307]: SR 730.01
+[^308]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^309]: SR 730.01
+[^310]: SR 730.0
+[^311]: SR 730.01
+[^312]: SR 730.01
+[^313]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^314]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^315]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^316]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^317]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^318]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^319]: SR 616.1
+[^320]: SR 952.0
+[^321]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^322]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^323]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^324]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^325]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^326]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^327]: SR 814.014
+[^328]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^329]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^330]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^331]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^332]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^333]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^334]: SR 412.10
-[^335]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^336]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^337]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
-[^338]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^339]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^340]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^330]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^331]: SR 832.10
+[^332]: SR 833.1
+[^333]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^334]: SR 814.018
+[^335]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^336]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^337]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^338]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^339]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^340]: SR 412.10
 [^341]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^342]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^343]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^344]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6081).
-[^345]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^346]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^347]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^348]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^349]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^350]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^351]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
-[^352]: SR 152.1
-[^353]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^354]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^355]: SR 0.814.011.268
-[^356]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3477).
-[^357]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3477).
-[^358]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^359]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^342]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^343]: Fassung gemäss Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^344]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^345]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^346]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 311).
+[^347]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^348]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^349]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^350]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 581).
+[^351]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^352]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^353]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^354]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^355]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^356]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^357]: Fassung gemäss Anhang Ziff. 1 der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4479).
+[^358]: SR 152.1
+[^359]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
 [^360]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^361]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^362]: Durchführungsverordnung (EU) 2021/447 der Kommission vom 12. März 2021 zur Festlegung angepasster Benchmarkwerte für die kostenlose Zuteilung von Emissionszertifikaten für den Zeitraum 2021–2025 gemäß Artikel 10a Absatz 2 der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates, Fassung gemäss ABl. L 87 vom 15.3.2021, S. 29.
-[^363]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^364]: Delegierter Beschluss (EU) 2019/708 der Kommission vom 15. Februar 2019 zur Ergänzung der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates hinsichtlich der Festlegung der Sektoren und Teilsektoren, bei denen davon ausgegangen wird, dass für sie im Zeitraum 2021–2030 ein Risiko der Verlagerung von CO2-Emissionen besteht, Fassung gemäss ABl. L 120 vom 8.5.2019, S. 20.
-[^365]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^366]: Verordnung (EG) Nr. 748/2009 der Kommission vom 5. August 2009 über die Liste der Luftfahrzeugbetreiber, die am oder nach dem 1. Januar 2006 einer Luftverkehrstätigkeit im Sinne von Anhang I der Richtlinie 2003/87/EG nachgekommen sind, mit Angabe des für die einzelnen Luftfahrzeugbetreiber zuständigen Verwaltungsmitgliedstaats, ABl. L 219 vom 22.8.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2018/336, ABl. L 70 vom 13.3.2018, S. 1.
-[^367]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^368]: SR 0.814.011.268
-[^369]: [AS 2005 3581; 2007 2915 Art. 33; 2012 1195]
-[^370]: [AS 2007 2915; 2009 5945; 2010 953 2167; 2011 17 Art. 6, 1945, 3331 Anhang 3 Ziff. 15; 2012 355 Art. 29]
-[^371]: [AS 2007 4531; 2011 6205]
-[^372]: [AS 2011 17]
-[^373]: [AS 2012 355, 1817]
-[^374]: Die Änderung kann unter AS 2012 7005 konsultiert werden.
-[^375]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^376]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^377]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^378]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^379]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^380]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^381]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^382]: Aufgehoben durch Ziff. I der V vom 8. Okt. 2014, mit Wirkung seit 1. Dez. 2014 (AS 2014 3293).
-[^383]: Aufgehoben durch Ziff. I der V vom 13. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4335).
-[^384]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
-[^385]: SR 0.814.011
-[^386]: Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2473).
-[^387]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^388]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
-[^389]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 6753).
-[^390]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
-[^391]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
-[^392]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022, Art. 146m seit 1. Juni 2022 (AS 2022 311).
-[^393]: SR 0.814.01
-[^394]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2022, mit Wirkung seit 1. Okt. 2022 (AS 2022 513).
-[^395]: Eingefügt durch Ziff. I der V vom 16. Sept. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 513).
-[^396]: Eingefügt durch Ziff. I der V vom 16. Sept. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 513).
-[^397]: Eingefügt durch Anhang Ziff. II 1 der Winterreserveverordnung vom 25. Jan. 2023, in Kraft vom 15. Febr. 2023 bis zum 31. Dez. 2026 (AS 2023 43).
-[^398]: SR 734.722
-[^399]: SR 0.814.011
-[^400]: SR 641.61
-[^401]: SR 641.611
-[^402]: SR 916.171
-[^403]: SR 730.03
-[^404]: SR 730.01
-[^405]: SR 730.03
-[^406]: SR 941.210
-[^407]: SR 814.600
-[^408]: Delegierter Beschluss (EU) 2019/708 der Kommission vom 15. Februar 2019 zur Ergänzung der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates hinsichtlich der Festlegung der Sektoren und Teilsektoren, bei denen davon ausgegangen wird, dass für sie im Zeitraum 2021–2030 ein Risiko der Verlagerung von CO2-Emissionen besteht, Fassung gemäss ABl. L 120 vom 8.5.2019, S. 20.
-[^409]: SR 814.600
-[^410]: SR 632.10 Anhang
-[^411]: SR 632.10 Anhang
-[^412]: SR 510.62
-[^413]: SR 510.624
-[^414]: SR 0.748.0
-[^415]: Siehe Fussnote zu Art. 135 Bst. f.
-[^416]: Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. L 328 vom 21.12.2018, S. 82.
-[^417]: Siehe Fussnote zu Art. 52 Abs. 5.
-[^418]: SR 946.512
-[^419]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. L 218 vom 13.8.2008, S. 30, zuletzt geändert durch Verordnung (EU) 2019/1020, ABl. L 169 vom 25.6.2019, S. 1.
-[^420]: Durchführungsverordnung (EU) 2018/2067 der Kommission vom 19. Dezember 2018 über die Prüfung von Daten und die Akkreditierung von Prüfstellen gemäss der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates, ABl. L 334 vom 31.12.2018, S. 94, zuletzt geändert durch Durchführungsverordnung (EU) 2020/2084, ABl. L 423 vom 15.12.2020, S. 23.
+[^361]: SR 0.814.011.268
+[^362]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3477).
+[^363]: Eingefügt durch Ziff. I der V vom 21. Sept. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3477).
+[^364]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^365]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^366]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^367]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014 (AS 2014 3293). Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^368]: Durchführungsverordnung (EU) 2021/447 der Kommission vom 12. März 2021 zur Festlegung angepasster Benchmarkwerte für die kostenlose Zuteilung von Emissionszertifikaten für den Zeitraum 2021–2025 gemäß Artikel 10a Absatz 2 der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates, Fassung gemäss ABl. L 87 vom 15.3.2021, S. 29.
+[^369]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^370]: Delegierter Beschluss (EU) 2019/708 der Kommission vom 15. Februar 2019 zur Ergänzung der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates hinsichtlich der Festlegung der Sektoren und Teilsektoren, bei denen davon ausgegangen wird, dass für sie im Zeitraum 2021–2030 ein Risiko der Verlagerung von CO2-Emissionen besteht, Fassung gemäss ABl. L 120 vom 8.5.2019, S. 20.
+[^371]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^372]: Verordnung (EG) Nr. 748/2009 der Kommission vom 5. August 2009 über die Liste der Luftfahrzeugbetreiber, die am oder nach dem 1. Januar 2006 einer Luftverkehrstätigkeit im Sinne von Anhang I der Richtlinie 2003/87/EG nachgekommen sind, mit Angabe des für die einzelnen Luftfahrzeugbetreiber zuständigen Verwaltungsmitgliedstaats, ABl. L 219 vom 22.8.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2018/336, ABl. L 70 vom 13.3.2018, S. 1.
+[^373]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^374]: SR 0.814.011.268
+[^375]: [AS 2005 3581; 2007 2915 Art. 33; 2012 1195]
+[^376]: [AS 2007 2915; 2009 5945; 2010 953 2167; 2011 17 Art. 6, 1945, 3331 Anhang 3 Ziff. 15; 2012 355 Art. 29]
+[^377]: [AS 2007 4531; 2011 6205]
+[^378]: [AS 2011 17]
+[^379]: [AS 2012 355, 1817]
+[^380]: Die Änderung kann unter AS 2012 7005 konsultiert werden.
+[^381]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^382]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^383]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^384]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^385]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^386]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^387]: Eingefügt durch Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
+[^388]: Aufgehoben durch Ziff. I der V vom 8. Okt. 2014, mit Wirkung seit 1. Dez. 2014 (AS 2014 3293).
+[^389]: Aufgehoben durch Ziff. I der V vom 13. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4335).
+[^390]: Eingefügt durch Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
+[^391]: SR 0.814.011
+[^392]: Eingefügt durch Ziff. I der V vom 22. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2473).
+[^393]: Fassung gemäss Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^394]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6753).
+[^395]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 6753).
+[^396]: Eingefügt durch Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
+[^397]: Eingefügt durch Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 859).
+[^398]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022, Art. 146m seit 1. Juni 2022 (AS 2022 311).
+[^399]: SR 0.814.01
+[^400]: Aufgehoben durch Ziff. I der V vom 16. Sept. 2022, mit Wirkung seit 1. Okt. 2022 (AS 2022 513).
+[^401]: Eingefügt durch Ziff. I der V vom 16. Sept. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 513).
+[^402]: Eingefügt durch Ziff. I der V vom 16. Sept. 2022, in Kraft seit 1. Okt. 2022 (AS 2022 513).
+[^403]: Eingefügt durch Anhang Ziff. II 1 der Winterreserveverordnung vom 25. Jan. 2023, in Kraft vom 15. Febr. 2023 bis zum 31. Dez. 2026 (AS 2023 43).
+[^404]: SR 734.722
+[^405]: SR 0.814.011
+[^406]: SR 641.61
+[^407]: SR 641.611
+[^408]: SR 641.61
+[^409]: SR 916.171
+[^410]: SR 730.03
+[^411]: SR 941.210
+[^412]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^413]: SR 814.600
+[^414]: Delegierter Beschluss (EU) 2019/708 der Kommission vom 15. Februar 2019 zur Ergänzung der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates hinsichtlich der Festlegung der Sektoren und Teilsektoren, bei denen davon ausgegangen wird, dass für sie im Zeitraum 2021–2030 ein Risiko der Verlagerung von CO2-Emissionen besteht, Fassung gemäss ABl. L 120 vom 8.5.2019, S. 20.
+[^415]: SR 814.600
+[^416]: SR 632.10 Anhang
+[^417]: SR 632.10 Anhang
+[^418]: SR 510.62
+[^419]: SR 510.624
+[^420]: SR 0.748.0
+[^421]: Siehe Fussnote zu Art. 135 Bst. f.
+[^422]: Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. L 328 vom 21.12.2018, S. 82.
+[^423]: Siehe Fussnote zu Art. 52 Abs. 5.
+[^424]: SR 946.512
+[^425]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. L 218 vom 13.8.2008, S. 30, zuletzt geändert durch Verordnung (EU) 2019/1020, ABl. L 169 vom 25.6.2019, S. 1.
+[^426]: Durchführungsverordnung (EU) 2018/2067 der Kommission vom 19. Dezember 2018 über die Prüfung von Daten und die Akkreditierung von Prüfstellen gemäss der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates, ABl. L 334 vom 31.12.2018, S. 94, zuletzt geändert durch Durchführungsverordnung (EU) 2020/2084, ABl. L 423 vom 15.12.2020, S. 23.
