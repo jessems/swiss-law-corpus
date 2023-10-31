@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Verordnung vom 24. Mai 2006 über das Öffentlichkeitsprinzip der Verwaltung (Öffentlichkeitsverordnung, VBGÖ)"
 short: "VBGÖ"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230901-de-xml-7.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2006-356-20231101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Öffentlichkeitsprinzip der Verwaltung
 
 (Öffentlichkeitsverordnung, VBGÖ)
 
-vom 24. Mai 2006 (Stand am 1. September 2023)
+vom 24. Mai 2006 (Stand am 1. November 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -28,7 +28,7 @@ verordnet:
 
 ###### Art. 1
 
-- [tab] <sup>1</sup> Als kommerziell genutztes Dokument gilt jede Information, die eine Behörde gegen Entgelt anbietet, einschliesslich der Informationen, die unmittelbar der Herstellung von Produkten dienen.
+<sup>1</sup> Als kommerziell genutztes Dokument gilt jede Information, die eine Behörde gegen Entgelt anbietet, einschliesslich der Informationen, die unmittelbar der Herstellung von Produkten dienen.
 
 <sup>2</sup>
 
@@ -36,7 +36,8 @@ Als fertig gestellt gilt ein Dokument:
 
 - a. das von der Behörde, die es erstellt hat, unterzeichnet ist; oder
 - b. das von der Erstellerin oder dem Ersteller der Adressatin oder dem Adressaten definitiv übergeben wurde, namentlich zur Kenntnis- oder Stellungnahme oder als Entscheidgrundlage.
-- [tab] <sup>3</sup> Als zum persönlichen Gebrauch bestimmtes Dokument gilt jede Information, die dienstlichen Zwecken dient, deren Benutzung aber ausschliesslich der Autorin, dem Autoren oder einem eng begrenzten Personenkreis als Arbeitshilfsmittel vorbehalten ist, wie Notizen oder Arbeitskopien von Dokumenten.
+
+<sup>3</sup> Als zum persönlichen Gebrauch bestimmtes Dokument gilt jede Information, die dienstlichen Zwecken dient, deren Benutzung aber ausschliesslich der Autorin, dem Autoren oder einem eng begrenzten Personenkreis als Arbeitshilfsmittel vorbehalten ist, wie Notizen oder Arbeitskopien von Dokumenten.
 
 # 1a. Abschnitt:[^2] Geltungsbereich des BGÖ (Art. 2 BGÖ)
 
@@ -170,31 +171,33 @@ Die Parteien sind verpflichtet:
 - b. an der Suche nach einer Schlichtung mitzuwirken;
 - c. an der Schlichtungsverhandlung teilzunehmen; die Behörde nimmt an der Schlichtungsverhandlung durch die von ihr zur Vertretung ermächtigte Person teil.
 
-<sup>3</sup> Nimmt die Gesuchstellerin oder der Gesuchsteller nicht an der Schlichtungsverhandlung teil, so gilt der Schlichtungsantrag als zurückgezogen und erledigt.
+<sup>3</sup> Nimmt die Gesuchstellerin oder der Gesuchsteller nicht an der Schlichtungsverhandlung teil, so gilt der Schlichtungsantrag als zurückgezogen und das Schlichtungsverfahren wird abgeschrieben.[^16]
 
-<sup>4</sup> Weigern sich die Parteien, an der Suche nach einer Schlichtung mitzuwirken oder verzögern sie das Schlichtungsverfahren missbräuchlich, so kann der EDÖB feststellen, dass die Schlichtung nicht zustande gekommen ist.[^16]
+<sup>4</sup> Weigern sich die Parteien, an der Suche nach einer Schlichtung mitzuwirken oder verzögern sie das Schlichtungsverfahren missbräuchlich, so kann der EDÖB feststellen, dass die Schlichtung nicht zustande gekommen ist.[^17]
 
 ###### Art. 13 Empfehlung (Art. 14 BGÖ)
 
-<sup>1</sup> In der Empfehlung weist der EDÖB insbesondere darauf hin, dass die am Schlichtungsverfahren Beteiligten von der zuständigen Behörde eine Verfügung nach Artikel 15 BGÖ verlangen können, und teilt ihnen mit, welche Frist sie dafür einhalten müssen.[^17]
+<sup>1</sup> In der Empfehlung weist der EDÖB insbesondere darauf hin, dass die am Schlichtungsverfahren Beteiligten von der zuständigen Behörde eine Verfügung nach Artikel 15 BGÖ verlangen können, und teilt ihnen mit, welche Frist sie dafür einhalten müssen.[^18]
 
 <sup>2</sup> Die Empfehlung darf keine Informationen enthalten, die eines der geschützten Interessen nach Artikel 7 Absatz 1 BGÖ beeinträchtigen könnten.
 
-<sup>3</sup> Der EDÖB veröffentlicht die Empfehlungen und trifft dabei geeignete Massnahmen, um den Schutz der Daten der am Schlichtungsverfahren beteiligten natürlichen und juristischen Personen sicherzustellen.[^18]
+<sup>3</sup> Der EDÖB veröffentlicht die Empfehlungen und trifft dabei geeignete Massnahmen, um den Schutz der Daten der am Schlichtungsverfahren beteiligten natürlichen und juristischen Personen sicherzustellen.[^19]
 
-<sup>4</sup> Ist der Schutz der Daten nach Absatz 3 nicht möglich, so verzichtet der EDÖB auf die Veröffentlichung der Empfehlung.[^19]
+<sup>4</sup> Ist der Schutz der Daten nach Absatz 3 nicht möglich, so verzichtet der EDÖB auf die Veröffentlichung der Empfehlung.[^20]
 
-###### Art. 13a[^20] Information des EDÖB durch die Behörde (Art. 15 und 16 BGÖ)
+###### Art. 13a[^21] Information des EDÖB durch die Behörde (Art. 15 und 16 BGÖ)
 
 Die Verwaltungseinheiten der zentralen Bundesverwaltung stellen dem EDÖB eine Kopie ihrer Verfügung und allfällige Entscheide der Beschwerdeinstanzen zu.
 
 # 5. Abschnitt: Gebühren
 
-###### Art. 14 Grundsatz
+###### Art. 14[^22] Grundsätze (Art. 17 Abs. 2 BGÖ)
 
-Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^21].
+<sup>1</sup> Erfordert die Bearbeitung eines Zugangsgesuchs durch die Behörde mehr als 8 Stunden Arbeitsaufwand, so kann eine Gebühr erhoben werden. Für die Gebührenbemessung wird nur der Zeitaufwand berücksichtigt, der 8 Stunden überschreitet.
 
-###### Art. 15 Erlass oder Reduktion der Gebühren (Art. 17 Abs. 2 und 3 BGÖ)
+<sup>2</sup> Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^23].
+
+###### Art. 15 Erlass oder Reduktion der Gebühren (Art. 17 Abs. 2 BGÖ)[^24]
 
 <sup>1</sup> Die Behörde verzichtet auf die Erhebung von Gebühren, wenn die Kosten der Gebührenerhebung den Gebührenbetrag übersteigen. Eine Gebühr von weniger als 100 Franken wird nicht verrechnet.
 
@@ -202,19 +205,19 @@ Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die 
 
 <sup>3</sup> Die Behörde kann auf die Gebührenerhebung verzichten oder die Gebühr reduzieren, wenn sie das Zugangsgesuch ablehnt oder den Zugang nur teilweise gewährt.
 
-<sup>4</sup> Erhebt die Behörde bei einem Zugangsgesuch von Medienschaffenden eine Gebühr, so reduziert sie diese um mindestens 50 Prozent. Sie kann auf die Reduktion verzichten, wenn das Zugangsgesuch eine besonders aufwendige Bearbeitung erfordert.[^22]
+<sup>4</sup> Erhebt die Behörde bei einem Zugangsgesuch von Medienschaffenden eine Gebühr, so reduziert sie diese um 50 Prozent.[^25]
 
-###### Art. 16 Gebührentarif und Information über voraussichtliche Kosten (Art. 17 Abs. 3 BGÖ)
+###### Art. 16 Gebührentarif und Information über voraussichtliche Kosten (Art. 17 Abs. 2 BGÖ)[^26]
 
 <sup>1</sup> Der Gebührentarif ist in Anhang 1 festgelegt.
 
-<sup>2</sup> Übersteigen die voraussichtlichen Kosten 100 Franken, so informiert die Behörde die Gesuchstellerin oder den Gesuchsteller über die zu erwartende Höhe der Gebühr. Bestätigt die Gesuchstellerin oder den Gesuchsteller das Gesuch nicht innert 10 Tagen, so gilt es als zurückgezogen. Die Behörde weist die Gesuchstellerin oder den Gesuchsteller darauf hin.
+<sup>2</sup> Die Behörde setzt der Gesuchstellerin oder dem Gesuchsteller mit der Information über die beabsichtigte Gebührenerhebung eine Frist von 10 Tagen, um das Zugangsgesuch zu bestätigen. Bleibt die Bestätigung aus, so gilt das Gesuch als zurückgezogen. Die Behörde weist die Gesuchstellerin oder den Gesuchsteller darauf hin.[^27]
 
 # 6. Abschnitt: Bewirtschaftung und Publikation amtlicher Dokumente sowie Information über amtliche Dokumente
 
 ###### Art. 17 Bewirtschaftung amtlicher Dokumente (Art. 21 Bst a BGÖ)
 
-Die Bewirtschaftung amtlicher Dokumente, namentlich ihre Registrierung, richtet sich nach Artikel 22 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^23] sowie den vom zuständigen Departement in Ausführung der Archivierungsgesetzgebung erlassenen Bestimmungen.
+Die Bewirtschaftung amtlicher Dokumente, namentlich ihre Registrierung, richtet sich nach Artikel 22 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^28] sowie den vom zuständigen Departement in Ausführung der Archivierungsgesetzgebung erlassenen Bestimmungen.
 
 ###### Art. 18 Information über amtliche Dokumente (Art. 21 Bst. b BGÖ)
 
@@ -244,11 +247,11 @@ Die Bundeskanzlei und die Departemente bezeichnen mindestens eine Beraterin oder
 
 ###### Art. 21
 
-Jede Behörde teilt dem EDÖB jährlich mit:[^24]
+Jede Behörde teilt dem EDÖB jährlich mit:[^29]
 
 - a. die Anzahl der im Berichtsjahr eingereichten Gesuche;
 - b. die Anzahl der angenommenen Gesuche und der ganz oder teilweise abgelehnten Gesuche;
-- c. den Gesamtbetrag der für den Zugang zu amtlichen Dokumenten nach dem Öffentlichkeitsgesetz einverlangten Gebühren.
+- c.[^30] den Gesamtbetrag der für den Zugang zu amtlichen Dokumenten nach dem Öffentlichkeitsgesetz einverlangten Gebühren sowie die Anzahl der Fälle, in denen eine Gebühr erhoben wurde.
 
 # 9. Abschnitt: Schlussbestimmungen
 
@@ -256,7 +259,7 @@ Jede Behörde teilt dem EDÖB jährlich mit:[^24]
 
 Die Änderung bisherigen Rechts wird in Anhang 2 geregelt.
 
-###### Art. 22a[^25] Übergangsbestimmung zur Änderung vom 20. April 2011
+###### Art. 22a[^31] Übergangsbestimmung zur Änderung vom 20. April 2011
 
 Für Schlichtungsanträge, die vor dem Inkrafttreten der Änderung vom 20. April 2011 eingereicht wurden, gilt das bisherige Recht.
 
@@ -283,6 +286,7 @@ Anhang 1
 | Elektronische Kopie auf maschinenlesbarem Datenträger gespeichert, zusätzlich zum allfälligen Seitenpreis |  |
 | – pro Diskette | [tab]5.— |
 | – pro CD-ROM oder DVD | [tab]35.— |
+| – pro USB-Datenträger | effektive Materialkosten |
 | Tonbandkassette oder Videokassette, bespielt durch die Behörde |  |
 | – pro Kassette | [tab]35.— |
 | Papierabzüge von Fotografien, Film 16 oder 35 mm kopiert auf <br>Videokassette sowie alle weiteren Kopien, die durch externe Partnerfirmen angefertigt werden müssen | nach Offerte |
@@ -302,7 +306,7 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^26]
+…[^32]
 
 [^1]: SR 152.3
 [^2]: Eingefügt durch Anhang Ziff. 1 der V vom 31. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 552).
@@ -319,14 +323,20 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^13]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^14]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^15]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^16]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^16]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 585).
 [^17]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^18]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^19]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^20]: Eingefügt durch Ziff. I der V vom 20. April 2011 (AS 2011 1741). Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^21]: SR 172.041.1
-[^22]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Sept. 2014 (AS 2014 2169).
-[^23]: SR 172.010.1
-[^24]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^25]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
-[^26]: Die Änderungen können unter AS 2006 2331 konsultiert werden.
+[^20]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^21]: Eingefügt durch Ziff. I der V vom 20. April 2011 (AS 2011 1741). Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^22]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 585).
+[^23]: SR 172.041.1
+[^24]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 585).
+[^25]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2169). Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 585).
+[^26]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 585).
+[^27]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 585).
+[^28]: SR 172.010.1
+[^29]: Fassung gemäss Anhang 2 Ziff. II 13 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^30]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 585).
+[^31]: Eingefügt durch Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juli 2011 (AS 2011 1741).
+[^32]: Die Änderungen können unter AS 2006 2331 konsultiert werden.
