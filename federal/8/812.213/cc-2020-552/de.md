@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/552"
 title: "Medizinprodukteverordnung vom 1. Juli 2020 (MepV)"
 short: "MepV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/552/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2020-552-20230901-de-xml-4.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/552/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2020-552-20231101-de-xml-26.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Medizinprodukteverordnung
 
 (MepV)
 
-vom 1. Juli 2020 (Stand am 1. September 2023)
+vom 1. Juli 2020 (Stand am 1. November 2023)
 
 Der Schweizerische Bundesrat
 
@@ -113,21 +113,21 @@ In dieser Verordnung bedeuten:
 - c. *Inbetriebnahme:* Zeitpunkt, zu dem erstmals ein gebrauchsfertiges Produkt, mit Ausnahme von Prüfprodukten, den Endanwenderinnen und Endanwendern zur Verwendung auf dem Schweizer Markt entsprechend seiner Zweckbestimmung zur Verfügung gestellt wird;
 - d. *Instandhaltung:* Massnahmen wie Wartung, Softwareupdates, Inspektion, Reparatur, Vorbereitung zur Erstverwendung sowie Aufbereitung zur Wiederverwendung, zur Erhaltung oder Wiederherstellung des funktionsfähigen Zustandes eines Produkts;
 - e. *Aufbereitung:* Verfahren, dem ein gebrauchtes Produkt unterzogen wird, damit es sicher wiederverwendet werden kann; zu diesem Verfahren gehören Reinigung, Desinfektion, Sterilisation und ähnliche Verfahren, insbesondere das Verpacken, der Transport und die Lagerung, sowie Prüfung und Wiederherstellung der technischen und funktionellen Sicherheit des gebrauchten Produkts;
-- f. *Hersteller:* jede natürliche oder juristische Person, die ein Produkt herstellt oder neu aufbereitet oder entwickeln, herstellen oder neu aufbereiten lässt und dieses Produkt unter ihrem eigenen Namen oder ihrer eigenen Marke vermarktet; die in Artikel 16 Absätze 1 und 2 der Verordnung (EU) 2017/<br> 745[^11] über Medizinprodukte (EU-MDR) aufgeführten Präzisierungen und Ausnahmen bleiben vorbehalten;
+- f.[^11] *Hersteller*: jede natürliche oder juristische Person, die ein Produkt herstellt oder neu aufbereitet oder entwickeln, herstellen oder neu aufbereiten lässt und dieses Produkt unter ihrem eigenen Namen oder ihrer eigenen Marke vermarktet; die in Artikel 16 Absätze 1 und 2 der Verordnung (EU) 2017/745[^12] über Medizinprodukte (EU-MDR) aufgeführten Präzisierungen und Ausnahmen bleiben vorbehalten;
 - g. *Bevollmächtigter:* jede in der Schweiz niedergelassene natürliche oder juristische Person, die von einem im Ausland ansässigen Hersteller schriftlich beauftragt wird, in seinem Namen bestimmte Aufgaben in Erfüllung von sich aus dieser Verordnung ergebenden Pflichten des Herstellers wahrzunehmen;
 - h. *Importeur:*jede in der Schweiz niedergelassene natürliche oder juristische Person, die ein Produkt aus dem Ausland auf dem Schweizer Markt in Verkehr bringt;
 - i. *Händler:* jede natürliche oder juristische Person in der Lieferkette, die ein Produkt bis zum Zeitpunkt der Inbetriebnahme auf dem Schweizer Markt bereitstellt, mit Ausnahme des Herstellers oder des Importeurs;
 - j. *Wirtschaftsakteur:* Hersteller, Bevollmächtigter, Importeur, Händler und die Person nach Artikel 22 Absätze 1 und 3 EU-MDR;
-- k. *Gesundheitseinrichtung:* Organisation, deren Hauptzweck in der Versorgung oder Behandlung von Patientinnen und Patienten oder der Förderung der <br> öffentlichen Gesundheit besteht;
-- l. *Spital:*Gesundheitseinrichtung, in der durch ärztliche und pflegerische Hilfeleistungen stationäre Behandlungen von Krankheiten oder stationäre Mass-nahmen der medizinischen Rehabilitation oder stationäre medizinische <br> Massnahmen zum Zwecke der Ästhetik durchgeführt werden;
+- k. *Gesundheitseinrichtung:* Organisation, deren Hauptzweck in der Versorgung oder Behandlung von Patientinnen und Patienten oder der Förderung der öffentlichen Gesundheit besteht;
+- l. *Spital:*Gesundheitseinrichtung, in der durch ärztliche und pflegerische Hilfeleistungen stationäre Behandlungen von Krankheiten oder stationäre Massnahmen der medizinischen Rehabilitation oder stationäre medizinische Massnahmen zum Zwecke der Ästhetik durchgeführt werden;
 - m. *Vertragsstaat:* Staat, der durch eine auf der Äquivalenz der Gesetzgebungen basierte völkerrechtliche Vereinbarung mit der Schweiz zur gegenseitigen Anerkennung von Konformitätsbewertungen und ‑verfahren für Produkte gebunden ist;
-- n.[^12] *Anbieter von Dienstleistungen der Informationsgesellschaft:*jede natürliche oder juristische Person, die eine Dienstleistung nach Artikel 7 Absatz 4 anbietet.
+- n.[^13] *Anbieter von Dienstleistungen der Informationsgesellschaft:*jede natürliche oder juristische Person, die eine Dienstleistung nach Artikel 7 Absatz 4 anbietet.
 
-<sup>2</sup> Es gelten zudem die Begriffe nach Artikel 2 Ziffern 3–26, 31, 37, 38, 40–44, 46, 48, 51–53, 57–69 und 71 EU-MDR, unter Berücksichtigung der Änderungen der Begriffsbestimmungen nach Artikel 2 Ziffern 18–21 EU-MDR, die von der Europäischen Kommission mittels delegierter Rechtsakte[^13] vorgenommen werden.
+<sup>2</sup> Es gelten zudem die Begriffe nach Artikel 2 Ziffern 3–26, 31, 37, 38, 40–44, 46, 48, 51–53, 57–69 und 71 EU-MDR, unter Berücksichtigung der Änderungen der Begriffsbestimmungen nach Artikel 2 Ziffern 18–21 EU-MDR, die von der Europäischen Kommission mittels delegierter Rechtsakte[^14] vorgenommen werden.
 
 ###### Art. 5 Verweise auf europäisches Recht
 
-<sup>1</sup> Es gelten die Entsprechungen von Ausdrücken zwischen der EU-MDR[^14] und der vorliegenden Verordnung gemäss Anhang 2.
+<sup>1</sup> Es gelten die Entsprechungen von Ausdrücken zwischen der EU-MDR[^15] und der vorliegenden Verordnung gemäss Anhang 2.
 
 <sup>2</sup> Wird in dieser Verordnung auf Bestimmungen der EU-MDR verwiesen, die ihrerseits auf andere Bestimmungen der EU-MDR oder andere EU-Rechtsakte verweisen, so gelten auch diese Bestimmungen. Massgebend bei Verweisen auf die EU-MDR ist die in der Fussnote zu Artikel 4 Absatz 1 Buchstabe f festgelegte Fassung und bei Verweisen auf andere EU-Rechtsakte die in Anhang 3 Ziffer 1 festgelegten Fassungen des betreffenden EU-Rechtsakts. Ausgenommen sind Weiterverweise auf die in Anhang 3 Ziffer 2 aufgeführten EU-Rechtsakte; an deren Stelle gelten die dort aufgeführten schweizerischen Bestimmungen.
 
@@ -139,25 +139,25 @@ In dieser Verordnung bedeuten:
 
 <sup>1</sup> Ein Produkt darf nur in Verkehr gebracht oder in Betrieb genommen werden, wenn es bei sachgemässer Lieferung, korrekter Installation und Instandhaltung und bei seiner Zweckbestimmung entsprechender Verwendung dieser Verordnung entspricht.
 
-<sup>2</sup> Produkte müssen unter Berücksichtigung ihrer Zweckbestimmung den grundlegenden Sicherheits- und Leistungsanforderungen nach Anhang I EU-MDR[^15] genügen.
+<sup>2</sup> Produkte müssen unter Berücksichtigung ihrer Zweckbestimmung den grundlegenden Sicherheits- und Leistungsanforderungen nach Anhang I EU-MDR[^16] genügen.
 
-<sup>3</sup> Für den Teil der Kombination, der in den Fällen nach Artikel 2 Buchstaben f–h und j als Produkt gilt, muss der entsprechende Nachweis zur Erfüllung der Produktanforderungen auf Verlangen der zuständigen Behörde vorgelegt werden können.[^16]
+<sup>3</sup> Für den Teil der Kombination, der in den Fällen nach Artikel 2 Buchstaben f–h und j als Produkt gilt, muss der entsprechende Nachweis zur Erfüllung der Produktanforderungen auf Verlangen der zuständigen Behörde vorgelegt werden können.[^17]
 
-<sup>4</sup> Stimmt das Produkt mit den vom Schweizerischen Heilmittelinstitut (Swissmedic) bezeichneten anwendbaren technischen Normen oder gemeinsamen Spezifikationen, oder deren einschlägigen Teilen, oder mit den Vorschriften der Pharmakopöe gemäss der Pharmakopöeverordnung vom 17. Oktober 2001[^17] überein, so wird die Konformität des Produktes mit denjenigen Anforderungen der vorliegenden Verordnung, die durch die anwendbaren bezeichneten technischen Normen oder gemeinsamen Spezifikationen, oder deren einschlägigen Teilen, oder die Vorschriften der Pharmakopöe abgedeckt sind, vermutet.[^18]
+<sup>4</sup> Stimmt das Produkt mit den vom Schweizerischen Heilmittelinstitut (Swissmedic) bezeichneten anwendbaren technischen Normen oder gemeinsamen Spezifikationen, oder deren einschlägigen Teilen, oder mit den Vorschriften der Pharmakopöe gemäss der Pharmakopöeverordnung vom 17. Oktober 2001[^18] überein, so wird die Konformität des Produktes mit denjenigen Anforderungen der vorliegenden Verordnung, die durch die anwendbaren bezeichneten technischen Normen oder gemeinsamen Spezifikationen, oder deren einschlägigen Teilen, oder die Vorschriften der Pharmakopöe abgedeckt sind, vermutet.[^19]
 
-<sup>5</sup> Die Vermutung nach Absatz 4 gilt auch in Bezug auf die Einhaltung der System- oder Prozessanforderungen, die gemäss dieser Verordnung von den Wirtschaftsakteuren einzuhalten sind, einschliesslich der Anforderungen im Zusammenhang mit den Qualitätsmanagementsystemen, dem Risikomanagement, den Systemen zur Überwachung nach dem Inverkehrbringen, den klinischen Prüfungen, der klinischen Bewertung oder der klinischen Nachbeobachtung nach dem Inverkehrbringen.[^19]
+<sup>5</sup> Die Vermutung nach Absatz 4 gilt auch in Bezug auf die Einhaltung der System- oder Prozessanforderungen, die gemäss dieser Verordnung von den Wirtschaftsakteuren einzuhalten sind, einschliesslich der Anforderungen im Zusammenhang mit den Qualitätsmanagementsystemen, dem Risikomanagement, den Systemen zur Überwachung nach dem Inverkehrbringen, den klinischen Prüfungen, der klinischen Bewertung oder der klinischen Nachbeobachtung nach dem Inverkehrbringen.[^20]
 
-<sup>6</sup> Gemeinsame Spezifikationen nach Absatz 4 sind einzuhalten, sofern der Hersteller nicht angemessen nachweisen kann, dass mit den von ihm gewählten Lösungen das Sicherheits- und Leistungsniveau gleichwertig gewährleistet ist. Artikel 8 Absatz 1 bleibt vorbehalten.[^20]
+<sup>6</sup> Gemeinsame Spezifikationen nach Absatz 4 sind einzuhalten, sofern der Hersteller nicht angemessen nachweisen kann, dass mit den von ihm gewählten Lösungen das Sicherheits- und Leistungsniveau gleichwertig gewährleistet ist. Artikel 8 Absatz 1 bleibt vorbehalten.[^21]
 
 ###### Art. 7 Fernabsatz
 
-<sup>1</sup> Produkte, die in der Schweiz über eine Dienstleistung der Informationsgesellschaft angeboten werden, namentlich über einen Online-Dienst, der die Bedingungen nach Absatz 4 erfüllt, müssen den Anforderungen dieser Verordnung entsprechen.[^21]
+<sup>1</sup> Produkte, die in der Schweiz über eine Dienstleistung der Informationsgesellschaft angeboten werden, namentlich über einen Online-Dienst, der die Bedingungen nach Absatz 4 erfüllt, müssen den Anforderungen dieser Verordnung entsprechen.[^22]
 
-<sup>1bis</sup> Produkte, die Anwenderinnen und Anwendern in der Schweiz online oder über eine andere Form des Fernabsatzes angeboten werden, gelten als auf dem Markt bereitgestellt.[^22]
+<sup>1bis</sup> Produkte, die Anwenderinnen und Anwendern in der Schweiz online oder über eine andere Form des Fernabsatzes angeboten werden, gelten als auf dem Markt bereitgestellt.[^23]
 
 <sup>2</sup> Ebenso dieser Verordnung entsprechen müssen Produkte, die zwar nicht in Verkehr gebracht, aber im Rahmen einer gewerblichen Tätigkeit gegen Entgelt oder unentgeltlich eingesetzt werden zur Erbringung diagnostischer oder therapeutischer Dienstleistungen, die über eine Dienstleistung der Informationsgesellschaft oder über andere Kommunikationskanäle angeboten werden.
 
-<sup>3</sup> Wer ein Produkt nach Absatz 1 anbietet oder diagnostische oder therapeutische Dienstleistungen nach Absatz 2 erbringt, muss der Swissmedic auf Verlangen eine Kopie der Konformitätserklärung vorlegen.[^23]
+<sup>3</sup> Wer ein Produkt nach Absatz 1 anbietet oder diagnostische oder therapeutische Dienstleistungen nach Absatz 2 erbringt, muss der Swissmedic auf Verlangen eine Kopie der Konformitätserklärung vorlegen.[^24]
 
 <sup>4</sup>
 
@@ -167,7 +167,7 @@ Ein Produkt gilt als über eine Dienstleistung der Informationsgesellschaft ange
 - b. elektronisch erfolgt; und
 - c. auf individuelle Anforderung des Empfängers oder ihres Vertreters erfolgt.
 
-<sup>5</sup> …[^24]
+<sup>5</sup> …[^25]
 
 ###### Art. 8 Spezifische Anforderungen
 
@@ -175,17 +175,17 @@ Ein Produkt gilt als über eine Dienstleistung der Informationsgesellschaft ange
 
 <sup>2</sup> Haben Produkte sowohl eine medizinische als auch eine nicht-medizinische Zweckbestimmung, so müssen sie sowohl die Anforderungen an Produkte mit medizinischer Zweckbestimmung als auch die Anforderungen an Produkte ohne medizinische Zweckbestimmung erfüllen.
 
-<sup>3</sup> Produkte, die auch Maschinen im Sinne von Artikel 1 der Maschinenverordnung vom 2. April 2008[^25] sind, müssen den einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen der Maschinenverordnung entsprechen, sofern diese Anforderungen spezifischer sind als diejenigen nach Anhang I Kapitel II EU-MDR[^26].
+<sup>3</sup> Produkte, die auch Maschinen im Sinne von Artikel 1 der Maschinenverordnung vom 2. April 2008[^26] sind, müssen den einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen der Maschinenverordnung entsprechen, sofern diese Anforderungen spezifischer sind als diejenigen nach Anhang I Kapitel II EU-MDR[^27].
 
 ###### Art. 9 In Gesundheitseinrichtungen hergestellte und verwendete Produkte
 
-<sup>1</sup> Produkte, die innerhalb von Gesundheitseinrichtungen hergestellt und ausschliesslich dort verwendet werden, gelten als in Betrieb genommen. Für solche Produkte gelten die einschlägigen grundlegenden Sicherheits- und Leistungsanforderungen gemäss Anhang I EU-MDR[^27], nicht aber die weiteren Anforderungen dieser Verordnung, sofern die Voraussetzungen nach Artikel 5 Absatz 5 Buchstaben a–h EU-MDR erfüllt sind.
+<sup>1</sup> Produkte, die innerhalb von Gesundheitseinrichtungen hergestellt und ausschliesslich dort verwendet werden, gelten als in Betrieb genommen. Für solche Produkte gelten die einschlägigen grundlegenden Sicherheits- und Leistungsanforderungen gemäss Anhang I EU-MDR[^28], nicht aber die weiteren Anforderungen dieser Verordnung, sofern die Voraussetzungen nach Artikel 5 Absatz 5 Buchstaben a–h EU-MDR erfüllt sind.
 
 <sup>2</sup> Absatz 1 gilt nicht für im industriellen Massstab hergestellte Produkte.
 
 ###### Art. 10 Sonderanfertigungen
 
-<sup>1</sup> Für Sonderanfertigungen gelten die Anforderungen nach Anhang XIII EU-MDR[^28]. Die Erklärung nach Anhang XIII Abschnitt 1 EU-MDR muss beim Inverkehrbringen beigefügt werden.
+<sup>1</sup> Für Sonderanfertigungen gelten die Anforderungen nach Anhang XIII EU-MDR[^29]. Die Erklärung nach Anhang XIII Abschnitt 1 EU-MDR muss beim Inverkehrbringen beigefügt werden.
 
 <sup>2</sup> Hersteller von implantierbaren Sonderanfertigungen der Klasse III müssen zusätzlich zum Verfahren nach Absatz 1 ein Konformitätsbewertungsverfahren gemäss Anhang IX Kapitel I EU-MDR durchführen. Alternativ dazu können sie sich für eine Konformitätsbewertung gemäss Anhang XI Teil A EU-MDR entscheiden.
 
@@ -193,7 +193,7 @@ Ein Produkt gilt als über eine Dienstleistung der Informationsgesellschaft ange
 
 ###### Art. 11 Systeme und Behandlungseinheiten
 
-<sup>1</sup> Für das Inverkehrbringen von Systemen oder Behandlungseinheiten gelten die Anforderungen nach den Artikeln 22 und 29 Absatz 2 EU-MDR[^29].
+<sup>1</sup> Für das Inverkehrbringen von Systemen oder Behandlungseinheiten gelten die Anforderungen nach den Artikeln 22 und 29 Absatz 2 EU-MDR[^30].
 
 <sup>2</sup> Wer Systeme oder Behandlungseinheiten für das Inverkehrbringen sterilisiert, hat für das Sterilisationsverfahren ein Verfahren der Konformitätsbewertung anzuwenden und daran eine Konformitätsbewertungsstelle zu beteiligen, die nach dieser Verordnung bezeichnet ist oder die im Rahmen eines internationalen Abkommens anerkannt ist (bezeichnete Stelle). Die Modalitäten richten sich nach Artikel 22 Absatz 3 EU-MDR.
 
@@ -213,7 +213,7 @@ Wer folgende Systeme oder Behandlungseinheiten in Verkehr bringt, muss die Pflic
 
 ###### Art. 13 Konformitätskennzeichen und Kennnummer
 
-<sup>1</sup> Produkte, die in der Schweiz in Verkehr gebracht oder auf dem Schweizer Markt bereitgestellt werden, müssen ein Konformitätskennzeichen nach Anhang 5 tragen. Als Konformitätskennzeichen zulässig ist ebenfalls das Konformitätskennzeichen, das in Anhang V EU-MDR[^30] aufgeführt ist.
+<sup>1</sup> Produkte, die in der Schweiz in Verkehr gebracht oder auf dem Schweizer Markt bereitgestellt werden, müssen ein Konformitätskennzeichen nach Anhang 5 tragen. Als Konformitätskennzeichen zulässig ist ebenfalls das Konformitätskennzeichen, das in Anhang V EU-MDR[^31] aufgeführt ist.
 
 <sup>2</sup>
 
@@ -222,8 +222,8 @@ Kein Konformitätskennzeichen darf angebracht werden auf:
 - a. Sonderanfertigungen;
 - b. Produkten, die ausschliesslich Demonstrations- und Ausstellungszwecken dienen;
 - c. Systemen und Behandlungseinheiten;
-- d. Prüfprodukten, unter Vorbehalt von Artikel 6 der Verordnung vom 1. Juli 2020[^31] über klinische Versuche mit Medizinprodukten;
-- e.[^32] Produkten nach Artikel 9.
+- d.[^32] Prüfprodukten, unter Vorbehalt von Artikel 6 der Verordnung vom 1. Juli 2020[^33] über klinische Versuche mit Medizinprodukten (KlinV-Mep);
+- e.[^34] Produkten nach Artikel 9.
 
 <sup>3</sup> Bei Produkten, deren Konformität von einer bezeichneten Stelle zu beurteilen ist, muss dem Konformitätskennzeichen die Kennnummer dieser Stelle hinzugefügt werden.
 
@@ -235,19 +235,17 @@ Kein Konformitätskennzeichen darf angebracht werden auf:
 
 <sup>3</sup> Das Konformitätskennzeichen ist zudem auf der Gebrauchsanweisung und der Handelspackung anzubringen.
 
-<sup>4</sup> Beim Anbringen des Konformitätskennzeichens sind zudem die Anforderungen nach Artikel 20 Absätze 3–6 EU-MDR[^33] sowie die allgemeinen Grundsätze nach Artikel 30 der Verordnung (EG) Nr. 765/2008[^34] zu beachten.
+<sup>4</sup> Beim Anbringen des Konformitätskennzeichens sind zudem die Anforderungen nach Artikel 20 Absätze 3–6 EU-MDR[^35] sowie die allgemeinen Grundsätze nach Artikel 30 der Verordnung (EG) Nr. 765/2008[^36] zu beachten.
 
-## 2. Abschnitt: Klassifizierung, Produktinformation und Produktidentifikation[^35]
+## 2. Abschnitt: Klassifizierung, Produktinformation und Produktidentifikation[^37]
 
-###### Art. 15 Klassifizierung
+###### Art. 15[^38] Klassifizierung
 
-<sup>1</sup> Produkte werden unter Berücksichtigung ihrer Zweckbestimmung und der damit verbundenen Risiken in die Klassen I, IIa, IIb und III eingestuft. Für die Klassifizierung ist Anhang VIII EU-MDR[^36] massgebend.
-
-<sup>2</sup> …[^37]
+Produkte werden unter Berücksichtigung ihrer Zweckbestimmung und der damit verbundenen Risiken in die Klassen I, IIa, IIb und III eingestuft. Für die Klassifizierung ist Anhang VIII EU-MDR[^39] massgebend, unter Berücksichtigung der in Anhang 5*a* aufgeführten Durchführungsrechtsakte der Europäischen Kommission.
 
 ###### Art. 16 Produktinformation
 
-<sup>1</sup> Die Produktinformation umfasst die Kennzeichnung und die Gebrauchsanweisung. Sie richtet sich nach Anhang I Kapitel III EU-MDR[^38].
+<sup>1</sup> Die Produktinformation umfasst die Kennzeichnung und die Gebrauchsanweisung. Sie richtet sich nach Anhang I Kapitel III EU-MDR[^40].
 
 <sup>2</sup> Sie muss in den drei Amtssprachen abgefasst sein. Symbole, die durch technische Normen konkretisiert sind, können sprachliche Aussagen ersetzen.
 
@@ -255,8 +253,8 @@ Kein Konformitätskennzeichen darf angebracht werden auf:
 
 Die Produktinformation kann sich auf weniger als drei Amtssprachen oder auf Englisch beschränken, sofern:
 
-- a.[^39] das Produkt ausschliesslich Gesundheitsfachpersonen abgegeben wird oder es sich beim Produkt um eine Sonderanfertigung oder um ein Produkt nach Artikel 9 handelt;
-- b.[^40] die Anwenderin oder der Anwender die notwendigen fachlichen und sprachlichen Voraussetzungen mitbringt und damit einverstanden ist;
+- a.[^41] das Produkt ausschliesslich Gesundheitsfachpersonen abgegeben wird oder es sich beim Produkt um eine Sonderanfertigung oder um ein Produkt nach Artikel 9 handelt;
+- b.[^42] die Anwenderin oder der Anwender die notwendigen fachlichen und sprachlichen Voraussetzungen mitbringt und damit einverstanden ist;
 - c. der Schutz von Patientinnen und Patienten, von Anwenderinnen und Anwendern sowie Dritter gewährleistet ist; und
 - d. die wirksame und leistungsbezogene Anwendung nicht gefährdet wird.
 
@@ -270,19 +268,19 @@ Die Produktinformation kann sich auf weniger als drei Amtssprachen oder auf Engl
 
 ###### Art. 17 Eindeutige Produktidentifikation
 
-<sup>1</sup> Der Hersteller oder die Person, die Systeme und Behandlungseinheiten gemäss Artikel 22 Absätze 1 und 3 EU-MDR[^41] zusammenstellt, teilt dem Produkt, dem System oder der Behandlungseinheit, ausgenommen Sonderanfertigungen, sowie allen höheren Verpackungsebenen vor dem Inverkehrbringen einen eindeutigen Produktidentifikator (UDI[^42]) zu.[^43]
+<sup>1</sup> Der Hersteller oder die Person, die Systeme und Behandlungseinheiten gemäss Artikel 22 Absätze 1 und 3 EU-MDR[^43] zusammenstellt, teilt dem Produkt, dem System oder der Behandlungseinheit, ausgenommen Sonderanfertigungen, sowie allen höheren Verpackungsebenen vor dem Inverkehrbringen einen eindeutigen Produktidentifikator (UDI[^44]) zu.[^45]
 
-<sup>2</sup> Er oder sie bringt den UDI auf der Kennzeichnung des Produkts, des Systems oder der Behandlungseinheit und allen höheren Verpackungsebenen an. Versandcontainer gelten nicht als höhere Verpackungsebene.[^44]
+<sup>2</sup> Er oder sie bringt den UDI auf der Kennzeichnung des Produkts, des Systems oder der Behandlungseinheit und allen höheren Verpackungsebenen an. Versandcontainer gelten nicht als höhere Verpackungsebene.[^46]
 
-<sup>3</sup> Er oder sie führt eine Liste aller von ihm oder ihr vergebenen UDI. Diese Liste ist Teil der technischen Dokumentation gemäss Anhang II EU-MDR. Sie ist auf dem neuesten Stand zu halten.[^45]
+<sup>3</sup> Er oder sie führt eine Liste aller von ihm oder ihr vergebenen UDI. Diese Liste ist Teil der technischen Dokumentation gemäss Anhang II EU-MDR. Sie ist auf dem neuesten Stand zu halten.[^47]
 
-<sup>4</sup> Die mit der Produktidentifikation und der Produkteregistrierung verbundenen Pflichten und Modalitäten richten sich nach den Artikeln 27, 29 und Anhang VI EU-MDR, unter Berücksichtigung der Änderungen dieses Anhangs, die von der Europäischen Kommission mittels delegierter Rechtsakte[^46] vorgenommen werden.
+<sup>4</sup> Die mit der Produktidentifikation und der Produkteregistrierung verbundenen Pflichten und Modalitäten richten sich nach den Artikeln 27, 29 und Anhang VI EU-MDR, unter Berücksichtigung der Änderungen dieses Anhangs, die von der Europäischen Kommission mittels delegierter Rechtsakte[^48] vorgenommen werden.
 
-<sup>5</sup> …[^47]
+<sup>5</sup> …[^49]
 
 ## 3. Abschnitt: Meldepflichten und Informationen
 
-###### Art. 18 Meldung von in Gesundheitseinrichtungen hergestellten Produkten[^48]
+###### Art. 18 Meldung von in Gesundheitseinrichtungen hergestellten Produkten[^50]
 
 <sup>1</sup>
 
@@ -292,7 +290,7 @@ Gesundheitseinrichtungen, die Produkte nach Artikel 9 herstellen und verwenden, 
 - b. den Namen und die Zweckbestimmung des Produkts;
 - c. die Risikoklasse des Produkts nach Artikel 15 Absatz 1.
 
-<sup>2</sup> Alle weiteren relevanten Angaben zu diesen Produkten sind der Swissmedic auf Verlangen vorzulegen.[^49]
+<sup>2</sup> Alle weiteren relevanten Angaben zu diesen Produkten sind der Swissmedic auf Verlangen vorzulegen.[^51]
 
 <sup>3</sup> Änderungen der Angaben nach Absatz 1 sind der Swissmedic innerhalb von 30 Tagen zu melden.
 
@@ -306,7 +304,7 @@ Wer Sonderanfertigungen in der Schweiz auf dem Markt bereitstellt, muss der Swis
 
 - a. den Namen und die Adresse des Herstellers sowie aller Fertigungsstätten;
 - b. gegebenenfalls den Namen und die Adresse des Bevollmächtigten;
-- c. die zur Identifizierung der betreffenden Produktkategorien notwendigen Codes, die von der Europäischen Kommission mittels Durchführungsrechtsakte festgelegt werden[^50].
+- c. die zur Identifizierung der betreffenden Produktkategorien notwendigen Codes, die von der Europäischen Kommission mittels Durchführungsrechtsakte festgelegt werden[^52].
 
 <sup>2</sup> Änderungen dieser Angaben sind der Swissmedic innerhalb von 30 Tagen nach der Änderung zu melden.
 
@@ -314,7 +312,7 @@ Wer Sonderanfertigungen in der Schweiz auf dem Markt bereitstellt, muss der Swis
 
 ###### Art. 20 Informationen zu implantierbaren Produkten
 
-<sup>1</sup> Für implantierbare Produkte muss der Hersteller neben der Produktinformation nach Artikel 16 die Angaben und Informationen nach Artikel 18 Absatz 1 EU-MDR[^51], einschliesslich des Implantationsausweises, zur Verfügung stellen. Es gelten die Ausnahmen nach Artikel 18 Absatz 3 EU-MDR, unter Berücksichtigung der Änderungen, die von der Europäischen Kommission mittels delegierter Rechtsakte[^52] vorgenommen werden.
+<sup>1</sup> Für implantierbare Produkte muss der Hersteller neben der Produktinformation nach Artikel 16 die Angaben und Informationen nach Artikel 18 Absatz 1 EU-MDR[^53], einschliesslich des Implantationsausweises, zur Verfügung stellen. Es gelten die Ausnahmen nach Artikel 18 Absatz 3 EU-MDR, unter Berücksichtigung der Änderungen, die von der Europäischen Kommission mittels delegierter Rechtsakte[^54] vorgenommen werden.
 
 <sup>2</sup> Der Implantationsausweis muss in den drei Amtssprachen abgefasst sein.
 
@@ -328,11 +326,11 @@ Wer Sonderanfertigungen in der Schweiz auf dem Markt bereitstellt, muss der Swis
 
 <sup>1</sup> Wer in der Schweiz oder in einem Vertragsstaat Produkte auf dem Markt bereitstellt und Sitz in der Schweiz hat, muss den Behörden, die für die Kontrolle im Rahmen der Marktüberwachung zuständig sind, auf Verlangen die Konformitätserklärung vorlegen.
 
-<sup>2</sup> Ein Hersteller, der in der Schweiz oder in einem Vertragsstaat ein Produkt in Verkehr bringt und Sitz in der Schweiz hat, muss vor dem Inverkehrbringen eine Bewertung der Konformität gemäss den geltenden Konformitätsbewertungsverfahren durchführen. Der Hersteller und der Importeur müssen belegen können, dass eine solche Konformitätsbewertung durchgeführt wurde und das Produkt konform ist.[^53]
+<sup>2</sup> Ein Hersteller, der in der Schweiz oder in einem Vertragsstaat ein Produkt in Verkehr bringt und Sitz in der Schweiz hat, muss vor dem Inverkehrbringen eine Bewertung der Konformität gemäss den geltenden Konformitätsbewertungsverfahren durchführen. Der Hersteller und der Importeur müssen belegen können, dass eine solche Konformitätsbewertung durchgeführt wurde und das Produkt konform ist.[^55]
 
-<sup>3</sup> Ein Hersteller, der in der Schweiz oder in einem Vertragsstaat ein nicht in Verkehr gebrachtes Produkt in Betrieb nimmt und Sitz in der Schweiz hat, muss vor der Inbetriebnahme eine Bewertung der Konformität gemäss den geltenden Konformitätsbewertungsverfahren durchführen. Er muss belegen können, dass eine solche Konformitätsbewertung durchgeführt wurde und das Produkt konform ist.[^54]
+<sup>3</sup> Ein Hersteller, der in der Schweiz oder in einem Vertragsstaat ein nicht in Verkehr gebrachtes Produkt in Betrieb nimmt und Sitz in der Schweiz hat, muss vor der Inbetriebnahme eine Bewertung der Konformität gemäss den geltenden Konformitätsbewertungsverfahren durchführen. Er muss belegen können, dass eine solche Konformitätsbewertung durchgeführt wurde und das Produkt konform ist.[^56]
 
-<sup>4</sup> Der Nachweis der Einhaltung der grundlegenden Sicherheits- und Leistungsanforderungen umfasst auch eine Leistungsbewertung gemäss Artikel 61 EU-MDR[^55].[^56]
+<sup>4</sup> Der Nachweis der Einhaltung der grundlegenden Sicherheits- und Leistungsanforderungen umfasst auch eine klinische Bewertung gemäss Artikel 61 EU-MDR[^57].[^58]
 
 ###### Art. 22 Ausnahmen
 
@@ -348,7 +346,7 @@ Auf begründeten Antrag kann die Swissmedic das Inverkehrbringen und die Inbetri
 Einzelne Produkte, bei denen das einschlägige Konformitätsbewertungsverfahren nicht durchgeführt wurde, können ohne Bewilligung der Swissmedic in Verkehr gebracht und angewendet werden, wenn:
 
 - a. sie der Behebung lebensbedrohender Zustände oder der Beseitigung dauernder Beeinträchtigungen einer Körperfunktion dienen;
-- b.[^57] kein konformes Produkt für die bestimmte Zweckbestimmung vorhanden ist;
+- b.[^59] kein konformes Produkt für die bestimmte Zweckbestimmung vorhanden ist;
 - c. sie ausschliesslich von Medizinalpersonen an Einzelpersonen angewendet werden;
 - d. die anwendende Medizinalperson die betroffene Einzelperson über die Nichtkonformität des Produkts und die damit verbundenen Risiken aufgeklärt hat; und
 - e. die betroffene Einzelperson der Anwendung des Produkts zugestimmt hat.
@@ -357,7 +355,7 @@ Einzelne Produkte, bei denen das einschlägige Konformitätsbewertungsverfahren 
 
 ###### Art. 23 Verfahren
 
-Das Konformitätsbewertungsverfahren richtet sich nach den Artikeln 52 und 54 sowie den Anhängen IX–XI EU-MDR[^58], unter Berücksichtigung der Änderungen von Artikel 52 Absatz 4 Unterabsatz 2 EU-MDR, die von der Europäischen Kommission mittels delegierter Rechtsakte[^59] vorgenommen werden.
+Das Konformitätsbewertungsverfahren richtet sich nach den Artikeln 52 und 54 sowie den Anhängen IX–XI EU-MDR[^60], unter Berücksichtigung der Änderungen von Artikel 52 Absatz 4 Unterabsatz 2 EU-MDR, die von der Europäischen Kommission mittels delegierter Rechtsakte[^61] vorgenommen werden.
 
 ###### Art. 24 Beizug einer bezeichneten Stelle
 
@@ -369,26 +367,26 @@ Das Konformitätsbewertungsverfahren richtet sich nach den Artikeln 52 und 54 so
 
 <sup>4</sup> Zieht ein Hersteller seinen Antrag auf Durchführung eines Konformitätsbewertungsverfahrens zurück, bevor der Entscheid der bezeichneten Stelle über die Konformitätsbewertung ergangen ist, so informiert die betreffende bezeichnete Stelle die Swissmedic und die anderen bezeichneten Stellen.
 
-<sup>5</sup> …[^60]
+<sup>5</sup> …[^62]
 
-<sup>6</sup> Bei einem freiwilligen Wechsel der bezeichneten Stelle sind die Anforderungen von Artikel 58 EU-MDR[^61] einzuhalten.
+<sup>6</sup> Bei einem freiwilligen Wechsel der bezeichneten Stelle sind die Anforderungen von Artikel 58 EU-MDR[^63] einzuhalten.
 
 ## 2. Abschnitt: Konformitätsbescheinigung
 
 ###### Art. 25 Ausstellung und Inhalt
 
-<sup>1</sup> Die bezeichneten Stellen stellen die Konformitätsbescheinigungen nach den Anhängen IX–XI EU-MDR[^62] (Bescheinigungen) aus.
+<sup>1</sup> Die bezeichneten Stellen stellen die Konformitätsbescheinigungen nach den Anhängen IX–XI EU-MDR[^64] (Bescheinigungen) aus.
 
 <sup>2</sup> Die Bescheinigungen sind in einer der drei Amtssprachen oder in englischer Sprache auszufertigen.
 
-<sup>3</sup> Sie müssen mindestens die Angaben nach Anhang XII EU-MDR enthalten, unter Berücksichtigung der Änderungen dieses Anhangs, die von der Europäischen Kommission mittels delegierter Rechtsakte[^63] vorgenommen werden.
+<sup>3</sup> Sie müssen mindestens die Angaben nach Anhang XII EU-MDR enthalten, unter Berücksichtigung der Änderungen dieses Anhangs, die von der Europäischen Kommission mittels delegierter Rechtsakte[^65] vorgenommen werden.
 
 <sup>4</sup>
 
 Bescheinigungen, die von nach dem EU-Recht bezeichneten Stellen mit Sitz in einem EU- oder EWR-Staat ausgestellt werden und die nicht durch ein internationales Abkommen anerkannt sind, werden den Bescheinigungen schweizerischer Stellen gleichgestellt, wenn glaubhaft dargelegt werden kann, dass:
 
 - a. die angewandten Konformitätsbewertungsverfahren den schweizerischen Anforderungen genügen; und
-- b. sie von einer Stelle ausgestellt werden, die über eine gleichwertige Qualifikation wie die in der Schweiz geforderte verfügt.[^64]
+- b. sie von einer Stelle ausgestellt werden, die über eine gleichwertige Qualifikation wie die in der Schweiz geforderte verfügt.[^66]
 
 ###### Art. 26 Gültigkeitsdauer
 
@@ -410,14 +408,14 @@ Bescheinigungen, die von nach dem EU-Recht bezeichneten Stellen mit Sitz in eine
 
 <sup>1</sup>
 
-Die bezeichnete Stelle meldet der Swissmedic und den anderen bezeichneten Stellen:[^65]
+Die bezeichnete Stelle meldet der Swissmedic und den anderen bezeichneten Stellen:[^67]
 
 - a. alle Informationen zu ausgestellten Bescheinigungen und zu deren Änderungen und Nachträgen;
 - b. Angaben zu suspendierten, reaktivierten oder widerrufenen Bescheinigungen;
 - c. Angaben zu abgelehnten Bescheinigungen;
 - d. Angaben zu Einschränkungen von Bescheinigungen.
 
-<sup>2</sup> Sie meldet der Swissmedic auch die Information, ob ein Konformitätsbewertungsverfahren gemäss Artikel 54 Absatz 1 EU-MDR[^66] anzuwenden ist oder nicht. Die Meldungen von Bescheinigungen für Produkte, für die ein solches Verfahren durchgeführt wurde, müssen die Dokumente nach Artikel 55 Absatz 1 EU-MDR enthalten.[^67]
+<sup>2</sup> Sie meldet der Swissmedic auch die Information, ob ein Konformitätsbewertungsverfahren gemäss Artikel 54 Absatz 1 EU-MDR[^68] anzuwenden ist oder nicht. Die Meldungen von Bescheinigungen für Produkte, für die ein solches Verfahren durchgeführt wurde, müssen die Dokumente nach Artikel 55 Absatz 1 EU-MDR enthalten.[^69]
 
 ## 3. Abschnitt: Konformitätserklärung
 
@@ -425,7 +423,7 @@ Die bezeichnete Stelle meldet der Swissmedic und den anderen bezeichneten Stelle
 
 <sup>1</sup> Wurde im Rahmen des anzuwendenden Konformitätsbewertungsverfahrens nachgewiesen, dass die Anforderungen nach dieser Verordnung erfüllt sind, so erstellt der Hersteller von Produkten, bei denen es sich nicht um Sonderanfertigungen oder Prüfprodukte handelt, eine Konformitätserklärung. Er aktualisiert diese Erklärung laufend.
 
-<sup>2</sup> Die Konformitätserklärung enthält die Angaben nach Anhang IV EU-MDR[^68], unter Berücksichtigung der Änderungen dieses Anhangs, die von der Europäischen Kommission mittels delegierter Rechtsakte[^69] vorgenommen werden. Sie ist in einer der drei Amtssprachen oder in Englisch abzufassen oder in eine dieser Sprachen zu übersetzen.
+<sup>2</sup> Die Konformitätserklärung enthält die Angaben nach Anhang IV EU-MDR[^70], unter Berücksichtigung der Änderungen dieses Anhangs, die von der Europäischen Kommission mittels delegierter Rechtsakte[^71] vorgenommen werden. Sie ist in einer der drei Amtssprachen oder in Englisch abzufassen oder in eine dieser Sprachen zu übersetzen.
 
 <sup>3</sup> Ist für Produkte in Bezug auf Aspekte, die nicht unter diese Verordnung fallen, aufgrund anderer Rechtsvorschriften ebenfalls eine Konformitätserklärung des Herstellers erforderlich, um nachzuweisen, dass die Anforderungen der betreffenden Rechtsvorschriften eingehalten wurden, so wird eine einzige Konformitätserklärung erstellt.
 
@@ -454,19 +452,19 @@ Die Bewilligung wird erteilt, wenn:
 
 <sup>3</sup> Die Swissmedic überprüft in einer Inspektion, ob die Bewilligungsvoraussetzungen erfüllt sind.
 
-<sup>4</sup> Auf das Bewilligungsverfahren kommen sinngemäss die Artikel 39–43 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^70] (AMBV) zur Anwendung.
+<sup>4</sup> Auf das Bewilligungsverfahren kommen sinngemäss die Artikel 39–43 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^72] (AMBV) zur Anwendung.
 
 ###### Art. 31 Entnahme, Spende und Testung
 
-<sup>1</sup> Die Anforderungen an die Entnahme, Spende und Testung richten sich sinngemäss nach den Artikeln 3, 4, 6–15 und 30–33 des Transplantationsgesetzes vom 8. Oktober 2004[^71] sowie nach den Artikeln 2–12 der Transplantationsverordnung vom 16. März 2007[^72].
+<sup>1</sup> Die Anforderungen an die Entnahme, Spende und Testung richten sich sinngemäss nach den Artikeln 3, 4, 6–15 und 30–33 des Transplantationsgesetzes vom 8. Oktober 2004[^73] sowie nach den Artikeln 2–12 der Transplantationsverordnung vom 16. März 2007[^74].
 
 <sup>2</sup> Die Inhaberin oder der Inhaber der Bewilligung nach Artikel 30 muss die Tauglichkeit der spendenden Person überprüfen.
 
 ###### Art. 32 Aufzeichnungspflicht und Rückverfolgbarkeit
 
-<sup>1</sup> Sämtliche Gewebe und Zellen, die Menschen zum Zwecke der Devitalisierung entnommen und in Produkten verwendet werden, müssen von der spendenden Person zur empfangenden Person und umgekehrt zurückverfolgt werden können. Artikel 35 Absätze 1 und 2 AMBV[^73] sind sinngemäss anwendbar.
+<sup>1</sup> Sämtliche Gewebe und Zellen, die Menschen zum Zwecke der Devitalisierung entnommen und in Produkten verwendet werden, müssen von der spendenden Person zur empfangenden Person und umgekehrt zurückverfolgt werden können. Artikel 35 Absätze 1 und 2 AMBV[^75] sind sinngemäss anwendbar.
 
-<sup>2</sup> Die Rückverfolgbarkeit richtet sich im Übrigen sinngemäss nach den Artikeln 34 und 35 des Transplantationsgesetzes vom 8. Oktober 2004[^74].
+<sup>2</sup> Die Rückverfolgbarkeit richtet sich im Übrigen sinngemäss nach den Artikeln 34 und 35 des Transplantationsgesetzes vom 8. Oktober 2004[^76].
 
 # 5. Kapitel: Bezeichnete Stellen
 
@@ -474,7 +472,7 @@ Die Bewilligung wird erteilt, wenn:
 
 ###### Art. 33 Voraussetzungen und Gesuch
 
-<sup>1</sup> Die Swissmedic bezeichnet nur Konformitätsbewertungsstellen, die ihren Sitz in der Schweiz haben, die ein Bewertungsverfahren gemäss Artikel 34 durchlaufen haben und die Voraussetzungen nach Anhang VII EU-MDR[^75] erfüllen.[^76]
+<sup>1</sup> Die Swissmedic bezeichnet nur Konformitätsbewertungsstellen, die ihren Sitz in der Schweiz haben, die ein Bewertungsverfahren gemäss Artikel 34 durchlaufen haben und die Voraussetzungen nach Anhang VII EU-MDR[^77] erfüllen.[^78]
 
 <sup>2</sup>
 
@@ -519,7 +517,7 @@ Dieser umfasst Folgendes:
 
 <sup>1</sup> Bezeichnete Stellen, die einen Teil der Arbeit an Unterauftragnehmer vergeben oder an eine Zweigstelle delegieren, tragen die volle Verantwortung für die in ihrem Namen im Unterauftrag oder von der Zweigstelle ausgeführten Arbeiten.
 
-<sup>2</sup> Sie stellen sicher, dass der Unterauftragnehmer oder die Zweigstelle die Voraussetzungen nach Anhang VII EU-MDR[^77] erfüllt.
+<sup>2</sup> Sie stellen sicher, dass der Unterauftragnehmer oder die Zweigstelle die Voraussetzungen nach Anhang VII EU-MDR[^79] erfüllt.
 
 <sup>3</sup> Sie informieren die Swissmedic über eine Vergabe oder Delegation nach Absatz 1. Sie müssen gegenüber der Swissmedic nachweisen können, dass der Unterauftragnehmer oder die Zweigstelle befähigt ist, die übertragenen Aufgaben zu erfüllen.
 
@@ -531,7 +529,7 @@ Dieser umfasst Folgendes:
 
 <sup>1</sup> Die bezeichneten Stellen einschliesslich ihrer Zweigstellen oder Unterauftragnehmer sind verpflichtet, der Swissmedic jederzeit sämtliche Daten zur Verfügung zu halten, die für die Bewertung, Bezeichnung, Überwachung und Neubewertung erforderlich sind, einschliesslich der Unterlagen, die zur Beurteilung der Qualifikation von Unterauftragnehmern oder Zweigstellen notwendig sind. Die Daten sind stets aktuell zu halten.
 
-<sup>2</sup> Die bezeichneten Stellen melden der Swissmedic innerhalb von 15 Tagen jegliche Veränderung, die sich auf die Erfüllung der Voraussetzungen nach Anhang VII EU-MDR[^78] oder auf die Fähigkeit, Konformitätsbewertungen durchzuführen, auswirken.
+<sup>2</sup> Die bezeichneten Stellen melden der Swissmedic innerhalb von 15 Tagen jegliche Veränderung, die sich auf die Erfüllung der Voraussetzungen nach Anhang VII EU-MDR[^80] oder auf die Fähigkeit, Konformitätsbewertungen durchzuführen, auswirken.
 
 ###### Art. 39 Tarife
 
@@ -582,7 +580,7 @@ Suspendiert die Swissmedic die Bezeichnung einer bezeichneten Stelle oder schrä
 Die Bescheinigungen bleiben auch gültig, wenn die Swissmedic:
 
 - a. bestätigt, dass während der Dauer der Suspendierung oder Einschränkung keine von der Suspendierung betroffenen Bescheinigungen ausgestellt, geändert oder erneut ausgestellt werden; und
-- b.[^79] angibt, dass die bezeichnete Stelle in der Lage ist, bestehende Bescheinigungen während der Dauer der Suspendierung oder Einschränkung weiterhin zu überwachen und die Verantwortung dafür zu übernehmen.
+- b.[^81] angibt, dass die bezeichnete Stelle in der Lage ist, bestehende Bescheinigungen während der Dauer der Suspendierung oder Einschränkung weiterhin zu überwachen und die Verantwortung dafür zu übernehmen.
 
 <sup>3</sup> Die bezeichnete Stelle informiert die betroffenen Hersteller oder die Personen, die die betroffenen Produkte in Verkehr bringen.
 
@@ -608,9 +606,9 @@ Widerruft die Swissmedic die Bezeichnung einer bezeichneten Stelle, so bleiben d
 
 ###### Art. 45
 
-<sup>1</sup> Die Swissmedic überwacht die bezeichneten Stellen sowie deren Zweigstellen und Unterauftragnehmer und führt Neubewertungen durch. Bei der Überwachung und der Neubewertung von bezeichneten Stellen und bei der Überprüfung ihrer Bewertungen berücksichtigt sie die Voraussetzungen und Verfahren nach den Artikeln 44 und 45 EU-MDR[^80].
+<sup>1</sup> Die Swissmedic überwacht die bezeichneten Stellen sowie deren Zweigstellen und Unterauftragnehmer und führt Neubewertungen durch. Bei der Überwachung und der Neubewertung von bezeichneten Stellen und bei der Überprüfung ihrer Bewertungen berücksichtigt sie die Voraussetzungen und Verfahren nach den Artikeln 44 und 45 EU-MDR[^82].
 
-<sup>2</sup> Sie prüft drei Jahre nach der Bezeichnung einer bezeichneten Stelle und anschliessend alle vier Jahre im Rahmen einer vollständigen Neubewertung, ob diese die Voraussetzungen nach Artikel 36 Absatz 1 und Anhang VII EU-MDR nach wie vor erfüllt. Änderungen der Frequenzen durch von der Europäischen Kommission erlassene delegierte Rechtsakte[^81] bleiben vorbehalten.
+<sup>2</sup> Sie prüft drei Jahre nach der Bezeichnung einer bezeichneten Stelle und anschliessend alle vier Jahre im Rahmen einer vollständigen Neubewertung, ob diese die Voraussetzungen nach Artikel 36 Absatz 1 und Anhang VII EU-MDR nach wie vor erfüllt. Änderungen der Frequenzen durch von der Europäischen Kommission erlassene delegierte Rechtsakte[^83] bleiben vorbehalten.
 
 <sup>3</sup> Die Swissmedic überprüft mindestens einmal jährlich mit einer Vor-Ort-Bewertung, ob die bezeichneten Stellen und gegebenenfalls deren Zweigstellen und Unterauftragnehmer die Voraussetzungen und Pflichten nach Anhang VII EU-MDR erfüllen.
 
@@ -631,11 +629,11 @@ Zu diesem Zweck kann sie jederzeit:
 
 <sup>2</sup> Sie versehen ihre Produkte mit dem Konformitätskennzeichen.
 
-<sup>3</sup> Sie führen eine klinische Bewertung durch nach Artikel 61 EU-MDR[^82], unter Berücksichtigung der Änderungen dieses Artikels, die von der Europäischen Kommission mittels delegierter Rechtsakte[^83] vorgenommen werden, sowie nach Anhang XIV EU-MDR. Sie aktualisieren die klinische Bewertung aufgrund der Ergebnisse der klinischen Nachbeobachtung nach dem Inverkehrbringen.
+<sup>3</sup> Sie führen eine klinische Bewertung durch nach Artikel 61 EU-MDR[^84], unter Berücksichtigung der Änderungen dieses Artikels, die von der Europäischen Kommission mittels delegierter Rechtsakte[^85] vorgenommen werden, sowie nach Anhang XIV EU-MDR. Sie aktualisieren die klinische Bewertung aufgrund der Ergebnisse der klinischen Nachbeobachtung nach dem Inverkehrbringen.
 
 ###### Art. 47 Technische Dokumentation
 
-<sup>1</sup> Der Hersteller muss in der technischen Dokumentation die Angaben nach den Anhängen II und III EU-MDR[^84] aufführen, unter Berücksichtigung der Änderungen dieser Anhänge, die von der Europäischen Kommission mittels delegierter Rechtsakte[^85] vorgenommen werden.
+<sup>1</sup> Der Hersteller muss in der technischen Dokumentation die Angaben nach den Anhängen II und III EU-MDR[^86] aufführen, unter Berücksichtigung der Änderungen dieser Anhänge, die von der Europäischen Kommission mittels delegierter Rechtsakte[^87] vorgenommen werden.
 
 <sup>2</sup> Auf Ersuchen der zuständigen Behörde legt der Hersteller entweder die vollständige technische Dokumentation oder eine Zusammenfassung dieser Dokumentation vor.
 
@@ -655,7 +653,7 @@ Hersteller halten der zuständigen Behörde noch mindestens zehn Jahre, nachdem 
 
 <sup>1</sup> Hersteller müssen in ihrer Organisation über mindestens eine Person verfügen, die das erforderliche Fachwissen auf dem Gebiet der Medizinprodukte aufweist und die für die Einhaltung der Vorschriften verantwortlich ist.
 
-<sup>2</sup> Der Nachweis des erforderlichen Fachwissens der für die Einhaltung der Vorschriften verantwortlichen Person, die Verantwortung dieser Person sowie Ausnahmen und die weiteren Modalitäten richten sich nach Artikel 15 EU-MDR[^86].
+<sup>2</sup> Der Nachweis des erforderlichen Fachwissens der für die Einhaltung der Vorschriften verantwortlichen Person, die Verantwortung dieser Person sowie Ausnahmen und die weiteren Modalitäten richten sich nach Artikel 15 EU-MDR[^88].
 
 <sup>3</sup> Die Stellvertretung der für die Einhaltung der Vorschriften verantwortlichen Person muss sichergestellt sein. Sind mehrere Personen gemeinsam für die Einhaltung der Vorschriften verantwortlich, so müssen ihre jeweiligen Aufgabenbereiche schriftlich festgehalten werden.
 
@@ -663,7 +661,7 @@ Hersteller halten der zuständigen Behörde noch mindestens zehn Jahre, nachdem 
 
 ###### Art. 50 Weitere Pflichten
 
-Die weiteren Pflichten der Hersteller, insbesondere die Anforderungen an das Qualitätsmanagementsystem bzw. das Risikomanagementsystem, richten sich nach Artikel 10 EU-MDR[^87].
+Die weiteren Pflichten der Hersteller, insbesondere die Anforderungen an das Qualitätsmanagementsystem bzw. das Risikomanagementsystem, richten sich nach Artikel 10 EU-MDR[^89].
 
 ## 2. Abschnitt: Bevollmächtigter
 
@@ -673,13 +671,13 @@ Die weiteren Pflichten der Hersteller, insbesondere die Anforderungen an das Qua
 
 <sup>2</sup> Der Bevollmächtigte ist zuständig für die formellen und sicherheitsrelevanten Belange im Zusammenhang mit dem Inverkehrbringen des Produkts.
 
-<sup>3</sup> Seine Rechte und Pflichten sowie der Umfang des Mandats richten sich nach Artikel 11 EU-MDR[^88].
+<sup>3</sup> Seine Rechte und Pflichten sowie der Umfang des Mandats richten sich nach Artikel 11 EU-MDR[^90].
 
-<sup>3bis</sup> Der Hersteller und der Bevollmächtigte können vertraglich vereinbaren, dass anstelle der Bereithaltung einer Kopie der technischen Dokumentation beim Bevollmächtigten der Hersteller auf Verlangen die Dokumentation direkt an die Swissmedic zustellt. Der Bevollmächtigte muss sicherstellen, dass die Zustellung an die Swissmedic innert sieben Tagen erfolgt.[^89]
+<sup>3bis</sup> Der Hersteller und der Bevollmächtigte können vertraglich vereinbaren, dass anstelle der Bereithaltung einer Kopie der technischen Dokumentation beim Bevollmächtigten der Hersteller auf Verlangen die Dokumentation direkt an die Swissmedic zustellt. Der Bevollmächtigte muss sicherstellen, dass die Zustellung an die Swissmedic innert sieben Tagen erfolgt.[^91]
 
 <sup>4</sup> Ein Wechsel des Bevollmächtigten richtet sich nach Artikel 12 EU-MDR.
 
-<sup>5</sup> Die Absätze 1–4 gelten sinngemäss auch für Personen, die Systeme und Behandlungseinheiten gemäss Artikel 22 Absätze 1 und 3 EU-MDR zusammenstellen und ihren Sitz nicht in der Schweiz haben.[^90]
+<sup>5</sup> Die Absätze 1–4 gelten sinngemäss auch für Personen, die Systeme und Behandlungseinheiten gemäss Artikel 22 Absätze 1 und 3 EU-MDR zusammenstellen und ihren Sitz nicht in der Schweiz haben.[^92]
 
 ###### Art. 52 Für die Einhaltung der Vorschriften verantwortliche Person
 
@@ -707,7 +705,7 @@ Importeure dürfen nur Produkte in Verkehr bringen, die dieser Verordnung entspr
 
 <sup>4</sup>
 
-Die weiteren Pflichten der Importeure vor und nach Inverkehrbringen eines Produkts richten sich nach den Artikeln 13 und 16 Absätze 3 und 4 EU-MDR[^91]. Einzuhalten sind insbesondere die Pflichten betreffend:
+Die weiteren Pflichten der Importeure vor und nach Inverkehrbringen eines Produkts richten sich nach den Artikeln 13 und 16 Absätze 3 und 4 EU-MDR[^93]. Einzuhalten sind insbesondere die Pflichten betreffend:
 
 - a. die Lagerung und den Transport sowie das Qualitätsmanagementsystem;
 - b. die Zusammenarbeit mit dem Hersteller, dem Bevollmächtigten, der bezeichneten Stelle und den zuständigen Behörden;
@@ -733,23 +731,23 @@ Stellt ein Händler ein Produkt auf dem Markt bereit, so berücksichtigt er im R
 
 <sup>4</sup>
 
-Die weiteren Pflichten des Händlers vor und nach der Bereitstellung eines Produkts auf dem Markt richten sich nach den Artikeln 14 und 16 Absätze 3 und 4 EU-MDR[^92]. Einzuhalten sind insbesondere die Pflichten betreffend:
+Die weiteren Pflichten des Händlers vor und nach der Bereitstellung eines Produkts auf dem Markt richten sich nach den Artikeln 14 und 16 Absätze 3 und 4 EU-MDR[^94]. Einzuhalten sind insbesondere die Pflichten betreffend:
 
 - a. die Lagerung und den Transport sowie das Qualitätsmanagementsystem;
 - b. die Zusammenarbeit mit dem Hersteller, dem Bevollmächtigten, dem Importeur und den zuständigen Behörden;
 - c. die Information des Herstellers, des Bevollmächtigten, des Importeurs und der zuständigen Behörden.
 
-## 5. Abschnitt:[^93] Registrierung von Wirtschaftsakteuren
+## 5. Abschnitt:[^95] Registrierung von Wirtschaftsakteuren
 
 ###### Art. 55
 
-<sup>1</sup> Die Hersteller oder ihre Bevollmächtigten und die Importeure registrieren innerhalb von drei Monaten, nachdem sie zum ersten Mal ein Produkt in Verkehr gebracht haben, die erforderlichen Angaben gemäss Anhang VI Teil A Abschnitt 1 EU-MDR<sup>[^94]</sup> bei der Swissmedic.
+<sup>1</sup> Die Hersteller oder ihre Bevollmächtigten und die Importeure registrieren innerhalb von drei Monaten, nachdem sie zum ersten Mal ein Produkt in Verkehr gebracht haben, die erforderlichen Angaben gemäss Anhang VI Teil A Abschnitt 1 EU-MDR<sup>[^96]</sup> bei der Swissmedic.
 
 <sup>2</sup> Änderungen der Angaben sind der Swissmedic vom betreffenden Wirtschaftsakteur innerhalb einer Woche zu melden.
 
 <sup>3</sup> Weitere Pflichten und Modalitäten zur Registrierung richten sich nach den Artikeln 30 Absatz 3 und 31 EU-MDR.
 
-<sup>4</sup> Die Swissmedic überprüft die von den Wirtschaftsakteuren gemeldeten Angaben und teilt ihnen eine einmalige schweizerische Registrierungsnummer (CHRN) zu.[^95]
+<sup>4</sup> Die Swissmedic überprüft die von den Wirtschaftsakteuren gemeldeten Angaben und teilt ihnen eine einmalige schweizerische Registrierungsnummer (CHRN) zu.[^97]
 
 <sup>5</sup> Wer Systeme und Behandlungseinheiten nach Artikel 11 zum ersten Mal in Verkehr bringt, registriert innerhalb von drei Monaten nach dem Inverkehrbringen des Systems oder der Behandlungseinheit seinen Namen und die Adresse, unter der er zu erreichen ist, bei der Swissmedic. Wird nach Artikel 51 Absatz 5 ein Bevollmächtigter verlangt, so müssen dessen Name und Adresse ebenfalls bei der Swissmedic registriert werden.
 
@@ -763,7 +761,7 @@ Die weiteren Pflichten des Händlers vor und nach der Bereitstellung eines Produ
 
 <sup>2</sup> Das System muss geeignet sein, aktiv und systematisch einschlägige Daten über die Qualität, die Leistung und die Sicherheit eines Produkts während dessen gesamter Lebensdauer zu sammeln, aufzuzeichnen und zu analysieren sowie die erforderlichen Schlussfolgerungen zu ziehen und etwaige Präventiv- oder Korrekturmassnahmen zu ermitteln, durchzuführen und zu überwachen.
 
-<sup>3</sup> Die Modalitäten des Systems, insbesondere die sich daraus ergebenden Massnahmen, Aktualisierungen und Anpassungen der technischen Dokumentation, richten sich nach Artikel 83 Absatz 3 EU-MDR[^96].
+<sup>3</sup> Die Modalitäten des Systems, insbesondere die sich daraus ergebenden Massnahmen, Aktualisierungen und Anpassungen der technischen Dokumentation, richten sich nach Artikel 83 Absatz 3 EU-MDR[^98].
 
 ###### Art. 57 Vorkommnisse und Massnahmen
 
@@ -773,7 +771,7 @@ Die weiteren Pflichten des Händlers vor und nach der Bereitstellung eines Produ
 
 ###### Art. 58 Plan
 
-Der Plan zur Überwachung nach dem Inverkehrbringen muss den Anforderungen nach Anhang III Abschnitt 1 EU-MDR[^97] genügen. Ausser bei Sonderanfertigungen ist der Plan Teil der technischen Dokumentation nach Anhang II EU-MDR.
+Der Plan zur Überwachung nach dem Inverkehrbringen muss den Anforderungen nach Anhang III Abschnitt 1 EU-MDR[^99] genügen. Ausser bei Sonderanfertigungen ist der Plan Teil der technischen Dokumentation nach Anhang II EU-MDR.
 
 ###### Art. 59 Bericht
 
@@ -786,7 +784,7 @@ Der Bericht enthält:
 - a. eine Zusammenfassung der Ergebnisse und Schlussfolgerungen der Analysen der aufgrund des Plans gemäss Artikel 58 gesammelten Daten;
 - b. eine Beschreibung allfälliger ergriffener Präventiv- oder Korrekturmassnahmen einschliesslich deren Begründung.
 
-<sup>3</sup> Er ist Teil der technischen Dokumentation über die Überwachung nach dem Inverkehrbringen nach Anhang III EU-MDR[^98].
+<sup>3</sup> Er ist Teil der technischen Dokumentation über die Überwachung nach dem Inverkehrbringen nach Anhang III EU-MDR[^100].
 
 <sup>4</sup> Der Hersteller aktualisiert den Bericht bei Bedarf und stellt ihn der zuständigen Behörde auf Ersuchen zur Verfügung.
 
@@ -818,9 +816,9 @@ Während der gesamten Lebensdauer des betreffenden Produkts bleiben im Sicherhei
 - e. Merkmale der Personen nach Buchstabe d;
 - f. die Häufigkeit der Produktanwendung, sofern dies praktikabel ist.
 
-<sup>3</sup> Der Sicherheitsbericht bildet Teil der technischen Dokumentation gemäss den Anhängen II und III EU-MDR[^99]. Bei Sonderanfertigungen ist er Teil der Dokumentation nach Anhang XIII Abschnitt 2 EU-MDR.
+<sup>3</sup> Der Sicherheitsbericht bildet Teil der technischen Dokumentation gemäss den Anhängen II und III EU-MDR[^101]. Bei Sonderanfertigungen ist er Teil der Dokumentation nach Anhang XIII Abschnitt 2 EU-MDR.
 
-###### Art. 62[^100] Überprüfung
+###### Art. 62[^102] Überprüfung
 
 <sup>1</sup> Die Hersteller legen den Sicherheitsbericht der an der Konformitätsbewertung mitwirkenden bezeichneten Stelle vor.
 
@@ -836,17 +834,17 @@ Während der gesamten Lebensdauer des betreffenden Produkts bleiben im Sicherhei
 
 <sup>2</sup> Dieser ist so abzufassen, dass er für die bestimmungsgemässe Anwenderin oder den bestimmungsgemässen Anwender und, sofern relevant, für die Patientin oder den Patienten verständlich ist.
 
-<sup>3</sup> Der Mindestinhalt des Kurzberichts richtet sich nach Artikel 32 Absatz 2 EU-MDR[^101].
+<sup>3</sup> Der Mindestinhalt des Kurzberichts richtet sich nach Artikel 32 Absatz 2 EU-MDR[^103].
 
-<sup>4</sup> Der Entwurf des Kurzberichts ist zusammen mit der Dokumentation der an der Konformitätsbewertung beteiligten bezeichneten Stelle zur Validierung zu übermitteln.[^102]
+<sup>4</sup> Der Entwurf des Kurzberichts ist zusammen mit der Dokumentation der an der Konformitätsbewertung beteiligten bezeichneten Stelle zur Validierung zu übermitteln.[^104]
 
-<sup>5</sup> Der validierte Kurzbericht wird vom Hersteller publiziert.[^103]
+<sup>5</sup> Der validierte Kurzbericht wird vom Hersteller publiziert.[^105]
 
 <sup>6</sup> Der Hersteller gibt auf der Kennzeichnung oder in der Gebrauchsanweisung an, wo der Kurzbericht verfügbar ist.
 
 ## 4. Abschnitt: Rückverfolgbarkeit und Erfassung der Produktidentifikation
 
-###### Art. 64[^104] Rückverfolgbarkeit
+###### Art. 64[^106] Rückverfolgbarkeit
 
 <sup>1</sup> Die Händler und Importeure arbeiten mit den Herstellern oder ihren Bevollmächtigten so zusammen, dass die Produkte angemessen rückverfolgbar sind.
 
@@ -854,7 +852,7 @@ Während der gesamten Lebensdauer des betreffenden Produkts bleiben im Sicherhei
 
 ###### Art. 65 Erfassen des UDI
 
-<sup>1</sup> Die Wirtschaftsakteure und die Gesundheitseinrichtungen erfassen und speichern, vorzugsweise elektronisch, den UDI der implantierbaren Produkte der Klasse III, die sie abgegeben oder bezogen haben.[^105]
+<sup>1</sup> Die Wirtschaftsakteure und die Gesundheitseinrichtungen erfassen und speichern, vorzugsweise elektronisch, den UDI der implantierbaren Produkte der Klasse III, die sie abgegeben oder bezogen haben.[^107]
 
 <sup>2</sup> Die Swissmedic kann diese Pflicht auf weitere Produkte, Produktekategorien oder Produktegruppen ausdehnen.
 
@@ -864,16 +862,16 @@ Während der gesamten Lebensdauer des betreffenden Produkts bleiben im Sicherhei
 
 <sup>1</sup>
 
-Der Hersteller eines in der Schweiz bereitgestellten Produkts oder die Person, die gemäss Artikel 22 Absätze 1 und 3 EU-MDR[^106] Systeme oder Behandlungseinheiten zusammenstellt und in der Schweiz bereitstellt, muss der Swissmedic melden:
+Der Hersteller eines in der Schweiz bereitgestellten Produkts oder die Person, die gemäss Artikel 22 Absätze 1 und 3 EU-MDR[^108] Systeme oder Behandlungseinheiten zusammenstellt und in der Schweiz bereitstellt, muss der Swissmedic melden:
 
 - a. schwerwiegende Vorkommnisse im Zusammenhang mit dem betreffenden Produkt, die in der Schweiz geschehen sind, sobald er oder sie davon Kenntnis erhält;
-- b. in der Schweiz ergriffene Sicherheitskorrekturmassnahmen im Feld.[^107]
+- b. in der Schweiz ergriffene Sicherheitskorrekturmassnahmen im Feld.[^109]
 
 <sup>2</sup> Ausnahmen zu dieser Meldepflicht, die Modalitäten, die Mitteilung von periodischen Sammelmeldungen, die Meldung von Trends sowie die Analyse der schwerwiegenden Vorkommnisse und der Sicherheitskorrekturmassnahmen im Feld richten sich nach den Artikeln 27 Absatz 5 und 87–89 EU-MDR.
 
-<sup>2bis</sup> Wird nach Artikel 51 ein Bevollmächtigter verlangt, so trägt dieser die Verantwortung für die Meldung nach Absatz 1. Zudem reicht der Bevollmächtigte unaufgefordert die Trendberichte nach Absatz 2 bezüglich Vorkommnissen in der Schweiz sowie im Ausland bei der Swissmedic ein. Abschlussberichte gemäss Artikel 89 Absatz 5 EU-MDR sind der Swissmedic einzureichen. Die Übertragung dieser Pflichten vom Hersteller oder von der Person, die gemäss Artikel 22 Absätze 1 und 3 EU-MDR Systeme oder Behandlungseinheiten zusammenstellt, auf den Bevollmächtigten ist im Mandat schriftlich zu vereinbaren.[^108]
+<sup>2bis</sup> Wird nach Artikel 51 ein Bevollmächtigter verlangt, so trägt dieser die Verantwortung für die Meldung nach Absatz 1. Zudem reicht der Bevollmächtigte unaufgefordert die Trendberichte nach Absatz 2 bezüglich Vorkommnissen in der Schweiz sowie im Ausland bei der Swissmedic ein. Abschlussberichte gemäss Artikel 89 Absatz 5 EU-MDR sind der Swissmedic einzureichen. Die Übertragung dieser Pflichten vom Hersteller oder von der Person, die gemäss Artikel 22 Absätze 1 und 3 EU-MDR Systeme oder Behandlungseinheiten zusammenstellt, auf den Bevollmächtigten ist im Mandat schriftlich zu vereinbaren.[^110]
 
-<sup>3</sup> …[^109]
+<sup>3</sup> …[^111]
 
 <sup>4</sup> Wer als Fachperson bei der Anwendung von Produkten ein schwerwiegendes Vorkommnis feststellt, muss dieses dem Lieferanten und der Swissmedic melden. Die Meldung kann durch eine Fachgesellschaft erfolgen. Die Fristen richten sich nach Artikel 87 EU-MDR.
 
@@ -899,13 +897,13 @@ Die Abgabe von Produkten richtet sich nach der Zweckbestimmung und den Angaben d
 
 <sup>2</sup> Irreführende Angaben, insbesondere über Zweckbestimmung, Sicherheit und Leistungsfähigkeit eines Produkts, sind verboten.
 
-<sup>3</sup> Die Publikumswerbung ist verboten für Produkte, die ausschliesslich für die Anwendung durch Gesundheitsfachpersonen bestimmt sind.[^110]
+<sup>3</sup> Die Publikumswerbung ist verboten für Produkte, die ausschliesslich für die Anwendung durch Gesundheitsfachpersonen bestimmt sind.[^112]
 
-###### Art. 70 Anwendung[^111]
+###### Art. 70 Anwendung[^113]
 
 <sup>1</sup> Wer als Fachperson ein Produkt aus dem Ausland, ohne es in Verkehr zu bringen, direkt anwendet, ist für die Konformität des Produkts verantwortlich.
 
-<sup>2</sup> Produktegruppen, die zur Anwendung durch Gesundheitsfachpersonen bestimmt sind und die bei nicht sachgemässer Anwendung die Gesundheit von Menschen gefährden können, sind in Anhang 6 aufgelistet.[^112]
+<sup>2</sup> Produktegruppen, die zur Anwendung durch Gesundheitsfachpersonen bestimmt sind und die bei nicht sachgemässer Anwendung die Gesundheit von Menschen gefährden können, sind in Anhang 6 aufgelistet.[^114]
 
 <sup>3</sup> Die Produktegruppen nach Anhang 6 dürfen nur unter den dort genannten fachlichen und betrieblichen Voraussetzungen angewendet werden.
 
@@ -920,7 +918,7 @@ Die Instandhaltung hat nach den Grundsätzen eines Qualitätsmanagementsystems z
 - a. nach den Anweisungen des Herstellers;
 - b. nach dem Risiko, das dem Produkt und seiner Verwendung eigen ist.
 
-<sup>3</sup> Für Produkte mit Messfunktion können Prüfverfahren gemäss der Messmittelverordnung vom 15. Februar 2006[^113] vorgesehen werden.
+<sup>3</sup> Für Produkte mit Messfunktion können Prüfverfahren gemäss der Messmittelverordnung vom 15. Februar 2006[^115] vorgesehen werden.
 
 <sup>4</sup> Die Swissmedic kann Vorgaben zu Instandhaltungsmassnahmen machen und veröffentlichen. Diese Vorgaben gelten als Stand von Wissenschaft und Technik.
 
@@ -948,7 +946,7 @@ Wer Produkte für Dritte aufbereitet, muss:
 
 <sup>1</sup> Die Aufbereitung von gebrauchten Einmalprodukten und deren Weiterverwendung ist verboten.
 
-<sup>2</sup> Die Verwendung und das Bereitstellen auf dem Markt von im Ausland gestützt auf Artikel 17 Absatz 3 EU-MDR[^114] aufbereiteten Einmalprodukten sind verboten.
+<sup>2</sup> Die Verwendung und das Bereitstellen auf dem Markt von im Ausland gestützt auf Artikel 17 Absatz 3 EU-MDR[^116] aufbereiteten Einmalprodukten sind verboten.
 
 ###### Art. 74 Cybersicherheit
 
@@ -962,19 +960,19 @@ Wer Produkte für Dritte aufbereitet, muss:
 
 <sup>1</sup> Die Kontrolle im Rahmen der Marktüberwachung umfasst die auf dem Markt bereitgestellten Produkte, die Konformitätsbewertungsverfahren, die Produktebeobachtung, den Umgang mit Produkten sowie das Erfüllen der Pflichten der Wirtschaftsakteure. Sie umfasst auch Produkte, die von Personen mit Sitz in der Schweiz in Vertragsstaaten bereitgestellt werden, deren Konformitätsbewertungsverfahren und die Produktebeobachtung sowie das Erfüllen der Pflichten dieser Personen.
 
-<sup>2</sup> Die Marktüberwachungstätigkeiten der Swissmedic und der Kantone richten sich nach Artikel 66 HMG und den Artikeln 93–95, 97 und 98 EU-MDR[^115]. Ausgenommen sind die Artikel 97 Absatz 3 und 98 Absätze 3 und 4 EU-MDR.[^116]
+<sup>2</sup> Die Marktüberwachungstätigkeiten der Swissmedic und der Kantone richten sich nach Artikel 66 HMG und den Artikeln 93–95, 97 und 98 EU-MDR[^117]. Ausgenommen sind die Artikel 97 Absatz 3 und 98 Absätze 3 und 4 EU-MDR.[^118]
 
 <sup>3</sup> Die Kantone erstellen Jahrespläne für ihre Marktüberwachungstätigkeiten nach Absatz 2. Sie übermitteln der Swissmedic eine jährliche Zusammenfassung der Ergebnisse ihrer Überwachungstätigkeiten. Die Swissmedic kann den Inhalt der Zusammenfassung und die Form, in der sie verfügbar gemacht wird, bestimmen.
 
 <sup>4</sup> Sofern dies zum Schutz der Bevölkerung erforderlich ist, erlässt die Swissmedic die Massnahmen nach Artikel 66 HMG als Allgemeinverfügung.
 
-###### Art. 75a[^117] Gemeinsame Tätigkeiten und Nutzung von Informationen
+###### Art. 75a[^119] Gemeinsame Tätigkeiten und Nutzung von Informationen
 
 <sup>1</sup> Die Marktüberwachungsbehörden können mit Organisationen, die Wirtschaftsakteure oder Anwenderinnen und Anwender vertreten, die Durchführung gemeinsamer Tätigkeiten zur Förderung der Konformität und weiteren ähnlichen Zwecken vereinbaren.
 
 <sup>2</sup> Sie können alle im Rahmen dieser Tätigkeiten gewonnenen Informationen für die Marktüberwachung nutzen.
 
-###### Art. 75b[^118] Zusätzliche Massnahmen
+###### Art. 75b[^120] Zusätzliche Massnahmen
 
 Zusätzlich zu den Massnahmen nach Artikel 75 Absatz 2 können die zuständigen Behörde insbesondere folgende Massnahmen ergreifen:
 
@@ -1018,13 +1016,13 @@ Die für die Überwachung zuständigen Behörden nach Artikel 76 können zur Üb
 - d. während der üblichen Arbeitszeit die Geschäftsräume und Einrichtungen auskunftspflichtiger Personen angekündigt und erforderlichenfalls unangekündigt betreten und besichtigen;
 - e. Unterlagen sichten und verlangen, dass diese oder weitere Informationen in einer der Amtssprachen oder in Englisch abgefasst werden.
 
-<sup>2</sup> Erfüllt ein Hersteller oder eine Person, die gemäss Artikel 22 Absätze 1 und 3 EU-MDR[^119] Systeme oder Behandlungseinheiten zusammenstellt, seine Pflicht nach Artikel 66 nicht, so kann die Swissmedic zum Schutz der Gesundheit entsprechende Massnahmen bis hin zum Verbot der Bereitstellung auf dem Markt und der Inbetriebnahme erlassen.[^120]
+<sup>2</sup> Erfüllt ein Hersteller oder eine Person, die gemäss Artikel 22 Absätze 1 und 3 EU-MDR[^121] Systeme oder Behandlungseinheiten zusammenstellt, seine Pflicht nach Artikel 66 nicht, so kann die Swissmedic zum Schutz der Gesundheit entsprechende Massnahmen bis hin zum Verbot der Bereitstellung auf dem Markt und der Inbetriebnahme erlassen.[^122]
 
 ###### Art. 78 Mitwirkungs- und Auskunftspflicht
 
 <sup>1</sup> Die Wirtschaftsakteure, die ein Produkt in der Schweiz oder in einem Vertragsstaat in Verkehr bringen, sowie Wirtschaftsakteure, Fachpersonen und Gesundheitseinrichtungen, die ein Produkt in der Schweiz oder in einem Vertragsstaat auf dem Markt bereitstellen oder in Betrieb nehmen, sind beim Vollzug zur Mitwirkung verpflichtet. Sie haben insbesondere den Vollzugsorganen unentgeltlich alle erforderlichen Auskünfte zu erteilen sowie die erforderlichen Nachweise und Unterlagen herauszugeben.
 
-<sup>2</sup> Die Anbieter von Dienstleistungen der Informationsgesellschaft sind beim Vollzug ebenfalls zur Mitwirkung verpflichtet. Sie haben insbesondere die zuständigen Behörden unverzüglich über mutmassliche rechtswidrige Tätigkeiten oder Informationen der Nutzerinnen und Nutzer ihres Dienstes zu unterrichten und auf Verlangen Informationen zu übermitteln, anhand deren die Nutzerinnen und Nutzer ihres Dienstes, mit denen sie Vereinbarungen über die Speicherung geschlossen haben, ermittelt werden können.[^121]
+<sup>2</sup> Die Anbieter von Dienstleistungen der Informationsgesellschaft sind beim Vollzug ebenfalls zur Mitwirkung verpflichtet. Sie haben insbesondere die zuständigen Behörden unverzüglich über mutmassliche rechtswidrige Tätigkeiten oder Informationen der Nutzerinnen und Nutzer ihres Dienstes zu unterrichten und auf Verlangen Informationen zu übermitteln, anhand deren die Nutzerinnen und Nutzer ihres Dienstes, mit denen sie Vereinbarungen über die Speicherung geschlossen haben, ermittelt werden können.[^123]
 
 # 10. Kapitel: Datenbearbeitung
 
@@ -1067,9 +1065,9 @@ Die Swissmedic trägt die Verantwortung für das Informationssystem Medizinprodu
 
 ###### Art. 84 Sicherstellung des Datenschutzes und der Datensicherheit
 
-<sup>1</sup> Die Swissmedic erstellt ein Bearbeitungsreglement nach Artikel 6 der Datenschutzverordnung vom 31. August 2022[^122] (DSV).[^123]
+<sup>1</sup> Die Swissmedic erstellt ein Bearbeitungsreglement nach Artikel 6 der Datenschutzverordnung vom 31. August 2022[^124] (DSV).[^125]
 
-<sup>2</sup> Für die Gewährleistung der Datensicherheit gelten die Artikel 1–4 und 6 DSV.[^124]
+<sup>2</sup> Für die Gewährleistung der Datensicherheit gelten die Artikel 1–4 und 6 DSV.[^126]
 
 <sup>3</sup> Die Datenbearbeitung ist automatisch zu protokollieren.
 
@@ -1090,7 +1088,7 @@ Das Informationssystem Medizinprodukte enthält folgende Daten:
 
 <sup>2</sup> Das Informationssystem Medizinprodukte enthält Personendaten nur, soweit dies für die Erfassung und Verarbeitung der Informationen erforderlich ist.
 
-###### Art. 86[^125] Datenaustausch mit anderen Informationssystemen
+###### Art. 86[^127] Datenaustausch mit anderen Informationssystemen
 
 Das Informationssystem Medizinprodukte kann Daten nach Artikel 85 aus der Europäischen Datenbank für Medizinprodukte sowie aus kantonalen elektronischen Systemen beziehen und sie dahin abgeben.
 
@@ -1112,7 +1110,7 @@ Personendaten nach Artikel 85 Absatz 2 werden so gespeichert, dass eine Identifi
 
 Die Swissmedic kann namentlich im Informationssystem Medizinprodukte Folgendes veröffentlichen:
 
-- a. Produktedaten gemäss Anhang VI Teil B EU-MDR[^126];
+- a. Produktedaten gemäss Anhang VI Teil B EU-MDR[^128];
 - b. Informationen zu den Wirtschaftsakteuren und zu den Produkten nach Anhang VI Teil A EU-;
 - c. die allgemeinen Informationen nach Artikel 35 Absatz 7 EU-MDR über ihre Massnahmen zur Regelung der Bewertung, Bezeichnung und Notifizierung von Konformitätsbewertungsstellen und zur Überwachung der bezeichneten Stellen sowie über Änderungen, die erhebliche Auswirkungen auf diese Aufgaben haben;
 - d. die nach Artikel 44 Absatz 12 EU-MDR erstellten Zusammenfassungen des jährlichen Berichts über die Überwachungstätigkeiten und Vor-Ort-Bewertungen;
@@ -1127,9 +1125,9 @@ Die Swissmedic kann namentlich im Informationssystem Medizinprodukte Folgendes v
 
 Daten, die nicht Personendaten sind, können für die unabhängige Bewertung der langfristigen Sicherheit und Leistung der Produkte oder der Rückverfolgbarkeit implantierbarer Produkte verwendet werden.
 
-###### Art. 92[^127] Anwendbarkeit des Datenschutzgesetzes
+###### Art. 92[^129] Anwendbarkeit des Datenschutzgesetzes
 
-Alle im Informationssystem Medizinprodukte vorgenommenen Datenbearbeitungen müssen dem Datenschutzgesetz vom 25. September 2020[^128] entsprechen.
+Alle im Informationssystem Medizinprodukte vorgenommenen Datenbearbeitungen müssen dem Datenschutzgesetz vom 25. September 2020[^130] entsprechen.
 
 # 11. Kapitel: Schlussbestimmungen
 
@@ -1137,7 +1135,7 @@ Alle im Informationssystem Medizinprodukte vorgenommenen Datenbearbeitungen müs
 
 ###### Art. 93 Änderung der Anhänge
 
-<sup>1</sup> Das EDI kann die Anhänge 1–3 sowie 5 und 6 zu dieser Verordnung der internationalen oder technischen Entwicklung anpassen.
+<sup>1</sup> Das EDI kann die Anhänge 1–3 und 5–6 zu dieser Verordnung der internationalen oder technischen Entwicklung anpassen.[^131]
 
 <sup>2</sup> Anpassungen, die sich als technische Handelshemmnisse auswirken können, nimmt es im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung vor.
 
@@ -1147,13 +1145,13 @@ Die Swissmedic informiert auf ihrer Internetseite über die Rechtsakte der Europ
 
 ###### Art. 95 Harmonisierung des Vollzugs
 
-<sup>1</sup> Beim Vollzug dieser Verordnung beachtet die Swissmedic die von der Europäischen Kommission gestützt auf die EU-MDR[^129] erlassenen Durchführungsrechtsakte.
+<sup>1</sup> Beim Vollzug dieser Verordnung beachtet die Swissmedic die von der Europäischen Kommission gestützt auf die EU-MDR[^132] erlassenen Durchführungsrechtsakte.
 
-<sup>2</sup> Die Verordnungen (EU) Nr. 207/2012[^130] und Nr. 722/2012[^131] bleiben so lange anwendbar, bis diese durch Durchführungsrechtsakte, die die Europäische Kommission gestützt auf die EU-MDR erlässt, in der EU aufgehoben werden.
+<sup>2</sup> Die Verordnungen (EU) Nr. 207/2012[^133] und Nr. 722/2012[^134] bleiben so lange anwendbar, bis diese durch Durchführungsrechtsakte, die die Europäische Kommission gestützt auf die EU-MDR erlässt, in der EU aufgehoben werden.
 
 ###### Art. 96 Zusammenarbeit mit der Europäischen Kommission und den Behörden der Vertragsstaaten
 
-<sup>1</sup> Sofern ein internationales Abkommen dies vorsieht, arbeiten die Swissmedic, die bezeichneten Stellen und die Wirtschaftsakteure im Sinne von Artikel 47 HMG sowie die Anbieter von Dienstleistungen der Informationsgesellschaft mit der Europäischen Kommission und den Behörden der Vertragsstaaten zusammen.[^132]
+<sup>1</sup> Sofern ein internationales Abkommen dies vorsieht, arbeiten die Swissmedic, die bezeichneten Stellen und die Wirtschaftsakteure im Sinne von Artikel 47 HMG sowie die Anbieter von Dienstleistungen der Informationsgesellschaft mit der Europäischen Kommission und den Behörden der Vertragsstaaten zusammen.[^135]
 
 <sup>2</sup> Die Swissmedic kann Expertinnen und Experten ernennen, die für die Bewertung von Konformitätsbewertungsstellen auf dem Gebiet der Medizinprodukte qualifiziert sind.
 
@@ -1165,18 +1163,18 @@ Die Swissmedic informiert auf ihrer Internetseite über die Rechtsakte der Europ
 
 <sup>2</sup> Die Swissmedic kann die Zollbehörden beauftragen, Produkte zur weiteren Abklärung anzuhalten und Probematerial zu beschaffen.
 
-<sup>3</sup> Sie kann den Zollbehörden Informationen über laufende oder abgeschlossene administrative oder strafrechtliche Verfolgungen und Sanktionen im Rahmen der Marktüberwachung mitteilen.[^133]
+<sup>3</sup> Sie kann den Zollbehörden Informationen über laufende oder abgeschlossene administrative oder strafrechtliche Verfolgungen und Sanktionen im Rahmen der Marktüberwachung mitteilen.[^136]
 
 ###### Art. 98 Fachlaboratorien in der Schweiz
 
-<sup>1</sup> Laboratorien, die als ein von der Europäischen Kommission gemäss Artikel 106 Absatz 7 EU-MDR[^134] benanntes Fachlaboratorium tätig sein wollen, können bei der Swissmedic ein Gesuch einreichen.
+<sup>1</sup> Laboratorien, die als ein von der Europäischen Kommission gemäss Artikel 106 Absatz 7 EU-MDR[^137] benanntes Fachlaboratorium tätig sein wollen, können bei der Swissmedic ein Gesuch einreichen.
 
 <sup>2</sup>
 
 Sie müssen der Swissmedic insbesondere belegen, dass sie:
 
 - a. die Kriterien nach Artikel 106 Absatz 8 EU-MDR erfüllen; und
-- b. in der Lage sind, nach Massgabe der jeweiligen Erfordernisse die Aufgaben nach Artikel 106 Absatz 10 EU-MDR, unter Berücksichtigung der Änderungen dieser Bestimmung, die von der Europäischen Kommission mittels delegierter Rechtsakte[^135] vorgenommen werden, zu übernehmen.
+- b. in der Lage sind, nach Massgabe der jeweiligen Erfordernisse die Aufgaben nach Artikel 106 Absatz 10 EU-MDR, unter Berücksichtigung der Änderungen dieser Bestimmung, die von der Europäischen Kommission mittels delegierter Rechtsakte[^138] vorgenommen werden, zu übernehmen.
 
 <sup>3</sup>
 
@@ -1193,37 +1191,66 @@ Sie müssen in einem der folgenden Gebiete tätig sein:
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. die Medizinprodukteverordnung vom 17. Oktober 2001[^136];
-- 2. die Verordnung vom 22. Juni 2006[^137] betreffend die Liste der verschreibungspflichtigen Medizinprodukte.
+- 1. die Medizinprodukteverordnung vom 17. Oktober 2001[^139];
+- 2. die Verordnung vom 22. Juni 2006[^140] betreffend die Liste der verschreibungspflichtigen Medizinprodukte.
 
 ###### Art. 100 Gültigkeit altrechtlicher Bescheinigungen
 
 <sup>1</sup> Bescheinigungen, die vor dem 25. Mai 2017 nach bisherigem Recht ausgestellt worden sind, behalten ihre Gültigkeit bis zum Ende des darin angegebenen Zeitraumes, längstens jedoch bis am 26. Mai 2022.
 
-<sup>2</sup> Bescheinigungen, die seit dem 25. Mai 2017 nach bisherigem Recht ausgestellt worden sind, behalten ihre Gültigkeit bis zum Ende des darin angegebenen Zeitraumes, längstens jedoch bis am 26. Mai 2024.
+<sup>2</sup> Bescheinigungen, die seit dem 25. Mai 2017 nach bisherigem Recht ausgestellt worden sind, am 26. Mai 2021 gültig waren und anschliessend nicht widerrufen wurden, bleiben bis zu dem in Artikel 101 Absatz 1 Buchstabe b für die jeweilige Risikoklasse der Produkte festgelegten Datum gültig.[^141]
 
-###### Art. 101 Inverkehrbringen altrechtlicher Produkte
+<sup>3</sup>
+
+Bescheinigungen, die seit dem 25. Mai 2017 nach bisherigem Recht ausgestellt worden sind, am 26. Mai 2021 gültig waren und vor dem 20. März 2023 abgelaufen sind, bleiben bis zu dem in Artikel 101 Absatz 1 Buchstabe b für die jeweilige Risikoklasse der Produkte festgelegten Datum gültig, wenn eine der folgenden Voraussetzungen erfüllt ist:
+
+- a. Vor Ablauf der Bescheinigungen haben der Hersteller und eine nach dem 5. Kapitel bezeichnete Stelle oder eine nach der EU-MDR[^142] benannte Stelle mit Sitz in einem EU- oder EWR-Staat eine schriftliche Vereinbarung gemäss Anhang VII Abschnitt 4.3 Unterabsatz 2 EU-MDR über die Konformitätsbewertung der Produkte, für die die abgelaufenen Bescheinigungen gelten, oder von Produkten, die dazu bestimmt sind, diese Produkte zu ersetzen, unterzeichnet.
+- b. Die Swissmedic hat gemäss Artikel 22 Absatz 1 Buchstabe a eine Ausnahme vom anzuwendenden Konformitätsbewertungsverfahren gewährt oder eine zuständige Behörde eines EU- oder EWR-Staates hat gemäss Artikel 120 Absatz 2 Unterabsatz 2 Buchstabe b EU-MDR eine Ausnahme vom anzuwendenden Konformitätsbewertungsverfahren gewährt.
+- c. Die zuständige Behörde hat im Rahmen der Marktüberwachungstätigkeiten gemäss Artikel 75 Absatz 2 der vorliegenden Verordnung oder gemäss Artikel 97 Absatz 1 EU-MDR den Hersteller aufgefordert, das anzuwendende Konformitätsbewertungsverfahren durchzuführen.[^143]
+
+###### Art. 101[^144] Inverkehrbringen altrechtlicher Produkte
 
 <sup>1</sup>
 
-Sofern folgende Produkte ab dem 26. Mai 2021 weiterhin dem bisherigem Recht entsprechen und keine wesentlichen Änderungen der Auslegung und der Zweckbestimmung des betreffenden Medizinprodukts vorliegen, dürfen sie bis zum 26. Mai 2024 in Verkehr gebracht oder in Betrieb genommen werden:
+Die folgenden Produkte können bis zum genannten Zeitpunkt in Verkehr gebracht oder in Betrieb genommen werden:
 
-- a. Produkte, die nach bisherigem Recht der Klasse I angehören, für die vor dem 26. Mai 2021 eine Konformitätserklärung erstellt wurde und für die das Konformitätsbewertungsverfahren gemäss dieser Verordnung den Beizug einer bezeichneten Stelle erfordert;
-- b. Produkte mit einer nach Artikel 100 gültigen Bescheinigung.
+- a. Produkte, für die das Konformitätsbewertungsverfahren nach bisherigem Recht nicht den Beizug einer bezeichneten Stelle erforderte, für die vor dem 26. Mai 2021 eine Konformitätserklärung ausgestellt wurde und für die das Konformitätsbewertungsverfahren gemäss dieser Verordnung den Beizug einer bezeichneten Stelle erfordert: bis zum 31. Dezember 2028;
+- b.
+  Produkte mit einer nach Artikel 100 gültigen Bescheinigung:
+  - 1. Produkte der Klasse III und implantierbare Produkte der Klasse IIb, ausgenommen Nahtmaterial, Klammern, Zahnfüllungen, Zahnspangen, Zahnkronen, Schrauben, Keile, Zahnplatten und Knochenplatten, Drähte, Stifte, Klemmen und Verbindungsstücke: bis zum 31. Dezember 2027,
+  - 2. Produkte der Klasse IIb, die nicht unter Ziffer 1 fallen, Produkte der Klasse IIa sowie Produkte der Klasse I, die in sterilem Zustand in Verkehr gebracht werden, oder Produkte der Klasse I mit Messfunktion: bis zum 31. Dezember 2028.
 
-<sup>2</sup> Für die Überwachung nach dem Inverkehrbringen dieser Produkte, deren Marktüberwachung, die Vigilance, die Registrierung von Wirtschaftsakteuren und dieser Produkte gelten die Bestimmungen der vorliegenden Verordnung.
+<sup>1bis</sup>
 
-<sup>3</sup> Produkte, die vor dem 26. Mai 2021 nach bisherigem Recht rechtmässig in Verkehr gebracht worden sind, und Produkte, die ab dem 26. Mai 2021 gemäss Absatz 1 in Verkehr gebracht werden, können bis zum 26. Mai 2025 weiter auf dem Markt bereitgestellt oder in Betrieb genommen werden. Artikel 103 bleibt vorbehalten.
+Das Inverkehrbringen oder die Inbetriebnahme von Produkten nach Absatz 1 ist nur dann zulässig, wenn die folgenden Voraussetzungen erfüllt sind:
+
+- a. Die Produkte entsprechen weiterhin dem bisherigen Recht.
+- b. Es liegen keine wesentlichen Änderungen der Auslegung und der Zweckbestimmung der Produkte vor.
+- c. Die Produkte stellen kein unannehmbares Risiko für die Gesundheit oder Sicherheit der Patientinnen und Patienten, der Anwenderinnen und Anwender oder anderer Personen oder für andere Aspekte des Schutzes der öffentlichen Gesundheit dar.
+- d. Der Hersteller hat spätestens am 26. Mai 2024 ein Qualitätsmanagementsystem gemäss Artikel 10 Absatz 9 EU-MDR[^145] eingerichtet.
+- e. Der Hersteller oder der Bevollmächtigte hat spätestens am 26. Mai 2024 bei einer nach dem 5. Kapitel bezeichneten Stelle oder einer nach der EU-MDR benannten Stellen mit Sitz in einem EU- oder EWR-Staat einen formellen Antrag gemäss Anhang VII Abschnitt 4.3 Unterabsatz 1 EU-MDR auf Bewertung der Konformität von in Absatz 1 genannten Produkten oder von Produkten, die dazu bestimmt sind, solche Produkte zu ersetzen, gestellt.
+- f. Der Hersteller und die bezeichnete oder benannte Stelle nach Buchstabe e haben spätestens am 26. September 2024 eine schriftliche Vereinbarung gemäss Anhang VII Abschnitt 4.3 Unterabsatz 2 EU-MDR unterzeichnet.
+
+<sup>1ter</sup>
+
+Implantierbare Sonderanfertigungen der Klasse III können bis zum 26. Mai 2026 ohne eine von einer nach dem 5. Kapitel bezeichneten Stelle oder einer nach der EU-MDR benannten Stelle mit Sitz in einem EU- oder EWR-Staat nach dem Konformitätsbewertungsverfahren gemäss Artikel 10 Absatz 2 ausgestellte Bescheinigung in Verkehr gebracht oder in Betrieb genommen werden, wenn die folgenden Voraussetzungen erfüllt sind:
+
+- a. Der Hersteller oder der Bevollmächtigte hat spätestens am 26. Mai 2024 bei einer nach dem 5. Kapitel bezeichneten Stelle oder einer nach der EU-MDR benannten Stelle mit Sitz in einem EU- oder EWR-Staat einen formellen Antrag gemäss Anhang VII Abschnitt 4.3 Unterabsatz 1 EU-MDR auf Bewertung der Konformität der Sonderanfertigungen gestellt.
+- b. Der Hersteller und eine nach dem 5. Kapitel bezeichnete Stelle oder eine nach der EU-MDR benannte Stelle mit Sitz in einem EU- oder EWR-Staat haben spätestens am 26. September 2024 eine schriftliche Vereinbarung gemäss Anhang VII Abschnitt 4.3 Unterabsatz 2 EU-MDR unterzeichnet.
+
+<sup>2</sup> Für die Überwachung nach dem Inverkehrbringen der Produkte nach Absatz 1, deren Marktüberwachung, die Vigilance, die Registrierung von Wirtschaftsakteuren und dieser Produkte gelten die Bestimmungen der vorliegenden Verordnung.
+
+<sup>3</sup> Produkte, die vor dem 26. Mai 2021 nach bisherigem Recht rechtmässig in Verkehr gebracht worden sind, und Produkte, die seit dem 26. Mai 2021 gemäss den Absätzen 1 und 1<sup>ter</sup>in Verkehr gebracht wurden, können weiter auf dem Markt bereitgestellt oder in Betrieb genommen werden. Artikel 103 bleibt vorbehalten.
 
 ###### Art. 102 Ausnahmen für nichtkonforme Medizinprodukte
 
-Von der Swissmedic erteilte Ausnahmen nach Artikel 9 Absatz 4 der Medizinprodukteverordnung vom 17. Oktober 2001[^138] bleiben weiterhin gültig.
+Von der Swissmedic erteilte Ausnahmen nach Artikel 9 Absatz 4 der Medizinprodukteverordnung vom 17. Oktober 2001[^146] bleiben weiterhin gültig.
 
 ###### Art. 103 Produkte mit devitalisierten Geweben oder Zellen menschlichen Ursprungs
 
 <sup>1</sup> Produkte mit devitalisierten Geweben oder Zellen menschlichen Ursprungs oder deren Derivaten nach Artikel 1 Absatz 3 Buchstaben c Ziffer 2 und d, die vor dem 26. Mai 2021 rechtmässig in Verkehr gebracht oder in Betrieb genommen wurden, dürfen bis zum 26. Mai 2025 weiterhin auf dem Markt bereitgestellt oder in Betrieb genommen werden. Artikel 101 Absatz 2 ist sinngemäss anwendbar.
 
-<sup>2</sup> Bis zum Erlass einer entsprechenden besonderen Verordnung gilt für Produkte nach Artikel 2*a* Absatz 2 HMG die Medizinprodukteverordnung vom 17. Oktober 2001[^139]. Produkte nach Artikel 2*a* Absatz 2 HMG, die vor dem 26. Mai 2021 rechtmässig in Verkehr gebracht wurden, dürfen weiterhin auf dem Markt bereitgestellt oder in Betrieb genommen werden bis zum Erlass einer entsprechenden besonderen Verordnung.
+<sup>2</sup> Bis zum Erlass einer entsprechenden besonderen Verordnung gilt für Produkte nach Artikel 2*a* Absatz 2 HMG die Medizinprodukteverordnung vom 17. Oktober 2001[^147]. Produkte nach Artikel 2*a* Absatz 2 HMG, die vor dem 26. Mai 2021 rechtmässig in Verkehr gebracht wurden, dürfen weiterhin auf dem Markt bereitgestellt oder in Betrieb genommen werden bis zum Erlass einer entsprechenden besonderen Verordnung.
 
 ###### Art. 104 Anbringen des UDI
 
@@ -1234,7 +1261,7 @@ Der UDI nach Artikel 17 Absatz 2 ist anzubringen:
 - c. für Produkte der Klasse I: ab dem 26. Mai 2025*;*
 - d. für wiederverwendbare Produkte, bei denen der UDI auf dem Produkt selbst zu platzieren ist: 2 Jahre nach den in Buchstaben a–c genannten Daten für die jeweilige Produkteklasse.
 
-###### Art. 104a[^140] Benennung eines Bevollmächtigten
+###### Art. 104a[^148] Benennung eines Bevollmächtigten
 
 <sup>1</sup>
 
@@ -1246,46 +1273,78 @@ Hat der Hersteller seinen Sitz in einem EU- oder EWR-Staat oder hat er eine Pers
 
 <sup>2</sup> Bei Systemen und Behandlungseinheiten muss die Benennung eines Bevollmächtigten nach Artikel 51 Absatz 5 bis zum 31. Juli 2022 erfolgen.
 
-###### Art. 104a<sup>bis</sup>[^141] Anbringung der Angaben des Bevollmächtigten
+###### Art. 104a<sup>bis</sup>[^149] Anbringung der Angaben des Bevollmächtigten
 
-Bei Produkten der Klasse I sowie bei Systemen und Behandlungseinheiten, welche gemäss neuem Recht in Verkehr gebracht werden, können die in Anhang I Kapitel III Abschnitt 23.2. Buchstabe d EU-MDR[^142] festgelegten Angaben zum Bevollmächtigten nach Artikel 51 Absatz 1 oder 5 dieser Verordnung bis zum 31. Juli 2023 auf einem dem Produkt beiliegenden Dokument angebracht werden.
+Bei Produkten der Klasse I sowie bei Systemen und Behandlungseinheiten, welche gemäss neuem Recht in Verkehr gebracht werden, können die in Anhang I Kapitel III Abschnitt 23.2 Buchstabe d EU-MDR[^150] festgelegten Angaben zum Bevollmächtigten nach Artikel 51 Absatz 1 oder 5 dieser Verordnung bis zum 31. Juli 2023 auf einem dem Produkt beiliegenden Dokument angebracht werden.
 
-###### Art. 104b[^143]
+###### Art. 104b[^151]
 
-###### Art. 105[^144]
+###### Art. 105[^152]
 
-###### Art. 106 Produkte ohne medizinische Zweckbestimmung
+###### Art. 106[^153] Produktgruppen ohne medizinische Zweckbestimmung
 
-Solange die Swissmedic für Produkte ohne medizinische Zweckbestimmung nach Anhang 1 keine gemeinsamen Spezifikationen nach Artikel 8 Absatz 1 bezeichnet hat, gilt für diese Produkte das bisherige Recht.
+<sup>1</sup> Solange die Swissmedic für Produktgruppen ohne medizinische Zweckbestimmung nach Anhang 1 keine gemeinsamen Spezifikationen nach Artikel 8 Absatz 1 bezeichnet hat, gilt für diese Produkte das bisherige Recht.
+
+<sup>2</sup>
+
+Produkte, die unter die Produktgruppen nach Anhang 1 fallen und für die der Hersteller eine klinische Prüfung durchführt oder durchzuführen beabsichtigt, um klinische Daten für die klinische Bewertung zur Bestätigung ihrer Konformität mit den einschlägigen grundlegenden Sicherheits- und Leistungsanforderungen nach Artikel 6 Absatz 2 und mit den gemeinsamen Spezifikationen nach Artikel 8 Absatz 1 zu generieren, und für die das Konformitätsbewertungsverfahren den Beizug einer nach dem 5. Kapitel bezeichneten Stelle oder einer nach der EU-MDR[^154] benannten Stelle mit Sitz in einem EU- oder EWR-Staat erfordert, können bis zum 31. Dezember 2029 in Verkehr gebracht oder in Betrieb genommen werden, wenn die folgenden Voraussetzungen erfüllt sind:
+
+- a. Die Produkte wurden bereits vor dem 1. Mai 2024 rechtmässig vermarktet und entsprechen weiterhin den Anforderungen, die vor dem 1. Mai 2024 für die Produkte galten.
+- b. Es liegen keine wesentlichen Änderungen der Auslegung und der Zweckbestimmung der Produkte vor.
+
+<sup>3</sup>
+
+Das Inverkehrbringen oder die Inbetriebnahme nach Absatz 2 ist während folgender Zeiträume nur dann zulässig, wenn zusätzlich die nachstehenden Voraussetzungen erfüllt sind:
+
+- a. Vom 1. November 2024 bis zum 1. Mai 2025: Der Sponsor nach Artikel 2 Buchstabe d KlinV-Mep[^155] oder nach Artikel 2 Ziffer 49 EU-MDR hat eine Mitteilung von der zuständigen Stelle erhalten, die bestätigt, dass der Antrag auf klinische Prüfung der Produkte vollständig ist.
+- b. Vom 2. Mai 2025 bis zum 31. Dezember 2027: Der Sponsor hat die klinische Prüfung eingeleitet.
+- c. Vom 1. Januar 2028 bis zum 31. Dezember 2029: Der Hersteller und eine nach dem 5. Kapitel bezeichnete Stelle oder eine nach der EU-MDR benannten Stelle mit Sitz in einem EU- oder EWR-Staat haben eine schriftliche Vereinbarung über die Durchführung der Konformitätsbewertung unterzeichnet.
+
+<sup>4</sup>
+
+Produkte, die unter die Produktgruppen nach Anhang 1 fallen und für die der Hersteller nicht beabsichtigt, eine klinische Prüfung durchzuführen, für die das Konformitätsbewertungsverfahren jedoch den Beizug einer nach dem 5. Kapitel bezeichneten Stelle oder einer nach der EU-MDR benannten Stelle mit Sitz in einem EU- oder EWR-Staat erfordert, können bis zum 31. Dezember 2028 in Verkehr gebracht oder in Betrieb genommen werden, wenn die folgenden Voraussetzungen erfüllt sind:
+
+- a. Die Produkte wurden bereits vor dem 1. Mai 2024 rechtmässig vermarktet und entsprechen weiterhin den Anforderungen, die vor dem 1. Mai 2024 für die Produkte galten.
+- b. Es liegen keine wesentlichen Änderungen der Auslegung und der Zweckbestimmung der Produkte vor.
+
+<sup>5</sup> Für das Inverkehrbringen oder die Inbetriebnahme nach Absatz 4 vom 1. Januar 2027 bis zum 31. Dezember 2028 müssen der Hersteller und eine nach dem 5. Kapitel bezeichnete Stelle oder eine nach der EU-MDR benannte Stelle mit Sitz in einem EU- oder EWR-Staat zusätzlich eine schriftliche Vereinbarung über die Durchführung der Konformitätsbewertung unterzeichnet haben.
+
+<sup>6</sup> Produkte, die unter die Produktgruppen nach Anhang 1 fallen und über Bescheinigungen nach bisherigem Recht verfügen, welche am 26. Mai 2021 gültig waren und vor dem 20. März 2023 abgelaufen sind, jedoch die Bedingungen von Artikel 100 Absatz 3 Buchstabe a, b oder c nicht erfüllen, können bis zu den in Artikel 101 Absatz 1 Buchstabe b genannten Fristen in Verkehr gebracht und in Betrieb genommen werden, wenn die Voraussetzungen nach Artikel 101 Absatz 1<sup>bis</sup> erfüllt sind. Die Artikel 101 Absatz 2 sowie 107 Absätze 2–2<sup>ter</sup> sind anwendbar.
 
 ###### Art. 107 Konformitätsbewertungsstellen
 
-<sup>1</sup> Bezeichnungen von Konformitätsbewertungsstellen nach dem 4. Abschnitt der Medizinprodukteverordnung vom 17. Oktober 2001[^145] verlieren ihre Gültigkeit.
+<sup>1</sup> Bezeichnungen von Konformitätsbewertungsstellen nach dem 4. Abschnitt der Medizinprodukteverordnung vom 17. Oktober 2001[^156] verlieren ihre Gültigkeit.
 
-<sup>2</sup> Die Konformitätsbewertungsstelle, welche die Bescheinigungen nach bisherigem Recht ausgestellt hat, ist weiterhin für die angemessene Überwachung dieser Produkte verantwortlich. Sie unterliegt der Aufsicht der Swissmedic.
+<sup>2</sup> Die Konformitätsbewertungsstelle, deren Bezeichnung gemäss Absatz 1 ihre Gültigkeit verloren hat und die die Bescheinigungen nach bisherigem Recht ausgestellt hat, ist weiterhin für die angemessene Überwachung aller geltenden Anforderungen an Produkte mit solchen Bescheinigungen verantwortlich, es sei denn, der Hersteller hat mit einer nach dem 5. Kapitel bezeichneten Stelle oder mit einer nach der EU-MDR[^157] benannten Stelle mit Sitz in einem EU- oder EWR-Staat vereinbart, dass diese die Überwachung durchführt.[^158]
 
-<sup>3</sup> Bezeichnungen von Konformitätsbewertungsstellen nach dem 4*a*. Abschnitt der Medizinprodukteverordnung vom 17. Oktober 2001 behalten ihre Gültigkeit
+<sup>2bis</sup> Die bezeichnete Stelle nach Artikel 101 Absatz 1<sup>bis</sup> Buchstabe f ist spätestens ab dem 26. September 2024 für die Überwachung der unter die schriftliche Vereinbarung fallenden Produkte verantwortlich. Betrifft die schriftliche Vereinbarung Produkte, die dazu bestimmt sind, Produkte zu ersetzen, für die Bescheinigungen nach bisherigem Recht ausgestellt wurden, so wird die Überwachung in Bezug auf die ersetzten Produkte durchgeführt.[^159]
 
-<sup>4</sup> …[^146]
+<sup>2ter</sup> Die Vorkehrungen für die Übertragung der Überwachung von der bezeichneten Stelle, die die Bescheinigung ausgestellt hat, auf eine nach dem 5. Kapitel bezeichnete Stelle oder eine nach der EU-MDR benannte Stelle mit Sitz in einem EU- oder EWR-Staat werden in einer Vereinbarung zwischen dem Hersteller und der Stelle, die die Überwachung übernimmt, und, soweit möglich, der bezeichneten Stelle, die die Bescheinigung ausgestellt hat, geregelt. Die nach dem 5. Kapitel bezeichnete Stelle ist nicht für Konformitätsbewertungstätigkeiten verantwortlich, die von der bezeichneten Stelle, die die Bescheinigung ausgestellt hat, durchgeführt wurden.[^160]
 
-###### Art. 108[^147] Meldung von Produkten, Systemen und Behandlungseinheiten
+<sup>2quater</sup> Die Konformitätsbewertungsstelle, deren Bezeichnung gemäss Absatz 1 ihre Gültigkeit verloren hat und die weiterhin für die Überwachung nach Absatz 2 verantwortlich ist, unterliegt der Aufsicht der Swissmedic.[^161]
+
+<sup>3</sup> Bezeichnungen von Konformitätsbewertungsstellen nach dem 4*a*. Abschnitt der Medizinprodukteverordnung vom 17. Oktober 2001 behalten ihre Gültigkeit.
+
+<sup>4</sup> …[^162]
+
+###### Art. 108[^163] Meldung von Produkten, Systemen und Behandlungseinheiten
 
 <sup>1</sup>
 
 Bis zum Inkrafttreten von Artikel 17 Absatz 5 bleiben folgende Meldepflichten für Personen mit Sitz in der Schweiz anwendbar:
 
-- a. für Hersteller sowie für Personen, die gemäss Artikel 22 Absätze 1 und 3 EU-MDR<sup>[^148]</sup> Systeme oder Behandlungseinheiten zusammenstellen: die Meldepflichten nach Artikel 6 Absätze 1 und 4 der Medizinprodukteverordnung vom 17. Oktober 2001[^149];
+- a. für Hersteller sowie für Personen, die gemäss Artikel 22 Absätze 1 und 3 EU-MDR<sup>[^164]</sup> Systeme oder Behandlungseinheiten zusammenstellen: die Meldepflichten nach Artikel 6 Absätze 1 und 4 der Medizinprodukteverordnung vom 17. Oktober 2001[^165];
 - b. für Personen, die Medizinprodukte nach Artikel 2 Absatz 1 der Medizinprodukteverordnung vom 17. Oktober 2001 in Verkehr bringen: die Meldepflichten nach Artikel 6 Absätze 3 und 4 der Medizinprodukteverordnung vom 17. Oktober 2001.
 
-<sup>2</sup> …[^150]
+<sup>2</sup> …[^166]
 
-###### Art. 109[^151]
+###### Art. 109[^167]
 
 ###### Art. 110 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 26. Mai 2021 in Kraft.
 
-<sup>2</sup> Die Artikel 17 Absatz 5 und 108 Absatz 2 treten zu einem späteren Zeitpunkt in Kraft.[^152]
+<sup>2</sup> Die Artikel 17 Absatz 5 und 108 Absatz 2 treten zu einem späteren Zeitpunkt in Kraft.[^168]
 
 Anhang 1
 
@@ -1306,7 +1365,7 @@ Anhang 2
 
 # Entsprechungen von Ausdrücken
 
-Die nachstehenden Ausdrücke der EU-MDR[^153] und der vorliegenden Verordnung entsprechen sich wie folgt:
+Die nachstehenden Ausdrücke der EU-MDR[^169] und der vorliegenden Verordnung entsprechen sich wie folgt:
 
 | EU | Schweiz |
 |---|---|
@@ -1372,17 +1431,17 @@ Anhang 3
 
 # Anwendbares Recht
 
-## 1 EU-Recht
+## 1. EU-Recht
 
-Wird in dieser Verordnung auf Bestimmungen der EU-MDR[^154] verwiesen, die ihrerseits auf folgendes EU-Recht verweisen, so gilt die folgende Fassung:
+Wird in dieser Verordnung auf Bestimmungen der EU-MDR[^170] verwiesen, die ihrerseits auf folgendes EU-Recht verweisen, so gilt die folgende Fassung:
 
 - 1.1 Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Delegierte Verordnung (EU) 2021/1962, ABl. L 400 vom 12.11.2021, S. 16.
 - 1.2 Verordnung (EU) Nr. 207/2012 der Kommission vom 9. März 2012 über elektronische Gebrauchsanweisungen für Medizinprodukte (ABl. L 72 vom 10.3.2012, S. 28).
 - 1.3 Verordnung (EU) Nr. 722/2012 der Kommission vom 8. August 2012 über besondere Anforderungen betreffend die in der Richtlinie 90/385/EWG bzw. 93/42/EWG des Rates festgelegten Anforderungen an unter Verwendung von Gewebe tierischen Ursprungs hergestellte aktive implantierbare medizinische Geräte und Medizinprodukte (ABl. L 212 vom 9.8.2012, S. 3).
 
-## 2 Schweizerisches Recht
+## 2. Schweizerisches Recht
 
-Wird in dieser Verordnung auf Bestimmungen der EU-MDR[^155] verwiesen, die ihrerseits auf folgendes EU-Recht verweisen, so gilt statt dieses EU‑Rechts das folgende schweizerische Recht:
+Wird in dieser Verordnung auf Bestimmungen der EU-MDR[^171] verwiesen, die ihrerseits auf folgendes EU-Recht verweisen, so gilt statt dieses EU‑Rechts das folgende schweizerische Recht:
 
 | EU-Recht | Schweizerisches Recht |
 |---|---|
@@ -1390,21 +1449,21 @@ Wird in dieser Verordnung auf Bestimmungen der EU-MDR[^155] verwiesen, die ihrer
 | 2. Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel- Agentur, ABl. L 136 vom 30.4.2004, S. 1 | [tab] Heilmittelgesetz <br> vom 15. Dezember 2000 |
 | 3. Verordnung (EG) Nr. 1394/2007 des Europäischen Parlaments und des Rates vom 13. November 2007 über Arzneimittel für neuartige Therapien und zur Änderung der Richtlinie 2001/83/EG und der Verordnung (EG) Nr. 726/2004, ABl. L 324 vom 10.12.2007, S. 121 | [tab] Heilmittelgesetz <br> vom 15. Dezember 2000 |
 | 4. Verordnung (EU) 2017/746 des Europäischen Parlaments und des Rates vom 5. April 2017 über In-vitro-Diagnostika und zur Aufhebung der Richtlinie 98/79/EG und des Beschlusses 2010/227/EU der Kommission, ABl. L 117 vom 5.5.2017, S. 176 | [tab] Heilmittelgesetz <br> vom 15. Dezember 2000 |
-| 5. Richtlinie 85/374/EWG des Rates vom 25. Juli 1985 zur Angleichung der Rechts-und Verwaltungsvorschriften der Mitgliedstaaten über die Haftung für fehlerhafte Produkte, ABl. L 210 vom 7.8.1985, S. 29 | [tab] Produktehaftpflichtgesetz <br> vom 18. Juni 1993[^156] |
-| 6. Richtlinie 2014/30/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit, ABl. L 96 vom 29.3.2014, S. 79 | [tab] Verordnung <br> vom 25. November 2015[^157] <br> über die elektromagnetische <br> Verträglichkeit |
-| 7. Richtlinie 2006/42/EG des Europäischen Parlaments und des Rates vom 17. Mai 2006 über Maschinen und zur Änderung der Richtlinie 95/16/EG, ABl. L 157 vom 9.6.2006, S. 24 | [tab] Maschinenverordnung <br> vom 2. April 2008[^158] |
-| 8. Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel, ABl. L 324 vom 22.12.2009, S. 59 | [tab] Verordnung des EDI <br> vom 16. Dezember 2016[^159] <br> über kosmetische Mittel |
-| 9. Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Qualitäts- und Sicherheitsstandards für die Spende, Beschaffung, Testung, Verarbeitung, Konservierung, Lagerung und Verteilung von menschlichen Geweben und Zellen, ABl. L 102 vom 7.4.2004, S. 48 | [tab] Heilmittelgesetz <br> vom 15. Dezember 2000 <br> und Transplantationsgesetz <br> vom 8. Oktober 2004[^160] |
+| 5. Richtlinie 85/374/EWG des Rates vom 25. Juli 1985 zur Angleichung der Rechts-und Verwaltungsvorschriften der Mitgliedstaaten über die Haftung für fehlerhafte Produkte, ABl. L 210 vom 7.8.1985, S. 29 | [tab] Produktehaftpflichtgesetz <br> vom 18. Juni 1993[^172] |
+| 6. Richtlinie 2014/30/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit, ABl. L 96 vom 29.3.2014, S. 79 | [tab] Verordnung <br> vom 25. November 2015[^173] <br> über die elektromagnetische <br> Verträglichkeit |
+| 7. Richtlinie 2006/42/EG des Europäischen Parlaments und des Rates vom 17. Mai 2006 über Maschinen und zur Änderung der Richtlinie 95/16/EG, ABl. L 157 vom 9.6.2006, S. 24 | [tab] Maschinenverordnung <br> vom 2. April 2008[^174] |
+| 8. Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel, ABl. L 324 vom 22.12.2009, S. 59 | [tab] Verordnung des EDI <br> vom 16. Dezember 2016[^175] <br> über kosmetische Mittel |
+| 9. Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Qualitäts- und Sicherheitsstandards für die Spende, Beschaffung, Testung, Verarbeitung, Konservierung, Lagerung und Verteilung von menschlichen Geweben und Zellen, ABl. L 102 vom 7.4.2004, S. 48 | [tab] Heilmittelgesetz <br> vom 15. Dezember 2000 <br> und Transplantationsgesetz <br> vom 8. Oktober 2004[^176] |
 | 10. Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates vom 27. Januar 2003 zur Festlegung von Qualitäts- und Sicherheitsstandards für die Gewinnung, Testung, Verarbeitung, Lagerung und Verteilung von menschlichem Blut und Blutbestandteilen zur Änderung der Richtlinie 2001/83/EG, ABl. L 33 vom 8.2.2003, S. 30 | [tab] Heilmittelgesetz vom 15. Dezember<br> 2000 und Transplantationsgesetz <br> vom 8. Oktober 2004 |
-| 11. Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen der Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit, <br>ABl. L 31 vom 1.2.2002, S. 1 | [tab] Lebensmittelgesetz <br> vom 20. Juni 2014[^161] |
-| 12. Verordnung (EU) Nr. 1025/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur europäischen Normung, zur Änderung der Richtlinien 89/686/EWG und 93/15/EWG des Rates sowie der Richtlinien 94/9/EG, 94/25/EG, 95/16/EG, 97/23/EG, 98/34/EG, 2004/22/EG, 2007/23/EG, 2009/23/EG und 2009/105/EG des Europäischen Parlaments und des Rates und zur Aufhebung des Beschlusses 87/95/EWG des Rates und des Beschlusses Nr. 1673/2006/EG des Europäischen Parlaments und des Rates, ABl. L 316 vom 14.11.2012, S. 12 | [tab] Heilmittelgesetz vom 15. Dezember<br> 2000 und Bundesgesetz <br> vom 6. Oktober 1995[^162] über <br> die technischen Handelshemmnisse |
-| 13. Verordnung (EG) Nr. 45/2001 des Europäischen Parlaments und des Rates vom 18. Dezember 2000 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe und Einrichtungen der Gemeinschaft und zum freien Datenverkehr, ABl. L 8 vom 12.1.2001, S. 1 | [tab]Datenschutzgesetz vom 25. September 2020[^163] |
-| 14. Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. L 218 vom 13.8.2008, S. 30 | [tab]Bundesgesetz vom 6. Oktober 1995 über die technischen Handelshemmnisse und Bundesgesetz vom 12. Juni 2009[^164] über die Produktesicherheit |
-| 15. Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1 | [tab] Chemikaliengesetz <br> vom 15. Dezember 2000[^165] |
-| 16. Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates vom 22. Mai 2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten, ABl. L 167 vom 27.6.2012, S. 1 | [tab] Biozidprodukteverordnung <br> vom 18. Mai 2005[^166] |
-| 17. Richtlinie 80/181/EWG des Rates vom 20. Dezember 1979 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Einheiten im Messwesen und zur Aufhebung der Richtlinie 71/354/EWG, ABl. L 39 vom 15.2.1980, S. 40 | [tab] Messgesetz vom 17. Juni 2011[^167] |
-| 18. Richtlinie 2013/59/Euratom des Rates vom 5. Dezember 2013 zur Festlegung grundlegender Sicherheitsnormen für den Schutz vor den Gefahren einer Exposition gegenüber ionisierender Strahlung und zur Aufhebung der Richtlinien 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom und 2003/122/Euratom, ABl. L 13 vom 17.1.2014, S. 1 | [tab] Strahlenschutzgesetz <br> vom 22. März 1991[^168] |
-| 19. Richtlinie 2004/10/EG des Europäischen Parlaments und des Rates vom 11. Februar 2004 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Anwendung der Grundsätze der Guten Laborpraxis und zur Kontrolle ihrer Anwendung bei Versuchen mit chemischen Stoffen, ABl. L 50 vom 20.2.2004, S. 44 | [tab] Verordnung vom 18. Mai 2005[^169]<br> über die Gute Laborpraxis |
+| 11. Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen der Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit, <br>ABl. L 31 vom 1.2.2002, S. 1 | [tab] Lebensmittelgesetz <br> vom 20. Juni 2014[^177] |
+| 12. Verordnung (EU) Nr. 1025/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur europäischen Normung, zur Änderung der Richtlinien 89/686/EWG und 93/15/EWG des Rates sowie der Richtlinien 94/9/EG, 94/25/EG, 95/16/EG, 97/23/EG, 98/34/EG, 2004/22/EG, 2007/23/EG, 2009/23/EG und 2009/105/EG des Europäischen Parlaments und des Rates und zur Aufhebung des Beschlusses 87/95/EWG des Rates und des Beschlusses Nr. 1673/2006/EG des Europäischen Parlaments und des Rates, ABl. L 316 vom 14.11.2012, S. 12 | [tab] Heilmittelgesetz vom 15. Dezember<br> 2000 und Bundesgesetz <br> vom 6. Oktober 1995[^178] über <br> die technischen Handelshemmnisse |
+| 13. Verordnung (EG) Nr. 45/2001 des Europäischen Parlaments und des Rates vom 18. Dezember 2000 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe und Einrichtungen der Gemeinschaft und zum freien Datenverkehr, ABl. L 8 vom 12.1.2001, S. 1 | [tab]Datenschutzgesetz vom 25. September 2020[^179] |
+| 14. Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. L 218 vom 13.8.2008, S. 30 | [tab]Bundesgesetz vom 6. Oktober 1995 über die technischen Handelshemmnisse und Bundesgesetz vom 12. Juni 2009[^180] über die Produktesicherheit |
+| 15. Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1 | [tab] Chemikaliengesetz <br> vom 15. Dezember 2000[^181] |
+| 16. Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates vom 22. Mai 2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten, ABl. L 167 vom 27.6.2012, S. 1 | [tab] Biozidprodukteverordnung <br> vom 18. Mai 2005[^182] |
+| 17. Richtlinie 80/181/EWG des Rates vom 20. Dezember 1979 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Einheiten im Messwesen und zur Aufhebung der Richtlinie 71/354/EWG, ABl. L 39 vom 15.2.1980, S. 40 | [tab] Messgesetz vom 17. Juni 2011[^183] |
+| 18. Richtlinie 2013/59/Euratom des Rates vom 5. Dezember 2013 zur Festlegung grundlegender Sicherheitsnormen für den Schutz vor den Gefahren einer Exposition gegenüber ionisierender Strahlung und zur Aufhebung der Richtlinien 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom und 2003/122/Euratom, ABl. L 13 vom 17.1.2014, S. 1 | [tab] Strahlenschutzgesetz <br> vom 22. März 1991[^184] |
+| 19. Richtlinie 2004/10/EG des Europäischen Parlaments und des Rates vom 11. Februar 2004 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Anwendung der Grundsätze der Guten Laborpraxis und zur Kontrolle ihrer Anwendung bei Versuchen mit chemischen Stoffen, ABl. L 50 vom 20.2.2004, S. 44 | [tab] Verordnung vom 18. Mai 2005[^185]<br> über die Gute Laborpraxis |
 | 20. Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. L 189 vom 20.7.1990, S. 17. | [tab] Medizinprodukteverordnung<br> vom 17. Oktober 2001 |
 | 21. Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1. | [tab] Medizinprodukteverordnung<br> vom 17. Oktober 2001 |
 
@@ -1412,7 +1471,7 @@ Anhang 4
 
 (Art. 4 Abs. 2, 17 Abs. 4, 19 Abs. 1 Bst. c, 20 Abs. 1, 23, 25 Abs. 3, 29 Abs. 2, 45 Abs. 2, 46 Abs. 3, 47 Abs. 1 und 98 Abs. 2 Bst. b)
 
-# Direkt anwendbare Rechtsakte der Europäischen Kommission gemäss EU-MDR[^170]
+# Direkt anwendbare Rechtsakte der Europäischen Kommission gemäss EU-MDR[^186]
 
 Bei der Anwendung dieser Verordnung gelten die gestützt auf die unten aufgeführten Bestimmungen der EU-MDR erlassenen Rechtsakte unmittelbar in der Schweiz, in der jeweiligen für die EU-Mitgliedstaaten verbindlichen Fassung:
 
@@ -1444,6 +1503,16 @@ Sofern eine bezeichnete Stelle beigezogen werden muss, ist neben ihrem Konformit
 
 [Bild]
 
+Anhang 5a
+
+(Art. 15)
+
+# Bei der Klassifizierung von Produkten berücksichtigte Durchführungsrechtsakte der Europäischen Kommission
+
+Bei der Klassifizierung von Produkten werden folgende Durchführungsverordnungen der Europäischen Kommission berücksichtigt:
+
+- 1. Durchführungsverordnung (EU) 2022/2347 der Kommission vom 1. Dezember 2022 mit Durchführungsbestimmungen zur Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates hinsichtlich der Neuklassifizierung von Gruppen bestimmter aktiver Produkte ohne medizinische Zweckbestimmung, ABl. L 311 vom 2.12.2022, S. 94.
+
 Anhang 6
 
 (Art. 70 Abs. 2 und 3)
@@ -1468,163 +1537,179 @@ Langzeitverbleibende Produkte dürfen durch diplomierte Pflegefachleute mit ents
 [^8]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
 [^9]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
 [^10]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^11]: Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates, ABl. L 117 vom 5.5.2017, S. 1; zuletzt geändert durch Verordnung (EU) 2020/561, ABl. L 130 vom 24.4.2020, S. 18.
-[^12]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^13]: Siehe Anhang 4.
-[^14]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^11]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 576).
+[^12]: Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates, ABl. L 117 vom 5.5.2017, S. 1; zuletzt geändert durch Verordnung (EU) 2023/607, ABl. L 80 vom 20.3.2023, S. 24.
+[^13]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^14]: Siehe Anhang 4.
 [^15]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^16]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^17]: SR 812.211
-[^18]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^16]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^17]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^18]: SR 812.211
 [^19]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
 [^20]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
 [^21]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^22]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^23]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^24]: Aufgehoben durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, mit Wirkung seit 26. Mai 2022 (AS 2022 291).
-[^25]: SR 819.14
-[^26]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^22]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^23]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^24]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^25]: Aufgehoben durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, mit Wirkung seit 26. Mai 2022 (AS 2022 291).
+[^26]: SR 819.14
 [^27]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
 [^28]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
 [^29]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
 [^30]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^31]: SR 810.306
-[^32]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^33]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^34]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, Fassung gemäss ABl. L 218 vom 13.8.2008, S. 30.
-[^35]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^36]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^37]: Aufgehoben durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, mit Wirkung seit 26. Mai 2022 (AS 2022 291).
-[^38]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^39]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^40]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^41]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^42]: Steht für «Unique Device Identification».
-[^43]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^44]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^31]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^32]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 576).
+[^33]: SR 810.306
+[^34]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^35]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^36]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, Fassung gemäss ABl. L 218 vom 13.8.2008, S. 30.
+[^37]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^38]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 576).
+[^39]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^40]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^41]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^42]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^43]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^44]: Steht für «Unique Device Identification».
 [^45]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^46]: Siehe Anhang 4.
-[^47]: Tritt zu einem späteren Zeitpunkt in Kraft (Art. 110 Abs. 2).
-[^48]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^49]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^50]: Siehe Anhang 4.
-[^51]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^46]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^47]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^48]: Siehe Anhang 4.
+[^49]: Tritt zu einem späteren Zeitpunkt in Kraft (Art. 110 Abs. 2).
+[^50]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^51]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
 [^52]: Siehe Anhang 4.
-[^53]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^54]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^55]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^56]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^57]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^58]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^59]: Siehe Anhang 4.
-[^60]: Aufgehoben durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, mit Wirkung seit 26. Mai 2022 (AS 2022 291).
-[^61]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^62]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^63]: Siehe Anhang 4.
-[^64]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^65]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^66]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^53]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^54]: Siehe Anhang 4.
+[^55]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^56]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^57]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^58]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika (AS 2022 291). Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 576).
+[^59]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^60]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^61]: Siehe Anhang 4.
+[^62]: Aufgehoben durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, mit Wirkung seit 26. Mai 2022 (AS 2022 291).
+[^63]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^64]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^65]: Siehe Anhang 4.
+[^66]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
 [^67]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
 [^68]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^69]: Siehe Anhang 4.
-[^70]: SR 812.212.1
-[^71]: SR 810.21
-[^72]: SR 810.211
-[^73]: SR 812.212.1
-[^74]: SR 810.21
-[^75]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^76]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^69]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^70]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^71]: Siehe Anhang 4.
+[^72]: SR 812.212.1
+[^73]: SR 810.21
+[^74]: SR 810.211
+[^75]: SR 812.212.1
+[^76]: SR 810.21
 [^77]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^78]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^79]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^78]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^79]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
 [^80]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^81]: Siehe Anhang 4.
+[^81]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
 [^82]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
 [^83]: Siehe Anhang 4.
 [^84]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
 [^85]: Siehe Anhang 4.
 [^86]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^87]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^87]: Siehe Anhang 4.
 [^88]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^89]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^90]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^91]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^92]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^93]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^89]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^90]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^91]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^92]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^93]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
 [^94]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^95]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^95]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
 [^96]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^97]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^97]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
 [^98]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
 [^99]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^100]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^100]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
 [^101]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^102]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^103]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^102]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^103]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
 [^104]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^105]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^106]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^107]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^108]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^109]: Aufgehoben durch Ziff. I der V vom 19. Mai 2021, mit Wirkung seit 26. Mai 2021 (AS 2021 281).
-[^110]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^111]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^105]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^106]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^107]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^108]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^109]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^110]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^111]: Aufgehoben durch Ziff. I der V vom 19. Mai 2021, mit Wirkung seit 26. Mai 2021 (AS 2021 281).
 [^112]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^113]: SR 941.210
-[^114]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^115]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^116]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^117]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^118]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^119]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^120]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^121]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^122]: SR 235.11
-[^123]: Fassung gemäss Anhang 2 Ziff. II 101 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^124]: Fassung gemäss Anhang 2 Ziff. II 101 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^125]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^126]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^127]: Fassung gemäss Anhang 2 Ziff. II 101 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^128]: SR 235.1
-[^129]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^130]: Verordnung (EU) Nr. 207/2012 der Kommission vom 9. März 2012 über elektronische Gebrauchsanweisungen für Medizinprodukte, Fassung gemäss ABl. L 72 vom 10.3.2012, S. 28.
-[^131]: Verordnung (EU) Nr. 722/2012 der Kommission vom 8. August 2012 über besondere Anforderungen betreffend die in der Richtlinie 90/385/EWG bzw. 93/42/EWG des Rates festgelegten Anforderungen an unter Verwendung von Gewebe tierischen Ursprungs hergestellte aktive implantierbare medizinische Geräte und Medizinprodukte, Fassung gemäss ABl. L 212 vom 9.8.2012, S. 3.
-[^132]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^133]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
-[^134]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^135]: Siehe Anhang 4.
-[^136]: [AS 2001 3487;2004 4037 Ziff. I 5, II Abs. 2; 2008 4377 Anhang 5 Ziff. 2; 2010 1215, 2749 Ziff. I 7; 2015 999; 2017 5935; 2019 999 Art. 28 Abs. 2; 2020 2975]
-[^137]: [AS 2006 3679]
-[^138]: Siehe Fussnote zu Art. 99 Ziff. 1.
-[^139]: Siehe Fussnote zu Art. 99 Ziff. 1.
-[^140]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^141]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^113]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^114]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^115]: SR 941.210
+[^116]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^117]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^118]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^119]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^120]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^121]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^122]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^123]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^124]: SR 235.11
+[^125]: Fassung gemäss Anhang 2 Ziff. II 101 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^126]: Fassung gemäss Anhang 2 Ziff. II 101 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^127]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^128]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^129]: Fassung gemäss Anhang 2 Ziff. II 101 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^130]: SR 235.1
+[^131]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 576).
+[^132]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^133]: Verordnung (EU) Nr. 207/2012 der Kommission vom 9. März 2012 über elektronische Gebrauchsanweisungen für Medizinprodukte, Fassung gemäss ABl. L 72 vom 10.3.2012, S. 28.
+[^134]: Verordnung (EU) Nr. 722/2012 der Kommission vom 8. August 2012 über besondere Anforderungen betreffend die in der Richtlinie 90/385/EWG bzw. 93/42/EWG des Rates festgelegten Anforderungen an unter Verwendung von Gewebe tierischen Ursprungs hergestellte aktive implantierbare medizinische Geräte und Medizinprodukte, Fassung gemäss ABl. L 212 vom 9.8.2012, S. 3.
+[^135]: Fassung gemäss Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^136]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^137]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^138]: Siehe Anhang 4.
+[^139]: [AS 2001 3487;2004 4037 Ziff. I 5, II Abs. 2; 2008 4377 Anhang 5 Ziff. 2; 2010 1215, 2749 Ziff. I 7; 2015 999; 2017 5935; 2019 999 Art. 28 Abs. 2; 2020 2975]
+[^140]: [AS 2006 3679]
+[^141]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 576).
 [^142]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^143]: Eingefügt durch Ziff. I der V vom 19. Mai 2021 (AS 2021 281). Aufgehoben durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, mit Wirkung seit 26. Mai 2022 (AS 2022 291).
-[^144]: Aufgehoben durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, mit Wirkung seit 26. Mai 2022 (AS 2022 291).
-[^145]: Siehe Fussnote zu Art. 99 Ziff. 1.
-[^146]: Aufgehoben durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, mit Wirkung seit 26. Mai 2022 (AS 2022 291).
-[^147]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^148]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^149]: Siehe Fussnote zu Art. 99 Ziff. 1.
-[^150]: Tritt zu einem späteren Zeitpunkt in Kraft (Art. 110 Abs. 2).
-[^151]: Aufgehoben durch Ziff. I der V vom 19. Mai 2021, mit Wirkung seit 26. Mai 2021 (AS 2021 281).
-[^152]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
-[^153]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^143]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 576).
+[^144]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 576).
+[^145]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^146]: Siehe Fussnote zu Art. 99 Ziff. 1.
+[^147]: Siehe Fussnote zu Art. 99 Ziff. 1.
+[^148]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^149]: Eingefügt durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, in Kraft seit 26. Mai 2022 (AS 2022 291).
+[^150]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^151]: Eingefügt durch Ziff. I der V vom 19. Mai 2021 (AS 2021 281). Aufgehoben durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, mit Wirkung seit 26. Mai 2022 (AS 2022 291).
+[^152]: Aufgehoben durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, mit Wirkung seit 26. Mai 2022 (AS 2022 291).
+[^153]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 576).
 [^154]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^155]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
-[^156]: SR 221.112.944
-[^157]: SR 734.5
-[^158]: SR 819.14
-[^159]: SR 817.023.31
-[^160]: SR 810.21
-[^161]: SR 817.0
-[^162]: SR 946.51
-[^163]: SR 235.1
-[^164]: SR 930.11
-[^165]: SR 813.1
-[^166]: SR 813.12
-[^167]: SR 941.20
-[^168]: SR 814.50
-[^169]: SR 813.112.1
+[^155]: SR 810.306
+[^156]: Siehe Fussnote zu Art. 99 Ziff. 1.
+[^157]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^158]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 576).
+[^159]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 576).
+[^160]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 576).
+[^161]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 576).
+[^162]: Aufgehoben durch Anhang 5 Ziff. 1 der V vom 4. Mai 2022 über In-vitro-Diagnostika, mit Wirkung seit 26. Mai 2022 (AS 2022 291).
+[^163]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^164]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^165]: Siehe Fussnote zu Art. 99 Ziff. 1.
+[^166]: Tritt zu einem späteren Zeitpunkt in Kraft (Art. 110 Abs. 2).
+[^167]: Aufgehoben durch Ziff. I der V vom 19. Mai 2021, mit Wirkung seit 26. Mai 2021 (AS 2021 281).
+[^168]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^169]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
 [^170]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^171]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
+[^172]: SR 221.112.944
+[^173]: SR 734.5
+[^174]: SR 819.14
+[^175]: SR 817.023.31
+[^176]: SR 810.21
+[^177]: SR 817.0
+[^178]: SR 946.51
+[^179]: SR 235.1
+[^180]: SR 930.11
+[^181]: SR 813.1
+[^182]: SR 813.12
+[^183]: SR 941.20
+[^184]: SR 814.50
+[^185]: SR 813.112.1
+[^186]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. f.
