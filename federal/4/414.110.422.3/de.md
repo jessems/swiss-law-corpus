@@ -4,8 +4,8 @@ sr: "414.110.422.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/449"
 title: "Verordnung vom 8. Mai 1995 über die Zulassung zur Eidgenössischen Technischen Hochschule Lausanne"
 lang: "de"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20200401/de/xml/fedlex-data-admin-ch-eli-cc-1999-449-20200401-de-xml-5.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/449/20231101/de/xml/fedlex-data-admin-ch-eli-cc-1999-449-20231101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Zulassung zur Eidgenössischen Technischen <br>Hochschule Lausanne
 
-vom 8. Mai 1995 (Stand am 1. April 2020)
+vom 8. Mai 1995 (Stand am 1. November 2023)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 
@@ -54,18 +54,19 @@ Die Inhaberinnen und Inhaber eines Vorbildungsausweises der Sekundarstufe II ein
 - b.
   Die Inhaberin oder der Inhaber muss die folgenden Voraussetzungen erfüllen:
   - [tab] 1.[^11] Sie oder er hat bei den Abschlussprüfungen einen allgemeinen Notendurchschnitt von mindestens 80 Prozent der Höchstnote erreicht.
+  - 1<sup>bis</sup>.[^12] Sie oder er hat bei den Abschlussprüfungen einen Notendurchschnitt von mindestens 80 Prozent der Höchstnote sowohl in Mathematik als auch in Physik erreicht.
   - 2. Sie oder er erbringt den Nachweis, im Ausstellerland gegebenenfalls einen Studienplatz im entsprechenden Studienfach erhalten zu haben.
   - 3. Sie oder er erbringt, falls erforderlich, den Nachweis, über ausreichende Französisch- und Englischkenntnisse zu verfügen.
 
-<sup>2</sup> Für Personen im Besitz einer Aufenthaltsbewilligung als unselbstständig oder selbstständig Erwerbstätige oder als Familienmitglied einer solchen Person gemäss dem Abkommen vom 21. Juni 1999[^12] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit oder gemäss Anhang K des Übereinkommens vom 4. Januar 1960[^13] zur Errichtung der Europäischen Freihandelsassoziation (EFTA) und folglich ebenso für Schweizerinnen und Schweizer und für alle anderen zum Zeitpunkt der in der Schweiz erfolgten Ausstellung des Vorbildungsausweises der Sekundarstufe II in der Schweiz wohnhafte Personen beträgt der in Absatz 1 Buchstabe b Ziffer 1 erwähnte geforderte Mindestnotendurchschnitt 70 Prozent und Absatz 1 Buchstabe b Ziffer 2 ist nicht anwendbar.
+<sup>2</sup> Für Personen im Besitz einer Aufenthaltsbewilligung als unselbstständig oder selbstständig Erwerbstätige oder als Familienmitglied einer solchen Person gemäss dem Abkommen vom 21. Juni 1999[^13] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit oder gemäss Anhang K des Übereinkommens vom 4. Januar 1960[^14] zur Errichtung der Europäischen Freihandelsassoziation (EFTA) und folglich ebenso für Schweizerinnen und Schweizer und für alle anderen zum Zeitpunkt der in der Schweiz erfolgten Ausstellung des Vorbildungsausweises der Sekundarstufe II in der Schweiz wohnhafte Personen beträgt der in Absatz 1 Buchstabe b Ziffer 1 erwähnte geforderte Mindestnotendurchschnitt 70 Prozent und Absatz 1 Buchstabe b Ziffer 2 ist nicht anwendbar.
 
-<sup>3</sup> Die Schulleitung der ETHL bestimmt die Kriterien der Gleichwertigkeit für die einzelnen Länder, insbesondere für diejenigen, die keine Ausweise ausstellen, die eine wissenschaftliche Ausrichtung gemäss Absatz 1 Buchstabe a Ziffer 4 bescheinigen, oder deren Abschlüsse keinen allgemeinen Notendurchschnitt gemäss Absatz 1 Buchstabe b Ziffer 1 vorsehen; sie veröffentlicht die Kriterien auf der Internetseite der Rektorenkonferenz der schweizerischen Hochschulen[^14].[^15]
+<sup>3</sup> Die Schulleitung der ETHL bestimmt die Kriterien der Gleichwertigkeit für die einzelnen Länder und veröffentlicht die Kriterien auf der Internetseite der Rektorenkonferenz der schweizerischen Hochschulen[^15].[^16]
 
-###### Art. 3[^16] Hochschuldiplome
+###### Art. 3[^17] Hochschuldiplome
 
 Inhaberinnen und Inhaber eines Bachelors, eines Masters oder eines Diploms einer anderen in- oder ausländischen Hochschule, die der ETHL entspricht, werden ohne Prüfung ins erste Semester des Bachelor-Studiums zugelassen.
 
-###### Art. 4[^17] Gültigkeit der Aufnahmeprüfung der ETHZ
+###### Art. 4[^18] Gültigkeit der Aufnahmeprüfung der ETHZ
 
 Wer an der Eidgenössischen Technischen Hochschule Zürich (ETHZ) eine Prüfung zur Aufnahme ins erste Semester bestanden hat, wird ohne Prüfung ins erste Semester des Bachelor-Studiums jeder Sektion der ETHL zugelassen.
 
@@ -73,23 +74,23 @@ Wer an der Eidgenössischen Technischen Hochschule Zürich (ETHZ) eine Prüfung 
 
 ###### Art. 5 Maturitäts- oder Studienausweise
 
-Die Inhaber und Inhaberinnen folgender Ausweise werden nach Bestehen einer reduzierten Aufnahmeprüfung ins erste Semester des Diplomstudiums aller Sektionen der ETHL zugelassen:[^18]
+Die Inhaber und Inhaberinnen folgender Ausweise werden nach Bestehen einer reduzierten Aufnahmeprüfung ins erste Semester des Diplomstudiums aller Sektionen der ETHL zugelassen:[^19]
 
-- a.[^19] kantonale oder liechtensteinische Maturitätsausweise und Lehrerpatente, die den Kriterien nach Artikel 1 nicht entsprechen;
-- b.[^20] Diplome einer allgemein bildenden Schule;
-- c.[^21] ausländische Maturitätsausweise, die die prüfungsfreie Zulassung nach Artikel 1 nicht ermöglichen, jedoch im Ausstellerland allgemein zum Hochschulstudium berechtigen. Ein offizieller Nachweis dieser Zugangsberechtigung kann verlangt werden.
+- a.[^20] kantonale oder liechtensteinische Maturitätsausweise und Lehrerpatente, die den Kriterien nach Artikel 1 nicht entsprechen;
+- b.[^21] Diplome einer allgemein bildenden Schule;
+- c.[^22] ausländische Maturitätsausweise, die die prüfungsfreie Zulassung nach Artikel 1 nicht ermöglichen, jedoch im Ausstellerland allgemein zum Hochschulstudium berechtigen. Ein offizieller Nachweis dieser Zugangsberechtigung kann verlangt werden.
 
 ###### Art. 6 Prüfungsfächer der reduzierten Aufnahmeprüfung
 
-<sup>1</sup> Die oder der Bildungsbeauftragte legt die Prüfungsfächer der reduzierten Aufnahmeprüfung im Einzelfall fest. Sie oder er berücksichtigt dabei die Vorbildung, insbesondere in den Fächern der Gruppe 1 der Aufnahmeprüfung gemäss Artikel 8 Absatz 1, die Sprachkenntnisse des Kandidaten oder der Kandidatin sowie die besonderen Anforderungen der angestrebten Studienrichtung. Die reduzierte Aufnahmeprüfung wird in französischer Sprache abgelegt.[^22]
+<sup>1</sup> Die oder der Bildungsbeauftragte legt die Prüfungsfächer der reduzierten Aufnahmeprüfung im Einzelfall fest. Sie oder er berücksichtigt dabei die Vorbildung, insbesondere in den Fächern der Gruppe 1 der Aufnahmeprüfung gemäss Artikel 8 Absatz 1, die Sprachkenntnisse des Kandidaten oder der Kandidatin sowie die besonderen Anforderungen der angestrebten Studienrichtung. Die reduzierte Aufnahmeprüfung wird in französischer Sprache abgelegt.[^23]
 
-<sup>2</sup> ...[^23]
+<sup>2</sup> …[^24]
 
 <sup>3</sup> Artikel 8 Absatz 3 gilt sinngemäss.
 
 ## 3. Abschnitt: Zulassung mit umfassender Aufnahmeprüfung
 
-###### Art. 7[^24] Grundsatz
+###### Art. 7[^25] Grundsatz
 
 Wer keine der Voraussetzungen nach den Artikeln 1–5 erfüllt, kann nach Bestehen einer umfassenden Aufnahmeprüfung ins erste Semester an der ETHL aufgenommen werden. Die umfassende Aufnahmeprüfung wird in französischer Sprache abgelegt.
 
@@ -110,17 +111,17 @@ Wer keine der Voraussetzungen nach den Artikeln 1–5 erfüllt, kann nach Besteh
 | 7. Französisch | 1 |
 | 8. Deutsch, Italienisch, Englisch oder Spanisch (wahlweise) | 1 |
 | 9. Geschichte | 1 |
-| 10. Geografie | 1 .[^25] |
+| 10. Geografie | 1 .[^26] |
 
-<sup>2</sup> Weist der Kandidat bzw. die Kandidatin in einzelnen Fächern der Gruppe 2 Kenntnisse vor, die dem Niveau einer eidgenössischen Maturität entsprechen, so kann der oder die Bildungsbeauftragte[^26] die entsprechenden Prüfungen erlassen.[^27]
+<sup>2</sup> Weist der Kandidat bzw. die Kandidatin in einzelnen Fächern der Gruppe 2 Kenntnisse vor, die dem Niveau einer eidgenössischen Maturität entsprechen, so kann der oder die Bildungsbeauftragte[^27] die entsprechenden Prüfungen erlassen.[^28]
 
-<sup>3</sup> Der Prüfungsstoff muss den Prüfungszielen der einzelnen Fächer gemäss Artikel 9 der Verordnung vom 7. Dezember 1998[^28] über die schweizerische Maturitätsprüfung entsprechen.[^29]
+<sup>3</sup> Der Prüfungsstoff muss den Prüfungszielen der einzelnen Fächer gemäss Artikel 9 der Verordnung vom 7. Dezember 1998[^29] über die schweizerische Maturitätsprüfung entsprechen.[^30]
 
-<sup>4</sup> ...[^30]
+<sup>4</sup> …[^31]
 
-## 4. Abschnitt: Zulassung zum Bachelorstudium nach vorgängig an einer Hochschule besuchten Semestern und Zulassung zum Masterstudium[^31]
+## 4. Abschnitt: Zulassung zum Bachelorstudium nach vorgängig an einer Hochschule besuchten Semestern und Zulassung zum Masterstudium[^32]
 
-###### Art. 9[^32] Wechsel innerhalb der ETH
+###### Art. 9[^33] Wechsel innerhalb der ETH
 
 <sup>1</sup> Wer an der ETHZ die Voraussetzungen für den Übertritt in ein höheres Semester erfüllt, kann auch an der ETHL ins entsprechende höhere Semester eintreten. Diese kann jedoch von den Studierenden verlangen, fehlenden Stoff nachzuholen.
 
@@ -128,7 +129,7 @@ Wer keine der Voraussetzungen nach den Artikeln 1–5 erfüllt, kann nach Besteh
 
 <sup>3</sup> Kandidaten und Kandidatinnen können nur dann zu einem neuen Studienbereich zugelassen werden, wenn sie zuvor lediglich in einem einzigen Hochschulstudienbereich immatrikuliert waren. Die direkt nach einer erfolgreich abgeschlossenen Stufe verlassenen Studienbereiche werden nicht berücksichtigt.
 
-###### Art. 10[^33] Aufnahme von Studierenden aus anderen Hochschulen
+###### Art. 10[^34] Aufnahme von Studierenden aus anderen Hochschulen
 
 <sup>1</sup>
 
@@ -141,37 +142,37 @@ Studierende aus einer anderen Hochschule, die ihre Studien an der ETHL aufnehmen
 
 <sup>2</sup> Die Schule kann verlangen, dass die Studierenden eine Gleichwertigkeitsprüfung ablegen oder innert vorgeschriebener Frist zusätzliche Krediteinheiten erwerben.
 
-###### Art. 11[^34] Zulassung zum Master-Studium
+###### Art. 11[^35] Zulassung zum Master-Studium
 
 <sup>1</sup> Die Inhaber und Inhaberinnen eines Bachelortitels einer ETH werden zum entsprechenden Masterstudium an der ETHL zugelassen.
 
-<sup>1bis</sup> Die Inhaberinnen und Inhaber eines Bachelortitels einer universitären Hochschule der Schweiz werden zum entsprechenden Masterstudium an der ETHL zugelassen, gegebenenfalls über den Erwerb zusätzlicher Krediteinheiten gemäss Absatz 4.[^35]
+<sup>1bis</sup> Die Inhaberinnen und Inhaber eines Bachelortitels einer universitären Hochschule der Schweiz werden zum entsprechenden Masterstudium an der ETHL zugelassen, gegebenenfalls über den Erwerb zusätzlicher Krediteinheiten gemäss Absatz 4.[^36]
 
-<sup>2</sup> Die Schule entscheidet über eine Zulassung zu einem anderen Masterstudium.[^36]
+<sup>2</sup> Die Schule entscheidet über eine Zulassung zu einem anderen Masterstudium.[^37]
 
 <sup>3</sup> Wer über einen Bachelortitel von 180 Krediteinheiten ECTS (European Credit Transfer and Accumulation System) verfügt oder einen gleichwertigen Ausbildungsabschluss einer anderen in- oder ausländischen Hochschule nachweisen kann, kann durch Entscheid der Schule zum Masterstudium zugelassen werden.
 
-<sup>4</sup> Die Schule kann von den Studierenden aus anderen Hochschulen verlangen, dass sie eine Gleichwertigkeitsprüfung ablegen oder vor Beginn oder spätestens bis Ende des ersten Jahres des Masterstudiums zusätzliche Krediteinheiten erwerben. Zudem kann sie verlangen, dass ihr Bachelorstudium minimale Qualitätsanforderungen bezüglich der Studienpläne, der Studieninhalte oder der Mindestnote erfüllt, und gegebenenfalls ein Praktikum anordnen.[^37]
+<sup>4</sup> Die Schule kann von den Studierenden aus anderen Hochschulen verlangen, dass sie eine Gleichwertigkeitsprüfung ablegen oder vor Beginn oder spätestens bis Ende des ersten Jahres des Masterstudiums zusätzliche Krediteinheiten erwerben. Zudem kann sie verlangen, dass ihr Bachelorstudium minimale Qualitätsanforderungen bezüglich der Studienpläne, der Studieninhalte oder der Mindestnote erfüllt, und gegebenenfalls ein Praktikum anordnen.[^38]
 
-<sup>5</sup> ...[^38]
+<sup>5</sup> …[^39]
 
-###### Art. 12[^39]
+###### Art. 12[^40]
 
-## 5. Abschnitt: Zulassung von Hörern und Hörerinnen, Zulassung zur Weiterbildung, zur Fortbildung und zum Doktorat[^40]
+## 5. Abschnitt: Zulassung von Hörern und Hörerinnen, Zulassung zur Weiterbildung, zur Fortbildung und zum Doktorat[^41]
 
 ###### Art. 13 Zulassung von Hörern und Hörerinnen
 
-<sup>1</sup> Der oder die Bildungsbeauftragte für die akademischen Ressourcen kann Personen, die Lehrveranstaltungen besuchen wollen, ohne einen akademischen Titel zu erwerben, als Hörer bzw. als Hörerinnen zulassen.[^41]
+<sup>1</sup> Der oder die Bildungsbeauftragte für die akademischen Ressourcen kann Personen, die Lehrveranstaltungen besuchen wollen, ohne einen akademischen Titel zu erwerben, als Hörer bzw. als Hörerinnen zulassen.[^42]
 
-<sup>2</sup> Der oder die Bildungsbeauftragte kann Hörer und Hörerinnen von bestimmten Lehrveranstaltungen ausschliessen oder sie nur so weit zulassen, als sie sich über entsprechende Vorkenntnisse ausweisen und es die Raum-, Ausrüstungs- und Betreuungsverhältnisse erlauben. Die Zulassungsbeschränkung ist in den amtlichen Publikationen anzukündigen.[^42]
+<sup>2</sup> Der oder die Bildungsbeauftragte kann Hörer und Hörerinnen von bestimmten Lehrveranstaltungen ausschliessen oder sie nur so weit zulassen, als sie sich über entsprechende Vorkenntnisse ausweisen und es die Raum-, Ausrüstungs- und Betreuungsverhältnisse erlauben. Die Zulassungsbeschränkung ist in den amtlichen Publikationen anzukündigen.[^43]
 
 <sup>3</sup> Besteht keine Zulassungsbeschränkung, so gilt als zugelassen, wer die Hörergebühr bezahlt hat.
 
-###### Art. 14[^43]
+###### Art. 14[^44]
 
-Die Weiterbildungsverordnung ETHL vom 27. Juni 2005[^44] und die Doktoratsverordnung ETHL vom 26. Januar 1998[^45] legen die Bedingungen für die Zulassung zur Weiterbildung, zur Fortbildung und zum Doktorat fest.
+Die Weiterbildungsverordnung ETHL vom 27. Juni 2005[^45] und die Doktoratsverordnung ETHL vom 26. Januar 1998[^46] legen die Bedingungen für die Zulassung zur Weiterbildung, zur Fortbildung und zum Doktorat fest.
 
-## 6. Abschnitt:[^46] Vorbereitungskurs für spezielle Mathematik
+## 6. Abschnitt:[^47] Vorbereitungskurs für spezielle Mathematik
 
 ###### Art. 14a
 
@@ -183,48 +184,48 @@ Die Weiterbildungsverordnung ETHL vom 27. Juni 2005[^44] und die Doktoratsverord
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 15[^47] Zeitpunkt des Studienbeginns
+###### Art. 15[^48] Zeitpunkt des Studienbeginns
 
 Das Bachelor- oder Masterstudium kann nur am Anfang eines Semesters aufgenommen werden. Die Zulassung ins erste Semester ist nur im Herbst möglich.
 
-###### Art. 16[^48] Entscheid über die Zulassung
+###### Art. 16[^49] Entscheid über die Zulassung
 
 <sup>1</sup>
 
-Die oder der Bildungsbeauftragte entscheidet im Rahmen der Artikel 1–14*a* und aufgrund der vorgelegten Dokumente insbesondere über:[^49]
+Die oder der Bildungsbeauftragte entscheidet im Rahmen der Artikel 1–14*a* und aufgrund der vorgelegten Dokumente insbesondere über:[^50]
 
 - a. die Zulassung von Kandidaten und Kandidatinnen als Studierende ins erste Semester einschliesslich Auferlegung von Aufnahmeprüfungen und Festsetzung der Prüfungsfächer;
 - b. die Zulassung von Hörern und Hörerinnen zu Lehrveranstaltungen mit Zulassungsbeschränkungen;
-- c.[^50] die Zulassung zum Vorbereitungskurs für spezielle Mathematik.
+- c.[^51] die Zulassung zum Vorbereitungskurs für spezielle Mathematik.
 
 <sup>2</sup>
 
-Die Vizepräsidentin oder der Vizepräsident für Ausbildung entscheidet im Rahmen der Artikel 1–14*a* und aufgrund der vorgelegten Dokumente insbesondere über:[^51]
+Die Vizepräsidentin oder der Vizepräsident für Ausbildung entscheidet im Rahmen der Artikel 1–14*a* und aufgrund der vorgelegten Dokumente insbesondere über:[^52]
 
 - a. die Zulassung von Studierenden in höhere Semester einschliesslich Auferlegung von Aufnahmeprüfungen und Festsetzung der Prüfungsfächer;
 - b. den Übertritt in eine andere Sektion einschliesslich Anrechnung bisheriger Studien und Prüfungen.
 
-<sup>3</sup> Über die Zulassung von Inhaberinnen und Inhabern eines Ausweises, der die prüfungsfreie Zulassung zum Bachelorstudium ermöglicht, und von ausländischen, nicht in der Schweiz wohnhaften Kandidatinnen und Kandidaten, die einen ausländischen Maturitätsausweis besitzen, entscheidet die oder der Bildungsbeauftragte zudem nach der jeweiligen Auslastung, die insbesondere durch die verfügbaren Lehrkräfte und Studienplätze bestimmt wird.[^52]
+<sup>3</sup> Über die Zulassung von Inhaberinnen und Inhabern eines Ausweises, der die prüfungsfreie Zulassung zum Bachelorstudium ermöglicht, und von ausländischen, nicht in der Schweiz wohnhaften Kandidatinnen und Kandidaten, die einen ausländischen Maturitätsausweis besitzen, entscheidet die oder der Bildungsbeauftragte zudem nach der jeweiligen Auslastung, die insbesondere durch die verfügbaren Lehrkräfte und Studienplätze bestimmt wird.[^53]
 
 ## 2. Abschnitt: Bestimmungen über die Aufnahmeprüfungen
 
 ###### Art. 17 Zeitpunkt der reduzierten Aufnahmeprüfung
 
-<sup>1</sup> Der oder die Bildungsbeauftragte kann verlangen, dass der Kandidat oder die Kandidatin die reduzierte Aufnahmeprüfung vor Studienantritt, nach dem Besuch eines von der ETHL durchgeführten Vorbereitungskurses oder spätestens bis zum Ende des ersten Studienjahres ablegt.[^53]
+<sup>1</sup> Der oder die Bildungsbeauftragte kann verlangen, dass der Kandidat oder die Kandidatin die reduzierte Aufnahmeprüfung vor Studienantritt, nach dem Besuch eines von der ETHL durchgeführten Vorbereitungskurses oder spätestens bis zum Ende des ersten Studienjahres ablegt.[^54]
 
 <sup>2</sup> Kandidaten und Kandidatinnen, die ihre reduzierte Prüfung im Laufe des ersten Studienjahres ablegen müssen, haben vor dieser Prüfung die gleichen Rechte und Pflichten wie die Studierenden.
 
 ###### Art. 18 An- und Abmeldung
 
-<sup>1</sup> Der oder die Bildungsbeauftragte legt die Termine und die Fristen für die Anmeldung fest. Er bzw. sie organisiert die Aufnahmeprüfung in Zusammenarbeit mit dem Direktor bzw. der Direktorin der Kurse für Spezielle Mathematik und der Aufnahmekommission. Die Aufnahmeprüfungen finden einmal pro Jahr statt.[^54] [^55]
+<sup>1</sup> Der oder die Bildungsbeauftragte legt die Termine und die Fristen für die Anmeldung fest. Er bzw. sie organisiert die Aufnahmeprüfung in Zusammenarbeit mit dem Direktor bzw. der Direktorin der Kurse für Spezielle Mathematik und der Aufnahmekommission. Die Aufnahmeprüfungen finden einmal pro Jahr statt.[^55] [^56]
 
-<sup>2</sup> Die Anmeldung kann innerhalb der von dem oder der Bildungsbeauftragten für die akademischen Ressourcen festgesetzten Frist zurückgezogen werden. In diesem Fall wird die Prüfungsgebühr zurückerstattet.[^56]
+<sup>2</sup> Die Anmeldung kann innerhalb der von dem oder der Bildungsbeauftragten für die akademischen Ressourcen festgesetzten Frist zurückgezogen werden. In diesem Fall wird die Prüfungsgebühr zurückerstattet.[^57]
 
 <sup>3</sup> Bei späterer Abmeldung verfällt die Prüfungsgebühr und die Prüfung gilt als nicht bestanden, wenn der Kandidat oder die Kandidatin nicht nachweisen kann, dass die Termine wegen einer ärztlich attestierten Krankheit oder aus Gründen höherer Gewalt versäumt worden sind.
 
-###### Art. 19[^57] Prüfungsmodalitäten
+###### Art. 19[^58] Prüfungsmodalitäten
 
-<sup>1</sup> Die Vizepräsidentin oder der Vizepräsident für Ausbildung[^58] legt im Hinblick auf den reibungslosen Ablauf der Aufnahmeprüfung und unter Berücksichtigung des Prüfungsfachs die Art der Befragung fest (mündlich oder schriftlich). Der Entscheid wird spätestens sechs Monate vor der Prüfung in geeigneter Weise auf der Website der ETHL veröffentlicht.
+<sup>1</sup> Die Vizepräsidentin oder der Vizepräsident für Ausbildung[^59] legt im Hinblick auf den reibungslosen Ablauf der Aufnahmeprüfung und unter Berücksichtigung des Prüfungsfachs die Art der Befragung fest (mündlich oder schriftlich). Der Entscheid wird spätestens sechs Monate vor der Prüfung in geeigneter Weise auf der Website der ETHL veröffentlicht.
 
 <sup>2</sup> Der oder die Bildungsbeauftragte bestimmt den Examinator oder die Examinatorin sowie für die mündliche Befragung die Beobachterin oder den Beobachter.
 
@@ -232,7 +233,7 @@ Die Vizepräsidentin oder der Vizepräsident für Ausbildung entscheidet im Rahm
 
 <sup>1</sup> Die für die einzelnen Prüfungsfächer zugelassenen Hilfsmittel wie Texte, Tabellen, Rechengeräte usw. werden den Kandidaten und Kandidatinnen schriftlich bekanntgegeben.
 
-<sup>2</sup> Wer nicht zugelassene Hilfsmittel verwendet, kann von dem oder der Bildungsbeauftragten für die akademischen Ressourcen von der Fortsetzung der Prüfung ausgeschlossen werden; in diesem Fall gilt die Prüfung als nicht bestanden.[^59]
+<sup>2</sup> Wer nicht zugelassene Hilfsmittel verwendet, kann von dem oder der Bildungsbeauftragten für die akademischen Ressourcen von der Fortsetzung der Prüfung ausgeschlossen werden; in diesem Fall gilt die Prüfung als nicht bestanden.[^60]
 
 ###### Art. 21 Fernbleiben, Prüfungsabbruch und Prüfungsunterbruch
 
@@ -240,11 +241,11 @@ Bei unentschuldigtem Fernbleiben oder Abbruch gilt die Prüfung als nicht bestan
 
 ###### Art. 22 Bestehen der Prüfung, Teilerlass bei Wiederholung
 
-<sup>1</sup> Die Leistungen werden mit Noten von 1–6 bewertet; verlangt wird ein Mindestdurchschnitt von 4. Es sind Viertelnoten zulässig. Die Note 0 wird nur erteilt, falls die oder der Studierende ohne ausreichende Begründung nicht zur Prüfung erschienen ist oder zur Prüfung erschienen ist, aber ein leeres Blatt abgegeben hatt.[^60]
+<sup>1</sup> Die Leistungen werden mit Noten von 1–6 bewertet; verlangt wird ein Mindestdurchschnitt von 4. Es sind Viertelnoten zulässig. Die Note 0 wird nur erteilt, falls die oder der Studierende ohne ausreichende Begründung nicht zur Prüfung erschienen ist oder zur Prüfung erschienen ist, aber ein leeres Blatt abgegeben hatt.[^61]
 
-<sup>2</sup> Die Aufnahmeprüfung gilt als bestanden, wenn sowohl die Noten aller Prüfungsfächer nach Artikel 8 Absatz 1 Buchstaben a und b als auch die Noten aller Prüfungsfächer der Gruppe 1 nach Artikel 8 Absatz 1 Buchstabe a einen gewichteten Durchschnitt von 4,0 erreichen.[^61]
+<sup>2</sup> Die Aufnahmeprüfung gilt als bestanden, wenn sowohl die Noten aller Prüfungsfächer nach Artikel 8 Absatz 1 Buchstaben a und b als auch die Noten aller Prüfungsfächer der Gruppe 1 nach Artikel 8 Absatz 1 Buchstabe a einen gewichteten Durchschnitt von 4,0 erreichen.[^62]
 
-<sup>3</sup> Die Prüfungen in den Fächern der Gruppe 2 nach Artikel 8 Absatz 1 dürfen nur abgelegt werden, wenn in den Fächern der Gruppe 1 der erforderliche Notendurchschnitt erreicht wurde. Bei der Wiederholung einer Aufnahmeprüfung wird das Ergebnis angerechnet.[^62]
+<sup>3</sup> Die Prüfungen in den Fächern der Gruppe 2 nach Artikel 8 Absatz 1 dürfen nur abgelegt werden, wenn in den Fächern der Gruppe 1 der erforderliche Notendurchschnitt erreicht wurde. Bei der Wiederholung einer Aufnahmeprüfung wird das Ergebnis angerechnet.[^63]
 
 ###### Art. 23 Prüfungswiederholung
 
@@ -256,11 +257,11 @@ Bei unentschuldigtem Fernbleiben oder Abbruch gilt die Prüfung als nicht bestan
 
 <sup>1</sup> Das Prüfungsergebnis wird von der Aufnahmekommission im Einvernehmen mit den Experten und Expertinnen ermittelt.
 
-<sup>2</sup> Der oder die Bildungsbeauftragte teilt den Kandidaten und Kandidatinnen auf Antrag der Aufnahmekommission mittels Verfügung mit, ob sie bestanden haben oder nicht.[^63]
+<sup>2</sup> Der oder die Bildungsbeauftragte teilt den Kandidaten und Kandidatinnen auf Antrag der Aufnahmekommission mittels Verfügung mit, ob sie bestanden haben oder nicht.[^64]
 
-###### Art. 25[^64]
+###### Art. 25[^65]
 
-###### Art. 26[^65] Aufnahmekommission
+###### Art. 26[^66] Aufnahmekommission
 
 <sup>1</sup> Die Vizepräsidentin oder derVizepräsident für Ausbildung regelt die Zusammensetzung und die Aufgaben der Aufnahmekommission für das Bachelor- und Masterstudium.
 
@@ -270,21 +271,21 @@ Bei unentschuldigtem Fernbleiben oder Abbruch gilt die Prüfung als nicht bestan
 
 ###### Art. 27 Prüfungsgebühr
 
-<sup>1</sup> Wer sich für eine Aufnahmeprüfung anmeldet, muss eine Prüfungsgebühr nach der Gebührenverordnung ETH-Bereich vom 31. Mai 1995[^66] entrichten.
+<sup>1</sup> Wer sich für eine Aufnahmeprüfung anmeldet, muss eine Prüfungsgebühr nach der Gebührenverordnung ETH-Bereich vom 31. Mai 1995[^67] entrichten.
 
 <sup>2</sup> Die Prüfungsgebühren für die Zulassung zu einem höheren Semester des Diplomstudiums richten sich nach Artikel 2 Absatz 1 Buchstabe c der Gebührenverordnung festgesetzt.
 
 <sup>3</sup> Für die Wiederholung einer Prüfung ist die betreffende Gebühr erneut zu entrichten.
 
-<sup>4</sup> Der oder die Bildungsbeauftragte kann auf Grund eines begründeten Gesuchs mittellosen Kandidaten und Kandidatinnen sowie Stipendiaten und Stipendiatinnen diese Gebühr erlassen.[^67]
+<sup>4</sup> Der oder die Bildungsbeauftragte kann auf Grund eines begründeten Gesuchs mittellosen Kandidaten und Kandidatinnen sowie Stipendiaten und Stipendiatinnen diese Gebühr erlassen.[^68]
 
 ###### Art. 28 Zulassungsgebühr
 
-<sup>1</sup> Wer als Studierender bzw. Studierende an der ETHL zugelassen wird, muss eine Anmeldegebühr nach Gebührenverordnung ETH-Bereich vom 31. Mai 1995[^68] entrichten. Beim Übertritt von einer ETH in die andere ist keine Zulassungsgebühr zu entrichten.
+<sup>1</sup> Wer als Studierender bzw. Studierende an der ETHL zugelassen wird, muss eine Anmeldegebühr nach Gebührenverordnung ETH-Bereich vom 31. Mai 1995[^69] entrichten. Beim Übertritt von einer ETH in die andere ist keine Zulassungsgebühr zu entrichten.
 
 <sup>2</sup> Die Zulassungsgebühr kann nicht erlassen werden.
 
-###### Art. 28a[^69] Übergangsbestimmungen
+###### Art. 28a[^70] Übergangsbestimmungen
 
 <sup>1</sup> Studierende, die vor Inkrafttreten der vorliegenden Verordnung die Abteilung infolge Nichtbestehens oder Prüfungsabbruchs bereits einmal gewechselt haben, sind zu einem einzigen Abteilungswechsel gemäss Artikel 9 Absatz 4 berechtigt.
 
@@ -296,7 +297,7 @@ Bei unentschuldigtem Fernbleiben oder Abbruch gilt die Prüfung als nicht bestan
 
 Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 
-# Übergangsbestimmung zur Änderung vom 22. Mai 2006<sup>[^70]</sup>
+# Übergangsbestimmung zur Änderung vom 22. Mai 2006<sup>[^71]</sup>
 
 [^1]: SR 414.110.37
 [^2]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006, in Kraft seit 23. Okt. 2006 (AS 2006 5335).
@@ -309,62 +310,63 @@ Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 [^9]: SR 0.414.8
 [^10]: SR 413.11
 [^11]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
-[^12]: SR 0.142.112.681
-[^13]: SR 0.632.31
-[^14]: www.swissuniversities.ch > Themen > Studium > Zulassung zu den universitären Hochschulen > Länder
-[^15]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
-[^16]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, in Kraft seit 1. Juli 2003 (AS 2003 3233).
+[^12]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 4. Sept. 2023, in Kraft vom 1. Nov. 2023 bis zum 31. Okt. 2028 (AS 2023 521).
+[^13]: SR 0.142.112.681
+[^14]: SR 0.632.31
+[^15]: www.swissuniversities.ch > Themen > Zulassung > Zulassung zu den universitären Hochschulen > Zulassungsbedingungen nach Ländern
+[^16]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 4. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 521).
 [^17]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, in Kraft seit 1. Juli 2003 (AS 2003 3233).
-[^18]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
+[^18]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, in Kraft seit 1. Juli 2003 (AS 2003 3233).
 [^19]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
 [^20]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
-[^21]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
-[^22]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
-[^23]: Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 789).
-[^24]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
-[^25]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
-[^26]: Ausdruck gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006, in Kraft seit 23. Okt. 2006 (AS 2006 5335). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^27]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 16. April 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3777).
-[^28]: SR 413.12
-[^29]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 15. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3255).
-[^30]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763). Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 789).
-[^31]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 15. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4115).
+[^21]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
+[^22]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
+[^23]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
+[^24]: Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 789).
+[^25]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
+[^26]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
+[^27]: Ausdruck gemäss Ziff. I der V der Schulleitung ETHL vom 22. Mai 2006, in Kraft seit 23. Okt. 2006 (AS 2006 5335). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^28]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 16. April 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3777).
+[^29]: SR 413.12
+[^30]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 15. Juli 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3255).
+[^31]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 1. März 2002 (AS 2002 1763). Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 789).
 [^32]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 15. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4115).
 [^33]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 15. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4115).
 [^34]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 15. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4115).
-[^35]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
-[^36]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
+[^35]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 15. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4115).
+[^36]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
 [^37]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
-[^38]: Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 789).
-[^39]: Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 3233).
-[^40]: Fassung gemäss Art. 19 Ziff. 3 der Weiterbildungsverordnung ETHL vom 27. Juni 2005, in Kraft seit 1. Sept. 2005 (AS 2005 4229).
-[^41]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, in Kraft seit 1. Juli 2003 (AS 2003 3233).
-[^42]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
-[^43]: Fassung gemäss Art. 19 Ziff. 3 der Weiterbildungsverordnung ETHL vom 27. Juni 2005, in Kraft seit 1. Sept. 2005 (AS 2005 4229).
-[^44]: SR 414.134.2
-[^45]: SR 414.133.2
-[^46]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
-[^47]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, in Kraft seit 1. Juli 2003 (AS 2003 3233).
-[^48]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
-[^49]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
-[^50]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
-[^51]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
+[^38]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
+[^39]: Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 789).
+[^40]: Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, mit Wirkung seit 1. Juli 2003 (AS 2003 3233).
+[^41]: Fassung gemäss Art. 19 Ziff. 3 der Weiterbildungsverordnung ETHL vom 27. Juni 2005, in Kraft seit 1. Sept. 2005 (AS 2005 4229).
+[^42]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, in Kraft seit 1. Juli 2003 (AS 2003 3233).
+[^43]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
+[^44]: Fassung gemäss Art. 19 Ziff. 3 der Weiterbildungsverordnung ETHL vom 27. Juni 2005, in Kraft seit 1. Sept. 2005 (AS 2005 4229).
+[^45]: SR 414.134.2
+[^46]: SR 414.133.2
+[^47]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
+[^48]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, in Kraft seit 1. Juli 2003 (AS 2003 3233).
+[^49]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
+[^50]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
+[^51]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
 [^52]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
-[^53]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
-[^54]: Fassung des letzten Satzes gemäss Ziff. I der V der Schulleitung ETHL vom 5. Juli 2010, in Kraft seit 1. Okt. 2010 (AS 2010 4013).
-[^55]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
+[^53]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
+[^54]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
+[^55]: Fassung des letzten Satzes gemäss Ziff. I der V der Schulleitung ETHL vom 5. Juli 2010, in Kraft seit 1. Okt. 2010 (AS 2010 4013).
 [^56]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
-[^57]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 16. April 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3777).
-[^58]: Ausdruck gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^59]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
-[^60]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
-[^61]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 16. April 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3777).
+[^57]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
+[^58]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 16. April 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3777).
+[^59]: Ausdruck gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^60]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
+[^61]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 789).
 [^62]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 16. April 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3777).
-[^63]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
-[^64]: Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 789).
-[^65]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, in Kraft seit 1. Juli 2003 (AS 2003 3233).
-[^66]: SR 414.131.7
-[^67]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
-[^68]: SR 414.131.7
-[^69]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, in Kraft seit 1. Juli 2003 (AS 2003 3233).
-[^70]: AS 2006 5335. Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 789).
+[^63]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 16. April 2012, in Kraft seit 1. Aug. 2012 (AS 2012 3777).
+[^64]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
+[^65]: Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 789).
+[^66]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, in Kraft seit 1. Juli 2003 (AS 2003 3233).
+[^67]: SR 414.131.7
+[^68]: Fassung gemäss Ziff. I der V der Schulleitung ETHL vom 1. März 2002, in Kraft seit 1. März 2002 (AS 2002 1763).
+[^69]: SR 414.131.7
+[^70]: Eingefügt durch Ziff. I der V der Schulleitung ETHL vom 23. Juni 2003, in Kraft seit 1. Juli 2003 (AS 2003 3233).
+[^71]: AS 2006 5335. Aufgehoben durch Ziff. I der V der Schulleitung ETHL vom 20. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 789).
