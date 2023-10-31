@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20230701-fr-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20231101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les prestations dans l’assurance obligatoire des soin
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)[^1]
 
-du 29 septembre 1995 (État le 1<sup>er</sup> juillet 2023)
+du 29 septembre 1995 (État le 1<sup>er</sup> novembre 2023)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1713,5 +1713,5 @@ Annexe 4
 [^307]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/313 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
 [^308]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/313 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
 [^309]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/313 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
-[^310]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/313 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
+[^310]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/603 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
 [^311]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/195 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
