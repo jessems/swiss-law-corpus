@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-725-20220101-fr-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-725-20231101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la Convention de Rotterdam sur la procédure de consen
 
 (Ordonnance PIC, OPICChim)
 
-du 10 novembre 2004 (Etat le 1<sup>er</sup> janvier 2022)
+du 10 novembre 2004 (État le 1<sup>er</sup> novembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -117,7 +117,7 @@ Toute personne qui exporte une substance ou une préparation dangereuse au sens 
   - 3. les risques pour l’être humain et l’environnement ainsi que les mesures de protection correspondantes;
 - b. fournir à tout destinataire une fiche de données de sécurité sur laquelle figurent les informations les plus récentes qui soient à disposition.[^19]
 
-<sup>2</sup> ...[^20]
+<sup>2</sup> …[^20]
 
 <sup>3</sup> L’étiquetage au sens de l’al. 1 et la fiche de données de sécurité doivent être libellés dans au moins une des langues officielles de la Partie importatrice, dans la mesure où cela est raisonnablement réalisable. Dans les autres cas, il y a lieu de choisir la langue étrangère la plus répandue dans le pays d’importation.
 
@@ -182,7 +182,7 @@ L’OFEV accuse réception d’une notification d’exportation émanant d’une
 
 ###### Art. 14 Décision d’importation, réponse provisoire
 
-<sup>1</sup> Si une substance ou une préparation pesticide extrêmement dangereuse est ajoutée à l’annexe III de la Convention PIC, l’OFEV transmet la décision d’importation ou la réponse provisoire (dans les deux cas: « réponse ») de la Suisse au Secrétariat PIC dans les neuf mois au plus tard après réception du document d’orientation des décisions visé à l’art. 7 de la Convention PIC.[^32]
+<sup>1</sup> Si une substance ou une préparation pesticide extrêmement dangereuse est ajoutée à l’annexe III de la Convention PIC, l’OFEV transmet la décision d’importation ou la réponse provisoire (dans les deux cas: «réponse») de la Suisse au Secrétariat PIC dans les neuf mois au plus tard après réception du document d’orientation des décisions visé à l’art. 7 de la Convention PIC.[^32]
 
 <sup>2</sup> La réponse est établie d’entente avec les offices fédéraux dont les domaines de compétence sont concernés.
 
@@ -303,7 +303,7 @@ Les substances suivies du symbole # sont simultanément des substances ou des co
 | DDD | 72-54-8 |  |
 | DDE | 72-55-9 | Pesticide |
 | DDT # | 50-29-3 | Pesticide |
-| Décabromodiphényléther | 1163-19-5 | Produit à usage industriel |
+| Décabromodiphényléther # | 1163-19-5 | Produit à usage industriel |
 | Diazinon | 333-41-5 | Pesticide |
 | Dichlobénil | 1194-65-6 | Pesticide |
 | Dichlorvos | 62-73-7 | Pesticide |
@@ -386,7 +386,7 @@ Les substances suivies du symbole # sont simultanément des substances ou des co
 | Pentabromodiphényléther C<sub>12</sub>H<sub>5</sub>Br<sub>5</sub>O # | 32534-81-9 | Produit à usage industriel |
 | Pentachlorobenzène | 608-93-5 | Pesticide, produit à usage industriel |
 | Pentachlorophénol et ses sels et composés de pentachlorophénoxy # | 87-86-5 | Pesticide, produit à usage industriel |
-| Acide pentadécafluorooctanoïque,<br>ses sels et ses substances apparentées | 335-67-1<br>et autres | Produit à usage industriel |
+| Acide pentadécafluorooctanoïque,<br>ses sels et ses substances apparentées # | 335-67-1<br>et autres | Produit à usage industriel |
 | Sulfonates de perfluorooctane (PFOS) C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (X = OH, sel métallique [O<sup>–</sup>M<sup>+</sup>], halogénure, amide ou autres dérivés, y compris les polymères) # | 1763-23-1 2795-39-3 et autres | Produit à usage industriel |
 | Perméthrine | 52645-53-1 | Pesticide |
 | Perthane | 72-56-0 | Pesticide |
@@ -501,6 +501,7 @@ Annexe 2
 | Pentabromodiphényléther commercial, y compris les substances suivantes: |  | Produit à usage industriel |
 | – tétrabromodiphényléther | 40088-47-9 |  |
 | – pentabromodiphényléther | 32534-81-9 |  |
+| Décabromodiphényléther | 1163-19-5 | Produit à usage industriel |
 | [tab]Hexabromocyclododécane | 25637-99-4 3194-55-6 134237-50-6 134237-51-7 134237-52-8 | Produit à usage industriel |
 | Acide perfluorooctane sulfonique, perfluorooctane sulfonates, perfluorooctane sulfonamides et perfluorooctane sulfonyles, y compris les substances suivantes: |  | Produit à usage industriel |
 | – acide perfluorooctane sulfonique | 1763-23-1 |  |
@@ -515,6 +516,7 @@ Annexe 2
 | – N-éthyl-N-(2-hydroxyéthyl) perfluorooctane sulfonamide | 1691-99-2 |  |
 | – N-(2-hydroxyéthyl)-N-méthylperfluorooctane sulfonamide | 24448-09-7 |  |
 | – fluorure de perfluorooctane sulfonyle | 307-35-7 |  |
+| Acide perfluorooctanoïque (APFO), ses sels et les composés apparentés, y compris les substances suivantes:tout composé apparenté y compris ses sels et polymères dont l’un des éléments structurels est un groupe perfluoroheptyle linéaire ou ramifié de formule C<sub>7</sub>F<sub>15</sub>- directement rattaché à un autre atome de carbone,tout composé apparenté y compris ses sels et polymères dont l’un des éléments structurels est un groupe perfluorooctyle linéaire ou ramifié de formule C<sub>8</sub>F<sub>17</sub>-; Les substances exclues sont les suivantes:les composés de formule C<sub>8</sub>F<sub>17</sub>-X, où X = F, Cl, Br,les composés de formule C<sub>8</sub>F<sub>17</sub>-C(=O)OH, C<sub>8</sub>F<sub>17</sub>-C(=O)O-X′ ou C<sub>8</sub>F<sub>17</sub>-CF<sub>2</sub>-X′ (où X′ désigne un groupe quelconque, y compris des sels),l’acide perfluorooctane sulfonique (SPFO) et ses dérivés; (C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (X = OH, sel métallique (O-M+), halogénure, amide, et autres dérivés y compris les polymères)). | 335-67-1 | Produit à usage industriel |
 | Biphényles polybromés (PBB) | 36355-01-8 (hexa-) 27858-07-7 (octa-) 13654-09-6 (deca-) | Produit à usage industriel |
 | Biphényles polychlorés (PCB) | 1336-36-3 | Produit à usage industriel |
 | Terphényles polychlorés (PCT) | 61788-33-8 | Produit à usage industriel |
@@ -560,7 +562,7 @@ Annexe 2
 [^32]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
 [^33]: www.bafu.admin.ch > Thèmes A-Z > Produits chimiques > Informations pour spécialistes > Dispositions et procédures > PIC
 [^34]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
-[^35]: La liste des Parties liées par la Convention PIC peut être commandée contre facture ou consultée gratuitement auprès de l’OFEV, 3003 Berne; elle peut également être consultée à l’adresse suivante: www.pic.int/les pays.
+[^35]: La liste des Parties liées par la Convention PIC peut être commandée contre facture ou consultée gratuitement auprès de l’OFEV, 3003 Berne; elle peut également être consultée à l’adresse suivante: www.pic.int > Les pays.
 [^36]: Nouvelle teneur selon l’annexe 4 ch. 46 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2593).
 [^38]: Nouvelle teneur selon le ch. II 7 de l’O du 18 mai 2005, en vigueur depuis le 1er août 2005 (RO 2005 2695).

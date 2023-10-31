@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2004-725-20220101-de-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2004-725-20231101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Rotterdamer Übereinkommen über das Verfahren <br>der vorheri
 
 (PIC-Verordnung, ChemPICV)
 
-vom 10. November 2004 (Stand am 1. Januar 2022)
+vom 10. November 2004 (Stand am 1. November 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -303,7 +303,7 @@ Stoffe, die in diesem Anhang mit dem Symbol # gekennzeichnet sind, sind zugleich
 | DDD | 72-54-8 |  |
 | DDE | 72-55-9 | Pestizid |
 | DDT # | 50-29-3 | Pestizid |
-| Decabromdiphenylether | 1163-19-5 | Industriechemikalie |
+| Decabromdiphenylether # | 1163-19-5 | Industriechemikalie |
 | Diazinon | 333-41-5 | Pestizid |
 | Dichlobenil | 1194-65-6 | Pestizid |
 | Dichlorvos | 62-73-7 | Pestizid |
@@ -386,7 +386,7 @@ Stoffe, die in diesem Anhang mit dem Symbol # gekennzeichnet sind, sind zugleich
 | Pentabromdiphenylether C<sub>12</sub>H<sub>5</sub>Br<sub>5</sub>O # | 32534-81-9 | Industriechemikalie |
 | Pentachlorbenzol | 608-93-5 | Pestizid, Industriechemikalie |
 | Pentachlorphenol und seine Salze sowie Pentachlorphenoxyverbindungen # | 87-86-5 | Pestizid, Industriechemikalie |
-| Perfluoroctansäure, <br>ihre Salze und Vorläuferverbindungen | 335-67-1 und weitere | Industriechemikalie |
+| Perfluoroctansäure, <br>ihre Salze und Vorläuferverbindungen # | 335-67-1 und weitere | Industriechemikalie |
 | Perfluoroctansulfonate (PFOS) C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (X = OH, Metallsalz (O<sup>–</sup>M<sup>+</sup>), Halide, Amide und andere Derivate, einschliesslich Polymere) # | 1763-23-1 2795-39-3 und weitere | Industriechemikalie |
 | Permethrin | 52645-53-1 | Pestizid |
 | Perthan | 72-56-0 | Pestizid |
@@ -501,6 +501,7 @@ Anhang 2
 | Kommerzielles Pentabromdiphenylether einschliesslich: |  | Industriechemikalie |
 | – Tetrabromdiphenylether | 40088-47-9 |  |
 | – Pentabromdiphenylether | 32534-81-9 |  |
+| Decabromdiphenylether | 1163-19-5 | Industriechemikalie |
 | Hexabromcyclododecane | 25637-99-4 3194-55-6 134237-50-6 134237-51-7 134237-52-8 | Industriechemikalie |
 | Perfluoroctansulfonsäure, Perfluoroctansulfonate, Perfluoroctansulfonamide und Perfluoroctansulfonyle, einschliesslich: |  | Industriechemikalie |
 | – Perfluoroctansulfonsäure | 1763-23-1 |  |
@@ -515,6 +516,7 @@ Anhang 2
 | – N-Ethyl-N-(2-hydroxyethyl)-Perfluoroctansulfonamid | 1691-99-2 |  |
 | – N-(2-hydroxyethyl)-N-Methyl-Perfluoroctansulfonamid | 24448-09-7 |  |
 | – Perfluoroctansulfonylfluorid | 307-35-7 |  |
+| Perfluoroctansäure (PFOA), ihre Salze und PFOA-verwandte Verbindungen<br>einschliesslich:– jeder verwandte Stoff sowie dessen Salze und Polymere mit einer linearen oder verzweigten Perfluorheptyl-Gruppe der Formel C<sub>7</sub>F<sub>15</sub>-, die als Strukturelement direkt an ein anderes Kohlenstoffatom gebunden ist,jeder verwandte Stoff sowie dessen Salze und Polymere mit einer linearen oder verzweigten Perfluoroctyl-Gruppe der Formel C<sub>8</sub>F<sub>17</sub>- als Strukturelement; ausgenommen sind:– Verbindungen mit der Formel C<sub>8</sub>F<sub>17</sub>-X, wobei X = F, Cl, oder Br,Verbindungen mit der Formel<br>C<sub>8</sub>F<sub>17</sub>-C(=O)OH, C<sub>8</sub>F<sub>17</sub>-C(=O)O-X′ oder C<sub>8</sub>F<sub>17</sub>-CF<sub>2</sub>-X′ (wobei X′ jegliche Gruppe, einschliesslich Salze bedeutet),Perfluoroctansulfonsäure (PFOS) und ihre Derivate; als solche gelten Verbindungen mit der Summenformel C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (wobei X bedeutet: OH, Metallsalze (O-M<sup>+</sup>), Halogenide, Amide und andere Derivate, einschliesslich Polymere). | 335-67-1 | Industriechemikalie |
 | Polybromierte Biphenyle (PBB) | 36355-01-8 (hexa-) 27858-07-7 (octa-) 13654-09-6 (deca-) | Industriechemikalie |
 | Polychlorierte Biphenyle (PCB) | 1336-36-3 | Industriechemikalie |
 | Polychlorierte Terphenyle (PCT) | 61788-33-8 | Industriechemikalie |
@@ -561,7 +563,7 @@ Anhang 2
 [^32]: Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2593).
 [^33]: www.bafu.admin.ch > Themen A-Z > Chemikalien > Fachinformationen > Bestimmungen und Verfahren > PIC
 [^34]: Fassung gemäss Ziff. I der V vom 22. März 2017, in Kraft seit 1. Mai 2017 (AS 2017 2593).
-[^35]: Die Liste kann beim BAFU, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter der Internetadresse www.pic.int/Countries/Statusofratifications/tabid/1072/language/en-US/Default.aspx
+[^35]: Die Liste kann beim BAFU, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter der Internetadresse www.pic.int > Countries
 [^36]: Fassung gemäss Anhang 4 Ziff. 46 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
 [^37]: SR 813.153.1
 [^38]: Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005 (AS 2005 2695).
