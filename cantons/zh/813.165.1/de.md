@@ -1,483 +1,200 @@
 ---
 jurisdiction: "ZH"
 number: "813.165.1"
-title: "Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur KSW"
+title: "Vollzugsverordnung zur Taxordnung des Kantonsspitals Winterthur"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/132361/de"
+version: "2023-11-01"
+source: "https://www.lexfind.ch/tolv/232682/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23578"
 format: "pdf"
 ---
 
-Vollzugsverordnung zur Taxordnung KSW
-
 813.165.1
 
+VVO TO KSW
+
 Vollzugsverordnung
-zur Taxordnung des Kantonsspitals Winterthur KSW
-(vom 30. Dezember 2010)1
-Der Spitalrat,5
-gestützt auf § 29 der Taxordnung über Leistungen und Gebühren des
-Kantonsspitals Winterthur (Taxordnung KSW) vom 25. Juni 20082,
+zur Taxordnung des Kantonsspitals Winterthur
+(VVO TO KSW)
+(vom 7. Juli 2023)1, 2
+Die Geschäftsleitung des Kantonsspitals Winterthur,
+gestützt auf § 11 Ziff. 6 der Taxordnung über Leistungen und Gebühren
+des Kantonsspital Winterthur vom 7. Juli 2023 (TO KSW)3,
 beschliesst:
+§ 1. Für ambulante Selbstzahlerinnen und Selbstzahler gemäss § 14 Tarife und Preise
+für ambulante
+TO KSW gelten die folgenden Taxpunktwerte:
+Leistungen
 
-A. Allgemeine Bestimmungen
-§ 1. 1 Als stationäre Behandlung gelten Aufenthalte im KSW von Begriffe
-mindestens 24 Stunden zur Untersuchung, Behandlung und Pflege.
-Aufenthalte im KSW von weniger als 24 Stunden, bei denen während
-einer Nacht ein Bett belegt wird, sowie Aufenthalte im KSW bei Überweisung in ein anderes Spital und bei Todesfällen gelten ebenfalls als
-stationäre Behandlung.
-2 Alle übrigen Behandlungen gelten als ambulante Behandlungen.
-§ 2. Weitere Leistungen gemäss § 17 der Taxordnung KSW wer- Sonderleistungen
-den wie folgt verrechnet:
-1.5 Prothesen, soweit es sich nicht um Implantate Einstandspreis, zuzüglich
-handelt, Materialien und andere Instrumente
-Bewirtschaftungsoder Gegenstände, die dem Patienten mitzuschlag von bis zu 20%,
-gegeben werden
-soweit nicht bereits durch
-die Pauschale bzw. die
-Entschädigung für die
-Basisleistung abgegolten
-2.
+ArzneiStillErgo- Logo- Ernährung-/ Stoma- NeuroÄrztliche Spital- Labor PhysioZahntherapie therapie pädie
+Diabetes- beratung psycho- beratung/ mittelliste arztleisleisLeistungen
+logie Hebammen mit Tarif tungen
+beratung
+(TARMED) tungen
 
-3.
-4.
+1.50
 
-5
+1.50 1.50
 
-Bei Spitalaustritt mitgegebene Arzneimittel
-sowie von der Patientin oder vom Patienten
-gewünschte Arzneimittel, die nicht im Zusammenhang mit der Spitalbehandlung stehen
+1.50
 
-Publikumspreis oder
-Einstandspreis, zuzüglich
-20%, oder Herstellungskosten, zuzüglich 20%
+1.50 1.50
 
-Fremdtransport
+1.50
 
-Rechnungsbetrag
+1.50
 
-Transport und Transportbegleitung, soweit
-nicht bereits durch die Pauschale bzw.
-die Entschädigung für die Basisleistung
-abgegolten
+1.50
 
-Fr. 60 bis Fr. 120
-pro Stunde, zuzüglich
-Sachkosten
+1.50
 
-1. 4. 14 - 84
+1.50
+
+1.50
+
+§ 2. Für akutsomatische stationäre Selbstzahlerinnen und Selbst- Tarife und Preise
+für akutsomazahler gemäss § 14 TO KSW gelten die folgenden Preise:
+
+tische stationäre
+Leistungen
+
+Spitalleistungen
+allgemeine Abteilung,
+halbprivate und private Abteilung
+
+Akutsomatik
+Patientinnen und Patienten
+auf allen akutsomatischen
+Abteilungen
+Patientinnen und Patienten
+auf der halbprivaten Abteilung
+Patientinnen und Patienten
+auf der privaten Abteilung
+
+Schweizerische Patientinnen und Patienten
+sowie Patientinnen und Patienten mit Wohnsitz im Ausland
+SwissDRG-Pauschale
+(Baserate für Kostengewicht 1.0) für
+Erwachsene und Kinder1
+
+Zusatzpreise halbprivate/private Abteilung
+Nachtpauschale
+Hotellerie &
+Komfort 2
+
+Nachtpauschale
+Klinische
+Leistungen2
+
+Pauschale für ärztliche
+Mehrleistungen
+(Basispreis für
+Kostengewicht 1.0)
+
+12 000
+
+445
+
+471
+
+6 080
+
+12 000
+
+529
+
+560
+
+7 305
+
+12 000
+
+Die Preise sind in Franken.
+1
+SwissDRG ist die Abkürzung für «Swiss Diagnosis Related Group» bzw. «diagnosebezogene (Fall-)Gruppe». Bei einer
+DRG-Vergütung wird jeder Aufenthalt in einem Spital einer diagnosebezogenen Fallgruppe zugeteilt. Jede DRG-Fallgruppe hat ein Kostengewicht, das mit dem erwähnten Basispreis multipliziert den Rechnungsbetrag ergibt.
+Basis ist die bei Austritt geltende SwissDRG-Version. Zusätzlich sind weitere Kosten für bestimmte hochteure Medikamente, Blutprodukte, Implantate und kostenintensive Behandlungen wie Hämo- und Peritonealdialysen möglich.
+2
+Beim Übertritt in die halbprivate oder private Abteilung wird der höhere Preis vom Übertrittstag an verrechnet.
+
+1. 1. 24 - 123
 
 1
 
 813.165.1
-
-Vollzugsverordnung zur Taxordnung KSW
-
-5.
-
-Versäumte, unentschuldigte Konsultationen
-
-6.
-
-Blutalkoholuntersuchungen
-08.00–18.00 Uhr
-18.00–08.00 Uhr
-
-Fr. 120
-Fr. 240
-
-7.
-
-Zeugnisse zuhanden des Arbeitgebers
-
-Fr. 15 bis Fr. 80
-
-8.
-
-Übrige Zeugnisse und Gutachten, soweit nicht
-in der Pauschale enthalten
-
-nach Tarmed oder
-den vereinbarten/
-empfohlenen Ansätzen
-
-9.
-
-Persönliche Sonderleistungen wie
-a. Kosten für Telekommunikationsdienstleistungen, wie Telefon/Internet
-
-b.
-c.
-d.
-e.
-f.
-
-Notebookmiete
-Kopfhörer Dialysestation
-Kopfhörer
-Todesfallkosten
-Reparaturen von persönlichen Gegenständen, Kleiderunterhalt usw.
-
-g. Reinigung der persönlichen Wäsche
-h. Leistungen der Verwaltung und des Sozialdienstes wie Abklärung der Garantieverhältnisse, Ermitteln von Nachbetreuungsplätzen usw.
-i. Instandstellung von Einrichtungen,
-welche die Patientin oder der Patient
-beschädigt hat
-j. Begleitung der Patientin oder des Patienten
-an den Wohnort, zu Ämtern oder
-dergleichen
-
-2
-
-Fr. 60 bis Fr. 120,
-zuzüglich Kosten von
-Substanzen, die nicht
-wieder verwendet
-werden können
-
-Swisscom-Tarif zuzüglich
-Fr. 0.40 bis Gespräch zu
-Fr. 1; zuzüglich 40% ab
-Gespräch von Fr. 1;
-zuzüglich Fr. 25 ab
-Gespräch von Fr. 60
-Fr. 20 pro Tag
-Fr. 11.20 pro Stück
-Fr. 3.05 pro Stück
-nach Aufwand
-Fr. 60 bis Fr. 120
-pro Stunde, zuzüglich
-Sachkosten
-nach Aufwand
-Fr. 60 bis Fr. 120
-pro Stunde, zuzüglich
-Sachkosten
-Fr. 60 bis Fr. 120
-pro Stunde, zuzüglich
-Sachkosten
-Fr. 60 bis Fr. 120
-pro Stunde
-
-Vollzugsverordnung zur Taxordnung KSW
-
-k.5 Übersetzungen, Dolmetscherleistungen
-
-l.5 Sonstige Leistungen
-m.6
-10. a.
-b.
-c.
-d.
-e.
-f.
-
-Geburtsvorbereitung Grundkurs
-Geburtsvorbereitung Aufbaukurs
-Geburtsvorbereitung im Wasser für Paare
-Wochenendkurs für Paare inklusive
-Mittagessen im Personalrestaurant
-Rückbildungsgymnastik
-Babymassage
-inkl. Massagebuch und Massageöl
-
-11. Alle weiteren Leistungen, für die keine Tarifpositionen in einem Tarifregelwerk vorhanden
-sind
-12. Übernachtungen/Verpflegung/Pflege
-für Begleitpersonen:
-a.5 Übernachtung mit Bettenbenützung
-im Patientenzimmer (ohne Mahlzeit)
-b. Übernachtung eines Begleitkindes
-(Säugling) mit Betreuung durch Mutter
-c. Übernachtung eines Begleitkindes
-mit Betreuung/Pflege
-d.8 Übernachtung einer dementen Begleitperson mit Betreuung
-e.5 Familienzimmer garni:
-– Erwachsene
-f.5 Familienzimmer Halbpension:
-– Erwachsene
-g.5 Familienzimmer Vollpension:
-– Erwachsene
-h. Frühstück für Begleitperson
-i. Mittagessen für Begleitperson
-j. Abendessen für Begleitperson
-
-1. 4. 14 - 84
-
-813.165.1
-Fr. 60 bis Fr. 120
-pro Stunde, zuzüglich
-Sachkosten
-nach Aufwand
-Fr. 340 pro Kurs
-Fr. 250 pro Kurs
-Fr. 450 pro Paar
-Fr. 460 pro Paar
-Fr. 140 pro Kurs
-Fr. 180 pro Kurs
-Fr. 60 bis Fr. 500
-pro Stunde, zuzüglich
-Sachkosten
-
-Fr. 25 pro Nacht
-Fr. 20 pro Nacht
-Fr. 85 pro Nacht oder
-Fr. 270 pro Tag
-Fr. 288 pro Tag
-Fr. 150 pro Person und Tag
-Fr. 170 pro Person und Tag
-Fr. 185 pro Person und Tag
-Fr. 10
-Fr. 20
-Fr. 15
-
-3
-
-813.165.1
-
-Vollzugsverordnung zur Taxordnung KSW
-
-Schulunterricht
-
-§ 3. Der Schulunterricht wird den Schulgemeinden zu den Ansätzen der Bildungsdirektion verrechnet.
-
-Kleinbeiträge
-
-§ 4. Im Rechnungsverkehr zwischen Zahlungspflichtigen und dem
-KSW können Saldobeträge bis zu Fr. 20 ausgebucht werden. Beträge
-zugunsten des Zahlungspflichtigen können bei der Verwaltung des
-KSW abgeholt werden.
-
-Ablehnung von
-Patientinnen
-und Patienten
-
-§ 5.5 1 Schuldet eine Person dem KSW Taxen, wird sie nur dann
-aufgenommen, wenn sie den mutmasslichen Rechnungsbetrag für ihre
-Behandlung sicherstellt. Die Aufnahme in Notfällen bleibt vorbehalten.
-2 Ist die Behandlung in einem anderen Spital oder im Wohnkanton
-möglich, kann eine Person abgewiesen werden.
-
-Weitere
+Tarife und Preise
+für nicht somatische stationäre
 Leistungen
 
-§ 6. 1 Die Taxen für weitere Leistungen nach § 9 der Taxordnung
-KSW werden direkt mit der Patientin oder dem Patienten nach § 15
-der Taxordnung KSW vereinbart.
-2 Wird eine Leistung in Kombination mit einer Pflichtleistung nach
-den Standards der obligatorischen Krankenpflegeversicherung erbracht,
-kann das KSW die Pauschalen angemessen ermässigen. Die Ermässigung ist so anzusetzen, dass mindestens die Vollkosten gedeckt sind.
-3 Für diese Leistungen ist vorgängig eine Depotzahlung geschuldet.4
+VVO TO KSW
 
-B. Ambulante Behandlungen
-Ambulant Basis
+§ 3. Für nicht somatische stationäre Selbstzahlerinnen und Selbstzahler gemäss § 14 TO KSW gelten die folgenden Preise:
 
-§ 7. Das KSW verrechnet Leistungen der Kategorie ambulant
-Basis nach § 10 der Taxordnung KSW.
+Spitalleistungen
+allgemeine Abteilung,
+halbprivate und private Abteilung
 
-Ambulant
-Privat
+Schweizerische Patientinnen und Patienten
+sowie Patientinnen und Patienten mit Wohnsitz im Ausland
+TARPSY-Pauschale
+Zusatzpreise halbprivate/private Abteilung
+(Baserate für Kosten- Nachtpauschale Nachtpauschale Pauschale für ärztliche
+gewicht 1.0) für
+Klinische
+Mehrleistungen
+Hotellerie &
+Erwachsene und Kinder1
+Leistungen2
+(Basispreis für
+Komfort 2
+Kostengewicht 1.0)
 
-§ 8. 1 Für Leistungen der Kategorie ambulant Privat gemäss § 11
-der Taxordnung KSW erhebt das KSW folgende prozentuale Zuschläge
-zu den Taxen gemäss § 10 der Taxordnung KSW:7
-a. für zürcherische Patientinnen und Patienten
-0%, kein Zuschlag
-b. für schweizerische Patientinnen und Patienten 0%, kein Zuschlag
-c. für ausländische Patientinnen und Patienten 0%, kein Zuschlag
-2 Die Rechnungsstellung für ärztliche Zusatzhonorare nach § 16
-der Taxordnung KSW bleibt vorbehalten.
-
-4
-
-813.165.1
-
-Vollzugsverordnung zur Taxordnung KSW
-
-C. Stationäre Behandlungen
-§ 9. Das KSW erhebt für stationäre Patientinnen und Patienten Taxarten
-stationäre
-in der Regel:
-Behandlungen
-5
-a. Pauschalen (§ 13 Taxordnung KSW),
-b. Zusatztaxen (§ 14 Taxordnung KSW),
-c. Ärztliche Zusatzhonorare (§ 16 Taxordnung KSW).
-
-1. Pauschale5
-§ 10.5 1 Die Pauschale nach § 13 der Taxordnung KSW entspricht Elemente
-der ressourcenbezogenen Fallpreispauschale nach SwissDRG. Die Höhe der Pauschale
-dieser Fallpreispauschale ist variabel und hängt vom diagnostizierten
-Schweregrad der Krankheit und Verletzung bzw. der Ressourcenintensität der Behandlung und Betreuung (Fallgewichtung) ab. Die Fallpreispauschale umfasst mit wenigen Ausnahmen sämtliche Leistungen eines
-stationären Spitalaufenthaltes.
-2 Gewisse Leistungen, insbesondere Palliative Care und Psychiatrie, können, entgegen der in Abs. 1 erwähnten Fallpreispauschale, nach
-tagesbezogenen Pauschalen verrechnet werden.
-§ 11.7 1 SwissDRG-Pauschale* mit Basispreis für Kostengewicht SwissDRGPauschale
-1.0 (Baserate) für Erwachsene/Kinder beträgt:
-Für Patienten mit Wohnsitz
-
-Zürcherische
-Patientinnen
-und
-Patienten
-
-Schweizerische
-Patientinnen
-und
-Patienten
-
-Ausländische
-Patientinnen
-und
-Patienten
-
-Basispreis (Baserate)
-10 200
-10 200
-10 200
-2 Der Basispreis basiert auf der jeweils gültigen SwissDRG Version.
-
-* DRG ist die Abkürzung für «Diagnosis Related Groups» bzw. «diagnosebezogene (Fall)-Gruppen». Bei einer DRG-Vergütung wird jeder Patient des
-Spitals einer diagnosebezogenen Fallgruppe zugeteilt. In einer bestimmten Fallgruppe finden sich dann Patienten mit ähnlichen klinischen Eigenschaften und
-ähnlichem Behandlungsaufwand (Kosten). Jede DRG-Fallgruppe hat ein Kostengewicht, welche mit dem oben erwähnten Basispreis multipliziert den Rechnungsbetrag ergibt. Basis ist die jeweils gültige SwissDRG-Version.
-1. 4. 14 - 84
-
-5
-
-813.165.1
-Tagespauschalen
-
-Vollzugsverordnung zur Taxordnung KSW
-
-§ 12.5 Die Tagespauschalen für Erwachsene/Kinder betragen (in
-Fr. pro Tag):
-Zürcherische
-Patientinnen
-und
-Patienten
-
-Schweizerische
-Patientinnen
-und
-Patienten
-
-Ausländische
-Patientinnen
-und
-Patienten
-
-1 460
-
-1 460
-
-1 460
-
-1 307
-914
-
-1 307
-914
-
-1 307
-914
-
-Palliative Care
 Psychiatrie
-– bis und mit 60 Tage
-– ab 61. Tag
-Elemente
-der Zusatztaxe
+Psychiatrische Abteilung Kinderklinik (TARPSY-Pauschale)
+Patientinnen und Patienten auf
+der halbprivaten Abteilung
+Patientinnen und Patienten auf
+der privaten Abteilung
 
-§ 13.5 Die Zusatztaxe nach § 14 der Taxordnung KSW setzt sich
-zusammen aus
-a. Teilpauschale mit Fallbezug nach § 14 dieser Verordnung,
-b. Teilpauschale mit Nachtbezug nach § 14 dieser Verordnung.
-§ 14.5 Die Zusatztaxen betragen (in Fr. pro Fall bzw. pro Nacht):
+840
+840
 
-Zusatztaxen
+445
 
-Zürcherische
-Patientinnen
-und
-Patienten
+471
 
-a. Teilpauschale mit Fallbezug:
-Halbprivate Behandlung
-Private Behandlung
-b. Teilpauschale mit Nachtbezug:
-Halbprivate Behandlung
-Private Behandlung
+6 080
 
-Schweizerische
-Patientinnen
-und
-Patienten
+840
 
-Ausländische
-Patientinnen
-und
-Patienten
+529
 
-1 499
-2 600
+560
 
-1 499
-2 600
+7 305
 
-1 499
-2 600
+Die Preise sind in Franken.
+1
+TARPSY ist das Tarifsystem für stationäre psychiatrische Leistungen, das nach dem gleichen Modell funktioniert wie
+SwissDRG (Kostengewicht der psychiatrischen Kostengruppe [PCG] multipliziert mit Basispreis).
+2
+Beim Übertritt in die halbprivate oder private Abteilung wird der höhere Preis vom Übertrittstag an verrechnet.
 
-289
-586
+Wartepatientinnen und -patienten
+allgemeine Abteilung,
+halbprivate und private Abteilung
 
-289
-586
+Nachsorge indiziert (Hotellerie /
+Betreuung)1
+Nachsorge nicht indiziert (Hotellerie / Betreuung und Pflege)2
 
-289
-586
+Schweizerische Patientinnen und Patienten
+sowie Patientinnen und Patienten mit Wohnsitz im Ausland
+allgemeine Abteilung
 
-2. Zusatztaxe stationär
-Zusätzliche
-verrechenbare
-Grundleistungen
+halbprivate Abteilung
 
-§ 15.5 Besondere diagnostische oder therapeutische Leistungen, die
-im Bereich der obligatorischen Krankenpflegeversicherung im Sinne
-von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung3
-nicht in den allgemeinen Pauschalen nach § 11 und § 12 enthalten sind
-(z. B. Transplantationen, Dialysen, teuere Medikamente usw.), werden
-gesondert in Rechnung gestellt.
-
-Warte-/
-Pflegepatienten
-
-§ 16.5 1 In Fällen, wo die Akutspitalbedürftigkeit im Sinne von
-Art. 49 Abs. 4 des Bundesgesetzes über die Krankenversicherung3
-nicht mehr gegeben ist, gelangt Art. 50 des Bundesgesetzes über die
-Krankenversicherung3 in Anwendung.
-
-6
-
-813.165.1
-
-Vollzugsverordnung zur Taxordnung KSW
-
-2 Zusätzlich werden für Nicht-KVG-pflichtige-Leistungen tagesbezogene Pauschalen verrechnet (in Fr. pro Tag):
-
-Nachsorge indiziert*
-(Hotellerie/Betreuung)
-Nachsorge nicht indiziert**
-(Hotellerie/Betreuung
-und Pflege)
-
-Allgemeine
-Behandlung
-
-Halbprivate
-Behandlung
-
-Private
-Behandlung
+private Abteilung
 
 288
 
@@ -491,59 +208,269 @@ Behandlung
 
 708
 
-3. Bestimmungen stationär
-§ 17.5 In Fällen, wo das Kantonsspital Winterthur Kinder oder Hospitalisation
-Jugendliche aus Schutzbedürftigkeitsgründen und/oder aus weiterer aus sozialer
-in
-sozialer Indikation aufnimmt wird eine Pauschale von Fr. 635 pro Tag Indikation
-der Kinder- und
-verrechnet.
-Jugendmedizin
-§ 18.5 Verlegungen werden nach den jeweils gültigen Regeln und Verlegungen
-Definitionen zur Fallabrechnung unter SwissDRG getätigt.
-§ 19. 1 Erfolgt eine Verlegung in ein anderes Spital zwecks sta- Externe
-tionären Aufenthalts, stellt das KSW volle Teilpauschalen mit Fall- und Verlegung
-Tagesbezug nach §§ 11–16 dieser Verordnung in Rechnung. Bei einer
-Rückverlegung im Anschluss an einen stationären Aufenthalt im Zweitspital wird keine zusätzliche Teilpauschale mit Fallbezug in Rechnung
-gestellt.
-2 Erfolgt eine Verlegung in ein anderes Spital nach einem Aufenthalt von weniger als 24 Stunden und ohne Bettenbelegung über
-Mitternacht, wird im KSW die Teilpauschale mit Fallbezug nach § 11
-dieser Verordnung nur zu 50% verrechnet. Erfolgt im Anschluss an die
-Verlegung eine Rückverlegung ins KSW, gilt für Verlegung und Rückverlegung Abs. 1.
-3 Abs. 1 und 2 gelten sinngemäss auch für Verlegungen zum bzw.
-Rückverlegung vom Drittspital.
+Die Preise sind in Franken pro Tag.
+1
+Unter indizierter Nachsorge wird eine stationäre Behandlung ausserhalb des KSW verstanden, die aufgrund organisatorischer Gründe (z.B. verzögerter Übertritt in ein Pflegeheim) nicht unmittelbar angetreten werden kann.
+2
+Unter nicht indizierter Nachsorge wird ein Aufenthalt im KSW aus persönlichen Gründen verstanden.
 
-* Unter indizierter Nachsorge wird eine stationäre Behandlung ausserhalb des
-Kantonsspital Winterthur verstanden, welche jedoch aufgrund organisatorischer Gründe (z. B. Rehabilitation, Pflegeheim) nicht unmittelbar angetreten werden kann.
-** Unter nicht indizierter Nachsorge wird ein Aufenthalt im Kantonsspital Winterthur aus persönlichen Gründen oder fehlendes Pflichtangebot der zuständigen Gemeinde verstanden.
-1. 4. 14 - 84
+Sozial indizierte
+Kindesschutzhospitalisation
 
-7
+Aufenthalt aus Schutzbedürftigkeit
+Die Preise sind in Franken pro Tag.
+
+2
+
+Patientinnen und Patienten mit
+Wohnsitz in der Stadt Winterthur
+
+Schweizerische Patientinnen
+und Patienten
+
+488
+
+635
 
 813.165.1
 
-Vollzugsverordnung zur Taxordnung KSW
+VVO TO KSW
 
-D. Schlussbestimmungen
-§ 20. Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+§ 4. Für weitere Leistungen gemäss § 15 TO KSW gelten die fol- Preise für weitere Leistungen
+genden Preise:
+Spitalleistungen
+Thema
 
-Inkrafttreten
+Beschreibung
+
+Kurse, Beratungen,
+Behandlungen
+und Therapien
+der Kliniken und
+Fachbereiche
+Leistungen für
+Begleitpersonen
+
+Prothesen
+
+1. 1. 24 - 123
+
+Preis
+
+Preise zu individuellen Kurs-,
+Beratungs- und Therapieangeboten der Kliniken und
+Fachbereiche gemäss Webseite des KSW oder Offerte
+Betreuung eines Begleitkindes durch KSW-Personal (inkl. Übernachtung mit Bettbenützung)
+
+Fr. 310 pro Tag
+(inkl. Nacht)
+
+Übernachtung eines Begleitkindes mit Bettbenützung mit Betreuung durch KSW-Personal
+
+Fr. 100 pro Nacht
+
+Übernachtung eines Begleitkindes mit Bettbenützung mit Betreuung durch die Patientin
+oder den Patienten
+
+Fr. 50 pro Nacht
+
+Übernachtung mit Bettbenützung im Zimmer
+
+Fr. 75 pro Nacht
+
+Betreuung einer dementen Begleitperson
+(inkl. Übernachtung mit Bettbenützung)
+
+Fr. 310 pro Tag
+(inkl. Nacht)
+
+Familiensuite
+(1 Begleitperson und 1 Geschwisterkind):
+– allgemein versichert
+– halbprivat versichert
+– privat versichert
+– Aufpreis für 2. Geschwisterkind
+
+Fr. 300 pro Nacht
+Fr. 150 pro Nacht
+Fr. 50 pro Nacht
+Fr. 50 pro Nacht
+
+Frühstück
+Frühstück Kinderklinik
+Frühstück koscher
+
+Fr. 10 pro Essen
+Fr. 7.50 pro Essen
+Fr. 8.50 pro Essen
+
+Mittagessen
+Mittagessen Kinderklinik
+
+Fr. 20 pro Essen
+Fr. 15 pro Essen
+
+Abendessen
+Abendessen Kinderklinik
+
+Fr. 15 pro Essen
+Fr. 12.50 pro Essen
+
+Warme Mahlzeit koscher
+
+Preis gemäss Bestellzettel
+
+Prothesen, soweit es sich nicht um Implantate
+handelt, Materialien und andere Instrumente
+oder Gegenstände, die der Patientin oder dem
+Patienten mitgegeben werden
+
+Einstandspreis, zuzüglich
+Bewirtschaftungszuschlag
+von bis zu 20%, soweit nicht
+bereits durch die Pauschale
+bzw. die Entschädigung für
+die Basisleistung abgegolten
+
+3
+
+813.165.1
+
+VVO TO KSW
+
+Spitalleistungen
+Thema
+
+Beschreibung
+
+Preis
+
+Arzneimittel
+
+bei Spitalaustritt mitgegebene Arzneimittel sowie
+von der Patientin oder dem Patienten gewünschte
+Arzneimittel, die nicht im Zusammenhang mit der
+Spitalbehandlung stehen
+
+Publikumspreis oder Einstandspreis (zuzüglich 20%)
+oder Herstellungskosten
+(zuzüglich 20%)
+
+Fremdtransport
+
+Transporte zum KSW und weg vom KSW durch
+Dritte, wie Rettungsdienst, Taxi, Schweizerisches Rotes Kreuz usw.
+
+Rechnungsbetrag des Dritten
+
+Klinikschule
+
+Schulunterricht für Patientinnen und Patienten
+in der Kinderklinik
+
+Preise und Verrechnung
+gemäss den geltenden
+gesetzlichen Vorschriften
+
+Blutalkoholuntersuchungen
+
+Untersuchungszeit:
+08.00–18.00 Uhr
+18.00–08.00 Uhr
+
+Zeugnisse, Berichte
+und Gutachten
+
+soweit nicht in den Versicherungsleistungen
+enthalten
+
+nach TARMED oder den vereinbarten oder empfohlenen
+marktüblichen Ansätzen
+
+Todesfallkosten
+
+Kosten im Zusammenhang mit einem Todesfall
+
+nach Aufwand
+
+Thema
+
+Beschreibung
+
+Preis
+
+versäumte,
+unentschuldigte
+Konsultationen
+
+nicht wahrgenommene Termine, die nicht mindestens 24 Stunden im Voraus abgesagt wurden
+
+Fr. 30 bis Fr. 150, zuzüglich
+Kosten von Substanzen,
+die nicht wiederverwendet
+werden können
+
+Mahnungen und
+Betreibungen
+
+Mahnspesen
+Betreibungsspesen
+Debitorenverluste
+Löschung von Betreibungen
+
+Fr. 20
+nach Aufwand
+nach Aufwand
+Fr. 30
+
+Dolmetscherleistungen
+
+Dolmetscherinnen und Dolmetscher, die bei
+Bedarf für eine adäquate Kommunikation mit den
+Patientinnen und Patienten hinzugezogen werden
+
+Fr. 60 bis Fr. 120 pro Stunde,
+zuzüglich Sachkosten
+
+Fr. 120
+Fr. 240
+
+Administrations-/Verwaltungsleistungen
+
+4
+
+813.165.1
+
+VVO TO KSW
+
+Weitere Leistungen
+Thema
+
+Beschreibung
+
+Preis
+
+alle weiteren
+Leistungen, die
+nicht gesondert in
+dieser VVO TO KSW
+geregelt sind
+
+Beispiele (keine abschliessende Aufzählung):
+– Reinigung der Privatwäsche
+– Instandstellung von Einrichtungen, welche
+die Patientin oder der Patient beschädigt hat
+– Reparaturen von persönlichen Gegenständen
+
+Fr. 60 bis Fr. 500 pro Stunde,
+zuzüglich Sachkosten
 
 1
 
-OS 66, 255; Begründung siehe ABl 2011, 496.
-LS 813.165.
-3 SR 832.10.
-4 Eingefügt durch B vom 1. Dezember 2011 (OS 67, 118; ABl 2012, 174). In Kraft
-seit 1. Januar 2012.
-5 Fassung gemäss B vom 1. Dezember 2011 (OS 67, 118; ABl 2012, 174). In Kraft
-seit 1. Januar 2012.
-6 Aufgehoben durch B vom 1. Dezember 2011 (OS 67, 118; ABl 2012, 174). In
-Kraft seit 1. Januar 2012.
-7 Fassung gemäss B vom 1. Dezember 2012 (OS 68, 94; ABl 2013-01-11). In Kraft
-seit 1. Januar 2013.
-8 Eingefügt durch B vom 1. Dezember 2013 (OS 69, 92; ABl 2014-01-17). In
-Kraft seit 1. Januar 2014.
-2
+OS 78, 406; Begründung siehe ABl 2023-09-01. Vom Spitalrat genehmigt am
+7. Juli 2023.
+2 Inkrafttreten: 1. November 2023.
+3 LS 813.165.
+1. 1. 24 - 123
 
-8
+5
