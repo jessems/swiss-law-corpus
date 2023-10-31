@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.411"
 title: "Verordnung über die Pädagogische Hochschule Schwyz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/86196/de"
+version: "2023-11-01"
+source: "https://www.lexfind.ch/tolv/245247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17529"
 format: "pdf-layout"
 ---
@@ -197,17 +197,19 @@ Das administrative Studienjahr dauert vom 1. August bis 31. Juli. Das erste Seme
 
 <sup>2</sup> Er leistet der PHSZ Teilzahlungen, welche soweit möglich auf die Liquiditätsbedürfnisse der Hochschule abzustimmen sind.
 
-###### § 24 7. Studiengebühren
+###### § 24[^3] 7. Studiengebühren
 
 <sup>1</sup> An der PHSZ gelten folgende Gebühren:
 
-| a) | Einschreibegebühr | Fr. 200.-- |
-|---|---|---|
-| b) | Gebühr für Zulassungsprüfung | Fr. 250.-- |
-| c) | Studiensemestergebühr | Fr. 650.-- |
-| d) | Gebühr für Bachelorprüfung | Fr. 400.-- |
-| e) | Gebühr für Vorbereitungskurs | Fr. 500.-- |
-| f) | Gebühr für Eignungsabklärung | Fr. 200.--. |
+| a) Einschreibegebühr | Fr. 200.-- |
+|---|---|
+| b) Gebühr für Zulassungsprüfung | Fr. 250.-- |
+| c) Studiensemestergebühr | Fr. 650.-- |
+| d) Gebühr für Bachelorprüfung | Fr. 400.-- |
+| e) Gebühr für Vorbereitungskurs | Fr. 500.-- |
+| f) Gebühr für Eignungsabklärung | Fr. 200.-- |
+
+- g) Gebühr für Aufnahme «sur dossier» Fr. 515.--.
 
 <sup>2</sup> Ausländische Studierende, die ihren Wohnsitz im Ausland haben oder ihren Wohnsitz weniger als zwei Jahre vor Studienbeginn in die Schweiz verlegt haben, bezahlen kostendeckende Gebühren, die vom Hochschulrat festgelegt werden.
 
@@ -229,6 +231,7 @@ Das administrative Studienjahr dauert vom 1. August bis 31. Juli. Das erste Seme
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 23-52.
+[^1]: GS 23-52 mit Änderungen vom 24. Oktober 2023 (GS 27-18).
 [^2]: SRSZ 631.410.
-[^4]: Abl 2012 2119.
+[^3]: Abs. 1 Bst. g neu eingefügt am 24. Oktober 2023.
+[^4]: Abl 2012 2119; Änderungen vom 24. Oktober 2023 am 1. November 2023 (Abl 2023 2470) in Kraft getreten.
