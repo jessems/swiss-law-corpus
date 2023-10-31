@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/595_595_595"
 title: "Verordnung vom 18. Dezember 1995 über den Flugsicherungsdienst (VFSD)"
 short: "VFSD"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20230901-de-xml-3.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/595_595_595/20231101/de/xml/fedlex-data-admin-ch-eli-cc-1996-595_595_595-20231101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Flugsicherungsdienst
 
 (VFSD)
 
-vom 18. Dezember 1995 (Stand am 1. September 2023)
+vom 18. Dezember 1995 (Stand am 1. November 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -63,23 +63,23 @@ Der Flugverfahrensberechnungsdienst umfasst die Erarbeitung und Änderung sowie 
 
 ###### Art. 2 Luftraumstruktur und Benutzungsprioritäten
 
-<sup>1</sup> Das Bundesamt für Zivilluftfahrt (BAZL) legt nach Anhörung der Luftwaffe und der «Skyguide Schweizerische Aktiengesellschaft für zivile und militärische Flugsicherung» (Skyguide) sowie weiterer betroffener Flugsicherungsdienstleistungserbringer (Leistungserbringer) die Luftraumstruktur und die Zuordnung der Luftraumklassen fest und sorgt für deren Veröffentlichung im Luftfahrthandbuch (Aeronautical Information Publication; AIP)[^12].
+<sup>1</sup> Das Bundesamt für Zivilluftfahrt (BAZL) legt nach Anhörung der Militärluftfahrtbehörde (Military Aviation Authority; MAA), der Luftwaffe und der «Skyguide Schweizerische Aktiengesellschaft für zivile und militärische Flugsicherung» (Skyguide) sowie weiterer betroffener Flugsicherungsdienstleistungserbringer (Leistungserbringer) die Luftraumstruktur und die Zuordnung der Luftraumklassen fest und sorgt für deren Veröffentlichung im Luftfahrthandbuch (Aeronautical Information Publication; AIP).[^12]
 
 <sup>2</sup> Den nationalen zivilen und militärischen Interessen bei der Benutzung des Luftraumes ist gleichermassen Rechnung zu tragen.
 
-<sup>3</sup> Zur Regelung von Interessenskonflikten erlässt das BAZL im Einvernehmen mit der Luftwaffe und nach Anhörung der Skyguide und weiterer betroffener Leistungserbringer Weisungen über das Luftraum-Management, insbesondere betreffend die Benutzungsprioritäten.
+<sup>3</sup> Zur Regelung von Interessenskonflikten erlässt das BAZL im Einvernehmen mit der MAA[^13] und nach Anhörung der Skyguide und weiterer betroffener Leistungserbringer Weisungen über das Luftraum-Management, insbesondere betreffend die Benutzungsprioritäten.
 
 ###### Art. 3 Betriebsvorschriften
 
 <sup>1</sup> Für die Durchführung der Flugsicherungsdienste und deren Gebührenregelung sind die Normen und Empfehlungen der Internationalen Zivilluftfahrt-Organisation (ICAO) in den Anhängen 1–4, 6 und 7, 10–15, 17 und 19 zum Chicago-Übereinkommen sowie die zugehörigen ergänzenden Verfahren unmittelbar anwendbar. Vorbehalten sind die im AIP publizierten Abweichungen.
 
-<sup>2</sup> Das BAZL erlässt im Einvernehmen mit der Luftwaffe ergänzende technische oder betriebliche Weisungen. Für rein militärische Bereiche kann die Luftwaffe im Einvernehmen mit dem BAZL zusätzliche Weisungen erlassen.
+<sup>2</sup> Das BAZL erlässt im Einvernehmen mit der MAA ergänzende technische oder betriebliche Weisungen. Für rein militärische Bereiche kann die MAA im Einvernehmen mit dem BAZL zusätzliche Weisungen erlassen.
 
-<sup>3</sup> Vor dem Erlass, der Änderung oder der Aufhebung luftrechtlicher Vorschriften, die den Flugsicherungsdienst betreffen, sind die betroffenen Leistungserbringer anzuhören. Sie können dem BAZL entsprechende Vorschläge oder Anregungen unterbreiten.
+<sup>3</sup> Vor dem Erlass, der Änderung oder der Aufhebung luftrechtlicher Vorschriften, die den Flugsicherungsdienst betreffen, sind die betroffenen Leistungserbringer anzuhören. Sie können dem BAZL oder der MAA entsprechende Vorschläge oder Anregungen unterbreiten.[^14]
 
 ###### Art. 3a Leistungsvereinbarungen
 
-Die Einzelheiten der zu erbringenden Dienste sind im Rahmen der nationalen und internationalen Vorschriften zwischen den Leistungserbringern und der Kundschaft abzusprechen; das BAZL und die Luftwaffe werden zu den Verhandlungen beigezogen. Können sich die Parteien nicht einigen, entscheidet das BAZL im Einvernehmen mit der Luftwaffe und nach Anhörung der Beteiligten.
+Die Einzelheiten der zu erbringenden Dienste sind im Rahmen der nationalen und internationalen Vorschriften zwischen den Leistungserbringern und der Kundschaft abzusprechen; das BAZL und die MAA werden zu den Verhandlungen beigezogen. Können sich die Parteien nicht einigen, entscheidet das BAZL im Einvernehmen mit der MAA und nach Anhörung der Beteiligten.
 
 ###### Art. 4 Meldepflichten
 
@@ -87,14 +87,25 @@ Die Einzelheiten der zu erbringenden Dienste sind im Rahmen der nationalen und i
 
 Die Leistungserbringer melden folgende Ereignisse unverzüglich dem BAZL:
 
-- a. Ereignisse, die gemäss den Vorgaben der EU zu melden sind, insbesondere gemäss der Verordnungen (EU) Nr. 376/2014[^13] und der Durchführungsverordnung (EU) 2015/1018[^14] in der für die Schweiz gemäss Ziffer 3 des Anhangs zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr jeweils verbindlichen Fassung;
+- a. Ereignisse, die gemäss den Vorgaben der EU zu melden sind, insbesondere gemäss der Verordnungen (EU) Nr. 376/2014[^15] und der Durchführungsverordnung (EU) 2015/1018[^16] in der für die Schweiz gemäss Ziffer 3 des Anhangs zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr jeweils verbindlichen Fassung;
 - b. Widerhandlungen gegen Anordnungen der Leistungserbringer von Flugverkehrskontrolldiensten;
 - c. technische oder betriebliche Unregelmässigkeiten, welche auf die Erfüllung der zugeteilten Aufgaben einen massgeblichen Einfluss haben können;
 - d. Ereignisse, die die Sicherheit der Flugsicherungsdienste beeinträchtigen.
 
-<sup>2</sup> Sind militärische Luftfahrzeuge beteiligt, informiert das BAZL die Luftwaffe.
+<sup>2</sup> Sind militärische Luftfahrzeuge beteiligt, informiert das BAZL die MAA.
 
 <sup>3</sup> Zu Umfang, Form, Inhalt und Prozess der Meldungen erlässt das BAZL ergänzende technische Weisungen.
+
+<sup>4</sup>
+
+Die Leistungserbringer melden folgende Ereignisse unverzüglich der MAA:
+
+- a. technische oder betriebliche Unregelmässigkeiten der militärischen Infrastruktur nach Artikel 1*a* Buchstabe a, welche auf die Erfüllung der zugeteilten Aufgaben einen massgeblichen Einfluss haben können;
+- b. Ereignisse, die die Sicherheit der Flugsicherungsdienste für den militärischen Luftverkehr beeinträchtigen.[^17]
+
+<sup>5</sup> Sind zivile Luftfahrzeuge beteiligt, so informiert die MAA das BAZL.[^18]
+
+<sup>6</sup> Zu Umfang, Form, Inhalt und Prozess der Meldungen im militärischen Bereich erlässt die MAA ergänzende technische Weisungen.[^19]
 
 ###### Art. 4a Militärische Flüge
 
@@ -114,29 +125,33 @@ Die Leistungserbringer melden folgende Ereignisse unverzüglich dem BAZL:
 
 <sup>2</sup> Es kann einzelne Dienste zugunsten grenznaher schweizerischer Flugplätze ausländischen Leistungserbringern übertragen.
 
+<sup>3</sup> Sind bei Verhandlungen des BAZL mit ausländischen Behörden militärische Interessen oder der militärische Luftverkehr betroffen, so sind die Luftwaffe und die MAA beizuziehen.[^20]
+
+<sup>4</sup> In Fragen, die sowohl den zivilen als auch den militärischen Luftverkehr betreffen, koordinieren das BAZL und die MAA die Modalitäten der Zusammenarbeit und die Aufteilung der Verantwortlichkeiten.[^21]
+
 ## 3. Abschnitt: Sprache der Radiotelefonie
 
-###### Art. 5[^15] Sprache der Radiotelefonie in grenznahen Gebieten für den <br>Instrumentenflugverkehr und gewerbsmässigen Sichtflugverkehr
+###### Art. 5[^22] Sprache der Radiotelefonie in grenznahen Gebieten für den <br>Instrumentenflugverkehr und gewerbsmässigen Sichtflugverkehr
 
 <sup>1</sup> In Gebieten, in welchen Skyguide oder Dritte nach Artikel 9*a* grenzüberschreitende Flugsicherungsdienstleistungen erbringen, bewilligt das BAZL auf Antrag von Skyguide oder des Flugplatzhalters für den Instrumentenflugverkehr und gewerbsmässigen Sichtflugverkehr Abweichungen vom Grundsatz nach Artikel 10*a* Absatz 1 LFG, wenn die Antragstellerin nachweist, dass die Flugsicherheit bei der Verwendung einer weiteren Sprache neben Englisch gewährleistet ist.
 
 <sup>2</sup> Sind Flugsicherungsdienstleistungen im schweizerischen Luftraum ausländischen Leistungserbringern übertragen worden, welche auf ausländischem Gebiet mehrsprachige Flugsicherungsdienstleistungen erbringen, so sind diese im grenzüberschreitenden Flugsicherungssektor auch im schweizerischen Luftraum zulässig.
 
-###### Art. 5a[^16] Sprache der Radiotelefonie mit Swiss Radar <br>für den Sichtflugverkehr
+###### Art. 5a[^23] Sprache der Radiotelefonie mit Swiss Radar <br>für den Sichtflugverkehr
 
 Die Radiotelefonie mit Swiss Radar findet auf Englisch statt. Vorbehalten sind die im AIP publizierten Abweichungen.
 
-# 2. Kapitel: Erbringung der Flugsicherungsaufgaben[^17]
+# 2. Kapitel: Erbringung der Flugsicherungsaufgaben[^24]
 
-## 1. Abschnitt: Skyguide[^18]
+## 1. Abschnitt: Skyguide[^25]
 
-###### Art. 6[^19] Aufgaben
+###### Art. 6[^26] Aufgaben
 
-<sup>1</sup> Die Skyguide erbringt, unter Vorbehalt der Aufgabenübertragung nach den Artikeln 40*b* und 40*b*<sup>bis</sup> LFG, die Flugsicherungsaufgaben nach Anhang 1. Sie ist zudem ATS-Authority im Sinne der Anhänge 2 und 11[^20] des Chicago-Übereinkommens.
+<sup>1</sup> Die Skyguide erbringt, unter Vorbehalt der Aufgabenübertragung nach den Artikeln 40*b* und 40*b*<sup>bis</sup> LFG, die Flugsicherungsaufgaben nach Anhang 1. Sie ist zudem ATS-Authority im Sinne der Anhänge 2 und 11[^27] des Chicago-Übereinkommens.
 
-<sup>2</sup> Das BAZL kann im Einvernehmen mit der Luftwaffe die Skyguide nach Anhörung und unter gleichzeitiger Bestimmung des Kostenträgers verpflichten, in Einzelfällen und vorübergehend weitere Dienstleistungen auf dem Gebiet der Flugsicherung zu erbringen.
+<sup>2</sup> Das BAZL kann im Einvernehmen mit der MAA und der Luftwaffe die Skyguide nach deren Anhörung und unter gleichzeitiger Bestimmung des Kostenträgers verpflichten, in Einzelfällen und vorübergehend weitere Dienstleistungen auf dem Gebiet der Flugsicherung zu erbringen.[^28]
 
-###### Art. 6a[^21] Einschränkungen der Zusammenarbeit nach Artikel 40b Absatz 3 LFG
+###### Art. 6a[^29] Einschränkungen der Zusammenarbeit nach Artikel 40b Absatz 3 LFG
 
 <sup>1</sup>
 
@@ -159,27 +174,27 @@ Als Flugsicherungsdienstleistungen von nationaler Bedeutung im Sinn von Artikel 
 
 ###### Art. 7 Ausbildung
 
-<sup>1</sup> Die Skyguide sorgt für die Ausbildung ihres Personals.[^22] Sie kann Flugverkehrsleiterinnen und Flugverkehrsleiter nach den gesetzlichen Vorschriften ausbilden und ihre Dienste für die Ausbildung von Flugsicherungspersonal auch Dritten zur Verfügung stellen.
+<sup>1</sup> Die Skyguide sorgt für die Ausbildung ihres Personals.[^30] Sie kann Flugverkehrsleiterinnen und Flugverkehrsleiter nach den gesetzlichen Vorschriften ausbilden und ihre Dienste für die Ausbildung von Flugsicherungspersonal auch Dritten zur Verfügung stellen.
 
-<sup>2</sup> Das BAZL und die Luftwaffe können die Skyguide verpflichten, Flugsicherungspersonal von Dritten gegen Entschädigung auszubilden.[^23]
+<sup>2</sup> Das BAZL und die Luftwaffe können die Skyguide verpflichten, Flugsicherungspersonal von Dritten gegen Entschädigung auszubilden.[^31]
 
-###### Art. 8[^24] Gesamtarbeitsverträge
+###### Art. 8[^32] Gesamtarbeitsverträge
 
-Die Skyguide ist dafür besorgt, dass der Flugsicherungsbetrieb nicht durch Streik, Aussperrung, Boykott oder andere Kampfmassnahmen beeinträchtigt wird.[^25] Sie schliesst mit ihrem Personal nach Möglichkeit Gesamtarbeitsverträge ab.
+Die Skyguide ist dafür besorgt, dass der Flugsicherungsbetrieb nicht durch Streik, Aussperrung, Boykott oder andere Kampfmassnahmen beeinträchtigt wird.[^33] Sie schliesst mit ihrem Personal nach Möglichkeit Gesamtarbeitsverträge ab.
 
-###### Art. 9[^26] Finanzierung
+###### Art. 9[^34] Finanzierung
 
 Die Skyguide finanziert ihre Aufgaben insbesondere durch:
 
 - a. die Erhebung von Gebühren (Art. 49 LFG);
 - b. die Abgeltung aus zwischenstaatlichen Vereinbarungen;
 - c. Beiträge des Bundes für Ertragsausfälle im Ausland (Art. 12):
-- c<sup>bis</sup>.[^27] Beiträge des Bundes für Dienstleistungen im Zusammenhang mit der Integration von zivilen unbemannten Luftfahrzeugen in den Luftraum (Art. 12*a*);
+- c<sup>bis</sup>.[^35] Beiträge des Bundes für Dienstleistungen im Zusammenhang mit der Integration von zivilen unbemannten Luftfahrzeugen in den Luftraum (Art. 12*a*);
 - d. die Abgeltung des Bundes für gebührenbefreite Flüge (Art. 34);
 - e. die Abgeltung des Bundes für militärische Flüge (Art. 37);
 - f. Einnahmen aus weiteren Dienstleistungen.
 
-## 2. Abschnitt:[^28] Übertragung der Erbringung lokaler Flugsicherungsdienstleistungen
+## 2. Abschnitt:[^36] Übertragung der Erbringung lokaler Flugsicherungsdienstleistungen
 
 ###### Art. 9a Lokale Flugsicherungsdienste
 
@@ -213,17 +228,17 @@ Der Antrag des Flugplatzhalters oder der Skyguide muss folgende Angaben beinhalt
 - b. einen Umsetzungsplan mit zeitlichen Meilensteinen und dem beabsichtigten Zeitpunkt der Inbetriebnahme;
 - c. einen Beschrieb über den Umfang und das Angebot der Flugsicherungsdienstleistungen und -infrastruktur nach der Übernahme.
 
-## 3. Abschnitt:[^29] Flugwetterdienst
+## 3. Abschnitt:[^37] Flugwetterdienst
 
 ###### Art. 9c MeteoSchweiz
 
-Das Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz) erbringt den zivilen Flugwetterdienst nach Artikel 1 Buchstabe m und ist Meteorological Authority im Sinne des Anhangs 3[^30] des Chicago-Übereinkommens. Das UVEK regelt im Einvernehmen mit dem Eidgenössischen Departement des Innern die Einzelheiten.
+Das Bundesamt für Meteorologie und Klimatologie (MeteoSchweiz) erbringt den zivilen Flugwetterdienst nach Artikel 1 Buchstabe m und ist Meteorological Authority im Sinne des Anhangs 3[^38] des Chicago-Übereinkommens. Das UVEK regelt im Einvernehmen mit dem Eidgenössischen Departement des Innern die Einzelheiten.
 
-# 3. Kapitel:[^31] Finanzierung der Flugsicherung
+# 3. Kapitel:[^39] Finanzierung der Flugsicherung
 
 ## 1. Abschnitt: Allgemeine Vorschriften
 
-###### Art. 10[^32] Einschränkung des Geltungsbereichs der Durchführungsverordnung (EU) Nr. 391/2013
+###### Art. 10[^40] Einschränkung des Geltungsbereichs der Durchführungsverordnung (EU) Nr. 391/2013
 
 In Ausführung von Artikel 1 Absatz 5 der Durchführungsverordnung (EU) Nr. 391/2013 gilt die Durchführungsverordnung (EU) Nr. 391/2013 nicht für Flugplätze der Kategorie II nach Artikel 25.
 
@@ -239,7 +254,7 @@ In Ausführung von Artikel 1 Absatz 5 der Durchführungsverordnung (EU) Nr. 391/
 
 <sup>1</sup> Der Bund kann die jährlichen Ertragsausfälle der Skyguide, die ihr aufgrund der Erbringung von Flugsicherungsdiensten im Ausland entstehen, im Rahmen der bewilligten Kredite übernehmen. Für die Erstellung des Voranschlages übermittelt die Skyguide dem BAZL eine Schätzung der voraussichtlichen Ertragsausfälle.
 
-<sup>2</sup> Ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^33] (RAG) und das BAZL prüfen die effektive Höhe der Ertragsausfälle am Ende eines Rechnungsjahres. Die Skyguide trägt die Kosten für die Überprüfung.[^34]
+<sup>2</sup> Ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^41] (RAG) und das BAZL prüfen die effektive Höhe der Ertragsausfälle am Ende eines Rechnungsjahres. Die Skyguide trägt die Kosten für die Überprüfung.[^42]
 
 <sup>3</sup> Zeigt die Überprüfung, dass im betreffenden Jahr die Zahlungen des Bundes höher ausgefallen sind als die effektiven Ertragsausfälle, wird die Differenz der Skyguide im Folgejahr angerechnet.
 
@@ -247,11 +262,11 @@ In Ausführung von Artikel 1 Absatz 5 der Durchführungsverordnung (EU) Nr. 391/
 
 <sup>5</sup> Das BAZL schliesst mit der Skyguide jährlich eine Abgeltungsvereinbarung. Diese regelt insbesondere die im betreffenden Jahr durch den Bund zu leistenden Beiträge und die Zahlungsmodalitäten.
 
-###### Art. 12a[^35] Deckung der Kosten von Skyguide im Zusammenhang mit der Integration von zivilen unbemannten Luftfahrzeugen in den Luftraum durch den Bund
+###### Art. 12a[^43] Deckung der Kosten von Skyguide im Zusammenhang mit der Integration von zivilen unbemannten Luftfahrzeugen in den Luftraum durch den Bund
 
 <sup>1</sup> Der Bund kann die jährlichen Kosten der Skyguide für Dienstleistungen im Zusammenhang mit der Integration von zivilen unbemannten Luftfahrzeugen in den Luftraum im Rahmen der bewilligten Kredite übernehmen. Für die Erstellung des Voranschlages übermittelt die Skyguide dem BAZL eine Schätzung der voraussichtlichen Kosten für diese Dienstleistungen.
 
-<sup>2</sup> Ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 RAG[^36] und das BAZL prüfen die effektive Höhe der Kosten am Ende eines Rechnungsjahres. Die Skyguide trägt die Kosten für die Überprüfung.
+<sup>2</sup> Ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 RAG[^44] und das BAZL prüfen die effektive Höhe der Kosten am Ende eines Rechnungsjahres. Die Skyguide trägt die Kosten für die Überprüfung.
 
 <sup>3</sup> Zeigt die Überprüfung, dass im betreffenden Jahr die Zahlungen des Bundes höher ausgefallen sind als die effektiven Kosten, wird die Differenz der Skyguide im Folgejahr angerechnet.
 
@@ -273,7 +288,7 @@ Der schweizerische Luftraum wird in verschiedene Gebührenzonen für den Strecke
 
 <sup>1</sup> Die Flugsicherungsgebühren sind auf der Grundlage der periodisch im Voraus geschätzten Kosten der Dienste und Anlagen, abzüglich allfälliger Beiträge und Zuwendungen seitens des Bundes oder Dritter nach den Artikeln 12, 29, 31 und 34 zu bemessen. Unter- oder Überdeckungen aus der vorangehenden Gebührenperiode werden berücksichtigt.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen in europäischen Rechtsvorschriften über die Erstellung von Leistungsplänen sowie über die Verkehrsrisiko- und Kostenrisikoteilung im Bereich der Flugsicherungsdienste. Maßgebend sind insbesondere die die Artikel 7, 13 und 14 der Durchführungsverordnung (EU) Nr. 391/2013.[^37]
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen in europäischen Rechtsvorschriften über die Erstellung von Leistungsplänen sowie über die Verkehrsrisiko- und Kostenrisikoteilung im Bereich der Flugsicherungsdienste. Maßgebend sind insbesondere die die Artikel 7, 13 und 14 der Durchführungsverordnung (EU) Nr. 391/2013.[^45]
 
 ###### Art. 15 Abstufung der Gebührentarife
 
@@ -298,7 +313,7 @@ Die Gebührentarife werden abgestuft:
 
 <sup>4</sup> Die Halterinnen und Halter sind vor dem Abflug über eine bevorstehende Leistungsverweigerung nach den Absätzen 1 und 2 zu informieren.
 
-###### Art. 18[^38] Veröffentlichung der Gebührentarife
+###### Art. 18[^46] Veröffentlichung der Gebührentarife
 
 Die Flugsicherungsgebührentarife werden vom BAZL im AIP veröffentlicht.
 
@@ -318,7 +333,7 @@ Für die Finanzierung der Streckenflugsicherungsdienste ist die Skyguide verantw
 
 <sup>2</sup> Sie legt den Gebührentarif fest.
 
-<sup>3</sup> Zur Berechnung der Kosten, die den Flugsicherungsgebühren für die Streckenflüge zugrunde liegen, erstellt die Skyguide die konsolidierten Berichtstabellen nach Anlage III der Grundsätze der Eurocontrol zur Festsetzung der Erhebungsgrundlage für Streckengebühren und zur Berechnung der Gebührensätze[^39] und übermittelt sie dem BAZL.[^40]
+<sup>3</sup> Zur Berechnung der Kosten, die den Flugsicherungsgebühren für die Streckenflüge zugrunde liegen, erstellt die Skyguide die konsolidierten Berichtstabellen nach Anlage III der Grundsätze der Eurocontrol zur Festsetzung der Erhebungsgrundlage für Streckengebühren und zur Berechnung der Gebührensätze[^47] und übermittelt sie dem BAZL.[^48]
 
 <sup>4</sup> Erbringer einzelner Flugsicherungsdienste innerhalb der Gebührenzone nach Artikel 19 übermitteln der Skyguide mindestens die erforderlichen Informationen in Form der Berichtstabellen nach Absatz 3. Sie halten sich an die von der Skyguide festgelegten Fristen.
 
@@ -336,11 +351,11 @@ Für die Finanzierung der Flugsicherungsdienste auf den Flughäfen der Kategorie
 
 <sup>1</sup> Für die Benützung der für den An- und Abflug auf Flughäfen der Kategorie I zur Verfügung gestellten Dienste und Anlagen der Flugsicherung wird pro Anflug eine Gebühr erhoben.
 
-<sup>2</sup> Zur Berechnung der Kosten, die den Flugsicherungsgebühren für die An- und Abflugsicherung zugrunde liegen, erstellt der Erbringer der Flugverkehrsdienste die konsolidierten Berichtstabellen nach den Anhängen II, V, VI und VII der Durchführungsverordnung (EU) Nr. 391/2013 und übermittelt sie dem BAZL.[^41]
+<sup>2</sup> Zur Berechnung der Kosten, die den Flugsicherungsgebühren für die An- und Abflugsicherung zugrunde liegen, erstellt der Erbringer der Flugverkehrsdienste die konsolidierten Berichtstabellen nach den Anhängen II, V, VI und VII der Durchführungsverordnung (EU) Nr. 391/2013 und übermittelt sie dem BAZL.[^49]
 
 <sup>3</sup> Erbringer einzelner Flugsicherungsdienste auf Flugplätzen der Kategorie I übermitteln dem Erbringer der Flugverkehrsdienste mindestens die erforderlichen Informationen in Form der Berichtstabellen nach Absatz 2. Sie halten sich an die von ihm festgelegten Fristen.
 
-<sup>4</sup> Die Gebühren für die An- und Abflugsicherung werden vom Erbringer der Flugverkehrsdienste festgelegt und erhoben. Er kann einen Dritten mit dem Inkasso beauftragen.[^42]
+<sup>4</sup> Die Gebühren für die An- und Abflugsicherung werden vom Erbringer der Flugverkehrsdienste festgelegt und erhoben. Er kann einen Dritten mit dem Inkasso beauftragen.[^50]
 
 ## 4. Abschnitt: Finanzierung der An- und Abflugsicherungsdienste auf den Flugplätzen der Kategorie II
 
@@ -354,7 +369,7 @@ Jeder Flugplatz der Flugplatzkategorie II nach Anhang 2 bildet in Bezug auf die 
 
 <sup>2</sup> Wer beim UVEK Änderungen an Gebührenzonen beantragt, muss vorab bei den betroffenen Kreisen eine Anhörung durchführen und deren Ergebnisse dem Antrag beilegen.
 
-###### Art. 27[^43] Zuständigkeit für die Finanzierung
+###### Art. 27[^51] Zuständigkeit für die Finanzierung
 
 Für die Finanzierung der An- und Abflugsicherungsdienste auf den Flugplätzen der Kategorie II ist der jeweilige Flugplatzhalter verantwortlich.
 
@@ -362,7 +377,7 @@ Für die Finanzierung der An- und Abflugsicherungsdienste auf den Flugplätzen d
 
 <sup>1</sup> Für die Benützung der für den An- und Abflug auf Flugplätzen der Kategorie II zur Verfügung gestellten Dienste und Anlagen der Flugsicherung wird pro Anflug eine Gebühr erhoben.
 
-<sup>2</sup> Für die Bemessung der Gebühren gelten die Bestimmungen in Kapitel III Absätze 44, 45 Ziffer iii, 46, 47 Ziffern iii–iv und vi–viii und 48 von Dokument 9082 «ICAO’s Policies on Charges for Airports and Air Navigations Services» (achte Auflage, 2009)[^44].
+<sup>2</sup> Für die Bemessung der Gebühren gelten die Bestimmungen in Kapitel III Absätze 44, 45 Ziffer iii, 46, 47 Ziffern iii–iv und vi–viii und 48 von Dokument 9082 «ICAO’s Policies on Charges for Airports and Air Navigations Services» (achte Auflage, 2009)[^52].
 
 <sup>3</sup> Für Ausbildungsflüge und Flüge mit vermindertem Flugsicherungsaufwand können reduzierte Gebühren für die An- und Abflugsicherung vorgesehen werden.
 
@@ -374,19 +389,19 @@ Für die Finanzierung der An- und Abflugsicherungsdienste auf den Flugplätzen d
 
 <sup>2</sup> Der Gesamtbetrag der nach diesem Artikel gewährten Finanzhilfen darf die im Bereich des An- und Abflugsicherungsdienstes bewilligten Kredite aus der Mineralölbesteuerung für das betreffende Jahr nicht übersteigen.
 
-<sup>3</sup> Anträge auf Finanzhilfen sind dem BAZL spätestens am 30. November für das nachfolgende Jahr einzureichen. Dem Antrag beizulegen sind die prognostizierten Kosten und Erträge, einschließlich der Beiträge nach den Artikeln 31 und 34.[^45]
+<sup>3</sup> Anträge auf Finanzhilfen sind dem BAZL spätestens am 30. November für das nachfolgende Jahr einzureichen. Dem Antrag beizulegen sind die prognostizierten Kosten und Erträge, einschließlich der Beiträge nach den Artikeln 31 und 34.[^53]
 
-<sup>4</sup> Auf Flugplätzen, denen Finanzhilfen nach diesem Artikel gewährt werden, sind die Gebühren für die An- und Abflugsicherung mindestens auf dem Niveau des letzten Jahres vor deren Erhalt festzulegen. Der Mindestbetrag wird mindestens alle 5 Jahre an den Landesindex der Konsumentenpreise angepasst, sofern dieser sich im entsprechenden Zeitraum erhöht hat. Gebührensenkungen sind nur bei einer Beteiligung anderer öffentlicher Körperschaften oder Privater nach Artikel 31 zulässig.[^46]
+<sup>4</sup> Auf Flugplätzen, denen Finanzhilfen nach diesem Artikel gewährt werden, sind die Gebühren für die An- und Abflugsicherung mindestens auf dem Niveau des letzten Jahres vor deren Erhalt festzulegen. Der Mindestbetrag wird mindestens alle 5 Jahre an den Landesindex der Konsumentenpreise angepasst, sofern dieser sich im entsprechenden Zeitraum erhöht hat. Gebührensenkungen sind nur bei einer Beteiligung anderer öffentlicher Körperschaften oder Privater nach Artikel 31 zulässig.[^54]
 
-<sup>5</sup> Das BAZL legt die Finanzhilfen jeweils pro Gebührenzone mittels Verfügung fest. Es gewährt die Beiträge für jede Gebührenzone gestützt auf das Mehrjahresprogramm gemäss Artikel 5 der Verordnung vom 29. Juni 2011[^47] über die Verwendung der zweckgebundenen Mineralölsteuer für Massnahmen im Luftverkehr.[^48]
+<sup>5</sup> Das BAZL legt die Finanzhilfen jeweils pro Gebührenzone mittels Verfügung fest. Es gewährt die Beiträge für jede Gebührenzone gestützt auf das Mehrjahresprogramm gemäss Artikel 5 der Verordnung vom 29. Juni 2011[^55] über die Verwendung der zweckgebundenen Mineralölsteuer für Massnahmen im Luftverkehr.[^56]
 
-<sup>6</sup> Es übt die Aufsicht über die Entschädigung aus, welche der Erbringer der An- und Abflugsicherungsdienste den für die Finanzierung verantwortlichen Stellen in Rechnung stellt. Im Fall eines Streits zwischen dem Erbringer der An- und Abflugsicherungsdienste und der für die Finanzierung verantwortlichen Stelle legt es auf Antrag einer der beiden Parteien den vom Flugplatzhalter geschuldeten Betrag fest.[^49]
+<sup>6</sup> Es übt die Aufsicht über die Entschädigung aus, welche der Erbringer der An- und Abflugsicherungsdienste den für die Finanzierung verantwortlichen Stellen in Rechnung stellt. Im Fall eines Streits zwischen dem Erbringer der An- und Abflugsicherungsdienste und der für die Finanzierung verantwortlichen Stelle legt es auf Antrag einer der beiden Parteien den vom Flugplatzhalter geschuldeten Betrag fest.[^57]
 
-<sup>7</sup> Ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^50] prüft im Auftrag der für die Finanzierung nach Artikel 27 verantwortlichen Stelle die Flugsicherungsrechnung der entsprechenden Gebührenzone.
+<sup>7</sup> Ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^58] prüft im Auftrag der für die Finanzierung nach Artikel 27 verantwortlichen Stelle die Flugsicherungsrechnung der entsprechenden Gebührenzone.
 
 <sup>8</sup> Zeigt die Abrechnung nach Absatz 7, dass die Finanzhilfe für ein Jahr höher ausgefallen ist als die in diesem Jahr nicht durch Gebühren oder Beiträge nach den Artikeln 31 und 34 gedeckten Kosten, ist der Differenzbetrag dem Bund zurückzuerstatten.
 
-###### Art. 29a[^51] Finanzhilfe des Bundes für die An- und Abflugsicherung: Mehrjahresprogramm
+###### Art. 29a[^59] Finanzhilfe des Bundes für die An- und Abflugsicherung: Mehrjahresprogramm
 
 <sup>1</sup> Das Mehrjahresprogramm sieht für jeden Flugplatz der Kategorie II die Höhe der Finanzhilfe des Bundes für die An- und Abflugsicherung nach Artikel 29 vor. Vorgängig hört das UVEK die interessierten Kreise an, insbesondere Skyguide und die Halter von Flugplätzen der Kategorie II, und holt die Zustimmung des Eidgenössischen Finanzdepartements ein.
 
@@ -421,7 +436,7 @@ Die Gewährung der Finanzhilfen des Bundes stützt sich auf folgende Kriterien:
 
 Für folgende Flüge müssen keine Streckenflugsicherungsgebühren entrichtet werden:
 
-- a.[^52] Flüge nach Artikel 10 Absatz 1 der Durchführungsverordnung (EU) Nr. 391/2013; diese Gebührenbefreiung beschränkt sich für Such- und Rettungsflüge auf Flüge gemäss der Verordnung vom 7. November 2001[^53] über den Such- und Rettungsdienst der zivilen Luftfahrt (VSRL);
+- a.[^60] Flüge nach Artikel 10 Absatz 1 der Durchführungsverordnung (EU) Nr. 391/2013; diese Gebührenbefreiung beschränkt sich für Such- und Rettungsflüge auf Flüge gemäss der Verordnung vom 7. November 2001[^61] über den Such- und Rettungsdienst der zivilen Luftfahrt (VSRL);
 - b. Flüge, die ausschliesslich zum Zweck der Kontrolle oder Vermessung von Bodenausrüstungen durchgeführt werden, die als Flugnavigationshilfen verwendet werden oder verwendet werden sollen; für Flüge des betreffenden Luftfahrzeuges zu einem bestimmten Einsatzort müssen jedoch Gebühren entrichtet werden;
 - c. Flüge, die ausschliesslich nach Sichtflugregeln (VFR) innerhalb dieser Gebührenzone durchgeführt werden.
 
@@ -437,12 +452,12 @@ Für die folgenden Flüge müssen keine An- und Abflugsicherungsgebühren entric
   Flüge, die ausschliesslich zur Beförderung folgender Personen in offizieller Mission durchgeführt werden, wenn der entsprechende Status im Flugplan vermerkt ist:
   - 1. herrschende Monarchinnen und Monarchen und ihre unmittelbaren Familienangehörige,
   - 2. Staatschefinnen und -chefs, Regierungschefinnen und -chefs und zur Regierung gehörende Ministerinnen und Minister;
-- b. Such- und Rettungsflüge gemäss der VSRL[^54];
+- b. Such- und Rettungsflüge gemäss der VSRL[^62];
 - c. Flüge, die ausschliesslich zum Zweck der Kontrolle oder Vermessung von Bodenausrüstungen durchgeführt werden, die als Flugnavigationshilfen verwendet werden oder verwendet werden sollen; für Flüge des betreffenden Luftfahrzeuges zu einem bestimmten Einsatzort müssen jedoch Gebühren entrichtet werden.
 
 ###### Art. 34 Kostenübernahme durch den Bund
 
-<sup>1</sup> Die Aufwendungen für gebührenbefreite Flüge gemäss den Artikeln 32 und 33 werden, soweit sie nicht in der Kostengrundlage für die Gebührenberechnung enthalten sind, in den Voranschlag des BAZL aufgenommen und den Leistungserbringern abgegolten.[^55]
+<sup>1</sup> Die Aufwendungen für gebührenbefreite Flüge gemäss den Artikeln 32 und 33 werden, soweit sie nicht in der Kostengrundlage für die Gebührenberechnung enthalten sind, in den Voranschlag des BAZL aufgenommen und den Leistungserbringern abgegolten.[^63]
 
 <sup>2</sup> Die Abgeltung basiert auf den Gesamtkosten, die bei der Erbringung der Flugsicherungsdienste für diese Flüge anfallen.
 
@@ -450,23 +465,23 @@ Für die folgenden Flüge müssen keine An- und Abflugsicherungsgebühren entric
 
 ## 6. Abschnitt: Festlegung und Genehmigung der Gebührentarife
 
-###### Art. 34a[^56] Flugplätze der Kategorie I
+###### Art. 34a[^64] Flugplätze der Kategorie I
 
 Die Festlegung und die Genehmigung der Gebührentarife für Flugplätze der Kategorie I richten sich nach der Durchführungsverordnung (EU) Nr. 391/2013.
 
-###### Art. 35 Flugplätze der Kategorie II: Anhörung zu den Gebühren für die An- und Abflugsicherung[^57]
+###### Art. 35 Flugplätze der Kategorie II: Anhörung zu den Gebühren für die An- und Abflugsicherung[^65]
 
-<sup>1</sup> Die für die Festlegung der Gebühr für Flugplätze der Kategorie II zuständige Stelle hört die direkt betroffenen Flugplatznutzer oder deren Verbände mündlich oder schriftlich zu den Gebührentarifen für die An- und Abflugsicherung an.[^58]
+<sup>1</sup> Die für die Festlegung der Gebühr für Flugplätze der Kategorie II zuständige Stelle hört die direkt betroffenen Flugplatznutzer oder deren Verbände mündlich oder schriftlich zu den Gebührentarifen für die An- und Abflugsicherung an.[^66]
 
-<sup>2</sup> Sie informiert die Flugplatznutzer spätestens vier Monate vor dem geplanten Inkrafttreten im Informations-Zirkular für die Luftfahrt (Aeronautical Information Circular, AIC)[^59] über die beabsichtigte Gebühr, die Modalitäten der Anhörung und die Bezugsquelle des Anhörungsdossiers.
+<sup>2</sup> Sie informiert die Flugplatznutzer spätestens vier Monate vor dem geplanten Inkrafttreten im Informations-Zirkular für die Luftfahrt (Aeronautical Information Circular, AIC)[^67] über die beabsichtigte Gebühr, die Modalitäten der Anhörung und die Bezugsquelle des Anhörungsdossiers.
 
 <sup>3</sup> Das Anhörungsdossier beinhaltet mindestens Angaben zu den Kostengrundlagen für die Gebührenberechnung sowie zu den relevanten Flugverkehrsprognosen.
 
 <sup>4</sup> Bei einer schriftlichen Anhörung ist für die Eingabe von Stellungnahmen eine Frist von mindestens einem Monat nach AIC-Publikationsdatum zu gewähren. Bei einer mündlichen Anhörung ist das Anhörungsdossier spätestens zwei Wochen vor der Anhörungsveranstaltung zur Verfügung zu stellen. Den Teilnehmenden ist ein Protokoll zur Verfügung zu stellen.
 
-###### Art. 36 Flugplätze der Kategorie II: Genehmigung der An- und Abflugsicherungsgebührentarife[^60]
+###### Art. 36 Flugplätze der Kategorie II: Genehmigung der An- und Abflugsicherungsgebührentarife[^68]
 
-<sup>1</sup> Das UVEK wendet bei der Genehmigung der Gebührentarife für die Flugplätze der Kategorie II sinngemäss Artikel 15 des Preisüberwachungsgesetzes vom 20. Dezember 1985[^61] an.[^62]
+<sup>1</sup> Das UVEK wendet bei der Genehmigung der Gebührentarife für die Flugplätze der Kategorie II sinngemäss Artikel 15 des Preisüberwachungsgesetzes vom 20. Dezember 1985[^69] an.[^70]
 
 <sup>2</sup> Die für die Festlegung der Gebühr zuständige Stelle reicht den Antrag mit Begründung spätestens zweieinhalb Monate vor dem geplanten Inkrafttreten beim BAZL zuhanden des UVEK ein.
 
@@ -498,7 +513,7 @@ Der Antrag muss sämtliche Angaben und Unterlagen enthalten, die für eine Beurt
 
 <sup>1</sup> Der Erbringer des zivilen Flugwetterdienstes stellt dem Erbringer des Flugverkehrsdienstes für seine Leistungen Rechnung.
 
-<sup>2</sup> Das BAZL stellt dem Erbringer des Flugverkehrsdienstes Rechnung für seine Aufwendungen im Bereich der Aufsicht und im Bereich der Organisation des Flugsicherungsdienstes einschliesslich der Festlegung der Luftraumstruktur, soweit diese Aufwendungen nicht über Gebühren nach der Verordnung vom 28. September 2007[^63] über die Gebühren des Bundesamtes für Zivilluftfahrt abgedeckt sind.
+<sup>2</sup> Das BAZL stellt dem Erbringer des Flugverkehrsdienstes Rechnung für seine Aufwendungen im Bereich der Aufsicht und im Bereich der Organisation des Flugsicherungsdienstes einschliesslich der Festlegung der Luftraumstruktur, soweit diese Aufwendungen nicht über Gebühren nach der Verordnung vom 28. September 2007[^71] über die Gebühren des Bundesamtes für Zivilluftfahrt abgedeckt sind.
 
 <sup>3</sup> Der Erbringer des zivilen Flugwetterdienstes sowie das BAZL geben dem Erbringer des Flugverkehrsdienstes innerhalb der von ihm festgelegten Frist die voraussichtlichen Kosten für ihre Leistungen bekannt.
 
@@ -506,7 +521,7 @@ Der Antrag muss sämtliche Angaben und Unterlagen enthalten, die für eine Beurt
 
 ###### Art. 39 Erbringer des Flugverkehrsdienstes
 
-<sup>1</sup> Der Erbringer des Flugverkehrsdienstes stellt der für die Finanzierung verantwortlichen Stelle für seine Leistungen Rechnung. Im Streitfall erlässt Skyguide für ihre Leistungen eine Verfügung.[^64]
+<sup>1</sup> Der Erbringer des Flugverkehrsdienstes stellt der für die Finanzierung verantwortlichen Stelle für seine Leistungen Rechnung. Im Streitfall erlässt Skyguide für ihre Leistungen eine Verfügung.[^72]
 
 <sup>2</sup> Er gibt der für die Finanzierung verantwortlichen Stellen innerhalb der von ihr festgelegten Frist die voraussichtlichen Kosten für seine Leistungen bekannt.
 
@@ -518,13 +533,13 @@ Der Antrag muss sämtliche Angaben und Unterlagen enthalten, die für eine Beurt
 
 Das BAZL erstellt jährlich die schweizerische Flugsicherungsrechnung. Diese bietet eine Übersicht über die gesamten Kosten und Erträge der im schweizerischen Luftraum angebotenen Flugsicherungsdienste. Die für die Finanzierung der Flugsicherungsdienste verantwortlichen Stellen übermitteln dem BAZL die nötigen Informationen.
 
-# 4. Kapitel:[^65] Aufzeichnung von Hintergrundgesprächen bei der Flugsicherung
+# 4. Kapitel:[^73] Aufzeichnung von Hintergrundgesprächen bei der Flugsicherung
 
 ###### Art. 40a Verantwortung und Einsatzgebiet
 
-<sup>1</sup> Der Erbringer der Flugverkehrskontrolldienste für den zivilen Verkehr zeichnet für die Zwecke der Untersuchung von Flugunfällen und schweren Vorfällen nach den Artikeln 3 und 4 der Verordnung vom 17. Dezember 2014[^66] über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen mit einem dafür geeigneten System (Ambient Voice Recording Equipment; AVRE) bei den Flugverkehrskontrollstellen Hintergrundgespräche und ‑geräusche auf.[^67]
+<sup>1</sup> Die Erbringer der Flugverkehrskontrolldienste für den zivilen Verkehr zeichnen für die Zwecke der Untersuchung von Flugunfällen und schweren Vorfällen nach den Artikeln 3 und 4 der Verordnung vom 17. Dezember 2014[^74] über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen oder nach Artikel 40 der Verordnung vom 22. Sept. 2023[^75] über die Militärluftfahrt (MLFV) mit einem dafür geeigneten System (Ambient Voice Recording Equipment; AVRE) bei den Flugverkehrskontrollstellen Hintergrundgespräche und -geräusche auf.[^76]
 
-<sup>2</sup> Er führt die mit dem AVRE erstellte Datenbank und ist das für den Datenschutz verantwortliche Organ.[^68]
+<sup>2</sup> Er führt die mit dem AVRE erstellte Datenbank und ist das für den Datenschutz verantwortliche Organ.[^77]
 
 <sup>3</sup> Er darf das AVRE einzig an Arbeitsplätzen von Personen einsetzen, die Flugverkehrskontrolldienste erbringen (betroffene Fluglotsinnen und Fluglotsen).
 
@@ -542,7 +557,9 @@ Das BAZL erstellt jährlich die schweizerische Flugsicherungsrechnung. Diese bie
 
 <sup>2</sup> Er ist verpflichtet, die Aufzeichnungen während 30 Tagen aufzubewahren.
 
-<sup>3</sup> Nach Ablauf der Aufbewahrungsdauer löscht er die Aufzeichnungen ohne Verzug. Geschieht ein Flugunfall oder ein schwerer Vorfall, so dürfen die Aufzeichnungen, die möglicherweise im Zusammenhang mit dem Ereignis stehen, erst nach der Freigabe durch die Schweizerische Unfalluntersuchungsstelle (SUST) gelöscht werden.
+<sup>3</sup> Für die Untersuchung militärischer Unfälle und schwerer Vorfälle nach Artikel 40 MLFV sind die Aufzeichnungen des AVRE dem Defense Aviation Safety Investigation Board (DASIB) für die Untersuchungshandlungen nach Artikel 45 MLFV[^78] zur Verfügung zu stellen.[^79]
+
+<sup>4</sup> Nach Ablauf der Aufbewahrungsdauer löscht der Erbringer der Flugverkehrsdienste die Aufzeichnungen ohne Verzug. Geschieht ein Flugunfall oder ein schwerer Vorfall, so dürfen die Aufzeichnungen, die möglicherweise im Zusammenhang mit dem Ereignis stehen, erst nach der Freigabe durch die Schweizerische Sicherheitsuntersuchungsstelle (SUST) oder im Fall eines militärischen Ereignisses nach der Freigabe durch das DASIB gelöscht werden.[^80]
 
 ###### Art. 40d Zugriff auf die Aufzeichnungen
 
@@ -550,14 +567,14 @@ Das BAZL erstellt jährlich die schweizerische Flugsicherungsrechnung. Diese bie
 
 Der Erbringer der Flugverkehrsdienste darf auf die Aufzeichnungen und die dazugehörigen Randdaten des AVRE nur zugreifen:
 
-- a. um sie der SUST für die in Artikel 40*a* Absatz 1 genannten Zwecke zugänglich zu machen;
+- a.[^81] um sie der SUST oder dem DASIB für die in Artikel 40*a* Absatz 1 genannten Zwecke zugänglich zu machen;
 - b. wenn es zu Wartungszwecken unumgänglich ist.
 
-<sup>2</sup> Handelt es sich um Aufzeichnungen aus einer militärischen Anlage, so macht der Erbringer der Flugverkehrsdienste die Daten nach erfolgter Freigabe durch die Luftwaffe der SUST so weit zugänglich, als dies aus Gründen der militärischen Geheimhaltung möglich ist.
+<sup>2</sup> Handelt es sich um Aufzeichnungen aus einer militärischen Anlage, so macht der Erbringer der Flugverkehrsdienste die Daten nach erfolgter Freigabe durch die Luftwaffe der SUST so weit zugänglich, als dies aus Gründen der militärischen Geheimhaltung möglich ist.[^82]
 
 ###### Art. 40e Vertrauensstelle
 
-<sup>1</sup> Der Erbringer der Flugverkehrsdienste bezeichnet eine Vertrauensstelle. Dazu hört er vorgängig die Personalverbände der betroffenen Fluglotsinnen und Fluglotsen an. Er gibt die Stelle dem BAZL und der SUST bekannt.
+<sup>1</sup> Der Erbringer der Flugverkehrsdienste bezeichnet eine Vertrauensstelle. Dazu hört er vorgängig die Personalverbände der betroffenen Fluglotsinnen und Fluglotsen an. Er gibt die Stelle dem BAZL, der SUST und dem DASIB bekannt.[^83]
 
 <sup>2</sup> Die Vertrauensstelle ist eine neutrale Ansprech- und Vermittlungsstelle für Fragen zum AVRE.
 
@@ -565,13 +582,13 @@ Der Erbringer der Flugverkehrsdienste darf auf die Aufzeichnungen und die dazuge
 
 ###### Art. 40f Auswertung
 
-<sup>1</sup> Die Aufzeichnungen des AVRE dürfen nur von der SUST ausgewertet werden. Diese wertet die Aufzeichnungen nur so weit aus, wie es zur Untersuchung eines Flugunfalls oder schweren Vorfalls nötig ist.
+<sup>1</sup> Die Aufzeichnungen des AVRE dürfen nur von der SUST und dem DASIB ausgewertet werden. Diese werten die Aufzeichnungen nur so weit aus, wie es zur Untersuchung eines Flugunfalls oder schweren Vorfalls nötig ist.[^84]
 
-<sup>2</sup> Der Erbringer der Flugverkehrsdienste, die betroffenen Fluglotsinnen und Fluglotsen und die Vertrauensstelle haben das Recht, am Verfahren der Auswertung der Aufzeichnungen beteiligt zu sein. Gleiches gilt für die Luftwaffe, sofern militärische Flugzeuge oder Stellen vom Flugunfall oder schweren Vorfall betroffen sind.
+<sup>2</sup> Der Erbringer der Flugverkehrsdienste, die betroffenen Fluglotsinnen und Fluglotsen und die Vertrauensstelle haben das Recht, am Verfahren der Auswertung der Aufzeichnungen beteiligt zu sein. Gleiches gilt für das DASIB, sofern militärische Flugzeuge oder Stellen vom Flugunfall oder schweren Vorfall betroffen sind.[^85]
 
 <sup>3</sup> Die betroffenen Fluglotsinnen und Fluglotsen können sich bei Verfahrenshandlungen von einem Vertreter ihres Personalverbandes begleiten lassen.
 
-<sup>4</sup> Der Erbringer der Flugverkehrsdienste ist verpflichtet, die Auswertungsarbeiten der SUST in technischer Hinsicht zu unterstützen. Er stellt dazu bei Bedarf und im Rahmen der betrieblichen Möglichkeiten seine Infrastruktur zur Verfügung, insbesondere für das Abhören der Aufzeichnungen.
+<sup>4</sup> Der Erbringer der Flugverkehrsdienste ist verpflichtet, die Auswertungsarbeiten der SUST in technischer Hinsicht zu unterstützen. Er stellt dazu bei Bedarf und im Rahmen der betrieblichen Möglichkeiten seine Infrastruktur zur Verfügung, insbesondere für das Abhören der Aufzeichnungen.[^86]
 
 <sup>5</sup> Die im Rahmen des Auswertungsverfahrens gewonnenen Informationen und Erkenntnisse dürfen einzig für Massnahmen zur Verbesserung der Flug- oder Betriebssicherheit verwendet werden. Informationen, die nicht solchen Zwecken dienen, insbesondere solche über das Arbeits- und das Privatleben, die nicht mit dem untersuchten Ereignis in Zusammenhang stehen, sowie Informationen, die der militärischen Geheimhaltung unterliegen, dürfen in keinem Fall verwendet werden.
 
@@ -593,7 +610,7 @@ Im Reglement werden insbesondere geregelt:
 - d. das Führen von Protokollen zur Nachvollziehbarkeit sämtlicher Veränderungen am System sowie an dessen Aufzeichnungen;
 - e. die Zugriffsberechtigungen im Falle eines Flugunfalls oder schweren Vorfalls;
 - f. die Bezeichnung und die Finanzierung der Vertrauensstelle;
-- g. die Koordination mit der SUST im Auswertungsverfahren.
+- g.[^87] die Koordination mit der SUST oder dem DASIB im Auswertungsverfahren.
 
 <sup>5</sup> Berechtigungen nach Absatz 4 Buchstaben b, c und e können nur Angestellten des Erbringers der Flugverkehrsdienste verliehen werden.
 
@@ -618,31 +635,31 @@ Nach Artikel 91 Absatz 1 Buchstabe i LFG wird bestraft, wer:
 - c. unbefugt auf Aufzeichnungen zugreift oder Aufzeichnungen, Informationen oder Randdaten unbefugt verwendet oder weitergibt oder die Pflicht zur vertraulichen Behandlung derselben verletzt;
 - d. die Vorschriften zu den technischen oder den organisatorischen Schutzmassnahmen missachtet.
 
-# 5. Kapitel:[^69] Übergangsbestimmungen
+# 5. Kapitel:[^88] Übergangsbestimmungen
 
 ###### Art. 41
 
-<sup>1</sup> Sämtliche Flugplätze der Kategorie II, auf denen für die An- und Abflugsicherung die Skyguide oder eine unter ihrer Verantwortung operierende Gesellschaft zuständig ist, bilden bis am 31. Dezember 2016 eine gemeinsame Gebührenzone. In Abweichung von Artikel 27 ist innerhalb dieser Gebührenzone die Skyguide für die Finanzierung der An- und Abflugsicherungsdienste verantwortlich. In Abweichung von Artikel 30 werden bis am 31. Dezember 2016 die dieser Gebührenzone zugewiesenen Beträge nach Artikel 29 als Abgeltung der Skyguide ausbezahlt. Das BAZL schließt zu diesem Zweck mit der Skyguide eine Abgeltungsvereinbarung.[^70]
+<sup>1</sup> Sämtliche Flugplätze der Kategorie II, auf denen für die An- und Abflugsicherung die Skyguide oder eine unter ihrer Verantwortung operierende Gesellschaft zuständig ist, bilden bis am 31. Dezember 2016 eine gemeinsame Gebührenzone. In Abweichung von Artikel 27 ist innerhalb dieser Gebührenzone die Skyguide für die Finanzierung der An- und Abflugsicherungsdienste verantwortlich. In Abweichung von Artikel 30 werden bis am 31. Dezember 2016 die dieser Gebührenzone zugewiesenen Beträge nach Artikel 29 als Abgeltung der Skyguide ausbezahlt. Das BAZL schließt zu diesem Zweck mit der Skyguide eine Abgeltungsvereinbarung.[^89]
 
 <sup>2</sup> Bis am 31. Dezember 2015 kann das UVEK auf Antrag der Skyguide in Abweichung von Artikel 11 Quersubventionierungen von der Flugplatzkategorie I zugunsten der gemeinsamen Gebührenzone nach Absatz 1 zulassen. Vor Antragstellung sind die auf den Landesflughäfen betroffenen Nutzer oder deren Interessenvertretungen zu konsultieren.
 
-<sup>3</sup> Die Skyguide kann bis am 31. Dezember 2025 die An- und Abflugsicherungsgebühren auf den Flugplätzen der Kategorie I für Flugzeuge bis zu einem maximalen Abfluggewicht von 30 Tonnen in Abweichung von Anhang V der Durchführungsverordnung (EU) Nr. 391/2013 festlegen.[^71]
+<sup>3</sup> Die Skyguide kann bis am 31. Dezember 2025 die An- und Abflugsicherungsgebühren auf den Flugplätzen der Kategorie I für Flugzeuge bis zu einem maximalen Abfluggewicht von 30 Tonnen in Abweichung von Anhang V der Durchführungsverordnung (EU) Nr. 391/2013 festlegen.[^90]
 
-<sup>4</sup> Das BAZL erstellt die schweizerische Flugsicherungsrechnung (Art. 40) erstmals für das Jahr 2017.[^72]
+<sup>4</sup> Das BAZL erstellt die schweizerische Flugsicherungsrechnung (Art. 40) erstmals für das Jahr 2017.[^91]
 
 ###### Art. 42 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
 
-- a. die Verordnung vom 18. Mai 1988[^73] über den Flugsicherungsdienst;
-- b. die Verordnung vom 10. September 1986[^74] über die Erhebung der Eidgenössischen Flugsicherungsgebühr;
-- c. die Verordnung vom 23. August 1989[^75] über die Errichtung von Flugbeschränkungsgebieten um Militärflugplätze.
+- a. die Verordnung vom 18. Mai 1988[^92] über den Flugsicherungsdienst;
+- b. die Verordnung vom 10. September 1986[^93] über die Erhebung der Eidgenössischen Flugsicherungsgebühr;
+- c. die Verordnung vom 23. August 1989[^94] über die Errichtung von Flugbeschränkungsgebieten um Militärflugplätze.
 
 ###### Art. 43 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-<sup>2</sup> …[^76]
+<sup>2</sup> …[^95]
 
 Anhang 1
 
@@ -660,7 +677,7 @@ Die Flugsicherungsaufgaben der Skyguide umfassen:
     - – die Verwaltung aller Lufträume, Zonen und Gebiete gemäss Artikel 1 Buchstabe b dieser Verordnung
     - – die Verwaltung der ATS-Routen
     - – die Koordination spezieller Luftraumbedürfnisse in den Lufträumen der Klasse C und D
-    - – die Koordination von Flügen, die gemäss der Verordnung des UVEK vom 24. November 1994[^77] über Luftfahrzeuge besonderer Kategorien eine Bewilligung des Flugverkehrsdienstes benötigen
+    - – die Koordination von Flügen, die gemäss der Verordnung des UVEK vom 24. November 1994[^96] über Luftfahrzeuge besonderer Kategorien eine Bewilligung des Flugverkehrsdienstes benötigen
     - – die Koordination zwischen dem Schiessbetrieb der Armee und der Flugsicherung (Koordination Schiessen Flugsicherung, KOSIF);
   - 1.1.3 Bereitstellung der dynamischen Luftraumdaten zuhanden der Integration der unbemannten Luftfahrzeuge in den Luftraum.
 - 1.2 Verkehrsfluss- und Verkehrskapazitäts-Management.
@@ -719,15 +736,15 @@ Die Flugsicherungsaufgaben der Skyguide umfassen:
 - *7.* *Sonderdienste zur Wahrung der Lufthoheit gemäss entsprechendem Auftrag der Luftwaffe oder des BAZL, insbesondere*
 - 7.1
   Verweigerung der Freigabe an ausländische Luftfahrzeuge im Hoheitsgebiet der Schweiz und des Fürstentums Liechtenstein:
-  - – an Staatsluftfahrzeuge ohne gültige Überflug- oder Landebewilligung nach Artikel 4 der Verordnung vom 23. März[^78] über die Wahrung der Lufthoheit (diplomatic clearance),
-  - – an Luftfahrzeuge von Luftfahrtunternehmen, denen der Betrieb gemäss Verordnungen (EU) Nr. 2111/2005[^79] untersagt oder beschränkt wurde;
+  - – an Staatsluftfahrzeuge ohne gültige Überflug- oder Landebewilligung nach Artikel 4 der Verordnung vom 23. März[^97] über die Wahrung der Lufthoheit (diplomatic clearance),
+  - – an Luftfahrzeuge von Luftfahrtunternehmen, denen der Betrieb gemäss Verordnungen (EU) Nr. 2111/2005[^98] untersagt oder beschränkt wurde;
 - 7.2 Koordination mit dem BAZL und der Luftwaffe für den Überflug oder die Landung von Staatsluftfahrzeugen im Hoheitsgebiet der Schweiz und des Fürstentums Liechtenstein;
 - 7.3 Meldungen an das BAZL und die Luftwaffe in Fällen, in denen luftpolizeiliche Massnahmen gemäss Artikel 7 der Verordnung vom 23. März 2005 über die Wahrung der Lufthoheit angezeigt erscheinen;
-- 7.4 Berichterstattung über durchgeführte Staatsflüge und Unregelmässigkeiten an das BAZL und die Luftwaffe.
+- 7.4 Berichterstattung über durchgeführte Staatsflüge und Unregelmässigkeiten an das BAZL, die MAA und die Luftwaffe.
 - *8.* *Flugverfahrensberechnungsdienst, soweit einem anerkannten operationel**len Bedürfnis entsprechend*
 - 8.1 Erarbeitung und Änderung von An-, Ab- und Streckenflugverfahren;
 - 8.2 Prüfung der An-, Ab- und Streckenflugverfahren.
-- *9.* *Dienste zuhanden der Militärluftfahrt nach Artikel 4a Absatz 1 dieser Verordnung gemäss separatem Leistungsauftrag der Luftwaffe.*
+- *9.* *Dienste zuhanden der Militärluftfahrt, welche in einer Leistungsvereinbarung mit der Luftwaffe festgehalten sind*
 
 Anhang 2
 
@@ -768,71 +785,90 @@ Anhang 3
 [^9]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
 [^10]: Gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3503) wurden Abschnitte in Kapitel umbenannt.
 [^11]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869). Berichtigung vom 1. Okt. 2019 (AS 2019 3083).
-[^12]: Diese Dokumente können bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung bezogen und beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern kostenlos eingesehen werden
-[^13]: Verordnung (EU) Nr. 376/2014 des Europäischen Parlaments und des Rates vom 3. April 2014 über die Meldung, Analyse und Weiterverfolgung von Ereignissen in der Zivilluftfahrt, zur Änderung der Verordnung (EU) Nr. 996/2010 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2003/42/EG des Europäischen Parlaments und des Rates und der Verordnungen (EG) Nr. 1321/2007 und (EG) Nr. 1330/2007 der Kommission.
-[^14]: Durchführungsverordnung (EU) 2015/1018 der Kommission vom 29. Juni 2015 zur Festlegung einer Liste zur Einstufung von Ereignissen in der Zivilluftfahrt, die gemäss der Verordnung (EU) Nr. 376/2014 des Europäischen Parlaments und des Rates meldepflichtig sind.
-[^15]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 231).
-[^16]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 231).
-[^17]: Ursprünglich vor Art. 5. Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
-[^18]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
-[^19]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
-[^20]: Diese Dokumente können bei der ICAO bestellt oder abonniert werden.
-[^21]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
-[^22]: Fassung gemäss Ziff. I der V vom 24. Jan. 2001, in Kraft seit 1. Jan. 2001 (AS 2001 514).
-[^23]: Fassung gemäss Ziff. I der V vom 24. Jan. 2001, in Kraft seit 1. Jan. 2001 (AS 2001 514).
-[^24]: Fassung gemäss Ziff. I der V vom 19. Mai 1999, in Kraft seit 1. Juni 1999 (AS 1999 1722).
-[^25]: Fassung gemäss Ziff. I der V vom 24. Jan. 2001, in Kraft seit 1. Jan. 2001 (AS 2001 514).
-[^26]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3503).
-[^27]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 231).
-[^28]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
+[^12]: Fassung gemäss Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^13]: Ausdruck gemäss Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^14]: Fassung gemäss Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^15]: Verordnung (EU) Nr. 376/2014 des Europäischen Parlaments und des Rates vom 3. April 2014 über die Meldung, Analyse und Weiterverfolgung von Ereignissen in der Zivilluftfahrt, zur Änderung der Verordnung (EU) Nr. 996/2010 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2003/42/EG des Europäischen Parlaments und des Rates und der Verordnungen (EG) Nr. 1321/2007 und (EG) Nr. 1330/2007 der Kommission.
+[^16]: Durchführungsverordnung (EU) 2015/1018 der Kommission vom 29. Juni 2015 zur Festlegung einer Liste zur Einstufung von Ereignissen in der Zivilluftfahrt, die gemäss der Verordnung (EU) Nr. 376/2014 des Europäischen Parlaments und des Rates meldepflichtig sind.
+[^17]: Eingefügt durch Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^18]: Eingefügt durch Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^19]: Eingefügt durch Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^20]: Eingefügt durch Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^21]: Eingefügt durch Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^22]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 231).
+[^23]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 231).
+[^24]: Ursprünglich vor Art. 5. Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
+[^25]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
+[^26]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
+[^27]: Diese Dokumente können bei der ICAO bestellt oder abonniert werden.
+[^28]: Fassung gemäss Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
 [^29]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
-[^30]: Diese Dokumente können bei der ICAO bestellt oder abonniert werden.
-[^31]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3503).
-[^32]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^33]: SR 221.302
-[^34]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 231).
+[^30]: Fassung gemäss Ziff. I der V vom 24. Jan. 2001, in Kraft seit 1. Jan. 2001 (AS 2001 514).
+[^31]: Fassung gemäss Ziff. I der V vom 24. Jan. 2001, in Kraft seit 1. Jan. 2001 (AS 2001 514).
+[^32]: Fassung gemäss Ziff. I der V vom 19. Mai 1999, in Kraft seit 1. Juni 1999 (AS 1999 1722).
+[^33]: Fassung gemäss Ziff. I der V vom 24. Jan. 2001, in Kraft seit 1. Jan. 2001 (AS 2001 514).
+[^34]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3503).
 [^35]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 231).
-[^36]: SR 221.302
-[^37]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^38]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
-[^39]: Die Grundsätze können bei Eurocontrol (Rue de la Fusée 96, 1130 Brüssel, Belgien, www.eurocontrol.com) bezogen oder beim BAZL gratis eingesehen werden.
+[^36]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
+[^37]: Eingefügt durch Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
+[^38]: Diese Dokumente können bei der ICAO bestellt oder abonniert werden.
+[^39]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3503).
 [^40]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^41]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^42]: Fassung gemäss Ziff. I der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4169).
-[^43]: Die Berichtigung vom 23. Juni 2015 betrifft nur den italienischen Text (AS 2015 2045).
-[^44]: Das Dokument kann bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7, www.icao.int) bezogen oder beim BAZL gratis eingesehen werden.
+[^41]: SR 221.302
+[^42]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 231).
+[^43]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022, in Kraft seit 1. Mai 2022 (AS 2022 231).
+[^44]: SR 221.302
 [^45]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^46]: Fassung gemäss Ziff. I der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4169).
-[^47]: SR 725.116.22
-[^48]: Fassung gemäss Ziff. I der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4169).
-[^49]: Fassung gemäss Ziff. I der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4169).
-[^50]: SR 221.302
-[^51]: Eingefügt durch Ziff. I der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4169).
-[^52]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^53]: SR 748.126.1
-[^54]: SR 748.126.1
-[^55]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
-[^56]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^57]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^58]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^59]: Das AIC kann bei der Skyguide bezogen werden (www.skyguide.ch oder Postfach 23, 8602 Wangen bei Dübendorf)
+[^46]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
+[^47]: Die Grundsätze können bei Eurocontrol (Rue de la Fusée 96, 1130 Brüssel, Belgien, www.eurocontrol.com) bezogen oder beim BAZL gratis eingesehen werden.
+[^48]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
+[^49]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
+[^50]: Fassung gemäss Ziff. I der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4169).
+[^51]: Die Berichtigung vom 23. Juni 2015 betrifft nur den italienischen Text (AS 2015 2045).
+[^52]: Das Dokument kann bei der Internationalen Zivilluftfahrt-Organisation (Organisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7, www.icao.int) bezogen oder beim BAZL gratis eingesehen werden.
+[^53]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
+[^54]: Fassung gemäss Ziff. I der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4169).
+[^55]: SR 725.116.22
+[^56]: Fassung gemäss Ziff. I der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4169).
+[^57]: Fassung gemäss Ziff. I der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4169).
+[^58]: SR 221.302
+[^59]: Eingefügt durch Ziff. I der V vom 2. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4169).
 [^60]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^61]: SR 942.20
-[^62]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^63]: SR 748.112.11
-[^64]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
-[^65]: Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1919).
-[^66]: SR 742.161
-[^67]: Fassung gemäss Anhang 2 Ziff. II 84 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^68]: Fassung gemäss Anhang 2 Ziff. II 84 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^69]: Usprünglich: 4. Kap. Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3503).
+[^61]: SR 748.126.1
+[^62]: SR 748.126.1
+[^63]: Fassung gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
+[^64]: Eingefügt durch Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
+[^65]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
+[^66]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
+[^67]: Das AIC kann bei der Skyguide bezogen werden (https://www.skyguide.ch/oder Postfach 23, 8602 Wangen bei Dübendorf)
+[^68]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
+[^69]: SR 942.20
 [^70]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^71]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^72]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
-[^73]: [AS 1988 940; 1992 2399]
-[^74]: [AS 1986 1683]
-[^75]: [AS 1989 1761]
-[^76]: Aufgehoben durch Ziff. I der V vom 17. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3869).
-[^77]: SR 748.941
-[^78]: SR 748.111.1
-[^79]: Verordnung des Europäischen Parlaments und des Rates vom 14. Dezember 2005 über die Erstellung einer gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen die in der Gemeinschaft eine Betriebsuntersagung ergangen ist, sowie über die Unterrichtung von Fluggästen über die Identität des ausführenden Luftfahrtunternehmens und zur Aufhebung des Artikels 9 der Richtlinie 2004/36/EG.
+[^71]: SR 748.112.11
+[^72]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 17. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3869).
+[^73]: Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013 (AS 2013 1919).
+[^74]: SR 742.161
+[^75]: SR 748.02
+[^76]: Fassung gemäss Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^77]: Fassung gemäss Anhang 2 Ziff. II 84 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^78]: SR 748.02
+[^79]: Fassung gemäss Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^80]: Eingefügt durch Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^81]: Fassung gemäss Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^82]: Die Berichtigung vom 22. Sept. 2023 betrifft nur den italienischen Text (AS 2023 560).
+[^83]: Fassung gemäss Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^84]: Fassung gemäss Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^85]: Fassung gemäss Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^86]: Fassung gemäss Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^87]: Fassung gemäss Anhang Ziff. 2 der V vom 22. Sept. 2023 über die Militärluftfahrt, in Kraft seit 1. Nov. 2023 (AS 2023 560).
+[^88]: Usprünglich: 4. Kap. Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3503).
+[^89]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
+[^90]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
+[^91]: Fassung gemäss Ziff. I der V vom 13. Jan. 2016, in Kraft seit 1. Febr. 2016 (AS 2016 313).
+[^92]: [AS 1988 940; 1992 2399]
+[^93]: [AS 1986 1683]
+[^94]: [AS 1989 1761]
+[^95]: Aufgehoben durch Ziff. I der V vom 17. Okt. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3869).
+[^96]: SR 748.941
+[^97]: SR 748.111.1
+[^98]: Verordnung des Europäischen Parlaments und des Rates vom 14. Dezember 2005 über die Erstellung einer gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen die in der Gemeinschaft eine Betriebsuntersagung ergangen ist, sowie über die Unterrichtung von Fluggästen über die Identität des ausführenden Luftfahrtunternehmens und zur Aufhebung des Artikels 9 der Richtlinie 2004/36/EG.
