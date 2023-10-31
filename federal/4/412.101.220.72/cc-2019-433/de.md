@@ -4,8 +4,8 @@ sr: "412.101.220.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/433"
 title: "Verordnung des SBFI vom 1. Juli 2019 über die berufliche Grundbildung Spenglerin/Spengler mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2019-433-20200101-de-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/433/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2019-433-20231101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Spenglerin/Spengler <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 1. Juli 2019 (Stand am 1. Januar 2020)
+vom 1. Juli 2019 (Stand am 1. November 2023)
 
 | 45405 | Spenglerin EFZ / Spengler EFZ Ferblantière CFC / <br>Ferblantier CFC Lattoniera AFC / Lattoniere AFC |
 |---|---|
@@ -149,13 +149,13 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 | 1 | 2 | Arbeitsplatz einrichten und sichern | 1 Tag |
 | 1 | 3 | Blechprofile herstellen Blechprofile zu Bauteilen zusammenbauen Blechprofile montieren | 8 Tage |
 | 2 | 4 | Unterkonstruktionen kontrollieren Blechprofile herstellen Dachdeckungen und Fassadenbekleidungen herstellen Deckungssysteme montieren | 4 Tage |
-| 2 | 5 | Unterkonstruktionen kontrollieren Abfälle trennen und entsorgen Material rückbauen Sperrschichten einbauen Abdichtungssysteme einbauen Dämmsysteme montieren Fertigbauteile montieren | 8 Tage |
+| 2 | 5 | Unterkonstruktionen kontrollieren Abfälle trennen und entsorgen Material rückbauen Sperrschichten einbauen Abdichtungssysteme einbauen Dämmsysteme einbauen Fertigbauteile montieren Nutz- und Schutzschichten einbauen | 8 Tage |
 | 3 | 6 | Bekleidungsmuster für Fassaden entwickeln Unterkonstruktionen kontrollieren Unterkonstruktionen herstellen Blechprofile herstellen Dachdeckungen und Fassadenbekleidungen herstellen Unterkonstruktionen montieren Fassadenbekleidungen montieren | 8 Tage |
-| 3 | 7 | Nutz- und Schutzschichten einbauen | 4 Tage |
+| 3 | 7 | Blechprofile herstellen Blechprofile zu Bauteilen zusammenbauen Blechprofile montieren | 4 Tage |
 | 3 | 8 | Blechprofile montieren Solaranlagen montieren der Kundin oder dem Kunden das Werk übergeben | 4 Tage |
 | 4 | 9 | Bauteile und Material an den Montageort transportieren | 4 Tage |
 | 4 | 10 | der Kundin / dem Kunden das Werk übergeben Ausmass aufnehmen Rapporte erstellen | 2 Tage |
-| Total |  |  | 51 Tage |
+| Total |  |  | 51 Tage [^5] |
 
 <sup>3</sup> Im letzten Semester der beruflichen Grundbildung dürfen keine überbetrieblichen Kurse stattfinden.
 
@@ -163,7 +163,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^6] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -267,7 +267,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Durchführen von Abschlussarbeiten | 10 % |
 | 4 | Fachgespräch | 15 % |
 
-- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -374,7 +374,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 12. Dezember 2007[^7] über die berufliche Grundbildung Spenglerin/Spengler mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 12. Dezember 2007[^8] über die berufliche Grundbildung Spenglerin/Spengler mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -392,6 +392,7 @@ Diese Verordnung tritt am 1. Januar 2020 in Kraft.
 [^2]: SR 412.101
 [^3]: SR 822.115
 [^4]: SR 412.101.241
-[^5]: Der Bildungsplan vom 1. Juli 2019 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
-[^6]: SR 412.101.241
-[^7]: [AS 2008 107, 2014 3625, 2017 7331 Ziff. I 48, II 48 und IV]
+[^5]: Bereinigt gemäss Ziff. I der V des SBFI vom 22. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 573).
+[^6]: Der Bildungsplan vom 1. Juli 2019 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
+[^7]: SR 412.101.241
+[^8]: [AS 2008 107, 2014 3625, 2017 7331 Ziff. I 48, II 48 und IV]
