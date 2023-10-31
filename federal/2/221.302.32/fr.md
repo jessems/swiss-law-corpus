@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/739"
 title: "Ordonnance de l'Autorité fédérale de surveillance en matière de révision du 14 novembre 2008 sur l'accès électronique aux données non accessibles au public (Ordonnance sur les données ASR, OD-ASR)"
 short: "OD-ASR"
 lang: "fr"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/739/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2008-739-20230123-fr-xml-4.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/739/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-739-20231101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>de l’Autorité fédérale de surveillance en matière de révisi
 
 (Ordonnance sur les données ASR, OD-ASR)
 
-du 14 novembre 2008 (État le 23 janvier 2023)
+du 14 novembre 2008 (État le 1<sup>er</sup> novembre 2023)
 
 L’autorité fédérale de surveillance en matière de révision,
 
@@ -32,19 +32,19 @@ La présente ordonnance règle l’accès électronique aux données non accessi
 
 ###### Art. 2 Données non accessibles au public
 
-<sup>1</sup> Par données non accessibles au public on entend les données ne figurant pas au registre des réviseurs (art. 19 ss OSRev) et provenant des demandes d’agrément, des documents joints aux demandes d’agrément, des décisions d'agrément et de toute autre source dont les informations sont nécessaires à l’application de la LSR[^4].
+<sup>1</sup> Par données non accessibles au public on entend les données ne figurant pas au registre des réviseurs (art. 19 ss OSRev) et provenant des demandes d’agrément, des documents joints aux demandes d’agrément, des décisions d’agrément et de toute autre source dont les informations sont nécessaires à l’application de la LSR[^4].
 
 <sup>2</sup> Les données non accessibles au public ainsi que le niveau d’accès sont énumérés dans l’annexe.
 
 # Section 2 Conditions de l’accès électronique aux données non accessibles au public
 
-###### Art. 3 Droit applicable
+###### Art. 3[^5] Droit applicable
 
-L’accès électronique aux données non accessibles au public est régi par la législation applicable en matière d’assistance administrative au sens de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^5], de la LSR[^6] et de la législation d’application correspondante.
+L’accès électronique aux données non accessibles au public est régi par la législation applicable en matière d’assistance administrative au sens de la loi fédérale du 25 septembre 2020 sur la protection des données[^6], de la LSR[^7] et de la législation d’application correspondante.
 
 ###### Art. 4 Demande d’accès électronique
 
-<sup>1</sup> Les autres autorités de surveillance suisses peuvent présenter à l’autorité de surveillance une demande afin de disposer d’un accès électronique aux données non accessibles au public.[^7]
+<sup>1</sup> Les autres autorités de surveillance suisses peuvent présenter à l’autorité de surveillance une demande afin de disposer d’un accès électronique aux données non accessibles au public.[^8]
 
 <sup>2</sup>
 
@@ -55,11 +55,11 @@ La demande contient les informations suivantes:
 - c. les personnes physiques et les entreprises de révision concernées; et
 - d. les noms, prénoms et coordonnées des personnes devant bénéficier d’un droit d’accès.
 
-<sup>3</sup> Les autres autorités de surveillance suisses doivent au surplus respecter les modalités techniques fixées par l’autorité de surveillance et prendre à leur charge les coûts relatifs à l’installation de l’accès électronique.[^8]
+<sup>3</sup> Les autres autorités de surveillance suisses doivent au surplus respecter les modalités techniques fixées par l’autorité de surveillance et prendre à leur charge les coûts relatifs à l’installation de l’accès électronique.[^9]
 
 ###### Art. 5 Personnes bénéficiant d’un droit d’accès
 
-<sup>1</sup> Les autres autorités de surveillance suisses nomment deux personnes qui doivent bénéficier de l’accès électronique aux données non accessibles au public.[^9]
+<sup>1</sup> Les autres autorités de surveillance suisses nomment deux personnes qui doivent bénéficier de l’accès électronique aux données non accessibles au public.[^10]
 
 <sup>2</sup> Ces deux personnes ne doivent pas conférer leur droit d’accès à un tiers.
 
@@ -116,10 +116,10 @@ Niveau d’accès:
 | Actes de défaut de biens existants |  | A |
 | 1.2. Données correspondant aux documents suivants produits par les personnes physiques |  |  |
 | Passeport ou carte d’identité valable |  | A |
-| Diplôme ou attestation équivalente confirmant l’accomplissement d’une formation au sens de l’art. 4, al. 2, LSR[^10] |  | A |
+| Diplôme ou attestation équivalente confirmant l’accomplissement d’une formation au sens de l’art. 4, al. 2, LSR[^11] |  | A |
 | Le cas échéant, attestations écrites de l’employeur concernant la pratique professionnelle acquise sous supervision |  | A |
 | Le cas échéant, preuve que la personne possède les connaissances requises du droit suisse par une attestation indiquant qu’une formation reconnue a été suivie avec succès |  | A |
-| Extrait actuel du casier judiciaire informatique VOSTRA selon la loi du 17 juin 2016 sur le casier judiciaire[^11] (ne datant pas de plus de trois mois au moment du dépôt de la demande) et, le cas échéant, jugements qui en découlent; pour les personnes domiciliées à l’étranger depuis plus de deux ans, justificatif officiel ou une preuve équivalente de leur État de domicile |  | A |
+| Extrait actuel du casier judiciaire informatique VOSTRA selon la loi du 17 juin 2016 sur le casier judiciaire[^12] (ne datant pas de plus de trois mois au moment du dépôt de la demande) et, le cas échéant, jugements qui en découlent; pour les personnes domiciliées à l’étranger depuis plus de deux ans, justificatif officiel ou une preuve équivalente de leur État de domicile |  | A |
 | Procédures en responsabilité de droit civil ou administratif, procédures conduites par une autorité de surveillance instaurée par des lois spéciales, par une autorité de sanction boursière ou par un organe disciplinaire d’un ordre professionnel, en rapport avec des prestations de révision prescrites par la loi et clôturées au cours des dix années précédant la demande d’agrément |  | A |
 | Extrait actuel du registre des poursuites et faillites (ne datant pas plus de trois mois au moment de l’introduction de la demande); pour les personnes domiciliées à l’étranger, un justificatif officiel ou une preuve équivalente de leur État de domicile (en cas de changement de domicile, l’autorité fédérale de surveillance en matière de révision se réserve le droit d’exiger des justificatifs officiels ou des preuves équivalentes des domiciles précédents) |  | A |
 | Éventuels documents prouvant l’expérience pratique non supervisée |  | A |
@@ -141,7 +141,7 @@ Niveau d’accès:
 | Liste des procédures judiciaires ou de droit pénal administratif pendantes à l’encontre de l’entreprise de révision ou de ses collaborateurs en rapport avec des prestations en matière de révision |  | A |
 | Le cas échéant, liste des sociétés ouvertes au public dont les comptes annuels ou les comptes de groupe sont révisés, avec indication des informations suivantes: |  | A |
 | – raison de commerce ou nom, siège et numéro d’inscription au registre du commerce de la société ouverte au public |  |  |
-| – genre de société ouverte au public (art. 727, al. 1, ch. 1, CO[^12]) |  |  |
+| – genre de société ouverte au public (art. 727, al. 1, ch. 1, CO[^13]) |  |  |
 | – le cas échéant, nom et siège de la bourse auprès de laquelle les titres de participation ou les emprunts de la société ouverte au public sont cotés |  |  |
 | – standards de comptabilité selon lesquels la société ouverte au public établit ses comptes annuels et éventuellement ses comptes consolidés |  |  |
 | – nom, prénom et numéro de registre du réviseur qui dirige la révision |  |  |
@@ -156,7 +156,7 @@ Niveau d’accès:
 | Extrait récent du registre des poursuites et faillites (tous les justificatifs doivent dater de moins de trois mois au moment du dépôt de la demande d’agrément) |  | A |
 | 2.4. Données correspondant aux documents suivants produits, au moins sous forme de copie, par les entreprises de révision pour l’agrément en qualité d’entreprise de révision soumise à la surveillance de l’État |  |  |
 | Statuts actuels ou contrat actuel de société et règlements d’organisation et d’entreprise ou autres documents équivalents |  | A |
-| Description écrite et représentation graphique des rapports de propriété, y compris les accords entre les propriétaires et les autres possibilités soit de prise de contrôle, soit d'une autre prise d’influence déterminante |  | A |
+| Description écrite et représentation graphique des rapports de propriété, y compris les accords entre les propriétaires et les autres possibilités soit de prise de contrôle, soit d’une autre prise d’influence déterminante |  | A |
 | Liste des membres de l’organe supérieur de direction ou d’administration et de l’organe de direction, avec indication des nom, prénom, domicile, lieu d’origine, date de naissance, le cas échéant, du numéro de registre et de la profession; un extrait actuel du casier judiciaire informatique VOSTRA selon la loi du 17 juin 2016 sur le casier judiciaire et un extrait du registre des poursuites et faillites (ces extraits ne doivent pas dater de plus de trois mois au moment du dépôt de la demande) y seront joints pour les membres qui ne disposent pas d’un agrément en qualité de réviseur ou d’expert-réviseur |  | A |
 | Description écrite et représentation graphique de la structure externe de l’entreprise (structure du groupe et structure de participation), y compris les filiales suisses et étrangères, les succursales et toutes les participations directes et les participations importantes indirectes, et indication des activités et des comptes annuels |  | A |
 | Description écrite et représentation graphique (organigramme) de la structure interne de l’entreprise et de sa direction, avec indication des noms des personnes responsables de chaque secteur |  | A |
@@ -173,11 +173,12 @@ Niveau d’accès:
 [^2]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
 [^3]: RS 221.302
 [^4]: RS 221.302
-[^5]: RS 235.1
-[^6]: RS 221.302
-[^7]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+[^5]: Nouvelle teneur selon le ch. I de l’O de l’ASR du 25 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 568).
+[^6]: RS 235.1
+[^7]: RS 221.302
 [^8]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
 [^9]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-[^10]: RS 221.302
-[^11]: RS 330
-[^12]: RS 220
+[^10]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+[^11]: RS 221.302
+[^12]: RS 330
+[^13]: RS 220
