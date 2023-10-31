@@ -5,12 +5,10 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/739"
 title: "Ordinanza dell'Autorità federale di sorveglianza dei revisori del 14 novembre 2008 concernente l'accesso ai dati non accessibili al pubblico (Ordinanza sui dati ASR, OD-ASR)"
 short: "OD-ASR"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/739/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2008-739-20230123-it-xml-4.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/739/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2008-739-20231101-it-xml-2.xml"
 format: "akn"
 ---
-
-221.302.32
 
 221.302.32
 
@@ -18,7 +16,7 @@ Ordinanza<br>dell’Autorità federale di sorveglianza dei revisori<br>concernen
 
 (Ordinanza sui dati ASR, OD-ASR)
 
-del 14 novembre 2008 (Stato 23 gennaio 2023)
+del 14 novembre 2008 (Stato 1° novembre 2023)
 
 L’Autorità federale di sorveglianza dei revisori,
 
@@ -40,13 +38,13 @@ La presente ordinanza disciplina l’accesso elettronico a dati non accessibili 
 
 # Sezione 2: Condizioni per l’accesso elettronico ai dati non accessibili al pubblico
 
-###### Art. 3 Diritto applicabile
+###### Art. 3[^5] Diritto applicabile
 
-L’accesso elettronico ai dati non accessibili al pubblico è retto dalle disposizioni applicabili in materia di assistenza amministrativa e giudiziaria della legge federale del 19 giugno 1992[^5] sulla protezione dei dati, dalla LSR[^6] e dalla relativa legislazione d’esecuzione.
+L’accesso elettronico ai dati non accessibili al pubblico è retto dalle disposizioni applicabili in materia di assistenza amministrativa e giudiziaria della legge federale del 25 settembre 2020[^6] sulla protezione dei dati, dalla LSR[^7] e dalla relativa legislazione d’esecuzione.
 
 ###### Art. 4 Domanda d’accesso elettronico
 
-<sup>1</sup> Le altre autorità di sorveglianza svizzere possono presentare all’autorità di sorveglianza una domanda di accesso elettronico a dati non accessibili al pubblico.[^7]
+<sup>1</sup> Le altre autorità di sorveglianza svizzere possono presentare all’autorità di sorveglianza una domanda di accesso elettronico a dati non accessibili al pubblico.[^8]
 
 <sup>2</sup>
 
@@ -57,11 +55,11 @@ Nella domanda figurano le indicazioni seguenti:
 - c. le persone fisiche e le imprese di revisione interessate;
 - d. cognome, nome e indirizzo delle persone autorizzate all’accesso.
 
-<sup>3</sup> Le altre autorità di sorveglianza svizzere devono inoltre soddisfare i requisiti tecnici stabiliti dall’autorità di sorveglianza e sostenere i costi per la predisposizione dell’accesso elettronico.[^8]
+<sup>3</sup> Le altre autorità di sorveglianza svizzere devono inoltre soddisfare i requisiti tecnici stabiliti dall’autorità di sorveglianza e sostenere i costi per la predisposizione dell’accesso elettronico.[^9]
 
 ###### Art. 5 Persone autorizzate all’accesso
 
-<sup>1</sup> Le altre autorità di sorveglianza svizzere designano due persone alle quali intendono garantire l’accesso elettronico a dati non accessibili al pubblico.[^9]
+<sup>1</sup> Le altre autorità di sorveglianza svizzere designano due persone alle quali intendono garantire l’accesso elettronico a dati non accessibili al pubblico.[^10]
 
 <sup>2</sup> Le suddette persone non possono trasferire a terzi la propria autorizzazione all’accesso.
 
@@ -118,10 +116,10 @@ Portata dell’accesso:
 | Atti di carenza beni esistenti |  | A |
 | 1.2. Dati contenuti nei documenti allegati alla domanda |  |  |
 | Passaporto o carta d’identità validi |  | A |
-| Diploma o attestato equivalente della conclusione di un ciclo di formazione secondo l’art. 4 cpv. 2 LSR[^10] |  | A |
+| Diploma o attestato equivalente della conclusione di un ciclo di formazione secondo l’art. 4 cpv. 2 LSR[^11] |  | A |
 | Eventualmente, la conferma scritta del datore di lavoro concernente l’esperienza professionale sotto sorveglianza |  | A |
 | Eventuale prova delle conoscenze necessarie del diritto svizzero con l’attestato che certifichi il superamento di un esame al termine di un ciclo di formazione riconosciuto |  | A |
-| Estratto attuale del casellario giudiziale informatizzato VOSTRA conformemente alla legge del 17 giugno 2016[^11] sul casellario giudiziale (rilasciato non più di tre mesi prima della data di presentazione della domanda) ed eventualmente le sentenze cui si fa riferimento; le persone domiciliate da più di due anni all’estero devono presentare un estratto o attestato corrispondente dello Stato di domicilio |  | A |
+| Estratto attuale del casellario giudiziale informatizzato VOSTRA conformemente alla legge del 17 giugno 2016[^12] sul casellario giudiziale (rilasciato non più di tre mesi prima della data di presentazione della domanda) ed eventualmente le sentenze cui si fa riferimento; le persone domiciliate da più di due anni all’estero devono presentare un estratto o attestato corrispondente dello Stato di domicilio |  | A |
 | Procedimenti di responsabilità civile o amministrativa nonché procedimenti davanti ad autorità di sorveglianza istituite da una legge speciale, ad organi sanzionatori ai sensi del diritto sulle borse o a organi professionali di categoria, passati in giudicato nei dieci anni precedenti l’inoltro della domanda e relativi a servizi di revisione prescritti dalla legge |  | A |
 | Estratto attuale del registro esecuzioni e fallimenti (aggiornato ad almeno 3 mesi prima della data di presentazione della domanda); le persone domiciliate all’estero devono presentare un estratto o attestato corrispondente dello Stato di domicilio. (In caso di cambiamenti di domicilio, l’autorità di sorveglianza si riserva il diritto di chiedere estratti o attestati precedenti.) |  | A |
 | Eventuale documentazione che attesti l’acquisizione di esperienza professionale senza sorveglianza |  | A |
@@ -143,7 +141,7 @@ Portata dell’accesso:
 | Lista dei procedimenti giudiziari o procedimenti penali amministrativi pendenti in materia di servizi di revisione, nei confronti dell’impresa di revisione o dei suoi collaboratori |  | A |
 | Eventuale elenco delle società con azioni quotate in borsa i cui conti annuali o di gruppo vengono sottoposti a verifica, con menzione delle informazioni seguenti: |  | A |
 | – ditta o nome, sede e numero del registro di commercio della società con azioni quotate in borsa |  |  |
-| – tipo di società con azioni quotate in borsa (art. 727 cpv. 1 n. 1 CO[^12]) |  |  |
+| – tipo di società con azioni quotate in borsa (art. 727 cpv. 1 n. 1 CO[^13]) |  |  |
 | – se del caso, nome e sede della borsa presso la quale sono quotati i titoli di partecipazione o le obbligazioni della società con azioni quotate in borsa |  |  |
 | – le norme relative al rendiconto in base alle quali la società con azioni quotate in borsa allestisce il proprio conto annuale ed eventualmente il conto di gruppo |  |  |
 | – cognome, nome e numero di registro del capo revisore |  |  |
@@ -172,14 +170,15 @@ Portata dell’accesso:
 | Tutti gli altri dati raccolti dall’autorità di sorveglianza nell’ambito dell’applicazione della LSR |  | A |
 
 [^1]: RS 221.302.3
-[^2]: Nuovo testo giusta il n. 2 dell’all. all’O del 18 nov. 2015 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5165).
+[^2]: Nuovo testo giusta l’all. n. 2 dell’O del 18 nov. 2015 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5165).
 [^3]: RS 221.302
 [^4]: RS 221.302
-[^5]: RS 235.1
-[^6]: RS 221.302
-[^7]: Nuovo testo giusta il n. 2 dell’all. all’O del 18 nov. 2015 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5165).
-[^8]: Nuovo testo giusta il n. 2 dell’all. all’O del 18 nov. 2015 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5165).
-[^9]: Nuovo testo giusta il n. 2 dell’all. all’O del 18 nov. 2015 sulla vigilanza sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5165).
-[^10]: RS 221.302
-[^11]: RS 330; RU 2022 600
-[^12]: RS 220
+[^5]: Nuovo testo giusta il n. I dell’O dell’ASR del 25 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 568).
+[^6]: RS 235.1
+[^7]: RS 221.302
+[^8]: Nuovo testo giusta l’all. n. 2 dell’O del 18 nov. 2015 sulla vigilanza sull’assicurazione sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5165).
+[^9]: Nuovo testo giusta l’all. n. 2 dell’O del 18 nov. 2015 sulla vigilanza sull’assicurazione sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5165).
+[^10]: Nuovo testo giusta l’all. n. 2 dell’O del 18 nov. 2015 sulla vigilanza sull’assicurazione sull’assicurazione malattie, in vigore dal 1° gen. 2016 (RU 2015 5165).
+[^11]: RS 221.302
+[^12]: RS 330
+[^13]: RS 220
