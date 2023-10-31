@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.000"
 title: "Gesetz über den Natur- und Heimatschutz im Kanton Graubünden"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/46144/rm"
+version: "2023-11-01"
+source: "https://www.lexfind.ch/tolv/242203/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8630"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Lescha davart la protecziun da la natira e da la patria en il
 chantun Grischun (lescha chantunala davart la protecziun
 da la natira e da la patria, LNPGR)
-dals 19-10-2010 (versiun dals 01-01-2013)
+dals 19-10-2010 (versiun dals 01-11-2023)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 al. 1 e sin l'art. 81 al. 3 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 11 da matg 2010 3),
+suenter avair gì invista da la missiva da la regenza dals 11 da matg 20103),
 concluda:
 
 1. Disposiziuns generalas
@@ -40,7 +40,7 @@ promover mesiras a favur da la natira e da la cuntrada, da la tgira da
 monuments e da l'archeologia.
 2
 Questa lescha cumplettescha la legislaziun federala davart la protecziun da la natira
-e da la patria (legislaziun federala) 4) e regla l'execuziun da quella.
+e da la patria (legislaziun federala)4) e regla l'execuziun da quella.
 
 1)
 2)
@@ -60,7 +60,7 @@ CS 451
 Art. 2
 Cumpetenza
 1
-Il chantun exequescha la legislaziun federala 2) sco er la legislaziun chantunala
+Il chantun exequescha la legislaziun federala5) sco er la legislaziun chantunala
 davart la protecziun da la natira e da la patria, uschenavant ch'il dretg chantunal na
 declera betg las vischnancas sco cumpetentas per l'execuziun.
 2
@@ -104,12 +104,16 @@ inventaris vegnan actualisads ed adattads periodicamain a las relaziuns midadas.
 L'inscripziun d'in object en in inventari chantunal sa basa sin criteris sco raritad,
 diversitad, periclitaziun, particularitad, valurs esteticas, posiziun, grondezza,
 funcziun ecologica ed impurtanza scientifica.
+2bis
+Ultra dals criteris numnads en l'artitgel 4 alinea 2 sto in object avair ina valur
+ordvart auta areguard la scienza, areguard la cultura u areguard l'istorgia locala per
+pudair vegnir inscrit en l'Inventari chantunal dals edifizis (dus dals trais criteris ston
+esser ademplids en moda cumulativa). *
 3
 Ils inventaris cuntegnan ina descripziun dals objects, da las finamiras da
 protecziun, dals criteris ch'èn decisivs per lur classificaziun sco er da lur status da
 protecziun.
-
-2)
+5)
 
 2
 
@@ -269,15 +273,15 @@ Art. 15
 Objects da proteger
 1
 Objects che suttastattan a la protecziun dals biotops (objects da proteger) èn ils
-spazis da viver ch'èn degns da vegnir protegids en il senn da la legislaziun federala 1).
+spazis da viver ch'èn degns da vegnir protegids en il senn da la legislaziun federala6).
 Art. 16
 Inventari chantunal
 1
-Il chantun fa e maina – applitgond la legislaziun federala 2) – in inventari dals
+Il chantun fa e maina – applitgond la legislaziun federala 7) – in inventari dals
 biotops ch'èn degns da vegnir protegids e che han ina impurtanza regiunala e locala.
 
-1)
-2)
+6)
+7)
 
 CS 451
 CS 451
@@ -415,7 +419,7 @@ lieus preistorics ed istorics sco er territoris d'impurtanza archeologica.
 
 3.2. TGIRA DA MONUMENTS
 Art. 25
-Inventari chantunal
+Inventari chantunal dals edifizis *
 1
 Il chantun fa e maina in inventari dals edifizis e dals stabiliments degns da vegnir
 protegids.
@@ -475,7 +479,7 @@ d)
 d'observar la finamira da protecziun.
 3
 La procedura sa drizza tenor las disposiziuns da la lescha chantunala davart la
-planisaziun dal territori1) concernent las dumondas per permissiuns supplementaras
+planisaziun dal territori8) concernent las dumondas per permissiuns supplementaras
 che basegnan ina coordinaziun.
 
 3.3. BAINS CULTURALS MOVIBELS
@@ -500,7 +504,7 @@ sche l'object vegn exportà dal territori dal chantun.
 L'alienaziun e l'export dals objects ston vegnir annunziads a temp al departament
 cumpetent.
 
-1)
+8)
 
 DG 801.100
 
@@ -734,7 +738,7 @@ prestar ina cumpensaziun adequata, sch'il restabiliment n'è betg pussaivel.
 
 Sch'igl è avant maun a medem temp ina cuntravenziun cunter disposiziuns da la
 legislaziun davart la planisaziun dal territori, vegn applitgada la procedura tenor
-l'artitgel 94 da la lescha davart la planisaziun dal territori per il chantun Grischun 1).
+l'artitgel 94 da la lescha davart la planisaziun dal territori per il chantun Grischun9).
 
 7. Disposiziuns finalas
 Art. 48
@@ -743,13 +747,13 @@ Aboliziun dal dretg vertent
 Cun l'entrada en vigur da questa lescha vegnan abolidas:
 a)
 la lescha per promover la protecziun da la natira e da la patria en il chantun
-Grischun dals 24 d'october 19652);
+Grischun dals 24 d'october 196510);
 b)
 la lescha davart la protecziun da las plantas e dals bulieus dals 8 da zercladur
-19753).
+197511).
 Art. 49
 
-Midada dal dretg vertent4)
+Midada dal dretg vertent12)
 
 Art. 50 *
 Aboliziun dal fond per la protecziun da la natira e da la patria
@@ -759,27 +763,26 @@ ch'èn avant maun vegnan attribuids a la finanziaziun speziala "lottaria naziuna
 Art. 51
 Referendum ed entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 5).
+Questa lescha è suttamessa al referendum facultativ13).
 2
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 6).
+La regenza fixescha il termin da l'entrada en vigur da questa lescha14).
 
-1)
-2)
-3)
-4)
-5)
-
-6)
-
-14
+9)
 
 DG 801.100
 CUL 1966, 92
+11)
 CUL 1975, 813
+12)
 Las midadas dal dretg vertent na vegnan betg inditgadas.
+13)
 Il termin da referendum è scadì ils 26 da schaner 2011. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
+14)
 mess en vigur cun CR dals 18 d'avrigl 2011 per il 1. da matg 2011
+10)
+
+14
 
 496.000
 
@@ -789,27 +792,36 @@ Conclus
 25-09-2012
 25-09-2012
 06-11-2012
+17-10-2022
+17-10-2022
 
 Entrada en vigur
 01-05-2011
 01-12-2012
 01-12-2012
 01-01-2013
+01-11-2023
+01-11-2023
 
 Element
 relasch
 Art. 41 al. 3
 Art. 50
 Art. 17a
+Art. 4 al. 2bis
+Art. 25
 
 Modificaziun
 emprima versiun
 midada
 revisiun totala
 integraziun
+integraziun
+midada dal titel
 
 Publicaziun en la CUL
--
+2023-032
+2023-032
 
 15
 
@@ -818,7 +830,9 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 4 al. 2bis
 Art. 17a
+Art. 25
 Art. 41 al. 3
 Art. 50
 
@@ -826,21 +840,29 @@ Art. 50
 
 Conclus
 19-10-2010
+17-10-2022
 06-11-2012
+17-10-2022
 25-09-2012
 25-09-2012
 
 Entrada en vigur
 01-05-2011
+01-11-2023
 01-01-2013
+01-11-2023
 01-12-2012
 01-12-2012
 
 Modificaziun
 emprima versiun
 integraziun
+integraziun
+midada dal titel
 midada
 revisiun totala
 
 Publicaziun en la CUL
+2023-032
+2023-032
 -

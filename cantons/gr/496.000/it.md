@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.000"
 title: "Gesetz über den Natur- und Heimatschutz im Kanton Graubünden"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/46144/it"
+version: "2023-11-01"
+source: "https://www.lexfind.ch/tolv/242203/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8630"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ format: "pdf"
 Legge sulla protezione della natura e del paesaggio del
 Cantone dei Grigioni (Legge cantonale sulla protezione
 della natura e del paesaggio, LCNP)
-del 19 ottobre 2010 (stato 1 gennaio 2013)
+del 19 ottobre 2010 (stato 1 novembre 2023)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 31 cpv. 1 e 81 cpv. 3 della Costituzione cantonale2),
 visto il messaggio del Governo dell'11 maggio 20103),
 decide:
@@ -32,13 +32,13 @@ b)
 alla conservazione della biodiversità;
 c)
 alla conservazione e alla cura del patrimonio storico, in particolare dell'aspetto
-degli abitati, dei gruppi di edifici e degli edifici singoli di pregio, del loro arre do e dei loro dintorni, nonché dei luoghi di ritrovamenti e dei reperti archeologici;
+degli abitati, dei gruppi di edifici e degli edifici singoli di pregio, del loro arredo e dei loro dintorni, nonché dei luoghi di ritrovamenti e dei reperti archeologici;
 d)
 alla promozione di provvedimenti a favore della natura e del paesaggio, della
 conservazione dei monumenti storici e dell'archeologia.
 2
 La presente legge completa la legislazione federale sulla protezione della natura e
-del paesaggio (legislazione federale) 4) e ne disciplina l'esecuzione.
+del paesaggio (legislazione federale)4) e ne disciplina l'esecuzione.
 
 1)
 2)
@@ -58,14 +58,14 @@ RS 451
 Art. 2
 Competenza
 1
-Il Cantone esegue la legislazione federale 2) e la legge cantonale sulla protezione
+Il Cantone esegue la legislazione federale5) e la legge cantonale sulla protezione
 della natura e del paesaggio, nella misura in cui il diritto cantonale non ne attribuisca
 la competenza ai comuni.
 2
 Il Governo designa il Dipartimento competente, nonché i servizi specializzati per la
 natura e il paesaggio, per la conservazione dei monumenti storici e per l'archeologia.
 3
-I servizi specializzati sono le autorità esecutive competenti, per quanto né la legi slazione federale, né il diritto cantonale dichiarino competente un altro organo.
+I servizi specializzati sono le autorità esecutive competenti, per quanto né la legislazione federale, né il diritto cantonale dichiarino competente un altro organo.
 Art. 3
 Adempimento di compiti pubblici
 1
@@ -97,10 +97,14 @@ cantonali degli oggetti degni di protezione (oggetti da proteggere). Gli inventa
 L'inserimento di un oggetto in un inventario cantonale si basa su criteri come rarità,
 diversità, esposizione a pericoli, singolarità, valori estetici, ubicazione, dimensioni,
 funzione ecologica e importanza scientifica.
+2bis
+Oltre ai criteri menzionati nell'articolo 4 capoverso 2, l'inserimento di un oggetto
+nell'inventario cantonale delle costruzioni richiede un valore estremamente elevato
+dal punto di vista scientifico, culturale o della storia locale (devono essere soddisfatti
+cumulativamente due criteri su tre). *
 3
 Gli inventari comprendono una descrizione degli oggetti, degli obiettivi di protezione, dei criteri determinanti per la loro classificazione, nonché il loro stato di pro tezione.
-
-2)
+5)
 
 2
 
@@ -110,7 +114,7 @@ RS 451
 Art. 5
 2. Esposizione pubblica
 1
-Il Cantone espone pubblicamente per 30 giorni i nuovi inventari e gli aggiornamen ti nei comuni interessati e presso il Cantone e annuncia l'esposizione pubblica
+Il Cantone espone pubblicamente per 30 giorni i nuovi inventari e gli aggiornamenti nei comuni interessati e presso il Cantone e annuncia l'esposizione pubblica
 nell'organo di pubblicazione ufficiale del comune e nel Foglio ufficiale cantonale. I
 proprietari fondiari interessati vengono informati.
 2
@@ -167,7 +171,7 @@ Cantone;
 496.000
 f)
 
-riguardo alla decisione sui sussidi da concedere a grandi progetti in applica zione della presente legge.
+riguardo alla decisione sui sussidi da concedere a grandi progetti in applicazione della presente legge.
 
 Art. 9
 Collaborazione e informazione
@@ -194,7 +198,7 @@ Inventario cantonale
 Il Cantone allestisce e gestisce un inventario degli oggetti degni di protezione di
 importanza regionale.
 2
-Esso considera gli inventari e i piani settoriali della Confederazione, i piani diretto ri e i piani delle utilizzazioni del Cantone e dei comuni, gli inventari dei comuni,
+Esso considera gli inventari e i piani settoriali della Confederazione, i piani direttori e i piani delle utilizzazioni del Cantone e dei comuni, gli inventari dei comuni,
 nonché ulteriori basi.
 Art. 12
 Provvedimenti di protezione particolari
@@ -207,9 +211,7 @@ Art. 13
 Prestazione di compensazione
 1. Compensazione in natura
 1
-Se tenuto conto di tutti gli interessi non è possibile evitare pregiudizi a un paesaggio protetto dovuti a interventi tecnici, va prestata una compensazione in natura.
-Sono esonerati dall'obbligo di compensazione le costruzioni e gli impianti volti alla
-limitazione dei pericoli, nonché le infrastrutture necessarie alla cura della zona.
+Se tenuto conto di tutti gli interessi non è possibile evitare pregiudizi a un paesaggio protetto dovuti a interventi tecnici, va prestata una compensazione in natura. Sono esonerati dall'obbligo di compensazione le costruzioni e gli impianti volti alla limitazione dei pericoli, nonché le infrastrutture necessarie alla cura della zona.
 
 4
 
@@ -228,7 +230,7 @@ Art. 14
 Se per chi opera l'intervento non è possibile prestare provvedimenti di compensazione in natura, o ciò non può essere preteso, questi verrà obbligato dall'autorità
 competente a versare una tassa di compensazione.
 2
-Su richiesta del servizio specializzato, l'autorità competente per autorizzare l'inter vento fissa l'ammontare della tassa di compensazione. Essa si conforma alle spese
+Su richiesta del servizio specializzato, l'autorità competente per autorizzare l'intervento fissa l'ammontare della tassa di compensazione. Essa si conforma alle spese
 per la compensazione in natura.
 3
 I ricavi risultanti dalle tasse di compensazione vanno riservati completamente a
@@ -239,22 +241,22 @@ provvedimenti di valorizzazione di oggetti da proteggere.
 Art. 15
 Oggetti da proteggere
 1
-Sono oggetti secondo la protezione dei biotopi (oggetti da proteggere) gli spazi vitali ai sensi della legislazione federale 1).
+Sono oggetti secondo la protezione dei biotopi (oggetti da proteggere) gli spazi vitali ai sensi della legislazione federale6).
 Art. 16
 Inventario cantonale
 1
-In applicazione della legislazione federale 2), il Cantone crea e tiene un inventario
+In applicazione della legislazione federale7), il Cantone crea e tiene un inventario
 dei biotopi degni di protezione di importanza regionale e locale.
 2
-Esso considera gli inventari e i piani settoriali della Confederazione, i piani diretto ri e i piani delle utilizzazioni del Cantone e dei comuni, nonché i dati di progetti.
+Esso considera gli inventari e i piani settoriali della Confederazione, i piani direttori e i piani delle utilizzazioni del Cantone e dei comuni, nonché i dati di progetti.
 Art. 17
 Collegamento e compensazione ecologica
 1
 Il Cantone e i comuni adottano provvedimenti per collegare gli spazi vitali isolati e
 le loro biocenosi.
 
-1)
-2)
+6)
+7)
 
 RS 451
 RS 451
@@ -291,7 +293,7 @@ Art. 19
 Se per chi opera l'intervento non è possibile prestare provvedimenti di compensazione in natura, o ciò non può essere preteso, questi verrà obbligato dall'autorità
 competente a versare una tassa di compensazione.
 2
-Su richiesta del servizio specializzato, l'autorità competente per autorizzare l'inter vento fissa l'ammontare della tassa di compensazione. Essa si conforma alle spese
+Su richiesta del servizio specializzato, l'autorità competente per autorizzare l'intervento fissa l'ammontare della tassa di compensazione. Essa si conforma alle spese
 per la compensazione in natura.
 3
 I ricavi risultanti dalle tasse di compensazione vanno riservati completamente a
@@ -342,8 +344,7 @@ a)
 uccidere, ferire o catturare gli animali di queste specie, nonché danneggiarne,
 distruggerne o sottrarne le uova, le larve, le pupe, i nidi o i luoghi di cova;
 b)
-portare con sé, spedire, offrire in vendita, esportare, consegnare ad altre persone, acquistare o prendere in custodia detti animali, morti o vivi, compresi
-uova, larve, pupe e nidi, o partecipare a simili azioni.
+portare con sé, spedire, offrire in vendita, esportare, consegnare ad altre persone, acquistare o prendere in custodia detti animali, morti o vivi, compresi uova, larve, pupe e nidi, o partecipare a simili azioni.
 3
 Nel quadro delle approvazioni di progetti o di procedure d'autorizzazione, l'autorità
 competente può autorizzare eccezioni.
@@ -371,7 +372,7 @@ siti preistorici e storici, nonché zone di importanza archeologica.
 
 3.2. SERVIZIO MONUMENTI
 Art. 25
-Inventario cantonale
+Inventario cantonale delle costruzioni *
 1
 Il Cantone allestisce e tiene un inventario cantonale degli edifici e degli impianti
 degni di protezione.
@@ -405,7 +406,7 @@ Per quanto esigibile, i proprietari di un oggetto messo sotto protezione sono te
 a preservarlo da danneggiamenti o perdite, nonché dalla distruzione e ad adottare i
 provvedimenti necessari per la sua manutenzione.
 2
-I proprietari di costruzioni e impianti protetti o la cui messa sotto protezione va verificata, devono tollerare la visita e gli esami necessari dell'oggetto da parte del ser vizio specializzato o di professionisti da esso incaricati.
+I proprietari di costruzioni e impianti protetti o la cui messa sotto protezione va verificata, devono tollerare la visita e gli esami necessari dell'oggetto da parte del servizio specializzato o di professionisti da esso incaricati.
 Art. 29
 Interventi su oggetti protetti a livello cantonale
 1
@@ -422,7 +423,7 @@ d)
 sono dettati da condizioni che rendono inaccettabile il rispetto dell'obiettivo di
 protezione.
 3
-La procedura si conforma alle disposizioni della legislazione cantonale sulla pianificazione territoriale1) in merito alle domande per le autorizzazioni supplementari
+La procedura si conforma alle disposizioni della legislazione cantonale sulla pianificazione territoriale8) in merito alle domande per le autorizzazioni supplementari
 che necessitano un coordinamento.
 
 3.3. BENI CULTURALI MOBILI
@@ -448,7 +449,7 @@ Dipartimento competente.
 In caso di controversia sul diritto di acquisto pubblico e sull'entità del prezzo
 d'acquisto decide il Dipartimento.
 
-1)
+8)
 
 CSC 801.100
 
@@ -459,7 +460,7 @@ Art. 32
 Obblighi del Cantone e dei comuni
 1
 Il Cantone e i comuni sono tenuti a conservare in modo appropriato, a curare e, per
-quanto possibile, a rendere accessibili al pubblico i beni culturali mobili di loro pro prietà.
+quanto possibile, a rendere accessibili al pubblico i beni culturali mobili di loro proprietà.
 
 3.4. LUOGHI DI RITROVAMENTI E REPERTI ARCHEOLOGICI
 Art. 33
@@ -537,13 +538,12 @@ Art. 39
 1
 Il Cantone può versare sussidi per:
 a)
-le spese computabili per la conservazione, il ripristino e la cura di siti caratteristici, gruppi di edifici e costruzioni singole degni di essere protetti, per il
-loro arredamento e i loro dintorni, nonché di siti archeologici;
+le spese computabili per la conservazione, il ripristino e la cura di siti caratteristici, gruppi di edifici e costruzioni singole degni di essere protetti, per il loro arredamento e i loro dintorni, nonché di siti archeologici;
 b)
 l'acquisto di edifici degni di essere protetti e di siti archeologici di importanza
 nazionale da parte di fondazioni o di enti di diritto pubblico;
 c)
-la ricerca e la documentazione di siti caratteristici, edifici, luoghi di ritrova menti archeologici degni di essere protetti, nonché di beni culturali mobili di
+la ricerca e la documentazione di siti caratteristici, edifici, luoghi di ritrovamenti archeologici degni di essere protetti, nonché di beni culturali mobili di
 particolare valore storico o scientifico;
 d)
 altri provvedimenti sostenuti dalla Confederazione con sussidi.
@@ -571,7 +571,7 @@ Finanziamento
 1
 Il Gran Consiglio stabilisce nel quadro del preventivo i mezzi finanziari per i provvedimenti di protezione della natura e del paesaggio.
 2
-Se i sussidi superano il credito di preventivo autorizzato a carico del bilancio statale generale, per i provvedimenti non ricorrenti di protezione della natura e del pae saggio sono a disposizione mezzi dal Fondo della Lotteria intercantonale.
+Se i sussidi superano il credito di preventivo autorizzato a carico del bilancio statale generale, per i provvedimenti non ricorrenti di protezione della natura e del paesaggio sono a disposizione mezzi dal Fondo della Lotteria intercantonale.
 3
 Non esiste alcun diritto inalienabile al versamento di sussidi dai mezzi della lotteria
 intercantonale. *
@@ -612,8 +612,7 @@ Autorità competente / procedura
 1
 L'azione penale e il giudizio per delitti indicati nella legislazione federale competono alle autorità penali ordinarie.
 2
-Per l'azione penale e il giudizio delle contravvenzioni indicate nella legislazione federale, nonché per le infrazioni alla presente legge o ad atti normativi basati su di
-essa, è competente il Dipartimento.
+Per l'azione penale e il giudizio delle contravvenzioni indicate nella legislazione federale, nonché per le infrazioni alla presente legge o ad atti normativi basati su di essa, è competente il Dipartimento.
 3
 La procedura si conforma alle disposizioni concernenti la procedura penale dinanzi
 ad autorità amministrative.
@@ -639,7 +638,7 @@ prestare una compensazione adeguata, qualora il ripristino non sia possibile.
 2
 Se al contempo è presente un'infrazione contro le disposizioni della legislazione
 sulla pianificazione del territorio, viene applicata la procedura conformemente
-all'articolo 94 della legge sulla pianificazione territoriale del Cantone dei Grigioni 1).
+all'articolo 94 della legge sulla pianificazione territoriale del Cantone dei Grigioni9).
 
 7. Disposizioni finali
 Art. 48
@@ -648,21 +647,22 @@ Abrogazione del diritto previgente
 Con l'entrata in vigore della presente legge vengono abrogate:
 a)
 legge per l'incremento della protezione della natura e del patrimonio culturale
-del 24 ottobre 19652);
+del 24 ottobre 196510);
 b)
-legge per la protezione delle piante e dei funghi dell'8 giugno 1975 3).
+legge per la protezione delle piante e dei funghi dell'8 giugno 197511).
 Art. 49
-1)
-2)
-3)
-4)
 
-Modifica del diritto previgente4)
+Modifica del diritto previgente12)
+
+9)
 
 CSC 801.100
 AGS 1966, 92
+11)
 AGS 1975, 813
+12)
 Le modifiche del diritto previgente non vengono indicate.
+10)
 
 13
 
@@ -676,12 +676,12 @@ i mezzi a disposizione vengono trasferiti al finanziamento speciale Lotteria int
 Art. 51
 Referendum ed entrata in vigore
 1
-La presente legge è soggetta a referendum facoltativo 1).
+La presente legge è soggetta a referendum facoltativo13).
 2
-Il Governo stabilisce la data dell'entrata in vigore della presente legge 2).
+Il Governo stabilisce la data dell'entrata in vigore della presente legge14).
 
-1)
-2)
+13)
+14)
 
 14
 
@@ -696,27 +696,36 @@ Decisione
 25.09.2012
 25.09.2012
 06.11.2012
+17.10.2022
+17.10.2022
 
 Entrata in vigore
 01.05.2011
 01.12.2012
 01.12.2012
 01.01.2013
+01.11.2023
+01.11.2023
 
 Elemento
 atto normativo
 Art. 41 cpv. 3
 Art. 50
 Art. 17a
+Art. 4 cpv. 2bis
+Art. 25
 
 Cambiamento
 prima versione
 modifica
 revisione totale
 introduzione
+introduzione
+modifica titolo
 
 Rimando AGS
--
+2023-032
+2023-032
 
 15
 
@@ -725,7 +734,9 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 4 cpv. 2bis
 Art. 17a
+Art. 25
 Art. 41 cpv. 3
 Art. 50
 
@@ -733,21 +744,29 @@ Art. 50
 
 Decisione
 19.10.2010
+17.10.2022
 06.11.2012
+17.10.2022
 25.09.2012
 25.09.2012
 
 Entrata in vigore
 01.05.2011
+01.11.2023
 01.01.2013
+01.11.2023
 01.12.2012
 01.12.2012
 
 Cambiamento
 prima versione
 introduzione
+introduzione
+modifica titolo
 modifica
 revisione totale
 
 Rimando AGS
+2023-032
+2023-032
 -
