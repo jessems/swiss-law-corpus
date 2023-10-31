@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convenzione relativa ai trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno 1999 (COTIF) (con prot. e appendici)"
 lang: "it"
-version: "2019-07-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20190722/it/xml/fedlex-data-admin-ch-eli-cc-2006-485-20190722-it-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2006-485-20231101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,15 +19,9 @@ Convenzione <br>relativa ai trasporti internazionali ferroviari nel tenore del P
 
 (COTIF)
 
-Concluso a Vilnius il 3 giugno 1999
+Concluso a Vilnius il 3 giugno 1999<br>Approvato dall’Assemblea federale il 14 dicembre 2001[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 7 maggio 2002<br>Entrato in vigore per la Svizzera il 1° luglio 2006
 
-Approvato dall’Assemblea federale il 14 dicembre 2001[^1]
-
-Ratificato con strumenti depositati dalla Svizzera il 7 maggio 2002
-
-Entrato in vigore per la Svizzera il 1° luglio 2006
-
-(Stato 22 luglio 2019)
+(Stato 1° novembre 2023)
 
 In applicazione degli articoli 6 e 19 paragrafo 2 della Convenzione relativa ai trasporti internazionali ferroviari[^2], firmata a Berna il 9 maggio 1980, di seguito denominata «COTIF 1980», la quinta Assemblea generale dell’Organizzazione inter-governativa per i trasporti internazionali ferroviari (OTIF) si è tenuta a Vilnius dal 26 maggio al 3 giugno 1999.
 
@@ -2713,7 +2707,7 @@ alla Convenzione COTIF
 
 # Regole uniformi<br>concernenti l’ammissione tecnica di materiale ferroviario utilizzato in traffico internazionale
 
-## (ATMF)
+## (ATMF – Appendice G alla Convenzione)
 
 ###### Art. 1 Campo di applicazione
 
@@ -2809,7 +2803,9 @@ Se le condizioni qui sopra elencate (lettere a-e) non sono soddisfatte, il veico
 
 § 4 I paragrafi 1 e 2 si applicano per analogia alle ammissioni/autorizzazioni dei tipi di veicoli.
 
-§ 5 Un organismo incaricato della manutenzione (ECM)[^13] di carri e certificato in conformità all’articolo 15 paragrafo 2 è ritenuto certificato secondo la legislazione applicabile dell’Unione europea e la legislazione nazionale pertinente e viceversa quando sussiste una piena equivalenza tra il sistema di certificazione adottato in forza dell’articolo 14*a* (5) della direttiva 2004/49/CE relativa alla sicurezza delle ferrovie comunitarie e le regole adottate dalla Commissione di esperti tecnici secondo l’articolo 15 paragrafo 2. Queste ultime sono contenute nell’allegato A delle presenti Regole uniformi.
+§ 5 Un organismo incaricato della manutenzione (ECM)[^13] che adempie le disposizioni dell’articolo 15 paragrafo 2 è ritenuto conformarsi alla legislazione pertinente dell’Unione europea e viceversa quando sussiste una piena equivalenza tra le prescrizioni applicabili in seno all’Unione europea e le prescrizioni della COTIF di cui all’articolo 15 paragrafo 2.
+
+La Commissione di esperti tecnici è autorizzata a dichiarare l’equivalenza tra le prescrizioni vigenti nell’Unione europea e le prescrizioni della COTIF di cui all’articolo 15 paragrafo 2.
 
 ###### Art. 4 Procedura
 
@@ -3123,9 +3119,15 @@ L’autorità competente per il (primo) rilascio dell’ammissione all’eserciz
 
 § 2 Un ECM registrato nella banca dati prevista all’articolo 13 è assegnato a ciascun veicolo prima della sua ammissione all’esercizio o della sua utilizzazione sulla rete. L’ECM garantisce, mediante un sistema di manutenzione, che i veicoli di cui gli è stata affidata la manutenzione sono idonei a circolare in condizioni di sicurezza. L’ECM può fare capo a partner contrattuali, officine di manutenzione incluse.
 
-La Commissione di esperti tecnici è responsabile dell’adozione e delle modifiche delle prescrizioni in materia di certificazione e di verifica applicabili agli ECM e alle officine di manutenzione. Tali prescrizioni sono contenute nell’allegato A delle presenti Regole uniformi.
+La Commissione di esperti tecnici è responsabile dell’adozione delle prescrizioni in materia di certificazione e di verifica applicabili agli ECM e alle funzioni di manutenzione, compresi i requisiti per le parti interessate. Tali prescrizioni sono contenute nell’allegato A delle presenti Regole uniformi.
 
-L’ECM di un carro deve essere certificato da un organismo di certificazione degli ECM accreditato o riconosciuto in uno degli Stati parti, conformemente all’allegato A delle presenti Regole uniformi.
+Tutti gli ECM devono conformarsi ai requisiti e criteri di valutazione di cui all’allegato A delle presenti Regole uniformi.
+
+Gli ECM di carri devono essere certificati.
+
+Gli ECM di veicoli diversi dai carri devono essere certificati salvo le eccezioni previste dall’allegato A delle presenti Regole uniformi.
+
+I certificati ECM sono rilasciati da un organismo di certificazione degli ECM accreditato o riconosciuto in uno degli Stati parti, conformemente all’allegato A delle presenti Regole uniformi.
 
 § 3 Il detentore del veicolo mette a disposizione dell’ECM, nei limiti di quanto necessario ai fini della manutenzione, tutte le informazioni relative alle prescrizioni in materia di manutenzione, monitoraggio continuo o regolare e sospensione dell’esercizio.
 
@@ -3304,7 +3306,7 @@ senza pregiudizio dell’oggetto e della finalità della COTIF, ma anche della s
 [^10]: L’All. e le sue mod. non sono pubblicati né nella RU né nella RS. Il RID incluso il suo All. possono essere consultati sul sito Internet dell’Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF): www.otif.org/.
 [^11]: Non pubblicata nella RU.
 [^12]: Direttiva (UE) 2016/797 del Parlamento europeo e del Consiglio, dell’11 maggio 2016, relativa all’interoperabilità del sistema ferroviario dell’Unione europea (GU L 138, del 26.5.2016, p. 44)
-[^13]: I requisiti dell’organismo preposto alla manutenzione figurano all’art. 15.
+[^13]: I requisiti dell’organismo incaricato della manutenzione figurano all’articolo 15.
 [^14]: RS 0.742.403.1
 [^15]: RS 0.740.72
 [^16]: RS 0.632.31

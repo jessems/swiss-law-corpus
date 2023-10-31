@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convention relative aux transports internationaux ferroviaires dans la teneur du Protocole de modification du 3 juin 1999 (COTIF) (avec prot. et appendices)"
 lang: "fr"
-version: "2019-07-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20190722/fr/xml/fedlex-data-admin-ch-eli-cc-2006-485-20190722-fr-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-485-20231101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification suisse déposé le 7 mai 2002
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 2006
 
-(Etat le 22 juillet 2019)
+(État le 1<sup>er</sup> novembre 2023)
 
 En application des art. 6 et 19, par. 2 de la Convention relative aux transports internationaux ferroviaires[^2], signée à Berne, le 9 mai 1980, ci-après appelée «COTIF 1980», la cinquième Assemblée générale de l’Organisation intergouvernementale pour les transports internationaux ferroviaires (OTIF) s’est tenue à Vilnius du 26 mai au 3 juin 1999.
 
@@ -1309,7 +1309,7 @@ Le transporteur est responsable de ses agents et des autres personnes au service
 Le voyageur est responsable envers le transporteur pour tout dommage:
 
 - a)
-  résultant du non respect de ses obligations en vertu :
+  résultant du non respect de ses obligations en vertu:
   - 1. des art. 10, 14 et 20,
   - 2. des dispositions particulières pour le transport des véhicules, contenues dans les Conditions générales de transport, ou
   - 3. du Règlement concernant le transport international ferroviaire des marchandises dangereuses (RID),
@@ -2341,7 +2341,7 @@ Sauf clause contraire dans les présentes Règles uniformes, est nulle et de nul
 - b) des dommages matériels (destruction ou avarie des biens mobiliers et immobiliers);
 - c) des dommages pécuniaires résultant des dommages-intérêts dus par le transporteur en vertu des Règles uniformes CIV et des Règles uniformes CIM;
 
-causés au transporteur ou à ses auxiliaires durant l’utilisation de l’infrastructure et ayant leur origine dans l[F03E]infrastructure.
+causés au transporteur ou à ses auxiliaires durant l’utilisation de l’infrastructure et ayant leur origine dans l’infrastructure.
 
 § 2 Le gestionnaire est déchargé de cette responsabilité:
 
@@ -2669,19 +2669,19 @@ Annexe
 - La documentation générale (comprenant la description du véhicule neuf, renouvelé ou réaménagé et son usage prévu, les informations sur la conception, la réparation, l’exploitation et l’entretien, le dossier technique, etc.)
 - 1.2 *Structure et parties mécaniques*
 - L’intégrité mécanique et l’interface entre les véhicules (y compris les tampons et les organes de traction, les couloirs/passerelles), la robustesse de la structure du véhicule et de ses équipements (par exemple, sièges), la capacité de charge, la sécurité passive (y compris la résistance intérieure et extérieure aux chocs)
-- 1.3 *Interactions véh**i**cule/voie et gabarit*
+- 1.3 *Interactions véhicule/voie et gabarit*
 - Les interfaces mécaniques vis-à-vis de l’infrastructure (y compris le comportement statique et dynamique, les jeux et tolérances, le gabarit, les organes de roulement, etc.)
-- 1.4 *Équ**i**pements de freinage*
+- 1.4 *Équipements de freinage*
 - Dispositifs de freinage (y compris la protection anti-enrayage, la commande de freinage, la puissance de freinage en modes service, stationnement et urgence)
 - 1.5 *Dispositifs associés aux voyageurs*
 - Les installations à l’usage des voyageurs et l’environnement des voyageurs (y compris les vitres et les portes des voitures de voyageurs, les besoins particuliers des personnes à mobilité réduite, etc.)
-- 1.6 *Conditions environnementales et effets aérodyn**a**miques*
+- 1.6 *Conditions environnementales et effets aérodynamiques*
 - L’impact de l’environnement sur le véhicule et l’impact du véhicule sur l’environnement (y compris les conditions aérodynamiques, l’interface entre le véhicule et la partie «sol» du système ferroviaire et l’interface avec l’environnement extérieur)
-- 1.7 *Avertisseur extérieur, signalétique, exigences en m**a**tière d’intégrité du logiciel*
+- 1.7 *Avertisseur extérieur, signalétique, exigences en matière d’intégrité du logiciel*
 - Les avertisseurs extérieurs, la signalétique, les fonctions et l’intégrité du logiciel, par exemple les fonctions conditionnant la sécurité et ayant une incidence sur le comportement du train, y compris du bus de train
 - 1.8 *Systèmes d’alimentation en énergie et de commande à bord*
 - La propulsion à bord, les systèmes d’alimentation et de commande, l’interface du véhicule avec l’infrastructure d’alimentation en énergie et tous les aspects de la compatibilité électromagnétique
-- 1.9 *Installations pour le personnel, interfaces et enviro**n**nement*
+- 1.9 *Installations pour le personnel, interfaces et environnement*
 - Les installations à bord, les interfaces, les conditions et l’environnement de travail du personnel (y compris les postes de conduite, l’interface conducteur-machine)
 - 1.10 *Protection contre l’incendie et évacuation*
 - 1.11 *Maintenance*
@@ -2816,7 +2816,9 @@ Si les conditions a) à e) ne sont pas remplies, le véhicule sera soumis à aut
 
 § 4 Les par. 1 à 2 s’appliquent par analogie aux admissions/autorisations des types de véhicules.
 
-§ 5 Une entité chargée de l’entretien[^11] (ECE) d’un wagon de marchandises, certifiée conformément à l’art. 15, par. 2, est réputée certifiée conformément à la législation de l’Union européenne applicable et à la législation nationale correspondante et inversement, en cas d’équivalence pleine et entière entre le système de certification adopté en vertu de l’art. 14 bis, par. 5, de la directive 2004/49/CE concernant la sécurité des chemins de fer communautaires et les règles adoptées par la Commission d’experts techniques conformément à l’art. 15, par. 2. Ces règles adoptées sont énoncées à l’annexe A des présentes Règles uniformes.
+§ 5 Une entité chargée de l’entretien (ECE)[^11] observant les dispositions de l’art. 15, par. 2, est réputée se conformer à la législation de l’Union européenne correspondante, et inversement, en cas d’équivalence pleine et entière entre les règles applicables au sein de l’Union européenne et les règles de la COTIF visées à l’art. 15, par. 2.
+
+La Commission d’experts techniques est compétente pour déclarer l’équivalence entre les règles applicables au sein de l’Union européenne et les règles de la COTIF visées à l’art. 15, par. 2.
 
 ###### Art. 4 Procédure
 
@@ -3129,9 +3131,15 @@ L’autorité compétente octroyant la (première) admission à l’exploitation
 
 § 2 Une ECE est assignée à chaque véhicule avant son admission à l’exploitation ou son utilisation sur le réseau, et enregistrée dans la banque de données prévue à l’art. 13. L’ECE garantit, au moyen d’un système de maintenance, que les véhicules dont la maintenance lui a été confiée sont aptes à circuler en toute sécurité. L’ECE peut faire appel à des sous-traitants, y compris à des ateliers de maintenance.
 
-La Commission d’experts techniques est compétente pour l’adoption et l’amendement des règles de certification et d’audit des ECE et des ateliers de maintenance. Ces règles sont énoncées à l’annexe A des présentes Règles uniformes.
+La Commission d’experts techniques est compétente pour l’adoption des règles de certification et d’audit des ECM et des fonctions de maintenance, y compris les exigences incombant aux parties concernées. Ces règles sont énoncées à l’annexe A des présentes Règles uniformes.
 
-L’ECE pour un wagon de marchandises doit être certifiée par un organisme de certification des ECE accrédité ou reconnu dans l’un des États parties conformément à l’annexe A des présentes Règles uniformes.
+Toutes les ECE doivent se conformer aux exigences et critères d’évaluation définis à l’annexe A aux présentes Règles uniformes.
+
+Les ECE pour les wagons de marchandises doivent être certifiées.
+
+Les ECE des véhicules autres que les wagons de marchandises doivent être certifiées, sauf exceptions permises à l’annexe A aux présentes Règles uniformes.
+
+Les certificats ECE sont délivrés par un organisme de certification des ECE accrédité ou reconnu dans l’un des États parties conformément à l’annexe A des présentes Règles uniformes.
 
 § 3 Dans la mesure où cela est nécessaire à la maintenance, le détenteur met à disposition de l’ECE les éléments concernant les consignes de maintenance, de surveillance continue ou périodique, de réglage et d’entretien.
 
@@ -3302,10 +3310,10 @@ sans préjudice de l’objet et de la finalité de la COTIF, mais aussi de sa pl
 [^5]: Voir RS 0.979.1
 [^6]: Nouvelle teneur selon la D de la Commission de révision des 25/26 juin 2014, en vigueur pour la Suisse depuis le 1er juil. 2015 (RO 2015 2131).
 [^7]: RS 0.111
-[^8]: L’Annexe et ses modifications ne sont publiés ni dans le RO ni dans le RS. Des tirés à part du RID incluant l’Annexe sont disponibles sur le site de l’Organisation intergouvernementale pour les transports internationaux ferroviaires (OTIF): www.otif.org/
+[^8]: L’Annexe et ses modifications ne sont publiés ni dans le RO ni dans le RS. Des tirés à part du RID incluant l’Annexe sont disponibles sur le site de l’Organisation intergouvernementale pour les transports internationaux ferroviaires (OTIF): www.otif.org
 [^9]: Non publié au RO
 [^10]: Directive (UE) 2016/797 du Parlement européen et du Conseil du 11 mai 2016 relative à l’interopérabilité du système ferroviaire au sein de l’Union européenne (JO L 138 du 26.5.2016, p. 44).
-[^11]: Les exigences relatives à l’entité en charge de la maintenance sont énoncées à l’art. 15
+[^11]: Les exigences relatives à l’entité chargée de l’entretien sont énoncées à l’art. 15.
 [^12]: RO 2011 3615
 [^13]: RS 0.742.403.1
 [^14]: RS 0.740.72
