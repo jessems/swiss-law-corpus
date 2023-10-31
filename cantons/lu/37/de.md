@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208371/de"
+version: "2023-11-01"
+source: "https://www.lexfind.ch/tolv/232679/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Aufgaben der Departemente und der
 Staatskanzlei sowie die Gliederung der
 Departemente in Dienststellen
-vom 6. Mai 2003 (Stand 1. September 2021)
+vom 6. Mai 2003 (Stand 1. November 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom
@@ -24,8 +24,6 @@ beschliesst:
 
 1 Allgemeine Aufgaben
 § 1
-1
-
 Zu den allgemeinen Aufgaben der Organe der kantonalen Verwaltung gehören nebst
 den Aufgaben gemäss § 20 des Organisationsgesetzes2 insbesondere:
 a.
@@ -37,6 +35,7 @@ c.
 Mitsprache bei der Vorbereitung und beim Vollzug der Erlasse durch andere Verwaltungsorgane, soweit Fragen aus dem eigenen Aufgabenbereich berührt werden,
 d.
 Betreuung von Kommissionen.
+1
 
 1
 2
@@ -283,8 +282,6 @@ Nr. 37
 
 3 Gliederung der Departemente in Dienststellen
 § 8
-1
-
 Die Departemente der kantonalen Verwaltung werden wie folgt gegliedert:
 a. * Bau-, Umwelt- und Wirtschaftsdepartement
 1.
@@ -307,7 +304,7 @@ Dienststelle Volksschulbildung
 Dienststelle Gymnasialbildung
 4.
 Dienststelle Berufs- und Weiterbildung
-5. * Dienststelle Hochschulbildung und Kultur
+5. * Dienststelle Kultur
 c. * Finanzdepartement
 1. * Departementssekretariat
 2.
@@ -343,6 +340,7 @@ Amt für Migration
 7.
 Strassenverkehrsamt
 8. * Dienststelle Militär, Zivilschutz und Justizvollzug
+1
 
 6
 
@@ -409,6 +407,7 @@ Erlass
 § 8 Abs. 1, a., 3.
 § 8 Abs. 1, a., 6.
 § 8 Abs. 1, b., 5.
+§ 8 Abs. 1, b., 5.
 § 8 Abs. 1, c.
 § 8 Abs. 1, c., 1.
 § 8 Abs. 1, c., 6.
@@ -462,6 +461,7 @@ Beschlussdatum
 29.10.2013
 05.06.2007
 30.08.2011
+15.11.2022
 16.03.2007
 11.12.2007
 11.12.2007
@@ -515,6 +515,7 @@ Inkrafttreten
 01.01.2014
 01.01.2008
 01.09.2011
+01.11.2023
 01.07.2007
 01.01.2008
 01.01.2008
@@ -571,6 +572,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -621,6 +623,7 @@ G 2004 76
 G 2013 567
 G 2007 177
 G 2011 235
+G 2022-067
 G 2007 33
 G 2007 497
 G 2007 497
@@ -705,6 +708,7 @@ Beschlussdatum
 19.11.2019
 19.11.2019
 23.08.2021
+15.11.2022
 
 Inkrafttreten
 01.07.2003
@@ -758,6 +762,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.09.2021
+01.11.2023
 
 Element
 Erlass
@@ -811,6 +816,7 @@ Erlass
 § 6 Abs. 1, bbis.
 § 7 Abs. 1, bbis.
 § 8 Abs. 1, f., 1.
+§ 8 Abs. 1, b., 5.
 
 Änderung
 Erstfassung
@@ -863,6 +869,7 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
+geändert
 geändert
 
 Fundstelle G
@@ -917,3 +924,4 @@ G 2018-075
 G 2019-057
 G 2019-057
 G 2021-055
+G 2022-067
