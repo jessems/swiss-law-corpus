@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.441"
 title: "Organisationsreglement der Vetsuisse-Fakultät der Universität Zürich"
 lang: "de"
-version: "2022-07-01"
-source: "https://zh.odat.ch/cc/415.441-117.html"
+version: "2023-11-01"
+source: "https://zh.odat.ch/cc/415.441-123.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21940"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -85,6 +85,12 @@ beschliesst:
 
 <sup>4</sup> Die Organisationseinheiten gemäss Abs. 2 behalten ihre bisherige Bezeichnung als Institute bei.
 
+###### § 5a[^8] One Health Institute
+
+<sup>1</sup> Das One Health Institute ist als fakultätsübergreifendes Institut mehrerer Fakultäten administrativ der Vetsuisse-Fakultät zugeordnet.
+
+<sup>2</sup> Die Organisation des One Health Institute ist in der Institutsordnung des One Health Institute vom 18. April 2023 geregelt.
+
 ## B. Standortfakultätsversammlung
 
 ###### § 6 Zusammensetzung
@@ -115,13 +121,13 @@ beschliesst:
 
 - a. die Wahl der Standortdekanin oder des Standortdekans und der Prodekaninnen und Prodekane, mit Ausnahme der gemäss der Tierspitalverordnung zu wählenden Prodekanin oder des zu wählenden Prodekans Kommunikation und Weiterbildung,
 - b. die Wahl der Mitglieder der Findungskommission für die Wahl der Dekanin oder des Dekans gemäss § 12 Abs. 1,
-- c. die Abordnung der Vertreterinnen und Vertreter der Standortfakultät in die Vetsuisse-Fakultätsversammlung der Vetsuisse-Fakultät der Universitäten Zürich und Bern gemäss §§ 2 und 3 des Fakultätsreglements[^8] unter Beachtung
+- c. die Abordnung der Vertreterinnen und Vertreter der Standortfakultät in die Vetsuisse-Fakultätsversammlung der Vetsuisse-Fakultät der Universitäten Zürich und Bern gemäss §§ 2 und 3 des Fakultätsreglements[^9] unter Beachtung
 - 1. der angemessenen Vertretung der Bereiche Präklinik, Paraklinik und Universitäres Tierspital,
 - 2. der Vertretung der Mitglieder des Standortfakultätsvorstands von Amtes wegen,
   - d. die Bewilligung von Gastprofessuren,
   - e. die Genehmigung der Verteilung der Aufgabenbereiche an die einzelnen Mitglieder des Standortfakultätsvorstands,
   - f. die Schaffung ständiger und nichtständiger Standortfakultätskommissionen sowie deren Zusammensetzung,
-  - g. die Wahl der Mitglieder der Standortfakultätskommissionen und ihrer Präsidentinnen und Präsidenten; sind Standesdelegierte zu wählen, gelten die massgebenden Bestimmungen des Reglements für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich vom 3. Dezember 2019 (Wahlreglement)[^9],
+  - g. die Wahl der Mitglieder der Standortfakultätskommissionen und ihrer Präsidentinnen und Präsidenten; sind Standesdelegierte zu wählen, gelten die massgebenden Bestimmungen des Reglements für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich vom 3. Dezember 2019 (Wahlreglement)[^10],
   - h. die Genehmigung der Geschäftsordnungen von fakultären Kommissionen,
   - i. die Wahl der Delegierten der Standortfakultät in gesamtuniversitäre und ausseruniversitäre Gremien unter Beachtung der massgebenden Bestimmungen gemäss dem Wahlreglement,
   - j. den Erlass von fakultären Reglementen und Richtlinien.
@@ -404,5 +410,6 @@ Die Verfahrensvorschriften des 3. Abschnitts gelten sinngemäss, soweit sie für
 [^5]: LS 415.442.
 [^6]: https://www.vetsuisse.ch.
 [^7]: LS 415.447.
-[^8]: https://www.vetsuisse.ch/wp-content/uploads/2013/04/Vetsuisse-Fakultaetsreglement_20130306.pdf
-[^9]: LS 415.111.2.
+[^8]: Eingefügt durch B vom 10. Mai 2023 (OS 78, 395; ABl 2023-09-01). In Kraft seit 1. November 2023.
+[^9]: https://www.vetsuisse.ch/wp-content/uploads/2013/04/Vetsuisse-Fakultaetsreglement_20130306.pdf
+[^10]: LS 415.111.2.
