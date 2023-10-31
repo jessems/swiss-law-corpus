@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20230701-de-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20231101/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20231101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über Leistungen in der obligatorischen <br>Krankenpflege
 
 (Krankenpflege-Leistungsverordnung, KLV)
 
-vom 29. September 1995 (Stand am 1. Juli 2023)
+vom 29. September 1995 (Stand am 1. November 2023)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -1441,7 +1441,7 @@ Anhang 4
 [^31]: Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6327).
 [^32]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
 [^33]: Fassung gemäss Ziff. I der V des EDI vom 8. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 392).
-[^34]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
+[^34]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
 [^35]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
 [^36]: Fassung gemäss Ziff. I der V des EDI vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 440).
 [^37]: Fassung gemäss Ziff. I der V des EDI vom 1. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 885).
@@ -1531,12 +1531,12 @@ Anhang 4
 [^121]: Eingefügt durch Ziff. I der V des EDI vom 5. Dez. 2011 (AS 2011 6487). Fassung gemäss Ziff. I der V des EDI vom 12. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 3553).
 [^122]: Eingefügt durch Ziff. I der V des EDI vom 8. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 392).
 [^123]: Eingefügt durch Ziff. I der V des EDI vom 2. Juni 2022 (AS 2022 369). Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 840).
-[^124]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
-[^125]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
-[^126]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
-[^127]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
+[^124]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^125]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^126]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^127]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
 [^128]: Eingefügt durch Ziff. I der V des EDI vom 2. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 369).
-[^129]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
+[^129]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
 [^130]: Eingefügt durch Ziff. I der V des EDI vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6839).
 [^131]: Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4639).
 [^132]: Die Checklisten sind einsehbar unter: www.bag.admin.ch/ref
@@ -1547,9 +1547,9 @@ Anhang 4
 [^137]: Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7151).
 [^138]: Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6327).
 [^139]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
-[^140]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
-[^141]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
-[^142]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
+[^140]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^141]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^142]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
 [^143]: Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6487).
 [^144]: Eingefügt durch Ziff. I der V des EDI vom 20. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2537).
 [^145]: Eingefügt durch Ziff. I der V des EDI vom 17. Juni 2015, in Kraft seit 15. Juli 2015 (AS 2015 2197).
@@ -1561,8 +1561,8 @@ Anhang 4
 [^151]: Eingefügt durch Ziff. I der V des EDI vom 10. Juni 2013 (AS 2013 1925). Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 840).
 [^152]: SR 832.10
 [^153]: Fassung gemäss Ziff. I der V des EDI vom 1. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 885).
-[^154]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
-[^155]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
+[^154]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^155]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
 [^156]: [AS 2007 635; 2013 3215 Anhang Ziff. 3. AS 2022 537 Anhang Ziff. I]. Siehe heute: BG vom 15. Juni 2018 (SR 810.12).
 [^157]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
 [^158]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
@@ -1596,19 +1596,19 @@ Anhang 4
 [^186]: Eingefügt durch Ziff. I der V des EDI vom 28. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3581).
 [^187]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
 [^188]: Aufgehoben durch Ziff. I der V des EDI vom 4. Juni 2021, mit Wirkung seit 1. Okt. 2021 (AS 2021 347).
-[^189]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Liste der Mittel und Gegenstände (MiGeL)
+[^189]: www.bag.admin.ch> Versicherungen > Krankenversicherung > Leistungen und Tarife > Liste der Mittel und Gegenstände (MiGeL)
 [^190]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
 [^191]: Fassung gemäss Ziff. I der V des EDI vom 28. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3581).
 [^192]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
 [^193]: SR 832.10
 [^194]: SR 832.10
 [^195]: Fassung gemäss Ziff. I der V des EDI vom 10. Juli 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2546).
-[^196]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Analysenliste (AL)
+[^196]: www.bag.admin.ch> Versicherungen > Krankenversicherung > Leistungen und Tarife > Analysenliste (AL)
 [^197]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
 [^198]: Eingefügt durch Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
 [^199]: Fassung gemäss Ziff. I der V des EDI vom 26. Febr. 1996, in Kraft seit 1. Juni 1996 (AS 1996 1232).
 [^200]: SR 832.10
-[^201]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Arzneimittel > Arzneimittelliste mit Tarif (ALT)
+[^201]: www.bag.admin.ch> Versicherungen > Krankenversicherung > Leistungen und Tarife > Arzneimittel > Arzneimittelliste mit Tarif (ALT)
 [^202]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
 [^203]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3088).
 [^204]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3088).
@@ -1717,5 +1717,5 @@ Anhang 4
 [^307]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/313 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^308]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/313 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^309]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/313 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^310]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/313 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^310]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/603 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^311]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/195 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
