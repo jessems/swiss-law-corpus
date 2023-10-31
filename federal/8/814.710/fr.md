@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Ordonnance du 23 décembre 1999 sur la protection contre le rayonnement non ionisant (ORNI)"
 short: "ORNI"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-38-20220101-fr-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-38-20231101-fr-xml-15.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection contre le rayonnement non ionisant
 
 (ORNI)
 
-du 23 décembre 1999 (Etat le 1<sup>er</sup> janvier 2022)
+du 23 décembre 1999 (État le 1<sup>er</sup> novembre 2023)
 
 Le Conseil fédéral suisse,
 
@@ -155,11 +155,31 @@ La fiche de données spécifique au site doit contenir:
   - 3. sur tous les lieux à utilisation sensible où la valeur limite de l’installation au sens de l’annexe 1 est dépassée;
 - d. un plan présentant les informations de la let. c.
 
+###### Art. 11a[^13] Obligation de notifier concernant les stations émettrices pour téléphonie mobile et raccordements téléphoniques sans fil
+
+<sup>1</sup>
+
+Le détenteur d’une station émettrice pour téléphonie mobile et raccordements téléphoniques sans fil doit communiquer à l’Office fédéral de la communication (OFCOM):
+
+- a. les données issues de la fiche de données spécifique au site désignées par l’OFCOM en concertation avec les services de protection de l’environnement, dans la version autorisée ou notifiée: dans un délai de 14 jours après clôture de la procédure d’autorisation ou de notification et au plus tard à la mise en service;
+- b. la date de mise en service de la station conformément à la fiche de données spécifique au site: au plus tard à la mise en service;
+- c. les données d’exploitation actuelles: dans l’intervalle fixé par l’OFCOM, mais au moins tous les 14 jours.
+
+<sup>2</sup> S’agissant des stations comprenant des antennes émettrices de plusieurs exploitants, les données visées à l’al. 1, let. c, sont communiquées par chacun des exploitants concernés.
+
+###### Art. 11b[^14] Système d’information
+
+<sup>1</sup> L’OFCOM exploite un système d’information électronique destiné à la saisie des données visées à l’art. 11*a*, al. 1.
+
+<sup>2</sup> Les autorités chargées de l’exécution de la présente ordonnance et celles chargées de la surveillance, les détenteurs d’une station émettrice pour téléphonie mobile et raccordements téléphoniques sans fil ainsi que les exploitants visés à l’art. 11*a*, al. 2, sont autorisés à traiter les données nécessaires pour remplir leurs tâches et obligations légales.
+
+<sup>3</sup> L’OFCOM donne un accès en ligne aux ayants droit visés à l’al. 2.
+
 ###### Art. 12 Contrôle
 
 <sup>1</sup> L’autorité veille au respect des limitations des émissions.
 
-<sup>2</sup> Pour vérifier si la valeur limite de l’installation, au sens de l’annexe 1, n’est pas dépassée, elle procède ou fait procéder à des mesures ou à des calculs, ou elle se base sur des données provenant de tiers. L’Office fédéral de l’environnement (OFEV)[^13] recommande des méthodes de mesure et de calcul appropriées.
+<sup>2</sup> Pour vérifier si la valeur limite de l’installation, au sens de l’annexe 1, n’est pas dépassée, elle procède ou fait procéder à des mesures ou à des calculs, ou elle se base sur des données provenant de tiers. L’Office fédéral de l’environnement (OFEV)[^15] recommande des méthodes de mesure et de calcul appropriées.
 
 <sup>3</sup>
 
@@ -172,7 +192,7 @@ Si la valeur limite de l’installation, au sens de l’annexe 1, d’installati
 
 ###### Art. 13 Champ d’application des valeurs limites d’immissions
 
-<sup>1</sup> Les valeurs limites d’immissions au sens de l’annexe 2 doivent être respectées partout où des personnes peuvent séjourner.[^14]
+<sup>1</sup> Les valeurs limites d’immissions au sens de l’annexe 2 doivent être respectées partout où des personnes peuvent séjourner.[^16]
 
 <sup>2</sup> Elles ne sont valables que pour le rayonnement qui agit de manière uniforme sur l’ensemble du corps humain.
 
@@ -216,19 +236,21 @@ Lorsque les autorités fédérales appliquent d’autres lois fédérales, des a
 
 <sup>2</sup> L’autorité de coordination se fonde sur les principes de la coordination de la loi du 22 juin 1979 sur l’aménagement du territoire.
 
-###### Art. 19a[^15] Géoinformation
+###### Art. 19a[^17] Géoinformation
 
-L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^16].
+L’OFEV prescrit les modèles de géodonnées et les modèles de représentation minimaux pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21 mai 2008 sur la géoinformation[^18].
 
-###### Art. 19b[^17] Enquêtes et informations
+###### Art. 19b[^19] Enquêtes et informations
 
 <sup>1</sup> L’OFEV publie périodiquement une vue d’ensemble nationale de l’exposition de la population au rayonnement. À ce titre, il peut procéder à des enquêtes. Les détenteurs d’installations ainsi que les autorités fédérales et cantonales sont tenues de fournir à l’OFEV, à sa demande, les renseignements nécessaires.
+
+<sup>1bis</sup> L’OFCOM publie les données concernant les stations émettrices pour téléphonie mobile et raccordements téléphoniques sans fil visées à l’art. 11*a*, al. 1. Les intérêts publics ou privés prépondérants au maintien du secret sont réservés; le secret de fabrication et d’affaires est dans tous les cas protégé.[^20]
 
 <sup>2</sup> L’OFEV fournit périodiquement des informations concernant l’état de la science et de l’expérience en matière d’effets sur l’homme et l’environnement du rayonnement émis par les installations stationnaires.
 
 ## Section 2 Disposition transitoire et entrée en vigueur
 
-###### Art. 20[^18] Disposition transitoire de la modification du 1<sup>er</sup> juillet 2009
+###### Art. 20[^21] Disposition transitoire de la modification du 1<sup>er</sup> juillet 2009
 
 Les installations dont l’approbation avait acquis force de chose jugée avant l’entrée en vigueur de la modification du 1<sup>er</sup> juillet 2009 et qui satisfaisaient aux exigences des art. 4 et 5 doivent respecter les dispositions de l’annexe 1 dès qu’elles sont remplacées, réinstallées sur un autre site ou modifiées au sens de l’annexe 1.
 
@@ -286,7 +308,7 @@ Annexe 1
 <sup>2</sup> Par courant déterminant, on entend:
 
 - a. pour les lignes électriques aériennes: le courant permanent maximal admissible, calculé selon l’état de la technique à une température ambiante de 40 °C avec un vent de 0,5 m/s;
-- b. pour les lignes électriques en câbles: le courant permanent maximal admissible, calculé selon l’état de la technique, notamment selon la norme IEC 60287[^19].
+- b. pour les lignes électriques en câbles: le courant permanent maximal admissible, calculé selon l’état de la technique, notamment selon la norme IEC 60287[^22].
 
 <sup>3</sup> Dans l’arrêté d’approbation des plans, l’autorité peut fixer une valeur de courant déterminant inférieure à celle de l’al. 2. Cette valeur doit être respectée pendant au moins 98 pour cent du temps sur une année.
 
@@ -366,7 +388,7 @@ Les dispositions du présent chiffre s’appliquent aux installations de transfo
 <sup>1</sup> Une installation comprend:
 
 - a. toutes les parties d’une sous-station ou d’un poste de couplage sous haute tension, et
-- b. en ce qui concerne une sous-station ou une station de couplage pour l’alimentation des installations de la ligne de contact au sens de l’annexe 4, let. c, de l’ordonnance du 23 novembre 1983 sur les chemins de fer (OCF)[^20], les parties conduisant le courant de retour.
+- b. en ce qui concerne une sous-station ou une station de couplage pour l’alimentation des installations de la ligne de contact au sens de l’annexe 4, let. c, de l’ordonnance du 23 novembre 1983 sur les chemins de fer (OCF)[^23], les parties conduisant le courant de retour.
 
 <sup>2</sup> Par modification d’une installation, on entend l’augmentation de la puissance nominale, le déplacement ou l’extension de parties sous haute tension.
 
@@ -388,11 +410,11 @@ La valeur limite de l’installation est de 1 µT pour la valeur efficace de la 
 
 ## 4 Installations électriques domestiques
 
-<sup>1</sup> Les dispositions du présent chiffre s’appliquent aux installations domestiques au sens de l’art. 14 de la loi du 24 juin 1902 sur les installations électriques[^21], à l’exclusion du matériel électrique à connexion fixe, ainsi que du matériel électrique stationnaire connecté par l’intermédiaire d’une prise.
+<sup>1</sup> Les dispositions du présent chiffre s’appliquent aux installations domestiques au sens de l’art. 14 de la loi du 24 juin 1902 sur les installations électriques[^24], à l’exclusion du matériel électrique à connexion fixe, ainsi que du matériel électrique stationnaire connecté par l’intermédiaire d’une prise.
 
 <sup>2</sup> Les installations domestiques doivent être réalisées selon l’état reconnu de la technique de manière à réduire autant que possible la densité de flux magnétique dans les lieux à utilisation sensible.
 
-<sup>3</sup> Sont en particulier considérées comme état reconnu de la technique les prescriptions de la norme sur les installations à basse tension (NIBT)[^22].
+<sup>3</sup> Sont en particulier considérées comme état reconnu de la technique les prescriptions de la norme sur les installations à basse tension (NIBT)[^25].
 
 ## 5 Chemins de fer
 
@@ -607,9 +629,9 @@ Annexe 2
 | 3–100 kHz | 87 | 5 | 6,25 | – <sup>a</sup> |
 | 100–150 kHz | 87 | 5 | 6,25 | 6 |
 | 0,15–1 MHz | 87 | 0,73 / *f* | 0,92 / *f* | 6 |
-| 1–10 MHz | [Bild] | 0,73 / *f* | 0,92 / *f* | 6 |
+| 1–10 MHz | 87 / f | 0,73 / *f* | 0,92 / *f* | 6 |
 | 10–400 MHz | 28 | 0,073 | 0,092 | 6 |
-| 400–2000 MHz | [Bild] | [Bild] | [Bild] | 6 |
+| 400–2000 MHz | 1,375 · f | 0,0037 · f | 0,0046 · f | 6 |
 | 2–10 GHz | 61 | 0,16 | 0,20 | 6 |
 | 10–300 GHz | 61 | 0,16 | 0,20 | 68 / *f*<sup>1.05</sup> |
 | [tab]*f* est la fréquence exprimée dans l’unité qui figure dans la première colonne du tableau. |  |  |  |  |
@@ -621,7 +643,7 @@ Annexe 2
 |---|---|---|---|---|
 |  | de l’intensité de champ électrique *E**<sub>P,f</sub>* (V/m) | de l’intensité de champ magnétique *H**<sub>P,f</sub>* (A/m) | de la densité de flux magnétique *B**<sub>P,f</sub>* (µT) |  |
 | 10–400 MHz | 900 | 2,3 | 2,9 | Durée d’impulsion |
-| 400–2000 MHz | [Bild] | [Bild] | [Bild] | Durée d’impulsion |
+| 400–2000 MHz | 44 · f | 0,12 · f | 0,15 · f | Durée d’impulsion |
 | 2–300 GHz | 1950 | 5,1 | 6,4 | Durée d’impulsion |
 | [tab]*f* est la fréquence exprimée en MHz. |  |  |  |  |
 
@@ -654,24 +676,24 @@ La valeur limite d’immissions pour la valeur efficace du courant de contact es
 
 | Chiffre | Domaine de fréquence | Grandeur physique | Prescription de sommation | Durée d’appréciation |
 |---|---|---|---|---|
-| 221 | 1 Hz–10 MHz | intensité de champ électrique | [Bild] | – <sup>a</sup> |
-|  |  | Intensité de champ magnétique | [Bild] | – <sup>a</sup> |
-|  |  | densité de flux magnétique | [Bild] | – <sup>a</sup> |
-| 222 | 100 kHz–300 GHz | intensité de champ électrique | [Bild] | 6 minutes |
-|  |  | intensité de champ magnétique | [Bild] | 6 minutes |
-|  |  | densité de flux magnétique | [Bild] | 6 minutes |
-| 223 | En plus lors d’immissions pulsées | intensité de champ électrique | [Bild] | Durée d’impulsion |
-|  | 10 MHz–300 GHz | intensité de champ magnétique | [Bild] | Durée d’impulsion |
-|  |  | densité de flux magnétique | [Bild] | Durée d’impulsion |
-| 224 | 10 MHz–110 MHz | courant de fuite | [Bild] | 6 minutes |
-| 225 | 1 Hz–110 MHz | courant de contact | [Bild] | – <sup>a</sup> |
+| 221 | 1 Hz–10 MHz | intensité de champ électrique | ∑1Hz1MHzEfEG,f +∑>1MHz10MHzEf87 | – <sup>a</sup> |
+|  |  | Intensité de champ magnétique | ∑1Hz65kHzHfHG,f +∑>65kHz10MHzHf5 | – <sup>a</sup> |
+|  |  | densité de flux magnétique | ∑1Hz65kHzBfBG,f +∑>65kHz10MHzBf6,25 | – <sup>a</sup> |
+| 222 | 100 kHz–300 GHz | intensité de champ électrique | ∑100kHz1MHz(Ef87)2∙ f+∑>1MHz300GHz(EfEG,f)2 | 6 minutes |
+|  |  | intensité de champ magnétique | ∑100kHz1MHz(Hf0,73)2∙f2+∑>1MHz300GHz(HfHG,f)2 | 6 minutes |
+|  |  | densité de flux magnétique | ∑100kHz1MHz(Bf0,92)2∙f2+∑>1MHz300GHz(BfBG,f)2 | 6 minutes |
+| 223 | En plus lors d’immissions pulsées | intensité de champ électrique | ∑10MHz300GHz(EfEP,f)2 | Durée d’impulsion |
+|  | 10 MHz–300 GHz | intensité de champ magnétique | ∑10MHz300GHz(HfHP,f)2 | Durée d’impulsion |
+|  |  | densité de flux magnétique | ∑10MHz300GHz(BfBP,f)2 | Durée d’impulsion |
+| 224 | 10 MHz–110 MHz | courant de fuite | ∑10MHz110MHz(IK, f45)2 | 6 minutes |
+| 225 | 1 Hz–110 MHz | courant de contact | ∑1Hz110MHzIB, fIB, G, f | – <sup>a</sup> |
 | <sup>a</sup> La valeur efficace la plus élevée est déterminante (art. 14, al. 5) |  |  |  |  |
 
 La sommation est toujours effectuée dans le domaine de fréquence indiqué près du symbole de sommation pour toutes les fréquences*f* qui sont présentes simultanément dans les immissions.
 
 Explication des symboles:
 
-*f*fréquence en MHz
+*f* fréquence en MHz
 
 *E**<sub>f</sub>* valeur efficace de l’intensité de champ électrique en V/m à la fréquence *f*
 
@@ -709,13 +731,16 @@ Explication des symboles:
 [^10]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1135).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 23 mars 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1135).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3565).
-[^13]: La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^14]: Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3565).
-[^15]: Introduit par l’annexe 2 ch. 12 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juillet 2008 (RO 2008 2809).
-[^16]: RS 510.620
-[^17]: Introduit par le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1491).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3565).
-[^19]: International Standard IEC 60287, Electric cables – Calculation of the current rating. Il est possible de consulter gratuitement à l’Office fédéral de l’environnement, 3003 Berne, les normes techniques mentionnées dans la présente ordonnance ou de se les procurer contre émolument auprès d’Electrosuisse (www.electrosuisse.ch).
-[^20]: RS 742.141.1
-[^21]: RS 734.0
-[^22]: SN 411000:2015
+[^13]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 583).
+[^14]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 583).
+[^15]: La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^16]: Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3565).
+[^17]: Introduit par l’annexe 2 ch. 12 de l’O du 21 mai 2008 sur la géoinformation, en vigueur depuis le 1er juillet 2008 (RO 2008 2809).
+[^18]: RS 510.620
+[^19]: Introduit par le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1491).
+[^20]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 583).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 1er juillet 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3565).
+[^22]: International Standard IEC 60287, Electric cables – Calculation of the current rating. Il est possible de consulter gratuitement à l’Office fédéral de l’environnement, 3003 Berne, les normes techniques mentionnées dans la présente ordonnance ou de se les procurer contre émolument auprès d’Electrosuisse (www.electrosuisse.ch).
+[^23]: RS 742.141.1
+[^24]: RS 734.0
+[^25]: SN 411000:2015
