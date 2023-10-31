@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "958.11"
 title: "Geldspielverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.11/versions/6782/show_as_json"
+version: "2023-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.11/versions/7830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5910"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geldspielverordnung
 
 (EVBGS)
 
-vom 14.12.2020 (Fassung in Kraft getreten am 01.01.2021)
+vom 14.12.2020 (Fassung in Kraft getreten am 01.11.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -209,6 +209,14 @@ beschliesst:
 - b) Summe aller Einsätze;
 - c) Art der Preise.
 
+<sup>2</sup> Zu rein kommerziellen Zwecken oder zur persönlichen Bereicherung darf keine Tombola organisiert werden. Wird die Organisation der Tombola einer Drittperson übertragen, so gewährt die Veranstalterin oder der Veranstalter ihr einen Betrag von höchstens 1000 Franken als Vergütung.
+
+<sup>3</sup> Der Höchstwert eines Preises, der einer Spielerin oder einem Spieler in Form eines Gutscheins abgegeben wird, beträgt 500 Franken.
+
+<sup>4</sup> Mindestens ein Viertel der Preise darf nicht in Form von Gutscheinen abgegeben werden.
+
+<sup>5</sup> Innert eines Monats nach Ende des Spiels übermittelt die Veranstalterin oder der Veranstalter, die oder der die Organisation der Tombola einer Drittperson übertragen hat, dem Amt einen kurzen Bericht über die Abrechnung des Spiels, den Aufwand und den Gewinn. Bis der Bericht eingereicht wurde, darf die Veranstalterin oder der Veranstalter keine neue Tombola organisieren.
+
 # 6 Gemeinsame Bestimmungen
 
 ###### Art. 23 Zahlungspflichtige Person
@@ -229,6 +237,10 @@ beschliesst:
 |---|---|---|---|---|
 | 14.12.2020 | Erlass | Grunderlass | 01.01.2021 | 2020_183 |
 | 24.02.2021 | Art. 19 Abs. 1 | geändert | 01.01.2021 | 2021_029 |
+| 26.09.2023 | Art. 22 Abs. 2 | eingefügt | 01.11.2023 | 2023_079 |
+| 26.09.2023 | Art. 22 Abs. 3 | eingefügt | 01.11.2023 | 2023_079 |
+| 26.09.2023 | Art. 22 Abs. 4 | eingefügt | 01.11.2023 | 2023_079 |
+| 26.09.2023 | Art. 22 Abs. 5 | eingefügt | 01.11.2023 | 2023_079 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -236,3 +248,7 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.12.2020 | 01.01.2021 | 2020_183 |
 | Art. 19 Abs. 1 | geändert | 24.02.2021 | 01.01.2021 | 2021_029 |
+| Art. 22 Abs. 2 | eingefügt | 26.09.2023 | 01.11.2023 | 2023_079 |
+| Art. 22 Abs. 3 | eingefügt | 26.09.2023 | 01.11.2023 | 2023_079 |
+| Art. 22 Abs. 4 | eingefügt | 26.09.2023 | 01.11.2023 | 2023_079 |
+| Art. 22 Abs. 5 | eingefügt | 26.09.2023 | 01.11.2023 | 2023_079 |

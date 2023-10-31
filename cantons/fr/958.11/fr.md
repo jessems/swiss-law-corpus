@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "958.11"
 title: "Geldspielverordnung"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.11/versions/6782/show_as_json"
+version: "2023-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.11/versions/7830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5910"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les jeux d'argent
 
 (OAJAr)
 
-du 14.12.2020 (version entrée en vigueur le 01.01.2021)
+du 14.12.2020 (version entrée en vigueur le 01.11.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -209,6 +209,14 @@ Arrête:
 - b) la somme totale des mises;
 - c) le genre de lots.
 
+<sup>2</sup> Une tombola ne peut pas être organisée à des fins purement commerciales ou d'enrichissement personnel. Lorsque la tombola est confiée à un tiers organisateur, l'exploitant ou l'exploitante alloue à ce dernier un montant maximum de 1000 francs en guise de rétribution.
+
+<sup>3</sup> La valeur unitaire maximale d'un lot remis à un joueur ou à une joueuse sous forme de bon est fixée à 500 francs.
+
+<sup>4</sup> Le pavillon des lots doit être constitué pour un quart au moins de lots ne consistant pas en la remise de bons.
+
+<sup>5</sup> Dans le mois qui suit la fin du jeu, l'exploitant ou l'exploitante qui a confié la tombola à un tiers organisateur transmet au Service un rapport succinct sur le décompte de jeu, les charges et le bénéfice réalisé. L'exploitant ne peut pas organiser de nouvelle tombola tant que le rapport n'a pas été déposé.
+
 # 6 Dispositions communes
 
 ###### Art. 23 Débiteur
@@ -229,6 +237,10 @@ Arrête:
 |---|---|---|---|---|
 | 14.12.2020 | Acte | acte de base | 01.01.2021 | 2020_183 |
 | 24.02.2021 | Art. 19 al. 1 | modifié | 01.01.2021 | 2021_029 |
+| 26.09.2023 | Art. 22 al. 2 | introduit | 01.11.2023 | 2023_079 |
+| 26.09.2023 | Art. 22 al. 3 | introduit | 01.11.2023 | 2023_079 |
+| 26.09.2023 | Art. 22 al. 4 | introduit | 01.11.2023 | 2023_079 |
+| 26.09.2023 | Art. 22 al. 5 | introduit | 01.11.2023 | 2023_079 |
 
 # Tableau des modifications – Par article
 
@@ -236,3 +248,7 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 14.12.2020 | 01.01.2021 | 2020_183 |
 | Art. 19 al. 1 | modifié | 24.02.2021 | 01.01.2021 | 2021_029 |
+| Art. 22 al. 2 | introduit | 26.09.2023 | 01.11.2023 | 2023_079 |
+| Art. 22 al. 3 | introduit | 26.09.2023 | 01.11.2023 | 2023_079 |
+| Art. 22 al. 4 | introduit | 26.09.2023 | 01.11.2023 | 2023_079 |
+| Art. 22 al. 5 | introduit | 26.09.2023 | 01.11.2023 | 2023_079 |
