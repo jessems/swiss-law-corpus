@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Ordinance of 24 May 2006 on Freedom of Information in the Administration (Freedom of Information Ordinance, FoIO)"
 short: "FoIO"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230901/en/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230901-en-xml-3.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20231101/en/xml/fedlex-data-admin-ch-eli-cc-2006-356-20231101-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Freedom of Information in the Administration
 
 (Freedom of Information Ordinance, FoIO)
 
-of 24 May 2006 (Status as of 1 September 2023)
+of 24 May 2006 (Status as of 1 November 2023)
 
 The Swiss Federal Council,
 
@@ -173,31 +173,33 @@ The parties are obliged:
 - b. to cooperate in seeking a settlement;
 - c. to participate in the mediation hearing; the authority shall participate in the mediation hearing through the person appointed to represent it.
 
-<sup>3</sup> If the applicant fails to participate in the mediation hearing, the request for mediation is deemed to have been withdrawn and to be settled.
+<sup>3</sup> If the applicant fails to participate in the mediation hearing, the request for mediation shall be deemed to have been withdrawn and the mediation proceedings shall be dismissed.[^16]
 
-<sup>4</sup> If the parties refuse to cooperate in seeking a settlement or if they improperly delay the mediation proceedings, the FDPIC may rule that the mediation has failed.[^16]
+<sup>4</sup> If the parties refuse to cooperate in seeking a settlement or if they improperly delay the mediation proceedings, the FDPIC may rule that the mediation has failed.[^17]
 
 ###### Art. 13 Recommendation (Art. 14 FoIA)
 
-<sup>1</sup> In its recommendation, the FDPIC shall in particular point out that the parties to the mediation proceedings may request a decision from the authority pursuant to Article 15 FoIA, and shall inform them of the deadline for such a request.[^17]
+<sup>1</sup> In its recommendation, the FDPIC shall in particular point out that the parties to the mediation proceedings may request a decision from the authority pursuant to Article 15 FoIA, and shall inform them of the deadline for such a request.[^18]
 
 <sup>2</sup> The recommendation must not contain any information likely to prejudice protected interests under Article 7(1) FoIA.
 
-<sup>3</sup> The FDPIC shall publish its recommendations and shall take the appropriate measures in order to ensure the protection of the data of natural persons and legal entities who are parties to mediation proceedings.[^18]
+<sup>3</sup> The FDPIC shall publish its recommendations and shall take the appropriate measures in order to ensure the protection of the data of natural persons and legal entities who are parties to mediation proceedings.[^19]
 
-<sup>4</sup> Should the protection of the data mentioned in paragraph 3 not be possible, the FDPIC shall refrain from publishing its recommendation.[^19]
+<sup>4</sup> Should the protection of the data mentioned in paragraph 3 not be possible, the FDPIC shall refrain from publishing its recommendation.[^20]
 
-###### Art. 13a[^20] Information provided to the FDPIC by the authority (Art. 15 and 16 FoIA)
+###### Art. 13a[^21] Information provided to the FDPIC by the authority (Art. 15 and 16 FoIA)
 
 The administrative units of the Central Federal Administration shall provide the FDPIC with a copy of their ruling and any decisions made by the appeal instances.
 
 # Section 5 Fees
 
-###### Art. 14 Principle
+###### Art. 14[^22] Principles (Art. 17 para. 2 FoIA)
 
-Insofar as this Ordinance does not contain specific rules, the provisions of the General Fees Ordinance of 8 September 2004[^21] apply.
+<sup>1</sup> If the processing of an application for access by the authority requires more than 8 hours’ work, a fee may be charged. The fee shall be calculated based on the number of hours worked in excess of 8 hours.
 
-###### Art. 15 Waiver or reduction of fees (Art. 17 para. 2 and 3 FoIA)
+<sup>2</sup> Insofar as this Ordinance does not contain specific rules, the provisions of the General Fees Ordinance of 8 September 2004[^23] apply.
+
+###### Art. 15 Waiver or reduction of fees (Art. 17 para. 2 FoIA)[^24]
 
 <sup>1</sup> The authority shall waive fees where the cost of collecting them would exceed the fee amount. Fees of less than 100 francs shall not be charged.
 
@@ -205,19 +207,19 @@ Insofar as this Ordinance does not contain specific rules, the provisions of the
 
 <sup>3</sup> The authority may waive or reduce fees where it denies an application for access or only grants partial access.
 
-<sup>4</sup> If the authority charges a fee for an application for access made by a journalist, it shall reduce this fee by at least 50 per cent. It need not make any reduction if the application for access requires particularly extensive processing.[^22]
+<sup>4</sup> If the authority charges a fee for an application for access made by a journalist, it shall reduce this fee by 50 per cent.[^25]
 
-###### Art. 16 Schedule of fees and information on prospective costs (Art. 17 para. 3 FoIA)
+###### Art. 16 Schedule of fees and information on prospective costs (Art. 17 para. 3 FoIA)[^26]
 
 <sup>1</sup> The schedule of fees is set out in Annex 1.
 
-<sup>2</sup> If the costs are likely to exceed 100 francs, the authority shall inform the applicant of the expected fee amount. If the applicant does not confirm his application for access within ten days, it shall be deemed to be withdrawn. The authority shall inform the applicant accordingly.
+<sup>2</sup> On informing the applicant that it is intended to charge a fee, the authority shall allow the applicant 10 days within which to confirm that application for access. If no confirmation is received, the application shall be deemed to be withdrawn. The authority shall inform the applicant accordingly.[^27]
 
 # Section 6 Processing and Publication of Official Documents; Information concerning Official Documents
 
 ###### Art. 17 Processing of official documents (Art. 21 let. a FoIA)
 
-The processing of official documents, and in particular their registration, is governed by Article 22 of the Government and the Administration Organisation Ordinance of 25 November 1998[^23], as well as by the provisions enacted by the competent department in application of the federal legislation governing the archiving of documents.
+The processing of official documents, and in particular their registration, is governed by Article 22 of the Government and the Administration Organisation Ordinance of 25 November 1998[^28], as well as by the provisions enacted by the competent department in application of the federal legislation governing the archiving of documents.
 
 ###### Art. 18 Information concerning official documents (Art. 21 let. b FoIA)
 
@@ -247,11 +249,11 @@ The Federal Office and the departments shall designate at least one advisor for 
 
 ###### Art. 21
 
-Each authority shall inform the FDPIC, on an annual basis, of:[^24]
+Each authority shall inform the FDPIC, on an annual basis, of:[^29]
 
 - a. the number of applications for access filed during the reporting year;
 - b. the number of such applications granted, refused or partly refused;
-- c. the total amount of fees charged for access to public documents sought under the Freedom of Information Act.
+- c<sup>.</sup><sup>[^30]</sup> the total amount of fees charged for access to public documents sought under the Freedom of Information Act and the number of cases in which a fee was charged.
 
 # Section 9 Final Provisions
 
@@ -259,7 +261,7 @@ Each authority shall inform the FDPIC, on an annual basis, of:[^24]
 
 Amendments to existing legislation are regulated in Annex 2.
 
-###### Art. 22a[^25] Transitional provision to the amendment of 20 April 2011
+###### Art. 22a[^31] Transitional provision to the amendment of 20 April 2011
 
 Requests for mediation that were submitted before the Amendment of 20 April 2011 comes into force are governed by the previous law.
 
@@ -273,7 +275,7 @@ Annex 1
 
 # Schedule of Fees in Swiss Francs
 
-1. Reproductions
+## 1. Reproductions
 
 |  | Francs |
 |---|---|
@@ -286,11 +288,12 @@ Annex 1
 | Electronic Copy on a machine-readable medium, additional to the price per page |  |
 | – per diskette | 5.— |
 | – per CD-ROM or DVD | 35.— |
+| – per USB data carrier | effective material costs |
 | Audio cassette or video cassette recorded by the authority |  |
 | – per cassette | 35.— |
 | Reproduction of photographs, 16 or 35 mm films copied onto a video cassette as well as any other copies produced by a partner firm | <br><br>as per quotation |
 
-2. Review and Preparation of Official Documents for the Provision of Access
+## 2. Review and Preparation of Official Documents for the Provision of Access
 
 |  | Francs |
 |---|---|
@@ -305,7 +308,7 @@ Annex 2
 
 The ordinances below are amended as follows:
 
-...[^26]
+...[^32]
 
 [^1]: SR 152.3
 [^2]: Inserted by Annex No 1 of the O of 31 Aug. 2022, in force since 1 Jan. 2023 (AS 2022 552).
@@ -322,14 +325,20 @@ The ordinances below are amended as follows:
 [^13]: Amended by Annex 2 No II 13 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
 [^14]: Amended by Annex 2 No II 13 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
 [^15]: Amended by Annex 2 No II 13 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
-[^16]: Amended by Annex 2 No II 13 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^16]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 585).
 [^17]: Amended by Annex 2 No II 13 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
 [^18]: Amended by Annex 2 No II 13 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
 [^19]: Amended by Annex 2 No II 13 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
-[^20]: Inserted by No I of the O of 20 April 2011 (AS 2011 1741). Amended by Annex 2 No II 13 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
-[^21]: SR 172.041.1
-[^22]: Inserted by No I of the O of 25 June 2014, in force since 1 Sept. 2014 (AS 2014 2169).
-[^23]: SR 172.010.1
-[^24]: Amended by Annex 2 No II 13 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
-[^25]: Inserted by No I of the O of 20 April 2011, in force since 1 July 2011 (AS 2011 1741).
-[^26]: The amendments may be consulted under AS 2006 2331.
+[^20]: Amended by Annex 2 No II 13 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^21]: Inserted by No I of the O of 20 April 2011 (AS 2011 1741). Amended by Annex 2 No II 13 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^22]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 585).
+[^23]: SR 172.041.1
+[^24]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 585).
+[^25]: Inserted by No I of the O of 25 June 2014 (AS 2014 2169). Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 585).
+[^26]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 585).
+[^27]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 585).
+[^28]: SR 172.010.1
+[^29]: Amended by Annex 2 No II 13 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^30]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 585).
+[^31]: Inserted by No I of the O of 20 April 2011, in force since 1 July 2011 (AS 2011 1741).
+[^32]: The amendments may be consulted under AS 2006 2331.

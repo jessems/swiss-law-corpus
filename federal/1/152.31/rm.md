@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/356"
 title: "Ordinaziun dals 24 da matg 2006 davart il princip da la transparenza da l'administraziun (Ordinaziun da transparenza, OTrans)"
 short: "OTrans"
 lang: "rm"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20230901/rm/xml/fedlex-data-admin-ch-eli-cc-2006-356-20230901-rm-xml-2.xml"
+version: "2023-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/356/20231101/rm/xml/fedlex-data-admin-ch-eli-cc-2006-356-20231101-rm-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun<br>davart il princip da la transparenza da l’administraziun
 
 (Ordinaziun da transparenza, OTrans)
 
-dals 24 da matg 2006 (versiun dal 1. da settember 2023)
+dals 24 da matg 2006 (versiun dal 1. da november 2023)
 
 Il Cussegl federal svizzer,
 
@@ -30,7 +30,7 @@ ordinescha:
 
 ###### Art. 1
 
-- [tab] <sup>1</sup> In document duvrà per intents commerzials è mintga infurmaziun che vegn furnida d’ina autoritad cunter pajament, inclusiv las infurmaziuns che servan directamain a l’elavuraziun d’in product.
+<sup>1</sup> In document duvrà per intents commerzials è mintga infurmaziun che vegn furnida d’ina autoritad cunter pajament, inclusiv las infurmaziuns che servan directamain a l’elavuraziun d’in product.
 
 <sup>2</sup>
 
@@ -38,7 +38,8 @@ In document è considerà sco terminà, cura che:
 
 - a. el è vegnì suttascrit da l’autoritad che l’ha fatg; u
 - b. el è vegnì surdà definitivamain a l’adressat tras la persuna che l’ha fatg, particularmain per prender enconuschientscha u posiziun ubain sco basa da decisiun.
-- [tab] <sup>3</sup> In document destinà al diever persunal è mintga infurmaziun che serva ad intents da servetsch, duvrada exclusivamain da ses autur u d’in circul restrenschì da persunas sco med auxiliar, sco notizias u sco copias da lavur da documents.
+
+<sup>3</sup> In document destinà al diever persunal è mintga infurmaziun che serva ad intents da servetsch, duvrada exclusivamain da ses autur u d’in circul restrenschì da persunas sco med auxiliar, sco notizias u sco copias da lavur da documents.
 
 # 1a. secziun[^2] Champ d’applicaziun da la LTrans (art. 2 LTrans)
 
@@ -172,31 +173,33 @@ Las partidas èn obligadas:
 - b. da cooperar per tschertgar ina cunvegna;
 - c. da sa participar a la mediaziun; l’autoritad sa participescha a la mediaziun tras la persuna ch’ella ha autorisà da la represchentar.
 
-<sup>3</sup> Sch’il petent na sa participescha betg a la mediaziun, vegn la dumonda da mediaziun considerada sco retratga e liquidada.
+<sup>3</sup> Sch’il petent na sa participescha betg a la mediaziun, vegn la dumonda da mediaziun considerada sco retratga e la procedura da mediaziun vegn stritgada.[^16]
 
-<sup>4</sup> Sche las partidas refusan da gidar a tschertgar ina cunvegna u sch’ellas retardeschan abusivamain la procedura da mediaziun, po il IFPDT constatar che la mediaziun n’è betg reussida.[^16]
+<sup>4</sup> Sche las partidas refusan da gidar a tschertgar ina cunvegna u sch’ellas retardeschan abusivamain la procedura da mediaziun, po il IFPDT constatar che la mediaziun n’è betg reussida.[^17]
 
 ###### Art. 13 Recumandaziun (art. 14 LTrans)
 
-<sup>1</sup> En la recumandaziun menziunescha il IFPDT particularmain il dretg da las persunas participadas a la procedura da mediaziun da pretender che l’autoritad cumpetenta decreteschia ina disposiziun tenor l’artitgel 15 LTrans, e communitgescha ad ellas tge termin ch’ellas ston observar per quest intent.[^17]
+<sup>1</sup> En la recumandaziun menziunescha il IFPDT particularmain il dretg da las persunas participadas a la procedura da mediaziun da pretender che l’autoritad cumpetenta decreteschia ina disposiziun tenor l’artitgel 15 LTrans, e communitgescha ad ellas tge termin ch’ellas ston observar per quest intent.[^18]
 
 <sup>2</sup> La recumandaziun na dastga betg cuntegnair infurmaziuns che pudessan donnegiar in dals interess protegids tenor l’artitgel 7 alinea 1 LTrans.
 
-<sup>3</sup> Il IFPDT publitgescha las recumandaziuns e prenda las mesiras adequatas per garantir la protecziun da las datas da las persunas natiralas e giuridicas ch’èn participadas a la procedura da mediaziun.[^18]
+<sup>3</sup> Il IFPDT publitgescha las recumandaziuns e prenda las mesiras adequatas per garantir la protecziun da las datas da las persunas natiralas e giuridicas ch’èn participadas a la procedura da mediaziun.[^19]
 
-<sup>4</sup> Sche la protecziun da las datas tenor l’alinea 3 n’è betg pussaivla, desista il IFPDT da publitgar la recumandaziun.[^19]
+<sup>4</sup> Sche la protecziun da las datas tenor l’alinea 3 n’è betg pussaivla, desista il IFPDT da publitgar la recumandaziun.[^20]
 
-###### Art. 13a[^20] Infurmaziun dal IFPDT tras l’autoritad (art. 15 e 16 LTrans)
+###### Art. 13a[^21] Infurmaziun dal IFPDT tras l’autoritad (art. 15 e 16 LTrans)
 
 Las unitads administrativas da l’administraziun federala centrala transmettan al IFPDT ina copia da lur disposiziun ed eventualas decisiuns da las instanzas da recurs.
 
 # 5. secziun Taxas
 
-###### Art. 14 Princip
+###### Art. 14[^22] Princips (art. 17 al. 2 LTrans)
 
-I vegnan applitgadas las disposiziuns da l’Ordinaziun generala da taxas dals 8 da settember 2004[^21] cun resalva da las regulaziuns spezialas da l’ordinaziun qua avant maun.
+<sup>1</sup> Sche l’autoritad dovra dapli che 8 uras lavur per elavurar ina dumonda d’access, po vegnir incassada ina taxa. Per calcular la taxa vegn resguardà mo il temp che surpassa 8 uras.
 
-###### Art. 15 Relasch u reducziun da las taxas (art. 17 al. 2 e 3 LTrans)
+<sup>2</sup> I vegnan applitgadas las disposiziuns da l’Ordinaziun generala da taxas dals 8 da settember 2004[^23], cun resalva da regulaziuns spezialas da l’ordinaziun qua avant maun.
+
+###### Art. 15 Relasch u reducziun da las taxas (art. 17 al. 2 LTrans)[^24]
 
 <sup>1</sup> L’autoritad renunzia d’incassar taxas, sch’ils custs per incassar las taxas surpassan l’import da las taxas sco talas. Taxas da main che 100 francs na vegnan betg facturadas.
 
@@ -204,19 +207,19 @@ I vegnan applitgadas las disposiziuns da l’Ordinaziun generala da taxas dals 8
 
 <sup>3</sup> L’autoritad po renunziar d’incassar taxas u po reducir las taxas, sch’ella refusa l’access u al conceda mo parzialmain.
 
-<sup>4</sup> Sche l’autoritad incassescha ina taxa per ina dumonda d’access fatga da collavuraturs dals meds da massa, reducescha ella questa taxa per almain 50 pertschient. Ella po desister da la reducziun, sche la dumonda d’access dovra spezialmain blera lavur per vegnir tractada.[^22]
+<sup>4</sup> Sche l’autoritad incassescha ina taxa per ina dumonda d’access fatga da collavuraturs dals meds da massa, reducescha ella questa taxa per 50 pertschient.[^25]
 
-###### Art. 16 Tariffa da taxas ed infurmaziun davart ils custs previs (art. 17 al. 3 LTrans)
+###### Art. 16 Tariffa da taxas ed infurmaziun davart ils custs previs (art. 17 al. 2 LTrans)[^26]
 
 <sup>1</sup> La tariffa da taxas è fixada en l’agiunta 1.
 
-<sup>2</sup> Sch’ils custs previs surpassan 100 francs, infurmescha l’autoritad il petent davart l’import previs da la taxa. Sch’il petent na conferma betg entaifer 10 dis la dumonda d’access, vegn quella considerada sco retratga. L’autoritad renviescha il petent a quest fatg.
+<sup>2</sup> Cura che l’autoritad infurmescha il petent ch’i saja previs d’incassar ina taxa, fixescha ella in termin da 10 dis, entaifer il qual il petent po confermar la dumonda d’access. Sch’il petent na conferma betg la dumonda d’access, vala ella sco retratga. L’autoritad renda attent il petent a questa consequenza.[^27]
 
 # 6. secziun Gestiun e publicaziun dals documents uffizials sco er infurmaziuns davart ils documents uffizials
 
 ###### Art. 17 Gestiun dals documents uffizials (art. 21 lit. a LTrans)
 
-La gestiun dals documents uffizials, particularmain lur registraziun, sa drizza tenor l’artitgel 22 da l’Ordinaziun dals 25 da november 1998[^23] davart l’organisaziun da la regenza e da l’administraziun sco er tenor las disposiziuns ch’il departament cumpetent ha decretà applitgond la legislaziun davart l’archivaziun.
+La gestiun dals documents uffizials, particularmain lur registraziun, sa drizza tenor l’artitgel 22 da l’Ordinaziun dals 25 da november 1998[^28] davart l’organisaziun da la regenza e da l’administraziun sco er tenor las disposiziuns ch’il departament cumpetent ha decretà applitgond la legislaziun davart l’archivaziun.
 
 ###### Art. 18 Infurmaziun davart ils documents uffizials (art. 21 lit. b LTrans)
 
@@ -246,11 +249,11 @@ La Chanzlia federala ed ils Departaments designeschan almain in Cussegliader per
 
 ###### Art. 21
 
-Mintga autoritad communitgescha annualmain al IFPDT:[^24]
+Mintga autoritad communitgescha annualmain al IFPDT:[^29]
 
 - a. il dumber da las dumondas d’access inoltradas durant l’onn;
 - b. il dumber da las dumondas d’access acceptadas e refusadas dal tuttafatg u parzialmain;
-- c. l’import total da las taxas che vegnan incassadas tenor la Lescha da transparenza.
+- c.[^30] l’import total da las taxas ch’èn vegnidas incassadas per l’access a documents uffizials tenor la Lescha da transparenza sco er il dumber da cas, en ils quals è vegnida incassada ina taxa.
 
 # 9. secziun Disposiziuns finalas
 
@@ -258,7 +261,7 @@ Mintga autoritad communitgescha annualmain al IFPDT:[^24]
 
 La midada dal dretg vertent vegn reglada en l’agiunta 2.
 
-###### Art. 22a[^25] Disposiziun transitorica da la midada dals 20 d’avrigl 2011
+###### Art. 22a[^31] Disposiziun transitorica da la midada dals 20 d’avrigl 2011
 
 Per dumondas da mediaziun ch’èn vegnidas inoltradas avant l’entrada en vigur da la midada dals 20 d’avrigl 2011 vala il dretg vertent.
 
@@ -285,6 +288,7 @@ Agiunta 1
 | Copia electronica arcunada sin in purtader da datas legibel d’ina maschina, ultra dal pretsch per pagina |  |
 | – per disketta | 5.– |
 | – per CD-ROM u DVD | 35.– |
+| – per purtader da datas USB | custs da material effectivs |
 | Bindel u video registrà da l’autoritad |  |
 | – per cassetta | 35.– |
 | Reproducziuns da fotografias, films da 16 u da 35 mm copiads sin video sco er ulteriuras copias che ston vegnir fatgas da firmas partenarias externas | tenor offerta |
@@ -304,7 +308,7 @@ Agiunta 2
 
 Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 
-…[^26]
+…[^32]
 
 [^1]: SR 152.3
 [^2]: Integrà tras la cifra 1 da l’agiunta da l’O dals 31 d’avust 2022, en vigur dapi il 1. da schan. 2023 (AS 2022 552).
@@ -321,14 +325,20 @@ Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 [^13]: Versiun tenor la cifra II 13 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
 [^14]: Versiun tenor la cifra II 13 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
 [^15]: Versiun tenor la cifra II 13 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
-[^16]: Versiun tenor la cifra II 13 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
+[^16]: Versiun tenor la cifra I da l’O dals 29 da sett. 2023, en vigur dapi il 1. da nov. 2023 (AS 2023 585).
 [^17]: Versiun tenor la cifra II 13 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
 [^18]: Versiun tenor la cifra II 13 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
 [^19]: Versiun tenor la cifra II 13 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
-[^20]: Integrà tras la cifra I da l’O dals 20 d’avr. 2011 (AS 2011 1741). Versiun tenor la cifra II 13 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
-[^21]: SR 172.041.1
-[^22]: Integrà tras la cifra I da l’O dals 25 da zer. 2014, en vigur dapi il 1. da sett. 2014 (AS 2014 2169).
-[^23]: SR 172.010.1
-[^24]: Versiun tenor la cifra II 13 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
-[^25]: Integrà tras la cifra I da l’O dals 20 d’avr. 2011, en vigur dapi il 1. da fan. 2011 (AS 2011 1741).
-[^26]: Las midadas pon vegnir consultadas en la AS 2006 2331.
+[^20]: Versiun tenor la cifra II 13 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
+[^21]: Integrà tras la cifra I da l’O dals 20 d’avr. 2011 (AS 2011 1741). Versiun tenor la cifra II 13 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
+[^22]: Versiun tenor la cifra I da l’O dals 29 da sett. 2023, en vigur dapi il 1. da nov. 2023 (AS 2023 585).
+[^23]: SR 172.041.1
+[^24]: Versiun tenor la cifra I da l’O dals 29 da sett. 2023, en vigur dapi il 1. da nov. 2023 (AS 2023 585).
+[^25]: Integrà tras la cifra I da l’O dals 25 da zer. 2014 (AS 2014 2169). Versiun tenor la cifra I da l’O dals 29 da sett. 2023, en vigur dapi il 1. da nov. 2023 (AS 2023 585).
+[^26]: Versiun tenor la cifra I da l’O dals 29 da sett. 2023, en vigur dapi il 1. da nov. 2023 (AS 2023 585).
+[^27]: Versiun tenor la cifra I da l’O dals 29 da sett. 2023, en vigur dapi il 1. da nov. 2023 (AS 2023 585).
+[^28]: SR 172.010.1
+[^29]: Versiun tenor la cifra II 13 da l’agiunta 2 da l’O dals 31 d’avust 2022 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 568).
+[^30]: Versiun tenor la cifra I da l’O dals 29 da sett. 2023, en vigur dapi il 1. da nov. 2023 (AS 2023 585).
+[^31]: Integrà tras la cifra I da l’O dals 20 d’avr. 2011, en vigur dapi il 1. da fan. 2011 (AS 2011 1741).
+[^32]: Las midadas pon vegnir consultadas en la AS 2006 2331.
